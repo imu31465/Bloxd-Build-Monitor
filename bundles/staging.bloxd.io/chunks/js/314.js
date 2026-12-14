@@ -1,1126 +1,702 @@
 export const id = 314;
 export const ids = [314];
 export const modules = {
-  42103: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => fx,
-      f: () => ox,
-      h: () => Bx
+  43356: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => ap,
+      h: () => Dp
     });
-    var Kx = Hx(42108),
-      rx = Hx(7155),
-      vx = Hx(42110);
+    var Zp = gp(4406),
+      Tp = gp(1521),
+      zp = gp(41077),
+      Op = gp(1620);
 
-    function Bx(xx) {
-      return xx.payloadKind === rx.tc.Msgpack ? (0, Kx.b)(xx.payload) : void 0
+    function Dp(pp) {
+      return `AchievementDifficulty-${pp}`
     }
 
-    function ox(xx, Ex) {
-      if (Ex.payloadKind === rx.tc.Bytes || Ex.payloadKind === rx.tc.MsgpackBin) return (0, vx.d)(xx, Ex.payload)
-    }
-
-    function fx(xx) {
-      return null !== xx && "object" === typeof xx
+    function ap(pp) {
+      let {
+        difficulty: op,
+        labelShown: gp = !0
+      } = pp;
+      const {
+        t: ap
+      } = (0, Tp.D)(), Bp = Zp.c.indexOf(op) + 1;
+      return (0, Op.jsxs)("span", {
+        className: `AchievementDifficultyPips ${Dp(op)}`,
+        children: [(0, Op.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: Zp.c.map(((pp, op) => (0, Op.jsx)("span", {
+            className: op < Bp ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, pp)))
+        }), (0, Op.jsx)("span", {
+          className: gp ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, zp.o)(ap, op)
+        })]
+      })
     }
   },
-  42115: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => px,
-      d: () => hx,
-      f: () => Px,
-      g: () => Tx,
-      j: () => Yx
+  43388: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Dp
     });
-    var Kx = Hx(7155),
-      rx = Hx(40052);
-    const vx = new Map,
-      Bx = new Set,
-      ox = new Set;
-    let fx = 0,
-      cx = 0;
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(1521),
+      Op = gp(1620);
 
-    function Tx(xx, Ex) {
-      let Hx = vx.get(xx);
-      return Hx || (Hx = new Set, vx.set(xx, Hx)), Hx.add(Ex), () => {
-        Hx.delete(Ex)
-      }
-    }
-
-    function px() {
-      return 0 !== fx
-    }
-
-    function hx(xx) {
-      return Bx.add(xx), () => {
-        Bx.delete(xx)
-      }
-    }
-
-    function Px(xx) {
-      return ox.add(xx), () => {
-        ox.delete(xx)
-      }
-    }
-    const Zx = "A raw message listener threw";
-
-    function jx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx;
-      for (const Kx of Ex) try {
-        Kx()
-      } catch (Hx) {
-        xx ? (0, rx.k)(Hx, Zx) : console.error(Zx, Hx)
-      }
-    }
-    const Yx = {
-      fire: function(xx) {
-        if ("connection" === xx.type) {
-          const Ex = xx.phase === Kx.G.Activated && xx.conn !== fx && xx.conn > cx,
-            Hx = (xx.phase === Kx.G.Left || xx.phase === Kx.G.Closed) && xx.conn === fx;
-          return void(Ex || Hx ? (fx = Ex ? xx.conn : 0, jx(!0)) : xx.phase === Kx.G.Resumed && 0 !== fx && xx.conn > cx && (fx = xx.conn, jx(!0, ox)))
-        }
-        const Ex = vx.get(xx.TT);
-        if (Ex && xx.conn === fx && 0 !== fx)
-          for (const Kx of Ex) try {
-            Kx(xx)
-          } catch (Hx) {
-            (0, rx.k)(Hx, Zx)
-          }
-      },
-      close: function(xx) {
-        cx = Math.max(cx, xx, fx), 0 !== fx && (fx = 0, jx(!1))
-      }
+    function Dp(pp) {
+      let {
+        value: op,
+        target: gp,
+        compact: Zp = !1
+      } = pp;
+      const {
+        t: Dp,
+        selectedLanguage: ap
+      } = (0, zp.D)(), Bp = Dp("achievements:progress", {
+        value: op.toLocaleString(ap.code),
+        target: gp.toLocaleString(ap.code)
+      });
+      return (0, Op.jsxs)("div", {
+        className: Tp()("AchievementProgress", {
+          Compact: Zp
+        }),
+        children: [(0, Op.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": gp,
+          "aria-valuenow": op,
+          "aria-valuetext": Bp,
+          children: (0, Op.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*op/gp)}%`
+            }
+          })
+        }), (0, Op.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: Bp
+        })]
+      })
     }
   },
-  42108: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx,
-      f: () => Tx
+  43396: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Bp
     });
-    const Kx = new TextDecoder;
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(1521),
+      Op = gp(1875),
+      Dp = gp(41077),
+      ap = gp(1620);
 
-    function rx(xx) {
-      const Ex = new vx(xx),
-        Hx = Ex.value();
-      if (Ex.at !== xx.length) throw new Error(`msgpack: ${xx.length-Ex.at} bytes after the value`);
-      return Hx
-    }
-    class vx {
-      constructor(xx) {
-        this.bytes = xx, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(xx.buffer, xx.byteOffset, xx.byteLength)
-      }
-      value() {
-        const xx = this.u8();
-        if (xx <= 127) return xx;
-        if (xx >= 224) return xx - 256;
-        if (xx >= 128 && xx <= 143) return this.map(15 & xx);
-        if (xx >= 144 && xx <= 159) return this.array(15 & xx);
-        if (xx >= 160 && xx <= 191) return this.str(31 & xx);
-        switch (xx) {
-          case 192:
-            return null;
-          case 194:
-            return !1;
-          case 195:
-            return !0;
-          case 196:
-            return this.bin(this.u8());
-          case 197:
-            return this.bin(this.u16());
-          case 198:
-            return this.bin(this.u32());
-          case 199:
-            return this.ext(this.u8());
-          case 200:
-            return this.ext(this.u16());
-          case 201:
-            return this.ext(this.u32());
-          case 202:
-            return this.view.getFloat32(this.take(4), !1);
-          case 203:
-            return this.view.getFloat64(this.take(8), !1);
-          case 204:
-            return this.u8();
-          case 205:
-            return this.u16();
-          case 206:
-            return this.u32();
-          case 207:
-            return this.int64(!1);
-          case 208:
-            return this.view.getInt8(this.take(1));
-          case 209:
-            return this.view.getInt16(this.take(2), !1);
-          case 210:
-            return this.view.getInt32(this.take(4), !1);
-          case 211:
-            return this.int64(!0);
-          case 212:
-            return this.ext(1);
-          case 213:
-            return this.ext(2);
-          case 214:
-            return this.ext(4);
-          case 215:
-            return this.ext(8);
-          case 216:
-            return this.ext(16);
-          case 217:
-            return this.str(this.u8());
-          case 218:
-            return this.str(this.u16());
-          case 219:
-            return this.str(this.u32());
-          case 220:
-            return this.array(this.u16());
-          case 221:
-            return this.array(this.u32());
-          case 222:
-            return this.map(this.u16());
-          case 223:
-            return this.map(this.u32());
-          default:
-            throw new Error(`msgpack: unknown byte 0x${xx.toString(16)} at ${this.at-1}`)
-        }
-      }
-      take(xx) {
-        const Ex = this.at;
-        if (Ex + xx > this.bytes.length) throw new Error(`msgpack: ${xx} bytes past the end at ${Ex}`);
-        return this.at = Ex + xx, Ex
-      }
-      u8() {
-        return this.view.getUint8(this.take(1))
-      }
-      u16() {
-        return this.view.getUint16(this.take(2), !1)
-      }
-      u32() {
-        return this.view.getUint32(this.take(4), !1)
-      }
-      int64(xx) {
-        const Ex = this.take(8);
-        return xx ? this.view.getBigInt64(Ex, !1) : this.view.getBigUint64(Ex, !1)
-      }
-      str(xx) {
-        const Ex = this.take(xx),
-          Hx = this.bytes;
-        if (xx < 16) {
-          let rx = "";
-          for (let vx = Ex; vx < Ex + xx; vx++) {
-            const Bx = Hx[vx];
-            if (Bx >= 128) return Kx.decode(Hx.subarray(Ex, Ex + xx));
-            rx += String.fromCharCode(Bx)
-          }
-          return rx
-        }
-        return Kx.decode(Hx.subarray(Ex, Ex + xx))
-      }
-      bin(xx) {
-        const Ex = this.take(xx);
-        return this.bytes.subarray(Ex, Ex + xx)
-      }
-      enter() {
-        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
-      }
-      array(xx) {
-        this.enter();
-        const Ex = [];
-        for (let Hx = 0; Hx < xx; Hx++) Ex.push(this.value());
-        return this.depth--, Ex
-      }
-      map(xx) {
-        this.enter();
-        const Ex = {};
-        for (let Hx = 0; Hx < xx; Hx++) {
-          const xx = this.value(),
-            Hx = this.value();
-          Ex["__proto__" === xx ? "__proto_" : String(xx)] = Hx
-        }
-        return this.depth--, Ex
-      }
-      ext(xx) {
-        const Ex = this.view.getInt8(this.take(1)),
-          Hx = this.take(xx);
-        if (0 !== Ex) {
-          if (-1 === Ex) {
-            if (1 === xx) return new Date(NaN);
-            if (4 === xx) return new Date(1e3 * this.view.getUint32(Hx, !1));
-            if (8 === xx) {
-              const xx = this.view.getUint32(Hx, !1),
-                Ex = xx >>> 2,
-                Kx = 4294967296 * (3 & xx) + this.view.getUint32(Hx + 4, !1);
-              return new Date(1e3 * Kx + Ex / 1e6)
-            }
-            if (12 === xx) {
-              const xx = this.view.getUint32(Hx, !1),
-                Ex = 4294967296 * this.view.getInt32(Hx + 4, !1) + this.view.getUint32(Hx + 8, !1);
-              return new Date(1e3 * Ex + xx / 1e6)
-            }
-          }
-          throw new Error(`msgpack: ext type ${Ex} of ${xx} bytes`)
-        }
-      }
-    }
-    const Bx = new TextEncoder,
-      ox = -(2n ** 63n),
-      fx = 2n ** 63n - 1n,
-      cx = 2n ** 64n - 1n;
-
-    function Tx(xx) {
-      const Ex = new px;
-      return Ex.value(xx, 0), Ex.bytes()
-    }
-    class px {
-      constructor() {
-        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
-      }
-      bytes() {
-        return this.buf.subarray(0, this.at)
-      }
-      value(xx, Ex) {
-        if (Ex > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof xx) {
-          case "undefined":
-            return this.u8(212), this.u8(0), void this.u8(0);
-          case "boolean":
-            return void this.u8(xx ? 195 : 194);
-          case "number":
-            return void this.number(xx);
-          case "bigint":
-            return void this.bigint(xx);
-          case "string":
-            return void this.string(xx);
-          case "object":
-            if (null === xx) this.u8(192);
-            else if (xx instanceof Uint8Array) this.head(xx.length, 196, -1, 197, 198), this.room(xx.length), this.buf.set(xx, this.at), this.at += xx.length;
-            else if (Array.isArray(xx)) {
-              this.head(xx.length, 220, 144, 220, 221);
-              for (const Hx of xx) this.value(Hx, Ex + 1)
-            } else {
-              var Hx, Kx;
-              if (Object.getPrototypeOf(xx) !== Object.prototype && null !== Object.getPrototypeOf(xx)) throw new Error(`msgpack: can't encode a ${null!==(Hx=null===(Kx=xx.constructor)||void 0===Kx?void 0:Kx.name)&&void 0!==Hx?Hx:"object"}`);
-              {
-                const Hx = Object.keys(xx);
-                this.head(Hx.length, 222, 128, 222, 223);
-                for (const Kx of Hx) this.string(Kx), this.value(xx[Kx], Ex + 1)
-              }
-            }
-            return;
-          default:
-            throw new Error("msgpack: can't encode a " + typeof xx)
-        }
-      }
-      number(xx) {
-        Number.isInteger(xx) && xx >= -2147483648 && xx <= 4294967295 ? xx >= 0 ? xx < 128 ? this.u8(xx) : xx < 256 ? (this.u8(204), this.u8(xx)) : xx < 65536 ? (this.u8(205), this.u16(xx)) : (this.u8(206), this.u32(xx)) : xx >= -32 ? this.u8(xx + 256) : xx >= -128 ? (this.u8(208), this.u8(xx + 256)) : xx >= -32768 ? (this.u8(209), this.u16(xx + 65536)) : (this.u8(210), this.u32(xx >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, xx, !1), this.at += 8)
-      }
-      bigint(xx) {
-        const Ex = xx >= ox && xx <= fx;
-        if (!Ex && (xx < 0n || xx > cx)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(Ex ? 211 : 207), this.room(8), Ex ? this.view.setBigInt64(this.at, xx, !1) : this.view.setBigUint64(this.at, xx, !1), this.at += 8
-      }
-      string(xx) {
-        const Ex = Bx.encode(xx);
-        this.head(Ex.length, 217, 160, 218, 219), this.room(Ex.length), this.buf.set(Ex, this.at), this.at += Ex.length
-      }
-      head(xx, Ex, Hx, Kx, rx) {
-        Hx >= 0 && xx < (160 === Hx ? 32 : 16) ? this.u8(Hx | xx) : Ex !== Kx && xx < 256 ? (this.u8(Ex), this.u8(xx)) : xx < 65536 ? (this.u8(Kx), this.u16(xx)) : (this.u8(rx), this.u32(xx))
-      }
-      room(xx) {
-        if (this.at + xx <= this.buf.length) return;
-        let Ex = 2 * this.buf.length;
-        for (; Ex < this.at + xx;) Ex *= 2;
-        const Hx = new Uint8Array(Ex);
-        Hx.set(this.buf.subarray(0, this.at)), this.buf = Hx, this.view = new DataView(Hx.buffer)
-      }
-      u8(xx) {
-        this.room(1), this.buf[this.at++] = xx
-      }
-      u16(xx) {
-        this.room(2), this.view.setUint16(this.at, xx, !1), this.at += 2
-      }
-      u32(xx) {
-        this.room(4), this.view.setUint32(this.at, xx, !1), this.at += 4
-      }
+    function Bp(pp) {
+      let {
+        rarity: op,
+        className: gp
+      } = pp;
+      const {
+        t: Zp,
+        selectedLanguage: Bp
+      } = (0, zp.D)();
+      return (0, ap.jsxs)("span", {
+        className: Tp()("AchievementRarityLabel", `AchievementRarity-${op.tier}`, gp),
+        children: [(0, ap.jsx)(Op.e, {
+          name: "gem"
+        }), (0, Dp.t)(Zp, Bp.code, op)]
+      })
     }
   },
-  42110: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
+  43339: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => jp,
+      d: () => lp,
+      f: () => ip,
+      i: () => Dp,
+      k: () => bp,
+      l: () => Up,
+      o: () => rp,
+      r: () => Cp,
+      s: () => Bp,
+      w: () => qp,
+      x: () => Ip
     });
-    var Kx = Hx(42100);
-    const rx = new TextDecoder("utf-8", {
-      ignoreBOM: !0
-    });
-    class vx {
-      constructor(xx) {
-        this.buf = xx, this.at = 0, this.view = null
-      }
-      bool() {
-        return 0 !== this.u8()
-      }
-      long() {
-        let xx = this.u8(),
-          Ex = 127 & xx,
-          Hx = 128;
-        for (; 128 & xx;) {
-          if (Hx > 2 ** 63) throw new RangeError("avro: varint too long");
-          xx = this.u8(), Ex += (127 & xx) * Hx, Hx *= 128
-        }
-        return Ex % 2 === 1 ? -(Ex + 1) / 2 : Ex / 2
-      }
-      float() {
-        const xx = this.take(4);
-        return this.floats().getFloat32(xx, !0)
-      }
-      double() {
-        const xx = this.take(8);
-        return this.floats().getFloat64(xx, !0)
-      }
-      str() {
-        const xx = this.size(),
-          Ex = this.take(xx),
-          Hx = Ex + xx;
-        if (xx <= 32) {
-          let xx = "";
-          for (let Kx = Ex; Kx < Hx; Kx++) {
-            const vx = this.buf[Kx];
-            if (vx >= 128) return rx.decode(this.buf.subarray(Ex, Hx));
-            xx += String.fromCharCode(vx)
-          }
-          return xx
-        }
-        return rx.decode(this.buf.subarray(Ex, Hx))
-      }
-      bytes() {
-        return this.fixed(this.size())
-      }
-      fixed(xx) {
-        const Ex = this.take(xx);
-        return this.buf.slice(Ex, Ex + xx)
-      }
-      index(xx) {
-        const Ex = this.long();
-        if (!(Ex >= 0 && Ex < xx)) throw new RangeError(`avro: index ${Ex} of ${xx}`);
-        return Ex
-      }
-      np(xx) {
-        const Ex = [];
-        for (let Hx = this.long(); 0 !== Hx; Hx = this.long()) {
-          Hx = this.block(Hx);
-          for (let Kx = 0; Kx < Hx; Kx++) Ex.push(xx(this))
-        }
-        return Ex
-      }
-      map(xx) {
-        const Ex = {};
-        for (let Hx = this.long(); 0 !== Hx; Hx = this.long()) {
-          Hx = this.block(Hx);
-          for (let Kx = 0; Kx < Hx; Kx++) {
-            Ex[this.str()] = xx(this)
-          }
-        }
-        return Ex
-      }
-      end() {
-        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
-      }
-      block(xx) {
-        let Ex = xx;
-        if (Ex < 0 && (Ex = -Ex, this.long()), Ex > this.buf.length - this.at) throw new RangeError(`avro: block of ${Ex} items in ${this.buf.length-this.at} bytes`);
-        return Ex
-      }
-      floats() {
-        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
-      }
-      size() {
-        const xx = this.long();
-        if (xx < 0) throw new RangeError(`avro: length ${xx}`);
-        return xx
-      }
-      u8() {
-        const xx = this.buf[this.at];
-        if (void 0 === xx) throw new RangeError("avro: truncated");
-        return this.at++, xx
-      }
-      take(xx) {
-        const Ex = this.at;
-        if (xx > this.buf.length - Ex) throw new RangeError("avro: truncated");
-        return this.at = Ex + xx, Ex
-      }
-    }
+    var Zp = gp(4406),
+      Tp = gp(43295),
+      zp = gp(43343);
 
-    function Bx(xx, Ex) {
-      const Hx = new vx(Ex),
-        rx = (0, Kx.jb)(xx, Hx);
-      return Hx.end(), rx
-    }
-  },
-  42100: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      $: () => Zx,
-      D: () => nx,
-      E: () => rx,
-      G: () => ox,
-      K: () => Px,
-      N: () => bx,
-      Q: () => Ax,
-      U: () => Rx,
-      V: () => Tx,
-      Y: () => px,
-      _: () => Qx,
-      b: () => ax,
-      d: () => Yx,
-      db: () => Gx,
-      f: () => Sx,
-      fb: () => jx,
-      i: () => dx,
-      ib: () => fx,
-      jb: () => wx,
-      m: () => tx,
-      o: () => Kx,
-      r: () => vx,
-      s: () => ux,
-      u: () => hx,
-      x: () => cx,
-      z: () => Bx
-    });
-    const Kx = 2,
-      rx = 12,
-      vx = 27,
-      Bx = 40,
-      ox = 52,
-      fx = 59,
-      cx = 63,
-      Tx = 83,
-      px = 84,
-      hx = 89,
-      Px = 91,
-      Zx = 93,
-      jx = 94,
-      Yx = 95,
-      Sx = 97,
-      dx = 101,
-      Gx = 102,
-      ux = 73,
-      ax = 16,
-      Rx = 86,
-      tx = 60,
-      Ax = 17,
-      bx = 56,
-      Qx = 100,
-      nx = 81;
-
-    function wx(xx, Ex) {
-      switch (xx) {
-        case Kx:
-          return function(xx) {
-            return {
-              ux: ix(xx),
-              bx: xx.float(),
-              Qx: xx.long()
-            }
-          }(Ex);
-        case rx:
-          return function(xx) {
-            return {
-              aH: gx(xx),
-              RH: gx(xx)
-            }
-          }(Ex);
-        case vx:
-          return function(xx) {
-            return {
-              Vx: xx.bool(),
-              Ix: gx(xx)
-            }
-          }(Ex);
-        case Bx:
-          return Ex.str();
-        case ox:
-          return function(xx) {
-            return {
-              id: xx.long(),
-              zr: BE(xx)
-            }
-          }(Ex);
-        case fx:
-          return function(xx) {
-            return {
-              Mx: gx(xx),
-              Jx: fE(xx)
-            }
-          }(Ex);
-        case cx:
-          return Ex.str();
-        case Tx:
-        case px:
-          return Ex.long();
-        case hx:
-          return function(xx) {
-            return {
-              VH: xx.long(),
-              IH: xx.bool(),
-              lH: xx.float()
-            }
-          }(Ex);
-        case Px:
-          return Ex.long();
-        case Zx:
-          return function(xx) {
-            return {
-              kx: xx.bool(),
-              ox: pE(xx)
-            }
-          }(Ex);
-        case jx:
-          return function(xx) {
-            return {
-              id: xx.str(),
-              position: TE(xx),
-              AK: hE(xx),
-              style: kx(xx),
-              QK: xx.bool()
-            }
-          }(Ex);
-        case Yx:
-          return function(xx) {
-            return {
-              id: gx(xx)
-            }
-          }(Ex);
-        case Sx:
-          return function(xx) {
-            return {
-              KE: xx.long(),
-              rE: xx.str(),
-              vE: rE(xx),
-              oE: rE(xx),
-              fE: gx(xx),
-              cE: gx(xx),
-              TE: gx(xx),
-              pE: gx(xx),
-              hE: gx(xx),
-              PE: rE(xx),
-              ZE: rE(xx),
-              jE: gx(xx),
-              YE: gx(xx),
-              SE: gx(xx)
-            }
-          }(Ex);
-        case dx:
-          return Ex.str();
-        case Gx:
-          return Ex.long();
-        case ux:
-          return function(xx) {
-            return {
-              uK: xx.long(),
-              aK: xx.str(),
-              RK: xx.float()
-            }
-          }(Ex);
-        case ax:
-          return function(xx) {
-            return {
-              fH: xx.bool(),
-              cH: gx(xx),
-              TH: xx.str(),
-              pH: ZE(xx),
-              hH: ZE(xx),
-              PH: xx.bool(),
-              ZH: xx.long(),
-              jH: jE(xx)
-            }
-          }(Ex);
-        case Rx:
-          return function(xx) {
-            return {
-              tK: gx(xx)
-            }
-          }(Ex);
-        case tx:
-          return function(xx) {
-            return {
-              XE: xx.str(),
-              qE: xx.str(),
-              gE: YE(xx),
-              VE: xx.str(),
-              IE: Cx(xx),
-              lE: xx.float()
-            }
-          }(Ex);
-        case Ax:
-          return function(xx) {
-            return {
-              XE: xx.str(),
-              qE: xx.str(),
-              gE: YE(xx)
-            }
-          }(Ex);
-        case bx:
-          return function(xx) {
-            return xx.np(SE)
-          }(Ex);
-        case Qx:
-          return function(xx) {
-            return {
-              HH: GE(xx),
-              oH: ex(xx)
-            }
-          }(Ex);
-        case nx:
-          return function(xx) {
-            return {
-              DK: xx.bool(),
-              FK: gx(xx),
-              XK: aE(xx),
-              gK: lE(xx)
-            }
-          }(Ex);
-        default:
-          throw new Error(`no reader for to-client message ${xx}`)
-      }
-    }
-
-    function Dx(xx) {
+    function Op(pp) {
+      var op, gp;
+      const Zp = pp.filter((pp => null !== pp.unlockedAt)),
+        Tp = null !== (op = Zp.at(-1)) && void 0 !== op ? op : pp[0],
+        zp = null !== (gp = pp.slice(null === Tp.unlockedAt ? 0 : pp.indexOf(Tp) + 1).find((pp => null === pp.unlockedAt))) && void 0 !== gp ? gp : null,
+        Op = Zp.filter((pp => pp.toClaim));
       return {
-        entityName: xx.str()
+        key: pp[0].key,
+        tiers: pp,
+        face: Tp,
+        next: zp,
+        toClaim: Op
       }
     }
 
-    function Fx(xx) {
-      const Ex = xx.index(4);
-      return 0 === Ex ? xx.str() : 1 === Ex ? xx.long() : 2 === Ex ? xx.bool() : Dx(xx)
-    }
-
-    function Xx(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return xx.map(Fx)
-      }(xx)
-    }
-
-    function qx(xx) {
+    function Dp(pp) {
+      if (0 === pp.toClaim.length) return null;
+      const op = pp.toClaim.filter((pp => pp.claimableHere)),
+        gp = op.length > 0 ? op : pp.toClaim;
+      let Zp = 0;
+      for (const Tp of gp) Zp += Tp.xp;
       return {
-        translationKey: xx.str(),
-        params: Xx(xx)
+        keys: op.map((pp => pp.key)),
+        xp: Zp,
+        rewards: (0, Tp.f)(gp.map((pp => pp.reward))),
+        here: op.length > 0
       }
     }
 
-    function gx(xx) {
-      return 0 === xx.index(2) ? null : xx.str()
+    function ap(pp) {
+      let op = null;
+      for (const gp of pp.toClaim) gp.claimableHere && (null === op || gp.unlockedAt > op) && (op = gp.unlockedAt);
+      return op
     }
 
-    function Vx(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          color: gx(xx),
-          colour: gx(xx),
-          fontSize: gx(xx)
+    function Bp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return lp((0, zp.r)(pp, op, gp).filter((pp => !(0, Zp.mb)(pp.definition, gp))), (0, Zp.db)(op))
+    }
+
+    function Ip(pp, op) {
+      return (0, Zp.ib)(pp, op).length > 0
+    }
+
+    function lp(pp, op) {
+      const gp = new Map(pp.map((pp => [pp.id, pp]))),
+        Zp = new Map;
+      for (const zp of op) {
+        const pp = zp.ids.flatMap((pp => {
+          var op;
+          return null !== (op = gp.get(pp)) && void 0 !== op ? op : []
+        }));
+        for (const op of zp.ids) Zp.set(op, pp)
+      }
+      const Tp = [];
+      for (const zp of pp) {
+        const pp = Zp.get(zp.id);
+        pp ? pp[0] === zp && Tp.push(Op(pp)) : Tp.push(Op([zp]))
+      }
+      return Tp
+    }
+
+    function bp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const gp = pp.scopes.filter((pp => pp !== Zp.kb)),
+        Tp = pp => {
+          if (pp.scope === Zp.kb) return gp.length;
+          const op = gp.indexOf(pp.scope);
+          return -1 === op ? gp.length + 1 : op
+        };
+      return pp.shown.sets.filter((pp => Ip(pp, op))).sort(((pp, op) => Tp(pp) - Tp(op)))
+    }
+
+    function jp(pp, op) {
+      return pp.tiers.some((pp => pp.key === op))
+    }
+
+    function qp(pp, op) {
+      var gp;
+      return null !== (gp = pp.tiers.find((pp => pp.key === op))) && void 0 !== gp ? gp : pp.face
+    }
+
+    function Cp(pp, op) {
+      return pp.tiers.filter((pp => pp !== op))
+    }
+
+    function ip(pp, op) {
+      var gp;
+      return null !== (gp = pp.find((pp => jp(pp, op)))) && void 0 !== gp ? gp : null
+    }
+
+    function Up(pp) {
+      var op, gp;
+      let Zp = null;
+      for (const Op of pp) {
+        var Tp;
+        const {
+          next: pp
+        } = Op;
+        if (!pp || !(0, zp.w)(pp)) continue;
+        const op = null === (Tp = Zp) || void 0 === Tp ? void 0 : Tp.next;
+        (!op || (0, zp.g)(pp, op) < 0) && (Zp = Op)
+      }
+      return null !== (op = null === (gp = Zp) || void 0 === gp ? void 0 : gp.key) && void 0 !== op ? op : null
+    }
+
+    function rp(pp, op) {
+      var gp, Zp, Tp, Op, Dp;
+      let Bp = null;
+      for (const zp of op) {
+        const pp = ap(zp);
+        null !== pp && (null === Bp || pp > Bp.at) && (Bp = {
+          key: zp.key,
+          at: pp
+        })
+      }
+      if (Bp) return Bp.key;
+      const Ip = null === (gp = op[0]) || void 0 === gp ? void 0 : gp.face.scope,
+        lp = void 0 !== Ip && pp.scopes.includes(Ip) ? Up(op) : null;
+      if (null !== lp) return lp;
+      const bp = null !== (Zp = null !== (Tp = null !== (Op = op.find((pp => {
+        let {
+          next: op
+        } = pp;
+        return null !== op && (0, zp.w)(op)
+      }))) && void 0 !== Op ? Op : op.find((pp => {
+        let {
+          next: op
+        } = pp;
+        return null !== op && !op.hidden
+      }))) && void 0 !== Tp ? Tp : op.find((pp => {
+        let {
+          next: op
+        } = pp;
+        return null !== op
+      }))) && void 0 !== Zp ? Zp : op[0];
+      return null !== (Dp = null === bp || void 0 === bp ? void 0 : bp.key) && void 0 !== Dp ? Dp : null
+    }
+  },
+  43322: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => lp,
+      f: () => Bp,
+      j: () => jp
+    });
+    var Zp = gp(64),
+      Tp = gp(43290);
+
+    function zp(pp) {
+      let {
+        achRarities: op
+      } = pp;
+      return new Map(Object.entries(op).map((pp => {
+        let [op, {
+          achPercent: gp,
+          achTier: Zp
+        }] = pp;
+        return [op, {
+          percent: gp,
+          tier: Zp
+        }]
+      })))
+    }
+    var Op = gp(2011),
+      Dp = gp(1446),
+      ap = gp(18);
+
+    function Bp() {
+      const [pp, op] = (0, Zp.useState)((() => Tp.achievementClientState.getSnapshot()));
+      return (0, Zp.useEffect)((() => (op(Tp.achievementClientState.getSnapshot()), Tp.achievementClientState.subscribe((() => {
+        op(Tp.achievementClientState.getSnapshot())
+      })))), []), pp
+    }
+    const Ip = new class {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = pp, this.now = op, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(pp) {
+        return this.listeners.add(pp), () => {
+          this.listeners.delete(pp)
         }
-      }(xx)
-    }
-
-    function Ix(xx) {
-      return {
-        icon: xx.str(),
-        style: Vx(xx)
       }
-    }
+      load() {
+        const pp = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && pp - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = pp, this.fetchRarities().then((pp => {
+          this.mocked || this.set(zp(pp))
+        }), (pp => {
+          console.error("Failed to load achievement rarities", pp)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(pp) {
+        this.mocked = !0, this.set(zp(pp))
+      }
+      set(pp) {
+        this.rarities = pp;
+        for (const op of this.listeners) op()
+      }
+    }((async () => Op.d.makeSocialApiRequest("/social/get-achievement-rarity", await Dp.userContextManager.getCurrentUserContext())));
 
-    function lx(xx) {
-      const Ex = xx.index(3);
-      return 0 === Ex ? {
-        string: xx.str()
-      } : 1 === Ex ? {
-        styledEntityName: Dx(xx)
+    function lp() {
+      const [pp, op] = (0, Zp.useState)((() => Ip.get()));
+      return (0, Zp.useEffect)((() => (Ip.load(), op(Ip.get()), Ip.subscribe((() => {
+        op(Ip.get())
+      })))), []), pp
+    }
+    const bp = (0, Zp.createContext)(null);
+
+    function jp() {
+      const pp = (0, Zp.useContext)(bp),
+        {
+          gameState: op
+        } = (0, ap.m)(["gameState"]),
+        {
+          hasRecord: gp
+        } = Bp();
+      return null !== pp && void 0 !== pp ? pp : "inGame" === op && gp
+    }
+  },
+  43374: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => lp,
+      c: () => Cp,
+      g: () => Vp,
+      h: () => rp,
+      i: () => Up,
+      l: () => ip,
+      n: () => vp
+    });
+    var Zp = gp(64),
+      Tp = gp(4406),
+      zp = gp(43339),
+      Op = gp(41077),
+      Dp = gp(43343);
+    const ap = 6e4,
+      Bp = 60 * ap,
+      Ip = 24 * Bp;
+
+    function lp(pp, op) {
+      const gp = pp - op;
+      return gp <= 0 ? null : gp >= Ip ? {
+        unit: "days",
+        count: Math.floor(gp / Ip)
+      } : gp >= Bp ? {
+        unit: "hours",
+        count: Math.floor(gp / Bp)
       } : {
-        styledTranslatedText: qx(xx)
+        unit: "minutes",
+        count: Math.max(1, Math.floor(gp / ap))
       }
     }
 
-    function yx(xx) {
-      const Ex = xx.index(3);
-      return 0 === Ex ? null : 1 === Ex ? xx.str() : xx.long()
+    function bp(pp) {
+      let {
+        retiresAt: op
+      } = pp;
+      return void 0 === op ? null : Date.parse(op)
     }
 
-    function Ux(xx) {
-      return 0 === xx.index(2) ? null : xx.float()
+    function jp(pp) {
+      return pp.hidesCountdown ? null : bp(pp)
     }
 
-    function kx(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          color: gx(xx),
-          colour: gx(xx),
-          fontWeight: yx(xx),
-          fontStyle: gx(xx),
-          fontSize: gx(xx),
-          opacity: Ux(xx)
+    function qp(pp, op) {
+      return (0, Tp.mb)(pp, op) ? null : jp(pp)
+    }
+
+    function Cp(pp, op) {
+      let gp = null;
+      for (const Zp of pp.tiers) {
+        const pp = null === Zp.unlockedAt ? qp(Zp.definition, op) : null;
+        null !== pp && (null === gp || pp < gp) && (gp = pp)
+      }
+      return gp
+    }
+
+    function ip(pp) {
+      const op = Object.values(pp.achievements).map((pp => {
+        var op;
+        return null !== (op = jp(pp)) && void 0 !== op ? op : Number.NaN
+      }));
+      return op.length > 0 && !Number.isNaN(op[0]) && op.every((pp => pp === op[0])) ? op[0] : null
+    }
+
+    function Up(pp) {
+      if (void 0 === pp.retiresAt) return null;
+      const op = void 0 === pp.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(pp.addedAt);
+      return Math.max(op, Date.parse(pp.retiresAt) - Ip)
+    }
+
+    function rp(pp, op, gp, Zp) {
+      let {
+        definition: zp,
+        unlockedAt: Dp
+      } = gp;
+      const ap = null === Dp ? qp(zp, Zp) : null,
+        Bp = null === ap ? null : lp(ap, Zp);
+      if (null !== Bp) return (0, Op.p)(pp, op, Bp);
+      if (!(0, Tp.mb)(zp, Zp)) return null;
+      const Ip = Up(zp);
+      return null === Ip ? pp("achievements:limitedTime") : pp("achievements:limitedTimeOn", {
+        date: (0, Op.g)(op, Ip)
+      })
+    }
+
+    function dp(pp, op, gp) {
+      const Zp = Object.keys(op.achievements).filter((pp => (0, Tp.mb)(op.achievements[pp], gp))).map((gp => (0, Dp.n)(pp, op, gp))).filter((pp => null !== pp.unlockedAt)),
+        Op = Object.keys(op.counters).map((pp => ({
+          counter: pp,
+          ids: (0, Tp.P)(op, pp)
+        })));
+      return (0, zp.d)(Zp, Op)
+    }
+
+    function Vp(pp, op) {
+      const gp = [],
+        Zp = [];
+      for (const Tp of pp.shown.sets) {
+        const Op = dp(pp, Tp, op);
+        0 !== Op.length && ((0, zp.x)(Tp, op) ? gp.push(...Op) : Zp.push({
+          set: Tp,
+          badges: Op
+        }))
+      }
+      return gp.length > 0 ? [{
+        set: null,
+        badges: gp
+      }, ...Zp] : Zp
+    }
+
+    function vp(pp) {
+      const [op, gp] = (0, Zp.useState)(Date.now);
+      let zp = Number.POSITIVE_INFINITY;
+      for (const Zp of pp)
+        for (const pp of Object.values(Zp.achievements)) {
+          const gp = (0, Tp.mb)(pp, op) ? null : bp(pp);
+          zp = Math.min(zp, null !== gp && void 0 !== gp ? gp : Number.POSITIVE_INFINITY)
         }
-      }(xx)
-    }
-
-    function Mx(xx) {
-      return {
-        str: lx(xx),
-        style: kx(xx),
-        clickableUrl: gx(xx)
-      }
-    }
-
-    function Jx(xx) {
-      return xx.str()
-    }
-
-    function ex(xx) {
-      return xx.np(Jx)
-    }
-
-    function mx(xx) {
-      return 0 === xx.index(2) ? null : ex(xx)
-    }
-
-    function Lx(xx) {
-      return {
-        type: xx.str(),
-        progress: xx.float(),
-        width: gx(xx),
-        height: gx(xx),
-        colours: mx(xx),
-        backgroundColour: gx(xx)
-      }
-    }
-
-    function Ox(xx) {
-      return {
-        type: xx.str(),
-        action: xx.str(),
-        style: kx(xx)
-      }
-    }
-
-    function Wx(xx) {
-      const Ex = xx.index(7);
-      return 0 === Ex ? {
-        string: xx.str()
-      } : 1 === Ex ? {
-        entityName: Dx(xx)
-      } : 2 === Ex ? {
-        translatedText: qx(xx)
-      } : 3 === Ex ? {
-        styledIcon: Ix(xx)
-      } : 4 === Ex ? {
-        Rx: Mx(xx)
-      } : 5 === Ex ? {
-        styledProgressBar: Lx(xx)
-      } : {
-        styledKeyBinding: Ox(xx)
-      }
-    }
-
-    function ix(xx) {
-      return xx.np(Wx)
-    }
-    const zx = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
-
-    function Nx(xx) {
-      return zx[xx.index(5)]
-    }
-
-    function Cx(xx) {
-      return 0 === xx.index(2) ? null : xx.double()
-    }
-
-    function sx(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          xv: Cx(xx),
-          Ev: xx.double(),
-          Hv: xx.double(),
-          Kv: xx.bool(),
-          description: ix(xx),
-          rv: xx.str(),
-          scale: Cx(xx),
-          rotation: Cx(xx)
+      return (0, Zp.useEffect)((() => {
+        if (zp === Number.POSITIVE_INFINITY) return;
+        const pp = setTimeout((() => {
+          gp(Date.now())
+        }), Math.min(ap, zp - op));
+        return () => {
+          clearTimeout(pp)
         }
-      }(xx)
+      }), [op, zp]), op
+    }
+  },
+  43343: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => qp,
+      g: () => Rp,
+      j: () => Up,
+      n: () => jp,
+      o: () => ip,
+      r: () => dp,
+      u: () => Cp,
+      w: () => Sp,
+      y: () => Vp,
+      z: () => Ap
+    });
+    var Zp = gp(133),
+      Tp = gp(4406),
+      zp = gp(4400),
+      Op = gp(41060),
+      Dp = gp(43309),
+      ap = gp(41099),
+      Bp = gp(4390);
+    const Ip = new Map;
+
+    function lp(pp) {
+      let op = Ip.get(pp);
+      if (!op) {
+        op = new Map;
+        for (const gp of (0, Tp.db)(pp)) gp.ids.forEach(((pp, Zp) => {
+          op.set(pp, {
+            index: Zp + 1,
+            count: gp.ids.length
+          })
+        }));
+        Ip.set(pp, op)
+      }
+      return op
     }
 
-    function xE(xx) {
-      return 0 === xx.index(2) ? null : xx.bool()
+    function bp(pp, op) {
+      var gp;
+      const Zp = null === (gp = op.progress) || void 0 === gp ? void 0 : gp.counter;
+      return pp.scope === Tp.kb && void 0 !== Zp && Tp.E.includes(Zp)
     }
 
-    function EE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          Bv: xx.double(),
-          icon: xx.str(),
-          label: ix(xx),
-          ov: xx.bool(),
-          scale: Cx(xx),
-          rotation: Cx(xx),
-          fv: xE(xx)
+    function jp(pp, op, gp) {
+      var Dp, ap, Bp, Ip;
+      const jp = op.achievements[gp],
+        qp = (0, zp.h)(op.scope, gp),
+        Cp = Object.hasOwn(pp.unlocks, qp) ? pp.unlocks[qp] : null,
+        ip = null !== Cp && !Object.hasOwn(pp.claims, qp),
+        Up = null !== (Dp = null === (ap = jp.progress) || void 0 === ap ? void 0 : ap.target) && void 0 !== Dp ? Dp : 0,
+        rp = jp.progress && (0, zp.h)(op.scope, jp.progress.counter),
+        dp = rp && Object.hasOwn(pp.counters, rp) ? pp.counters[rp] : 0,
+        Vp = void 0 !== pp.otherPlayer,
+        vp = !Vp && null === Cp && void 0 !== jp.progress && Up > 1;
+      return {
+        key: qp,
+        scope: op.scope,
+        id: gp,
+        definition: jp,
+        difficulty: (0, Tp.M)(jp),
+        xp: (0, Tp.fb)(jp),
+        unlockedAt: Cp,
+        undated: Vp && null !== Cp,
+        toClaim: ip,
+        claimableHere: ip && Op.f.isClaimableIn(qp, pp.rewardScopes),
+        reward: Op.f.getReward(qp),
+        progress: vp ? {
+          value: Math.min(dp, Up),
+          target: Up
+        } : null,
+        tier: null !== (Bp = lp(op).get(gp)) && void 0 !== Bp ? Bp : null,
+        hidden: null === Cp && !0 === jp.secret,
+        meta: bp(op, jp),
+        progressLimit: (0, Tp.T)(op, jp),
+        companion: null === Cp ? null : null !== (Ip = (0, Zp.b)(pp.companions, qp)) && void 0 !== Ip ? Ip : null,
+        countsIn: (0, Tp.K)(op, gp),
+        countsInMaxPerMinute: (0, Tp.U)(op, jp)
+      }
+    }
+
+    function qp(pp, op, gp) {
+      var Tp, zp;
+      const Bp = (0, Zp.i)();
+      for (const Zp of op.achUnlocked) Bp[Zp] = 0;
+      return {
+        hasRecord: !0,
+        releasedScopes: gp,
+        shown: (0, Dp.c)(Op.f, gp).shown,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: Bp,
+        claims: Bp,
+        counters: (0, Zp.i)(),
+        xp: null !== (Tp = pp.achXp) && void 0 !== Tp ? Tp : 0,
+        level: (0, ap.g)(null !== (zp = pp.achXp) && void 0 !== zp ? zp : 0),
+        unclaimed: [],
+        claimable: [],
+        showcase: pp.achShowcase,
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, Zp.i)(),
+        otherPlayer: {
+          secrets: op.achSecrets
         }
-      }(xx)
+      }
     }
 
-    function HE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          xv: Cx(xx),
-          Tv: xx.double(),
-          pv: xx.double(),
-          hv: xx.double(),
-          gravity: xx.double(),
-          Pv: xx.double(),
-          Zv: xx.double(),
-          jv: xx.double(),
-          Kv: xx.bool(),
-          description: ix(xx),
-          icon: gx(xx)
+    function Cp(pp, op) {
+      var gp, Tp, zp;
+      return null !== (gp = (0, Zp.b)(null !== (Tp = null === (zp = pp.otherPlayer) || void 0 === zp ? void 0 : zp.secrets) && void 0 !== Tp ? Tp : {}, op)) && void 0 !== gp ? gp : 0
+    }
+
+    function ip(pp) {
+      const op = new Map;
+      for (const {
+          definition: Zp
         }
-      }(xx)
-    }
-
-    function KE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          speed: xx.double(),
-          Sv: xx.double(),
-          label: ix(xx),
-          icon: gx(xx),
-          scale: Cx(xx),
-          rotation: Cx(xx)
-        }
-      }(xx)
-    }
-
-    function rE(xx) {
-      return 0 === xx.index(2) ? null : xx.long()
-    }
-
-    function vE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          Gv: xx.long(),
-          uv: xx.double(),
-          av: xx.double(),
-          Rv: rE(xx),
-          label: ix(xx),
-          icon: gx(xx)
-        }
-      }(xx)
-    }
-
-    function BE(xx) {
-      return {
-        type: Nx(xx),
-        progressBar: sx(xx),
-        timedClick: EE(xx),
-        gravityBar: HE(xx),
-        precisionBar: KE(xx),
-        rhythmClick: vE(xx)
+        of pp) {
+        var gp;
+        if (Zp.hint) op.set(Zp.hint, (null !== (gp = op.get(Zp.hint)) && void 0 !== gp ? gp : 0) + 1)
       }
-    }
-    const oE = ["playerGone", "rateLimited"];
-
-    function fE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return oE[xx.index(2)]
-      }(xx)
+      return [...op]
     }
 
-    function cE(xx) {
-      return xx.float()
+    function Up(pp, op) {
+      const gp = (0, zp.o)(op),
+        Zp = gp && pp.shown.getAchievementSet(gp.scope);
+      return Zp && Object.hasOwn(Zp.achievements, gp.name) ? jp(pp, Zp, gp.name) : null
     }
 
-    function TE(xx) {
-      return xx.np(cE)
+    function rp(pp, op) {
+      return (0, Bp.h)(op) || Object.hasOwn(pp.unlocks, op)
     }
 
-    function pE(xx) {
-      return 0 === xx.index(2) ? null : TE(xx)
+    function dp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(op.achievements).map((gp => jp(pp, op, gp))).filter((op => rp(pp, op.key) && (!(0, Tp.mb)(op.definition, gp) || null !== op.unlockedAt)))
     }
 
-    function hE(xx) {
-      return 0 === xx.index(2) ? null : ix(xx)
-    }
-
-    function PE(xx) {
-      return xx.long()
-    }
-
-    function ZE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return xx.np(PE)
-      }(xx)
-    }
-
-    function jE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          SH: xx.str(),
-          dH: xx.long()
-        }
-      }(xx)
-    }
-
-    function YE(xx) {
-      const Ex = xx.index(3);
-      return 0 === Ex ? null : 1 === Ex ? xx.str() : qx(xx)
-    }
-
-    function SE(xx) {
-      return {
-        QH: xx.str(),
-        nH: xx.str(),
-        wH: xx.str()
+    function Vp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        Zp = 0,
+        Op = 0,
+        Dp = 0;
+      const ap = [];
+      for (const Bp of (0, Tp.ib)(op, gp)) {
+        const gp = (0, zp.h)(op.scope, Bp);
+        if (!rp(pp, gp)) continue;
+        ap.push(Bp);
+        const Ip = (0, Tp.fb)(op.achievements[Bp]);
+        Dp += Ip, Object.hasOwn(pp.unlocks, gp) && (Zp++, Op += Object.hasOwn(pp.claims, gp) ? Ip : 0)
+      }
+      return Zp = Math.min(ap.length, Zp + Cp(pp, op.scope)), {
+        scope: op.scope,
+        unlocked: Zp,
+        total: ap.length,
+        toClaim: pp.unclaimed.filter((pp => {
+          const gp = (0, zp.o)(pp);
+          return (null === gp || void 0 === gp ? void 0 : gp.scope) === op.scope && ap.includes(gp.name)
+        })).length,
+        earnedXp: Op,
+        totalXp: Dp,
+        fraction: 0 === ap.length ? 0 : Zp / ap.length,
+        mastered: ap.length > 0 && Zp === ap.length
       }
     }
 
-    function dE(xx) {
-      return {
-        KH: xx.str(),
-        rH: gx(xx),
-        vH: gx(xx),
-        BH: ex(xx)
-      }
+    function vp(pp) {
+      return null === pp.progress ? 0 : pp.progress.value / pp.progress.target
     }
 
-    function GE(xx) {
-      return xx.np(dE)
+    function Sp(pp) {
+      return null === pp.unlockedAt && !pp.hidden && !(0, Tp.mb)(pp.definition) && null !== pp.progress && pp.progress.value > 0
     }
 
-    function uE(xx) {
-      return {
-        qK: xx.str(),
-        x: xx.long(),
-        y: xx.long(),
-        z: xx.long()
-      }
+    function Rp(pp, op) {
+      return vp(op) - vp(pp) || pp.xp - op.xp
+    }
+    const Fp = [
+      [10, "X"],
+      [9, "IX"],
+      [5, "V"],
+      [4, "IV"],
+      [1, "I"]
+    ];
+
+    function Ap(pp) {
+      let op = pp,
+        gp = "";
+      for (const [Zp, Tp] of Fp)
+        for (; op >= Zp;) gp += Tp, op -= Zp;
+      return gp
+    }
+  },
+  41660: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp,
+      f: () => Zp,
+      i: () => Dp
+    });
+    const Zp = "Plugin|Achievements",
+      Tp = 8,
+      zp = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function Op(pp) {
+      return "object" === typeof pp && null !== pp && !Array.isArray(pp)
     }
 
-    function aE(xx) {
-      return xx.np(uE)
+    function Dp(pp) {
+      return Op(pp) && zp.includes(pp.achKind) ? pp : (console.warn("Ignored a malformed achievements message"), null)
     }
-
-    function RE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          Kr: xx.float(),
-          rr: xx.long(),
-          vr: xx.long()
-        }
-      }(xx)
-    }
-
-    function tE(xx) {
-      return {
-        blockName: xx.str(),
-        WK: xx.bool(),
-        iK: xx.bool(),
-        zK: xx.bool(),
-        NK: xx.float(),
-        CK: xx.float(),
-        sK: xx.long(),
-        Er: RE(xx)
-      }
-    }
-
-    function AE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return xx.np(tE)
-      }(xx)
-    }
-
-    function bE(xx) {
-      return {
-        eK: xx.str(),
-        mK: AE(xx)
-      }
-    }
-
-    function QE(xx) {
-      return {
-        blockName: xx.str(),
-        frequency: xx.float()
-      }
-    }
-
-    function nE(xx) {
-      return xx.np(QE)
-    }
-
-    function wE(xx) {
-      return {
-        Tr: xx.str(),
-        pr: xx.str(),
-        frequency: xx.float(),
-        hr: nE(xx)
-      }
-    }
-
-    function DE(xx) {
-      return xx.np(wE)
-    }
-
-    function FE(xx) {
-      return {
-        blockName: xx.str(),
-        radius: xx.long(),
-        Yr: xx.long(),
-        lK: xx.long(),
-        yK: xx.long(),
-        Sr: xx.float()
-      }
-    }
-
-    function XE(xx) {
-      return xx.np(FE)
-    }
-
-    function qE(xx) {
-      return {
-        lK: xx.long(),
-        yK: xx.long(),
-        UK: xx.long(),
-        kK: xx.bool(),
-        MK: bE(xx),
-        Br: DE(xx),
-        Zr: XE(xx)
-      }
-    }
-
-    function gE(xx) {
-      return xx.np(qE)
-    }
-
-    function VE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          name: xx.str(),
-          ar: gx(xx)
-        }
-      }(xx)
-    }
-
-    function IE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          terrain: VE(xx),
-          Rr: XE(xx)
-        }
-      }(xx)
-    }
-
-    function lE(xx) {
-      return 0 === xx.index(2) ? null : function(xx) {
-        return {
-          layers: gE(xx),
-          dr: IE(xx)
-        }
-      }(xx)
-    }
-  }
+  },
+  43406: () => {}
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

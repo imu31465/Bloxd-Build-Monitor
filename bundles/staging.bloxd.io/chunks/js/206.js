@@ -1,1020 +1,1059 @@
 export const id = 206;
 export const ids = [206];
 export const modules = {
-  11679: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => gE
+  44578: (pp, op, gp) => {
+    var Zp = {
+      "./cape_cow_cream.png": 31051,
+      "./cape_cow_normal.png": 31057,
+      "./cape_creator_level1.png": 31064,
+      "./cape_creator_level2.png": 31073,
+      "./cape_creator_level3.png": 31082,
+      "./cape_gift.png": 31085,
+      "./cape_none.png": 31088,
+      "./cape_pig.png": 31093,
+      "./cape_sheep.png": 31102,
+      "./cape_super.png": 31111,
+      "./cape_super_inverted.png": 31117,
+      "./cape_youtuber.png": 31125
+    };
+
+    function Tp(pp) {
+      var op = zp(pp);
+      return gp(op)
+    }
+
+    function zp(pp) {
+      if (!gp.o(Zp, pp)) {
+        var op = new Error("Cannot find module '" + pp + "'");
+        throw op.code = "MODULE_NOT_FOUND", op
+      }
+      return Zp[pp]
+    }
+    Tp.keys = function() {
+      return Object.keys(Zp)
+    }, Tp.resolve = zp, pp.exports = Tp, Tp.id = 44578
+  },
+  44564: (pp, op, gp) => {
+    function Zp(pp) {
+      return void 0 === pp ? void 0 : [pp[0], pp[1], pp[2]]
+    }
+
+    function Tp(pp) {
+      const op = pp.particles;
+      return {
+        opts: {
+          texture: op.texture,
+          capacity: op.capacity,
+          minLifeTime: op.minLifeTime,
+          maxLifeTime: op.maxLifeTime,
+          minSize: op.minSize,
+          maxSize: op.maxSize,
+          minEmitPower: op.minEmitPower,
+          maxEmitPower: op.maxEmitPower,
+          emitRate: op.emitRate,
+          gravity: Zp(op.gravity),
+          dir1: Zp(op.dir1),
+          dir2: Zp(op.dir2),
+          colorGradients: op.colorGradients,
+          blendMode: op.blendMode
+        },
+        half: [op.width / 2, op.height / 2, op.depth / 2]
+      }
+    }
+    gp.d(op, {
+      c: () => Tp
+    })
+  },
+  44558: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Tp,
+      d: () => Zp
     });
-    var Kx = Hx(1857),
-      rx = Hx(25),
-      vx = Hx(6641),
-      Bx = Hx(76),
-      ox = Hx(1766);
-    var fx = Hx(2437),
-      cx = Hx(1845),
-      Tx = Hx(1662),
-      px = Hx(1391),
-      hx = Hx(11684),
-      Px = Hx(11689),
-      Zx = Hx(11695),
-      jx = Hx(2837),
-      Yx = Hx(727),
-      Sx = Hx(1331),
-      dx = Hx(1388),
-      Gx = Hx(30),
-      ux = Hx(1432),
-      ax = Hx(2185),
-      Rx = Hx(113),
-      tx = Hx(799),
-      Ax = Hx(2706),
-      bx = Hx(1632),
-      Qx = Hx(1755),
-      nx = Hx(5900),
-      wx = Hx(6402),
-      Dx = Hx(6252),
-      Fx = Hx(6164),
-      Xx = Hx(5686),
-      qx = Hx(2855),
-      gx = Hx(136),
-      Vx = Hx(11703),
-      Ix = Hx(139),
-      lx = Hx(450),
-      yx = Hx(742),
-      Ux = Hx(6191),
-      kx = Hx(444),
-      Mx = Hx(1834),
-      Jx = Hx(1667),
-      ex = Hx(11714),
-      mx = Hx(5529),
-      Lx = Hx(1482);
-
-    function Ox() {
-      (0, Bx.useEffect)((() => {
-        mx.h.skipPlayWait()
-      }), [])
-    }
-
-    function Wx(xx) {
-      let {
-        onApply: Ex,
-        onSkip: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, px.J)();
-      return Ox(), (0, Lx.jsx)(Jx.l, {
-        icon: "download",
-        title: "customTexturePack:downloadTitle",
-        subtitle: (0, Lx.jsxs)("div", {
-          className: "CustomTexturePackDownloaderSubtitleText",
-          children: [Kx("customTexturePack:downloadPrompt"), (0, Lx.jsx)("div", {
-            className: "CustomTexturePackDownloaderWarningText",
-            children: Kx("customTexturePack:authorWarning")
-          }), (0, Lx.jsx)("div", {
-            className: "CustomTexturePackDownloaderSecondaryText",
-            children: Kx("customTexturePack:existingPackSaved")
-          })]
-        }),
-        confirm: {
-          text: "general:apply",
-          onClick: Ex
+    const Zp = 130,
+      Tp = {
+        hat: {
+          hat_0_0: 141,
+          hat_0_1: 141,
+          hat_0_2: 141,
+          hat_0_3: 141,
+          hat_0_4: 141,
+          hat_0_5: 141,
+          hat_0_6: 141,
+          hat_13_0: 148,
+          hat_13_1: 148,
+          hat_13_2: 148,
+          hat_13_3: 148,
+          hat_13_4: 148,
+          hat_13_5: 148,
+          hat_13_6: 148,
+          hat_14_0: 170,
+          hat_14_1: 170,
+          hat_14_2: 170,
+          hat_14_3: 170,
+          hat_14_4: 170,
+          hat_14_5: 170,
+          hat_14_6: 170,
+          hat_15_0: 137,
+          hat_15_1: 137,
+          hat_15_2: 137,
+          hat_15_3: 137,
+          hat_15_4: 137,
+          hat_15_5: 137,
+          hat_15_6: 137,
+          hat_16_0: 138,
+          hat_16_1: 138,
+          hat_16_2: 138,
+          hat_16_3: 138,
+          hat_16_4: 138,
+          hat_16_5: 138,
+          hat_17_0: 164,
+          hat_17_1: 164,
+          hat_17_2: 164,
+          hat_17_3: 164,
+          hat_17_4: 164,
+          hat_18_0: 131,
+          hat_18_1: 131,
+          hat_18_2: 131,
+          hat_18_3: 131,
+          hat_18_4: 131,
+          hat_18_5: 131,
+          hat_19_0: 150,
+          hat_19_1: 150,
+          hat_19_2: 150,
+          hat_19_3: 150,
+          hat_19_4: 150,
+          hat_1_0: 133,
+          hat_1_1: 133,
+          hat_1_2: 133,
+          hat_1_3: 133,
+          hat_1_4: 133,
+          hat_1_5: 133,
+          hat_1_6: 133,
+          hat_20_0: 132,
+          hat_20_1: 132,
+          hat_20_2: 132,
+          hat_20_3: 132,
+          hat_20_4: 132,
+          hat_20_5: 132,
+          hat_22_0: 139,
+          hat_22_1: 139,
+          hat_22_2: 139,
+          hat_22_3: 139,
+          hat_22_4: 139,
+          hat_22_5: 139,
+          hat_22_6: 139,
+          hat_22_7: 139,
+          hat_23_0: 160,
+          hat_24_0: 136,
+          hat_24_1: 136,
+          hat_24_2: 136,
+          hat_25_0: 136,
+          hat_25_1: 136,
+          hat_25_2: 136,
+          hat_26_0: 147,
+          hat_27_0: 199,
+          hat_27_1: 199,
+          hat_27_2: 199,
+          hat_27_3: 199,
+          hat_27_4: 199,
+          hat_28_0: 161,
+          hat_28_1: 161,
+          hat_28_2: 161,
+          hat_29_0: 161,
+          hat_29_1: 161,
+          hat_29_2: 161,
+          hat_29_3: 161,
+          hat_2_0: 134,
+          hat_2_1: 134,
+          hat_2_2: 134,
+          hat_2_3: 134,
+          hat_2_4: 134,
+          hat_2_5: 134,
+          hat_2_6: 134,
+          hat_30_0: 172,
+          hat_30_1: 172,
+          hat_30_2: 172,
+          hat_31: 142,
+          hat_32: 154,
+          hat_33: 154,
+          hat_34: 153,
+          hat_35: 151,
+          hat_36: 170,
+          hat_37: 151,
+          hat_38: 168,
+          hat_39: 172,
+          hat_40: 141,
+          hat_41: 144,
+          hat_42: 162
         },
-        cancel: {
-          text: "customTexturePack:skip",
-          onClick: Hx
-        }
-      })
-    }
-
-    function ix(xx) {
-      let {
-        onRetry: Ex,
-        onSkip: Hx
-      } = xx;
-      return Ox(), (0, Lx.jsx)(Jx.l, {
-        icon: "face-worried",
-        title: "customTexturePack:errorTitle",
-        subtitle: "customTexturePack:checkFailed",
-        confirm: {
-          text: "general:tryAgain",
-          onClick: Ex
+        head: {
+          head_10_0: 139,
+          head_10_1: 139,
+          head_10_2: 139,
+          head_10_3: 139,
+          head_10_4: 139,
+          head_10_5: 139,
+          head_10_6: 139,
+          head_11_0: 156,
+          head_11_1: 156,
+          head_11_2: 156,
+          head_11_3: 156,
+          head_11_4: 156,
+          head_11_5: 156,
+          head_11_6: 156,
+          head_14_0: 141,
+          head_14_1: 141,
+          head_14_2: 141,
+          head_14_3: 141,
+          head_14_4: 141,
+          head_14_5: 141,
+          head_15_0: 137,
+          head_15_1: 137,
+          head_15_2: 137,
+          head_15_3: 137,
+          head_15_4: 137,
+          head_15_5: 137,
+          head_21_0: 131,
+          head_21_1: 131,
+          head_21_2: 131,
+          head_21_3: 131,
+          head_21_4: 131,
+          head_26: 137
         },
-        cancel: {
-          text: "customTexturePack:skip",
-          onClick: Hx
+        back: {
+          back_11: 135
         }
-      })
-    }
-    async function zx(xx, Ex) {
-      let Hx = !1;
-      const Kx = Tx.NotificationProvider.showCustomPopup({
-          body: Ex => xx((() => {
-            Hx = !0, Ex()
-          }), Ex),
-          disableExitButton: !0,
-          disablePressBackgroundToClose: !0
-        }),
-        rx = () => {
-          Kx.tearDownNotification()
-        };
-      return null === Ex || void 0 === Ex || Ex.addEventListener("abort", rx, {
-        once: !0
-      }), await Kx.getResult(), null === Ex || void 0 === Ex || Ex.removeEventListener("abort", rx), Hx && !(null !== Ex && void 0 !== Ex && Ex.aborted)
-    }
-
-    function Nx() {
-      return zx(((xx, Ex) => (0, Lx.jsx)(Wx, {
-        onApply: xx,
-        onSkip: Ex
-      })))
-    }
-    Nx.failed = (xx, Ex) => {
-      return (0, Mx.h)(Ex) ? Promise.resolve(!1) : zx(((xx, Ex) => (0, Lx.jsx)(ix, {
-        onRetry: xx,
-        onSkip: Ex
-      })), Hx);
-      var Hx
-    };
-    let Cx = {
-      wanted: !1
-    };
-    let sx = null;
-
-    function xE(xx) {
-      xx.setGamePackConfirm(Nx), sx = xx
-    }
-    var EE = Hx(1153),
-      HE = Hx(6181),
-      KE = Hx(6154),
-      rE = Hx(2252),
-      vE = Hx(11719),
-      BE = Hx(2225),
-      oE = Hx(11724),
-      fE = Hx(2782),
-      cE = Hx(11728),
-      TE = Hx(5961);
-    class pE extends Error {
+      }
+  },
+  44550: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => ap,
+      i: () => Ip,
+      l: () => Bp,
+      p: () => bp
+    });
+    var Zp = gp(133),
+      Tp = gp(3257),
+      zp = gp(44558);
+    const Op = {
+        hat: {
+          hat_0_0: 132,
+          hat_0_1: 132,
+          hat_0_2: 132,
+          hat_0_3: 132,
+          hat_0_4: 132,
+          hat_0_5: 132,
+          hat_0_6: 132,
+          hat_13_0: 147,
+          hat_13_1: 147,
+          hat_13_2: 147,
+          hat_13_3: 147,
+          hat_13_4: 147,
+          hat_13_5: 147,
+          hat_13_6: 147,
+          hat_14_0: 170,
+          hat_14_1: 170,
+          hat_14_2: 170,
+          hat_14_3: 170,
+          hat_14_4: 170,
+          hat_14_5: 170,
+          hat_14_6: 170,
+          hat_15_0: 135,
+          hat_15_1: 135,
+          hat_15_2: 135,
+          hat_15_3: 135,
+          hat_15_4: 135,
+          hat_15_5: 135,
+          hat_15_6: 135,
+          hat_17_0: 148,
+          hat_17_1: 148,
+          hat_17_2: 148,
+          hat_17_3: 148,
+          hat_17_4: 148,
+          hat_18_0: 131,
+          hat_18_1: 131,
+          hat_18_2: 131,
+          hat_18_3: 131,
+          hat_18_4: 131,
+          hat_18_5: 131,
+          hat_1_0: 133,
+          hat_1_1: 133,
+          hat_1_2: 133,
+          hat_1_3: 133,
+          hat_1_4: 133,
+          hat_1_5: 133,
+          hat_1_6: 133,
+          hat_20_0: 132,
+          hat_20_1: 132,
+          hat_20_2: 132,
+          hat_20_3: 132,
+          hat_20_4: 132,
+          hat_20_5: 132,
+          hat_22_0: 138,
+          hat_22_1: 138,
+          hat_22_2: 138,
+          hat_22_3: 138,
+          hat_22_4: 138,
+          hat_22_5: 138,
+          hat_22_6: 138,
+          hat_22_7: 138,
+          hat_24_0: 136,
+          hat_24_1: 136,
+          hat_24_2: 136,
+          hat_25_0: 136,
+          hat_25_1: 136,
+          hat_25_2: 136,
+          hat_26_0: 140,
+          hat_27_0: 183,
+          hat_27_1: 183,
+          hat_27_2: 183,
+          hat_27_3: 183,
+          hat_27_4: 183,
+          hat_28_0: 161,
+          hat_28_1: 161,
+          hat_28_2: 161,
+          hat_29_0: 155,
+          hat_29_1: 155,
+          hat_29_2: 155,
+          hat_29_3: 155,
+          hat_2_0: 133,
+          hat_2_1: 133,
+          hat_2_2: 133,
+          hat_2_3: 133,
+          hat_2_4: 133,
+          hat_2_5: 133,
+          hat_2_6: 133,
+          hat_30_0: 172,
+          hat_30_1: 172,
+          hat_30_2: 172,
+          hat_31: 132,
+          hat_32: 142,
+          hat_33: 147,
+          hat_34: 135,
+          hat_35: 151,
+          hat_36: 170,
+          hat_37: 150,
+          hat_38: 168,
+          hat_39: 164,
+          hat_41: 144,
+          hat_42: 162
+        },
+        head: {
+          head_11_0: 140,
+          head_11_1: 140,
+          head_11_2: 140,
+          head_11_3: 140,
+          head_11_4: 140,
+          head_11_5: 140,
+          head_11_6: 140,
+          head_15_0: 137,
+          head_15_1: 137,
+          head_15_2: 137,
+          head_15_3: 137,
+          head_15_4: 137,
+          head_15_5: 137,
+          head_21_0: 131,
+          head_21_1: 131,
+          head_21_2: 131,
+          head_21_3: 131,
+          head_21_4: 131
+        }
+      },
+      Dp = ["hat", "head"];
+    class ap {
       constructor() {
-        super("A later join started before matchmaking ahead could")
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = pp, this.pose = {
+          pos: [0, 0, 0],
+          yaw: 0,
+          mode: "flying",
+          seated: !1,
+          moving: !1,
+          clip: void 0
+        }, this.wC = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-    }
-    var hE = Hx(6714),
-      PE = Hx(11733),
-      ZE = Hx(1520),
-      jE = Hx(2177),
-      YE = Hx(11739),
-      SE = Hx(1118),
-      dE = Hx(11742),
-      GE = Hx(1830),
-      uE = Hx(1134),
-      aE = Hx(3095),
-      RE = Hx(917);
-
-    function tE() {
-      !(0, RE.i)("portrait_fov_v1") && (0, uE.l)() && ((0, RE.p)("portrait_fov_v1"), (0, aE.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, GE.flushClientAnalyticsEvents)())
-    }
-    var AE = Hx(1107);
-
-    function bE(xx, Ex, Hx) {
-      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Vx.i)();
-      const rx = (0, Vx.h)((0, gx.b)(xx, Ex), Kx);
-      return void 0 === Hx ? rx : (0, gx.o)(rx, Hx)
-    }
-
-    function QE() {
-      fx.gameBridge.send("setLookSensitivity", (0, dE.b)())
-    }
-    const nE = 45e3;
-
-    function wE(xx) {
-      return jx.c.setupDiscordLobby(xx, "classic").then((() => ({
-        next: "matchmake",
-        discordContext: xx
-      }))).catch((xx => (console.error("Failed to setup discord lobby", xx), {
-        next: "back"
-      })))
-    }
-
-    function DE(xx) {
-      switch (xx.next) {
-        case "joinWithContext":
-          return wE(xx.discordContext);
-        case "discordLogin":
-          return {
-            next: "discordLogin"
-          };
-        case "joinByName":
-          return {
-            next: "matchmake"
-          }
-      }
-    }
-
-    function FE(xx) {
-      if (null === xx || void 0 === xx || !xx.isError()) return !1;
-      const Ex = xx.asError();
-      return Ex.code === Yx.q.REQUEST_TO_MATCHMAKING && !(0, jE.c)(Ex.debugResult.error)
-    }
-
-    function XE(xx) {
-      return !0 === (null === xx || void 0 === xx ? void 0 : xx.isError()) && !0 === xx.asError().debugResult.serverWaitEnded
-    }
-    async function qE(xx, Ex, Hx, Kx) {
-      const Bx = (0, hE.K)(Ex);
-      async function ox(xx, Ex, Hx, ox) {
-        if (ox.aborted) return null;
-        null === rx.d.get("gameEntrySource") && (0, rx.i)("directPlayUrl"), (0, ex.loadWasmPlay)().catch((() => {})), rx.d.set({
-          gameState: "findingLobby"
-        }), Gx.l.ap("loadingScreenState", "loadingPage:findingLobby");
-        const cx = await Sx.userContextManager.getCurrentUserContext();
-        cx.markTrafficCodeWanted(), cx.playerHasRank("admin") || fx.gameBridge.send("setRequestedReview", null), fx.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: Ex,
-          discordContext: xx instanceof lx.h ? xx.getSerialisableParams() : null
-        });
-        const Tx = mx.h.playInputAt();
-        (0, rE.f)(null !== Tx && void 0 !== Tx ? Tx : performance.now()), Kx.fromTap = null !== Tx, Kx.mark("phase_join_started");
-        const px = await async function(xx, Ex, Hx, Kx, rx, Bx, ox) {
-          try {
-            await (0, AE.i)(vx.reqLibsLoadedPromise, nE, "Required libraries timed out")
-          } catch (fx) {
-            const xx = fx instanceof AE.e ? `Required libraries still loading after ${nE/1e3} s: ${(0,vx.requiredLibsPending)().join(", ")}` : fx.toString();
-            return ux.b.errorWithCode(xx, Yx.q.LOAD_REQUIRED_LIBS, {
-              error: fx,
-              severity: "medium"
-            })
-          }
-          return Gx.l.ap("matchmakeAndPlayStepCompleted", {
-            step: Yx.q.LOAD_REQUIRED_LIBS,
-            totalSubSteps: 1
-          }), ox.mark("phase_libs"), (0, vx.matchmakeAndPlayMaybeUnloaded)(xx, Ex, Hx, Kx, rx, Bx, ox)
-        }(xx, Ex, Hx, cx, ox, Bx, Kx), hx = px.isError() ? px.asError() : null;
-        if (ox.aborted) return hx && (0, oE.i)(px), fx.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), null;
-        if (null !== hx && void 0 !== hx && hx.debugResult.SK) return console.log("Join cancelled:", hx.message), null;
-        if (hx) return px;
+      step(pp) {
+        var op;
         const {
-          gameNameWithVariation: Px,
-          lobbyName: Zx
-        } = px.getValue();
-        return QE(), (0, ZE.W)().setGameViewShown(!0), cx.recordJoin(Px, Zx), (0, Ux.e)(Px), (0, bx.P)(), px
-      }
-      return Bx && (0, rx.i)("updateRejoin"), (0, fE.l)((async rx => {
-        Kx.mark("phase_prepared");
-        const vx = dx.m.waitOnCheckFromPlay();
-        try {
-          var cx;
-          let Kx = xx,
-            vx = await ox(Kx, Ex, Hx, rx);
-          for (let xx = 0; Bx && xx < hE.i; xx++) {
-            if (XE(vx)) {
-              if ("string" !== typeof Kx || !(0, kx.D)(Kx)) break;
-              xx = hE.i - 1, (0, PE.j)(rx)
-            }
-            if (!FE(vx) || !await (0, hE.M)((0, hE.m)(xx), rx)) break;
-            Kx = (0, hE.p)(Kx, xx + 1, "string" === typeof Kx && (0, kx.D)(Kx)), vx = await ox(Kx, Ex, Hx, rx)
-          }
-          return null !== (cx = vx) && void 0 !== cx && cx.isError() && (0, oE.i)(vx), vx
-        } catch (Tx) {
-          if ((0, BE.reportClientError)("matchmake_failed", Tx, "unexpected"), fx.gameBridge.send("leaveGame", {
-              reloadPath: rx.aborted ? null : "/"
-            }), rx.aborted) return null;
-          throw Tx
-        } finally {
-          vx()
+          feet: gp,
+          heading: Zp,
+          tuning: Tp
+        } = pp, zp = Math.min(Math.max(pp.dt, 0), .1), {
+          pose: Op,
+          wC: Dp,
+          target: ap
+        } = this;
+        if (this.started && zp > 0) {
+          const pp = Math.hypot(gp[0] - this.lastFeet[0], gp[1] - this.lastFeet[1], gp[2] - this.lastFeet[2]);
+          this.speed += (pp / zp - this.speed) * Math.min(zp / .15, 1)
         }
-      }), (async xx => {
-        var Hx;
-        if (Bx) return;
-        const Kx = (0, bx.H)();
-        null !== Kx && (await Kx, xx.aborted) || (null !== (Hx = Ix.d[Ex]) && void 0 !== Hx && Hx.playAdBeforeMatchmaking ? (mx.h.skipPlayWait(), await new Promise((xx => {
-          (0, bx.ib)((() => {
-            xx(!0)
-          }), "video_start")
-        }))) : (0, bx.ib)((() => {}), "video_start"))
+        this.lastFeet[0] = gp[0], this.lastFeet[1] = gp[1], this.lastFeet[2] = gp[2];
+        const Ip = this.speed > .3;
+        this.stillS = Ip ? 0 : this.stillS + zp;
+        const lp = this.stillS >= .6 && !this.tricking(Tp) ? "perched" : "flying";
+        "flying" === lp && "perched" === Op.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += zp, this.stepTrick(Tp, "flying" === lp && Ip && this.sinceTakeOffS >= .4, zp), Op.mode = lp, Op.moving = Ip;
+        const jp = Math.sin(Zp),
+          qp = Math.cos(Zp);
+        "perched" === lp ? (bp(ap, gp, Tp.perchOffset, jp, qp), ap[1] += pp.headTopY - gp[1]) : (bp(ap, gp, Tp.followOffset, jp, qp), ap[1] += Bp(Tp, pp.timeS));
+        const {
+          pos: Cp
+        } = Op, ip = Math.hypot(ap[0] - Cp[0], ap[1] - Cp[1], ap[2] - Cp[2]);
+        if (!this.started || ip > 8 || "perched" === lp && (this.perchLocked || ip < .05)) this.perchLocked = this.started && "perched" === lp, Cp[0] = ap[0], Cp[1] = ap[1], Cp[2] = ap[2], Dp[0] = Dp[1] = Dp[2] = 0;
+        else {
+          const pp = Tp.followStiffness;
+          for (let op = 0; op < 3; op++) Dp[op] += (pp * pp * (ap[op] - Cp[op]) - 2 * pp * Dp[op]) * zp, Cp[op] += Dp[op] * zp
+        }
+        const Up = Zp + Tp.yawOffset;
+        var rp;
+        return this.started ? Op.yaw += ((rp = Up - Op.yaw) - 2 * Math.PI * Math.round(rp / (2 * Math.PI))) * Math.min(8 * zp, 1) : Op.yaw = Up, this.started = !0, Op.seated = "perched" === lp && this.perchLocked, Op.clip = null === (op = Tp.clips) || void 0 === op ? void 0 : op[this.Ez(lp, Tp)], Op
+      }
+      reset() {
+        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
+      }
+      tricking(pp) {
+        return void 0 !== pp.trick && this.trickS < pp.trick.lengthS
+      }
+      stepTrick(pp, op, gp) {
+        var Zp;
+        this.trickS += gp;
+        const {
+          trick: Tp
+        } = pp;
+        Tp && void 0 !== (null === (Zp = pp.clips) || void 0 === Zp ? void 0 : Zp.trick) && op && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Tp)), this.untilTrickS -= gp, this.untilTrickS <= 0 && !this.tricking(pp) && (this.trickS = 0, this.untilTrickS = this.trickGap(Tp)))
+      }
+      trickGap(pp) {
+        let {
+          minGapS: op,
+          maxGapS: gp
+        } = pp;
+        return op + (gp - op) * this.random()
+      }
+      Ez(pp, op) {
+        return "perched" === pp ? this.perchLocked ? "perch" : "land" : this.tricking(op) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      }
+    }
+
+    function Bp(pp, op) {
+      return pp.bobAmplitude * Math.sin(2 * Math.PI * pp.bobHz * op)
+    }
+
+    function Ip(pp, op) {
+      let gp = zp.d;
+      for (const zp of Dp) {
+        const Dp = pp[zp];
+        if (void 0 === Dp) continue;
+        const ap = (0, Zp.b)(Op[zp], Dp);
+        void 0 !== ap && ap > gp && !lp((0, Zp.b)(Tp.d[zp], Dp), op) && (gp = ap)
+      }
+      return (gp - zp.d) / 64
+    }
+
+    function lp(pp, op) {
+      var gp;
+      const Zp = null !== (gp = null === pp || void 0 === pp ? void 0 : pp.attachments) && void 0 !== gp ? gp : [];
+      return Zp.length > 0 && Zp.every((pp => {
+        var gp, Zp;
+        return null !== (gp = null === (Zp = pp.hideOnArmourPartsEquip) || void 0 === Zp ? void 0 : Zp.some(op)) && void 0 !== gp && gp
       }))
     }
 
-    function gE() {
-      const {
-        t: xx
-      } = (0, px.J)(), Ex = (0, cx.useNavigatePreserveSearch)(), Hx = (0, Kx.r)(), jx = (0, Kx.w)(), dx = (0, Bx.useRef)({
-        t: xx,
-        navigate: Ex
-      });
-      dx.current = {
-        t: xx,
-        navigate: Ex
-      };
-      const gx = (0, Bx.useRef)("");
-      gx.current = Hx.pathname + Hx.search;
-      const {
-        gameState: lx,
-        clientEscMenuOptions: Ux
-      } = (0, rx.j)(["gameState", "clientEscMenuOptions"]), Mx = (0, Bx.useRef)(null), Jx = (0, Bx.useRef)(!1), Ox = (0, Bx.useRef)(!1), [Wx, ix] = (0, Bx.useState)(0);
-      (0, ox.g)(ZE.d, (() => {
-        Ox.current = !0, ix((xx => xx + 1))
-      })), (0, Bx.useEffect)((() => () => {
-        Gx.l.ap("leftPlayPage")
-      }), []), (0, fE.o)(), (0, fE.p)(), (0, Bx.useEffect)((() => {
-        let xx = !0;
-        return (0, ex.loadWasmPlay)().then((Ex => {
-          xx && xE(Ex)
-        })).catch((() => {})), () => {
-          var Ex;
-          xx = !1, Cx.wanted = !1, null === (Ex = sx) || void 0 === Ex || Ex.setGamePackConfirm(null), sx = null
-        }
-      }), []), (0, Bx.useEffect)((() => {
-        var xx, Ex, Kx, Bx;
-        const ox = Ox.current;
-        Ox.current = !1;
-        const {
-          t: px,
-          navigate: Qx
-        } = dx.current, nx = (0, EE.l)(jx, Hx.search);
-        if (jx.lobbyName && !new URLSearchParams(Hx.search).has("lobby")) return void Qx(bE(nx.gameNameWithVariation, nx.lobbyName, nx.review), {
-          replace: !0
-        });
-        let lx = Promise.resolve({
-          next: "matchmake"
-        });
-        const Ux = (0, EE.d)(Hx.pathname, nx.lobbyName, rx.d.get("discordContext"));
-        if (Hx.pathname === EE.b) {
-          if (null === Ux) return void Qx("/")
-        } else if (!nx.gameNameWithVariation || !(0, kx.B)(nx.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${nx.gameNameWithVariation}`), void Qx(-1);
-        const Wx = Mx.current;
-        if (!ox && null !== Wx && nx.gameNameWithVariation === Wx.gameNameWithVariation && nx.lobbyName === Wx.lobbyName) return;
-        if (fx.gameBridge.latest("connectedGame").replay) return void(0, fE.j)(null);
-        if ("releaseCountdown" === (null === (xx = (0, qx.g)(nx.gameNameWithVariation)) || void 0 === xx ? void 0 : xx.type)) return console.error(`Game hasn't been released yet: ${nx.gameNameWithVariation}`), void Qx(-1);
-        null !== Ux ? lx = wE(Ux) : (0, tx.isDiscordClient)() && (0, EE.g)(nx.lobbyName) && (lx = (0, EE.j)(nx.lobbyName, {
-          getActivitySdk: () => bx.bloxdSdkManager.discordActivity(),
-          getUserContext: () => Sx.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: HE.c
-        }).then(DE, (() => ({
-          next: "matchmake"
-        }))));
-        const ix = Jx.current;
-        Jx.current = !1, (0, bx.J)(), fx.gameBridge.send("setRequestedReview", null !== (Ex = nx.review) && void 0 !== Ex ? Ex : null), rx.d.set({
-          gameState: "loadingScreen"
-        });
-        const zx = function() {
-            Cx.wanted = !1;
-            const xx = {
-              wanted: !0
-            };
-            return Cx = xx, () => xx.wanted
-          }(),
-          Nx = new vE.d,
-          sx = nx.gameNameWithVariation,
-          BE = void 0 !== sx && (0, yx.l)(sx);
-        let oE = Promise.resolve();
-        if (sx) {
-          const xx = Promise.all([(0, ex.loadWasmPlay)(), Sx.userContextManager.getCurrentUserContext()]).then((xx => {
-            let [Ex, Hx] = xx;
-            if (Nx.mark("phase_pack_begin"), zx()) return (0, YE.e)(), xE(Ex), Ex.packForGame(sx, Hx, zx)
-          })).catch((xx => {
-            console.error("Failed to check for custom texture pack", xx)
-          })).then((() => {
-            Nx.mark("phase_pack")
-          }));
-          oE = xx;
-          const Ex = BE ? xx : (0, ex.loadWasmPlay)().catch((() => {})),
-            Hx = lx;
-          lx = Ex.then((() => Hx))
-        }(0, YE.h)(oE);
-        const hE = {
-          game: nx.gameNameWithVariation,
-          custom: BE,
-          lobbyName: null !== (Kx = nx.lobbyName) && void 0 !== Kx ? Kx : null,
-          direct: null !== nx.directJoinVmUrl && void 0 !== nx.directJoinVmUrl,
-          discord: null !== Ux || (0, EE.g)(nx.lobbyName),
-          adBeforeMatchmaking: void 0 !== sx && !0 === (null === (Bx = Ix.d[sx]) || void 0 === Bx ? void 0 : Bx.playAdBeforeMatchmaking),
-          afterAnother: null !== Mx.current || (0, fE.d)()
-        };
-        (0, cE.n)(null), (0, TE.d)();
-        const PE = void 0 === (ZE = hE).game || ZE.custom || ZE.direct || ZE.discord || ZE.adBeforeMatchmaking || ZE.afterAnother ? null : () => {
-          (0, rE.e)(function() {
-            var xx;
-            return null !== (xx = mx.h.playInputAt()) && void 0 !== xx ? xx : performance.now()
-          }()),
-          function(xx, Ex, Hx, Kx) {
-            const rx = (0, cE.j)();
-            vx.matchmakingLibrariesPromise.then((xx => {
-              xx.loadGameAheadOfCode(Ex, Kx)
-            })).catch((() => {})), (0, cE.n)({
-              key: (0, cE.h)(xx, Ex),
-              settled: Promise.all([vx.matchmakingLibrariesPromise, Sx.userContextManager.getCurrentUserContext()]).then((Kx => {
-                let [vx, Bx] = Kx;
-                if ((0, cE.j)() !== rx) throw new pE;
-                return Hx.mark("phase_ahead_sent"), vx.matchmakeForAhead(xx, Ex, Bx).then((xx => (Hx.markAnswer("ahead", xx), xx)))
-              })).catch((xx => ({
-                result: xx instanceof pE ? ux.b.errorWithCode(xx.message, Yx.q.REQUEST_TO_MATCHMAKING, {
-                  severity: "low",
-                  SK: !0
-                }) : ux.b.errorWithCode(String(xx), Yx.q.REQUEST_TO_MATCHMAKING, {
-                  error: xx,
-                  severity: "medium"
-                }),
-                at: performance.now()
-              })))
-            })
-          }(hE.lobbyName, hE.game, Nx, aE)
-        };
-        var ZE;
-        const SE = null !== Mx.current;
-        Mx.current = null, (0, fE.j)(null);
-        const dE = () => {
-          ix || fx.gameBridge.latest("connectedGame").review ? (0, cx.navigateToHomePage)() : (Jx.current = SE, Qx(-1))
-        };
-        let GE = !1;
-        const uE = Hx.pathname + Hx.search,
-          aE = () => !GE && gx.current === uE;
-        return (0, cE.d)(lx, PE, (xx => {
-          let {
-            next: Ex,
-            discordContext: Hx
-          } = xx;
-          aE() && (Nx.mark("phase_gate"), "matchmake" === Ex ? qE(null !== Hx && void 0 !== Hx ? Hx : nx.lobbyName, Hx ? "classic" : nx.gameNameWithVariation, nx.directJoinVmUrl, Nx).then((xx => {
-            if (null !== xx && aE())
-              if (xx.isError()) {
-                var Ex, Hx;
-                const Kx = xx.asError(),
-                  vx = null !== (Ex = Kx.debugResult.severity) && void 0 !== Ex ? Ex : "high";
-                if (Gx.l.ap("joinFailed", {
-                    step: null !== (Hx = Kx.code) && void 0 !== Hx ? Hx : null,
-                    severity: vx
-                  }), (0, jE.c)(Kx.debugResult.error)) return void jE.d.reload();
-                if (Kx.code === Yx.q.SHADER_PACK) return void(0, KE.b)(Kx.message, Qx);
-                const Bx = rx.d.get("gameEntrySource"),
-                  ox = (0, Vx.i)(),
-                  cx = Kx.code === Yx.q.INITIALISE_WEBGL ? (0, Dx.d)() : null,
-                  {
-                    error: jx
-                  } = Kx.debugResult;
-                let Sx;
-                if ((0, Zx.d)(px, Kx)) Sx = Promise.resolve(!1);
-                else if (null !== cx) Sx = (0, Dx.f)(cx);
-                else if (jx instanceof Xx.o) Sx = (0, Fx.h)(jx);
-                else {
-                  let xx;
-                  switch (vx) {
-                    case "low":
-                      xx = "face-diagonal-mouth";
-                      break;
-                    case "medium":
-                      xx = "face-worried";
-                      break;
-                    case "high":
-                      xx = "face-dizzy"
-                  }
-                  const Ex = jx instanceof AE.e;
-                  let Hx = (0, hx.d)(Kx.message);
-                  Ex ? Hx = px("general:gameFilesStalled") : Kx.debugResult.gameServerUnreachable ? Hx = px((0, Rx.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Px.f)(Kx.debugResult.joinFailure) && (Hx = px((0, Px.m)()));
-                  Sx = Tx.NotificationProvider.showPromptPopup({
-                    icon: xx,
-                    title: Yx.L[Kx.code],
-                    subtitle: (0, Lx.jsxs)(Lx.Fragment, {
-                      children: [Hx, jx instanceof Error && !Ex && (0, Lx.jsx)("div", {
-                        style: {
-                          fontSize: "0.9rem",
-                          paddingTop: "1rem"
-                        },
-                        children: (0, Lx.jsx)(wx.b, {
-                          errorString: jx.stack
-                        })
-                      })]
-                    }),
-                    confirmText: px("general:tryAgain"),
-                    cancelText: px("general:cancel")
-                  }).getResult().then((xx => !0 === xx))
-                }
-                Sx.then((xx => {
-                  if (xx) {
-                    (0, rx.i)(Bx);
-                    const xx = bE(nx.gameNameWithVariation, nx.lobbyName, nx.review, ox);
-                    "low" === vx ? Qx(xx) : (0, ax.reloadBloxd)(xx)
-                  }
-                })), fx.gameBridge.send("leaveGame", {
-                  reloadPath: "/"
-                }), dE()
-              } else {
-                const {
-                  gameNameWithVariation: Ex,
-                  lobbyName: Hx
-                } = xx.getValue();
-                Mx.current = {
-                  gameNameWithVariation: Ex,
-                  lobbyName: Hx
-                };
-                const Kx = bE(Ex, Hx, nx.review);
-                Qx(Kx, {
-                  replace: !0
-                })
-              }
-          })).catch((xx => {
-            if (!aE()) return;
-            Gx.l.ap("joinFailed", {
-              step: null,
-              severity: "unexpected"
-            });
-            const Ex = (0, Vx.i)();
-            Tx.NotificationProvider.showPromptPopup({
-              icon: "face-dizzy",
-              title: "Unexpected Error",
-              subtitle: (0, Lx.jsxs)(Lx.Fragment, {
-                children: [px("homePage:pleaseCopyError"), (0, Lx.jsx)("div", {
-                  style: {
-                    fontSize: "0.9rem",
-                    paddingTop: "1rem"
-                  },
-                  children: (0, Lx.jsx)(wx.b, {
-                    errorString: xx.stack
-                  })
-                })]
-              }),
-              confirmText: px("general:tryAgain"),
-              cancelText: px("general:cancel")
-            }).getResult().then((xx => {
-              !0 === xx && (0, ax.reloadBloxd)(bE(nx.gameNameWithVariation, nx.lobbyName, nx.review, Ex))
-            })), dE()
-          })) : "discordLogin" === Ex ? ((0, Ax.d)(), (0, cx.navigateToHomePage)()) : Qx(-1))
-        }), aE), () => {
-          GE = !0
-        }
-      }), [jx, Hx.search, Hx.pathname, Wx]), (0, Bx.useEffect)((() => {
-        const xx = "inGame" === lx && (0, nx.j)();
-        Ux.disableFullscreen && (0, Qx.g)() ? (0, Qx.o)() : Ux.disableFullscreen || !(0, Qx.k)() || xx || (0, Qx.v)({
-          automatic: !0
-        })
-      }), [lx, Ux]), (0, Bx.useEffect)((() => {
-        "inGame" === lx && QE()
-      }), [lx, Ux]), (0, Bx.useEffect)((() => {
-        if ("inGame" !== lx) return;
-        const xx = (0, SE.w)(QE),
-          Ex = (0, Gx.p)("appManagerUpdated|isTouchScreen", QE),
-          Hx = ((0, SE.q)() && tE(), (0, SE.w)((xx => {
-            xx && tE()
-          })));
-        return () => {
-          xx(), Ex(), Hx()
-        }
-      }), [lx]), (0, Bx.useEffect)((() => {
-        "inGame" !== lx && rx.d.set({
-          openInGameMenuName: null
-        })
-      }), [lx]);
-      const zx = function(xx) {
-          const Ex = (0, rx.h)(xx),
-            [Hx, Kx] = (0, Bx.useState)(0),
-            [vx, fx] = (0, Bx.useState)(!1);
-          (0, ox.g)("gameJoined", (() => {
-            (0, rx.h)(rx.d.get("gameState")) && (Kx((xx => xx + 1)), fx(!0))
-          })), (0, Bx.useEffect)((() => {
-            Ex || fx(!1)
-          }), [Ex]);
-          const cx = "inGame" === xx;
-          return {
-            mounted: cx || Ex && vx,
-            shown: cx,
-            key: Hx
-          }
-        }(lx),
-        Nx = function() {
-          const [, xx] = (0, Bx.useState)(0);
-          return (0, Bx.useEffect)((() => {
-            if (void 0 !== vx.JoinWaitPrewarm) return;
-            let Ex = !0;
-            return vx.inGameUiLibrariesPromise.then((() => {
-              Ex && xx((xx => xx + 1))
-            }), (() => {})), () => {
-              Ex = !1
-            }
-          }), []), vx.JoinWaitPrewarm
-        }();
-      return (0, Lx.jsxs)(Lx.Fragment, {
-        children: [(0, rx.h)(lx) && void 0 !== Nx && (0, Lx.jsx)(Nx, {}), zx.mounted && (0, Lx.jsx)(vx.InGameUi, {
-          shown: zx.shown
-        }, zx.key)]
-      })
+    function bp(pp, op, gp, Zp, Tp) {
+      const [zp, Op, Dp] = gp;
+      pp[0] = op[0] + zp * Tp + Dp * Zp, pp[1] = op[1] + Op, pp[2] = op[2] - zp * Zp + Dp * Tp
     }
   },
-  11695: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Yx,
-      h: () => Sx
+  43266: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp,
+      e: () => Op
     });
-    var Kx = Hx(727),
-      rx = Hx(873),
-      vx = Hx(742),
-      Bx = Hx(1273),
-      ox = Hx(444),
-      fx = Hx(2437),
-      cx = Hx(2855),
-      Tx = Hx(1834),
-      px = Hx(1662),
-      hx = Hx(1331),
-      Px = Hx(11689),
-      Zx = Hx(1845),
-      jx = Hx(1870);
+    var Zp = gp(7465);
+    const Tp = "particle-",
+      zp = new Set(Zp.e);
 
-    function Yx(xx, Ex) {
-      const Hx = !0 === Ex.debugResult.gameRefused,
-        vx = Hx || Ex.code === Kx.q.REQUEST_TO_MATCHMAKING ? (0, Px.q)(Ex.message) : null;
-      if (null !== vx) return ax(xx, xx((0, Px.v)(vx)), xx(Px.t[vx])), !0;
-      if (Hx) return async function(xx) {
-        const {
-          gameNameWithVariation: Ex,
-          lobbyName: Hx,
-          shownLobbyName: Kx
-        } = fx.gameBridge.latest("connectedGame"), rx = "classic" === Ex && (0, ox.x)(Hx) ? Kx : await (0, cx.f)(xx, Ex, Hx);
-        return "" !== rx ? xx("general:cantJoinGame", {
-          game: rx
-        }) : xx("general:cantJoinThisGame")
-      }(xx).then((Hx => {
-        ax(xx, Hx, Ex.message)
-      })), !0;
-      const {
-        joinFailure: Bx
-      } = Ex.debugResult, Tx = "refused" === (null === Bx || void 0 === Bx ? void 0 : Bx.at) ? Bx.code : null;
-      return Tx === rx.e.reviewLobbyEmpty.code ? (ax(xx, xx("general:cantJoinThisGame"), rx.e.reviewLobbyEmpty.text), !0) : Tx === rx.e.schematicNotPublished.code ? (async function(xx, Ex) {
-        const Hx = dx(),
-          Kx = await ux(Hx);
-        if (null === Kx || Kx.gamePublished || !await async function(xx) {
-            const Ex = await hx.userContextManager.getCurrentUserContext();
-            return !Ex.playerHasRank("developer") || Ex.getPlayerName() === xx.owner.name
-          }(Kx)) return void ax(xx, xx("general:cantJoinThisGame"), Ex);
-        await Gx(xx, "rocket-launch", xx("studio:gameNotPublishedTitle", {
-          game: Kx.name
-        }), xx("studio:publishInStudio"), Hx)
-      }(xx, Ex.message), !0) : (Tx === rx.e.schematicBanned.code || Tx === rx.e.customGameTakenDown.code) && (ux(dx()).then((Ex => {
-        Sx(xx, Ex)
-      })), !0)
-    }
-
-    function Sx(xx, Ex) {
-      !0 !== (null === Ex || void 0 === Ex ? void 0 : Ex.takenDown) ? ax(xx, xx("general:cantJoinThisGame"), rx.e.customGameTakenDown.text) : Gx(xx, "lock", xx("studio:gameTakenDownTitle", {
-        game: Ex.name
-      }), xx("studio:viewInStudio"), Ex.schematicId)
-    }
-
-    function dx() {
-      return (0, vx.p)(fx.gameBridge.latest("connectedGame").gameNameWithVariation)
-    }
-    async function Gx(xx, Ex, Hx, Kx, rx) {
-      !0 === await px.NotificationProvider.showPromptPopup({
-        icon: Ex,
-        title: Hx,
-        confirmText: Kx,
-        cancelText: xx("general:cancel")
-      }).getResult() && (0, Zx.navigatePreserveSearch)((0, jx.p)((0, Bx.e)(rx), "manage"))
-    }
-    async function ux(xx) {
-      try {
-        return await Tx.d.getGame(await hx.userContextManager.getCurrentUserContext(), xx, !0)
-      } catch (Ex) {
-        return (0, Tx.h)(Ex) || console.error(`Failed to get game ${xx}`, Ex), null
-      }
-    }
-
-    function ax(xx, Ex, Hx) {
-      px.NotificationProvider.showPromptPopup({
-        icon: "lock",
-        title: Ex,
-        subtitle: Hx,
-        confirmText: xx("general:ok"),
-        cancelText: ""
-      })
+    function Op(pp) {
+      return zp.has(pp)
     }
   },
-  11703: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => jx,
-      h: () => Zx,
-      i: () => Px,
-      m: () => hx
+  11806: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op,
+      f: () => ap,
+      j: () => Dp
     });
-    const Kx = {
-      reason: "matchNotKept"
-    };
-    const rx = "replays/m/",
-      vx = "A-Za-z0-9_",
-      Bx = new RegExp(`^${rx.replace(/\//g,"\\/")}\\d{8}\\/[${vx}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var ox = Hx(727),
-      fx = Hx(1834),
-      cx = Hx(127),
-      Tx = Hx(1331),
-      px = Hx(11706);
-
-    function hx() {
-      const xx = cx.currentUrl.getSearchParam(cx.MATCH_REPLAY_PARAM);
-      return null === xx ? null : (cx.currentUrl.removeSearchParam(cx.MATCH_REPLAY_PARAM), function(xx) {
-        return "string" === typeof xx && Bx.test(xx)
-      }(xx) ? xx : null)
-    }
-
-    function Px() {
-      return cx.currentUrl.getSearchParam(cx.MATCH_REPLAY_PARAM)
-    }
-
-    function Zx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Px();
-      if (null === Ex) return xx;
-      const Hx = new URL(xx, window.location.origin);
-      return Hx.searchParams.set(cx.MATCH_REPLAY_PARAM, Ex), Hx.pathname + Hx.search + Hx.hash
-    }
-    async function jx(xx) {
-      (0, px.h)(px.e.matchDownloading);
-      try {
-        return {
-          bytes: await fx.d.getMatchReplay(await Tx.userContextManager.getCurrentUserContext(), xx),
-          source: {
-            fileName: xx.slice(xx.lastIndexOf("/") + 1)
-          }
-        }
-      } catch (Hx) {
-        const xx = Hx instanceof ox.c && 435 === Hx.httpCode && ("object" === typeof(Ex = Hx.responseBody) && null !== Ex && Ex.reason === Kx.reason) ? px.e.matchNotKept : px.e.matchDownloadFailed;
-        throw new Error(xx.text, {
-          cause: Hx
-        })
-      } finally {
-        (0, px.g)(px.e.matchDownloading)
-      }
-      var Ex
-    }
-  },
-  11706: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Bx,
-      g: () => cx,
-      h: () => Tx,
-      l: () => fx
-    });
-    var Kx = Hx(30);
-    const rx = 1500,
-      vx = 1e3,
-      Bx = {
-        recordingStarted: {
-          text: "Started recording",
-          type: "Success"
-        },
-        recordingStopped: {
-          text: "Stopped recording",
-          type: "Success"
-        },
-        recordingSaved: {
-          text: "Recording saved",
-          type: "Success"
-        },
-        clipSaved: {
-          text: "Clip saved",
-          type: "Success"
-        },
-        limitReached: {
-          text: "Your recording reached its size limit, so it was saved.",
-          type: "Warning"
-        },
-        recordingDiscarded: {
-          text: "Your recording stopped and couldn't be saved.",
-          type: "Error"
-        },
-        recordingTurnedOff: {
-          text: "This game turned off recording, so your recording was discarded",
-          type: "Error",
-          timeoutMs: 3e3
-        },
-        recordingFailed: {
-          text: "Your recording couldn't be saved, so try again.",
-          type: "Error"
-        },
-        clipFailed: {
-          text: "Your clip couldn't be saved, so try again.",
-          type: "Error"
-        },
-        clipEmpty: {
-          text: "Clip buffer is empty",
-          type: "Error"
-        },
-        clippingNotOn: {
-          text: "Clipping is not enabled",
-          type: "Error"
-        },
-        disallowed: {
-          text: "Recording is turned off in this game",
-          type: "Error"
-        },
-        closeViewerFirst: {
-          text: "Close Replay Mode to start recording",
-          type: "Error"
-        },
-        appCantSave: {
-          text: "Saving replays and videos isn't in the app yet, so use bloxd.io in a browser.",
-          type: "Error",
-          timeoutMs: 3e3
-        },
-        saveBusy: {
-          text: "Wait for the last save to finish, then try again.",
-          type: "Error"
-        },
-        saveClosed: {
-          text: "The replay closed or changed before it was saved, so save it again.",
-          type: "Error"
-        },
-        cantOpen: {
-          text: "This replay can't be opened, so try a different file.",
-          type: "Error"
-        },
-        replayTooOld: {
-          text: "This replay was made with an older version of Bloxd and can't be opened.",
-          type: "Error"
-        },
-        replayNotKept: {
-          text: "Bloxd updated as your replay opened, so open it again.",
-          type: "Error"
-        },
-        matchDownloading: {
-          text: "Loading the match's replay",
-          type: "Success",
-          timeoutMs: 12e4
-        },
-        matchNotKept: {
-          text: "This match's replay is no longer kept.",
-          type: "Error"
-        },
-        matchDownloadFailed: {
-          text: "The match's replay didn't load, so try again shortly.",
-          type: "Error"
-        },
-        cropFailed: {
-          text: "The crop didn't work, so try again.",
-          type: "Error"
-        },
-        cropBusy: {
-          text: "Wait for the crop to finish, then try again.",
-          type: "Error"
-        },
-        viewerLoadFailed: {
-          text: "The replay viewer didn't load, so try again.",
-          type: "Error"
-        },
-        coreStopped: {
-          text: "Reload the page to watch another replay.",
-          type: "Error"
-        }
+    gp(20);
+    var Zp = gp(2602),
+      Tp = gp(1912),
+      zp = gp(1894);
+    const Op = pp => {
+        var op, gp;
+        return (0, zp.j)() && null !== (op = null === (gp = (0, Tp.f)()) || void 0 === gp ? void 0 : gp.getGlyphForNoaAction(pp)) && void 0 !== op ? op : null
       },
-      ox = new Set(Object.values(Bx).filter((xx => "Error" === xx.type)).map((xx => xx.text)));
-
-    function fx(xx) {
-      return xx instanceof Error && ox.has(xx.message) ? xx.message : void 0
-    }
-
-    function cx(xx) {
-      Kx.l.ap("hideBottomMessage", xx.text)
-    }
-
-    function Tx(xx) {
-      var Ex;
-      const Hx = null !== (Ex = xx.timeoutMs) && void 0 !== Ex ? Ex : "Error" === xx.type ? rx : vx;
-      Kx.l.ap("showBottomMessage", {
-        message: xx.text,
-        timeoutLength: Hx,
-        type: xx.type
-      })
-    }
+      Dp = "controllerGlyph:",
+      ap = pp => pp.startsWith(Dp);
+    zp.b, Zp.f, Zp.b
   },
-  11739: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      d: () => Bx,
-      e: () => ox,
-      h: () => vx
+  44543: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      openCharacterPreview: () => Xo
     });
-    let Kx = Promise.resolve(),
-      rx = !1;
+    var Zp = gp(43603),
+      Tp = gp(3329),
+      zp = gp(756),
+      Op = gp(41198),
+      Dp = gp(3264),
+      ap = gp(41204),
+      Bp = gp(42133),
+      Ip = gp(42425),
+      lp = gp(43555),
+      bp = gp(42747),
+      jp = gp(42625),
+      qp = gp(42738),
+      Cp = gp(42635),
+      ip = gp(44500),
+      Up = gp(43570),
+      rp = gp(44467),
+      dp = gp(43565),
+      Vp = gp(43691);
+    gp(5558), gp(5565);
+    new Set;
+    gp(18), gp(6596), gp(5707);
+    gp(120), gp(106), gp(33), gp(1050), gp(834);
 
-    function vx(xx) {
-      Kx = xx, rx = !1;
-      const Ex = () => {
-        Kx === xx && (rx = !1)
-      };
-      xx.then(Ex, Ex)
+    function vp() {
+      return Promise.all([gp.e(321), gp.e(390), gp.e(0)]).then((() => gp(65193)))
     }
-
-    function Bx() {
-      return Kx
-    }
-
-    function ox() {
-      rx = !0
-    }
-
-    function fx() {
-      return rx
-    }
-  },
-  11689: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => vx,
-      f: () => fx,
-      j: () => Bx,
-      m: () => Tx,
-      q: () => px,
-      t: () => Px,
-      v: () => hx
-    });
-    var Kx = Hx(873),
-      rx = Hx(6524);
-
-    function vx(xx) {
-      return Bx(xx) === Kx.e.gameOrPluginOnPlayerAuthRejected.code
-    }
-
-    function Bx(xx) {
-      return "object" === typeof xx && null !== xx ? xx.code : void 0
-    }
-    const ox = new Set([Kx.e.failedConnectionArgs.code, Kx.e.failedConnectionArgs2.code, Kx.e.failedConnectionArgs4.code, Kx.e.failedConnectionArgs5.code]);
-
-    function fx(xx) {
-      return "refused" === (null === xx || void 0 === xx ? void 0 : xx.at) && ox.has(xx.code)
-    }
-    let cx = 0;
-
-    function Tx() {
-      return cx++, 1 === cx ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function px(xx) {
-      var Ex;
-      return null !== (Ex = Object.keys(rx.c).find((Ex => rx.c[Ex] === xx))) && void 0 !== Ex ? Ex : null
-    }
-
-    function hx(xx) {
-      return "notWhitelisted" === xx ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
-    }
-    const Px = {
-      private: "customLobby:cantJoinPrivate",
-      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
-      banned: "customLobby:cantJoinBanned",
-      adminLocked: "customLobby:cantJoinAdminLocked"
-    }
-  },
-  11742: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
-    });
-    var Kx = Hx(25),
-      rx = Hx(1118),
-      vx = Hx(113);
-
-    function Bx() {
-      const xx = Kx.d.get("clientEscMenuOptions");
-      return Kx.d.get("isTouchScreen") || (0, vx.isMobile)() ? (0, rx.s)(xx) : xx.mouseSensitivity
-    }
-  },
-  11684: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => cx,
-      d: () => fx
-    });
-    var Kx = Hx(468);
-
-    function rx(xx) {
-      if (!xx.startsWith("{")) return xx;
-      let Ex;
-      try {
-        Ex = JSON.parse(xx)
-      } catch {
-        return xx
+    var Sp = gp(43706),
+      Rp = gp(44550),
+      Fp = gp(44564),
+      Ap = gp(44019);
+    var yp = gp(5932),
+      sp = gp(43906);
+    const Jp = [0, 1, 0];
+    class Lp {
+      constructor(pp) {
+        this.node = pp, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const op of pp.getChildTransformNodes()) this.nodesByName.set(op.name, op), this.rests.set(op.name, (0, sp.h)(op))
       }
-      return function(xx) {
-        if (null === (0, Kx.ce)(xx)) return !1;
-        const {
-          params: Ex
-        } = xx;
-        return void 0 === Ex || "object" === typeof Ex && null !== Ex && Object.values(Ex).every((xx => "string" === typeof xx))
-      }(Ex) ? Ex : xx
-    }
-    var vx = Hx(1391),
-      Bx = Hx(1435);
-
-    function ox(xx) {
-      return (0, vx.E)(Bx.c.get().getCurrentLanguageCode(), xx.translationKey, xx.params)
-    }
-
-    function fx(xx) {
-      const Ex = rx(xx);
-      return "string" === typeof Ex ? Ex : ox(Ex)
-    }
-
-    function cx(xx) {
-      const Ex = rx(xx);
-      return "string" === typeof Ex ? Ex : ox({
-        translationKey: "moderation:kicked",
-        params: {
-          reason: ox(Ex)
+      play(pp, op) {
+        const gp = this.clip(pp);
+        gp && (gp.pose.pose(op), (0, sp.t)(gp.pose, gp.nodes))
+      }
+      clip(pp) {
+        let op = this.clips.get(pp);
+        if (void 0 === op) {
+          const gp = (0, sp.l)(pp, (pp => {
+            var op;
+            return null !== (op = this.rests.get(pp)) && void 0 !== op ? op : null
+          }));
+          op = gp && {
+            pose: gp,
+            nodes: gp.boneNames.map((pp => this.nodesByName.get(pp)))
+          }, this.clips.set(pp, op)
         }
-      })
+        return op
+      }
+    }
+
+    function kp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new bp.j(pp[0] * op, pp[1] * op, pp[2] * op)
+    }
+    class Mp {
+      constructor(pp, op) {
+        this.ip = pp, this.scale = op, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+      }
+      async setPet(pp) {
+        var op;
+        this.petName = pp, null === (op = this.shownPet) || void 0 === op || op.node.dF(!1), this.shownPet = null;
+        const gp = (0, Sp.g)(pp);
+        if (!gp) return;
+        let Zp;
+        try {
+          Zp = await this.petNode(gp.model)
+        } catch {
+          return
+        }
+        this.petName === pp && (Zp.node.dF(!0), this.shownPet = Zp)
+      }
+      setAura(pp) {
+        const op = (0, Sp.d)(pp);
+        return pp === this.auraName && op === this.auraTuning || (this.auraName = pp, this.auraTuning = op, this.auraDrawn = this.showAura(pp, op)), this.auraDrawn
+      }
+      async showAura(pp, op) {
+        var gp, Zp, Tp;
+        const zp = ++this.auraSeq;
+        if (null === (gp = this.aura) || void 0 === gp || gp.dispose(!1), this.aura = null, !op) return;
+        const Op = await async function() {
+          return (await vp()).createSceneParticleSystem
+        }().catch((op => (console.error(`Couldn't load the preview's particles for ${pp}:`, op), null)));
+        if (!Op || zp !== this.auraSeq) return;
+        const {
+          scale: Dp
+        } = this, {
+          opts: ap,
+          half: Bp
+        } = (0, Fp.c)(op), Ip = Op(this.ip, `aura|${pp}`, ap.capacity), lp = this.particleTexture(op.particles.texture);
+        Ip.texture = lp,
+          function(pp, op) {
+            var gp;
+            pp.blendMode = op.blendMode, pp.minLifeTime = op.minLifeTime, pp.maxLifeTime = op.maxLifeTime, pp.minSize = op.minSize, pp.maxSize = op.maxSize, pp.minEmitPower = op.minEmitPower, pp.maxEmitPower = op.maxEmitPower;
+            const Zp = null !== (gp = op.gravity) && void 0 !== gp ? gp : [0, 0, 0];
+            pp.gravity = new bp.j(Zp[0], Zp[1], Zp[2]);
+            for (const Tp of op.colorGradients) pp.addColorGradient(Tp.timeFraction, (0, Ap.i)(Tp.minColor), Tp.maxColor ? (0, Ap.i)(Tp.maxColor) : void 0)
+          }(Ip, {
+            ...ap,
+            minSize: ap.minSize * Dp,
+            maxSize: ap.maxSize * Dp,
+            minEmitPower: ap.minEmitPower * Dp,
+            maxEmitPower: ap.maxEmitPower * Dp,
+            gravity: ap.gravity && [ap.gravity[0] * Dp, ap.gravity[1] * Dp, ap.gravity[2] * Dp]
+          }), Ip.emitRate = ap.emitRate, Ip.createBoxEmitter(kp(null !== (Zp = ap.dir1) && void 0 !== Zp ? Zp : Jp), kp(null !== (Tp = ap.dir2) && void 0 !== Tp ? Tp : Jp), kp(Bp, -Dp), kp(Bp, Dp));
+        const [jp, qp, Cp] = op.offset;
+        Ip.emitter = new bp.j(jp * Dp, (qp - 1) * Dp, Cp * Dp), Ip.start(), this.aura = Ip;
+        const ip = lp.mirror;
+        ip.isReady() || ip.loadingError || await new Promise((op => {
+          ip.onLoadObservable.addOnce((() => {
+            op()
+          })), ip.getInternalTexture().onErrorObservable.addOnce((gp => {
+            let {
+              message: Zp
+            } = gp;
+            console.error(`Preview aura ${pp}'s texture failed to load: ${Zp}`), op()
+          }))
+        }))
+      }
+      writePose(pp) {
+        var op;
+        if (!this.shownPet) return;
+        const gp = (0, Sp.g)(this.petName),
+          {
+            scale: Zp
+          } = this;
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, gp);
+        const [Tp, zp, Op] = gp.followOffset, {
+          node: Dp
+        } = this.shownPet;
+        Dp.position.set(Tp * Zp, (zp + (0, Rp.l)(gp, pp) - 1) * Zp, Op * Zp), Dp.rotation.y = gp.yawOffset, Dp.Al.FQ(gp.scale * Zp), null !== (op = gp.clips) && void 0 !== op && op.fly && this.shownPet.play(gp.clips.fly, pp)
+      }
+      isolatePet() {
+        this.petIsolated = !0
+      }
+      writeIsolatedPose(pp, op) {
+        var gp, Zp, Tp;
+        const {
+          node: zp
+        } = pp;
+        zp.position.FQ(0), zp.rotation.y = op.yawOffset, zp.Al.FQ(1);
+        const Op = null !== (gp = null === (Zp = op.clips) || void 0 === Zp ? void 0 : Zp.perch) && void 0 !== gp ? gp : null === (Tp = op.clips) || void 0 === Tp ? void 0 : Tp.fly;
+        Op && pp.play(Op, 0);
+        const {
+          min: Dp,
+          max: ap
+        } = zp.getHierarchyBoundingVectors(!0), Bp = 2 * this.scale / (ap.y - Dp.y);
+        zp.Al.FQ(Bp), zp.position.set(-(Dp.x + ap.x) / 2 * Bp, -(Dp.y + ap.y) / 2 * Bp, -(Dp.z + ap.z) / 2 * Bp)
+      }
+      petNode(pp) {
+        let op = this.petNodes.get(pp);
+        return op || (op = (0, rp.e)(this.ip, pp, void 0, {
+          keepTransforms: !0,
+          backFaceCulling: !0
+        }).then((op => {
+          const gp = new dp.d(`pet|${pp}`, this.ip);
+          gp.dF(!1);
+          for (const pp of op.rootNodes) pp.parent = gp, (0, rp.j)(pp, !0);
+          return new Lp(gp)
+        }), (op => {
+          throw this.petNodes.delete(pp), console.error(`Failed to load preview pet ${pp}:`, op), op
+        })), this.petNodes.set(pp, op)), op
+      }
+      particleTexture(pp) {
+        let op = this.particleTextures.get(pp);
+        return op || (op = (0, Vp.n)(this.ip, (0, yp.e)(pp)), this.particleTextures.set(pp, op)), op
+      }
+    }
+    var np = gp(42751),
+      Xp = gp(42764),
+      mp = gp(42784);
+
+    function Wp(pp) {
+      const op = [],
+        gp = [],
+        Zp = [],
+        Tp = [],
+        zp = void 0 !== pp.width ? pp.width : void 0 !== pp.size ? pp.size : 1,
+        Op = void 0 !== pp.height ? pp.height : void 0 !== pp.size ? pp.size : 1,
+        Dp = 0 === pp.sideOrientation ? 0 : pp.sideOrientation || Xp.e.DEFAULTSIDE,
+        ap = zp / 2,
+        Bp = Op / 2;
+      gp.push(-ap, -Bp, 0), Zp.push(0, 0, -1), Tp.push(0, mp.b ? 1 : 0), gp.push(ap, -Bp, 0), Zp.push(0, 0, -1), Tp.push(1, mp.b ? 1 : 0), gp.push(ap, Bp, 0), Zp.push(0, 0, -1), Tp.push(1, mp.b ? 0 : 1), gp.push(-ap, Bp, 0), Zp.push(0, 0, -1), Tp.push(0, mp.b ? 0 : 1), op.push(0), op.push(1), op.push(2), op.push(0), op.push(2), op.push(3), Xp.e._ComputeSides(Dp, gp, op, Zp, Tp, pp.frontUVs, pp.backUVs);
+      const Ip = new Xp.e;
+      return Ip.indices = op, Ip.positions = gp, Ip.normals = Zp, Ip.uvs = Tp, Ip
+    }
+
+    function cp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Zp = new np.c(pp, gp);
+      op.sideOrientation = np.c._GetDefaultSideOrientation(op.sideOrientation), Zp._originalBuilderSideOrientation = op.sideOrientation;
+      return Wp(op).applyToMesh(Zp, op.updatable), op.sourcePlane && (Zp.translate(op.sourcePlane.normal, -op.sourcePlane.d), Zp.setDirection(op.sourcePlane.normal.scale(-1))), Zp
+    }
+    let Gp = !1;
+    Gp || (Gp = !0, Xp.e.CreatePlane = Wp, np.c.CreatePlane = (pp, op, gp, Zp, Tp) => cp(pp, {
+      size: op,
+      width: op,
+      height: op,
+      sideOrientation: Tp,
+      updatable: Zp
+    }, gp));
+    var wp = gp(44536),
+      Pp = gp(44525),
+      Hp = gp(40646),
+      Yp = gp(40668),
+      xp = gp(40728);
+    gp(1521), gp(1574), gp(2787), gp(1890), gp(455);
+    new WeakMap;
+    gp(44153), gp(44539);
+    gp(43675), gp(1591), gp(2616), gp(5936), gp(2573), gp(11806);
+    gp(43266);
+    gp(40660), gp(40674);
+    Object.create(null), Object.create(null);
+    const Qp = .2 / 64;
+    class Ep {
+      constructor(pp, op) {
+        this.scale = op, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new wp.e("previewNametag", this.canvas, pp, !1, ip.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const gp = new Cp.e("previewNametag", pp);
+        gp.diffuseTexture = this.texture, gp.useAlphaFromDiffuseTexture = !0, gp.emissiveColor = qp.c.White(), gp.disableLighting = !0, this.plane = cp("previewNametag", {
+          size: 1
+        }, pp), this.plane.material = gp, this.plane.billboardMode = Pp.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.rG = !1, this.plane.dF(!1)
+      }
+      set(pp) {
+        var op;
+        if (pp !== this.shown) {
+          if (this.shown = pp, null === (op = this.stopRedrawing) || void 0 === op || op.call(this), this.stopRedrawing = null, null === pp || void 0 === pp || !pp.name) return this.heightPx = 0, void this.plane.dF(!1);
+          xp.j.untilLoadedFor(pp.name).then((() => {
+            this.shown === pp && (this.draw(pp), this.stopRedrawing = (0, xp.h)((() => {
+              this.draw(pp)
+            })))
+          }))
+        }
+      }
+      update(pp, op) {
+        if (0 === this.heightPx) return;
+        const gp = -this.scale,
+          Zp = 2.2 + op,
+          Tp = Zp * this.scale + gp,
+          zp = pp.position,
+          Op = Math.hypot(zp.x, zp.y - Tp, zp.z) / this.scale,
+          Dp = 2 * Op * Math.tan(pp.fov / 2) * pp.kU().getAspectRatio(pp),
+          ap = Math.min(function(pp) {
+            let op = 0;
+            return pp > 5 && (op = .12 * Math.min(pp - 5, 15), pp > 20 && (op += .01 * (pp - 20))), 1.4 + op
+          }(Op), .9 * Dp / (Qp * this.widthPx)),
+          Bp = ap * Qp * this.heightPx;
+        this.plane.position.set(0, gp + (Zp + .5 * Bp - .05) * this.scale, 0);
+        const Ip = ap * Qp * this.scale;
+        this.plane.Al.set(Ip * this.widthPx, Ip * this.heightPx, 1)
+      }
+      draw(pp) {
+        const op = (0, Hp.b)(this.canvas),
+          gp = (0, Yp.c)({
+            name: pp.name,
+            ranks: pp.ranks,
+            colour: pp.nameColour,
+            mesh: !0
+          }, op, xp.o);
+        if (null === gp) return this.heightPx = 0, void this.plane.dF(!1);
+        this.texture.scaleTo(Math.ceil(2 * gp.width), Math.ceil(2 * gp.height)), op.scale(2, 2), gp.draw(op), this.texture.update(), this.widthPx = gp.width, this.heightPx = gp.height, this.plane.dF(!0)
+      }
+    }
+    var hp = gp(133),
+      tp = gp(44558);
+    const ep = 2.2 - .05;
+    class fp {
+      constructor(pp, op, gp) {
+        this.camera = pp, this.scale = op, this.pitch = gp, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+      }
+      get rise() {
+        return this.nametagRise
+      }
+      wear(pp, op) {
+        this.worn.set(pp, op), this.raise()
+      }
+      setFits(pp) {
+        this.fits = pp, this.raise()
+      }
+      orbit(pp) {
+        this.raiseTo(0), pp(), this.raise()
+      }
+      raise() {
+        let pp = 0;
+        for (const [gp, Zp] of this.worn) {
+          var op;
+          pp = Math.max(pp, null !== (op = (0, hp.b)(tp.c[gp], Zp)) && void 0 !== op ? op : 0)
+        }
+        this.nametagRise = this.fits ? Math.max(0, pp / 64 + .1 - ep) : 0, this.raiseTo(this.nametagRise * this.scale)
+      }
+      raiseTo(pp) {
+        const {
+          fov: op
+        } = this.camera, gp = this.pitch, Zp = pp => Math.cos(gp) + Math.sin(gp) * Math.tan(gp - Math.PI / 2 + pp), Tp = (pp - this.applied) / (Zp(op / 2) - Zp(-op / 2));
+        this.camera.radius += Tp, this.camera.target.y -= Tp * Zp(-op / 2), this.applied = pp
+      }
+    }
+    var Kp = gp(44451);
+    const Np = (po = 4, oo = Kp.q, po / (8 * oo));
+    var po, oo;
+    class go {
+      constructor(pp, op) {
+        this.animator = pp, this.attachments = op, this.walk = null, this.cycle = 0, this.shown = !1
+      }
+      set(pp) {
+        pp !== this.walk && (this.release(), this.walk = pp, this.cycle = 0)
+      }
+      write(pp) {
+        const {
+          walk: op,
+          animator: gp
+        } = this;
+        null !== op && (gp.isAnimationPlaying(ap.d.Emote) ? this.release() : (this.cycle = (this.cycle + pp * Np) % 1, op.bodyPose(gp).apply(gp, op.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(op, this.cycle, 1), this.shown = !0))
+      }
+      release() {
+        null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
+      }
+    }
+    var Zo = gp(44037),
+      To = gp(44464),
+      zo = (gp(44471), gp(42812), gp(44475), gp(38399)),
+      Oo = gp(40606),
+      Do = gp(44569);
+    let ao, Bo, Io, bo, jo, qo, Co, io, Uo, ro, Vo, vo, So, Ro;
+    const Fo = 8.33,
+      Ao = document.createElement("canvas");
+    async function yo() {
+      await new Promise((pp => {
+        setTimeout((() => {
+          pp()
+        }), 100)
+      }))
+    }
+    Ao.classList.add("CharCustomisationPreviewCanvas");
+    const so = {};
+
+    function Jo(pp, op) {
+      if (!bo) return;
+      const Op = (0, Tp.g)();
+      if (Op.fn(!1), Zp.c.Player.meshApi.updatePlayerCosmetic(Op.dW, Co, pp, op, !0), vo.wear(pp, op), "cape" === pp)
+        if (op === zp.f) jo.dF(!1);
+        else {
+          jo.dF(!0);
+          jo.material.diffuseTexture = new ip.d(gp(44578)(`./cape_${op}.png`), jo.rK(), {
+            invertY: !1,
+            samplingMode: ip.d.NEAREST_NEAREST_MIPLINEAR
+          })
+        }
+      "walk" !== pp ? "pet" === pp ? so.pet = ro.setPet(op) : "aura" === pp ? so.aura = ro.setAura(op) : so[pp] = Uo.update(pp, op) : Ro.set((0, Zo.e)(op))
+    }
+
+    function Lo(pp, op) {
+      const [gp, Zp] = (0, Oo.g)(pp, op, window.devicePixelRatio);
+      ao.setSize(Math.max(gp, Math.floor(pp)), Math.max(Zp, Math.floor(op)))
+    }
+    let ko = 0;
+    class Mo {
+      constructor(pp, op) {
+        var gp;
+        this.framing = op, this.ready = So, this.dev = {
+          canvas: () => Ao,
+          captureFrame: pp => (0, Do.e)((() => this.closed ? null : Ao), (pp => {
+            const op = Io.onAfterRenderObservable.addOnce(pp);
+            return () => {
+              Io.onAfterRenderObservable.remove(op)
+            }
+          }), pp),
+          isolateHead(pp) {
+            const op = qo.getNodeNames(Co);
+            for (let gp = 0; gp < op.length; gp++) "HeadMesh" !== op[gp] && "__root__" !== op[gp] && "TorsoNode" !== op[gp] && qo.setNodeEnabled(Co, gp, !1);
+            if (pp) {
+              const pp = qo.getNamedNode(Co, "HeadMesh");
+              qo.setNodeDisableColorWrite(Co, pp, !0, (pp => {
+                const op = new Cp.e(`${pp.name}_depthOnly`, pp.rK());
+                return op.disableColorWrite = !0, op
+              }))
+            }
+            qo.setPosition(Co, 0, -12, 0), Vo.set(null), Jo("pet", "pet_none"), Jo("aura", "aura_none"), Jo("walk", "walk_none")
+          },
+          fitOutfit: pp => {
+            vo.setFits(pp && "player" === this.framing)
+          },
+          drawAt() {
+            console.warn("drawAt: the wasm client's character preview only")
+          },
+          isolatePet() {
+            const pp = qo.getNodeNames(Co).length;
+            for (let op = 0; op < pp; op++) qo.setNodeEnabled(Co, op, !1);
+            jo.dF(!1), Jo("aura", "aura_none"), Vo.set(null), ro.isolatePet()
+          }
+        }, this.closed = !1, this.resetCamera(), null === (gp = Vo) || void 0 === gp || gp.set(null);
+        const Zp = pp.getBoundingClientRect();
+        Lo(Zp.width, Zp.height), ko++, ao.stopRenderLoop(), ao.runRenderLoop((() => {
+          var pp, op, gp, Zp, Tp;
+          const zp = ao.getDeltaTime();
+          null === (pp = Ro) || void 0 === pp || pp.write(zp), null === (op = io) || void 0 === op || op.render(zp);
+          const Op = performance.now() / 1e3;
+          null === (gp = Uo) || void 0 === gp || gp.writePoses(Op), null === (Zp = ro) || void 0 === Zp || Zp.writePose(Op), null === (Tp = Vo) || void 0 === Tp || Tp.update(Bo, vo.rise), Io.render()
+        }))
+      }
+      isReady() {
+        return !!bo
+      }
+      setCosmetic(pp, op) {
+        Jo(pp, op)
+      }
+      setArmour(pp) {}
+      setParked(pp) {}
+      setStill(pp) {}
+      setNametag(pp) {
+        var op;
+        null === (op = Vo) || void 0 === op || op.set(pp)
+      }
+      playEmote(pp) {
+        if (!io) return;
+        if (!pp) return void io.stopAnimation(ap.d.Emote);
+        const op = (0, Op.h)((0, Dp.l)(pp).animation);
+        io.startAnimation(op, ap.d.Emote, 0, Dp.e)
+      }
+      async untilDrawn(pp) {
+        if (await yo(), "cape" === pp && jo) {
+          const pp = jo.material,
+            op = null === pp || void 0 === pp ? void 0 : pp.diffuseTexture;
+          op && !op.isReady() && (await new Promise((pp => {
+            op.onLoadObservable.addOnce((() => {
+              pp()
+            }))
+          })), await yo())
+        }
+        so[pp] && (await so[pp], await yo()), await Io.whenReadyAsync(), await new Promise((pp => {
+          Io.onAfterRenderObservable.addOnce((() => {
+            pp()
+          }))
+        }))
+      }
+      setOrbit(pp) {
+        no(pp)
+      }
+      resetCamera() {
+        Bo.inertialAlphaOffset = 0, Bo.inertialBetaOffset = 0, Bo.inertialRadiusOffset = 0, this.setZoom(null), vo.setFits("player" === this.framing), no(zo.c[this.framing])
+      }
+      setZoom(pp) {
+        var op, gp;
+        Bo.lowerRadiusLimit = null !== (op = null === pp || void 0 === pp ? void 0 : pp.min) && void 0 !== op ? op : null, Bo.upperRadiusLimit = null !== (gp = null === pp || void 0 === pp ? void 0 : pp.max) && void 0 !== gp ? gp : null, null !== pp && no({
+          yaw: Bo.alpha,
+          pitch: Bo.beta,
+          radius: pp.radius
+        })
+      }
+      resize(pp, op) {
+        Lo(pp, op)
+      }
+      close() {
+        var pp;
+        this.closed || (this.closed = !0, ko--, 0 === ko && (ao.stopRenderLoop(), null === (pp = Vo) || void 0 === pp || pp.set(null)))
+      }
+    }
+
+    function no(pp) {
+      let {
+        yaw: op,
+        pitch: gp,
+        radius: Zp,
+        target: Tp
+      } = pp;
+      vo.orbit((() => {
+        Bo.alpha = op, Bo.beta = gp, Zp && (Bo.radius = Zp), Tp && Bo.target.set(Tp[0], Tp[1], Tp[2])
+      }))
+    }
+
+    function Xo(pp, op) {
+      return pp.appendChild(Ao), ao || function() {
+        ao = new Bp.c(Ao, !0, {
+          preserveDrawingBuffer: !0
+        });
+        const pp = (0, Tp.g)();
+        ao.Bx = pp.sl.engine.Bx, Io = new Ip.e(ao), Io.clearColor = new qp.e(0, 0, 0, 0), Io.ambientColor = new qp.c(1, 1, 1), Bo = new lp.b("Xb", 0, 0, 1, bp.j.Zero(), Io), Bo.attachControl(Ao, !0), Bo.panningSensibility = 0, vo = new fp(Bo, Fo, zo.c.player.pitch), So = (0, Zp.o)("Player", Io, !0).then((op => {
+          bo = op.meshApi, jo = op.capeMesh, qo = pp.sl.fY, Co = (0, Zp.g)("Player", Fo, !0, !0), qo.setPosition(Co, 0, -Fo, 0);
+          const gp = qo.getNamedNode(Co, "BodyMesh");
+          qo.attachTransformNode(jo, Co, gp), qo.set(Co, "aOpacity", 1), qo.pN(Co, "aOpacity", 1), Uo = new rp.b(Io, qo, Co), ro = new Mp(Io, Fo), Vo = new Ep(Io, Fo), io = new Up.d, io.sb = pp, io.thinInstMgr = qo, io.EY = Co, io.Cx = qo.iG(Co, 0), io.modelLifeformType = "Player", io.nodeNameAliases = (0, To.d)("Player").nodeNameAliases, Ro = new go(io, Uo);
+          const Tp = jo.sK().boundingBox;
+          jo.position.y = ((24 - Tp.maximum.y + Tp.minimum.y) / 2 - 1 / 32) / Fo, jo.position.z = -1 / Fo, jo.rotationQuaternion = null;
+          const zp = Math.PI / 18,
+            Op = Tp.maximum.y / Fo;
+          jo.rotation.x = zp;
+          const Dp = Math.cos(zp),
+            ap = Math.sin(zp);
+          jo.position.y += Op * (1 - Dp) + 0 * ap, jo.position.z -= Op * ap + 0 * (1 - Dp);
+          const Bp = new Cp.e("capeMaterial", jo.rK());
+          jo.material = Bp;
+          const Ip = new qp.c(1, 1, 1);
+          Bp.diffuseColor = new qp.c, Bp.specularColor = new qp.c, Bp.emissiveColor = new qp.c, Bp.ambientColor = new qp.c, Ip.scaleToRef(.43, Bp.diffuseColor), Ip.scaleToRef(1.75, Bp.ambientColor), Bp.freeze();
+          const lp = new jp.c("light", new bp.j(-.1, 1, -.3), Io);
+          lp.diffuse = new qp.c(1, 1, 1), lp.specular = new qp.c(1, 1, 1), lp.groundColor = new qp.c(.5, .5, .5)
+        }))
+      }(), new Mo(pp, op)
+    }
+  },
+  40646: (pp, op, gp) => {
+    function Zp(pp, op, gp) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(pp, op).getContext("2d", gp);
+      const Zp = document.createElement("canvas");
+      return Zp.width = pp, Zp.height = op, Zp.getContext("2d", gp)
+    }
+
+    function Tp(pp, op) {
+      return pp.getContext("2d", op)
+    }
+    gp.d(op, {
+      b: () => Tp,
+      d: () => Zp
+    })
+  },
+  44569: (pp, op, gp) => {
+    function Zp(pp, op, gp) {
+      return new Promise((Zp => {
+        const Tp = setTimeout((() => {
+            zp(), Zp(null)
+          }), gp),
+          zp = op((() => {
+            clearTimeout(Tp);
+            const op = pp();
+            Zp(null === op ? null : function(pp) {
+              if (0 === pp.width || 0 === pp.height) return null;
+              const op = document.createElement("canvas");
+              op.width = pp.width, op.height = pp.height;
+              const gp = op.getContext("2d");
+              return gp ? (gp.drawImage(pp, 0, 0), op) : null
+            }(op))
+          }))
+      }))
+    }
+    gp.d(op, {
+      e: () => Zp
+    })
+  },
+  40606: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Zp,
+      g: () => zp
+    });
+    const Zp = 4e5,
+      Tp = 2;
+
+    function zp(pp, op, gp) {
+      let [zp, Op] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [pp, op], Dp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Zp, ap = Math.min(Number.isFinite(gp) && gp > 0 ? gp : 1, Tp);
+      const Bp = Math.max(0, zp, pp) * Math.max(0, Op, op) * ap * ap;
+      return Bp > Dp && (ap *= Math.sqrt(Dp / Bp)), [Math.max(1, Math.floor(Math.max(0, pp) * ap)), Math.max(1, Math.floor(Math.max(0, op) * ap))]
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

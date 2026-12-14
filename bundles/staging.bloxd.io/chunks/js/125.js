@@ -1,96 +1,96 @@
 export const id = 125;
-export const ids = [125];
+export const ids = [125, 297];
 export const modules = {
-  39922: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => ox,
-      e: () => Bx
+  40762: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Dp,
+      f: () => Op
     });
-    var Kx = Hx(5731);
-    let rx = null,
-      vx = null;
+    var Zp = gp(6053);
+    let Tp = null,
+      zp = null;
 
-    function Bx() {
-      return vx ??= Hx.e(280).then((() => Hx(39761))).then((xx => {
+    function Op() {
+      return zp ??= gp.e(293).then((() => gp(40588))).then((pp => {
         let {
-          ITEM_SPRITES: Ex,
-          ITEM_SPRITES_WITHOUT_FILE: Hx,
-          ITEM_FILES_WITHOUT_SPRITE: vx
-        } = xx;
-        rx = function(xx, Ex, Hx) {
-          const rx = new Set,
-            vx = (0, Kx.w)(Ex);
-          let Bx = 0;
-          for (const [Kx, ox] of xx.entries()) Kx === vx[Bx] ? Bx++ : rx.add(ox);
-          if ("" !== Hx)
-            for (const ox of Hx.split(Kx.t)) rx.add(ox);
-          return rx
-        }(Ex.split(Kx.t), Hx, vx)
-      }), (xx => {
-        throw vx = null, xx
-      })), vx
+          ITEM_SPRITES: op,
+          ITEM_SPRITES_WITHOUT_FILE: gp,
+          ITEM_FILES_WITHOUT_SPRITE: zp
+        } = pp;
+        Tp = function(pp, op, gp) {
+          const Tp = new Set,
+            zp = (0, Zp.t)(op);
+          let Op = 0;
+          for (const [Zp, Dp] of pp.entries()) Zp === zp[Op] ? Op++ : Tp.add(Dp);
+          if ("" !== gp)
+            for (const Dp of gp.split(Zp.p)) Tp.add(Dp);
+          return Tp
+        }(op.split(Zp.p), gp, zp)
+      }), (pp => {
+        throw zp = null, pp
+      })), zp
     }
 
-    function ox(xx) {
-      var Ex, Hx;
-      return null !== (Ex = null === (Hx = rx) || void 0 === Hx ? void 0 : Hx.has(xx)) && void 0 !== Ex && Ex
+    function Dp(pp) {
+      var op, gp;
+      return null !== (op = null === (gp = Tp) || void 0 === gp ? void 0 : gp.has(pp)) && void 0 !== op && op
     }
   },
-  39834: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Rx,
-      d: () => nx,
-      e: () => wx,
-      i: () => Dx
+  40674: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Sp,
+      g: () => sp,
+      k: () => Jp,
+      n: () => Lp
     });
-    var Kx = Hx(39843),
-      rx = Hx(9394),
-      vx = Hx(9481),
-      Bx = Hx(39848),
-      ox = Hx(39856),
-      fx = Hx(39862),
-      cx = Hx(9805),
-      Tx = Hx(9933),
-      px = Hx(39868),
-      hx = Hx(10141),
-      Px = Hx(9240),
-      Zx = Hx(10388),
-      jx = Hx(39871),
-      Yx = Hx(39879),
-      Sx = Hx(10410),
-      dx = Hx(39885),
-      Gx = Hx(39888),
-      ux = Hx(468);
-    const ax = {
-        redTeam: vx.f,
-        blueTeam: Yx.d,
-        greenTeam: Gx.g,
-        yellowTeam: Sx.g,
-        cyanTeam: fx.f,
-        whiteTeam: Px.faPlus,
-        pinkTeam: Tx.f,
-        grayTeam: px.d,
-        blackTeam: jx.f,
-        orangeTeam: dx.e,
-        lilacTeam: Bx.e,
-        purpleTeam: hx.f,
-        magentaTeam: ox.h,
-        brownTeam: Kx.h,
-        limeTeam: rx.faBolt,
-        lightGrayTeam: cx.e,
-        lightBlueTeam: Zx.g
+    var Zp = gp(40681),
+      Tp = gp(9667),
+      zp = gp(9765),
+      Op = gp(40686),
+      Dp = gp(40692),
+      ap = gp(40699),
+      Bp = gp(10086),
+      Ip = gp(10214),
+      lp = gp(40705),
+      bp = gp(10413),
+      jp = gp(9503),
+      qp = gp(10651),
+      Cp = gp(40709),
+      ip = gp(40714),
+      Up = gp(10670),
+      rp = gp(40719),
+      dp = gp(40721),
+      Vp = gp(441);
+    const vp = {
+        redTeam: zp.e,
+        blueTeam: ip.f,
+        greenTeam: dp.e,
+        yellowTeam: Up.g,
+        cyanTeam: ap.f,
+        whiteTeam: jp.faPlus,
+        pinkTeam: Ip.c,
+        grayTeam: lp.d,
+        blackTeam: Cp.g,
+        orangeTeam: rp.h,
+        lilacTeam: Op.h,
+        purpleTeam: bp.d,
+        magentaTeam: Dp.g,
+        brownTeam: Zp.h,
+        limeTeam: Tp.faBolt,
+        lightGrayTeam: Bp.g,
+        lightBlueTeam: qp.d
       },
-      Rx = Object.fromEntries(Object.values(ax).map((xx => [tx(xx), xx])));
+      Sp = Object.fromEntries(Object.values(vp).map((pp => [Rp(pp), pp])));
 
-    function tx(xx) {
-      return `team-${xx.iconName}`
+    function Rp(pp) {
+      return `team-${pp.iconName}`
     }
-    const Ax = new Map;
-    for (const [Fx, Xx] of Object.entries(ax)) {
-      const xx = tx(Xx),
-        Ex = ux.A[Fx];
-      Ex && Ax.set(Ex.toLowerCase(), {
-        icon: xx,
+    const Fp = new Map;
+    for (const [kp, Mp] of Object.entries(vp)) {
+      const pp = Rp(Mp),
+        op = Vp.E[kp];
+      op && Fp.set(op.toLowerCase(), {
+        icon: pp,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -100,118 +100,118 @@ export const modules = {
         visible: !0
       })
     }
-    let bx = !1;
-    const Qx = new Set;
+    let Ap = !1;
+    const yp = new Set;
 
-    function nx(xx) {
-      if (xx !== bx) {
-        bx = xx;
-        for (const xx of Qx) xx()
+    function sp(pp) {
+      if (pp !== Ap) {
+        Ap = pp;
+        for (const pp of yp) pp()
       }
     }
 
-    function wx(xx) {
-      var Ex;
-      return "string" === typeof xx && bx && null !== (Ex = Ax.get(xx.toLowerCase())) && void 0 !== Ex ? Ex : null
+    function Jp(pp) {
+      var op;
+      return "string" === typeof pp && Ap && null !== (op = Fp.get(pp.toLowerCase())) && void 0 !== op ? op : null
     }
 
-    function Dx(xx) {
-      return Qx.add(xx), () => {
-        Qx.delete(xx)
+    function Lp(pp) {
+      return yp.add(pp), () => {
+        yp.delete(pp)
       }
     }
   },
-  39826: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      g: () => Bx
+  40660: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp,
+      h: () => Op
     });
-    var Kx = Hx(10498);
+    var Zp = gp(10737);
 
-    function rx(xx) {
-      const [Ex, Hx, , , Kx] = xx.icon;
+    function Tp(pp) {
+      const [op, gp, , , Zp] = pp.icon;
       return {
-        width: Ex,
-        height: Hx,
-        path: "string" === typeof Kx ? Kx : Kx.join(" ")
+        width: op,
+        height: gp,
+        path: "string" === typeof Zp ? Zp : Zp.join(" ")
       }
     }
-    const vx = new Map([
-      ["trophy", rx(Kx.f)]
+    const zp = new Map([
+      ["trophy", Tp(Zp.d)]
     ]);
 
-    function Bx(xx) {
-      var Ex;
-      return null !== (Ex = vx.get(xx)) && void 0 !== Ex ? Ex : null
+    function Op(pp) {
+      var op;
+      return null !== (op = zp.get(pp)) && void 0 !== op ? op : null
     }
   },
-  39900: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Tx,
-      g: () => fx,
-      k: () => ox,
-      l: () => cx
+  40731: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Ip,
+      e: () => ap,
+      f: () => Dp,
+      h: () => Bp
     });
-    var Kx = Hx(2442);
-    let rx = null,
-      vx = 0;
-    const Bx = new Set;
+    var Zp = gp(2623);
+    let Tp = null,
+      zp = 0;
+    const Op = new Set;
 
-    function ox() {
-      return rx
+    function Dp() {
+      return Tp
     }
 
-    function fx() {
-      return vx
+    function ap() {
+      return zp
     }
 
-    function cx(xx) {
-      rx = xx, vx++, (0, Kx.b)();
-      for (const Ex of Bx) Ex()
+    function Bp(pp) {
+      Tp = pp, zp++, (0, Zp.d)();
+      for (const op of Op) op()
     }
 
-    function Tx(xx) {
-      Bx.add(xx)
+    function Ip(pp) {
+      Op.add(pp)
     }
   },
-  39917: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx,
-      e: () => ox
+  40753: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op,
+      e: () => Dp
     });
-    var Kx = Hx(39922);
-    let rx = null,
-      vx = null;
+    var Zp = gp(40762);
+    let Tp = null,
+      zp = null;
 
-    function Bx() {
-      return rx ??= Hx.e(84).then((() => Hx(43661))).catch((xx => {
-        throw rx = null, xx
-      })), rx
+    function Op() {
+      return Tp ??= gp.e(84).then((() => gp(44617))).catch((pp => {
+        throw Tp = null, pp
+      })), Tp
     }
 
-    function ox() {
-      return vx ??= Promise.all([Bx(), (0, Kx.e)()]).then((xx => {
-        let [Ex] = xx;
-        return Ex
-      }), (xx => {
-        throw vx = null, xx
-      })), vx
+    function Dp() {
+      return zp ??= Promise.all([Op(), (0, Zp.f)()]).then((pp => {
+        let [op] = pp;
+        return op
+      }), (pp => {
+        throw zp = null, pp
+      })), zp
     }
   },
-  39830: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ax
+  40668: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => vp
     });
-    var Kx = Hx(7195),
-      rx = Hx(1460),
-      vx = Hx(720),
-      Bx = Hx(2496),
-      ox = Hx(39834),
-      fx = Hx(39822);
-    const cx = 10,
-      Tx = 3,
-      px = 3,
-      hx = [{
+    var Zp = gp(7465),
+      Tp = gp(1597),
+      zp = gp(756),
+      Op = gp(2678),
+      Dp = gp(40674),
+      ap = gp(40653);
+    const Bp = 10,
+      Ip = 3,
+      lp = 3,
+      bp = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -221,194 +221,194 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      Px = 64,
-      Zx = 69;
+      jp = 64,
+      qp = 69;
 
-    function jx(xx) {
-      return "object" !== typeof xx || null === xx || Array.isArray(xx) ? void 0 : xx
+    function Cp(pp) {
+      return "object" !== typeof pp || null === pp || Array.isArray(pp) ? void 0 : pp
     }
-    const Yx = new Set(Kx.e);
+    const ip = new Set(Zp.e);
 
-    function Sx(xx, Ex) {
-      return "string" === typeof xx ? (0, fx.p)(xx, Ex) : Ex
-    }
-
-    function dx(xx) {
-      return Sx(xx.width, Tx)
+    function Up(pp, op) {
+      return "string" === typeof pp ? (0, ap.p)(pp, op) : op
     }
 
-    function Gx(xx, Ex) {
-      var Hx;
-      const Kx = null !== (Hx = xx.applyTo) && void 0 !== Hx ? Hx : "both";
-      return "both" === Kx || Kx === Ex
+    function rp(pp) {
+      return Up(pp.width, Ip)
     }
 
-    function ux(xx) {
-      const Ex = dx(xx);
-      return "glow" === xx.style ? Ex * px : Math.ceil(Ex / 2) + 1
+    function dp(pp, op) {
+      var gp;
+      const Zp = null !== (gp = pp.applyTo) && void 0 !== gp ? gp : "both";
+      return "both" === Zp || Zp === op
     }
 
-    function ax(xx, Ex, Hx) {
-      var Kx, Tx;
-      const ax = null !== (Kx = jx(xx.info)) && void 0 !== Kx ? Kx : {},
-        Rx = "string" === typeof xx.name ? xx.name : "",
-        tx = ax.subtitle;
-      if (Array.isArray(ax.content) && 0 === ax.content.length && !(Array.isArray(tx) && tx.length > 0)) return null;
-      const Ax = "number" === typeof xx.hideNameSeed ? xx.hideNameSeed : null,
-        bx = "" === Rx || !0 === xx.mesh ? Rx : (0, rx.d)(Rx, !Hx.canSeeRealPlayerNames, Ax);
-      if (!bx && !ax.content) return null;
-      const Qx = "string" === typeof xx.colour ? xx.colour : "default",
-        nx = Object.hasOwn(vx.v, Qx) ? vx.v[Qx] : void 0,
-        wx = ax.content ? (0, fx.d)(ax.content, fx.b.DEFAULT_FONT_SIZE, Hx, nx) : [{
+    function Vp(pp) {
+      const op = rp(pp);
+      return "glow" === pp.style ? op * lp : Math.ceil(op / 2) + 1
+    }
+
+    function vp(pp, op, gp) {
+      var Zp, Ip;
+      const vp = null !== (Zp = Cp(pp.info)) && void 0 !== Zp ? Zp : {},
+        Sp = "string" === typeof pp.name ? pp.name : "",
+        Rp = vp.subtitle;
+      if (Array.isArray(vp.content) && 0 === vp.content.length && !(Array.isArray(Rp) && Rp.length > 0)) return null;
+      const Fp = "number" === typeof pp.hideNameSeed ? pp.hideNameSeed : null,
+        Ap = "" === Sp || !0 === pp.mesh ? Sp : (0, Tp.d)(Sp, !gp.canSeeRealPlayerNames, Fp);
+      if (!Ap && !vp.content) return null;
+      const yp = "string" === typeof pp.colour ? pp.colour : "default",
+        sp = Object.hasOwn(zp.r, yp) ? zp.r[yp] : void 0,
+        Jp = vp.content ? (0, ap.j)(vp.content, ap.b.DEFAULT_FONT_SIZE, gp, sp) : [{
           kind: "text",
-          text: bx,
-          size: fx.b.DEFAULT_FONT_SIZE,
-          colour: nx
+          text: Ap,
+          size: ap.b.DEFAULT_FONT_SIZE,
+          colour: sp
         }],
-        Dx = [],
-        Fx = "boolean" === typeof xx.player ? xx.player : Array.isArray(xx.ranks),
-        Xx = Fx ? (0, ox.e)(ax.backgroundColor) : null;
-      Xx && Dx.push({
+        Lp = [],
+        kp = "boolean" === typeof pp.player ? pp.player : Array.isArray(pp.ranks),
+        Mp = kp ? (0, Dp.k)(vp.backgroundColor) : null;
+      Mp && Lp.push({
         kind: "rank",
-        rank: Xx
+        rank: Mp
       });
-      for (const rx of Array.isArray(xx.ranks) ? xx.ranks : []) {
-        const xx = (0, fx.s)(rx);
-        null !== xx && void 0 !== xx && xx.nameTag && xx.visible && Dx.push({
+      for (const Tp of Array.isArray(pp.ranks) ? pp.ranks : []) {
+        const pp = (0, ap.r)(Tp);
+        null !== pp && void 0 !== pp && pp.nameTag && pp.visible && Lp.push({
           kind: "rank",
-          rank: xx
+          rank: pp
         })
       }
-      Dx.push(...wx);
-      const qx = Fx && "" !== Rx ? Hx.socialBadge(Rx) : null;
-      null !== qx && Dx.push({
+      Lp.push(...Jp);
+      const np = kp && "" !== Sp ? gp.socialBadge(Sp) : null;
+      null !== np && Lp.push({
         kind: "rank",
-        rank: Bx.m[qx]
-      }), "number" === typeof xx.aB && Dx.push({
+        rank: Op.j[np]
+      }), "number" === typeof pp.Wa && Lp.push({
         kind: "text",
-        text: ` ${xx.aB}m`,
-        size: fx.b.DEFAULT_FONT_SIZE,
+        text: ` ${pp.Wa}m`,
+        size: ap.b.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const gx = tx ? (0, fx.d)(tx, fx.b.DEFAULT_SUBTITLE_FONT_SIZE, Hx) : null,
-        Vx = "string" === typeof ax.backgroundColor ? ax.backgroundColor : "#22283b",
-        Ix = "string" === typeof ax.subtitleBackgroundColor ? ax.subtitleBackgroundColor : "#1a1e2d",
-        lx = jx(ax.healthbar),
-        yx = jx(ax.border),
-        Ux = Array.isArray(xx.effects) ? xx.effects.filter((xx => "string" === typeof xx && Yx.has(xx))) : [],
-        kx = "number" === typeof xx.health ? Math.max(0, Math.min(1, xx.health)) : null,
-        Mx = (0, fx.c)(Dx, Ex, Hx),
-        Jx = (0, fx.c)(null !== gx && void 0 !== gx ? gx : [], Ex, Hx),
-        ex = {
-          width: fx.b.EFFECT_ICON_SIZE * Ux.length,
-          height: Ux.length > 0 ? fx.b.EFFECT_ICON_SIZE : 0
+      const Xp = Rp ? (0, ap.j)(Rp, ap.b.DEFAULT_SUBTITLE_FONT_SIZE, gp) : null,
+        mp = "string" === typeof vp.backgroundColor ? vp.backgroundColor : "#22283b",
+        Wp = "string" === typeof vp.subtitleBackgroundColor ? vp.subtitleBackgroundColor : "#1a1e2d",
+        cp = Cp(vp.healthbar),
+        Gp = Cp(vp.border),
+        wp = Array.isArray(pp.effects) ? pp.effects.filter((pp => "string" === typeof pp && ip.has(pp))) : [],
+        Pp = "number" === typeof pp.health ? Math.max(0, Math.min(1, pp.health)) : null,
+        Hp = (0, ap.f)(Lp, op, gp),
+        Yp = (0, ap.f)(null !== Xp && void 0 !== Xp ? Xp : [], op, gp),
+        xp = {
+          width: ap.b.EFFECT_ICON_SIZE * wp.length,
+          height: wp.length > 0 ? ap.b.EFFECT_ICON_SIZE : 0
         },
-        mx = yx && Gx(yx, "nametag") ? ux(yx) : 0,
-        Lx = Sx(null === lx || void 0 === lx ? void 0 : lx.height, cx),
-        Ox = yx && Gx(yx, "healthbar") ? ux(yx) : 0,
-        Wx = "never" === (null !== (Tx = null === lx || void 0 === lx ? void 0 : lx.display) && void 0 !== Tx ? Tx : "onDamage") ? 0 : Lx + Ox,
-        ix = Math.max(ex.height, mx),
-        zx = Math.max(fx.b.VERTICAL_PADDING, Wx, mx);
-      let Nx = Math.max(Mx.width, Jx.width, ex.width);
-      if (yx) {
-        const xx = ux(yx) + fx.b.HORIZONTAL_PADDING / 2;
-        Nx = Math.max(Nx, Math.max(Mx.width, Jx.width) + fx.b.HORIZONTAL_PADDING + 2 * xx)
+        Qp = Gp && dp(Gp, "nametag") ? Vp(Gp) : 0,
+        Ep = Up(null === cp || void 0 === cp ? void 0 : cp.height, Bp),
+        hp = Gp && dp(Gp, "healthbar") ? Vp(Gp) : 0,
+        tp = "never" === (null !== (Ip = null === cp || void 0 === cp ? void 0 : cp.display) && void 0 !== Ip ? Ip : "onDamage") ? 0 : Ep + hp,
+        ep = Math.max(xp.height, Qp),
+        fp = Math.max(ap.b.VERTICAL_PADDING, tp, Qp);
+      let Kp = Math.max(Hp.width, Yp.width, xp.width);
+      if (Gp) {
+        const pp = Vp(Gp) + ap.b.HORIZONTAL_PADDING / 2;
+        Kp = Math.max(Kp, Math.max(Hp.width, Yp.width) + ap.b.HORIZONTAL_PADDING + 2 * pp)
       }
-      const Cx = Mx.height + Jx.height + ix + zx,
-        sx = Mx.width + fx.b.HORIZONTAL_PADDING,
-        xE = Jx.width + fx.b.HORIZONTAL_PADDING,
-        EE = Math.max(sx, xE),
-        HE = (Nx - EE) / 2,
-        KE = Math.max(ex.height, mx);
+      const Np = Hp.height + Yp.height + ep + fp,
+        po = Hp.width + ap.b.HORIZONTAL_PADDING,
+        oo = Yp.width + ap.b.HORIZONTAL_PADDING,
+        go = Math.max(po, oo),
+        Zo = (Kp - go) / 2,
+        To = Math.max(xp.height, Qp);
       return {
-        width: Nx,
-        height: Cx,
-        draw: xx => {
-          const Ex = [];
-          if (xx.fillStyle = Vx, xx.fillRect(HE, KE, EE, Mx.height), (0, fx.m)(Dx, (Nx - sx) / 2 + fx.b.HORIZONTAL_PADDING / 2, KE, Mx.height, xx, Hx, Ex), gx) {
-            const Kx = KE + Mx.height;
-            xx.fillStyle = Ix, xx.fillRect(HE, Kx, EE, Jx.height), (0, fx.m)(gx, (Nx - xE) / 2 + fx.b.HORIZONTAL_PADDING / 2, Kx, Jx.height, xx, Hx, Ex)
+        width: Kp,
+        height: Np,
+        draw: pp => {
+          const op = [];
+          if (pp.fillStyle = mp, pp.fillRect(Zo, To, go, Hp.height), (0, ap.o)(Lp, (Kp - po) / 2 + ap.b.HORIZONTAL_PADDING / 2, To, Hp.height, pp, gp, op), Xp) {
+            const Zp = To + Hp.height;
+            pp.fillStyle = Wp, pp.fillRect(Zo, Zp, go, Yp.height), (0, ap.o)(Xp, (Kp - oo) / 2 + ap.b.HORIZONTAL_PADDING / 2, Zp, Yp.height, pp, gp, op)
           }
-          let Kx = null;
-          if (null !== kx) {
-            const Ex = Cx - Lx - Ox;
-            null !== lx && void 0 !== lx && lx.backgroundColour && (xx.fillStyle = lx.backgroundColour, xx.fillRect(HE, Ex, EE, Lx)), xx.fillStyle = function(xx, Ex) {
-              const Hx = null === xx || void 0 === xx ? void 0 : xx.foregroundColour;
-              if ("string" === typeof Hx) return Hx;
-              const Kx = [...Array.isArray(Hx) && Hx.length > 0 ? Hx : hx].sort(((xx, Ex) => xx.healthFraction - Ex.healthFraction)),
-                rx = Kx.find((xx => Ex <= xx.healthFraction));
-              return (null !== rx && void 0 !== rx ? rx : Kx[Kx.length - 1]).colour
-            }(lx, kx), xx.fillRect(HE, Ex, Math.round(EE * kx), Lx), Kx = {
-              x: HE,
-              y: Ex,
-              width: EE,
-              height: Lx
+          let Zp = null;
+          if (null !== Pp) {
+            const op = Np - Ep - hp;
+            null !== cp && void 0 !== cp && cp.backgroundColour && (pp.fillStyle = cp.backgroundColour, pp.fillRect(Zo, op, go, Ep)), pp.fillStyle = function(pp, op) {
+              const gp = null === pp || void 0 === pp ? void 0 : pp.foregroundColour;
+              if ("string" === typeof gp) return gp;
+              const Zp = [...Array.isArray(gp) && gp.length > 0 ? gp : bp].sort(((pp, op) => pp.healthFraction - op.healthFraction)),
+                Tp = Zp.find((pp => op <= pp.healthFraction));
+              return (null !== Tp && void 0 !== Tp ? Tp : Zp[Zp.length - 1]).colour
+            }(cp, Pp), pp.fillRect(Zo, op, Math.round(go * Pp), Ep), Zp = {
+              x: Zo,
+              y: op,
+              width: go,
+              height: Ep
             }
           }
-          if (yx) {
-            const Ex = [];
-            Gx(yx, "nametag") && Ex.push({
-              x: HE,
-              y: KE,
-              width: EE,
-              height: Mx.height + (gx ? Jx.height : 0)
-            }), Kx && Gx(yx, "healthbar") && Ex.push(Kx), Ex.length > 0 && function(xx, Ex, Hx) {
-              const Kx = dx(Ex),
-                rx = Kx / 2,
-                vx = xx => xx.width > 0 && xx.height > 0,
-                Bx = Hx.map((xx => ({
-                  x: xx.x + rx,
-                  y: xx.y + rx,
-                  width: xx.width - Kx,
-                  height: xx.height - Kx
-                }))).filter(vx);
-              if (0 === Bx.length) return;
-              const ox = Ex => {
-                const Hx = Ex.filter(vx);
-                if (0 !== Hx.length) {
-                  xx.beginPath();
-                  for (const Ex of Hx) xx.rect(Ex.x, Ex.y, Ex.width, Ex.height);
-                  xx.stroke()
+          if (Gp) {
+            const op = [];
+            dp(Gp, "nametag") && op.push({
+              x: Zo,
+              y: To,
+              width: go,
+              height: Hp.height + (Xp ? Yp.height : 0)
+            }), Zp && dp(Gp, "healthbar") && op.push(Zp), op.length > 0 && function(pp, op, gp) {
+              const Zp = rp(op),
+                Tp = Zp / 2,
+                zp = pp => pp.width > 0 && pp.height > 0,
+                Op = gp.map((pp => ({
+                  x: pp.x + Tp,
+                  y: pp.y + Tp,
+                  width: pp.width - Zp,
+                  height: pp.height - Zp
+                }))).filter(zp);
+              if (0 === Op.length) return;
+              const Dp = op => {
+                const gp = op.filter(zp);
+                if (0 !== gp.length) {
+                  pp.beginPath();
+                  for (const op of gp) pp.rect(op.x, op.y, op.width, op.height);
+                  pp.stroke()
                 }
               };
-              if (xx.save(), xx.strokeStyle = Ex.colour, xx.lineWidth = Kx, xx.lineJoin = "round", "glow" === Ex.style) xx.shadowColor = Ex.colour, xx.shadowBlur = Kx * px, ox(Bx), ox(Bx);
-              else if ("double" === Ex.style) {
-                ox(Bx);
-                const xx = Kx + 2;
-                ox(Bx.map((Ex => ({
-                  x: Ex.x + xx,
-                  y: Ex.y + xx,
-                  width: Ex.width - 2 * xx,
-                  height: Ex.height - 2 * xx
+              if (pp.save(), pp.strokeStyle = op.colour, pp.lineWidth = Zp, pp.lineJoin = "round", "glow" === op.style) pp.shadowColor = op.colour, pp.shadowBlur = Zp * lp, Dp(Op), Dp(Op);
+              else if ("double" === op.style) {
+                Dp(Op);
+                const pp = Zp + 2;
+                Dp(Op.map((op => ({
+                  x: op.x + pp,
+                  y: op.y + pp,
+                  width: op.width - 2 * pp,
+                  height: op.height - 2 * pp
                 }))))
-              } else ox(Bx);
-              xx.restore()
-            }(xx, yx, Ex)
-          }(0, fx.g)(Ex, xx);
-          for (let rx = 0; rx < Ux.length; rx++) {
-            const Ex = Hx.effectImage(Ux[rx]);
-            Ex && (xx.imageSmoothingEnabled = !1, xx.drawImage(Ex, 5 + Zx * rx, 5, Px, Px))
+              } else Dp(Op);
+              pp.restore()
+            }(pp, Gp, op)
+          }(0, ap.m)(op, pp);
+          for (let Tp = 0; Tp < wp.length; Tp++) {
+            const op = gp.effectImage(wp[Tp]);
+            op && (pp.imageSmoothingEnabled = !1, pp.drawImage(op, 5 + qp * Tp, 5, jp, jp))
           }
         }
       }
     }
   },
-  39822: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox,
-      c: () => ux,
-      d: () => jx,
-      g: () => tx,
-      j: () => Rx,
-      m: () => ax,
-      p: () => px,
-      s: () => Px
+  40653: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Dp,
+      f: () => Vp,
+      j: () => Cp,
+      m: () => Rp,
+      n: () => Sp,
+      o: () => vp,
+      p: () => lp,
+      r: () => jp
     });
-    var Kx = Hx(720),
-      rx = Hx(452),
-      vx = Hx(2591),
-      Bx = Hx(39826);
-    const ox = {
+    var Zp = gp(756),
+      Tp = gp(432),
+      zp = gp(2787),
+      Op = gp(40660);
+    const Dp = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -417,525 +417,543 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      fx = 41;
+      ap = 41;
 
-    function cx(xx) {
-      return `bolder ${xx}px 'Jetbrains Mono'`
+    function Bp(pp) {
+      return `bolder ${pp}px 'Jetbrains Mono'`
     }
 
-    function Tx(xx) {
-      return "object" === typeof xx && null !== xx
+    function Ip(pp) {
+      return "object" === typeof pp && null !== pp
     }
 
-    function px(xx, Ex) {
-      const Hx = "number" === typeof xx ? xx : "string" === typeof xx ? Number(xx.replace("px", "")) : NaN;
-      return Number.isFinite(Hx) && Hx > 0 ? Hx : Ex
+    function lp(pp, op) {
+      const gp = "number" === typeof pp ? pp : "string" === typeof pp ? Number(pp.replace("px", "")) : NaN;
+      return Number.isFinite(gp) && gp > 0 ? gp : op
     }
 
-    function hx(xx) {
-      return Tx(xx) ? xx : void 0
+    function bp(pp) {
+      return Ip(pp) ? pp : void 0
     }
 
-    function Px(xx) {
-      const Ex = "number" === typeof xx ? Kx.x[xx] : xx;
-      return "string" === typeof Ex && Object.hasOwn(Kx.h, Ex) ? Kx.h[Ex] : void 0
+    function jp(pp) {
+      const op = "number" === typeof pp ? Zp.s[pp] : pp;
+      return "string" === typeof op && Object.hasOwn(Zp.j, op) ? Zp.j[op] : void 0
     }
 
-    function Zx(xx, Ex) {
-      return "string" === typeof xx ? xx : Tx(xx) ? "string" === typeof xx.translationKey ? Ex.translate(xx.translationKey, xx.params).map((xx => "string" === typeof xx ? xx : xx.icon)).join("") : "string" === typeof xx.entityName ? Ex.shownPlayerName(xx.entityName) : "" : void 0 === xx || null === xx ? "" : String(xx)
+    function qp(pp, op) {
+      return "string" === typeof pp ? pp : Ip(pp) ? "string" === typeof pp.translationKey ? op.translate(pp.translationKey, pp.params).map((pp => "string" === typeof pp ? pp : pp.icon)).join("") : "string" === typeof pp.entityName ? op.shownPlayerName(pp.entityName) : "" : void 0 === pp || null === pp ? "" : String(pp)
     }
 
-    function jx(xx, Ex, Hx, Kx) {
-      if (!Array.isArray(xx)) return [];
-      const vx = [];
-      for (const cx of xx) {
-        var Bx, fx;
-        if (Tx(cx) && "chatTag" in cx) {
-          vx.push({
+    function Cp(pp, op, gp, Zp) {
+      if (!Array.isArray(pp)) return [];
+      const zp = [];
+      for (const Bp of pp) {
+        var Op, ap;
+        if (Ip(Bp) && "chatTag" in Bp) {
+          zp.push({
             kind: "rank",
-            rank: cx
+            rank: Bp
           });
           continue
         }
-        if (Tx(cx) && "icon" in cx && !("mainRGB" in cx)) {
-          const xx = hx(cx.style);
-          vx.push({
+        if (Ip(Bp) && "icon" in Bp && !("mainRGB" in Bp)) {
+          const pp = bp(Bp.style);
+          zp.push({
             kind: "icon",
-            icon: String(cx.icon),
-            size: px(null === xx || void 0 === xx ? void 0 : xx.fontSize, ox.DEFAULT_FONT_SIZE),
-            colour: (0, rx._b)(xx)
+            icon: String(Bp.icon),
+            size: lp(null === pp || void 0 === pp ? void 0 : pp.fontSize, Dp.DEFAULT_FONT_SIZE),
+            colour: (0, Tp.ac)(pp)
           });
           continue
         }
-        if (Tx(cx) && (0, rx.Ab)(cx)) {
-          vx.push({
+        if (Ip(Bp) && (0, Tp.wb)(Bp)) {
+          zp.push({
             kind: "text",
             text: "",
-            size: Ex,
-            colour: Kx
+            size: op,
+            colour: Zp
           });
           continue
         }
-        let xx, Px;
-        Tx(cx) && (0, rx.zb)(cx) ? (xx = Hx.keyBindingText(String(cx.action)), Px = hx(cx.style)) : Tx(cx) && "str" in cx ? (xx = cx.str, Px = hx(cx.style)) : xx = cx;
-        const jx = px(null === (Bx = Px) || void 0 === Bx ? void 0 : Bx.fontSize, Ex),
-          Yx = null !== (fx = (0, rx._b)(Px)) && void 0 !== fx ? fx : Kx;
-        if (Tx(xx) && "string" === typeof xx.translationKey) {
-          const Ex = Hx.translate(xx.translationKey, xx.params);
-          if (Ex.some((xx => "string" !== typeof xx))) {
-            for (const xx of Ex) vx.push("string" === typeof xx ? {
+        let pp, jp;
+        Ip(Bp) && (0, Tp.vb)(Bp) ? (pp = gp.keyBindingText(String(Bp.action)), jp = bp(Bp.style)) : Ip(Bp) && "str" in Bp ? (pp = Bp.str, jp = bp(Bp.style)) : pp = Bp;
+        const Cp = lp(null === (Op = jp) || void 0 === Op ? void 0 : Op.fontSize, op),
+          ip = null !== (ap = (0, Tp.ac)(jp)) && void 0 !== ap ? ap : Zp;
+        if (Ip(pp) && "string" === typeof pp.translationKey) {
+          const op = gp.translate(pp.translationKey, pp.params);
+          if (op.some((pp => "string" !== typeof pp))) {
+            for (const pp of op) zp.push("string" === typeof pp ? {
               kind: "text",
-              text: xx,
-              size: jx,
-              colour: Yx
+              text: pp,
+              size: Cp,
+              colour: ip
             } : {
               kind: "icon",
-              icon: xx.icon,
-              size: jx
+              icon: pp.icon,
+              size: Cp
             });
             continue
           }
         }
-        vx.push({
+        zp.push({
           kind: "text",
-          text: Zx(xx, Hx),
-          size: jx,
-          colour: Yx
+          text: qp(pp, gp),
+          size: Cp,
+          colour: ip
         })
       }
-      return vx
+      return zp
     }
 
-    function Yx(xx) {
-      return void 0 !== xx && "rank" !== xx.kind
+    function ip(pp) {
+      return void 0 !== pp && "rank" !== pp.kind
     }
 
-    function Sx(xx, Ex) {
-      const Hx = Yx(xx),
-        Kx = Yx(Ex);
-      return void 0 === xx && !Kx || !Hx && void 0 === Ex ? 0 : Hx !== Kx ? .5 * ox.HORIZONTAL_PADDING : 0
+    function Up(pp, op) {
+      const gp = ip(pp),
+        Zp = ip(op);
+      return void 0 === pp && !Zp || !gp && void 0 === op ? 0 : gp !== Zp ? .5 * Dp.HORIZONTAL_PADDING : 0
     }
 
-    function dx(xx) {
-      return "rank" === xx.kind ? ox.DEFAULT_FONT_SIZE : xx.size
+    function rp(pp) {
+      return "rank" === pp.kind ? Dp.DEFAULT_FONT_SIZE : pp.size
     }
 
-    function Gx(xx, Ex, Hx) {
-      return "icon" === xx.kind ? xx.size : "rank" === xx.kind ? xx.rank.icon === Kx.l ? vx.d + ox.HORIZONTAL_PADDING : function(xx, Ex) {
-        const Hx = Ex.rankIcon(xx.rank.icon);
-        return Hx ? fx * (Hx.width / Hx.height) : fx
-      }(xx, Hx) + ox.HORIZONTAL_PADDING : (Hx.glyphsShown(xx.text), Ex.font = cx(xx.size), Ex.measureText(xx.text).width)
+    function dp(pp, op, gp) {
+      return "icon" === pp.kind ? pp.size : "rank" === pp.kind ? pp.rank.icon === Zp.k ? zp.d + Dp.HORIZONTAL_PADDING : function(pp, op) {
+        const gp = op.rankIcon(pp.rank.icon);
+        return gp ? ap * (gp.width / gp.height) : ap
+      }(pp, gp) + Dp.HORIZONTAL_PADDING : (gp.glyphsShown(pp.text), op.font = Bp(pp.size), op.measureText(pp.text).width)
     }
 
-    function ux(xx, Ex, Hx) {
-      if (0 === xx.length) return {
+    function Vp(pp, op, gp) {
+      if (0 === pp.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let Kx = 0;
-      for (const Bx of xx) Kx = Math.max(Kx, dx(Bx));
-      const rx = [];
-      let vx = Sx(void 0, xx[0]);
-      for (let Bx = 0; Bx < xx.length; Bx++) {
-        const Kx = vx;
-        vx += Gx(xx[Bx], Ex, Hx), vx += Sx(xx[Bx], xx[Bx + 1]), rx.push({
-          x: Kx,
-          width: vx - Kx
+      let Zp = 0;
+      for (const Op of pp) Zp = Math.max(Zp, rp(Op));
+      const Tp = [];
+      let zp = Up(void 0, pp[0]);
+      for (let Op = 0; Op < pp.length; Op++) {
+        const Zp = zp;
+        zp += dp(pp[Op], op, gp), zp += Up(pp[Op], pp[Op + 1]), Tp.push({
+          x: Zp,
+          width: zp - Zp
         })
       }
       return {
-        width: vx,
-        height: Kx + ox.VERTICAL_PADDING,
-        sizes: rx
+        width: zp,
+        height: Zp + Dp.VERTICAL_PADDING,
+        sizes: Tp
       }
     }
 
-    function ax(xx, Ex, Hx, Kx, rx, vx, Bx) {
-      Ex += Sx(void 0, xx[0]);
-      for (let ox = 0; ox < xx.length; ox++) {
-        const fx = Rx(xx[ox], Ex, Hx, Kx, rx, vx, Bx);
-        Ex += 0 === fx ? 0 : fx + Sx(xx[ox], xx[ox + 1])
+    function vp(pp, op, gp, Zp, Tp, zp, Op) {
+      op += Up(void 0, pp[0]);
+      for (let Dp = 0; Dp < pp.length; Dp++) {
+        const ap = Sp(pp[Dp], op, gp, Zp, Tp, zp, Op);
+        op += 0 === ap ? 0 : ap + Up(pp[Dp], pp[Dp + 1])
       }
     }
 
-    function Rx(xx, Ex, Hx, rx, Tx, px, hx, Px) {
-      var Zx;
-      if ("icon" === xx.kind) {
-        const Kx = (0, Bx.g)(xx.icon);
-        var jx;
-        if (Kx) return function(xx, Ex, Hx, Kx, rx, vx) {
-          const Bx = Kx / Math.max(xx.width, xx.height);
-          Ax(vx, new Path2D(xx.path), Ex + (Kx - xx.width * Bx) / 2, Hx + (Kx - xx.height * Bx) / 2, Bx, rx, "black")
-        }(Kx, Ex, Hx + ox.VERTICAL_PADDING / 2, xx.size, null !== (jx = xx.colour) && void 0 !== jx ? jx : "white", Tx), xx.size;
-        const rx = px.iconImage(xx.icon);
-        return rx && hx.push({
-          image: rx,
-          x: Ex,
-          y: Hx + ox.VERTICAL_PADDING / 2,
-          size: xx.size
-        }), xx.size
+    function Sp(pp, op, gp, Tp, Ip, lp, bp, jp) {
+      var qp;
+      if ("icon" === pp.kind) {
+        const Zp = (0, Op.h)(pp.icon);
+        var Cp;
+        if (Zp) return function(pp, op, gp, Zp, Tp, zp) {
+          const Op = Zp / Math.max(pp.width, pp.height);
+          Fp(zp, new Path2D(pp.path), op + (Zp - pp.width * Op) / 2, gp + (Zp - pp.height * Op) / 2, Op, Tp, "black")
+        }(Zp, op, gp + Dp.VERTICAL_PADDING / 2, pp.size, null !== (Cp = pp.colour) && void 0 !== Cp ? Cp : "white", Ip), pp.size;
+        const Tp = lp.iconImage(pp.icon);
+        return Tp && bp.push({
+          image: Tp,
+          x: op,
+          y: gp + Dp.VERTICAL_PADDING / 2,
+          size: pp.size
+        }), pp.size
       }
-      if ("rank" === xx.kind) {
-        const Bx = null !== Px && void 0 !== Px ? Px : Gx(xx, Tx, px);
-        return function(xx, Ex, Hx, rx, Bx, ox, cx) {
-          var Tx, px;
+      if ("rank" === pp.kind) {
+        const Op = null !== jp && void 0 !== jp ? jp : dp(pp, Ip, lp);
+        return function(pp, op, gp, Tp, Op, Dp, Bp) {
+          var Ip, lp;
           const {
-            rank: hx
-          } = xx;
-          if (hx.icon === Kx.l) return void(0, vx.i)(ox, Ex, Hx, rx, Bx, ((xx, Ex, Hx, Kx, rx, vx) => {
-            Ax(ox, xx, Ex, Hx, Kx, rx, vx)
+            rank: bp
+          } = pp;
+          if (bp.icon === Zp.k) return void(0, zp.i)(Dp, op, gp, Tp, Op, ((pp, op, gp, Zp, Tp, zp) => {
+            Fp(Dp, pp, op, gp, Zp, Tp, zp)
           }));
-          ox.fillStyle = hx.mainRGB, ox.fillRect(Ex, Hx, rx, Bx);
-          const Px = cx.rankIcon(hx.icon);
-          if (!Px) return;
-          const Zx = fx / Px.height,
-            jx = Ex + (rx - Px.width * Zx) / 2,
-            Yx = Hx + (Bx - fx) / 2;
-          Ax(ox, new Path2D(Px.path), jx, Yx, Zx, (null === (Tx = hx.nameTag) || void 0 === Tx ? void 0 : Tx.iconRGB) || "white", (null === (px = hx.nameTag) || void 0 === px ? void 0 : px.iconShadowRGB) || "black")
-        }(xx, Ex, Hx, Bx, rx, Tx, px), Bx
+          Dp.fillStyle = bp.mainRGB, Dp.fillRect(op, gp, Tp, Op);
+          const jp = Bp.rankIcon(bp.icon);
+          if (!jp) return;
+          const qp = ap / jp.height,
+            Cp = op + (Tp - jp.width * qp) / 2,
+            ip = gp + (Op - ap) / 2;
+          Fp(Dp, new Path2D(jp.path), Cp, ip, qp, (null === (Ip = bp.nameTag) || void 0 === Ip ? void 0 : Ip.iconRGB) || "white", (null === (lp = bp.nameTag) || void 0 === lp ? void 0 : lp.iconShadowRGB) || "black")
+        }(pp, op, gp, Op, Tp, Ip, lp), Op
       }
-      if (0 === xx.text.length) return 0;
-      const Yx = cx(xx.size);
-      Tx.font = Yx;
-      const Sx = null !== Px && void 0 !== Px ? Px : Tx.measureText(xx.text).width;
-      return function(xx, Ex, Hx, Kx, rx, vx) {
-        const Bx = ox.TEXT_SHADOW_WIDTH;
-        vx.font = Kx, vx.fillStyle = "black";
-        for (const ox of [-1, 1])
-          for (const Kx of [-1, 1]) vx.fillText(xx, Ex + Bx * ox, Hx + Bx * Kx);
-        vx.fillStyle = rx, vx.fillText(xx, Ex, Hx)
-      }(xx.text, Ex, Hx + rx - ox.VERTICAL_PADDING + 5, Yx, null !== (Zx = xx.colour) && void 0 !== Zx ? Zx : "white", Tx), Sx
+      if (0 === pp.text.length) return 0;
+      const ip = Bp(pp.size);
+      Ip.font = ip;
+      const Up = null !== jp && void 0 !== jp ? jp : Ip.measureText(pp.text).width;
+      return function(pp, op, gp, Zp, Tp, zp) {
+        const Op = Dp.TEXT_SHADOW_WIDTH;
+        zp.font = Zp, zp.fillStyle = "black";
+        for (const Dp of [-1, 1])
+          for (const Zp of [-1, 1]) zp.fillText(pp, op + Op * Dp, gp + Op * Zp);
+        zp.fillStyle = Tp, zp.fillText(pp, op, gp)
+      }(pp.text, op, gp + Tp - Dp.VERTICAL_PADDING + 5, ip, null !== (qp = pp.colour) && void 0 !== qp ? qp : "white", Ip), Up
     }
 
-    function tx(xx, Ex) {
+    function Rp(pp, op) {
       for (const {
-          image: Hx,
-          x: Kx,
-          y: rx,
-          size: vx
+          image: gp,
+          x: Zp,
+          y: Tp,
+          size: zp
         }
-        of xx) Ex.imageSmoothingEnabled = !1, Ex.drawImage(Hx, Kx, rx, vx, vx)
+        of pp) op.imageSmoothingEnabled = !1, op.drawImage(gp, Zp, Tp, zp, zp)
     }
 
-    function Ax(xx, Ex, Hx, Kx, rx, vx, Bx) {
-      const fx = ox.TEXT_SHADOW_WIDTH;
-      for (const ox of [-1, 1])
-        for (const vx of [-1, 1]) bx(xx, Ex, Hx + fx * ox, Kx + fx * vx, rx, Bx);
-      bx(xx, Ex, Hx, Kx, rx, vx)
+    function Fp(pp, op, gp, Zp, Tp, zp, Op) {
+      const ap = Dp.TEXT_SHADOW_WIDTH;
+      for (const Dp of [-1, 1])
+        for (const zp of [-1, 1]) Ap(pp, op, gp + ap * Dp, Zp + ap * zp, Tp, Op);
+      Ap(pp, op, gp, Zp, Tp, zp)
     }
 
-    function bx(xx, Ex, Hx, Kx, rx, vx) {
-      xx.save(), xx.translate(Hx, Kx), xx.scale(rx, rx), xx.fillStyle = vx, xx.fill(Ex), xx.restore()
+    function Ap(pp, op, gp, Zp, Tp, zp) {
+      pp.save(), pp.translate(gp, Zp), pp.scale(Tp, Tp), pp.fillStyle = zp, pp.fill(op), pp.restore()
     }
   },
-  39893: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => EE,
-      e: () => oE,
-      h: () => zx,
-      j: () => Cx,
-      n: () => sx,
-      q: () => xE,
-      t: () => TE,
-      x: () => Nx,
-      y: () => Wx
+  40728: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => go,
+      d: () => ao,
+      h: () => fp,
+      j: () => Np,
+      k: () => po,
+      l: () => oo,
+      o: () => bo,
+      p: () => Kp,
+      r: () => tp
     });
-    var Kx = Hx(7195),
-      rx = Hx(39928),
-      vx = Hx(37493),
-      Bx = Hx(5728),
-      ox = Hx(5720),
-      fx = Hx(1717),
-      cx = Hx(39819),
-      Tx = Hx(113),
-      px = Hx(1452),
-      hx = Hx(39834),
-      Px = Hx(39900),
-      Zx = Hx(468),
-      jx = Hx(39904);
-    const Yx = "Jetbrains Mono",
-      Sx = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      dx = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var Zp = gp(7465),
+      Tp = gp(40769),
+      zp = gp(38252),
+      Op = gp(6047),
+      Dp = gp(6041),
+      ap = gp(1892),
+      Bp = gp(40646),
+      Ip = gp(106),
+      lp = gp(1591),
+      bp = gp(40674),
+      jp = gp(40731),
+      qp = gp(441),
+      Cp = gp(40735);
+    const ip = "Jetbrains Mono",
+      Up = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      rp = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function Gx(xx) {
-      return xx.split(",").map((xx => {
-        const [Ex, Hx = Ex] = xx.slice(2).split("-");
-        return [parseInt(Ex, 16), parseInt(Hx, 16)]
+    function dp(pp) {
+      return pp.split(",").map((pp => {
+        const [op, gp = op] = pp.slice(2).split("-");
+        return [parseInt(op, 16), parseInt(gp, 16)]
       }))
     }
-    const ux = {
-        latin: Gx(Sx),
-        rest: Gx(dx)
+    const Vp = {
+        latin: dp(Up),
+        rest: dp(rp)
       },
-      ax = new RegExp(`[${ux.rest.map((xx=>{let[Ex,Hx]=xx;return`\\u{${Ex.toString(16)}}-\\u{${Hx.toString(16)}}`})).join("")}]`, "u");
+      vp = new RegExp(`[${Vp.rest.map((pp=>{let[op,gp]=pp;return`\\u{${op.toString(16)}}-\\u{${gp.toString(16)}}`})).join("")}]`, "u");
 
-    function Rx(xx) {
-      return Ex => {
-        console.warn(`[bloxd-wasm-client] the text font's ${xx} file did not load`, Ex)
+    function Sp(pp) {
+      return op => {
+        console.warn(`[bloxd-wasm-client] the text font's ${pp} file did not load`, op)
       }
     }
-    const tx = ["latin", "rest"];
-    const Ax = new Set,
-      bx = new Set;
-    let Qx = !1;
-    var nx = Hx(39917),
-      wx = Hx(10801),
-      Dx = Hx(10233),
-      Fx = Hx(10395),
-      Xx = Hx(10521),
-      qx = Hx(10657),
-      gx = Hx(10671),
-      Vx = Hx(10687),
-      Ix = Hx(39826);
-    const lx = {
-        youtube: wx.c,
-        "person-military-pointing": Dx.e,
-        sparkle: Fx.e,
-        user: Xx.g,
-        wifi: qx.faWifi,
-        wrench: gx.h,
-        zap: Vx.i,
-        ...hx.c
+    const Rp = ["latin", "rest"];
+    const Fp = new Set,
+      Ap = new Set;
+    let yp = !1;
+    var sp = gp(40753),
+      Jp = gp(11054),
+      Lp = gp(10484),
+      kp = gp(10657),
+      Mp = gp(10759),
+      np = gp(10890),
+      Xp = gp(10907),
+      mp = gp(10923),
+      Wp = gp(40660);
+    const cp = {
+        youtube: Jp.g,
+        "person-military-pointing": Lp.g,
+        sparkle: kp.c,
+        user: Mp.h,
+        wifi: np.faWifi,
+        wrench: Xp.h,
+        zap: mp.g,
+        ...bp.d
       },
-      yx = new Map(Object.entries(lx).map((xx => {
-        let [Ex, Hx] = xx;
-        return [Ex, (0, Ix.c)(Hx)]
+      Gp = new Map(Object.entries(cp).map((pp => {
+        let [op, gp] = pp;
+        return [op, (0, Wp.e)(gp)]
       })));
-    let Ux = !1;
-    const kx = new Set;
-    const Mx = 397,
-      Jx = 1,
-      ex = {
-        translate: xx => [xx],
-        keyBindingText: xx => xx,
+    let wp = !1;
+    const Pp = new Set;
+    const Hp = 397,
+      Yp = 1,
+      xp = {
+        translate: pp => [pp],
+        keyBindingText: pp => pp,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let mx = null,
-      Lx = 0,
-      Ox = "none";
+    let Qp = null,
+      Ep = 0,
+      hp = "none";
 
-    function Wx() {
-      return Lx
+    function tp() {
+      return Ep
     }
-    const ix = new Set;
+    const ep = new Set;
 
-    function zx(xx) {
-      return ix.add(xx), () => {
-        ix.delete(xx)
+    function fp(pp) {
+      return ep.add(pp), () => {
+        ep.delete(pp)
       }
     }
 
-    function Nx() {
-      Lx++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (Ax.clear(), bx.clear(), Qx = !1, Ox = "all") : "none" === Ox && (Ox = "notBoards");
-      for (const xx of ix) xx()
-    }(0, hx.i)((() => {
-      Nx(!1)
-    })), (0, fx.r)((() => {
+    function Kp() {
+      Ep++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (Fp.clear(), Ap.clear(), yp = !1, hp = "all") : "none" === hp && (hp = "notBoards");
+      for (const pp of ep) pp()
+    }(0, bp.n)((() => {
+      Kp(!1)
+    })), (0, ap.o)((() => {
       (function() {
-        const xx = Ux;
-        return Ux = !1, xx
-      })() && Nx(!1)
+        const pp = wp;
+        return wp = !1, pp
+      })() && Kp(!1)
     }));
-    const Cx = new class {
-      constructor(xx) {
-        this.loaded = xx, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const Np = new class {
+      constructor(pp) {
+        this.loaded = pp, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(Yx, `url(${(0,jx.e)()}) format("woff2")`, {
-            unicodeRange: Sx
-          }).load().then((xx => {
-            document.fonts.add(xx), this.land("latin")
-          }), Rx("Latin"));
-          const xx = new FontFace(Yx, `url(${(0,jx.g)()}) format("woff2")`, {
-            unicodeRange: dx,
+          this.latin = new FontFace(ip, `url(${(0,Cp.f)()}) format("woff2")`, {
+            unicodeRange: Up
+          }).load().then((pp => {
+            document.fonts.add(pp), this.land("latin")
+          }), Sp("Latin"));
+          const pp = new FontFace(ip, `url(${(0,Cp.g)()}) format("woff2")`, {
+            unicodeRange: rp,
             display: "swap"
           });
-          document.fonts.add(xx), xx.loaded.then((() => {
+          document.fonts.add(pp), pp.loaded.then((() => {
             this.land("rest")
-          }), Rx("rest")), this.rest = xx, this.restWanted && xx.load()
+          }), Sp("rest")), this.rest = pp, this.restWanted && pp.load()
         }
         return this.latin
       }
-      land(xx) {
-        this.landed.add(xx), this.loaded(xx)
+      land(pp) {
+        this.landed.add(pp), this.loaded(pp)
       }
-      drawsWithout(xx, Ex) {
-        return !this.landed.has(xx) && ("latin" === xx || ax.test(Ex) || Ex.includes("\\u"))
+      drawsWithout(pp, op) {
+        return !this.landed.has(pp) && ("latin" === pp || vp.test(op) || op.includes("\\u"))
       }
       loadRest() {
-        var xx;
-        this.restWanted || (this.restWanted = !0, null === (xx = this.rest) || void 0 === xx || xx.load())
+        var pp;
+        this.restWanted || (this.restWanted = !0, null === (pp = this.rest) || void 0 === pp || pp.load())
       }
-      async untilLoadedFor(xx) {
-        await this.load(), this.loadFor(xx), await document.fonts.load(`16px '${Yx}'`, xx).catch((Ex => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", xx, Ex)
+      async untilLoadedFor(pp) {
+        await this.load(), this.loadFor(pp), await document.fonts.load(`16px '${ip}'`, pp).catch((op => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", pp, op)
         }))
       }
-      loadFor(xx) {
-        !this.restWanted && ax.test(xx) && this.loadRest()
+      loadFor(pp) {
+        !this.restWanted && vp.test(pp) && this.loadRest()
       }
-    }((xx => {
-      Nx(function(xx) {
-        return Ax.has(xx)
-      }(xx))
+    }((pp => {
+      Kp(function(pp) {
+        return Fp.has(pp)
+      }(pp))
     }));
 
-    function sx(xx) {
-      Object.assign(ex, xx), ex.loadsFontRest && Cx.loadRest(), Nx(!1)
+    function po(pp) {
+      Object.assign(xp, pp), xp.loadsFontRest && Np.loadRest(), Kp(!1)
     }
 
-    function xE(xx) {
-      if (xx === mx) return;
-      const Ex = mx;
-      mx = xx,
-        function(xx) {
-          if (Qx) return !0;
-          const Ex = xx.flatMap((xx => null === xx ? [] : [(0, Zx.wc)(xx)]));
-          for (const Hx of bx)
-            for (const xx of Ex)
-              if (Hx.includes(xx)) return !0;
+    function oo(pp) {
+      if (pp === Qp) return;
+      const op = Qp;
+      Qp = pp,
+        function(pp) {
+          if (yp) return !0;
+          const op = pp.flatMap((pp => null === pp ? [] : [(0, qp.sc)(pp)]));
+          for (const gp of Ap)
+            for (const pp of op)
+              if (gp.includes(pp)) return !0;
           return !1
-        }([Ex, xx]) && Nx()
+        }([op, pp]) && Kp()
     }
 
-    function EE(xx) {
-      if ("none" === Ox || null === xx) return;
-      xx(Mx, "all" === Ox ? 0 : Jx, new Uint8Array(0)) && (Ox = "none")
+    function go(pp) {
+      if ("none" === hp || null === pp) return;
+      pp(Hp, "all" === hp ? 0 : Yp, new Uint8Array(0)) && (hp = "none")
     }
-    const HE = new Map,
-      KE = new Map;
+    const Zo = new Map,
+      To = new Map;
 
-    function rE(xx, Ex, Hx) {
-      var Kx;
-      const rx = Hx ? `${xx}#${Hx.join(",")}` : xx,
-        vx = HE.get(rx);
-      if (vx) return vx.image;
-      const Bx = {
-        image: null !== (Kx = KE.get(rx)) && void 0 !== Kx ? Kx : null
+    function zo(pp, op, gp) {
+      var Zp;
+      const Tp = gp ? `${pp}#${gp.join(",")}` : pp,
+        zp = Zo.get(Tp);
+      if (zp) return zp.image;
+      const Op = {
+        image: null !== (Zp = To.get(Tp)) && void 0 !== Zp ? Zp : null
       };
-      return HE.set(rx, Bx), Ex().then((async xx => {
-        if (null === xx) return null;
-        const Ex = new Image;
-        Ex.crossOrigin = "anonymous", Ex.src = xx, await Ex.decode();
-        const Kx = await createImageBitmap(Ex);
-        if (!Hx) return Kx;
+      return Zo.set(Tp, Op), op().then((async pp => {
+        if (null === pp) return null;
+        const op = new Image;
+        op.crossOrigin = "anonymous", op.src = pp, await op.decode();
+        const Zp = await createImageBitmap(op);
+        if (!gp) return Zp;
         try {
-          return function(xx, Ex) {
-            let [Hx, Kx, rx] = Ex;
-            const vx = (0, cx.h)(xx.width, xx.height),
+          return function(pp, op) {
+            let [gp, Zp, Tp] = op;
+            const zp = (0, Bp.d)(pp.width, pp.height),
               {
-                canvas: Bx
-              } = vx;
-            return vx.drawImage(xx, 0, 0), vx.globalCompositeOperation = "multiply", vx.fillStyle = `rgb(${Hx}, ${Kx}, ${rx})`, vx.fillRect(0, 0, Bx.width, Bx.height), vx.globalCompositeOperation = "destination-in", vx.drawImage(xx, 0, 0), Bx
-          }(Kx, Hx)
+                canvas: Op
+              } = zp;
+            return zp.drawImage(pp, 0, 0), zp.globalCompositeOperation = "multiply", zp.fillStyle = `rgb(${gp}, ${Zp}, ${Tp})`, zp.fillRect(0, 0, Op.width, Op.height), zp.globalCompositeOperation = "destination-in", zp.drawImage(pp, 0, 0), Op
+          }(Zp, gp)
         } finally {
-          Kx.close()
+          Zp.close()
         }
-      })).then((xx => {
-        HE.get(rx) === Bx && KE.delete(rx), xx !== Bx.image && (Bx.image = xx, Nx(!1))
-      }), (Ex => {
-        console.warn(`[bloxd-wasm-client] text icon ${xx} did not load`, Ex), HE.get(rx) === Bx && (HE.delete(rx), KE.delete(rx), null !== Bx.image && Nx(!1))
-      })), Bx.image
-    }(0, Px.e)((() => {
-      KE.clear();
-      for (const [xx, {
-          image: Ex
-        }] of HE) null !== Ex && KE.set(xx, Ex);
-      HE.clear(), Nx(!1)
+      })).then((pp => {
+        Zo.get(Tp) === Op && To.delete(Tp), pp !== Op.image && (Op.image = pp, Kp(!1))
+      }), (op => {
+        console.warn(`[bloxd-wasm-client] text icon ${pp} did not load`, op), Zo.get(Tp) === Op && (Zo.delete(Tp), To.delete(Tp), null !== Op.image && Kp(!1))
+      })), Op.image
+    }(0, jp.c)((() => {
+      To.clear();
+      for (const [pp, {
+          image: op
+        }] of Zo) null !== op && To.set(pp, op);
+      Zo.clear(), Kp(!1)
     }));
-    const vE = new Set(Kx.e),
-      BE = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const Oo = new Set(Zp.e),
+      Do = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function oE() {
-      (0, nx.e)().catch((() => {}))
+    function ao() {
+      (0, sp.e)().catch((() => {}))
     }
 
-    function fE(xx) {
-      return vE.has(xx) ? rE(`icon:${xx}`, (async () => {
-        var Ex, Hx;
-        return null !== (Ex = null === (Hx = (0, Px.k)()) || void 0 === Hx ? void 0 : Hx.textureUrl(xx)) && void 0 !== Ex ? Ex : (await (0, nx.d)()).ingameIconUrl(xx)
+    function Bo(pp) {
+      return Oo.has(pp) ? zo(`icon:${pp}`, (async () => {
+        var op, gp;
+        return null !== (op = null === (gp = (0, jp.f)()) || void 0 === gp ? void 0 : gp.textureUrl(pp)) && void 0 !== op ? op : (await (0, sp.d)()).ingameIconUrl(pp)
       })) : null
     }
-    let cE = "unasked";
-    const TE = {
+    let Io = "unasked";
+    const bo = {
       get canSeeRealPlayerNames() {
-        return Tx.featureFlags.canSeeRealPlayerNames
+        return Ip.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Tx.featureFlags.canSeePlayerWrittenText
+        return Ip.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return mx
+        return Qp
       },
-      shownPlayerName: xx => (0, px.f)(xx, ex.hiddenNames),
-      translate: (xx, Ex) => {
-        const Hx = "object" === typeof Ex && null !== Ex ? Ex : void 0;
-        return ex.translate(xx, (0, px.j)(Hx, ex.hiddenNames))
+      shownPlayerName: pp => (0, lp.d)(pp, xp.hiddenNames),
+      translate: (pp, op) => {
+        const gp = "object" === typeof op && null !== op ? op : void 0;
+        return xp.translate(pp, (0, lp.f)(gp, xp.hiddenNames))
       },
-      keyBindingText: xx => ex.keyBindingText(xx),
-      socialBadge: xx => ex.socialBadge(xx, ex.hiddenNames),
-      iconImage: function(xx) {
-        if (vE.has(xx)) return fE(xx);
-        if ("unasked" === cE && (cE = "loading", (0, ox.h)().then((() => {
-            cE = "in", Nx(!1)
-          }), (xx => {
-            cE = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", xx)
-          }))), "in" !== cE) return null;
-        const Ex = (0, Bx.b)(xx),
-          Hx = void 0 === Ex ? void 0 : (0, vx.itemTypeNameOf)(Ex);
-        if ("Gun" === Hx) return null;
-        const Kx = (0, ox.e)(xx),
-          fx = void 0 !== Hx && BE.has(Hx);
-        if (fx && void 0 === Kx) return null;
-        const cx = void 0 !== Ex && "GrayscaleArmour" === (0, vx.itemTypeOf)(Ex) || Object.hasOwn(rx.c, xx),
-          Tx = null !== Kx && void 0 !== Kx ? Kx : xx;
-        return rE(fx ? `block:${Tx}` : `item:${Tx}`, (async () => {
-          var xx, Ex;
-          const Hx = (0, Px.k)(),
-            Kx = await (0, nx.e)();
-          return null !== (xx = null !== (Ex = null === Hx || void 0 === Hx ? void 0 : Hx.textureUrl(Tx)) && void 0 !== Ex ? Ex : Kx.itemSpriteUrl(Tx)) && void 0 !== xx ? xx : fx ? null : Kx.notFoundUrl()
-        }), cx ? (0, rx.e)(xx) : void 0)
+      keyBindingText: pp => xp.keyBindingText(pp),
+      socialBadge: pp => xp.socialBadge(pp, xp.hiddenNames),
+      iconImage: function(pp) {
+        if (Oo.has(pp)) return Bo(pp);
+        if ("unasked" === Io && (Io = "loading", (0, Dp.g)().then((() => {
+            Io = "in", Kp(!1)
+          }), (pp => {
+            Io = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", pp)
+          }))), "in" !== Io) return null;
+        const op = (0, Op.d)(pp),
+          gp = void 0 === op ? void 0 : (0, zp.itemTypeNameOf)(op);
+        if ("Gun" === gp) return null;
+        const Zp = (0, Dp.e)(pp),
+          ap = void 0 !== gp && Do.has(gp);
+        if (ap && void 0 === Zp) return null;
+        const Bp = void 0 !== op && "GrayscaleArmour" === (0, zp.itemTypeOf)(op) || Object.hasOwn(Tp.c, pp),
+          Ip = null !== Zp && void 0 !== Zp ? Zp : pp;
+        return zo(ap ? `block:${Ip}` : `item:${Ip}`, (async () => {
+          var pp, op;
+          const gp = (0, jp.f)(),
+            Zp = await (0, sp.e)();
+          return null !== (pp = null !== (op = null === gp || void 0 === gp ? void 0 : gp.textureUrl(Ip)) && void 0 !== op ? op : Zp.itemSpriteUrl(Ip)) && void 0 !== pp ? pp : ap ? null : Zp.notFoundUrl()
+        }), Bp ? (0, Tp.f)(pp) : void 0)
       },
-      effectImage: fE,
-      rankIcon: function(xx) {
-        const Ex = yx.get(xx);
-        if (Ex) return Ex;
-        const Hx = (0, fx.f)(xx, (0, fx.l)(xx));
-        if (!Hx) return (0, fx.h)("brands") && (0, fx.h)("solid") ? kx.has(xx) || (kx.add(xx), console.warn(`[bloxd-wasm-client] unknown rank icon "${xx}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Ux = !0, null;
-        const Kx = (0, Ix.c)(Hx);
-        return yx.set(xx, Kx), Kx
+      effectImage: Bo,
+      rankIcon: function(pp) {
+        const op = Gp.get(pp);
+        if (op) return op;
+        const gp = (0, ap.h)(pp, (0, ap.j)(pp));
+        if (!gp) return (0, ap.i)("brands") && (0, ap.i)("solid") ? Pp.has(pp) || (Pp.add(pp), console.warn(`[bloxd-wasm-client] unknown rank icon "${pp}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : wp = !0, null;
+        const Zp = (0, Wp.e)(gp);
+        return Gp.set(pp, Zp), Zp
       },
-      glyphsShown: xx => {
-        Cx.loadFor(xx)
+      glyphsShown: pp => {
+        Np.loadFor(pp)
       },
-      boardDrawn: (xx, Ex) => {
-        ! function(xx, Ex, Hx) {
-          for (const Kx of tx) Hx.drawsWithout(Kx, xx) && Ax.add(Kx);
-          !Ex || Qx || bx.has(xx) || (bx.add(xx), bx.size > 64 && (bx.clear(), Qx = !0))
-        }(xx, Ex, Cx)
+      boardDrawn: (pp, op) => {
+        ! function(pp, op, gp) {
+          for (const Zp of Rp) gp.drawsWithout(Zp, pp) && Fp.add(Zp);
+          !op || yp || Ap.has(pp) || (Ap.add(pp), Ap.size > 64 && (Ap.clear(), yp = !0))
+        }(pp, op, Np)
       }
     }
   },
-  39928: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      let Ex = vx[xx];
-      const Hx = xx.split(" ");
-      if (Hx.splice(Hx.length - 2, 2), Hx.length > 0) {
-        const xx = Hx.join(" "),
-          Kx = rx[xx];
-        Kx && (Ex = Kx)
-      }
-      return Ex
+  40735: (pp, op, gp) => {
+    function Zp() {
+      return gp(40739)
     }
-    Hx.d(Ex, {
-      c: () => vx,
-      e: () => Kx
+
+    function Tp() {
+      return gp(40744)
+    }
+
+    function zp(pp) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(pp)
+    }
+    gp.d(op, {
+      c: () => zp,
+      f: () => Zp,
+      g: () => Tp
+    })
+  },
+  40769: (pp, op, gp) => {
+    function Zp(pp) {
+      let op = zp[pp];
+      const gp = pp.split(" ");
+      if (gp.splice(gp.length - 2, 2), gp.length > 0) {
+        const pp = gp.join(" "),
+          Zp = Tp[pp];
+        Zp && (op = Zp)
+      }
+      return op
+    }
+    gp.d(op, {
+      c: () => zp,
+      f: () => Zp
     });
-    const rx = {
+    const Tp = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -953,7 +971,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      vx = {
+      zp = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -961,12 +979,18 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  7195: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Kx
+  7465: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Zp
     });
-    const Kx = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const Zp = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+  },
+  40739: (pp, op, gp) => {
+    pp.exports = gp.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  },
+  40744: (pp, op, gp) => {
+    pp.exports = gp.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

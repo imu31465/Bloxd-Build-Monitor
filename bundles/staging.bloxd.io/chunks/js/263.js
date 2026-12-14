@@ -1,331 +1,199 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  66742: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      MobPreview: () => px
+  37722: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      RENDERER_STORAGE_KEY: () => ap,
+      checkShaderPackPreset: () => qp,
+      parseHarnessParams: () => Ip,
+      parseShaderPack: () => ip,
+      sceneWithWorldParams: () => dp
     });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(40418),
-      ox = Hx(37555),
-      fx = Hx(40395),
-      cx = Hx(1482);
+    const Zp = 72e4,
+      Tp = {
+        dawn: 675,
+        sunrise: 697.5,
+        day: 0,
+        midday: 195,
+        afternoon: 195,
+        evening: 390,
+        sunset: 412.5,
+        dusk: 390,
+        night: 435,
+        midnight: 555
+      };
 
-    function Tx(xx) {
-      return ox.k.openMob(xx)
-    }
-    const px = (0, Kx.memo)((function(xx) {
-      let {
-        mobType: Ex,
-        variation: Hx = null,
-        animation: rx = fx.g,
-        className: ox
-      } = xx;
-      const px = (0, Kx.useRef)(null),
-        hx = (0, Kx.useMemo)((() => ({
-          mobType: Ex,
-          variation: Hx,
-          animation: rx
-        })), [Ex, Hx, rx]);
-      return (0, Bx.c)(px, Tx, hx), (0, cx.jsx)("div", {
-        className: vx()("MobPreview", ox),
-        ref: px
-      })
-    }))
-  },
-  40418: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
-    });
-    var Kx = Hx(76),
-      rx = Hx(5231);
-
-    function vx(xx, Ex, Hx) {
-      const vx = (0, Kx.useRef)(null),
-        {
-          width: Bx,
-          height: ox
-        } = (0, rx.d)(xx);
-      (0, Kx.useEffect)((() => {
-        const Hx = Ex(xx.current);
-        return vx.current = Hx, () => {
-          Hx.close(), vx.current = null
-        }
-      }), [xx, Ex]), (0, Kx.useEffect)((() => {
-        Bx <= 0 || ox <= 0 || vx.current.resize(Bx, ox)
-      }), [Bx, ox]), (0, Kx.useEffect)((() => {
-        vx.current.show(Hx)
-      }), [Hx])
-    }
-  },
-  40395: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => hx,
-      c: () => px,
-      g: () => fx
-    });
-    var Kx = Hx(40402),
-      rx = Hx(40397);
-
-    function vx(xx, Ex) {
-      let [Hx, Kx, rx] = xx;
-      return [0, .5, 1].map((xx => ({
-        timeFraction: xx,
-        rotation: {
-          kr: "catmull-rom-spline",
-          point: [Hx, Kx, rx + (.5 === xx ? Ex : 0)]
-        }
-      })))
+    function zp(pp) {
+      if (null === pp) return null;
+      const op = pp.trim().toLowerCase();
+      if (Object.hasOwn(Tp, op)) return Tp[op];
+      const gp = Number(op);
+      if ("" === op || !Number.isFinite(gp)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(Tp).join(", ")}, got "${pp}"`);
+      const zp = Zp / 1e3;
+      return (gp % zp + zp) % zp
     }
 
-    function Bx(xx, Ex, Hx) {
-      return {
-        Vr: 3200,
-        loop: !0,
-        lr: {
-          Root: {
-            timeline: [0, .5, 1].map((xx => ({
-              timeFraction: xx,
-              position: {
-                kr: "catmull-rom-spline",
-                point: [0, .5 === xx ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((xx => ({
-              timeFraction: xx,
-              rotation: {
-                kr: "catmull-rom-spline",
-                point: [0, .25 === xx ? .12 : .75 === xx ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: vx(xx, Hx)
-          },
-          ArmRightMesh: {
-            timeline: vx(Ex, -Hx)
+    function Op(pp) {
+      const op = pp.get("skyTimePerFrame");
+      if (null === op) return null;
+      const gp = Number(op);
+      if ("" === op || !Number.isFinite(gp) || gp <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${op}"`);
+      if (!pp.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (pp.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return gp
+    }
+    var Dp = gp(5576);
+    const ap = "bloxdRenderer";
+
+    function Bp(pp) {
+      return "babylon" !== pp
+    }
+
+    function Ip(pp) {
+      var op, gp, Zp, Tp, Dp, Ip;
+      const qp = new URLSearchParams(pp);
+      if (qp.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const Cp = qp.get("renderer"),
+        Up = null !== Cp && void 0 !== Cp ? Cp : "babylon";
+      if ("babylon" !== Up && "lite" !== Up) throw new Error(`Unknown renderer "${Up}" - use babylon or lite`);
+      const rp = null !== (op = qp.get("backend")) && void 0 !== op ? op : Bp(Up) ? "webgpu" : "webgl";
+      if ("webgl" !== rp && "webgpu" !== rp) throw new Error(`Unknown backend "${rp}" - use webgl or webgpu`);
+      if (Bp(Up) && "webgpu" !== rp) throw new Error(`renderer=${Up} is WebGPU only: drop backend=${rp} or use backend=webgpu`);
+      if ("babylon" === Up && "webgl" !== rp) throw new Error(`Babylon draws only on WebGL: drop backend=${rp}, or use renderer=lite for WebGPU`);
+      const dp = {};
+      for (const [zp, Op] of qp)
+        if (zp.startsWith("ls.")) {
+          if (zp.slice(3) === ap) throw new Error(`ls.${ap} is not allowed: use renderer=babylon|lite`);
+          try {
+            dp[zp.slice(3)] = JSON.parse(Op)
+          } catch {
+            dp[zp.slice(3)] = Op
           }
-        }
+        } return {
+        ip: null !== (gp = qp.get("ip")) && void 0 !== gp ? gp : "smoke",
+        backend: rp,
+        renderer: Up,
+        width: Vp(qp.get("w")),
+        height: Vp(qp.get("h")),
+        fW: Rp(qp.get("aa")),
+        freeRun: null !== (Zp = Rp(qp.get("freeRun"))) && void 0 !== Zp && Zp,
+        rigOverlay: null !== (Tp = Rp(qp.get("rigOverlay"))) && void 0 !== Tp && Tp,
+        meshWorkers: null !== (Dp = Vp(qp.get("meshWorkers"))) && void 0 !== Dp ? Dp : 1,
+        worldSeed: qp.get("worldSeed"),
+        worldCenter: vp(qp.get("worldCenter")),
+        worldDistance: Sp(qp.get("worldDistance")),
+        storageOverrides: dp,
+        jb: ip(qp),
+        packSeconds: bp(qp, "packSeconds", Up),
+        packSecondsPerFrame: jp(qp, Up),
+        sunDegreesPerFrame: lp(qp.get("sunDegreesPerFrame")),
+        skyTime: zp(qp.get("skyTime")),
+        skyTimePerFrame: Op(qp),
+        skyCellsBench: null !== (Ip = Rp(qp.get("skyCellsBench"))) && void 0 !== Ip && Ip
       }
     }
-    const ox = Bx([0, 0, 0], [0, 0, 0], .07),
-      fx = (0, rx.d)((0, Kx.f)(ox), "mobIdle"),
-      cx = Bx([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Tx = Bx([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      px = (0, rx.d)((0, Kx.f)(cx), "gunReady"),
-      hx = (0, rx.d)((0, Kx.f)(Tx), "gunAimed")
-  },
-  37567: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
-    });
-    const Kx = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      rx = {
-        ...Kx,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      vx = {
-        player: Kx,
-        store: rx,
-        showcase: {
-          ...rx,
-          target: [0, 1.9, 0]
-        }
-      }
-  },
-  37564: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      f: () => cx
-    });
-    var Kx = Hx(1891),
-      rx = Hx(37567);
 
-    function vx(xx) {
-      var Ex;
+    function lp(pp) {
+      if (null === pp) return null;
+      const op = Number(pp);
+      if ("" === pp || !Number.isFinite(op) || op <= 0 || op > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${pp}"`);
+      return op
+    }
+
+    function bp(pp, op, gp) {
+      const Zp = pp.get(op);
+      if (null === Zp) return null;
+      if ("lite" !== gp) throw new Error(`${op}= needs renderer=lite: shader packs run on Lite only`);
+      const Tp = Number(Zp);
+      if ("" === Zp || !Number.isFinite(Tp) || Tp < 0) throw new Error(`Expected ${op}= in seconds, 0 or more, got "${Zp}"`);
+      return Tp
+    }
+
+    function jp(pp, op) {
+      const gp = bp(pp, "packSecondsPerFrame", op);
+      if (null !== gp && !pp.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return gp
+    }
+
+    function qp(pp) {
+      if (!pp.has("shaderPackPreset")) return;
+      if (null === (0, Dp.j)(pp)) throw new Error(`Unknown shaderPackPreset "${pp.get("shaderPackPreset")}" - use ${Dp.d.join(", ")}`);
+      const op = Cp(pp);
+      if (pp.has("shaderPackUrl") || void 0 !== op) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === op ? "shaderPackUrl=" : `variants=${op.trim()}`))
+    }
+
+    function Cp(pp) {
+      var op;
+      return (null !== (op = pp.get("variants")) && void 0 !== op ? op : "").split(",").find((pp => pp.trim().startsWith("liteShaderPack")))
+    }
+
+    function ip(pp) {
+      var op;
+      const gp = pp.get("shaderPackUrl"),
+        Zp = null !== (op = pp.get("shaderPackMode")) && void 0 !== op ? op : "strict";
+      if (null === gp) {
+        if (pp.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+        return null
+      }
+      if ("lite" !== pp.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(pp) {
+          return "strict" === pp || "allow" === pp
+        }(Zp)) throw new Error(`Unknown shaderPackMode "${Zp}" - use strict or allow`);
+      const Tp = Cp(pp);
+      if (void 0 !== Tp) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Tp.trim()}`);
       return {
-        ...rx.c.store,
-        yaw: rx.c.store.yaw + (null !== (Ex = Kx.b[xx].previewYaw) && void 0 !== Ex ? Ex : 0)
+        url: gp,
+        mode: Zp
       }
     }
+    const Up = [2, 10],
+      rp = [2, 3];
 
-    function Bx(xx, Ex) {
-      xx instanceof Promise ? xx.then(Ex).catch((xx => {
-        console.error("Couldn't open the preview", xx)
-      })) : Ex(xx)
-    }
-    class ox {
-      constructor(xx) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Bx(xx, (xx => {
-          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(this.size.width, this.size.height), null !== this.view && xx.show(this.view))
-        }))
+    function dp(pp, op) {
+      var gp, Zp, Tp, zp;
+      const Op = op.worldDistance;
+      if (null !== Op) {
+        if ("worldgen" !== pp.Xl.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${pp.name}'s world is ${pp.Xl.type}`);
+        const [op, gp] = Op, [Zp, Tp] = Up, [zp, Dp] = rp;
+        if (op < Zp || op > Tp || gp < zp || gp > Dp) throw new Error(`worldDistance=${op},${gp} is outside the client's clamp (horizontal ${Zp}-${Tp}, vertical ${zp}-${Dp})`)
       }
-      show(xx) {
-        var Ex;
-        this.view = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.show(xx)
-      }
-      resize(xx, Ex) {
-        var Hx;
-        this.size = {
-          width: xx,
-          height: Ex
-        }, null === (Hx = this.opened) || void 0 === Hx || Hx.resize(xx, Ex)
-      }
-      close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
-      }
-    }
-    class fx {
-      constructor(xx) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(xx).then((xx => xx.ready)), Bx(xx, (xx => {
-          if (this.closed) xx.close();
-          else {
-            this.opened = xx, null !== this.size && xx.resize(...this.size);
-            for (const [Ex, Hx] of this.cosmetics) xx.setCosmetic(Ex, Hx);
-            null !== this.armour && xx.setArmour(this.armour), this.still && xx.setStill(!0), this.parked && xx.setParked(!0)
-          }
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var xx, Ex;
-        return null !== (xx = null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.isReady()) && void 0 !== xx && xx
-      }
-      setCosmetic(xx, Ex) {
-        var Hx;
-        this.cosmetics.set(xx, Ex), null === (Hx = this.opened) || void 0 === Hx || Hx.setCosmetic(xx, Ex)
-      }
-      setNametag(xx) {
-        var Ex;
-        null === (Ex = this.opened) || void 0 === Ex || Ex.setNametag(xx)
-      }
-      playEmote(xx) {
-        var Ex;
-        null === (Ex = this.opened) || void 0 === Ex || Ex.playEmote(xx)
-      }
-      setArmour(xx) {
-        var Ex;
-        this.armour = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setArmour(xx)
-      }
-      setParked(xx) {
-        var Ex;
-        this.parked = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setParked(xx)
-      }
-      setStill(xx) {
-        var Ex;
-        this.still = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setStill(xx)
-      }
-      setOrbit(xx) {
-        var Ex;
-        null === (Ex = this.opened) || void 0 === Ex || Ex.setOrbit(xx)
-      }
-      resetCamera() {
-        var xx;
-        null === (xx = this.opened) || void 0 === xx || xx.resetCamera()
-      }
-      async untilDrawn(xx) {
-        var Ex;
-        await this.ready, await (null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.untilDrawn(xx))
-      }
-      resize() {
-        for (var xx, Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
-        this.size = Hx, null === (xx = this.opened) || void 0 === xx || xx.resize(...Hx)
-      }
-      close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
-      }
-    }
-    const cx = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(xx) {
-        this.host = xx
-      }
-      setDefaultHost(xx) {
-        this.makeDefault = xx
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
+      return "worldgen" !== pp.Xl.type || null === op.worldSeed && null === op.worldCenter && null === Op ? pp : {
+        ...pp,
+        Xl: {
+          ...pp.Xl,
+          seed: null !== (gp = op.worldSeed) && void 0 !== gp ? gp : pp.Xl.seed,
+          center: null !== (Zp = op.worldCenter) && void 0 !== Zp ? Zp : pp.Xl.center,
+          horizontalDistance: null !== (Tp = null === Op || void 0 === Op ? void 0 : Op[0]) && void 0 !== Tp ? Tp : pp.Xl.horizontalDistance,
+          verticalDistance: null !== (zp = null === Op || void 0 === Op ? void 0 : Op[1]) && void 0 !== zp ? zp : pp.Xl.verticalDistance
         }
-        return this.host
-      }
-      openMob(xx) {
-        return new ox(this.current().openMob(xx))
-      }
-      openPet(xx) {
-        return new ox(this.current().openPet(xx))
-      }
-      openMobLineup(xx) {
-        return new ox(this.current().openMobLineup(xx))
-      }
-      client() {
-        return this.current().client
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(xx, Ex) {
-        return new fx(this.current().openCharacter(xx, Ex))
-      }
-    }
-  },
-  37555: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx.c,
-      g: () => Bx,
-      k: () => Kx.f
-    });
-    var Kx = Hx(37564);
-    class rx {
-      constructor(xx) {
-        this.load = xx, this.loaded = null, this.loading = null
-      }
-      run(xx) {
-        return null !== this.loaded ? xx(this.loaded) : (this.loading ??= this.load().then((xx => (this.loaded = xx, xx)), (xx => {
-          throw this.loading = null, xx
-        })), this.loading.then(xx))
-      }
-    }
-    class vx {
-      constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(130), Hx.e(293), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(284)]).then((() => Hx(42630))))), this.characterScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(196), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(260), Hx.e(130), Hx.e(293), Hx.e(125), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(203)]).then((() => Hx(43617)))))
-      }
-      openMob(xx) {
-        return this.mobScene.run((Ex => Ex.openMobPreview(xx)))
-      }
-      openPet(xx) {
-        return this.mobScene.run((Ex => Ex.openPetPreview(xx)))
-      }
-      openMobLineup(xx) {
-        return this.mobScene.run((Ex => Ex.openMobLineupPreview(xx)))
-      }
-      openCharacter(xx, Ex) {
-        return this.characterScene.run((Hx => Hx.openCharacterPreview(xx, Ex)))
       }
     }
 
-    function Bx(xx) {
-      return Kx.f.openMobLineup(xx)
+    function Vp(pp) {
+      if (null === pp) return null;
+      const op = Number(pp);
+      if (!Number.isInteger(op) || op <= 0) throw new Error(`Expected a positive integer, got "${pp}"`);
+      return op
     }
-    Kx.f.setDefaultHost((() => new vx))
+
+    function vp(pp) {
+      if (null === pp) return null;
+      const op = pp.split(",").map(Number);
+      if (3 !== op.length || op.some((pp => !Number.isFinite(pp)))) throw new Error(`Expected x,y,z, got "${pp}"`);
+      return [op[0], op[1], op[2]]
+    }
+
+    function Sp(pp) {
+      if (null === pp) return null;
+      const op = pp.split(",").map(Number);
+      if (2 !== op.length || op.some((pp => !Number.isInteger(pp) || pp <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${pp}"`);
+      return [op[0], op[1]]
+    }
+
+    function Rp(pp) {
+      return null === pp || "" === pp ? null : "0" !== pp && "false" !== pp
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

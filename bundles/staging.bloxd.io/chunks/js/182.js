@@ -1,187 +1,196 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  9076: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      forgetOwnShaderPack: () => ax,
-      forgetShaderPackActiveHint: () => Vx,
-      isOtherApiVersion: () => Fx,
-      isShaderPackActive: () => wx,
-      loadOwnShaderPack: () => ux,
-      pageShaderPackValidationVersion: () => Xx,
-      reconcileStoredShaderPackHint: () => gx,
-      removeShaderPack: () => Qx,
-      removeShaderPackIf: () => nx,
-      replaceShaderPack: () => tx,
-      restoreOwnShaderPack: () => Gx,
-      saveShaderPack: () => Sx,
-      saveShaderPackIfNone: () => Rx,
-      shaderPackNeedsCheck: () => qx,
-      storedPackOutcome: () => Dx,
-      storedShaderPackFiles: () => Zx,
-      switchShaderPack: () => dx,
-      toStoredShaderPack: () => Px
+  42828: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => bp,
+      installListedShaderPack: () => lp
     });
-    var Kx = Hx(5315),
-      rx = Hx(5312),
-      vx = Hx(42),
-      Bx = Hx(5283),
-      ox = Hx(1052),
-      fx = Hx(5337),
-      cx = Hx(5330),
-      Tx = Hx(5339);
-    const px = "shaderPackOwn";
-    let hx = null;
-
-    function Px(xx, Ex, Hx) {
-      return {
-        manifest: xx.manifest,
-        files: (0, Kx.C)(xx.files),
-        validation: Ex,
-        ...Hx && {
-          listing: Hx
+    var Zp = gp(9230),
+      Tp = gp(5610),
+      zp = gp(1531),
+      Op = gp(9287),
+      Dp = gp(5607),
+      ap = gp(5604),
+      Bp = gp(9314),
+      Ip = gp(9303);
+    async function lp(pp) {
+      const op = await (0, Op.loadPageShaderPackCompiler)();
+      if (null === op) return {
+        kind: "failed",
+        reason: "compiler"
+      };
+      const gp = await bp(pp, op);
+      return "failed" === gp.kind ? gp : await (0, Bp.saveShaderPack)(gp.stored, op) ? ((0, ap.g)(), gp) : {
+        kind: "failed",
+        reason: "save"
+      }
+    }
+    async function bp(pp, op) {
+      const gp = await async function(pp) {
+        let {
+          packId: op,
+          sourceHash: gp
+        } = pp;
+        try {
+          const pp = await fetch(`${zp.clientSideServerUrls.s3Url}/${(0,Zp.M)(op,gp)}`, {
+            headers: {
+              Accept: "application/json"
+            }
+          });
+          if (!pp.ok) return console.error(`Failed to download shader pack ${op} (${pp.status})`), null;
+          const Tp = await pp.json();
+          return "object" !== typeof Tp || null === Tp ? (console.error(`Shader pack ${op}'s source isn't an object`), null) : Tp
+        } catch (Tp) {
+          return console.error(`Failed to download shader pack ${op}`, Tp), null
         }
+      }(pp);
+      if (null === gp) return {
+        kind: "failed",
+        reason: "download"
+      };
+      const {
+        apiVersion: Op,
+        keepCircleShadows: ap
+      } = gp;
+      if (!(0, Dp.e)(Op)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const lp = (0, Tp.A)(gp.files);
+      if ("string" === typeof lp) return console.error(`A listed shader pack breaks the pack rules: ${lp}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const bp = await (0, Ip.f)(op, lp);
+      if (!1 === (null === bp || void 0 === bp ? void 0 : bp.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const jp = {
+        manifest: (0, Zp.m)(pp, {
+          apiVersion: Op,
+          keepCircleShadows: ap
+        }),
+        files: lp
+      };
+      return {
+        kind: "loaded",
+        stored: (0, Bp.toStoredShaderPack)(jp, bp, {
+          packId: pp.packId,
+          sourceHash: pp.sourceHash
+        })
       }
     }
+  },
+  9303: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Ip,
+      e: () => jp,
+      f: () => lp
+    });
+    var Zp = gp(5583),
+      Tp = gp(9309),
+      zp = gp(9314),
+      Op = gp(5635),
+      Dp = gp(834);
+    const ap = 100,
+      Bp = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Zx(xx) {
-      return Object.keys(xx.files).map((Ex => ({
-        path: Ex,
-        source: xx.files[Ex]
-      })))
-    }
-    let jx = Promise.resolve();
-
-    function Yx(xx) {
-      const Ex = jx.then(xx);
-      return jx = Ex.catch((() => {})), Ex
-    }
-
-    function Sx(xx, Ex) {
-      return Yx((async () => {
-        const Hx = await Ax(xx, Ex);
-        return Hx && void 0 === xx.preset && await vx.h.removeItem(px), Hx
-      }))
-    }
-
-    function dx(xx, Ex) {
-      return Yx((async () => {
-        const Hx = await (0, cx.g)(!0);
-        return !(null !== Hx && void 0 === Hx.preset && !await vx.h.setItem(px, Hx)) && (null === xx ? (await bx(), !0) : Ax(xx, Ex))
-      }))
-    }
-
-    function Gx(xx) {
-      return Yx((async () => {
-        var Ex;
-        const Hx = null !== (Ex = await vx.h.getItem(px)) && void 0 !== Ex ? Ex : null;
-        return null !== Hx && await Ax(Hx, xx) ? (await vx.h.removeItem(px), Hx) : null
-      }))
-    }
-    async function ux() {
-      var xx;
-      return null !== (xx = await vx.h.getItem(px)) && void 0 !== xx ? xx : null
-    }
-
-    function ax() {
-      return Yx((async () => {
-        await vx.h.removeItem(px)
-      }))
-    }
-
-    function Rx(xx, Ex) {
-      return Yx((async () => null === await (0, cx.g)(!0) && Ax(xx, Ex)))
-    }
-
-    function tx(xx, Ex, Hx) {
-      return Yx((async () => JSON.stringify(await (0, cx.g)()) === JSON.stringify(xx) && (null === Ex ? (await bx(), !0) : Ax(Ex, Hx))))
-    }
-    async function Ax(xx, Ex) {
-      const Hx = await vx.h.setItem(cx.e, xx);
-      return Hx && Ix(xx, Ex), Hx
-    }
-    async function bx() {
-      await vx.h.removeItem(cx.e), (0, ox.g)(null)
-    }
-
-    function Qx() {
-      return Yx(bx)
-    }
-
-    function nx(xx) {
-      return Yx((async () => {
-        const Ex = await (0, cx.g)(!0);
-        return !(null === Ex || !xx(Ex)) && (await bx(), !0)
-      }))
-    }
-
-    function wx(xx, Ex) {
-      return "active" === Dx(xx, Ex).kind
-    }
-
-    function Dx(xx, Ex) {
-      var Hx;
-      if (null === xx) return {
-        kind: "none",
-        reason: "nothingStored"
-      };
-      if ((0, Bx.e)(xx)) return {
-        kind: "active"
-      };
-      if (Fx(xx)) return {
-        kind: "none",
-        reason: "otherApiVersion"
-      };
-      if (!1 === (null === (Hx = xx.validation) || void 0 === Hx ? void 0 : Hx.ok) && (xx.validation.failedInGame || !xx.validation.fromRecheck)) return {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      };
-      if (null === Ex) return {
-        kind: "none",
-        reason: "noCompiler"
-      };
-      const Kx = qx(xx, Ex);
-      return !Kx && xx.validation.ok ? {
-        kind: "active"
-      } : void 0 !== xx.preset ? {
-        kind: "none",
-        reason: "presetOff"
+    function Ip(pp) {
+      var op;
+      const gp = null !== (op = pp.warnings) && void 0 !== op ? op : [],
+        Zp = pp.errors.length > 0 && 0 === pp.moreErrors && pp.errors.every((pp => null !== pp.file && Bp.some((op => pp.message.includes(op))) && gp.some((op => op.file === pp.file && op.line === pp.line))));
+      return Zp ? {
+        forWarnings: Zp,
+        errors: gp,
+        warnings: []
       } : {
-        kind: "blocked",
-        messageKey: Kx ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        forWarnings: Zp,
+        errors: pp.errors,
+        warnings: gp
       }
     }
 
-    function Fx(xx) {
-      return !(0, rx.f)(xx.manifest.apiVersion)
+    function lp(pp, op, gp) {
+      let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Dp.x)();
+      return bp(pp, pp.FW(op, (0, Op.shaderPackTextures)()), gp, Zp)
+    }
+    async function bp(pp, op, gp, Tp) {
+      if (op.errors.length > 0) return qp(pp, op.errors, op);
+      const zp = await
+      function(pp) {
+        return (0, Dp.c)(pp, "validate the shader pack")
+      }(Tp);
+      if (!zp) return null;
+      if (void 0 !== gp && (0, Zp.n)(gp)) return qp(pp, [], op);
+      const Op = await async function(pp) {
+        try {
+          return await pp.requestDevice()
+        } catch (op) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", op), null
+        }
+      }(zp);
+      if (!Op) return null;
+      let ap = !1;
+      Op.lost.then((() => {
+        ap = !0
+      }));
+      try {
+        const gp = await Promise.all(op.validationModules.map((op => async function(pp, op, gp) {
+          op.pushErrorScope("validation");
+          const Zp = op.createShaderModule({
+              code: gp.code
+            }),
+            Tp = op.popErrorScope(),
+            {
+              messages: zp
+            } = await Zp.getCompilationInfo(),
+            Op = zp.filter((pp => "error" === pp.type)).map((op => pp.mapValidationMessage(gp, op))),
+            Dp = await Tp;
+          Dp && 0 === Op.length && Op.push({
+            file: null,
+            line: 0,
+            message: Dp.message,
+            variants: [gp.key]
+          });
+          return Op
+        }(pp, Op, op))));
+        return ap ? null : qp(pp, pp.wW(gp.flat()), op)
+      } catch (Bp) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Bp), null
+      } finally {
+        Op.destroy()
+      }
+    }
+    async function jp(pp, op) {
+      var gp, Zp;
+      let ap = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => op.FW((0, zp.storedShaderPackFiles)(pp), (0, Op.shaderPackTextures)());
+      if (!(0, zp.shaderPackNeedsCheck)(pp, op) || (0, zp.isOtherApiVersion)(pp) || null !== (gp = pp.validation) && void 0 !== gp && gp.failedInGame) return pp;
+      const Bp = await bp(op, ap(), (0, Tp.shippedPresetOf)(pp), (0, Dp.x)());
+      if (!Bp) return pp;
+      const Ip = !1 === (null === (Zp = pp.validation) || void 0 === Zp ? void 0 : Zp.ok) && !pp.validation.fromRecheck,
+        lp = {
+          ...pp,
+          validation: Ip ? Bp : {
+            ...Bp,
+            fromRecheck: !0
+          }
+        };
+      return await (0, zp.replaceShaderPack)(pp, lp, op) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), lp
     }
 
-    function Xx(xx) {
-      return hx ??= xx.Rk((0, Tx.shaderPackTextures)()), hx
-    }
-
-    function qx(xx, Ex) {
-      var Hx;
-      return (null === (Hx = xx.validation) || void 0 === Hx ? void 0 : Hx.headerVersion) !== Xx(Ex)
-    }
-
-    function gx(xx) {
-      return Yx((async () => {
-        const Ex = await (0, cx.g)(!0);
-        (null !== xx || null !== Ex && null !== (0, Bx.f)(Ex)) && Ix(Ex, xx)
-      }))
-    }
-
-    function Vx() {
-      return Yx((async () => {
-        (0, ox.g)(null)
-      }))
-    }
-
-    function Ix(xx, Ex) {
-      null !== xx && wx(xx, Ex) && !(0, fx.shaderPackPresetTestStopsForcing)(xx) ? (0, ox.g)(null !== (0, Bx.f)(xx) ? "builtIn" : "active") : (0, ox.g)(null)
+    function qp(pp, op, gp) {
+      return {
+        headerVersion: (0, zp.pageShaderPackValidationVersion)(pp),
+        ok: 0 === op.length,
+        errors: op.slice(0, ap),
+        moreErrors: Math.max(0, op.length - ap),
+        offInStrict: gp.offInStrict,
+        warnings: gp.warnings
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

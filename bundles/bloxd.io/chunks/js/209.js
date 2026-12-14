@@ -1,280 +1,549 @@
 export const id = 209;
-export const ids = [208, 209];
+export const ids = [209, 279];
 export const modules = {
-  11719: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => vx,
-      f: () => ox
+  41048: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => ip,
+      f: () => jp,
+      j: () => Cp
     });
-    var Kx = Hx(864),
-      rx = Hx(2071);
-    class vx {
-      constructor() {
-        this.marks = new Map, this.asks = new Map, this.fromTap = !1
-      }
-      mark(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(xx) || this.marks.set(xx, Ex)
-      }
-      markAnswer(xx, Ex) {
-        this.mark("ahead" === xx ? "phase_ahead_answered" : "phase_own_answered", Ex.at);
-        const Hx = "ahead" === xx ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === Ex.askedAt || this.asks.has(Hx) || this.asks.set(Hx, {
-          sentAtMs: Ex.askedAt,
-          readAtMs: Ex.at
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(4400),
+      Op = gp(41060),
+      Dp = gp(41080),
+      ap = gp(1521),
+      Bp = gp(41056),
+      Ip = gp(41077),
+      lp = gp(1620);
+
+    function bp(pp) {
+      let {
+        achievementKey: op,
+        unlockedAt: gp
+      } = pp;
+      const {
+        t: Zp,
+        selectedLanguage: Tp
+      } = (0, ap.D)(), Dp = (0, zp.o)(op), bp = Op.f.getDefinition(op);
+      if (!Dp || !bp) return null;
+      const jp = null === gp ? bp.title : `${bp.title}\n${Zp("achievements:unlockedOn",{date:(0,Ip.d)(Tp.code,gp)})}`;
+      return (0, lp.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: jp,
+        children: (0, lp.jsx)(Bp.b, {
+          scope: Dp.scope,
+          id: Dp.name,
+          locked: !1
+        })
+      })
+    }
+
+    function jp(pp) {
+      var op;
+      let {
+        unlock: gp,
+        onPick: Zp
+      } = pp;
+      const {
+        t: Tp
+      } = (0, ap.D)(), zp = null === gp.achKey ? null : Op.f.getDefinition(gp.achKey);
+      if (null !== gp.achKey && !zp) return null;
+      const Dp = null !== gp.achKey ? (0, lp.jsx)(bp, {
+        achievementKey: gp.achKey,
+        unlockedAt: gp.achUnlockedAt
+      }) : (0, lp.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: Tp("achievements:secretTitle"),
+        children: (0, lp.jsx)(qp, {
+          scope: gp.achScope
+        })
+      });
+      return Zp ? (0, lp.jsx)("button", {
+        type: "button",
+        className: "RecentAchievementButton",
+        "aria-label": null !== (op = null === zp || void 0 === zp ? void 0 : zp.title) && void 0 !== op ? op : Tp("achievements:secretTitle"),
+        onClick: Zp,
+        children: Dp
+      }) : Dp
+    }
+
+    function qp(pp) {
+      let {
+        scope: op
+      } = pp;
+      return (0, lp.jsx)(Bp.b, {
+        scope: op,
+        id: "",
+        locked: !1,
+        hidden: !0
+      })
+    }
+
+    function Cp(pp) {
+      return Op.f.getKnownKeys(pp)
+    }
+
+    function ip(pp) {
+      let {
+        showcase: op,
+        compact: gp = !1,
+        showsEmptySlots: Zp = !1,
+        onPick: zp
+      } = pp;
+      const ap = Cp(op);
+      return (0, lp.jsx)("div", {
+        className: Tp()("AchievementShowcaseBanner", {
+          Compact: gp
+        }),
+        children: Array.from({
+          length: Zp ? Dp.h : ap.length
+        }, ((pp, op) => {
+          const Zp = op < ap.length ? ap[op] : null,
+            Dp = null === Zp ? null : Op.f.getDefinition(Zp),
+            Bp = (0, lp.jsxs)(lp.Fragment, {
+              children: [null !== Zp && (0, lp.jsx)(bp, {
+                achievementKey: Zp,
+                unlockedAt: null
+              }), !gp && Dp && (0, lp.jsx)("span", {
+                className: "AchievementShowcaseSlotTitle",
+                children: Dp.title
+              })]
+            });
+          return zp && null !== Zp && Dp ? (0, lp.jsx)("button", {
+            type: "button",
+            className: "AchievementShowcaseSlot Pickable",
+            "aria-label": Dp.title,
+            onClick: () => {
+              zp(Zp)
+            },
+            children: Bp
+          }, Zp) : (0, lp.jsx)("div", {
+            className: Tp()("AchievementShowcaseSlot", {
+              Empty: null === Dp
+            }),
+            children: Bp
+          }, null !== Zp && void 0 !== Zp ? Zp : `empty${op}`)
+        }))
+      })
+    }
+  },
+  54548: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => ap
+    });
+    var Zp = gp(1521),
+      Tp = gp(1954),
+      zp = gp(43348),
+      Op = gp(41077),
+      Dp = gp(1620);
+
+    function ap(pp) {
+      let {
+        claim: op,
+        onClaim: gp
+      } = pp;
+      const {
+        t: ap,
+        selectedLanguage: Bp
+      } = (0, Zp.D)(), Ip = Bp.code, lp = (0, zp.h)(op.keys.join()), bp = op.keys.length, jp = bp > 0, qp = (0, Op.L)(ap, Ip, op.xp);
+      let Cp = null;
+      if (op.inGames > 0) {
+        const pp = {
+          count: op.inGames.toLocaleString(Ip)
+        };
+        Cp = null === op.inGameScope ? ap(jp ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", pp) : ap(jp ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...pp,
+          game: (0, Op.v)(ap, op.inGameScope)
         })
       }
-      arrivals() {
-        return Kx.K.flatMap((xx => {
-          const Ex = this.asks.get(xx),
-            Hx = void 0 === Ex ? void 0 : (0, rx.f)(Ex.sentAtMs, Ex.readAtMs);
-          return void 0 === Hx ? [] : [
-            [xx, Hx]
-          ]
-        }))
+      return (0, Dp.jsxs)("div", {
+        className: "PlayerProfileAchievementsClaim",
+        children: [bp > 0 && (0, Dp.jsx)(Tp.m, {
+          className: "PlayerProfileAchievementsClaimButton",
+          disabled: lp.claiming,
+          onClick: () => {
+            lp.send((() => gp(op.keys)))
+          },
+          children: [1 === bp ? ap("achievements:profileClaimOne") : ap("achievements:profileClaimMany", {
+            count: bp.toLocaleString(Ip)
+          }), ...null === qp ? [] : [qp]].join(" \xb7 ")
+        }), lp.failed && (0, Dp.jsx)("span", {
+          className: "PlayerProfileAchievementsNote",
+          children: ap("achievements:claimFailed")
+        }), null !== Cp && (0, Dp.jsx)("span", {
+          className: "PlayerProfileAchievementsNote",
+          children: Cp
+        })]
+      })
+    }
+  },
+  41094: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => bp,
+      f: () => ap,
+      j: () => lp,
+      k: () => Bp,
+      n: () => Op,
+      o: () => Dp
+    });
+    var Zp = gp(41060),
+      Tp = gp(4406),
+      zp = gp(4400);
+
+    function Op(pp) {
+      return pp.achRecent.length > 0 || pp.achSets.some((pp => pp.achUnlocked > 0))
+    }
+
+    function Dp(pp, op) {
+      var gp;
+      return op || (null !== (gp = pp.achXp) && void 0 !== gp ? gp : 0) > 0 || Op(pp)
+    }
+
+    function ap(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zp.f;
+      const gp = [],
+        Op = [];
+      let Dp = 0;
+      for (const Zp of pp) {
+        const pp = op.getDefinition(Zp);
+        pp && (op.isClaimableIn(Zp, []) ? (gp.push(Zp), Dp += (0, Tp.fb)(pp)) : Op.push((0, zp.o)(Zp).scope))
       }
-      marked() {
-        return Kx.K.flatMap((xx => {
-          var Ex;
-          const Hx = null !== (Ex = this.marks.get(xx)) && void 0 !== Ex ? Ex : Bx.marks.get(xx);
-          return void 0 === Hx ? [] : [
-            [xx, Hx]
-          ]
-        }))
+      if (0 === gp.length && 0 === Op.length) return null;
+      const ap = new Set(Op);
+      return {
+        keys: gp,
+        xp: Dp,
+        inGames: Op.length,
+        inGameScope: 1 === ap.size ? [...ap][0] : null
       }
     }
-    const Bx = new vx;
 
-    function ox(xx) {
-      Bx.mark(xx)
+    function Bp(pp) {
+      return pp.achSets.filter((pp => pp.achScope !== Tp.kb && pp.achUnlocked > 0)).sort(((pp, op) => op.achUnlocked - pp.achUnlocked || op.achUnlocked / op.achTotal - pp.achUnlocked / pp.achTotal))
+    }
+    const Ip = 4;
+
+    function lp(pp) {
+      return pp > Ip + 1 ? Ip : pp
+    }
+
+    function bp(pp) {
+      return pp.achRecent.filter((op => null === op.achKey || !pp.achShowcase.includes(op.achKey)))
     }
   },
-  11728: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => cx,
-      h: () => vx,
-      j: () => ox,
-      n: () => Bx,
-      r: () => fx
+  54550: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      LegacyPlayerProfileAchievements: () => Rp,
+      default: () => Sp
     });
-    let Kx = null,
-      rx = 0;
+    gp(54530), gp(41039);
+    var Zp = gp(64),
+      Tp = gp(41099),
+      zp = gp(1521),
+      Op = gp(43423),
+      Dp = gp(43435),
+      ap = gp(43430),
+      Bp = (gp(54539), gp(1840)),
+      Ip = gp(43322),
+      lp = gp(44590),
+      bp = gp(1655),
+      jp = gp(41085),
+      qp = gp(1620);
 
-    function vx(xx, Ex) {
-      return `${Ex}\n${null!==xx&&void 0!==xx?xx:""}`
+    function Cp(pp) {
+      let {
+        player: op,
+        own: gp,
+        openOnKey: Zp
+      } = pp;
+      const Tp = (0, jp.i)({
+        ...(0, jp.b)(op),
+        achAll: !0
+      });
+      return (0, qp.jsx)(ip, {
+        name: op.name,
+        state: Tp,
+        own: gp,
+        openOnKey: Zp
+      })
     }
 
-    function Bx(xx) {
-      null === xx && rx++, Kx = xx
-    }
-
-    function ox() {
-      return rx
-    }
-
-    function fx(xx) {
-      const Ex = Kx;
-      return Kx = null, null !== Ex && Ex.key === xx ? Ex.settled : null
-    }
-
-    function cx(xx, Ex, Hx, Kx) {
-      let rx = !1;
-      const vx = () => {
-        null !== Ex && !rx && Kx() && (rx = !0, Ex())
-      };
-      null !== Ex && setTimeout(vx, 0), xx.then((xx => {
-        vx(), Hx(xx)
-      }))
-    }
-  },
-  11714: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      importClientLoad: () => px,
-      loadWasmPlay: () => Zx,
-      loadWasmPlayAhead: () => jx,
-      loadWasmPreviews: () => Yx
-    });
-    var Kx = Hx(5607),
-      rx = Hx(3005),
-      vx = Hx(2786),
-      Bx = Hx(6606),
-      ox = Hx(4761),
-      fx = Hx(6646),
-      cx = Hx(11719);
-    let Tx = null;
-
-    function px() {
-      return Promise.all([Hx.e(104), Hx.e(119), Hx.e(279), Hx.e(157), Hx.e(178), Hx.e(177), Hx.e(81)]).then((() => Hx(42151)))
-    }
-
-    function hx() {
-      return Promise.all([Hx.e(100), Hx.e(104), Hx.e(119), Hx.e(279), Hx.e(157), Hx.e(178), Hx.e(258), Hx.e(177), Hx.e(103), Hx.e(282), Hx.e(289), Hx.e(123), Hx.e(315), Hx.e(88)]).then((() => Hx(42209)))
-    }
-
-    function Px() {
-      Promise.all([Hx.e(97), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(119), Hx.e(313), Hx.e(314), Hx.e(118), Hx.e(296), Hx.e(285), Hx.e(123), Hx.e(61)]).then((() => Hx(42405))).catch((() => {}))
-    }
-
-    function Zx() {
-      return Bx.d.cancelDownloadForJoin(), (0, ox.d)(), (0, rx.g)(), (0, fx.e)(), (0, vx.i)(), Px(), px().then((xx => {
-        let {
-          startJoinLoad: Ex
-        } = xx;
-        Ex()
-      }), (() => {})), Tx ??= hx().then((xx => ((0, cx.f)("phase_chunk"), xx.startWasmPlay(), (0, cx.f)("phase_start"), xx.followPageUiPack((xx => {
-        Kx.d.showGamePack(xx)
-      })), xx)), (xx => {
-        throw Tx = null, xx
-      })), Tx
-    }
-
-    function jx() {
-      return Px(), Hx.e(150).then((() => Hx(42455))).catch((() => {})), hx().then((() => {
-        (0, cx.f)("phase_chunk")
-      }))
-    }
-
-    function Yx() {
-      return hx().then((xx => {
-        xx.startWasmPreviews(), xx.prefetchWasmPreviews()
-      }))
-    }
-  },
-  11724: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => cx,
-      i: () => Tx
-    });
-    var Kx = Hx(727),
-      rx = Hx(2225),
-      vx = Hx(5686),
-      Bx = Hx(6159),
-      ox = Hx(2177);
-    const fx = new WeakSet;
-
-    function cx(xx) {
-      return !0 !== xx.SK && !(0, ox.c)(xx.error)
-    }
-
-    function Tx(xx) {
-      const Ex = xx.asError(),
-        {
-          debugResult: Hx
-        } = Ex;
-      if (fx.has(Hx) || !cx(Hx)) return;
-      fx.add(Hx), console.log("Failed to join lobby:", Ex.message);
-      const ox = "timedOut" === Hx.gameServerUnreachable;
-      (0, rx.reportClientError)("matchmake_failed", Ex.message, ox ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : Kx.q[Ex.code]);
+    function ip(pp) {
+      let {
+        name: op,
+        state: gp,
+        own: Zp = null,
+        openOnKey: Tp = null
+      } = pp;
       const {
-        error: Tx
-      } = Hx;
-      if (Tx instanceof vx.o && "default" !== Tx.packSource) {
-        const xx = (0, Bx.f)("js", "game" === Tx.packSource ? "game" : "page", (0, Bx.g)(Tx));
-        (0, rx.reportClientError)("texture_pack", Tx, xx)
-      }
+        t: Dp
+      } = (0, zp.D)(), Bp = (0, Ip.e)(), jp = "loaded" === gp.status ? gp.response : null, Cp = (0, ap.g)(jp, Zp), {
+        snapshot: ip
+      } = Cp, Up = {
+        claims: Cp.claims,
+        saveShowcase: Cp.saveShowcase,
+        rarities: Bp,
+        friends: null
+      };
+      return (0, qp.jsxs)("div", {
+        className: "PlayerAchievementsCabinet",
+        children: [(0, qp.jsx)(bp.b, {
+          children: Dp("achievements:playerAchievements", {
+            name: op
+          })
+        }), ip && (0, qp.jsx)("div", {
+          className: "PlayerAchievementsCabinetLevel",
+          children: (0, qp.jsx)(Op.e, {
+            level: ip.level
+          })
+        }), "loading" === gp.status && (0, qp.jsx)("div", {
+          className: "PlayerAchievementsCabinetLoading"
+        }), ("failed" === gp.status || jp && !ip) && (0, qp.jsx)("div", {
+          className: "PlayerAchievementsCabinetNote",
+          children: Dp("achievements:loadFailed")
+        }), ip && (0, qp.jsx)(lp.e, {
+          snapshot: ip,
+          context: Up,
+          openOnKey: Tp
+        })]
+      })
+    }
+    var Up = gp(43388),
+      rp = gp(41048),
+      dp = gp(41077),
+      Vp = gp(41094),
+      vp = gp(54548);
+
+    function Sp(pp) {
+      let {
+        player: op,
+        isOwnProfile: gp
+      } = pp;
+      const Zp = (0, jp.i)((0, jp.b)(op));
+      return (0, qp.jsx)(Rp, {
+        state: Zp,
+        isOwnProfile: gp,
+        onClaim: Dp.c,
+        onSeeAll: pp => {
+          ! function(pp, op) {
+            let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+            Bp.NotificationProvider.showCustomPopup({
+              body: (0, qp.jsx)(Cp, {
+                player: pp,
+                own: op,
+                openOnKey: gp
+              }),
+              middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
+            })
+          }(op, gp ? ap.c : null, pp)
+        }
+      })
+    }
+
+    function Rp(pp) {
+      var op;
+      let {
+        state: gp,
+        isOwnProfile: Zp,
+        onClaim: Tp,
+        onSeeAll: Op
+      } = pp;
+      const {
+        t: Dp
+      } = (0, zp.D)(), ap = "loaded" === gp.status ? gp.response.achView : void 0;
+      if (null === ap || ap && !(0, Vp.o)(ap, Zp)) return null;
+      const Bp = "loaded" === gp.status && Zp ? gp.response.achOwnClaimable : null;
+      return (0, qp.jsxs)("section", {
+        className: "PlayerProfileAchievements",
+        children: [(0, qp.jsx)("h2", {
+          className: "PlayerProfileAchievementsTitle SmallTextBold",
+          children: Dp("achievements:tab")
+        }), "loading" === gp.status && (0, qp.jsx)("div", {
+          className: "PlayerProfileAchievementsLoading"
+        }), "failed" === gp.status && (0, qp.jsx)("div", {
+          className: "PlayerProfileAchievementsNote",
+          children: Dp("achievements:loadFailed")
+        }), ap && ((null !== (op = ap.achXp) && void 0 !== op ? op : 0) > 0 || (0, Vp.n)(ap) ? (0, qp.jsx)(Fp, {
+          view: ap,
+          isOwnProfile: Zp,
+          claim: Bp && (0, Vp.f)(Bp),
+          onClaim: Tp,
+          onSeeAll: Op
+        }) : (0, qp.jsx)("div", {
+          className: "PlayerProfileAchievementsNote",
+          children: Dp("achievements:noRecordYet")
+        }))]
+      })
+    }
+
+    function Fp(pp) {
+      var op;
+      let {
+        view: gp,
+        isOwnProfile: Dp,
+        claim: ap,
+        onClaim: Bp,
+        onSeeAll: Ip
+      } = pp;
+      const {
+        t: lp,
+        selectedLanguage: bp
+      } = (0, zp.D)(), [jp, Cp] = (0, Zp.useState)(!1), ip = (0, rp.j)(gp.achShowcase), Sp = (0, Vp.k)(gp), Rp = (0, Vp.j)(Sp.length), Fp = (0, Vp.c)(gp);
+      return (0, qp.jsxs)("div", {
+        className: "PlayerProfileAchievementsBody",
+        children: [Tp.c && (0, qp.jsx)(Op.e, {
+          level: (0, Tp.g)(null !== (op = gp.achXp) && void 0 !== op ? op : 0),
+          totalXp: Dp ? gp.achXp : void 0
+        }), ap && (0, qp.jsx)(vp.b, {
+          claim: ap,
+          onClaim: Bp
+        }), (ip.length > 0 || Dp) && (0, qp.jsxs)("div", {
+          className: "PlayerProfileAchievementsPennant",
+          children: [(0, qp.jsx)(rp.d, {
+            showcase: ip,
+            showsEmptySlots: Dp,
+            onPick: Ip
+          }), Dp && 0 === ip.length && (0, qp.jsx)("div", {
+            className: "PlayerProfileAchievementsNote",
+            children: lp("achievements:showcaseHint")
+          })]
+        }), Sp.length > 0 && (0, qp.jsx)("div", {
+          className: "PlayerProfileAchievementsSets",
+          children: (jp ? Sp : Sp.slice(0, Rp)).map((pp => (0, qp.jsxs)("div", {
+            className: "PlayerProfileAchievementsSet",
+            children: [(0, qp.jsx)("span", {
+              className: "PlayerProfileAchievementsSetName",
+              children: (0, dp.v)(lp, pp.achScope)
+            }), (0, qp.jsx)(Up.c, {
+              value: pp.achUnlocked,
+              target: pp.achTotal,
+              compact: !0
+            })]
+          }, pp.achScope)))
+        }), Rp < Sp.length && (0, qp.jsx)("button", {
+          type: "button",
+          className: "PlayerProfileAchievementsMore",
+          "aria-expanded": jp,
+          onClick: () => {
+            Cp(!jp)
+          },
+          children: jp ? lp("achievements:showLess") : lp("achievements:moreGames", {
+            count: (Sp.length - Rp).toLocaleString(bp.code)
+          })
+        }), Fp.length > 0 && (0, qp.jsxs)("div", {
+          className: "PlayerProfileAchievementsRecent",
+          children: [(0, qp.jsx)("span", {
+            className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
+            children: lp("achievements:latest")
+          }), Fp.map(((pp, op) => {
+            var gp;
+            return (0, qp.jsx)(rp.f, {
+              unlock: pp,
+              onPick: () => {
+                Ip(pp.achKey)
+              }
+            }, null !== (gp = pp.achKey) && void 0 !== gp ? gp : `secret${op}`)
+          }))]
+        }), (0, qp.jsx)("button", {
+          type: "button",
+          className: "PlayerProfileAchievementsSeeAll",
+          onClick: () => {
+            Ip(null)
+          },
+          children: lp("achievements:seeAll")
+        })]
+      })
     }
   },
-  11733: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => hx,
-      f: () => fx,
-      g: () => cx,
-      j: () => px,
-      m: () => Px
+  11882: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Dp,
+      c: () => ap
     });
-    var Kx = Hx(727),
-      rx = Hx(1432),
-      vx = Hx(2218);
-    const Bx = 5e3;
-
-    function ox(xx) {
-      return xx.code !== Kx.q.REQUEST_TO_MATCHMAKING || !0 === xx.debugResult.SK ? null : void 0 !== xx.debugResult.error ? (0, vx.c)(xx.debugResult.error) ? "unreachable" : null : xx.message === Kx.t || xx.message === Kx.m ? "noServer" : null
-    }
-
-    function fx(xx, Ex) {
-      return rx.b.errorWithCode(xx, Kx.q.REQUEST_TO_MATCHMAKING, {
-        severity: "low",
-        ...void 0 !== Ex && Number.isFinite(Ex) ? {
-          retryAfterMs: Ex
-        } : {}
-      })
-    }
-
-    function cx(xx) {
-      return rx.b.errorWithCode(String(xx), Kx.q.REQUEST_TO_MATCHMAKING, {
-        error: xx,
-        severity: "medium"
-      })
-    }
-    const Tx = new WeakSet;
-
-    function px(xx) {
-      Tx.add(xx)
-    }
-    class hx {
-      constructor(xx, Ex) {
-        this.joinSignal = xx, this.onWaiting = Ex, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, Tx.has(xx) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    var Zp = gp(18),
+      Tp = gp(1817),
+      zp = gp(106);
+    const Op = {
+      blockMined: {
+        pattern: [18],
+        priority: 1,
+        minGapMs: 120
+      },
+      hitLanded: {
+        pattern: [20],
+        priority: 2,
+        minGapMs: 80
+      },
+      damageTaken: {
+        pattern: [45],
+        priority: 3,
+        minGapMs: 250
+      },
+      fishBite: {
+        pattern: null,
+        priority: 3,
+        minGapMs: 0
+      },
+      death: {
+        pattern: [60, 70, 120],
+        priority: 4,
+        minGapMs: 0
+      },
+      lockReady: {
+        pattern: [8],
+        priority: 2,
+        minGapMs: 0
+      },
+      lockLocked: {
+        pattern: [15, 50, 15],
+        priority: 2,
+        minGapMs: 0
+      },
+      autorunLedgeStop: {
+        pattern: [40],
+        priority: 3,
+        minGapMs: 0
+      },
+      badgePickedUp: {
+        pattern: [10],
+        priority: 1,
+        minGapMs: 0
       }
-      async waitToAskAgain(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (this.joinSignal.aborted) return "left";
-        const Hx = function(xx, Ex) {
-            let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const Kx = Math.min(Math.max(xx * 2 ** Ex, 2e3), 15e3);
-            return Math.round(Kx * (.75 + .5 * Hx()))
-          }(xx, null === Ex ? this.restartWaits : this.transientWaits),
-          Kx = performance.now();
-        let rx;
-        return null === Ex ? (this.deadline ??= Kx + 18e4, rx = this.deadline) : (this.transientDeadline ??= Ex + 6e4, rx = this.transientDeadline), Kx + Hx > rx ? "over" : (null === Ex ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(xx, Ex) {
-            if (Ex.aborted) return Promise.resolve(!1);
-            return new Promise((Hx => {
-              const Kx = () => {
-                  clearTimeout(rx), Hx(!1)
-                },
-                rx = setTimeout((() => {
-                  Ex.removeEventListener("abort", Kx), Hx(!0)
-                }), xx);
-              Ex.addEventListener("abort", Kx, {
-                once: !0
-              })
-            }))
-          }(Hx, this.joinSignal) ? "again" : "left")
-      }
-      placed() {
-        this.shownWaiting && this.onWaiting(!1)
-      }
+    };
+
+    function Dp() {
+      return (0, zp.isMobile)() && "function" === typeof navigator.vibrate
     }
-    async function Px(xx, Ex, Hx) {
-      let Kx = xx,
-        vx = !1;
-      for (;;) {
-        var fx;
-        if (!Kx.result.isError()) return Hx.placed(), Kx;
-        const xx = Kx.result.asError(),
-          {
-            retryAfterMs: cx,
-            ...Tx
-          } = xx.debugResult,
-          px = void 0 === cx ? ox(xx) : null;
-        if (void 0 === cx && null === px) return Kx;
-        const hx = await Hx.waitToAskAgain(null !== cx && void 0 !== cx ? cx : Bx, null === px ? null : null !== (fx = Kx.askedAt) && void 0 !== fx ? fx : Kx.at);
-        if ("left" === hx) return null;
-        if ("over" === hx) {
-          if (null !== px && !vx) return Kx;
-          return {
-            result: rx.b.errorWithCode(xx.message, xx.code, {
-              ...Tx,
-              serverWaitEnded: !0
-            }),
-            at: Kx.at,
-            askedAt: Kx.askedAt
-          }
-        }
-        vx ||= null !== px, Kx = await Ex("unreachable" === px)
+    const ap = new class {
+      constructor(pp) {
+        this.deps = pp, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-    }
-  }
+      play(pp, op) {
+        var gp;
+        if (!this.deps.enabled()) return;
+        const Zp = Op[pp],
+          Tp = null !== op && void 0 !== op ? op : Zp.pattern;
+        if (null === Tp) return void console.warn("No vibration pattern for", pp);
+        const zp = this.deps.now();
+        zp - this.lastAnyAt < 40 && Zp.priority < this.playingPriority || zp - (null !== (gp = this.lastAt.get(pp)) && void 0 !== gp ? gp : -1 / 0) < Zp.minGapMs || zp < this.playingUntil && Zp.priority < this.playingPriority || (this.lastAt.set(pp, zp), this.lastAnyAt = zp, this.playingUntil = zp + Tp.reduce(((pp, op) => pp + op), 0), this.playingPriority = Zp.priority, this.deps.vibrate(Tp))
+      }
+    }({
+      vibrate: pp => {
+        navigator.vibrate([...pp])
+      },
+      now: () => performance.now(),
+      enabled: () => Dp() && Zp.b.get("isTouchScreen") && Zp.b.get("clientEscMenuOptions").vibration && !(0, Tp.f)()
+    })
+  },
+  38460: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp
+    });
+    const Zp = 10
+  },
+  54539: () => {},
+  54530: () => {}
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,276 +1,276 @@
 export const id = 70;
 export const ids = [70];
 export const modules = {
-  41136: () => {
+  41902: () => {
     ! function() {
-      function xx(Ex) {
-        return (xx = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(xx) {
-          return typeof xx
-        } : function(xx) {
-          return xx && "function" == typeof Symbol && xx.constructor === Symbol && xx !== Symbol.prototype ? "symbol" : typeof xx
-        })(Ex)
+      function pp(op) {
+        return (pp = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(pp) {
+          return typeof pp
+        } : function(pp) {
+          return pp && "function" == typeof Symbol && pp.constructor === Symbol && pp !== Symbol.prototype ? "symbol" : typeof pp
+        })(op)
       }
 
-      function Ex(Ex, Hx, Kx) {
-        return (Hx = function(Ex) {
-          var Hx = function(Ex) {
-            if ("object" != xx(Ex) || !Ex) return Ex;
-            var Hx = Ex[Symbol.toPrimitive];
-            if (void 0 !== Hx) {
-              var Kx = Hx.call(Ex, "string");
-              if ("object" != xx(Kx)) return Kx;
+      function op(op, gp, Zp) {
+        return (gp = function(op) {
+          var gp = function(op) {
+            if ("object" != pp(op) || !op) return op;
+            var gp = op[Symbol.toPrimitive];
+            if (void 0 !== gp) {
+              var Zp = gp.call(op, "string");
+              if ("object" != pp(Zp)) return Zp;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(Ex)
-          }(Ex);
-          return "symbol" == xx(Hx) ? Hx : Hx + ""
-        }(Hx)) in Ex ? Object.defineProperty(Ex, Hx, {
-          value: Kx,
+            return String(op)
+          }(op);
+          return "symbol" == pp(gp) ? gp : gp + ""
+        }(gp)) in op ? Object.defineProperty(op, gp, {
+          value: Zp,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : Ex[Hx] = Kx, Ex
+        }) : op[gp] = Zp, op
       }
 
-      function Hx(xx, Ex) {
-        var Hx = Object.keys(xx);
+      function gp(pp, op) {
+        var gp = Object.keys(pp);
         if (Object.getOwnPropertySymbols) {
-          var Kx = Object.getOwnPropertySymbols(xx);
-          Ex && (Kx = Kx.filter((function(Ex) {
-            return Object.getOwnPropertyDescriptor(xx, Ex).enumerable
-          }))), Hx.push.apply(Hx, Kx)
+          var Zp = Object.getOwnPropertySymbols(pp);
+          op && (Zp = Zp.filter((function(op) {
+            return Object.getOwnPropertyDescriptor(pp, op).enumerable
+          }))), gp.push.apply(gp, Zp)
         }
-        return Hx
+        return gp
       }
 
-      function Kx(xx) {
-        for (var Kx = 1; arguments.length > Kx; Kx++) {
-          var rx = null != arguments[Kx] ? arguments[Kx] : {};
-          Kx % 2 ? Hx(Object(rx), !0).forEach((function(Hx) {
-            Ex(xx, Hx, rx[Hx])
-          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(xx, Object.getOwnPropertyDescriptors(rx)) : Hx(Object(rx)).forEach((function(Ex) {
-            Object.defineProperty(xx, Ex, Object.getOwnPropertyDescriptor(rx, Ex))
+      function Zp(pp) {
+        for (var Zp = 1; arguments.length > Zp; Zp++) {
+          var Tp = null != arguments[Zp] ? arguments[Zp] : {};
+          Zp % 2 ? gp(Object(Tp), !0).forEach((function(gp) {
+            op(pp, gp, Tp[gp])
+          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(pp, Object.getOwnPropertyDescriptors(Tp)) : gp(Object(Tp)).forEach((function(op) {
+            Object.defineProperty(pp, op, Object.getOwnPropertyDescriptor(Tp, op))
           }))
         }
-        return xx
+        return pp
       }
 
-      function rx(xx, Ex, Hx, Kx, rx, vx, Bx) {
+      function Tp(pp, op, gp, Zp, Tp, zp, Op) {
         try {
-          var ox = xx[vx](Bx),
-            fx = ox.value
-        } catch (xx) {
-          return void Hx(xx)
+          var Dp = pp[zp](Op),
+            ap = Dp.value
+        } catch (pp) {
+          return void gp(pp)
         }
-        ox.done ? Ex(fx) : Promise.resolve(fx).then(Kx, rx)
+        Dp.done ? op(ap) : Promise.resolve(ap).then(Zp, Tp)
       }
 
-      function vx(xx) {
+      function zp(pp) {
         return function() {
-          var Ex = this,
-            Hx = arguments;
-          return new Promise((function(Kx, vx) {
-            var Bx = xx.apply(Ex, Hx);
+          var op = this,
+            gp = arguments;
+          return new Promise((function(Zp, zp) {
+            var Op = pp.apply(op, gp);
 
-            function ox(xx) {
-              rx(Bx, Kx, vx, ox, fx, "next", xx)
+            function Dp(pp) {
+              Tp(Op, Zp, zp, Dp, ap, "next", pp)
             }
 
-            function fx(xx) {
-              rx(Bx, Kx, vx, ox, fx, "throw", xx)
+            function ap(pp) {
+              Tp(Op, Zp, zp, Dp, ap, "throw", pp)
             }
-            ox(void 0)
+            Dp(void 0)
           }))
         }
       }
-      const Bx = ["type"];
-      var ox = function(xx) {
-          return xx[xx.DomContentLoaded = 0] = "DomContentLoaded", xx[xx.Load = 1] = "Load", xx[xx.FullSnapshot = 2] = "FullSnapshot", xx[xx.IncrementalSnapshot = 3] = "IncrementalSnapshot", xx[xx.Meta = 4] = "Meta", xx[xx.Custom = 5] = "Custom", xx[xx.Plugin = 6] = "Plugin", xx
+      const Op = ["type"];
+      var Dp = function(pp) {
+          return pp[pp.DomContentLoaded = 0] = "DomContentLoaded", pp[pp.Load = 1] = "Load", pp[pp.FullSnapshot = 2] = "FullSnapshot", pp[pp.IncrementalSnapshot = 3] = "IncrementalSnapshot", pp[pp.Meta = 4] = "Meta", pp[pp.Custom = 5] = "Custom", pp[pp.Plugin = 6] = "Plugin", pp
         }({}),
-        fx = function(xx) {
-          return xx[xx.Mutation = 0] = "Mutation", xx[xx.MouseMove = 1] = "MouseMove", xx[xx.MouseInteraction = 2] = "MouseInteraction", xx[xx.Scroll = 3] = "Scroll", xx[xx.ViewportResize = 4] = "ViewportResize", xx[xx.Input = 5] = "Input", xx[xx.TouchMove = 6] = "TouchMove", xx[xx.MediaInteraction = 7] = "MediaInteraction", xx[xx.StyleSheetRule = 8] = "StyleSheetRule", xx[xx.CanvasMutation = 9] = "CanvasMutation", xx[xx.Font = 10] = "Font", xx[xx.Log = 11] = "Log", xx[xx.Drag = 12] = "Drag", xx[xx.StyleDeclaration = 13] = "StyleDeclaration", xx[xx.Selection = 14] = "Selection", xx[xx.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", xx[xx.CustomElement = 16] = "CustomElement", xx
+        ap = function(pp) {
+          return pp[pp.Mutation = 0] = "Mutation", pp[pp.MouseMove = 1] = "MouseMove", pp[pp.MouseInteraction = 2] = "MouseInteraction", pp[pp.Scroll = 3] = "Scroll", pp[pp.ViewportResize = 4] = "ViewportResize", pp[pp.Input = 5] = "Input", pp[pp.TouchMove = 6] = "TouchMove", pp[pp.MediaInteraction = 7] = "MediaInteraction", pp[pp.StyleSheetRule = 8] = "StyleSheetRule", pp[pp.CanvasMutation = 9] = "CanvasMutation", pp[pp.Font = 10] = "Font", pp[pp.Log = 11] = "Log", pp[pp.Drag = 12] = "Drag", pp[pp.StyleDeclaration = 13] = "StyleDeclaration", pp[pp.Selection = 14] = "Selection", pp[pp.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", pp[pp.CustomElement = 16] = "CustomElement", pp
         }({}),
-        cx = function(xx) {
-          return xx[xx.MouseUp = 0] = "MouseUp", xx[xx.MouseDown = 1] = "MouseDown", xx[xx.Click = 2] = "Click", xx[xx.ContextMenu = 3] = "ContextMenu", xx[xx.DblClick = 4] = "DblClick", xx[xx.Focus = 5] = "Focus", xx[xx.Blur = 6] = "Blur", xx[xx.TouchStart = 7] = "TouchStart", xx[xx.TouchMove_Departed = 8] = "TouchMove_Departed", xx[xx.TouchEnd = 9] = "TouchEnd", xx[xx.TouchCancel = 10] = "TouchCancel", xx
+        Bp = function(pp) {
+          return pp[pp.MouseUp = 0] = "MouseUp", pp[pp.MouseDown = 1] = "MouseDown", pp[pp.Click = 2] = "Click", pp[pp.ContextMenu = 3] = "ContextMenu", pp[pp.DblClick = 4] = "DblClick", pp[pp.Focus = 5] = "Focus", pp[pp.Blur = 6] = "Blur", pp[pp.TouchStart = 7] = "TouchStart", pp[pp.TouchMove_Departed = 8] = "TouchMove_Departed", pp[pp.TouchEnd = 9] = "TouchEnd", pp[pp.TouchCancel = 10] = "TouchCancel", pp
         }({}),
-        Tx = function(xx) {
-          return xx[xx.Mouse = 0] = "Mouse", xx[xx.Pen = 1] = "Pen", xx[xx.Touch = 2] = "Touch", xx
+        Ip = function(pp) {
+          return pp[pp.Mouse = 0] = "Mouse", pp[pp.Pen = 1] = "Pen", pp[pp.Touch = 2] = "Touch", pp
         }({}),
-        px = function(xx) {
-          return xx[xx["2D"] = 0] = "2D", xx[xx.WebGL = 1] = "WebGL", xx[xx.WebGL2 = 2] = "WebGL2", xx
+        lp = function(pp) {
+          return pp[pp["2D"] = 0] = "2D", pp[pp.WebGL = 1] = "WebGL", pp[pp.WebGL2 = 2] = "WebGL2", pp
         }({}),
-        hx = function(xx) {
-          return xx[xx.Play = 0] = "Play", xx[xx.Pause = 1] = "Pause", xx[xx.Seeked = 2] = "Seeked", xx[xx.VolumeChange = 3] = "VolumeChange", xx[xx.RateChange = 4] = "RateChange", xx
+        bp = function(pp) {
+          return pp[pp.Play = 0] = "Play", pp[pp.Pause = 1] = "Pause", pp[pp.Seeked = 2] = "Seeked", pp[pp.VolumeChange = 3] = "VolumeChange", pp[pp.RateChange = 4] = "RateChange", pp
         }({}),
-        Px = function(xx) {
-          return xx[xx.Document = 0] = "Document", xx[xx.DocumentType = 1] = "DocumentType", xx[xx.Element = 2] = "Element", xx[xx.Text = 3] = "Text", xx[xx.CDATA = 4] = "CDATA", xx[xx.Comment = 5] = "Comment", xx
+        jp = function(pp) {
+          return pp[pp.Document = 0] = "Document", pp[pp.DocumentType = 1] = "DocumentType", pp[pp.Element = 2] = "Element", pp[pp.Text = 3] = "Text", pp[pp.CDATA = 4] = "CDATA", pp[pp.Comment = 5] = "Comment", pp
         }({});
 
-      function Zx(xx, Ex) {
-        return -1 !== xx.indexOf(Ex)
+      function qp(pp, op) {
+        return -1 !== pp.indexOf(op)
       }
       "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var jx = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${jx.source}`, "i"), new RegExp(jx.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var Yx = {
+      var Cp = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${Cp.source}`, "i"), new RegExp(Cp.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var ip = {
           Node: ["childNodes", "parentNode", "parentElement", "textContent"],
           ShadowRoot: ["host", "styleSheets"],
           Element: ["shadowRoot"],
           MutationObserver: []
         },
-        Sx = {
+        Up = {
           Node: ["contains", "getRootNode"],
           ShadowRoot: ["getSelection"],
           Element: ["querySelector", "querySelectorAll"],
           MutationObserver: ["constructor"]
         },
-        dx = {};
+        rp = {};
 
-      function Gx(xx) {
-        if (dx[xx]) return dx[xx];
-        const Ex = function(xx) {
-            var Ex, Hx;
-            const Kx = null === (Ex = globalThis) || void 0 === Ex || null === (Ex = Ex.Zone) || void 0 === Ex || null === (Hx = Ex.__symbol__) || void 0 === Hx ? void 0 : Hx.call(Ex, xx);
-            return Kx && globalThis[Kx] ? globalThis[Kx] : void 0
-          }(xx) || globalThis[xx],
-          Hx = Ex.prototype,
-          Kx = xx in Yx ? Yx[xx] : void 0,
-          rx = Boolean(Kx && Kx.every((xx => {
-            var Ex;
-            return Boolean(null === (Ex = Object.getOwnPropertyDescriptor(Hx, xx)) || void 0 === Ex || null === (Ex = Ex.get) || void 0 === Ex ? void 0 : Ex.toString().includes("[native code]"))
+      function dp(pp) {
+        if (rp[pp]) return rp[pp];
+        const op = function(pp) {
+            var op, gp;
+            const Zp = null === (op = globalThis) || void 0 === op || null === (op = op.Zone) || void 0 === op || null === (gp = op.__symbol__) || void 0 === gp ? void 0 : gp.call(op, pp);
+            return Zp && globalThis[Zp] ? globalThis[Zp] : void 0
+          }(pp) || globalThis[pp],
+          gp = op.prototype,
+          Zp = pp in ip ? ip[pp] : void 0,
+          Tp = Boolean(Zp && Zp.every((pp => {
+            var op;
+            return Boolean(null === (op = Object.getOwnPropertyDescriptor(gp, pp)) || void 0 === op || null === (op = op.get) || void 0 === op ? void 0 : op.toString().includes("[native code]"))
           }))),
-          vx = xx in Sx ? Sx[xx] : void 0,
-          Bx = Boolean(vx && vx.every((xx => {
-            var Ex;
-            return "function" == typeof Hx[xx] && (null === (Ex = Hx[xx]) || void 0 === Ex ? void 0 : Ex.toString().includes("[native code]"))
+          zp = pp in Up ? Up[pp] : void 0,
+          Op = Boolean(zp && zp.every((pp => {
+            var op;
+            return "function" == typeof gp[pp] && (null === (op = gp[pp]) || void 0 === op ? void 0 : op.toString().includes("[native code]"))
           })));
-        if (rx && Bx) return dx[xx] = Ex.prototype, Ex.prototype;
-        const ox = document.createElement("iframe");
-        ox.style.display = "none";
-        let fx = !1;
+        if (Tp && Op) return rp[pp] = op.prototype, op.prototype;
+        const Dp = document.createElement("iframe");
+        Dp.style.display = "none";
+        let ap = !1;
         try {
-          document.body.appendChild(ox);
-          const Kx = ox.contentWindow;
-          if (!Kx) return Ex.prototype;
-          const rx = Kx[xx].prototype;
-          return rx ? (Zx(cx = navigator.userAgent, "AppleWebKit") && !Zx(cx, "Chrome") && (ox.classList.add("rr-block", "ph-no-capture"), ox.setAttribute("__rrwebUntaintedPrototype", xx), fx = !0), dx[xx] = rx) : Hx
-        } catch (xx) {
-          return Hx
+          document.body.appendChild(Dp);
+          const Zp = Dp.contentWindow;
+          if (!Zp) return op.prototype;
+          const Tp = Zp[pp].prototype;
+          return Tp ? (qp(Bp = navigator.userAgent, "AppleWebKit") && !qp(Bp, "Chrome") && (Dp.classList.add("rr-block", "ph-no-capture"), Dp.setAttribute("__rrwebUntaintedPrototype", pp), ap = !0), rp[pp] = Tp) : gp
+        } catch (pp) {
+          return gp
         } finally {
-          !fx && ox.parentNode && document.body.removeChild(ox)
+          !ap && Dp.parentNode && document.body.removeChild(Dp)
         }
-        var cx
+        var Bp
       }
-      var ux = Object.create(null);
+      var Vp = Object.create(null);
 
-      function ax(xx, Ex, Hx) {
-        var Kx;
-        const rx = ux[xx],
-          vx = rx[Hx];
-        if (vx) return vx.call(Ex);
-        const Bx = Gx(xx),
-          ox = null === (Kx = Object.getOwnPropertyDescriptor(Bx, Hx)) || void 0 === Kx ? void 0 : Kx.get;
-        return ox ? (rx[Hx] = ox, ox.call(Ex)) : Ex[Hx]
+      function vp(pp, op, gp) {
+        var Zp;
+        const Tp = Vp[pp],
+          zp = Tp[gp];
+        if (zp) return zp.call(op);
+        const Op = dp(pp),
+          Dp = null === (Zp = Object.getOwnPropertyDescriptor(Op, gp)) || void 0 === Zp ? void 0 : Zp.get;
+        return Dp ? (Tp[gp] = Dp, Dp.call(op)) : op[gp]
       }
-      ux.Node = Object.create(null), ux.ShadowRoot = Object.create(null), ux.MutationObserver = Object.create(null), ux.Element = Object.create(null);
-      var Rx, tx = {};
+      Vp.Node = Object.create(null), Vp.ShadowRoot = Object.create(null), Vp.MutationObserver = Object.create(null), Vp.Element = Object.create(null);
+      var Sp, Rp = {};
 
-      function Ax(xx, Ex, Hx) {
-        const Kx = `${xx}.${String(Hx)}`;
-        if (tx[Kx]) return tx[Kx].bind(Ex);
-        const rx = Gx(xx)[Hx];
-        return "function" != typeof rx ? Ex[Hx] : (tx[Kx] = rx, rx.bind(Ex))
-      }
-
-      function bx() {
-        return Gx("MutationObserver").constructor
+      function Fp(pp, op, gp) {
+        const Zp = `${pp}.${String(gp)}`;
+        if (Rp[Zp]) return Rp[Zp].bind(op);
+        const Tp = dp(pp)[gp];
+        return "function" != typeof Tp ? op[gp] : (Rp[Zp] = Tp, Tp.bind(op))
       }
 
-      function Qx(xx, Ex, Hx) {
+      function Ap() {
+        return dp("MutationObserver").constructor
+      }
+
+      function yp(pp, op, gp) {
         try {
-          if (!(Ex in xx)) return () => {};
-          const Kx = xx[Ex],
-            rx = {
-              next: Kx
+          if (!(op in pp)) return () => {};
+          const Zp = pp[op],
+            Tp = {
+              next: Zp
             },
-            vx = Hx((function() {
-              for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-              return rx.next.apply(this, Ex)
+            zp = gp((function() {
+              for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
+              return Tp.next.apply(this, op)
             }));
-          return "function" == typeof vx && (vx.prototype = vx.prototype || {}, Object.defineProperties(vx, {
+          return "function" == typeof zp && (zp.prototype = zp.prototype || {}, Object.defineProperties(zp, {
             __rrweb_original__: {
               enumerable: !1,
-              value: Kx
+              value: Zp
             },
             __rrweb_layer__: {
               enumerable: !1,
-              value: rx
+              value: Tp
             }
-          })), xx[Ex] = vx, () => {
-            if (xx[Ex] === vx) return void(xx[Ex] = rx.next);
-            const Hx = xx => {
-              var Ex;
-              return "function" == typeof xx ? null !== (Ex = xx.__rrweb_layer__) && void 0 !== Ex ? Ex : xx.__posthog_layer__ : void 0
+          })), pp[op] = zp, () => {
+            if (pp[op] === zp) return void(pp[op] = Tp.next);
+            const gp = pp => {
+              var op;
+              return "function" == typeof pp ? null !== (op = pp.__rrweb_layer__) && void 0 !== op ? op : pp.__posthog_layer__ : void 0
             };
-            let Kx = xx[Ex],
-              Bx = Hx(Kx);
-            for (; Bx;) {
-              if (Bx.next === vx) return void(Bx.next = rx.next);
-              Kx = Bx.next, Bx = Hx(Kx)
+            let Zp = pp[op],
+              Op = gp(Zp);
+            for (; Op;) {
+              if (Op.next === zp) return void(Op.next = Tp.next);
+              Zp = Op.next, Op = gp(Zp)
             }
           }
-        } catch (xx) {
+        } catch (pp) {
           return () => {}
         }
       }
-      var nx = {
-        childNodes: xx => ax("Node", xx, "childNodes"),
-        parentNode: xx => ax("Node", xx, "parentNode"),
-        parentElement: xx => ax("Node", xx, "parentElement"),
-        textContent: xx => ax("Node", xx, "textContent"),
-        isConnected(xx) {
-          if (void 0 === Rx) {
-            var Ex;
-            const xx = null === (Ex = Object.getOwnPropertyDescriptor(Gx("Node"), "isConnected")) || void 0 === Ex ? void 0 : Ex.get;
-            Rx = (null == xx ? void 0 : xx.toString().includes("[native code]")) ? xx : null
+      var sp = {
+        childNodes: pp => vp("Node", pp, "childNodes"),
+        parentNode: pp => vp("Node", pp, "parentNode"),
+        parentElement: pp => vp("Node", pp, "parentElement"),
+        textContent: pp => vp("Node", pp, "textContent"),
+        isConnected(pp) {
+          if (void 0 === Sp) {
+            var op;
+            const pp = null === (op = Object.getOwnPropertyDescriptor(dp("Node"), "isConnected")) || void 0 === op ? void 0 : op.get;
+            Sp = (null == pp ? void 0 : pp.toString().includes("[native code]")) ? pp : null
           }
-          return null == Rx ? void 0 : Rx.call(xx)
+          return null == Sp ? void 0 : Sp.call(pp)
         },
-        contains: (xx, Ex) => Ax("Node", xx, "contains")(Ex),
-        getRootNode: xx => Ax("Node", xx, "getRootNode")(),
-        host: xx => xx && "host" in xx ? ax("ShadowRoot", xx, "host") : null,
-        styleSheets: xx => xx.styleSheets,
-        shadowRoot: xx => xx && "shadowRoot" in xx ? ax("Element", xx, "shadowRoot") : null,
-        querySelector: (xx, Ex) => Ax("Element", xx, "querySelector")(Ex),
-        querySelectorAll: (xx, Ex) => Ax("Element", xx, "querySelectorAll")(Ex),
-        mutationObserver: bx,
-        patch: Qx
+        contains: (pp, op) => Fp("Node", pp, "contains")(op),
+        getRootNode: pp => Fp("Node", pp, "getRootNode")(),
+        host: pp => pp && "host" in pp ? vp("ShadowRoot", pp, "host") : null,
+        styleSheets: pp => pp.styleSheets,
+        shadowRoot: pp => pp && "shadowRoot" in pp ? vp("Element", pp, "shadowRoot") : null,
+        querySelector: (pp, op) => Fp("Element", pp, "querySelector")(op),
+        querySelectorAll: (pp, op) => Fp("Element", pp, "querySelectorAll")(op),
+        mutationObserver: Ap,
+        patch: yp
       };
 
-      function wx() {
+      function Jp() {
         try {
           if ("undefined" != typeof performance && performance.now) return performance.now()
-        } catch (xx) {}
+        } catch (pp) {}
         return Date.now()
       }
-      var Dx = 0,
-        Fx = 0;
+      var Lp = 0,
+        kp = 0;
 
-      function Xx() {
-        Dx += 1
+      function Mp() {
+        Lp += 1
       }
 
-      function qx() {
-        return Dx
+      function np() {
+        return Lp
       }
 
-      function gx(xx, Ex) {
-        return (Ex !== Dx || xx > 6e4) && (Fx += 1, !0)
+      function Xp(pp, op) {
+        return (op !== Lp || pp > 6e4) && (kp += 1, !0)
       }
-      var Vx = 0,
-        Ix = 0,
-        lx = 0,
-        yx = {
+      var mp = 0,
+        Wp = 0,
+        cp = 0,
+        Gp = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
@@ -278,15 +278,15 @@ export const modules = {
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
         },
-        Ux = null,
-        kx = null,
-        Mx = [],
-        Jx = 0,
-        ex = 0,
-        mx = {
+        wp = null,
+        Pp = null,
+        Hp = [],
+        Yp = 0,
+        xp = 0,
+        Qp = {
           slowestBatchMs: 0
         },
-        Lx = {
+        Ep = {
           deferredCount: 0,
           failedCount: 0,
           abandonedCount: 0,
@@ -294,1040 +294,1040 @@ export const modules = {
           slowestSliceMs: 0
         };
 
-      function Ox(xx) {
-        var Ex;
-        (Vx += 1) > 1 || (yx = {
+      function hp(pp) {
+        var op;
+        (mp += 1) > 1 || (Gp = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        }, Mx = [], Jx = 0, kx = (Ex = xx) && Ex > 0 ? Ex : null, Ix = wx(), lx = Dx)
+        }, Hp = [], Yp = 0, Pp = (op = pp) && op > 0 ? op : null, Wp = Jp(), cp = Lp)
       }
 
-      function Wx() {
-        return 0 === Vx ? Ux || {
+      function tp() {
+        return 0 === mp ? wp || {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        } : (Vx -= 1) > 0 ? yx : (yx.durationMs = wx() - Ix, yx.deferredStylesheetCount = Jx, Lx.deferredCount += Jx, kx = null, gx(yx.durationMs, lx) ? yx : Ux = yx)
+        } : (mp -= 1) > 0 ? Gp : (Gp.durationMs = Jp() - Wp, Gp.deferredStylesheetCount = Yp, Ep.deferredCount += Yp, Pp = null, Xp(Gp.durationMs, cp) ? Gp : wp = Gp)
       }
 
-      function ix(xx, Ex, Hx) {
-        let Kx = xx.length;
-        if (Hx >= 32) return Kx;
-        for (let rx = 0; xx.length > rx; rx++) {
-          const vx = xx[rx];
+      function ep(pp, op, gp) {
+        let Zp = pp.length;
+        if (gp >= 32) return Zp;
+        for (let Tp = 0; pp.length > Tp; Tp++) {
+          const zp = pp[Tp];
           try {
-            const xx = vx.cssRules;
-            if (xx && xx.length) Kx += ix(xx, Ex, Hx + 1);
-            else if (Ex && vx.styleSheet) {
-              const xx = vx.styleSheet;
-              if (!Ex.has(xx)) {
-                Ex.add(xx);
-                const rx = xx.rules || xx.cssRules;
-                rx && (Kx += ix(rx, Ex, Hx + 1))
+            const pp = zp.cssRules;
+            if (pp && pp.length) Zp += ep(pp, op, gp + 1);
+            else if (op && zp.styleSheet) {
+              const pp = zp.styleSheet;
+              if (!op.has(pp)) {
+                op.add(pp);
+                const Tp = pp.rules || pp.cssRules;
+                Tp && (Zp += ep(Tp, op, gp + 1))
               }
             }
-          } catch (xx) {}
+          } catch (pp) {}
         }
-        return Kx
+        return Zp
       }
 
-      function zx(xx) {
-        if (0 === Vx) return;
-        const Ex = ix(xx, null, 0);
-        yx.cssRuleCount += Ex, ex > 0 && (yx.nonDeferrableCssRuleCount += Ex)
+      function fp(pp) {
+        if (0 === mp) return;
+        const op = ep(pp, null, 0);
+        Gp.cssRuleCount += op, xp > 0 && (Gp.nonDeferrableCssRuleCount += op)
       }
 
-      function Nx(xx) {
-        ex += 1;
+      function Kp(pp) {
+        xp += 1;
         try {
-          return xx()
+          return pp()
         } finally {
-          ex -= 1
+          xp -= 1
         }
       }
 
-      function Cx(xx) {
-        Vx > 0 && (yx.stylesheetMs += xx)
+      function Np(pp) {
+        mp > 0 && (Gp.stylesheetMs += pp)
       }
 
-      function sx(xx) {
-        if (0 === Vx || null === kx) return !1;
-        const Ex = yx.cssRuleCount - yx.nonDeferrableCssRuleCount;
-        return Ex >= kx || Ex + function(xx) {
+      function po(pp) {
+        if (0 === mp || null === Pp) return !1;
+        const op = Gp.cssRuleCount - Gp.nonDeferrableCssRuleCount;
+        return op >= Pp || op + function(pp) {
           try {
-            const Ex = xx && (xx.rules || xx.cssRules);
-            if (!Ex) return 0;
-            const Hx = new WeakSet;
-            return Hx.add(xx), ix(Ex, Hx, 0)
-          } catch (xx) {
+            const op = pp && (pp.rules || pp.cssRules);
+            if (!op) return 0;
+            const gp = new WeakSet;
+            return gp.add(pp), ep(op, gp, 0)
+          } catch (pp) {
             return 0
           }
-        }(xx) > kx
+        }(pp) > Pp
       }
 
-      function xE() {
-        const xx = Mx;
-        return Mx = [], xx
+      function oo() {
+        const pp = Hp;
+        return Hp = [], pp
       }
 
-      function EE() {
-        Lx.failedCount += 1
+      function go() {
+        Ep.failedCount += 1
       }
 
-      function HE(xx) {
-        xx > 0 && (Lx.abandonedCount += xx)
+      function Zo(pp) {
+        pp > 0 && (Ep.abandonedCount += pp)
       }
 
-      function KE(xx) {
-        return KE = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(xx) {
-          return typeof xx
-        } : function(xx) {
-          return xx && "function" == typeof Symbol && xx.constructor === Symbol && xx !== Symbol.prototype ? "symbol" : typeof xx
-        }, KE(xx)
+      function To(pp) {
+        return To = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(pp) {
+          return typeof pp
+        } : function(pp) {
+          return pp && "function" == typeof Symbol && pp.constructor === Symbol && pp !== Symbol.prototype ? "symbol" : typeof pp
+        }, To(pp)
       }
 
-      function rE(xx, Ex, Hx) {
-        return (Ex = function(xx) {
-          var Ex = function(xx) {
-            if ("object" != KE(xx) || !xx) return xx;
-            var Ex = xx[Symbol.toPrimitive];
-            if (void 0 !== Ex) {
-              var Hx = Ex.call(xx, "string");
-              if ("object" != KE(Hx)) return Hx;
+      function zo(pp, op, gp) {
+        return (op = function(pp) {
+          var op = function(pp) {
+            if ("object" != To(pp) || !pp) return pp;
+            var op = pp[Symbol.toPrimitive];
+            if (void 0 !== op) {
+              var gp = op.call(pp, "string");
+              if ("object" != To(gp)) return gp;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(xx)
-          }(xx);
-          return "symbol" == KE(Ex) ? Ex : Ex + ""
-        }(Ex)) in xx ? Object.defineProperty(xx, Ex, {
-          value: Hx,
+            return String(pp)
+          }(pp);
+          return "symbol" == To(op) ? op : op + ""
+        }(op)) in pp ? Object.defineProperty(pp, op, {
+          value: gp,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : xx[Ex] = Hx, xx
+        }) : pp[op] = gp, pp
       }
 
-      function vE(xx) {
-        return xx.nodeType === xx.ELEMENT_NODE
+      function Oo(pp) {
+        return pp.nodeType === pp.ELEMENT_NODE
       }
 
-      function BE(xx) {
-        const Ex = xx && "host" in xx && "mode" in xx && nx.host(xx) || null;
-        return Boolean(Ex && "shadowRoot" in Ex && nx.shadowRoot(Ex) === xx)
+      function Do(pp) {
+        const op = pp && "host" in pp && "mode" in pp && sp.host(pp) || null;
+        return Boolean(op && "shadowRoot" in op && sp.shadowRoot(op) === pp)
       }
 
-      function oE(xx) {
-        return "[object ShadowRoot]" === {}.toString.call(xx)
+      function ao(pp) {
+        return "[object ShadowRoot]" === {}.toString.call(pp)
       }
 
-      function fE(xx) {
-        return xx.includes(" background-clip: text;") && !xx.includes(" -webkit-background-clip: text;") && (xx = xx.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), xx
+      function Bo(pp) {
+        return pp.includes(" background-clip: text;") && !pp.includes(" -webkit-background-clip: text;") && (pp = pp.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), pp
       }
 
-      function cE(xx) {
+      function Io(pp) {
         const {
-          cssText: Ex
-        } = xx;
-        if (3 > Ex.split('"').length) return Ex;
-        const Hx = ["@import", `url(${JSON.stringify(xx.href)})`];
-        return "" === xx.layerName ? Hx.push("layer") : xx.layerName && Hx.push(`layer(${xx.layerName})`), xx.supportsText && Hx.push(`supports(${xx.supportsText})`), xx.media.length && Hx.push(xx.media.mediaText), Hx.join(" ") + ";"
+          cssText: op
+        } = pp;
+        if (3 > op.split('"').length) return op;
+        const gp = ["@import", `url(${JSON.stringify(pp.href)})`];
+        return "" === pp.layerName ? gp.push("layer") : pp.layerName && gp.push(`layer(${pp.layerName})`), pp.supportsText && gp.push(`supports(${pp.supportsText})`), pp.media.length && gp.push(pp.media.mediaText), gp.join(" ") + ";"
       }
-      var TE = 0;
+      var bo = 0;
 
-      function pE(xx) {
-        const Ex = 0 === TE,
-          Hx = Ex ? wx() : 0;
-        TE += 1;
+      function jo(pp) {
+        const op = 0 === bo,
+          gp = op ? Jp() : 0;
+        bo += 1;
         try {
-          const Ex = xx.rules || xx.cssRules;
-          if (!Ex) return null;
-          zx(Ex);
-          let Hx = xx.href;
-          return !Hx && xx.ownerNode && (Hx = xx.ownerNode.baseURI), fE(Array.from(Ex, (xx => hE(xx, Hx))).join(""))
-        } catch (xx) {
+          const op = pp.rules || pp.cssRules;
+          if (!op) return null;
+          fp(op);
+          let gp = pp.href;
+          return !gp && pp.ownerNode && (gp = pp.ownerNode.baseURI), Bo(Array.from(op, (pp => qo(pp, gp))).join(""))
+        } catch (pp) {
           return null
         } finally {
-          TE -= 1, Ex && Cx(wx() - Hx)
+          bo -= 1, op && Np(Jp() - gp)
         }
       }
 
-      function hE(xx, Ex) {
-        if (ZE(xx)) {
-          let Ex;
+      function qo(pp, op) {
+        if (io(pp)) {
+          let op;
           try {
-            Ex = pE(xx.styleSheet) || cE(xx)
-          } catch (Hx) {
-            Ex = xx.cssText
+            op = jo(pp.styleSheet) || Io(pp)
+          } catch (gp) {
+            op = pp.cssText
           }
           try {
-            var Hx;
-            if (Ex && (null === (Hx = xx.styleSheet) || void 0 === Hx ? void 0 : Hx.href)) return DE(Ex, xx.styleSheet.href)
-          } catch (xx) {}
-          return Ex
+            var gp;
+            if (op && (null === (gp = pp.styleSheet) || void 0 === gp ? void 0 : gp.href)) return no(op, pp.styleSheet.href)
+          } catch (pp) {}
+          return op
         } {
-          let Hx = xx.cssText;
-          return jE(xx) && xx.selectorText.includes(":") && (Hx = PE(Hx)), Ex ? DE(Hx, Ex) : Hx
+          let gp = pp.cssText;
+          return Uo(pp) && pp.selectorText.includes(":") && (gp = Co(gp)), op ? no(gp, op) : gp
         }
       }
 
-      function PE(xx) {
-        return xx.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
+      function Co(pp) {
+        return pp.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
       }
 
-      function ZE(xx) {
-        return "styleSheet" in xx
+      function io(pp) {
+        return "styleSheet" in pp
       }
 
-      function jE(xx) {
-        return "selectorText" in xx
+      function Uo(pp) {
+        return "selectorText" in pp
       }
-      var YE = /^-?[A-Za-z_][\w-]*$/,
-        SE = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
-      var dE = class {
+      var ro = /^-?[A-Za-z_][\w-]*$/,
+        Vo = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
+      var vo = class {
         constructor() {
-          rE(this, "idNodeMap", new Map), rE(this, "nodeMetaMap", new WeakMap)
+          zo(this, "idNodeMap", new Map), zo(this, "nodeMetaMap", new WeakMap)
         }
-        getId(xx) {
-          var Ex, Hx;
-          return xx && null !== (Ex = null === (Hx = this.getMeta(xx)) || void 0 === Hx ? void 0 : Hx.id) && void 0 !== Ex ? Ex : -1
+        getId(pp) {
+          var op, gp;
+          return pp && null !== (op = null === (gp = this.getMeta(pp)) || void 0 === gp ? void 0 : gp.id) && void 0 !== op ? op : -1
         }
-        HJ(xx) {
-          return this.idNodeMap.get(xx) || null
+        iG(pp) {
+          return this.idNodeMap.get(pp) || null
         }
         getIds() {
           return Array.from(this.idNodeMap.keys())
         }
-        getMeta(xx) {
-          return this.nodeMetaMap.get(xx) || null
+        getMeta(pp) {
+          return this.nodeMetaMap.get(pp) || null
         }
-        removeNodeFromMap(xx) {
-          const Ex = this.getId(xx);
-          if (this.idNodeMap.delete(Ex), xx.childNodes && xx.childNodes.forEach((xx => this.removeNodeFromMap(xx))), vE(xx)) {
-            const Ex = nx.shadowRoot(xx);
-            Ex && this.removeNodeFromMap(Ex), "IFRAME" === xx.nodeName && xx.contentDocument && this.removeNodeFromMap(xx.contentDocument)
+        removeNodeFromMap(pp) {
+          const op = this.getId(pp);
+          if (this.idNodeMap.delete(op), pp.childNodes && pp.childNodes.forEach((pp => this.removeNodeFromMap(pp))), Oo(pp)) {
+            const op = sp.shadowRoot(pp);
+            op && this.removeNodeFromMap(op), "IFRAME" === pp.nodeName && pp.contentDocument && this.removeNodeFromMap(pp.contentDocument)
           }
         }
-        has(xx) {
-          return this.idNodeMap.has(xx)
+        has(pp) {
+          return this.idNodeMap.has(pp)
         }
-        hasNode(xx) {
-          return this.nodeMetaMap.has(xx)
+        hasNode(pp) {
+          return this.nodeMetaMap.has(pp)
         }
-        add(xx, Ex) {
-          this.idNodeMap.set(Ex.id, xx), this.nodeMetaMap.set(xx, Ex)
+        add(pp, op) {
+          this.idNodeMap.set(op.id, pp), this.nodeMetaMap.set(pp, op)
         }
-        replace(xx, Ex) {
-          const Hx = this.HJ(xx);
-          if (Hx) {
-            const xx = this.nodeMetaMap.get(Hx);
-            xx && this.nodeMetaMap.set(Ex, xx)
+        replace(pp, op) {
+          const gp = this.iG(pp);
+          if (gp) {
+            const pp = this.nodeMetaMap.get(gp);
+            pp && this.nodeMetaMap.set(op, pp)
           }
-          this.idNodeMap.set(xx, Ex)
+          this.idNodeMap.set(pp, op)
         }
         reset() {
           this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
         }
       };
 
-      function GE(xx) {
+      function So(pp) {
         let {
-          element: Ex,
-          maskInputOptions: Hx,
-          tagName: Kx,
-          type: rx,
-          value: vx,
-          maskInputFn: Bx
-        } = xx, ox = vx || "";
-        const fx = rx && uE(rx);
-        return (Hx[Kx.toLowerCase()] || fx && Hx[fx]) && (ox = Bx ? Bx(ox, Ex) : "*".repeat(ox.length)), ox
+          element: op,
+          maskInputOptions: gp,
+          tagName: Zp,
+          type: Tp,
+          value: zp,
+          maskInputFn: Op
+        } = pp, Dp = zp || "";
+        const ap = Tp && Ro(Tp);
+        return (gp[Zp.toLowerCase()] || ap && gp[ap]) && (Dp = Op ? Op(Dp, op) : "*".repeat(Dp.length)), Dp
       }
 
-      function uE(xx) {
-        return xx.toLowerCase()
+      function Ro(pp) {
+        return pp.toLowerCase()
       }
-      var aE = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
+      var Fo = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
 
-      function RE(xx) {
+      function Ao(pp) {
         let {
-          element: Ex,
-          name: Hx,
-          value: Kx,
-          maskAllElementAttributes: rx,
-          maskAttributeFn: vx,
-          isGenerated: Bx = !1
-        } = xx;
-        return Kx ? rx ? Bx && aE.has(uE(Hx)) ? Kx : "*".repeat(Kx.length) : vx ? vx(Hx, Kx, Ex) : Kx : Kx
+          element: op,
+          name: gp,
+          value: Zp,
+          maskAllElementAttributes: Tp,
+          maskAttributeFn: zp,
+          isGenerated: Op = !1
+        } = pp;
+        return Zp ? Tp ? Op && Fo.has(Ro(gp)) ? Zp : "*".repeat(Zp.length) : zp ? zp(gp, Zp, op) : Zp : Zp
       }
-      var tE = "__rrweb_original__";
+      var yo = "__rrweb_original__";
 
-      function AE(xx) {
+      function so(pp) {
         try {
-          const Ex = xx.type;
-          return xx.hasAttribute("data-rr-is-password") ? "password" : Ex ? uE(Ex) : null
-        } catch (xx) {
+          const op = pp.type;
+          return pp.hasAttribute("data-rr-is-password") ? "password" : op ? Ro(op) : null
+        } catch (pp) {
           return null
         }
       }
-      var bE = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-        QE = /^(?:[a-z+]+:)?\/\//i,
-        nE = /^www\..*/i,
-        wE = /^(data:)([^,]*),(.*)/i;
+      var Jo = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+        Lo = /^(?:[a-z+]+:)?\/\//i,
+        ko = /^www\..*/i,
+        Mo = /^(data:)([^,]*),(.*)/i;
 
-      function DE(xx, Ex) {
-        return (xx || "").replace(bE, ((xx, Hx, Kx, rx, vx, Bx) => {
-          const ox = Kx || vx || Bx,
-            fx = Hx || rx || "";
-          if (!ox) return xx;
-          if (QE.test(ox) || nE.test(ox)) return `url(${fx}${ox}${fx})`;
-          if (wE.test(ox)) return `url(${fx}${ox}${fx})`;
-          if ("/" === ox[0]) return `url(${fx}${function(xx){let Ex="";return Ex=xx.indexOf("//")>-1?xx.split("/").slice(0,3).join("/"):xx.split("/")[0],Ex=Ex.split("?")[0],Ex}(Ex)+ox}${fx})`;
-          const cx = Ex.split("/"),
-            Tx = ox.split("/");
-          cx.pop();
-          for (const Ex of Tx) "." !== Ex && (".." === Ex ? cx.pop() : cx.push(Ex));
-          return `url(${fx}${cx.join("/")}${fx})`
+      function no(pp, op) {
+        return (pp || "").replace(Jo, ((pp, gp, Zp, Tp, zp, Op) => {
+          const Dp = Zp || zp || Op,
+            ap = gp || Tp || "";
+          if (!Dp) return pp;
+          if (Lo.test(Dp) || ko.test(Dp)) return `url(${ap}${Dp}${ap})`;
+          if (Mo.test(Dp)) return `url(${ap}${Dp}${ap})`;
+          if ("/" === Dp[0]) return `url(${ap}${function(pp){let op="";return op=pp.indexOf("//")>-1?pp.split("/").slice(0,3).join("/"):pp.split("/")[0],op=op.split("?")[0],op}(op)+Dp}${ap})`;
+          const Bp = op.split("/"),
+            Ip = Dp.split("/");
+          Bp.pop();
+          for (const op of Ip) "." !== op && (".." === op ? Bp.pop() : Bp.push(op));
+          return `url(${ap}${Bp.join("/")}${ap})`
         }))
       }
-      var FE, XE, qE = new Map,
-        gE = 1,
-        VE = new RegExp("[^a-z0-9-_:]");
+      var Xo, mo, Wo = new Map,
+        co = 1,
+        Go = new RegExp("[^a-z0-9-_:]");
 
-      function IE() {
-        return gE++
+      function wo() {
+        return co++
       }
-      var lE = !1,
-        yE = /^[^ \t\n\r\u000c]+/,
-        UE = /^[, \t\n\r\u000c]+/,
-        kE = new WeakMap;
+      var Po = !1,
+        Ho = /^[^ \t\n\r\u000c]+/,
+        uo = /^[, \t\n\r\u000c]+/,
+        Yo = new WeakMap;
 
-      function ME(xx, Ex) {
-        return Ex && "" !== Ex.trim() ? JE(xx, Ex) : Ex
-      }
-
-      function JE(xx, Ex) {
-        let Hx = kE.get(xx);
-        if (Hx || (Hx = xx.createElement("a"), kE.set(xx, Hx)), Ex) {
-          if (Ex.startsWith("blob:") || Ex.startsWith("data:")) return Ex
-        } else Ex = "";
-        return Hx.setAttribute("href", Ex), Hx.href
+      function xo(pp, op) {
+        return op && "" !== op.trim() ? Qo(pp, op) : op
       }
 
-      function eE(xx, Ex) {
-        return (null == Ex ? void 0 : Ex.maxBase64ImageLength) ? function(xx, Ex) {
-          return Ex && xx.length > Ex ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : xx
-        }(xx, Ex.maxBase64ImageLength) : xx
+      function Qo(pp, op) {
+        let gp = Yo.get(pp);
+        if (gp || (gp = pp.createElement("a"), Yo.set(pp, gp)), op) {
+          if (op.startsWith("blob:") || op.startsWith("data:")) return op
+        } else op = "";
+        return gp.setAttribute("href", op), gp.href
       }
 
-      function mE(xx, Ex, Hx, Kx, rx, vx) {
-        if (!Kx) return Kx;
-        if ("src" === Hx || "href" === Hx && ("use" !== Ex || "#" !== Kx[0])) {
-          if ("link" === Ex && rx) {
-            var Bx;
-            const xx = null === (Bx = rx.sheet) || void 0 === Bx ? void 0 : Bx.href;
-            if (xx) return xx
+      function Eo(pp, op) {
+        return (null == op ? void 0 : op.maxBase64ImageLength) ? function(pp, op) {
+          return op && pp.length > op ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : pp
+        }(pp, op.maxBase64ImageLength) : pp
+      }
+
+      function ho(pp, op, gp, Zp, Tp, zp) {
+        if (!Zp) return Zp;
+        if ("src" === gp || "href" === gp && ("use" !== op || "#" !== Zp[0])) {
+          if ("link" === op && Tp) {
+            var Op;
+            const pp = null === (Op = Tp.sheet) || void 0 === Op ? void 0 : Op.href;
+            if (pp) return pp
           }
-          const Hx = ME(xx, Kx);
-          if (Hx.startsWith("data:")) {
-            if ("img" === Ex && rx) {
-              let xx = Hx;
-              return ((null == vx ? void 0 : vx.type) || void 0 !== (null == vx ? void 0 : vx.quality)) && (xx = function(xx, Ex, Hx, Kx) {
-                if (1e5 > Ex.length) return Ex;
-                if (!xx.complete || 0 === xx.naturalWidth) return Ex;
-                if (xx.naturalWidth > 4096 || xx.naturalHeight > 4096) return Ex;
-                const rx = qE.get(Ex);
-                if (rx && rx.type === Hx && rx.quality === Kx) return rx.result;
+          const gp = xo(pp, Zp);
+          if (gp.startsWith("data:")) {
+            if ("img" === op && Tp) {
+              let pp = gp;
+              return ((null == zp ? void 0 : zp.type) || void 0 !== (null == zp ? void 0 : zp.quality)) && (pp = function(pp, op, gp, Zp) {
+                if (1e5 > op.length) return op;
+                if (!pp.complete || 0 === pp.naturalWidth) return op;
+                if (pp.naturalWidth > 4096 || pp.naturalHeight > 4096) return op;
+                const Tp = Wo.get(op);
+                if (Tp && Tp.type === gp && Tp.quality === Zp) return Tp.result;
                 try {
-                  const rx = document.createElement("canvas");
-                  rx.width = xx.naturalWidth, rx.height = xx.naturalHeight;
-                  const vx = rx.getContext("2d");
-                  if (!vx) return Ex;
-                  vx.drawImage(xx, 0, 0);
-                  const Bx = rx.toDataURL(Hx || "image/webp", null != Kx ? Kx : .4),
-                    ox = Ex.length > Bx.length ? Bx : Ex;
-                  if (qE.size >= 10) {
-                    const xx = qE.keys().next().value;
-                    void 0 !== xx && qE.delete(xx)
+                  const Tp = document.createElement("canvas");
+                  Tp.width = pp.naturalWidth, Tp.height = pp.naturalHeight;
+                  const zp = Tp.getContext("2d");
+                  if (!zp) return op;
+                  zp.drawImage(pp, 0, 0);
+                  const Op = Tp.toDataURL(gp || "image/webp", null != Zp ? Zp : .4),
+                    Dp = op.length > Op.length ? Op : op;
+                  if (Wo.size >= 10) {
+                    const pp = Wo.keys().next().value;
+                    void 0 !== pp && Wo.delete(pp)
                   }
-                  return qE.set(Ex, {
-                    type: Hx,
-                    quality: Kx,
-                    result: ox
-                  }), ox
-                } catch (xx) {
-                  return Ex
+                  return Wo.set(op, {
+                    type: gp,
+                    quality: Zp,
+                    result: Dp
+                  }), Dp
+                } catch (pp) {
+                  return op
                 }
-              }(rx, Hx, vx.type, vx.quality)), eE(xx, vx)
+              }(Tp, gp, zp.type, zp.quality)), Eo(pp, zp)
             }
-            if ("image" === Ex) return eE(Hx, vx)
+            if ("image" === op) return Eo(gp, zp)
           }
-          return Hx
+          return gp
         }
-        if ("xlink:href" === Hx && "#" !== Kx[0]) {
-          const Hx = ME(xx, Kx);
-          return "image" === Ex && Hx.startsWith("data:") ? eE(Hx, vx) : Hx
+        if ("xlink:href" === gp && "#" !== Zp[0]) {
+          const gp = xo(pp, Zp);
+          return "image" === op && gp.startsWith("data:") ? Eo(gp, zp) : gp
         }
-        return "background" !== Hx || "table" !== Ex && "td" !== Ex && "th" !== Ex ? "srcset" === Hx ? function(xx, Ex) {
-          if ("" === Ex.trim()) return Ex;
-          let Hx = 0;
+        return "background" !== gp || "table" !== op && "td" !== op && "th" !== op ? "srcset" === gp ? function(pp, op) {
+          if ("" === op.trim()) return op;
+          let gp = 0;
 
-          function Kx(xx) {
-            let Kx;
-            const rx = xx.exec(Ex.substring(Hx));
-            return rx ? (Kx = rx[0], Hx += Kx.length, Kx) : ""
+          function Zp(pp) {
+            let Zp;
+            const Tp = pp.exec(op.substring(gp));
+            return Tp ? (Zp = Tp[0], gp += Zp.length, Zp) : ""
           }
-          const rx = [];
-          for (; Kx(UE), Ex.length > Hx;) {
-            let vx = Kx(yE);
-            if ("," === vx.slice(-1)) vx = ME(xx, vx.substring(0, vx.length - 1)), rx.push(vx);
+          const Tp = [];
+          for (; Zp(uo), op.length > gp;) {
+            let zp = Zp(Ho);
+            if ("," === zp.slice(-1)) zp = xo(pp, zp.substring(0, zp.length - 1)), Tp.push(zp);
             else {
-              let Kx = "";
-              vx = ME(xx, vx);
-              let Bx = !1;
+              let Zp = "";
+              zp = xo(pp, zp);
+              let Op = !1;
               for (;;) {
-                const xx = Ex.charAt(Hx);
-                if ("" === xx) {
-                  rx.push((vx + Kx).trim());
+                const pp = op.charAt(gp);
+                if ("" === pp) {
+                  Tp.push((zp + Zp).trim());
                   break
                 }
-                if (Bx) ")" === xx && (Bx = !1);
+                if (Op) ")" === pp && (Op = !1);
                 else {
-                  if ("," === xx) {
-                    Hx += 1, rx.push((vx + Kx).trim());
+                  if ("," === pp) {
+                    gp += 1, Tp.push((zp + Zp).trim());
                     break
                   }
-                  "(" === xx && (Bx = !0)
+                  "(" === pp && (Op = !0)
                 }
-                Kx += xx, Hx += 1
+                Zp += pp, gp += 1
               }
             }
           }
-          return rx.join(", ")
-        }(xx, Kx) : "style" === Hx ? DE(Kx, JE(xx)) : "object" === Ex && "data" === Hx ? ME(xx, Kx) : Kx : ME(xx, Kx)
+          return Tp.join(", ")
+        }(pp, Zp) : "style" === gp ? no(Zp, Qo(pp)) : "object" === op && "data" === gp ? xo(pp, Zp) : Zp : xo(pp, Zp)
       }
 
-      function LE(xx, Ex, Hx) {
-        return ("video" === xx || "audio" === xx) && "autoplay" === uE(Ex)
+      function to(pp, op, gp) {
+        return ("video" === pp || "audio" === pp) && "autoplay" === Ro(op)
       }
 
-      function OE(xx) {
-        return "string" == typeof xx && uE(xx).split(/\s+/).includes("stylesheet")
+      function eo(pp) {
+        return "string" == typeof pp && Ro(pp).split(/\s+/).includes("stylesheet")
       }
 
-      function WE(xx, Ex, Hx) {
-        if (!xx) return !1;
-        if (xx.nodeType !== xx.ELEMENT_NODE) return !!Hx && WE(nx.parentNode(xx), Ex, Hx);
-        for (let Kx = xx.classList.length; Kx--;)
-          if (Ex.test(xx.classList[Kx])) return !0;
-        return !!Hx && WE(nx.parentNode(xx), Ex, Hx)
+      function fo(pp, op, gp) {
+        if (!pp) return !1;
+        if (pp.nodeType !== pp.ELEMENT_NODE) return !!gp && fo(sp.parentNode(pp), op, gp);
+        for (let Zp = pp.classList.length; Zp--;)
+          if (op.test(pp.classList[Zp])) return !0;
+        return !!gp && fo(sp.parentNode(pp), op, gp)
       }
 
-      function iE(xx, Ex, Hx, Kx) {
-        let rx;
-        if (vE(xx)) {
-          if (rx = xx, !nx.childNodes(rx).length) return !1
+      function Ko(pp, op, gp, Zp) {
+        let Tp;
+        if (Oo(pp)) {
+          if (Tp = pp, !sp.childNodes(Tp).length) return !1
         } else {
-          if (null === nx.parentElement(xx)) return !1;
-          rx = nx.parentElement(xx)
+          if (null === sp.parentElement(pp)) return !1;
+          Tp = sp.parentElement(pp)
         }
         try {
-          if ("string" == typeof Ex) {
-            if (Kx) {
-              if (rx.closest(`.${Ex}`)) return !0
-            } else if (rx.classList.contains(Ex)) return !0
-          } else if (WE(rx, Ex, Kx)) return !0;
-          if (Hx)
-            if (Kx) {
-              if (rx.closest(Hx)) return !0
-            } else if (rx.matches(Hx)) return !0
-        } catch (xx) {}
+          if ("string" == typeof op) {
+            if (Zp) {
+              if (Tp.closest(`.${op}`)) return !0
+            } else if (Tp.classList.contains(op)) return !0
+          } else if (fo(Tp, op, Zp)) return !0;
+          if (gp)
+            if (Zp) {
+              if (Tp.closest(gp)) return !0
+            } else if (Tp.matches(gp)) return !0
+        } catch (pp) {}
         return !1
       }
 
-      function zE(xx, Ex, Hx) {
-        const Kx = xx.removeEventListener;
-        "function" == typeof Kx && Kx.call(xx, Ex, Hx)
+      function No(pp, op, gp) {
+        const Zp = pp.removeEventListener;
+        "function" == typeof Zp && Zp.call(pp, op, gp)
       }
-      var NE = new Map;
+      var pg = new Map;
 
-      function CE(xx, Ex) {
-        return Array.from(xx.styleSheets).find((xx => xx.href === Ex))
+      function og(pp, op) {
+        return Array.from(pp.styleSheets).find((pp => pp.href === op))
       }
 
-      function sE(xx) {
-        return null == xx ? "" : xx.toLowerCase()
+      function gg(pp) {
+        return null == pp ? "" : pp.toLowerCase()
       }
-      var xH = !1,
-        EH = !1;
+      var Zg = !1,
+        Tg = !1;
 
-      function HH(xx, Ex) {
+      function zg(pp, op) {
         const {
-          doc: Hx,
-          mirror: Kx,
-          blockClass: rx,
-          blockSelector: vx,
-          maskTextClass: Bx,
-          maskTextSelector: ox,
-          skipChild: fx = !1,
-          inlineStylesheet: cx = !0,
-          maskInputOptions: Tx = {},
-          maskTextFn: px,
-          maskInputFn: hx,
-          maskAllElementAttributes: Zx = !1,
-          maskAttributeFn: jx,
-          slimDOMOptions: Yx,
-          dataURLOptions: Sx = {},
-          inlineImages: dx = !1,
-          recordCanvas: Gx = !1,
-          canvasMaskingConfigured: ux,
-          onSerialize: ax,
-          onIframeLoad: Rx,
-          iframeLoadTimeout: tx = 5e3,
-          onIframeListenerRegistered: Ax,
-          onStylesheetLoad: bx,
-          stylesheetLoadTimeout: Qx = 5e3,
-          keepIframeSrcFn: wx = () => !1,
-          newlyAddedElement: Dx = !1,
-          depth: Fx = 0,
-          maxDepth: Xx = 50
-        } = Ex;
+          doc: gp,
+          mirror: Zp,
+          blockClass: Tp,
+          blockSelector: zp,
+          maskTextClass: Op,
+          maskTextSelector: Dp,
+          skipChild: ap = !1,
+          inlineStylesheet: Bp = !0,
+          maskInputOptions: Ip = {},
+          maskTextFn: lp,
+          maskInputFn: bp,
+          maskAllElementAttributes: qp = !1,
+          maskAttributeFn: Cp,
+          slimDOMOptions: ip,
+          dataURLOptions: Up = {},
+          inlineImages: rp = !1,
+          recordCanvas: dp = !1,
+          canvasMaskingConfigured: Vp,
+          onSerialize: vp,
+          onIframeLoad: Sp,
+          iframeLoadTimeout: Rp = 5e3,
+          onIframeListenerRegistered: Fp,
+          onStylesheetLoad: Ap,
+          stylesheetLoadTimeout: yp = 5e3,
+          keepIframeSrcFn: Jp = () => !1,
+          newlyAddedElement: Lp = !1,
+          depth: kp = 0,
+          maxDepth: Mp = 50
+        } = op;
         let {
-          needsMask: qx
-        } = Ex, {
-          preserveWhiteSpace: gx = !0
-        } = Ex;
-        if (Fx >= Xx) return EH = !0, xH || (xH = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${Xx}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
-        qx || (qx = iE(xx, Bx, ox, void 0 === qx)), Vx > 0 && (yx.nodeCount += 1);
-        const Ix = function(xx, Ex) {
+          needsMask: np
+        } = op, {
+          preserveWhiteSpace: Xp = !0
+        } = op;
+        if (kp >= Mp) return Tg = !0, Zg || (Zg = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${Mp}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
+        np || (np = Ko(pp, Op, Dp, void 0 === np)), mp > 0 && (Gp.nodeCount += 1);
+        const Wp = function(pp, op) {
           const {
-            doc: Hx,
-            mirror: Kx,
-            blockClass: rx,
-            blockSelector: vx,
-            needsMask: Bx,
-            inlineStylesheet: ox,
-            maskInputOptions: fx = {},
-            maskTextFn: cx,
-            maskInputFn: Tx,
-            maskAllElementAttributes: px = !1,
-            maskAttributeFn: hx,
-            dataURLOptions: Zx = {},
-            inlineImages: jx,
-            recordCanvas: Yx,
-            canvasMaskingConfigured: Sx,
-            keepIframeSrcFn: dx,
-            newlyAddedElement: Gx = !1
-          } = Ex, ux = function(xx, Ex) {
-            if (!Ex.hasNode(xx)) return;
-            const Hx = Ex.getId(xx);
-            return 1 === Hx ? void 0 : Hx
-          }(Hx, Kx);
-          switch (xx.nodeType) {
-            case xx.DOCUMENT_NODE:
-              return "CSS1Compat" !== xx.compatMode ? {
-                type: Px.Document,
+            doc: gp,
+            mirror: Zp,
+            blockClass: Tp,
+            blockSelector: zp,
+            needsMask: Op,
+            inlineStylesheet: Dp,
+            maskInputOptions: ap = {},
+            maskTextFn: Bp,
+            maskInputFn: Ip,
+            maskAllElementAttributes: lp = !1,
+            maskAttributeFn: bp,
+            dataURLOptions: qp = {},
+            inlineImages: Cp,
+            recordCanvas: ip,
+            canvasMaskingConfigured: Up,
+            keepIframeSrcFn: rp,
+            newlyAddedElement: dp = !1
+          } = op, Vp = function(pp, op) {
+            if (!op.hasNode(pp)) return;
+            const gp = op.getId(pp);
+            return 1 === gp ? void 0 : gp
+          }(gp, Zp);
+          switch (pp.nodeType) {
+            case pp.DOCUMENT_NODE:
+              return "CSS1Compat" !== pp.compatMode ? {
+                type: jp.Document,
                 childNodes: [],
-                compatMode: xx.compatMode
+                compatMode: pp.compatMode
               } : {
-                type: Px.Document,
+                type: jp.Document,
                 childNodes: []
               };
-            case xx.DOCUMENT_TYPE_NODE:
+            case pp.DOCUMENT_TYPE_NODE:
               return {
-                type: Px.DocumentType, name: xx.name, publicId: xx.publicId, systemId: xx.systemId, rootId: ux
+                type: jp.DocumentType, name: pp.name, publicId: pp.publicId, systemId: pp.systemId, rootId: Vp
               };
-            case xx.ELEMENT_NODE:
-              return function(xx, Ex) {
+            case pp.ELEMENT_NODE:
+              return function(pp, op) {
                 const {
-                  doc: Hx,
-                  blockClass: Kx,
-                  blockSelector: rx,
-                  inlineStylesheet: vx,
-                  maskInputOptions: Bx = {},
-                  maskInputFn: ox,
-                  maskAllElementAttributes: fx = !1,
-                  maskAttributeFn: cx,
-                  dataURLOptions: Tx = {},
-                  inlineImages: px,
-                  recordCanvas: hx,
-                  canvasMaskingConfigured: Zx,
-                  keepIframeSrcFn: jx,
-                  newlyAddedElement: Yx = !1,
-                  rootId: Sx
-                } = Ex, dx = function(xx, Ex, Hx) {
+                  doc: gp,
+                  blockClass: Zp,
+                  blockSelector: Tp,
+                  inlineStylesheet: zp,
+                  maskInputOptions: Op = {},
+                  maskInputFn: Dp,
+                  maskAllElementAttributes: ap = !1,
+                  maskAttributeFn: Bp,
+                  dataURLOptions: Ip = {},
+                  inlineImages: lp,
+                  recordCanvas: bp,
+                  canvasMaskingConfigured: qp,
+                  keepIframeSrcFn: Cp,
+                  newlyAddedElement: ip = !1,
+                  rootId: Up
+                } = op, rp = function(pp, op, gp) {
                   try {
-                    if ("string" == typeof Ex) {
-                      if (xx.classList.contains(Ex)) return !0
+                    if ("string" == typeof op) {
+                      if (pp.classList.contains(op)) return !0
                     } else
-                      for (let Hx = xx.classList.length; Hx--;)
-                        if (Ex.test(xx.classList[Hx])) return !0;
-                    if (Hx) return xx.matches(Hx)
-                  } catch (xx) {}
+                      for (let gp = pp.classList.length; gp--;)
+                        if (op.test(pp.classList[gp])) return !0;
+                    if (gp) return pp.matches(gp)
+                  } catch (pp) {}
                   return !1
-                }(xx, Kx, rx), Gx = function(xx) {
-                  if (xx instanceof HTMLFormElement) return "form";
-                  const Ex = uE(xx.tagName);
-                  return VE.test(Ex) ? "div" : Ex
-                }(xx), ux = new Set;
-                let ax = {};
-                const Rx = xx.attributes.length;
-                for (let Px = 0; Rx > Px; Px++) {
-                  const Ex = xx.attributes[Px];
-                  LE(Gx, Ex.name) || (ax[Ex.name] = mE(Hx, Gx, uE(Ex.name), Ex.value, xx, Tx))
+                }(pp, Zp, Tp), dp = function(pp) {
+                  if (pp instanceof HTMLFormElement) return "form";
+                  const op = Ro(pp.tagName);
+                  return Go.test(op) ? "div" : op
+                }(pp), Vp = new Set;
+                let vp = {};
+                const Sp = pp.attributes.length;
+                for (let jp = 0; Sp > jp; jp++) {
+                  const op = pp.attributes[jp];
+                  to(dp, op.name) || (vp[op.name] = ho(gp, dp, Ro(op.name), op.value, pp, Ip))
                 }
-                if ("link" === Gx && vx && !dx && OE(ax.rel)) {
-                  let Ex = xx.sheet;
-                  if (!Ex) {
-                    const Kx = function(xx) {
-                      return xx.href
-                    }(xx);
-                    Kx && (Ex = CE(Hx, Kx), !Ex && Kx.includes(".css")) && (Ex = CE(Hx, window.location.origin + "/" + Kx.replace(window.location.href, "")))
+                if ("link" === dp && zp && !rp && eo(vp.rel)) {
+                  let op = pp.sheet;
+                  if (!op) {
+                    const Zp = function(pp) {
+                      return pp.href
+                    }(pp);
+                    Zp && (op = og(gp, Zp), !op && Zp.includes(".css")) && (op = og(gp, window.location.origin + "/" + Zp.replace(window.location.href, "")))
                   }
-                  let Kx = null;
-                  Ex && (sx(Ex) ? Vx > 0 && (Mx.push(xx), Jx += 1) : Kx = pE(Ex)), Kx && (delete ax.rel, delete ax.href, ax._cssText = Kx)
+                  let Zp = null;
+                  op && (po(op) ? mp > 0 && (Hp.push(pp), Yp += 1) : Zp = jo(op)), Zp && (delete vp.rel, delete vp.href, vp._cssText = Zp)
                 }
-                var tx;
-                if ("style" === Gx && xx.sheet && !(xx.innerText || nx.textContent(xx) || "").trim().length) {
-                  const Ex = Nx((() => pE(xx.sheet)));
-                  Ex && (ax._cssText = Ex)
+                var Rp;
+                if ("style" === dp && pp.sheet && !(pp.innerText || sp.textContent(pp) || "").trim().length) {
+                  const op = Kp((() => jo(pp.sheet)));
+                  op && (vp._cssText = op)
                 }
-                if ("input" === Gx || "textarea" === Gx || "select" === Gx) {
-                  const Ex = xx.value,
-                    Hx = xx.checked;
-                  "radio" !== ax.type && "checkbox" !== ax.type && "submit" !== ax.type && "button" !== ax.type && Ex ? ax.value = GE({
-                    element: xx,
-                    type: AE(xx),
-                    tagName: Gx,
-                    value: Ex,
-                    maskInputOptions: Bx,
-                    maskInputFn: ox
-                  }) : Hx && (ax.checked = Hx)
+                if ("input" === dp || "textarea" === dp || "select" === dp) {
+                  const op = pp.value,
+                    gp = pp.checked;
+                  "radio" !== vp.type && "checkbox" !== vp.type && "submit" !== vp.type && "button" !== vp.type && op ? vp.value = So({
+                    element: pp,
+                    type: so(pp),
+                    tagName: dp,
+                    value: op,
+                    maskInputOptions: Op,
+                    maskInputFn: Dp
+                  }) : gp && (vp.checked = gp)
                 }
-                if ("option" === Gx && (xx.selected && !Bx.select ? ax.selected = !0 : delete ax.selected), "dialog" === Gx && xx.open) {
+                if ("option" === dp && (pp.selected && !Op.select ? vp.selected = !0 : delete vp.selected), "dialog" === dp && pp.open) {
                   try {
-                    ax.rr_open_mode = xx.matches("dialog:modal") ? "modal" : "non-modal"
-                  } catch (xx) {
-                    ax.rr_open_mode = "modal", ax.ph_rr_could_not_detect_modal = !0
+                    vp.rr_open_mode = pp.matches("dialog:modal") ? "modal" : "non-modal"
+                  } catch (pp) {
+                    vp.rr_open_mode = "modal", vp.ph_rr_could_not_detect_modal = !0
                   }
-                  ux.add("rr_open_mode")
+                  Vp.add("rr_open_mode")
                 }
-                if ("canvas" === Gx && hx && !(null == Zx ? void 0 : Zx())) try {
-                  if ("2d" === xx.__context)(function(xx) {
-                    const Ex = xx.getContext("2d");
-                    if (!Ex) return !0;
-                    for (let Hx = 0; xx.width > Hx; Hx += 50)
-                      for (let Kx = 0; xx.height > Kx; Kx += 50) {
-                        const rx = Ex.getImageData,
-                          vx = tE in rx ? rx[tE] : rx;
-                        let Bx;
+                if ("canvas" === dp && bp && !(null == qp ? void 0 : qp())) try {
+                  if ("2d" === pp.__context)(function(pp) {
+                    const op = pp.getContext("2d");
+                    if (!op) return !0;
+                    for (let gp = 0; pp.width > gp; gp += 50)
+                      for (let Zp = 0; pp.height > Zp; Zp += 50) {
+                        const Tp = op.getImageData,
+                          zp = yo in Tp ? Tp[yo] : Tp;
+                        let Op;
                         try {
-                          Bx = vx.call(Ex, Hx, Kx, Math.min(50, xx.width - Hx), Math.min(50, xx.height - Kx))
-                        } catch (xx) {
+                          Op = zp.call(op, gp, Zp, Math.min(50, pp.width - gp), Math.min(50, pp.height - Zp))
+                        } catch (pp) {
                           return !1
                         }
-                        if (new Uint32Array(Bx.data.buffer).some((xx => 0 !== xx))) return !1
+                        if (new Uint32Array(Op.data.buffer).some((pp => 0 !== pp))) return !1
                       }
                     return !0
-                  })(xx) || (ax.rr_dataURL = xx.toDataURL(Tx.type, Tx.quality));
-                  else if (!("__context" in xx)) {
-                    const Ex = xx.toDataURL(Tx.type, Tx.quality),
-                      Kx = Hx.createElement("canvas");
-                    Kx.width = xx.width, Kx.height = xx.height, Ex !== Kx.toDataURL(Tx.type, Tx.quality) && (ax.rr_dataURL = Ex)
+                  })(pp) || (vp.rr_dataURL = pp.toDataURL(Ip.type, Ip.quality));
+                  else if (!("__context" in pp)) {
+                    const op = pp.toDataURL(Ip.type, Ip.quality),
+                      Zp = gp.createElement("canvas");
+                    Zp.width = pp.width, Zp.height = pp.height, op !== Zp.toDataURL(Ip.type, Ip.quality) && (vp.rr_dataURL = op)
                   }
-                } catch (xx) {
-                  "SecurityError" === (null == (tx = xx) ? void 0 : tx.name) ? lE || (lE = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", tx)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", tx)
+                } catch (pp) {
+                  "SecurityError" === (null == (Rp = pp) ? void 0 : Rp.name) ? Po || (Po = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", Rp)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", Rp)
                 }
-                let Ax, bx = !1;
-                if ("img" === Gx && px) {
-                  FE || (FE = Hx.createElement("canvas"), XE = FE.getContext("2d"));
-                  const Ex = xx,
-                    Kx = Ex.currentSrc || Ex.getAttribute("src") || "<unknown-src>",
-                    rx = Ex.crossOrigin,
-                    vx = (Ex, Hx) => bx ? RE({
-                      element: xx,
-                      name: Ex,
-                      value: Hx,
-                      maskAllElementAttributes: fx,
-                      maskAttributeFn: cx
-                    }) : Hx,
-                    Bx = () => {
-                      zE(Ex, "load", Bx);
+                let Fp, Ap = !1;
+                if ("img" === dp && lp) {
+                  Xo || (Xo = gp.createElement("canvas"), mo = Xo.getContext("2d"));
+                  const op = pp,
+                    Zp = op.currentSrc || op.getAttribute("src") || "<unknown-src>",
+                    Tp = op.crossOrigin,
+                    zp = (op, gp) => Ap ? Ao({
+                      element: pp,
+                      name: op,
+                      value: gp,
+                      maskAllElementAttributes: ap,
+                      maskAttributeFn: Bp
+                    }) : gp,
+                    Op = () => {
+                      No(op, "load", Op);
                       try {
-                        FE.width = Ex.naturalWidth, FE.height = Ex.naturalHeight, XE.drawImage(Ex, 0, 0);
-                        const xx = FE.toDataURL(Tx.type, Tx.quality);
-                        ax.rr_dataURL = vx("rr_dataURL", xx)
-                      } catch (xx) {
-                        if ("anonymous" !== Ex.crossOrigin) return Ex.crossOrigin = "anonymous", void(Ex.complete && 0 !== Ex.naturalWidth ? Bx() : Ex.addEventListener("load", Bx));
-                        console.warn(`Cannot inline img src=${Kx}! Error: ${xx}`)
+                        Xo.width = op.naturalWidth, Xo.height = op.naturalHeight, mo.drawImage(op, 0, 0);
+                        const pp = Xo.toDataURL(Ip.type, Ip.quality);
+                        vp.rr_dataURL = zp("rr_dataURL", pp)
+                      } catch (pp) {
+                        if ("anonymous" !== op.crossOrigin) return op.crossOrigin = "anonymous", void(op.complete && 0 !== op.naturalWidth ? Op() : op.addEventListener("load", Op));
+                        console.warn(`Cannot inline img src=${Zp}! Error: ${pp}`)
                       }
-                      "anonymous" === Ex.crossOrigin && (rx ? ax.crossOrigin = vx("crossOrigin", rx) : Ex.removeAttribute("crossorigin"))
+                      "anonymous" === op.crossOrigin && (Tp ? vp.crossOrigin = zp("crossOrigin", Tp) : op.removeAttribute("crossorigin"))
                     };
-                  Ex.complete && 0 !== Ex.naturalWidth ? Bx() : Ex.addEventListener("load", Bx)
+                  op.complete && 0 !== op.naturalWidth ? Op() : op.addEventListener("load", Op)
                 }
-                if ("audio" === Gx || "video" === Gx) {
-                  const Ex = ax;
-                  Ex.rr_mediaState = xx.paused ? "paused" : "played", ux.add("rr_mediaState"), Ex.rr_mediaCurrentTime = xx.currentTime, Ex.rr_mediaPlaybackRate = xx.playbackRate, Ex.rr_mediaMuted = xx.muted, Ex.rr_mediaLoop = xx.loop, Ex.rr_mediaVolume = xx.volume
+                if ("audio" === dp || "video" === dp) {
+                  const op = vp;
+                  op.rr_mediaState = pp.paused ? "paused" : "played", Vp.add("rr_mediaState"), op.rr_mediaCurrentTime = pp.currentTime, op.rr_mediaPlaybackRate = pp.playbackRate, op.rr_mediaMuted = pp.muted, op.rr_mediaLoop = pp.loop, op.rr_mediaVolume = pp.volume
                 }
-                if (Yx || (xx.scrollLeft && (ax.rr_scrollLeft = xx.scrollLeft), xx.scrollTop && (ax.rr_scrollTop = xx.scrollTop)), dx) {
-                  var Qx, wx, Dx;
+                if (ip || (pp.scrollLeft && (vp.rr_scrollLeft = pp.scrollLeft), pp.scrollTop && (vp.rr_scrollTop = pp.scrollTop)), rp) {
+                  var yp, Jp, Lp;
                   const {
-                    width: Ex,
-                    height: Kx,
-                    left: rx,
-                    top: vx
-                  } = xx.getBoundingClientRect(), Bx = null === (Qx = Hx.defaultView) || void 0 === Qx ? void 0 : Qx.getComputedStyle(xx);
-                  ax = {
-                    class: ax.class,
-                    rr_width: `${Ex}px`,
-                    rr_height: `${Kx}px`,
-                    rr_left: `${Math.floor(rx+((null===(wx=Hx.defaultView)||void 0===wx?void 0:wx.scrollX)||0))}px`,
-                    rr_top: `${Math.floor(vx+((null===(Dx=Hx.defaultView)||void 0===Dx?void 0:Dx.scrollY)||0))}px`
-                  }, ux.add("rr_width"), ux.add("rr_height"), ux.add("rr_left"), ux.add("rr_top"), Bx && (ax.rr_position = Bx.position || "static", ux.add("rr_position"), Bx.transform && "none" !== Bx.transform && (ax.rr_transform = Bx.transform, ux.add("rr_transform")), Bx.display && Bx.display.startsWith("inline") && (ax.rr_display = Bx.display, ux.add("rr_display")))
+                    width: op,
+                    height: Zp,
+                    left: Tp,
+                    top: zp
+                  } = pp.getBoundingClientRect(), Op = null === (yp = gp.defaultView) || void 0 === yp ? void 0 : yp.getComputedStyle(pp);
+                  vp = {
+                    class: vp.class,
+                    rr_width: `${op}px`,
+                    rr_height: `${Zp}px`,
+                    rr_left: `${Math.floor(Tp+((null===(Jp=gp.defaultView)||void 0===Jp?void 0:Jp.scrollX)||0))}px`,
+                    rr_top: `${Math.floor(zp+((null===(Lp=gp.defaultView)||void 0===Lp?void 0:Lp.scrollY)||0))}px`
+                  }, Vp.add("rr_width"), Vp.add("rr_height"), Vp.add("rr_left"), Vp.add("rr_top"), Op && (vp.rr_position = Op.position || "static", Vp.add("rr_position"), Op.transform && "none" !== Op.transform && (vp.rr_transform = Op.transform, Vp.add("rr_transform")), Op.display && Op.display.startsWith("inline") && (vp.rr_display = Op.display, Vp.add("rr_display")))
                 }
-                if ("iframe" !== Gx || jx(ax.src) || (xx.contentDocument || (ax.rr_src = ax.src), delete ax.src), fx || cx)
-                  for (const [Px, nx] of Object.entries(ax)) "string" != typeof nx && null !== nx || (ax[Px] = RE({
-                    element: xx,
-                    name: Px,
-                    value: nx,
-                    maskAllElementAttributes: fx,
-                    maskAttributeFn: cx,
-                    isGenerated: ux.has(Px)
+                if ("iframe" !== dp || Cp(vp.src) || (pp.contentDocument || (vp.rr_src = vp.src), delete vp.src), ap || Bp)
+                  for (const [jp, sp] of Object.entries(vp)) "string" != typeof sp && null !== sp || (vp[jp] = Ao({
+                    element: pp,
+                    name: jp,
+                    value: sp,
+                    maskAllElementAttributes: ap,
+                    maskAttributeFn: Bp,
+                    isGenerated: Vp.has(jp)
                   }));
-                bx = !0;
+                Ap = !0;
                 try {
-                  customElements.get(Gx) && (Ax = !0)
-                } catch (xx) {}
+                  customElements.get(dp) && (Fp = !0)
+                } catch (pp) {}
                 return {
-                  type: Px.Element,
-                  tagName: Gx,
-                  attributes: ax,
+                  type: jp.Element,
+                  tagName: dp,
+                  attributes: vp,
                   childNodes: [],
-                  isSVG: (Fx = xx, Boolean("svg" === Fx.tagName || Fx.ownerSVGElement) || void 0),
-                  needBlock: dx,
-                  rootId: Sx,
-                  isCustom: Ax
+                  isSVG: (kp = pp, Boolean("svg" === kp.tagName || kp.ownerSVGElement) || void 0),
+                  needBlock: rp,
+                  rootId: Up,
+                  isCustom: Fp
                 };
-                var Fx
-              }(xx, {
-                doc: Hx,
-                blockClass: rx,
-                blockSelector: vx,
-                inlineStylesheet: ox,
-                maskInputOptions: fx,
-                maskInputFn: Tx,
-                maskAllElementAttributes: px,
-                maskAttributeFn: hx,
-                dataURLOptions: Zx,
-                inlineImages: jx,
-                recordCanvas: Yx,
-                canvasMaskingConfigured: Sx,
-                keepIframeSrcFn: dx,
-                newlyAddedElement: Gx,
-                rootId: ux
+                var kp
+              }(pp, {
+                doc: gp,
+                blockClass: Tp,
+                blockSelector: zp,
+                inlineStylesheet: Dp,
+                maskInputOptions: ap,
+                maskInputFn: Ip,
+                maskAllElementAttributes: lp,
+                maskAttributeFn: bp,
+                dataURLOptions: qp,
+                inlineImages: Cp,
+                recordCanvas: ip,
+                canvasMaskingConfigured: Up,
+                keepIframeSrcFn: rp,
+                newlyAddedElement: dp,
+                rootId: Vp
               });
-            case xx.TEXT_NODE:
-              return function(xx, Ex) {
+            case pp.TEXT_NODE:
+              return function(pp, op) {
                 const {
-                  needsMask: Hx,
-                  maskTextFn: Kx,
-                  rootId: rx
-                } = Ex, vx = nx.parentNode(xx), Bx = vx && vx.tagName;
-                let ox = nx.textContent(xx);
-                const fx = "STYLE" === Bx || void 0,
-                  cx = "SCRIPT" === Bx || void 0;
-                if (fx && ox) {
+                  needsMask: gp,
+                  maskTextFn: Zp,
+                  rootId: Tp
+                } = op, zp = sp.parentNode(pp), Op = zp && zp.tagName;
+                let Dp = sp.textContent(pp);
+                const ap = "STYLE" === Op || void 0,
+                  Bp = "SCRIPT" === Op || void 0;
+                if (ap && Dp) {
                   try {
-                    var Tx;
-                    if (xx.nextSibling || xx.previousSibling);
-                    else if (sx(vx.sheet));
-                    else if (null === (Tx = vx.sheet) || void 0 === Tx ? void 0 : Tx.cssRules) {
-                      const xx = pE(vx.sheet);
-                      xx && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(xx) && (ox = xx)
+                    var Ip;
+                    if (pp.nextSibling || pp.previousSibling);
+                    else if (po(zp.sheet));
+                    else if (null === (Ip = zp.sheet) || void 0 === Ip ? void 0 : Ip.cssRules) {
+                      const pp = jo(zp.sheet);
+                      pp && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(pp) && (Dp = pp)
                     }
-                  } catch (Ex) {
-                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${Ex}`, xx)
+                  } catch (op) {
+                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${op}`, pp)
                   }
-                  ox = DE(ox, JE(Ex.doc))
+                  Dp = no(Dp, Qo(op.doc))
                 }
-                return cx && (ox = "SCRIPT_PLACEHOLDER"), !fx && !cx && ox && Hx && (ox = Kx ? Kx(ox, nx.parentElement(xx)) : ox.replace(/[\S]/g, "*")), {
-                  type: Px.Text,
-                  textContent: ox || "",
-                  isStyle: fx,
-                  rootId: rx
+                return Bp && (Dp = "SCRIPT_PLACEHOLDER"), !ap && !Bp && Dp && gp && (Dp = Zp ? Zp(Dp, sp.parentElement(pp)) : Dp.replace(/[\S]/g, "*")), {
+                  type: jp.Text,
+                  textContent: Dp || "",
+                  isStyle: ap,
+                  rootId: Tp
                 }
-              }(xx, {
-                doc: Hx,
-                needsMask: Bx,
-                maskTextFn: cx,
-                rootId: ux
+              }(pp, {
+                doc: gp,
+                needsMask: Op,
+                maskTextFn: Bp,
+                rootId: Vp
               });
-            case xx.CDATA_SECTION_NODE:
+            case pp.CDATA_SECTION_NODE:
               return {
-                type: Px.CDATA, textContent: "", rootId: ux
+                type: jp.CDATA, textContent: "", rootId: Vp
               };
-            case xx.COMMENT_NODE:
+            case pp.COMMENT_NODE:
               return {
-                type: Px.Comment, textContent: nx.textContent(xx) || "", rootId: ux
+                type: jp.Comment, textContent: sp.textContent(pp) || "", rootId: Vp
               };
             default:
               return !1
           }
-        }(xx, {
-          doc: Hx,
-          mirror: Kx,
-          blockClass: rx,
-          blockSelector: vx,
-          needsMask: qx,
-          inlineStylesheet: cx,
-          maskInputOptions: Tx,
-          maskTextFn: px,
-          maskInputFn: hx,
-          maskAllElementAttributes: Zx,
-          maskAttributeFn: jx,
-          dataURLOptions: Sx,
-          inlineImages: dx,
-          recordCanvas: Gx,
-          canvasMaskingConfigured: ux,
-          keepIframeSrcFn: wx,
-          newlyAddedElement: Dx
+        }(pp, {
+          doc: gp,
+          mirror: Zp,
+          blockClass: Tp,
+          blockSelector: zp,
+          needsMask: np,
+          inlineStylesheet: Bp,
+          maskInputOptions: Ip,
+          maskTextFn: lp,
+          maskInputFn: bp,
+          maskAllElementAttributes: qp,
+          maskAttributeFn: Cp,
+          dataURLOptions: Up,
+          inlineImages: rp,
+          recordCanvas: dp,
+          canvasMaskingConfigured: Vp,
+          keepIframeSrcFn: Jp,
+          newlyAddedElement: Lp
         });
-        if (!Ix) return console.warn(xx, "not serialized"), null;
-        let lx;
-        lx = Kx.hasNode(xx) ? Kx.getId(xx) : function(xx, Ex) {
-          if (Ex.comment && xx.type === Px.Comment) return !0;
-          if (xx.type === Px.Element) {
-            if (Ex.script && ("script" === xx.tagName || "link" === xx.tagName && ("preload" === xx.attributes.rel && "script" === xx.attributes.as || "modulepreload" === xx.attributes.rel) || "link" === xx.tagName && "prefetch" === xx.attributes.rel && "string" == typeof xx.attributes.href && "js" === function(xx) {
-                var Ex;
-                let Hx;
+        if (!Wp) return console.warn(pp, "not serialized"), null;
+        let cp;
+        cp = Zp.hasNode(pp) ? Zp.getId(pp) : function(pp, op) {
+          if (op.comment && pp.type === jp.Comment) return !0;
+          if (pp.type === jp.Element) {
+            if (op.script && ("script" === pp.tagName || "link" === pp.tagName && ("preload" === pp.attributes.rel && "script" === pp.attributes.as || "modulepreload" === pp.attributes.rel) || "link" === pp.tagName && "prefetch" === pp.attributes.rel && "string" == typeof pp.attributes.href && "js" === function(pp) {
+                var op;
+                let gp;
                 try {
-                  Hx = new URL(xx, window.location.href)
-                } catch (xx) {
+                  gp = new URL(pp, window.location.href)
+                } catch (pp) {
                   return null
                 }
-                const Kx = Hx.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-                return null !== (Ex = null == Kx ? void 0 : Kx[1]) && void 0 !== Ex ? Ex : null
-              }(xx.attributes.href))) return !0;
-            if (Ex.headFavicon && ("link" === xx.tagName && "shortcut icon" === xx.attributes.rel || "meta" === xx.tagName && (sE(xx.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === sE(xx.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(sE(xx.attributes.rel))))) return !0;
-            if ("meta" === xx.tagName) {
-              if (Ex.headMetaDescKeywords && sE(xx.attributes.name).match(/^description|keywords$/)) return !0;
-              if (Ex.headMetaSocial && (sE(xx.attributes.property).match(/^(og|twitter|fb):/) || sE(xx.attributes.name).match(/^(og|twitter):/) || "pinterest" === sE(xx.attributes.name))) return !0;
-              if (Ex.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(sE(xx.attributes.name))) return !0;
-              if (Ex.headMetaHttpEquiv && void 0 !== xx.attributes["http-equiv"]) return !0;
-              if (Ex.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(sE(xx.attributes.name)) || sE(xx.attributes.property).match(/^article:/) || sE(xx.attributes.property).match(/^product:/))) return !0;
-              if (Ex.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(sE(xx.attributes.name))) return !0
+                const Zp = gp.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+                return null !== (op = null == Zp ? void 0 : Zp[1]) && void 0 !== op ? op : null
+              }(pp.attributes.href))) return !0;
+            if (op.headFavicon && ("link" === pp.tagName && "shortcut icon" === pp.attributes.rel || "meta" === pp.tagName && (gg(pp.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === gg(pp.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(gg(pp.attributes.rel))))) return !0;
+            if ("meta" === pp.tagName) {
+              if (op.headMetaDescKeywords && gg(pp.attributes.name).match(/^description|keywords$/)) return !0;
+              if (op.headMetaSocial && (gg(pp.attributes.property).match(/^(og|twitter|fb):/) || gg(pp.attributes.name).match(/^(og|twitter):/) || "pinterest" === gg(pp.attributes.name))) return !0;
+              if (op.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(gg(pp.attributes.name))) return !0;
+              if (op.headMetaHttpEquiv && void 0 !== pp.attributes["http-equiv"]) return !0;
+              if (op.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(gg(pp.attributes.name)) || gg(pp.attributes.property).match(/^article:/) || gg(pp.attributes.property).match(/^product:/))) return !0;
+              if (op.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(gg(pp.attributes.name))) return !0
             }
           }
           return !1
-        }(Ix, Yx) || !gx && Ix.type === Px.Text && !Ix.isStyle && !Ix.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : IE();
-        const Ux = Object.assign(Ix, {
-          id: lx
+        }(Wp, ip) || !Xp && Wp.type === jp.Text && !Wp.isStyle && !Wp.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : wo();
+        const wp = Object.assign(Wp, {
+          id: cp
         });
-        if (Kx.add(xx, Ux), -2 === lx) return null;
-        ax && ax(xx);
-        let kx = !fx;
-        if (Ux.type === Px.Element) {
-          kx = kx && !Ux.needBlock, delete Ux.needBlock;
-          const Ex = nx.shadowRoot(xx);
-          Ex && oE(Ex) && (Ux.isShadowHost = !0)
+        if (Zp.add(pp, wp), -2 === cp) return null;
+        vp && vp(pp);
+        let Pp = !ap;
+        if (wp.type === jp.Element) {
+          Pp = Pp && !wp.needBlock, delete wp.needBlock;
+          const op = sp.shadowRoot(pp);
+          op && ao(op) && (wp.isShadowHost = !0)
         }
-        if ((Ux.type === Px.Document || Ux.type === Px.Element) && kx) {
-          Yx.headWhitespace && Ux.type === Px.Element && "head" === Ux.tagName && (gx = !1);
-          const Ex = {
-            doc: Hx,
-            mirror: Kx,
-            blockClass: rx,
-            blockSelector: vx,
-            needsMask: qx,
-            maskTextClass: Bx,
-            maskTextSelector: ox,
-            skipChild: fx,
-            inlineStylesheet: cx,
-            maskInputOptions: Tx,
-            maskTextFn: px,
-            maskInputFn: hx,
-            maskAllElementAttributes: Zx,
-            maskAttributeFn: jx,
-            slimDOMOptions: Yx,
-            dataURLOptions: Sx,
-            inlineImages: dx,
-            recordCanvas: Gx,
-            canvasMaskingConfigured: ux,
-            preserveWhiteSpace: gx,
-            onSerialize: ax,
-            onIframeLoad: Rx,
-            iframeLoadTimeout: tx,
-            onIframeListenerRegistered: Ax,
-            onStylesheetLoad: bx,
-            stylesheetLoadTimeout: Qx,
-            keepIframeSrcFn: wx,
-            depth: Fx + 1,
-            maxDepth: Xx
+        if ((wp.type === jp.Document || wp.type === jp.Element) && Pp) {
+          ip.headWhitespace && wp.type === jp.Element && "head" === wp.tagName && (Xp = !1);
+          const op = {
+            doc: gp,
+            mirror: Zp,
+            blockClass: Tp,
+            blockSelector: zp,
+            needsMask: np,
+            maskTextClass: Op,
+            maskTextSelector: Dp,
+            skipChild: ap,
+            inlineStylesheet: Bp,
+            maskInputOptions: Ip,
+            maskTextFn: lp,
+            maskInputFn: bp,
+            maskAllElementAttributes: qp,
+            maskAttributeFn: Cp,
+            slimDOMOptions: ip,
+            dataURLOptions: Up,
+            inlineImages: rp,
+            recordCanvas: dp,
+            canvasMaskingConfigured: Vp,
+            preserveWhiteSpace: Xp,
+            onSerialize: vp,
+            onIframeLoad: Sp,
+            iframeLoadTimeout: Rp,
+            onIframeListenerRegistered: Fp,
+            onStylesheetLoad: Ap,
+            stylesheetLoadTimeout: yp,
+            keepIframeSrcFn: Jp,
+            depth: kp + 1,
+            maxDepth: Mp
           };
-          if (Ux.type === Px.Element && "textarea" === Ux.tagName && void 0 !== Ux.attributes.value);
+          if (wp.type === jp.Element && "textarea" === wp.tagName && void 0 !== wp.attributes.value);
           else
-            for (const Hx of Array.from(nx.childNodes(xx))) {
-              const xx = HH(Hx, Ex);
-              xx && Ux.childNodes.push(xx)
+            for (const gp of Array.from(sp.childNodes(pp))) {
+              const pp = zg(gp, op);
+              pp && wp.childNodes.push(pp)
             }
-          let Dx = null;
-          if (vE(xx) && (Dx = nx.shadowRoot(xx)))
-            for (const xx of Array.from(nx.childNodes(Dx))) {
-              const Hx = HH(xx, Ex);
-              Hx && (oE(Dx) && (Hx.isShadow = !0), Ux.childNodes.push(Hx))
+          let Lp = null;
+          if (Oo(pp) && (Lp = sp.shadowRoot(pp)))
+            for (const pp of Array.from(sp.childNodes(Lp))) {
+              const gp = zg(pp, op);
+              gp && (ao(Lp) && (gp.isShadow = !0), wp.childNodes.push(gp))
             }
         }
-        const ex = nx.parentNode(xx);
-        if (ex && BE(ex) && oE(ex) && (Ux.isShadow = !0), Ux.type === Px.Element && "iframe" === Ux.tagName) {
-          const Ex = function(xx, Ex, Hx) {
-            const Kx = () => {},
-              rx = xx.contentWindow;
-            if (!rx) return Kx;
-            let vx;
+        const xp = sp.parentNode(pp);
+        if (xp && Do(xp) && ao(xp) && (wp.isShadow = !0), wp.type === jp.Element && "iframe" === wp.tagName) {
+          const op = function(pp, op, gp) {
+            const Zp = () => {},
+              Tp = pp.contentWindow;
+            if (!Tp) return Zp;
+            let zp;
             try {
-              vx = rx.document.readyState
-            } catch (xx) {
-              return Kx
+              zp = Tp.document.readyState
+            } catch (pp) {
+              return Zp
             }
-            const Bx = () => Ex();
-            if ("complete" !== vx) {
-              let Kx = !1,
-                rx = null;
-              const vx = () => {
-                  Kx || (Kx = !0, null !== rx && (clearTimeout(rx), rx = null), zE(xx, "load", ox), xx.addEventListener("load", Bx), Ex())
+            const Op = () => op();
+            if ("complete" !== zp) {
+              let Zp = !1,
+                Tp = null;
+              const zp = () => {
+                  Zp || (Zp = !0, null !== Tp && (clearTimeout(Tp), Tp = null), No(pp, "load", Dp), pp.addEventListener("load", Op), op())
                 },
-                ox = () => vx();
-              return rx = setTimeout(vx, Hx), xx.addEventListener("load", ox), () => {
-                null !== rx && (clearTimeout(rx), rx = null), Kx ? zE(xx, "load", Bx) : (Kx = !0, zE(xx, "load", ox))
+                Dp = () => zp();
+              return Tp = setTimeout(zp, gp), pp.addEventListener("load", Dp), () => {
+                null !== Tp && (clearTimeout(Tp), Tp = null), Zp ? No(pp, "load", Op) : (Zp = !0, No(pp, "load", Dp))
               }
             }
-            const ox = "about:blank";
-            let fx;
+            const Dp = "about:blank";
+            let ap;
             try {
-              fx = rx.location.href
-            } catch (xx) {
-              return Kx
+              ap = Tp.location.href
+            } catch (pp) {
+              return Zp
             }
-            if (fx !== ox || xx.src === ox || "" === xx.src) {
-              const Hx = setTimeout(Ex, 0);
-              return xx.addEventListener("load", Bx), () => {
-                clearTimeout(Hx), zE(xx, "load", Bx)
+            if (ap !== Dp || pp.src === Dp || "" === pp.src) {
+              const gp = setTimeout(op, 0);
+              return pp.addEventListener("load", Op), () => {
+                clearTimeout(gp), No(pp, "load", Op)
               }
             }
-            return xx.addEventListener("load", Bx), () => {
-              zE(xx, "load", Bx)
+            return pp.addEventListener("load", Op), () => {
+              No(pp, "load", Op)
             }
-          }(xx, (() => {
-            const Ex = xx.contentDocument;
-            if (Ex && Rx) {
-              const Hx = HH(Ex, {
-                doc: Ex,
-                mirror: Kx,
-                blockClass: rx,
-                blockSelector: vx,
-                needsMask: qx,
-                maskTextClass: Bx,
-                maskTextSelector: ox,
+          }(pp, (() => {
+            const op = pp.contentDocument;
+            if (op && Sp) {
+              const gp = zg(op, {
+                doc: op,
+                mirror: Zp,
+                blockClass: Tp,
+                blockSelector: zp,
+                needsMask: np,
+                maskTextClass: Op,
+                maskTextSelector: Dp,
                 skipChild: !1,
-                inlineStylesheet: cx,
-                maskInputOptions: Tx,
-                maskTextFn: px,
-                maskInputFn: hx,
-                maskAllElementAttributes: Zx,
-                maskAttributeFn: jx,
-                slimDOMOptions: Yx,
-                dataURLOptions: Sx,
-                inlineImages: dx,
-                recordCanvas: Gx,
-                canvasMaskingConfigured: ux,
-                preserveWhiteSpace: gx,
-                onSerialize: ax,
-                onIframeLoad: Rx,
-                iframeLoadTimeout: tx,
-                onIframeListenerRegistered: Ax,
-                onStylesheetLoad: bx,
-                stylesheetLoadTimeout: Qx,
-                keepIframeSrcFn: wx,
-                depth: Fx + 1,
-                maxDepth: Xx
+                inlineStylesheet: Bp,
+                maskInputOptions: Ip,
+                maskTextFn: lp,
+                maskInputFn: bp,
+                maskAllElementAttributes: qp,
+                maskAttributeFn: Cp,
+                slimDOMOptions: ip,
+                dataURLOptions: Up,
+                inlineImages: rp,
+                recordCanvas: dp,
+                canvasMaskingConfigured: Vp,
+                preserveWhiteSpace: Xp,
+                onSerialize: vp,
+                onIframeLoad: Sp,
+                iframeLoadTimeout: Rp,
+                onIframeListenerRegistered: Fp,
+                onStylesheetLoad: Ap,
+                stylesheetLoadTimeout: yp,
+                keepIframeSrcFn: Jp,
+                depth: kp + 1,
+                maxDepth: Mp
               });
-              Hx && Rx(xx, Hx)
+              gp && Sp(pp, gp)
             }
-          }), tx);
-          null == Ax || Ax(xx, Ex)
+          }), Rp);
+          null == Fp || Fp(pp, op)
         }
-        return Ux.type === Px.Element && "link" === Ux.tagName && OE(Ux.attributes.rel) && function(Ex, fx, Px) {
-          if (NE.has(Ex)) return;
-          let Ax;
+        return wp.type === jp.Element && "link" === wp.tagName && eo(wp.attributes.rel) && function(op, ap, jp) {
+          if (pg.has(op)) return;
+          let Fp;
           try {
-            Ax = Ex.sheet
-          } catch (xx) {
+            Fp = op.sheet
+          } catch (pp) {
             return
           }
-          if (Ax) return;
-          const nx = new AbortController;
-          let Dx = !1;
-          const Vx = () => {
-              if (!Dx) {
-                Dx = !0;
+          if (Fp) return;
+          const sp = new AbortController;
+          let Lp = !1;
+          const mp = () => {
+              if (!Lp) {
+                Lp = !0;
                 try {
                   (() => {
-                    if (bx) {
-                      const Ex = HH(xx, {
-                        doc: Hx,
-                        mirror: Kx,
-                        blockClass: rx,
-                        blockSelector: vx,
-                        needsMask: qx,
-                        maskTextClass: Bx,
-                        maskTextSelector: ox,
+                    if (Ap) {
+                      const op = zg(pp, {
+                        doc: gp,
+                        mirror: Zp,
+                        blockClass: Tp,
+                        blockSelector: zp,
+                        needsMask: np,
+                        maskTextClass: Op,
+                        maskTextSelector: Dp,
                         skipChild: !1,
-                        inlineStylesheet: cx,
-                        maskInputOptions: Tx,
-                        maskTextFn: px,
-                        maskInputFn: hx,
-                        maskAllElementAttributes: Zx,
-                        maskAttributeFn: jx,
-                        slimDOMOptions: Yx,
-                        dataURLOptions: Sx,
-                        inlineImages: dx,
-                        recordCanvas: Gx,
-                        canvasMaskingConfigured: ux,
-                        preserveWhiteSpace: gx,
-                        onSerialize: ax,
-                        onIframeLoad: Rx,
-                        iframeLoadTimeout: tx,
-                        onStylesheetLoad: bx,
-                        stylesheetLoadTimeout: Qx,
-                        keepIframeSrcFn: wx,
-                        depth: Fx,
-                        maxDepth: Xx
+                        inlineStylesheet: Bp,
+                        maskInputOptions: Ip,
+                        maskTextFn: lp,
+                        maskInputFn: bp,
+                        maskAllElementAttributes: qp,
+                        maskAttributeFn: Cp,
+                        slimDOMOptions: ip,
+                        dataURLOptions: Up,
+                        inlineImages: rp,
+                        recordCanvas: dp,
+                        canvasMaskingConfigured: Vp,
+                        preserveWhiteSpace: Xp,
+                        onSerialize: vp,
+                        onIframeLoad: Sp,
+                        iframeLoadTimeout: Rp,
+                        onStylesheetLoad: Ap,
+                        stylesheetLoadTimeout: yp,
+                        keepIframeSrcFn: Jp,
+                        depth: kp,
+                        maxDepth: Mp
                       });
-                      Ex && bx(xx, Ex)
+                      op && Ap(pp, op)
                     }
                   })()
                 } finally {
-                  NE.delete(Ex), nx.abort()
+                  pg.delete(op), sp.abort()
                 }
               }
             },
-            Ix = setTimeout(Vx, Px);
-          nx.signal.addEventListener("abort", (() => clearTimeout(Ix)), {
+            Wp = setTimeout(mp, jp);
+          sp.signal.addEventListener("abort", (() => clearTimeout(Wp)), {
             once: !0
-          }), Ex.addEventListener("load", Vx, {
-            signal: nx.signal,
+          }), op.addEventListener("load", mp, {
+            signal: sp.signal,
             once: !0
-          }), NE.set(Ex, nx)
-        }(xx, 0, Qx), Ux
+          }), pg.set(op, sp)
+        }(pp, 0, yp), wp
       }
 
-      function KH(xx) {
-        return !0 === xx || "all" === xx ? {
+      function Og(pp) {
+        return !0 === pp || "all" === pp ? {
           script: !0,
           comment: !0,
           headFavicon: !0,
@@ -1336,38 +1336,38 @@ export const modules = {
           headMetaRobots: !0,
           headMetaHttpEquiv: !0,
           headMetaVerification: !0,
-          headMetaAuthorship: "all" === xx,
-          headMetaDescKeywords: "all" === xx,
-          headTitleMutations: "all" === xx
-        } : !1 === xx ? {} : xx
+          headMetaAuthorship: "all" === pp,
+          headMetaDescKeywords: "all" === pp,
+          headTitleMutations: "all" === pp
+        } : !1 === pp ? {} : pp
       }
-      var rH = class xx {
+      var Dg = class pp {
         constructor() {
-          rE(this, "parentElement", null), rE(this, "parentNode", null), rE(this, "ownerDocument", void 0), rE(this, "firstChild", null), rE(this, "lastChild", null), rE(this, "previousSibling", null), rE(this, "nextSibling", null), rE(this, "ELEMENT_NODE", 1), rE(this, "TEXT_NODE", 3), rE(this, "nodeType", void 0), rE(this, "nodeName", void 0), rE(this, "RRNodeType", void 0)
+          zo(this, "parentElement", null), zo(this, "parentNode", null), zo(this, "ownerDocument", void 0), zo(this, "firstChild", null), zo(this, "lastChild", null), zo(this, "previousSibling", null), zo(this, "nextSibling", null), zo(this, "ELEMENT_NODE", 1), zo(this, "TEXT_NODE", 3), zo(this, "nodeType", void 0), zo(this, "nodeName", void 0), zo(this, "RRNodeType", void 0)
         }
         get childNodes() {
-          const xx = [];
-          let Ex = this.firstChild;
-          for (; Ex;) xx.push(Ex), Ex = Ex.nextSibling;
-          return xx
+          const pp = [];
+          let op = this.firstChild;
+          for (; op;) pp.push(op), op = op.nextSibling;
+          return pp
         }
-        contains(Ex) {
-          if (!(Ex instanceof xx)) return !1;
-          if (Ex.ownerDocument !== this.ownerDocument) return !1;
-          if (Ex === this) return !0;
-          for (; Ex.parentNode;) {
-            if (Ex.parentNode === this) return !0;
-            Ex = Ex.parentNode
+        contains(op) {
+          if (!(op instanceof pp)) return !1;
+          if (op.ownerDocument !== this.ownerDocument) return !1;
+          if (op === this) return !0;
+          for (; op.parentNode;) {
+            if (op.parentNode === this) return !0;
+            op = op.parentNode
           }
           return !1
         }
-        appendChild(xx) {
+        appendChild(pp) {
           throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
         }
-        insertBefore(xx, Ex) {
+        insertBefore(pp, op) {
           throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
         }
-        removeChild(xx) {
+        removeChild(pp) {
           throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
         }
         toString() {
@@ -1375,194 +1375,194 @@ export const modules = {
         }
       };
 
-      function vH(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-        const Kx = {
+      function ag(pp, op) {
+        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+        const Zp = {
           capture: !0,
           passive: !0
         };
-        return Hx.addEventListener(xx, Ex, Kx), () => BH(Hx, xx, Ex, Kx)
+        return gp.addEventListener(pp, op, Zp), () => Bg(gp, pp, op, Zp)
       }
 
-      function BH(xx, Ex, Hx, Kx) {
-        oH((() => {
-          const rx = xx.removeEventListener;
-          "function" == typeof rx && (void 0 !== Kx ? rx.call(xx, Ex, Hx, Kx) : rx.call(xx, Ex, Hx))
+      function Bg(pp, op, gp, Zp) {
+        Ig((() => {
+          const Tp = pp.removeEventListener;
+          "function" == typeof Tp && (void 0 !== Zp ? Tp.call(pp, op, gp, Zp) : Tp.call(pp, op, gp))
         }))
       }
 
-      function oH(xx) {
+      function Ig(pp) {
         try {
-          xx()
-        } catch (xx) {
-          if (!(xx instanceof DOMException && "SecurityError" === xx.name)) throw xx
+          pp()
+        } catch (pp) {
+          if (!(pp instanceof DOMException && "SecurityError" === pp.name)) throw pp
         }
       }
 
-      function fH(xx) {
-        xx.forEach((xx => {
-          if ("function" == typeof xx) try {
-            xx()
-          } catch (xx) {}
+      function lg(pp) {
+        pp.forEach((pp => {
+          if ("function" == typeof pp) try {
+            pp()
+          } catch (pp) {}
         }))
       }
-      var cH = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
-        TH = {
+      var bg = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
+        jg = {
           map: {},
-          getId: () => (console.warn(cH), -1),
-          HJ: () => (console.warn(cH), null),
+          getId: () => (console.warn(bg), -1),
+          iG: () => (console.warn(bg), null),
           removeNodeFromMap() {
-            console.warn(cH)
+            console.warn(bg)
           },
-          has: () => (console.warn(cH), !1),
+          has: () => (console.warn(bg), !1),
           reset() {
-            console.warn(cH)
+            console.warn(bg)
           }
         };
 
-      function pH(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-          Kx = null,
-          rx = 0;
+      function qg(pp, op) {
+        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+          Zp = null,
+          Tp = 0;
         return function() {
-          for (var vx = arguments.length, Bx = new Array(vx), ox = 0; ox < vx; ox++) Bx[ox] = arguments[ox];
-          const fx = Date.now();
-          rx || !1 !== Hx.leading || (rx = fx);
-          const cx = Ex - (fx - rx),
-            Tx = this;
-          0 >= cx || cx > Ex ? (Kx && (clearTimeout(Kx), Kx = null), rx = fx, xx.apply(Tx, Bx)) : Kx || !1 === Hx.trailing || (Kx = setTimeout((() => {
-            rx = !1 === Hx.leading ? 0 : Date.now(), Kx = null, xx.apply(Tx, Bx)
-          }), cx))
+          for (var zp = arguments.length, Op = new Array(zp), Dp = 0; Dp < zp; Dp++) Op[Dp] = arguments[Dp];
+          const ap = Date.now();
+          Tp || !1 !== gp.leading || (Tp = ap);
+          const Bp = op - (ap - Tp),
+            Ip = this;
+          0 >= Bp || Bp > op ? (Zp && (clearTimeout(Zp), Zp = null), Tp = ap, pp.apply(Ip, Op)) : Zp || !1 === gp.trailing || (Zp = setTimeout((() => {
+            Tp = !1 === gp.leading ? 0 : Date.now(), Zp = null, pp.apply(Ip, Op)
+          }), Bp))
         }
       }
 
-      function hH(xx, Ex, Hx, Kx) {
-        let rx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-        const vx = rx.Object.getOwnPropertyDescriptor(xx, Ex),
-          Bx = () => hH(xx, Ex, vx || {}, !0);
-        if (Kx) return rx.Object.defineProperty(xx, Ex, Hx), Bx;
-        const ox = function(xx) {
-          let Ex = "function" == typeof xx.setTimeout ? xx.setTimeout : void 0;
+      function Cg(pp, op, gp, Zp) {
+        let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+        const zp = Tp.Object.getOwnPropertyDescriptor(pp, op),
+          Op = () => Cg(pp, op, zp || {}, !0);
+        if (Zp) return Tp.Object.defineProperty(pp, op, gp), Op;
+        const Dp = function(pp) {
+          let op = "function" == typeof pp.setTimeout ? pp.setTimeout : void 0;
           try {
-            var Hx, Kx;
-            const rx = null === (Hx = xx.Zone) || void 0 === Hx || null === (Kx = Hx.__symbol__) || void 0 === Kx ? void 0 : Kx.call(Hx, "setTimeout"),
-              vx = rx ? xx[rx] : void 0;
-            "function" == typeof vx && (Ex = vx)
-          } catch (xx) {}
-          if (!Ex) return () => {};
-          const rx = Ex;
-          return Ex => {
+            var gp, Zp;
+            const Tp = null === (gp = pp.Zone) || void 0 === gp || null === (Zp = gp.__symbol__) || void 0 === Zp ? void 0 : Zp.call(gp, "setTimeout"),
+              zp = Tp ? pp[Tp] : void 0;
+            "function" == typeof zp && (op = zp)
+          } catch (pp) {}
+          if (!op) return () => {};
+          const Tp = op;
+          return op => {
             try {
-              rx.call(xx, Ex, 0)
-            } catch (xx) {}
+              Tp.call(pp, op, 0)
+            } catch (pp) {}
           }
-        }(rx);
-        return rx.Object.defineProperty(xx, Ex, {
-          set(xx) {
-            if (ox((() => {
+        }(Tp);
+        return Tp.Object.defineProperty(pp, op, {
+          set(pp) {
+            if (Dp((() => {
                 try {
-                  Hx.set.call(this, xx)
-                } catch (xx) {}
-              })), vx && vx.set) {
-              if (vx.get) try {
-                vx.get.call(this)
-              } catch (xx) {
+                  gp.set.call(this, pp)
+                } catch (pp) {}
+              })), zp && zp.set) {
+              if (zp.get) try {
+                zp.get.call(this)
+              } catch (pp) {
                 return
               }
-              vx.set.call(this, xx)
+              zp.set.call(this, pp)
             }
           }
-        }), Bx
+        }), Op
       }
-      "undefined" != typeof window && window.Proxy && window.Reflect && (TH = new Proxy(TH, {
-        get: (xx, Ex, Hx) => ("map" === Ex && console.warn(cH), Reflect.get(xx, Ex, Hx))
+      "undefined" != typeof window && window.Proxy && window.Reflect && (jg = new Proxy(jg, {
+        get: (pp, op, gp) => ("map" === op && console.warn(bg), Reflect.get(pp, op, gp))
       }));
-      var PH = Date.now;
+      var ig = Date.now;
 
-      function ZH(xx) {
-        var Ex, Hx, Kx, rx;
-        const vx = xx.document;
+      function Ug(pp) {
+        var op, gp, Zp, Tp;
+        const zp = pp.document;
         return {
-          left: vx.scrollingElement ? vx.scrollingElement.scrollLeft : void 0 !== xx.pageXOffset ? xx.pageXOffset : vx.documentElement.scrollLeft || (null == vx ? void 0 : vx.body) && (null === (Ex = nx.parentElement(vx.body)) || void 0 === Ex ? void 0 : Ex.scrollLeft) || (null == vx || null === (Hx = vx.body) || void 0 === Hx ? void 0 : Hx.scrollLeft) || 0,
-          top: vx.scrollingElement ? vx.scrollingElement.scrollTop : void 0 !== xx.pageYOffset ? xx.pageYOffset : (null == vx ? void 0 : vx.documentElement.scrollTop) || (null == vx ? void 0 : vx.body) && (null === (Kx = nx.parentElement(vx.body)) || void 0 === Kx ? void 0 : Kx.scrollTop) || (null == vx || null === (rx = vx.body) || void 0 === rx ? void 0 : rx.scrollTop) || 0
+          left: zp.scrollingElement ? zp.scrollingElement.scrollLeft : void 0 !== pp.pageXOffset ? pp.pageXOffset : zp.documentElement.scrollLeft || (null == zp ? void 0 : zp.body) && (null === (op = sp.parentElement(zp.body)) || void 0 === op ? void 0 : op.scrollLeft) || (null == zp || null === (gp = zp.body) || void 0 === gp ? void 0 : gp.scrollLeft) || 0,
+          top: zp.scrollingElement ? zp.scrollingElement.scrollTop : void 0 !== pp.pageYOffset ? pp.pageYOffset : (null == zp ? void 0 : zp.documentElement.scrollTop) || (null == zp ? void 0 : zp.body) && (null === (Zp = sp.parentElement(zp.body)) || void 0 === Zp ? void 0 : Zp.scrollTop) || (null == zp || null === (Tp = zp.body) || void 0 === Tp ? void 0 : Tp.scrollTop) || 0
         }
       }
 
-      function jH() {
+      function rg() {
         return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
       }
 
-      function YH() {
+      function dg() {
         return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
       }
 
-      function SH(xx) {
-        return xx ? xx.nodeType === xx.ELEMENT_NODE ? xx : nx.parentElement(xx) : null
+      function Vg(pp) {
+        return pp ? pp.nodeType === pp.ELEMENT_NODE ? pp : sp.parentElement(pp) : null
       }
 
-      function dH(xx, Ex, Hx, Kx) {
-        if (!xx) return !1;
-        const rx = SH(xx);
-        if (!rx) return !1;
+      function vg(pp, op, gp, Zp) {
+        if (!pp) return !1;
+        const Tp = Vg(pp);
+        if (!Tp) return !1;
         try {
-          if ("string" == typeof Ex) {
-            if (rx.classList.contains(Ex)) return !0;
-            if (Kx && null !== rx.closest("." + Ex)) return !0
-          } else if (WE(rx, Ex, Kx)) return !0
-        } catch (xx) {}
-        if (Hx) {
-          if (rx.matches(Hx)) return !0;
-          if (Kx && null !== rx.closest(Hx)) return !0
+          if ("string" == typeof op) {
+            if (Tp.classList.contains(op)) return !0;
+            if (Zp && null !== Tp.closest("." + op)) return !0
+          } else if (fo(Tp, op, Zp)) return !0
+        } catch (pp) {}
+        if (gp) {
+          if (Tp.matches(gp)) return !0;
+          if (Zp && null !== Tp.closest(gp)) return !0
         }
         return !1
       }
 
-      function GH(xx, Ex, Hx) {
-        return !("TITLE" !== xx.tagName || !Hx.headTitleMutations) || -2 === Ex.getId(xx)
+      function Sg(pp, op, gp) {
+        return !("TITLE" !== pp.tagName || !gp.headTitleMutations) || -2 === op.getId(pp)
       }
 
-      function uH(xx, Ex) {
-        if (BE(xx)) return !1;
-        const Hx = Ex.getId(xx);
-        if (!Ex.has(Hx)) return !0;
-        const Kx = nx.parentNode(xx);
-        return (!Kx || Kx.nodeType !== xx.DOCUMENT_NODE) && (!Kx || uH(Kx, Ex))
+      function Rg(pp, op) {
+        if (Do(pp)) return !1;
+        const gp = op.getId(pp);
+        if (!op.has(gp)) return !0;
+        const Zp = sp.parentNode(pp);
+        return (!Zp || Zp.nodeType !== pp.DOCUMENT_NODE) && (!Zp || Rg(Zp, op))
       }
 
-      function aH(xx) {
-        return Boolean(xx.changedTouches)
+      function Fg(pp) {
+        return Boolean(pp.changedTouches)
       }
 
-      function RH(xx, Ex) {
-        return Boolean("IFRAME" === xx.nodeName && Ex.getMeta(xx))
+      function Ag(pp, op) {
+        return Boolean("IFRAME" === pp.nodeName && op.getMeta(pp))
       }
 
-      function tH(xx, Ex) {
-        return Boolean("LINK" === xx.nodeName && xx.nodeType === xx.ELEMENT_NODE && xx.getAttribute && "stylesheet" === xx.getAttribute("rel") && Ex.getMeta(xx))
+      function yg(pp, op) {
+        return Boolean("LINK" === pp.nodeName && pp.nodeType === pp.ELEMENT_NODE && pp.getAttribute && "stylesheet" === pp.getAttribute("rel") && op.getMeta(pp))
       }
 
-      function AH(xx) {
-        return !!xx && (xx instanceof rH && "shadowRoot" in xx ? Boolean(xx.shadowRoot) : Boolean(nx.shadowRoot(xx)))
+      function sg(pp) {
+        return !!pp && (pp instanceof Dg && "shadowRoot" in pp ? Boolean(pp.shadowRoot) : Boolean(sp.shadowRoot(pp)))
       }
-      /[1-9][0-9]{12}/.test(Date.now().toString()) || (PH = () => (new Date).getTime());
-      var bH = class {
+      /[1-9][0-9]{12}/.test(Date.now().toString()) || (ig = () => (new Date).getTime());
+      var Jg = class {
         constructor() {
-          rE(this, "id", 1), rE(this, "styleIDMap", new WeakMap), rE(this, "idStyleMap", new Map)
+          zo(this, "id", 1), zo(this, "styleIDMap", new WeakMap), zo(this, "idStyleMap", new Map)
         }
-        getId(xx) {
-          var Ex;
-          return null !== (Ex = this.styleIDMap.get(xx)) && void 0 !== Ex ? Ex : -1
+        getId(pp) {
+          var op;
+          return null !== (op = this.styleIDMap.get(pp)) && void 0 !== op ? op : -1
         }
-        has(xx) {
-          return this.styleIDMap.has(xx)
+        has(pp) {
+          return this.styleIDMap.has(pp)
         }
-        add(xx, Ex) {
-          if (this.has(xx)) return this.getId(xx);
-          let Hx;
-          return Hx = void 0 === Ex ? this.id++ : Ex, this.styleIDMap.set(xx, Hx), this.idStyleMap.set(Hx, xx), Hx
+        add(pp, op) {
+          if (this.has(pp)) return this.getId(pp);
+          let gp;
+          return gp = void 0 === op ? this.id++ : op, this.styleIDMap.set(pp, gp), this.idStyleMap.set(gp, pp), gp
         }
-        getStyle(xx) {
-          return this.idStyleMap.get(xx) || null
+        getStyle(pp) {
+          return this.idStyleMap.get(pp) || null
         }
         reset() {
           this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -1572,97 +1572,97 @@ export const modules = {
         }
       };
 
-      function QH(xx) {
-        var Ex;
-        let Hx = null;
-        return "getRootNode" in xx && (null === (Ex = nx.getRootNode(xx)) || void 0 === Ex ? void 0 : Ex.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && nx.host(nx.getRootNode(xx)) && (Hx = nx.host(nx.getRootNode(xx))), Hx
+      function Lg(pp) {
+        var op;
+        let gp = null;
+        return "getRootNode" in pp && (null === (op = sp.getRootNode(pp)) || void 0 === op ? void 0 : op.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && sp.host(sp.getRootNode(pp)) && (gp = sp.host(sp.getRootNode(pp))), gp
       }
 
-      function nH(xx) {
-        const Ex = xx.ownerDocument;
-        if (!Ex) return !1;
-        if (nx.contains(Ex, xx)) return !0;
-        const Hx = nx.isConnected(xx);
-        return "boolean" == typeof Hx ? Hx : function(xx) {
-          const Ex = xx.ownerDocument;
-          if (!Ex) return !1;
-          const Hx = function(xx) {
-            let Ex, Hx = xx;
-            for (; Ex = QH(Hx);) Hx = Ex;
-            return Hx
-          }(xx);
-          return nx.contains(Ex, Hx)
-        }(xx)
+      function kg(pp) {
+        const op = pp.ownerDocument;
+        if (!op) return !1;
+        if (sp.contains(op, pp)) return !0;
+        const gp = sp.isConnected(pp);
+        return "boolean" == typeof gp ? gp : function(pp) {
+          const op = pp.ownerDocument;
+          if (!op) return !1;
+          const gp = function(pp) {
+            let op, gp = pp;
+            for (; op = Lg(gp);) gp = op;
+            return gp
+          }(pp);
+          return sp.contains(op, gp)
+        }(pp)
       }
 
-      function wH(xx) {
-        return "__ln" in xx
+      function Mg(pp) {
+        return "__ln" in pp
       }
-      var DH, FH = class {
+      var ng, Xg = class {
           constructor() {
-            rE(this, "length", 0), rE(this, "head", null), rE(this, "tail", null)
+            zo(this, "length", 0), zo(this, "head", null), zo(this, "tail", null)
           }
-          get(xx) {
-            if (xx >= this.length) throw new Error("Position outside of list range");
-            let Ex = this.head;
-            for (let Hx = 0; xx > Hx; Hx++) Ex = (null == Ex ? void 0 : Ex.next) || null;
-            return Ex
+          get(pp) {
+            if (pp >= this.length) throw new Error("Position outside of list range");
+            let op = this.head;
+            for (let gp = 0; pp > gp; gp++) op = (null == op ? void 0 : op.next) || null;
+            return op
           }
-          addNode(xx) {
-            const Ex = {
-              value: xx,
+          addNode(pp) {
+            const op = {
+              value: pp,
               previous: null,
               next: null
             };
-            if (xx.__ln = Ex, xx.previousSibling && wH(xx.previousSibling)) {
-              const Hx = xx.previousSibling.__ln.next;
-              Ex.next = Hx, Ex.previous = xx.previousSibling.__ln, xx.previousSibling.__ln.next = Ex, Hx && (Hx.previous = Ex)
-            } else if (xx.nextSibling && wH(xx.nextSibling) && xx.nextSibling.__ln.previous) {
-              const Hx = xx.nextSibling.__ln.previous;
-              Ex.previous = Hx, Ex.next = xx.nextSibling.__ln, xx.nextSibling.__ln.previous = Ex, Hx && (Hx.next = Ex)
-            } else this.head && (this.head.previous = Ex), Ex.next = this.head, this.head = Ex;
-            null === Ex.next && (this.tail = Ex), this.length++
+            if (pp.__ln = op, pp.previousSibling && Mg(pp.previousSibling)) {
+              const gp = pp.previousSibling.__ln.next;
+              op.next = gp, op.previous = pp.previousSibling.__ln, pp.previousSibling.__ln.next = op, gp && (gp.previous = op)
+            } else if (pp.nextSibling && Mg(pp.nextSibling) && pp.nextSibling.__ln.previous) {
+              const gp = pp.nextSibling.__ln.previous;
+              op.previous = gp, op.next = pp.nextSibling.__ln, pp.nextSibling.__ln.previous = op, gp && (gp.next = op)
+            } else this.head && (this.head.previous = op), op.next = this.head, this.head = op;
+            null === op.next && (this.tail = op), this.length++
           }
-          removeNode(xx) {
-            const Ex = xx.__ln;
-            this.head && (Ex.previous ? (Ex.previous.next = Ex.next, Ex.next ? Ex.next.previous = Ex.previous : this.tail = Ex.previous) : (this.head = Ex.next, this.head ? this.head.previous = null : this.tail = null), xx.__ln && delete xx.__ln, this.length--)
+          removeNode(pp) {
+            const op = pp.__ln;
+            this.head && (op.previous ? (op.previous.next = op.next, op.next ? op.next.previous = op.previous : this.tail = op.previous) : (this.head = op.next, this.head ? this.head.previous = null : this.tail = null), pp.__ln && delete pp.__ln, this.length--)
           }
         },
-        XH = (xx, Ex) => `${xx}@${Ex}`,
-        qH = class {
+        mg = (pp, op) => `${pp}@${op}`,
+        Wg = class {
           constructor() {
-            rE(this, "frozen", !1), rE(this, "locked", !1), rE(this, "texts", []), rE(this, "attributes", []), rE(this, "attributeMap", new WeakMap), rE(this, "generatedAttributes", new WeakMap), rE(this, "removes", []), rE(this, "mapRemoves", new Set), rE(this, "movedMap", {}), rE(this, "addedSet", new Set), rE(this, "movedSet", new Set), rE(this, "droppedSet", new Set), rE(this, "removesSubTreeCache", new Set), rE(this, "mutationCb", void 0), rE(this, "blockClass", void 0), rE(this, "blockSelector", void 0), rE(this, "maskTextClass", void 0), rE(this, "maskTextSelector", void 0), rE(this, "inlineStylesheet", void 0), rE(this, "maskInputOptions", void 0), rE(this, "maskTextFn", void 0), rE(this, "maskInputFn", void 0), rE(this, "maskAllElementAttributes", void 0), rE(this, "maskAttributeFn", void 0), rE(this, "keepIframeSrcFn", void 0), rE(this, "recordCanvas", void 0), rE(this, "canvasMaskingConfigured", void 0), rE(this, "inlineImages", void 0), rE(this, "slimDOMOptions", void 0), rE(this, "dataURLOptions", void 0), rE(this, "doc", void 0), rE(this, "mirror", void 0), rE(this, "iframeManager", void 0), rE(this, "stylesheetManager", void 0), rE(this, "shadowDomManager", void 0), rE(this, "canvasManager", void 0), rE(this, "processedNodeManager", void 0), rE(this, "unattachedDoc", void 0), rE(this, "canvasManagerReleased", !1), rE(this, "processMutations", (xx => {
-              xx.forEach(this.processMutation), this.emit()
-            })), rE(this, "emit", (() => {
+            zo(this, "frozen", !1), zo(this, "locked", !1), zo(this, "texts", []), zo(this, "attributes", []), zo(this, "attributeMap", new WeakMap), zo(this, "generatedAttributes", new WeakMap), zo(this, "removes", []), zo(this, "mapRemoves", new Set), zo(this, "movedMap", {}), zo(this, "addedSet", new Set), zo(this, "movedSet", new Set), zo(this, "droppedSet", new Set), zo(this, "removesSubTreeCache", new Set), zo(this, "mutationCb", void 0), zo(this, "blockClass", void 0), zo(this, "blockSelector", void 0), zo(this, "maskTextClass", void 0), zo(this, "maskTextSelector", void 0), zo(this, "inlineStylesheet", void 0), zo(this, "maskInputOptions", void 0), zo(this, "maskTextFn", void 0), zo(this, "maskInputFn", void 0), zo(this, "maskAllElementAttributes", void 0), zo(this, "maskAttributeFn", void 0), zo(this, "keepIframeSrcFn", void 0), zo(this, "recordCanvas", void 0), zo(this, "canvasMaskingConfigured", void 0), zo(this, "inlineImages", void 0), zo(this, "slimDOMOptions", void 0), zo(this, "dataURLOptions", void 0), zo(this, "doc", void 0), zo(this, "mirror", void 0), zo(this, "iframeManager", void 0), zo(this, "stylesheetManager", void 0), zo(this, "shadowDomManager", void 0), zo(this, "canvasManager", void 0), zo(this, "processedNodeManager", void 0), zo(this, "unattachedDoc", void 0), zo(this, "canvasManagerReleased", !1), zo(this, "processMutations", (pp => {
+              pp.forEach(this.processMutation), this.emit()
+            })), zo(this, "emit", (() => {
               if (this.frozen || this.locked) return;
-              const xx = wx(),
-                Ex = qx();
+              const pp = Jp(),
+                op = np();
               try {
                 this.processBufferedMutations()
               } finally {
-                Hx = wx() - xx, Kx = Ex, Vx > 0 || gx(Hx, null != Kx ? Kx : Dx) || Hx > mx.slowestBatchMs && (mx.slowestBatchMs = Hx)
+                gp = Jp() - pp, Zp = op, mp > 0 || Xp(gp, null != Zp ? Zp : Lp) || gp > Qp.slowestBatchMs && (Qp.slowestBatchMs = gp)
               }
-              var Hx, Kx
-            })), rE(this, "processBufferedMutations", (() => {
-              const xx = [],
-                Ex = new Set,
-                Hx = new FH,
-                Kx = xx => {
-                  let Ex = xx,
-                    Hx = -2;
-                  for (; - 2 === Hx;) Ex = Ex && Ex.nextSibling, Hx = Ex && this.mirror.getId(Ex);
-                  return Hx
+              var gp, Zp
+            })), zo(this, "processBufferedMutations", (() => {
+              const pp = [],
+                op = new Set,
+                gp = new Xg,
+                Zp = pp => {
+                  let op = pp,
+                    gp = -2;
+                  for (; - 2 === gp;) op = op && op.nextSibling, gp = op && this.mirror.getId(op);
+                  return gp
                 };
-              let rx;
-              const vx = vx => {
-                var Bx;
-                const ox = nx.parentNode(vx);
-                if (!ox || !nH(vx) || "TEXTAREA" === ox.tagName) return;
-                if (this.isBlockedAtEmission(ox)) return;
-                const fx = BE(ox) ? this.mirror.getId(QH(vx)) : this.mirror.getId(ox),
-                  cx = Kx(vx);
-                if (-1 === fx || -1 === cx) return Hx.addNode(vx);
-                null !== (Bx = rx) && void 0 !== Bx || (rx = {
+              let Tp;
+              const zp = zp => {
+                var Op;
+                const Dp = sp.parentNode(zp);
+                if (!Dp || !kg(zp) || "TEXTAREA" === Dp.tagName) return;
+                if (this.isBlockedAtEmission(Dp)) return;
+                const ap = Do(Dp) ? this.mirror.getId(Lg(zp)) : this.mirror.getId(Dp),
+                  Bp = Zp(zp);
+                if (-1 === ap || -1 === Bp) return gp.addNode(zp);
+                null !== (Op = Tp) && void 0 !== Op || (Tp = {
                   doc: this.doc,
                   mirror: this.mirror,
                   blockClass: this.blockClass,
@@ -1682,52 +1682,52 @@ export const modules = {
                   recordCanvas: this.recordCanvas,
                   canvasMaskingConfigured: this.canvasMaskingConfigured,
                   inlineImages: this.inlineImages,
-                  onSerialize: xx => {
-                    RH(xx, this.mirror) && this.iframeManager.addIframe(xx), tH(xx, this.mirror) && this.stylesheetManager.trackLinkElement(xx), AH(xx) && !dH(xx, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(nx.shadowRoot(xx), this.doc)
+                  onSerialize: pp => {
+                    Ag(pp, this.mirror) && this.iframeManager.addIframe(pp), yg(pp, this.mirror) && this.stylesheetManager.trackLinkElement(pp), sg(pp) && !vg(pp, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(sp.shadowRoot(pp), this.doc)
                   },
-                  onIframeLoad: (xx, Ex) => {
-                    this.iframeManager.attachIframe(xx, Ex), this.shadowDomManager.observeAttachShadow(xx)
+                  onIframeLoad: (pp, op) => {
+                    this.iframeManager.attachIframe(pp, op), this.shadowDomManager.observeAttachShadow(pp)
                   },
-                  onIframeListenerRegistered: (xx, Ex) => {
-                    this.iframeManager.registerLoadListenerDisposer(xx, Ex)
+                  onIframeListenerRegistered: (pp, op) => {
+                    this.iframeManager.registerLoadListenerDisposer(pp, op)
                   },
-                  onStylesheetLoad: (xx, Ex) => {
-                    this.stylesheetManager.attachLinkElement(xx, Ex)
+                  onStylesheetLoad: (pp, op) => {
+                    this.stylesheetManager.attachLinkElement(pp, op)
                   }
                 });
-                const Tx = HH(vx, rx);
-                Tx && (xx.push({
-                  parentId: fx,
-                  nextId: cx,
-                  node: Tx
-                }), Ex.add(Tx.id))
+                const Ip = zg(zp, Tp);
+                Ip && (pp.push({
+                  parentId: ap,
+                  nextId: Bp,
+                  node: Ip
+                }), op.add(Ip.id))
               };
-              for (const fx of this.mapRemoves) this.mapRemoves.delete(fx), this.mirror.removeNodeFromMap(fx);
-              for (const fx of this.movedSet) VH(this.removesSubTreeCache, fx) && !this.movedSet.has(nx.parentNode(fx)) || vx(fx);
-              for (const fx of this.addedSet) IH(this.droppedSet, fx) || VH(this.removesSubTreeCache, fx) ? IH(this.movedSet, fx) ? vx(fx) : this.droppedSet.add(fx) : vx(fx);
-              let Bx = null;
-              for (; Hx.length;) {
-                let xx = null;
-                if (Bx) {
-                  const Ex = this.mirror.getId(nx.parentNode(Bx.value)),
-                    Hx = Kx(Bx.value); - 1 !== Ex && -1 !== Hx && (xx = Bx)
+              for (const ap of this.mapRemoves) this.mapRemoves.delete(ap), this.mirror.removeNodeFromMap(ap);
+              for (const ap of this.movedSet) Gg(this.removesSubTreeCache, ap) && !this.movedSet.has(sp.parentNode(ap)) || zp(ap);
+              for (const ap of this.addedSet) wg(this.droppedSet, ap) || Gg(this.removesSubTreeCache, ap) ? wg(this.movedSet, ap) ? zp(ap) : this.droppedSet.add(ap) : zp(ap);
+              let Op = null;
+              for (; gp.length;) {
+                let pp = null;
+                if (Op) {
+                  const op = this.mirror.getId(sp.parentNode(Op.value)),
+                    gp = Zp(Op.value); - 1 !== op && -1 !== gp && (pp = Op)
                 }
-                if (!xx) {
-                  let Ex = Hx.tail;
-                  for (; Ex;) {
-                    const Hx = Ex;
-                    if (Ex = Ex.previous, Hx) {
-                      const Ex = this.mirror.getId(nx.parentNode(Hx.value));
-                      if (-1 === Kx(Hx.value)) continue;
-                      if (-1 !== Ex) {
-                        xx = Hx;
+                if (!pp) {
+                  let op = gp.tail;
+                  for (; op;) {
+                    const gp = op;
+                    if (op = op.previous, gp) {
+                      const op = this.mirror.getId(sp.parentNode(gp.value));
+                      if (-1 === Zp(gp.value)) continue;
+                      if (-1 !== op) {
+                        pp = gp;
                         break
                       } {
-                        const Ex = nx.parentNode(Hx.value);
-                        if (Ex && Ex.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                          const Kx = nx.host(Ex);
-                          if (-1 !== this.mirror.getId(Kx)) {
-                            xx = Hx;
+                        const op = sp.parentNode(gp.value);
+                        if (op && op.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                          const Zp = sp.host(op);
+                          if (-1 !== this.mirror.getId(Zp)) {
+                            pp = gp;
                             break
                           }
                         }
@@ -1735,186 +1735,186 @@ export const modules = {
                     }
                   }
                 }
-                if (!xx) {
-                  for (; Hx.head;) Hx.removeNode(Hx.head.value);
+                if (!pp) {
+                  for (; gp.head;) gp.removeNode(gp.head.value);
                   break
                 }
-                Bx = xx.previous, Hx.removeNode(xx.value), vx(xx.value)
+                Op = pp.previous, gp.removeNode(pp.value), zp(pp.value)
               }
-              const ox = {
-                texts: this.texts.filter((xx => !this.isBlockedAtEmission(xx.node))).map((xx => {
-                  const Ex = xx.node,
-                    Hx = nx.parentNode(Ex);
-                  return Hx && "TEXTAREA" === Hx.tagName && this.genTextAreaValueMutation(Hx), {
-                    id: this.mirror.getId(Ex),
-                    value: xx.value
+              const Dp = {
+                texts: this.texts.filter((pp => !this.isBlockedAtEmission(pp.node))).map((pp => {
+                  const op = pp.node,
+                    gp = sp.parentNode(op);
+                  return gp && "TEXTAREA" === gp.tagName && this.genTextAreaValueMutation(gp), {
+                    id: this.mirror.getId(op),
+                    value: pp.value
                   }
-                })).filter((xx => !Ex.has(xx.id))).filter((xx => this.mirror.has(xx.id))),
-                attributes: this.attributes.filter((xx => !this.isBlockedAtEmission(xx.node))).map((xx => {
+                })).filter((pp => !op.has(pp.id))).filter((pp => this.mirror.has(pp.id))),
+                attributes: this.attributes.filter((pp => !this.isBlockedAtEmission(pp.node))).map((pp => {
                   const {
-                    attributes: Ex
-                  } = xx;
-                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof Ex.style) {
-                    const Hx = JSON.stringify(xx.styleDiff),
-                      Kx = JSON.stringify(xx._unchangedStyles);
-                    Ex.style.length > Hx.length && (Hx + Kx).split("var(").length === Ex.style.split("var(").length && (Ex.style = xx.styleDiff)
+                    attributes: op
+                  } = pp;
+                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof op.style) {
+                    const gp = JSON.stringify(pp.styleDiff),
+                      Zp = JSON.stringify(pp._unchangedStyles);
+                    op.style.length > gp.length && (gp + Zp).split("var(").length === op.style.split("var(").length && (op.style = pp.styleDiff)
                   }
                   if (this.maskAllElementAttributes || this.maskAttributeFn)
-                    for (const [Kx, rx] of Object.entries(Ex))
-                      if ("string" == typeof rx || null === rx) {
-                        var Hx;
-                        Ex[Kx] = RE({
-                          element: xx.node,
-                          name: Kx,
-                          value: rx,
+                    for (const [Zp, Tp] of Object.entries(op))
+                      if ("string" == typeof Tp || null === Tp) {
+                        var gp;
+                        op[Zp] = Ao({
+                          element: pp.node,
+                          name: Zp,
+                          value: Tp,
                           maskAllElementAttributes: this.maskAllElementAttributes,
                           maskAttributeFn: this.maskAttributeFn,
-                          isGenerated: null === (Hx = this.generatedAttributes.get(xx.node)) || void 0 === Hx ? void 0 : Hx.has(Kx)
+                          isGenerated: null === (gp = this.generatedAttributes.get(pp.node)) || void 0 === gp ? void 0 : gp.has(Zp)
                         })
                       } return {
-                    id: this.mirror.getId(xx.node),
-                    attributes: Ex
+                    id: this.mirror.getId(pp.node),
+                    attributes: op
                   }
-                })).filter((xx => !Ex.has(xx.id))).filter((xx => this.mirror.has(xx.id))),
+                })).filter((pp => !op.has(pp.id))).filter((pp => this.mirror.has(pp.id))),
                 removes: this.removes,
-                adds: xx
+                adds: pp
               };
-              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (ox.texts.length || ox.attributes.length || ox.removes.length || ox.adds.length) && this.mutationCb(ox)
-            })), rE(this, "bufferBelongsToIframe", (xx => this.doc === xx.contentDocument)), rE(this, "genTextAreaValueMutation", (xx => {
-              let Ex = this.attributeMap.get(xx);
-              Ex || (Ex = {
-                node: xx,
+              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (Dp.texts.length || Dp.attributes.length || Dp.removes.length || Dp.adds.length) && this.mutationCb(Dp)
+            })), zo(this, "bufferBelongsToIframe", (pp => this.doc === pp.contentDocument)), zo(this, "genTextAreaValueMutation", (pp => {
+              let op = this.attributeMap.get(pp);
+              op || (op = {
+                node: pp,
                 attributes: {},
                 styleDiff: {},
                 _unchangedStyles: {}
-              }, this.attributes.push(Ex), this.attributeMap.set(xx, Ex));
-              const Hx = Array.from(nx.childNodes(xx), (xx => nx.textContent(xx) || "")).join("");
-              Ex.attributes.value = GE({
-                element: xx,
+              }, this.attributes.push(op), this.attributeMap.set(pp, op));
+              const gp = Array.from(sp.childNodes(pp), (pp => sp.textContent(pp) || "")).join("");
+              op.attributes.value = So({
+                element: pp,
                 maskInputOptions: this.maskInputOptions,
-                tagName: xx.tagName,
-                type: AE(xx),
-                value: Hx,
+                tagName: pp.tagName,
+                type: so(pp),
+                value: gp,
                 maskInputFn: this.maskInputFn
               })
-            })), rE(this, "processMutation", (xx => {
-              if (!GH(xx.target, this.mirror, this.slimDOMOptions)) switch (xx.type) {
+            })), zo(this, "processMutation", (pp => {
+              if (!Sg(pp.target, this.mirror, this.slimDOMOptions)) switch (pp.type) {
                 case "characterData": {
-                  const Ex = nx.textContent(xx.target);
-                  dH(xx.target, this.blockClass, this.blockSelector, !1) || Ex === xx.oldValue || this.texts.push({
-                    value: iE(xx.target, this.maskTextClass, this.maskTextSelector, !0) && Ex ? this.maskTextFn ? this.maskTextFn(Ex, SH(xx.target)) : Ex.replace(/[\S]/g, "*") : Ex,
-                    node: xx.target
+                  const op = sp.textContent(pp.target);
+                  vg(pp.target, this.blockClass, this.blockSelector, !1) || op === pp.oldValue || this.texts.push({
+                    value: Ko(pp.target, this.maskTextClass, this.maskTextSelector, !0) && op ? this.maskTextFn ? this.maskTextFn(op, Vg(pp.target)) : op.replace(/[\S]/g, "*") : op,
+                    node: pp.target
                   });
                   break
                 }
                 case "attributes": {
-                  var Ex;
-                  const Kx = xx.target,
-                    rx = uE(Kx.tagName),
-                    vx = xx.attributeName,
-                    Bx = null !== (Ex = xx.attributeNamespace) && void 0 !== Ex ? Ex : null;
-                  let ox = function(xx, Ex, Hx) {
-                      if (!Hx) return Ex;
-                      const Kx = xx.getAttributeNodeNS(Hx, Ex);
-                      if (Kx) return Kx.name;
-                      if ("http://www.w3.org/1999/xlink" === Hx) return `xlink:${Ex}`;
-                      if ("http://www.w3.org/XML/1998/namespace" === Hx) return `xml:${Ex}`;
-                      if ("http://www.w3.org/2000/xmlns/" === Hx) return "xmlns" === Ex ? Ex : `xmlns:${Ex}`;
-                      const rx = xx.lookupPrefix(Hx);
-                      return rx ? `${rx}:${Ex}` : Ex
-                    }(Kx, vx, Bx),
-                    fx = Bx ? Kx.getAttributeNS(Bx, vx) : xx.target.getAttribute(vx);
-                  if ("value" === ox) {
-                    const xx = Kx,
-                      Ex = AE(xx);
-                    fx = GE({
-                      element: xx,
+                  var op;
+                  const Zp = pp.target,
+                    Tp = Ro(Zp.tagName),
+                    zp = pp.attributeName,
+                    Op = null !== (op = pp.attributeNamespace) && void 0 !== op ? op : null;
+                  let Dp = function(pp, op, gp) {
+                      if (!gp) return op;
+                      const Zp = pp.getAttributeNodeNS(gp, op);
+                      if (Zp) return Zp.name;
+                      if ("http://www.w3.org/1999/xlink" === gp) return `xlink:${op}`;
+                      if ("http://www.w3.org/XML/1998/namespace" === gp) return `xml:${op}`;
+                      if ("http://www.w3.org/2000/xmlns/" === gp) return "xmlns" === op ? op : `xmlns:${op}`;
+                      const Tp = pp.lookupPrefix(gp);
+                      return Tp ? `${Tp}:${op}` : op
+                    }(Zp, zp, Op),
+                    ap = Op ? Zp.getAttributeNS(Op, zp) : pp.target.getAttribute(zp);
+                  if ("value" === Dp) {
+                    const pp = Zp,
+                      op = so(pp);
+                    ap = So({
+                      element: pp,
                       maskInputOptions: this.maskInputOptions,
-                      tagName: Kx.tagName,
-                      type: Ex,
-                      value: fx,
+                      tagName: Zp.tagName,
+                      type: op,
+                      value: ap,
                       maskInputFn: this.maskInputFn
                     })
                   }
-                  if (dH(xx.target, this.blockClass, this.blockSelector, !1) || fx === xx.oldValue) return;
-                  let cx = this.attributeMap.get(xx.target);
-                  const Tx = "iframe" === rx && "src" === ox;
-                  if (Tx && !this.keepIframeSrcFn(fx) && Kx.contentDocument) return;
-                  if ("type" === ox && "input" === rx && "password" === (xx.oldValue || "").toLowerCase() && Kx.setAttribute("data-rr-is-password", "true"), !LE(rx, ox)) {
-                    var Hx;
-                    cx || (cx = {
-                      node: xx.target,
+                  if (vg(pp.target, this.blockClass, this.blockSelector, !1) || ap === pp.oldValue) return;
+                  let Bp = this.attributeMap.get(pp.target);
+                  const Ip = "iframe" === Tp && "src" === Dp;
+                  if (Ip && !this.keepIframeSrcFn(ap) && Zp.contentDocument) return;
+                  if ("type" === Dp && "input" === Tp && "password" === (pp.oldValue || "").toLowerCase() && Zp.setAttribute("data-rr-is-password", "true"), !to(Tp, Dp)) {
+                    var gp;
+                    Bp || (Bp = {
+                      node: pp.target,
                       attributes: {},
                       styleDiff: {},
                       _unchangedStyles: {}
-                    }, this.attributes.push(cx), this.attributeMap.set(xx.target, cx));
-                    const Ex = mE(this.doc, rx, uE(ox), fx, Kx, this.dataURLOptions);
-                    if (Tx && !this.keepIframeSrcFn(fx) && (ox = "rr_src"), cx.attributes[ox] = Ex, null === (Hx = this.generatedAttributes.get(xx.target)) || void 0 === Hx || Hx.delete(ox), "style" === ox) {
+                    }, this.attributes.push(Bp), this.attributeMap.set(pp.target, Bp));
+                    const op = ho(this.doc, Tp, Ro(Dp), ap, Zp, this.dataURLOptions);
+                    if (Ip && !this.keepIframeSrcFn(ap) && (Dp = "rr_src"), Bp.attributes[Dp] = op, null === (gp = this.generatedAttributes.get(pp.target)) || void 0 === gp || gp.delete(Dp), "style" === Dp) {
                       if (!this.unattachedDoc) try {
                         this.unattachedDoc = document.implementation.createHTMLDocument()
-                      } catch (xx) {
+                      } catch (pp) {
                         this.unattachedDoc = this.doc
                       }
-                      const Ex = this.unattachedDoc.createElement("span"),
-                        Hx = Kx.style;
-                      xx.oldValue && (Ex.style.cssText = xx.oldValue);
-                      for (const xx of Array.from(Hx)) {
-                        const Kx = Hx.getPropertyValue(xx),
-                          rx = Hx.getPropertyPriority(xx);
-                        Kx !== Ex.style.getPropertyValue(xx) || rx !== Ex.style.getPropertyPriority(xx) ? cx.styleDiff[xx] = "" === rx ? Kx : [Kx, rx] : cx._unchangedStyles[xx] = [Kx, rx]
+                      const op = this.unattachedDoc.createElement("span"),
+                        gp = Zp.style;
+                      pp.oldValue && (op.style.cssText = pp.oldValue);
+                      for (const pp of Array.from(gp)) {
+                        const Zp = gp.getPropertyValue(pp),
+                          Tp = gp.getPropertyPriority(pp);
+                        Zp !== op.style.getPropertyValue(pp) || Tp !== op.style.getPropertyPriority(pp) ? Bp.styleDiff[pp] = "" === Tp ? Zp : [Zp, Tp] : Bp._unchangedStyles[pp] = [Zp, Tp]
                       }
-                      for (const xx of Array.from(Ex.style)) "" === Hx.getPropertyValue(xx) && (cx.styleDiff[xx] = !1)
-                    } else if ("open" === ox && "dialog" === rx) {
-                      cx.attributes.rr_open_mode = Kx.matches("dialog:modal") ? "modal" : "non-modal";
-                      let Ex = this.generatedAttributes.get(xx.target);
-                      Ex || (Ex = new Set, this.generatedAttributes.set(xx.target, Ex)), Ex.add("rr_open_mode")
+                      for (const pp of Array.from(op.style)) "" === gp.getPropertyValue(pp) && (Bp.styleDiff[pp] = !1)
+                    } else if ("open" === Dp && "dialog" === Tp) {
+                      Bp.attributes.rr_open_mode = Zp.matches("dialog:modal") ? "modal" : "non-modal";
+                      let op = this.generatedAttributes.get(pp.target);
+                      op || (op = new Set, this.generatedAttributes.set(pp.target, op)), op.add("rr_open_mode")
                     }
                   }
                   break
                 }
                 case "childList":
-                  if (dH(xx.target, this.blockClass, this.blockSelector, !0)) return;
-                  if ("TEXTAREA" === xx.target.tagName) return void this.genTextAreaValueMutation(xx.target);
-                  xx.addedNodes.forEach((Ex => this.genAdds(Ex, xx.target))), xx.removedNodes.forEach((Ex => {
-                    const Hx = this.mirror.getId(Ex),
-                      Kx = BE(xx.target) ? this.mirror.getId(nx.host(xx.target)) : this.mirror.getId(xx.target);
-                    dH(xx.target, this.blockClass, this.blockSelector, !1) || GH(Ex, this.mirror, this.slimDOMOptions) || ! function(xx, Ex) {
-                      return -1 !== Ex.getId(xx)
-                    }(Ex, this.mirror) || (this.addedSet.has(Ex) ? (gH(this.addedSet, Ex), this.droppedSet.add(Ex)) : this.addedSet.has(xx.target) && -1 === Hx || uH(xx.target, this.mirror) || (this.movedSet.has(Ex) && this.movedMap[XH(Hx, Kx)] ? gH(this.movedSet, Ex) : (this.removes.push({
-                      parentId: Kx,
-                      id: Hx,
-                      isShadow: !(!BE(xx.target) || !oE(xx.target)) || void 0
-                    }), function(xx, Ex) {
-                      const Hx = [xx];
-                      for (; Hx.length;) {
-                        const xx = Hx.pop();
-                        Ex.has(xx) || (Ex.add(xx), nx.childNodes(xx).forEach((xx => Hx.push(xx))))
+                  if (vg(pp.target, this.blockClass, this.blockSelector, !0)) return;
+                  if ("TEXTAREA" === pp.target.tagName) return void this.genTextAreaValueMutation(pp.target);
+                  pp.addedNodes.forEach((op => this.genAdds(op, pp.target))), pp.removedNodes.forEach((op => {
+                    const gp = this.mirror.getId(op),
+                      Zp = Do(pp.target) ? this.mirror.getId(sp.host(pp.target)) : this.mirror.getId(pp.target);
+                    vg(pp.target, this.blockClass, this.blockSelector, !1) || Sg(op, this.mirror, this.slimDOMOptions) || ! function(pp, op) {
+                      return -1 !== op.getId(pp)
+                    }(op, this.mirror) || (this.addedSet.has(op) ? (cg(this.addedSet, op), this.droppedSet.add(op)) : this.addedSet.has(pp.target) && -1 === gp || Rg(pp.target, this.mirror) || (this.movedSet.has(op) && this.movedMap[mg(gp, Zp)] ? cg(this.movedSet, op) : (this.removes.push({
+                      parentId: Zp,
+                      id: gp,
+                      isShadow: !(!Do(pp.target) || !ao(pp.target)) || void 0
+                    }), function(pp, op) {
+                      const gp = [pp];
+                      for (; gp.length;) {
+                        const pp = gp.pop();
+                        op.has(pp) || (op.add(pp), sp.childNodes(pp).forEach((pp => gp.push(pp))))
                       }
-                    }(Ex, this.removesSubTreeCache))), this.mapRemoves.add(Ex))
+                    }(op, this.removesSubTreeCache))), this.mapRemoves.add(op))
                   }))
               }
-            })), rE(this, "genAdds", ((xx, Ex) => {
-              if (!this.processedNodeManager.inOtherBuffer(xx, this)) {
-                if (this.addedSet.has(xx)) return this.addedSet.delete(xx), void this.addedSet.add(xx);
-                if (!this.movedSet.has(xx)) {
-                  if (this.mirror.hasNode(xx)) {
-                    if (GH(xx, this.mirror, this.slimDOMOptions)) return;
-                    this.movedSet.add(xx);
-                    let Hx = null;
-                    Ex && this.mirror.hasNode(Ex) && (Hx = this.mirror.getId(Ex)), Hx && -1 !== Hx && (this.movedMap[XH(this.mirror.getId(xx), Hx)] = !0)
-                  } else this.addedSet.add(xx), this.droppedSet.delete(xx);
-                  if (!dH(xx, this.blockClass, this.blockSelector, !1)) {
-                    if (xx.nodeType === xx.TEXT_NODE) return;
-                    const Ex = nx.childNodes(xx);
-                    for (let xx = 0, Hx = Ex.length; Hx > xx; xx++) {
-                      const Hx = Ex[xx];
-                      Hx && this.genAdds(Hx)
+            })), zo(this, "genAdds", ((pp, op) => {
+              if (!this.processedNodeManager.inOtherBuffer(pp, this)) {
+                if (this.addedSet.has(pp)) return this.addedSet.delete(pp), void this.addedSet.add(pp);
+                if (!this.movedSet.has(pp)) {
+                  if (this.mirror.hasNode(pp)) {
+                    if (Sg(pp, this.mirror, this.slimDOMOptions)) return;
+                    this.movedSet.add(pp);
+                    let gp = null;
+                    op && this.mirror.hasNode(op) && (gp = this.mirror.getId(op)), gp && -1 !== gp && (this.movedMap[mg(this.mirror.getId(pp), gp)] = !0)
+                  } else this.addedSet.add(pp), this.droppedSet.delete(pp);
+                  if (!vg(pp, this.blockClass, this.blockSelector, !1)) {
+                    if (pp.nodeType === pp.TEXT_NODE) return;
+                    const op = sp.childNodes(pp);
+                    for (let pp = 0, gp = op.length; gp > pp; pp++) {
+                      const gp = op[pp];
+                      gp && this.genAdds(gp)
                     }
-                    if (AH(xx)) {
-                      const Ex = nx.childNodes(nx.shadowRoot(xx));
-                      for (let Hx = 0, Kx = Ex.length; Kx > Hx; Hx++) {
-                        const Kx = Ex[Hx];
-                        Kx && (this.processedNodeManager.add(Kx, this), this.genAdds(Kx, xx))
+                    if (sg(pp)) {
+                      const op = sp.childNodes(sp.shadowRoot(pp));
+                      for (let gp = 0, Zp = op.length; Zp > gp; gp++) {
+                        const Zp = op[gp];
+                        Zp && (this.processedNodeManager.add(Zp, this), this.genAdds(Zp, pp))
                       }
                     }
                   }
@@ -1922,9 +1922,9 @@ export const modules = {
               }
             }))
           }
-          init(xx) {
-            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Ex => {
-              this[Ex] = xx[Ex]
+          init(pp) {
+            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((op => {
+              this[op] = pp[op]
             })), this.canvasManager.acquire()
           }
           freeze() {
@@ -1952,79 +1952,79 @@ export const modules = {
             return this.doc
           }
           destroy() {
-            for (const xx of this.mapRemoves) this.mapRemoves.delete(xx), this.mirror.removeNodeFromMap(xx)
+            for (const pp of this.mapRemoves) this.mapRemoves.delete(pp), this.mirror.removeNodeFromMap(pp)
           }
-          isBlockedAtEmission(xx) {
-            const Ex = this.blockClass,
-              Hx = Ex && "string" != typeof Ex && (Ex.global || Ex.sticky) ? new RegExp(Ex) : null;
-            for (; xx;) {
-              if (Hx && (Hx.lastIndex = 0), dH(xx, Hx || Ex, this.blockSelector, !0)) return !0;
-              const Kx = "getRootNode" in xx ? nx.getRootNode(xx) : null;
-              xx = (null == Kx ? void 0 : Kx.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? nx.host(Kx) : null
+          isBlockedAtEmission(pp) {
+            const op = this.blockClass,
+              gp = op && "string" != typeof op && (op.global || op.sticky) ? new RegExp(op) : null;
+            for (; pp;) {
+              if (gp && (gp.lastIndex = 0), vg(pp, gp || op, this.blockSelector, !0)) return !0;
+              const Zp = "getRootNode" in pp ? sp.getRootNode(pp) : null;
+              pp = (null == Zp ? void 0 : Zp.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? sp.host(Zp) : null
             }
             return !1
           }
         };
 
-      function gH(xx, Ex) {
-        const Hx = [Ex];
-        for (; Hx.length;) {
-          const Ex = Hx.pop();
-          if (xx.delete(Ex), Ex.nodeType === Ex.TEXT_NODE) continue;
-          const Kx = nx.childNodes(Ex);
-          for (let xx = 0, rx = Kx.length; rx > xx; xx++) {
-            const Ex = Kx[xx];
-            Ex && Hx.push(Ex)
+      function cg(pp, op) {
+        const gp = [op];
+        for (; gp.length;) {
+          const op = gp.pop();
+          if (pp.delete(op), op.nodeType === op.TEXT_NODE) continue;
+          const Zp = sp.childNodes(op);
+          for (let pp = 0, Tp = Zp.length; Tp > pp; pp++) {
+            const op = Zp[pp];
+            op && gp.push(op)
           }
         }
       }
 
-      function VH(xx, Ex, Hx) {
-        return 0 !== xx.size && function(xx, Ex) {
-          const Hx = nx.parentNode(Ex);
-          return !!Hx && xx.has(Hx)
-        }(xx, Ex)
+      function Gg(pp, op, gp) {
+        return 0 !== pp.size && function(pp, op) {
+          const gp = sp.parentNode(op);
+          return !!gp && pp.has(gp)
+        }(pp, op)
       }
 
-      function IH(xx, Ex) {
-        if (0 === xx.size) return !1;
-        let Hx = nx.parentNode(Ex);
-        for (; Hx;) {
-          if (xx.has(Hx)) return !0;
-          Hx = nx.parentNode(Hx)
+      function wg(pp, op) {
+        if (0 === pp.size) return !1;
+        let gp = sp.parentNode(op);
+        for (; gp;) {
+          if (pp.has(gp)) return !0;
+          gp = sp.parentNode(gp)
         }
         return !1
       }
-      var lH = function(xx) {
-          let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
-          return DH ? function() {
+      var Pg = function(pp) {
+          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
+          return ng ? function() {
             try {
-              return xx(...arguments)
-            } catch (xx) {
-              if (DH && !0 === DH(xx, Ex)) return;
-              throw xx
+              return pp(...arguments)
+            } catch (pp) {
+              if (ng && !0 === ng(pp, op)) return;
+              throw pp
             }
-          } : xx
+          } : pp
         },
-        yH = [];
+        Hg = [];
 
-      function UH(xx) {
+      function ug(pp) {
         try {
-          if ("composedPath" in xx) {
-            const Ex = xx.composedPath();
-            if (Ex.length) return Ex[0]
-          } else if ("path" in xx && xx.path.length) return xx.path[0]
-        } catch (xx) {}
-        return xx && xx.target
+          if ("composedPath" in pp) {
+            const op = pp.composedPath();
+            if (op.length) return op[0]
+          } else if ("path" in pp && pp.path.length) return pp.path[0]
+        } catch (pp) {}
+        return pp && pp.target
       }
 
-      function kH(xx, Ex) {
-        const Hx = new qH;
-        let Kx;
-        Hx.init(xx);
+      function Yg(pp, op) {
+        const gp = new Wg;
+        let Zp;
+        gp.init(pp);
         try {
-          Kx = new(bx())(lH(Hx.processMutations.bind(Hx)));
-          const rx = {
+          Zp = new(Ap())(Pg(gp.processMutations.bind(gp)));
+          const Tp = {
             attributes: !0,
             attributeOldValue: !0,
             characterData: !0,
@@ -2032,979 +2032,979 @@ export const modules = {
             childList: !0,
             subtree: !0
           };
-          return xx.attributeFilter && xx.attributeFilter.length > 0 && (rx.attributeFilter = xx.attributeFilter), Kx.observe(Ex, rx), yH.push(Hx), {
-            observer: Kx,
-            buffer: Hx
+          return pp.attributeFilter && pp.attributeFilter.length > 0 && (Tp.attributeFilter = pp.attributeFilter), Zp.observe(op, Tp), Hg.push(gp), {
+            observer: Zp,
+            buffer: gp
           }
-        } catch (xx) {
+        } catch (pp) {
           try {
-            null == Kx || Kx.disconnect(), Hx.destroy(), Hx.reset()
-          } catch (xx) {}
-          throw xx
+            null == Zp || Zp.disconnect(), gp.destroy(), gp.reset()
+          } catch (pp) {}
+          throw pp
         }
       }
 
-      function MH(xx) {
+      function xg(pp) {
         let {
-          scrollCb: Ex,
-          doc: Hx,
-          mirror: Kx,
-          blockClass: rx,
-          blockSelector: vx,
-          sampling: Bx
-        } = xx;
-        const ox = new Map,
-          fx = xx => {
-            const Bx = UH(xx);
-            if (!Bx || dH(Bx, rx, vx, !0)) return;
-            const fx = Kx.getId(Bx);
-            let cx, Tx;
-            if (Bx === Hx && Hx.defaultView) {
-              const xx = ZH(Hx.defaultView);
-              cx = xx.left, Tx = xx.top
-            } else cx = Bx.scrollLeft, Tx = Bx.scrollTop;
-            const px = `${cx},${Tx}`;
-            ox.get(fx) !== px && (ox.set(fx, px), Ex({
-              id: fx,
-              x: cx,
-              y: Tx
+          scrollCb: op,
+          doc: gp,
+          mirror: Zp,
+          blockClass: Tp,
+          blockSelector: zp,
+          sampling: Op
+        } = pp;
+        const Dp = new Map,
+          ap = pp => {
+            const Op = ug(pp);
+            if (!Op || vg(Op, Tp, zp, !0)) return;
+            const ap = Zp.getId(Op);
+            let Bp, Ip;
+            if (Op === gp && gp.defaultView) {
+              const pp = Ug(gp.defaultView);
+              Bp = pp.left, Ip = pp.top
+            } else Bp = Op.scrollLeft, Ip = Op.scrollTop;
+            const lp = `${Bp},${Ip}`;
+            Dp.get(ap) !== lp && (Dp.set(ap, lp), op({
+              id: ap,
+              x: Bp,
+              y: Ip
             }))
           },
-          cx = [vH("scroll", lH(pH(lH((xx => fx(xx))), Bx.scroll || 100)), Hx)];
-        return "onscrollend" in Hx && cx.push(vH("scrollend", lH(fx), Hx)), () => cx.forEach((xx => xx()))
+          Bp = [ag("scroll", Pg(qg(Pg((pp => ap(pp))), Op.scroll || 100)), gp)];
+        return "onscrollend" in gp && Bp.push(ag("scrollend", Pg(ap), gp)), () => Bp.forEach((pp => pp()))
       }
 
-      function JH(xx, Ex) {
-        for (let Hx = yH.length - 1; Hx >= 0; Hx--) {
-          const Kx = yH[Hx];
-          if (!Kx) continue;
-          let rx = Kx.bufferBelongsToIframe(xx);
-          !rx && Ex && Ex.has(Kx.bufferDoc()) && (rx = !0), rx && (Kx.reset(), yH.splice(Hx, 1))
+      function Qg(pp, op) {
+        for (let gp = Hg.length - 1; gp >= 0; gp--) {
+          const Zp = Hg[gp];
+          if (!Zp) continue;
+          let Tp = Zp.bufferBelongsToIframe(pp);
+          !Tp && op && op.has(Zp.bufferDoc()) && (Tp = !0), Tp && (Zp.reset(), Hg.splice(gp, 1))
         }
       }
-      var eH = ["INPUT", "TEXTAREA", "SELECT"],
-        mH = new WeakMap;
+      var Eg = ["INPUT", "TEXTAREA", "SELECT"],
+        hg = new WeakMap;
 
-      function LH(xx) {
-        return function xx(Ex, Hx) {
-          if (NH("CSSGroupingRule") && Ex.parentRule instanceof CSSGroupingRule || NH("CSSMediaRule") && Ex.parentRule instanceof CSSMediaRule || NH("CSSSupportsRule") && Ex.parentRule instanceof CSSSupportsRule || NH("CSSConditionRule") && Ex.parentRule instanceof CSSConditionRule) {
-            const Kx = Array.from(Ex.parentRule.cssRules).indexOf(Ex);
-            return Hx.unshift(Kx), xx(Ex.parentRule, Hx)
+      function tg(pp) {
+        return function pp(op, gp) {
+          if (pZ("CSSGroupingRule") && op.parentRule instanceof CSSGroupingRule || pZ("CSSMediaRule") && op.parentRule instanceof CSSMediaRule || pZ("CSSSupportsRule") && op.parentRule instanceof CSSSupportsRule || pZ("CSSConditionRule") && op.parentRule instanceof CSSConditionRule) {
+            const Zp = Array.from(op.parentRule.cssRules).indexOf(op);
+            return gp.unshift(Zp), pp(op.parentRule, gp)
           }
-          if (Ex.parentStyleSheet) {
-            const xx = Array.from(Ex.parentStyleSheet.cssRules).indexOf(Ex);
-            Hx.unshift(xx)
+          if (op.parentStyleSheet) {
+            const pp = Array.from(op.parentStyleSheet.cssRules).indexOf(op);
+            gp.unshift(pp)
           }
-          return Hx
-        }(xx, [])
+          return gp
+        }(pp, [])
       }
 
-      function OH(xx, Ex, Hx) {
-        let Kx, rx;
-        return xx ? (xx.ownerNode ? Kx = Ex.getId(xx.ownerNode) : rx = Hx.getId(xx), {
-          styleId: rx,
-          id: Kx
+      function eg(pp, op, gp) {
+        let Zp, Tp;
+        return pp ? (pp.ownerNode ? Zp = op.getId(pp.ownerNode) : Tp = gp.getId(pp), {
+          styleId: Tp,
+          id: Zp
         }) : {}
       }
 
-      function WH(xx, Ex) {
+      function fg(pp, op) {
         let {
-          mirror: Hx,
-          stylesheetManager: Kx
-        } = xx;
-        var rx, vx;
-        let Bx = null;
-        Bx = Hx.getId("#document" === Ex.nodeName ? Ex : nx.host(Ex));
-        const ox = "#document" === Ex.nodeName ? null === (rx = Ex.defaultView) || void 0 === rx ? void 0 : rx.Document : null === (vx = Ex.ownerDocument) || void 0 === vx || null === (vx = vx.defaultView) || void 0 === vx ? void 0 : vx.ShadowRoot,
-          fx = (null == ox ? void 0 : ox.prototype) ? Object.getOwnPropertyDescriptor(null == ox ? void 0 : ox.prototype, "adoptedStyleSheets") : void 0;
-        return null !== Bx && -1 !== Bx && ox && fx ? (Object.defineProperty(Ex, "adoptedStyleSheets", {
-          configurable: fx.configurable,
-          enumerable: fx.enumerable,
+          mirror: gp,
+          stylesheetManager: Zp
+        } = pp;
+        var Tp, zp;
+        let Op = null;
+        Op = gp.getId("#document" === op.nodeName ? op : sp.host(op));
+        const Dp = "#document" === op.nodeName ? null === (Tp = op.defaultView) || void 0 === Tp ? void 0 : Tp.Document : null === (zp = op.ownerDocument) || void 0 === zp || null === (zp = zp.defaultView) || void 0 === zp ? void 0 : zp.ShadowRoot,
+          ap = (null == Dp ? void 0 : Dp.prototype) ? Object.getOwnPropertyDescriptor(null == Dp ? void 0 : Dp.prototype, "adoptedStyleSheets") : void 0;
+        return null !== Op && -1 !== Op && Dp && ap ? (Object.defineProperty(op, "adoptedStyleSheets", {
+          configurable: ap.configurable,
+          enumerable: ap.enumerable,
           get() {
-            var xx;
-            return null === (xx = fx.get) || void 0 === xx ? void 0 : xx.call(this)
+            var pp;
+            return null === (pp = ap.get) || void 0 === pp ? void 0 : pp.call(this)
           },
-          set(xx) {
-            let Ex;
+          set(pp) {
+            let op;
             try {
-              var Hx;
-              Ex = null === (Hx = fx.set) || void 0 === Hx ? void 0 : Hx.call(this, xx)
-            } catch (xx) {
-              if (xx && "object" == typeof xx && "NotAllowedError" === xx.name) return;
-              throw xx
+              var gp;
+              op = null === (gp = ap.set) || void 0 === gp ? void 0 : gp.call(this, pp)
+            } catch (pp) {
+              if (pp && "object" == typeof pp && "NotAllowedError" === pp.name) return;
+              throw pp
             }
-            if (null !== Bx && -1 !== Bx) try {
-              Kx.adoptStyleSheets(xx, Bx)
-            } catch (xx) {}
-            return Ex
+            if (null !== Op && -1 !== Op) try {
+              Zp.adoptStyleSheets(pp, Op)
+            } catch (pp) {}
+            return op
           }
-        }), lH((() => {
-          Object.defineProperty(Ex, "adoptedStyleSheets", {
-            configurable: fx.configurable,
-            enumerable: fx.enumerable,
-            get: fx.get,
-            set: fx.set
+        }), Pg((() => {
+          Object.defineProperty(op, "adoptedStyleSheets", {
+            configurable: ap.configurable,
+            enumerable: ap.enumerable,
+            get: ap.get,
+            set: ap.set
           })
         }))) : () => {}
       }
-      var iH = new Set;
+      var Kg = new Set;
 
-      function zH(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Hx = xx.doc.defaultView;
-        if (!Hx) return () => {};
-        let rx, vx;
-        ! function(xx, Ex) {
+      function Ng(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const gp = pp.doc.defaultView;
+        if (!gp) return () => {};
+        let Tp, zp;
+        ! function(pp, op) {
           const {
-            mutationCb: Hx,
-            mousemoveCb: Kx,
-            mouseInteractionCb: rx,
-            scrollCb: vx,
-            viewportResizeCb: Bx,
-            inputCb: ox,
-            mediaInteractionCb: fx,
-            styleSheetRuleCb: cx,
-            styleDeclarationCb: Tx,
-            canvasMutationCb: px,
-            fontCb: hx,
-            selectionCb: Px,
-            customElementCb: Zx
-          } = xx;
-          xx.mutationCb = function() {
-            Ex.mutation && Ex.mutation(...arguments), Hx(...arguments)
-          }, xx.mousemoveCb = function() {
-            Ex.mousemove && Ex.mousemove(...arguments), Kx(...arguments)
-          }, xx.mouseInteractionCb = function() {
-            Ex.mouseInteraction && Ex.mouseInteraction(...arguments), rx(...arguments)
-          }, xx.scrollCb = function() {
-            Ex.scroll && Ex.scroll(...arguments), vx(...arguments)
-          }, xx.viewportResizeCb = function() {
-            Ex.viewportResize && Ex.viewportResize(...arguments), Bx(...arguments)
-          }, xx.inputCb = function() {
-            Ex.input && Ex.input(...arguments), ox(...arguments)
-          }, xx.mediaInteractionCb = function() {
-            Ex.mediaInteaction && Ex.mediaInteaction(...arguments), fx(...arguments)
-          }, xx.styleSheetRuleCb = function() {
-            Ex.styleSheetRule && Ex.styleSheetRule(...arguments), cx(...arguments)
-          }, xx.styleDeclarationCb = function() {
-            Ex.styleDeclaration && Ex.styleDeclaration(...arguments), Tx(...arguments)
-          }, xx.canvasMutationCb = function() {
-            Ex.canvasMutation && Ex.canvasMutation(...arguments), px(...arguments)
-          }, xx.fontCb = function() {
-            Ex.font && Ex.font(...arguments), hx(...arguments)
-          }, xx.selectionCb = function() {
-            Ex.selection && Ex.selection(...arguments), Px(...arguments)
-          }, xx.customElementCb = function() {
-            Ex.customElement && Ex.customElement(...arguments), Zx(...arguments)
+            mutationCb: gp,
+            mousemoveCb: Zp,
+            mouseInteractionCb: Tp,
+            scrollCb: zp,
+            viewportResizeCb: Op,
+            inputCb: Dp,
+            mediaInteractionCb: ap,
+            styleSheetRuleCb: Bp,
+            styleDeclarationCb: Ip,
+            canvasMutationCb: lp,
+            fontCb: bp,
+            selectionCb: jp,
+            customElementCb: qp
+          } = pp;
+          pp.mutationCb = function() {
+            op.mutation && op.mutation(...arguments), gp(...arguments)
+          }, pp.mousemoveCb = function() {
+            op.mousemove && op.mousemove(...arguments), Zp(...arguments)
+          }, pp.mouseInteractionCb = function() {
+            op.mouseInteraction && op.mouseInteraction(...arguments), Tp(...arguments)
+          }, pp.scrollCb = function() {
+            op.scroll && op.scroll(...arguments), zp(...arguments)
+          }, pp.viewportResizeCb = function() {
+            op.viewportResize && op.viewportResize(...arguments), Op(...arguments)
+          }, pp.inputCb = function() {
+            op.input && op.input(...arguments), Dp(...arguments)
+          }, pp.mediaInteractionCb = function() {
+            op.mediaInteaction && op.mediaInteaction(...arguments), ap(...arguments)
+          }, pp.styleSheetRuleCb = function() {
+            op.styleSheetRule && op.styleSheetRule(...arguments), Bp(...arguments)
+          }, pp.styleDeclarationCb = function() {
+            op.styleDeclaration && op.styleDeclaration(...arguments), Ip(...arguments)
+          }, pp.canvasMutationCb = function() {
+            op.canvasMutation && op.canvasMutation(...arguments), lp(...arguments)
+          }, pp.fontCb = function() {
+            op.font && op.font(...arguments), bp(...arguments)
+          }, pp.selectionCb = function() {
+            op.selection && op.selection(...arguments), jp(...arguments)
+          }, pp.customElementCb = function() {
+            op.customElement && op.customElement(...arguments), qp(...arguments)
           }
-        }(xx, Ex);
-        const Bx = [],
-          ox = lH((() => {
+        }(pp, op);
+        const Op = [],
+          Dp = Pg((() => {
             try {
-              if (vx) try {
-                vx.destroy(), vx.reset()
+              if (zp) try {
+                zp.destroy(), zp.reset()
               } finally {
-                const xx = yH.indexOf(vx); - 1 !== xx && yH.splice(xx, 1)
+                const pp = Hg.indexOf(zp); - 1 !== pp && Hg.splice(pp, 1)
               }
-              xx.shadowDomManager.resetForDoc(xx.doc), null == rx || rx.disconnect()
+              pp.shadowDomManager.resetForDoc(pp.doc), null == Tp || Tp.disconnect()
             } finally {
-              fH(Bx)
+              lg(Op)
             }
           })),
-          px = (xx, Ex) => {
-            const Hx = lH((() => {
+          lp = (pp, op) => {
+            const gp = Pg((() => {
               try {
-                return Ex()
-              } catch (Ex) {
-                throw iH.add(xx), Ex
+                return op()
+              } catch (op) {
+                throw Kg.add(pp), op
               }
             }))();
-            "function" == typeof Hx && Bx.push(Hx)
+            "function" == typeof gp && Op.push(gp)
           };
         try {
-          if (xx.recordDOM && px("mutation", (() => {
-              const Ex = kH(xx, xx.doc);
-              rx = Ex.observer, vx = Ex.buffer
-            })), px("move", (() => function(xx) {
+          if (pp.recordDOM && lp("mutation", (() => {
+              const op = Yg(pp, pp.doc);
+              Tp = op.observer, zp = op.buffer
+            })), lp("move", (() => function(pp) {
               let {
-                mousemoveCb: Ex,
-                sampling: Hx,
-                doc: Kx,
-                mirror: rx
-              } = xx;
-              if (!1 === Hx.mousemove) return () => {};
-              const vx = "number" == typeof Hx.mousemove ? Hx.mousemove : 50,
-                Bx = "number" == typeof Hx.mousemoveCallback ? Hx.mousemoveCallback : 500;
-              let ox, cx = [];
-              const Tx = pH(lH((xx => {
-                  const Hx = Date.now() - ox;
-                  Ex(cx.map((xx => (xx.timeOffset -= Hx, xx))), xx), cx = [], ox = null
-                })), Bx),
-                px = lH(pH(lH((xx => {
-                  const Ex = UH(xx),
+                mousemoveCb: op,
+                sampling: gp,
+                doc: Zp,
+                mirror: Tp
+              } = pp;
+              if (!1 === gp.mousemove) return () => {};
+              const zp = "number" == typeof gp.mousemove ? gp.mousemove : 50,
+                Op = "number" == typeof gp.mousemoveCallback ? gp.mousemoveCallback : 500;
+              let Dp, Bp = [];
+              const Ip = qg(Pg((pp => {
+                  const gp = Date.now() - Dp;
+                  op(Bp.map((pp => (pp.timeOffset -= gp, pp))), pp), Bp = [], Dp = null
+                })), Op),
+                lp = Pg(qg(Pg((pp => {
+                  const op = ug(pp),
                     {
-                      clientX: Hx,
-                      clientY: Kx
-                    } = aH(xx) ? xx.changedTouches[0] : xx;
-                  ox || (ox = PH()), cx.push({
-                    x: Hx,
-                    y: Kx,
-                    id: rx.getId(Ex),
-                    timeOffset: PH() - ox
-                  }), Tx("undefined" != typeof DragEvent && xx instanceof DragEvent ? fx.Drag : xx instanceof MouseEvent ? fx.MouseMove : fx.TouchMove)
-                })), vx, {
+                      clientX: gp,
+                      clientY: Zp
+                    } = Fg(pp) ? pp.changedTouches[0] : pp;
+                  Dp || (Dp = ig()), Bp.push({
+                    x: gp,
+                    y: Zp,
+                    id: Tp.getId(op),
+                    timeOffset: ig() - Dp
+                  }), Ip("undefined" != typeof DragEvent && pp instanceof DragEvent ? ap.Drag : pp instanceof MouseEvent ? ap.MouseMove : ap.TouchMove)
+                })), zp, {
                   trailing: !1
                 })),
-                hx = [vH("mousemove", px, Kx), vH("touchmove", px, Kx), vH("drag", px, Kx)];
-              return lH((() => {
-                hx.forEach((xx => xx()))
+                bp = [ag("mousemove", lp, Zp), ag("touchmove", lp, Zp), ag("drag", lp, Zp)];
+              return Pg((() => {
+                bp.forEach((pp => pp()))
               }))
-            }(xx))), px("mouseInteraction", (() => function(xx) {
+            }(pp))), lp("mouseInteraction", (() => function(pp) {
               let {
-                mouseInteractionCb: Ex,
-                doc: Hx,
-                mirror: rx,
-                blockClass: vx,
-                blockSelector: Bx,
-                sampling: ox
-              } = xx;
-              if (!1 === ox.mouseInteraction) return () => {};
-              const fx = !0 === ox.mouseInteraction || void 0 === ox.mouseInteraction ? {} : ox.mouseInteraction,
-                px = [];
-              let hx = null;
-              return Object.keys(cx).filter((xx => Number.isNaN(Number(xx)) && !xx.endsWith("_Departed") && !1 !== fx[xx])).forEach((xx => {
-                let ox = uE(xx);
-                const fx = (xx => Hx => {
-                  const ox = UH(Hx);
-                  if (dH(ox, vx, Bx, !0)) return;
-                  let fx = null,
-                    px = xx;
-                  if ("pointerType" in Hx) {
-                    switch (Hx.pointerType) {
+                mouseInteractionCb: op,
+                doc: gp,
+                mirror: Tp,
+                blockClass: zp,
+                blockSelector: Op,
+                sampling: Dp
+              } = pp;
+              if (!1 === Dp.mouseInteraction) return () => {};
+              const ap = !0 === Dp.mouseInteraction || void 0 === Dp.mouseInteraction ? {} : Dp.mouseInteraction,
+                lp = [];
+              let bp = null;
+              return Object.keys(Bp).filter((pp => Number.isNaN(Number(pp)) && !pp.endsWith("_Departed") && !1 !== ap[pp])).forEach((pp => {
+                let Dp = Ro(pp);
+                const ap = (pp => gp => {
+                  const Dp = ug(gp);
+                  if (vg(Dp, zp, Op, !0)) return;
+                  let ap = null,
+                    lp = pp;
+                  if ("pointerType" in gp) {
+                    switch (gp.pointerType) {
                       case "mouse":
-                        fx = Tx.Mouse;
+                        ap = Ip.Mouse;
                         break;
                       case "touch":
-                        fx = Tx.Touch;
+                        ap = Ip.Touch;
                         break;
                       case "pen":
-                        fx = Tx.Pen
+                        ap = Ip.Pen
                     }
-                    fx === Tx.Touch && (cx[xx] === cx.MouseDown ? px = "TouchStart" : cx[xx] === cx.MouseUp && (px = "TouchEnd"))
-                  } else aH(Hx) && (fx = Tx.Touch);
-                  null !== fx ? (hx = fx, (px.startsWith("Touch") && fx === Tx.Touch || px.startsWith("Mouse") && fx === Tx.Mouse) && (fx = null)) : cx[xx] === cx.Click && (fx = hx, hx = null);
-                  const Px = aH(Hx) ? Hx.changedTouches[0] : Hx;
-                  if (!Px) return;
-                  const Zx = rx.getId(ox),
+                    ap === Ip.Touch && (Bp[pp] === Bp.MouseDown ? lp = "TouchStart" : Bp[pp] === Bp.MouseUp && (lp = "TouchEnd"))
+                  } else Fg(gp) && (ap = Ip.Touch);
+                  null !== ap ? (bp = ap, (lp.startsWith("Touch") && ap === Ip.Touch || lp.startsWith("Mouse") && ap === Ip.Mouse) && (ap = null)) : Bp[pp] === Bp.Click && (ap = bp, bp = null);
+                  const jp = Fg(gp) ? gp.changedTouches[0] : gp;
+                  if (!jp) return;
+                  const qp = Tp.getId(Dp),
                     {
-                      clientX: jx,
-                      clientY: Yx
-                    } = Px;
-                  lH(Ex)(Kx({
-                    type: cx[px],
-                    id: Zx,
-                    x: jx,
-                    y: Yx
-                  }, null !== fx && {
-                    pointerType: fx
+                      clientX: Cp,
+                      clientY: ip
+                    } = jp;
+                  Pg(op)(Zp({
+                    type: Bp[lp],
+                    id: qp,
+                    x: Cp,
+                    y: ip
+                  }, null !== ap && {
+                    pointerType: ap
                   }))
-                })(xx);
-                if (window.PointerEvent) switch (cx[xx]) {
-                  case cx.MouseDown:
-                  case cx.MouseUp:
-                    ox = ox.replace("mouse", "pointer");
+                })(pp);
+                if (window.PointerEvent) switch (Bp[pp]) {
+                  case Bp.MouseDown:
+                  case Bp.MouseUp:
+                    Dp = Dp.replace("mouse", "pointer");
                     break;
-                  case cx.TouchStart:
-                  case cx.TouchEnd:
+                  case Bp.TouchStart:
+                  case Bp.TouchEnd:
                     return
                 }
-                px.push(vH(ox, fx, Hx))
-              })), lH((() => {
-                px.forEach((xx => xx()))
+                lp.push(ag(Dp, ap, gp))
+              })), Pg((() => {
+                lp.forEach((pp => pp()))
               }))
-            }(xx))), px("scroll", (() => MH(xx))), px("viewportResize", (() => function(xx, Ex) {
+            }(pp))), lp("scroll", (() => xg(pp))), lp("viewportResize", (() => function(pp, op) {
               let {
-                viewportResizeCb: Hx
-              } = xx, {
-                win: Kx
-              } = Ex, rx = -1, vx = -1;
-              return vH("resize", lH(pH(lH((() => {
-                const xx = jH(),
-                  Ex = YH();
-                rx === xx && vx === Ex || (Hx({
-                  width: Number(Ex),
-                  height: Number(xx)
-                }), rx = xx, vx = Ex)
-              })), 200)), Kx)
-            }(xx, {
-              win: Hx
-            }))), px("input", (() => function(xx) {
+                viewportResizeCb: gp
+              } = pp, {
+                win: Zp
+              } = op, Tp = -1, zp = -1;
+              return ag("resize", Pg(qg(Pg((() => {
+                const pp = rg(),
+                  op = dg();
+                Tp === pp && zp === op || (gp({
+                  width: Number(op),
+                  height: Number(pp)
+                }), Tp = pp, zp = op)
+              })), 200)), Zp)
+            }(pp, {
+              win: gp
+            }))), lp("input", (() => function(pp) {
               let {
-                inputCb: Ex,
-                doc: Hx,
-                mirror: rx,
-                blockClass: vx,
-                blockSelector: Bx,
-                ignoreClass: ox,
-                ignoreSelector: fx,
-                maskInputOptions: cx,
-                maskInputFn: Tx,
-                sampling: px,
-                userTriggeredOnInput: hx
-              } = xx;
+                inputCb: op,
+                doc: gp,
+                mirror: Tp,
+                blockClass: zp,
+                blockSelector: Op,
+                ignoreClass: Dp,
+                ignoreSelector: ap,
+                maskInputOptions: Bp,
+                maskInputFn: Ip,
+                sampling: lp,
+                userTriggeredOnInput: bp
+              } = pp;
 
-              function Px(xx) {
-                let Ex = UH(xx);
-                const Kx = xx.isTrusted,
-                  rx = Hx.defaultView;
-                if (Ex && rx && !(Ex instanceof rx.HTMLElement)) return;
-                const px = Ex && Ex.tagName;
-                if (Ex && "OPTION" === px && (Ex = nx.parentElement(Ex)), !Ex || !px || 0 > eH.indexOf(px) || dH(Ex, vx, Bx, !0)) return;
-                if (Ex.classList.contains(ox) || fx && Ex.matches(fx)) return;
-                let Px = Ex.value,
-                  jx = !1;
-                const Yx = AE(Ex) || "";
-                "radio" === Yx || "checkbox" === Yx ? jx = Ex.checked : (cx[px.toLowerCase()] || cx[Yx]) && (Px = GE({
-                  element: Ex,
-                  maskInputOptions: cx,
-                  tagName: px,
-                  type: Yx,
-                  value: Px,
-                  maskInputFn: Tx
-                })), Zx(Ex, hx ? {
-                  text: Px,
-                  isChecked: jx,
-                  userTriggered: Kx
+              function jp(pp) {
+                let op = ug(pp);
+                const Zp = pp.isTrusted,
+                  Tp = gp.defaultView;
+                if (op && Tp && !(op instanceof Tp.HTMLElement)) return;
+                const lp = op && op.tagName;
+                if (op && "OPTION" === lp && (op = sp.parentElement(op)), !op || !lp || 0 > Eg.indexOf(lp) || vg(op, zp, Op, !0)) return;
+                if (op.classList.contains(Dp) || ap && op.matches(ap)) return;
+                let jp = op.value,
+                  Cp = !1;
+                const ip = so(op) || "";
+                "radio" === ip || "checkbox" === ip ? Cp = op.checked : (Bp[lp.toLowerCase()] || Bp[ip]) && (jp = So({
+                  element: op,
+                  maskInputOptions: Bp,
+                  tagName: lp,
+                  type: ip,
+                  value: jp,
+                  maskInputFn: Ip
+                })), qp(op, bp ? {
+                  text: jp,
+                  isChecked: Cp,
+                  userTriggered: Zp
                 } : {
-                  text: Px,
-                  isChecked: jx
+                  text: jp,
+                  isChecked: Cp
                 });
-                const Sx = Ex.name;
-                "radio" === Yx && Sx && jx && Hx.querySelectorAll(`input[type="radio"][name="${Sx}"]`).forEach((xx => {
-                  if (xx !== Ex) {
-                    const Ex = xx.value;
-                    Zx(xx, hx ? {
-                      text: Ex,
-                      isChecked: !jx,
+                const Up = op.name;
+                "radio" === ip && Up && Cp && gp.querySelectorAll(`input[type="radio"][name="${Up}"]`).forEach((pp => {
+                  if (pp !== op) {
+                    const op = pp.value;
+                    qp(pp, bp ? {
+                      text: op,
+                      isChecked: !Cp,
                       userTriggered: !1
                     } : {
-                      text: Ex,
-                      isChecked: !jx
+                      text: op,
+                      isChecked: !Cp
                     })
                   }
                 }))
               }
 
-              function Zx(xx, Hx) {
-                const vx = mH.get(xx);
-                if (!vx || vx.text !== Hx.text || vx.isChecked !== Hx.isChecked) {
-                  mH.set(xx, Hx);
-                  const vx = rx.getId(xx);
-                  lH(Ex)(Kx(Kx({}, Hx), {}, {
-                    id: vx
+              function qp(pp, gp) {
+                const zp = hg.get(pp);
+                if (!zp || zp.text !== gp.text || zp.isChecked !== gp.isChecked) {
+                  hg.set(pp, gp);
+                  const zp = Tp.getId(pp);
+                  Pg(op)(Zp(Zp({}, gp), {}, {
+                    id: zp
                   }))
                 }
               }
-              const jx = ("last" === px.input ? ["change"] : ["input", "change"]).map((xx => vH(xx, lH(Px), Hx))),
-                Yx = Hx.defaultView;
-              if (!Yx) return () => {
-                jx.forEach((xx => xx()))
+              const Cp = ("last" === lp.input ? ["change"] : ["input", "change"]).map((pp => ag(pp, Pg(jp), gp))),
+                ip = gp.defaultView;
+              if (!ip) return () => {
+                Cp.forEach((pp => pp()))
               };
-              const Sx = Yx.Object.getOwnPropertyDescriptor(Yx.HTMLInputElement.prototype, "value");
-              return Sx && Sx.set && jx.push(...[
-                [Yx.HTMLInputElement.prototype, "value"],
-                [Yx.HTMLInputElement.prototype, "checked"],
-                [Yx.HTMLSelectElement.prototype, "value"],
-                [Yx.HTMLTextAreaElement.prototype, "value"],
-                [Yx.HTMLSelectElement.prototype, "selectedIndex"],
-                [Yx.HTMLOptionElement.prototype, "selected"]
-              ].map((xx => hH(xx[0], xx[1], {
+              const Up = ip.Object.getOwnPropertyDescriptor(ip.HTMLInputElement.prototype, "value");
+              return Up && Up.set && Cp.push(...[
+                [ip.HTMLInputElement.prototype, "value"],
+                [ip.HTMLInputElement.prototype, "checked"],
+                [ip.HTMLSelectElement.prototype, "value"],
+                [ip.HTMLTextAreaElement.prototype, "value"],
+                [ip.HTMLSelectElement.prototype, "selectedIndex"],
+                [ip.HTMLOptionElement.prototype, "selected"]
+              ].map((pp => Cg(pp[0], pp[1], {
                 set() {
-                  lH(Px)({
+                  Pg(jp)({
                     target: this,
                     isTrusted: !1
                   })
                 }
-              }, !1, Yx)))), lH((() => {
-                fH(jx)
+              }, !1, ip)))), Pg((() => {
+                lg(Cp)
               }))
-            }(xx))), px("mediaInteraction", (() => function(xx) {
+            }(pp))), lp("mediaInteraction", (() => function(pp) {
               let {
-                mediaInteractionCb: Ex,
-                blockClass: Hx,
-                blockSelector: Kx,
-                mirror: rx,
-                sampling: vx,
-                doc: Bx
-              } = xx;
-              const ox = lH((xx => pH(lH((vx => {
-                  const Bx = UH(vx);
-                  if (!Bx || dH(Bx, Hx, Kx, !0)) return;
+                mediaInteractionCb: op,
+                blockClass: gp,
+                blockSelector: Zp,
+                mirror: Tp,
+                sampling: zp,
+                doc: Op
+              } = pp;
+              const Dp = Pg((pp => qg(Pg((zp => {
+                  const Op = ug(zp);
+                  if (!Op || vg(Op, gp, Zp, !0)) return;
                   const {
-                    currentTime: ox,
-                    volume: fx,
-                    muted: cx,
-                    playbackRate: Tx,
-                    loop: px
-                  } = Bx;
-                  Ex({
-                    type: xx,
-                    id: rx.getId(Bx),
-                    currentTime: ox,
-                    volume: fx,
-                    muted: cx,
-                    playbackRate: Tx,
-                    loop: px
+                    currentTime: Dp,
+                    volume: ap,
+                    muted: Bp,
+                    playbackRate: Ip,
+                    loop: lp
+                  } = Op;
+                  op({
+                    type: pp,
+                    id: Tp.getId(Op),
+                    currentTime: Dp,
+                    volume: ap,
+                    muted: Bp,
+                    playbackRate: Ip,
+                    loop: lp
                   })
-                })), vx.media || 500))),
-                fx = [vH("play", ox(hx.Play), Bx), vH("pause", ox(hx.Pause), Bx), vH("seeked", ox(hx.Seeked), Bx), vH("volumechange", ox(hx.VolumeChange), Bx), vH("ratechange", ox(hx.RateChange), Bx)];
-              return lH((() => {
-                fx.forEach((xx => xx()))
+                })), zp.media || 500))),
+                ap = [ag("play", Dp(bp.Play), Op), ag("pause", Dp(bp.Pause), Op), ag("seeked", Dp(bp.Seeked), Op), ag("volumechange", Dp(bp.VolumeChange), Op), ag("ratechange", Dp(bp.RateChange), Op)];
+              return Pg((() => {
+                ap.forEach((pp => pp()))
               }))
-            }(xx))), xx.recordDOM) {
-            const Ex = function(xx) {
-              const Ex = new Map,
-                Hx = new Set;
-              let Kx = !0;
-              const rx = xx => {
-                  if (Kx) try {
-                    xx()
-                  } catch (xx) {}
+            }(pp))), pp.recordDOM) {
+            const op = function(pp) {
+              const op = new Map,
+                gp = new Set;
+              let Zp = !0;
+              const Tp = pp => {
+                  if (Zp) try {
+                    pp()
+                  } catch (pp) {}
                 },
-                vx = xx => {
-                  var Hx;
-                  const Kx = Ex.get(xx);
-                  if (Kx) {
-                    for (; null === (Hx = Kx[0]) || void 0 === Hx ? void 0 : Hx.ready;) {
-                      const xx = Kx.shift();
-                      (null == xx ? void 0 : xx.emit) && rx(xx.emit)
+                zp = pp => {
+                  var gp;
+                  const Zp = op.get(pp);
+                  if (Zp) {
+                    for (; null === (gp = Zp[0]) || void 0 === gp ? void 0 : gp.ready;) {
+                      const pp = Zp.shift();
+                      (null == pp ? void 0 : pp.emit) && Tp(pp.emit)
                     }
-                    0 === Kx.length && Ex.delete(xx)
+                    0 === Zp.length && op.delete(pp)
                   }
                 };
               return {
-                queueMutation(xx, Hx) {
-                  if (!xx) return void rx(Hx);
-                  const Kx = Ex.get(xx);
-                  Kx ? (Kx.push({
-                    emit: Hx,
+                queueMutation(pp, gp) {
+                  if (!pp) return void Tp(gp);
+                  const Zp = op.get(pp);
+                  Zp ? (Zp.push({
+                    emit: gp,
                     ready: !0
-                  }), vx(xx)) : rx(Hx)
+                  }), zp(pp)) : Tp(gp)
                 },
-                queuePendingMutation(Bx, ox, fx) {
-                  if (!Kx) return () => {};
-                  let cx = Ex.get(Bx);
-                  cx || (cx = [], Ex.set(Bx, cx));
-                  const Tx = {
-                    emit: ox,
+                queuePendingMutation(Op, Dp, ap) {
+                  if (!Zp) return () => {};
+                  let Bp = op.get(Op);
+                  Bp || (Bp = [], op.set(Op, Bp));
+                  const Ip = {
+                    emit: Dp,
                     ready: !1
                   };
-                  cx.push(Tx);
-                  let px, hx = !1,
-                    Px = !1;
-                  const Zx = () => {
-                    hx || Px || (hx = !0, void 0 !== px && Hx.delete(px), Tx.ready = !0, Tx.emit = void 0, vx(Bx))
+                  Bp.push(Ip);
+                  let lp, bp = !1,
+                    jp = !1;
+                  const qp = () => {
+                    bp || jp || (bp = !0, void 0 !== lp && gp.delete(lp), Ip.ready = !0, Ip.emit = void 0, zp(Op))
                   };
                   try {
-                    px = xx.setTimeout(Zx, 5e3), hx || Px ? xx.clearTimeout(px) : Hx.add(px)
-                  } catch (xx) {
-                    Zx()
+                    lp = pp.setTimeout(qp, 5e3), bp || jp ? pp.clearTimeout(lp) : gp.add(lp)
+                  } catch (pp) {
+                    qp()
                   }
-                  return Ex => {
-                    !Px && Kx && (Px = !0, void 0 !== px && (xx.clearTimeout(px), Hx.delete(px)), hx ? Ex && rx(fx) : (Tx.ready = !0, Ex || (Tx.emit = void 0), vx(Bx)))
+                  return op => {
+                    !jp && Zp && (jp = !0, void 0 !== lp && (pp.clearTimeout(lp), gp.delete(lp)), bp ? op && Tp(ap) : (Ip.ready = !0, op || (Ip.emit = void 0), zp(Op)))
                   }
                 },
                 reset() {
-                  Kx = !1, Hx.forEach((Ex => xx.clearTimeout(Ex))), Hx.clear(), Ex.clear()
+                  Zp = !1, gp.forEach((op => pp.clearTimeout(op))), gp.clear(), op.clear()
                 }
               }
-            }(Hx);
-            Bx.push(Ex.reset), px("styleSheet", (() => function(xx, Ex) {
+            }(gp);
+            Op.push(op.reset), lp("styleSheet", (() => function(pp, op) {
               let {
-                styleSheetRuleCb: Hx,
-                mirror: Kx,
-                stylesheetManager: rx
-              } = xx, {
-                win: vx,
-                mutationQueue: Bx
-              } = Ex;
-              if (!vx.CSSStyleSheet || !vx.CSSStyleSheet.prototype) return () => {};
-              const ox = vx.CSSStyleSheet.prototype.insertRule;
-              vx.CSSStyleSheet.prototype.insertRule = new Proxy(ox, {
-                apply: lH(((xx, Ex, vx) => {
-                  const [ox] = vx, fx = xx.apply(Ex, vx);
-                  rx.onCssomSheetMutation(Ex);
+                styleSheetRuleCb: gp,
+                mirror: Zp,
+                stylesheetManager: Tp
+              } = pp, {
+                win: zp,
+                mutationQueue: Op
+              } = op;
+              if (!zp.CSSStyleSheet || !zp.CSSStyleSheet.prototype) return () => {};
+              const Dp = zp.CSSStyleSheet.prototype.insertRule;
+              zp.CSSStyleSheet.prototype.insertRule = new Proxy(Dp, {
+                apply: Pg(((pp, op, zp) => {
+                  const [Dp] = zp, ap = pp.apply(op, zp);
+                  Tp.onCssomSheetMutation(op);
                   const {
-                    id: cx,
-                    styleId: Tx
-                  } = OH(Ex, Kx, rx.styleMirror);
-                  return (cx && -1 !== cx || Tx && -1 !== Tx) && Bx.queueMutation(Ex, (() => Hx({
-                    id: cx,
-                    styleId: Tx,
+                    id: Bp,
+                    styleId: Ip
+                  } = eg(op, Zp, Tp.styleMirror);
+                  return (Bp && -1 !== Bp || Ip && -1 !== Ip) && Op.queueMutation(op, (() => gp({
+                    id: Bp,
+                    styleId: Ip,
                     adds: [{
-                      rule: ox,
-                      index: fx
+                      rule: Dp,
+                      index: ap
                     }]
-                  }))), fx
+                  }))), ap
                 }), "host")
-              }), vx.CSSStyleSheet.prototype.addRule = function(xx, Ex) {
-                let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-                return vx.CSSStyleSheet.prototype.insertRule.apply(this, [`${xx} { ${Ex} }`, Hx])
+              }), zp.CSSStyleSheet.prototype.addRule = function(pp, op) {
+                let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+                return zp.CSSStyleSheet.prototype.insertRule.apply(this, [`${pp} { ${op} }`, gp])
               };
-              const fx = vx.CSSStyleSheet.prototype.deleteRule;
-              let cx, Tx;
-              vx.CSSStyleSheet.prototype.deleteRule = new Proxy(fx, {
-                apply: lH(((xx, Ex, vx) => {
-                  const [ox] = vx, fx = xx.apply(Ex, vx);
-                  rx.onCssomSheetMutation(Ex);
+              const ap = zp.CSSStyleSheet.prototype.deleteRule;
+              let Bp, Ip;
+              zp.CSSStyleSheet.prototype.deleteRule = new Proxy(ap, {
+                apply: Pg(((pp, op, zp) => {
+                  const [Dp] = zp, ap = pp.apply(op, zp);
+                  Tp.onCssomSheetMutation(op);
                   const {
-                    id: cx,
-                    styleId: Tx
-                  } = OH(Ex, Kx, rx.styleMirror);
-                  return (cx && -1 !== cx || Tx && -1 !== Tx) && Bx.queueMutation(Ex, (() => Hx({
-                    id: cx,
-                    styleId: Tx,
+                    id: Bp,
+                    styleId: Ip
+                  } = eg(op, Zp, Tp.styleMirror);
+                  return (Bp && -1 !== Bp || Ip && -1 !== Ip) && Op.queueMutation(op, (() => gp({
+                    id: Bp,
+                    styleId: Ip,
                     removes: [{
-                      index: ox
+                      index: Dp
                     }]
-                  }))), fx
+                  }))), ap
                 }), "host")
-              }), vx.CSSStyleSheet.prototype.removeRule = function(xx) {
-                return vx.CSSStyleSheet.prototype.deleteRule.apply(this, [xx])
-              }, vx.CSSStyleSheet.prototype.replace && (cx = vx.CSSStyleSheet.prototype.replace, vx.CSSStyleSheet.prototype.replace = new Proxy(cx, {
-                apply: lH(((xx, Ex, vx) => {
-                  const [ox] = vx, fx = xx.apply(Ex, vx);
+              }), zp.CSSStyleSheet.prototype.removeRule = function(pp) {
+                return zp.CSSStyleSheet.prototype.deleteRule.apply(this, [pp])
+              }, zp.CSSStyleSheet.prototype.replace && (Bp = zp.CSSStyleSheet.prototype.replace, zp.CSSStyleSheet.prototype.replace = new Proxy(Bp, {
+                apply: Pg(((pp, op, zp) => {
+                  const [Dp] = zp, ap = pp.apply(op, zp);
                   try {
-                    const xx = null == fx ? void 0 : fx.then;
-                    if (Ex.ownerNode || !fx || "function" != typeof xx) return fx;
-                    rx.onCssomSheetMutation(Ex);
+                    const pp = null == ap ? void 0 : ap.then;
+                    if (op.ownerNode || !ap || "function" != typeof pp) return ap;
+                    Tp.onCssomSheetMutation(op);
                     const {
-                      id: vx,
-                      styleId: cx
-                    } = OH(Ex, Kx, rx.styleMirror);
-                    if (!(vx && -1 !== vx || cx && -1 !== cx)) return fx;
-                    const Tx = Bx.queuePendingMutation(Ex, (() => Hx({
-                      id: vx,
-                      styleId: cx,
-                      replace: ox
+                      id: zp,
+                      styleId: Bp
+                    } = eg(op, Zp, Tp.styleMirror);
+                    if (!(zp && -1 !== zp || Bp && -1 !== Bp)) return ap;
+                    const Ip = Op.queuePendingMutation(op, (() => gp({
+                      id: zp,
+                      styleId: Bp,
+                      replace: Dp
                     })), (() => {
-                      const xx = pE(Ex);
-                      null !== xx && Hx({
-                        id: vx,
-                        styleId: cx,
-                        replace: xx
+                      const pp = jo(op);
+                      null !== pp && gp({
+                        id: zp,
+                        styleId: Bp,
+                        replace: pp
                       })
                     }));
                     try {
-                      xx.call(fx, (() => Tx(!0)), (() => Tx(!1)))
-                    } catch (Hx) {
-                      Tx(!1)
+                      pp.call(ap, (() => Ip(!0)), (() => Ip(!1)))
+                    } catch (gp) {
+                      Ip(!1)
                     }
-                  } catch (Hx) {}
-                  return fx
+                  } catch (gp) {}
+                  return ap
                 }), "host")
-              })), vx.CSSStyleSheet.prototype.replaceSync && (Tx = vx.CSSStyleSheet.prototype.replaceSync, vx.CSSStyleSheet.prototype.replaceSync = new Proxy(Tx, {
-                apply: lH(((xx, Ex, vx) => {
-                  const [ox] = vx, fx = xx.apply(Ex, vx);
-                  rx.onCssomSheetMutation(Ex);
+              })), zp.CSSStyleSheet.prototype.replaceSync && (Ip = zp.CSSStyleSheet.prototype.replaceSync, zp.CSSStyleSheet.prototype.replaceSync = new Proxy(Ip, {
+                apply: Pg(((pp, op, zp) => {
+                  const [Dp] = zp, ap = pp.apply(op, zp);
+                  Tp.onCssomSheetMutation(op);
                   const {
-                    id: cx,
-                    styleId: Tx
-                  } = OH(Ex, Kx, rx.styleMirror);
-                  return (cx && -1 !== cx || Tx && -1 !== Tx) && Bx.queueMutation(Ex, (() => Hx({
-                    id: cx,
-                    styleId: Tx,
-                    replaceSync: ox
-                  }))), fx
+                    id: Bp,
+                    styleId: Ip
+                  } = eg(op, Zp, Tp.styleMirror);
+                  return (Bp && -1 !== Bp || Ip && -1 !== Ip) && Op.queueMutation(op, (() => gp({
+                    id: Bp,
+                    styleId: Ip,
+                    replaceSync: Dp
+                  }))), ap
                 }), "host")
               }));
-              const px = {};
-              CH("CSSGroupingRule") ? px.CSSGroupingRule = vx.CSSGroupingRule : (CH("CSSMediaRule") && (px.CSSMediaRule = vx.CSSMediaRule), CH("CSSConditionRule") && (px.CSSConditionRule = vx.CSSConditionRule), CH("CSSSupportsRule") && (px.CSSSupportsRule = vx.CSSSupportsRule));
-              const hx = {};
-              return Object.entries(px).forEach((xx => {
-                let [Ex, vx] = xx;
-                hx[Ex] = {
-                  insertRule: vx.prototype.insertRule,
-                  deleteRule: vx.prototype.deleteRule
-                }, vx.prototype.insertRule = new Proxy(hx[Ex].insertRule, {
-                  apply: lH(((xx, Ex, vx) => {
-                    const [ox] = vx, fx = xx.apply(Ex, vx);
-                    rx.onCssomSheetMutation(Ex.parentStyleSheet);
+              const lp = {};
+              oZ("CSSGroupingRule") ? lp.CSSGroupingRule = zp.CSSGroupingRule : (oZ("CSSMediaRule") && (lp.CSSMediaRule = zp.CSSMediaRule), oZ("CSSConditionRule") && (lp.CSSConditionRule = zp.CSSConditionRule), oZ("CSSSupportsRule") && (lp.CSSSupportsRule = zp.CSSSupportsRule));
+              const bp = {};
+              return Object.entries(lp).forEach((pp => {
+                let [op, zp] = pp;
+                bp[op] = {
+                  insertRule: zp.prototype.insertRule,
+                  deleteRule: zp.prototype.deleteRule
+                }, zp.prototype.insertRule = new Proxy(bp[op].insertRule, {
+                  apply: Pg(((pp, op, zp) => {
+                    const [Dp] = zp, ap = pp.apply(op, zp);
+                    Tp.onCssomSheetMutation(op.parentStyleSheet);
                     const {
-                      id: cx,
-                      styleId: Tx
-                    } = OH(Ex.parentStyleSheet, Kx, rx.styleMirror);
-                    if (Ex.parentStyleSheet && (cx && -1 !== cx || Tx && -1 !== Tx)) {
-                      const xx = [...LH(Ex), fx];
-                      Bx.queueMutation(Ex.parentStyleSheet, (() => Hx({
-                        id: cx,
-                        styleId: Tx,
+                      id: Bp,
+                      styleId: Ip
+                    } = eg(op.parentStyleSheet, Zp, Tp.styleMirror);
+                    if (op.parentStyleSheet && (Bp && -1 !== Bp || Ip && -1 !== Ip)) {
+                      const pp = [...tg(op), ap];
+                      Op.queueMutation(op.parentStyleSheet, (() => gp({
+                        id: Bp,
+                        styleId: Ip,
                         adds: [{
-                          rule: ox,
-                          index: xx
+                          rule: Dp,
+                          index: pp
                         }]
                       })))
                     }
-                    return fx
+                    return ap
                   }), "host")
-                }), vx.prototype.deleteRule = new Proxy(hx[Ex].deleteRule, {
-                  apply: lH(((xx, Ex, vx) => {
-                    const [ox] = vx, fx = xx.apply(Ex, vx);
-                    rx.onCssomSheetMutation(Ex.parentStyleSheet);
+                }), zp.prototype.deleteRule = new Proxy(bp[op].deleteRule, {
+                  apply: Pg(((pp, op, zp) => {
+                    const [Dp] = zp, ap = pp.apply(op, zp);
+                    Tp.onCssomSheetMutation(op.parentStyleSheet);
                     const {
-                      id: cx,
-                      styleId: Tx
-                    } = OH(Ex.parentStyleSheet, Kx, rx.styleMirror);
-                    if (Ex.parentStyleSheet && (cx && -1 !== cx || Tx && -1 !== Tx)) {
-                      const xx = [...LH(Ex), ox];
-                      Bx.queueMutation(Ex.parentStyleSheet, (() => Hx({
-                        id: cx,
-                        styleId: Tx,
+                      id: Bp,
+                      styleId: Ip
+                    } = eg(op.parentStyleSheet, Zp, Tp.styleMirror);
+                    if (op.parentStyleSheet && (Bp && -1 !== Bp || Ip && -1 !== Ip)) {
+                      const pp = [...tg(op), Dp];
+                      Op.queueMutation(op.parentStyleSheet, (() => gp({
+                        id: Bp,
+                        styleId: Ip,
                         removes: [{
-                          index: xx
+                          index: pp
                         }]
                       })))
                     }
-                    return fx
+                    return ap
                   }), "host")
                 })
-              })), lH((() => {
-                vx.CSSStyleSheet.prototype.insertRule = ox, vx.CSSStyleSheet.prototype.deleteRule = fx, cx && (vx.CSSStyleSheet.prototype.replace = cx), Tx && (vx.CSSStyleSheet.prototype.replaceSync = Tx), Object.entries(px).forEach((xx => {
-                  let [Ex, Hx] = xx;
-                  Hx.prototype.insertRule = hx[Ex].insertRule, Hx.prototype.deleteRule = hx[Ex].deleteRule
+              })), Pg((() => {
+                zp.CSSStyleSheet.prototype.insertRule = Dp, zp.CSSStyleSheet.prototype.deleteRule = ap, Bp && (zp.CSSStyleSheet.prototype.replace = Bp), Ip && (zp.CSSStyleSheet.prototype.replaceSync = Ip), Object.entries(lp).forEach((pp => {
+                  let [op, gp] = pp;
+                  gp.prototype.insertRule = bp[op].insertRule, gp.prototype.deleteRule = bp[op].deleteRule
                 }))
               }))
-            }(xx, {
-              win: Hx,
-              mutationQueue: Ex
-            }))), px("adoptedStyleSheet", (() => WH(xx, xx.doc))), px("styleDeclaration", (() => function(xx, Ex) {
+            }(pp, {
+              win: gp,
+              mutationQueue: op
+            }))), lp("adoptedStyleSheet", (() => fg(pp, pp.doc))), lp("styleDeclaration", (() => function(pp, op) {
               let {
-                styleDeclarationCb: Hx,
-                mirror: Kx,
-                ignoreCSSAttributes: rx,
-                stylesheetManager: vx
-              } = xx, {
-                win: Bx,
-                mutationQueue: ox
-              } = Ex;
-              const fx = Bx.CSSStyleDeclaration.prototype.setProperty;
-              Bx.CSSStyleDeclaration.prototype.setProperty = new Proxy(fx, {
-                apply: lH(((xx, Ex, Bx) => {
-                  var fx;
-                  const [cx, Tx, px] = Bx, hx = xx.apply(Ex, Bx);
-                  if (rx.has(cx)) return hx;
-                  const Px = null === (fx = Ex.parentRule) || void 0 === fx ? void 0 : fx.parentStyleSheet;
-                  vx.onCssomSheetMutation(Px);
+                styleDeclarationCb: gp,
+                mirror: Zp,
+                ignoreCSSAttributes: Tp,
+                stylesheetManager: zp
+              } = pp, {
+                win: Op,
+                mutationQueue: Dp
+              } = op;
+              const ap = Op.CSSStyleDeclaration.prototype.setProperty;
+              Op.CSSStyleDeclaration.prototype.setProperty = new Proxy(ap, {
+                apply: Pg(((pp, op, Op) => {
+                  var ap;
+                  const [Bp, Ip, lp] = Op, bp = pp.apply(op, Op);
+                  if (Tp.has(Bp)) return bp;
+                  const jp = null === (ap = op.parentRule) || void 0 === ap ? void 0 : ap.parentStyleSheet;
+                  zp.onCssomSheetMutation(jp);
                   const {
-                    id: Zx,
-                    styleId: jx
-                  } = OH(Px, Kx, vx.styleMirror);
-                  if (Zx && -1 !== Zx || jx && -1 !== jx) {
-                    const xx = LH(Ex.parentRule);
-                    ox.queueMutation(Px, (() => Hx({
-                      id: Zx,
-                      styleId: jx,
+                    id: qp,
+                    styleId: Cp
+                  } = eg(jp, Zp, zp.styleMirror);
+                  if (qp && -1 !== qp || Cp && -1 !== Cp) {
+                    const pp = tg(op.parentRule);
+                    Dp.queueMutation(jp, (() => gp({
+                      id: qp,
+                      styleId: Cp,
                       set: {
-                        property: cx,
-                        value: Tx,
-                        priority: px
+                        property: Bp,
+                        value: Ip,
+                        priority: lp
                       },
-                      index: xx
+                      index: pp
                     })))
                   }
-                  return hx
+                  return bp
                 }), "host")
               });
-              const cx = Bx.CSSStyleDeclaration.prototype.removeProperty;
-              return Bx.CSSStyleDeclaration.prototype.removeProperty = new Proxy(cx, {
-                apply: lH(((xx, Ex, Bx) => {
-                  var fx;
-                  const [cx] = Bx, Tx = xx.apply(Ex, Bx);
-                  if (rx.has(cx)) return Tx;
-                  const px = null === (fx = Ex.parentRule) || void 0 === fx ? void 0 : fx.parentStyleSheet;
-                  vx.onCssomSheetMutation(px);
+              const Bp = Op.CSSStyleDeclaration.prototype.removeProperty;
+              return Op.CSSStyleDeclaration.prototype.removeProperty = new Proxy(Bp, {
+                apply: Pg(((pp, op, Op) => {
+                  var ap;
+                  const [Bp] = Op, Ip = pp.apply(op, Op);
+                  if (Tp.has(Bp)) return Ip;
+                  const lp = null === (ap = op.parentRule) || void 0 === ap ? void 0 : ap.parentStyleSheet;
+                  zp.onCssomSheetMutation(lp);
                   const {
-                    id: hx,
-                    styleId: Px
-                  } = OH(px, Kx, vx.styleMirror);
-                  if (hx && -1 !== hx || Px && -1 !== Px) {
-                    const xx = LH(Ex.parentRule);
-                    ox.queueMutation(px, (() => Hx({
-                      id: hx,
-                      styleId: Px,
+                    id: bp,
+                    styleId: jp
+                  } = eg(lp, Zp, zp.styleMirror);
+                  if (bp && -1 !== bp || jp && -1 !== jp) {
+                    const pp = tg(op.parentRule);
+                    Dp.queueMutation(lp, (() => gp({
+                      id: bp,
+                      styleId: jp,
                       remove: {
-                        property: cx
+                        property: Bp
                       },
-                      index: xx
+                      index: pp
                     })))
                   }
-                  return Tx
+                  return Ip
                 }), "host")
-              }), lH((() => {
-                Bx.CSSStyleDeclaration.prototype.setProperty = fx, Bx.CSSStyleDeclaration.prototype.removeProperty = cx
+              }), Pg((() => {
+                Op.CSSStyleDeclaration.prototype.setProperty = ap, Op.CSSStyleDeclaration.prototype.removeProperty = Bp
               }))
-            }(xx, {
-              win: Hx,
-              mutationQueue: Ex
-            }))), xx.collectFonts && px("font", (() => function(xx) {
+            }(pp, {
+              win: gp,
+              mutationQueue: op
+            }))), pp.collectFonts && lp("font", (() => function(pp) {
               let {
-                fontCb: Ex,
-                doc: Hx
-              } = xx;
-              const Kx = Hx.defaultView;
-              if (!Kx) return () => {};
-              const rx = [],
-                vx = new WeakMap,
-                Bx = Kx.FontFace;
-              Kx.FontFace = function(xx, Ex, Hx) {
-                const Kx = new Bx(xx, Ex, Hx);
-                return vx.set(Kx, {
-                  family: xx,
-                  buffer: "string" != typeof Ex,
-                  descriptors: Hx,
-                  fontSource: "string" == typeof Ex ? Ex : JSON.stringify(Array.from(new Uint8Array(Ex)))
-                }), Kx
+                fontCb: op,
+                doc: gp
+              } = pp;
+              const Zp = gp.defaultView;
+              if (!Zp) return () => {};
+              const Tp = [],
+                zp = new WeakMap,
+                Op = Zp.FontFace;
+              Zp.FontFace = function(pp, op, gp) {
+                const Zp = new Op(pp, op, gp);
+                return zp.set(Zp, {
+                  family: pp,
+                  buffer: "string" != typeof op,
+                  descriptors: gp,
+                  fontSource: "string" == typeof op ? op : JSON.stringify(Array.from(new Uint8Array(op)))
+                }), Zp
               };
-              const ox = Qx(Hx.fonts, "add", (function(xx) {
-                return function(Hx) {
-                  return setTimeout(lH((() => {
-                    const xx = vx.get(Hx);
-                    xx && (Ex(xx), vx.delete(Hx))
-                  })), 0), xx.apply(this, [Hx])
+              const Dp = yp(gp.fonts, "add", (function(pp) {
+                return function(gp) {
+                  return setTimeout(Pg((() => {
+                    const pp = zp.get(gp);
+                    pp && (op(pp), zp.delete(gp))
+                  })), 0), pp.apply(this, [gp])
                 }
               }));
-              return rx.push((() => {
-                Kx.FontFace = Bx
-              })), rx.push(ox), lH((() => {
-                rx.forEach((xx => xx()))
+              return Tp.push((() => {
+                Zp.FontFace = Op
+              })), Tp.push(Dp), Pg((() => {
+                Tp.forEach((pp => pp()))
               }))
-            }(xx)))
+            }(pp)))
           }
-          px("selection", (() => function(xx) {
+          lp("selection", (() => function(pp) {
             const {
-              doc: Ex,
-              mirror: Hx,
-              blockClass: Kx,
-              blockSelector: rx,
-              selectionCb: vx
-            } = xx;
-            let Bx = !0;
-            const ox = lH((() => {
-              const xx = Ex.getSelection();
-              if (!xx || Bx && (null == xx ? void 0 : xx.isCollapsed)) return;
-              Bx = xx.isCollapsed || !1;
-              const ox = [],
-                fx = xx.rangeCount || 0;
-              for (let Ex = 0; fx > Ex; Ex++) {
+              doc: op,
+              mirror: gp,
+              blockClass: Zp,
+              blockSelector: Tp,
+              selectionCb: zp
+            } = pp;
+            let Op = !0;
+            const Dp = Pg((() => {
+              const pp = op.getSelection();
+              if (!pp || Op && (null == pp ? void 0 : pp.isCollapsed)) return;
+              Op = pp.isCollapsed || !1;
+              const Dp = [],
+                ap = pp.rangeCount || 0;
+              for (let op = 0; ap > op; op++) {
                 const {
-                  startContainer: vx,
-                  startOffset: Bx,
-                  endContainer: fx,
-                  endOffset: cx
-                } = xx.getRangeAt(Ex);
-                dH(vx, Kx, rx, !0) || dH(fx, Kx, rx, !0) || ox.push({
-                  start: Hx.getId(vx),
-                  startOffset: Bx,
-                  end: Hx.getId(fx),
-                  endOffset: cx
+                  startContainer: zp,
+                  startOffset: Op,
+                  endContainer: ap,
+                  endOffset: Bp
+                } = pp.getRangeAt(op);
+                vg(zp, Zp, Tp, !0) || vg(ap, Zp, Tp, !0) || Dp.push({
+                  start: gp.getId(zp),
+                  startOffset: Op,
+                  end: gp.getId(ap),
+                  endOffset: Bp
                 })
               }
-              vx({
-                Ph: ox
+              zp({
+                tl: Dp
               })
             }));
-            return ox(), vH("selectionchange", ox)
-          }(xx))), px("customElement", (() => function(xx) {
+            return Dp(), ag("selectionchange", Dp)
+          }(pp))), lp("customElement", (() => function(pp) {
             let {
-              doc: Ex,
-              customElementCb: Hx
-            } = xx;
-            const Kx = Ex.defaultView;
-            return Kx && Kx.customElements ? Qx(Kx.customElements, "define", (function(xx) {
-              return function(Ex, Kx, rx) {
+              doc: op,
+              customElementCb: gp
+            } = pp;
+            const Zp = op.defaultView;
+            return Zp && Zp.customElements ? yp(Zp.customElements, "define", (function(pp) {
+              return function(op, Zp, Tp) {
                 try {
-                  Hx({
+                  gp({
                     define: {
-                      name: Ex
+                      name: op
                     }
                   })
-                } catch (xx) {
-                  console.warn(`Custom element callback failed for ${Ex}`)
+                } catch (pp) {
+                  console.warn(`Custom element callback failed for ${op}`)
                 }
-                return xx.apply(this, [Ex, Kx, rx])
+                return pp.apply(this, [op, Zp, Tp])
               }
             })) : () => {}
-          }(xx)));
-          for (const Ex of xx.plugins) px(`plugin:${Ex.name}`, (() => Ex.observer(Ex.callback, Hx, Ex.options)))
-        } catch (xx) {
+          }(pp)));
+          for (const op of pp.plugins) lp(`plugin:${op.name}`, (() => op.observer(op.callback, gp, op.options)))
+        } catch (pp) {
           try {
-            ox()
-          } catch (xx) {}
-          throw xx
+            Dp()
+          } catch (pp) {}
+          throw pp
         }
-        return ox
+        return Dp
       }
 
-      function NH(xx) {
-        return void 0 !== window[xx]
+      function pZ(pp) {
+        return void 0 !== window[pp]
       }
 
-      function CH(xx) {
-        return Boolean(void 0 !== window[xx] && window[xx].prototype && "insertRule" in window[xx].prototype && "deleteRule" in window[xx].prototype)
+      function oZ(pp) {
+        return Boolean(void 0 !== window[pp] && window[pp].prototype && "insertRule" in window[pp].prototype && "deleteRule" in window[pp].prototype)
       }
-      var sH = class {
-          constructor(xx) {
-            rE(this, "generateIdFn", void 0), rE(this, "iframeRemoteIdToLocalIdMap", new WeakMap), rE(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = xx
+      var gZ = class {
+          constructor(pp) {
+            zo(this, "generateIdFn", void 0), zo(this, "iframeRemoteIdToLocalIdMap", new WeakMap), zo(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = pp
           }
-          getId(xx, Ex, Hx, Kx) {
-            if (0 > Ex) return Ex;
-            const rx = Hx || this.getRemoteIdToLocalIdMap(xx),
-              vx = Kx || this.getLocalIdToRemoteIdMap(xx);
-            let Bx = rx.get(Ex);
-            return void 0 === Bx && (Bx = this.generateIdFn(), rx.set(Ex, Bx), vx.set(Bx, Ex)), Bx
+          getId(pp, op, gp, Zp) {
+            if (0 > op) return op;
+            const Tp = gp || this.getRemoteIdToLocalIdMap(pp),
+              zp = Zp || this.getLocalIdToRemoteIdMap(pp);
+            let Op = Tp.get(op);
+            return void 0 === Op && (Op = this.generateIdFn(), Tp.set(op, Op), zp.set(Op, op)), Op
           }
-          getIds(xx, Ex) {
-            const Hx = this.getRemoteIdToLocalIdMap(xx),
-              Kx = this.getLocalIdToRemoteIdMap(xx);
-            return Ex.map((Ex => this.getId(xx, Ex, Hx, Kx)))
+          getIds(pp, op) {
+            const gp = this.getRemoteIdToLocalIdMap(pp),
+              Zp = this.getLocalIdToRemoteIdMap(pp);
+            return op.map((op => this.getId(pp, op, gp, Zp)))
           }
-          getRemoteId(xx, Ex, Hx) {
-            var Kx;
-            return "number" != typeof Ex || 0 > Ex ? Ex : null !== (Kx = (Hx || this.getLocalIdToRemoteIdMap(xx)).get(Ex)) && void 0 !== Kx ? Kx : -1
+          getRemoteId(pp, op, gp) {
+            var Zp;
+            return "number" != typeof op || 0 > op ? op : null !== (Zp = (gp || this.getLocalIdToRemoteIdMap(pp)).get(op)) && void 0 !== Zp ? Zp : -1
           }
-          getRemoteIds(xx, Ex) {
-            const Hx = this.getLocalIdToRemoteIdMap(xx);
-            return Ex.map((Ex => this.getRemoteId(xx, Ex, Hx)))
+          getRemoteIds(pp, op) {
+            const gp = this.getLocalIdToRemoteIdMap(pp);
+            return op.map((op => this.getRemoteId(pp, op, gp)))
           }
-          reset(xx) {
-            if (!xx) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
-            this.iframeRemoteIdToLocalIdMap.delete(xx), this.iframeLocalIdToRemoteIdMap.delete(xx)
+          reset(pp) {
+            if (!pp) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
+            this.iframeRemoteIdToLocalIdMap.delete(pp), this.iframeLocalIdToRemoteIdMap.delete(pp)
           }
-          getRemoteIdToLocalIdMap(xx) {
-            let Ex = this.iframeRemoteIdToLocalIdMap.get(xx);
-            return Ex || (Ex = new Map, this.iframeRemoteIdToLocalIdMap.set(xx, Ex)), Ex
+          getRemoteIdToLocalIdMap(pp) {
+            let op = this.iframeRemoteIdToLocalIdMap.get(pp);
+            return op || (op = new Map, this.iframeRemoteIdToLocalIdMap.set(pp, op)), op
           }
-          getLocalIdToRemoteIdMap(xx) {
-            let Ex = this.iframeLocalIdToRemoteIdMap.get(xx);
-            return Ex || (Ex = new Map, this.iframeLocalIdToRemoteIdMap.set(xx, Ex)), Ex
+          getLocalIdToRemoteIdMap(pp) {
+            let op = this.iframeLocalIdToRemoteIdMap.get(pp);
+            return op || (op = new Map, this.iframeLocalIdToRemoteIdMap.set(pp, op)), op
           }
         },
-        xK = class {
-          constructor(xx) {
-            rE(this, "iframes", new WeakMap), rE(this, "crossOriginIframeMap", new WeakMap), rE(this, "crossOriginIframeMirror", new sH(IE)), rE(this, "crossOriginIframeStyleMirror", void 0), rE(this, "crossOriginIframeRootIdMap", new WeakMap), rE(this, "mirror", void 0), rE(this, "mutationCb", void 0), rE(this, "wrappedEmit", void 0), rE(this, "loadListener", void 0), rE(this, "pageHideListener", void 0), rE(this, "stylesheetManager", void 0), rE(this, "recordCrossOriginIframes", void 0), rE(this, "messageHandler", void 0), rE(this, "nestedIframeListeners", new Map), rE(this, "attachedWindows", new WeakMap), rE(this, "attachedDocuments", new WeakMap), rE(this, "attachedIframes", new Map), rE(this, "loadListenerDisposers", new WeakMap), rE(this, "iframeElementsById", new Map), rE(this, "pageHideHandlers", new WeakMap), this.mutationCb = xx.mutationCb, this.wrappedEmit = xx.wrappedEmit, this.stylesheetManager = xx.stylesheetManager, this.recordCrossOriginIframes = xx.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new sH(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = xx.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
+        ZZ = class {
+          constructor(pp) {
+            zo(this, "iframes", new WeakMap), zo(this, "crossOriginIframeMap", new WeakMap), zo(this, "crossOriginIframeMirror", new gZ(wo)), zo(this, "crossOriginIframeStyleMirror", void 0), zo(this, "crossOriginIframeRootIdMap", new WeakMap), zo(this, "mirror", void 0), zo(this, "mutationCb", void 0), zo(this, "wrappedEmit", void 0), zo(this, "loadListener", void 0), zo(this, "pageHideListener", void 0), zo(this, "stylesheetManager", void 0), zo(this, "recordCrossOriginIframes", void 0), zo(this, "messageHandler", void 0), zo(this, "nestedIframeListeners", new Map), zo(this, "attachedWindows", new WeakMap), zo(this, "attachedDocuments", new WeakMap), zo(this, "attachedIframes", new Map), zo(this, "loadListenerDisposers", new WeakMap), zo(this, "iframeElementsById", new Map), zo(this, "pageHideHandlers", new WeakMap), this.mutationCb = pp.mutationCb, this.wrappedEmit = pp.wrappedEmit, this.stylesheetManager = pp.stylesheetManager, this.recordCrossOriginIframes = pp.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new gZ(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = pp.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
           }
-          addIframe(xx) {
-            this.iframes.set(xx, !0), xx.contentWindow && this.crossOriginIframeMap.set(xx.contentWindow, xx)
+          addIframe(pp) {
+            this.iframes.set(pp, !0), pp.contentWindow && this.crossOriginIframeMap.set(pp.contentWindow, pp)
           }
-          registerLoadListenerDisposer(xx, Ex) {
-            let Hx = this.loadListenerDisposers.get(xx);
-            Hx || (Hx = new Set, this.loadListenerDisposers.set(xx, Hx)), Hx.add(Ex);
-            const Kx = this.mirror.getId(xx); - 1 !== Kx && this.iframeElementsById.set(Kx, xx)
+          registerLoadListenerDisposer(pp, op) {
+            let gp = this.loadListenerDisposers.get(pp);
+            gp || (gp = new Set, this.loadListenerDisposers.set(pp, gp)), gp.add(op);
+            const Zp = this.mirror.getId(pp); - 1 !== Zp && this.iframeElementsById.set(Zp, pp)
           }
-          getIframeElementById(xx) {
-            var Ex, Hx, Kx;
-            return null !== (Ex = null !== (Hx = null === (Kx = this.attachedIframes.get(xx)) || void 0 === Kx ? void 0 : Kx.element) && void 0 !== Hx ? Hx : this.iframeElementsById.get(xx)) && void 0 !== Ex ? Ex : null
+          getIframeElementById(pp) {
+            var op, gp, Zp;
+            return null !== (op = null !== (gp = null === (Zp = this.attachedIframes.get(pp)) || void 0 === Zp ? void 0 : Zp.element) && void 0 !== gp ? gp : this.iframeElementsById.get(pp)) && void 0 !== op ? op : null
           }
-          forgetIframeId(xx) {
-            this.attachedIframes.delete(xx), this.iframeElementsById.delete(xx)
+          forgetIframeId(pp) {
+            this.attachedIframes.delete(pp), this.iframeElementsById.delete(pp)
           }
-          disposeLoadListeners(xx) {
-            const Ex = this.loadListenerDisposers.get(xx);
-            Ex && (Ex.forEach((xx => oH(xx))), this.loadListenerDisposers.delete(xx))
+          disposeLoadListeners(pp) {
+            const op = this.loadListenerDisposers.get(pp);
+            op && (op.forEach((pp => Ig(pp))), this.loadListenerDisposers.delete(pp))
           }
-          removePageHideListener(xx) {
-            const Ex = this.pageHideHandlers.get(xx);
-            Ex && (Ex.forEach((xx => {
+          removePageHideListener(pp) {
+            const op = this.pageHideHandlers.get(pp);
+            op && (op.forEach((pp => {
               let {
-                win: Ex,
-                handler: Hx
-              } = xx;
-              BH(Ex, "pagehide", Hx)
-            })), this.pageHideHandlers.delete(xx))
+                win: op,
+                handler: gp
+              } = pp;
+              Bg(op, "pagehide", gp)
+            })), this.pageHideHandlers.delete(pp))
           }
-          addLoadListener(xx) {
-            this.loadListener = xx
+          addLoadListener(pp) {
+            this.loadListener = pp
           }
-          addPageHideListener(xx) {
-            this.pageHideListener = xx
+          addPageHideListener(pp) {
+            this.pageHideListener = pp
           }
           removeLoadListener() {
             this.loadListener = void 0
           }
-          trackIframeContent(xx, Ex) {
-            const Hx = this.mirror.getId(xx);
-            return this.attachedIframes.set(Hx, {
-              element: xx,
-              content: Ex
-            }), Hx
+          trackIframeContent(pp, op) {
+            const gp = this.mirror.getId(pp);
+            return this.attachedIframes.set(gp, {
+              element: pp,
+              content: op
+            }), gp
           }
-          attachIframe(xx, Ex) {
-            var Hx;
-            const Kx = this.trackIframeContent(xx, Ex);
-            if (xx.contentDocument) {
-              let Ex = this.attachedDocuments.get(xx);
-              Ex || (Ex = new Set, this.attachedDocuments.set(xx, Ex)), Ex.add(xx.contentDocument)
+          attachIframe(pp, op) {
+            var gp;
+            const Zp = this.trackIframeContent(pp, op);
+            if (pp.contentDocument) {
+              let op = this.attachedDocuments.get(pp);
+              op || (op = new Set, this.attachedDocuments.set(pp, op)), op.add(pp.contentDocument)
             }
             this.mutationCb({
               adds: [{
-                parentId: Kx,
+                parentId: Zp,
                 nextId: null,
-                node: Ex
+                node: op
               }],
               removes: [],
               texts: [],
               attributes: [],
               isAttachIframe: !0
             });
-            const rx = xx.contentWindow;
-            if (this.recordCrossOriginIframes && rx && !this.nestedIframeListeners.has(rx)) {
-              const Ex = this.handleMessage.bind(this);
-              oH((() => {
-                rx.addEventListener("message", Ex), this.nestedIframeListeners.set(rx, Ex);
-                let Hx = this.attachedWindows.get(xx);
-                Hx || (Hx = new Set, this.attachedWindows.set(xx, Hx)), Hx.add(rx)
+            const Tp = pp.contentWindow;
+            if (this.recordCrossOriginIframes && Tp && !this.nestedIframeListeners.has(Tp)) {
+              const op = this.handleMessage.bind(this);
+              Ig((() => {
+                Tp.addEventListener("message", op), this.nestedIframeListeners.set(Tp, op);
+                let gp = this.attachedWindows.get(pp);
+                gp || (gp = new Set, this.attachedWindows.set(pp, gp)), gp.add(Tp)
               }))
             }
-            oH((() => {
-              const Ex = xx.contentWindow;
-              if (!Ex) return;
-              let Hx = this.pageHideHandlers.get(xx);
-              if (Hx)
-                for (const xx of Hx)
-                  if (xx.win === Ex) return;
-              const Kx = () => {
-                var Ex;
-                null === (Ex = this.pageHideListener) || void 0 === Ex || Ex.call(this, xx), xx.contentDocument && this.mirror.removeNodeFromMap(xx.contentDocument)
+            Ig((() => {
+              const op = pp.contentWindow;
+              if (!op) return;
+              let gp = this.pageHideHandlers.get(pp);
+              if (gp)
+                for (const pp of gp)
+                  if (pp.win === op) return;
+              const Zp = () => {
+                var op;
+                null === (op = this.pageHideListener) || void 0 === op || op.call(this, pp), pp.contentDocument && this.mirror.removeNodeFromMap(pp.contentDocument)
               };
-              Ex.addEventListener("pagehide", Kx), Hx || (Hx = new Set, this.pageHideHandlers.set(xx, Hx)), Hx.add({
-                win: Ex,
-                handler: Kx
+              op.addEventListener("pagehide", Zp), gp || (gp = new Set, this.pageHideHandlers.set(pp, gp)), gp.add({
+                win: op,
+                handler: Zp
               })
-            })), null === (Hx = this.loadListener) || void 0 === Hx || Hx.call(this, xx), xx.contentDocument && xx.contentDocument.adoptedStyleSheets && xx.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(xx.contentDocument.adoptedStyleSheets, this.mirror.getId(xx.contentDocument))
+            })), null === (gp = this.loadListener) || void 0 === gp || gp.call(this, pp), pp.contentDocument && pp.contentDocument.adoptedStyleSheets && pp.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(pp.contentDocument.adoptedStyleSheets, this.mirror.getId(pp.contentDocument))
           }
-          handleMessage(xx) {
-            const Ex = xx;
-            if ("rrweb" !== Ex.data.type || Ex.origin !== Ex.data.origin) return;
-            if (!xx.source) return;
-            const Hx = this.crossOriginIframeMap.get(xx.source);
-            if (!Hx) return;
-            const Kx = this.transformCrossOriginEvent(Hx, Ex.data.event);
-            Kx && this.wrappedEmit(Kx, Ex.data.isCheckout)
+          handleMessage(pp) {
+            const op = pp;
+            if ("rrweb" !== op.data.type || op.origin !== op.data.origin) return;
+            if (!pp.source) return;
+            const gp = this.crossOriginIframeMap.get(pp.source);
+            if (!gp) return;
+            const Zp = this.transformCrossOriginEvent(gp, op.data.event);
+            Zp && this.wrappedEmit(Zp, op.data.isCheckout)
           }
-          transformCrossOriginEvent(xx, Ex) {
-            switch (Ex.type) {
-              case ox.FullSnapshot: {
-                this.crossOriginIframeMirror.reset(xx), this.crossOriginIframeStyleMirror.reset(xx), this.replaceIdOnNode(Ex.data.node, xx);
-                const Hx = Ex.data.node.id;
-                return this.crossOriginIframeRootIdMap.set(xx, Hx), this.patchRootIdOnNode(Ex.data.node, Hx), this.trackIframeContent(xx, Ex.data.node), {
-                  timestamp: Ex.timestamp,
-                  type: ox.IncrementalSnapshot,
+          transformCrossOriginEvent(pp, op) {
+            switch (op.type) {
+              case Dp.FullSnapshot: {
+                this.crossOriginIframeMirror.reset(pp), this.crossOriginIframeStyleMirror.reset(pp), this.replaceIdOnNode(op.data.node, pp);
+                const gp = op.data.node.id;
+                return this.crossOriginIframeRootIdMap.set(pp, gp), this.patchRootIdOnNode(op.data.node, gp), this.trackIframeContent(pp, op.data.node), {
+                  timestamp: op.timestamp,
+                  type: Dp.IncrementalSnapshot,
                   data: {
-                    source: fx.Mutation,
+                    source: ap.Mutation,
                     adds: [{
-                      parentId: this.mirror.getId(xx),
+                      parentId: this.mirror.getId(pp),
                       nextId: null,
-                      node: Ex.data.node
+                      node: op.data.node
                     }],
                     removes: [],
                     texts: [],
@@ -3013,436 +3013,436 @@ export const modules = {
                   }
                 }
               }
-              case ox.Meta:
-              case ox.Load:
-              case ox.DomContentLoaded:
+              case Dp.Meta:
+              case Dp.Load:
+              case Dp.DomContentLoaded:
                 return !1;
-              case ox.Plugin:
-                return Ex;
-              case ox.Custom:
-                return this.replaceIds(Ex.data.payload, xx, ["id", "parentId", "previousId", "nextId"]), Ex;
-              case ox.IncrementalSnapshot:
-                switch (Ex.data.source) {
-                  case fx.Mutation:
-                    return Ex.data.adds.forEach((Ex => {
-                      this.replaceIds(Ex, xx, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Ex.node, xx);
-                      const Hx = this.crossOriginIframeRootIdMap.get(xx);
-                      Hx && this.patchRootIdOnNode(Ex.node, Hx)
-                    })), Ex.data.removes.forEach((Ex => {
-                      this.replaceIds(Ex, xx, ["parentId", "id"])
-                    })), Ex.data.attributes.forEach((Ex => {
-                      this.replaceIds(Ex, xx, ["id"])
-                    })), Ex.data.texts.forEach((Ex => {
-                      this.replaceIds(Ex, xx, ["id"])
-                    })), Ex;
-                  case fx.Drag:
-                  case fx.TouchMove:
-                  case fx.MouseMove:
-                    return Ex.data.positions.forEach((Ex => {
-                      this.replaceIds(Ex, xx, ["id"])
-                    })), Ex;
-                  case fx.ViewportResize:
+              case Dp.Plugin:
+                return op;
+              case Dp.Custom:
+                return this.replaceIds(op.data.payload, pp, ["id", "parentId", "previousId", "nextId"]), op;
+              case Dp.IncrementalSnapshot:
+                switch (op.data.source) {
+                  case ap.Mutation:
+                    return op.data.adds.forEach((op => {
+                      this.replaceIds(op, pp, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(op.node, pp);
+                      const gp = this.crossOriginIframeRootIdMap.get(pp);
+                      gp && this.patchRootIdOnNode(op.node, gp)
+                    })), op.data.removes.forEach((op => {
+                      this.replaceIds(op, pp, ["parentId", "id"])
+                    })), op.data.attributes.forEach((op => {
+                      this.replaceIds(op, pp, ["id"])
+                    })), op.data.texts.forEach((op => {
+                      this.replaceIds(op, pp, ["id"])
+                    })), op;
+                  case ap.Drag:
+                  case ap.TouchMove:
+                  case ap.MouseMove:
+                    return op.data.positions.forEach((op => {
+                      this.replaceIds(op, pp, ["id"])
+                    })), op;
+                  case ap.ViewportResize:
                     return !1;
-                  case fx.MediaInteraction:
-                  case fx.MouseInteraction:
-                  case fx.Scroll:
-                  case fx.CanvasMutation:
-                  case fx.Input:
-                    return this.replaceIds(Ex.data, xx, ["id"]), Ex;
-                  case fx.StyleSheetRule:
-                  case fx.StyleDeclaration:
-                    return this.replaceIds(Ex.data, xx, ["id"]), this.replaceStyleIds(Ex.data, xx, ["styleId"]), Ex;
-                  case fx.Font:
-                    return Ex;
-                  case fx.Selection:
-                    return Ex.data.Ph.forEach((Ex => {
-                      this.replaceIds(Ex, xx, ["start", "end"])
-                    })), Ex;
-                  case fx.AdoptedStyleSheet:
-                    var Hx;
-                    return this.replaceIds(Ex.data, xx, ["id"]), this.replaceStyleIds(Ex.data, xx, ["styleIds"]), null === (Hx = Ex.data.styles) || void 0 === Hx || Hx.forEach((Ex => {
-                      this.replaceStyleIds(Ex, xx, ["styleId"])
-                    })), Ex
+                  case ap.MediaInteraction:
+                  case ap.MouseInteraction:
+                  case ap.Scroll:
+                  case ap.CanvasMutation:
+                  case ap.Input:
+                    return this.replaceIds(op.data, pp, ["id"]), op;
+                  case ap.StyleSheetRule:
+                  case ap.StyleDeclaration:
+                    return this.replaceIds(op.data, pp, ["id"]), this.replaceStyleIds(op.data, pp, ["styleId"]), op;
+                  case ap.Font:
+                    return op;
+                  case ap.Selection:
+                    return op.data.tl.forEach((op => {
+                      this.replaceIds(op, pp, ["start", "end"])
+                    })), op;
+                  case ap.AdoptedStyleSheet:
+                    var gp;
+                    return this.replaceIds(op.data, pp, ["id"]), this.replaceStyleIds(op.data, pp, ["styleIds"]), null === (gp = op.data.styles) || void 0 === gp || gp.forEach((op => {
+                      this.replaceStyleIds(op, pp, ["styleId"])
+                    })), op
                 }
             }
             return !1
           }
-          replace(xx, Ex, Hx, Kx) {
-            for (const rx of Kx)(Array.isArray(Ex[rx]) || "number" == typeof Ex[rx]) && (Ex[rx] = Array.isArray(Ex[rx]) ? xx.getIds(Hx, Ex[rx]) : xx.getId(Hx, Ex[rx]));
-            return Ex
+          replace(pp, op, gp, Zp) {
+            for (const Tp of Zp)(Array.isArray(op[Tp]) || "number" == typeof op[Tp]) && (op[Tp] = Array.isArray(op[Tp]) ? pp.getIds(gp, op[Tp]) : pp.getId(gp, op[Tp]));
+            return op
           }
-          replaceIds(xx, Ex, Hx) {
-            return this.replace(this.crossOriginIframeMirror, xx, Ex, Hx)
+          replaceIds(pp, op, gp) {
+            return this.replace(this.crossOriginIframeMirror, pp, op, gp)
           }
-          replaceStyleIds(xx, Ex, Hx) {
-            return this.replace(this.crossOriginIframeStyleMirror, xx, Ex, Hx)
+          replaceStyleIds(pp, op, gp) {
+            return this.replace(this.crossOriginIframeStyleMirror, pp, op, gp)
           }
-          replaceIdOnNode(xx, Ex) {
-            this.replaceIds(xx, Ex, ["id", "rootId"]), "childNodes" in xx && xx.childNodes.forEach((xx => {
-              this.replaceIdOnNode(xx, Ex)
+          replaceIdOnNode(pp, op) {
+            this.replaceIds(pp, op, ["id", "rootId"]), "childNodes" in pp && pp.childNodes.forEach((pp => {
+              this.replaceIdOnNode(pp, op)
             }))
           }
-          patchRootIdOnNode(xx, Ex) {
-            xx.type === Px.Document || xx.rootId || (xx.rootId = Ex), "childNodes" in xx && xx.childNodes.forEach((xx => {
-              this.patchRootIdOnNode(xx, Ex)
+          patchRootIdOnNode(pp, op) {
+            pp.type === jp.Document || pp.rootId || (pp.rootId = op), "childNodes" in pp && pp.childNodes.forEach((pp => {
+              this.patchRootIdOnNode(pp, op)
             }))
           }
-          removeIframeById(xx) {
-            const Ex = this.attachedIframes.get(xx),
-              Hx = (null == Ex ? void 0 : Ex.element) || this.iframeElementsById.get(xx) || this.mirror.HJ(xx);
-            if (this.iframeElementsById.delete(xx), Hx) {
-              const xx = Hx.contentWindow,
-                Ex = this.attachedWindows.get(Hx);
-              Ex && (Ex.forEach((xx => {
-                const Ex = this.nestedIframeListeners.get(xx);
-                Ex && (BH(xx, "message", Ex), this.nestedIframeListeners.delete(xx)), this.crossOriginIframeMap.delete(xx)
-              })), this.attachedWindows.delete(Hx)), xx && this.nestedIframeListeners.has(xx) && (BH(xx, "message", this.nestedIframeListeners.get(xx)), this.nestedIframeListeners.delete(xx)), xx && this.crossOriginIframeMap.delete(xx), this.iframes.delete(Hx), this.disposeLoadListeners(Hx), this.removePageHideListener(Hx);
-              const Kx = this.attachedDocuments.get(Hx);
-              Kx && (Kx.forEach((xx => {
-                oH((() => this.mirror.removeNodeFromMap(xx)))
-              })), oH((() => JH(Hx, Kx))), this.attachedDocuments.delete(Hx))
+          removeIframeById(pp) {
+            const op = this.attachedIframes.get(pp),
+              gp = (null == op ? void 0 : op.element) || this.iframeElementsById.get(pp) || this.mirror.iG(pp);
+            if (this.iframeElementsById.delete(pp), gp) {
+              const pp = gp.contentWindow,
+                op = this.attachedWindows.get(gp);
+              op && (op.forEach((pp => {
+                const op = this.nestedIframeListeners.get(pp);
+                op && (Bg(pp, "message", op), this.nestedIframeListeners.delete(pp)), this.crossOriginIframeMap.delete(pp)
+              })), this.attachedWindows.delete(gp)), pp && this.nestedIframeListeners.has(pp) && (Bg(pp, "message", this.nestedIframeListeners.get(pp)), this.nestedIframeListeners.delete(pp)), pp && this.crossOriginIframeMap.delete(pp), this.iframes.delete(gp), this.disposeLoadListeners(gp), this.removePageHideListener(gp);
+              const Zp = this.attachedDocuments.get(gp);
+              Zp && (Zp.forEach((pp => {
+                Ig((() => this.mirror.removeNodeFromMap(pp)))
+              })), Ig((() => Qg(gp, Zp))), this.attachedDocuments.delete(gp))
             }
-            Ex && this.attachedIframes.delete(xx)
+            op && this.attachedIframes.delete(pp)
           }
           cleanupDetachedIframes() {
             if (0 === this.attachedIframes.size) return;
-            const xx = [];
-            this.attachedIframes.forEach(((Ex, Hx) => {
-              this.mirror.has(Hx) || xx.push(Hx)
-            })), xx.forEach((xx => this.removeIframeById(xx)))
+            const pp = [];
+            this.attachedIframes.forEach(((op, gp) => {
+              this.mirror.has(gp) || pp.push(gp)
+            })), pp.forEach((pp => this.removeIframeById(pp)))
           }
           reattachIframes() {
-            this.attachedIframes.forEach(((xx, Ex) => {
+            this.attachedIframes.forEach(((pp, op) => {
               let {
-                content: Hx
-              } = xx;
-              this.mirror.has(Ex) ? this.mutationCb({
+                content: gp
+              } = pp;
+              this.mirror.has(op) ? this.mutationCb({
                 adds: [{
-                  parentId: Ex,
+                  parentId: op,
                   nextId: null,
-                  node: Hx
+                  node: gp
                 }],
                 removes: [],
                 texts: [],
                 attributes: [],
                 isAttachIframe: !0
-              }) : this.attachedIframes.delete(Ex)
+              }) : this.attachedIframes.delete(op)
             }))
           }
           destroy() {
-            this.recordCrossOriginIframes && BH(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((xx, Ex) => {
-              BH(Ex, "message", xx)
+            this.recordCrossOriginIframes && Bg(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((pp, op) => {
+              Bg(op, "message", pp)
             })), this.nestedIframeListeners.clear();
-            const xx = new Set;
-            this.iframeElementsById.forEach((Ex => xx.add(Ex))), this.attachedIframes.forEach((Ex => {
+            const pp = new Set;
+            this.iframeElementsById.forEach((op => pp.add(op))), this.attachedIframes.forEach((op => {
               let {
-                element: Hx
-              } = Ex;
-              return xx.add(Hx)
-            })), xx.forEach((xx => {
-              this.disposeLoadListeners(xx), this.removePageHideListener(xx)
+                element: gp
+              } = op;
+              return pp.add(gp)
+            })), pp.forEach((pp => {
+              this.disposeLoadListeners(pp), this.removePageHideListener(pp)
             })), this.crossOriginIframeMirror.reset(), this.crossOriginIframeStyleMirror.reset(), this.attachedIframes.clear(), this.crossOriginIframeMap = new WeakMap, this.iframes = new WeakMap, this.crossOriginIframeRootIdMap = new WeakMap, this.loadListenerDisposers = new WeakMap, this.pageHideHandlers = new WeakMap, this.attachedDocuments = new WeakMap, this.attachedWindows = new WeakMap, this.iframeElementsById = new Map
           }
         },
-        EK = class {
-          constructor(xx) {
-            rE(this, "shadowDoms", new WeakSet), rE(this, "mutationCb", void 0), rE(this, "scrollCb", void 0), rE(this, "bypassOptions", void 0), rE(this, "mirror", void 0), rE(this, "restoreHandlers", []), this.mutationCb = xx.mutationCb, this.scrollCb = xx.scrollCb, this.bypassOptions = xx.bypassOptions, this.mirror = xx.mirror, this.init()
+        TZ = class {
+          constructor(pp) {
+            zo(this, "shadowDoms", new WeakSet), zo(this, "mutationCb", void 0), zo(this, "scrollCb", void 0), zo(this, "bypassOptions", void 0), zo(this, "mirror", void 0), zo(this, "restoreHandlers", []), this.mutationCb = pp.mutationCb, this.scrollCb = pp.scrollCb, this.bypassOptions = pp.bypassOptions, this.mirror = pp.mirror, this.init()
           }
           init() {
             this.reset(), this.patchAttachShadow(Element, document)
           }
-          addShadowRoot(xx, Ex) {
-            var Hx, rx;
-            if (!oE(xx)) return;
-            if (this.shadowDoms.has(xx)) return;
-            this.shadowDoms.add(xx);
-            const vx = null !== (Hx = null === (rx = nx.host(xx)) || void 0 === rx ? void 0 : rx.ownerDocument) && void 0 !== Hx ? Hx : Ex,
+          addShadowRoot(pp, op) {
+            var gp, Tp;
+            if (!ao(pp)) return;
+            if (this.shadowDoms.has(pp)) return;
+            this.shadowDoms.add(pp);
+            const zp = null !== (gp = null === (Tp = sp.host(pp)) || void 0 === Tp ? void 0 : Tp.ownerDocument) && void 0 !== gp ? gp : op,
               {
-                observer: Bx,
-                buffer: ox
-              } = kH(Kx(Kx({}, this.bypassOptions), {}, {
-                doc: vx,
+                observer: Op,
+                buffer: Dp
+              } = Yg(Zp(Zp({}, this.bypassOptions), {}, {
+                doc: zp,
                 mutationCb: this.mutationCb,
                 mirror: this.mirror,
                 shadowDomManager: this
-              }), xx);
+              }), pp);
             this.restoreHandlers.push({
-              doc: vx,
+              doc: zp,
               handler() {
-                Bx.disconnect(), ox.destroy(), ox.releaseCanvasManager();
-                const xx = yH.indexOf(ox); - 1 !== xx && yH.splice(xx, 1)
+                Op.disconnect(), Dp.destroy(), Dp.releaseCanvasManager();
+                const pp = Hg.indexOf(Dp); - 1 !== pp && Hg.splice(pp, 1)
               }
             }), this.restoreHandlers.push({
-              doc: vx,
-              handler: MH(Kx(Kx({}, this.bypassOptions), {}, {
+              doc: zp,
+              handler: xg(Zp(Zp({}, this.bypassOptions), {}, {
                 scrollCb: this.scrollCb,
-                doc: xx,
+                doc: pp,
                 mirror: this.mirror
               }))
             }), setTimeout((() => {
-              xx.adoptedStyleSheets && xx.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(xx.adoptedStyleSheets, this.mirror.getId(nx.host(xx))), this.restoreHandlers.push({
-                doc: vx,
-                handler: WH({
+              pp.adoptedStyleSheets && pp.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(pp.adoptedStyleSheets, this.mirror.getId(sp.host(pp))), this.restoreHandlers.push({
+                doc: zp,
+                handler: fg({
                   mirror: this.mirror,
                   stylesheetManager: this.bypassOptions.stylesheetManager
-                }, xx)
+                }, pp)
               })
             }), 0)
           }
-          observeAttachShadow(xx) {
-            oH((() => {
-              const Ex = xx.contentWindow,
-                Hx = xx.contentDocument;
-              Ex && Hx && this.patchAttachShadow(Ex.Element, Hx)
+          observeAttachShadow(pp) {
+            Ig((() => {
+              const op = pp.contentWindow,
+                gp = pp.contentDocument;
+              op && gp && this.patchAttachShadow(op.Element, gp)
             }))
           }
-          patchAttachShadow(xx, Ex) {
-            const Hx = this;
+          patchAttachShadow(pp, op) {
+            const gp = this;
             this.restoreHandlers.push({
-              doc: Ex,
-              handler: Qx(xx.prototype, "attachShadow", (function(xx) {
-                return function(Kx) {
-                  const rx = xx.call(this, Kx),
-                    vx = nx.shadowRoot(this);
-                  return vx && nH(this) && Hx.addShadowRoot(vx, Ex), rx
+              doc: op,
+              handler: yp(pp.prototype, "attachShadow", (function(pp) {
+                return function(Zp) {
+                  const Tp = pp.call(this, Zp),
+                    zp = sp.shadowRoot(this);
+                  return zp && kg(this) && gp.addShadowRoot(zp, op), Tp
                 }
               }))
             })
           }
           reset() {
-            this.restoreHandlers.forEach((xx => {
+            this.restoreHandlers.forEach((pp => {
               let {
-                handler: Ex
-              } = xx;
+                handler: op
+              } = pp;
               try {
-                Ex()
-              } catch (Ex) {}
+                op()
+              } catch (op) {}
             })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
           }
-          resetForDoc(xx) {
-            const Ex = [];
-            for (const Hx of this.restoreHandlers)
-              if (Hx.doc === xx) try {
-                Hx.handler()
-              } catch (xx) {} else Ex.push(Hx);
-            this.restoreHandlers = Ex
+          resetForDoc(pp) {
+            const op = [];
+            for (const gp of this.restoreHandlers)
+              if (gp.doc === pp) try {
+                gp.handler()
+              } catch (pp) {} else op.push(gp);
+            this.restoreHandlers = op
           }
         },
-        HK = "skip-frame";
+        zZ = "skip-frame";
 
-      function KK(xx) {
-        if ("object" != typeof xx || null === xx) return !1;
+      function OZ(pp) {
+        if ("object" != typeof pp || null === pp) return !1;
         const {
-          x: Ex,
-          y: Hx,
-          width: Kx,
-          height: rx
-        } = xx;
-        return Number.isFinite(Ex) && Number.isFinite(Hx) && Number.isFinite(Kx) && Number.isFinite(rx) && Kx >= 0 && rx >= 0
+          x: op,
+          y: gp,
+          width: Zp,
+          height: Tp
+        } = pp;
+        return Number.isFinite(op) && Number.isFinite(gp) && Number.isFinite(Zp) && Number.isFinite(Tp) && Zp >= 0 && Tp >= 0
       }
-      for (var rK = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", vK = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), BK = 0; 64 > BK; BK++) vK[rK.charCodeAt(BK)] = BK;
-      var oK = function(xx) {
-          var Ex, Hx = new Uint8Array(xx),
-            Kx = Hx.length,
-            rx = "";
-          for (Ex = 0; Kx > Ex; Ex += 3) rx += rK[Hx[Ex] >> 2], rx += rK[(3 & Hx[Ex]) << 4 | Hx[Ex + 1] >> 4], rx += rK[(15 & Hx[Ex + 1]) << 2 | Hx[Ex + 2] >> 6], rx += rK[63 & Hx[Ex + 2]];
-          return Kx % 3 == 2 ? rx = rx.substring(0, rx.length - 1) + "=" : Kx % 3 == 1 && (rx = rx.substring(0, rx.length - 2) + "=="), rx
+      for (var DZ = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", aZ = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), BZ = 0; 64 > BZ; BZ++) aZ[DZ.charCodeAt(BZ)] = BZ;
+      var IZ = function(pp) {
+          var op, gp = new Uint8Array(pp),
+            Zp = gp.length,
+            Tp = "";
+          for (op = 0; Zp > op; op += 3) Tp += DZ[gp[op] >> 2], Tp += DZ[(3 & gp[op]) << 4 | gp[op + 1] >> 4], Tp += DZ[(15 & gp[op + 1]) << 2 | gp[op + 2] >> 6], Tp += DZ[63 & gp[op + 2]];
+          return Zp % 3 == 2 ? Tp = Tp.substring(0, Tp.length - 1) + "=" : Zp % 3 == 1 && (Tp = Tp.substring(0, Tp.length - 2) + "=="), Tp
         },
-        fK = !1,
-        cK = new Map,
-        TK = (xx, Ex, Hx) => {
-          if (!xx || !PK(xx, Ex) && "object" != typeof xx) return;
-          const Kx = function(xx, Ex) {
-            let Hx = cK.get(xx);
-            return Hx || (Hx = new Map, cK.set(xx, Hx)), Hx.has(Ex) || Hx.set(Ex, []), Hx.get(Ex)
-          }(Hx, xx.constructor.name);
-          let rx = Kx.indexOf(xx);
-          return -1 === rx && (rx = Kx.length, Kx.push(xx)), rx
+        lZ = !1,
+        bZ = new Map,
+        jZ = (pp, op, gp) => {
+          if (!pp || !iZ(pp, op) && "object" != typeof pp) return;
+          const Zp = function(pp, op) {
+            let gp = bZ.get(pp);
+            return gp || (gp = new Map, bZ.set(pp, gp)), gp.has(op) || gp.set(op, []), gp.get(op)
+          }(gp, pp.constructor.name);
+          let Tp = Zp.indexOf(pp);
+          return -1 === Tp && (Tp = Zp.length, Zp.push(pp)), Tp
         };
 
-      function pK(xx, Ex, Hx, Kx) {
-        if (xx instanceof Array) return xx.map((xx => pK(xx, Ex, Hx, Kx)));
-        if (null === xx) return xx;
-        if (xx instanceof Float32Array || xx instanceof Float64Array || xx instanceof Int32Array || xx instanceof Uint32Array || xx instanceof Uint8Array || xx instanceof Uint16Array || xx instanceof Int16Array || xx instanceof Int8Array || xx instanceof Uint8ClampedArray) return {
-          rr_type: xx.constructor.name,
-          args: [Object.values(xx)]
+      function qZ(pp, op, gp, Zp) {
+        if (pp instanceof Array) return pp.map((pp => qZ(pp, op, gp, Zp)));
+        if (null === pp) return pp;
+        if (pp instanceof Float32Array || pp instanceof Float64Array || pp instanceof Int32Array || pp instanceof Uint32Array || pp instanceof Uint8Array || pp instanceof Uint16Array || pp instanceof Int16Array || pp instanceof Int8Array || pp instanceof Uint8ClampedArray) return {
+          rr_type: pp.constructor.name,
+          args: [Object.values(pp)]
         };
-        if (xx instanceof ArrayBuffer) return {
-          rr_type: xx.constructor.name,
-          base64: oK(xx)
+        if (pp instanceof ArrayBuffer) return {
+          rr_type: pp.constructor.name,
+          base64: IZ(pp)
         };
-        if (xx instanceof DataView) return {
-          rr_type: xx.constructor.name,
-          args: [pK(xx.buffer, Ex, Hx, Kx), xx.byteOffset, xx.byteLength]
+        if (pp instanceof DataView) return {
+          rr_type: pp.constructor.name,
+          args: [qZ(pp.buffer, op, gp, Zp), pp.byteOffset, pp.byteLength]
         };
-        if (xx instanceof HTMLImageElement) {
-          const Ex = xx.constructor.name,
+        if (pp instanceof HTMLImageElement) {
+          const op = pp.constructor.name,
             {
-              src: Hx
-            } = xx;
+              src: gp
+            } = pp;
           return {
-            rr_type: Ex,
-            src: Hx
+            rr_type: op,
+            src: gp
           }
         }
-        if (xx instanceof HTMLCanvasElement) {
-          const Ex = "HTMLImageElement";
-          let Hx;
+        if (pp instanceof HTMLCanvasElement) {
+          const op = "HTMLImageElement";
+          let gp;
           try {
-            Hx = xx.toDataURL(Kx.type, Kx.quality)
-          } catch (xx) {
-            throw function(xx) {
-              "SecurityError" === (null == xx ? void 0 : xx.name) ? fK || (fK = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", xx)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", xx)
-            }(xx), xx
+            gp = pp.toDataURL(Zp.type, Zp.quality)
+          } catch (pp) {
+            throw function(pp) {
+              "SecurityError" === (null == pp ? void 0 : pp.name) ? lZ || (lZ = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", pp)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", pp)
+            }(pp), pp
           }
           return {
-            rr_type: Ex,
-            src: Hx
+            rr_type: op,
+            src: gp
           }
         }
-        return xx instanceof ImageData ? {
-          rr_type: xx.constructor.name,
-          args: [pK(xx.data, Ex, Hx, Kx), xx.width, xx.height]
-        } : PK(xx, Ex) || "object" == typeof xx ? {
-          rr_type: xx.constructor.name,
-          index: TK(xx, Ex, Hx)
-        } : xx
+        return pp instanceof ImageData ? {
+          rr_type: pp.constructor.name,
+          args: [qZ(pp.data, op, gp, Zp), pp.width, pp.height]
+        } : iZ(pp, op) || "object" == typeof pp ? {
+          rr_type: pp.constructor.name,
+          index: jZ(pp, op, gp)
+        } : pp
       }
-      var hK = (xx, Ex, Hx, Kx) => xx.map((xx => pK(xx, Ex, Hx, Kx))),
-        PK = (xx, Ex) => {
-          const Hx = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((xx => "function" == typeof Ex[xx]));
-          return Boolean(Hx.find((Hx => xx instanceof Ex[Hx])))
+      var CZ = (pp, op, gp, Zp) => pp.map((pp => qZ(pp, op, gp, Zp))),
+        iZ = (pp, op) => {
+          const gp = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((pp => "function" == typeof op[pp]));
+          return Boolean(gp.find((gp => pp instanceof op[gp])))
         },
-        ZK = ["webgl", "webgl2"];
+        UZ = ["webgl", "webgl2"];
 
-      function jK(xx) {
-        return "nodeType" in xx
+      function rZ(pp) {
+        return "nodeType" in pp
       }
 
-      function YK(xx, Ex, Hx, rx) {
-        const vx = [];
+      function dZ(pp, op, gp, Tp) {
+        const zp = [];
         try {
-          if (rx) {
-            const rx = function(xx, Ex, Hx) {
-              const rx = xx.GPUCanvasContext;
-              if ((null == rx ? void 0 : rx.prototype) && "function" == typeof rx.prototype.configure) return Qx(rx.prototype, "configure", (function(rx) {
-                return function(vx) {
-                  const Bx = function(xx) {
+          if (Tp) {
+            const Tp = function(pp, op, gp) {
+              const Tp = pp.GPUCanvasContext;
+              if ((null == Tp ? void 0 : Tp.prototype) && "function" == typeof Tp.prototype.configure) return yp(Tp.prototype, "configure", (function(Tp) {
+                return function(zp) {
+                  const Op = function(pp) {
                     const {
-                      canvas: Ex
-                    } = xx;
-                    return Ex && "object" == typeof Ex ? Ex : null
+                      canvas: op
+                    } = pp;
+                    return op && "object" == typeof op ? op : null
                   }(this);
-                  if (!Bx || jK(Bx) && dH(Bx, Ex, Hx, !0)) return rx.call(this, vx);
-                  jK(Bx) && !("__context" in Bx) && (Bx.__context = "webgpu");
-                  const ox = function(xx) {
-                    const Ex = xx.GPUTextureUsage;
-                    return Ex ? Ex.COPY_SRC | Ex.RENDER_ATTACHMENT : null
-                  }(xx);
-                  return rx.call(this, null !== ox && vx ? Kx(Kx({}, vx), {}, {
-                    usage: "number" == typeof vx.usage ? vx.usage | ox : ox
-                  }) : vx)
+                  if (!Op || rZ(Op) && vg(Op, op, gp, !0)) return Tp.call(this, zp);
+                  rZ(Op) && !("__context" in Op) && (Op.__context = "webgpu");
+                  const Dp = function(pp) {
+                    const op = pp.GPUTextureUsage;
+                    return op ? op.COPY_SRC | op.RENDER_ATTACHMENT : null
+                  }(pp);
+                  return Tp.call(this, null !== Dp && zp ? Zp(Zp({}, zp), {}, {
+                    usage: "number" == typeof zp.usage ? zp.usage | Dp : Dp
+                  }) : zp)
                 }
               }))
-            }(xx, Ex, Hx);
-            rx && vx.push(rx)
+            }(pp, op, gp);
+            Tp && zp.push(Tp)
           }
-          const Bx = Qx(xx.HTMLCanvasElement.prototype, "getContext", (function(xx) {
-            return function(Kx) {
-              const vx = function(xx) {
-                return "experimental-webgl" === xx ? "webgl" : xx
-              }(Kx);
-              for (var Bx = arguments.length, ox = new Array(Bx > 1 ? Bx - 1 : 0), fx = 1; fx < Bx; fx++) ox[fx - 1] = arguments[fx];
-              if (!dH(this, Ex, Hx, !0) && ("__context" in this || (this.__context = vx), rx && ZK.includes(vx)))
-                if (ox[0] && "object" == typeof ox[0]) {
-                  const xx = ox[0];
-                  xx.preserveDrawingBuffer || (xx.preserveDrawingBuffer = !0)
-                } else ox.splice(0, 1, {
+          const Op = yp(pp.HTMLCanvasElement.prototype, "getContext", (function(pp) {
+            return function(Zp) {
+              const zp = function(pp) {
+                return "experimental-webgl" === pp ? "webgl" : pp
+              }(Zp);
+              for (var Op = arguments.length, Dp = new Array(Op > 1 ? Op - 1 : 0), ap = 1; ap < Op; ap++) Dp[ap - 1] = arguments[ap];
+              if (!vg(this, op, gp, !0) && ("__context" in this || (this.__context = zp), Tp && UZ.includes(zp)))
+                if (Dp[0] && "object" == typeof Dp[0]) {
+                  const pp = Dp[0];
+                  pp.preserveDrawingBuffer || (pp.preserveDrawingBuffer = !0)
+                } else Dp.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 });
-              return xx.apply(this, [Kx, ...ox])
+              return pp.apply(this, [Zp, ...Dp])
             }
           }));
-          vx.push(Bx)
-        } catch (xx) {
+          zp.push(Op)
+        } catch (pp) {
           console.warn("failed to patch HTMLCanvasElement.prototype.getContext")
         }
         return () => {
-          vx.forEach((xx => xx()))
+          zp.forEach((pp => pp()))
         }
       }
 
-      function SK(xx, Ex, Hx, Kx, rx, vx, Bx) {
-        const ox = [],
-          fx = Object.getOwnPropertyNames(xx);
-        for (const cx of fx)
-          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(cx)) try {
-            if ("function" != typeof xx[cx]) continue;
-            const fx = Qx(xx, cx, (function(xx) {
+      function VZ(pp, op, gp, Zp, Tp, zp, Op) {
+        const Dp = [],
+          ap = Object.getOwnPropertyNames(pp);
+        for (const Bp of ap)
+          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(Bp)) try {
+            if ("function" != typeof pp[Bp]) continue;
+            const ap = yp(pp, Bp, (function(pp) {
               return function() {
-                for (var ox = arguments.length, fx = new Array(ox), Tx = 0; Tx < ox; Tx++) fx[Tx] = arguments[Tx];
-                const px = xx.apply(this, fx);
-                if (TK(px, vx, this), this.canvas && "tagName" in this.canvas && !dH(this.canvas, Kx, rx, !0)) {
-                  let Kx;
+                for (var Dp = arguments.length, ap = new Array(Dp), Ip = 0; Ip < Dp; Ip++) ap[Ip] = arguments[Ip];
+                const lp = pp.apply(this, ap);
+                if (jZ(lp, zp, this), this.canvas && "tagName" in this.canvas && !vg(this.canvas, Zp, Tp, !0)) {
+                  let Zp;
                   try {
-                    Kx = hK(fx, vx, this, Bx)
-                  } catch (xx) {}
-                  Kx && Hx(this.canvas, {
-                    type: Ex,
-                    property: cx,
-                    args: Kx
+                    Zp = CZ(ap, zp, this, Op)
+                  } catch (pp) {}
+                  Zp && gp(this.canvas, {
+                    type: op,
+                    property: Bp,
+                    args: Zp
                   })
                 }
-                return px
+                return lp
               }
             }));
-            ox.push(fx)
-          } catch (vx) {
-            const Bx = hH(xx, cx, {
-              set(xx) {
-                this.canvas && "tagName" in this.canvas && !dH(this.canvas, Kx, rx, !0) && Hx(this.canvas, {
-                  type: Ex,
-                  property: cx,
-                  args: [xx],
+            Dp.push(ap)
+          } catch (zp) {
+            const Op = Cg(pp, Bp, {
+              set(pp) {
+                this.canvas && "tagName" in this.canvas && !vg(this.canvas, Zp, Tp, !0) && gp(this.canvas, {
+                  type: op,
+                  property: Bp,
+                  args: [pp],
                   setter: !0
                 })
               }
             });
-            ox.push(Bx)
+            Dp.push(Op)
           }
-        return ox
+        return Dp
       }
-      var dK = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
-        GK = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", dK], {
+      var vZ = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
+        SZ = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", vZ], {
           type: "text/javascript;charset=utf-8"
         });
 
-      function uK(xx) {
-        let Ex;
+      function RZ(pp) {
+        let op;
         try {
-          if (Ex = GK && (self.URL || self.webkitURL).createObjectURL(GK), !Ex) throw "";
-          const Hx = new Worker(Ex, {
-            name: null == xx ? void 0 : xx.name
+          if (op = SZ && (self.URL || self.webkitURL).createObjectURL(SZ), !op) throw "";
+          const gp = new Worker(op, {
+            name: null == pp ? void 0 : pp.name
           });
-          return Hx.addEventListener("error", (() => {
-            (self.URL || self.webkitURL).revokeObjectURL(Ex)
-          })), Hx
-        } catch (Ex) {
-          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(dK), {
-            name: null == xx ? void 0 : xx.name
+          return gp.addEventListener("error", (() => {
+            (self.URL || self.webkitURL).revokeObjectURL(op)
+          })), gp
+        } catch (op) {
+          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(vZ), {
+            name: null == pp ? void 0 : pp.name
           })
         }
       }
-      var aK = "A page CSP that omits blob: from worker-src or script-src blocks it";
+      var FZ = "A page CSP that omits blob: from worker-src or script-src blocks it";
 
-      function RK(xx) {
-        for (var Ex = arguments.length, Hx = new Array(Ex > 1 ? Ex - 1 : 0), Kx = 1; Kx < Ex; Kx++) Hx[Kx - 1] = arguments[Kx];
-        console.warn(`[replay] canvas capture: ${xx}`, ...Hx)
+      function AZ(pp) {
+        for (var op = arguments.length, gp = new Array(op > 1 ? op - 1 : 0), Zp = 1; Zp < op; Zp++) gp[Zp - 1] = arguments[Zp];
+        console.warn(`[replay] canvas capture: ${pp}`, ...gp)
       }
-      var tK, AK, bK, QK = class {
+      var yZ, sZ, JZ, LZ = class {
           onFullSnapshot() {
-            var xx;
-            null === (xx = this.resetFrameDedup) || void 0 === xx || xx.call(this)
+            var pp;
+            null === (pp = this.resetFrameDedup) || void 0 === pp || pp.call(this)
           }
           acquire() {
             this.refCount += 1
@@ -3465,66 +3465,66 @@ export const modules = {
           unlock() {
             this.locked = !1
           }
-          constructor(xx) {
-            rE(this, "pendingCanvasMutations", new Map), rE(this, "rafStamps", {
+          constructor(pp) {
+            zo(this, "pendingCanvasMutations", new Map), zo(this, "rafStamps", {
               latestId: 0,
               invokeId: null
-            }), rE(this, "mirror", void 0), rE(this, "mutationCb", void 0), rE(this, "resetObservers", void 0), rE(this, "frozen", !1), rE(this, "locked", !1), rE(this, "rafIdTimestamp", null), rE(this, "rafIdFlush", null), rE(this, "refCount", 0), rE(this, "torndown", !1), rE(this, "resetFrameDedup", null), rE(this, "processMutation", ((xx, Ex) => {
-              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(xx) || this.pendingCanvasMutations.set(xx, []), this.pendingCanvasMutations.get(xx).push(Ex)
+            }), zo(this, "mirror", void 0), zo(this, "mutationCb", void 0), zo(this, "resetObservers", void 0), zo(this, "frozen", !1), zo(this, "locked", !1), zo(this, "rafIdTimestamp", null), zo(this, "rafIdFlush", null), zo(this, "refCount", 0), zo(this, "torndown", !1), zo(this, "resetFrameDedup", null), zo(this, "processMutation", ((pp, op) => {
+              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(pp) || this.pendingCanvasMutations.set(pp, []), this.pendingCanvasMutations.get(pp).push(op)
             }));
             const {
-              sampling: Ex = "all",
-              win: Hx,
-              blockClass: Kx,
-              blockSelector: rx,
-              recordCanvas: vx,
-              dataURLOptions: Bx,
-              resolutionScale: ox,
-              canvasMasking: fx
-            } = xx;
-            this.mutationCb = xx.mutationCb, this.mirror = xx.mirror, vx && "all" === Ex && this.initCanvasMutationObserver(Hx, Kx, rx, Bx), vx && "number" == typeof Ex && this.initCanvasFPSObserver(Ex, Hx, Kx, rx, {
-              dataURLOptions: Bx,
-              resolutionScale: ox,
-              canvasMasking: fx
+              sampling: op = "all",
+              win: gp,
+              blockClass: Zp,
+              blockSelector: Tp,
+              recordCanvas: zp,
+              dataURLOptions: Op,
+              resolutionScale: Dp,
+              canvasMasking: ap
+            } = pp;
+            this.mutationCb = pp.mutationCb, this.mirror = pp.mirror, zp && "all" === op && this.initCanvasMutationObserver(gp, Zp, Tp, Op), zp && "number" == typeof op && this.initCanvasFPSObserver(op, gp, Zp, Tp, {
+              dataURLOptions: Op,
+              resolutionScale: Dp,
+              canvasMasking: ap
             })
           }
-          initCanvasFPSObserver(xx, Ex, Hx, Kx, rx) {
-            var Bx = this;
-            if (!("OffscreenCanvas" in Ex)) return void RK("disabled because this browser does not support OffscreenCanvas");
-            const ox = "number" == typeof rx.resolutionScale && Number.isFinite(rx.resolutionScale) ? Math.min(1, Math.max(.1, rx.resolutionScale)) : 1,
-              fx = YK(Ex, Hx, Kx, !0),
-              cx = new Map;
-            let Tx;
+          initCanvasFPSObserver(pp, op, gp, Zp, Tp) {
+            var Op = this;
+            if (!("OffscreenCanvas" in op)) return void AZ("disabled because this browser does not support OffscreenCanvas");
+            const Dp = "number" == typeof Tp.resolutionScale && Number.isFinite(Tp.resolutionScale) ? Math.min(1, Math.max(.1, Tp.resolutionScale)) : 1,
+              ap = dZ(op, gp, Zp, !0),
+              Bp = new Map;
+            let Ip;
             try {
-              Tx = new uK
-            } catch (xx) {
-              return RK(`disabled because the encode worker did not start. ${aK}`, xx), void fx()
+              Ip = new RZ
+            } catch (pp) {
+              return AZ(`disabled because the encode worker did not start. ${FZ}`, pp), void ap()
             }
-            let hx = !1;
-            Tx.onerror = xx => {
-              var Ex;
-              hx = !0, RK(`stopped because the encode worker failed. ${aK}`, xx), cancelAnimationFrame(Yx), null === (Ex = Tx.terminate) || void 0 === Ex || Ex.call(Tx), this.resetFrameDedup = null
+            let bp = !1;
+            Ip.onerror = pp => {
+              var op;
+              bp = !0, AZ(`stopped because the encode worker failed. ${FZ}`, pp), cancelAnimationFrame(ip), null === (op = Ip.terminate) || void 0 === op || op.call(Ip), this.resetFrameDedup = null
             }, this.resetFrameDedup = () => {
-              Tx.postMessage({
+              Ip.postMessage({
                 resetFrameDedup: !0
               })
-            }, Tx.onmessage = xx => {
+            }, Ip.onmessage = pp => {
               const {
-                id: Ex
-              } = xx.data;
-              if (cx.set(Ex, !1), !("base64" in xx.data)) return;
+                id: op
+              } = pp.data;
+              if (Bp.set(op, !1), !("base64" in pp.data)) return;
               const {
-                base64: Hx,
-                type: Kx,
-                displayWidth: rx,
-                displayHeight: vx
-              } = xx.data;
+                base64: gp,
+                type: Zp,
+                displayWidth: Tp,
+                displayHeight: zp
+              } = pp.data;
               this.mutationCb({
-                id: Ex,
-                type: px["2D"],
+                id: op,
+                type: lp["2D"],
                 commands: [{
                   property: "clearRect",
-                  args: [0, 0, rx, vx]
+                  args: [0, 0, Tp, zp]
                 }, {
                   property: "drawImage",
                   args: [{
@@ -3533,481 +3533,481 @@ export const modules = {
                       rr_type: "Blob",
                       data: [{
                         rr_type: "ArrayBuffer",
-                        base64: Hx
+                        base64: gp
                       }],
-                      type: Kx
+                      type: Zp
                     }]
-                  }, 0, 0, rx, vx]
+                  }, 0, 0, Tp, zp]
                 }],
-                displayWidth: rx,
-                displayHeight: vx
+                displayWidth: Tp,
+                displayHeight: zp
               })
             };
-            let Px = !1,
-              Zx = !1;
-            const jx = 1e3 / xx;
-            let Yx, Sx = 0;
-            const dx = xx => {
-              var fx;
-              hx || (Sx && jx > xx - Sx || (Sx = xx, (() => {
-                const xx = [],
-                  rx = Ex => {
+            let jp = !1,
+              qp = !1;
+            const Cp = 1e3 / pp;
+            let ip, Up = 0;
+            const rp = pp => {
+              var ap;
+              bp || (Up && Cp > pp - Up || (Up = pp, (() => {
+                const pp = [],
+                  Tp = op => {
                     try {
-                      Ex.querySelectorAll("canvas").forEach((Ex => {
-                        dH(Ex, Hx, Kx, !0) || xx.push(Ex)
-                      })), Ex.querySelectorAll("*").forEach((xx => {
-                        xx.shadowRoot && rx(xx.shadowRoot)
+                      op.querySelectorAll("canvas").forEach((op => {
+                        vg(op, gp, Zp, !0) || pp.push(op)
+                      })), op.querySelectorAll("*").forEach((pp => {
+                        pp.shadowRoot && Tp(pp.shadowRoot)
                       }))
-                    } catch (xx) {}
+                    } catch (pp) {}
                   };
-                return rx(Ex.document), xx
-              })().forEach((fx = vx((function*(xx) {
-                const Ex = Bx.mirror.getId(xx);
-                if (-1 !== Ex && !cx.get(Ex) && 0 !== xx.width && 0 !== xx.height) {
-                  cx.set(Ex, !0);
+                return Tp(op.document), pp
+              })().forEach((ap = zp((function*(pp) {
+                const op = Op.mirror.getId(pp);
+                if (-1 !== op && !Bp.get(op) && 0 !== pp.width && 0 !== pp.height) {
+                  Bp.set(op, !0);
                   try {
-                    if (["webgl", "webgl2"].includes(xx.__context)) {
-                      var Hx, Kx;
-                      const rx = xx.getContext(xx.__context);
-                      if (null == rx || null === (Hx = rx.isContextLost) || void 0 === Hx ? void 0 : Hx.call(rx)) return void cx.set(Ex, !1);
-                      !1 === (null == rx || null === (Kx = rx.getContextAttributes()) || void 0 === Kx ? void 0 : Kx.preserveDrawingBuffer) && rx.clear(rx.COLOR_BUFFER_BIT)
+                    if (["webgl", "webgl2"].includes(pp.__context)) {
+                      var gp, Zp;
+                      const Tp = pp.getContext(pp.__context);
+                      if (null == Tp || null === (gp = Tp.isContextLost) || void 0 === gp ? void 0 : gp.call(Tp)) return void Bp.set(op, !1);
+                      !1 === (null == Tp || null === (Zp = Tp.getContextAttributes()) || void 0 === Zp ? void 0 : Zp.preserveDrawingBuffer) && Tp.clear(Tp.COLOR_BUFFER_BIT)
                     }
-                    const vx = xx.clientWidth || xx.width,
-                      Bx = xx.clientHeight || xx.height,
-                      fx = Math.max(1, Math.round(vx * ox)),
-                      px = Math.max(1, Math.round(Bx * ox)),
-                      hx = function(xx, Ex, Hx, Kx, rx, vx) {
-                        if (!xx || "function" != typeof xx.regionsFn) return;
-                        let Bx;
+                    const zp = pp.clientWidth || pp.width,
+                      Op = pp.clientHeight || pp.height,
+                      ap = Math.max(1, Math.round(zp * Dp)),
+                      lp = Math.max(1, Math.round(Op * Dp)),
+                      bp = function(pp, op, gp, Zp, Tp, zp) {
+                        if (!pp || "function" != typeof pp.regionsFn) return;
+                        let Op;
                         try {
-                          Bx = xx.regionsFn(Ex)
-                        } catch (xx) {
-                          return HK
+                          Op = pp.regionsFn(op)
+                        } catch (pp) {
+                          return zZ
                         }
-                        if (void 0 === Bx) return;
-                        if (!Array.isArray(Bx) || !Bx.every(KK)) return HK;
-                        const ox = Hx / rx,
-                          fx = Kx / vx;
-                        return Bx.filter((xx => xx.width > 0 && xx.height > 0)).map((xx => {
-                          const Ex = Math.floor(xx.x * ox),
-                            Hx = Math.floor(xx.y * fx);
+                        if (void 0 === Op) return;
+                        if (!Array.isArray(Op) || !Op.every(OZ)) return zZ;
+                        const Dp = gp / Tp,
+                          ap = Zp / zp;
+                        return Op.filter((pp => pp.width > 0 && pp.height > 0)).map((pp => {
+                          const op = Math.floor(pp.x * Dp),
+                            gp = Math.floor(pp.y * ap);
                           return {
-                            x: Ex,
-                            y: Hx,
-                            width: Math.ceil((xx.x + xx.width) * ox) - Ex,
-                            height: Math.ceil((xx.y + xx.height) * fx) - Hx
+                            x: op,
+                            y: gp,
+                            width: Math.ceil((pp.x + pp.width) * Dp) - op,
+                            height: Math.ceil((pp.y + pp.height) * ap) - gp
                           }
                         }))
-                      }(rx.canvasMasking, xx, fx, px, vx, Bx);
-                    if ("skip-frame" === hx) return Px || (Px = !0, RK("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void cx.set(Ex, !1);
-                    const Zx = yield createImageBitmap(xx, 1 > ox ? {
-                      resizeWidth: fx,
-                      resizeHeight: px,
+                      }(Tp.canvasMasking, pp, ap, lp, zp, Op);
+                    if ("skip-frame" === bp) return jp || (jp = !0, AZ("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void Bp.set(op, !1);
+                    const qp = yield createImageBitmap(pp, 1 > Dp ? {
+                      resizeWidth: ap,
+                      resizeHeight: lp,
                       resizeQuality: "medium"
                     } : {
-                      resizeWidth: fx,
-                      resizeHeight: px
+                      resizeWidth: ap,
+                      resizeHeight: lp
                     });
-                    Tx.postMessage({
-                      id: Ex,
-                      bitmap: Zx,
-                      width: fx,
-                      height: px,
-                      displayWidth: vx,
-                      displayHeight: Bx,
-                      dataURLOptions: rx.dataURLOptions,
-                      maskRegions: hx
-                    }, [Zx])
-                  } catch (xx) {
-                    Zx || (Zx = !0, RK("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", xx)), cx.set(Ex, !1)
+                    Ip.postMessage({
+                      id: op,
+                      bitmap: qp,
+                      width: ap,
+                      height: lp,
+                      displayWidth: zp,
+                      displayHeight: Op,
+                      dataURLOptions: Tp.dataURLOptions,
+                      maskRegions: bp
+                    }, [qp])
+                  } catch (pp) {
+                    qp || (qp = !0, AZ("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", pp)), Bp.set(op, !1)
                   }
                 }
-              })), function(xx) {
-                return fx.apply(this, arguments)
-              }))), Yx = requestAnimationFrame(dx))
+              })), function(pp) {
+                return ap.apply(this, arguments)
+              }))), ip = requestAnimationFrame(rp))
             };
-            Yx = requestAnimationFrame(dx), this.resetObservers = () => {
-              var xx;
-              fx(), cancelAnimationFrame(Yx), null === (xx = Tx.terminate) || void 0 === xx || xx.call(Tx), this.resetFrameDedup = null
+            ip = requestAnimationFrame(rp), this.resetObservers = () => {
+              var pp;
+              ap(), cancelAnimationFrame(ip), null === (pp = Ip.terminate) || void 0 === pp || pp.call(Ip), this.resetFrameDedup = null
             }
           }
-          initCanvasMutationObserver(xx, Ex, Hx, Kx) {
+          initCanvasMutationObserver(pp, op, gp, Zp) {
             this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-            const rx = YK(xx, Ex, Hx, !1),
-              vx = function(xx, Ex, Hx, Kx, rx) {
-                const vx = [],
-                  Bx = Object.getOwnPropertyNames(Ex.CanvasRenderingContext2D.prototype);
-                for (const ox of Bx) try {
-                  if ("function" != typeof Ex.CanvasRenderingContext2D.prototype[ox]) continue;
-                  const Bx = Qx(Ex.CanvasRenderingContext2D.prototype, ox, (function(vx) {
+            const Tp = dZ(pp, op, gp, !1),
+              zp = function(pp, op, gp, Zp, Tp) {
+                const zp = [],
+                  Op = Object.getOwnPropertyNames(op.CanvasRenderingContext2D.prototype);
+                for (const Dp of Op) try {
+                  if ("function" != typeof op.CanvasRenderingContext2D.prototype[Dp]) continue;
+                  const Op = yp(op.CanvasRenderingContext2D.prototype, Dp, (function(zp) {
                     return function() {
-                      for (var Bx = arguments.length, fx = new Array(Bx), cx = 0; cx < Bx; cx++) fx[cx] = arguments[cx];
-                      return dH(this.canvas, Hx, Kx, !0) || setTimeout((() => {
-                        let Hx;
+                      for (var Op = arguments.length, ap = new Array(Op), Bp = 0; Bp < Op; Bp++) ap[Bp] = arguments[Bp];
+                      return vg(this.canvas, gp, Zp, !0) || setTimeout((() => {
+                        let gp;
                         try {
-                          Hx = hK(fx, Ex, this, rx)
-                        } catch (xx) {
+                          gp = CZ(ap, op, this, Tp)
+                        } catch (pp) {
                           return
                         }
-                        xx(this.canvas, {
-                          type: px["2D"],
-                          property: ox,
-                          args: Hx
+                        pp(this.canvas, {
+                          type: lp["2D"],
+                          property: Dp,
+                          args: gp
                         })
-                      }), 0), vx.apply(this, fx)
+                      }), 0), zp.apply(this, ap)
                     }
                   }));
-                  vx.push(Bx)
-                } catch (rx) {
-                  const Bx = hH(Ex.CanvasRenderingContext2D.prototype, ox, {
-                    set(Ex) {
-                      dH(this.canvas, Hx, Kx, !0) || xx(this.canvas, {
-                        type: px["2D"],
-                        property: ox,
-                        args: [Ex],
+                  zp.push(Op)
+                } catch (Tp) {
+                  const Op = Cg(op.CanvasRenderingContext2D.prototype, Dp, {
+                    set(op) {
+                      vg(this.canvas, gp, Zp, !0) || pp(this.canvas, {
+                        type: lp["2D"],
+                        property: Dp,
+                        args: [op],
                         setter: !0
                       })
                     }
                   });
-                  vx.push(Bx)
+                  zp.push(Op)
                 }
                 return () => {
-                  vx.forEach((xx => xx()))
+                  zp.forEach((pp => pp()))
                 }
-              }(this.processMutation.bind(this), xx, Ex, Hx, Kx),
-              Bx = function(xx, Ex, Hx, Kx, rx) {
-                const vx = [];
-                return void 0 !== Ex.WebGLRenderingContext && vx.push(...SK(Ex.WebGLRenderingContext.prototype, px.WebGL, xx, Hx, Kx, Ex, rx)), void 0 !== Ex.WebGL2RenderingContext && vx.push(...SK(Ex.WebGL2RenderingContext.prototype, px.WebGL2, xx, Hx, Kx, Ex, rx)), () => {
-                  vx.forEach((xx => xx()))
+              }(this.processMutation.bind(this), pp, op, gp, Zp),
+              Op = function(pp, op, gp, Zp, Tp) {
+                const zp = [];
+                return void 0 !== op.WebGLRenderingContext && zp.push(...VZ(op.WebGLRenderingContext.prototype, lp.WebGL, pp, gp, Zp, op, Tp)), void 0 !== op.WebGL2RenderingContext && zp.push(...VZ(op.WebGL2RenderingContext.prototype, lp.WebGL2, pp, gp, Zp, op, Tp)), () => {
+                  zp.forEach((pp => pp()))
                 }
-              }(this.processMutation.bind(this), xx, Ex, Hx, Kx);
+              }(this.processMutation.bind(this), pp, op, gp, Zp);
             this.resetObservers = () => {
-              rx(), vx(), Bx()
+              Tp(), zp(), Op()
             }
           }
           startPendingCanvasMutationFlusher() {
             this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
           startRAFTimestamping() {
-            const xx = Ex => {
-              this.rafStamps.latestId = Ex, this.rafIdTimestamp = requestAnimationFrame(xx)
+            const pp = op => {
+              this.rafStamps.latestId = op, this.rafIdTimestamp = requestAnimationFrame(pp)
             };
-            this.rafIdTimestamp = requestAnimationFrame(xx)
+            this.rafIdTimestamp = requestAnimationFrame(pp)
           }
           flushPendingCanvasMutations() {
-            this.pendingCanvasMutations.forEach(((xx, Ex) => {
-              const Hx = this.mirror.getId(Ex);
-              this.flushPendingCanvasMutationFor(Ex, Hx)
+            this.pendingCanvasMutations.forEach(((pp, op) => {
+              const gp = this.mirror.getId(op);
+              this.flushPendingCanvasMutationFor(op, gp)
             })), this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
-          flushPendingCanvasMutationFor(xx, Ex) {
+          flushPendingCanvasMutationFor(pp, op) {
             if (this.frozen || this.locked) return;
-            const Hx = this.pendingCanvasMutations.get(xx);
-            if (!Hx || -1 === Ex) return;
-            const Kx = Hx.map((xx => function(xx, Ex) {
-                if (null == xx) return {};
-                var Hx, Kx, rx = function(xx, Ex) {
-                  if (null == xx) return {};
-                  var Hx = {};
-                  for (var Kx in xx)
-                    if ({}.hasOwnProperty.call(xx, Kx)) {
-                      if (Ex.includes(Kx)) continue;
-                      Hx[Kx] = xx[Kx]
-                    } return Hx
-                }(xx, Ex);
+            const gp = this.pendingCanvasMutations.get(pp);
+            if (!gp || -1 === op) return;
+            const Zp = gp.map((pp => function(pp, op) {
+                if (null == pp) return {};
+                var gp, Zp, Tp = function(pp, op) {
+                  if (null == pp) return {};
+                  var gp = {};
+                  for (var Zp in pp)
+                    if ({}.hasOwnProperty.call(pp, Zp)) {
+                      if (op.includes(Zp)) continue;
+                      gp[Zp] = pp[Zp]
+                    } return gp
+                }(pp, op);
                 if (Object.getOwnPropertySymbols) {
-                  var vx = Object.getOwnPropertySymbols(xx);
-                  for (Kx = 0; vx.length > Kx; Kx++) Ex.includes(Hx = vx[Kx]) || {}.propertyIsEnumerable.call(xx, Hx) && (rx[Hx] = xx[Hx])
+                  var zp = Object.getOwnPropertySymbols(pp);
+                  for (Zp = 0; zp.length > Zp; Zp++) op.includes(gp = zp[Zp]) || {}.propertyIsEnumerable.call(pp, gp) && (Tp[gp] = pp[gp])
                 }
-                return rx
-              }(xx, Bx))),
+                return Tp
+              }(pp, Op))),
               {
-                type: rx
-              } = Hx[0];
+                type: Tp
+              } = gp[0];
             this.mutationCb({
-              id: Ex,
-              type: rx,
-              commands: Kx
-            }), this.pendingCanvasMutations.delete(xx)
+              id: op,
+              type: Tp,
+              commands: Zp
+            }), this.pendingCanvasMutations.delete(pp)
           }
         },
-        nK = class {
-          constructor(xx) {
-            var Ex;
-            rE(this, "trackedLinkElements", new WeakSet), rE(this, "pendingDeferredSheets", new Set), rE(this, "mutationCb", void 0), rE(this, "adoptedStyleSheetCb", void 0), rE(this, "maskAllElementAttributes", void 0), rE(this, "maskAttributeFn", void 0), rE(this, "styleMirror", new bH), this.mutationCb = xx.mutationCb, this.adoptedStyleSheetCb = xx.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (Ex = xx.maskAllElementAttributes) && void 0 !== Ex && Ex, this.maskAttributeFn = xx.maskAttributeFn
+        kZ = class {
+          constructor(pp) {
+            var op;
+            zo(this, "trackedLinkElements", new WeakSet), zo(this, "pendingDeferredSheets", new Set), zo(this, "mutationCb", void 0), zo(this, "adoptedStyleSheetCb", void 0), zo(this, "maskAllElementAttributes", void 0), zo(this, "maskAttributeFn", void 0), zo(this, "styleMirror", new Jg), this.mutationCb = pp.mutationCb, this.adoptedStyleSheetCb = pp.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (op = pp.maskAllElementAttributes) && void 0 !== op && op, this.maskAttributeFn = pp.maskAttributeFn
           }
-          attachLinkElement(xx, Ex) {
-            "_cssText" in Ex.attributes && this.mutationCb({
+          attachLinkElement(pp, op) {
+            "_cssText" in op.attributes && this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: Ex.id,
-                attributes: Ex.attributes
+                id: op.id,
+                attributes: op.attributes
               }]
-            }), this.trackLinkElement(xx)
+            }), this.trackLinkElement(pp)
           }
-          beginDeferredLinkInlining(xx, Ex) {
-            if (-1 === Ex || !xx.isConnected) return null;
-            let Hx = null,
-              Kx = null;
+          beginDeferredLinkInlining(pp, op) {
+            if (-1 === op || !pp.isConnected) return null;
+            let gp = null,
+              Zp = null;
             try {
-              Kx = xx.sheet, Kx && (Hx = function(xx) {
-                const Ex = [];
-                let Hx = !1,
-                  Kx = null;
-                const rx = new Map;
+              Zp = pp.sheet, Zp && (gp = function(pp) {
+                const op = [];
+                let gp = !1,
+                  Zp = null;
+                const Tp = new Map;
 
-                function vx(xx) {
-                  const rx = Ex.pop();
-                  if ("group" === rx.kind) {
-                    if (null === xx) {
-                      for (; Ex.length > 0 && "group" === Ex[Ex.length - 1].kind;) Ex.pop();
-                      return void vx(null)
+                function zp(pp) {
+                  const Tp = op.pop();
+                  if ("group" === Tp.kind) {
+                    if (null === pp) {
+                      for (; op.length > 0 && "group" === op[op.length - 1].kind;) op.pop();
+                      return void zp(null)
                     }
-                    const Hx = Ex[Ex.length - 1];
-                    return Hx.parts.push(xx), void(Hx.index += 1)
+                    const gp = op[op.length - 1];
+                    return gp.parts.push(pp), void(gp.index += 1)
                   }
-                  if (!rx.importRule) return Hx = !0, void(Kx = xx);
-                  Bx(Ex[Ex.length - 1], rx.importRule, xx)
+                  if (!Tp.importRule) return gp = !0, void(Zp = pp);
+                  Op(op[op.length - 1], Tp.importRule, pp)
                 }
 
-                function Bx(xx, Ex, Hx) {
+                function Op(pp, op, gp) {
                   try {
-                    let rx;
+                    let Tp;
                     try {
-                      rx = Hx || cE(Ex)
-                    } catch (xx) {
-                      rx = Ex.cssText
+                      Tp = gp || Io(op)
+                    } catch (pp) {
+                      Tp = op.cssText
                     }
                     try {
-                      var Kx;
-                      rx && (null === (Kx = Ex.styleSheet) || void 0 === Kx ? void 0 : Kx.href) && (rx = DE(rx, Ex.styleSheet.href))
-                    } catch (xx) {}
-                    rx && xx.parts.push(rx), xx.index += 1
-                  } catch (xx) {
-                    vx(null)
+                      var Zp;
+                      Tp && (null === (Zp = op.styleSheet) || void 0 === Zp ? void 0 : Zp.href) && (Tp = no(Tp, op.styleSheet.href))
+                    } catch (pp) {}
+                    Tp && pp.parts.push(Tp), pp.index += 1
+                  } catch (pp) {
+                    zp(null)
                   }
                 }
 
-                function ox(xx) {
-                  const Hx = xx.rules[xx.index];
-                  if ("sheet" === xx.kind && ZE(Hx)) {
-                    const Kx = rx.get(Hx);
-                    return null === Kx ? (xx.parts.push(Hx.cssText), void(xx.index += 1)) : Kx ? void Ex.push({
+                function Dp(pp) {
+                  const gp = pp.rules[pp.index];
+                  if ("sheet" === pp.kind && io(gp)) {
+                    const Zp = Tp.get(gp);
+                    return null === Zp ? (pp.parts.push(gp.cssText), void(pp.index += 1)) : Zp ? void op.push({
                       kind: "sheet",
-                      sheet: Kx.sheet,
-                      rules: Kx.rules,
-                      sheetHref: Kx.sheetHref,
+                      sheet: Zp.sheet,
+                      rules: Zp.rules,
+                      sheetHref: Zp.sheetHref,
                       index: 0,
                       parts: [],
-                      importRule: Hx
-                    }) : void Bx(xx, Hx, null)
+                      importRule: gp
+                    }) : void Op(pp, gp, null)
                   }
-                  if (function(xx, Hx) {
+                  if (function(pp, gp) {
                       try {
-                        const Kx = function(xx) {
-                          const Ex = xx;
-                          if (!Ex.cssRules || 0 === Ex.cssRules.length) return null;
-                          if (Ex.media && "string" == typeof Ex.media.mediaText) return `@media ${Ex.media.mediaText} {`;
-                          if (jE(xx)) {
-                            if ("number" == typeof Ex.type && 1 !== Ex.type) return null;
-                            const Hx = Ex.style ? Ex.style.cssText : "";
-                            return `${xx.selectorText} {${Hx?" "+Hx:""}`
+                        const Zp = function(pp) {
+                          const op = pp;
+                          if (!op.cssRules || 0 === op.cssRules.length) return null;
+                          if (op.media && "string" == typeof op.media.mediaText) return `@media ${op.media.mediaText} {`;
+                          if (Uo(pp)) {
+                            if ("number" == typeof op.type && 1 !== op.type) return null;
+                            const gp = op.style ? op.style.cssText : "";
+                            return `${pp.selectorText} {${gp?" "+gp:""}`
                           }
-                          if ("containerName" in Ex) return "string" != typeof Ex.containerQuery || Ex.containerName && !YE.test(Ex.containerName) ? null : `@container ${Ex.containerName?`${Ex.containerName} `:""}${Ex.containerQuery} {`;
-                          if ("string" == typeof Ex.conditionText) {
-                            let Kx = "";
+                          if ("containerName" in op) return "string" != typeof op.containerQuery || op.containerName && !ro.test(op.containerName) ? null : `@container ${op.containerName?`${op.containerName} `:""}${op.containerQuery} {`;
+                          if ("string" == typeof op.conditionText) {
+                            let Zp = "";
                             try {
-                              var Hx;
-                              Kx = (null === (Hx = xx.constructor) || void 0 === Hx ? void 0 : Hx.name) || ""
-                            } catch (xx) {
+                              var gp;
+                              Zp = (null === (gp = pp.constructor) || void 0 === gp ? void 0 : gp.name) || ""
+                            } catch (pp) {
                               return null
                             }
-                            return "" === Kx || "Object" === Kx || "CSSSupportsRule" === Kx ? `@supports ${Ex.conditionText} {` : null
+                            return "" === Zp || "Object" === Zp || "CSSSupportsRule" === Zp ? `@supports ${op.conditionText} {` : null
                           }
-                          return "string" == typeof Ex.name ? "keyText" in Ex.cssRules[0] ? YE.test(Ex.name) ? `@keyframes ${Ex.name} {` : null : "" === Ex.name ? "@layer {" : SE.test(Ex.name) ? `@layer ${Ex.name} {` : null : null
-                        }(xx);
-                        if (null === Kx) return !1;
-                        const rx = Hx.sheetHref;
-                        return Ex.push({
+                          return "string" == typeof op.name ? "keyText" in op.cssRules[0] ? ro.test(op.name) ? `@keyframes ${op.name} {` : null : "" === op.name ? "@layer {" : Vo.test(op.name) ? `@layer ${op.name} {` : null : null
+                        }(pp);
+                        if (null === Zp) return !1;
+                        const Tp = gp.sheetHref;
+                        return op.push({
                           kind: "group",
-                          rules: Array.from(xx.cssRules),
-                          sheetHref: rx,
+                          rules: Array.from(pp.cssRules),
+                          sheetHref: Tp,
                           index: 0,
                           parts: [],
-                          prelude: rx ? DE(Kx, rx) : Kx,
-                          fixColons: "sheet" === Hx.kind && jE(xx) && xx.selectorText.includes(":")
+                          prelude: Tp ? no(Zp, Tp) : Zp,
+                          fixColons: "sheet" === gp.kind && Uo(pp) && pp.selectorText.includes(":")
                         }), !0
-                      } catch (xx) {
+                      } catch (pp) {
                         return !1
                       }
-                    }(Hx, xx)) return;
-                  let Kx = Hx.cssText;
-                  "sheet" === xx.kind && jE(Hx) && Hx.selectorText.includes(":") && (Kx = PE(Kx)), xx.parts.push(xx.sheetHref ? DE(Kx, xx.sheetHref) : Kx), xx.index += 1
+                    }(gp, pp)) return;
+                  let Zp = gp.cssText;
+                  "sheet" === pp.kind && Uo(gp) && gp.selectorText.includes(":") && (Zp = Co(Zp)), pp.parts.push(pp.sheetHref ? no(Zp, pp.sheetHref) : Zp), pp.index += 1
                 }
-                return function(xx) {
+                return function(pp) {
                   try {
-                    const Hx = xx.rules || xx.cssRules;
-                    if (!Hx) return !1;
-                    zx(Hx);
-                    let Kx = xx.href;
-                    !Kx && xx.ownerNode && (Kx = xx.ownerNode.baseURI);
-                    const vx = Array.from(Hx);
-                    return Ex.push({
+                    const gp = pp.rules || pp.cssRules;
+                    if (!gp) return !1;
+                    fp(gp);
+                    let Zp = pp.href;
+                    !Zp && pp.ownerNode && (Zp = pp.ownerNode.baseURI);
+                    const zp = Array.from(gp);
+                    return op.push({
                         kind: "sheet",
-                        sheet: xx,
-                        rules: vx,
-                        sheetHref: Kx,
+                        sheet: pp,
+                        rules: zp,
+                        sheetHref: Zp,
                         index: 0,
                         parts: [],
                         importRule: null
                       }),
-                      function(xx, Ex) {
-                        const Hx = [{
-                          sheet: Ex,
-                          rules: xx,
+                      function(pp, op) {
+                        const gp = [{
+                          sheet: op,
+                          rules: pp,
                           index: 0
                         }];
-                        for (; Hx.length > 0;) {
-                          const Ex = Hx[Hx.length - 1];
-                          if (Ex.index >= Ex.rules.length) {
-                            Hx.pop();
+                        for (; gp.length > 0;) {
+                          const op = gp[gp.length - 1];
+                          if (op.index >= op.rules.length) {
+                            gp.pop();
                             continue
                           }
-                          const Kx = Ex.rules[Ex.index];
-                          if (Ex.index += 1, !ZE(Kx) || rx.has(Kx)) continue;
-                          let vx = null;
+                          const Zp = op.rules[op.index];
+                          if (op.index += 1, !io(Zp) || Tp.has(Zp)) continue;
+                          let zp = null;
                           try {
-                            vx = Kx.styleSheet
-                          } catch (xx) {
-                            rx.set(Kx, null);
+                            zp = Zp.styleSheet
+                          } catch (pp) {
+                            Tp.set(Zp, null);
                             continue
                           }
-                          if (vx && !Hx.some((xx => xx.sheet === vx))) try {
-                            const xx = vx.rules || vx.cssRules;
-                            if (!xx) continue;
-                            zx(xx);
-                            let Ex = vx.href;
-                            !Ex && vx.ownerNode && (Ex = vx.ownerNode.baseURI);
-                            const Bx = Array.from(xx);
-                            rx.set(Kx, {
-                              sheet: vx,
-                              rules: Bx,
-                              sheetHref: Ex
-                            }), Hx.push({
-                              sheet: vx,
-                              rules: Bx,
+                          if (zp && !gp.some((pp => pp.sheet === zp))) try {
+                            const pp = zp.rules || zp.cssRules;
+                            if (!pp) continue;
+                            fp(pp);
+                            let op = zp.href;
+                            !op && zp.ownerNode && (op = zp.ownerNode.baseURI);
+                            const Op = Array.from(pp);
+                            Tp.set(Zp, {
+                              sheet: zp,
+                              rules: Op,
+                              sheetHref: op
+                            }), gp.push({
+                              sheet: zp,
+                              rules: Op,
                               index: 0
                             })
-                          } catch (xx) {}
+                          } catch (pp) {}
                         }
-                      }(vx, xx), !0
-                  } catch (xx) {
+                      }(zp, pp), !0
+                  } catch (pp) {
                     return !1
                   }
-                }(xx) || (Hx = !0), {
-                  advance(xx) {
-                    if (Hx) return !0;
-                    const rx = wx();
-                    let Bx = xx > 0 ? xx : 1;
+                }(pp) || (gp = !0), {
+                  advance(pp) {
+                    if (gp) return !0;
+                    const Tp = Jp();
+                    let Op = pp > 0 ? pp : 1;
                     try {
-                      for (; !Hx && Bx > 0;) {
-                        const Hx = Ex[Ex.length - 1];
-                        if (Hx.index >= Hx.rules.length) {
-                          let Ex = null;
+                      for (; !gp && Op > 0;) {
+                        const gp = op[op.length - 1];
+                        if (gp.index >= gp.rules.length) {
+                          let op = null;
                           try {
-                            if ("group" === Hx.kind) {
-                              const xx = Hx.prelude + Hx.parts.join("") + "}";
-                              Ex = Hx.fixColons ? PE(xx) : xx
-                            } else Ex = fE(Hx.parts.join(""))
-                          } catch (xx) {}
-                          vx(Ex)
+                            if ("group" === gp.kind) {
+                              const pp = gp.prelude + gp.parts.join("") + "}";
+                              op = gp.fixColons ? Co(pp) : pp
+                            } else op = Bo(gp.parts.join(""))
+                          } catch (pp) {}
+                          zp(op)
                         } else {
-                          Bx -= 1;
+                          Op -= 1;
                           try {
-                            ox(Hx)
-                          } catch (xx) {
-                            vx(null)
+                            Dp(gp)
+                          } catch (pp) {
+                            zp(null)
                           }
                         }
                       }
-                    } catch (xx) {
-                      Hx = !0, Kx = null
+                    } catch (pp) {
+                      gp = !0, Zp = null
                     } finally {
-                      Cx(wx() - rx)
+                      Np(Jp() - Tp)
                     }
-                    return Hx
+                    return gp
                   },
-                  text: () => Hx ? Kx : null,
+                  text: () => gp ? Zp : null,
                   remainingRules() {
-                    if (Hx) return 0;
-                    let xx = 0;
-                    for (const Hx of Ex) xx += Hx.rules.length - Hx.index;
-                    return xx
+                    if (gp) return 0;
+                    let pp = 0;
+                    for (const gp of op) pp += gp.rules.length - gp.index;
+                    return pp
                   }
                 }
-              }(Kx))
-            } catch (xx) {}
-            if (!Hx || !Kx) return EE(), null;
-            const rx = Hx;
-            let vx = !1;
-            const Bx = {
-              sheet: Kx,
+              }(Zp))
+            } catch (pp) {}
+            if (!gp || !Zp) return go(), null;
+            const Tp = gp;
+            let zp = !1;
+            const Op = {
+              sheet: Zp,
               invalidate() {
-                vx = !0
+                zp = !0
               }
             };
-            this.pendingDeferredSheets.add(Bx);
-            let ox = !1;
+            this.pendingDeferredSheets.add(Op);
+            let Dp = !1;
             return {
-              advance: Hx => {
-                if (ox) return !0;
-                const fx = wx(),
-                  cx = qx();
-                let Tx = !0;
+              advance: gp => {
+                if (Dp) return !0;
+                const ap = Jp(),
+                  Bp = np();
+                let Ip = !0;
                 try {
-                  if (vx) return ox = !0, EE(), !0;
-                  if (!rx.advance(Hx)) return Tx = !1, !1;
-                  ox = !0;
-                  const Bx = rx.text();
-                  if (!xx.isConnected) return !0;
-                  let fx = null;
+                  if (zp) return Dp = !0, go(), !0;
+                  if (!Tp.advance(gp)) return Ip = !1, !1;
+                  Dp = !0;
+                  const Op = Tp.text();
+                  if (!pp.isConnected) return !0;
+                  let ap = null;
                   try {
-                    fx = xx.sheet
-                  } catch (xx) {}
-                  return fx !== Kx ? (EE(), !0) : Bx ? (this.emitCssTextMutation(xx, Ex, Bx), !0) : (EE(), !0)
+                    ap = pp.sheet
+                  } catch (pp) {}
+                  return ap !== Zp ? (go(), !0) : Op ? (this.emitCssTextMutation(pp, op, Op), !0) : (go(), !0)
                 } finally {
-                  Tx && this.pendingDeferredSheets.delete(Bx), gx(px = wx() - fx, null != (hx = cx) ? hx : Dx) || (Lx.totalMs += px, px > Lx.slowestSliceMs && (Lx.slowestSliceMs = px))
+                  Ip && this.pendingDeferredSheets.delete(Op), Xp(lp = Jp() - ap, null != (bp = Bp) ? bp : Lp) || (Ep.totalMs += lp, lp > Ep.slowestSliceMs && (Ep.slowestSliceMs = lp))
                 }
-                var px, hx
+                var lp, bp
               },
-              remainingRules: () => rx.remainingRules(),
+              remainingRules: () => Tp.remainingRules(),
               discard: () => {
-                this.pendingDeferredSheets.delete(Bx)
+                this.pendingDeferredSheets.delete(Op)
               }
             }
           }
-          onCssomSheetMutation(xx) {
-            if (xx && 0 !== this.pendingDeferredSheets.size)
-              for (const Ex of this.pendingDeferredSheets) Ex.sheet === xx && (this.pendingDeferredSheets.delete(Ex), Ex.invalidate())
+          onCssomSheetMutation(pp) {
+            if (pp && 0 !== this.pendingDeferredSheets.size)
+              for (const op of this.pendingDeferredSheets) op.sheet === pp && (this.pendingDeferredSheets.delete(op), op.invalidate())
           }
-          inlineDeferredLinkElement(xx, Ex) {
-            var Hx;
-            null === (Hx = this.beginDeferredLinkInlining(xx, Ex)) || void 0 === Hx || Hx.advance(1 / 0)
+          inlineDeferredLinkElement(pp, op) {
+            var gp;
+            null === (gp = this.beginDeferredLinkInlining(pp, op)) || void 0 === gp || gp.advance(1 / 0)
           }
-          emitCssTextMutation(xx, Ex, Hx) {
+          emitCssTextMutation(pp, op, gp) {
             this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: Ex,
+                id: op,
                 attributes: {
-                  _cssText: RE({
-                    element: xx,
+                  _cssText: Ao({
+                    element: pp,
                     name: "_cssText",
-                    value: Hx,
+                    value: gp,
                     maskAllElementAttributes: this.maskAllElementAttributes,
                     maskAttributeFn: this.maskAttributeFn
                   })
@@ -4015,159 +4015,159 @@ export const modules = {
               }]
             })
           }
-          trackLinkElement(xx) {
-            this.trackedLinkElements.has(xx) || (this.trackedLinkElements.add(xx), this.trackStylesheetInLinkElement(xx))
+          trackLinkElement(pp) {
+            this.trackedLinkElements.has(pp) || (this.trackedLinkElements.add(pp), this.trackStylesheetInLinkElement(pp))
           }
-          adoptStyleSheets(xx, Ex) {
-            if (0 === xx.length) return;
-            const Hx = {
-                id: Ex,
+          adoptStyleSheets(pp, op) {
+            if (0 === pp.length) return;
+            const gp = {
+                id: op,
                 styleIds: []
               },
-              Kx = [];
-            for (const rx of xx) {
-              let xx;
-              if (this.styleMirror.has(rx)) xx = this.styleMirror.getId(rx);
+              Zp = [];
+            for (const Tp of pp) {
+              let pp;
+              if (this.styleMirror.has(Tp)) pp = this.styleMirror.getId(Tp);
               else {
-                const Ex = this.styleMirror.add(rx);
-                xx = Ex;
-                const Hx = wx();
+                const op = this.styleMirror.add(Tp);
+                pp = op;
+                const gp = Jp();
                 try {
-                  Nx((() => {
+                  Kp((() => {
                     try {
-                      const xx = rx.rules || rx.cssRules;
-                      xx && zx(xx)
-                    } catch (xx) {}
-                    Kx.push({
-                      styleId: Ex,
-                      rules: Array.from(rx.rules || CSSRule, ((xx, Ex) => ({
-                        rule: hE(xx, rx.href),
-                        index: Ex
+                      const pp = Tp.rules || Tp.cssRules;
+                      pp && fp(pp)
+                    } catch (pp) {}
+                    Zp.push({
+                      styleId: op,
+                      rules: Array.from(Tp.rules || CSSRule, ((pp, op) => ({
+                        rule: qo(pp, Tp.href),
+                        index: op
                       })))
                     })
                   }))
                 } finally {
-                  Cx(wx() - Hx)
+                  Np(Jp() - gp)
                 }
               }
-              Hx.styleIds.push(xx)
+              gp.styleIds.push(pp)
             }
-            Kx.length > 0 && (Hx.styles = Kx), this.adoptedStyleSheetCb(Hx)
+            Zp.length > 0 && (gp.styles = Zp), this.adoptedStyleSheetCb(gp)
           }
           reset() {
-            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), NE.forEach((xx => xx.abort())), NE.clear()
+            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), pg.forEach((pp => pp.abort())), pg.clear()
           }
-          trackStylesheetInLinkElement(xx) {}
+          trackStylesheetInLinkElement(pp) {}
         },
-        wK = class {
+        MZ = class {
           constructor() {
-            rE(this, "nodeMap", new WeakMap), rE(this, "active", !1)
+            zo(this, "nodeMap", new WeakMap), zo(this, "active", !1)
           }
-          inOtherBuffer(xx, Ex) {
-            const Hx = this.nodeMap.get(xx);
-            return Hx && Array.from(Hx).some((xx => xx !== Ex))
+          inOtherBuffer(pp, op) {
+            const gp = this.nodeMap.get(pp);
+            return gp && Array.from(gp).some((pp => pp !== op))
           }
-          add(xx, Ex) {
+          add(pp, op) {
             this.active || (this.active = !0, requestAnimationFrame((() => {
               this.nodeMap = new WeakMap, this.active = !1
-            }))), this.nodeMap.set(xx, (this.nodeMap.get(xx) || new Set).add(Ex))
+            }))), this.nodeMap.set(pp, (this.nodeMap.get(pp) || new Set).add(op))
           }
           destroy() {}
         },
-        DK = !1;
+        nZ = !1;
       try {
-        if (2 !== Array.from([1], (xx => 2 * xx))[0]) {
-          var FK;
-          const xx = document.createElement("iframe");
-          document.body.appendChild(xx), Array.from = (null === (FK = xx.contentWindow) || void 0 === FK ? void 0 : FK.Array.from) || Array.from, document.body.removeChild(xx)
+        if (2 !== Array.from([1], (pp => 2 * pp))[0]) {
+          var XZ;
+          const pp = document.createElement("iframe");
+          document.body.appendChild(pp), Array.from = (null === (XZ = pp.contentWindow) || void 0 === XZ ? void 0 : XZ.Array.from) || Array.from, document.body.removeChild(pp)
         }
-      } catch (xx) {
-        console.debug("Unable to override Array.from", xx)
+      } catch (pp) {
+        console.debug("Unable to override Array.from", pp)
       }
-      var XK = new dE,
-        qK = new Set([fx.Mutation, fx.MediaInteraction, fx.StyleSheetRule, fx.CanvasMutation, fx.Font, fx.Log, fx.StyleDeclaration, fx.AdoptedStyleSheet]);
+      var mZ = new vo,
+        WZ = new Set([ap.Mutation, ap.MediaInteraction, ap.StyleSheetRule, ap.CanvasMutation, ap.Font, ap.Log, ap.StyleDeclaration, ap.AdoptedStyleSheet]);
 
-      function gK(xx) {
-        const Ex = window;
-        if ("function" == typeof Ex.requestIdleCallback) {
-          const Hx = Ex.requestIdleCallback(xx, {
+      function cZ(pp) {
+        const op = window;
+        if ("function" == typeof op.requestIdleCallback) {
+          const gp = op.requestIdleCallback(pp, {
             timeout: 2e3
           });
           return {
             cancel() {
-              var xx;
-              return null === (xx = Ex.cancelIdleCallback) || void 0 === xx ? void 0 : xx.call(Ex, Hx)
+              var pp;
+              return null === (pp = op.cancelIdleCallback) || void 0 === pp ? void 0 : pp.call(op, gp)
             }
           }
         }
-        const Hx = setTimeout(xx, 250);
+        const gp = setTimeout(pp, 250);
         return {
-          cancel: () => clearTimeout(Hx)
+          cancel: () => clearTimeout(gp)
         }
       }
 
-      function VK() {
-        let xx, Ex = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Hx = !1,
-          rx = !1;
+      function GZ() {
+        let pp, op = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          gp = !1,
+          Tp = !1;
         const {
-          emit: vx,
-          checkoutEveryNms: Bx,
-          checkoutEveryNth: cx,
-          blockClass: Tx = "rr-block",
-          blockSelector: px = null,
-          ignoreClass: hx = "rr-ignore",
-          ignoreSelector: Px = null,
-          maskTextClass: Zx = "rr-mask",
-          maskTextSelector: jx = null,
-          inlineStylesheet: Yx = !0,
-          inlineStylesheetBudgetRules: Sx,
-          maskAllInputs: dx,
-          maskInputOptions: Gx,
-          slimDOMOptions: ux,
-          maskInputFn: ax,
-          maskTextFn: Rx,
-          maskAllElementAttributes: tx = !1,
-          maskAttributeFn: Ax,
-          hooks: bx,
-          packFn: Qx,
-          sampling: wx = {},
-          dataURLOptions: Dx = {},
-          canvasResolutionScale: Fx,
-          canvasMasking: qx,
-          mousemoveWait: gx,
-          recordDOM: Vx = !0,
-          recordCanvas: Ix = !1,
-          recordCrossOriginIframes: lx = !1,
-          recordAfter: yx = ("DOMContentLoaded" === Ex.recordAfter ? Ex.recordAfter : "load"),
-          userTriggeredOnInput: Ux = !1,
-          collectFonts: kx = !1,
-          inlineImages: Mx = !1,
-          plugins: Jx,
-          keepIframeSrcFn: ex = () => !1,
-          ignoreCSSAttributes: mx = new Set([]),
-          attributeFilter: Lx,
-          errorHandler: ix
-        } = Ex;
-        ! function(xx) {
-          DH = xx
-        }(ix);
-        const zx = Kx({
+          emit: zp,
+          checkoutEveryNms: Op,
+          checkoutEveryNth: Bp,
+          blockClass: Ip = "rr-block",
+          blockSelector: lp = null,
+          ignoreClass: bp = "rr-ignore",
+          ignoreSelector: jp = null,
+          maskTextClass: qp = "rr-mask",
+          maskTextSelector: Cp = null,
+          inlineStylesheet: ip = !0,
+          inlineStylesheetBudgetRules: Up,
+          maskAllInputs: rp,
+          maskInputOptions: dp,
+          slimDOMOptions: Vp,
+          maskInputFn: vp,
+          maskTextFn: Sp,
+          maskAllElementAttributes: Rp = !1,
+          maskAttributeFn: Fp,
+          hooks: Ap,
+          packFn: yp,
+          sampling: Jp = {},
+          dataURLOptions: Lp = {},
+          canvasResolutionScale: kp,
+          canvasMasking: np,
+          mousemoveWait: Xp,
+          recordDOM: mp = !0,
+          recordCanvas: Wp = !1,
+          recordCrossOriginIframes: cp = !1,
+          recordAfter: Gp = ("DOMContentLoaded" === op.recordAfter ? op.recordAfter : "load"),
+          userTriggeredOnInput: wp = !1,
+          collectFonts: Pp = !1,
+          inlineImages: Hp = !1,
+          plugins: Yp,
+          keepIframeSrcFn: xp = () => !1,
+          ignoreCSSAttributes: Qp = new Set([]),
+          attributeFilter: Ep,
+          errorHandler: ep
+        } = op;
+        ! function(pp) {
+          ng = pp
+        }(ep);
+        const fp = Zp({
             type: "image/webp",
             quality: .4,
             maxBase64ImageLength: 1048576
-          }, Dx),
-          Nx = !lx || window.parent === window;
-        let Cx = !1;
-        if (!Nx) try {
-          window.parent.document && (Cx = !1)
-        } catch (Ex) {
-          Cx = !0
+          }, Lp),
+          Kp = !cp || window.parent === window;
+        let Np = !1;
+        if (!Kp) try {
+          window.parent.document && (Np = !1)
+        } catch (op) {
+          Np = !0
         }
-        if (Nx && !vx) throw new Error("emit function is required");
-        if (!Nx && !Cx) return () => {};
-        void 0 !== gx && void 0 === wx.mousemove && (wx.mousemove = gx), XK.reset();
-        const sx = !0 === dx ? {
+        if (Kp && !zp) throw new Error("emit function is required");
+        if (!Kp && !Np) return () => {};
+        void 0 !== Xp && void 0 === Jp.mousemove && (Jp.mousemove = Xp), mZ.reset();
+        const po = !0 === rp ? {
             color: !0,
             date: !0,
             "datetime-local": !0,
@@ -4184,190 +4184,190 @@ export const modules = {
             textarea: !0,
             select: !0,
             password: !0
-          } : void 0 !== Gx ? Gx : {
+          } : void 0 !== dp ? dp : {
             password: !0
           },
-          EE = KH(void 0 !== ux && ux);
-        let KE;
+          go = Og(void 0 !== Vp && Vp);
+        let To;
         ! function() {
-          let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-          "NodeList" in xx && !xx.NodeList.prototype.forEach && (xx.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in xx && !xx.DOMTokenList.prototype.forEach && (xx.DOMTokenList.prototype.forEach = [].forEach)
+          let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+          "NodeList" in pp && !pp.NodeList.prototype.forEach && (pp.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in pp && !pp.DOMTokenList.prototype.forEach && (pp.DOMTokenList.prototype.forEach = [].forEach)
         }();
-        let rE = 0;
-        const vE = new Map;
-        let BE, oE;
-        const fE = xx => {
-          for (const Ex of Jx || []) Ex.eventProcessor && (xx = Ex.eventProcessor(xx));
-          return Qx && !Cx && (xx = Qx(xx)), xx
+        let zo = 0;
+        const Oo = new Map;
+        let Do, ao;
+        const Bo = pp => {
+          for (const op of Yp || []) op.eventProcessor && (pp = op.eventProcessor(pp));
+          return yp && !Np && (pp = yp(pp)), pp
         };
-        tK = (xx, Ex) => {
-          var Hx;
-          const Kx = xx;
-          if (Kx.timestamp = PH(), !(null === (Hx = yH[0]) || void 0 === Hx ? void 0 : Hx.isFrozen()) || Kx.type === ox.FullSnapshot || Kx.type === ox.IncrementalSnapshot && qK.has(Kx.data.source) || yH.forEach((xx => xx.unfreeze())), Nx) null == vx || vx(fE(Kx), Ex);
-          else if (Cx) {
-            const xx = {
+        yZ = (pp, op) => {
+          var gp;
+          const Zp = pp;
+          if (Zp.timestamp = ig(), !(null === (gp = Hg[0]) || void 0 === gp ? void 0 : gp.isFrozen()) || Zp.type === Dp.FullSnapshot || Zp.type === Dp.IncrementalSnapshot && WZ.has(Zp.data.source) || Hg.forEach((pp => pp.unfreeze())), Kp) null == zp || zp(Bo(Zp), op);
+          else if (Np) {
+            const pp = {
               type: "rrweb",
-              event: fE(Kx),
+              event: Bo(Zp),
               origin: window.location.origin,
-              isCheckout: Ex
+              isCheckout: op
             };
-            window.parent.postMessage(xx, "*")
+            window.parent.postMessage(pp, "*")
           }
-          if (Kx.type === ox.FullSnapshot) KE = Kx, rE = 0;
-          else if (Kx.type === ox.IncrementalSnapshot) {
-            if (Kx.data.source === fx.Mutation && Kx.data.isAttachIframe) return;
-            rE++, (cx && rE >= cx || Bx && Kx.timestamp - KE.timestamp > Bx) && AK(!0)
+          if (Zp.type === Dp.FullSnapshot) To = Zp, zo = 0;
+          else if (Zp.type === Dp.IncrementalSnapshot) {
+            if (Zp.data.source === ap.Mutation && Zp.data.isAttachIframe) return;
+            zo++, (Bp && zo >= Bp || Op && Zp.timestamp - To.timestamp > Op) && sZ(!0)
           }
         };
-        const cE = xx => {
-            if (xx.removes && xx.removes.length > 0) {
-              const Ex = xx.adds.length > 0 ? new Set(xx.adds.map((xx => xx.node.id))) : null,
-                Hx = new Set;
-              if (xx.adds.length > 0)
-                for (const Kx of xx.adds) {
-                  const xx = XK.HJ(Kx.node.id);
-                  xx && "IFRAME" === xx.nodeName && Hx.add(xx)
+        const Io = pp => {
+            if (pp.removes && pp.removes.length > 0) {
+              const op = pp.adds.length > 0 ? new Set(pp.adds.map((pp => pp.node.id))) : null,
+                gp = new Set;
+              if (pp.adds.length > 0)
+                for (const Zp of pp.adds) {
+                  const pp = mZ.iG(Zp.node.id);
+                  pp && "IFRAME" === pp.nodeName && gp.add(pp)
                 }
-              xx.removes.forEach((xx => {
+              pp.removes.forEach((pp => {
                 let {
-                  id: Kx
-                } = xx;
-                if (Ex && Ex.has(Kx)) return;
-                const rx = PE.getIframeElementById(Kx);
-                rx && Hx.has(rx) ? PE.forgetIframeId(Kx) : (null == BE || BE(Kx), PE.removeIframeById(Kx))
-              })), null == oE || oE(), PE.cleanupDetachedIframes()
+                  id: Zp
+                } = pp;
+                if (op && op.has(Zp)) return;
+                const Tp = Co.getIframeElementById(Zp);
+                Tp && gp.has(Tp) ? Co.forgetIframeId(Zp) : (null == Do || Do(Zp), Co.removeIframeById(Zp))
+              })), null == ao || ao(), Co.cleanupDetachedIframes()
             }
-            tK({
-              type: ox.IncrementalSnapshot,
-              data: Kx({
-                source: fx.Mutation
-              }, xx)
+            yZ({
+              type: Dp.IncrementalSnapshot,
+              data: Zp({
+                source: ap.Mutation
+              }, pp)
             })
           },
-          TE = xx => tK({
-            type: ox.IncrementalSnapshot,
-            data: Kx({
-              source: fx.Scroll
-            }, xx)
+          bo = pp => yZ({
+            type: Dp.IncrementalSnapshot,
+            data: Zp({
+              source: ap.Scroll
+            }, pp)
           }),
-          pE = xx => tK({
-            type: ox.IncrementalSnapshot,
-            data: Kx({
-              source: fx.CanvasMutation
-            }, xx)
+          jo = pp => yZ({
+            type: Dp.IncrementalSnapshot,
+            data: Zp({
+              source: ap.CanvasMutation
+            }, pp)
           }),
-          hE = new nK({
-            mutationCb: cE,
-            adoptedStyleSheetCb: xx => tK({
-              type: ox.IncrementalSnapshot,
-              data: Kx({
-                source: fx.AdoptedStyleSheet
-              }, xx)
+          qo = new kZ({
+            mutationCb: Io,
+            adoptedStyleSheetCb: pp => yZ({
+              type: Dp.IncrementalSnapshot,
+              data: Zp({
+                source: ap.AdoptedStyleSheet
+              }, pp)
             }),
-            maskAllElementAttributes: tx,
-            maskAttributeFn: Ax
+            maskAllElementAttributes: Rp,
+            maskAttributeFn: Fp
           }),
-          PE = new xK({
-            mirror: XK,
-            mutationCb: cE,
-            stylesheetManager: hE,
-            recordCrossOriginIframes: lx,
-            wrappedEmit: tK
+          Co = new ZZ({
+            mirror: mZ,
+            mutationCb: Io,
+            stylesheetManager: qo,
+            recordCrossOriginIframes: cp,
+            wrappedEmit: yZ
           });
-        for (const Kx of Jx || []) Kx.getMirror && Kx.getMirror({
-          nodeMirror: XK,
-          crossOriginIframeMirror: PE.crossOriginIframeMirror,
-          crossOriginIframeStyleMirror: PE.crossOriginIframeStyleMirror
+        for (const Zp of Yp || []) Zp.getMirror && Zp.getMirror({
+          nodeMirror: mZ,
+          crossOriginIframeMirror: Co.crossOriginIframeMirror,
+          crossOriginIframeStyleMirror: Co.crossOriginIframeStyleMirror
         });
-        const ZE = new wK,
-          jE = null == qx ? void 0 : qx.configured;
-        bK = new QK({
-          recordCanvas: Ix,
-          mutationCb: pE,
+        const io = new MZ,
+          Uo = null == np ? void 0 : np.configured;
+        JZ = new LZ({
+          recordCanvas: Wp,
+          mutationCb: jo,
           win: window,
-          blockClass: Tx,
-          blockSelector: px,
-          mirror: XK,
-          sampling: wx.canvas,
-          dataURLOptions: zx,
-          resolutionScale: Fx,
-          canvasMasking: qx
+          blockClass: Ip,
+          blockSelector: lp,
+          mirror: mZ,
+          sampling: Jp.canvas,
+          dataURLOptions: fp,
+          resolutionScale: kp,
+          canvasMasking: np
         });
-        const YE = new EK({
-          mutationCb: cE,
-          scrollCb: TE,
+        const ro = new TZ({
+          mutationCb: Io,
+          scrollCb: bo,
           bypassOptions: {
-            blockClass: Tx,
-            blockSelector: px,
-            maskTextClass: Zx,
-            maskTextSelector: jx,
-            inlineStylesheet: Yx,
-            maskInputOptions: sx,
-            dataURLOptions: zx,
-            maskTextFn: Rx,
-            maskInputFn: ax,
-            maskAllElementAttributes: tx,
-            maskAttributeFn: Ax,
-            recordCanvas: Ix,
-            canvasMaskingConfigured: jE,
-            inlineImages: Mx,
-            sampling: wx,
-            slimDOMOptions: EE,
-            iframeManager: PE,
-            stylesheetManager: hE,
-            canvasManager: bK,
-            keepIframeSrcFn: ex,
-            processedNodeManager: ZE,
-            attributeFilter: Lx
+            blockClass: Ip,
+            blockSelector: lp,
+            maskTextClass: qp,
+            maskTextSelector: Cp,
+            inlineStylesheet: ip,
+            maskInputOptions: po,
+            dataURLOptions: fp,
+            maskTextFn: Sp,
+            maskInputFn: vp,
+            maskAllElementAttributes: Rp,
+            maskAttributeFn: Fp,
+            recordCanvas: Wp,
+            canvasMaskingConfigured: Uo,
+            inlineImages: Hp,
+            sampling: Jp,
+            slimDOMOptions: go,
+            iframeManager: Co,
+            stylesheetManager: qo,
+            canvasManager: JZ,
+            keepIframeSrcFn: xp,
+            processedNodeManager: io,
+            attributeFilter: Ep
           },
-          mirror: XK
+          mirror: mZ
         });
-        AK = function() {
-          let Ex = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          if (Vx) {
-            Ox(Sx);
+        sZ = function() {
+          let op = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (mp) {
+            hp(Up);
             try {
-              if (tK({
-                  type: ox.Meta,
+              if (yZ({
+                  type: Dp.Meta,
                   data: {
                     href: window.location.href,
-                    width: YH(),
-                    height: jH()
+                    width: dg(),
+                    height: rg()
                   }
-                }, Ex), Hx) return;
-              null == xx || xx.cancel(), xx = void 0, hE.reset(), YE.init(), yH.forEach((xx => xx.lock()));
-              let Kx = null,
-                rx = [];
+                }, op), gp) return;
+              null == pp || pp.cancel(), pp = void 0, qo.reset(), ro.init(), Hg.forEach((pp => pp.lock()));
+              let Zp = null,
+                Tp = [];
               try {
-                Kx = function(xx, Ex) {
+                Zp = function(pp, op) {
                   const {
-                    mirror: Hx = new dE,
-                    blockClass: Kx = "rr-block",
-                    blockSelector: rx = null,
-                    maskTextClass: vx = "rr-mask",
-                    maskTextSelector: Bx = null,
-                    inlineStylesheet: ox = !0,
-                    inlineImages: fx = !1,
-                    recordCanvas: cx = !1,
-                    canvasMaskingConfigured: Tx,
-                    maskAllInputs: px = !1,
-                    maskTextFn: hx,
-                    maskInputFn: Px,
-                    maskAllElementAttributes: Zx = !1,
-                    maskAttributeFn: jx,
-                    slimDOM: Yx = !1,
-                    dataURLOptions: Sx,
-                    preserveWhiteSpace: dx,
-                    onSerialize: Gx,
-                    onIframeLoad: ux,
-                    iframeLoadTimeout: ax,
-                    onIframeListenerRegistered: Rx,
-                    onStylesheetLoad: tx,
-                    stylesheetLoadTimeout: Ax,
-                    keepIframeSrcFn: bx = () => !1,
-                    maxDepth: Qx,
-                    inlineStylesheetBudgetRules: nx
-                  } = Ex || {}, wx = !0 === px ? {
+                    mirror: gp = new vo,
+                    blockClass: Zp = "rr-block",
+                    blockSelector: Tp = null,
+                    maskTextClass: zp = "rr-mask",
+                    maskTextSelector: Op = null,
+                    inlineStylesheet: Dp = !0,
+                    inlineImages: ap = !1,
+                    recordCanvas: Bp = !1,
+                    canvasMaskingConfigured: Ip,
+                    maskAllInputs: lp = !1,
+                    maskTextFn: bp,
+                    maskInputFn: jp,
+                    maskAllElementAttributes: qp = !1,
+                    maskAttributeFn: Cp,
+                    slimDOM: ip = !1,
+                    dataURLOptions: Up,
+                    preserveWhiteSpace: rp,
+                    onSerialize: dp,
+                    onIframeLoad: Vp,
+                    iframeLoadTimeout: vp,
+                    onIframeListenerRegistered: Sp,
+                    onStylesheetLoad: Rp,
+                    stylesheetLoadTimeout: Fp,
+                    keepIframeSrcFn: Ap = () => !1,
+                    maxDepth: yp,
+                    inlineStylesheetBudgetRules: sp
+                  } = op || {}, Jp = !0 === lp ? {
                     color: !0,
                     date: !0,
                     "datetime-local": !0,
@@ -4384,1403 +4384,1403 @@ export const modules = {
                     textarea: !0,
                     select: !0,
                     password: !0
-                  } : !1 === px ? {
+                  } : !1 === lp ? {
                     password: !0
-                  } : px, Dx = KH(Yx);
-                  Ox(nx);
+                  } : lp, Lp = Og(ip);
+                  hp(sp);
                   try {
-                    return HH(xx, {
-                      doc: xx,
-                      mirror: Hx,
-                      blockClass: Kx,
-                      blockSelector: rx,
-                      maskTextClass: vx,
-                      maskTextSelector: Bx,
+                    return zg(pp, {
+                      doc: pp,
+                      mirror: gp,
+                      blockClass: Zp,
+                      blockSelector: Tp,
+                      maskTextClass: zp,
+                      maskTextSelector: Op,
                       skipChild: !1,
-                      inlineStylesheet: ox,
-                      maskInputOptions: wx,
-                      maskTextFn: hx,
-                      maskInputFn: Px,
-                      maskAllElementAttributes: Zx,
-                      maskAttributeFn: jx,
-                      slimDOMOptions: Dx,
-                      dataURLOptions: Sx,
-                      inlineImages: fx,
-                      recordCanvas: cx,
-                      canvasMaskingConfigured: Tx,
-                      preserveWhiteSpace: dx,
-                      onSerialize: Gx,
-                      onIframeLoad: ux,
-                      iframeLoadTimeout: ax,
-                      onIframeListenerRegistered: Rx,
-                      onStylesheetLoad: tx,
-                      stylesheetLoadTimeout: Ax,
-                      keepIframeSrcFn: bx,
+                      inlineStylesheet: Dp,
+                      maskInputOptions: Jp,
+                      maskTextFn: bp,
+                      maskInputFn: jp,
+                      maskAllElementAttributes: qp,
+                      maskAttributeFn: Cp,
+                      slimDOMOptions: Lp,
+                      dataURLOptions: Up,
+                      inlineImages: ap,
+                      recordCanvas: Bp,
+                      canvasMaskingConfigured: Ip,
+                      preserveWhiteSpace: rp,
+                      onSerialize: dp,
+                      onIframeLoad: Vp,
+                      iframeLoadTimeout: vp,
+                      onIframeListenerRegistered: Sp,
+                      onStylesheetLoad: Rp,
+                      stylesheetLoadTimeout: Fp,
+                      keepIframeSrcFn: Ap,
                       newlyAddedElement: !1,
-                      maxDepth: Qx
+                      maxDepth: yp
                     })
                   } finally {
-                    Wx()
+                    tp()
                   }
                 }(document, {
-                  mirror: XK,
-                  blockClass: Tx,
-                  blockSelector: px,
-                  maskTextClass: Zx,
-                  maskTextSelector: jx,
-                  inlineStylesheet: Yx,
-                  maskAllInputs: sx,
-                  inlineStylesheetBudgetRules: Sx,
-                  maskTextFn: Rx,
-                  maskInputFn: ax,
-                  maskAllElementAttributes: tx,
-                  maskAttributeFn: Ax,
-                  slimDOM: EE,
-                  dataURLOptions: zx,
-                  recordCanvas: Ix,
-                  canvasMaskingConfigured: jE,
-                  inlineImages: Mx,
-                  onSerialize(xx) {
-                    RH(xx, XK) && PE.addIframe(xx), tH(xx, XK) && hE.trackLinkElement(xx), AH(xx) && YE.addShadowRoot(nx.shadowRoot(xx), document)
+                  mirror: mZ,
+                  blockClass: Ip,
+                  blockSelector: lp,
+                  maskTextClass: qp,
+                  maskTextSelector: Cp,
+                  inlineStylesheet: ip,
+                  maskAllInputs: po,
+                  inlineStylesheetBudgetRules: Up,
+                  maskTextFn: Sp,
+                  maskInputFn: vp,
+                  maskAllElementAttributes: Rp,
+                  maskAttributeFn: Fp,
+                  slimDOM: go,
+                  dataURLOptions: fp,
+                  recordCanvas: Wp,
+                  canvasMaskingConfigured: Uo,
+                  inlineImages: Hp,
+                  onSerialize(pp) {
+                    Ag(pp, mZ) && Co.addIframe(pp), yg(pp, mZ) && qo.trackLinkElement(pp), sg(pp) && ro.addShadowRoot(sp.shadowRoot(pp), document)
                   },
-                  onIframeLoad(xx, Ex) {
-                    PE.attachIframe(xx, Ex), YE.observeAttachShadow(xx)
+                  onIframeLoad(pp, op) {
+                    Co.attachIframe(pp, op), ro.observeAttachShadow(pp)
                   },
-                  onIframeListenerRegistered(xx, Ex) {
-                    PE.registerLoadListenerDisposer(xx, Ex)
+                  onIframeListenerRegistered(pp, op) {
+                    Co.registerLoadListenerDisposer(pp, op)
                   },
-                  onStylesheetLoad(xx, Ex) {
-                    hE.attachLinkElement(xx, Ex)
+                  onStylesheetLoad(pp, op) {
+                    qo.attachLinkElement(pp, op)
                   },
-                  keepIframeSrcFn: ex
+                  keepIframeSrcFn: xp
                 })
               } finally {
-                rx = xE()
+                Tp = oo()
               }
-              if (Hx) return;
-              if (!Kx) return console.warn("Failed to snapshot the document");
-              if (tK({
-                  type: ox.FullSnapshot,
+              if (gp) return;
+              if (!Zp) return console.warn("Failed to snapshot the document");
+              if (yZ({
+                  type: Dp.FullSnapshot,
                   data: {
-                    node: Kx,
-                    initialOffset: ZH(window)
+                    node: Zp,
+                    initialOffset: Ug(window)
                   }
-                }, Ex), Hx) return;
-              if (yH.forEach((xx => xx.unlock())), bK.onFullSnapshot(), rx.length) {
-                const Ex = function(xx, Ex, Hx) {
-                  let Kx = !1,
-                    rx = null,
-                    vx = 0,
-                    Bx = null;
-                  const ox = () => null !== Bx || xx.length > vx,
-                    fx = () => {
-                      const Hx = xx[vx];
-                      xx[vx] = null, vx += 1, Hx && oH((() => {
-                        Bx = Ex.beginDeferredLinkInlining(Hx, XK.getId(Hx))
+                }, op), gp) return;
+              if (Hg.forEach((pp => pp.unlock())), JZ.onFullSnapshot(), Tp.length) {
+                const op = function(pp, op, gp) {
+                  let Zp = !1,
+                    Tp = null,
+                    zp = 0,
+                    Op = null;
+                  const Dp = () => null !== Op || pp.length > zp,
+                    ap = () => {
+                      const gp = pp[zp];
+                      pp[zp] = null, zp += 1, gp && Ig((() => {
+                        Op = op.beginDeferredLinkInlining(gp, mZ.getId(gp))
                       }))
                     },
-                    cx = () => {
-                      if (!Bx) return;
-                      const xx = Bx;
-                      let Ex = !0;
-                      oH((() => {
-                        Ex = xx.advance(200)
-                      })), Ex && (Bx = null)
+                    Bp = () => {
+                      if (!Op) return;
+                      const pp = Op;
+                      let op = !0;
+                      Ig((() => {
+                        op = pp.advance(200)
+                      })), op && (Op = null)
                     },
-                    Tx = xx => {
-                      if (rx = null, Kx) return;
-                      let Ex = 0;
+                    Ip = pp => {
+                      if (Tp = null, Zp) return;
+                      let op = 0;
                       do {
                         try {
-                          Bx || fx(), cx()
-                        } catch (xx) {
-                          null == Bx || Bx.discard(), Bx = null, HE(1)
+                          Op || ap(), Bp()
+                        } catch (pp) {
+                          null == Op || Op.discard(), Op = null, Zo(1)
                         }
-                        Ex += 1
-                      } while (!Kx && ox() && (xx ? !xx.didTimeout && xx.timeRemaining() > 5 : 10 > Ex));
-                      Kx || (ox() ? rx = gK(Tx) : Hx())
+                        op += 1
+                      } while (!Zp && Dp() && (pp ? !pp.didTimeout && pp.timeRemaining() > 5 : 10 > op));
+                      Zp || (Dp() ? Tp = cZ(Ip) : gp())
                     };
-                  return rx = gK(Tx), {
+                  return Tp = cZ(Ip), {
                     cancel() {
-                      Kx = !0, null == Bx || Bx.discard(), Bx = null, null == rx || rx.cancel(), rx = null
+                      Zp = !0, null == Op || Op.discard(), Op = null, null == Tp || Tp.cancel(), Tp = null
                     },
                     flush() {
-                      if (Kx) return;
-                      Kx = !0, null == rx || rx.cancel(), rx = null;
-                      let Ex = 0,
-                        Tx = 0;
-                      for (; ox() && 50 > Ex;) {
-                        Bx || fx();
-                        const Hx = Bx;
-                        if (Hx)
-                          if (Math.floor(Hx.remainingRules() / 200) + 1 > 50 - Ex) Hx.discard(), Bx = null, Tx += 1;
+                      if (Zp) return;
+                      Zp = !0, null == Tp || Tp.cancel(), Tp = null;
+                      let op = 0,
+                        Ip = 0;
+                      for (; Dp() && 50 > op;) {
+                        Op || ap();
+                        const gp = Op;
+                        if (gp)
+                          if (Math.floor(gp.remainingRules() / 200) + 1 > 50 - op) gp.discard(), Op = null, Ip += 1;
                           else {
                             try {
-                              cx()
-                            } catch (xx) {
-                              null == Bx || Bx.discard(), Bx = null, Tx += 1
+                              Bp()
+                            } catch (pp) {
+                              null == Op || Op.discard(), Op = null, Ip += 1
                             }
-                            Ex += 1
+                            op += 1
                           }
                       }
-                      if (ox() || Tx > 0) {
-                        let Ex = Tx + (null !== Bx ? 1 : 0);
-                        for (let Hx = vx; xx.length > Hx; Hx++) null !== xx[Hx] && (Ex += 1);
-                        HE(Ex), null == Bx || Bx.discard(), Bx = null
+                      if (Dp() || Ip > 0) {
+                        let op = Ip + (null !== Op ? 1 : 0);
+                        for (let gp = zp; pp.length > gp; gp++) null !== pp[gp] && (op += 1);
+                        Zo(op), null == Op || Op.discard(), Op = null
                       }
-                      Hx()
+                      gp()
                     }
                   }
-                }(rx, hE, (() => {
-                  xx === Ex && (xx = void 0)
+                }(Tp, qo, (() => {
+                  pp === op && (pp = void 0)
                 }));
-                xx = Ex
+                pp = op
               }
-              lx && PE.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && hE.adoptStyleSheets(document.adoptedStyleSheets, XK.getId(document))
+              cp && Co.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && qo.adoptStyleSheets(document.adoptedStyleSheets, mZ.getId(document))
             } finally {
-              Wx()
+              tp()
             }
           }
         };
         try {
-          const Ex = [];
-          Ex.push(vH("pagehide", (() => {
+          const op = [];
+          op.push(ag("pagehide", (() => {
             try {
-              null == xx || xx.flush()
-            } catch (Ex) {}
-            xx = void 0
+              null == pp || pp.flush()
+            } catch (op) {}
+            pp = void 0
           }), window));
-          for (const xx of ["visibilitychange", "freeze", "resume"]) Ex.push(vH(xx, Xx, document));
-          BE = xx => {
-            const Hx = vE.get(xx);
-            Hx && (Hx.forEach((xx => {
-              oH(xx);
-              const Hx = Ex.indexOf(xx); - 1 !== Hx && Ex.splice(Hx, 1)
-            })), vE.delete(xx))
-          }, oE = () => {
-            for (const [Ex] of vE) {
-              const Hx = XK.HJ(Ex);
-              if (Hx) try {
-                Hx.contentDocument && Hx.contentDocument.defaultView || null == BE || BE(Ex)
-              } catch (xx) {
-                null == BE || BE(Ex)
-              } else null == BE || BE(Ex)
+          for (const pp of ["visibilitychange", "freeze", "resume"]) op.push(ag(pp, Mp, document));
+          Do = pp => {
+            const gp = Oo.get(pp);
+            gp && (gp.forEach((pp => {
+              Ig(pp);
+              const gp = op.indexOf(pp); - 1 !== gp && op.splice(gp, 1)
+            })), Oo.delete(pp))
+          }, ao = () => {
+            for (const [op] of Oo) {
+              const gp = mZ.iG(op);
+              if (gp) try {
+                gp.contentDocument && gp.contentDocument.defaultView || null == Do || Do(op)
+              } catch (pp) {
+                null == Do || Do(op)
+              } else null == Do || Do(op)
             }
           };
-          const vx = xx => {
-            var Ex;
-            return lH(zH)({
-              mutationCb: cE,
-              mousemoveCb: (xx, Ex) => tK({
-                type: ox.IncrementalSnapshot,
+          const zp = pp => {
+            var op;
+            return Pg(Ng)({
+              mutationCb: Io,
+              mousemoveCb: (pp, op) => yZ({
+                type: Dp.IncrementalSnapshot,
                 data: {
-                  source: Ex,
-                  positions: xx
+                  source: op,
+                  positions: pp
                 }
               }),
-              mouseInteractionCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.MouseInteraction
-                }, xx)
+              mouseInteractionCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.MouseInteraction
+                }, pp)
               }),
-              scrollCb: TE,
-              viewportResizeCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.ViewportResize
-                }, xx)
+              scrollCb: bo,
+              viewportResizeCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.ViewportResize
+                }, pp)
               }),
-              inputCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.Input
-                }, xx)
+              inputCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.Input
+                }, pp)
               }),
-              mediaInteractionCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.MediaInteraction
-                }, xx)
+              mediaInteractionCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.MediaInteraction
+                }, pp)
               }),
-              styleSheetRuleCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.StyleSheetRule
-                }, xx)
+              styleSheetRuleCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.StyleSheetRule
+                }, pp)
               }),
-              styleDeclarationCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.StyleDeclaration
-                }, xx)
+              styleDeclarationCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.StyleDeclaration
+                }, pp)
               }),
-              canvasMutationCb: pE,
-              fontCb: xx => tK({
-                type: ox.IncrementalSnapshot,
-                data: Kx({
-                  source: fx.Font
-                }, xx)
+              canvasMutationCb: jo,
+              fontCb: pp => yZ({
+                type: Dp.IncrementalSnapshot,
+                data: Zp({
+                  source: ap.Font
+                }, pp)
               }),
-              selectionCb(xx) {
-                tK({
-                  type: ox.IncrementalSnapshot,
-                  data: Kx({
-                    source: fx.Selection
-                  }, xx)
+              selectionCb(pp) {
+                yZ({
+                  type: Dp.IncrementalSnapshot,
+                  data: Zp({
+                    source: ap.Selection
+                  }, pp)
                 })
               },
-              customElementCb(xx) {
-                tK({
-                  type: ox.IncrementalSnapshot,
-                  data: Kx({
-                    source: fx.CustomElement
-                  }, xx)
+              customElementCb(pp) {
+                yZ({
+                  type: Dp.IncrementalSnapshot,
+                  data: Zp({
+                    source: ap.CustomElement
+                  }, pp)
                 })
               },
-              blockClass: Tx,
-              ignoreClass: hx,
-              ignoreSelector: Px,
-              maskTextClass: Zx,
-              maskTextSelector: jx,
-              maskInputOptions: sx,
-              inlineStylesheet: Yx,
-              sampling: wx,
-              recordDOM: Vx,
-              recordCanvas: Ix,
-              canvasMaskingConfigured: jE,
-              inlineImages: Mx,
-              userTriggeredOnInput: Ux,
-              collectFonts: kx,
-              doc: xx,
-              maskInputFn: ax,
-              maskTextFn: Rx,
-              maskAllElementAttributes: tx,
-              maskAttributeFn: Ax,
-              keepIframeSrcFn: ex,
-              blockSelector: px,
-              slimDOMOptions: EE,
-              dataURLOptions: zx,
-              mirror: XK,
-              iframeManager: PE,
-              stylesheetManager: hE,
-              shadowDomManager: YE,
-              processedNodeManager: ZE,
-              canvasManager: bK,
-              ignoreCSSAttributes: mx,
-              attributeFilter: Lx,
-              plugins: (null == Jx || null === (Ex = Jx.filter((xx => xx.observer))) || void 0 === Ex ? void 0 : Ex.map((xx => ({
-                name: xx.name,
-                observer: xx.observer,
-                options: xx.options,
-                callback: Ex => tK({
-                  type: ox.Plugin,
+              blockClass: Ip,
+              ignoreClass: bp,
+              ignoreSelector: jp,
+              maskTextClass: qp,
+              maskTextSelector: Cp,
+              maskInputOptions: po,
+              inlineStylesheet: ip,
+              sampling: Jp,
+              recordDOM: mp,
+              recordCanvas: Wp,
+              canvasMaskingConfigured: Uo,
+              inlineImages: Hp,
+              userTriggeredOnInput: wp,
+              collectFonts: Pp,
+              doc: pp,
+              maskInputFn: vp,
+              maskTextFn: Sp,
+              maskAllElementAttributes: Rp,
+              maskAttributeFn: Fp,
+              keepIframeSrcFn: xp,
+              blockSelector: lp,
+              slimDOMOptions: go,
+              dataURLOptions: fp,
+              mirror: mZ,
+              iframeManager: Co,
+              stylesheetManager: qo,
+              shadowDomManager: ro,
+              processedNodeManager: io,
+              canvasManager: JZ,
+              ignoreCSSAttributes: Qp,
+              attributeFilter: Ep,
+              plugins: (null == Yp || null === (op = Yp.filter((pp => pp.observer))) || void 0 === op ? void 0 : op.map((pp => ({
+                name: pp.name,
+                observer: pp.observer,
+                options: pp.options,
+                callback: op => yZ({
+                  type: Dp.Plugin,
                   data: {
-                    plugin: xx.name,
-                    payload: Ex
+                    plugin: pp.name,
+                    payload: op
                   }
                 })
               })))) || []
-            }, bx)
+            }, Ap)
           };
-          PE.addLoadListener((xx => {
+          Co.addLoadListener((pp => {
             try {
-              const Hx = XK.getId(xx),
-                Kx = vx(xx.contentDocument);
-              if ("function" == typeof Kx && (Ex.push(Kx), -1 !== Hx)) {
-                let xx = vE.get(Hx);
-                xx || (xx = new Set, vE.set(Hx, xx)), xx.add(Kx)
+              const gp = mZ.getId(pp),
+                Zp = zp(pp.contentDocument);
+              if ("function" == typeof Zp && (op.push(Zp), -1 !== gp)) {
+                let pp = Oo.get(gp);
+                pp || (pp = new Set, Oo.set(gp, pp)), pp.add(Zp)
               }
-            } catch (Ex) {
-              console.warn(Ex)
+            } catch (op) {
+              console.warn(op)
             }
-          })), PE.addPageHideListener((xx => {
-            const Ex = XK.getId(xx);
-            null == BE || BE(Ex), JH(xx)
+          })), Co.addPageHideListener((pp => {
+            const op = mZ.getId(pp);
+            null == Do || Do(op), Qg(pp)
           }));
-          let Bx = -1;
-          const cx = xx => tK({
-              type: ox.Custom,
+          let Op = -1;
+          const Bp = pp => yZ({
+              type: Dp.Custom,
               data: {
                 tag: "rrweb/fullscreen",
-                payload: xx
+                payload: pp
               }
             }),
-            Sx = () => {
-              var xx, Ex, Hx, Kx;
-              const rx = document,
-                vx = null !== (xx = null !== (Ex = null !== (Hx = null !== (Kx = rx.fullscreenElement) && void 0 !== Kx ? Kx : rx.webkitFullscreenElement) && void 0 !== Hx ? Hx : rx.mozFullScreenElement) && void 0 !== Ex ? Ex : rx.msFullscreenElement) && void 0 !== xx ? xx : null,
-                ox = vx ? XK.getId(vx) : -1;
-              ox !== Bx && (-1 !== Bx && cx({
-                id: Bx,
+            Up = () => {
+              var pp, op, gp, Zp;
+              const Tp = document,
+                zp = null !== (pp = null !== (op = null !== (gp = null !== (Zp = Tp.fullscreenElement) && void 0 !== Zp ? Zp : Tp.webkitFullscreenElement) && void 0 !== gp ? gp : Tp.mozFullScreenElement) && void 0 !== op ? op : Tp.msFullscreenElement) && void 0 !== pp ? pp : null,
+                Dp = zp ? mZ.getId(zp) : -1;
+              Dp !== Op && (-1 !== Op && Bp({
+                id: Op,
                 enter: !1
-              }), Bx = ox, -1 !== ox && cx({
-                id: ox,
+              }), Op = Dp, -1 !== Dp && Bp({
+                id: Dp,
                 enter: !0
               }))
             },
-            dx = () => {
-              if (Hx || rx) return;
-              if (rx = !0, AK(), Hx) return;
-              const xx = vx(document);
-              Hx ? "function" == typeof xx && fH([xx]) : ("function" == typeof xx && Ex.push(xx), Ex.push(vH("fullscreenchange", Sx)), Ex.push(vH("webkitfullscreenchange", Sx)), Ex.push(vH("mozfullscreenchange", Sx)), Ex.push(vH("MSFullscreenChange", Sx)), DK = !0)
+            rp = () => {
+              if (gp || Tp) return;
+              if (Tp = !0, sZ(), gp) return;
+              const pp = zp(document);
+              gp ? "function" == typeof pp && lg([pp]) : ("function" == typeof pp && op.push(pp), op.push(ag("fullscreenchange", Up)), op.push(ag("webkitfullscreenchange", Up)), op.push(ag("mozfullscreenchange", Up)), op.push(ag("MSFullscreenChange", Up)), nZ = !0)
             };
-          return ["interactive", "complete"].includes(document.readyState) ? dx() : (Ex.push(vH("DOMContentLoaded", (() => {
-            tK({
-              type: ox.DomContentLoaded,
+          return ["interactive", "complete"].includes(document.readyState) ? rp() : (op.push(ag("DOMContentLoaded", (() => {
+            yZ({
+              type: Dp.DomContentLoaded,
               data: {}
-            }), "DOMContentLoaded" === yx && setTimeout(dx, 0)
-          }))), Ex.push(vH("load", (() => {
-            tK({
-              type: ox.Load,
+            }), "DOMContentLoaded" === Gp && setTimeout(rp, 0)
+          }))), op.push(ag("load", (() => {
+            yZ({
+              type: Dp.Load,
               data: {}
-            }), "load" === yx && dx()
+            }), "load" === Gp && rp()
           }), window))), () => {
-            Hx = !0;
+            gp = !0;
             try {
-              null == xx || xx.flush()
-            } catch (Ex) {}
-            xx = void 0, fH(Ex), ZE.destroy(), PE.removeLoadListener(), PE.destroy(), vE.clear(), YE.reset(), XK.reset(), DK = !1, DH = void 0
+              null == pp || pp.flush()
+            } catch (op) {}
+            pp = void 0, lg(op), io.destroy(), Co.removeLoadListener(), Co.destroy(), Oo.clear(), ro.reset(), mZ.reset(), nZ = !1, ng = void 0
           }
-        } catch (Ex) {
-          console.warn(Ex)
+        } catch (op) {
+          console.warn(op)
         }
       }
-      VK.addCustomEvent = (xx, Ex) => {
-        if (!DK) throw new Error("please add custom event after start recording");
-        tK({
-          type: ox.Custom,
+      GZ.addCustomEvent = (pp, op) => {
+        if (!nZ) throw new Error("please add custom event after start recording");
+        yZ({
+          type: Dp.Custom,
           data: {
-            tag: xx,
-            payload: Ex
+            tag: pp,
+            payload: op
           }
         })
-      }, VK.freezePage = () => {
-        yH.forEach((xx => xx.freeze()))
-      }, VK.takeFullSnapshot = xx => {
-        if (!DK) throw new Error("please take full snapshot after start recording");
-        AK(xx)
-      }, VK.isRecording = () => DK, VK.mirror = XK, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var IK = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${IK.source}`, "i"), new RegExp(IK.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var lK = Object.create(null);
+      }, GZ.freezePage = () => {
+        Hg.forEach((pp => pp.freeze()))
+      }, GZ.takeFullSnapshot = pp => {
+        if (!nZ) throw new Error("please take full snapshot after start recording");
+        sZ(pp)
+      }, GZ.isRecording = () => nZ, GZ.mirror = mZ, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
+      var wZ = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${wZ.source}`, "i"), new RegExp(wZ.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var PZ = Object.create(null);
 
-      function yK(xx) {
-        return yK = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(xx) {
-          return typeof xx
-        } : function(xx) {
-          return xx && "function" == typeof Symbol && xx.constructor === Symbol && xx !== Symbol.prototype ? "symbol" : typeof xx
-        }, yK(xx)
+      function HZ(pp) {
+        return HZ = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(pp) {
+          return typeof pp
+        } : function(pp) {
+          return pp && "function" == typeof Symbol && pp.constructor === Symbol && pp !== Symbol.prototype ? "symbol" : typeof pp
+        }, HZ(pp)
       }
 
-      function UK(xx, Ex, Hx) {
-        return (Ex = function(xx) {
-          var Ex = function(xx) {
-            if ("object" != yK(xx) || !xx) return xx;
-            var Ex = xx[Symbol.toPrimitive];
-            if (void 0 !== Ex) {
-              var Hx = Ex.call(xx, "string");
-              if ("object" != yK(Hx)) return Hx;
+      function uZ(pp, op, gp) {
+        return (op = function(pp) {
+          var op = function(pp) {
+            if ("object" != HZ(pp) || !pp) return pp;
+            var op = pp[Symbol.toPrimitive];
+            if (void 0 !== op) {
+              var gp = op.call(pp, "string");
+              if ("object" != HZ(gp)) return gp;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(xx)
-          }(xx);
-          return "symbol" == yK(Ex) ? Ex : Ex + ""
-        }(Ex)) in xx ? Object.defineProperty(xx, Ex, {
-          value: Hx,
+            return String(pp)
+          }(pp);
+          return "symbol" == HZ(op) ? op : op + ""
+        }(op)) in pp ? Object.defineProperty(pp, op, {
+          value: gp,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : xx[Ex] = Hx, xx
+        }) : pp[op] = gp, pp
       }
-      lK.Node = Object.create(null), lK.ShadowRoot = Object.create(null), lK.MutationObserver = Object.create(null), lK.Element = Object.create(null);
-      var kK = class {
-          constructor(xx) {
-            UK(this, "fileName", void 0), UK(this, "functionName", void 0), UK(this, "lineNumber", void 0), UK(this, "columnNumber", void 0), this.fileName = xx.fileName || "", this.functionName = xx.functionName || "", this.lineNumber = xx.lineNumber, this.columnNumber = xx.columnNumber
+      PZ.Node = Object.create(null), PZ.ShadowRoot = Object.create(null), PZ.MutationObserver = Object.create(null), PZ.Element = Object.create(null);
+      var YZ = class {
+          constructor(pp) {
+            uZ(this, "fileName", void 0), uZ(this, "functionName", void 0), uZ(this, "lineNumber", void 0), uZ(this, "columnNumber", void 0), this.fileName = pp.fileName || "", this.functionName = pp.functionName || "", this.lineNumber = pp.lineNumber, this.columnNumber = pp.columnNumber
           }
           toString() {
-            const xx = this.lineNumber || "",
-              Ex = this.columnNumber || "";
-            return this.functionName ? `${this.functionName} (${this.fileName}:${xx}:${Ex})` : `${this.fileName}:${xx}:${Ex}`
+            const pp = this.lineNumber || "",
+              op = this.columnNumber || "";
+            return this.functionName ? `${this.functionName} (${this.fileName}:${pp}:${op})` : `${this.fileName}:${pp}:${op}`
           }
         },
-        MK = /(^|@)\S+:\d+/,
-        JK = /^\s*at .*(\S+:\d+|\(native\))/m,
-        eK = /^(eval@)?(\[native code])?$/,
-        mK = {
-          parse(xx) {
-            return xx ? void 0 !== xx.stacktrace || void 0 !== xx["opera#sourceloc"] ? this.parseOpera(xx) : xx.stack && xx.stack.match(JK) ? this.parseV8OrIE(xx) : xx.stack ? this.parseFFOrSafari(xx) : [] : []
+        xZ = /(^|@)\S+:\d+/,
+        QZ = /^\s*at .*(\S+:\d+|\(native\))/m,
+        EZ = /^(eval@)?(\[native code])?$/,
+        hZ = {
+          parse(pp) {
+            return pp ? void 0 !== pp.stacktrace || void 0 !== pp["opera#sourceloc"] ? this.parseOpera(pp) : pp.stack && pp.stack.match(QZ) ? this.parseV8OrIE(pp) : pp.stack ? this.parseFFOrSafari(pp) : [] : []
           },
-          extractLocation(xx) {
-            if (-1 === xx.indexOf(":")) return [xx];
-            const Ex = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(xx.replace(/[()]/g, ""));
-            if (!Ex) throw new Error(`Cannot parse given url: ${xx}`);
-            return [Ex[1], Ex[2] || void 0, Ex[3] || void 0]
+          extractLocation(pp) {
+            if (-1 === pp.indexOf(":")) return [pp];
+            const op = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(pp.replace(/[()]/g, ""));
+            if (!op) throw new Error(`Cannot parse given url: ${pp}`);
+            return [op[1], op[2] || void 0, op[3] || void 0]
           },
-          parseV8OrIE(xx) {
-            return xx.stack.split("\n").filter((function(xx) {
-              return !!xx.match(JK)
-            }), this).map((function(xx) {
-              xx.indexOf("(eval ") > -1 && (xx = xx.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
-              let Ex = xx.replace(/^\s+/, "").replace(/\(eval code/g, "(");
-              const Hx = Ex.match(/ (\((.+):(\d+):(\d+)\)$)/);
-              Ex = Hx ? Ex.replace(Hx[0], "") : Ex;
-              const Kx = Ex.split(/\s+/).slice(1),
-                rx = this.extractLocation(Hx ? Hx[1] : Kx.pop());
-              return new kK({
-                functionName: Kx.join(" ") || void 0,
-                fileName: ["eval", "<anonymous>"].indexOf(rx[0]) > -1 ? void 0 : rx[0],
-                lineNumber: rx[1],
-                columnNumber: rx[2]
+          parseV8OrIE(pp) {
+            return pp.stack.split("\n").filter((function(pp) {
+              return !!pp.match(QZ)
+            }), this).map((function(pp) {
+              pp.indexOf("(eval ") > -1 && (pp = pp.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
+              let op = pp.replace(/^\s+/, "").replace(/\(eval code/g, "(");
+              const gp = op.match(/ (\((.+):(\d+):(\d+)\)$)/);
+              op = gp ? op.replace(gp[0], "") : op;
+              const Zp = op.split(/\s+/).slice(1),
+                Tp = this.extractLocation(gp ? gp[1] : Zp.pop());
+              return new YZ({
+                functionName: Zp.join(" ") || void 0,
+                fileName: ["eval", "<anonymous>"].indexOf(Tp[0]) > -1 ? void 0 : Tp[0],
+                lineNumber: Tp[1],
+                columnNumber: Tp[2]
               })
             }), this)
           },
-          parseFFOrSafari(xx) {
-            return xx.stack.split("\n").filter((function(xx) {
-              return !xx.match(eK)
-            }), this).map((function(xx) {
-              if (xx.indexOf(" > eval") > -1 && (xx = xx.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === xx.indexOf("@") && -1 === xx.indexOf(":")) return new kK({
-                functionName: xx
+          parseFFOrSafari(pp) {
+            return pp.stack.split("\n").filter((function(pp) {
+              return !pp.match(EZ)
+            }), this).map((function(pp) {
+              if (pp.indexOf(" > eval") > -1 && (pp = pp.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === pp.indexOf("@") && -1 === pp.indexOf(":")) return new YZ({
+                functionName: pp
               });
               {
-                const Ex = /((.*".+"[^@]*)?[^@]*)(?:@)/,
-                  Hx = xx.match(Ex),
-                  Kx = Hx && Hx[1] ? Hx[1] : void 0,
-                  rx = this.extractLocation(xx.replace(Ex, ""));
-                return new kK({
-                  functionName: Kx,
-                  fileName: rx[0],
-                  lineNumber: rx[1],
-                  columnNumber: rx[2]
+                const op = /((.*".+"[^@]*)?[^@]*)(?:@)/,
+                  gp = pp.match(op),
+                  Zp = gp && gp[1] ? gp[1] : void 0,
+                  Tp = this.extractLocation(pp.replace(op, ""));
+                return new YZ({
+                  functionName: Zp,
+                  fileName: Tp[0],
+                  lineNumber: Tp[1],
+                  columnNumber: Tp[2]
                 })
               }
             }), this)
           },
-          parseOpera(xx) {
-            return !xx.stacktrace || xx.message.indexOf("\n") > -1 && xx.message.split("\n").length > xx.stacktrace.split("\n").length ? this.parseOpera9(xx) : xx.stack ? this.parseOpera11(xx) : this.parseOpera10(xx)
+          parseOpera(pp) {
+            return !pp.stacktrace || pp.message.indexOf("\n") > -1 && pp.message.split("\n").length > pp.stacktrace.split("\n").length ? this.parseOpera9(pp) : pp.stack ? this.parseOpera11(pp) : this.parseOpera10(pp)
           },
-          parseOpera9(xx) {
-            const Ex = /Line (\d+).*script (?:in )?(\S+)/i,
-              Hx = xx.message.split("\n"),
-              Kx = [];
-            for (let rx = 2, vx = Hx.length; vx > rx; rx += 2) {
-              const xx = Ex.exec(Hx[rx]);
-              xx && Kx.push(new kK({
-                fileName: xx[2],
-                lineNumber: parseFloat(xx[1])
+          parseOpera9(pp) {
+            const op = /Line (\d+).*script (?:in )?(\S+)/i,
+              gp = pp.message.split("\n"),
+              Zp = [];
+            for (let Tp = 2, zp = gp.length; zp > Tp; Tp += 2) {
+              const pp = op.exec(gp[Tp]);
+              pp && Zp.push(new YZ({
+                fileName: pp[2],
+                lineNumber: parseFloat(pp[1])
               }))
             }
-            return Kx
+            return Zp
           },
-          parseOpera10(xx) {
-            const Ex = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
-              Hx = xx.stacktrace.split("\n"),
-              Kx = [];
-            for (let rx = 0, vx = Hx.length; vx > rx; rx += 2) {
-              const xx = Ex.exec(Hx[rx]);
-              xx && Kx.push(new kK({
-                functionName: xx[3] || void 0,
-                fileName: xx[2],
-                lineNumber: parseFloat(xx[1])
+          parseOpera10(pp) {
+            const op = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
+              gp = pp.stacktrace.split("\n"),
+              Zp = [];
+            for (let Tp = 0, zp = gp.length; zp > Tp; Tp += 2) {
+              const pp = op.exec(gp[Tp]);
+              pp && Zp.push(new YZ({
+                functionName: pp[3] || void 0,
+                fileName: pp[2],
+                lineNumber: parseFloat(pp[1])
               }))
             }
-            return Kx
+            return Zp
           },
-          parseOpera11(xx) {
-            return xx.stack.split("\n").filter((function(xx) {
-              return !!xx.match(MK) && !xx.match(/^Error created at/)
-            }), this).map((function(xx) {
-              const Ex = xx.split("@"),
-                Hx = this.extractLocation(Ex.pop());
-              return new kK({
-                functionName: (Ex.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
-                fileName: Hx[0],
-                lineNumber: Hx[1],
-                columnNumber: Hx[2]
+          parseOpera11(pp) {
+            return pp.stack.split("\n").filter((function(pp) {
+              return !!pp.match(xZ) && !pp.match(/^Error created at/)
+            }), this).map((function(pp) {
+              const op = pp.split("@"),
+                gp = this.extractLocation(op.pop());
+              return new YZ({
+                functionName: (op.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
+                fileName: gp[0],
+                lineNumber: gp[1],
+                columnNumber: gp[2]
               })
             }), this)
           }
         };
 
-      function LK(xx) {
-        if (!xx || !xx.outerHTML) return "";
-        let Ex = "";
-        for (; xx.parentElement;) {
-          let Hx = xx.localName;
-          if (!Hx) break;
-          Hx = Hx.toLowerCase();
-          const Kx = xx.parentElement,
-            rx = [];
-          if (Kx.children && Kx.children.length > 0)
-            for (let xx = 0; Kx.children.length > xx; xx++) {
-              const Ex = Kx.children[xx];
-              Ex.localName && Ex.localName.toLowerCase && Ex.localName.toLowerCase() === Hx && rx.push(Ex)
+      function tZ(pp) {
+        if (!pp || !pp.outerHTML) return "";
+        let op = "";
+        for (; pp.parentElement;) {
+          let gp = pp.localName;
+          if (!gp) break;
+          gp = gp.toLowerCase();
+          const Zp = pp.parentElement,
+            Tp = [];
+          if (Zp.children && Zp.children.length > 0)
+            for (let pp = 0; Zp.children.length > pp; pp++) {
+              const op = Zp.children[pp];
+              op.localName && op.localName.toLowerCase && op.localName.toLowerCase() === gp && Tp.push(op)
             }
-          rx.length > 1 && (Hx += `:eq(${rx.indexOf(xx)})`), Ex = Hx + (Ex ? ">" + Ex : ""), xx = Kx
+          Tp.length > 1 && (gp += `:eq(${Tp.indexOf(pp)})`), op = gp + (op ? ">" + op : ""), pp = Zp
         }
-        return Ex
+        return op
       }
 
-      function OK(xx) {
-        return Array.isArray(xx)
+      function eZ(pp) {
+        return Array.isArray(pp)
       }
 
-      function WK(xx) {
-        return "object" == typeof xx && null !== xx && !OK(xx)
+      function fZ(pp) {
+        return "object" == typeof pp && null !== pp && !eZ(pp)
       }
 
-      function iK(xx, Ex) {
-        if (0 === Ex) return !0;
-        const Hx = Object.keys(xx);
-        for (const Kx of Hx)
-          if (WK(xx[Kx]) && iK(xx[Kx], Ex - 1)) return !0;
+      function KZ(pp, op) {
+        if (0 === op) return !0;
+        const gp = Object.keys(pp);
+        for (const Zp of gp)
+          if (fZ(pp[Zp]) && KZ(pp[Zp], op - 1)) return !0;
         return !1
       }
 
-      function zK(xx, Ex) {
-        const Hx = {
+      function NZ(pp, op) {
+        const gp = {
           numOfKeysLimit: 50,
           depthOfLimit: 4
         };
-        Object.assign(Hx, Ex);
-        const Kx = [],
-          rx = [];
-        return JSON.stringify(xx, (function(xx, Ex) {
-          if (Kx.length > 0) {
-            const Hx = Kx.indexOf(this);
-            ~Hx ? Kx.splice(Hx + 1) : Kx.push(this), ~Hx ? rx.splice(Hx, 1 / 0, xx) : rx.push(xx), ~Kx.indexOf(Ex) && (Ex = Kx[0] === Ex ? "[Circular ~]" : "[Circular ~." + rx.slice(0, Kx.indexOf(Ex)).join(".") + "]")
-          } else Kx.push(Ex);
-          if (null === Ex) return Ex;
-          if (void 0 === Ex) return "undefined";
-          if (WK(vx = Ex) && Object.keys(vx).length > Hx.numOfKeysLimit || "function" == typeof vx || WK(vx) && iK(vx, Hx.depthOfLimit)) return function(xx) {
-            let Ex = xx.toString();
-            return Hx.stringLengthLimit && Ex.length > Hx.stringLengthLimit && (Ex = `${Ex.slice(0,Hx.stringLengthLimit)}...`), Ex
-          }(Ex);
-          var vx;
-          if ("bigint" == typeof Ex) return Ex.toString() + "n";
-          if (Ex instanceof Event) {
-            const xx = {};
-            for (const Hx in Ex) {
-              const Kx = Ex[Hx];
-              xx[Hx] = OK(Kx) ? LK(Kx.length ? Kx[0] : null) : Kx
+        Object.assign(gp, op);
+        const Zp = [],
+          Tp = [];
+        return JSON.stringify(pp, (function(pp, op) {
+          if (Zp.length > 0) {
+            const gp = Zp.indexOf(this);
+            ~gp ? Zp.splice(gp + 1) : Zp.push(this), ~gp ? Tp.splice(gp, 1 / 0, pp) : Tp.push(pp), ~Zp.indexOf(op) && (op = Zp[0] === op ? "[Circular ~]" : "[Circular ~." + Tp.slice(0, Zp.indexOf(op)).join(".") + "]")
+          } else Zp.push(op);
+          if (null === op) return op;
+          if (void 0 === op) return "undefined";
+          if (fZ(zp = op) && Object.keys(zp).length > gp.numOfKeysLimit || "function" == typeof zp || fZ(zp) && KZ(zp, gp.depthOfLimit)) return function(pp) {
+            let op = pp.toString();
+            return gp.stringLengthLimit && op.length > gp.stringLengthLimit && (op = `${op.slice(0,gp.stringLengthLimit)}...`), op
+          }(op);
+          var zp;
+          if ("bigint" == typeof op) return op.toString() + "n";
+          if (op instanceof Event) {
+            const pp = {};
+            for (const gp in op) {
+              const Zp = op[gp];
+              pp[gp] = eZ(Zp) ? tZ(Zp.length ? Zp[0] : null) : Zp
             }
-            return xx
+            return pp
           }
-          return Ex instanceof Node ? Ex instanceof HTMLElement ? Ex ? Ex.outerHTML : "" : Ex.nodeName : Ex instanceof Error ? Ex.stack ? Ex.stack + "\nEnd of stack for Error object" : Ex.name + ": " + Ex.message : Ex
+          return op instanceof Node ? op instanceof HTMLElement ? op ? op.outerHTML : "" : op.nodeName : op instanceof Error ? op.stack ? op.stack + "\nEnd of stack for Error object" : op.name + ": " + op.message : op
         }))
       }
-      var NK = {
+      var pT = {
         level: ["assert", "clear", "count", "countReset", "debug", "dir", "dirxml", "error", "group", "groupCollapsed", "groupEnd", "info", "log", "table", "time", "timeEnd", "timeLog", "trace", "warn"],
         lengthThreshold: 1e3,
         logger: "console"
       };
 
-      function CK(xx, Ex, Hx) {
-        const Kx = Hx ? Object.assign({}, NK, Hx) : NK,
-          rx = Kx.logger;
-        if (!rx) return () => {};
-        let vx;
-        vx = "string" == typeof rx ? Ex[rx] : rx;
-        let Bx = 0,
-          ox = !1,
-          fx = !0;
-        const cx = [];
-        if (Kx.level.includes("error")) {
-          const Hx = Ex => {
-            const Hx = Ex.message;
-            xx({
+      function oT(pp, op, gp) {
+        const Zp = gp ? Object.assign({}, pT, gp) : pT,
+          Tp = Zp.logger;
+        if (!Tp) return () => {};
+        let zp;
+        zp = "string" == typeof Tp ? op[Tp] : Tp;
+        let Op = 0,
+          Dp = !1,
+          ap = !0;
+        const Bp = [];
+        if (Zp.level.includes("error")) {
+          const gp = op => {
+            const gp = op.message;
+            pp({
               level: "error",
-              trace: mK.parse(Ex.error).map((xx => xx.toString())),
-              payload: [zK(Hx, Kx.stringifyOptions)]
+              trace: hZ.parse(op.error).map((pp => pp.toString())),
+              payload: [NZ(gp, Zp.stringifyOptions)]
             })
           };
-          Ex.addEventListener("error", Hx), cx.push((() => {
-            Ex.removeEventListener("error", Hx)
+          op.addEventListener("error", gp), Bp.push((() => {
+            op.removeEventListener("error", gp)
           }));
-          const rx = Ex => {
-            let Hx, rx;
-            Ex.reason instanceof Error ? (Hx = Ex.reason, rx = [zK(`Uncaught (in promise) ${Hx.name}: ${Hx.message}`, Kx.stringifyOptions)]) : (Hx = new Error, rx = [zK("Uncaught (in promise)", Kx.stringifyOptions), zK(Ex.reason, Kx.stringifyOptions)]), xx({
+          const Tp = op => {
+            let gp, Tp;
+            op.reason instanceof Error ? (gp = op.reason, Tp = [NZ(`Uncaught (in promise) ${gp.name}: ${gp.message}`, Zp.stringifyOptions)]) : (gp = new Error, Tp = [NZ("Uncaught (in promise)", Zp.stringifyOptions), NZ(op.reason, Zp.stringifyOptions)]), pp({
               level: "error",
-              trace: mK.parse(Hx).map((xx => xx.toString())),
-              payload: rx
+              trace: hZ.parse(gp).map((pp => pp.toString())),
+              payload: Tp
             })
           };
-          Ex.addEventListener("unhandledrejection", rx), cx.push((() => {
-            Ex.removeEventListener("unhandledrejection", rx)
+          op.addEventListener("unhandledrejection", Tp), Bp.push((() => {
+            op.removeEventListener("unhandledrejection", Tp)
           }))
         }
-        for (const px of Kx.level) cx.push(Tx(vx, px));
+        for (const lp of Zp.level) Bp.push(Ip(zp, lp));
         return () => {
-          fx = !1, cx.forEach((xx => xx()))
+          ap = !1, Bp.forEach((pp => pp()))
         };
 
-        function Tx(Ex, Hx) {
-          return Ex[Hx] ? function(rx, vx) {
+        function Ip(op, gp) {
+          return op[gp] ? function(Tp, zp) {
             try {
-              if (!(vx in rx)) return () => {};
-              const cx = rx[vx],
-                Tx = {
-                  next: cx
+              if (!(zp in Tp)) return () => {};
+              const Bp = Tp[zp],
+                Ip = {
+                  next: Bp
                 },
-                px = (rx => function() {
-                  for (var vx = arguments.length, cx = new Array(vx), Tx = 0; Tx < vx; Tx++) cx[Tx] = arguments[Tx];
-                  if (rx.apply(Ex, cx), fx && !("assert" === Hx && cx[0] || ox)) {
-                    ox = !0;
+                lp = (Tp => function() {
+                  for (var zp = arguments.length, Bp = new Array(zp), Ip = 0; Ip < zp; Ip++) Bp[Ip] = arguments[Ip];
+                  if (Tp.apply(op, Bp), ap && !("assert" === gp && Bp[0] || Dp)) {
+                    Dp = !0;
                     try {
-                      const Ex = mK.parse(new Error).map((xx => xx.toString())).splice(1),
-                        rx = ("assert" === Hx ? cx.slice(1) : cx).map((xx => zK(xx, Kx.stringifyOptions)));
-                      Bx++, Kx.lengthThreshold > Bx ? xx({
-                        level: Hx,
-                        trace: Ex,
-                        payload: rx
-                      }) : Bx === Kx.lengthThreshold && xx({
+                      const op = hZ.parse(new Error).map((pp => pp.toString())).splice(1),
+                        Tp = ("assert" === gp ? Bp.slice(1) : Bp).map((pp => NZ(pp, Zp.stringifyOptions)));
+                      Op++, Zp.lengthThreshold > Op ? pp({
+                        level: gp,
+                        trace: op,
+                        payload: Tp
+                      }) : Op === Zp.lengthThreshold && pp({
                         level: "warn",
                         trace: [],
-                        payload: [zK("The number of log records reached the threshold.")]
+                        payload: [NZ("The number of log records reached the threshold.")]
                       })
-                    } catch (xx) {
-                      rx.apply(Ex, ["rrweb logger error:", xx, ...cx])
+                    } catch (pp) {
+                      Tp.apply(op, ["rrweb logger error:", pp, ...Bp])
                     } finally {
-                      ox = !1
+                      Dp = !1
                     }
                   }
                 })((function() {
-                  for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-                  return Tx.next.apply(this, Ex)
+                  for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
+                  return Ip.next.apply(this, op)
                 }));
-              return "function" == typeof px && (px.prototype = px.prototype || {}, Object.defineProperties(px, {
+              return "function" == typeof lp && (lp.prototype = lp.prototype || {}, Object.defineProperties(lp, {
                 __rrweb_original__: {
                   enumerable: !1,
-                  value: cx
+                  value: Bp
                 },
                 __rrweb_layer__: {
                   enumerable: !1,
-                  value: Tx
+                  value: Ip
                 }
-              })), rx[vx] = px, () => {
-                if (rx[vx] === px) return void(rx[vx] = Tx.next);
-                const xx = xx => {
-                  var Ex;
-                  return "function" == typeof xx ? null !== (Ex = xx.__rrweb_layer__) && void 0 !== Ex ? Ex : xx.__posthog_layer__ : void 0
+              })), Tp[zp] = lp, () => {
+                if (Tp[zp] === lp) return void(Tp[zp] = Ip.next);
+                const pp = pp => {
+                  var op;
+                  return "function" == typeof pp ? null !== (op = pp.__rrweb_layer__) && void 0 !== op ? op : pp.__posthog_layer__ : void 0
                 };
-                let Ex = rx[vx],
-                  Hx = xx(Ex);
-                for (; Hx;) {
-                  if (Hx.next === px) return void(Hx.next = Tx.next);
-                  Ex = Hx.next, Hx = xx(Ex)
+                let op = Tp[zp],
+                  gp = pp(op);
+                for (; gp;) {
+                  if (gp.next === lp) return void(gp.next = Ip.next);
+                  op = gp.next, gp = pp(op)
                 }
               }
-            } catch (xx) {
+            } catch (pp) {
               return () => {}
             }
-          }(Ex, Hx) : () => {}
+          }(op, gp) : () => {}
         }
       }
-      const sK = "u" > typeof window ? window : void 0,
-        xr = "u" > typeof globalThis ? globalThis : sK,
-        Er = null == xr ? void 0 : xr.document,
-        Hr = null == xr ? void 0 : xr.location;
-      null != xr && xr.XMLHttpRequest && new xr.XMLHttpRequest;
-      const Kr = "undefined" != typeof globalThis ? globalThis : sK;
-      Kr && "undefined" == typeof self && (Kr.self = Kr), Kr && "undefined" == typeof File && (Kr.File = function() {});
-      const rr = null != sK ? sK : {},
-        vr = Object.prototype,
-        Br = vr.hasOwnProperty,
-        or = vr.toString,
-        fr = Array.isArray || function(xx) {
-          return "[object Array]" === or.call(xx)
+      const gT = "u" > typeof window ? window : void 0,
+        ZT = "u" > typeof globalThis ? globalThis : gT,
+        TT = null == ZT ? void 0 : ZT.document,
+        zT = null == ZT ? void 0 : ZT.location;
+      null != ZT && ZT.XMLHttpRequest && new ZT.XMLHttpRequest;
+      const OT = "undefined" != typeof globalThis ? globalThis : gT;
+      OT && "undefined" == typeof self && (OT.self = OT), OT && "undefined" == typeof File && (OT.File = function() {});
+      const DT = null != gT ? gT : {},
+        aT = Object.prototype,
+        BT = aT.hasOwnProperty,
+        IT = aT.toString,
+        lT = Array.isArray || function(pp) {
+          return "[object Array]" === IT.call(pp)
         },
-        cr = xx => "function" == typeof xx,
-        Tr = xx => xx === Object(xx) && !fr(xx),
-        pr = xx => void 0 === xx,
-        hr = xx => "[object String]" == or.call(xx),
-        Pr = xx => null === xx,
-        Zr = xx => pr(xx) || Pr(xx),
-        jr = xx => "[object Number]" == or.call(xx) && xx == xx,
-        Yr = xx => "[object Boolean]" === or.call(xx),
-        Sr = xx => xx instanceof FormData;
+        bT = pp => "function" == typeof pp,
+        jT = pp => pp === Object(pp) && !lT(pp),
+        qT = pp => void 0 === pp,
+        CT = pp => "[object String]" == IT.call(pp),
+        iT = pp => null === pp,
+        UT = pp => qT(pp) || iT(pp),
+        rT = pp => "[object Number]" == IT.call(pp) && pp == pp,
+        dT = pp => "[object Boolean]" === IT.call(pp),
+        VT = pp => pp instanceof FormData;
 
-      function dr(xx, Ex, Hx, Kx, rx) {
-        return Ex > Hx && (Kx.warn("min cannot be greater than max."), Ex = Hx), jr(xx) ? xx > Hx ? (Kx.warn(" cannot be  greater than max: " + Hx + ". Using max value instead."), Hx) : Ex > xx ? (Kx.warn(" cannot be less than min: " + Ex + ". Using min value instead."), Ex) : xx : (Kx.warn(" must be a number. using max or fallback. max: " + Hx + ", fallback: " + rx), dr(null != rx ? rx : Hx, Ex, Hx, Kx))
+      function vT(pp, op, gp, Zp, Tp) {
+        return op > gp && (Zp.warn("min cannot be greater than max."), op = gp), rT(pp) ? pp > gp ? (Zp.warn(" cannot be  greater than max: " + gp + ". Using max value instead."), gp) : op > pp ? (Zp.warn(" cannot be less than min: " + op + ". Using min value instead."), op) : pp : (Zp.warn(" must be a number. using max or fallback. max: " + gp + ", fallback: " + Tp), vT(null != Tp ? Tp : gp, op, gp, Zp))
       }
-      var Gr = class {
-        constructor(xx) {
-          this.C = {}, this.I = xx.I, this.R = dr(xx.bucketSize, 0, 100, xx.A), this.$ = dr(xx.refillRate, 0, this.R, xx.A), this.O = dr(xx.refillInterval, 0, 864e5, xx.A)
+      var ST = class {
+        constructor(pp) {
+          this.C = {}, this.I = pp.I, this.R = vT(pp.bucketSize, 0, 100, pp.A), this.$ = vT(pp.refillRate, 0, this.R, pp.A), this.O = vT(pp.refillInterval, 0, 864e5, pp.A)
         }
-        F(xx, Ex) {
-          const Hx = Math.floor((Ex - xx.lastAccess) / this.O);
-          Hx > 0 && (xx.tokens = Math.min(xx.tokens + Hx * this.$, this.R), xx.lastAccess = xx.lastAccess + Hx * this.O)
+        F(pp, op) {
+          const gp = Math.floor((op - pp.lastAccess) / this.O);
+          gp > 0 && (pp.tokens = Math.min(pp.tokens + gp * this.$, this.R), pp.lastAccess = pp.lastAccess + gp * this.O)
         }
-        consumeRateLimit(xx) {
-          var Ex;
-          const Hx = Date.now(),
-            Kx = String(xx);
-          let rx = this.C[Kx];
-          return rx ? this.F(rx, Hx) : (rx = {
+        consumeRateLimit(pp) {
+          var op;
+          const gp = Date.now(),
+            Zp = String(pp);
+          let Tp = this.C[Zp];
+          return Tp ? this.F(Tp, gp) : (Tp = {
             tokens: this.R,
-            lastAccess: Hx
-          }, this.C[Kx] = rx), 0 === rx.tokens || (rx.tokens--, 0 === rx.tokens && (null === (Ex = this.I) || void 0 === Ex || Ex.call(this, xx)), 0 === rx.tokens)
+            lastAccess: gp
+          }, this.C[Zp] = Tp), 0 === Tp.tokens || (Tp.tokens--, 0 === Tp.tokens && (null === (op = this.I) || void 0 === op || op.call(this, pp)), 0 === Tp.tokens)
         }
         stop() {
           this.C = {}
         }
       };
 
-      function ur(xx) {
-        return xx ? xx.split("#")[0] : xx
+      function RT(pp) {
+        return pp ? pp.split("#")[0] : pp
       }
-      const ar = "NativeGzipValidationError";
-      let Rr;
-      const tr = xx => {
-          throw function(xx, Ex) {
-            const Hx = new Error(Ex);
+      const FT = "NativeGzipValidationError";
+      let AT;
+      const yT = pp => {
+          throw function(pp, op) {
+            const gp = new Error(op);
             try {
-              Object.defineProperty(Hx, "name", {
-                value: xx,
+              Object.defineProperty(gp, "name", {
+                value: pp,
                 writable: !0,
                 enumerable: !0,
                 configurable: !0
               })
-            } catch (xx) {}
-            return Hx
-          }(ar, `Native gzip produced invalid output: ${xx}`)
+            } catch (pp) {}
+            return gp
+          }(FT, `Native gzip produced invalid output: ${pp}`)
         },
-        Ar = (br = vx((function*(xx, Ex) {
-          18 > xx.size && tr("too-short");
-          const Hx = new Uint8Array(yield xx.slice(0, 10).arrayBuffer());
-          var Kx;
-          (2 > (Kx = Hx).length || 31 !== Kx[0] || 139 !== Kx[1] || 8 !== Hx[2]) && tr("invalid-header");
-          const rx = new DataView(yield xx.slice(xx.size - 8).arrayBuffer());
-          rx.getUint32(0, !0) !== (xx => {
-            const Ex = (() => {
-              if (Rr) return Rr;
-              Rr = [];
-              for (let xx = 0; 256 > xx; xx++) {
-                let Ex = xx;
-                for (let xx = 0; 8 > xx; xx++) Ex = 1 & Ex ? 3988292384 ^ Ex >>> 1 : Ex >>> 1;
-                Rr[xx] = Ex >>> 0
+        sT = (JT = zp((function*(pp, op) {
+          18 > pp.size && yT("too-short");
+          const gp = new Uint8Array(yield pp.slice(0, 10).arrayBuffer());
+          var Zp;
+          (2 > (Zp = gp).length || 31 !== Zp[0] || 139 !== Zp[1] || 8 !== gp[2]) && yT("invalid-header");
+          const Tp = new DataView(yield pp.slice(pp.size - 8).arrayBuffer());
+          Tp.getUint32(0, !0) !== (pp => {
+            const op = (() => {
+              if (AT) return AT;
+              AT = [];
+              for (let pp = 0; 256 > pp; pp++) {
+                let op = pp;
+                for (let pp = 0; 8 > pp; pp++) op = 1 & op ? 3988292384 ^ op >>> 1 : op >>> 1;
+                AT[pp] = op >>> 0
               }
-              return Rr
+              return AT
             })();
-            let Hx = 4294967295;
-            for (let Kx = 0; xx.length > Kx; Kx++) Hx = Ex[255 & (Hx ^ xx[Kx])] ^ Hx >>> 8;
-            return (4294967295 ^ Hx) >>> 0
-          })(Ex) && tr("invalid-crc");
-          const vx = Ex.length >>> 0;
-          rx.getUint32(4, !0) !== vx && tr("invalid-size")
-        })), function(xx, Ex) {
-          return br.apply(this, arguments)
+            let gp = 4294967295;
+            for (let Zp = 0; pp.length > Zp; Zp++) gp = op[255 & (gp ^ pp[Zp])] ^ gp >>> 8;
+            return (4294967295 ^ gp) >>> 0
+          })(op) && yT("invalid-crc");
+          const zp = op.length >>> 0;
+          Tp.getUint32(4, !0) !== zp && yT("invalid-size")
+        })), function(pp, op) {
+          return JT.apply(this, arguments)
         });
-      var br;
+      var JT;
 
-      function Qr() {
-        return Qr = vx((function*(xx) {
-          let Ex = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-            Hx = arguments.length > 2 ? arguments[2] : void 0;
+      function LT() {
+        return LT = zp((function*(pp) {
+          let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+            gp = arguments.length > 2 ? arguments[2] : void 0;
           try {
-            const Ex = (new TextEncoder).encode(xx),
-              Hx = new globalThis.CompressionStream("gzip"),
-              rx = Hx.writable.getWriter(),
-              Bx = rx.write(Ex).then((() => rx.close())).catch((Kx = vx((function*(xx) {
+            const op = (new TextEncoder).encode(pp),
+              gp = new globalThis.CompressionStream("gzip"),
+              Tp = gp.writable.getWriter(),
+              Op = Tp.write(op).then((() => Tp.close())).catch((Zp = zp((function*(pp) {
                 try {
-                  yield rx.abort(xx)
-                } catch (xx) {}
-                throw xx
-              })), function(xx) {
-                return Kx.apply(this, arguments)
+                  yield Tp.abort(pp)
+                } catch (pp) {}
+                throw pp
+              })), function(pp) {
+                return Zp.apply(this, arguments)
               })),
-              ox = new Response(Hx.readable).blob(),
-              [fx] = yield Promise.all([ox, Bx]);
-            return yield Ar(fx, Ex), fx
-          } catch (xx) {
-            if (null == Hx ? void 0 : Hx.rethrow) throw xx;
-            return Ex && console.error("Failed to gzip compress data", xx), null
+              Dp = new Response(gp.readable).blob(),
+              [ap] = yield Promise.all([Dp, Op]);
+            return yield sT(ap, op), ap
+          } catch (pp) {
+            if (null == gp ? void 0 : gp.rethrow) throw pp;
+            return op && console.error("Failed to gzip compress data", pp), null
           }
-          var Kx
-        })), Qr.apply(this, arguments)
+          var Zp
+        })), LT.apply(this, arguments)
       }
-      const nr = "0.9.4",
-        wr = {
+      const kT = "0.9.4",
+        MT = {
           DEBUG: !1,
-          LIB_VERSION: nr,
+          LIB_VERSION: kT,
           LIB_NAME: "browser-common",
-          JS_SDK_VERSION: nr
+          JS_SDK_VERSION: kT
         },
-        Dr = function(xx) {
+        nT = function(pp) {
           let {
-            debugEnabled: Ex
+            debugEnabled: op
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Hx = {
-            N(Hx) {
-              let Kx;
+          const gp = {
+            N(gp) {
+              let Zp;
               try {
-                Kx = typeof window > "u" ? void 0 : window
-              } catch (xx) {
+                Zp = typeof window > "u" ? void 0 : window
+              } catch (pp) {
                 return
               }
-              for (var rx = arguments.length, vx = new Array(rx > 1 ? rx - 1 : 0), Bx = 1; Bx < rx; Bx++) vx[Bx - 1] = arguments[Bx];
-              Kx && (wr.DEBUG || Kx.POSTHOG_DEBUG || Ex) && !pr(Kx.console) && Kx.console && ("__rrweb_original__" in Kx.console[Hx] ? Kx.console[Hx].__rrweb_original__ : Kx.console[Hx])(xx, ...vx)
+              for (var Tp = arguments.length, zp = new Array(Tp > 1 ? Tp - 1 : 0), Op = 1; Op < Tp; Op++) zp[Op - 1] = arguments[Op];
+              Zp && (MT.DEBUG || Zp.POSTHOG_DEBUG || op) && !qT(Zp.console) && Zp.console && ("__rrweb_original__" in Zp.console[gp] ? Zp.console[gp].__rrweb_original__ : Zp.console[gp])(pp, ...zp)
             },
             debug() {
-              for (var xx = arguments.length, Ex = new Array(xx), Kx = 0; Kx < xx; Kx++) Ex[Kx] = arguments[Kx];
-              Hx.N("debug", ...Ex)
+              for (var pp = arguments.length, op = new Array(pp), Zp = 0; Zp < pp; Zp++) op[Zp] = arguments[Zp];
+              gp.N("debug", ...op)
             },
             info() {
-              for (var xx = arguments.length, Ex = new Array(xx), Kx = 0; Kx < xx; Kx++) Ex[Kx] = arguments[Kx];
-              Hx.N("log", ...Ex)
+              for (var pp = arguments.length, op = new Array(pp), Zp = 0; Zp < pp; Zp++) op[Zp] = arguments[Zp];
+              gp.N("log", ...op)
             },
             warn() {
-              for (var xx = arguments.length, Ex = new Array(xx), Kx = 0; Kx < xx; Kx++) Ex[Kx] = arguments[Kx];
-              Hx.N("warn", ...Ex)
+              for (var pp = arguments.length, op = new Array(pp), Zp = 0; Zp < pp; Zp++) op[Zp] = arguments[Zp];
+              gp.N("warn", ...op)
             },
             error() {
-              for (var xx = arguments.length, Ex = new Array(xx), Kx = 0; Kx < xx; Kx++) Ex[Kx] = arguments[Kx];
-              Hx.N("error", ...Ex)
+              for (var pp = arguments.length, op = new Array(pp), Zp = 0; Zp < pp; Zp++) op[Zp] = arguments[Zp];
+              gp.N("error", ...op)
             },
             critical() {
-              for (var Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
-              console.error(xx, ...Hx)
+              for (var op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
+              console.error(pp, ...gp)
             },
-            uninitializedWarning(xx) {
-              Hx.error(`You must initialize PostHog before calling ${xx}`)
+            uninitializedWarning(pp) {
+              gp.error(`You must initialize PostHog before calling ${pp}`)
             },
-            createLogger: (Ex, Hx) => Dr(`${xx} ${Ex}`, Hx)
+            createLogger: (op, gp) => nT(`${pp} ${op}`, gp)
           };
-          return Hx
+          return gp
         },
-        Fr = Dr("[PostHog.js]"),
-        Xr = Fr.createLogger;
+        XT = nT("[PostHog.js]"),
+        mT = XT.createLogger;
 
-      function qr(xx, Ex) {
-        if (!Zr(xx))
-          if (fr(xx)) xx.forEach(Ex);
-          else if (Sr(xx)) xx.forEach(((xx, Hx) => Ex(xx, Hx)));
+      function WT(pp, op) {
+        if (!UT(pp))
+          if (lT(pp)) pp.forEach(op);
+          else if (VT(pp)) pp.forEach(((pp, gp) => op(pp, gp)));
         else
-          for (const Hx in xx) Br.call(xx, Hx) && Ex(xx[Hx], Hx)
+          for (const gp in pp) BT.call(pp, gp) && op(pp[gp], gp)
       }
 
-      function gr(xx, Ex, Hx, Kx) {
+      function cT(pp, op, gp, Zp) {
         const {
-          capture: rx = !1,
-          passive: vx = !0
-        } = null != Kx ? Kx : {};
-        null == xx || xx.addEventListener(Ex, Hx, {
-          capture: rx,
-          passive: vx
+          capture: Tp = !1,
+          passive: zp = !0
+        } = null != Zp ? Zp : {};
+        null == pp || pp.addEventListener(op, gp, {
+          capture: Tp,
+          passive: zp
         })
       }
-      const Vr = ["localhost", "127.0.0.1"],
-        Ir = xx => {
-          const Ex = null == Er ? void 0 : Er.createElement("a");
-          return pr(Ex) ? null : (Ex.href = xx, Ex)
+      const GT = ["localhost", "127.0.0.1"],
+        wT = pp => {
+          const op = null == TT ? void 0 : TT.createElement("a");
+          return qT(op) ? null : (op.href = pp, op)
         },
-        lr = () => {},
-        yr = xx => {
-          var Ex;
-          if (cr(xx)) return null !== (Ex = xx.__posthog_layer__) && void 0 !== Ex ? Ex : xx.__rrweb_layer__
+        PT = () => {},
+        HT = pp => {
+          var op;
+          if (bT(pp)) return null !== (op = pp.__posthog_layer__) && void 0 !== op ? op : pp.__rrweb_layer__
         };
 
-      function Ur(xx, Ex, Hx) {
+      function uT(pp, op, gp) {
         try {
-          if (!(Ex in xx)) return lr;
-          const Kx = {
-              next: xx[Ex]
+          if (!(op in pp)) return PT;
+          const Zp = {
+              next: pp[op]
             },
-            rx = Hx((function() {
-              for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-              return Kx.next.apply(this, Ex)
+            Tp = gp((function() {
+              for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
+              return Zp.next.apply(this, op)
             }));
-          return cr(rx) && (rx.prototype = rx.prototype || {}, Object.defineProperties(rx, {
+          return bT(Tp) && (Tp.prototype = Tp.prototype || {}, Object.defineProperties(Tp, {
             __posthog_wrapped__: {
               enumerable: !1,
               value: !0
             },
             __posthog_layer__: {
               enumerable: !1,
-              value: Kx
+              value: Zp
             }
-          })), xx[Ex] = rx, () => {
-            if (xx[Ex] === rx) return void(xx[Ex] = Kx.next);
-            let Hx = xx[Ex],
-              vx = yr(Hx);
-            for (; vx;) {
-              if (vx.next === rx) return void(vx.next = Kx.next);
-              Hx = vx.next, vx = yr(Hx)
+          })), pp[op] = Tp, () => {
+            if (pp[op] === Tp) return void(pp[op] = Zp.next);
+            let gp = pp[op],
+              zp = HT(gp);
+            for (; zp;) {
+              if (zp.next === Tp) return void(zp.next = Zp.next);
+              gp = zp.next, zp = HT(gp)
             }
           }
-        } catch (xx) {
-          return lr
+        } catch (pp) {
+          return PT
         }
       }
 
-      function kr(xx, Ex) {
-        var Hx;
-        const Kx = function(xx) {
+      function YT(pp, op) {
+        var gp;
+        const Zp = function(pp) {
             try {
-              return "string" == typeof xx ? new URL(xx).hostname : "url" in xx ? new URL(xx.url).hostname : xx.hostname
-            } catch (xx) {
+              return "string" == typeof pp ? new URL(pp).hostname : "url" in pp ? new URL(pp.url).hostname : pp.hostname
+            } catch (pp) {
               return null
             }
-          }(xx),
-          rx = {
-            hostname: Kx,
+          }(pp),
+          Tp = {
+            hostname: Zp,
             isHostDenied: !1
           };
-        if (!(null === (Hx = Ex.payloadHostDenyList) || void 0 === Hx ? void 0 : Hx.length) || !(null == Kx ? void 0 : Kx.trim().length)) return rx;
-        for (const vx of Ex.payloadHostDenyList)
-          if (Kx.endsWith(vx)) return {
-            hostname: Kx,
+        if (!(null === (gp = op.payloadHostDenyList) || void 0 === gp ? void 0 : gp.length) || !(null == Zp ? void 0 : Zp.trim().length)) return Tp;
+        for (const zp of op.payloadHostDenyList)
+          if (Zp.endsWith(zp)) return {
+            hostname: Zp,
             isHostDenied: !0
           };
-        return rx
+        return Tp
       }
 
-      function Mr(xx) {
-        var Ex;
-        const Hx = null == sK || null === (Ex = sK.location) || void 0 === Ex ? void 0 : Ex.href;
-        return pr(Hx) ? void 0 : function(xx, Ex) {
-          var Hx;
-          const Kx = null == xx || null === (Hx = xx.config) || void 0 === Hx ? void 0 : Hx.get_current_url;
-          if (!cr(Kx)) return Ex;
+      function xT(pp) {
+        var op;
+        const gp = null == gT || null === (op = gT.location) || void 0 === op ? void 0 : op.href;
+        return qT(gp) ? void 0 : function(pp, op) {
+          var gp;
+          const Zp = null == pp || null === (gp = pp.config) || void 0 === gp ? void 0 : gp.get_current_url;
+          if (!bT(Zp)) return op;
           try {
-            const xx = Kx(Ex);
-            return hr(xx) && xx ? xx : Ex
-          } catch (xx) {
-            return Fr.error("Error in get_current_url, falling back to window.location.href", xx), Ex
+            const pp = Zp(op);
+            return CT(pp) && pp ? pp : op
+          } catch (pp) {
+            return XT.error("Error in get_current_url, falling back to window.location.href", pp), op
           }
-        }(xx, Hx)
+        }(pp, gp)
       }
-      const Jr = "$stored_person_properties",
-        er = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
-        mr = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
-        Lr = [16, 15, 14, 13],
-        Or = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
-        Wr = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
-        ir = /[0-9A-Za-z_]/;
+      const QT = "$stored_person_properties",
+        ET = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
+        hT = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
+        tT = [16, 15, 14, 13],
+        eT = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
+        fT = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
+        KT = /[0-9A-Za-z_]/;
 
-      function zr(xx) {
-        let Ex = 0,
-          Hx = !1;
-        for (let Kx = xx.length - 1; Kx >= 0; Kx--) {
-          let rx = xx.charCodeAt(Kx) - 48;
-          Hx && (rx *= 2, rx > 9 && (rx -= 9)), Ex += rx, Hx = !Hx
+      function NT(pp) {
+        let op = 0,
+          gp = !1;
+        for (let Zp = pp.length - 1; Zp >= 0; Zp--) {
+          let Tp = pp.charCodeAt(Zp) - 48;
+          gp && (Tp *= 2, Tp > 9 && (Tp -= 9)), op += Tp, gp = !gp
         }
-        return Ex % 10 == 0
+        return op % 10 == 0
       }
-      const Nr = 1e6;
+      const pz = 1e6;
 
-      function Cr(xx) {
-        var Ex;
-        return Math.min(Nr, null !== (Ex = xx.payloadSizeLimitBytes) && void 0 !== Ex ? Ex : Nr)
+      function oz(pp) {
+        var op;
+        return Math.min(pz, null !== (op = pp.payloadSizeLimitBytes) && void 0 !== op ? op : pz)
       }
-      const sr = {
+      const gz = {
           initiatorTypes: ["audio", "beacon", "body", "css", "early-hint", "embed", "fetch", "frame", "iframe", "icon", "image", "img", "input", "link", "navigation", "object", "ping", "script", "track", "video", "xmlhttprequest"],
-          maskRequestFn: xx => xx,
+          maskRequestFn: pp => pp,
           recordHeaders: !1,
           recordBody: !1,
           recordInitialRequests: !1,
           recordPerformance: !1,
           performanceEntryTypeToObserve: ["first-input", "navigation", "paint", "resource"],
-          payloadSizeLimitBytes: Nr,
+          payloadSizeLimitBytes: pz,
           payloadHostDenyList: [".lr-ingest.io", ".ingest.sentry.io", ".clarity.ms", "google-analytics.com", "analytics.google.com", "nr-data.net", "datadoghq.com", "datadoghq.eu", "ddog-gov.com", "segment.io", "rudderstack.com", "amplitude.com", "mixpanel.com", "hotjar.com", "hotjar.io", "fullstory.com"],
           streamNetworkBody: !1
         },
-        xv = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
-        Ev = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
-        Hv = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
-        Kv = xx => {
-          Zr(xx) || qr(Object.keys(xx), (Ex => {
-            (xx => {
-              const Ex = xx.toLowerCase();
-              return xv.includes(Ex) || Hv.some((xx => Ex.includes(xx)))
-            })(Ex) && (xx[Ex] = "redacted")
+        Zz = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
+        Tz = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
+        zz = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
+        Oz = pp => {
+          UT(pp) || WT(Object.keys(pp), (op => {
+            (pp => {
+              const op = pp.toLowerCase();
+              return Zz.includes(op) || zz.some((pp => op.includes(pp)))
+            })(op) && (pp[op] = "redacted")
           }))
         },
-        rv = ["/s/", "/e/", "/i/"];
+        Dz = ["/s/", "/e/", "/i/"];
 
-      function vv(xx, Ex, Hx, Kx) {
-        if (Zr(xx)) return xx;
-        let rx = (null == Ex ? void 0 : Ex["content-length"]) || function(xx) {
-          return new Blob([xx]).size
-        }(xx);
-        return hr(rx) && (rx = parseInt(rx)), rx > Hx ? `[SessionRecording] ${Kx} body too large to record (${rx} bytes)` : xx
+      function az(pp, op, gp, Zp) {
+        if (UT(pp)) return pp;
+        let Tp = (null == op ? void 0 : op["content-length"]) || function(pp) {
+          return new Blob([pp]).size
+        }(pp);
+        return CT(Tp) && (Tp = parseInt(Tp)), Tp > gp ? `[SessionRecording] ${Zp} body too large to record (${Tp} bytes)` : pp
       }
 
-      function Bv(xx, Ex) {
-        if (Zr(xx)) return xx;
-        let Hx = xx;
-        return function(xx) {
-          let Ex = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          if (Zr(xx)) return !1;
-          if (hr(xx)) {
-            if (xx = xx.trim(), Ex ? er.test((xx || "").replace(/[- ]/g, "")) : function(xx) {
-                let Ex;
-                for (mr.lastIndex = 0; Ex = mr.exec(xx);) {
-                  const xx = Ex[2];
-                  if (!xx) continue;
-                  const Hx = xx.replace(/[- ]/g, "");
-                  for (let Ex = 0; Hx.length > Ex; Ex++)
-                    for (const xx of Lr) {
-                      const Kx = Ex + xx;
-                      if (Hx.length >= Kx) {
-                        const xx = Hx.slice(Ex, Kx);
-                        if (er.test(xx) && zr(xx)) return !0
+      function Bz(pp, op) {
+        if (UT(pp)) return pp;
+        let gp = pp;
+        return function(pp) {
+          let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          if (UT(pp)) return !1;
+          if (CT(pp)) {
+            if (pp = pp.trim(), op ? ET.test((pp || "").replace(/[- ]/g, "")) : function(pp) {
+                let op;
+                for (hT.lastIndex = 0; op = hT.exec(pp);) {
+                  const pp = op[2];
+                  if (!pp) continue;
+                  const gp = pp.replace(/[- ]/g, "");
+                  for (let op = 0; gp.length > op; op++)
+                    for (const pp of tT) {
+                      const Zp = op + pp;
+                      if (gp.length >= Zp) {
+                        const pp = gp.slice(op, Zp);
+                        if (ET.test(pp) && NT(pp)) return !0
                       }
                     }
                 }
                 return !1
-              }(xx)) return !1;
-            if (Ex ? Or.test(xx) : function(xx) {
-                let Ex;
-                for (Wr.lastIndex = 0; Ex = Wr.exec(xx);) {
-                  const xx = Ex[1],
-                    Hx = Ex[3];
-                  if (!(xx && Hx && ir.test(xx) && ir.test(Hx))) return !0
+              }(pp)) return !1;
+            if (op ? eT.test(pp) : function(pp) {
+                let op;
+                for (fT.lastIndex = 0; op = fT.exec(pp);) {
+                  const pp = op[1],
+                    gp = op[3];
+                  if (!(pp && gp && KT.test(pp) && KT.test(gp))) return !0
                 }
                 return !1
-              }(xx)) return !1
+              }(pp)) return !1
           }
           return !0
-        }(Hx, !1) || (Hx = "[SessionRecording] " + Ex + " body redacted"), qr(Ev, (xx => {
-          (null == Hx ? void 0 : Hx.length) && -1 !== (null == Hx ? void 0 : Hx.indexOf(xx)) && (Hx = "[SessionRecording] " + Ex + " body redacted as might contain: " + xx)
-        })), Hx
+        }(gp, !1) || (gp = "[SessionRecording] " + op + " body redacted"), WT(Tz, (pp => {
+          (null == gp ? void 0 : gp.length) && -1 !== (null == gp ? void 0 : gp.indexOf(pp)) && (gp = "[SessionRecording] " + op + " body redacted as might contain: " + pp)
+        })), gp
       }
-      const ov = new WeakSet,
-        fv = Xr("[Recorder]"),
-        cv = xx => "navigation" === xx.entryType,
-        Tv = xx => "resource" === xx.entryType,
-        pv = () => {};
+      const Iz = new WeakSet,
+        lz = mT("[Recorder]"),
+        bz = pp => "navigation" === pp.entryType,
+        jz = pp => "resource" === pp.entryType,
+        qz = () => {};
 
-      function hv(xx, Ex) {
-        var Hx;
-        return cv(Ex) && "complete" === (null === (Hx = xx.document) || void 0 === Hx ? void 0 : Hx.readyState) && Ex.loadEventEnd > 0
-      }
-
-      function Pv(xx, Ex) {
-        return Ex.recordInitialRequests ? xx.performance.getEntries().filter((Hx => hv(xx, Hx) || Tv(Hx) && Ex.initiatorTypes.includes(Hx.initiatorType))) : Ex.performanceEntryTypeToObserve.includes("navigation") ? function(xx) {
-          var Ex;
-          return "complete" !== (null === (Ex = xx.document) || void 0 === Ex ? void 0 : Ex.readyState) ? [] : xx.performance.getEntriesByType("navigation").filter((Ex => hv(xx, Ex)))
-        }(xx) : []
+      function Cz(pp, op) {
+        var gp;
+        return bz(op) && "complete" === (null === (gp = pp.document) || void 0 === gp ? void 0 : gp.readyState) && op.loadEventEnd > 0
       }
 
-      function Zv(xx, Ex) {
-        return !!Ex && (Yr(Ex) || Ex[xx])
+      function iz(pp, op) {
+        return op.recordInitialRequests ? pp.performance.getEntries().filter((gp => Cz(pp, gp) || jz(gp) && op.initiatorTypes.includes(gp.initiatorType))) : op.performanceEntryTypeToObserve.includes("navigation") ? function(pp) {
+          var op;
+          return "complete" !== (null === (op = pp.document) || void 0 === op ? void 0 : op.readyState) ? [] : pp.performance.getEntriesByType("navigation").filter((op => Cz(pp, op)))
+        }(pp) : []
       }
 
-      function jv(xx) {
+      function Uz(pp, op) {
+        return !!op && (dT(op) || op[pp])
+      }
+
+      function rz(pp) {
         if ("undefined" == typeof Request) return !1;
-        if (xx instanceof Request) return !0;
+        if (pp instanceof Request) return !0;
         try {
-          return "[object Request]" === {}.toString.call(xx)
-        } catch (xx) {
+          return "[object Request]" === {}.toString.call(pp)
+        } catch (pp) {
           return !1
         }
       }
-      const Yv = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
+      const dz = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
 
-      function Sv(xx) {
+      function Vz(pp) {
         let {
-          type: Ex,
-          recordBody: Hx,
-          headers: Kx,
-          url: rx
-        } = xx;
+          type: op,
+          recordBody: gp,
+          headers: Zp,
+          url: Tp
+        } = pp;
 
-        function vx(xx) {
-          const Ex = Object.keys(Kx).find((xx => "content-type" === xx.toLowerCase())),
-            Hx = Ex && Kx[Ex];
-          return xx.some((xx => null == Hx ? void 0 : Hx.toLowerCase().includes(xx)))
+        function zp(pp) {
+          const op = Object.keys(Zp).find((pp => "content-type" === pp.toLowerCase())),
+            gp = op && Zp[op];
+          return pp.some((pp => null == gp ? void 0 : gp.toLowerCase().includes(pp)))
         }
-        if (!Hx) return !1;
-        if (function xx(Ex) {
+        if (!gp) return !1;
+        if (function pp(op) {
             try {
-              return "string" == typeof Ex ? Ex.startsWith("blob:") : Ex instanceof URL ? "blob:" === Ex.protocol : !!jv(Ex) && xx(Ex.url)
-            } catch (xx) {
+              return "string" == typeof op ? op.startsWith("blob:") : op instanceof URL ? "blob:" === op.protocol : !!rz(op) && pp(op.url)
+            } catch (pp) {
               return !1
             }
-          }(rx)) return !1;
-        if (vx(Yv)) return !1;
-        if (Yr(Hx)) return !0;
-        if (fr(Hx)) return vx(Hx);
-        const Bx = Hx[Ex];
-        return Yr(Bx) ? Bx : vx(Bx)
+          }(Tp)) return !1;
+        if (zp(dz)) return !1;
+        if (dT(gp)) return !0;
+        if (lT(gp)) return zp(gp);
+        const Op = gp[op];
+        return dT(Op) ? Op : zp(Op)
       }
 
-      function dv(xx, Ex, Hx, Kx, rx) {
-        return Gv.apply(this, arguments)
+      function vz(pp, op, gp, Zp, Tp) {
+        return Sz.apply(this, arguments)
       }
 
-      function Gv() {
-        return Gv = vx((function*(xx, Ex, Hx, Kx, rx) {
-          let vx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-          if (vx > 10) return fv.warn("Failed to get performance entry for request", {
-            url: Hx,
-            initiatorType: Ex
+      function Sz() {
+        return Sz = zp((function*(pp, op, gp, Zp, Tp) {
+          let zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          if (zp > 10) return lz.warn("Failed to get performance entry for request", {
+            url: gp,
+            initiatorType: op
           }), null;
-          const Bx = function(xx, Ex) {
-            for (let Hx = xx.length - 1; Hx >= 0; Hx -= 1)
-              if (Ex(xx[Hx])) return xx[Hx]
-          }(xx.performance.getEntriesByName(Hx), (xx => Tv(xx) && xx.initiatorType === Ex && (pr(Kx) || xx.startTime >= Kx) && (pr(rx) || rx >= xx.startTime)));
-          return Bx || (yield new Promise((xx => setTimeout(xx, 50 * vx))), dv(xx, Ex, Hx, Kx, rx, vx + 1))
-        })), Gv.apply(this, arguments)
+          const Op = function(pp, op) {
+            for (let gp = pp.length - 1; gp >= 0; gp -= 1)
+              if (op(pp[gp])) return pp[gp]
+          }(pp.performance.getEntriesByName(gp), (pp => jz(pp) && pp.initiatorType === op && (qT(Zp) || pp.startTime >= Zp) && (qT(Tp) || Tp >= pp.startTime)));
+          return Op || (yield new Promise((pp => setTimeout(pp, 50 * zp))), vz(pp, op, gp, Zp, Tp, zp + 1))
+        })), Sz.apply(this, arguments)
       }
 
-      function uv(xx) {
+      function Rz(pp) {
         let {
-          body: Ex,
-          options: Hx,
-          url: Kx
-        } = xx;
-        if (Zr(Ex)) return null;
+          body: op,
+          options: gp,
+          url: Zp
+        } = pp;
+        if (UT(op)) return null;
         const {
-          hostname: rx,
-          isHostDenied: vx
-        } = kr(Kx, Hx);
-        if (vx) return rx + " is in deny list";
-        if (hr(Ex)) return Ex;
-        if ((xx => "u" > typeof Document && xx instanceof Document)(Ex)) return Ex.textContent;
-        if (Sr(Ex)) return function(xx) {
-          let Ex, Hx, Kx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
-          const rx = [];
-          return qr(xx, (function(xx, Kx) {
-            pr(xx) || pr(Kx) || "undefined" === Kx || (Ex = encodeURIComponent((xx => xx instanceof File)(xx) ? xx.name : xx.toString()), Hx = encodeURIComponent(Kx), rx[rx.length] = Hx + "=" + Ex)
-          })), rx.join(Kx)
-        }(Ex);
-        if (Tr(Ex)) try {
-          return JSON.stringify(Ex)
-        } catch (Ex) {
+          hostname: Tp,
+          isHostDenied: zp
+        } = YT(Zp, gp);
+        if (zp) return Tp + " is in deny list";
+        if (CT(op)) return op;
+        if ((pp => "u" > typeof Document && pp instanceof Document)(op)) return op.textContent;
+        if (VT(op)) return function(pp) {
+          let op, gp, Zp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
+          const Tp = [];
+          return WT(pp, (function(pp, Zp) {
+            qT(pp) || qT(Zp) || "undefined" === Zp || (op = encodeURIComponent((pp => pp instanceof File)(pp) ? pp.name : pp.toString()), gp = encodeURIComponent(Zp), Tp[Tp.length] = gp + "=" + op)
+          })), Tp.join(Zp)
+        }(op);
+        if (jT(op)) try {
+          return JSON.stringify(op)
+        } catch (op) {
           return "[SessionReplay] Failed to stringify response object"
         }
-        return "[SessionReplay] Cannot read body of type " + toString.call(Ex)
+        return "[SessionReplay] Cannot read body of type " + toString.call(op)
       }
 
-      function av(xx, Ex) {
+      function Fz(pp, op) {
         let {
-          entry: Hx,
-          method: rx,
-          status: vx,
-          networkRequest: Bx,
-          isInitial: ox,
-          start: fx,
-          end: cx,
-          url: Tx,
-          initiatorType: px
-        } = Ex;
-        fx = Hx ? Hx.startTime : fx, cx = Hx ? Hx.responseEnd : cx;
-        const hx = Math.floor(Date.now() - xx.performance.now()),
-          Px = Math.floor(hx + (fx || 0)),
-          Zx = [Kx(Kx({}, Hx ? JSON.parse(JSON.stringify(Hx.toJSON())) : {
-            name: Tx
+          entry: gp,
+          method: Tp,
+          status: zp,
+          networkRequest: Op,
+          isInitial: Dp,
+          start: ap,
+          end: Bp,
+          url: Ip,
+          initiatorType: lp
+        } = op;
+        ap = gp ? gp.startTime : ap, Bp = gp ? gp.responseEnd : Bp;
+        const bp = Math.floor(Date.now() - pp.performance.now()),
+          jp = Math.floor(bp + (ap || 0)),
+          qp = [Zp(Zp({}, gp ? JSON.parse(JSON.stringify(gp.toJSON())) : {
+            name: Ip
           }), {}, {
-            startTime: pr(fx) ? void 0 : Math.round(fx),
-            endTime: pr(cx) ? void 0 : Math.round(cx),
-            timeOrigin: hx,
-            timestamp: Px,
-            method: rx,
-            initiatorType: px || (Hx ? Hx.initiatorType : void 0),
-            status: vx,
-            requestHeaders: Bx.requestHeaders,
-            requestBody: Bx.requestBody,
-            responseHeaders: Bx.responseHeaders,
-            responseBody: Bx.responseBody,
-            isInitial: ox
+            startTime: qT(ap) ? void 0 : Math.round(ap),
+            endTime: qT(Bp) ? void 0 : Math.round(Bp),
+            timeOrigin: bp,
+            timestamp: jp,
+            method: Tp,
+            initiatorType: lp || (gp ? gp.initiatorType : void 0),
+            status: zp,
+            requestHeaders: Op.requestHeaders,
+            requestBody: Op.requestBody,
+            responseHeaders: Op.responseHeaders,
+            responseBody: Op.responseBody,
+            isInitial: Dp
           })];
-        if ((xx => !Pr(xx) && ("navigation" === xx.entryType || "resource" === xx.entryType))(Hx))
-          for (const Kx of Hx.serverTiming || []) Zx.push({
-            timeOrigin: hx,
-            timestamp: Px,
-            startTime: Math.round(Hx.startTime),
-            name: Kx.name,
-            duration: Kx.duration,
+        if ((pp => !iT(pp) && ("navigation" === pp.entryType || "resource" === pp.entryType))(gp))
+          for (const Zp of gp.serverTiming || []) qp.push({
+            timeOrigin: bp,
+            timestamp: jp,
+            startTime: Math.round(gp.startTime),
+            name: Zp.name,
+            duration: Zp.duration,
             entryType: "serverTiming"
           });
-        return Zx
+        return qp
       }
-      const Rv = ["video/", "audio/"];
+      const Az = ["video/", "audio/"];
 
-      function tv(xx) {
-        return Tr(xx) && cr(xx.getReader) && cr(xx.tee)
+      function yz(pp) {
+        return jT(pp) && bT(pp.getReader) && bT(pp.tee)
       }
-      const Av = "[SessionReplay] Timeout while trying to read body",
-        bv = "[SessionReplay] Failed to read body";
+      const sz = "[SessionReplay] Timeout while trying to read body",
+        Jz = "[SessionReplay] Failed to read body";
 
-      function Qv(xx) {
-        return `${bv}: ${xx}`
-      }
-
-      function nv(xx) {
-        return `[SessionReplay] Body too large to record (> ${xx} bytes)`
+      function Lz(pp) {
+        return `${Jz}: ${pp}`
       }
 
-      function wv(xx, Ex) {
-        if (!Ex.streamNetworkBody) return function(xx) {
-          return new Promise((Ex => {
-            const Hx = setTimeout((() => Ex(Av)), 500);
+      function kz(pp) {
+        return `[SessionReplay] Body too large to record (> ${pp} bytes)`
+      }
+
+      function Mz(pp, op) {
+        if (!op.streamNetworkBody) return function(pp) {
+          return new Promise((op => {
+            const gp = setTimeout((() => op(sz)), 500);
             try {
-              xx.clone().text().then((xx => Ex(xx)), (xx => Ex(Qv(xx)))).finally((() => clearTimeout(Hx)))
-            } catch (xx) {
-              clearTimeout(Hx), Ex(bv)
+              pp.clone().text().then((pp => op(pp)), (pp => op(Lz(pp)))).finally((() => clearTimeout(gp)))
+            } catch (pp) {
+              clearTimeout(gp), op(Jz)
             }
           }))
-        }(xx);
-        const Hx = Cr(Ex);
-        return function(xx, Ex) {
+        }(pp);
+        const gp = oz(op);
+        return function(pp, op) {
           try {
-            var Hx, Kx;
-            const rx = null === (Hx = xx.headers) || void 0 === Hx || null === (Kx = Hx.get) || void 0 === Kx ? void 0 : Kx.call(Hx, "content-length");
-            if (!rx) return !1;
-            const vx = parseInt(rx, 10);
-            return Number.isFinite(vx) && vx > Ex
-          } catch (xx) {
+            var gp, Zp;
+            const Tp = null === (gp = pp.headers) || void 0 === gp || null === (Zp = gp.get) || void 0 === Zp ? void 0 : Zp.call(gp, "content-length");
+            if (!Tp) return !1;
+            const zp = parseInt(Tp, 10);
+            return Number.isFinite(zp) && zp > op
+          } catch (pp) {
             return !1
           }
-        }(xx, Hx) ? Promise.resolve(nv(Hx)) : function(xx, Ex) {
-          return new Promise((Hx => {
-            let Kx, rx = !1;
+        }(pp, gp) ? Promise.resolve(kz(gp)) : function(pp, op) {
+          return new Promise((gp => {
+            let Zp, Tp = !1;
 
-            function vx() {
+            function zp() {
               try {
-                null == Kx || Kx.cancel().catch((() => {}))
-              } catch (xx) {}
+                null == Zp || Zp.cancel().catch((() => {}))
+              } catch (pp) {}
             }
 
-            function Bx(xx) {
-              rx || (rx = !0, clearTimeout(ox), vx(), Hx(xx))
+            function Op(pp) {
+              Tp || (Tp = !0, clearTimeout(Dp), zp(), gp(pp))
             }
-            const ox = setTimeout((() => Bx(Av)), 500);
-            let fx;
+            const Dp = setTimeout((() => Op(sz)), 500);
+            let ap;
             try {
-              fx = xx.clone()
-            } catch (xx) {
-              return void Bx(bv)
+              ap = pp.clone()
+            } catch (pp) {
+              return void Op(Jz)
             }
-            const cx = fx.body;
-            if (!tv(cx) || "undefined" == typeof TextDecoder) {
+            const Bp = ap.body;
+            if (!yz(Bp) || "undefined" == typeof TextDecoder) {
               try {
-                fx.text().then((xx => Bx(xx)), (xx => Bx(Qv(xx))))
-              } catch (xx) {
-                Bx(bv)
+                ap.text().then((pp => Op(pp)), (pp => Op(Lz(pp))))
+              } catch (pp) {
+                Op(Jz)
               }
               return
             }
             try {
-              Kx = cx.getReader()
-            } catch (xx) {
-              return void Bx(bv)
+              Zp = Bp.getReader()
+            } catch (pp) {
+              return void Op(Jz)
             }
-            const Tx = [];
-            let px = 0;
-            ! function xx() {
-              Kx.read().then((Hx => {
+            const Ip = [];
+            let lp = 0;
+            ! function pp() {
+              Zp.read().then((gp => {
                 let {
-                  done: Kx,
-                  value: ox
-                } = Hx;
-                if (rx) vx();
-                else if (Kx) Bx((new TextDecoder).decode(function(xx, Ex) {
-                  const Hx = new Uint8Array(Ex);
-                  let Kx = 0;
-                  for (const rx of xx) Hx.set(rx, Kx), Kx += rx.byteLength;
-                  return Hx
-                }(Tx, px)));
+                  done: Zp,
+                  value: Dp
+                } = gp;
+                if (Tp) zp();
+                else if (Zp) Op((new TextDecoder).decode(function(pp, op) {
+                  const gp = new Uint8Array(op);
+                  let Zp = 0;
+                  for (const Tp of pp) gp.set(Tp, Zp), Zp += Tp.byteLength;
+                  return gp
+                }(Ip, lp)));
                 else {
-                  if (ox) {
-                    if (px + ox.byteLength > Ex) return void Bx(nv(Ex));
-                    px += ox.byteLength, Tx.push(ox)
+                  if (Dp) {
+                    if (lp + Dp.byteLength > op) return void Op(kz(op));
+                    lp += Dp.byteLength, Ip.push(Dp)
                   }
-                  xx()
+                  pp()
                 }
-              }), (xx => Bx(Qv(xx))))
+              }), (pp => Op(Lz(pp))))
             }()
           }))
-        }(xx, Hx)
+        }(pp, gp)
       }
 
-      function Dv(xx) {
-        return Fv.apply(this, arguments)
+      function nz(pp) {
+        return Xz.apply(this, arguments)
       }
 
-      function Fv() {
-        return (Fv = vx((function*(xx) {
+      function Xz() {
+        return (Xz = zp((function*(pp) {
           let {
-            r: Ex,
-            options: Hx,
-            url: Kx
-          } = xx;
+            r: op,
+            options: gp,
+            url: Zp
+          } = pp;
           const {
-            hostname: rx,
-            isHostDenied: vx
-          } = kr(Kx, Hx);
-          return vx ? Promise.resolve(rx + " is in deny list") : wv(Ex, Hx)
+            hostname: Tp,
+            isHostDenied: zp
+          } = YT(Zp, gp);
+          return zp ? Promise.resolve(Tp + " is in deny list") : Mz(op, gp)
         }))).apply(this, arguments)
       }
 
-      function Xv(xx) {
-        return qv.apply(this, arguments)
+      function mz(pp) {
+        return Wz.apply(this, arguments)
       }
 
-      function qv() {
-        return (qv = vx((function*(xx) {
+      function Wz() {
+        return (Wz = zp((function*(pp) {
           let {
-            r: Ex,
-            options: Hx,
-            url: Kx
-          } = xx;
-          const rx = function(xx) {
+            r: op,
+            options: gp,
+            url: Zp
+          } = pp;
+          const Tp = function(pp) {
             let {
-              r: Ex,
-              options: Hx,
-              url: Kx
-            } = xx;
-            var rx;
-            if ("chunked" === Ex.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
-            const vx = null === (rx = Ex.headers.get("Content-Type")) || void 0 === rx ? void 0 : rx.toLowerCase(),
-              Bx = Rv.some((xx => null == vx ? void 0 : vx.startsWith(xx)));
-            if (vx && Bx) return `Content-Type ${vx} is not supported`;
+              r: op,
+              options: gp,
+              url: Zp
+            } = pp;
+            var Tp;
+            if ("chunked" === op.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
+            const zp = null === (Tp = op.headers.get("Content-Type")) || void 0 === Tp ? void 0 : Tp.toLowerCase(),
+              Op = Az.some((pp => null == zp ? void 0 : zp.startsWith(pp)));
+            if (zp && Op) return `Content-Type ${zp} is not supported`;
             const {
-              hostname: ox,
-              isHostDenied: fx
-            } = kr(Kx, Hx);
-            return fx ? ox + " is in deny list" : null
+              hostname: Dp,
+              isHostDenied: ap
+            } = YT(Zp, gp);
+            return ap ? Dp + " is in deny list" : null
           }({
-            r: Ex,
-            options: Hx,
-            url: Kx
+            r: op,
+            options: gp,
+            url: Zp
           });
-          return Pr(rx) ? wv(Ex, Hx) : Promise.resolve(rx)
+          return iT(Tp) ? Mz(op, gp) : Promise.resolve(Tp)
         }))).apply(this, arguments)
       }
-      let gv = null;
+      let cz = null;
 
-      function Vv(xx, Ex, Hx) {
-        if (!("performance" in Ex)) return () => {};
-        if (gv) return fv.warn("Network observer already initialised, doing nothing"), () => {};
-        const rx = Hx ? Object.assign({}, sr, Hx) : sr;
-        let Bx = !0,
-          ox = !1;
-        const fx = Ex => {
-            if (!Bx) return;
-            const Hx = [];
-            let vx = !1;
-            Ex.requests.forEach((xx => {
-              const Ex = "serverTiming" === xx.entryType;
-              if (Ex && vx) return;
-              let Kx;
+      function Gz(pp, op, gp) {
+        if (!("performance" in op)) return () => {};
+        if (cz) return lz.warn("Network observer already initialised, doing nothing"), () => {};
+        const Tp = gp ? Object.assign({}, gz, gp) : gz;
+        let Op = !0,
+          Dp = !1;
+        const ap = op => {
+            if (!Op) return;
+            const gp = [];
+            let zp = !1;
+            op.requests.forEach((pp => {
+              const op = "serverTiming" === pp.entryType;
+              if (op && zp) return;
+              let Zp;
               try {
-                Kx = rx.maskRequestFn(xx)
-              } catch (xx) {
-                return ox || (ox = !0, fv.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(Ex || (vx = !0))
+                Zp = Tp.maskRequestFn(pp)
+              } catch (pp) {
+                return Dp || (Dp = !0, lz.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(op || (zp = !0))
               }
-              Ex || (vx = !Kx || (xx => !!xx && ov.has(xx))(Kx)), Kx && Hx.push(Kx)
-            })), Hx.length > 0 && xx(Kx(Kx({}, Ex), {}, {
-              requests: Hx
+              op || (zp = !Zp || (pp => !!pp && Iz.has(pp))(Zp)), Zp && gp.push(Zp)
+            })), gp.length > 0 && pp(Zp(Zp({}, op), {}, {
+              requests: gp
             }))
           },
-          cx = function(xx, Ex, Hx) {
+          Bp = function(pp, op, gp) {
             try {
-              xx({
-                requests: Pv(Ex, Hx).flatMap((xx => av(Ex, {
-                  entry: xx,
+              pp({
+                requests: iz(op, gp).flatMap((pp => Fz(op, {
+                  entry: pp,
                   method: void 0,
                   status: void 0,
                   networkRequest: {},
@@ -5788,582 +5788,582 @@ export const modules = {
                 }))),
                 isInitial: !0
               })
-            } catch (xx) {
-              fv.error("Failed to capture initial performance entries for network capture", xx)
+            } catch (pp) {
+              lz.error("Failed to capture initial performance entries for network capture", pp)
             }
-            const Kx = Ex.PerformanceObserver,
-              rx = null == Kx ? void 0 : Kx.supportedEntryTypes;
-            if (!Kx || !fr(rx)) return;
-            const vx = rx.filter((xx => Hx.performanceEntryTypeToObserve.includes(xx)));
-            if (!vx.length) return;
-            const Bx = new Kx((Kx => {
-              xx({
-                requests: Kx.getEntries().filter((xx => cv(xx) || Tv(xx) && Hx.initiatorTypes.includes(xx.initiatorType) && (xx => !Hx.recordBody && !Hx.recordHeaders || "xmlhttprequest" !== xx.initiatorType && "fetch" !== xx.initiatorType)(xx))).flatMap((xx => av(Ex, {
-                  entry: xx,
+            const Zp = op.PerformanceObserver,
+              Tp = null == Zp ? void 0 : Zp.supportedEntryTypes;
+            if (!Zp || !lT(Tp)) return;
+            const zp = Tp.filter((pp => gp.performanceEntryTypeToObserve.includes(pp)));
+            if (!zp.length) return;
+            const Op = new Zp((Zp => {
+              pp({
+                requests: Zp.getEntries().filter((pp => bz(pp) || jz(pp) && gp.initiatorTypes.includes(pp.initiatorType) && (pp => !gp.recordBody && !gp.recordHeaders || "xmlhttprequest" !== pp.initiatorType && "fetch" !== pp.initiatorType)(pp))).flatMap((pp => Fz(op, {
+                  entry: pp,
                   method: void 0,
                   status: void 0,
                   networkRequest: {}
                 })))
               })
             }));
-            return Bx.observe({
-              entryTypes: vx
+            return Op.observe({
+              entryTypes: zp
             }), () => {
-              Bx.disconnect()
+              Op.disconnect()
             }
-          }(fx, Ex, rx),
-          Tx = rx.recordHeaders || rx.recordBody;
-        if (!cx && !Tx) return Bx = !1, pv;
-        let px = () => {},
-          hx = () => {};
-        return Tx && (px = function(xx, Ex, Hx) {
-          if (!Hx.initiatorTypes.includes("xmlhttprequest")) return () => {};
-          const Kx = Zv("request", Hx.recordHeaders),
-            rx = Zv("response", Hx.recordHeaders),
-            vx = Ur(Ex.XMLHttpRequest.prototype, "open", (vx => function(Bx, ox) {
-              let fx = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-                cx = arguments.length > 3 ? arguments[3] : void 0,
-                Tx = arguments.length > 4 ? arguments[4] : void 0;
-              const px = this;
+          }(ap, op, Tp),
+          Ip = Tp.recordHeaders || Tp.recordBody;
+        if (!Bp && !Ip) return Op = !1, qz;
+        let lp = () => {},
+          bp = () => {};
+        return Ip && (lp = function(pp, op, gp) {
+          if (!gp.initiatorTypes.includes("xmlhttprequest")) return () => {};
+          const Zp = Uz("request", gp.recordHeaders),
+            Tp = Uz("response", gp.recordHeaders),
+            zp = uT(op.XMLHttpRequest.prototype, "open", (zp => function(Op, Dp) {
+              let ap = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+                Bp = arguments.length > 3 ? arguments[3] : void 0,
+                Ip = arguments.length > 4 ? arguments[4] : void 0;
+              const lp = this;
               try {
-                const vx = new Request(ox),
-                  fx = {};
-                let cx, Tx;
-                const hx = {},
-                  Px = px.setRequestHeader.bind(px);
-                px.setRequestHeader = (xx, Ex) => (hx[xx] = Ex, Px(xx, Ex)), Kx && (fx.requestHeaders = hx);
-                const Zx = px.send.bind(px);
-                px.send = xx => (Sv({
+                const zp = new Request(Dp),
+                  ap = {};
+                let Bp, Ip;
+                const bp = {},
+                  jp = lp.setRequestHeader.bind(lp);
+                lp.setRequestHeader = (pp, op) => (bp[pp] = op, jp(pp, op)), Zp && (ap.requestHeaders = bp);
+                const qp = lp.send.bind(lp);
+                lp.send = pp => (Vz({
                   type: "request",
-                  headers: hx,
-                  url: ox,
-                  recordBody: Hx.recordBody
-                }) && (fx.requestBody = uv({
-                  body: xx,
-                  options: Hx,
-                  url: ox
-                })), cx = Ex.performance.now(), Zx(xx));
-                const jx = () => {
-                    px.removeEventListener("readystatechange", Yx), px.removeEventListener("error", jx), px.removeEventListener("abort", jx), px.removeEventListener("timeout", jx)
+                  headers: bp,
+                  url: Dp,
+                  recordBody: gp.recordBody
+                }) && (ap.requestBody = Rz({
+                  body: pp,
+                  options: gp,
+                  url: Dp
+                })), Bp = op.performance.now(), qp(pp));
+                const Cp = () => {
+                    lp.removeEventListener("readystatechange", ip), lp.removeEventListener("error", Cp), lp.removeEventListener("abort", Cp), lp.removeEventListener("timeout", Cp)
                   },
-                  Yx = () => {
-                    if (px.readyState !== px.DONE) return;
-                    jx(), Tx = Ex.performance.now();
-                    const Kx = {};
-                    px.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((xx => {
-                      const Ex = xx.split(": "),
-                        Hx = Ex.shift(),
-                        rx = Ex.join(": ");
-                      Hx && (Kx[Hx] = rx)
-                    })), rx && (fx.responseHeaders = Kx), Sv({
+                  ip = () => {
+                    if (lp.readyState !== lp.DONE) return;
+                    Cp(), Ip = op.performance.now();
+                    const Zp = {};
+                    lp.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((pp => {
+                      const op = pp.split(": "),
+                        gp = op.shift(),
+                        Tp = op.join(": ");
+                      gp && (Zp[gp] = Tp)
+                    })), Tp && (ap.responseHeaders = Zp), Vz({
                       type: "response",
-                      headers: Kx,
-                      url: ox,
-                      recordBody: Hx.recordBody
-                    }) && (fx.responseBody = uv({
-                      body: px.response,
-                      options: Hx,
-                      url: ox
-                    })), dv(Ex, "xmlhttprequest", vx.url, cx, Tx).then((Hx => {
-                      xx({
-                        requests: av(Ex, {
-                          entry: Hx,
-                          method: Bx,
-                          status: null == px ? void 0 : px.status,
-                          networkRequest: fx,
-                          start: cx,
-                          end: Tx,
-                          url: ox.toString(),
+                      headers: Zp,
+                      url: Dp,
+                      recordBody: gp.recordBody
+                    }) && (ap.responseBody = Rz({
+                      body: lp.response,
+                      options: gp,
+                      url: Dp
+                    })), vz(op, "xmlhttprequest", zp.url, Bp, Ip).then((gp => {
+                      pp({
+                        requests: Fz(op, {
+                          entry: gp,
+                          method: Op,
+                          status: null == lp ? void 0 : lp.status,
+                          networkRequest: ap,
+                          start: Bp,
+                          end: Ip,
+                          url: Dp.toString(),
                           initiatorType: "xmlhttprequest"
                         })
                       })
                     })).catch((() => {}))
                   };
-                px.addEventListener("readystatechange", Yx), px.addEventListener("error", jx), px.addEventListener("abort", jx), px.addEventListener("timeout", jx)
-              } catch (xx) {
-                fv.error("Failed to instrument XHR for network capture", xx)
+                lp.addEventListener("readystatechange", ip), lp.addEventListener("error", Cp), lp.addEventListener("abort", Cp), lp.addEventListener("timeout", Cp)
+              } catch (pp) {
+                lz.error("Failed to instrument XHR for network capture", pp)
               }
-              vx.call(px, Bx, ox.toString(), fx, cx, Tx)
+              zp.call(lp, Op, Dp.toString(), ap, Bp, Ip)
             }));
           return () => {
-            vx()
+            zp()
           }
-        }(fx, Ex, rx), hx = !0 === rx.captureFetchSynchronously ? function(xx, Ex, Hx) {
-          if (!Hx.initiatorTypes.includes("fetch")) return () => {};
-          const Kx = Zv("request", Hx.recordHeaders),
-            rx = Zv("response", Hx.recordHeaders),
-            Bx = Ur(Ex, "fetch", (Bx => function(ox, fx) {
-              let cx;
+        }(ap, op, Tp), bp = !0 === Tp.captureFetchSynchronously ? function(pp, op, gp) {
+          if (!gp.initiatorTypes.includes("fetch")) return () => {};
+          const Zp = Uz("request", gp.recordHeaders),
+            Tp = Uz("response", gp.recordHeaders),
+            Op = uT(op, "fetch", (Op => function(Dp, ap) {
+              let Bp;
               try {
-                cx = new Request(ox, fx)
-              } catch (xx) {
-                fv.error("Failed to instrument fetch for network capture", xx);
+                Bp = new Request(Dp, ap)
+              } catch (pp) {
+                lz.error("Failed to instrument fetch for network capture", pp);
                 try {
-                  return Promise.resolve(Bx(ox, fx))
-                } catch (xx) {
-                  return new Promise(((Hx, Kx) => Kx(xx)))
+                  return Promise.resolve(Op(Dp, ap))
+                } catch (pp) {
+                  return new Promise(((gp, Zp) => Zp(pp)))
                 }
               }
-              const Tx = {};
-              let px, hx;
-              const Px = vx((function*() {
+              const Ip = {};
+              let lp, bp;
+              const jp = zp((function*() {
                   try {
-                    const xx = {};
-                    cx.headers.forEach(((Ex, Hx) => {
-                      xx[Hx] = Ex
-                    })), Kx && (Tx.requestHeaders = xx), !tv(null == fx ? void 0 : fx.body) && Sv({
+                    const pp = {};
+                    Bp.headers.forEach(((op, gp) => {
+                      pp[gp] = op
+                    })), Zp && (Ip.requestHeaders = pp), !yz(null == ap ? void 0 : ap.body) && Vz({
                       type: "request",
-                      headers: xx,
-                      url: ox,
-                      recordBody: Hx.recordBody
-                    }) && (Tx.requestBody = yield Dv({
-                      r: cx,
-                      options: Hx,
-                      url: ox
+                      headers: pp,
+                      url: Dp,
+                      recordBody: gp.recordBody
+                    }) && (Ip.requestBody = yield nz({
+                      r: Bp,
+                      options: gp,
+                      url: Dp
                     }))
-                  } catch (xx) {
-                    fv.error("Failed to record fetch request for network capture", xx)
+                  } catch (pp) {
+                    lz.error("Failed to record fetch request for network capture", pp)
                   }
                 }))(),
-                Zx = (jx = vx((function*(xx) {
+                qp = (Cp = zp((function*(pp) {
                   try {
-                    const Ex = {};
-                    xx.headers.forEach(((xx, Hx) => {
-                      Ex[Hx] = xx
-                    })), rx && (Tx.responseHeaders = Ex), Sv({
+                    const op = {};
+                    pp.headers.forEach(((pp, gp) => {
+                      op[gp] = pp
+                    })), Tp && (Ip.responseHeaders = op), Vz({
                       type: "response",
-                      headers: Ex,
-                      url: ox,
-                      recordBody: Hx.recordBody
-                    }) && (Tx.responseBody = yield Xv({
-                      r: xx,
-                      options: Hx,
-                      url: ox
+                      headers: op,
+                      url: Dp,
+                      recordBody: gp.recordBody
+                    }) && (Ip.responseBody = yield mz({
+                      r: pp,
+                      options: gp,
+                      url: Dp
                     }))
-                  } catch (xx) {
-                    fv.error("Failed to record fetch response for network capture", xx)
+                  } catch (pp) {
+                    lz.error("Failed to record fetch response for network capture", pp)
                   }
-                })), function(xx) {
-                  return jx.apply(this, arguments)
+                })), function(pp) {
+                  return Cp.apply(this, arguments)
                 });
-              var jx;
+              var Cp;
               try {
-                px = Ex.performance.now()
-              } catch (xx) {}
-              let Yx;
+                lp = op.performance.now()
+              } catch (pp) {}
+              let ip;
               try {
-                Yx = jv(ox) ? Bx(cx) : Bx(ox, fx)
-              } catch (xx) {
-                Yx = new Promise(((Hx, Kx) => Kx(xx)))
+                ip = rz(Dp) ? Op(Bp) : Op(Dp, ap)
+              } catch (pp) {
+                ip = new Promise(((gp, Zp) => Zp(pp)))
               }
-              const Sx = Promise.resolve(Yx).then((xx => {
+              const Up = Promise.resolve(ip).then((pp => {
                 try {
-                  hx = Ex.performance.now()
-                } catch (xx) {}
+                  bp = op.performance.now()
+                } catch (pp) {}
                 return {
                   status: "fulfilled",
-                  response: xx
+                  response: pp
                 }
-              }), (xx => ({
+              }), (pp => ({
                 status: "rejected",
-                error: xx
+                error: pp
               })));
-              return vx((function*() {
-                let Hx;
+              return zp((function*() {
+                let gp;
                 try {
-                  yield Px;
-                  const xx = yield Sx;
-                  if ("rejected" === xx.status) throw xx.error;
-                  return Hx = xx.response, yield Zx(Hx), Hx
+                  yield jp;
+                  const pp = yield Up;
+                  if ("rejected" === pp.status) throw pp.error;
+                  return gp = pp.response, yield qp(gp), gp
                 } finally {
-                  (Kx = Hx, dv(Ex, "fetch", cx.url, px, hx).then((Hx => {
-                    xx({
-                      requests: av(Ex, {
-                        entry: Hx,
-                        method: cx.method,
-                        status: null == Kx ? void 0 : Kx.status,
-                        networkRequest: Tx,
-                        start: px,
-                        end: hx,
-                        url: cx.url,
+                  (Zp = gp, vz(op, "fetch", Bp.url, lp, bp).then((gp => {
+                    pp({
+                      requests: Fz(op, {
+                        entry: gp,
+                        method: Bp.method,
+                        status: null == Zp ? void 0 : Zp.status,
+                        networkRequest: Ip,
+                        start: lp,
+                        end: bp,
+                        url: Bp.url,
                         initiatorType: "fetch"
                       })
                     })
                   }))).catch((() => {}))
                 }
-                var Kx
+                var Zp
               }))()
             }));
           return () => {
-            Bx()
+            Op()
           }
-        }(fx, Ex, rx) : function(xx, Ex, Hx) {
-          if (!Hx.initiatorTypes.includes("fetch")) return () => {};
-          const Kx = Zv("request", Hx.recordHeaders),
-            rx = Zv("response", Hx.recordHeaders),
-            Bx = Ur(Ex, "fetch", (Bx => function() {
-              var ox = vx((function*(vx, ox) {
-                let fx, cx;
+        }(ap, op, Tp) : function(pp, op, gp) {
+          if (!gp.initiatorTypes.includes("fetch")) return () => {};
+          const Zp = Uz("request", gp.recordHeaders),
+            Tp = Uz("response", gp.recordHeaders),
+            Op = uT(op, "fetch", (Op => function() {
+              var Dp = zp((function*(zp, Dp) {
+                let ap, Bp;
                 try {
-                  fx = new Request(vx, ox)
-                } catch (xx) {
-                  return fv.error("Failed to instrument fetch for network capture", xx), Bx(vx, ox)
+                  ap = new Request(zp, Dp)
+                } catch (pp) {
+                  return lz.error("Failed to instrument fetch for network capture", pp), Op(zp, Dp)
                 }
-                const Tx = {};
-                let px, hx;
+                const Ip = {};
+                let lp, bp;
                 try {
                   try {
-                    const xx = {};
-                    fx.headers.forEach(((Ex, Hx) => {
-                      xx[Hx] = Ex
-                    })), Kx && (Tx.requestHeaders = xx), !tv(null == ox ? void 0 : ox.body) && Sv({
+                    const pp = {};
+                    ap.headers.forEach(((op, gp) => {
+                      pp[gp] = op
+                    })), Zp && (Ip.requestHeaders = pp), !yz(null == Dp ? void 0 : Dp.body) && Vz({
                       type: "request",
-                      headers: xx,
-                      url: vx,
-                      recordBody: Hx.recordBody
-                    }) && (Tx.requestBody = yield Dv({
-                      r: fx,
-                      options: Hx,
-                      url: vx
+                      headers: pp,
+                      url: zp,
+                      recordBody: gp.recordBody
+                    }) && (Ip.requestBody = yield nz({
+                      r: ap,
+                      options: gp,
+                      url: zp
                     }))
-                  } catch (xx) {
-                    fv.error("Failed to record fetch request for network capture", xx)
+                  } catch (pp) {
+                    lz.error("Failed to record fetch request for network capture", pp)
                   }
-                  px = Ex.performance.now(), cx = jv(vx) ? yield Bx(fx): yield Bx(vx, ox), hx = Ex.performance.now();
+                  lp = op.performance.now(), Bp = rz(zp) ? yield Op(ap): yield Op(zp, Dp), bp = op.performance.now();
                   try {
-                    const xx = {};
-                    cx.headers.forEach(((Ex, Hx) => {
-                      xx[Hx] = Ex
-                    })), rx && (Tx.responseHeaders = xx), Sv({
+                    const pp = {};
+                    Bp.headers.forEach(((op, gp) => {
+                      pp[gp] = op
+                    })), Tp && (Ip.responseHeaders = pp), Vz({
                       type: "response",
-                      headers: xx,
-                      url: vx,
-                      recordBody: Hx.recordBody
-                    }) && (Tx.responseBody = yield Xv({
-                      r: cx,
-                      options: Hx,
-                      url: vx
+                      headers: pp,
+                      url: zp,
+                      recordBody: gp.recordBody
+                    }) && (Ip.responseBody = yield mz({
+                      r: Bp,
+                      options: gp,
+                      url: zp
                     }))
-                  } catch (xx) {
-                    fv.error("Failed to record fetch response for network capture", xx)
+                  } catch (pp) {
+                    lz.error("Failed to record fetch response for network capture", pp)
                   }
-                  return cx
+                  return Bp
                 } finally {
-                  dv(Ex, "fetch", fx.url, px, hx).then((Hx => {
-                    xx({
-                      requests: av(Ex, {
-                        entry: Hx,
-                        method: fx.method,
-                        status: null == cx ? void 0 : cx.status,
-                        networkRequest: Tx,
-                        start: px,
-                        end: hx,
-                        url: fx.url,
+                  vz(op, "fetch", ap.url, lp, bp).then((gp => {
+                    pp({
+                      requests: Fz(op, {
+                        entry: gp,
+                        method: ap.method,
+                        status: null == Bp ? void 0 : Bp.status,
+                        networkRequest: Ip,
+                        start: lp,
+                        end: bp,
+                        url: ap.url,
                         initiatorType: "fetch"
                       })
                     })
                   })).catch((() => {}))
                 }
               }));
-              return function(xx, Ex) {
-                return ox.apply(this, arguments)
+              return function(pp, op) {
+                return Dp.apply(this, arguments)
               }
             }()));
           return () => {
-            Bx()
+            Op()
           }
-        }(fx, Ex, rx)), gv = () => {
-          Bx = !1, null == cx || cx(), px(), hx(), gv = null
-        }, gv
+        }(ap, op, Tp)), cz = () => {
+          Op = !1, null == Bp || Bp(), lp(), bp(), cz = null
+        }, cz
       }
-      const Iv = "$replay_override_sampling",
-        lv = "$replay_override_linked_flag",
-        yv = "$replay_override_url_trigger",
-        Uv = "$replay_override_event_trigger",
-        kv = "$session_is_sampled",
-        Mv = "$session_recording_url_trigger_activated_session",
-        Jv = "$session_recording_event_trigger_activated_session",
-        ev = "$posthog_sr_group_event_trigger_",
-        mv = "$posthog_sr_group_url_trigger_",
-        Lv = "$sess_rec_flush_size",
-        Ov = "$sdk_debug_replay_event_trigger_status",
-        Wv = "$sdk_debug_replay_linked_flag_trigger_status",
-        iv = "$sdk_debug_replay_matched_recording_trigger_groups",
-        zv = "$sdk_debug_replay_pending_trigger_conditions",
-        Nv = "$sdk_debug_replay_remote_trigger_matching_config",
-        Cv = "$sdk_debug_replay_trigger_groups_count",
-        sv = "$sdk_debug_replay_url_trigger_status",
-        xB = "$sdk_debug_rrweb_attached",
-        EB = "$sdk_debug_rrweb_start_attempted",
-        HB = "$session_recording_start_reason",
-        KB = "disabled",
-        rB = "sampled",
-        vB = "active",
-        BB = "buffering",
-        oB = "paused",
-        fB = "rrweb_error",
-        cB = "trigger_activated",
-        TB = "trigger_pending",
-        pB = "trigger_disabled";
+      const wz = "$replay_override_sampling",
+        Pz = "$replay_override_linked_flag",
+        Hz = "$replay_override_url_trigger",
+        uz = "$replay_override_event_trigger",
+        Yz = "$session_is_sampled",
+        xz = "$session_recording_url_trigger_activated_session",
+        Qz = "$session_recording_event_trigger_activated_session",
+        Ez = "$posthog_sr_group_event_trigger_",
+        hz = "$posthog_sr_group_url_trigger_",
+        tz = "$sess_rec_flush_size",
+        ez = "$sdk_debug_replay_event_trigger_status",
+        fz = "$sdk_debug_replay_linked_flag_trigger_status",
+        Kz = "$sdk_debug_replay_matched_recording_trigger_groups",
+        Nz = "$sdk_debug_replay_pending_trigger_conditions",
+        pO = "$sdk_debug_replay_remote_trigger_matching_config",
+        oO = "$sdk_debug_replay_trigger_groups_count",
+        gO = "$sdk_debug_replay_url_trigger_status",
+        ZO = "$sdk_debug_rrweb_attached",
+        TO = "$sdk_debug_rrweb_start_attempted",
+        zO = "$session_recording_start_reason",
+        OO = "disabled",
+        DO = "sampled",
+        aO = "active",
+        BO = "buffering",
+        IO = "paused",
+        lO = "rrweb_error",
+        bO = "trigger_activated",
+        jO = "trigger_pending",
+        qO = "trigger_disabled";
 
-      function hB(xx, Ex, Hx, Kx, rx, vx) {
-        return 0 === Ex ? pB : (null == xx ? void 0 : xx.get_property(Hx ? Kx + Hx : rx)) === vx ? cB : TB
+      function CO(pp, op, gp, Zp, Tp, zp) {
+        return 0 === op ? qO : (null == pp ? void 0 : pp.get_property(gp ? Zp + gp : Tp)) === zp ? bO : jO
       }
 
-      function PB(xx, Ex, Hx) {
-        return Ex.some((Ex => {
-          var Kx;
-          return "regex" === Ex.matching && (null !== (Kx = null == Hx ? void 0 : Hx.get(Ex.url)) && void 0 !== Kx ? Kx : new RegExp(Ex.url)).test(xx)
+      function iO(pp, op, gp) {
+        return op.some((op => {
+          var Zp;
+          return "regex" === op.matching && (null !== (Zp = null == gp ? void 0 : gp.get(op.url)) && void 0 !== Zp ? Zp : new RegExp(op.url)).test(pp)
         }))
       }
 
-      function ZB(xx) {
-        return xx.includes("trigger_activated") ? cB : xx.includes("trigger_pending") ? TB : pB
+      function UO(pp) {
+        return pp.includes("trigger_activated") ? bO : pp.includes("trigger_pending") ? jO : qO
       }
 
-      function jB(xx) {
-        const Ex = new Set(xx);
-        switch (Ex.delete(pB), Ex.size) {
+      function rO(pp) {
+        const op = new Set(pp);
+        switch (op.delete(qO), op.size) {
           case 0:
-            return pB;
+            return qO;
           case 1:
-            return Array.from(Ex)[0];
+            return Array.from(op)[0];
           default:
-            return TB
+            return jO
         }
       }
-      var YB = class {
-          constructor(xx) {
-            this.q = xx
+      var dO = class {
+          constructor(pp) {
+            this.q = pp
           }
-          triggerStatus(xx) {
-            return ZB(this.q.map((Ex => Ex.triggerStatus(xx))))
+          triggerStatus(pp) {
+            return UO(this.q.map((op => op.triggerStatus(pp))))
           }
-          triggerStatusNoSideEffects(xx) {
-            return ZB(this.q.map((Ex => Ex.triggerStatusNoSideEffects(xx))))
-          }
-          stop() {
-            this.q.forEach((xx => xx.stop()))
-          }
-        },
-        SB = class {
-          constructor(xx) {
-            this.q = xx
-          }
-          triggerStatus(xx) {
-            return jB(this.q.map((Ex => Ex.triggerStatus(xx))))
-          }
-          triggerStatusNoSideEffects(xx) {
-            return jB(this.q.map((Ex => Ex.triggerStatusNoSideEffects(xx))))
+          triggerStatusNoSideEffects(pp) {
+            return UO(this.q.map((op => op.triggerStatusNoSideEffects(pp))))
           }
           stop() {
-            this.q.forEach((xx => xx.stop()))
+            this.q.forEach((pp => pp.stop()))
           }
         },
-        dB = class {
+        VO = class {
+          constructor(pp) {
+            this.q = pp
+          }
+          triggerStatus(pp) {
+            return rO(this.q.map((op => op.triggerStatus(pp))))
+          }
+          triggerStatusNoSideEffects(pp) {
+            return rO(this.q.map((op => op.triggerStatusNoSideEffects(pp))))
+          }
+          stop() {
+            this.q.forEach((pp => pp.stop()))
+          }
+        },
+        vO = class {
           triggerStatus() {
             return this.triggerStatusNoSideEffects()
           }
           triggerStatusNoSideEffects() {
-            return cB
+            return bO
           }
           stop() {}
         };
-      const GB = xx => "sessionRecording" in xx;
-      var uB = class {
-          constructor(xx, Ex) {
-            this._instance = xx, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = Ex
+      const SO = pp => "sessionRecording" in pp;
+      var RO = class {
+          constructor(pp, op) {
+            this._instance = pp, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = op
           }
-          onConfig(xx) {
-            var Ex, Hx;
-            this.j = (GB(xx) ? Tr(xx.sessionRecording) ? null === (Ex = xx.sessionRecording) || void 0 === Ex ? void 0 : Ex.urlTriggers : [] : null == xx ? void 0 : xx.urlTriggers) || [], this.B = (GB(xx) ? Tr(xx.sessionRecording) ? null === (Hx = xx.sessionRecording) || void 0 === Hx ? void 0 : Hx.urlBlocklist : [] : null == xx ? void 0 : xx.urlBlocklist) || [], this.G()
+          onConfig(pp) {
+            var op, gp;
+            this.j = (SO(pp) ? jT(pp.sessionRecording) ? null === (op = pp.sessionRecording) || void 0 === op ? void 0 : op.urlTriggers : [] : null == pp ? void 0 : pp.urlTriggers) || [], this.B = (SO(pp) ? jT(pp.sessionRecording) ? null === (gp = pp.sessionRecording) || void 0 === gp ? void 0 : gp.urlBlocklist : [] : null == pp ? void 0 : pp.urlBlocklist) || [], this.G()
           }
           G() {
             this.H.clear(), this.U.clear();
-            for (const xx of this.j)
-              if ("regex" === xx.matching && !this.H.has(xx.url)) try {
-                this.H.set(xx.url, new RegExp(xx.url))
-              } catch (Ex) {
-                Fr.error("Invalid URL trigger regex pattern:", xx.url, Ex)
+            for (const pp of this.j)
+              if ("regex" === pp.matching && !this.H.has(pp.url)) try {
+                this.H.set(pp.url, new RegExp(pp.url))
+              } catch (op) {
+                XT.error("Invalid URL trigger regex pattern:", pp.url, op)
               }
-            for (const xx of this.B)
-              if ("regex" === xx.matching && !this.U.has(xx.url)) try {
-                this.U.set(xx.url, new RegExp(xx.url))
-              } catch (Ex) {
-                Fr.error("Invalid URL blocklist regex pattern:", xx.url, Ex)
+            for (const pp of this.B)
+              if ("regex" === pp.matching && !this.U.has(pp.url)) try {
+                this.U.set(pp.url, new RegExp(pp.url))
+              } catch (op) {
+                XT.error("Invalid URL blocklist regex pattern:", pp.url, op)
               }
           }
-          onRemoteConfig(xx) {
-            this.onConfig(xx)
+          onRemoteConfig(pp) {
+            this.onConfig(pp)
           }
-          Z(xx) {
-            return hB(this._instance, this.j.length, this.V, mv, Mv, xx)
+          Z(pp) {
+            return CO(this._instance, this.j.length, this.V, hz, xz, pp)
           }
-          triggerStatus(xx) {
-            const Ex = this.triggerStatusNoSideEffects(xx);
+          triggerStatus(pp) {
+            const op = this.triggerStatusNoSideEffects(pp);
             return this._instance.register_for_session({
-              [sv]: Ex
-            }), Ex
+              [gO]: op
+            }), op
           }
-          triggerStatusNoSideEffects(xx) {
-            return this.Z(xx)
+          triggerStatusNoSideEffects(pp) {
+            return this.Z(pp)
           }
           isCurrentUrlBlocked() {
-            const xx = Mr(this._instance);
-            if (!xx) return !1;
+            const pp = xT(this._instance);
+            if (!pp) return !1;
             try {
-              return PB(xx, this.B, this.U)
-            } catch (xx) {
+              return iO(pp, this.B, this.U)
+            } catch (pp) {
               return !0
             }
           }
-          checkUrlBlocklist(xx, Ex) {
-            const Hx = Mr(this._instance);
-            if (!Hx) return;
-            if (Hx === this.W) return;
-            this.W = Hx;
-            const Kx = this.urlBlocked,
-              rx = PB(Hx, this.B, this.U);
-            Kx && rx || (rx && !Kx ? xx() : !rx && Kx && Ex())
+          checkUrlBlocklist(pp, op) {
+            const gp = xT(this._instance);
+            if (!gp) return;
+            if (gp === this.W) return;
+            this.W = gp;
+            const Zp = this.urlBlocked,
+              Tp = iO(gp, this.B, this.U);
+            Zp && Tp || (Tp && !Zp ? pp() : !Tp && Zp && op())
           }
-          checkUrlTriggerConditions(xx, Ex, Hx, Kx) {
-            const rx = Mr(this._instance);
-            if (!rx) return;
-            if (rx === this.W) return;
-            this.W = rx;
-            const vx = this.urlBlocked,
-              Bx = PB(rx, this.B, this.U);
-            Bx && !vx ? xx() : !Bx && vx && Ex();
-            const ox = this.Z(Kx) === cB,
-              fx = PB(rx, this.j, this.H);
-            !ox && fx && Hx("url", rx)
+          checkUrlTriggerConditions(pp, op, gp, Zp) {
+            const Tp = xT(this._instance);
+            if (!Tp) return;
+            if (Tp === this.W) return;
+            this.W = Tp;
+            const zp = this.urlBlocked,
+              Op = iO(Tp, this.B, this.U);
+            Op && !zp ? pp() : !Op && zp && op();
+            const Dp = this.Z(Zp) === bO,
+              ap = iO(Tp, this.j, this.H);
+            !Dp && ap && gp("url", Tp)
           }
           stop() {
             this.W = ""
           }
         },
-        aB = class {
-          constructor(xx) {
-            this._instance = xx, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
+        FO = class {
+          constructor(pp) {
+            this._instance = pp, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
           }
           triggerStatus() {
-            const xx = this.triggerStatusNoSideEffects();
+            const pp = this.triggerStatusNoSideEffects();
             return this._instance.register_for_session({
-              [Wv]: xx
-            }), xx
+              [fz]: pp
+            }), pp
           }
           triggerStatusNoSideEffects() {
-            let xx = TB;
-            return Zr(this.linkedFlag) && (xx = pB), this.linkedFlagSeen && (xx = cB), xx
+            let pp = jO;
+            return UT(this.linkedFlag) && (pp = qO), this.linkedFlagSeen && (pp = bO), pp
           }
-          onConfig(xx, Ex) {
-            var Hx;
-            if (this.linkedFlag = (GB(xx) ? Tr(xx.sessionRecording) ? null === (Hx = xx.sessionRecording) || void 0 === Hx ? void 0 : Hx.linkedFlag : null : null == xx ? void 0 : xx.linkedFlag) || null, !Zr(this.linkedFlag) && !this.linkedFlagSeen) {
-              const xx = hr(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
-                Hx = hr(this.linkedFlag) ? null : this.linkedFlag.variant;
-              this.J = this._instance.onFeatureFlags(((Kx, rx) => {
-                let vx = !1;
-                if (Tr(rx) && xx in rx) {
-                  const Ex = rx[xx];
-                  vx = Yr(Ex) ? !0 === Ex : Hx ? Ex === Hx : !!Ex
+          onConfig(pp, op) {
+            var gp;
+            if (this.linkedFlag = (SO(pp) ? jT(pp.sessionRecording) ? null === (gp = pp.sessionRecording) || void 0 === gp ? void 0 : gp.linkedFlag : null : null == pp ? void 0 : pp.linkedFlag) || null, !UT(this.linkedFlag) && !this.linkedFlagSeen) {
+              const pp = CT(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
+                gp = CT(this.linkedFlag) ? null : this.linkedFlag.variant;
+              this.J = this._instance.onFeatureFlags(((Zp, Tp) => {
+                let zp = !1;
+                if (jT(Tp) && pp in Tp) {
+                  const op = Tp[pp];
+                  zp = dT(op) ? !0 === op : gp ? op === gp : !!op
                 }
-                const Bx = vx && !this.linkedFlagSeen;
-                this.linkedFlagSeen = vx, Bx && Ex(xx, Hx)
+                const Op = zp && !this.linkedFlagSeen;
+                this.linkedFlagSeen = zp, Op && op(pp, gp)
               }))
             }
           }
-          onRemoteConfig(xx, Ex) {
-            this.onConfig(xx, Ex)
+          onRemoteConfig(pp, op) {
+            this.onConfig(pp, op)
           }
           stop() {
             this.J()
           }
         },
-        RB = class {
-          constructor(xx, Ex) {
-            this._instance = xx, this.K = [], this.V = Ex
+        AO = class {
+          constructor(pp, op) {
+            this._instance = pp, this.K = [], this.V = op
           }
-          onConfig(xx) {
-            var Ex;
-            this.K = (GB(xx) ? Tr(xx.sessionRecording) ? null === (Ex = xx.sessionRecording) || void 0 === Ex ? void 0 : Ex.eventTriggers : [] : null == xx ? void 0 : xx.eventTriggers) || []
+          onConfig(pp) {
+            var op;
+            this.K = (SO(pp) ? jT(pp.sessionRecording) ? null === (op = pp.sessionRecording) || void 0 === op ? void 0 : op.eventTriggers : [] : null == pp ? void 0 : pp.eventTriggers) || []
           }
-          onRemoteConfig(xx) {
-            this.onConfig(xx)
+          onRemoteConfig(pp) {
+            this.onConfig(pp)
           }
-          X(xx) {
-            return hB(this._instance, this.K.length, this.V, ev, Jv, xx)
+          X(pp) {
+            return CO(this._instance, this.K.length, this.V, Ez, Qz, pp)
           }
-          triggerStatus(xx) {
-            const Ex = this.triggerStatusNoSideEffects(xx);
+          triggerStatus(pp) {
+            const op = this.triggerStatusNoSideEffects(pp);
             return this._instance.register_for_session({
-              [Ov]: Ex
-            }), Ex
+              [ez]: op
+            }), op
           }
-          triggerStatusNoSideEffects(xx) {
-            return this.X(xx)
+          triggerStatusNoSideEffects(pp) {
+            return this.X(pp)
           }
-          checkEventTriggerConditions(xx, Ex, Hx) {
+          checkEventTriggerConditions(pp, op, gp) {
             if (0 === this.K.length) return;
-            const Kx = this.X(Hx) === cB,
-              rx = this.K.includes(xx);
-            !Kx && rx && Ex("event", xx)
+            const Zp = this.X(gp) === bO,
+              Tp = this.K.includes(pp);
+            !Zp && Tp && op("event", pp)
           }
           stop() {}
         },
-        tB = class {
-          constructor(xx, Ex, Hx) {
-            if (this._instance = xx, this.group = Ex, this.Y = new uB(xx, Ex.id), this.tt = new RB(xx, Ex.id), this.et = new aB(xx), Ex.conditions.events && Ex.conditions.events.length > 0 || Ex.conditions.urls && Ex.conditions.urls.length > 0 || Ex.conditions.flag) {
-              const xx = (Ex.conditions.events || []).map((xx => xx.name)),
-                Kx = {
-                  urlTriggers: Ex.conditions.urls || [],
-                  eventTriggers: xx,
-                  linkedFlag: Ex.conditions.flag || null,
+        yO = class {
+          constructor(pp, op, gp) {
+            if (this._instance = pp, this.group = op, this.Y = new RO(pp, op.id), this.tt = new AO(pp, op.id), this.et = new FO(pp), op.conditions.events && op.conditions.events.length > 0 || op.conditions.urls && op.conditions.urls.length > 0 || op.conditions.flag) {
+              const pp = (op.conditions.events || []).map((pp => pp.name)),
+                Zp = {
+                  urlTriggers: op.conditions.urls || [],
+                  eventTriggers: pp,
+                  linkedFlag: op.conditions.flag || null,
                   urlBlocklist: []
                 };
-              this.Y.onConfig(Kx), this.tt.onConfig(Kx), this.et.onConfig(Kx, Hx);
-              const rx = [this.tt, this.Y, this.et];
-              this.nt = "any" === Ex.conditions.matchType ? new YB(rx) : new SB(rx)
-            } else this.nt = new dB
+              this.Y.onConfig(Zp), this.tt.onConfig(Zp), this.et.onConfig(Zp, gp);
+              const Tp = [this.tt, this.Y, this.et];
+              this.nt = "any" === op.conditions.matchType ? new dO(Tp) : new VO(Tp)
+            } else this.nt = new vO
           }
-          triggerStatus(xx) {
-            return this.nt.triggerStatus(xx)
+          triggerStatus(pp) {
+            return this.nt.triggerStatus(pp)
           }
-          triggerStatusNoSideEffects(xx) {
-            return this.nt.triggerStatusNoSideEffects(xx)
+          triggerStatusNoSideEffects(pp) {
+            return this.nt.triggerStatusNoSideEffects(pp)
           }
-          getPendingTriggerConditions(xx) {
-            return "trigger_pending" !== this.triggerStatusNoSideEffects(xx) ? [] : [{
+          getPendingTriggerConditions(pp) {
+            return "trigger_pending" !== this.triggerStatusNoSideEffects(pp) ? [] : [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(xx)
+              status: this.Y.triggerStatusNoSideEffects(pp)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(xx)
+              status: this.tt.triggerStatusNoSideEffects(pp)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((xx => {
+            }].filter((pp => {
               let {
-                status: Ex
-              } = xx;
-              return Ex === TB
-            })).map((xx => {
+                status: op
+              } = pp;
+              return op === jO
+            })).map((pp => {
               let {
-                label: Ex
-              } = xx;
-              return Ex
+                label: op
+              } = pp;
+              return op
             }))
           }
-          checkEventTriggerConditions(xx, Ex, Hx) {
-            this.tt.checkEventTriggerConditions(xx, Ex, Hx)
+          checkEventTriggerConditions(pp, op, gp) {
+            this.tt.checkEventTriggerConditions(pp, op, gp)
           }
-          checkUrlTriggerConditions(xx, Ex, Hx, Kx) {
-            this.Y.checkUrlTriggerConditions(xx, Ex, Hx, Kx)
+          checkUrlTriggerConditions(pp, op, gp, Zp) {
+            this.Y.checkUrlTriggerConditions(pp, op, gp, Zp)
           }
-          activateTrigger(xx, Ex) {
-            var Hx;
-            const Kx = "url" === xx ? mv + this.group.id : ev + this.group.id;
-            null === (Hx = this._instance.persistence) || void 0 === Hx || Hx.register({
-              [Kx]: Ex
+          activateTrigger(pp, op) {
+            var gp;
+            const Zp = "url" === pp ? hz + this.group.id : Ez + this.group.id;
+            null === (gp = this._instance.persistence) || void 0 === gp || gp.register({
+              [Zp]: op
             })
           }
           stop() {
@@ -6371,368 +6371,368 @@ export const modules = {
           }
         };
 
-      function AB(xx) {
-        if (xx.rrwebError) return fB;
-        if (!xx.receivedFlags) return BB;
-        if (!xx.isRecordingEnabled) return KB;
-        if (xx.urlTriggerMatching.urlBlocked) return oB;
-        const Ex = !0 === xx.isSampled,
-          Hx = new YB([xx.eventTriggerMatching, xx.urlTriggerMatching, xx.linkedFlagMatching]).triggerStatus(xx.sessionId);
-        return Ex ? rB : "trigger_activated" === Hx ? vB : "trigger_pending" === Hx ? BB : !1 === xx.isSampled ? KB : vB
+      function sO(pp) {
+        if (pp.rrwebError) return lO;
+        if (!pp.receivedFlags) return BO;
+        if (!pp.isRecordingEnabled) return OO;
+        if (pp.urlTriggerMatching.urlBlocked) return IO;
+        const op = !0 === pp.isSampled,
+          gp = new dO([pp.eventTriggerMatching, pp.urlTriggerMatching, pp.linkedFlagMatching]).triggerStatus(pp.sessionId);
+        return op ? DO : "trigger_activated" === gp ? aO : "trigger_pending" === gp ? BO : !1 === pp.isSampled ? OO : aO
       }
 
-      function bB(xx) {
-        if (xx.rrwebError) return fB;
-        if (!xx.receivedFlags) return BB;
-        if (!xx.isRecordingEnabled) return KB;
-        if (xx.urlTriggerMatching.urlBlocked) return oB;
-        const Ex = new SB([xx.eventTriggerMatching, xx.urlTriggerMatching, xx.linkedFlagMatching]).triggerStatus(xx.sessionId),
-          Hx = Ex !== pB,
-          Kx = Yr(xx.isSampled);
-        return Hx && "trigger_pending" === Ex ? BB : Hx && "trigger_disabled" === Ex || Kx && !xx.isSampled ? KB : !0 === xx.isSampled ? rB : vB
+      function JO(pp) {
+        if (pp.rrwebError) return lO;
+        if (!pp.receivedFlags) return BO;
+        if (!pp.isRecordingEnabled) return OO;
+        if (pp.urlTriggerMatching.urlBlocked) return IO;
+        const op = new VO([pp.eventTriggerMatching, pp.urlTriggerMatching, pp.linkedFlagMatching]).triggerStatus(pp.sessionId),
+          gp = op !== qO,
+          Zp = dT(pp.isSampled);
+        return gp && "trigger_pending" === op ? BO : gp && "trigger_disabled" === op || Zp && !pp.isSampled ? OO : !0 === pp.isSampled ? DO : aO
       }
 
-      function QB() {
-        const xx = [];
-        return function(Ex, Hx) {
-          if (Tr(Hx) || fr(Hx)) {
-            for (; xx.length > 0 && xx[xx.length - 1] !== this;) xx.pop();
-            return xx.includes(Hx) ? "[Circular]" : (xx.push(Hx), Hx)
+      function LO() {
+        const pp = [];
+        return function(op, gp) {
+          if (jT(gp) || lT(gp)) {
+            for (; pp.length > 0 && pp[pp.length - 1] !== this;) pp.pop();
+            return pp.includes(gp) ? "[Circular]" : (pp.push(gp), gp)
           }
-          return Hx
+          return gp
         }
       }
 
-      function nB(xx) {
+      function kO(pp) {
         try {
-          const Ex = JSON.stringify(xx, QB());
-          return Ex ? new Blob([Ex]).size : 0
-        } catch (xx) {
+          const op = JSON.stringify(pp, LO());
+          return op ? new Blob([op]).size : 0
+        } catch (pp) {
           return -1
         }
       }
 
-      function wB(xx) {
-        if (Pr(xx)) return 4;
-        if (pr(xx)) return 0;
-        switch (typeof xx) {
+      function MO(pp) {
+        if (iT(pp)) return 4;
+        if (qT(pp)) return 0;
+        switch (typeof pp) {
           case "string":
-            return xx.length + 2;
+            return pp.length + 2;
           case "number":
-            return String(xx).length;
+            return String(pp).length;
           case "boolean":
-            return xx ? 4 : 5;
+            return pp ? 4 : 5;
           case "object": {
-            if (fr(xx)) {
-              let Ex = 2;
-              for (let Hx = 0; xx.length > Hx; Hx++) {
-                Hx > 0 && (Ex += 1);
-                const Kx = xx[Hx];
-                Ex += pr(Kx) || Pr(Kx) ? 4 : wB(Kx)
+            if (lT(pp)) {
+              let op = 2;
+              for (let gp = 0; pp.length > gp; gp++) {
+                gp > 0 && (op += 1);
+                const Zp = pp[gp];
+                op += qT(Zp) || iT(Zp) ? 4 : MO(Zp)
               }
-              return Ex
+              return op
             }
-            const Ex = xx;
-            let Hx = 2,
-              Kx = !0;
-            for (const xx in Ex) {
-              if (!{}.hasOwnProperty.call(Ex, xx)) continue;
-              const rx = Ex[xx];
-              pr(rx) || (Kx || (Hx += 1), Kx = !1, Hx += xx.length + 3 + wB(rx))
+            const op = pp;
+            let gp = 2,
+              Zp = !0;
+            for (const pp in op) {
+              if (!{}.hasOwnProperty.call(op, pp)) continue;
+              const Tp = op[pp];
+              qT(Tp) || (Zp || (gp += 1), Zp = !1, gp += pp.length + 3 + MO(Tp))
             }
-            return Hx
+            return gp
           }
           default:
             return 0
         }
       }
 
-      function DB(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
-        if (xx.size >= Ex && xx.data.length > 1) {
-          const Ex = Math.floor(xx.data.length / 2),
-            Hx = xx.sizes.slice(0, Ex),
-            Kx = xx.sizes.slice(Ex);
-          return [DB({
-            size: Hx.reduce(((xx, Ex) => xx + Ex), 0),
-            data: xx.data.slice(0, Ex),
-            sizes: Hx,
-            sessionId: xx.sessionId,
-            windowId: xx.windowId
-          }), DB({
-            size: Kx.reduce(((xx, Ex) => xx + Ex), 0),
-            data: xx.data.slice(Ex),
-            sizes: Kx,
-            sessionId: xx.sessionId,
-            windowId: xx.windowId
-          })].flatMap((xx => xx))
+      function nO(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
+        if (pp.size >= op && pp.data.length > 1) {
+          const op = Math.floor(pp.data.length / 2),
+            gp = pp.sizes.slice(0, op),
+            Zp = pp.sizes.slice(op);
+          return [nO({
+            size: gp.reduce(((pp, op) => pp + op), 0),
+            data: pp.data.slice(0, op),
+            sizes: gp,
+            sessionId: pp.sessionId,
+            windowId: pp.windowId
+          }), nO({
+            size: Zp.reduce(((pp, op) => pp + op), 0),
+            data: pp.data.slice(op),
+            sizes: Zp,
+            sessionId: pp.sessionId,
+            windowId: pp.windowId
+          })].flatMap((pp => pp))
         }
-        return [xx]
+        return [pp]
       }
-      var FB = Uint8Array,
-        XB = Uint16Array,
-        qB = Uint32Array,
-        gB = new FB([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
-        VB = new FB([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
-        IB = new FB([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
-        lB = function(xx, Ex) {
-          for (var Hx = new XB(31), Kx = 0; 31 > Kx; ++Kx) Hx[Kx] = Ex += 1 << xx[Kx - 1];
-          var rx = new qB(Hx[30]);
-          for (Kx = 1; 30 > Kx; ++Kx)
-            for (var vx = Hx[Kx]; Hx[Kx + 1] > vx; ++vx) rx[vx] = vx - Hx[Kx] << 5 | Kx;
-          return [Hx, rx]
+      var XO = Uint8Array,
+        mO = Uint16Array,
+        WO = Uint32Array,
+        cO = new XO([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
+        GO = new XO([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
+        wO = new XO([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
+        PO = function(pp, op) {
+          for (var gp = new mO(31), Zp = 0; 31 > Zp; ++Zp) gp[Zp] = op += 1 << pp[Zp - 1];
+          var Tp = new WO(gp[30]);
+          for (Zp = 1; 30 > Zp; ++Zp)
+            for (var zp = gp[Zp]; gp[Zp + 1] > zp; ++zp) Tp[zp] = zp - gp[Zp] << 5 | Zp;
+          return [gp, Tp]
         },
-        yB = lB(gB, 2),
-        UB = yB[1];
-      yB[0][28] = 258, UB[258] = 28;
-      for (var kB = lB(VB, 0)[1], MB = new XB(32768), JB = 0; 32768 > JB; ++JB) {
-        var eB = (43690 & JB) >>> 1 | (21845 & JB) << 1;
-        MB[JB] = ((65280 & (eB = (61680 & (eB = (52428 & eB) >>> 2 | (13107 & eB) << 2)) >>> 4 | (3855 & eB) << 4)) >>> 8 | (255 & eB) << 8) >>> 1
+        HO = PO(cO, 2),
+        uO = HO[1];
+      HO[0][28] = 258, uO[258] = 28;
+      for (var YO = PO(GO, 0)[1], xO = new mO(32768), QO = 0; 32768 > QO; ++QO) {
+        var EO = (43690 & QO) >>> 1 | (21845 & QO) << 1;
+        xO[QO] = ((65280 & (EO = (61680 & (EO = (52428 & EO) >>> 2 | (13107 & EO) << 2)) >>> 4 | (3855 & EO) << 4)) >>> 8 | (255 & EO) << 8) >>> 1
       }
-      var mB = function(xx, Ex, Hx) {
-          for (var Kx = xx.length, rx = 0, vx = new XB(Ex); Kx > rx; ++rx) ++vx[xx[rx] - 1];
-          var Bx, ox = new XB(Ex);
-          for (rx = 0; Ex > rx; ++rx) ox[rx] = ox[rx - 1] + vx[rx - 1] << 1;
-          if (Hx) {
-            Bx = new XB(1 << Ex);
-            var fx = 15 - Ex;
-            for (rx = 0; Kx > rx; ++rx)
-              if (xx[rx])
-                for (var cx = rx << 4 | xx[rx], Tx = Ex - xx[rx], px = ox[xx[rx] - 1]++ << Tx, hx = px | (1 << Tx) - 1; hx >= px; ++px) Bx[MB[px] >>> fx] = cx
+      var hO = function(pp, op, gp) {
+          for (var Zp = pp.length, Tp = 0, zp = new mO(op); Zp > Tp; ++Tp) ++zp[pp[Tp] - 1];
+          var Op, Dp = new mO(op);
+          for (Tp = 0; op > Tp; ++Tp) Dp[Tp] = Dp[Tp - 1] + zp[Tp - 1] << 1;
+          if (gp) {
+            Op = new mO(1 << op);
+            var ap = 15 - op;
+            for (Tp = 0; Zp > Tp; ++Tp)
+              if (pp[Tp])
+                for (var Bp = Tp << 4 | pp[Tp], Ip = op - pp[Tp], lp = Dp[pp[Tp] - 1]++ << Ip, bp = lp | (1 << Ip) - 1; bp >= lp; ++lp) Op[xO[lp] >>> ap] = Bp
           } else
-            for (Bx = new XB(Kx), rx = 0; Kx > rx; ++rx) Bx[rx] = MB[ox[xx[rx] - 1]++] >>> 15 - xx[rx];
-          return Bx
+            for (Op = new mO(Zp), Tp = 0; Zp > Tp; ++Tp) Op[Tp] = xO[Dp[pp[Tp] - 1]++] >>> 15 - pp[Tp];
+          return Op
         },
-        LB = new FB(288);
-      for (JB = 0; 144 > JB; ++JB) LB[JB] = 8;
-      for (JB = 144; 256 > JB; ++JB) LB[JB] = 9;
-      for (JB = 256; 280 > JB; ++JB) LB[JB] = 7;
-      for (JB = 280; 288 > JB; ++JB) LB[JB] = 8;
-      var OB = new FB(32);
-      for (JB = 0; 32 > JB; ++JB) OB[JB] = 5;
-      var WB = mB(LB, 9, 0),
-        iB = mB(OB, 5, 0),
-        zB = function(xx) {
-          return (xx / 8 | 0) + (7 & xx && 1)
+        tO = new XO(288);
+      for (QO = 0; 144 > QO; ++QO) tO[QO] = 8;
+      for (QO = 144; 256 > QO; ++QO) tO[QO] = 9;
+      for (QO = 256; 280 > QO; ++QO) tO[QO] = 7;
+      for (QO = 280; 288 > QO; ++QO) tO[QO] = 8;
+      var eO = new XO(32);
+      for (QO = 0; 32 > QO; ++QO) eO[QO] = 5;
+      var fO = hO(tO, 9, 0),
+        KO = hO(eO, 5, 0),
+        NO = function(pp) {
+          return (pp / 8 | 0) + (7 & pp && 1)
         },
-        NB = function(xx, Ex, Hx) {
-          (null == Ex || 0 > Ex) && (Ex = 0), (null == Hx || Hx > xx.length) && (Hx = xx.length);
-          var Kx = new(xx instanceof XB ? XB : xx instanceof qB ? qB : FB)(Hx - Ex);
-          return Kx.set(xx.subarray(Ex, Hx)), Kx
+        pD = function(pp, op, gp) {
+          (null == op || 0 > op) && (op = 0), (null == gp || gp > pp.length) && (gp = pp.length);
+          var Zp = new(pp instanceof mO ? mO : pp instanceof WO ? WO : XO)(gp - op);
+          return Zp.set(pp.subarray(op, gp)), Zp
         },
-        CB = function(xx, Ex, Hx) {
-          var Kx = Ex / 8 | 0;
-          xx[Kx] |= Hx <<= 7 & Ex, xx[Kx + 1] |= Hx >>> 8
+        oD = function(pp, op, gp) {
+          var Zp = op / 8 | 0;
+          pp[Zp] |= gp <<= 7 & op, pp[Zp + 1] |= gp >>> 8
         },
-        sB = function(xx, Ex, Hx) {
-          var Kx = Ex / 8 | 0;
-          xx[Kx] |= Hx <<= 7 & Ex, xx[Kx + 1] |= Hx >>> 8, xx[Kx + 2] |= Hx >>> 16
+        gD = function(pp, op, gp) {
+          var Zp = op / 8 | 0;
+          pp[Zp] |= gp <<= 7 & op, pp[Zp + 1] |= gp >>> 8, pp[Zp + 2] |= gp >>> 16
         },
-        xo = function(xx, Ex) {
-          for (var Hx = [], Kx = 0; xx.length > Kx; ++Kx) xx[Kx] && Hx.push({
-            s: Kx,
-            f: xx[Kx]
+        ZD = function(pp, op) {
+          for (var gp = [], Zp = 0; pp.length > Zp; ++Zp) pp[Zp] && gp.push({
+            s: Zp,
+            f: pp[Zp]
           });
-          var rx = Hx.length,
-            vx = Hx.slice();
-          if (!rx) return [new FB(0), 0];
-          if (1 == rx) {
-            var Bx = new FB(Hx[0].s + 1);
-            return Bx[Hx[0].s] = 1, [Bx, 1]
+          var Tp = gp.length,
+            zp = gp.slice();
+          if (!Tp) return [new XO(0), 0];
+          if (1 == Tp) {
+            var Op = new XO(gp[0].s + 1);
+            return Op[gp[0].s] = 1, [Op, 1]
           }
-          Hx.sort((function(xx, Ex) {
-            return xx.f - Ex.f
-          })), Hx.push({
+          gp.sort((function(pp, op) {
+            return pp.f - op.f
+          })), gp.push({
             s: -1,
             f: 25001
           });
-          var ox = Hx[0],
-            fx = Hx[1],
-            cx = 0,
-            Tx = 1,
-            px = 2;
-          for (Hx[0] = {
+          var Dp = gp[0],
+            ap = gp[1],
+            Bp = 0,
+            Ip = 1,
+            lp = 2;
+          for (gp[0] = {
               s: -1,
-              f: ox.f + fx.f,
-              l: ox,
-              r: fx
-            }; Tx != rx - 1;) ox = Hx[Hx[px].f > Hx[cx].f ? cx++ : px++], fx = Hx[cx != Tx && Hx[px].f > Hx[cx].f ? cx++ : px++], Hx[Tx++] = {
+              f: Dp.f + ap.f,
+              l: Dp,
+              r: ap
+            }; Ip != Tp - 1;) Dp = gp[gp[lp].f > gp[Bp].f ? Bp++ : lp++], ap = gp[Bp != Ip && gp[lp].f > gp[Bp].f ? Bp++ : lp++], gp[Ip++] = {
             s: -1,
-            f: ox.f + fx.f,
-            l: ox,
-            r: fx
+            f: Dp.f + ap.f,
+            l: Dp,
+            r: ap
           };
-          var hx = vx[0].s;
-          for (Kx = 1; rx > Kx; ++Kx) vx[Kx].s > hx && (hx = vx[Kx].s);
-          var Px = new XB(hx + 1),
-            Zx = Eo(Hx[Tx - 1], Px, 0);
-          if (Zx > Ex) {
-            Kx = 0;
-            var jx = 0,
-              Yx = Zx - Ex,
-              Sx = 1 << Yx;
-            for (vx.sort((function(xx, Ex) {
-                return Px[Ex.s] - Px[xx.s] || xx.f - Ex.f
-              })); rx > Kx; ++Kx) {
-              var dx = vx[Kx].s;
-              if (Ex >= Px[dx]) break;
-              jx += Sx - (1 << Zx - Px[dx]), Px[dx] = Ex
+          var bp = zp[0].s;
+          for (Zp = 1; Tp > Zp; ++Zp) zp[Zp].s > bp && (bp = zp[Zp].s);
+          var jp = new mO(bp + 1),
+            qp = TD(gp[Ip - 1], jp, 0);
+          if (qp > op) {
+            Zp = 0;
+            var Cp = 0,
+              ip = qp - op,
+              Up = 1 << ip;
+            for (zp.sort((function(pp, op) {
+                return jp[op.s] - jp[pp.s] || pp.f - op.f
+              })); Tp > Zp; ++Zp) {
+              var rp = zp[Zp].s;
+              if (op >= jp[rp]) break;
+              Cp += Up - (1 << qp - jp[rp]), jp[rp] = op
             }
-            for (jx >>>= Yx; jx > 0;) {
-              var Gx = vx[Kx].s;
-              Ex > Px[Gx] ? jx -= 1 << Ex - Px[Gx]++ - 1 : ++Kx
+            for (Cp >>>= ip; Cp > 0;) {
+              var dp = zp[Zp].s;
+              op > jp[dp] ? Cp -= 1 << op - jp[dp]++ - 1 : ++Zp
             }
-            for (; Kx >= 0 && jx; --Kx) {
-              var ux = vx[Kx].s;
-              Px[ux] == Ex && (--Px[ux], ++jx)
+            for (; Zp >= 0 && Cp; --Zp) {
+              var Vp = zp[Zp].s;
+              jp[Vp] == op && (--jp[Vp], ++Cp)
             }
-            Zx = Ex
+            qp = op
           }
-          return [new FB(Px), Zx]
+          return [new XO(jp), qp]
         },
-        Eo = function(xx, Ex, Hx) {
-          return -1 == xx.s ? Math.max(Eo(xx.l, Ex, Hx + 1), Eo(xx.r, Ex, Hx + 1)) : Ex[xx.s] = Hx
+        TD = function(pp, op, gp) {
+          return -1 == pp.s ? Math.max(TD(pp.l, op, gp + 1), TD(pp.r, op, gp + 1)) : op[pp.s] = gp
         },
-        Ho = function(xx) {
-          for (var Ex = xx.length; Ex && !xx[--Ex];);
-          for (var Hx = new XB(++Ex), Kx = 0, rx = xx[0], vx = 1, Bx = function(xx) {
-              Hx[Kx++] = xx
-            }, ox = 1; Ex >= ox; ++ox)
-            if (xx[ox] == rx && ox != Ex) ++vx;
+        zD = function(pp) {
+          for (var op = pp.length; op && !pp[--op];);
+          for (var gp = new mO(++op), Zp = 0, Tp = pp[0], zp = 1, Op = function(pp) {
+              gp[Zp++] = pp
+            }, Dp = 1; op >= Dp; ++Dp)
+            if (pp[Dp] == Tp && Dp != op) ++zp;
             else {
-              if (!rx && vx > 2) {
-                for (; vx > 138; vx -= 138) Bx(32754);
-                vx > 2 && (Bx(vx > 10 ? vx - 11 << 5 | 28690 : vx - 3 << 5 | 12305), vx = 0)
-              } else if (vx > 3) {
-                for (Bx(rx), --vx; vx > 6; vx -= 6) Bx(8304);
-                vx > 2 && (Bx(vx - 3 << 5 | 8208), vx = 0)
+              if (!Tp && zp > 2) {
+                for (; zp > 138; zp -= 138) Op(32754);
+                zp > 2 && (Op(zp > 10 ? zp - 11 << 5 | 28690 : zp - 3 << 5 | 12305), zp = 0)
+              } else if (zp > 3) {
+                for (Op(Tp), --zp; zp > 6; zp -= 6) Op(8304);
+                zp > 2 && (Op(zp - 3 << 5 | 8208), zp = 0)
               }
-              for (; vx--;) Bx(rx);
-              vx = 1, rx = xx[ox]
-            } return [Hx.subarray(0, Kx), Ex]
+              for (; zp--;) Op(Tp);
+              zp = 1, Tp = pp[Dp]
+            } return [gp.subarray(0, Zp), op]
         },
-        Ko = function(xx, Ex) {
-          for (var Hx = 0, Kx = 0; Ex.length > Kx; ++Kx) Hx += xx[Kx] * Ex[Kx];
-          return Hx
+        OD = function(pp, op) {
+          for (var gp = 0, Zp = 0; op.length > Zp; ++Zp) gp += pp[Zp] * op[Zp];
+          return gp
         },
-        ro = function(xx, Ex, Hx) {
-          var Kx = Hx.length,
-            rx = zB(Ex + 2);
-          xx[rx] = 255 & Kx, xx[rx + 1] = Kx >>> 8, xx[rx + 2] = 255 ^ xx[rx], xx[rx + 3] = 255 ^ xx[rx + 1];
-          for (var vx = 0; Kx > vx; ++vx) xx[rx + vx + 4] = Hx[vx];
-          return 8 * (rx + 4 + Kx)
+        DD = function(pp, op, gp) {
+          var Zp = gp.length,
+            Tp = NO(op + 2);
+          pp[Tp] = 255 & Zp, pp[Tp + 1] = Zp >>> 8, pp[Tp + 2] = 255 ^ pp[Tp], pp[Tp + 3] = 255 ^ pp[Tp + 1];
+          for (var zp = 0; Zp > zp; ++zp) pp[Tp + zp + 4] = gp[zp];
+          return 8 * (Tp + 4 + Zp)
         },
-        vo = function(xx, Ex, Hx, Kx, rx, vx, Bx, ox, fx, cx, Tx) {
-          CB(Ex, Tx++, Hx), ++rx[256];
-          for (var px = xo(rx, 15), hx = px[0], Px = px[1], Zx = xo(vx, 15), jx = Zx[0], Yx = Zx[1], Sx = Ho(hx), dx = Sx[0], Gx = Sx[1], ux = Ho(jx), ax = ux[0], Rx = ux[1], tx = new XB(19), Ax = 0; dx.length > Ax; ++Ax) tx[31 & dx[Ax]]++;
-          for (Ax = 0; ax.length > Ax; ++Ax) tx[31 & ax[Ax]]++;
-          for (var bx = xo(tx, 7), Qx = bx[0], nx = bx[1], wx = 19; wx > 4 && !Qx[IB[wx - 1]]; --wx);
-          var Dx, Fx, Xx, qx, gx = cx + 5 << 3,
-            Vx = Ko(rx, LB) + Ko(vx, OB) + Bx,
-            Ix = Ko(rx, hx) + Ko(vx, jx) + Bx + 14 + 3 * wx + Ko(tx, Qx) + (2 * tx[16] + 3 * tx[17] + 7 * tx[18]);
-          if (Vx >= gx && Ix >= gx) return ro(Ex, Tx, xx.subarray(fx, fx + cx));
-          if (CB(Ex, Tx, 1 + (Vx > Ix)), Tx += 2, Vx > Ix) {
-            Dx = mB(hx, Px, 0), Fx = hx, Xx = mB(jx, Yx, 0), qx = jx;
-            var lx = mB(Qx, nx, 0);
-            for (CB(Ex, Tx, Gx - 257), CB(Ex, Tx + 5, Rx - 1), CB(Ex, Tx + 10, wx - 4), Tx += 14, Ax = 0; wx > Ax; ++Ax) CB(Ex, Tx + 3 * Ax, Qx[IB[Ax]]);
-            Tx += 3 * wx;
-            for (var yx = [dx, ax], Ux = 0; 2 > Ux; ++Ux) {
-              var kx = yx[Ux];
-              for (Ax = 0; kx.length > Ax; ++Ax) CB(Ex, Tx, lx[Mx = 31 & kx[Ax]]), Tx += Qx[Mx], Mx > 15 && (CB(Ex, Tx, kx[Ax] >>> 5 & 127), Tx += kx[Ax] >>> 12)
+        aD = function(pp, op, gp, Zp, Tp, zp, Op, Dp, ap, Bp, Ip) {
+          oD(op, Ip++, gp), ++Tp[256];
+          for (var lp = ZD(Tp, 15), bp = lp[0], jp = lp[1], qp = ZD(zp, 15), Cp = qp[0], ip = qp[1], Up = zD(bp), rp = Up[0], dp = Up[1], Vp = zD(Cp), vp = Vp[0], Sp = Vp[1], Rp = new mO(19), Fp = 0; rp.length > Fp; ++Fp) Rp[31 & rp[Fp]]++;
+          for (Fp = 0; vp.length > Fp; ++Fp) Rp[31 & vp[Fp]]++;
+          for (var Ap = ZD(Rp, 7), yp = Ap[0], sp = Ap[1], Jp = 19; Jp > 4 && !yp[wO[Jp - 1]]; --Jp);
+          var Lp, kp, Mp, np, Xp = Bp + 5 << 3,
+            mp = OD(Tp, tO) + OD(zp, eO) + Op,
+            Wp = OD(Tp, bp) + OD(zp, Cp) + Op + 14 + 3 * Jp + OD(Rp, yp) + (2 * Rp[16] + 3 * Rp[17] + 7 * Rp[18]);
+          if (mp >= Xp && Wp >= Xp) return DD(op, Ip, pp.subarray(ap, ap + Bp));
+          if (oD(op, Ip, 1 + (mp > Wp)), Ip += 2, mp > Wp) {
+            Lp = hO(bp, jp, 0), kp = bp, Mp = hO(Cp, ip, 0), np = Cp;
+            var cp = hO(yp, sp, 0);
+            for (oD(op, Ip, dp - 257), oD(op, Ip + 5, Sp - 1), oD(op, Ip + 10, Jp - 4), Ip += 14, Fp = 0; Jp > Fp; ++Fp) oD(op, Ip + 3 * Fp, yp[wO[Fp]]);
+            Ip += 3 * Jp;
+            for (var Gp = [rp, vp], wp = 0; 2 > wp; ++wp) {
+              var Pp = Gp[wp];
+              for (Fp = 0; Pp.length > Fp; ++Fp) oD(op, Ip, cp[Hp = 31 & Pp[Fp]]), Ip += yp[Hp], Hp > 15 && (oD(op, Ip, Pp[Fp] >>> 5 & 127), Ip += Pp[Fp] >>> 12)
             }
-          } else Dx = WB, Fx = LB, Xx = iB, qx = OB;
-          for (Ax = 0; ox > Ax; ++Ax)
-            if (Kx[Ax] > 255) {
-              var Mx;
-              sB(Ex, Tx, Dx[257 + (Mx = Kx[Ax] >>> 18 & 31)]), Tx += Fx[Mx + 257], Mx > 7 && (CB(Ex, Tx, Kx[Ax] >>> 23 & 31), Tx += gB[Mx]);
-              var Jx = 31 & Kx[Ax];
-              sB(Ex, Tx, Xx[Jx]), Tx += qx[Jx], Jx > 3 && (sB(Ex, Tx, Kx[Ax] >>> 5 & 8191), Tx += VB[Jx])
-            } else sB(Ex, Tx, Dx[Kx[Ax]]), Tx += Fx[Kx[Ax]];
-          return sB(Ex, Tx, Dx[256]), Tx + Fx[256]
+          } else Lp = fO, kp = tO, Mp = KO, np = eO;
+          for (Fp = 0; Dp > Fp; ++Fp)
+            if (Zp[Fp] > 255) {
+              var Hp;
+              gD(op, Ip, Lp[257 + (Hp = Zp[Fp] >>> 18 & 31)]), Ip += kp[Hp + 257], Hp > 7 && (oD(op, Ip, Zp[Fp] >>> 23 & 31), Ip += cO[Hp]);
+              var Yp = 31 & Zp[Fp];
+              gD(op, Ip, Mp[Yp]), Ip += np[Yp], Yp > 3 && (gD(op, Ip, Zp[Fp] >>> 5 & 8191), Ip += GO[Yp])
+            } else gD(op, Ip, Lp[Zp[Fp]]), Ip += kp[Zp[Fp]];
+          return gD(op, Ip, Lp[256]), Ip + kp[256]
         },
-        Bo = new qB([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
-        oo = (new FB(0), function() {
-          for (var xx = new qB(256), Ex = 0; 256 > Ex; ++Ex) {
-            for (var Hx = Ex, Kx = 9; --Kx;) Hx = (1 & Hx && 3988292384) ^ Hx >>> 1;
-            xx[Ex] = Hx
+        BD = new WO([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
+        ID = (new XO(0), function() {
+          for (var pp = new WO(256), op = 0; 256 > op; ++op) {
+            for (var gp = op, Zp = 9; --Zp;) gp = (1 & gp && 3988292384) ^ gp >>> 1;
+            pp[op] = gp
           }
-          return xx
+          return pp
         }()),
-        fo = function(xx, Ex, Hx) {
-          for (; Hx; ++Ex) xx[Ex] = Hx, Hx >>>= 8
+        lD = function(pp, op, gp) {
+          for (; gp; ++op) pp[op] = gp, gp >>>= 8
         };
 
-      function co(xx, Ex) {
-        var Hx = "";
-        if (!Ex && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(xx);
-        for (var Kx = 0; xx.length > Kx;) {
-          var rx = xx[Kx++];
-          128 > rx || Ex ? Hx += String.fromCharCode(rx) : 224 > rx ? Hx += String.fromCharCode((31 & rx) << 6 | 63 & xx[Kx++]) : 240 > rx ? Hx += String.fromCharCode((15 & rx) << 12 | (63 & xx[Kx++]) << 6 | 63 & xx[Kx++]) : (rx = ((15 & rx) << 18 | (63 & xx[Kx++]) << 12 | (63 & xx[Kx++]) << 6 | 63 & xx[Kx++]) - 65536, Hx += String.fromCharCode(55296 | rx >> 10, 56320 | 1023 & rx))
+      function bD(pp, op) {
+        var gp = "";
+        if (!op && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(pp);
+        for (var Zp = 0; pp.length > Zp;) {
+          var Tp = pp[Zp++];
+          128 > Tp || op ? gp += String.fromCharCode(Tp) : 224 > Tp ? gp += String.fromCharCode((31 & Tp) << 6 | 63 & pp[Zp++]) : 240 > Tp ? gp += String.fromCharCode((15 & Tp) << 12 | (63 & pp[Zp++]) << 6 | 63 & pp[Zp++]) : (Tp = ((15 & Tp) << 18 | (63 & pp[Zp++]) << 12 | (63 & pp[Zp++]) << 6 | 63 & pp[Zp++]) - 65536, gp += String.fromCharCode(55296 | Tp >> 10, 56320 | 1023 & Tp))
         }
-        return Hx
+        return gp
       }
-      var To = class {
-        constructor(xx) {
-          let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          var Hx, Kx, rx, vx;
-          this._rrweb = xx, this.it = Ex, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
-            const xx = Date.now(),
-              Ex = xx - this.ot;
-            Ex > 0 ? (this.ct = Math.min(this.dt, this.ct + Ex / 1e3 * this.ht), this.ot = xx) : this.ot = xx
-          }, this.ft = xx => {
-            if (!this.rt[xx]) {
-              var Ex, Hx;
-              this.rt[xx] = !0;
-              const Kx = this.vt(xx);
-              null === (Ex = (Hx = this.it).onBlockedNode) || void 0 === Ex || Ex.call(Hx, xx, Kx)
+      var jD = class {
+        constructor(pp) {
+          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          var gp, Zp, Tp, zp;
+          this._rrweb = pp, this.it = op, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
+            const pp = Date.now(),
+              op = pp - this.ot;
+            op > 0 ? (this.ct = Math.min(this.dt, this.ct + op / 1e3 * this.ht), this.ot = pp) : this.ot = pp
+          }, this.ft = pp => {
+            if (!this.rt[pp]) {
+              var op, gp;
+              this.rt[pp] = !0;
+              const Zp = this.vt(pp);
+              null === (op = (gp = this.it).onBlockedNode) || void 0 === op || op.call(gp, pp, Zp)
             }
-          }, this.yt = xx => {
-            const Ex = this.vt(xx);
-            if ("svg" !== (null == Ex ? void 0 : Ex.nodeName) && Ex instanceof Element) {
-              const xx = Ex.closest("svg");
-              if (xx) return [this._rrweb.mirror.getId(xx), xx]
+          }, this.yt = pp => {
+            const op = this.vt(pp);
+            if ("svg" !== (null == op ? void 0 : op.nodeName) && op instanceof Element) {
+              const pp = op.closest("svg");
+              if (pp) return [this._rrweb.mirror.getId(pp), pp]
             }
-            return [xx, Ex]
-          }, this.vt = xx => this._rrweb.mirror.HJ(xx), this.bt = xx => {
-            var Ex, Hx, Kx, rx, vx, Bx, ox, fx;
-            return (null !== (Ex = null === (Hx = xx.removes) || void 0 === Hx ? void 0 : Hx.length) && void 0 !== Ex ? Ex : 0) + (null !== (Kx = null === (rx = xx.attributes) || void 0 === rx ? void 0 : rx.length) && void 0 !== Kx ? Kx : 0) + (null !== (vx = null === (Bx = xx.texts) || void 0 === Bx ? void 0 : Bx.length) && void 0 !== vx ? vx : 0) + (null !== (ox = null === (fx = xx.adds) || void 0 === fx ? void 0 : fx.length) && void 0 !== ox ? ox : 0)
-          }, this.throttleMutations = xx => {
-            if (3 !== xx.type || 0 !== xx.data.source) return xx;
-            const Ex = xx.data,
-              Hx = this.bt(Ex);
-            if (Ex.attributes) {
-              const xx = Ex.attributes.length;
-              Ex.attributes = Ex.attributes.filter((xx => {
-                const [Ex] = this.yt(xx.id);
-                return !this.wt.consumeRateLimit(Ex) && xx
+            return [pp, op]
+          }, this.vt = pp => this._rrweb.mirror.iG(pp), this.bt = pp => {
+            var op, gp, Zp, Tp, zp, Op, Dp, ap;
+            return (null !== (op = null === (gp = pp.removes) || void 0 === gp ? void 0 : gp.length) && void 0 !== op ? op : 0) + (null !== (Zp = null === (Tp = pp.attributes) || void 0 === Tp ? void 0 : Tp.length) && void 0 !== Zp ? Zp : 0) + (null !== (zp = null === (Op = pp.texts) || void 0 === Op ? void 0 : Op.length) && void 0 !== zp ? zp : 0) + (null !== (Dp = null === (ap = pp.adds) || void 0 === ap ? void 0 : ap.length) && void 0 !== Dp ? Dp : 0)
+          }, this.throttleMutations = pp => {
+            if (3 !== pp.type || 0 !== pp.data.source) return pp;
+            const op = pp.data,
+              gp = this.bt(op);
+            if (op.attributes) {
+              const pp = op.attributes.length;
+              op.attributes = op.attributes.filter((pp => {
+                const [op] = this.yt(pp.id);
+                return !this.wt.consumeRateLimit(op) && pp
               }));
-              const Hx = xx - Ex.attributes.length;
-              var Kx, rx;
-              Hx > 0 && (null === (Kx = (rx = this.it).onDroppedAttributeMutations) || void 0 === Kx || Kx.call(rx, Hx))
+              const gp = pp - op.attributes.length;
+              var Zp, Tp;
+              gp > 0 && (null === (Zp = (Tp = this.it).onDroppedAttributeMutations) || void 0 === Zp || Zp.call(Tp, gp))
             }
-            const vx = this.bt(Ex);
-            if (0 === vx && Hx !== vx) return;
-            if (this.kt) return xx;
+            const zp = this.bt(op);
+            if (0 === zp && gp !== zp) return;
+            if (this.kt) return pp;
             this.ut();
-            const Bx = wB(xx);
-            var ox, fx;
-            return Bx > this.ct ? (null === (ox = (fx = this.it).onDroppedOversizedMutation) || void 0 === ox || ox.call(fx, Bx), void this._t()) : (this.ct -= Bx, xx)
+            const Op = MO(pp);
+            var Dp, ap;
+            return Op > this.ct ? (null === (Dp = (ap = this.it).onDroppedOversizedMutation) || void 0 === Dp || Dp.call(ap, Op), void this._t()) : (this.ct -= Op, pp)
           }, this._t = () => {
             if (this.St) return;
-            const xx = Math.max(0, this.xt - (Date.now() - this.st));
+            const pp = Math.max(0, this.xt - (Date.now() - this.st));
             this.St = setTimeout((() => {
-              var xx, Ex;
-              this.St = void 0, this.st = Date.now(), null === (xx = (Ex = this.it).requestFullSnapshot) || void 0 === xx || xx.call(Ex)
-            }), xx)
-          }, this.wt = new Gr({
-            bucketSize: null !== (Hx = this.it.bucketSize) && void 0 !== Hx ? Hx : 100,
-            refillRate: null !== (Kx = this.it.refillRate) && void 0 !== Kx ? Kx : 10,
+              var pp, op;
+              this.St = void 0, this.st = Date.now(), null === (pp = (op = this.it).requestFullSnapshot) || void 0 === pp || pp.call(op)
+            }), pp)
+          }, this.wt = new ST({
+            bucketSize: null !== (gp = this.it.bucketSize) && void 0 !== gp ? gp : 100,
+            refillRate: null !== (Zp = this.it.refillRate) && void 0 !== Zp ? Zp : 10,
             refillInterval: 1e3,
             I: this.ft,
-            A: Fr
-          }), this.dt = null !== (rx = this.it.bytesBucketSize) && void 0 !== rx ? rx : 0, this.ht = null !== (vx = this.it.bytesRefillRate) && void 0 !== vx ? vx : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
-          const Bx = this.it.resyncIntervalMs;
-          this.xt = jr(Bx) && Number.isFinite(Bx) && Bx > 0 ? Bx : 3e5
+            A: XT
+          }), this.dt = null !== (Tp = this.it.bytesBucketSize) && void 0 !== Tp ? Tp : 0, this.ht = null !== (zp = this.it.bytesRefillRate) && void 0 !== zp ? zp : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
+          const Op = this.it.resyncIntervalMs;
+          this.xt = rT(Op) && Number.isFinite(Op) && Op > 0 ? Op : 3e5
         }
         reset() {
           this.rt = {}, this.St && (clearTimeout(this.St), this.St = void 0), this.st = Date.now()
@@ -6741,422 +6741,422 @@ export const modules = {
           this.wt.stop(), this.reset(), this.ct = this.dt, this.ot = Date.now(), this.st = -1 / 0
         }
       };
-      Math.trunc || (Math.trunc = function(xx) {
-        return 0 > xx ? Math.ceil(xx) : Math.floor(xx)
-      }), Number.isInteger || (Number.isInteger = function(xx) {
-        return jr(xx) && isFinite(xx) && Math.floor(xx) === xx
-      }), sK && !pr(sK.crypto) && crypto;
-      let po = null;
-      const ho = {
+      Math.trunc || (Math.trunc = function(pp) {
+        return 0 > pp ? Math.ceil(pp) : Math.floor(pp)
+      }), Number.isInteger || (Number.isInteger = function(pp) {
+        return rT(pp) && isFinite(pp) && Math.floor(pp) === pp
+      }), gT && !qT(gT.crypto) && crypto;
+      let qD = null;
+      const CD = {
         At() {
-          if (!Pr(po)) return po;
-          if (po = !0, pr(sK)) po = !1;
+          if (!iT(qD)) return qD;
+          if (qD = !0, qT(gT)) qD = !1;
           else try {
-            const xx = "__support__";
-            ho.$t(xx, "xyz"), '"xyz"' !== ho.Ot(xx) && (po = !1), ho.Pt(xx)
-          } catch (xx) {
-            po = !1
+            const pp = "__support__";
+            CD.$t(pp, "xyz"), '"xyz"' !== CD.Ot(pp) && (qD = !1), CD.Pt(pp)
+          } catch (pp) {
+            qD = !1
           }
-          return po
+          return qD
         },
-        Lt(xx) {
-          Fr.error("sessionStorage error: ", xx)
+        Lt(pp) {
+          XT.error("sessionStorage error: ", pp)
         },
-        Ot(xx) {
+        Ot(pp) {
           try {
-            return null == sK ? void 0 : sK.sessionStorage.getItem(xx)
-          } catch (xx) {
-            ho.Lt(xx)
+            return null == gT ? void 0 : gT.sessionStorage.getItem(pp)
+          } catch (pp) {
+            CD.Lt(pp)
           }
           return null
         },
-        Dt(xx) {
+        Dt(pp) {
           try {
-            return JSON.parse(ho.Ot(xx)) || null
-          } catch (xx) {}
+            return JSON.parse(CD.Ot(pp)) || null
+          } catch (pp) {}
           return null
         },
-        $t(xx, Ex) {
+        $t(pp, op) {
           try {
-            return null == sK || sK.sessionStorage.setItem(xx, JSON.stringify(Ex)), !0
-          } catch (xx) {
-            ho.Lt(xx)
+            return null == gT || gT.sessionStorage.setItem(pp, JSON.stringify(op)), !0
+          } catch (pp) {
+            CD.Lt(pp)
           }
           return !1
         },
-        Pt(xx) {
+        Pt(pp) {
           try {
-            null == sK || sK.sessionStorage.removeItem(xx)
-          } catch (xx) {
-            ho.Lt(xx)
+            null == gT || gT.sessionStorage.removeItem(pp)
+          } catch (pp) {
+            CD.Lt(pp)
           }
         }
       };
-      wr.DEBUG = !1, wr.LIB_VERSION = "1.438.7", wr.LIB_NAME = "web";
-      var Po = wr,
-        Zo = class {
-          constructor(xx) {
-            if (!xx.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
-            this.Ft = xx.get_property.bind(xx), this.Nt = xx.persistence.set_property.bind(xx.persistence)
+      MT.DEBUG = !1, MT.LIB_VERSION = "1.438.7", MT.LIB_NAME = "web";
+      var iD = MT,
+        UD = class {
+          constructor(pp) {
+            if (!pp.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
+            this.Ft = pp.get_property.bind(pp), this.Nt = pp.persistence.set_property.bind(pp.persistence)
           }
-          trackSize(xx, Ex) {
-            this.Nt(Lv, {
-              sessionId: xx,
-              size: this.currentTrackedSize(xx) + Ex
+          trackSize(pp, op) {
+            this.Nt(tz, {
+              sessionId: pp,
+              size: this.currentTrackedSize(pp) + op
             })
           }
-          currentTrackedSize(xx) {
-            const Ex = this.Ft(Lv);
-            return Tr(Hx = Ex) && hr(Hx.sessionId) && jr(Hx.size) && Ex.sessionId === xx ? Ex.size : 0;
-            var Hx
+          currentTrackedSize(pp) {
+            const op = this.Ft(tz);
+            return jT(gp = op) && CT(gp.sessionId) && rT(gp.size) && op.sessionId === pp ? op.size : 0;
+            var gp
           }
         };
 
-      function jo(xx, Ex) {
-        return function(xx) {
-          let Ex = 0;
-          for (let Hx = 0; xx.length > Hx; Hx++) Ex = (Ex << 5) - Ex + xx.charCodeAt(Hx), Ex |= 0;
-          return Math.abs(Ex)
-        }(xx) % 100 < dr(100 * Ex, 0, 100, Fr)
+      function rD(pp, op) {
+        return function(pp) {
+          let op = 0;
+          for (let gp = 0; pp.length > gp; gp++) op = (op << 5) - op + pp.charCodeAt(gp), op |= 0;
+          return Math.abs(op)
+        }(pp) % 100 < vT(100 * op, 0, 100, XT)
       }
-      const Yo = (xx, Ex) => {
-          if (!(xx => {
+      const dD = (pp, op) => {
+          if (!(pp => {
               try {
-                new RegExp(xx)
-              } catch (xx) {
+                new RegExp(pp)
+              } catch (pp) {
                 return !1
               }
               return !0
-            })(Ex)) return !1;
+            })(op)) return !1;
           try {
-            return new RegExp(Ex).test(xx)
-          } catch (xx) {
+            return new RegExp(op).test(pp)
+          } catch (pp) {
             return !1
           }
         },
-        So = xx => xx.toLowerCase(),
-        Go = {
-          exact: (xx, Ex) => Ex.some((Ex => xx.some((xx => Ex === xx)))),
-          is_not: (xx, Ex) => Ex.every((Ex => xx.every((xx => Ex !== xx)))),
-          regex: (xx, Ex) => Ex.some((Ex => xx.some((xx => Yo(Ex, xx))))),
-          not_regex: (xx, Ex) => Ex.every((Ex => xx.every((xx => !Yo(Ex, xx))))),
-          icontains: (xx, Ex) => Ex.map(So).some((Ex => xx.map(So).some((xx => Ex.includes(xx))))),
-          not_icontains: (xx, Ex) => Ex.map(So).every((Ex => xx.map(So).every((xx => !Ex.includes(xx))))),
-          gt: (xx, Ex) => Ex.some((Ex => {
-            const Hx = parseFloat(Ex);
-            return !isNaN(Hx) && xx.some((xx => Hx > parseFloat(xx)))
+        VD = pp => pp.toLowerCase(),
+        vD = {
+          exact: (pp, op) => op.some((op => pp.some((pp => op === pp)))),
+          is_not: (pp, op) => op.every((op => pp.every((pp => op !== pp)))),
+          regex: (pp, op) => op.some((op => pp.some((pp => dD(op, pp))))),
+          not_regex: (pp, op) => op.every((op => pp.every((pp => !dD(op, pp))))),
+          icontains: (pp, op) => op.map(VD).some((op => pp.map(VD).some((pp => op.includes(pp))))),
+          not_icontains: (pp, op) => op.map(VD).every((op => pp.map(VD).every((pp => !op.includes(pp))))),
+          gt: (pp, op) => op.some((op => {
+            const gp = parseFloat(op);
+            return !isNaN(gp) && pp.some((pp => gp > parseFloat(pp)))
           })),
-          lt: (xx, Ex) => Ex.some((Ex => {
-            const Hx = parseFloat(Ex);
-            return !isNaN(Hx) && xx.some((xx => Hx < parseFloat(xx)))
+          lt: (pp, op) => op.some((op => {
+            const gp = parseFloat(op);
+            return !isNaN(gp) && pp.some((pp => gp < parseFloat(pp)))
           }))
         },
-        uo = new Set(["is_not", "not_icontains", "not_regex"]);
+        SD = new Set(["is_not", "not_icontains", "not_regex"]);
 
-      function ao(xx, Ex, Hx) {
-        return !xx || 0 === xx.length || xx.every((xx => {
-          const Kx = "person" === xx.type ? Hx : Ex,
-            rx = null == Kx ? void 0 : Kx[xx.key],
-            vx = xx.operator || "exact";
-          if (pr(rx) || Pr(rx)) return uo.has(vx);
-          const Bx = Go[vx];
-          return !!Bx && !pr(xx.value) && !Pr(xx.value) && Bx(fr(xx.value) ? xx.value.map(String) : [String(xx.value)], fr(rx) ? rx.map(String) : [String(rx)])
+      function RD(pp, op, gp) {
+        return !pp || 0 === pp.length || pp.every((pp => {
+          const Zp = "person" === pp.type ? gp : op,
+            Tp = null == Zp ? void 0 : Zp[pp.key],
+            zp = pp.operator || "exact";
+          if (qT(Tp) || iT(Tp)) return SD.has(zp);
+          const Op = vD[zp];
+          return !!Op && !qT(pp.value) && !iT(pp.value) && Op(lT(pp.value) ? pp.value.map(String) : [String(pp.value)], lT(Tp) ? Tp.map(String) : [String(Tp)])
         }))
       }
-      const Ro = Xr("[SessionRecording]");
+      const FD = mT("[SessionRecording]");
 
-      function to(xx, Ex) {
-        return Ex ? xx : "!" + xx
+      function AD(pp, op) {
+        return op ? pp : "!" + pp
       }
 
-      function Ao(xx, Ex) {
-        return xx === Ex || xx !== "!" + Ex && null
+      function yD(pp, op) {
+        return pp === op || pp !== "!" + op && null
       }
-      var bo = class {
-          constructor(xx, Ex, Hx, Kx, rx, vx, Bx) {
-            this._instance = xx, this.Y = Ex, this.tt = Hx, this.et = Kx, this.qt = rx, this.jt = vx, this.Bt = Bx, this.zt = null, this.Ht = bB
+      var sD = class {
+          constructor(pp, op, gp, Zp, Tp, zp, Op) {
+            this._instance = pp, this.Y = op, this.tt = gp, this.et = Zp, this.qt = Tp, this.jt = zp, this.Bt = Op, this.zt = null, this.Ht = JO
           }
-          onRemoteConfig(xx) {
-            this.zt = jr(xx.sampleRate) ? xx.sampleRate : null, "any" === xx.triggerMatchType ? (this.Ut = new YB([this.tt, this.Y]), this.Ht = AB) : (this.Ut = new SB([this.tt, this.Y]), this.Ht = bB), this._instance.register_for_session({
-              [Nv]: xx.triggerMatchType
-            }), this.Y.onConfig(xx), this.tt.onConfig(xx), this.et.onConfig(xx, ((xx, Ex) => {
+          onRemoteConfig(pp) {
+            this.zt = rT(pp.sampleRate) ? pp.sampleRate : null, "any" === pp.triggerMatchType ? (this.Ut = new dO([this.tt, this.Y]), this.Ht = sO) : (this.Ut = new VO([this.tt, this.Y]), this.Ht = JO), this._instance.register_for_session({
+              [pO]: pp.triggerMatchType
+            }), this.Y.onConfig(pp), this.tt.onConfig(pp), this.et.onConfig(pp, ((pp, op) => {
               this.qt("linked_flag_matched", {
-                flag: xx,
-                variant: Ex
+                flag: pp,
+                variant: op
               }), this.Bt()
             }))
           }
-          getStatus(xx) {
+          getStatus(pp) {
             return this.Ht({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: xx.isSampled,
-              rrwebError: xx.rrwebError,
-              urlTriggerMatching: xx.urlTriggerMatching,
-              eventTriggerMatching: xx.eventTriggerMatching,
-              linkedFlagMatching: xx.linkedFlagMatching,
-              sessionId: xx.sessionId
+              isSampled: pp.isSampled,
+              rrwebError: pp.rrwebError,
+              urlTriggerMatching: pp.urlTriggerMatching,
+              eventTriggerMatching: pp.eventTriggerMatching,
+              linkedFlagMatching: pp.linkedFlagMatching,
+              sessionId: pp.sessionId
             })
           }
-          getMinimumDuration(xx) {
-            const Ex = this._instance.get_property("$session_recording_remote_config"),
-              Hx = null == Ex ? void 0 : Ex.minimumDurationMilliseconds;
-            return jr(Hx) ? Hx : null
+          getMinimumDuration(pp) {
+            const op = this._instance.get_property("$session_recording_remote_config"),
+              gp = null == op ? void 0 : op.minimumDurationMilliseconds;
+            return rT(gp) ? gp : null
           }
-          checkUrlTriggers(xx, Ex, Hx, Kx) {
-            this.Y.checkUrlTriggerConditions(Ex, Hx, Kx, xx)
+          checkUrlTriggers(pp, op, gp, Zp) {
+            this.Y.checkUrlTriggerConditions(op, gp, Zp, pp)
           }
-          setupEventTriggerListeners(xx, Ex, Hx) {
-            if (0 !== this.tt.K.length && Zr(this.Wt)) return this.Wt = xx((xx => {
+          setupEventTriggerListeners(pp, op, gp) {
+            if (0 !== this.tt.K.length && UT(this.Wt)) return this.Wt = pp((pp => {
               try {
-                this.tt.checkEventTriggerConditions(xx.event, Hx, Ex)
-              } catch (xx) {
-                Ro.error("Could not activate event trigger", xx)
+                this.tt.checkEventTriggerConditions(pp.event, gp, op)
+              } catch (pp) {
+                FD.error("Could not activate event trigger", pp)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(xx) {
-            var Ex;
-            const Hx = this.zt;
-            var Kx, rx;
-            if (!jr(Hx)) return null === (Kx = this._instance.persistence) || void 0 === Kx || Kx.unregister("$session_is_sampled"), void(null === (rx = this._instance.persistence) || void 0 === rx || rx.unregister("$replay_sample_rate"));
-            const vx = this._instance.get_property(kv),
-              Bx = this._instance.get_property("$replay_sample_rate"),
-              ox = Ao(vx, xx),
-              fx = jr(Bx) && Bx !== Hx,
-              cx = pr(Bx) && vx === xx,
-              Tx = fx || cx || !Yr(ox),
-              px = Tx ? jo(xx, Hx) : ox;
-            Tx && (px ? this.qt("sampled") : Ro.warn(`Sample rate (${Hx}) has determined that this sessionId (${xx}) will not be sent to the server.`)), null === (Ex = this._instance.persistence) || void 0 === Ex || Ex.register({
-              $session_is_sampled: to(xx, px),
-              $replay_sample_rate: Pr(Bx) && vx === xx ? null : Hx
+          makeSamplingDecisions(pp) {
+            var op;
+            const gp = this.zt;
+            var Zp, Tp;
+            if (!rT(gp)) return null === (Zp = this._instance.persistence) || void 0 === Zp || Zp.unregister("$session_is_sampled"), void(null === (Tp = this._instance.persistence) || void 0 === Tp || Tp.unregister("$replay_sample_rate"));
+            const zp = this._instance.get_property(Yz),
+              Op = this._instance.get_property("$replay_sample_rate"),
+              Dp = yD(zp, pp),
+              ap = rT(Op) && Op !== gp,
+              Bp = qT(Op) && zp === pp,
+              Ip = ap || Bp || !dT(Dp),
+              lp = Ip ? rD(pp, gp) : Dp;
+            Ip && (lp ? this.qt("sampled") : FD.warn(`Sample rate (${gp}) has determined that this sessionId (${pp}) will not be sent to the server.`)), null === (op = this._instance.persistence) || void 0 === op || op.register({
+              $session_is_sampled: AD(pp, lp),
+              $replay_sample_rate: iT(Op) && zp === pp ? null : gp
             })
           }
-          ensureSamplingDecision(xx) {
-            if (!jr(this.zt)) return;
-            const Ex = this._instance.get_property(kv);
-            Yr(Ao(Ex, xx)) || this.makeSamplingDecisions(xx)
+          ensureSamplingDecision(pp) {
+            if (!rT(this.zt)) return;
+            const op = this._instance.get_property(Yz);
+            dT(yD(op, pp)) || this.makeSamplingDecisions(pp)
           }
           onFlushComplete() {}
           clearConditionalRecordingPersistence() {
-            var xx, Ex, Hx, Kx, rx;
-            null === (xx = this._instance.persistence) || void 0 === xx || xx.unregister("$session_recording_event_trigger_activated_session"), null === (Ex = this._instance.persistence) || void 0 === Ex || Ex.unregister("$session_recording_url_trigger_activated_session"), null === (Hx = this._instance.persistence) || void 0 === Hx || Hx.unregister("$session_is_sampled"), null === (Kx = this._instance.persistence) || void 0 === Kx || Kx.unregister("$replay_sample_rate"), null === (rx = this._instance.persistence) || void 0 === rx || rx.unregister("$session_past_minimum_duration")
+            var pp, op, gp, Zp, Tp;
+            null === (pp = this._instance.persistence) || void 0 === pp || pp.unregister("$session_recording_event_trigger_activated_session"), null === (op = this._instance.persistence) || void 0 === op || op.unregister("$session_recording_url_trigger_activated_session"), null === (gp = this._instance.persistence) || void 0 === gp || gp.unregister("$session_is_sampled"), null === (Zp = this._instance.persistence) || void 0 === Zp || Zp.unregister("$replay_sample_rate"), null === (Tp = this._instance.persistence) || void 0 === Tp || Tp.unregister("$session_past_minimum_duration")
           }
-          updateActiveTriggers(xx) {}
-          hasPendingTriggers(xx) {
-            var Ex;
-            return (null === (Ex = this.Ut) || void 0 === Ex ? void 0 : Ex.triggerStatus(xx)) === TB
+          updateActiveTriggers(pp) {}
+          hasPendingTriggers(pp) {
+            var op;
+            return (null === (op = this.Ut) || void 0 === op ? void 0 : op.triggerStatus(pp)) === jO
           }
-          getPendingTriggerConditions(xx) {
+          getPendingTriggerConditions(pp) {
             return [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(xx)
+              status: this.Y.triggerStatusNoSideEffects(pp)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(xx)
+              status: this.tt.triggerStatusNoSideEffects(pp)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((xx => {
+            }].filter((pp => {
               let {
-                status: Ex
-              } = xx;
-              return Ex === TB
-            })).map((xx => {
+                status: op
+              } = pp;
+              return op === jO
+            })).map((pp => {
               let {
-                label: Ex
-              } = xx;
-              return Ex
+                label: op
+              } = pp;
+              return op
             }))
           }
           stop() {
-            var xx;
-            null === (xx = this.Wt) || void 0 === xx || xx.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
+            var pp;
+            null === (pp = this.Wt) || void 0 === pp || pp.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
           }
         },
-        Qo = class {
-          constructor(xx, Ex, Hx, Kx, rx) {
-            this._instance = xx, this.Y = Ex, this.qt = Hx, this.Vt = Kx, this.Bt = rx, this.Gt = [], this.Qt = new Map, this.Zt = !1
+        JD = class {
+          constructor(pp, op, gp, Zp, Tp) {
+            this._instance = pp, this.Y = op, this.qt = gp, this.Vt = Zp, this.Bt = Tp, this.Gt = [], this.Qt = new Map, this.Zt = !1
           }
-          onRemoteConfig(xx) {
-            xx.triggerGroups && 0 !== xx.triggerGroups.length ? (this.Jt(xx.triggerGroups), this._instance.register_for_session({
-              [Nv]: "v2_trigger_groups",
-              [Cv]: xx.triggerGroups.length
-            }), this.Y.onConfig(xx)) : Ro.warn("[V2Strategy] No trigger groups configured")
+          onRemoteConfig(pp) {
+            pp.triggerGroups && 0 !== pp.triggerGroups.length ? (this.Jt(pp.triggerGroups), this._instance.register_for_session({
+              [pO]: "v2_trigger_groups",
+              [oO]: pp.triggerGroups.length
+            }), this.Y.onConfig(pp)) : FD.warn("[V2Strategy] No trigger groups configured")
           }
-          getStatus(xx) {
-            return function(xx) {
-              if (xx.rrwebError) return fB;
-              if (!xx.receivedFlags) return BB;
-              if (!xx.isRecordingEnabled) return KB;
-              if (xx.urlTriggerMatching.urlBlocked) return oB;
-              const Ex = xx.triggerGroupMatchers,
-                Hx = xx.triggerGroupSamplingResults;
-              if (0 === Ex.length) return KB;
-              let Kx = !1,
-                rx = !1;
-              for (const vx of Ex) {
-                const Ex = vx.triggerStatus(xx.sessionId);
-                if ("trigger_activated" === Ex) {
-                  const xx = vx.group.id,
-                    Ex = Hx.get(xx);
-                  pr(Ex) ? Fr.warn("[V2 Triggers] Group activated but no sampling decision found", {
-                    groupId: xx
-                  }) : !0 === Ex && (rx = !0)
-                } else "trigger_pending" === Ex && (Kx = !0)
+          getStatus(pp) {
+            return function(pp) {
+              if (pp.rrwebError) return lO;
+              if (!pp.receivedFlags) return BO;
+              if (!pp.isRecordingEnabled) return OO;
+              if (pp.urlTriggerMatching.urlBlocked) return IO;
+              const op = pp.triggerGroupMatchers,
+                gp = pp.triggerGroupSamplingResults;
+              if (0 === op.length) return OO;
+              let Zp = !1,
+                Tp = !1;
+              for (const zp of op) {
+                const op = zp.triggerStatus(pp.sessionId);
+                if ("trigger_activated" === op) {
+                  const pp = zp.group.id,
+                    op = gp.get(pp);
+                  qT(op) ? XT.warn("[V2 Triggers] Group activated but no sampling decision found", {
+                    groupId: pp
+                  }) : !0 === op && (Tp = !0)
+                } else "trigger_pending" === op && (Zp = !0)
               }
-              return rx ? rB : Kx ? BB : KB
+              return Tp ? DO : Zp ? BO : OO
             }({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: xx.isSampled,
-              rrwebError: xx.rrwebError,
-              urlTriggerMatching: xx.urlTriggerMatching,
-              eventTriggerMatching: xx.eventTriggerMatching,
-              linkedFlagMatching: xx.linkedFlagMatching,
-              sessionId: xx.sessionId,
+              isSampled: pp.isSampled,
+              rrwebError: pp.rrwebError,
+              urlTriggerMatching: pp.urlTriggerMatching,
+              eventTriggerMatching: pp.eventTriggerMatching,
+              linkedFlagMatching: pp.linkedFlagMatching,
+              sessionId: pp.sessionId,
               triggerGroupMatchers: this.Gt,
               triggerGroupSamplingResults: this.Qt,
-              minimumDuration: this.getMinimumDuration(xx.sessionId)
+              minimumDuration: this.getMinimumDuration(pp.sessionId)
             })
           }
-          getMinimumDuration(xx) {
-            let Ex = null;
-            for (const Hx of this.Gt)
-              if ("trigger_activated" === Hx.triggerStatus(xx)) {
-                const xx = Hx.group.minDurationMs;
-                jr(xx) && (Pr(Ex) || Ex > xx) && (Ex = xx)
-              } return Ex
+          getMinimumDuration(pp) {
+            let op = null;
+            for (const gp of this.Gt)
+              if ("trigger_activated" === gp.triggerStatus(pp)) {
+                const pp = gp.group.minDurationMs;
+                rT(pp) && (iT(op) || op > pp) && (op = pp)
+              } return op
           }
-          checkUrlTriggers(xx, Ex, Hx, Kx) {
-            this.Y.checkUrlBlocklist(Ex, Hx);
-            for (const rx of this.Gt) rx.checkUrlTriggerConditions(Ex, Hx, (Ex => {
-              this.Kt(rx, void 0) && (rx.activateTrigger(Ex, xx), this.updateActiveTriggers(xx), this.Bt(Ex))
-            }), xx)
+          checkUrlTriggers(pp, op, gp, Zp) {
+            this.Y.checkUrlBlocklist(op, gp);
+            for (const Tp of this.Gt) Tp.checkUrlTriggerConditions(op, gp, (op => {
+              this.Kt(Tp, void 0) && (Tp.activateTrigger(op, pp), this.updateActiveTriggers(pp), this.Bt(op))
+            }), pp)
           }
-          setupEventTriggerListeners(xx, Ex, Hx) {
-            return this.Wt = xx((xx => {
-              var Hx;
-              if (this.Zt) return Ro.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (Hx = this.Wt) || void 0 === Hx || Hx.call(this), void(this.Wt = void 0);
+          setupEventTriggerListeners(pp, op, gp) {
+            return this.Wt = pp((pp => {
+              var gp;
+              if (this.Zt) return FD.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (gp = this.Wt) || void 0 === gp || gp.call(this), void(this.Wt = void 0);
               try {
-                for (const Hx of this.Gt) Hx.checkEventTriggerConditions(xx.event, (Kx => {
-                  if (!this.Kt(Hx, xx.properties)) return;
-                  const rx = (Hx.group.conditions.events || []).filter((Ex => Ex.name === xx.event)),
-                    vx = this._instance.get_property(Jr);
-                  rx.some((Ex => !Ex.properties || 0 === Ex.properties.length || ao(Ex.properties, xx.properties, vx))) && (Hx.activateTrigger(Kx, Ex), this.updateActiveTriggers(Ex), this.Bt(Kx))
-                }), Ex)
-              } catch (xx) {
-                Ro.error("Could not activate event trigger for trigger groups", xx)
+                for (const gp of this.Gt) gp.checkEventTriggerConditions(pp.event, (Zp => {
+                  if (!this.Kt(gp, pp.properties)) return;
+                  const Tp = (gp.group.conditions.events || []).filter((op => op.name === pp.event)),
+                    zp = this._instance.get_property(QT);
+                  Tp.some((op => !op.properties || 0 === op.properties.length || RD(op.properties, pp.properties, zp))) && (gp.activateTrigger(Zp, op), this.updateActiveTriggers(op), this.Bt(Zp))
+                }), op)
+              } catch (pp) {
+                FD.error("Could not activate event trigger for trigger groups", pp)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(xx) {
-            for (const Hx of this.Gt) {
-              var Ex;
-              const Kx = Hx.group,
-                rx = Kx.id,
-                vx = Kx.sampleRate,
-                Bx = "$posthog_sr_group_sampling_" + rx,
-                ox = this._instance.get_property(Bx);
-              let fx = null,
-                cx = !1,
-                Tx = !1,
-                px = !1;
-              if (Tr(ox)) {
-                const Ex = ox.sessionId,
-                  Hx = ox.sampleRate,
-                  Kx = ox.sampled;
-                cx = "string" == typeof Ex && Ex !== xx, Tx = jr(Hx) && Hx !== vx, fx = Ex === xx && jr(Hx) && Hx === vx && Yr(Kx) ? Kx : null
-              } else fx = ox === xx || null, cx = "string" == typeof ox && ox !== xx, px = ox === xx;
-              const hx = cx || Tx || px || !Yr(fx),
-                Px = hx ? jo(xx + rx, vx) : fx;
-              hx && this.Vt("triggerGroupSamplingDecisionMade", {
-                group_id: rx,
-                group_name: Kx.name,
-                sampleRate: vx,
-                isSampled: Px
-              }), this.Qt.set(rx, Px), null === (Ex = this._instance.persistence) || void 0 === Ex || Ex.register({
-                [Bx]: {
-                  sessionId: xx,
-                  sampleRate: vx,
-                  sampled: Px
+          makeSamplingDecisions(pp) {
+            for (const gp of this.Gt) {
+              var op;
+              const Zp = gp.group,
+                Tp = Zp.id,
+                zp = Zp.sampleRate,
+                Op = "$posthog_sr_group_sampling_" + Tp,
+                Dp = this._instance.get_property(Op);
+              let ap = null,
+                Bp = !1,
+                Ip = !1,
+                lp = !1;
+              if (jT(Dp)) {
+                const op = Dp.sessionId,
+                  gp = Dp.sampleRate,
+                  Zp = Dp.sampled;
+                Bp = "string" == typeof op && op !== pp, Ip = rT(gp) && gp !== zp, ap = op === pp && rT(gp) && gp === zp && dT(Zp) ? Zp : null
+              } else ap = Dp === pp || null, Bp = "string" == typeof Dp && Dp !== pp, lp = Dp === pp;
+              const bp = Bp || Ip || lp || !dT(ap),
+                jp = bp ? rD(pp + Tp, zp) : ap;
+              bp && this.Vt("triggerGroupSamplingDecisionMade", {
+                group_id: Tp,
+                group_name: Zp.name,
+                sampleRate: zp,
+                isSampled: jp
+              }), this.Qt.set(Tp, jp), null === (op = this._instance.persistence) || void 0 === op || op.register({
+                [Op]: {
+                  sessionId: pp,
+                  sampleRate: zp,
+                  sampled: jp
                 }
               })
             }
-            this.updateActiveTriggers(xx)
+            this.updateActiveTriggers(pp)
           }
-          ensureSamplingDecision(xx) {}
+          ensureSamplingDecision(pp) {}
           onFlushComplete() {
             this.Zt = !0
           }
           clearConditionalRecordingPersistence() {
-            var xx, Ex, Hx;
-            null === (xx = this._instance.persistence) || void 0 === xx || xx.unregister("$session_is_sampled"), null === (Ex = this._instance.persistence) || void 0 === Ex || Ex.unregister("$replay_sample_rate"), null === (Hx = this._instance.persistence) || void 0 === Hx || Hx.unregister("$session_past_minimum_duration");
-            for (const Bx of this.Gt) {
-              var Kx, rx, vx;
-              const xx = Bx.group.id;
-              null === (Kx = this._instance.persistence) || void 0 === Kx || Kx.unregister("$posthog_sr_group_event_trigger_" + xx), null === (rx = this._instance.persistence) || void 0 === rx || rx.unregister("$posthog_sr_group_url_trigger_" + xx), null === (vx = this._instance.persistence) || void 0 === vx || vx.unregister("$posthog_sr_group_sampling_" + xx)
+            var pp, op, gp;
+            null === (pp = this._instance.persistence) || void 0 === pp || pp.unregister("$session_is_sampled"), null === (op = this._instance.persistence) || void 0 === op || op.unregister("$replay_sample_rate"), null === (gp = this._instance.persistence) || void 0 === gp || gp.unregister("$session_past_minimum_duration");
+            for (const Op of this.Gt) {
+              var Zp, Tp, zp;
+              const pp = Op.group.id;
+              null === (Zp = this._instance.persistence) || void 0 === Zp || Zp.unregister("$posthog_sr_group_event_trigger_" + pp), null === (Tp = this._instance.persistence) || void 0 === Tp || Tp.unregister("$posthog_sr_group_url_trigger_" + pp), null === (zp = this._instance.persistence) || void 0 === zp || zp.unregister("$posthog_sr_group_sampling_" + pp)
             }
           }
-          updateActiveTriggers(xx) {
-            const Ex = [];
-            for (const Hx of this.Gt) {
-              const Kx = Hx.group,
-                rx = Kx.id,
-                vx = "trigger_activated" === Hx.triggerStatus(xx),
-                Bx = !0 === this.Qt.get(rx);
-              vx && Ex.push({
-                id: rx,
-                name: Kx.name,
+          updateActiveTriggers(pp) {
+            const op = [];
+            for (const gp of this.Gt) {
+              const Zp = gp.group,
+                Tp = Zp.id,
+                zp = "trigger_activated" === gp.triggerStatus(pp),
+                Op = !0 === this.Qt.get(Tp);
+              zp && op.push({
+                id: Tp,
+                name: Zp.name,
                 matched: !0,
-                sampled: Bx
+                sampled: Op
               })
             }
             this._instance.register_for_session({
-              [iv]: Ex
+              [Kz]: op
             })
           }
-          hasPendingTriggers(xx) {
-            for (const Ex of this.Gt)
-              if ("trigger_pending" === Ex.triggerStatus(xx)) return !0;
+          hasPendingTriggers(pp) {
+            for (const op of this.Gt)
+              if ("trigger_pending" === op.triggerStatus(pp)) return !0;
             return !1
           }
-          getPendingTriggerConditions(xx) {
-            return this.Gt.flatMap((Ex => "trigger_pending" !== Ex.triggerStatusNoSideEffects(xx) ? [] : Ex.getPendingTriggerConditions(xx).map((xx => `trigger group "${Ex.group.name}": ${xx}`))))
+          getPendingTriggerConditions(pp) {
+            return this.Gt.flatMap((op => "trigger_pending" !== op.triggerStatusNoSideEffects(pp) ? [] : op.getPendingTriggerConditions(pp).map((pp => `trigger group "${op.group.name}": ${pp}`))))
           }
           stop() {
-            var xx;
-            null === (xx = this.Wt) || void 0 === xx || xx.call(this), this.Wt = void 0, this.Gt.forEach((xx => xx.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
+            var pp;
+            null === (pp = this.Wt) || void 0 === pp || pp.call(this), this.Wt = void 0, this.Gt.forEach((pp => pp.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
           }
-          Kt(xx, Ex) {
-            const Hx = xx.group.conditions.properties;
-            return !Hx || 0 === Hx.length || ao(Hx, Ex, this._instance.get_property(Jr))
+          Kt(pp, op) {
+            const gp = pp.group.conditions.properties;
+            return !gp || 0 === gp.length || RD(gp, op, this._instance.get_property(QT))
           }
-          Jt(xx) {
-            this.Gt.forEach((xx => xx.stop())), this.Gt = [], this.Qt.clear();
-            for (const Ex of xx) {
-              const xx = new tB(this._instance, Ex, ((xx, Hx) => {
+          Jt(pp) {
+            this.Gt.forEach((pp => pp.stop())), this.Gt = [], this.Qt.clear();
+            for (const op of pp) {
+              const pp = new yO(this._instance, op, ((pp, gp) => {
                 this.qt("linked_flag_matched", {
-                  flag: xx,
-                  variant: Hx,
-                  group_id: Ex.id,
-                  group_name: Ex.name
+                  flag: pp,
+                  variant: gp,
+                  group_id: op.id,
+                  group_name: op.name
                 }), this.Bt()
               }));
-              this.Gt.push(xx)
+              this.Gt.push(pp)
             }
           }
         };
-      const no = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
-        wo = 1e5,
-        Do = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
-        Fo = [],
-        Xo = () => !1,
-        qo = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
-        go = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
-        Vo = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
-        Io = "Accommodation AdministrativeArea Country Place State".split(" "),
-        yo = {
+      const LD = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
+        kD = 1e5,
+        MD = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
+        nD = [],
+        XD = () => !1,
+        mD = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
+        WD = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
+        cD = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
+        GD = "Accommodation AdministrativeArea Country Place State".split(" "),
+        wD = {
           AggregateOffer: {
             offers: ["Offer"]
           },
@@ -7177,8 +7177,8 @@ export const modules = {
             educationalUse: !0,
             interactivityType: !0,
             aggregateRating: ["AggregateRating"],
-            potentialAction: go,
-            publisher: Vo
+            potentialAction: WD,
+            publisher: cD
           },
           Event: {
             startDate: !0,
@@ -7191,10 +7191,10 @@ export const modules = {
             itemListElement: ["ListItem"]
           },
           ListItem: {
-            item: Fo
+            item: nD
           },
           Offer: {
-            seller: Vo
+            seller: cD
           },
           Organization: {
             name: !0,
@@ -7228,7 +7228,7 @@ export const modules = {
             productionDate: !0,
             releaseDate: !0,
             brand: ["Brand", "Organization"],
-            manufacturer: Vo,
+            manufacturer: cD,
             offers: ["Offer", "AggregateOffer"],
             aggregateRating: ["AggregateRating"]
           },
@@ -7236,416 +7236,416 @@ export const modules = {
             name: !0,
             serviceType: !0,
             category: !0,
-            provider: Vo,
-            areaServed: Io,
+            provider: cD,
+            areaServed: GD,
             offers: ["AggregateOffer", "Offer"],
             aggregateRating: ["AggregateRating"]
           },
           OfferCatalog: {
             name: !0,
-            itemListElement: Fo
+            itemListElement: nD
           }
         },
-        Uo = [
-          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), yo.CreativeWork],
-          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), yo.Event],
-          [Vo, yo.Organization],
-          [Io, yo.Place],
-          ["Car IndividualProduct ProductGroup ProductModel".split(" "), yo.Product]
+        PD = [
+          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), wD.CreativeWork],
+          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), wD.Event],
+          [cD, wD.Organization],
+          [GD, wD.Place],
+          ["Car IndividualProduct ProductGroup ProductModel".split(" "), wD.Product]
         ];
 
-      function ko(xx, Ex) {
-        return Br.call(xx, Ex) ? xx[Ex] : void 0
+      function HD(pp, op) {
+        return BT.call(pp, op) ? pp[op] : void 0
       }
 
-      function Mo(xx) {
-        const Ex = typeof xx;
-        return Pr(xx) || "string" === Ex || "number" === Ex || "boolean" === Ex
+      function uD(pp) {
+        const op = typeof pp;
+        return iT(pp) || "string" === op || "number" === op || "boolean" === op
       }
 
-      function Jo(xx, Ex) {
-        return Ex && function(xx) {
-          return hr(xx) && /^(https?:\/\/|\/|\.\.?\/)/i.test(xx.trim())
-        }(xx) ? Ex(xx.trim()) || void 0 : xx
+      function YD(pp, op) {
+        return op && function(pp) {
+          return CT(pp) && /^(https?:\/\/|\/|\.\.?\/)/i.test(pp.trim())
+        }(pp) ? op(pp.trim()) || void 0 : pp
       }
 
-      function eo(xx, Ex) {
-        return fr(xx) && xx.every(Mo) ? xx.map((xx => Jo(xx, Ex))).filter((xx => !pr(xx))) : Mo(xx) ? Jo(xx, Ex) : void 0
+      function xD(pp, op) {
+        return lT(pp) && pp.every(uD) ? pp.map((pp => YD(pp, op))).filter((pp => !qT(pp))) : uD(pp) ? YD(pp, op) : void 0
       }
 
-      function mo(xx, Ex) {
-        if ("string" != typeof xx) return;
-        const Hx = xx.trim(),
-          Kx = Hx.indexOf("#"),
-          rx = 0 > Kx ? Hx : Hx.slice(Kx + 1);
-        if (rx && !(0 > Kx && (/^[a-z][a-z\d+.-]*:/i.test(Hx) || Hx.includes("/") || Hx.includes("?")))) try {
-          return Ex(rx) ? rx : void 0
-        } catch (xx) {
+      function QD(pp, op) {
+        if ("string" != typeof pp) return;
+        const gp = pp.trim(),
+          Zp = gp.indexOf("#"),
+          Tp = 0 > Zp ? gp : gp.slice(Zp + 1);
+        if (Tp && !(0 > Zp && (/^[a-z][a-z\d+.-]*:/i.test(gp) || gp.includes("/") || gp.includes("?")))) try {
+          return op(Tp) ? Tp : void 0
+        } catch (pp) {
           return
         }
       }
 
-      function Lo(xx) {
-        if (Br.call(yo, xx)) return yo[xx];
-        for (const [Ex, Hx] of Uo)
-          if (Ex.includes(xx)) return Hx
+      function ED(pp) {
+        if (BT.call(wD, pp)) return wD[pp];
+        for (const [op, gp] of PD)
+          if (op.includes(pp)) return gp
       }
 
-      function Oo(xx, Ex, Hx) {
-        Object.defineProperty(xx, Ex, {
+      function hD(pp, op, gp) {
+        Object.defineProperty(pp, op, {
           configurable: !0,
           enumerable: !0,
-          value: Hx,
+          value: gp,
           writable: !0
         })
       }
 
-      function Wo(xx, Ex, Hx, Kx) {
-        if (fr(xx)) {
-          const rx = xx.map((xx => Wo(xx, Ex, Hx, Kx))).filter((xx => !pr(xx)));
-          return rx.length ? rx : void 0
+      function tD(pp, op, gp, Zp) {
+        if (lT(pp)) {
+          const Tp = pp.map((pp => tD(pp, op, gp, Zp))).filter((pp => !qT(pp)));
+          return Tp.length ? Tp : void 0
         }
-        return io(xx, Ex, Hx, Kx) || void 0
+        return eD(pp, op, gp, Zp) || void 0
       }
 
-      function io(xx, Ex, Hx, Kx) {
-        if (!Tr(xx) || ! function(xx) {
-            return xx.remainingNodes ? (xx.remainingNodes--, !0) : (xx.exceeded = !0, !1)
-          }(Hx)) return null;
-        const rx = ko(xx, "@type"),
-          vx = function(xx) {
-            const Ex = new Set,
-              Hx = "string" == typeof xx ? [xx] : fr(xx) ? xx : [],
-              Kx = [];
-            for (const rx of Hx) {
-              if ("string" != typeof rx) continue;
-              const xx = rx.replace(/^https?:\/\/schema\.org\//, "");
-              if (100 >= xx.length && Do.test(xx) && !Ex.has(xx) && (Ex.add(xx), Kx.push(xx), 20 === Kx.length)) break
+      function eD(pp, op, gp, Zp) {
+        if (!jT(pp) || ! function(pp) {
+            return pp.remainingNodes ? (pp.remainingNodes--, !0) : (pp.exceeded = !0, !1)
+          }(gp)) return null;
+        const Tp = HD(pp, "@type"),
+          zp = function(pp) {
+            const op = new Set,
+              gp = "string" == typeof pp ? [pp] : lT(pp) ? pp : [],
+              Zp = [];
+            for (const Tp of gp) {
+              if ("string" != typeof Tp) continue;
+              const pp = Tp.replace(/^https?:\/\/schema\.org\//, "");
+              if (100 >= pp.length && MD.test(pp) && !op.has(pp) && (op.add(pp), Zp.push(pp), 20 === Zp.length)) break
             }
-            return Kx
-          }(rx),
-          Bx = vx.filter((xx => !!Lo(xx) && (!Kx || !Kx.length || Kx.includes(xx)))),
-          ox = {};
-        for (const cx of qo) {
-          const Kx = "@type" === cx ? vx.length ? "string" == typeof rx ? vx[0] : vx : void 0 : "@id" === cx ? mo(ko(xx, cx), Ex) : eo(ko(xx, cx), Hx.maskUrl);
-          pr(Kx) || Oo(ox, cx, Kx)
+            return Zp
+          }(Tp),
+          Op = zp.filter((pp => !!ED(pp) && (!Zp || !Zp.length || Zp.includes(pp)))),
+          Dp = {};
+        for (const Bp of mD) {
+          const Zp = "@type" === Bp ? zp.length ? "string" == typeof Tp ? zp[0] : zp : void 0 : "@id" === Bp ? QD(HD(pp, Bp), op) : xD(HD(pp, Bp), gp.maskUrl);
+          qT(Zp) || hD(Dp, Bp, Zp)
         }
-        for (const cx of Bx) {
-          const Kx = Lo(cx);
-          for (const rx of Object.keys(Kx)) {
-            const vx = ko(xx, rx),
-              Bx = Kx[rx];
-            if (!0 === Bx) {
-              const xx = eo(vx, Hx.maskUrl);
-              pr(xx) || Oo(ox, rx, xx)
+        for (const Bp of Op) {
+          const Zp = ED(Bp);
+          for (const Tp of Object.keys(Zp)) {
+            const zp = HD(pp, Tp),
+              Op = Zp[Tp];
+            if (!0 === Op) {
+              const pp = xD(zp, gp.maskUrl);
+              qT(pp) || hD(Dp, Tp, pp)
             } else {
-              const xx = Wo(vx, Ex, Hx, Bx);
-              pr(xx) || Oo(ox, rx, xx)
+              const pp = tD(zp, op, gp, Op);
+              qT(pp) || hD(Dp, Tp, pp)
             }
           }
         }
-        const fx = Wo(ko(xx, "@graph"), Ex, Hx);
-        return pr(fx) || Oo(ox, "@graph", fx), Object.keys(ox).length ? ox : null
+        const ap = tD(HD(pp, "@graph"), op, gp);
+        return qT(ap) || hD(Dp, "@graph", ap), Object.keys(Dp).length ? Dp : null
       }
 
-      function zo(xx, Ex, Hx) {
-        if (!Tr(xx)) return null;
-        const rx = ko(xx, "@context");
-        if ("string" != typeof rx || !/^https?:\/\/schema\.org\/?$/.test(rx)) return null;
-        const vx = io(xx, Ex, Hx);
-        return vx ? Kx({
+      function fD(pp, op, gp) {
+        if (!jT(pp)) return null;
+        const Tp = HD(pp, "@context");
+        if ("string" != typeof Tp || !/^https?:\/\/schema\.org\/?$/.test(Tp)) return null;
+        const zp = eD(pp, op, gp);
+        return zp ? Zp({
           "@context": "https://schema.org"
-        }, vx) : null
+        }, zp) : null
       }
 
-      function No(xx) {
-        var Ex;
-        return "SCRIPT" === xx.nodeName && "application/ld+json" === (null === (Ex = xx.getAttribute("type")) || void 0 === Ex ? void 0 : Ex.trim().toLowerCase())
+      function KD(pp) {
+        var op;
+        return "SCRIPT" === pp.nodeName && "application/ld+json" === (null === (op = pp.getAttribute("type")) || void 0 === op ? void 0 : op.trim().toLowerCase())
       }
 
-      function Co(xx, Ex, Hx) {
-        if ("string" == typeof Ex ? xx.classList.contains(Ex) : Ex && Array.from(xx.classList).some((xx => (Ex.lastIndex = 0, Ex.test(xx))))) return !0;
+      function ND(pp, op, gp) {
+        if ("string" == typeof op ? pp.classList.contains(op) : op && Array.from(pp.classList).some((pp => (op.lastIndex = 0, op.test(pp))))) return !0;
         try {
-          return !!Hx && xx.matches(Hx)
-        } catch (xx) {
+          return !!gp && pp.matches(gp)
+        } catch (pp) {
           return !1
         }
       }
 
-      function so(xx, Ex, Hx) {
-        for (let Kx = xx; Kx;) {
-          if (Co(Kx, Ex, Hx)) return !0;
-          const xx = Kx.parentNode;
-          Kx = Kx.parentElement || (xx && xx.nodeType === xx.DOCUMENT_FRAGMENT_NODE ? xx.host : null)
+      function pa(pp, op, gp) {
+        for (let Zp = pp; Zp;) {
+          if (ND(Zp, op, gp)) return !0;
+          const pp = Zp.parentNode;
+          Zp = Zp.parentElement || (pp && pp.nodeType === pp.DOCUMENT_FRAGMENT_NODE ? pp.host : null)
         }
         return !1
       }
 
-      function xf(xx) {
-        return No(xx) ? [xx] : xx.nodeType !== xx.ELEMENT_NODE ? [] : Array.from(xx.querySelectorAll("script")).filter(No)
+      function oa(pp) {
+        return KD(pp) ? [pp] : pp.nodeType !== pp.ELEMENT_NODE ? [] : Array.from(pp.querySelectorAll("script")).filter(KD)
       }
 
-      function Ef(xx) {
-        return Tr(xx) ? xx.network_timing : xx
+      function ga(pp) {
+        return jT(pp) ? pp.network_timing : pp
       }
-      const Hf = Xr("[SessionRecording]"),
-        Kf = [1, 2, 3, 4, 5, 6, 7, 12],
-        rf = xx => ({
-          rrwebMethod: xx,
+      const Za = mT("[SessionRecording]"),
+        Ta = [1, 2, 3, 4, 5, 6, 7, 12],
+        za = pp => ({
+          rrwebMethod: pp,
           enqueuedAt: Date.now(),
           attempt: 1
         });
 
-      function vf() {
-        var xx;
-        return null == rr || null === (xx = rr.__PosthogExtensions__) || void 0 === xx ? void 0 : xx.rrweb
+      function Oa() {
+        var pp;
+        return null == DT || null === (pp = DT.__PosthogExtensions__) || void 0 === pp ? void 0 : pp.rrweb
       }
 
-      function Bf() {
-        var xx;
-        return null === (xx = vf()) || void 0 === xx ? void 0 : xx.record
+      function Da() {
+        var pp;
+        return null === (pp = Oa()) || void 0 === pp ? void 0 : pp.record
       }
 
-      function of(xx) {
+      function aa(pp) {
         try {
-          return JSON.stringify(xx)
-        } catch (Ex) {
-          if (Ex instanceof RangeError) throw Ex;
-          return JSON.stringify(xx, QB())
+          return JSON.stringify(pp)
+        } catch (op) {
+          if (op instanceof RangeError) throw op;
+          return JSON.stringify(pp, LO())
         }
       }
 
-      function ff(xx) {
-        return co(function(xx, Ex) {
-          void 0 === Ex && (Ex = {});
-          var Hx = function() {
-              var xx = 4294967295;
+      function Ba(pp) {
+        return bD(function(pp, op) {
+          void 0 === op && (op = {});
+          var gp = function() {
+              var pp = 4294967295;
               return {
-                p(Ex) {
-                  for (var Hx = xx, Kx = 0; Ex.length > Kx; ++Kx) Hx = oo[255 & Hx ^ Ex[Kx]] ^ Hx >>> 8;
-                  xx = Hx
+                p(op) {
+                  for (var gp = pp, Zp = 0; op.length > Zp; ++Zp) gp = ID[255 & gp ^ op[Zp]] ^ gp >>> 8;
+                  pp = gp
                 },
-                d: () => 4294967295 ^ xx
+                d: () => 4294967295 ^ pp
               }
             }(),
-            Kx = xx.length;
-          Hx.p(xx);
-          var rx, vx, Bx, ox, fx = (ox = 10 + ((rx = Ex).filename && rx.filename.length + 1 || 0), function(xx, Ex, Hx, Kx, rx, vx) {
-              var Bx = xx.length,
-                ox = new FB(Kx + Bx + 5 * (1 + Math.floor(Bx / 7e3)) + 8),
-                fx = ox.subarray(Kx, ox.length - 8),
-                cx = 0;
-              if (!Ex || 8 > Bx)
-                for (var Tx = 0; Bx >= Tx; Tx += 65535) {
-                  var px = Tx + 65535;
-                  Bx > px ? cx = ro(fx, cx, xx.subarray(Tx, px)) : (fx[Tx] = vx, cx = ro(fx, cx, xx.subarray(Tx, Bx)))
+            Zp = pp.length;
+          gp.p(pp);
+          var Tp, zp, Op, Dp, ap = (Dp = 10 + ((Tp = op).filename && Tp.filename.length + 1 || 0), function(pp, op, gp, Zp, Tp, zp) {
+              var Op = pp.length,
+                Dp = new XO(Zp + Op + 5 * (1 + Math.floor(Op / 7e3)) + 8),
+                ap = Dp.subarray(Zp, Dp.length - 8),
+                Bp = 0;
+              if (!op || 8 > Op)
+                for (var Ip = 0; Op >= Ip; Ip += 65535) {
+                  var lp = Ip + 65535;
+                  Op > lp ? Bp = DD(ap, Bp, pp.subarray(Ip, lp)) : (ap[Ip] = zp, Bp = DD(ap, Bp, pp.subarray(Ip, Op)))
                 } else {
-                  for (var hx = Bo[Ex - 1], Px = hx >>> 13, Zx = 8191 & hx, jx = (1 << Hx) - 1, Yx = new XB(32768), Sx = new XB(jx + 1), dx = Math.ceil(Hx / 3), Gx = 2 * dx, ux = function(Ex) {
-                      return (xx[Ex] ^ xx[Ex + 1] << dx ^ xx[Ex + 2] << Gx) & jx
-                    }, ax = new qB(25e3), Rx = new XB(288), tx = new XB(32), Ax = 0, bx = 0, Qx = (Tx = 0, 0), nx = 0, wx = 0; Bx > Tx; ++Tx) {
-                    var Dx = ux(Tx),
-                      Fx = 32767 & Tx,
-                      Xx = Sx[Dx];
-                    if (Yx[Fx] = Xx, Sx[Dx] = Fx, Tx >= nx) {
-                      var qx = Bx - Tx;
-                      if ((Ax > 7e3 || Qx > 24576) && qx > 423) {
-                        cx = vo(xx, fx, 0, ax, Rx, tx, bx, Qx, wx, Tx - wx, cx), Qx = Ax = bx = 0, wx = Tx;
-                        for (var gx = 0; 286 > gx; ++gx) Rx[gx] = 0;
-                        for (gx = 0; 30 > gx; ++gx) tx[gx] = 0
+                  for (var bp = BD[op - 1], jp = bp >>> 13, qp = 8191 & bp, Cp = (1 << gp) - 1, ip = new mO(32768), Up = new mO(Cp + 1), rp = Math.ceil(gp / 3), dp = 2 * rp, Vp = function(op) {
+                      return (pp[op] ^ pp[op + 1] << rp ^ pp[op + 2] << dp) & Cp
+                    }, vp = new WO(25e3), Sp = new mO(288), Rp = new mO(32), Fp = 0, Ap = 0, yp = (Ip = 0, 0), sp = 0, Jp = 0; Op > Ip; ++Ip) {
+                    var Lp = Vp(Ip),
+                      kp = 32767 & Ip,
+                      Mp = Up[Lp];
+                    if (ip[kp] = Mp, Up[Lp] = kp, Ip >= sp) {
+                      var np = Op - Ip;
+                      if ((Fp > 7e3 || yp > 24576) && np > 423) {
+                        Bp = aD(pp, ap, 0, vp, Sp, Rp, Ap, yp, Jp, Ip - Jp, Bp), yp = Fp = Ap = 0, Jp = Ip;
+                        for (var Xp = 0; 286 > Xp; ++Xp) Sp[Xp] = 0;
+                        for (Xp = 0; 30 > Xp; ++Xp) Rp[Xp] = 0
                       }
-                      var Vx = 2,
-                        Ix = 0,
-                        lx = Zx,
-                        yx = Fx - Xx & 32767;
-                      if (qx > 2 && Dx == ux(Tx - yx))
-                        for (var Ux = Math.min(Px, qx) - 1, kx = Math.min(32767, Tx), Mx = Math.min(258, qx); kx >= yx && --lx && Fx != Xx;) {
-                          if (xx[Tx + Vx] == xx[Tx + Vx - yx]) {
-                            for (var Jx = 0; Mx > Jx && xx[Tx + Jx] == xx[Tx + Jx - yx]; ++Jx);
-                            if (Jx > Vx) {
-                              if (Vx = Jx, Ix = yx, Jx > Ux) break;
-                              var ex = Math.min(yx, Jx - 2),
-                                mx = 0;
-                              for (gx = 0; ex > gx; ++gx) {
-                                var Lx = Tx - yx + gx + 32768 & 32767,
-                                  Ox = Lx - Yx[Lx] + 32768 & 32767;
-                                Ox > mx && (mx = Ox, Xx = Lx)
+                      var mp = 2,
+                        Wp = 0,
+                        cp = qp,
+                        Gp = kp - Mp & 32767;
+                      if (np > 2 && Lp == Vp(Ip - Gp))
+                        for (var wp = Math.min(jp, np) - 1, Pp = Math.min(32767, Ip), Hp = Math.min(258, np); Pp >= Gp && --cp && kp != Mp;) {
+                          if (pp[Ip + mp] == pp[Ip + mp - Gp]) {
+                            for (var Yp = 0; Hp > Yp && pp[Ip + Yp] == pp[Ip + Yp - Gp]; ++Yp);
+                            if (Yp > mp) {
+                              if (mp = Yp, Wp = Gp, Yp > wp) break;
+                              var xp = Math.min(Gp, Yp - 2),
+                                Qp = 0;
+                              for (Xp = 0; xp > Xp; ++Xp) {
+                                var Ep = Ip - Gp + Xp + 32768 & 32767,
+                                  hp = Ep - ip[Ep] + 32768 & 32767;
+                                hp > Qp && (Qp = hp, Mp = Ep)
                               }
                             }
                           }
-                          yx += (Fx = Xx) - (Xx = Yx[Fx]) + 32768 & 32767
+                          Gp += (kp = Mp) - (Mp = ip[kp]) + 32768 & 32767
                         }
-                      if (Ix) {
-                        ax[Qx++] = 268435456 | UB[Vx] << 18 | kB[Ix];
-                        var Wx = 31 & UB[Vx],
-                          ix = 31 & kB[Ix];
-                        bx += gB[Wx] + VB[ix], ++Rx[257 + Wx], ++tx[ix], nx = Tx + Vx, ++Ax
-                      } else ax[Qx++] = xx[Tx], ++Rx[xx[Tx]]
+                      if (Wp) {
+                        vp[yp++] = 268435456 | uO[mp] << 18 | YO[Wp];
+                        var tp = 31 & uO[mp],
+                          ep = 31 & YO[Wp];
+                        Ap += cO[tp] + GO[ep], ++Sp[257 + tp], ++Rp[ep], sp = Ip + mp, ++Fp
+                      } else vp[yp++] = pp[Ip], ++Sp[pp[Ip]]
                     }
                   }
-                  cx = vo(xx, fx, vx, ax, Rx, tx, bx, Qx, wx, Tx - wx, cx)
+                  Bp = aD(pp, ap, zp, vp, Sp, Rp, Ap, yp, Jp, Ip - Jp, Bp)
                 }
-              return NB(ox, 0, Kx + zB(cx) + 8)
-            }(vx = xx, null == (Bx = Ex).level ? 6 : Bx.level, null == Bx.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(vx.length)))) : 12 + Bx.mem, ox, 0, !0)),
-            cx = fx.length;
-          return function(xx, Ex) {
-            var Hx = Ex.filename;
-            if (xx[0] = 31, xx[1] = 139, xx[2] = 8, xx[8] = 2 > Ex.level ? 4 : 9 == Ex.level ? 2 : 0, xx[9] = 3, 0 != Ex.mtime && fo(xx, 4, Math.floor(new Date(Ex.mtime || Date.now()) / 1e3)), Hx) {
-              xx[3] = 8;
-              for (var Kx = 0; Hx.length >= Kx; ++Kx) xx[Kx + 10] = Hx.charCodeAt(Kx)
+              return pD(Dp, 0, Zp + NO(Bp) + 8)
+            }(zp = pp, null == (Op = op).level ? 6 : Op.level, null == Op.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(zp.length)))) : 12 + Op.mem, Dp, 0, !0)),
+            Bp = ap.length;
+          return function(pp, op) {
+            var gp = op.filename;
+            if (pp[0] = 31, pp[1] = 139, pp[2] = 8, pp[8] = 2 > op.level ? 4 : 9 == op.level ? 2 : 0, pp[9] = 3, 0 != op.mtime && lD(pp, 4, Math.floor(new Date(op.mtime || Date.now()) / 1e3)), gp) {
+              pp[3] = 8;
+              for (var Zp = 0; gp.length >= Zp; ++Zp) pp[Zp + 10] = gp.charCodeAt(Zp)
             }
-          }(fx, Ex), fo(fx, cx - 8, Hx.d()), fo(fx, cx - 4, Kx), fx
-        }(function(xx) {
-          var Ex = xx.length;
-          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(xx);
-          for (var Hx = new FB(xx.length + (xx.length >>> 1)), Kx = 0, rx = function(xx) {
-              Hx[Kx++] = xx
-            }, vx = 0; Ex > vx; ++vx) {
-            if (Kx + 5 > Hx.length) {
-              var Bx = new FB(Kx + 8 + (Ex - vx << 1));
-              Bx.set(Hx), Hx = Bx
+          }(ap, op), lD(ap, Bp - 8, gp.d()), lD(ap, Bp - 4, Zp), ap
+        }(function(pp) {
+          var op = pp.length;
+          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(pp);
+          for (var gp = new XO(pp.length + (pp.length >>> 1)), Zp = 0, Tp = function(pp) {
+              gp[Zp++] = pp
+            }, zp = 0; op > zp; ++zp) {
+            if (Zp + 5 > gp.length) {
+              var Op = new XO(Zp + 8 + (op - zp << 1));
+              Op.set(gp), gp = Op
             }
-            var ox = xx.charCodeAt(vx);
-            128 > ox ? rx(ox) : 2048 > ox ? (rx(192 | ox >>> 6), rx(128 | 63 & ox)) : ox > 55295 && 57344 > ox ? (rx(240 | (ox = 65536 + (1047552 & ox) | 1023 & xx.charCodeAt(++vx)) >>> 18), rx(128 | ox >>> 12 & 63), rx(128 | ox >>> 6 & 63), rx(128 | 63 & ox)) : (rx(224 | ox >>> 12), rx(128 | ox >>> 6 & 63), rx(128 | 63 & ox))
+            var Dp = pp.charCodeAt(zp);
+            128 > Dp ? Tp(Dp) : 2048 > Dp ? (Tp(192 | Dp >>> 6), Tp(128 | 63 & Dp)) : Dp > 55295 && 57344 > Dp ? (Tp(240 | (Dp = 65536 + (1047552 & Dp) | 1023 & pp.charCodeAt(++zp)) >>> 18), Tp(128 | Dp >>> 12 & 63), Tp(128 | Dp >>> 6 & 63), Tp(128 | 63 & Dp)) : (Tp(224 | Dp >>> 12), Tp(128 | Dp >>> 6 & 63), Tp(128 | 63 & Dp))
           }
-          return NB(Hx, 0, Kx)
-        }(of(xx))), !0)
+          return pD(gp, 0, Zp)
+        }(aa(pp))), !0)
       }
 
-      function Tf(xx) {
-        return pf.apply(this, arguments)
+      function Ia(pp) {
+        return la.apply(this, arguments)
       }
 
-      function pf() {
-        return pf = vx((function*(xx) {
-          const Ex = yield function(xx) {
-            return Qr.apply(this, arguments)
-          }(of(xx), Po.DEBUG, {
+      function la() {
+        return la = zp((function*(pp) {
+          const op = yield function(pp) {
+            return LT.apply(this, arguments)
+          }(aa(pp), iD.DEBUG, {
             rethrow: !0
           });
-          return co(new Uint8Array(yield Ex.arrayBuffer()), !0)
-        })), pf.apply(this, arguments)
+          return bD(new Uint8Array(yield op.arrayBuffer()), !0)
+        })), la.apply(this, arguments)
       }
-      let hf, Pf;
-      const Zf = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
-      let jf = !1;
+      let ba, ja;
+      const qa = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
+      let Ca = !1;
 
-      function Yf(xx) {
-        var Ex;
-        return fr(xx) && 0 === xx.length ? (hf = null !== (Ex = hf) && void 0 !== Ex ? Ex : ff([]), hf) : ff(xx)
-      }
-
-      function Sf(xx) {
-        return df.apply(this, arguments)
+      function ia(pp) {
+        var op;
+        return lT(pp) && 0 === pp.length ? (ba = null !== (op = ba) && void 0 !== op ? op : Ba([]), ba) : Ba(pp)
       }
 
-      function df() {
-        return (df = vx((function*(xx) {
-          var Ex;
-          return fr(xx) && 0 === xx.length ? hf || (Pf = null !== (Ex = Pf) && void 0 !== Ex ? Ex : Tf([]).then((xx => (hf = xx, xx))).catch((xx => {
-            throw hf = void 0, Pf = void 0, xx
-          })), Pf) : Tf(xx)
+      function Ua(pp) {
+        return ra.apply(this, arguments)
+      }
+
+      function ra() {
+        return (ra = zp((function*(pp) {
+          var op;
+          return lT(pp) && 0 === pp.length ? ba || (ja = null !== (op = ja) && void 0 !== op ? op : Ia([]).then((pp => (ba = pp, pp))).catch((pp => {
+            throw ba = void 0, ja = void 0, pp
+          })), ja) : Ia(pp)
         }))).apply(this, arguments)
       }
 
-      function Gf(xx) {
-        return Zf && !jf && function(xx) {
-          return 2 === xx.type || 3 === xx.type && (0 === xx.data.source || 8 === xx.data.source)
-        }(xx)
+      function da(pp) {
+        return qa && !Ca && function(pp) {
+          return 2 === pp.type || 3 === pp.type && (0 === pp.data.source || 8 === pp.data.source)
+        }(pp)
       }
 
-      function uf(xx) {
+      function Va(pp) {
         return {
-          event: xx,
-          size: wB(xx)
+          event: pp,
+          size: MO(pp)
         }
       }
 
-      function af(xx, Ex) {
-        return Kx(Kx({}, xx), {}, {
-          data: Ex,
+      function va(pp, op) {
+        return Zp(Zp({}, pp), {}, {
+          data: op,
           cv: "2024-10"
         })
       }
 
-      function Rf(xx, Ex) {
-        return Kx(Kx({}, xx), {}, {
+      function Sa(pp, op) {
+        return Zp(Zp({}, pp), {}, {
           cv: "2024-10",
-          data: Kx(Kx({}, xx.data), Ex)
+          data: Zp(Zp({}, pp.data), op)
         })
       }
 
-      function tf(xx) {
+      function Ra(pp) {
         try {
-          if (2 === xx.type) return uf(af(xx, ff(xx.data)));
-          if (3 === xx.type && 0 === xx.data.source) return uf(Rf(xx, {
-            texts: Yf(xx.data.texts),
-            attributes: Yf(xx.data.attributes),
-            removes: Yf(xx.data.removes),
-            adds: Yf(xx.data.adds)
+          if (2 === pp.type) return Va(va(pp, Ba(pp.data)));
+          if (3 === pp.type && 0 === pp.data.source) return Va(Sa(pp, {
+            texts: ia(pp.data.texts),
+            attributes: ia(pp.data.attributes),
+            removes: ia(pp.data.removes),
+            adds: ia(pp.data.adds)
           }));
-          if (3 === xx.type && 8 === xx.data.source) return uf(Rf(xx, {
-            adds: xx.data.adds ? ff(xx.data.adds) : void 0,
-            removes: xx.data.removes ? ff(xx.data.removes) : void 0
+          if (3 === pp.type && 8 === pp.data.source) return Va(Sa(pp, {
+            adds: pp.data.adds ? Ba(pp.data.adds) : void 0,
+            removes: pp.data.removes ? Ba(pp.data.removes) : void 0
           }))
-        } catch (xx) {
-          Hf.warn("could not compress event - will use uncompressed event", xx)
+        } catch (pp) {
+          Za.warn("could not compress event - will use uncompressed event", pp)
         }
         return {
-          event: xx,
-          size: nB(xx)
+          event: pp,
+          size: kO(pp)
         }
       }
 
-      function Af() {
-        return (Af = vx((function*(xx) {
+      function Fa() {
+        return (Fa = zp((function*(pp) {
           try {
-            if (2 === xx.type) return uf(af(xx, yield Tf(xx.data)));
-            if (3 === xx.type && 0 === xx.data.source) {
-              const [Ex, Hx, Kx, rx] = yield Promise.all([Sf(xx.data.texts), Sf(xx.data.attributes), Sf(xx.data.removes), Sf(xx.data.adds)]);
-              return uf(Rf(xx, {
-                texts: Ex,
-                attributes: Hx,
-                removes: Kx,
-                adds: rx
+            if (2 === pp.type) return Va(va(pp, yield Ia(pp.data)));
+            if (3 === pp.type && 0 === pp.data.source) {
+              const [op, gp, Zp, Tp] = yield Promise.all([Ua(pp.data.texts), Ua(pp.data.attributes), Ua(pp.data.removes), Ua(pp.data.adds)]);
+              return Va(Sa(pp, {
+                texts: op,
+                attributes: gp,
+                removes: Zp,
+                adds: Tp
               }))
             }
-            if (3 === xx.type && 8 === xx.data.source) {
-              const [Ex, Hx] = yield Promise.all([xx.data.adds ? Tf(xx.data.adds) : void 0, xx.data.removes ? Tf(xx.data.removes) : void 0]);
-              return uf(Rf(xx, {
-                adds: Ex,
-                removes: Hx
+            if (3 === pp.type && 8 === pp.data.source) {
+              const [op, gp] = yield Promise.all([pp.data.adds ? Ia(pp.data.adds) : void 0, pp.data.removes ? Ia(pp.data.removes) : void 0]);
+              return Va(Sa(pp, {
+                adds: op,
+                removes: gp
               }))
             }
-          } catch (Ex) {
-            return (xx => {
-              if (!xx || "object" != typeof xx) return !1;
-              const Ex = "name" in xx ? String(xx.name) : "";
-              return (xx => !(!xx || "object" != typeof xx) && "NotReadableError" === ("name" in xx ? String(xx.name) : ""))(xx) || Ex === ar
-            })(Ex) && (jf = !0), Hf.warn("could not compress event asynchronously - trying synchronous compression", Ex), tf(xx)
+          } catch (op) {
+            return (pp => {
+              if (!pp || "object" != typeof pp) return !1;
+              const op = "name" in pp ? String(pp.name) : "";
+              return (pp => !(!pp || "object" != typeof pp) && "NotReadableError" === ("name" in pp ? String(pp.name) : ""))(pp) || op === FT
+            })(op) && (Ca = !0), Za.warn("could not compress event asynchronously - trying synchronous compression", op), Ra(pp)
           }
           return {
-            event: xx,
-            size: nB(xx)
+            event: pp,
+            size: kO(pp)
           }
         }))).apply(this, arguments)
       }
 
-      function bf(xx, Ex) {
-        return 5 === xx.type && xx.data.tag === Ex
+      function Aa(pp, op) {
+        return 5 === pp.type && pp.data.tag === op
       }
 
-      function Qf(xx) {
-        return bf(xx, "sessionIdle")
+      function ya(pp) {
+        return Aa(pp, "sessionIdle")
       }
 
-      function nf(xx) {
-        return bf(xx, "$session_ending")
+      function sa(pp) {
+        return Aa(pp, "$session_ending")
       }
 
-      function wf(xx) {
-        return bf(xx, "$session_starting")
+      function Ja(pp) {
+        return Aa(pp, "$session_starting")
       }
-      var Df = class {
+      var La = class {
         get sessionId() {
           return this.Xt
         }
@@ -7657,73 +7657,73 @@ export const modules = {
           return this._instance.config.session_recording.session_idle_threshold_ms || 3e5
         }
         get ee() {
-          return Ao(this._instance.get_property(kv), this.sessionId)
+          return yD(this._instance.get_property(Yz), this.sessionId)
         }
         get zt() {
-          var xx;
-          const Ex = null === (xx = this.ne) || void 0 === xx ? void 0 : xx.sampleRate;
-          return jr(Ex) ? Ex : null
+          var pp;
+          const op = null === (pp = this.ne) || void 0 === pp ? void 0 : pp.sampleRate;
+          return rT(op) ? op : null
         }
         get ie() {
-          var xx, Ex;
-          return null !== (xx = null === (Ex = this.re) || void 0 === Ex ? void 0 : Ex.getMinimumDuration(this.sessionId)) && void 0 !== xx ? xx : null
+          var pp, op;
+          return null !== (pp = null === (op = this.re) || void 0 === op ? void 0 : op.getMinimumDuration(this.sessionId)) && void 0 !== pp ? pp : null
         }
-        constructor(xx, Ex) {
-          this._instance = xx, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (xx, Ex, Hx) => {
-            var Kx, rx, vx, Bx;
-            if (!Hx) return;
-            if (xx === this.Xt && Ex === this.je) return;
-            const ox = !Hx.noSessionId && (Hx.activityTimeout || Hx.sessionPastMaximumLength),
-              fx = this.Xt,
-              cx = this.je;
-            var Tx;
-            if (ox && this.Vt("$session_ending", {
-                currentSessionId: fx,
-                currentWindowId: cx,
-                nextSessionId: xx,
-                nextWindowId: Ex,
-                changeReason: Hx,
+        constructor(pp, op) {
+          this._instance = pp, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (pp, op, gp) => {
+            var Zp, Tp, zp, Op;
+            if (!gp) return;
+            if (pp === this.Xt && op === this.je) return;
+            const Dp = !gp.noSessionId && (gp.activityTimeout || gp.sessionPastMaximumLength),
+              ap = this.Xt,
+              Bp = this.je;
+            var Ip;
+            if (Dp && this.Vt("$session_ending", {
+                currentSessionId: ap,
+                currentWindowId: Bp,
+                nextSessionId: pp,
+                nextWindowId: op,
+                changeReason: gp,
                 lastActivityTimestamp: this.le,
-                flushed_size: null === (Tx = this.Be) || void 0 === Tx ? void 0 : Tx.currentTrackedSize(fx)
-              }), null === (Kx = this._instance.persistence) || void 0 === Kx || Kx.unregister("$debug_first_full_snapshot_timestamp"), null === (rx = vf()) || void 0 === rx || null === (vx = rx.resetMaxDepthState) || void 0 === vx || vx.call(rx), this.Vt("$session_id_change", {
-                sessionId: xx,
-                windowId: Ex,
-                changeReason: Hx
-              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === xx && this.je === Ex)) {
-              const Ex = this.Xt !== xx && !1 !== this.de;
-              this.de = "unknown", this.He(Ex)
+                flushed_size: null === (Ip = this.Be) || void 0 === Ip ? void 0 : Ip.currentTrackedSize(ap)
+              }), null === (Zp = this._instance.persistence) || void 0 === Zp || Zp.unregister("$debug_first_full_snapshot_timestamp"), null === (Tp = Oa()) || void 0 === Tp || null === (zp = Tp.resetMaxDepthState) || void 0 === zp || zp.call(Tp), this.Vt("$session_id_change", {
+                sessionId: pp,
+                windowId: op,
+                changeReason: gp
+              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === pp && this.je === op)) {
+              const op = this.Xt !== pp && !1 !== this.de;
+              this.de = "unknown", this.He(op)
             }
-            ox && this.Vt("$session_starting", {
-              previousSessionId: fx,
-              previousWindowId: cx,
-              nextSessionId: xx,
-              nextWindowId: Ex,
-              changeReason: Hx,
+            Dp && this.Vt("$session_starting", {
+              previousSessionId: ap,
+              previousWindowId: Bp,
+              nextSessionId: pp,
+              nextWindowId: op,
+              changeReason: gp,
               lastActivityTimestamp: this.le
-            }), null === (Bx = this.re) || void 0 === Bx || Bx.makeSamplingDecisions(xx)
+            }), null === (Op = this.re) || void 0 === Op || Op.makeSamplingDecisions(pp)
           }, this.Ue = !1, this.We = () => {
-            var xx;
-            return (null === (xx = this._instance.persistence) || void 0 === xx ? void 0 : xx.props.$session_past_minimum_duration) === this.Xt
+            var pp;
+            return (null === (pp = this._instance.persistence) || void 0 === pp ? void 0 : pp.props.$session_past_minimum_duration) === this.Xt
           }, this.Ve = () => {
-            var xx, Ex;
+            var pp, op;
             if (0 === this.Rt.data.length) return null;
-            const Hx = null === (xx = this.Rt.data[0]) || void 0 === xx ? void 0 : xx.timestamp,
-              Kx = null === (Ex = this.Rt.data[this.Rt.data.length - 1]) || void 0 === Ex ? void 0 : Ex.timestamp;
-            return jr(Hx) && jr(Kx) ? Kx - Hx : null
+            const gp = null === (pp = this.Rt.data[0]) || void 0 === pp ? void 0 : pp.timestamp,
+              Zp = null === (op = this.Rt.data[this.Rt.data.length - 1]) || void 0 === op ? void 0 : op.timestamp;
+            return rT(gp) && rT(Zp) ? Zp - gp : null
           }, this.Ge = () => {
-            var xx, Ex;
-            const Hx = this.ie;
-            if (!jr(Hx)) return !1;
-            if (null === (xx = null === (Ex = this._instance.config.session_recording) || void 0 === Ex ? void 0 : Ex.strictMinimumDuration) || void 0 === xx || !xx) {
-              const xx = this.Qe;
-              return jr(xx) && xx >= 0 && Hx > xx
+            var pp, op;
+            const gp = this.ie;
+            if (!rT(gp)) return !1;
+            if (null === (pp = null === (op = this._instance.config.session_recording) || void 0 === op ? void 0 : op.strictMinimumDuration) || void 0 === pp || !pp) {
+              const pp = this.Qe;
+              return rT(pp) && pp >= 0 && gp > pp
             }
             if (this.We()) return !1;
-            const Kx = this.Ve();
-            return !!Pr(Kx) || Hx > Kx || (null === (rx = this._instance.persistence) || void 0 === rx || rx.register({
+            const Zp = this.Ve();
+            return !!iT(Zp) || gp > Zp || (null === (Tp = this._instance.persistence) || void 0 === Tp || Tp.register({
               $session_past_minimum_duration: this.Xt
             }), !1);
-            var rx
+            var Tp
           }, this.Ze = () => {
             "buffering" !== this.status ? (this.ge && this.ye && this.Je && (this.Ke(void 0), this.be && (this.be = !1, this.jt())), this.Xe(), this.Ye(!0)) : this.tn()
           }, this.en = () => {
@@ -7733,314 +7733,314 @@ export const modules = {
           }, this.rn = () => {
             this.Vt("browser online", {})
           }, this.sn = () => {
-            (null == Er ? void 0 : Er.visibilityState) && ("visible" === Er.visibilityState && (this.Je = !0), this.Vt("window " + Er.visibilityState, {}))
-          }, this.Je = null == Ex || Ex;
+            (null == TT ? void 0 : TT.visibilityState) && ("visible" === TT.visibilityState && (this.Je = !0), this.Vt("window " + TT.visibilityState, {}))
+          }, this.Je = null == op || op;
           const {
-            sessionId: Hx,
-            windowId: Kx,
-            sessionStartTimestamp: rx
+            sessionId: gp,
+            windowId: Zp,
+            sessionStartTimestamp: Tp
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = Hx, this.je = Kx, this._sessionStartTimestamp = rx, this.et = new aB(this._instance), this.Y = new uB(this._instance), this.tt = new RB(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || Hf.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new Zo(this._instance)
+          this.Xt = gp, this.je = Zp, this._sessionStartTimestamp = Tp, this.et = new FO(this._instance), this.Y = new RO(this._instance), this.tt = new AO(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || Za.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new UD(this._instance)
         }
-        setDocumentWasEverVisible(xx) {
-          xx && (this.Je = !0)
+        setDocumentWasEverVisible(pp) {
+          pp && (this.Je = !0)
         }
         get ln() {
-          var xx, Ex, Hx, Kx, rx, vx, Bx, ox, fx;
-          const cx = null === (xx = this.ne) || void 0 === xx ? void 0 : xx.masking,
-            Tx = {
-              maskAllInputs: null === (Ex = this._instance.config.session_recording) || void 0 === Ex ? void 0 : Ex.maskAllInputs,
-              maskTextSelector: null === (Hx = this._instance.config.session_recording) || void 0 === Hx ? void 0 : Hx.maskTextSelector,
-              blockSelector: null === (Kx = this._instance.config.session_recording) || void 0 === Kx ? void 0 : Kx.blockSelector,
-              maskAllElementAttributes: null === (rx = this._instance.config.session_recording) || void 0 === rx ? void 0 : rx.maskAllElementAttributes
+          var pp, op, gp, Zp, Tp, zp, Op, Dp, ap;
+          const Bp = null === (pp = this.ne) || void 0 === pp ? void 0 : pp.masking,
+            Ip = {
+              maskAllInputs: null === (op = this._instance.config.session_recording) || void 0 === op ? void 0 : op.maskAllInputs,
+              maskTextSelector: null === (gp = this._instance.config.session_recording) || void 0 === gp ? void 0 : gp.maskTextSelector,
+              blockSelector: null === (Zp = this._instance.config.session_recording) || void 0 === Zp ? void 0 : Zp.blockSelector,
+              maskAllElementAttributes: null === (Tp = this._instance.config.session_recording) || void 0 === Tp ? void 0 : Tp.maskAllElementAttributes
             },
-            px = null !== (vx = null == Tx ? void 0 : Tx.maskAllInputs) && void 0 !== vx ? vx : null == cx ? void 0 : cx.maskAllInputs,
-            hx = null !== (Bx = null == Tx ? void 0 : Tx.maskTextSelector) && void 0 !== Bx ? Bx : null == cx ? void 0 : cx.maskTextSelector,
-            Px = null !== (ox = null == Tx ? void 0 : Tx.blockSelector) && void 0 !== ox ? ox : null == cx ? void 0 : cx.blockSelector,
-            Zx = null !== (fx = null == Tx ? void 0 : Tx.maskAllElementAttributes) && void 0 !== fx ? fx : null == cx ? void 0 : cx.maskAllElementAttributes;
-          return pr(px) && pr(hx) && pr(Px) && pr(Zx) ? void 0 : {
-            maskAllInputs: null == px || px,
-            maskTextSelector: hx,
-            blockSelector: Px,
-            maskAllElementAttributes: Zx
+            lp = null !== (zp = null == Ip ? void 0 : Ip.maskAllInputs) && void 0 !== zp ? zp : null == Bp ? void 0 : Bp.maskAllInputs,
+            bp = null !== (Op = null == Ip ? void 0 : Ip.maskTextSelector) && void 0 !== Op ? Op : null == Bp ? void 0 : Bp.maskTextSelector,
+            jp = null !== (Dp = null == Ip ? void 0 : Ip.blockSelector) && void 0 !== Dp ? Dp : null == Bp ? void 0 : Bp.blockSelector,
+            qp = null !== (ap = null == Ip ? void 0 : Ip.maskAllElementAttributes) && void 0 !== ap ? ap : null == Bp ? void 0 : Bp.maskAllElementAttributes;
+          return qT(lp) && qT(bp) && qT(jp) && qT(qp) ? void 0 : {
+            maskAllInputs: null == lp || lp,
+            maskTextSelector: bp,
+            blockSelector: jp,
+            maskAllElementAttributes: qp
           }
         }
         un() {
-          var xx;
+          var pp;
           if (this.xe) return;
-          const Ex = null === (xx = this.ne) || void 0 === xx ? void 0 : xx.masking;
-          if (Zr(Ex)) return;
-          const Hx = this._instance.config.session_recording,
-            Kx = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((xx => {
-              const Kx = null == Hx ? void 0 : Hx[xx],
-                rx = Ex[xx];
-              return !pr(Kx) && Kx !== rx
+          const op = null === (pp = this.ne) || void 0 === pp ? void 0 : pp.masking;
+          if (UT(op)) return;
+          const gp = this._instance.config.session_recording,
+            Zp = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((pp => {
+              const Zp = null == gp ? void 0 : gp[pp],
+                Tp = op[pp];
+              return !qT(Zp) && Zp !== Tp
             }));
-          0 !== Kx.length && (this.xe = !0, Hf.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + Kx.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
+          0 !== Zp.length && (this.xe = !0, Za.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + Zp.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
             client: {
-              maskAllInputs: null == Hx ? void 0 : Hx.maskAllInputs,
-              maskTextSelector: null == Hx ? void 0 : Hx.maskTextSelector,
-              blockSelector: null == Hx ? void 0 : Hx.blockSelector,
-              maskAllElementAttributes: null == Hx ? void 0 : Hx.maskAllElementAttributes
+              maskAllInputs: null == gp ? void 0 : gp.maskAllInputs,
+              maskTextSelector: null == gp ? void 0 : gp.maskTextSelector,
+              blockSelector: null == gp ? void 0 : gp.blockSelector,
+              maskAllElementAttributes: null == gp ? void 0 : gp.maskAllElementAttributes
             },
-            project: Ex
+            project: op
           }))
         }
         get cn() {
-          var xx;
-          return dr(null === (xx = this._instance.config.session_recording.canvasCapture) || void 0 === xx ? void 0 : xx.resolutionScale, .1, 1, Xr("canvas recording resolution scale"), 1)
+          var pp;
+          return vT(null === (pp = this._instance.config.session_recording.canvasCapture) || void 0 === pp ? void 0 : pp.resolutionScale, .1, 1, mT("canvas recording resolution scale"), 1)
         }
         get dn() {
-          var xx, Ex, Hx, Kx, rx, vx, Bx;
-          const ox = this._instance.config.session_recording.captureCanvas,
-            fx = null === (xx = this.ne) || void 0 === xx ? void 0 : xx.canvasRecording,
-            cx = null !== (Ex = null !== (Hx = null == ox ? void 0 : ox.recordCanvas) && void 0 !== Hx ? Hx : null == fx ? void 0 : fx.enabled) && void 0 !== Ex && Ex,
-            Tx = null !== (Kx = null !== (rx = null == ox ? void 0 : ox.canvasFps) && void 0 !== rx ? rx : null == fx ? void 0 : fx.fps) && void 0 !== Kx ? Kx : 4;
-          let px = null !== (vx = null !== (Bx = null == ox ? void 0 : ox.canvasQuality) && void 0 !== Bx ? Bx : null == fx ? void 0 : fx.quality) && void 0 !== vx ? vx : .4;
-          if ("string" == typeof px) {
-            const xx = parseFloat(px);
-            px = isNaN(xx) ? .4 : xx
+          var pp, op, gp, Zp, Tp, zp, Op;
+          const Dp = this._instance.config.session_recording.captureCanvas,
+            ap = null === (pp = this.ne) || void 0 === pp ? void 0 : pp.canvasRecording,
+            Bp = null !== (op = null !== (gp = null == Dp ? void 0 : Dp.recordCanvas) && void 0 !== gp ? gp : null == ap ? void 0 : ap.enabled) && void 0 !== op && op,
+            Ip = null !== (Zp = null !== (Tp = null == Dp ? void 0 : Dp.canvasFps) && void 0 !== Tp ? Tp : null == ap ? void 0 : ap.fps) && void 0 !== Zp ? Zp : 4;
+          let lp = null !== (zp = null !== (Op = null == Dp ? void 0 : Dp.canvasQuality) && void 0 !== Op ? Op : null == ap ? void 0 : ap.quality) && void 0 !== zp ? zp : .4;
+          if ("string" == typeof lp) {
+            const pp = parseFloat(lp);
+            lp = isNaN(pp) ? .4 : pp
           }
           return {
-            enabled: cx,
-            fps: dr(Tx, 0, 12, Xr("canvas recording fps"), 4),
-            quality: dr(px, 0, 1, Xr("canvas recording quality"), .4)
+            enabled: Bp,
+            fps: vT(Ip, 0, 12, mT("canvas recording fps"), 4),
+            quality: vT(lp, 0, 1, mT("canvas recording quality"), .4)
           }
         }
         get hn() {
-          var xx;
-          const Ex = !!(null === (xx = this.ne) || void 0 === xx ? void 0 : xx.consoleLogRecordingEnabled),
-            Hx = this._instance.config.enable_recording_console_log;
-          return null != Hx ? Hx : Ex
+          var pp;
+          const op = !!(null === (pp = this.ne) || void 0 === pp ? void 0 : pp.consoleLogRecordingEnabled),
+            gp = this._instance.config.enable_recording_console_log;
+          return null != gp ? gp : op
         }
-        get wp() {
-          var xx, Ex, Hx;
-          const Kx = null === (xx = this.ne) || void 0 === xx ? void 0 : xx.networkPayloadCapture,
-            rx = {
-              recordHeaders: null === (Ex = this._instance.config.session_recording) || void 0 === Ex ? void 0 : Ex.recordHeaders,
-              recordBody: null === (Hx = this._instance.config.session_recording) || void 0 === Hx ? void 0 : Hx.recordBody
+        get Il() {
+          var pp, op, gp;
+          const Zp = null === (pp = this.ne) || void 0 === pp ? void 0 : pp.networkPayloadCapture,
+            Tp = {
+              recordHeaders: null === (op = this._instance.config.session_recording) || void 0 === op ? void 0 : op.recordHeaders,
+              recordBody: null === (gp = this._instance.config.session_recording) || void 0 === gp ? void 0 : gp.recordBody
             },
-            vx = (null == rx ? void 0 : rx.recordHeaders) || (null == Kx ? void 0 : Kx.recordHeaders),
-            Bx = (null == rx ? void 0 : rx.recordBody) || (null == Kx ? void 0 : Kx.recordBody),
-            ox = Ef(this._instance.config.capture_performance),
-            fx = Ef(null == Kx ? void 0 : Kx.capturePerformance),
-            cx = !!(Yr(ox) ? ox : fx);
-          return vx || Bx || cx ? {
-            recordHeaders: vx,
-            recordBody: Bx,
-            recordPerformance: cx
+            zp = (null == Tp ? void 0 : Tp.recordHeaders) || (null == Zp ? void 0 : Zp.recordHeaders),
+            Op = (null == Tp ? void 0 : Tp.recordBody) || (null == Zp ? void 0 : Zp.recordBody),
+            Dp = ga(this._instance.config.capture_performance),
+            ap = ga(null == Zp ? void 0 : Zp.capturePerformance),
+            Bp = !!(dT(Dp) ? Dp : ap);
+          return zp || Op || Bp ? {
+            recordHeaders: zp,
+            recordBody: Op,
+            recordPerformance: Bp
           } : void 0
         }
         vn() {
-          var xx, Ex;
-          const Hx = [],
-            rx = null === (xx = rr.__PosthogExtensions__) || void 0 === xx || null === (xx = xx.rrwebPlugins) || void 0 === xx ? void 0 : xx.getRecordConsolePlugin;
-          rx && this.hn && Hx.push(rx());
-          const vx = null === (Ex = rr.__PosthogExtensions__) || void 0 === Ex || null === (Ex = Ex.rrwebPlugins) || void 0 === Ex ? void 0 : Ex.getRecordNetworkPlugin;
-          if (this.wp && cr(vx))
-            if (!Vr.includes(Hr.hostname) || this._forceAllowLocalhostNetworkCapture) {
-              const xx = cr(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
-              Hx.push(vx(Kx(Kx({}, ((xx, Ex, Hx) => {
-                const rx = {
-                    payloadSizeLimitBytes: sr.payloadSizeLimitBytes,
-                    performanceEntryTypeToObserve: [...sr.performanceEntryTypeToObserve],
-                    payloadHostDenyList: [...Ex.payloadHostDenyList || [], ...sr.payloadHostDenyList]
+          var pp, op;
+          const gp = [],
+            Tp = null === (pp = DT.__PosthogExtensions__) || void 0 === pp || null === (pp = pp.rrwebPlugins) || void 0 === pp ? void 0 : pp.getRecordConsolePlugin;
+          Tp && this.hn && gp.push(Tp());
+          const zp = null === (op = DT.__PosthogExtensions__) || void 0 === op || null === (op = op.rrwebPlugins) || void 0 === op ? void 0 : op.getRecordNetworkPlugin;
+          if (this.Il && bT(zp))
+            if (!GT.includes(zT.hostname) || this._forceAllowLocalhostNetworkCapture) {
+              const pp = bT(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
+              gp.push(zp(Zp(Zp({}, ((pp, op, gp) => {
+                const Tp = {
+                    payloadSizeLimitBytes: gz.payloadSizeLimitBytes,
+                    performanceEntryTypeToObserve: [...gz.performanceEntryTypeToObserve],
+                    payloadHostDenyList: [...op.payloadHostDenyList || [], ...gz.payloadHostDenyList]
                   },
-                  vx = !1 !== xx.session_recording.recordHeaders && Ex.recordHeaders,
-                  Bx = !1 !== xx.session_recording.recordBody && Ex.recordBody,
-                  ox = !1 !== xx.capture_performance && Ex.recordPerformance,
-                  fx = (xx => {
-                    const Ex = Cr(xx);
-                    return xx => ((null == xx ? void 0 : xx.requestBody) && (xx.requestBody = vv(xx.requestBody, xx.requestHeaders, Ex, "Request")), (null == xx ? void 0 : xx.responseBody) && (xx.responseBody = vv(xx.responseBody, xx.responseHeaders, Ex, "Response")), xx)
-                  })(rx),
-                  cx = Ex => {
-                    return fx(((xx, Ex, Hx) => {
-                      var Kx;
-                      if (null == Hx ? void 0 : Hx(xx.name)) return;
-                      const rx = Ir(xx.name);
-                      let vx = 0 === Ex.indexOf("http") ? null === (Kx = Ir(Ex)) || void 0 === Kx ? void 0 : Kx.pathname : Ex;
-                      "/" === vx && (vx = "");
-                      const Bx = null == rx ? void 0 : rx.pathname.replace(vx || "", "");
-                      return rx && Bx && rv.some((xx => 0 === Bx.indexOf(xx))) ? void 0 : xx
-                    })((Kv((Kx = Ex).requestHeaders), Kv(Kx.responseHeaders), Kx), xx.api_host, Hx));
-                    var Kx
+                  zp = !1 !== pp.session_recording.recordHeaders && op.recordHeaders,
+                  Op = !1 !== pp.session_recording.recordBody && op.recordBody,
+                  Dp = !1 !== pp.capture_performance && op.recordPerformance,
+                  ap = (pp => {
+                    const op = oz(pp);
+                    return pp => ((null == pp ? void 0 : pp.requestBody) && (pp.requestBody = az(pp.requestBody, pp.requestHeaders, op, "Request")), (null == pp ? void 0 : pp.responseBody) && (pp.responseBody = az(pp.responseBody, pp.responseHeaders, op, "Response")), pp)
+                  })(Tp),
+                  Bp = op => {
+                    return ap(((pp, op, gp) => {
+                      var Zp;
+                      if (null == gp ? void 0 : gp(pp.name)) return;
+                      const Tp = wT(pp.name);
+                      let zp = 0 === op.indexOf("http") ? null === (Zp = wT(op)) || void 0 === Zp ? void 0 : Zp.pathname : op;
+                      "/" === zp && (zp = "");
+                      const Op = null == Tp ? void 0 : Tp.pathname.replace(zp || "", "");
+                      return Tp && Op && Dz.some((pp => 0 === Op.indexOf(pp))) ? void 0 : pp
+                    })((Oz((Zp = op).requestHeaders), Oz(Zp.responseHeaders), Zp), pp.api_host, gp));
+                    var Zp
                   },
-                  Tx = cr(xx.session_recording.maskNetworkRequestFn);
-                return Tx && cr(xx.session_recording.maskCapturedNetworkRequestFn) ? Fr.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Tx && (xx.session_recording.maskCapturedNetworkRequestFn = Ex => {
-                  const Hx = xx.session_recording.maskNetworkRequestFn({
-                    url: Ex.name
+                  Ip = bT(pp.session_recording.maskNetworkRequestFn);
+                return Ip && bT(pp.session_recording.maskCapturedNetworkRequestFn) ? XT.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Ip && (pp.session_recording.maskCapturedNetworkRequestFn = op => {
+                  const gp = pp.session_recording.maskNetworkRequestFn({
+                    url: op.name
                   });
-                  return !Hx && Ex.isInitial ? Hx : Kx(Kx({}, Ex), {}, {
-                    name: null == Hx ? void 0 : Hx.url
+                  return !gp && op.isInitial ? gp : Zp(Zp({}, op), {}, {
+                    name: null == gp ? void 0 : gp.url
                   })
-                }), rx.maskRequestFn = cr(xx.session_recording.maskCapturedNetworkRequestFn) ? Ex => {
-                  var Hx, Kx;
-                  const rx = cx(Ex);
-                  if (!rx) return;
-                  const vx = rx.isInitial ? {
+                }), Tp.maskRequestFn = bT(pp.session_recording.maskCapturedNetworkRequestFn) ? op => {
+                  var gp, Zp;
+                  const Tp = Bp(op);
+                  if (!Tp) return;
+                  const zp = Tp.isInitial ? {
                       name: "",
-                      entryType: rx.entryType,
-                      startTime: rx.startTime,
-                      duration: rx.duration,
-                      endTime: rx.endTime,
-                      timeOrigin: rx.timeOrigin,
-                      timestamp: rx.timestamp,
+                      entryType: Tp.entryType,
+                      startTime: Tp.startTime,
+                      duration: Tp.duration,
+                      endTime: Tp.endTime,
+                      timeOrigin: Tp.timeOrigin,
+                      timestamp: Tp.timestamp,
                       isInitial: !0
                     } : void 0,
-                    Bx = null === (Hx = (Kx = xx.session_recording).maskCapturedNetworkRequestFn) || void 0 === Hx ? void 0 : Hx.call(Kx, rx);
-                  return Zr(Bx) && vx ? (ov.add(vx), vx) : null != Bx ? Bx : void 0
-                } : xx => function(xx) {
-                  if (!pr(xx)) return xx.requestBody = Bv(xx.requestBody, "Request"), xx.responseBody = Bv(xx.responseBody, "Response"), xx
-                }(cx(xx)), Kx(Kx(Kx({}, sr), rx), {}, {
-                  recordHeaders: vx,
-                  recordBody: Bx,
-                  recordPerformance: ox,
-                  recordInitialRequests: ox,
-                  streamNetworkBody: !0 === xx.session_recording.streamNetworkBody
+                    Op = null === (gp = (Zp = pp.session_recording).maskCapturedNetworkRequestFn) || void 0 === gp ? void 0 : gp.call(Zp, Tp);
+                  return UT(Op) && zp ? (Iz.add(zp), zp) : null != Op ? Op : void 0
+                } : pp => function(pp) {
+                  if (!qT(pp)) return pp.requestBody = Bz(pp.requestBody, "Request"), pp.responseBody = Bz(pp.responseBody, "Response"), pp
+                }(Bp(pp)), Zp(Zp(Zp({}, gz), Tp), {}, {
+                  recordHeaders: zp,
+                  recordBody: Op,
+                  recordPerformance: Dp,
+                  recordInitialRequests: Dp,
+                  streamNetworkBody: !0 === pp.session_recording.streamNetworkBody
                 })
-              })(this._instance.config, this.wp, xx)), {}, {
+              })(this._instance.config, this.Il, pp)), {}, {
                 captureFetchSynchronously: !0 === this._instance.config.__preview_replay_sync_fetch
               })))
-            } else Hf.info("NetworkCapture not started because we are on localhost.");
-          return Hx
+            } else Za.info("NetworkCapture not started because we are on localhost.");
+          return gp
         }
-        pn(xx) {
-          return this._instance.config.disable_capture_url_hashes ? ur(xx) : xx
+        pn(pp) {
+          return this._instance.config.disable_capture_url_hashes ? RT(pp) : pp
         }
-        mn(xx) {
-          const Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? ur(xx) : this.pn(xx),
-            Hx = this._instance.config.mask_personal_data_properties ? [...no, ...this._instance.config.custom_personal_data_properties || []] : [];
-          return this.gn(function(xx, Ex) {
-            if (!xx || !Ex || !Ex.length) return xx;
-            const Hx = xx.split("#"),
-              Kx = Hx[1],
-              rx = (Hx[0] || "").split("?"),
-              vx = rx[1],
-              Bx = rx[0],
-              ox = (vx || "").split("&"),
-              fx = [];
-            for (let Tx = 0; ox.length > Tx; Tx++) {
-              const xx = ox[Tx].split("=");
-              fr(xx) && (Ex.includes(xx[0]) ? fx.push(xx[0] + "=<masked>") : fx.push(ox[Tx]))
+        mn(pp) {
+          const op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? RT(pp) : this.pn(pp),
+            gp = this._instance.config.mask_personal_data_properties ? [...LD, ...this._instance.config.custom_personal_data_properties || []] : [];
+          return this.gn(function(pp, op) {
+            if (!pp || !op || !op.length) return pp;
+            const gp = pp.split("#"),
+              Zp = gp[1],
+              Tp = (gp[0] || "").split("?"),
+              zp = Tp[1],
+              Op = Tp[0],
+              Dp = (zp || "").split("&"),
+              ap = [];
+            for (let Ip = 0; Dp.length > Ip; Ip++) {
+              const pp = Dp[Ip].split("=");
+              lT(pp) && (op.includes(pp[0]) ? ap.push(pp[0] + "=<masked>") : ap.push(Dp[Ip]))
             }
-            let cx = Bx;
-            return null != vx && (cx += "?" + fx.join("&")), null != Kx && (cx += "#" + Kx), cx
-          }(Ex, Hx))
+            let Bp = Op;
+            return null != zp && (Bp += "?" + ap.join("&")), null != Zp && (Bp += "#" + Zp), Bp
+          }(op, gp))
         }
-        gn(xx) {
-          const Ex = this._instance.config.session_recording;
-          if (Ex.maskCapturedNetworkRequestFn) {
-            var Hx;
-            const Kx = Ex.maskCapturedNetworkRequestFn({
-              name: xx
+        gn(pp) {
+          const op = this._instance.config.session_recording;
+          if (op.maskCapturedNetworkRequestFn) {
+            var gp;
+            const Zp = op.maskCapturedNetworkRequestFn({
+              name: pp
             });
-            return null !== (Hx = null == Kx ? void 0 : Kx.name) && void 0 !== Hx ? Hx : null == Kx ? void 0 : Kx.url
+            return null !== (gp = null == Zp ? void 0 : Zp.name) && void 0 !== gp ? gp : null == Zp ? void 0 : Zp.url
           }
-          if (Ex.maskNetworkRequestFn) {
-            const Hx = Ex.maskNetworkRequestFn({
-              url: xx
+          if (op.maskNetworkRequestFn) {
+            const gp = op.maskNetworkRequestFn({
+              url: pp
             });
-            return null == Hx ? void 0 : Hx.url
+            return null == gp ? void 0 : gp.url
           }
-          return xx
+          return pp
         }
-        yn(xx) {
+        yn(pp) {
           try {
-            return xx.rrwebMethod(), !0
-          } catch (Ex) {
+            return pp.rrwebMethod(), !0
+          } catch (op) {
             return 10 > this.ce.length ? this.ce.push({
-              enqueuedAt: xx.enqueuedAt || Date.now(),
-              attempt: xx.attempt + 1,
-              rrwebMethod: xx.rrwebMethod
-            }) : Hf.warn("could not emit queued rrweb event.", Ex, xx), !1
+              enqueuedAt: pp.enqueuedAt || Date.now(),
+              attempt: pp.attempt + 1,
+              rrwebMethod: pp.rrwebMethod
+            }) : Za.warn("could not emit queued rrweb event.", op, pp), !1
           }
         }
-        Vt(xx, Ex) {
-          return this.yn(rf((() => Bf().addCustomEvent(xx, Ex))))
+        Vt(pp, op) {
+          return this.yn(za((() => Da().addCustomEvent(pp, op))))
         }
         bn() {
-          var xx;
-          return this.ae && !0 === (null === (xx = this._instance.config.session_recording) || void 0 === xx ? void 0 : xx.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
+          var pp;
+          return this.ae && !0 === (null === (pp = this._instance.config.session_recording) || void 0 === pp ? void 0 : pp.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
         }
-        wn(xx) {
+        wn(pp) {
           if (!this.bn()) return !1;
           try {
-            const Ex = Bf();
-            return !!Ex && (Ex.addCustomEvent("$json_ld", xx), this.bn())
-          } catch (xx) {
+            const op = Da();
+            return !!op && (op.addCustomEvent("$json_ld", pp), this.bn())
+          } catch (pp) {
             return !1
           }
         }
         kn() {
-          let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           Promise.resolve().then((() => {
-            var Ex;
-            return null === (Ex = this._n) || void 0 === Ex ? void 0 : Ex.scan(xx)
+            var op;
+            return null === (op = this._n) || void 0 === op ? void 0 : op.scan(pp)
           }))
         }
         Sn() {
           try {
-            if (this._instance.config.capture_pageview || !sK) return;
-            const xx = new URL(sK.location.href),
-              Ex = this.mn(xx.origin + xx.pathname + xx.search);
-            this.xn !== Ex && (this.xn = Ex, this.Vt("$url_changed", {
-              href: Ex
+            if (this._instance.config.capture_pageview || !gT) return;
+            const pp = new URL(gT.location.href),
+              op = this.mn(pp.origin + pp.pathname + pp.search);
+            this.xn !== op && (this.xn = op, this.Vt("$url_changed", {
+              href: op
             }))
-          } catch (xx) {}
+          } catch (pp) {}
         }
         Cn() {
           if (this.ce.length) {
-            const xx = [...this.ce];
-            this.ce = [], xx.forEach((xx => {
-              Date.now() - xx.enqueuedAt > 2e3 || this.yn(xx)
+            const pp = [...this.ce];
+            this.ce = [], pp.forEach((pp => {
+              Date.now() - pp.enqueuedAt > 2e3 || this.yn(pp)
             }))
           }
         }
         jt() {
-          return this.yn(rf((() => Bf().takeFullSnapshot())))
+          return this.yn(za((() => Da().takeFullSnapshot())))
         }
         get In() {
-          var xx, Ex, Hx;
-          if ((null === (xx = this.re) || void 0 === xx ? void 0 : xx.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
-            var Kx;
-            const xx = null === (Kx = this._instance.config.session_recording) || void 0 === Kx ? void 0 : Kx.trigger_pending_buffer_interval_millis;
-            return jr(xx) && Number.isFinite(xx) && xx >= 1e3 && 36e5 >= xx ? xx : 6e4
+          var pp, op, gp;
+          if ((null === (pp = this.re) || void 0 === pp ? void 0 : pp.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
+            var Zp;
+            const pp = null === (Zp = this._instance.config.session_recording) || void 0 === Zp ? void 0 : Zp.trigger_pending_buffer_interval_millis;
+            return rT(pp) && Number.isFinite(pp) && pp >= 1e3 && 36e5 >= pp ? pp : 6e4
           }
-          return null !== (Ex = null === (Hx = this._instance.config.session_recording) || void 0 === Hx ? void 0 : Hx.full_snapshot_interval_millis) && void 0 !== Ex ? Ex : 3e5
+          return null !== (op = null === (gp = this._instance.config.session_recording) || void 0 === gp ? void 0 : gp.full_snapshot_interval_millis) && void 0 !== op ? op : 3e5
         }
         Mn() {
           if (this.Tn && clearInterval(this.Tn), !0 === this.de) return;
-          const xx = this.In;
-          xx && (this.Tn = setInterval((() => {
+          const pp = this.In;
+          pp && (this.Tn = setInterval((() => {
             this.jt()
-          }), xx))
+          }), pp))
         }
-        Bt(xx) {
-          "event" === xx && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
+        Bt(pp) {
+          "event" === pp && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
         }
         En() {
-          var xx;
-          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (xx = this._n) || void 0 === xx || xx.scan(), clearInterval(this.Tn), Hf.info("recording paused due to URL blocker"), this.Vt("recording paused", {
+          var pp;
+          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (pp = this._n) || void 0 === pp || pp.scan(), clearInterval(this.Tn), Za.info("recording paused due to URL blocker"), this.Vt("recording paused", {
             reason: "url blocker"
           }))
         }
         An() {
-          var xx;
-          this.Y.urlBlocked && (null === (xx = this._n) || void 0 === xx || xx.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
+          var pp;
+          this.Y.urlBlocked && (null === (pp = this._n) || void 0 === pp || pp.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
             reason: "left blocked url"
-          }), Hf.info("recording resumed"))
+          }), Za.info("recording resumed"))
         }
-        $n(xx, Ex) {
-          var Hx;
-          if ("event" === xx && this.Rn(), !this.ue && (null === (Hx = this.re) || void 0 === Hx ? void 0 : Hx.hasPendingTriggers(this.sessionId))) {
+        $n(pp, op) {
+          var gp;
+          if ("event" === pp && this.Rn(), !this.ue && (null === (gp = this.re) || void 0 === gp ? void 0 : gp.hasPendingTriggers(this.sessionId))) {
             this.ue = !0;
             try {
-              var Kx, rx;
-              const Hx = "url" === xx ? Mv : Jv;
-              null === (Kx = this._instance.persistence) || void 0 === Kx || Kx.register({
-                [Hx]: this.sessionId
-              }), null === (rx = this.re) || void 0 === rx || rx.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(xx + "_trigger_matched", {
-                ["url" === xx ? "matchedUrl" : "matchedEvent"]: Ex
+              var Zp, Tp;
+              const gp = "url" === pp ? xz : Qz;
+              null === (Zp = this._instance.persistence) || void 0 === Zp || Zp.register({
+                [gp]: this.sessionId
+              }), null === (Tp = this.re) || void 0 === Tp || Tp.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(pp + "_trigger_matched", {
+                ["url" === pp ? "matchedUrl" : "matchedEvent"]: op
               })
             } finally {
               this.ue = !1
@@ -8051,95 +8051,95 @@ export const modules = {
           return !!this.se
         }
         get ne() {
-          const xx = this._instance.get_property("$session_recording_remote_config");
-          if (!xx) return;
-          let Ex;
+          const pp = this._instance.get_property("$session_recording_remote_config");
+          if (!pp) return;
+          let op;
           try {
-            Ex = Tr(xx) ? xx : JSON.parse(xx)
-          } catch (xx) {
-            return void Hf.warn("persisted remote config for session recording is invalid and will be ignored", xx)
+            op = jT(pp) ? pp : JSON.parse(pp)
+          } catch (pp) {
+            return void Za.warn("persisted remote config for session recording is invalid and will be ignored", pp)
           }
           if (!this.isStarted && !this.Ue) {
-            var Hx;
-            const Kx = null !== (Hx = Ex.cache_timestamp) && void 0 !== Hx ? Hx : Date.now();
-            if (Date.now() - Kx > 36e5) return void Hf.info("persisted remote config for session recording is stale and will be ignored", {
-              cacheTimestamp: Kx,
-              persistedConfig: xx
+            var gp;
+            const Zp = null !== (gp = op.cache_timestamp) && void 0 !== gp ? gp : Date.now();
+            if (Date.now() - Zp > 36e5) return void Za.info("persisted remote config for session recording is stale and will be ignored", {
+              cacheTimestamp: Zp,
+              persistedConfig: pp
             })
           }
-          return Ex
+          return op
         }
-        On(xx, Ex, Hx) {
-          this._instance.get_property(xx) && (Ex(), Hx())
+        On(pp, op, gp) {
+          this._instance.get_property(pp) && (op(), gp())
         }
-        start(xx) {
-          var Ex, Hx;
-          const Kx = this.ne;
-          if (!Kx) return void Hf.info("remote config must be stored in persistence before recording can start");
+        start(pp) {
+          var op, gp;
+          const Zp = this.ne;
+          if (!Zp) return void Za.info("remote config must be stored in persistence before recording can start");
           if (!this.isStarted) {
-            const xx = !1 !== this.de && !this.we;
-            this.Ke(xx ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = xx, this.be = !1
+            const pp = !1 !== this.de && !this.we;
+            this.Ke(pp ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = pp, this.be = !1
           }
           this.Pe && (this.Pn(), this.tn());
           const {
-            sessionId: rx,
-            windowId: vx,
-            sessionStartTimestamp: Bx
+            sessionId: Tp,
+            windowId: zp,
+            sessionStartTimestamp: Op
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = rx, this.je = vx, this._sessionStartTimestamp = Bx, this.Ln(), null === (Ex = this._instance.persistence) || void 0 === Ex || Ex.unregister("$debug_first_full_snapshot_timestamp"), (null == Kx ? void 0 : Kx.endpoint) && (this.oe = null == Kx ? void 0 : Kx.endpoint), this.re = 2 === (null == Kx ? void 0 : Kx.version) && (null == Kx ? void 0 : Kx.triggerGroups) && Kx.triggerGroups.length > 0 ? new Qo(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new bo(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(Kx), null === (Hx = this.Wt) || void 0 === Hx || Hx.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((xx, Ex) => this.$n(xx, Ex))), this.On(Iv, (() => {
+          this.Xt = Tp, this.je = zp, this._sessionStartTimestamp = Op, this.Ln(), null === (op = this._instance.persistence) || void 0 === op || op.unregister("$debug_first_full_snapshot_timestamp"), (null == Zp ? void 0 : Zp.endpoint) && (this.oe = null == Zp ? void 0 : Zp.endpoint), this.re = 2 === (null == Zp ? void 0 : Zp.version) && (null == Zp ? void 0 : Zp.triggerGroups) && Zp.triggerGroups.length > 0 ? new JD(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new sD(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(Zp), null === (gp = this.Wt) || void 0 === gp || gp.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((pp, op) => this.$n(pp, op))), this.On(wz, (() => {
             this.overrideSampling()
           }), (() => {
-            var xx;
-            return null === (xx = this._instance.persistence) || void 0 === xx ? void 0 : xx.unregister(Iv)
-          })), this.On(lv, (() => {
+            var pp;
+            return null === (pp = this._instance.persistence) || void 0 === pp ? void 0 : pp.unregister(wz)
+          })), this.On(Pz, (() => {
             this.overrideLinkedFlag()
           }), (() => {
-            var xx;
-            return null === (xx = this._instance.persistence) || void 0 === xx ? void 0 : xx.unregister(lv)
-          })), this.On(Uv, (() => {
+            var pp;
+            return null === (pp = this._instance.persistence) || void 0 === pp ? void 0 : pp.unregister(Pz)
+          })), this.On(uz, (() => {
             this.overrideTrigger("event")
           }), (() => {
-            var xx;
-            return null === (xx = this._instance.persistence) || void 0 === xx ? void 0 : xx.unregister(Uv)
-          })), this.On(yv, (() => {
+            var pp;
+            return null === (pp = this._instance.persistence) || void 0 === pp ? void 0 : pp.unregister(uz)
+          })), this.On(Hz, (() => {
             this.overrideTrigger("url")
           }), (() => {
-            var xx;
-            return null === (xx = this._instance.persistence) || void 0 === xx ? void 0 : xx.unregister(yv)
-          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (gr(sK, "beforeunload", this.Ze), gr(sK, "pagehide", this.en), gr(sK, "offline", this.nn), gr(sK, "online", this.rn), gr(Er, "visibilitychange", this.sn), !this.De && cr(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && cr(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
-            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((xx, Ex, Hx) => {
-              var Kx;
-              null === (Kx = this.Ne) || void 0 === Kx || Kx.call(this), this.Ne = void 0, this.qe(xx, Ex, Hx)
+            var pp;
+            return null === (pp = this._instance.persistence) || void 0 === pp ? void 0 : pp.unregister(Hz)
+          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (cT(gT, "beforeunload", this.Ze), cT(gT, "pagehide", this.en), cT(gT, "offline", this.nn), cT(gT, "online", this.rn), cT(TT, "visibilitychange", this.sn), !this.De && bT(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && bT(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
+            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((pp, op, gp) => {
+              var Zp;
+              null === (Zp = this.Ne) || void 0 === Zp || Zp.call(this), this.Ne = void 0, this.qe(pp, op, gp)
             }))
-          })) : cr(this.Yt.on) || Hf.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), Zr(this.Le) && (this.Le = this._instance.on("eventCaptured", (xx => {
+          })) : bT(this.Yt.on) || Za.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), UT(this.Le) && (this.Le = this._instance.on("eventCaptured", (pp => {
             try {
-              if ("$pageview" === xx.event) {
-                const Ex = (null == xx ? void 0 : xx.properties.$current_url) ? this.mn(xx.properties.$current_url) : "";
-                if (!Ex) return;
+              if ("$pageview" === pp.event) {
+                const op = (null == pp ? void 0 : pp.properties.$current_url) ? this.mn(pp.properties.$current_url) : "";
+                if (!op) return;
                 this.Vt("$pageview", {
-                  href: Ex
+                  href: op
                 })
               }
-            } catch (xx) {
-              Hf.error("Could not add $pageview to rrweb session", xx)
+            } catch (pp) {
+              Za.error("Could not add $pageview to rrweb session", pp)
             }
-          }))), "active" === this.status && this.qt(xx || "recording_initialized"))
+          }))), "active" === this.status && this.qt(pp || "recording_initialized"))
         }
         Fn() {
-          var xx, Ex, Hx, Kx, rx, vx;
-          null == sK || sK.removeEventListener("beforeunload", this.Ze), null == sK || sK.removeEventListener("pagehide", this.en), null == sK || sK.removeEventListener("offline", this.nn), null == sK || sK.removeEventListener("online", this.rn), null == Er || Er.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (xx = this.Le) || void 0 === xx || xx.call(this), this.Le = void 0, null === (Ex = this.Wt) || void 0 === Ex || Ex.call(this), this.Wt = void 0, null === (Hx = this.De) || void 0 === Hx || Hx.call(this), this.De = void 0, null === (Kx = this.Fe) || void 0 === Kx || Kx.call(this), this.Fe = void 0, null === (rx = this.Ne) || void 0 === rx || rx.call(this), this.Ne = void 0, null === (vx = this.re) || void 0 === vx || vx.stop(), this.qn(), this.Pn()
+          var pp, op, gp, Zp, Tp, zp;
+          null == gT || gT.removeEventListener("beforeunload", this.Ze), null == gT || gT.removeEventListener("pagehide", this.en), null == gT || gT.removeEventListener("offline", this.nn), null == gT || gT.removeEventListener("online", this.rn), null == TT || TT.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (pp = this.Le) || void 0 === pp || pp.call(this), this.Le = void 0, null === (op = this.Wt) || void 0 === op || op.call(this), this.Wt = void 0, null === (gp = this.De) || void 0 === gp || gp.call(this), this.De = void 0, null === (Zp = this.Fe) || void 0 === Zp || Zp.call(this), this.Fe = void 0, null === (Tp = this.Ne) || void 0 === Tp || Tp.call(this), this.Ne = void 0, null === (zp = this.re) || void 0 === zp || zp.stop(), this.qn(), this.Pn()
         }
         Pn() {
           this.Oe += 1, this.Ae = [], this.$e = 0, this.jn = void 0, this.Pe = !1
         }
         qn() {
-          var xx, Ex;
-          null === (xx = this.Bn) || void 0 === xx || xx.stop(), this.ce = [], null === (Ex = this._n) || void 0 === Ex || Ex.stop(), this._n = void 0, this.ae = !1;
+          var pp, op;
+          null === (pp = this.Bn) || void 0 === pp || pp.stop(), this.ce = [], null === (op = this._n) || void 0 === op || op.stop(), this._n = void 0, this.ae = !1;
           try {
-            var Hx;
-            null === (Hx = this.se) || void 0 === Hx || Hx.call(this)
-          } catch (xx) {
-            Hf.warn("could not stop rrweb", xx)
+            var gp;
+            null === (gp = this.se) || void 0 === gp || gp.call(this)
+          } catch (pp) {
+            Za.warn("could not stop rrweb", pp)
           }
           this.se = void 0
         }
@@ -8147,17 +8147,17 @@ export const modules = {
           if (!this.jn || 0 === this.$e) return !1;
           if (this.Pe) return !0;
           this.Pe = !0, this.Hn = void 0;
-          const xx = this.Oe;
+          const pp = this.Oe;
           return this.Nn(), this.qn(), this.jn.catch((() => {})).then((() => {
-            xx === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), Hf.info("stopped"))
+            pp === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), Za.info("stopped"))
           })).catch((() => {
-            this.Pe = !1, this.Un(), this.Fn(), Hf.info("stopped")
+            this.Pe = !1, this.Un(), this.Fn(), Za.info("stopped")
           })), !0
         }
         stop() {
           if (this.qn(), this.Ue) this.Xe();
           else if (this.zn()) return;
-          this.Ye(), this.tn(), this.Un(), this.Fn(), Hf.info("stopped")
+          this.Ye(), this.tn(), this.Un(), this.Fn(), Za.info("stopped")
         }
         Un() {
           this.Ke(void 0, {
@@ -8167,205 +8167,205 @@ export const modules = {
         flushBeforeIdentityReset() {
           (this.isStarted || this.Pe) && (this.Xe(), this.Ye())
         }
-        He(xx) {
+        He(pp) {
           this.Ue = !0, this.le = Date.now();
           try {
-            var Ex, Hx;
-            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (Ex = vf()) || void 0 === Ex || null === (Hx = Ex.resetSnapshotCostState) || void 0 === Hx || Hx.call(Ex), this.start("session_id_changed")
+            var op, gp;
+            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (op = Oa()) || void 0 === op || null === (gp = op.resetSnapshotCostState) || void 0 === gp || gp.call(op), this.start("session_id_changed")
           } finally {
             this.Ue = !1
           }
-          this.Ke(xx ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
+          this.Ke(pp ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
         }
-        Ke(xx) {
+        Ke(pp) {
           let {
-            preserveLogDedup: Ex = !1
+            preserveLogDedup: op = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.ge = !pr(xx), this.Hn = xx, pr(xx)) return void(Ex || (this.Vn = void 0));
+          if (this.ge = !qT(pp), this.Hn = pp, qT(pp)) return void(op || (this.Vn = void 0));
           if (this.Ue) return;
-          const Hx = `${this.sessionId}:${xx}`;
-          Hx !== this.Vn && (this.Vn = Hx, Hf.info(`holding buffer: ${xx}. nothing is uploaded until the user interacts with the page`))
+          const gp = `${this.sessionId}:${pp}`;
+          gp !== this.Vn && (this.Vn = gp, Za.info(`holding buffer: ${pp}. nothing is uploaded until the user interacts with the page`))
         }
         Rn() {
           this.isStarted || (this.we = !0), this.ge && (this.Ke(void 0), this.ye = !1, this.be && (this.be = !1, this.jt()), this.Gn())
         }
         discard() {
           let {
-            discardProducerEvents: xx = !1
+            discardProducerEvents: pp = !1
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.ge = !0, xx && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), Hf.info("discarded")
+          this.ge = !0, pp && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), Za.info("discarded")
         }
-        Qn(xx, Ex, Hx, Kx, rx) {
-          if (-1 === Hx) return this.me += 1, void Hf.warn("could not stringify event - dropping it to keep the rest of the recording");
-          const vx = {
-            $snapshot_bytes: Hx,
-            $snapshot_data: Ex,
-            $session_id: Kx,
-            $window_id: rx
+        Qn(pp, op, gp, Zp, Tp) {
+          if (-1 === gp) return this.me += 1, void Za.warn("could not stringify event - dropping it to keep the rest of the recording");
+          const zp = {
+            $snapshot_bytes: gp,
+            $snapshot_data: op,
+            $session_id: Zp,
+            $window_id: Tp
           };
-          "disabled" !== this.status ? (this.Zn(xx, Kx), this.Jn(vx)) : this.tn()
+          "disabled" !== this.status ? (this.Zn(pp, Zp), this.Jn(zp)) : this.tn()
         }
         Kn() {
           try {
             this.Xn()
-          } catch (xx) {
-            this.Se || (this.Se = !0, Hf.error("could not track full snapshot cost", xx))
+          } catch (pp) {
+            this.Se || (this.Se = !0, Za.error("could not track full snapshot cost", pp))
           }
         }
         Xn() {
-          var xx, Ex;
-          const Hx = null === (xx = vf()) || void 0 === xx || null === (Ex = xx.getLastSnapshotCost) || void 0 === Ex ? void 0 : Ex.call(xx);
-          Hx && Hx !== this.Wn && (this.Wn = Hx, 500 > Hx.durationMs || Hf.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
-            durationMs: Math.round(Hx.durationMs),
-            stylesheetMs: Math.round(Hx.stylesheetMs),
-            nodeCount: Hx.nodeCount,
-            cssRuleCount: Hx.cssRuleCount,
-            nonDeferrableCssRuleCount: Hx.nonDeferrableCssRuleCount,
-            deferredStylesheetCount: Hx.deferredStylesheetCount
+          var pp, op;
+          const gp = null === (pp = Oa()) || void 0 === pp || null === (op = pp.getLastSnapshotCost) || void 0 === op ? void 0 : op.call(pp);
+          gp && gp !== this.Wn && (this.Wn = gp, 500 > gp.durationMs || Za.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
+            durationMs: Math.round(gp.durationMs),
+            stylesheetMs: Math.round(gp.stylesheetMs),
+            nodeCount: gp.nodeCount,
+            cssRuleCount: gp.cssRuleCount,
+            nonDeferrableCssRuleCount: gp.nonDeferrableCssRuleCount,
+            deferredStylesheetCount: gp.deferredStylesheetCount
           }))
         }
-        Zn(xx, Ex) {
-          2 !== xx.type ? 3 === xx.type && (pr(this.Te) || this.Te === Ex || this.Re === Ex || (this.Re = Ex, Hf.info("incremental snapshot for a session with no full snapshot - requesting one", {
-            sessionId: Ex
-          }), this.jt())) : this.Te = Ex
+        Zn(pp, op) {
+          2 !== pp.type ? 3 === pp.type && (qT(this.Te) || this.Te === op || this.Re === op || (this.Re = op, Za.info("incremental snapshot for a session with no full snapshot - requesting one", {
+            sessionId: op
+          }), this.jt())) : this.Te = op
         }
-        Yn(xx) {
-          xx.counted && xx.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), xx.counted = !1, this.Ae = this.Ae.filter((Ex => Ex !== xx))
+        Yn(pp) {
+          pp.counted && pp.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), pp.counted = !1, this.Ae = this.Ae.filter((op => op !== pp))
         }
-        ti(xx, Ex, Hx) {
-          xx.processed || xx.generation !== this.Oe || (xx.processed = !0, this.Qn(xx.event, Ex, Hx, xx.targetSessionId, xx.targetWindowId))
+        ti(pp, op, gp) {
+          pp.processed || pp.generation !== this.Oe || (pp.processed = !0, this.Qn(pp.event, op, gp, pp.targetSessionId, pp.targetWindowId))
         }
-        ei(xx) {
+        ei(pp) {
           try {
-            let Ex, Hx = xx.event;
-            if (xx.compressionEnabled) try {
+            let op, gp = pp.event;
+            if (pp.compressionEnabled) try {
               ({
-                event: Hx,
-                size: Ex
-              } = tf(xx.event))
-            } catch (xx) {
-              Hf.warn("could not process queued compression event - will use uncompressed event", xx)
+                event: gp,
+                size: op
+              } = Ra(pp.event))
+            } catch (pp) {
+              Za.warn("could not process queued compression event - will use uncompressed event", pp)
             }
-            pr(Ex) && (Ex = nB(xx.event));
+            qT(op) && (op = kO(pp.event));
             try {
-              this.ti(xx, Hx, Ex)
-            } catch (xx) {
-              Hf.warn("could not capture queued compression event", xx)
+              this.ti(pp, gp, op)
+            } catch (pp) {
+              Za.warn("could not capture queued compression event", pp)
             }
           } finally {
-            this.Yn(xx)
+            this.Yn(pp)
           }
         }
         Xe() {
-          [...this.Ae].forEach((xx => {
+          [...this.Ae].forEach((pp => {
             try {
-              this.ei(xx)
-            } catch (xx) {
-              Hf.warn("could not drain queued compression event", xx)
+              this.ei(pp)
+            } catch (pp) {
+              Za.warn("could not drain queued compression event", pp)
             }
           }))
         }
-        ni(xx, Ex, Hx, Kx) {
-          var rx = this;
-          const Bx = {
-            event: xx,
-            compressionEnabled: Ex,
-            targetSessionId: Hx,
-            targetWindowId: Kx,
+        ni(pp, op, gp, Zp) {
+          var Tp = this;
+          const Op = {
+            event: pp,
+            compressionEnabled: op,
+            targetSessionId: gp,
+            targetWindowId: Zp,
             generation: this.Oe,
             processed: !1,
             counted: !0
           };
-          this.Ae.push(Bx), this.$e += 1;
-          const ox = (fx = vx((function*() {
+          this.Ae.push(Op), this.$e += 1;
+          const Dp = (ap = zp((function*() {
             try {
-              if (Bx.processed) return;
-              let Hx, Kx;
+              if (Op.processed) return;
+              let gp, Zp;
               try {
-                const rx = Ex ? Gf(xx) ? yield function(xx) {
-                  return Af.apply(this, arguments)
-                }(xx): tf(xx): {
-                  event: xx,
-                  size: nB(xx)
+                const Tp = op ? da(pp) ? yield function(pp) {
+                  return Fa.apply(this, arguments)
+                }(pp): Ra(pp): {
+                  event: pp,
+                  size: kO(pp)
                 };
-                Hx = rx.event, Kx = rx.size
-              } catch (Ex) {
-                Hf.warn("could not process queued compression event - will use uncompressed event", Ex), Hx = xx, Kx = nB(xx)
+                gp = Tp.event, Zp = Tp.size
+              } catch (op) {
+                Za.warn("could not process queued compression event - will use uncompressed event", op), gp = pp, Zp = kO(pp)
               }
-              rx.ti(Bx, Hx, Kx)
+              Tp.ti(Op, gp, Zp)
             } finally {
-              rx.Yn(Bx)
+              Tp.Yn(Op)
             }
           })), function() {
-            return fx.apply(this, arguments)
+            return ap.apply(this, arguments)
           });
-          var fx;
-          this.jn = this.jn ? this.jn.catch((() => {})).then(ox) : ox()
+          var ap;
+          this.jn = this.jn ? this.jn.catch((() => {})).then(Dp) : Dp()
         }
-        onRRwebEmit(xx) {
-          var Ex, Hx, Kx, rx, vx, Bx, ox, fx, cx, Tx, px, hx;
+        onRRwebEmit(pp) {
+          var op, gp, Zp, Tp, zp, Op, Dp, ap, Bp, Ip, lp, bp;
           if (!this._instance.sessionManager) return;
-          if (this.Cn(), !xx || !Tr(xx)) return;
-          if (4 === xx.type) {
-            const Ex = this.mn(xx.data.href);
-            if (this.xn = Ex, !Ex) return;
-            xx.data.href = Ex
+          if (this.Cn(), !pp || !jT(pp)) return;
+          if (4 === pp.type) {
+            const op = this.mn(pp.data.href);
+            if (this.xn = op, !op) return;
+            pp.data.href = op
           } else this.Sn();
-          if (null === (Ex = this.re) || void 0 === Ex || Ex.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((xx, Ex) => this.$n(xx, Ex))), this.Y.urlBlocked && (5 !== (Tx = xx).type || "recording paused" !== Tx.data.tag)) return;
-          2 === xx.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (px = this.Bn) || void 0 === px || px.reset(), null === (hx = this._instance.persistence) || void 0 === hx || hx.register_once({
-            $debug_first_full_snapshot_timestamp: xx.timestamp
+          if (null === (op = this.re) || void 0 === op || op.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((pp, op) => this.$n(pp, op))), this.Y.urlBlocked && (5 !== (Ip = pp).type || "recording paused" !== Ip.data.tag)) return;
+          2 === pp.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (lp = this.Bn) || void 0 === lp || lp.reset(), null === (bp = this._instance.persistence) || void 0 === bp || bp.register_once({
+            $debug_first_full_snapshot_timestamp: pp.timestamp
           }, void 0));
-          const Px = 2 === xx.type && (null === (Hx = this.re) || void 0 === Hx ? void 0 : Hx.hasPendingTriggers(this.sessionId));
-          Px && this.ii();
-          const Zx = this.Bn ? this.Bn.throttleMutations(xx) : xx;
-          if (!Zx) return void(!0 === this.de && this.he++);
-          const jx = function(xx) {
-              const Ex = xx;
-              if (Ex && Tr(Ex) && 6 === Ex.type && Tr(Ex.data) && "rrweb/console@1" === Ex.data.plugin) {
-                Ex.data.payload.payload.length > 10 && (Ex.data.payload.payload = Ex.data.payload.payload.slice(0, 10), Ex.data.payload.payload.push("...[truncated]"));
-                const Hx = [];
-                for (let xx = 0; Ex.data.payload.payload.length > xx; xx++) Hx.push(Ex.data.payload.payload[xx] && Ex.data.payload.payload[xx].length > 2e3 ? Ex.data.payload.payload[xx].slice(0, 2e3) + "...[truncated]" : Ex.data.payload.payload[xx]);
-                return Ex.data.payload.payload = Hx, xx
+          const jp = 2 === pp.type && (null === (gp = this.re) || void 0 === gp ? void 0 : gp.hasPendingTriggers(this.sessionId));
+          jp && this.ii();
+          const qp = this.Bn ? this.Bn.throttleMutations(pp) : pp;
+          if (!qp) return void(!0 === this.de && this.he++);
+          const Cp = function(pp) {
+              const op = pp;
+              if (op && jT(op) && 6 === op.type && jT(op.data) && "rrweb/console@1" === op.data.plugin) {
+                op.data.payload.payload.length > 10 && (op.data.payload.payload = op.data.payload.payload.slice(0, 10), op.data.payload.payload.push("...[truncated]"));
+                const gp = [];
+                for (let pp = 0; op.data.payload.payload.length > pp; pp++) gp.push(op.data.payload.payload[pp] && op.data.payload.payload[pp].length > 2e3 ? op.data.payload.payload[pp].slice(0, 2e3) + "...[truncated]" : op.data.payload.payload[pp]);
+                return op.data.payload.payload = gp, pp
               }
-              return xx
-            }(Zx),
-            Yx = function(xx) {
-              return nf(xx) ? xx.data.payload : null
-            }(jx),
-            Sx = function(xx) {
-              return wf(xx) ? xx.data.payload : null
-            }(jx),
-            dx = function(xx) {
-              return Qf(xx) ? xx.data.payload : null
-            }(jx);
-          Yx || Sx ? (null == Yx ? void 0 : Yx.lastActivityTimestamp) && (jx.timestamp = Yx.lastActivityTimestamp) : (null == dx ? void 0 : dx.sessionId) || this.ri(jx);
-          const Gx = null !== (Kx = null !== (rx = null !== (vx = null == Yx ? void 0 : Yx.currentSessionId) && void 0 !== vx ? vx : null == Sx ? void 0 : Sx.nextSessionId) && void 0 !== rx ? rx : null == dx ? void 0 : dx.sessionId) && void 0 !== Kx ? Kx : this.Xt,
-            ux = null !== (Bx = null !== (ox = null !== (fx = null == Yx ? void 0 : Yx.currentWindowId) && void 0 !== fx ? fx : null == Sx ? void 0 : Sx.nextWindowId) && void 0 !== ox ? ox : null == dx ? void 0 : dx.windowId) && void 0 !== Bx ? Bx : this.je;
-          if (!0 === this.de && ! function(xx) {
-              return Qf(xx) || nf(xx) || wf(xx)
-            }(jx)) return void(function(xx) {
-            return 2 === xx.type || 4 === xx.type || 3 === xx.type && 9 !== xx.data.source
-          }(jx) && this.he++);
-          2 === jx.type && (this.he = 0), dx && (jx.timestamp = dx.lastActivityTimestamp + dx.threshold);
-          const ax = this.ae;
-          this.ae = !0, Px ? this.kn(!0) : ax || this.kn();
-          const Rx = null === (cx = this._instance.config.session_recording.compress_events) || void 0 === cx || cx;
-          if (5 === jx.type && "$json_ld" === jx.data.tag) {
-            let Ex;
+              return pp
+            }(qp),
+            ip = function(pp) {
+              return sa(pp) ? pp.data.payload : null
+            }(Cp),
+            Up = function(pp) {
+              return Ja(pp) ? pp.data.payload : null
+            }(Cp),
+            rp = function(pp) {
+              return ya(pp) ? pp.data.payload : null
+            }(Cp);
+          ip || Up ? (null == ip ? void 0 : ip.lastActivityTimestamp) && (Cp.timestamp = ip.lastActivityTimestamp) : (null == rp ? void 0 : rp.sessionId) || this.ri(Cp);
+          const dp = null !== (Zp = null !== (Tp = null !== (zp = null == ip ? void 0 : ip.currentSessionId) && void 0 !== zp ? zp : null == Up ? void 0 : Up.nextSessionId) && void 0 !== Tp ? Tp : null == rp ? void 0 : rp.sessionId) && void 0 !== Zp ? Zp : this.Xt,
+            Vp = null !== (Op = null !== (Dp = null !== (ap = null == ip ? void 0 : ip.currentWindowId) && void 0 !== ap ? ap : null == Up ? void 0 : Up.nextWindowId) && void 0 !== Dp ? Dp : null == rp ? void 0 : rp.windowId) && void 0 !== Op ? Op : this.je;
+          if (!0 === this.de && ! function(pp) {
+              return ya(pp) || sa(pp) || Ja(pp)
+            }(Cp)) return void(function(pp) {
+            return 2 === pp.type || 4 === pp.type || 3 === pp.type && 9 !== pp.data.source
+          }(Cp) && this.he++);
+          2 === Cp.type && (this.he = 0), rp && (Cp.timestamp = rp.lastActivityTimestamp + rp.threshold);
+          const vp = this.ae;
+          this.ae = !0, jp ? this.kn(!0) : vp || this.kn();
+          const Sp = null === (Bp = this._instance.config.session_recording.compress_events) || void 0 === Bp || Bp;
+          if (5 === Cp.type && "$json_ld" === Cp.data.tag) {
+            let op;
             try {
-              Ex = sK ? this.mn(sK.location.href) : void 0
-            } catch (xx) {}
-            jx.data.href = Ex
+              op = gT ? this.mn(gT.location.href) : void 0
+            } catch (pp) {}
+            Cp.data.href = op
           }
-          if (this.$e > 0 || Rx && Gf(jx)) return void this.ni(jx, Rx, Gx, ux);
+          if (this.$e > 0 || Sp && da(Cp)) return void this.ni(Cp, Sp, dp, Vp);
           const {
-            event: tx,
-            size: Ax
-          } = Rx ? tf(jx) : {
-            event: jx,
-            size: nB(jx)
+            event: Rp,
+            size: Fp
+          } = Sp ? Ra(Cp) : {
+            event: Cp,
+            size: kO(Cp)
           };
-          this.Qn(jx, tx, Ax, Gx, ux)
+          this.Qn(Cp, Rp, Fp, dp, Vp)
         }
         get status() {
           return this.re ? this.re.getStatus({
@@ -8377,19 +8377,19 @@ export const modules = {
             eventTriggerMatching: this.tt,
             linkedFlagMatching: this.et,
             remoteConfig: this.ne
-          }) : KB
+          }) : OO
         }
-        log(xx) {
-          let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
-          var Hx;
-          null === (Hx = this._instance.sessionRecording) || void 0 === Hx || Hx.onRRwebEmit({
+        log(pp) {
+          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
+          var gp;
+          null === (gp = this._instance.sessionRecording) || void 0 === gp || gp.onRRwebEmit({
             type: 6,
             data: {
               plugin: "rrweb/console@1",
               payload: {
-                level: Ex,
+                level: op,
                 trace: [],
-                payload: [JSON.stringify(xx)]
+                payload: [JSON.stringify(pp)]
               }
             },
             timestamp: Date.now()
@@ -8399,24 +8399,24 @@ export const modules = {
           this.et.linkedFlagSeen = !0, this.jt(), this.Rn(), this.qt("linked_flag_overridden")
         }
         overrideSampling() {
-          var xx;
-          null === (xx = this._instance.persistence) || void 0 === xx || xx.register({
+          var pp;
+          null === (pp = this._instance.persistence) || void 0 === pp || pp.register({
             $session_is_sampled: this.sessionId,
             $replay_sample_rate: null
           }), this.jt(), this.Rn(), this.qt("sampling_overridden")
         }
-        overrideTrigger(xx) {
-          this.$n(xx), this.Rn()
+        overrideTrigger(pp) {
+          this.$n(pp), this.Rn()
         }
         oi() {
           try {
-            var xx;
-            const Ex = null == sK || null === (xx = sK.location) || void 0 === xx ? void 0 : xx.href;
-            if (!Ex) return;
-            const Hx = this.mn(Ex);
-            if (!Hx) return;
-            return new URL(Hx).hostname || void 0
-          } catch (xx) {
+            var pp;
+            const op = null == gT || null === (pp = gT.location) || void 0 === pp ? void 0 : pp.href;
+            if (!op) return;
+            const gp = this.mn(op);
+            if (!gp) return;
+            return new URL(gp).hostname || void 0
+          } catch (pp) {
             return
           }
         }
@@ -8429,64 +8429,64 @@ export const modules = {
           }), 2e3))
         }
         ai() {
-          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((xx => 5 === (null == xx ? void 0 : xx.type) && !nf(xx) && !wf(xx)))
+          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((pp => 5 === (null == pp ? void 0 : pp.type) && !sa(pp) && !Ja(pp)))
         }
         li() {
-          var xx, Ex;
-          return null !== (xx = null === (Ex = this.re) || void 0 === Ex ? void 0 : Ex.getPendingTriggerConditions(this.sessionId)) && void 0 !== xx ? xx : []
+          var pp, op;
+          return null !== (pp = null === (op = this.re) || void 0 === op ? void 0 : op.getPendingTriggerConditions(this.sessionId)) && void 0 !== pp ? pp : []
         }
-        ui(xx) {
-          if ("buffering" !== xx) return pr(this.ci) || this._instance.register_for_session({
-            [zv]: []
+        ui(pp) {
+          if ("buffering" !== pp) return qT(this.ci) || this._instance.register_for_session({
+            [Nz]: []
           }), void(this.ci = void 0);
-          const Ex = this.li();
-          if (0 === Ex.length) return pr(this.ci) || this._instance.register_for_session({
-            [zv]: []
+          const op = this.li();
+          if (0 === op.length) return qT(this.ci) || this._instance.register_for_session({
+            [Nz]: []
           }), void(this.ci = void 0);
-          const Hx = Ex.join(", "),
-            Kx = `${this.sessionId}:${Hx}`;
-          Kx !== this.ci && (this.ci = Kx, this._instance.register_for_session({
-            [zv]: Ex
-          }), Hf.info(`buffering: ${Hx}`))
+          const gp = op.join(", "),
+            Zp = `${this.sessionId}:${gp}`;
+          Zp !== this.ci && (this.ci = Zp, this._instance.register_for_session({
+            [Nz]: op
+          }), Za.info(`buffering: ${gp}`))
         }
         di() {
-          var xx;
-          return "memory" !== this._instance.config.persistence && !0 !== (null === (xx = this._instance.persistence) || void 0 === xx ? void 0 : xx.hi) && ho.At()
+          var pp;
+          return "memory" !== this._instance.config.persistence && !0 !== (null === (pp = this._instance.persistence) || void 0 === pp ? void 0 : pp.hi) && CD.At()
         }
         fi() {
-          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, ho.$t(this.an, this.Rt))
+          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, CD.$t(this.an, this.Rt))
         }
         Ln() {
           if (this.Ee || !this.di()) return;
           this.Ee = !0;
-          const xx = ho.Dt(this.an);
-          ho.Pt(this.an), Tr(xx) && fr(xx.data) && 0 !== xx.data.length && fr(xx.sizes) && xx.sizes.length === xx.data.length && jr(xx.size) && xx.sessionId === this.Xt && xx.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = xx))
+          const pp = CD.Dt(this.an);
+          CD.Pt(this.an), jT(pp) && lT(pp.data) && 0 !== pp.data.length && lT(pp.sizes) && pp.sizes.length === pp.data.length && rT(pp.size) && pp.sessionId === this.Xt && pp.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = pp))
         }
         Ye() {
-          let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          var Ex;
+          let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          var op;
           if (this.Nn(), this.ge) return this.Rt;
-          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (xx && this.fi(), this.Rt);
-          const Hx = this.Rt;
-          null === (Ex = this.re) || void 0 === Ex || Ex.ensureSamplingDecision(this.sessionId);
-          const rx = this.Ge(),
-            vx = this.status;
-          if (this.ui(vx), "buffering" === vx || "paused" === vx || "disabled" === vx || rx) return !xx || "active" !== vx && "sampled" !== vx || this.fi(), this.Gn(), this.Rt;
-          if (this.Rt !== Hx) return this.Rt;
-          if (Hx.data.length > 0) {
-            var Bx;
-            const xx = this.oi();
-            DB(Hx).forEach((Ex => {
+          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (pp && this.fi(), this.Rt);
+          const gp = this.Rt;
+          null === (op = this.re) || void 0 === op || op.ensureSamplingDecision(this.sessionId);
+          const Tp = this.Ge(),
+            zp = this.status;
+          if (this.ui(zp), "buffering" === zp || "paused" === zp || "disabled" === zp || Tp) return !pp || "active" !== zp && "sampled" !== zp || this.fi(), this.Gn(), this.Rt;
+          if (this.Rt !== gp) return this.Rt;
+          if (gp.data.length > 0) {
+            var Op;
+            const pp = this.oi();
+            nO(gp).forEach((op => {
               try {
-                var Hx;
-                null === (Hx = this.Be) || void 0 === Hx || Hx.trackSize(Ex.sessionId, Ex.size), this.mi(Kx(Kx(Kx(Kx({
-                  $snapshot_bytes: Ex.size,
-                  $snapshot_data: Ex.data,
-                  $session_id: Ex.sessionId,
-                  $window_id: Ex.windowId,
-                  $lib: Po.LIB_NAME,
-                  $lib_version: Po.LIB_VERSION,
-                  $snapshot_host: xx
+                var gp;
+                null === (gp = this.Be) || void 0 === gp || gp.trackSize(op.sessionId, op.size), this.mi(Zp(Zp(Zp(Zp({
+                  $snapshot_bytes: op.size,
+                  $snapshot_data: op.data,
+                  $session_id: op.sessionId,
+                  $window_id: op.windowId,
+                  $lib: iD.LIB_NAME,
+                  $lib_version: iD.LIB_VERSION,
+                  $snapshot_host: pp
                 }, this.fe > 0 ? {
                   $sdk_debug_replay_throttled_mutations_dropped: this.fe
                 } : {}), this.ve > 0 ? {
@@ -8496,27 +8496,27 @@ export const modules = {
                 } : {}), this.me > 0 ? {
                   $sdk_debug_replay_unstringifiable_events_dropped: this.me
                 } : {}))
-              } catch (xx) {
-                Hf.warn("could not capture snapshot chunk - skipping it", xx)
+              } catch (pp) {
+                Za.warn("could not capture snapshot chunk - skipping it", pp)
               }
-            })), pr(this.pi) || (ho.Pt(this.an), this.pi = void 0), null === (Bx = this.re) || void 0 === Bx || Bx.onFlushComplete()
+            })), qT(this.pi) || (CD.Pt(this.an), this.pi = void 0), null === (Op = this.re) || void 0 === Op || Op.onFlushComplete()
           }
           return this.tn()
         }
-        Jn(xx) {
-          var Ex;
-          const Hx = 2 + ((null === (Ex = this.Rt) || void 0 === Ex ? void 0 : Ex.data.length) || 0),
-            Kx = xx.$session_id,
-            rx = this.Rt.sessionId !== Kx;
-          if (rx || !0 !== this.de && !this.ge && this.Rt.size + xx.$snapshot_bytes + Hx > 943718.4) {
-            const Ex = this.Xt;
-            if (this.Rt = this.Ye(), this.Xt !== Ex) return;
-            rx && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = Kx, this.Rt.windowId = xx.$window_id
+        Jn(pp) {
+          var op;
+          const gp = 2 + ((null === (op = this.Rt) || void 0 === op ? void 0 : op.data.length) || 0),
+            Zp = pp.$session_id,
+            Tp = this.Rt.sessionId !== Zp;
+          if (Tp || !0 !== this.de && !this.ge && this.Rt.size + pp.$snapshot_bytes + gp > 943718.4) {
+            const op = this.Xt;
+            if (this.Rt = this.Ye(), this.Xt !== op) return;
+            Tp && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = Zp, this.Rt.windowId = pp.$window_id
           }
-          this.ge && (this.be || this.Rt.size + xx.$snapshot_bytes + Hx > 943718.4) ? this.be = !0 : (this.Rt.size += xx.$snapshot_bytes, this.Rt.data.push(xx.$snapshot_data), this.Rt.sizes.push(xx.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
+          this.ge && (this.be || this.Rt.size + pp.$snapshot_bytes + gp > 943718.4) ? this.be = !0 : (this.Rt.size += pp.$snapshot_bytes, this.Rt.data.push(pp.$snapshot_data), this.Rt.sizes.push(pp.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
         }
-        mi(xx) {
-          this._instance.capture("$snapshot", xx, {
+        mi(pp) {
+          this._instance.capture("$snapshot", pp, {
             _url: this._instance.requestRouter.endpointFor("api", this.oe),
             _noTruncate: !0,
             _batchKey: "recordings",
@@ -8524,18 +8524,18 @@ export const modules = {
           })
         }
         get Qe() {
-          var xx, Ex;
-          const Hx = null === (xx = this.Rt) || void 0 === xx ? void 0 : xx.data[(null === (Ex = this.Rt) || void 0 === Ex ? void 0 : Ex.data.length) - 1];
-          return Hx ? Hx.timestamp - this._sessionStartTimestamp : null
+          var pp, op;
+          const gp = null === (pp = this.Rt) || void 0 === pp ? void 0 : pp.data[(null === (op = this.Rt) || void 0 === op ? void 0 : op.data.length) - 1];
+          return gp ? gp.timestamp - this._sessionStartTimestamp : null
         }
         ii() {
           if (!this.Rt || 0 === this.Rt.data.length) return this.tn();
-          let xx = -1;
-          for (let Ex = this.Rt.data.length - 1; Ex >= 0; Ex--)
-            if (4 === this.Rt.data[Ex].type) {
-              xx = Ex;
+          let pp = -1;
+          for (let op = this.Rt.data.length - 1; op >= 0; op--)
+            if (4 === this.Rt.data[op].type) {
+              pp = op;
               break
-            } return 0 > xx ? this.tn() : (this.Rt.data = this.Rt.data.slice(xx), this.Rt.sizes = this.Rt.sizes.slice(xx), this.Rt.size = this.Rt.sizes.reduce(((xx, Ex) => xx + Ex), 0), this.Rt)
+            } return 0 > pp ? this.tn() : (this.Rt.data = this.Rt.data.slice(pp), this.Rt.sizes = this.Rt.sizes.slice(pp), this.Rt.size = this.Rt.sizes.reduce(((pp, op) => pp + op), 0), this.Rt)
         }
         tn() {
           return this.Rt = {
@@ -8546,21 +8546,21 @@ export const modules = {
             windowId: this.je
           }, this.Rt
         }
-        qt(xx, Ex) {
+        qt(pp, op) {
           this._instance.register_for_session({
-            [HB]: xx
-          }), Hf.info(xx.replace("_", " "), Ex), "session_id_changed" !== xx && this.Vt("$recording_started", Kx({
-            reason: xx
-          }, Ex))
+            [zO]: pp
+          }), Za.info(pp.replace("_", " "), op), "session_id_changed" !== pp && this.Vt("$recording_started", Zp({
+            reason: pp
+          }, op))
         }
-        gi(xx) {
-          var Ex;
-          return 3 === xx.type && -1 !== Kf.indexOf(null === (Ex = xx.data) || void 0 === Ex ? void 0 : Ex.source)
+        gi(pp) {
+          var op;
+          return 3 === pp.type && -1 !== Ta.indexOf(null === (op = pp.data) || void 0 === op ? void 0 : op.source)
         }
-        ri(xx) {
-          const Ex = this.gi(xx);
-          Ex || !0 === this.de || xx.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
-            eventTimestamp: xx.timestamp,
+        ri(pp) {
+          const op = this.gi(pp);
+          op || !0 === this.de || pp.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
+            eventTimestamp: pp.timestamp,
             lastActivityTimestamp: this.le,
             threshold: this.te,
             bufferLength: this.Rt.data.length,
@@ -8569,55 +8569,55 @@ export const modules = {
             windowId: this.je
           }), this.Ye());
           const {
-            windowId: Hx,
-            sessionId: Kx
-          } = this.Yt.checkAndGetSessionAndWindowId(!Ex, xx.timestamp);
-          let rx = !1;
-          if (Ex && (this.le = xx.timestamp, this.de)) {
-            const Ex = "unknown" === this.de;
-            this.de = !1, Ex || (this.Vt("sessionNoLongerIdle", {
+            windowId: gp,
+            sessionId: Zp
+          } = this.Yt.checkAndGetSessionAndWindowId(!op, pp.timestamp);
+          let Tp = !1;
+          if (op && (this.le = pp.timestamp, this.de)) {
+            const op = "unknown" === this.de;
+            this.de = !1, op || (this.Vt("sessionNoLongerIdle", {
               reason: "user activity",
-              type: xx.type
-            }), rx = !0)
+              type: pp.type
+            }), Tp = !0)
           }
-          const vx = this.Xt !== Kx,
-            Bx = this.je !== Hx;
-          if (this.je = Hx, this.Xt = Kx, vx || Bx) {
-            const xx = vx && !1 !== this.de;
-            xx && (this.de = "unknown"), this.He(xx)
-          } else if (Ex && this.Rn(), rx) {
-            var ox;
-            const xx = ["sampled", "active"].includes(this.status) || (null === (ox = this.re) || void 0 === ox ? void 0 : ox.hasPendingTriggers(this.sessionId));
-            this.he > 0 && xx && this.jt(), this.kn(), this.Mn()
+          const zp = this.Xt !== Zp,
+            Op = this.je !== gp;
+          if (this.je = gp, this.Xt = Zp, zp || Op) {
+            const pp = zp && !1 !== this.de;
+            pp && (this.de = "unknown"), this.He(pp)
+          } else if (op && this.Rn(), Tp) {
+            var Dp;
+            const pp = ["sampled", "active"].includes(this.status) || (null === (Dp = this.re) || void 0 === Dp ? void 0 : Dp.hasPendingTriggers(this.sessionId));
+            this.he > 0 && pp && this.jt(), this.kn(), this.Mn()
           }
         }
         ze() {
-          var xx;
-          null === (xx = this.re) || void 0 === xx || xx.clearConditionalRecordingPersistence()
+          var pp;
+          null === (pp = this.re) || void 0 === pp || pp.clearConditionalRecordingPersistence()
         }
         get sdkDebugProperties() {
-          var xx;
+          var pp;
           return {
             $recording_status: this.status,
             $sdk_debug_replay_flush_hold_reason: this.Hn,
             $sdk_debug_replay_internal_buffer_length: this.Rt.data.length,
             $sdk_debug_replay_internal_buffer_size: this.Rt.size,
             $sdk_debug_session_start: this._sessionStartTimestamp,
-            $sdk_debug_replay_flushed_size: null === (xx = this.Be) || void 0 === xx ? void 0 : xx.currentTrackedSize(this.sessionId),
+            $sdk_debug_replay_flushed_size: null === (pp = this.Be) || void 0 === pp ? void 0 : pp.currentTrackedSize(this.sessionId),
             $sdk_debug_replay_rrweb_error: this.ke,
-            [xB]: this.yi,
-            [EB]: this._e
+            [ZO]: this.yi,
+            [TO]: this._e
           }
         }
         get yi() {
-          var xx, Ex, Hx;
-          return !!this.se && (null === (xx = null === (Ex = Bf()) || void 0 === Ex || null === (Hx = Ex.isRecording) || void 0 === Hx ? void 0 : Hx.call(Ex)) || void 0 === xx || xx)
+          var pp, op, gp;
+          return !!this.se && (null === (pp = null === (op = Da()) || void 0 === op || null === (gp = op.isRecording) || void 0 === gp ? void 0 : gp.call(op)) || void 0 === pp || pp)
         }
         Dn() {
-          var xx;
+          var pp;
           if (this.se) return;
           this._e = !0;
-          const Ex = {
+          const op = {
               blockClass: "ph-no-capture",
               blockSelector: void 0,
               ignoreClass: "ph-ignore-input",
@@ -8639,136 +8639,136 @@ export const modules = {
               sampling: void 0,
               attributeFilter: void 0
             },
-            Hx = this._instance.config.session_recording;
-          for (const [Tx, px] of Object.entries(Hx || {}))
-            if (Tx in Ex)
-              if ("maskInputOptions" === Tx) Ex.maskInputOptions = Kx({
+            gp = this._instance.config.session_recording;
+          for (const [Ip, lp] of Object.entries(gp || {}))
+            if (Ip in op)
+              if ("maskInputOptions" === Ip) op.maskInputOptions = Zp({
                 password: !0
-              }, px);
-              else if ("sampling" === Tx) {
-            const xx = null != px ? px : {},
-              Hx = {};
-            pr(xx.mousemove) || (Hx.mousemove = xx.mousemove), pr(xx.mouseInteraction) || (Hx.mouseInteraction = xx.mouseInteraction), Ex.sampling = Hx
-          } else Ex[Tx] = px;
-          var rx, vx, Bx, ox;
-          !0 === (null == Hx ? void 0 : Hx.captureJsonLd) && !0 !== Ex.slimDOMOptions && "all" !== Ex.slimDOMOptions && (Ex.slimDOMOptions = Kx(Kx({}, Ex.slimDOMOptions), {}, {
+              }, lp);
+              else if ("sampling" === Ip) {
+            const pp = null != lp ? lp : {},
+              gp = {};
+            qT(pp.mousemove) || (gp.mousemove = pp.mousemove), qT(pp.mouseInteraction) || (gp.mouseInteraction = pp.mouseInteraction), op.sampling = gp
+          } else op[Ip] = lp;
+          var Tp, zp, Op, Dp;
+          !0 === (null == gp ? void 0 : gp.captureJsonLd) && !0 !== op.slimDOMOptions && "all" !== op.slimDOMOptions && (op.slimDOMOptions = Zp(Zp({}, op.slimDOMOptions), {}, {
             script: !0
-          })), this.dn && this.dn.enabled && (Ex.recordCanvas = !0, Ex.sampling = Kx(Kx({}, Ex.sampling), {}, {
+          })), this.dn && this.dn.enabled && (op.recordCanvas = !0, op.sampling = Zp(Zp({}, op.sampling), {}, {
             canvas: this.dn.fps
-          }), Ex.dataURLOptions = {
+          }), op.dataURLOptions = {
             type: "image/webp",
             quality: this.dn.quality
-          }, Ex.canvasResolutionScale = this.cn, Ex.canvasMasking = {
+          }, op.canvasResolutionScale = this.cn, op.canvasMasking = {
             configured: () => {
-              var xx;
-              return cr(null === (xx = this._instance.config.session_recording) || void 0 === xx || null === (xx = xx.canvasCapture) || void 0 === xx ? void 0 : xx.maskRegionsFn)
+              var pp;
+              return bT(null === (pp = this._instance.config.session_recording) || void 0 === pp || null === (pp = pp.canvasCapture) || void 0 === pp ? void 0 : pp.maskRegionsFn)
             },
-            regionsFn: xx => {
-              var Ex;
-              const Hx = null === (Ex = this._instance.config.session_recording) || void 0 === Ex || null === (Ex = Ex.canvasCapture) || void 0 === Ex ? void 0 : Ex.maskRegionsFn;
-              if (cr(Hx)) try {
-                var Kx;
-                return null !== (Kx = Hx(xx)) && void 0 !== Kx ? Kx : null
-              } catch (xx) {
-                return this.Ie || (this.Ie = !0, Hf.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", xx)), null
+            regionsFn: pp => {
+              var op;
+              const gp = null === (op = this._instance.config.session_recording) || void 0 === op || null === (op = op.canvasCapture) || void 0 === op ? void 0 : op.maskRegionsFn;
+              if (bT(gp)) try {
+                var Zp;
+                return null !== (Zp = gp(pp)) && void 0 !== Zp ? Zp : null
+              } catch (pp) {
+                return this.Ie || (this.Ie = !0, Za.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", pp)), null
               }
             }
-          }), this.ln && (Ex.maskAllInputs = null === (rx = this.ln.maskAllInputs) || void 0 === rx || rx, Ex.maskTextSelector = null !== (vx = this.ln.maskTextSelector) && void 0 !== vx ? vx : void 0, Ex.blockSelector = null !== (Bx = this.ln.blockSelector) && void 0 !== Bx ? Bx : void 0, Ex.maskAllElementAttributes = null !== (ox = this.ln.maskAllElementAttributes) && void 0 !== ox && ox), Ex.maskAllElementAttributes && Ex.maskAttributeFn && (Ex.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, Hf.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
-          const fx = Bf();
-          if (!fx) return void Hf.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
-          this.Bn = null !== (xx = this.Bn) && void 0 !== xx ? xx : new To(fx, {
+          }), this.ln && (op.maskAllInputs = null === (Tp = this.ln.maskAllInputs) || void 0 === Tp || Tp, op.maskTextSelector = null !== (zp = this.ln.maskTextSelector) && void 0 !== zp ? zp : void 0, op.blockSelector = null !== (Op = this.ln.blockSelector) && void 0 !== Op ? Op : void 0, op.maskAllElementAttributes = null !== (Dp = this.ln.maskAllElementAttributes) && void 0 !== Dp && Dp), op.maskAllElementAttributes && op.maskAttributeFn && (op.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, Za.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
+          const ap = Da();
+          if (!ap) return void Za.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
+          this.Bn = null !== (pp = this.Bn) && void 0 !== pp ? pp : new jD(ap, {
             refillRate: this._instance.config.session_recording.__mutationThrottlerRefillRate,
             bucketSize: this._instance.config.session_recording.__mutationThrottlerBucketSize,
-            onBlockedNode: (xx, Ex) => {
-              const Hx = `Too many mutations on node '${xx}'. Rate limiting. This could be due to SVG animations or something similar`;
-              Hf.info(Hx, {
-                node: Ex
-              }), this.log("[SessionRecording] " + Hx, "warn")
+            onBlockedNode: (pp, op) => {
+              const gp = `Too many mutations on node '${pp}'. Rate limiting. This could be due to SVG animations or something similar`;
+              Za.info(gp, {
+                node: op
+              }), this.log("[SessionRecording] " + gp, "warn")
             },
-            onDroppedAttributeMutations: xx => this.fe += xx,
+            onDroppedAttributeMutations: pp => this.fe += pp,
             bytesRefillRate: this._instance.config.session_recording.__mutationBytesRefillRate,
             bytesBucketSize: this._instance.config.session_recording.__mutationBytesBucketSize,
             resyncIntervalMs: this.In,
-            onDroppedOversizedMutation: xx => {
-              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += xx
+            onDroppedOversizedMutation: pp => {
+              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += pp
             },
             requestFullSnapshot: () => this.jt()
           });
-          const cx = this.vn();
-          if (this.se = fx(Kx(Kx({
-              emit: xx => {
-                this.onRRwebEmit(xx)
+          const Bp = this.vn();
+          if (this.se = ap(Zp(Zp({
+              emit: pp => {
+                this.onRRwebEmit(pp)
               },
-              plugins: cx,
-              errorHandler: (xx, Ex) => "rrweb" === Ex && (this.Me || (this.Me = !0, Hf.error("rrweb internal error - recording will continue but may be incomplete", xx)), !0)
-            }, Ex), {}, {
+              plugins: Bp,
+              errorHandler: (pp, op) => "rrweb" === op && (this.Me || (this.Me = !0, Za.error("rrweb internal error - recording will continue but may be incomplete", pp)), !0)
+            }, op), {}, {
               recordAfter: "DOMContentLoaded"
-            })), !this.se) return this.ke = !0, void Hf.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
-          this.ke = !1, !0 === (null == Hx ? void 0 : Hx.captureJsonLd) && Er && (null == sK ? void 0 : sK.MutationObserver) && !this._n && (this._n = function(xx, Ex, Hx) {
-            const Kx = new WeakMap,
-              rx = Hx.getCaptureState || (() => !0);
-            let vx = wo;
-            const Bx = function(xx, Ex) {
-                const Hx = Ex.attributeFilter;
-                return Ex.maskAllElementAttributes || Ex.maskAttributeFn || (null == Hx ? void 0 : Hx.length) && !Hx.includes("id") ? Xo : Hx => {
-                  const Kx = xx.getElementById(Hx);
-                  return !!Kx && "SCRIPT" !== Kx.nodeName && (!Ex.isRecordedElement || Ex.isRecordedElement(Kx)) && !so(Kx, Ex.blockClass, Ex.blockSelector)
+            })), !this.se) return this.ke = !0, void Za.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
+          this.ke = !1, !0 === (null == gp ? void 0 : gp.captureJsonLd) && TT && (null == gT ? void 0 : gT.MutationObserver) && !this._n && (this._n = function(pp, op, gp) {
+            const Zp = new WeakMap,
+              Tp = gp.getCaptureState || (() => !0);
+            let zp = kD;
+            const Op = function(pp, op) {
+                const gp = op.attributeFilter;
+                return op.maskAllElementAttributes || op.maskAttributeFn || (null == gp ? void 0 : gp.length) && !gp.includes("id") ? XD : gp => {
+                  const Zp = pp.getElementById(gp);
+                  return !!Zp && "SCRIPT" !== Zp.nodeName && (!op.isRecordedElement || op.isRecordedElement(Zp)) && !pa(Zp, op.blockClass, op.blockSelector)
                 }
-              }(xx, Hx),
-              ox = Ex => {
+              }(pp, gp),
+              Dp = op => {
                 try {
-                  const ox = rx();
-                  if (!vx || !1 === ox || !Ex.isConnected || Ex.ownerDocument !== xx || function(xx, Ex) {
-                      return so(xx, Ex.blockClass, Ex.blockSelector) || so(xx, Ex.maskTextClass, Ex.maskTextSelector)
-                    }(Ex, Hx)) return;
-                  const fx = function(xx) {
-                    let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xo,
-                      Hx = arguments.length > 2 ? arguments[2] : void 0;
-                    if (!xx || xx.length > wo) return null;
+                  const Dp = Tp();
+                  if (!zp || !1 === Dp || !op.isConnected || op.ownerDocument !== pp || function(pp, op) {
+                      return pa(pp, op.blockClass, op.blockSelector) || pa(pp, op.maskTextClass, op.maskTextSelector)
+                    }(op, gp)) return;
+                  const ap = function(pp) {
+                    let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XD,
+                      gp = arguments.length > 2 ? arguments[2] : void 0;
+                    if (!pp || pp.length > kD) return null;
                     try {
-                      const Kx = JSON.parse(xx),
-                        rx = {
-                          maskUrl: Hx,
+                      const Zp = JSON.parse(pp),
+                        Tp = {
+                          maskUrl: gp,
                           remainingNodes: 2048,
                           exceeded: !1
                         },
-                        vx = fr(Kx) ? Kx.map((xx => zo(xx, Ex, rx))) : zo(Kx, Ex, rx);
-                      if (rx.exceeded || Pr(vx) || fr(vx) && (!vx.length || vx.some(Pr))) return null;
-                      const Bx = JSON.stringify(vx);
-                      return Bx.length > 2e4 ? null : [vx, Bx]
-                    } catch (xx) {
+                        zp = lT(Zp) ? Zp.map((pp => fD(pp, op, Tp))) : fD(Zp, op, Tp);
+                      if (Tp.exceeded || iT(zp) || lT(zp) && (!zp.length || zp.some(iT))) return null;
+                      const Op = JSON.stringify(zp);
+                      return Op.length > 2e4 ? null : [zp, Op]
+                    } catch (pp) {
                       return null
                     }
-                  }(Ex.text, Bx, Hx.maskUrl);
-                  if (!fx) return void Kx.delete(Ex);
-                  const [cx, Tx] = fx;
-                  if (Pr(ox)) return void Kx.set(Ex, Tx);
-                  if (Kx.get(Ex) !== Tx) {
-                    if (Tx.length > vx) return void(vx = 0);
-                    Hx.emit(cx) && (Kx.set(Ex, Tx), vx -= Tx.length)
+                  }(op.text, Op, gp.maskUrl);
+                  if (!ap) return void Zp.delete(op);
+                  const [Bp, Ip] = ap;
+                  if (iT(Dp)) return void Zp.set(op, Ip);
+                  if (Zp.get(op) !== Ip) {
+                    if (Ip.length > zp) return void(zp = 0);
+                    gp.emit(Bp) && (Zp.set(op, Ip), zp -= Ip.length)
                   }
-                } catch (xx) {
+                } catch (pp) {
                   return
                 }
               };
             try {
-              const Hx = new Ex((xx => {
+              const gp = new op((pp => {
                 try {
-                  if (!vx || !1 === rx()) return;
-                  const Ex = xx => {
-                    for (const Ex of xf(xx)) ox(Ex)
+                  if (!zp || !1 === Tp()) return;
+                  const op = pp => {
+                    for (const op of oa(pp)) Dp(op)
                   };
-                  for (const Hx of xx)
-                    if ("childList" === Hx.type) No(Hx.target) && ox(Hx.target), Hx.addedNodes.forEach(Ex);
-                    else if ("characterData" === Hx.type) {
-                    const xx = Hx.target.parentNode;
-                    xx && No(xx) && ox(xx)
-                  } else "attributes" === Hx.type && No(Hx.target) && ox(Hx.target)
-                } catch (xx) {
+                  for (const gp of pp)
+                    if ("childList" === gp.type) KD(gp.target) && Dp(gp.target), gp.addedNodes.forEach(op);
+                    else if ("characterData" === gp.type) {
+                    const pp = gp.target.parentNode;
+                    pp && KD(pp) && Dp(pp)
+                  } else "attributes" === gp.type && KD(gp.target) && Dp(gp.target)
+                } catch (pp) {
                   return
                 }
               }));
-              return Hx.observe(xx, {
+              return gp.observe(pp, {
                 attributes: !0,
                 attributeFilter: ["type"],
                 characterData: !0,
@@ -8776,79 +8776,79 @@ export const modules = {
                 subtree: !0
               }), {
                 scan() {
-                  let Ex = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                  vx && !1 !== rx() && xf(xx.documentElement).forEach((xx => {
-                    Ex && Kx.delete(xx), ox(xx)
+                  let op = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                  zp && !1 !== Tp() && oa(pp.documentElement).forEach((pp => {
+                    op && Zp.delete(pp), Dp(pp)
                   }))
                 },
-                stop: () => Hx.disconnect()
+                stop: () => gp.disconnect()
               }
-            } catch (xx) {
+            } catch (pp) {
               return {
                 scan() {},
                 stop() {}
               }
             }
-          }(Er, sK.MutationObserver, {
-            maskUrl: xx => this.mn(xx),
-            attributeFilter: Ex.attributeFilter,
-            blockClass: Ex.blockClass,
-            blockSelector: Ex.blockSelector,
-            isRecordedElement: xx => fx.mirror.getId(xx) > 0,
-            maskAllElementAttributes: Ex.maskAllElementAttributes,
-            maskAttributeFn: Ex.maskAttributeFn,
-            maskTextClass: Ex.maskTextClass,
-            maskTextSelector: Ex.maskTextSelector,
+          }(TT, gT.MutationObserver, {
+            maskUrl: pp => this.mn(pp),
+            attributeFilter: op.attributeFilter,
+            blockClass: op.blockClass,
+            blockSelector: op.blockSelector,
+            isRecordedElement: pp => ap.mirror.getId(pp) > 0,
+            maskAllElementAttributes: op.maskAllElementAttributes,
+            maskAttributeFn: op.maskAttributeFn,
+            maskTextClass: op.maskTextClass,
+            maskTextSelector: op.maskTextSelector,
             getCaptureState: () => {
-              var xx;
-              return !0 !== (null === (xx = this._instance.config.session_recording) || void 0 === xx ? void 0 : xx.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
+              var pp;
+              return !0 !== (null === (pp = this._instance.config.session_recording) || void 0 === pp ? void 0 : pp.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
             },
-            emit: xx => this.wn(xx)
-          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = Yr(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
-            sessionRecordingOptions: Ex,
-            activePlugins: cx.map((xx => null == xx ? void 0 : xx.name))
+            emit: pp => this.wn(pp)
+          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = dT(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
+            sessionRecordingOptions: op,
+            activePlugins: Bp.map((pp => null == pp ? void 0 : pp.name))
           }), this.Vt("$posthog_config", {
             config: this._instance.config
           })
         }
-        tryAddCustomEvent(xx, Ex) {
-          return this.Vt(xx, Ex)
+        tryAddCustomEvent(pp, op) {
+          return this.Vt(pp, op)
         }
       };
-      rr.__PosthogExtensions__ = rr.__PosthogExtensions__ || {}, rr.__PosthogExtensions__.rrwebPlugins = {
-        getRecordConsolePlugin: xx => ({
+      DT.__PosthogExtensions__ = DT.__PosthogExtensions__ || {}, DT.__PosthogExtensions__.rrwebPlugins = {
+        getRecordConsolePlugin: pp => ({
           name: "rrweb/console@1",
-          observer: CK,
-          options: xx
+          observer: oT,
+          options: pp
         }),
-        getRecordNetworkPlugin: xx => ({
+        getRecordNetworkPlugin: pp => ({
           name: "rrweb/network@1",
-          observer: Vv,
-          options: xx
+          observer: Gz,
+          options: pp
         })
-      }, rr.__PosthogExtensions__.rrweb = {
-        record: VK,
+      }, DT.__PosthogExtensions__.rrweb = {
+        record: GZ,
         version: "v2",
-        wasMaxDepthReached: () => EH,
+        wasMaxDepthReached: () => Tg,
         resetMaxDepthState() {
-          EH = !1, xH = !1
+          Tg = !1, Zg = !1
         },
-        getLastSnapshotCost: () => Ux,
-        getMutationCost: () => Kx({}, mx),
-        getDeferredStylesheetStats: () => Kx({}, Lx),
-        getDiscardedDurationSamples: () => Fx,
-        getObserverInitFailures: () => iH.size ? Array.from(iH) : void 0,
+        getLastSnapshotCost: () => wp,
+        getMutationCost: () => Zp({}, Qp),
+        getDeferredStylesheetStats: () => Zp({}, Ep),
+        getDiscardedDurationSamples: () => kp,
+        getObserverInitFailures: () => Kg.size ? Array.from(Kg) : void 0,
         resetSnapshotCostState() {
-          Vx = 0, Ix = 0, lx = 0, Dx = 0, Fx = 0, yx = {
+          mp = 0, Wp = 0, cp = 0, Lp = 0, kp = 0, Gp = {
             durationMs: 0,
             stylesheetMs: 0,
             nodeCount: 0,
             cssRuleCount: 0,
             nonDeferrableCssRuleCount: 0,
             deferredStylesheetCount: 0
-          }, Ux = null, kx = null, Mx = [], Jx = 0, ex = 0, mx = {
+          }, wp = null, Pp = null, Hp = [], Yp = 0, xp = 0, Qp = {
             slowestBatchMs: 0
-          }, Lx = {
+          }, Ep = {
             deferredCount: 0,
             failedCount: 0,
             abandonedCount: 0,
@@ -8856,9 +8856,9 @@ export const modules = {
             slowestSliceMs: 0
           }
         }
-      }, rr.__PosthogExtensions__.initSessionRecording = (xx, Ex) => new Df(xx, Ex)
+      }, DT.__PosthogExtensions__.initSessionRecording = (pp, op) => new La(pp, op)
     }()
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

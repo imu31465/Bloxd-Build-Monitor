@@ -1,427 +1,794 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  53578: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => Rx
+  43295: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      e: () => Op,
+      f: () => Tp
     });
-    var Kx = Hx(76),
-      rx = Hx(7103),
-      vx = Hx(2105),
-      Bx = Hx(1311),
-      ox = Hx.n(Bx),
-      fx = Hx(1772),
-      cx = Hx(1391),
-      Tx = Hx(7080),
-      px = Hx(7092),
-      hx = Hx(7098),
-      Px = Hx(1482);
+    var Zp = gp(41099);
 
-    function Zx(xx) {
-      return xx.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-    }
-    Tx.d.registerLanguage("javascript", px.c), Tx.d.registerLanguage("typescript", hx.e);
-
-    function jx(xx, Ex) {
-      const Hx = Zx(xx).replace(/"/g, "&quot;");
-      return `<button type="button" class="DocsCopyButton ${Ex}" title="${Hx}" aria-label="${Hx}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
-    }
-
-    function Yx(xx, Ex) {
-      const Hx = [],
-        Kx = xx.toLowerCase(),
-        rx = Ex.toLowerCase();
-      let vx = 0;
-      for (; vx < xx.length;) {
-        const Bx = Kx.indexOf(rx, vx);
-        if (-1 === Bx) {
-          Hx.push(xx.slice(vx));
-          break
-        }
-        Bx > vx && Hx.push(xx.slice(vx, Bx)), Hx.push((0, Px.jsx)("mark", {
-          className: "DocsHighlight",
-          children: xx.slice(Bx, Bx + Ex.length)
-        }, Bx)), vx = Bx + Ex.length
+    function Tp(pp) {
+      const op = new Map;
+      for (const Zp of pp) {
+        var gp;
+        if (Zp) op.set(Zp.currency, (null !== (gp = op.get(Zp.currency)) && void 0 !== gp ? gp : 0) + Zp.amount)
       }
-      return Hx
-    }
-    var Sx = Hx(1700),
-      dx = Hx(1670),
-      Gx = Hx(37310),
-      ux = Hx(37319);
-    const ax = {
-        clientOptions: {
-          tabStep: "docsClientOptionsTab",
-          tabText: "codeEditor:tutorialClientOptionsTab",
-          pageStep: "docsClientOptions",
-          pageText: "codeEditor:tutorialClientOptions"
-        },
-        apiReference: {
-          tabStep: "docsApiReferenceTab",
-          tabText: "codeEditor:tutorialApiReferenceTab",
-          pageStep: "docsApiReference",
-          pageText: "codeEditor:tutorialApiReference"
-        },
-        callbacks: {
-          tabStep: "docsCallbacksTab",
-          tabText: "codeEditor:tutorialCallbacksTab",
-          pageStep: "docsCallbacks",
-          pageText: "codeEditor:tutorialCallbacks"
+      return [...op].map((pp => {
+        let [op, gp] = pp;
+        return {
+          currency: op,
+          amount: gp
         }
-      },
-      Rx = (0, Kx.memo)((function(xx) {
-        var Ex, Hx, Bx, px, hx, Rx, tx;
-        let {
-          popOutDocs: Ax,
-          hideDocs: bx,
-          tutorialEnabled: Qx
-        } = xx;
-        const [nx, wx] = (0, Kx.useState)(rx.e[0].id), Dx = (0, Kx.useRef)(null), Fx = (0, Kx.useRef)(null), [Xx, qx] = (0, Kx.useState)(""), [gx, Vx] = (0, Kx.useState)(0), [Ix, lx] = (0, Kx.useState)(null), [yx, Ux] = (0, Kx.useState)(!1), [kx, Mx] = (0, Kx.useState)(160), Jx = (0, Kx.useRef)(!1), ex = (0, Kx.useRef)(null), mx = (0, Gx.l)("docsOverview"), [Lx, Ox] = (0, Kx.useState)(0), Wx = Object.values(ax).some((xx => (null === xx || void 0 === xx ? void 0 : xx.tabStep) === mx));
-        (0, Kx.useEffect)((() => {
-          Wx && Xx.length > 0 && (qx(""), Ox((xx => xx + 1)))
-        }), [Wx, Xx]);
-        const ix = Xx.length > 0,
-          zx = (0, Kx.useMemo)((() => function(xx) {
-            if (!xx) return [];
-            const Ex = xx.toLowerCase(),
-              Hx = [];
-            for (const Kx of rx.e) {
-              const xx = Kx.content.toLowerCase();
-              let rx = 0,
-                vx = -1,
-                Bx = 0,
-                ox = xx.indexOf(Ex, Bx);
-              for (; - 1 !== ox;) - 1 === vx && (vx = ox), rx++, Bx = ox + Ex.length, ox = xx.indexOf(Ex, Bx);
-              if (0 === rx) continue;
-              const fx = Math.max(0, vx - 40),
-                cx = Math.min(Kx.content.length, vx + Ex.length + 40),
-                Tx = (fx > 0 ? "..." : "") + Kx.content.slice(fx, cx).replace(/\n/g, " ") + (cx < Kx.content.length ? "..." : "");
-              Hx.push({
-                doc: Kx,
-                matchCount: rx,
-                snippet: Tx
-              })
-            }
-            return Hx.sort(((xx, Ex) => Ex.matchCount - xx.matchCount)), Hx
-          }(Xx)), [Xx]),
-          Nx = ix ? null !== (Ex = null !== (Hx = null === (Bx = zx.find((xx => xx.doc.id === nx))) || void 0 === Bx ? void 0 : Bx.doc) && void 0 !== Hx ? Hx : null === (px = zx[0]) || void 0 === px ? void 0 : px.doc) && void 0 !== Ex ? Ex : null : null !== (hx = rx.e.find((xx => xx.id === nx))) && void 0 !== hx ? hx : rx.e[0],
-          {
-            t: Cx
-          } = (0, cx.J)(),
-          sx = Cx("codeEditor:copySnippet"),
-          xE = (0, Kx.useMemo)((() => Nx ? function(xx, Ex, Hx, Kx) {
-            let rx = Ex;
-            rx = rx.replace(/\r\n/g, "\n");
-            const vx = [];
-            rx = rx.replace(/```(\w*)\n([\s\S]*?)```/g, ((xx, Ex, Kx) => {
-              const rx = vx.length;
-              let Bx = Zx(Kx);
-              try {
-                Bx = Tx.d.highlight(Kx.trimEnd(), {
-                  language: Ex
-                }).value
-              } catch (ox) {
-                console.warn("Could not highlight documentation code block", ox)
-              }
-              return vx.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${Ex}"><code>${Bx}</code></pre>${jx(Hx,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${rx}\0`
-            })), rx = rx.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((Ex, Kx, rx) => {
-              const Bx = vx.length,
-                ox = 2 === Kx.length ? rx.replace(/^ (.*) $/, "$1") : rx;
-              let fx = Zx(ox);
-              try {
-                "apiReference" !== xx && "callbacks" !== xx || (fx = Tx.d.highlight(ox.trimEnd().replaceAll("\\|", "|"), {
-                  language: "typescript"
-                }).value)
-              } catch (cx) {
-                console.warn("Could not highlight documentation snippet", cx)
-              }
-              return vx.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${fx}</code>${jx(Hx,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${Bx}\0`
-            })), rx = Zx(rx), rx = rx.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), rx = rx.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), rx = rx.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), rx = rx.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), rx = rx.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), rx = rx.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((xx, Ex, Hx) => Hx.startsWith("#") ? `<a class="DocsAnchor" data-id="${Hx}">${Ex}</a>` : `<a href="${Hx}" target="_blank" rel="noopener noreferrer">${Ex}</a>`)), rx = rx.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((xx, Ex, Hx, Kx) => `<table class="DocsTable"><thead><tr>${Ex.split("|").slice(1,-1).map((xx=>`<th>${xx.trim()}</th>`)).join("")}</tr></thead><tbody>${Kx.trim().split("\n").map((xx=>`<tr>${xx.split("|").slice(1,-1).map((xx=>`<td>${xx.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), rx = rx.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((xx, Ex) => function(xx, Ex) {
-              const Hx = "*" === Ex,
-                Kx = [];
-              for (const ox of xx.split("\n")) {
-                const xx = ox.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
-                xx && Kx.push({
-                  indent: xx[1].replace(/\t/g, "  ").length,
-                  content: xx[2]
-                })
-              }
-              let rx = "";
-              const vx = [],
-                Bx = Hx ? "ol" : "ul";
-              for (const {
-                  indent: ox,
-                  content: fx
-                }
-                of Kx) {
-                for (; vx.length > 0 && ox < vx[vx.length - 1];) rx += `</${Bx}></li>`, vx.pop();
-                (0 === vx.length || ox > vx[vx.length - 1]) && (vx.length > 0 && (rx = rx.replace(/<\/li>$/, "")), rx += `<${Bx} class="DocsList">`, vx.push(ox)), rx += `<li class="DocsListItem">${fx}</li>`
-              }
-              for (; vx.length > 0;) rx += `</${Bx}>`, vx.pop(), vx.length > 0 && (rx += "</li>");
-              return rx
-            }(xx, Ex))), rx = rx.replace(/\n{2,}/g, "\n<br/>\n");
-            for (let Bx = 0; Bx < vx.length; Bx++) rx = rx.replace(`\0PLACEHOLDER_${Bx}\0`, vx[Bx]);
-            if (Kx) {
-              const xx = Zx(Kx).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-                Ex = new RegExp(xx, "gi");
-              rx = rx.replace(/([^<>]+)(?=<|$)/g, (xx => xx.replace(Ex, (xx => `<mark class="DocsHighlight">${xx}</mark>`))))
-            }
-            return rx
-          }(Nx.id, Nx.content, sx, ix ? Xx : void 0) : ""), [Nx, sx, ix, Xx]);
-        (0, Kx.useEffect)((() => {
-          const xx = Fx.current;
-          if (!xx) return;
-          const Ex = xx => {
-            var Ex, Hx, Kx, rx, vx;
-            const Bx = null === (Ex = (Hx = xx.target).closest) || void 0 === Ex ? void 0 : Ex.call(Hx, ".DocsCopyButton");
-            if (!Bx) return;
-            xx.preventDefault(), xx.stopPropagation();
-            const ox = null !== (Kx = null === (rx = Bx.parentElement) || void 0 === rx || null === (vx = rx.querySelector("code")) || void 0 === vx ? void 0 : vx.textContent) && void 0 !== Kx ? Kx : "";
-            navigator.clipboard.writeText(ox.trimEnd()).then((() => {
-              Bx.classList.add("Copied"), setTimeout((() => {
-                Bx.classList.remove("Copied")
-              }), 1500)
-            })).catch((xx => {
-              console.warn("Could not copy documentation code", xx)
-            }))
-          };
-          return xx.addEventListener("click", Ex, !0), () => {
-            xx.removeEventListener("click", Ex, !0)
-          }
-        }), []);
-        const [EE, HE] = (0, Kx.useState)(0);
-        (0, Kx.useEffect)((() => {
-          if (!ix || !Fx.current) return void HE(0);
-          const xx = Fx.current.querySelectorAll(".DocsHighlight").length;
-          HE(xx)
-        }), [ix, xE]), (0, Kx.useEffect)((() => {
-          if (null === Ix || !Fx.current) return;
-          lx(null);
-          const xx = Fx.current.querySelectorAll(".DocsHighlight");
-          if (0 === xx.length) return;
-          const Ex = Math.min(Ix, xx.length - 1);
-          Vx(Ex), xx.forEach((xx => {
-            xx.classList.remove("DocsHighlightActive")
-          })), xx[Ex].classList.add("DocsHighlightActive"), xx[Ex].scrollIntoView({
-            block: "center",
-            behavior: "smooth"
-          })
-        }), [Ix, xE]);
-        const KE = (0, Kx.useCallback)((xx => {
-            if (!Fx.current) return;
-            const Ex = Fx.current.querySelectorAll(".DocsHighlight");
-            if (0 === Ex.length) return;
-            const Hx = (gx + xx + Ex.length) % Ex.length;
-            Vx(Hx), lx(Hx)
-          }), [gx]),
-          rE = (0, Kx.useCallback)((xx => {
-            var Ex;
-            const Hx = null === (Ex = ax[xx]) || void 0 === Ex ? void 0 : Ex.tabStep;
-            Hx && Hx === mx && (0, ux.e)(Hx), xx !== nx ? (Ux(!0), wx(xx), Vx(0), Fx.current && (Fx.current.scrollTop = 0), ix && lx(0)) : Ux(!yx)
-          }), [ix, nx, yx, mx]),
-          vE = (0, Kx.useCallback)((xx => {
-            var Ex;
-            const Hx = Array.from((null === (Ex = Fx.current) || void 0 === Ex ? void 0 : Ex.querySelectorAll(".DocsH2, .DocsH3")) || []).find((Ex => {
-              var Hx;
-              return null === (Hx = Ex.textContent) || void 0 === Hx ? void 0 : Hx.includes(xx)
-            }));
-            Hx && Hx.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }), [Fx]),
-          BE = (0, Kx.useCallback)((xx => {
-            var Ex, Hx;
-            const Kx = null !== (Ex = null === (Hx = Dx.current) || void 0 === Hx ? void 0 : Hx.clientWidth) && void 0 !== Ex ? Ex : window.innerWidth,
-              rx = Math.max(120, Kx - 200);
-            return Math.min(Math.max(xx, 120), rx)
-          }), []),
-          oE = (0, Kx.useCallback)((() => {
-            var xx;
-            Jx.current && (Jx.current = !1, null === (xx = Dx.current) || void 0 === xx || xx.classList.remove("DocsSidebarResizing"))
-          }), []),
-          fE = (0, Kx.useCallback)((xx => {
-            var Ex;
-            xx.preventDefault(), Jx.current = !0, null === (Ex = Dx.current) || void 0 === Ex || Ex.classList.add("DocsSidebarResizing")
-          }), []);
-        (0, Kx.useEffect)((() => {
-          const xx = Dx.current,
-            Ex = xx => {
-              if (!Jx.current || !Dx.current) return;
-              const Ex = Dx.current.getBoundingClientRect().left;
-              Mx(BE(xx.clientX - Ex))
-            };
-          return window.addEventListener("mousemove", Ex), window.addEventListener("mouseup", oE), () => {
-            window.removeEventListener("mousemove", Ex), window.removeEventListener("mouseup", oE), null === xx || void 0 === xx || xx.classList.remove("DocsSidebarResizing")
-          }
-        }), [BE, oE]);
-        const cE = (0, Kx.useCallback)((xx => {
-          if (xx) {
-            const [Ex, Hx] = xx.slice(1).split("-");
-            Hx && (ex.current = {
-              docId: Ex,
-              subsection: Hx
-            }), Ex && rE(Ex)
-          }
-        }), [rE]);
-        (0, Kx.useEffect)((() => {
-          const xx = ex.current;
-          xx && nx === xx.docId && (setTimeout((() => {
-            vE(xx.subsection)
-          }), 0), ex.current = null)
-        })), (0, Kx.useEffect)((() => {
-          if (!Fx.current) return;
-          Fx.current.querySelectorAll("a.DocsAnchor").forEach((xx => {
-            xx.addEventListener("click", (Ex => {
-              Ex.preventDefault(), cE(xx.dataset.id)
-            }))
-          }))
-        }), [nx, cE]);
-        const TE = Object.values(ax).find((xx => (null === xx || void 0 === xx ? void 0 : xx.pageStep) === mx));
-        return (0, Px.jsx)(Gx.j, {
-          tutorial: "docsOverview",
-          step: null !== (Rx = null === TE || void 0 === TE ? void 0 : TE.pageStep) && void 0 !== Rx ? Rx : "docsPanel",
-          text: Cx(null !== (tx = null === TE || void 0 === TE ? void 0 : TE.pageText) && void 0 !== tx ? tx : "codeEditor:tutorialDocsPanel"),
-          enabled: Qx,
-          placement: "left",
-          onPrevious: TE ? void 0 : bx,
-          children: (0, Px.jsxs)("div", {
-            className: "DocsPanel",
-            ref: Dx,
-            children: [(0, Px.jsx)("div", {
-              className: "DocsPanelHeader",
-              "data-panel-drag": !0,
-              children: (0, Px.jsx)("span", {
-                className: "DocsPanelTitle",
-                children: Cx("general:docs")
-              })
-            }), (0, Px.jsxs)("div", {
-              className: "DocsPanelBody",
-              children: [(0, Px.jsxs)("div", {
-                className: "DocsSidebar",
-                style: {
-                  width: kx,
-                  minWidth: kx,
-                  maxWidth: kx
-                },
-                children: [(0, Px.jsx)(vx.b, {
-                  className: "DocsSearch",
-                  placeholderText: "\ud83d\udd0e Search docs...",
-                  onValueChange: xx => {
-                    qx(xx), Vx(0), lx(0)
-                  }
-                }, Lx), (0, Px.jsx)("div", {
-                  className: "DocsNavList",
-                  children: ix ? zx.map((xx => (0, Px.jsxs)("div", {
-                    className: ox()("DocsNavItem", "SearchResult", {
-                      Active: xx.doc.id === (null === Nx || void 0 === Nx ? void 0 : Nx.id)
-                    }),
-                    "data-pad-focusable": !0,
-                    onClick: () => {
-                      rE(xx.doc.id)
-                    },
-                    children: [(0, Px.jsxs)("div", {
-                      className: "SearchResultTitle",
-                      children: [xx.doc.title, (0, Px.jsx)("span", {
-                        className: "SearchResultCount",
-                        children: xx.matchCount
-                      })]
-                    }), (0, Px.jsx)("div", {
-                      className: "SearchResultSnippet",
-                      children: Yx(xx.snippet, Xx)
-                    })]
-                  }, xx.doc.id))) : rx.e.map((xx => {
-                    const Ex = (0, Px.jsxs)("div", {
-                        className: ox()("DocsNavItem", {
-                          Active: xx.id === (null === Nx || void 0 === Nx ? void 0 : Nx.id)
-                        }),
-                        "data-pad-focusable": !0,
-                        onClick: () => {
-                          rE(xx.id)
-                        },
-                        children: [(0, Px.jsx)("span", {
-                          className: "DocsNavItemTitle",
-                          children: xx.title
-                        }), xx.subsections && xx.id === (null === Nx || void 0 === Nx ? void 0 : Nx.id) && yx && (0, Px.jsx)("span", {
-                          className: "DocsNavItemSubsectionArrow",
-                          children: (0, Px.jsx)(Sx.c, {
-                            name: "angle-down"
-                          })
-                        }), xx.subsections && (xx.id !== (null === Nx || void 0 === Nx ? void 0 : Nx.id) || !yx) && (0, Px.jsx)("span", {
-                          className: "DocsNavItemSubsectionArrow",
-                          children: (0, Px.jsx)(Sx.c, {
-                            name: "angle-up"
-                          })
-                        })]
-                      }),
-                      Hx = ax[xx.id];
-                    return (0, Px.jsxs)(Kx.Fragment, {
-                      children: [Hx && (0, Px.jsx)(Gx.j, {
-                        tutorial: "docsOverview",
-                        step: Hx.tabStep,
-                        text: Cx(Hx.tabText),
-                        enabled: Qx,
-                        placement: "left",
-                        waitForClick: !0,
-                        children: Ex
-                      }), !Hx && Ex, yx && xx.subsections && xx.id === (null === Nx || void 0 === Nx ? void 0 : Nx.id) && xx.subsections.map((xx => (0, Px.jsx)("div", {
-                        className: "DocsNavItem DocsSubsection",
-                        "data-pad-focusable": !0,
-                        onClick: () => {
-                          vE(xx)
-                        },
-                        children: xx
-                      }, xx)))]
-                    }, xx.id)
-                  }))
-                }), (0, Px.jsx)("div", {
-                  className: "DocsSidebarButtonContainer",
-                  children: (0, Px.jsx)(dx.g, {
-                    tooltipInner: Cx("codeEditor:popOutDocsTooltip"),
-                    placement: "top",
-                    children: (0, Px.jsx)(fx.f, {
-                      className: "DocsSidebarButton",
-                      onClick: Ax,
-                      children: Cx("codeEditor:popOutDocs")
-                    })
-                  })
-                })]
-              }), (0, Px.jsx)("div", {
-                className: "DocsSidebarResizeHandle",
-                onMouseDown: fE
-              }), (0, Px.jsxs)("div", {
-                className: "DocsContentWrapper",
-                children: [ix && EE > 0 && (0, Px.jsxs)("div", {
-                  className: "DocsMatchNav",
-                  children: [(0, Px.jsxs)("span", {
-                    className: "DocsMatchNavLabel",
-                    children: [gx + 1, " / ", EE]
-                  }), (0, Px.jsx)("button", {
-                    className: "DocsMatchNavButton",
-                    onClick: () => {
-                      KE(-1)
-                    },
-                    children: "\u25b2"
-                  }), (0, Px.jsx)("button", {
-                    className: "DocsMatchNavButton",
-                    onClick: () => {
-                      KE(1)
-                    },
-                    children: "\u25bc"
-                  })]
-                }), (0, Px.jsx)("div", {
-                  className: "DocsContent",
-                  ref: Fx,
-                  dangerouslySetInnerHTML: {
-                    __html: xE
-                  }
-                })]
-              })]
-            })]
-          })
-        })
       }))
+    }
+
+    function zp(pp) {
+      let op = 0;
+      for (const gp of pp.achClaims) op += gp.achXp;
+      return {
+        keys: pp.achClaims.map((pp => {
+          let {
+            achKey: op
+          } = pp;
+          return op
+        })),
+        xp: op,
+        rewards: Tp(pp.achClaims.map((pp => {
+          let {
+            achReward: op
+          } = pp;
+          return op && {
+            currency: op.achCurrency,
+            amount: op.achAmount
+          }
+        }))),
+        newLevel: Zp.c ? pp.achNewLevel : null
+      }
+    }
+
+    function Op(pp, op) {
+      const gp = [pp.newLevel, op.newLevel].filter((pp => null !== pp));
+      return {
+        keys: [...pp.keys, ...op.keys],
+        xp: pp.xp + op.xp,
+        rewards: Tp([...pp.rewards, ...op.rewards]),
+        newLevel: 0 === gp.length ? null : Math.max(...gp)
+      }
+    }
+  },
+  43301: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => qp
+    });
+    var Zp = gp(4400),
+      Tp = gp(4406),
+      zp = gp(41060),
+      Op = gp(41080),
+      Dp = gp(43309),
+      ap = gp(38460),
+      Bp = gp(41099),
+      Ip = gp(43317),
+      lp = gp(4396);
+    class bp {
+      constructor(pp, op) {
+        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Dp.c)(op, "all");
+        this.record = pp, this.ql = op, this.isScopeUnlockable = gp, this.releaseNow = Zp
+      }
+      get release() {
+        return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
+      }
+      isUnlocked(pp) {
+        return Object.hasOwn(this.record.unlocks, pp)
+      }
+      isClaimed(pp) {
+        return Object.hasOwn(this.record.claims, pp)
+      }
+      isClaimable(pp) {
+        return this.isUnlocked(pp) && !this.isClaimed(pp) && null !== this.ql.getDefinition(pp) && this.release.isKeyShown(pp)
+      }
+      getClaimableKeys() {
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((op => {
+          var gp;
+          return this.isClaimable(op) && (null === pp || (null === (gp = (0, Zp.o)(op)) || void 0 === gp ? void 0 : gp.scope) === pp)
+        })).sort(((pp, op) => this.record.unlocks[pp] - this.record.unlocks[op]))
+      }
+      getCounter(pp, op) {
+        var gp;
+        return pp === Tp.kb && Tp.E.includes(op) ? this.getDerivedCounters()[op] : null !== (gp = this.record.counters[(0, Zp.h)(pp, op)]) && void 0 !== gp ? gp : 0
+      }
+      getDerivedCounters() {
+        const {
+          shown: pp
+        } = this.release;
+        let op = 0;
+        for (const Zp in this.record.unlocks) !Zp.startsWith(`${Tp.kb}/`) && pp.getDefinition(Zp) && op++;
+        const gp = pp.sets.filter((op => op !== pp.globalSet && this.isSetMastered(op))).length;
+        return {
+          modes_played: this.record.modesPlayed.length,
+          achievements_unlocked: op,
+          achievement_xp: this.getAchievementXp(),
+          games_mastered: gp
+        }
+      }
+      getShownDerivedCounters() {
+        const pp = this.getDerivedCounters(),
+          op = {};
+        for (const gp of Tp.E) {
+          const zp = (0, Zp.h)(Tp.kb, gp);
+          this.release.isCounterShown(zp) && (op[zp] = pp[gp])
+        }
+        return op
+      }
+      getAchievementXp() {
+        let pp = 0;
+        for (const op in this.record.claims) {
+          const gp = this.ql.getDefinition(op);
+          gp && this.isUnlocked(op) && (pp += (0, Tp.fb)(gp))
+        }
+        return pp
+      }
+      getPlayXp() {
+        var pp;
+        return Math.floor(null !== (pp = this.record.counters[Zp.d]) && void 0 !== pp ? pp : 0) * ap.c
+      }
+      getXp() {
+        return this.getPlayXp() + this.getAchievementXp()
+      }
+      getLevel() {
+        return (0, Bp.g)(this.getXp())
+      }
+      isSetMastered(pp) {
+        const op = (0, Tp.ib)(pp);
+        return (0, Tp.ib)(pp, Number.POSITIVE_INFINITY).length > 0 && op.length > 0 && op.every((op => this.isUnlocked((0, Zp.h)(pp.scope, op))))
+      }
+      applyIncrement(pp, op, gp, Zp) {
+        const Tp = this.addToSum(pp, op, gp);
+        return Tp ? this.unlockReachedTargets(Tp, op, Zp) : []
+      }
+      unlockCounterTargets(pp, op, gp) {
+        const Zp = this.getStoredCounterSet(pp, op, "sum");
+        return Zp ? this.unlockReachedTargets(Zp, op, gp) : []
+      }
+      applyMax(pp, op, gp, Zp) {
+        return this.raiseCounter(this.getStoredCounterSet(pp, op, "max"), pp, op, gp, Zp)
+      }
+      seedCounter(pp, op, gp, Zp) {
+        var Tp;
+        return this.raiseCounter(null !== (Tp = this.getStoredCounterSet(pp, op, "sum")) && void 0 !== Tp ? Tp : this.getStoredCounterSet(pp, op, "max"), pp, op, gp, Zp)
+      }
+      raiseCounter(pp, op, gp, Tp, zp) {
+        var Op;
+        if (!pp || !(Number.isSafeInteger(Tp) && Tp >= 0)) return console.warn(`Ignored achievement counter ${op}/${gp} raised to ${Tp}`), [];
+        const Dp = (0, Zp.h)(op, gp);
+        return Tp <= (null !== (Op = this.record.counters[Dp]) && void 0 !== Op ? Op : 0) ? [] : (this.record.counters[Dp] = Tp, this.unlockReachedTargets(pp, gp, zp))
+      }
+      unlock(pp, op, gp) {
+        return this.unlockWithoutMeta(pp, op, gp) ? [(0, Zp.h)(pp, op), ...this.evaluateDerivedUnlocks(gp)] : []
+      }
+      unlockWithoutMeta(pp, op, gp) {
+        const zp = (0, Zp.h)(pp, op),
+          Op = this.ql.getDefinition(zp);
+        return !Op || Op.progress || (0, Tp.mb)(Op, 1e3 * gp) ? (console.warn(`Ignored direct unlock of achievement ${zp}`), !1) : !(this.isUnlocked(zp) || !this.isScopeUnlockable(pp)) && (this.record.unlocks[zp] = gp, !0)
+      }
+      takeUnannouncedOutOfGame() {
+        const {
+          announcedOutOfGame: pp
+        } = this.record, op = lp.g.filter((op => this.isUnlocked(op) && !pp.includes(op)));
+        return this.record.announcedOutOfGame = (0, Op.m)([...pp, ...op]), op
+      }
+      markModePlayed(pp, op) {
+        const gp = this.ql.getModeKey(pp);
+        return !this.record.modesPlayed.includes(gp) && this.record.modesPlayed.length < Op.e && this.record.modesPlayed.push(gp), this.evaluateDerivedUnlocks(op)
+      }
+      evaluateDerivedUnlocks(pp) {
+        const op = this.release.shown.globalSet,
+          gp = [];
+        let Zp;
+        do {
+          Zp = gp.length;
+          const zp = this.getDerivedCounters();
+          for (const Zp of Tp.E) Object.hasOwn(op.counters, Zp) && gp.push(...this.unlockTargetsAt(op, Zp, zp[Zp], pp))
+        } while (gp.length > Zp);
+        return gp
+      }
+      getUnlockSteps(pp) {
+        return pp.map((pp => {
+          const op = this.ql.getDefinition(pp);
+          return {
+            key: pp,
+            unlockedAt: this.record.unlocks[pp],
+            xp: op ? (0, Tp.fb)(op) : 0
+          }
+        }))
+      }
+      claimWithoutMeta(pp, op) {
+        const gp = (0, Zp.o)(pp);
+        return !!(gp && this.isClaimable(pp) && this.isScopeUnlockable(gp.scope)) && (this.record.claims[pp] = op, !0)
+      }
+      getClaimSteps(pp) {
+        const op = pp.map((pp => {
+          const op = this.ql.getDefinition(pp);
+          return op ? (0, Tp.fb)(op) : 0
+        }));
+        let gp = this.getXp();
+        for (const Tp of op) gp -= Tp;
+        let Zp = (0, Bp.g)(gp).level;
+        return pp.map(((pp, Tp) => {
+          gp += op[Tp];
+          const zp = (0, Bp.g)(gp).level,
+            Op = {
+              key: pp,
+              xp: op[Tp],
+              newLevel: zp > Zp ? zp : null
+            };
+          return Zp = zp, Op
+        }))
+      }
+      setShowcase(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const gp = pp.length <= Op.h && new Set(pp).size === pp.length && pp.every((pp => this.isUnlocked(pp) && null !== this.ql.getDefinition(pp) && this.release.isKeyShown(pp)));
+        return gp && (this.record.showcase = [...pp], this.record.showcaseChosenAt = Math.max(op, this.record.showcaseChosenAt + 1)), gp
+      }
+      unlockStoredTargets(pp, op) {
+        const gp = this.ql.getAchievementSet(pp);
+        return gp ? Object.keys(gp.counters).flatMap((pp => "derived" === (0, Tp.I)(gp, pp) ? [] : this.unlockReachedTargets(gp, pp, op))) : []
+      }
+      getStoredCounterSet(pp, op, gp) {
+        const Zp = this.ql.getAchievementSet(pp);
+        return Zp && Object.hasOwn(Zp.counters, op) && (0, Tp.I)(Zp, op) === gp ? Zp : null
+      }
+      addToSum(pp, op, gp) {
+        var Tp;
+        const zp = this.getStoredCounterSet(pp, op, "sum");
+        if (!zp || !(Number.isSafeInteger(gp) && gp > 0)) return console.warn(`Ignored achievement increment of ${pp}/${op} by ${gp}`), null;
+        const Op = (0, Zp.h)(pp, op);
+        return this.record.counters[Op] = (null !== (Tp = this.record.counters[Op]) && void 0 !== Tp ? Tp : 0) + gp, zp
+      }
+      unlockReachedTargets(pp, op, gp) {
+        const Tp = this.unlockTargetsAt(pp, op, this.record.counters[(0, Zp.h)(pp.scope, op)], gp);
+        return Tp.length > 0 ? [...Tp, ...this.evaluateDerivedUnlocks(gp)] : []
+      }
+      unlockTargetsAt(pp, op, gp, zp) {
+        const Op = [];
+        if (!this.isScopeUnlockable(pp.scope)) return Op;
+        for (const Dp of (0, Tp.P)(pp, op)) {
+          const op = (0, Zp.h)(pp.scope, Dp),
+            ap = pp.achievements[Dp];
+          !(0, Tp.mb)(ap, 1e3 * zp) && !this.isUnlocked(op) && gp >= ap.progress.target && (this.record.unlocks[op] = zp, this.record.showcase = (0, Ip.c)(this.ql, op, this.record.showcase), Op.push(op))
+        }
+        return Op
+      }
+    }
+    const jp = (0, Zp.h)(Tp.kb, "modes_played");
+
+    function qp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zp.f;
+      const gp = {
+          ...(0, Op.i)(),
+          unlocks: {
+            ...pp.unlocks
+          },
+          claims: {
+            ...pp.claims
+          },
+          counters: {
+            ...pp.counters
+          }
+        },
+        Zp = (0, Dp.c)(op, pp.releasedScopes),
+        Tp = new bp(gp, op, void 0, Zp),
+        ap = {
+          ...pp.counters
+        };
+      for (const [zp, Op] of Object.entries(Tp.getShownDerivedCounters())) zp !== jp && (ap[zp] = Op);
+      const Bp = Tp.getClaimableKeys();
+      return {
+        hasRecord: pp.hasRecord,
+        releasedScopes: pp.releasedScopes,
+        shown: Zp.shown,
+        scopes: [...pp.scopes],
+        rewardScopes: [...pp.rewardScopes],
+        unlocks: pp.unlocks,
+        claims: pp.claims,
+        counters: ap,
+        xp: Tp.getXp(),
+        level: Tp.getLevel(),
+        unclaimed: Bp,
+        claimable: Bp.filter((gp => op.isClaimableIn(gp, pp.rewardScopes))),
+        showcase: Zp.shown.getKnownKeys(pp.showcase),
+        creatorGames: pp.creatorGames,
+        creatorSet: pp.creatorSet,
+        companions: pp.companions,
+        ...!0 === pp.hidden && {
+          hidden: !0
+        }
+      }
+    }
+  },
+  43290: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      AchievementClientState: () => Up,
+      achievementClientState: () => Vp
+    });
+    var Zp = gp(133),
+      Tp = gp(20),
+      zp = gp(41060),
+      Op = gp(41660),
+      Dp = gp(41080),
+      ap = gp(4400),
+      Bp = gp(43317),
+      Ip = gp(43315),
+      lp = gp(43295),
+      bp = gp(43301),
+      jp = gp(2611),
+      qp = gp(1817),
+      Cp = gp(1833);
+    class ip {
+      constructor() {
+        this.listeners = new Set, this.held = []
+      }
+      subscribe(pp) {
+        return this.listeners.add(pp), this.held.length > 0 && queueMicrotask((() => {
+          const pp = this.held;
+          this.held = [];
+          for (const op of pp) this.tell(op)
+        })), () => {
+          this.listeners.delete(pp)
+        }
+      }
+      emit(pp) {
+        0 === this.listeners.size ? this.held.push(pp) : this.tell(pp)
+      }
+      dropHeld() {
+        this.held = []
+      }
+      tell(pp) {
+        for (const op of this.listeners) op(pp)
+      }
+    }
+    class Up {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zp.f;
+        this.sender = pp, this.ql = op, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new ip, this.backfills = new ip, this.claimed = new ip, this.announced = new Set, this.snapshot = this.buildSnapshot(rp())
+      }
+      getSnapshot() {
+        return this.snapshot
+      }
+      subscribe(pp) {
+        return this.listeners.add(pp), () => {
+          this.listeners.delete(pp)
+        }
+      }
+      onUnlock(pp) {
+        return this.unlocks.subscribe(pp)
+      }
+      onBackfill(pp) {
+        return this.backfills.subscribe(pp)
+      }
+      onClaimed(pp) {
+        return this.claimed.subscribe(pp)
+      }
+      setRequestSender(pp) {
+        const op = this.sender;
+        return this.sender = pp, op
+      }
+      applyServerMessage(pp) {
+        const op = (0, Op.i)(pp);
+        op && this.apply(op)
+      }
+      setShowcase(pp) {
+        return pp.length <= Dp.h && new Set(pp).size === pp.length && pp.every((pp => Object.hasOwn(this.snapshot.unlocks, pp) && null !== this.snapshot.shown.getDefinition(pp))) && this.sendShown({
+          achKind: "setShowcase",
+          achKeys: [...pp]
+        }, {
+          ...this.snapshot,
+          showcase: [...pp]
+        })
+      }
+      claim(pp) {
+        const op = [...new Set(pp)].filter((pp => this.snapshot.claimable.includes(pp)));
+        let gp = !1;
+        for (let Zp = 0; Zp < op.length; Zp += Op.e) {
+          const pp = op.slice(Zp, Zp + Op.e);
+          if (!this.sendShown({
+              achKind: "claim",
+              achKeys: pp
+            }, this.withClaimed(pp))) break;
+          gp = !0
+        }
+        return gp
+      }
+      claimAll(pp) {
+        const op = this.snapshot.claimable.filter((op => {
+          var gp;
+          return null === pp || (null === (gp = (0, ap.o)(op)) || void 0 === gp ? void 0 : gp.scope) === pp
+        }));
+        return op.length > 0 && this.sendShown({
+          achKind: "claimAll",
+          achScope: pp
+        }, this.withClaimed(op))
+      }
+      sendShown(pp, op) {
+        const gp = this.snapshot;
+        return this.snapshot = op, this.notify(), !!this.sender.send(pp) || (this.snapshot === op && (this.snapshot = gp, this.notify()), !1)
+      }
+      apply(pp) {
+        switch (pp.achKind) {
+          case "snapshot":
+            return void this.applySnapshot(pp);
+          case "unlock":
+            return void this.applyUnlock(pp);
+          case "claimed": {
+            const op = (0, lp.d)(pp);
+            return this.markClaimed(op.keys), this.claimed.emit(op), void Tp.e.Zl("achievementsClaimed")
+          }
+          case "progress":
+            return this.snapshot = this.buildSnapshot({
+              ...this.snapshot,
+              hasRecord: !0,
+              counters: {
+                ...this.snapshot.counters,
+                ...pp.achCounters
+              }
+            }), void this.notify();
+          case "seeded":
+            for (const op of pp.achKeys) this.announced.add(op);
+            return void this.backfills.emit({
+              scope: pp.achScope,
+              keys: pp.achKeys
+            });
+          case "levelUp":
+            return;
+          case "ui":
+            return void this.applyShown(pp.achShown)
+        }
+      }
+      applyShown(pp) {
+        const op = !pp;
+        if (op !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), op)
+            for (const pp of [this.unlocks, this.backfills, this.claimed]) pp.dropHeld();
+          this.snapshot = this.buildSnapshot({
+            ...rp(),
+            ...op ? {
+              hidden: !0
+            } : {}
+          }), this.notify()
+        }
+      }
+      applySnapshot(pp) {
+        var op;
+        const gp = pp.achCreatorSet;
+        for (const Zp of this.announced) Object.hasOwn(pp.achUnlocks, Zp) || this.announced.delete(Zp);
+        this.snapshot = this.buildSnapshot({
+          hasRecord: !0,
+          releasedScopes: null !== (op = pp.achReleasedScopes) && void 0 !== op ? op : [],
+          scopes: pp.achScopes,
+          rewardScopes: pp.achRewardScopes,
+          unlocks: dp(pp.achUnlocks),
+          claims: dp(pp.achClaims),
+          counters: dp(pp.achCounters),
+          companions: dp(pp.achCompanions),
+          showcase: pp.achShowcase,
+          creatorGames: pp.achCreatorGames.map((pp => {
+            let {
+              achScope: op,
+              achGameName: gp,
+              achPlayedAt: Zp
+            } = pp;
+            return {
+              scope: op,
+              name: gp,
+              playedAt: Zp
+            }
+          })),
+          creatorSet: gp && {
+            game: {
+              scope: gp.achScope,
+              name: gp.achGameName
+            },
+            achievements: gp.achAchievements.map((pp => {
+              let {
+                achId: op,
+                achTitle: gp,
+                achDescription: Zp,
+                achTarget: Tp
+              } = pp;
+              return {
+                id: op,
+                title: gp,
+                description: Zp,
+                ...null === Tp ? {} : {
+                  target: Tp
+                }
+              }
+            }))
+          }
+        }), this.notify()
+      }
+      applyUnlock(pp) {
+        const {
+          achKey: op
+        } = pp;
+        if (this.announced.has(op)) return;
+        this.announced.add(op);
+        const gp = {
+            ...this.snapshot.unlocks,
+            [op]: pp.achUnlockedAt
+          },
+          Zp = (0, Bp.c)(this.ql, op, this.snapshot.showcase),
+          Tp = this.withCreatorGameFirst(op, pp.achUnlockedAt),
+          zp = pp.achWith,
+          Op = null === zp ? this.snapshot.companions : {
+            ...this.snapshot.companions,
+            [op]: zp
+          };
+        this.snapshot = this.buildSnapshot({
+          ...this.snapshot,
+          hasRecord: !0,
+          unlocks: gp,
+          showcase: Zp,
+          creatorGames: Tp,
+          companions: Op
+        }), this.notify(), this.unlocks.emit({
+          key: op,
+          unlockedAt: pp.achUnlockedAt,
+          companion: zp
+        })
+      }
+      markClaimed(pp) {
+        const op = this.withClaimed(pp);
+        op !== this.snapshot && (this.snapshot = op, this.notify())
+      }
+      withClaimed(pp) {
+        const op = pp.filter((pp => !Object.hasOwn(this.snapshot.claims, pp)));
+        if (0 === op.length) return this.snapshot;
+        const gp = Math.floor(Date.now() / 1e3),
+          Zp = dp(this.snapshot.claims);
+        for (const Tp of op) Zp[Tp] = gp;
+        return this.buildSnapshot({
+          ...this.snapshot,
+          claims: Zp
+        })
+      }
+      withCreatorGameFirst(pp, op) {
+        var gp;
+        const {
+          creatorGames: Zp,
+          creatorSet: Tp
+        } = this.snapshot, zp = null === (gp = (0, ap.o)(pp)) || void 0 === gp ? void 0 : gp.scope;
+        if (!Tp || zp !== Tp.game.scope) return Zp;
+        const Op = Zp.filter((pp => pp.scope !== zp));
+        return [{
+          scope: zp,
+          name: Tp.game.name,
+          playedAt: op
+        }, ...Op].slice(0, Dp.j)
+      }
+      buildSnapshot(pp) {
+        return (0, bp.c)(pp, this.ql)
+      }
+      notify() {
+        for (const pp of this.listeners) pp()
+      }
+    }
+
+    function rp() {
+      return {
+        hasRecord: !1,
+        releasedScopes: Ip.e.releasedSets,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: (0, Zp.i)(),
+        claims: (0, Zp.i)(),
+        counters: (0, Zp.i)(),
+        showcase: [],
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, Zp.i)()
+      }
+    }
+
+    function dp(pp) {
+      const op = (0, Zp.i)();
+      for (const gp in pp) op[gp] = pp[gp];
+      return op
+    }
+    const Vp = new Up(new class {
+      constructor() {
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, Cp.c.subscribe("connectedGameChanged", (() => {
+          (0, qp.b)().websocketUrl !== this.queuedFor && this.dropQueued()
+        }))
+      }
+      send(pp) {
+        if (null === (0, qp.b)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, qp.b)().websocketUrl), this.queued.push(pp);
+        try {
+          this.flush()
+        } catch (op) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", op), !1
+        }
+        return !0
+      }
+      dropQueued() {
+        this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
+      }
+      flush() {
+        const pp = Date.now();
+        for (; this.sentAtMs.length > 0 && pp - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
+          const op = this.queued.shift();
+          jp.gameBridge.send("achievementRequest", op), this.sentAtMs.push(pp)
+        }
+        this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
+          this.timer = null;
+          try {
+            this.flush()
+          } catch (pp) {
+            this.dropQueued(), console.warn("Dropped achievement requests", pp)
+          }
+        }), this.sentAtMs[0] + 1e4 - pp))
+      }
+    })
+  },
+  43315: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Ip,
+      f: () => ap,
+      h: () => Bp
+    });
+    var Zp = gp(41069),
+      Tp = gp(4415),
+      zp = gp(4400),
+      Op = gp(4406);
+
+    function Dp(pp) {
+      return (0, Tp.f)() || Zp.i.includes(pp)
+    }
+
+    function ap(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, Tp.f)() || (0, Zp.f)(pp, op, gp)
+    }
+
+    function Bp(pp, op) {
+      return op === Op.kb || (0, zp.k)(op) || ("all" === pp || pp.includes(op)) && Dp(op)
+    }
+    const Ip = {
+      writes: !0,
+      ui: !0,
+      disabledScopes: [],
+      releasedSets: (0, Tp.f)() ? "all" : [],
+      reason: "",
+      by: "",
+      changedAtMs: 0
+    };
+    new Set(Object.keys(Ip)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+  },
+  43309: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Cp
+    });
+    var Zp = gp(133),
+      Tp = gp(43315),
+      zp = gp(4400),
+      Op = gp(41060),
+      Dp = gp(4406);
+
+    function ap(pp) {
+      return (0, Dp.ib)(pp, Number.POSITIVE_INFINITY)
+    }
+
+    function Bp(pp) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ap(pp)).reduce(((op, gp) => op + (0, Dp.fb)(pp.achievements[gp])), 0)
+    }
+
+    function Ip(pp, op, gp) {
+      return ap(pp).filter((Zp => {
+        const Tp = pp.achievements[Zp].progress;
+        return (null === Tp || void 0 === Tp ? void 0 : Tp.counter) === op && Tp.target > gp
+      }))
+    }
+
+    function lp(pp) {
+      const op = op => (0, Tp.f)(pp.scope, op),
+        gp = op => (0, Tp.f)(pp.scope, op, "counter");
+      return Object.keys(pp.achievements).every(op) && Object.keys(pp.counters).every(gp) ? pp : {
+        ...pp,
+        achievements: (0, Zp.j)(pp.achievements, op),
+        counters: (0, Zp.j)(pp.counters, gp)
+      }
+    }
+    class bp {
+      constructor(pp, op) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = pp => (0, zp.k)(pp) || null !== this.shown.getAchievementSet(pp), this.isKeyShown = pp => {
+          var op;
+          const gp = null === (op = (0, zp.o)(pp)) || void 0 === op ? void 0 : op.scope;
+          return void 0 !== gp && ((0, zp.k)(gp) || null !== this.shown.getDefinition(pp))
+        }, this.isCounterShown = pp => {
+          const op = (0, zp.o)(pp);
+          if (!op) return !1;
+          if ((0, zp.k)(op.scope)) return !0;
+          const gp = this.shown.getAchievementSet(op.scope);
+          return null !== gp && Object.hasOwn(gp.counters, op.name)
+        };
+        const gp = pp.sets.filter((gp => gp !== pp.globalSet && (0, Tp.h)(op, gp.scope))).map(lp),
+          Zp = function(pp, op) {
+            const gp = op.reduce(((pp, op) => pp + ap(op).length), 0),
+              Zp = op.filter((pp => ap(pp).length > 0)).length,
+              Tp = [...Ip(pp, "achievements_unlocked", gp), ...Ip(pp, "games_mastered", Zp)],
+              zp = ap(pp).flatMap((op => {
+                const gp = pp.achievements[op].progress;
+                return "achievement_xp" === (null === gp || void 0 === gp ? void 0 : gp.counter) ? [{
+                  id: op,
+                  target: gp.target
+                }] : []
+              })).sort(((pp, op) => pp.target - op.target)),
+              Op = ap(pp).filter((pp => !Tp.includes(pp) && !zp.some((op => op.id === pp))));
+            let lp = Bp(pp, Op) + op.reduce(((pp, op) => pp + Bp(op)), 0),
+              bp = 0;
+            for (; bp < zp.length && zp[bp].target <= lp;) lp += (0, Dp.fb)(pp.achievements[zp[bp].id]), bp++;
+            if (Tp.push(...zp.slice(bp).map((pp => pp.id))), 0 === Tp.length) return pp;
+            const jp = {
+              ...pp.achievements
+            };
+            for (const Dp of Tp) delete jp[Dp];
+            return {
+              ...pp,
+              achievements: jp
+            }
+          }(lp(pp.globalSet), gp),
+          bp = [Zp, ...gp],
+          jp = bp.length === pp.sets.length && bp.every((op => pp.sets.includes(op)));
+        this.shown = jp ? pp : new Op.d(bp), this.scopes = bp.map((pp => {
+          let {
+            scope: op
+          } = pp;
+          return op
+        }))
+      }
+    }
+    const jp = new WeakMap,
+      qp = 16;
+
+    function Cp(pp, op) {
+      const gp = "all" === op ? "*" : [...op].sort().join(",");
+      let Zp = jp.get(pp);
+      Zp || (Zp = new Map, jp.set(pp, Zp));
+      let Tp = Zp.get(gp);
+      return Tp || (Zp.size >= qp && Zp.clear(), Tp = new bp(pp, op), Zp.set(gp, Tp)), Tp
+    }
+  },
+  43317: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Dp
+    });
+    var Zp = gp(4400),
+      Tp = gp(4406);
+
+    function zp(pp, op) {
+      var gp, zp;
+      const Op = (0, Zp.o)(op),
+        Dp = Op && pp.getAchievementSet(Op.scope),
+        ap = null === (gp = pp.getDefinition(op)) || void 0 === gp || null === (zp = gp.progress) || void 0 === zp ? void 0 : zp.counter;
+      return Dp && void 0 !== ap ? (0, Tp.ab)(Dp, ap).map((pp => (0, Zp.h)(Dp.scope, pp))) : []
+    }
+
+    function Op(pp, op, gp) {
+      const Zp = pp.indexOf(op);
+      return Zp >= 0 && Zp < pp.indexOf(gp) ? gp : op
+    }
+
+    function Dp(pp, op, gp) {
+      const Zp = zp(pp, op),
+        Tp = gp.map((pp => Op(Zp, pp, op)));
+      return [...new Set(Tp)]
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,280 +1,280 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  42217: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => vx,
-      h: () => Bx
+  43039: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      e: () => Op
     });
-    var Kx = Hx(30);
-    let rx = !1;
+    var Zp = gp(20);
+    let Tp = !1;
 
-    function vx() {
-      return rx
+    function zp() {
+      return Tp
     }
 
-    function Bx(xx) {
-      rx !== xx && (rx = xx, Kx.l.ap("replayViewer|videoExportChanged"))
+    function Op(pp) {
+      Tp !== pp && (Tp = pp, Zp.e.Zl("replayViewer|videoExportChanged"))
     }
   },
-  37661: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox,
-      c: () => vx,
-      f: () => rx
+  38568: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Dp,
+      d: () => zp,
+      f: () => Tp
     });
-    let Kx = "/";
+    let Zp = "/";
 
-    function rx(xx) {
-      Kx = xx
+    function Tp(pp) {
+      Zp = pp
     }
 
-    function vx() {
-      return Kx
+    function zp() {
+      return Zp
     }
-    let Bx = !1;
-    async function ox(xx, Ex) {
-      if (!Bx) {
-        Bx = !0;
+    let Op = !1;
+    async function Dp(pp, op) {
+      if (!Op) {
+        Op = !0;
         try {
           const [{
-            reloadBloxd: Kx
+            reloadBloxd: Zp
           }, {
-            NotificationProvider: rx
-          }] = await Promise.all([Promise.resolve().then((() => Hx(2185))), Promise.resolve().then((() => Hx(1662)))]);
-          if (!xx || !0 === await rx.showPromptPopup({
+            NotificationProvider: Tp
+          }] = await Promise.all([Promise.resolve().then((() => gp(2348))), Promise.resolve().then((() => gp(1840)))]);
+          if (!pp || !0 === await Tp.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Kx(Ex)
-        } catch (Kx) {
-          console.error("Leaving the replay failed", Kx)
+            }).getResult()) return void Zp(op)
+        } catch (Zp) {
+          console.error("Leaving the replay failed", Zp)
         }
-        Bx = !1
+        Op = !1
       }
     }
   },
-  40441: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => hx,
-      g: () => Tx,
-      j: () => Px,
-      n: () => px
+  41241: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => bp,
+      e: () => Ip,
+      f: () => jp,
+      h: () => lp
     });
-    var Kx = Hx(468),
-      rx = Hx(1105),
-      vx = Hx(1176),
-      Bx = Hx(42);
-    const ox = {
+    var Zp = gp(441),
+      Tp = gp(1184),
+      zp = gp(1274),
+      Op = gp(33);
+    const Dp = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      fx = "playSessionGameNameWithVariation",
-      cx = "wasMatchmakePlayer";
+      ap = "playSessionGameNameWithVariation",
+      Bp = "wasMatchmakePlayer";
 
-    function Tx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
-      (0, vx.h)(xx, ox)
+    function Ip() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
+      (0, zp.h)(pp, Dp)
     }
 
-    function px() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).setItem(cx, !0)
+    function lp() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).setItem(Bp, !0)
     }
 
-    function hx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
-      return (0, vx.e)(xx, ox)
+    function bp() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
+      return (0, zp.b)(pp, Dp)
     }
 
-    function Px(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx.m;
-      const Hx = (0, vx.e)(Ex, ox),
-        Tx = function(xx) {
-          const Ex = xx.getItem(fx);
-          return "string" !== typeof Ex ? null : Ex
-        }(Ex),
-        px = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).getItem(cx)
-        }(Ex);
-      let hx;
-      return hx = null !== Hx && null !== Tx && (0, vx.g)(Ex, ox) && function(xx, Ex, Hx) {
-          const rx = (0, Kx.Vb)(xx),
-            vx = (0, Kx.Vb)(Ex),
-            Bx = (0, Kx.Qb)(xx),
-            ox = (0, Kx.Qb)(Ex);
-          return !(rx !== vx || !Hx) || rx === vx && Bx === ox
-        }(Tx, xx, px) ? Hx : (0, rx.g)(), (0, vx.l)(Ex, ox, hx), Ex.setItem(fx, xx),
+    function jp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op.n;
+      const gp = (0, zp.b)(op, Dp),
+        Ip = function(pp) {
+          const op = pp.getItem(ap);
+          return "string" !== typeof op ? null : op
+        }(op),
+        lp = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).getItem(Bp)
+        }(op);
+      let bp;
+      return bp = null !== gp && null !== Ip && (0, zp.e)(op, Dp) && function(pp, op, gp) {
+          const Tp = (0, Zp.Ob)(pp),
+            zp = (0, Zp.Ob)(op),
+            Op = (0, Zp.Lb)(pp),
+            Dp = (0, Zp.Lb)(op);
+          return !(Tp !== zp || !gp) || Tp === zp && Op === Dp
+        }(Ip, pp, lp) ? gp : (0, Tp.g)(), (0, zp.l)(op, Dp, bp), op.setItem(ap, pp),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).removeItem(cx)
-        }(Ex), hx
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).removeItem(Bp)
+        }(op), bp
     }
   },
-  42278: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => hx,
-      f: () => ox,
-      i: () => Tx,
-      k: () => Bx,
-      o: () => fx,
-      q: () => px
+  43089: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => bp,
+      f: () => Dp,
+      j: () => Ip,
+      n: () => Op,
+      o: () => ap,
+      s: () => lp
     });
-    var Kx = Hx(5356);
-    let rx = null,
-      vx = null;
+    var Zp = gp(5657);
+    let Tp = null,
+      zp = null;
 
-    function Bx(xx, Ex) {
-      return rx = xx, vx = null, fx(Ex), () => {
-        rx === xx && (rx = null, vx = null)
+    function Op(pp, op) {
+      return Tp = pp, zp = null, ap(op), () => {
+        Tp === pp && (Tp = null, zp = null)
       }
     }
 
-    function ox() {
-      return null === vx ? null : {
-        ...vx
+    function Dp() {
+      return null === zp ? null : {
+        ...zp
       }
     }
 
-    function fx(xx) {
-      var Ex;
-      null !== (Ex = rx) && void 0 !== Ex && Ex(xx) && (vx = {
-        ...xx
+    function ap(pp) {
+      var op;
+      null !== (op = Tp) && void 0 !== op && op(pp) && (zp = {
+        ...pp
       })
     }
-    const cx = 1;
+    const Bp = 1;
 
-    function Tx() {
-      return function(xx, Ex) {
-        return null === xx ? Ex : null === Ex ? xx : Math.min(xx, Ex)
-      }("undefined" === typeof location ? null : function(xx) {
-        const Ex = new URLSearchParams(xx).get("renderDistanceMax");
-        if (null === Ex || !/^\d{1,2}$/.test(Ex)) return null;
-        const Hx = Number(Ex);
-        return Hx >= 1 && Hx <= 64 ? Hx : null
-      }(location.search), (0, Kx.k)() ? cx : null)
+    function Ip() {
+      return function(pp, op) {
+        return null === pp ? op : null === op ? pp : Math.min(pp, op)
+      }("undefined" === typeof location ? null : function(pp) {
+        const op = new URLSearchParams(pp).get("renderDistanceMax");
+        if (null === op || !/^\d{1,2}$/.test(op)) return null;
+        const gp = Number(op);
+        return gp >= 1 && gp <= 64 ? gp : null
+      }(location.search), (0, Zp.l)() ? Bp : null)
     }
 
-    function px(xx, Ex) {
-      return null === Ex ? xx : {
-        horizontal: Math.min(xx.horizontal, Ex),
-        vertical: xx.vertical
+    function lp(pp, op) {
+      return null === op ? pp : {
+        horizontal: Math.min(pp.horizontal, op),
+        vertical: pp.vertical
       }
     }
 
-    function hx(xx, Ex) {
-      return null === Ex ? xx : px(null !== xx && void 0 !== xx ? xx : {
+    function bp(pp, op) {
+      return null === op ? pp : lp(null !== pp && void 0 !== pp ? pp : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Ex)
+      }, op)
     }
   },
-  7160: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      d: () => vx,
-      f: () => ox
+  7427: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => ap,
+      e: () => zp,
+      f: () => Dp
     });
-    var Kx = Hx(3998),
-      rx = Hx(7162);
+    var Zp = gp(4213),
+      Tp = gp(7435);
 
-    function vx(xx) {
+    function zp(pp) {
       let {
-        action: Ex,
-        flags: Hx
-      } = xx;
-      return "mid-fire" === Ex && 0 !== (Hx & Kx.d.AltLeftClick)
+        action: op,
+        flags: gp
+      } = pp;
+      return "mid-fire" === op && 0 !== (gp & Zp.c.AltLeftClick)
     }
-    const Bx = new Set;
+    const Op = new Set;
 
-    function ox(xx) {
-      return Bx.add(xx), () => {
-        Bx.delete(xx)
+    function Dp(pp) {
+      return Op.add(pp), () => {
+        Op.delete(pp)
       }
     }
 
-    function fx(xx) {
-      const Ex = rx.e[255 & xx];
-      if (void 0 === Ex) return;
-      const Hx = xx >>> 8 & 255,
-        vx = {
-          action: Ex,
-          down: 0 !== (Hx & Kx.d.Down),
-          flags: Hx,
-          press: xx >>> 16
+    function ap(pp) {
+      const op = Tp.c[255 & pp];
+      if (void 0 === op) return;
+      const gp = pp >>> 8 & 255,
+        zp = {
+          action: op,
+          down: 0 !== (gp & Zp.c.Down),
+          flags: gp,
+          press: pp >>> 16
         };
-      for (const Kx of Bx) Kx(vx)
+      for (const Zp of Op) Zp(zp)
     }
   },
-  42294: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx,
-      f: () => vx
+  43107: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp,
+      f: () => zp
     });
-    let Kx = null;
+    let Zp = null;
 
-    function rx(xx, Ex) {
-      Kx = {
-        conn: xx,
-        reason: Ex
+    function Tp(pp, op) {
+      Zp = {
+        conn: pp,
+        reason: op
       }
     }
 
-    function vx(xx) {
-      var Ex;
-      const Hx = (null === (Ex = Kx) || void 0 === Ex ? void 0 : Ex.conn) === xx ? Kx.reason : null;
-      return Kx = null, Hx
+    function zp(pp) {
+      var op;
+      const gp = (null === (op = Zp) || void 0 === op ? void 0 : op.conn) === pp ? Zp.reason : null;
+      return Zp = null, gp
     }
   },
-  39900: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Tx,
-      g: () => fx,
-      k: () => ox,
-      l: () => cx
+  40731: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Ip,
+      e: () => ap,
+      f: () => Dp,
+      h: () => Bp
     });
-    var Kx = Hx(2442);
-    let rx = null,
-      vx = 0;
-    const Bx = new Set;
+    var Zp = gp(2623);
+    let Tp = null,
+      zp = 0;
+    const Op = new Set;
 
-    function ox() {
-      return rx
+    function Dp() {
+      return Tp
     }
 
-    function fx() {
-      return vx
+    function ap() {
+      return zp
     }
 
-    function cx(xx) {
-      rx = xx, vx++, (0, Kx.b)();
-      for (const Ex of Bx) Ex()
+    function Bp(pp) {
+      Tp = pp, zp++, (0, Zp.d)();
+      for (const op of Op) op()
     }
 
-    function Tx(xx) {
-      Bx.add(xx)
+    function Ip(pp) {
+      Op.add(pp)
     }
   },
-  42370: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      e: () => rx
+  43190: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      e: () => Tp
     });
-    let Kx = {
+    let Zp = {
       fire: () => {},
       close: () => {}
     };
 
-    function rx(xx) {
-      Kx = xx
+    function Tp(pp) {
+      Zp = pp
     }
 
-    function vx() {
-      return Kx
+    function zp() {
+      return Zp
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

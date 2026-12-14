@@ -1,30 +1,30 @@
 export const id = 74;
 export const ids = [74];
 export const modules = {
-  6989: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      A: () => Px,
-      D: () => Yx,
-      H: () => Bx,
-      I: () => Zx,
-      J: () => ux,
-      M: () => ax,
-      Q: () => Ax,
-      T: () => dx,
-      U: () => vx,
-      W: () => Sx,
-      X: () => Gx,
-      d: () => fx,
-      g: () => cx,
-      j: () => Tx,
-      k: () => Kx,
-      m: () => jx,
-      o: () => ox,
-      s: () => px,
-      t: () => hx,
-      x: () => rx
+  7235: (pp, op, gp) => {
+    gp.d(op, {
+      C: () => ip,
+      E: () => Op,
+      F: () => qp,
+      G: () => Vp,
+      I: () => vp,
+      M: () => Fp,
+      O: () => rp,
+      Q: () => zp,
+      T: () => Up,
+      U: () => dp,
+      e: () => ap,
+      h: () => Bp,
+      l: () => Ip,
+      o: () => Zp,
+      p: () => Cp,
+      q: () => Dp,
+      s: () => lp,
+      t: () => bp,
+      x: () => Tp,
+      y: () => jp
     });
-    const Kx = {
+    const Zp = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -104,96 +104,96 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      rx = "_vs2fs_location0";
+      Tp = "_vs2fs_location0";
 
-    function vx(xx) {
-      return xx.replace(`\nvec3 ${rx} = vec3(0);\n`, `\nout vec3 ${rx};\n`)
+    function zp(pp) {
+      return pp.replace(`\nvec3 ${Tp} = vec3(0);\n`, `\nout vec3 ${Tp};\n`)
     }
-    const Bx = 0,
-      ox = 4,
-      fx = 6,
-      cx = [0, 1, 2, 0, 2, 3],
-      Tx = 2048,
-      px = 4,
-      hx = 256,
-      Px = 64,
-      Zx = 268435456,
-      jx = 65536,
-      Yx = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const Op = 0,
+      Dp = 4,
+      ap = 6,
+      Bp = [0, 1, 2, 0, 2, 3],
+      Ip = 2048,
+      lp = 4,
+      bp = 256,
+      jp = 64,
+      qp = 268435456,
+      Cp = 65536,
+      ip = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function Sx(xx) {
-      return null === xx.name ? `#${xx.id}` : `#${xx.id} ${xx.name}`
+    function Up(pp) {
+      return null === pp.name ? `#${pp.id}` : `#${pp.id} ${pp.name}`
     }
-    const dx = [],
-      Gx = new WeakMap,
-      ux = new WeakMap,
-      ax = {
+    const rp = [],
+      dp = new WeakMap,
+      Vp = new WeakMap,
+      vp = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let Rx = 1;
-    const tx = new WeakMap;
+    let Sp = 1;
+    const Rp = new WeakMap;
 
-    function Ax(xx) {
-      if (null === xx) return 0;
-      let Ex = tx.get(xx);
-      return void 0 === Ex && (Ex = Rx++, tx.set(xx, Ex)), Ex
+    function Fp(pp) {
+      if (null === pp) return 0;
+      let op = Rp.get(pp);
+      return void 0 === op && (op = Sp++, Rp.set(pp, op)), op
     }
   },
-  6996: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx,
-      h: () => vx,
-      i: () => Bx,
-      m: () => ox
+  7241: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp,
+      h: () => zp,
+      k: () => Op,
+      n: () => Dp
     });
-    var Kx = Hx(6999);
-    const rx = 20,
-      vx = 24,
-      Bx = Reflect.apply;
+    var Zp = gp(7247);
+    const Tp = 20,
+      zp = 24,
+      Op = Reflect.apply;
 
-    function ox(xx, Ex, Hx) {
-      if (!xx) return;
-      const rx = xx[Ex];
-      if ("function" === typeof rx) {
-        const vx = Hx(rx);
-        xx[Ex] = vx, (0, Kx.i)(vx, rx)
+    function Dp(pp, op, gp) {
+      if (!pp) return;
+      const Tp = pp[op];
+      if ("function" === typeof Tp) {
+        const zp = gp(Tp);
+        pp[op] = zp, (0, Zp.n)(zp, Tp)
       }
     }
   },
-  54395: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      startStallDebug: () => RE
+  55568: (pp, op, gp) => {
+    gp.d(op, {
+      startStallDebug: () => Ao
     });
-    var Kx = Hx(7158),
-      rx = Hx(2888),
-      vx = Hx(6382),
-      Bx = Hx(6989),
-      ox = Hx(6996);
-    const fx = 5121,
-      cx = 5120,
-      Tx = 5125,
-      px = 5124,
-      hx = 5126,
-      Px = 32819,
-      Zx = 32820,
-      jx = 33635,
-      Yx = 33640,
-      Sx = 35899,
-      dx = 35902,
-      Gx = 34042,
-      ux = 36269,
-      ax = 33319,
-      Rx = 33320,
-      tx = 6410,
-      Ax = 6407,
-      bx = 36248,
-      Qx = 6408,
-      nx = 36249,
-      wx = new Map([
+    var Zp = gp(7419),
+      Tp = gp(1735),
+      zp = gp(6619),
+      Op = gp(7235),
+      Dp = gp(7241);
+    const ap = 5121,
+      Bp = 5120,
+      Ip = 5125,
+      lp = 5124,
+      bp = 5126,
+      jp = 32819,
+      qp = 32820,
+      Cp = 33635,
+      ip = 33640,
+      Up = 35899,
+      rp = 35902,
+      dp = 34042,
+      Vp = 36269,
+      vp = 33319,
+      Sp = 33320,
+      Rp = 6410,
+      Fp = 6407,
+      Ap = 36248,
+      yp = 6408,
+      sp = 36249,
+      Jp = new Map([
         [33321, 1],
         [33330, 1],
         [33329, 1],
@@ -227,141 +227,141 @@ export const modules = {
         [36168, 1]
       ]);
 
-    function Dx(xx, Ex) {
-      switch (Ex) {
-        case Px:
-        case Zx:
-        case jx:
+    function Lp(pp, op) {
+      switch (op) {
+        case jp:
+        case qp:
+        case Cp:
           return 2;
-        case Yx:
-        case Sx:
-        case dx:
-        case Gx:
+        case ip:
+        case Up:
+        case rp:
+        case dp:
           return 4;
-        case ux:
+        case Vp:
           return 8
       }
-      return (Ex === fx || Ex === cx ? 1 : Ex === hx || Ex === Tx || Ex === px ? 4 : 2) * function(xx) {
-        switch (xx) {
-          case ax:
-          case Rx:
-          case tx:
+      return (op === ap || op === Bp ? 1 : op === bp || op === Ip || op === lp ? 4 : 2) * function(pp) {
+        switch (pp) {
+          case vp:
+          case Sp:
+          case Rp:
             return 2;
-          case Ax:
-          case bx:
+          case Fp:
+          case Ap:
             return 3;
-          case Qx:
-          case nx:
+          case yp:
+          case sp:
             return 4;
           default:
             return 1
         }
-      }(xx)
+      }(pp)
     }
 
-    function Fx(xx) {
-      var Ex;
-      return null !== (Ex = wx.get(xx)) && void 0 !== Ex ? Ex : 4
+    function kp(pp) {
+      var op;
+      return null !== (op = Jp.get(pp)) && void 0 !== op ? op : 4
     }
 
-    function Xx(xx, Ex, Hx, Kx) {
-      let rx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        vx = 0;
-      for (let Bx = 0; Bx < Math.max(1, Ex); Bx++) vx += Math.max(1, Hx >> Bx) * Math.max(1, Kx >> Bx) * rx;
-      return vx * Fx(xx)
+    function Mp(pp, op, gp, Zp) {
+      let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        zp = 0;
+      for (let Op = 0; Op < Math.max(1, op); Op++) zp += Math.max(1, gp >> Op) * Math.max(1, Zp >> Op) * Tp;
+      return zp * kp(pp)
     }
 
-    function qx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (xx instanceof ArrayBuffer) return xx.byteLength;
-      if (!ArrayBuffer.isView(xx)) return 0;
-      const Kx = "BYTES_PER_ELEMENT" in xx ? xx.BYTES_PER_ELEMENT : 1,
-        rx = xx.byteLength / Kx,
-        vx = Hx > 0 ? Hx : rx - Ex;
-      return Math.max(0, vx) * Kx
+    function np(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (pp instanceof ArrayBuffer) return pp.byteLength;
+      if (!ArrayBuffer.isView(pp)) return 0;
+      const Zp = "BYTES_PER_ELEMENT" in pp ? pp.BYTES_PER_ELEMENT : 1,
+        Tp = pp.byteLength / Zp,
+        zp = gp > 0 ? gp : Tp - op;
+      return Math.max(0, zp) * Zp
     }
 
-    function gx(xx) {
-      return "number" === typeof xx ? xx : 0
+    function Xp(pp) {
+      return "number" === typeof pp ? pp : 0
     }
 
-    function Vx(xx, Ex, Hx, Kx, rx) {
-      var vx, Bx, ox;
-      const fx = function(xx) {
-          var Ex, Hx, Kx, rx, vx, Bx, ox, fx;
-          if ("object" !== typeof xx || null === xx || ArrayBuffer.isView(xx)) return null;
-          const cx = null !== (Ex = null === (Hx = xx.constructor) || void 0 === Hx ? void 0 : Hx.name) && void 0 !== Ex ? Ex : "image",
-            Tx = xx,
-            px = null !== (Kx = null !== (rx = null !== (vx = Tx.naturalWidth) && void 0 !== vx ? vx : Tx.videoWidth) && void 0 !== rx ? rx : Tx.displayWidth) && void 0 !== Kx ? Kx : Tx.width,
-            hx = null !== (Bx = null !== (ox = null !== (fx = Tx.naturalHeight) && void 0 !== fx ? fx : Tx.videoHeight) && void 0 !== ox ? ox : Tx.displayHeight) && void 0 !== Bx ? Bx : Tx.height;
-          return "number" !== typeof px || "number" !== typeof hx ? null : {
-            kind: cx,
-            width: px,
-            height: hx
+    function mp(pp, op, gp, Zp, Tp) {
+      var zp, Op, Dp;
+      const ap = function(pp) {
+          var op, gp, Zp, Tp, zp, Op, Dp, ap;
+          if ("object" !== typeof pp || null === pp || ArrayBuffer.isView(pp)) return null;
+          const Bp = null !== (op = null === (gp = pp.constructor) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : "image",
+            Ip = pp,
+            lp = null !== (Zp = null !== (Tp = null !== (zp = Ip.naturalWidth) && void 0 !== zp ? zp : Ip.videoWidth) && void 0 !== Tp ? Tp : Ip.displayWidth) && void 0 !== Zp ? Zp : Ip.width,
+            bp = null !== (Op = null !== (Dp = null !== (ap = Ip.naturalHeight) && void 0 !== ap ? ap : Ip.videoHeight) && void 0 !== Dp ? Dp : Ip.displayHeight) && void 0 !== Op ? Op : Ip.height;
+          return "number" !== typeof lp || "number" !== typeof bp ? null : {
+            kind: Bp,
+            width: lp,
+            height: bp
           }
-        }(xx),
-        cx = "number" === typeof Kx ? Kx : null !== (vx = null === fx || void 0 === fx ? void 0 : fx.width) && void 0 !== vx ? vx : 0,
-        Tx = "number" === typeof rx ? rx : null !== (Bx = null === fx || void 0 === fx ? void 0 : fx.height) && void 0 !== Bx ? Bx : 0;
+        }(pp),
+        Bp = "number" === typeof Zp ? Zp : null !== (zp = null === ap || void 0 === ap ? void 0 : ap.width) && void 0 !== zp ? zp : 0,
+        Ip = "number" === typeof Tp ? Tp : null !== (Op = null === ap || void 0 === ap ? void 0 : ap.height) && void 0 !== Op ? Op : 0;
       return {
-        bytes: cx * Tx * Dx(gx(Ex), gx(Hx)),
+        bytes: Bp * Ip * Lp(Xp(op), Xp(gp)),
         alloc: 0,
-        w: cx,
-        h: Tx,
-        kind: null !== (ox = null === fx || void 0 === fx ? void 0 : fx.kind) && void 0 !== ox ? ox : "image"
+        w: Bp,
+        h: Ip,
+        kind: null !== (Dp = null === ap || void 0 === ap ? void 0 : ap.kind) && void 0 !== Dp ? Dp : "image"
       }
     }
 
-    function Ix(xx, Ex, Hx, Kx, rx, vx) {
-      const Bx = gx(Ex),
-        ox = gx(Hx),
-        fx = Bx * ox * Math.max(1, gx(Kx)) * Dx(gx(rx), gx(vx));
-      return null === xx || void 0 === xx ? {
+    function Wp(pp, op, gp, Zp, Tp, zp) {
+      const Op = Xp(op),
+        Dp = Xp(gp),
+        ap = Op * Dp * Math.max(1, Xp(Zp)) * Lp(Xp(Tp), Xp(zp));
+      return null === pp || void 0 === pp ? {
         bytes: 0,
-        alloc: fx,
-        w: Bx,
-        h: ox,
+        alloc: ap,
+        w: Op,
+        h: Dp,
         kind: ""
-      } : "number" === typeof xx ? {
-        bytes: fx,
+      } : "number" === typeof pp ? {
+        bytes: ap,
         alloc: 0,
-        w: Bx,
-        h: ox,
+        w: Op,
+        h: Dp,
         kind: "unpackBuffer"
-      } : ArrayBuffer.isView(xx) ? {
-        bytes: fx,
+      } : ArrayBuffer.isView(pp) ? {
+        bytes: ap,
         alloc: 0,
-        w: Bx,
-        h: ox,
+        w: Op,
+        h: Dp,
         kind: ""
-      } : Vx(xx, rx, vx, Bx, ox)
+      } : mp(pp, Tp, zp, Op, Dp)
     }
 
-    function lx(xx, Ex, Hx) {
+    function cp(pp, op, gp) {
       return {
-        bytes: "number" === typeof xx ? xx : qx(xx),
+        bytes: "number" === typeof pp ? pp : np(pp),
         alloc: 0,
-        w: gx(Ex),
-        h: gx(Hx),
+        w: Xp(op),
+        h: Xp(gp),
         kind: "compressed"
       }
     }
 
-    function yx(xx, Ex, Hx, Kx) {
+    function Gp(pp, op, gp, Zp) {
       return {
-        bytes: qx(xx, gx(Hx), gx(Kx)),
-        alloc: Ex,
+        bytes: np(pp, Xp(gp), Xp(Zp)),
+        alloc: op,
         w: null,
         h: null,
         kind: ""
       }
     }
-    class Ux {
-      constructor(xx, Ex) {
-        this.cols = xx, this.max = Ex, this.rows = [], this.dropped = 0
+    class wp {
+      constructor(pp, op) {
+        this.cols = pp, this.max = op, this.rows = [], this.dropped = 0
       }
-      push(xx) {
-        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(xx), !0)
+      push(pp) {
+        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(pp), !0)
       }
       toJSON() {
         return {
@@ -372,25 +372,25 @@ export const modules = {
       }
     }
 
-    function kx(xx, Ex) {
-      return xx.indexOf(Ex)
+    function Pp(pp, op) {
+      return pp.indexOf(op)
     }
 
-    function Mx(xx) {
-      return Math.round(10 * xx) / 10
+    function Hp(pp) {
+      return Math.round(10 * pp) / 10
     }
-    const Jx = 5e3,
-      ex = ["at", "tag", "wp", "w", "h", "bytes", "callMs"],
-      mx = ["at", "key", "pipe"],
-      Lx = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
-      Ox = kx(Lx, "read"),
-      Wx = kx(Lx, "statusMs"),
-      ix = kx(Lx, "drawnBefore"),
-      zx = kx(Lx, "firstDrawAt");
-    class Nx {
+    const Yp = 5e3,
+      xp = ["at", "tag", "Il", "w", "h", "bytes", "callMs"],
+      Qp = ["at", "key", "pipe"],
+      Ep = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
+      hp = Pp(Ep, "read"),
+      tp = Pp(Ep, "statusMs"),
+      ep = Pp(Ep, "drawnBefore"),
+      fp = Pp(Ep, "firstDrawAt");
+    class Kp {
       constructor() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
-        this.now = xx, this.frame = {
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
+        this.now = pp, this.frame = {
           draws: 0,
           binds: 0,
           newPipes: 0,
@@ -410,13 +410,13 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, this.ups = new Ux(ex, Jx), this.pipes = new Ux(mx, Jx), this.links = new Ux(Lx, Jx), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
+        }, this.ups = new wp(xp, Yp), this.pipes = new wp(Qp, Yp), this.links = new wp(Ep, Yp), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
       }
-      counted(xx) {
-        return null === this.main || xx === this.main
+      counted(pp) {
+        return null === this.main || pp === this.main
       }
       takeFrame() {
-        const xx = this.frame;
+        const pp = this.frame;
         return this.frame = {
           draws: 0,
           binds: 0,
@@ -427,7 +427,7 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, xx
+        }, pp
       }
       resetPass() {
         this.pass = {
@@ -442,255 +442,255 @@ export const modules = {
           flushes: 0
         }
       }
-      install(xx) {
-        const Ex = (Ex, Hx) => {
-          Cx(xx, Ex, ((xx, Ex, Kx) => (this.counted(xx) && Hx(xx, Ex), (0, ox.i)(Kx, xx, Ex))))
+      install(pp) {
+        const op = (op, gp) => {
+          Np(pp, op, ((pp, op, Zp) => (this.counted(pp) && gp(pp, op), (0, Dp.k)(Zp, pp, op))))
         };
-        Cx(xx, "fenceSync", ((xx, Ex, Hx) => (this.main = xx, (0, ox.i)(Hx, xx, Ex))));
-        for (const Hx of ["createTexture", "createBuffer"]) Cx(xx, Hx, ((xx, Ex, Hx) => {
-          var Kx;
-          const rx = (0, ox.i)(Hx, xx, Ex),
-            vx = null === (Kx = window.bloxdRenderDebug) || void 0 === Kx ? void 0 : Kx.stallLabel;
-          return null !== rx && "object" === typeof rx && vx && (this.labels.set(rx, vx), this.labelled++), rx
+        Np(pp, "fenceSync", ((pp, op, gp) => (this.main = pp, (0, Dp.k)(gp, pp, op))));
+        for (const gp of ["createTexture", "createBuffer"]) Np(pp, gp, ((pp, op, gp) => {
+          var Zp;
+          const Tp = (0, Dp.k)(gp, pp, op),
+            zp = null === (Zp = window.bloxdRenderDebug) || void 0 === Zp ? void 0 : Zp.stallLabel;
+          return null !== Tp && "object" === typeof Tp && zp && (this.labels.set(Tp, zp), this.labelled++), Tp
         }));
-        Ex("activeTexture", ((xx, Ex) => {
-          let [Hx] = Ex;
-          this.unit = Hx - Bx.k.TEXTURE0
-        })), Ex("bindTexture", ((xx, Ex) => {
-          let [Hx, Kx] = Ex;
-          this.frame.binds++, this.textures.set(65536 * this.unit + Hx, Kx)
+        op("activeTexture", ((pp, op) => {
+          let [gp] = op;
+          this.unit = gp - Op.o.TEXTURE0
+        })), op("bindTexture", ((pp, op) => {
+          let [gp, Zp] = op;
+          this.frame.binds++, this.textures.set(65536 * this.unit + gp, Zp)
         }));
-        for (const Hx of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) Ex(Hx, ((xx, Ex) => {
+        for (const gp of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) op(gp, ((pp, op) => {
           this.frame.binds++;
-          const Kx = "bindBuffer" === Hx ? Ex[1] : Ex[2];
-          Ex[0] === Bx.k.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = Kx : this.elements.set(this.vao, Kx) : this.buffers.set(Ex[0], Kx)
+          const Zp = "bindBuffer" === gp ? op[1] : op[2];
+          op[0] === Op.o.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = Zp : this.elements.set(this.vao, Zp) : this.buffers.set(op[0], Zp)
         }));
-        Ex("bindVertexArray", ((xx, Ex) => {
-          let [Hx] = Ex;
-          this.frame.binds++, this.vao = null !== Hx && void 0 !== Hx ? Hx : null
-        })), Ex("bindSampler", (() => {
+        op("bindVertexArray", ((pp, op) => {
+          let [gp] = op;
+          this.frame.binds++, this.vao = null !== gp && void 0 !== gp ? gp : null
+        })), op("bindSampler", (() => {
           this.frame.binds++
-        })), Ex("useProgram", ((xx, Ex) => {
-          let [Hx] = Ex;
-          this.frame.binds++, this.program = null !== Hx && void 0 !== Hx ? Hx : null
-        })), Ex("bindFramebuffer", ((xx, Ex) => {
-          let [Hx, Kx] = Ex;
-          if (this.frame.binds++, Hx !== Bx.k.FRAMEBUFFER && Hx !== Bx.k.DRAW_FRAMEBUFFER) return;
-          const rx = null !== Kx && void 0 !== Kx ? Kx : null;
-          var vx;
-          rx !== this.drawTarget && (null === (vx = this.onTargetSwitch) || void 0 === vx || vx.call(this, xx));
-          this.drawTarget = rx
+        })), op("useProgram", ((pp, op) => {
+          let [gp] = op;
+          this.frame.binds++, this.program = null !== gp && void 0 !== gp ? gp : null
+        })), op("bindFramebuffer", ((pp, op) => {
+          let [gp, Zp] = op;
+          if (this.frame.binds++, gp !== Op.o.FRAMEBUFFER && gp !== Op.o.DRAW_FRAMEBUFFER) return;
+          const Tp = null !== Zp && void 0 !== Zp ? Zp : null;
+          var zp;
+          Tp !== this.drawTarget && (null === (zp = this.onTargetSwitch) || void 0 === zp || zp.call(this, pp));
+          this.drawTarget = Tp
         }));
-        for (const Hx of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) Ex(Hx, (() => {
+        for (const gp of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) op(gp, (() => {
           this.draw()
         }));
-        for (const Hx of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) Ex(Hx, (() => {
+        for (const gp of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) op(gp, (() => {
           this.frame.clears++, this.pass.clears++
         }));
-        Ex("flush", (() => {
+        op("flush", (() => {
           this.frame.flushes++
         }));
-        for (const Hx of ["readPixels", "getBufferSubData"]) Ex(Hx, (() => {
+        for (const gp of ["readPixels", "getBufferSubData"]) op(gp, (() => {
           this.frame.readbacks++
         }));
-        this.installAllocations(Ex), this.installUploads(xx), this.installLinks(xx, Ex), Cx(xx, "getExtension", ((xx, Ex, Hx) => {
-          const Kx = (0, ox.i)(Hx, xx, Ex);
-          return "WEBGL_multi_draw" === Ex[0] && null !== Kx && "object" === typeof Kx && this.wrapMultiDraw(xx, Kx), Kx
+        this.installAllocations(op), this.installUploads(pp), this.installLinks(pp, op), Np(pp, "getExtension", ((pp, op, gp) => {
+          const Zp = (0, Dp.k)(gp, pp, op);
+          return "WEBGL_multi_draw" === op[0] && null !== Zp && "object" === typeof Zp && this.wrapMultiDraw(pp, Zp), Zp
         }))
       }
       draw() {
-        var xx, Ex;
+        var pp, op;
         this.frame.draws++, this.pass.draws++;
-        const Hx = this.program;
-        if (null === Hx || this.drawn.has(Hx)) return;
-        this.drawn.add(Hx), this.frame.newPipes++, this.pass.newPipes++;
-        const Kx = Mx(this.now()),
-          rx = this.programs.get(Hx);
-        null !== rx && void 0 !== rx && rx.link && null === rx.link[zx] && (rx.link[zx] = Kx), this.pipes.push([Kx, null !== (xx = null === rx || void 0 === rx ? void 0 : rx.name) && void 0 !== xx ? xx : "?", null !== (Ex = null === rx || void 0 === rx ? void 0 : rx.id) && void 0 !== Ex ? Ex : 0])
+        const gp = this.program;
+        if (null === gp || this.drawn.has(gp)) return;
+        this.drawn.add(gp), this.frame.newPipes++, this.pass.newPipes++;
+        const Zp = Hp(this.now()),
+          Tp = this.programs.get(gp);
+        null !== Tp && void 0 !== Tp && Tp.link && null === Tp.link[fp] && (Tp.link[fp] = Zp), this.pipes.push([Zp, null !== (pp = null === Tp || void 0 === Tp ? void 0 : Tp.name) && void 0 !== pp ? pp : "?", null !== (op = null === Tp || void 0 === Tp ? void 0 : Tp.id) && void 0 !== op ? op : 0])
       }
-      wrapMultiDraw(xx, Ex) {
-        var Hx = this;
-        const Kx = Ex;
-        if (!Kx.bloxdStall) {
-          Kx.bloxdStall = !0;
-          for (const rx of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
-            const vx = Kx[rx];
-            "function" === typeof vx && (Kx[rx] = function() {
-              Hx.counted(xx) && Hx.draw();
-              for (var Kx = arguments.length, rx = new Array(Kx), Bx = 0; Bx < Kx; Bx++) rx[Bx] = arguments[Bx];
-              return (0, ox.i)(vx, Ex, rx)
+      wrapMultiDraw(pp, op) {
+        var gp = this;
+        const Zp = op;
+        if (!Zp.bloxdStall) {
+          Zp.bloxdStall = !0;
+          for (const Tp of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
+            const zp = Zp[Tp];
+            "function" === typeof zp && (Zp[Tp] = function() {
+              gp.counted(pp) && gp.draw();
+              for (var Zp = arguments.length, Tp = new Array(Zp), Op = 0; Op < Zp; Op++) Tp[Op] = arguments[Op];
+              return (0, Dp.k)(zp, op, Tp)
             })
           }
         }
       }
-      installAllocations(xx) {
-        xx("texStorage2D", ((xx, Ex) => {
-          const [, Hx, Kx, rx, vx] = Ex;
-          this.frame.allocBytes += Xx(Kx, Hx, rx, vx)
-        })), xx("texStorage3D", ((xx, Ex) => {
-          const [, Hx, Kx, rx, vx, Bx] = Ex;
-          this.frame.allocBytes += Xx(Kx, Hx, rx, vx, Bx)
-        })), xx("renderbufferStorage", ((xx, Ex) => {
-          const [, Hx, Kx, rx] = Ex;
-          this.frame.allocBytes += Kx * rx * Fx(Hx)
-        })), xx("renderbufferStorageMultisample", ((xx, Ex) => {
-          const [, Hx, Kx, rx, vx] = Ex;
-          this.frame.allocBytes += Math.max(1, Hx) * rx * vx * Fx(Kx)
+      installAllocations(pp) {
+        pp("texStorage2D", ((pp, op) => {
+          const [, gp, Zp, Tp, zp] = op;
+          this.frame.allocBytes += Mp(Zp, gp, Tp, zp)
+        })), pp("texStorage3D", ((pp, op) => {
+          const [, gp, Zp, Tp, zp, Op] = op;
+          this.frame.allocBytes += Mp(Zp, gp, Tp, zp, Op)
+        })), pp("renderbufferStorage", ((pp, op) => {
+          const [, gp, Zp, Tp] = op;
+          this.frame.allocBytes += Zp * Tp * kp(gp)
+        })), pp("renderbufferStorageMultisample", ((pp, op) => {
+          const [, gp, Zp, Tp, zp] = op;
+          this.frame.allocBytes += Math.max(1, gp) * Tp * zp * kp(Zp)
         }))
       }
-      installUploads(xx) {
-        const Ex = (Ex, Hx) => {
-          Cx(xx, Ex, ((xx, Kx, rx) => {
-            if (!this.counted(xx)) return (0, ox.i)(rx, xx, Kx);
-            const vx = this.now(),
-              Bx = (0, ox.i)(rx, xx, Kx);
-            return this.uploaded(Ex, Kx, Hx(Kx), vx, this.now() - vx), Bx
+      installUploads(pp) {
+        const op = (op, gp) => {
+          Np(pp, op, ((pp, Zp, Tp) => {
+            if (!this.counted(pp)) return (0, Dp.k)(Tp, pp, Zp);
+            const zp = this.now(),
+              Op = (0, Dp.k)(Tp, pp, Zp);
+            return this.uploaded(op, Zp, gp(Zp), zp, this.now() - zp), Op
           }))
         };
-        Ex("texImage2D", (xx => 6 === xx.length ? Vx(xx[5], xx[3], xx[4]) : Ix(xx[8], xx[3], xx[4], 1, xx[6], xx[7]))), Ex("texSubImage2D", (xx => 7 === xx.length ? Vx(xx[6], xx[4], xx[5]) : Ix(xx[8], xx[4], xx[5], 1, xx[6], xx[7]))), Ex("texImage3D", (xx => Ix(xx[9], xx[3], xx[4], xx[5], xx[7], xx[8]))), Ex("texSubImage3D", (xx => Ix(xx[10], xx[5], xx[6], xx[7], xx[8], xx[9]))), Ex("compressedTexImage2D", (xx => lx(xx[6], xx[3], xx[4]))), Ex("compressedTexSubImage2D", (xx => lx(xx[7], xx[4], xx[5]))), Ex("bufferData", (xx => "number" === typeof xx[1] ? yx(0, xx[1]) : yx(xx[1], 0, xx[3], xx[4]))), Ex("bufferSubData", (xx => yx(xx[2], 0, xx[3], xx[4])))
+        op("texImage2D", (pp => 6 === pp.length ? mp(pp[5], pp[3], pp[4]) : Wp(pp[8], pp[3], pp[4], 1, pp[6], pp[7]))), op("texSubImage2D", (pp => 7 === pp.length ? mp(pp[6], pp[4], pp[5]) : Wp(pp[8], pp[4], pp[5], 1, pp[6], pp[7]))), op("texImage3D", (pp => Wp(pp[9], pp[3], pp[4], pp[5], pp[7], pp[8]))), op("texSubImage3D", (pp => Wp(pp[10], pp[5], pp[6], pp[7], pp[8], pp[9]))), op("compressedTexImage2D", (pp => cp(pp[6], pp[3], pp[4]))), op("compressedTexSubImage2D", (pp => cp(pp[7], pp[4], pp[5]))), op("bufferData", (pp => "number" === typeof pp[1] ? Gp(0, pp[1]) : Gp(pp[1], 0, pp[3], pp[4]))), op("bufferSubData", (pp => Gp(pp[2], 0, pp[3], pp[4])))
       }
-      uploaded(xx, Ex, Hx, Kx, rx) {
-        if (this.frame.allocBytes += Hx.alloc, 0 !== Hx.bytes) {
-          if (this.frame.upCalls++, this.frame.upBytes += Hx.bytes, this.pass.upBytes += Hx.bytes, Hx.bytes >= 65536 || rx >= 10) {
-            const vx = this.tagOf(xx, Ex[0]);
-            this.ups.push([Mx(Kx), vx, Hx.kind ? `${xx}:${Hx.kind}` : xx, Hx.w, Hx.h, Hx.bytes, Mx(rx)])
+      uploaded(pp, op, gp, Zp, Tp) {
+        if (this.frame.allocBytes += gp.alloc, 0 !== gp.bytes) {
+          if (this.frame.upCalls++, this.frame.upBytes += gp.bytes, this.pass.upBytes += gp.bytes, gp.bytes >= 65536 || Tp >= 10) {
+            const zp = this.tagOf(pp, op[0]);
+            this.ups.push([Hp(Zp), zp, gp.kind ? `${pp}:${gp.kind}` : pp, gp.w, gp.h, gp.bytes, Hp(Tp)])
           }
-          var vx;
-          if (Hx.bytes >= 1048576) null === (vx = this.onBigUpload) || void 0 === vx || vx.call(this)
+          var zp;
+          if (gp.bytes >= 1048576) null === (zp = this.onBigUpload) || void 0 === zp || zp.call(this)
         }
       }
-      tagOf(xx, Ex) {
-        let Hx;
-        if (xx.startsWith("buffer")) Hx = Ex !== Bx.k.ELEMENT_ARRAY_BUFFER ? this.buffers.get(Ex) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
+      tagOf(pp, op) {
+        let gp;
+        if (pp.startsWith("buffer")) gp = op !== Op.o.ELEMENT_ARRAY_BUFFER ? this.buffers.get(op) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
         else {
-          const xx = Ex > Bx.k.TEXTURE_CUBE_MAP && Ex <= Bx.k.TEXTURE_CUBE_MAP + 7 ? Bx.k.TEXTURE_CUBE_MAP : Ex;
-          Hx = this.textures.get(65536 * this.unit + xx)
+          const pp = op > Op.o.TEXTURE_CUBE_MAP && op <= Op.o.TEXTURE_CUBE_MAP + 7 ? Op.o.TEXTURE_CUBE_MAP : op;
+          gp = this.textures.get(65536 * this.unit + pp)
         }
-        return Hx && this.labels.get(Hx) || "?"
+        return gp && this.labels.get(gp) || "?"
       }
-      installLinks(xx, Ex) {
-        Ex("shaderSource", ((xx, Ex) => {
-          let [Hx, Kx] = Ex;
-          "string" === typeof Kx && this.sources.set(Hx, Kx)
-        })), Ex("attachShader", ((xx, Ex) => {
-          var Hx;
-          let [Kx, rx] = Ex;
-          const vx = null !== (Hx = this.attached.get(Kx)) && void 0 !== Hx ? Hx : [];
-          vx.push(rx), this.attached.set(Kx, vx)
-        })), Ex("linkProgram", ((xx, Ex) => {
-          var Hx;
-          let [Kx] = Ex;
-          const rx = null !== (Hx = this.programs.get(Kx)) && void 0 !== Hx ? Hx : {
+      installLinks(pp, op) {
+        op("shaderSource", ((pp, op) => {
+          let [gp, Zp] = op;
+          "string" === typeof Zp && this.sources.set(gp, Zp)
+        })), op("attachShader", ((pp, op) => {
+          var gp;
+          let [Zp, Tp] = op;
+          const zp = null !== (gp = this.attached.get(Zp)) && void 0 !== gp ? gp : [];
+          zp.push(Tp), this.attached.set(Zp, zp)
+        })), op("linkProgram", ((pp, op) => {
+          var gp;
+          let [Zp] = op;
+          const Tp = null !== (gp = this.programs.get(Zp)) && void 0 !== gp ? gp : {
             id: this.nextProgram++,
-            name: this.nameOf(Kx),
+            name: this.nameOf(Zp),
             link: null
           };
-          this.programs.set(Kx, rx), rx.link && null === rx.link[Ox] && this.linksPending--, rx.link = [rx.id, rx.name, Mx(this.now()), null, null, 0, null], this.linksPending++, this.links.push(rx.link)
-        })), Cx(xx, "getProgramParameter", ((xx, Ex, Hx) => {
-          var Kx;
-          const rx = Ex[1] === Bx.k.LINK_STATUS && this.counted(xx) ? this.programs.get(Ex[0]) : void 0;
-          if (null !== (null === rx || void 0 === rx || null === (Kx = rx.link) || void 0 === Kx ? void 0 : Kx[Ox])) return (0, ox.i)(Hx, xx, Ex);
-          const vx = this.now(),
-            fx = (0, ox.i)(Hx, xx, Ex),
-            cx = this.now(),
-            Tx = rx.link;
-          return Tx[Ox] = Mx(cx), Tx[Wx] = Mx(cx - vx), Tx[ix] = null === Tx[zx] ? 0 : 1, this.linksPending--, fx
+          this.programs.set(Zp, Tp), Tp.link && null === Tp.link[hp] && this.linksPending--, Tp.link = [Tp.id, Tp.name, Hp(this.now()), null, null, 0, null], this.linksPending++, this.links.push(Tp.link)
+        })), Np(pp, "getProgramParameter", ((pp, op, gp) => {
+          var Zp;
+          const Tp = op[1] === Op.o.LINK_STATUS && this.counted(pp) ? this.programs.get(op[0]) : void 0;
+          if (null !== (null === Tp || void 0 === Tp || null === (Zp = Tp.link) || void 0 === Zp ? void 0 : Zp[hp])) return (0, Dp.k)(gp, pp, op);
+          const zp = this.now(),
+            ap = (0, Dp.k)(gp, pp, op),
+            Bp = this.now(),
+            Ip = Tp.link;
+          return Ip[hp] = Hp(Bp), Ip[tp] = Hp(Bp - zp), Ip[ep] = null === Ip[fp] ? 0 : 1, this.linksPending--, ap
         }))
       }
-      nameOf(xx) {
-        for (const rx of null !== (Ex = this.attached.get(xx)) && void 0 !== Ex ? Ex : []) {
-          var Ex, Hx, Kx;
-          const xx = null === (Hx = Bx.D.exec(null !== (Kx = this.sources.get(rx)) && void 0 !== Kx ? Kx : "")) || void 0 === Hx ? void 0 : Hx[1];
-          if (xx) return xx
+      nameOf(pp) {
+        for (const Tp of null !== (op = this.attached.get(pp)) && void 0 !== op ? op : []) {
+          var op, gp, Zp;
+          const pp = null === (gp = Op.C.exec(null !== (Zp = this.sources.get(Tp)) && void 0 !== Zp ? Zp : "")) || void 0 === gp ? void 0 : gp[1];
+          if (pp) return pp
         }
         return "?"
       }
     }
 
-    function Cx(xx, Ex, Hx) {
-      (0, ox.m)(xx, Ex, (xx => function() {
-        for (var Ex = arguments.length, Kx = new Array(Ex), rx = 0; rx < Ex; rx++) Kx[rx] = arguments[rx];
-        return Hx(this, Kx, xx)
+    function Np(pp, op, gp) {
+      (0, Dp.n)(pp, op, (pp => function() {
+        for (var op = arguments.length, Zp = new Array(op), Tp = 0; Tp < op; Tp++) Zp[Tp] = arguments[Tp];
+        return gp(this, Zp, pp)
       }))
     }
-    const sx = 37143;
-    class xE {
-      constructor(xx) {
-        this.fenceSync = xx, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
+    const po = 37143;
+    class oo {
+      constructor(pp) {
+        this.fenceSync = pp, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
       }
-      put(xx, Ex, Hx) {
+      put(pp, op, gp) {
         if (this.pending.length >= 256) return this.skipped++, !1;
-        const Kx = this.fenceSync(xx);
-        return null === Kx ? (this.skipped++, !1) : (this.pending.push({
-          gl: xx,
-          sync: Kx,
-          row: Ex,
-          doneCol: Hx
+        const Zp = this.fenceSync(pp);
+        return null === Zp ? (this.skipped++, !1) : (this.pending.push({
+          gl: pp,
+          sync: Zp,
+          row: op,
+          doneCol: gp
         }), !0)
       }
-      poll(xx, Ex) {
+      poll(pp, op) {
         if (0 === this.pending.length) return;
         this.polls++;
-        const Hx = null === Ex || xx - Ex > 8;
-        let Kx = 0;
-        for (const rx of this.pending) {
-          if (rx.gl.isContextLost()) {
-            Kx++;
+        const gp = null === op || pp - op > 8;
+        let Zp = 0;
+        for (const Tp of this.pending) {
+          if (Tp.gl.isContextLost()) {
+            Zp++;
             continue
           }
-          const Ex = rx.gl.getSyncParameter(rx.sync, 37140);
-          if (37144 === Ex) break;
-          37145 === Ex ? (rx.row[rx.doneCol] = Mx(xx), rx.row[rx.doneCol + 1] = Hx ? 1 : 0, Hx && this.lateDone++, rx.gl.deleteSync(rx.sync), Kx++) : (rx.row[rx.doneCol + 1] = -1, Kx++)
+          const op = Tp.gl.getSyncParameter(Tp.sync, 37140);
+          if (37144 === op) break;
+          37145 === op ? (Tp.row[Tp.doneCol] = Hp(pp), Tp.row[Tp.doneCol + 1] = gp ? 1 : 0, gp && this.lateDone++, Tp.gl.deleteSync(Tp.sync), Zp++) : (Tp.row[Tp.doneCol + 1] = -1, Zp++)
         }
-        this.pending.splice(0, Kx)
+        this.pending.splice(0, Zp)
       }
       dropAll() {
-        for (const xx of this.pending) xx.gl.isContextLost() || xx.gl.deleteSync(xx.sync);
+        for (const pp of this.pending) pp.gl.isContextLost() || pp.gl.deleteSync(pp.sync);
         this.pending.length = 0
       }
     }
 
-    function EE(xx) {
-      return Ex => {
-        Reflect.apply(xx, Ex, [])
+    function go(pp) {
+      return op => {
+        Reflect.apply(pp, op, [])
       }
     }
-    const HE = ["due", "ran", "n"];
-    class KE {
-      constructor(xx, Ex) {
-        this.clock = xx, this.wG = Ex, this.rows = new Ux(HE, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.zp = () => {
-          const xx = this.clock.now();
-          this.keep(this.due, xx);
-          const Ex = this.lastRan;
-          this.lastRan = xx, this.wG(xx, Ex), xx >= this.stopAtMs ? this.timer = null : this.schedule()
+    const Zo = ["due", "ran", "n"];
+    class To {
+      constructor(pp, op) {
+        this.clock = pp, this.Qv = op, this.rows = new wp(Zo, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.Ll = () => {
+          const pp = this.clock.now();
+          this.keep(this.due, pp);
+          const op = this.lastRan;
+          this.lastRan = pp, this.Qv(pp, op), pp >= this.stopAtMs ? this.timer = null : this.schedule()
         }
       }
-      start(xx) {
-        this.stopAtMs = xx, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
+      start(pp) {
+        this.stopAtMs = pp, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
       }
-      stopAt(xx) {
-        this.stopAtMs = xx
+      stopAt(pp) {
+        this.stopAtMs = pp
       }
       stop() {
         null !== this.timer && (this.clock.clearTimeout(this.timer), this.timer = null)
       }
       schedule() {
-        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.zp, 4)
+        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.Ll, 4)
       }
-      keep(xx, Ex) {
-        const Hx = Ex - xx <= 2;
-        if (Hx && null !== this.run) return this.run[1] = Mx(Ex), void this.run[2]++;
-        const Kx = [Mx(xx), Mx(Ex), 1];
-        this.run = this.rows.push(Kx) && Hx ? Kx : null
+      keep(pp, op) {
+        const gp = op - pp <= 2;
+        if (gp && null !== this.run) return this.run[1] = Hp(op), void this.run[2]++;
+        const Zp = [Hp(pp), Hp(op), 1];
+        this.run = this.rows.push(Zp) && gp ? Zp : null
       }
     }
-    var rE = Hx(1612);
-    const vE = 40,
-      BE = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
-      oE = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
-    class fE extends Ux {
+    var zo = gp(1749);
+    const Oo = 40,
+      Do = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
+      ao = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
+    class Bo extends wp {
       constructor() {
-        super(BE, 6e3), this.scriptCols = oE, this.supported = !1
+        super(Do, 6e3), this.scriptCols = ao, this.supported = !1
       }
       toJSON() {
         return {
@@ -701,152 +701,152 @@ export const modules = {
       }
     }
 
-    function cE(xx) {
-      const Ex = String(null !== xx && void 0 !== xx ? xx : ""),
-        Hx = Ex.search(/[?#]/);
-      return (Hx < 0 ? Ex : Ex.slice(0, Hx)).slice(0, 300)
+    function Io(pp) {
+      const op = String(null !== pp && void 0 !== pp ? pp : ""),
+        gp = op.search(/[?#]/);
+      return (gp < 0 ? op : op.slice(0, gp)).slice(0, 300)
     }
 
-    function TE(xx) {
-      const Ex = String(null !== xx && void 0 !== xx ? xx : "");
-      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(Ex) ? cE(Ex) : Ex).slice(0, 200)
+    function bo(pp) {
+      const op = String(null !== pp && void 0 !== pp ? pp : "");
+      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(op) ? Io(op) : op).slice(0, 200)
     }
 
-    function pE(xx) {
-      return "number" === typeof xx ? Mx(xx) : null
+    function jo(pp) {
+      return "number" === typeof pp ? Hp(pp) : null
     }
 
-    function hE() {
-      const xx = new fE;
-      return xx.supported = null !== (0, rE.b)("long-animation-frame", (Ex => {
-        xx.push(function(xx) {
-          const Ex = Array.from(xx.scripts);
-          return [pE(xx.startTime), pE(xx.duration), pE(xx.blockingDuration), pE(xx.renderStart), pE(xx.styleAndLayoutStart), Math.max(0, Ex.length - vE), Ex.slice(0, vE).map((xx => {
-            var Ex, Hx, Kx, rx;
-            return [String(null !== (Ex = xx.name) && void 0 !== Ex ? Ex : "").slice(0, 80), TE(xx.invoker), String(null !== (Hx = xx.invokerType) && void 0 !== Hx ? Hx : ""), cE(xx.sourceURL), String(null !== (Kx = xx.sourceFunctionName) && void 0 !== Kx ? Kx : "").slice(0, 120), null !== (rx = xx.sourceCharPosition) && void 0 !== rx ? rx : null, pE(xx.startTime), pE(xx.executionStart), pE(xx.duration), pE(xx.forcedStyleAndLayoutDuration), pE(xx.pauseDuration)]
+    function qo() {
+      const pp = new Bo;
+      return pp.supported = null !== (0, zo.e)("long-animation-frame", (op => {
+        pp.push(function(pp) {
+          const op = Array.from(pp.scripts);
+          return [jo(pp.startTime), jo(pp.duration), jo(pp.blockingDuration), jo(pp.renderStart), jo(pp.styleAndLayoutStart), Math.max(0, op.length - Oo), op.slice(0, Oo).map((pp => {
+            var op, gp, Zp, Tp;
+            return [String(null !== (op = pp.name) && void 0 !== op ? op : "").slice(0, 80), bo(pp.invoker), String(null !== (gp = pp.invokerType) && void 0 !== gp ? gp : ""), Io(pp.sourceURL), String(null !== (Zp = pp.sourceFunctionName) && void 0 !== Zp ? Zp : "").slice(0, 120), null !== (Tp = pp.sourceCharPosition) && void 0 !== Tp ? Tp : null, jo(pp.startTime), jo(pp.executionStart), jo(pp.duration), jo(pp.forcedStyleAndLayoutDuration), jo(pp.pauseDuration)]
           }))]
-        }(Ex))
-      })), xx
+        }(op))
+      })), pp
     }
-    const PE = 12e4,
-      ZE = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
-      jE = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
-      YE = kx(ZE, "sub"),
-      SE = kx(ZE, "done"),
-      dE = kx(jE, "f"),
-      GE = kx(jE, "done");
-    class uE {
-      constructor(xx, Ex, Hx, Kx, rx) {
-        this.gl = xx, this.clock = Hx, this.options = rx, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.zp = (xx, Ex) => {
-          this.fences.poll(xx, Ex), null !== this.until && xx >= this.until && this.endCapture()
-        }, this.targetSwitch = xx => {
-          if (null === this.until || xx !== this.gl.main || this.segsThisFrame.length >= 32) return;
+    const Co = 12e4,
+      io = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
+      Uo = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
+      ro = Pp(io, "sub"),
+      Vo = Pp(io, "done"),
+      vo = Pp(Uo, "f"),
+      So = Pp(Uo, "done");
+    class Ro {
+      constructor(pp, op, gp, Zp, Tp) {
+        this.gl = pp, this.clock = gp, this.options = Tp, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.Ll = (pp, op) => {
+          this.fences.poll(pp, op), null !== this.until && pp >= this.until && this.endCapture()
+        }, this.targetSwitch = pp => {
+          if (null === this.until || pp !== this.gl.main || this.segsThisFrame.length >= 32) return;
           if (!this.options.segFences || !this.uploadOwed && !this.watched()) return;
-          const Ex = this.gl.pass;
-          if (Ex.draws + Ex.clears + Ex.upBytes === 0 || xx.isContextLost()) return;
-          const Hx = [null, this.segsThisFrame.length, Mx(this.clock.now()), null, null, Ex.draws, Ex.newPipes, Ex.upBytes];
-          this.fences.put(xx, Hx, GE) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(Hx), this.record.segs.push(Hx))
+          const op = this.gl.pass;
+          if (op.draws + op.clears + op.upBytes === 0 || pp.isContextLost()) return;
+          const gp = [null, this.segsThisFrame.length, Hp(this.clock.now()), null, null, op.draws, op.newPipes, op.upBytes];
+          this.fences.put(pp, gp, So) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(gp), this.record.segs.push(gp))
         }, this.bigUpload = () => {
           null !== this.until && null !== this.gl.main && (this.uploadOwed = !0)
-        }, this.fences = new xE(Ex), this.heartbeat = new KE(Hx, this.zp), xx.onTargetSwitch = this.targetSwitch, xx.onBigUpload = this.bigUpload;
-        const vx = this.fences;
+        }, this.fences = new oo(op), this.heartbeat = new To(gp, this.Ll), pp.onTargetSwitch = this.targetSwitch, pp.onBigUpload = this.bigUpload;
+        const zp = this.fences;
         this.record = {
           version: 1,
-          segFences: rx.segFences,
+          segFences: Tp.segFences,
           get labelled() {
-            return xx.labelled
+            return pp.labelled
           },
           joined: [],
           view: null,
           until: null,
-          frames: new Ux(ZE, 12e3),
-          segs: new Ux(jE, 4e4),
-          ups: xx.ups,
-          pipes: xx.pipes,
-          links: xx.links,
+          frames: new wp(io, 12e3),
+          segs: new wp(Uo, 4e4),
+          ups: pp.ups,
+          pipes: pp.pipes,
+          links: pp.links,
           ticks: this.heartbeat.rows,
           poll: {
             everyMs: 4,
             get n() {
-              return vx.polls
+              return zp.polls
             },
             get lateN() {
-              return vx.lateDone
+              return zp.lateDone
             },
             get skipped() {
-              return vx.skipped
+              return zp.skipped
             }
           },
-          loaf: Kx
+          loaf: Zp
         }
       }
       joined() {
-        const xx = this.clock.now();
-        this.record.joined.push(Mx(xx)), this.setUntil(xx + PE), this.heartbeat.start(xx + PE)
+        const pp = this.clock.now();
+        this.record.joined.push(Hp(pp)), this.setUntil(pp + Co), this.heartbeat.start(pp + Co)
       }
       view() {
-        const xx = this.clock.now();
-        this.record.view = Mx(xx), this.framesSinceView = 0, null !== this.until && (this.setUntil(xx + 25e3), this.heartbeat.stopAt(xx + 25e3))
+        const pp = this.clock.now();
+        this.record.view = Hp(pp), this.framesSinceView = 0, null !== this.until && (this.setUntil(pp + 25e3), this.heartbeat.stopAt(pp + 25e3))
       }
-      frame(xx, Ex) {
-        const Hx = this.gl.takeFrame(),
-          rx = this.gl.main,
-          vx = this.segsThisFrame;
+      frame(pp, op) {
+        const gp = this.gl.takeFrame(),
+          Tp = this.gl.main,
+          zp = this.segsThisFrame;
         this.segsThisFrame = [], this.watchedNow = null, null !== this.framesSinceView && this.framesSinceView++;
-        const Bx = xx.headerWord(Kx.I.FrameIndex);
-        for (const Kx of vx) Kx[dE] = Bx;
+        const Op = pp.headerWord(Zp.J.FrameIndex);
+        for (const Zp of zp) Zp[vo] = Op;
         if (null === this.until) return void this.gl.resetPass();
-        const ox = xx.headerWord(Kx.I.Pacing) & Kx.fb.AheadMask,
-          fx = [Bx, Mx(Ex), null, null, null, Hx.draws, Hx.binds, Hx.newPipes, Hx.upCalls];
-        fx.push(Hx.upBytes, Hx.allocBytes, Hx.readbacks, this.gl.linksPending, ox);
-        if ((Hx.draws + Hx.clears + Hx.upCalls + Hx.binds > 0 || this.uploadOwed) && null !== rx && !rx.isContextLost()) {
-          const xx = Mx(this.clock.now());
-          this.fences.put(rx, fx, SE) && (fx[YE] = xx, this.lastFenced = fx, Hx.flushes > 0 && this.options.flush(rx))
+        const Dp = pp.headerWord(Zp.J.Pacing) & Zp.ab.AheadMask,
+          ap = [Op, Hp(op), null, null, null, gp.draws, gp.binds, gp.newPipes, gp.upCalls];
+        ap.push(gp.upBytes, gp.allocBytes, gp.readbacks, this.gl.linksPending, Dp);
+        if ((gp.draws + gp.clears + gp.upCalls + gp.binds > 0 || this.uploadOwed) && null !== Tp && !Tp.isContextLost()) {
+          const pp = Hp(this.clock.now());
+          this.fences.put(Tp, ap, Vo) && (ap[ro] = pp, this.lastFenced = ap, gp.flushes > 0 && this.options.flush(Tp))
         }
-        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(fx)
+        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(ap)
       }
       endCapture() {
         this.until = null, this.heartbeat.stop(), this.fences.dropAll(), this.lastFenced = null, this.uploadOwed = !1
       }
-      setUntil(xx) {
-        this.until = xx, this.record.until = Mx(xx)
+      setUntil(pp) {
+        this.until = pp, this.record.until = Hp(pp)
       }
       watched() {
         if (null === this.watchedNow) {
-          const xx = null !== this.framesSinceView && this.framesSinceView < 300,
-            Ex = this.lastFenced,
-            Hx = null === Ex || void 0 === Ex ? void 0 : Ex[YE],
-            Kx = null !== Ex && null === Ex[SE] && "number" === typeof Hx && this.clock.now() - Hx >= 100;
-          this.watchedNow = xx || Kx
+          const pp = null !== this.framesSinceView && this.framesSinceView < 300,
+            op = this.lastFenced,
+            gp = null === op || void 0 === op ? void 0 : op[ro],
+            Zp = null !== op && null === op[Vo] && "number" === typeof gp && this.clock.now() - gp >= 100;
+          this.watchedNow = pp || Zp
         }
         return this.watchedNow
       }
     }
-    let aE = null;
+    let Fo = null;
 
-    function RE() {
-      if (null !== aE) return aE;
+    function Ao() {
+      if (null !== Fo) return Fo;
       if ("undefined" === typeof WebGL2RenderingContext) return null;
-      (0, vx.e)().stallLabels = "1";
-      const xx = WebGL2RenderingContext.prototype,
-        Ex = (Hx = xx.fenceSync, xx => Reflect.apply(Hx, xx, [sx, 0]));
-      var Hx;
-      const Kx = {
-          flush: EE(xx.flush),
-          segFences: "0" !== (0, rx.p)("stallSegs")
+      (0, zp.i)().stallLabels = "1";
+      const pp = WebGL2RenderingContext.prototype,
+        op = (gp = pp.fenceSync, pp => Reflect.apply(gp, pp, [po, 0]));
+      var gp;
+      const Zp = {
+          flush: go(pp.flush),
+          segFences: "0" !== (0, Tp.n)("stallSegs")
         },
-        Bx = new Nx;
-      Bx.install(xx);
-      const ox = {
+        Op = new Kp;
+      Op.install(pp);
+      const Dp = {
         now: () => performance.now(),
-        setTimeout: (xx, Ex) => window.setTimeout(xx, Ex),
-        clearTimeout: xx => {
-          window.clearTimeout(xx)
+        setTimeout: (pp, op) => window.setTimeout(pp, op),
+        clearTimeout: pp => {
+          window.clearTimeout(pp)
         }
       };
-      return aE = new uE(Bx, Ex, ox, hE(), Kx), window.bloxdStall = aE.record, aE
+      return Fo = new Ro(Op, op, Dp, qo(), Zp), window.bloxdStall = Fo.record, Fo
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

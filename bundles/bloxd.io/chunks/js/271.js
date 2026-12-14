@@ -1,1127 +1,1340 @@
 export const id = 271;
 export const ids = [271];
 export const modules = {
-  53365: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      CharacterCustomisationUI: () => dE
+  40790: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp,
+      f: () => Tp
     });
-    var Kx = Hx(76),
-      rx = Hx(3741),
-      vx = Hx(5966),
-      Bx = Hx(5945),
-      ox = Hx(1326),
-      fx = Hx(1331),
-      cx = Hx(1311),
-      Tx = Hx.n(cx),
-      px = Hx(759),
-      hx = Hx(720),
-      Px = Hx(707),
-      Zx = Hx(452),
-      jx = Hx(1391),
-      Yx = Hx(3058),
-      Sx = Hx(1891),
-      dx = Hx(4293),
-      Gx = Hx(6599),
-      ux = Hx(4596),
-      ax = Hx(2487),
-      Rx = Hx(1772),
-      tx = Hx(3948),
-      Ax = Hx(25),
-      bx = Hx(53371),
-      Qx = Hx(1884),
-      nx = Hx(3052),
-      wx = Hx(4550),
-      Dx = Hx(2982),
-      Fx = Hx(1700);
-    Hx(37567), Hx(37555), Hx(4599);
-    Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    Hx(4765);
-    var Xx = Hx(2513),
-      qx = Hx(4624),
-      gx = Hx(3978),
-      Vx = Hx(4355),
-      Ix = Hx(1834),
-      lx = Hx(2011);
-    class yx {
-      constructor() {
-        this.slots = new Map, this.before = new Map, this.accountId = null
-      }
-      moveTo(xx) {
-        null !== xx && xx !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = xx)
-      }
-      isFor(xx) {
-        return null === this.accountId || this.accountId === xx
-      }
-      overlay(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return xx.map(((xx, Hx) => {
-          var Kx, rx;
-          return null !== (Kx = null !== (rx = this.slots.get(Hx)) && void 0 !== rx ? rx : Ex.get(Hx)) && void 0 !== Kx ? Kx : xx
-        }))
-      }
-    }
-    class Ux extends Vx.c {
-      constructor() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new yx;
-        super("saved outfits", (async Ex => {
-          const Hx = xx.isFor(Ex.whamm),
-            Kx = new Map(xx.slots),
-            rx = await Ix.d.getSavedOutfits(Ex);
-          return Hx ? xx.overlay(rx, Kx) : rx
-        })), this.unsaved = xx, this.started = !1, this.sending = !1
-      }
-      ensureLoaded() {
-        if (this.started) {
-          if (!this.getState().failed) return
-        } else this.started = !0, this.watchAccount();
-        this.refresh()
-      }
-      save(xx, Ex) {
-        var Hx, Kx;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(xx)) || this.unsaved.before.set(xx, null !== (Hx = null === (Kx = this.getState().data) || void 0 === Kx ? void 0 : Kx[xx]) && void 0 !== Hx ? Hx : {});
-        this.unsaved.slots.set(xx, Ex), this.update((Hx => Hx.map(((Hx, Kx) => Kx === xx ? Ex : Hx)))), this.sending || this.sendUnsaved()
-      }
-      clear(xx) {
-        this.save(xx, {})
-      }
-      async sendUnsaved() {
-        this.sending = !0;
-        let xx = !1;
-        for (; this.unsaved.slots.size > 0;) {
-          const Hx = new Map(this.unsaved.slots);
-          let Kx = this.getState().accountId;
-          try {
-            const xx = await fx.userContextManager.getCurrentUserContext();
-            if (Kx = xx.whamm, this.unsaved.moveTo(xx.whamm), 0 === this.unsaved.slots.size) {
-              this.refresh();
-              break
-            }
-            const {
-              accountId: Ex,
-              data: rx
-            } = this.getState();
-            let vx = rx;
-            Ex === xx.whamm && null !== vx || (vx = this.unsaved.overlay(await Ix.d.getSavedOutfits(xx)), this.refresh()), await Ix.d.setSavedOutfits(xx, vx), this.unsaved.isFor(xx.whamm) && vx.forEach(((xx, Ex) => {
-              const Kx = this.unsaved.slots.get(Ex);
-              void 0 === Kx || Kx === Hx.get(Ex) ? this.unsaved.before.delete(Ex) : this.unsaved.before.set(Ex, xx)
-            }))
-          } catch (Ex) {
-            if (console.error("Failed to save outfits", Ex), this.getState().accountId === Kx && [...this.unsaved.slots].every((xx => {
-                let [Ex, Kx] = xx;
-                return Hx.get(Ex) === Kx
-              }))) {
-              const Ex = [...Hx.values()].every(Gx.k);
-              lx.l.showMessage({
-                translationKey: Ex ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
-              });
-              const Kx = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((xx => xx.map(((xx, Ex) => {
-                var Hx;
-                return null !== (Hx = Kx.get(Ex)) && void 0 !== Hx ? Hx : xx
-              })))), xx = !0
-            }
-          }
-          for (const [xx, Ex] of Hx) this.unsaved.slots.get(xx) === Ex && this.unsaved.slots.delete(xx)
-        }
-        this.sending = !1, xx && this.refresh()
-      }
-    }
-    const kx = new Ux;
-    var Mx = Hx(1662),
-      Jx = Hx(1482);
-
-    function ex(xx) {
-      let {
-        wornOutfit: Ex,
-        onApply: Hx
-      } = xx;
-      const {
-        t: rx
-      } = (0, jx.J)(), {
-        accountId: vx,
-        data: Bx
-      } = (0, Vx.j)(kx, !1), {
-        userContext: fx
-      } = (0, ox.c)();
-
-      function cx(xx) {
-        var Hx;
-        (0, Gx.e)(null !== (Hx = kx.getState().data) && void 0 !== Hx ? Hx : [], Ex, xx) ? lx.l.showMessage({
-          translationKey: "homePage:outfitAlreadySaved"
-        }): kx.save(xx, Ex)
-      }
-      return (0, Kx.useEffect)((() => {
-        kx.ensureLoaded()
-      }), []), null === Bx || vx !== fx.whamm ? null : (0, Jx.jsxs)("div", {
-        className: "CharCustomisationGroup SavedOutfits",
-        children: [(0, Jx.jsx)("div", {
-          className: "CharCustomisationGroupLabel",
-          children: rx("homePage:myOutfits")
-        }), (0, Jx.jsx)("div", {
-          className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: Bx.map(((xx, Kx) => {
-            const Bx = (0, Gx.k)(xx);
-            return (0, Jx.jsxs)("div", {
-              className: Tx()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !Bx
-              }),
-              children: [(0, Jx.jsxs)("div", {
-                ...(0, Rx.hb)(),
-                role: Bx ? "button" : "link",
-                "data-pad-focusable": !0,
-                className: Tx()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: Bx,
-                  CharacterPresetCardActive: !Bx && (0, Gx.h)(xx, Ex)
-                }),
-                onClick: () => {
-                  Bx ? cx(Kx) : Hx(xx)
-                },
-                children: [Bx && (0, Jx.jsxs)(Jx.Fragment, {
-                  children: [(0, Jx.jsx)(Fx.c, {
-                    name: "plus"
-                  }), rx("homePage:saveOutfit")]
-                }), !Bx && (0, Jx.jsxs)(Jx.Fragment, {
-                  children: [(0, Jx.jsx)("div", {
-                    className: "SavedOutfitCardPicture",
-                    children: (0, Jx.jsx)(gx.b, {
-                      cosmetics: xx
-                    })
-                  }), (0, Jx.jsx)(Rx.ab, {
-                    padSecondaryLabelKey: "homePage:saveOutfit",
-                    stopPropagation: !0,
-                    onClick: () => {
-                      (0, Gx.h)(Ex, xx) || cx(Kx)
-                    },
-                    children: rx("general:save")
-                  })]
-                })]
-              }), !Bx && (0, Jx.jsx)("button", {
-                type: "button",
-                className: "SavedOutfitDeleteButton",
-                "data-pad-destructive": !0,
-                "aria-label": rx("general:delete"),
-                title: rx("general:delete"),
-                onClick: () => {
-                  !async function(xx, Ex) {
-                    const Hx = await Mx.NotificationProvider.showPromptPopup({
-                        title: "homePage:deleteOutfitConfirm",
-                        confirmText: "general:delete",
-                        cancelText: "general:cancel",
-                        destructive: !0
-                      }).getResult(),
-                      {
-                        accountId: Kx,
-                        data: rx
-                      } = kx.getState();
-                    !0 === Hx && Kx === vx && null !== rx && (0, Gx.j)(rx[xx], Ex) && kx.clear(xx)
-                  }(Kx, xx)
-                },
-                children: (0, Jx.jsx)(Fx.c, {
-                  name: "trash-can"
-                })
-              })]
-            }, Kx)
-          }))
-        })]
-      })
-    }
-    var mx = Hx(468),
-      Lx = Hx(1667),
-      Ox = Hx(2975);
-
-    function Wx() {
-      (0, Ox.t)({
-        mode: "self",
-        source: "characterCustomisation",
-        openItem: "superRank"
-      })
-    }
-
-    function ix(xx) {
-      let {
-        nH: Ex,
-        wH: Hx,
-        missingRanks: Kx,
-        playerRanks: rx,
-        canBuy: vx,
-        closePopup: Bx
-      } = xx;
-      const {
-        t: ox
-      } = (0, jx.J)(), fx = (0, tx.r)(Date.now()), cx = Px.p.find((xx => rx.includes(xx.rank))), Tx = ox((void 0 === cx ? fx : (0, tx.l)(cx.id)).nameKey), {
-        title: px,
-        subtitle: Zx,
-        textOpts: Yx,
-        soldRankUnlocks: Sx
-      } = function(xx, Ex, Hx, Kx) {
-        const rx = xx.find((xx => !(0, Px.i)(Px.p, xx)));
-        if (void 0 === rx) return {
-          title: Hx.unlockWithKey,
-          soldRankUnlocks: !0
-        };
-        if ("youtuber" === rx) return {
-          title: "homePage:youtuberCape",
-          subtitle: "homePage:youtuberCapeHow",
-          textOpts: {
-            subtitle: {
-              tierRank: Kx
-            }
-          },
-          soldRankUnlocks: !1
-        };
-        const vx = {
-          rank: hx.h[rx].chatTag[0].str
-        };
-        return {
-          title: "homePage:creatorCape",
-          subtitle: Ex.some(hx.o) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
-          textOpts: {
-            title: vx,
-            subtitle: {
-              ...vx,
-              tierRank: Kx
-            }
-          },
-          soldRankUnlocks: !1
-        }
-      }(Kx, rx, fx, Tx), dx = vx && Sx;
-      return (0, Jx.jsx)(Lx.l, {
-        className: "RankLockedCosmeticPopup",
-        title: px,
-        subtitle: Zx,
-        textOpts: Yx,
-        confirm: dx ? {
-          text: "general:getItNow",
-          onClick: () => {
-            Bx(), Wx()
-          }
-        } : {
-          text: "general:ok",
-          onClick: Bx
-        },
-        cancel: dx ? {
-          text: "general:cancel",
-          onClick: Bx
-        } : void 0,
-        children: (0, Jx.jsx)("div", {
-          className: "RankLockedCosmeticPicture",
-          children: (0, Jx.jsx)(qx.b, {
-            nH: Ex,
-            wH: Hx
-          })
-        })
-      })
-    }
-    var zx = Hx(37602),
-      Nx = Hx(4278);
-
-    function Cx(xx, Ex) {
-      const Hx = (0, Yx.m)(xx, Ex);
-      return void 0 === (null === Hx || void 0 === Hx ? void 0 : Hx.colourGroup) ? null : `${Hx.cosmeticPack}_${xx}_${Hx.colourGroup}`
-    }
-
-    function sx(xx, Ex) {
-      const Hx = new Set,
-        Kx = new Set;
-      for (const rx of Object.keys(Yx.e[xx])) {
-        const vx = Cx(xx, rx);
-        null !== vx && ((0, Nx.w)(xx, rx, Ex) ? Kx : Hx).add(vx)
-      }
-      return new Set([...Hx].filter((xx => Kx.has(xx))))
-    }
-
-    function xE(xx, Ex, Hx) {
-      var Kx;
-      const rx = (0, Yx.m)(xx, Ex);
-      if (void 0 === (null === rx || void 0 === rx ? void 0 : rx.colourGroup)) return null;
-      const vx = null === (Kx = Qx.c[rx.cosmeticPack].colourGroups) || void 0 === Kx ? void 0 : Kx[rx.colourGroup];
-      return !0 !== (null === vx || void 0 === vx ? void 0 : vx.showSwatchSelector) || Hx.has(Cx(xx, Ex)) ? null : vx
-    }
-
-    function EE(xx, Ex, Hx, Kx) {
-      const rx = (0, Yx.q)(xx, Ex),
-        vx = (0, nx.A)(xx, Ex, Hx);
-      return !(rx.purchasable && !vx && !Kx) && (rx.clientSelectable || vx)
-    }
-
-    function HE(xx, Ex, Hx, Kx) {
-      const rx = sx(xx, Ex),
-        vx = [],
-        Bx = Object.keys(Yx.e[xx]).sort(((Ex, Hx) => {
-          var Kx, rx, vx, Bx;
-          return (null !== (Kx = null === (rx = (0, Yx.m)(xx, Ex)) || void 0 === rx ? void 0 : rx.clientIdx) && void 0 !== Kx ? Kx : 0) - (null !== (vx = null === (Bx = (0, Yx.m)(xx, Hx)) || void 0 === Bx ? void 0 : Bx.clientIdx) && void 0 !== vx ? vx : 0)
-        }));
-      for (const fx of Bx) {
-        var ox;
-        if (!EE(xx, fx, Ex, Hx)) continue;
-        const Bx = xE(xx, fx, rx),
-          cx = (0, Yx.i)(fx);
-        if (null === Bx || !cx) {
-          vx.push({
-            wH: fx,
-            hasColours: !1
-          });
-          continue
-        }
-        const Tx = (0, Qx.h)(Bx.colours),
-          px = null !== (ox = Kx[Cx(xx, fx)]) && void 0 !== ox ? ox : Tx;
-        (null === (0, Yx.m)(xx, `${xx}_${cx[0]}_${px}`) ? Tx : px).toString() === cx[1].toString() && vx.push({
-          wH: fx,
-          hasColours: !0
-        })
-      }
-      return vx
-    }
-    const KE = CSS.supports("content-visibility", "auto");
-
-    function rE(xx, Ex, Hx) {
-      const rx = (0, Kx.useRef)(null),
-        vx = (0, Kx.useRef)(new Map),
-        Bx = (0, Kx.useRef)(null),
-        ox = (0, Kx.useRef)(null),
-        [fx, cx] = (0, Kx.useState)(new Set);
-
-      function Tx() {
-        null !== ox.current && (cancelAnimationFrame(ox.current), ox.current = null)
-      }
-
-      function px(xx, Ex, Hx) {
-        if (0 === Hx) return void(ox.current = null);
-        const Kx = rx.current,
-          vx = Kx.scrollTop;
-        Kx.scrollTop += xx.getBoundingClientRect().top - Kx.getBoundingClientRect().top;
-        const Bx = Kx.scrollTop === vx ? Ex + 1 : 0;
-        ox.current = Bx > 2 ? null : requestAnimationFrame((() => {
-          px(xx, Bx, Hx - 1)
-        }))
-      }
-      return (0, Kx.useEffect)((() => {
-        if (KE) return;
-        const xx = new Map;
-        for (const [Hx, Kx] of vx.current) xx.set(Kx, Hx);
-        const Ex = new IntersectionObserver((Ex => {
-          const Hx = Ex.filter((xx => xx.isIntersecting));
-          Hx.length > 0 && cx((Ex => {
-            const Kx = new Set(Ex);
-            for (const rx of Hx) Kx.add(xx.get(rx.target));
-            return Kx
-          }))
-        }), {
-          root: rx.current,
-          rootMargin: "100% 0px"
-        });
-        for (const Hx of xx.keys()) Ex.observe(Hx);
-        return () => {
-          Ex.disconnect()
-        }
-      }), [xx]), (0, Kx.useLayoutEffect)((() => {
-        var Kx;
-        const rx = 0 === Ex.seq ? xx[0] : xx.includes(Ex.tab) ? Ex.tab : null !== (Kx = Bx.current) && void 0 !== Kx ? Kx : xx[0];
-        Bx.current = rx, Hx(rx);
-        const ox = vx.current.get(Ex.tab);
-        return 0 !== Ex.seq && ox && px(ox, 0, 30), Tx
-      }), [Ex]), {
-        listRef: rx,
-        listProps: {
-          onScroll: function() {
-            if (null !== ox.current) return;
-            const Ex = rx.current,
-              Kx = Ex.getBoundingClientRect().top,
-              fx = Ex.scrollTop + Ex.clientHeight >= Ex.scrollHeight - 2;
-            let cx = xx[0];
-            for (const Hx of xx) {
-              const xx = vx.current.get(Hx);
-              xx && (fx || xx.getBoundingClientRect().top <= Kx + 48) && (cx = Hx)
-            }
-            cx !== Bx.current && (Bx.current = cx, Hx(cx))
-          },
-          onWheel: Tx,
-          onTouchStart: Tx,
-          onPointerDown: Tx,
-          onKeyDown: Tx
-        },
-        isSectionDrawn: xx => KE || fx.has(xx),
-        sectionRef: xx => Ex => {
-          Ex ? vx.current.set(xx, Ex) : vx.current.delete(xx)
-        }
-      }
-    }
-    var vE = Hx(3066),
-      BE = Hx(4617),
-      oE = Hx(1670);
-
-    function fE(xx) {
-      let {
-        emotes: Ex,
-        equippedEmoteIds: Hx,
-        ownedPacks: Kx,
-        onUpdateLoadout: rx,
-        onEmoteSelected: vx,
-        onEquipPreviewSkin: Bx
-      } = xx;
-      const {
-        t: ox
-      } = (0, jx.J)(), fx = new Set(Hx), cx = Hx.length >= px.k;
-      return (0, Jx.jsxs)(Jx.Fragment, {
-        children: [!1, (0, Jx.jsxs)("div", {
-          className: "EmoteLoadoutSummary",
-          children: [(0, Jx.jsx)("span", {
-            className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: ox("emotes:equippedCount", {
-              count: Hx.length,
-              max: px.k
-            })
-          }), (0, Jx.jsx)("span", {
-            className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: ox("emotes:loadoutHint")
-          })]
-        }), (0, Jx.jsx)("div", {
-          className: "CharCustomisationSectionItems",
-          children: Ex.map((xx => {
-            var Ex, Bx;
-            let {
-              wH: px
-            } = xx;
-            const hx = px,
-              Px = Hx.indexOf(hx),
-              Zx = -1 !== Px,
-              jx = (0, Nx.w)("emote", hx, Kx),
-              Yx = jx || !Zx && cx;
-            return (0, Jx.jsxs)("div", {
-              className: Tx()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                SelectedCharCustomPartWrapper: Zx
-              }),
-              onClick: () => {
-                vx(hx)
-              },
-              children: [(0, Jx.jsxs)("div", {
-                className: "CharCustomPart EmoteCustomPart",
-                children: [(0, Jx.jsx)("div", {
-                  className: "EmoteCustomPartIcon",
-                  style: {
-                    backgroundImage: `url(${(0,BE.f)("emote",hx)})`
-                  },
-                  "aria-hidden": !0
-                }), (0, Jx.jsx)("span", {
-                  className: "EmoteCustomPartLabel SmallTextBold",
-                  children: null !== (Ex = null === (Bx = (0, vE.i)(hx)) || void 0 === Bx ? void 0 : Bx.displayName) && void 0 !== Ex ? Ex : hx
-                })]
-              }), (0, Jx.jsxs)("div", {
-                className: "EmoteCustomPartToggleContainer",
-                children: [Zx && (0, Jx.jsx)("span", {
-                  className: "EmoteCustomPartSlotBadge",
-                  children: Px + 1
-                }), jx && (0, Jx.jsx)(Fx.c, {
-                  name: "lock",
-                  className: "LockedCosmeticIcon"
-                }), (0, Jx.jsx)(oE.g, {
-                  tooltipInner: (0, Jx.jsx)(Jx.Fragment, {
-                    children: ox(Zx ? "general:remove" : "general:add")
-                  }),
-                  delayShow: 0,
-                  delayHide: 0,
-                  children: (0, Jx.jsx)("div", {
-                    className: Tx()("EmoteCustomPartToggle", {
-                      EmoteCustomPartToggleDisabled: Yx,
-                      EmoteCustomPartToggleEquipped: Zx
-                    }),
-                    onClick: xx => {
-                      xx.stopPropagation(), Yx || function(xx) {
-                        fx.has(xx) ? rx(Hx.filter((Ex => Ex !== xx))) : cx || rx([...Hx, xx])
-                      }(hx)
-                    },
-                    children: (0, Jx.jsx)(Fx.c, {
-                      name: Zx ? "minus" : "plus",
-                      "aria-hidden": !0
-                    })
-                  })
-                })]
-              })]
-            }, hx)
-          }))
-        })]
-      })
-    }
-    var cE = Hx(1475);
-
-    function TE(xx) {
-      var Ex;
-      let {
-        nH: Hx,
-        wH: Kx,
-        colourGroup: rx,
-        onPickColour: vx
-      } = xx;
-      const Bx = null === (Ex = (0, Yx.i)(Kx)) || void 0 === Ex ? void 0 : Ex[1].toString(),
-        ox = rx.colours.map(((xx, Ex) => ({
-          colour: xx,
-          index: Ex
-        }))).sort(((xx, Ex) => xx.colour.order - Ex.colour.order));
-      return (0, Jx.jsxs)(cE.b, {
-        level: 3,
-        size: "medium",
-        surface: "panel",
-        className: "CharCustomisationPiecePanel",
-        children: [(0, Jx.jsx)(Fx.c, {
-          className: "CharCustomisationPiecePanelIcon",
-          name: Zx.G[Hx]
-        }), (0, Jx.jsx)("div", {
-          className: "CharCustomisationPiecePanelColours",
-          children: ox.map((xx => {
-            let {
-              colour: Ex,
-              index: Hx
-            } = xx;
-            return (0, Jx.jsx)("button", {
-              type: "button",
-              "data-pad-focusable": !0,
-              "aria-label": `${Hx+1}`,
-              className: Tx()("CosmeticColorOption", {
-                CosmeticColorOptionSelected: Bx === Hx.toString()
-              }),
-              style: {
-                backgroundColor: `rgb(${Ex.rbg.join(",")})`
-              },
-              onClick: () => {
-                vx(Hx)
-              }
-            }, Ex.rbg.join())
-          }))
-        })]
-      })
-    }
-    var pE = Hx(4508),
-      hE = Hx(3801);
-    const PE = {
-      skin: "homePage:getTriedOnSkin",
-      hat: "homePage:getTriedOnHat",
-      head: "homePage:getTriedOnHead",
-      eyebrows: "homePage:getTriedOnEyebrows",
-      eyes: "homePage:getTriedOnEyes",
-      back: "homePage:getTriedOnBack",
-      body: "homePage:getTriedOnBody",
-      legs: "homePage:getTriedOnLegs",
-      shoes: "homePage:getTriedOnShoes",
-      cape: "homePage:getTriedOnCape",
-      nameColour: "homePage:getTriedOnNameColour",
-      profileEffect: "homePage:getTriedOnProfileEffect",
-      emote: "homePage:getTriedOnEmote",
-      pet: "homePage:getTriedOnPet",
-      aura: "homePage:getTriedOnAura",
-      hands: "homePage:getTriedOnHands",
-      walk: "homePage:getTriedOnWalk"
-    };
-
-    function ZE(xx) {
-      let {
-        get: {
-          kind: Ex,
-          pack: Hx
-        }
-      } = xx;
-      const {
-        t: Kx
-      } = (0, jx.J)();
-      return (0, Jx.jsxs)(Rx.T, {
-        className: "CharCustomisationGet",
-        onClick: () => {
-          (0, pE.e)(Hx, "triedOnGet")
-        },
-        children: [(0, Jx.jsx)(Fx.c, {
-          name: "store"
-        }), "characters" === Ex ? Kx("homePage:getPack", {
-          name: (0, hE.h)(Hx)
-        }) : Kx(PE[Ex])]
-      })
-    }
-    var jE = Hx(4280);
-
-    function YE(xx) {
-      let {
-        locked: Ex,
-        children: Hx
-      } = xx;
-      return Ex ? (0, Jx.jsx)(SE, {
-        children: Hx
-      }) : Hx
-    }
-
-    function SE(xx) {
-      var Ex;
-      let {
-        children: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, jx.J)(), {
-        userContext: rx
-      } = (0, ox.c)(), vx = null !== (Ex = rx.dailyDrop) && void 0 !== Ex && Ex.hidden ? Kx("dailyDrop:lockedFromHidden") : Kx("dailyDrop:lockedFrom");
-      return (0, Jx.jsx)(oE.g, {
-        tooltipInner: (0, Jx.jsx)(Jx.Fragment, {
-          children: vx
-        }),
-        children: Hx
-      })
-    }
-    const dE = (0, Kx.memo)((function(xx) {
-      var Ex, Hx;
-      let {
-        sections: cx,
-        jump: Vx,
-        onSectionShown: Ix
-      } = xx;
-      const {
-        t: lx
-      } = (0, jx.J)(), {
-        userContext: yx,
-        isUserContextUpdating: Ux
-      } = (0, ox.c)(), kx = (0, rx.e)(), {
-        gameState: Lx
-      } = (0, Ax.j)(["gameState"]), [Ox, EE] = (0, Kx.useState)({}), KE = (0, Kx.useRef)(Ox);
-      KE.current = Ox;
-      const [vE, BE] = (0, Kx.useState)({}), [oE, cE] = (0, Kx.useState)(null), {
-        previewEmote: pE,
-        triggerEmote: hE
-      } = (0, ux.e)(), PE = (0, Kx.useRef)(px.p.reduce(((xx, Ex) => (xx[Ex] = (0, dx.d)(Ex), xx)), {})), SE = (0, Kx.useRef)(!1), dE = (0, Kx.useRef)(null), {
-        listRef: GE,
-        listProps: uE,
-        isSectionDrawn: aE,
-        sectionRef: RE
-      } = rE(cx, Vx, Ix), [tE, AE] = (0, Kx.useState)(!1), bE = (0, Kx.useRef)(pE);
-      bE.current = pE;
-      const QE = (0, Kx.useRef)(null),
-        nE = (0, Kx.useRef)(null);
-
-      function wE() {
-        null !== QE.current && (clearTimeout(QE.current), QE.current = null);
-        const xx = nE.current;
-        null !== xx && (nE.current = null, (0, zx.d)(yx, [
-          ["emote", xx]
-        ]))
-      }
-
-      function DE(xx, Ex, Hx) {
-        var Kx;
-        PE.current = {
-          ...PE.current,
-          [xx]: Ex
-        }, kx(), Hx && (0, zx.d)(yx, [
-          [xx, Ex]
-        ]);
-        const rx = (0, Yx.i)(Ex),
-          vx = Cx(xx, Ex);
-        rx && null !== vx && BE((xx => ({
-          ...xx,
-          [vx]: parseInt(rx[1])
-        }))), null !== (Kx = dE.current) && void 0 !== Kx && Kx.isReady() && dE.current.updateCosmetic(xx, Ex)
-      }
-
-      function FE(xx) {
-        EE((Ex => {
-          const Hx = {
-            ...Ex
-          };
-          return delete Hx[xx], Hx
-        }))
-      }
-
-      function XE(xx) {
-        Object.keys(Ox).length > 0 && EE({});
-        const Ex = (0, Nx.n)(xx, PE.current, qE, VE);
-        for (const [Hx, Kx] of Ex) DE(Hx, Kx, !1);
-        Ex.length > 0 && (0, zx.d)(yx, Ex)
-      }(0, ax.d)("cosmeticsUpdated", (xx => {
-        let Ex = !1;
-        for (const {
-            local: Hx,
-            nH: Kx,
-            wH: rx
-          }
-          of xx) {
-          if (!Hx) return;
-          Ex = !0, SE.current || DE(Kx, rx, !1), kx()
-        }
-        Ex && (SE.current = !0)
-      })), (0, Kx.useEffect)((() => {
-        if (!Ux) {
-          for (const [xx, Ex] of Object.entries(yx.getPlayerCosmetics())) DE(xx, Ex, !1);
-          kx()
-        }
-      }), [Ux]), (0, Kx.useEffect)((() => () => {
-        wE()
-      }), []);
-      const qE = yx.getOwnedCosmeticPacks(),
-        gE = (0, jE.d)(yx.dailyDrop, qE),
-        VE = (xx, Ex) => (0, jE.h)(gE, xx, Ex),
-        IE = (0, Xx.usePurchasesAllowed)(),
-        lE = (0, Kx.useMemo)((() => {
-          const xx = new Map;
-          for (const Ex of cx) "characters" !== Ex && xx.set(Ex, HE(Ex, qE, IE, vE));
-          return xx
-        }), [cx, qE, IE, vE]),
-        yE = yx.getPlayerRanks(),
-        UE = yx === fx.NULL_USER_CONTEXT ? "" : yx.getPlayerName(),
-        kE = null !== (Ex = null !== (Hx = Ox.nameColour) && void 0 !== Hx ? Hx : yx.getPlayerCosmetics().nameColour) && void 0 !== Ex ? Ex : hx.b,
-        ME = (0, Kx.useMemo)((() => ({
-          name: UE,
-          ranks: yE,
-          nameColour: kE
-        })), [UE, yE, kE]),
-        JE = Object.entries(Sx.b).filter((xx => {
-          let [Ex, Hx] = xx;
-          const Kx = Qx.c[Hx.cosmeticPack],
-            rx = (0, nx.z)(Hx.cosmetics, qE) || (0, Nx.A)(Hx.cosmetics, qE),
-            vx = void 0 !== (0, Nx.f)(Ex);
-          return !!(Kx.clientSelectable || vx || rx) && !((Kx.purchasable || vx) && !rx && !IE)
-        })),
-        eE = "piece" === (null === oE || void 0 === oE ? void 0 : oE.kind) ? oE : null,
-        mE = null !== eE && Ox[eE.nH] === eE.wH,
-        LE = null !== eE && !mE && PE.current[eE.nH] === eE.wH,
-        OE = null === eE ? null : function(xx, Ex, Hx) {
-          return xE(xx, Ex, sx(xx, Hx))
-        }(eE.nH, eE.wH, qE),
-        WE = (mE || LE) && null !== OE ? eE : null,
-        iE = IE && null !== oE ? (0, Nx.i)(oE, qE) : null;
-
-      function zE(xx, Ex) {
-        let {
-          nH: Hx,
-          wH: Kx
-        } = xx;
-        const rx = `${Hx}_${(0,Yx.i)(Kx)[0]}_${Ex}`;
-        BE((xx => ({
-          ...xx,
-          [Cx(Hx, Kx)]: Ex
-        }))), cE({
-          kind: "piece",
-          nH: Hx,
-          wH: rx
-        }), ((xx, Ex) => (0, Nx.w)(xx, Ex, qE) || VE(xx, Ex))(Hx, rx) ? EE((xx => ({
-          ...xx,
-          [Hx]: rx
-        }))) : (Ox[Hx] && FE(Hx), DE(Hx, rx, !0))
-      }
-
-      function NE(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Kx = Ex === PE.current[xx],
-          rx = Ox[xx] === Ex,
-          vx = (0, Nx.w)(xx, Ex, qE),
-          Bx = !vx && (0, jE.h)(gE, xx, Ex),
-          ox = vx || Bx,
-          fx = ox || Kx ? [] : function(xx, Ex, Hx) {
-            if ("cape" === xx) {
-              const {
-                needsSuperRankPerks: xx,
-                rank: Kx
-              } = hx.g[Ex];
-              return [...xx && !(0, Px.c)(Hx) ? [Px.r.rank] : [], ...void 0 === Kx || Hx.includes(Kx) ? [] : [Kx]]
-            }
-            return "nameColour" !== xx || (0, mx.Bd)(Hx, Ex) ? [] : [Px.r.rank]
-          }(xx, Ex, yE),
-          cx = 0 === fx.length;
-        return (0, Jx.jsx)(YE, {
-          locked: Bx,
-          children: (0, Jx.jsxs)("div", {
-            "data-pad-focusable": !0,
-            className: Tx()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: Kx && !rx,
-              TryingOnCharCustomPartWrapper: rx,
-              DisabledCharCustomPartWrapper: !cx,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === xx
-            }),
-            onClick: () => {
-              if (!cx) return Hx = {
-                nH: xx,
-                wH: Ex,
-                missingRanks: fx,
-                playerRanks: yE,
-                canBuy: IE
-              }, void Mx.NotificationProvider.showCustomPopup({
-                body: xx => (0, Jx.jsx)(ix, {
-                  ...Hx,
-                  closePopup: xx
-                }),
-                disableExitButton: !0
-              });
-              var Hx;
-              if (cE({
-                  kind: "piece",
-                  nH: xx,
-                  wH: Ex
-                }), ox) EE((Hx => {
-                if (Hx[xx] === Ex) {
-                  const Ex = {
-                    ...Hx
-                  };
-                  return delete Ex[xx], Ex
-                }
-                return {
-                  ...Hx,
-                  [xx]: Ex
-                }
-              }));
-              else {
-                var Kx;
-                if (Ox[xx] && FE(xx), Ex === PE.current[xx]) return;
-                (tE || null !== (Kx = dE.current) && void 0 !== Kx && Kx.isReady()) && DE(xx, Ex, !0)
-              }
-            },
-            children: ["profileEffect" === xx && (0, Jx.jsx)(wx.e, {
-              profileEffect: Ex,
-              name: yx.getPlayerName(),
-              cosmetics: yx.getPlayerCosmetics()
-            }), "profileEffect" !== xx && (0, Jx.jsx)(qx.b, {
-              nH: xx,
-              wH: Ex
-            }), ox && (0, Jx.jsx)(Fx.c, {
-              name: "lock",
-              className: "LockedCosmeticIcon"
-            }), Hx && (0, Jx.jsx)(Fx.c, {
-              name: "palette",
-              className: "CharCustomPartColoursIcon"
-            })]
-          })
-        }, Ex)
-      }
-
-      function CE() {
-        return (0, Jx.jsxs)(Jx.Fragment, {
-          children: [!1, (0, Jx.jsx)(ex, {
-            wornOutfit: (0, Gx.l)(PE.current),
-            onApply: xx => {
-              XE(xx)
-            }
-          }), (0, Jx.jsx)("div", {
-            className: "CharacterPresetsGrid",
-            children: JE.map((xx => {
-              let [Ex, Hx] = xx;
-              const {
-                cosmetics: Kx
-              } = Hx, rx = (0, Sx.e)(Hx), vx = (0, Nx.z)(Kx, qE), Bx = !vx && function(xx, Ex) {
-                return Object.entries(Ex).some((Ex => {
-                  let [Hx, Kx] = Ex;
-                  return (0, jE.h)(xx, Hx, Kx)
-                }))
-              }(gE, Kx), ox = vx || Bx, fx = (0, Gx.h)(rx, Ox), cx = !fx && (0, Gx.h)(Kx, PE.current);
-              return (0, Jx.jsx)(YE, {
-                locked: Bx,
-                children: (0, Jx.jsxs)("div", {
-                  "data-pad-focusable": !0,
-                  className: Tx()("CharacterPresetCard", {
-                    CharacterPresetCardActive: cx,
-                    CharacterPresetCardTryingOn: fx
-                  }),
-                  onClick: () => {
-                    cE({
-                      kind: "characters",
-                      setName: Ex
-                    }), ox && !(0, Nx.A)(Kx, qE) ? function(xx) {
-                      (0, Gx.h)(xx, Ox) ? EE({}): EE({
-                        ...xx
-                      })
-                    }(rx) : XE(rx)
-                  },
-                  children: [(0, Jx.jsx)("div", {
-                    className: "CharacterPresetCardPreview",
-                    style: {
-                      backgroundImage: `url(${(0,Dx.f)(Ex)})`
-                    }
-                  }), ox && (0, Jx.jsx)(Fx.c, {
-                    name: "lock",
-                    className: "LockedCosmeticIcon"
-                  })]
-                })
-              }, Ex)
-            }))
-          }), JE.map((xx => {
-            let [Ex, {
-              cosmetics: Hx
-            }] = xx;
-            return (0, Nx.A)(Hx, qE) && (0, Jx.jsx)("div", {
-              className: "CharCustomisationSectionItems",
-              children: (0, Nx.b)(Hx).map((xx => {
-                let [Ex, Hx] = xx;
-                return NE(Ex, Hx)
-              }))
-            }, Ex)
-          }))]
-        })
-      }
-
-      function sE(xx) {
-        return (0, Jx.jsxs)(Jx.Fragment, {
-          children: [("cape" === xx || "nameColour" === xx) && !(0, Px.c)(yE) && (0, Jx.jsxs)("div", {
-            className: "CharCustomisationBodyHeader",
-            children: [(0, Jx.jsx)(tx.h, {}), lx((0, tx.r)(Date.now()).unlockWithKey), IE && (0, Jx.jsx)(Rx.m, {
-              onClick: () => {
-                Wx()
-              },
-              children: lx("general:getItNow")
-            })]
-          }), "characters" === xx && CE(), "emote" === xx && (0, Jx.jsx)(fE, {
-            emotes: lE.get("emote"),
-            equippedEmoteIds: (0, Nx.r)(PE.current.emote, qE, VE),
-            ownedPacks: qE,
-            onUpdateLoadout: xx => {
-              const Ex = (0, dx.m)(xx);
-              var Hx;
-              PE.current = {
-                ...PE.current,
-                emote: Ex
-              }, yx.setPlayerCosmetics("emote", Ex), kx(), Hx = Ex, nE.current = Hx, null !== QE.current && clearTimeout(QE.current), QE.current = setTimeout(wE, 350)
-            },
-            onEmoteSelected: xx => {
-              hE(xx), cE({
-                kind: "piece",
-                nH: "emote",
-                wH: xx
-              })
-            },
-            onEquipPreviewSkin: () => {
-              ! function(xx, Ex) {
-                for (const Hx of px.p)(0, Sx.i)(Hx) && xx(Hx, "skin" === Hx ? "skin_preview" : `${Hx}_none`, !1);
-                Ex()
-              }(DE, kx)
-            }
-          }), "characters" !== xx && "emote" !== xx && (Ex = xx, (0, Jx.jsxs)(Jx.Fragment, {
-            children: [!1, (0, Jx.jsx)("div", {
-              className: Tx()("CharCustomisationSectionItems", {
-                CharCustomisationSectionItemsWide: "profileEffect" === Ex
-              }),
-              children: lE.get(Ex).map((xx => {
-                let {
-                  wH: Hx,
-                  hasColours: Kx
-                } = xx;
-                return NE(Ex, Hx, Kx)
-              }))
-            })]
-          }))]
-        });
-        var Ex
-      }
-      return (0, Jx.jsx)("div", {
-        className: "CharCustomisationBody",
-        children: (0, Jx.jsxs)("div", {
-          className: "CharCustomisationBodyInner",
-          children: [(0, Jx.jsx)("div", {
-            ref: GE,
-            className: "CharCustomisPartSelectorWrapper",
-            ...uE,
-            children: cx.map((xx => (0, Jx.jsxs)("section", {
-              ref: RE(xx),
-              className: Tx()("CharCustomisationSection", {
-                CharCustomisationSectionPending: !aE(xx)
-              }),
-              children: [(0, Jx.jsxs)("h3", {
-                className: "CharCustomisationSectionHeading SmallTextBold",
-                children: [(0, Jx.jsx)(Fx.c, {
-                  name: Zx.G[xx]
-                }), lx(Zx.K[xx])]
-              }), aE(xx) && sE(xx)]
-            }, xx)))
-          }), (0, Jx.jsxs)("div", {
-            className: "CharCustomisationPreviewColumn",
-            children: [tE && (0, Jx.jsx)("div", {
-              className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, Jx.jsx)(gx.b, {
-                cosmetics: {
-                  ...PE.current,
-                  ...Ox
-                }
-              })
-            }), !tE && (0, Jx.jsx)(bx.CharacterPreview, {
-              ref: dE,
-              forcedCosmetics: Ox,
-              JB: pE.id,
-              emotePlaySeq: pE.seq,
-              nametag: ME,
-              onReady: () => {
-                for (const xx of px.p) DE(xx, PE.current[xx], !1)
-              },
-              onDrawn: xx => {
-                var Ex, Hx;
-                const Kx = null === (Ex = dE.current) || void 0 === Ex || null === (Hx = Ex.getDevTools()) || void 0 === Hx ? void 0 : Hx.canvas(),
-                  rx = (xx, Ex) => 0 === Object.keys(KE.current).length && JSON.stringify(yx.getPlayerCosmetics()) === xx && bE.current.seq === Ex.seq && null === bE.current.id,
-                  ox = JSON.stringify(yx.getPlayerCosmetics()),
-                  fx = bE.current;
-                if (!vx.k || !xx || void 0 === Kx || !rx(ox, fx)) return;
-                const cx = (0, Bx.f)(yx),
-                  Tx = dE.current.hideNametag();
-                (0, Bx.b)(Kx, cx, (() => rx(ox, fx))).catch((xx => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", xx)
-                })).finally(Tx)
-              },
-              onSetupFailed: () => {
-                AE(!0)
-              }
-            }), null !== WE && (0, Jx.jsx)(TE, {
-              nH: WE.nH,
-              wH: WE.wH,
-              colourGroup: OE,
-              onPickColour: xx => {
-                zE(WE, xx)
-              }
-            }), null !== iE && (0, Jx.jsx)("div", {
-              className: "CharCustomisationPreviewActions",
-              children: (0, Jx.jsx)(ZE, {
-                get: iE
-              })
-            })]
-          })]
-        })
-      })
-    }))
+    const Zp = "renderer",
+      Tp = "bloxdRenderer"
   },
-  37602: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
+  40781: (pp, op, gp) => {
+    gp.d(op, {
+      A: () => to,
+      Ab: () => To,
+      C: () => Po,
+      Db: () => Qo,
+      E: () => Ho,
+      Gb: () => Ro,
+      H: () => ho,
+      Ib: () => Yp,
+      Kb: () => xp,
+      L: () => Eo,
+      M: () => pg,
+      N: () => Ao,
+      P: () => ro,
+      S: () => jo,
+      T: () => Io,
+      W: () => ko,
+      X: () => Jo,
+      _: () => yo,
+      ab: () => no,
+      bb: () => Xo,
+      cb: () => eo,
+      db: () => mo,
+      e: () => fo,
+      fb: () => Mo,
+      hb: () => so,
+      i: () => og,
+      j: () => Bo,
+      jb: () => Wo,
+      m: () => So,
+      mb: () => co,
+      ob: () => Hp,
+      p: () => vo,
+      sb: () => uo,
+      t: () => xo,
+      u: () => Oo,
+      w: () => zo,
+      wb: () => po
     });
-    var Kx = Hx(2437),
-      rx = Hx(1834);
-    const vx = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
+    var Zp = gp(1001),
+      Tp = gp(432),
+      zp = gp(973),
+      Op = gp(976),
+      Dp = gp(18),
+      ap = gp(1735),
+      Bp = gp(1689),
+      Ip = gp(6625),
+      lp = gp(40790),
+      bp = gp(5614),
+      jp = gp(106),
+      qp = gp(988),
+      Cp = gp(848),
+      ip = gp(1068),
+      Up = gp(33),
+      rp = gp(1064),
+      dp = gp(834),
+      Vp = gp(5632),
+      vp = gp(1102),
+      Sp = gp(1125),
+      Rp = gp(1043),
+      Fp = gp(1050),
+      Ap = gp(843),
+      yp = gp(839),
+      sp = gp(7419),
+      Jp = gp(40792),
+      Lp = gp(1190),
+      kp = gp(40797),
+      Mp = gp(40802),
+      np = gp(40811),
+      Xp = gp(40816),
+      mp = gp(38069),
+      Wp = gp(40823),
+      cp = gp(40828);
+    const Gp = "bloxd-webgpuOffAfterLoss",
+      wp = "context:webgl",
+      Pp = "probe:threw";
+
+    function Hp(pp) {
+      return pp.includes("Web page caused context loss and was blocked")
+    }
+
+    function Yp() {
+      const pp = document.createElement("canvas");
+      let op = "";
+      pp.addEventListener("webglcontextcreationerror", (pp => {
+        op = pp.statusMessage
+      }));
+      try {
+        var gp, Zp;
+        null === (gp = pp.getContext("webgl")) || void 0 === gp || null === (Zp = gp.getExtension("WEBGL_lose_context")) || void 0 === Zp || Zp.loseContext()
+      } catch (Tp) {
+        return String(Tp)
       }
-      save(xx, Ex) {
-        xx !== this.userContext && this.sendHeld(), this.userContext = xx;
-        for (const [Kx, rx] of Ex) this.pending.set(Kx, rx);
-        if (null !== this.timer) return;
-        const Hx = this.lastSentAt + 1100 - Date.now();
-        Hx <= 0 ? this.send(xx) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), Hx), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
+      return op
+    }
+
+    function xp(pp) {
+      let op;
+      try {
+        op = pp.getContext("webgl", {
+          powerPreference: Ap.d
+        })
+      } catch {
+        op = null
       }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      if (null === op) return null;
+      let gp = null;
+      try {
+        const pp = op.getParameter(op.MAX_TEXTURE_SIZE);
+        gp = "number" === typeof pp && pp > 0 ? pp : null
+      } catch {
+        gp = null
       }
-      send(xx) {
-        const Ex = Array.from(this.pending, (xx => {
-          let [Ex, Hx] = xx;
-          return {
-            nH: Ex,
-            wH: Hx
-          }
+      try {
+        var Zp;
+        null === (Zp = op.getExtension("WEBGL_lose_context")) || void 0 === Zp || Zp.loseContext()
+      } catch {}
+      return gp
+    }
+    const Qp = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]),
+      Ep = "mali_valhall",
+      hp = "mali_bifrost",
+      tp = "adreno_6",
+      ep = new Map([
+        ["intel_gen11", "gen11_low_webgl2"],
+        ["intel_xe_lp", "n100_webgl2"]
+      ]);
+    const fp = new Set(["nvidia_pre_turing"]),
+      Kp = new Set(["intel_gen7_8"]),
+      Np = new Set(["intel_gen11"]);
+
+    function po(pp, op) {
+      return Kp.has(op) || "chrome_os" === pp && Np.has(op)
+    }
+    const oo = new Map([
+      ["1636", ["gcn-5"]],
+      ["1638", ["gcn-5"]],
+      ["164c", ["rdna-2", "gcn-5"]],
+      ["15e7", ["rdna-2", "gcn-5"]]
+    ]);
+    const go = 2,
+      Zo = new Set(["powervr_rogue"]);
+
+    function To(pp, op) {
+      if ("chrome_os" !== pp) return !1;
+      const gp = op();
+      return null !== gp && Zo.has((0, Op.p)(gp.vendor, gp.renderer))
+    }
+
+    function zo(pp) {
+      return fp.has(pp)
+    }
+
+    function Oo(pp, op, gp) {
+      if ("android_qualcomm" === pp && op === tp && "mobileAndroid" === gp) return "adreno6_webgl2";
+      if (!Qp.has(pp)) return null;
+      if ("android_arm" === pp && op === hp) return "bifrost_webgl2";
+      if ("chromeos_intel" === pp && "intel_gen9" !== op) return "cros_intel_webgl2";
+      const Zp = "windows_intel_low" === pp ? ep.get(op) : void 0;
+      return void 0 !== Zp ? Zp : "android_arm" === pp && op === Ep && "mobileAndroid" !== gp ? "webgpu_default" : "webgl_default"
+    }
+
+    function Do(pp) {
+      return Co((() => {
+        var op, gp, Zp, Tp;
+        const Dp = null !== (op = null === (gp = pp.info) || void 0 === gp ? void 0 : gp.vendor) && void 0 !== op ? op : "";
+        return "windows" === (0, jp.getOperatingSystem)() && "" !== Dp && "intel" !== (0, jp.normaliseGpuVendor)(Dp) ? null : ((0, jp.seedGpuVendor)(Dp), (0, Sp.h)() ? "webgl_default" : Oo((0, zp.m)(), function(pp, op, gp) {
+          return gp !== hp || "" !== pp && !(0, Op.t)(pp, hp) ? (0, Op.l)(pp, op) : hp
+        }(Dp, null !== (Zp = null === (Tp = pp.info) || void 0 === Tp ? void 0 : Tp.architecture) && void 0 !== Zp ? Zp : "", (0, Op.u)()), Cp.siteUsed))
+      }))
+    }
+
+    function ao(pp) {
+      return Co((() => {
+        var op;
+        const gp = function(pp, op, gp) {
+          const Zp = op.architecture.toLowerCase(),
+            Tp = pp => "" === Zp || pp.includes(Zp);
+          if ("windows" !== pp || "amd" !== (0, jp.normaliseGpuVendor)(op.vendor) || ![...oo.values()].some(Tp)) return !1;
+          const Op = gp(),
+            Dp = null === Op ? void 0 : (0, zp.r)(Op.renderer),
+            ap = void 0 === Dp ? void 0 : oo.get(Dp);
+          return void 0 !== ap && Tp(ap)
+        }(null !== (op = (0, jp.pageOperatingSystem)()) && void 0 !== op ? op : "other", pp, (() => {
+          var pp;
+          return null !== (pp = (0, Ap.n)()) && void 0 !== pp ? pp : (0, Ap.E)()
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), rx.d.updateCosmetics(xx, Ex).catch((xx => {
-          console.error("Failed to update cosmetics", xx)
+        if (!gp) return null;
+        const Tp = qp.c.vega_igpu_webgpu_v1;
+        return "vega_webgl2" !== Tp && Zp.mb.has(Tp) ? "vega_webgl2" : Tp
+      }))
+    }
+
+    function Bo() {
+      var pp;
+      return {
+        gpu: null !== (pp = navigator.gpu) && void 0 !== pp ? pp : null,
+        webgl2: Wp.f,
+        webgl1: () => function(pp) {
+          let op, gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jp.c;
+          try {
+            op = pp.getContext("webgl")
+          } catch {
+            op = null
+          }
+          if (null === op) return [wp];
+          const Zp = [];
+          try {
+            for (const Tp of gp.extensions) null === op.getExtension(Tp) && Zp.push(Tp);
+            for (const [Tp, zp] of Object.entries(gp.limits)) {
+              const pp = op[Tp],
+                gp = "number" === typeof pp ? op.getParameter(pp) : null;
+              ("number" !== typeof gp || gp < zp) && Zp.push(`limit:${Tp}`)
+            }
+            const pp = op.getShaderPrecisionFormat(op.VERTEX_SHADER, op.HIGH_FLOAT);
+            (null === pp || pp.precision < gp.vertexHighFloatBits) && Zp.push("precision:vertex_high_float")
+          } catch {
+            Zp.push(Pp)
+          }
+          try {
+            var Tp;
+            null === (Tp = op.getExtension("WEBGL_lose_context")) || void 0 === Tp || Tp.loseContext()
+          } catch {}
+          return Zp
+        }(document.createElement("canvas")),
+        webgl1First: () => io((() => To((0, jp.getOperatingSystem)(), Ap.E))),
+        offAfterLoss: pp => io((() => pp ? (0, rp.S)() : Dp.b.isWebGpuOffAfterLoss())),
+        fewWasmMemories: Fp.e,
+        firefox148: Rp.e,
+        oldIntelDriver: pp => io((() => (0, dp.g)(pp))),
+        intelGen9: pp => io((() => (0, dp.s)(pp))),
+        storeIntelGen9Verdict: pp => {
+          Up.j.setItem(dp.K, pp)
+        },
+        gpuClassWebGlArm: Do,
+        storeGpuClassVerdict: pp => {
+          Up.j.setItem(dp.J, pp)
+        },
+        gpuClassOnWebGl: pp => (0, vp.e)(pp),
+        webGlDefaultFamily: pp => {
+          var op;
+          const gp = (0, Op.l)(pp.vendor, pp.architecture);
+          return po(null !== (op = (0, jp.pageOperatingSystem)()) && void 0 !== op ? op : "other", gp) || "vega_webgl2" === ao(pp)
+        },
+        storeWebGlDefaultFamilyVerdict: pp => {
+          Up.j.setItem(dp.Q, pp);
+          const op = io((() => {
+            if ("chrome_os" !== (0, jp.pageOperatingSystem)()) return !1;
+            const op = Up.j.getItem(dp.J),
+              gp = (0, Ap.m)();
+            return (0, Vp.i)({
+              gpuClass: (0, zp.m)(),
+              webGpuSettingOn: !0 === Up.j.getItem(Tp.mc),
+              classVerdict: op,
+              classVerdictOnWebGl: (0, vp.e)(op),
+              familyVerdictOnWebGl: pp,
+              adapterFamily: null === gp ? null : (0, Op.l)(gp.vendor, gp.architecture)
+            })
+          }));
+          (0, Vp.k)(op)
+        },
+        vegaWebGpuArm: ao,
+        override: () => {
+          var pp, op;
+          const gp = qo();
+          return bo ??= null !== (pp = null === gp || void 0 === gp ? void 0 : gp.from) && void 0 !== pp ? pp : null, null !== (op = null === gp || void 0 === gp ? void 0 : gp.asked) && void 0 !== op ? op : null
+        },
+        claimed: () => {
+          const pp = Uo((0, Bp.g)());
+          return "webgpu" === pp && (0, Sp.h)() ? null : pp
+        },
+        webGpuSetting: () => {
+          if ((0, Sp.h)()) return null;
+          const pp = Up.j.getItem(Tp.mc);
+          return "boolean" === typeof pp ? pp : null
+        },
+        heldBack: () => vp.g,
+        storeHoldbackSpared: pp => {
+          Up.j.setItem(dp.E, pp)
+        },
+        intelGen9OnWebGl: () => vp.j,
+        jb: () => io((() => (0, bp.d)(jp.featureFlags.settings.canUseShaderPacks))),
+        windows: () => io((() => "windows" === (0, jp.getOperatingSystem)())),
+        defaultCompatibility: mp.b
+      }
+    }
+
+    function Io() {
+      var pp, op;
+      return null !== (pp = null === (op = qo(!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0])) || void 0 === op ? void 0 : op.asked) && void 0 !== pp ? pp : null
+    }
+    let bo = null;
+
+    function jo() {
+      return bo
+    }
+
+    function qo() {
+      let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, ap.o)("render") && "webgl1" === (0, ap.n)("renderer")) return {
+        asked: "webgl1",
+        from: "debug"
+      };
+      const op = [
+        ["url", () => new URLSearchParams(window.location.search).get(lp.c)],
+        ["key", () => Up.j.getItem(lp.f)],
+        ["legacy", () => {
+          const op = localStorage.getItem(Gp);
+          return null !== op && pp && localStorage.removeItem(Gp), "1" === op ? "webgl2" : null
+        }]
+      ];
+      for (const [gp, Zp] of op) {
+        let pp = null;
+        try {
+          pp = Uo(Zp())
+        } catch {}
+        if (null !== pp) return {
+          asked: pp,
+          from: gp
+        }
+      }
+      return null
+    }
+
+    function Co(pp) {
+      try {
+        return pp()
+      } catch {
+        return null
+      }
+    }
+
+    function io(pp) {
+      try {
+        return pp()
+      } catch {
+        return !1
+      }
+    }
+
+    function Uo(pp) {
+      return "lite" === pp ? "webgpu" : "webgl2" === pp || "babylon" === pp ? "webgl" : null
+    }
+
+    function ro(pp) {
+      return "none" === pp || "compatibility_mode" === pp
+    }
+    async function Vo() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bo();
+      const op = await async function(pp) {
+        var op, gp, Zp;
+        const Tp = Ro(pp),
+          {
+            source: zp
+          } = Tp,
+          Dp = !Tp.asked,
+          ap = "gpu" in Tp && Tp.heldBack,
+          Bp = function(pp) {
+            let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return ap && !ro(pp) ? {
+              reason: "webgl_holdback",
+              adapter: null,
+              source: zp
+            } : {
+              reason: pp,
+              adapter: op,
+              source: zp
+            }
+          };
+        if (!("gpu" in Tp)) return Bp(Tp.refused);
+        let Ip;
+        try {
+          Ip = await (0, Lp.m)((0, yp.i)(Tp.gpu, {
+            compatibility: So(pp, Tp)
+          }), Ko, `requestAdapter didn't settle in ${Ko/1e3} s`)
+        } catch {
+          return Bp("adapter_error")
+        }
+        if ("string" === typeof Ip) return Bp(Ip);
+        const {
+          adapter: lp,
+          compatibility: bp
+        } = Ip, jp = (0, yp.b)(lp);
+        if ((0, yp.e)(lp)) return Bp("software_adapter", jp);
+        const qp = pp.windows() && zo((0, Op.l)(jp.vendor, jp.architecture));
+        if (pp.storeHoldbackSpared(qp), ap && !qp) return Bp("webgl_holdback");
+        const Cp = pp.intelGen9(lp);
+        pp.storeIntelGen9Verdict(Cp);
+        const ip = Cp ? null : pp.gpuClassWebGlArm(lp);
+        pp.storeGpuClassVerdict(null !== ip && void 0 !== ip && ip);
+        const Up = pp.webGlDefaultFamily(jp);
+        if (pp.storeWebGlDefaultFamilyVerdict(Up), Dp && pp.oldIntelDriver(lp)) return Bp("old_intel_driver", jp);
+        const rp = Bp(null !== (op = vo(zp, {
+            intelGen9: Cp,
+            webGlArm: ip,
+            webGlDefaultFamily: Up
+          }, pp)) && void 0 !== op ? op : bp ? "compatibility_mode" : "none", jp),
+          dp = ro(rp.reason) && null !== (gp = null === (Zp = pp.vegaWebGpuArm) || void 0 === Zp ? void 0 : Zp.call(pp, jp)) && void 0 !== gp ? gp : null;
+        return null === dp || "vega_webgl2" === dp ? rp : {
+          ...rp,
+          vegaArm: dp
+        }
+      }(pp);
+      if (ro(op.reason)) return {
+        backend: "webgpu",
+        ...op
+      };
+      const gp = "webgl1" === pp.override(),
+        Zp = "not_requested" === op.reason && ("override" === op.source || "claim" === op.source),
+        Tp = !gp && !Zp && pp.webgl1First();
+      if (!gp && !Tp && pp.webgl2()) return {
+        backend: "webgl",
+        ...op
+      };
+      const zp = pp.webgl1();
+      return 0 === zp.length ? {
+        backend: "webgl1",
+        ...op
+      } : Tp && pp.webgl2() ? {
+        backend: "webgl",
+        ...op
+      } : {
+        missing: zp
+      }
+    }
+
+    function vo(pp, op, gp) {
+      let {
+        intelGen9: Zp,
+        webGlArm: Tp,
+        webGlDefaultFamily: zp
+      } = op;
+      return "default" !== pp ? null : Zp && gp.intelGen9OnWebGl() ? "intel_gen9" : null !== Tp && gp.gpuClassOnWebGl(Tp) ? "gpu_class_webgl" : zp ? "gpu_wasm_arm" : null
+    }
+
+    function So(pp, op) {
+      let {
+        source: gp
+      } = op;
+      return "pack" === gp || "claim" === gp ? void 0 : (0, mp.e)(gp, pp.defaultCompatibility)
+    }
+
+    function Ro(pp) {
+      const op = pp.override(),
+        gp = pp.webGpuSetting(),
+        Zp = null === op && !0 !== gp && pp.jb(),
+        Tp = null !== op || null !== gp || Zp ? null : pp.claimed(),
+        zp = null !== op ? "override" : !0 === gp ? "setting" : Zp ? "pack" : !1 === gp ? "setting" : null !== Tp ? "claim" : "default",
+        Op = function(pp) {
+          return "override" === pp || "setting" === pp
+        }(zp);
+      if ("webgl" === op || "webgl1" === op || "webgl" === Tp || "setting" === zp && !1 === gp) return {
+        source: zp,
+        asked: Op,
+        refused: "not_requested"
+      };
+      if (!pp.gpu) return {
+        source: zp,
+        asked: Op,
+        refused: "no_webgpu_api"
+      };
+      const Dp = "default" === zp && pp.heldBack();
+      if (Dp && !pp.windows()) return {
+        source: zp,
+        asked: Op,
+        refused: "webgl_holdback"
+      };
+      const ap = Op ? null : function(pp, op) {
+        if (pp.offAfterLoss(op)) return "off_after_loss";
+        if (pp.fewWasmMemories()) return "few_wasm_memories";
+        return pp.firefox148() ? "firefox_148" : null
+      }(pp, "pack" === zp);
+      return null !== ap ? {
+        source: zp,
+        asked: Op,
+        refused: Dp ? "webgl_holdback" : ap
+      } : {
+        source: zp,
+        asked: Op,
+        heldBack: Dp,
+        gpu: pp.gpu
+      }
+    }
+    let Fo = !1;
+    async function Ao(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bo();
+      if (null === pp) return null;
+      const gp = await Vo(op);
+      return Fo = !("missing" in gp) && "webgpu" === gp.backend && "claim" === gp.source, "missing" in gp ? gp : {
+        ...gp,
+        load: pp[gp.backend]
+      }
+    }
+    async function yo(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Bo().gpu,
+        Zp = arguments.length > 3 ? arguments[3] : void 0;
+      if ("webgpu" !== pp.backend) return !1;
+      const Tp = wo(pp, op, "indirectDraws", "off", "on");
+      if (null !== Tp) return Tp;
+      if ("vega_webgpu_no_indirect" === pp.vegaArm) return !0;
+      if (null !== pp.adapter && (0, dp.w)(pp.adapter, Zp)) return !0;
+      if (null === gp) return !1;
+      try {
+        var zp;
+        const pp = await (0, Lp.m)(gp.requestAdapter({
+          powerPreference: "low-power"
+        }).then((async pp => (null !== pp && await (0, yp.d)(pp), pp))), Ko, `the low-power requestAdapter didn't settle in ${Ko/1e3} s`);
+        return (0, dp.w)(null !== (zp = null === pp || void 0 === pp ? void 0 : pp.info) && void 0 !== zp ? zp : {}, Zp)
+      } catch (Op) {
+        return Op instanceof Lp.f
+      }
+    }
+
+    function so(pp, op, gp) {
+      let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, jp.pageOperatingSystem)();
+      if ("webgpu" !== pp.backend) return !1;
+      const Tp = wo(pp, op, "terrainFetch", "texture", "storage");
+      return null !== Tp ? Tp : null !== pp.adapter && ((0, dp.m)(pp.adapter, gp) || (0, dp.l)(pp.adapter, Zp))
+    }
+
+    function Jo(pp, op) {
+      if ("webgpu" !== pp.backend) return !1;
+      const gp = wo(pp, op, "skyOrder", "early", "last");
+      return null !== gp ? gp : null !== pp.adapter && (0, Op.l)(pp.adapter.vendor, pp.adapter.architecture) === Ep
+    }
+    const Lo = new Set(["android", "chrome_os", "linux"]);
+
+    function ko(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, jp.pageOperatingSystem)();
+      if ("webgpu" !== pp.backend) return !1;
+      const Zp = wo(pp, op, "uploadCopies", "off", "on");
+      return null !== Zp ? Zp : !("compatibility_mode" !== pp.reason || null === gp || !Lo.has(gp)) || null !== pp.adapter && "powervr_rogue" === (0, Op.l)(pp.adapter.vendor, pp.adapter.architecture)
+    }
+
+    function Mo(pp, op, gp) {
+      if ("webgpu" !== pp.backend) return !1;
+      const Zp = wo(pp, op, "sceneDepth", "off", "on");
+      return null !== Zp ? Zp : null !== pp.adapter && (0, dp.o)(pp.adapter, gp)
+    }
+
+    function no(pp, op) {
+      return "webgl" === pp.backend ? wo(pp, op, "instancedTerrain", "1", "0") : null
+    }
+
+    function Xo(pp, op) {
+      return "webgl" === pp.backend ? wo(pp, op, "lifeformFold", "1", "0") : null
+    }
+
+    function mo(pp, op) {
+      if ("webgl" === pp.backend) {
+        const gp = !0 === wo(pp, op, "glFenceTrim", "on", "off"),
+          Zp = !0 === wo(pp, op, "constantArrays", "on", "off");
+        return (gp ? Xp.g : 0) | (Zp ? Xp.d : 0)
+      }
+      if ("webgpu" === pp.backend) {
+        return (!0 === wo(pp, op, "gpuWorkDoneTrim", "on", "off") ? Xp.k : 0) | ("vega_webgpu_pacing" === pp.vegaArm ? Xp.l : 0)
+      }
+      return 0
+    }
+
+    function Wo(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, jp.pageOperatingSystem)();
+      if ("webgl" !== pp.backend) return 0;
+      const Zp = wo(pp, op, "vaoPool", "1", "0");
+      if (!(null !== Zp && void 0 !== Zp ? Zp : "ios" === gp)) return 0;
+      const Tp = !0 === wo(pp, op, "vaoPoolSize", "256", "64");
+      return Xp.p | (Tp ? Xp.m : 0)
+    }
+
+    function co(pp, op) {
+      return "webgpu" !== pp.backend || op && (null === pp.adapter || !(0, rp.T)(pp.adapter))
+    }
+
+    function Go(pp, op, gp, Zp) {
+      const Tp = new URLSearchParams(op).get(gp),
+        zp = null !== Tp && void 0 !== Tp ? Tp : null === pp ? null : (0, Bp.d)(gp);
+      return null !== zp && Zp(zp) ? (Fo ||= null === Tp && "webgpu" === (null === pp || void 0 === pp ? void 0 : pp.backend), zp) : null
+    }
+
+    function wo(pp, op, gp, Zp, Tp) {
+      const zp = Go(pp, op, gp, (pp => pp === Zp || pp === Tp));
+      return null === zp ? null : zp === Zp
+    }
+
+    function Po(pp) {
+      return null !== pp && "missing" in pp
+    }
+
+    function Ho(pp) {
+      return 1 === pp.missing.length && pp.missing[0] === wp
+    }
+
+    function uo(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !Qo(),
+        gp = arguments.length > 2 ? arguments[2] : void 0;
+      return op ? function(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dp.b,
+          gp = arguments.length > 2 ? arguments[2] : void 0;
+        try {
+          const Zp = "start_failed" === pp || "pipeline_failed" === pp,
+            Tp = (0, cp.k)(pp, gp),
+            zp = op.turnOffWebGpuAfterDeviceLoss(Zp ? "visible" : (0, rp.p)((0, ip.f)()), Zp, Tp);
+          return Fo && (0, Bp.s)("webgpuLoss"), op.isWebGpuOffAfterLoss() && "webgpu" === Uo(Up.j.getItem(lp.f)) && Up.j.removeItem(lp.f), (0, ap.o)("webgpuloss") && (0, Ip.d)((op => {
+            var gp;
+            op.noteWebGpuLoss("wasm", zp ? pp : `${pp}, which storage didn't keep`, null !== (gp = Tp.message) && void 0 !== gp ? gp : null)
+          })), zp
+        } catch {
+          return !1
+        }
+      }(pp, Dp.b, gp) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+    }
+    const Yo = "framePacing";
+
+    function xo(pp, op) {
+      const gp = Go("webgpu" === (null === op || void 0 === op ? void 0 : op.backend) ? op : null, pp, Yo, (pp => /^\d{1,9}$/.test(pp)));
+      return null !== gp ? Number(gp) : "webgpu" === (null === op || void 0 === op ? void 0 : op.backend) && "vega_webgpu_pacing" === op.vegaArm ? go : void 0
+    }
+
+    function Qo() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+      try {
+        return "webgpu" === Uo(new URLSearchParams(pp).get(lp.c))
+      } catch {
+        return !1
+      }
+    }
+
+    function Eo(pp) {
+      return !!ho(pp) || pp instanceof Error && !(pp instanceof WebAssembly.RuntimeError) && pp.message.startsWith(`${sp.l.RenderSurfaceUnusable}:`)
+    }
+
+    function ho(pp) {
+      const {
+        name: op,
+        message: gp
+      } = null !== pp && void 0 !== pp ? pp : {};
+      return "InvalidStateError" === op && "string" === typeof gp && gp.startsWith("GPUDevice.")
+    }
+
+    function to(pp) {
+      const op = pp;
+      return "function" === typeof op.K4 && "function" === typeof op.p_ ? op : null
+    }
+
+    function eo(pp) {
+      return "function" === typeof pp.Gb ? pp : null
+    }
+    const fo = "openRenderer";
+    const Ko = 5e3,
+      No = 15e3;
+    async function pg(pp, op, gp, Zp, Tp, zp) {
+      const Op = () => (0, Lp.m)(function(pp, op, gp, Zp, Tp, zp) {
+          const Op = (0, kp.e)(pp, op, (() => pp.Gb(gp, Zp, Tp, zp.indirectHangs, zp.storagePullBreaks, zp.splitPassBreaks, zp.earlySky, zp.instancedTerrain, zp.cellLight, zp.framesAhead, zp.webGpuRestores, zp.bufferCopiesCrash, zp.khrWarmLinks, zp.heldFrames, zp.lifeformFold, zp.underwaterTwins, zp.khrWarmGate, zp.iosWebKit15))),
+            {
+              firstVertex: Dp
+            } = zp;
+          return void 0 === Dp ? Op : Op.then((pp => ((0, np.c)(gp, Dp), pp)))
+        }(pp, op, gp, Zp, Tp, zp), No, `${sp.l.RenderSurfaceUnusable}: the renderer didn't open in ${No/1e3} s`, gg),
+        Dp = new Mp.i(gp);
+      try {
+        return await Op()
+      } catch (ap) {
+        if (!(0, Mp.m)(ap)) throw ap;
+        const pp = await Dp.waitForRestore();
+        if ("restored" !== pp) throw ap.message += "not_restored" === pp ? `; not restored in ${Mp.e/1e3} s` : "; no loss event", ap;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await Op()
+      } finally {
+        Dp.stop()
+      }
+    }
+    async function og(pp, op, gp, Zp, Tp, zp) {
+      if ("function" !== typeof pp.spp) throw new Error("this core has no set_renderer");
+      const Op = await pg(op, fo, gp, Tp, Zp, zp);
+      try {
+        pp.spp(Op)
+      } catch (Dp) {
+        throw gg(Op), Dp
+      }
+    }
+
+    function gg(pp) {
+      try {
+        pp.free()
+      } catch {}
+    }
+  },
+  40792: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp
+    });
+    const Zp = {
+      extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
+      limits: {
+        MAX_VERTEX_ATTRIBS: 16,
+        MAX_TEXTURE_SIZE: 2048,
+        MAX_TEXTURE_IMAGE_UNITS: 8,
+        MAX_VARYING_VECTORS: 8,
+        MAX_VERTEX_UNIFORM_VECTORS: 128,
+        MAX_FRAGMENT_UNIFORM_VECTORS: 34
+      },
+      vertexHighFloatBits: 23
+    }
+  },
+  40802: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Zp,
+      i: () => Op,
+      m: () => Tp,
+      n: () => zp
+    });
+    const Zp = 1e4;
+
+    function Tp(pp) {
+      return pp instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(pp.message)
+    }
+
+    function zp(pp) {
+      return pp instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(pp.message)
+    }
+    class Op {
+      constructor(pp) {
+        var op, gp;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = pp => {
+          var op;
+          pp.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (op = this.wake) || void 0 === op || op.call(this)
+        }, this.onRestored = () => {
+          var pp;
+          this.restoredSeen = !0, null === (pp = this.wake) || void 0 === pp || pp.call(this)
+        };
+        const Zp = pp;
+        this.target = "function" === typeof(null === Zp || void 0 === Zp ? void 0 : Zp.addEventListener) && "function" === typeof Zp.removeEventListener ? Zp : null, null === (op = this.target) || void 0 === op || op.addEventListener("webglcontextlost", this.onLost), null === (gp = this.target) || void 0 === gp || gp.addEventListener("webglcontextrestored", this.onRestored)
+      }
+      waitForRestore() {
+        if (null === this.target) return Promise.resolve("no_loss_event");
+        const pp = Date.now();
+        return new Promise((op => {
+          let gp = null;
+          const Tp = pp => {
+              this.wake = null, null !== gp && clearTimeout(gp), op(pp)
+            },
+            zp = () => {
+              if (this.restoredSeen) return void Tp("restored");
+              null !== gp && clearTimeout(gp);
+              const op = Date.now() - pp,
+                Op = this.lossSeen ? Zp : 1e3;
+              op >= Op ? Tp(this.lossSeen ? "not_restored" : "no_loss_event") : gp = setTimeout(zp, Op - op)
+            };
+          this.wake = zp, zp()
         }))
       }
-    };
+      stop() {
+        var pp, op;
+        this.wake = null, null === (pp = this.target) || void 0 === pp || pp.removeEventListener("webglcontextlost", this.onLost), null === (op = this.target) || void 0 === op || op.removeEventListener("webglcontextrestored", this.onRestored)
+      }
+    }
+  },
+  40816: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Ip,
+      g: () => ap,
+      k: () => Bp,
+      l: () => jp,
+      m: () => bp,
+      p: () => lp,
+      s: () => Cp,
+      u: () => qp
+    });
+    var Zp = gp(988),
+      Tp = gp(106);
+    const zp = 1,
+      Op = 2,
+      Dp = 3,
+      ap = 4,
+      Bp = 8,
+      Ip = 16,
+      lp = 32,
+      bp = 64,
+      jp = 128;
 
-    function Bx(xx, Ex) {
-      for (const [Hx, Kx] of Ex) xx.setPlayerCosmetics(Hx, Kx);
-      if (null === Kx.gameBridge.latest("connectedGame").websocketUrl) vx.save(xx, Ex);
-      else
-        for (const [Hx, rx] of Ex) Kx.gameBridge.send("updateMyCosmetic", {
-          nH: Hx,
-          wH: rx
-        })
+    function qp(pp, op) {
+      return 0 === op ? pp : (null !== pp && void 0 !== pp ? pp : 0) | op
+    }
+
+    function Cp(pp) {
+      var op;
+      const gp = (0, Tp.pageOperatingSystem)();
+      return null !== (op = function(pp, op, gp, Zp) {
+        if ("android" === op && !gp) return "flush" === Zp ? "webgl" === pp ? zp : void 0 : "pause_compiles" !== Zp || "webgl" !== pp && "webgpu" !== pp ? void 0 : Op
+      }(pp, gp, (0, Tp.isMobileApp)(), Zp.c.android_held_frames_v1)) && void 0 !== op ? op : function(pp, op, gp) {
+        return "windows" !== op || "webgl" !== pp && "webgpu" !== pp || "capped" !== gp ? void 0 : Dp
+      }(pp, gp, Zp.c.cpu_warm_links_v1)
+    }
+  },
+  40776: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => zo,
+      g: () => Kp,
+      j: () => bo,
+      n: () => tp,
+      r: () => qo,
+      t: () => Bo,
+      x: () => hp,
+      y: () => fp,
+      B: () => Qp,
+      E: () => oo,
+      I: () => Zo,
+      L: () => vo,
+      P: () => Vo,
+      R: () => ao,
+      U: () => Np,
+      W: () => Oo,
+      Y: () => So,
+      Z: () => Do,
+      $: () => Co,
+      db: () => Io,
+      eb: () => To,
+      hb: () => Ro
+    });
+    var Zp = gp(133),
+      Tp = gp(18),
+      zp = gp(6319),
+      Op = gp(106),
+      Dp = gp(843),
+      ap = gp(2462),
+      Bp = gp(1068),
+      Ip = gp(33),
+      lp = gp(2456),
+      bp = gp(1050),
+      jp = gp(40781),
+      qp = gp(40811),
+      Cp = gp(40831),
+      ip = gp(40816),
+      Up = gp(988),
+      rp = gp(40850);
+    const dp = 1,
+      Vp = new Set(["intel_gen7_8", "intel_gen9"]),
+      vp = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      Sp = Vp;
+
+    function Rp(pp) {
+      return function(pp, op, gp, Zp) {
+        if ("webgl" !== pp || "windows" !== op) return;
+        const Tp = Zp();
+        return null !== Tp && (Vp.has(Tp) || vp.has(Tp) && "capped" === gp) ? dp : void 0
+      }(pp.backend, (0, Op.pageOperatingSystem)(), Up.c.khr_warm_links_v1, (() => (0, rp.b)(pp)))
+    }
+
+    function Fp(pp) {
+      return function(pp, op, gp) {
+        if ("android" === op) return !1;
+        if ("webgl" !== pp || "windows" !== op) return;
+        const Zp = gp();
+        return (null === Zp || !Sp.has(Zp)) && void 0
+      }(pp.backend, (0, Op.pageOperatingSystem)(), (() => (0, rp.b)(pp)))
+    }
+    var Ap = gp(40859),
+      yp = (gp(40898), gp(41012)),
+      sp = gp(973),
+      Jp = gp(976),
+      Lp = gp(848),
+      kp = gp(890);
+    const Mp = new Set(["windows", "macos", "chrome_os"]);
+
+    function np() {
+      const pp = (0, Op.getOperatingSystem)();
+      if ((0, Op.isWebKit)()) return {
+        vendor: "apple",
+        family: "apple",
+        gpuClass: "ios" === pp ? "ios" : "other",
+        os: pp
+      };
+      if (!(0, Op.isBlink)() || !Mp.has(pp)) return null;
+      const op = (0, Dp.w)();
+      if (!op || "none" !== (0, kp.d)(op)) return null;
+      const gp = (0, Jp.p)(op.vendor, op.renderer),
+        Zp = (0, sp.v)("");
+      return "unknown" === gp || "other" === gp || null === Zp ? null : {
+        vendor: (0, Op.normaliseGpuVendor)(op.vendor),
+        family: gp,
+        gpuClass: Zp,
+        os: pp
+      }
+    }
+
+    function Xp() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...(0, jp.j)(),
+          override: () => (0, jp.T)(!1)
+        },
+        op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : np;
+      try {
+        const gp = op();
+        if (null === gp) return !1;
+        const Zp = (0, jp.Gb)(pp);
+        if (!("gpu" in Zp) || Zp.heldBack && (!pp.windows() || !(0, jp.w)(gp.family))) return !1;
+        if ("windows" === gp.os && "qualcomm" === gp.vendor && void 0 === (0, jp.m)(pp, Zp)) return !1;
+        const Tp = "windows" === gp.os && "intel_gen9" === gp.family,
+          zp = {
+            intelGen9: Tp,
+            webGlArm: Tp ? null : (0, jp.u)(gp.gpuClass, gp.family, Lp.siteUsed),
+            webGlDefaultFamily: (0, jp.wb)(gp.os, gp.family)
+          };
+        return null === (0, jp.p)(Zp.source, zp, pp)
+      } catch (gp) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", gp), !1
+      }
+    }
+    var mp = gp(40884),
+      Wp = gp(2246),
+      cp = gp(1099);
+
+    function Gp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      switch (pp) {
+        case "override":
+          return `override:${null!==op&&void 0!==op?op:"unknown"}`;
+        case "setting":
+          return `setting:${(0,cp.h)(!1,gp)}`;
+        case "claim":
+          return "claim:diag";
+        case "pack":
+        case "default":
+          return pp;
+        default:
+          return pp
+      }
+    }
+    var wp = gp(40823);
+    const Pp = "wasmJoinBuild";
+    let Hp = null,
+      Yp = null,
+      xp = null;
+
+    function Qp(pp) {
+      xp = pp
+    }
+    let Ep = !1;
+
+    function hp() {
+      Ep = !0
+    }
+
+    function tp() {
+      return Ep
+    }
+    let ep = !1;
+
+    function fp() {
+      ep = !0
+    }
+
+    function Kp() {
+      return ep
+    }
+
+    function Np() {
+      return xp
+    }
+    let po = null;
+
+    function oo(pp) {
+      po = pp, (0, Bp.d)(pp), lp.b.noteOpened()
+    }
+    const go = "wasmClientRenderLost";
+
+    function Zo() {
+      Ip.n.setItem(go, !0)
+    }
+
+    function To() {
+      return !0 === Ip.n.getItem(go)
+    }
+
+    function zo() {
+      po = null
+    }
+
+    function Oo() {
+      return po
+    }
+
+    function Do() {
+      if (null === Hp) {
+        Ip.j.removeItem("wasmLastPick"), Ip.j.removeItem("wasmGuessVerdict");
+        try {
+          localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
+        } catch {}(0, Bp.j)(), Hp = (0, bp.o)().then((() => (0, jp.N)(Ap.f))).then((pp => (lp.b.notePick(pp, (0, Op.pageOperatingSystem)()), function(pp) {
+          if (null !== pp && !("missing" in pp) && "not_requested" === pp.reason) try {
+            (0, Wp.f)({
+              id: "device.webgpu_not_requested",
+              value: Gp(pp.source, (0, jp.S)())
+            })
+          } catch (op) {
+            console.error("Failed to report device.webgpu_not_requested", op)
+          }
+        }(pp), null === pp || (0, jp.C)(pp) || (Yp = yp.b[pp.backend], Tp.b.followGameGpu("webgpu" === pp.backend ? pp.adapter : null), "webgpu" === pp.backend && (0, mp.e)()), pp)))
+      }
+      return Hp
+    }
+
+    function ao() {
+      return Yp
+    }
+
+    function Bo(pp) {
+      return pp ? pp.load() : Promise.resolve().then((function() {
+        var pp = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw pp.code = "MODULE_NOT_FOUND", pp
+      })).then((pp => pp.bloxdWasmClient))
+    }
+
+    function Io(pp) {
+      Ip.j.setItem(Pp, pp)
+    }
+
+    function bo() {
+      return null !== Ip.j.getItem(Pp)
+    }
+
+    function jo(pp, op) {
+      const gp = Ip.j.getItem(Pp);
+      return null === gp ? function(pp) {
+        if (!1 === (0, Dp.s)()) return "webgl1";
+        if (void 0 !== (0, Zp.b)(pp, "webgpu") && Xp()) return "webgpu";
+        return function() {
+          try {
+            return (0, jp.Ab)((0, Op.getOperatingSystem)(), Dp.n)
+          } catch (pp) {
+            return console.warn("[bloxd-wasm-client] the WebGL1 guess failed: guessing WebGL2", pp), !1
+          }
+        }() ? "webgl1" : "webgl"
+      }(pp) : "none" === gp ? null : "string" === typeof gp && void 0 !== (0, Zp.b)(pp, gp) ? gp : (op && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(gp)}, is none of this client's: guessing WebGL2's`), "webgl")
+    }
+    async function qo() {
+      if (null === Ap.f) return Bo(null);
+      const pp = jo(Ap.f, !0);
+      return null === pp ? null : Ap.f[pp]()
+    }
+
+    function Co() {
+      if (null !== Hp || null === Ap.f) return;
+      const pp = jo(Ap.f, !1);
+      ("webgl" === pp || "webgpu" === pp && (0, Dp.q)()) && (0, wp.e)()
+    }
+    let io = null,
+      Uo = null,
+      ro = null;
+
+    function Vo() {
+      return io ??= Do().then((async pp => {
+        const op = null !== pp && !(0, jp.C)(pp),
+          gp = op ? Rp(pp) : void 0,
+          Zp = {
+            indirectHangs: op && await (0, jp._)(pp, window.location.search),
+            storagePullBreaks: op && (0, jp.hb)(pp, window.location.search),
+            splitPassBreaks: op && (0, jp.fb)(pp, window.location.search),
+            earlySky: op && (0, jp.X)(pp, window.location.search),
+            instancedTerrain: op ? (0, jp.ab)(pp, window.location.search) : null,
+            cellLight: op && await (0, zp.g)("cellLight"),
+            framesAhead: (0, jp.t)(window.location.search, op ? pp : null),
+            webGpuRestores: !op || (0, jp.mb)(pp, (0, Cp.d)()),
+            bufferCopiesCrash: op && (0, jp.W)(pp, window.location.search),
+            firstVertex: op ? (0, qp.f)(pp.backend, window.location.search) : void 0,
+            khrWarmLinks: gp,
+            khrWarmGate: (Tp = gp, function(pp, op) {
+              return (void 0 === pp || "gate_off" !== op) && void 0
+            }(Tp, Up.c.khr_warm_gate_v1)),
+            underwaterTwins: op ? Fp(pp) : void 0,
+            heldFrames: op ? (0, ip.u)((0, ip.s)(pp.backend), (0, jp.db)(pp, window.location.search) | (0, jp.jb)(pp, window.location.search)) : void 0,
+            lifeformFold: op ? (0, jp.bb)(pp, window.location.search) : null,
+            iosWebKit15: op ? (0, ap.c)() : void 0
+          };
+        var Tp;
+        return Uo = Zp.indirectHangs, ro = !Zp.webGpuRestores, Zp
+      })), io
+    }
+
+    function vo() {
+      return Uo
+    }
+
+    function So() {
+      return ro
+    }
+    async function Ro() {
+      const pp = null === Hp ? null : await Hp;
+      return null !== pp && (0, jp.C)(pp) && (Hp = null, io = null, Uo = null, ro = null), Do()
+    }
+  },
+  40811: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Dp,
+      f: () => zp
+    });
+    var Zp = gp(976);
+    const Tp = "provokingVertex";
+
+    function zp(pp, op) {
+      if ("webgl" !== pp) return;
+      const gp = new URLSearchParams(op).get(Tp);
+      return "first" === gp || "last" !== gp && null
+    }
+    const Op = new WeakSet;
+
+    function Dp(pp, op) {
+      var gp, Tp;
+      let zp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (gp = null === (Tp = globalThis.navigator) || void 0 === Tp ? void 0 : Tp.userAgent) && void 0 !== gp ? gp : "";
+      try {
+        !1 === op || Op.has(pp) || (Op.add(pp), pp.addEventListener("webglcontextrestored", (() => {
+          Dp(pp, op, zp)
+        })));
+        const gp = pp.getContext("webgl2");
+        if (null === gp || gp.isContextLost()) return !1;
+        if (!(null !== op && void 0 !== op ? op : function(pp, op) {
+            var gp, Tp;
+            const zp = pp.getExtension("WEBGL_debug_renderer_info");
+            if (null === zp) return !1;
+            return function(pp, op, gp) {
+              return gp.includes("Windows") && "adreno_6" === (0, Zp.p)(pp, op)
+            }(String(null !== (gp = pp.getParameter(zp.UNMASKED_VENDOR_WEBGL)) && void 0 !== gp ? gp : ""), String(null !== (Tp = pp.getParameter(zp.UNMASKED_RENDERER_WEBGL)) && void 0 !== Tp ? Tp : ""), op)
+          }(gp, zp))) return !1;
+        const Tp = gp.getExtension("WEBGL_provoking_vertex");
+        return null !== Tp && (Tp.provokingVertexWEBGL(Tp.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (ap) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", ap), !1
+      }
+    }
+  },
+  40828: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Bp,
+      g: () => Dp,
+      k: () => Ip,
+      l: () => Op
+    });
+    var Zp = gp(1077),
+      Tp = gp(1092);
+    let zp;
+
+    function Op(pp) {
+      var op;
+      const gp = zp;
+      return zp = void 0, null !== (op = ap(pp)) && void 0 !== op ? op : gp
+    }
+
+    function Dp(pp) {
+      try {
+        const op = ap(pp);
+        void 0 !== op && (zp = op, (0, Tp.d)((0, Zp.r)(op.reason, op.message)))
+      } catch (op) {
+        console.warn("Couldn't keep the WebGPU loss's cause", op)
+      }
+    }
+
+    function ap(pp) {
+      var op;
+      const gp = null === pp || void 0 === pp || null === (op = pp.b_) || void 0 === op ? void 0 : op.call(pp),
+        Zp = null === pp || void 0 === pp ? void 0 : pp.l_();
+      if (void 0 === Zp) return;
+      const Tp = new Error(Zp);
+      return void 0 !== gp && (Tp.reason = gp), Tp
+    }
+
+    function Bp(pp) {
+      return pp instanceof Error ? pp : void 0
+    }
+
+    function Ip(pp, op) {
+      return "lost" !== pp && "frames_refused" !== pp ? {} : (0, Zp.r)("frames_refused" === pp ? pp : null === op || void 0 === op ? void 0 : op.reason, null === op || void 0 === op ? void 0 : op.message)
+    }
+  },
+  40859: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op,
+      f: () => zp
+    });
+    var Zp = gp(40864);
+    const Tp = new WeakSet;
+    const zp = {
+        webgpu: async () => (function() {
+          let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === pp || Tp.has(pp.prototype)) return;
+          Tp.add(pp.prototype);
+          const op = pp.prototype.requestDevice;
+          pp.prototype.requestDevice = function(pp) {
+            var gp;
+            const Tp = null !== (gp = null === pp || void 0 === pp ? void 0 : pp.requiredLimits) && void 0 !== gp ? gp : {},
+              zp = Object.keys(Tp).filter((pp => !(pp in this.limits)));
+            if (0 === zp.length) return op.call(this, pp);
+            const Op = Object.fromEntries(Object.entries(Tp).filter((pp => {
+              let [op] = pp;
+              return op in this.limits
+            })));
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${zp.join(", ")}`), (0, Zp.reportDroppedRequiredLimits)(zp), op.call(this, {
+              ...pp,
+              requiredLimits: Op
+            })
+          }
+        }(), (await gp.e(8).then((() => gp(45292)))).bloxdWasmWebgpu),
+        webgl: async () => (await gp.e(6).then((() => gp(45301)))).bloxdWasmWebgl,
+        webgl1: async () => (await gp.e(7).then((() => gp(45308)))).bloxdWasmWebgl1
+      },
+      Op = async () => (await gp.e(5).then((() => gp(45322)))).compileAnimationPackInWasm
+  },
+  40850: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Bp
+    });
+    var Zp = gp(976),
+      Tp = gp(106),
+      zp = gp(843);
+    const Op = new Set(["android", "ios"]);
+    let Dp = null;
+
+    function ap() {
+      return Dp ??= function() {
+        let pp = null;
+        try {
+          var op, gp, Tp;
+          const Op = document.createElement("canvas"),
+            Dp = {
+              powerPreference: zp.d
+            };
+          if (pp = null !== (op = Op.getContext("webgl2", Dp)) && void 0 !== op ? op : Op.getContext("webgl", Dp), !pp) return null;
+          const ap = pp.getExtension("WEBGL_debug_renderer_info");
+          if (!ap) return "unknown";
+          const Bp = String(null !== (gp = pp.getParameter(ap.UNMASKED_RENDERER_WEBGL)) && void 0 !== gp ? gp : "");
+          return "" === Bp ? "unknown" : (0, Zp.p)(String(null !== (Tp = pp.getParameter(ap.UNMASKED_VENDOR_WEBGL)) && void 0 !== Tp ? Tp : ""), Bp)
+        } catch {
+          return null
+        } finally {
+          try {
+            var Op, Dp;
+            null === (Op = pp) || void 0 === Op || null === (Dp = Op.getExtension("WEBGL_lose_context")) || void 0 === Dp || Dp.loseContext()
+          } catch {}
+        }
+      }(), Dp
+    }
+
+    function Bp(pp) {
+      const op = (0, Tp.pageOperatingSystem)();
+      return null === op ? null : function(pp, op, gp) {
+        const Tp = "software_adapter" === pp.reason ? null : pp.adapter,
+          zp = null === Tp || "" === Tp.vendor ? null : (0, Zp.l)(Tp.vendor, Tp.architecture);
+        return null !== zp && "other_intel" !== zp ? zp : Op.has(op) ? null : gp()
+      }(pp, op, ap)
+    }
+  },
+  38069: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => ap,
+      d: () => Ip,
+      e: () => Bp
+    });
+    var Zp = gp(976),
+      Tp = gp(106),
+      zp = gp(839),
+      Op = gp(1102);
+    const Dp = new Set;
+
+    function ap() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Dp;
+      if (Op.g) return;
+      const op = (0, Tp.pageOperatingSystem)();
+      if ("android" !== op && "windows" !== op) return;
+      if ("windows" === op) {
+        if ((0, Op.e)("webgl_default")) return;
+        return pp => "qualcomm" === (0, Tp.normaliseGpuVendor)((0, zp.b)(pp).vendor)
+      }
+      const gp = (0, Zp.u)();
+      return null !== gp && pp.has(gp) ? pp => (0, Zp.t)((0, zp.b)(pp).vendor, gp) : void 0
+    }
+
+    function Bp(pp, op) {
+      return "override" === pp ? () => !0 : op()
+    }
+    async function Ip() {
+      try {
+        const pp = ap(),
+          op = navigator.gpu;
+        if (void 0 === pp || void 0 === op) return !1;
+        const gp = await (0, zp.i)(op, {
+          seed: !1,
+          compatibility: pp
+        });
+        return "string" !== typeof gp && gp.compatibility && !(0, zp.e)(gp.adapter)
+      } catch (pp) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", pp), !1
+      }
+    }
+  },
+  40823: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp,
+      f: () => ap
+    });
+    var Zp = gp(843);
+    let Tp = !1;
+
+    function zp() {
+      let pp = null;
+      try {
+        return pp = document.createElement("canvas").getContext("webgl2"), null !== pp
+      } catch {
+        return !1
+      } finally {
+        try {
+          var op, gp;
+          null === (op = pp) || void 0 === op || null === (gp = op.getExtension("WEBGL_lose_context")) || void 0 === gp || gp.loseContext()
+        } catch {}
+      }
+    }
+
+    function Op() {
+      "hidden" === document.visibilityState && (Tp = !1, document.removeEventListener("visibilitychange", Op))
+    }
+
+    function Dp() {
+      Tp || "visible" !== document.visibilityState || !(0, Zp.q)() && !zp() || (Tp = !0, document.addEventListener("visibilitychange", Op))
+    }
+
+    function ap() {
+      return Tp || zp()
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,1768 +1,1240 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  40687: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Yx,
-      g: () => dx,
-      h: () => Px,
-      i: () => ux,
-      l: () => hx,
-      n: () => Gx,
-      p: () => Sx
-    });
-    var Kx = Hx(37471),
-      rx = Hx(4058),
-      vx = Hx(4066),
-      Bx = Hx(11376),
-      ox = Hx(1766),
-      fx = Hx(40256),
-      cx = Hx(76),
-      Tx = Hx(89),
-      px = Hx(1482);
+  7603: (pp, op, gp) => {
+    var Zp = gp(7610);
 
-    function hx() {
-      var xx;
-      return (0, ox.j)(rx.i, (0, rx.C)()), (0, px.jsx)(px.Fragment, {
-        children: null === (xx = (0, rx.C)()) || void 0 === xx ? void 0 : xx.content
-      })
-    }
+    function Tp() {}
 
-    function Px(xx) {
-      var Ex;
-      let {
-        show: Hx
-      } = xx;
-      (0, ox.j)(rx.i, (0, rx.C)());
-      const fx = null === (Ex = (0, rx.C)()) || void 0 === Ex ? void 0 : Ex.menu;
-      return (0, cx.useEffect)((() => {
-        var xx;
-        Hx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, vx.s)())
-      }), [Hx, fx]), (0, cx.useEffect)((() => Hx ? (0, Bx.f)(vx.z, vx.f) : void 0), [Hx]), (0, px.jsx)(Kx.b, {
-        showing: Hx,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === fx || void 0 === fx ? void 0 : fx.content
-      })
-    }
-    const Zx = new Map;
-
-    function jx(xx) {
-      let Ex = Zx.get(xx);
-      return Ex || (Ex = new fx.e, Zx.set(xx, Ex)), Ex
-    }
-
-    function Yx(xx) {
-      let {
-        placement: Ex = "bottom"
-      } = xx;
-      const Hx = (0, cx.useRef)(null);
-      return (0, cx.useLayoutEffect)((() => jx(Ex).claim(Hx.current)), [Ex]), (0, px.jsx)("div", {
-        ref: Hx,
-        id: `clientGameHud-${Ex}`,
-        style: {
-          display: "contents"
+    function zp() {}
+    zp.resetWarningCache = Tp, pp.exports = function() {
+      function pp(pp, op, gp, Tp, zp, Op) {
+        if (Op !== Zp) {
+          var Dp = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Dp.name = "Invariant Violation", Dp
         }
-      })
-    }
+      }
 
-    function Sx(xx) {
-      return (0, fx.i)(jx(xx))
+      function op() {
+        return pp
+      }
+      pp.isRequired = pp;
+      var gp = {
+        array: pp,
+        bigint: pp,
+        bool: pp,
+        func: pp,
+        number: pp,
+        object: pp,
+        string: pp,
+        symbol: pp,
+        any: pp,
+        arrayOf: op,
+        element: pp,
+        elementType: pp,
+        instanceOf: op,
+        node: pp,
+        objectOf: op,
+        oneOf: op,
+        oneOfType: op,
+        shape: op,
+        exact: op,
+        checkPropTypes: zp,
+        resetWarningCache: Tp
+      };
+      return gp.PropTypes = gp, gp
     }
+  },
+  7600: (pp, op, gp) => {
+    pp.exports = gp(7603)()
+  },
+  7610: pp => {
+    pp.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  37598: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      CreateCustomLobby: () => Mp
+    });
+    var Zp = gp(1607),
+      Tp = (gp(37600), gp(6752)),
+      zp = gp(64),
+      Op = gp(2279),
+      Dp = gp(1396),
+      ap = gp.n(Dp),
+      Bp = gp(5319),
+      Ip = gp(1446),
+      lp = gp(1531),
+      bp = gp(3033),
+      jp = gp(1954),
+      qp = gp(37602),
+      Cp = gp(1521),
+      ip = gp(127),
+      Up = gp(2023),
+      rp = gp(18),
+      dp = gp(1958),
+      Vp = gp(776),
+      vp = gp(7561),
+      Sp = gp(129),
+      Rp = gp(812),
+      Fp = gp(421),
+      Ap = gp(7574),
+      yp = gp(1875),
+      sp = gp(37611),
+      Jp = gp(37613),
+      Lp = gp(1655),
+      kp = gp(1620);
 
-    function dx(xx) {
+    function Mp(pp) {
+      var op, gp, Dp, Mp;
       let {
-        children: Ex,
-        placement: Hx = "bottom"
-      } = xx;
-      const Kx = Sx(Hx);
-      return Kx ? (0, Tx.createPortal)(Ex, Kx) : null
-    }
-    const Gx = new fx.e;
-
-    function ux() {
-      const xx = (0, fx.i)(Gx);
-      return (0, px.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === xx ? void 0 : {
-          "--top-hud-floor": `${xx}px`
+        gameNameWithVariation: np,
+        close: Xp,
+        initialDefaultGamemode: mp
+      } = pp;
+      const {
+        t: Wp
+      } = (0, Cp.D)(), cp = (0, Up.useNavigatePreserveSearch)(), [Gp, wp] = (0, zp.useState)("Enter"), [Pp, Hp] = (0, zp.useState)(""), Yp = zp.useRef(null), xp = null === (op = Sp.e[np]) || void 0 === op ? void 0 : op.showWorldsInsteadOfCustomLobbies, Qp = xp ? 1 : null === (gp = Sp.e[np]) || void 0 === gp ? void 0 : gp.customLobbyCustomSchematicLimit, [Ep, hp] = (0, zp.useState)(!xp);
+      mp || (mp = "classic_creative" === np || "classic_creativeFlat" === np ? "creative" : "classic" === np ? "peaceful" : "survival");
+      const tp = {
+        baseOptions: {
+          gameNameWithVariation: xp ? "classic" : np,
+          name: "",
+          visibility: "unlisted"
         },
-        children: (0, px.jsx)(Yx, {
-          placement: "topCentre"
+        listedOptions: {
+          description: "",
+          color: "",
+          emojis: ""
+        },
+        mapOptions: {
+          mapType: "classic_creativeFlat" === np ? "flat" : "default",
+          schematicIdList: []
+        },
+        worldOptions: null
+      };
+      xp && (tp.worldOptions = {
+        defaultGamemode: mp,
+        disableProtectors: !1,
+        spawnProtection: !0,
+        disableTpRequests: !1,
+        disableTribeCreation: !1,
+        disableLobbySpawn: !1,
+        voidDeathHeight: -1e4,
+        worldBorder: null,
+        disableFallDamage: !0,
+        disableMobs: !1,
+        disableReplays: !1,
+        worldGenSeed: "",
+        enableSmpMarketplace: !1,
+        enableSurvivalGuns: !1,
+        enableSpawnReset: !1,
+        enableDayNight: !0
+      });
+      const [ep, fp] = (0, zp.useState)(tp), [Kp, Np] = (0, zp.useState)(null);
+
+      function po(pp, op) {
+        fp({
+          ...ep,
+          baseOptions: {
+            ...ep.baseOptions,
+            [pp]: op
+          }
         })
+      }
+
+      function oo(pp, op) {
+        fp({
+          ...ep,
+          listedOptions: {
+            ...ep.listedOptions,
+            [pp]: op
+          }
+        })
+      }
+
+      function go(pp, op) {
+        fp({
+          ...ep,
+          worldOptions: {
+            ...ep.worldOptions,
+            [pp]: op
+          }
+        })
+      }
+
+      function Zo(pp) {
+        fp({
+          ...ep,
+          mapOptions: {
+            ...ep.mapOptions,
+            ...pp
+          }
+        })
+      }(0, zp.useEffect)((() => {
+        bp.e.getNewStarterName().then((pp => {
+          fp((op => "" !== op.baseOptions.name ? op : {
+            ...op,
+            baseOptions: {
+              ...op.baseOptions,
+              name: pp
+            }
+          }))
+        })).catch((pp => {
+          console.error("Error getting new starter name:", pp)
+        }))
+      }), []), (0, zp.useEffect)((() => {
+        "customSchematic" === ep.mapOptions.mapType && null === Kp && (0, Ip.postJsonWithMetricsCookiesAndJsonResponse)(`${lp.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+          retries: 0,
+          minTimeout: 3e3
+        }).then((pp => {
+          Np(pp)
+        }))
+      }), [ep.mapOptions.mapType, Kp]);
+      const To = {
+          tpRequests: {
+            isEnabled: () => !ep.worldOptions.disableTpRequests,
+            dF: pp => {
+              go("disableTpRequests", !pp)
+            }
+          },
+          spawnProtection: {
+            isEnabled: () => ep.worldOptions.spawnProtection,
+            dF: pp => {
+              go("spawnProtection", pp)
+            }
+          },
+          spawnReset: {
+            isEnabled: () => ep.worldOptions.enableSpawnReset,
+            dF: pp => {
+              go("enableSpawnReset", pp)
+            }
+          },
+          smpMarketplace: {
+            isEnabled: () => ep.worldOptions.enableSmpMarketplace,
+            dF: pp => {
+              go("enableSmpMarketplace", pp)
+            }
+          },
+          survivalGuns: {
+            isEnabled: () => ep.worldOptions.enableSurvivalGuns,
+            dF: pp => {
+              go("enableSurvivalGuns", pp)
+            }
+          },
+          fallDamage: {
+            isEnabled: () => !ep.worldOptions.disableFallDamage,
+            dF: pp => {
+              go("disableFallDamage", !pp)
+            }
+          },
+          dayNight: {
+            isEnabled: () => ep.worldOptions.enableDayNight,
+            dF: pp => {
+              go("enableDayNight", pp)
+            }
+          }
+        },
+        zo = "Enter" !== Gp,
+        Oo = (0, kp.jsx)(vp.i, {
+          className: "NameInput",
+          label: "general:name",
+          disabled: "Enter" !== Gp,
+          children: (0, kp.jsx)(Op.b, {
+            domRef: Yp,
+            onValueChange: (pp, op) => {
+              const gp = (0, Fp.db)(pp);
+              po("name", gp), Yp.current.value = gp
+            },
+            maxLength: Fp.E,
+            defaultValue: ep.baseOptions.name
+          })
+        });
+      return (0, kp.jsxs)("div", {
+        className: ap()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === Gp,
+          AdvancedMode: Ep
+        }),
+        children: [(0, kp.jsx)(Lp.b, {
+          children: Wp(xp ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === Gp && (0, kp.jsxs)("div", {
+          className: "CreateCustomLobbySuccessOverlay",
+          children: [(0, kp.jsxs)("div", {
+            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
+            children: [(0, kp.jsx)(yp.e, {
+              name: "check"
+            }), (0, kp.jsx)(dp.d, {})]
+          }), (0, kp.jsx)("div", {
+            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
+            children: (0, kp.jsx)(jp.m, {
+              padDefaultFocus: !0,
+              onClick: () => {
+                (0, rp.j)("worldCreation"), cp((0, ip.c)(np, ep.baseOptions.name))
+              },
+              children: Wp("homePage:joinLobbyName", {
+                lobbyName: ep.baseOptions.name
+              })
+            })
+          })]
+        }), (0, kp.jsx)(Jp.c, {
+          locked: zo,
+          children: (0, kp.jsxs)("div", {
+            className: "CreateCustomLobbyFields",
+            children: [!Ep && Oo, Ep && (0, kp.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, kp.jsx)("div", {
+                className: "SectionTitle",
+                children: Wp("customLobby:generalOptions")
+              }), (0, kp.jsxs)(Zp.b, {
+                level: 2,
+                className: "SectionBody",
+                children: [Oo, (0, kp.jsx)(vp.i, {
+                  label: "customLobby:visibility",
+                  circleInfoText: Wp("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(Bp.d, {
+                    options: Tp.u.map((pp => ({
+                      value: pp,
+                      label: Tp.f[pp]
+                    }))),
+                    value: ep.baseOptions.visibility,
+                    onChange: pp => {
+                      po("visibility", pp.value)
+                    }
+                  })
+                })]
+              })]
+            }), xp && (0, kp.jsx)(sp.e, {
+              value: ep.worldOptions.defaultGamemode,
+              onChange: pp => {
+                go("defaultGamemode", pp)
+              },
+              showAll: Ep,
+              disabled: zo
+            }), (xp || !(0, Vp.G)(Qp) && Qp > 0) && (0, kp.jsx)(sp.h, {
+              mapTypes: xp ? Tp.D : Tp.q,
+              value: ep.mapOptions.mapType,
+              onChange: pp => {
+                const op = {
+                  mapType: pp
+                };
+                "customSchematic" !== pp && (op.schematicIdList = []), Zo(op)
+              },
+              showAll: Ep,
+              disabled: zo,
+              children: "customSchematic" === ep.mapOptions.mapType && (0, kp.jsxs)(kp.Fragment, {
+                children: [(0, kp.jsxs)("div", {
+                  className: "SchematicListTitle AnimFadeIn",
+                  children: [xp && Wp("customLobby:selectWorldSchematic"), !xp && Wp("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: Qp
+                  })]
+                }), (0, kp.jsx)("div", {
+                  className: ap()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== Gp
+                  }),
+                  children: (0, kp.jsx)(qp.b, {
+                    loading: null === Kp,
+                    schematics: null !== Kp && void 0 !== Kp ? Kp : [],
+                    onSchematicPicked: function(pp) {
+                      const op = ep.mapOptions.schematicIdList;
+                      if (op.includes(pp.schematicId)) Zo({
+                        schematicIdList: op.filter((op => op !== pp.schematicId))
+                      });
+                      else {
+                        if (Qp && ep.mapOptions.schematicIdList.length >= Qp) return;
+                        Zo({
+                          schematicIdList: [...ep.mapOptions.schematicIdList, pp.schematicId]
+                        })
+                      }
+                    },
+                    selectedSchematicIdList: ep.mapOptions.schematicIdList,
+                    disableAutoExport: !0
+                  })
+                })]
+              })
+            }), Ep && (0, kp.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, kp.jsx)("div", {
+                className: "SectionTitle",
+                children: Wp("customLobby:listedOptions")
+              }), (0, kp.jsxs)(Zp.b, {
+                level: 2,
+                className: "SectionBody",
+                children: [(0, kp.jsx)(vp.i, {
+                  label: "general:description",
+                  className: "CustomLobbyDescription",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(Op.b, {
+                    onValueChange: (pp, op) => {
+                      oo("description", pp)
+                    },
+                    maxLength: 100,
+                    defaultValue: ep.listedOptions.description
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "general:color",
+                  circleInfoText: "customLobby:lobbyColorDescription",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(Zp.b, {
+                    level: 2,
+                    surface: "panel",
+                    className: "OtherInput",
+                    children: (0, kp.jsx)("input", {
+                      type: "color",
+                      value: ep.listedOptions.color,
+                      onChange: pp => {
+                        oo("color", pp.target.value)
+                      }
+                    })
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "general:emojis",
+                  circleInfoText: "customLobby:lobbyEmojisDescription",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(Op.b, {
+                    onValueChange: (pp, op) => {
+                      oo("emojis", pp)
+                    },
+                    maxLength: 6,
+                    defaultValue: ep.listedOptions.emojis
+                  })
+                })]
+              })]
+            }), Ep && xp && (0, kp.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, kp.jsx)("div", {
+                className: "SectionTitle",
+                children: Wp("customLobby:advancedOptions")
+              }), (0, kp.jsxs)(Zp.b, {
+                level: 2,
+                className: "SectionBody",
+                children: [(0, kp.jsx)(vp.i, {
+                  label: "classic:worldGenSeed",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(Op.b, {
+                    onValueChange: (pp, op) => {
+                      go("worldGenSeed", pp)
+                    },
+                    maxLength: Fp.E
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:disableProtectors",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(vp.e, {
+                    checked: ep.worldOptions.disableProtectors,
+                    setChecked: pp => {
+                      go("disableProtectors", pp)
+                    }
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:disableTribeCreation",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(vp.e, {
+                    checked: ep.worldOptions.disableTribeCreation,
+                    setChecked: pp => {
+                      go("disableTribeCreation", pp)
+                    }
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:voidDeathHeight",
+                  circleInfoText: "classic:voidDeathHeightDescription",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)("input", {
+                    type: "number",
+                    max: Rp.B,
+                    value: null !== (Dp = ep.worldOptions.voidDeathHeight) && void 0 !== Dp ? Dp : "",
+                    onChange: pp => {
+                      const op = parseInt(pp.target.value);
+                      go("voidDeathHeight", isNaN(op) ? null : op)
+                    }
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:disableLobbySpawn",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(vp.e, {
+                    checked: ep.worldOptions.disableLobbySpawn,
+                    setChecked: pp => {
+                      go("disableLobbySpawn", pp)
+                    }
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:worldBorder",
+                  circleInfoText: "classic:worldBorderDescription",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)("input", {
+                    type: "number",
+                    min: Rp.L,
+                    max: Rp.F,
+                    value: null !== (Mp = ep.worldOptions.worldBorder) && void 0 !== Mp ? Mp : "",
+                    onChange: pp => {
+                      const op = parseInt(pp.target.value);
+                      go("worldBorder", isNaN(op) ? null : op)
+                    }
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:disableMobs",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(vp.e, {
+                    checked: ep.worldOptions.disableMobs,
+                    setChecked: pp => {
+                      go("disableMobs", pp)
+                    }
+                  })
+                }), (0, kp.jsx)(vp.i, {
+                  label: "classic:disableReplays",
+                  circleInfoText: "classic:disableReplaysDescription",
+                  disabled: "Enter" !== Gp,
+                  children: (0, kp.jsx)(vp.e, {
+                    checked: !0 === ep.worldOptions.disableReplays,
+                    setChecked: pp => {
+                      go("disableReplays", pp)
+                    }
+                  })
+                })]
+              })]
+            }), xp && (0, kp.jsx)(Ap.c, {
+              callbacks: To,
+              disabled: "Enter" !== Gp,
+              advancedMode: Ep
+            })]
+          })
+        }), (0, kp.jsxs)("div", {
+          className: "CreateCustomLobbyFooter",
+          children: [(0, kp.jsx)(jp.m, {
+            className: "CreateCustomLobbyButton",
+            padDefaultFocus: !0,
+            loading: "Enter" !== Gp,
+            onClick: () => {
+              !async function() {
+                if ("Enter" === Gp) {
+                  wp("Loading"), Hp("");
+                  try {
+                    await bp.e.createCustomLobby(ep), wp("Success")
+                  } catch (pp) {
+                    Hp(pp.message), console.error(pp.message), wp("Enter")
+                  }
+                }
+              }()
+            },
+            children: Wp("general:create")
+          }), xp && (0, kp.jsx)("div", {
+            className: "CreateCustomLobbyAdvancedToggle",
+            "data-pad-ignore": zo || void 0,
+            children: (0, kp.jsx)(vp.i, {
+              label: "customLobby:showAdvancedOptions",
+              disabled: zo,
+              onLabelClick: () => {
+                hp(!Ep)
+              },
+              children: (0, kp.jsx)(vp.e, {
+                checked: Ep,
+                setChecked: hp
+              })
+            })
+          }), Pp && (0, kp.jsx)("div", {
+            className: "CreateCustomLobbyError AnimFadeInScaleUp",
+            children: Pp
+          })]
+        })]
       })
     }
   },
-  7273: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => hx
+  37613: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => ap
     });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(1700),
-      Bx = Hx(1781),
-      ox = Hx(4761),
-      fx = Hx(799),
-      cx = Hx(4718),
-      Tx = Hx(6012),
-      px = Hx(1482);
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(64),
+      Op = gp(6706),
+      Dp = gp(1620);
 
-    function hx(xx) {
+    function ap(pp) {
       let {
-        game: Ex
-      } = xx;
-      const Hx = (0, fx.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Kx = (0, cx.g)(Ex, Hx),
-        hx = (0, ox.g)(Kx),
-        Px = void 0 !== hx.blurhash;
-      return (0, px.jsxs)("div", {
+        locked: op,
+        children: gp
+      } = pp;
+      const Zp = (0, zp.useRef)(null),
+        ap = (0, Op.e)(Zp, "y");
+      return (0, Dp.jsx)("div", {
+        ref: Zp,
+        className: Tp()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: ap.before,
+          CreateCustomLobbyBodyMoreBelow: ap.after
+        }),
+        "data-pad-ignore": op || void 0,
+        children: gp
+      })
+    }
+  },
+  37602: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => bp,
+      d: () => qp
+    });
+    var Zp = gp(64),
+      Tp = gp(1840),
+      zp = gp(1521),
+      Op = gp(1962),
+      Dp = gp(6261),
+      ap = gp(7556),
+      Bp = gp(1607),
+      Ip = gp(1655),
+      lp = gp(1620);
+
+    function bp(pp) {
+      let {
+        loading: op,
+        schematics: gp,
+        onSchematicPicked: Zp,
+        selectedSchematicIdList: Tp = [],
+        disableAutoExport: ap
+      } = pp;
+      const {
+        t: Bp
+      } = (0, zp.D)();
+      return (0, lp.jsxs)("div", {
+        className: "SchematicList",
+        children: [op && (0, lp.jsx)(Op.d, {}), !op && 0 === gp.length && (0, lp.jsx)("div", {
+          className: "NoSchematicsText",
+          children: Bp("worldBuilder:noSavedSchematic")
+        }), !op && gp.map((pp => (0, lp.jsx)(Dp.e, {
+          source: {
+            type: "schematic",
+            schematic: pp
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            Zp(pp)
+          },
+          isSelected: Tp.includes(pp.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: pp.isAutoExported && ap,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, pp.schematicId)))]
+      })
+    }
+
+    function jp(pp) {
+      let {
+        ownedSchematics: op,
+        currentWorldSchematicId: gp,
+        onClose: Tp
+      } = pp;
+      const {
+        t: Op
+      } = (0, zp.D)(), [Dp, jp] = (0, Zp.useState)(null);
+      return (0, lp.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === Dp && (0, lp.jsxs)(lp.Fragment, {
+          children: [(0, lp.jsx)(Ip.b, {
+            role: "heading",
+            "aria-level": 1,
+            children: Op("worldBuilder:schematicList")
+          }), (0, lp.jsxs)("div", {
+            className: "SchematicPopupBody",
+            children: [(0, lp.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: Op("worldBuilder:clickSchematicForOptions")
+            }), (0, lp.jsx)(Bp.b, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, lp.jsx)(bp, {
+                loading: !1,
+                schematics: op,
+                onSchematicPicked: pp => {
+                  jp(pp)
+                },
+                disableAutoExport: !1
+              })
+            })]
+          })]
+        }), null !== Dp && (0, lp.jsx)(ap.l, {
+          schematic: Dp,
+          inSourceWorld: Dp.schematicId === gp,
+          onSchematicUpdate: pp => {
+            jp(pp)
+          },
+          onClose: () => {
+            jp(null), Tp()
+          }
+        })]
+      })
+    }
+
+    function qp(pp) {
+      let {
+        ownedSchematics: op,
+        currentWorldSchematicId: gp,
+        onClose: Zp
+      } = pp;
+      Tp.NotificationProvider.showCustomPopup({
+        body: pp => (0, lp.jsx)(jp, {
+          ownedSchematics: op,
+          currentWorldSchematicId: gp,
+          onClose: pp
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: Zp,
+        unlockPointerKey: "schematicListPopup"
+      })
+    }
+  },
+  7537: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => bp
+    });
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(1875),
+      Op = gp(1962),
+      Dp = gp(5043),
+      ap = gp(848),
+      Bp = gp(4986),
+      Ip = gp(6288),
+      lp = gp(1620);
+
+    function bp(pp) {
+      let {
+        game: op
+      } = pp;
+      const gp = (0, ap.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Zp = (0, Bp.f)(op, gp),
+        bp = (0, Dp.c)(Zp),
+        jp = void 0 !== bp.blurhash;
+      return (0, lp.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [hx.isLoading && !Px && (0, px.jsx)(Bx.d, {
+        children: [bp.isLoading && !jp && (0, lp.jsx)(Op.d, {
           loaderType: "Secondary"
-        }), !hx.failed && (null !== hx.src || Px) && (0, px.jsx)("div", {
-          className: rx()("SchematicImage", Tx.f, {
-            SchematicImageFadeIn: hx.fadeIn && !Px
+        }), !bp.failed && (null !== bp.src || jp) && (0, lp.jsx)("div", {
+          className: Tp()("SchematicImage", Ip.j, {
+            SchematicImageFadeIn: bp.fadeIn && !jp
           }),
-          style: (0, Tx.d)(hx),
-          children: (0, px.jsx)(Tx.b, {
-            image: hx
+          style: (0, Ip.f)(bp),
+          children: (0, lp.jsx)(Ip.c, {
+            image: bp
           })
-        }), hx.failed && (0, px.jsx)("div", {
+        }), bp.failed && (0, lp.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, px.jsx)(vx.c, {
+          children: (0, lp.jsx)(zp.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  37489: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => hx
+  7631: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => ip
     });
-    var Kx = Hx(1475),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(1811),
-      ox = Hx(1803),
-      fx = Hx(2589),
-      cx = Hx(2395),
-      Tx = Hx(1482);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(7593),
+      Dp = gp(1962),
+      ap = gp(1521),
+      Bp = gp(5936),
+      Ip = gp(6059),
+      lp = gp(1875),
+      bp = gp(5942),
+      jp = gp(7634),
+      qp = gp(7642),
+      Cp = gp(1620);
 
-    function px(xx) {
-      return Array.isArray(xx) ? xx.map((xx => "object" === typeof xx && "style" in xx && xx.style ? {
-        ...xx,
-        style: {
-          ...xx.style,
-          colour: void 0,
-          color: void 0
-        }
-      } : xx)) : xx
-    }
-
-    function hx(xx) {
-      var Ex, Hx;
+    function ip(pp) {
       let {
-        title: rx,
-        buttonText: hx,
-        onClick: Px,
-        analyticsClick: Zx,
-        touchPressOn: jx,
-        compact: Yx = !1
-      } = xx;
-      return (0, Tx.jsxs)(Kx.b, {
-        level: 2,
-        className: vx()("ShopHyperOffer", {
-          Compact: Yx
-        }),
-        "data-pad-focusable": !0,
-        ...(0, Bx.getAnalyticsClickAttributes)(Zx),
-        ...jx ? (0, ox.f)(Px, jx) : {
-          onClick: Px
-        },
-        children: [(0, Tx.jsx)(fx.e, {
-          className: "ShopHyperOfferLogo"
-        }), (0, Tx.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, Tx.jsx)(cx.c, {
-            text: null !== (Ex = px(rx)) && void 0 !== Ex ? Ex : ""
-          })
-        }), !Yx && void 0 !== hx && (0, Tx.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, Tx.jsx)(cx.c, {
-            text: null !== (Hx = px(hx)) && void 0 !== Hx ? Hx : ""
-          })
-        })]
-      })
-    }
-  },
-  7280: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox
-    });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(1482);
-
-    function ox(xx) {
-      let {
-        columns: Ex,
-        rows: Hx,
-        getRowKey: rx,
-        renderRow: ox,
-        className: fx
-      } = xx;
-      return (0, Bx.jsxs)("table", {
-        className: vx()("Table", fx),
-        children: [(0, Bx.jsx)("thead", {
-          children: (0, Bx.jsx)("tr", {
-            children: Ex.map((xx => (0, Bx.jsx)("th", {
-              children: xx.header
-            }, xx.key)))
-          })
-        }), (0, Bx.jsx)("tbody", {
-          children: Hx.map(((xx, Ex) => (0, Bx.jsx)(Kx.Fragment, {
-            children: ox(xx, Ex)
-          }, rx(xx))))
-        })]
-      })
-    }
-  },
-  40722: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx,
-      f: () => rx,
-      i: () => vx
-    });
-    var Kx = Hx(76);
-
-    function rx(xx) {
-      return ox(xx, fx)
-    }
-
-    function vx(xx) {
-      return ox(xx, cx)
-    }
-
-    function Bx(xx) {
-      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
-    }
-
-    function ox(xx, Ex) {
-      const [, Hx] = (0, Kx.useState)(null);
-      return (0, Kx.useEffect)((() => {
-        if (0 === xx) return;
-        const Kx = window.setInterval((() => {
-          const Kx = Ex(xx);
-          Hx((Ex => (null === Ex || void 0 === Ex ? void 0 : Ex.endsAt) === xx && Ex.value === Kx ? Ex : {
-            endsAt: xx,
-            value: Kx
-          }))
-        }), 250);
-        return () => {
-          window.clearInterval(Kx)
-        }
-      }), [xx, Ex]), Ex(xx)
-    }
-
-    function fx(xx) {
-      return (xx - performance.now()) / 1e3
-    }
-
-    function cx(xx) {
-      return Math.max(0, Math.ceil(fx(xx)))
-    }
-  },
-  11376: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx,
-      f: () => rx
-    });
-    let Kx = null;
-    const rx = function(xx) {
-        const Ex = {
-          cycle: xx,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return Kx = Ex, () => {
-          Kx === Ex && (Kx = null)
-        }
-      },
-      vx = () => {
-        var xx;
-        return null !== (xx = Kx) && void 0 !== xx && xx.canCycle() ? Kx.cycle : null
-      }
-  },
-  64211: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx
-    });
-    const Kx = 1e3;
-
-    function rx(xx, Ex) {
-      const Hx = performance.now() + xx;
-      return 0 !== Ex && Math.abs(Hx - Ex) < Kx ? Ex : Hx
-    }
-  },
-  40505: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Tx,
-      e: () => vx,
-      h: () => hx,
-      k: () => ox,
-      l: () => fx,
-      o: () => Px,
-      r: () => cx
-    });
-    var Kx = Hx(30),
-      rx = Hx(1646);
-    const vx = "clientGameKillfeedChanged";
-    let Bx = null;
-
-    function ox() {
-      return (0, rx.e)() ? null : Bx
-    }
-
-    function fx() {
-      Kx.l.ap(vx)
-    }
-
-    function cx(xx) {
-      return Bx = xx, fx(), () => {
-        Bx === xx && (Bx = null, fx())
-      }
-    }
-    const Tx = "clientGameHeldItemLabelChanged";
-    let px = null;
-
-    function hx() {
-      return (0, rx.e)() ? null : px
-    }
-
-    function Px(xx) {
-      return px = xx, Kx.l.ap(Tx), () => {
-        px === xx && (px = null, Kx.l.ap(Tx))
-      }
-    }
-  },
-  64202: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      g: () => Bx
-    });
-    var Kx = Hx(30),
-      rx = Hx(1724);
-    class vx {
-      constructor(xx, Ex) {
-        this.sliceEvent = xx, this.slices = Ex, this.seq = 0
-      }
-      get(xx) {
-        return this.slices[xx]
-      }
-      set(xx, Ex) {
-        this.slices[xx] = Ex, Kx.l.ap(this.sliceEvent(xx), Ex, !0)
-      }
-      entry(xx) {
-        return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: xx
-        }
-      }
-    }
-
-    function Bx(xx, Ex) {
-      return (0, rx.c)(xx.sliceEvent(Ex), (() => xx.get(Ex)))
-    }
-  },
-  64231: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ox
-    });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(40687),
-      Bx = Hx(1482);
-
-    function ox(xx) {
-      let {
-        place: Ex,
-        hidden: Hx = !1,
-        children: Kx
-      } = xx;
-      return "OverHotbar" !== Ex ? (0, Bx.jsx)("div", {
-        className: rx()("ClientGameCentreSlot", Ex, {
-          Hidden: Hx
-        }),
-        children: Kx
-      }) : (0, Bx.jsx)(vx.g, {
-        children: (0, Bx.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, Bx.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: Kx
-          })
-        })
-      })
-    }
-  },
-  64214: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx
-    });
-    var Kx = Hx(2487),
-      rx = Hx(64200),
-      vx = Hx(1482);
-
-    function Bx(xx) {
-      let {
-        status: Ex,
-        cards: Hx
-      } = xx;
-      const Bx = (0, Kx.m)("localPlayerAlive");
-      return (0, rx.j)() ? null : (0, vx.jsxs)(vx.Fragment, {
-        children: [Ex, Bx && Hx]
-      })
-    }
-  },
-  64216: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Yx,
-      h: () => dx,
-      l: () => Zx,
-      p: () => Sx
-    });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(1700),
-      ox = Hx(1475),
-      fx = Hx(37679),
-      cx = Hx(40722),
-      Tx = Hx(25),
-      px = Hx(1391),
-      hx = Hx(1482);
-    const Px = 10;
-
-    function Zx(xx) {
-      let {
-        waiting: Ex,
-        waitingFor: Hx,
-        startsAt: rx,
-        lead: vx,
-        children: Bx
-      } = xx;
-      const [cx, Tx] = (0, Kx.useState)(null), [px, Px] = (0, Kx.useState)(null), {
-        top: Zx
-      } = (0, fx.B)(cx, px);
-      return (0, hx.jsx)("div", {
-        ref: Px,
-        className: "LobbyStatusContainer",
-        style: null === Zx ? void 0 : {
-          top: Zx
-        },
-        children: (0, hx.jsxs)("div", {
-          ref: Tx,
-          className: "LobbyStatus",
-          children: [(0, hx.jsx)(jx, {
-            waiting: Ex,
-            waitingFor: Hx,
-            startsAt: rx,
-            lead: vx
-          }), void 0 !== Bx && (0, hx.jsx)(ox.b, {
-            level: 3,
-            surface: "hud",
-            className: "LobbyStatusRow",
-            children: Bx
-          })]
-        })
-      })
-    }
-
-    function jx(xx) {
-      let {
-        waiting: Ex,
-        waitingFor: Hx,
-        startsAt: Kx,
-        lead: rx
-      } = xx;
+        folderName: op,
+        onTexturePackUpdated: Tp,
+        disabled: ip = !1,
+        maxFileSizeMb: Up,
+        packOwner: rp
+      } = pp;
       const {
-        t: Bx
-      } = (0, px.J)(), fx = (0, cx.i)(Ex ? 0 : Kx);
-      return (0, hx.jsxs)(ox.b, {
-        level: 3,
-        surface: "hud",
-        className: "LobbyCountdown",
-        children: [void 0 !== rx && (0, hx.jsx)("span", {
-          className: "LobbyCountdownLead",
-          children: rx
-        }), Ex && (0, hx.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: void 0 === Hx ? Bx("clientGameLobby:waiting") : Bx(1 === Hx ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: Hx
-          })
-        }), !Ex && (0, hx.jsxs)(hx.Fragment, {
-          children: [(0, hx.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: Bx("clientGameLobby:startingIn")
-          }), (0, hx.jsx)("span", {
-            className: vx()("LobbyCountdownTime", {
-              Soon: fx < Px
-            }),
-            children: (0, cx.d)(fx)
-          })]
-        })]
-      })
-    }
-
-    function Yx(xx) {
-      let {
-        count: Ex,
-        cap: Hx,
-        mine: Kx,
-        style: rx,
-        label: Bx,
-        className: ox,
-        title: fx
-      } = xx;
-      const {
-        t: cx
-      } = (0, px.J)();
-      return (0, hx.jsxs)("span", {
-        className: vx()("LobbyPad", ox, {
-          Mine: Kx,
-          Full: Ex >= Hx
-        }),
-        style: rx,
-        title: fx,
-        children: [Bx, (0, hx.jsx)("span", {
-          className: "LobbyPadCount",
-          children: cx("clientGameLobby:teamCount", {
-            count: Ex,
-            cap: Hx
-          })
-        })]
-      })
-    }
-
-    function Sx(xx) {
-      let {
-        onPad: Ex
-      } = xx;
-      const {
-        t: Hx
-      } = (0, px.J)(), {
-        isTouchScreen: Kx
-      } = (0, Tx.j)(["isTouchScreen"]);
-      return (0, hx.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: Hx(Kx ? "clientGameLobby:teamHintTouch" : Ex ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
-
-    function dx(xx) {
-      let {
-        count: Ex,
-        max: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, px.J)();
-      return (0, hx.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, hx.jsx)(Bx.c, {
-          name: "user-group"
-        }), Kx("clientGameLobby:players", {
-          count: Ex,
-          max: Hx
-        })]
-      })
-    }
-  },
-  64180: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx,
-      g: () => fx
-    });
-    var Kx = Hx(64186),
-      rx = Hx(44395),
-      vx = Hx(30);
-    const Bx = "clientGame:mapVote";
-    class ox {
-      constructor(xx, Ex) {
-        this.ap = xx, this.api = Ex, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = xx => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: xx
-          }), this.flush()
-        }, this.addMap = (xx, Ex) => {
-          this.api.sendMessageToServer(Kx.e, {
-            lobbyMapKey: xx,
-            shownPrice: Ex
-          })
-        }, this.showAddMap = xx => {
-          this.api.sendMessageToServer(Kx.i, {
-            shown: xx
-          })
-        }, this.setHidden = xx => {
-          this.set({
-            ...this.view,
-            hidden: xx
-          })
-        }
-      }
-      getView() {
-        return this.view
-      }
-      onCards(xx) {
-        const Ex = xx.map((xx => xx[0])).join("\n");
-        if (Ex !== this.cardsKey) return this.cardsKey = Ex, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
-        });
-        const Hx = this.view.pending;
-        if (null === Hx) return;
-        const Kx = xx.find((xx => xx[0] === Hx));
-        (!Kx || Kx[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
-        }))
-      }
-      dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
-      }
-      flush() {
-        const xx = this.view.pending;
-        this.unsent && null !== xx && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(Kx.m, {
-          lobbyMapKey: xx
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== xx || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), rx.c))
-      }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(xx) {
-        this.view = xx, this.ap(xx)
-      }
-    }
-
-    function fx(xx) {
-      return new ox((xx => {
-        vx.l.ap(Bx, xx, !0)
-      }), xx)
-    }
-  },
-  64218: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => PE
-    });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(64186),
-      ox = Hx(40687),
-      fx = Hx(1700),
-      cx = Hx(37489),
-      Tx = Hx(2511),
-      px = Hx(2504),
-      hx = Hx(7273),
-      Px = Hx(1475),
-      Zx = Hx(3978),
-      jx = Hx(2398),
-      Yx = Hx(6404),
-      Sx = Hx(4921),
-      dx = Hx(1766),
-      Gx = Hx(1513),
-      ux = Hx(1520),
-      ax = Hx(25),
-      Rx = Hx(2487),
-      tx = Hx(1391),
-      Ax = Hx(1803),
-      bx = Hx(64180),
-      Qx = Hx(960),
-      nx = Hx(142);
-    const wx = {
-      [Bx.d]: {
-        price: 150,
-        games: ["bedwars", "shooting"],
-        liveFlag: Qx.t
-      }
-    };
-    new RegExp("^[A-Za-z0-9_-]{1,64}$");
-
-    function Dx(xx) {
-      var Ex;
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wx;
-      return null !== (Ex = (0, nx.b)(Hx, xx)) && void 0 !== Ex ? Ex : null
-    }
-    var Fx = Hx(44395),
-      Xx = Hx(2087),
-      qx = Hx(4416);
-    var gx = Hx(3992),
-      Vx = Hx(2437),
-      Ix = Hx(1595),
-      lx = Hx(1452),
-      yx = Hx(4353),
-      Ux = Hx(1482);
-    const kx = 1e4,
-      Mx = 6e4;
-    let Jx = null;
-
-    function ex() {
-      var xx, Ex;
-      return null !== (xx = null === (Ex = Dx(Bx.d)) || void 0 === Ex ? void 0 : Ex.price) && void 0 !== xx ? xx : null
-    }
-
-    function mx(xx, Ex, Hx, rx) {
-      const {
-        t: vx
-      } = (0, tx.J)(), [ox, fx] = (0, Kx.useState)(!1), [cx, Tx] = (0, Kx.useState)(!1), px = rx && "open" === (null === xx || void 0 === xx ? void 0 : xx[0]) ? xx[1] : null, hx = rx && "pending" === (null === xx || void 0 === xx ? void 0 : xx[0]);
-      (0, Kx.useEffect)((() => {
-        if (!rx) return;
-        Ex.showAddMap(!0);
-        const xx = setInterval((() => {
-          Ex.showAddMap(!0)
-        }), kx);
-        return () => {
-          clearInterval(xx), Ex.showAddMap(!1)
-        }
-      }), [rx, Ex]), (0, Kx.useEffect)((() => {
-        if (!cx) return;
-        const xx = setTimeout((() => {
-          Tx(!1)
-        }), Fx.c);
-        return () => {
-          clearTimeout(xx)
-        }
-      }), [cx, xx]);
-      const Px = hx || void 0 !== xx && null !== xx && "open" !== xx[0];
-      (0, Kx.useEffect)((() => {
-        Px && cx && Tx(!1)
-      }), [Px, cx]), (0, Kx.useEffect)((() => {
-        null === px && fx(!1)
-      }), [px]);
-      return {
-        maps: px,
-        adding: hx || cx,
-        pickerOpen: ox && null !== px,
-        pressAdd: () => {
-          (0, Xx.i)({
-            id: "map_vote.add_map"
-          }), fx(!0)
-        },
-        pressBack: () => {
-          (0, Xx.i)({
-            id: "map_vote.add_map_back"
-          }), fx(!1)
-        },
-        buy: xx => {
-          const [Kx, rx, ox] = xx;
-          (0, Xx.i)({
-            id: "map_vote.add_map_pick",
-            value: Kx
-          });
-          const cx = function() {
-            var xx, Ex;
-            const Hx = null !== (xx = null === (Ex = yx.premiumCurrencyWalletStore.getState().data) || void 0 === Ex ? void 0 : Ex.balance) && void 0 !== xx ? xx : null,
-              Kx = ex();
-            if (null === Hx || null === Kx) return null;
-            return Hx < Kx ? "short" : "decline"
-          }();
-          (async function(xx, Ex, Hx) {
-            const Kx = Dx(xx);
-            return null === Kx ? null : await (0, qx.j)(Ex, Hx, Kx.price, `inGameItem:${xx}`) ? Kx.price : null
-          })(Bx.d, vx("mapPick:confirmTitle", {
-            map: rx
-          }), (0, Ux.jsx)(Lx, {
-            name: rx,
-            src: `/textures/games/${Hx}/${ox}`
-          })).then((xx => {
-            (0, Xx.i)({
-              id: "map_vote.add_map_confirm",
-              value: null !== xx ? "buy" : null !== cx && void 0 !== cx ? cx : "unknown"
-            }), null !== xx && (fx(!1), Tx(!0), Ex.addMap(Kx, xx))
-          }))
-        }
-      }
-    }
-
-    function Lx(xx) {
-      let {
-        name: Ex,
-        src: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, tx.J)();
-      return (0, Ux.jsxs)("div", {
-        className: "MapAddConfirmCard",
-        children: [(0, Ux.jsx)("img", {
-          alt: "",
-          src: Hx
-        }), (0, Ux.jsx)("div", {
-          className: "MapAddConfirmName",
-          children: Ex
-        }), (0, Ux.jsx)("div", {
-          className: "MapAddConfirmText",
-          children: Kx("mapPick:confirmText")
-        })]
-      })
-    }
-
-    function Ox(xx) {
-      let {
-        price: Ex
-      } = xx;
-      return (0, Ux.jsxs)("span", {
-        className: "MapAddPrice",
-        children: [(0, Ux.jsx)(gx.f, {}), Ex]
-      })
-    }
-
-    function Wx(xx) {
-      let {
-        adding: Ex,
-        price: Hx,
-        onOpen: Kx
-      } = xx;
-      const {
-        t: rx
-      } = (0, tx.J)();
-      return (0, Ux.jsxs)("button", {
-        type: "button",
-        className: "MapAddHeaderButton",
-        disabled: Ex,
-        ...(0, Ax.f)(Kx, "pointerup"),
-        children: [(0, Ux.jsx)(fx.c, {
-          name: "plus"
-        }), rx(Ex ? "mapPick:adding" : "mapPick:addMapShort"), !Ex && (0, Ux.jsx)(Ox, {
-          price: Hx
-        })]
-      })
-    }
-
-    function ix(xx) {
-      let {
-        maps: Ex,
-        imageDir: Hx,
-        onPick: Kx,
-        onBack: rx
-      } = xx;
-      const {
-        t: vx
-      } = (0, tx.J)();
-      return (0, Ux.jsxs)("div", {
-        className: "MapAddPicker",
-        children: [(0, Ux.jsxs)("div", {
-          className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, Ux.jsx)("span", {
-            className: "MapVoteTitle",
-            children: vx("mapPick:pickTitle")
-          }), (0, Ux.jsxs)("button", {
-            type: "button",
-            className: "MapVoteHide",
-            ...(0, Ax.f)(rx, "pointerup"),
-            children: [(0, Ux.jsx)(fx.c, {
-              name: "arrow-left"
-            }), vx("mapPick:back")]
-          })]
-        }), (0, Ux.jsx)("div", {
-          className: "MapAddPickerMaps",
-          children: Ex.map((xx => {
-            const [Ex, rx, vx] = xx;
-            return (0, Ux.jsx)(zx, {
-              name: rx,
-              src: `/textures/games/${Hx}/${vx}`,
-              onPick: () => {
-                Kx(xx)
-              }
-            }, Ex)
-          }))
-        })]
-      })
-    }
-
-    function zx(xx) {
-      let {
-        name: Ex,
-        src: Hx,
-        onPick: rx
-      } = xx;
-      const [vx, Bx] = (0, Kx.useState)(!1);
-      return (0, Ux.jsxs)(Px.b, {
-        as: "button",
-        level: 2,
-        surface: "tint",
-        type: "button",
-        className: "MapAddPickerMap",
-        ...(0, Ax.f)(rx, "pointerup"),
-        children: [(0, Ux.jsx)("span", {
-          className: "MapAddPickerMapImage",
-          children: !vx && (0, Ux.jsx)("img", {
-            alt: "",
-            src: Hx,
-            onError: () => {
-              Bx(!0)
-            }
-          })
-        }), (0, Ux.jsx)("span", {
-          className: "MapAddPickerMapName",
-          children: Ex
-        })]
-      })
-    }
-
-    function Nx(xx) {
-      var Ex;
-      let {
-        addedBy: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, tx.J)(), rx = null === (Ex = (0, Rx.m)("players").byId[Hx]) || void 0 === Ex ? void 0 : Ex.name, vx = rx ? Kx("mapPick:addedBy", {
-        player: (0, lx.f)(rx, Vx.gameBridge.latest("hiddenPlayerNames"))
-      }) : Kx("mapPick:addedTag");
-      return (0, Ux.jsxs)("span", {
-        className: "MapVoteCardAdded",
-        children: [(0, Ux.jsx)(fx.c, {
-          name: "plus"
-        }), (0, Ux.jsx)("span", {
-          className: "MapVoteCardAddedText",
-          children: vx
-        })]
-      })
-    }
-    var Cx = Hx(4149),
-      sx = Hx(2580),
-      xE = Hx(5866),
-      EE = Hx(1319),
-      HE = Hx(30);
-    const KE = 4,
-      rE = 1e3,
-      vE = [".LobbyStatus"],
-      BE = [...vE, ".ChatIconWrapper", ".ChatInputWrapper"],
-      oE = [...BE, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      fE = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      cE = [...fE, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const TE = "mapVoteStrip",
-      pE = 8;
-
-    function hE() {
-      const xx = (0, Gx.n)();
-      return 1 === xx.length && xx[0] === TE && ((0, Gx.o)(TE), !0)
-    }
-
-    function PE(xx) {
-      var Ex, Hx, rx, hx, Zx;
-      let {
-        maps: Gx,
-        myVoteWeight: Rx,
-        votes: nx,
-        imageDir: wx,
-        mutationLabel: Dx,
-        className: Fx,
-        mapAdd: qx
-      } = xx;
-      const {
-        t: gx
-      } = (0, tx.J)(), Vx = Rx > 1, lx = (0, Tx.f)(), yx = !Vx && lx, [kx, Lx] = (0, Kx.useState)(null), Ox = (0, dx.j)(bx.c, nx.getView()), {
-        isTouchScreen: zx,
-        openInGameMenuName: Nx,
-        openEverythingMenuName: pE,
-        loadingOverlayVisible: PE
-      } = (0, ax.j)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), jE = function(xx, Ex) {
-        const [Hx, rx] = (0, Kx.useState)(null);
-        return (0, Kx.useLayoutEffect)((() => {
-          if (!xx) return;
-          const Hx = () => {
-            const Hx = xx.getBoundingClientRect(),
-              Kx = xx => [...document.querySelectorAll(xx.join(","))].flatMap((xx => {
-                const Ex = xx.getBoundingClientRect(),
-                  Kx = (Ex.left + Ex.right) / 2,
-                  rx = (0, sx.c)(xx) && !xx.closest(".HudPreviewStage");
-                return Ex.width > 0 && Ex.height > 0 && Kx > Hx.left && Kx < Hx.right && rx ? [Ex] : []
-              })),
-              vx = Ex && matchMedia("(orientation: portrait)").matches,
-              Bx = Ex && ((0, EE.j)(window.innerWidth, window.innerHeight) || matchMedia(EE.d).matches);
-            let ox = vx ? BE : vE;
-            Bx && (ox = oE);
-            let fx = 0;
-            for (const xx of Kx(ox)) fx = Math.max(fx, xx.bottom);
-            let cx = vx && !Bx ? window.innerHeight / 2 : window.innerHeight;
-            for (const xx of Kx(Bx ? fE : cE)) cx = Math.min(cx, xx.top);
-            const Tx = {
-              top: fx + KE,
-              bottom: Math.max(fx + KE, cx - KE)
-            };
-            rx((xx => (null === xx || void 0 === xx ? void 0 : xx.top) === Tx.top && xx.bottom === Tx.bottom ? xx : Tx))
-          };
-          let Kx = 0;
-          const vx = () => {
-            cancelAnimationFrame(Kx), Kx = requestAnimationFrame(Hx)
-          };
-          Hx();
-          const Bx = setInterval(Hx, rE);
-          window.addEventListener("resize", vx);
-          const ox = [(0, HE.p)(Cx.h, vx), (0, HE.p)(xE.c, vx)];
-          return () => {
-            clearInterval(Bx), cancelAnimationFrame(Kx), window.removeEventListener("resize", vx);
-            for (const xx of ox) xx()
+        t: dp
+      } = (0, ap.D)(), [Vp, vp] = (0, Zp.useState)(!1), [Sp, Rp] = (0, Zp.useState)(null), [Fp, Ap] = (0, Zp.useState)(null), yp = (0, Zp.useRef)(null);
+      async function sp(pp) {
+        vp(!0);
+        try {
+          const op = await (0, Bp.o)(pp);
+          if ("customGame" === rp && (0, Ip.h)(op)) return void Rp(dp(Ip.c));
+          if (void 0 !== Up) {
+            const pp = JSON.stringify(op).length / 1048576;
+            if (pp > Up) return void Rp(dp("customTexturePack:packTooBig", {
+              size: pp.toFixed(1),
+              max: Up
+            }))
           }
-        }), [xx, Ex]), Hx
-      }(kx, zx), YE = function() {
-        const xx = !1,
-          [Ex, Hx] = (0, Kx.useState)(!0 === Jx);
-        return (0, Kx.useEffect)((() => {
-          let xx = !0;
-          return (0, Ix.j)(Qx.t, {
-            maxAgeMs: Mx
-          }).catch((() => null)).then((Ex => {
-            Jx = null !== Ex && void 0 !== Ex ? Ex : Jx, xx && Hx(!0 === Jx)
-          })), () => {
-            xx = !1
-          }
-        }), [xx]), Ex
-      }(), SE = mx(qx, nx, wx, YE), dE = ex(), GE = YE && null !== dE && (null !== SE.maps || SE.adding), uE = null !== Nx || null !== pE;
-      ! function(xx) {
-        const Ex = (0, Kx.useRef)(!1);
-        (0, Kx.useEffect)((() => {
-          xx && !Ex.current && (Ex.current = !0, (0, Xx.i)({
-            id: "map_vote.add_map_shown"
-          }))
-        }), [xx])
-      }(GE && !SE.adding && !Ox.hidden && !PE && !uE);
-      const aE = (0, Sx.b)(),
-        RE = !zx && !Ox.hidden && !uE && !aE;
-      (0, Yx.b)(!0, RE, TE, !0);
-      const tE = RE && !PE;
-      (0, Kx.useEffect)((() => {
-        if (!tE) return;
-        const xx = xx => {
-          var Ex;
-          xx.isTrusted && "mouse" === xx.pointerType && xx.target === (null === (Ex = (0, ux.W)().gameRender()) || void 0 === Ex ? void 0 : Ex.canvas) && hE() && nx.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", xx, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", xx, {
-            capture: !0
-          })
+          Rp(null), Ap(null), Tp(op), yp.current = op,
+            function(pp, op) {
+              const Zp = pp.modelOverrides;
+              Zp && Promise.all([gp.e(287), gp.e(286)]).then((() => gp(38626))).then((gp => {
+                let {
+                  packDisplayName: Tp,
+                  refusedPackModels: zp,
+                  packModelSummary: Op
+                } = gp;
+                const Dp = Tp(pp.metaData);
+                op(Op(Dp, zp(Dp, Zp, !1)))
+              })).catch((pp => {
+                console.error("Checking the texture pack's models failed:", pp)
+              }))
+            }(op, (pp => {
+              yp.current === op && Ap(pp)
+            }))
+        } catch (op) {
+          if (op instanceof bp.d) {
+            const pp = "customTexturePack:invalidPack" !== op.translationKey || (0, qp.d)() ? op.translationKey : "customTexturePack:invalidPackZip";
+            Rp((0, jp.m)(dp, pp, op.params))
+          } else console.error("Couldn't read the texture pack", op), Rp(dp("customTexturePack:errorTitle"))
+        } finally {
+          vp(!1)
         }
-      }), [tE, nx]);
-      const AE = yx && !PE;
-      (0, Kx.useEffect)((() => {
-        AE && (0, px.d)()
-      }), [AE]);
-      const bE = null !== (Ex = null !== (Hx = Ox.pending) && void 0 !== Hx ? Hx : null === (rx = Gx.find((xx => xx[6]))) || void 0 === rx ? void 0 : rx[0]) && void 0 !== Ex ? Ex : null,
-        QE = null !== (hx = null === (Zx = Gx.find((xx => xx[0] === bE))) || void 0 === Zx ? void 0 : Zx[1]) && void 0 !== hx ? hx : null;
-      return PE ? null : Ox.hidden ? (0, Ux.jsx)(ox.g, {
-        children: (0, Ux.jsxs)(Px.b, {
-          as: "button",
-          level: 3,
-          surface: "hud",
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, Ax.f)((() => {
-            nx.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, Ux.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: gx("clientGameLobby:mapVote")
-          }), (0, Ux.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== QE && void 0 !== QE ? QE : gx("clientGameLobby:notVoted")
-          }), !zx && (0, Ux.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [gx("clientGameLobby:voteInShop"), (0, Ux.jsx)(jx.c, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
-            })]
-          }), (0, Ux.jsx)(fx.c, {
-            name: "angle-up"
-          })]
-        })
-      }) : (0, Ux.jsx)("div", {
-        className: vx()("MapVoteOverlay", {
-          Touch: zx
-        }),
-        style: null === jE ? void 0 : {
-          top: jE.top,
-          height: jE.bottom - jE.top
-        },
-        children: (0, Ux.jsxs)(Px.b, {
-          level: 3,
-          surface: "hud",
-          ref: Lx,
-          className: vx()("MapVoteStrip", Fx, {
-            Touch: zx
-          }),
-          children: [(0, Ux.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, Ux.jsx)("span", {
-              className: "MapVoteTitle",
-              children: gx("clientGameLobby:voteTitle")
-            }), (0, Ux.jsx)("span", {
-              className: "MapVoteHint",
-              children: gx("clientGameLobby:voteHint")
-            }), yx && (0, Ux.jsx)(cx.c, {
-              title: gx("hyperMapVote:popupTitle"),
-              compact: !0,
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
-              },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, px.c)()
-              }
-            }), GE && (0, Ux.jsx)(Wx, {
-              adding: SE.adding,
-              price: dE,
-              onOpen: () => {
-                SE.adding || SE.pressAdd()
-              }
-            }), (0, Ux.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, Ax.f)((() => {
-                nx.setHidden(!0)
-              }), "pointerup"),
-              children: [gx("clientGameLobby:hide"), (0, Ux.jsx)(fx.c, {
-                name: "angle-down"
-              })]
-            })]
-          }), Vx && (0, Ux.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: gx("hyperMapVote:yourVoteCounts")
-          }), SE.pickerOpen && null !== SE.maps && (0, Ux.jsx)(ix, {
-            maps: SE.maps,
-            imageDir: wx,
-            onPick: SE.buy,
-            onBack: SE.pressBack
-          }), (0, Ux.jsx)("div", {
-            className: "MapVoteCards",
-            hidden: SE.pickerOpen,
-            style: {
-              "--map-cards": Gx.length
-            },
-            children: Gx.map(((xx, Ex) => (0, Ux.jsx)(ZE, {
-              map: xx,
-              chance: (0, Bx.n)(Gx, Ex),
-              mine: bE === xx[0],
-              onVote: xx => {
-                nx.vote(xx), hE()
-              },
-              showHeads: !zx,
-              imageDir: wx,
-              mutationLabel: Dx(xx[3]),
-              addShown: YE
-            }, xx[0])))
-          })]
-        })
-      })
-    }
-
-    function ZE(xx) {
-      let {
-        map: Ex,
-        chance: Hx,
-        mine: rx,
-        onVote: Bx,
-        showHeads: ox,
-        imageDir: cx,
-        mutationLabel: Tx,
-        addShown: px
-      } = xx;
+      }
       const {
-        t: Zx
-      } = (0, tx.J)(), [jx, Yx, Sx, , dx, , , Gx, ux, ax] = Ex, [Rx, bx] = (0, Kx.useState)(!1);
-      return (0, Ux.jsxs)(Px.b, {
-        as: "button",
-        level: 2,
-        surface: "tint",
-        type: "button",
-        className: vx()("MapVoteCard", {
-          Mine: rx
-        }),
-        "aria-pressed": rx,
-        ...(0, Ax.f)((() => {
-          rx || Bx(jx)
-        }), "pointerup"),
-        children: [(0, Ux.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== ux && (0, Ux.jsx)(hx.c, {
-            game: {
-              schematicId: ux
-            }
-          }), null === ux && !Rx && (0, Ux.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${cx}/${Sx}`,
-            onError: () => {
-              bx(!0)
-            }
-          }), dx && (0, Ux.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: Zx("clientGameLobby:new")
-          }), ax && px && (0, Ux.jsx)(Nx, {
-            addedBy: ax
-          }), null !== Tx && (0, Ux.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: Tx
-          }), !rx && (0, Ux.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: Zx("clientGameLobby:vote")
-          }), rx && (0, Ux.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, Ux.jsx)(fx.c, {
-              name: "check"
-            })
-          })]
-        }), (0, Ux.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, Ux.jsx)("span", {
-            className: "MapVoteCardName",
-            children: Yx
-          }), (0, Ux.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [Gx.length, (0, Ux.jsx)(fx.c, {
-              name: "user"
-            })]
-          })]
-        }), (0, Ux.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, Ux.jsx)("i", {
-            style: {
-              width: `${Hx}%`
-            }
-          })
-        }), (0, Ux.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [ox && (0, Ux.jsx)(jE, {
-            voters: Gx
-          }), (0, Ux.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: Zx("clientGameLobby:chance", {
-              percent: Hx
-            })
-          })]
-        })]
-      })
-    }
-
-    function jE(xx) {
-      let {
-        voters: Ex
-      } = xx;
-      const Hx = (0, Rx.m)("players");
-      return (0, Ux.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: Ex.slice(0, pE).map((xx => {
-          var Ex;
-          const Kx = null === (Ex = Hx.byId[xx]) || void 0 === Ex ? void 0 : Ex.cosmetics;
-          return Kx && (0, Ux.jsx)(Zx.b, {
-            cosmetics: Kx
-          }, xx)
-        }))
-      })
-    }
-  },
-  64195: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      j: () => Px,
-      e: () => jx,
-      f: () => Zx
-    });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(1700),
-      Bx = Hx(1475),
-      ox = Hx(1772),
-      fx = Hx(6412),
-      cx = Hx(7280),
-      Tx = Hx(4058),
-      px = Hx(64200),
-      hx = Hx(1482);
-
-    function Px(xx) {
-      let {
-        titleId: Ex,
-        title: Hx,
-        meta: Kx,
-        leading: cx,
-        className: px,
-        children: Px,
-        footer: Zx
-      } = xx;
-      return (0, hx.jsx)(fx.b, {
-        close: Tx.r,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, hx.jsxs)(Bx.b, {
-          as: "section",
-          level: 3,
-          surface: "page",
-          className: rx()("MatchBoard", px),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": Ex,
-          children: [(0, hx.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [cx, (0, hx.jsxs)("h2", {
-              id: Ex,
-              className: "SmallTextBold",
-              children: [(0, hx.jsx)(vx.c, {
-                name: "list"
-              }), Hx]
-            }), (0, hx.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: Kx
-            }), (0, hx.jsx)(ox.k, {
-              className: "MatchBoardClose",
-              onClick: Tx.r
-            })]
-          }), (0, hx.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: Px
-          }), Zx && (0, hx.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: Zx
-          })]
-        })
-      })
-    }
-
-    function Zx(xx) {
-      let {
-        columns: Ex,
-        teamStyle: Hx,
-        rows: Kx,
-        getRowKey: vx,
-        renderRow: ox,
-        className: fx,
-        card: Tx = !1
-      } = xx;
-      const px = (0, hx.jsx)(cx.b, {
-        className: rx()("MatchBoardTable", {
-          Team: void 0 !== Hx
-        }),
-        columns: Ex,
-        rows: Kx,
-        getRowKey: vx,
-        renderRow: ox
+        getRootProps: Jp,
+        getInputProps: Lp,
+        isDragActive: kp,
+        open: Mp
+      } = (0, Op.d)({
+        onDrop: sp,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: ip
       });
-      return Tx ? (0, hx.jsx)(Bx.b, {
-        level: 2,
-        surface: "content",
-        className: rx()("MatchBoardColumn", fx),
-        style: Hx,
-        children: px
-      }) : (0, hx.jsx)("div", {
-        className: rx()("MatchBoardColumn", fx),
-        style: Hx,
-        children: px
-      })
-    }
-
-    function jx(xx) {
-      let {
-        playerId: Ex,
-        name: Hx,
-        mine: Kx,
-        dead: vx,
-        values: Bx,
-        lead: ox,
-        note: fx,
-        style: cx
-      } = xx;
-      return (0, hx.jsxs)("tr", {
-        className: rx()({
-          Mine: Kx,
-          Dead: vx
-        }),
-        style: cx,
-        children: [(0, hx.jsx)("td", {
-          children: (0, hx.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [ox, (0, hx.jsx)(px.c, {
-              playerId: Ex
-            }), (0, hx.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: Hx
-            }), fx && (0, hx.jsx)("small", {
-              className: "MatchBoardNote",
-              children: fx
-            })]
-          })
-        }), Bx.map(((xx, Ex) => (0, hx.jsx)("td", {
-          children: xx
-        }, Ex)))]
-      })
-    }
-  },
-  64258: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => cx
-    });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(1700),
-      Bx = Hx(1482);
-    const ox = 19,
-      fx = 2 * Math.PI * ox;
-
-    function cx(xx) {
-      let {
-        secondsLeft: Ex,
-        totalSeconds: Hx,
-        done: Kx,
-        className: cx
-      } = xx;
-      const Tx = Hx > 0 ? Math.min(1, Ex / Hx) : 0;
-      return (0, Bx.jsxs)("div", {
-        className: rx()("MatchCountdownRing", cx),
-        children: [(0, Bx.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, Bx.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: ox
-          }), (0, Bx.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: ox,
-            strokeDasharray: fx,
-            strokeDashoffset: fx * (1 - (Kx ? 0 : Tx))
+      return (0, Cp.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, Cp.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [dp("settingsMenu:customTextureWarning"), ".", (0, Cp.jsx)("br", {}), dp("settingsMenu:viewDocumentation"), ":", " ", (0, Cp.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
           })]
-        }), (0, Bx.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [Kx && (0, Bx.jsx)(vx.c, {
-            name: "check"
-          }), !Kx && Ex]
-        })]
-      })
-    }
-  },
-  64251: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => fx
-    });
-    var Kx = Hx(1700),
-      rx = Hx(1475),
-      vx = Hx(64258),
-      Bx = Hx(64200),
-      ox = Hx(1482);
-
-    function fx(xx) {
-      let {
-        killerId: Ex,
-        eyebrow: Hx,
-        title: fx,
-        detail: cx,
-        state: Tx
-      } = xx;
-      return (0, ox.jsxs)(rx.b, {
-        level: 2,
-        surface: "panel",
-        className: "MatchDeathKiller",
-        children: [null !== Ex && (0, ox.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, ox.jsx)(Bx.c, {
-            playerId: Ex
-          })
-        }), null === Ex && (0, ox.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, ox.jsx)(Kx.c, {
-            name: "skull"
-          })
-        }), (0, ox.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [Hx && (0, ox.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: Hx
-          }), (0, ox.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: fx
-          }), cx && (0, ox.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: cx
-          })]
-        }), (0, ox.jsx)(vx.b, {
-          secondsLeft: Tx.secondsLeft,
-          totalSeconds: Tx.totalSeconds,
-          done: Tx.alive || Tx.secondsLeft <= 0
-        })]
-      })
-    }
-  },
-  64200: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => hx,
-      f: () => Yx,
-      h: () => jx,
-      i: () => Px,
-      j: () => Zx,
-      l: () => px
-    });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(2487),
-      ox = Hx(3978),
-      fx = Hx(1475),
-      cx = Hx(1452),
-      Tx = Hx(1482);
-
-    function px() {
-      const xx = (0, Bx.m)("hiddenPlayerNames");
-      return (0, Kx.useCallback)((Ex => "" === Ex ? "" : (0, cx.f)(Ex, xx)), [xx])
-    }
-
-    function hx(xx) {
-      var Ex;
-      let {
-        playerId: Hx
-      } = xx;
-      const Kx = null === (Ex = (0, Bx.m)("players").byId[Hx]) || void 0 === Ex ? void 0 : Ex.cosmetics;
-      return (0, Tx.jsx)(ox.b, {
-        cosmetics: null !== Kx && void 0 !== Kx ? Kx : {}
-      })
-    }
-
-    function Px() {
-      return (0, Bx.l)("players", (xx => xx.localId))
-    }
-
-    function Zx() {
-      return (0, Bx.l)("connectedGame", (xx => xx.replay))
-    }
-
-    function jx(xx) {
-      let {
-        icon: Ex,
-        value: Hx,
-        label: Kx,
-        gold: rx = !1,
-        surface: Bx
-      } = xx;
-      return (0, Tx.jsxs)(fx.b, {
-        level: 2,
-        surface: Bx,
-        className: "MatchStat",
-        children: [(0, Tx.jsxs)("b", {
-          className: vx()("FullyFancyText", {
-            Gold: rx
+        }), Sp && (0, Cp.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [dp("general:error"), ": ", Sp]
+        }), Fp && (0, Cp.jsx)("div", {
+          className: "CustomTextureError",
+          children: Fp
+        }), (0, Cp.jsxs)("div", {
+          ...Jp({
+            className: zp()("CustomTextureFolderUpload", {
+              ActiveDrag: kp,
+              Disabled: ip
+            })
           }),
-          children: [Ex, Hx]
-        }), (0, Tx.jsx)("span", {
-          className: "SmallTextBold",
-          children: Kx
+          children: [(0, Cp.jsx)("input", {
+            ...Lp({
+              webkitdirectory: "true"
+            })
+          }), Vp && (0, Cp.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, Cp.jsx)(Dp.d, {})
+          }), !Vp && !kp && op && (0, Cp.jsxs)(Cp.Fragment, {
+            children: [(0, Cp.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, Cp.jsx)(lp.e, {
+                name: "folder-image"
+              })
+            }), (0, Cp.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: op
+            })]
+          }), !Vp && (kp || !op) && (0, Cp.jsxs)(Cp.Fragment, {
+            children: [(0, Cp.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, Cp.jsx)(lp.e, {
+                name: "up-from-bracket"
+              })
+            }), (0, Cp.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: dp((0, qp.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !Vp && (0, Cp.jsx)(qp.b, {
+            disabled: ip,
+            openFolderPicker: Mp,
+            onFiles: pp => {
+              sp(pp)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  7642: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Ip,
+      d: () => Bp
+    });
+    var Zp = gp(64),
+      Tp = gp(1954),
+      zp = gp(1521),
+      Op = gp(106),
+      Dp = gp(5889),
+      ap = gp(1620);
+
+    function Bp() {
+      return !(0, Op.isMobile)()
+    }
+
+    function Ip(pp) {
+      let {
+        disabled: op,
+        openFolderPicker: gp,
+        onFiles: Op
+      } = pp;
+      const {
+        t: Ip
+      } = (0, zp.D)(), lp = (0, Zp.useRef)(null);
+      return (0, ap.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, ap.jsx)("input", {
+          ref: lp,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(pp) {
+            const op = Array.from(pp.target.files);
+            pp.target.value = "", Op(op)
+          }
+        }), Bp() && (0, ap.jsx)(Tp.d, {
+          disabled: op,
+          onClick: gp,
+          children: Ip("general:chooseFolder")
+        }), (0, ap.jsx)(Tp.d, {
+          disabled: op,
+          onClick: () => {
+            (0, Dp.f)(lp.current)
+          },
+          children: Ip("general:chooseZip")
+        })]
+      })
+    }
+  },
+  7625: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Cp,
+      f: () => ip
+    });
+    var Zp = gp(5936),
+      Tp = gp(2994),
+      zp = gp(64),
+      Op = gp(1396),
+      Dp = gp.n(Op),
+      ap = gp(1607),
+      Bp = gp(1962),
+      Ip = gp(5932),
+      lp = gp(1840),
+      bp = gp(7631),
+      jp = gp(7646),
+      qp = gp(1620);
+
+    function Cp() {
+      var pp;
+      const [, op] = (0, zp.useReducer)((pp => pp + 1), 0);
+
+      function gp(pp) {
+        Ip.c.setFromJson(pp, "player");
+        const gp = Ip.c.saveTexturePack(),
+          Zp = Ip.c.toJson();
+        gp.then((pp => {
+          pp && (0, jp.b)(Zp)
+        })), op()
+      }
+      async function Op(pp) {
+        if (Ip.c.getId() !== pp.metaData.id) {
+          if (Ip.c.getId() === Tp.o.CUSTOM && Ip.c.getFromFolderName()) {
+            const pp = lp.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              destructive: !0,
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await pp.getResult()) return
+          }
+          gp(pp)
+        }
+      }
+      const Dp = Zp.b,
+        ap = [Dp, ...Object.values(Tp.o).filter((pp => pp !== Dp))];
+      return (0, qp.jsx)(qp.Fragment, {
+        children: (0, qp.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, qp.jsx)("div", {
+            className: "TexturePackList",
+            children: ap.map((pp => (0, qp.jsx)(ip, {
+              id: pp,
+              isSelected: pp === Ip.c.getId(),
+              setSelected: Op
+            }, pp)))
+          }), Ip.c.getId() === Tp.o.CUSTOM && (0, qp.jsx)(bp.d, {
+            folderName: null !== (pp = Ip.c.getFromFolderName()) && void 0 !== pp ? pp : null,
+            onTexturePackUpdated: function(pp) {
+              gp(pp)
+            },
+            packOwner: "player"
+          })]
+        })
+      })
+    }
+
+    function ip(pp) {
+      let {
+        id: op,
+        isSelected: gp,
+        setSelected: Op,
+        disabled: Ip = !1
+      } = pp;
+      const [lp, bp] = (0, zp.useState)(!0), [jp, Cp] = (0, zp.useState)(""), [ip, Up] = (0, zp.useState)(""), [rp, dp] = (0, zp.useState)(""), Vp = (0, zp.useRef)({});
+      return (0, zp.useEffect)((() => {
+        (0, Zp.l)(op).then((pp => {
+          var op;
+          pp && (Vp.current = pp, bp(!1), Cp(Vp.current.metaData.name), Up(Vp.current.metaData.author), dp(null !== (op = Vp.current.metaData.previewImage) && void 0 !== op ? op : ""))
+        })).catch((pp => {
+          console.warn(`Failed to fetch texture pack ${op}`, pp)
+        }))
+      }), [op]), (0, qp.jsxs)(ap.b, {
+        level: 3,
+        "data-pad-focusable": !0,
+        "aria-disabled": Ip || void 0,
+        className: Dp()("TexturePack", {
+          Selected: gp,
+          Custom: op === Tp.o.CUSTOM,
+          Disabled: Ip
+        }),
+        onClick: () => {
+          lp || Ip || Op(Vp.current)
+        },
+        children: [(0, qp.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: rp ? `url(${rp})` : void 0
+          }
+        }), lp && (0, qp.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, qp.jsx)(Bp.d, {})
+        }), !lp && jp && (0, qp.jsx)("div", {
+          className: "TexturePackName",
+          children: jp
+        }), !lp && ip && (0, qp.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: ip
+        })]
+      })
+    }
+  },
+  7634: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp,
+      i: () => Op,
+      m: () => zp
+    });
+    var Zp = gp(5607);
+    const Tp = [pp => pp.strict ? "strict" : "nonStrict", pp => pp.program];
+
+    function zp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Zp = {};
+      for (const Tp in gp) Zp[Tp] = `\0${Tp}\0`;
+      return pp(op, Zp).replace(/\0(\w+)\0/g, ((pp, op) => gp[op]))
+    }
+
+    function Op(pp) {
+      return null === pp.file ? null : pp.line > 0 ? `${pp.file}:${pp.line}` : pp.file
+    }
+
+    function Dp(pp) {
+      const op = new Map(pp.map((pp => [ap(pp).join("."), pp])));
+      if (0 === op.size) return [];
+      const gp = Ip([...op.values()]);
+      return 0 === gp[0].length ? [] : gp
+    }
+
+    function ap(pp) {
+      return Tp.map((op => op(pp)))
+    }
+    const Bp = Tp.map((pp => new Set(Zp.d.map(pp)).size));
+
+    function Ip(pp) {
+      const op = Tp.map((op => new Set(pp.map(op)))),
+        gp = op.reduce(((pp, op) => pp * op.size), 1),
+        Zp = op.every(((pp, op) => 1 === pp.size || pp.size === Bp[op]));
+      if (gp === pp.length && Zp) return [Tp.filter(((pp, gp) => 1 === op[gp].size)).map((op => op(pp[0])))];
+      let zp = null;
+      for (let Op = 0; Op < Tp.length; Op++) {
+        if (1 === op[Op].size) continue;
+        const gp = lp(pp, Tp[Op]).flatMap(Ip);
+        (null === zp || gp.length < zp.length) && (zp = gp)
+      }
+      return zp
+    }
+
+    function lp(pp, op) {
+      const gp = new Map;
+      for (const Tp of pp) {
+        var Zp;
+        const pp = op(Tp);
+        gp.set(pp, [...null !== (Zp = gp.get(pp)) && void 0 !== Zp ? Zp : [], Tp])
+      }
+      return [...gp.values()]
+    }
+  },
+  37611: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Ip,
+      h: () => lp
+    });
+    var Zp = gp(1607),
+      Tp = (gp(64), gp(1396)),
+      zp = gp.n(Tp),
+      Op = gp(6752),
+      Dp = gp(432),
+      ap = gp(1521),
+      Bp = gp(1620);
+
+    function Ip(pp) {
+      let {
+        value: op,
+        onChange: gp,
+        showAll: Tp,
+        disabled: Ip = !1
+      } = pp;
+      const {
+        t: lp
+      } = (0, ap.D)();
+      return (0, Bp.jsxs)("div", {
+        className: zp()("BloxdForm GamemodeForm", {
+          BasicOptions: !Tp
+        }),
+        children: [(0, Bp.jsx)("div", {
+          className: "SectionTitle",
+          children: lp("classic:defaultGamemode")
+        }), (0, Bp.jsx)(Zp.b, {
+          level: 2,
+          className: "SectionBody",
+          children: Op.C.map((pp => Tp || (0, Op.y)(pp) ? (0, Bp.jsx)("button", {
+            type: "button",
+            className: zp()("WorldGamemode", {
+              Selected: op === pp
+            }),
+            disabled: Ip,
+            onClick: () => {
+              gp(pp)
+            },
+            style: {
+              "--background-image": `url(${Dp.C[pp]})`
+            },
+            children: Dp.y[pp]
+          }, pp) : null))
         })]
       })
     }
 
-    function Yx(xx) {
+    function lp(pp) {
       let {
-        children: Ex
-      } = xx;
-      return (0, Tx.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: Ex
+        mapTypes: op,
+        value: gp,
+        onChange: Tp,
+        showAll: Ip,
+        disabled: lp = !1,
+        children: bp
+      } = pp;
+      const {
+        t: jp
+      } = (0, ap.D)();
+      return (0, Bp.jsxs)("div", {
+        className: zp()("BloxdForm MapTypeForm", {
+          BasicOptions: !Ip
+        }),
+        children: [(0, Bp.jsx)("div", {
+          className: "SectionTitle",
+          children: jp("customLobby:mapType")
+        }), (0, Bp.jsx)(Zp.b, {
+          level: 2,
+          className: "SectionBody",
+          children: op.map((pp => Ip || (0, Op.A)(pp) ? (0, Bp.jsx)("button", {
+            type: "button",
+            className: zp()("MapType", {
+              Selected: gp === pp
+            }),
+            disabled: lp,
+            onClick: () => {
+              Tp(pp)
+            },
+            style: {
+              "--background-image": `url(${Dp.s[pp]})`
+            },
+            children: Dp.o[pp]
+          }, pp) : null))
+        }), bp]
       })
     }
   },
-  64247: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
-    });
-    var Kx = Hx(76),
-      rx = Hx(4058);
-
-    function vx(xx) {
-      (0, Kx.useEffect)((() => {
-        if (!xx) return;
-        const Ex = (0, rx.H)(rx.D);
-        return () => {
-          Ex(), (0, rx.n)()
-        }
-      }), [xx])
-    }
-  },
-  64243: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      f: () => Bx
-    });
-    var Kx = Hx(76);
-    const rx = 3e3;
-
-    function vx(xx, Ex) {
-      return xx >= Ex - rx
+  7649: (pp, op, gp) => {
+    function Zp(pp, op) {
+      return Op(pp, op)
     }
 
-    function Bx(xx, Ex) {
-      var Hx;
-      const rx = (0, Kx.useRef)(performance.now()),
-        Bx = (0, Kx.useRef)(Ex);
-      !Ex && Bx.current && (rx.current = performance.now()), Bx.current = Ex;
-      const ox = (0, Kx.useRef)(null);
-      return xx && vx(xx.at, rx.current) && (ox.current = {
-        diedAt: rx.current,
-        wire: xx.wire
-      }), (null === (Hx = ox.current) || void 0 === Hx ? void 0 : Hx.diedAt) === rx.current ? ox.current.wire : null
+    function Tp(pp, op) {
+      return Op(zp(pp), zp(op))
     }
-  },
-  64224: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx
-    });
-    var Kx = Hx(64226);
-    const rx = {
-      offsetVar: "--clientGameKillfeedOffset",
-      gapRem: .3,
-      find: () => document.querySelector(".InGameUi .Killfeed")
-    };
 
-    function vx(xx, Ex) {
-      (0, Kx.d)(null === Ex ? null : xx, Ex, rx)
-    }
-  },
-  64226: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ox
-    });
-    var Kx = Hx(76),
-      rx = Hx(37679),
-      vx = Hx(30),
-      Bx = Hx(2185);
-
-    function ox(xx, Ex, Hx, ox) {
-      const fx = (0, Kx.useRef)(ox);
-      fx.current = ox, (0, Kx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const {
-          offsetVar: Ex,
-          gapRem: Kx,
-          find: ox,
-          watch: cx
-        } = Hx, Tx = xx => {
-          const Hx = null === xx ? "" : `${xx}px`;
-          document.body.style.getPropertyValue(Ex) !== Hx && (document.body.style.setProperty(Ex, Hx), vx.l.ap(rx.f))
-        }, px = new ResizeObserver((() => {
-          Px()
-        }));
-        px.observe(xx);
-        let hx = [];
-        const Px = () => {
-          var Ex;
-          (() => {
-            const xx = [rx.g, ...void 0 === cx ? [] : [cx]].map((xx => document.querySelector(xx))).filter((xx => null !== xx));
-            hx = (0, rx.t)(px, hx, xx)
-          })();
-          const Hx = xx.getBoundingClientRect(),
-            vx = ox(Hx);
-          if (null === (Ex = fx.current) || void 0 === Ex || Ex.call(fx, vx ? {
-              part: vx,
-              rect: Hx
-            } : null), !vx) return void Tx(null);
-          const Px = Kx * (0, Bx.getRemInPx)(),
-            Zx = vx.getBoundingClientRect().top - parseFloat(getComputedStyle(vx).marginTop);
-          Tx(Math.max(Math.ceil(Px), Math.ceil(Hx.bottom + rx.j - Zx)))
-        };
-        Px(), window.addEventListener("resize", Px);
-        const Zx = setInterval(Px, rx.c);
-        return () => {
-          var xx;
-          clearInterval(Zx), px.disconnect(), window.removeEventListener("resize", Px), Tx(null), null === (xx = fx.current) || void 0 === xx || xx.call(fx, null)
-        }
-      }), [xx, Ex, Hx])
-    }
-  },
-  64236: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx
-    });
-    var Kx = Hx(76);
-
-    function rx(xx) {
-      const [Ex, Hx] = (0, Kx.useReducer)((xx => xx + 1), 0);
-      (0, Kx.useEffect)((() => {
-        const Ex = xx - performance.now();
-        if (0 === xx || Ex <= 0) return;
-        const Kx = window.setTimeout(Hx, Math.ceil(Ex));
-        return () => {
-          window.clearTimeout(Kx)
-        }
-      }), [xx, Ex])
-    }
-  },
-  40256: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx,
-      i: () => vx
-    });
-    var Kx = Hx(76);
-    class rx {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(xx) {
-        if (xx !== this.value) {
-          this.value = xx;
-          for (const xx of this.listeners) xx()
-        }
-      }
-      claim(xx) {
-        return this.set(xx), () => {
-          this.value === xx && this.set(null)
-        }
-      }
-      get() {
-        return this.value
-      }
-      subscribe(xx) {
-        return this.listeners.add(xx), () => {
-          this.listeners.delete(xx)
-        }
+    function zp(pp) {
+      var op, gp, Zp, Tp, zp;
+      return {
+        textureOverrides: null !== (op = pp.textureOverrides) && void 0 !== op ? op : {},
+        modelOverrides: null !== (gp = pp.modelOverrides) && void 0 !== gp ? gp : {},
+        skyBoxes: null !== (Zp = pp.skyBoxes) && void 0 !== Zp ? Zp : {},
+        customCss: null !== (Tp = pp.customCss) && void 0 !== Tp ? Tp : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (zp = pp.animations) && void 0 !== zp ? zp : {}
       }
     }
 
-    function vx(xx) {
-      const [Ex, Hx] = (0, Kx.useState)((() => xx.get()));
-      return (0, Kx.useEffect)((() => (Hx(xx.get()), xx.subscribe((() => {
-        Hx(xx.get())
-      })))), [xx]), Ex
+    function Op(pp, op) {
+      if (pp === op) return !0;
+      if ("object" !== typeof pp || "object" !== typeof op || null === pp || null === op || Array.isArray(pp) !== Array.isArray(op)) return !1;
+      const gp = pp,
+        Zp = op,
+        Tp = Object.keys(gp);
+      return Tp.length === Object.keys(Zp).length && Tp.every((pp => Object.prototype.hasOwnProperty.call(Zp, pp) && Op(gp[pp], Zp[pp])))
+    }
+    gp.d(op, {
+      b: () => Tp,
+      c: () => Zp
+    })
+  },
+  7646: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op,
+      e: () => Dp
+    });
+    var Zp = gp(2994),
+      Tp = gp(7649);
+    let zp = null;
+
+    function Op(pp) {
+      zp = {
+        pack: pp.metaData.id === Zp.e ? null : pp
+      }
+    }
+
+    function Dp(pp) {
+      return !(null === zp || !(0, Tp.c)(zp.pack, pp)) && (zp = null, !0)
     }
   },
-  64186: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ox,
-      e: () => vx,
-      i: () => Bx,
-      m: () => Kx,
-      n: () => rx
-    });
-    const Kx = "lobbyMapVote";
-
-    function rx(xx, Ex) {
-      const Hx = xx.reduce(((xx, Ex) => xx + Ex[5]), 0);
-      return 0 === Hx ? 0 === xx.length ? 0 : Math.round(100 / xx.length) : Math.round(xx[Ex][5] / Hx * 100)
-    }
-    const vx = "lobbyMapAdd",
-      Bx = "lobbyMapAddShown",
-      ox = "addMapToVote"
-  }
+  37600: () => {}
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

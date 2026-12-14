@@ -1,456 +1,722 @@
 export const id = 343;
 export const ids = [343];
 export const modules = {
-  54014: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      _KTXTextureLoader: () => jx
+  44392: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => lp,
+      g: () => Zp,
+      k: () => Bp,
+      l: () => Tp,
+      o: () => Op,
+      s: () => Dp,
+      u: () => ap
     });
-    var Kx = Hx(41392);
-    class rx {
-      constructor(xx, Ex) {
-        if (this.data = xx, this.isInvalid = !1, !rx.IsValid(xx)) return this.isInvalid = !0, void Kx.d.Error("texture missing KTX identifier");
-        const Hx = Uint32Array.BYTES_PER_ELEMENT,
-          vx = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * Hx),
-          Bx = 67305985 === vx.getUint32(0, !0);
-        return this.glType = vx.getUint32(1 * Hx, Bx), this.glTypeSize = vx.getUint32(2 * Hx, Bx), this.glFormat = vx.getUint32(3 * Hx, Bx), this.glInternalFormat = vx.getUint32(4 * Hx, Bx), this.glBaseInternalFormat = vx.getUint32(5 * Hx, Bx), this.pixelWidth = vx.getUint32(6 * Hx, Bx), this.pixelHeight = vx.getUint32(7 * Hx, Bx), this.pixelDepth = vx.getUint32(8 * Hx, Bx), this.numberOfArrayElements = vx.getUint32(9 * Hx, Bx), this.numberOfFaces = vx.getUint32(10 * Hx, Bx), this.numberOfMipmapLevels = vx.getUint32(11 * Hx, Bx), this.bytesOfKeyValueData = vx.getUint32(12 * Hx, Bx), 0 !== this.glType ? (Kx.d.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (Kx.d.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (Kx.d.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== Ex ? (Kx.d.Error("number of faces expected" + Ex + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = rx.COMPRESSED_2D))
-      }
-      uploadLevels(xx, Ex) {
-        switch (this.loadType) {
-          case rx.COMPRESSED_2D:
-            this._upload2DCompressedLevels(xx, Ex);
-          case rx.TEX_2D:
-          case rx.COMPRESSED_3D:
-          case rx.TEX_3D:
-        }
-      }
-      _upload2DCompressedLevels(xx, Ex) {
-        let Hx = rx.HEADER_LEN + this.bytesOfKeyValueData,
-          Kx = this.pixelWidth,
-          vx = this.pixelHeight;
-        const Bx = Ex ? this.numberOfMipmapLevels : 1;
-        for (let rx = 0; rx < Bx; rx++) {
-          const Ex = new Int32Array(this.data.buffer, this.data.byteOffset + Hx, 1)[0];
-          Hx += 4;
-          for (let Bx = 0; Bx < this.numberOfFaces; Bx++) {
-            const ox = new Uint8Array(this.data.buffer, this.data.byteOffset + Hx, Ex);
-            xx.bS()._uploadCompressedDataToTextureDirectly(xx, xx.format, Kx, vx, ox, Bx, rx), Hx += Ex, Hx += 3 - (Ex + 3) % 4
+    const Zp = 1.001,
+      Tp = .501,
+      zp = .025,
+      Op = .75,
+      Dp = .375,
+      ap = 1 - (1 - Op) / (1 - Dp);
+    const Bp = .08,
+      Ip = 4;
+
+    function lp() {
+      const pp = Tp,
+        op = zp,
+        gp = pp - op / 2,
+        Zp = (2 * pp - 2 * op) / (2 * Ip - 1),
+        Op = [];
+      for (const Tp of [-gp, gp])
+        for (const zp of [-gp, gp])
+          for (let gp = 0; gp < Ip; gp++) {
+            const Dp = -pp + op + Zp * (2 * gp + .5);
+            Op.push([Zp, op, op, Dp, Tp, zp]), Op.push([op, Zp, op, Tp, Dp, zp]), Op.push([op, op, Zp, Tp, zp, Dp])
           }
-          Kx = Math.max(1, .5 * Kx), vx = Math.max(1, .5 * vx)
-        }
-      }
-      static IsValid(xx) {
-        if (xx.byteLength >= 12) {
-          const Ex = new Uint8Array(xx.buffer, xx.byteOffset, 12);
-          if (171 === Ex[0] && 75 === Ex[1] && 84 === Ex[2] && 88 === Ex[3] && 32 === Ex[4] && 49 === Ex[5] && 49 === Ex[6] && 187 === Ex[7] && 13 === Ex[8] && 10 === Ex[9] && 26 === Ex[10] && 10 === Ex[11]) return !0
-        }
-        return !1
-      }
+      for (const Tp of [-gp, gp])
+        for (const pp of [-gp, gp])
+          for (const Zp of [-gp, gp]) Op.push([op, op, op, Tp, pp, Zp]);
+      return Op
     }
-    rx.HEADER_LEN = 64, rx.COMPRESSED_2D = 0, rx.COMPRESSED_3D = 1, rx.TEX_2D = 2, rx.TEX_3D = 3;
-    class vx {
-      constructor(xx) {
-        this._pendingActions = new Array, this._workerInfos = xx.map((xx => ({
-          workerPromise: Promise.resolve(xx),
-          idle: !0
-        })))
-      }
-      dispose() {
-        for (const xx of this._workerInfos) xx.workerPromise.then((xx => {
-          xx.terminate()
+  },
+  44438: (pp, op, gp) => {
+    gp.d(op, {
+      B: () => Rp,
+      E: () => vp,
+      F: () => Vp,
+      J: () => bp,
+      L: () => Cp,
+      N: () => Up,
+      P: () => Tp,
+      c: () => Ip,
+      d: () => ap,
+      h: () => dp,
+      j: () => Bp,
+      m: () => Dp,
+      q: () => Op,
+      u: () => zp,
+      w: () => jp,
+      z: () => Sp
+    });
+    var Zp = gp(12457);
+
+    function Tp(pp) {
+      return Math.floor(pp).toLocaleString("en-US")
+    }
+    const zp = 2e3,
+      Op = .005,
+      Dp = .001,
+      ap = 2,
+      Bp = "Fluid Tank",
+      Ip = "Coolant Mixer",
+      lp = 144;
+
+    function bp(pp) {
+      const op = pp.split("|")[0];
+      return (0, Zp.j)(op) ? op === Zp.b ? "cryo" : "water" : null
+    }
+    const jp = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 1, 0],
+        [0, -1, 0],
+        [0, 0, 1],
+        [0, 0, -1]
+      ],
+      qp = 63;
+
+    function Cp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const gp = op ? function(pp, op, gp) {
+        const Zp = jp.findIndex((Zp => {
+          let [Tp, zp, Op] = Zp;
+          return Tp === pp && zp === op && Op === gp
         }));
-        this._workerInfos.length = 0, this._pendingActions.length = 0
-      }
-      push(xx) {
-        this._executeOnIdleWorker(xx) || this._pendingActions.push(xx)
-      }
-      _executeOnIdleWorker(xx) {
-        for (const Ex of this._workerInfos)
-          if (Ex.idle) return this._execute(Ex, xx), !0;
-        return !1
-      }
-      _execute(xx, Ex) {
-        xx.idle = !1, xx.workerPromise.then((Hx => {
-          Ex(Hx, (() => {
-            const Ex = this._pendingActions.shift();
-            Ex ? this._execute(xx, Ex) : xx.idle = !0
-          }))
-        }))
+        return Zp < 0 ? 0 : 1 << Zp
+      }(op[0], op[1], op[2]) : 0;
+      return "maker" === pp ? {
+        kind: pp,
+        faces: gp
+      } : "user" === pp ? {
+        kind: pp,
+        faces: qp & ~gp
+      } : {
+        kind: pp,
+        faces: qp
       }
     }
-    class Bx extends vx {
-      constructor(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Bx.DefaultOptions;
-        super([]), this._maxWorkers = xx, this._createWorkerAsync = Ex, this._options = Hx
-      }
-      push(xx) {
-        if (!this._executeOnIdleWorker(xx))
-          if (this._workerInfos.length < this._maxWorkers) {
-            const Ex = {
-              workerPromise: this._createWorkerAsync(),
-              idle: !1
-            };
-            this._workerInfos.push(Ex), this._execute(Ex, xx)
-          } else this._pendingActions.push(xx)
-      }
-      _execute(xx, Ex) {
-        xx.timeoutId && (clearTimeout(xx.timeoutId), delete xx.timeoutId), super._execute(xx, ((Hx, Kx) => {
-          Ex(Hx, (() => {
-            Kx(), xx.idle && (xx.timeoutId = setTimeout((() => {
-              xx.workerPromise.then((xx => {
-                xx.terminate()
-              }));
-              const Ex = this._workerInfos.indexOf(xx); - 1 !== Ex && this._workerInfos.splice(Ex, 1)
-            }), this._options.idleTimeElapsedBeforeRelease))
-          }))
-        }))
-      }
+
+    function ip(pp) {
+      return "pipe" === pp || "tank" === pp || "maker" === pp
     }
-    Bx.DefaultOptions = {
-      idleTimeElapsedBeforeRelease: 1e3
+
+    function Up(pp, op, gp) {
+      return 0 !== (pp.faces & 1 << gp) && 0 !== (op.faces & 1 << (1 ^ gp)) && (ip(pp.kind) || ip(op.kind))
+    }
+    const rp = (pp, op, gp, Zp) => ({
+        input: pp,
+        inputAmount: Zp,
+        output: op,
+        outputAmount: gp
+      }),
+      dp = {
+        Condenser: {
+          kind: "Condenser",
+          opMs: 2e3,
+          inputSlot: null,
+          fuelSlot: null,
+          outputSlots: [],
+          recipes: [],
+          powerPerOp: 60,
+          fluidMade: 12,
+          couplable: !0,
+          couplerSlot: 0
+        },
+        Centrifuge: {
+          kind: "Centrifuge",
+          opMs: 12e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [1, 2, 3],
+          recipes: [rp("Uranium Grit", "Uranium Pellet", 1, 12), rp("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          powerPerOp: 600,
+          waterPerOp: 24
+        },
+        Synthesizer: {
+          kind: "Synthesizer",
+          opMs: 6e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [1, 2, 3],
+          recipes: [],
+          powerPerOp: 120,
+          waterPerOp: 12,
+          synth: !0
+        },
+        "Coolant Mixer": {
+          kind: "Coolant Mixer",
+          opMs: 12e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [],
+          recipes: [rp("Biomass", "", 0, 1)],
+          powerPerOp: 720,
+          waterPerOp: 144,
+          cryoMade: lp,
+          couplable: !0,
+          couplerSlot: 1
+        }
+      };
+
+    function Vp(pp, op) {
+      return 1e3 * (null !== op && void 0 !== op ? op : 0) / pp.opMs
+    }
+
+    function vp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const gp = Vp(dp["Coolant Mixer"], lp) * op;
+      return pp <= 0 ? 0 : Math.ceil(pp / gp - 1e-9)
+    }
+    const Sp = "baf2Water",
+      Rp = "baf2WaterRequest"
+  },
+  44424: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Gp,
+      h: () => wp
+    });
+    var Zp = gp(12357),
+      Tp = gp(12389);
+    const zp = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1],
+      [0, 1, 0],
+      [0, -1, 0]
+    ];
+    var Op = gp(12413),
+      Dp = gp(44246),
+      ap = gp(12404);
+    const Bp = {
+      1: [0, -1],
+      2: [-1, 0],
+      3: [0, 1],
+      4: [1, 0]
     };
-    var ox, fx, cx, Tx = Hx(41636);
 
-    function px(xx, Ex) {
-      const Hx = Ex?.jsDecoderModule || KTX2DECODER;
-      xx && (xx.wasmBaseUrl && (Hx.Transcoder.WasmBaseUrl = xx.wasmBaseUrl), xx.wasmUASTCToASTC && (Hx.LiteTranscoder_UASTC_ASTC.WasmModuleURL = xx.wasmUASTCToASTC), xx.wasmUASTCToBC7 && (Hx.LiteTranscoder_UASTC_BC7.WasmModuleURL = xx.wasmUASTCToBC7), xx.wasmUASTCToRGBA_UNORM && (Hx.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = xx.wasmUASTCToRGBA_UNORM), xx.wasmUASTCToRGBA_SRGB && (Hx.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = xx.wasmUASTCToRGBA_SRGB), xx.wasmUASTCToR8_UNORM && (Hx.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = xx.wasmUASTCToR8_UNORM), xx.wasmUASTCToRG8_UNORM && (Hx.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = xx.wasmUASTCToRG8_UNORM), xx.jsMSCTranscoder && (Hx.MSCTranscoder.JSModuleURL = xx.jsMSCTranscoder), xx.wasmMSCTranscoder && (Hx.MSCTranscoder.WasmModuleURL = xx.wasmMSCTranscoder), xx.wasmZSTDDecoder && (Hx.ZSTDDecoder.WasmModuleURL = xx.wasmZSTDDecoder)), Ex && (Ex.wasmUASTCToASTC && (Hx.LiteTranscoder_UASTC_ASTC.WasmBinary = Ex.wasmUASTCToASTC), Ex.wasmUASTCToBC7 && (Hx.LiteTranscoder_UASTC_BC7.WasmBinary = Ex.wasmUASTCToBC7), Ex.wasmUASTCToRGBA_UNORM && (Hx.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = Ex.wasmUASTCToRGBA_UNORM), Ex.wasmUASTCToRGBA_SRGB && (Hx.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = Ex.wasmUASTCToRGBA_SRGB), Ex.wasmUASTCToR8_UNORM && (Hx.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = Ex.wasmUASTCToR8_UNORM), Ex.wasmUASTCToRG8_UNORM && (Hx.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = Ex.wasmUASTCToRG8_UNORM), Ex.jsMSCTranscoder && (Hx.MSCTranscoder.JSModule = Ex.jsMSCTranscoder), Ex.wasmMSCTranscoder && (Hx.MSCTranscoder.WasmBinary = Ex.wasmMSCTranscoder), Ex.wasmZSTDDecoder && (Hx.ZSTDDecoder.WasmBinary = Ex.wasmZSTDDecoder))
+    function Ip(pp) {
+      let [op, gp] = pp;
+      return [-gp, op]
     }
 
-    function hx(xx) {
-      let Ex;
-      "undefined" === typeof xx && "undefined" !== typeof KTX2DECODER && (xx = KTX2DECODER), onmessage = Hx => {
-        if (Hx.data) switch (Hx.data.action) {
-          case "init": {
-            const Kx = Hx.data.urls;
-            Kx && (Kx.jsDecoderModule && "undefined" === typeof xx && (importScripts(Kx.jsDecoderModule), xx = KTX2DECODER), px(Kx)), Hx.data.wasmBinaries && px(void 0, {
-              ...Hx.data.wasmBinaries,
-              jsDecoderModule: xx
-            }), Ex = new xx.KTX2Decoder, postMessage({
-              action: "init"
-            });
-            break
+    function lp(pp, op) {
+      return pp[0] === op[0] && pp[1] === op[1]
+    }
+
+    function bp(pp, op) {
+      return pp[0] * op[0] + pp[1] * op[1] === 0
+    }
+    const jp = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+    var qp = gp(12451);
+
+    function Cp(pp, op, gp, Zp, Tp) {
+      return op < qp.r || op >= qp.r + qp.t || Math.floor(pp / qp.z) === Math.floor(Zp / qp.z) && Math.floor(gp / qp.z) === Math.floor(Tp / qp.z)
+    }
+    const ip = "Splitter",
+      Up = "Sorting Gate",
+      rp = new Set(qp.N),
+      dp = new Set([...qp.N, "Belt Loader", "Fast Loader", Up]),
+      Vp = new Set(qp.w),
+      vp = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 0, 1],
+        [0, 0, -1],
+        [0, 1, 0],
+        [0, -1, 0]
+      ];
+
+    function Sp(pp) {
+      var op, gp;
+      return null !== (op = null === (gp = Zp.k[pp]) || void 0 === gp ? void 0 : gp.meta.rootName) && void 0 !== op ? op : ""
+    }
+
+    function Rp(pp) {
+      return Sp(pp) === qp.k && (0, qp.Z)(Zp.k[pp].name)
+    }
+    var Fp = gp(12398),
+      Ap = gp(12424);
+    const yp = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function sp(pp) {
+      var op, gp;
+      const Tp = null === (op = Zp.k[pp]) || void 0 === op ? void 0 : op.meta;
+      return (null === Tp || void 0 === Tp ? void 0 : Tp.rootName) !== Ap.m ? null : {
+        rot: null !== (gp = Tp.rot) && void 0 !== gp ? gp : 1,
+        half: (0, Ap.f)(Tp.rootName, Tp.metaStr)
+      }
+    }
+
+    function Jp(pp, op, gp, Zp) {
+      return sp(pp(op, gp, Zp))
+    }
+
+    function Lp(pp, op) {
+      return null !== op ? (0, Ap.e)(Ap.m, pp, op) : 1 === pp ? Ap.m : `${Ap.m}|meta|rot${pp}`
+    }
+
+    function kp(pp, op, gp, Zp, Tp) {
+      let {
+        rot: zp,
+        half: Op
+      } = Tp;
+      const [Dp, ap] = (0, Ap.i)(zp, Op), Bp = Jp(pp, op + Dp, gp, Zp + ap);
+      return null !== Bp && Bp.rot === zp && Bp.half === Ap.q[Op]
+    }
+    var Mp = gp(12476);
+    var np = gp(44433),
+      Xp = gp(12432);
+
+    function mp(pp) {
+      const op = Zp.k[pp];
+      if (void 0 === op || 0 === pp) return null;
+      const {
+        rootName: gp,
+        rot: Tp,
+        open: zp,
+        metaStr: Op
+      } = op.meta;
+      return "door" !== Zp.k[gp].model || gp.startsWith("_") || null === Tp || null === zp ? null : {
+        root: gp,
+        rot: Tp,
+        open: zp,
+        hingeRight: (0, Xp.i)(Op)
+      }
+    }
+
+    function Wp(pp) {
+      let {
+        root: op,
+        rot: gp,
+        open: Tp,
+        hingeRight: zp
+      } = pp;
+      return zp ? (0, Zp.m)((0, Xp.k)(op, gp, Tp)) : 1 !== gp || Tp ? (0, Zp.m)(`${op}|meta|rot${gp}|${Tp?"open":"closed"}`) : (0, Zp.m)(op)
+    }
+    const cp = [new class {
+      constructor() {
+        this.reshapeOffsets = jp
+      }
+      handles(pp) {
+        var op;
+        return "Stairs" === (null === (op = Zp.k[pp]) || void 0 === op ? void 0 : op.model)
+      }
+      affects(pp) {
+        return this.handles(pp)
+      }
+      shape(pp, op, gp, Tp, zp) {
+        const Op = this.stairsOf(zp),
+          Dp = this.cornerAt(pp, op, gp, Tp, Op),
+          Bp = Op.half === ap.d.top ? "top" : "bot";
+        return (0, Zp.m)(`${Zp.k[zp].meta.rootName}|meta|rot${Op.rot}|${Bp}${null===Dp?"":`|${Dp}`}`)
+      }
+      stairsOf(pp) {
+        const {
+          rot: op,
+          halfblockPlacement: gp
+        } = Zp.k[pp].meta;
+        return {
+          rot: op,
+          half: gp
+        }
+      }
+      stairsAt(pp, op, gp, Zp) {
+        const Tp = pp(op, gp, Zp);
+        return this.handles(Tp) ? this.stairsOf(Tp) : null
+      }
+      cornerAt(pp, op, gp, Zp, Tp) {
+        let {
+          rot: zp,
+          half: Op
+        } = Tp;
+        const Dp = Bp[zp],
+          ap = Tp => {
+            let [Dp, ap] = Tp;
+            const Bp = this.stairsAt(pp, op + Dp, gp, Zp + ap);
+            return null !== Bp && Bp.rot === zp && Bp.half === Op
+          },
+          jp = this.stairsAt(pp, op + Dp[0], gp, Zp + Dp[1]);
+        if (null !== jp && jp.half === Op) {
+          const pp = Bp[jp.rot];
+          if (bp(Dp, pp) && !ap([-pp[0], -pp[1]])) return lp(pp, Ip(Dp)) ? "outerLeft" : "outerRight"
+        }
+        const qp = this.stairsAt(pp, op - Dp[0], gp, Zp - Dp[1]);
+        if (null !== qp && qp.half === Op) {
+          const pp = Bp[qp.rot];
+          if (bp(Dp, pp) && !ap(pp)) return lp(pp, Ip(Dp)) ? "innerLeft" : "innerRight"
+        }
+        return null
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = zp, this.rootIds = new Set(Tp.i.map((pp => (0, Zp.m)(pp))))
+      }
+      handles(pp) {
+        var op;
+        const gp = null === (op = Zp.k[pp]) || void 0 === op ? void 0 : op.meta;
+        return void 0 !== gp && this.rootIds.has(gp.rootId)
+      }
+      affects(pp) {
+        return this.handles(pp)
+      }
+      placedBy(pp) {
+        return Zp.k[pp].meta.rootName === Tp.q ? null : Tp.q
+      }
+      shape(pp, op, gp, zp, Op) {
+        const {
+          rootId: Dp,
+          rootName: ap,
+          rot: Bp
+        } = Zp.k[Op].meta;
+        let Ip = 0;
+        return Tp.w[Bp].forEach(((Tp, Op) => {
+          var ap;
+          let [lp, bp, jp] = Tp;
+          const qp = null === (ap = Zp.k[pp(op + lp, gp + bp, zp + jp)]) || void 0 === ap ? void 0 : ap.meta;
+          (null === qp || void 0 === qp ? void 0 : qp.rootId) === Dp && qp.rot === Bp && (Ip |= 1 << Op)
+        })), (0, Zp.m)((0, Tp.g)(ap, Bp, Ip))
+      }
+    }, ...Op.c.map((pp => new Dp.d(pp))), new class {
+      constructor() {
+        this.reshapeOffsets = vp
+      }
+      handles(pp) {
+        const op = Sp(pp);
+        return rp.has(op) || op === qp.k
+      }
+      affects(pp) {
+        const op = Sp(pp);
+        return dp.has(op) || Vp.has(op) || op === ip || op === qp.k || void 0 !== qp.c[op]
+      }
+      shape(pp, op, gp, Tp, zp, Op) {
+        const {
+          rootName: Dp,
+          rot: ap
+        } = Zp.k[zp].meta;
+        return Dp === qp.k ? Op ? zp : function(pp, op, gp, Tp, zp) {
+          const [Op, Dp] = qp.g[zp - 1];
+          for (let ap = 1; ap <= qp.M; ap++) {
+            const [Bp, Ip] = [op - Op * ap, Tp - Dp * ap], lp = pp(Bp, gp, Ip);
+            if (Sp(lp) === qp.k && Zp.k[lp].meta.rot === zp && Cp(op, gp, Tp, Bp, Ip)) return (0, Zp.m)((0, qp.eb)(zp, !Rp(lp)))
           }
-          case "setDefaultDecoderOptions":
-            xx.KTX2Decoder.DefaultDecoderOptions = Hx.data.options;
-            break;
-          case "decode":
-            Ex.decode(Hx.data.data, Hx.data.caps, Hx.data.options).then((xx => {
-              const Ex = [];
-              for (let Hx = 0; Hx < xx.mipmaps.length; ++Hx) {
-                const Kx = xx.mipmaps[Hx];
-                Kx && Kx.data && Ex.push(Kx.data.buffer)
-              }
-              postMessage({
-                action: "decoded",
-                success: !0,
-                decodedData: xx
-              }, Ex)
-            })).catch((xx => {
-              postMessage({
-                action: "decoded",
-                success: !1,
-                TT: xx
-              })
+          return (0, Zp.m)((0, qp.eb)(zp, !1))
+        }(pp, op, gp, Tp, ap) : (0, Zp.m)((0, qp.R)(Dp, ap, function(pp, op, gp, Tp, zp) {
+          const [Op, Dp] = qp.g[zp - 1], ap = (zp, Op) => function(pp, op, gp) {
+            var Tp;
+            const zp = null === (Tp = Zp.k[pp]) || void 0 === Tp ? void 0 : Tp.meta;
+            if (!zp) return !1;
+            const Op = zp.rootName,
+              Dp = dp.has(Op) || Rp(pp);
+            if (!Dp && !Vp.has(Op) && Op !== ip) return !1;
+            const [ap, Bp] = qp.g[zp.rot - 1];
+            if (Dp && ap === -op && Bp === -gp) return !0;
+            if (Vp.has(Op)) return ap === op && Bp === gp;
+            const Ip = Zp.k[pp].name;
+            return (Op === ip ? (0, qp.db)(Ip, ap, Bp) : Op === Up ? [(0, qp.V)(Ip, ap, Bp)] : []).some((pp => {
+              let [Zp, Tp] = pp;
+              return Zp === -op && Tp === -gp
             }))
-        }
+          }(pp(op + zp, gp, Tp + Op), zp, Op), Bp = pp(op - Op, gp, Tp - Dp), Ip = Sp(Bp) === ip && Zp.k[Bp].meta.rot === zp, lp = 1 === qp.c[Sp(pp(op, gp - 1, Tp))] || -1 === qp.c[Sp(pp(op, gp + 1, Tp))];
+          if (lp || Ip || ap(-Op, -Dp)) return null;
+          const bp = ap(-Dp, Op),
+            jp = ap(Dp, -Op);
+          if (bp === jp) return null;
+          return bp ? "turnLeft" : "turnRight"
+        }(pp, op, gp, Tp, ap)))
       }
-    }! function(xx) {
-      xx[xx.ETC1S = 0] = "ETC1S", xx[xx.UASTC4x4 = 1] = "UASTC4x4", xx[xx.RGBA32 = 2] = "RGBA32"
-    }(ox || (ox = {})),
-    function(xx) {
-      xx[xx.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", xx[xx.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", xx[xx.BC7_RGBA = 1] = "BC7_RGBA", xx[xx.BC3_RGBA = 2] = "BC3_RGBA", xx[xx.BC1_RGB = 3] = "BC1_RGB", xx[xx.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", xx[xx.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", xx[xx.ETC2_RGBA = 6] = "ETC2_RGBA", xx[xx.ETC1_RGB = 7] = "ETC1_RGB", xx[xx.RGBA32 = 8] = "RGBA32", xx[xx.R8 = 9] = "R8", xx[xx.RG8 = 10] = "RG8"
-    }(fx || (fx = {})),
-    function(xx) {
-      xx[xx.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", xx[xx.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", xx[xx.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", xx[xx.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", xx[xx.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", xx[xx.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", xx[xx.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", xx[xx.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", xx[xx.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", xx[xx.RGBA8Format = 32856] = "RGBA8Format", xx[xx.R8Format = 33321] = "R8Format", xx[xx.RG8Format = 33323] = "RG8Format"
-    }(cx || (cx = {}));
-    class Px {
-      static GetDefaultNumWorkers() {
-        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = yp, this.rootId = (0, Zp.m)(Ap.m)
       }
-      static _Initialize(xx) {
-        if (Px._WorkerPoolPromise || Px._DecoderModulePromise) return;
-        const Ex = {
-          wasmBaseUrl: Tx.e.ScriptBaseUrl,
-          jsDecoderModule: Tx.e.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: Tx.e.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: Tx.e.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
-        };
-        xx && "function" === typeof Worker && "undefined" !== typeof URL ? Px._WorkerPoolPromise = new Promise((Hx => {
-          const Kx = `${px}(${hx})()`,
-            rx = URL.createObjectURL(new Blob([Kx], {
-              type: "application/javascript"
-            }));
-          Hx(new Bx(xx, (async () => await async function(xx, Ex, Hx) {
-            return await new Promise(((Kx, rx) => {
-              const vx = Ex => {
-                  xx.removeEventListener("error", vx), xx.removeEventListener("message", Bx), rx(Ex)
-                },
-                Bx = Ex => {
-                  "init" === Ex.data.action && (xx.removeEventListener("error", vx), xx.removeEventListener("message", Bx), Kx(xx))
-                };
-              xx.addEventListener("error", vx), xx.addEventListener("message", Bx), xx.postMessage({
-                action: "init",
-                urls: Hx,
-                wasmBinaries: Ex
-              })
-            }))
-          }(new Worker(rx), void 0, Ex))))
-        })) : "undefined" === typeof Px._KTX2DecoderModule ? Px._DecoderModulePromise = Tx.e.LoadBabylonScriptAsync(Ex.jsDecoderModule).then((() => (Px._KTX2DecoderModule = KTX2DECODER, Px._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Px._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, px(Ex, Px._KTX2DecoderModule), new Px._KTX2DecoderModule.KTX2Decoder))) : (Px._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Px._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, Px._DecoderModulePromise = Promise.resolve(new Px._KTX2DecoderModule.KTX2Decoder))
+      handles(pp) {
+        var op;
+        return (null === (op = Zp.k[pp]) || void 0 === op ? void 0 : op.meta.rootId) === this.rootId
       }
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Px.DefaultNumWorkers;
-        this._engine = xx;
-        const Hx = "object" === typeof Ex && Ex.workerPool || Px.WorkerPool;
-        if (Hx) Px._WorkerPoolPromise = Promise.resolve(Hx);
-        else {
-          "object" === typeof Ex ? Px._KTX2DecoderModule = Ex?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (Px._KTX2DecoderModule = KTX2DECODER);
-          const xx = "number" === typeof Ex ? Ex : Ex.numWorkers ?? Px.DefaultNumWorkers;
-          Px._Initialize(xx)
-        }
+      affects(pp) {
+        return this.handles(pp)
       }
-      async _uploadAsync(xx, Ex, Hx) {
-        const Kx = await this._decodeAsync(xx, Hx);
-        this._createTexture(Kx, Ex, Hx)
+      shape(pp, op, gp, Tp, zp, Op, Dp) {
+        const ap = sp(zp);
+        return Op ? (0, Zp.m)(Lp(ap.rot, this.reshapedHalf(pp, op, gp, Tp, ap))) : (0, Zp.m)(Lp(ap.rot, Dp ? null : this.placedHalf(pp, op, gp, Tp, ap.rot)))
       }
-      async _decodeAsync(xx, Ex) {
-        const Hx = this._engine.getCaps(),
-          Kx = {
-            astc: !!Hx.astc,
-            bptc: !!Hx.bptc,
-            s3tc: !!Hx.s3tc,
-            pvrtc: !!Hx.pvrtc,
-            etc2: !!Hx.etc2,
-            etc1: !!Hx.etc1
-          };
-        if (Px._WorkerPoolPromise) {
-          const Hx = await Px._WorkerPoolPromise;
-          return await new Promise(((rx, vx) => {
-            Hx.push(((Hx, Bx) => {
-              const ox = xx => {
-                  Hx.removeEventListener("error", ox), Hx.removeEventListener("message", fx), vx(xx), Bx()
-                },
-                fx = xx => {
-                  "decoded" === xx.data.action && (Hx.removeEventListener("error", ox), Hx.removeEventListener("message", fx), xx.data.success ? rx(xx.data.decodedData) : vx({
-                    message: xx.data.TT
-                  }), Bx())
-                };
-              Hx.addEventListener("error", ox), Hx.addEventListener("message", fx), Hx.postMessage({
-                action: "setDefaultDecoderOptions",
-                options: Px.DefaultDecoderOptions._getKTX2DecoderOptions()
-              });
-              const cx = new Uint8Array(xx.byteLength);
-              cx.set(new Uint8Array(xx.buffer, xx.byteOffset, xx.byteLength)), Hx.postMessage({
-                action: "decode",
-                data: cx,
-                caps: Kx,
-                options: Ex
-              }, [cx.buffer])
-            }))
-          }))
+      placedHalf(pp, op, gp, Zp, Tp) {
+        const [zp, Op] = Fp.d[Tp];
+        for (const [Dp, ap] of [
+            ["right", 1],
+            ["left", -1]
+          ]) {
+          const Bp = op + ap * zp,
+            Ip = Zp + ap * Op,
+            lp = Jp(pp, Bp, gp, Ip);
+          if (null !== lp && lp.rot === Tp && (null === lp.half || !kp(pp, Bp, gp, Ip, lp))) return Dp
         }
-        if (Px._DecoderModulePromise) {
-          const Kx = await Px._DecoderModulePromise;
-          return Px.DefaultDecoderOptions.isDirty && (Px._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = Px.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((rx, vx) => {
-            Kx.decode(xx, Hx, Ex).then((xx => {
-              rx(xx)
-            })).catch((xx => {
-              vx({
-                message: xx
-              })
-            }))
-          }))
-        }
-        throw new Error("KTX2 decoder module is not available")
+        return null
       }
-      _createTexture(xx, Ex, Hx) {
-        if ((xx.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, Ex), Hx && (Hx.transcodedFormat = xx.transcodedFormat, Hx.isInGammaSpace = xx.isInGammaSpace, Hx.hasAlpha = xx.hasAlpha, Hx.transcoderName = xx.transcoderName);
-        let Kx = !0;
-        switch (xx.transcodedFormat) {
-          case 32856:
-            Ex.type = 0, Ex.format = 5;
-            break;
-          case 33321:
-            Ex.type = 0, Ex.format = 6;
-            break;
-          case 33323:
-            Ex.type = 0, Ex.format = 7;
-            break;
-          default:
-            Ex.format = xx.transcodedFormat, Kx = !1
+      reshapedHalf(pp, op, gp, Zp, Tp) {
+        if (null !== Tp.half && kp(pp, op, gp, Zp, Tp)) return Tp.half;
+        for (const zp of ["right", "left"]) {
+          const [Op, Dp] = (0, Ap.i)(Tp.rot, zp), ap = Jp(pp, op + Op, gp, Zp + Dp);
+          if (null !== ap && ap.rot === Tp.rot && ap.half === Ap.q[zp]) return zp
         }
-        if (Ex._gammaSpace = xx.isInGammaSpace, Ex.generateMipMaps = xx.mipmaps.length > 1, Ex.width = xx.mipmaps[0].width, Ex.height = xx.mipmaps[0].height, xx.errors) throw new Error("KTX2 container - could not transcode the data. " + xx.errors);
-        for (let rx = 0; rx < xx.mipmaps.length; ++rx) {
-          const Hx = xx.mipmaps[rx];
-          if (!Hx || !Hx.data) throw new Error("KTX2 container - could not transcode one of the image");
-          Kx ? (Ex.width = Hx.width, Ex.height = Hx.height, this._engine._uploadDataToTextureDirectly(Ex, Hx.data, 0, rx, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(Ex, xx.transcodedFormat, Hx.width, Hx.height, Hx.data, 0, rx)
-        }
-        Ex._extension = ".ktx2", Ex.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+        return null
       }
-      static IsValid(xx) {
-        if (xx.byteLength >= 12) {
-          const Ex = new Uint8Array(xx.buffer, xx.byteOffset, 12);
-          if (171 === Ex[0] && 75 === Ex[1] && 84 === Ex[2] && 88 === Ex[3] && 32 === Ex[4] && 50 === Ex[5] && 48 === Ex[6] && 187 === Ex[7] && 13 === Ex[8] && 10 === Ex[9] && 26 === Ex[10] && 10 === Ex[11]) return !0
-        }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = []
+      }
+      handles(pp) {
+        var op;
+        const gp = null === (op = Zp.k[pp]) || void 0 === op ? void 0 : op.meta;
+        return void 0 !== gp && (0, Mp.d)(gp.rootName, Zp.k)
+      }
+      affects() {
         return !1
       }
+      shape(pp, op, gp, Tp, zp, Op, Dp) {
+        if (Op) return zp;
+        const {
+          rootId: ap,
+          rootName: Bp
+        } = Zp.k[zp].meta;
+        return Dp ? (0, Zp.m)((0, Mp.h)(Bp)) : ap
+      }
+    }, new np.e, new class {
+      constructor() {
+        this.reshapeOffsets = []
+      }
+      handles(pp) {
+        return null !== mp(pp)
+      }
+      affects() {
+        return !1
+      }
+      shape(pp, op, gp, Zp, Tp, zp, Op) {
+        const Dp = mp(Tp);
+        if (zp || null === Dp) return Tp;
+        const [ap, Bp] = Fp.d[Dp.rot], Ip = mp(pp(op + ap, gp, Zp + Bp)), lp = !Op && null !== Ip && Ip.root === Dp.root && Ip.rot === Dp.rot && !Ip.hingeRight;
+        return Wp({
+          ...Dp,
+          hingeRight: lp
+        })
+      }
+    }];
+
+    function Gp(pp, op, gp, Zp, Tp) {
+      let zp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Op = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const Dp of cp)
+        if (Dp.handles(Tp)) return Dp.shape(pp, op, gp, Zp, Tp, zp, Op);
+      return Tp
     }
 
-    function Zx(xx) {
-      switch (xx) {
-        case 35916:
-          return 33776;
-        case 35918:
-          return 33778;
-        case 35919:
-          return 33779;
-        case 37493:
-          return 37492;
-        case 37497:
-          return 37496;
-        case 37495:
-          return 37494;
-        case 37840:
-          return 37808;
-        case 37841:
-          return 37809;
-        case 37842:
-          return 37810;
-        case 37843:
-          return 37811;
-        case 37844:
-          return 37812;
-        case 37845:
-          return 37813;
-        case 37846:
-          return 37814;
-        case 37847:
-          return 37815;
-        case 37848:
-          return 37816;
-        case 37849:
-          return 37817;
-        case 37850:
-          return 37818;
-        case 37851:
-          return 37819;
-        case 37852:
-          return 37820;
-        case 37853:
-          return 37821;
-        case 36493:
-          return 36492
+    function wp(pp) {
+      for (const Zp of cp) {
+        var op, gp;
+        if (Zp.handles(pp)) return null !== (op = null === (gp = Zp.placedBy) || void 0 === gp ? void 0 : gp.call(Zp, pp)) && void 0 !== op ? op : null
       }
       return null
     }
-    Px.URLConfig = {
-      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
-      wasmUASTCToASTC: null,
-      wasmUASTCToBC7: null,
-      wasmUASTCToRGBA_UNORM: null,
-      wasmUASTCToRGBA_SRGB: null,
-      wasmUASTCToR8_UNORM: null,
-      wasmUASTCToRG8_UNORM: null,
-      jsMSCTranscoder: null,
-      wasmMSCTranscoder: null,
-      wasmZSTDDecoder: null
-    }, Px.DefaultNumWorkers = Px.GetDefaultNumWorkers(), Px.DefaultDecoderOptions = new class {
+  },
+  44433: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Ap,
+      h: () => Vp,
+      l: () => dp
+    });
+    var Zp = gp(12357),
+      Tp = gp(12379),
+      zp = gp(12457),
+      Op = gp(44438),
+      Dp = gp(12451);
+    const ap = (0, Op.L)("pipe"),
+      Bp = (0, Op.L)("tank"),
+      Ip = (0, Op.L)("port"),
+      lp = "Reactor Port";
+
+    function bp(pp, op, gp) {
+      const Zp = new Set([zp.c, zp.b, lp, ...op, ...gp, ...pp ? [Op.j] : []]);
+      return {
+        makers: new Set(op),
+        roots: Zp
+      }
+    }
+    const jp = {
+        water: bp(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Op.c]),
+        cryo: bp(!1, [Op.c], [])
+      },
+      qp = new Set([...jp.water.roots, ...jp.cryo.roots]),
+      Cp = {
+        nx: [-1, 0, 0],
+        ny: [0, -1, 0],
+        nz: [0, 0, -1],
+        px: [1, 0, 0],
+        py: [0, 1, 0],
+        pz: [0, 0, 1]
+      },
+      ip = Tp.h.map((pp => Cp[pp])),
+      Up = ip.map((pp => {
+        let [op, gp, Zp] = pp;
+        return Op.w.findIndex((pp => {
+          let [Tp, zp, Op] = pp;
+          return Tp === op && zp === gp && Op === Zp
+        }))
+      }));
+
+    function rp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const gp = Zp.k[pp],
+        Tp = null === gp || void 0 === gp ? void 0 : gp.meta.rootName,
+        bp = jp[op];
+      if (!Tp || !bp.roots.has(Tp)) return null;
+      if ((0, zp.j)(Tp)) return (0, Op.J)(gp.name) === op ? ap : null;
+      if (Tp === Op.j) return Bp;
+      if (Tp === lp) return gp.name.endsWith("|Water") ? Ip : null;
+      const [qp, Cp] = Dp.g[(gp.meta.rot || 1) - 1];
+      return (0, Op.L)(bp.makers.has(Tp) ? "maker" : "user", [-qp, 0, -Cp])
+    }
+
+    function dp(pp, op, gp, Tp) {
+      let zp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+      const {
+        makers: Dp
+      } = jp[zp];
+      return ip.some(((Bp, Ip) => {
+        var lp, bp;
+        let [jp, qp, Cp] = Bp;
+        const ip = pp(op + jp, gp + qp, Tp + Cp),
+          dp = rp(ip, zp);
+        return null !== dp && Dp.has(null !== (lp = null === (bp = Zp.k[ip]) || void 0 === bp ? void 0 : bp.meta.rootName) && void 0 !== lp ? lp : "") && !(0, Op.N)(ap, dp, Up[Ip])
+      }))
+    }
+
+    function Vp(pp) {
+      const op = Zp.k[pp];
+      return op ? (0, Op.J)(op.name) : null
+    }
+    let vp = null;
+
+    function Sp(pp) {
+      if (!vp) {
+        vp = new Map;
+        for (const pp of ["water", "cryo"])
+          for (let op = 0; op < 64; op++)
+            for (const gp of [!1, !0]) vp.set((0, zp.l)(pp, op, gp), {
+              El: pp,
+              mask: op,
+              full: gp
+            })
+      }
+      return vp.get(pp)
+    }
+    const Rp = new Map(Array.from({
+      length: zp.f + 1
+    }, ((pp, op) => [(0, zp.p)(op), op])));
+
+    function Fp(pp, op, gp, Tp, zp, Op) {
+      return ip.some(((Dp, ap) => {
+        var Bp, Ip, lp;
+        let [bp, jp, qp] = Dp;
+        if (0 === (Op >> ap & 1)) return !1;
+        const Cp = null !== (Bp = null === (Ip = Zp.k[pp(op + bp, gp + jp, Tp + qp)]) || void 0 === Ip ? void 0 : Ip.name) && void 0 !== Bp ? Bp : "",
+          ip = Sp(Cp);
+        return ip ? ip.El === zp && ip.full : (null !== (lp = function(pp) {
+          var op;
+          return null !== (op = Rp.get(pp)) && void 0 !== op ? op : null
+        }(Cp)) && void 0 !== lp ? lp : 0) > 0
+      }))
+    }
+    class Ap {
       constructor() {
-        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+        this.reshapeOffsets = ip
       }
-      get isDirty() {
-        return this._isDirty
+      handles(pp) {
+        return null !== Vp(pp)
       }
-      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
-        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      affects(pp) {
+        var op, gp;
+        return qp.has(null !== (op = null === (gp = Zp.k[pp]) || void 0 === gp ? void 0 : gp.meta.rootName) && void 0 !== op ? op : "")
       }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(xx) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== xx && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = xx, this._isDirty = !0)
+      placedBy(pp) {
+        var op;
+        return (null === (op = Zp.k[pp]) || void 0 === op ? void 0 : op.meta.rootName) === zp.b ? zp.c : null
       }
-      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
-        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      shape(pp, op, gp, Tp, Dp, Bp) {
+        var Ip, lp, bp;
+        const jp = null !== (Ip = null === (lp = Zp.k[Dp]) || void 0 === lp ? void 0 : lp.name) && void 0 !== Ip ? Ip : "",
+          qp = Bp || jp !== zp.c ? null !== (bp = (0, Op.J)(jp)) && void 0 !== bp ? bp : "water" : function(pp, op, gp, Zp) {
+            return ip.some(((Tp, zp) => {
+              let [Dp, Bp, Ip] = Tp;
+              const lp = rp(pp(op + Dp, gp + Bp, Zp + Ip), "cryo");
+              return null !== lp && "port" !== lp.kind && (0, Op.N)(ap, lp, Up[zp])
+            })) ? "cryo" : "water"
+          }(pp, op, gp, Tp),
+          Cp = function(pp, op, gp, Zp) {
+            let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              zp = 0;
+            return ip.forEach(((Dp, Bp) => {
+              let [Ip, lp, bp] = Dp;
+              const jp = rp(pp(op + Ip, gp + lp, Zp + bp), Tp);
+              jp && (0, Op.N)(ap, jp, Up[Bp]) && (zp |= 1 << Bp)
+            })), zp
+          }(pp, op, gp, Tp, qp),
+          dp = Bp ? function(pp) {
+            var op;
+            return !0 === (null === (op = Sp(pp)) || void 0 === op ? void 0 : op.full)
+          }(jp) : Fp(pp, op, gp, Tp, qp, Cp);
+        return (0, Zp.m)((0, zp.l)(qp, Cp, dp))
       }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(xx) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== xx && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = xx, this._isDirty = !0)
-      }
-      get forceRGBA() {
-        return this._forceRGBA
-      }
-      set forceRGBA(xx) {
-        this._forceRGBA !== xx && (this._forceRGBA = xx, this._isDirty = !0)
-      }
-      get forceR8() {
-        return this._forceR8
-      }
-      set forceR8(xx) {
-        this._forceR8 !== xx && (this._forceR8 = xx, this._isDirty = !0)
-      }
-      get forceRG8() {
-        return this._forceRG8
-      }
-      set forceRG8(xx) {
-        this._forceRG8 !== xx && (this._forceRG8 = xx, this._isDirty = !0)
-      }
-      get bypassTranscoders() {
-        return this._bypassTranscoders
-      }
-      set bypassTranscoders(xx) {
-        this._bypassTranscoders !== xx && (this._bypassTranscoders = xx, this._isDirty = !0)
-      }
-      _getKTX2DecoderOptions() {
-        if (!this._isDirty) return this._ktx2DecoderOptions;
-        this._isDirty = !1;
-        const xx = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (xx.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (xx.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (xx.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (xx.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (xx.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (xx.transcodeFormatDecisionTree = {
-          UASTC: {
-            transcodeFormat: [fx.BC1_RGB, fx.BC3_RGBA],
-            yes: {
-              transcodeFormat: fx.RGBA32,
-              engineFormat: 32856,
-              roundToMultiple4: !1
-            }
-          }
-        }), this._ktx2DecoderOptions = xx, xx
-      }
-    };
-    class jx {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(xx, Ex, Hx, Kx) {
-        if (Array.isArray(xx)) return;
-        Ex._invertVScale = !Ex.invertY;
-        const vx = Ex.bS(),
-          Bx = new rx(xx, 6),
-          ox = Zx(Bx.glInternalFormat);
-        null !== ox ? (Ex.format = ox, Ex._useSRGBBuffer = vx._getUseSRGBBuffer(!0, !Ex.generateMipMaps), Ex._gammaSpace = !0) : Ex.format = Bx.glInternalFormat;
-        const fx = Bx.numberOfMipmapLevels > 1 && Ex.generateMipMaps;
-        vx._unpackFlipY(!0), Bx.uploadLevels(Ex, Ex.generateMipMaps), Ex.width = Bx.pixelWidth, Ex.height = Bx.pixelHeight, vx._setCubeMapTextureParams(Ex, fx, Bx.numberOfMipmapLevels - 1), Ex.isReady = !0, Ex.onLoadedObservable.notifyObservers(Ex), Ex.onLoadedObservable.clear(), Kx && Kx()
-      }
-      loadData(xx, Ex, Hx, vx) {
-        if (rx.IsValid(xx)) {
-          Ex._invertVScale = !Ex.invertY;
-          const Kx = new rx(xx, 1),
-            vx = Zx(Kx.glInternalFormat);
-          null !== vx ? (Ex.format = vx, Ex._useSRGBBuffer = Ex.bS()._getUseSRGBBuffer(!0, !Ex.generateMipMaps), Ex._gammaSpace = !0) : Ex.format = Kx.glInternalFormat, Hx(Kx.pixelWidth, Kx.pixelHeight, Ex.generateMipMaps, !0, (() => {
-            Kx.uploadLevels(Ex, Ex.generateMipMaps)
-          }), Kx.isInvalid)
-        } else if (Px.IsValid(xx)) {
-          new Px(Ex.bS())._uploadAsync(xx, Ex, vx).then((() => {
-            Hx(Ex.width, Ex.height, Ex.generateMipMaps, !0, (() => {}), !1)
-          }), (xx => {
-            Kx.d.Warn(`Failed to load KTX2 texture data: ${xx.message}`), Hx(0, 0, !1, !1, (() => {}), !0)
-          }))
-        } else Kx.d.Error("texture missing KTX identifier"), Hx(0, 0, !1, !1, (() => {}), !0)
-      }
+    }
+  },
+  44184: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Zp,
+      g: () => zp
+    });
+    const Zp = ["Chest", "Loot Chest", "Moonstone Chest"],
+      Tp = [{
+        name: "Workbench",
+        exactMatch: !0
+      }, {
+        name: "Furnace",
+        exactMatch: !0
+      }, {
+        name: "Artisan Bench",
+        exactMatch: !0
+      }, {
+        name: "Potion Table",
+        exactMatch: !0
+      }, {
+        name: "Salvaging Table",
+        exactMatch: !0
+      }, {
+        name: "Enchanting Table",
+        exactMatch: !1
+      }];
+
+    function zp(pp) {
+      return Tp.find((op => op.exactMatch ? pp === op.name : pp.includes(op.name)))
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

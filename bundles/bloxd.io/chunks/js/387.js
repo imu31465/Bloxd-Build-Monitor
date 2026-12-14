@@ -1,9 +1,105 @@
 export const id = 387;
 export const ids = [387];
 export const modules = {
-  64995: xx => {
-    xx.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAEOSURBVHic7dpBDsFAFMbxjnQjqUTcxgHs7DmCvQv0ArbO4AB2DuA2ItHEklXFotR4U9/U/H/LZjrz8nmhXuoyo8NufbPcfzpfTecvVltnuX9gOv0P5KE2KoqR1/qquoQ62oQOCL1h2yfr2yldS74DCEBdgBoBqAtQIwB1AWrBnwNi+51vQweE2iiWZ3tfyXeAs/6f77vkOyC3TmT6LvkO8J6nHfdlp98Z03lpmvH5Sr4DCEBdgBoBqAtQIwB1AWoEoC5AjQDUBag95gHPs7x6utN0rRbL+tlyw/sBFo3zgE+vxbreBx0wGQ+z7MU8/92MP7b130q+AwhAXYAaAagLUCMAdQEAAAAAAAAA8Et35R5Q3XjmR/0AAAAASUVORK5CYII=","alphaCutoff":0.05,"vertices":[0.5,0.47932,0.8655,0.875,0.31076,0.4063,0.5,0.8922,0.4905,0.875,0.72364,0.0313,0.5,0.1422,-0.053,0.125,0.31076,0.4063,0.5,0.55509,-0.428,0.125,0.72364,0.0313,0.5,0.1422,-0.053,0.875,0.31076,0.4063,0.125,0.31076,0.4063,0.5,0.47932,0.8655,0.125,0.72364,0.0313,0.5,0.8922,0.4905,0.5,0.55509,-0.428,0.875,0.72364,0.0313,0.125,0.31076,0.4063,0.5,0.47932,0.8655,0.125,0.72364,0.0313,0.5,0.8922,0.4905,0.875,0.31076,0.4063,0.5,0.1422,-0.053,0.875,0.72364,0.0313,0.5,0.55509,-0.428,0.5,0.46669,1.0811,1,0.24195,0.4688,0.5,0.60432,0.9561,1,0.37958,0.3438,0.5,0.0172,-0.1436,0,0.24195,0.4688,0.5,0.15483,-0.2686,0,0.37958,0.3438,0.5,0.0172,-0.1436,1,0.24195,0.4688,0,0.24195,0.4688,0.5,0.46669,1.0811,0,0.37958,0.3438,0.5,0.60432,0.9561,0.5,0.15483,-0.2686,1,0.37958,0.3438,0,0.24195,0.4688,0.5,0.46669,1.0811,0,0.37958,0.3438,0.5,0.60432,0.9561,1,0.24195,0.4688,0.5,0.0172,-0.1436,1,0.37958,0.3438,0.5,0.15483,-0.2686,0.5,0.84517,0.7374,1,0.62042,0.125,0.5,0.9828,0.6124,1,0.75805,0,0.5,0.39568,-0.4874,0,0.62042,0.125,0.5,0.53331,-0.6124,0,0.75805,0,0.5,0.39568,-0.4874,1,0.62042,0.125,0,0.62042,0.125,0.5,0.84517,0.7374,0,0.75805,0,0.5,0.9828,0.6124,0.5,0.53331,-0.6124,1,0.75805,0,0,0.62042,0.125,0.5,0.84517,0.7374,0,0.75805,0,0.5,0.9828,0.6124,1,0.62042,0.125,0.5,0.39568,-0.4874,1,0.75805,0,0.5,0.53331,-0.6124],"uvs":[0.000244,0.500244,0.187256,0.500244,0.000244,0.687256,0.187256,0.687256,0.375244,0.500244,0.562256,0.500244,0.375244,0.687256,0.562256,0.687256,0.374756,0.499756,0.187744,0.499756,0.374756,0.312744,0.187744,0.312744,0.562256,0.312744,0.375244,0.312744,0.562256,0.499756,0.375244,0.499756,0.562744,0.500244,0.749756,0.500244,0.562744,0.687256,0.749756,0.687256,0.187744,0.500244,0.374756,0.500244,0.187744,0.687256,0.374756,0.687256,0.000244,0.250244,0.249756,0.250244,0.000244,0.312256,0.249756,0.312256,0.500244,0.250244,0.749756,0.250244,0.500244,0.312256,0.749756,0.312256,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.312256,0.999756,0.312256,0.250244,0.250244,0.499756,0.250244,0.250244,0.312256,0.499756,0.312256,0.000244,0.250244,0.249756,0.250244,0.000244,0.312256,0.249756,0.312256,0.500244,0.250244,0.749756,0.250244,0.500244,0.312256,0.749756,0.312256,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.312256,0.999756,0.312256,0.250244,0.250244,0.499756,0.250244,0.250244,0.312256,0.499756,0.312256],"indices":[0,2,1,2,3,1,8,10,9,10,11,9,16,18,17,18,19,17,24,26,25,26,27,25,32,34,33,34,35,33,40,42,41,42,43,41,48,50,49,50,51,49,56,58,57,58,59,57,64,66,65,66,67,65],"shades":[0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85]}')
+  55451: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "clipPlaneVertex",
+      zp = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55426: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "clipPlaneVertexDeclaration",
+      zp = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55456: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "fogVertex",
+      zp = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55434: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "fogVertexDeclaration",
+      zp = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55436: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "logDepthDeclaration",
+      zp = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55466: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "logDepthVertex",
+      zp = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  67817: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      skyVertexShaderWGSL: () => jp
+    });
+    var Zp = gp(42170),
+      Tp = gp(55436),
+      zp = gp(55426),
+      Op = gp(55434),
+      Dp = gp(55451),
+      ap = gp(55466),
+      Bp = gp(55456);
+    const Ip = "skyVertexShader",
+      lp = "attribute position: vec3f;\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\nuniform world: mat4x4f;uniform view: mat4x4f;uniform viewProjection: mat4x4f;\n#ifdef POINTSIZE\nuniform pointSize: f32;\n#endif\nvarying vPositionW: vec3f;\n#ifdef VERTEXCOLOR\nvarying vColor: vec4f;\n#endif\n#include<logDepthDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.position=uniforms.viewProjection*uniforms.world* vec4f(vertexInputs.position,1.0);var worldPos: vec4f=uniforms.world* vec4f(vertexInputs.position,1.0);vertexOutputs.vPositionW= worldPos.xyz;\n#include<clipPlaneVertex>\n#include<logDepthVertex>\n#include<fogVertex>\n#ifdef VERTEXCOLOR\nvertexOutputs.vColor=vertexInputs.color;\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    Zp.d.ShadersStoreWGSL[Ip] || (Zp.d.ShadersStoreWGSL[Ip] = lp);
+    const bp = [Tp.d, zp.e, Op.c, Dp.e, ap.c, Bp.b];
+    for (const qp of bp) Zp.d.IncludesShadersStoreWGSL[qp.name] || (Zp.d.IncludesShadersStoreWGSL[qp.name] = qp.shader);
+    const jp = {
+      name: Ip,
+      shader: lp
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

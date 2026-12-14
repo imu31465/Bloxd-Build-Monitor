@@ -1,163 +1,163 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  54408: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      startPlayerCountDebug: () => ox
+  55579: (pp, op, gp) => {
+    gp.d(op, {
+      startPlayerCountDebug: () => Dp
     });
-    var Kx = Hx(42407),
-      rx = Hx(2888);
-    let vx = 0,
-      Bx = !1;
+    var Zp = gp(43219),
+      Tp = gp(1735);
+    let zp = 0,
+      Op = !1;
 
-    function ox() {
-      Bx || (Bx = !0, (0, Kx.d)((xx => {
-        "reset" !== xx.kind || xx.resume || (vx = 0), fx()
-      })), fx())
+    function Dp() {
+      Op || (Op = !0, (0, Zp.d)((pp => {
+        "reset" !== pp.kind || pp.resume || (zp = 0), ap()
+      })), ap())
     }
 
-    function fx() {
-      const xx = Kx.f.ids().length;
-      0 !== xx && xx !== vx && (vx = xx, (0, rx.m)("playercount", `players ${xx}`))
+    function ap() {
+      const pp = Zp.h.ids().length;
+      0 !== pp && pp !== zp && (zp = pp, (0, Tp.l)("playercount", `players ${pp}`))
     }
   },
-  42407: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => hx,
-      f: () => fx,
-      g: () => Tx
+  43219: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => bp,
+      h: () => ap,
+      k: () => Ip
     });
-    var Kx = Hx(2440),
-      rx = Hx(1518),
-      vx = Hx(42100),
-      Bx = Hx(42103),
-      ox = Hx(42115);
-    const fx = new class {
+    var Zp = gp(2616),
+      Tp = gp(1670),
+      zp = gp(42912),
+      Op = gp(42921),
+      Dp = gp(42936);
+    const ap = new class {
       constructor() {
         this.members = new Map
       }
-      apply(xx) {
-        const Ex = {
+      apply(pp) {
+        const op = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Kx of xx.HH) {
-          let xx = this.members.get(Kx.KH);
-          if (xx || (xx = {
+        for (const Zp of pp.Vp) {
+          let pp = this.members.get(Zp.vp);
+          if (pp || (pp = {
               name: null,
               settings: {}
-            }, this.members.set(Kx.KH, xx), Ex.added.push(Kx.KH)), null !== Kx.rH && (xx.name = Kx.rH), null !== Kx.vH || Kx.BH.length > 0) {
-            const Hx = null === Kx.vH ? {} : JSON.parse(Kx.vH);
-            Object.assign(xx.settings, Hx);
-            for (const Ex of Kx.BH) delete xx.settings[Ex], Hx[Ex] = void 0;
-            Ex.settingChanges.push({
-              playerId: Kx.KH,
-              settings: Hx
+            }, this.members.set(Zp.vp, pp), op.added.push(Zp.vp)), null !== Zp.Sp && (pp.name = Zp.Sp), null !== Zp.Rp || Zp.Fp.length > 0) {
+            const gp = null === Zp.Rp ? {} : JSON.parse(Zp.Rp);
+            Object.assign(pp.settings, gp);
+            for (const op of Zp.Fp) delete pp.settings[op], gp[op] = void 0;
+            op.settingChanges.push({
+              playerId: Zp.vp,
+              settings: gp
             })
           }
         }
-        for (const Kx of xx.oH) {
-          const xx = this.members.get(Kx);
-          var Hx;
-          if (xx) this.members.delete(Kx), Ex.removed.push({
-            playerId: Kx,
-            name: null !== (Hx = xx.name) && void 0 !== Hx ? Hx : void 0
+        for (const Zp of pp.Ap) {
+          const pp = this.members.get(Zp);
+          var gp;
+          if (pp) this.members.delete(Zp), op.removed.push({
+            playerId: Zp,
+            name: null !== (gp = pp.name) && void 0 !== gp ? gp : void 0
           })
         }
-        return Ex
+        return op
       }
-      has(xx) {
-        return this.members.has(xx)
+      has(pp) {
+        return this.members.has(pp)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(xx) {
-        var Ex, Hx;
-        return null !== (Ex = null === (Hx = this.members.get(xx)) || void 0 === Hx ? void 0 : Hx.name) && void 0 !== Ex ? Ex : void 0
+      getName(pp) {
+        var op, gp;
+        return null !== (op = null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : void 0
       }
-      getSettings(xx) {
-        var Ex;
-        return null === (Ex = this.members.get(xx)) || void 0 === Ex ? void 0 : Ex.settings
+      getSettings(pp) {
+        var op;
+        return null === (op = this.members.get(pp)) || void 0 === op ? void 0 : op.settings
       }
-      getSetting(xx, Ex) {
-        var Hx;
-        return null === (Hx = this.members.get(xx)) || void 0 === Hx ? void 0 : Hx.settings[Ex]
+      getSetting(pp, op) {
+        var gp;
+        return null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.settings[op]
       }
       clear() {
         this.members.clear()
       }
     };
-    let cx = {};
+    let Bp = {};
 
-    function Tx(xx) {
-      return cx[xx]
+    function Ip(pp) {
+      return Bp[pp]
     }
-    const px = new rx.e;
+    const lp = new Tp.b;
 
-    function hx(xx) {
-      return px.add(xx)
+    function bp(pp) {
+      return lp.add(pp)
     }
 
-    function Px(xx) {
-      px.callEach(xx, "a roster listener")
-    }(0, ox.g)(vx._, (xx => {
-      const Ex = (0, Bx.f)(vx._, xx);
-      if (void 0 === Ex) return;
-      const Hx = Ex.HH.some((xx => {
+    function jp(pp) {
+      lp.callEach(pp, "a roster listener")
+    }(0, Dp.l)(zp.V, (pp => {
+      const op = (0, Op.f)(zp.V, pp);
+      if (void 0 === op) return;
+      const gp = op.Vp.some((pp => {
           let {
-            KH: Ex,
-            rH: Hx
-          } = xx;
-          return null !== Hx && fx.has(Ex) && fx.getName(Ex) !== Hx
+            vp: op,
+            Sp: gp
+          } = pp;
+          return null !== gp && ap.has(op) && ap.getName(op) !== gp
         })),
         {
-          added: rx,
-          removed: ox,
-          settingChanges: cx
-        } = fx.apply(Ex),
-        Tx = new Set;
-      for (const Kx of cx)
-        for (const xx in Kx.settings) Tx.add(xx);
-      const px = Hx || rx.length > 0 || ox.length > 0;
-      (px || Tx.has("hideNameSeed")) && function() {
-        const xx = new Map;
-        for (const Ex of fx.ids()) {
-          const Hx = fx.getName(Ex),
-            Kx = fx.getSetting(Ex, "hideNameSeed");
-          void 0 !== Hx && void 0 !== Kx && null !== Kx && xx.set(Hx, Kx)
+          added: Tp,
+          removed: Dp,
+          settingChanges: Bp
+        } = ap.apply(op),
+        Ip = new Set;
+      for (const Zp of Bp)
+        for (const pp in Zp.settings) Ip.add(pp);
+      const lp = gp || Tp.length > 0 || Dp.length > 0;
+      (lp || Ip.has("hideNameSeed")) && function() {
+        const pp = new Map;
+        for (const op of ap.ids()) {
+          const gp = ap.getName(op),
+            Zp = ap.getSetting(op, "hideNameSeed");
+          void 0 !== gp && void 0 !== Zp && null !== Zp && pp.set(gp, Zp)
         }
-        Kx.c.replaceAll(xx)
-      }(), Px({
+        Zp.b.replaceAll(pp)
+      }(), jp({
         kind: "roster",
-        members: px,
-        settings: Tx
+        members: lp,
+        settings: Ip
       })
-    })), (0, ox.g)(vx.N, (xx => {
-      const Ex = (0, Bx.f)(vx.N, xx);
-      if (void 0 !== Ex) {
+    })), (0, Dp.l)(zp.L, (pp => {
+      const op = (0, Op.f)(zp.L, pp);
+      if (void 0 !== op) {
         for (const {
-            QH: xx,
-            nH: Hx,
-            wH: Kx
+            lZ: pp,
+            bZ: gp,
+            jZ: Zp
           }
-          of Ex) cx[xx] = {
-          ...cx[xx],
-          [Hx]: Kx
+          of op) Bp[pp] = {
+          ...Bp[pp],
+          [gp]: Zp
         };
-        Px({
+        jp({
           kind: "cosmetics",
-          updates: Ex
+          updates: op
         })
       }
-    })), (0, ox.d)((() => {
-      fx.clear(), cx = {}, Kx.c.clear(), Px({
+    })), (0, Dp.f)((() => {
+      ap.clear(), Bp = {}, Zp.b.clear(), jp({
         kind: "reset",
         resume: !1
       })
-    })), (0, ox.f)((() => {
-      fx.clear(), Px({
+    })), (0, Dp.h)((() => {
+      ap.clear(), jp({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

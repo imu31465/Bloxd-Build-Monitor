@@ -1,115 +1,115 @@
 export const id = 59;
-export const ids = [59, 273];
+export const ids = [59, 286];
 export const modules = {
-  37712: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => jx,
-      d: () => Zx,
-      g: () => Sx,
-      j: () => Bx,
-      l: () => ox,
-      m: () => vx,
-      o: () => Yx,
-      q: () => hx,
-      s: () => Px,
-      u: () => fx,
-      v: () => px
+  38635: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Cp,
+      f: () => qp,
+      i: () => Up,
+      k: () => Op,
+      o: () => Dp,
+      q: () => zp,
+      u: () => ip,
+      x: () => bp,
+      A: () => jp,
+      E: () => ap,
+      I: () => lp
     });
-    const Kx = 1179937895,
-      rx = 1313821514;
-    class vx extends Error {
-      constructor(xx) {
-        super(`GLB refused: it ${xx}`), this.reason = xx, this.name = "GlbRefused"
+    const Zp = 1179937895,
+      Tp = 1313821514;
+    class zp extends Error {
+      constructor(pp) {
+        super(`GLB refused: it ${pp}`), this.reason = pp, this.name = "GlbRefused"
       }
     }
-    class Bx extends Error {
-      constructor(xx) {
-        super(xx), this.name = "GlbError"
+    class Op extends Error {
+      constructor(pp) {
+        super(pp), this.name = "GlbError"
       }
     }
-    class ox extends Bx {
-      constructor(xx, Ex, Hx) {
-        super(`fetching ${xx} failed: ${0===Ex?Hx:`${Ex} ${Hx}`}`), this.status = Ex
+    class Dp extends Op {
+      constructor(pp, op, gp) {
+        super(`fetching ${pp} failed: ${0===op?gp:`${op} ${gp}`}`), this.status = op
       }
     }
 
-    function fx(xx) {
-      return Reflect.get(xx, "scene")
+    function ap(pp) {
+      return Reflect.get(pp, "scene")
     }
-    const cx = 5130562,
-      Tx = "is not a binary glTF 2.0 file";
+    const Bp = 5130562,
+      Ip = "is not a binary glTF 2.0 file";
 
-    function px(xx) {
-      var Ex;
-      const Hx = xx instanceof Uint8Array ? xx : new Uint8Array(xx),
-        Bx = function(xx) {
-          const Ex = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
-          if (xx.byteLength < 20 || Ex.getUint32(0, !0) !== Kx || 2 !== Ex.getUint32(4, !0)) return null;
-          const Hx = Math.min(Ex.getUint32(8, !0), xx.byteLength),
-            vx = Ex.getUint32(12, !0);
-          if (Ex.getUint32(16, !0) !== rx || 20 + vx > Hx) return null;
-          let Bx;
+    function lp(pp) {
+      var op;
+      const gp = pp instanceof Uint8Array ? pp : new Uint8Array(pp),
+        Op = function(pp) {
+          const op = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
+          if (pp.byteLength < 20 || op.getUint32(0, !0) !== Zp || 2 !== op.getUint32(4, !0)) return null;
+          const gp = Math.min(op.getUint32(8, !0), pp.byteLength),
+            zp = op.getUint32(12, !0);
+          if (op.getUint32(16, !0) !== Tp || 20 + zp > gp) return null;
+          let Op;
           try {
-            Bx = JSON.parse((new TextDecoder).decode(xx.subarray(20, 20 + vx)))
+            Op = JSON.parse((new TextDecoder).decode(pp.subarray(20, 20 + zp)))
           } catch {
             return null
           }
-          return "object" === typeof Bx && null !== Bx ? {
-            json: Bx,
-            jsonEnd: 20 + vx,
-            length: Hx
+          return "object" === typeof Op && null !== Op ? {
+            json: Op,
+            jsonEnd: 20 + zp,
+            length: gp
           } : null
-        }(Hx);
-      if (null === Bx) throw new vx(Tx);
-      const ox = Bx.json,
+        }(gp);
+      if (null === Op) throw new zp(Ip);
+      const Dp = Op.json,
         {
-          jsonEnd: fx,
-          length: px
-        } = Bx,
-        hx = new DataView(Hx.buffer, Hx.byteOffset, Hx.byteLength);
-      let Px = -1,
-        Zx = 0;
-      for (let Kx = fx; Kx < px;) {
-        if (Kx + 8 > px) throw new vx(Tx);
-        const xx = hx.getUint32(Kx, !0),
-          Ex = hx.getUint32(Kx + 4, !0);
-        if (Kx + 8 + xx > px || Ex === rx || Ex === cx && -1 !== Px) throw new vx(Tx);
-        Ex === cx && (Px = Kx + 8, Zx = xx), Kx += 8 + xx
+          jsonEnd: ap,
+          length: lp
+        } = Op,
+        bp = new DataView(gp.buffer, gp.byteOffset, gp.byteLength);
+      let jp = -1,
+        qp = 0;
+      for (let Zp = ap; Zp < lp;) {
+        if (Zp + 8 > lp) throw new zp(Ip);
+        const pp = bp.getUint32(Zp, !0),
+          op = bp.getUint32(Zp + 4, !0);
+        if (Zp + 8 + pp > lp || op === Tp || op === Bp && -1 !== jp) throw new zp(Ip);
+        op === Bp && (jp = Zp + 8, qp = pp), Zp += 8 + pp
       }
-      let jx = null;
-      const Yx = null === (Ex = ox.buffers) || void 0 === Ex ? void 0 : Ex[0];
-      if (-1 !== Px && Yx && void 0 === Yx.uri) {
-        if (!(Yx.byteLength >= 0) || Yx.byteLength > Zx) throw new vx(Tx);
-        jx = new Uint8Array(Hx.buffer, Hx.byteOffset + Px, Yx.byteLength)
+      let Cp = null;
+      const ip = null === (op = Dp.buffers) || void 0 === op ? void 0 : op[0];
+      if (-1 !== jp && ip && void 0 === ip.uri) {
+        if (!(ip.byteLength >= 0) || ip.byteLength > qp) throw new zp(Ip);
+        Cp = new Uint8Array(gp.buffer, gp.byteOffset + jp, ip.byteLength)
       }
       return {
-        json: ox,
-        bin: jx,
-        fileBytes: Hx.byteLength
+        json: Dp,
+        bin: Cp,
+        fileBytes: gp.byteLength
       }
     }
 
-    function hx(xx) {
-      const Ex = xx.slice(xx.indexOf(",") + 1),
-        Hx = Uint8Array.fromBase64;
-      if (Hx) return Hx(Ex).buffer;
-      const Kx = atob(Ex),
-        rx = new Uint8Array(Kx.length);
-      for (let vx = 0; vx < Kx.length; vx++) rx[vx] = Kx.charCodeAt(vx);
-      return rx.buffer
+    function bp(pp) {
+      const op = pp.slice(pp.indexOf(",") + 1),
+        gp = Uint8Array.fromBase64;
+      if (gp) return gp(op).buffer;
+      const Zp = atob(op),
+        Tp = new Uint8Array(Zp.length);
+      for (let zp = 0; zp < Zp.length; zp++) Tp[zp] = Zp.charCodeAt(zp);
+      return Tp.buffer
     }
-    async function Px(xx) {
-      if (xx.startsWith("data:")) return hx(xx);
-      const Ex = await fetch(xx);
-      if (!Ex.ok) throw new ox(xx, Ex.status, Ex.statusText);
+    async function jp(pp) {
+      if (pp.startsWith("data:")) return bp(pp);
+      const op = await fetch(pp);
+      if (!op.ok) throw new Dp(pp, op.status, op.statusText);
       try {
-        return await Ex.arrayBuffer()
-      } catch (Hx) {
-        if (Hx instanceof TypeError) throw new ox(xx, 0, `its download was cut off: ${Hx.message}`);
-        throw Hx
+        return await op.arrayBuffer()
+      } catch (gp) {
+        if (gp instanceof TypeError) throw new Dp(pp, 0, `its download was cut off: ${gp.message}`);
+        throw gp
       }
     }
-    const Zx = {
+    const qp = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      jx = {
+      Cp = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      Yx = {
+      ip = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      Sx = [
+      Up = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37702: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      packDisplayName: () => jx,
-      packModelMessage: () => Yx,
-      packModelSummary: () => dx,
-      refusedPackModels: () => Sx
+  38626: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      packDisplayName: () => Cp,
+      packModelMessage: () => ip,
+      packModelSummary: () => rp,
+      refusedPackModels: () => Up
     });
-    var Kx = Hx(37709),
-      rx = Hx(37712);
-    const vx = "DRACO",
-      Bx = 0,
-      ox = 1,
-      fx = 0,
-      cx = 1,
-      Tx = 32768;
+    var Zp = gp(38631),
+      Tp = gp(38635);
+    const zp = "DRACO",
+      Op = 0,
+      Dp = 1,
+      ap = 0,
+      Bp = 1,
+      Ip = 32768;
 
-    function px(xx) {
-      const Ex = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
-      let Hx = 0;
-      const Kx = () => {
-          if (Hx >= xx.byteLength) throw new RangeError("past the stream");
-          return xx[Hx++]
+    function lp(pp) {
+      const op = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
+      let gp = 0;
+      const Zp = () => {
+          if (gp >= pp.byteLength) throw new RangeError("past the stream");
+          return pp[gp++]
         },
-        rx = () => {
-          if (Hx + 4 > xx.byteLength) throw new RangeError("past the stream");
-          const Kx = Ex.getUint32(Hx, !0);
-          return Hx += 4, Kx
+        Tp = () => {
+          if (gp + 4 > pp.byteLength) throw new RangeError("past the stream");
+          const Zp = op.getUint32(gp, !0);
+          return gp += 4, Zp
         },
-        px = () => {
-          let xx = 0;
-          for (let Ex = 0; Ex < 35; Ex += 7) {
-            const Hx = Kx();
-            if (xx += (127 & Hx) * 2 ** Ex, 0 === (128 & Hx)) return xx
+        lp = () => {
+          let pp = 0;
+          for (let op = 0; op < 35; op += 7) {
+            const gp = Zp();
+            if (pp += (127 & gp) * 2 ** op, 0 === (128 & gp)) return pp
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let xx = 0; xx < vx.length; xx++)
-          if (Kx() !== vx.charCodeAt(xx)) return null;
-        const Ex = Kx(),
-          hx = Kx(),
-          Px = Kx(),
-          Zx = Kx(),
-          jx = Kx() | Kx() << 8;
-        if (2 !== Ex) return null;
-        0 !== (jx & Tx) && function(xx, Ex, Hx) {
-          const Kx = () => {
-              Ex(Hx())
+        for (let pp = 0; pp < zp.length; pp++)
+          if (Zp() !== zp.charCodeAt(pp)) return null;
+        const op = Zp(),
+          bp = Zp(),
+          jp = Zp(),
+          qp = Zp(),
+          Cp = Zp() | Zp() << 8;
+        if (2 !== op) return null;
+        0 !== (Cp & Ip) && function(pp, op, gp) {
+          const Zp = () => {
+              op(gp())
             },
-            rx = () => {
-              let Hx = 1,
-                rx = !0;
-              for (; Hx > 0;) {
-                Hx--, rx || Kx(), rx = !1;
-                const vx = xx();
-                for (let Hx = 0; Hx < vx; Hx++) Kx(), Ex(xx());
-                Hx += xx()
+            Tp = () => {
+              let gp = 1,
+                Tp = !0;
+              for (; gp > 0;) {
+                gp--, Tp || Zp(), Tp = !1;
+                const zp = pp();
+                for (let gp = 0; gp < zp; gp++) Zp(), op(pp());
+                gp += pp()
               }
             },
-            vx = xx();
-          for (let Bx = 0; Bx < vx; Bx++) xx(), rx();
-          rx()
-        }(px, (Ex => {
-          if (Hx + Ex > xx.byteLength) throw new RangeError("past the stream");
-          Hx += Ex
-        }), Kx);
-        const Yx = hx < 2 ? rx : px;
-        if (Px === Bx) return {
+            zp = pp();
+          for (let Op = 0; Op < zp; Op++) pp(), Tp();
+          Tp()
+        }(lp, (op => {
+          if (gp + op > pp.byteLength) throw new RangeError("past the stream");
+          gp += op
+        }), Zp);
+        const ip = bp < 2 ? Tp : lp;
+        if (jp === Op) return {
           faces: 0,
-          vertices: rx(),
-          minor: hx
+          vertices: Tp(),
+          minor: bp
         };
-        if (Px !== ox) return null;
-        if (Zx === fx) {
+        if (jp !== Dp) return null;
+        if (qp === ap) {
           return {
-            faces: Yx(),
-            vertices: Yx(),
-            minor: hx
+            faces: ip(),
+            vertices: ip(),
+            minor: bp
           }
         }
-        if (Zx !== cx) return null;
-        Kx(), hx < 2 && px();
-        const Sx = px();
+        if (qp !== Bp) return null;
+        Zp(), bp < 2 && lp();
+        const Up = lp();
         return {
-          faces: px(),
-          vertices: Sx,
-          minor: hx
+          faces: lp(),
+          vertices: Up,
+          minor: bp
         }
       } catch {
         return null
       }
     }
 
-    function hx(xx, Ex, Hx) {
-      var Kx, rx;
-      if (null === (Kx = null === (rx = xx.extensionsUsed) || void 0 === rx ? void 0 : rx.includes("KHR_draco_mesh_compression")) || void 0 === Kx || !Kx) return null;
-      for (const jx of null !== (vx = xx.meshes) && void 0 !== vx ? vx : []) {
-        var vx;
-        for (const Kx of jx.primitives) {
-          var Bx, ox, fx, cx, Tx, hx;
-          const rx = null === (Bx = Kx.extensions) || void 0 === Bx ? void 0 : Bx.KHR_draco_mesh_compression;
-          if ("object" !== typeof rx || null === rx) continue;
-          const vx = null === (ox = xx.bufferViews) || void 0 === ox ? void 0 : ox[rx.bufferView];
-          if (null === Ex || void 0 === vx) return Px;
-          const jx = null !== (fx = vx.byteOffset) && void 0 !== fx ? fx : 0,
-            Yx = px(Ex.subarray(jx, jx + vx.byteLength));
-          if (null === Yx && !Hx) continue;
-          const Sx = null !== (cx = xx.accessors) && void 0 !== cx ? cx : [],
-            dx = null === (Tx = Sx[Kx.attributes.POSITION]) || void 0 === Tx ? void 0 : Tx.count,
-            Gx = void 0 === Kx.indices ? 0 : null === (hx = Sx[Kx.indices]) || void 0 === hx ? void 0 : hx.count;
-          if (null === Yx || void 0 === dx || void 0 === Gx || 3 * Yx.faces !== Gx || Yx.vertices > dx) return Px;
-          if (Hx && Yx.minor < 2) return Zx
+    function bp(pp, op, gp) {
+      var Zp, Tp;
+      if (null === (Zp = null === (Tp = pp.extensionsUsed) || void 0 === Tp ? void 0 : Tp.includes("KHR_draco_mesh_compression")) || void 0 === Zp || !Zp) return null;
+      for (const Cp of null !== (zp = pp.meshes) && void 0 !== zp ? zp : []) {
+        var zp;
+        for (const Zp of Cp.primitives) {
+          var Op, Dp, ap, Bp, Ip, bp;
+          const Tp = null === (Op = Zp.extensions) || void 0 === Op ? void 0 : Op.KHR_draco_mesh_compression;
+          if ("object" !== typeof Tp || null === Tp) continue;
+          const zp = null === (Dp = pp.bufferViews) || void 0 === Dp ? void 0 : Dp[Tp.bufferView];
+          if (null === op || void 0 === zp) return jp;
+          const Cp = null !== (ap = zp.byteOffset) && void 0 !== ap ? ap : 0,
+            ip = lp(op.subarray(Cp, Cp + zp.byteLength));
+          if (null === ip && !gp) continue;
+          const Up = null !== (Bp = pp.accessors) && void 0 !== Bp ? Bp : [],
+            rp = null === (Ip = Up[Zp.attributes.POSITION]) || void 0 === Ip ? void 0 : Ip.count,
+            dp = void 0 === Zp.indices ? 0 : null === (bp = Up[Zp.indices]) || void 0 === bp ? void 0 : bp.count;
+          if (null === ip || void 0 === rp || void 0 === dp || 3 * ip.faces !== dp || ip.vertices > rp) return jp;
+          if (gp && ip.minor < 2) return qp
         }
       }
       return null
     }
-    const Px = "has a Draco stream whose counts don't match its accessors",
-      Zx = "has a Draco stream too old to decode: export it again";
+    const jp = "has a Draco stream whose counts don't match its accessors",
+      qp = "has a Draco stream too old to decode: export it again";
 
-    function jx(xx) {
-      var Ex;
-      return null !== (Ex = xx.name) && void 0 !== Ex ? Ex : xx.fromFolderName || xx.id
+    function Cp(pp) {
+      var op;
+      return null !== (op = pp.name) && void 0 !== op ? op : pp.fromFolderName || pp.id
     }
 
-    function Yx(xx, Ex, Hx) {
-      return `Texture pack "${xx}": model "${Ex}" was not loaded because it ${Hx}. The default model is used instead.`
+    function ip(pp, op, gp) {
+      return `Texture pack "${pp}": model "${op}" was not loaded because it ${gp}. The default model is used instead.`
     }
 
-    function Sx(xx, Ex, Hx) {
+    function Up(pp, op, gp) {
       let {
-        strictDraco: vx = !1
+        strictDraco: zp = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Bx = {};
-      for (const [ox, fx] of Object.entries(Ex)) {
-        let Ex;
-        if (fx.startsWith("data:")) try {
-          const xx = new Uint8Array((0, rx.q)(fx));
-          if (Ex = (0, Kx.d)(xx), null === Ex) {
+      const Op = {};
+      for (const [Dp, ap] of Object.entries(op)) {
+        let op;
+        if (ap.startsWith("data:")) try {
+          const pp = new Uint8Array((0, Tp.x)(ap));
+          if (op = (0, Zp.d)(pp), null === op) {
             const {
-              json: Hx,
-              bin: Kx
-            } = (0, rx.v)(xx);
-            Ex = hx(Hx, Kx, vx)
+              json: gp,
+              bin: Zp
+            } = (0, Tp.I)(pp);
+            op = bp(gp, Zp, zp)
           }
         } catch {
-          Ex = "is not a binary glTF 2.0 file"
-        } else Ex = "loads data from outside the file";
-        Ex && (Bx[ox] = Ex, Hx && console.warn(Yx(xx, ox, Ex)))
+          op = "is not a binary glTF 2.0 file"
+        } else op = "loads data from outside the file";
+        op && (Op[Dp] = op, gp && console.warn(ip(pp, Dp, op)))
       }
-      return Bx
+      return Op
     }
 
-    function dx(xx, Ex) {
-      const Hx = Object.keys(Ex);
-      if (0 === Hx.length) return null;
-      if (1 === Hx.length) return Yx(xx, Hx[0], Ex[Hx[0]]);
-      const Kx = Hx.map((xx => `"${xx}" ${Ex[xx]}`)).join("; ");
-      return `Texture pack "${xx}": ${Hx.length} models were not loaded (${Kx}). The default models are used instead.`
+    function rp(pp, op) {
+      const gp = Object.keys(op);
+      if (0 === gp.length) return null;
+      if (1 === gp.length) return ip(pp, gp[0], op[gp[0]]);
+      const Zp = gp.map((pp => `"${pp}" ${op[pp]}`)).join("; ");
+      return `Texture pack "${pp}": ${gp.length} models were not loaded (${Zp}). The default models are used instead.`
     }
   },
-  64974: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      packAssets: () => Sx
+  66146: (pp, op, gp) => {
+    gp.d(op, {
+      packAssets: () => Up
     });
-    var Kx = Hx(2801),
-      rx = Hx(2786),
-      vx = Hx(37702),
-      Bx = Hx(5668),
-      ox = Hx(5686);
+    var Zp = gp(2994),
+      Tp = gp(2977),
+      zp = gp(38626),
+      Op = gp(5986),
+      Dp = gp(6010);
 
-    function fx(xx, Ex, Hx, Kx) {
-      const rx = `${(0,Bx.c)(xx,Ex)}|sheets${Hx}`;
-      return Kx === ox.e ? rx : `${rx}|layers${Kx}`
+    function ap(pp, op, gp, Zp) {
+      const Tp = `${(0,Op.b)(pp,op)}|sheets${gp}`;
+      return Zp === Dp.b ? Tp : `${Tp}|layers${Zp}`
     }
-    var cx = Hx(5689),
-      Tx = Hx(5642),
-      px = Hx(5629),
-      hx = Hx(5672);
-    var Px = Hx(54429);
-    const Zx = 256;
-    let jx = null,
-      Yx = null;
+    var Bp = gp(6014),
+      Ip = gp(5963),
+      lp = gp(5948),
+      bp = gp(5990);
+    var jp = gp(55597);
+    const qp = 256;
+    let Cp = null,
+      ip = null;
 
-    function Sx(xx) {
-      var Ex;
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ox.e;
-      if ((null === (Ex = jx) || void 0 === Ex ? void 0 : Ex.pack) === xx.pack && jx.maxLayerWidth === Hx) return jx.assets;
-      const Sx = (0, Px.g)(xx.pack, (0, Px.n)(xx));
-      if (null === Sx || !(0, rx.h)(Sx)) return Promise.resolve(null);
-      const Gx = async function(xx, Ex, Hx) {
-        var Px;
-        const jx = null !== (Px = xx.textureOverrides) && void 0 !== Px ? Px : {},
+    function Up(pp) {
+      var op;
+      let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dp.b;
+      if ((null === (op = Cp) || void 0 === op ? void 0 : op.pack) === pp.pack && Cp.maxLayerWidth === gp) return Cp.assets;
+      const Up = (0, jp.g)(pp.pack, (0, jp.k)(pp));
+      if (null === Up || !(0, Tp.f)(Up)) return Promise.resolve(null);
+      const dp = async function(pp, op, gp) {
+        var jp;
+        const Cp = null !== (jp = pp.textureOverrides) && void 0 !== jp ? jp : {},
           {
-            id: Sx,
-            version: Gx
-          } = xx.metaData,
-          ux = Ex && Sx !== Kx.l.CUSTOM,
-          ax = {};
-        ux && (Yx = ax);
-        let Rx, tx, Ax = ux ? await async function(xx, Ex, Hx, Kx) {
-          const rx = fx(xx, Ex, Hx, ox.e),
-            vx = fx(xx, Ex, Hx, Kx),
-            cx = await (0, Bx.i)((xx => xx === rx || xx === vx));
-          return null !== cx && (Kx === ox.e || cx.blockAtlasWidth <= Kx) ? cx : null
-        }(Sx, Gx, Zx, Hx): null;
-        if (null === Ax) {
+            id: Up,
+            version: dp
+          } = pp.metaData,
+          Vp = op && Up !== Zp.o.CUSTOM,
+          vp = {};
+        Vp && (ip = vp);
+        let Sp, Rp, Fp = Vp ? await async function(pp, op, gp, Zp) {
+          const Tp = ap(pp, op, gp, Dp.b),
+            zp = ap(pp, op, gp, Zp),
+            Bp = await (0, Op.e)((pp => pp === Tp || pp === zp));
+          return null !== Bp && (Zp === Dp.b || Bp.blockAtlasWidth <= Zp) ? Bp : null
+        }(Up, dp, qp, gp): null;
+        if (null === Fp) {
           const {
-            blockMetadata: xx,
-            getDefaultTexture: Ex,
-            textureNameToIndex: vx
-          } = await (0, rx.m)(), ox = (0, Tx.c)(xx, ((xx, Hx) => ({
-            url: dx(jx, Ex, xx, "block" === Hx ? px.g.BLOCK : px.g.ITEM)
-          }))), cx = await
-          function(xx, Ex, Hx, Kx, rx, vx) {
-            return (0, hx.c)((Bx => Bx.WasmTextureWorker.generateRequired(xx, Ex, Hx, Kx, rx, vx)))
-          }(xx, vx, ox, Sx === Kx.b, Hx, Zx), Px = cx.assets;
-          Ax = {
-            ...Px,
+            blockMetadata: pp,
+            getDefaultTexture: op,
+            textureNameToIndex: zp
+          } = await (0, Tp.i)(), Dp = (0, Ip.e)(pp, ((pp, gp) => ({
+            url: rp(Cp, op, pp, "block" === gp ? lp.d.BLOCK : lp.d.ITEM)
+          }))), Bp = await
+          function(pp, op, gp, Zp, Tp, zp) {
+            return (0, bp.b)((Op => Op.WasmTextureWorker.generateRequired(pp, op, gp, Zp, Tp, zp)))
+          }(pp, zp, Dp, Up === Zp.e, gp, qp), jp = Bp.assets;
+          Fp = {
+            ...jp,
             averageColors: {}
-          }, Rx = cx.averageColors(), ux && (tx = Rx.then((async xx => {
-            null !== xx && Yx === ax && await
-            function(xx, Ex, Hx, Kx, rx) {
-              return (0, Bx.m)(fx(xx, Ex, Kx, rx), Hx)
-            }(Sx, Gx, {
-              ...Px,
-              averageColors: xx
-            }, Zx, cx.layerCap)
+          }, Sp = Bp.averageColors(), Vp && (Rp = Sp.then((async pp => {
+            null !== pp && ip === vp && await
+            function(pp, op, gp, Zp, Tp) {
+              return (0, Op.i)(ap(pp, op, Zp, Tp), gp)
+            }(Up, dp, {
+              ...jp,
+              averageColors: pp
+            }, qp, Bp.layerCap)
           })))
         }
-        return function(xx, Ex) {
-          var Hx, Kx;
-          let rx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((ox = xx.averageColors, 0 === Object.keys(null !== ox && void 0 !== ox ? ox : {}).length ? null : xx.averageColors)),
-            Bx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var ox;
-          const fx = null !== (Hx = Ex.textureOverrides) && void 0 !== Hx ? Hx : {},
-            Tx = null !== (Kx = Ex.modelOverrides) && void 0 !== Kx ? Kx : {},
-            px = 0 === Object.keys(Tx).length ? {} : (0, vx.refusedPackModels)((0, vx.packDisplayName)(Ex.metaData), Tx, !0, {
+        return function(pp, op) {
+          var gp, Zp;
+          let Tp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Dp = pp.averageColors, 0 === Object.keys(null !== Dp && void 0 !== Dp ? Dp : {}).length ? null : pp.averageColors)),
+            Op = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Dp;
+          const ap = null !== (gp = op.textureOverrides) && void 0 !== gp ? gp : {},
+            Ip = null !== (Zp = op.modelOverrides) && void 0 !== Zp ? Zp : {},
+            lp = 0 === Object.keys(Ip).length ? {} : (0, zp.refusedPackModels)((0, zp.packDisplayName)(op.metaData), Ip, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: hx,
-              rotatedBlockTextures: Px
-            } = xx,
-            Zx = xx => {
-              var Ex, Hx;
-              return null !== (Ex = null !== (Hx = hx[xx]) && void 0 !== Hx ? Hx : Px[xx]) && void 0 !== Ex ? Ex : null
+              animatedBlockTextures: bp,
+              rotatedBlockTextures: jp
+            } = pp,
+            qp = pp => {
+              var op, gp;
+              return null !== (op = null !== (gp = bp[pp]) && void 0 !== gp ? gp : jp[pp]) && void 0 !== op ? op : null
             };
           return {
             terrain: {
-              atlasSheets: xx.blockAtlasArr,
-              texture: Zx
+              atlasSheets: pp.blockAtlasArr,
+              texture: qp
             },
-            sheetPixels: [...xx.blockAtlasPixels],
-            heldUntil: Bx,
-            sheetLayout: xx.imagesPerAtlas,
-            sheetWidth: xx.blockAtlasWidth,
-            armourAtlasUrl: xx.armourAtlas,
-            texture: xx => {
-              var Ex, Hx;
-              return null !== (Ex = null !== (Hx = Zx(xx)) && void 0 !== Hx ? Hx : (0, cx.e)(fx, xx)) && void 0 !== Ex ? Ex : null
+            sheetPixels: [...pp.blockAtlasPixels],
+            heldUntil: Op,
+            sheetLayout: pp.imagesPerAtlas,
+            sheetWidth: pp.blockAtlasWidth,
+            armourAtlasUrl: pp.armourAtlas,
+            texture: pp => {
+              var op, gp;
+              return null !== (op = null !== (gp = qp(pp)) && void 0 !== gp ? gp : (0, Bp.g)(ap, pp)) && void 0 !== op ? op : null
             },
-            model: xx => void 0 === px[xx] && Tx[xx] || null,
-            averageColours: rx
+            model: pp => void 0 === lp[pp] && Ip[pp] || null,
+            averageColours: Tp
           }
-        }(Ax, xx, Rx, tx)
-      }(Sx, null === xx.gameSource, Hx), ux = {
-        pack: xx.pack,
-        maxLayerWidth: Hx,
-        assets: Gx
+        }(Fp, pp, Sp, Rp)
+      }(Up, null === pp.gameSource, gp), Vp = {
+        pack: pp.pack,
+        maxLayerWidth: gp,
+        assets: dp
       };
-      return jx = ux, Gx.catch((() => {
-        jx === ux && (jx = null)
-      })), Gx
+      return Cp = Vp, dp.catch((() => {
+        Cp === Vp && (Cp = null)
+      })), dp
     }
 
-    function dx(xx, Ex, Kx, rx) {
-      const vx = (0, cx.e)(xx, Kx);
-      if (vx) return vx;
+    function rp(pp, op, Zp, Tp) {
+      const zp = (0, Bp.e)(pp, Zp);
+      if (zp) return zp;
       try {
-        return Ex(Kx, rx).url
+        return op(Zp, Tp).url
       } catch {
-        return Hx(5756)
+        return gp(6069)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

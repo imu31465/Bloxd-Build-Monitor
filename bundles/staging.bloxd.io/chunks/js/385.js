@@ -1,9 +1,175 @@
 export const id = 385;
 export const ids = [385];
 export const modules = {
-  64990: xx => {
-    xx.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAKGSURBVHic7Zk9bNNAFMf/MZFIwrUBCVVILF26tXNnKrEwIHViYSxLkNgIHxVCCFGgK6KwdOvClK1LRTuXBaF2i5BYkBBDoOGSGAkcBucF+2zHcXzGMX6/xbnn9y7n5/fu3fkKiMmr7Z2+s93r9Ubql8tlV7vVarna3W4XAFCpVMaSr9++VZhk3IQRx/h/oKiro9mjx/Z1TP320gNXe/7zS7fCtwDDgfzTxZuRx+iH1gg46NRx0Knr7DJxYkcA5bxhWvjRawMA5CkL+7IGAFgRWwAwbJOM7Ci3pWlF+l+yi4u2FIDjYZ04H3wa0eYAUbKziVJgpuyvd+nMJgADnUGbZnWyHxe1GkxK7quAdgfYbzg75D4CtM0B0rQcE17bc58mSGm65WlXgcQiYEVsearCvqxNXVWIHQG0thclA1dLrx13bN/+lRmY+T071LUGdmlXAa3rgDCmcYLU5gBa20fdDRK0to+6G4xL7qtAIe5+XiVr9rmPgKL6RSaMMA9nzZ4j4PzHFy7Bl++/RhpcODu6cGTNniNAXYFRW5XTWj1sxZY1+9xHADsg7QGkDTsg7QGkTVE9Yemes3ddZsBuTJWrZM0+9xGQezxHy+uPnvX9VW2ePLwbeBy9dmPbY3vtymmP3uXV654+GveWXLarT49iHXuPS+5TQMsnMb83T7zZ/QkA2Kgv4kRKVIVA8/3bflUIzC0sF/YaO762ew30ERAtOtHigI364vD3/c3jSLby3XMdQ5iYYljOq6j6QXPCndo8qkLEHV/iaP8sTg9+IqXurhNBS359bR4Oo4LynK5O1HtzC8v/ZKYfhZYI+HDc1NENwzAMwzAMwzAMwzAMwzAMwzAMkyR/AEdcALeTv4f4AAAAAElFTkSuQmCC","alphaCutoff":0.05,"vertices":[0.125,0.76263,0.2156,0.25,0.70644,0.0625,0.125,0.83144,0.1531,0.25,0.77526,0,0.125,0.65026,-0.0906,0,0.70644,0.0625,0.125,0.71907,-0.1531,0,0.77526,0,0.125,0.65026,-0.0906,0.25,0.70644,0.0625,0,0.70644,0.0625,0.125,0.76263,0.2156,0,0.77526,0,0.125,0.83144,0.1531,0.125,0.71907,-0.1531,0.25,0.77526,0,0,0.70644,0.0625,0.125,0.76263,0.2156,0,0.77526,0,0.125,0.83144,0.1531,0.25,0.70644,0.0625,0.125,0.65026,-0.0906,0.25,0.77526,0,0.125,0.71907,-0.1531,0.5,0.93119,0.6749,0.625,0.875,0.5218,0.5,1,0.6124,0.625,0.94381,0.4593,0.5,0.81881,0.3687,0.375,0.875,0.5218,0.5,0.88763,0.3062,0.375,0.94381,0.4593,0.5,0.81881,0.3687,0.625,0.875,0.5218,0.375,0.875,0.5218,0.5,0.93119,0.6749,0.375,0.94381,0.4593,0.5,1,0.6124,0.5,0.88763,0.3062,0.625,0.94381,0.4593,0.375,0.875,0.5218,0.5,0.93119,0.6749,0.375,0.94381,0.4593,0.5,1,0.6124,0.625,0.875,0.5218,0.5,0.81881,0.3687,0.625,0.94381,0.4593,0.5,0.88763,0.3062,0.5,0.59407,-0.2437,0.625,0.53788,-0.3968,0.5,0.66288,-0.3062,0.625,0.6067,-0.4593,0.5,0.4817,-0.5499,0.375,0.53788,-0.3968,0.5,0.55051,-0.6124,0.375,0.6067,-0.4593,0.5,0.4817,-0.5499,0.625,0.53788,-0.3968,0.375,0.53788,-0.3968,0.5,0.59407,-0.2437,0.375,0.6067,-0.4593,0.5,0.66288,-0.3062,0.5,0.55051,-0.6124,0.625,0.6067,-0.4593,0.375,0.53788,-0.3968,0.5,0.59407,-0.2437,0.375,0.6067,-0.4593,0.5,0.66288,-0.3062,0.625,0.53788,-0.3968,0.5,0.4817,-0.5499,0.625,0.6067,-0.4593,0.5,0.55051,-0.6124,0.875,0.76263,0.2156,1,0.70644,0.0625,0.875,0.83144,0.1531,1,0.77526,0,0.875,0.65026,-0.0906,0.75,0.70644,0.0625,0.875,0.71907,-0.1531,0.75,0.77526,0,0.875,0.65026,-0.0906,1,0.70644,0.0625,0.75,0.70644,0.0625,0.875,0.76263,0.2156,0.75,0.77526,0,0.875,0.83144,0.1531,0.875,0.71907,-0.1531,1,0.77526,0,0.75,0.70644,0.0625,0.875,0.76263,0.2156,0.75,0.77526,0,0.875,0.83144,0.1531,1,0.70644,0.0625,0.875,0.65026,-0.0906,1,0.77526,0,0.875,0.71907,-0.1531,0.5,0.44949,1.1124,1,0.22474,0.5,0.5,0.93119,0.6749,1,0.70644,0.0625,0.5,0,-0.1124,0,0.22474,0.5,0.5,0.4817,-0.5499,0,0.70644,0.0625,0.5,0,-0.1124,1,0.22474,0.5,0,0.22474,0.5,0.5,0.44949,1.1124,0,0.70644,0.0625,0.5,0.93119,0.6749,0.5,0.4817,-0.5499,1,0.70644,0.0625,0,0.22474,0.5,0.5,0.44949,1.1124,0,0.70644,0.0625,0.5,0.93119,0.6749,1,0.22474,0.5,0.5,0,-0.1124,1,0.70644,0.0625,0.5,0.4817,-0.5499,0.57322,0.3008,0.7072,0.57322,0.23198,0.7697,0.75,0.3008,0.7072,0.75,0.23198,0.7697,0.57322,0.19225,0.6615,0.57322,0.26107,0.599,0.75,0.19225,0.6615,0.75,0.26107,0.599,0.57322,0.19225,0.6615,0.57322,0.23198,0.7697,0.57322,0.26107,0.599,0.57322,0.3008,0.7072,0.75,0.26107,0.599,0.75,0.3008,0.7072,0.75,0.19225,0.6615,0.75,0.23198,0.7697,0.57322,0.26107,0.599,0.57322,0.3008,0.7072,0.75,0.26107,0.599,0.75,0.3008,0.7072,0.57322,0.23198,0.7697,0.57322,0.19225,0.6615,0.75,0.23198,0.7697,0.75,0.19225,0.6615,0.30806,0.33919,0.7806,0.30806,0.25318,0.8587,0.57322,0.33919,0.7806,0.57322,0.25318,0.8587,0.30806,0.15385,0.5881,0.30806,0.23987,0.51,0.57322,0.15385,0.5881,0.57322,0.23987,0.51,0.30806,0.15385,0.5881,0.30806,0.25318,0.8587,0.30806,0.23987,0.51,0.30806,0.33919,0.7806,0.57322,0.23987,0.51,0.57322,0.33919,0.7806,0.57322,0.15385,0.5881,0.57322,0.25318,0.8587,0.30806,0.23987,0.51,0.30806,0.33919,0.7806,0.57322,0.23987,0.51,0.57322,0.33919,0.7806,0.30806,0.25318,0.8587,0.30806,0.15385,0.5881,0.57322,0.25318,0.8587,0.57322,0.15385,0.5881],"uvs":[0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.250244,0.249756,0.250244,0.000244,0.468506,0.249756,0.468506,0.500244,0.250244,0.749756,0.250244,0.500244,0.468506,0.749756,0.468506,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.468506,0.999756,0.468506,0.250244,0.250244,0.499756,0.250244,0.250244,0.468506,0.499756,0.468506,0.500244,0.515869,0.531006,0.515869,0.500244,0.577881,0.531006,0.577881,0.562744,0.515869,0.593506,0.515869,0.562744,0.577881,0.593506,0.577881,0.562256,0.515381,0.531494,0.515381,0.562256,0.484619,0.531494,0.484619,0.593506,0.484619,0.562744,0.484619,0.593506,0.515381,0.562744,0.515381,0.593994,0.515869,0.624756,0.515869,0.593994,0.577881,0.624756,0.577881,0.531494,0.515869,0.562256,0.515869,0.531494,0.577881,0.562256,0.577881,0.265869,0.515869,0.296631,0.515869,0.265869,0.609131,0.296631,0.609131,0.375244,0.515869,0.406006,0.515869,0.375244,0.609131,0.406006,0.609131,0.374756,0.515381,0.297119,0.515381,0.374756,0.484619,0.297119,0.484619,0.452881,0.484619,0.375244,0.484619,0.452881,0.515381,0.375244,0.515381,0.406494,0.515869,0.484131,0.515869,0.406494,0.609131,0.484131,0.609131,0.297119,0.515869,0.374756,0.515869,0.297119,0.609131,0.374756,0.609131],"indices":[0,2,1,2,3,1,8,10,9,10,11,9,16,18,17,18,19,17,24,26,25,26,27,25,32,34,33,34,35,33,40,42,41,42,43,41,48,50,49,50,51,49,56,58,57,58,59,57,64,66,65,66,67,65,72,74,73,74,75,73,80,82,81,82,83,81,88,90,89,90,91,89,96,98,97,98,99,97,104,106,105,106,107,105,112,114,113,114,115,113,120,122,121,122,123,121,128,130,129,130,131,129,140,142,141,142,143,141,144,146,145,146,147,145,152,154,153,154,155,153,164,166,165,166,167,165],"shades":[0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,0.85,0.85,1,1,0.7,0.7,0.85,0.85,1,1]}')
+  55449: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "bakedVertexAnimation",
+      zp = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\nlet VATStartFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.x;let VATEndFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.y;let VATOffsetFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.z;let VATSpeed: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.w;\n#else\nlet VATStartFrame: f32=uniforms.bakedVertexAnimationSettings.x;let VATEndFrame: f32=uniforms.bakedVertexAnimationSettings.y;let VATOffsetFrame: f32=uniforms.bakedVertexAnimationSettings.z;let VATSpeed: f32=uniforms.bakedVertexAnimationSettings.w;\n#endif\nlet totalFrames: f32=VATEndFrame-VATStartFrame+1.0;let time: f32=uniforms.bakedVertexAnimationTime*VATSpeed/totalFrames;let frameCorrection: f32=select(1.0,0.0,time<1.0);let numOfFrames: f32=totalFrames-frameCorrection;var VATFrameNum: f32=fract(time)*numOfFrames;VATFrameNum=(VATFrameNum+VATOffsetFrame) % numOfFrames;VATFrameNum=floor(VATFrameNum);VATFrameNum=VATFrameNum+VATStartFrame+frameCorrection;var VATInfluence : mat4x4<f32>;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[0],VATFrameNum)*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[1],VATFrameNum)*vertexInputs.matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[2],VATFrameNum)*vertexInputs.matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[3],VATFrameNum)*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[0],VATFrameNum)*vertexInputs.matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[1],VATFrameNum)*vertexInputs.matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[2],VATFrameNum)*vertexInputs.matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[3],VATFrameNum)*vertexInputs.matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55414: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "bakedVertexAnimationDeclaration",
+      zp = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform bakedVertexAnimationTime: f32;uniform bakedVertexAnimationSettings: vec4<f32>;var bakedVertexAnimationTexture : texture_2d<f32>;\n#ifdef INSTANCES\nattribute bakedVertexAnimationSettingsInstanced : vec4<f32>;\n#endif\nfn readMatrixFromRawSamplerVAT(smp : texture_2d<f32>,index : f32,frame : f32)->mat4x4<f32>\n{let offset=i32(index)*4;let frameUV=i32(frame);let m0=textureLoad(smp,vec2<i32>(offset+0,frameUV),0);let m1=textureLoad(smp,vec2<i32>(offset+1,frameUV),0);let m2=textureLoad(smp,vec2<i32>(offset+2,frameUV),0);let m3=textureLoad(smp,vec2<i32>(offset+3,frameUV),0);return mat4x4<f32>(m0,m1,m2,m3);}\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55405: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "bonesDeclaration",
+      zp = "#if NUM_BONE_INFLUENCERS>0\n#ifndef USE_VERTEX_PULLING\nattribute matricesIndices : vec4f;attribute matricesWeights : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nattribute matricesIndicesExtra : vec4f;attribute matricesWeightsExtra : vec4f;\n#endif\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nvar boneSampler : texture_2d<f32>;uniform boneTextureInfo : vec2f;\n#else\nuniform mBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mPreviousBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONETEXTURE\nfn readMatrixFromRawSampler(smp : texture_2d<f32>,index : f32)->mat4x4f\n{let offset=i32(index)*4; \nlet textureWidth=i32(uniforms.boneTextureInfo.x);let y=offset/textureWidth;let x=offset % textureWidth;let m0=textureLoad(smp,vec2<i32>(x+0,y),0);let m1=textureLoad(smp,vec2<i32>(x+1,y),0);let m2=textureLoad(smp,vec2<i32>(x+2,y),0);let m3=textureLoad(smp,vec2<i32>(x+3,y),0);return mat4x4f(m0,m1,m2,m3);}\n#endif\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55443: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "bonesVertex",
+      zp = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nvar influence : mat4x4<f32>;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[0])*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[1])*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[2])*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[3])*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[0])*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[1])*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[2])*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[3])*vertexInputs.matricesWeightsExtra[3];\n#endif \n#else \ninfluence=uniforms.mBones[i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif \n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55451: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "clipPlaneVertex",
+      zp = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55426: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "clipPlaneVertexDeclaration",
+      zp = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55456: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "fogVertex",
+      zp = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55434: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "fogVertexDeclaration",
+      zp = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55416: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "instancesDeclaration",
+      zp = "#ifdef INSTANCES\nattribute world0 : vec4<f32>;attribute world1 : vec4<f32>;attribute world2 : vec4<f32>;attribute world3 : vec4<f32>;\n#ifdef INSTANCESCOLOR\nattribute instanceColor : vec4<f32>;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute previousWorld0 : vec4<f32>;attribute previousWorld1 : vec4<f32>;attribute previousWorld2 : vec4<f32>;attribute previousWorld3 : vec4<f32>;\n#ifdef THIN_INSTANCES\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55438: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "instancesVertex",
+      zp = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=mat4x4<f32>(\nvertexInputs.previousWorld0,vertexInputs.previousWorld1,\nvertexInputs.previousWorld2,vertexInputs.previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\n#if !defined(WORLD_UBO)\nfinalWorld=uniforms.world*finalWorld;\n#else\nfinalWorld=mesh.world*finalWorld;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=uniforms.previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nvar finalWorld=uniforms.world;\n#else\nvar finalWorld=mesh.world;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=uniforms.previousWorld;\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55463: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "vertexColorMixing",
+      zp = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif\n";
+    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55531: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      colorVertexShaderWGSL: () => rp
+    });
+    var Zp = gp(42170),
+      Tp = gp(55405),
+      zp = gp(55414),
+      Op = gp(55426),
+      Dp = gp(55434),
+      ap = gp(55416),
+      Bp = gp(55438),
+      Ip = gp(55443),
+      lp = gp(55449),
+      bp = gp(55451),
+      jp = gp(55456),
+      qp = gp(55463);
+    const Cp = "colorVertexShader",
+      ip = "attribute position: vec3f;\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#ifdef FOG\nuniform view: mat4x4f;\n#endif\n#include<instancesDeclaration>\nuniform viewProjection: mat4x4f;\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#include<instancesVertex>\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvar worldPos: vec4f=finalWorld* vec4f(vertexInputs.position,1.0);vertexOutputs.position=uniforms.viewProjection*worldPos;\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<vertexColorMixing>\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    Zp.d.ShadersStoreWGSL[Cp] || (Zp.d.ShadersStoreWGSL[Cp] = ip);
+    const Up = [Tp.b, zp.d, Op.e, Dp.c, ap.b, Bp.c, Ip.d, lp.c, bp.e, jp.b, qp.b];
+    for (const dp of Up) Zp.d.IncludesShadersStoreWGSL[dp.name] || (Zp.d.IncludesShadersStoreWGSL[dp.name] = dp.shader);
+    const rp = {
+      name: Cp,
+      shader: ip
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

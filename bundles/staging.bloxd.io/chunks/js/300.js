@@ -1,825 +1,872 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  41123: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => cx
+  42956: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Zp,
+      d: () => Tp
     });
-    var Kx = Hx(6683);
-    const rx = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    const Zp = "The world isn't loaded, so no blocks can be seen.",
+      Tp = "The world isn't loaded, so nothing in it can be seen."
+  },
+  42897: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Cp,
+      e: () => dp,
+      g: () => rp,
+      j: () => ip
+    });
+    var Zp = gp(20),
+      Tp = gp(42906),
+      zp = gp(40925),
+      Op = gp(42912),
+      Dp = gp(42892),
+      ap = gp(42921),
+      Bp = gp(42936);
 
-    function vx(xx) {
-      return new Promise(((Ex, Hx) => {
-        xx.onsuccess = () => {
-          Ex(xx.result)
-        }, xx.onerror = () => {
-          Hx(xx.error)
+    function Ip(pp) {
+      var op, gp;
+      const Zp = (0, zp.h)();
+      return Zp ? null === (op = (0, Tp.b)(Zp.api, pp[0], pp[1], pp[2])) || void 0 === op || null === (gp = op.persisted) || void 0 === gp ? void 0 : gp.shared : void 0
+    }
+
+    function lp(pp) {
+      return `${pp[0]},${pp[1]},${pp[2]}`
+    }
+    const bp = new Map;
+    let jp = null,
+      qp = 0;
+
+    function Cp() {
+      return qp
+    }
+
+    function ip(pp) {
+      const op = null !== jp && jp.key === lp(pp.pos) ? jp.type : null;
+      if (null === op) return pp;
+      let gp = null;
+      if ("Iron" === op) {
+        const {
+          cachedPasskey: op,
+          ...Zp
+        } = Up(pp.pos);
+        gp = {
+          Ga: null !== op && void 0 !== op ? op : [0, 0, 0, 0],
+          ...Zp
         }
-      }))
+      }
+      return {
+        ...pp,
+        type: op,
+        ironChest: gp
+      }
     }
 
-    function Bx(xx) {
-      return new Promise(((Ex, Hx) => {
-        xx.oncomplete = () => {
-          Ex()
-        }, xx.onerror = () => {
-          Hx(xx.error)
-        }, xx.onabort = () => {
-          var Ex;
-          Hx(null !== (Ex = xx.error) && void 0 !== Ex ? Ex : new Error("IndexedDB transaction aborted"))
-        }
-      }))
-    }
-
-    function ox(xx) {
-      return IDBKeyRange.bound([xx], [xx, []])
-    }
-
-    function fx(xx, Ex) {
-      return IDBKeyRange.bound([xx, Ex], [xx, Ex, []])
-    }
-    class cx {
-      constructor() {
-        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
+    function Up(pp) {
+      const op = Ip(pp),
+        gp = null === op || void 0 === op ? void 0 : op.ownerDbId,
+        Zp = function(pp) {
+          var op;
+          let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ip(pp);
+          const Zp = lp(pp),
+            Tp = bp.get(Zp);
+          return Tp ? Tp.lastOpened < (null !== (op = null === gp || void 0 === gp ? void 0 : gp.passkeyLastUpdated) && void 0 !== op ? op : 0) ? (bp.delete(Zp), null) : [...Tp.Ga] : null
+        }(pp, op);
+      return void 0 === gp ? {
+        cachedPasskey: Zp
+      } : {
+        ownerDbId: gp,
+        cachedPasskey: Zp
       }
-      get working() {
-        return !this.failed
-      }
-      static get supported() {
-        try {
-          return "undefined" !== typeof indexedDB
-        } catch {
-          return !1
-        }
-      }
-      putRecording(xx) {
-        this.write(["recordings"], (Ex => {
-          Ex.objectStore("recordings").put(xx)
-        }))
-      }
-      putVideoSequence(xx, Ex, Hx) {
-        this.write(["recordings", "videoSequences"], (Kx => {
-          Kx.objectStore("recordings").put(xx), Kx.objectStore("videoSequences").put({
-            recordingId: xx.recordingId,
-            segmentId: Ex,
-            sequence: Hx
-          })
-        }))
-      }
-      appendVideo(xx, Ex) {
-        this.write(["videoHeaders", "videoChunks"], (Hx => {
-          Hx.objectStore("videoHeaders").put(xx);
-          const Kx = Hx.objectStore("videoChunks");
-          for (const xx of Ex) Kx.put(xx)
-        }))
-      }
-      putVideoProgress(xx, Ex) {
-        this.write(["videoProgress", "videoChunks"], (Hx => {
-          if (Hx.objectStore("videoProgress").put(xx), Ex > 0) {
-            const {
-              recordingId: Kx,
-              segmentId: rx
-            } = xx;
-            Hx.objectStore("videoChunks").delete(IDBKeyRange.bound([Kx, rx, 0], [Kx, rx, Ex], !1, !0))
-          }
-        }))
-      }
-      removeVideoChunks(xx, Ex) {
-        this.write(["videoChunks"], (Hx => {
-          Hx.objectStore("videoChunks").delete(fx(xx, Ex))
-        }))
-      }
-      removeVideo(xx, Ex) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Hx => {
-          Hx.objectStore("videoHeaders").delete([xx, Ex]), Hx.objectStore("videoChunks").delete(fx(xx, Ex)), Hx.objectStore("videoSequences").delete([xx, Ex]), Hx.objectStore("videoProgress").delete([xx, Ex])
-        }))
-      }
-      putTelemetry(xx) {
-        this.write(["telemetry"], (Ex => {
-          Ex.objectStore("telemetry").put(xx)
-        }))
-      }
-      removeTelemetry(xx, Ex) {
-        this.write(["telemetry"], (Hx => {
-          Hx.objectStore("telemetry").delete([xx, Ex])
-        }))
-      }
-      putDom(xx) {
-        this.write(["dom"], (Ex => {
-          Ex.objectStore("dom").put(xx)
-        }))
-      }
-      queueDom(xx, Ex, Hx) {
-        this.write(["recordings", "dom", "domTail"], (Kx => {
-          Kx.objectStore("recordings").put(xx), Kx.objectStore("dom").put(Ex), Kx.objectStore("domTail").delete(fx(Ex.recordingId, Hx))
-        }), (Kx => {
-          console.warn(`Session replay couldn't journal page recording chunk ${Ex.sequence}; a closing tab may lose it.`, Kx), this.write(["recordings", "domTail"], (Kx => {
-            Kx.objectStore("recordings").put(xx), Kx.objectStore("domTail").delete(fx(Ex.recordingId, Hx))
+    }(0, Bp.l)(Op.d, (pp => {
+      const op = (0, ap.f)(Op.d, pp);
+      if (!(0, ap.e)(op) || op.yg) return;
+      if (qp++, !op.vg || null === op.Fg) return void(jp = null);
+      const gp = lp(op.Fg);
+      jp = {
+        key: gp,
+        type: op.Rg
+      }, null !== op.Ag && bp.set(gp, {
+        Ga: [...op.Ag],
+        lastOpened: Date.now()
+      })
+    })), (0, Bp.f)((() => {
+      bp.clear(), jp = null, qp++
+    })), (0, Bp.h)((() => {
+      Zp.e.Zl("gameConnectionResumed"), null !== jp && (jp = null, qp++, Zp.e.Zl("chestToggleFromServer", !1, !0))
+    }));
+    const rp = {
+        boardEditRequested: {
+          watch: pp => (0, Zp.f)("EditBoard", (op => {
+            let {
+              pos: gp
+            } = op;
+            if (null === gp) return void pp(null);
+            const Zp = (0, zp.h)(),
+              Tp = (0, zp.t)();
+            Zp && Tp && pp(Tp.readBoardToEdit(Zp.api, Zp.chunks, gp))
           }))
-        }))
-      }
-      putDomTail(xx) {
-        this.tailRecordings.add(xx.recordingId), this.write(["domTail"], (Ex => {
-          Ex.objectStore("domTail").put(xx)
-        }))
-      }
-      removeDomTail(xx, Ex) {
-        this.write(["domTail"], (Hx => {
-          Hx.objectStore("domTail").delete(fx(xx, Ex))
-        }))
-      }
-      removeDom(xx, Ex) {
-        this.write(["dom"], (Hx => {
-          Hx.objectStore("dom").delete([xx, Ex])
-        }))
-      }
-      putTimeline(xx) {
-        this.write(["timeline"], (Ex => {
-          Ex.objectStore("timeline").put(xx)
-        }))
-      }
-      removeTimeline(xx, Ex) {
-        0 !== Ex.length && this.write(["timeline"], (Hx => {
-          const Kx = Hx.objectStore("timeline");
-          for (const rx of Ex) Kx.delete([xx, rx])
-        }))
-      }
-      async listRecordings() {
-        const xx = await this.open();
-        return await vx(xx.transaction("recordings", "readonly").objectStore("recordings").getAll())
-      }
-      async read(xx) {
-        const Ex = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          Hx = ox(xx.recordingId),
-          Kx = xx => vx(Ex.objectStore(xx).getAll(Hx)),
-          [rx, Bx, fx, cx, Tx, px, hx, Px] = await Promise.all([Kx("videoHeaders"), Kx("videoChunks"), Kx("videoSequences"), Kx("videoProgress"), Kx("telemetry"), Kx("dom"), Kx("domTail"), Kx("timeline")]);
-        return {
-          recording: xx,
-          telemetry: Tx,
-          dom: px,
-          domTails: hx,
-          timeline: Px,
-          video: rx.map((xx => {
-            var Ex, Hx, Kx;
-            return {
-              header: xx,
-              sequence: null !== (Ex = null === (Hx = fx.find((Ex => Ex.segmentId === xx.segmentId))) || void 0 === Hx ? void 0 : Hx.sequence) && void 0 !== Ex ? Ex : null,
-              progress: null !== (Kx = cx.find((Ex => Ex.segmentId === xx.segmentId))) && void 0 !== Kx ? Kx : null,
-              chunks: Bx.filter((Ex => Ex.segmentId === xx.segmentId))
-            }
+        },
+        ironChestOpenRequested: {
+          watch: pp => (0, Zp.f)("OpenIronChest", (op => {
+            let {
+              pos: gp
+            } = op;
+            pp(function(pp) {
+              return {
+                pos: pp,
+                ...Up(pp)
+              }
+            }(gp))
+          }))
+        }
+      },
+      dp = {
+        writeOnBoard(pp) {
+          var op;
+          let {
+            pos: gp,
+            text: Zp,
+            nD: Tp,
+            textSize: Op
+          } = pp;
+          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateBoard, (0, Dp.$)({
+            kD: gp,
+            MD: Zp,
+            nD: Tp,
+            XD: Op
+          }))
+        },
+        writeBook(pp) {
+          var op;
+          let {
+            pages: gp,
+            title: Zp,
+            published: Tp
+          } = pp;
+          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateBook, (0, Dp.ab)({
+            oB: gp,
+            gB: Zp,
+            ZB: Tp
+          }))
+        },
+        writeNameTag(pp) {
+          var op;
+          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateNameTag, pp)
+        },
+        setCustomLobbyBlock(pp) {
+          let {
+            pos: op,
+            blockName: gp
+          } = pp;
+          const Zp = (0, zp.t)(),
+            Tp = (0, zp.h)();
+          Zp && Tp && Tp.send(Dp.c.SetCustomLobbyBlock, (0, Dp.M)({
+            SO: Zp.blockIdOf(gp),
+            vO: op
           }))
         }
       }
-      async deleteRecording(xx) {
-        const Ex = (await this.open()).transaction([...rx], "readwrite");
-        Ex.objectStore("recordings").delete(xx);
-        for (const Hx of rx.slice(1)) Ex.objectStore(Hx).delete(ox(xx));
-        await Bx(Ex)
-      }
-      async forgetSent(xx, Ex) {
-        const Hx = (await this.open()).transaction([...rx], "readwrite"),
-          {
-            recordingId: Kx
-          } = xx;
-        Hx.objectStore("recordings").put(xx);
-        for (const rx of Ex.videoSegmentIds) Hx.objectStore("videoHeaders").delete([Kx, rx]), Hx.objectStore("videoChunks").delete(fx(Kx, rx)), Hx.objectStore("videoSequences").delete([Kx, rx]), Hx.objectStore("videoProgress").delete([Kx, rx]);
-        for (const rx of Ex.telemetrySequences) Hx.objectStore("telemetry").delete([Kx, rx]);
-        for (const rx of Ex.domSequences) Hx.objectStore("dom").delete([Kx, rx]);
-        for (const rx of Ex.domTailChunks) Hx.objectStore("domTail").delete(fx(Kx, rx));
-        for (const rx of Ex.timelineUuids) Hx.objectStore("timeline").delete([Kx, rx]);
-        await Bx(Hx)
-      }
-      write(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xx => {
-          this.fail(xx)
-        };
-        if (this.failed) return;
-        const Kx = Kx => {
-          try {
-            var rx;
-            const vx = Kx.transaction(xx, "readwrite");
-            Ex(vx), null === (rx = vx.commit) || void 0 === rx || rx.call(vx), Bx(vx).catch(Hx)
-          } catch (vx) {
-            Hx(vx)
-          }
-        };
-        null === this.db ? this.open().then(Kx, (xx => {
-          this.fail(xx)
-        })) : Kx(this.db)
-      }
-      fail(xx) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", xx), this.dropTails())
-      }
-      dropTails() {
-        if (null === this.db || 0 === this.tailRecordings.size) return;
-        const xx = xx => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", xx)
-        };
-        try {
-          const Ex = this.db.transaction(["domTail"], "readwrite");
-          for (const xx of this.tailRecordings) Ex.objectStore("domTail").delete(ox(xx));
-          Bx(Ex).catch(xx)
-        } catch (Ex) {
-          xx(Ex)
+  },
+  42942: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => lp,
+      f: () => Op,
+      j: () => Ip
+    });
+    var Zp = gp(42882),
+      Tp = gp(7407),
+      zp = gp(40925);
+
+    function Op() {
+      var pp;
+      const op = null === (pp = (0, zp.h)()) || void 0 === pp ? void 0 : pp.api.localId;
+      return void 0 === op || op === Zp.Sc ? null : String(op)
+    }
+    const Dp = new Set;
+    let ap = null;
+
+    function Bp() {
+      const pp = (0, zp.h)();
+      if (null === pp) return;
+      let op = null;
+      for (const Zp of Dp) try {
+        Zp.follow(pp)
+      } catch (gp) {
+        op ??= {
+          error: gp
         }
       }
-      open() {
-        return this.opening ??= new Promise(((xx, Ex) => {
-          const Hx = indexedDB.open(Kx.l, 5);
-          Hx.onupgradeneeded = xx => {
-            const Ex = Hx.result;
-            xx.oldVersion < 1 && (Ex.createObjectStore("recordings", {
-              keyPath: "recordingId"
-            }), Ex.createObjectStore("videoHeaders", {
-              keyPath: ["recordingId", "segmentId"]
-            }), Ex.createObjectStore("videoChunks", {
-              keyPath: ["recordingId", "segmentId", "index"]
-            }), Ex.createObjectStore("videoSequences", {
-              keyPath: ["recordingId", "segmentId"]
-            }), Ex.createObjectStore("telemetry", {
-              keyPath: ["recordingId", "sequence"]
-            })), xx.oldVersion < 2 && Ex.createObjectStore("videoProgress", {
-              keyPath: ["recordingId", "segmentId"]
-            }), xx.oldVersion < 3 && Ex.createObjectStore("dom", {
-              keyPath: ["recordingId", "sequence"]
-            }), xx.oldVersion < 4 && Ex.createObjectStore("domTail", {
-              keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), Ex.createObjectStore("timeline", {
-              keyPath: ["recordingId", "uuid"]
-            })
-          };
-          let rx = !1;
-          Hx.onblocked = () => {
-            rx = !0, Ex(new Error("An older tab holds the upload journal at an earlier version"))
-          }, Hx.onsuccess = () => {
-            rx ? Hx.result.close() : (this.db = Hx.result, this.db.onversionchange = () => {
-              var xx;
-              this.dropTails(), null === (xx = this.db) || void 0 === xx || xx.close(), this.db = null, this.opening = null
-            }, xx(Hx.result))
-          }, Hx.onerror = () => {
-            Ex(Hx.error)
-          }
-        })), this.opening
+      if (null !== op) throw op.error
+    }
+
+    function Ip(pp) {
+      let op = null,
+        gp = null,
+        Zp = !1;
+      const Op = {
+        follow(Tp) {
+          if (Zp || Tp === op) return;
+          const zp = gp;
+          if (op = Tp, gp = null, null === zp || void 0 === zp || zp(), Zp) return;
+          const Op = pp(Tp);
+          Zp ? Op() : gp = Op
+        }
+      };
+      Dp.add(Op), ap ??= (0, Tp.v)(Bp);
+      const Ip = () => {
+          var pp;
+          (Zp = !0, Dp.delete(Op), 0 === Dp.size) && (null === (pp = ap) || void 0 === pp || pp(), ap = null);
+          const Tp = gp;
+          op = null, gp = null, null === Tp || void 0 === Tp || Tp()
+        },
+        lp = (0, zp.h)();
+      if (null !== lp) try {
+        Op.follow(lp)
+      } catch (bp) {
+        throw Ip(), bp
+      }
+      return Ip
+    }
+
+    function lp(pp, op, gp) {
+      return {
+        current: () => {
+          const gp = (0, zp.h)();
+          return null === gp ? op : pp(gp)()
+        },
+        watch: op => Ip((Zp => {
+          const Tp = pp(Zp);
+          let zp = Tp();
+          return op(zp), gp((() => {
+            const pp = Tp();
+            pp !== zp && (zp = pp, op(pp))
+          }))
+        }))
       }
     }
   },
-  41075: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      g: () => vx,
-      k: () => ox
+  42940: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Bp
     });
-    var Kx = Hx(41054);
-    const rx = new TextEncoder;
+    var Zp = gp(40925),
+      Tp = gp(42942),
+      zp = gp(42950);
 
-    function vx(xx, Ex) {
-      return new Blob([rx.encode(`${JSON.stringify(xx)}\n`), Ex], {
-        type: "text/plain"
+    function Op() {
+      var pp, op;
+      return null !== (pp = null === (op = (0, Zp.h)()) || void 0 === op ? void 0 : op.itemBridgeSources) && void 0 !== pp ? pp : zp.e
+    }
+
+    function Dp(pp) {
+      return {
+        current: () => Op().states[pp].current(),
+        watch: op => (0, Tp.j)((gp => {
+          const Zp = gp.itemBridgeSources.states[pp];
+          return op(Zp.current()), Zp.watch(op)
+        }))
+      }
+    }
+
+    function ap(pp) {
+      return {
+        watch: op => (0, Tp.j)((gp => gp.itemBridgeSources.events[pp].watch(op)))
+      }
+    }
+    const Bp = {
+      states: {
+        inventory: Dp("inventory"),
+        hotbar: Dp("hotbar"),
+        crafting: Dp("crafting"),
+        heldItemAim: Dp("heldItemAim")
+      },
+      events: {
+        hotbarSlotRequested: ap("hotbarSlotRequested"),
+        hotbarScrolled: ap("hotbarScrolled"),
+        numberKeyPressed: ap("numberKeyPressed"),
+        inventoryDropRequested: ap("inventoryDropRequested"),
+        chestToggled: ap("chestToggled"),
+        chestRefreshed: ap("chestRefreshed"),
+        inventorySynced: ap("inventorySynced"),
+        enchantingTableOpened: ap("enchantingTableOpened")
+      },
+      commands: {
+        selectHotbarSlot: pp => Op().commands.selectHotbarSlot(pp),
+        removeInventoryItem: pp => Op().commands.removeInventoryItem(pp),
+        swapInventorySlots: pp => Op().commands.swapInventorySlots(pp),
+        moveInventoryItem: pp => Op().commands.moveInventoryItem(pp),
+        quickMoveInventoryItem: pp => Op().commands.quickMoveInventoryItem(pp),
+        closeChest: pp => Op().commands.closeChest(pp),
+        focusCrafting: pp => Op().commands.focusCrafting(pp),
+        craftRecipe: pp => Op().commands.craftRecipe(pp),
+        salvageItem: pp => Op().commands.salvageItem(pp),
+        enchantItem: pp => Op().commands.enchantItem(pp)
+      },
+      queries: {
+        enchantingOffer: pp => Op().queries.enchantingOffer(pp)
+      }
+    }
+  },
+  42950: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => ap
+    });
+    var Zp = gp(42956),
+      Tp = gp(41605);
+
+    function zp(pp) {
+      return {
+        current: () => pp,
+        watch: () => () => {}
+      }
+    }
+
+    function Op() {}
+    const Dp = Object.freeze([0, 0, 0]),
+      ap = {
+        states: {
+          health: zp({
+            health: null,
+            maxHealth: null,
+            shield: null,
+            maxShield: null
+          }),
+          inventory: zp({
+            player: [],
+            chestOrCreative: [],
+            chest: null,
+            creative: !1,
+            selectedSlot: 0,
+            freeSlots: 0
+          }),
+          hotbar: zp({
+            items: [],
+            ammo: 0,
+            selectedSlot: null
+          }),
+          stationItems: zp({
+            enchantable: {},
+            salvageable: {}
+          }),
+          itemInfo: zp({}),
+          creativeVisibility: zp({
+            publicLobby: !1,
+            shownInGame: {}
+          }),
+          aura: zp(null),
+          heldItemAim: zp({
+            gun: !1,
+            aimable: !1,
+            chargeName: null,
+            dashName: null
+          }),
+          crouching: zp(!1),
+          gliderBoostFuel: zp(0),
+          flight: zp({
+            canFly: !1,
+            flying: !1
+          }),
+          crafting: zp({
+            focus: null,
+            recipes: [],
+            detail: null
+          }),
+          players: zp({
+            ids: [],
+            byId: {},
+            localId: null
+          }),
+          lobbyLeaderboardRows: zp({}),
+          fullInventory: zp(!1),
+          crosshairTarget: zp({
+            interactPrompt: null,
+            blockText: null,
+            neededTool: null
+          }),
+          localPlayerAlive: zp(!0),
+          freeCamera: zp({
+            allowed: !1,
+            movesFly: !1
+          }),
+          replay: zp(null),
+          replayEdits: zp(null),
+          replayRecorder: zp(Tp.c),
+          replayVideoExporting: zp(!1)
+        },
+        events: {
+          hotbarSlotRequested: {
+            watch: () => () => {}
+          },
+          hotbarScrolled: {
+            watch: () => () => {}
+          },
+          hotbarDropRequested: {
+            watch: () => () => {}
+          },
+          inventoryDropRequested: {
+            watch: () => () => {}
+          },
+          numberKeyPressed: {
+            watch: () => () => {}
+          },
+          chestToggled: {
+            watch: () => () => {}
+          },
+          chestRefreshed: {
+            watch: () => () => {}
+          },
+          inventorySynced: {
+            watch: () => () => {}
+          },
+          enchantingTableOpened: {
+            watch: () => () => {}
+          },
+          cosmeticsUpdated: {
+            watch: () => () => {}
+          },
+          shotDamageToShow: {
+            watch: () => () => {}
+          },
+          boardEditRequested: {
+            watch: () => () => {}
+          },
+          kill: {
+            watch: () => () => {}
+          },
+          chatReceived: {
+            watch: () => () => {}
+          },
+          chatRemoved: {
+            watch: () => () => {}
+          },
+          ironChestOpenRequested: {
+            watch: () => () => {}
+          },
+          localEffectUpdated: {
+            watch: () => () => {}
+          },
+          localPlayerAliveSet: {
+            watch: () => () => {}
+          },
+          replayUiActionRequested: {
+            watch: () => () => {}
+          },
+          replayViewerRequested: {
+            watch: () => () => {}
+          }
+        },
+        commands: {
+          selectHotbarSlot: Op,
+          removeInventoryItem: () => !1,
+          swapInventorySlots: () => !1,
+          moveInventoryItem: () => !1,
+          quickMoveInventoryItem: () => null,
+          closeChest: Op,
+          setInventoryOpen: Op,
+          changeIronChestPasskey: Op,
+          dragReplayCamera: Op,
+          applyTemporaryThirdPerson: Op,
+          holdEmoteWheel: Op,
+          recordFlyingMiddleText: Op,
+          focusCrafting: Op,
+          craftRecipe: () => ({
+            xD: 0,
+            kO: null,
+            amountAddedToSlot: 0
+          }),
+          salvageItem: () => !1,
+          enchantItem: Op,
+          setShopOpen: Op,
+          buyShopItem: Op,
+          saveBedwarsQuickBuy: Op,
+          lobbyManage: Op,
+          sendChatMessage: () => !1,
+          ignorePlayer: Op,
+          reportPlayer: Op,
+          reportWorldCodeChat: Op,
+          requestDiscordReportKey: Op,
+          reportLobbyOrGame: Op,
+          playEmote: Op,
+          updateMyCosmetic: Op,
+          writeOnBoard: Op,
+          writeBook: Op,
+          writeNameTag: Op,
+          setCustomLobbyBlock: Op,
+          openIronChest: Op,
+          sendCodeCollab: Op,
+          clickCodeBlock: Op,
+          bindCustomButtonKeys: Op,
+          pressCustomButton: Op,
+          moveReplayFreecam: Op,
+          holdReplayFreecamVertical: Op,
+          respawn: Op,
+          wakeUp: Op,
+          requestLeaderboard: Op,
+          completeTask: Op,
+          setServerCookie: Op,
+          achievementRequest: Op,
+          answerUiRequest: Op,
+          chooseRewardedAd: Op,
+          setCameraZoom: Op,
+          setFreeCameraMovesFly: Op,
+          setBlockHighlight: Op,
+          setCrosshairInteractPrompt: Op,
+          setLookSensitivity: Op,
+          replayAction: Op,
+          setReplayPlaying: Op,
+          seekReplay: Op,
+          setReplayCameraMode: Op,
+          syncReplayCameraMode: Op,
+          setReplayCameraKeyframe: Op,
+          moveReplayCameraKeyframe: Op,
+          deleteReplayCameraKeyframes: Op,
+          setReplayPlaybackMark: Op,
+          cropReplay: () => !1,
+          holdReplayForShaderPackFailure: Op,
+          exportReplayVideo: Op,
+          toggleRecording: Op,
+          saveClip: Op,
+          setRecorderPrefs: Op,
+          setReplayViewerOpen: Op
+        },
+        queries: {
+          enchantingOffer: () => ({
+            perks: [],
+            options: []
+          }),
+          worldCodeAiChunk: () => Zp.b,
+          worldCodeAiGameState: () => Zp.d
+        },
+        lookups: {
+          localPos: () => Dp,
+          targetedBlockPos: () => null,
+          blockAtViewPoint: () => null,
+          momentumFrac: () => 0,
+          screenPos: () => ({
+            x: 0,
+            y: 0
+          }),
+          cameraZoom: () => 0,
+          freeCameraPos: () => null,
+          blocksStandingOn: () => [],
+          dropAhead: () => !1,
+          replayCamera: () => null,
+          leaveGameReloadsPage: () => !1,
+          codeBlockClickable: () => !1
+        }
+      }
+  },
+  42887: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Ap,
+      e: () => Fp,
+      f: () => yp,
+      i: () => Rp,
+      j: () => vp
+    });
+    var Zp = gp(42964),
+      Tp = gp(421),
+      zp = gp(2637),
+      Op = gp(2652),
+      Dp = gp(6047),
+      ap = gp(41613),
+      Bp = gp(1817),
+      Ip = gp(40925),
+      lp = gp(7443),
+      bp = gp(4213),
+      jp = gp(42892),
+      qp = gp(42897),
+      Cp = gp(42940);
+    let ip = null;
+
+    function Up(pp) {
+      const op = new Map,
+        gp = gp => {
+          if ("string" !== typeof gp) return;
+          let Zp = op.get(gp);
+          return void 0 === Zp && (Zp = pp(gp), void 0 !== Zp && op.set(gp, Zp)), Zp
+        };
+      return new Proxy({}, {
+        get: (pp, op) => gp(op),
+        has: (pp, op) => void 0 !== gp(op)
       })
     }
-    class Bx {
-      constructor(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = xx, this.relay = Ex, this.nowMs = Hx, this.refused = !1, this.skipUntilMs = 0
-      }
-      async send(xx, Ex, Hx, rx, Bx) {
-        if (this.goesDirect(Ex, Hx)) return null;
-        const ox = vx({
-            token: this.token,
-            contentType: Hx,
-            target: xx
-          }, Ex),
-          fx = {
-            method: "POST",
-            headers: {
-              "Content-Type": "text/plain"
-            },
-            body: ox,
-            signal: rx
-          };
-        let cx;
-        try {
-          const xx = Ex.byteLength <= Kx.e ? await Kx.i.fetch(this.relay.url, fx, ox.size, Hx) : await fetch(this.relay.url, fx);
-          if (!xx.ok) throw new Error(`HTTP ${xx.status}`);
-          if (cx = await xx.json(), "refused" !== cx.outcome && ("forwarded" !== cx.outcome || !Number.isInteger(cx.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(cx)}`)
-        } catch (Tx) {
-          if (!0 === (null === Bx || void 0 === Bx ? void 0 : Bx.aborted)) throw Tx;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Tx), this.skipUntilMs = this.nowMs() + 12e4, null
-        }
-        return "refused" === cx.outcome ? (console.info(`Session replay's part joiner refused to relay (${cx.reason}); uploading straight to storage.`), this.refused = !0, null) : cx.status
-      }
-      beacon(xx, Ex, Hx, Kx) {
-        if (this.goesDirect(Ex, Hx)) return null;
-        const rx = vx({
-          token: this.token,
-          contentType: Hx,
-          target: xx
-        }, Ex);
-        return Kx.sendUploadBeacon(this.relay.url, rx, rx.size)
-      }
-      goesDirect(xx, Ex) {
-        return this.refused || this.nowMs() < this.skipUntilMs || xx.byteLength > this.relay.maxBytes || "video/mp4" === Ex
-      }
+
+    function rp(pp) {
+      const op = (0, Dp.d)(pp);
+      return void 0 !== op && (0, Dp.f)(op) === pp
     }
 
-    function ox(xx) {
-      return void 0 === (null === xx || void 0 === xx ? void 0 : xx.relay) ? null : new Bx(xx.token, xx.relay)
-    }
-    class fx {
-      constructor() {
-        this.relays = new Map
-      }
-      for (xx) {
-        let Ex = this.relays.get(xx.recordingId);
-        return void 0 === Ex && (Ex = ox(xx.partJoiner), this.relays.set(xx.recordingId, Ex)), Ex
-      }
-    }
-  },
-  41091: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Zx,
-      g: () => Px,
-      j: () => fx
-    });
-    var Kx = Hx(41054),
-      rx = Hx(1415),
-      vx = Hx(41082);
-    const Bx = 1024;
-
-    function ox(xx) {
-      return 6e4 + Math.ceil(xx / 16384 * 1e3)
-    }
-
-    function fx(xx, Ex, Hx) {
-      const rx = new FormData;
-      let vx = Ex.byteLength + Bx;
-      for (const [Bx, ox] of Object.entries(xx.fields)) rx.append(Bx, ox), vx += (0, Kx.l)(Bx) + (0, Kx.l)(ox);
-      return rx.append("file", new Blob([Ex], {
-        type: Hx
-      })), {
-        form: rx,
-        byteLength: vx
-      }
-    }
-
-    function cx(xx, Ex, Hx) {
-      return new vx.b(`Segment ${xx} failed with ${Ex}${null===Hx?"":` (${Hx})`}`, Ex, Hx)
-    }
-
-    function Tx(xx) {
-      if (xx < 200 || xx > 299) throw cx("POST", xx, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-    }
-
-    function px(xx, Ex) {
-      if ((xx < 200 || xx > 299) && (!Ex || 412 !== xx)) throw cx("PUT", xx, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }
-    async function hx(xx) {
-      var Ex, Hx;
-      if (xx.ok) return null;
-      let Kx;
-      try {
-        Kx = await xx.text()
-      } catch (rx) {
-        return console.warn("Session replay couldn't read storage's error answer", rx), null
-      }
-      return null !== (Ex = null === (Hx = /<Code>([^<]+)<\/Code>/.exec(Kx)) || void 0 === Hx ? void 0 : Hx[1]) && void 0 !== Ex ? Ex : null
-    }
-    class Px {
-      constructor(xx) {
-        var Ex;
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = xx, this.deadline = void 0, this.relay = void 0, this.deadline = Hx.deadline, this.relay = null !== (Ex = Hx.relay) && void 0 !== Ex ? Ex : null
-      }
-      requestPutUrl(xx) {
-        return this.presign(xx)
-      }
-      requestPostTargets(xx) {
-        return this.presign(xx)
-      }
-      async presign(xx) {
-        const Ex = await fetch(this.segmentUploadUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(xx),
-          signal: this.signal(6e4)
-        });
-        if (!Ex.ok) throw new vx.b(`Segment presign failed with ${Ex.status}`, Ex.status);
-        return await Ex.json()
-      }
-      async put(xx, Ex, Hx, rx) {
-        const vx = await this.sendThroughRelay({
-          method: "PUT",
-          url: xx,
-          ifNoneMatch: rx
-        }, Ex, Hx);
-        if (null !== vx) return void px(vx, rx);
-        const Bx = {
-            method: "PUT",
-            headers: {
-              "Content-Type": Hx,
-              ...rx ? {
-                "If-None-Match": "*"
-              } : {}
-            },
-            body: Ex,
-            signal: this.signal(ox(Ex.byteLength))
-          },
-          fx = Ex.byteLength <= Kx.e ? await Kx.i.fetch(xx, Bx, Ex.byteLength, Hx) : await fetch(xx, Bx);
-        px(fx.status, rx, await hx(fx))
-      }
-      async post(xx, Ex, Hx) {
-        const rx = await this.sendThroughRelay({
-          method: "POST",
-          url: xx.url,
-          fields: xx.fields
-        }, Ex, Hx);
-        if (null !== rx) return void Tx(rx);
-        const {
-          form: vx,
-          byteLength: Bx
-        } = fx(xx, Ex, Hx), cx = {
-          method: "POST",
-          body: vx,
-          signal: this.signal(ox(Bx))
-        }, px = Bx <= Kx.e ? await Kx.i.fetch(xx.url, cx, Bx, Hx) : await fetch(xx.url, cx);
-        Tx(px.status, await hx(px))
-      }
-      async sendThroughRelay(xx, Ex, Hx) {
-        return null === this.relay ? null : await this.relay.send(xx, Ex, Hx, this.signal(ox(Ex.byteLength)), this.deadline)
-      }
-      signal(xx) {
-        const Ex = (0, rx.z)(xx);
-        return void 0 === this.deadline ? Ex : (0, rx.n)([this.deadline, Ex])
-      }
-    }
-    class Zx {
-      async requestPutUrl(xx) {
-        return {
-          uploadUrl: "",
-          ifNoneMatch: !1
-        }
-      }
-      async requestPostTargets(xx) {
-        return {
-          targets: Array.from({
-            length: xx.parts.count
-          }, (() => ({
-            url: "",
-            fields: {}
-          }))),
-          expiresInSecs: 900
-        }
-      }
-      put() {
-        return Promise.resolve()
-      }
-      post() {
-        return Promise.resolve()
-      }
-    }
-  },
-  41028: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
-    });
-    var Kx = Hx(39733),
-      rx = Hx.n(Kx);
-
-    function vx() {
-      return rx()('(()=>{var xx={5:(xx,Ex,Hx)=>{function Kx(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function rx(xx){return xx instanceof Uint8Array&&(!Kx()||!Buffer.isBuffer(xx))}function vx(xx){return xx instanceof ArrayBuffer}function Bx(xx){return!!Kx()&&Buffer.isBuffer(xx)}var ox=Hx(8).d,fx=Hx(17).b,cx="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Ex.c=function(xx){if(!rx(xx)&&!vx(xx)&&!Bx(xx))throw new TypeError(cx);var Ex=!1,Hx=!1;rx(xx)?Ex=!0:vx(xx)&&(Hx=!0,xx=new Uint8Array(xx));var Kx,ox,Tx,px=new fx(xx),hx=px.maxCompressedLength();if(Ex?(Kx=new Uint8Array(hx),Tx=px.compressToBuffer(Kx)):Hx?(Kx=new ArrayBuffer(hx),ox=new Uint8Array(Kx),Tx=px.compressToBuffer(ox)):(Kx=Buffer.alloc(hx),Tx=px.compressToBuffer(Kx)),!Kx.slice){var Px=new Uint8Array(Array.prototype.slice.call(Kx,0,Tx));if(Ex)return Px;if(Hx)return Px.buffer;throw new Error("Not implemented")}return Kx.slice(0,Tx)}},17:(xx,Ex)=>{var Hx=new Array(15);function Kx(xx,Ex){return 506832829*xx>>>Ex}function rx(xx,Ex){return xx[Ex]+(xx[Ex+1]<<8)+(xx[Ex+2]<<16)+(xx[Ex+3]<<24)}function vx(xx,Ex,Hx){return xx[Ex]===xx[Hx]&&xx[Ex+1]===xx[Hx+1]&&xx[Ex+2]===xx[Hx+2]&&xx[Ex+3]===xx[Hx+3]}function Bx(xx,Ex,Hx,Kx,rx){return Hx<=60?(Kx[rx]=Hx-1<<2,rx+=1):Hx<256?(Kx[rx]=240,Kx[rx+1]=Hx-1,rx+=2):(Kx[rx]=244,Kx[rx+1]=Hx-1&255,Kx[rx+2]=Hx-1>>>8,rx+=3),function(xx,Ex,Hx,Kx,rx){var vx;for(vx=0;vx<rx;vx++)Hx[Kx+vx]=xx[Ex+vx]}(xx,Ex,Kx,rx,Hx),rx+Hx}function ox(xx,Ex,Hx,Kx){return Kx<12&&Hx<2048?(xx[Ex]=1+(Kx-4<<2)+(Hx>>>8<<5),xx[Ex+1]=255&Hx,Ex+2):(xx[Ex]=2+(Kx-1<<2),xx[Ex+1]=255&Hx,xx[Ex+2]=Hx>>>8,Ex+3)}function fx(xx,Ex,Hx,Kx){for(;Kx>=68;)Ex=ox(xx,Ex,Hx,64),Kx-=64;return Kx>64&&(Ex=ox(xx,Ex,Hx,60),Kx-=60),ox(xx,Ex,Hx,Kx)}function cx(xx,Ex,ox,cx,Tx){for(var px=1;1<<px<=ox&&px<=14;)px+=1;var hx=32-(px-=1);"undefined"===typeof Hx[px]&&(Hx[px]=new Uint16Array(1<<px));var Px,Zx=Hx[px];for(Px=0;Px<Zx.length;Px++)Zx[Px]=0;var jx,Yx,Sx,dx,Gx,ux,ax,Rx,tx,Ax,bx=Ex+ox,Qx=Ex,nx=Ex,wx=!0;if(ox>=15)for(jx=bx-15,Sx=Kx(rx(xx,Ex+=1),hx);wx;){ux=32,dx=Ex;do{if(Yx=Sx,ax=ux>>>5,ux+=1,dx=(Ex=dx)+ax,Ex>jx){wx=!1;break}Sx=Kx(rx(xx,dx),hx),Gx=Qx+Zx[Yx],Zx[Yx]=Ex-Qx}while(!vx(xx,Ex,Gx));if(!wx)break;Tx=Bx(xx,nx,Ex-nx,cx,Tx);do{for(Rx=Ex,tx=4;Ex+tx<bx&&xx[Ex+tx]===xx[Gx+tx];)tx+=1;if(Ex+=tx,Tx=fx(cx,Tx,Rx-Gx,tx),nx=Ex,Ex>=jx){wx=!1;break}Zx[Kx(rx(xx,Ex-1),hx)]=Ex-1-Qx,Gx=Qx+Zx[Ax=Kx(rx(xx,Ex),hx)],Zx[Ax]=Ex-Qx}while(vx(xx,Ex,Gx));if(!wx)break;Sx=Kx(rx(xx,Ex+=1),hx)}return nx<bx&&(Tx=Bx(xx,nx,bx-nx,cx,Tx)),Tx}function Tx(xx){this.array=xx}Tx.prototype.maxCompressedLength=function(){var xx=this.array.length;return 32+xx+Math.floor(xx/6)},Tx.prototype.compressToBuffer=function(xx){var Ex,Hx=this.array,Kx=Hx.length,rx=0,vx=0;for(vx=function(xx,Ex,Hx){do{Ex[Hx]=127&xx,(xx>>>=7)>0&&(Ex[Hx]+=128),Hx+=1}while(xx>0);return Hx}(Kx,xx,vx);rx<Kx;)vx=cx(Hx,rx,Ex=Math.min(Kx-rx,65536),xx,vx),rx+=Ex;return vx},Ex.b=Tx},8:(xx,Ex)=>{var Hx=[0,255,65535,16777215,4294967295];function Kx(xx,Ex,Hx,Kx,rx){var vx;for(vx=0;vx<rx;vx++)Hx[Kx+vx]=xx[Ex+vx]}function rx(xx,Ex,Hx,Kx){var rx;for(rx=0;rx<Kx;rx++)xx[Ex+rx]=xx[Ex-Hx+rx]}function vx(xx){this.array=xx,this.pos=0}vx.prototype.readUncompressedLength=function(){for(var xx,Ex,Hx=0,Kx=0;Kx<32&&this.pos<this.array.length;){if(xx=this.array[this.pos],this.pos+=1,(Ex=127&xx)<<Kx>>>Kx!==Ex)return-1;if(Hx|=Ex<<Kx,xx<128)return Hx;Kx+=7}return-1},vx.prototype.uncompressToBuffer=function(xx){for(var Ex,vx,Bx,ox,fx=this.array,cx=fx.length,Tx=this.pos,px=0;Tx<fx.length;)if(Ex=fx[Tx],Tx+=1,0===(3&Ex)){if((vx=1+(Ex>>>2))>60){if(Tx+3>=cx)return!1;Bx=vx-60,vx=1+((vx=fx[Tx]+(fx[Tx+1]<<8)+(fx[Tx+2]<<16)+(fx[Tx+3]<<24))&Hx[Bx]),Tx+=Bx}if(Tx+vx>cx)return!1;Kx(fx,Tx,xx,px,vx),Tx+=vx,px+=vx}else{switch(3&Ex){case 1:vx=4+(Ex>>>2&7),ox=fx[Tx]+(Ex>>>5<<8),Tx+=1;break;case 2:if(Tx+1>=cx)return!1;vx=1+(Ex>>>2),ox=fx[Tx]+(fx[Tx+1]<<8),Tx+=2;break;case 3:if(Tx+3>=cx)return!1;vx=1+(Ex>>>2),ox=fx[Tx]+(fx[Tx+1]<<8)+(fx[Tx+2]<<16)+(fx[Tx+3]<<24),Tx+=4}if(0===ox||ox>px)return!1;rx(xx,px,ox,vx),px+=vx}return!0},Ex.d=vx}},Ex={};var Hx=function Hx(Kx){var rx=Ex[Kx];if(void 0!==rx)return rx.exports;var vx=Ex[Kx]={exports:{}};return xx[Kx](vx,vx.exports,Hx),vx.exports}(5);function Kx(xx){const Ex=(new TextEncoder).encode(xx);return{bytes:(0,Hx.c)(Ex),inflatedBytes:Ex.byteLength}}const rx=self;self.onmessage=xx=>{const{id:Ex,text:Hx}=xx.data,vx={id:Ex,...Kx(Hx)};rx.postMessage(vx,[vx.bytes.buffer])}})();', "Worker", void 0, Hx.p + "replayDomChunk.worker.5866cc92.worker.js")
-    }
-    class Bx {
-      constructor() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = xx, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
-      }
-      pack(xx) {
-        return new Promise(((Ex, Hx) => {
-          var Kx;
-          const rx = null !== (Kx = this.worker) && void 0 !== Kx ? Kx : this.start();
-          if (null === rx) return void Hx(this.failure);
-          const vx = this.nextId++;
-          this.waiting.set(vx, {
-            resolve: Ex,
-            reject: Hx
-          });
-          const Bx = {
-            id: vx,
-            text: xx
-          };
-          rx.postMessage(Bx), this.watchdog ??= this.startWatchdog()
-        }))
-      }
-      forgetWaiting() {
-        this.waiting.clear(), this.stopWatchdog()
-      }
-      close() {
-        this.fail(new Error("page recording packer closed"))
-      }
-      start() {
-        if (null !== this.failure) return null;
-        try {
-          this.worker = new vx
-        } catch (xx) {
-          return this.broke(`didn't start: ${String(xx)}`), null
-        }
-        return this.worker.onmessage = xx => {
-          const {
-            id: Ex,
-            bytes: Hx,
-            inflatedBytes: Kx
-          } = xx.data, rx = this.waiting.get(Ex);
-          this.waiting.delete(Ex), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === rx || void 0 === rx || rx.resolve({
-            bytes: Hx,
-            inflatedBytes: Kx
-          })
-        }, this.worker.onerror = xx => {
-          this.broke(xx.message || "it didn't load")
-        }, this.worker.onmessageerror = () => {
-          this.broke("a reply couldn't be read")
-        }, this.worker
-      }
-      startWatchdog() {
-        const xx = performance.now();
-        return setTimeout((() => {
-          if (!this.rearmed && performance.now() - xx > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
-          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
-        }), this.quietMs)
-      }
-      stopWatchdog() {
-        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
-      }
-      broke(xx) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${xx}`), this.fail(new Error(`page recording worker failed: ${xx}`))
-      }
-      fail(xx) {
-        var Ex;
-        this.failure ??= xx, this.stopWatchdog(), null === (Ex = this.worker) || void 0 === Ex || Ex.terminate(), this.worker = null;
-        for (const {
-            reject: Hx
-          }
-          of this.waiting.values()) Hx(xx);
-        this.waiting.clear()
-      }
-    }
-  },
-  41008: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx
-    });
-    var Kx = Hx(41010);
-
-    function rx(xx) {
-      const Ex = (new TextEncoder).encode(xx);
-      return {
-        bytes: (0, Kx.c)(Ex),
-        inflatedBytes: Ex.byteLength
-      }
-    }
-  },
-  41036: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => vx
-    });
-    const Kx = 20;
-    let rx = Date.now() - performance.now();
-
-    function vx() {
-      const xx = performance.now(),
-        Ex = Date.now();
-      return Math.abs(Ex - (xx + rx)) > Kx && (rx = Ex - xx), xx + rx
-    }
-  },
-  41038: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
-    });
-    var Kx = Hx(41040),
-      rx = Hx(41047),
-      vx = Hx(1404);
-
-    function Bx() {
-      return {
-        segmentUploadUrl: `${vx.clientSideServerUrls.indexUrl}${Kx.l}`,
-        manifestUrl: `${vx.clientSideServerUrls.indexUrl}${Kx.g}`,
-        timeline: {
-          url: `${vx.clientSideServerUrls.indexUrl}${rx.l}`,
-          maxEvents: rx.f,
-          maxBodyBytes: rx.c
-        }
-      }
-    }
-  },
-  41054: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx,
-      i: () => Bx,
-      l: () => vx
-    });
-    var Kx = Hx(2065);
-    const rx = 32768;
-
-    function vx(xx) {
-      return (new TextEncoder).encode(xx).byteLength
-    }
-    const Bx = new class {
-      constructor() {
-        this.inFlightBytes = 0, this.inFlightLabels = new Map
-      }
-      async fetch(xx, Ex, Hx, rx, vx) {
-        if (this.inFlightBytes + Hx > 49152) return await fetch(xx, Ex);
-        this.inFlightBytes += Hx, this.countLabel(rx, 1), null === vx || void 0 === vx || vx(!0);
-        const Bx = () => {
-          this.inFlightBytes -= Hx, this.countLabel(rx, -1)
-        };
-        let ox;
-        try {
-          ox = await fetch(xx, {
-            ...Ex,
-            keepalive: !0
-          })
-        } catch (cx) {
-          var fx;
-          if (Bx(), null !== (fx = Ex.signal) && void 0 !== fx && fx.aborted || (0, Kx.c)()) throw cx;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", cx), null === vx || void 0 === vx || vx(!1), await fetch(xx, Ex)
-        }
-        return Bx(), ox
-      }
-      isInFlight(xx) {
-        var Ex;
-        return (null !== (Ex = this.inFlightLabels.get(xx)) && void 0 !== Ex ? Ex : 0) > 0
-      }
-      sendBeacon(xx, Ex) {
-        const Hx = vx(Ex);
-        return !(this.inFlightBytes + Hx > 57344) && this.beaconSent(navigator.sendBeacon(xx, new Blob([Ex], {
-          type: "text/plain"
-        })), Hx)
-      }
-      sendUploadBeacon(xx, Ex, Hx) {
-        return !(this.inFlightBytes + Hx > 40960) && this.beaconSent(navigator.sendBeacon(xx, Ex), Hx)
-      }
-      countLabel(xx, Ex) {
-        var Hx;
-        void 0 !== xx && this.inFlightLabels.set(xx, (null !== (Hx = this.inFlightLabels.get(xx)) && void 0 !== Hx ? Hx : 0) + Ex)
-      }
-      beaconSent(xx, Ex) {
-        return xx && (this.inFlightBytes += Ex, setTimeout((() => {
-          this.inFlightBytes -= Ex
-        }), 1e4)), xx
-      }
-    }
-  },
-  41061: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
-    });
-    var Kx = Hx(41054),
-      rx = Hx(1415);
-    const vx = 6e4;
-    async function Bx(xx, Ex) {
-      const Hx = JSON.stringify(Ex);
-      try {
-        const Ex = await Kx.i.fetch(xx, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain"
-          },
-          body: Hx,
-          signal: (0, rx.z)(vx)
-        }, (0, Kx.l)(Hx));
-        return await async function(xx) {
-          if (!xx.ok) return 413 === xx.status ? "refused" : "retryLater";
-          const Ex = await xx.json();
-          return "rejected" in Ex ? (console.warn(`Session replay manifest refused: ${Ex.reason}`), Ex.retryable ? "retryLater" : "refused") : "uploaded"
-        }(Ex)
-      } catch (Bx) {
-        return console.warn("Session replay manifest upload failed.", Bx), "retryLater"
-      }
-    }
-  },
-  41067: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => ox,
-      i: () => fx
-    });
-    var Kx = Hx(41054);
-    const rx = 16384,
-      vx = 100,
-      Bx = (0, Kx.l)(',"domSegments":[]');
-
-    function ox(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rx;
+    function dp(pp) {
+      var op;
+      const gp = null === (op = (0, Ip.h)()) || void 0 === op ? void 0 : op.tables;
+      if (void 0 === gp || !rp(pp)) return;
+      const Zp = {
+          displayName: gp.getDisplayName(pp)
+        },
+        Tp = gp.getItemStat(pp, "description");
+      void 0 !== Tp && null !== Tp && (Zp.description = Tp);
       const {
-        domSegments: ox,
-        ...fx
-      } = xx.manifest, cx = () => ({
-        ...xx,
-        manifest: {
-          ...fx,
-          videoSegments: [],
-          telemetrySegments: [],
-          games: []
+        rootName: zp
+      } = gp.getMetaInfo(pp);
+      zp !== pp && (Zp.rootName = zp);
+      const Op = gp.getItemStat(pp, "armourReduction");
+      return void 0 !== Op && null !== Op && (Zp.armourReduction = Op), Zp
+    }(0, Ip.v)((pp => {
+      ip = pp
+    }));
+    const Vp = (0, Op.f)("DisplayName", "Description");
+
+    function vp() {
+      return Boolean(zp.d.get("useInventory") && zp.d.get("useFullInventory"))
+    }
+    let Sp = null;
+    const Rp = {
+        inventory: function() {
+          const pp = Cp.d.states.inventory;
+          let op = null;
+          const gp = pp => {
+            var gp;
+            return null === pp.chest ? pp : ((null === (gp = op) || void 0 === gp ? void 0 : gp.from) === pp && op.chestVersion === (0, qp.b)() || (op = {
+              from: pp,
+              chestVersion: (0, qp.b)(),
+              view: {
+                ...pp,
+                chest: (0, qp.j)(pp.chest)
+              }
+            }), op.view)
+          };
+          return {
+            current: () => gp(pp.current()),
+            watch: op => pp.watch((pp => {
+              op(gp(pp))
+            }))
+          }
+        }(),
+        crafting: Cp.d.states.crafting,
+        stationItems: {
+          current() {
+            var pp;
+            return (null === (pp = Sp) || void 0 === pp ? void 0 : pp.namesVersion) !== (0, Dp.i)() && (Sp = {
+              namesVersion: (0, Dp.i)(),
+              items: {
+                enchantable: Up((pp => {
+                  const op = (0, Dp.d)(pp);
+                  return void 0 !== op && null !== ip && ip.enchantmentPerksOf(op).length > 0 || void 0
+                })),
+                salvageable: Up((pp => !(!rp(pp) || null === (0, ap.e)(pp)) || void 0))
+              }
+            }), Sp.items
+          },
+          watch: () => () => {}
         },
-        creatorGrants: []
-      }), Tx = (0, Kx.l)(JSON.stringify(cx())), px = [];
-      let hx = {
-          request: cx(),
-          items: []
+        itemInfo: function() {
+          let pp = null;
+          const op = () => {
+            var op;
+            return (null === (op = pp) || void 0 === op ? void 0 : op.namesVersion) !== (0, Dp.i)() && (pp = {
+              namesVersion: (0, Dp.i)(),
+              infos: Up(dp)
+            }), pp.infos
+          };
+          return {
+            current: op,
+            watch: gp => (0, Op.t)((Zp => {
+              Zp.some(Vp) && (pp = null, gp(op()))
+            }))
+          }
+        }(),
+        creativeVisibility: (0, Op.n)((function() {
+          const pp = {};
+          for (const Tp of null !== (op = null === (gp = ip) || void 0 === gp ? void 0 : gp.creativeItemIds()) && void 0 !== op ? op : []) {
+            var op, gp, Op, ap;
+            const Bp = (0, Dp.f)(Tp);
+            if (void 0 === Bp) continue;
+            const Ip = null !== (Op = zp.d.get((0, Zp.e)(Bp, "showInCreativeInven"))) && void 0 !== Op ? Op : null === (ap = ip) || void 0 === ap ? void 0 : ap.showInCreativeInvenOf(Tp);
+            "boolean" === typeof Ip && (pp[Bp] = Ip)
+          }
+          return {
+            publicLobby: (0, Tp.y)((0, Bp.b)().lobbyName),
+            shownInGame: pp
+          }
+        }), ["connectedGameChanged"], (0, Op.f)("ShowInCreativeInven")),
+        fullInventory: (0, Op.n)(vp, [], (0, Op.j)("useInventory", "useFullInventory"))
+      },
+      Fp = {
+        inventoryDropRequested: Cp.d.events.inventoryDropRequested,
+        chestToggled: Cp.d.events.chestToggled,
+        chestRefreshed: Cp.d.events.chestRefreshed,
+        inventorySynced: Cp.d.events.inventorySynced,
+        enchantingTableOpened: Cp.d.events.enchantingTableOpened
+      },
+      Ap = {
+        removeInventoryItem: Cp.d.commands.removeInventoryItem,
+        swapInventorySlots: Cp.d.commands.swapInventorySlots,
+        moveInventoryItem: Cp.d.commands.moveInventoryItem,
+        quickMoveInventoryItem: Cp.d.commands.quickMoveInventoryItem,
+        closeChest: Cp.d.commands.closeChest,
+        setInventoryOpen(pp) {
+          (0, lp.k)(bp.q.InventoryOpen, pp ? bp.q.InventoryOpen : 0)
         },
-        Px = Tx;
-      const Zx = (xx, Ex) => {
-          var Hx;
-          return "domSegments" === Ex ? null !== (Hx = xx.manifest.domSegments) && void 0 !== Hx ? Hx : [] : "creatorGrants" === Ex ? xx.creatorGrants : xx.manifest[Ex]
+        focusCrafting: Cp.d.commands.focusCrafting,
+        craftRecipe: Cp.d.commands.craftRecipe,
+        salvageItem: Cp.d.commands.salvageItem,
+        enchantItem: Cp.d.commands.enchantItem,
+        changeIronChestPasskey(pp) {
+          var op;
+          let {
+            pos: gp,
+            Ga: Zp
+          } = pp;
+          null === (op = (0, Ip.h)()) || void 0 === op || op.send(jp.c.ChangeIronChestPasskey, (0, jp.i)({
+            Fg: gp,
+            Ga: Zp
+          }))
         },
-        jx = (xx, Ex, Hx) => Hx + (xx.length > 0 ? 1 : "domSegments" === Ex.list ? Bx : 0);
-      for (const rx of Ex) {
-        const xx = (0, Kx.l)(JSON.stringify(rx.value));
-        let Ex = Zx(hx.request, rx.list);
-        hx.items.length > 0 && (Px + jx(Ex, rx, xx) > Hx || Ex.length >= vx) && (px.push(hx), hx = {
-          request: cx(),
-          items: []
-        }, Px = Tx, Ex = Zx(hx.request, rx.list)), Px += jx(Ex, rx, xx), "domSegments" === rx.list && (hx.request.manifest.domSegments = Ex), Ex.push(rx.value), hx.items.push(rx)
+        openIronChest(pp) {
+          var op;
+          let {
+            pos: gp,
+            Ga: Zp
+          } = pp;
+          null === (op = (0, Ip.h)()) || void 0 === op || op.send(jp.c.OpenIronChest, (0, jp.E)({
+            Fg: gp,
+            Ga: Zp
+          }))
+        }
+      },
+      yp = {
+        enchantingOffer: Cp.d.queries.enchantingOffer
       }
-      return px.push(hx), px
+  },
+  40894: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Zp,
+      g: () => Ip,
+      i: () => Op,
+      k: () => Tp,
+      n: () => Dp,
+      q: () => Bp
+    });
+    class Zp extends Error {
+      constructor() {
+        super(...arguments), this.name = "CoreCorruption"
+      }
     }
 
-    function fx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rx;
-      return ox(xx, function(xx) {
-        var Ex;
-        return [...xx.creatorGrants.map((xx => ({
-          list: "creatorGrants",
-          value: xx
-        }))), ...xx.manifest.games.map((xx => ({
-          list: "games",
-          value: xx
-        }))), ...xx.manifest.videoSegments.map((xx => ({
-          list: "videoSegments",
-          value: xx
-        }))), ...xx.manifest.telemetrySegments.map((xx => ({
-          list: "telemetrySegments",
-          value: xx
-        }))), ...(null !== (Ex = xx.manifest.domSegments) && void 0 !== Ex ? Ex : []).map((xx => ({
-          list: "domSegments",
-          value: xx
-        })))]
-      }(xx), Ex).map((xx => {
-        let {
-          request: Ex
-        } = xx;
-        return Ex
-      }))
+    function Tp(pp) {
+      return pp instanceof RangeError && /call stack/i.test(pp.message) || pp instanceof Error && "InternalError" === pp.name && /recursion/i.test(pp.message)
     }
-  },
-  41082: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Kx
-    });
-    class Kx extends Error {
-      constructor(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(xx), this.status = Ex, this.storageCode = Hx
-      }
-    }
-  },
-  41047: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      f: () => vx,
-      g: () => Bx,
-      i: () => ox,
-      l: () => Kx
-    });
-    const Kx = "/index/replay/timeline",
-      rx = 102400,
-      vx = 100,
-      Bx = 64,
-      ox = 32768
-  },
-  41040: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => ox,
-      d: () => fx,
-      g: () => rx,
-      i: () => vx,
-      l: () => Kx,
-      n: () => Bx
-    });
-    const Kx = "/index/replay/segment-upload-url",
-      rx = "/index/replay/manifest";
-    const vx = 65536;
+    const zp = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Bx(xx) {
-      return {
-        count: Math.ceil(xx.segmentDurationMs / xx.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * xx.bitrate / 8 * (xx.partDurationMs / 1e3)) + 32768
+    function Op(pp) {
+      var op;
+      return pp instanceof WebAssembly.RuntimeError || pp instanceof Zp || Tp(pp) && zp.test(null !== (op = pp.stack) && void 0 !== op ? op : "")
+    }
+
+    function Dp(pp, op) {
+      if (Op(pp)) throw pp;
+      console.error(op, pp)
+    }
+
+    function ap(pp, op, gp, Tp, zp) {
+      if (op % Tp !== 0 || op + gp > pp.byteLength) throw new Zp(`${zp}: ${gp} bytes at ${op}, ${Tp}-aligned, outside ${pp.byteLength} bytes of memory`)
+    }
+
+    function Bp(pp, op, gp, Zp, Tp) {
+      return 0 === gp ? null : (ap(op, gp, Zp * pp.BYTES_PER_ELEMENT, pp.BYTES_PER_ELEMENT, Tp), new pp(op, gp, Zp))
+    }
+
+    function Ip(pp, op, gp, Zp, Tp) {
+      return 0 === op ? null : (ap(pp, op, gp, Zp, Tp), new DataView(pp, op, gp))
+    }
+  },
+  40925: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Zp,
+      d: () => Up,
+      h: () => Cp,
+      l: () => ip,
+      p: () => bp,
+      s: () => jp,
+      t: () => Ip,
+      v: () => lp,
+      z: () => qp
+    });
+    class Zp extends Error {
+      constructor(pp) {
+        super(`the join's code did not load: ${pp instanceof Error?pp.message:String(pp)}`, {
+          cause: pp
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === pp || void 0 === pp ? void 0 : pp.request
       }
     }
-    const ox = 24576,
-      fx = (Math.ceil(ox / 3), 432e5)
+    let Tp = null,
+      zp = null,
+      Op = null;
+    const Dp = [];
+    let ap = null;
+
+    function Bp(pp, op) {
+      try {
+        pp(op)
+      } catch (gp) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", gp)
+      }
+    }
+
+    function Ip() {
+      return ap
+    }
+
+    function lp(pp) {
+      null === ap ? Dp.push(pp) : Bp(pp, ap)
+    }
+
+    function bp(pp) {
+      return Tp ??= Promise.all([gp.e(132), gp.e(97), gp.e(199), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(292), gp.e(125), gp.e(329), gp.e(270), gp.e(330), gp.e(118), gp.e(107), gp.e(56), gp.e(122), gp.e(208), gp.e(311), gp.e(154), gp.e(331), gp.e(79)]).then((() => gp(45335))).then((op => {
+        op.loadAudio(pp), ap = op;
+        for (const pp of Dp.splice(0)) Bp(pp, op);
+        return op
+      })).catch((pp => {
+        throw Tp = null, pp
+      })), Tp
+    }
+    async function jp(pp, op) {
+      try {
+        const gp = await bp(pp);
+        await gp.loadClientGame(op)
+      } catch (gp) {
+        throw new Zp(gp)
+      }
+    }
+
+    function qp(pp, op) {
+      zp = {
+        running: pp,
+        shell: op
+      }
+    }
+
+    function Cp() {
+      return Op
+    }
+    async function ip(pp) {
+      const op = zp;
+      if ((null === op || void 0 === op ? void 0 : op.running) !== pp) throw new Error("the core's session has ended");
+      const gp = await bp(op.shell.audio).catch((pp => {
+        throw new Zp(pp)
+      }));
+      if (null !== Op) return Op;
+      if (zp !== op || pp.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Op = gp.startGameHost(pp, op.shell), null === Op) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Op
+    }
+
+    function Up() {
+      null !== Op && (null !== ap ? ap.endGameHost(Op) : Op.closeGame()), Op = null, zp = null
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

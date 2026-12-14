@@ -1,401 +1,688 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  37189: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx
+  41309: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Up
     });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(76),
-      Bx = Hx(6476),
-      ox = Hx(1482);
+    var Zp = gp(1607),
+      Tp = gp(64),
+      zp = gp(79),
+      Op = gp(1521),
+      Dp = gp(1396),
+      ap = gp.n(Dp),
+      Bp = gp(2348),
+      Ip = gp(1875),
+      lp = gp(1631),
+      bp = gp(1981),
+      jp = gp(2255),
+      qp = gp(1977),
+      Cp = gp(1620);
+    const ip = 14;
 
-    function fx(xx) {
+    function Up(pp) {
       let {
-        locked: Ex,
-        children: Hx
-      } = xx;
-      const Kx = (0, vx.useRef)(null),
-        fx = (0, Bx.h)(Kx, "y");
-      return (0, ox.jsx)("div", {
-        ref: Kx,
-        className: rx()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: fx.before,
-          CreateCustomLobbyBodyMoreBelow: fx.after
+        className: op,
+        triggerElementRef: gp,
+        options: Dp
+      } = pp;
+      const {
+        t: Up
+      } = (0, Op.D)(), [rp, dp] = (0, Tp.useState)(!1), [Vp, vp] = (0, Tp.useState)({
+        x: 0,
+        y: 0
+      }), Sp = (0, Tp.useRef)(null);
+      (0, Tp.useEffect)((() => {
+        let pp = null;
+        const op = op => {
+            pp = {
+              x: op.clientX,
+              y: op.clientY
+            }
+          },
+          Zp = op => {
+            if (null === pp || !(0, qp.d)(pp, op)) return;
+            pp = null;
+            const gp = ip * (0, Bp.getRemInPx)();
+            vp({
+              x: Math.min(op.clientX, window.innerWidth - gp - 5),
+              y: op.clientY
+            }), dp((pp => !pp))
+          },
+          Tp = pp => {
+            var op;
+            null !== (op = Sp.current) && void 0 !== op && op.contains(pp.relatedTarget) || dp(!1)
+          },
+          zp = gp.current;
+        return zp.addEventListener("pointerdown", op), zp.addEventListener("pointerup", Zp), zp.addEventListener("mouseleave", Tp), () => {
+          zp.removeEventListener("pointerdown", op), zp.removeEventListener("pointerup", Zp), zp.removeEventListener("mouseleave", Tp)
+        }
+      }), [gp]), (0, Tp.useEffect)((() => {
+        if (rp) return (0, jp.d)("pointerdown", (pp => {
+          !Sp.current || Sp.current.contains(pp.target) || gp.current.contains(pp.target) || dp(!1)
+        }))
+      }), [rp, gp]), (0, Tp.useLayoutEffect)((() => {
+        if (!rp || !Sp.current) return;
+        const pp = Sp.current.getBoundingClientRect().height,
+          op = Math.max(5, window.innerHeight - pp - 5);
+        Vp.y > op && vp({
+          x: Vp.x,
+          y: op
+        })
+      }), [rp, Vp]), (0, lp.p)("popup", Sp, (() => {
+        dp(!1)
+      }), rp);
+      const Rp = Dp.filter((pp => !1 !== pp.show));
+      return rp && 0 !== Rp.length ? (0, zp.createPortal)((0, Cp.jsx)(Zp.b, {
+        level: 3,
+        surface: "raised",
+        ref: Sp,
+        className: ap()("FloatingActions", {
+          [op]: op
         }),
-        "data-pad-ignore": Ex || void 0,
-        children: Hx
+        style: {
+          width: `${ip}rem`,
+          top: Vp.y,
+          left: Vp.x
+        },
+        children: Rp.map((pp => {
+          let {
+            icon: op,
+            text: gp,
+            onPointerDown: Zp,
+            analyticsClick: Tp
+          } = pp;
+          return (0, Cp.jsxs)("div", {
+            className: "FloatingAction",
+            "data-pad-focusable": !0,
+            onPointerUp: pp => {
+              void 0 !== Tp && (0, bp.reportAnalyticsClick)(Tp), Zp(pp), dp(!1), pp.stopPropagation()
+            },
+            children: [(0, Cp.jsx)(Ip.e, {
+              name: op
+            }), (0, Cp.jsx)("div", {
+              children: Up(gp)
+            })]
+          }, gp)
+        }))
+      }), function() {
+        var pp;
+        return null !== (pp = document.querySelector(".WholeAppWrapperInner")) && void 0 !== pp ? pp : document.body
+      }()) : null
+    }
+  },
+  41314: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => lp
+    });
+    var Zp = gp(2637),
+      Tp = gp(4260),
+      zp = gp(41323),
+      Op = gp(41327);
+    const Dp = {
+      kick: "lobbyManageEntry:kicked",
+      ban: "lobbyManageEntry:banned",
+      unban: "lobbyManageEntry:unbanned"
+    };
+
+    function ap(pp, op) {
+      return async () => function(pp, op, gp) {
+        return null === op ? {
+          message: {
+            key: "lobbyManageEntry:noAnswer"
+          },
+          next: null
+        } : op.ok ? {
+          message: {
+            key: Dp[pp.type]
+          },
+          next: gp
+        } : {
+          message: {
+            fromServer: op.message
+          },
+          next: null
+        }
+      }(pp, await (0, zp.g)(pp), op())
+    }
+
+    function Bp(pp) {
+      return {
+        kind: "act",
+        icon: "gavel",
+        text: "lobbyManageEntry:ban",
+        destructive: !0,
+        confirm: "lobbyManageEntry:banConfirm",
+        analyticsClick: {
+          id: "lobby_manage.ban",
+          value: "profile_card"
+        },
+        run: ap({
+          type: "ban",
+          name: pp
+        }, (() => function(pp) {
+          return {
+            kind: "act",
+            icon: "user-unlock",
+            text: "lobbyManageEntry:unban",
+            destructive: !1,
+            confirm: null,
+            analyticsClick: {
+              id: "lobby_manage.unban",
+              value: "profile_card"
+            },
+            run: ap({
+              type: "unban",
+              name: pp
+            }, (() => null))
+          }
+        }(pp)))
+      }
+    }
+
+    function Ip(pp, op) {
+      if (null === pp) return [];
+      const gp = [],
+        Zp = function(pp, op) {
+          var gp, Zp;
+          return null !== (gp = null !== (Zp = pp.here.find((pp => pp.name === op))) && void 0 !== Zp ? Zp : pp.away.find((pp => pp.name === op))) && void 0 !== gp ? gp : null
+        }(pp, op);
+      var zp, Dp;
+      null !== Zp && void 0 !== Zp && Zp.can.kick && gp.push((zp = op, Dp = Zp.can.ban, {
+        kind: "act",
+        icon: "person-falling-burst",
+        text: "lobbyManageEntry:kick",
+        destructive: !1,
+        confirm: null,
+        analyticsClick: {
+          id: "lobby_manage.kick",
+          value: "profile_card"
+        },
+        run: ap({
+          type: "kick",
+          name: zp
+        }, (() => Dp ? Bp(zp) : null))
+      })), null !== Zp && void 0 !== Zp && Zp.can.ban && gp.push(Bp(op));
+      const Ip = null !== Zp && (0, Op.k)(Zp).length > 0;
+      let lp = "lobbyManageEntry:manageLobby";
+      return Ip && (lp = "none" === Zp.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), gp.push({
+        kind: "leave",
+        icon: "users-gear",
+        text: lp,
+        destructive: !1,
+        onClick: () => {
+          (0, Tp.i)({
+            page: "players",
+            focusName: op,
+            source: Ip ? "profile_card_role" : "profile_card"
+          })
+        }
+      }), gp
+    }
+
+    function lp(pp) {
+      var op;
+      return Ip(null !== (op = Zp.d.get("lobbyManage")) && void 0 !== op ? op : null, pp)
+    }
+  },
+  41323: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Ip,
+      g: () => ap
+    });
+    var Zp = gp(1981),
+      Tp = gp(2637),
+      zp = gp(2611);
+    const Op = 1e4;
+    let Dp = 0;
+
+    function ap(pp) {
+      const op = ++Dp;
+      return new Promise((gp => {
+        const Dp = op => {
+            ap(), clearTimeout(Bp), !1 === (null === op || void 0 === op ? void 0 : op.ok) && (0, Zp.reportAnalyticsClick)({
+              id: "lobby_manage.refused",
+              value: pp.type
+            }), gp(op)
+          },
+          ap = Tp.d.subscribe("lobbyManage", (pp => {
+            const gp = function(pp, op) {
+              var gp;
+              return null !== (gp = null === pp || void 0 === pp ? void 0 : pp.results.find((pp => pp.requestId === op))) && void 0 !== gp ? gp : null
+            }(pp, op);
+            null !== gp && Dp(gp)
+          })),
+          Bp = setTimeout((() => {
+            Dp(null)
+          }), Op);
+        zp.gameBridge.send("lobbyManage", {
+          ...pp,
+          requestId: op
+        })
+      }))
+    }
+    const Bp = [{
+      translationKey: "lobbyManageEntry:noAnswer"
+    }];
+    class Ip {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ap;
+        this.onChange = pp, this.sendAction = op, this.pending = new Map, this.statuses = new Map
+      }
+      send(pp, op, gp) {
+        var Zp;
+        return this.statuses.delete(op), this.pending.set(op, (null !== (Zp = this.pending.get(op)) && void 0 !== Zp ? Zp : 0) + 1), this.sendAction(pp).then((pp => {
+          var Zp;
+          const Tp = null !== pp && void 0 !== pp ? pp : {
+              requestId: -1,
+              ok: !1,
+              message: Bp
+            },
+            zp = (null !== (Zp = this.pending.get(op)) && void 0 !== Zp ? Zp : 1) - 1;
+          zp > 0 ? this.pending.set(op, zp) : this.pending.delete(op);
+          const Op = !Tp.ok || Tp.message.length > 0 ? Tp.message : null === gp ? null : [gp];
+          return null !== Op && this.statuses.set(op, {
+            ok: Tp.ok,
+            text: Op,
+            until: Date.now() + 4e3
+          }), this.onChange(), Tp
+        }))
+      }
+      show(pp, op) {
+        this.statuses.set(pp, {
+          ...op,
+          until: Date.now() + 4e3
+        }), this.onChange()
+      }
+      expire(pp) {
+        for (const [op, gp] of this.statuses) gp.until <= pp && this.statuses.delete(op)
+      }
+      nextDeadline() {
+        let pp = null;
+        for (const gp of this.statuses.values()) {
+          var op;
+          pp = Math.min(null !== (op = pp) && void 0 !== op ? op : 1 / 0, gp.until)
+        }
+        return pp
+      }
+      statusOf(pp, op) {
+        const gp = this.statuses.get(pp);
+        return !gp || gp.until <= op ? null : {
+          ok: gp.ok,
+          text: gp.text
+        }
+      }
+      isPending(pp) {
+        return this.pending.has(pp)
+      }
+    }
+  },
+  41327: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp,
+      i: () => lp,
+      j: () => Ip,
+      k: () => Bp,
+      o: () => Op,
+      p: () => Zp,
+      t: () => zp
+    });
+    const Zp = 2;
+
+    function Tp(pp, op, gp) {
+      const Zp = pp.filter((pp => pp.name !== op)),
+        Tp = Zp.filter((pp => "none" === pp.role)).sort(((pp, op) => op.at - pp.at)),
+        zp = Zp.filter((pp => "none" !== pp.role)).sort(((pp, op) => gp.indexOf(pp.role) - gp.indexOf(op.role) || op.at - pp.at));
+      return [...pp.some((pp => pp.name === op)) && null !== op ? [op] : [], ...[...Tp, ...zp].map((pp => pp.name))]
+    }
+
+    function zp(pp, op) {
+      const gp = pp.banned.map((pp => pp.name)),
+        Zp = new Set(gp);
+      return {
+        here: Tp(pp.here, op, pp.roles.map((pp => pp.role))),
+        away: pp.away.filter((pp => !Zp.has(pp.name))).map((pp => pp.name)),
+        banned: gp
+      }
+    }
+
+    function Op(pp, op, gp) {
+      const Zp = new Set([...pp.here, ...pp.away, ...pp.banned]),
+        Tp = zp(op, gp),
+        Op = op => {
+          const gp = Tp[op].filter((pp => !Zp.has(pp)));
+          for (const pp of gp) Zp.add(pp);
+          return [...pp[op], ...gp]
+        };
+      return {
+        here: Op("here"),
+        away: Op("away"),
+        banned: Op("banned")
+      }
+    }
+
+    function Dp(pp, op) {
+      const gp = pp.here.find((pp => pp.name === op));
+      if (gp) return {
+        section: "here",
+        player: gp
+      };
+      const Zp = pp.banned.find((pp => pp.name === op));
+      if (Zp) return {
+        section: "banned",
+        bannedAt: Zp.at
+      };
+      const Tp = pp.away.find((pp => pp.name === op));
+      return Tp ? {
+        section: "away",
+        player: Tp
+      } : {
+        section: "gone"
+      }
+    }
+    const ap = {
+      gamemode: !1,
+      roles: [],
+      fixedRole: null,
+      kick: !1,
+      ban: !1,
+      unban: !1
+    };
+
+    function Bp(pp) {
+      const op = pp.can.roles.filter((op => "none" !== op || "none" !== pp.role));
+      return op.some((op => op !== pp.role)) ? op : []
+    }
+
+    function Ip(pp, op) {
+      if ("banned" === pp.section) return {
+        ...ap,
+        unban: !0
+      };
+      if ("gone" === pp.section) return ap;
+      const {
+        player: gp
+      } = pp, Zp = "here" === pp.section, Tp = Bp(gp), zp = Zp && op && null !== gp.gamemode && gp.can.gamemode;
+      return {
+        gamemode: zp,
+        roles: Tp,
+        fixedRole: 0 !== Tp.length || "none" === gp.role && !zp ? null : gp.role,
+        kick: Zp && gp.can.kick,
+        ban: gp.can.ban,
+        unban: !1
+      }
+    }
+
+    function lp(pp, op) {
+      return pp.here.filter((pp => pp.name !== op && "none" === pp.role && pp.can.kick)).length
+    }
+  },
+  7539: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Dp
+    });
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(1620);
+
+    function Dp(pp) {
+      let {
+        columns: op,
+        rows: gp,
+        getRowKey: Tp,
+        renderRow: Dp,
+        className: ap
+      } = pp;
+      return (0, Op.jsxs)("table", {
+        className: zp()("Table", ap),
+        children: [(0, Op.jsx)("thead", {
+          children: (0, Op.jsx)("tr", {
+            children: op.map((pp => (0, Op.jsx)("th", {
+              children: pp.header
+            }, pp.key)))
+          })
+        }), (0, Op.jsx)("tbody", {
+          children: gp.map(((pp, op) => (0, Op.jsx)(Zp.Fragment, {
+            children: Dp(pp, op)
+          }, Tp(pp))))
+        })]
       })
     }
   },
-  40380: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      showFirstWorldSetupPopup: () => Sx
+  41785: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => zp
     });
-    Hx(7314), Hx(37169);
-    var Kx = Hx(6524),
-      rx = Hx(76),
-      vx = Hx(2837),
-      Bx = Hx(1391),
-      ox = Hx(1662),
-      fx = Hx(37189),
-      cx = Hx(1700),
-      Tx = Hx(7323),
-      px = Hx(1772),
-      hx = Hx(1505),
-      Px = Hx(2764),
-      Zx = Hx(37183),
-      jx = Hx(6521),
-      Yx = Hx(1482);
+    var Zp = gp(64),
+      Tp = gp(4239);
 
-    function Sx(xx) {
-      const Ex = {
-        requested: !1,
-        closed: !1,
-        requestClose: () => {}
-      };
-      ox.NotificationProvider.showCustomPopup({
-        body: Hx => (0, Yx.jsx)(dx, {
-          flow: Ex,
-          close: Hx,
-          ...xx
-        }),
-        middleScreenPopupClassName: "CreateCustomLobbyPopup",
-        ignoreBackgroundPress: !0,
-        onExitButton: () => {
-          Ex.requestClose("x")
-        },
-        dismiss: () => {
-          Ex.requestClose("back")
-        },
-        onClose: () => {
-          Ex.closed = !0, Ex.requested || (0, jx.l)("none")
-        }
-      })
+    function zp() {
+      const pp = (0, Tp.h)("lobbyLeaderboardInfo");
+      return (0, Zp.useMemo)((() => function(pp) {
+        if (null === pp) return null;
+        const op = Object.entries(pp),
+          gp = op.filter((pp => {
+            let [, op] = pp;
+            return void 0 !== op
+          }));
+        if (gp.length === op.length) return pp;
+        const Zp = Object.fromEntries(gp),
+          Tp = Object.keys(pp).filter((pp => !Object.hasOwn(Zp, pp)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Tp.join(", ")}`), Zp
+      }(pp)), [pp])
     }
-
-    function dx(xx) {
-      let {
-        flow: Ex,
-        close: Hx,
-        onCreating: ox,
-        onCreated: Sx,
-        onFailedClosed: dx,
-        join: Gx
-      } = xx;
-      const {
-        t: ux
-      } = (0, Bx.J)(), [ax, Rx] = (0, rx.useState)(Kx.A), [tx, Ax] = (0, rx.useState)(!1), [bx, Qx] = (0, rx.useState)(!1), [nx, wx] = (0, rx.useState)(""), Dx = (0, rx.useRef)(performance.now()), Fx = (0, Px.b)();
-      (0, rx.useEffect)((() => {
-        (0, jx.q)()
-      }), []);
-      const Xx = () => (performance.now() - Dx.current) / 1e3,
-        qx = xx => ({
-          isEnabled: () => ax.plugins[xx],
-          JQ: Ex => {
-            (0, jx.m)({
-              plugin: xx,
-              enabled: Ex
-            }), Rx({
-              ...ax,
-              plugins: {
-                ...ax.plugins,
-                [xx]: Ex
+  },
+  44602: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      LegacyLobbyLeaderboard: () => Ap
+    });
+    var Zp = gp(64),
+      Tp = gp(41785),
+      zp = gp(2552),
+      Op = gp(756),
+      Dp = gp(20),
+      ap = gp(1396),
+      Bp = gp.n(ap),
+      Ip = gp(41309),
+      lp = gp(4786),
+      bp = gp(5373),
+      jp = gp(4805),
+      qp = gp(4794),
+      Cp = gp(6346),
+      ip = gp(41314),
+      Up = gp(18),
+      rp = gp(2675),
+      dp = gp(4191),
+      Vp = gp(421),
+      vp = gp(7539),
+      Sp = gp(2670),
+      Rp = gp(106),
+      Fp = gp(1620);
+    const Ap = (0, Zp.memo)((function() {
+      const pp = (0, Tp.c)(),
+        op = (0, Sp.i)("players"),
+        gp = (0, Sp.i)("lobbyLeaderboardRows"),
+        Dp = (0, Sp.i)("hiddenPlayerNames"),
+        ap = (0, Zp.useRef)(null),
+        [Bp, Ip] = (0, Zp.useReducer)((pp => pp + 1), 0);
+      return (0, Zp.useEffect)((() => (0, rp.c)((() => {
+        Ip()
+      }))), []), (0, Fp.jsx)("div", {
+        className: "LegacyLobbyLeaderboardContainer Menu",
+        children: (0, Fp.jsx)("div", {
+          className: "MenuBody",
+          children: function() {
+            if (!pp) return (0, Fp.jsx)(Fp.Fragment, {});
+            const Zp = [...op.ids],
+              Tp = {},
+              Bp = {};
+            for (const pp of Zp) {
+              var Ip, lp;
+              Tp[pp] = null === (Ip = gp[pp]) || void 0 === Ip ? void 0 : Ip.colour;
+              const op = null === (lp = gp[pp]) || void 0 === lp ? void 0 : lp.values;
+              op && (Bp[pp] = {
+                ...op
+              })
+            }
+            const jp = Object.keys(pp);
+            jp.sort(((op, gp) => pp[op].sortPriority - pp[gp].sortPriority)), Zp.sort(((op, gp) => {
+              if (!Bp[op] || !Bp[gp]) return 0;
+              for (const Zp of jp) {
+                const Tp = Bp[op][Zp],
+                  zp = Bp[gp][Zp];
+                let Op = 0;
+                if ("string" == typeof Tp && "string" == typeof zp ? Op = Tp.localeCompare(zp) : "number" == typeof Tp && "number" == typeof zp ? Op = Tp - zp : "number" == typeof Tp && "string" == typeof zp ? Op = 1 : "string" == typeof Tp && "number" == typeof zp && (Op = -1), Op) return Op * ("ascending" === pp[Zp].sortOrder ? 1 : -1)
               }
+              return 0
+            }));
+            for (const pp of Zp) {
+              var qp, Cp, ip;
+              const {
+                name: Zp,
+                ranks: Tp,
+                cosmetics: zp
+              } = op.byId[pp], Dp = [], ap = null !== (qp = null === (Cp = gp[pp]) || void 0 === Cp || null === (ip = Cp.tags) || void 0 === ip ? void 0 : ip.flatMap((pp => 0 === pp.length ? pp : [...pp, String.fromCharCode(8198)]))) && void 0 !== qp ? qp : [];
+              Dp.push(...ap), Dp.push(...(0, Vp.m)(Tp, Zp, (null === zp || void 0 === zp ? void 0 : zp.nameColour) === Op.c || null === zp || void 0 === zp ? void 0 : zp.nameColour)), Bp[pp] ??= {}, Bp[pp].name = Dp
+            }
+
+            function Up(pp, gp) {
+              if (Bp[pp] && void 0 !== Bp[pp][gp]) {
+                if ("name" === gp) {
+                  const {
+                    name: Zp,
+                    cosmetics: Tp
+                  } = op.byId[pp];
+                  return (0, Fp.jsxs)("div", {
+                    className: "PlayerPfpAndName",
+                    children: [Tp && (0, Fp.jsx)(dp.d, {
+                      cosmetics: Tp
+                    }), " ", (0, Fp.jsx)(zp.d, {
+                      text: Bp[pp][gp],
+                      friendBadgeFor: (0, rp.d)(Zp, Dp) ? Zp : void 0
+                    })]
+                  })
+                }
+                return (0, Fp.jsx)(zp.d, {
+                  text: Bp[pp][gp]
+                })
+              }
+              return ""
+            }
+            const Sp = Object.keys(pp).filter((op => !0 !== pp[op].hidden)).map((op => {
+              var gp;
+              return {
+                key: op,
+                header: (0, Fp.jsx)("div", {
+                  className: "LobbyLeaderboardHeaderText",
+                  children: (0, Fp.jsx)(zp.d, {
+                    text: null !== (gp = pp[op].displayName) && void 0 !== gp ? gp : ""
+                  })
+                })
+              }
+            }));
+            return (0, Fp.jsx)("div", {
+              ref: ap,
+              className: "LegacyLobbyLeaderboard",
+              children: (0, Fp.jsx)(vp.b, {
+                columns: Sp,
+                rows: Zp,
+                getRowKey: pp => pp,
+                renderRow: gp => {
+                  const Zp = gp !== op.localId;
+                  return (0, Fp.jsx)(yp, {
+                    playerId: gp,
+                    playerName: op.byId[gp].name,
+                    isOtherPlayer: Zp,
+                    opensProfileCard: (0, bp.h)(Zp, op.byId[gp].name, Dp),
+                    lobbyLeaderboardInfo: pp,
+                    getPlayerValue: Up,
+                    playerColors: Tp
+                  })
+                }
+              })
+            })
+          }()
+        })
+      })
+    }));
+
+    function yp(pp) {
+      let {
+        playerId: op,
+        playerName: gp,
+        isOtherPlayer: Tp,
+        opensProfileCard: zp,
+        lobbyLeaderboardInfo: Op,
+        getPlayerValue: ap,
+        playerColors: rp
+      } = pp;
+      const dp = (0, Zp.useRef)(null);
+      (0, Zp.useEffect)((() => () => {
+        lp.e.closeIfOwner(dp)
+      }), []);
+      const Vp = {
+          icon: "flag",
+          text: "Report",
+          onClick: () => {
+            Dp.e.Zl("OpenReportMenu", {
+              playerEId: op,
+              playerName: gp,
+              dD: null,
+              serverChatMsgId: null
             })
           }
-        }),
-        gx = xx => {
-          (0, jx.i)(xx, Xx()), Ex.requested = !0, Qx(!0), ox(!0), wx(""), (0, jx.o)(ax), vx.c.createPersonalWorld(ax).then((xx => {
-            ox(!1);
-            const Kx = Sx(xx);
-            !Ex.closed && Fx.current ? (Hx(), Gx(xx)) : Kx || (0, jx.l)("Ap")
-          }), (xx => {
-            if (console.error("Failed to create personal world:", xx), ox(!1), Ex.requested = !1, Ex.closed || !Fx.current) return (0, jx.l)("none"), void dx(xx);
-            wx(xx.message), Qx(!1)
-          }))
-        };
-      (0, rx.useLayoutEffect)((() => {
-        Ex.requestClose = xx => {
-          if (Ex.requested || nx) return (0, jx.i)(xx, Xx()), void Hx();
-          gx(xx)
-        }
-      }));
-      const Vx = (0, jx.g)(ax, ux);
-      return (0, Yx.jsxs)("div", {
-        className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, Yx.jsx)(hx.e, {
-          children: ux("homePage:myWorld")
-        }), (0, Yx.jsxs)("div", {
-          className: "FirstWorldSetupLead",
-          children: [(0, Yx.jsx)("div", {
-            className: "FirstWorldSetupSummary",
-            children: Vx
-          }), (0, Yx.jsx)(px.m, {
-            className: "FirstWorldSetupPlay",
-            padDefaultFocus: !0,
-            loading: bx,
-            onClick: () => {
-              gx("play")
-            },
-            children: ux("general:play")
-          }), nx && (0, Yx.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: nx
-          }), (0, Yx.jsxs)("button", {
-            type: "button",
-            className: "FirstWorldSetupCustomise",
-            "aria-expanded": tx,
-            disabled: bx,
-            onClick: () => {
-              tx || (0, jx.k)(), Ax(!tx)
-            },
-            children: [ux("general:customize"), (0, Yx.jsx)(cx.c, {
-              name: tx ? "caret-up" : "caret-down"
-            })]
-          })]
-        }), tx && (0, Yx.jsx)(fx.e, {
-          locked: bx,
-          children: (0, Yx.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [(0, Yx.jsx)(Zx.d, {
-              value: ax.defaultGamemode,
-              onChange: xx => {
-                (0, Kx.B)(xx) && xx !== ax.defaultGamemode && ((0, jx.m)({
-                  defaultGamemode: xx
-                }), Rx({
-                  ...ax,
-                  defaultGamemode: xx
-                }))
-              },
-              showAll: !1,
-              disabled: bx
-            }), (0, Yx.jsx)(Zx.g, {
-              mapTypes: Kx.j,
-              value: ax.mapType,
-              onChange: xx => {
-                (0, Kx.C)(xx) && xx !== ax.mapType && ((0, jx.m)({
-                  mapType: xx
-                }), Rx({
-                  ...ax,
-                  mapType: xx
-                }))
-              },
-              showAll: !1,
-              disabled: bx
-            }), (0, Yx.jsx)(Tx.b, {
-              callbacks: {
-                dayNight: qx("dayNight"),
-                fallDamage: qx("fallDamage"),
-                survivalGuns: qx("survivalGuns")
-              },
-              disabled: bx,
-              advancedMode: !1
-            })]
-          })
-        })]
-      })
-    }
-  },
-  7323: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Tx
-    });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(6524),
-      Bx = Hx(1391),
-      ox = Hx(1475),
-      fx = Hx(1482);
-    const cx = [...vx.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
-
-    function Tx(xx) {
-      const {
-        disabled: Ex,
-        hideWrapper: Hx
-      } = xx, {
-        t: Kx
-      } = (0, Bx.J)(), rx = (xx.advancedMode ? cx.map((Ex => [Ex, xx.callbacks[Ex]])) : vx.l.map((Ex => [Ex, xx.callbacks[Ex]]))).map((xx => {
-        let [Hx, Kx] = xx;
-        return (0, fx.jsx)(px, {
-          plugin: Hx,
-          callbacks: Kx,
-          disabled: Ex
-        }, Hx)
-      }));
-      return Hx ? (0, fx.jsx)("div", {
-        className: "PluginsGrid",
-        children: rx
-      }) : (0, fx.jsxs)("div", {
-        className: "BloxdForm",
-        children: [(0, fx.jsx)("div", {
-          className: "SectionTitle",
-          children: Kx("worldBuilder:pluginsSection")
-        }), (0, fx.jsx)(ox.b, {
-          level: 2,
-          className: "PluginsGrid SectionBody",
-          children: rx
-        })]
-      })
-    }
-
-    function px(xx) {
-      let {
-        plugin: Ex,
-        callbacks: {
-          isEnabled: Hx,
-          JQ: Kx
         },
-        disabled: vx
-      } = xx;
-      const {
-        t: cx
-      } = (0, Bx.J)(), Tx = Hx();
-      return (0, fx.jsxs)(ox.b, {
-        level: 2,
-        className: rx()("PluginCard", {
-          PluginCardEnabled: Tx,
-          PluginCardDisabledForm: vx
-        }),
-        "data-pad-focusable": !0,
-        "aria-disabled": vx || void 0,
-        onClick: () => {
-          vx || Kx(!Tx)
-        },
-        children: [(0, fx.jsx)("div", {
-          className: "PluginCardIcon",
-          children: (0, fx.jsx)("img", {
-            src: `/textures/games/classic/customGames/${Ex}.png`,
-            alt: Ex
+        vp = () => ({
+          ...(0, bp.f)(op, gp),
+          showLocation: !1,
+          status: null,
+          extraActions: [Vp],
+          moderationActions: null === gp ? [] : (0, ip.c)(gp),
+          friendRequestSource: "leaderboard"
+        });
+      return (0, Fp.jsxs)("tr", {
+        ref: dp,
+        "data-pad-focusable": zp || void 0,
+        [lp.h]: zp || void 0,
+        onClick: zp ? () => {
+          var pp;
+          lp.e.toggle(dp, {
+            ...vp(),
+            anchor: null !== (pp = dp.current.querySelector(".PlayerPfpAndName")) && void 0 !== pp ? pp : dp.current
           })
-        }), (0, fx.jsxs)("div", {
-          className: "PluginCardBody",
-          children: [(0, fx.jsx)("div", {
-            className: "PluginCardTitle",
-            children: cx(hx[Ex])
-          }), (0, fx.jsx)("div", {
-            className: "PluginCardDescription",
-            children: cx(Px[Ex])
+        } : void 0,
+        onContextMenu: zp ? pp => {
+          (0, jp.e)(dp, pp, vp(), Up.b.get("isTouchScreen"))
+        } : void 0,
+        onPointerDown: zp ? pp => {
+          (0, qp.c)(pp, (() => (0, bp.f)(op, gp).playerSocialPreview))
+        } : void 0,
+        children: [Object.keys(Op).map((pp => !0 === Op[pp].hidden ? null : (0, Fp.jsxs)("td", {
+          className: Bp()("LobbyLeaderboardValue SmallTextBold", {
+            LobbyLeaderboardValueHighlighted: !Tp
+          }),
+          children: [(0, Fp.jsx)("div", {
+            className: "LobbyLeaderboardValueText",
+            children: ap(op, pp)
+          }), (0, Fp.jsx)("div", {
+            className: "LobbyLeaderboardValueBg",
+            style: {
+              backgroundColor: rp[op]
+            }
           })]
-        }), (0, fx.jsx)("span", {
-          className: "PluginCardToggleLabel",
-          children: cx(Tx ? "general:on" : "general:off")
+        }, pp))), Tp && !zp && (0, Fp.jsx)(Ip.b, {
+          className: "LobbyLeaderboardRowFloatingActions",
+          triggerElementRef: dp,
+          options: [{
+            icon: Vp.icon,
+            text: Vp.text,
+            onPointerDown: Vp.onClick
+          }, ...null === gp || Rp.featureFlags.useSocialFeatures ? [] : (0, Cp.e)(null, gp)]
         })]
       })
     }
-    const hx = {
-        fallDamage: "classic:enableFallDamage",
-        tpRequests: "classic:enableTpRequests",
-        spawnProtection: "classic:enableSpawnProtection",
-        spawnReset: "classic:enableSpawnReset",
-        smpMarketplace: "classic:enableSmpMarketplace",
-        survivalGuns: "classic:enableSurvivalGuns",
-        dayNight: "classic:enableDayNight"
-      },
-      Px = {
-        fallDamage: "classic:enableFallDamageDescription",
-        tpRequests: "classic:enableTpRequestsDescription",
-        spawnProtection: "classic:enableSpawnProtectionDescription",
-        spawnReset: "classic:enableSpawnResetDescription",
-        smpMarketplace: "classic:enableSmpMarketplaceDescription",
-        survivalGuns: "classic:enableSurvivalGunsDescription",
-        dayNight: "classic:enableDayNightDescription"
-      }
-  },
-  37183: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Tx,
-      g: () => px
-    });
-    var Kx = Hx(1475),
-      rx = (Hx(76), Hx(1311)),
-      vx = Hx.n(rx),
-      Bx = Hx(6524),
-      ox = Hx(452),
-      fx = Hx(1391),
-      cx = Hx(1482);
-
-    function Tx(xx) {
-      let {
-        value: Ex,
-        onChange: Hx,
-        showAll: rx,
-        disabled: Tx = !1
-      } = xx;
-      const {
-        t: px
-      } = (0, fx.J)();
-      return (0, cx.jsxs)("div", {
-        className: vx()("BloxdForm GamemodeForm", {
-          BasicOptions: !rx
-        }),
-        children: [(0, cx.jsx)("div", {
-          className: "SectionTitle",
-          children: px("classic:defaultGamemode")
-        }), (0, cx.jsx)(Kx.b, {
-          level: 2,
-          className: "SectionBody",
-          children: Bx.H.map((xx => rx || (0, Bx.B)(xx) ? (0, cx.jsx)("button", {
-            type: "button",
-            className: vx()("WorldGamemode", {
-              Selected: Ex === xx
-            }),
-            disabled: Tx,
-            onClick: () => {
-              Hx(xx)
-            },
-            style: {
-              "--background-image": `url(${ox.q[xx]})`
-            },
-            children: ox.p[xx]
-          }, xx) : null))
-        })]
-      })
-    }
-
-    function px(xx) {
-      let {
-        mapTypes: Ex,
-        value: Hx,
-        onChange: rx,
-        showAll: Tx,
-        disabled: px = !1,
-        children: hx
-      } = xx;
-      const {
-        t: Px
-      } = (0, fx.J)();
-      return (0, cx.jsxs)("div", {
-        className: vx()("BloxdForm MapTypeForm", {
-          BasicOptions: !Tx
-        }),
-        children: [(0, cx.jsx)("div", {
-          className: "SectionTitle",
-          children: Px("customLobby:mapType")
-        }), (0, cx.jsx)(Kx.b, {
-          level: 2,
-          className: "SectionBody",
-          children: Ex.map((xx => Tx || (0, Bx.C)(xx) ? (0, cx.jsx)("button", {
-            type: "button",
-            className: vx()("MapType", {
-              Selected: Hx === xx
-            }),
-            disabled: px,
-            onClick: () => {
-              rx(xx)
-            },
-            style: {
-              "--background-image": `url(${ox.h[xx]})`
-            },
-            children: ox.g[xx]
-          }, xx) : null))
-        }), hx]
-      })
-    }
-  },
-  7314: () => {},
-  37169: () => {}
+  }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,848 +1,462 @@
 export const id = 285;
 export const ids = [285];
 export const modules = {
-  42139: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Kx,
-      f: () => rx
+  38619: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Tp,
+      f: () => zp
     });
-    const Kx = "The world isn't loaded, so no blocks can be seen.",
-      rx = "The world isn't loaded, so nothing in it can be seen."
-  },
-  42146: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      return !(!xx.lobbyLeaderboardInfo && !xx.lobbyManage)
+    var Zp = gp(6018);
+
+    function Tp() {
+      if ("undefined" === typeof BroadcastChannel) return null;
+      const pp = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      try {
+        const op = new BroadcastChannel(Zp.l);
+        op.postMessage({
+          stored: pp
+        }), op.close()
+      } catch {
+        return null
+      }
+      return pp
     }
-    Hx.d(Ex, {
-      e: () => Kx
-    })
+
+    function zp(pp) {
+      const op = "object" === typeof pp && null !== pp ? pp.stored : null;
+      return "string" === typeof op ? op : null
+    }
   },
-  42086: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => jx,
-      f: () => Gx,
-      g: () => dx,
-      j: () => Yx
+  38616: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op,
+      d: () => Tp,
+      e: () => zp
     });
-    var Kx = Hx(30),
-      rx = Hx(42092),
-      vx = Hx(40091),
-      Bx = Hx(42100),
-      ox = Hx(42079),
-      fx = Hx(42103),
-      cx = Hx(42115);
-
-    function Tx(xx) {
-      var Ex, Hx;
-      const Kx = (0, vx.i)();
-      return Kx ? null === (Ex = (0, rx.d)(Kx.api, xx[0], xx[1], xx[2])) || void 0 === Ex || null === (Hx = Ex.persisted) || void 0 === Hx ? void 0 : Hx.shared : void 0
+    var Zp = gp(6018);
+    async function Tp(pp, op, gp) {
+      let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const zp = Op(await pp.getItem(Zp.d, op));
+      if (null === zp || Tp()) return null;
+      const Dp = await pp.getItem(Zp.h, op);
+      return Tp() ? null : (await async function(pp) {
+        await Promise.all([pp.removeItem(Zp.d), pp.removeItem(Zp.h)])
+      }(pp).catch(gp), {
+        pack: zp,
+        source: "string" === typeof Dp ? Dp : null
+      })
     }
 
-    function px(xx) {
-      return `${xx[0]},${xx[1]},${xx[2]}`
-    }
-    const hx = new Map;
-    let Px = null,
-      Zx = 0;
-
-    function jx() {
-      return Zx
+    function zp(pp) {
+      return (0, Zp.r)() ? Promise.resolve(null) : Tp(pp, !1, (pp => {
+        console.error("Error removing temporary texture pack: ", pp)
+      }), Zp.r)
     }
 
-    function Yx(xx) {
-      const Ex = null !== Px && Px.key === px(xx.pos) ? Px.type : null;
-      if (null === Ex) return xx;
-      let Hx = null;
-      if ("Iron" === Ex) {
+    function Op(pp) {
+      if ("object" !== typeof pp || null === pp) return null;
+      const op = pp.metaData;
+      return "object" !== typeof op || null === op || "string" !== typeof op.id ? null : pp
+    }
+  },
+  55597: (pp, op, gp) => {
+    function Zp(pp) {
+      return null === pp.gameSource ? "player" : "customGame"
+    }
+    gp.d(op, {
+      d: () => zp,
+      g: () => Cp,
+      h: () => qp,
+      k: () => Zp
+    });
+    const Tp = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
+
+    function zp(pp) {
+      return "" === pp || "string" === typeof pp && Tp.test(pp)
+    }
+
+    function Op(pp) {
+      return "object" === typeof pp && null !== pp && ("earth" === pp.type || Object.entries(pp).every((pp => {
+        let [op, gp] = pp;
+        return "type" === op || zp(gp)
+      })))
+    }
+    const Dp = /(?:src|image|image-set|cross-fade)\(/i,
+      ap = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
+      Bp = /url\(/gi,
+      Ip = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
+      lp = new Set([...Ip.map((pp => new URL(pp).origin)), "https://fonts.gstatic.com"]),
+      bp = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
+
+    function jp(pp) {
+      var op, gp;
+      if (pp.includes("\\") || Dp.test(pp)) return !0;
+      const Zp = [...pp.matchAll(ap)];
+      return Zp.length !== (null !== (op = null === (gp = pp.match(Bp)) || void 0 === gp ? void 0 : gp.length) && void 0 !== op ? op : 0) || !Zp.every((pp => {
+        var op, gp, Zp;
+        let {
+          groups: Tp
+        } = pp;
+        return function(pp) {
+          try {
+            return Ip.every((op => {
+              const gp = new URL(pp, op);
+              return "data:" === gp.protocol || lp.has(gp.origin) || bp.has(gp.href)
+            }))
+          } catch {
+            return !1
+          }
+        }(null !== (op = null !== (gp = null !== (Zp = null === Tp || void 0 === Tp ? void 0 : Tp.doubleQuoted) && void 0 !== Zp ? Zp : null === Tp || void 0 === Tp ? void 0 : Tp.singleQuoted) && void 0 !== gp ? gp : null === Tp || void 0 === Tp ? void 0 : Tp.unquoted) && void 0 !== op ? op : "")
+      }))
+    }
+
+    function qp(pp) {
+      var op, gp, Zp, Tp, Dp, ap, Bp;
+      const Ip = [...Object.values(null !== (op = pp.textureOverrides) && void 0 !== op ? op : {}), ...Object.values(null !== (gp = pp.modelOverrides) && void 0 !== gp ? gp : {})],
+        lp = [...Object.values(null !== (Zp = null === (Tp = pp.customCss) || void 0 === Tp ? void 0 : Tp.fontFaces) && void 0 !== Zp ? Zp : {}), ...Object.values(null !== (Dp = null === (ap = pp.customCss) || void 0 === ap ? void 0 : ap.classStyles) && void 0 !== Dp ? Dp : {})].flatMap((pp => Object.values(null !== pp && void 0 !== pp ? pp : {})));
+      return !Ip.every(zp) || !Object.values(null !== (Bp = pp.skyBoxes) && void 0 !== Bp ? Bp : {}).every(Op) || lp.some((pp => "string" === typeof pp && jp(pp)))
+    }
+
+    function Cp(pp, op) {
+      if (null === pp || "player" === op || !qp(pp)) return pp;
+      const gp = {
+        ...pp
+      };
+      return pp.textureOverrides && (gp.textureOverrides = Up(pp.textureOverrides, zp, "texture")), pp.modelOverrides && (gp.modelOverrides = Up(pp.modelOverrides, zp, "model")), pp.skyBoxes && (gp.skyBoxes = Up(pp.skyBoxes, Op, "sky")), pp.customCss && (gp.customCss = function(pp) {
+        const op = pp => Up(pp, (pp => "string" === typeof pp && !jp(pp)), "CSS"),
+          {
+            fontFaces: gp,
+            classStyles: Zp
+          } = ip(pp) ? pp : {},
+          Tp = {};
+        for (const [zp, Op] of Object.entries(ip(Zp) ? Zp : {})) Tp[zp] = op(Op);
+        return {
+          fontFaces: (Array.isArray(gp) ? gp : []).map(op),
+          classStyles: Tp
+        }
+      }(pp.customCss)), gp
+    }
+
+    function ip(pp) {
+      return "object" === typeof pp && null !== pp && !Array.isArray(pp)
+    }
+
+    function Up(pp, op, gp) {
+      const Zp = Object.entries(ip(pp) ? pp : {}),
+        Tp = Zp.filter((pp => {
+          let [, gp] = pp;
+          return !op(gp)
+        }));
+      if (Tp.length > 0) {
+        const pp = Tp.map((pp => {
+          let [op] = pp;
+          return op
+        }));
+        console.warn(`Ignoring a custom game texture pack's ${gp} files that name another site: ${pp.join(", ")}`)
+      }
+      return Object.fromEntries(Zp.filter((pp => {
+        let [, gp] = pp;
+        return op(gp)
+      })))
+    }
+  },
+  55603: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => qp,
+      e: () => dp,
+      h: () => rp
+    });
+    var Zp = gp(792),
+      Tp = gp(2994),
+      zp = gp(6010),
+      Op = gp(6018),
+      Dp = gp(38619),
+      ap = gp(38616),
+      Bp = gp(55597),
+      Ip = gp(43193),
+      lp = gp(43186),
+      bp = gp(7649);
+    const jp = {
+      pack: null,
+      gameSource: null
+    };
+    class qp {
+      constructor(pp) {
+        this.host = pp, this.ready = void 0, this.state = jp, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.Eb = !1, (0, Op.m)(), this.ready = this.readStored()
+      }
+      readyWithin(pp) {
+        return Promise.race([this.ready, new Promise((op => {
+          setTimeout(op, pp)
+        }))])
+      }
+      current() {
+        return this.state
+      }
+      playerState() {
+        return {
+          pack: this.playerPack,
+          gameSource: null
+        }
+      }
+      onPlayerPackChange(pp) {
+        return this.ownListeners.add(pp), () => {
+          this.ownListeners.delete(pp)
+        }
+      }
+      isUsingCustomGameTexturePack(pp) {
+        return (0, lp.f)(this.state, pp)
+      }
+      setGamePackConfirm(pp) {
+        this.confirmGamePack = pp
+      }
+      subscribe(pp) {
+        return this.listeners.set(pp, null), this.ready.then((() => {
+          this.deliver(pp)
+        })), () => {
+          this.listeners.delete(pp)
+        }
+      }
+      async setPlayerPack(pp) {
+        const op = ip(pp) ? null : pp;
+        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(op), this.change({
+          pack: op,
+          gameSource: null
+        }, !1);
+        const gp = await this.storePlayerPack(op);
+        return gp && this.announce(), gp
+      }
+      async packForGame(pp, op, gp) {
+        let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
+        await this.readyWithin(Math.max(0, (null !== gp && void 0 !== gp ? gp : performance.now() + Ip.b) - performance.now()));
+        const zp = ++this.picks,
+          Op = () => this.Eb || this.picks !== zp || !Tp(),
+          Dp = () => {
+            this.Eb || this.picks !== zp || Tp() || this.usePlayerPack()
+          },
+          ap = (0, Zp.l)(pp) ? (0, Zp.t)(pp) : null;
+        if (null === ap) return void this.usePlayerPack();
+        let lp = null,
+          jp = null;
+        const qp = function(pp) {
+          let op;
+          const gp = new Promise(((gp, Zp) => {
+            op = setTimeout((() => {
+              Zp(new Error(`no answer in ${pp} ms`))
+            }), pp)
+          }));
+          return gp.catch((() => {})), {
+            passed: gp,
+            clear: () => {
+              clearTimeout(op)
+            }
+          }
+        }(2e4);
+        try {
+          const pp = await Promise.race([op.packKey(ap), qp.passed]);
+          if (null !== pp && this.onGamePack && this.state.gameSource === pp) return void Dp();
+          if (null !== pp && pp === this.skippedKey) return void(this.Eb || this.picks !== zp || this.usePlayerPack());
+          lp = null === pp ? null : await Promise.race([Cp(ap, pp, op), qp.passed])
+        } catch (rp) {
+          const pp = !this.Eb && this.picks === zp && this.holdsOtherGamePack(ap);
+          this.host.warn(`the texture pack of ${ap} didn't load: ${pp?"the player's own shows":"the pack in play stays"}`, rp), pp && this.usePlayerPack(), Dp(), jp = {
+            error: rp
+          }
+        } finally {
+          qp.clear()
+        }
+        if (null !== jp) return void(Op() || this.isUsingCustomGameTexturePack(ap) || !await this.retryAfterFailure(ap, jp.error) || Op() || await this.packForGame(pp, op, void 0, Tp));
+        if (Op()) return void Dp();
+        null !== lp && (0, Bp.h)(lp.pack) && (this.host.warn(`the texture pack of ${ap} names files on other sites: the player's own shows`, null), lp = null);
+        const ip = null !== lp && null !== this.playerPack && (0, bp.b)(lp.pack, this.playerPack),
+          Up = null === lp || ip || await this.confirmed(lp.pack, ap) ? null : lp.key;
+        Op() ? Dp() : (null !== Up && (this.skippedKey = Up, lp = null), null === lp ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
+          pack: lp.pack,
+          gameSource: lp.key
+        }, !0)))
+      }
+      endGamePack() {
+        this.picks++, this.usePlayerPack()
+      }
+      holdsOtherGamePack(pp) {
+        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(pp)
+      }
+      async confirmed(pp, op) {
+        const gp = this.confirmGamePack;
+        if (null === gp) return !0;
+        try {
+          return await gp(pp, op)
+        } catch (Zp) {
+          return this.host.warn(`the texture pack prompt of ${op} failed: the pack is skipped`, Zp), !1
+        }
+      }
+      async retryAfterFailure(pp, op) {
+        var gp;
+        const Zp = null === (gp = this.confirmGamePack) || void 0 === gp ? void 0 : gp.failed;
+        if (void 0 === Zp) return !1;
+        try {
+          return await Zp(pp, op)
+        } catch (op) {
+          return this.host.warn(`the texture pack failure prompt of ${pp} failed: the pack is skipped`, op), !1
+        }
+      }
+      async readPlayerPack() {
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (null !== pp && this.ownAnnouncements.delete(pp)) return;
+        await this.ready;
+        const op = this.ownChanges;
+        let gp;
+        try {
+          gp = await this.host.store.getItem(Op.c, !0)
+        } catch (Tp) {
+          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", Tp)
+        }
+        if (this.Eb || this.ownChanges !== op) return;
+        const Zp = Up(gp);
+        (0, bp.c)(Zp, this.playerPack) || (this.ownChanges++, this.setOwn(Zp), this.onGamePack || this.change({
+          pack: Zp,
+          gameSource: null
+        }, !1))
+      }
+      joinedWithout() {
+        this.picks++
+      }
+      dispose() {
+        this.Eb = !0, this.listeners.clear()
+      }
+      async readStored() {
         const {
-          cachedPasskey: Ex,
-          ...Kx
-        } = Sx(xx.pos);
-        Hx = {
-          hT: null !== Ex && void 0 !== Ex ? Ex : [0, 0, 0, 0],
-          ...Kx
-        }
+          store: pp,
+          warn: op
+        } = this.host;
+        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, ap.d)(pp, !0, (pp => {
+          op("the custom game's texture pack wasn't removed from storage", pp)
+        })).then((pp => {
+          this.takeOneShot(pp)
+        }), (pp => {
+          op("the custom game's texture pack didn't read: the player's own shows", pp)
+        })), pp.getItem(Op.c, !0).then((pp => {
+          this.takeStoredOwn(pp)
+        }), (pp => {
+          op("the stored texture pack didn't read: the default pack shows", pp), this.takeStoredOwn(null)
+        }))]), this.update()
       }
-      return {
-        ...xx,
-        type: Ex,
-        ironChest: Hx
-      }
-    }
-
-    function Sx(xx) {
-      const Ex = Tx(xx),
-        Hx = null === Ex || void 0 === Ex ? void 0 : Ex.ownerDbId,
-        Kx = function(xx) {
-          var Ex;
-          let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tx(xx);
-          const Kx = px(xx),
-            rx = hx.get(Kx);
-          return rx ? rx.lastOpened < (null !== (Ex = null === Hx || void 0 === Hx ? void 0 : Hx.passkeyLastUpdated) && void 0 !== Ex ? Ex : 0) ? (hx.delete(Kx), null) : [...rx.hT] : null
-        }(xx, Ex);
-      return void 0 === Hx ? {
-        cachedPasskey: Kx
-      } : {
-        ownerDbId: Hx,
-        cachedPasskey: Kx
-      }
-    }(0, cx.g)(Bx.b, (xx => {
-      const Ex = (0, fx.f)(Bx.b, xx);
-      if (!(0, fx.b)(Ex) || Ex.PH) return;
-      if (Zx++, !Ex.fH || null === Ex.pH) return void(Px = null);
-      const Hx = px(Ex.pH);
-      Px = {
-        key: Hx,
-        type: Ex.TH
-      }, null !== Ex.hH && hx.set(Hx, {
-        hT: [...Ex.hH],
-        lastOpened: Date.now()
-      })
-    })), (0, cx.d)((() => {
-      hx.clear(), Px = null, Zx++
-    })), (0, cx.f)((() => {
-      Kx.l.ap("gameConnectionResumed"), null !== Px && (Px = null, Zx++, Kx.l.ap("chestToggleFromServer", !1, !0))
-    }));
-    const dx = {
-        boardEditRequested: {
-          watch: xx => (0, Kx.p)("EditBoard", (Ex => {
-            let {
-              pos: Hx
-            } = Ex;
-            if (null === Hx) return void xx(null);
-            const Kx = (0, vx.i)(),
-              rx = (0, vx.p)();
-            Kx && rx && xx(rx.readBoardToEdit(Kx.api, Kx.chunks, Hx))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: xx => (0, Kx.p)("OpenIronChest", (Ex => {
-            let {
-              pos: Hx
-            } = Ex;
-            xx(function(xx) {
-              return {
-                pos: xx,
-                ...Sx(xx)
-              }
-            }(Hx))
-          }))
-        }
-      },
-      Gx = {
-        writeOnBoard(xx) {
-          var Ex;
-          let {
-            pos: Hx,
-            text: Kx,
-            CT: rx,
-            textSize: Bx
-          } = xx;
-          null === (Ex = (0, vx.i)()) || void 0 === Ex || Ex.send(ox.d.UpdateBoard, (0, ox.eb)({
-            zT: Hx,
-            NT: Kx,
-            CT: rx,
-            sT: Bx
-          }))
-        },
-        writeBook(xx) {
-          var Ex;
-          let {
-            pages: Hx,
-            title: Kx,
-            published: rx
-          } = xx;
-          null === (Ex = (0, vx.i)()) || void 0 === Ex || Ex.send(ox.d.UpdateBook, (0, ox.hb)({
-            WB: Hx,
-            iB: Kx,
-            zB: rx
-          }))
-        },
-        writeNameTag(xx) {
-          var Ex;
-          null === (Ex = (0, vx.i)()) || void 0 === Ex || Ex.send(ox.d.UpdateNameTag, xx)
-        },
-        setCustomLobbyBlock(xx) {
-          let {
-            pos: Ex,
-            blockName: Hx
-          } = xx;
-          const Kx = (0, vx.p)(),
-            rx = (0, vx.i)();
-          Kx && rx && rx.send(ox.d.SetCustomLobbyBlock, (0, ox.T)({
-            fT: Kx.blockIdOf(Hx),
-            oT: Ex
-          }))
-        }
-      }
-  },
-  42129: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => fx,
-      g: () => Bx,
-      k: () => ox
-    });
-    var Kx = Hx(42067),
-      rx = Hx(7143),
-      vx = Hx(40091);
-
-    function Bx() {
-      var xx;
-      const Ex = null === (xx = (0, vx.i)()) || void 0 === xx ? void 0 : xx.api.localId;
-      return void 0 === Ex || Ex === Kx.Vc ? null : String(Ex)
-    }
-
-    function ox(xx) {
-      const Ex = (0, vx.i)();
-      if (null !== Ex) return xx(Ex);
-      let Hx = null;
-      const Kx = (0, rx.x)((() => {
-        const Ex = (0, vx.i)();
-        null !== Ex && null === Hx && (Kx(), Hx = xx(Ex))
-      }));
-      return () => {
-        var xx;
-        Kx(), null === (xx = Hx) || void 0 === xx || xx()
-      }
-    }
-
-    function fx(xx, Ex, Hx) {
-      return {
-        current: () => {
-          const Hx = (0, vx.i)();
-          return null === Hx ? Ex : xx(Hx)()
-        },
-        watch: Ex => ox((Kx => {
-          const rx = xx(Kx);
-          let vx = rx();
-          return Ex(vx), Hx((() => {
-            const xx = rx();
-            xx !== vx && (vx = xx, Ex(xx))
-          }))
+      takeOneShot(pp) {
+        var op;
+        null === pp || this.Eb || this.changes > 0 || this.picks > 0 || ((0, Bp.h)(pp.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
+          pack: pp.pack,
+          gameSource: null !== (op = pp.source) && void 0 !== op ? op : ""
         }))
       }
-    }
-  },
-  42121: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => cx
-    });
-    var Kx = Hx(40091),
-      rx = Hx(42129),
-      vx = Hx(42136);
-
-    function Bx() {
-      var xx, Ex;
-      return null !== (xx = null === (Ex = (0, Kx.i)()) || void 0 === Ex ? void 0 : Ex.itemBridgeSources) && void 0 !== xx ? xx : vx.c
-    }
-
-    function ox(xx) {
-      return {
-        current: () => Bx().states[xx].current(),
-        watch: Ex => (0, rx.k)((Hx => {
-          const Kx = Hx.itemBridgeSources.states[xx];
-          return Ex(Kx.current()), Kx.watch(Ex)
-        }))
-      }
-    }
-
-    function fx(xx) {
-      return {
-        watch: Ex => (0, rx.k)((Hx => Hx.itemBridgeSources.events[xx].watch(Ex)))
-      }
-    }
-    const cx = {
-      states: {
-        inventory: ox("inventory"),
-        hotbar: ox("hotbar"),
-        crafting: ox("crafting"),
-        heldItemAim: ox("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: fx("hotbarSlotRequested"),
-        hotbarScrolled: fx("hotbarScrolled"),
-        numberKeyPressed: fx("numberKeyPressed"),
-        inventoryDropRequested: fx("inventoryDropRequested"),
-        chestToggled: fx("chestToggled"),
-        chestRefreshed: fx("chestRefreshed"),
-        inventorySynced: fx("inventorySynced"),
-        enchantingTableOpened: fx("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: xx => Bx().commands.selectHotbarSlot(xx),
-        removeInventoryItem: xx => Bx().commands.removeInventoryItem(xx),
-        swapInventorySlots: xx => Bx().commands.swapInventorySlots(xx),
-        moveInventoryItem: xx => Bx().commands.moveInventoryItem(xx),
-        quickMoveInventoryItem: xx => Bx().commands.quickMoveInventoryItem(xx),
-        closeChest: xx => Bx().commands.closeChest(xx),
-        focusCrafting: xx => Bx().commands.focusCrafting(xx),
-        craftRecipe: xx => Bx().commands.craftRecipe(xx),
-        salvageItem: xx => Bx().commands.salvageItem(xx),
-        enchantItem: xx => Bx().commands.enchantItem(xx)
-      },
-      queries: {
-        enchantingOffer: xx => Bx().queries.enchantingOffer(xx)
-      }
-    }
-  },
-  42136: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx
-    });
-    var Kx = Hx(42139),
-      rx = Hx(40803);
-
-    function vx(xx) {
-      return {
-        current: () => xx,
-        watch: () => () => {}
-      }
-    }
-
-    function Bx() {}
-    const ox = Object.freeze([0, 0, 0]),
-      fx = {
-        states: {
-          health: vx({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: vx({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: vx({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: vx({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: vx({}),
-          creativeVisibility: vx({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: vx(null),
-          heldItemAim: vx({
-            gun: !1,
-            aimable: !1,
-            chargeName: null
-          }),
-          crouching: vx(!1),
-          gliderBoostFuel: vx(0),
-          flight: vx({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: vx({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: vx({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: vx({}),
-          fullInventory: vx(!1),
-          crosshairTarget: vx({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: vx(!0),
-          freeCamera: vx({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: vx(null),
-          replayEdits: vx(null),
-          replayRecorder: vx(rx.d),
-          replayVideoExporting: vx(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: Bx,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: Bx,
-          setInventoryOpen: Bx,
-          changeIronChestPasskey: Bx,
-          dragReplayCamera: Bx,
-          applyTemporaryThirdPerson: Bx,
-          holdEmoteWheel: Bx,
-          recordFlyingMiddleText: Bx,
-          focusCrafting: Bx,
-          craftRecipe: () => ({
-            rf: 0,
-            uT: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: Bx,
-          setShopOpen: Bx,
-          buyShopItem: Bx,
-          saveBedwarsQuickBuy: Bx,
-          lobbyManage: Bx,
-          sendChatMessage: () => !1,
-          ignorePlayer: Bx,
-          reportPlayer: Bx,
-          reportWorldCodeChat: Bx,
-          requestDiscordReportKey: Bx,
-          reportLobbyOrGame: Bx,
-          playEmote: Bx,
-          updateMyCosmetic: Bx,
-          writeOnBoard: Bx,
-          writeBook: Bx,
-          writeNameTag: Bx,
-          setCustomLobbyBlock: Bx,
-          openIronChest: Bx,
-          sendCodeCollab: Bx,
-          clickCodeBlock: Bx,
-          bindCustomButtonKeys: Bx,
-          pressCustomButton: Bx,
-          moveReplayFreecam: Bx,
-          holdReplayFreecamVertical: Bx,
-          respawn: Bx,
-          wakeUp: Bx,
-          requestLeaderboard: Bx,
-          completeTask: Bx,
-          setServerCookie: Bx,
-          achievementRequest: Bx,
-          answerUiRequest: Bx,
-          chooseRewardedAd: Bx,
-          setCameraZoom: Bx,
-          setFreeCameraMovesFly: Bx,
-          setBlockHighlight: Bx,
-          setCrosshairInteractPrompt: Bx,
-          setLookSensitivity: Bx,
-          replayAction: Bx,
-          setReplayPlaying: Bx,
-          seekReplay: Bx,
-          setReplayCameraMode: Bx,
-          syncReplayCameraMode: Bx,
-          setReplayCameraKeyframe: Bx,
-          moveReplayCameraKeyframe: Bx,
-          deleteReplayCameraKeyframes: Bx,
-          setReplayPlaybackMark: Bx,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Bx,
-          exportReplayVideo: Bx,
-          toggleRecording: Bx,
-          saveClip: Bx,
-          setRecorderPrefs: Bx,
-          setReplayViewerOpen: Bx
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => Kx.d,
-          worldCodeAiGameState: () => Kx.f
-        },
-        lookups: {
-          localPos: () => ox,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  42071: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => bx,
-      e: () => Ax,
-      g: () => Qx,
-      j: () => tx,
-      k: () => ax
-    });
-    var Kx = Hx(42141),
-      rx = Hx(444),
-      vx = Hx(2460),
-      Bx = Hx(2472),
-      ox = Hx(5728),
-      fx = Hx(40808),
-      cx = Hx(1646),
-      Tx = Hx(40091),
-      px = Hx(7166),
-      hx = Hx(3998),
-      Px = Hx(42079),
-      Zx = Hx(42086),
-      jx = Hx(42121);
-    let Yx = null;
-
-    function Sx(xx) {
-      const Ex = new Map,
-        Hx = Hx => {
-          if ("string" !== typeof Hx) return;
-          let Kx = Ex.get(Hx);
-          return void 0 === Kx && (Kx = xx(Hx), void 0 !== Kx && Ex.set(Hx, Kx)), Kx
+      takeStoredOwn(pp) {
+        if (this.playerPicked || this.Eb) return;
+        if (this.ownChanges++, this.setOwn(Up(pp)), this.onGamePack) return;
+        const op = {
+          pack: this.playerPack,
+          gameSource: null
         };
-      return new Proxy({}, {
-        get: (xx, Ex) => Hx(Ex),
-        has: (xx, Ex) => void 0 !== Hx(Ex)
-      })
-    }
-
-    function dx(xx) {
-      const Ex = (0, ox.b)(xx);
-      return void 0 !== Ex && (0, ox.c)(Ex) === xx
-    }
-
-    function Gx(xx) {
-      var Ex;
-      const Hx = null === (Ex = (0, Tx.i)()) || void 0 === Ex ? void 0 : Ex.tables;
-      if (void 0 === Hx || !dx(xx)) return;
-      const Kx = {
-          displayName: Hx.getDisplayName(xx)
-        },
-        rx = Hx.getItemStat(xx, "description");
-      void 0 !== rx && null !== rx && (Kx.description = rx);
-      const {
-        rootName: vx
-      } = Hx.getMetaInfo(xx);
-      vx !== xx && (Kx.rootName = vx);
-      const Bx = Hx.getItemStat(xx, "armourReduction");
-      return void 0 !== Bx && null !== Bx && (Kx.armourReduction = Bx), Kx
-    }(0, Tx.r)((xx => {
-      Yx = xx
-    }));
-    const ux = (0, Bx.g)("DisplayName", "Description");
-
-    function ax() {
-      return Boolean(vx.d.get("useInventory") && vx.d.get("useFullInventory"))
-    }
-    let Rx = null;
-    const tx = {
-        inventory: function() {
-          const xx = jx.c.states.inventory;
-          let Ex = null;
-          const Hx = xx => {
-            var Hx;
-            return null === xx.chest ? xx : ((null === (Hx = Ex) || void 0 === Hx ? void 0 : Hx.from) === xx && Ex.chestVersion === (0, Zx.d)() || (Ex = {
-              from: xx,
-              chestVersion: (0, Zx.d)(),
-              view: {
-                ...xx,
-                chest: (0, Zx.j)(xx.chest)
-              }
-            }), Ex.view)
-          };
-          return {
-            current: () => Hx(xx.current()),
-            watch: Ex => xx.watch((xx => {
-              Ex(Hx(xx))
-            }))
-          }
-        }(),
-        crafting: jx.c.states.crafting,
-        stationItems: {
-          current() {
-            var xx;
-            return (null === (xx = Rx) || void 0 === xx ? void 0 : xx.namesVersion) !== (0, ox.g)() && (Rx = {
-              namesVersion: (0, ox.g)(),
-              items: {
-                enchantable: Sx((xx => {
-                  const Ex = (0, ox.b)(xx);
-                  return void 0 !== Ex && null !== Yx && Yx.enchantmentPerksOf(Ex).length > 0 || void 0
-                })),
-                salvageable: Sx((xx => !(!dx(xx) || null === (0, fx.e)(xx)) || void 0))
-              }
-            }), Rx.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let xx = null;
-          const Ex = () => {
-            var Ex;
-            return (null === (Ex = xx) || void 0 === Ex ? void 0 : Ex.namesVersion) !== (0, ox.g)() && (xx = {
-              namesVersion: (0, ox.g)(),
-              infos: Sx(Gx)
-            }), xx.infos
-          };
-          return {
-            current: Ex,
-            watch: Hx => (0, Bx.r)((Kx => {
-              Kx.some(ux) && (xx = null, Hx(Ex()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, Bx.k)((function() {
-          const xx = {};
-          for (const rx of null !== (Ex = null === (Hx = Yx) || void 0 === Hx ? void 0 : Hx.creativeItemIds()) && void 0 !== Ex ? Ex : []) {
-            var Ex, Hx, Bx, fx;
-            const cx = (0, ox.c)(rx);
-            if (void 0 === cx) continue;
-            const Tx = null !== (Bx = vx.d.get((0, Kx.e)(cx, "showInCreativeInven"))) && void 0 !== Bx ? Bx : null === (fx = Yx) || void 0 === fx ? void 0 : fx.showInCreativeInvenOf(rx);
-            "boolean" === typeof Tx && (xx[cx] = Tx)
-          }
-          return {
-            publicLobby: (0, rx.D)((0, cx.c)().lobbyName),
-            shownInGame: xx
-          }
-        }), ["connectedGameChanged"], (0, Bx.g)("ShowInCreativeInven")),
-        fullInventory: (0, Bx.k)(ax, [], (0, Bx.i)("useInventory", "useFullInventory"))
-      },
-      Ax = {
-        inventoryDropRequested: jx.c.events.inventoryDropRequested,
-        chestToggled: jx.c.events.chestToggled,
-        chestRefreshed: jx.c.events.chestRefreshed,
-        inventorySynced: jx.c.events.inventorySynced,
-        enchantingTableOpened: jx.c.events.enchantingTableOpened
-      },
-      bx = {
-        removeInventoryItem: jx.c.commands.removeInventoryItem,
-        swapInventorySlots: jx.c.commands.swapInventorySlots,
-        moveInventoryItem: jx.c.commands.moveInventoryItem,
-        quickMoveInventoryItem: jx.c.commands.quickMoveInventoryItem,
-        closeChest: jx.c.commands.closeChest,
-        setInventoryOpen(xx) {
-          (0, px.f)(hx.B.InventoryOpen, xx ? hx.B.InventoryOpen : 0)
-        },
-        focusCrafting: jx.c.commands.focusCrafting,
-        craftRecipe: jx.c.commands.craftRecipe,
-        salvageItem: jx.c.commands.salvageItem,
-        enchantItem: jx.c.commands.enchantItem,
-        changeIronChestPasskey(xx) {
-          var Ex;
-          let {
-            pos: Hx,
-            hT: Kx
-          } = xx;
-          null === (Ex = (0, Tx.i)()) || void 0 === Ex || Ex.send(Px.d.ChangeIronChestPasskey, (0, Px.m)({
-            pH: Hx,
-            hT: Kx
-          }))
-        },
-        openIronChest(xx) {
-          var Ex;
-          let {
-            pos: Hx,
-            hT: Kx
-          } = xx;
-          null === (Ex = (0, Tx.i)()) || void 0 === Ex || Ex.send(Px.d.OpenIronChest, (0, Px.J)({
-            pH: Hx,
-            hT: Kx
-          }))
+        0 === this.changes ? this.state = op : this.change(op, !1)
+      }
+      async update() {
+        const pp = this.playerPack,
+          op = null === pp || void 0 === pp ? void 0 : pp.metaData.id;
+        if (!pp || !op || !this.host.fetchLatest || op === Tp.e || op === Tp.o.CUSTOM) return;
+        const gp = Tp.q[op];
+        if (void 0 === gp || pp.metaData.version >= gp) return;
+        let Zp;
+        try {
+          Zp = Up(await this.host.fetchLatest(op))
+        } catch (zp) {
+          return void this.host.warn(`texture pack ${op} didn't update to version ${gp}`, zp)
         }
-      },
-      Qx = {
-        enchantingOffer: jx.c.queries.enchantingOffer
+        null === Zp || this.Eb || this.playerPack !== pp || (this.ownChanges++, this.setOwn(Zp), this.onGamePack || this.change({
+          pack: Zp,
+          gameSource: null
+        }, !1), await this.storePlayerPack(Zp) && this.announce())
       }
-  },
-  40052: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx,
-      g: () => Tx,
-      i: () => Bx,
-      j: () => rx,
-      k: () => ox,
-      o: () => cx
-    });
-    class Kx extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
+      announce() {
+        const pp = (0, Dp.c)();
+        null !== pp && this.ownAnnouncements.add(pp)
       }
-    }
-
-    function rx(xx) {
-      return xx instanceof RangeError && /call stack/i.test(xx.message) || xx instanceof Error && "InternalError" === xx.name && /recursion/i.test(xx.message)
-    }
-    const vx = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function Bx(xx) {
-      var Ex;
-      return xx instanceof WebAssembly.RuntimeError || xx instanceof Kx || rx(xx) && vx.test(null !== (Ex = xx.stack) && void 0 !== Ex ? Ex : "")
-    }
-
-    function ox(xx, Ex) {
-      if (Bx(xx)) throw xx;
-      console.error(Ex, xx)
-    }
-
-    function fx(xx, Ex, Hx, rx, vx) {
-      if (Ex % rx !== 0 || Ex + Hx > xx.byteLength) throw new Kx(`${vx}: ${Hx} bytes at ${Ex}, ${rx}-aligned, outside ${xx.byteLength} bytes of memory`)
-    }
-
-    function cx(xx, Ex, Hx, Kx, rx) {
-      return 0 === Hx ? null : (fx(Ex, Hx, Kx * xx.BYTES_PER_ELEMENT, xx.BYTES_PER_ELEMENT, rx), new xx(Ex, Hx, Kx))
-    }
-
-    function Tx(xx, Ex, Hx, Kx, rx) {
-      return 0 === Ex ? null : (fx(xx, Ex, Hx, Kx, rx), new DataView(xx, Ex, Hx))
-    }
-  },
-  40091: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Kx,
-      g: () => Sx,
-      i: () => jx,
-      j: () => Yx,
-      l: () => hx,
-      m: () => Px,
-      p: () => Tx,
-      r: () => px,
-      v: () => Zx
-    });
-    class Kx extends Error {
-      constructor(xx) {
-        super(`the join's code did not load: ${xx instanceof Error?xx.message:String(xx)}`, {
-          cause: xx
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === xx || void 0 === xx ? void 0 : xx.request
+      setOwn(pp) {
+        this.playerPack = pp;
+        for (const gp of [...this.ownListeners]) try {
+          gp()
+        } catch (op) {
+          this.host.warn("a texture pack listener threw", op)
+        }
+      }
+      usePlayerPack() {
+        this.onGamePack && this.change({
+          pack: this.playerPack,
+          gameSource: null
+        }, !1)
+      }
+      async storePlayerPack(pp) {
+        try {
+          return null === pp ? (await this.host.store.removeItem(Op.c), !0) : await this.host.store.setItem(Op.c, pp)
+        } catch (op) {
+          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", op), !1
+        }
+      }
+      change(pp, op) {
+        if (!this.Eb) {
+          this.changes++, this.onGamePack = op, this.state = pp;
+          for (const pp of [...this.listeners.keys()]) this.deliver(pp)
+        }
+      }
+      deliver(pp) {
+        if (!this.Eb && this.listeners.has(pp) && this.listeners.get(pp) !== this.state) {
+          this.listeners.set(pp, this.state);
+          try {
+            pp(this.state)
+          } catch (op) {
+            this.host.warn("a texture pack listener threw", op)
+          }
+        }
       }
     }
-    let rx = null,
-      vx = null,
-      Bx = null;
-    const ox = [];
-    let fx = null;
-
-    function cx(xx, Ex) {
-      try {
-        xx(Ex)
-      } catch (Hx) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Hx)
+    async function Cp(pp, op, gp) {
+      const Zp = (0, ap.b)(await gp.fetchPack(op));
+      if (null !== Zp) return {
+        pack: Zp,
+        key: op
+      };
+      const Tp = await gp.packKey(pp);
+      if (null === Tp) return null;
+      const zp = (0, ap.b)(await gp.fetchPack(Tp));
+      if (null === zp) throw new Error(`no texture pack at ${Tp}`);
+      return {
+        pack: zp,
+        key: Tp
       }
     }
 
-    function Tx() {
-      return fx
+    function ip(pp) {
+      return null === pp || pp.metaData.id === Tp.e
     }
 
-    function px(xx) {
-      null === fx ? ox.push(xx) : cx(xx, fx)
+    function Up(pp) {
+      const op = (0, ap.b)(pp);
+      return ip(op) ? null : op
+    }
+    async function rp(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zp.b;
+      if (null === pp.pack) return null;
+      const {
+        packAssets: Zp
+      } = await Promise.all([gp.e(287), gp.e(59)]).then((() => gp(66146)));
+      return Zp(pp, op)
     }
 
-    function hx(xx) {
-      return rx ??= Promise.all([Hx.e(97), Hx.e(132), Hx.e(196), Hx.e(104), Hx.e(238), Hx.e(260), Hx.e(130), Hx.e(279), Hx.e(313), Hx.e(125), Hx.e(314), Hx.e(118), Hx.e(258), Hx.e(107), Hx.e(56), Hx.e(122), Hx.e(204), Hx.e(296), Hx.e(153), Hx.e(315), Hx.e(79)]).then((() => Hx(44380))).then((Ex => {
-        Ex.loadAudio(xx), fx = Ex;
-        for (const xx of ox.splice(0)) cx(xx, Ex);
-        return Ex
-      })).catch((xx => {
-        throw rx = null, xx
-      })), rx
-    }
-    async function Px(xx, Ex) {
-      try {
-        const Hx = await hx(xx);
-        await Hx.loadClientGame(Ex)
-      } catch (Hx) {
-        throw new Kx(Hx)
-      }
-    }
-
-    function Zx(xx, Ex) {
-      vx = {
-        running: xx,
-        shell: Ex
-      }
-    }
-
-    function jx() {
-      return Bx
-    }
-    async function Yx(xx) {
-      const Ex = vx;
-      if ((null === Ex || void 0 === Ex ? void 0 : Ex.running) !== xx) throw new Error("the core's session has ended");
-      const Hx = await hx(Ex.shell.audio).catch((xx => {
-        throw new Kx(xx)
-      }));
-      if (null !== Bx) return Bx;
-      if (vx !== Ex || xx.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Bx = Hx.startGameHost(xx, Ex.shell), null === Bx) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Bx
-    }
-
-    function Sx() {
-      null !== Bx && (null !== fx ? fx.endGameHost(Bx) : Bx.closeGame()), Bx = null, vx = null
+    function dp(pp) {
+      const op = (0, Op.t)();
+      return null === op ? () => {} : (op.onmessage = op => {
+        pp.readPlayerPack((0, Dp.f)(op.data))
+      }, () => {
+        op.close()
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

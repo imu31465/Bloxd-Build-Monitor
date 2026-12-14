@@ -5706,6 +5706,24 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   scrollbar-width: thin
 }
 
+.Baf2QuestHud.Tight .Baf2QuestTracker .Baf2QuestTrackerBody:not(.Baf2QuestSideCard) .Baf2QuestStepsLine {
+  margin-top: 0
+}
+
+.Baf2QuestHud.Tight .Baf2QuestTracker .Baf2QuestTrackerBody:not(.Baf2QuestSideCard) .Baf2QuestChecklist {
+  margin-top: 1px
+}
+
+.Baf2QuestHud.Tight .Baf2QuestTracker .Baf2QuestTrackerBody:not(.Baf2QuestSideCard) .Baf2QuestStep.Current strong {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.Baf2QuestHud.Tight .Baf2QuestTracker .Baf2QuestTrackerBody:not(.Baf2QuestSideCard) .Baf2QuestStep.Current .Baf2QuestStepNote {
+  display: none
+}
+
 .Baf2QuestHud.NoRoom {
   visibility: hidden
 }
@@ -6911,7 +6929,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 @media(orientation:landscape)and (max-height:500px) {
-  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.ClientGameInventoryButtons {
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.ClientGameInventoryButtons {
     align-items: flex-start;
     height: var(--inven-buttons-reach);
     margin-bottom: calc(var(--inven-buttons-reach)*-1);
@@ -6920,32 +6938,36 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
     z-index: 1
   }
 
-  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.ClientGameInventoryButtons>.Baf2TutorialButton {
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.ClientGameInventoryButtons>.Baf2TutorialButton {
     display: none
   }
 
-  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.ClientGameInventoryButtons>.Baf2QuestsButton {
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.ClientGameInventoryButtons>.Baf2QuestsButton {
     flex: 0 0 auto;
     margin-left: auto
   }
 
-  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.InvenBody {
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.InvenBody {
     align-items: flex-end
   }
 
-  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.InvenBody>.InvenLeftSide {
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.InvenBody>.InvenLeftSide {
     margin-top: var(--inven-buttons-reach)
   }
 
-  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.InvenBody>.InvenBodyRight {
-    --inven-slot-width-cap: max((100vw - var(--notchLeft) - 0.5rem - var(--hud-safe-right, var(--notchRight)) - calc(158px + max(1rem, 8px)) - 48rem - 4px)/6, (var(--inven-landscape-room) - var(--inven-buttons-reach, 0px) - 10rem)/6)
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.InvenBody>.InvenBodyRight {
+    --inven-slot-width-cap: max((100vw - var(--notchLeft) - 0.5rem - var(--hud-safe-right, var(--notchRight)) - calc(158px + max(1rem, 8px)) - 50rem + var(--baf2-hand-frame-saving, 0px) - 2px)/6, (var(--inven-landscape-room) - var(--inven-buttons-reach, 0px) - 10rem - 0.6rem)/6)
   }
 
   @supports(height:1dvh) {
-    html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.InvenBody>.InvenBodyRight {
+    html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.InvenBody>.InvenBodyRight {
       --inven-landscape-room: calc(100dvh - var(--notchTop) - max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + 0.5rem) - 0px);
       --inven-item-dim: clamp(1.5rem, min((var(--inven-landscape-room) - 10rem - 0.6rem)/6, (var(--inven-landscape-room) - 4.5rem - 0.6rem)/7, var(--inven-slot-width-cap, 4.4rem)) - 0.4rem, 4rem)
     }
+  }
+
+  html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSide>.Craftables)>.InvenBody:has(>.InvenLeftSideHandCrafting)>.InvenBodyRight {
+    --baf2-hand-frame-saving: calc(2rem - 2px)
   }
 }
 

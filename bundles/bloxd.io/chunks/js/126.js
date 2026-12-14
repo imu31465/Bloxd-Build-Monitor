@@ -1,307 +1,503 @@
 export const id = 126;
 export const ids = [126];
 export const modules = {
-  7210: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => gx,
-      f: () => qx
+  7482: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Xp,
+      d: () => np
     });
-    var Kx = Hx(7218),
-      rx = Hx(452);
-    const vx = 120,
-      Bx = 260,
-      ox = 1.15,
-      fx = 1.2,
-      cx = 2,
-      Tx = 1.08,
-      px = .8,
-      hx = .95,
-      Px = 8,
-      Zx = "[\"')\\]\u300d\u300f\uff09]*",
-      jx = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Zx}$`),
-      Yx = new RegExp(`[?\uff1f]${Zx}$`),
-      Sx = new RegExp(`[!\uff01]${Zx}$`),
-      dx = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      Gx = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      ux = new RegExp(`[${Gx}]`),
-      ax = new RegExp(`[${Gx}]|[^${Gx}]+`, "g"),
-      Rx = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Zp = gp(7489),
+      Tp = gp(432);
+    const zp = 120,
+      Op = 260,
+      Dp = 1.15,
+      ap = 1.2,
+      Bp = 2,
+      Ip = 1.08,
+      lp = .8,
+      bp = .95,
+      jp = 8,
+      qp = "[\"')\\]\u300d\u300f\uff09]*",
+      Cp = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${qp}$`),
+      ip = new RegExp(`[?\uff1f]${qp}$`),
+      Up = new RegExp(`[!\uff01]${qp}$`),
+      rp = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      dp = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      Vp = new RegExp(`[${dp}]`),
+      vp = new RegExp(`[${dp}]|[^${dp}]+`, "g"),
+      Sp = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function tx(xx) {
-      let Ex = 2166136261;
-      for (let Hx = 0; Hx < xx.length; Hx++) Ex ^= xx.charCodeAt(Hx), Ex = Math.imul(Ex, 16777619);
-      return (Ex >>> 0) / 4294967295 * 2 - 1
+    function Rp(pp) {
+      let op = 2166136261;
+      for (let gp = 0; gp < pp.length; gp++) op ^= pp.charCodeAt(gp), op = Math.imul(op, 16777619);
+      return (op >>> 0) / 4294967295 * 2 - 1
     }
 
-    function Ax(xx) {
-      var Ex;
-      if (ux.test(xx)) return 1;
-      const Hx = xx.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        Kx = Hx.replace(/[^0-9]/g, "");
-      if (Kx.length > 0 && !/\p{L}/u.test(Hx)) return Math.min(Kx.length, 4);
-      const rx = null !== (Ex = Hx.match(Rx)) && void 0 !== Ex ? Ex : [];
-      if (0 === rx.length) {
-        var vx, Bx;
-        const xx = null !== (vx = null === (Bx = Hx.match(/\p{L}/gu)) || void 0 === Bx ? void 0 : Bx.length) && void 0 !== vx ? vx : 0;
-        return 0 === xx ? 0 : Math.min(Math.max(1, Math.round(xx / 2.5)), Px)
+    function Fp(pp) {
+      var op;
+      if (Vp.test(pp)) return 1;
+      const gp = pp.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Zp = gp.replace(/[^0-9]/g, "");
+      if (Zp.length > 0 && !/\p{L}/u.test(gp)) return Math.min(Zp.length, 4);
+      const Tp = null !== (op = gp.match(Sp)) && void 0 !== op ? op : [];
+      if (0 === Tp.length) {
+        var zp, Op;
+        const pp = null !== (zp = null === (Op = gp.match(/\p{L}/gu)) || void 0 === Op ? void 0 : Op.length) && void 0 !== zp ? zp : 0;
+        return 0 === pp ? 0 : Math.min(Math.max(1, Math.round(pp / 2.5)), jp)
       }
-      const ox = Hx.replace(/[^\p{L}]/gu, ""),
-        fx = rx.length > 1 && "e" === rx.at(-1) && ox.endsWith("e") && !ox.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(xx.replace(/[^\p{L}]/gu, ""));
-      return Math.min(rx.length - (fx ? 1 : 0), Px)
+      const Dp = gp.replace(/[^\p{L}]/gu, ""),
+        ap = Tp.length > 1 && "e" === Tp.at(-1) && Dp.endsWith("e") && !Dp.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(pp.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Tp.length - (ap ? 1 : 0), jp)
     }
 
-    function bx(xx) {
-      return xx.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Ap(pp) {
+      return pp.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function Qx(xx) {
-      const Ex = xx.replace(/[^\p{L}]/gu, "");
-      return Ex.length >= 2 && Ex === Ex.toUpperCase() && Ex !== Ex.toLowerCase()
+    function yp(pp) {
+      const op = pp.replace(/[^\p{L}]/gu, "");
+      return op.length >= 2 && op === op.toUpperCase() && op !== op.toLowerCase()
     }
 
-    function nx(xx, Ex) {
-      var Hx;
-      const Px = Ex && (0, Kx.j)(Ex),
-        Zx = null !== (Hx = null === Px || void 0 === Px ? void 0 : Px.syllableMs) && void 0 !== Hx ? Hx : Kx.c,
-        Gx = function(xx) {
-          const Ex = [];
-          for (const Kx of (0, rx.hc)(xx))
-            if ("string" === typeof Kx)
-              for (const xx of Kx.split(/(\s+)/)) {
-                if ("" === xx) continue;
-                if (/^\s+$/.test(xx)) {
-                  Ex.push({
+    function sp(pp, op) {
+      var gp;
+      const jp = op && (0, Zp.m)(op),
+        qp = null !== (gp = null === jp || void 0 === jp ? void 0 : jp.syllableMs) && void 0 !== gp ? gp : Zp.e,
+        dp = function(pp) {
+          const op = [];
+          for (const Zp of (0, Tp.gc)(pp))
+            if ("string" === typeof Zp)
+              for (const pp of Zp.split(/(\s+)/)) {
+                if ("" === pp) continue;
+                if (/^\s+$/.test(pp)) {
+                  op.push({
                     kind: "space",
-                    text: xx
+                    text: pp
                   });
                   continue
                 }
-                if (!ux.test(xx)) {
-                  Ex.push({
+                if (!Vp.test(pp)) {
+                  op.push({
                     kind: "word",
-                    text: xx,
+                    text: pp,
                     delayMs: 0
                   });
                   continue
                 }
-                let Kx = !0;
-                for (const rx of null !== (Hx = xx.match(ax)) && void 0 !== Hx ? Hx : []) {
-                  var Hx;
-                  const xx = Ex.at(-1);
-                  Kx || "word" !== (null === xx || void 0 === xx ? void 0 : xx.kind) || ux.test(rx) || /[\p{L}\p{N}]/u.test(rx) ? (Kx || Ex.push({
+                let Zp = !0;
+                for (const Tp of null !== (gp = pp.match(vp)) && void 0 !== gp ? gp : []) {
+                  var gp;
+                  const pp = op.at(-1);
+                  Zp || "word" !== (null === pp || void 0 === pp ? void 0 : pp.kind) || Vp.test(Tp) || /[\p{L}\p{N}]/u.test(Tp) ? (Zp || op.push({
                     kind: "space",
                     text: "\u200b"
-                  }), Ex.push({
+                  }), op.push({
                     kind: "word",
-                    text: rx,
+                    text: Tp,
                     delayMs: 0
-                  }), Kx = !1) : xx.text += rx
+                  }), Zp = !1) : pp.text += Tp
                 }
-              } else Ex.push({
+              } else op.push({
                 kind: "icon",
-                text: Kx.icon,
+                text: Zp.icon,
                 delayMs: 0
               });
-          return Ex
-        }(xx),
-        Rx = [];
-      let nx = [];
-      for (const Kx of Gx) "space" !== Kx.kind && (nx.push(Kx), jx.test(Kx.text) && (Rx.push(nx), nx = []));
-      Rx.push(nx);
-      const wx = [];
-      let Dx = 0;
-      for (const Kx of Rx) {
-        var Fx, Xx;
-        const xx = null !== (Fx = null === (Xx = Kx.at(-1)) || void 0 === Xx ? void 0 : Xx.text) && void 0 !== Fx ? Fx : "",
-          Ex = Yx.test(xx),
-          Hx = Sx.test(xx),
-          rx = Kx.map((xx => "word" === xx.kind ? Ax(xx.text) : 1)),
-          Gx = rx.findLastIndex((xx => xx > 0));
-        for (const [Yx, Sx] of Kx.entries()) {
-          const xx = "word" === Sx.kind,
-            Kx = rx[Yx];
-          Sx.delayMs = Dx;
-          for (let rx = 0; Px && rx < Kx; rx++) {
+          return op
+        }(pp),
+        Sp = [];
+      let sp = [];
+      for (const Zp of dp) "space" !== Zp.kind && (sp.push(Zp), Cp.test(Zp.text) && (Sp.push(sp), sp = []));
+      Sp.push(sp);
+      const Jp = [];
+      let Lp = 0;
+      for (const Zp of Sp) {
+        var kp, Mp;
+        const pp = null !== (kp = null === (Mp = Zp.at(-1)) || void 0 === Mp ? void 0 : Mp.text) && void 0 !== kp ? kp : "",
+          op = ip.test(pp),
+          gp = Up.test(pp),
+          Tp = Zp.map((pp => "word" === pp.kind ? Fp(pp.text) : 1)),
+          dp = Tp.findLastIndex((pp => pp > 0));
+        for (const [ip, Up] of Zp.entries()) {
+          const pp = "word" === Up.kind,
+            Zp = Tp[ip];
+          Up.delayMs = Lp;
+          for (let Tp = 0; jp && Tp < Zp; Tp++) {
             const {
-              intonation: vx
-            } = Px;
-            let Bx = Gx > 0 ? -vx.declineSemitones * (Yx / Gx) : 0;
-            Bx += tx(`${bx(Sx.text)}|${rx}`) * vx.variationSemitones;
-            const jx = Math.min(1, vx.variationSemitones);
-            let dx = Px.glideSemitones,
-              ux = 1;
-            Hx && (Bx += vx.exclaimLiftSemitones, ux *= ox), Ex && Yx === Gx && (Bx += vx.questionRiseSemitones * (Kx > 1 ? .5 + .5 * rx / (Kx - 1) : 1), rx === Kx - 1 && (dx = Math.abs(dx) + vx.questionRiseSemitones / 2)), xx && Qx(Sx.text) && (Bx += cx * jx, ux *= fx), Kx > 1 && 0 === rx && (Bx += px * jx, ux *= Tx), wx.push({
-              atMs: Dx + rx * Zx,
-              semitones: Bx,
-              glideSemitones: dx,
-              durationMs: rx < Kx - 1 ? Math.min(Px.durationMs, Zx * hx) : Px.durationMs,
-              level: ux
+              intonation: zp
+            } = jp;
+            let Op = dp > 0 ? -zp.declineSemitones * (ip / dp) : 0;
+            Op += Rp(`${Ap(Up.text)}|${Tp}`) * zp.variationSemitones;
+            const Cp = Math.min(1, zp.variationSemitones);
+            let rp = jp.glideSemitones,
+              Vp = 1;
+            gp && (Op += zp.exclaimLiftSemitones, Vp *= Dp), op && ip === dp && (Op += zp.questionRiseSemitones * (Zp > 1 ? .5 + .5 * Tp / (Zp - 1) : 1), Tp === Zp - 1 && (rp = Math.abs(rp) + zp.questionRiseSemitones / 2)), pp && yp(Up.text) && (Op += Bp * Cp, Vp *= ap), Zp > 1 && 0 === Tp && (Op += lp * Cp, Vp *= Ip), Jp.push({
+              atMs: Lp + Tp * qp,
+              semitones: Op,
+              glideSemitones: rp,
+              durationMs: Tp < Zp - 1 ? Math.min(jp.durationMs, qp * bp) : jp.durationMs,
+              level: Vp
             })
           }
-          Dx += Kx * Zx + (jx.test(Sx.text) ? Bx : dx.test(Sx.text) ? vx : 0)
+          Lp += Zp * qp + (Cp.test(Up.text) ? Op : rp.test(Up.text) ? zp : 0)
         }
       }
       return {
-        pieces: Gx.map((xx => "space" === xx.kind ? xx : "icon" === xx.kind ? {
+        pieces: dp.map((pp => "space" === pp.kind ? pp : "icon" === pp.kind ? {
           kind: "icon",
-          icon: xx.text,
-          delayMs: xx.delayMs
+          icon: pp.text,
+          delayMs: pp.delayMs
         } : {
           kind: "word",
-          text: xx.text,
-          delayMs: xx.delayMs
+          text: pp.text,
+          delayMs: pp.delayMs
         })),
-        blips: wx
+        blips: Jp
       }
     }
-    var wx = Hx(1391),
-      Dx = Hx(1435),
-      Fx = Hx(2440);
+    var Jp = gp(1521),
+      Lp = gp(1574),
+      kp = gp(2616);
 
-    function Xx(xx) {
-      if ("string" === typeof xx) return xx;
-      const Ex = Dx.c.get().getCurrentLanguageCode();
-      return (0, wx.z)(Ex, xx.translationKey, (0, wx.v)(xx.params, Fx.c.shown))
+    function Mp(pp) {
+      if ("string" === typeof pp) return pp;
+      const op = Lp.f.get().getCurrentLanguageCode();
+      return (0, Jp.u)(op, pp.translationKey, (0, Jp.r)(pp.params, kp.b.shown))
     }
 
-    function qx(xx) {
-      const Ex = void 0 === xx.voice ? null : (0, Kx.m)(xx.voice),
-        Hx = Ex && (0, Kx.j)(Ex);
+    function np(pp) {
+      const op = void 0 === pp.voice ? null : (0, Zp.q)(pp.voice),
+        gp = op && (0, Zp.m)(op);
       return {
-        plan: nx(Xx(xx.line), Hx),
-        synth: Hx
+        plan: sp(Mp(pp.line), gp),
+        synth: gp
       }
     }
 
-    function gx(xx) {
-      const Ex = [];
-      let Hx = [];
-      for (const [rx, vx] of xx.entries()) {
-        var Kx;
-        "space" === vx.kind && (" " !== vx.text || "icon" !== (null === (Kx = xx[rx + 1]) || void 0 === Kx ? void 0 : Kx.kind)) ? (Hx.length > 0 && Ex.push(Hx), Ex.push([vx]), Hx = []) : Hx.push(vx)
+    function Xp(pp) {
+      const op = [];
+      let gp = [];
+      for (const [Tp, zp] of pp.entries()) {
+        var Zp;
+        "space" === zp.kind && (" " !== zp.text || "icon" !== (null === (Zp = pp[Tp + 1]) || void 0 === Zp ? void 0 : Zp.kind)) ? (gp.length > 0 && op.push(gp), op.push([zp]), gp = []) : gp.push(zp)
       }
-      return Hx.length > 0 && Ex.push(Hx), Ex
+      return gp.length > 0 && op.push(gp), op
     }
   },
-  64134: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => ex
+  65286: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Do
     });
-    var Kx = Hx(911),
-      rx = Hx(113),
-      vx = Hx(3722),
-      Bx = Hx(43289),
-      ox = Hx(64128),
-      fx = Hx(873),
-      cx = Hx(12032),
-      Tx = Hx(30);
-    const px = [.5, .75],
-      hx = [.9, 1.1],
-      Px = fx.f.oP * fx.f.playerEyeToHeightRatio;
-    class Zx {
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yx;
-        this.localPlayerId = xx, this.ambientLoops = Ex, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
+    var Zp = gp(976),
+      Tp = gp(106),
+      zp = gp(3944),
+      Op = gp(44221),
+      Dp = gp(65280),
+      ap = gp(12357),
+      Bp = gp(44246);
+    const Ip = 16,
+      lp = Math.sqrt(16 / 24),
+      bp = .05,
+      jp = {
+        colours: [
+          [255, 130, 35],
+          [255, 95, 20]
+        ],
+        alpha: 1,
+        size: [.08, .09],
+        life: [2, 2],
+        power: [0, 0],
+        lift: 0,
+        spread: 0,
+        count: 1,
+        blendMode: zp.e.Add,
+        soft: !1,
+        hold: .95
+      },
+      qp = {
+        ...jp,
+        life: [lp, lp],
+        lift: -24,
+        hold: .7
+      };
+
+    function Cp(pp) {
+      return Math.sqrt(2 * (pp / 4 - bp) / 24)
+    }
+
+    function ip(pp) {
+      const op = ap.k[pp];
+      return 0 !== pp && !op.model && !op.El && !op.transTex
+    }
+    const Up = {
+        ...jp,
+        colours: [
+          [255, 110, 30],
+          [200, 60, 15]
+        ],
+        size: [.09, .12],
+        life: [.8, 1.4],
+        hold: .4
+      },
+      rp = [0, 0, 0];
+    var dp = function(pp) {
+      return pp[pp.Free = 0] = "Free", pp[pp.Hanging = 1] = "Hanging", pp[pp.Falling = 2] = "Falling", pp
+    }(dp || {});
+
+    function Vp() {
+      return {
+        xs: new Int32Array(Ip),
+        ys: new Int32Array(Ip),
+        zs: new Int32Array(Ip),
+        ceilings: new Uint16Array(Ip)
+      }
+    }
+    class vp {
+      constructor(pp, op) {
+        this.lava = pp, this.fluidColumn = op, this.hang = new Dp.h(jp, 4, rp), this.land = new Dp.h(Up, 4, rp), this.falls = Array.from({
+          length: 33
+        }, ((pp, op) => new Dp.h(function(pp) {
+          if (0 === pp) return qp;
+          const op = Cp(pp) + .05;
+          return {
+            ...qp,
+            life: [op, op],
+            hold: .9
+          }
+        }(op), 4, rp))), this.live = Vp(), this.count = 0, this.next = Vp(), this.seen = 0, this.budget = 0, this.drips = Array.from({
+          length: 4
+        }, (() => ({
+          phase: dp.Free,
+          timer: 0,
+          at: [0, 0, 0],
+          drop: 0,
+          speck: !1
+        }))), this.active = 0, this.at = [0, 0, 0]
+      }
+      get spotCount() {
+        return this.count
+      }
+      beginSweep() {
+        this.seen = 0
+      }
+      consider(pp, op, gp, Zp) {
+        let Tp = gp;
+        for (; Tp > gp - 2 + 1 && this.lava[pp.getBlockId(op, Tp - 1, Zp)];) Tp--;
+        const zp = Tp - 1,
+          Op = pp.getBlockId(op, zp, Zp);
+        if (!(0, Bp.f)(Op) || !this.dripsUnder(pp, op, zp, Zp)) return;
+        this.seen++;
+        const Dp = this.seen <= Ip ? this.seen - 1 : Math.floor(Math.random() * this.seen);
+        if (Dp < Ip) {
+          const pp = this.next;
+          pp.xs[Dp] = op, pp.ys[Dp] = zp, pp.zs[Dp] = Zp, pp.ceilings[Dp] = Op
+        }
+      }
+      endSweep() {
+        this.count = Math.min(this.seen, Ip);
+        const pp = this.next;
+        this.next = this.live, this.live = pp
+      }
+      update(pp, op, gp) {
+        this.active > 0 && this.step(pp, op, gp), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * op, 1), this.budget >= 1 && this.active < 4 && this.start(pp, gp) && this.budget--) : this.budget = 0
+      }
+      reset() {
+        this.count = 0, this.budget = 0;
+        for (const pp of this.drips) pp.phase = dp.Free;
+        this.active = 0, this.hang.dispose(), this.land.dispose();
+        for (const pp of this.falls) pp.dispose()
+      }
+      dripsUnder(pp, op, gp, Zp) {
+        return 0 === pp.getBlockId(op, gp - 1, Zp) && pp.isBlockInLoadedChunk(op, gp - 1, Zp)
+      }
+      start(pp, op) {
+        const gp = Math.floor(Math.random() * this.count),
+          Zp = this.live,
+          Tp = Zp.xs[gp],
+          zp = Zp.ys[gp],
+          Dp = Zp.zs[gp];
+        if (pp.getBlockId(Tp, zp, Dp) !== Zp.ceilings[gp] || !this.lava[pp.getBlockId(Tp, zp + 1, Dp)] || !this.dripsUnder(pp, Tp, zp, Dp)) return !1;
+        const Ip = this.drips.find((pp => pp.phase === dp.Free)),
+          lp = Ip.at;
+        if (lp[0] = Tp + .5 + .35 * (2 * Math.random() - 1), lp[1] = zp - bp, lp[2] = Dp + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(pp, lp, op)) return !1;
+        Ip.phase = dp.Hanging, Ip.timer = 2, Ip.drop = 0, Ip.speck = !1;
+        let jp = 0;
+        for (let bp = zp - 2; bp > zp - 1 - 8; bp--) {
+          const op = pp.getBlockId(Tp, bp, Dp);
+          if (0 !== op) {
+            if (ap.k[op].El) {
+              const gp = !ip(jp) && op < this.fluidColumn.length && pp.drawsLoweredFluidTops() ? this.fluidColumn[op] & Op.b : 0;
+              Ip.drop = Math.ceil((16 * (zp - bp - 1) + gp) / 4);
+              break
+            }
+            if (pp.isSolidToPlayerBlockId(op)) {
+              Ip.speck = (0, Bp.f)(op), Ip.drop = 4 * (zp - bp - (Ip.speck ? 1 : 0));
+              break
+            }
+            jp = op
+          } else jp = op
+        }
+        return this.active++, !0
+      }
+      step(pp, op, gp) {
+        for (const Zp of this.drips) {
+          if (Zp.phase === dp.Free) continue;
+          if (Zp.timer -= op, Zp.timer > 0) continue;
+          if (Zp.phase === dp.Hanging) {
+            this.falls[Zp.drop].emit(pp, Zp.at, gp) && (Zp.phase = dp.Falling, Zp.timer = Zp.drop ? Cp(Zp.drop) + .05 : lp);
+            continue
+          }
+          const Tp = this.at;
+          Tp[0] = Zp.at[0], Tp[1] = Zp.at[1] + bp - Zp.drop / 4 + .03, Tp[2] = Zp.at[2], Zp.speck && !this.land.emit(pp, Tp, gp) || (Zp.phase = dp.Free, this.active--)
+        }
+      }
+    }
+    var Sp = gp(45351);
+    class Rp {
+      constructor(pp, op) {
+        this.localPlayerId = pp, this.lava = op, this.hold = new Sp.b
+      }
+      get isInside() {
+        return this.hold.isIn
+      }
+      get busy() {
+        return this.hold.busy
+      }
+      update(pp, op) {
+        const gp = this.inLava(pp),
+          Zp = !gp && this.hold.isIn && pp.isAlive(this.localPlayerId) && this.bodyInLava(pp);
+        return !!this.hold.update(gp, Zp, op) && (pp.setLavaMuffle(this.hold.isIn), !0)
+      }
+      reset(pp) {
+        this.hold.isIn && pp.setLavaMuffle(!1), this.hold.reset()
+      }
+      inLava(pp) {
+        const op = pp.getCameraPosition(),
+          gp = Math.floor(op[0]),
+          Zp = Math.floor(op[1]),
+          Tp = Math.floor(op[2]);
+        return !!(Number.isFinite(gp) && Number.isFinite(Zp) && Number.isFinite(Tp)) && (0 !== this.lava[pp.getBlockId(gp, Zp, Tp)] && pp.isAlive(this.localPlayerId))
+      }
+      bodyInLava(pp) {
+        const op = pp.getPositionView(this.localPlayerId);
+        if (!op) return !1;
+        const gp = Math.floor(op[0]),
+          Zp = Math.floor(op[1]),
+          Tp = Math.floor(op[2]);
+        return 0 !== this.lava[pp.getBlockId(gp, Zp, Tp)] || 0 !== this.lava[pp.getBlockId(gp, Zp + 1, Tp)]
+      }
+    }
+    var Fp = gp(937),
+      Ap = gp(12324),
+      yp = gp(20);
+    const sp = [.5, .75],
+      Jp = [.9, 1.1],
+      Lp = Fp.e.Hb * Fp.e.playerEyeToHeightRatio;
+    class kp {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : np;
+        this.localPlayerId = pp, this.ambientLoops = op, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
           [0, 0, 0],
           [0, 0, 0]
         ], this.ear = [0, 0, 0], this.upStretch = 1, this.downStretch = 1, this.nearest = [0, 0, 0], this.nearestSq = 1 / 0, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.popAt = [0, 0, 0], this.popSettings = {
-          Cx: this.popAt,
+          wp: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0, this.relevel = () => {
-          var xx, Ex;
-          null === (xx = this.loops[0]) || void 0 === xx || xx.setRelativeVolume(this.levels[0]), null === (Ex = this.loops[1]) || void 0 === Ex || Ex.setRelativeVolume(this.levels[1])
+          var pp, op;
+          null === (pp = this.loops[0]) || void 0 === pp || pp.setRelativeVolume(this.levels[0]), null === (op = this.loops[1]) || void 0 === op || op.setRelativeVolume(this.levels[1])
         }
       }
-      beginSweep(xx, Ex, Hx) {
-        Gx(this.ear, xx[0], xx[1] + Px, xx[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - Ex, .001)), this.upStretch = Math.max(1, 9 / Math.max(Hx + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
+      beginSweep(pp, op, gp) {
+        Wp(this.ear, pp[0], pp[1] + Lp, pp[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - op, .001)), this.upStretch = Math.max(1, 9 / Math.max(gp + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
       }
-      offer(xx, Ex, Hx, Kx) {
+      offer(pp, op, gp, Zp) {
         if (!this.loopsOn) return;
-        const rx = this.earSq(xx + .5, Ex + 1, Hx + .5);
-        rx < this.nearestSq && (this.nearestSq = rx, Gx(this.nearest, xx + .5, Ex + 1, Hx + .5), Gx(this.nearestCell, xx, Ex, Hx), this.nearestId = Kx)
+        const Tp = this.earSq(pp + .5, op + 1, gp + .5);
+        Tp < this.nearestSq && (this.nearestSq = Tp, Wp(this.nearest, pp + .5, op + 1, gp + .5), Wp(this.nearestCell, pp, op, gp), this.nearestId = Zp)
       }
-      endSweep(xx, Ex, Hx) {
-        !this.loopsOn || this.nearestSq >= 81 ? this.stop() : (this.loops[1] && Sx(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < Sx(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), dx(this.secondCell, this.firstCell), this.secondId = this.firstId, dx(this.second, this.placed[1])), this.place(xx, 0, this.nearest), dx(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(xx, Ex, Hx) ? this.place(xx, 1, this.second) : this.stopLoop(1))
+      endSweep(pp, op, gp, Zp) {
+        const Tp = this.nearestSq < 81;
+        this.loopsOn && (Tp || Zp) ? (Tp || (Wp(this.nearest, this.ear[0], this.ear[1] - Lp, this.ear[2]), this.nearestId = -1), this.loops[1] && Xp(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < Xp(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), mp(this.secondCell, this.firstCell), this.secondId = this.firstId, mp(this.second, this.placed[1])), this.place(pp, 0, this.nearest, Zp ? .6 : 0), mp(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(pp, op, gp) ? this.place(pp, 1, this.second) : this.stopLoop(1)) : this.stop()
       }
-      pop(xx, Ex) {
-        var Hx;
-        if (Sx(Ex[0], Ex[1], Ex[2], this.ear) > 36) return;
-        const Kx = (0, cx.i)("lavaPop");
-        Kx && (dx(this.popAt, Ex), null === (Hx = xx.playSound(this.localPlayerId, Kx, ux(px), ux(hx), this.popSettings)) || void 0 === Hx || Hx.setPannerAttr(jx))
+      pop(pp, op) {
+        var gp;
+        if (Xp(op[0], op[1], op[2], this.ear) > 36) return;
+        const Zp = (0, Ap.g)("lavaPop");
+        Zp && (mp(this.popAt, op), null === (gp = pp.playSound(this.localPlayerId, Zp, cp(sp), cp(Jp), this.popSettings)) || void 0 === gp || gp.setPannerAttr(Mp))
       }
-      loopAt(xx) {
-        return this.loops[xx] ? this.placed[xx] : null
+      loopAt(pp) {
+        return this.loops[pp] ? this.placed[pp] : null
       }
       stop() {
-        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (Tx.l.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (Tx.l.unsubscribe(this.adWatch), this.adWatch = null)
+        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (yp.e.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (yp.e.unsubscribe(this.adWatch), this.adWatch = null)
       }
-      pickSecond(xx, Ex, Hx) {
+      pickSecond(pp, op, gp) {
         let {
-          xs: Kx,
-          ys: rx,
-          zs: vx,
-          blockIds: Bx
-        } = Ex, ox = -1, fx = 81;
-        for (let jx = 0; jx < Hx; jx++) {
-          const xx = Kx[jx] + .5,
-            Ex = rx[jx] + 1,
-            Hx = vx[jx] + .5;
-          if (Sx(xx, Ex, Hx, this.nearest) < 25) continue;
-          const Bx = this.earSq(xx, Ex, Hx);
-          Bx < fx && (fx = Bx, ox = jx)
+          xs: Zp,
+          ys: Tp,
+          zs: zp,
+          blockIds: Op
+        } = op, Dp = -1, ap = 81;
+        for (let Cp = 0; Cp < gp; Cp++) {
+          const pp = Zp[Cp] + .5,
+            op = Tp[Cp] + 1,
+            gp = zp[Cp] + .5;
+          if (Xp(pp, op, gp, this.nearest) < 25) continue;
+          const Op = this.earSq(pp, op, gp);
+          Op < ap && (ap = Op, Dp = Cp)
         }
-        const [cx, Tx, px] = this.secondCell, [hx, Px, Zx] = this.second;
-        return !!(this.loops[1] && xx.getBlockId(cx, Tx, px) === this.secondId && 0 === xx.getBlockId(cx, Tx + 1, px) && Sx(hx, Px, Zx, this.nearest) >= 25 && Math.sqrt(this.earSq(hx, Px, Zx)) < Math.min(9, Math.sqrt(fx) + 2)) || !(ox < 0) && (Gx(this.secondCell, Kx[ox], rx[ox], vx[ox]), this.secondId = Bx[ox], Gx(this.second, Kx[ox] + .5, rx[ox] + 1, vx[ox] + .5), !0)
+        const [Bp, Ip, lp] = this.secondCell, [bp, jp, qp] = this.second;
+        return !!(this.loops[1] && pp.getBlockId(Bp, Ip, lp) === this.secondId && 0 === pp.getBlockId(Bp, Ip + 1, lp) && Xp(bp, jp, qp, this.nearest) >= 25 && Math.sqrt(this.earSq(bp, jp, qp)) < Math.min(9, Math.sqrt(ap) + 2)) || !(Dp < 0) && (Wp(this.secondCell, Zp[Dp], Tp[Dp], zp[Dp]), this.secondId = Op[Dp], Wp(this.second, Zp[Dp] + .5, Tp[Dp] + 1, zp[Dp] + .5), !0)
       }
-      place(xx, Ex, Hx) {
-        const Kx = Math.sqrt(this.earSq(Hx[0], Hx[1], Hx[2])),
-          rx = Math.max(0, Math.min(1, (9 - Kx) / 5)),
-          vx = Math.sqrt(Sx(Hx[0], Hx[1] + Px, Hx[2], this.ear)),
-          Bx = .6 * rx * Math.min(1, 4 / vx);
-        dx(this.placed[Ex], Hx);
-        const ox = this.loops[Ex];
-        ox ? Math.abs(Bx - this.levels[Ex]) > .002 && (this.levels[Ex] = Bx, ox.setRelativeVolume(Bx)) : (this.levels[Ex] = Bx, this.loops[Ex] = xx.playSound(this.localPlayerId, "lavaNear", Bx, 1, void 0, !0), this.volumeWatch ??= Tx.l.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= Tx.l.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
+      place(pp, op, gp) {
+        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const Tp = Math.sqrt(this.earSq(gp[0], gp[1], gp[2])),
+          zp = Math.max(0, Math.min(1, (9 - Tp) / 5)),
+          Op = Math.sqrt(Xp(gp[0], gp[1] + Lp, gp[2], this.ear)),
+          Dp = Math.max(Zp, .6 * zp * Math.min(1, 4 / Op));
+        mp(this.placed[op], gp);
+        const ap = this.loops[op];
+        ap ? Math.abs(Dp - this.levels[op]) > .002 && (this.levels[op] = Dp, ap.setRelativeVolume(Dp)) : (this.levels[op] = Dp, this.loops[op] = pp.playSound(this.localPlayerId, "lavaNear", Dp, 1, void 0, !0), this.volumeWatch ??= yp.e.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= yp.e.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
       }
-      earSq(xx, Ex, Hx) {
-        const Kx = Ex - this.ear[1];
-        return (xx - this.ear[0]) ** 2 + (Kx * (Kx > 0 ? this.upStretch : this.downStretch)) ** 2 + (Hx - this.ear[2]) ** 2
+      earSq(pp, op, gp) {
+        const Zp = op - this.ear[1];
+        return (pp - this.ear[0]) ** 2 + (Zp * (Zp > 0 ? this.upStretch : this.downStretch)) ** 2 + (gp - this.ear[2]) ** 2
       }
-      stopLoop(xx) {
-        var Ex;
-        null === (Ex = this.loops[xx]) || void 0 === Ex || Ex.stop(), this.loops[xx] = null
+      stopLoop(pp) {
+        var op;
+        null === (op = this.loops[pp]) || void 0 === op || op.stop(), this.loops[pp] = null
       }
     }
-    const jx = {
+    const Mp = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function Yx() {
+    function np() {
       return !0
     }
 
-    function Sx(xx, Ex, Hx, Kx) {
-      return (xx - Kx[0]) ** 2 + (Ex - Kx[1]) ** 2 + (Hx - Kx[2]) ** 2
+    function Xp(pp, op, gp, Zp) {
+      return (pp - Zp[0]) ** 2 + (op - Zp[1]) ** 2 + (gp - Zp[2]) ** 2
     }
 
-    function dx(xx, Ex) {
-      xx[0] = Ex[0], xx[1] = Ex[1], xx[2] = Ex[2]
+    function mp(pp, op) {
+      pp[0] = op[0], pp[1] = op[1], pp[2] = op[2]
     }
 
-    function Gx(xx, Ex, Hx, Kx) {
-      xx[0] = Ex, xx[1] = Hx, xx[2] = Kx
+    function Wp(pp, op, gp, Zp) {
+      pp[0] = op, pp[1] = gp, pp[2] = Zp
     }
 
-    function ux(xx) {
-      let [Ex, Hx] = xx;
-      return Ex + Math.random() * (Hx - Ex)
+    function cp(pp) {
+      let [op, gp] = pp;
+      return op + Math.random() * (gp - op)
     }
-    const ax = 17,
-      Rx = Math.ceil(4.25),
-      tx = 64,
-      Ax = 6 - .3 * Math.SQRT2,
-      bx = {
+    const Gp = 17,
+      wp = Math.ceil(4.25),
+      Pp = 64,
+      Hp = 6 - .3 * Math.SQRT2,
+      Yp = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -313,10 +509,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: vx.f.Add,
+        blendMode: zp.e.Add,
         soft: !1
       },
-      Qx = {
+      xp = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -328,10 +524,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: vx.f.Add,
+        blendMode: zp.e.Add,
         soft: !1
       },
-      nx = {
+      Qp = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -343,331 +539,353 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: vx.f.Standard,
+        blendMode: zp.e.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      wx = {
-        ...nx,
+      Ep = {
+        ...Qp,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      Dx = [.45, 0, .45],
-      Fx = [.04, 0, .04],
-      Xx = [.08, 0, .08],
-      qx = [.35, 0, .35];
+      hp = [.45, 0, .45],
+      tp = [.04, 0, .04],
+      ep = [.08, 0, .08],
+      fp = [.35, 0, .35];
 
-    function gx(xx, Ex) {
-      return Math.ceil((Ex * xx.life[1] + 1) * xx.count)
+    function Kp(pp, op) {
+      return Math.ceil((op * pp.life[1] + 1) * pp.count)
     }
-    const Vx = gx(bx, 4),
-      Ix = gx(Qx, .5),
-      lx = gx(nx, .5),
-      yx = gx(wx, .6);
+    const Np = Kp(Yp, 4),
+      po = Kp(xp, .5),
+      oo = Kp(Qp, .5),
+      go = Kp(Ep, .6);
 
-    function Ux(xx, Ex, Hx, Kx, rx, vx, Bx) {
-      xx.xs[Ex] = Hx, xx.ys[Ex] = Kx, xx.zs[Ex] = rx, xx.blockIds[Ex] = vx, xx.surfaceYs[Ex] = Bx
+    function Zo(pp, op, gp, Zp, Tp, zp, Op) {
+      pp.xs[op] = gp, pp.ys[op] = Zp, pp.zs[op] = Tp, pp.blockIds[op] = zp, pp.surfaceYs[op] = Op
     }
 
-    function kx() {
+    function To() {
       return {
-        xs: new Int32Array(tx),
-        ys: new Int32Array(tx),
-        zs: new Int32Array(tx),
-        blockIds: new Uint16Array(tx),
-        surfaceYs: new Float32Array(tx)
+        xs: new Int32Array(Pp),
+        ys: new Int32Array(Pp),
+        zs: new Int32Array(Pp),
+        blockIds: new Uint16Array(Pp),
+        surfaceYs: new Float32Array(Pp)
       }
     }
-    class Mx {
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = xx, this.sounds = Ex, this.lava = new Uint8Array(65536), this.fluidColumn = (0, Bx.o)(), this.embers = new ox.c(bx, Vx, Dx), this.pops = new ox.c(Qx, Ix, Fx), this.popSmoke = new ox.c(nx, lx, Xx), this.smoke = new ox.c(wx, yx, qx), this.live = kx(), this.count = 0, this.next = kx(), this.seen = 0, this.nearLive = kx(), this.nearCount = 0, this.nearNext = kx(), this.nearSeen = 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Rx * ax), this.heights = new Int32Array(Rx * ax), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
-        for (const Hx of (0, Bx.g)("lava")) this.lava[Hx] = 1
+    class zo {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = pp, this.sounds = op, this.lava = new Uint8Array(65536), this.fluidColumn = (0, Op.g)(), this.embers = new Dp.h(Yp, Np, hp), this.pops = new Dp.h(xp, po, tp), this.popSmoke = new Dp.h(Qp, oo, ep), this.smoke = new Dp.h(Ep, go, fp), this.drips = new vp(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = To(), this.count = 0, this.next = To(), this.seen = 0, this.nearLive = To(), this.nearCount = 0, this.nearNext = To(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(wp * Gp), this.heights = new Int32Array(wp * Gp), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
+        for (const gp of (0, Op.d)("lava")) this.lava[gp] = 1;
+        this.eye = op ? new Rp(pp, this.lava) : null
       }
       get sourceCount() {
         return this.count
       }
       drawNoParticles() {
-        this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.smoke.hide()
+        this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.drawsParticles = !1, this.drips.reset(), this.smoke.hide()
       }
-      onAfterRender(xx, Ex) {
+      onAfterRender(pp, op) {
         this.frame++;
-        const Hx = xx.particlesEnabled();
-        if (Hx || this.sounds) {
-          if (this.band < 4) this.sweepBand(xx);
-          else {
-            const Ex = performance.now();
-            if (Ex - this.lastSweepMs >= 500) {
-              const Hx = xx.getPositionView(this.localPlayerId);
-              if (!Hx) return void this.reset();
-              this.lastSweepMs = Ex, this.startSweep(Hx), this.sweepBand(xx)
-            }
-          }
-          this.emit(xx, Math.min(Ex, 250) / 1e3, Hx)
-        } else this.reset()
-      }
-      dispose() {
-        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset()
-      }
-      reset() {
-        var xx;
-        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, null === (xx = this.sounds) || void 0 === xx || xx.stop()
-      }
-      startSweep(xx) {
-        var Ex;
-        this.x0 = Math.floor(xx[0]) - 8, this.y0 = Math.floor(xx[1]) - 5, this.z0 = Math.floor(xx[2]) - 8, this.seen = 0, this.nearSeen = 0, this.ear[0] = xx[0], this.ear[1] = xx[1] + Px, this.ear[2] = xx[2], this.feetY = xx[1], this.band = 0, null === (Ex = this.sounds) || void 0 === Ex || Ex.beginSweep(xx, this.y0, this.y0 + 5 + 3)
-      }
-      sweepBand(xx) {
-        const {
-          ids: Ex,
-          heights: Hx,
-          next: Kx,
-          nearNext: rx,
-          ear: vx,
-          x0: ox,
-          y0: fx
-        } = this, cx = this.z0 + this.band * Rx, Tx = Math.min(cx + Rx, this.z0 + ax), px = (Tx - cx) * ax;
-        xx.readColumnTops(ox, cx, ox + ax, Tx, fx, fx + 5 + 3 + 1, this.lava, Ex, Hx);
-        const hx = xx.drawsLoweredFluidTops();
-        for (let jx = 0; jx < px; jx++) {
-          var Px;
-          const fx = Ex[jx];
-          if (0 === fx) continue;
-          const Tx = ox + jx % ax,
-            px = Hx[jx],
-            Zx = cx + Math.floor(jx / ax);
-          if (!xx.isBlockInLoadedChunk(Tx, px + 1, Zx) || 0 !== xx.getBlockId(Tx, px + 1, Zx)) continue;
-          null === (Px = this.sounds) || void 0 === Px || Px.offer(Tx, px, Zx, fx), this.seen++;
-          const Yx = this.seen <= tx ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            Sx = px + 1 - (hx ? (this.fluidColumn[fx] & Bx.e) / 16 : 0);
-          Yx < tx && Ux(Kx, Yx, Tx, px, Zx, fx, Sx);
-          const dx = Tx + .5 - vx[0],
-            Gx = Zx + .5 - vx[2],
-            ux = Math.max(Math.abs(Sx - vx[1]), Math.abs(Sx - this.feetY));
-          if (dx * dx + ux * ux + Gx * Gx <= Ax * Ax) {
-            this.nearSeen++;
-            const xx = this.nearSeen <= tx ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            xx < tx && Ux(rx, xx, Tx, px, Zx, fx, Sx)
+        const gp = pp.particlesEnabled();
+        if (!gp && !this.sounds) return void this.reset(pp);
+        const Zp = this.eye;
+        Zp && (this.lavaNear || Zp.busy) && Zp.update(pp, performance.now()) && (this.lastSweepMs = -1 / 0);
+        const Tp = gp && this.drawsParticles;
+        if (this.dripping && !Tp && this.drips.reset(), this.dripping = Tp, this.band < 4) this.sweepBand(pp);
+        else {
+          const op = performance.now();
+          if (op - this.lastSweepMs >= 500) {
+            const gp = pp.getPositionView(this.localPlayerId);
+            if (!gp) return void this.reset(pp);
+            this.lastSweepMs = op, this.startSweep(gp), this.sweepBand(pp)
           }
         }
-        var Zx;
-        (this.band++, 4 === this.band) && (this.count = Math.min(this.seen, tx), this.next = this.live, this.live = Kx, this.nearCount = Math.min(this.nearSeen, tx), this.nearNext = this.nearLive, this.nearLive = rx, null === (Zx = this.sounds) || void 0 === Zx || Zx.endSweep(xx, Kx, this.count))
+        const zp = Math.min(op, 250) / 1e3;
+        this.emit(pp, zp, gp), Tp && this.drips.update(pp, zp, this.frame)
       }
-      emit(xx, Ex, Hx) {
-        const Kx = this.count;
-        if (0 === Kx) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var rx;
-        (this.emberBudget = Jx(this.emberBudget, Kx, 3, 4, Ex), this.popBudget = Jx(this.popBudget, this.nearCount, 14, .5, Ex), this.smokeBudget = Jx(this.smokeBudget, Kx, 6, .6, Ex), Hx && this.emberBudget >= 1 && this.pickCell(xx, this.live, Kx, 0) && this.embers.emit(xx, this.centre, this.frame) && this.emberBudget--, Hx && this.smokeBudget >= 1 && this.pickCell(xx, this.live, Kx, 0) && this.smoke.emit(xx, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(xx, this.nearLive, this.nearCount, .3) && (!Hx || this.pops.emit(xx, this.centre, this.frame))) && (Hx && this.popSmoke.emit(xx, this.centre, this.frame), null === (rx = this.sounds) || void 0 === rx || rx.pop(xx, this.centre), this.popBudget--)
+      dispose(pp) {
+        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(pp)
       }
-      pickCell(xx, Ex, Hx, Kx) {
-        const rx = Math.floor(Math.random() * Hx),
-          vx = Ex.xs[rx],
-          Bx = Ex.ys[rx],
-          ox = Ex.zs[rx];
-        if (xx.getBlockId(vx, Bx, ox) !== Ex.blockIds[rx] || 0 !== xx.getBlockId(vx, Bx + 1, ox)) return !1;
-        const fx = this.centre;
-        return fx[0] = vx + .5 + Kx * (2 * Math.random() - 1), fx[1] = Ex.surfaceYs[rx], fx[2] = ox + .5 + Kx * (2 * Math.random() - 1), !0
+      reset(pp) {
+        var op, gp;
+        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (op = this.eye) || void 0 === op || op.reset(pp), null === (gp = this.sounds) || void 0 === gp || gp.stop()
+      }
+      startSweep(pp) {
+        var op;
+        this.x0 = Math.floor(pp[0]) - 8, this.y0 = Math.floor(pp[1]) - 5, this.z0 = Math.floor(pp[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = pp[0], this.ear[1] = pp[1] + Lp, this.ear[2] = pp[2], this.feetY = pp[1], this.band = 0, this.drips.beginSweep(), null === (op = this.sounds) || void 0 === op || op.beginSweep(pp, this.y0, this.y0 + 5 + 3)
+      }
+      sweepBand(pp) {
+        const {
+          ids: op,
+          heights: gp,
+          next: Zp,
+          nearNext: Tp,
+          ear: zp,
+          x0: Dp,
+          y0: ap
+        } = this, Bp = this.z0 + this.band * wp, Ip = Math.min(Bp + wp, this.z0 + Gp), lp = (Ip - Bp) * Gp;
+        pp.readColumnTops(Dp, Bp, Dp + Gp, Ip, ap, ap + 5 + 3 + 1, this.lava, op, gp);
+        const bp = pp.drawsLoweredFluidTops();
+        for (let Up = 0; Up < lp; Up++) {
+          var jp;
+          const ap = op[Up];
+          if (0 === ap) continue;
+          this.lavaSeen = !0;
+          const Ip = Dp + Up % Gp,
+            lp = gp[Up],
+            qp = Bp + Math.floor(Up / Gp);
+          if (this.dripping && this.drips.consider(pp, Ip, lp, qp), !pp.isBlockInLoadedChunk(Ip, lp + 1, qp) || 0 !== pp.getBlockId(Ip, lp + 1, qp)) continue;
+          null === (jp = this.sounds) || void 0 === jp || jp.offer(Ip, lp, qp, ap), this.seen++;
+          const Cp = this.seen <= Pp ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            ip = lp + 1 - (bp ? (this.fluidColumn[ap] & Op.b) / 16 : 0);
+          Cp < Pp && Zo(Zp, Cp, Ip, lp, qp, ap, ip);
+          const rp = Ip + .5 - zp[0],
+            dp = qp + .5 - zp[2],
+            Vp = Math.max(Math.abs(ip - zp[1]), Math.abs(ip - this.feetY));
+          if (rp * rp + Vp * Vp + dp * dp <= Hp * Hp) {
+            this.nearSeen++;
+            const pp = this.nearSeen <= Pp ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            pp < Pp && Zo(Tp, pp, Ip, lp, qp, ap, ip)
+          }
+        }
+        var qp, Cp, ip;
+        (this.band++, 4 === this.band) && (this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, Pp), this.next = this.live, this.live = Zp, this.nearCount = Math.min(this.nearSeen, Pp), this.nearNext = this.nearLive, this.nearLive = Tp, this.drips.endSweep(), null === (qp = this.sounds) || void 0 === qp || qp.endSweep(pp, Zp, this.count, null !== (Cp = null === (ip = this.eye) || void 0 === ip ? void 0 : ip.isInside) && void 0 !== Cp && Cp))
+      }
+      emit(pp, op, gp) {
+        const Zp = this.count;
+        if (0 === Zp) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var Tp;
+        (this.emberBudget = Oo(this.emberBudget, Zp, 3, 4, op), this.popBudget = Oo(this.popBudget, this.nearCount, 14, .5, op), this.smokeBudget = Oo(this.smokeBudget, Zp, 6, .6, op), gp && this.emberBudget >= 1 && this.pickCell(pp, this.live, Zp, 0) && this.embers.emit(pp, this.centre, this.frame) && this.emberBudget--, gp && this.smokeBudget >= 1 && this.pickCell(pp, this.live, Zp, 0) && this.smoke.emit(pp, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(pp, this.nearLive, this.nearCount, .3) && (!gp || this.pops.emit(pp, this.centre, this.frame))) && (gp && this.popSmoke.emit(pp, this.centre, this.frame), null === (Tp = this.sounds) || void 0 === Tp || Tp.pop(pp, this.centre), this.popBudget--)
+      }
+      pickCell(pp, op, gp, Zp) {
+        const Tp = Math.floor(Math.random() * gp),
+          zp = op.xs[Tp],
+          Op = op.ys[Tp],
+          Dp = op.zs[Tp];
+        if (pp.getBlockId(zp, Op, Dp) !== op.blockIds[Tp] || 0 !== pp.getBlockId(zp, Op + 1, Dp)) return !1;
+        const ap = this.centre;
+        return ap[0] = zp + .5 + Zp * (2 * Math.random() - 1), ap[1] = op.surfaceYs[Tp], ap[2] = Dp + .5 + Zp * (2 * Math.random() - 1), !0
       }
     }
 
-    function Jx(xx, Ex, Hx, Kx, rx) {
-      return Math.min(xx + Math.min(Ex / Hx, Kx) * rx, 2)
+    function Oo(pp, op, gp, Zp, Tp) {
+      return Math.min(pp + Math.min(op / gp, Zp) * Tp, 2)
     }
 
-    function ex(xx, Ex) {
-      let Hx;
-      const vx = new Mx(xx, new Zx(xx, Ex));
+    function Do(pp, op) {
+      let gp;
+      const zp = new zo(pp, new kp(pp, op));
       return {
-        onCreate(xx) {
-          Hx = xx,
+        onCreate(pp) {
+          gp = pp,
             function() {
-              return "undefined" !== typeof window && (xx = (0, rx.isMobile)(), Ex = (0, Kx.c)(), xx && null !== Ex && mx.has(Ex));
-              var xx, Ex
-            }() && vx.drawNoParticles()
+              return "undefined" !== typeof window && (pp = (0, Tp.isMobile)(), op = (0, Zp.e)(), pp && null !== op && ao.has(op));
+              var pp, op
+            }() && zp.drawNoParticles()
         },
-        onAfterRender(xx) {
-          vx.onAfterRender(Hx, xx)
+        onAfterRender(pp) {
+          zp.onAfterRender(gp, pp)
         },
         onClose() {
-          vx.dispose()
+          zp.dispose(gp)
         }
       }
     }
-    const mx = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
+    const ao = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
   },
-  64128: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Kx,
-      c: () => vx
+  65280: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Zp,
+      h: () => zp
     });
-    const Kx = 1 / .6,
-      rx = {
+    const Zp = 1 / .6,
+      Tp = {
         kind: "smokePuff"
       };
-    class vx {
-      constructor(xx, Ex, Hx) {
-        this.style = xx, this.capacity = Ex, this.half = Hx, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class zp {
+      constructor(pp, op, gp) {
+        this.style = pp, this.capacity = op, this.half = gp, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(xx, Ex, Hx) {
-        var Kx;
-        let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Hx === this.lastFrame) return !1;
-        if (this.lastFrame = Hx, this.hidden) return !0;
+      emit(pp, op, gp) {
+        var Zp;
+        let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (gp === this.lastFrame) return !1;
+        if (this.lastFrame = gp, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const vx = null !== (Kx = this.particles) && void 0 !== Kx ? Kx : this.make(xx, Ex, Hx);
-        return vx && (vx.moveTo(Ex, this.half), vx.emit(rx)), !0
+        const zp = null !== (Zp = this.particles) && void 0 !== Zp ? Zp : this.make(pp, op, gp);
+        return zp && (zp.moveTo(op, this.half), zp.emit(Tp)), !0
       }
-      make(xx, Ex, Hx) {
-        if (Hx - this.failedFrame < this.retryFrames && Hx >= this.failedFrame) return null;
-        const vx = xx.createParticles(function(xx, Ex) {
-          var Hx;
+      make(pp, op, gp) {
+        if (gp - this.failedFrame < this.retryFrames && gp >= this.failedFrame) return null;
+        const zp = pp.createParticles(function(pp, op) {
+          var gp;
           const [
-            [vx, Bx, ox],
-            [fx, cx, Tx]
-          ] = xx.colours, [px, hx] = "number" === typeof xx.alpha ? [xx.alpha, xx.alpha] : xx.alpha;
-          return {
-            texture: null !== (Hx = xx.texture) && void 0 !== Hx ? Hx : xx.soft ? rx : "square_particle",
-            capacity: Ex,
-            minLifeTime: xx.life[0] / Kx,
-            maxLifeTime: xx.life[1] / Kx,
-            minEmitPower: xx.power[0] * Kx,
-            maxEmitPower: xx.power[1] * Kx,
-            minSize: xx.size[0],
-            maxSize: xx.size[1],
+            [zp, Op, Dp],
+            [ap, Bp, Ip]
+          ] = pp.colours, [lp, bp] = "number" === typeof pp.alpha ? [pp.alpha, pp.alpha] : pp.alpha, jp = {
+            minColor: [zp, Op, Dp, lp],
+            maxColor: [ap, Bp, Ip, bp]
+          }, qp = [{
+            timeFraction: 0,
+            ...jp
+          }];
+          return pp.hold && qp.push({
+            timeFraction: pp.hold,
+            ...jp
+          }), qp.push({
+            timeFraction: 1,
+            minColor: [zp, Op, Dp, 0],
+            maxColor: [ap, Bp, Ip, 0]
+          }), {
+            texture: null !== (gp = pp.texture) && void 0 !== gp ? gp : pp.soft ? Tp : "square_particle",
+            capacity: op,
+            minLifeTime: pp.life[0] / Zp,
+            maxLifeTime: pp.life[1] / Zp,
+            minEmitPower: pp.power[0] * Zp,
+            maxEmitPower: pp.power[1] * Zp,
+            minSize: pp.size[0],
+            maxSize: pp.size[1],
             emitRate: 0,
-            gravity: [0, xx.lift * Kx * Kx, 0],
-            dir1: [-xx.spread, 1, -xx.spread],
-            dir2: [xx.spread, 1, xx.spread],
-            colorGradients: [{
-              timeFraction: 0,
-              minColor: [vx, Bx, ox, px],
-              maxColor: [fx, cx, Tx, hx]
-            }, {
-              timeFraction: 1,
-              minColor: [vx, Bx, ox, 0],
-              maxColor: [fx, cx, Tx, 0]
-            }],
-            blendMode: xx.blendMode
+            gravity: [0, pp.lift * Zp * Zp, 0],
+            dir1: [-pp.spread, 1, -pp.spread],
+            dir2: [pp.spread, 1, pp.spread],
+            colorGradients: qp,
+            blendMode: pp.blendMode
           }
         }(this.style, this.capacity), {
-          pos: Ex,
+          pos: op,
           half: this.half
         });
-        return vx.isLive() ? (this.retryFrames = 0, this.particles = vx, vx) : (vx.dispose(), this.failedFrame = Hx, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return zp.isLive() ? (this.retryFrames = 0, this.particles = zp, zp) : (zp.dispose(), this.failedFrame = gp, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var xx;
-        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null, this.retryFrames = 0
+        var pp;
+        null === (pp = this.particles) || void 0 === pp || pp.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  43289: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => jx,
-      g: () => Px,
-      k: () => px,
-      n: () => ox,
-      o: () => Yx,
-      r: () => fx,
-      t: () => hx
+  44221: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Up,
+      d: () => jp,
+      e: () => lp,
+      f: () => Dp,
+      g: () => dp,
+      k: () => ap,
+      n: () => bp
     });
-    var Kx = Hx(12151),
-      rx = Hx(12047);
-    const vx = Kx.h.map((xx => {
-        const Ex = (0, Kx.d)(xx.source, xx.reach).map((xx => rx.h[xx].id)),
-          Hx = "water" === xx.family;
+    var Zp = gp(12466),
+      Tp = gp(12357);
+    const zp = Zp.o.map((pp => {
+        const op = (0, Zp.i)(pp.source, pp.reach).map((pp => Tp.k[pp].id)),
+          gp = "water" === pp.family;
         return Object.freeze({
-          name: xx.kind,
-          family: xx.family,
-          reach: xx.reach,
-          stepTicks: Hx ? 5 : 10,
-          slopeDistance: Hx ? 4 : 2,
-          sourceId: rx.h[xx.source].id,
-          fallingId: rx.h[(0, Kx.b)(xx.source)].id,
-          flowingIds: Object.freeze(Ex),
-          makesSources: Hx,
-          stillId: rx.h[xx.still].id
+          name: pp.kind,
+          family: pp.family,
+          reach: pp.reach,
+          stepTicks: gp ? 5 : 10,
+          slopeDistance: gp ? 4 : 2,
+          sourceId: Tp.k[pp.source].id,
+          fallingId: Tp.k[(0, Zp.f)(pp.source)].id,
+          flowingIds: Object.freeze(op),
+          makesSources: gp,
+          stillId: Tp.k[pp.still].id
         })
       })),
-      Bx = new Map;
-    for (const Sx of vx) Bx.set(Sx.sourceId, Object.freeze({
-      kind: Sx,
+      Op = new Map;
+    for (const vp of zp) Op.set(vp.sourceId, Object.freeze({
+      kind: vp,
       state: "source",
       distance: 0
-    })), Bx.set(Sx.fallingId, Object.freeze({
-      kind: Sx,
+    })), Op.set(vp.fallingId, Object.freeze({
+      kind: vp,
       state: "falling",
       distance: 0
-    })), Sx.flowingIds.forEach(((xx, Ex) => {
-      Bx.set(xx, Object.freeze({
-        kind: Sx,
+    })), vp.flowingIds.forEach(((pp, op) => {
+      Op.set(pp, Object.freeze({
+        kind: vp,
         state: "flowing",
-        distance: Ex + 1
+        distance: op + 1
       }))
     }));
 
-    function ox(xx) {
-      return vx.find((Ex => Ex.name === xx))
+    function Dp(pp) {
+      return zp.find((op => op.name === pp))
     }
 
-    function fx(xx) {
-      return null === xx ? void 0 : Bx.get(xx)
+    function ap(pp) {
+      return null === pp ? void 0 : Op.get(pp)
     }
-    const cx = new Uint8Array(65536);
-    for (const [Sx, dx] of Bx) cx[Sx] = "source" === dx.state ? 1 : 2;
-    const Tx = new Map;
-    for (const Sx of vx) Tx.set(Sx.stillId, Sx.family);
+    const Bp = new Uint8Array(65536);
+    for (const [vp, Sp] of Op) Bp[vp] = "source" === Sp.state ? 1 : 2;
+    const Ip = new Map;
+    for (const vp of zp) Ip.set(vp.stillId, vp.family);
 
-    function px(xx) {
-      var Ex, Hx;
-      return null !== (Ex = null === (Hx = fx(xx)) || void 0 === Hx ? void 0 : Hx.kind.family) && void 0 !== Ex ? Ex : hx(xx)
+    function lp(pp) {
+      var op, gp;
+      return null !== (op = null === (gp = ap(pp)) || void 0 === gp ? void 0 : gp.kind.family) && void 0 !== op ? op : bp(pp)
     }
 
-    function hx(xx) {
-      var Ex;
-      return null === xx ? null : null !== (Ex = Tx.get(xx)) && void 0 !== Ex ? Ex : null
+    function bp(pp) {
+      var op;
+      return null === pp ? null : null !== (op = Ip.get(pp)) && void 0 !== op ? op : null
     }
-    rx.h.Obsidian.id, rx.h["Messy Stone"].id;
+    Tp.k.Obsidian.id, Tp.k["Messy Stone"].id;
 
-    function Px(xx) {
-      return vx.filter((Ex => Ex.family === xx)).flatMap((xx => [xx.stillId, xx.sourceId, xx.fallingId, ...xx.flowingIds]))
+    function jp(pp) {
+      return zp.filter((op => op.family === pp)).flatMap((pp => [pp.stillId, pp.sourceId, pp.fallingId, ...pp.flowingIds]))
     }
-    const Zx = 64,
-      jx = 15;
+    const qp = 2;
 
-    function Yx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
-        let xx = 0;
-        for (const Ex of vx) xx = Math.max(xx, Ex.stillId, Ex.sourceId, Ex.fallingId, ...Ex.flowingIds);
-        return xx
-      }() + 1;
-      const Ex = new Uint8Array(xx);
-      for (const Kx of vx) {
-        const rx = ("water" === Kx.family ? 1 : 2) << 4;
-        for (const Hx of [Kx.stillId, Kx.sourceId]) Hx < xx && (Ex[Hx] = rx);
-        for (const vx of [Kx.fallingId, ...Kx.flowingIds]) vx < xx && (Ex[vx] = rx | Zx | ("flowing" !== (Hx = Bx.get(vx)).state ? 0 : 2 + Math.round(12 * Hx.distance / Hx.kind.reach)))
+    function Cp(pp, op) {
+      return op && "water" === pp ? qp : 0
+    }
+    const ip = 64,
+      Up = 15,
+      rp = 128;
+
+    function dp() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Vp() + 1,
+        op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zp.c,
+        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zp.b;
+      const Tp = new Uint8Array(pp);
+      for (const Zp of zp) {
+        const zp = ("water" === Zp.family ? 1 : 2) << 4,
+          ap = op && "water" === Zp.family ? rp : 0,
+          Bp = zp | ap | Cp(Zp.family, op);
+        for (const op of [Zp.stillId, Zp.sourceId]) op < pp && (Tp[op] = Bp);
+        for (const op of [Zp.fallingId, ...Zp.flowingIds]) op < pp && (Tp[op] = gp ? zp | ap | ip | ("flowing" !== (Dp = Op.get(op)).state ? 0 : 2 + Math.round(12 * Dp.distance / Dp.kind.reach)) : Bp)
       }
-      var Hx;
-      return Ex
+      var Dp;
+      return Tp
+    }
+
+    function Vp() {
+      let pp = 0;
+      for (const op of zp) pp = Math.max(pp, op.stillId, op.sourceId, op.fallingId, ...op.flowingIds);
+      return pp
     }
   },
-  7218: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      e: () => Kx,
-      i: () => vx,
-      j: () => fx,
-      m: () => Bx
+  7489: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp,
+      i: () => Zp,
+      l: () => zp,
+      m: () => ap,
+      q: () => Op
     });
-    const Kx = ["sine", "triangle", "square", "sawtooth"],
-      rx = 55,
-      vx = {
+    const Zp = ["sine", "triangle", "square", "sawtooth"],
+      Tp = 55,
+      zp = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -806,39 +1024,39 @@ export const modules = {
         }
       };
 
-    function Bx(xx) {
-      return "string" !== typeof xx ? xx : Object.hasOwn(vx, xx) ? vx[xx] : null
+    function Op(pp) {
+      return "string" !== typeof pp ? pp : Object.hasOwn(zp, pp) ? zp[pp] : null
     }
 
-    function ox(xx, Ex, Hx) {
-      return Math.min(Hx, Math.max(Ex, xx))
+    function Dp(pp, op, gp) {
+      return Math.min(gp, Math.max(op, pp))
     }
 
-    function fx(xx) {
-      const Ex = ox(xx.durationMs, 10, 500),
-        Hx = ox(xx.attackMs, 0, Ex),
+    function ap(pp) {
+      const op = Dp(pp.durationMs, 10, 500),
+        gp = Dp(pp.attackMs, 0, op),
         {
-          intonation: rx
-        } = xx;
+          intonation: Tp
+        } = pp;
       return {
-        waveform: Kx.includes(xx.waveform) ? xx.waveform : "sine",
-        pitchHz: ox(xx.pitchHz, 20, 4e3),
-        glideSemitones: ox(xx.glideSemitones, -24, 24),
-        durationMs: Ex,
-        attackMs: Hx,
-        releaseMs: ox(xx.releaseMs, 0, Ex - Hx),
-        lowpassHz: null === xx.lowpassHz ? null : ox(xx.lowpassHz, 20, 2e4),
-        volume: ox(xx.volume, 0, 2),
+        waveform: Zp.includes(pp.waveform) ? pp.waveform : "sine",
+        pitchHz: Dp(pp.pitchHz, 20, 4e3),
+        glideSemitones: Dp(pp.glideSemitones, -24, 24),
+        durationMs: op,
+        attackMs: gp,
+        releaseMs: Dp(pp.releaseMs, 0, op - gp),
+        lowpassHz: null === pp.lowpassHz ? null : Dp(pp.lowpassHz, 20, 2e4),
+        volume: Dp(pp.volume, 0, 2),
         intonation: {
-          variationSemitones: ox(rx.variationSemitones, 0, 6),
-          declineSemitones: ox(rx.declineSemitones, 0, 12),
-          questionRiseSemitones: ox(rx.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: ox(rx.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Dp(Tp.variationSemitones, 0, 6),
+          declineSemitones: Dp(Tp.declineSemitones, 0, 12),
+          questionRiseSemitones: Dp(Tp.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Dp(Tp.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: ox(xx.syllableMs, 25, 200)
+        syllableMs: Dp(pp.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,213 +1,213 @@
 export const id = 131;
 export const ids = [127, 131];
 export const modules = {
-  40420: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      recoverAudio: () => ox
+  41215: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      recoverAudio: () => Dp
     });
-    var Kx = Hx(5896),
-      rx = Hx(7234),
-      vx = Hx(6611);
-    let Bx = null;
+    var Zp = gp(6194),
+      Tp = gp(7501),
+      zp = gp(6865);
+    let Op = null;
 
-    function ox(xx) {
-      var Ex;
-      const Hx = rx.howlerOutput.ctx;
-      if (!Hx) return;
-      if (null === (Ex = Bx) || void 0 === Ex || Ex.abort(), Bx = null, "hidden" !== document.visibilityState && ("running" === Hx.state ? (0, rx.howlerResumed)() : (0, rx.resumeHowler)(), xx()), "running" === Hx.state) return;
-      const ox = new AbortController;
-      Bx = ox;
-      const fx = xx => {
-        "running" !== Hx.state ? (0, Kx.c)(xx.timeStamp, rx.resumeHowler) : ox.abort()
+    function Dp(pp) {
+      var op;
+      const gp = Tp.howlerOutput.ctx;
+      if (!gp) return;
+      if (null === (op = Op) || void 0 === op || op.abort(), Op = null, "hidden" !== document.visibilityState && ("running" === gp.state ? (0, Tp.howlerResumed)() : (0, Tp.resumeHowler)(), pp()), "running" === gp.state) return;
+      const Dp = new AbortController;
+      Op = Dp;
+      const ap = pp => {
+        "running" !== gp.state ? (0, Zp.c)(pp.timeStamp, Tp.resumeHowler) : Dp.abort()
       };
-      for (const Kx of vx.d) document.addEventListener(Kx, fx, {
+      for (const Zp of zp.e) document.addEventListener(Zp, ap, {
         capture: !0,
-        signal: ox.signal
+        signal: Dp.signal
       });
-      Hx.addEventListener("statechange", (() => {
-        "running" === Hx.state && ox.abort()
+      gp.addEventListener("statechange", (() => {
+        "running" === gp.state && Dp.abort()
       }), {
-        signal: ox.signal
+        signal: Dp.signal
       })
     }
   },
-  7234: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      Howl: () => rx.Howl,
-      Howler: () => rx.Howler,
-      howlerOutput: () => fx,
-      howlerResumed: () => tx,
-      musicOutput: () => ux,
-      readyAudioContext: () => bx,
-      resumeHowler: () => Rx,
-      whenAudioOutput: () => Yx
+  7501: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      Howl: () => Tp.Howl,
+      Howler: () => Tp.Howler,
+      howlerOutput: () => ap,
+      howlerResumed: () => Rp,
+      musicOutput: () => Vp,
+      readyAudioContext: () => Ap,
+      resumeHowler: () => Sp,
+      whenAudioOutput: () => ip
     });
-    var Kx, rx = Hx(7242),
-      vx = Hx(5896),
-      Bx = Hx(6611);
-    const ox = rx.Howler,
-      fx = ox;
+    var Zp, Tp = gp(7509),
+      zp = gp(6194),
+      Op = gp(6865);
+    const Dp = Tp.Howler,
+      ap = Dp;
 
-    function cx() {
-      var xx, Ex;
-      if (ox.ctx || !ox.usingWebAudio || "undefined" === typeof AudioContext || !(0, Bx.k)()) return;
-      const Hx = navigator.audioSession;
-      let Kx;
-      "auto" === (null === Hx || void 0 === Hx ? void 0 : Hx.type) && (Hx.type = "ambient");
+    function Bp() {
+      var pp, op;
+      if (Dp.ctx || !Dp.usingWebAudio || "undefined" === typeof AudioContext || !(0, Op.m)()) return;
+      const gp = navigator.audioSession;
+      let Zp;
+      "auto" === (null === gp || void 0 === gp ? void 0 : gp.type) && (gp.type = "ambient");
       try {
-        Kx = new AudioContext({
+        Zp = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const rx = Kx.createGain();
-      rx.gain.setValueAtTime(ox._muted ? 0 : null !== (xx = ox._volume) && void 0 !== xx ? xx : 1, Kx.currentTime), rx.connect(Kx.destination), ox.ctx = Kx, ox.masterGain = rx, null === (Ex = ox._setup) || void 0 === Ex || Ex.call(ox)
+      const Tp = Zp.createGain();
+      Tp.gain.setValueAtTime(Dp._muted ? 0 : null !== (pp = Dp._volume) && void 0 !== pp ? pp : 1, Zp.currentTime), Tp.connect(Zp.destination), Dp.ctx = Zp, Dp.masterGain = Tp, null === (op = Dp._setup) || void 0 === op || op.call(Dp)
     }
-    ox._mobileUnloaded = !0;
-    const Tx = ox.volume.bind(rx.Howler);
-    ox.volume = function() {
-      return cx(), Tx(...arguments)
+    Dp._mobileUnloaded = !0;
+    const Ip = Dp.volume.bind(Tp.Howler);
+    Dp.volume = function() {
+      return Bp(), Ip(...arguments)
     };
-    const px = ox.mute.bind(rx.Howler);
-    ox.mute = xx => (cx(), px(xx));
-    const hx = rx.Howl.prototype,
-      Px = hx.init;
-    hx.init = function(xx) {
-      return cx(), Px.call(this, xx)
+    const lp = Dp.mute.bind(Tp.Howler);
+    Dp.mute = pp => (Bp(), lp(pp));
+    const bp = Tp.Howl.prototype,
+      jp = bp.init;
+    bp.init = function(pp) {
+      return Bp(), jp.call(this, pp)
     };
-    let Zx = [];
-    const jx = ox._setup;
+    let qp = [];
+    const Cp = Dp._setup;
 
-    function Yx(xx) {
-      ox.ctx && ox.masterGain ? xx() : Zx.push(xx)
+    function ip(pp) {
+      Dp.ctx && Dp.masterGain ? pp() : qp.push(pp)
     }
 
-    function Sx() {
-      for (; ox._html5AudioPool.length < ox.html5PoolSize;) {
-        const xx = new Audio;
-        xx._unlocked = !0, ox._releaseHtml5Audio(xx)
+    function Up() {
+      for (; Dp._html5AudioPool.length < Dp.html5PoolSize;) {
+        const pp = new Audio;
+        pp._unlocked = !0, Dp._releaseHtml5Audio(pp)
       }
-      for (const Ex of ox._howls)
-        if (!Ex._webAudio)
-          for (const Hx of Ex._getSoundIds()) {
-            var xx;
-            const Kx = null === (xx = Ex._soundById(Hx)) || void 0 === xx ? void 0 : xx._node;
-            Kx && !Kx._unlocked && (Kx._unlocked = !0, Kx.load())
+      for (const op of Dp._howls)
+        if (!op._webAudio)
+          for (const gp of op._getSoundIds()) {
+            var pp;
+            const Zp = null === (pp = op._soundById(gp)) || void 0 === pp ? void 0 : pp._node;
+            Zp && !Zp._unlocked && (Zp._unlocked = !0, Zp.load())
           }
     }
-    ox._setup = function() {
-      if (null === jx || void 0 === jx || jx.call(this), ox.ctx && ox.masterGain && Zx.length > 0) {
-        const Ex = Zx;
-        Zx = [];
-        for (const Hx of Ex) try {
-          Hx()
-        } catch (xx) {
-          console.error("Audio output waiter failed", xx)
+    Dp._setup = function() {
+      if (null === Cp || void 0 === Cp || Cp.call(this), Dp.ctx && Dp.masterGain && qp.length > 0) {
+        const op = qp;
+        qp = [];
+        for (const gp of op) try {
+          gp()
+        } catch (pp) {
+          console.error("Audio output waiter failed", pp)
         }
       }
-    }, (0, Bx.k)() && (ox._unlockAudio = () => {
-      const xx = ox.ctx;
-      if (ox._audioUnlocked || !xx) return;
-      ox.autoUnlock = !1;
-      const Ex = xx.createBuffer(1, 1, 22050);
-      ox._scratchBuffer = Ex;
-      const Hx = new AbortController;
-      let Kx = "afterPaint";
-      const rx = () => {
-          var Kx;
-          if (ox._audioUnlocked) return;
-          null === (Kx = ox._autoResume) || void 0 === Kx || Kx.call(ox);
-          const rx = xx.createBufferSource();
-          rx.buffer = Ex, rx.connect(xx.destination), rx.start(0), xx.resume().catch((() => {})), rx.onended = () => {
-            rx.disconnect(0), ox._audioUnlocked = !0, Hx.abort();
-            for (const xx of ox._howls) xx._emit("unlock")
+    }, (0, Op.m)() && (Dp._unlockAudio = () => {
+      const pp = Dp.ctx;
+      if (Dp._audioUnlocked || !pp) return;
+      Dp.autoUnlock = !1;
+      const op = pp.createBuffer(1, 1, 22050);
+      Dp._scratchBuffer = op;
+      const gp = new AbortController;
+      let Zp = "afterPaint";
+      const Tp = () => {
+          var Zp;
+          if (Dp._audioUnlocked) return;
+          null === (Zp = Dp._autoResume) || void 0 === Zp || Zp.call(Dp);
+          const Tp = pp.createBufferSource();
+          Tp.buffer = op, Tp.connect(pp.destination), Tp.start(0), pp.resume().catch((() => {})), Tp.onended = () => {
+            Tp.disconnect(0), Dp._audioUnlocked = !0, gp.abort();
+            for (const pp of Dp._howls) pp._emit("unlock")
           }
         },
-        fx = () => {
-          Sx(), rx()
+        ap = () => {
+          Up(), Tp()
         },
-        cx = Ex => {
-          if (Sx(), "inTap" === Kx) {
-            if ("running" === xx.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), rx()
-          } else "afterPaint" === Kx && (Kx = "queued", (0, vx.c)(Ex.timeStamp, (() => {
-            Kx = "inTap", rx()
+        Bp = op => {
+          if (Up(), "inTap" === Zp) {
+            if ("running" === pp.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Tp()
+          } else "afterPaint" === Zp && (Zp = "queued", (0, zp.c)(op.timeStamp, (() => {
+            Zp = "inTap", Tp()
           })))
         };
-      for (const vx of ["touchstart", "touchend"]) document.addEventListener(vx, fx, {
+      for (const zp of ["touchstart", "touchend"]) document.addEventListener(zp, ap, {
         capture: !0,
-        signal: Hx.signal
+        signal: gp.signal
       });
-      for (const vx of Bx.b) document.addEventListener(vx, cx, {
+      for (const zp of Op.c) document.addEventListener(zp, Bp, {
         capture: !0,
-        signal: Hx.signal
+        signal: gp.signal
       })
     });
-    let dx = 0;
-    const Gx = null === (Kx = ox._autoSuspend) || void 0 === Kx ? void 0 : Kx.bind(rx.Howler);
+    let rp = 0;
+    const dp = null === (Zp = Dp._autoSuspend) || void 0 === Zp ? void 0 : Zp.bind(Tp.Howler);
 
-    function ux() {
-      bx();
+    function Vp() {
+      Ap();
       const {
-        ctx: xx,
-        masterGain: Ex
-      } = ox;
-      return xx && Ex ? {
-        ctx: xx,
-        destination: Ex,
-        holdAwake: xx => {
-          var Ex, Hx;
-          (dx += xx ? 1 : -1, xx) ? null === (Ex = ox._autoResume) || void 0 === Ex || Ex.call(ox): null === (Hx = ox._autoSuspend) || void 0 === Hx || Hx.call(ox)
+        ctx: pp,
+        masterGain: op
+      } = Dp;
+      return pp && op ? {
+        ctx: pp,
+        destination: op,
+        holdAwake: pp => {
+          var op, gp;
+          (rp += pp ? 1 : -1, pp) ? null === (op = Dp._autoResume) || void 0 === op || op.call(Dp): null === (gp = Dp._autoSuspend) || void 0 === gp || gp.call(Dp)
         },
         sleep: () => {
-          var Ex;
-          if (dx > 0 || "suspending" === ox.state || "running" !== xx.state) return;
-          ax(), null === (Ex = ox._autoSuspend) || void 0 === Ex || Ex.call(ox);
-          const Hx = ox._suspendTimer;
-          if (null === Hx || void 0 === Hx) return;
-          clearTimeout(Hx), ox._suspendTimer = null, ox.state = "suspending";
-          const Kx = () => {
-            var xx, Ex;
-            (ox.state = "suspended", ox._resumeAfterSuspend) && (delete ox._resumeAfterSuspend, null === (xx = ox._autoResume) || void 0 === xx || xx.call(ox), null === (Ex = ox._autoSuspend) || void 0 === Ex || Ex.call(ox))
+          var op;
+          if (rp > 0 || "suspending" === Dp.state || "running" !== pp.state) return;
+          vp(), null === (op = Dp._autoSuspend) || void 0 === op || op.call(Dp);
+          const gp = Dp._suspendTimer;
+          if (null === gp || void 0 === gp) return;
+          clearTimeout(gp), Dp._suspendTimer = null, Dp.state = "suspending";
+          const Zp = () => {
+            var pp, op;
+            (Dp.state = "suspended", Dp._resumeAfterSuspend) && (delete Dp._resumeAfterSuspend, null === (pp = Dp._autoResume) || void 0 === pp || pp.call(Dp), null === (op = Dp._autoSuspend) || void 0 === op || op.call(Dp))
           };
-          xx.suspend().then(Kx, Kx)
+          pp.suspend().then(Zp, Zp)
         },
-        wake: Rx
+        wake: Sp
       } : null
     }
 
-    function ax() {
-      ox._suspendTimer && (clearTimeout(ox._suspendTimer), ox._suspendTimer = null)
+    function vp() {
+      Dp._suspendTimer && (clearTimeout(Dp._suspendTimer), Dp._suspendTimer = null)
     }
 
-    function Rx() {
-      const xx = ox.ctx;
-      if (xx && "running" !== xx.state) {
-        if ("suspending" === ox.state) return ox._resumeAfterSuspend = !0, void xx.resume().catch((() => {}));
-        ax(), xx.resume().then(Ax, (() => {}))
+    function Sp() {
+      const pp = Dp.ctx;
+      if (pp && "running" !== pp.state) {
+        if ("suspending" === Dp.state) return Dp._resumeAfterSuspend = !0, void pp.resume().catch((() => {}));
+        vp(), pp.resume().then(Fp, (() => {}))
       }
     }
 
-    function tx() {
-      "suspending" !== ox.state ? Ax() : ox._resumeAfterSuspend = !0
+    function Rp() {
+      "suspending" !== Dp.state ? Fp() : Dp._resumeAfterSuspend = !0
     }
 
-    function Ax() {
-      var xx;
-      ox.state = "running";
-      for (const Ex of ox._howls) Ex._emit("resume");
-      null === (xx = ox._autoSuspend) || void 0 === xx || xx.call(ox)
+    function Fp() {
+      var pp;
+      Dp.state = "running";
+      for (const op of Dp._howls) op._emit("resume");
+      null === (pp = Dp._autoSuspend) || void 0 === pp || pp.call(Dp)
     }
 
-    function bx() {
-      var xx;
-      (ox.volume(), ox.ctx && ox.autoUnlock) && (null === (xx = ox._unlockAudio) || void 0 === xx || xx.call(ox))
+    function Ap() {
+      var pp;
+      (Dp.volume(), Dp.ctx && Dp.autoUnlock) && (null === (pp = Dp._unlockAudio) || void 0 === pp || pp.call(Dp))
     }
-    Gx && (ox._autoSuspend = () => dx > 0 ? rx.Howler : Gx()), Promise.all([Hx.e(238), Hx.e(237)]).then((() => Hx(12020))).catch((xx => {
-      console.error("Button click sound failed to load", xx)
+    dp && (Dp._autoSuspend = () => rp > 0 ? Tp.Howler : dp()), Promise.all([gp.e(241), gp.e(240)]).then((() => gp(12314))).catch((pp => {
+      console.error("Button click sound failed to load", pp)
     }))
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

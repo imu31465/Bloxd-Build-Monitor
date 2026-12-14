@@ -1,11 +1,11 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  7126: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => Kx
+  7392: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => Zp
     });
-    const Kx = String.raw`export interface GameApi {
+    const Zp = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -101,10 +101,10 @@ getUnitCoordinatesLifeformWithin(lifeformId: EntityId): number[][]
  */
 showShopTutorial(playerId: PlayerId): void
 /**
- * Get the current shield of an entity.
- * @param entityId
+ * Get the current shield of a lifeform (a player or mob).
+ * @param lifeformId
  */
-getShieldAmount(entityId: EntityId): number
+getShieldAmount(lifeformId: LifeformId): number
 /**
  * Set the current shield of a lifeform.
  *
@@ -113,10 +113,10 @@ getShieldAmount(entityId: EntityId): number
  */
 setShieldAmount(lifeformId: LifeformId, newShieldAmount: number): void
 /**
- * Get the current health of an entity.
- * @param entityId
+ * Get the current health of a lifeform (a player or mob).
+ * @param lifeformId
  */
-getHealth(entityId: PlayerId): number
+getHealth(lifeformId: LifeformId): number
 /**
  * @param lifeformId
  * @param changeAmount Must be an integer. A positive amount will increase the entity's health. A negative amount will decrease the entity's shield first, then their health.
@@ -1614,7 +1614,7 @@ openShop(playerId: PlayerId, toggle?: boolean, forceCategoryKey?: ShopCategoryKe
  * Apply an effect to a lifeform.
  * Can be an inbuilt effect E.g. "Speed" (speed boost), "Damage" (damage boost).
  * For inbuilt just pass the name of the effect and the functionality is handled in-engine.
- * For inbuilt effects icon and displayName are ignored.
+ * For inbuilt effects icon and displayName are ignored, with a warning.
  * For custom effect, you pass customEffectInfo. The icon can be an InGameIconName or a bloxd item name.
  * onEndCb, for inbuilt and custom effects, runs when the effect ends, is removed or is applied again; undo a custom effect in it.
  * It doesn't run if the lifeform despawns or leaves first, if the game resets, once the world's code reloads, or if the world's code is out of time when it ends.
@@ -2637,7 +2637,7 @@ export type ShopItem = {
 	hidden?: boolean
 	smp?: SmpShopItemMeta // Set by the SMP marketplace plugin only, for its own shop screens
 	loadout?: LoadoutShopItemMeta // Set by Cube Warfare only, for its loadout screen
-	bedwars?: BedwarsShopItemMeta // Set by classic Bedwars only, for its shop skin
+	bedwars?: BedwarsShopItemMeta // Set by classic and Lucky Bedwars only, for their shop skin
 	// Set by Bloxd games only, on an item whose button offers HyperRank: what the item shows instead where the player's page
 	// can't sell it (CrazyGames, an app without store billing), such as greyed with no offer, or \`hidden\` for an item that
 	// is only the offer (not drawn; its category's tab and the shop button still count it, so never put one alone in a category)
@@ -2708,6 +2708,8 @@ export type BedwarsShopItemMeta = {
 	lost?: true
 	/** Its Quick Buy entry, the same for every tier of a line: set on the items a player can pin, in every tab */
 	pin?: string
+	/** A team upgrade's next tier as the team funds it: \`paid\` of its \`price\` put in so far */
+	chipIn?: { paid: number; price: number }
 }
 
 export type BedwarsBoardStat = (_TypeOf["bedwarsBoardStats"])[number]
@@ -2725,7 +2727,7 @@ export type ShopCategoryConfig = Partial<{
 	description: string | CustomTextStyling
 	smp: SmpShopCategoryKind // Set by the SMP marketplace plugin with its dedicatedUi option only: clients draw this category's body with the marketplace's own screens
 	loadout: LoadoutShopCategory // Set by Cube Warfare only: clients draw its loadout categories as one loadout screen
-	bedwars: BedwarsShopCategory // Set by classic Bedwars only: clients draw a shop holding any as its icon tabs and tiles, others as tabs after them
+	bedwars: BedwarsShopCategory // Set by classic and Lucky Bedwars only: clients draw a shop holding any as its icon tabs and tiles, others as tabs after them
 }>
 
 export type SmpShopCategoryKind = "sell" | "market" | "collect" | "orders" | "myOrders"
@@ -2739,9 +2741,16 @@ export type BedwarsShopCategory = {
 	 * many they may pin
 	 */
 	quickBuy?: { pins: string[]; defaults: string[]; maxPins: number }
+	/**
+	 * The grid's tiles a row where classic's don't suit: \`columns\`, \`uprightColumns\` on an upright phone. Give every
+	 * Bedwars tab of the shop the same, so the panel keeps its width as tabs come and go
+	 */
+	grid?: { columns: number; uprightColumns: number }
+	/** Its tiles a table \`grid.columns\` wide: an upright phone draws it transposed, each of its rows a column */
+	transposeUpright?: true
 }
 
-export type BedwarsShopTab = "quickBuy" | "blocks" | "combat" | "utility" | "upgrades" | "lucky" | "luckyUpgrades"
+export type BedwarsShopTab = "quickBuy" | "blocks" | "combat" | "utility" | "upgrades" | "lucky" | "luckyUpgrades" | "luckyBlocks" | "recycle"
 
 export type OtherEntitySetting = keyof OtherEntitySettings
 
@@ -4366,9 +4375,11 @@ export type ClientOptions = {
 		/** used if canChange is true but useInventory is false */
 		defaultBlock: string
 		cantChangeError: string | CustomTextStyling
+		/** null shows cantChangeError */
 		cantBreakError: string | CustomTextStyling
+		/** null shows cantChangeError */
 		cantBuildError: string | CustomTextStyling
-		/** The contents of the action button. Supports custom text styling. onTouchscreenActionButton will be called when button pressed. */
+		/** null for no button. The contents of the action button. Supports custom text styling. onTouchscreenActionButton will be called when button pressed. */
 		touchscreenActionButton: string | CustomTextStyling
 		strictFluidBuckets: boolean
 		preserveProtectedFluidSources: boolean
@@ -4546,6 +4557,7 @@ export type ClientOptions = {
 		canRecordReplays: boolean
 		/** Renders a terrain-following strip of animated chevron arrows on the ground from this player to the target position. Optional \`colour\` is any CSS colour string (e.g. "red", "#ffaa00", "rgb(255,0,0)"), or null for default white. */
 		groundArrowPath: { target: [number, number, number]; colour?: string; }
+		/** null or [] for none */
 		customButtons: CustomButtonsType
 	}
 
@@ -4574,4 +4586,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

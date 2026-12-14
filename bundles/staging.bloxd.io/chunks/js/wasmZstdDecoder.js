@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var xx = __webpack_require__.u,
-        Ex = __webpack_require__.e,
-        Hx = {},
-        Kx = {};
-      __webpack_require__.u = function(Ex) {
-        return xx(Ex) + (Hx.hasOwnProperty(Ex) ? "?" + Hx[Ex] : "")
-      }, __webpack_require__.e = function(rx) {
-        return Ex(rx).catch((function(Ex) {
-          var vx = Kx.hasOwnProperty(rx) ? Kx[rx] : 4;
-          if (vx < 1) {
-            var Bx = xx(rx);
-            if (Ex.message = "Loading chunk " + rx + " failed after 4 retries.\n(" + Bx + ")", Ex.request = Bx, Hx[rx] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Kx[rx]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Ex.code) {
-              var ox = __webpack_require__.miniCssF(rx);
-              Ex.message = Ex.message.replace("Loading chunk", "Loading CSS chunk").replace(Bx, ox), Ex.request = ox, "function" === typeof reportError ? reportError(Ex) : console.error(Ex);
-              var fx = [];
-              return __webpack_require__.f.j(rx, fx), Promise.all(fx)
+      var pp = __webpack_require__.u,
+        op = __webpack_require__.e,
+        gp = {},
+        Zp = {};
+      __webpack_require__.u = function(op) {
+        return pp(op) + (gp.hasOwnProperty(op) ? "?" + gp[op] : "")
+      }, __webpack_require__.e = function(Tp) {
+        return op(Tp).catch((function(op) {
+          var zp = Zp.hasOwnProperty(Tp) ? Zp[Tp] : 4;
+          if (zp < 1) {
+            var Op = pp(Tp);
+            if (op.message = "Loading chunk " + Tp + " failed after 4 retries.\n(" + Op + ")", op.request = Op, gp[Tp] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Zp[Tp]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === op.code) {
+              var Dp = __webpack_require__.miniCssF(Tp);
+              op.message = op.message.replace("Loading chunk", "Loading CSS chunk").replace(Op, Dp), op.request = Dp, "function" === typeof reportError ? reportError(op) : console.error(op);
+              var ap = [];
+              return __webpack_require__.f.j(Tp, ap), Promise.all(ap)
             }
-            throw Ex
+            throw op
           }
-          return new Promise((function(xx) {
-            var Ex = 4 - vx + 1;
+          return new Promise((function(pp) {
+            var op = 4 - zp + 1;
             setTimeout((function() {
-              var Ex = "cache-bust=" + Date.now();
-              Hx[rx] = Ex, Kx[rx] = vx - 1, xx(__webpack_require__.e(rx))
-            }), function(xx) {
-              return 500 * Math.pow(2, xx)
-            }(Ex))
+              var op = "cache-bust=" + Date.now();
+              gp[Tp] = op, Zp[Tp] = zp - 1, pp(__webpack_require__.e(Tp))
+            }), function(pp) {
+              return 500 * Math.pow(2, pp)
+            }(op))
           }))
         }))
       }
     }
   })();
 
-  function xx(xx) {
-    return xx instanceof Error ? xx.message : String(xx)
+  function pp(pp) {
+    return pp instanceof Error ? pp.message : String(pp)
   }
-  const Ex = ArrayBuffer,
-    Hx = Uint8Array,
-    Kx = Uint16Array,
-    rx = Int16Array,
-    vx = Int32Array,
-    Bx = (xx, Ex, Kx) => {
-      if (Hx.prototype.slice) return Hx.prototype.slice.call(xx, Ex, Kx);
-      (null == Ex || Ex < 0) && (Ex = 0), (null == Kx || Kx > xx.length) && (Kx = xx.length);
-      const rx = new Hx(Kx - Ex);
-      return rx.set(xx.subarray(Ex, Kx)), rx
+  const op = ArrayBuffer,
+    gp = Uint8Array,
+    Zp = Uint16Array,
+    Tp = Int16Array,
+    zp = Int32Array,
+    Op = (pp, op, Zp) => {
+      if (gp.prototype.slice) return gp.prototype.slice.call(pp, op, Zp);
+      (null == op || op < 0) && (op = 0), (null == Zp || Zp > pp.length) && (Zp = pp.length);
+      const Tp = new gp(Zp - op);
+      return Tp.set(pp.subarray(op, Zp)), Tp
     },
-    ox = (xx, Ex, Kx, rx) => {
-      if (Hx.prototype.fill) return Hx.prototype.fill.call(xx, Ex, Kx, rx);
-      for ((null == Kx || Kx < 0) && (Kx = 0), (null == rx || rx > xx.length) && (rx = xx.length); Kx < rx; ++Kx) xx[Kx] = Ex;
-      return xx
+    Dp = (pp, op, Zp, Tp) => {
+      if (gp.prototype.fill) return gp.prototype.fill.call(pp, op, Zp, Tp);
+      for ((null == Zp || Zp < 0) && (Zp = 0), (null == Tp || Tp > pp.length) && (Tp = pp.length); Zp < Tp; ++Zp) pp[Zp] = op;
+      return pp
     },
-    fx = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    cx = (xx, Ex, Hx) => {
-      const Kx = new Error(Ex || fx[xx]);
-      if (Kx.code = xx, Error.captureStackTrace && Error.captureStackTrace(Kx, cx), !Hx) throw Kx;
-      return Kx
+    ap = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    Bp = (pp, op, gp) => {
+      const Zp = new Error(op || ap[pp]);
+      if (Zp.code = pp, Error.captureStackTrace && Error.captureStackTrace(Zp, Bp), !gp) throw Zp;
+      return Zp
     },
-    Tx = (xx, Ex, Hx) => {
-      let Kx = 0,
-        rx = 0;
-      for (; Kx < Hx; ++Kx) rx |= xx[Ex++] << (Kx << 3);
-      return rx
+    Ip = (pp, op, gp) => {
+      let Zp = 0,
+        Tp = 0;
+      for (; Zp < gp; ++Zp) Tp |= pp[op++] << (Zp << 3);
+      return Tp
     },
-    px = (xx, Ex) => {
-      const Kx = xx[0] | xx[1] << 8 | xx[2] << 16;
-      if (3126568 == Kx && 253 == xx[3]) {
-        const Kx = xx[4],
-          rx = Kx >> 5 & 1,
-          Bx = Kx >> 2 & 1,
-          ox = 3 & Kx,
-          fx = Kx >> 6;
-        8 & Kx && cx(0);
-        let px = 6 - rx;
-        const hx = 3 == ox ? 4 : ox,
-          Px = Tx(xx, px, hx);
-        px += hx;
-        const Zx = fx ? 1 << fx : rx,
-          jx = Tx(xx, px, Zx) + (1 == fx && 256);
-        let Yx = jx;
-        if (!rx) {
-          const Ex = 1 << 10 + (xx[5] >> 3);
-          Yx = Ex + (Ex >> 3) * (7 & xx[5])
+    lp = (pp, op) => {
+      const Zp = pp[0] | pp[1] << 8 | pp[2] << 16;
+      if (3126568 == Zp && 253 == pp[3]) {
+        const Zp = pp[4],
+          Tp = Zp >> 5 & 1,
+          Op = Zp >> 2 & 1,
+          Dp = 3 & Zp,
+          ap = Zp >> 6;
+        8 & Zp && Bp(0);
+        let lp = 6 - Tp;
+        const bp = 3 == Dp ? 4 : Dp,
+          jp = Ip(pp, lp, bp);
+        lp += bp;
+        const qp = ap ? 1 << ap : Tp,
+          Cp = Ip(pp, lp, qp) + (1 == ap && 256);
+        let ip = Cp;
+        if (!Tp) {
+          const op = 1 << 10 + (pp[5] >> 3);
+          ip = op + (op >> 3) * (7 & pp[5])
         }
-        Yx > 2145386496 && cx(1);
-        const Sx = new Hx((1 == Ex ? jx || Yx : Ex ? 0 : Yx) + 12);
-        return Sx[0] = 1, Sx[4] = 4, Sx[8] = 8, {
-          b: px + Zx,
+        ip > 2145386496 && Bp(1);
+        const Up = new gp((1 == op ? Cp || ip : op ? 0 : ip) + 12);
+        return Up[0] = 1, Up[4] = 4, Up[8] = 8, {
+          b: lp + qp,
           y: 0,
           l: 0,
-          d: Px,
-          w: Ex && 1 != Ex ? Ex : Sx.subarray(12),
-          e: Yx,
-          o: new vx(Sx.buffer, 0, 3),
-          u: jx,
-          c: Bx,
-          m: Math.min(131072, Yx)
+          d: jp,
+          w: op && 1 != op ? op : Up.subarray(12),
+          e: ip,
+          o: new zp(Up.buffer, 0, 3),
+          u: Cp,
+          c: Op,
+          m: Math.min(131072, ip)
         }
       }
-      if (25481893 == (Kx >> 4 | xx[3] << 20)) return 8 + (((rx = xx)[Bx = 4] | rx[Bx + 1] << 8 | rx[Bx + 2] << 16 | rx[Bx + 3] << 24) >>> 0);
-      var rx, Bx;
-      cx(0)
+      if (25481893 == (Zp >> 4 | pp[3] << 20)) return 8 + (((Tp = pp)[Op = 4] | Tp[Op + 1] << 8 | Tp[Op + 2] << 16 | Tp[Op + 3] << 24) >>> 0);
+      var Tp, Op;
+      Bp(0)
     },
-    hx = xx => {
-      let Ex = 0;
-      for (; 1 << Ex <= xx; ++Ex);
-      return Ex - 1
+    bp = pp => {
+      let op = 0;
+      for (; 1 << op <= pp; ++op);
+      return op - 1
     },
-    Px = (xx, vx, Bx) => {
-      let ox = 4 + (vx << 3);
-      const fx = 5 + (15 & xx[vx]);
-      fx > Bx && cx(3);
-      const Tx = 1 << fx;
-      let px = Tx,
-        Px = -1,
-        Zx = -1,
-        jx = -1,
-        Yx = Tx;
-      const Sx = new Ex(512 + (Tx << 2)),
-        dx = new rx(Sx, 0, 256),
-        Gx = new Kx(Sx, 0, 256),
-        ux = new Kx(Sx, 512, Tx),
-        ax = 512 + (Tx << 1),
-        Rx = new Hx(Sx, ax, Tx),
-        tx = new Hx(Sx, ax + Tx);
-      for (; Px < 255 && px > 0;) {
-        const Ex = hx(px + 1),
-          Hx = ox >> 3,
-          Kx = (1 << Ex + 1) - 1;
-        let rx = (xx[Hx] | xx[Hx + 1] << 8 | xx[Hx + 2] << 16) >> (7 & ox) & Kx;
-        const vx = (1 << Ex) - 1,
-          Bx = Kx - px - 1,
-          fx = rx & vx;
-        if (fx < Bx ? (ox += Ex, rx = fx) : (ox += Ex + 1, rx > vx && (rx -= Bx)), dx[++Px] = --rx, -1 == rx ? (px += rx, Rx[--Yx] = Px) : px -= rx, !rx)
+    jp = (pp, zp, Op) => {
+      let Dp = 4 + (zp << 3);
+      const ap = 5 + (15 & pp[zp]);
+      ap > Op && Bp(3);
+      const Ip = 1 << ap;
+      let lp = Ip,
+        jp = -1,
+        qp = -1,
+        Cp = -1,
+        ip = Ip;
+      const Up = new op(512 + (Ip << 2)),
+        rp = new Tp(Up, 0, 256),
+        dp = new Zp(Up, 0, 256),
+        Vp = new Zp(Up, 512, Ip),
+        vp = 512 + (Ip << 1),
+        Sp = new gp(Up, vp, Ip),
+        Rp = new gp(Up, vp + Ip);
+      for (; jp < 255 && lp > 0;) {
+        const op = bp(lp + 1),
+          gp = Dp >> 3,
+          Zp = (1 << op + 1) - 1;
+        let Tp = (pp[gp] | pp[gp + 1] << 8 | pp[gp + 2] << 16) >> (7 & Dp) & Zp;
+        const zp = (1 << op) - 1,
+          Op = Zp - lp - 1,
+          ap = Tp & zp;
+        if (ap < Op ? (Dp += op, Tp = ap) : (Dp += op + 1, Tp > zp && (Tp -= Op)), rp[++jp] = --Tp, -1 == Tp ? (lp += Tp, Sp[--ip] = jp) : lp -= Tp, !Tp)
           do {
-            const Ex = ox >> 3;
-            Zx = (xx[Ex] | xx[Ex + 1] << 8) >> (7 & ox) & 3, ox += 2, Px += Zx
-          } while (3 == Zx)
-      }(Px > 255 || px) && cx(0);
-      let Ax = 0;
-      const bx = (Tx >> 1) + (Tx >> 3) + 3,
-        Qx = Tx - 1;
-      for (let Ex = 0; Ex <= Px; ++Ex) {
-        const xx = dx[Ex];
-        if (xx < 1) Gx[Ex] = -xx;
+            const op = Dp >> 3;
+            qp = (pp[op] | pp[op + 1] << 8) >> (7 & Dp) & 3, Dp += 2, jp += qp
+          } while (3 == qp)
+      }(jp > 255 || lp) && Bp(0);
+      let Fp = 0;
+      const Ap = (Ip >> 1) + (Ip >> 3) + 3,
+        yp = Ip - 1;
+      for (let op = 0; op <= jp; ++op) {
+        const pp = rp[op];
+        if (pp < 1) dp[op] = -pp;
         else
-          for (jx = 0; jx < xx; ++jx) {
-            Rx[Ax] = Ex;
+          for (Cp = 0; Cp < pp; ++Cp) {
+            Sp[Fp] = op;
             do {
-              Ax = Ax + bx & Qx
-            } while (Ax >= Yx)
+              Fp = Fp + Ap & yp
+            } while (Fp >= ip)
           }
       }
-      for (Ax && cx(0), jx = 0; jx < Tx; ++jx) {
-        const xx = Gx[Rx[jx]]++,
-          Ex = tx[jx] = fx - hx(xx);
-        ux[jx] = (xx << Ex) - Tx
+      for (Fp && Bp(0), Cp = 0; Cp < Ip; ++Cp) {
+        const pp = dp[Sp[Cp]]++,
+          op = Rp[Cp] = ap - bp(pp);
+        Vp[Cp] = (pp << op) - Ip
       }
-      return [ox + 7 >> 3, {
-        b: fx,
-        s: Rx,
-        n: tx,
-        t: ux
+      return [Dp + 7 >> 3, {
+        b: ap,
+        s: Sp,
+        n: Rp,
+        t: Vp
       }]
     },
-    Zx = Px(new Hx([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    jx = Px(new Hx([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Yx = Px(new Hx([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Sx = (xx, Ex) => {
-      const Hx = xx.length,
-        Kx = new vx(Hx);
-      for (let rx = 0; rx < Hx; ++rx) Kx[rx] = Ex, Ex += 1 << xx[rx];
-      return Kx
+    qp = jp(new gp([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    Cp = jp(new gp([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    ip = jp(new gp([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    Up = (pp, op) => {
+      const gp = pp.length,
+        Zp = new zp(gp);
+      for (let Tp = 0; Tp < gp; ++Tp) Zp[Tp] = op, op += 1 << pp[Tp];
+      return Zp
     },
-    dx = new Hx(new vx([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Gx = Sx(dx, 0),
-    ux = new Hx(new vx([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    ax = Sx(ux, 3),
-    Rx = (xx, Ex, Hx) => {
-      const Kx = xx.length,
-        rx = Ex.length,
-        vx = xx[Kx - 1],
-        Bx = (1 << Hx.b) - 1,
-        ox = -Hx.b;
-      vx || cx(0);
-      let fx = 0,
-        Tx = Hx.b,
-        px = (Kx << 3) - 8 + hx(vx) - Tx,
-        Px = -1;
-      for (; px > ox && Px < rx;) {
-        const Kx = px >> 3;
-        fx = (fx << Tx | (xx[Kx] | xx[Kx + 1] << 8 | xx[Kx + 2] << 16) >> (7 & px)) & Bx, Ex[++Px] = Hx.s[fx], px -= Tx = Hx.n[fx]
+    rp = new gp(new zp([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    dp = Up(rp, 0),
+    Vp = new gp(new zp([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    vp = Up(Vp, 3),
+    Sp = (pp, op, gp) => {
+      const Zp = pp.length,
+        Tp = op.length,
+        zp = pp[Zp - 1],
+        Op = (1 << gp.b) - 1,
+        Dp = -gp.b;
+      zp || Bp(0);
+      let ap = 0,
+        Ip = gp.b,
+        lp = (Zp << 3) - 8 + bp(zp) - Ip,
+        jp = -1;
+      for (; lp > Dp && jp < Tp;) {
+        const Zp = lp >> 3;
+        ap = (ap << Ip | (pp[Zp] | pp[Zp + 1] << 8 | pp[Zp + 2] << 16) >> (7 & lp)) & Op, op[++jp] = gp.s[ap], lp -= Ip = gp.n[ap]
       }
-      px == ox && Px + 1 == rx || cx(0)
+      lp == Dp && jp + 1 == Tp || Bp(0)
     },
-    tx = (xx, Ex, Hx) => {
-      let Kx = 6;
-      const rx = Ex.length + 3 >> 2,
-        vx = rx << 1,
-        Bx = rx + vx;
-      Rx(xx.subarray(Kx, Kx += xx[0] | xx[1] << 8), Ex.subarray(0, rx), Hx), Rx(xx.subarray(Kx, Kx += xx[2] | xx[3] << 8), Ex.subarray(rx, vx), Hx), Rx(xx.subarray(Kx, Kx += xx[4] | xx[5] << 8), Ex.subarray(vx, Bx), Hx), Rx(xx.subarray(Kx), Ex.subarray(Bx), Hx)
+    Rp = (pp, op, gp) => {
+      let Zp = 6;
+      const Tp = op.length + 3 >> 2,
+        zp = Tp << 1,
+        Op = Tp + zp;
+      Sp(pp.subarray(Zp, Zp += pp[0] | pp[1] << 8), op.subarray(0, Tp), gp), Sp(pp.subarray(Zp, Zp += pp[2] | pp[3] << 8), op.subarray(Tp, zp), gp), Sp(pp.subarray(Zp, Zp += pp[4] | pp[5] << 8), op.subarray(zp, Op), gp), Sp(pp.subarray(Zp), op.subarray(Op), gp)
     },
-    Ax = (xx, Ex, rx) => {
-      let vx = Ex.b;
-      const fx = xx[vx],
-        Tx = fx >> 1 & 3;
-      Ex.l = 1 & fx;
-      const px = fx >> 3 | xx[vx + 1] << 5 | xx[vx + 2] << 13,
-        Sx = (vx += 3) + px;
-      if (1 == Tx) {
-        if (vx >= xx.length) return;
-        return Ex.b = vx + 1, rx ? (ox(rx, xx[vx], Ex.y, Ex.y += px), rx) : ox(new Hx(px), xx[vx])
+    Fp = (pp, op, Tp) => {
+      let zp = op.b;
+      const ap = pp[zp],
+        Ip = ap >> 1 & 3;
+      op.l = 1 & ap;
+      const lp = ap >> 3 | pp[zp + 1] << 5 | pp[zp + 2] << 13,
+        Up = (zp += 3) + lp;
+      if (1 == Ip) {
+        if (zp >= pp.length) return;
+        return op.b = zp + 1, Tp ? (Dp(Tp, pp[zp], op.y, op.y += lp), Tp) : Dp(new gp(lp), pp[zp])
       }
-      if (!(Sx > xx.length)) {
-        if (0 == Tx) return Ex.b = Sx, rx ? (rx.set(xx.subarray(vx, Sx), Ex.y), Ex.y += px, rx) : Bx(xx, vx, Sx);
-        if (2 == Tx) {
-          const fx = xx[vx],
-            Tx = 3 & fx,
-            px = fx >> 2 & 3;
-          let Ax = fx >> 4,
-            bx = 0,
-            Qx = 0;
-          Tx < 2 ? 1 & px ? Ax |= xx[++vx] << 4 | (2 & px && xx[++vx] << 12) : Ax = fx >> 3 : (Qx = px, px < 2 ? (Ax |= (63 & xx[++vx]) << 4, bx = xx[vx] >> 6 | xx[++vx] << 2) : 2 == px ? (Ax |= xx[++vx] << 4 | (3 & xx[++vx]) << 12, bx = xx[vx] >> 2 | xx[++vx] << 6) : (Ax |= xx[++vx] << 4 | (63 & xx[++vx]) << 12, bx = xx[vx] >> 6 | xx[++vx] << 2 | xx[++vx] << 10)), ++vx;
-          let nx = rx ? rx.subarray(Ex.y, Ex.y + Ex.m) : new Hx(Ex.m),
-            wx = nx.length - Ax;
-          if (wx < 0 && cx(0), 0 == Tx) nx.set(xx.subarray(vx, vx += Ax), wx);
-          else if (1 == Tx) ox(nx, xx[vx++], wx);
+      if (!(Up > pp.length)) {
+        if (0 == Ip) return op.b = Up, Tp ? (Tp.set(pp.subarray(zp, Up), op.y), op.y += lp, Tp) : Op(pp, zp, Up);
+        if (2 == Ip) {
+          const ap = pp[zp],
+            Ip = 3 & ap,
+            lp = ap >> 2 & 3;
+          let Fp = ap >> 4,
+            Ap = 0,
+            yp = 0;
+          Ip < 2 ? 1 & lp ? Fp |= pp[++zp] << 4 | (2 & lp && pp[++zp] << 12) : Fp = ap >> 3 : (yp = lp, lp < 2 ? (Fp |= (63 & pp[++zp]) << 4, Ap = pp[zp] >> 6 | pp[++zp] << 2) : 2 == lp ? (Fp |= pp[++zp] << 4 | (3 & pp[++zp]) << 12, Ap = pp[zp] >> 2 | pp[++zp] << 6) : (Fp |= pp[++zp] << 4 | (63 & pp[++zp]) << 12, Ap = pp[zp] >> 6 | pp[++zp] << 2 | pp[++zp] << 10)), ++zp;
+          let sp = Tp ? Tp.subarray(op.y, op.y + op.m) : new gp(op.m),
+            Jp = sp.length - Fp;
+          if (Jp < 0 && Bp(0), 0 == Ip) sp.set(pp.subarray(zp, zp += Fp), Jp);
+          else if (1 == Ip) Dp(sp, pp[zp++], Jp);
           else {
-            let rx = Ex.h;
-            if (2 == Tx) {
-              const Bx = ((xx, Ex) => {
-                let rx = 0,
-                  vx = -1;
-                const Bx = new Hx(292),
-                  fx = xx[Ex],
-                  Tx = Bx.subarray(0, 256),
-                  px = Bx.subarray(256, 268),
-                  Zx = new Kx(Bx.buffer, 268);
-                if (fx < 128) {
-                  const [Hx, Kx] = Px(xx, Ex + 1, 6), rx = Hx << 3, Bx = xx[Ex += fx];
-                  Bx || cx(0);
-                  let ox = 0,
-                    px = 0,
-                    Zx = Kx.b,
-                    jx = Zx,
-                    Yx = (++Ex << 3) - 8 + hx(Bx);
-                  for (; vx > 254 && cx(0), Yx -= Zx, !(Yx < rx);) {
-                    let Ex = Yx >> 3;
-                    if (ox += (xx[Ex] | xx[Ex + 1] << 8) >> (7 & Yx) & (1 << Zx) - 1, Tx[++vx] = Kx.s[ox], Yx -= jx, Yx < rx) break;
-                    Ex = Yx >> 3, px += (xx[Ex] | xx[Ex + 1] << 8) >> (7 & Yx) & (1 << jx) - 1, Tx[++vx] = Kx.s[px], Zx = Kx.n[ox], ox = Kx.t[ox], jx = Kx.n[px], px = Kx.t[px]
-                  }++vx > 255 && cx(0)
+            let Tp = op.h;
+            if (2 == Ip) {
+              const Op = ((pp, op) => {
+                let Tp = 0,
+                  zp = -1;
+                const Op = new gp(292),
+                  ap = pp[op],
+                  Ip = Op.subarray(0, 256),
+                  lp = Op.subarray(256, 268),
+                  qp = new Zp(Op.buffer, 268);
+                if (ap < 128) {
+                  const [gp, Zp] = jp(pp, op + 1, 6), Tp = gp << 3, Op = pp[op += ap];
+                  Op || Bp(0);
+                  let Dp = 0,
+                    lp = 0,
+                    qp = Zp.b,
+                    Cp = qp,
+                    ip = (++op << 3) - 8 + bp(Op);
+                  for (; zp > 254 && Bp(0), ip -= qp, !(ip < Tp);) {
+                    let op = ip >> 3;
+                    if (Dp += (pp[op] | pp[op + 1] << 8) >> (7 & ip) & (1 << qp) - 1, Ip[++zp] = Zp.s[Dp], ip -= Cp, ip < Tp) break;
+                    op = ip >> 3, lp += (pp[op] | pp[op + 1] << 8) >> (7 & ip) & (1 << Cp) - 1, Ip[++zp] = Zp.s[lp], qp = Zp.n[Dp], Dp = Zp.t[Dp], Cp = Zp.n[lp], lp = Zp.t[lp]
+                  }++zp > 255 && Bp(0)
                 } else {
-                  for (vx = fx - 127; rx < vx; rx += 2) {
-                    const Hx = xx[++Ex];
-                    Tx[rx] = Hx >> 4, Tx[rx + 1] = 15 & Hx
-                  }++Ex
+                  for (zp = ap - 127; Tp < zp; Tp += 2) {
+                    const gp = pp[++op];
+                    Ip[Tp] = gp >> 4, Ip[Tp + 1] = 15 & gp
+                  }++op
                 }
-                let jx = 0;
-                for (rx = 0; rx < vx; ++rx) {
-                  const xx = Tx[rx];
-                  xx > 11 && cx(0), jx += xx && 1 << xx - 1
+                let Cp = 0;
+                for (Tp = 0; Tp < zp; ++Tp) {
+                  const pp = Ip[Tp];
+                  pp > 11 && Bp(0), Cp += pp && 1 << pp - 1
                 }
-                const Yx = hx(jx) + 1,
-                  Sx = 1 << Yx,
-                  dx = Sx - jx;
-                for (dx & dx - 1 && cx(0), Tx[vx++] = hx(dx) + 1, rx = 0; rx < vx; ++rx) {
-                  const xx = Tx[rx];
-                  ++px[Tx[rx] = xx && Yx + 1 - xx]
+                const ip = bp(Cp) + 1,
+                  Up = 1 << ip,
+                  rp = Up - Cp;
+                for (rp & rp - 1 && Bp(0), Ip[zp++] = bp(rp) + 1, Tp = 0; Tp < zp; ++Tp) {
+                  const pp = Ip[Tp];
+                  ++lp[Ip[Tp] = pp && ip + 1 - pp]
                 }
-                const Gx = new Hx(Sx << 1),
-                  ux = Gx.subarray(0, Sx),
-                  ax = Gx.subarray(Sx);
-                for (Zx[Yx] = 0, rx = Yx; rx > 0; --rx) {
-                  const xx = Zx[rx];
-                  ox(ax, rx, xx, Zx[rx - 1] = xx + px[rx] * (1 << Yx - rx))
+                const dp = new gp(Up << 1),
+                  Vp = dp.subarray(0, Up),
+                  vp = dp.subarray(Up);
+                for (qp[ip] = 0, Tp = ip; Tp > 0; --Tp) {
+                  const pp = qp[Tp];
+                  Dp(vp, Tp, pp, qp[Tp - 1] = pp + lp[Tp] * (1 << ip - Tp))
                 }
-                for (Zx[0] != Sx && cx(0), rx = 0; rx < vx; ++rx) {
-                  const xx = Tx[rx];
-                  if (xx) {
-                    const Ex = Zx[xx];
-                    ox(ux, rx, Ex, Zx[xx] = Ex + (1 << Yx - xx))
+                for (qp[0] != Up && Bp(0), Tp = 0; Tp < zp; ++Tp) {
+                  const pp = Ip[Tp];
+                  if (pp) {
+                    const op = qp[pp];
+                    Dp(Vp, Tp, op, qp[pp] = op + (1 << ip - pp))
                   }
                 }
-                return [Ex, {
-                  n: ax,
-                  b: Yx,
-                  s: ux
+                return [op, {
+                  n: vp,
+                  b: ip,
+                  s: Vp
                 }]
-              })(xx, vx);
-              bx += vx - (vx = Bx[0]), Ex.h = rx = Bx[1]
-            } else rx || cx(0);
-            (Qx ? tx : Rx)(xx.subarray(vx, vx += bx), nx.subarray(wx), rx)
+              })(pp, zp);
+              Ap += zp - (zp = Op[0]), op.h = Tp = Op[1]
+            } else Tp || Bp(0);
+            (yp ? Rp : Sp)(pp.subarray(zp, zp += Ap), sp.subarray(Jp), Tp)
           }
-          let Dx = xx[vx++];
-          if (Dx) {
-            255 == Dx ? Dx = 32512 + (xx[vx++] | xx[vx++] << 8) : Dx > 127 && (Dx = Dx - 128 << 8 | xx[vx++]);
-            const ox = xx[vx++];
-            3 & ox && cx(0);
-            const fx = [jx, Yx, Zx];
-            for (let rx = 2; rx > -1; --rx) {
-              const Bx = ox >> 2 + (rx << 1) & 3;
-              if (1 == Bx) {
-                const Ex = new Hx([0, 0, xx[vx++]]);
-                fx[rx] = {
-                  s: Ex.subarray(2, 3),
-                  n: Ex.subarray(0, 1),
-                  t: new Kx(Ex.buffer, 0, 1),
+          let Lp = pp[zp++];
+          if (Lp) {
+            255 == Lp ? Lp = 32512 + (pp[zp++] | pp[zp++] << 8) : Lp > 127 && (Lp = Lp - 128 << 8 | pp[zp++]);
+            const Dp = pp[zp++];
+            3 & Dp && Bp(0);
+            const ap = [Cp, ip, qp];
+            for (let Tp = 2; Tp > -1; --Tp) {
+              const Op = Dp >> 2 + (Tp << 1) & 3;
+              if (1 == Op) {
+                const op = new gp([0, 0, pp[zp++]]);
+                ap[Tp] = {
+                  s: op.subarray(2, 3),
+                  n: op.subarray(0, 1),
+                  t: new Zp(op.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Bx ? [vx, fx[rx]] = Px(xx, vx, 9 - (1 & rx)) : 3 == Bx && (Ex.t || cx(0), fx[rx] = Ex.t[rx])
+              } else 2 == Op ? [zp, ap[Tp]] = jp(pp, zp, 9 - (1 & Tp)) : 3 == Op && (op.t || Bp(0), ap[Tp] = op.t[Tp])
             }
-            const [Tx, px, Rx] = Ex.t = fx, tx = xx[Sx - 1];
-            tx || cx(0);
-            let Ax = (Sx << 3) - 8 + hx(tx) - Rx.b,
-              bx = Ax >> 3,
-              Qx = 0,
-              Fx = (xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << Rx.b) - 1;
-            bx = (Ax -= px.b) >> 3;
-            let Xx = (xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << px.b) - 1;
-            bx = (Ax -= Tx.b) >> 3;
-            let qx = (xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << Tx.b) - 1;
-            for (++Dx; --Dx;) {
-              const Hx = Rx.s[Fx],
-                Kx = Rx.n[Fx],
-                rx = Tx.s[qx],
-                vx = Tx.n[qx],
-                Bx = px.s[Xx],
-                ox = px.n[Xx];
-              bx = (Ax -= Bx) >> 3;
-              const fx = 1 << Bx;
-              let hx = fx + ((xx[bx] | xx[bx + 1] << 8 | xx[bx + 2] << 16 | xx[bx + 3] << 24) >>> (7 & Ax) & fx - 1);
-              bx = (Ax -= ux[rx]) >> 3;
-              let Px = ax[rx] + ((xx[bx] | xx[bx + 1] << 8 | xx[bx + 2] << 16) >> (7 & Ax) & (1 << ux[rx]) - 1);
-              bx = (Ax -= dx[Hx]) >> 3;
-              const Zx = Gx[Hx] + ((xx[bx] | xx[bx + 1] << 8 | xx[bx + 2] << 16) >> (7 & Ax) & (1 << dx[Hx]) - 1);
-              if ((Ax < 0 || wx + Zx > nx.length || Qx + Zx + Px > nx.length) && cx(0), bx = (Ax -= Kx) >> 3, Fx = Rx.t[Fx] + ((xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << Kx) - 1), bx = (Ax -= vx) >> 3, qx = Tx.t[qx] + ((xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << vx) - 1), bx = (Ax -= ox) >> 3, Xx = px.t[Xx] + ((xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << ox) - 1), hx > 3) Ex.o[2] = Ex.o[1], Ex.o[1] = Ex.o[0], Ex.o[0] = hx -= 3;
+            const [Ip, lp, Sp] = op.t = ap, Rp = pp[Up - 1];
+            Rp || Bp(0);
+            let Fp = (Up << 3) - 8 + bp(Rp) - Sp.b,
+              Ap = Fp >> 3,
+              yp = 0,
+              kp = (pp[Ap] | pp[Ap + 1] << 8) >> (7 & Fp) & (1 << Sp.b) - 1;
+            Ap = (Fp -= lp.b) >> 3;
+            let Mp = (pp[Ap] | pp[Ap + 1] << 8) >> (7 & Fp) & (1 << lp.b) - 1;
+            Ap = (Fp -= Ip.b) >> 3;
+            let np = (pp[Ap] | pp[Ap + 1] << 8) >> (7 & Fp) & (1 << Ip.b) - 1;
+            for (++Lp; --Lp;) {
+              const gp = Sp.s[kp],
+                Zp = Sp.n[kp],
+                Tp = Ip.s[np],
+                zp = Ip.n[np],
+                Op = lp.s[Mp],
+                Dp = lp.n[Mp];
+              Ap = (Fp -= Op) >> 3;
+              const ap = 1 << Op;
+              let bp = ap + ((pp[Ap] | pp[Ap + 1] << 8 | pp[Ap + 2] << 16 | pp[Ap + 3] << 24) >>> (7 & Fp) & ap - 1);
+              Ap = (Fp -= Vp[Tp]) >> 3;
+              let jp = vp[Tp] + ((pp[Ap] | pp[Ap + 1] << 8 | pp[Ap + 2] << 16) >> (7 & Fp) & (1 << Vp[Tp]) - 1);
+              Ap = (Fp -= rp[gp]) >> 3;
+              const qp = dp[gp] + ((pp[Ap] | pp[Ap + 1] << 8 | pp[Ap + 2] << 16) >> (7 & Fp) & (1 << rp[gp]) - 1);
+              if ((Fp < 0 || Jp + qp > sp.length || yp + qp + jp > sp.length) && Bp(0), Ap = (Fp -= Zp) >> 3, kp = Sp.t[kp] + ((pp[Ap] | pp[Ap + 1] << 8) >> (7 & Fp) & (1 << Zp) - 1), Ap = (Fp -= zp) >> 3, np = Ip.t[np] + ((pp[Ap] | pp[Ap + 1] << 8) >> (7 & Fp) & (1 << zp) - 1), Ap = (Fp -= Dp) >> 3, Mp = lp.t[Mp] + ((pp[Ap] | pp[Ap + 1] << 8) >> (7 & Fp) & (1 << Dp) - 1), bp > 3) op.o[2] = op.o[1], op.o[1] = op.o[0], op.o[0] = bp -= 3;
               else {
-                const xx = hx - (0 != Zx);
-                xx ? (hx = 3 == xx ? Ex.o[0] - 1 : Ex.o[xx], xx > 1 && (Ex.o[2] = Ex.o[1]), Ex.o[1] = Ex.o[0], Ex.o[0] = hx) : hx = Ex.o[0]
+                const pp = bp - (0 != qp);
+                pp ? (bp = 3 == pp ? op.o[0] - 1 : op.o[pp], pp > 1 && (op.o[2] = op.o[1]), op.o[1] = op.o[0], op.o[0] = bp) : bp = op.o[0]
               }
-              for (let xx = 0; xx < Zx; ++xx) nx[Qx + xx] = nx[wx + xx];
-              Qx += Zx, wx += Zx;
-              let jx = Qx - hx;
-              if (jx < 0) {
-                let xx = -jx;
-                const Hx = Ex.e + jx;
-                Hx < 0 && cx(4), xx > Px && (xx = Px);
-                for (let Kx = 0; Kx < xx; ++Kx) nx[Qx + Kx] = Ex.w[Hx + Kx];
-                Qx += xx, Px -= xx, jx = 0
+              for (let pp = 0; pp < qp; ++pp) sp[yp + pp] = sp[Jp + pp];
+              yp += qp, Jp += qp;
+              let Cp = yp - bp;
+              if (Cp < 0) {
+                let pp = -Cp;
+                const gp = op.e + Cp;
+                gp < 0 && Bp(4), pp > jp && (pp = jp);
+                for (let Zp = 0; Zp < pp; ++Zp) sp[yp + Zp] = op.w[gp + Zp];
+                yp += pp, jp -= pp, Cp = 0
               }
-              for (let xx = 0; xx < Px; ++xx) nx[Qx + xx] = nx[jx + xx];
-              Qx += Px
+              for (let pp = 0; pp < jp; ++pp) sp[yp + pp] = sp[Cp + pp];
+              yp += jp
             }
-            if (Qx != wx)
-              for (; wx < nx.length;) nx[Qx++] = nx[wx++];
-            else Qx = nx.length;
-            rx ? Ex.y += Qx : nx = Bx(nx, 0, Qx)
-          } else if (rx) {
-            if (Ex.y += Ax, wx)
-              for (let xx = 0; xx < Ax; ++xx) nx[xx] = nx[wx + xx]
-          } else wx && (nx = Bx(nx, wx));
-          return Ex.b = Sx, nx
+            if (yp != Jp)
+              for (; Jp < sp.length;) sp[yp++] = sp[Jp++];
+            else yp = sp.length;
+            Tp ? op.y += yp : sp = Op(sp, 0, yp)
+          } else if (Tp) {
+            if (op.y += Fp, Jp)
+              for (let pp = 0; pp < Fp; ++pp) sp[pp] = sp[Jp + pp]
+          } else Jp && (sp = Op(sp, Jp));
+          return op.b = Up, sp
         }
-        cx(2)
+        Bp(2)
       }
     };
-  class bx {
+  class Ap {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(xx) {
-      this.size = xx
+    constructor(pp) {
+      this.size = pp
     }
-    push(xx) {
+    push(pp) {
       if (this.done) return;
-      if (this.parts.push(xx), this.held += xx.length, this.held < this.needed) return;
-      const Ex = ((xx, Ex) => {
-        if (1 == xx.length) return xx[0];
-        const Kx = new Hx(Ex);
-        for (let Hx = 0, rx = 0; Hx < xx.length; ++Hx) {
-          const Ex = xx[Hx];
-          Kx.set(Ex, rx), rx += Ex.length
+      if (this.parts.push(pp), this.held += pp.length, this.held < this.needed) return;
+      const op = ((pp, op) => {
+        if (1 == pp.length) return pp[0];
+        const Zp = new gp(op);
+        for (let gp = 0, Tp = 0; gp < pp.length; ++gp) {
+          const op = pp[gp];
+          Zp.set(op, Tp), Tp += op.length
         }
-        return Kx
+        return Zp
       })(this.parts, this.held);
-      let Kx = this.st;
-      if (!Kx) {
-        const xx = px(Ex, new Hx(0));
-        "number" != typeof xx && xx.u === this.size || cx(0, `not a zstd frame of ${this.size} bytes`), Kx = this.st = px(Ex, 1), Kx.e = 0, this.output = Kx.w
+      let Zp = this.st;
+      if (!Zp) {
+        const pp = lp(op, new gp(0));
+        "number" != typeof pp && pp.u === this.size || Bp(0, `not a zstd frame of ${this.size} bytes`), Zp = this.st = lp(op, 1), Zp.e = 0, this.output = Zp.w
       }
       for (;;) {
-        const xx = Ex.length - Kx.b;
-        if (xx < 3) {
+        const pp = op.length - Zp.b;
+        if (pp < 3) {
           this.needed = 3;
           break
         }
-        const Hx = Ex[Kx.b],
-          rx = Hx >> 1 & 3;
-        3 == rx && cx(2);
-        const vx = Hx >> 3 | Ex[Kx.b + 1] << 5 | Ex[Kx.b + 2] << 13;
-        vx > Kx.m && cx(0), 0 == rx && Kx.y + vx > Kx.u && cx(0);
-        const Bx = 1 == rx ? 4 : 3 + vx;
-        if (xx < Bx) {
-          this.needed = Bx;
+        const gp = op[Zp.b],
+          Tp = gp >> 1 & 3;
+        3 == Tp && Bp(2);
+        const zp = gp >> 3 | op[Zp.b + 1] << 5 | op[Zp.b + 2] << 13;
+        zp > Zp.m && Bp(0), 0 == Tp && Zp.y + zp > Zp.u && Bp(0);
+        const Op = 1 == Tp ? 4 : 3 + zp;
+        if (pp < Op) {
+          this.needed = Op;
           break
         }
-        if (Ax(Ex, Kx, Kx.w) || cx(5), Kx.e = Kx.y, (Kx.y > Kx.u || Kx.l && Kx.y != Kx.u) && cx(0), Kx.l) {
+        if (Fp(op, Zp, Zp.w) || Bp(5), Zp.e = Zp.y, (Zp.y > Zp.u || Zp.l && Zp.y != Zp.u) && Bp(0), Zp.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = Kx.y;
-      const rx = Ex.subarray(Kx.b);
-      this.parts = rx.length ? [rx] : [], this.held = rx.length, Kx.b = 0
+      this.decoded = Zp.y;
+      const Tp = op.subarray(Zp.b);
+      this.parts = Tp.length ? [Tp] : [], this.held = Tp.length, Zp.b = 0
     }
   }
-  class Qx {
+  class yp {
     post;
     href = "";
-    Fp = null;
+    jl = null;
     given = 0;
     stopped = !1;
-    constructor(xx) {
-      this.post = xx
+    constructor(pp) {
+      this.post = pp
     }
-    take(Ex) {
+    take(op) {
       if (!this.stopped) try {
-        this.answer(Ex)
-      } catch (Hx) {
-        this.stop(Hx instanceof RangeError ? `out of memory decoding ${this.href}: ${xx(Hx)}` : `${this.href} did not decode: ${xx(Hx)}`)
+        this.answer(op)
+      } catch (gp) {
+        this.stop(gp instanceof RangeError ? `out of memory decoding ${this.href}: ${pp(gp)}` : `${this.href} did not decode: ${pp(gp)}`)
       }
     }
-    answer(xx) {
-      if (null === this.Fp) {
-        const [Ex, Hx] = xx;
-        return this.href = Ex, void(this.Fp = new bx(Hx))
+    answer(pp) {
+      if (null === this.jl) {
+        const [op, gp] = pp;
+        return this.href = op, void(this.jl = new Ap(gp))
       }
-      if (null === xx) return void this.stop(`${this.href} ended before its module did`);
-      const Ex = this.Fp;
-      Ex.push(xx);
+      if (null === pp) return void this.stop(`${this.href} ended before its module did`);
+      const op = this.jl;
+      op.push(pp);
       const {
-        output: Hx,
-        decoded: Kx
-      } = Ex;
-      if (null !== Hx && Kx > this.given) {
-        const xx = Hx.slice(this.given, Kx).buffer;
-        this.given = Kx, this.post(xx, [xx])
+        output: gp,
+        decoded: Zp
+      } = op;
+      if (null !== gp && Zp > this.given) {
+        const pp = gp.slice(this.given, Zp).buffer;
+        this.given = Zp, this.post(pp, [pp])
       }
-      Ex.done && this.stop(!0)
+      op.done && this.stop(!0)
     }
-    stop(xx) {
-      this.stopped = !0, this.post(xx)
+    stop(pp) {
+      this.stopped = !0, this.post(pp)
     }
   }
-  const nx = globalThis.WorkerGlobalScope;
-  if (void 0 !== nx && globalThis instanceof nx) {
-    const xx = globalThis,
-      Ex = new Qx((function(Ex) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        xx.postMessage(Ex, Hx)
+  const sp = globalThis.WorkerGlobalScope;
+  if (void 0 !== sp && globalThis instanceof sp) {
+    const pp = globalThis,
+      op = new yp((function(op) {
+        let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        pp.postMessage(op, gp)
       }));
-    xx.addEventListener("message", (xx => {
+    pp.addEventListener("message", (pp => {
       let {
-        data: Hx
-      } = xx;
-      Ex.take(Hx)
+        data: gp
+      } = pp;
+      op.take(gp)
     }))
   }
 })();

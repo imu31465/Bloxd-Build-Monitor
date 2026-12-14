@@ -1,311 +1,311 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  64012: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      drawBlockIcon: () => Gx,
-      drawBlockIconUrl: () => ux,
-      getDrawnBlockIcon: () => dx,
-      resetBlockIconDrawingForTests: () => jx
+  65160: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      drawBlockIcon: () => dp,
+      drawBlockIconUrl: () => Vp,
+      getDrawnBlockIcon: () => rp,
+      resetBlockIconDrawingForTests: () => Cp
     });
-    var Kx = Hx(53820);
-    const rx = {
+    var Zp = gp(54998);
+    const Tp = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      vx = {
+      zp = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      Bx = {
+      Op = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const ox = 1e-6;
+    const Dp = 1e-6;
 
-    function fx(xx, Ex, Hx, Kx) {
+    function ap(pp, op, gp, Zp) {
       let {
-        origin: rx,
-        across: vx,
-        down: Bx,
-        texture: fx,
-        rect: [cx, Tx, px, hx],
-        shade: Px
-      } = Kx;
-      const Zx = vx.x * Bx.y - vx.y * Bx.x;
-      if (Math.abs(Zx) < 1e-9) return;
-      const jx = [rx.x, rx.x + vx.x, rx.x + Bx.x, rx.x + vx.x + Bx.x],
-        Yx = [rx.y, rx.y + vx.y, rx.y + Bx.y, rx.y + vx.y + Bx.y],
-        Sx = Math.max(0, Math.floor(Math.min(...jx))),
-        dx = Math.min(Hx - 1, Math.ceil(Math.max(...jx))),
-        Gx = Math.max(0, Math.floor(Math.min(...Yx))),
-        ux = Math.min(Hx - 1, Math.ceil(Math.max(...Yx)));
-      for (let ax = Gx; ax <= ux; ax++)
-        for (let Kx = Sx; Kx <= dx; Kx++) {
-          const jx = Kx + .5 - rx.x,
-            Yx = ax + .5 - rx.y,
-            Sx = (jx * Bx.y - Yx * Bx.x) / Zx,
-            dx = (vx.x * Yx - vx.y * jx) / Zx;
-          if (Sx < -ox || Sx > 1 + ox || dx < -ox || dx > 1 + ox) continue;
-          const Gx = ax * Hx + Kx;
-          Ex[Gx] = 1;
-          const ux = cx + Math.min(Math.max(Sx, 0), 1) * (px - cx),
-            Rx = Tx + Math.min(Math.max(dx, 0), 1) * (hx - Tx),
-            tx = Math.min(fx.width - 1, Math.floor(ux * fx.width)),
-            Ax = 4 * (Math.min(fx.height - 1, Math.floor(Rx * fx.height)) * fx.width + tx),
-            bx = fx.pixels[Ax + 3] / 255;
-          if (0 === bx) continue;
-          const Qx = 4 * Gx,
-            nx = xx[Qx + 3] / 255 * (1 - bx),
-            wx = bx + nx;
-          for (let Ex = 0; Ex < 3; Ex++) xx[Qx + Ex] = (fx.pixels[Ax + Ex] * Px * bx + xx[Qx + Ex] * nx) / wx;
-          xx[Qx + 3] = 255 * wx
+        origin: Tp,
+        across: zp,
+        down: Op,
+        texture: ap,
+        rect: [Bp, Ip, lp, bp],
+        shade: jp
+      } = Zp;
+      const qp = zp.x * Op.y - zp.y * Op.x;
+      if (Math.abs(qp) < 1e-9) return;
+      const Cp = [Tp.x, Tp.x + zp.x, Tp.x + Op.x, Tp.x + zp.x + Op.x],
+        ip = [Tp.y, Tp.y + zp.y, Tp.y + Op.y, Tp.y + zp.y + Op.y],
+        Up = Math.max(0, Math.floor(Math.min(...Cp))),
+        rp = Math.min(gp - 1, Math.ceil(Math.max(...Cp))),
+        dp = Math.max(0, Math.floor(Math.min(...ip))),
+        Vp = Math.min(gp - 1, Math.ceil(Math.max(...ip)));
+      for (let vp = dp; vp <= Vp; vp++)
+        for (let Zp = Up; Zp <= rp; Zp++) {
+          const Cp = Zp + .5 - Tp.x,
+            ip = vp + .5 - Tp.y,
+            Up = (Cp * Op.y - ip * Op.x) / qp,
+            rp = (zp.x * ip - zp.y * Cp) / qp;
+          if (Up < -Dp || Up > 1 + Dp || rp < -Dp || rp > 1 + Dp) continue;
+          const dp = vp * gp + Zp;
+          op[dp] = 1;
+          const Vp = Bp + Math.min(Math.max(Up, 0), 1) * (lp - Bp),
+            Sp = Ip + Math.min(Math.max(rp, 0), 1) * (bp - Ip),
+            Rp = Math.min(ap.width - 1, Math.floor(Vp * ap.width)),
+            Fp = 4 * (Math.min(ap.height - 1, Math.floor(Sp * ap.height)) * ap.width + Rp),
+            Ap = ap.pixels[Fp + 3] / 255;
+          if (0 === Ap) continue;
+          const yp = 4 * dp,
+            sp = pp[yp + 3] / 255 * (1 - Ap),
+            Jp = Ap + sp;
+          for (let op = 0; op < 3; op++) pp[yp + op] = (ap.pixels[Fp + op] * jp * Ap + pp[yp + op] * sp) / Jp;
+          pp[yp + 3] = 255 * Jp
         }
     }
-    var cx = Hx(42432),
-      Tx = Hx(37288);
-    const px = new Map,
-      hx = new Map,
-      Px = new Map,
-      Zx = new Map;
+    var Bp = gp(43249),
+      Ip = gp(37772);
+    const lp = new Map,
+      bp = new Map,
+      jp = new Map,
+      qp = new Map;
 
-    function jx() {
-      px.clear(), hx.clear(), Px.clear(), Zx.clear()
+    function Cp() {
+      lp.clear(), bp.clear(), jp.clear(), qp.clear()
     }
 
-    function Yx(xx, Ex, Hx) {
-      return `${Ex}|${Hx}|${xx}`
+    function ip(pp, op, gp) {
+      return `${op}|${gp}|${pp}`
     }
 
-    function Sx(xx, Ex, Hx) {
-      let Kx = xx.get(Ex);
-      return void 0 === Kx && (Kx = Hx().catch((Hx => {
-        throw xx.delete(Ex), Hx
-      })), xx.set(Ex, Kx)), Kx
+    function Up(pp, op, gp) {
+      let Zp = pp.get(op);
+      return void 0 === Zp && (Zp = gp().catch((gp => {
+        throw pp.delete(op), gp
+      })), pp.set(op, Zp)), Zp
     }
 
-    function dx(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return hx.get(Yx(xx, Ex, Hx))
+    function rp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return bp.get(ip(pp, op, gp))
     }
 
-    function Gx(xx, Ex, Hx, Kx) {
-      const rx = Yx(xx, Ex, Hx);
-      return Sx(px, rx, (async () => {
-        const vx = await ax(Kx(xx), Ex, Hx);
-        return hx.set(rx, vx), vx
+    function dp(pp, op, gp, Zp) {
+      const Tp = ip(pp, op, gp);
+      return Up(lp, Tp, (async () => {
+        const zp = await vp(Zp(pp), op, gp);
+        return bp.set(Tp, zp), zp
       }))
     }
 
-    function ux(xx, Ex, Hx, Kx) {
-      return Sx(Px, Yx(xx, Ex, Hx), (async () => {
-        const rx = Kx(xx),
-          vx = await (0, cx.e)(rx, Ex, Hx);
-        if (null !== vx) return vx;
-        const Bx = await ax(rx, Ex, Hx);
-        return (0, Tx.m)("encodeMs", (() => Bx.toDataURL()))
+    function Vp(pp, op, gp, Zp) {
+      return Up(jp, ip(pp, op, gp), (async () => {
+        const Tp = Zp(pp),
+          zp = await (0, Bp.d)(Tp, op, gp);
+        if (null !== zp) return zp;
+        const Op = await vp(Tp, op, gp);
+        return (0, Ip.n)("encodeMs", (() => Op.toDataURL()))
       }))
     }
-    async function ax(xx, Ex, Hx) {
+    async function vp(pp, op, gp) {
       let {
-        top: ox,
-        left: cx,
-        right: px,
-        itemType: hx
-      } = xx;
-      const [Px, Zx, jx] = await Promise.all([Rx(ox), Rx(cx), Rx(px)]);
-      return (0, Tx.i)(!1), (0, Tx.m)("rasterMs", (() => {
-        const xx = function(xx, Ex, Hx, rx) {
-            const vx = (0, Kx.h)(Hx, rx),
-              Bx = vx * Kx.c.across,
-              ox = vx * Kx.c.down,
-              cx = vx * Kx.c.up,
-              Tx = Math.max(...Ex.boxes.map((xx => xx[4]))),
-              px = Hx / 2,
-              hx = ox + (Hx - ox - ox - Tx * cx) / 2,
-              Px = (xx, Ex, Hx) => ({
-                x: px + (xx - Hx) * Bx,
-                y: hx - ox + (xx + Hx) * ox + (Tx - Ex) * cx
+        top: Dp,
+        left: Bp,
+        right: lp,
+        itemType: bp
+      } = pp;
+      const [jp, qp, Cp] = await Promise.all([Sp(Dp), Sp(Bp), Sp(lp)]);
+      return (0, Ip.l)(!1), (0, Ip.n)("rasterMs", (() => {
+        const pp = function(pp, op, gp, Tp) {
+            const zp = (0, Zp.j)(gp, Tp),
+              Op = zp * Zp.d.across,
+              Dp = zp * Zp.d.down,
+              Bp = zp * Zp.d.up,
+              Ip = Math.max(...op.boxes.map((pp => pp[4]))),
+              lp = gp / 2,
+              bp = Dp + (gp - Dp - Dp - Ip * Bp) / 2,
+              jp = (pp, op, gp) => ({
+                x: lp + (pp - gp) * Op,
+                y: bp - Dp + (pp + gp) * Dp + (Ip - op) * Bp
               }),
-              Zx = (xx, Hx, Kx, rx, vx, Bx) => ({
-                origin: xx,
+              qp = (pp, gp, Zp, Tp, zp, Op) => ({
+                origin: pp,
                 across: {
-                  x: Hx.x - xx.x,
-                  y: Hx.y - xx.y
+                  x: gp.x - pp.x,
+                  y: gp.y - pp.y
                 },
                 down: {
-                  x: Kx.x - xx.x,
-                  y: Kx.y - xx.y
+                  x: Zp.x - pp.x,
+                  y: Zp.y - pp.y
                 },
-                texture: rx,
-                rect: Ex.cropFaces ? vx : [0, 0, 1, 1],
-                shade: Bx
+                texture: Tp,
+                rect: op.cropFaces ? zp : [0, 0, 1, 1],
+                shade: Op
               }),
-              jx = new Uint8ClampedArray(Hx * Hx * 4),
-              Yx = new Uint8Array(Hx * Hx),
-              Sx = Kx.e;
-            for (const [Kx, dx, Gx, ux, ax, Rx] of Ex.boxes) {
-              const Ex = Zx(Px(ux, ax, Rx), Px(ux, ax, Gx), Px(ux, dx, Rx), xx.right, [1 - Rx, 1 - ax, 1 - Gx, 1 - dx], Sx.right),
-                rx = Zx(Px(Kx, ax, Rx), Px(ux, ax, Rx), Px(Kx, dx, Rx), xx.left, [Kx, 1 - ax, ux, 1 - dx], Sx.left),
-                vx = Zx(Px(Kx, ax, Gx), Px(ux, ax, Gx), Px(Kx, ax, Rx), xx.top, [Kx, Gx, ux, Rx], Sx.top);
-              for (const xx of [Ex, rx, vx]) fx(jx, Yx, Hx, xx)
+              Cp = new Uint8ClampedArray(gp * gp * 4),
+              ip = new Uint8Array(gp * gp),
+              Up = Zp.g;
+            for (const [Zp, rp, dp, Vp, vp, Sp] of op.boxes) {
+              const op = qp(jp(Vp, vp, Sp), jp(Vp, vp, dp), jp(Vp, rp, Sp), pp.right, [1 - Sp, 1 - vp, 1 - dp, 1 - rp], Up.right),
+                Tp = qp(jp(Zp, vp, Sp), jp(Vp, vp, Sp), jp(Zp, rp, Sp), pp.left, [Zp, 1 - vp, Vp, 1 - rp], Up.left),
+                zp = qp(jp(Zp, vp, dp), jp(Vp, vp, dp), jp(Zp, vp, Sp), pp.top, [Zp, dp, Vp, Sp], Up.top);
+              for (const pp of [op, Tp, zp]) ap(Cp, ip, gp, pp)
             }
-            return (0, Kx.k)(jx, Hx, rx, (xx => 1 === Yx[xx])), jx
+            return (0, Zp.l)(Cp, gp, Tp, (pp => 1 === ip[pp])), Cp
           }({
-            top: Px,
-            left: Zx,
-            right: jx
-          }, function(xx) {
-            return "SlabBlock" === xx ? vx : "StairsBlock" === xx ? Bx : rx
-          }(hx), Ex, Hx),
-          ox = document.createElement("canvas");
-        ox.width = Ex, ox.height = Ex;
-        const cx = ox.getContext("2d", {
+            top: jp,
+            left: qp,
+            right: Cp
+          }, function(pp) {
+            return "SlabBlock" === pp ? zp : "StairsBlock" === pp ? Op : Tp
+          }(bp), op, gp),
+          Dp = document.createElement("canvas");
+        Dp.width = op, Dp.height = op;
+        const Bp = Dp.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!cx) throw new Error("Failed to get 2D context");
-        return cx.putImageData(new ImageData(xx, Ex, Ex), 0, 0), ox
+        if (!Bp) throw new Error("Failed to get 2D context");
+        return Bp.putImageData(new ImageData(pp, op, op), 0, 0), Dp
       }))
     }
 
-    function Rx(xx) {
-      return Sx(Zx, xx, (async () => {
-        const Ex = await (0, cx.i)(xx);
-        return (0, Tx.m)("textureMs", (() => {
-          const xx = document.createElement("canvas");
-          xx.width = Ex.width, xx.height = Ex.height;
-          const Hx = xx.getContext("2d", {
+    function Sp(pp) {
+      return Up(qp, pp, (async () => {
+        const op = await (0, Bp.k)(pp);
+        return (0, Ip.n)("textureMs", (() => {
+          const pp = document.createElement("canvas");
+          pp.width = op.width, pp.height = op.height;
+          const gp = pp.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!Hx) throw new Error("Failed to get 2D context");
-          return Hx.drawImage(Ex, 0, 0), {
-            width: Ex.width,
-            height: Ex.height,
-            pixels: Hx.getImageData(0, 0, Ex.width, Ex.height).data
+          if (!gp) throw new Error("Failed to get 2D context");
+          return gp.drawImage(op, 0, 0), {
+            width: op.width,
+            height: op.height,
+            pixels: gp.getImageData(0, 0, op.width, op.height).data
           }
         }))
       }))
     }
   },
-  53820: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx,
-      e: () => fx,
-      h: () => Bx,
-      k: () => hx,
-      o: () => cx
+  54998: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Zp,
+      g: () => ap,
+      j: () => Op,
+      l: () => bp,
+      p: () => Bp
     });
-    const Kx = {
+    const Zp = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      rx = .6,
-      vx = {
-        width: 2 * Kx.across,
-        height: 2 * Kx.down + Kx.up
+      Tp = .6,
+      zp = {
+        width: 2 * Zp.across,
+        height: 2 * Zp.down + Zp.up
       };
 
-    function Bx(xx, Ex) {
-      const Hx = Ex > 0 ? Ex + 1 : 0,
-        Bx = xx * rx - Ex / Kx.across;
-      return Math.max(0, Math.min(Bx, (xx - 2 * Hx) / vx.height))
+    function Op(pp, op) {
+      const gp = op > 0 ? op + 1 : 0,
+        Op = pp * Tp - op / Zp.across;
+      return Math.max(0, Math.min(Op, (pp - 2 * gp) / zp.height))
     }
-    const ox = [15, 15, 15],
-      fx = {
+    const Dp = [15, 15, 15],
+      ap = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function cx(xx, Ex, Hx, Kx) {
+    function Bp(pp, op, gp, Zp) {
       const {
-        vertices: rx,
-        uvs: ox,
-        indices: fx,
-        shades: cx
-      } = xx, Tx = function(xx, Ex) {
-        const Hx = Bx(xx, Ex),
-          Kx = vx.width * Hx,
-          rx = vx.height * Hx;
+        vertices: Tp,
+        uvs: Dp,
+        indices: ap,
+        shades: Bp
+      } = pp, Ip = function(pp, op) {
+        const gp = Op(pp, op),
+          Zp = zp.width * gp,
+          Tp = zp.height * gp;
         return {
-          left: (xx - Kx) / 2,
-          top: (xx - rx) / 2,
-          width: Kx,
-          height: rx
+          left: (pp - Zp) / 2,
+          top: (pp - Tp) / 2,
+          width: Zp,
+          height: Tp
         }
-      }(Hx, Kx), px = new Float32Array(rx.length);
-      for (let vx = 0; vx < rx.length; vx += 3) px[vx] = Tx.left + rx[vx] * Tx.width, px[vx + 1] = Tx.top + rx[vx + 1] * Tx.height, px[vx + 2] = rx[vx + 2];
-      const Px = new Float32Array(Hx * Hx).fill(-1 / 0),
-        Zx = new Uint8ClampedArray(Hx * Hx * 4),
-        jx = 255 * xx.alphaCutoff;
-      for (let vx = 0; vx < fx.length; vx += 3) {
-        const [xx, Kx, rx] = [fx[vx], fx[vx + 1], fx[vx + 2]], [Bx, Tx, hx] = [3 * xx, 3 * Kx, 3 * rx], [Yx, Sx, dx, Gx, ux, ax] = [px[Bx], px[Bx + 1], px[Tx], px[Tx + 1], px[hx], px[hx + 1]], Rx = (dx - Yx) * (ax - Sx) - (ux - Yx) * (Gx - Sx);
-        if (Math.abs(Rx) < 1e-9) continue;
-        const tx = cx[vx / 3],
-          [Ax, bx, Qx, nx, wx, Dx] = [ox[2 * xx], ox[2 * xx + 1], ox[2 * Kx], ox[2 * Kx + 1], ox[2 * rx], ox[2 * rx + 1]],
-          Fx = Math.max(0, Math.floor(Math.min(Yx, dx, ux))),
-          Xx = Math.min(Hx - 1, Math.ceil(Math.max(Yx, dx, ux))),
-          qx = Math.max(0, Math.floor(Math.min(Sx, Gx, ax))),
-          gx = Math.min(Hx - 1, Math.ceil(Math.max(Sx, Gx, ax)));
-        for (let vx = qx; vx <= gx; vx++)
-          for (let xx = Fx; xx <= Xx; xx++) {
-            const [Kx, rx] = [xx + .5, vx + .5], ox = ((Kx - Yx) * (ax - Sx) - (ux - Yx) * (rx - Sx)) / Rx, fx = ((dx - Yx) * (rx - Sx) - (Kx - Yx) * (Gx - Sx)) / Rx, cx = 1 - ox - fx;
-            if (cx < 0 || ox < 0 || fx < 0) continue;
-            const Fx = cx * px[Bx + 2] + ox * px[Tx + 2] + fx * px[hx + 2],
-              Xx = vx * Hx + xx;
-            if (Fx <= Px[Xx]) continue;
-            const qx = Math.max(0, Math.min(Ex.width - 1, Math.floor((cx * Ax + ox * Qx + fx * wx) * Ex.width))),
-              gx = 4 * (Math.max(0, Math.min(Ex.height - 1, Math.floor((cx * bx + ox * nx + fx * Dx) * Ex.height))) * Ex.width + qx);
-            Ex.pixels[gx + 3] < jx || (Px[Xx] = Fx, Zx[4 * Xx] = Ex.pixels[gx] * tx, Zx[4 * Xx + 1] = Ex.pixels[gx + 1] * tx, Zx[4 * Xx + 2] = Ex.pixels[gx + 2] * tx, Zx[4 * Xx + 3] = 255)
+      }(gp, Zp), lp = new Float32Array(Tp.length);
+      for (let zp = 0; zp < Tp.length; zp += 3) lp[zp] = Ip.left + Tp[zp] * Ip.width, lp[zp + 1] = Ip.top + Tp[zp + 1] * Ip.height, lp[zp + 2] = Tp[zp + 2];
+      const jp = new Float32Array(gp * gp).fill(-1 / 0),
+        qp = new Uint8ClampedArray(gp * gp * 4),
+        Cp = 255 * pp.alphaCutoff;
+      for (let zp = 0; zp < ap.length; zp += 3) {
+        const [pp, Zp, Tp] = [ap[zp], ap[zp + 1], ap[zp + 2]], [Op, Ip, bp] = [3 * pp, 3 * Zp, 3 * Tp], [ip, Up, rp, dp, Vp, vp] = [lp[Op], lp[Op + 1], lp[Ip], lp[Ip + 1], lp[bp], lp[bp + 1]], Sp = (rp - ip) * (vp - Up) - (Vp - ip) * (dp - Up);
+        if (Math.abs(Sp) < 1e-9) continue;
+        const Rp = Bp[zp / 3],
+          [Fp, Ap, yp, sp, Jp, Lp] = [Dp[2 * pp], Dp[2 * pp + 1], Dp[2 * Zp], Dp[2 * Zp + 1], Dp[2 * Tp], Dp[2 * Tp + 1]],
+          kp = Math.max(0, Math.floor(Math.min(ip, rp, Vp))),
+          Mp = Math.min(gp - 1, Math.ceil(Math.max(ip, rp, Vp))),
+          np = Math.max(0, Math.floor(Math.min(Up, dp, vp))),
+          Xp = Math.min(gp - 1, Math.ceil(Math.max(Up, dp, vp)));
+        for (let zp = np; zp <= Xp; zp++)
+          for (let pp = kp; pp <= Mp; pp++) {
+            const [Zp, Tp] = [pp + .5, zp + .5], Dp = ((Zp - ip) * (vp - Up) - (Vp - ip) * (Tp - Up)) / Sp, ap = ((rp - ip) * (Tp - Up) - (Zp - ip) * (dp - Up)) / Sp, Bp = 1 - Dp - ap;
+            if (Bp < 0 || Dp < 0 || ap < 0) continue;
+            const kp = Bp * lp[Op + 2] + Dp * lp[Ip + 2] + ap * lp[bp + 2],
+              Mp = zp * gp + pp;
+            if (kp <= jp[Mp]) continue;
+            const np = Math.max(0, Math.min(op.width - 1, Math.floor((Bp * Fp + Dp * yp + ap * Jp) * op.width))),
+              Xp = 4 * (Math.max(0, Math.min(op.height - 1, Math.floor((Bp * Ap + Dp * sp + ap * Lp) * op.height))) * op.width + np);
+            op.pixels[Xp + 3] < Cp || (jp[Mp] = kp, qp[4 * Mp] = op.pixels[Xp] * Rp, qp[4 * Mp + 1] = op.pixels[Xp + 1] * Rp, qp[4 * Mp + 2] = op.pixels[Xp + 2] * Rp, qp[4 * Mp + 3] = 255)
           }
       }
-      return hx(Zx, Hx, Kx), Zx
+      return bp(qp, gp, Zp), qp
     }
-    let Tx = NaN,
-      px = new Int32Array(0);
+    let Ip = NaN,
+      lp = new Int32Array(0);
 
-    function hx(xx, Ex, Hx) {
-      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ex => 0 !== xx[4 * Ex + 3];
-      const rx = new Uint8Array(Ex * Ex);
-      for (let ox = 0; ox < Ex * Ex; ox++) rx[ox] = Kx(ox) ? 1 : 0;
-      const vx = (xx, Hx) => xx >= 0 && Hx >= 0 && xx < Ex && Hx < Ex && 0 === rx[Hx * Ex + xx],
-        Bx = new Float32Array(Ex * Ex).fill(1 / 0),
-        fx = function(xx) {
-          if (xx !== Tx) {
-            const Ex = Math.ceil(xx + 1),
-              Hx = [];
-            for (let Kx = -Ex; Kx <= Ex; Kx++)
-              for (let rx = -Ex; rx <= Ex; rx++) {
-                const Ex = rx * rx + Kx * Kx;
-                Ex > 0 && Ex < (xx + 1) ** 2 && Hx.push(rx, Kx, Ex)
+    function bp(pp, op, gp) {
+      let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : op => 0 !== pp[4 * op + 3];
+      const Tp = new Uint8Array(op * op);
+      for (let Dp = 0; Dp < op * op; Dp++) Tp[Dp] = Zp(Dp) ? 1 : 0;
+      const zp = (pp, gp) => pp >= 0 && gp >= 0 && pp < op && gp < op && 0 === Tp[gp * op + pp],
+        Op = new Float32Array(op * op).fill(1 / 0),
+        ap = function(pp) {
+          if (pp !== Ip) {
+            const op = Math.ceil(pp + 1),
+              gp = [];
+            for (let Zp = -op; Zp <= op; Zp++)
+              for (let Tp = -op; Tp <= op; Tp++) {
+                const op = Tp * Tp + Zp * Zp;
+                op > 0 && op < (pp + 1) ** 2 && gp.push(Tp, Zp, op)
               }
-            Tx = xx, px = Int32Array.from(Hx)
+            Ip = pp, lp = Int32Array.from(gp)
           }
-          return px
-        }(Hx);
-      for (let ox = 0; ox < Ex; ox++)
-        for (let xx = 0; xx < Ex; xx++) {
-          if (1 === rx[ox * Ex + xx] && (vx(xx - 1, ox) || vx(xx + 1, ox) || vx(xx, ox - 1) || vx(xx, ox + 1)))
-            for (let Hx = 0; Hx < fx.length; Hx += 3) {
-              const Kx = xx + fx[Hx],
-                rx = ox + fx[Hx + 1];
-              if (Kx >= 0 && rx >= 0 && Kx < Ex && rx < Ex) {
-                const xx = rx * Ex + Kx;
-                Bx[xx] = Math.min(Bx[xx], fx[Hx + 2])
+          return lp
+        }(gp);
+      for (let Dp = 0; Dp < op; Dp++)
+        for (let pp = 0; pp < op; pp++) {
+          if (1 === Tp[Dp * op + pp] && (zp(pp - 1, Dp) || zp(pp + 1, Dp) || zp(pp, Dp - 1) || zp(pp, Dp + 1)))
+            for (let gp = 0; gp < ap.length; gp += 3) {
+              const Zp = pp + ap[gp],
+                Tp = Dp + ap[gp + 1];
+              if (Zp >= 0 && Tp >= 0 && Zp < op && Tp < op) {
+                const pp = Tp * op + Zp;
+                Op[pp] = Math.min(Op[pp], ap[gp + 2])
               }
             }
         }
-      for (let cx = 0; cx < Ex * Ex; cx++) 1 !== rx[cx] && Bx[cx] !== 1 / 0 && (xx.set(ox, 4 * cx), xx[4 * cx + 3] = Math.round(255 * Math.min(1, Hx + 1 - Math.sqrt(Bx[cx]))))
+      for (let Bp = 0; Bp < op * op; Bp++) 1 !== Tp[Bp] && Op[Bp] !== 1 / 0 && (pp.set(Dp, 4 * Bp), pp[4 * Bp + 3] = Math.round(255 * Math.min(1, gp + 1 - Math.sqrt(Op[Bp]))))
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

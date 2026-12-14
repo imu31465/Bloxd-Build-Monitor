@@ -1,193 +1,194 @@
 export const id = 45;
 export const ids = [45];
 export const modules = {
-  37297: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx,
-      h: () => hx,
-      i: () => Tx,
-      j: () => ox,
-      m: () => px,
-      q: () => Bx
+  37774: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => ap,
+      g: () => bp,
+      i: () => Ip,
+      k: () => Dp,
+      l: () => lp,
+      n: () => Op
     });
-    var Kx = Hx(2185);
-    let rx = !1;
-    const vx = [];
+    var Zp = gp(2348);
+    let Tp = !1;
+    const zp = [];
 
-    function Bx(xx) {
-      if (xx !== rx) {
-        rx = xx;
-        for (const xx of vx) xx()
+    function Op(pp) {
+      if (pp !== Tp) {
+        Tp = pp;
+        for (const pp of zp) pp()
       }
     }
 
-    function ox(xx) {
-      vx.push(xx)
+    function Dp(pp) {
+      zp.push(pp)
     }
 
-    function fx() {
-      return rx
+    function ap() {
+      return Tp
     }
-    const cx = [];
+    const Bp = [];
 
-    function Tx() {
-      for (const xx of cx) xx()
-    }
-
-    function px(xx) {
-      cx.push(xx)
+    function Ip() {
+      for (const pp of Bp) pp()
     }
 
-    function hx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return rx || (0, Kx.isTextEntry)(xx)
+    function lp(pp) {
+      Bp.push(pp)
+    }
+
+    function bp() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Tp || (0, Zp.isTextEntry)(pp)
     }
   },
-  11533: (xx, Ex, Hx) => {
-    function Kx(xx, Ex) {
-      return 0 === xx.length ? 0 : xx[Math.min(xx.length - 1, Math.floor(Ex * xx.length))]
+  11797: (pp, op, gp) => {
+    function Zp(pp, op) {
+      return 0 === pp.length ? 0 : pp[Math.min(pp.length - 1, Math.floor(op * pp.length))]
     }
 
-    function rx(xx) {
-      return xx.toFixed(1)
+    function Tp(pp) {
+      return pp.toFixed(1)
     }
-    Hx.d(Ex, {
-      c: () => rx,
-      f: () => Kx
+    gp.d(op, {
+      d: () => Tp,
+      e: () => Zp
     })
   },
-  37272: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      FIRST_SUMMARIES_FOR_MS: () => Ox,
-      FIRST_SUMMARY_MS: () => Lx,
-      FrameDebugLog: () => HE,
-      OUTLIER_BURST: () => ix,
-      OUTLIER_MS: () => Wx,
-      OUTLIER_REFILL_MS: () => zx,
-      SUMMARY_MS: () => mx,
-      startFrameDebug: () => rE
+  37764: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      FIRST_SUMMARIES_FOR_MS: () => tp,
+      FIRST_SUMMARY_MS: () => hp,
+      FrameDebugLog: () => To,
+      OUTLIER_BURST: () => fp,
+      OUTLIER_MS: () => ep,
+      OUTLIER_REFILL_MS: () => Kp,
+      SUMMARY_MS: () => Ep,
+      startFrameDebug: () => Oo
     });
-    var Kx = Hx(7158),
-      rx = Hx(7146),
-      vx = Hx(11533),
-      Bx = Hx(452),
-      ox = Hx(25),
-      fx = Hx(2888),
-      cx = Hx(1569),
-      Tx = Hx(30),
-      px = Hx(37281);
-    const hx = 9e4;
+    var Zp = gp(7419),
+      Tp = gp(7411),
+      zp = gp(11797),
+      Op = gp(1735),
+      Dp = gp(7298),
+      ap = gp(1415),
+      Bp = gp(1401),
+      Ip = gp(1746),
+      lp = gp(20),
+      bp = gp(37769);
+    const jp = 9e4;
 
-    function Px(xx) {
+    function qp(pp) {
       requestAnimationFrame((() => {
-        setTimeout(xx, 0)
+        setTimeout(pp, 0)
       }))
     }
 
-    function Zx(xx) {
-      return performance.getEntriesByName(xx, "mark").map((xx => xx.startTime))
+    function Cp(pp) {
+      return performance.getEntriesByName(pp, "mark").map((pp => pp.startTime))
     }
 
-    function jx(xx) {
-      return function(xx) {
-        if (xx.length <= 70) return xx;
-        const Ex = Math.floor(33.5);
-        return `${xx.slice(0,Ex)}...${xx.slice(xx.length-(67-Ex))}`
-      }(xx.replace(/^https?:\/\//, ""))
+    function ip(pp) {
+      return function(pp) {
+        if (pp.length <= 70) return pp;
+        const op = Math.floor(33.5);
+        return `${pp.slice(0,op)}...${pp.slice(pp.length-(67-op))}`
+      }(pp.replace(/^https?:\/\//, ""))
     }
 
-    function Yx(xx) {
+    function Up(pp) {
       return {
-        source: (0, cx.v)(xx.sourceURL, 1 / 0),
-        invoker: (0, cx.l)(xx.invoker, xx.invokerType, 1 / 0)
+        source: (0, Ip.q)(pp.sourceURL, 1 / 0),
+        invoker: (0, Ip.k)(pp.invoker, pp.invokerType, 1 / 0)
       }
     }
 
-    function Sx(xx) {
+    function rp(pp) {
       const {
-        source: Ex,
-        invoker: Hx
-      } = Yx(xx), Kx = [xx.invokerType || "-"];
-      Hx !== Ex && Kx.push(jx(Hx)), Kx.push(`src ${""===Ex?"-":jx(Ex)}`), xx.sourceCharPosition >= 0 && Kx.push(`@${xx.sourceCharPosition}`);
-      const rx = (0, cx.j)(xx.sourceFunctionName).slice(0, 70);
-      return "" !== rx && Kx.push(`fn ${rx}`), Kx.join(" ")
+        source: op,
+        invoker: gp
+      } = Up(pp), Zp = [pp.invokerType || "-"];
+      gp !== op && Zp.push(ip(gp)), Zp.push(`src ${""===op?"-":ip(op)}`), pp.sourceCharPosition >= 0 && Zp.push(`@${pp.sourceCharPosition}`);
+      const Tp = (0, Ip.h)(pp.sourceFunctionName).slice(0, 70);
+      return "" !== Tp && Zp.push(`fn ${Tp}`), Zp.join(" ")
     }
 
-    function dx(xx) {
+    function dp(pp) {
       const {
-        source: Ex,
-        invoker: Hx
-      } = Yx(xx);
-      return [xx.invokerType, Hx, Ex, xx.sourceFunctionName, xx.sourceCharPosition].join("\n")
+        source: op,
+        invoker: gp
+      } = Up(pp);
+      return [pp.invokerType, gp, op, pp.sourceFunctionName, pp.sourceCharPosition].join("\n")
     }
 
-    function Gx(xx, Ex) {
-      const Hx = Ex.startTime + Ex.duration;
-      return Hx > xx.joinMs && Hx <= xx.untilMs && (null === xx.endedAtMs || Ex.startTime <= xx.endedAtMs)
+    function Vp(pp, op) {
+      const gp = op.startTime + op.duration;
+      return gp > pp.joinMs && gp <= pp.untilMs && (null === pp.endedAtMs || op.startTime <= pp.endedAtMs)
     }
-    class ux {
-      constructor(xx) {
-        var Ex, Hx;
-        this.deps = xx, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
-          const xx = this.window;
-          if (null === xx) return;
-          xx.endedAtMs = performance.now();
-          const Ex = () => {
-            this.window === xx && this.close()
+    class vp {
+      constructor(pp) {
+        var op, gp;
+        this.deps = pp, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
+          const pp = this.window;
+          if (null === pp) return;
+          pp.endedAtMs = performance.now();
+          const op = () => {
+            this.window === pp && this.close()
           };
-          xx.timer = setTimeout(Ex, 15e3), this.afterNextFrame(Ex)
-        }, this.marks = null !== (Ex = xx.marks) && void 0 !== Ex ? Ex : Zx, this.afterNextFrame = null !== (Hx = xx.afterNextFrame) && void 0 !== Hx ? Hx : Px
+          pp.timer = setTimeout(op, 15e3), this.afterNextFrame(op)
+        }, this.marks = null !== (op = pp.marks) && void 0 !== op ? op : Cp, this.afterNextFrame = null !== (gp = pp.afterNextFrame) && void 0 !== gp ? gp : qp
       }
-      onEntry(xx) {
-        const Ex = xx.startTime + xx.duration,
-          Hx = this.window,
-          Kx = this.cutWindow,
-          rx = this.loggedWindow;
-        if (null !== Kx && Gx(Kx, xx) ? this.addToWindow(Kx, xx) : null !== Hx && Gx(Hx, xx) ? this.addToWindow(Hx, xx) : null !== rx && Gx(rx, xx) && rx.lateFrames < 3 && (rx.lateFrames++, this.logLateFrame(rx, xx)), Math.max(xx.blockingDuration, (0, cx.r)(xx)) < 1e3) return;
-        const vx = this.marks(px.g)[0];
-        void 0 === vx || Ex <= vx || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(xx)))
+      onEntry(pp) {
+        const op = pp.startTime + pp.duration,
+          gp = this.window,
+          Zp = this.cutWindow,
+          Tp = this.loggedWindow;
+        if (null !== Zp && Vp(Zp, pp) ? this.addToWindow(Zp, pp) : null !== gp && Vp(gp, pp) ? this.addToWindow(gp, pp) : null !== Tp && Vp(Tp, pp) && Tp.lateFrames < 3 && (Tp.lateFrames++, this.logLateFrame(Tp, pp)), Math.max(pp.blockingDuration, (0, Ip.m)(pp)) < 1e3) return;
+        const zp = this.marks(bp.d)[0];
+        void 0 === zp || op <= zp || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(pp)))
       }
       get dropped() {
         return this.droppedFrames
       }
-      joined(xx) {
-        var Ex;
-        const Hx = null !== (Ex = this.marks(px.g).at(-1)) && void 0 !== Ex ? Ex : xx;
-        if (Hx === this.lastOpenedJoinMs) return;
-        const Kx = this.window;
-        this.open(Hx, xx, !1), null !== Kx && (clearTimeout(Kx.timer), Kx.untilMs = Hx, this.cutWindow = Kx, this.deps.drain(), this.cutWindow = null, this.logWindow(Kx, "cut by join"))
+      joined(pp) {
+        var op;
+        const gp = null !== (op = this.marks(bp.d).at(-1)) && void 0 !== op ? op : pp;
+        if (gp === this.lastOpenedJoinMs) return;
+        const Zp = this.window;
+        this.open(gp, pp, !1), null !== Zp && (clearTimeout(Zp.timer), Zp.untilMs = gp, this.cutWindow = Zp, this.deps.drain(), this.cutWindow = null, this.logWindow(Zp, "cut by join"))
       }
-      playable(xx) {
-        const Ex = this.window;
-        if (null === Ex || null !== Ex.firstView || null !== Ex.endedAtMs) return;
-        const Hx = this.marks(px.c).at(-1);
-        this.setFirstView(Ex, void 0 !== Hx && Hx > Ex.joinMs ? {
-          atMs: Hx,
+      playable(pp) {
+        const op = this.window;
+        if (null === op || null !== op.firstView || null !== op.endedAtMs) return;
+        const gp = this.marks(bp.b).at(-1);
+        this.setFirstView(op, void 0 !== gp && gp > op.joinMs ? {
+          atMs: gp,
           anchor: "mark"
         } : {
-          atMs: xx,
+          atMs: pp,
           anchor: "playable event"
-        }, xx)
+        }, pp)
       }
-      lateStart(xx) {
-        const Ex = this.marks(px.g).at(-1);
-        if (void 0 === Ex || Ex === this.lastOpenedJoinMs || xx - Ex >= hx) return;
-        const Hx = this.open(Ex, xx, !0),
-          Kx = this.marks(px.c).at(-1);
-        void 0 !== Kx && Kx > Ex && this.setFirstView(Hx, {
-          atMs: Kx,
+      lateStart(pp) {
+        const op = this.marks(bp.d).at(-1);
+        if (void 0 === op || op === this.lastOpenedJoinMs || pp - op >= jp) return;
+        const gp = this.open(op, pp, !0),
+          Zp = this.marks(bp.b).at(-1);
+        void 0 !== Zp && Zp > op && this.setFirstView(gp, {
+          atMs: Zp,
           anchor: "mark"
-        }, xx)
+        }, pp)
       }
       hide() {
-        const xx = this.window;
-        null === xx || xx.hiddenLogged || (xx.hiddenLogged = !0, this.deps.drain(), this.logWindow(xx, "so far, tab hidden"))
+        const pp = this.window;
+        null === pp || pp.hiddenLogged || (pp.hiddenLogged = !0, this.deps.drain(), this.logWindow(pp, "so far, tab hidden"))
       }
-      open(xx, Ex, Hx) {
-        this.lastOpenedJoinMs = xx;
-        const Kx = {
-          joinMs: xx,
-          lateStart: Hx,
+      open(pp, op, gp) {
+        this.lastOpenedJoinMs = pp;
+        const Zp = {
+          joinMs: pp,
+          lateStart: gp,
           firstView: null,
           frames: 0,
           durationMs: 0,
@@ -195,177 +196,177 @@ export const modules = {
           scriptMs: 0,
           keys: new Map,
           otherMs: 0,
-          timer: setTimeout(this.timedOut, Math.max(0, xx + hx - Ex)),
+          timer: setTimeout(this.timedOut, Math.max(0, pp + jp - op)),
           hiddenLogged: !1,
           endedAtMs: null,
           untilMs: 1 / 0,
           lateFrames: 0
         };
-        return this.window = Kx, Kx
+        return this.window = Zp, Zp
       }
-      setFirstView(xx, Ex, Hx) {
-        xx.firstView = Ex, clearTimeout(xx.timer);
-        const Kx = Math.min(Ex.atMs + 2e4, xx.joinMs + hx);
-        xx.timer = setTimeout(this.timedOut, Math.max(0, Kx - Hx))
+      setFirstView(pp, op, gp) {
+        pp.firstView = op, clearTimeout(pp.timer);
+        const Zp = Math.min(op.atMs + 2e4, pp.joinMs + jp);
+        pp.timer = setTimeout(this.timedOut, Math.max(0, Zp - gp))
       }
-      addToWindow(xx, Ex) {
-        xx.frames++, xx.durationMs += Ex.duration, xx.blockingMs += Ex.blockingDuration, xx.scriptMs += (0, cx.r)(Ex);
-        for (const Hx of Ex.scripts) {
-          const Ex = dx(Hx),
-            Kx = xx.keys.get(Ex);
-          void 0 !== Kx ? (Kx.ms += Hx.duration, Kx.count++) : xx.keys.size < 64 ? xx.keys.set(Ex, {
-            ms: Hx.duration,
+      addToWindow(pp, op) {
+        pp.frames++, pp.durationMs += op.duration, pp.blockingMs += op.blockingDuration, pp.scriptMs += (0, Ip.m)(op);
+        for (const gp of op.scripts) {
+          const op = dp(gp),
+            Zp = pp.keys.get(op);
+          void 0 !== Zp ? (Zp.ms += gp.duration, Zp.count++) : pp.keys.size < 64 ? pp.keys.set(op, {
+            ms: gp.duration,
             count: 1,
-            names: Sx(Hx)
-          }) : xx.otherMs += Hx.duration
+            names: rp(gp)
+          }) : pp.otherMs += gp.duration
         }
       }
       close() {
         this.deps.drain();
-        const xx = this.window;
-        null !== xx && (this.window = null, clearTimeout(xx.timer), this.logWindow(xx, null), this.loggedWindow = xx)
+        const pp = this.window;
+        null !== pp && (this.window = null, clearTimeout(pp.timer), this.logWindow(pp, null), this.loggedWindow = pp)
       }
-      logLateFrame(xx, Ex) {
-        this.deps.log(`join late frame (window from ${Math.round(xx.joinMs)} ms): ${Math.round(Ex.duration)} ms at ${Math.round(Ex.startTime)} ms, blocking ${Math.round(Ex.blockingDuration)}, script ${Math.round((0,cx.r)(Ex))}`);
-        const Hx = [...Ex.scripts].sort(((xx, Ex) => Ex.duration - xx.duration))[0];
-        void 0 !== Hx && this.deps.log(`join late s1 ${Math.round(Hx.duration)} ms ${Sx(Hx)}`)
+      logLateFrame(pp, op) {
+        this.deps.log(`join late frame (window from ${Math.round(pp.joinMs)} ms): ${Math.round(op.duration)} ms at ${Math.round(op.startTime)} ms, blocking ${Math.round(op.blockingDuration)}, script ${Math.round((0,Ip.m)(op))}`);
+        const gp = [...op.scripts].sort(((pp, op) => op.duration - pp.duration))[0];
+        void 0 !== gp && this.deps.log(`join late s1 ${Math.round(gp.duration)} ms ${rp(gp)}`)
       }
-      logWindow(xx, Ex) {
-        var Hx;
-        const Kx = null !== (Hx = xx.endedAtMs) && void 0 !== Hx ? Hx : performance.now(),
-          rx = [null === xx.firstView ? "no first view yet" : `first view +${((xx.firstView.atMs-xx.joinMs)/1e3).toFixed(1)} s (${xx.firstView.anchor})`, `window ${((Kx-xx.joinMs)/1e3).toFixed(1)} s`, `${xx.frames} frames ${Math.round(xx.durationMs)} ms, blocking ${Math.round(xx.blockingMs)}, script ${Math.round(xx.scriptMs)}`, `keys ${xx.keys.size} (other ${Math.round(xx.otherMs)} ms)`];
-        null !== Ex && rx.push(Ex), this.deps.log(`join loafs${xx.lateStart?" (late start)":""}: ${rx.join(", ")}`);
-        [...xx.keys.values()].sort(((xx, Ex) => Ex.ms - xx.ms)).slice(0, 5).forEach(((xx, Ex) => {
-          this.deps.log(`join s${Ex+1} ${Math.round(xx.ms)} ms x${xx.count} ${xx.names}`)
+      logWindow(pp, op) {
+        var gp;
+        const Zp = null !== (gp = pp.endedAtMs) && void 0 !== gp ? gp : performance.now(),
+          Tp = [null === pp.firstView ? "no first view yet" : `first view +${((pp.firstView.atMs-pp.joinMs)/1e3).toFixed(1)} s (${pp.firstView.anchor})`, `window ${((Zp-pp.joinMs)/1e3).toFixed(1)} s`, `${pp.frames} frames ${Math.round(pp.durationMs)} ms, blocking ${Math.round(pp.blockingMs)}, script ${Math.round(pp.scriptMs)}`, `keys ${pp.keys.size} (other ${Math.round(pp.otherMs)} ms)`];
+        null !== op && Tp.push(op), this.deps.log(`join loafs${pp.lateStart?" (late start)":""}: ${Tp.join(", ")}`);
+        [...pp.keys.values()].sort(((pp, op) => op.ms - pp.ms)).slice(0, 5).forEach(((pp, op) => {
+          this.deps.log(`join s${op+1} ${Math.round(pp.ms)} ms x${pp.count} ${pp.names}`)
         }))
       }
-      logLongFrame(xx) {
-        const Ex = xx.startTime + xx.duration,
-          Hx = xx.renderStart > 0 ? Ex - xx.renderStart : 0,
-          Kx = xx.styleAndLayoutStart > 0 ? Ex - xx.styleAndLayoutStart : 0;
-        this.deps.log(`loaf ${Math.round(xx.duration)} ms at ${Math.round(xx.startTime)} ms: blocking ${Math.round(xx.blockingDuration)}, script ${Math.round((0,cx.r)(xx))}, render ${Math.round(Hx)}, style/layout ${Math.round(Kx)}, ${xx.scripts.length} scripts, menus ${this.deps.openMenus()}`);
-        [...xx.scripts].sort(((xx, Ex) => Ex.duration - xx.duration)).slice(0, 3).forEach(((xx, Ex) => {
-          this.deps.log(`loaf s${Ex+1} ${Math.round(xx.duration)} ms forced ${Math.round(xx.forcedStyleAndLayoutDuration)} ${Sx(xx)}`)
+      logLongFrame(pp) {
+        const op = pp.startTime + pp.duration,
+          gp = pp.renderStart > 0 ? op - pp.renderStart : 0,
+          Zp = pp.styleAndLayoutStart > 0 ? op - pp.styleAndLayoutStart : 0;
+        this.deps.log(`loaf ${Math.round(pp.duration)} ms at ${Math.round(pp.startTime)} ms: blocking ${Math.round(pp.blockingDuration)}, script ${Math.round((0,Ip.m)(pp))}, render ${Math.round(gp)}, style/layout ${Math.round(Zp)}, ${pp.scripts.length} scripts, menus ${this.deps.openMenus()}`);
+        [...pp.scripts].sort(((pp, op) => op.duration - pp.duration)).slice(0, 3).forEach(((pp, op) => {
+          this.deps.log(`loaf s${op+1} ${Math.round(pp.duration)} ms forced ${Math.round(pp.forcedStyleAndLayoutDuration)} ${rp(pp)}`)
         }))
       }
     }
-    var ax = Hx(1612);
-    class Rx {
+    var Sp = gp(1749);
+    class Rp {
       constructor() {
-        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = xx => {
-          var Ex;
-          const Hx = xx;
-          this.add(Hx.startTime, Hx.duration, Hx.blockingDuration, (0, cx.r)(Hx)), null === (Ex = this.listener) || void 0 === Ex || Ex.call(this, Hx)
-        }, this.onLongTask = xx => {
-          this.add(xx.startTime, xx.duration, 0, 0)
-        }, this.loafObserver = (0, ax.b)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, ax.b)("longtask", this.onLongTask) ? "longtask" : null
+        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = pp => {
+          var op;
+          const gp = pp;
+          this.add(gp.startTime, gp.duration, gp.blockingDuration, (0, Ip.m)(gp)), null === (op = this.listener) || void 0 === op || op.call(this, gp)
+        }, this.onLongTask = pp => {
+          this.add(pp.startTime, pp.duration, 0, 0)
+        }, this.loafObserver = (0, Sp.e)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, Sp.e)("longtask", this.onLongTask) ? "longtask" : null
       }
-      listen(xx) {
-        this.listener = xx
+      listen(pp) {
+        this.listener = pp
       }
       drain() {
-        var xx;
-        null === (xx = this.loafObserver) || void 0 === xx || xx.takeRecords().forEach(this.onLongFrame)
+        var pp;
+        null === (pp = this.loafObserver) || void 0 === pp || pp.takeRecords().forEach(this.onLongFrame)
       }
-      add(xx, Ex, Hx, Kx) {
-        this.entries.set([xx, Ex, Hx, Kx], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
+      add(pp, op, gp, Zp) {
+        this.entries.set([pp, op, gp, Zp], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
       }
-      describe(xx, Ex) {
+      describe(pp, op) {
         if (null === this.kind) return "long tasks n/a";
-        let Hx = 0,
-          Kx = 0,
-          rx = 0,
-          vx = 0;
-        for (let ox = 0; ox < this.size; ox++) {
-          const Bx = 4 * ox,
-            fx = this.entries[Bx] + this.entries[Bx + 1];
-          fx > xx && fx <= Ex + 2 && (Hx++, Kx += this.entries[Bx + 1], rx += this.entries[Bx + 2], vx += this.entries[Bx + 3])
+        let gp = 0,
+          Zp = 0,
+          Tp = 0,
+          zp = 0;
+        for (let Dp = 0; Dp < this.size; Dp++) {
+          const Op = 4 * Dp,
+            ap = this.entries[Op] + this.entries[Op + 1];
+          ap > pp && ap <= op + 2 && (gp++, Zp += this.entries[Op + 1], Tp += this.entries[Op + 2], zp += this.entries[Op + 3])
         }
-        const Bx = "loaf" === this.kind && Hx > 0 ? ` (blocking ${rx.toFixed(0)}, script ${vx.toFixed(0)})` : "";
-        return `${Hx} ${this.kind} ${Kx.toFixed(0)} ms${Bx}`
+        const Op = "loaf" === this.kind && gp > 0 ? ` (blocking ${Tp.toFixed(0)}, script ${zp.toFixed(0)})` : "";
+        return `${gp} ${this.kind} ${Zp.toFixed(0)} ms${Op}`
       }
     }
-    var tx = Hx(37288);
-    const Ax = 1e4;
+    var Fp = gp(37772);
+    const Ap = 1e4;
 
-    function bx(xx) {
-      return Math.round(xx).toString()
+    function yp(pp) {
+      return Math.round(pp).toString()
     }
 
-    function Qx(xx, Ex) {
-      return xx < 0 ? "not yet" : xx < Ex ? "before the join" : `+${((xx-Ex)/1e3).toFixed(1)} s`
+    function sp(pp, op) {
+      return pp < 0 ? "not yet" : pp < op ? "before the join" : `+${((pp-op)/1e3).toFixed(1)} s`
     }
-    let nx = !1,
-      wx = null;
+    let Jp = !1,
+      Lp = null;
 
-    function Dx(xx, Ex, Hx) {
-      (0, fx.m)("frame", function(xx, Ex, Hx, Kx, rx) {
-        const vx = Hx.textureMs - Ex.textureMs,
-          Bx = Hx.rasterMs - Ex.rasterMs,
-          ox = Hx.encodeMs - Ex.encodeMs,
-          fx = Hx.modelMs - Ex.modelMs,
-          cx = Hx.pageDraws - Ex.pageDraws,
-          Tx = Hx.modelPageDraws - Ex.modelPageDraws;
-        return `icons ${xx} (${Qx(rx,Kx)}): page ${cx+Tx} drawn (models ${Tx}), ${bx(vx+Bx+ox+fx)} ms main thread (textures ${bx(vx)}, raster ${bx(Bx)}, encode ${bx(ox)}, models ${bx(fx)}), longest piece ${bx(Hx.maxMs)} ms; worker ${Hx.workerDraws-Ex.workerDraws} drawn, asked ${Qx(Hx.workerAskedMs,Kx)}, started ${Qx(Hx.workerStartedMs,Kx)}`
-      }(xx, Ex, (0, tx.d)(), Hx, performance.now()))
+    function kp(pp, op, gp) {
+      (0, Op.l)("frame", function(pp, op, gp, Zp, Tp) {
+        const zp = gp.textureMs - op.textureMs,
+          Op = gp.rasterMs - op.rasterMs,
+          Dp = gp.encodeMs - op.encodeMs,
+          ap = gp.modelMs - op.modelMs,
+          Bp = gp.pageDraws - op.pageDraws,
+          Ip = gp.modelPageDraws - op.modelPageDraws;
+        return `icons ${pp} (${sp(Tp,Zp)}): page ${Bp+Ip} drawn (models ${Ip}), ${yp(zp+Op+Dp+ap)} ms main thread (textures ${yp(zp)}, raster ${yp(Op)}, encode ${yp(Dp)}, models ${yp(ap)}), longest piece ${yp(gp.maxMs)} ms; worker ${gp.workerDraws-op.workerDraws} drawn, asked ${sp(gp.workerAskedMs,Zp)}, started ${sp(gp.workerStartedMs,Zp)}`
+      }(pp, op, (0, Fp.d)(), gp, performance.now()))
     }
-    var Fx = Hx(11524),
-      Xx = Hx(37297);
-    const qx = 250,
-      gx = 40,
-      Vx = 240,
-      Ix = "ChatInput";
-    let lx = !1;
+    var Mp = gp(11783),
+      np = gp(37774);
+    const Xp = 250,
+      mp = 40,
+      Wp = 240,
+      cp = "ChatInput";
+    let Gp = !1;
 
-    function yx(xx) {
-      let Ex = 0;
-      return Hx => {
-        Ex >= xx || (Ex++, (0, fx.m)("frame", `${Hx}${Ex===xx?" (last of these lines)":""}`))
+    function wp(pp) {
+      let op = 0;
+      return gp => {
+        op >= pp || (op++, (0, Op.l)("frame", `${gp}${op===pp?" (last of these lines)":""}`))
       }
     }
 
-    function Ux() {
-      if (lx) return;
-      lx = !0;
-      const xx = yx(gx),
-        Ex = yx(gx),
-        Hx = yx(Vx);
-      let Kx = 0,
-        rx = !1,
-        Bx = 0,
-        ox = 0,
-        fx = 0,
-        cx = 0,
-        Tx = null;
+    function Pp() {
+      if (Gp) return;
+      Gp = !0;
+      const pp = wp(mp),
+        op = wp(mp),
+        gp = wp(Wp);
+      let Zp = 0,
+        Tp = !1,
+        Op = 0,
+        Dp = 0,
+        ap = 0,
+        Bp = 0,
+        Ip = null;
 
-      function px() {
-        null !== Tx && (clearTimeout(Tx), Tx = null), 0 !== fx && (Hx(`chat keys ${fx} in ${(0,vx.c)(performance.now()-cx)} ms from ${(0,vx.c)(cx)} ms`), fx = 0, ox++)
+      function lp() {
+        null !== Ip && (clearTimeout(Ip), Ip = null), 0 !== ap && (gp(`chat keys ${ap} in ${(0,zp.d)(performance.now()-Bp)} ms from ${(0,zp.d)(Bp)} ms`), ap = 0, Dp++)
       }
 
-      function hx() {
-        let Ex = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        Kx = performance.now(), rx = !1, Bx = 0, ox = 0, xx(`chat ${Ex?"already open":"opened"} at ${(0,vx.c)(Kx)} ms`)
-      }(0, Xx.j)((() => {
-        (0, Xx.e)() ? hx(): function() {
-          px();
-          const xx = performance.now();
-          Ex(`chat closed (${rx?"sent":"not sent"}) at ${(0,vx.c)(xx)} ms: open ${(0,vx.c)(xx-Kx)} ms, ${Bx} keys in ${ox} batches`)
+      function bp() {
+        let op = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        Zp = performance.now(), Tp = !1, Op = 0, Dp = 0, pp(`chat ${op?"already open":"opened"} at ${(0,zp.d)(Zp)} ms`)
+      }(0, np.k)((() => {
+        (0, np.d)() ? bp(): function() {
+          lp();
+          const pp = performance.now();
+          op(`chat closed (${Tp?"sent":"not sent"}) at ${(0,zp.d)(pp)} ms: open ${(0,zp.d)(pp-Zp)} ms, ${Op} keys in ${Dp} batches`)
         }()
-      })), (0, Xx.m)((() => {
-        (0, Xx.e)() && (rx = !0)
-      })), document.addEventListener("input", (xx => {
-        (0, Xx.e)() && xx.target instanceof HTMLElement && xx.target.classList.contains(Ix) && (Bx++, 0 === fx && (cx = performance.now(), Tx = setTimeout(px, qx)), fx++)
+      })), (0, np.l)((() => {
+        (0, np.d)() && (Tp = !0)
+      })), document.addEventListener("input", (pp => {
+        (0, np.d)() && pp.target instanceof HTMLElement && pp.target.classList.contains(cp) && (Op++, 0 === ap && (Bp = performance.now(), Ip = setTimeout(lp, Xp)), ap++)
       }), {
         capture: !0,
         passive: !0
-      }), (0, Xx.e)() && hx(!0)
+      }), (0, np.d)() && bp(!0)
     }
-    var kx = Hx(37299);
+    var Hp = gp(37776);
 
-    function Mx(xx, Ex) {
-      return Ex < 0 || xx < Ex ? xx : xx - Ex
+    function Yp(pp, op) {
+      return op < 0 || pp < op ? pp : pp - op
     }
-    class Jx {
+    class xp {
       constructor() {
         this.source = null, this.now = {
           chunksReceived: -1,
@@ -385,15 +386,15 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = 0, this.hidden = new kx.e, this.hiddenBefore = {
+        }, this.lastMs = 0, this.hidden = new Hp.e, this.hiddenBefore = {
           changes: 0,
           hiddenMs: 0
         }
       }
-      setSource(xx) {
-        this.source = xx
+      setSource(pp) {
+        this.source = pp
       }
-      start(xx) {
+      start(pp) {
         this.before = {
           chunksReceived: -1,
           chunksCancelled: -1,
@@ -403,147 +404,148 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = xx
+        }, this.lastMs = pp
       }
-      take(xx) {
-        var Ex;
-        const Hx = [];
-        if (!0 === (null === (Ex = this.source) || void 0 === Ex ? void 0 : Ex.call(this, this.now)) && (Kx = this.now, rx = this.before, Kx.chunksReceived !== rx.chunksReceived || Kx.chunksCancelled !== rx.chunksCancelled || Kx.chunksStored !== rx.chunksStored || Kx.jobsSent !== rx.jobsSent || Kx.jobsDone !== rx.jobsDone || Kx.jobsInFlight !== rx.jobsInFlight || Kx.workersLive !== rx.workersLive || Kx.workersRetired !== rx.workersRetired)) {
-          Hx.push(function(xx, Ex) {
-            const Hx = [`chunks +${Mx(xx.chunksReceived,Ex.chunksReceived)} got`, `+${Mx(xx.chunksCancelled,Ex.chunksCancelled)} cancelled`];
-            xx.chunksStored >= 0 && Hx.push(`${xx.chunksStored} stored`);
-            const Kx = `jobs +${Mx(xx.jobsSent,Ex.jobsSent)} sent, +${Mx(xx.jobsDone,Ex.jobsDone)} done, ${xx.jobsInFlight} in flight`;
-            return `${Hx.join(", ")}; ${Kx}; workers ${xx.workersLive} live, ${xx.workersRetired} retired`
+      take(pp) {
+        var op;
+        const gp = [];
+        if (!0 === (null === (op = this.source) || void 0 === op ? void 0 : op.call(this, this.now)) && (Zp = this.now, Tp = this.before, Zp.chunksReceived !== Tp.chunksReceived || Zp.chunksCancelled !== Tp.chunksCancelled || Zp.chunksStored !== Tp.chunksStored || Zp.jobsSent !== Tp.jobsSent || Zp.jobsDone !== Tp.jobsDone || Zp.jobsInFlight !== Tp.jobsInFlight || Zp.workersLive !== Tp.workersLive || Zp.workersRetired !== Tp.workersRetired)) {
+          gp.push(function(pp, op) {
+            const gp = [`chunks +${Yp(pp.chunksReceived,op.chunksReceived)} got`, `+${Yp(pp.chunksCancelled,op.chunksCancelled)} cancelled`];
+            pp.chunksStored >= 0 && gp.push(`${pp.chunksStored} stored`);
+            const Zp = `jobs +${Yp(pp.jobsSent,op.jobsSent)} sent, +${Yp(pp.jobsDone,op.jobsDone)} done, ${pp.jobsInFlight} in flight`;
+            return `${gp.join(", ")}; ${Zp}; workers ${pp.workersLive} live, ${pp.workersRetired} retired`
           }(this.now, this.before));
-          const xx = this.before;
-          this.before = this.now, this.now = xx
+          const pp = this.before;
+          this.before = this.now, this.now = pp
         }
-        var Kx, rx;
-        const vx = this.hidden.totals(xx),
-          Bx = vx.changes - this.hiddenBefore.changes,
-          ox = vx.hiddenMs - this.hiddenBefore.hiddenMs;
-        if ((Bx > 0 || ox > 0) && (Hx.push((0, kx.h)({
-            changes: Bx,
-            hiddenMs: ox
-          })), this.hiddenBefore = vx), 0 === Hx.length) return null;
-        const fx = `load ${Math.round((xx-this.lastMs)/1e3)}s: ${Hx.join("; ")}`;
-        return this.lastMs = xx, fx
+        var Zp, Tp;
+        const zp = this.hidden.totals(pp),
+          Op = zp.changes - this.hiddenBefore.changes,
+          Dp = zp.hiddenMs - this.hiddenBefore.hiddenMs;
+        if ((Op > 0 || Dp > 0) && (gp.push((0, Hp.h)({
+            changes: Op,
+            hiddenMs: Dp
+          })), this.hiddenBefore = zp), 0 === gp.length) return null;
+        const ap = `load ${Math.round((pp-this.lastMs)/1e3)}s: ${gp.join("; ")}`;
+        return this.lastMs = pp, ap
       }
     }
-    class ex {
+    class Qp {
       constructor() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.run = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
       drawn() {
         this.run = 0
       }
-      add(xx, Ex, Hx) {
-        this.count++, "paced" === xx ? this.paced++ : "skipped" === xx && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = Ex, this.longestAhead = Hx)
+      add(pp, op, gp) {
+        this.count++, "paced" === pp ? this.paced++ : "skipped" === pp && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = op, this.longestAhead = gp)
       }
       describe() {
         if (0 === this.count) return "0 undrawn";
-        const xx = this.count - this.paced - this.skipped;
-        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${xx} other, longest ${this.longest} in ${(0,vx.c)(this.longestMs)} ms at ${this.longestAhead} ahead`
+        const pp = this.count - this.paced - this.skipped;
+        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${pp} other, longest ${this.longest} in ${(0,zp.d)(this.longestMs)} ms at ${this.longestAhead} ahead`
       }
       reset() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
     }
-    const mx = 2e4,
-      Lx = 5e3,
-      Ox = 6e4,
-      Wx = 250,
-      ix = 10,
-      zx = 6e4,
-      Nx = 8192;
+    const Ep = 2e4,
+      hp = 5e3,
+      tp = 6e4,
+      ep = 250,
+      fp = 10,
+      Kp = 6e4,
+      Np = 8192;
 
-    function Cx(xx) {
-      return xx.mainMs = 0, xx.renderMs = 0, xx.ticks = 0, xx.tickMs = 0, xx.rafs = 0, xx.pendingBefore = -1, xx.pendingMax = -1, xx.pendingAfter = -1, xx
+    function po(pp) {
+      return pp.mainMs = 0, pp.renderMs = 0, pp.ticks = 0, pp.tickMs = 0, pp.rafs = 0, pp.pendingBefore = -1, pp.pendingMax = -1, pp.pendingAfter = -1, pp
     }
 
-    function sx() {
-      return Cx({})
+    function oo() {
+      return po({})
     }
-    class xE {
+    class go {
       constructor() {
-        this.intervals = new Float64Array(Nx), this.totals = sx(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new ex, this.shown = 0, this.dropped = 0
+        this.intervals = new Float64Array(Np), this.totals = oo(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new Qp, this.shown = 0, this.dropped = 0
       }
       reset() {
-        Cx(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
+        po(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
       }
     }
 
-    function EE() {
-      const xx = ox.d.get("openEverythingMenuName");
-      return [null === xx ? null : Bx.l[xx].toLowerCase(), ox.d.get("openInGameMenuName")].filter((xx => null !== xx)).join("+") || "none"
+    function Zo() {
+      var pp, op;
+      const gp = Bp.b.stack();
+      return [null !== (pp = null === (op = (0, Dp.h)(gp)) || void 0 === op ? void 0 : op.toLowerCase()) && void 0 !== pp ? pp : null, (0, ap.r)(gp)].filter((pp => null !== pp)).join("+") || "none"
     }
-    class HE {
+    class To {
       constructor() {
-        this.longTasks = new Rx, this.loafScripts = function(xx, Ex) {
-          const Hx = new ux({
-            openMenus: Ex,
-            log: xx => {
-              (0, fx.m)("frame", xx)
+        this.longTasks = new Rp, this.loafScripts = function(pp, op) {
+          const gp = new vp({
+            openMenus: op,
+            log: pp => {
+              (0, Op.l)("frame", pp)
             },
             drain: () => {
-              xx.drain()
+              pp.drain()
             }
           });
-          return "loaf" !== xx.kind || (xx.listen((xx => {
-            Hx.onEntry(xx)
-          })), Tx.l.subscribe("gameJoined", (() => {
-            Hx.joined(performance.now())
-          })), Tx.l.subscribe("gamePlayable", (() => {
-            Hx.playable(performance.now())
-          })), (0, fx.A)((() => {
-            Hx.hide()
-          })), Hx.lateStart(performance.now())), Hx
-        }(this.longTasks, EE), this.summary = new xE, this.current = sx(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = ix, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new Jx, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
+          return "loaf" !== pp.kind || (pp.listen((pp => {
+            gp.onEntry(pp)
+          })), lp.e.subscribe("gameJoined", (() => {
+            gp.joined(performance.now())
+          })), lp.e.subscribe("gamePlayable", (() => {
+            gp.playable(performance.now())
+          })), (0, Op.u)((() => {
+            gp.hide()
+          })), gp.lateStart(performance.now())), gp
+        }(this.longTasks, Zo), this.summary = new go, this.current = oo(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = fp, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new xp, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
           this.restart(), this.loadLine.hidden.changed(performance.now())
         }, this.restart = () => {
           this.lastDrawnStartMs = -1
         }, this.animationFrame = () => {
           this.current.rafs++
-        }, this.wasmFrame = (xx, Ex, Hx, rx, vx, Bx) => {
-          this.ahead = xx.headerWord(Kx.I.Pacing) & Kx.fb.AheadMask, this.frame(Ex, Hx, rx, vx, xx.headerWord(Kx.I.RenderUs) / 1e3, xx.headerWord(Kx.I.TicksRun), Bx, xx.headerWord(Kx.I.RenderPending))
-        }, this.wasmPeekPaced = xx => {
-          const Ex = performance.now();
-          this.frame(Ex, Ex, "paced", xx, 0, 0, 0, this.lastPending)
-        }, this.jsFrame = (xx, Ex, Hx) => {
-          this.frame(xx, Ex, "drawn", Hx, Ex - xx, 0, 0, -1)
-        }, this.jsTick = xx => {
-          this.current.mainMs += xx, this.current.ticks++, this.current.tickMs += xx
+        }, this.wasmFrame = (pp, op, gp, Tp, zp, Op) => {
+          this.ahead = pp.headerWord(Zp.J.Pacing) & Zp.ab.AheadMask, this.frame(op, gp, Tp, zp, pp.headerWord(Zp.J.RenderUs) / 1e3, pp.headerWord(Zp.J.TicksRun), Op, pp.headerWord(Zp.J.RenderPending))
+        }, this.wasmPeekPaced = pp => {
+          const op = performance.now();
+          this.frame(op, op, "paced", pp, 0, 0, 0, this.lastPending)
+        }, this.jsFrame = (pp, op, gp) => {
+          this.frame(pp, op, "drawn", gp, op - pp, 0, 0, -1)
+        }, this.jsTick = pp => {
+          this.current.mainMs += pp, this.current.ticks++, this.current.tickMs += pp
         }, this.logOutliers = () => {
           this.outlierTimer = null;
-          const xx = performance.now();
-          let Ex = 0;
-          for (const Hx of this.waiting) {
-            if (Hx.dueMs > xx) {
-              this.waiting[Ex++] = Hx;
+          const pp = performance.now();
+          let op = 0;
+          for (const gp of this.waiting) {
+            if (gp.dueMs > pp) {
+              this.waiting[op++] = gp;
               continue
             }
-            const Kx = [`long frame ${(0,vx.c)(Hx.intervalMs)} ms ending at ${(0,vx.c)(Hx.endMs)} ms: main ${(0,vx.c)(Hx.mainMs)} (render ${(0,vx.c)(Hx.renderMs)}, ${Hx.ticks} ticks ${(0,vx.c)(Hx.tickMs)}), outside ${(0,vx.c)(Hx.intervalMs-Hx.mainMs)}`, `${Hx.rafs} rafs`];
-            Hx.pendingBefore >= 0 && Kx.push(`pending ${Hx.pendingBefore} -> ${Hx.pendingAfter} (max ${Hx.pendingMax})`), Kx.push(this.longTasks.describe(Hx.endMs - Hx.intervalMs, Hx.endMs)), (0, fx.m)("frame", Kx.join("; "))
+            const Zp = [`long frame ${(0,zp.d)(gp.intervalMs)} ms ending at ${(0,zp.d)(gp.endMs)} ms: main ${(0,zp.d)(gp.mainMs)} (render ${(0,zp.d)(gp.renderMs)}, ${gp.ticks} ticks ${(0,zp.d)(gp.tickMs)}), outside ${(0,zp.d)(gp.intervalMs-gp.mainMs)}`, `${gp.rafs} rafs`];
+            gp.pendingBefore >= 0 && Zp.push(`pending ${gp.pendingBefore} -> ${gp.pendingAfter} (max ${gp.pendingMax})`), Zp.push(this.longTasks.describe(gp.endMs - gp.intervalMs, gp.endMs)), (0, Op.l)("frame", Zp.join("; "))
           }
-          this.waiting.length = Ex, Ex > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - xx))
+          this.waiting.length = op, op > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - pp))
         }, this.flush = () => {
           this.flushTimer = null;
-          const xx = performance.now(),
-            Ex = Math.round((xx - this.lastFlushMs) / 1e3);
-          this.lastFlushMs = xx, this.scheduleFlush();
-          if (this.logSummary(Ex) || this.inGameSinceFlush) {
-            const Ex = this.loadLine.take(xx);
-            null !== Ex && (0, fx.m)("frame", Ex)
+          const pp = performance.now(),
+            op = Math.round((pp - this.lastFlushMs) / 1e3);
+          this.lastFlushMs = pp, this.scheduleFlush();
+          if (this.logSummary(op) || this.inGameSinceFlush) {
+            const op = this.loadLine.take(pp);
+            null !== op && (0, Op.l)("frame", op)
           }
           this.inGameSinceFlush = !1, this.summary.reset()
         }, document.addEventListener("visibilitychange", this.visibilityChanged)
       }
-      start(xx, Ex) {
-        var Hx;
-        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, fx.m)("frame", `start: ${xx} client, ${Ex}, dpr ${window.devicePixelRatio}, long tasks ${null!==(Hx=this.longTasks.kind)&&void 0!==Hx?Hx:"n/a"}; a summary each ${mx/1e3} s in game (${Lx/1e3} s for the first ${Ox/1e3} s), outliers over ${Wx} ms`)
+      start(pp, op) {
+        var gp;
+        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, Op.l)("frame", `start: ${pp} client, ${op}, dpr ${window.devicePixelRatio}, long tasks ${null!==(gp=this.longTasks.kind)&&void 0!==gp?gp:"n/a"}; a summary each ${Ep/1e3} s in game (${hp/1e3} s for the first ${tp/1e3} s), outliers over ${ep} ms`)
       }
-      setLoadCounts(xx) {
-        this.loadLine.setSource(xx)
+      setLoadCounts(pp) {
+        this.loadLine.setSource(pp)
       }
       joined() {
         this.startedMs = performance.now(), this.scheduleFlush()
@@ -553,150 +555,328 @@ export const modules = {
       }
       scheduleFlush() {
         null !== this.flushTimer && clearTimeout(this.flushTimer);
-        const xx = performance.now() - this.startedMs < Ox;
-        this.flushTimer = setTimeout(this.flush, xx ? Lx : mx)
+        const pp = performance.now() - this.startedMs < tp;
+        this.flushTimer = setTimeout(this.flush, pp ? hp : Ep)
       }
-      frame(xx, Ex, Hx, Kx, vx, Bx, ox, fx) {
-        if (!Kx) return this.restart(), void(this.lastPending = fx);
-        const cx = this.current;
-        (0, rx.c)(Hx) ? (this.lastDrawnStartMs >= 0 && (cx.pendingAfter = this.lastPending, this.closeInterval(xx - this.lastDrawnStartMs, xx)), this.lastDrawnStartMs = xx, Cx(cx).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(Hx, Ex - this.lastDrawnStartMs, this.ahead), cx.mainMs += Ex - xx, cx.renderMs += vx, cx.ticks += Bx, cx.tickMs += ox, cx.pendingMax = Math.max(cx.pendingMax, fx), this.lastPending = fx, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, fx)
+      frame(pp, op, gp, Zp, zp, Op, Dp, ap) {
+        if (!Zp) return this.restart(), void(this.lastPending = ap);
+        const Bp = this.current;
+        (0, Tp.b)(gp) ? (this.lastDrawnStartMs >= 0 && (Bp.pendingAfter = this.lastPending, this.closeInterval(pp - this.lastDrawnStartMs, pp)), this.lastDrawnStartMs = pp, po(Bp).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(gp, op - this.lastDrawnStartMs, this.ahead), Bp.mainMs += op - pp, Bp.renderMs += zp, Bp.ticks += Op, Bp.tickMs += Dp, Bp.pendingMax = Math.max(Bp.pendingMax, ap), this.lastPending = ap, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, ap)
       }
-      closeInterval(xx, Ex) {
-        const Hx = this.summary,
-          Kx = this.current;
-        Hx.frames < Nx && (Hx.intervals[Hx.frames] = xx), Hx.frames++, Hx.maxMs = Math.max(Hx.maxMs, xx);
-        const rx = Hx.totals;
-        rx.mainMs += Kx.mainMs, rx.renderMs += Kx.renderMs, rx.ticks += Kx.ticks, rx.tickMs += Kx.tickMs, rx.rafs += Kx.rafs, xx > 50 && Hx.slow++, xx > Wx && this.outlier(xx, Ex)
+      closeInterval(pp, op) {
+        const gp = this.summary,
+          Zp = this.current;
+        gp.frames < Np && (gp.intervals[gp.frames] = pp), gp.frames++, gp.maxMs = Math.max(gp.maxMs, pp), (0, Mp.y)(pp);
+        const Tp = gp.totals;
+        Tp.mainMs += Zp.mainMs, Tp.renderMs += Zp.renderMs, Tp.ticks += Zp.ticks, Tp.tickMs += Zp.tickMs, Tp.rafs += Zp.rafs, pp > 50 && gp.slow++, pp > ep && this.outlier(pp, op)
       }
-      outlier(xx, Ex) {
-        const Hx = Math.floor((Ex - this.lastRefillMs) / zx);
-        Hx > 0 && (this.tokens = Math.min(ix, this.tokens + Hx), this.lastRefillMs += Hx * zx), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
+      outlier(pp, op) {
+        const gp = Math.floor((op - this.lastRefillMs) / Kp);
+        gp > 0 && (this.tokens = Math.min(fp, this.tokens + gp), this.lastRefillMs += gp * Kp), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
           ...this.current,
-          endMs: Ex,
-          intervalMs: xx,
+          endMs: op,
+          intervalMs: pp,
           dueMs: performance.now() + 1e3
         }), this.outlierTimer ??= setTimeout(this.logOutliers, 1e3)) : this.summary.dropped++
       }
-      logSummary(xx) {
-        const Ex = this.summary,
-          Hx = Ex.totals;
-        if (0 === Ex.frames) return Ex.undrawn.count > 0 && (0, fx.m)("frame", `${xx}s: no frames drawn, ${Ex.undrawn.describe()}; pending max ${Hx.pendingMax}`), Ex.undrawn.count > 0;
-        const Kx = Ex.intervals.subarray(0, Math.min(Ex.frames, Nx)).sort(),
-          rx = [`${Ex.frames} frames, median ${(0,vx.c)((0,vx.f)(Kx,.5))} p95 ${(0,vx.c)((0,vx.f)(Kx,.95))} max ${(0,vx.c)(Ex.maxMs)} ms, ${Ex.slow} over 50, ${Ex.shown+Ex.dropped} over ${Wx}`, `${Hx.rafs} rafs, ${Ex.undrawn.describe()}`, `main ${(0,vx.c)(Hx.mainMs)} ms (render ${(0,vx.c)(Hx.renderMs)}, ${Hx.ticks} ticks ${(0,vx.c)(Hx.tickMs)})`];
-        return Hx.pendingMax >= 0 && rx.push(`pending max ${Hx.pendingMax}`), this.ahead >= 0 && rx.push(`${this.ahead} frames ahead`), rx.push(`outliers ${Ex.shown} logged, ${Ex.dropped} dropped`), this.loafScripts.dropped > 0 && rx.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, fx.m)("frame", `${xx}s: ${rx.join("; ")}`), !0
+      logSummary(pp) {
+        const op = this.summary,
+          gp = op.totals;
+        if (0 === op.frames) return op.undrawn.count > 0 && (0, Op.l)("frame", `${pp}s: no frames drawn, ${op.undrawn.describe()}; pending max ${gp.pendingMax}`), op.undrawn.count > 0;
+        const Zp = op.intervals.subarray(0, Math.min(op.frames, Np)).sort(),
+          Tp = [`${op.frames} frames, median ${(0,zp.d)((0,zp.e)(Zp,.5))} p95 ${(0,zp.d)((0,zp.e)(Zp,.95))} max ${(0,zp.d)(op.maxMs)} ms, ${op.slow} over 50, ${op.shown+op.dropped} over ${ep}`, `${gp.rafs} rafs, ${op.undrawn.describe()}`, `main ${(0,zp.d)(gp.mainMs)} ms (render ${(0,zp.d)(gp.renderMs)}, ${gp.ticks} ticks ${(0,zp.d)(gp.tickMs)})`];
+        return gp.pendingMax >= 0 && Tp.push(`pending max ${gp.pendingMax}`), this.ahead >= 0 && Tp.push(`${this.ahead} frames ahead`), Tp.push(`outliers ${op.shown} logged, ${op.dropped} dropped`), this.loafScripts.dropped > 0 && Tp.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, Op.l)("frame", `${pp}s: ${Tp.join("; ")}`), !0
       }
     }
-    let KE = null;
+    let zo = null;
 
-    function rE(xx, Ex) {
-      return KE ??= new HE, nx || (nx = !0, Tx.l.subscribe("gameJoined", (() => {
-        null !== wx && (clearTimeout(wx), wx = null)
-      })), Tx.l.subscribe("gamePlayable", (() => {
-        const xx = (0, tx.e)();
-        null !== xx ? (Dx("at playable", xx.atJoin, xx.joinedMs), wx = setTimeout((() => {
-          wx = null, Dx(Ax / 1e3 + " s after playable", xx.atJoin, xx.joinedMs)
-        }), Ax)) : (0, fx.m)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
-      }))), (0, Fx.u)(), Ux(), KE.start(xx, Ex), KE
+    function Oo(pp, op) {
+      return zo ??= new To, (0, Mp.I)(op.split(",", 1)[0]), Jp || (Jp = !0, lp.e.subscribe("gameJoined", (() => {
+        null !== Lp && (clearTimeout(Lp), Lp = null)
+      })), lp.e.subscribe("gamePlayable", (() => {
+        const pp = (0, Fp.f)();
+        null !== pp ? (kp("at playable", pp.atJoin, pp.joinedMs), Lp = setTimeout((() => {
+          Lp = null, kp(Ap / 1e3 + " s after playable", pp.atJoin, pp.joinedMs)
+        }), Ap)) : (0, Op.l)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
+      }))), (0, Mp.J)(), Pp(), zo.start(pp, op), zo
     }
   },
-  11524: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => jx,
-      h: () => hx,
-      l: () => Px,
-      o: () => Zx,
-      s: () => px,
-      u: () => Tx
+  11783: (pp, op, gp) => {
+    gp.d(op, {
+      C: () => rp,
+      D: () => dp,
+      H: () => qp,
+      I: () => Lp,
+      J: () => jp,
+      e: () => ip,
+      i: () => Cp,
+      j: () => Vp,
+      k: () => mp,
+      o: () => Up,
+      q: () => Mp,
+      u: () => Xp,
+      y: () => Fp
     });
-    var Kx = Hx(30),
-      rx = Hx(11533),
-      vx = Hx(2888);
-    const Bx = 40;
-    let ox = !1,
-      fx = 0;
+    var Zp = gp(20),
+      Tp = gp(11791),
+      zp = gp(11797),
+      Op = gp(1735);
+    const Dp = 40;
+    let ap = !1,
+      Bp = null,
+      Ip = null,
+      lp = 0;
 
-    function cx() {
-      let xx = 0;
-      return Ex => {
-        xx >= Bx || (xx++, (0, vx.m)("frame", `${Ex} at ${(0,rx.c)(performance.now())} ms${xx===Bx?" (last of these lines)":""}`))
+    function bp() {
+      let pp = 0;
+      return op => {
+        pp >= Dp || (pp++, (0, Op.l)("frame", `${op} at ${(0,zp.d)(performance.now())} ms${pp===Dp?" (last of these lines)":""}`))
       }
     }
 
-    function Tx() {
-      if (fx = 0, ox) return;
-      ox = !0;
-      const xx = cx();
-      Kx.l.subscribe("cameraZoomSet", (Ex => {
-        0 === fx && Ex > 0 ? xx(`zoom left first person (to ${Ex.toFixed(1)})`) : fx > 0 && 0 === Ex && xx("zoom back to first person"), fx = Ex
+    function jp() {
+      if (lp = 0, ap) return;
+      ap = !0, document.hidden && (Bp = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (Bp = performance.now(), Ip = null) : Ip = performance.now()
       }));
-      const Ex = cx(),
-        Hx = {
+      const pp = bp();
+      Zp.e.subscribe("cameraZoomSet", (op => {
+        0 === lp && op > 0 ? pp(`zoom left first person (to ${op.toFixed(1)})`) : lp > 0 && 0 === op && pp("zoom back to first person"), lp = op
+      }));
+      const op = bp(),
+        gp = {
           requestEmoteWheelHoldOpen: "held key",
           requestToggleEmoteWheel: "toggle",
           requestEmoteWheelPadOpen: "pad",
           requestEmoteRepeatLast: "pad tap, or the last emote"
         };
-      for (const [rx, vx] of Object.entries(Hx)) Kx.l.subscribe(rx, (() => {
-        Ex(`emote wheel asked for (${vx})`)
+      for (const [Tp, zp] of Object.entries(gp)) Zp.e.subscribe(Tp, (() => {
+        op(`emote wheel asked for (${zp})`)
       }))
     }
 
-    function px(xx, Ex, Hx) {
-      (0, vx.q)("frame") && (0, vx.m)("frame", `${xx} prewarm ${Ex} after ${Math.round(Hx)} ms, at ${(0,rx.c)(performance.now())} ms`)
+    function qp(pp, op, gp) {
+      (0, Op.o)("frame") && (0, Op.l)("frame", `${pp} prewarm ${op} after ${Math.round(gp)} ms, at ${(0,zp.d)(performance.now())} ms`)
     }
 
-    function hx(xx, Ex, Hx) {
-      (0, vx.q)("frame") && (0, vx.m)("frame", `emote wheel drawn closed (opacity ${Hx}) ${xx} after ${Math.round(Ex)} ms, at ${(0,rx.c)(performance.now())} ms`)
+    function Cp(pp, op) {
+      (0, Op.o)("frame") && (0, Op.l)("frame", `chat effect prewarm scope ${pp}, worn in the room: [${op.join(", ")}], at ${(0,zp.d)(performance.now())} ms`)
     }
 
-    function Px(xx, Ex, Hx) {
-      (0, vx.q)("frame") && (0, vx.m)("frame", `join wait prewarm ${xx} ${Ex} after ${Math.round(Hx)} ms, at ${(0,rx.c)(performance.now())} ms`)
+    function ip(pp, op, gp) {
+      if ((0, Op.o)("frame")) {
+        const Zp = "menu" === gp ? "for the menu's tiles" : "for a player present";
+        (0, Op.l)("frame", `chat effect prewarm drew ${pp} ${Zp} after ${Math.round(op)} ms, at ${(0,zp.d)(performance.now())} ms`)
+      }
     }
 
-    function Zx(xx) {
-      (0, vx.q)("frame") && (0, vx.m)("frame", `join wait prewarm off (${xx}), at ${(0,rx.c)(performance.now())} ms`)
+    function Up(pp, op, gp) {
+      (0, Op.o)("frame") && (0, Op.l)("frame", `emote wheel drawn closed (opacity ${gp}) ${pp} after ${Math.round(op)} ms, at ${(0,zp.d)(performance.now())} ms`)
     }
 
-    function jx() {
-      (0, vx.q)("frame") && (0, vx.m)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,rx.c)(performance.now())} ms`)
+    function rp(pp, op, gp) {
+      (0, Op.o)("frame") && (0, Op.l)("frame", `join wait prewarm ${pp} ${op} after ${Math.round(gp)} ms, at ${(0,zp.d)(performance.now())} ms`)
+    }
+
+    function dp(pp) {
+      (0, Op.o)("frame") && (0, Op.l)("frame", `join wait prewarm off (${pp}), at ${(0,zp.d)(performance.now())} ms`)
+    }
+
+    function Vp() {
+      (0, Op.o)("frame") && (0, Op.l)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,zp.d)(performance.now())} ms`)
+    }
+    const vp = 1e3,
+      Sp = 5e3,
+      Rp = {
+        watching: !1,
+        longestMs: 0,
+        frames: 0
+      };
+
+    function Fp(pp) {
+      var op;
+      Rp.watching && (Rp.frames++, Rp.longestMs = Math.max(Rp.longestMs, pp), null !== (op = sp) && void 0 !== op && op.tailOver && np())
+    }
+    let Ap = "unknown",
+      yp = null,
+      sp = null,
+      Jp = 0;
+
+    function Lp(pp) {
+      Ap = pp
+    }
+
+    function kp(pp) {
+      return pp.join(",")
+    }
+
+    function Mp(pp, op) {
+      yp = {
+        atMs: performance.now(),
+        by: pp,
+        slots: kp(op)
+      }
+    }
+
+    function np() {
+      var pp;
+      const op = sp;
+      if (null === op) return;
+      sp = null, null !== op.timer && clearTimeout(op.timer);
+      const {
+        longestMs: gp,
+        frames: Zp
+      } = Rp;
+      Rp.watching = !1;
+      const Tp = performance.now(),
+        ap = null !== (pp = op.closedMs) && void 0 !== pp ? pp : Tp,
+        Bp = `to ${Math.round(Tp-ap)} ms after its close ${Math.round(ap-op.openedMs)} ms in`,
+        Ip = 0 === Zp ? "no drawn frames counted" : `longest frame ${(0,zp.d)(gp)} ms of ${Zp}`;
+      Jp++, (0, Op.l)("frame", `${op.text}; ${Ip} ${Bp}${Jp===Dp?" (last of these lines)":""}`)
+    }
+
+    function Xp(pp, op, gp) {
+      if (null !== sp && null === sp.closedMs) return;
+      if (np(), !(0, Op.o)("frame") || Jp >= Dp) return;
+      const Zp = performance.now(),
+        ap = (0, Tp.b)(),
+        lp = [`emote wheel opened (${pp}) at ${(0,zp.d)(Zp)} ms`];
+      null === yp ? lp.push("never drawn before", null === ap ? "no render loss" : "a render loss before") : lp.push(`last drawn ${Math.round(Zp-yp.atMs)} ms before (${yp.by})`, yp.slots === kp(op) ? "slots same" : "slots changed", null !== ap && ap >= yp.atMs ? "a render loss since" : "no render loss since"), lp.push(gp ? "face drawn afresh" : "face same", function(pp) {
+        return null === Bp ? "page not hidden since the frame topic started" : null === Ip ? `page hidden ${Math.round(pp-Bp)} ms before, not shown since` : `page last hidden ${Math.round(pp-Bp)} ms before (for ${Math.round(Ip-Bp)} ms)`
+      }(Zp), `backend ${Ap}`), sp = {
+        openedMs: Zp,
+        closedMs: null,
+        tailOver: !1,
+        text: lp.join(", "),
+        timer: null
+      }, Rp.longestMs = 0, Rp.frames = 0, Rp.watching = !0
+    }
+
+    function mp(pp) {
+      Mp("open", pp);
+      const op = sp;
+      null !== op && null === op.closedMs && (op.closedMs = performance.now(), op.timer = setTimeout((() => {
+        op.tailOver = !0, op.timer = setTimeout(np, Sp)
+      }), vp))
     }
   },
-  37299: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      return `hidden ${xx.changes} changes, ${Math.round(xx.hiddenMs)} ms`
-    }
-    Hx.d(Ex, {
-      e: () => rx,
-      h: () => Kx
+  7298: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => bp,
+      h: () => Bp,
+      l: () => jp
     });
-    class rx {
+    var Zp = gp(2353),
+      Tp = gp(1415);
+    const zp = 300,
+      Op = 2e3,
+      Dp = 500,
+      ap = 40;
+
+    function Bp(pp) {
+      const op = pp.findLast((pp => "dialog" !== pp.kind));
+      return void 0 === op ? null : (0, Tp.q)(op)
+    }
+
+    function Ip(pp) {
+      const op = (null !== pp && void 0 !== pp ? pp : "").trim().replace(/[\s=,:]+/g, ".").slice(0, ap);
+      return "" === op ? "-" : op
+    }
+
+    function lp(pp) {
+      return pp ? "1" : "0"
+    }
+
+    function bp(pp) {
+      const op = new Map;
+      let gp = 0,
+        Zp = pp.everythingMenu(),
+        Tp = pp.inGameMenu(),
+        ap = "inventory" === Tp && pp.chestOpen(),
+        Bp = null,
+        bp = !1;
+      const jp = Zp => {
+        pp.defer((() => {
+          (op => {
+            if (!bp) {
+              if (gp === zp) return bp = !0, void pp.log(`menu line cap reached: ${zp} lines logged this page load`);
+              gp++, pp.log(op)
+            }
+          })(`${Zp} ${function(pp,op){const gp=[...pp].filter((pp=>{let[,gp]=pp;return op-gp<=Op})).sort(((pp,op)=>op[1]-pp[1])).map((pp=>{let[gp,Zp]=pp;return`
+            $ {
+              gp
+            }: $ {
+              Math.max(0, Math.round(op - Zp))
+            }
+            `}));return gp.length>0?`
+            recent = $ {
+              gp.join(",")
+            }
+            `:"via=programmatic"}(op,pp.now())} ${(()=>{const op=pp.page();return`locked=${lp(op.locked)} hidden=${lp(op.hidden)} focus=${lp(op.focused)}`})()}`)
+        }))
+      };
+      return {
+        signal: gp => {
+          op.set(gp, pp.now())
+        },
+        everythingMenuChanged: pp => {
+          const op = Zp;
+          Zp = pp, null === op && null !== pp ? jp(`menu open name=${Ip(pp)}`) : null !== op && null === pp && jp(`menu close name=${Ip(op)}`)
+        },
+        inGameMenuChanged: op => {
+          const gp = Tp;
+          if (Tp = op, "inventory" === op) return void(ap = pp.chestOpen() || null !== Bp && pp.now() - Bp <= Dp);
+          const Zp = "inventory" === gp && (ap || pp.chestOpen());
+          ap = !1, Zp && jp(`chest close to=${Ip(op)} menu=${Ip(pp.everythingMenu())} alive=${lp(pp.alive())}`)
+        },
+        chestToggled: gp => {
+          if (!gp) return void op.set("serverClose", pp.now());
+          Bp = pp.now();
+          jp(`chest open again=${lp("inventory"===Tp)}`)
+        }
+      }
+    }
+
+    function jp(pp) {
+      return "Escape" === pp.key ? "escape" : (0, Zp.d)(pp.target) ? null : "Tab" === pp.key ? "tab" : "key"
+    }
+  },
+  37776: (pp, op, gp) => {
+    function Zp(pp) {
+      return `hidden ${pp.changes} changes, ${Math.round(pp.hiddenMs)} ms`
+    }
+    gp.d(op, {
+      e: () => Tp,
+      h: () => Zp
+    });
+    class Tp {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(xx) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = xx : this.hiddenSinceMs >= 0 && (this.hiddenMs += xx - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(pp) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = pp : this.hiddenSinceMs >= 0 && (this.hiddenMs += pp - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(xx) {
+      totals(pp) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? xx - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? pp - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  37288: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Zx,
-      e: () => Px,
-      g: () => Tx,
-      h: () => px,
-      i: () => fx,
-      j: () => cx,
-      m: () => ox
+  37772: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => qp,
+      f: () => jp,
+      g: () => Ip,
+      j: () => lp,
+      l: () => ap,
+      m: () => Bp,
+      n: () => Dp
     });
-    var Kx = Hx(2888),
-      rx = Hx(30);
-    const vx = {
+    var Zp = gp(1735),
+      Tp = gp(20);
+    const zp = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -709,62 +889,77 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function Bx() {
-      return (0, Kx.q)("frame")
+    function Op() {
+      return (0, Zp.o)("frame")
     }
 
-    function ox(xx, Ex) {
-      if (!Bx()) return Ex();
-      const Hx = performance.now();
+    function Dp(pp, op) {
+      if (!Op()) return op();
+      const gp = performance.now();
       try {
-        return Ex()
+        return op()
       } finally {
-        const Ex = performance.now() - Hx;
-        vx[xx] += Ex, vx.maxMs = Math.max(vx.maxMs, Ex)
+        const op = performance.now() - gp;
+        zp[pp] += op, zp.maxMs = Math.max(zp.maxMs, op)
       }
     }
 
-    function fx(xx) {
-      Bx() && (xx ? vx.modelPageDraws++ : vx.pageDraws++)
+    function ap(pp) {
+      Op() && (pp ? zp.modelPageDraws++ : zp.pageDraws++)
     }
 
-    function cx() {
-      Bx() && vx.workerDraws++
+    function Bp() {
+      Op() && zp.workerDraws++
     }
 
-    function Tx() {
-      Bx() && vx.workerAskedMs < 0 && (vx.workerAskedMs = performance.now())
+    function Ip() {
+      Op() && zp.workerAskedMs < 0 && (zp.workerAskedMs = performance.now())
     }
 
-    function px() {
-      Bx() && vx.workerStartedMs < 0 && (vx.workerStartedMs = performance.now())
+    function lp() {
+      Op() && zp.workerStartedMs < 0 && (zp.workerStartedMs = performance.now())
     }
-    let hx = null;
+    let bp = null;
 
-    function Px() {
-      return hx
+    function jp() {
+      return bp
     }
 
-    function Zx() {
+    function qp() {
       return {
-        ...vx
+        ...zp
       }
     }
-    rx.l.subscribe("gameJoined", (() => {
-      Bx() && (vx.maxMs = 0, hx = {
-        atJoin: Zx(),
+    Tp.e.subscribe("gameJoined", (() => {
+      Op() && (zp.maxMs = 0, bp = {
+        atJoin: qp(),
         joinedMs: performance.now()
       })
     }))
   },
-  37281: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      g: () => Kx
+  11791: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => zp,
+      d: () => Tp
     });
-    const Kx = "bloxd-wasm-joined",
-      rx = "bloxd-wasm-first-view"
+    let Zp = null;
+
+    function Tp() {
+      Zp = performance.now()
+    }
+
+    function zp() {
+      return Zp
+    }
+  },
+  37769: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Tp,
+      d: () => Zp
+    });
+    const Zp = "bloxd-wasm-joined",
+      Tp = "bloxd-wasm-first-view"
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

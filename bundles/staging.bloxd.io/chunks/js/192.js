@@ -1,200 +1,214 @@
 export const id = 192;
 export const ids = [192];
 export const modules = {
-  9185: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      AdMobSdkAdaptor: () => Ax
+  9428: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      BloxdMsnAccountSdk: () => lp,
+      MsnSdkAdaptor: () => Cp
     });
-    var Kx = Hx(1639),
-      rx = Hx(25),
-      vx = Hx(6606),
-      Bx = Hx(2125),
-      ox = Hx(2157),
-      fx = Hx(864),
-      cx = Hx(1820),
-      Tx = Hx(1830),
-      px = Hx(1828);
+    var Zp = gp(1808),
+      Tp = gp(1506),
+      zp = gp(6254),
+      Op = gp(776),
+      Dp = gp(2327);
+    const ap = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
+    let Bp = null;
 
-    function hx(xx, Ex, Hx) {
-      try {
-        (0, Tx.reportClientAnalyticsEvent)({
-          type: "milestone",
-          milestone: xx,
-          durationMs: (0, px.e)(Ex, fx.S),
-          ...void 0 !== Hx && {
-            elementValue: Hx
-          },
-          ...(0, cx.b)()
-        })
-      } catch (Kx) {
-        console.error("App ad milestones failed:", Kx)
+    function Ip() {
+      return Bp ??= async function() {
+        await (0, Tp.c)(ap, {}, !1);
+        for (let pp = 0; pp < 50 && !window.$msstart; pp++) await (0, Op.J)(100)
+      }(), Bp
+    }
+    class lp {
+      constructor() {}
+      static async setup() {
+        if (null !== (0, Dp.e)()) return new lp;
+        try {
+          await Promise.race([Ip(), (0, Op.J)(1e4).then((() => {
+            throw new Error("Not loaded after 10000ms")
+          }))])
+        } catch (pp) {
+          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", pp), null
+        }
+        return window.$msstart ? new lp : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
+      }
+      async getSignedInUser() {
+        const pp = (0, Dp.e)();
+        if (null !== pp) return pp;
+        try {
+          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, Op.J)(1e4).then((() => {
+            throw new Error("No answer after 10000ms")
+          }))])
+        } catch (op) {
+          return "USER_NOT_CONSENTED" !== (null === op || void 0 === op ? void 0 : op.code) && console.error("Failed to get the signed-in MSN Play player:", op), null
+        }
+      }
+      async signIn() {
+        var pp;
+        return null !== (pp = (0, Dp.e)()) && void 0 !== pp ? pp : await window.$msstart.signInAsync()
       }
     }
-    const Px = new Set(["busy", "unsupported", "notInApp"]);
-    const Zx = [];
-    let jx = !1;
-
-    function Yx(xx) {
-      const Ex = Zx.find((Ex => Ex.requestName === xx));
-      void 0 === Ex || Ex.opened || (Ex.opened = !0, hx("app_ad_opened", performance.now() - Ex.requestedAtMs))
-    }
-
-    function Sx(xx, Ex, Hx, Kx, rx) {
-      const vx = performance.now();
-      queueMicrotask((() => {
-        ! function(xx, Ex, Hx, Kx, rx, vx) {
-          hx("app_ad_requested", Hx, xx), jx || (jx = !0, (0, Bx.observeAppRequestProgress)(Yx));
-          const fx = {
-            requestName: Ex,
-            requestedAtMs: Hx,
-            opened: !1
-          };
-          Zx.push(fx);
-          let cx = !1;
-          const Tx = () => {
-            !cx && document.hidden && (cx = !0, hx("app_ad_hidden_proxy", performance.now() - Hx))
-          };
-          document.addEventListener("visibilitychange", Tx);
-          let px = "error";
-          Kx.then((xx => {
-            px = vx(xx), dx(fx, Tx)
-          }), (xx => {
-            px = function(xx) {
-              return xx instanceof ox.b ? "timeout" === xx.code ? "timeout" : Px.has(xx.code) ? "refused" : "error" : "error"
-            }(xx), dx(fx, Tx)
-          })), rx.finally((() => {
-            hx("app_ad_closed", performance.now() - Hx, px)
-          }))
-        }(xx, Ex, vx, Hx, Kx, rx)
-      }))
-    }
-
-    function dx(xx, Ex) {
-      document.removeEventListener("visibilitychange", Ex), Zx.splice(Zx.indexOf(xx), 1)
-    }
-    var Gx = Hx(799),
-      ux = Hx(5969),
-      ax = Hx(468),
-      Rx = Hx(2173);
-    const tx = {
-      mobileAndroid: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
-          leaderboard_4: "ca-app-pub-5991928098122027/6301601920",
-          leaderboard_5: "ca-app-pub-5991928098122027/7592152779",
-          skyscraper_1: "ca-app-pub-5991928098122027/1026744422",
-          skyscraper_2: "ca-app-pub-5991928098122027/3483866894",
-          square_1: "ca-app-pub-5991928098122027/6381115670"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5726886857",
-        interstitial: "ca-app-pub-5991928098122027/1979213537"
+    const bp = 20,
+      jp = {
+        top: [{
+          width: 970,
+          height: 250
+        }, {
+          width: 728,
+          height: 90
+        }, {
+          width: 320,
+          height: 50
+        }],
+        right: [{
+          width: 300,
+          height: 600
+        }, {
+          width: 160,
+          height: 600
+        }, {
+          width: 300,
+          height: 250
+        }, {
+          width: 320,
+          height: 50
+        }],
+        left: [{
+          width: 300,
+          height: 600
+        }, {
+          width: 160,
+          height: 600
+        }, {
+          width: 300,
+          height: 250
+        }, {
+          width: 320,
+          height: 50
+        }]
       },
-      mobileIos: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/4652945503",
-          leaderboard_4: "ca-app-pub-5991928098122027/2921518285",
-          leaderboard_5: "ca-app-pub-5991928098122027/7518781992",
-          skyscraper_1: "ca-app-pub-5991928098122027/8344778507",
-          skyscraper_2: "ca-app-pub-5991928098122027/3781201590",
-          square_1: "ca-app-pub-5991928098122027/2468119924"
+      qp = {
+        leaderboard: {
+          1: ["right", "left"],
+          5: ["top", "left"]
         },
-        rewarded: "ca-app-pub-5991928098122027/5014392212",
-        interstitial: "ca-app-pub-5991928098122027/4405533493"
-      }
-    };
-    class Ax extends Kx.d {
-      constructor(xx) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = tx[xx], Bx.appBridge.on("ads.bannerStatus", (xx => {
-          let {
-            placementId: Ex,
-            shown: Hx,
-            error: Kx
-          } = xx;
-          const rx = !this.bannerFirstResponseSeen.has(Ex);
-          this.bannerFirstResponseSeen.add(Ex), rx ? ((0, Rx.h)(Hx), Hx ? console.log(`AD ${Ex}: AdMob banner loaded`) : console.warn(`AD ${Ex}: AdMob banner failed to load: ${Kx}`)) : Hx || console.warn(`AD ${Ex}: AdMob banner refresh failed: ${Kx}`)
-        }))
+        square: {
+          1: []
+        },
+        skyscraper: {
+          2: []
+        }
+      };
+    class Cp extends Zp.e {
+      constructor() {
+        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
       }
       static async setup() {
-        const xx = "mobileIos" === Gx.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${xx}`), new Ax(xx)
+        return await Ip(), new Cp
       }
-      muteGameDuring(xx) {
-        return this.fullScreenAdsInFlight++, rx.d.set({
-          soundOnFromAd: !1
-        }), xx.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (rx.d.set({
-            soundOnFromAd: !0
-          }), vx.d.recoverAudio())
-        }))
+      playVideoAd(pp, op) {
+        this.playVideoOrRewarded("video", pp, pp)
       }
-      playRewarded(xx, Ex) {
-        const Hx = this.adUnitIds.rewarded,
-          Kx = Bx.appBridge.request("ads.showRewarded", {
-            placementId: Hx
-          });
-        Sx("rewarded", "ads.showRewarded", Kx, this.muteGameDuring(Kx).then((Hx => {
-          let {
-            rewarded: Kx
-          } = Hx;
-          Kx ? xx() : Ex()
-        }), (xx => {
-          console.warn(`AD ${Hx}: AdMob rewarded failed:`, xx), Ex()
-        })), (xx => {
-          let {
-            rewarded: Ex
-          } = xx;
-          return Ex ? "rewarded" : "not_rewarded"
-        }))
+      playRewarded(pp, op) {
+        this.playVideoOrRewarded("rewarded", pp, op)
       }
-      playVideoAd(xx, Ex) {
-        const Hx = this.adUnitIds.interstitial,
-          Kx = Bx.appBridge.request("ads.showInterstitial", {
-            placementId: Hx
-          });
-        Sx(Ex, "ads.showInterstitial", Kx, this.muteGameDuring(Kx).then((() => {
-          xx()
-        }), (Ex => {
-          console.warn(`AD ${Hx}: AdMob interstitial failed:`, Ex), xx()
-        })), (xx => {
-          let {
-            shown: Ex
-          } = xx;
-          return Ex ? "shown" : "not_shown"
-        }))
+      canShowBloxdAd(pp) {
+        for (const op in qp)
+          if (pp.adId in qp[op]) return !1;
+        return !0
       }
-      renderBanner(xx) {
-        const Ex = (0, ux.c)(xx),
-          Hx = this.adUnitIds.banners[Ex];
-        if (void 0 === Hx) return;
-        const Kx = document.getElementById(xx.divId);
-        if (!Kx) return void console.warn(`AD ${Ex}: AdMob renderBanner called but div ${xx.divId} is not in DOM`);
-        const rx = Kx.getBoundingClientRect(),
-          vx = window.innerWidth,
-          ox = window.innerHeight;
-        if (0 === vx || 0 === ox) return void console.warn(`AD ${Ex}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
-        const fx = {
-          x1: ax.e.clamp(rx.left / vx * 100, 0, 100),
-          y1: ax.e.clamp(rx.top / ox * 100, 0, 100),
-          x2: ax.e.clamp(rx.right / vx * 100, 0, 100),
-          y2: ax.e.clamp(rx.bottom / ox * 100, 0, 100)
+      async renderBanner(pp) {
+        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,zp.d)(pp)}: msn placement is already showing so not requesting`);
+        const op = qp[pp.adType][pp.adId];
+        if ((0, Op.G)(op)) return void console.warn(`AD ${(0,zp.d)(pp)}: no msn placement is configured for this bloxd placement so not showing any ad`);
+        const gp = [];
+        for (const Zp of op)
+          for (const pp of jp[Zp])
+            if (pp.width <= window.innerWidth - 40 && pp.height <= window.innerHeight - 40) {
+              const op = {
+                placement: Zp,
+                width: pp.width,
+                height: pp.height
+              };
+              if (!gp.some((pp => Up(op, pp)))) {
+                gp.push(op);
+                break
+              }
+            } if (gp.length > 0) {
+          console.log(`AD ${(0,zp.d)(pp)}: Attempting to show msn units: `, gp);
+          const op = gp.map((pp => `${pp.placement}:${pp.width}x${pp.height}`));
+          this.currentlyShowingBannerPlacement = {
+            placementId: (0, zp.d)(pp),
+            renderPromise: window.$msstart.showDisplayAdsAsync(op).then((() => {
+              console.log(`AD ${(0,zp.d)(pp)}: Successfully request msn banner ad`)
+            })).catch((op => {
+              console.log(`AD ${(0,zp.d)(pp)}: Error while requesting msn banner ad`, op)
+            }))
+          }
+        } else console.warn(`AD ${(0,zp.d)(pp)}: couldn't find an msn unit that fit screen size`)
+      }
+      async clearBanner(pp) {
+        null !== this.currentlyShowingBannerPlacement && (0, zp.d)(pp) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,zp.d)(pp)}: Attempting to clear msn banner ads for banner`, pp), await this.clearAllBannerAds())
+      }
+      async clearAllBannerAds() {
+        try {
+          if (this.isCurrentlyClearingAllBanners) return;
+          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
+        } catch (pp) {
+          console.log("AD: Error while clearing all msn banner ads", pp)
+        } finally {
+          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
+        }
+      }
+      playVideoOrRewarded(pp, op, gp) {
+        const Zp = op => {
+          console.error(`AD: Error while playing MSN ${pp} ad: `, op), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), gp()
         };
-        this.bannerPlacementByBloxdId.set(Ex, Hx), console.log(`AD ${Ex}: AdMob renderBanner placementId=${Hx} box=`, fx), (0, Rx.e)("site_sdk"), Bx.appBridge.emit("ads.showBanner", {
-          placementId: Hx,
-          ...fx
-        })
+        if (window.$msstart) {
+          console.log(`AD: Attempting to play MSN ${pp} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
+          const gp = async () => {
+            try {
+              const gp = await window.$msstart.loadAdsAsync("rewarded" === pp),
+                Zp = await window.$msstart.showAdsAsync(gp.instanceId);
+              this.clearAllBannerAds(), await Zp.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${pp} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), op()
+            } catch (gp) {
+              Zp(gp)
+            }
+          };
+          window.adStartSoPause(null, {
+            preventMovement: !0
+          }), gp()
+        } else Zp(`AD: Can't play MSN ${pp} ad because sdk is not loaded`)
       }
-      clearBanner(xx) {
-        const Ex = (0, ux.c)(xx),
-          Hx = this.bannerPlacementByBloxdId.get(Ex);
-        void 0 !== Hx && (this.bannerPlacementByBloxdId.delete(Ex), this.bannerFirstResponseSeen.delete(Hx), console.log(`AD ${Ex}: AdMob clearBanner placementId=${Hx}`), Bx.appBridge.emit("ads.hideBanner", {
-          placementId: Hx
-        }))
+    }
+
+    function ip(pp) {
+      let op, gp;
+      switch (pp.placement) {
+        case "top":
+          op = (window.innerWidth - pp.width) / 2, gp = bp;
+          break;
+        case "right":
+          op = window.innerWidth - pp.width - bp, gp = window.innerHeight / 2 - pp.height / 2 - 10;
+          break;
+        case "left":
+          op = bp, gp = window.innerHeight / 2 - pp.height / 2 - 10
       }
-      canShowBloxdAd(xx) {
-        return !1
+      return {
+        x1: op,
+        y1: gp,
+        x2: op + pp.width,
+        y2: gp + pp.height
       }
+    }
+
+    function Up(pp, op) {
+      const gp = ip(pp),
+        Zp = ip(op);
+      return !(gp.x2 <= Zp.x1 || Zp.x2 <= gp.x1 || gp.y2 <= Zp.y1 || Zp.y2 <= gp.y1)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

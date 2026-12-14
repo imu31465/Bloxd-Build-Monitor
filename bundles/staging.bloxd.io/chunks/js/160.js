@@ -1,567 +1,673 @@
 export const id = 160;
 export const ids = [160];
 export const modules = {
-  8928: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx,
-      f: () => cx
+  37774: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => ap,
+      g: () => bp,
+      i: () => Ip,
+      k: () => Dp,
+      l: () => lp,
+      n: () => Op
     });
-    var Kx = Hx(4617),
-      rx = Hx(3801),
-      vx = Hx(3992),
-      Bx = Hx(4752),
-      ox = Hx(1482);
+    var Zp = gp(2348);
+    let Tp = !1;
+    const zp = [];
 
-    function fx(xx) {
-      let {
-        item: Ex
-      } = xx;
-      if ("giftVoucher" === Ex.kind) {
-        const xx = (0, Kx.e)(Ex.pack);
-        return null === xx ? null : (0, ox.jsx)("img", {
-          className: "MetaInventoryItemArtPicture",
-          src: xx,
-          alt: "",
-          draggable: !1
+    function Op(pp) {
+      if (pp !== Tp) {
+        Tp = pp;
+        for (const pp of zp) pp()
+      }
+    }
+
+    function Dp(pp) {
+      zp.push(pp)
+    }
+
+    function ap() {
+      return Tp
+    }
+    const Bp = [];
+
+    function Ip() {
+      for (const pp of Bp) pp()
+    }
+
+    function lp(pp) {
+      Bp.push(pp)
+    }
+
+    function bp() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Tp || (0, Zp.isTextEntry)(pp)
+    }
+  },
+  11696: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op,
+      d: () => zp
+    });
+    var Zp = gp(2581);
+    const Tp = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      zp = pp => "string" === typeof pp.icon && "" !== pp.icon && "string" === typeof pp.keycode && Tp.test(pp.keycode),
+      Op = pp => "Space" === pp ? "_" : Zp.g[pp]
+  },
+  41261: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => zp,
+      h: () => Op,
+      l: () => Dp
+    });
+    let Zp = !1;
+    const Tp = [];
+
+    function zp() {
+      return Zp
+    }
+
+    function Op(pp) {
+      if (Zp === pp) return !1;
+      Zp = pp;
+      for (const op of Tp) op();
+      return !0
+    }
+
+    function Dp(pp) {
+      Tp.push(pp)
+    }
+  },
+  41898: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp
+    });
+    class Zp {
+      constructor(pp) {
+        this.events = pp, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+      }
+      addSample(pp, op) {
+        if (null === pp) return this.recent.length = 0, void this.endEpisode(op);
+        if (this.sampleSum += pp, this.sampleCount++, this.recent.push(pp), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, pp), this.episode.sum += pp, this.episode.count++), this.recent.length < 5) return;
+        const gp = function(pp) {
+          let op = 0;
+          for (const gp of pp) op += gp;
+          return op / pp.length
+        }(this.recent);
+        this.minWindowAvg = null === this.minWindowAvg ? gp : Math.min(this.minWindowAvg, gp), null === this.episode && gp < 20 ? (this.episode = {
+          startedAtMs: op - 5e3,
+          minFps: Math.min(...this.recent),
+          sum: 5 * gp,
+          count: 5
+        }, this.events.onEpisodeStarted(gp)) : null !== this.episode && gp >= 25 && this.endEpisode(op)
+      }
+      endEpisode(pp) {
+        if (null === this.episode) return;
+        const {
+          startedAtMs: op,
+          minFps: gp,
+          sum: Zp,
+          count: Tp
+        } = this.episode;
+        this.episode = null, this.events.onEpisodeEnded({
+          startedAtMs: op,
+          durationMs: pp - op,
+          minFps: zp(gp),
+          avgFps: zp(Zp / Tp)
         })
       }
-      if ("giftDiscount" === Ex.kind) return (0, ox.jsx)(vx.f, {
-        className: "MetaInventoryItemArtPicture"
-      });
-      const Hx = function(xx) {
-        switch (xx.kind) {
-          case "xpBoost":
-            return {
-              kind: "xpBoost", multiplier: xx.multiplier
-            };
-          case "gameGold":
-            return {
-              kind: "gameCurrency", currency: xx.currency, amount: xx.amount
-            };
-          default:
-            return null
+      getTags() {
+        return null === this.minWindowAvg ? null : {
+          fps_min_bucket: Tp(this.minWindowAvg),
+          fps_avg_bucket: Tp(this.sampleSum / this.sampleCount)
         }
-      }(Ex);
-      return null === Hx ? null : (0, ox.jsx)(Bx.d, {
-        reward: Hx
-      })
-    }
-
-    function cx(xx, Ex) {
-      switch (xx.kind) {
-        case "giftVoucher":
-          return {
-            title: (0, rx.h)(xx.pack), detail: Ex("metaInventory:voucherDetail")
-          };
-        case "xpBoost":
-          return {
-            title: Ex("metaInventory:xpBoostTitle", {
-              multiplier: xx.multiplier
-            }), detail: Ex("metaInventory:xpBoostDetail", {
-              minutes: xx.minutes
-            })
-          };
-        case "giftDiscount":
-          return {
-            title: Ex("metaInventory:discountTitle", {
-              gems: xx.superGems
-            }), detail: Ex("metaInventory:discountDetail")
-          };
-        case "gameGold":
-          return {
-            title: Ex(`metaInventory:goldTitle_${xx.currency}`, {
-              amount: xx.amount
-            }), detail: Ex(`metaInventory:goldArrives_${xx.currency}`)
-          }
       }
     }
+
+    function Tp(pp) {
+      return pp < 15 ? "<15" : pp < 30 ? "15-30" : pp < 50 ? "30-50" : "50+"
+    }
+
+    function zp(pp) {
+      return Math.round(10 * pp) / 10
+    }
   },
-  8913: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => lx
+  41869: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp
     });
-    Hx(8916);
-    var Kx = Hx(76),
-      rx = Hx(1857),
-      vx = Hx(751),
-      Bx = Hx(2437),
-      ox = Hx(8921),
-      fx = Hx(1391),
-      cx = Hx(2011),
-      Tx = Hx(1700),
-      px = Hx(1781),
-      hx = Hx(1845),
-      Px = Hx(1772),
-      Zx = Hx(6449),
-      jx = Hx(1326),
-      Yx = Hx(6127),
-      Sx = Hx(1460),
-      dx = Hx(2003),
-      Gx = Hx(1662),
-      ux = Hx(3801),
-      ax = Hx(4944),
-      Rx = Hx(2105),
-      tx = Hx(8928),
-      Ax = Hx(4902),
-      bx = Hx(1482);
+    var Zp = gp(1722);
 
-    function Qx(xx) {
-      let {
-        item: Ex,
-        close: Hx
-      } = xx;
-      const {
-        t: rx
-      } = (0, fx.J)(), {
-        userContext: vx
-      } = (0, jx.c)(), {
-        friends: Bx
-      } = (0, dx.j)(), ox = (0, Kx.useMemo)((() => (0, dx.e)(Bx).slice(0, 5)), [Bx]), [px, hx] = (0, Kx.useState)(""), [Zx, Yx] = (0, Kx.useState)(null), [Gx, Qx] = (0, Kx.useState)(null), nx = (0, Kx.useRef)(null), wx = async xx => {
-        const Kx = xx.trim();
-        if ("" === Kx || null !== Zx) return;
-        Yx(Kx), Qx(null);
-        const Bx = await (0, Ax.h)(vx, Ex.id, Kx);
-        if (Yx(null), "gifted" === Bx) return cx.l.showMessage({
-          translationKey: "metaInventory:gifted",
-          params: {
-            name: Kx
-          }
-        }), void Hx();
-        Qx(rx(`metaInventory:giftError_${Bx}`))
-      };
-      return (0, bx.jsxs)("div", {
-        className: "PromptGenericPopup MetaInventoryGiftPopup",
-        children: [(0, bx.jsxs)("div", {
-          className: "MetaInventoryGiftPopupHead",
-          children: [(0, bx.jsx)("div", {
-            className: "MetaInventoryItemArt",
-            children: (0, bx.jsx)(tx.e, {
-              item: Ex
-            })
-          }), (0, bx.jsxs)("div", {
-            children: [(0, bx.jsx)("div", {
-              className: "PromptGenericPopupTitle SmallTextBold",
-              children: rx("metaInventory:giftTitle", {
-                name: (0, ux.h)(Ex.pack)
-              })
-            }), (0, bx.jsx)("div", {
-              className: "MetaInventoryItemDetail",
-              children: rx("metaInventory:giftFree")
-            })]
-          })]
-        }), ox.map((xx => xx.isError ? null : (0, bx.jsx)(ax.e, {
-          playerSocialPreview: xx,
-          isFriend: !0,
-          hideFriendBadge: !0,
-          opensProfileCard: !1,
-          children: (0, bx.jsx)(Px.f, {
-            disabled: null !== Zx,
-            loading: Zx === xx.name,
-            onClick: () => {
-              wx(xx.name)
-            },
-            children: rx("metaInventory:gift")
-          })
-        }, xx.name))), (0, bx.jsxs)("div", {
-          className: "MetaInventoryGiftPopupName",
-          children: [(0, bx.jsx)(Rx.b, {
-            className: "MetaInventoryGiftPopupInput",
-            domRef: nx,
-            placeholderText: rx("metaInventory:giftSearch"),
-            maxLength: Sx.g,
-            ariaLabel: rx("metaInventory:giftSearch"),
-            stopPropagation: !0,
-            onValueChange: xx => {
-              hx(xx)
-            },
-            onEnter: () => {
-              wx(px)
-            }
-          }), (0, bx.jsx)(Px.f, {
-            disabled: null !== Zx || "" === px.trim(),
-            loading: null !== Zx && Zx === px.trim(),
-            onClick: () => {
-              wx(px)
-            },
-            children: rx("metaInventory:gift")
-          })]
-        }), null !== Gx && (0, bx.jsxs)("div", {
-          className: "MetaInventoryGiftPopupError SmallTextBold",
-          children: [(0, bx.jsx)(Tx.c, {
-            name: "triangle-exclamation"
-          }), " ", Gx]
-        })]
-      })
-    }
-    var nx = Hx(4714);
-
-    function wx(xx, Ex, Hx) {
-      if (null === xx.expiresAt) return Ex("metaInventory:noExpiry");
-      if (xx.expiresAt <= Hx) return Ex("metaInventory:expired");
-      const Kx = (0, nx.c)(Math.ceil((xx.expiresAt - Hx) / 6e4));
-      return "blockPass" === xx.source ? Ex("metaInventory:expiresWithSeason", {
-        time: Kx
-      }) : Ex("metaInventory:expiresIn", {
-        time: Kx
-      })
-    }
-    var Dx = Hx(8935),
-      Fx = Hx(8939);
-
-    function Xx(xx) {
-      let {
-        item: Ex,
-        busy: Hx,
-        onAct: Kx
-      } = xx;
-      const {
-        t: rx
-      } = (0, fx.J)(), vx = () => {
-        Kx(Ex)
-      };
-      switch (Ex.kind) {
-        case "xpBoost":
-          return (0, bx.jsx)(Px.m, {
-            className: "MetaInventoryItemAction",
-            disabled: Hx,
-            onClick: vx,
-            children: rx("metaInventory:use")
-          });
-        case "giftVoucher":
-        case "gameGold":
-          return (0, bx.jsx)(Px.f, {
-            className: "MetaInventoryItemAction",
-            disabled: Hx,
-            onClick: vx,
-            children: rx("giftVoucher" === Ex.kind ? "metaInventory:gift" : "metaInventory:claim")
-          });
-        case "giftDiscount":
-          return null
+    function Tp(pp) {
+      if ("error" === pp.type) {
+        const {
+          error: op,
+          filename: gp
+        } = pp;
+        return op instanceof Error && (gp.startsWith(window.location.origin) || gp.startsWith("wasm://"))
       }
-    }
-    const qx = new Set;
-
-    function gx(xx) {
-      let {
-        stack: Ex,
-        busy: Hx,
-        newIds: rx,
-        onAct: vx
-      } = xx;
-      const {
-        t: Bx
-      } = (0, fx.J)(), [ox, cx] = (0, Kx.useState)(!1), [Tx] = Ex.items, px = Ex.items.some((xx => rx.has(xx.id))), {
-        title: hx,
-        detail: Zx
-      } = (0, tx.f)(Tx, Bx), jx = () => {
-        cx((xx => !xx))
-      };
-      return (0, bx.jsxs)("div", {
-        className: "MetaInventoryItem",
-        onClick: jx,
-        children: [px && (0, bx.jsx)("span", {
-          className: "MetaInventoryItemNew",
-          children: Bx("metaInventory:new")
-        }), (0, bx.jsxs)("div", {
-          className: "MetaInventoryItemArt",
-          children: [(0, bx.jsx)(tx.e, {
-            item: Tx
-          }), Ex.items.length > 1 && (0, bx.jsxs)("span", {
-            className: "MetaInventoryItemCount SmallTextBold",
-            children: ["\xd7", Ex.items.length]
-          })]
-        }), (0, bx.jsxs)("div", {
-          ...(0, Px.hb)(),
-          "data-pad-focusable": !0,
-          "aria-expanded": ox,
-          className: "MetaInventoryItemText",
-          onClick: xx => {
-            xx.stopPropagation(), jx()
-          },
-          children: [(0, bx.jsx)("div", {
-            className: "MetaInventoryItemTitle",
-            children: hx
-          }), (0, bx.jsx)("div", {
-            className: "MetaInventoryItemDetail",
-            children: Zx
-          }), ox && (0, bx.jsx)("div", {
-            className: "MetaInventoryItemDetail",
-            children: wx(Tx, Bx, Date.now())
-          })]
-        }), "giftDiscount" !== Tx.kind && (0, bx.jsx)("div", {
-          className: "MetaInventoryItemActionSlot",
-          onClick: xx => {
-            xx.stopPropagation()
-          },
-          children: (0, bx.jsx)(Xx, {
-            item: Tx,
-            busy: Hx,
-            onAct: vx
-          })
-        })]
-      })
-    }
-
-    function Vx(xx) {
-      let {
-        boost: Ex
-      } = xx;
-      const {
-        t: Hx
-      } = (0, fx.J)();
-      return (0, bx.jsx)("span", {
-        className: "MetaInventorySectionNote",
-        children: Hx("metaInventory:running", {
-          multiplier: Ex.multiplier,
-          minutes: Math.max(1, Math.ceil(Ex.endsInMs / 6e4))
-        })
-      })
-    }
-
-    function Ix(xx) {
-      let {
-        title: Ex,
-        stacks: Hx,
-        busy: Kx,
-        newIds: rx,
-        onAct: vx,
-        note: Bx
-      } = xx;
-      return 0 === Hx.length ? null : (0, bx.jsxs)("section", {
-        className: "MetaInventorySection",
-        children: [(0, bx.jsxs)("h2", {
-          className: "MetaInventorySectionTitle SmallTextBold",
-          children: [Ex, Bx]
-        }), (0, bx.jsx)("div", {
-          className: "MetaInventoryGrid",
-          children: Hx.map((xx => (0, bx.jsx)(gx, {
-            stack: xx,
-            busy: Kx,
-            newIds: rx,
-            onAct: vx
-          }, xx.key)))
-        })]
-      })
-    }
-
-    function lx() {
-      const {
-        t: xx
-      } = (0, fx.J)(), Ex = (0, hx.useNavigatePreserveSearch)(), Hx = (0, rx.r)(), {
-        userContext: Sx,
-        isUserContextUpdating: dx
-      } = (0, jx.c)(), ux = (0, Ax.x)(Sx), ax = (0, Ax.m)(), [Rx, tx] = (0, Kx.useState)(!1);
-      (0, Kx.useEffect)((() => {
-        Bx.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), (0, Dx.c)()
-      }), [Hx.key]);
-      const nx = () => {
-        const xx = (0, hx.getPreviousLocation)();
-        null === xx || xx.startsWith("/play") ? Ex((0, vx.h)({
-          name: Sx.getPlayerName()
-        })) : Ex(-1)
-      };
-      (0, Zx.e)(nx);
-      const wx = (0, Ax.s)();
-      (0, Kx.useEffect)((() => {
-        wx && Ex((0, vx.h)({
-          name: Sx.getPlayerName()
-        }), {
-          replace: !0
-        })
-      }), [wx, Ex, Sx]);
-      const [Xx, gx] = (0, Kx.useState)(null);
-      (0, Kx.useEffect)((() => {
-        gx(null)
-      }), [Sx]), (0, Kx.useEffect)((() => {
-        if (null === ux || null !== Xx) return;
-        const xx = ux.items.filter((xx => xx.isNew));
-        gx(xx.length < ux.items.length ? new Set(xx.map((xx => xx.id))) : qx), (0, Ax.k)(Sx, !0)
-      }), [ux, Xx, Sx]);
-      const lx = async xx => {
-        if ("giftVoucher" !== xx.kind) {
-          if ("giftDiscount" !== xx.kind) {
-            if (tx(!0), "xpBoost" === xx.kind) {
-              const Ex = await (0, Ax.p)(Sx, xx.id);
-              cx.l.showMessage("used" === Ex ? {
-                translationKey: "metaInventory:boostOn",
-                params: {
-                  minutes: String(xx.minutes)
-                }
-              } : {
-                translationKey: `metaInventory:useError_${Ex}`
-              })
-            } else {
-              const Ex = await (0, Ax.d)(Sx, xx.id);
-              cx.l.showMessage("claimed" === Ex ? {
-                translationKey: `metaInventory:goldClaimed_${xx.currency}`,
-                params: {
-                  amount: String(xx.amount)
-                }
-              } : {
-                translationKey: `metaInventory:claimError_${Ex}`
-              })
-            }
-            tx(!1)
-          }
-        } else ! function(xx) {
-          Gx.NotificationProvider.showCustomPopup({
-            body: Ex => (0, bx.jsx)(Qx, {
-              item: xx,
-              close: Ex
-            })
-          })
-        }(xx)
-      }, yx = xx => {
-        lx(xx)
-      }, Ux = null === ux ? [] : (0, Fx.d)(ux.items), kx = function() {
-        for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-        return Ux.filter((xx => Ex.includes(xx.items[0].kind)))
-      }, Mx = null === ux && (!ax || dx), Jx = null !== Xx && void 0 !== Xx ? Xx : qx;
-      return (0, bx.jsxs)("div", {
-        className: "MetaInventoryPage",
-        children: [(0, bx.jsx)("div", {
-          className: "MetaInventoryPageBackground",
-          children: (0, bx.jsx)("div", {
-            className: "MetaInventoryPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${ox})`
-            }
-          })
-        }), (0, bx.jsx)("div", {
-          className: "MetaInventoryPageHeader",
-          children: (0, bx.jsx)(Px.c, {
-            onClick: nx,
-            children: xx("general:back")
-          })
-        }), (0, bx.jsxs)("div", {
-          className: "MetaInventoryPageBody",
-          children: [(0, bx.jsxs)("h1", {
-            className: "MetaInventoryPageTitle FullyFancyText",
-            children: [(0, bx.jsx)(Yx.e, {}), xx("metaInventory:title")]
-          }), Mx && (0, bx.jsx)("div", {
-            className: "MetaInventoryPageMessage",
-            children: (0, bx.jsx)(px.d, {})
-          }), null === ux && !Mx && (0, bx.jsxs)("div", {
-            className: "MetaInventoryPageMessage",
-            children: [(0, bx.jsx)(Tx.c, {
-              name: "face-dizzy"
-            }), (0, bx.jsx)("div", {
-              className: "MetaInventoryPageMessageText",
-              children: xx("metaInventory:loadFailed")
-            }), (0, bx.jsx)(Px.f, {
-              onClick: () => {
-                (0, Ax.n)(Sx)
-              },
-              children: xx("general:tryAgain")
-            })]
-          }), null !== ux && 0 === Ux.length && (0, bx.jsxs)("div", {
-            className: "MetaInventoryPageMessage",
-            children: [(0, bx.jsx)(Yx.e, {
-              className: "MetaInventoryPageEmptyIcon"
-            }), (0, bx.jsx)("div", {
-              className: "MetaInventoryPageMessageText",
-              children: xx("metaInventory:empty")
-            }), (0, bx.jsx)("div", {
-              className: "MetaInventoryPageMessageNote",
-              children: xx("metaInventory:emptyDetail")
-            })]
-          }), null !== ux && (0, bx.jsxs)("div", {
-            className: "MetaInventorySections",
-            children: [(0, bx.jsx)(Ix, {
-              title: xx("metaInventory:boosts"),
-              stacks: kx("xpBoost"),
-              busy: Rx,
-              newIds: Jx,
-              onAct: yx,
-              note: null !== ux.runningBoost && (0, bx.jsx)(Vx, {
-                boost: ux.runningBoost
-              })
-            }), (0, bx.jsx)(Ix, {
-              title: xx("metaInventory:toGift"),
-              stacks: kx("giftVoucher", "giftDiscount"),
-              busy: Rx,
-              newIds: Jx,
-              onAct: yx
-            }), (0, bx.jsx)(Ix, {
-              title: xx("metaInventory:gold"),
-              stacks: kx("gameGold"),
-              busy: Rx,
-              newIds: Jx,
-              onAct: yx
-            })]
-          })]
-        })]
-      })
+      const op = pp.reason;
+      if (op instanceof Error) {
+        var gp;
+        const pp = `${op.name}: ${op.message}`;
+        return !(0, Zp.t)(null !== (gp = op.stack) && void 0 !== gp ? gp : "") && !(0, Zp.o)(pp) && !(0, Zp.s)(pp)
+      }
+      return "string" === typeof op && !(0, Zp.o)(op)
     }
   },
-  8935: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx,
-      g: () => vx
+  41871: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Mp
     });
-    var Kx = Hx(452),
-      rx = Hx(25);
-
-    function vx() {
-      const {
-        openEverythingMenuName: xx
-      } = (0, rx.j)(["openEverythingMenuName"]), Ex = xx === Kx.l.SETTINGS;
-      return {
-        settingsOpen: Ex,
-        otherMenuOpen: null !== xx && !Ex
+    var Zp = gp(18),
+      Tp = gp(2637),
+      zp = gp(41261),
+      Op = gp(20),
+      Dp = gp(2147),
+      ap = gp(41879),
+      Bp = gp(37774),
+      Ip = gp(11696),
+      lp = gp(2255),
+      bp = gp(41344),
+      jp = gp(3329),
+      qp = gp(41886),
+      Cp = gp(2573),
+      ip = gp(33),
+      Up = gp(41825),
+      rp = gp(9145),
+      dp = gp(5524),
+      Vp = gp(55);
+    const vp = [...Object.values(Vp.h).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      Sp = {
+        forward: "forward",
+        backward: "backward",
+        left: "left",
+        right: "right",
+        jump: "jump",
+        sprint: "sprint",
+        crouch: "crouch",
+        "primary-fire": "primary",
+        "alt-fire": "secondary",
+        "mid-fire": "middle"
+      };
+    const Rp = [
+      [1, "Mouse1"],
+      [4, "Mouse2"],
+      [2, "Mouse3"],
+      [8, "Mouse4"],
+      [16, "Mouse5"]
+    ];
+    class Fp {
+      constructor(pp) {
+        this.source = pp, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(rp.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, pp.onBindingsChanged((() => {
+          this.keyTable = null
+        })), pp.onPlayStateChanged((() => {
+          this.playStateChanged()
+        }))
       }
-    }
-
-    function Bx() {
-      rx.d.set({
-        gameState: "landingPage",
-        openEverythingMenuName: null,
-        openInGameMenuName: null
-      })
-    }
-  },
-  8939: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      switch (xx.kind) {
-        case "giftVoucher":
-          return `voucher:${xx.pack}`;
-        case "xpBoost":
-          return `boost:${xx.multiplier}:${xx.minutes}`;
-        case "giftDiscount":
-          return `discount:${xx.superGems}`;
-        case "gameGold":
-          return `gold:${xx.currency}:${xx.amount}`
+      onKey(pp) {
+        return yp(this.keyListeners, pp)
       }
-    }
-
-    function rx(xx) {
-      const Ex = new Map;
-      for (const rx of xx) {
-        var Hx;
-        const xx = Kx(rx);
-        Ex.set(xx, [...null !== (Hx = Ex.get(xx)) && void 0 !== Hx ? Hx : [], rx])
+      onUnboundKey(pp) {
+        return this.onKey(((op, gp, Zp, Tp, zp, Op) => {
+          gp && Tp && !Zp && pp(op, Op)
+        }))
       }
-      return [...Ex.entries()].map((xx => {
-        let [Ex, Hx] = xx;
-        return {
-          key: Ex,
-          items: [...Hx].sort(((xx, Ex) => {
-            var Hx, Kx;
-            return (null !== (Hx = xx.expiresAt) && void 0 !== Hx ? Hx : 1 / 0) - (null !== (Kx = Ex.expiresAt) && void 0 !== Kx ? Kx : 1 / 0) || xx.createdAt - Ex.createdAt
-          }))
+      onActions(pp) {
+        return yp(this.actionsListeners, pp)
+      }
+      onPointerLock(pp) {
+        return yp(this.pointerLockListeners, pp)
+      }
+      getActionBits() {
+        return this.actionBits
+      }
+      isPointerLocked() {
+        return this.pointerLocked
+      }
+      isHeld() {
+        if (0 !== this.actionBits) return !0;
+        const pp = this.source.now();
+        for (const [op, gp] of this.pointersDown) {
+          if (pp - gp < dp.h) return !0;
+          this.pointersDown.delete(op)
         }
-      }))
+        return !1
+      }
+      listen(pp, op) {
+        this.doc = op, this.typingTarget = op.activeElement, this.typing = this.source.isTyping(op.activeElement), this.pointerLocked = null !== op.pointerLockElement;
+        const gp = {
+          capture: !0,
+          passive: !0
+        };
+        pp.addEventListener("keydown", (pp => {
+          this.updateTyping(Ap(pp)), pp.isComposing || this.typing || this.keyDown(pp.code, pp.altKey || pp.ctrlKey || pp.metaKey)
+        }), gp), pp.addEventListener("keyup", (pp => {
+          this.typing || ("MetaLeft" === pp.code || "MetaRight" === pp.code ? this.releaseAll() : this.keyUp((0, rp.d)(pp.code)))
+        }), gp);
+        const Zp = pp => {
+          if ("pointerdown" === pp.type ? this.pointersDown.set(pp.pointerId, this.source.now()) : "pointerup" === pp.type && this.pointersDown.delete(pp.pointerId), "mouse" === pp.pointerType && pp.isTrusted) {
+            const op = ("pointerdown" === pp.type || 0 !== this.gameButtons) && this.source.isOnGame(Ap(pp));
+            this.setMouseButtons(pp.buttons, pp.altKey || pp.ctrlKey || pp.metaKey, op)
+          }
+        };
+        pp.addEventListener("pointerdown", Zp, gp), pp.addEventListener("pointermove", Zp, gp), pp.addEventListener("pointerup", Zp, gp), pp.addEventListener("pointercancel", (pp => {
+          this.pointersDown.delete(pp.pointerId)
+        }), gp), pp.addEventListener("focusin", (pp => {
+          this.updateTyping(Ap(pp))
+        }), gp), pp.addEventListener("focusout", (pp => {
+          this.updateTyping(pp.relatedTarget)
+        }), gp), pp.addEventListener("blur", (op => {
+          op.target === pp && this.releaseAll()
+        }), gp), op.addEventListener("visibilitychange", (() => {
+          op.hidden && this.releaseAll()
+        })), op.addEventListener("pointerlockchange", (() => {
+          const pp = null !== op.pointerLockElement;
+          if (pp !== this.pointerLocked) {
+            this.pointerLocked = pp;
+            const op = this.source.now();
+            for (const gp of this.pointerLockListeners) gp(pp, op)
+          }
+        }))
+      }
+      keyDown(pp, op) {
+        const gp = (0, rp.d)(pp);
+        if (0 === this.held[gp]) {
+          const pp = this.source.now();
+          this.press(gp, op, pp) && this.updateActionBits(pp)
+        }
+      }
+      keyUp(pp) {
+        const op = this.source.now();
+        this.release(pp, op) && this.updateActionBits(op)
+      }
+      setMouseButtons(pp, op, gp) {
+        const Zp = pp ^ this.mouseButtons;
+        if (0 === Zp) return;
+        const Tp = Zp & pp;
+        this.gameButtons = this.gameButtons & ~Tp & pp | (gp ? Tp : 0), this.mouseButtons = pp, this.mouseShortcut = op;
+        for (const [zp, Op] of Rp) 0 !== (Zp & zp) && (0 === (pp & zp) ? this.keyUp((0, rp.d)(Op)) : !this.typing && this.source.isInPlay() && this.keyDown(Op, op))
+      }
+      reconcile() {
+        const pp = this.playStateChangedAtMs,
+          op = this.typingTarget;
+        if (this.updateTyping(function(pp) {
+            return !1 === (null === pp || void 0 === pp ? void 0 : pp.isConnected)
+          }(op) && null !== this.doc ? this.doc.activeElement : op), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const gp = Math.max(pp, this.lastRecordMs);
+        for (let Zp = 0; Zp < this.held.length; Zp++) {
+          const pp = this.held[Zp] - 1;
+          pp >= 0 && 0 === (2 & pp) && (this.held[Zp] = 1 + (8 | pp))
+        }
+        for (const [Zp, Tp] of Rp) {
+          const pp = (0, rp.d)(Tp);
+          0 !== (this.gameButtons & Zp) && 0 === this.held[pp] && this.press(pp, this.mouseShortcut, gp)
+        }
+        this.updateActionBits(gp)
+      }
+      releaseAll() {
+        this.pointersDown.clear();
+        const pp = this.source.now();
+        let op = !1;
+        for (let gp = 0; this.heldCount > 0 && gp < this.held.length; gp++) op = this.release(gp, pp) || op;
+        this.mouseButtons = 0, this.gameButtons = 0, op && this.updateActionBits(pp)
+      }
+      press(pp, op, gp) {
+        const Zp = this.source.isInPlay(),
+          Tp = Zp ? this.getKeyTable() : null,
+          zp = null === Tp || op || 1 === Tp.bound[pp],
+          Op = null !== Tp && 0 !== Tp.actionBits[pp];
+        return this.held[pp] = 1 + (zp ? 1 : 0) + (Zp ? 2 : 0) + (Op ? 4 : 0), this.heldCount++, this.emit(pp, !0, zp, Zp, Op, gp), Op
+      }
+      playStateChanged() {
+        null === this.playStateChangedAtMs && setTimeout((() => {
+          this.reconcile()
+        }), 0), this.playStateChangedAtMs = this.source.now()
+      }
+      release(pp, op) {
+        const gp = this.held[pp];
+        return 0 !== gp && (this.held[pp] = 0, this.heldCount--, this.emit(pp, !1, 0 !== (gp - 1 & 1), 0 !== (gp - 1 & 2), 0 !== (gp - 1 & 4), op), 0 !== (gp - 1 & 10))
+      }
+      updateActionBits(pp) {
+        let op = 0;
+        if (this.heldCount > 0) {
+          const pp = this.getKeyTable().actionBits;
+          for (let gp = 0; gp < this.held.length; gp++) {
+            const Zp = this.held[gp];
+            0 !== Zp && 0 !== (Zp - 1 & 10) && (op |= pp[gp])
+          }
+        }
+        if (op !== this.actionBits) {
+          this.actionBits = op, this.lastRecordMs = Math.max(this.lastRecordMs, pp);
+          for (const gp of this.actionsListeners) gp(op, pp)
+        }
+      }
+      getKeyTable() {
+        return this.keyTable ??= function(pp, op) {
+          const gp = new Uint8Array(rp.c.length),
+            Zp = new Uint16Array(rp.c.length);
+          gp[0] = 1;
+          for (const Tp of vp) gp[(0, rp.d)(Tp)] = 1;
+          for (const [Tp, zp] of Object.entries(pp)) {
+            if (op.has(Tp)) continue;
+            const pp = Sp[Tp],
+              Op = void 0 === pp ? 0 : (0, rp.i)(pp);
+            for (const op of zp) {
+              const pp = (0, rp.d)(op);
+              gp[pp] = 1, 0 !== pp && (Zp[pp] |= Op)
+            }
+          }
+          return {
+            bound: gp,
+            actionBits: Zp
+          }
+        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
+      }
+      updateTyping(pp) {
+        this.typingTarget = pp, this.setTyping(this.source.isTyping(pp))
+      }
+      setTyping(pp) {
+        pp && !this.typing ? (this.typing = !0, this.releaseAll()) : !pp && this.typing && this.playStateChanged(), this.typing = pp
+      }
+      emit(pp, op, gp, Zp, Tp, zp) {
+        const Op = rp.c[pp];
+        this.lastRecordMs = Math.max(this.lastRecordMs, zp);
+        for (const Dp of this.keyListeners) Dp(Op, op, gp, Zp, Tp, zp)
+      }
     }
-    Hx.d(Ex, {
-      d: () => rx
-    })
+
+    function Ap(pp) {
+      var op;
+      return null !== (op = pp.composedPath()[0]) && void 0 !== op ? op : pp.target
+    }
+
+    function yp(pp, op) {
+      return pp.push(op), () => {
+        const gp = pp.indexOf(op); - 1 !== gp && pp.splice(gp, 1)
+      }
+    }
+    const sp = "replayInput",
+      Jp = new Set([...Cp.E, ...Cp.j].filter((pp => "replayViewerOpen" !== pp && "toggleFreeCam" !== pp)));
+    let Lp = null;
+
+    function kp() {
+      var pp;
+      return (null !== (pp = Tp.d.get("customButtons")) && void 0 !== pp ? pp : []).filter(Ip.d).map((pp => pp.keycode))
+    }
+
+    function Mp() {
+      return null === Lp && "0" !== String(ip.j.getItem(sp)) && (Lp = new Fp({
+        isInPlay: () => "inGame" === Zp.b.get("gameState") && !(0, Dp.r)() && !(0, zp.e)() && ! function() {
+          var pp, op;
+          return !0 === (null === (pp = (0, jp.e)()) || void 0 === pp || null === (op = pp.client) || void 0 === op ? void 0 : op.isReplayMode()) || (0, qp.c)()
+        }(),
+        isTyping: Bp.g,
+        getBindings: () => ({
+          ...Cp.x,
+          customButtons: kp(),
+          pageKeys: (0, ap.f)()
+        }),
+        ignoredActions: Jp,
+        onBindingsChanged: pp => {
+          Op.e.subscribe("customBindingsChanged", pp), Tp.d.subscribe("customButtons", pp), Tp.d.subscribeReset(pp), (0, ap.i)(pp)
+        },
+        onPlayStateChanged: pp => {
+          (0, Bp.k)(pp), (0, zp.l)(pp), (0, Dp.F)(pp), Op.e.subscribe("appManagerUpdated|gameState", pp)
+        },
+        isOnGame: pp => pp instanceof Element && (0, lp.n)(pp) && !(0, bp.o)(pp),
+        now: Up.d
+      }), Lp.listen(window, document)), Lp
+    }
   },
-  8916: () => {},
-  8921: xx => {
-    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  41344: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op,
+      g: () => Cp,
+      k: () => Tp,
+      o: () => Dp,
+      s: () => Bp,
+      t: () => bp
+    });
+    var Zp = gp(41347);
+    const Tp = "data-camera-fade",
+      zp = "data-catches-game-presses",
+      Op = "data-camera-fade-layer";
+
+    function Dp(pp) {
+      return pp instanceof Element && pp.hasAttribute(zp)
+    }
+    let ap = null;
+
+    function Bp(pp) {
+      ap = pp
+    }
+
+    function Ip() {
+      const pp = document.createElement("div"),
+        {
+          style: op
+        } = pp;
+      return op.position = "absolute", op.left = "0", op.right = "0", op.pointerEvents = "none", pp
+    }
+
+    function lp(pp) {
+      const op = Ip();
+      return op.style[pp] = "0", op.style.height = 100 * Zp.c + "%", op.style.background = "#000000", op.style.pointerEvents = "auto", bp(op), op
+    }
+
+    function bp(pp) {
+      pp.setAttribute(zp, "");
+      const op = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      pp.addEventListener("mousedown", qp), pp.addEventListener("contextmenu", jp);
+      for (const gp of op) pp.addEventListener(gp, jp);
+      return () => {
+        pp.removeAttribute(zp), pp.removeEventListener("mousedown", qp), pp.removeEventListener("contextmenu", jp);
+        for (const gp of op) pp.removeEventListener(gp, jp)
+      }
+    }
+
+    function jp(pp) {
+      pp.preventDefault(), pp.stopPropagation()
+    }
+
+    function qp(pp) {
+      jp(pp);
+      const op = document.activeElement;
+      op instanceof HTMLElement && op !== document.body && op.blur()
+    }
+    class Cp {
+      constructor(pp) {
+        this.getContainer = pp, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+      }
+      setFade(pp, op) {
+        var gp;
+        if (!this.elements && op <= 0) return;
+        const {
+          fade: Zp
+        } = this.getElements(), Tp = null !== (gp = ap) && void 0 !== gp ? gp : this.getContainer();
+        Zp.parentElement !== Tp && Tp.appendChild(Zp);
+        const zp = this.markHost(op > 0 ? ap : null, op >= 1);
+        (pp !== this.colour || op !== this.alpha || zp) && (pp !== this.colour && (Zp.style.background = pp), Zp.style.opacity = String(op), Zp.style.display = op > 0 ? "" : "none", this.fadeKeeperHosts(op), this.colour = pp, this.alpha = op)
+      }
+      fadeKeeperHosts(pp) {
+        var op;
+        const gp = null === (op = this.markedHost) || void 0 === op ? void 0 : op.parentElement;
+        if (gp)
+          for (const Zp of gp.querySelectorAll("[data-camera-keeper-host]")) Zp.style.setProperty("--camera-fade-alpha", String(pp))
+      }
+      setLetterbox(pp, op) {
+        if (pp === this.letterbox) return;
+        if (!this.elements && !pp) return;
+        const {
+          top: gp,
+          bottom: Zp
+        } = this.getElements();
+        this.letterbox = pp;
+        const Tp = !op || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        gp.style.transition = Tp, Zp.style.transition = Tp, gp.style.transform = pp ? "translateY(0)" : "translateY(-100%)", Zp.style.transform = pp ? "translateY(0)" : "translateY(100%)"
+      }
+      clear() {
+        const {
+          elements: pp
+        } = this;
+        pp && (this.markHost(null, !1), pp.fade.remove(), pp.top.remove(), pp.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+      }
+      markHost(pp, op) {
+        var gp;
+        const Zp = pp !== this.markedHost;
+        if (!Zp && op === this.markedCovered) return !1;
+        var zp, Op;
+        Zp && (null === (zp = this.markedHost) || void 0 === zp || null === (Op = zp.parentElement) || void 0 === Op || Op.removeAttribute(Tp));
+        return null === pp || void 0 === pp || null === (gp = pp.parentElement) || void 0 === gp || gp.setAttribute(Tp, op ? "covered" : ""), this.markedHost = pp, this.markedCovered = op, Zp
+      }
+      getElements() {
+        if (this.elements) return this.elements;
+        const pp = lp("top"),
+          op = lp("bottom");
+        pp.style.transform = "translateY(-100%)", op.style.transform = "translateY(100%)";
+        const gp = Ip();
+        gp.style.top = "0", gp.style.bottom = "0", gp.style.display = "none", gp.setAttribute(Op, "");
+        const Zp = this.getContainer();
+        return Zp.appendChild(pp), Zp.appendChild(op), pp.getBoundingClientRect(), this.elements = {
+          fade: gp,
+          top: pp,
+          bottom: op
+        }, this.elements
+      }
+    }
+  },
+  41347: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp,
+      e: () => Tp
+    });
+    const Zp = .12,
+      Tp = 1 - 2 * Zp
+  },
+  41879: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op,
+      f: () => Dp,
+      i: () => ap
+    });
+    const Zp = new Map,
+      Tp = [];
+
+    function zp() {
+      for (const pp of Tp) pp()
+    }
+
+    function Op(pp) {
+      var op;
+      return Zp.set(pp, (null !== (op = Zp.get(pp)) && void 0 !== op ? op : 0) + 1), zp(), () => {
+        const op = Zp.get(pp) - 1;
+        0 === op ? Zp.delete(pp) : Zp.set(pp, op), zp()
+      }
+    }
+
+    function Dp() {
+      return [...Zp.keys()]
+    }
+
+    function ap(pp) {
+      Tp.push(pp)
+    }
+  },
+  41886: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => bp,
+      d: () => Dp,
+      e: () => lp,
+      h: () => Bp,
+      j: () => Op,
+      k: () => Ip,
+      o: () => ap
+    });
+    let Zp = null,
+      Tp = null,
+      zp = null;
+
+    function Op(pp) {
+      Zp = pp
+    }
+
+    function Dp() {
+      return Zp
+    }
+
+    function ap(pp) {
+      Tp = pp
+    }
+
+    function Bp() {
+      return Tp
+    }
+
+    function Ip(pp) {
+      zp = pp
+    }
+
+    function lp() {
+      return zp
+    }
+
+    function bp() {
+      var pp, op;
+      return !0 === (null === (pp = Tp) || void 0 === pp || null === (op = pp.currentViewer) || void 0 === op ? void 0 : op.inPlayback)
+    }
+  },
+  9129: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Zp,
+      f: () => zp,
+      i: () => Tp,
+      l: () => Op,
+      m: () => ap,
+      q: () => Dp
+    });
+    const Zp = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      Tp = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      zp = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      Op = 3;
+
+    function Dp(pp) {
+      return void 0 === pp ? -1 : Tp.indexOf(pp)
+    }
+
+    function ap(pp, op) {
+      return Dp(op) > Dp(pp) ? op : pp
+    }
+  },
+  9145: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp,
+      d: () => zp,
+      h: () => Dp,
+      i: () => Bp
+    });
+    const Zp = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((pp => `Key${pp}`)), ...Array.from({
+        length: 10
+      }, ((pp, op) => `Digit${op}`)), ...Array.from({
+        length: 12
+      }, ((pp, op) => `F${op+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+        length: 10
+      }, ((pp, op) => `Numpad${op}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      Tp = new Map(Zp.map(((pp, op) => [pp, op])));
+
+    function zp(pp) {
+      var op;
+      return null !== (op = Tp.get(pp)) && void 0 !== op ? op : 0
+    }
+    const Op = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+
+    function Dp(pp) {
+      return /^Key[A-Z]$/.test(pp) ? "letter" : /^(Digit|Numpad)\d$/.test(pp) ? "digit" : Op.has(pp) ? "symbol" : null
+    }
+    const ap = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+
+    function Bp(pp) {
+      return 1 << ap.indexOf(pp)
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

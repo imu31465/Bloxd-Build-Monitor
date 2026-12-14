@@ -1,79 +1,79 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  7273: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => hx
+  7537: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => bp
     });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(1700),
-      Bx = Hx(1781),
-      ox = Hx(4761),
-      fx = Hx(799),
-      cx = Hx(4718),
-      Tx = Hx(6012),
-      px = Hx(1482);
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(1875),
+      Op = gp(1962),
+      Dp = gp(5043),
+      ap = gp(848),
+      Bp = gp(4986),
+      Ip = gp(6288),
+      lp = gp(1620);
 
-    function hx(xx) {
+    function bp(pp) {
       let {
-        game: Ex
-      } = xx;
-      const Hx = (0, fx.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Kx = (0, cx.g)(Ex, Hx),
-        hx = (0, ox.g)(Kx),
-        Px = void 0 !== hx.blurhash;
-      return (0, px.jsxs)("div", {
+        game: op
+      } = pp;
+      const gp = (0, ap.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Zp = (0, Bp.f)(op, gp),
+        bp = (0, Dp.c)(Zp),
+        jp = void 0 !== bp.blurhash;
+      return (0, lp.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [hx.isLoading && !Px && (0, px.jsx)(Bx.d, {
+        children: [bp.isLoading && !jp && (0, lp.jsx)(Op.d, {
           loaderType: "Secondary"
-        }), !hx.failed && (null !== hx.src || Px) && (0, px.jsx)("div", {
-          className: rx()("SchematicImage", Tx.f, {
-            SchematicImageFadeIn: hx.fadeIn && !Px
+        }), !bp.failed && (null !== bp.src || jp) && (0, lp.jsx)("div", {
+          className: Tp()("SchematicImage", Ip.j, {
+            SchematicImageFadeIn: bp.fadeIn && !jp
           }),
-          style: (0, Tx.d)(hx),
-          children: (0, px.jsx)(Tx.b, {
-            image: hx
+          style: (0, Ip.f)(bp),
+          children: (0, lp.jsx)(Ip.c, {
+            image: bp
           })
-        }), hx.failed && (0, px.jsx)("div", {
+        }), bp.failed && (0, lp.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, px.jsx)(vx.c, {
+          children: (0, lp.jsx)(zp.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8907: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => yx
+  9152: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => Gp
     });
-    Hx(7267);
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(452),
-      ox = Hx(1273),
-      fx = Hx(444),
-      cx = Hx(1268),
-      Tx = Hx(1391),
-      px = Hx(1834),
-      hx = Hx(6033),
-      Px = Hx(1326),
-      Zx = Hx(7273),
-      jx = Hx(4559),
-      Yx = Hx(1772),
-      Sx = Hx(6458),
-      dx = Hx(7280),
-      Gx = Hx(1781),
-      ux = Hx(1845),
-      ax = Hx(6455),
-      Rx = Hx(4235),
-      tx = Hx(7288),
-      Ax = Hx(8785),
-      bx = Hx(1870),
-      Qx = Hx(1482);
-    const nx = [{
+    gp(7529);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(432),
+      Dp = gp(1362),
+      ap = gp(421),
+      Bp = gp(1355),
+      Ip = gp(1521),
+      lp = gp(2011),
+      bp = gp(6313),
+      jp = gp(1437),
+      qp = gp(7537),
+      Cp = gp(4782),
+      ip = gp(1954),
+      Up = gp(6697),
+      rp = gp(7539),
+      dp = gp(1962),
+      Vp = gp(2023),
+      vp = gp(6694),
+      Sp = gp(4429),
+      Rp = gp(7541),
+      Fp = gp(9012),
+      Ap = gp(2050),
+      yp = gp(1620);
+    const sp = [{
         scope: "customGames",
         title: "studio:leaderboardCustomGames"
       }, {
@@ -83,407 +83,407 @@ export const modules = {
         scope: "dormantGames",
         title: "studio:leaderboardDormantGames"
       }],
-      wx = 25,
-      Dx = "scope",
-      Fx = "category",
-      Xx = "customGames";
-    const qx = 7,
-      gx = {
+      Jp = 25,
+      Lp = "scope",
+      kp = "category",
+      Mp = "customGames";
+    const np = 7,
+      Xp = {
         playsPerDay: null,
         avgPlaytimeMinutes: null,
         retention: null
       };
 
-    function Vx(xx) {
+    function mp(pp) {
       let {
-        position: Ex
-      } = xx;
-      const Hx = Ax.b[Ex];
-      return (0, Qx.jsxs)("td", {
-        className: vx()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== Hx,
-          [`StudioLeaderboardTopPosition${Ex}`]: void 0 !== Hx
+        position: op
+      } = pp;
+      const gp = Fp.e[op];
+      return (0, yp.jsxs)("td", {
+        className: zp()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== gp,
+          [`StudioLeaderboardTopPosition${op}`]: void 0 !== gp
         }),
-        children: [void 0 !== Hx && (0, Qx.jsx)("img", {
+        children: [void 0 !== gp && (0, yp.jsx)("img", {
           className: "StudioLeaderboardPositionItem",
-          src: Hx,
+          src: gp,
           alt: ""
-        }), Ex]
+        }), op]
       })
     }
 
-    function Ix(xx) {
+    function Wp(pp) {
       let {
-        discoverability: Ex
-      } = xx;
+        discoverability: op
+      } = pp;
       const {
-        playsPerDay: Hx,
-        avgPlaytimeMinutes: rx,
-        retention: vx
-      } = null === Ex ? gx : (0, hx.l)(Ex);
-      return (0, Qx.jsxs)(Kx.Fragment, {
-        children: [(0, Qx.jsx)("td", {
-          children: null !== Hx ? (0, hx.e)(Hx) : "-"
-        }), (0, Qx.jsx)("td", {
-          children: null !== rx ? (0, hx.f)(rx) : "-"
-        }), (0, Qx.jsx)("td", {
-          children: null !== vx ? (0, hx.h)(vx) : "-"
+        playsPerDay: gp,
+        avgPlaytimeMinutes: Tp,
+        retention: zp
+      } = null === op ? Xp : (0, bp.g)(op);
+      return (0, yp.jsxs)(Zp.Fragment, {
+        children: [(0, yp.jsx)("td", {
+          children: null !== gp ? (0, bp.b)(gp) : "-"
+        }), (0, yp.jsx)("td", {
+          children: null !== Tp ? (0, bp.c)(Tp) : "-"
+        }), (0, yp.jsx)("td", {
+          children: null !== zp ? (0, bp.f)(zp) : "-"
         })]
       })
     }
 
-    function lx(xx) {
+    function cp(pp) {
       let {
-        discoverability: Ex
-      } = xx;
-      return (0, Qx.jsx)("td", {
+        discoverability: op
+      } = pp;
+      return (0, yp.jsx)("td", {
         className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === Ex || void 0 === Ex ? void 0 : Ex.engagementScore) ? (0, fx.L)(Math.round(Ex.engagementScore)) : "-"
+        children: void 0 !== (null === op || void 0 === op ? void 0 : op.engagementScore) ? (0, ap.H)(Math.round(op.engagementScore)) : "-"
       })
     }
 
-    function yx() {
-      var xx, Ex;
+    function Gp() {
+      var pp, op;
       const {
-        t: Hx
-      } = (0, Tx.J)(), rx = (0, ux.useNavigatePreserveSearch)(), {
-        userContext: vx,
-        isUserContextUpdating: Ax
-      } = (0, Px.c)(), gx = (0, Rx.o)(), [yx, Ux] = (0, ax.s)(), kx = (Mx = yx.get(Dx), nx.some((xx => xx.scope === Mx)) ? Mx : Xx);
-      var Mx;
-      const Jx = function(xx) {
-          return Bx.X.includes(xx) ? xx : null
-        }(yx.get(Fx)),
-        ex = (0, ax.i)(yx.get(ax.e)),
-        [mx, Lx] = (0, Kx.useState)(null),
-        [Ox, Wx] = (0, Kx.useState)(!1);
+        t: gp
+      } = (0, Ip.D)(), Tp = (0, Vp.useNavigatePreserveSearch)(), {
+        userContext: zp,
+        isUserContextUpdating: Fp
+      } = (0, jp.d)(), Xp = (0, Sp.u)(), [Gp, wp] = (0, vp.i)(), Pp = (Hp = Gp.get(Lp), sp.some((pp => pp.scope === Hp)) ? Hp : Mp);
+      var Hp;
+      const Yp = function(pp) {
+          return Op.V.includes(pp) ? pp : null
+        }(Gp.get(kp)),
+        xp = (0, vp.e)(Gp.get(vp.c)),
+        [Qp, Ep] = (0, Zp.useState)(null),
+        [hp, tp] = (0, Zp.useState)(!1);
 
-      function ix(xx) {
-        Ux((Ex => {
-          (0, ax.m)(Ex, Dx, xx.scope === Xx ? null : xx.scope), (0, ax.m)(Ex, Fx, xx.category), (0, ax.o)(Ex, xx.page)
+      function ep(pp) {
+        wp((op => {
+          (0, vp.f)(op, Lp, pp.scope === Mp ? null : pp.scope), (0, vp.f)(op, kp, pp.category), (0, vp.h)(op, pp.page)
         }))
       }
-      const zx = !Ax && vx.playerHasRank("developer"),
-        Nx = zx && "allGames" === kx,
-        Cx = zx && "dormantGames" === kx;
-      (0, Kx.useEffect)((() => {
-        if (Ax) return;
-        let xx = !1;
-        return Lx(null), Wx(!1), px.d.getPublishedGamePreviews(vx, {
+      const fp = !Fp && zp.playerHasRank("developer"),
+        Kp = fp && "allGames" === Pp,
+        Np = fp && "dormantGames" === Pp;
+      (0, Zp.useEffect)((() => {
+        if (Fp) return;
+        let pp = !1;
+        return Ep(null), tp(!1), lp.d.getPublishedGamePreviews(zp, {
           searchQuery: null,
-          pageNumber: ex,
-          pageSize: wx,
+          pageNumber: xp,
+          pageSize: Jp,
           onlyFavouriteGames: !1,
           onlyOwnedGames: !1,
           onlyApprovedGames: !1,
           schematicIdsToExclude: [],
-          gameCategories: null !== Jx ? [Jx] : [],
+          gameCategories: null !== Yp ? [Yp] : [],
           upAndComing: !1,
-          dormantGames: Cx,
+          dormantGames: Np,
           sortByEngagementScore: !0,
-          firstPartyGameNames: Nx ? cx.b : void 0,
+          firstPartyGameNames: Kp ? Bp.d : void 0,
           includeOwners: !0
-        }).then((Ex => {
-          xx || Lx(Ex)
-        })).catch((Ex => {
-          console.error("Failed to load the studio leaderboard", Ex), xx || Wx(!0)
+        }).then((op => {
+          pp || Ep(op)
+        })).catch((op => {
+          console.error("Failed to load the studio leaderboard", op), pp || tp(!0)
         })), () => {
-          xx = !0
+          pp = !0
         }
-      }), [Ax, Nx, Cx, Jx, ex, vx]);
-      const sx = null !== (xx = null === mx || void 0 === mx ? void 0 : mx.results) && void 0 !== xx ? xx : null,
-        xE = function(xx, Ex, Hx) {
-          const [rx, vx] = (0, Kx.useState)({}), Bx = Hx ? (null !== xx && void 0 !== xx ? xx : []).flatMap((xx => "firstPartyGame" === xx.type ? [(0, ox.h)(xx.gameNameWithVariation, !0)] : [])).join(",") : "", fx = (0, Kx.useMemo)((() => "" === Bx ? [] : Bx.split(",")), [Bx]);
-          return (0, Kx.useEffect)((() => {
-            if (0 === fx.length) return void vx({});
-            let xx = !1;
-            return px.d.getGamesByAnalyticsIds(Ex, fx).then((Ex => {
-              xx || vx(Ex)
-            })).catch((xx => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", xx)
+      }), [Fp, Kp, Np, Yp, xp, zp]);
+      const po = null !== (pp = null === Qp || void 0 === Qp ? void 0 : Qp.results) && void 0 !== pp ? pp : null,
+        oo = function(pp, op, gp) {
+          const [Tp, zp] = (0, Zp.useState)({}), Op = gp ? (null !== pp && void 0 !== pp ? pp : []).flatMap((pp => "firstPartyGame" === pp.type ? [(0, Dp.e)(pp.gameNameWithVariation, !0)] : [])).join(",") : "", ap = (0, Zp.useMemo)((() => "" === Op ? [] : Op.split(",")), [Op]);
+          return (0, Zp.useEffect)((() => {
+            if (0 === ap.length) return void zp({});
+            let pp = !1;
+            return lp.d.getGamesByAnalyticsIds(op, ap).then((op => {
+              pp || zp(op)
+            })).catch((pp => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", pp)
             })), () => {
-              xx = !0
+              pp = !0
             }
-          }), [fx, Ex]), rx
-        }(sx, vx, zx),
-        EE = null !== sx ? function(xx, Ex, Hx, Kx, rx) {
-          return xx.map(((xx, vx) => {
-            var Bx;
-            const fx = Kx + vx + 1;
-            if ("customGame" === xx.type) {
-              const Ex = xx.preview;
+          }), [ap, op]), Tp
+        }(po, zp, fp),
+        go = null !== po ? function(pp, op, gp, Zp, Tp) {
+          return pp.map(((pp, zp) => {
+            var Op;
+            const ap = Zp + zp + 1;
+            if ("customGame" === pp.type) {
+              const op = pp.preview;
               return {
-                key: Ex.schematicId,
-                position: fx,
-                thumbnail: (0, Qx.jsx)(Zx.c, {
-                  game: Ex
+                key: op.schematicId,
+                position: ap,
+                thumbnail: (0, yp.jsx)(qp.e, {
+                  game: op
                 }),
-                name: Ex.name,
-                owner: xx.owner,
-                category: Ex.gameCategory,
-                ccu: Ex.ccu,
-                favourites: Ex.favourites,
-                discoverability: (0, hx.o)(Ex) ? Ex : null,
-                url: (0, bx.p)((0, ox.e)(Ex.schematicId))
+                name: op.name,
+                owner: pp.owner,
+                category: op.gameCategory,
+                ccu: op.ccu,
+                favourites: op.favourites,
+                discoverability: (0, bp.k)(op) ? op : null,
+                url: (0, Ap.q)((0, Dp.c)(op.schematicId))
               }
             }
-            const cx = xx.gameNameWithVariation,
-              Tx = (0, ox.h)(cx, !0);
+            const Bp = pp.gameNameWithVariation,
+              Ip = (0, Dp.e)(Bp, !0);
             return {
-              key: cx,
-              position: fx,
-              thumbnail: (0, Qx.jsx)(tx.c, {
-                game: cx
+              key: Bp,
+              position: ap,
+              thumbnail: (0, yp.jsx)(Rp.e, {
+                game: Bp
               }),
-              name: (0, bx.l)(cx, rx),
+              name: (0, Ap.p)(Bp, Tp),
               owner: null,
-              category: (0, bx.h)(cx),
-              ccu: (0, Rx.d)(cx, Ex),
+              category: (0, Ap.g)(Bp),
+              ccu: (0, Sp.e)(Bp, op),
               favourites: null,
-              discoverability: null !== (Bx = Hx[Tx]) && void 0 !== Bx ? Bx : null,
-              url: (0, bx.p)(Tx)
+              discoverability: null !== (Op = gp[Ip]) && void 0 !== Op ? Op : null,
+              url: (0, Ap.q)(Ip)
             }
           }))
-        }(sx, gx, xE, (ex - 1) * wx, Hx) : [],
-        HE = !Ox && null === mx,
-        KE = !HE && !Ox && 0 === EE.length,
-        rE = null !== (Ex = null === mx || void 0 === mx ? void 0 : mx.totalPages) && void 0 !== Ex ? Ex : 1;
-      return (0, Qx.jsxs)("div", {
+        }(po, Xp, oo, (xp - 1) * Jp, gp) : [],
+        Zo = !hp && null === Qp,
+        To = !Zo && !hp && 0 === go.length,
+        zo = null !== (op = null === Qp || void 0 === Qp ? void 0 : Qp.totalPages) && void 0 !== op ? op : 1;
+      return (0, yp.jsxs)("div", {
         className: "StudioPage StudioLeaderboard",
-        children: [(0, Qx.jsx)("div", {
+        children: [(0, yp.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, Qx.jsx)("h1", {
+          children: (0, yp.jsx)("h1", {
             className: "StudioPageTitle",
-            children: Hx("studio:leaderboard")
+            children: gp("studio:leaderboard")
           })
-        }), (0, Qx.jsxs)("div", {
+        }), (0, yp.jsxs)("div", {
           className: "StudioLeaderboardBanner",
-          children: [!Cx && (0, Qx.jsx)("div", {
-            children: Hx("studio:leaderboardBanner")
-          }), Cx && (0, Qx.jsx)("div", {
-            children: Hx("studio:leaderboardDormantBanner")
-          }), (0, Qx.jsx)("div", {
-            children: Hx("studio:leaderboardMetricsBanner", {
-              days: qx
+          children: [!Np && (0, yp.jsx)("div", {
+            children: gp("studio:leaderboardBanner")
+          }), Np && (0, yp.jsx)("div", {
+            children: gp("studio:leaderboardDormantBanner")
+          }), (0, yp.jsx)("div", {
+            children: gp("studio:leaderboardMetricsBanner", {
+              days: np
             })
           })]
-        }), zx && (0, Qx.jsx)("div", {
+        }), fp && (0, yp.jsx)("div", {
           className: "StudioLeaderboardScopes",
-          children: nx.map((xx => (0, Qx.jsx)(Yx.ab, {
-            active: kx === xx.scope,
+          children: sp.map((pp => (0, yp.jsx)(ip.Y, {
+            active: Pp === pp.scope,
             onClick: () => {
-              ix({
-                scope: xx.scope,
-                category: Jx,
+              ep({
+                scope: pp.scope,
+                category: Yp,
                 page: 1
               })
             },
-            children: Hx(xx.title)
-          }, xx.scope)))
-        }), (0, Qx.jsxs)("div", {
+            children: gp(pp.title)
+          }, pp.scope)))
+        }), (0, yp.jsxs)("div", {
           className: "StudioLeaderboardCategories",
-          children: [(0, Qx.jsx)(Yx.ab, {
-            active: null === Jx,
+          children: [(0, yp.jsx)(ip.Y, {
+            active: null === Yp,
             onClick: () => {
-              ix({
-                scope: kx,
+              ep({
+                scope: Pp,
                 category: null,
                 page: 1
               })
             },
-            children: Hx("studio:leaderboardAllCategories")
-          }), Bx.X.map((xx => (0, Qx.jsx)(Yx.ab, {
-            active: Jx === xx,
+            children: gp("studio:leaderboardAllCategories")
+          }), Op.V.map((pp => (0, yp.jsx)(ip.Y, {
+            active: Yp === pp,
             onClick: () => {
-              ix({
-                scope: kx,
-                category: xx,
+              ep({
+                scope: Pp,
+                category: pp,
                 page: 1
               })
             },
-            children: (0, Bx.gb)(xx)
-          }, xx)))]
-        }), HE && (0, Qx.jsx)("div", {
+            children: (0, Op.fb)(pp)
+          }, pp)))]
+        }), Zo && (0, yp.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, Qx.jsx)(Gx.d, {})
-        }), Ox && (0, Qx.jsx)("div", {
+          children: (0, yp.jsx)(dp.d, {})
+        }), hp && (0, yp.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Hx("studio:failedToLoadLeaderboard")
-        }), KE && (0, Qx.jsx)("div", {
+          children: gp("studio:failedToLoadLeaderboard")
+        }), To && (0, yp.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Hx("studio:leaderboardEmpty")
-        }), !HE && !Ox && !KE && (0, Qx.jsx)("div", {
+          children: gp("studio:leaderboardEmpty")
+        }), !Zo && !hp && !To && (0, yp.jsx)("div", {
           className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, Qx.jsx)(dx.b, {
+          children: (0, yp.jsx)(rp.b, {
             className: "StudioTable",
             columns: [{
               key: "position",
               header: "#"
             }, {
               key: "game",
-              header: Hx("general:game")
+              header: gp("general:game")
             }, {
               key: "owner",
-              header: Hx("general:owner")
-            }, ...null === Jx ? [{
+              header: gp("general:owner")
+            }, ...null === Yp ? [{
               key: "category",
-              header: Hx("general:category")
-            }] : [], ...zx ? [{
+              header: gp("general:category")
+            }] : [], ...fp ? [{
               key: "engagementScore",
               header: "engagementScore"
             }] : [], {
               key: "playsPerDay",
-              header: Hx("studio:leaderboardPlaysPerDay")
+              header: gp("studio:leaderboardPlaysPerDay")
             }, {
               key: "sessionLength",
-              header: Hx("studio:leaderboardSessionLength")
+              header: gp("studio:leaderboardSessionLength")
             }, {
               key: "retention",
-              header: Hx("studio:leaderboardSessionsPerPlayer")
-            }, ...Cx ? [] : [{
+              header: gp("studio:leaderboardSessionsPerPlayer")
+            }, ...Np ? [] : [{
               key: "ccu",
-              header: Hx("studio:metricCcu")
+              header: gp("studio:metricCcu")
             }], {
               key: "favourites",
-              header: Hx("general:favourites")
+              header: gp("general:favourites")
             }],
-            rows: EE,
-            getRowKey: xx => xx.key,
-            renderRow: xx => (0, Qx.jsxs)("tr", {
+            rows: go,
+            getRowKey: pp => pp.key,
+            renderRow: pp => (0, yp.jsxs)("tr", {
               onClick: () => {
-                rx(xx.url)
+                Tp(pp.url)
               },
-              children: [(0, Qx.jsx)(Vx, {
-                position: xx.position
-              }), (0, Qx.jsx)("td", {
-                children: (0, Qx.jsx)(tx.e, {
-                  thumbnail: xx.thumbnail,
-                  name: xx.name
+              children: [(0, yp.jsx)(mp, {
+                position: pp.position
+              }), (0, yp.jsx)("td", {
+                children: (0, yp.jsx)(Rp.h, {
+                  thumbnail: pp.thumbnail,
+                  name: pp.name
                 })
-              }), (0, Qx.jsxs)("td", {
+              }), (0, yp.jsxs)("td", {
                 className: "StudioLeaderboardOwner",
-                children: [null === xx.owner && "-", null !== xx.owner && (0, Qx.jsx)(jx.d, {
-                  playerSocialPreview: xx.owner,
+                children: [null === pp.owner && "-", null !== pp.owner && (0, yp.jsx)(Cp.g, {
+                  playerSocialPreview: pp.owner,
                   showLocation: !1,
                   opensProfileCard: !1
                 })]
-              }), null === Jx && (0, Qx.jsx)("td", {
-                children: (0, Bx.gb)(xx.category)
-              }), zx && (0, Qx.jsx)(lx, {
-                discoverability: xx.discoverability
-              }), (0, Qx.jsx)(Ix, {
-                discoverability: xx.discoverability
-              }), !Cx && (0, Qx.jsx)("td", {
-                children: null !== xx.ccu ? (0, fx.L)(xx.ccu) : "-"
-              }), (0, Qx.jsx)("td", {
-                children: null !== xx.favourites ? (0, fx.L)(xx.favourites) : "-"
+              }), null === Yp && (0, yp.jsx)("td", {
+                children: (0, Op.fb)(pp.category)
+              }), fp && (0, yp.jsx)(cp, {
+                discoverability: pp.discoverability
+              }), (0, yp.jsx)(Wp, {
+                discoverability: pp.discoverability
+              }), !Np && (0, yp.jsx)("td", {
+                children: null !== pp.ccu ? (0, ap.H)(pp.ccu) : "-"
+              }), (0, yp.jsx)("td", {
+                children: null !== pp.favourites ? (0, ap.H)(pp.favourites) : "-"
               })]
             })
           })
-        }), !Ox && (0, Qx.jsx)(Sx.d, {
+        }), !hp && (0, yp.jsx)(Up.b, {
           className: "AnimFadeIn",
-          page: ex,
-          totalPages: rE,
-          onSetPage: xx => {
-            ix({
-              scope: kx,
-              category: Jx,
-              page: xx
+          page: xp,
+          totalPages: zo,
+          onSetPage: pp => {
+            ep({
+              scope: Pp,
+              category: Yp,
+              page: pp
             })
           }
         })]
       })
     }
   },
-  7288: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx,
-      e: () => vx
+  7541: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op,
+      h: () => zp
     });
-    var Kx = Hx(1870),
-      rx = Hx(1482);
+    var Zp = gp(2050),
+      Tp = gp(1620);
 
-    function vx(xx) {
+    function zp(pp) {
       let {
-        thumbnail: Ex,
-        name: Hx
-      } = xx;
-      return (0, rx.jsxs)("div", {
+        thumbnail: op,
+        name: gp
+      } = pp;
+      return (0, Tp.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, rx.jsx)("div", {
+        children: [(0, Tp.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: Ex
-        }), (0, rx.jsx)("span", {
+          children: op
+        }), (0, Tp.jsx)("span", {
           className: "StudioTableGameName",
-          children: Hx
+          children: gp
         })]
       })
     }
 
-    function Bx(xx) {
+    function Op(pp) {
       let {
-        game: Ex
-      } = xx;
-      return (0, rx.jsx)("img", {
+        game: op
+      } = pp;
+      return (0, Tp.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, Kx.k)(Ex),
+        src: (0, Zp.o)(op),
         alt: ""
       })
     }
   },
-  8785: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Kx
+  9012: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Zp
     });
-    const Kx = {
-      1: Hx(8790),
-      2: Hx(8796),
-      3: Hx(8798)
+    const Zp = {
+      1: gp(9020),
+      2: gp(9028),
+      3: gp(9031)
     }
   },
-  7280: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox
+  7539: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Dp
     });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(1482);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(1620);
 
-    function ox(xx) {
+    function Dp(pp) {
       let {
-        columns: Ex,
-        rows: Hx,
-        getRowKey: rx,
-        renderRow: ox,
-        className: fx
-      } = xx;
-      return (0, Bx.jsxs)("table", {
-        className: vx()("Table", fx),
-        children: [(0, Bx.jsx)("thead", {
-          children: (0, Bx.jsx)("tr", {
-            children: Ex.map((xx => (0, Bx.jsx)("th", {
-              children: xx.header
-            }, xx.key)))
+        columns: op,
+        rows: gp,
+        getRowKey: Tp,
+        renderRow: Dp,
+        className: ap
+      } = pp;
+      return (0, Op.jsxs)("table", {
+        className: zp()("Table", ap),
+        children: [(0, Op.jsx)("thead", {
+          children: (0, Op.jsx)("tr", {
+            children: op.map((pp => (0, Op.jsx)("th", {
+              children: pp.header
+            }, pp.key)))
           })
-        }), (0, Bx.jsx)("tbody", {
-          children: Hx.map(((xx, Ex) => (0, Bx.jsx)(Kx.Fragment, {
-            children: ox(xx, Ex)
-          }, rx(xx))))
+        }), (0, Op.jsx)("tbody", {
+          children: gp.map(((pp, op) => (0, Op.jsx)(Zp.Fragment, {
+            children: Dp(pp, op)
+          }, Tp(pp))))
         })]
       })
     }
   },
-  7267: () => {},
-  8790: xx => {
-    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  7529: () => {},
+  9020: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  8796: xx => {
-    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  9028: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  8798: xx => {
-    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  9031: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -7301,8 +7301,8 @@
 }
 
 .SkyblockMailbox {
-  bottom: 5.5rem;
-  left: 1rem;
+  bottom: calc(5.25rem + var(--hud-inset-bottom));
+  left: calc(.75rem + var(--hud-inset-left));
   pointer-events: none;
   position: fixed;
   z-index: 7

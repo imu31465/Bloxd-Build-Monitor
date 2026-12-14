@@ -1,1043 +1,999 @@
-/*! For license information please see bvbs3a.311.61879a70.chunk.js.LICENSE.txt */
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  42043: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      getAnalytics: () => OE,
-      getGoogleAnalyticsClientId: () => NE,
-      initializeAnalytics: () => WE,
-      isSupported: () => iE,
-      logEvent: () => HH,
-      setAnalyticsCollectionEnabled: () => xH,
-      setConsent: () => KH,
-      setCurrentScreen: () => zE,
-      setDefaultEventParameters: () => EH,
-      setUserId: () => CE,
-      setUserProperties: () => sE,
-      settings: () => mE
+  43269: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      g: () => Op
     });
-    var Kx = Hx(42022),
-      rx = Hx(42040),
-      vx = Hx(42031),
-      Bx = Hx(42027);
-    let ox, fx;
-    const cx = new WeakMap,
-      Tx = new WeakMap,
-      px = new WeakMap,
-      hx = new WeakMap,
-      Px = new WeakMap;
-    let Zx = {
-      get(xx, Ex, Hx) {
-        if (xx instanceof IDBTransaction) {
-          if ("done" === Ex) return Tx.get(xx);
-          if ("objectStoreNames" === Ex) return xx.objectStoreNames || px.get(xx);
-          if ("store" === Ex) return Hx.objectStoreNames[1] ? void 0 : Hx.objectStore(Hx.objectStoreNames[0])
-        }
-        return Sx(xx[Ex])
-      },
-      set: (xx, Ex, Hx) => (xx[Ex] = Hx, !0),
-      has: (xx, Ex) => xx instanceof IDBTransaction && ("done" === Ex || "store" === Ex) || Ex in xx
-    };
+    var Zp = gp(2623);
+    let Tp = !1;
 
-    function jx(xx) {
-      return xx !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (fx || (fx = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(xx) ? function() {
-        for (var Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
-        return xx.apply(dx(this), Hx), Sx(cx.get(this))
-      } : function() {
-        for (var Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
-        return Sx(xx.apply(dx(this), Hx))
-      } : function(Ex) {
-        for (var Hx = arguments.length, Kx = new Array(Hx > 1 ? Hx - 1 : 0), rx = 1; rx < Hx; rx++) Kx[rx - 1] = arguments[rx];
-        const vx = xx.call(dx(this), Ex, ...Kx);
-        return px.set(vx, Ex.sort ? Ex.sort() : [Ex]), Sx(vx)
+    function zp() {
+      Tp = !0
+    }
+
+    function Op() {
+      Tp && (Tp = !1, (0, Zp.d)())
+    }
+  },
+  41261: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => zp,
+      h: () => Op,
+      l: () => Dp
+    });
+    let Zp = !1;
+    const Tp = [];
+
+    function zp() {
+      return Zp
+    }
+
+    function Op(pp) {
+      if (Zp === pp) return !1;
+      Zp = pp;
+      for (const op of Tp) op();
+      return !0
+    }
+
+    function Dp(pp) {
+      Tp.push(pp)
+    }
+  },
+  43068: (pp, op, gp) => {
+    gp.d(op, {
+      A: () => cp,
+      C: () => kp,
+      D: () => Wp,
+      G: () => Lp,
+      H: () => Qp,
+      K: () => xp,
+      L: () => np,
+      c: () => Ep,
+      f: () => wp,
+      i: () => sp,
+      m: () => hp,
+      p: () => Jp,
+      q: () => yp,
+      s: () => Gp,
+      t: () => Mp,
+      u: () => mp,
+      v: () => Xp,
+      w: () => fp
+    });
+    var Zp = gp(1894),
+      Tp = gp(20),
+      zp = gp(1662),
+      Op = gp(4213),
+      Dp = gp(7443),
+      ap = gp(7407),
+      Bp = gp(6202);
+    let Ip, lp = !1,
+      bp = !1,
+      jp = !1,
+      qp = !1;
+    const Cp = 1300,
+      ip = 3e3;
+    let Up = 0,
+      rp = !1,
+      dp = !1,
+      Vp = 0;
+    const vp = 2;
+    let Sp = !1,
+      Rp = !1;
+    const Fp = new Set,
+      Ap = new Set;
+
+    function yp() {
+      return lp
+    }
+
+    function sp() {
+      return dp
+    }
+
+    function Jp() {
+      return Rp
+    }
+
+    function Lp() {
+      return (0, zp.B)() && !Rp
+    }
+
+    function kp(pp) {
+      let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (pp !== Rp) {
+        Rp = pp;
+        for (const pp of [...Ap]) pp(Rp);
+        op && xp()
       }
     }
 
-    function Yx(xx) {
-      return "function" === typeof xx ? jx(xx) : (xx instanceof IDBTransaction && function(xx) {
-        if (Tx.has(xx)) return;
-        const Ex = new Promise(((Ex, Hx) => {
-          const Kx = () => {
-              xx.removeEventListener("complete", rx), xx.removeEventListener("error", vx), xx.removeEventListener("abort", vx)
-            },
-            rx = () => {
-              Ex(), Kx()
-            },
-            vx = () => {
-              Hx(xx.error || new DOMException("AbortError", "AbortError")), Kx()
-            };
-          xx.addEventListener("complete", rx), xx.addEventListener("error", vx), xx.addEventListener("abort", vx)
-        }));
-        Tx.set(xx, Ex)
-      }(xx), Ex = xx, (ox || (ox = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((xx => Ex instanceof xx)) ? new Proxy(xx, Zx) : xx);
-      var Ex
-    }
-
-    function Sx(xx) {
-      if (xx instanceof IDBRequest) return function(xx) {
-        const Ex = new Promise(((Ex, Hx) => {
-          const Kx = () => {
-              xx.removeEventListener("success", rx), xx.removeEventListener("error", vx)
-            },
-            rx = () => {
-              Ex(Sx(xx.result)), Kx()
-            },
-            vx = () => {
-              Hx(xx.error), Kx()
-            };
-          xx.addEventListener("success", rx), xx.addEventListener("error", vx)
-        }));
-        return Ex.then((Ex => {
-          Ex instanceof IDBCursor && cx.set(Ex, xx)
-        })).catch((() => {})), Px.set(Ex, xx), Ex
-      }(xx);
-      if (hx.has(xx)) return hx.get(xx);
-      const Ex = Yx(xx);
-      return Ex !== xx && (hx.set(xx, Ex), Px.set(Ex, xx)), Ex
-    }
-    const dx = xx => Px.get(xx);
-    const Gx = ["get", "getKey", "getAll", "getAllKeys", "count"],
-      ux = ["put", "add", "delete", "clear"],
-      ax = new Map;
-
-    function Rx(xx, Ex) {
-      if (!(xx instanceof IDBDatabase) || Ex in xx || "string" !== typeof Ex) return;
-      if (ax.get(Ex)) return ax.get(Ex);
-      const Hx = Ex.replace(/FromIndex$/, ""),
-        Kx = Ex !== Hx,
-        rx = ux.includes(Hx);
-      if (!(Hx in (Kx ? IDBIndex : IDBObjectStore).prototype) || !rx && !Gx.includes(Hx)) return;
-      const vx = async function(xx) {
-        const Ex = this.transaction(xx, rx ? "readwrite" : "readonly");
-        let vx = Ex.store;
-        for (var Bx = arguments.length, ox = new Array(Bx > 1 ? Bx - 1 : 0), fx = 1; fx < Bx; fx++) ox[fx - 1] = arguments[fx];
-        return Kx && (vx = vx.index(ox.shift())), (await Promise.all([vx[Hx](...ox), rx && Ex.done]))[0]
-      };
-      return ax.set(Ex, vx), vx
-    }
-    Zx = (xx => ({
-      ...xx,
-      get: (Ex, Hx, Kx) => Rx(Ex, Hx) || xx.get(Ex, Hx, Kx),
-      has: (Ex, Hx) => !!Rx(Ex, Hx) || xx.has(Ex, Hx)
-    }))(Zx);
-    const tx = "@firebase/installations",
-      Ax = "0.6.4",
-      bx = 1e4,
-      Qx = `w:${Ax}`,
-      nx = "FIS_v2",
-      wx = 36e5,
-      Dx = {
-        "missing-app-config-values": 'Missing App configuration value: "{$valueName}"',
-        "not-registered": "Firebase Installation is not registered.",
-        "installation-not-found": "Firebase Installation not found.",
-        "request-failed": '{$requestName} request failed with error "{$serverCode} {$serverStatus}: {$serverMessage}"',
-        "app-offline": "Could not process request. Application offline.",
-        "delete-pending-registration": "Can't delete installation while there is a pending registration request."
-      },
-      Fx = new vx.f("installations", "Installations", Dx);
-
-    function Xx(xx) {
-      return xx instanceof vx.j && xx.code.includes("request-failed")
-    }
-
-    function qx(xx) {
-      let {
-        projectId: Ex
-      } = xx;
-      return `https://firebaseinstallations.googleapis.com/v1/projects/${Ex}/installations`
-    }
-
-    function gx(xx) {
-      return {
-        token: xx.token,
-        requestStatus: 2,
-        expiresIn: (Ex = xx.expiresIn, Number(Ex.replace("s", "000"))),
-        creationTime: Date.now()
-      };
-      var Ex
-    }
-    async function Vx(xx, Ex) {
-      const Hx = (await Ex.json()).error;
-      return Fx.create("request-failed", {
-        requestName: xx,
-        serverCode: Hx.code,
-        serverMessage: Hx.message,
-        serverStatus: Hx.status
-      })
-    }
-
-    function Ix(xx) {
-      let {
-        apiKey: Ex
-      } = xx;
-      return new Headers({
-        "Content-Type": "application/json",
-        Accept: "application/json",
-        "x-goog-api-key": Ex
-      })
-    }
-
-    function lx(xx, Ex) {
-      let {
-        refreshToken: Hx
-      } = Ex;
-      const Kx = Ix(xx);
-      return Kx.append("Authorization", function(xx) {
-        return `${nx} ${xx}`
-      }(Hx)), Kx
-    }
-    async function yx(xx) {
-      const Ex = await xx();
-      return Ex.status >= 500 && Ex.status < 600 ? xx() : Ex
-    }
-
-    function Ux(xx) {
-      return new Promise((Ex => {
-        setTimeout(Ex, xx)
-      }))
-    }
-    const kx = /^[cdef][\w-]{21}$/;
-
-    function Mx() {
-      try {
-        const xx = new Uint8Array(17);
-        (self.crypto || self.msCrypto).getRandomValues(xx), xx[0] = 112 + xx[0] % 16;
-        const Ex = function(xx) {
-          const Ex = (Hx = xx, btoa(String.fromCharCode(...Hx)).replace(/\+/g, "-").replace(/\//g, "_"));
-          var Hx;
-          return Ex.substr(0, 22)
-        }(xx);
-        return kx.test(Ex) ? Ex : ""
-      } catch (xx) {
-        return ""
+    function Mp(pp) {
+      return Ap.add(pp), () => {
+        Ap.delete(pp)
       }
     }
 
-    function Jx(xx) {
-      return `${xx.appName}!${xx.appId}`
-    }
-    const ex = new Map;
-
-    function mx(xx, Ex) {
-      const Hx = Jx(xx);
-      Lx(Hx, Ex),
-        function(xx, Ex) {
-          const Hx = Wx();
-          Hx && Hx.postMessage({
-            key: xx,
-            fid: Ex
-          });
-          ix()
-        }(Hx, Ex)
+    function np() {
+      (0, Dp.k)(Op.q.Menu, (0, zp.B)() ? 0 : Op.q.Menu)
     }
 
-    function Lx(xx, Ex) {
-      const Hx = ex.get(xx);
-      if (Hx)
-        for (const Kx of Hx) Kx(Ex)
-    }
-    let Ox = null;
-
-    function Wx() {
-      return !Ox && "BroadcastChannel" in self && (Ox = new BroadcastChannel("[Firebase] FID Change"), Ox.onmessage = xx => {
-        Lx(xx.data.key, xx.data.fid)
-      }), Ox
+    function Xp() {
+      dp = !1, Vp = 0, np(), xp()
     }
 
-    function ix() {
-      0 === ex.size && Ox && (Ox.close(), Ox = null)
-    }
-    const zx = "firebase-installations-store";
-    let Nx = null;
-
-    function Cx() {
-      return Nx || (Nx = function(xx, Ex) {
-        let {
-          blocked: Hx,
-          upgrade: Kx,
-          blocking: rx,
-          terminated: vx
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Bx = indexedDB.open(xx, Ex),
-          ox = Sx(Bx);
-        return Kx && Bx.addEventListener("upgradeneeded", (xx => {
-          Kx(Sx(Bx.result), xx.oldVersion, xx.newVersion, Sx(Bx.transaction))
-        })), Hx && Bx.addEventListener("blocked", (() => Hx())), ox.then((xx => {
-          vx && xx.addEventListener("close", (() => vx())), rx && xx.addEventListener("versionchange", (() => rx()))
-        })).catch((() => {})), ox
-      }("firebase-installations-database", 1, {
-        upgrade: (xx, Ex) => {
-          if (0 === Ex) xx.createObjectStore(zx)
-        }
-      })), Nx
-    }
-    async function sx(xx, Ex) {
-      const Hx = Jx(xx),
-        Kx = (await Cx()).transaction(zx, "readwrite"),
-        rx = Kx.objectStore(zx),
-        vx = await rx.get(Hx);
-      return await rx.put(Ex, Hx), await Kx.done, vx && vx.fid === Ex.fid || mx(xx, Ex.fid), Ex
-    }
-    async function xE(xx) {
-      const Ex = Jx(xx),
-        Hx = (await Cx()).transaction(zx, "readwrite");
-      await Hx.objectStore(zx).delete(Ex), await Hx.done
-    }
-    async function EE(xx, Ex) {
-      const Hx = Jx(xx),
-        Kx = (await Cx()).transaction(zx, "readwrite"),
-        rx = Kx.objectStore(zx),
-        vx = await rx.get(Hx),
-        Bx = Ex(vx);
-      return void 0 === Bx ? await rx.delete(Hx) : await rx.put(Bx, Hx), await Kx.done, !Bx || vx && vx.fid === Bx.fid || mx(xx, Bx.fid), Bx
-    }
-    async function HE(xx) {
-      let Ex;
-      const Hx = await EE(xx.appConfig, (Hx => {
-        const Kx = function(xx) {
-            const Ex = xx || {
-              fid: Mx(),
-              registrationStatus: 0
-            };
-            return vE(Ex)
-          }(Hx),
-          rx = function(xx, Ex) {
-            if (0 === Ex.registrationStatus) {
-              if (!navigator.onLine) {
-                return {
-                  installationEntry: Ex,
-                  registrationPromise: Promise.reject(Fx.create("app-offline"))
-                }
-              }
-              const Hx = {
-                  fid: Ex.fid,
-                  registrationStatus: 1,
-                  registrationTime: Date.now()
-                },
-                Kx = async function(xx, Ex) {
-                  try {
-                    const Hx = await async function(xx, Ex) {
-                      let {
-                        appConfig: Hx,
-                        heartbeatServiceProvider: Kx
-                      } = xx, {
-                        fid: rx
-                      } = Ex;
-                      const vx = qx(Hx),
-                        Bx = Ix(Hx),
-                        ox = Kx.getImmediate({
-                          optional: !0
-                        });
-                      if (ox) {
-                        const xx = await ox.getHeartbeatsHeader();
-                        xx && Bx.append("x-firebase-client", xx)
-                      }
-                      const fx = {
-                          fid: rx,
-                          authVersion: nx,
-                          appId: Hx.appId,
-                          sdkVersion: Qx
-                        },
-                        cx = {
-                          method: "POST",
-                          headers: Bx,
-                          body: JSON.stringify(fx)
-                        },
-                        Tx = await yx((() => fetch(vx, cx)));
-                      if (Tx.ok) {
-                        const xx = await Tx.json();
-                        return {
-                          fid: xx.fid || rx,
-                          registrationStatus: 2,
-                          refreshToken: xx.refreshToken,
-                          authToken: gx(xx.authToken)
-                        }
-                      }
-                      throw await Vx("Create Installation", Tx)
-                    }(xx, Ex);
-                    return sx(xx.appConfig, Hx)
-                  } catch (Hx) {
-                    throw Xx(Hx) && 409 === Hx.customData.serverCode ? await xE(xx.appConfig) : await sx(xx.appConfig, {
-                      fid: Ex.fid,
-                      registrationStatus: 0
-                    }), Hx
-                  }
-                }(xx, Hx);
-              return {
-                installationEntry: Hx,
-                registrationPromise: Kx
-              }
-            }
-            return 1 === Ex.registrationStatus ? {
-              installationEntry: Ex,
-              registrationPromise: KE(xx)
-            } : {
-              installationEntry: Ex
-            }
-          }(xx, Kx);
-        return Ex = rx.registrationPromise, rx.installationEntry
-      }));
-      return "" === Hx.fid ? {
-        installationEntry: await Ex
-      } : {
-        installationEntry: Hx,
-        registrationPromise: Ex
+    function mp(pp) {
+      return Fp.add(pp), () => {
+        Fp.delete(pp)
       }
     }
-    async function KE(xx) {
-      let Ex = await rE(xx.appConfig);
-      for (; 1 === Ex.registrationStatus;) await Ux(100), Ex = await rE(xx.appConfig);
-      if (0 === Ex.registrationStatus) {
-        const {
-          installationEntry: Ex,
-          registrationPromise: Hx
-        } = await HE(xx);
-        return Hx || Ex
-      }
-      return Ex
+
+    function Wp(pp) {
+      bp = !1, pp !== lp && (lp = pp, qp = !1, clearTimeout(Ip), jp = !lp && Sp, lp ? (rp = !1, dp = !1, Vp = 0) : Lp() && !Sp && (dp = !0), Sp = !1, lp && !Lp() && ep(), Kp(), jp && xp())
     }
 
-    function rE(xx) {
-      return EE(xx, (xx => {
-        if (!xx) throw Fx.create("installation-not-found");
-        return vE(xx)
-      }))
+    function cp(pp) {
+      pp !== rp && (rp = pp, pp || xp())
     }
 
-    function vE(xx) {
-      return 1 === (Ex = xx).registrationStatus && Ex.registrationTime + bx < Date.now() ? {
-        fid: xx.fid,
-        registrationStatus: 0
-      } : xx;
-      var Ex
-    }
-    async function BE(xx, Ex) {
-      let {
-        appConfig: Hx,
-        heartbeatServiceProvider: Kx
-      } = xx;
-      const rx = function(xx, Ex) {
-          let {
-            fid: Hx
-          } = Ex;
-          return `${qx(xx)}/${Hx}/authTokens:generate`
-        }(Hx, Ex),
-        vx = lx(Hx, Ex),
-        Bx = Kx.getImmediate({
-          optional: !0
-        });
-      if (Bx) {
-        const xx = await Bx.getHeartbeatsHeader();
-        xx && vx.append("x-firebase-client", xx)
-      }
-      const ox = {
-          installation: {
-            sdkVersion: Qx,
-            appId: Hx.appId
-          }
-        },
-        fx = {
-          method: "POST",
-          headers: vx,
-          body: JSON.stringify(ox)
-        },
-        cx = await yx((() => fetch(rx, fx)));
-      if (cx.ok) {
-        return gx(await cx.json())
-      }
-      throw await Vx("Generate Auth Token", cx)
-    }
-    async function oE(xx) {
-      let Ex, Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Kx = await EE(xx.appConfig, (Kx => {
-        if (!cE(Kx)) throw Fx.create("not-registered");
-        const rx = Kx.authToken;
-        if (!Hx && function(xx) {
-            return 2 === xx.requestStatus && ! function(xx) {
-              const Ex = Date.now();
-              return Ex < xx.creationTime || xx.creationTime + xx.expiresIn < Ex + wx
-            }(xx)
-          }(rx)) return Kx;
-        if (1 === rx.requestStatus) return Ex = async function(xx, Ex) {
-          let Hx = await fE(xx.appConfig);
-          for (; 1 === Hx.authToken.requestStatus;) await Ux(100), Hx = await fE(xx.appConfig);
-          const Kx = Hx.authToken;
-          return 0 === Kx.requestStatus ? oE(xx, Ex) : Kx
-        }(xx, Hx), Kx;
-        {
-          if (!navigator.onLine) throw Fx.create("app-offline");
-          const Hx = function(xx) {
-            const Ex = {
-              requestStatus: 1,
-              requestTime: Date.now()
-            };
-            return Object.assign(Object.assign({}, xx), {
-              authToken: Ex
-            })
-          }(Kx);
-          return Ex = async function(xx, Ex) {
-            try {
-              const Hx = await BE(xx, Ex),
-                Kx = Object.assign(Object.assign({}, Ex), {
-                  authToken: Hx
-                });
-              return await sx(xx.appConfig, Kx), Hx
-            } catch (Hx) {
-              if (!Xx(Hx) || 401 !== Hx.customData.serverCode && 404 !== Hx.customData.serverCode) {
-                const Hx = Object.assign(Object.assign({}, Ex), {
-                  authToken: {
-                    requestStatus: 0
-                  }
-                });
-                await sx(xx.appConfig, Hx)
-              } else await xE(xx.appConfig);
-              throw Hx
-            }
-          }(xx, Hx), Hx
-        }
-      }));
-      return Ex ? await Ex : Kx.authToken
+    function Gp() {
+      bp = !1, qp || !0 !== (0, Bp.k)() || (qp = !0, clearTimeout(Ip), Ip = setTimeout(Pp, Cp))
     }
 
-    function fE(xx) {
-      return EE(xx, (xx => {
-        if (!cE(xx)) throw Fx.create("not-registered");
-        const Ex = xx.authToken;
-        return 1 === (Hx = Ex).requestStatus && Hx.requestTime + bx < Date.now() ? Object.assign(Object.assign({}, xx), {
-          authToken: {
-            requestStatus: 0
-          }
-        }) : xx;
-        var Hx
-      }))
+    function wp() {
+      return (!bp || performance.now() - Up > ip) && (bp = (0, ap.L)().lockPointer(), Up = performance.now()), bp
     }
 
-    function cE(xx) {
-      return void 0 !== xx && 2 === xx.registrationStatus
-    }
-    async function TE(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Hx = xx;
-      await async function(xx) {
-        const {
-          registrationPromise: Ex
-        } = await HE(xx);
-        Ex && await Ex
-      }(Hx);
-      return (await oE(Hx, Ex)).token
+    function Pp() {
+      Hp() && Yp() && wp()
     }
 
-    function pE(xx) {
-      return Fx.create("missing-app-config-values", {
-        valueName: xx
-      })
-    }
-    const hE = "installations",
-      PE = xx => {
-        const Ex = xx.getProvider("app").getImmediate(),
-          Hx = function(xx) {
-            if (!xx || !xx.options) throw pE("App Configuration");
-            if (!xx.name) throw pE("App Name");
-            const Ex = ["projectId", "apiKey", "appId"];
-            for (const Hx of Ex)
-              if (!xx.options[Hx]) throw pE(Hx);
-            return {
-              appName: xx.name,
-              projectId: xx.options.projectId,
-              apiKey: xx.options.apiKey,
-              appId: xx.options.appId
-            }
-          }(Ex);
-        return {
-          app: Ex,
-          appConfig: Hx,
-          heartbeatServiceProvider: (0, Kx.A)(Ex, "heartbeat"),
-          _delete: () => Promise.resolve()
-        }
-      },
-      ZE = xx => {
-        const Ex = xx.getProvider("app").getImmediate(),
-          Hx = (0, Kx.A)(Ex, hE).getImmediate();
-        return {
-          getId: () => async function(xx) {
-            const Ex = xx,
-              {
-                installationEntry: Hx,
-                registrationPromise: Kx
-              } = await HE(Ex);
-            return Kx ? Kx.catch(console.error) : oE(Ex).catch(console.error), Hx.fid
-          }(Hx),
-          getToken: xx => TE(Hx, xx)
-        }
-      };
-    (0, Kx.D)(new Bx.f(hE, PE, "PUBLIC")), (0, Kx.D)(new Bx.f("installations-internal", ZE, "PRIVATE")), (0, Kx.T)(tx, Ax), (0, Kx.T)(tx, Ax, "esm2017");
-    const jE = "analytics",
-      YE = "https://www.googletagmanager.com/gtag/js",
-      SE = new rx.g("@firebase/analytics"),
-      dE = {
-        "already-exists": "A Firebase Analytics instance with the appId {$id}  already exists. Only one Firebase Analytics instance can be created for each appId.",
-        "already-initialized": "initializeAnalytics() cannot be called again with different options than those it was initially called with. It can be called again with the same options to return the existing instance, or getAnalytics() can be used to get a reference to the already-intialized instance.",
-        "already-initialized-settings": "Firebase Analytics has already been initialized.settings() must be called before initializing any Analytics instanceor it will have no effect.",
-        "interop-component-reg-failed": "Firebase Analytics Interop Component failed to instantiate: {$reason}",
-        "invalid-analytics-context": "Firebase Analytics is not supported in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
-        "indexeddb-unavailable": "IndexedDB unavailable or restricted in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
-        "fetch-throttle": "The config fetch request timed out while in an exponential backoff state. Unix timestamp in milliseconds when fetch request throttling ends: {$throttleEndTimeMillis}.",
-        "config-fetch-failed": "Dynamic config fetch failed: [{$httpStatus}] {$responseMessage}",
-        "no-api-key": 'The "apiKey" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid API key.',
-        "no-app-id": 'The "appId" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid app ID.',
-        "no-client-id": 'The "client_id" field is empty.',
-        "invalid-gtag-resource": "Trusted Types detected an invalid gtag resource: {$gtagURL}."
-      },
-      GE = new vx.f("analytics", "Analytics", dE);
-
-    function uE(xx) {
-      if (!xx.startsWith(YE)) {
-        const Ex = GE.create("invalid-gtag-resource", {
-          gtagURL: xx
-        });
-        return SE.warn(Ex.message), ""
-      }
-      return xx
+    function Hp() {
+      return Lp() && !lp && !rp && !(0, Zp.j)()
     }
 
-    function aE(xx) {
-      return Promise.all(xx.map((xx => xx.catch((xx => xx)))))
+    function Yp() {
+      return jp && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, Bp.d)()
     }
 
-    function RE(xx, Ex) {
-      const Hx = function(xx, Ex) {
-          let Hx;
-          return window.trustedTypes && (Hx = window.trustedTypes.createPolicy(xx, Ex)), Hx
-        }("firebase-js-sdk-policy", {
-          createScriptURL: uE
-        }),
-        Kx = document.createElement("script"),
-        rx = `${YE}?l=${xx}&id=${Ex}`;
-      Kx.src = Hx ? null === Hx || void 0 === Hx ? void 0 : Hx.createScriptURL(rx) : rx, Kx.async = !0, document.head.appendChild(Kx)
+    function xp() {
+      Lp() ? Hp() && !dp && Yp() && wp() : lp && !Sp && ep()
     }
 
-    function tE(xx, Ex, Hx, Kx) {
-      return async function(rx) {
-        try {
-          for (var vx = arguments.length, Bx = new Array(vx > 1 ? vx - 1 : 0), ox = 1; ox < vx; ox++) Bx[ox - 1] = arguments[ox];
-          if ("event" === rx) {
-            const [Kx, rx] = Bx;
-            await async function(xx, Ex, Hx, Kx, rx) {
-              try {
-                let vx = [];
-                if (rx && rx.send_to) {
-                  let xx = rx.send_to;
-                  Array.isArray(xx) || (xx = [xx]);
-                  const Kx = await aE(Hx);
-                  for (const Hx of xx) {
-                    const xx = Kx.find((xx => xx.measurementId === Hx)),
-                      rx = xx && Ex[xx.appId];
-                    if (!rx) {
-                      vx = [];
-                      break
-                    }
-                    vx.push(rx)
-                  }
-                }
-                0 === vx.length && (vx = Object.values(Ex)), await Promise.all(vx), xx("event", Kx, rx || {})
-              } catch (vx) {
-                SE.error(vx)
-              }
-            }(xx, Ex, Hx, Kx, rx)
-          } else if ("config" === rx) {
-            const [rx, vx] = Bx;
-            await async function(xx, Ex, Hx, Kx, rx, vx) {
-              const Bx = Kx[rx];
-              try {
-                if (Bx) await Ex[Bx];
-                else {
-                  const xx = (await aE(Hx)).find((xx => xx.measurementId === rx));
-                  xx && await Ex[xx.appId]
-                }
-              } catch (ox) {
-                SE.error(ox)
-              }
-              xx("config", rx, vx)
-            }(xx, Ex, Hx, Kx, rx, vx)
-          } else if ("consent" === rx) {
-            const [Ex] = Bx;
-            xx("consent", "update", Ex)
-          } else if ("get" === rx) {
-            const [Ex, Hx, Kx] = Bx;
-            xx("get", Ex, Hx, Kx)
-          } else if ("set" === rx) {
-            const [Ex] = Bx;
-            xx("set", Ex)
-          } else xx(rx, ...Bx)
-        } catch (fx) {
-          SE.error(fx)
-        }
+    function Qp() {
+      dp ? (0, Bp.h)() ? tp() : Vp = vp : xp()
+    }
+
+    function Ep() {
+      Vp > 0 && 0 === --Vp && tp()
+    }
+
+    function hp() {
+      Vp = 0
+    }
+
+    function tp() {
+      Hp() && !0 === (0, Bp.k)() && wp()
+    }
+
+    function ep() {
+      Sp = !0, (0, ap.L)().unlockPointer()
+    }
+
+    function fp() {
+      bp = !1, jp = !1, qp = !1, clearTimeout(Ip), rp = !1, dp = !1, Vp = 0, Sp = !1;
+      const pp = lp;
+      lp = !1, pp && Kp()
+    }
+
+    function Kp() {
+      for (const pp of [...Fp]) pp(lp);
+      Tp.e.Zl("pointerLockUpdate", lp)
+    }
+  },
+  41886: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => bp,
+      d: () => Dp,
+      e: () => lp,
+      h: () => Bp,
+      j: () => Op,
+      k: () => Ip,
+      o: () => ap
+    });
+    let Zp = null,
+      Tp = null,
+      zp = null;
+
+    function Op(pp) {
+      Zp = pp
+    }
+
+    function Dp() {
+      return Zp
+    }
+
+    function ap(pp) {
+      Tp = pp
+    }
+
+    function Bp() {
+      return Tp
+    }
+
+    function Ip(pp) {
+      zp = pp
+    }
+
+    function lp() {
+      return zp
+    }
+
+    function bp() {
+      var pp, op;
+      return !0 === (null === (pp = Tp) || void 0 === pp || null === (op = pp.currentViewer) || void 0 === op ? void 0 : op.inPlayback)
+    }
+  },
+  43258: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op,
+      g: () => zp,
+      i: () => Dp
+    });
+    var Zp = gp(42882),
+      Tp = gp(40925);
+    new Set(Object.keys({
+      glCalls: !0,
+      glDraws: !0,
+      glBufferBinds: !0,
+      glRangeBinds: !0,
+      glAttributes: !0,
+      glUniforms: !0,
+      glBufferWrites: !0,
+      glBufferBytes: !0,
+      glTextureUploads: !0,
+      glTextureBytes: !0,
+      glPrograms: !0,
+      glTextureBinds: !0
+    }));
+
+    function zp(pp) {
+      if (pp.queries.drawCensus() < Zp.xb.BYTES) return null;
+      const op = pp.memoryData(pp.scratch(), Zp.xb.BYTES, 4, "the draw census");
+      return null === op ? null : {
+        terrainOpaque: Zp.xb.terrainOpaque(op, 0),
+        terrainTransparent: Zp.xb.terrainTransparent(op, 0),
+        terrainPack: Zp.xb.terrainPack(op, 0),
+        earthSky: Zp.xb.earthSky(op, 0),
+        skyMeshes: Zp.xb.skyMeshes(op, 0),
+        regular: Zp.xb.regular(op, 0),
+        thin: Zp.xb.thin(op, 0),
+        line: Zp.xb.line(op, 0),
+        text: Zp.xb.text(op, 0),
+        particles: Zp.xb.particles(op, 0),
+        terrainParts: Zp.xb.terrainParts(op, 0),
+        terrainCompiling: Zp.xb.terrainCompiling(op, 0),
+        ringCopiesMax: Zp.xb.ringCopiesMax(op, 0),
+        ringBusyWrites: Zp.xb.ringBusyWrites(op, 0),
+        glCalls: Zp.xb.glCalls(op, 0),
+        glDraws: Zp.xb.glDraws(op, 0),
+        glBufferBinds: Zp.xb.glBufferBinds(op, 0),
+        glRangeBinds: Zp.xb.glRangeBinds(op, 0),
+        glAttributes: Zp.xb.glAttributes(op, 0),
+        glUniforms: Zp.xb.glUniforms(op, 0),
+        glBufferWrites: Zp.xb.glBufferWrites(op, 0),
+        glBufferBytes: Zp.xb.glBufferBytes(op, 0),
+        glTextureUploads: Zp.xb.glTextureUploads(op, 0),
+        glTextureBytes: Zp.xb.glTextureBytes(op, 0),
+        glPrograms: Zp.xb.glPrograms(op, 0),
+        glTextureBinds: Zp.xb.glTextureBinds(op, 0)
       }
     }
-    const AE = new class {
-      constructor() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
-        this.throttleMetadata = xx, this.intervalMillis = Ex
-      }
-      getThrottleMetadata(xx) {
-        return this.throttleMetadata[xx]
-      }
-      setThrottleMetadata(xx, Ex) {
-        this.throttleMetadata[xx] = Ex
-      }
-      deleteThrottleMetadata(xx) {
-        delete this.throttleMetadata[xx]
-      }
-    };
 
-    function bE(xx) {
-      return new Headers({
-        Accept: "application/json",
-        "x-goog-api-key": xx
-      })
-    }
-    async function QE(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AE,
-        Hx = arguments.length > 2 ? arguments[2] : void 0;
+    function Op(pp) {
       const {
-        appId: Kx,
-        apiKey: rx,
-        measurementId: vx
-      } = xx.options;
-      if (!Kx) throw GE.create("no-app-id");
-      if (!rx) {
-        if (vx) return {
-          measurementId: vx,
-          appId: Kx
-        };
-        throw GE.create("no-api-key")
-      }
-      const Bx = Ex.getThrottleMetadata(Kx) || {
-          backoffCount: 0,
-          throttleEndTimeMillis: Date.now()
-        },
-        ox = new wE;
-      return setTimeout((async () => {
-        ox.abort()
-      }), void 0 !== Hx ? Hx : 6e4), nE({
-        appId: Kx,
-        apiKey: rx,
-        measurementId: vx
-      }, Bx, ox, Ex)
-    }
-    async function nE(xx, Ex, Hx) {
-      let {
-        throttleEndTimeMillis: Kx,
-        backoffCount: rx
-      } = Ex, Bx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : AE;
-      var ox;
-      const {
-        appId: fx,
-        measurementId: cx
-      } = xx;
-      try {
-        await
-        function(xx, Ex) {
-          return new Promise(((Hx, Kx) => {
-            const rx = Math.max(Ex - Date.now(), 0),
-              vx = setTimeout(Hx, rx);
-            xx.addEventListener((() => {
-              clearTimeout(vx), Kx(GE.create("fetch-throttle", {
-                throttleEndTimeMillis: Ex
-              }))
-            }))
-          }))
-        }(Hx, Kx)
-      } catch (Tx) {
-        if (cx) return SE.warn(`Timed out fetching this Firebase app's measurement ID from the server. Falling back to the measurement ID ${cx} provided in the "measurementId" field in the local Firebase config. [${null===Tx||void 0===Tx?void 0:Tx.message}]`), {
-          appId: fx,
-          measurementId: cx
-        };
-        throw Tx
-      }
-      try {
-        const Ex = await async function(xx) {
-          var Ex;
-          const {
-            appId: Hx,
-            apiKey: Kx
-          } = xx, rx = {
-            method: "GET",
-            headers: bE(Kx)
-          }, vx = "https://firebase.googleapis.com/v1alpha/projects/-/apps/{app-id}/webConfig".replace("{app-id}", Hx), Bx = await fetch(vx, rx);
-          if (200 !== Bx.status && 304 !== Bx.status) {
-            let xx = "";
-            try {
-              const Hx = await Bx.json();
-              (null === (Ex = Hx.error) || void 0 === Ex ? void 0 : Ex.message) && (xx = Hx.error.message)
-            } catch (ox) {}
-            throw GE.create("config-fetch-failed", {
-              httpStatus: Bx.status,
-              responseMessage: xx
-            })
-          }
-          return Bx.json()
-        }(xx);
-        return Bx.deleteThrottleMetadata(fx), Ex
-      } catch (Tx) {
-        const Ex = Tx;
-        if (! function(xx) {
-            if (!(xx instanceof vx.j) || !xx.customData) return !1;
-            const Ex = Number(xx.customData.httpStatus);
-            return 429 === Ex || 500 === Ex || 503 === Ex || 504 === Ex
-          }(Ex)) {
-          if (Bx.deleteThrottleMetadata(fx), cx) return SE.warn(`Failed to fetch this Firebase app's measurement ID from the server. Falling back to the measurement ID ${cx} provided in the "measurementId" field in the local Firebase config. [${null===Ex||void 0===Ex?void 0:Ex.message}]`), {
-            appId: fx,
-            measurementId: cx
-          };
-          throw Tx
-        }
-        const Kx = 503 === Number(null === (ox = null === Ex || void 0 === Ex ? void 0 : Ex.customData) || void 0 === ox ? void 0 : ox.httpStatus) ? (0, vx.t)(rx, Bx.intervalMillis, 30) : (0, vx.t)(rx, Bx.intervalMillis),
-          px = {
-            throttleEndTimeMillis: Date.now() + Kx,
-            backoffCount: rx + 1
-          };
-        return Bx.setThrottleMetadata(fx, px), SE.debug(`Calling attemptFetch again in ${Kx} millis`), nE(xx, px, Hx, Bx)
-      }
-    }
-    class wE {
-      constructor() {
-        this.listeners = []
-      }
-      addEventListener(xx) {
-        this.listeners.push(xx)
-      }
-      abort() {
-        this.listeners.forEach((xx => xx()))
-      }
-    }
-    let DE, FE;
-
-    function XE(xx) {
-      FE = xx
+        terrainOpaque: op,
+        terrainTransparent: gp,
+        earthSky: Zp,
+        skyMeshes: Tp,
+        regular: zp,
+        thin: Op,
+        line: Dp,
+        text: ap,
+        particles: Bp
+      } = pp;
+      return op + gp + Zp + Tp + zp + Op + Dp + ap + Bp
     }
 
-    function qE(xx) {
-      DE = xx
-    }
-    async function gE(xx, Ex, Hx, Kx, rx, Bx, ox) {
-      var fx;
-      const cx = QE(xx);
-      cx.then((Ex => {
-        Hx[Ex.measurementId] = Ex.appId, xx.options.measurementId && Ex.measurementId !== xx.options.measurementId && SE.warn(`The measurement ID in the local Firebase config (${xx.options.measurementId}) does not match the measurement ID fetched from the server (${Ex.measurementId}). To ensure analytics events are always sent to the correct Analytics property, update the measurement ID field in the local config or remove it from the local config.`)
-      })).catch((xx => SE.error(xx))), Ex.push(cx);
-      const Tx = async function() {
-        if (!(0, vx.W)()) return SE.warn(GE.create("indexeddb-unavailable", {
-          errorInfo: "IndexedDB is not available in this environment."
-        }).message), !1;
-        try {
-          await (0, vx.hb)()
-        } catch (xx) {
-          return SE.warn(GE.create("indexeddb-unavailable", {
-            errorInfo: null === xx || void 0 === xx ? void 0 : xx.toString()
-          }).message), !1
-        }
-        return !0
-      }().then((xx => xx ? Kx.getId() : void 0)), [px, hx] = await Promise.all([cx, Tx]);
-      (function(xx) {
-        const Ex = window.document.getElementsByTagName("script");
-        for (const Hx of Object.values(Ex))
-          if (Hx.src && Hx.src.includes(YE) && Hx.src.includes(xx)) return Hx;
-        return null
-      })(Bx) || RE(Bx, px.measurementId), FE && (rx("consent", "default", FE), XE(void 0)), rx("js", new Date);
-      const Px = null !== (fx = null === ox || void 0 === ox ? void 0 : ox.config) && void 0 !== fx ? fx : {};
-      return Px.origin = "firebase", Px.update = !0, null != hx && (Px.firebase_id = hx), rx("config", px.measurementId, Px), DE && (rx("set", DE), qE(void 0)), px.measurementId
-    }
-    class VE {
-      constructor(xx) {
-        this.app = xx
-      }
-      _delete() {
-        return delete IE[this.app.options.appId], Promise.resolve()
-      }
-    }
-    let IE = {},
-      lE = [];
-    const yE = {};
-    let UE, kE, ME = "dataLayer",
-      JE = "gtag",
-      eE = !1;
-
-    function mE(xx) {
-      if (eE) throw GE.create("already-initialized");
-      xx.dataLayerName && (ME = xx.dataLayerName), xx.gtagName && (JE = xx.gtagName)
-    }
-
-    function LE(xx, Ex, Hx) {
-      ! function() {
-        const xx = [];
-        if ((0, vx.O)() && xx.push("This is a browser extension environment."), (0, vx.m)() || xx.push("Cookies are not available."), xx.length > 0) {
-          const Ex = xx.map(((xx, Ex) => `(${Ex+1}) ${xx}`)).join(" "),
-            Hx = GE.create("invalid-analytics-context", {
-              errorInfo: Ex
-            });
-          SE.warn(Hx.message)
-        }
-      }();
-      const Kx = xx.options.appId;
-      if (!Kx) throw GE.create("no-app-id");
-      if (!xx.options.apiKey) {
-        if (!xx.options.measurementId) throw GE.create("no-api-key");
-        SE.warn(`The "apiKey" field is empty in the local Firebase config. This is needed to fetch the latest measurement ID for this Firebase app. Falling back to the measurement ID ${xx.options.measurementId} provided in the "measurementId" field in the local Firebase config.`)
-      }
-      if (null != IE[Kx]) throw GE.create("already-exists", {
-        id: Kx
-      });
-      if (!eE) {
-        ! function(xx) {
-          let Ex = [];
-          Array.isArray(window[xx]) ? Ex = window[xx] : window[xx] = Ex
-        }(ME);
+    function Dp() {
+      const pp = (0, Tp.h)();
+      return !0 === (null === pp || void 0 === pp ? void 0 : pp.isCoreRunning) ? function(pp) {
+        const op = zp(pp);
+        if (null === op) return [];
         const {
-          wrappedGtag: xx,
-          gtagCore: Ex
-        } = function(xx, Ex, Hx, Kx, rx) {
-          let vx = function() {
-            for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-            window[Kx].push(arguments)
-          };
-          return window[rx] && "function" === typeof window[rx] && (vx = window[rx]), window[rx] = tE(vx, xx, Ex, Hx), {
-            gtagCore: vx,
-            wrappedGtag: window[rx]
-          }
-        }(IE, lE, yE, ME, JE);
-        kE = xx, UE = Ex, eE = !0
-      }
-      IE[Kx] = gE(xx, lE, yE, Ex, UE, ME, Hx);
-      return new VE(xx)
+          terrainOpaque: gp,
+          terrainTransparent: Zp,
+          terrainPack: Tp,
+          earthSky: Dp,
+          skyMeshes: ap,
+          regular: Bp,
+          thin: Ip,
+          line: lp,
+          text: bp,
+          particles: jp
+        } = op;
+        return [{
+          label: "Drawn",
+          value: `${Op(op)}`
+        }, {
+          label: "Terrain",
+          value: `${gp} opaque / ${Zp} transparent (${Tp} shader pack)`
+        }, {
+          label: "Meshes / Thin bases",
+          value: `${Bp} / ${Ip}`
+        }, {
+          label: "Text / Lines",
+          value: `${bp} / ${lp}`
+        }, {
+          label: "Sky / Particles",
+          value: `${Dp+ap} / ${jp}`
+        }]
+      }(pp.api) : []
+    }
+  },
+  43225: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Cp,
+      e: () => jp,
+      g: () => qp
+    });
+    var Zp = gp(2627),
+      Tp = gp(11669),
+      zp = gp(1670),
+      Op = gp(40925),
+      Dp = gp(42912),
+      ap = gp(42921),
+      Bp = gp(42936);
+    const Ip = new zp.b;
+    let lp = !1;
+
+    function bp(pp) {
+      const op = (0, Op.h)();
+      return null !== op && +pp === op.api.localId
     }
 
-    function OE() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, Kx.M)();
-      xx = (0, vx.J)(xx);
-      const Ex = (0, Kx.A)(xx, jE);
-      return Ex.isInitialized() ? Ex.getImmediate() : WE(xx)
+    function jp() {
+      lp || (lp = !0, (0, Bp.l)(Dp.o, (pp => {
+        var op, gp;
+        const Zp = (0, ap.f)(Dp.o, pp);
+        if (!(0, ap.e)(Zp)) return;
+        const zp = Zp;
+        (0, Tp.d)(zp.Iz, bp) && qp(zp.lz, {
+          icon: zp.Xz,
+          level: zp.Wz,
+          displayName: null !== (op = zp.bz) && void 0 !== op ? op : null,
+          durationMs: null !== (gp = zp.mz) && void 0 !== gp ? gp : null
+        })
+      })), (0, Bp.l)(Dp.M, (pp => {
+        const op = (0, ap.f)(Dp.M, pp);
+        if (!(0, ap.e)(op)) return;
+        const gp = op;
+        (0, Tp.d)(gp.Iz, bp) && Zp.d.remove(gp.lz)
+      })), (0, Bp.f)((() => {
+        Zp.d.clear()
+      })), (0, Tp.j)((() => {
+        Zp.d.clear()
+      })))
     }
 
-    function WE(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Hx = (0, Kx.A)(xx, jE);
-      if (Hx.isInitialized()) {
-        const xx = Hx.getImmediate();
-        if ((0, vx.y)(Ex, Hx.getOptions())) return xx;
-        throw GE.create("already-initialized")
-      }
-      return Hx.initialize({
-        options: Ex
-      })
+    function qp(pp, op) {
+      Zp.d.update(pp, op), Ip.forEach((op => {
+        op(pp)
+      }))
     }
-    async function iE() {
-      if ((0, vx.O)()) return !1;
-      if (!(0, vx.m)()) return !1;
-      if (!(0, vx.W)()) return !1;
-      try {
-        return await (0, vx.hb)()
-      } catch (xx) {
+    const Cp = {
+      localEffectUpdated: {
+        watch: pp => Ip.add(pp)
+      }
+    }
+  },
+  43236: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Ip
+    });
+    var Zp = gp(7419),
+      Tp = gp(7417),
+      zp = gp(42929),
+      Op = gp(42936);
+    const Dp = new Set(Zp.Q),
+      ap = Zp.Q.map((pp => (new TextEncoder).encode(pp))),
+      Bp = new Map;
+
+    function Ip(pp, op) {
+      var gp;
+      return null === (gp = Bp.get(pp)) || void 0 === gp ? void 0 : gp[op]
+    }(0, Op.l)(Zp.yc.NewOtherEntitySettings, (pp => {
+      pp.payloadKind === Tp.Cc.Msgpack && ap.some((op => function(pp, op) {
+        const gp = op[0];
+        for (let Zp = pp.indexOf(gp); - 1 !== Zp && Zp + op.length <= pp.length; Zp = pp.indexOf(gp, Zp + 1)) {
+          let gp = 1;
+          for (; gp < op.length && pp[Zp + gp] === op[gp];) gp++;
+          if (gp === op.length) return !0
+        }
         return !1
+      }(pp.payload, op))) && function(pp) {
+        if (null === pp || "object" !== typeof pp || null === pp.settings || "object" !== typeof pp.settings) return;
+        const op = String(pp.eId),
+          gp = pp.settings;
+        let Zp = Bp.get(op);
+        for (const Tp in gp) {
+          if (!Dp.has(Tp)) continue;
+          const pp = gp[Tp];
+          null === pp || void 0 === pp ? Zp && delete Zp[Tp] : (Zp ??= {}, Zp[Tp] = pp)
+        }
+        Zp && Bp.set(op, Zp)
+      }((0, zp.e)(pp.payload))
+    })), (0, Op.f)((() => {
+      Bp.clear()
+    }))
+  },
+  43219: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => bp,
+      h: () => ap,
+      k: () => Ip
+    });
+    var Zp = gp(2616),
+      Tp = gp(1670),
+      zp = gp(42912),
+      Op = gp(42921),
+      Dp = gp(42936);
+    const ap = new class {
+      constructor() {
+        this.members = new Map
       }
-    }
-
-    function zE(xx, Ex, Hx) {
-      xx = (0, vx.J)(xx), async function(xx, Ex, Hx, Kx) {
-        if (Kx && Kx.global) return xx("set", {
-          screen_name: Hx
-        }), Promise.resolve();
-        xx("config", await Ex, {
-          update: !0,
-          screen_name: Hx
-        })
-      }(kE, IE[xx.app.options.appId], Ex, Hx).catch((xx => SE.error(xx)))
-    }
-    async function NE(xx) {
-      return xx = (0, vx.J)(xx), async function(xx, Ex) {
-        const Hx = await Ex;
-        return new Promise(((Ex, Kx) => {
-          xx("get", Hx, "client_id", (xx => {
-            xx || Kx(GE.create("no-client-id")), Ex(xx)
-          }))
-        }))
-      }(kE, IE[xx.app.options.appId])
-    }
-
-    function CE(xx, Ex, Hx) {
-      xx = (0, vx.J)(xx), async function(xx, Ex, Hx, Kx) {
-        if (Kx && Kx.global) return xx("set", {
-          user_id: Hx
-        }), Promise.resolve();
-        xx("config", await Ex, {
-          update: !0,
-          user_id: Hx
-        })
-      }(kE, IE[xx.app.options.appId], Ex, Hx).catch((xx => SE.error(xx)))
-    }
-
-    function sE(xx, Ex, Hx) {
-      xx = (0, vx.J)(xx), async function(xx, Ex, Hx, Kx) {
-        if (Kx && Kx.global) {
-          const Ex = {};
-          for (const xx of Object.keys(Hx)) Ex[`user_properties.${xx}`] = Hx[xx];
-          return xx("set", Ex), Promise.resolve()
+      apply(pp) {
+        const op = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const Zp of pp.Vp) {
+          let pp = this.members.get(Zp.vp);
+          if (pp || (pp = {
+              name: null,
+              settings: {}
+            }, this.members.set(Zp.vp, pp), op.added.push(Zp.vp)), null !== Zp.Sp && (pp.name = Zp.Sp), null !== Zp.Rp || Zp.Fp.length > 0) {
+            const gp = null === Zp.Rp ? {} : JSON.parse(Zp.Rp);
+            Object.assign(pp.settings, gp);
+            for (const op of Zp.Fp) delete pp.settings[op], gp[op] = void 0;
+            op.settingChanges.push({
+              playerId: Zp.vp,
+              settings: gp
+            })
+          }
         }
-        xx("config", await Ex, {
-          update: !0,
-          user_properties: Hx
-        })
-      }(kE, IE[xx.app.options.appId], Ex, Hx).catch((xx => SE.error(xx)))
-    }
-
-    function xH(xx, Ex) {
-      xx = (0, vx.J)(xx), async function(xx, Ex) {
-        const Hx = await xx;
-        window[`ga-disable-${Hx}`] = !Ex
-      }(IE[xx.app.options.appId], Ex).catch((xx => SE.error(xx)))
-    }
-
-    function EH(xx) {
-      kE ? kE("set", xx) : qE(xx)
-    }
-
-    function HH(xx, Ex, Hx, Kx) {
-      xx = (0, vx.J)(xx), async function(xx, Ex, Hx, Kx, rx) {
-        if (rx && rx.global) xx("event", Hx, Kx);
-        else {
-          const rx = await Ex;
-          xx("event", Hx, Object.assign(Object.assign({}, Kx), {
-            send_to: rx
-          }))
+        for (const Zp of pp.Ap) {
+          const pp = this.members.get(Zp);
+          var gp;
+          if (pp) this.members.delete(Zp), op.removed.push({
+            playerId: Zp,
+            name: null !== (gp = pp.name) && void 0 !== gp ? gp : void 0
+          })
         }
-      }(kE, IE[xx.app.options.appId], Ex, Hx, Kx).catch((xx => SE.error(xx)))
+        return op
+      }
+      has(pp) {
+        return this.members.has(pp)
+      }
+      ids() {
+        return [...this.members.keys()]
+      }
+      getName(pp) {
+        var op, gp;
+        return null !== (op = null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : void 0
+      }
+      getSettings(pp) {
+        var op;
+        return null === (op = this.members.get(pp)) || void 0 === op ? void 0 : op.settings
+      }
+      getSetting(pp, op) {
+        var gp;
+        return null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.settings[op]
+      }
+      clear() {
+        this.members.clear()
+      }
+    };
+    let Bp = {};
+
+    function Ip(pp) {
+      return Bp[pp]
+    }
+    const lp = new Tp.b;
+
+    function bp(pp) {
+      return lp.add(pp)
     }
 
-    function KH(xx) {
-      kE ? kE("consent", "update", xx) : XE(xx)
-    }
-    const rH = "@firebase/analytics",
-      vH = "0.10.0";
-    (0, Kx.D)(new Bx.f(jE, ((xx, Ex) => {
+    function jp(pp) {
+      lp.callEach(pp, "a roster listener")
+    }(0, Dp.l)(zp.V, (pp => {
+      const op = (0, Op.f)(zp.V, pp);
+      if (void 0 === op) return;
+      const gp = op.Vp.some((pp => {
+          let {
+            vp: op,
+            Sp: gp
+          } = pp;
+          return null !== gp && ap.has(op) && ap.getName(op) !== gp
+        })),
+        {
+          added: Tp,
+          removed: Dp,
+          settingChanges: Bp
+        } = ap.apply(op),
+        Ip = new Set;
+      for (const Zp of Bp)
+        for (const pp in Zp.settings) Ip.add(pp);
+      const lp = gp || Tp.length > 0 || Dp.length > 0;
+      (lp || Ip.has("hideNameSeed")) && function() {
+        const pp = new Map;
+        for (const op of ap.ids()) {
+          const gp = ap.getName(op),
+            Zp = ap.getSetting(op, "hideNameSeed");
+          void 0 !== gp && void 0 !== Zp && null !== Zp && pp.set(gp, Zp)
+        }
+        Zp.b.replaceAll(pp)
+      }(), jp({
+        kind: "roster",
+        members: lp,
+        settings: Ip
+      })
+    })), (0, Dp.l)(zp.L, (pp => {
+      const op = (0, Op.f)(zp.L, pp);
+      if (void 0 !== op) {
+        for (const {
+            lZ: pp,
+            bZ: gp,
+            jZ: Zp
+          }
+          of op) Bp[pp] = {
+          ...Bp[pp],
+          [gp]: Zp
+        };
+        jp({
+          kind: "cosmetics",
+          updates: op
+        })
+      }
+    })), (0, Dp.f)((() => {
+      ap.clear(), Bp = {}, Zp.b.clear(), jp({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, Dp.h)((() => {
+      ap.clear(), jp({
+        kind: "reset",
+        resume: !0
+      })
+    }))
+  },
+  43245: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => sp,
+      e: () => ip,
+      g: () => Mp,
+      k: () => np
+    });
+    var Zp = gp(1597),
+      Tp = gp(767),
+      zp = gp(106),
+      Op = gp(7419),
+      Dp = gp(42882),
+      ap = gp(42906),
+      Bp = gp(40925),
+      Ip = gp(43236),
+      lp = gp(43219),
+      bp = gp(42921),
+      jp = gp(42936);
+
+    function qp(pp) {
       let {
-        options: Hx
-      } = Ex;
-      return LE(xx.getProvider("app").getImmediate(), xx.getProvider("installations-internal").getImmediate(), Hx)
-    }), "PUBLIC")), (0, Kx.D)(new Bx.f("analytics-internal", (function(xx) {
-      try {
-        const Ex = xx.getProvider(jE).getImmediate();
-        return {
-          logEvent: (xx, Hx, Kx) => HH(Ex, xx, Hx, Kx)
-        }
-      } catch (Ex) {
-        throw GE.create("interop-component-reg-failed", {
-          reason: Ex
-        })
+        deadEId: op,
+        killerEId: gp,
+        killerLifeformType: Zp,
+        withItem: Tp,
+        killstreak: zp
+      } = pp;
+      return {
+        killer: Vp({
+          eId: gp,
+          lifeformType: Zp
+        }),
+        victim: Vp({
+          eId: op
+        }),
+        withItem: Tp,
+        killstreak: zp
       }
-    }), "PRIVATE")), (0, Kx.T)(rH, vH), (0, Kx.T)(rH, vH, "esm2017")
+    }
+
+    function Cp(pp) {
+      let {
+        killer: op,
+        victim: gp,
+        withItem: Zp
+      } = pp;
+      return {
+        killer: Vp(op),
+        victim: Vp(gp),
+        withItem: Zp,
+        killstreak: 0
+      }
+    }
+
+    function ip(pp) {
+      Fp && yp((() => "killed" === pp.kind ? qp(pp.body) : Cp(pp.body)))
+    }
+    const Up = "#2727f1",
+      rp = "#912c2c";
+
+    function dp(pp, op) {
+      var gp;
+      return lp.h.has(pp) ? null === (gp = lp.h.getSettings(pp)) || void 0 === gp ? void 0 : gp[op] : (0, Ip.b)(pp, op)
+    }
+
+    function Vp(pp) {
+      var op, gp, Op, Dp, Ip;
+      let {
+        eId: bp,
+        name: jp,
+        colour: qp,
+        lifeformType: Cp
+      } = pp;
+      if (void 0 === bp || null === bp || "" === bp) {
+        const pp = jp || null;
+        return {
+          id: null,
+          shownName: pp,
+          lifeformType: null === pp && null !== Cp && void 0 !== Cp ? Cp : null,
+          colour: qp || null,
+          local: !1,
+          realName: null
+        }
+      }
+      const ip = String(bp),
+        Vp = null === (op = (0, Bp.h)()) || void 0 === op ? void 0 : op.api,
+        vp = void 0 !== Vp && String(Vp.localId) === ip,
+        Sp = null !== (gp = lp.h.getName(ip)) && void 0 !== gp ? gp : null,
+        Rp = null !== (Op = dp(ip, "hideNameSeed")) && void 0 !== Op ? Op : null;
+      let Fp = null === Sp ? null : (0, Zp.d)(Sp, !zp.featureFlags.canSeeRealPlayerNames, Rp) || null,
+        Ap = null;
+      if (null === Fp && void 0 !== Vp) {
+        const pp = Vp.getEntityType(ip);
+        "Player" !== pp && (Fp = (0, ap.f)(Vp, +ip) || null), Ap = Tp.i.includes(pp) ? pp : null
+      }
+      return {
+        id: ip,
+        shownName: Fp,
+        lifeformType: null === Fp && null !== (Dp = null !== (Ip = Ap) && void 0 !== Ip ? Ip : Cp) && void 0 !== Dp ? Dp : null,
+        colour: qp || dp(ip, "killfeedColour") || (vp ? Up : rp),
+        local: vp,
+        realName: Sp
+      }
+    }
+    const vp = 32;
+    let Sp = [],
+      Rp = null,
+      Fp = !1,
+      Ap = !1;
+
+    function yp(pp) {
+      null === Rp ? (Sp.length === vp && Sp.shift(), Sp.push(pp)) : Rp(pp())
+    }
+
+    function sp() {
+      Ap || (Ap = !0, (0, jp.l)(Op.yc.PlayerKilled, (pp => {
+        const op = (0, bp.i)(pp);
+        (0, bp.e)(op) && yp((() => qp(op)))
+      })), (0, jp.l)(Op.yc.CustomKillfeed, (pp => {
+        const op = (0, bp.i)(pp);
+        (0, bp.e)(op) && (0, bp.e)(op.killer) && (0, bp.e)(op.victim) && yp((() => Cp(op)))
+      })), (0, jp.f)((() => {
+        Sp = []
+      })))
+    }
+    const Jp = Object.freeze([0, 0, 0]),
+      Lp = [0, 0, 0],
+      kp = [0, 0, 0],
+      Mp = {
+        kill: {
+          watch(pp) {
+            if (Fp = !0, 0 === Sp.length) return Rp = pp, () => {
+              Fp = !1, Rp = null
+            };
+            const op = setTimeout((() => {
+              const op = Sp;
+              Sp = [], Rp = pp;
+              for (const Zp of op) try {
+                pp(Zp())
+              } catch (gp) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", gp)
+              }
+            }), 0);
+            return () => {
+              clearTimeout(op), Fp = !1, Rp = null
+            }
+          }
+        }
+      },
+      np = {
+        localPos() {
+          const pp = (0, Bp.h)();
+          if (null === pp) return Jp;
+          const op = pp.api.apiView;
+          for (let gp = 0; gp < 3; gp++) Lp[gp] = Dp.u.localPos(op, 0, gp);
+          return Lp
+        },
+        targetedBlockPos() {
+          const pp = (0, Bp.h)();
+          if (null === pp || Dp.u.targetBlockId(pp.api.apiView, 0) === Dp.Tc) return null;
+          for (let op = 0; op < 3; op++) kp[op] = Dp.u.targetBlock(pp.api.apiView, 0, op);
+          return kp
+        }
+      }
+  },
+  42906: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Bp,
+      e: () => ap,
+      f: () => Dp
+    });
+    var Zp = gp(1597),
+      Tp = gp(42882);
+    const zp = new TextDecoder,
+      Op = new TextEncoder;
+
+    function Dp(pp, op) {
+      const gp = pp.queries.entityName(op);
+      if (gp === Tp.Ec) return;
+      const Op = pp.memoryData(pp.scratch(), 4 + gp, 4, "entity_name's answer");
+      if (!Op) return;
+      const Dp = Op.getUint32(0, !0),
+        ap = zp.decode(new Uint8Array(Op.buffer, Op.byteOffset + 4, gp));
+      return (0, Zp.d)(ap, !1, Dp === Tp.Id ? null : Dp)
+    }
+
+    function ap(pp, op, gp) {
+      const Zp = Op.encode(gp);
+      if (Zp.length > Tp.yb) return !1;
+      const zp = pp.memoryView(Uint8Array, pp.scratch(), Zp.length, "has_effect's name");
+      return !!zp && (zp.set(Zp), 1 === pp.queries.hasEffect(op, Zp.length))
+    }
+
+    function Bp(pp, op, gp, Zp) {
+      const Op = pp.queries.blockData(op, gp, Zp);
+      if (Op === Tp.Ec) return;
+      const Dp = pp.memoryView(Uint8Array, pp.scratch(), Op, "block_data's answer");
+      return Dp ? JSON.parse(zp.decode(Dp)) : void 0
+    }
+  },
+  42892: (pp, op, gp) => {
+    gp.d(op, {
+      $: () => rp,
+      B: () => Rp,
+      E: () => Lp,
+      G: () => Vp,
+      K: () => vp,
+      M: () => ip,
+      O: () => yp,
+      R: () => Mp,
+      U: () => qp,
+      X: () => Wp,
+      ab: () => Up,
+      c: () => Tp,
+      db: () => dp,
+      e: () => Xp,
+      f: () => np,
+      hb: () => Sp,
+      i: () => kp,
+      l: () => jp,
+      n: () => Cp,
+      p: () => Jp,
+      r: () => Fp,
+      s: () => mp,
+      w: () => sp,
+      y: () => Ap
+    });
+    var Zp = gp(3905);
+    const Tp = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
+
+    function zp(pp, op) {
+      return !ArrayBuffer.isView(pp) || pp instanceof DataView ? Array.isArray(pp) ? pp.map((pp => op(pp))) : pp : Array.from(pp, (pp => op(pp)))
+    }
+
+    function Op(pp) {
+      if ("string" !== typeof pp) return pp;
+      for (let op = 0; op < pp.length; op++) {
+        const gp = pp.charCodeAt(op);
+        if (gp >= 55296 && gp <= 57343) return ap.decode(Dp.encode(pp))
+      }
+      return pp
+    }
+    const Dp = new TextEncoder,
+      ap = new TextDecoder;
+
+    function Bp(pp) {
+      return pp
+    }
+    let Ip;
+
+    function lp(pp) {
+      return null === pp || "object" !== typeof pp ? pp : [Op(pp.policy), Op(pp.fD)]
+    }
+
+    function bp(pp) {
+      return null === pp || "object" !== typeof pp ? pp : [zp(pp.Fg, Bp), zp(pp.Ga, Bp)]
+    }
+
+    function jp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.dD), Op(op.VD)];
+      var op
+    }
+
+    function qp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [op.id, op.ta];
+      var op
+    }
+
+    function Cp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [op.dz, Op(op.Vz), op.vz, Op(op.Fz), op.Jz, op.Lz, op.IO, Op(op.lO), Op(op.bO)];
+      var op
+    }
+
+    function ip(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [zp(op.vO, Bp), op.SO];
+      var op
+    }
+
+    function Up(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [zp(op.oB, (pp => Op(pp))), Op(op.gB), op.ZB];
+      var op
+    }
+
+    function rp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [zp(op.kD, Bp), Op(op.MD), Op(op.nD), op.XD];
+      var op
+    }
+
+    function dp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.bZ), Op(op.jZ)];
+      var op
+    }
+
+    function Vp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.vD)];
+      var op
+    }
+
+    function vp(pp) {
+      return Op(pp)
+    }
+
+    function Sp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.tD), Op(op.eD), Op(op.policy), Op(op.fD), zp(op.KD, (pp => Op(pp)))];
+      var op
+    }
+
+    function Rp(pp) {
+      return lp(pp)
+    }
+
+    function Fp(pp) {
+      return lp(pp)
+    }
+
+    function Ap(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.zD)];
+      var op
+    }
+
+    function yp(pp) {
+      return pp
+    }
+
+    function sp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.RO), Op(op.FO)];
+      var op
+    }
+
+    function Jp(pp) {
+      return Op(pp)
+    }
+
+    function Lp(pp) {
+      return bp(pp)
+    }
+
+    function kp(pp) {
+      return bp(pp)
+    }
+
+    function Mp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.OD)];
+      var op
+    }
+
+    function np(pp) {
+      return (Ip ??= (0, Zp.d)().map((pp => pp.name)), Ip).map((op => {
+        return "string" === typeof(gp = pp[op]) ? Op(gp) : zp(gp, Bp);
+        var gp
+      }))
+    }
+
+    function Xp(pp) {
+      return Op(pp)
+    }
+
+    function mp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.Ea), Op(op.ha)];
+      var op
+    }
+
+    function Wp(pp) {
+      return null === (op = pp) || "object" !== typeof op ? op : [op.oa, op.ga, op.Ta];
+      var op
+    }
+  },
+  42964: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      e: () => Dp
+    });
+    var Zp = gp(441),
+      Tp = gp(12454);
+    const zp = new Set(Tp.o),
+      Op = new Map;
+
+    function Dp(pp, op) {
+      let gp = Op.get(op);
+      void 0 === gp && (gp = new Map, Op.set(op, gp));
+      let Tp = gp.get(pp);
+      return void 0 === Tp && (Tp = `${pp}${(0,Zp.z)(op)}`, gp.set(pp, Tp)), Tp
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

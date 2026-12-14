@@ -1,462 +1,459 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  37696: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx,
-      c: () => vx
+  38201: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => zp
     });
-    var Kx = Hx(5694);
+    var Zp = gp(6657),
+      Tp = gp(6651);
 
-    function rx() {
-      if ("undefined" === typeof BroadcastChannel) return null;
-      const xx = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      try {
-        const Ex = new BroadcastChannel(Kx.h);
-        Ex.postMessage({
-          stored: xx
-        }), Ex.close()
-      } catch {
-        return null
-      }
-      return xx
-    }
-
-    function vx(xx) {
-      const Ex = "object" === typeof xx && null !== xx ? xx.stored : null;
-      return "string" === typeof Ex ? Ex : null
+    function zp(pp) {
+      let {
+        children: op,
+        showing: gp,
+        globallyUniqueKey: zp,
+        alwaysMountChildren: Op = !1,
+        doGameplayStartStopOnShow: Dp = !0,
+        keepsMovement: ap = !1
+      } = pp;
+      return (0, Tp.d)(!0, gp, zp, ap), (0, Zp.e)(Dp, gp), gp || Op ? op : null
     }
   },
-  37690: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx,
-      e: () => rx,
-      g: () => vx
+  38592: (pp, op, gp) => {
+    gp.d(op, {
+      D: () => vp,
+      G: () => bp,
+      I: () => Ap,
+      d: () => rp,
+      e: () => Up,
+      i: () => Cp,
+      j: () => ip,
+      n: () => ap,
+      o: () => Bp,
+      q: () => Ip,
+      u: () => lp,
+      y: () => dp,
+      z: () => Vp
     });
-    var Kx = Hx(5694);
-    async function rx(xx, Ex, Hx) {
-      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const vx = Bx(await xx.getItem(Kx.e, Ex));
-      if (null === vx || rx()) return null;
-      const ox = await xx.getItem(Kx.g, Ex);
-      return rx() ? null : (await async function(xx) {
-        await Promise.all([xx.removeItem(Kx.e), xx.removeItem(Kx.g)])
-      }(xx).catch(Hx), {
-        pack: vx,
-        source: "string" === typeof ox ? ox : null
-      })
+    var Zp = gp(64),
+      Tp = gp(4870),
+      zp = gp(4344),
+      Op = gp(20),
+      Dp = gp(6386);
+    const ap = 8,
+      Bp = "InGameHeaderContainer",
+      Ip = "TopRightElements",
+      lp = "TopRightAlerts";
+
+    function bp(pp) {
+      const [op] = (0, Tp.c)(), [gp, zp] = (0, Zp.useState)(!1);
+      return (0, Zp.useLayoutEffect)((() => {
+        if (!pp) return;
+        const op = document.querySelector(`.${Bp}`),
+          gp = document.querySelector(`.${Ip}`),
+          Zp = () => {
+            const Zp = pp.getBoundingClientRect(),
+              Tp = op ? op.getBoundingClientRect().right : 0,
+              Op = gp ? gp.getBoundingClientRect().left : window.innerWidth,
+              Dp = Zp.left < Tp + ap,
+              Bp = Zp.right > Op - ap;
+            zp(Dp || Bp)
+          };
+        Zp();
+        const Tp = new ResizeObserver(Zp);
+        return Tp.observe(pp), op && Tp.observe(op), gp && Tp.observe(gp), () => {
+          Tp.disconnect()
+        }
+      }), [pp, op]), gp
+    }
+    const jp = `.InGameUi .${Bp}`,
+      qp = [jp, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Cp = `.InGameUi .${Ip}`,
+      ip = `${Cp} .${Dp.b}`,
+      Up = "cornerPushed",
+      rp = 1e3;
+
+    function dp(pp, op, gp) {
+      for (const Zp of gp) op.includes(Zp) || pp.observe(Zp);
+      for (const Zp of op) gp.includes(Zp) || pp.unobserve(Zp);
+      return gp
     }
 
-    function vx(xx) {
-      return (0, Kx.l)() ? Promise.resolve(null) : rx(xx, !1, (xx => {
-        console.error("Error removing temporary texture pack: ", xx)
-      }), Kx.l)
+    function Vp(pp, op) {
+      return Sp(pp).some((pp => Rp(pp, op)))
     }
 
-    function Bx(xx) {
-      if ("object" !== typeof xx || null === xx) return null;
-      const Ex = xx.metaData;
-      return "object" !== typeof Ex || null === Ex || "string" !== typeof Ex.id ? null : xx
-    }
-  },
-  54429: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      return null === xx.gameSource ? "player" : "customGame"
-    }
-    Hx.d(Ex, {
-      e: () => vx,
-      g: () => jx,
-      k: () => Zx,
-      n: () => Kx
-    });
-    const rx = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
-
-    function vx(xx) {
-      return "" === xx || "string" === typeof xx && rx.test(xx)
-    }
-
-    function Bx(xx) {
-      return "object" === typeof xx && null !== xx && ("earth" === xx.type || Object.entries(xx).every((xx => {
-        let [Ex, Hx] = xx;
-        return "type" === Ex || vx(Hx)
-      })))
-    }
-    const ox = /(?:src|image|image-set|cross-fade)\(/i,
-      fx = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      cx = /url\(/gi,
-      Tx = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      px = new Set([...Tx.map((xx => new URL(xx).origin)), "https://fonts.gstatic.com"]),
-      hx = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
-
-    function Px(xx) {
-      var Ex, Hx;
-      if (xx.includes("\\") || ox.test(xx)) return !0;
-      const Kx = [...xx.matchAll(fx)];
-      return Kx.length !== (null !== (Ex = null === (Hx = xx.match(cx)) || void 0 === Hx ? void 0 : Hx.length) && void 0 !== Ex ? Ex : 0) || !Kx.every((xx => {
-        var Ex, Hx, Kx;
-        let {
-          groups: rx
-        } = xx;
-        return function(xx) {
-          try {
-            return Tx.every((Ex => {
-              const Hx = new URL(xx, Ex);
-              return "data:" === Hx.protocol || px.has(Hx.origin) || hx.has(Hx.href)
-            }))
-          } catch {
-            return !1
-          }
-        }(null !== (Ex = null !== (Hx = null !== (Kx = null === rx || void 0 === rx ? void 0 : rx.doubleQuoted) && void 0 !== Kx ? Kx : null === rx || void 0 === rx ? void 0 : rx.singleQuoted) && void 0 !== Hx ? Hx : null === rx || void 0 === rx ? void 0 : rx.unquoted) && void 0 !== Ex ? Ex : "")
+    function vp(pp, op) {
+      return Sp(pp).some((pp => {
+        var gp;
+        return pp.getBoundingClientRect().bottom > op.top && 0 !== (null === (gp = pp.closest(`.${Dp.g}-exit`)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().height) && Rp(pp, op)
       }))
     }
 
-    function Zx(xx) {
-      var Ex, Hx, Kx, rx, ox, fx, cx;
-      const Tx = [...Object.values(null !== (Ex = xx.textureOverrides) && void 0 !== Ex ? Ex : {}), ...Object.values(null !== (Hx = xx.modelOverrides) && void 0 !== Hx ? Hx : {})],
-        px = [...Object.values(null !== (Kx = null === (rx = xx.customCss) || void 0 === rx ? void 0 : rx.fontFaces) && void 0 !== Kx ? Kx : {}), ...Object.values(null !== (ox = null === (fx = xx.customCss) || void 0 === fx ? void 0 : fx.classStyles) && void 0 !== ox ? ox : {})].flatMap((xx => Object.values(null !== xx && void 0 !== xx ? xx : {})));
-      return !Tx.every(vx) || !Object.values(null !== (cx = xx.skyBoxes) && void 0 !== cx ? cx : {}).every(Bx) || px.some((xx => "string" === typeof xx && Px(xx)))
+    function Sp(pp) {
+      return Array.from(pp.querySelectorAll(`:scope > .${Dp.g} .NotificationToast`))
     }
 
-    function jx(xx, Ex) {
-      if (null === xx || "player" === Ex || !Zx(xx)) return xx;
-      const Hx = {
-        ...xx
-      };
-      return xx.textureOverrides && (Hx.textureOverrides = Sx(xx.textureOverrides, vx, "texture")), xx.modelOverrides && (Hx.modelOverrides = Sx(xx.modelOverrides, vx, "model")), xx.skyBoxes && (Hx.skyBoxes = Sx(xx.skyBoxes, Bx, "sky")), xx.customCss && (Hx.customCss = function(xx) {
-        const Ex = xx => Sx(xx, (xx => "string" === typeof xx && !Px(xx)), "CSS"),
-          {
-            fontFaces: Hx,
-            classStyles: Kx
-          } = Yx(xx) ? xx : {},
-          rx = {};
-        for (const [vx, Bx] of Object.entries(Yx(Kx) ? Kx : {})) rx[vx] = Ex(Bx);
-        return {
-          fontFaces: (Array.isArray(Hx) ? Hx : []).map(Ex),
-          classStyles: rx
+    function Rp(pp, op) {
+      const gp = pp.getBoundingClientRect(),
+        Zp = new DOMMatrixReadOnly(getComputedStyle(pp).transform).m41;
+      return gp.width > 0 && op.left < gp.right - Zp + ap && op.right > gp.left - Zp - ap
+    }
+    const Fp = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function Ap(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp,
+        gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [Dp, Bp] = (0, Zp.useState)(Fp), Ip = (0, Zp.useRef)(null);
+      return (0, Zp.useLayoutEffect)((() => {
+        if (!pp) return;
+        const Zp = new ResizeObserver((() => {
+          Sp()
+        }));
+        Zp.observe(pp), op && op !== pp && Zp.observe(op);
+        let Dp = [],
+          bp = null;
+
+        function Up(pp, op, gp) {
+          Bp((Zp => Zp.top === pp && Zp.bottom === op && Zp.belowToasts === gp ? Zp : {
+            top: pp,
+            bottom: op,
+            belowToasts: gp
+          }))
         }
-      }(xx.customCss)), Hx
-    }
 
-    function Yx(xx) {
-      return "object" === typeof xx && null !== xx && !Array.isArray(xx)
-    }
+        function vp(pp) {
+          var gp, Zp;
+          const Tp = null !== (gp = null === op || void 0 === op || null === (Zp = op.offsetParent) || void 0 === Zp ? void 0 : Zp.getBoundingClientRect().top) && void 0 !== gp ? gp : 0;
+          return Math.ceil(pp + ap / 2) - Math.round(Tp)
+        }
 
-    function Sx(xx, Ex, Hx) {
-      const Kx = Object.entries(Yx(xx) ? xx : {}),
-        rx = Kx.filter((xx => {
-          let [, Hx] = xx;
-          return !Ex(Hx)
-        }));
-      if (rx.length > 0) {
-        const xx = rx.map((xx => {
-          let [Ex] = xx;
-          return Ex
-        }));
-        console.warn(`Ignoring a custom game texture pack's ${Hx} files that name another site: ${xx.join(", ")}`)
-      }
-      return Object.fromEntries(Kx.filter((xx => {
-        let [, Hx] = xx;
-        return Ex(Hx)
-      })))
+        function Sp() {
+          var op;
+          const zp = pp.getBoundingClientRect(),
+            Op = Math.ceil(zp.bottom),
+            Bp = function() {
+              var pp, op;
+              const gp = qp.map((pp => document.querySelector(pp))).filter((pp => null !== pp));
+              bp = Tp ? document.querySelector(ip) : null;
+              const zp = null === (pp = bp) || void 0 === pp ? void 0 : pp.closest(Cp),
+                Op = null === (op = bp) || void 0 === op ? void 0 : op.closest(`.${lp}`);
+              return Dp = dp(Zp, Dp, bp && zp && Op ? [...gp, bp, zp, Op] : gp), gp
+            }(),
+            Ip = function(pp) {
+              if (!bp) return null;
+              const op = bp.getBoundingClientRect();
+              return op.height <= 0 ? null : Vp(bp, pp) ? vp(op.bottom) : null
+            }(zp),
+            rp = Bp.filter((pp => {
+              const op = pp.getBoundingClientRect();
+              return op.width > 0 && op.height > 0 && zp.left < op.right + ap && zp.right > op.left - ap
+            }));
+          if (0 === rp.length && !gp) return void Up(null, Op, Ip);
+          const Sp = Bp.find((pp => pp.matches(jp)));
+          Up(vp(Math.max(null !== (op = null === Sp || void 0 === Sp ? void 0 : Sp.getBoundingClientRect().bottom) && void 0 !== op ? op : 0, ...rp.map((pp => pp.getBoundingClientRect().bottom)))), Op, Ip)
+        }
+        Ip.current = Sp;
+        const Rp = setInterval(Sp, rp);
+        Sp(), window.addEventListener("resize", Sp);
+        const Fp = (0, Op.f)(zp.f, Sp);
+        return () => {
+          Ip.current = null, Zp.disconnect(), clearInterval(Rp), window.removeEventListener("resize", Sp), Fp()
+        }
+      }), [pp, op, gp, Tp]), (0, Zp.useLayoutEffect)((() => {
+        var pp;
+        null === (pp = Ip.current) || void 0 === pp || pp.call(Ip)
+      }), [Dp.top, Dp.belowToasts]), Dp
     }
   },
-  54434: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Zx,
-      i: () => Gx,
-      m: () => dx
+  65661: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => zp
     });
-    var Kx = Hx(742),
-      rx = Hx(2801),
-      vx = Hx(5686),
-      Bx = Hx(5694),
-      ox = Hx(37696),
-      fx = Hx(37690),
-      cx = Hx(54429),
-      Tx = Hx(42376),
-      px = Hx(42365),
-      hx = Hx(7411);
-    const Px = {
-      pack: null,
-      gameSource: null
-    };
-    class Zx {
-      constructor(xx) {
-        this.host = xx, this.ready = void 0, this.state = Px, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.hP = !1, (0, Bx.i)(), this.ready = this.readStored()
+    var Zp = gp(64),
+      Tp = gp(1620);
+    const zp = (0, Zp.memo)((function(pp) {
+      let {
+        controller: op
+      } = pp;
+      return (0, Tp.jsxs)("div", {
+        className: "DamageFeedback",
+        ref: op.bindElement,
+        children: [(0, Tp.jsx)("div", {
+          className: "DamageFeedbackLow",
+          children: (0, Tp.jsx)("div", {
+            className: "DamageFeedbackShade"
+          })
+        }), (0, Tp.jsx)("div", {
+          className: "DamageFeedbackArcs"
+        })]
+      })
+    }))
+  },
+  65659: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => ap
+    });
+    var Zp = gp(4250),
+      Tp = gp(20);
+    const zp = "DamageFeedbackArcsShown",
+      Op = .45,
+      Dp = .2;
+    class ap {
+      constructor(pp, op) {
+        let {
+          arcs: gp = !0,
+          edgeGlow: Zp = !0,
+          lowHealthShade: zp = !0,
+          enabled: Op = !0
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.api = pp, this.localPlayerId = op, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.maxHealth = null, this.Po = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = pp => {
+          var op, gp;
+          this.clearHits(), this.root = pp, this.lowLayer = null !== (op = null === pp || void 0 === pp ? void 0 : pp.querySelector(".DamageFeedbackLow")) && void 0 !== op ? op : null, this.arcLayer = null !== (gp = null === pp || void 0 === pp ? void 0 : pp.querySelector(".DamageFeedbackArcs")) && void 0 !== gp ? gp : null, this.showRoot(), this.drawLow()
+        }, this.parts = {
+          arcs: gp,
+          edgeGlow: Zp,
+          lowHealthShade: zp
+        }, this.enabled = Op, this.token = Tp.e.subscribe("damagedByOtherPlayer", (pp => {
+          let {
+            direction: op,
+            Go: gp
+          } = pp;
+          this.onHurt(op, gp)
+        })), this.syncHealth(), this.showCustomDamage()
       }
-      readyWithin(xx) {
-        return Promise.race([this.ready, new Promise((Ex => {
-          setTimeout(Ex, xx)
-        }))])
+      dF(pp) {
+        pp !== this.enabled && (this.enabled = pp, this.showCustomDamage(), pp || this.clearHits(), this.showRoot())
       }
-      current() {
-        return this.state
-      }
-      playerState() {
-        return {
-          pack: this.playerPack,
-          gameSource: null
-        }
-      }
-      onPlayerPackChange(xx) {
-        return this.ownListeners.add(xx), () => {
-          this.ownListeners.delete(xx)
-        }
-      }
-      isUsingCustomGameTexturePack(xx) {
-        return (0, px.d)(this.state, xx)
-      }
-      setGamePackConfirm(xx) {
-        this.confirmGamePack = xx
-      }
-      subscribe(xx) {
-        return this.listeners.set(xx, null), this.ready.then((() => {
-          this.deliver(xx)
-        })), () => {
-          this.listeners.delete(xx)
-        }
-      }
-      async setPlayerPack(xx) {
-        const Ex = Yx(xx) ? null : xx;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(Ex), this.change({
-          pack: Ex,
-          gameSource: null
-        }, !1);
-        const Hx = await this.storePlayerPack(Ex);
-        return Hx && this.announce(), Hx
-      }
-      async packForGame(xx, Ex, Hx) {
-        let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== Hx && void 0 !== Hx ? Hx : performance.now() + Tx.c) - performance.now()));
-        const vx = ++this.picks,
-          Bx = () => this.hP || this.picks !== vx || !rx(),
-          ox = () => {
-            this.hP || this.picks !== vx || rx() || this.usePlayerPack()
-          },
-          fx = (0, Kx.l)(xx) ? (0, Kx.p)(xx) : null;
-        if (null === fx) return void this.usePlayerPack();
-        let px = null,
-          Px = null;
-        const Zx = function(xx) {
-          let Ex;
-          const Hx = new Promise(((Hx, Kx) => {
-            Ex = setTimeout((() => {
-              Kx(new Error(`no answer in ${xx} ms`))
-            }), xx)
-          }));
-          return Hx.catch((() => {})), {
-            passed: Hx,
-            clear: () => {
-              clearTimeout(Ex)
-            }
-          }
-        }(2e4);
-        try {
-          const xx = await Promise.race([Ex.packKey(fx), Zx.passed]);
-          if (null !== xx && this.onGamePack && this.state.gameSource === xx) return void ox();
-          if (null !== xx && xx === this.skippedKey) return void(this.hP || this.picks !== vx || this.usePlayerPack());
-          px = null === xx ? null : await Promise.race([jx(fx, xx, Ex), Zx.passed])
-        } catch (dx) {
-          const xx = !this.hP && this.picks === vx && this.holdsOtherGamePack(fx);
-          this.host.warn(`the texture pack of ${fx} didn't load: ${xx?"the player's own shows":"the pack in play stays"}`, dx), xx && this.usePlayerPack(), ox(), Px = {
-            error: dx
-          }
-        } finally {
-          Zx.clear()
-        }
-        if (null !== Px) return void(Bx() || this.isUsingCustomGameTexturePack(fx) || !await this.retryAfterFailure(fx, Px.error) || Bx() || await this.packForGame(xx, Ex, void 0, rx));
-        if (Bx()) return void ox();
-        null !== px && (0, cx.k)(px.pack) && (this.host.warn(`the texture pack of ${fx} names files on other sites: the player's own shows`, null), px = null);
-        const Yx = null !== px && null !== this.playerPack && (0, hx.e)(px.pack, this.playerPack),
-          Sx = null === px || Yx || await this.confirmed(px.pack, fx) ? null : px.key;
-        Bx() ? ox() : (null !== Sx && (this.skippedKey = Sx, px = null), null === px ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: px.pack,
-          gameSource: px.key
-        }, !0)))
-      }
-      endGamePack() {
-        this.picks++, this.usePlayerPack()
-      }
-      holdsOtherGamePack(xx) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(xx)
-      }
-      async confirmed(xx, Ex) {
-        const Hx = this.confirmGamePack;
-        if (null === Hx) return !0;
-        try {
-          return await Hx(xx, Ex)
-        } catch (Kx) {
-          return this.host.warn(`the texture pack prompt of ${Ex} failed: the pack is skipped`, Kx), !1
-        }
-      }
-      async retryAfterFailure(xx, Ex) {
-        var Hx;
-        const Kx = null === (Hx = this.confirmGamePack) || void 0 === Hx ? void 0 : Hx.failed;
-        if (void 0 === Kx) return !1;
-        try {
-          return await Kx(xx, Ex)
-        } catch (Ex) {
-          return this.host.warn(`the texture pack failure prompt of ${xx} failed: the pack is skipped`, Ex), !1
-        }
-      }
-      async readPlayerPack() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== xx && this.ownAnnouncements.delete(xx)) return;
-        await this.ready;
-        const Ex = this.ownChanges;
-        let Hx;
-        try {
-          Hx = await this.host.store.getItem(Bx.c, !0)
-        } catch (rx) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", rx)
-        }
-        if (this.hP || this.ownChanges !== Ex) return;
-        const Kx = Sx(Hx);
-        (0, hx.g)(Kx, this.playerPack) || (this.ownChanges++, this.setOwn(Kx), this.onGamePack || this.change({
-          pack: Kx,
-          gameSource: null
-        }, !1))
-      }
-      joinedWithout() {
-        this.picks++
+      frame(pp) {
+        this.syncHealth(), this.cameraHeading = pp;
+        for (const op of this.arcs) this.drawArcAngle(op)
       }
       dispose() {
-        this.hP = !0, this.listeners.clear()
+        Tp.e.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(zp)
       }
-      async readStored() {
+      showCustomDamage() {
+        document.body.classList.toggle(zp, this.enabled && this.parts.arcs)
+      }
+      showRoot() {
+        this.root && (this.root.style.display = this.enabled ? "" : "none")
+      }
+      syncHealth() {
+        var pp;
+        const op = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          gp = null !== (pp = null === op || void 0 === op ? void 0 : op.watchingId) && void 0 !== pp ? pp : null;
+        gp !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.clearHits()), this.readWatching = gp);
+        const Tp = (0, Zp.h)(op, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          zp = (0, Zp.h)(op, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          Op = (0, Zp.h)(op, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(Tp, this.readHealth) && Object.is(zp, this.readShield) && Object.is(Op, this.readMaxHealth)) return;
+        if (this.readHealth = Tp, this.readShield = zp, this.readMaxHealth = Op, null === Tp || void 0 === Tp || !Op) return this.lastHealthPool = null, this.maxHealth = null, this.Po = 1, this.dead = !1, void this.drawLow();
+        const Dp = Tp + (null !== zp && void 0 !== zp ? zp : 0);
+        if (null !== this.lastHealthPool && Dp < this.lastHealthPool) {
+          const pp = performance.now(),
+            op = (this.lastHealthPool - Dp) / Op;
+          this.lastDrop = pp - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + op,
+            at: this.lastDrop.at
+          } : {
+            frac: op,
+            at: pp
+          }
+        }
+        this.dead = Tp <= 0, this.dead && this.clearHits(), this.lastHealthPool = Dp, this.maxHealth = Op, this.Po = Tp > 0 ? Tp / Op : 1, this.drawLow()
+      }
+      onHurt(pp, op) {
+        if (this.syncHealth(), this.dead || !this.enabled) return;
+        const gp = Math.min(1, this.takeDamageFrac(op) / .3);
+        null !== pp && this.parts.arcs && this.showArc(pp, gp), this.parts.edgeGlow && this.flashEdge(null === pp ? null : pp - this.cameraHeading, .4 + .6 * gp)
+      }
+      takeDamageFrac(pp) {
+        if (void 0 !== pp && this.maxHealth) return pp / this.maxHealth;
+        if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          store: xx,
-          warn: Ex
-        } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, fx.e)(xx, !0, (xx => {
-          Ex("the custom game's texture pack wasn't removed from storage", xx)
-        })).then((xx => {
-          this.takeOneShot(xx)
-        }), (xx => {
-          Ex("the custom game's texture pack didn't read: the player's own shows", xx)
-        })), xx.getItem(Bx.c, !0).then((xx => {
-          this.takeStoredOwn(xx)
-        }), (xx => {
-          Ex("the stored texture pack didn't read: the default pack shows", xx), this.takeStoredOwn(null)
-        }))]), this.update()
+          frac: op
+        } = this.lastDrop;
+        return this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, op
       }
-      takeOneShot(xx) {
-        var Ex;
-        null === xx || this.hP || this.changes > 0 || this.picks > 0 || ((0, cx.k)(xx.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: xx.pack,
-          gameSource: null !== (Ex = xx.source) && void 0 !== Ex ? Ex : ""
-        }))
+      drawLow() {
+        if (!this.lowLayer || !this.parts.lowHealthShade) return;
+        const pp = Ip((Op - this.Po) / .25),
+          op = Ip((Dp - this.Po) / .15000000000000002),
+          gp = this.Po < Op;
+        this.lowLayer.classList.toggle("Active", gp), this.lowLayer.classList.toggle("Critical", this.Po < Dp), this.lowLayer.style.opacity = String(gp ? .55 + .3 * pp + .15 * op : 0)
       }
-      takeStoredOwn(xx) {
-        if (this.playerPicked || this.hP) return;
-        if (this.ownChanges++, this.setOwn(Sx(xx)), this.onGamePack) return;
-        const Ex = {
-          pack: this.playerPack,
-          gameSource: null
-        };
-        0 === this.changes ? this.state = Ex : this.change(Ex, !1)
-      }
-      async update() {
-        const xx = this.playerPack,
-          Ex = null === xx || void 0 === xx ? void 0 : xx.metaData.id;
-        if (!xx || !Ex || !this.host.fetchLatest || Ex === rx.b || Ex === rx.l.CUSTOM) return;
-        const Hx = rx.m[Ex];
-        if (void 0 === Hx || xx.metaData.version >= Hx) return;
-        let Kx;
-        try {
-          Kx = Sx(await this.host.fetchLatest(Ex))
-        } catch (vx) {
-          return void this.host.warn(`texture pack ${Ex} didn't update to version ${Hx}`, vx)
+      showArc(pp, op) {
+        var gp, Zp;
+        if (!this.arcLayer) return;
+        let Tp = this.arcs.find((op => Bp(op.direction, pp) < .6));
+        if (!Tp) {
+          const op = document.createElement("div");
+          op.className = "DamageFeedbackArc", op.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(op), Tp = {
+            element: op,
+            direction: pp,
+            drawnAngle: null,
+            fade: null,
+            pop: null
+          }, this.arcs.push(Tp)
         }
-        null === Kx || this.hP || this.playerPack !== xx || (this.ownChanges++, this.setOwn(Kx), this.onGamePack || this.change({
-          pack: Kx,
-          gameSource: null
-        }, !1), await this.storePlayerPack(Kx) && this.announce())
-      }
-      announce() {
-        const xx = (0, ox.b)();
-        null !== xx && this.ownAnnouncements.add(xx)
-      }
-      setOwn(xx) {
-        this.playerPack = xx;
-        for (const Hx of [...this.ownListeners]) try {
-          Hx()
-        } catch (Ex) {
-          this.host.warn("a texture pack listener threw", Ex)
-        }
-      }
-      usePlayerPack() {
-        this.onGamePack && this.change({
-          pack: this.playerPack,
-          gameSource: null
-        }, !1)
-      }
-      async storePlayerPack(xx) {
-        try {
-          return null === xx ? (await this.host.store.removeItem(Bx.c), !0) : await this.host.store.setItem(Bx.c, xx)
-        } catch (Ex) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", Ex), !1
-        }
-      }
-      change(xx, Ex) {
-        if (!this.hP) {
-          this.changes++, this.onGamePack = Ex, this.state = xx;
-          for (const xx of [...this.listeners.keys()]) this.deliver(xx)
-        }
-      }
-      deliver(xx) {
-        if (!this.hP && this.listeners.has(xx) && this.listeners.get(xx) !== this.state) {
-          this.listeners.set(xx, this.state);
-          try {
-            xx(this.state)
-          } catch (Ex) {
-            this.host.warn("a texture pack listener threw", Ex)
+        Tp.direction = pp, this.drawArcAngle(Tp);
+        const zp = Tp.fade ? Number(getComputedStyle(Tp.element).opacity) : 0;
+        null === (gp = Tp.fade) || void 0 === gp || gp.cancel(), null === (Zp = Tp.pop) || void 0 === Zp || Zp.cancel(), Tp.element.style.opacity = "1";
+        const Op = Tp.element.animate([{
+          opacity: zp
+        }, {
+          opacity: 1
+        }], 144);
+        Tp.fade = Op, Tp.pop = Tp.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * op
+        }, {
+          scale: 1
+        }], {
+          duration: 160,
+          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
+        });
+        const Dp = Tp;
+        Op.onfinish = () => {
+          if (Dp.fade !== Op) return;
+          const pp = Dp.element.animate([{
+            opacity: 1
+          }, {
+            opacity: 0
+          }], {
+            delay: 936,
+            duration: 864,
+            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
+            fill: "forwards"
+          });
+          pp.startTime = Op.startTime, Dp.fade = pp, pp.onfinish = () => {
+            Dp.fade === pp && (Dp.element.remove(), lp(this.arcs, Dp))
           }
         }
       }
-    }
-    async function jx(xx, Ex, Hx) {
-      const Kx = (0, fx.c)(await Hx.fetchPack(Ex));
-      if (null !== Kx) return {
-        pack: Kx,
-        key: Ex
-      };
-      const rx = await Hx.packKey(xx);
-      if (null === rx) return null;
-      const vx = (0, fx.c)(await Hx.fetchPack(rx));
-      if (null === vx) throw new Error(`no texture pack at ${rx}`);
-      return {
-        pack: vx,
-        key: rx
+      drawArcAngle(pp) {
+        const op = pp.direction - this.cameraHeading;
+        (null === pp.drawnAngle || Math.abs(op - pp.drawnAngle) > .005) && (pp.drawnAngle = op, pp.element.style.rotate = `${op}rad`)
+      }
+      flashEdge(pp, op) {
+        var gp, Zp, Tp;
+        if (!this.root) return;
+        let zp = this.flashes.find((op => null === op.angle || null === pp ? op.angle === pp : Bp(op.angle, pp) < .5));
+        if (!zp) {
+          const op = document.createElement("div");
+          op.className = "DamageFeedbackFlash";
+          const gp = op.appendChild(document.createElement("div"));
+          gp.className = "DamageFeedbackFlashGlow", this.root.insertBefore(op, this.arcLayer), zp = {
+            element: op,
+            glow: gp,
+            angle: pp,
+            level: 0,
+            animation: null
+          }, this.flashes.push(zp)
+        }
+        const Op = null === (gp = zp.animation) || void 0 === gp || null === (Zp = gp.effect) || void 0 === Zp ? void 0 : Zp.getComputedTiming().progress,
+          Dp = null === Op || void 0 === Op ? 0 : zp.level * (1 - Op);
+        zp.level = Math.min(1, Math.max(op, Dp + .6 * op)), zp.angle = pp;
+        const {
+          x: ap,
+          y: Ip,
+          rx: bp,
+          ry: jp
+        } = function(pp, op) {
+          const gp = window.innerWidth,
+            Zp = window.innerHeight;
+          if (null === pp) return {
+            x: gp / 2,
+            y: Zp / 2,
+            rx: 0,
+            ry: 0
+          };
+          const Tp = Math.sin(pp),
+            zp = -Math.cos(pp),
+            Op = gp / 2 / Math.max(1e-6, Math.abs(Tp)),
+            Dp = Zp / 2 / Math.max(1e-6, Math.abs(zp)),
+            ap = Math.min(Op, Dp),
+            Bp = Math.round(gp / 2 + Tp * ap),
+            Ip = Math.round(Zp / 2 + zp * ap),
+            lp = Zp / 100 * (.85 + .25 * op),
+            bp = Op <= Dp,
+            jp = Math.round((bp ? 30 : 74) * lp),
+            qp = Math.round((bp ? 58 : 26) * lp);
+          return {
+            x: Bp,
+            y: Ip,
+            rx: jp,
+            ry: qp
+          }
+        }(pp, zp.level), {
+          style: qp
+        } = zp.glow;
+        zp.glow.classList.toggle("Everywhere", null === pp), qp.setProperty("--glowX", `${ap}px`), qp.setProperty("--glowY", `${Ip}px`), qp.setProperty("--glowRx", `${bp}px`), qp.setProperty("--glowRy", `${jp}px`), zp.element.style.transformOrigin = `${ap}px ${Ip}px`, null === (Tp = zp.animation) || void 0 === Tp || Tp.cancel();
+        const Cp = zp.element.animate([{
+          opacity: 0,
+          scale: .82,
+          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
+        }, {
+          opacity: zp.level,
+          scale: 1,
+          offset: .12,
+          easing: "linear"
+        }, {
+          opacity: .8 * zp.level,
+          offset: .38,
+          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
+        }, {
+          opacity: 0,
+          scale: .92
+        }], {
+          duration: 520 + 180 * zp.level
+        });
+        zp.animation = Cp;
+        const ip = zp;
+        Cp.onfinish = () => {
+          ip.animation === Cp && (ip.element.remove(), lp(this.flashes, ip))
+        }
+      }
+      clearHits() {
+        for (const Zp of this.arcs) {
+          var pp, op;
+          null === (pp = Zp.fade) || void 0 === pp || pp.cancel(), Zp.fade = null, null === (op = Zp.pop) || void 0 === op || op.cancel(), Zp.element.remove()
+        }
+        this.arcs.length = 0;
+        for (const Zp of this.flashes) {
+          var gp;
+          null === (gp = Zp.animation) || void 0 === gp || gp.cancel(), Zp.element.remove()
+        }
+        this.flashes.length = 0
       }
     }
 
-    function Yx(xx) {
-      return null === xx || xx.metaData.id === rx.b
+    function Bp(pp, op) {
+      return Math.abs(Math.atan2(Math.sin(pp - op), Math.cos(pp - op)))
     }
 
-    function Sx(xx) {
-      const Ex = (0, fx.c)(xx);
-      return Yx(Ex) ? null : Ex
-    }
-    async function dx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vx.e;
-      if (null === xx.pack) return null;
-      const {
-        packAssets: Kx
-      } = await Promise.all([Hx.e(274), Hx.e(59)]).then((() => Hx(64974)));
-      return Kx(xx, Ex)
+    function Ip(pp) {
+      return Math.max(0, Math.min(1, pp))
     }
 
-    function Gx(xx) {
-      const Ex = (0, Bx.n)();
-      return null === Ex ? () => {} : (Ex.onmessage = Ex => {
-        xx.readPlayerPack((0, ox.c)(Ex.data))
-      }, () => {
-        Ex.close()
-      })
+    function lp(pp, op) {
+      const gp = pp.indexOf(op); - 1 !== gp && pp.splice(gp, 1)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,166 +1,166 @@
 export const id = 53;
 export const ids = [53];
 export const modules = {
-  7066: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      startMemoryDebug: () => tx
+  7318: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      startMemoryDebug: () => Rp
     });
-    var Kx = Hx(3139),
-      rx = Hx(2888);
-    const vx = 6e4,
-      Bx = 5,
-      ox = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const fx = 900,
-      cx = 30;
-    const Tx = 2e3,
-      px = 20,
-      hx = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class Px {
-      constructor(xx) {
-        this.startMs = xx, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var Zp = gp(3339),
+      Tp = gp(1735);
+    const zp = 6e4,
+      Op = 5,
+      Dp = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const ap = 900,
+      Bp = 30;
+    const Ip = 2e3,
+      lp = 20,
+      bp = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class jp {
+      constructor(pp) {
+        this.startMs = pp, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(xx) {
+      sample(pp) {
         this.samples++;
-        for (const Hx of hx) {
-          const Kx = Zx(xx[Hx]);
-          var Ex;
-          if (null !== Kx) this.peak.set(Hx, Math.max(null !== (Ex = this.peak.get(Hx)) && void 0 !== Ex ? Ex : Kx, Kx))
+        for (const gp of bp) {
+          const Zp = qp(pp[gp]);
+          var op;
+          if (null !== Zp) this.peak.set(gp, Math.max(null !== (op = this.peak.get(gp)) && void 0 !== op ? op : Zp, Zp))
         }
       }
-      inGame(xx, Ex) {
-        this.sample(Ex), null === this.inGameMs && (this.inGameMs = xx, this.inGameFootprintMiB = Zx(Ex.footprintMiB), this.inGameGpuMiB = Zx(Ex.gpuMiB))
+      inGame(pp, op) {
+        this.sample(op), null === this.inGameMs && (this.inGameMs = pp, this.inGameFootprintMiB = qp(op.footprintMiB), this.inGameGpuMiB = qp(op.gpuMiB))
       }
-      due(xx) {
-        return null !== this.inGameMs ? xx - this.inGameMs >= 6e4 ? "settled" : null : xx - this.startMs >= 3e5 ? "unplayable" : null
+      due(pp) {
+        return null !== this.inGameMs ? pp - this.inGameMs >= 6e4 ? "settled" : null : pp - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(xx, Ex) {
-        const Hx = [`join peak (${xx}): joinS=${jx(Ex-this.startMs)}`];
-        null !== this.inGameMs && Hx.push(`inGameS=${jx(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Hx.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Hx.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Hx.push(`samples=${this.samples}`);
-        for (const Kx of hx) {
-          const xx = this.peak.get(Kx);
-          void 0 !== xx && Hx.push(`${Kx}=${xx}`)
+      line(pp, op) {
+        const gp = [`join peak (${pp}): joinS=${Cp(op-this.startMs)}`];
+        null !== this.inGameMs && gp.push(`inGameS=${Cp(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && gp.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && gp.push(`inGameGpuMiB=${this.inGameGpuMiB}`), gp.push(`samples=${this.samples}`);
+        for (const Zp of bp) {
+          const pp = this.peak.get(Zp);
+          void 0 !== pp && gp.push(`${Zp}=${pp}`)
         }
-        return Hx.join(" ")
+        return gp.join(" ")
       }
     }
 
-    function Zx(xx) {
-      return "number" === typeof xx && Number.isFinite(xx) ? xx : null
+    function qp(pp) {
+      return "number" === typeof pp && Number.isFinite(pp) ? pp : null
     }
 
-    function jx(xx) {
-      return Math.round(xx / 100) / 10
+    function Cp(pp) {
+      return Math.round(pp / 100) / 10
     }
-    var Yx = Hx(25),
-      Sx = Hx(1168),
-      dx = Hx(30);
-    const Gx = [];
-    let ux = 0,
-      ax = null,
-      Rx = 0;
+    var ip = gp(18),
+      Up = gp(1259),
+      rp = gp(20);
+    const dp = [];
+    let Vp = 0,
+      vp = null,
+      Sp = 0;
 
-    function tx() {
-      (0, rx.s)() && (0, rx.A)(Qx), bx(), setInterval(bx, vx),
+    function Rp() {
+      (0, Tp.p)() && (0, Tp.u)(yp), Ap(), setInterval(Ap, zp),
         function() {
-          let xx = Yx.d.get("gameState");
-          (0, Yx.h)(xx) && wx();
-          dx.l.subscribe("appManagerUpdated|gameState", (Ex => {
-            const Hx = function(xx, Ex, Hx, Kx) {
-              return Kx.loading(Ex) && !Kx.loading(xx) ? Hx ? "restart" : "start" : Hx ? Kx.inGame(Ex) ? "inGame" : Kx.loading(Ex) ? null : "end" : null
-            }(xx, Ex, null !== ax, nx);
-            if (xx = Ex, "restart" !== Hx && "end" !== Hx || Dx("left"), "start" === Hx || "restart" === Hx) wx();
-            else if ("inGame" === Hx) {
-              var Kx;
-              null === (Kx = ax) || void 0 === Kx || Kx.peak.inGame(performance.now(), Ax().snapshot)
+          let pp = ip.b.get("gameState");
+          (0, ip.h)(pp) && Jp();
+          rp.e.subscribe("appManagerUpdated|gameState", (op => {
+            const gp = function(pp, op, gp, Zp) {
+              return Zp.loading(op) && !Zp.loading(pp) ? gp ? "restart" : "start" : gp ? Zp.inGame(op) ? "inGame" : Zp.loading(op) ? null : "end" : null
+            }(pp, op, null !== vp, sp);
+            if (pp = op, "restart" !== gp && "end" !== gp || Lp("left"), "start" === gp || "restart" === gp) Jp();
+            else if ("inGame" === gp) {
+              var Zp;
+              null === (Zp = vp) || void 0 === Zp || Zp.peak.inGame(performance.now(), Fp().snapshot)
             }
           }))
         }()
     }
 
-    function Ax() {
-      var xx;
+    function Fp() {
+      var pp;
       const {
-        client: Ex,
-        playedS: Hx,
-        snapshot: rx
-      } = (0, Sx.u)(), vx = null !== (xx = rx.wasmMainMiB) && void 0 !== xx ? xx : function() {
+        client: op,
+        playedS: gp,
+        snapshot: Tp
+      } = (0, Up.s)(), zp = null !== (pp = Tp.wasmMainMiB) && void 0 !== pp ? pp : function() {
         try {
-          return (0, Sx.bb)((0, Kx.t)().buffer.byteLength)
+          return (0, Up._)((0, Zp.o)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: Ex,
-        playedS: Hx,
+        client: op,
+        playedS: gp,
         hidden: document.hidden,
         snapshot: {
-          ...rx,
-          wasmMainMiB: vx
+          ...Tp,
+          wasmMainMiB: zp
         }
       }
     }
 
-    function bx() {
-      const xx = Ax(),
-        Ex = function(xx) {
+    function Ap() {
+      const pp = Fp(),
+        op = function(pp) {
           let {
-            client: Ex,
-            playedS: Hx,
-            hidden: Kx,
-            snapshot: rx
-          } = xx;
-          const vx = [`client=${null!==Ex&&void 0!==Ex?Ex:"none"}`];
-          null !== Hx && vx.push(`playedS=${Hx}`);
-          const Bx = rx.pageAgeS;
-          "number" === typeof Bx && vx.push(`pageAgeS=${Bx}`), vx.push("hidden=" + (Kx ? 1 : 0));
-          for (const fx of ox) {
-            const xx = rx[fx];
-            "number" === typeof xx && Number.isFinite(xx) && vx.push(`${fx}=${xx}`)
+            client: op,
+            playedS: gp,
+            hidden: Zp,
+            snapshot: Tp
+          } = pp;
+          const zp = [`client=${null!==op&&void 0!==op?op:"none"}`];
+          null !== gp && zp.push(`playedS=${gp}`);
+          const Op = Tp.pageAgeS;
+          "number" === typeof Op && zp.push(`pageAgeS=${Op}`), zp.push("hidden=" + (Zp ? 1 : 0));
+          for (const ap of Dp) {
+            const pp = Tp[ap];
+            "number" === typeof pp && Number.isFinite(pp) && zp.push(`${ap}=${pp}`)
           }
-          return vx.join(" ")
-        }(xx);
-      if (!(0, rx.s)()) return void(0, rx.m)("memory", Ex);
-      Gx.push(Ex);
-      const Hx = ux < cx && function(xx) {
+          return zp.join(" ")
+        }(pp);
+      if (!(0, Tp.p)()) return void(0, Tp.l)("memory", op);
+      dp.push(op);
+      const gp = Vp < Bp && function(pp) {
         let {
-          client: Ex,
-          playedS: Hx,
-          hidden: Kx,
-          snapshot: rx
-        } = xx;
-        return "home" === Ex && !0 === rx.afterJoin && !Kx && null !== Hx && Hx < fx
-      }(xx);
-      Hx && ux++, (Hx || Gx.length >= Bx) && Qx()
+          client: op,
+          playedS: gp,
+          hidden: Zp,
+          snapshot: Tp
+        } = pp;
+        return "home" === op && !0 === Tp.afterJoin && !Zp && null !== gp && gp < ap
+      }(pp);
+      gp && Vp++, (gp || dp.length >= Op) && yp()
     }
 
-    function Qx() {
-      for (const xx of Gx.splice(0))(0, rx.m)("memory", xx)
+    function yp() {
+      for (const pp of dp.splice(0))(0, Tp.l)("memory", pp)
     }
-    const nx = {
-      loading: Yx.h,
-      inGame: xx => "inGame" === xx
+    const sp = {
+      loading: ip.h,
+      inGame: pp => "inGame" === pp
     };
 
-    function wx() {
-      if (Rx >= px) return;
-      const xx = new Px(performance.now());
-      xx.sample(Ax().snapshot);
-      const Ex = setInterval((() => {
-        xx.sample(Ax().snapshot);
-        const Ex = xx.due(performance.now());
-        null !== Ex && Dx(Ex)
-      }), Tx);
-      ax = {
-        peak: xx,
-        timer: Ex
+    function Jp() {
+      if (Sp >= lp) return;
+      const pp = new jp(performance.now());
+      pp.sample(Fp().snapshot);
+      const op = setInterval((() => {
+        pp.sample(Fp().snapshot);
+        const op = pp.due(performance.now());
+        null !== op && Lp(op)
+      }), Ip);
+      vp = {
+        peak: pp,
+        timer: op
       }
     }
 
-    function Dx(xx) {
-      null !== ax && (clearInterval(ax.timer), Rx++, (0, rx.m)("memory", ax.peak.line(xx, performance.now())), ax = null)
+    function Lp(pp) {
+      null !== vp && (clearInterval(vp.timer), Sp++, (0, Tp.l)("memory", vp.peak.line(pp, performance.now())), vp = null)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,221 +1,3 @@
-.NotificationToast.AchievementNotificationToast {
-  border-left-color: var(--achievement-colour);
-  border-left-width: .25rem
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastIcon .AchievementNotificationToastIcon {
-  font-size: max(1.1rem, 11px)
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementDifficultyPips,
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementUnverifiedBadge {
-  margin-right: .4rem;
-  vertical-align: .1em
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementUnverifiedBadge {
-  font-size: .7em
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastText {
-  container: achievement-toast-text/inline-size
-}
-
-@container achievement-toast-text (max-width: 14em) {
-  .NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementDifficultyPips {
-    display: none
-  }
-}
-
-.NotificationToasts .NotificationToast.AchievementNotificationToast {
-  width: 34rem
-}
-
-.NotificationToasts .NotificationToast.AchievementNotificationToast.NotificationToastNamed .NotificationToastText .NotificationToastName {
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  display: -webkit-box;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  white-space: normal
-}
-
-.AchievementRow {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  padding: .8rem 1rem;
-  text-align: left
-}
-
-.AchievementRow.Locked {
-  border-left-color: hsla(0, 0%, 96%, .1)
-}
-
-.AchievementRow .AchievementRowIcon {
-  align-self: flex-start;
-  font-size: 1.5rem
-}
-
-.AchievementRow .AchievementRowBody {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  gap: .3rem;
-  min-width: 0;
-  overflow-wrap: anywhere
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowHeading {
-  align-items: center;
-  display: flex;
-  gap: .8rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementRowTitle {
-  flex: 1 1 auto;
-  font-size: 1.2rem;
-  font-weight: 800;
-  min-width: 0
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementRowTitle .AchievementRowTier {
-  color: #d2d2d2;
-  font-size: .85em;
-  font-weight: 600;
-  margin-left: .5rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementRowXp {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-size: .9rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementDifficultyPips {
-  font-size: 1rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowTitle {
-  font-size: 1.2rem;
-  font-weight: 800
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowDescription {
-  color: #f6f6f6;
-  font-size: 1rem;
-  line-height: 1.3
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowMeta {
-  align-items: center;
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: .95rem;
-  gap: .4rem 1rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowMeta:empty {
-  display: none
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowMeta .AchievementProgress {
-  flex: 1 1 10rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowMeta .AchievementRowCompanion {
-  align-items: center;
-  color: #82b3f5;
-  display: inline-flex;
-  gap: .35rem
-}
-
-.AchievementRow .AchievementRowBody .AchievementRowMeta .AchievementRowToClaim {
-  background: linear-gradient(135deg, #ffce5b, #ffb914 45%, #b3820e);
-  color: #171d33;
-  font-size: .8rem;
-  font-weight: 800;
-  padding: 0 .4rem
-}
-
-@media(max-height:500px) {
-  .AchievementRow {
-    gap: .7rem;
-    padding: .5rem .7rem
-  }
-}
-
-.AchievementUnverifiedBadge {
-  border: 1px dashed #d2d2d2;
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-size: .8rem;
-  letter-spacing: .04em;
-  padding: .05rem .45rem;
-  text-transform: uppercase;
-  white-space: nowrap
-}
-
-.AchievementCreatorGamesSection {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem
-}
-
-.AchievementCreatorGamesSection .AchievementCreatorGamesSectionTitle {
-  font-size: 1.3rem;
-  font-weight: 800;
-  margin: 0
-}
-
-.AchievementCreatorGames {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem
-}
-
-.AchievementCreatorGames .AchievementCreatorGamesNotice {
-  color: #f6f6f6;
-  font-size: 1rem;
-  margin: 0
-}
-
-.AchievementCreatorGames .AchievementCreatorGame {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.AchievementCreatorGames .AchievementCreatorGame .AchievementCreatorGameHeading {
-  align-items: center;
-  display: flex;
-  gap: .6rem;
-  min-width: 0
-}
-
-.AchievementCreatorGames .AchievementCreatorGame .AchievementCreatorGameHeading .AchievementCreatorGameName {
-  font-size: 1.2rem;
-  font-weight: 800;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.AchievementCreatorGames .AchievementCreatorGame .AchievementCreatorGameHeading .AchievementCreatorGameCount {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-size: .95rem;
-  margin-left: auto
-}
-
-.AchievementCreatorGames .AchievementCreatorGame.Current .AchievementCreatorGameName {
-  color: #82b3f5
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -315,188 +97,412 @@
   }
 }
 
-.AchievementIcon {
-  --achievement-tile: #2e80ee;
-  --achievement-tile-light: #5698f1;
-  --achievement-tile-dark: #2973d6;
-  background-color: var(--achievement-tile-dark);
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup {
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow: hidden;
+  position: relative
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup {
+    box-sizing: border-box;
+    max-width: none;
+    width: calc(100vw - 2rem)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup:has(.OnboardingShort) {
   box-sizing: border-box;
-  display: inline-flex;
-  flex-shrink: 0;
-  height: 2.5em;
-  position: relative;
-  width: 2.5em
+  max-height: 100%;
+  padding-bottom: .75rem
 }
 
-.AchievementIcon .AchievementIconFace {
-  align-items: center;
-  background-color: var(--achievement-tile);
-  box-shadow: inset 0 0 0 .12em var(--achievement-tile-light);
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding {
   display: flex;
-  inset: 0 0 .185em;
-  justify-content: center;
-  position: absolute
+  flex-direction: column;
+  max-width: 75vw;
+  min-height: 0;
+  width: 60rem
 }
 
-.AchievementIcon .AchievementIconArt {
-  aspect-ratio: 1;
-  display: block;
-  height: auto;
-  overflow: visible;
-  width: 75%
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding {
+    max-width: none;
+    width: 100%
+  }
 }
 
-.AchievementIcon .AchievementIconSecretMark {
-  color: #f6f6f6;
-  font-size: 1.1em;
-  font-weight: 800;
-  line-height: 1;
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .PopupHeader {
+  margin-bottom: 1.5rem
 }
 
-.AchievementIcon .AchievementIconSecretMark .svg-inline--fa,
-.AchievementIcon .AchievementIconSecretMark.svg-inline--fa {
-  paint-order: stroke fill
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody {
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: column;
+  gap: 1rem;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
 }
 
-.AchievementIcon .AchievementIconSecretMark .svg-inline--fa path:only-of-type,
-.AchievementIcon .AchievementIconSecretMark.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
 }
 
-.AchievementIcon .AchievementIconLockBadge {
-  align-items: center;
-  background-color: #2e3a66;
-  border: 1px solid #101010;
-  bottom: -.5em;
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingSubtitle {
   color: #d2d2d2;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: left
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow {
   display: flex;
-  font-size: .4em;
-  height: 2em;
-  justify-content: center;
-  position: absolute;
-  right: -.5em;
-  width: 2em
+  gap: .5rem
 }
 
-.AchievementIcon.AchievementIconLocked {
-  --achievement-tile: #6b6f78;
-  --achievement-tile-light: #878a92;
-  --achievement-tile-dark: #5d5d5d
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow .OnboardingNameInput {
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  font-size: 2.2rem;
+  min-height: 44px;
+  min-width: 0;
+  padding-block-start: 0;
+  padding-inline: 1rem
 }
 
-.AchievementTile-mastery {
-  --achievement-tile: #f5b81c;
-  --achievement-tile-light: #f7c547;
-  --achievement-tile-dark: #db9e0c
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow .OnboardingNameInput {
+    font-size: 1.5rem;
+    padding-inline: .6rem
+  }
 }
 
-.AchievementTile-building {
-  --achievement-tile: #f07a2b;
-  --achievement-tile-light: #f39255;
-  --achievement-tile-dark: #d66420
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow .OnboardingRandomName {
+  flex: none;
+  font-size: 2rem;
+  min-width: 44px
 }
 
-.AchievementTile-combat {
-  --achievement-tile: #e5484d;
-  --achievement-tile-light: #ea6a6e;
-  --achievement-tile-dark: #cc3439
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameNote {
+  color: #1dd06d;
+  font-size: 1.5rem;
+  text-align: left
 }
 
-.AchievementTile-exploration {
-  --achievement-tile: #25b86e;
-  --achievement-tile-light: #4ec58a;
-  --achievement-tile-dark: #2a8a5a
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameNote.OnboardingNameError {
+  color: #f39898
 }
 
-.AchievementTile-social {
-  --achievement-tile: #a65be8;
-  --achievement-tile-light: #b77aec;
-  --achievement-tile-dark: #9246d4
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets {
+  grid-gap: .75rem;
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(8, 1fr)
 }
 
-.AchievementProgress {
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets {
+    grid-template-columns: repeat(4, 1fr)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset {
   align-items: center;
+  background: none;
+  background-color: #3c4b68;
+  border: .2rem solid transparent;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
   display: flex;
-  gap: .6em;
+  font: inherit;
+  justify-content: center;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 44px;
+  padding: .5rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  transition: transform .15s, border-color .15s, background-color .15s
+}
+
+@media(hover:hover) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset:hover {
+    transform: scale(1.05)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset.pad-focused {
+  transform: scale(1.05)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset.OnboardingPresetSelected {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset .OnboardingPresetImage {
+  aspect-ratio: 4/5;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100%
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #d2d2d2;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:hover {
+    color: #fff
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:active {
+    color: #fff
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:disabled {
+  color: #949494;
+  cursor: default
+}
+
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions {
+  align-items: center;
+  align-self: flex-start;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .4rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore {
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  gap: 1.5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMorePreview {
+  flex: none;
+  font-size: 6rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 1rem;
   min-width: 0
 }
 
-.AchievementProgress .AchievementProgressBar {
-  background-color: #171d33;
-  flex: 1 1 auto;
-  height: .35em;
-  max-width: 12em
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
 }
 
-.AchievementProgress .AchievementProgressBar .AchievementProgressBarFill {
-  background-color: #d2d2d2;
-  height: 100%
-}
-
-.AchievementProgress .AchievementProgressLabel {
-  font-feature-settings: "tnum";
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingColoursLabel {
   color: #d2d2d2;
-  flex-shrink: 0;
-  font-size: .9em;
-  font-variant-numeric: tabular-nums
+  font-size: 1.4rem;
+  text-align: left
 }
 
-.AchievementProgress.Compact {
-  gap: .4em
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem
 }
 
-.AchievementProgress.Compact .AchievementProgressBar {
-  background-color: #171d33;
-  height: .3em;
-  max-width: none
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  height: 3.2rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  width: 3.2rem
 }
 
-.AchievementProgress.Compact .AchievementProgressLabel {
-  font-size: .85em
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
-.AchievementDifficulty-easy {
-  --achievement-colour: #d2d2d2
-}
-
-.AchievementDifficulty-medium {
-  --achievement-colour: #82b3f5
-}
-
-.AchievementDifficulty-hard {
-  --achievement-colour: #cd9cea
-}
-
-.AchievementDifficultyPips {
-  align-items: center;
-  display: inline-flex;
-  flex-shrink: 0;
-  gap: .4em
-}
-
-.AchievementDifficultyPips .AchievementDifficultyPipRow {
-  display: inline-flex;
-  gap: .25em
-}
-
-.AchievementDifficultyPips .AchievementDifficultyLabel {
-  color: var(--achievement-colour);
-  font-size: .9em;
-  line-height: 1.2;
-  white-space: nowrap
-}
-
-.AchievementDifficultyPips .AchievementDifficultyPip {
-  border: 1px solid var(--achievement-colour);
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch {
   box-sizing: border-box;
-  height: .5em;
-  width: .5em
+  cursor: pointer;
+  transition: transform .15s
 }
 
-.AchievementDifficultyPips .AchievementDifficultyPip.Filled {
-  background-color: var(--achievement-colour)
+@media(hover:hover) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch:hover {
+    transform: scale(1.1)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch.pad-focused {
+  transform: scale(1.1)
+}
+
+@media(hover:none) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch:active {
+    transform: scale(1.1)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch.OnboardingSwatchSelected {
+  border: .25rem solid #ffb914
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn {
+  align-items: center;
+  display: flex;
+  flex: none;
+  font-size: 1.5rem;
+  gap: 1rem;
+  margin-top: 1rem;
+  text-align: left
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInIcon {
+  color: #d2d2d2;
+  flex: none
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInText .OnboardingSignInOptional {
+  color: #d2d2d2;
+  font-size: 1.2rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignInButton {
+  flex: none;
+  font-size: 1.5rem;
+  gap: .5rem
+}
+
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignInButton {
+    min-height: 44px
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter {
+  border-top: 2px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  flex: none;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+  padding-top: 1rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter .OnboardingMoreOptions {
+  align-self: center;
+  margin-right: auto
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter .OnboardingPrimaryButton {
+  font-size: 1.8rem;
+  min-width: 12rem
+}
+
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter .OnboardingPrimaryButton {
+    min-height: 44px
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .PopupHeader {
+  margin-bottom: .5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .OnboardingBody,
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .OnboardingNameField {
+  gap: .5rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .OnboardingFooter {
+  margin-top: .5rem;
+  padding-top: .5rem
+}
+
+.MiddleScreenPopupBackground.AboveKeyboard .MiddleScreenPopup.OnboardingPopup {
+  max-height: 100%;
+  overflow: hidden
 }

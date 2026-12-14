@@ -1,524 +1,312 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  40192: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => nx
+  38635: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Cp,
+      f: () => qp,
+      i: () => Up,
+      k: () => Op,
+      o: () => Dp,
+      q: () => zp,
+      u: () => ip,
+      x: () => bp,
+      A: () => jp,
+      E: () => ap,
+      I: () => lp
     });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(76),
-      Bx = Hx(1857),
-      ox = Hx(1293),
-      fx = Hx(139),
-      cx = Hx(1391),
-      Tx = Hx(2457),
-      px = Hx(1772),
-      hx = Hx(1845),
-      Px = Hx(6036),
-      Zx = Hx(1700),
-      jx = Hx(5980),
-      Yx = Hx(1482);
-    const Sx = 2;
-
-    function dx(xx) {
-      return "firstPartyGame" === xx.type ? {
-        type: "game",
-        gameNameWithVariation: xx.gameNameWithVariation
-      } : {
-        type: "preview",
-        preview: xx.preview
+    const Zp = 1179937895,
+      Tp = 1313821514;
+    class zp extends Error {
+      constructor(pp) {
+        super(`GLB refused: it ${pp}`), this.reason = pp, this.name = "GlbRefused"
+      }
+    }
+    class Op extends Error {
+      constructor(pp) {
+        super(pp), this.name = "GlbError"
+      }
+    }
+    class Dp extends Op {
+      constructor(pp, op, gp) {
+        super(`fetching ${pp} failed: ${0===op?gp:`${op} ${gp}`}`), this.status = op
       }
     }
 
-    function Gx(xx) {
-      let {
-        game: Ex,
-        showPlaceholder: Hx
-      } = xx;
-      return null !== Ex ? (0, Yx.jsx)(jx.d, {
-        source: dx(Ex),
-        gameWidth: "100%",
-        useLongRatio: !0,
-        entrySource: "customGamePlace"
-      }) : Hx ? (0, Yx.jsx)(jx.c, {
-        gameWidth: "100%",
-        useLongRatio: !0
-      }) : null
+    function ap(pp) {
+      return Reflect.get(pp, "scene")
+    }
+    const Bp = 5130562,
+      Ip = "is not a binary glTF 2.0 file";
+
+    function lp(pp) {
+      var op;
+      const gp = pp instanceof Uint8Array ? pp : new Uint8Array(pp),
+        Op = function(pp) {
+          const op = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
+          if (pp.byteLength < 20 || op.getUint32(0, !0) !== Zp || 2 !== op.getUint32(4, !0)) return null;
+          const gp = Math.min(op.getUint32(8, !0), pp.byteLength),
+            zp = op.getUint32(12, !0);
+          if (op.getUint32(16, !0) !== Tp || 20 + zp > gp) return null;
+          let Op;
+          try {
+            Op = JSON.parse((new TextDecoder).decode(pp.subarray(20, 20 + zp)))
+          } catch {
+            return null
+          }
+          return "object" === typeof Op && null !== Op ? {
+            json: Op,
+            jsonEnd: 20 + zp,
+            length: gp
+          } : null
+        }(gp);
+      if (null === Op) throw new zp(Ip);
+      const Dp = Op.json,
+        {
+          jsonEnd: ap,
+          length: lp
+        } = Op,
+        bp = new DataView(gp.buffer, gp.byteOffset, gp.byteLength);
+      let jp = -1,
+        qp = 0;
+      for (let Zp = ap; Zp < lp;) {
+        if (Zp + 8 > lp) throw new zp(Ip);
+        const pp = bp.getUint32(Zp, !0),
+          op = bp.getUint32(Zp + 4, !0);
+        if (Zp + 8 + pp > lp || op === Tp || op === Bp && -1 !== jp) throw new zp(Ip);
+        op === Bp && (jp = Zp + 8, qp = pp), Zp += 8 + pp
+      }
+      let Cp = null;
+      const ip = null === (op = Dp.buffers) || void 0 === op ? void 0 : op[0];
+      if (-1 !== jp && ip && void 0 === ip.uri) {
+        if (!(ip.byteLength >= 0) || ip.byteLength > qp) throw new zp(Ip);
+        Cp = new Uint8Array(gp.buffer, gp.byteOffset + jp, ip.byteLength)
+      }
+      return {
+        json: Dp,
+        bin: Cp,
+        fileBytes: gp.byteLength
+      }
     }
 
-    function ux(xx) {
-      var Ex;
-      let {
-        category: Hx,
-        title: Kx,
-        tintColour: rx,
-        layout: vx,
-        gameCount: Bx,
-        games: ox,
-        landscape: fx = !1
-      } = xx;
-      const cx = null !== (Ex = null === ox || void 0 === ox ? void 0 : ox.slice(0, Bx)) && void 0 !== Ex ? Ex : [],
-        Tx = {
-          "--custom-game-place-tint": rx
-        },
-        px = vx.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        Px = vx.bigTiles ? 1 : Sx;
-      return (0, Yx.jsxs)("div", {
-        className: "CustomGamePlacePanel AnimFadeIn",
-        style: Tx,
-        children: [(0, Yx.jsx)("h2", {
-          className: "CustomGamePlacePanelHeading",
-          children: (0, Yx.jsxs)(hx.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(Hx)}`,
-            className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, Yx.jsx)("span", {
-              children: Kx
-            }), (0, Yx.jsx)(Zx.c, {
-              name: "arrow-up"
-            })]
-          })
-        }), (0, Yx.jsx)("div", {
-          className: "CustomGamePlacePanelGames",
-          style: {
-            gridTemplateColumns: `repeat(${fx?vx.columnCount:Px}, ${fx?px:"minmax(0, 1fr)"})`,
-            rowGap: fx && vx.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
-          },
-          children: Array.from({
-            length: Bx
-          }, ((xx, Ex) => {
-            var Hx;
-            return (0, Yx.jsx)(Gx, {
-              game: null !== (Hx = cx[Ex]) && void 0 !== Hx ? Hx : null,
-              showPlaceholder: !ox
-            }, Ex)
-          }))
-        })]
-      })
+    function bp(pp) {
+      const op = pp.slice(pp.indexOf(",") + 1),
+        gp = Uint8Array.fromBase64;
+      if (gp) return gp(op).buffer;
+      const Zp = atob(op),
+        Tp = new Uint8Array(Zp.length);
+      for (let zp = 0; zp < Zp.length; zp++) Tp[zp] = Zp.charCodeAt(zp);
+      return Tp.buffer
     }
-    const ax = {
-      parkourPlace: xx => (0, Yx.jsxs)("div", {
-        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, Yx.jsxs)("div", {
-          className: "CustomGamePlaceUpper",
-          children: [(0, Yx.jsxs)("div", {
-            className: "CustomGamePlaceMain",
-            children: [(0, Yx.jsxs)("div", {
-              className: "CustomGamePlaceRow",
-              children: [xx(0), xx(2)]
-            }), xx(1)]
-          }), xx(4)]
-        }), (0, Yx.jsxs)("div", {
-          className: "CustomGamePlaceRow",
-          children: [xx(3), xx(5)]
-        })]
-      }),
-      holidayPlace: xx => (0, Yx.jsx)("div", {
-        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, Yx.jsxs)("div", {
-          className: "CustomGamePlaceRow",
-          children: [xx(0), xx(1)]
-        })
-      })
-    };
-
-    function Rx(xx) {
-      let {
-        place: Ex,
-        categories: Hx
-      } = xx;
-      return ax[Ex]((xx => {
-        const Ex = Hx[xx];
-        return (0, Yx.jsx)(ux, {
-          ...Ex,
-          landscape: !0
-        }, Ex.id)
-      }))
+    async function jp(pp) {
+      if (pp.startsWith("data:")) return bp(pp);
+      const op = await fetch(pp);
+      if (!op.ok) throw new Dp(pp, op.status, op.statusText);
+      try {
+        return await op.arrayBuffer()
+      } catch (gp) {
+        if (gp instanceof TypeError) throw new Dp(pp, 0, `its download was cut off: ${gp.message}`);
+        throw gp
+      }
     }
-    const tx = {
-      parkourPlace: [{
-        columnCount: 2
-      }, {
-        columnCount: 6
-      }, {
-        columnCount: 4
-      }, {
-        columnCount: 3
-      }, {
-        columnCount: 1
-      }, {
-        columnCount: 4
-      }],
-      holidayPlace: [{
-        columnCount: 1,
-        bigTiles: !0
-      }, {
-        columnCount: 5
-      }]
-    };
-    var Ax = Hx(1319),
-      bx = Hx(40180);
-    const Qx = !1;
-
-    function nx() {
-      var xx;
-      const {
-        t: Ex
-      } = (0, cx.J)(), Hx = (0, Bx.w)(), Kx = (0, Ax.k)(), Zx = (0, Px.c)({
-        refresh: !0
-      }), jx = function(xx) {
-        const [Ex, Hx] = (0, vx.useState)((() => Date.now())), Kx = (0, ox.v)(xx) ? (0, ox.i)(xx, Ex) : null;
-        return (0, vx.useEffect)((() => {
-          if (null === Kx) return;
-          const xx = setTimeout((() => {
-            Hx(Date.now())
-          }), Math.min(Kx, Tx.b));
-          return () => {
-            clearTimeout(xx)
-          }
-        }), [Kx]), Qx && (0, ox.v)(xx) ? (0, ox.t)(xx, Ex) : null
-      }(Hx.customGamePlace), Sx = Hx.customGamePlace;
-      if (!(0, ox.v)(Sx)) return (0, Yx.jsx)(hx.NavigatePreserveSearch, {
-        to: "/"
-      });
-      const dx = fx.d[Sx],
-        Gx = ox.d[Sx],
-        ax = null !== (xx = null === Zx || void 0 === Zx ? void 0 : Zx[Sx]) && void 0 !== xx ? xx : null,
-        nx = tx[Sx],
-        wx = Gx.map(((xx, Hx) => {
-          var Kx;
-          return {
-            id: xx.id,
-            category: xx.category,
-            title: Ex(xx.displayTranslationKey),
-            tintColour: xx.tintColour,
-            layout: nx[Hx],
-            gameCount: xx.maxGames,
-            games: null !== (Kx = null === ax || void 0 === ax ? void 0 : ax[xx.id]) && void 0 !== Kx ? Kx : null
-          }
-        }));
-      return (0, Yx.jsxs)("div", {
-        className: rx()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === Sx
-        }),
-        children: [(0, Yx.jsx)("div", {
-          className: "BackgroundImage",
-          style: {
-            backgroundImage: `url(/textures/games/${Sx}/${dx.largePicture}.png)`
-          }
-        }), (0, Yx.jsx)("h1", {
-          className: "VisuallyHidden",
-          children: Ex(dx.title)
-        }), (0, Yx.jsx)("div", {
-          className: "CustomGamePlaceHeaderContainer",
-          children: (0, Yx.jsx)(px.c, {
-            onClick: () => (0, hx.navigatePreserveSearch)("/"),
-            children: Ex("homePage:backToGames")
-          })
-        }), !Kx && (0, Yx.jsx)(Rx, {
-          place: Sx,
-          categories: wx
-        }), Kx && (0, Yx.jsx)("div", {
-          className: rx()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: wx.map((xx => (0, Yx.jsx)(ux, {
-            ...xx
-          }, xx.id)))
-        }), null !== jx && (0, Yx.jsx)(bx.c, {
-          eventName: jx,
-          inPlace: !0
-        })]
-      })
-    }
+    const qp = {
+        5120: "i8",
+        5121: "u8",
+        5122: "i16",
+        5123: "u16",
+        5125: "u32",
+        5126: "f32"
+      },
+      Cp = {
+        5120: 1,
+        5121: 1,
+        5122: 2,
+        5123: 2,
+        5125: 4,
+        5126: 4
+      },
+      ip = {
+        SCALAR: 1,
+        VEC2: 2,
+        VEC3: 3,
+        VEC4: 4,
+        MAT2: 4,
+        MAT3: 9,
+        MAT4: 16
+      },
+      Up = [
+        ["POSITION", "position"],
+        ["NORMAL", "normal"],
+        ["TANGENT", "tangent"],
+        ["TEXCOORD_0", "uv"],
+        ["TEXCOORD_1", "uv2"],
+        ["TEXCOORD_2", "uv3"],
+        ["TEXCOORD_3", "uv4"],
+        ["TEXCOORD_4", "uv5"],
+        ["TEXCOORD_5", "uv6"],
+        ["COLOR_0", "color"]
+      ]
   },
-  40180: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => ux
+  38626: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      packDisplayName: () => Cp,
+      packModelMessage: () => ip,
+      packModelSummary: () => rp,
+      refusedPackModels: () => Up
     });
-    var Kx = Hx(1475),
-      rx = Hx(1299),
-      vx = Hx(1311),
-      Bx = Hx.n(vx),
-      ox = Hx(76),
-      fx = Hx(1834),
-      cx = Hx(4617),
-      Tx = Hx(1391),
-      px = Hx(3806),
-      hx = Hx(1781),
-      Px = Hx(4559),
-      Zx = Hx(4338),
-      jx = Hx(4667),
-      Yx = Hx(1326),
-      Sx = Hx(1482);
-    const dx = 15e3,
-      Gx = 2500;
+    var Zp = gp(38631),
+      Tp = gp(38635);
+    const zp = "DRACO",
+      Op = 0,
+      Dp = 1,
+      ap = 0,
+      Bp = 1,
+      Ip = 32768;
 
-    function ux(xx) {
-      var Ex;
-      let {
-        eventName: Hx,
-        inPlace: vx = !1,
-        children: ux
-      } = xx;
-      const {
-        t: Rx
-      } = (0, Tx.J)(), tx = rx.i[Hx], [Ax, bx] = (0, ox.useState)((() => Date.now() >= tx.endsAt.getTime())), [Qx, nx] = (0, ox.useState)("overall"), wx = function(xx, Ex) {
-        const {
-          userContext: Hx,
-          isUserContextUpdating: Kx
-        } = (0, Yx.c)(), rx = `${xx}:${Ex}`, [vx, Bx] = (0, ox.useState)({
-          requestKey: rx,
-          leaderboard: {
-            status: "loading"
+    function lp(pp) {
+      const op = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
+      let gp = 0;
+      const Zp = () => {
+          if (gp >= pp.byteLength) throw new RangeError("past the stream");
+          return pp[gp++]
+        },
+        Tp = () => {
+          if (gp + 4 > pp.byteLength) throw new RangeError("past the stream");
+          const Zp = op.getUint32(gp, !0);
+          return gp += 4, Zp
+        },
+        lp = () => {
+          let pp = 0;
+          for (let op = 0; op < 35; op += 7) {
+            const gp = Zp();
+            if (pp += (127 & gp) * 2 ** op, 0 === (128 & gp)) return pp
           }
-        });
-        return (0, ox.useEffect)((() => {
-          if (Kx) return;
-          let vx, ox = !1;
-          const cx = async () => {
-            if ("visible" === document.visibilityState) try {
-              const Kx = await fx.d.getGameEventLeaderboard(Hx, {
-                event: xx,
-                scope: Ex
-              });
-              ox || Bx({
-                requestKey: rx,
-                leaderboard: {
-                  status: "loaded",
-                  leaderboard: Kx
-                }
-              })
-            } catch {
-              ox || Bx((xx => xx.requestKey === rx && "loaded" === xx.leaderboard.status ? xx : {
-                requestKey: rx,
-                leaderboard: {
-                  status: "unavailable"
-                }
-              }))
-            }
-            ox || (vx = setTimeout(cx, dx))
-          };
-          return cx(), () => {
-            ox = !0, clearTimeout(vx)
+          throw new RangeError("varint too long")
+        };
+      try {
+        for (let pp = 0; pp < zp.length; pp++)
+          if (Zp() !== zp.charCodeAt(pp)) return null;
+        const op = Zp(),
+          bp = Zp(),
+          jp = Zp(),
+          qp = Zp(),
+          Cp = Zp() | Zp() << 8;
+        if (2 !== op) return null;
+        0 !== (Cp & Ip) && function(pp, op, gp) {
+          const Zp = () => {
+              op(gp())
+            },
+            Tp = () => {
+              let gp = 1,
+                Tp = !0;
+              for (; gp > 0;) {
+                gp--, Tp || Zp(), Tp = !1;
+                const zp = pp();
+                for (let gp = 0; gp < zp; gp++) Zp(), op(pp());
+                gp += pp()
+              }
+            },
+            zp = pp();
+          for (let Op = 0; Op < zp; Op++) pp(), Tp();
+          Tp()
+        }(lp, (op => {
+          if (gp + op > pp.byteLength) throw new RangeError("past the stream");
+          gp += op
+        }), Zp);
+        const ip = bp < 2 ? Tp : lp;
+        if (jp === Op) return {
+          faces: 0,
+          vertices: Tp(),
+          minor: bp
+        };
+        if (jp !== Dp) return null;
+        if (qp === ap) {
+          return {
+            faces: ip(),
+            vertices: ip(),
+            minor: bp
           }
-        }), [xx, Ex, rx, Hx, Kx]), vx.requestKey === rx ? vx.leaderboard : {
-          status: "loading"
         }
-      }(Hx, Qx), Dx = function(xx) {
-        const Ex = (0, ox.useRef)(null),
-          Hx = (0, ox.useRef)(0),
-          Kx = (0, ox.useRef)(),
-          [rx, vx] = (0, ox.useState)({});
-        return (0, ox.useEffect)((() => {
-          const rx = null === xx || void 0 === xx ? void 0 : xx.entries;
-          if (!rx) return;
-          const Bx = new Map(rx.map((xx => [xx.player.name, xx.value]))),
-            ox = Ex.current;
-          if (Ex.current = Bx, null === ox) return;
-          const fx = {};
-          for (const [xx, Ex] of Bx) {
-            const Kx = ox.get(xx);
-            void 0 !== Kx && Ex > Kx && (fx[xx] = {
-              amount: Ex - Kx,
-              key: Hx.current++
-            })
-          }
-          0 !== Object.keys(fx).length && (vx(fx), clearTimeout(Kx.current), Kx.current = setTimeout((() => {
-            vx({})
-          }), Gx))
-        }), [xx]), (0, ox.useEffect)((() => () => {
-          clearTimeout(Kx.current)
-        }), []), rx
-      }("loaded" === wx.status ? wx.leaderboard : null), Fx = function(xx) {
-        const [Ex, Hx] = (0, ox.useState)(null), Kx = "loaded" === xx.status ? xx.leaderboard.goalProgress : void 0;
-        return (0, ox.useEffect)((() => {
-          Kx && Hx(Kx)
-        }), [Kx]), Ex
-      }(wx), Xx = px.g[`profileEffect_${tx.prizePack}`], qx = Xx ? null : (0, cx.e)(tx.prizePack);
-      if (Ax) return null;
-      const gx = "loaded" === wx.status ? wx.leaderboard : null,
-        Vx = null !== (Ex = null === gx || void 0 === gx ? void 0 : gx.entries) && void 0 !== Ex ? Ex : null,
-        Ix = null !== gx && void 0 !== gx && gx.own && null !== Vx && !Vx.some((xx => xx.isOwn)) ? gx.own : null;
-      return (0, Sx.jsx)("section", {
-        className: Bx()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: vx
-        }),
-        children: (0, Sx.jsxs)(Kx.b, {
-          level: 3,
-          size: "medium",
-          className: "GameEventPanelCard",
-          children: [(0, Sx.jsxs)("div", {
-            className: "GameEventPanelInfo",
-            children: [(0, Sx.jsxs)("div", {
-              className: "GameEventPanelStatus",
-              children: [(0, Sx.jsxs)("span", {
-                className: "GameEventPanelLive",
-                children: [(0, Sx.jsx)("span", {
-                  className: "GameEventPanelLiveDot"
-                }), Rx("gameEvents:live")]
-              }), (0, Sx.jsxs)("span", {
-                className: "GameEventPanelEndsIn",
-                children: [Rx("gameEvents:endsIn"), (0, Sx.jsx)(Zx.d, {
-                  toTime: tx.endsAt,
-                  onReachEndOfCountdown: () => {
-                    bx(!0)
-                  }
-                })]
-              })]
-            }), (0, Sx.jsx)("h2", {
-              className: "GameEventPanelTitle",
-              children: Rx(tx.titleKey)
-            }), tx.descriptionKey && (0, Sx.jsx)("p", {
-              className: "GameEventPanelDescription",
-              children: Rx(tx.descriptionKey)
-            }), (0, Sx.jsxs)("div", {
-              className: "GameEventPanelPrize",
-              children: [(0, Sx.jsxs)("div", {
-                className: "GameEventPanelPrizeSummary",
-                children: [(Xx || qx) && (0, Sx.jsxs)("div", {
-                  className: "GameEventPanelPrizePreview",
-                  children: [Xx && (0, Sx.jsx)(Xx, {}), qx && (0, Sx.jsx)("img", {
-                    className: "GameEventPanelPrizeImage",
-                    src: qx,
-                    alt: ""
-                  })]
-                }), (0, Sx.jsxs)("div", {
-                  className: "GameEventPanelPrizeText",
-                  children: [(0, Sx.jsx)("div", {
-                    className: "GameEventPanelPrizeLabel",
-                    children: Rx("gameEvents:prize")
-                  }), (0, Sx.jsx)("div", {
-                    className: "GameEventPanelPrizeName",
-                    children: Rx(tx.prizeNameKey)
-                  })]
-                })]
-              }), (0, Sx.jsx)(ax, {
-                event: tx,
-                progress: Fx
-              })]
-            })]
-          }), (0, Sx.jsxs)("div", {
-            className: "GameEventPanelLeaderboard",
-            children: [(0, Sx.jsxs)("div", {
-              className: "GameEventPanelLeaderboardHeader",
-              children: [(0, Sx.jsx)("h3", {
-                className: "GameEventPanelLeaderboardTitle",
-                children: Rx(tx.leaderboard.titleKey)
-              }), (0, Sx.jsx)(jx.d, {
-                ariaLabel: Rx("gameEvents:leaderboardScope"),
-                options: rx.e.map((xx => ({
-                  value: xx,
-                  label: Rx(`gameEvents:${xx}Scope`)
-                }))),
-                value: Qx,
-                onChange: nx
-              })]
-            }), "loading" === wx.status && (0, Sx.jsx)("div", {
-              className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, Sx.jsx)(hx.d, {})
-            }), ("unavailable" === wx.status || "loaded" === wx.status && null === Vx) && (0, Sx.jsx)("div", {
-              className: "GameEventPanelLeaderboardMessage",
-              children: Rx("gameEvents:leaderboardUnavailable")
-            }), null !== Vx && 0 === Vx.length && (0, Sx.jsx)("div", {
-              className: "GameEventPanelLeaderboardMessage",
-              children: Rx("friends" === Qx ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== Vx && Vx.length > 0 && (0, Sx.jsx)("ol", {
-              className: "GameEventPanelRows",
-              children: Vx.map((xx => {
-                const Ex = Dx[xx.player.name];
-                return (0, Sx.jsxs)("li", {
-                  className: Bx()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: xx.isOwn,
-                    GameEventPanelRowTop: xx.rank <= 3
-                  }),
-                  children: [(0, Sx.jsxs)("span", {
-                    className: "GameEventPanelRank",
-                    children: ["#", xx.rank]
-                  }), (0, Sx.jsx)("div", {
-                    className: "GameEventPanelPlayer",
-                    children: (0, Sx.jsx)(Px.d, {
-                      playerSocialPreview: {
-                        ...xx.player,
-                        location: {
-                          status: "offline"
-                        }
-                      },
-                      showLocation: !1
-                    })
-                  }), void 0 !== Ex && (0, Sx.jsxs)("span", {
-                    className: "GameEventPanelGain",
-                    children: ["+", Ex.amount.toLocaleString()]
-                  }, Ex.key), (0, Sx.jsx)("span", {
-                    className: "GameEventPanelScore",
-                    children: xx.value.toLocaleString()
-                  })]
-                }, xx.player.name)
-              }))
-            }), Ix && (0, Sx.jsxs)("div", {
-              className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, Sx.jsxs)("span", {
-                className: "GameEventPanelRank",
-                children: ["#", Ix.rank.toLocaleString()]
-              }), (0, Sx.jsx)("span", {
-                className: "GameEventPanelPlayer",
-                children: Rx("gameEvents:yourPlace")
-              }), (0, Sx.jsx)("span", {
-                className: "GameEventPanelScore",
-                children: Ix.value.toLocaleString()
-              })]
-            })]
-          }), ux]
-        })
-      })
+        if (qp !== Bp) return null;
+        Zp(), bp < 2 && lp();
+        const Up = lp();
+        return {
+          faces: lp(),
+          vertices: Up,
+          minor: bp
+        }
+      } catch {
+        return null
+      }
     }
 
-    function ax(xx) {
+    function bp(pp, op, gp) {
+      var Zp, Tp;
+      if (null === (Zp = null === (Tp = pp.extensionsUsed) || void 0 === Tp ? void 0 : Tp.includes("KHR_draco_mesh_compression")) || void 0 === Zp || !Zp) return null;
+      for (const Cp of null !== (zp = pp.meshes) && void 0 !== zp ? zp : []) {
+        var zp;
+        for (const Zp of Cp.primitives) {
+          var Op, Dp, ap, Bp, Ip, bp;
+          const Tp = null === (Op = Zp.extensions) || void 0 === Op ? void 0 : Op.KHR_draco_mesh_compression;
+          if ("object" !== typeof Tp || null === Tp) continue;
+          const zp = null === (Dp = pp.bufferViews) || void 0 === Dp ? void 0 : Dp[Tp.bufferView];
+          if (null === op || void 0 === zp) return jp;
+          const Cp = null !== (ap = zp.byteOffset) && void 0 !== ap ? ap : 0,
+            ip = lp(op.subarray(Cp, Cp + zp.byteLength));
+          if (null === ip && !gp) continue;
+          const Up = null !== (Bp = pp.accessors) && void 0 !== Bp ? Bp : [],
+            rp = null === (Ip = Up[Zp.attributes.POSITION]) || void 0 === Ip ? void 0 : Ip.count,
+            dp = void 0 === Zp.indices ? 0 : null === (bp = Up[Zp.indices]) || void 0 === bp ? void 0 : bp.count;
+          if (null === ip || void 0 === rp || void 0 === dp || 3 * ip.faces !== dp || ip.vertices > rp) return jp;
+          if (gp && ip.minor < 2) return qp
+        }
+      }
+      return null
+    }
+    const jp = "has a Draco stream whose counts don't match its accessors",
+      qp = "has a Draco stream too old to decode: export it again";
+
+    function Cp(pp) {
+      var op;
+      return null !== (op = pp.name) && void 0 !== op ? op : pp.fromFolderName || pp.id
+    }
+
+    function ip(pp, op, gp) {
+      return `Texture pack "${pp}": model "${op}" was not loaded because it ${gp}. The default model is used instead.`
+    }
+
+    function Up(pp, op, gp) {
       let {
-        event: Ex,
-        progress: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, Tx.J)(), rx = null !== Hx && Ex.prizeGoals.some(((xx, Ex) => Hx[Ex] >= xx.target));
-      let vx = 1 === Ex.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return rx && (vx = "gameEvents:prizeEarned"), (0, Sx.jsxs)("div", {
-        className: "GameEventPanelGoals",
-        children: [(0, Sx.jsx)("div", {
-          className: "GameEventPanelGoalsHeading",
-          children: Kx(vx)
-        }), (0, Sx.jsx)("div", {
-          className: "GameEventPanelGoalRow",
-          children: Ex.prizeGoals.map(((xx, Ex) => {
-            const rx = null === Hx ? null : Math.min(Hx[Ex], xx.target);
-            return (0, Sx.jsxs)(ox.Fragment, {
-              children: [Ex > 0 && (0, Sx.jsx)("div", {
-                className: "GameEventPanelGoalsOr",
-                children: Kx("gameEvents:goalsOr")
-              }), (0, Sx.jsxs)("div", {
-                className: Bx()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: rx === xx.target
-                }),
-                children: [(0, Sx.jsx)("span", {
-                  className: "GameEventPanelGoalLabel",
-                  children: Kx(xx.labelKey)
-                }), (0, Sx.jsxs)("div", {
-                  className: "GameEventPanelGoalBar",
-                  children: [(0, Sx.jsx)("div", {
-                    className: "GameEventPanelGoalBarFill",
-                    style: {
-                      width: (null !== rx && void 0 !== rx ? rx : 0) / xx.target * 100 + "%"
-                    }
-                  }), null !== rx && (0, Sx.jsxs)("span", {
-                    className: "GameEventPanelGoalCount",
-                    children: [rx.toLocaleString(), " / ", xx.target.toLocaleString()]
-                  })]
-                })]
-              })]
-            }, xx.board)
-          }))
-        })]
-      })
+        strictDraco: zp = !1
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const Op = {};
+      for (const [Dp, ap] of Object.entries(op)) {
+        let op;
+        if (ap.startsWith("data:")) try {
+          const pp = new Uint8Array((0, Tp.x)(ap));
+          if (op = (0, Zp.d)(pp), null === op) {
+            const {
+              json: gp,
+              bin: Zp
+            } = (0, Tp.I)(pp);
+            op = bp(gp, Zp, zp)
+          }
+        } catch {
+          op = "is not a binary glTF 2.0 file"
+        } else op = "loads data from outside the file";
+        op && (Op[Dp] = op, gp && console.warn(ip(pp, Dp, op)))
+      }
+      return Op
+    }
+
+    function rp(pp, op) {
+      const gp = Object.keys(op);
+      if (0 === gp.length) return null;
+      if (1 === gp.length) return ip(pp, gp[0], op[gp[0]]);
+      const Zp = gp.map((pp => `"${pp}" ${op[pp]}`)).join("; ");
+      return `Texture pack "${pp}": ${gp.length} models were not loaded (${Zp}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const pp in modules) Object.freeze(modules[pp]);
