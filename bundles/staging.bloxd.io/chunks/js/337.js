@@ -1,216 +1,216 @@
 export const id = 337;
 export const ids = [337];
 export const modules = {
-  43595: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => ZY,
-      g: () => pY,
-      k: () => yY
+  43298: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => hO,
+      h: () => QO,
+      k: () => HO
     });
-    var lY = bY(64),
-      HY = bY(1517),
-      vY = bY(1900),
-      qY = bY(43582),
-      BY = bY(41278),
-      VY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1358),
+      zO = EO(1768),
+      nO = EO(43289),
+      dO = EO(40957),
+      BO = EO(1265);
 
-    function yY(YY) {
-      const [QY, bY] = (0, lY.useState)(null), [HY, vY] = (0, lY.useState)(null);
+    function HO(OO) {
+      const [yO, EO] = (0, kO.useState)(null), [LO, zO] = (0, kO.useState)(null);
       return {
-        claiming: QY === YY,
-        failed: HY === YY,
-        send: QY => {
-          bY(YY), vY(null), QY().catch((QY => {
-            console.warn("Couldn't claim achievements", QY), vY(YY)
+        claiming: yO === OO,
+        failed: LO === OO,
+        send: yO => {
+          EO(OO), zO(null), yO().catch((yO => {
+            console.warn("Couldn't claim achievements", yO), zO(OO)
           })).finally((() => {
-            bY((QY => QY === YY ? null : QY))
+            EO((yO => yO === OO ? null : yO))
           }))
         }
       }
     }
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        badge: QY,
-        claims: bY,
-        className: lY,
-        failedClassName: pY
-      } = YY;
+        badge: yO,
+        claims: EO,
+        className: kO,
+        failedClassName: QO
+      } = OO;
       const {
-        t: ZY,
-        selectedLanguage: fY
-      } = (0, HY.B)(), CY = yY(QY.key), oY = (0, qY.l)(QY);
-      return oY ? oY.here ? (0, VY.jsxs)(VY.Fragment, {
-        children: [(0, VY.jsx)(vY.n, {
-          className: lY,
-          disabled: CY.claiming,
+        t: hO,
+        selectedLanguage: VO
+      } = (0, LO.B)(), tO = HO(yO.key), gO = (0, nO.h)(yO);
+      return gO ? gO.here ? (0, BO.jsxs)(BO.Fragment, {
+        children: [(0, BO.jsx)(zO.j, {
+          className: kO,
+          disabled: tO.claiming,
           onClick: () => {
-            CY.send((() => bY.claim(oY.keys)))
+            tO.send((() => EO.claim(gO.keys)))
           },
-          children: [ZY("achievements:claim"), ...(0, BY.N)(ZY, fY.code, oY.xp, oY.rewards)].join(" \xb7 ")
-        }), CY.failed && (0, VY.jsx)("span", {
-          className: pY,
-          children: ZY("achievements:claimFailed")
+          children: [hO("achievements:claim"), ...(0, dO.O)(hO, VO.code, gO.xp, gO.rewards)].join(" \xb7 ")
+        }), tO.failed && (0, BO.jsx)("span", {
+          className: QO,
+          children: hO("achievements:claimFailed")
         })]
-      }) : (0, VY.jsx)(vY.n, {
-        className: lY,
+      }) : (0, BO.jsx)(zO.j, {
+        className: kO,
         disabled: !0,
-        children: ZY("achievements:claimIn", {
-          game: (0, BY.B)(ZY, QY.face.scope)
+        children: hO("achievements:claimIn", {
+          game: (0, dO.x)(hO, yO.face.scope)
         })
       }) : null
     }
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        snapshot: QY,
-        claims: bY,
-        className: lY,
-        failedClassName: qY
-      } = YY;
+        snapshot: yO,
+        claims: EO,
+        className: kO,
+        failedClassName: nO
+      } = OO;
       const {
-        t: BY,
-        selectedLanguage: pY
-      } = (0, HY.B)(), ZY = yY("all"), fY = QY.claimable.length;
-      return 0 === fY ? null : (0, VY.jsxs)(VY.Fragment, {
-        children: [(0, VY.jsx)(vY.n, {
-          className: lY,
-          disabled: ZY.claiming,
+        t: dO,
+        selectedLanguage: QO
+      } = (0, LO.B)(), hO = HO("all"), VO = yO.claimable.length;
+      return 0 === VO ? null : (0, BO.jsxs)(BO.Fragment, {
+        children: [(0, BO.jsx)(zO.j, {
+          className: kO,
+          disabled: hO.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(fY)
+            value: String(VO)
           },
           onClick: () => {
-            ZY.send(bY.claimAll)
+            hO.send(EO.claimAll)
           },
-          children: BY("achievements:claimAll", {
-            count: fY.toLocaleString(pY.code)
+          children: dO("achievements:claimAll", {
+            count: VO.toLocaleString(QO.code)
           })
-        }), ZY.failed && (0, VY.jsx)("span", {
-          className: qY,
-          children: BY("achievements:claimFailed")
+        }), hO.failed && (0, BO.jsx)("span", {
+          className: nO,
+          children: dO("achievements:claimFailed")
         })]
       })
     }
   },
-  43638: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => FY,
-      i: () => CY
+  43341: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => wO,
+      f: () => tO
     });
-    bY(43645);
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1517),
-      BY = bY(1587),
-      VY = bY(41260),
-      yY = bY(43628),
-      pY = bY(41278),
-      ZY = bY(43654),
-      fY = bY(1418);
+    EO(43346);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1358),
+      dO = EO(1431),
+      BO = EO(40940),
+      HO = EO(43330),
+      QO = EO(40957),
+      hO = EO(43355),
+      VO = EO(1265);
 
-    function CY() {
+    function tO() {
       const {
-        t: YY
-      } = (0, qY.B)();
-      return (0, fY.jsx)("span", {
+        t: OO
+      } = (0, nO.B)();
+      return (0, VO.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: YY("achievements:unverifiedHint"),
-        children: YY("achievements:unverified")
+        title: OO("achievements:unverifiedHint"),
+        children: OO("achievements:unverified")
       })
     }
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        snapshot: QY
-      } = YY;
+        snapshot: yO
+      } = OO;
       const {
-        t: bY,
-        selectedLanguage: lY
-      } = (0, qY.B)(), HY = lY.code, BY = (0, ZY.f)(QY);
-      return (0, fY.jsxs)("div", {
+        t: EO,
+        selectedLanguage: kO
+      } = (0, nO.B)(), LO = kO.code, dO = (0, hO.f)(yO);
+      return (0, VO.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, fY.jsx)("p", {
+        children: [(0, VO.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === BY.length ? bY("achievements:creatorGamesEmpty") : bY("achievements:creatorGamesNotice")
-        }), BY.map((YY => (0, fY.jsxs)("section", {
-          className: vY()("AchievementCreatorGame", {
-            Current: YY.current
+          children: 0 === dO.length ? EO("achievements:creatorGamesEmpty") : EO("achievements:creatorGamesNotice")
+        }), dO.map((OO => (0, VO.jsxs)("section", {
+          className: zO()("AchievementCreatorGame", {
+            Current: OO.current
           }),
-          children: [(0, fY.jsxs)("div", {
+          children: [(0, VO.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, fY.jsx)("span", {
+            children: [(0, VO.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: YY.name
-            }), (0, fY.jsx)(CY, {}), (0, fY.jsx)("span", {
+              children: OO.name
+            }), (0, VO.jsx)(tO, {}), (0, VO.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === YY.total ? bY("achievements:creatorUnlockedCount", {
-                count: YY.unlocked.toLocaleString(HY)
-              }) : bY("achievements:unlockedCount", {
-                unlocked: YY.unlocked.toLocaleString(HY),
-                total: YY.total.toLocaleString(HY)
+              children: null === OO.total ? EO("achievements:creatorUnlockedCount", {
+                count: OO.unlocked.toLocaleString(LO)
+              }) : EO("achievements:unlockedCount", {
+                unlocked: OO.unlocked.toLocaleString(LO),
+                total: OO.total.toLocaleString(LO)
               })
             })]
-          }), YY.achievements.map((YY => (0, fY.jsx)(xY, {
-            view: YY
-          }, YY.key)))]
-        }, YY.scope)))]
+          }), OO.achievements.map((OO => (0, VO.jsx)(bO, {
+            view: OO
+          }, OO.key)))]
+        }, OO.scope)))]
       })
     }
-    const FY = (0, lY.memo)((function(YY) {
+    const wO = (0, kO.memo)((function(OO) {
       let {
-        snapshot: QY
-      } = YY;
+        snapshot: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)();
-      return 0 === (0, ZY.f)(QY).length ? null : (0, fY.jsxs)("section", {
+        t: EO
+      } = (0, nO.B)();
+      return 0 === (0, hO.f)(yO).length ? null : (0, VO.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, fY.jsx)("h3", {
+        children: [(0, VO.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: bY("achievements:creatorGames")
-        }), (0, fY.jsx)(oY, {
-          snapshot: QY
+          children: EO("achievements:creatorGames")
+        }), (0, VO.jsx)(gO, {
+          snapshot: yO
         })]
       })
     }));
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        view: QY
-      } = YY;
+        view: yO
+      } = OO;
       const {
-        t: bY,
-        selectedLanguage: lY
-      } = (0, qY.B)(), HY = null === QY.unlockedAt;
-      return (0, fY.jsxs)(BY.c, {
+        t: EO,
+        selectedLanguage: kO
+      } = (0, nO.B)(), LO = null === yO.unlockedAt;
+      return (0, VO.jsxs)(dO.b, {
         level: 2,
-        surface: HY ? "panel" : "card",
-        className: vY()("AchievementRow", {
-          Locked: HY
+        surface: LO ? "panel" : "card",
+        className: zO()("AchievementRow", {
+          Locked: LO
         }),
-        children: [(0, fY.jsx)(VY.b, {
+        children: [(0, VO.jsx)(BO.d, {
           className: "AchievementRowIcon",
-          scope: QY.scope,
-          id: QY.id,
-          locked: HY
-        }), (0, fY.jsxs)("div", {
+          scope: yO.scope,
+          id: yO.id,
+          locked: LO
+        }), (0, VO.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, fY.jsx)("span", {
+          children: [(0, VO.jsx)("span", {
             className: "AchievementRowTitle",
-            children: QY.title
-          }), (0, fY.jsx)("span", {
+            children: yO.title
+          }), (0, VO.jsx)("span", {
             className: "AchievementRowDescription",
-            children: QY.description
-          }), (0, fY.jsxs)("div", {
+            children: yO.description
+          }), (0, VO.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [QY.progress && (0, fY.jsx)(yY.c, {
-              value: QY.progress.value,
-              target: QY.progress.target
-            }), null !== QY.unlockedAt && (0, fY.jsx)("span", {
-              children: bY("achievements:unlockedOn", {
-                date: (0, pY.d)(lY.code, QY.unlockedAt)
+            children: [yO.progress && (0, VO.jsx)(HO.b, {
+              value: yO.progress.value,
+              target: yO.progress.target
+            }), null !== yO.unlockedAt && (0, VO.jsx)("span", {
+              children: EO("achievements:unlockedOn", {
+                date: (0, QO.d)(kO.code, yO.unlockedAt)
               })
             })]
           })]
@@ -218,1013 +218,1013 @@ export const modules = {
       })
     }
   },
-  43604: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => eY
+  43303: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => UO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(717),
-      BY = bY(1517),
-      VY = bY(1813),
-      yY = bY(139);
-    const pY = 5;
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(681),
+      dO = EO(1358),
+      BO = EO(1674),
+      HO = EO(118);
+    const QO = 5;
 
-    function ZY(YY, QY) {
-      return null !== QY && YY.achName.toLowerCase() === QY.toLowerCase()
+    function hO(OO, yO) {
+      return null !== yO && OO.achName.toLowerCase() === yO.toLowerCase()
     }
-    var fY = bY(5279),
-      CY = bY(4742),
-      oY = bY(1440),
-      FY = bY(2116),
-      xY = bY(43607),
-      KY = bY(1418);
+    var VO = EO(5167),
+      tO = EO(4631),
+      gO = EO(1284),
+      wO = EO(1986),
+      bO = EO(43312),
+      DO = EO(1265);
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        friends: QY,
-        achievementKey: bY,
-        companion: lY
-      } = YY;
+        friends: yO,
+        achievementKey: EO,
+        companion: kO
+      } = OO;
       const {
-        t: qY,
-        selectedLanguage: fY
-      } = (0, BY.B)(), {
-        userContext: CY
-      } = (0, oY.c)(), [eY, AY] = (0, vY.useState)(null), [LY, mY] = (0, vY.useState)(null), PY = (0, vY.useRef)(!0);
-      (0, vY.useEffect)((() => (PY.current = !0, () => {
-        PY.current = !1
+        t: nO,
+        selectedLanguage: VO
+      } = (0, dO.B)(), {
+        userContext: tO
+      } = (0, gO.d)(), [UO, cO] = (0, zO.useState)(null), [FO, fO] = (0, zO.useState)(null), GO = (0, zO.useRef)(!0);
+      (0, zO.useEffect)((() => (GO.current = !0, () => {
+        GO.current = !1
       })), []);
-      const rY = function(YY, QY, bY) {
-        const lY = (0, yY.e)(YY.achHeld, QY);
-        if (!lY) return null;
-        const HY = lY.achNamed.map((QY => YY.achFriends[QY]));
-        null !== lY.achWith && (HY.push(YY.achFriends[lY.achWith]), HY.sort(((YY, QY) => YY.achName.localeCompare(QY.achName))));
-        const vY = YY => ZY(YY, bY),
-          qY = HY.some(vY),
-          BY = qY ? lY.achCount - 1 : lY.achCount;
-        return 0 === BY ? null : {
-          count: BY,
-          named: HY.filter((YY => !vY(YY))).slice(0, pY),
-          others: qY
+      const ZO = function(OO, yO, EO) {
+        const kO = (0, HO.e)(OO.achHeld, yO);
+        if (!kO) return null;
+        const LO = kO.achNamed.map((yO => OO.achFriends[yO]));
+        null !== kO.achWith && (LO.push(OO.achFriends[kO.achWith]), LO.sort(((OO, yO) => OO.achName.localeCompare(yO.achName))));
+        const zO = OO => hO(OO, EO),
+          nO = LO.some(zO),
+          dO = nO ? kO.achCount - 1 : kO.achCount;
+        return 0 === dO ? null : {
+          count: dO,
+          named: LO.filter((OO => !zO(OO))).slice(0, QO),
+          others: nO
         }
-      }(QY, bY, lY);
-      if (!rY) return null;
-      const jY = (null === eY || void 0 === eY ? void 0 : eY.key) === bY ? function(YY, QY) {
-          return YY.filter((YY => !ZY(YY, QY)))
-        }(eY.friends, lY) : null,
-        cY = jY && jY.length > 0 ? jY : null,
-        hY = null !== cY && void 0 !== cY ? cY : rY.named,
-        wY = cY ? 0 : rY.count - rY.named.length,
-        dY = cY ? cY.length : rY.count;
-      return (0, KY.jsxs)("div", {
+      }(yO, EO, kO);
+      if (!ZO) return null;
+      const vO = (null === UO || void 0 === UO ? void 0 : UO.key) === EO ? function(OO, yO) {
+          return OO.filter((OO => !hO(OO, yO)))
+        }(UO.friends, kO) : null,
+        JO = vO && vO.length > 0 ? vO : null,
+        pO = null !== JO && void 0 !== JO ? JO : ZO.named,
+        mO = JO ? 0 : ZO.count - ZO.named.length,
+        jO = JO ? JO.length : ZO.count;
+      return (0, DO.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, KY.jsxs)("span", {
+        children: [(0, DO.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, KY.jsx)(VY.e, {
+          children: [(0, DO.jsx)(BO.c, {
             name: "user-group"
-          }), DY(qY, dY.toLocaleString(fY.code), 1 === dY, rY.others)]
-        }), hY.length > 0 && (0, KY.jsxs)("span", {
-          className: HY()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== cY
+          }), RO(nO, jO.toLocaleString(VO.code), 1 === jO, ZO.others)]
+        }), pO.length > 0 && (0, DO.jsxs)("span", {
+          className: LO()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== JO
           }),
-          children: [hY.map((YY => (0, KY.jsx)(GY, {
-            friend: YY
-          }, YY.achName))), wY > 0 && (0, KY.jsx)("button", {
+          children: [pO.map((OO => (0, DO.jsx)(KO, {
+            friend: OO
+          }, OO.achName))), mO > 0 && (0, DO.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: LY === bY,
+            disabled: FO === EO,
             onClick: () => {
-              if (LY === bY) return;
-              const YY = bY;
-              mY(YY), (0, xY.d)(CY, YY).then((QY => {
-                PY.current && QY && QY.length > 0 && AY({
-                  key: YY,
-                  friends: QY
+              if (FO === EO) return;
+              const OO = EO;
+              fO(OO), (0, bO.d)(tO, OO).then((yO => {
+                GO.current && yO && yO.length > 0 && cO({
+                  key: OO,
+                  friends: yO
                 })
-              })).catch((YY => {
-                console.error("Failed to load an achievement's friends", YY), PY.current && FY.j.showMessage({
+              })).catch((OO => {
+                console.error("Failed to load an achievement's friends", OO), GO.current && wO.k.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                PY.current && mY((QY => QY === YY ? null : QY))
+                GO.current && fO((yO => yO === OO ? null : yO))
               }))
             },
-            children: qY("achievements:friendsMore", {
-              count: wY.toLocaleString(fY.code)
+            children: nO("achievements:friendsMore", {
+              count: mO.toLocaleString(VO.code)
             })
           })]
         })]
       })
     }
 
-    function DY(YY, QY, bY, lY) {
-      return lY ? bY ? YY("achievements:otherFriendsHaveOne") : YY("achievements:otherFriendsHaveMany", {
-        count: QY
-      }) : bY ? YY("achievements:friendsHaveOne") : YY("achievements:friendsHaveMany", {
-        count: QY
+    function RO(OO, yO, EO, kO) {
+      return kO ? EO ? OO("achievements:otherFriendsHaveOne") : OO("achievements:otherFriendsHaveMany", {
+        count: yO
+      }) : EO ? OO("achievements:friendsHaveOne") : OO("achievements:friendsHaveMany", {
+        count: yO
       })
     }
 
-    function GY(YY) {
+    function KO(OO) {
       let {
-        friend: QY
-      } = YY;
-      const bY = (0, vY.useRef)(null);
-      return (0, vY.useEffect)((() => () => {
-        CY.e.release(bY)
-      }), []), (0, KY.jsx)("button", {
-        ref: bY,
+        friend: yO
+      } = OO;
+      const EO = (0, zO.useRef)(null);
+      return (0, zO.useEffect)((() => () => {
+        tO.b.release(EO)
+      }), []), (0, DO.jsx)("button", {
+        ref: EO,
         type: "button",
         className: "AchievementFriendName",
-        [CY.h]: !0,
+        [tO.d]: !0,
         onClick: () => {
-          const YY = (0, fY.b)(QY.achName);
-          CY.e.toggle(bY, {
-            playerSocialPreview: null !== YY && void 0 !== YY ? YY : AY(QY),
+          const OO = (0, VO.c)(yO.achName);
+          tO.b.toggle(EO, {
+            playerSocialPreview: null !== OO && void 0 !== OO ? OO : cO(yO),
             isFriend: !0,
-            showLocation: void 0 !== YY,
-            anchor: bY.current
+            showLocation: void 0 !== OO,
+            anchor: EO.current
           })
         },
-        children: QY.achName
+        children: yO.achName
       })
     }
 
-    function AY(YY) {
+    function cO(OO) {
       return {
         isError: !1,
-        name: YY.achName,
-        urlId: YY.achUrlId,
+        name: OO.achName,
+        urlId: OO.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: qY.e,
+        nameColour: nO.e,
         location: {
           status: "offline"
         }
       }
     }
   },
-  43671: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => pY
+  43362: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => QO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(41301),
-      qY = bY(1517),
-      BY = bY(1813),
-      VY = bY(41278),
-      yY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(40977),
+      nO = EO(1358),
+      dO = EO(1674),
+      BO = EO(40957),
+      HO = EO(1265);
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        level: QY,
-        totalXp: bY,
-        wide: lY = !1
-      } = YY;
+        level: yO,
+        totalXp: EO,
+        wide: kO = !1
+      } = OO;
       const {
-        t: pY,
-        selectedLanguage: ZY
-      } = (0, qY.B)();
-      if (!vY.c) return null;
-      const fY = ZY.code,
-        CY = (0, VY.V)(pY, fY, QY);
-      let oY;
-      return lY ? oY = CY : void 0 !== bY && (oY = pY("achievements:xp", {
-        xp: bY.toLocaleString(fY)
-      })), (0, yY.jsxs)("div", {
-        className: HY()("AchievementLevelChip", {
-          Wide: lY
+        t: QO,
+        selectedLanguage: hO
+      } = (0, nO.B)();
+      if (!zO.b) return null;
+      const VO = hO.code,
+        tO = (0, BO.W)(QO, VO, yO);
+      let gO;
+      return kO ? gO = tO : void 0 !== EO && (gO = QO("achievements:xp", {
+        xp: EO.toLocaleString(VO)
+      })), (0, HO.jsxs)("div", {
+        className: LO()("AchievementLevelChip", {
+          Wide: kO
         }),
-        title: CY,
-        children: [(0, yY.jsxs)("span", {
+        title: tO,
+        children: [(0, HO.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, vY.e)(QY.level)
+            color: (0, zO.f)(yO.level)
           },
-          children: [(0, yY.jsx)(BY.e, {
+          children: [(0, HO.jsx)(dO.c, {
             name: "trophy"
-          }), pY("achievements:accountLevel", {
-            level: QY.level.toLocaleString(fY)
+          }), QO("achievements:accountLevel", {
+            level: yO.level.toLocaleString(VO)
           })]
-        }), (lY || void 0 !== oY) && (0, yY.jsxs)("span", {
+        }), (kO || void 0 !== gO) && (0, HO.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [lY && (0, yY.jsx)("span", {
+          children: [kO && (0, HO.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, yY.jsx)("span", {
+            children: (0, HO.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * QY.xpIntoLevel / QY.xpForNextLevel + "%"
+                width: 100 * yO.xpIntoLevel / yO.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== oY && (0, yY.jsx)("span", {
+          }), void 0 !== gO && (0, HO.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: oY
+            children: gO
           })]
         })]
       })
     }
   },
-  43683: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => VY
+  43371: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => BO
     });
-    const lY = 64;
-    var HY = bY(1956),
-      vY = bY(1447),
-      qY = bY(5085),
-      BY = bY(41292);
-    async function VY(YY) {
-      const QY = await vY.userContextManager.getCurrentUserContext(),
-        bY = [];
+    const kO = 64;
+    var LO = EO(1812),
+      zO = EO(1286),
+      nO = EO(4978),
+      dO = EO(40967);
+    async function BO(OO) {
+      const yO = await zO.userContextManager.getCurrentUserContext(),
+        EO = [];
       try {
-        for (let vY = 0; vY < YY.length; vY += lY) {
-          const BY = {
-              achKeys: YY.slice(vY, vY + lY)
+        for (let zO = 0; zO < OO.length; zO += kO) {
+          const dO = {
+              achKeys: OO.slice(zO, zO + kO)
             },
-            VY = await HY.c.makeSocialApiRequest("/social/claim-achievements", QY, BY, {
+            BO = await LO.d.makeSocialApiRequest("/social/claim-achievements", yO, dO, {
               retries: 0
             });
-          if (bY.push(...VY.achClaimed), VY.achPass) {
+          if (EO.push(...BO.achClaimed), BO.achPass) {
             const {
-              achPassSeasonId: YY,
-              achPassXp: bY,
-              achPassGainedXp: lY
-            } = VY.achPass;
-            qY.d.noteClaimedXp(QY, YY, bY, lY)
+              achPassSeasonId: OO,
+              achPassXp: EO,
+              achPassGainedXp: kO
+            } = BO.achPass;
+            nO.e.noteClaimedXp(yO, OO, EO, kO)
           }
         }
       } finally {
-        (0, BY.g)()
+        (0, dO.d)()
       }
-      return bY
+      return EO
     }
   },
-  43619: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => ZY,
-      i: () => pY
+  43328: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => hO,
+      f: () => QO
     });
-    var lY = bY(64),
-      HY = bY(1956),
-      vY = bY(1447),
-      qY = bY(41292);
-    let BY = 0;
-    const VY = new Set;
+    var kO = EO(58),
+      LO = EO(1812),
+      zO = EO(1286),
+      nO = EO(40967);
+    let dO = 0;
+    const BO = new Set;
 
-    function yY(YY) {
-      BY = YY;
-      for (const QY of VY) QY()
+    function HO(OO) {
+      dO = OO;
+      for (const yO of BO) yO()
     }
 
-    function pY() {
-      const [YY, QY] = (0, lY.useState)(BY > 0);
-      return (0, lY.useEffect)((() => {
-        const YY = () => {
-          QY(BY > 0)
+    function QO() {
+      const [OO, yO] = (0, kO.useState)(dO > 0);
+      return (0, kO.useEffect)((() => {
+        const OO = () => {
+          yO(dO > 0)
         };
-        return YY(), VY.add(YY), () => {
-          VY.delete(YY)
+        return OO(), BO.add(OO), () => {
+          BO.delete(OO)
         }
-      }), []), YY
+      }), []), OO
     }
-    async function ZY(YY) {
-      yY(BY + 1);
+    async function hO(OO) {
+      HO(dO + 1);
       try {
-        const QY = {
-            achKeys: [...YY]
+        const yO = {
+            achKeys: [...OO]
           },
-          bY = await HY.c.makeSocialApiRequest("/social/set-achievement-showcase", await vY.userContextManager.getCurrentUserContext(), QY, {
+          EO = await LO.d.makeSocialApiRequest("/social/set-achievement-showcase", await zO.userContextManager.getCurrentUserContext(), yO, {
             retries: 0
           });
-        return (0, qY.g)(), bY.achShowcase
+        return (0, nO.d)(), EO.achShowcase
       } finally {
-        yY(BY - 1)
+        HO(dO - 1)
       }
     }
   },
-  43654: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => qY,
-      f: () => vY
+  43355: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => nO,
+      f: () => zO
     });
-    var lY = bY(4334);
+    var kO = EO(4226);
 
-    function HY(YY, QY) {
-      let bY = 0;
-      for (const vY in YY.unlocks) {
-        var HY;
-        (null === (HY = (0, lY.l)(vY)) || void 0 === HY ? void 0 : HY.scope) === QY && bY++
+    function LO(OO, yO) {
+      let EO = 0;
+      for (const zO in OO.unlocks) {
+        var LO;
+        (null === (LO = (0, kO.e)(zO)) || void 0 === LO ? void 0 : LO.scope) === yO && EO++
       }
-      return bY
+      return EO
     }
 
-    function vY(YY) {
+    function zO(OO) {
       const {
-        creatorSet: QY
-      } = YY, bY = [];
-      if (QY) {
+        creatorSet: yO
+      } = OO, EO = [];
+      if (yO) {
         const {
-          scope: vY,
-          name: qY
-        } = QY.game, BY = QY.achievements.map((QY => {
-          const bY = (0, lY.f)(vY, QY.id),
-            HY = Object.hasOwn(YY.unlocks, bY) ? YY.unlocks[bY] : null,
-            qY = Object.hasOwn(YY.counters, bY) ? YY.counters[bY] : 0;
+          scope: zO,
+          name: nO
+        } = yO.game, dO = yO.achievements.map((yO => {
+          const EO = (0, kO.c)(zO, yO.id),
+            LO = Object.hasOwn(OO.unlocks, EO) ? OO.unlocks[EO] : null,
+            nO = Object.hasOwn(OO.counters, EO) ? OO.counters[EO] : 0;
           return {
-            key: bY,
-            scope: vY,
-            id: QY.id,
-            title: QY.title,
-            description: QY.description,
-            unlockedAt: HY,
-            progress: null === HY && void 0 !== QY.target ? {
-              value: Math.min(qY, QY.target),
-              target: QY.target
+            key: EO,
+            scope: zO,
+            id: yO.id,
+            title: yO.title,
+            description: yO.description,
+            unlockedAt: LO,
+            progress: null === LO && void 0 !== yO.target ? {
+              value: Math.min(nO, yO.target),
+              target: yO.target
             } : null
           }
         }));
-        bY.push({
-          scope: vY,
-          name: qY,
+        EO.push({
+          scope: zO,
+          name: nO,
           current: !0,
-          unlocked: HY(YY, vY),
-          total: BY.length,
-          achievements: [...BY.filter((YY => null !== YY.unlockedAt)), ...BY.filter((YY => null === YY.unlockedAt))]
+          unlocked: LO(OO, zO),
+          total: dO.length,
+          achievements: [...dO.filter((OO => null !== OO.unlockedAt)), ...dO.filter((OO => null === OO.unlockedAt))]
         })
       }
-      for (const lY of YY.creatorGames) lY.scope !== (null === QY || void 0 === QY ? void 0 : QY.game.scope) && bY.push({
-        scope: lY.scope,
-        name: lY.name,
+      for (const kO of OO.creatorGames) kO.scope !== (null === yO || void 0 === yO ? void 0 : yO.game.scope) && EO.push({
+        scope: kO.scope,
+        name: kO.name,
         current: !1,
-        unlocked: HY(YY, lY.scope),
+        unlocked: LO(OO, kO.scope),
         total: null,
         achievements: []
       });
-      return bY
+      return EO
     }
 
-    function qY(YY, QY) {
-      const bY = (0, lY.l)(QY);
-      if (!bY || !(0, lY.i)(bY.scope)) return null;
-      const [HY] = vY(YY), qY = null !== HY && void 0 !== HY && HY.current && HY.scope === bY.scope ? HY.achievements.find((YY => YY.key === QY)) : void 0;
-      return qY ? {
-        ...qY,
-        gameName: HY.name
+    function nO(OO, yO) {
+      const EO = (0, kO.e)(yO);
+      if (!EO || !(0, kO.d)(EO.scope)) return null;
+      const [LO] = zO(OO), nO = null !== LO && void 0 !== LO && LO.current && LO.scope === EO.scope ? LO.achievements.find((OO => OO.key === yO)) : void 0;
+      return nO ? {
+        ...nO,
+        gameName: LO.name
       } : null
     }
   },
-  43607: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => pY,
-      h: () => VY
+  43312: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => QO,
+      f: () => BO
     });
-    var lY = bY(64),
-      HY = bY(1956),
-      vY = bY(1440);
-    const qY = 6e4;
-    let BY = null;
+    var kO = EO(58),
+      LO = EO(1812),
+      zO = EO(1284);
+    const nO = 6e4;
+    let dO = null;
 
-    function VY() {
+    function BO() {
       const {
-        userContext: YY,
-        isUserContextUpdating: QY
-      } = (0, vY.c)(), [bY, VY] = (0, lY.useState)(null);
-      return (0, lY.useEffect)((() => {
-        if (QY) return;
-        let bY = !0;
-        return VY(null),
-          function(YY, QY) {
-            var bY;
-            if ((null === (bY = BY) || void 0 === bY ? void 0 : bY.userContext) === YY && QY - BY.requestedAtMs < qY) return BY.response;
-            const lY = HY.c.makeSocialApiRequest("/social/get-friends-achievements", YY, {}),
-              vY = {
-                userContext: YY,
-                response: lY,
-                requestedAtMs: QY
+        userContext: OO,
+        isUserContextUpdating: yO
+      } = (0, zO.d)(), [EO, BO] = (0, kO.useState)(null);
+      return (0, kO.useEffect)((() => {
+        if (yO) return;
+        let EO = !0;
+        return BO(null),
+          function(OO, yO) {
+            var EO;
+            if ((null === (EO = dO) || void 0 === EO ? void 0 : EO.userContext) === OO && yO - dO.requestedAtMs < nO) return dO.response;
+            const kO = LO.d.makeSocialApiRequest("/social/get-friends-achievements", OO, {}),
+              zO = {
+                userContext: OO,
+                response: kO,
+                requestedAtMs: yO
               };
-            return BY = vY, lY.catch((() => {
-              BY === vY && (BY = null)
-            })), lY
-          }(YY, Date.now()).then((YY => {
-            bY && null !== YY.achHeld && VY(YY)
-          })).catch((YY => {
-            console.error("Failed to load friends' achievements", YY)
+            return dO = zO, kO.catch((() => {
+              dO === zO && (dO = null)
+            })), kO
+          }(OO, Date.now()).then((OO => {
+            EO && null !== OO.achHeld && BO(OO)
+          })).catch((OO => {
+            console.error("Failed to load friends' achievements", OO)
           })), () => {
-            bY = !1
+            EO = !1
           }
-      }), [QY, YY]), bY
+      }), [yO, OO]), EO
     }
-    let yY = null;
+    let HO = null;
 
-    function pY(YY, QY) {
-      if (yY) return yY(QY);
-      const bY = {
-        achKey: QY
+    function QO(OO, yO) {
+      if (HO) return HO(yO);
+      const EO = {
+        achKey: yO
       };
-      return HY.c.makeSocialApiRequest("/social/get-achievement-friends", YY, bY).then((YY => YY.achFriends))
+      return LO.d.makeSocialApiRequest("/social/get-achievement-friends", OO, EO).then((OO => OO.achFriends))
     }
   },
-  43680: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => yY,
-      c: () => pY,
-      f: () => ZY
+  43368: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => HO,
+      d: () => QO,
+      g: () => hO
     });
-    var lY = bY(64),
-      HY = bY(41265),
-      vY = bY(43546),
-      qY = bY(43683),
-      BY = bY(43619),
-      VY = bY(43587);
-    const yY = {
-        saveShowcase: BY.e,
-        claim: qY.c
+    var kO = EO(58),
+      LO = EO(40942),
+      zO = EO(43247),
+      nO = EO(43371),
+      dO = EO(43328),
+      BO = EO(43291);
+    const HO = {
+        saveShowcase: dO.e,
+        claim: nO.c
       },
-      pY = {
+      QO = {
         achAll: !0
       };
 
-    function ZY(YY, QY) {
-      const [bY, qY] = (0, lY.useState)(null), BY = (0, lY.useRef)(YY);
-      (0, lY.useEffect)((() => {
-        BY.current = YY
-      }), [YY]);
-      const yY = (0, lY.useMemo)((() => {
-        var QY;
-        if (null === YY || void 0 === YY || !YY.achView || !YY.achAll) return null;
-        const lY = (null === bY || void 0 === bY ? void 0 : bY.over) === YY ? bY : null,
-          qY = null === (QY = YY.achOwnClaimable) || void 0 === QY ? void 0 : QY.filter((YY => !(null !== lY && void 0 !== lY && lY.claimed.includes(YY))));
-        let BY;
-        if (qY && YY.achOwnAll) BY = function(YY, QY, bY) {
-          var lY;
-          const HY = {
-            ...QY.achClaims
+    function hO(OO, yO) {
+      const [EO, nO] = (0, kO.useState)(null), dO = (0, kO.useRef)(OO);
+      (0, kO.useEffect)((() => {
+        dO.current = OO
+      }), [OO]);
+      const HO = (0, kO.useMemo)((() => {
+        var yO;
+        if (null === OO || void 0 === OO || !OO.achView || !OO.achAll) return null;
+        const kO = (null === EO || void 0 === EO ? void 0 : EO.over) === OO ? EO : null,
+          nO = null === (yO = OO.achOwnClaimable) || void 0 === yO ? void 0 : yO.filter((OO => !(null !== kO && void 0 !== kO && kO.claimed.includes(OO))));
+        let dO;
+        if (nO && OO.achOwnAll) dO = function(OO, yO, EO) {
+          var kO;
+          const LO = {
+            ...yO.achClaims
           };
-          for (const vY of Object.keys(QY.achUnlocks)) Object.hasOwn(HY, vY) || bY.includes(vY) || (HY[vY] = 0);
-          return (0, vY.d)({
-            hasRecord: (null !== (lY = YY.achView.achXp) && void 0 !== lY ? lY : 0) > 0 || Object.keys(QY.achUnlocks).length > 0,
-            releasedScopes: YY.achReleasedScopes,
+          for (const zO of Object.keys(yO.achUnlocks)) Object.hasOwn(LO, zO) || EO.includes(zO) || (LO[zO] = 0);
+          return (0, zO.e)({
+            hasRecord: (null !== (kO = OO.achView.achXp) && void 0 !== kO ? kO : 0) > 0 || Object.keys(yO.achUnlocks).length > 0,
+            releasedScopes: OO.achReleasedScopes,
             scopes: [],
             rewardScopes: [],
-            unlocks: QY.achUnlocks,
-            claims: HY,
-            counters: QY.achCounters,
-            showcase: YY.achView.achShowcase,
+            unlocks: yO.achUnlocks,
+            claims: LO,
+            counters: yO.achCounters,
+            showcase: OO.achView.achShowcase,
             creatorGames: [],
             creatorSet: null,
             companions: {}
           })
-        }(YY, YY.achOwnAll, qY);
+        }(OO, OO.achOwnAll, nO);
         else {
-          const QY = (0, VY.b)(YY.achView, YY.achAll, YY.achReleasedScopes);
-          BY = qY ? function(YY, QY) {
-            const bY = {
-              ...YY.claims
+          const yO = (0, BO.b)(OO.achView, OO.achAll, OO.achReleasedScopes);
+          dO = nO ? function(OO, yO) {
+            const EO = {
+              ...OO.claims
             };
-            for (const HY of QY) delete bY[HY];
-            const lY = QY.filter((YY => HY.f.isClaimableIn(YY, [])));
+            for (const LO of yO) delete EO[LO];
+            const kO = yO.filter((OO => LO.f.isClaimableIn(OO, [])));
             return {
-              ...YY,
-              hasRecord: YY.xp > 0 || Object.keys(YY.unlocks).length > 0,
-              claims: bY,
-              unclaimed: QY,
-              claimable: lY
+              ...OO,
+              hasRecord: OO.xp > 0 || Object.keys(OO.unlocks).length > 0,
+              claims: EO,
+              unclaimed: yO,
+              claimable: kO
             }
-          }(QY, qY) : QY
+          }(yO, nO) : yO
         }
-        return null !== lY && void 0 !== lY && lY.showcase ? {
-          ...BY,
-          showcase: lY.showcase
-        } : BY
-      }), [YY, bY]);
-      if (!QY) return {
-        snapshot: yY,
+        return null !== kO && void 0 !== kO && kO.showcase ? {
+          ...dO,
+          showcase: kO.showcase
+        } : dO
+      }), [OO, EO]);
+      if (!yO) return {
+        snapshot: HO,
         saveShowcase: null,
         claims: null
       };
-      const pY = YY => {
-          const QY = BY.current;
-          QY && qY((bY => YY((null === bY || void 0 === bY ? void 0 : bY.over) === QY ? bY : {
-            over: QY,
+      const QO = OO => {
+          const yO = dO.current;
+          yO && nO((EO => OO((null === EO || void 0 === EO ? void 0 : EO.over) === yO ? EO : {
+            over: yO,
             showcase: null,
             claimed: []
           })))
         },
-        ZY = async YY => {
-          if (YY.length > 0) {
-            const bY = await QY.claim(YY);
-            pY((YY => ({
-              ...YY,
-              claimed: [...YY.claimed, ...bY]
+        hO = async OO => {
+          if (OO.length > 0) {
+            const EO = await yO.claim(OO);
+            QO((OO => ({
+              ...OO,
+              claimed: [...OO.claimed, ...EO]
             })))
           }
         };
       return {
-        snapshot: yY,
-        saveShowcase: async YY => {
-          const bY = await QY.saveShowcase(YY);
-          pY((YY => ({
-            ...YY,
-            showcase: bY
+        snapshot: HO,
+        saveShowcase: async OO => {
+          const EO = await yO.saveShowcase(OO);
+          QO((OO => ({
+            ...OO,
+            showcase: EO
           })))
         },
         claims: {
-          claim: ZY,
+          claim: hO,
           claimAll: () => {
-            var YY;
-            return ZY(null !== (YY = null === yY || void 0 === yY ? void 0 : yY.claimable) && void 0 !== YY ? YY : [])
+            var OO;
+            return hO(null !== (OO = null === HO || void 0 === HO ? void 0 : HO.claimable) && void 0 !== OO ? OO : [])
           }
         }
       }
     }
   },
-  43662: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => cY
+  43359: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => JO
     });
-    var lY = bY(64),
-      HY = bY(41285),
-      vY = bY(43582);
+    var kO = EO(58),
+      LO = EO(40964),
+      zO = EO(43289);
 
-    function qY(YY, QY, bY) {
-      const lY = [...YY];
-      return bY < lY.length ? [lY[QY], lY[bY]] = [lY[bY], lY[QY]] : lY.push(...lY.splice(QY, 1)), lY
+    function nO(OO, yO, EO) {
+      const kO = [...OO];
+      return EO < kO.length ? [kO[yO], kO[EO]] = [kO[EO], kO[yO]] : kO.push(...kO.splice(yO, 1)), kO
     }
 
-    function BY(YY, QY, bY) {
-      let lY;
-      if ("shelf" === QY.from) {
-        if (null === QY.badge.face.unlockedAt || "off" === bY) return null;
-        lY = function(YY, QY, bY) {
-          const lY = YY.findIndex((YY => (0, vY.d)(QY, YY))),
-            HY = [...YY];
-          return -1 !== lY ? (HY[lY] = QY.face.key, qY(HY, lY, bY)) : (bY < HY.length ? HY[bY] = QY.face.key : HY.push(QY.face.key), HY)
-        }(YY, QY.badge, bY)
+    function dO(OO, yO, EO) {
+      let kO;
+      if ("shelf" === yO.from) {
+        if (null === yO.badge.face.unlockedAt || "off" === EO) return null;
+        kO = function(OO, yO, EO) {
+          const kO = OO.findIndex((OO => (0, zO.e)(yO, OO))),
+            LO = [...OO];
+          return -1 !== kO ? (LO[kO] = yO.face.key, nO(LO, kO, EO)) : (EO < LO.length ? LO[EO] = yO.face.key : LO.push(yO.face.key), LO)
+        }(OO, yO.badge, EO)
       } else {
-        if (QY.index < 0 || QY.index >= YY.length) return null;
+        if (yO.index < 0 || yO.index >= OO.length) return null;
         const {
-          index: HY
-        } = QY;
-        lY = "off" === bY ? YY.filter(((YY, QY) => QY !== HY)) : qY(YY, HY, bY)
+          index: LO
+        } = yO;
+        kO = "off" === EO ? OO.filter(((OO, yO) => yO !== LO)) : nO(OO, LO, EO)
       }
-      return lY.length === YY.length && lY.every(((QY, bY) => QY === YY[bY])) || lY.length > HY.f ? null : lY
+      return kO.length === OO.length && kO.every(((yO, EO) => yO === OO[EO])) || kO.length > LO.d ? null : kO
     }
-    const VY = 400,
-      yY = 8,
-      pY = 24,
-      ZY = 48,
-      fY = .84,
-      CY = 50,
-      oY = "data-achievement-drop",
-      FY = {
+    const BO = 400,
+      HO = 8,
+      QO = 24,
+      hO = 48,
+      VO = .84,
+      tO = 50,
+      gO = "data-achievement-drop",
+      wO = {
         phase: "idle"
       },
-      xY = {
+      bO = {
         type: "none"
       };
 
-    function KY(YY, QY) {
+    function DO(OO, yO) {
       return {
-        state: YY,
-        effect: QY
+        state: OO,
+        effect: yO
       }
     }
 
-    function eY(YY) {
-      return KY(FY, "dragging" === YY.phase ? {
+    function UO(OO) {
+      return DO(wO, "dragging" === OO.phase ? {
         type: "cancel"
-      } : "pending" === YY.phase ? {
+      } : "pending" === OO.phase ? {
         type: "release"
-      } : xY)
+      } : bO)
     }
 
-    function DY(YY, QY, bY) {
-      return Math.hypot(QY - YY.startX, bY - YY.startY) > yY
+    function RO(OO, yO, EO) {
+      return Math.hypot(yO - OO.startX, EO - OO.startY) > HO
     }
 
-    function GY(YY) {
-      return String(YY)
+    function KO(OO) {
+      return String(OO)
     }
-    var AY = bY(12062);
-    const LY = 600,
-      mY = 150;
+    var cO = EO(11824);
+    const FO = 600,
+      fO = 150;
 
-    function PY(YY, QY) {
-      var bY, lY, HY;
-      return "off" === (HY = null === (bY = document.elementFromPoint(YY, QY)) || void 0 === bY || null === (lY = bY.closest(`[${oY}]`)) || void 0 === lY ? void 0 : lY.getAttribute(oY)) || "row" === HY ? HY : null !== HY && void 0 !== HY && /^\d+$/.test(HY) ? Number(HY) : null
+    function GO(OO, yO) {
+      var EO, kO, LO;
+      return "off" === (LO = null === (EO = document.elementFromPoint(OO, yO)) || void 0 === EO || null === (kO = EO.closest(`[${gO}]`)) || void 0 === kO ? void 0 : kO.getAttribute(gO)) || "row" === LO ? LO : null !== LO && void 0 !== LO && /^\d+$/.test(LO) ? Number(LO) : null
     }
 
-    function rY(YY) {
-      const QY = new AbortController;
-      window.addEventListener("click", (bY => {
-        bY.target instanceof Node && YY.contains(bY.target) && (bY.preventDefault(), bY.stopPropagation()), QY.abort()
+    function ZO(OO) {
+      const yO = new AbortController;
+      window.addEventListener("click", (EO => {
+        EO.target instanceof Node && OO.contains(EO.target) && (EO.preventDefault(), EO.stopPropagation()), yO.abort()
       }), {
         capture: !0,
-        signal: QY.signal
+        signal: yO.signal
       }), setTimeout((() => {
-        QY.abort()
-      }), LY)
+        yO.abort()
+      }), FO)
     }
 
-    function jY(YY, QY, bY, lY, HY, vY, qY) {
-      let BY, yY = FY,
-        oY = 0,
-        GY = 0,
-        LY = null,
-        mY = {
-          x: YY.clientX,
-          y: YY.clientY
+    function vO(OO, yO, EO, kO, LO, zO, nO) {
+      let dO, HO = wO,
+        gO = 0,
+        KO = 0,
+        FO = null,
+        fO = {
+          x: OO.clientX,
+          y: OO.clientY
         },
-        jY = !1,
-        cY = !1;
-      const hY = new AbortController,
-        wY = YY.target instanceof Node && YY.target !== QY ? YY.target : null;
-      null === wY || void 0 === wY || wY.addEventListener("touchmove", HY, {
+        vO = !1,
+        JO = !1;
+      const pO = new AbortController,
+        mO = OO.target instanceof Node && OO.target !== yO ? OO.target : null;
+      null === mO || void 0 === mO || mO.addEventListener("touchmove", LO, {
         passive: !1,
-        signal: hY.signal
+        signal: pO.signal
       });
-      const dY = () => {
-          if (null === LY) return null;
-          const YY = (QY = mY.x, bY = mY.y, lY = LY.height, {
-            x: QY,
-            y: bY - pY - lY / 2
+      const jO = () => {
+          if (null === FO) return null;
+          const OO = (yO = fO.x, EO = fO.y, kO = FO.height, {
+            x: yO,
+            y: EO - QO - kO / 2
           });
-          var QY, bY, lY;
-          LY.moveTo(YY.x, YY.y);
-          const HY = PY(YY.x, YY.y);
-          return cY = "number" === typeof HY || "row" === HY, "row" === HY ? null : HY
+          var yO, EO, kO;
+          FO.moveTo(OO.x, OO.y);
+          const LO = GO(OO.x, OO.y);
+          return JO = "number" === typeof LO || "row" === LO, "row" === LO ? null : LO
         },
-        gY = (YY, QY) => {
-          mY = {
-            x: YY,
-            y: QY
-          }, vY().over(bY, dY())
+        sO = (OO, yO) => {
+          fO = {
+            x: OO,
+            y: yO
+          }, zO().over(EO, jO())
         },
-        zY = YY => {
-          const QY = YY - GY;
-          if (GY = YY, oY = requestAnimationFrame(zY), null === lY || !jY || cY) return;
-          const bY = lY.getBoundingClientRect(),
-            HY = lY.scrollTop;
-          lY.scrollTop += function(YY, QY, bY, lY) {
-            const HY = Math.min(ZY, (bY - QY) / 3);
-            if (HY <= 0) return 0;
-            const vY = YY < QY + HY ? -(QY + HY - YY) : YY > bY - HY ? YY - (bY - HY) : 0;
-            if (0 === vY) return 0;
-            const qY = Math.ceil(fY * Math.min(lY, CY) * Math.min(1, Math.abs(vY) / HY));
-            return Math.sign(vY) * qY
-          }(mY.y, bY.top, bY.bottom, QY), lY.scrollTop !== HY && gY(mY.x, mY.y)
+        oO = OO => {
+          const yO = OO - KO;
+          if (KO = OO, gO = requestAnimationFrame(oO), null === kO || !vO || JO) return;
+          const EO = kO.getBoundingClientRect(),
+            LO = kO.scrollTop;
+          kO.scrollTop += function(OO, yO, EO, kO) {
+            const LO = Math.min(hO, (EO - yO) / 3);
+            if (LO <= 0) return 0;
+            const zO = OO < yO + LO ? -(yO + LO - OO) : OO > EO - LO ? OO - (EO - LO) : 0;
+            if (0 === zO) return 0;
+            const nO = Math.ceil(VO * Math.min(kO, tO) * Math.min(1, Math.abs(zO) / LO));
+            return Math.sign(zO) * nO
+          }(fO.y, EO.top, EO.bottom, yO), kO.scrollTop !== LO && sO(fO.x, fO.y)
         },
-        iY = YY => {
-          var bY;
-          clearTimeout(BY), cancelAnimationFrame(oY), hY.abort(), null === (bY = LY) || void 0 === bY || bY.remove(), LY = null, YY && rY(QY), qY()
+        iO = OO => {
+          var EO;
+          clearTimeout(dO), cancelAnimationFrame(gO), pO.abort(), null === (EO = FO) || void 0 === EO || EO.remove(), FO = null, OO && ZO(yO), nO()
         },
-        uY = YY => {
-          switch (YY.type) {
+        lO = OO => {
+          switch (OO.type) {
             case "none":
               return;
             case "wait":
-              return void(BY = setTimeout((() => {
-                OY({
+              return void(dO = setTimeout((() => {
+                TO({
                   type: "hold"
                 })
-              }), VY));
+              }), BO));
             case "release":
-              return void iY(!1);
+              return void iO(!1);
             case "pickUp":
-              return AY.h.play("badgePickedUp"), LY = function(YY) {
-                var QY, bY;
-                const lY = null !== (QY = YY.querySelector(".AchievementIcon")) && void 0 !== QY ? QY : YY,
-                  HY = document.createElement("div");
-                HY.className = "AchievementShowcaseTouchDragBadge", HY.style.fontSize = getComputedStyle(YY).fontSize, HY.append(lY.cloneNode(!0)), (null !== (bY = YY.closest(".AchievementCabinetView")) && void 0 !== bY ? bY : document.body).append(HY);
-                const vY = HY.getBoundingClientRect();
+              return cO.g.play("badgePickedUp"), FO = function(OO) {
+                var yO, EO;
+                const kO = null !== (yO = OO.querySelector(".AchievementIcon")) && void 0 !== yO ? yO : OO,
+                  LO = document.createElement("div");
+                LO.className = "AchievementShowcaseTouchDragBadge", LO.style.fontSize = getComputedStyle(OO).fontSize, LO.append(kO.cloneNode(!0)), (null !== (EO = OO.closest(".AchievementCabinetView")) && void 0 !== EO ? EO : document.body).append(LO);
+                const zO = LO.getBoundingClientRect();
                 return {
-                  height: vY.height,
-                  moveTo: (YY, QY) => {
-                    HY.style.transform = `translate(${YY-vY.left-vY.width/2}px, ${QY-vY.top-vY.height/2}px)`
+                  height: zO.height,
+                  moveTo: (OO, yO) => {
+                    LO.style.transform = `translate(${OO-zO.left-zO.width/2}px, ${yO-zO.top-zO.height/2}px)`
                   },
                   remove: () => {
-                    HY.remove()
+                    LO.remove()
                   }
                 }
-              }(QY), vY().pickUp(bY), gY(YY.x, YY.y), void(oY = requestAnimationFrame((YY => {
-                GY = YY, zY(YY)
+              }(yO), zO().pickUp(EO), sO(OO.x, OO.y), void(gO = requestAnimationFrame((OO => {
+                KO = OO, oO(OO)
               })));
             case "drag":
-              return jY = YY.moved, void gY(YY.x, YY.y);
+              return vO = OO.moved, void sO(OO.x, OO.y);
             case "drop": {
-              mY = {
-                x: YY.x,
-                y: YY.y
+              fO = {
+                x: OO.x,
+                y: OO.y
               };
-              const QY = dY();
-              return iY(!0), void vY().drop(bY, QY)
+              const yO = jO();
+              return iO(!0), void zO().drop(EO, yO)
             }
             case "cancel":
-              return iY(!0), void vY().cancel();
+              return iO(!0), void zO().cancel();
             case "tap":
-              return iY(!1), vY().cancel(), QY.click(), void rY(QY)
+              return iO(!1), zO().cancel(), yO.click(), void ZO(yO)
           }
         },
-        OY = YY => {
-          const QY = function(YY, QY) {
-            switch (QY.type) {
+        TO = OO => {
+          const yO = function(OO, yO) {
+            switch (yO.type) {
               case "press": {
-                if ("idle" !== YY.phase) return KY(YY, xY);
+                if ("idle" !== OO.phase) return DO(OO, bO);
                 const {
-                  pointerId: bY,
-                  x: lY,
-                  y: HY
-                } = QY;
-                return KY({
+                  pointerId: EO,
+                  x: kO,
+                  y: LO
+                } = yO;
+                return DO({
                   phase: "pending",
-                  pointerId: bY,
-                  startX: lY,
-                  startY: HY,
-                  x: lY,
-                  y: HY
+                  pointerId: EO,
+                  startX: kO,
+                  startY: LO,
+                  x: kO,
+                  y: LO
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === YY.phase || QY.pointerId === YY.pointerId ? KY(YY, xY) : eY(YY);
+                return "idle" === OO.phase || yO.pointerId === OO.pointerId ? DO(OO, bO) : UO(OO);
               case "move": {
-                if ("idle" === YY.phase || QY.pointerId !== YY.pointerId) return KY(YY, xY);
+                if ("idle" === OO.phase || yO.pointerId !== OO.pointerId) return DO(OO, bO);
                 const {
-                  x: bY,
-                  y: lY
-                } = QY;
-                if ("pending" === YY.phase) return DY(YY, bY, lY) ? eY(YY) : KY({
-                  ...YY,
-                  x: bY,
-                  y: lY
-                }, xY);
-                const HY = YY.moved || DY(YY, bY, lY);
-                return KY({
-                  ...YY,
-                  moved: HY
+                  x: EO,
+                  y: kO
+                } = yO;
+                if ("pending" === OO.phase) return RO(OO, EO, kO) ? UO(OO) : DO({
+                  ...OO,
+                  x: EO,
+                  y: kO
+                }, bO);
+                const LO = OO.moved || RO(OO, EO, kO);
+                return DO({
+                  ...OO,
+                  moved: LO
                 }, {
                   type: "drag",
-                  x: bY,
-                  y: lY,
-                  moved: HY
+                  x: EO,
+                  y: kO,
+                  moved: LO
                 })
               }
               case "hold":
-                return "pending" !== YY.phase ? KY(YY, xY) : KY({
+                return "pending" !== OO.phase ? DO(OO, bO) : DO({
                   phase: "dragging",
-                  pointerId: YY.pointerId,
-                  startX: YY.startX,
-                  startY: YY.startY,
+                  pointerId: OO.pointerId,
+                  startX: OO.startX,
+                  startY: OO.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: YY.x,
-                  y: YY.y
+                  x: OO.x,
+                  y: OO.y
                 });
               case "up":
-                return "idle" === YY.phase || QY.pointerId !== YY.pointerId ? KY(YY, xY) : "pending" === YY.phase ? KY(FY, {
+                return "idle" === OO.phase || yO.pointerId !== OO.pointerId ? DO(OO, bO) : "pending" === OO.phase ? DO(wO, {
                   type: "release"
-                }) : KY(FY, YY.moved || DY(YY, QY.x, QY.y) ? {
+                }) : DO(wO, OO.moved || RO(OO, yO.x, yO.y) ? {
                   type: "drop",
-                  x: QY.x,
-                  y: QY.y
+                  x: yO.x,
+                  y: yO.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === YY.phase || void 0 !== QY.pointerId && QY.pointerId !== YY.pointerId ? KY(YY, xY) : eY(YY)
+                return "idle" === OO.phase || void 0 !== yO.pointerId && yO.pointerId !== OO.pointerId ? DO(OO, bO) : UO(OO)
             }
-          }(yY, YY);
-          yY = QY.state, uY(QY.effect)
+          }(HO, OO);
+          HO = yO.state, lO(yO.effect)
         },
         {
-          signal: WY
-        } = hY;
-      return window.addEventListener("pointerdown", (YY => {
-        OY({
+          signal: uO
+        } = pO;
+      return window.addEventListener("pointerdown", (OO => {
+        TO({
           type: "pointerDown",
-          pointerId: YY.pointerId
+          pointerId: OO.pointerId
         })
       }), {
         capture: !0,
-        signal: WY
-      }), window.addEventListener("pointermove", (YY => {
-        OY({
+        signal: uO
+      }), window.addEventListener("pointermove", (OO => {
+        TO({
           type: "move",
-          pointerId: YY.pointerId,
-          x: YY.clientX,
-          y: YY.clientY
+          pointerId: OO.pointerId,
+          x: OO.clientX,
+          y: OO.clientY
         })
       }), {
-        signal: WY
-      }), window.addEventListener("pointerup", (YY => {
-        OY({
+        signal: uO
+      }), window.addEventListener("pointerup", (OO => {
+        TO({
           type: "up",
-          pointerId: YY.pointerId,
-          x: YY.clientX,
-          y: YY.clientY
+          pointerId: OO.pointerId,
+          x: OO.clientX,
+          y: OO.clientY
         })
       }), {
-        signal: WY
-      }), window.addEventListener("pointercancel", (YY => {
-        OY({
+        signal: uO
+      }), window.addEventListener("pointercancel", (OO => {
+        TO({
           type: "cancel",
-          pointerId: YY.pointerId
+          pointerId: OO.pointerId
         })
       }), {
-        signal: WY
-      }), window.addEventListener("contextmenu", (YY => {
-        YY.preventDefault()
+        signal: uO
+      }), window.addEventListener("contextmenu", (OO => {
+        OO.preventDefault()
       }), {
         capture: !0,
-        signal: WY
+        signal: uO
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && OY({
+        document.hidden && TO({
           type: "cancel"
         })
       }), {
-        signal: WY
+        signal: uO
       }), window.addEventListener("blur", (() => {
-        OY({
+        TO({
           type: "cancel"
         })
       }), {
-        signal: WY
-      }), OY({
+        signal: uO
+      }), TO({
         type: "press",
-        pointerId: YY.pointerId,
-        x: YY.clientX,
-        y: YY.clientY
+        pointerId: OO.pointerId,
+        x: OO.clientX,
+        y: OO.clientY
       }), {
-        dispatch: OY,
-        dragging: () => "dragging" === yY.phase
+        dispatch: TO,
+        dragging: () => "dragging" === HO.phase
       }
     }
 
-    function cY(YY, QY, bY) {
-      const [HY, vY] = (0, lY.useState)(null), [qY, VY] = (0, lY.useState)(null), [yY, pY] = (0, lY.useState)((() => window.matchMedia("(pointer: fine)").matches)), ZY = (0, lY.useRef)(void 0), fY = (0, lY.useCallback)((() => {
-        clearTimeout(ZY.current), vY(null), VY(null)
-      }), []), CY = function(YY, QY) {
-        const bY = (0, lY.useRef)(QY);
-        bY.current = QY;
-        const HY = (0, lY.useRef)(null),
-          vY = (0, lY.useCallback)((() => {
-            var YY;
-            null === (YY = HY.current) || void 0 === YY || YY.dispatch({
+    function JO(OO, yO, EO) {
+      const [LO, zO] = (0, kO.useState)(null), [nO, BO] = (0, kO.useState)(null), [HO, QO] = (0, kO.useState)((() => window.matchMedia("(pointer: fine)").matches)), hO = (0, kO.useRef)(void 0), VO = (0, kO.useCallback)((() => {
+        clearTimeout(hO.current), zO(null), BO(null)
+      }), []), tO = function(OO, yO) {
+        const EO = (0, kO.useRef)(yO);
+        EO.current = yO;
+        const LO = (0, kO.useRef)(null),
+          zO = (0, kO.useCallback)((() => {
+            var OO;
+            null === (OO = LO.current) || void 0 === OO || OO.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, lY.useEffect)((() => vY), [vY]);
-        const qY = (0, lY.useRef)({
+        (0, kO.useEffect)((() => zO), [zO]);
+        const nO = (0, kO.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, lY.useEffect)((() => {
-          const QY = YY.current;
-          if (null === QY) return;
-          const bY = new AbortController,
+        (0, kO.useEffect)((() => {
+          const yO = OO.current;
+          if (null === yO) return;
+          const EO = new AbortController,
             {
-              signal: lY
-            } = bY;
-          return QY.addEventListener("scroll", (() => {
-            qY.current.lastScrollAt = performance.now()
+              signal: kO
+            } = EO;
+          return yO.addEventListener("scroll", (() => {
+            nO.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: lY
-          }), QY.addEventListener("pointercancel", (() => {
-            qY.current.swiped = !0
+            signal: kO
+          }), yO.addEventListener("pointercancel", (() => {
+            nO.current.swiped = !0
           }), {
-            signal: lY
+            signal: kO
           }), window.addEventListener("pointerup", (() => {
-            qY.current.swiped = !1
+            nO.current.swiped = !1
           }), {
-            signal: lY
+            signal: kO
           }), () => {
-            bY.abort()
+            EO.abort()
           }
-        }), [YY]);
-        const BY = (0, lY.useCallback)((YY => {
-            var QY;
-            null !== (QY = HY.current) && void 0 !== QY && QY.dragging() && YY.cancelable && YY.preventDefault()
+        }), [OO]);
+        const dO = (0, kO.useCallback)((OO => {
+            var yO;
+            null !== (yO = LO.current) && void 0 !== yO && yO.dragging() && OO.cancelable && OO.preventDefault()
           }), []),
-          VY = (0, lY.useCallback)((YY => {
-            null === YY || void 0 === YY || YY.addEventListener("touchmove", BY, {
+          BO = (0, kO.useCallback)((OO => {
+            null === OO || void 0 === OO || OO.addEventListener("touchmove", dO, {
               passive: !1
             })
-          }), [BY]);
+          }), [dO]);
         return {
-          press: (0, lY.useCallback)(((QY, lY, vY) => {
-            if (!QY.isPrimary || null !== HY.current) return;
-            if (qY.current.swiped && performance.now() - qY.current.lastScrollAt < mY) return;
-            const VY = jY(QY, lY, vY, YY.current, BY, (() => bY.current), (() => {
-              HY.current === VY && (HY.current = null)
+          press: (0, kO.useCallback)(((yO, kO, zO) => {
+            if (!yO.isPrimary || null !== LO.current) return;
+            if (nO.current.swiped && performance.now() - nO.current.lastScrollAt < fO) return;
+            const BO = vO(yO, kO, zO, OO.current, dO, (() => EO.current), (() => {
+              LO.current === BO && (LO.current = null)
             }));
-            HY.current = VY
-          }), [YY, BY]),
-          cancel: vY,
-          scrollBlocker: VY
+            LO.current = BO
+          }), [OO, dO]),
+          cancel: zO,
+          scrollBlocker: BO
         }
-      }(bY, {
-        pickUp: vY,
-        over: (QY, bY) => {
-          VY(null !== bY && null !== BY(YY, QY, bY) ? bY : null)
+      }(EO, {
+        pickUp: zO,
+        over: (yO, EO) => {
+          BO(null !== EO && null !== dO(OO, yO, EO) ? EO : null)
         },
-        drop: (bY, lY) => {
-          const HY = null === lY ? null : BY(YY, bY, lY);
-          fY(), null !== HY && (null === QY || void 0 === QY || QY(HY))
+        drop: (EO, kO) => {
+          const LO = null === kO ? null : dO(OO, EO, kO);
+          VO(), null !== LO && (null === yO || void 0 === yO || yO(LO))
         },
-        cancel: fY
-      }), FY = YY.join("\n"), {
-        cancel: xY
-      } = CY;
-      (0, lY.useEffect)((() => {
-        xY(), clearTimeout(ZY.current), vY(null), VY(null)
-      }), [FY, xY]);
-      const KY = QY => null === HY ? null : BY(YY, HY, QY),
-        eY = YY => ({
-          [oY]: GY(YY),
-          onDragOver: QY => {
-            QY.currentTarget.contains(QY.target) && (QY.stopPropagation(), null !== KY(YY) ? (QY.preventDefault(), QY.dataTransfer.dropEffect = "move", VY(YY)) : VY(null))
+        cancel: VO
+      }), wO = OO.join("\n"), {
+        cancel: bO
+      } = tO;
+      (0, kO.useEffect)((() => {
+        bO(), clearTimeout(hO.current), zO(null), BO(null)
+      }), [wO, bO]);
+      const DO = yO => null === LO ? null : dO(OO, LO, yO),
+        UO = OO => ({
+          [gO]: KO(OO),
+          onDragOver: yO => {
+            yO.currentTarget.contains(yO.target) && (yO.stopPropagation(), null !== DO(OO) ? (yO.preventDefault(), yO.dataTransfer.dropEffect = "move", BO(OO)) : BO(null))
           },
-          onDragLeave: QY => {
-            (function(YY) {
+          onDragLeave: yO => {
+            (function(OO) {
               const {
-                relatedTarget: QY,
-                currentTarget: bY,
-                clientX: lY,
-                clientY: HY
-              } = YY;
-              if (QY instanceof Node) return !bY.contains(QY);
-              const vY = bY.getBoundingClientRect();
-              return lY < vY.left || lY >= vY.right || HY < vY.top || HY >= vY.bottom
-            })(QY) && VY((QY => QY === YY ? null : QY))
+                relatedTarget: yO,
+                currentTarget: EO,
+                clientX: kO,
+                clientY: LO
+              } = OO;
+              if (yO instanceof Node) return !EO.contains(yO);
+              const zO = EO.getBoundingClientRect();
+              return kO < zO.left || kO >= zO.right || LO < zO.top || LO >= zO.bottom
+            })(yO) && BO((yO => yO === OO ? null : yO))
           },
-          onDrop: bY => {
-            bY.preventDefault(), bY.stopPropagation();
-            const lY = KY(YY);
-            fY(), null !== lY && (null === QY || void 0 === QY || QY(lY))
+          onDrop: EO => {
+            EO.preventDefault(), EO.stopPropagation();
+            const kO = DO(OO);
+            VO(), null !== kO && (null === yO || void 0 === yO || yO(kO))
           }
         }),
         {
-          press: DY,
-          scrollBlocker: AY
-        } = CY,
-        LY = (0, lY.useCallback)((YY => ({
-          ref: AY,
-          draggable: yY,
-          onPointerDown: QY => {
-            pY("mouse" === QY.pointerType), "mouse" !== QY.pointerType && DY(QY.nativeEvent, QY.currentTarget, YY)
+          press: RO,
+          scrollBlocker: cO
+        } = tO,
+        FO = (0, kO.useCallback)((OO => ({
+          ref: cO,
+          draggable: HO,
+          onPointerDown: yO => {
+            QO("mouse" === yO.pointerType), "mouse" !== yO.pointerType && RO(yO.nativeEvent, yO.currentTarget, OO)
           },
-          onDragStart: QY => {
-            ! function(YY) {
-              YY.dataTransfer.effectAllowed = "move", YY.dataTransfer.setData("text/plain", "")
-            }(QY), clearTimeout(ZY.current), ZY.current = setTimeout((() => {
-              vY(YY)
+          onDragStart: yO => {
+            ! function(OO) {
+              OO.dataTransfer.effectAllowed = "move", OO.dataTransfer.setData("text/plain", "")
+            }(yO), clearTimeout(hO.current), hO.current = setTimeout((() => {
+              zO(OO)
             }))
           },
-          onDragEnd: fY
-        })), [AY, yY, DY, fY]),
-        PY = (0, lY.useMemo)((() => {
-          const YY = new WeakMap;
-          return QY => {
-            let bY = YY.get(QY);
-            return void 0 === bY && (bY = LY({
+          onDragEnd: VO
+        })), [cO, HO, RO, VO]),
+        GO = (0, kO.useMemo)((() => {
+          const OO = new WeakMap;
+          return yO => {
+            let EO = OO.get(yO);
+            return void 0 === EO && (EO = FO({
               from: "shelf",
-              badge: QY
-            }), YY.set(QY, bY)), bY
+              badge: yO
+            }), OO.set(yO, EO)), EO
           }
-        }), [LY]);
+        }), [FO]);
       return {
-        shelfBadge: YY => null !== QY && null !== YY.face.unlockedAt ? PY(YY) : void 0,
-        slot: (YY, bY) => ({
-          props: null === QY ? {} : {
-            ...bY ? LY({
+        shelfBadge: OO => null !== yO && null !== OO.face.unlockedAt ? GO(OO) : void 0,
+        slot: (OO, EO) => ({
+          props: null === yO ? {} : {
+            ...EO ? FO({
               from: "showcase",
-              index: YY
+              index: OO
             }) : {},
-            ...eY(YY)
+            ...UO(OO)
           },
-          dragged: "showcase" === (null === HY || void 0 === HY ? void 0 : HY.from) && HY.index === YY,
-          target: null !== KY(YY),
-          over: qY === YY
+          dragged: "showcase" === (null === LO || void 0 === LO ? void 0 : LO.from) && LO.index === OO,
+          target: null !== DO(OO),
+          over: nO === OO
         }),
-        row: () => null === QY ? {} : {
-          [oY]: GY("row"),
-          onDragOver: YY => {
-            YY.stopPropagation(), VY(null)
+        row: () => null === yO ? {} : {
+          [gO]: KO("row"),
+          onDragOver: OO => {
+            OO.stopPropagation(), BO(null)
           },
-          onDrop: YY => {
-            YY.stopPropagation()
+          onDrop: OO => {
+            OO.stopPropagation()
           }
         },
-        off: () => null === QY ? {} : eY("off")
+        off: () => null === yO ? {} : UO("off")
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,16 +1,16 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  12125: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => yY,
-      g: () => VY,
-      h: () => CY,
-      i: () => pY
+  11881: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => HO,
+      g: () => BO,
+      i: () => tO,
+      j: () => QO
     });
-    var lY = bY(12088),
-      HY = bY(4293);
-    const vY = [{
+    var kO = EO(11854),
+      LO = EO(4185);
+    const zO = [{
         id: "shop",
         key: ".TouchInventoryKey.ShopKey",
         x: "--touch-shop-onscreen-x",
@@ -23,1164 +23,1164 @@ export const modules = {
         y: "--touch-bag-onscreen-y",
         on: null
       }],
-      qY = ".HotBarContainer.Touch .TouchInventoryKeys";
+      nO = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function BY(YY) {
-      return vY.find((QY => YY.matches(QY.key)))
+    function dO(OO) {
+      return zO.find((yO => OO.matches(yO.key)))
     }
 
-    function VY(YY) {
-      var QY, bY;
-      return null !== (QY = null === (bY = BY(YY)) || void 0 === bY ? void 0 : bY.id) && void 0 !== QY ? QY : null
+    function BO(OO) {
+      var yO, EO;
+      return null !== (yO = null === (EO = dO(OO)) || void 0 === EO ? void 0 : EO.id) && void 0 !== yO ? yO : null
     }
 
-    function yY(YY) {
-      const QY = YY.getBoundingClientRect(),
-        bY = function(YY) {
-          var QY;
-          const bY = BY(YY),
-            lY = null === (QY = YY.parentElement) || void 0 === QY ? void 0 : QY.style;
-          return bY && lY ? {
-            x: parseFloat(lY.getPropertyValue(bY.x)) || 0,
-            y: parseFloat(lY.getPropertyValue(bY.y)) || 0
+    function HO(OO) {
+      const yO = OO.getBoundingClientRect(),
+        EO = function(OO) {
+          var yO;
+          const EO = dO(OO),
+            kO = null === (yO = OO.parentElement) || void 0 === yO ? void 0 : yO.style;
+          return EO && kO ? {
+            x: parseFloat(kO.getPropertyValue(EO.x)) || 0,
+            y: parseFloat(kO.getPropertyValue(EO.y)) || 0
           } : {
             x: 0,
             y: 0
           }
-        }(YY);
+        }(OO);
       return {
-        left: QY.left - bY.x,
-        top: QY.top - bY.y,
-        right: QY.right - bY.x,
-        bottom: QY.bottom - bY.y,
-        width: QY.width,
-        height: QY.height,
-        move: bY
+        left: yO.left - EO.x,
+        top: yO.top - EO.y,
+        right: yO.right - EO.x,
+        bottom: yO.bottom - EO.y,
+        width: yO.width,
+        height: yO.height,
+        move: EO
       }
     }
 
-    function pY(YY, QY) {
-      return YY.classList.contains((0, HY.M)(QY))
+    function QO(OO, yO) {
+      return OO.classList.contains((0, LO.H)(yO))
     }
 
-    function ZY(YY, QY) {
-      return ["hotbar", "inventory", QY].some((QY => YY.classList.contains((0, HY.M)(QY)) || "" !== YY.style.getPropertyValue((0, HY.P)(QY))))
+    function hO(OO, yO) {
+      return ["hotbar", "inventory", yO].some((yO => OO.classList.contains((0, LO.H)(yO)) || "" !== OO.style.getPropertyValue((0, LO.M)(yO))))
     }
 
-    function fY(YY) {
-      return Math.abs(YY) < 1 ? 0 : Math.round(YY)
+    function VO(OO) {
+      return Math.abs(OO) < 1 ? 0 : Math.round(OO)
     }
 
-    function CY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(YY) {
-        var QY;
-        const bY = YY.defaultView;
-        if (!bY || !YY.body) return null;
-        let lY = oY.get(YY);
-        null !== (QY = lY) && void 0 !== QY && QY.isConnected || (lY = YY.createElement("div"), lY.setAttribute("aria-hidden", "true"), lY.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", YY.body.appendChild(lY), oY.set(YY, lY));
-        const HY = lY.getBoundingClientRect();
-        if (HY.width <= 0 || HY.height <= 0) return null;
+    function tO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(OO) {
+        var yO;
+        const EO = OO.defaultView;
+        if (!EO || !OO.body) return null;
+        let kO = gO.get(OO);
+        null !== (yO = kO) && void 0 !== yO && yO.isConnected || (kO = OO.createElement("div"), kO.setAttribute("aria-hidden", "true"), kO.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", OO.body.appendChild(kO), gO.set(OO, kO));
+        const LO = kO.getBoundingClientRect();
+        if (LO.width <= 0 || LO.height <= 0) return null;
         return {
-          top: HY.top,
-          right: bY.innerWidth - HY.right,
-          bottom: bY.innerHeight - HY.bottom,
-          left: HY.left
+          top: LO.top,
+          right: EO.innerWidth - LO.right,
+          bottom: EO.innerHeight - LO.bottom,
+          left: LO.left
         }
-      }(YY);
-      const bY = YY.querySelector(qY),
-        HY = YY.defaultView;
-      if (!bY || !HY || null === QY || bY.classList.contains("InventoryOpen") || bY.closest(".TouchInventoryOpen") || bY.querySelector("[data-pressing]")) return;
-      const BY = (0, lY.B)(HY.innerWidth, HY.innerHeight, QY),
-        VY = vY.map((QY => {
-          var lY;
-          const HY = bY.querySelector(QY.key),
-            vY = HY ? yY(HY) : null;
+      }(OO);
+      const EO = OO.querySelector(nO),
+        LO = OO.defaultView;
+      if (!EO || !LO || null === yO || EO.classList.contains("InventoryOpen") || EO.closest(".TouchInventoryOpen") || EO.querySelector("[data-pressing]")) return;
+      const dO = (0, kO.P)(LO.innerWidth, LO.innerHeight, yO),
+        BO = zO.map((yO => {
+          var kO;
+          const LO = EO.querySelector(yO.key),
+            zO = LO ? HO(LO) : null;
           return {
-            vars: QY,
-            was: null !== (lY = null === vY || void 0 === vY ? void 0 : vY.move) && void 0 !== lY ? lY : {
+            vars: yO,
+            was: null !== (kO = null === zO || void 0 === zO ? void 0 : zO.move) && void 0 !== kO ? kO : {
               x: 0,
               y: 0
             },
-            box: vY && vY.width > 0 && vY.height > 0 ? vY : null,
-            placed: ZY(YY.documentElement, QY.id),
-            ownMove: pY(YY.documentElement, QY.id)
+            box: zO && zO.width > 0 && zO.height > 0 ? zO : null,
+            placed: hO(OO.documentElement, yO.id),
+            ownMove: QO(OO.documentElement, yO.id)
           }
         })),
-        [CY, FY] = VY,
-        xY = CY.box && FY.box && !CY.ownMove && !FY.ownMove && (CY.placed || FY.placed) && CY.box.left < FY.box.right && FY.box.left < CY.box.right ? (0, lY.F)([CY.box, FY.box]) : null;
+        [tO, wO] = BO,
+        bO = tO.box && wO.box && !tO.ownMove && !wO.ownMove && (tO.placed || wO.placed) && tO.box.left < wO.box.right && wO.box.left < tO.box.right ? (0, kO.T)([tO.box, wO.box]) : null;
       for (const {
-          vars: vY,
-          was: qY,
-          box: yY,
-          placed: pY
+          vars: zO,
+          was: nO,
+          box: HO,
+          placed: QO
         }
-        of VY) {
-        let YY = {
+        of BO) {
+        let OO = {
           x: 0,
           y: 0
         };
-        if (pY && !yY) continue;
-        const QY = null !== xY && void 0 !== xY ? xY : pY ? yY : null;
-        if (QY) {
-          const bY = (0, lY.E)(QY, BY);
-          YY = {
-            x: fY(bY.x),
-            y: fY(bY.y)
+        if (QO && !HO) continue;
+        const yO = null !== bO && void 0 !== bO ? bO : QO ? HO : null;
+        if (yO) {
+          const EO = (0, kO.Q)(yO, dO);
+          OO = {
+            x: VO(EO.x),
+            y: VO(EO.y)
           }
         }
-        YY.x === qY.x && YY.y === qY.y || (0 === YY.x && 0 === YY.y ? (bY.style.removeProperty(vY.x), bY.style.removeProperty(vY.y), vY.on && bY.style.removeProperty(vY.on)) : (bY.style.setProperty(vY.x, `${YY.x}px`), bY.style.setProperty(vY.y, `${YY.y}px`), vY.on && bY.style.setProperty(vY.on, "1")))
+        OO.x === nO.x && OO.y === nO.y || (0 === OO.x && 0 === OO.y ? (EO.style.removeProperty(zO.x), EO.style.removeProperty(zO.y), zO.on && EO.style.removeProperty(zO.on)) : (EO.style.setProperty(zO.x, `${OO.x}px`), EO.style.setProperty(zO.y, `${OO.y}px`), zO.on && EO.style.setProperty(zO.on, "1")))
       }
     }
-    const oY = new WeakMap
+    const gO = new WeakMap
   },
-  12109: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => xY,
-      B: () => oY,
-      E: () => pY,
-      I: () => FY,
-      J: () => PY,
-      M: () => rY,
-      N: () => ZY,
-      d: () => HY,
-      g: () => vY,
-      h: () => KY,
-      j: () => VY,
-      k: () => BY,
-      m: () => qY,
-      n: () => AY,
-      o: () => fY,
-      q: () => mY,
-      t: () => yY,
-      x: () => GY
+  11872: (OO, yO, EO) => {
+    EO.d(yO, {
+      B: () => gO,
+      F: () => QO,
+      H: () => wO,
+      J: () => GO,
+      N: () => ZO,
+      O: () => hO,
+      d: () => LO,
+      f: () => zO,
+      i: () => DO,
+      j: () => BO,
+      k: () => dO,
+      l: () => nO,
+      m: () => cO,
+      p: () => VO,
+      r: () => fO,
+      t: () => HO,
+      v: () => KO,
+      z: () => bO
     });
-    var lY = bY(12118);
-    const HY = 6,
-      vY = 4,
-      qY = ["HudMove-inventory", "HudLocked-inventory"],
-      BY = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"],
-      VY = [...qY, "HudMove-shop", "HudMove-bag"];
+    var kO = EO(11874);
+    const LO = 6,
+      zO = 4,
+      nO = ["HudMove-inventory", "HudLocked-inventory"],
+      dO = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"],
+      BO = [...nO, "HudMove-shop", "HudMove-bag"];
 
-    function yY(YY) {
-      return YY.contains("TouchHotbar") && !YY.contains("TouchHotbarKeysAbove") && !qY.some((QY => YY.contains(QY)))
+    function HO(OO) {
+      return OO.contains("TouchHotbar") && !OO.contains("TouchHotbarKeysAbove") && !nO.some((yO => OO.contains(yO)))
     }
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        left: QY,
-        right: bY,
-        height: lY,
-        rowTop: qY,
-        besideBottom: BY,
-        obstacles: VY
-      } = YY;
-      const yY = VY.filter((YY => YY.left < bY + HY && YY.right > QY - HY));
-      let pY = BY;
-      for (let HY = 0; HY <= yY.length; HY++) {
-        const YY = yY.filter((YY => YY.top < pY + vY && YY.bottom > pY - lY - vY));
-        if (0 === YY.length) break;
-        pY = Math.min(...YY.map((YY => YY.top))) - vY
+        left: yO,
+        right: EO,
+        height: kO,
+        rowTop: nO,
+        besideBottom: dO,
+        obstacles: BO
+      } = OO;
+      const HO = BO.filter((OO => OO.left < EO + LO && OO.right > yO - LO));
+      let QO = dO;
+      for (let LO = 0; LO <= HO.length; LO++) {
+        const OO = HO.filter((OO => OO.top < QO + zO && OO.bottom > QO - kO - zO));
+        if (0 === OO.length) break;
+        QO = Math.min(...OO.map((OO => OO.top))) - zO
       }
-      return pY === BY ? null : Math.ceil(qY - pY)
+      return QO === dO ? null : Math.ceil(nO - QO)
     }
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        start: QY,
-        end: bY,
-        width: lY,
-        zoneRight: vY
-      } = YY;
-      const qY = Math.max(0, Math.floor(bY - QY - lY));
-      return null === vY ? 0 : Math.min(qY, Math.max(0, Math.ceil(vY + HY - QY)))
+        start: yO,
+        end: EO,
+        width: kO,
+        zoneRight: zO
+      } = OO;
+      const nO = Math.max(0, Math.floor(EO - yO - kO));
+      return null === zO ? 0 : Math.min(nO, Math.max(0, Math.ceil(zO + LO - yO)))
     }
 
-    function fY(YY) {
-      var QY;
-      const bY = YY.querySelector(".JoystickZone"),
-        lY = null === bY || void 0 === bY ? void 0 : bY.getBoundingClientRect();
-      if (!bY || !lY || 0 === lY.width) return null;
-      const HY = null === (QY = bY.parentElement) || void 0 === QY ? void 0 : QY.getBoundingClientRect();
-      return HY && HY.width > 0 ? Math.min(lY.right, HY.left + HY.width * CY) : lY.right
+    function VO(OO) {
+      var yO;
+      const EO = OO.querySelector(".JoystickZone"),
+        kO = null === EO || void 0 === EO ? void 0 : EO.getBoundingClientRect();
+      if (!EO || !kO || 0 === kO.width) return null;
+      const LO = null === (yO = EO.parentElement) || void 0 === yO ? void 0 : yO.getBoundingClientRect();
+      return LO && LO.width > 0 ? Math.min(kO.right, LO.left + LO.width * tO) : kO.right
     }
-    const CY = .35;
+    const tO = .35;
 
-    function oY(YY) {
-      return Array.from(YY.children).filter((YY => !YY.classList.contains("HotBarRow")))
+    function gO(OO) {
+      return Array.from(OO.children).filter((OO => !OO.classList.contains("HotBarRow")))
     }
 
-    function FY(YY, QY, bY, lY) {
-      let HY = YY;
-      for (let vY = 0; vY < QY.length; vY++) {
-        const YY = bY(HY),
-          vY = QY.filter((QY => QY.left < YY.right && QY.right > YY.left && QY.top < YY.bottom && QY.bottom > YY.top));
-        if (0 === vY.length) break;
-        HY = lY(Math.min(...vY.map((YY => YY.top))))
+    function wO(OO, yO, EO, kO) {
+      let LO = OO;
+      for (let zO = 0; zO < yO.length; zO++) {
+        const OO = EO(LO),
+          zO = yO.filter((yO => yO.left < OO.right && yO.right > OO.left && yO.top < OO.bottom && yO.bottom > OO.top));
+        if (0 === zO.length) break;
+        LO = kO(Math.min(...zO.map((OO => OO.top))))
       }
-      return HY
+      return LO
     }
 
-    function xY(YY) {
-      return function(YY) {
-        const QY = [],
-          bY = (YY, lY) => {
-            const HY = YY.getBoundingClientRect();
-            if (HY.width > 0 && HY.height > 0) QY.push(YY);
-            else if (lY < 2)
-              for (const QY of Array.from(YY.children)) bY(QY, lY + 1)
+    function bO(OO) {
+      return function(OO) {
+        const yO = [],
+          EO = (OO, kO) => {
+            const LO = OO.getBoundingClientRect();
+            if (LO.width > 0 && LO.height > 0) yO.push(OO);
+            else if (kO < 2)
+              for (const yO of Array.from(OO.children)) EO(yO, kO + 1)
           };
-        for (const lY of YY) bY(lY, 0);
-        return QY
-      }(oY(YY).flatMap((YY => YY.classList.contains("AuraBarWrapper") ? [] : YY.classList.contains("BottomScreenStatBarList") ? Array.from(YY.children) : [YY]))).filter((YY => !YY.matches(KY)))
+        for (const kO of OO) EO(kO, 0);
+        return yO
+      }(gO(OO).flatMap((OO => OO.classList.contains("AuraBarWrapper") ? [] : OO.classList.contains("BottomScreenStatBarList") ? Array.from(OO.children) : [OO]))).filter((OO => !OO.matches(DO)))
     }
-    const KY = "[data-over-keys]",
-      eY = 8;
+    const DO = "[data-over-keys]",
+      UO = 8;
 
-    function DY(YY, QY, bY) {
-      const lY = (YY.top + YY.bottom) / 2;
-      let HY = YY.bottom;
-      for (let qY = 0; qY <= QY.length; qY++) {
-        const bY = HY - (YY.bottom - YY.top),
-          vY = QY.filter((QY => QY.left < YY.right && QY.right > YY.left && QY.top < HY + eY && QY.bottom > bY));
-        if (0 === vY.length) break;
-        const qY = vY.reduce(((YY, QY) => QY.top < YY.top ? QY : YY));
-        if (qY.top < lY && qY.bottom < YY.bottom) return 0;
-        HY = qY.top - eY
+    function RO(OO, yO, EO) {
+      const kO = (OO.top + OO.bottom) / 2;
+      let LO = OO.bottom;
+      for (let nO = 0; nO <= yO.length; nO++) {
+        const EO = LO - (OO.bottom - OO.top),
+          zO = yO.filter((yO => yO.left < OO.right && yO.right > OO.left && yO.top < LO + UO && yO.bottom > EO));
+        if (0 === zO.length) break;
+        const nO = zO.reduce(((OO, yO) => yO.top < OO.top ? yO : OO));
+        if (nO.top < kO && nO.bottom < OO.bottom) return 0;
+        LO = nO.top - UO
       }
-      const vY = Math.ceil(YY.bottom - HY);
-      return YY.top - vY < bY ? 0 : vY
+      const zO = Math.ceil(OO.bottom - LO);
+      return OO.top - zO < EO ? 0 : zO
     }
 
-    function GY(YY) {
-      const QY = YY.querySelector(".BottomMiddleElements"),
-        bY = QY ? Array.from(QY.querySelectorAll(KY)) : [];
-      if (0 === bY.length || YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const HY = Array.from(YY.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(lY.g).filter((YY => null !== YY));
-      for (const lY of bY) {
-        const YY = lY.getBoundingClientRect(),
-          QY = parseFloat(lY.style.getPropertyValue("--over-keys-lift")) || 0,
-          bY = YY.width > 0 ? DY({
-            left: YY.left,
-            top: YY.top + QY,
-            right: YY.right,
-            bottom: YY.bottom + QY
-          }, HY, 0) : 0;
-        bY !== QY && (0 === bY ? lY.style.removeProperty("--over-keys-lift") : lY.style.setProperty("--over-keys-lift", `${bY}px`))
+    function KO(OO) {
+      const yO = OO.querySelector(".BottomMiddleElements"),
+        EO = yO ? Array.from(yO.querySelectorAll(DO)) : [];
+      if (0 === EO.length || OO.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const LO = Array.from(OO.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(kO.i).filter((OO => null !== OO));
+      for (const kO of EO) {
+        const OO = kO.getBoundingClientRect(),
+          yO = parseFloat(kO.style.getPropertyValue("--over-keys-lift")) || 0,
+          EO = OO.width > 0 ? RO({
+            left: OO.left,
+            top: OO.top + yO,
+            right: OO.right,
+            bottom: OO.bottom + yO
+          }, LO, 0) : 0;
+        EO !== yO && (0 === EO ? kO.style.removeProperty("--over-keys-lift") : kO.style.setProperty("--over-keys-lift", `${EO}px`))
       }
     }
 
-    function AY(YY, QY) {
-      var bY;
-      const lY = null === (bY = YY.querySelector(":scope > .AuraBarWrapper")) || void 0 === bY ? void 0 : bY.getBoundingClientRect();
-      return (lY && lY.height > 0 ? lY.top : QY) - vY
+    function cO(OO, yO) {
+      var EO;
+      const kO = null === (EO = OO.querySelector(":scope > .AuraBarWrapper")) || void 0 === EO ? void 0 : EO.getBoundingClientRect();
+      return (kO && kO.height > 0 ? kO.top : yO) - zO
     }
-    const LY = ".BottomScreenMessage, [data-passing-over-row]";
+    const FO = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function mY(YY, QY, bY, lY, HY) {
-      const vY = YY => YY.map((YY => YY.getBoundingClientRect())),
-        qY = pY({
-          ...bY,
-          obstacles: vY(bY.obstacles.filter((YY => !YY.matches(LY))))
+    function fO(OO, yO, EO, kO, LO) {
+      const zO = OO => OO.map((OO => OO.getBoundingClientRect())),
+        nO = QO({
+          ...EO,
+          obstacles: zO(EO.obstacles.filter((OO => !OO.matches(FO))))
         }),
-        BY = QY.ownerDocument.defaultView,
-        VY = `${null===BY||void 0===BY?void 0:BY.innerWidth}x${null===BY||void 0===BY?void 0:BY.innerHeight}:${lY}:${Math.round(bY.rowTop)}`,
-        yY = YY.get(QY),
-        ZY = (null === yY || void 0 === yY ? void 0 : yY.at) === VY ? (fY = yY.rise, CY = qY, null === fY ? CY : null === CY ? fY : Math.max(fY, CY)) : qY;
-      var fY, CY;
-      const oY = pY({
-        ...bY,
-        besideBottom: null === ZY ? bY.besideBottom : bY.rowTop - ZY,
-        obstacles: vY(bY.obstacles)
+        dO = yO.ownerDocument.defaultView,
+        BO = `${null===dO||void 0===dO?void 0:dO.innerWidth}x${null===dO||void 0===dO?void 0:dO.innerHeight}:${kO}:${Math.round(EO.rowTop)}`,
+        HO = OO.get(yO),
+        hO = (null === HO || void 0 === HO ? void 0 : HO.at) === BO ? (VO = HO.rise, tO = nO, null === VO ? tO : null === tO ? VO : Math.max(VO, tO)) : nO;
+      var VO, tO;
+      const gO = QO({
+        ...EO,
+        besideBottom: null === hO ? EO.besideBottom : EO.rowTop - hO,
+        obstacles: zO(EO.obstacles)
       });
-      return HY && YY.set(QY, {
-        at: VY,
-        rise: ZY
-      }), null !== oY && void 0 !== oY ? oY : ZY
+      return LO && OO.set(yO, {
+        at: BO,
+        rise: hO
+      }), null !== gO && void 0 !== gO ? gO : hO
     }
 
-    function PY(YY, QY, bY, lY) {
-      var HY;
-      return (null === QY || void 0 === QY ? void 0 : QY.shift) !== bY.shift && YY.style.setProperty(lY.shift, `${bY.shift}px`), (null === QY || void 0 === QY ? void 0 : QY.rise) !== bY.rise && rY(YY, lY.riseClass, lY.rise, bY.rise), (null !== (HY = null === QY || void 0 === QY ? void 0 : QY.shift) && void 0 !== HY ? HY : 0) !== bY.shift
+    function GO(OO, yO, EO, kO) {
+      var LO;
+      return (null === yO || void 0 === yO ? void 0 : yO.shift) !== EO.shift && OO.style.setProperty(kO.shift, `${EO.shift}px`), (null === yO || void 0 === yO ? void 0 : yO.rise) !== EO.rise && ZO(OO, kO.riseClass, kO.rise, EO.rise), (null !== (LO = null === yO || void 0 === yO ? void 0 : yO.shift) && void 0 !== LO ? LO : 0) !== EO.shift
     }
 
-    function rY(YY, QY, bY, lY) {
-      YY.classList.toggle(QY, null !== lY), null === lY ? YY.style.removeProperty(bY) : YY.style.setProperty(bY, `${lY}px`)
+    function ZO(OO, yO, EO, kO) {
+      OO.classList.toggle(yO, null !== kO), null === kO ? OO.style.removeProperty(EO) : OO.style.setProperty(EO, `${kO}px`)
     }
   },
-  12106: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => pY,
-      f: () => ZY
+  11866: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => QO,
+      e: () => hO
     });
-    var lY = bY(12109),
-      HY = bY(4293),
-      vY = bY(12125);
-    const qY = new WeakMap,
-      BY = new WeakMap,
-      VY = new WeakMap,
-      yY = 1.9,
-      pY = "(orientation: portrait) and (max-width: 600px)";
+    var kO = EO(11872),
+      LO = EO(4185),
+      zO = EO(11881);
+    const nO = new WeakMap,
+      dO = new WeakMap,
+      BO = new WeakMap,
+      HO = 1.9,
+      QO = "(orientation: portrait) and (max-width: 600px)";
 
-    function ZY(YY) {
-      fY(YY) && fY(YY)
+    function hO(OO) {
+      VO(OO) && VO(OO)
     }
 
-    function fY(YY) {
-      var QY, bY, ZY;
-      const fY = YY.documentElement,
-        CY = fY.classList;
-      if (!CY.contains("TouchHotbar") || !CY.contains("TouchHotbarKeysAbove") || lY.m.some((YY => CY.contains(YY))) || !1 !== (null === (QY = YY.defaultView) || void 0 === QY || null === (bY = QY.matchMedia) || void 0 === bY ? void 0 : bY.call(QY, pY).matches)) return !1;
-      const oY = YY.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        FY = null === oY || void 0 === oY ? void 0 : oY.closest(".BottomMiddleElements"),
-        xY = null === oY || void 0 === oY ? void 0 : oY.parentElement,
-        KY = null === xY || void 0 === xY ? void 0 : xY.querySelector(".HotBarGameItemsContainer");
-      if (!oY || !FY || !xY || !KY || FY.classList.contains("TouchInventoryOpen") || oY.querySelector("[data-pressing]")) return !1;
-      const eY = function(YY, QY) {
-          const bY = YY.getBoundingClientRect();
-          if (0 === bY.width) return null;
-          const lY = [bY, ...Array.from(YY.children).filter((YY => {
-            const bY = (0, vY.g)(YY);
-            return null !== bY && !(0, vY.i)(QY, bY)
-          })).map((YY => (0, vY.c)(YY))).filter((YY => YY.width > 0))];
+    function VO(OO) {
+      var yO, EO, hO;
+      const VO = OO.documentElement,
+        tO = VO.classList;
+      if (!tO.contains("TouchHotbar") || !tO.contains("TouchHotbarKeysAbove") || kO.l.some((OO => tO.contains(OO))) || !1 !== (null === (yO = OO.defaultView) || void 0 === yO || null === (EO = yO.matchMedia) || void 0 === EO ? void 0 : EO.call(yO, QO).matches)) return !1;
+      const gO = OO.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        wO = null === gO || void 0 === gO ? void 0 : gO.closest(".BottomMiddleElements"),
+        bO = null === gO || void 0 === gO ? void 0 : gO.parentElement,
+        DO = null === bO || void 0 === bO ? void 0 : bO.querySelector(".HotBarGameItemsContainer");
+      if (!gO || !wO || !bO || !DO || wO.classList.contains("TouchInventoryOpen") || gO.querySelector("[data-pressing]")) return !1;
+      const UO = function(OO, yO) {
+          const EO = OO.getBoundingClientRect();
+          if (0 === EO.width) return null;
+          const kO = [EO, ...Array.from(OO.children).filter((OO => {
+            const EO = (0, zO.g)(OO);
+            return null !== EO && !(0, zO.j)(yO, EO)
+          })).map((OO => (0, zO.c)(OO))).filter((OO => OO.width > 0))];
           return {
-            left: Math.min(...lY.map((YY => YY.left))),
-            top: Math.min(...lY.map((YY => YY.top))),
-            right: Math.max(...lY.map((YY => YY.right))),
-            bottom: Math.max(...lY.map((YY => YY.bottom)))
+            left: Math.min(...kO.map((OO => OO.left))),
+            top: Math.min(...kO.map((OO => OO.top))),
+            right: Math.max(...kO.map((OO => OO.right))),
+            bottom: Math.max(...kO.map((OO => OO.bottom)))
           }
-        }(oY, fY),
-        DY = BY.get(FY),
-        GY = {
+        }(gO, VO),
+        RO = dO.get(wO),
+        KO = {
           shift: 0,
           rise: null
         };
-      let AY = 0;
-      if (eY) {
-        var LY;
-        const QY = KY.getBoundingClientRect(),
-          bY = eY.right - eY.left,
-          BY = eY.bottom - eY.top;
-        GY.shift = (0, lY.N)({
-          start: QY.left,
-          end: QY.right,
-          width: bY,
-          zoneRight: (0, lY.o)(YY)
+      let cO = 0;
+      if (UO) {
+        var FO;
+        const yO = DO.getBoundingClientRect(),
+          EO = UO.right - UO.left,
+          dO = UO.bottom - UO.top;
+        KO.shift = (0, kO.O)({
+          start: yO.left,
+          end: yO.right,
+          width: EO,
+          zoneRight: (0, kO.p)(OO)
         });
-        const VY = xY.getBoundingClientRect().top,
-          pY = (0, lY.n)(FY, VY),
-          ZY = (0, lY.A)(FY).filter((YY => !YY.classList.contains("BottomScreenMessage"))),
-          CY = QY.left + GY.shift;
-        if (GY.rise = (0, lY.q)(qY, FY, {
-            left: CY,
-            right: CY + bY,
-            height: BY,
-            rowTop: VY,
-            besideBottom: pY,
-            obstacles: ZY
-          }, `${Math.round(QY.left)}+${GY.shift}:${Math.round(bY)}x${Math.round(BY)}`, (null !== (LY = null === DY || void 0 === DY ? void 0 : DY.shift) && void 0 !== LY ? LY : 0) === GY.shift), (0, vY.i)(fY, "shop") || (0, vY.i)(fY, "bag")) {
-          const QY = yY * (0, HY.X)(YY),
-            bY = null !== GY.rise ? VY - GY.rise : VY - lY.g - (oY.classList.contains("NoAuraBar") ? 0 : QY);
-          AY = Math.round(VY - lY.g - QY - bY)
+        const BO = bO.getBoundingClientRect().top,
+          QO = (0, kO.m)(wO, BO),
+          hO = (0, kO.z)(wO).filter((OO => !OO.classList.contains("BottomScreenMessage"))),
+          tO = yO.left + KO.shift;
+        if (KO.rise = (0, kO.r)(nO, wO, {
+            left: tO,
+            right: tO + EO,
+            height: dO,
+            rowTop: BO,
+            besideBottom: QO,
+            obstacles: hO
+          }, `${Math.round(yO.left)}+${KO.shift}:${Math.round(EO)}x${Math.round(dO)}`, (null !== (FO = null === RO || void 0 === RO ? void 0 : RO.shift) && void 0 !== FO ? FO : 0) === KO.shift), (0, zO.j)(VO, "shop") || (0, zO.j)(VO, "bag")) {
+          const yO = HO * (0, LO.S)(OO),
+            EO = null !== KO.rise ? BO - KO.rise : BO - kO.f - (gO.classList.contains("NoAuraBar") ? 0 : yO);
+          cO = Math.round(BO - kO.f - yO - EO)
         }
       }
-      return BY.set(FY, GY), (null !== (ZY = VY.get(FY)) && void 0 !== ZY ? ZY : 0) !== AY && (0 === AY ? FY.style.removeProperty("--touch-keys-above-moved-drop") : FY.style.setProperty("--touch-keys-above-moved-drop", `${AY}px`), VY.set(FY, AY)), (0, lY.J)(FY, DY, GY, {
+      return dO.set(wO, KO), (null !== (hO = BO.get(wO)) && void 0 !== hO ? hO : 0) !== cO && (0 === cO ? wO.style.removeProperty("--touch-keys-above-moved-drop") : wO.style.setProperty("--touch-keys-above-moved-drop", `${cO}px`), BO.set(wO, cO)), (0, kO.J)(wO, RO, KO, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  12134: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => jY,
-      g: () => gY
+  11884: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => vO,
+      f: () => sO
     });
-    var lY = bY(64),
-      HY = bY(18),
-      vY = bY(12088),
-      qY = bY(4293),
-      BY = bY(12118),
-      VY = bY(6046),
-      yY = bY(1436),
-      pY = bY(12109),
-      ZY = bY(12125),
-      fY = bY(12106);
-    const CY = 8,
-      oY = 10,
-      FY = 6.5;
+    var kO = EO(58),
+      LO = EO(24),
+      zO = EO(11854),
+      nO = EO(4185),
+      dO = EO(11874),
+      BO = EO(5910),
+      HO = EO(1280),
+      QO = EO(11872),
+      hO = EO(11881),
+      VO = EO(11866);
+    const tO = 8,
+      gO = 10,
+      wO = 6.5;
 
-    function xY(YY) {
-      var QY, bY, lY, HY;
-      const vY = YY.querySelector(".BottomMiddleElements"),
-        qY = null === vY || void 0 === vY || null === (QY = vY.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === QY ? void 0 : QY.getBoundingClientRect();
-      if (!vY || !qY || 0 === qY.width || vY.classList.contains("TouchInventoryOpen")) return;
-      const VY = null === (bY = vY.querySelector(":scope > .AuraBarWrapper")) || void 0 === bY ? void 0 : bY.getBoundingClientRect(),
-        yY = parseFloat(null !== (lY = null === (HY = YY.defaultView) || void 0 === HY ? void 0 : HY.getComputedStyle(YY.documentElement).fontSize) && void 0 !== lY ? lY : "") || 16,
-        ZY = [...(0, pY.A)(vY), ...Array.from(vY.querySelectorAll(pY.h)), ...Array.from(vY.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((YY => YY.classList.contains("TouchInventoryKey") ? (0, BY.g)(YY) : YY.getBoundingClientRect())).filter((YY => null !== YY && YY.right > YY.left && YY.bottom > YY.top)),
-        fY = VY && VY.height > 0 ? null : function(YY) {
+    function bO(OO) {
+      var yO, EO, kO, LO;
+      const zO = OO.querySelector(".BottomMiddleElements"),
+        nO = null === zO || void 0 === zO || null === (yO = zO.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === yO ? void 0 : yO.getBoundingClientRect();
+      if (!zO || !nO || 0 === nO.width || zO.classList.contains("TouchInventoryOpen")) return;
+      const BO = null === (EO = zO.querySelector(":scope > .AuraBarWrapper")) || void 0 === EO ? void 0 : EO.getBoundingClientRect(),
+        HO = parseFloat(null !== (kO = null === (LO = OO.defaultView) || void 0 === LO ? void 0 : LO.getComputedStyle(OO.documentElement).fontSize) && void 0 !== kO ? kO : "") || 16,
+        hO = [...(0, QO.z)(zO), ...Array.from(zO.querySelectorAll(QO.i)), ...Array.from(zO.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((OO => OO.classList.contains("TouchInventoryKey") ? (0, dO.i)(OO) : OO.getBoundingClientRect())).filter((OO => null !== OO && OO.right > OO.left && OO.bottom > OO.top)),
+        VO = BO && BO.height > 0 ? null : function(OO) {
           let {
-            slotsLeft: QY,
-            slotsRight: bY,
-            slotsTop: lY,
-            reach: HY,
-            minRoom: vY,
-            boxes: qY
-          } = YY, BY = bY + CY;
-          for (const yY of qY) yY.left < bY && yY.right > QY && yY.top < lY && yY.bottom > lY - HY && (BY = Math.min(BY, yY.left));
-          const VY = Math.floor(BY - CY - QY);
-          return VY >= vY ? VY : null
+            slotsLeft: yO,
+            slotsRight: EO,
+            slotsTop: kO,
+            reach: LO,
+            minRoom: zO,
+            boxes: nO
+          } = OO, dO = EO + tO;
+          for (const HO of nO) HO.left < EO && HO.right > yO && HO.top < kO && HO.bottom > kO - LO && (dO = Math.min(dO, HO.left));
+          const BO = Math.floor(dO - tO - yO);
+          return BO >= zO ? BO : null
         }({
-          slotsLeft: qY.left,
-          slotsRight: qY.right,
-          slotsTop: qY.top,
-          reach: FY * yY,
-          minRoom: oY * yY,
-          boxes: ZY
+          slotsLeft: nO.left,
+          slotsRight: nO.right,
+          slotsTop: nO.top,
+          reach: wO * HO,
+          minRoom: gO * HO,
+          boxes: hO
         }),
-        xY = null === fY ? "" : `${fY}px`;
-      vY.style.getPropertyValue("--selected-name-room") !== xY && (0, pY.M)(vY, "NameOverSlots", "--selected-name-room", fY)
+        bO = null === VO ? "" : `${VO}px`;
+      zO.style.getPropertyValue("--selected-name-room") !== bO && (0, QO.N)(zO, "NameOverSlots", "--selected-name-room", VO)
     }
-    var KY = bY(12138);
+    var DO = EO(11886);
 
-    function eY(YY) {
-      var QY, bY, lY, HY;
-      let vY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QY => (0, pY.E)({
-        ...YY,
-        ...QY
+    function UO(OO) {
+      var yO, EO, kO, LO;
+      let zO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yO => (0, QO.F)({
+        ...OO,
+        ...yO
       });
-      if (YY.shopMoved) return {
+      if (OO.shopMoved) return {
         overSlots: !0,
-        shift: (0, pY.N)({
-          start: YY.slotsLeft,
-          end: YY.slotsRight,
-          width: YY.width,
-          zoneRight: YY.zoneRight
+        shift: (0, QO.O)({
+          start: OO.slotsLeft,
+          end: OO.slotsRight,
+          width: OO.width,
+          zoneRight: OO.zoneRight
         }),
         rise: null
       };
-      const qY = null !== (QY = YY.endLift) && void 0 !== QY ? QY : 0,
-        BY = Math.min(null !== (bY = YY.roomWidth) && void 0 !== bY ? bY : YY.width, YY.width),
-        VY = Math.min(null !== (lY = YY.roomHeight) && void 0 !== lY ? lY : YY.height, YY.height),
-        yY = qY > 0 || BY !== YY.width || VY !== YY.height,
-        ZY = {
-          left: YY.endRight - BY,
-          right: YY.endRight,
-          height: VY,
-          besideBottom: YY.endBottom,
-          judge: yY
+      const nO = null !== (yO = OO.endLift) && void 0 !== yO ? yO : 0,
+        dO = Math.min(null !== (EO = OO.roomWidth) && void 0 !== EO ? EO : OO.width, OO.width),
+        BO = Math.min(null !== (kO = OO.roomHeight) && void 0 !== kO ? kO : OO.height, OO.height),
+        HO = nO > 0 || dO !== OO.width || BO !== OO.height,
+        hO = {
+          left: OO.endRight - dO,
+          right: OO.endRight,
+          height: BO,
+          besideBottom: OO.endBottom,
+          judge: HO
         },
-        fY = function(YY, QY, bY, lY) {
-          const HY = pY.d;
-          return AY(YY, QY, bY, lY, YY.touchKeys, HY, (YY => ({
-            left: QY.left - HY,
-            top: YY - QY.height - HY,
-            right: QY.right + HY,
-            bottom: YY + HY
+        VO = function(OO, yO, EO, kO) {
+          const LO = QO.d;
+          return cO(OO, yO, EO, kO, OO.touchKeys, LO, (OO => ({
+            left: yO.left - LO,
+            top: OO - yO.height - LO,
+            right: yO.right + LO,
+            bottom: OO + LO
           })))
-        }(YY, ZY, vY(ZY), vY);
-      if (!yY) return {
+        }(OO, hO, zO(hO), zO);
+      if (!HO) return {
         overSlots: !1,
         shift: 0,
-        rise: DY(YY, GY(YY, ZY, fY, vY))
+        rise: RO(OO, KO(OO, hO, VO, zO))
       };
-      const CY = YY.endBottom - qY,
-        oY = null === fY ? CY : Math.min(CY, YY.rowTop - fY),
-        FY = {
-          left: YY.endRight - YY.width,
-          right: YY.endRight,
-          height: YY.height,
-          besideBottom: oY
+      const tO = OO.endBottom - nO,
+        gO = null === VO ? tO : Math.min(tO, OO.rowTop - VO),
+        wO = {
+          left: OO.endRight - OO.width,
+          right: OO.endRight,
+          height: OO.height,
+          besideBottom: gO
         },
-        xY = oY === CY ? vY(FY) : null !== (HY = vY(FY)) && void 0 !== HY ? HY : Math.ceil(YY.rowTop - oY);
+        bO = gO === tO ? zO(wO) : null !== (LO = zO(wO)) && void 0 !== LO ? LO : Math.ceil(OO.rowTop - gO);
       return {
         overSlots: !1,
         shift: 0,
-        rise: DY(YY, GY(YY, FY, xY, vY))
+        rise: RO(OO, KO(OO, wO, bO, zO))
       }
     }
 
-    function DY(YY, QY) {
-      return null === QY ? null : Math.min(QY, Math.max(0, Math.floor(YY.rowTop - YY.height)))
+    function RO(OO, yO) {
+      return null === yO ? null : Math.min(yO, Math.max(0, Math.floor(OO.rowTop - OO.height)))
     }
 
-    function GY(YY, QY, bY, lY) {
-      var HY;
-      const vY = QY.right - Math.max(YY.width, LY);
-      return AY(YY, QY, bY, lY, null !== (HY = YY.keyFaces) && void 0 !== HY ? HY : [], pY.g, (bY => ({
-        left: vY,
-        top: bY - Math.max(YY.height, LY),
-        right: QY.right,
-        bottom: bY
+    function KO(OO, yO, EO, kO) {
+      var LO;
+      const zO = yO.right - Math.max(OO.width, FO);
+      return cO(OO, yO, EO, kO, null !== (LO = OO.keyFaces) && void 0 !== LO ? LO : [], QO.f, (EO => ({
+        left: zO,
+        top: EO - Math.max(OO.height, FO),
+        right: yO.right,
+        bottom: EO
       })))
     }
 
-    function AY(YY, QY, bY, lY, HY, vY, qY) {
-      return (0, pY.I)(bY, HY, (bY => qY(null === bY ? QY.besideBottom : YY.rowTop - bY)), (bY => {
-        var HY;
-        const qY = bY - vY;
-        return null !== (HY = lY({
-          ...QY,
-          besideBottom: qY,
+    function cO(OO, yO, EO, kO, LO, zO, nO) {
+      return (0, QO.H)(EO, LO, (EO => nO(null === EO ? yO.besideBottom : OO.rowTop - EO)), (EO => {
+        var LO;
+        const nO = EO - zO;
+        return null !== (LO = kO({
+          ...yO,
+          besideBottom: nO,
           judge: !0
-        })) && void 0 !== HY ? HY : Math.ceil(YY.rowTop - qY)
+        })) && void 0 !== LO ? LO : Math.ceil(OO.rowTop - nO)
       }))
     }
-    const LY = 36,
-      mY = 6,
-      PY = new WeakMap,
-      rY = new WeakMap;
+    const FO = 36,
+      fO = 6,
+      GO = new WeakMap,
+      ZO = new WeakMap;
 
-    function jY(YY) {
+    function vO(OO) {
       let {
-        inGame: QY = !0
+        inGame: yO = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      cY(YY) && cY(YY), (0, fY.f)(YY), (0, KY.d)(YY), QY && (0, ZY.h)(YY), (0, pY.x)(YY), xY(YY)
+      JO(OO) && JO(OO), (0, VO.e)(OO), (0, DO.d)(OO), yO && (0, hO.i)(OO), (0, QO.v)(OO), bO(OO)
     }
 
-    function cY(YY) {
-      var QY, bY, lY;
-      const HY = YY.documentElement.classList,
-        vY = (0, ZY.i)(YY.documentElement, "shop");
-      if (!(0, pY.t)(HY) || vY && (null === (QY = YY.defaultView) || void 0 === QY || null === (bY = QY.matchMedia) || void 0 === bY || !bY.call(QY, yY.b).matches)) return !1;
-      const qY = YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        BY = null === qY || void 0 === qY ? void 0 : qY.parentElement,
-        VY = null === qY || void 0 === qY ? void 0 : qY.closest(".BottomMiddleElements"),
-        fY = null === VY || void 0 === VY ? void 0 : VY.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!qY || !BY || !VY || !fY || VY.classList.contains("TouchInventoryOpen")) return !1;
-      const CY = qY.getBoundingClientRect(),
-        oY = function(YY) {
-          const QY = YY.querySelector(".BagKey"),
-            bY = QY.offsetHeight;
-          if (0 === bY) return null;
-          const lY = YY.getBoundingClientRect(),
-            HY = Math.max(0, QY.getBoundingClientRect().height - bY);
+    function JO(OO) {
+      var yO, EO, kO;
+      const LO = OO.documentElement.classList,
+        zO = (0, hO.j)(OO.documentElement, "shop");
+      if (!(0, QO.t)(LO) || zO && (null === (yO = OO.defaultView) || void 0 === yO || null === (EO = yO.matchMedia) || void 0 === EO || !EO.call(yO, HO.b).matches)) return !1;
+      const nO = OO.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        dO = null === nO || void 0 === nO ? void 0 : nO.parentElement,
+        BO = null === nO || void 0 === nO ? void 0 : nO.closest(".BottomMiddleElements"),
+        VO = null === BO || void 0 === BO ? void 0 : BO.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!nO || !dO || !BO || !VO || BO.classList.contains("TouchInventoryOpen")) return !1;
+      const tO = nO.getBoundingClientRect(),
+        gO = function(OO) {
+          const yO = OO.querySelector(".BagKey"),
+            EO = yO.offsetHeight;
+          if (0 === EO) return null;
+          const kO = OO.getBoundingClientRect(),
+            LO = Math.max(0, yO.getBoundingClientRect().height - EO);
           return {
-            right: lY.right,
-            bottom: lY.bottom - bY - mY,
-            lift: HY
+            right: kO.right,
+            bottom: kO.bottom - EO - fO,
+            lift: LO
           }
-        }(BY);
-      if (0 === CY.width || null === oY) return !1;
-      const FY = fY.getBoundingClientRect(),
-        xY = BY.getBoundingClientRect().top,
-        KY = PY.get(VY),
-        DY = (0, pY.A)(VY),
-        GY = eY({
-          slotsLeft: FY.left,
-          slotsRight: FY.right,
-          width: CY.width,
-          height: CY.height,
-          roomWidth: qY.offsetWidth || CY.width,
-          roomHeight: qY.offsetHeight || CY.height,
-          zoneRight: (0, pY.o)(YY),
-          rowTop: xY,
+        }(dO);
+      if (0 === tO.width || null === gO) return !1;
+      const wO = VO.getBoundingClientRect(),
+        bO = dO.getBoundingClientRect().top,
+        DO = GO.get(BO),
+        RO = (0, QO.z)(BO),
+        KO = UO({
+          slotsLeft: wO.left,
+          slotsRight: wO.right,
+          width: tO.width,
+          height: tO.height,
+          roomWidth: nO.offsetWidth || tO.width,
+          roomHeight: nO.offsetHeight || tO.height,
+          zoneRight: (0, QO.p)(OO),
+          rowTop: bO,
           obstacles: [],
-          endRight: oY.right,
-          endBottom: oY.bottom,
-          endLift: oY.lift,
-          touchKeys: dY(YY),
-          keyFaces: hY(YY),
-          shopMoved: vY
-        }, (YY => {
-          var QY, bY;
-          return (0, pY.q)(rY, VY, {
-            ...YY,
-            rowTop: xY,
-            obstacles: DY
-          }, `end ${Math.round(oY.bottom-YY.besideBottom)}:${Math.round(YY.right-YY.left)}x${Math.round(YY.height)}`, !(null !== (QY = YY.judge) && void 0 !== QY && QY) && !(null !== (bY = null === KY || void 0 === KY ? void 0 : KY.overSlots) && void 0 !== bY && bY))
+          endRight: gO.right,
+          endBottom: gO.bottom,
+          endLift: gO.lift,
+          touchKeys: jO(OO),
+          keyFaces: pO(OO),
+          shopMoved: zO
+        }, (OO => {
+          var yO, EO;
+          return (0, QO.r)(ZO, BO, {
+            ...OO,
+            rowTop: bO,
+            obstacles: RO
+          }, `end ${Math.round(gO.bottom-OO.besideBottom)}:${Math.round(OO.right-OO.left)}x${Math.round(OO.height)}`, !(null !== (yO = OO.judge) && void 0 !== yO && yO) && !(null !== (EO = null === DO || void 0 === DO ? void 0 : DO.overSlots) && void 0 !== EO && EO))
         }));
-      PY.set(VY, GY), (null === KY || void 0 === KY ? void 0 : KY.overSlots) !== GY.overSlots && VY.classList.toggle("ShopOverSlots", GY.overSlots);
-      return (0, pY.J)(VY, KY, GY, {
+      GO.set(BO, KO), (null === DO || void 0 === DO ? void 0 : DO.overSlots) !== KO.overSlots && BO.classList.toggle("ShopOverSlots", KO.overSlots);
+      return (0, QO.J)(BO, DO, KO, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (lY = null === KY || void 0 === KY ? void 0 : KY.overSlots) && void 0 !== lY && lY) !== GY.overSlots
+      }) || (null !== (kO = null === DO || void 0 === DO ? void 0 : DO.overSlots) && void 0 !== kO && kO) !== KO.overSlots
     }
 
-    function hY(YY) {
-      return Array.from(YY.querySelectorAll(wY)).flatMap((YY => {
-        const QY = YY.firstElementChild ? (0, BY.c)(YY) : null;
-        return QY && QY.right > QY.left && QY.bottom > QY.top ? [QY] : []
+    function pO(OO) {
+      return Array.from(OO.querySelectorAll(mO)).flatMap((OO => {
+        const yO = OO.firstElementChild ? (0, dO.e)(OO) : null;
+        return yO && yO.right > yO.left && yO.bottom > yO.top ? [yO] : []
       }))
     }
-    const wY = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+    const mO = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
 
-    function dY(YY) {
-      return Array.from(YY.querySelectorAll(wY)).flatMap((YY => {
-        const QY = YY.getBoundingClientRect();
-        return QY.width > 0 && QY.height > 0 ? [(0, vY.j)(QY)] : []
+    function jO(OO) {
+      return Array.from(OO.querySelectorAll(mO)).flatMap((OO => {
+        const yO = OO.getBoundingClientRect();
+        return yO.width > 0 && yO.height > 0 ? [(0, zO.m)(yO)] : []
       }))
     }
 
-    function gY(YY, QY, bY) {
-      (0, lY.useLayoutEffect)((() => {
-        var QY;
-        const lY = null === (QY = YY.current) || void 0 === QY ? void 0 : QY.closest(".BottomMiddleElements");
-        if (!lY || bY) return;
-        const vY = new ResizeObserver((() => {
-          oY(!1)
+    function sO(OO, yO, EO) {
+      (0, kO.useLayoutEffect)((() => {
+        var yO;
+        const kO = null === (yO = OO.current) || void 0 === yO ? void 0 : yO.closest(".BottomMiddleElements");
+        if (!kO || EO) return;
+        const zO = new ResizeObserver((() => {
+          gO(!1)
         }));
-        let BY = "";
-        const yY = new MutationObserver((YY => {
-            const QY = (0, KY.e)(YY[0].target);
-            QY !== BY && (BY = QY, oY(!1))
+        let dO = "";
+        const HO = new MutationObserver((OO => {
+            const yO = (0, DO.e)(OO[0].target);
+            yO !== dO && (dO = yO, gO(!1))
           })),
-          ZY = () => {
-            vY.disconnect(), yY.disconnect();
-            const YY = document.querySelector(".JoystickZone"),
-              QY = null === YY || void 0 === YY ? void 0 : YY.querySelector(".Joystick");
-            QY && (BY = (0, KY.e)(QY), yY.observe(QY, {
+          hO = () => {
+            zO.disconnect(), HO.disconnect();
+            const OO = document.querySelector(".JoystickZone"),
+              yO = null === OO || void 0 === OO ? void 0 : OO.querySelector(".Joystick");
+            yO && (dO = (0, DO.e)(yO), HO.observe(yO, {
               attributes: !0,
               attributeFilter: ["class", "style"]
             }));
-            for (const bY of [YY, document.querySelector(".BottomRightElements"), lY, lY.querySelector(".HotBarGameItemsContainer"), ...(0, pY.A)(lY), ...lY.querySelectorAll(pY.h)]) bY && vY.observe(bY)
+            for (const EO of [OO, document.querySelector(".BottomRightElements"), kO, kO.querySelector(".HotBarGameItemsContainer"), ...(0, QO.z)(kO), ...kO.querySelectorAll(QO.i)]) EO && zO.observe(EO)
           };
-        let fY = null,
-          CY = !1;
-        const oY = YY => {
-            CY ||= YY, fY ??= requestAnimationFrame((() => {
-              fY = null, CY && (CY = !1, ZY()), jY(document)
+        let VO = null,
+          tO = !1;
+        const gO = OO => {
+            tO ||= OO, VO ??= requestAnimationFrame((() => {
+              VO = null, tO && (tO = !1, hO()), vO(document)
             }))
           },
-          FY = new MutationObserver((() => {
-            oY(!0)
+          wO = new MutationObserver((() => {
+            gO(!0)
           }));
-        FY.observe(lY, {
+        wO.observe(kO, {
           childList: !0
         });
-        for (const YY of (0, pY.B)(lY)) FY.observe(YY, {
+        for (const OO of (0, QO.B)(kO)) wO.observe(OO, {
           childList: !0,
           subtree: !0
         });
-        jY(document), ZY();
-        const xY = () => {
-            oY(!0)
+        vO(document), hO();
+        const bO = () => {
+            gO(!0)
           },
-          eY = [(0, HY.p)(qY.f, xY), (0, HY.p)(VY.c, xY)],
-          DY = new MutationObserver((() => {
-            oY(!1)
+          UO = [(0, LO.n)(nO.c, bO), (0, LO.n)(BO.e, bO)],
+          RO = new MutationObserver((() => {
+            gO(!1)
           }));
-        return YY.current && DY.observe(YY.current, {
+        return OO.current && RO.observe(OO.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          DY.disconnect(), null !== fY && cancelAnimationFrame(fY), vY.disconnect(), yY.disconnect(), FY.disconnect();
-          for (const YY of eY) YY()
+          RO.disconnect(), null !== VO && cancelAnimationFrame(VO), zO.disconnect(), HO.disconnect(), wO.disconnect();
+          for (const OO of UO) OO()
         }
-      }), [YY, QY, bY])
+      }), [OO, yO, EO])
     }
   },
-  12138: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => xY,
-      e: () => FY
+  11886: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => bO,
+      e: () => wO
     });
-    var lY = bY(12088),
-      HY = bY(12109),
-      vY = bY(12125),
-      qY = bY(12106),
-      BY = bY(6583);
-    const VY = 36;
+    var kO = EO(11854),
+      LO = EO(11872),
+      zO = EO(11881),
+      nO = EO(11866),
+      dO = EO(6398);
+    const BO = 36;
 
-    function yY(YY, QY, bY, vY) {
-      var qY, BY;
-      let VY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : HY.d;
-      if (!QY) return {
+    function HO(OO, yO, EO, zO) {
+      var nO, dO;
+      let BO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : LO.d;
+      if (!yO) return {
         x: 0,
         y: 0
       };
-      const yY = {
-        left: QY.left - VY,
-        top: QY.top - VY,
-        right: QY.right + VY,
-        bottom: QY.bottom + VY
+      const HO = {
+        left: yO.left - BO,
+        top: yO.top - BO,
+        right: yO.right + BO,
+        bottom: yO.bottom + BO
       };
-      if (!(0, lY.o)(YY, yY, 0)) return {
+      if (!(0, kO.t)(OO, HO, 0)) return {
         x: 0,
         y: 0
       };
-      const pY = [{
+      const QO = [{
           x: 0,
-          y: yY.top - YY.bottom
+          y: HO.top - OO.bottom
         }, {
           x: 0,
-          y: yY.bottom - YY.top
+          y: HO.bottom - OO.top
         }, {
-          x: yY.left - YY.right,
+          x: HO.left - OO.right,
           y: 0
         }, {
-          x: yY.right - YY.left,
+          x: HO.right - OO.left,
           y: 0
-        }].sort(((YY, QY) => Math.abs(YY.x) + Math.abs(YY.y) - (Math.abs(QY.x) + Math.abs(QY.y)))),
-        ZY = QY => ({
-          left: YY.left + QY.x,
-          top: YY.top + QY.y,
-          right: YY.right + QY.x,
-          bottom: YY.bottom + QY.y
+        }].sort(((OO, yO) => Math.abs(OO.x) + Math.abs(OO.y) - (Math.abs(yO.x) + Math.abs(yO.y)))),
+        hO = yO => ({
+          left: OO.left + yO.x,
+          top: OO.top + yO.y,
+          right: OO.right + yO.x,
+          bottom: OO.bottom + yO.y
         }),
-        fY = YY => {
-          const QY = ZY(YY);
-          return QY.left >= bY.left && QY.top >= bY.top && QY.right <= bY.right && QY.bottom <= bY.bottom
+        VO = OO => {
+          const yO = hO(OO);
+          return yO.left >= EO.left && yO.top >= EO.top && yO.right <= EO.right && yO.bottom <= EO.bottom
         },
-        CY = null !== (qY = null !== (BY = pY.find((YY => fY(YY) && (YY => !vY.some((QY => (0, lY.o)(ZY(YY), QY, 0))))(YY)))) && void 0 !== BY ? BY : pY.find(fY)) && void 0 !== qY ? qY : pY[0];
+        tO = null !== (nO = null !== (dO = QO.find((OO => VO(OO) && (OO => !zO.some((yO => (0, kO.t)(hO(OO), yO, 0))))(OO)))) && void 0 !== dO ? dO : QO.find(VO)) && void 0 !== nO ? nO : QO[0];
       return {
-        x: Math.round(CY.x),
-        y: Math.round(CY.y)
+        x: Math.round(tO.x),
+        y: Math.round(tO.y)
       }
     }
 
-    function pY(YY, QY, bY, vY) {
-      let qY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : HY.d;
-      if (!QY || !(0, lY.o)(YY, {
-          left: QY.left - qY,
-          top: QY.top - qY,
-          right: QY.right + qY,
-          bottom: QY.bottom + qY
+    function QO(OO, yO, EO, zO) {
+      let nO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : LO.d;
+      if (!yO || !(0, kO.t)(OO, {
+          left: yO.left - nO,
+          top: yO.top - nO,
+          right: yO.right + nO,
+          bottom: yO.bottom + nO
         }, 0)) return {
         x: 0,
         y: 0
       };
-      const BY = (0, HY.I)(Math.floor(QY.top - qY - YY.bottom), vY, (QY => ({
-        left: YY.left,
-        top: YY.top + QY,
-        right: YY.right,
-        bottom: YY.bottom + QY
-      })), (QY => Math.floor(QY - qY - YY.bottom)));
-      return YY.top + BY >= bY.top ? {
+      const dO = (0, LO.H)(Math.floor(yO.top - nO - OO.bottom), zO, (yO => ({
+        left: OO.left,
+        top: OO.top + yO,
+        right: OO.right,
+        bottom: OO.bottom + yO
+      })), (yO => Math.floor(yO - nO - OO.bottom)));
+      return OO.top + dO >= EO.top ? {
         x: 0,
-        y: BY
+        y: dO
       } : {
         x: 0,
         y: 0
       }
     }
-    const ZY = new WeakMap,
-      fY = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const hO = new WeakMap,
+      VO = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function CY(YY, QY) {
-      var bY;
-      const lY = `${QY.x},${QY.y}`;
-      if ((null !== (bY = ZY.get(YY)) && void 0 !== bY ? bY : "0,0") !== lY) {
-        ZY.set(YY, lY);
-        for (const [bY, HY] of [
-            [fY[0], 0 === QY.x ? "" : `${QY.x}px`],
-            [fY[1], 0 === QY.y ? "" : `${QY.y}px`],
-            [fY[2], "0,0" === lY ? "" : "1"]
-          ]) "" === HY ? YY.style.removeProperty(bY) : YY.style.setProperty(bY, HY)
+    function tO(OO, yO) {
+      var EO;
+      const kO = `${yO.x},${yO.y}`;
+      if ((null !== (EO = hO.get(OO)) && void 0 !== EO ? EO : "0,0") !== kO) {
+        hO.set(OO, kO);
+        for (const [EO, LO] of [
+            [VO[0], 0 === yO.x ? "" : `${yO.x}px`],
+            [VO[1], 0 === yO.y ? "" : `${yO.y}px`],
+            [VO[2], "0,0" === kO ? "" : "1"]
+          ]) "" === LO ? OO.style.removeProperty(EO) : OO.style.setProperty(EO, LO)
       }
     }
-    const oY = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+    const gO = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
 
-    function FY(YY) {
+    function wO(OO) {
       const {
-        classList: QY,
-        style: bY
-      } = YY, lY = QY.contains("Resting") || QY.contains("AutorunHome");
-      return [QY.contains("Resting"), lY, bY.display, bY.width, lY ? bY.transform : "" !== bY.transform].join("|")
+        classList: yO,
+        style: EO
+      } = OO, kO = yO.contains("Resting") || yO.contains("AutorunHome");
+      return [yO.contains("Resting"), kO, EO.display, EO.width, kO ? EO.transform : "" !== EO.transform].join("|")
     }
 
-    function xY(YY) {
-      var QY;
-      const bY = YY.documentElement.classList,
-        lY = YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        ZY = null === lY || void 0 === lY ? void 0 : lY.closest(".BottomMiddleElements"),
-        fY = null !== ZY && void 0 !== ZY ? ZY : YY.querySelector(".BottomMiddleElements"),
-        FY = YY.defaultView,
-        xY = (0, vY.i)(YY.documentElement, "shop"),
-        KY = (0, HY.t)(bY) && !xY;
-      if (!lY || !ZY || !FY || !bY.contains("TouchHotbar") || xY || !KY && (!bY.contains("TouchHotbarKeysAbove") || !0 !== (null === (QY = FY.matchMedia) || void 0 === QY ? void 0 : QY.call(FY, qY.c).matches)) || "hidden" === getComputedStyle(lY).visibility) return void(fY && CY(fY, {
+    function bO(OO) {
+      var yO;
+      const EO = OO.documentElement.classList,
+        kO = OO.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        hO = null === kO || void 0 === kO ? void 0 : kO.closest(".BottomMiddleElements"),
+        VO = null !== hO && void 0 !== hO ? hO : OO.querySelector(".BottomMiddleElements"),
+        wO = OO.defaultView,
+        bO = (0, zO.j)(OO.documentElement, "shop"),
+        DO = (0, LO.t)(EO) && !bO;
+      if (!kO || !hO || !wO || !EO.contains("TouchHotbar") || bO || !DO && (!EO.contains("TouchHotbarKeysAbove") || !0 !== (null === (yO = wO.matchMedia) || void 0 === yO ? void 0 : yO.call(wO, nO.c).matches)) || "hidden" === getComputedStyle(kO).visibility) return void(VO && tO(VO, {
         x: 0,
         y: 0
       }));
-      if (lY.closest(".InventoryOpen") || YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const eY = function(YY, QY) {
-        const bY = YY.querySelector(".JoystickZone .Joystick"),
-          lY = null === bY || void 0 === bY ? void 0 : bY.closest(".JoystickZone");
-        if (!bY || !lY) return null;
-        const HY = bY.classList.contains("Resting"),
-          vY = HY && YY.documentElement.classList.contains(BY.c),
-          qY = function(YY) {
+      if (kO.closest(".InventoryOpen") || OO.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const UO = function(OO, yO) {
+        const EO = OO.querySelector(".JoystickZone .Joystick"),
+          kO = null === EO || void 0 === EO ? void 0 : EO.closest(".JoystickZone");
+        if (!EO || !kO) return null;
+        const LO = EO.classList.contains("Resting"),
+          zO = LO && OO.documentElement.classList.contains(dO.b),
+          nO = function(OO) {
             let {
-              resting: QY,
-              shown: bY,
-              placed: lY
-            } = YY;
-            return QY ? bY ? "drawn" : "none" : bY ? lY ? "hold" : "drawn" : "placeholder"
+              resting: yO,
+              shown: EO,
+              placed: kO
+            } = OO;
+            return yO ? EO ? "drawn" : "none" : EO ? kO ? "hold" : "drawn" : "placeholder"
           }({
-            resting: HY || bY.classList.contains("AutorunHome"),
-            shown: !vY && "none" !== QY.getComputedStyle(bY).display,
-            placed: "" !== bY.style.transform
+            resting: LO || EO.classList.contains("AutorunHome"),
+            shown: !zO && "none" !== yO.getComputedStyle(EO).display,
+            placed: "" !== EO.style.transform
           });
-        if ("hold" === qY || "none" === qY) return "hold" === qY ? "hold" : null;
-        const VY = lY.getBoundingClientRect();
-        if (0 === VY.width || 0 === VY.height) return null;
-        const yY = "drawn" === qY && (HY || bY.classList.contains("AutorunHome")) ? function(YY, QY) {
-          const bY = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(YY.style.transform),
-            lY = parseFloat(YY.style.width);
-          if (!bY || !(lY > 0)) return null;
-          const HY = QY.left + Number(bY[1]),
-            vY = QY.top + Number(bY[2]);
+        if ("hold" === nO || "none" === nO) return "hold" === nO ? "hold" : null;
+        const BO = kO.getBoundingClientRect();
+        if (0 === BO.width || 0 === BO.height) return null;
+        const HO = "drawn" === nO && (LO || EO.classList.contains("AutorunHome")) ? function(OO, yO) {
+          const EO = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(OO.style.transform),
+            kO = parseFloat(OO.style.width);
+          if (!EO || !(kO > 0)) return null;
+          const LO = yO.left + Number(EO[1]),
+            zO = yO.top + Number(EO[2]);
           return {
-            left: HY,
-            top: vY,
-            right: HY + lY,
-            bottom: vY + lY
+            left: LO,
+            top: zO,
+            right: LO + kO,
+            bottom: zO + kO
           }
-        }(bY, VY) : null;
-        if (yY) return yY;
-        if ("drawn" === qY) {
-          var pY;
-          const YY = (null !== (pY = bY.querySelector(".JoystickBase")) && void 0 !== pY ? pY : bY).getBoundingClientRect();
-          return YY.width > 0 ? {
-            left: YY.left,
-            top: YY.top,
-            right: YY.right,
-            bottom: YY.bottom
+        }(EO, BO) : null;
+        if (HO) return HO;
+        if ("drawn" === nO) {
+          var QO;
+          const OO = (null !== (QO = EO.querySelector(".JoystickBase")) && void 0 !== QO ? QO : EO).getBoundingClientRect();
+          return OO.width > 0 ? {
+            left: OO.left,
+            top: OO.top,
+            right: OO.right,
+            bottom: OO.bottom
           } : null
         }
-        const ZY = parseFloat(bY.style.width);
-        if (!(ZY > 0)) return null;
-        const fY = VY.left + .15 * QY.innerWidth,
-          CY = VY.top + .5 * QY.innerHeight;
+        const hO = parseFloat(EO.style.width);
+        if (!(hO > 0)) return null;
+        const VO = BO.left + .15 * yO.innerWidth,
+          tO = BO.top + .5 * yO.innerHeight;
         return {
-          left: fY,
-          top: CY,
-          right: fY + ZY,
-          bottom: CY + ZY
+          left: VO,
+          top: tO,
+          right: VO + hO,
+          bottom: tO + hO
         }
-      }(YY, FY);
-      if ("hold" === eY) return;
-      CY(ZY, {
+      }(OO, wO);
+      if ("hold" === UO) return;
+      tO(hO, {
         x: 0,
         y: 0
       });
-      const DY = (0, vY.c)(lY);
-      if (0 === DY.width) return;
-      const GY = {
-          left: Math.min(DY.left, DY.right - VY),
-          top: Math.min(DY.top, DY.bottom - VY),
-          right: DY.right,
-          bottom: DY.bottom
+      const RO = (0, zO.c)(kO);
+      if (0 === RO.width) return;
+      const KO = {
+          left: Math.min(RO.left, RO.right - BO),
+          top: Math.min(RO.top, RO.bottom - BO),
+          right: RO.right,
+          bottom: RO.bottom
         },
-        AY = YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        LY = AY && "hidden" !== getComputedStyle(AY).visibility ? (0, vY.c)(AY) : null,
-        mY = LY && LY.width > 0 && LY.height > 0 ? [{
-          left: LY.left,
-          top: Math.min(LY.top, LY.bottom - VY),
-          right: Math.max(LY.right, LY.left + VY),
-          bottom: LY.bottom
+        cO = OO.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        FO = cO && "hidden" !== getComputedStyle(cO).visibility ? (0, zO.c)(cO) : null,
+        fO = FO && FO.width > 0 && FO.height > 0 ? [{
+          left: FO.left,
+          top: Math.min(FO.top, FO.bottom - BO),
+          right: Math.max(FO.right, FO.left + BO),
+          bottom: FO.bottom
         }] : [],
-        PY = KY ? (0, HY.A)(ZY) : [],
-        rY = mY.concat(Array.from(YY.querySelectorAll(oY)).concat(PY).flatMap((YY => {
-          const QY = YY.getBoundingClientRect();
-          return QY.width > 0 && QY.height > 0 ? [{
-            left: QY.left,
-            top: QY.top,
-            right: QY.right,
-            bottom: QY.bottom
+        GO = DO ? (0, LO.z)(hO) : [],
+        ZO = fO.concat(Array.from(OO.querySelectorAll(gO)).concat(GO).flatMap((OO => {
+          const yO = OO.getBoundingClientRect();
+          return yO.width > 0 && yO.height > 0 ? [{
+            left: yO.left,
+            top: yO.top,
+            right: yO.right,
+            bottom: yO.bottom
           }] : []
         })));
-      CY(ZY, (KY ? pY : yY)(GY, eY, {
+      tO(hO, (DO ? QO : HO)(KO, UO, {
         left: 0,
         top: 0,
-        right: FY.innerWidth,
-        bottom: FY.innerHeight
-      }, rY))
+        right: wO.innerWidth,
+        bottom: wO.innerHeight
+      }, ZO))
     }
   },
-  12118: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => fY,
-      g: () => ZY,
-      j: () => FY
+  11874: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => VO,
+      i: () => hO,
+      j: () => wO
     });
-    var lY = bY(64),
-      HY = bY(18),
-      vY = bY(12088),
-      qY = bY(4293),
-      BY = bY(12100),
-      VY = bY(12097),
-      yY = bY(6046);
+    var kO = EO(58),
+      LO = EO(24),
+      zO = EO(11854),
+      nO = EO(4185),
+      dO = EO(11864),
+      BO = EO(11860),
+      HO = EO(5910);
 
-    function pY(YY) {
-      const QY = YY.getBoundingClientRect();
-      return QY.width > 0 && QY.height > 0 ? (0, vY.j)(QY) : null
+    function QO(OO) {
+      const yO = OO.getBoundingClientRect();
+      return yO.width > 0 && yO.height > 0 ? (0, zO.m)(yO) : null
     }
 
-    function ZY(YY) {
-      if (YY.classList.contains("TouchInventoryKey") && YY.classList.contains("Hidden")) return null;
-      const QY = YY.ownerDocument.documentElement.classList,
-        bY = YY.classList.contains("ShopKey") ? "HudHide-shop" : YY.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== bY && (QY.contains(bY) || QY.contains("HudHide-inventory")) ? null : pY(YY)
+    function hO(OO) {
+      if (OO.classList.contains("TouchInventoryKey") && OO.classList.contains("Hidden")) return null;
+      const yO = OO.ownerDocument.documentElement.classList,
+        EO = OO.classList.contains("ShopKey") ? "HudHide-shop" : OO.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== EO && (yO.contains(EO) || yO.contains("HudHide-inventory")) ? null : QO(OO)
     }
 
-    function fY(YY) {
-      const QY = pY(YY),
-        bY = YY.firstElementChild;
-      if (null === QY) return null;
+    function VO(OO) {
+      const yO = QO(OO),
+        EO = OO.firstElementChild;
+      if (null === yO) return null;
       const {
-        x: lY,
-        y: HY
-      } = (0, vY.e)(QY), qY = bY.offsetWidth / 2, BY = bY.offsetHeight / 2;
+        x: kO,
+        y: LO
+      } = (0, zO.e)(yO), nO = EO.offsetWidth / 2, dO = EO.offsetHeight / 2;
       return {
-        left: lY - qY,
-        top: HY - BY,
-        right: lY + qY,
-        bottom: HY + BY
+        left: kO - nO,
+        top: LO - dO,
+        right: kO + nO,
+        bottom: LO + dO
       }
     }
-    const CY = `.TouchInventoryKey, .TouchSprintKey, ${qY.b}`;
+    const tO = `.TouchInventoryKey, .TouchSprintKey, ${nO.b}`;
 
-    function oY(YY, QY) {
-      const bY = QY.map((QY => {
-        const bY = YY.ownerDocument.createElement("div");
-        return bY.className = `TouchSlotProbe TouchSlot${QY}`, {
-          slot: QY,
-          probe: bY
+    function gO(OO, yO) {
+      const EO = yO.map((yO => {
+        const EO = OO.ownerDocument.createElement("div");
+        return EO.className = `TouchSlotProbe TouchSlot${yO}`, {
+          slot: yO,
+          probe: EO
         }
       }));
-      YY.append(...bY.map((YY => {
+      OO.append(...EO.map((OO => {
         let {
-          probe: QY
-        } = YY;
-        return QY
+          probe: yO
+        } = OO;
+        return yO
       })));
       try {
-        const lY = bY.map((YY => {
+        const kO = EO.map((OO => {
           let {
-            slot: QY,
-            probe: bY
-          } = YY;
+            slot: yO,
+            probe: EO
+          } = OO;
           return {
-            slot: QY,
-            face: pY(bY)
+            slot: yO,
+            face: QO(EO)
           }
         }));
-        if (lY.every((YY => {
+        if (kO.every((OO => {
             let {
-              face: QY
-            } = YY;
-            return null === QY
+              face: yO
+            } = OO;
+            return null === yO
           }))) return null;
-        const HY = [...YY.querySelectorAll(":scope > .TouchKeyHit")].filter((YY => YY.classList.contains("BoostKey") || !QY.some((QY => YY.classList.contains(`TouchSlot${QY}`))))).map(fY),
-          qY = [...YY.ownerDocument.querySelectorAll(CY)].map(ZY);
-        return function(YY, QY) {
-          const bY = [...QY],
-            lY = [],
-            HY = [];
+        const LO = [...OO.querySelectorAll(":scope > .TouchKeyHit")].filter((OO => OO.classList.contains("BoostKey") || !yO.some((yO => OO.classList.contains(`TouchSlot${yO}`))))).map(VO),
+          nO = [...OO.ownerDocument.querySelectorAll(tO)].map(hO);
+        return function(OO, yO) {
+          const EO = [...yO],
+            kO = [],
+            LO = [];
           for (const {
-              face: BY,
-              slot: yY
+              face: dO,
+              slot: HO
             }
-            of YY) null !== BY && (bY.some((YY => (0, vY.o)(BY, YY, VY.e))) ? HY.push(yY) : (lY.push(yY), bY.push(BY)));
-          const qY = [...lY, ...HY];
-          return YY.map((YY => {
+            of OO) null !== dO && (EO.some((OO => (0, zO.t)(dO, OO, BO.b))) ? LO.push(HO) : (kO.push(HO), EO.push(dO)));
+          const nO = [...kO, ...LO];
+          return OO.map((OO => {
             let {
-              slot: QY,
-              face: bY
-            } = YY;
-            return null === bY ? QY : qY.shift()
+              slot: yO,
+              face: EO
+            } = OO;
+            return null === EO ? yO : nO.shift()
           }))
-        }(lY, [...HY, ...qY].filter((YY => null !== YY)))
+        }(kO, [...LO, ...nO].filter((OO => null !== OO)))
       } finally {
         for (const {
-            probe: YY
+            probe: OO
           }
-          of bY) YY.remove()
+          of EO) OO.remove()
       }
     }
 
-    function FY(YY, QY) {
-      const [bY, vY] = (0, lY.useState)((() => (0, BY.i)(YY)));
-      return (0, lY.useLayoutEffect)((() => {
-        var bY;
-        const lY = QY.current;
-        if (!lY) return;
-        const VY = (0, BY.i)(YY),
-          pY = () => {
-            const YY = oY(lY, VY);
-            vY((QY => {
-              const bY = null !== YY && void 0 !== YY ? YY : QY.length === VY.length ? QY : VY;
-              return bY.join() === QY.join() ? QY : bY
+    function wO(OO, yO) {
+      const [EO, zO] = (0, kO.useState)((() => (0, dO.l)(OO)));
+      return (0, kO.useLayoutEffect)((() => {
+        var EO;
+        const kO = yO.current;
+        if (!kO) return;
+        const BO = (0, dO.l)(OO),
+          QO = () => {
+            const OO = gO(kO, BO);
+            zO((yO => {
+              const EO = null !== OO && void 0 !== OO ? OO : yO.length === BO.length ? yO : BO;
+              return EO.join() === yO.join() ? yO : EO
             }))
           };
-        pY(), window.addEventListener("resize", pY);
-        const ZY = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(pY);
-        null === ZY || void 0 === ZY || ZY.observe(null !== (bY = lY.closest(".BottomRightElements")) && void 0 !== bY ? bY : lY);
-        const fY = [(0, HY.p)(qY.f, pY), (0, HY.p)(yY.c, pY), (0, HY.p)(qY.x, pY)];
+        QO(), window.addEventListener("resize", QO);
+        const hO = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(QO);
+        null === hO || void 0 === hO || hO.observe(null !== (EO = kO.closest(".BottomRightElements")) && void 0 !== EO ? EO : kO);
+        const VO = [(0, LO.n)(nO.c, QO), (0, LO.n)(HO.e, QO), (0, LO.n)(nO.p, QO)];
         return () => {
-          window.removeEventListener("resize", pY), null === ZY || void 0 === ZY || ZY.disconnect();
-          for (const YY of fY) YY()
+          window.removeEventListener("resize", QO), null === hO || void 0 === hO || hO.disconnect();
+          for (const OO of VO) OO()
         }
-      }), [YY, QY]), bY.length === (0, BY.i)(YY).length ? bY : (0, BY.i)(YY)
+      }), [OO, yO]), EO.length === (0, dO.l)(OO).length ? EO : (0, dO.l)(OO)
     }
   },
-  12088: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => fY,
-      B: () => yY,
-      E: () => oY,
-      F: () => vY,
-      e: () => HY,
-      g: () => BY,
-      j: () => lY,
-      m: () => FY,
-      o: () => CY,
-      r: () => pY,
-      s: () => qY,
-      t: () => xY,
-      v: () => ZY,
-      w: () => VY
+  11854: (OO, yO, EO) => {
+    EO.d(yO, {
+      A: () => nO,
+      D: () => bO,
+      F: () => hO,
+      J: () => BO,
+      M: () => VO,
+      P: () => HO,
+      Q: () => gO,
+      T: () => zO,
+      e: () => LO,
+      i: () => dO,
+      m: () => kO,
+      p: () => wO,
+      t: () => tO,
+      w: () => QO
     });
-    const lY = YY => ({
-      left: YY.left,
-      top: YY.top,
-      right: YY.right,
-      bottom: YY.bottom
+    const kO = OO => ({
+      left: OO.left,
+      top: OO.top,
+      right: OO.right,
+      bottom: OO.bottom
     });
 
-    function HY(YY) {
+    function LO(OO) {
       return {
-        x: (YY.left + YY.right) / 2,
-        y: (YY.top + YY.bottom) / 2
+        x: (OO.left + OO.right) / 2,
+        y: (OO.top + OO.bottom) / 2
       }
     }
 
-    function vY(YY) {
-      return 0 === YY.length ? null : YY.reduce(((YY, QY) => ({
-        left: Math.min(YY.left, QY.left),
-        top: Math.min(YY.top, QY.top),
-        right: Math.max(YY.right, QY.right),
-        bottom: Math.max(YY.bottom, QY.bottom)
+    function zO(OO) {
+      return 0 === OO.length ? null : OO.reduce(((OO, yO) => ({
+        left: Math.min(OO.left, yO.left),
+        top: Math.min(OO.top, yO.top),
+        right: Math.max(OO.right, yO.right),
+        bottom: Math.max(OO.bottom, yO.bottom)
       })))
     }
 
-    function qY(YY, QY) {
-      const bY = Math.max(0, (QY - (YY.right - YY.left)) / 2),
-        lY = Math.max(0, (QY - (YY.bottom - YY.top)) / 2);
+    function nO(OO, yO) {
+      const EO = Math.max(0, (yO - (OO.right - OO.left)) / 2),
+        kO = Math.max(0, (yO - (OO.bottom - OO.top)) / 2);
       return {
-        left: YY.left - bY,
-        top: YY.top - lY,
-        right: YY.right + bY,
-        bottom: YY.bottom + lY
+        left: OO.left - EO,
+        top: OO.top - kO,
+        right: OO.right + EO,
+        bottom: OO.bottom + kO
       }
     }
 
-    function BY(YY, QY) {
-      return QY.x >= YY.left && QY.x <= YY.right && QY.y >= YY.top && QY.y <= YY.bottom
+    function dO(OO, yO) {
+      return yO.x >= OO.left && yO.x <= OO.right && yO.y >= OO.top && yO.y <= OO.bottom
     }
 
-    function VY(YY, QY, bY) {
-      let lY = null,
-        vY = 1 / 0;
+    function BO(OO, yO, EO) {
+      let kO = null,
+        zO = 1 / 0;
       for (const {
-          id: HY,
-          box: qY
+          id: LO,
+          box: nO
         }
-        of QY) {
-        const QY = (qY.right - qY.left) * (qY.bottom - qY.top);
-        BY(qY, YY) && QY < vY && (vY = QY, lY = HY)
+        of yO) {
+        const yO = (nO.right - nO.left) * (nO.bottom - nO.top);
+        dO(nO, OO) && yO < zO && (zO = yO, kO = LO)
       }
-      if (null !== lY) return lY;
-      let VY = 1 / 0;
+      if (null !== kO) return kO;
+      let BO = 1 / 0;
       for (const {
-          id: yY,
-          box: pY
+          id: HO,
+          box: QO
         }
-        of QY) {
-        if (!BY(qY(pY, bY), YY)) continue;
-        const QY = HY(pY),
-          vY = Math.hypot(YY.x - QY.x, YY.y - QY.y);
-        vY < VY && (VY = vY, lY = yY)
+        of yO) {
+        if (!dO(nO(QO, EO), OO)) continue;
+        const yO = LO(QO),
+          zO = Math.hypot(OO.x - yO.x, OO.y - yO.y);
+        zO < BO && (BO = zO, kO = HO)
       }
-      return lY
+      return kO
     }
 
-    function yY(YY, QY, bY) {
+    function HO(OO, yO, EO) {
       return {
-        left: bY.left,
-        top: bY.top,
-        right: YY - bY.right,
-        bottom: QY - bY.bottom
+        left: EO.left,
+        top: EO.top,
+        right: OO - EO.right,
+        bottom: yO - EO.bottom
       }
     }
 
-    function pY(YY, QY, bY, lY) {
-      const HY = (YY, QY, bY) => Math.max(Math.min(QY, 0), Math.min(Math.max(bY, 0), YY));
+    function QO(OO, yO, EO, kO) {
+      const LO = (OO, yO, EO) => Math.max(Math.min(yO, 0), Math.min(Math.max(EO, 0), OO));
       return {
-        x: HY(QY, lY.left - YY.left, lY.right - YY.right),
-        y: HY(bY, lY.top - YY.top, lY.bottom - YY.bottom)
+        x: LO(yO, kO.left - OO.left, kO.right - OO.right),
+        y: LO(EO, kO.top - OO.top, kO.bottom - OO.bottom)
       }
     }
 
-    function ZY(YY, QY, bY, lY, HY) {
-      const vY = YY.dx * lY + QY,
-        qY = YY.dy * HY + bY,
-        BY = YY => Math.max(-1, Math.min(1, YY));
+    function hO(OO, yO, EO, kO, LO) {
+      const zO = OO.dx * kO + yO,
+        nO = OO.dy * LO + EO,
+        dO = OO => Math.max(-1, Math.min(1, OO));
       return {
-        dx: BY(vY / lY),
-        dy: BY(qY / HY)
+        dx: dO(zO / kO),
+        dy: dO(nO / LO)
       }
     }
 
-    function fY(YY, QY, bY, lY) {
-      return QY <= 0 || bY <= 0 ? 1 : Math.max(.05, Math.min(1, YY / QY, lY / bY))
+    function VO(OO, yO, EO, kO) {
+      return yO <= 0 || EO <= 0 ? 1 : Math.max(.05, Math.min(1, OO / yO, kO / EO))
     }
 
-    function CY(YY, QY, bY) {
-      return Math.min(YY.right, QY.right) - Math.max(YY.left, QY.left) > bY && Math.min(YY.bottom, QY.bottom) - Math.max(YY.top, QY.top) > bY
+    function tO(OO, yO, EO) {
+      return Math.min(OO.right, yO.right) - Math.max(OO.left, yO.left) > EO && Math.min(OO.bottom, yO.bottom) - Math.max(OO.top, yO.top) > EO
     }
 
-    function oY(YY, QY) {
-      const bY = (YY, QY, bY, lY) => QY - YY > lY - bY ? bY - YY > QY - lY ? lY - QY : bY - YY : YY < bY ? bY - YY : QY > lY ? lY - QY : 0;
+    function gO(OO, yO) {
+      const EO = (OO, yO, EO, kO) => yO - OO > kO - EO ? EO - OO > yO - kO ? kO - yO : EO - OO : OO < EO ? EO - OO : yO > kO ? kO - yO : 0;
       return {
-        x: bY(YY.left, YY.right, QY.left, QY.right),
-        y: bY(YY.top, YY.bottom, QY.top, QY.bottom)
+        x: EO(OO.left, OO.right, yO.left, yO.right),
+        y: EO(OO.top, OO.bottom, yO.top, yO.bottom)
       }
     }
 
-    function FY(YY, QY, bY) {
-      return CY(YY, {
+    function wO(OO, yO, EO) {
+      return tO(OO, {
         left: 0,
         top: 0,
-        right: QY,
-        bottom: bY
+        right: yO,
+        bottom: EO
       }, 0)
     }
 
-    function xY(YY, QY) {
+    function bO(OO, yO) {
       let {
-        avoid: bY = null,
-        bounds: lY = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, HY = 0, vY = 1 / 0;
-      return YY.forEach(((YY, qY) => {
-        const BY = QY.filter((QY => CY(YY, QY, 0))).length,
-          VY = null !== lY && (YY.left < lY.left || YY.top < lY.top || YY.right > lY.right || YY.bottom > lY.bottom),
-          yY = BY + (bY && CY(YY, bY, 0) ? 1e3 : 0) + (VY ? 1e6 : 0);
-        yY < vY && (HY = qY, vY = yY)
-      })), HY
+        avoid: EO = null,
+        bounds: kO = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, LO = 0, zO = 1 / 0;
+      return OO.forEach(((OO, nO) => {
+        const dO = yO.filter((yO => tO(OO, yO, 0))).length,
+          BO = null !== kO && (OO.left < kO.left || OO.top < kO.top || OO.right > kO.right || OO.bottom > kO.bottom),
+          HO = dO + (EO && tO(OO, EO, 0) ? 1e3 : 0) + (BO ? 1e6 : 0);
+        HO < zO && (LO = nO, zO = HO)
+      })), LO
     }
   },
-  12080: (YY, QY, bY) => {
-    bY.d(QY, {
-      B: () => yY,
-      E: () => CY,
-      F: () => fY,
-      G: () => ZY,
-      c: () => BY,
-      f: () => GY,
-      i: () => DY,
-      l: () => eY,
-      o: () => VY,
-      q: () => oY,
-      r: () => pY,
-      v: () => LY,
-      x: () => AY
+  11849: (OO, yO, EO) => {
+    EO.d(yO, {
+      A: () => hO,
+      c: () => dO,
+      f: () => KO,
+      h: () => RO,
+      l: () => UO,
+      m: () => BO,
+      o: () => gO,
+      p: () => QO,
+      q: () => FO,
+      r: () => cO,
+      v: () => HO,
+      w: () => tO,
+      y: () => VO
     });
-    var lY = bY(12088),
-      HY = bY(4217);
-    const vY = {
+    var kO = EO(11854),
+      LO = EO(4134);
+    const zO = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1194,89 +1194,89 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(HY.B.map((YY => [YY, "menu"])))
+        ...Object.fromEntries(LO.E.map((OO => [OO, "menu"])))
       },
-      qY = YY => HY.u.filter((QY => vY[QY] === YY)),
-      BY = new Set(qY("cluster")),
-      VY = new Set(qY("inventory")),
-      yY = YY => "inventory" === YY || VY.has(YY),
-      pY = YY => {
-        const QY = vY[YY];
-        return void 0 === QY ? [] : [QY, ...pY(QY)]
+      nO = OO => LO.w.filter((yO => zO[yO] === OO)),
+      dO = new Set(nO("cluster")),
+      BO = new Set(nO("inventory")),
+      HO = OO => "inventory" === OO || BO.has(OO),
+      QO = OO => {
+        const yO = zO[OO];
+        return void 0 === yO ? [] : [yO, ...QO(yO)]
       },
-      ZY = YY => [YY, ...pY(YY)],
-      fY = (YY, QY, bY) => "bag" === YY && QY ? bY("inventory") ? ["inventory"] : bY("shop") ? [YY, "shop"] : [YY] : [YY],
-      CY = (YY, QY, bY, HY) => {
-        const vY = YY => {
-          const vY = QY[YY],
+      hO = OO => [OO, ...QO(OO)],
+      VO = (OO, yO, EO) => "bag" === OO && yO ? EO("inventory") ? ["inventory"] : EO("shop") ? [OO, "shop"] : [OO] : [OO],
+      tO = (OO, yO, EO, LO) => {
+        const zO = OO => {
+          const zO = yO[OO],
             {
-              x: qY,
-              y: BY
-            } = vY && HY(YY) ? (0, lY.E)(vY, bY) : {
+              x: nO,
+              y: dO
+            } = zO && LO(OO) ? (0, kO.Q)(zO, EO) : {
               x: 0,
               y: 0
             };
-          return vY && {
-            left: vY.left + qY,
-            top: vY.top + BY,
-            right: vY.right + qY,
-            bottom: vY.bottom + BY
+          return zO && {
+            left: zO.left + nO,
+            top: zO.top + dO,
+            right: zO.right + nO,
+            bottom: zO.bottom + dO
           }
         };
-        return YY.flatMap((YY => {
-          const qY = QY[YY];
-          if ("inventory" !== YY || !qY || qY.right - qY.left <= bY.right - bY.left && qY.bottom - qY.top <= bY.bottom - bY.top) return [YY];
-          const [BY, VY] = [vY("shop"), vY("bag")];
-          return BY && VY && !(0, lY.o)(BY, VY, 0) ? ["shop", "bag"].filter(HY) : [YY]
+        return OO.flatMap((OO => {
+          const nO = yO[OO];
+          if ("inventory" !== OO || !nO || nO.right - nO.left <= EO.right - EO.left && nO.bottom - nO.top <= EO.bottom - EO.top) return [OO];
+          const [dO, BO] = [zO("shop"), zO("bag")];
+          return dO && BO && !(0, kO.t)(dO, BO, 0) ? ["shop", "bag"].filter(LO) : [OO]
         }))
       },
-      oY = new Map([
-        ["cluster", BY],
-        ["inventory", VY]
+      gO = new Map([
+        ["cluster", dO],
+        ["inventory", BO]
       ]),
-      FY = ["cluster"],
-      xY = [...FY, ...HY.u.filter((YY => !FY.includes(YY) && !vY[YY]))],
-      KY = YY => [YY, ...qY(YY).flatMap(KY)],
-      eY = xY.flatMap(KY).map((YY => ({
-        id: YY,
-        label: `hudLayout:${YY}`,
-        ...HY.r[YY],
-        parent: vY[YY]
+      wO = ["cluster"],
+      bO = [...wO, ...LO.w.filter((OO => !wO.includes(OO) && !zO[OO]))],
+      DO = OO => [OO, ...nO(OO).flatMap(DO)],
+      UO = bO.flatMap(DO).map((OO => ({
+        id: OO,
+        label: `hudLayout:${OO}`,
+        ...LO.v[OO],
+        parent: zO[OO]
       }))),
-      DY = Object.fromEntries(eY.map((YY => [YY.id, YY]))),
-      GY = "data-hud-el";
+      RO = Object.fromEntries(UO.map((OO => [OO.id, OO]))),
+      KO = "data-hud-el";
 
-    function AY(YY, QY, bY, lY) {
-      const HY = bY(function(YY, QY) {
-          return "attack" !== YY || QY ? DY[YY].label : "hudLayout:attackContext"
-        }(YY, QY)),
-        vY = lY[YY];
-      return vY ? bY("hudLayout:slotWithKey", {
-        slot: HY,
-        key: vY
-      }) : HY
+    function cO(OO, yO, EO, kO) {
+      const LO = EO(function(OO, yO) {
+          return "attack" !== OO || yO ? RO[OO].label : "hudLayout:attackContext"
+        }(OO, yO)),
+        zO = kO[OO];
+      return zO ? EO("hudLayout:slotWithKey", {
+        slot: LO,
+        key: zO
+      }) : LO
     }
 
-    function LY(YY, QY, bY, lY) {
-      return YY.map((YY => AY(YY, QY, bY, lY))).join(", ")
+    function FO(OO, yO, EO, kO) {
+      return OO.map((OO => cO(OO, yO, EO, kO))).join(", ")
     }
   },
-  12100: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY,
-      e: () => qY,
-      h: () => vY,
-      i: () => BY,
-      j: () => CY,
-      m: () => pY,
-      n: () => fY,
-      o: () => ZY,
-      r: () => yY
+  11864: (OO, yO, EO) => {
+    EO.d(yO, {
+      A: () => HO,
+      c: () => BO,
+      g: () => nO,
+      k: () => zO,
+      l: () => dO,
+      o: () => tO,
+      s: () => QO,
+      t: () => VO,
+      x: () => hO
     });
-    var lY = bY(1400),
-      HY = bY(4217);
-    const vY = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      qY = {
+    var kO = EO(1238),
+      LO = EO(4134);
+    const zO = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      nO = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1288,18 +1288,18 @@ export const modules = {
         D: "drop"
       };
 
-    function BY(YY) {
-      return YY ? ["X"] : ["P", "X"]
+    function dO(OO) {
+      return OO ? ["X"] : ["P", "X"]
     }
-    const VY = Object.freeze({
+    const BO = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      legacyRow: lY.b ? null : Object.freeze({
-        rowIcons: HY.B,
+      legacyRow: kO.b ? null : Object.freeze({
+        rowIcons: LO.E,
         pinnedIcons: Object.freeze({
           rightOfCamera: null,
           leftEnd: null
@@ -1307,201 +1307,201 @@ export const modules = {
       })
     });
 
-    function yY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const bY = YY.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!bY) return VY;
-      const lY = {},
-        HY = {};
-      for (const VY of vY) {
-        const YY = bY.querySelector(`.TouchSlot${VY} > .TouchKey`);
-        if (YY) {
-          var qY, BY;
-          lY[VY] = YY.cloneNode(!0);
-          const QY = (null !== (qY = null === (BY = YY.querySelector(".TouchKeyLabel")) || void 0 === BY ? void 0 : BY.textContent) && void 0 !== qY ? qY : "").split(/\s+/).filter((YY => !/[\d\xd7]/.test(YY))).join(" ");
-          QY && (HY[VY] = QY)
+    function HO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const EO = OO.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!EO) return BO;
+      const kO = {},
+        LO = {};
+      for (const BO of zO) {
+        const OO = EO.querySelector(`.TouchSlot${BO} > .TouchKey`);
+        if (OO) {
+          var nO, dO;
+          kO[BO] = OO.cloneNode(!0);
+          const yO = (null !== (nO = null === (dO = OO.querySelector(".TouchKeyLabel")) || void 0 === dO ? void 0 : dO.textContent) && void 0 !== nO ? nO : "").split(/\s+/).filter((OO => !/[\d\xd7]/.test(OO))).join(" ");
+          yO && (LO[BO] = yO)
         }
       }
-      const yY = QY => {
-          const bY = YY.querySelector(`.InGameUi ${QY}`);
-          return null !== bY && !bY.classList.contains("Hidden")
+      const HO = yO => {
+          const EO = OO.querySelector(`.InGameUi ${yO}`);
+          return null !== EO && !EO.classList.contains("Hidden")
         },
-        pY = [...YY.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((YY => YY.cloneNode(!0)));
+        QO = [...OO.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((OO => OO.cloneNode(!0)));
       return {
-        faces: Object.keys(lY).length > 0 ? lY : null,
-        names: HY,
-        shop: yY(".TouchInventoryKey.ShopKey"),
-        bag: yY(".TouchInventoryKey.BagKey"),
-        sprint: yY(".TouchSprintHit"),
-        items: pY.length > 0 ? pY : null,
-        legacyRow: QY
+        faces: Object.keys(kO).length > 0 ? kO : null,
+        names: LO,
+        shop: HO(".TouchInventoryKey.ShopKey"),
+        bag: HO(".TouchInventoryKey.BagKey"),
+        sprint: HO(".TouchSprintHit"),
+        items: QO.length > 0 ? QO : null,
+        legacyRow: yO
       }
     }
 
-    function pY(YY, QY) {
+    function QO(OO, yO) {
       const {
-        faces: bY
-      } = YY;
-      return null === bY || vY.some((YY => qY[YY] === QY && void 0 !== bY[YY]))
+        faces: EO
+      } = OO;
+      return null === EO || zO.some((OO => nO[OO] === yO && void 0 !== EO[OO]))
     }
 
-    function ZY(YY, QY) {
-      const bY = {};
-      for (const lY of [...BY(QY), "G"]) {
-        const QY = YY.names[lY];
-        QY && (bY[qY[lY]] = QY)
+    function hO(OO, yO) {
+      const EO = {};
+      for (const kO of [...dO(yO), "G"]) {
+        const yO = OO.names[kO];
+        yO && (EO[nO[kO]] = yO)
       }
-      return bY
+      return EO
     }
 
-    function fY(YY, QY) {
+    function VO(OO, yO) {
       const {
-        faces: bY
-      } = YY;
-      if (null === bY) return [];
-      const lY = new Set(Object.keys(bY).map((YY => qY[YY])));
-      return BY(QY).filter((YY => !lY.has(qY[YY])))
+        faces: EO
+      } = OO;
+      if (null === EO) return [];
+      const kO = new Set(Object.keys(EO).map((OO => nO[OO])));
+      return dO(yO).filter((OO => !kO.has(nO[OO])))
     }
 
-    function CY(YY, QY) {
-      YY.replaceChildren(...[...QY.childNodes].map((YY => YY.cloneNode(!0))))
+    function tO(OO, yO) {
+      OO.replaceChildren(...[...yO.childNodes].map((OO => OO.cloneNode(!0))))
     }
   },
-  12097: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY,
-      f: () => pY
+  11860: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => dO,
+      d: () => QO
     });
-    var lY = bY(12088),
-      HY = bY(12080),
-      vY = bY(4217),
-      qY = bY(4283);
-    const BY = 2,
-      VY = new Set(["effects"]),
-      yY = (YY, QY, bY) => {
-        const lY = (0, HY.r)(QY).includes(YY) ? YY : (0, HY.r)(YY).includes(QY) ? QY : null;
-        if (null === lY || "joystick" === lY || "chat" === lY) return !1;
-        const BY = lY === YY ? QY : YY;
-        if ("menu" === lY) return (0, qY.u)(BY, bY.hudElements[BY]);
-        if ("hotbar" !== lY || !(0, HY.B)(BY)) return !0;
-        if ((0, vY.F)(bY.hudElements[BY]) || (0, vY.F)(bY.hudElements.inventory)) return !1;
-        return !(bY.hudLocked.includes(BY) || bY.hudLocked.includes("inventory")) || (0, vY.D)(bY.hudElements.hotbar)
+    var kO = EO(11854),
+      LO = EO(11849),
+      zO = EO(4134),
+      nO = EO(4180);
+    const dO = 2,
+      BO = new Set(["effects"]),
+      HO = (OO, yO, EO) => {
+        const kO = (0, LO.p)(yO).includes(OO) ? OO : (0, LO.p)(OO).includes(yO) ? yO : null;
+        if (null === kO || "joystick" === kO || "chat" === kO) return !1;
+        const dO = kO === OO ? yO : OO;
+        if ("menu" === kO) return (0, nO.y)(dO, EO.hudElements[dO]);
+        if ("hotbar" !== kO || !(0, LO.v)(dO)) return !0;
+        if ((0, zO.K)(EO.hudElements[dO]) || (0, zO.K)(EO.hudElements.inventory)) return !1;
+        return !(EO.hudLocked.includes(dO) || EO.hudLocked.includes("inventory")) || (0, zO.I)(EO.hudElements.hotbar)
       };
 
-    function pY(YY, QY, bY) {
-      let pY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const ZY = YY => (0, HY.G)(YY).some((YY => (0, vY.o)(bY.hudElements, YY) || (0, qY.t)(YY, bY, pY)));
-      if (ZY(YY) || VY.has(YY)) return [];
-      const fY = YY => {
-          var QY, lY;
-          return "shop" === YY && 1 !== (null !== (QY = null === (lY = bY.hudElements.bag) || void 0 === lY ? void 0 : lY[2]) && void 0 !== QY ? QY : 1) || (0, HY.G)(YY).some((YY => void 0 !== bY.hudElements[YY]))
+    function QO(OO, yO, EO) {
+      let QO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const hO = OO => (0, LO.A)(OO).some((OO => (0, zO.u)(EO.hudElements, OO) || (0, nO.u)(OO, EO, QO)));
+      if (hO(OO) || BO.has(OO)) return [];
+      const VO = OO => {
+          var yO, kO;
+          return "shop" === OO && 1 !== (null !== (yO = null === (kO = EO.hudElements.bag) || void 0 === kO ? void 0 : kO[2]) && void 0 !== yO ? yO : 1) || (0, LO.A)(OO).some((OO => void 0 !== EO.hudElements[OO]))
         },
-        CY = HY.q.get(YY),
-        oY = QY.filter((QY => {
+        tO = LO.o.get(OO),
+        gO = yO.filter((yO => {
           let {
-            id: bY
-          } = QY;
-          return CY ? CY.has(bY) && !ZY(bY) : bY === YY
+            id: EO
+          } = yO;
+          return tO ? tO.has(EO) && !hO(EO) : EO === OO
         })),
-        FY = new Set;
-      for (const HY of QY) HY.id === YY || null !== CY && void 0 !== CY && CY.has(HY.id) || FY.has(HY.id) || ZY(HY.id) || VY.has(HY.id) || oY.some((YY => {
+        wO = new Set;
+      for (const LO of yO) LO.id === OO || null !== tO && void 0 !== tO && tO.has(LO.id) || wO.has(LO.id) || hO(LO.id) || BO.has(LO.id) || gO.some((OO => {
         let {
-          id: QY,
-          box: vY
-        } = YY;
-        return !yY(QY, HY.id, bY) && (fY(QY) || fY(HY.id)) && (0, lY.o)(vY, HY.box, BY)
-      })) && FY.add(HY.id);
-      return [...FY]
+          id: yO,
+          box: zO
+        } = OO;
+        return !HO(yO, LO.id, EO) && (VO(yO) || VO(LO.id)) && (0, kO.t)(zO, LO.box, dO)
+      })) && wO.add(LO.id);
+      return [...wO]
     }
   },
-  9520: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => vY,
-      g: () => ZY
+  9256: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO,
+      e: () => hO
     });
-    var lY = bY(64);
-    const HY = "data-tab-swipe-ignore",
-      vY = {
-        [HY]: ""
+    var kO = EO(58);
+    const LO = "data-tab-swipe-ignore",
+      zO = {
+        [LO]: ""
       },
-      qY = 60,
-      BY = 2.5,
-      VY = 700,
-      yY = 24,
-      pY = `input, textarea, select, [contenteditable], [${HY}]`;
+      nO = 60,
+      dO = 2.5,
+      BO = 700,
+      HO = 24,
+      QO = `input, textarea, select, [contenteditable], [${LO}]`;
 
-    function ZY(YY, QY, bY) {
-      const HY = (0, lY.useRef)(bY);
-      HY.current = bY, (0, lY.useEffect)((() => {
-        const bY = YY.current;
-        if (!QY || null === bY) return;
-        let lY = null;
-        const vY = YY => {
-            lY = null;
-            const QY = YY.touches[0];
-            1 !== YY.touches.length || !(YY.target instanceof Element) || QY.clientX < yY || QY.clientX > window.innerWidth - yY || null !== YY.target.closest(pY) || (lY = {
-              x: QY.clientX,
-              y: QY.clientY,
-              time: YY.timeStamp,
-              target: YY.target
+    function hO(OO, yO, EO) {
+      const LO = (0, kO.useRef)(EO);
+      LO.current = EO, (0, kO.useEffect)((() => {
+        const EO = OO.current;
+        if (!yO || null === EO) return;
+        let kO = null;
+        const zO = OO => {
+            kO = null;
+            const yO = OO.touches[0];
+            1 !== OO.touches.length || !(OO.target instanceof Element) || yO.clientX < HO || yO.clientX > window.innerWidth - HO || null !== OO.target.closest(QO) || (kO = {
+              x: yO.clientX,
+              y: yO.clientY,
+              time: OO.timeStamp,
+              target: OO.target
             })
           },
-          ZY = YY => {
-            const QY = lY;
-            if (lY = null, null === QY || YY.touches.length > 0 || YY.timeStamp - QY.time > VY) return;
-            const vY = YY.changedTouches[0],
-              yY = vY.clientX - QY.x,
-              pY = vY.clientY - QY.y;
-            Math.abs(yY) >= qY && Math.abs(yY) >= BY * Math.abs(pY) && ! function(YY, QY) {
-              for (let bY = YY; null !== bY && bY !== QY; bY = bY.parentElement)
-                if (bY.scrollWidth > bY.clientWidth + 1) {
-                  const YY = getComputedStyle(bY).overflowX;
-                  if ("auto" === YY || "scroll" === YY) return !0
+          hO = OO => {
+            const yO = kO;
+            if (kO = null, null === yO || OO.touches.length > 0 || OO.timeStamp - yO.time > BO) return;
+            const zO = OO.changedTouches[0],
+              HO = zO.clientX - yO.x,
+              QO = zO.clientY - yO.y;
+            Math.abs(HO) >= nO && Math.abs(HO) >= dO * Math.abs(QO) && ! function(OO, yO) {
+              for (let EO = OO; null !== EO && EO !== yO; EO = EO.parentElement)
+                if (EO.scrollWidth > EO.clientWidth + 1) {
+                  const OO = getComputedStyle(EO).overflowX;
+                  if ("auto" === OO || "scroll" === OO) return !0
                 } return !1
-            }(QY.target, bY) && HY.current(yY < 0 ? 1 : -1)
+            }(yO.target, EO) && LO.current(HO < 0 ? 1 : -1)
           },
-          fY = () => {
-            lY = null
+          VO = () => {
+            kO = null
           };
-        return bY.addEventListener("touchstart", vY, {
+        return EO.addEventListener("touchstart", zO, {
           passive: !0
-        }), bY.addEventListener("touchend", ZY, {
+        }), EO.addEventListener("touchend", hO, {
           passive: !0
-        }), bY.addEventListener("touchcancel", fY, {
+        }), EO.addEventListener("touchcancel", VO, {
           passive: !0
         }), () => {
-          bY.removeEventListener("touchstart", vY), bY.removeEventListener("touchend", ZY), bY.removeEventListener("touchcancel", fY)
+          EO.removeEventListener("touchstart", zO), EO.removeEventListener("touchend", hO), EO.removeEventListener("touchcancel", VO)
         }
-      }), [YY, QY])
+      }), [OO, yO])
     }
   },
-  11806: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => HY,
-      f: () => lY
+  11537: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => LO,
+      f: () => kO
     });
-    const lY = "controllerOpenKeyboard",
-      HY = "controllerKeyboardVisible"
+    const kO = "controllerOpenKeyboard",
+      LO = "controllerKeyboardVisible"
   },
-  11905: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => KY,
-      f: () => AY,
-      g: () => GY,
-      i: () => DY,
-      j: () => LY,
-      n: () => mY
+  11669: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => DO,
+      h: () => cO,
+      l: () => KO,
+      p: () => RO,
+      q: () => FO,
+      u: () => fO
     });
-    var lY = bY(446),
-      HY = bY(64),
-      vY = bY(1897),
-      qY = bY(1517),
-      BY = bY(18),
-      VY = bY(29),
-      yY = bY(11903);
-    const pY = "quickChatPhrases",
-      ZY = "quickChatCustomPhrasesChanged",
-      fY = {
+    var kO = EO(404),
+      LO = EO(58),
+      zO = EO(1759),
+      nO = EO(1358),
+      dO = EO(24),
+      BO = EO(32),
+      HO = EO(11660);
+    const QO = "quickChatPhrases",
+      hO = "quickChatCustomPhrasesChanged",
+      VO = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1511,106 +1511,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      CY = YY => {
-        if ("string" !== typeof YY) return null;
-        const QY = YY.trim().slice(0, lY._c).trim();
-        return "" === QY || QY.startsWith("/") ? null : QY
+      tO = OO => {
+        if ("string" !== typeof OO) return null;
+        const yO = OO.trim().slice(0, kO.Dc).trim();
+        return "" === yO || yO.startsWith("/") ? null : yO
       },
-      oY = YY => {
-        const QY = {};
-        if (!Array.isArray(YY)) return QY;
-        for (const bY of YY) {
-          if (!Array.isArray(bY)) continue;
-          const YY = yY.e.find((YY => fY[YY] === bY[0])),
-            lY = CY(bY[1]);
-          void 0 !== YY && null !== lY && (QY[YY] = lY)
+      gO = OO => {
+        const yO = {};
+        if (!Array.isArray(OO)) return yO;
+        for (const EO of OO) {
+          if (!Array.isArray(EO)) continue;
+          const OO = HO.c.find((OO => VO[OO] === EO[0])),
+            kO = tO(EO[1]);
+          void 0 !== OO && null !== kO && (yO[OO] = kO)
         }
-        return QY
+        return yO
       };
-    let FY = oY(VY.k.getItem(pY));
-    const xY = () => {
-      FY = oY(VY.k.getItem(pY))
+    let wO = gO(BO.i.getItem(QO));
+    const bO = () => {
+      wO = gO(BO.i.getItem(QO))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (YY => {
-      YY.key !== VY.k.userKeyToStorageKey(pY) && null !== YY.key || (xY(), BY.n.Rp(ZY, FY))
+    "undefined" !== typeof window && window.addEventListener("storage", (OO => {
+      OO.key !== BO.i.userKeyToStorageKey(QO) && null !== OO.key || (bO(), dO.l.Bh(hO, wO))
     }));
-    const KY = () => FY,
-      eY = YY => {
-        FY = YY;
-        const QY = (YY => yY.e.flatMap((QY => {
-          const bY = YY[QY];
-          return void 0 === bY ? [] : [
-            [fY[QY], bY]
+    const DO = () => wO,
+      UO = OO => {
+        wO = OO;
+        const yO = (OO => HO.c.flatMap((yO => {
+          const EO = OO[yO];
+          return void 0 === EO ? [] : [
+            [VO[yO], EO]
           ]
-        })))(YY);
-        0 === QY.length ? VY.k.removeItem(pY) : VY.k.setItem(pY, QY), BY.n.Rp(ZY, YY)
+        })))(OO);
+        0 === yO.length ? BO.i.removeItem(QO) : BO.i.setItem(QO, yO), dO.l.Bh(hO, OO)
       },
-      DY = (YY, QY, bY) => {
-        const lY = CY(QY),
-          HY = {
-            ...FY
+      RO = (OO, yO, EO) => {
+        const kO = tO(yO),
+          LO = {
+            ...wO
           };
-        null === lY || lY === bY ? delete HY[YY] : HY[YY] = lY, HY[YY] !== FY[YY] && eY(HY)
+        null === kO || kO === EO ? delete LO[OO] : LO[OO] = kO, LO[OO] !== wO[OO] && UO(LO)
       },
-      GY = YY => {
-        if (void 0 !== FY[YY]) {
-          const QY = {
-            ...FY
+      KO = OO => {
+        if (void 0 !== wO[OO]) {
+          const yO = {
+            ...wO
           };
-          delete QY[YY], eY(QY)
+          delete yO[OO], UO(yO)
         }
       },
-      AY = () => {
-        Object.keys(FY).length > 0 && eY({})
+      cO = () => {
+        Object.keys(wO).length > 0 && UO({})
       },
-      LY = () => (0, vY.f)(ZY, FY),
-      mY = () => {
+      FO = () => (0, zO.k)(hO, wO),
+      fO = () => {
         const {
-          t: YY
-        } = (0, qY.B)(), QY = LY();
-        return (0, HY.useMemo)((() => yY.e.map((bY => {
-          var lY;
-          return null !== (lY = QY[bY]) && void 0 !== lY ? lY : YY(bY)
-        }))), [YY, QY])
+          t: OO
+        } = (0, nO.B)(), yO = FO();
+        return (0, LO.useMemo)((() => HO.c.map((EO => {
+          var kO;
+          return null !== (kO = yO[EO]) && void 0 !== kO ? kO : OO(EO)
+        }))), [OO, yO])
       }
   },
-  11903: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => vY,
-      e: () => lY,
-      f: () => HY
+  11660: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => zO,
+      c: () => kO,
+      f: () => LO
     });
-    const lY = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const HY = new class {
+    const kO = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const LO = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(YY) {
-          return !(YY - this.lastSendMs < 2e3) && (this.lastSendMs = YY, !0)
+        claim(OO) {
+          return !(OO - this.lastSendMs < 2e3) && (this.lastSendMs = OO, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      vY = (YY, QY, bY) => {
-        if (!YY.startsWith("/")) return [];
-        const lY = [];
-        for (let HY = QY.length - 1; HY >= 0 && lY.length < bY; HY--) {
-          const bY = QY[HY].trim();
-          bY.startsWith(YY) && bY !== YY && !lY.includes(bY) && lY.push(bY)
+      zO = (OO, yO, EO) => {
+        if (!OO.startsWith("/")) return [];
+        const kO = [];
+        for (let LO = yO.length - 1; LO >= 0 && kO.length < EO; LO--) {
+          const EO = yO[LO].trim();
+          EO.startsWith(OO) && EO !== OO && !kO.includes(EO) && kO.push(EO)
         }
-        return lY
+        return kO
       }
   },
-  12062: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY,
-      h: () => VY
+  11824: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO,
+      g: () => BO
     });
-    var lY = bY(16),
-      HY = bY(1765),
-      vY = bY(105);
-    const qY = {
+    var kO = EO(21),
+      LO = EO(1611),
+      zO = EO(92);
+    const nO = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1658,99 +1658,99 @@ export const modules = {
       }
     };
 
-    function BY() {
-      return (0, vY.isMobile)() && "function" === typeof navigator.vibrate
+    function dO() {
+      return (0, zO.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const VY = new class {
-      constructor(YY) {
-        this.deps = YY, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const BO = new class {
+      constructor(OO) {
+        this.deps = OO, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(YY, QY) {
-        var bY;
+      play(OO, yO) {
+        var EO;
         if (!this.deps.enabled()) return;
-        const lY = qY[YY],
-          HY = null !== QY && void 0 !== QY ? QY : lY.pattern;
-        if (null === HY) return void console.warn("No vibration pattern for", YY);
-        const vY = this.deps.now();
-        vY - this.lastAnyAt < 40 && lY.priority < this.playingPriority || vY - (null !== (bY = this.lastAt.get(YY)) && void 0 !== bY ? bY : -1 / 0) < lY.minGapMs || vY < this.playingUntil && lY.priority < this.playingPriority || (this.lastAt.set(YY, vY), this.lastAnyAt = vY, this.playingUntil = vY + HY.reduce(((YY, QY) => YY + QY), 0), this.playingPriority = lY.priority, this.deps.vibrate(HY))
+        const kO = nO[OO],
+          LO = null !== yO && void 0 !== yO ? yO : kO.pattern;
+        if (null === LO) return void console.warn("No vibration pattern for", OO);
+        const zO = this.deps.now();
+        zO - this.lastAnyAt < 40 && kO.priority < this.playingPriority || zO - (null !== (EO = this.lastAt.get(OO)) && void 0 !== EO ? EO : -1 / 0) < kO.minGapMs || zO < this.playingUntil && kO.priority < this.playingPriority || (this.lastAt.set(OO, zO), this.lastAnyAt = zO, this.playingUntil = zO + LO.reduce(((OO, yO) => OO + yO), 0), this.playingPriority = kO.priority, this.deps.vibrate(LO))
       }
     }({
-      vibrate: YY => {
-        navigator.vibrate([...YY])
+      vibrate: OO => {
+        navigator.vibrate([...OO])
       },
       now: () => performance.now(),
-      enabled: () => BY() && lY.d.get("isTouchScreen") && lY.d.get("clientEscMenuOptions").vibration && !(0, HY.g)()
+      enabled: () => dO() && kO.e.get("isTouchScreen") && kO.e.get("clientEscMenuOptions").vibration && !(0, LO.f)()
     })
   },
-  11963: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => vY,
-      f: () => HY
+  11721: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => zO,
+      h: () => LO
     });
-    let lY = null;
+    let kO = null;
 
-    function HY() {
-      lY = performance.now()
+    function LO() {
+      kO = performance.now()
     }
 
-    function vY() {
-      return lY
+    function zO() {
+      return kO
     }
   },
-  12052: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => HY,
-      h: () => qY,
-      i: () => BY,
-      j: () => VY
+  11812: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => LO,
+      g: () => nO,
+      k: () => dO,
+      l: () => BO
     });
-    var lY = bY(18);
-    const HY = "touchSprintChanged";
-    let vY = !0;
+    var kO = EO(24);
+    const LO = "touchSprintChanged";
+    let zO = !0;
 
-    function qY() {
-      return vY
+    function nO() {
+      return zO
     }
 
-    function BY(YY) {
-      YY !== vY && (vY = YY, lY.n.Rp(HY, YY))
+    function dO(OO) {
+      OO !== zO && (zO = OO, kO.l.Bh(LO, OO))
     }
 
-    function VY(YY, QY) {
-      return null !== YY && null !== QY && YY > QY
+    function BO(OO, yO) {
+      return null !== OO && null !== yO && OO > yO
     }
   },
-  11898: (YY, QY, bY) => {
-    function lY(YY, QY) {
-      return !YY.hidden && (QY || !YY.isRewardedAd)
+  11658: (OO, yO, EO) => {
+    function kO(OO, yO) {
+      return !OO.hidden && (yO || !OO.isRewardedAd)
     }
 
-    function HY(YY) {
-      return "object" === typeof YY ? YY.option : YY
+    function LO(OO) {
+      return "object" === typeof OO ? OO.option : OO
     }
 
-    function vY(YY, QY) {
-      var bY;
-      if ("dropdown" === (null === (bY = YY.userInput) || void 0 === bY ? void 0 : bY.type) && "object" === typeof YY.userInput.dropdownOptions[0]) {
-        for (const bY of YY.userInput.dropdownOptions)
-          if (HY(bY) === QY) return "object" === typeof bY ? bY.cost : YY.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", YY, "input:", QY)
+    function zO(OO, yO) {
+      var EO;
+      if ("dropdown" === (null === (EO = OO.userInput) || void 0 === EO ? void 0 : EO.type) && "object" === typeof OO.userInput.dropdownOptions[0]) {
+        for (const EO of OO.userInput.dropdownOptions)
+          if (LO(EO) === yO) return "object" === typeof EO ? EO.cost : OO.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", OO, "input:", yO)
       }
-      return YY.cost
+      return OO.cost
     }
 
-    function qY(YY, QY, bY) {
-      var lY;
-      const HY = null !== (lY = bY.excludedPlayers) && void 0 !== lY ? lY : [QY];
-      return YY.filter((YY => !HY.includes(YY)))
+    function nO(OO, yO, EO) {
+      var kO;
+      const LO = null !== (kO = EO.excludedPlayers) && void 0 !== kO ? kO : [yO];
+      return OO.filter((OO => !LO.includes(OO)))
     }
-    bY.d(QY, {
-      e: () => vY,
-      i: () => HY,
-      l: () => qY,
-      n: () => lY
+    EO.d(yO, {
+      b: () => zO,
+      c: () => LO,
+      d: () => nO,
+      e: () => kO
     })
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

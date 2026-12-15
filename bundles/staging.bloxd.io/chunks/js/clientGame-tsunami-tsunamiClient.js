@@ -1,116 +1,116 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  66325: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => BY
+  65890: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => dO
     });
-    var lY = bY(38443);
-    const HY = 1e3 / 3;
+    var kO = EO(38142);
+    const LO = 1e3 / 3;
 
-    function vY(YY, QY, bY) {
-      if ("parenthetical-seconds" === QY) return ` (${YY}s)`;
-      const lY = `${Math.floor(YY/60)}:${(YY%60).toString().padStart(2,"0")}`;
-      return bY ? `${bY}${lY}` : lY
+    function zO(OO, yO, EO) {
+      if ("parenthetical-seconds" === yO) return ` (${OO}s)`;
+      const kO = `${Math.floor(OO/60)}:${(OO%60).toString().padStart(2,"0")}`;
+      return EO ? `${EO}${kO}` : kO
     }
 
-    function qY(YY, QY, bY, HY, vY) {
-      var qY;
-      const BY = {
-        ...HY.baseNametag
+    function nO(OO, yO, EO, LO, zO) {
+      var nO;
+      const dO = {
+        ...LO.baseNametag
       };
-      BY.content = [...null !== (qY = HY.baseNametag.content) && void 0 !== qY ? qY : [], {
+      dO.content = [...null !== (nO = LO.baseNametag.content) && void 0 !== nO ? nO : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,lY.c)(vY)}`
-      }], YY.setOtherEntitySetting(QY, bY, "nameTagInfo", BY)
+        str: `: ${(0,kO.b)(zO)}`
+      }], OO.setOtherEntitySetting(yO, EO, "nameTagInfo", dO)
     }
-    const BY = function(YY, QY, bY, lY) {
-      let BY, {
-        localPlayerId: VY
-      } = lY;
-      const yY = new Map,
-        pY = new Map;
-      let ZY = 0,
-        fY = 0;
+    const dO = function(OO, yO, EO, kO) {
+      let dO, {
+        localPlayerId: BO
+      } = kO;
+      const HO = new Map,
+        QO = new Map;
+      let hO = 0,
+        VO = 0;
       return {
-        onCreate: YY => {
-          BY = YY
+        onCreate: OO => {
+          dO = OO
         },
-        AZ: YY => {
-          const QY = Date.now();
-          for (const [lY, HY] of yY) {
-            const YY = Math.floor((QY - HY.startTime) / 1e3),
-              qY = Math.max(0, HY.remainingSeconds - YY);
-            if (qY === HY.lastRenderedSecond) continue;
-            HY.lastRenderedSecond = qY;
-            const pY = {
-                str: vY(qY, HY.format, HY.prefix),
-                style: HY.style
+        xh: OO => {
+          const yO = Date.now();
+          for (const [kO, LO] of HO) {
+            const OO = Math.floor((yO - LO.startTime) / 1e3),
+              nO = Math.max(0, LO.remainingSeconds - OO);
+            if (nO === LO.lastRenderedSecond) continue;
+            LO.lastRenderedSecond = nO;
+            const QO = {
+                str: zO(nO, LO.format, LO.prefix),
+                style: LO.style
               },
-              ZY = {
-                ...HY.baseNametag
+              hO = {
+                ...LO.baseNametag
               };
-            var bY;
-            if ("content" === HY.location) ZY.content = [...null !== (bY = HY.baseNametag.content) && void 0 !== bY ? bY : [], pY];
-            else ZY.subtitle = [pY];
-            BY.setOtherEntitySetting(VY, lY, "nameTagInfo", ZY), qY <= 0 && yY.delete(lY)
+            var EO;
+            if ("content" === LO.location) hO.content = [...null !== (EO = LO.baseNametag.content) && void 0 !== EO ? EO : [], QO];
+            else hO.subtitle = [QO];
+            dO.setOtherEntitySetting(BO, kO, "nameTagInfo", hO), nO <= 0 && HO.delete(kO)
           }
-          if (pY.size > 0 && QY - ZY >= HY) {
-            ZY = QY, fY = (fY + 1) % 3;
-            let YY = 0;
-            for (const [bY, lY] of pY) {
-              if (YY++ % 3 !== fY) continue;
-              const HY = Math.floor((QY - lY.startTime) / 1e3);
-              if (HY === lY.lastRenderedSecond) continue;
-              lY.lastRenderedSecond = HY;
-              const vY = lY.accumulatedIncome + lY.incomePerSecond * BigInt(HY);
-              qY(BY, VY, bY, lY, vY)
+          if (QO.size > 0 && yO - hO >= LO) {
+            hO = yO, VO = (VO + 1) % 3;
+            let OO = 0;
+            for (const [EO, kO] of QO) {
+              if (OO++ % 3 !== VO) continue;
+              const LO = Math.floor((yO - kO.startTime) / 1e3);
+              if (LO === kO.lastRenderedSecond) continue;
+              kO.lastRenderedSecond = LO;
+              const zO = kO.accumulatedIncome + kO.incomePerSecond * BigInt(LO);
+              nO(dO, BO, EO, kO, zO)
             }
           }
         },
-        onReceivedMessageFromServer: (YY, QY) => {
-          if ("startCountdown" === YY) yY.set(QY.eId, {
-            baseNametag: QY.baseNametag,
-            remainingSeconds: QY.remainingSeconds,
+        onReceivedMessageFromServer: (OO, yO) => {
+          if ("startCountdown" === OO) HO.set(yO.eId, {
+            baseNametag: yO.baseNametag,
+            remainingSeconds: yO.remainingSeconds,
             startTime: Date.now(),
-            format: QY.format,
-            location: QY.location,
-            prefix: QY.prefix,
-            style: QY.style,
+            format: yO.format,
+            location: yO.location,
+            prefix: yO.prefix,
+            style: yO.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === YY) yY.delete(QY.eId);
-          else if ("startIncomeTicking" === YY) {
-            const YY = {
-              baseNametag: QY.baseNametag,
-              accumulatedIncome: BigInt(QY.accumulatedIncome),
-              incomePerSecond: BigInt(QY.incomePerSecond),
+          else if ("stopCountdown" === OO) HO.delete(yO.eId);
+          else if ("startIncomeTicking" === OO) {
+            const OO = {
+              baseNametag: yO.baseNametag,
+              accumulatedIncome: BigInt(yO.accumulatedIncome),
+              incomePerSecond: BigInt(yO.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            pY.set(QY.eId, YY), qY(BY, VY, QY.eId, YY, YY.accumulatedIncome)
-          } else "stopIncomeTicking" === YY && pY.delete(QY.eId) && BY.setOtherEntitySetting(VY, QY.eId, "nameTagInfo", {
+            QO.set(yO.eId, OO), nO(dO, BO, yO.eId, OO, OO.accumulatedIncome)
+          } else "stopIncomeTicking" === OO && QO.delete(yO.eId) && dO.setOtherEntitySetting(BO, yO.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (YY, QY, bY, lY, HY, vY) => {
-          if (vY && "Mesh" === BY.getEntityType(vY)) {
-            const QY = BY.getEntityName(vY);
-            "Upgrades" === QY ? BY.openShop(YY, !1, "Upgrades") : "Items" === QY ? BY.openShop(YY, !1, "Items") : "Prestige" === QY ? BY.openShop(YY, !1, "Prestige") : "Collections" === QY ? BY.openShop(YY, !1, "Collections") : "Base Skins" === QY ? BY.openShop(YY, !1, "Base Skins") : "Gauntlet" === QY ? BY.openShop(YY, !1, "Gauntlet") : "Diamond Shop" === QY && BY.openShop(YY, !1, "Diamond Shop")
+        onPlayerAltAction: (OO, yO, EO, kO, LO, zO) => {
+          if (zO && "Mesh" === dO.getEntityType(zO)) {
+            const yO = dO.getEntityName(zO);
+            "Upgrades" === yO ? dO.openShop(OO, !1, "Upgrades") : "Items" === yO ? dO.openShop(OO, !1, "Items") : "Prestige" === yO ? dO.openShop(OO, !1, "Prestige") : "Collections" === yO ? dO.openShop(OO, !1, "Collections") : "Base Skins" === yO ? dO.openShop(OO, !1, "Base Skins") : "Gauntlet" === yO ? dO.openShop(OO, !1, "Gauntlet") : "Diamond Shop" === yO && dO.openShop(OO, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  38443: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => HY,
-      g: () => qY
+  38142: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO,
+      c: () => nO
     });
-    const lY = [{
+    const kO = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function HY(YY) {
-      let QY, bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof YY) {
-        if (!Number.isFinite(YY)) return "0";
-        if (Math.abs(YY) < 100) {
-          const QY = YY < 0 ? "-" : "",
-            bY = Math.abs(YY);
-          return bY >= 10 ? `${QY}${bY.toFixed(1).replace(/\.0$/,"")}` : `${QY}${bY.toFixed(2).replace(/\.?0+$/,"")}`
+    function LO(OO) {
+      let yO, EO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof OO) {
+        if (!Number.isFinite(OO)) return "0";
+        if (Math.abs(OO) < 100) {
+          const yO = OO < 0 ? "-" : "",
+            EO = Math.abs(OO);
+          return EO >= 10 ? `${yO}${EO.toFixed(1).replace(/\.0$/,"")}` : `${yO}${EO.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        QY = BigInt(Math.floor(YY))
-      } else QY = YY;
-      const HY = QY < 0n ? -QY : QY,
-        vY = QY < 0n ? "-" : "",
-        qY = HY.toString();
-      if (qY.length <= bY) return `${vY}${qY}`;
-      const BY = 3 * Math.floor((qY.length - 1) / 3);
-      if (BY < 3) return `${vY}${qY}`;
-      if (BY > 3 * lY.length) {
-        const YY = qY[0],
-          QY = qY.slice(1, 3).replace(/0+$/, "");
-        return `${vY}${QY?`${YY}.${QY}`:YY}e${qY.length-1}`
+        yO = BigInt(Math.floor(OO))
+      } else yO = OO;
+      const LO = yO < 0n ? -yO : yO,
+        zO = yO < 0n ? "-" : "",
+        nO = LO.toString();
+      if (nO.length <= EO) return `${zO}${nO}`;
+      const dO = 3 * Math.floor((nO.length - 1) / 3);
+      if (dO < 3) return `${zO}${nO}`;
+      if (dO > 3 * kO.length) {
+        const OO = nO[0],
+          yO = nO.slice(1, 3).replace(/0+$/, "");
+        return `${zO}${yO?`${OO}.${yO}`:OO}e${nO.length-1}`
       }
       const {
-        threshold: VY,
-        suffix: yY
-      } = lY[lY.length - BY / 3], pY = HY / VY, ZY = Number(1000n * (HY % VY) / VY), fY = Number(pY) + ZY / 1e3;
-      let CY;
-      return CY = fY >= 100 ? Math.floor(fY).toString() : fY >= 10 ? fY.toFixed(1).replace(/\.0$/, "") : fY.toFixed(2).replace(/\.?0+$/, ""), `${vY}${CY}${yY}`
+        threshold: BO,
+        suffix: HO
+      } = kO[kO.length - dO / 3], QO = LO / BO, hO = Number(1000n * (LO % BO) / BO), VO = Number(QO) + hO / 1e3;
+      let tO;
+      return tO = VO >= 100 ? Math.floor(VO).toString() : VO >= 10 ? VO.toFixed(1).replace(/\.0$/, "") : VO.toFixed(2).replace(/\.?0+$/, ""), `${zO}${tO}${HO}`
     }
-    const vY = lY.map((YY => {
+    const zO = kO.map((OO => {
       let {
-        threshold: QY,
-        suffix: bY
-      } = YY;
+        threshold: yO,
+        suffix: EO
+      } = OO;
       return {
-        threshold: Number(QY),
-        suffix: bY
+        threshold: Number(yO),
+        suffix: EO
       }
-    })).filter((YY => {
+    })).filter((OO => {
       let {
-        threshold: QY
-      } = YY;
-      return Number.isFinite(QY)
+        threshold: yO
+      } = OO;
+      return Number.isFinite(yO)
     }));
 
-    function qY(YY) {
-      const QY = Math.abs(YY),
-        bY = YY < 0 ? "-" : "";
+    function nO(OO) {
+      const yO = Math.abs(OO),
+        EO = OO < 0 ? "-" : "";
       for (const {
-          threshold: lY,
-          suffix: HY
+          threshold: kO,
+          suffix: LO
         }
-        of vY)
-        if (QY >= lY) {
-          const YY = QY / lY;
-          if (YY >= 1e3) return `${bY}${QY.toExponential(2).replace("e+","e")}`;
-          let vY;
-          return vY = YY >= 100 ? Math.floor(YY).toString() : YY >= 10 ? YY.toFixed(1).replace(/\.0$/, "") : YY.toFixed(2).replace(/\.?0+$/, ""), `${bY}${vY}${HY}`
-        } return `${bY}${QY}`
+        of zO)
+        if (yO >= kO) {
+          const OO = yO / kO;
+          if (OO >= 1e3) return `${EO}${yO.toExponential(2).replace("e+","e")}`;
+          let zO;
+          return zO = OO >= 100 ? Math.floor(OO).toString() : OO >= 10 ? OO.toFixed(1).replace(/\.0$/, "") : OO.toFixed(2).replace(/\.?0+$/, ""), `${EO}${zO}${LO}`
+        } return `${EO}${yO}`
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

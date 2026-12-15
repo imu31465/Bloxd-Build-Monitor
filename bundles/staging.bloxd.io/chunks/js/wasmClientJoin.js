@@ -1,31 +1,31 @@
 export const id = 80;
 export const ids = [80];
 export const modules = {
-  43179: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => HY,
-      d: () => pY
+  42833: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO,
+      e: () => QO
     });
-    const lY = new TextDecoder;
+    const kO = new TextDecoder;
 
-    function HY(YY) {
-      const QY = new vY(YY),
-        bY = QY.value();
-      if (QY.at !== YY.length) throw new Error(`msgpack: ${YY.length-QY.at} bytes after the value`);
-      return bY
+    function LO(OO) {
+      const yO = new zO(OO),
+        EO = yO.value();
+      if (yO.at !== OO.length) throw new Error(`msgpack: ${OO.length-yO.at} bytes after the value`);
+      return EO
     }
-    class vY {
-      constructor(YY) {
-        this.bytes = YY, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(YY.buffer, YY.byteOffset, YY.byteLength)
+    class zO {
+      constructor(OO) {
+        this.bytes = OO, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(OO.buffer, OO.byteOffset, OO.byteLength)
       }
       value() {
-        const YY = this.u8();
-        if (YY <= 127) return YY;
-        if (YY >= 224) return YY - 256;
-        if (YY >= 128 && YY <= 143) return this.map(15 & YY);
-        if (YY >= 144 && YY <= 159) return this.array(15 & YY);
-        if (YY >= 160 && YY <= 191) return this.str(31 & YY);
-        switch (YY) {
+        const OO = this.u8();
+        if (OO <= 127) return OO;
+        if (OO >= 224) return OO - 256;
+        if (OO >= 128 && OO <= 143) return this.map(15 & OO);
+        if (OO >= 144 && OO <= 159) return this.array(15 & OO);
+        if (OO >= 160 && OO <= 191) return this.str(31 & OO);
+        switch (OO) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${YY.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${OO.toString(16)} at ${this.at-1}`)
         }
       }
-      take(YY) {
-        const QY = this.at;
-        if (QY + YY > this.bytes.length) throw new Error(`msgpack: ${YY} bytes past the end at ${QY}`);
-        return this.at = QY + YY, QY
+      take(OO) {
+        const yO = this.at;
+        if (yO + OO > this.bytes.length) throw new Error(`msgpack: ${OO} bytes past the end at ${yO}`);
+        return this.at = yO + OO, yO
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(YY) {
-        const QY = this.take(8);
-        return YY ? this.view.getBigInt64(QY, !1) : this.view.getBigUint64(QY, !1)
+      int64(OO) {
+        const yO = this.take(8);
+        return OO ? this.view.getBigInt64(yO, !1) : this.view.getBigUint64(yO, !1)
       }
-      str(YY) {
-        const QY = this.take(YY),
-          bY = this.bytes;
-        if (YY < 16) {
-          let HY = "";
-          for (let vY = QY; vY < QY + YY; vY++) {
-            const qY = bY[vY];
-            if (qY >= 128) return lY.decode(bY.subarray(QY, QY + YY));
-            HY += String.fromCharCode(qY)
+      str(OO) {
+        const yO = this.take(OO),
+          EO = this.bytes;
+        if (OO < 16) {
+          let LO = "";
+          for (let zO = yO; zO < yO + OO; zO++) {
+            const nO = EO[zO];
+            if (nO >= 128) return kO.decode(EO.subarray(yO, yO + OO));
+            LO += String.fromCharCode(nO)
           }
-          return HY
+          return LO
         }
-        return lY.decode(bY.subarray(QY, QY + YY))
+        return kO.decode(EO.subarray(yO, yO + OO))
       }
-      bin(YY) {
-        const QY = this.take(YY);
-        return this.bytes.subarray(QY, QY + YY)
+      bin(OO) {
+        const yO = this.take(OO);
+        return this.bytes.subarray(yO, yO + OO)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(YY) {
+      array(OO) {
         this.enter();
-        const QY = [];
-        for (let bY = 0; bY < YY; bY++) QY.push(this.value());
-        return this.depth--, QY
+        const yO = [];
+        for (let EO = 0; EO < OO; EO++) yO.push(this.value());
+        return this.depth--, yO
       }
-      map(YY) {
+      map(OO) {
         this.enter();
-        const QY = {};
-        for (let bY = 0; bY < YY; bY++) {
-          const YY = this.value(),
-            bY = this.value();
-          QY["__proto__" === YY ? "__proto_" : String(YY)] = bY
+        const yO = {};
+        for (let EO = 0; EO < OO; EO++) {
+          const OO = this.value(),
+            EO = this.value();
+          yO["__proto__" === OO ? "__proto_" : String(OO)] = EO
         }
-        return this.depth--, QY
+        return this.depth--, yO
       }
-      ext(YY) {
-        const QY = this.view.getInt8(this.take(1)),
-          bY = this.take(YY);
-        if (0 !== QY) {
-          if (-1 === QY) {
-            if (1 === YY) return new Date(NaN);
-            if (4 === YY) return new Date(1e3 * this.view.getUint32(bY, !1));
-            if (8 === YY) {
-              const YY = this.view.getUint32(bY, !1),
-                QY = YY >>> 2,
-                lY = 4294967296 * (3 & YY) + this.view.getUint32(bY + 4, !1);
-              return new Date(1e3 * lY + QY / 1e6)
+      ext(OO) {
+        const yO = this.view.getInt8(this.take(1)),
+          EO = this.take(OO);
+        if (0 !== yO) {
+          if (-1 === yO) {
+            if (1 === OO) return new Date(NaN);
+            if (4 === OO) return new Date(1e3 * this.view.getUint32(EO, !1));
+            if (8 === OO) {
+              const OO = this.view.getUint32(EO, !1),
+                yO = OO >>> 2,
+                kO = 4294967296 * (3 & OO) + this.view.getUint32(EO + 4, !1);
+              return new Date(1e3 * kO + yO / 1e6)
             }
-            if (12 === YY) {
-              const YY = this.view.getUint32(bY, !1),
-                QY = 4294967296 * this.view.getInt32(bY + 4, !1) + this.view.getUint32(bY + 8, !1);
-              return new Date(1e3 * QY + YY / 1e6)
+            if (12 === OO) {
+              const OO = this.view.getUint32(EO, !1),
+                yO = 4294967296 * this.view.getInt32(EO + 4, !1) + this.view.getUint32(EO + 8, !1);
+              return new Date(1e3 * yO + OO / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${QY} of ${YY} bytes`)
+          throw new Error(`msgpack: ext type ${yO} of ${OO} bytes`)
         }
       }
     }
-    const qY = new TextEncoder,
-      BY = -(2n ** 63n),
-      VY = 2n ** 63n - 1n,
-      yY = 2n ** 64n - 1n;
+    const nO = new TextEncoder,
+      dO = -(2n ** 63n),
+      BO = 2n ** 63n - 1n,
+      HO = 2n ** 64n - 1n;
 
-    function pY(YY) {
-      const QY = new ZY;
-      return QY.value(YY, 0), QY.bytes()
+    function QO(OO) {
+      const yO = new hO;
+      return yO.value(OO, 0), yO.bytes()
     }
-    class ZY {
+    class hO {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(YY, QY) {
-        if (QY > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof YY) {
+      value(OO, yO) {
+        if (yO > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof OO) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(YY ? 195 : 194);
+            return void this.u8(OO ? 195 : 194);
           case "number":
-            return void this.number(YY);
+            return void this.number(OO);
           case "bigint":
-            return void this.bigint(YY);
+            return void this.bigint(OO);
           case "string":
-            return void this.string(YY);
+            return void this.string(OO);
           case "object":
-            if (null === YY) this.u8(192);
-            else if (YY instanceof Uint8Array) this.head(YY.length, 196, -1, 197, 198), this.room(YY.length), this.buf.set(YY, this.at), this.at += YY.length;
-            else if (Array.isArray(YY)) {
-              this.head(YY.length, 220, 144, 220, 221);
-              for (const bY of YY) this.value(bY, QY + 1)
+            if (null === OO) this.u8(192);
+            else if (OO instanceof Uint8Array) this.head(OO.length, 196, -1, 197, 198), this.room(OO.length), this.buf.set(OO, this.at), this.at += OO.length;
+            else if (Array.isArray(OO)) {
+              this.head(OO.length, 220, 144, 220, 221);
+              for (const EO of OO) this.value(EO, yO + 1)
             } else {
-              var bY, lY;
-              if (Object.getPrototypeOf(YY) !== Object.prototype && null !== Object.getPrototypeOf(YY)) throw new Error(`msgpack: can't encode a ${null!==(bY=null===(lY=YY.constructor)||void 0===lY?void 0:lY.name)&&void 0!==bY?bY:"object"}`);
+              var EO, kO;
+              if (Object.getPrototypeOf(OO) !== Object.prototype && null !== Object.getPrototypeOf(OO)) throw new Error(`msgpack: can't encode a ${null!==(EO=null===(kO=OO.constructor)||void 0===kO?void 0:kO.name)&&void 0!==EO?EO:"object"}`);
               {
-                const bY = Object.keys(YY);
-                this.head(bY.length, 222, 128, 222, 223);
-                for (const lY of bY) this.string(lY), this.value(YY[lY], QY + 1)
+                const EO = Object.keys(OO);
+                this.head(EO.length, 222, 128, 222, 223);
+                for (const kO of EO) this.string(kO), this.value(OO[kO], yO + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof YY)
+            throw new Error("msgpack: can't encode a " + typeof OO)
         }
       }
-      number(YY) {
-        Number.isInteger(YY) && YY >= -2147483648 && YY <= 4294967295 ? YY >= 0 ? YY < 128 ? this.u8(YY) : YY < 256 ? (this.u8(204), this.u8(YY)) : YY < 65536 ? (this.u8(205), this.u16(YY)) : (this.u8(206), this.u32(YY)) : YY >= -32 ? this.u8(YY + 256) : YY >= -128 ? (this.u8(208), this.u8(YY + 256)) : YY >= -32768 ? (this.u8(209), this.u16(YY + 65536)) : (this.u8(210), this.u32(YY >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, YY, !1), this.at += 8)
+      number(OO) {
+        Number.isInteger(OO) && OO >= -2147483648 && OO <= 4294967295 ? OO >= 0 ? OO < 128 ? this.u8(OO) : OO < 256 ? (this.u8(204), this.u8(OO)) : OO < 65536 ? (this.u8(205), this.u16(OO)) : (this.u8(206), this.u32(OO)) : OO >= -32 ? this.u8(OO + 256) : OO >= -128 ? (this.u8(208), this.u8(OO + 256)) : OO >= -32768 ? (this.u8(209), this.u16(OO + 65536)) : (this.u8(210), this.u32(OO >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, OO, !1), this.at += 8)
       }
-      bigint(YY) {
-        const QY = YY >= BY && YY <= VY;
-        if (!QY && (YY < 0n || YY > yY)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(QY ? 211 : 207), this.room(8), QY ? this.view.setBigInt64(this.at, YY, !1) : this.view.setBigUint64(this.at, YY, !1), this.at += 8
+      bigint(OO) {
+        const yO = OO >= dO && OO <= BO;
+        if (!yO && (OO < 0n || OO > HO)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(yO ? 211 : 207), this.room(8), yO ? this.view.setBigInt64(this.at, OO, !1) : this.view.setBigUint64(this.at, OO, !1), this.at += 8
       }
-      string(YY) {
-        const QY = qY.encode(YY);
-        this.head(QY.length, 217, 160, 218, 219), this.room(QY.length), this.buf.set(QY, this.at), this.at += QY.length
+      string(OO) {
+        const yO = nO.encode(OO);
+        this.head(yO.length, 217, 160, 218, 219), this.room(yO.length), this.buf.set(yO, this.at), this.at += yO.length
       }
-      head(YY, QY, bY, lY, HY) {
-        bY >= 0 && YY < (160 === bY ? 32 : 16) ? this.u8(bY | YY) : QY !== lY && YY < 256 ? (this.u8(QY), this.u8(YY)) : YY < 65536 ? (this.u8(lY), this.u16(YY)) : (this.u8(HY), this.u32(YY))
+      head(OO, yO, EO, kO, LO) {
+        EO >= 0 && OO < (160 === EO ? 32 : 16) ? this.u8(EO | OO) : yO !== kO && OO < 256 ? (this.u8(yO), this.u8(OO)) : OO < 65536 ? (this.u8(kO), this.u16(OO)) : (this.u8(LO), this.u32(OO))
       }
-      room(YY) {
-        if (this.at + YY <= this.buf.length) return;
-        let QY = 2 * this.buf.length;
-        for (; QY < this.at + YY;) QY *= 2;
-        const bY = new Uint8Array(QY);
-        bY.set(this.buf.subarray(0, this.at)), this.buf = bY, this.view = new DataView(bY.buffer)
+      room(OO) {
+        if (this.at + OO <= this.buf.length) return;
+        let yO = 2 * this.buf.length;
+        for (; yO < this.at + OO;) yO *= 2;
+        const EO = new Uint8Array(yO);
+        EO.set(this.buf.subarray(0, this.at)), this.buf = EO, this.view = new DataView(EO.buffer)
       }
-      u8(YY) {
-        this.room(1), this.buf[this.at++] = YY
+      u8(OO) {
+        this.room(1), this.buf[this.at++] = OO
       }
-      u16(YY) {
-        this.room(2), this.view.setUint16(this.at, YY, !1), this.at += 2
+      u16(OO) {
+        this.room(2), this.view.setUint16(this.at, OO, !1), this.at += 2
       }
-      u32(YY) {
-        this.room(4), this.view.setUint32(this.at, YY, !1), this.at += 4
+      u32(OO) {
+        this.room(4), this.view.setUint32(this.at, OO, !1), this.at += 4
       }
     }
   },
-  55754: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      joinRoom: () => ZY,
-      leaveHeldSeat: () => KY,
-      resumeRoom: () => CY
+  55415: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      joinRoom: () => hO,
+      leaveHeldSeat: () => DO,
+      resumeRoom: () => tO
     });
-    var lY = bY(720),
-      HY = bY(1538),
-      vY = bY(9267),
-      qY = bY(43179),
-      BY = bY(7455),
-      VY = bY(41146),
-      yY = bY(43329);
-    const pY = Uint8Array.of(13, ...(0, qY.d)(lY.f));
-    async function ZY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var kO = EO(685),
+      LO = EO(1378),
+      zO = EO(8980),
+      nO = EO(42833),
+      dO = EO(7266),
+      BO = EO(40812),
+      HO = EO(43030);
+    const QO = Uint8Array.of(13, ...(0, nO.e)(kO.d));
+    async function hO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await fY(YY, QY, bY)
-      } catch (HY) {
-        var lY;
-        const vY = await (null === (lY = QY.optionsAfterRefusal) || void 0 === lY ? void 0 : lY.call(QY, HY));
-        if (!vY) throw HY;
-        return fY(YY, {
-          ...QY,
-          joinOptions: vY
+        return await VO(OO, yO, EO)
+      } catch (LO) {
+        var kO;
+        const zO = await (null === (kO = yO.optionsAfterRefusal) || void 0 === kO ? void 0 : kO.call(yO, LO));
+        if (!zO) throw LO;
+        return VO(OO, {
+          ...yO,
+          joinOptions: zO
         }, {
-          ...bY,
+          ...EO,
           early: void 0
         })
       }
     }
-    async function fY(YY, QY, bY) {
-      var lY;
+    async function VO(OO, yO, EO) {
+      var kO;
       const {
-        signal: vY
-      } = bY, qY = () => (0, yY.h)(QY.endpoint, QY.roomName, QY.joinOptions, bY), {
-        early: BY
-      } = bY, VY = BY ? null !== (lY = await BY.take(vY)) && void 0 !== lY ? lY : await BY.reserveInstead(qY, vY) : await qY();
-      return (0, HY.p)(vY), xY(YY, QY.endpoint, VY, bY, !1)
+        signal: zO
+      } = EO, nO = () => (0, HO.g)(yO.endpoint, yO.roomName, yO.joinOptions, EO), {
+        early: dO
+      } = EO, BO = dO ? null !== (kO = await dO.take(zO)) && void 0 !== kO ? kO : await dO.reserveInstead(nO, zO) : await nO();
+      return (0, LO.y)(zO), bO(OO, yO.endpoint, BO, EO, !1)
     }
-    async function CY(YY, QY, bY, lY) {
-      let vY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const qY = await (0, yY.g)(QY, bY, lY, vY);
-      return (0, HY.p)(vY.signal), xY(YY, QY, qY, vY, !0)
-    }
-
-    function oY(YY, QY, bY) {
-      const lY = (0, yY.k)(YY, QY);
-      return bY.createSocket ? bY.createSocket(lY) : new WebSocket(lY)
+    async function tO(OO, yO, EO, kO) {
+      let zO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const nO = await (0, HO.f)(yO, EO, kO, zO);
+      return (0, LO.y)(zO.signal), bO(OO, yO, nO, zO, !0)
     }
 
-    function FY(YY, QY, bY) {
-      var lY;
-      let HY = !1;
-      return (null !== (lY = YY.setTimer) && void 0 !== lY ? lY : (YY, QY) => {
-        setTimeout(YY, QY)
+    function gO(OO, yO, EO) {
+      const kO = (0, HO.k)(OO, yO);
+      return EO.createSocket ? EO.createSocket(kO) : new WebSocket(kO)
+    }
+
+    function wO(OO, yO, EO) {
+      var kO;
+      let LO = !1;
+      return (null !== (kO = OO.setTimer) && void 0 !== kO ? kO : (OO, yO) => {
+        setTimeout(OO, yO)
       })((() => {
-        HY || QY()
-      }), bY), () => {
-        HY = !0
+        LO || yO()
+      }), EO), () => {
+        LO = !0
       }
     }
-    async function xY(YY, QY, bY, lY, qY) {
+    async function bO(OO, yO, EO, kO, nO) {
       const {
-        signal: yY
-      } = lY, ZY = oY(QY, bY, lY);
-      let fY = !1,
-        CY = null,
-        xY = null;
-      const KY = [];
-      let eY = !1,
-        DY = !1;
-      const GY = YY => {
-        var QY;
-        DY = !0, null === (QY = xY) || void 0 === QY || QY.reject(new VY.c("the room socket closed before the resume", "closed", YY.code))
+        signal: HO
+      } = kO, hO = gO(yO, EO, kO);
+      let VO = !1,
+        tO = null,
+        bO = null;
+      const DO = [];
+      let UO = !1,
+        RO = !1;
+      const KO = OO => {
+        var yO;
+        RO = !0, null === (yO = bO) || void 0 === yO || yO.reject(new BO.e("the room socket closed before the resume", "closed", OO.code))
       };
-      qY && ZY.addEventListener("close", GY);
-      const AY = (YY, QY) => {
-          var bY;
-          if (YY === (qY ? BY.D.Resumed : BY.D.Activated)) eY = !0, null === (bY = xY) || void 0 === bY || bY.resolve();
-          else if (!qY || YY !== BY.D.ResumeRefused && YY !== BY.D.Activated)
-            if (YY === BY.D.Error) {
-              var lY;
-              null === (lY = xY) || void 0 === lY || lY.reject(new VY.c(`the room refused the join (code ${QY})`, "roomError", QY))
+      nO && hO.addEventListener("close", KO);
+      const cO = (OO, yO) => {
+          var EO;
+          if (OO === (nO ? dO.C.Resumed : dO.C.Activated)) UO = !0, null === (EO = bO) || void 0 === EO || EO.resolve();
+          else if (!nO || OO !== dO.C.ResumeRefused && OO !== dO.C.Activated)
+            if (OO === dO.C.Error) {
+              var kO;
+              null === (kO = bO) || void 0 === kO || kO.reject(new BO.e(`the room refused the join (code ${yO})`, "roomError", yO))
             } else {
-              var HY;
-              null === (HY = xY) || void 0 === HY || HY.reject(new VY.c("the room socket closed before the join", "closed", QY, null, fY))
+              var LO;
+              null === (LO = bO) || void 0 === LO || LO.reject(new BO.e("the room socket closed before the join", "closed", yO, null, VO))
             }
           else {
-            var vY;
-            null === (vY = xY) || void 0 === vY || vY.reject(new VY.l("the core refused the resume: it held no game"))
+            var zO;
+            null === (zO = bO) || void 0 === zO || zO.reject(new BO.n("the core refused the resume: it held no game"))
           }
         },
-        LY = YY.onConnection(((YY, QY, bY) => {
-          null === CY ? KY.push([YY, QY, bY]) : YY === CY && AY(QY, bY)
+        FO = OO.onConnection(((OO, yO, EO) => {
+          null === tO ? DO.push([OO, yO, EO]) : OO === tO && cO(yO, EO)
         })),
-        mY = YY.attachSocket(ZY);
-      if (null === mY) throw LY(), new VY.c("the core could not take the room socket", "attach");
-      var PY;
-      (CY = mY, qY) && (null === (PY = lY.onAttached) || void 0 === PY || PY.call(lY));
-      const rY = qY ? null : new vY.c((() => {
-        var QY, bY;
-        null === (QY = YY.flushNet) || void 0 === QY || QY.call(YY), null === (bY = xY) || void 0 === bY || bY.reject(new vY.d(fY ? "socket" : "socket_unopened"))
+        fO = OO.attachSocket(hO);
+      if (null === fO) throw FO(), new BO.e("the core could not take the room socket", "attach");
+      var GO;
+      (tO = fO, nO) && (null === (GO = kO.onAttached) || void 0 === GO || GO.call(kO));
+      const ZO = nO ? null : new zO.b((() => {
+        var yO, EO;
+        null === (yO = OO.flushNet) || void 0 === yO || yO.call(OO), null === (EO = bO) || void 0 === EO || EO.reject(new zO.e(VO ? "socket" : "socket_unopened"))
       }));
-      ZY.addEventListener("open", (() => {
-        fY = !0, null === rY || void 0 === rY || rY.socketOpened()
+      hO.addEventListener("open", (() => {
+        VO = !0, null === ZO || void 0 === ZO || ZO.socketOpened()
       }), {
         once: !0
       });
-      let jY = !1;
-      const cY = () => {
-        if (jY) return;
-        if (jY = !0, LY(), qY && (ZY.removeEventListener("close", GY), !eY && !(null !== yY && void 0 !== yY && yY.aborted && (0, HY.e)(yY) instanceof VY.n))) return void(DY || YY.closeSocket(mY));
-        eY && YY.leaveRoom(mY) || YY.sendRaw(mY, VY.g) ? FY(lY, (() => {
-          YY.closeSocket(mY)
-        }), VY.d) : YY.closeSocket(mY)
+      let vO = !1;
+      const JO = () => {
+        if (vO) return;
+        if (vO = !0, FO(), nO && (hO.removeEventListener("close", KO), !UO && !(null !== HO && void 0 !== HO && HO.aborted && (0, LO.f)(HO) instanceof BO.p))) return void(RO || OO.closeSocket(fO));
+        UO && OO.leaveRoom(fO) || OO.sendRaw(fO, BO.j) ? wO(kO, (() => {
+          OO.closeSocket(fO)
+        }), BO.f) : OO.closeSocket(fO)
       };
       try {
-        await new Promise(((QY, bY) => {
-          const lY = () => {
-            var QY;
-            qY && (null === (QY = YY.flushNet) || void 0 === QY || QY.call(YY));
-            bY((0, HY.e)(yY))
+        await new Promise(((yO, EO) => {
+          const kO = () => {
+            var yO;
+            nO && (null === (yO = OO.flushNet) || void 0 === yO || yO.call(OO));
+            EO((0, LO.f)(HO))
           };
-          null === yY || void 0 === yY || yY.addEventListener("abort", lY, {
+          null === HO || void 0 === HO || HO.addEventListener("abort", kO, {
             once: !0
-          }), xY = {
+          }), bO = {
             resolve: () => {
-              null === yY || void 0 === yY || yY.removeEventListener("abort", lY), QY()
+              null === HO || void 0 === HO || HO.removeEventListener("abort", kO), yO()
             },
-            reject: YY => {
-              null === yY || void 0 === yY || yY.removeEventListener("abort", lY), bY(YY)
+            reject: OO => {
+              null === HO || void 0 === HO || HO.removeEventListener("abort", kO), EO(OO)
             }
           };
-          for (const [YY, HY, vY] of KY.splice(0)) YY === CY && AY(HY, vY)
-        })), null === rY || void 0 === rY || rY.answered()
-      } catch (hY) {
-        throw cY(), hY
+          for (const [OO, LO, zO] of DO.splice(0)) OO === tO && cO(LO, zO)
+        })), null === ZO || void 0 === ZO || ZO.answered()
+      } catch (pO) {
+        throw JO(), pO
       } finally {
-        null === rY || void 0 === rY || rY.stop()
+        null === ZO || void 0 === ZO || ZO.stop()
       }
-      qY && ZY.removeEventListener("close", GY);
+      nO && hO.removeEventListener("close", KO);
       return {
-        conn: mY,
-        seat: bY,
-        leave: cY,
+        conn: fO,
+        seat: EO,
+        leave: JO,
         detach: () => {
-          jY = !0, LY()
+          vO = !0, FO()
         },
-        endJoinAd: () => !jY && YY.sendRaw(mY, pY)
+        endJoinAd: () => !vO && OO.sendRaw(fO, QO)
       }
     }
-    async function KY(YY, QY, bY) {
-      let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function DO(OO, yO, EO) {
+      let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const HY = oY(YY, await (0, yY.g)(YY, QY, bY, lY), lY);
-        HY.binaryType = "arraybuffer", await new Promise((YY => {
-          const QY = FY(lY, (() => {
-            HY.close(), YY()
-          }), VY.d);
-          HY.addEventListener("open", (() => {
-            HY.send(VY.g)
-          })), HY.addEventListener("close", (() => {
-            QY(), YY()
+        const LO = gO(OO, await (0, HO.f)(OO, yO, EO, kO), kO);
+        LO.binaryType = "arraybuffer", await new Promise((OO => {
+          const yO = wO(kO, (() => {
+            LO.close(), OO()
+          }), BO.f);
+          LO.addEventListener("open", (() => {
+            LO.send(BO.j)
+          })), LO.addEventListener("close", (() => {
+            yO(), OO()
           }))
         }))
-      } catch (HY) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", HY)
+      } catch (LO) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", LO)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

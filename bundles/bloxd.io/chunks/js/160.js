@@ -1,183 +1,183 @@
 export const id = 160;
 export const ids = [160];
 export const modules = {
-  37971: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY,
-      e: () => fY,
-      f: () => pY,
-      i: () => BY,
-      j: () => ZY,
-      l: () => qY
+  37654: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => BO,
+      h: () => VO,
+      i: () => QO,
+      m: () => dO,
+      p: () => hO,
+      s: () => nO
     });
-    var lY = bY(2297);
-    let HY = !1;
-    const vY = [];
+    var kO = EO(2158);
+    let LO = !1;
+    const zO = [];
 
-    function qY(YY) {
-      if (YY !== HY) {
-        HY = YY;
-        for (const YY of vY) YY()
+    function nO(OO) {
+      if (OO !== LO) {
+        LO = OO;
+        for (const OO of zO) OO()
       }
     }
 
-    function BY(YY) {
-      vY.push(YY)
+    function dO(OO) {
+      zO.push(OO)
     }
 
-    function VY() {
-      return HY
+    function BO() {
+      return LO
     }
-    const yY = [];
+    const HO = [];
 
-    function pY() {
-      for (const YY of yY) YY()
-    }
-
-    function ZY(YY) {
-      yY.push(YY)
+    function QO() {
+      for (const OO of HO) OO()
     }
 
-    function fY() {
-      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return HY || (0, lY.isTextEntry)(YY)
+    function hO(OO) {
+      HO.push(OO)
+    }
+
+    function VO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return LO || (0, kO.isTextEntry)(OO)
     }
   },
-  11876: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      g: () => vY
+  11625: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => nO,
+      e: () => zO
     });
-    var lY = bY(2525);
-    const HY = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      vY = YY => "string" === typeof YY.icon && "" !== YY.icon && "string" === typeof YY.keycode && HY.test(YY.keycode),
-      qY = YY => "Space" === YY ? "_" : lY.j[YY]
+    var kO = EO(2411);
+    const LO = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      zO = OO => "string" === typeof OO.icon && "" !== OO.icon && "string" === typeof OO.keycode && LO.test(OO.keycode),
+      nO = OO => "Space" === OO ? "_" : kO.i[OO]
   },
-  41476: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => vY,
-      h: () => qY,
-      j: () => BY
+  41137: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO,
+      g: () => nO,
+      j: () => dO
     });
-    let lY = !1;
-    const HY = [];
+    let kO = !1;
+    const LO = [];
 
-    function vY() {
-      return lY
+    function zO() {
+      return kO
     }
 
-    function qY(YY) {
-      if (lY === YY) return !1;
-      lY = YY;
-      for (const QY of HY) QY();
+    function nO(OO) {
+      if (kO === OO) return !1;
+      kO = OO;
+      for (const yO of LO) yO();
       return !0
     }
 
-    function BY(YY) {
-      HY.push(YY)
+    function dO(OO) {
+      LO.push(OO)
     }
   },
-  42171: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => lY
+  41814: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO
     });
-    class lY {
-      constructor(YY) {
-        this.events = YY, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class kO {
+      constructor(OO) {
+        this.events = OO, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(YY, QY) {
-        if (null === YY) return this.recent.length = 0, void this.endEpisode(QY);
-        if (this.sampleSum += YY, this.sampleCount++, this.recent.push(YY), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, YY), this.episode.sum += YY, this.episode.count++), this.recent.length < 5) return;
-        const bY = function(YY) {
-          let QY = 0;
-          for (const bY of YY) QY += bY;
-          return QY / YY.length
+      addSample(OO, yO) {
+        if (null === OO) return this.recent.length = 0, void this.endEpisode(yO);
+        if (this.sampleSum += OO, this.sampleCount++, this.recent.push(OO), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, OO), this.episode.sum += OO, this.episode.count++), this.recent.length < 5) return;
+        const EO = function(OO) {
+          let yO = 0;
+          for (const EO of OO) yO += EO;
+          return yO / OO.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? bY : Math.min(this.minWindowAvg, bY), null === this.episode && bY < 20 ? (this.episode = {
-          startedAtMs: QY - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? EO : Math.min(this.minWindowAvg, EO), null === this.episode && EO < 20 ? (this.episode = {
+          startedAtMs: yO - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * bY,
+          sum: 5 * EO,
           count: 5
-        }, this.events.onEpisodeStarted(bY)) : null !== this.episode && bY >= 25 && this.endEpisode(QY)
+        }, this.events.onEpisodeStarted(EO)) : null !== this.episode && EO >= 25 && this.endEpisode(yO)
       }
-      endEpisode(YY) {
+      endEpisode(OO) {
         if (null === this.episode) return;
         const {
-          startedAtMs: QY,
-          minFps: bY,
-          sum: lY,
-          count: HY
+          startedAtMs: yO,
+          minFps: EO,
+          sum: kO,
+          count: LO
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: QY,
-          durationMs: YY - QY,
-          minFps: vY(bY),
-          avgFps: vY(lY / HY)
+          startedAtMs: yO,
+          durationMs: OO - yO,
+          minFps: zO(EO),
+          avgFps: zO(kO / LO)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: HY(this.minWindowAvg),
-          fps_avg_bucket: HY(this.sampleSum / this.sampleCount)
+          fps_min_bucket: LO(this.minWindowAvg),
+          fps_avg_bucket: LO(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function HY(YY) {
-      return YY < 15 ? "<15" : YY < 30 ? "15-30" : YY < 50 ? "30-50" : "50+"
+    function LO(OO) {
+      return OO < 15 ? "<15" : OO < 30 ? "15-30" : OO < 50 ? "30-50" : "50+"
     }
 
-    function vY(YY) {
-      return Math.round(10 * YY) / 10
+    function zO(OO) {
+      return Math.round(10 * OO) / 10
     }
   },
-  42149: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => HY
+  41781: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO
     });
-    var lY = bY(1676);
+    var kO = EO(1516);
 
-    function HY(YY) {
-      if ("error" === YY.type) {
+    function LO(OO) {
+      if ("error" === OO.type) {
         const {
-          error: QY,
-          filename: bY
-        } = YY;
-        return QY instanceof Error && (bY.startsWith(window.location.origin) || bY.startsWith("wasm://"))
+          error: yO,
+          filename: EO
+        } = OO;
+        return yO instanceof Error && (EO.startsWith(window.location.origin) || EO.startsWith("wasm://"))
       }
-      const QY = YY.reason;
-      if (QY instanceof Error) {
-        var bY;
-        const YY = `${QY.name}: ${QY.message}`;
-        return !(0, lY.r)(null !== (bY = QY.stack) && void 0 !== bY ? bY : "") && !(0, lY.k)(YY) && !(0, lY.n)(YY)
+      const yO = OO.reason;
+      if (yO instanceof Error) {
+        var EO;
+        const OO = `${yO.name}: ${yO.message}`;
+        return !(0, kO.q)(null !== (EO = yO.stack) && void 0 !== EO ? EO : "") && !(0, kO.i)(OO) && !(0, kO.m)(OO)
       }
-      return "string" === typeof QY && !(0, lY.k)(QY)
+      return "string" === typeof yO && !(0, kO.i)(yO)
     }
   },
-  42152: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => gY
+  41790: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => sO
     });
-    var lY = bY(16),
-      HY = bY(2569),
-      vY = bY(41476),
-      qY = bY(18),
-      BY = bY(2092),
-      VY = bY(42154),
-      yY = bY(37971),
-      pY = bY(11876),
-      ZY = bY(2193),
-      fY = bY(41558),
-      CY = bY(3213),
-      oY = bY(42157),
-      FY = bY(2520),
-      xY = bY(29),
-      KY = bY(42085),
-      eY = bY(9307),
-      DY = bY(5418),
-      GY = bY(55);
-    const AY = [...Object.values(GY.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      LY = {
+    var kO = EO(21),
+      LO = EO(2463),
+      zO = EO(41137),
+      nO = EO(24),
+      dO = EO(1962),
+      BO = EO(41797),
+      HO = EO(37654),
+      QO = EO(11625),
+      hO = EO(2070),
+      VO = EO(41225),
+      tO = EO(3154),
+      gO = EO(41804),
+      wO = EO(2407),
+      bO = EO(32),
+      DO = EO(41735),
+      UO = EO(9021),
+      RO = EO(5292),
+      KO = EO(50);
+    const cO = [...Object.values(KO.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      FO = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -189,34 +189,34 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    const mY = [
+    const fO = [
       [1, "Mouse1"],
       [4, "Mouse2"],
       [2, "Mouse3"],
       [8, "Mouse4"],
       [16, "Mouse5"]
     ];
-    class PY {
-      constructor(YY) {
-        this.source = YY, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(eY.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, YY.onBindingsChanged((() => {
+    class GO {
+      constructor(OO) {
+        this.source = OO, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(UO.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, OO.onBindingsChanged((() => {
           this.keyTable = null
-        })), YY.onPlayStateChanged((() => {
+        })), OO.onPlayStateChanged((() => {
           this.playStateChanged()
         }))
       }
-      onKey(YY) {
-        return jY(this.keyListeners, YY)
+      onKey(OO) {
+        return vO(this.keyListeners, OO)
       }
-      onUnboundKey(YY) {
-        return this.onKey(((QY, bY, lY, HY, vY, qY) => {
-          bY && HY && !lY && YY(QY, qY)
+      onUnboundKey(OO) {
+        return this.onKey(((yO, EO, kO, LO, zO, nO) => {
+          EO && LO && !kO && OO(yO, nO)
         }))
       }
-      onActions(YY) {
-        return jY(this.actionsListeners, YY)
+      onActions(OO) {
+        return vO(this.actionsListeners, OO)
       }
-      onPointerLock(YY) {
-        return jY(this.pointerLockListeners, YY)
+      onPointerLock(OO) {
+        return vO(this.pointerLockListeners, OO)
       }
       getActionBits() {
         return this.actionBits
@@ -226,448 +226,448 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const YY = this.source.now();
-        for (const [QY, bY] of this.pointersDown) {
-          if (YY - bY < DY.i) return !0;
-          this.pointersDown.delete(QY)
+        const OO = this.source.now();
+        for (const [yO, EO] of this.pointersDown) {
+          if (OO - EO < RO.i) return !0;
+          this.pointersDown.delete(yO)
         }
         return !1
       }
-      listen(YY, QY) {
-        this.doc = QY, this.typingTarget = QY.activeElement, this.typing = this.source.isTyping(QY.activeElement), this.pointerLocked = null !== QY.pointerLockElement;
-        const bY = {
+      listen(OO, yO) {
+        this.doc = yO, this.typingTarget = yO.activeElement, this.typing = this.source.isTyping(yO.activeElement), this.pointerLocked = null !== yO.pointerLockElement;
+        const EO = {
           capture: !0,
           passive: !0
         };
-        YY.addEventListener("keydown", (YY => {
-          this.updateTyping(rY(YY)), YY.isComposing || this.typing || this.keyDown(YY.code, YY.altKey || YY.ctrlKey || YY.metaKey)
-        }), bY), YY.addEventListener("keyup", (YY => {
-          this.typing || ("MetaLeft" === YY.code || "MetaRight" === YY.code ? this.releaseAll() : this.keyUp((0, eY.g)(YY.code)))
-        }), bY);
-        const lY = YY => {
-          if ("pointerdown" === YY.type ? this.pointersDown.set(YY.pointerId, this.source.now()) : "pointerup" === YY.type && this.pointersDown.delete(YY.pointerId), "mouse" === YY.pointerType && YY.isTrusted) {
-            const QY = ("pointerdown" === YY.type || 0 !== this.gameButtons) && this.source.isOnGame(rY(YY));
-            this.setMouseButtons(YY.buttons, YY.altKey || YY.ctrlKey || YY.metaKey, QY)
+        OO.addEventListener("keydown", (OO => {
+          this.updateTyping(ZO(OO)), OO.isComposing || this.typing || this.keyDown(OO.code, OO.altKey || OO.ctrlKey || OO.metaKey)
+        }), EO), OO.addEventListener("keyup", (OO => {
+          this.typing || ("MetaLeft" === OO.code || "MetaRight" === OO.code ? this.releaseAll() : this.keyUp((0, UO.f)(OO.code)))
+        }), EO);
+        const kO = OO => {
+          if ("pointerdown" === OO.type ? this.pointersDown.set(OO.pointerId, this.source.now()) : "pointerup" === OO.type && this.pointersDown.delete(OO.pointerId), "mouse" === OO.pointerType && OO.isTrusted) {
+            const yO = ("pointerdown" === OO.type || 0 !== this.gameButtons) && this.source.isOnGame(ZO(OO));
+            this.setMouseButtons(OO.buttons, OO.altKey || OO.ctrlKey || OO.metaKey, yO)
           }
         };
-        YY.addEventListener("pointerdown", lY, bY), YY.addEventListener("pointermove", lY, bY), YY.addEventListener("pointerup", lY, bY), YY.addEventListener("pointercancel", (YY => {
-          this.pointersDown.delete(YY.pointerId)
-        }), bY), YY.addEventListener("focusin", (YY => {
-          this.updateTyping(rY(YY))
-        }), bY), YY.addEventListener("focusout", (YY => {
-          this.updateTyping(YY.relatedTarget)
-        }), bY), YY.addEventListener("blur", (QY => {
-          QY.target === YY && this.releaseAll()
-        }), bY), QY.addEventListener("visibilitychange", (() => {
-          QY.hidden && this.releaseAll()
-        })), QY.addEventListener("pointerlockchange", (() => {
-          const YY = null !== QY.pointerLockElement;
-          if (YY !== this.pointerLocked) {
-            this.pointerLocked = YY;
-            const QY = this.source.now();
-            for (const bY of this.pointerLockListeners) bY(YY, QY)
+        OO.addEventListener("pointerdown", kO, EO), OO.addEventListener("pointermove", kO, EO), OO.addEventListener("pointerup", kO, EO), OO.addEventListener("pointercancel", (OO => {
+          this.pointersDown.delete(OO.pointerId)
+        }), EO), OO.addEventListener("focusin", (OO => {
+          this.updateTyping(ZO(OO))
+        }), EO), OO.addEventListener("focusout", (OO => {
+          this.updateTyping(OO.relatedTarget)
+        }), EO), OO.addEventListener("blur", (yO => {
+          yO.target === OO && this.releaseAll()
+        }), EO), yO.addEventListener("visibilitychange", (() => {
+          yO.hidden && this.releaseAll()
+        })), yO.addEventListener("pointerlockchange", (() => {
+          const OO = null !== yO.pointerLockElement;
+          if (OO !== this.pointerLocked) {
+            this.pointerLocked = OO;
+            const yO = this.source.now();
+            for (const EO of this.pointerLockListeners) EO(OO, yO)
           }
         }))
       }
-      keyDown(YY, QY) {
-        const bY = (0, eY.g)(YY);
-        if (0 === this.held[bY]) {
-          const YY = this.source.now();
-          this.press(bY, QY, YY) && this.updateActionBits(YY)
+      keyDown(OO, yO) {
+        const EO = (0, UO.f)(OO);
+        if (0 === this.held[EO]) {
+          const OO = this.source.now();
+          this.press(EO, yO, OO) && this.updateActionBits(OO)
         }
       }
-      keyUp(YY) {
-        const QY = this.source.now();
-        this.release(YY, QY) && this.updateActionBits(QY)
+      keyUp(OO) {
+        const yO = this.source.now();
+        this.release(OO, yO) && this.updateActionBits(yO)
       }
-      setMouseButtons(YY, QY, bY) {
-        const lY = YY ^ this.mouseButtons;
-        if (0 === lY) return;
-        const HY = lY & YY;
-        this.gameButtons = this.gameButtons & ~HY & YY | (bY ? HY : 0), this.mouseButtons = YY, this.mouseShortcut = QY;
-        for (const [vY, qY] of mY) 0 !== (lY & vY) && (0 === (YY & vY) ? this.keyUp((0, eY.g)(qY)) : !this.typing && this.source.isInPlay() && this.keyDown(qY, QY))
+      setMouseButtons(OO, yO, EO) {
+        const kO = OO ^ this.mouseButtons;
+        if (0 === kO) return;
+        const LO = kO & OO;
+        this.gameButtons = this.gameButtons & ~LO & OO | (EO ? LO : 0), this.mouseButtons = OO, this.mouseShortcut = yO;
+        for (const [zO, nO] of fO) 0 !== (kO & zO) && (0 === (OO & zO) ? this.keyUp((0, UO.f)(nO)) : !this.typing && this.source.isInPlay() && this.keyDown(nO, yO))
       }
       reconcile() {
-        const YY = this.playStateChangedAtMs,
-          QY = this.typingTarget;
-        if (this.updateTyping(function(YY) {
-            return !1 === (null === YY || void 0 === YY ? void 0 : YY.isConnected)
-          }(QY) && null !== this.doc ? this.doc.activeElement : QY), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const bY = Math.max(YY, this.lastRecordMs);
-        for (let lY = 0; lY < this.held.length; lY++) {
-          const YY = this.held[lY] - 1;
-          YY >= 0 && 0 === (2 & YY) && (this.held[lY] = 1 + (8 | YY))
+        const OO = this.playStateChangedAtMs,
+          yO = this.typingTarget;
+        if (this.updateTyping(function(OO) {
+            return !1 === (null === OO || void 0 === OO ? void 0 : OO.isConnected)
+          }(yO) && null !== this.doc ? this.doc.activeElement : yO), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const EO = Math.max(OO, this.lastRecordMs);
+        for (let kO = 0; kO < this.held.length; kO++) {
+          const OO = this.held[kO] - 1;
+          OO >= 0 && 0 === (2 & OO) && (this.held[kO] = 1 + (8 | OO))
         }
-        for (const [lY, HY] of mY) {
-          const YY = (0, eY.g)(HY);
-          0 !== (this.gameButtons & lY) && 0 === this.held[YY] && this.press(YY, this.mouseShortcut, bY)
+        for (const [kO, LO] of fO) {
+          const OO = (0, UO.f)(LO);
+          0 !== (this.gameButtons & kO) && 0 === this.held[OO] && this.press(OO, this.mouseShortcut, EO)
         }
-        this.updateActionBits(bY)
+        this.updateActionBits(EO)
       }
       releaseAll() {
         this.pointersDown.clear();
-        const YY = this.source.now();
-        let QY = !1;
-        for (let bY = 0; this.heldCount > 0 && bY < this.held.length; bY++) QY = this.release(bY, YY) || QY;
-        this.mouseButtons = 0, this.gameButtons = 0, QY && this.updateActionBits(YY)
+        const OO = this.source.now();
+        let yO = !1;
+        for (let EO = 0; this.heldCount > 0 && EO < this.held.length; EO++) yO = this.release(EO, OO) || yO;
+        this.mouseButtons = 0, this.gameButtons = 0, yO && this.updateActionBits(OO)
       }
-      press(YY, QY, bY) {
-        const lY = this.source.isInPlay(),
-          HY = lY ? this.getKeyTable() : null,
-          vY = null === HY || QY || 1 === HY.bound[YY],
-          qY = null !== HY && 0 !== HY.actionBits[YY];
-        return this.held[YY] = 1 + (vY ? 1 : 0) + (lY ? 2 : 0) + (qY ? 4 : 0), this.heldCount++, this.emit(YY, !0, vY, lY, qY, bY), qY
+      press(OO, yO, EO) {
+        const kO = this.source.isInPlay(),
+          LO = kO ? this.getKeyTable() : null,
+          zO = null === LO || yO || 1 === LO.bound[OO],
+          nO = null !== LO && 0 !== LO.actionBits[OO];
+        return this.held[OO] = 1 + (zO ? 1 : 0) + (kO ? 2 : 0) + (nO ? 4 : 0), this.heldCount++, this.emit(OO, !0, zO, kO, nO, EO), nO
       }
       playStateChanged() {
         null === this.playStateChangedAtMs && setTimeout((() => {
           this.reconcile()
         }), 0), this.playStateChangedAtMs = this.source.now()
       }
-      release(YY, QY) {
-        const bY = this.held[YY];
-        return 0 !== bY && (this.held[YY] = 0, this.heldCount--, this.emit(YY, !1, 0 !== (bY - 1 & 1), 0 !== (bY - 1 & 2), 0 !== (bY - 1 & 4), QY), 0 !== (bY - 1 & 10))
+      release(OO, yO) {
+        const EO = this.held[OO];
+        return 0 !== EO && (this.held[OO] = 0, this.heldCount--, this.emit(OO, !1, 0 !== (EO - 1 & 1), 0 !== (EO - 1 & 2), 0 !== (EO - 1 & 4), yO), 0 !== (EO - 1 & 10))
       }
-      updateActionBits(YY) {
-        let QY = 0;
+      updateActionBits(OO) {
+        let yO = 0;
         if (this.heldCount > 0) {
-          const YY = this.getKeyTable().actionBits;
-          for (let bY = 0; bY < this.held.length; bY++) {
-            const lY = this.held[bY];
-            0 !== lY && 0 !== (lY - 1 & 10) && (QY |= YY[bY])
+          const OO = this.getKeyTable().actionBits;
+          for (let EO = 0; EO < this.held.length; EO++) {
+            const kO = this.held[EO];
+            0 !== kO && 0 !== (kO - 1 & 10) && (yO |= OO[EO])
           }
         }
-        if (QY !== this.actionBits) {
-          this.actionBits = QY, this.lastRecordMs = Math.max(this.lastRecordMs, YY);
-          for (const bY of this.actionsListeners) bY(QY, YY)
+        if (yO !== this.actionBits) {
+          this.actionBits = yO, this.lastRecordMs = Math.max(this.lastRecordMs, OO);
+          for (const EO of this.actionsListeners) EO(yO, OO)
         }
       }
       getKeyTable() {
-        return this.keyTable ??= function(YY, QY) {
-          const bY = new Uint8Array(eY.c.length),
-            lY = new Uint16Array(eY.c.length);
-          bY[0] = 1;
-          for (const HY of AY) bY[(0, eY.g)(HY)] = 1;
-          for (const [HY, vY] of Object.entries(YY)) {
-            if (QY.has(HY)) continue;
-            const YY = LY[HY],
-              qY = void 0 === YY ? 0 : (0, eY.m)(YY);
-            for (const QY of vY) {
-              const YY = (0, eY.g)(QY);
-              bY[YY] = 1, 0 !== YY && (lY[YY] |= qY)
+        return this.keyTable ??= function(OO, yO) {
+          const EO = new Uint8Array(UO.c.length),
+            kO = new Uint16Array(UO.c.length);
+          EO[0] = 1;
+          for (const LO of cO) EO[(0, UO.f)(LO)] = 1;
+          for (const [LO, zO] of Object.entries(OO)) {
+            if (yO.has(LO)) continue;
+            const OO = FO[LO],
+              nO = void 0 === OO ? 0 : (0, UO.k)(OO);
+            for (const yO of zO) {
+              const OO = (0, UO.f)(yO);
+              EO[OO] = 1, 0 !== OO && (kO[OO] |= nO)
             }
           }
           return {
-            bound: bY,
-            actionBits: lY
+            bound: EO,
+            actionBits: kO
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(YY) {
-        this.typingTarget = YY, this.setTyping(this.source.isTyping(YY))
+      updateTyping(OO) {
+        this.typingTarget = OO, this.setTyping(this.source.isTyping(OO))
       }
-      setTyping(YY) {
-        YY && !this.typing ? (this.typing = !0, this.releaseAll()) : !YY && this.typing && this.playStateChanged(), this.typing = YY
+      setTyping(OO) {
+        OO && !this.typing ? (this.typing = !0, this.releaseAll()) : !OO && this.typing && this.playStateChanged(), this.typing = OO
       }
-      emit(YY, QY, bY, lY, HY, vY) {
-        const qY = eY.c[YY];
-        this.lastRecordMs = Math.max(this.lastRecordMs, vY);
-        for (const BY of this.keyListeners) BY(qY, QY, bY, lY, HY, vY)
+      emit(OO, yO, EO, kO, LO, zO) {
+        const nO = UO.c[OO];
+        this.lastRecordMs = Math.max(this.lastRecordMs, zO);
+        for (const dO of this.keyListeners) dO(nO, yO, EO, kO, LO, zO)
       }
     }
 
-    function rY(YY) {
-      var QY;
-      return null !== (QY = YY.composedPath()[0]) && void 0 !== QY ? QY : YY.target
+    function ZO(OO) {
+      var yO;
+      return null !== (yO = OO.composedPath()[0]) && void 0 !== yO ? yO : OO.target
     }
 
-    function jY(YY, QY) {
-      return YY.push(QY), () => {
-        const bY = YY.indexOf(QY); - 1 !== bY && YY.splice(bY, 1)
+    function vO(OO, yO) {
+      return OO.push(yO), () => {
+        const EO = OO.indexOf(yO); - 1 !== EO && OO.splice(EO, 1)
       }
     }
-    const cY = "replayInput",
-      hY = new Set([...FY.F, ...FY.j].filter((YY => "replayViewerOpen" !== YY && "toggleFreeCam" !== YY)));
-    let wY = null;
+    const JO = "replayInput",
+      pO = new Set([...wO.C, ...wO.k].filter((OO => "replayViewerOpen" !== OO && "toggleFreeCam" !== OO)));
+    let mO = null;
 
-    function dY() {
-      var YY;
-      return (null !== (YY = HY.c.get("customButtons")) && void 0 !== YY ? YY : []).filter(pY.g).map((YY => YY.keycode))
+    function jO() {
+      var OO;
+      return (null !== (OO = LO.e.get("customButtons")) && void 0 !== OO ? OO : []).filter(QO.e).map((OO => OO.keycode))
     }
 
-    function gY() {
-      return null === wY && "0" !== String(xY.k.getItem(cY)) && (wY = new PY({
-        isInPlay: () => "inGame" === lY.d.get("gameState") && !(0, BY.w)() && !(0, vY.e)() && ! function() {
-          var YY, QY;
-          return !0 === (null === (YY = (0, CY.c)()) || void 0 === YY || null === (QY = YY.client) || void 0 === QY ? void 0 : QY.isReplayMode()) || (0, oY.e)()
+    function sO() {
+      return null === mO && "0" !== String(bO.i.getItem(JO)) && (mO = new GO({
+        isInPlay: () => "inGame" === kO.e.get("gameState") && !(0, dO.o)() && !(0, zO.c)() && ! function() {
+          var OO, yO;
+          return !0 === (null === (OO = (0, tO.e)()) || void 0 === OO || null === (yO = OO.client) || void 0 === yO ? void 0 : yO.isReplayMode()) || (0, gO.c)()
         }(),
-        isTyping: yY.e,
+        isTyping: HO.h,
         getBindings: () => ({
-          ...FY.v,
-          customButtons: dY(),
-          pageKeys: (0, VY.f)()
+          ...wO.w,
+          customButtons: jO(),
+          pageKeys: (0, BO.e)()
         }),
-        ignoredActions: hY,
-        onBindingsChanged: YY => {
-          qY.n.subscribe("customBindingsChanged", YY), HY.c.subscribe("customButtons", YY), HY.c.subscribeReset(YY), (0, VY.h)(YY)
+        ignoredActions: pO,
+        onBindingsChanged: OO => {
+          nO.l.subscribe("customBindingsChanged", OO), LO.e.subscribe("customButtons", OO), LO.e.subscribeReset(OO), (0, BO.i)(OO)
         },
-        onPlayStateChanged: YY => {
-          (0, yY.i)(YY), (0, vY.j)(YY), (0, BY.H)(YY), qY.n.subscribe("appManagerUpdated|gameState", YY)
+        onPlayStateChanged: OO => {
+          (0, HO.m)(OO), (0, zO.j)(OO), (0, dO.D)(OO), nO.l.subscribe("appManagerUpdated|gameState", OO)
         },
-        isOnGame: YY => YY instanceof Element && (0, ZY.i)(YY) && !(0, fY.m)(YY),
-        now: KY.c
-      }), wY.listen(window, document)), wY
+        isOnGame: OO => OO instanceof Element && (0, hO.i)(OO) && !(0, VO.j)(OO),
+        now: DO.c
+      }), mO.listen(window, document)), mO
     }
   },
-  41558: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      g: () => FY,
-      k: () => HY,
-      m: () => BY,
-      p: () => yY,
-      s: () => fY
+  41225: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO,
+      f: () => wO,
+      g: () => LO,
+      j: () => dO,
+      n: () => HO,
+      q: () => VO
     });
-    var lY = bY(41562);
-    const HY = "data-camera-fade",
-      vY = "data-catches-game-presses",
-      qY = "data-camera-fade-layer";
+    var kO = EO(41229);
+    const LO = "data-camera-fade",
+      zO = "data-catches-game-presses",
+      nO = "data-camera-fade-layer";
 
-    function BY(YY) {
-      return YY instanceof Element && YY.hasAttribute(vY)
+    function dO(OO) {
+      return OO instanceof Element && OO.hasAttribute(zO)
     }
-    let VY = null;
+    let BO = null;
 
-    function yY(YY) {
-      VY = YY
+    function HO(OO) {
+      BO = OO
     }
 
-    function pY() {
-      const YY = document.createElement("div"),
+    function QO() {
+      const OO = document.createElement("div"),
         {
-          style: QY
-        } = YY;
-      return QY.position = "absolute", QY.left = "0", QY.right = "0", QY.pointerEvents = "none", YY
+          style: yO
+        } = OO;
+      return yO.position = "absolute", yO.left = "0", yO.right = "0", yO.pointerEvents = "none", OO
     }
 
-    function ZY(YY) {
-      const QY = pY();
-      return QY.style[YY] = "0", QY.style.height = 100 * lY.d + "%", QY.style.background = "#000000", QY.style.pointerEvents = "auto", fY(QY), QY
+    function hO(OO) {
+      const yO = QO();
+      return yO.style[OO] = "0", yO.style.height = 100 * kO.c + "%", yO.style.background = "#000000", yO.style.pointerEvents = "auto", VO(yO), yO
     }
 
-    function fY(YY) {
-      YY.setAttribute(vY, "");
-      const QY = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      YY.addEventListener("mousedown", oY), YY.addEventListener("contextmenu", CY);
-      for (const bY of QY) YY.addEventListener(bY, CY);
+    function VO(OO) {
+      OO.setAttribute(zO, "");
+      const yO = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      OO.addEventListener("mousedown", gO), OO.addEventListener("contextmenu", tO);
+      for (const EO of yO) OO.addEventListener(EO, tO);
       return () => {
-        YY.removeAttribute(vY), YY.removeEventListener("mousedown", oY), YY.removeEventListener("contextmenu", CY);
-        for (const bY of QY) YY.removeEventListener(bY, CY)
+        OO.removeAttribute(zO), OO.removeEventListener("mousedown", gO), OO.removeEventListener("contextmenu", tO);
+        for (const EO of yO) OO.removeEventListener(EO, tO)
       }
     }
 
-    function CY(YY) {
-      YY.preventDefault(), YY.stopPropagation()
+    function tO(OO) {
+      OO.preventDefault(), OO.stopPropagation()
     }
 
-    function oY(YY) {
-      CY(YY);
-      const QY = document.activeElement;
-      QY instanceof HTMLElement && QY !== document.body && QY.blur()
+    function gO(OO) {
+      tO(OO);
+      const yO = document.activeElement;
+      yO instanceof HTMLElement && yO !== document.body && yO.blur()
     }
-    class FY {
-      constructor(YY) {
-        this.getContainer = YY, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+    class wO {
+      constructor(OO) {
+        this.getContainer = OO, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
       }
-      setFade(YY, QY) {
-        var bY;
-        if (!this.elements && QY <= 0) return;
+      setFade(OO, yO) {
+        var EO;
+        if (!this.elements && yO <= 0) return;
         const {
-          fade: lY
-        } = this.getElements(), HY = null !== (bY = VY) && void 0 !== bY ? bY : this.getContainer();
-        lY.parentElement !== HY && HY.appendChild(lY);
-        const vY = this.markHost(QY > 0 ? VY : null, QY >= 1);
-        (YY !== this.colour || QY !== this.alpha || vY) && (YY !== this.colour && (lY.style.background = YY), lY.style.opacity = String(QY), lY.style.display = QY > 0 ? "" : "none", this.fadeKeeperHosts(QY), this.colour = YY, this.alpha = QY)
+          fade: kO
+        } = this.getElements(), LO = null !== (EO = BO) && void 0 !== EO ? EO : this.getContainer();
+        kO.parentElement !== LO && LO.appendChild(kO);
+        const zO = this.markHost(yO > 0 ? BO : null, yO >= 1);
+        (OO !== this.colour || yO !== this.alpha || zO) && (OO !== this.colour && (kO.style.background = OO), kO.style.opacity = String(yO), kO.style.display = yO > 0 ? "" : "none", this.fadeKeeperHosts(yO), this.colour = OO, this.alpha = yO)
       }
-      fadeKeeperHosts(YY) {
-        var QY;
-        const bY = null === (QY = this.markedHost) || void 0 === QY ? void 0 : QY.parentElement;
-        if (bY)
-          for (const lY of bY.querySelectorAll("[data-camera-keeper-host]")) lY.style.setProperty("--camera-fade-alpha", String(YY))
+      fadeKeeperHosts(OO) {
+        var yO;
+        const EO = null === (yO = this.markedHost) || void 0 === yO ? void 0 : yO.parentElement;
+        if (EO)
+          for (const kO of EO.querySelectorAll("[data-camera-keeper-host]")) kO.style.setProperty("--camera-fade-alpha", String(OO))
       }
-      setLetterbox(YY, QY) {
-        if (YY === this.letterbox) return;
-        if (!this.elements && !YY) return;
+      setLetterbox(OO, yO) {
+        if (OO === this.letterbox) return;
+        if (!this.elements && !OO) return;
         const {
-          top: bY,
-          bottom: lY
+          top: EO,
+          bottom: kO
         } = this.getElements();
-        this.letterbox = YY;
-        const HY = !QY || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        bY.style.transition = HY, lY.style.transition = HY, bY.style.transform = YY ? "translateY(0)" : "translateY(-100%)", lY.style.transform = YY ? "translateY(0)" : "translateY(100%)"
+        this.letterbox = OO;
+        const LO = !yO || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        EO.style.transition = LO, kO.style.transition = LO, EO.style.transform = OO ? "translateY(0)" : "translateY(-100%)", kO.style.transform = OO ? "translateY(0)" : "translateY(100%)"
       }
       clear() {
         const {
-          elements: YY
+          elements: OO
         } = this;
-        YY && (this.markHost(null, !1), YY.fade.remove(), YY.top.remove(), YY.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+        OO && (this.markHost(null, !1), OO.fade.remove(), OO.top.remove(), OO.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
       }
-      markHost(YY, QY) {
-        var bY;
-        const lY = YY !== this.markedHost;
-        if (!lY && QY === this.markedCovered) return !1;
-        var vY, qY;
-        lY && (null === (vY = this.markedHost) || void 0 === vY || null === (qY = vY.parentElement) || void 0 === qY || qY.removeAttribute(HY));
-        return null === YY || void 0 === YY || null === (bY = YY.parentElement) || void 0 === bY || bY.setAttribute(HY, QY ? "covered" : ""), this.markedHost = YY, this.markedCovered = QY, lY
+      markHost(OO, yO) {
+        var EO;
+        const kO = OO !== this.markedHost;
+        if (!kO && yO === this.markedCovered) return !1;
+        var zO, nO;
+        kO && (null === (zO = this.markedHost) || void 0 === zO || null === (nO = zO.parentElement) || void 0 === nO || nO.removeAttribute(LO));
+        return null === OO || void 0 === OO || null === (EO = OO.parentElement) || void 0 === EO || EO.setAttribute(LO, yO ? "covered" : ""), this.markedHost = OO, this.markedCovered = yO, kO
       }
       getElements() {
         if (this.elements) return this.elements;
-        const YY = ZY("top"),
-          QY = ZY("bottom");
-        YY.style.transform = "translateY(-100%)", QY.style.transform = "translateY(100%)";
-        const bY = pY();
-        bY.style.top = "0", bY.style.bottom = "0", bY.style.display = "none", bY.setAttribute(qY, "");
-        const lY = this.getContainer();
-        return lY.appendChild(YY), lY.appendChild(QY), YY.getBoundingClientRect(), this.elements = {
-          fade: bY,
-          top: YY,
-          bottom: QY
+        const OO = hO("top"),
+          yO = hO("bottom");
+        OO.style.transform = "translateY(-100%)", yO.style.transform = "translateY(100%)";
+        const EO = QO();
+        EO.style.top = "0", EO.style.bottom = "0", EO.style.display = "none", EO.setAttribute(nO, "");
+        const kO = this.getContainer();
+        return kO.appendChild(OO), kO.appendChild(yO), OO.getBoundingClientRect(), this.elements = {
+          fade: EO,
+          top: OO,
+          bottom: yO
         }, this.elements
       }
     }
   },
-  41562: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY,
-      f: () => HY
+  41229: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => kO,
+      f: () => LO
     });
-    const lY = .12,
-      HY = 1 - 2 * lY
+    const kO = .12,
+      LO = 1 - 2 * kO
   },
-  42154: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      f: () => BY,
-      h: () => VY
+  41797: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO,
+      e: () => dO,
+      i: () => BO
     });
-    const lY = new Map,
-      HY = [];
+    const kO = new Map,
+      LO = [];
 
-    function vY() {
-      for (const YY of HY) YY()
+    function zO() {
+      for (const OO of LO) OO()
     }
 
-    function qY(YY) {
-      var QY;
-      return lY.set(YY, (null !== (QY = lY.get(YY)) && void 0 !== QY ? QY : 0) + 1), vY(), () => {
-        const QY = lY.get(YY) - 1;
-        0 === QY ? lY.delete(YY) : lY.set(YY, QY), vY()
+    function nO(OO) {
+      var yO;
+      return kO.set(OO, (null !== (yO = kO.get(OO)) && void 0 !== yO ? yO : 0) + 1), zO(), () => {
+        const yO = kO.get(OO) - 1;
+        0 === yO ? kO.delete(OO) : kO.set(OO, yO), zO()
       }
     }
 
-    function BY() {
-      return [...lY.keys()]
+    function dO() {
+      return [...kO.keys()]
     }
 
-    function VY(YY) {
-      HY.push(YY)
+    function BO(OO) {
+      LO.push(OO)
     }
   },
-  42157: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => fY,
-      f: () => BY,
-      h: () => ZY,
-      i: () => yY,
-      l: () => qY,
-      o: () => pY,
-      p: () => VY
+  41804: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => VO,
+      d: () => dO,
+      g: () => hO,
+      h: () => HO,
+      k: () => nO,
+      o: () => QO,
+      r: () => BO
     });
-    let lY = null,
-      HY = null,
-      vY = null;
+    let kO = null,
+      LO = null,
+      zO = null;
 
-    function qY(YY) {
-      lY = YY
+    function nO(OO) {
+      kO = OO
     }
 
-    function BY() {
-      return lY
+    function dO() {
+      return kO
     }
 
-    function VY(YY) {
-      HY = YY
+    function BO(OO) {
+      LO = OO
     }
 
-    function yY() {
-      return HY
+    function HO() {
+      return LO
     }
 
-    function pY(YY) {
-      vY = YY
+    function QO(OO) {
+      zO = OO
     }
 
-    function ZY() {
-      return vY
+    function hO() {
+      return zO
     }
 
-    function fY() {
-      var YY, QY;
-      return !0 === (null === (YY = HY) || void 0 === YY || null === (QY = YY.currentViewer) || void 0 === QY ? void 0 : QY.inPlayback)
+    function VO() {
+      var OO, yO;
+      return !0 === (null === (OO = LO) || void 0 === OO || null === (yO = OO.currentViewer) || void 0 === yO ? void 0 : yO.inPlayback)
     }
   },
-  9300: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => lY,
-      f: () => vY,
-      h: () => HY,
-      i: () => qY,
-      j: () => VY,
-      m: () => BY
+  9006: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => kO,
+      i: () => zO,
+      l: () => LO,
+      o: () => nO,
+      p: () => BO,
+      r: () => dO
     });
-    const lY = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      HY = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      vY = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      qY = 3;
+    const kO = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      LO = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      zO = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      nO = 3;
 
-    function BY(YY) {
-      return void 0 === YY ? -1 : HY.indexOf(YY)
+    function dO(OO) {
+      return void 0 === OO ? -1 : LO.indexOf(OO)
     }
 
-    function VY(YY, QY) {
-      return BY(QY) > BY(YY) ? QY : YY
+    function BO(OO, yO) {
+      return dO(yO) > dO(OO) ? yO : OO
     }
   },
-  9307: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => lY,
-      g: () => vY,
-      i: () => BY,
-      m: () => yY
+  9021: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => kO,
+      f: () => zO,
+      h: () => dO,
+      k: () => HO
     });
-    const lY = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((YY => `Key${YY}`)), ...Array.from({
+    const kO = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((OO => `Key${OO}`)), ...Array.from({
         length: 10
-      }, ((YY, QY) => `Digit${QY}`)), ...Array.from({
+      }, ((OO, yO) => `Digit${yO}`)), ...Array.from({
         length: 12
-      }, ((YY, QY) => `F${QY+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((OO, yO) => `F${yO+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((YY, QY) => `Numpad${QY}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      HY = new Map(lY.map(((YY, QY) => [YY, QY])));
+      }, ((OO, yO) => `Numpad${yO}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      LO = new Map(kO.map(((OO, yO) => [OO, yO])));
 
-    function vY(YY) {
-      var QY;
-      return null !== (QY = HY.get(YY)) && void 0 !== QY ? QY : 0
+    function zO(OO) {
+      var yO;
+      return null !== (yO = LO.get(OO)) && void 0 !== yO ? yO : 0
     }
-    const qY = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const nO = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function BY(YY) {
-      return /^Key[A-Z]$/.test(YY) ? "letter" : /^(Digit|Numpad)\d$/.test(YY) ? "digit" : qY.has(YY) ? "symbol" : null
+    function dO(OO) {
+      return /^Key[A-Z]$/.test(OO) ? "letter" : /^(Digit|Numpad)\d$/.test(OO) ? "digit" : nO.has(OO) ? "symbol" : null
     }
-    const VY = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const BO = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function yY(YY) {
-      return 1 << VY.indexOf(YY)
+    function HO(OO) {
+      return 1 << BO.indexOf(OO)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

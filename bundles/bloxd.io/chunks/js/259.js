@@ -1,587 +1,587 @@
 export const id = 259;
 export const ids = [258, 259];
 export const modules = {
-  38152: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => VY
+  37834: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => BO
     });
-    var lY = bY(5126),
-      HY = bY(1517),
-      vY = bY(5163),
-      qY = bY(1900),
-      BY = bY(1418);
+    var kO = EO(5019),
+      LO = EO(1358),
+      zO = EO(5056),
+      nO = EO(1768),
+      dO = EO(1265);
 
-    function VY(YY) {
+    function BO(OO) {
       let {
-        text: QY,
-        shareLabel: bY
-      } = YY;
+        text: yO,
+        shareLabel: EO
+      } = OO;
       const {
-        t: VY
-      } = (0, HY.B)(), [yY, pY] = (0, vY.j)(), ZY = void 0 !== bY && (0, vY.d)();
-      return (0, BY.jsxs)("div", {
+        t: BO
+      } = (0, LO.B)(), [HO, QO] = (0, zO.h)(), hO = void 0 !== EO && (0, zO.e)();
+      return (0, dO.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, BY.jsx)("div", {
+        children: [(0, dO.jsx)("div", {
           className: "CopyTextRowText",
-          children: QY
-        }), (0, BY.jsx)(qY.e, {
+          children: yO
+        }), (0, dO.jsx)(nO.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            ZY ? (0, vY.g)(QY, {
+            hO ? (0, zO.g)(yO, {
               useShareSheet: !0,
-              onOutcome: YY => {
-                "copied" === YY && pY()
+              onOutcome: OO => {
+                "copied" === OO && QO()
               }
-            }) : ((0, lY.k)(QY).catch((YY => {
-              console.error("Failed to copy text:", YY)
-            })), pY())
+            }) : ((0, kO.g)(yO).catch((OO => {
+              console.error("Failed to copy text:", OO)
+            })), QO())
           },
-          disabled: yY,
-          children: yY ? VY("general:copied") : ZY ? bY : VY("general:copy")
+          disabled: HO,
+          children: HO ? BO("general:copied") : hO ? EO : BO("general:copy")
         })]
       })
     }
   },
-  38728: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      DevPhoneTestOverlay: () => xY
+  38421: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      DevPhoneTestOverlay: () => bO
     });
-    var lY = bY(64),
-      HY = bY(37900),
-      vY = bY(854),
-      qY = bY(403),
-      BY = bY(38152),
-      VY = bY(5769),
-      yY = bY(1626),
-      pY = bY(5788),
-      ZY = bY(5794),
-      fY = bY(1418);
-    const CY = "DevPhoneTest";
+    var kO = EO(58),
+      LO = EO(37578),
+      zO = EO(776),
+      nO = EO(371),
+      dO = EO(37834),
+      BO = EO(5658),
+      HO = EO(1468),
+      QO = EO(5676),
+      hO = EO(5681),
+      VO = EO(1265);
+    const tO = "DevPhoneTest";
 
-    function oY() {
-      const [YY, QY] = (0, lY.useState)((() => {
-        if ((0, ZY.e)(window.location.hostname, (0, pY.t)())) return window.location.href;
-        const YY = (0, pY.A)();
-        return null !== YY ? (0, ZY.i)(window.location.href, YY) : void 0
+    function gO() {
+      const [OO, yO] = (0, kO.useState)((() => {
+        if ((0, hO.l)(window.location.hostname, (0, QO.l)())) return window.location.href;
+        const OO = (0, QO.s)();
+        return null !== OO ? (0, hO.s)(window.location.href, OO) : void 0
       }));
-      return (0, lY.useEffect)((() => {
-        if (void 0 !== YY) return;
-        let bY = !0;
+      return (0, kO.useEffect)((() => {
+        if (void 0 !== OO) return;
+        let EO = !0;
         return async function() {
-          if ((0, vY.o)(qY.e.localDomain)) return qY.e.localDomain;
+          if ((0, zO.p)(nO.e.localDomain)) return nO.e.localDomain;
           try {
-            const YY = await fetch(vY.e, {
+            const OO = await fetch(zO.e, {
                 cache: "no-store"
               }),
               {
-                addresses: QY
-              } = await YY.json();
-            return Array.isArray(QY) && "string" === typeof QY[0] ? QY[0] : null
-          } catch (YY) {
-            return console.warn("The dev server gave no LAN address for the phone link", YY), null
+                addresses: yO
+              } = await OO.json();
+            return Array.isArray(yO) && "string" === typeof yO[0] ? yO[0] : null
+          } catch (OO) {
+            return console.warn("The dev server gave no LAN address for the phone link", OO), null
           }
-        }().then((YY => {
-          bY && QY((0, ZY.g)(window.location.href, YY, (0, pY.t)()))
+        }().then((OO => {
+          EO && yO((0, hO.m)(window.location.href, OO, (0, QO.l)()))
         })), () => {
-          bY = !1
+          EO = !1
         }
-      }), [YY]), YY
+      }), [OO]), OO
     }
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        text: QY
-      } = YY;
+        text: yO
+      } = OO;
       const {
-        data: bY,
-        size: vY
-      } = (0, lY.useMemo)((() => (0, HY.encode)(QY, {
+        data: EO,
+        size: zO
+      } = (0, kO.useMemo)((() => (0, LO.encode)(yO, {
         ecc: "M",
         border: 4
-      })), [QY]), qY = bY.flatMap(((YY, QY) => YY.map(((YY, bY) => YY ? `M${bY} ${QY}h1v1h-1z` : "")))).join("");
-      return (0, fY.jsxs)("svg", {
+      })), [yO]), nO = EO.flatMap(((OO, yO) => OO.map(((OO, EO) => OO ? `M${EO} ${yO}h1v1h-1z` : "")))).join("");
+      return (0, VO.jsxs)("svg", {
         className: "DevPhoneTestQr",
-        viewBox: `0 0 ${vY} ${vY}`,
+        viewBox: `0 0 ${zO} ${zO}`,
         shapeRendering: "crispEdges",
         role: "img",
-        "aria-label": QY,
-        children: [(0, fY.jsx)("rect", {
-          width: vY,
-          height: vY,
+        "aria-label": yO,
+        children: [(0, VO.jsx)("rect", {
+          width: zO,
+          height: zO,
           fill: "white"
-        }), (0, fY.jsx)("path", {
-          d: qY,
+        }), (0, VO.jsx)("path", {
+          d: nO,
           fill: "black"
         })]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        onDismiss: QY
-      } = YY;
-      const bY = oY(),
-        HY = (0, lY.useRef)({
+        onDismiss: yO
+      } = OO;
+      const EO = gO(),
+        LO = (0, kO.useRef)({
           run: 0,
           at: -1 / 0
         });
-      (0, VY.h)("skipped"), (0, lY.useEffect)((() => ((0, yY.v)(CY, {
+      (0, BO.g)("skipped"), (0, kO.useEffect)((() => ((0, HO.C)(tO, {
         overridesPause: !0
       }), () => {
-        (0, yY.u)(CY)
+        (0, HO.y)(tO)
       })), []);
-      return (0, fY.jsxs)("div", {
+      return (0, VO.jsxs)("div", {
         className: "DevPhoneTestOverlay",
-        children: [(0, fY.jsxs)("h1", {
+        children: [(0, VO.jsxs)("h1", {
           className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, fY.jsx)("span", {
+          children: ["Test on your ", (0, VO.jsx)("span", {
             onClick: () => {
-              const YY = performance.now();
-              HY.current = {
-                run: (0, ZY.d)(HY.current.run, HY.current.at, YY),
-                at: YY
-              }, HY.current.run >= ZY.b && ((0, pY.e)(), QY())
+              const OO = performance.now();
+              LO.current = {
+                run: (0, hO.i)(LO.current.run, LO.current.at, OO),
+                at: OO
+              }, LO.current.run >= hO.c && ((0, QO.e)(), yO())
             },
             children: "p"
           }), "hone"]
-        }), null === bY && (0, fY.jsx)("p", {
+        }), null === EO && (0, VO.jsx)("p", {
           className: "DevPhoneTestBody",
           children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== bY && void 0 !== bY && (0, fY.jsxs)(fY.Fragment, {
-          children: [(0, fY.jsx)("p", {
+        }), null !== EO && void 0 !== EO && (0, VO.jsxs)(VO.Fragment, {
+          children: [(0, VO.jsx)("p", {
             className: "DevPhoneTestBody",
             children: "Scan to open this page."
-          }), (0, fY.jsx)(FY, {
-            text: bY
-          }), (0, fY.jsx)(BY.c, {
-            text: bY,
+          }), (0, VO.jsx)(wO, {
+            text: EO
+          }), (0, VO.jsx)(dO.d, {
+            text: EO,
             shareLabel: "Send to phone"
           })]
         })]
       })
     }
   },
-  37900: (YY, QY, bY) => {
-    bY.d(QY, {
-      encode: () => uY
+  37578: (OO, yO, EO) => {
+    EO.d(yO, {
+      encode: () => lO
     });
-    var lY = (YY => (YY[YY.Border = -1] = "Border", YY[YY.Data = 0] = "Data", YY[YY.Function = 1] = "Function", YY[YY.Position = 2] = "Position", YY[YY.Timing = 3] = "Timing", YY[YY.Alignment = 4] = "Alignment", YY))(lY || {});
-    const HY = [1, 0],
-      vY = [2, 3],
-      qY = [3, 2],
-      BY = {
+    var kO = (OO => (OO[OO.Border = -1] = "Border", OO[OO.Data = 0] = "Data", OO[OO.Function = 1] = "Function", OO[OO.Position = 2] = "Position", OO[OO.Timing = 3] = "Timing", OO[OO.Alignment = 4] = "Alignment", OO))(kO || {});
+    const LO = [1, 0],
+      zO = [2, 3],
+      nO = [3, 2],
+      dO = {
         L: [0, 1],
-        M: HY,
-        Q: vY,
-        H: qY
+        M: LO,
+        Q: zO,
+        H: nO
       },
-      VY = /^\d*$/,
-      yY = /^[A-Z0-9 $%*+./:-]*$/,
-      pY = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      ZY = 1,
-      fY = 40,
-      CY = [
+      BO = /^\d*$/,
+      HO = /^[A-Z0-9 $%*+./:-]*$/,
+      QO = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      hO = 1,
+      VO = 40,
+      tO = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      oY = [
+      gO = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class FY {
-      constructor(YY, QY, bY, lY) {
-        if (this.version = YY, this.ecc = QY, YY < ZY || YY > fY) throw new RangeError("Version value out of range");
-        if (lY < -1 || lY > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * YY + 17;
-        const HY = Array.from({
+    class wO {
+      constructor(OO, yO, EO, kO) {
+        if (this.version = OO, this.ecc = yO, OO < hO || OO > VO) throw new RangeError("Version value out of range");
+        if (kO < -1 || kO > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * OO + 17;
+        const LO = Array.from({
           length: this.size
         }).fill(!1);
-        for (let qY = 0; qY < this.size; qY++) this.modules.push(HY.slice()), this.types.push(HY.map((() => 0)));
+        for (let nO = 0; nO < this.size; nO++) this.modules.push(LO.slice()), this.types.push(LO.map((() => 0)));
         this.drawFunctionPatterns();
-        const vY = this.addEccAndInterleave(bY);
-        if (this.drawCodewords(vY), -1 === lY) {
-          let YY = 1e9;
-          for (let QY = 0; QY < 8; QY++) {
-            this.applyMask(QY), this.drawFormatBits(QY);
-            const bY = this.getPenaltyScore();
-            bY < YY && (lY = QY, YY = bY), this.applyMask(QY)
+        const zO = this.addEccAndInterleave(EO);
+        if (this.drawCodewords(zO), -1 === kO) {
+          let OO = 1e9;
+          for (let yO = 0; yO < 8; yO++) {
+            this.applyMask(yO), this.drawFormatBits(yO);
+            const EO = this.getPenaltyScore();
+            EO < OO && (kO = yO, OO = EO), this.applyMask(yO)
           }
         }
-        this.mask = lY, this.applyMask(lY), this.drawFormatBits(lY)
+        this.mask = kO, this.applyMask(kO), this.drawFormatBits(kO)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(YY, QY) {
-        return YY >= 0 && YY < this.size && QY >= 0 && QY < this.size && this.modules[QY][YY]
+      getModule(OO, yO) {
+        return OO >= 0 && OO < this.size && yO >= 0 && yO < this.size && this.modules[yO][OO]
       }
       drawFunctionPatterns() {
-        for (let bY = 0; bY < this.size; bY++) this.setFunctionModule(6, bY, bY % 2 === 0, lY.Timing), this.setFunctionModule(bY, 6, bY % 2 === 0, lY.Timing);
+        for (let EO = 0; EO < this.size; EO++) this.setFunctionModule(6, EO, EO % 2 === 0, kO.Timing), this.setFunctionModule(EO, 6, EO % 2 === 0, kO.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const YY = this.getAlignmentPatternPositions(),
-          QY = YY.length;
-        for (let bY = 0; bY < QY; bY++)
-          for (let lY = 0; lY < QY; lY++) 0 === bY && 0 === lY || 0 === bY && lY === QY - 1 || bY === QY - 1 && 0 === lY || this.drawAlignmentPattern(YY[bY], YY[lY]);
+        const OO = this.getAlignmentPatternPositions(),
+          yO = OO.length;
+        for (let EO = 0; EO < yO; EO++)
+          for (let kO = 0; kO < yO; kO++) 0 === EO && 0 === kO || 0 === EO && kO === yO - 1 || EO === yO - 1 && 0 === kO || this.drawAlignmentPattern(OO[EO], OO[kO]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(YY) {
-        const QY = this.ecc[1] << 3 | YY;
-        let bY = QY;
-        for (let HY = 0; HY < 10; HY++) bY = bY << 1 ^ 1335 * (bY >>> 9);
-        const lY = 21522 ^ (QY << 10 | bY);
-        for (let HY = 0; HY <= 5; HY++) this.setFunctionModule(8, HY, KY(lY, HY));
-        this.setFunctionModule(8, 7, KY(lY, 6)), this.setFunctionModule(8, 8, KY(lY, 7)), this.setFunctionModule(7, 8, KY(lY, 8));
-        for (let HY = 9; HY < 15; HY++) this.setFunctionModule(14 - HY, 8, KY(lY, HY));
-        for (let HY = 0; HY < 8; HY++) this.setFunctionModule(this.size - 1 - HY, 8, KY(lY, HY));
-        for (let HY = 8; HY < 15; HY++) this.setFunctionModule(8, this.size - 15 + HY, KY(lY, HY));
+      drawFormatBits(OO) {
+        const yO = this.ecc[1] << 3 | OO;
+        let EO = yO;
+        for (let LO = 0; LO < 10; LO++) EO = EO << 1 ^ 1335 * (EO >>> 9);
+        const kO = 21522 ^ (yO << 10 | EO);
+        for (let LO = 0; LO <= 5; LO++) this.setFunctionModule(8, LO, DO(kO, LO));
+        this.setFunctionModule(8, 7, DO(kO, 6)), this.setFunctionModule(8, 8, DO(kO, 7)), this.setFunctionModule(7, 8, DO(kO, 8));
+        for (let LO = 9; LO < 15; LO++) this.setFunctionModule(14 - LO, 8, DO(kO, LO));
+        for (let LO = 0; LO < 8; LO++) this.setFunctionModule(this.size - 1 - LO, 8, DO(kO, LO));
+        for (let LO = 8; LO < 15; LO++) this.setFunctionModule(8, this.size - 15 + LO, DO(kO, LO));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let YY = this.version;
-        for (let bY = 0; bY < 12; bY++) YY = YY << 1 ^ 7973 * (YY >>> 11);
-        const QY = this.version << 12 | YY;
-        for (let bY = 0; bY < 18; bY++) {
-          const YY = KY(QY, bY),
-            lY = this.size - 11 + bY % 3,
-            HY = Math.floor(bY / 3);
-          this.setFunctionModule(lY, HY, YY), this.setFunctionModule(HY, lY, YY)
+        let OO = this.version;
+        for (let EO = 0; EO < 12; EO++) OO = OO << 1 ^ 7973 * (OO >>> 11);
+        const yO = this.version << 12 | OO;
+        for (let EO = 0; EO < 18; EO++) {
+          const OO = DO(yO, EO),
+            kO = this.size - 11 + EO % 3,
+            LO = Math.floor(EO / 3);
+          this.setFunctionModule(kO, LO, OO), this.setFunctionModule(LO, kO, OO)
         }
       }
-      drawFinderPattern(YY, QY) {
-        for (let bY = -4; bY <= 4; bY++)
-          for (let HY = -4; HY <= 4; HY++) {
-            const vY = Math.max(Math.abs(HY), Math.abs(bY)),
-              qY = YY + HY,
-              BY = QY + bY;
-            qY >= 0 && qY < this.size && BY >= 0 && BY < this.size && this.setFunctionModule(qY, BY, 2 !== vY && 4 !== vY, lY.Position)
+      drawFinderPattern(OO, yO) {
+        for (let EO = -4; EO <= 4; EO++)
+          for (let LO = -4; LO <= 4; LO++) {
+            const zO = Math.max(Math.abs(LO), Math.abs(EO)),
+              nO = OO + LO,
+              dO = yO + EO;
+            nO >= 0 && nO < this.size && dO >= 0 && dO < this.size && this.setFunctionModule(nO, dO, 2 !== zO && 4 !== zO, kO.Position)
           }
       }
-      drawAlignmentPattern(YY, QY) {
-        for (let bY = -2; bY <= 2; bY++)
-          for (let HY = -2; HY <= 2; HY++) this.setFunctionModule(YY + HY, QY + bY, 1 !== Math.max(Math.abs(HY), Math.abs(bY)), lY.Alignment)
+      drawAlignmentPattern(OO, yO) {
+        for (let EO = -2; EO <= 2; EO++)
+          for (let LO = -2; LO <= 2; LO++) this.setFunctionModule(OO + LO, yO + EO, 1 !== Math.max(Math.abs(LO), Math.abs(EO)), kO.Alignment)
       }
-      setFunctionModule(YY, QY, bY) {
-        let HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lY.Function;
-        this.modules[QY][YY] = bY, this.types[QY][YY] = HY
+      setFunctionModule(OO, yO, EO) {
+        let LO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kO.Function;
+        this.modules[yO][OO] = EO, this.types[yO][OO] = LO
       }
-      addEccAndInterleave(YY) {
-        const QY = this.version,
-          bY = this.ecc;
-        if (YY.length !== gY(QY, bY)) throw new RangeError("Invalid argument");
-        const lY = oY[bY[0]][QY],
-          HY = CY[bY[0]][QY],
-          vY = Math.floor(dY(QY) / 8),
-          qY = lY - vY % lY,
-          BY = Math.floor(vY / lY),
-          VY = [],
-          yY = function(YY) {
-            if (YY < 1 || YY > 255) throw new RangeError("Degree out of range");
-            const QY = [];
-            for (let lY = 0; lY < YY - 1; lY++) QY.push(0);
-            QY.push(1);
-            let bY = 1;
-            for (let lY = 0; lY < YY; lY++) {
-              for (let YY = 0; YY < QY.length; YY++) QY[YY] = iY(QY[YY], bY), YY + 1 < QY.length && (QY[YY] ^= QY[YY + 1]);
-              bY = iY(bY, 2)
+      addEccAndInterleave(OO) {
+        const yO = this.version,
+          EO = this.ecc;
+        if (OO.length !== sO(yO, EO)) throw new RangeError("Invalid argument");
+        const kO = gO[EO[0]][yO],
+          LO = tO[EO[0]][yO],
+          zO = Math.floor(jO(yO) / 8),
+          nO = kO - zO % kO,
+          dO = Math.floor(zO / kO),
+          BO = [],
+          HO = function(OO) {
+            if (OO < 1 || OO > 255) throw new RangeError("Degree out of range");
+            const yO = [];
+            for (let kO = 0; kO < OO - 1; kO++) yO.push(0);
+            yO.push(1);
+            let EO = 1;
+            for (let kO = 0; kO < OO; kO++) {
+              for (let OO = 0; OO < yO.length; OO++) yO[OO] = iO(yO[OO], EO), OO + 1 < yO.length && (yO[OO] ^= yO[OO + 1]);
+              EO = iO(EO, 2)
             }
-            return QY
-          }(HY);
-        for (let ZY = 0, fY = 0; ZY < lY; ZY++) {
-          const QY = YY.slice(fY, fY + BY - HY + (ZY < qY ? 0 : 1));
-          fY += QY.length;
-          const bY = zY(QY, yY);
-          ZY < qY && QY.push(0), VY.push(QY.concat(bY))
+            return yO
+          }(LO);
+        for (let hO = 0, VO = 0; hO < kO; hO++) {
+          const yO = OO.slice(VO, VO + dO - LO + (hO < nO ? 0 : 1));
+          VO += yO.length;
+          const EO = oO(yO, HO);
+          hO < nO && yO.push(0), BO.push(yO.concat(EO))
         }
-        const pY = [];
-        for (let ZY = 0; ZY < VY[0].length; ZY++) VY.forEach(((YY, QY) => {
-          (ZY !== BY - HY || QY >= qY) && pY.push(YY[ZY])
+        const QO = [];
+        for (let hO = 0; hO < BO[0].length; hO++) BO.forEach(((OO, yO) => {
+          (hO !== dO - LO || yO >= nO) && QO.push(OO[hO])
         }));
-        return pY
+        return QO
       }
-      drawCodewords(YY) {
-        if (YY.length !== Math.floor(dY(this.version) / 8)) throw new RangeError("Invalid argument");
-        let QY = 0;
-        for (let bY = this.size - 1; bY >= 1; bY -= 2) {
-          6 === bY && (bY = 5);
-          for (let lY = 0; lY < this.size; lY++)
-            for (let HY = 0; HY < 2; HY++) {
-              const vY = bY - HY,
-                qY = 0 === (bY + 1 & 2) ? this.size - 1 - lY : lY;
-              !this.types[qY][vY] && QY < 8 * YY.length && (this.modules[qY][vY] = KY(YY[QY >>> 3], 7 - (7 & QY)), QY++)
+      drawCodewords(OO) {
+        if (OO.length !== Math.floor(jO(this.version) / 8)) throw new RangeError("Invalid argument");
+        let yO = 0;
+        for (let EO = this.size - 1; EO >= 1; EO -= 2) {
+          6 === EO && (EO = 5);
+          for (let kO = 0; kO < this.size; kO++)
+            for (let LO = 0; LO < 2; LO++) {
+              const zO = EO - LO,
+                nO = 0 === (EO + 1 & 2) ? this.size - 1 - kO : kO;
+              !this.types[nO][zO] && yO < 8 * OO.length && (this.modules[nO][zO] = DO(OO[yO >>> 3], 7 - (7 & yO)), yO++)
             }
         }
       }
-      applyMask(YY) {
-        if (YY < 0 || YY > 7) throw new RangeError("Mask value out of range");
-        for (let QY = 0; QY < this.size; QY++)
-          for (let bY = 0; bY < this.size; bY++) {
-            let lY;
-            switch (YY) {
+      applyMask(OO) {
+        if (OO < 0 || OO > 7) throw new RangeError("Mask value out of range");
+        for (let yO = 0; yO < this.size; yO++)
+          for (let EO = 0; EO < this.size; EO++) {
+            let kO;
+            switch (OO) {
               case 0:
-                lY = (bY + QY) % 2 === 0;
+                kO = (EO + yO) % 2 === 0;
                 break;
               case 1:
-                lY = QY % 2 === 0;
+                kO = yO % 2 === 0;
                 break;
               case 2:
-                lY = bY % 3 === 0;
+                kO = EO % 3 === 0;
                 break;
               case 3:
-                lY = (bY + QY) % 3 === 0;
+                kO = (EO + yO) % 3 === 0;
                 break;
               case 4:
-                lY = (Math.floor(bY / 3) + Math.floor(QY / 2)) % 2 === 0;
+                kO = (Math.floor(EO / 3) + Math.floor(yO / 2)) % 2 === 0;
                 break;
               case 5:
-                lY = bY * QY % 2 + bY * QY % 3 === 0;
+                kO = EO * yO % 2 + EO * yO % 3 === 0;
                 break;
               case 6:
-                lY = (bY * QY % 2 + bY * QY % 3) % 2 === 0;
+                kO = (EO * yO % 2 + EO * yO % 3) % 2 === 0;
                 break;
               case 7:
-                lY = ((bY + QY) % 2 + bY * QY % 3) % 2 === 0;
+                kO = ((EO + yO) % 2 + EO * yO % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[QY][bY] && lY && (this.modules[QY][bY] = !this.modules[QY][bY])
+            }!this.types[yO][EO] && kO && (this.modules[yO][EO] = !this.modules[yO][EO])
           }
       }
       getPenaltyScore() {
-        let YY = 0;
-        for (let lY = 0; lY < this.size; lY++) {
-          let QY = !1,
-            bY = 0;
-          const HY = [0, 0, 0, 0, 0, 0, 0];
-          for (let vY = 0; vY < this.size; vY++) this.modules[lY][vY] === QY ? (bY++, 5 === bY ? YY += 3 : bY > 5 && YY++) : (this.finderPenaltyAddHistory(bY, HY), QY || (YY += 40 * this.finderPenaltyCountPatterns(HY)), QY = this.modules[lY][vY], bY = 1);
-          YY += 40 * this.finderPenaltyTerminateAndCount(QY, bY, HY)
+        let OO = 0;
+        for (let kO = 0; kO < this.size; kO++) {
+          let yO = !1,
+            EO = 0;
+          const LO = [0, 0, 0, 0, 0, 0, 0];
+          for (let zO = 0; zO < this.size; zO++) this.modules[kO][zO] === yO ? (EO++, 5 === EO ? OO += 3 : EO > 5 && OO++) : (this.finderPenaltyAddHistory(EO, LO), yO || (OO += 40 * this.finderPenaltyCountPatterns(LO)), yO = this.modules[kO][zO], EO = 1);
+          OO += 40 * this.finderPenaltyTerminateAndCount(yO, EO, LO)
         }
-        for (let lY = 0; lY < this.size; lY++) {
-          let QY = !1,
-            bY = 0;
-          const HY = [0, 0, 0, 0, 0, 0, 0];
-          for (let vY = 0; vY < this.size; vY++) this.modules[vY][lY] === QY ? (bY++, 5 === bY ? YY += 3 : bY > 5 && YY++) : (this.finderPenaltyAddHistory(bY, HY), QY || (YY += 40 * this.finderPenaltyCountPatterns(HY)), QY = this.modules[vY][lY], bY = 1);
-          YY += 40 * this.finderPenaltyTerminateAndCount(QY, bY, HY)
+        for (let kO = 0; kO < this.size; kO++) {
+          let yO = !1,
+            EO = 0;
+          const LO = [0, 0, 0, 0, 0, 0, 0];
+          for (let zO = 0; zO < this.size; zO++) this.modules[zO][kO] === yO ? (EO++, 5 === EO ? OO += 3 : EO > 5 && OO++) : (this.finderPenaltyAddHistory(EO, LO), yO || (OO += 40 * this.finderPenaltyCountPatterns(LO)), yO = this.modules[zO][kO], EO = 1);
+          OO += 40 * this.finderPenaltyTerminateAndCount(yO, EO, LO)
         }
-        for (let lY = 0; lY < this.size - 1; lY++)
-          for (let QY = 0; QY < this.size - 1; QY++) {
-            const bY = this.modules[lY][QY];
-            bY === this.modules[lY][QY + 1] && bY === this.modules[lY + 1][QY] && bY === this.modules[lY + 1][QY + 1] && (YY += 3)
+        for (let kO = 0; kO < this.size - 1; kO++)
+          for (let yO = 0; yO < this.size - 1; yO++) {
+            const EO = this.modules[kO][yO];
+            EO === this.modules[kO][yO + 1] && EO === this.modules[kO + 1][yO] && EO === this.modules[kO + 1][yO + 1] && (OO += 3)
           }
-        let QY = 0;
-        for (const lY of this.modules) QY = lY.reduce(((YY, QY) => YY + (QY ? 1 : 0)), QY);
-        const bY = this.size * this.size;
-        return YY += 10 * (Math.ceil(Math.abs(20 * QY - 10 * bY) / bY) - 1), YY
+        let yO = 0;
+        for (const kO of this.modules) yO = kO.reduce(((OO, yO) => OO + (yO ? 1 : 0)), yO);
+        const EO = this.size * this.size;
+        return OO += 10 * (Math.ceil(Math.abs(20 * yO - 10 * EO) / EO) - 1), OO
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const YY = Math.floor(this.version / 7) + 2,
-            QY = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * YY - 2)),
-            bY = [6];
-          for (let lY = this.size - 7; bY.length < YY; lY -= QY) bY.splice(1, 0, lY);
-          return bY
+          const OO = Math.floor(this.version / 7) + 2,
+            yO = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * OO - 2)),
+            EO = [6];
+          for (let kO = this.size - 7; EO.length < OO; kO -= yO) EO.splice(1, 0, kO);
+          return EO
         }
       }
-      finderPenaltyCountPatterns(YY) {
-        const QY = YY[1],
-          bY = QY > 0 && YY[2] === QY && YY[3] === 3 * QY && YY[4] === QY && YY[5] === QY;
-        return (bY && YY[0] >= 4 * QY && YY[6] >= QY ? 1 : 0) + (bY && YY[6] >= 4 * QY && YY[0] >= QY ? 1 : 0)
+      finderPenaltyCountPatterns(OO) {
+        const yO = OO[1],
+          EO = yO > 0 && OO[2] === yO && OO[3] === 3 * yO && OO[4] === yO && OO[5] === yO;
+        return (EO && OO[0] >= 4 * yO && OO[6] >= yO ? 1 : 0) + (EO && OO[6] >= 4 * yO && OO[0] >= yO ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(YY, QY, bY) {
-        return YY && (this.finderPenaltyAddHistory(QY, bY), QY = 0), QY += this.size, this.finderPenaltyAddHistory(QY, bY), this.finderPenaltyCountPatterns(bY)
+      finderPenaltyTerminateAndCount(OO, yO, EO) {
+        return OO && (this.finderPenaltyAddHistory(yO, EO), yO = 0), yO += this.size, this.finderPenaltyAddHistory(yO, EO), this.finderPenaltyCountPatterns(EO)
       }
-      finderPenaltyAddHistory(YY, QY) {
-        0 === QY[0] && (YY += this.size), QY.pop(), QY.unshift(YY)
+      finderPenaltyAddHistory(OO, yO) {
+        0 === yO[0] && (OO += this.size), yO.pop(), yO.unshift(OO)
       }
     }
 
-    function xY(YY, QY, bY) {
-      if (QY < 0 || QY > 31 || YY >>> QY !== 0) throw new RangeError("Value out of range");
-      for (let lY = QY - 1; lY >= 0; lY--) bY.push(YY >>> lY & 1)
+    function bO(OO, yO, EO) {
+      if (yO < 0 || yO > 31 || OO >>> yO !== 0) throw new RangeError("Value out of range");
+      for (let kO = yO - 1; kO >= 0; kO--) EO.push(OO >>> kO & 1)
     }
 
-    function KY(YY, QY) {
-      return 0 !== (YY >>> QY & 1)
+    function DO(OO, yO) {
+      return 0 !== (OO >>> yO & 1)
     }
-    class eY {
-      constructor(YY, QY, bY) {
-        if (this.mode = YY, this.numChars = QY, this.bitData = bY, QY < 0) throw new RangeError("Invalid argument");
-        this.bitData = bY.slice()
+    class UO {
+      constructor(OO, yO, EO) {
+        if (this.mode = OO, this.numChars = yO, this.bitData = EO, yO < 0) throw new RangeError("Invalid argument");
+        this.bitData = EO.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const DY = [1, 10, 12, 14],
-      GY = [2, 9, 11, 13],
-      AY = [4, 8, 16, 16];
+    const RO = [1, 10, 12, 14],
+      KO = [2, 9, 11, 13],
+      cO = [4, 8, 16, 16];
 
-    function LY(YY, QY) {
-      return YY[Math.floor((QY + 7) / 17) + 1]
+    function FO(OO, yO) {
+      return OO[Math.floor((yO + 7) / 17) + 1]
     }
 
-    function mY(YY) {
-      const QY = [];
-      for (const bY of YY) xY(bY, 8, QY);
-      return new eY(AY, YY.length, QY)
+    function fO(OO) {
+      const yO = [];
+      for (const EO of OO) bO(EO, 8, yO);
+      return new UO(cO, OO.length, yO)
     }
 
-    function PY(YY) {
-      if (!jY(YY)) throw new RangeError("String contains non-numeric characters");
-      const QY = [];
-      for (let bY = 0; bY < YY.length;) {
-        const lY = Math.min(YY.length - bY, 3);
-        xY(Number.parseInt(YY.substring(bY, bY + lY), 10), 3 * lY + 1, QY), bY += lY
+    function GO(OO) {
+      if (!vO(OO)) throw new RangeError("String contains non-numeric characters");
+      const yO = [];
+      for (let EO = 0; EO < OO.length;) {
+        const kO = Math.min(OO.length - EO, 3);
+        bO(Number.parseInt(OO.substring(EO, EO + kO), 10), 3 * kO + 1, yO), EO += kO
       }
-      return new eY(DY, YY.length, QY)
+      return new UO(RO, OO.length, yO)
     }
 
-    function rY(YY) {
-      if (!cY(YY)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const QY = [];
-      let bY;
-      for (bY = 0; bY + 2 <= YY.length; bY += 2) {
-        let lY = 45 * pY.indexOf(YY.charAt(bY));
-        lY += pY.indexOf(YY.charAt(bY + 1)), xY(lY, 11, QY)
+    function ZO(OO) {
+      if (!JO(OO)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const yO = [];
+      let EO;
+      for (EO = 0; EO + 2 <= OO.length; EO += 2) {
+        let kO = 45 * QO.indexOf(OO.charAt(EO));
+        kO += QO.indexOf(OO.charAt(EO + 1)), bO(kO, 11, yO)
       }
-      return bY < YY.length && xY(pY.indexOf(YY.charAt(bY)), 6, QY), new eY(GY, YY.length, QY)
+      return EO < OO.length && bO(QO.indexOf(OO.charAt(EO)), 6, yO), new UO(KO, OO.length, yO)
     }
 
-    function jY(YY) {
-      return VY.test(YY)
+    function vO(OO) {
+      return BO.test(OO)
     }
 
-    function cY(YY) {
-      return yY.test(YY)
+    function JO(OO) {
+      return HO.test(OO)
     }
 
-    function hY(YY, QY) {
-      let bY = 0;
-      for (const lY of YY) {
-        const YY = LY(lY.mode, QY);
-        if (lY.numChars >= 1 << YY) return Number.POSITIVE_INFINITY;
-        bY += 4 + YY + lY.bitData.length
+    function pO(OO, yO) {
+      let EO = 0;
+      for (const kO of OO) {
+        const OO = FO(kO.mode, yO);
+        if (kO.numChars >= 1 << OO) return Number.POSITIVE_INFINITY;
+        EO += 4 + OO + kO.bitData.length
       }
-      return bY
+      return EO
     }
 
-    function wY(YY) {
-      YY = encodeURI(YY);
-      const QY = [];
-      for (let bY = 0; bY < YY.length; bY++) "%" !== YY.charAt(bY) ? QY.push(YY.charCodeAt(bY)) : (QY.push(Number.parseInt(YY.substring(bY + 1, bY + 3), 16)), bY += 2);
-      return QY
+    function mO(OO) {
+      OO = encodeURI(OO);
+      const yO = [];
+      for (let EO = 0; EO < OO.length; EO++) "%" !== OO.charAt(EO) ? yO.push(OO.charCodeAt(EO)) : (yO.push(Number.parseInt(OO.substring(EO + 1, EO + 3), 16)), EO += 2);
+      return yO
     }
 
-    function dY(YY) {
-      if (YY < ZY || YY > fY) throw new RangeError("Version number out of range");
-      let QY = (16 * YY + 128) * YY + 64;
-      if (YY >= 2) {
-        const bY = Math.floor(YY / 7) + 2;
-        QY -= (25 * bY - 10) * bY - 55, YY >= 7 && (QY -= 36)
+    function jO(OO) {
+      if (OO < hO || OO > VO) throw new RangeError("Version number out of range");
+      let yO = (16 * OO + 128) * OO + 64;
+      if (OO >= 2) {
+        const EO = Math.floor(OO / 7) + 2;
+        yO -= (25 * EO - 10) * EO - 55, OO >= 7 && (yO -= 36)
       }
-      return QY
+      return yO
     }
 
-    function gY(YY, QY) {
-      return Math.floor(dY(YY) / 8) - CY[QY[0]][YY] * oY[QY[0]][YY]
+    function sO(OO, yO) {
+      return Math.floor(jO(OO) / 8) - tO[yO[0]][OO] * gO[yO[0]][OO]
     }
 
-    function zY(YY, QY) {
-      const bY = QY.map((YY => 0));
-      for (const lY of YY) {
-        const YY = lY ^ bY.shift();
-        bY.push(0), QY.forEach(((QY, lY) => bY[lY] ^= iY(QY, YY)))
+    function oO(OO, yO) {
+      const EO = yO.map((OO => 0));
+      for (const kO of OO) {
+        const OO = kO ^ EO.shift();
+        EO.push(0), yO.forEach(((yO, kO) => EO[kO] ^= iO(yO, OO)))
       }
-      return bY
+      return EO
     }
 
-    function iY(YY, QY) {
-      if (YY >>> 8 !== 0 || QY >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let bY = 0;
-      for (let lY = 7; lY >= 0; lY--) bY = bY << 1 ^ 285 * (bY >>> 7), bY ^= (QY >>> lY & 1) * YY;
-      return bY
+    function iO(OO, yO) {
+      if (OO >>> 8 !== 0 || yO >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let EO = 0;
+      for (let kO = 7; kO >= 0; kO--) EO = EO << 1 ^ 285 * (EO >>> 7), EO ^= (yO >>> kO & 1) * OO;
+      return EO
     }
 
-    function uY(YY, QY) {
+    function lO(OO, yO) {
       const {
-        ecc: bY = "L",
-        boostEcc: VY = !1,
-        minVersion: yY = 1,
-        maxVersion: pY = 40,
-        maskPattern: CY = -1,
-        border: oY = 1
-      } = QY || {}, KY = "string" === typeof YY ? "" === (eY = YY) ? [] : jY(eY) ? [PY(eY)] : cY(eY) ? [rY(eY)] : [mY(wY(eY))] : Array.isArray(YY) ? [mY(YY)] : void 0;
-      var eY;
-      if (!KY) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof YY);
-      const DY = function(YY, QY) {
-          let bY, lY, BY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            VY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            yY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            pY = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(ZY <= BY && BY <= VY && VY <= fY) || yY < -1 || yY > 7) throw new RangeError("Invalid value");
-          for (bY = BY;; bY++) {
-            const HY = 8 * gY(bY, QY),
-              vY = hY(YY, bY);
-            if (vY <= HY) {
-              lY = vY;
+        ecc: EO = "L",
+        boostEcc: BO = !1,
+        minVersion: HO = 1,
+        maxVersion: QO = 40,
+        maskPattern: tO = -1,
+        border: gO = 1
+      } = yO || {}, DO = "string" === typeof OO ? "" === (UO = OO) ? [] : vO(UO) ? [GO(UO)] : JO(UO) ? [ZO(UO)] : [fO(mO(UO))] : Array.isArray(OO) ? [fO(OO)] : void 0;
+      var UO;
+      if (!DO) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof OO);
+      const RO = function(OO, yO) {
+          let EO, kO, dO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            BO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            QO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(hO <= dO && dO <= BO && BO <= VO) || HO < -1 || HO > 7) throw new RangeError("Invalid value");
+          for (EO = dO;; EO++) {
+            const LO = 8 * sO(EO, yO),
+              zO = pO(OO, EO);
+            if (zO <= LO) {
+              kO = zO;
               break
             }
-            if (bY >= VY) throw new RangeError("Data too long")
+            if (EO >= BO) throw new RangeError("Data too long")
           }
-          for (const ZY of [HY, vY, qY]) pY && lY <= 8 * gY(bY, ZY) && (QY = ZY);
-          const CY = [];
-          for (const HY of YY) {
-            xY(HY.mode[0], 4, CY), xY(HY.numChars, LY(HY.mode, bY), CY);
-            for (const YY of HY.getData()) CY.push(YY)
+          for (const hO of [LO, zO, nO]) QO && kO <= 8 * sO(EO, hO) && (yO = hO);
+          const tO = [];
+          for (const LO of OO) {
+            bO(LO.mode[0], 4, tO), bO(LO.numChars, FO(LO.mode, EO), tO);
+            for (const OO of LO.getData()) tO.push(OO)
           }
-          const oY = 8 * gY(bY, QY);
-          xY(0, Math.min(4, oY - CY.length), CY), xY(0, (8 - CY.length % 8) % 8, CY);
-          for (let HY = 236; CY.length < oY; HY ^= 253) xY(HY, 8, CY);
-          const KY = Array.from({
-            length: Math.ceil(CY.length / 8)
+          const gO = 8 * sO(EO, yO);
+          bO(0, Math.min(4, gO - tO.length), tO), bO(0, (8 - tO.length % 8) % 8, tO);
+          for (let LO = 236; tO.length < gO; LO ^= 253) bO(LO, 8, tO);
+          const DO = Array.from({
+            length: Math.ceil(tO.length / 8)
           }, (() => 0));
-          return CY.forEach(((YY, QY) => KY[QY >>> 3] |= YY << 7 - (7 & QY))), new FY(bY, QY, KY, yY)
-        }(KY, BY[bY], yY, pY, CY, VY),
-        GY = function(YY) {
-          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!QY) return YY;
+          return tO.forEach(((OO, yO) => DO[yO >>> 3] |= OO << 7 - (7 & yO))), new wO(EO, yO, DO, HO)
+        }(DO, dO[EO], HO, QO, tO, BO),
+        KO = function(OO) {
+          let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!yO) return OO;
           const {
-            size: bY
-          } = YY, HY = bY + 2 * QY;
-          YY.size = HY, YY.data.forEach((YY => {
-            for (let bY = 0; bY < QY; bY++) YY.unshift(!1), YY.push(!1)
+            size: EO
+          } = OO, LO = EO + 2 * yO;
+          OO.size = LO, OO.data.forEach((OO => {
+            for (let EO = 0; EO < yO; EO++) OO.unshift(!1), OO.push(!1)
           }));
-          for (let lY = 0; lY < QY; lY++) YY.data.unshift(Array.from({
-            length: HY
-          }, (YY => !1))), YY.data.push(Array.from({
-            length: HY
-          }, (YY => !1)));
-          const vY = lY.Border;
-          YY.types.forEach((YY => {
-            for (let bY = 0; bY < QY; bY++) YY.unshift(vY), YY.push(vY)
+          for (let kO = 0; kO < yO; kO++) OO.data.unshift(Array.from({
+            length: LO
+          }, (OO => !1))), OO.data.push(Array.from({
+            length: LO
+          }, (OO => !1)));
+          const zO = kO.Border;
+          OO.types.forEach((OO => {
+            for (let EO = 0; EO < yO; EO++) OO.unshift(zO), OO.push(zO)
           }));
-          for (let lY = 0; lY < QY; lY++) YY.types.unshift(Array.from({
-            length: HY
-          }, (YY => vY))), YY.types.push(Array.from({
-            length: HY
-          }, (YY => vY)));
-          return YY
+          for (let kO = 0; kO < yO; kO++) OO.types.unshift(Array.from({
+            length: LO
+          }, (OO => zO))), OO.types.push(Array.from({
+            length: LO
+          }, (OO => zO)));
+          return OO
         }({
-          version: DY.version,
-          maskPattern: DY.mask,
-          size: DY.size,
-          data: DY.modules,
-          types: DY.types
-        }, oY);
-      return QY?.invert && (GY.data = GY.data.map((YY => YY.map((YY => !YY))))), QY?.onEncoded?.(GY), GY
+          version: RO.version,
+          maskPattern: RO.mask,
+          size: RO.size,
+          data: RO.modules,
+          types: RO.types
+        }, gO);
+      return yO?.invert && (KO.data = KO.data.map((OO => OO.map((OO => !OO))))), yO?.onEncoded?.(KO), KO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

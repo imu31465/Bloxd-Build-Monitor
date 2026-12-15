@@ -1,163 +1,163 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  55784: (YY, QY, bY) => {
-    bY.d(QY, {
-      startPlayerCountDebug: () => BY
+  55442: (OO, yO, EO) => {
+    EO.d(yO, {
+      startPlayerCountDebug: () => dO
     });
-    var lY = bY(43477),
-      HY = bY(1688);
-    let vY = 0,
-      qY = !1;
+    var kO = EO(43171),
+      LO = EO(1527);
+    let zO = 0,
+      nO = !1;
 
-    function BY() {
-      qY || (qY = !0, (0, lY.d)((YY => {
-        "reset" !== YY.kind || YY.resume || (vY = 0), VY()
-      })), VY())
+    function dO() {
+      nO || (nO = !0, (0, kO.e)((OO => {
+        "reset" !== OO.kind || OO.resume || (zO = 0), BO()
+      })), BO())
     }
 
-    function VY() {
-      const YY = lY.f.ids().length;
-      0 !== YY && YY !== vY && (vY = YY, (0, HY.j)("playercount", `players ${YY}`))
+    function BO() {
+      const OO = kO.f.ids().length;
+      0 !== OO && OO !== zO && (zO = OO, (0, LO.j)("playercount", `players ${OO}`))
     }
   },
-  43477: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => fY,
-      f: () => VY,
-      i: () => pY
+  43171: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => VO,
+      f: () => BO,
+      g: () => QO
     });
-    var lY = bY(2553),
-      HY = bY(1628),
-      vY = bY(43171),
-      qY = bY(43175),
-      BY = bY(43187);
-    const VY = new class {
+    var kO = EO(2441),
+      LO = EO(1475),
+      zO = EO(42822),
+      nO = EO(42824),
+      dO = EO(42847);
+    const BO = new class {
       constructor() {
         this.members = new Map
       }
-      apply(YY) {
-        const QY = {
+      apply(OO) {
+        const yO = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const lY of YY.eY) {
-          let YY = this.members.get(lY.DY);
-          if (YY || (YY = {
+        for (const kO of OO.UO) {
+          let OO = this.members.get(kO.RO);
+          if (OO || (OO = {
               name: null,
               settings: {}
-            }, this.members.set(lY.DY, YY), QY.added.push(lY.DY)), null !== lY.GY && (YY.name = lY.GY), null !== lY.AY || lY.LY.length > 0) {
-            const bY = null === lY.AY ? {} : JSON.parse(lY.AY);
-            Object.assign(YY.settings, bY);
-            for (const QY of lY.LY) delete YY.settings[QY], bY[QY] = void 0;
-            QY.settingChanges.push({
-              playerId: lY.DY,
-              settings: bY
+            }, this.members.set(kO.RO, OO), yO.added.push(kO.RO)), null !== kO.KO && (OO.name = kO.KO), null !== kO.cO || kO.FO.length > 0) {
+            const EO = null === kO.cO ? {} : JSON.parse(kO.cO);
+            Object.assign(OO.settings, EO);
+            for (const yO of kO.FO) delete OO.settings[yO], EO[yO] = void 0;
+            yO.settingChanges.push({
+              playerId: kO.RO,
+              settings: EO
             })
           }
         }
-        for (const lY of YY.mY) {
-          const YY = this.members.get(lY);
-          var bY;
-          if (YY) this.members.delete(lY), QY.removed.push({
-            playerId: lY,
-            name: null !== (bY = YY.name) && void 0 !== bY ? bY : void 0
+        for (const kO of OO.fO) {
+          const OO = this.members.get(kO);
+          var EO;
+          if (OO) this.members.delete(kO), yO.removed.push({
+            playerId: kO,
+            name: null !== (EO = OO.name) && void 0 !== EO ? EO : void 0
           })
         }
-        return QY
+        return yO
       }
-      has(YY) {
-        return this.members.has(YY)
+      has(OO) {
+        return this.members.has(OO)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(YY) {
-        var QY, bY;
-        return null !== (QY = null === (bY = this.members.get(YY)) || void 0 === bY ? void 0 : bY.name) && void 0 !== QY ? QY : void 0
+      getName(OO) {
+        var yO, EO;
+        return null !== (yO = null === (EO = this.members.get(OO)) || void 0 === EO ? void 0 : EO.name) && void 0 !== yO ? yO : void 0
       }
-      getSettings(YY) {
-        var QY;
-        return null === (QY = this.members.get(YY)) || void 0 === QY ? void 0 : QY.settings
+      getSettings(OO) {
+        var yO;
+        return null === (yO = this.members.get(OO)) || void 0 === yO ? void 0 : yO.settings
       }
-      getSetting(YY, QY) {
-        var bY;
-        return null === (bY = this.members.get(YY)) || void 0 === bY ? void 0 : bY.settings[QY]
+      getSetting(OO, yO) {
+        var EO;
+        return null === (EO = this.members.get(OO)) || void 0 === EO ? void 0 : EO.settings[yO]
       }
       clear() {
         this.members.clear()
       }
     };
-    let yY = {};
+    let HO = {};
 
-    function pY(YY) {
-      return yY[YY]
+    function QO(OO) {
+      return HO[OO]
     }
-    const ZY = new HY.d;
+    const hO = new LO.d;
 
-    function fY(YY) {
-      return ZY.add(YY)
+    function VO(OO) {
+      return hO.add(OO)
     }
 
-    function CY(YY) {
-      ZY.callEach(YY, "a roster listener")
-    }(0, BY.k)(vY.Z, (YY => {
-      const QY = (0, qY.d)(vY.Z, YY);
-      if (void 0 === QY) return;
-      const bY = QY.eY.some((YY => {
+    function tO(OO) {
+      hO.callEach(OO, "a roster listener")
+    }(0, dO.j)(zO.$, (OO => {
+      const yO = (0, nO.f)(zO.$, OO);
+      if (void 0 === yO) return;
+      const EO = yO.UO.some((OO => {
           let {
-            DY: QY,
-            GY: bY
-          } = YY;
-          return null !== bY && VY.has(QY) && VY.getName(QY) !== bY
+            RO: yO,
+            KO: EO
+          } = OO;
+          return null !== EO && BO.has(yO) && BO.getName(yO) !== EO
         })),
         {
-          added: HY,
-          removed: BY,
-          settingChanges: yY
-        } = VY.apply(QY),
-        pY = new Set;
-      for (const lY of yY)
-        for (const YY in lY.settings) pY.add(YY);
-      const ZY = bY || HY.length > 0 || BY.length > 0;
-      (ZY || pY.has("hideNameSeed")) && function() {
-        const YY = new Map;
-        for (const QY of VY.ids()) {
-          const bY = VY.getName(QY),
-            lY = VY.getSetting(QY, "hideNameSeed");
-          void 0 !== bY && void 0 !== lY && null !== lY && YY.set(bY, lY)
+          added: LO,
+          removed: dO,
+          settingChanges: HO
+        } = BO.apply(yO),
+        QO = new Set;
+      for (const kO of HO)
+        for (const OO in kO.settings) QO.add(OO);
+      const hO = EO || LO.length > 0 || dO.length > 0;
+      (hO || QO.has("hideNameSeed")) && function() {
+        const OO = new Map;
+        for (const yO of BO.ids()) {
+          const EO = BO.getName(yO),
+            kO = BO.getSetting(yO, "hideNameSeed");
+          void 0 !== EO && void 0 !== kO && null !== kO && OO.set(EO, kO)
         }
-        lY.d.replaceAll(YY)
-      }(), CY({
+        kO.c.replaceAll(OO)
+      }(), tO({
         kind: "roster",
-        members: ZY,
-        settings: pY
+        members: hO,
+        settings: QO
       })
-    })), (0, BY.k)(vY.L, (YY => {
-      const QY = (0, qY.d)(vY.L, YY);
-      if (void 0 !== QY) {
+    })), (0, dO.j)(zO.T, (OO => {
+      const yO = (0, nO.f)(zO.T, OO);
+      if (void 0 !== yO) {
         for (const {
-            kb: YY,
-            Yl: bY,
-            Ql: lY
+            zk: OO,
+            nk: EO,
+            dk: kO
           }
-          of QY) yY[YY] = {
-          ...yY[YY],
-          [bY]: lY
+          of yO) HO[OO] = {
+          ...HO[OO],
+          [EO]: kO
         };
-        CY({
+        tO({
           kind: "cosmetics",
-          updates: QY
+          updates: yO
         })
       }
-    })), (0, BY.f)((() => {
-      VY.clear(), yY = {}, lY.d.clear(), CY({
+    })), (0, dO.g)((() => {
+      BO.clear(), HO = {}, kO.c.clear(), tO({
         kind: "reset",
         resume: !1
       })
-    })), (0, BY.i)((() => {
-      VY.clear(), CY({
+    })), (0, dO.i)((() => {
+      BO.clear(), tO({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

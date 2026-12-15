@@ -1,194 +1,194 @@
 export const id = 109;
 export const ids = [109, 127];
 export const modules = {
-    7385: (YY, QY, bY) => {
-        bY.r(QY), bY.d(QY, {
-          default: () => kv
+    7175: (OO, yO, EO) => {
+        EO.r(yO), EO.d(yO, {
+          default: () => On
         });
-        var lY = bY(64),
-          HY = bY(1391),
-          vY = bY.n(HY),
-          qY = bY(1970),
-          BY = bY(1976),
-          VY = bY(16),
-          yY = bY(84),
-          pY = bY(7387),
-          ZY = bY(7399),
-          fY = bY(7402),
-          CY = bY(5126),
-          oY = bY(1418);
-        const FY = "/textures/docs/icons";
+        var kO = EO(58),
+          LO = EO(1230),
+          zO = EO.n(LO),
+          nO = EO(1831),
+          dO = EO(1836),
+          BO = EO(21),
+          HO = EO(74),
+          QO = EO(7182),
+          hO = EO(7193),
+          VO = EO(7201),
+          tO = EO(5019),
+          gO = EO(1265);
+        const wO = "/textures/docs/icons";
 
-        function xY(YY) {
+        function bO(OO) {
           let {
-            name: QY,
-            isTinted: bY,
-            className: lY,
-            style: HY
-          } = YY;
-          const qY = `${FY}/${QY}.png`;
-          return bY ? (0, oY.jsxs)("span", {
-            className: vY()("DocsPixelIcon", "Tinted", lY),
+            name: yO,
+            isTinted: EO,
+            className: kO,
+            style: LO
+          } = OO;
+          const nO = `${wO}/${yO}.png`;
+          return EO ? (0, gO.jsxs)("span", {
+            className: zO()("DocsPixelIcon", "Tinted", kO),
             "aria-hidden": "true",
-            style: HY,
-            children: [(0, oY.jsx)("span", {
+            style: LO,
+            children: [(0, gO.jsx)("span", {
               className: "DocsPixelIconTint",
               style: {
-                maskImage: `url("${qY}")`,
-                WebkitMaskImage: `url("${qY}")`
+                maskImage: `url("${nO}")`,
+                WebkitMaskImage: `url("${nO}")`
               }
-            }), (0, oY.jsx)("img", {
-              src: qY,
+            }), (0, gO.jsx)("img", {
+              src: nO,
               alt: ""
             })]
-          }) : (0, oY.jsx)("img", {
-            className: vY()("DocsPixelIcon", lY),
-            src: qY,
+          }) : (0, gO.jsx)("img", {
+            className: zO()("DocsPixelIcon", kO),
+            src: nO,
             alt: "",
             "aria-hidden": "true",
-            style: HY
+            style: LO
           })
         }
-        const KY = 1500;
+        const DO = 1500;
 
-        function eY() {
-          const [YY, QY] = (0, lY.useState)(null);
-          (0, lY.useEffect)((() => {
-            if (null === YY) return;
-            const bY = setTimeout((() => {
-              QY(null)
-            }), KY);
+        function UO() {
+          const [OO, yO] = (0, kO.useState)(null);
+          (0, kO.useEffect)((() => {
+            if (null === OO) return;
+            const EO = setTimeout((() => {
+              yO(null)
+            }), DO);
             return () => {
-              clearTimeout(bY)
+              clearTimeout(EO)
             }
-          }), [YY]);
-          return [YY, YY => {
-            (0, CY.k)(YY).then((() => {
-              QY({
-                text: YY,
+          }), [OO]);
+          return [OO, OO => {
+            (0, tO.g)(OO).then((() => {
+              yO({
+                text: OO,
                 failed: !1
               })
-            }), (bY => {
-              console.error("Could not copy to the clipboard", bY), QY({
-                text: YY,
+            }), (EO => {
+              console.error("Could not copy to the clipboard", EO), yO({
+                text: OO,
                 failed: !0
               })
             }))
           }]
         }
 
-        function DY(YY) {
+        function RO(OO) {
           let {
-            text: QY,
-            label: bY,
-            className: lY
-          } = YY;
-          const [HY, qY] = eY(), BY = !1 === (null === HY || void 0 === HY ? void 0 : HY.failed);
-          return (0, oY.jsxs)("button", {
+            text: yO,
+            label: EO,
+            className: kO
+          } = OO;
+          const [LO, nO] = UO(), dO = !1 === (null === LO || void 0 === LO ? void 0 : LO.failed);
+          return (0, gO.jsxs)("button", {
             type: "button",
-            className: vY()("DocsCopyButton", lY, {
-              Copied: BY
+            className: zO()("DocsCopyButton", kO, {
+              Copied: dO
             }),
             title: "Copy to clipboard",
-            "aria-label": bY ? void 0 : `Copy ${QY}`,
-            onClick: YY => {
-              YY.stopPropagation(), qY(QY)
+            "aria-label": EO ? void 0 : `Copy ${yO}`,
+            onClick: OO => {
+              OO.stopPropagation(), nO(yO)
             },
-            children: [(0, oY.jsx)(xY, {
-              name: BY ? "check" : "copy"
-            }), bY && (0, oY.jsx)("span", {
-              children: BY ? "Copied" : null !== HY && void 0 !== HY && HY.failed ? "Copy failed" : bY
+            children: [(0, gO.jsx)(bO, {
+              name: dO ? "check" : "copy"
+            }), EO && (0, gO.jsx)("span", {
+              children: dO ? "Copied" : null !== LO && void 0 !== LO && LO.failed ? "Copy failed" : EO
             })]
           })
         }
-        pY.e.registerLanguage("javascript", ZY.c), pY.e.registerLanguage("typescript", fY.d);
-        const GY = {
+        QO.d.registerLanguage("javascript", hO.b), QO.d.registerLanguage("typescript", VO.c);
+        const KO = {
             js: "javascript",
             ts: "typescript",
             javascript: "javascript",
             typescript: "typescript"
           },
-          AY = {
+          cO = {
             javascript: "JavaScript",
             typescript: "TypeScript"
           },
-          LY = 24;
+          FO = 24;
 
-        function mY(YY) {
+        function fO(OO) {
           let {
-            code: QY,
-            lang: bY,
-            compact: HY = !1
-          } = YY;
-          const qY = (0, lY.useMemo)((() => function(YY, QY) {
-              const bY = GY[QY];
-              return bY ? pY.e.highlight(YY, {
-                language: bY
-              }).value : YY.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-            }(QY, bY)), [QY, bY]),
-            BY = QY.split("\n").length,
-            VY = !HY && BY > LY + 6,
-            [yY, ZY] = (0, lY.useState)(!1),
-            fY = GY[bY];
-          return (0, oY.jsxs)("div", {
-            className: vY()("DocsCodeBlock", {
-              Compact: HY,
-              Collapsed: VY && !yY
+            code: yO,
+            lang: EO,
+            compact: LO = !1
+          } = OO;
+          const nO = (0, kO.useMemo)((() => function(OO, yO) {
+              const EO = KO[yO];
+              return EO ? QO.d.highlight(OO, {
+                language: EO
+              }).value : OO.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(yO, EO)), [yO, EO]),
+            dO = yO.split("\n").length,
+            BO = !LO && dO > FO + 6,
+            [HO, hO] = (0, kO.useState)(!1),
+            VO = KO[EO];
+          return (0, gO.jsxs)("div", {
+            className: zO()("DocsCodeBlock", {
+              Compact: LO,
+              Collapsed: BO && !HO
             }),
-            children: [!HY && (0, oY.jsxs)("div", {
+            children: [!LO && (0, gO.jsxs)("div", {
               className: "DocsCodeBlockHeader",
-              children: [(0, oY.jsx)("span", {
+              children: [(0, gO.jsx)("span", {
                 className: "DocsCodeBlockLanguage",
-                children: fY ? AY[fY] : "Text"
-              }), (0, oY.jsx)(DY, {
-                text: QY,
+                children: VO ? cO[VO] : "Text"
+              }), (0, gO.jsx)(RO, {
+                text: yO,
                 label: "Copy"
               })]
-            }), (0, oY.jsx)("pre", {
-              children: (0, oY.jsx)("code", {
+            }), (0, gO.jsx)("pre", {
+              children: (0, gO.jsx)("code", {
                 className: "hljs",
                 dangerouslySetInnerHTML: {
-                  __html: qY
+                  __html: nO
                 }
               })
-            }), VY && (0, oY.jsxs)("button", {
+            }), BO && (0, gO.jsxs)("button", {
               type: "button",
               className: "DocsCodeBlockExpand",
-              "aria-expanded": yY,
+              "aria-expanded": HO,
               onClick: () => {
-                ZY(!yY)
+                hO(!HO)
               },
-              children: [(0, oY.jsx)(xY, {
-                name: yY ? "chevron-up" : "chevron-down"
-              }), yY ? "Show less" : `Show all ${BY} lines`]
+              children: [(0, gO.jsx)(bO, {
+                name: HO ? "chevron-up" : "chevron-down"
+              }), HO ? "Show less" : `Show all ${dO} lines`]
             })]
           })
         }
-        var PY = bY(7422);
-        var rY = bY(7408);
-        const jY = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+        var GO = EO(7225);
+        var ZO = EO(7210);
+        const vO = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
 
-        function cY(YY) {
-          const QY = new Map;
-          let bY, lY = [],
-            HY = !1;
-          const vY = () => {
-            bY && QY.set(bY.name, bY.lines.join("\n").trimEnd())
+        function JO(OO) {
+          const yO = new Map;
+          let EO, kO = [],
+            LO = !1;
+          const zO = () => {
+            EO && yO.set(EO.name, EO.lines.join("\n").trimEnd())
           };
-          for (const qY of YY.split("\n")) {
-            const YY = qY.match(jY);
-            HY || qY.startsWith("/*") ? (HY || (vY(), bY = void 0), lY.push(qY), HY = !qY.includes("*/")) : YY ? (vY(), bY = {
-              name: YY[1],
-              lines: [...lY, qY]
-            }, lY = []) : bY && (qY.startsWith(" ") || qY.startsWith("\t") || /^[}\])|]/.test(qY)) ? bY.lines.push(qY) : bY && "" !== qY.trim() && (vY(), bY = void 0)
+          for (const nO of OO.split("\n")) {
+            const OO = nO.match(vO);
+            LO || nO.startsWith("/*") ? (LO || (zO(), EO = void 0), kO.push(nO), LO = !nO.includes("*/")) : OO ? (zO(), EO = {
+              name: OO[1],
+              lines: [...kO, nO]
+            }, kO = []) : EO && (nO.startsWith(" ") || nO.startsWith("\t") || /^[}\])|]/.test(nO)) ? EO.lines.push(nO) : EO && "" !== nO.trim() && (zO(), EO = void 0)
           }
-          return vY(), QY
+          return zO(), yO
         }
 
-        function hY(YY) {
-          return "methods" === YY || "callbacks" === YY || "settings" === YY
+        function pO(OO) {
+          return "methods" === OO || "callbacks" === OO || "settings" === OO
         }
-        const wY = {
+        const mO = {
             readme: {
               icon: "code-block",
               summary: "Code blocks, boards and World Code, and the globals your code can use.",
@@ -224,25 +224,25 @@ export const modules = {
               icon: "player",
               summary: "Per-player options such as speed, health and camera.",
               layout: "settings",
-              setterSnippet: (YY, QY) => `api.setClientOption(playerId, "${YY}", ${QY})`
+              setterSnippet: (OO, yO) => `api.setClientOption(playerId, "${OO}", ${yO})`
             },
             entitySettings: {
               icon: "eye",
               summary: "How one player sees and interacts with another entity.",
               layout: "settings",
-              setterSnippet: (YY, QY) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${YY}", ${QY})`
+              setterSnippet: (OO, yO) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${OO}", ${yO})`
             },
             mobSettings: {
               icon: "mob",
               summary: "Health, movement, combat and AI settings for mobs.",
               layout: "settings",
-              setterSnippet: (YY, QY) => `api.setMobSetting(mobId, "${YY}", ${QY})`
+              setterSnippet: (OO, yO) => `api.setMobSetting(mobId, "${OO}", ${yO})`
             },
             vehicleSettings: {
               icon: "car",
               summary: "Movement, physics and camera settings for vehicles.",
               layout: "settings",
-              setterSnippet: (YY, QY) => `api.setVehicleSetting(vehicleId, "${YY}", ${QY})`
+              setterSnippet: (OO, yO) => `api.setVehicleSetting(vehicleId, "${OO}", ${yO})`
             },
             meshEntities: {
               icon: "mesh",
@@ -299,7 +299,7 @@ export const modules = {
               gallery: "items"
             }
           },
-          dY = {
+          jO = {
             Variations: {
               icon: "layers",
               summary: "Alternate versions of a custom game, and matchmaking players between them."
@@ -326,20 +326,20 @@ export const modules = {
             }
           };
 
-        function gY(YY) {
-          return YY.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        function sO(OO) {
+          return OO.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
         }
 
-        function zY(YY) {
-          let QY = !1;
-          return YY.split("\n").map((YY => (YY.startsWith("```") && (QY = !QY), !QY && /^#{3,} /.test(YY) ? YY.slice(1) : YY))).join("\n")
+        function oO(OO) {
+          let yO = !1;
+          return OO.split("\n").map((OO => (OO.startsWith("```") && (yO = !yO), !yO && /^#{3,} /.test(OO) ? OO.slice(1) : OO))).join("\n")
         }
 
-        function iY(YY) {
-          return "readme" === YY ? "getting-started" : gY(YY)
+        function iO(OO) {
+          return "readme" === OO ? "getting-started" : sO(OO)
         }
-        const uY = "## Glossary of Referenced Types";
-        const OY = [{
+        const lO = "## Glossary of Referenced Types";
+        const TO = [{
             id: "welcome",
             slug: "",
             title: "Welcome",
@@ -347,28 +347,28 @@ export const modules = {
             summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
             layout: "article",
             markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
-          }, ...rY.d.flatMap((YY => {
-            const QY = {
-              id: YY.id,
-              slug: iY(YY.id),
-              title: YY.title,
-              markdown: YY.content,
-              ...wY[YY.id]
+          }, ...ZO.c.flatMap((OO => {
+            const yO = {
+              id: OO.id,
+              slug: iO(OO.id),
+              title: OO.title,
+              markdown: OO.content,
+              ...mO[OO.id]
             };
-            if ("readme" === YY.id) return function(YY) {
-              const QY = YY.markdown.indexOf(uY),
-                bY = YY.markdown.indexOf("\n```", QY),
-                lY = YY.markdown.indexOf("\n```", bY + 1);
-              if (-1 === QY || -1 === bY || -1 === lY) throw new Error(`Getting started has no "${uY}" section with a code block`);
-              const HY = YY.markdown.slice(QY + 31, bY).trim(),
-                vY = [...cY(YY.markdown.slice(YY.markdown.indexOf("\n", bY + 1) + 1, lY))].map((YY => {
-                  let [QY, bY] = YY;
-                  return `## ${QY}\n\n\`\`\`ts\n${bY}\n\`\`\`\n`
+            if ("readme" === OO.id) return function(OO) {
+              const yO = OO.markdown.indexOf(lO),
+                EO = OO.markdown.indexOf("\n```", yO),
+                kO = OO.markdown.indexOf("\n```", EO + 1);
+              if (-1 === yO || -1 === EO || -1 === kO) throw new Error(`Getting started has no "${lO}" section with a code block`);
+              const LO = OO.markdown.slice(yO + 31, EO).trim(),
+                zO = [...JO(OO.markdown.slice(OO.markdown.indexOf("\n", EO + 1) + 1, kO))].map((OO => {
+                  let [yO, EO] = OO;
+                  return `## ${yO}\n\n\`\`\`ts\n${EO}\n\`\`\`\n`
                 })),
-                qY = YY.markdown.slice(YY.markdown.indexOf("\n", lY + 1) + 1);
+                nO = OO.markdown.slice(OO.markdown.indexOf("\n", kO + 1) + 1);
               return [{
-                ...YY,
-                markdown: `${YY.markdown.slice(0,QY)}${qY}`
+                ...OO,
+                markdown: `${OO.markdown.slice(0,yO)}${nO}`
               }, {
                 id: "types",
                 slug: "types",
@@ -376,57 +376,57 @@ export const modules = {
                 icon: "tag",
                 summary: "The types the API Reference's parameters and return values refer to.",
                 layout: "article",
-                markdown: `# Types\n\n${HY}\n\n${vY.join("\n")}`
+                markdown: `# Types\n\n${LO}\n\n${zO.join("\n")}`
               }]
-            }(QY);
-            if ("howTo" === YY.id) {
+            }(yO);
+            if ("howTo" === OO.id) {
               const {
-                parent: YY,
-                guides: bY
-              } = function(YY) {
-                const [QY, ...bY] = YY.markdown.split(/^(?=## )/m), lY = [QY], HY = [];
-                for (const qY of bY) {
-                  var vY;
-                  const QY = qY.indexOf("\n"),
-                    bY = qY.slice(3, QY).trim(),
-                    BY = qY.slice(QY + 1);
-                  if (!BY.includes("```")) {
-                    lY.push(qY);
+                parent: OO,
+                guides: EO
+              } = function(OO) {
+                const [yO, ...EO] = OO.markdown.split(/^(?=## )/m), kO = [yO], LO = [];
+                for (const nO of EO) {
+                  var zO;
+                  const yO = nO.indexOf("\n"),
+                    EO = nO.slice(3, yO).trim(),
+                    dO = nO.slice(yO + 1);
+                  if (!dO.includes("```")) {
+                    kO.push(nO);
                     continue
                   }
-                  const VY = null !== (vY = dY[bY]) && void 0 !== vY ? vY : {
+                  const BO = null !== (zO = jO[EO]) && void 0 !== zO ? zO : {
                     icon: "lightbulb",
-                    summary: `How to use ${bY.toLowerCase()} in World Code.`
+                    summary: `How to use ${EO.toLowerCase()} in World Code.`
                   };
-                  HY.push({
-                    id: `${YY.id}${bY.split(/[^A-Za-z0-9]+/).map((YY=>YY.charAt(0).toUpperCase()+YY.slice(1))).join("")}`,
-                    slug: `${YY.slug}-${gY(bY)}`,
-                    title: bY,
+                  LO.push({
+                    id: `${OO.id}${EO.split(/[^A-Za-z0-9]+/).map((OO=>OO.charAt(0).toUpperCase()+OO.slice(1))).join("")}`,
+                    slug: `${OO.slug}-${sO(EO)}`,
+                    title: EO,
                     layout: "article",
-                    sourceAnchor: (0, PY.q)(bY),
-                    markdown: `# ${bY}\n\n${zY(BY)}`,
-                    ...VY
+                    sourceAnchor: (0, GO.t)(EO),
+                    markdown: `# ${EO}\n\n${oO(dO)}`,
+                    ...BO
                   })
                 }
                 return {
                   parent: {
-                    ...YY,
-                    markdown: lY.join(""),
-                    childPageIds: HY.map((YY => YY.id))
+                    ...OO,
+                    markdown: kO.join(""),
+                    childPageIds: LO.map((OO => OO.id))
                   },
-                  guides: HY
+                  guides: LO
                 }
-              }(QY);
-              return [YY, ...bY]
+              }(yO);
+              return [OO, ...EO]
             }
-            return [QY]
+            return [yO]
           }))],
-          WY = [{
+          uO = [{
             title: "Get started",
             pageIds: ["welcome", "readme", "snippets", "changelog"]
           }, {
             title: "How-Tos",
-            pageIds: ["howTo", ...OY.filter((YY => void 0 !== YY.sourceAnchor)).map((YY => YY.id))]
+            pageIds: ["howTo", ...TO.filter((OO => void 0 !== OO.sourceAnchor)).map((OO => OO.id))]
           }, {
             title: "Reference",
             pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
@@ -441,42 +441,42 @@ export const modules = {
             pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
           }];
 
-        function tY(YY) {
-          return OY.find((QY => QY.id === YY))
+        function qO(OO) {
+          return TO.find((yO => yO.id === OO))
         }
-        const EY = new Map;
+        const xO = new Map;
 
-        function UY(YY) {
-          let QY = EY.get(YY.id);
-          return QY || (QY = (0, PY.w)(YY.markdown, "changelog" === YY.layout ? 3 : 2), EY.set(YY.id, QY)), QY
-        }
-
-        function NY(YY, QY) {
-          return UY(YY).sections.some((YY => YY.heading.anchor === QY || YY.blocks.some((YY => "heading" === YY.kind && YY.anchor === QY))))
+        function NO(OO) {
+          let yO = xO.get(OO.id);
+          return yO || (yO = (0, GO.z)(OO.markdown, "changelog" === OO.layout ? 3 : 2), xO.set(OO.id, yO)), yO
         }
 
-        function IY(YY) {
-          const [QY, ...bY] = YY.replace(/^#/, "").split("-"), lY = OY.find((YY => YY.id === QY));
-          if (!lY) return null;
-          const HY = bY.length > 0 ? (0, PY.q)(bY.join("-")) : "";
-          for (const qY of null !== (vY = lY.childPageIds) && void 0 !== vY ? vY : []) {
-            var vY;
-            const YY = tY(qY);
-            if (YY.sourceAnchor === HY) return {
-              page: YY,
+        function IO(OO, yO) {
+          return NO(OO).sections.some((OO => OO.heading.anchor === yO || OO.blocks.some((OO => "heading" === OO.kind && OO.anchor === yO))))
+        }
+
+        function YO(OO) {
+          const [yO, ...EO] = OO.replace(/^#/, "").split("-"), kO = TO.find((OO => OO.id === yO));
+          if (!kO) return null;
+          const LO = EO.length > 0 ? (0, GO.t)(EO.join("-")) : "";
+          for (const nO of null !== (zO = kO.childPageIds) && void 0 !== zO ? zO : []) {
+            var zO;
+            const OO = qO(nO);
+            if (OO.sourceAnchor === LO) return {
+              page: OO,
               anchor: ""
             };
-            if (NY(YY, HY)) return {
-              page: YY,
-              anchor: HY
+            if (IO(OO, LO)) return {
+              page: OO,
+              anchor: LO
             }
           }
           return {
-            page: lY,
-            anchor: HY
+            page: kO,
+            anchor: LO
           }
         }
-        const sY = {
+        const XO = {
           Examples: {
             pageId: "snippets",
             anchor: ""
@@ -491,182 +491,182 @@ export const modules = {
           }
         };
 
-        function nY(YY, QY) {
-          let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const lY = QY.slug ? `${YY}/${QY.slug}` : YY;
-          return bY ? `${lY}#${bY}` : lY
+        function aO(OO, yO) {
+          let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const kO = yO.slug ? `${OO}/${yO.slug}` : OO;
+          return EO ? `${kO}#${EO}` : kO
         }
-        var MY = bY(7430);
-        const aY = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
-          XY = new Set(["GameApi", "Console", "_TypeOf"]),
-          TY = 4;
+        var CO = EO(7233);
+        const PO = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          rO = new Set(["GameApi", "Console", "_TypeOf"]),
+          WO = 4;
 
-        function RY(YY) {
-          let QY = YY.length;
-          for (; QY > 0 && "" === YY[QY - 1].trim();) QY--;
-          return YY.slice(0, QY)
+        function AO(OO) {
+          let yO = OO.length;
+          for (; yO > 0 && "" === OO[yO - 1].trim();) yO--;
+          return OO.slice(0, yO)
         }
 
-        function SY(YY) {
-          var QY;
-          const bY = RY(YY);
-          if (null === (QY = bY.at(-1)) || void 0 === QY || !QY.trimEnd().endsWith("*/")) return {
-            lines: bY,
+        function eO(OO) {
+          var yO;
+          const EO = AO(OO);
+          if (null === (yO = EO.at(-1)) || void 0 === yO || !yO.trimEnd().endsWith("*/")) return {
+            lines: EO,
             doc: ""
           };
-          const lY = bY.findLastIndex((YY => YY.startsWith("/**")));
-          return -1 === lY ? {
-            lines: bY,
+          const kO = EO.findLastIndex((OO => OO.startsWith("/**")));
+          return -1 === kO ? {
+            lines: EO,
             doc: ""
           } : {
-            lines: RY(bY.slice(0, lY)),
-            doc: bY.slice(lY).join("\n")
+            lines: AO(EO.slice(0, kO)),
+            doc: EO.slice(kO).join("\n")
           }
         }
 
-        function JY(YY) {
-          var QY;
-          const bY = YY.split("\n"),
-            lY = bY.flatMap(((YY, QY) => aY.test(YY) ? [QY] : []));
-          let HY = SY(bY.slice(0, null !== (QY = lY[0]) && void 0 !== QY ? QY : bY.length)).doc;
-          return lY.map(((YY, QY) => {
-            var vY;
-            const qY = SY(bY.slice(YY, null !== (vY = lY[QY + 1]) && void 0 !== vY ? vY : bY.length)),
-              BY = {
-                name: bY[YY].match(aY)[1],
-                doc: HY,
-                lines: qY.lines
+        function SO(OO) {
+          var yO;
+          const EO = OO.split("\n"),
+            kO = EO.flatMap(((OO, yO) => PO.test(OO) ? [yO] : []));
+          let LO = eO(EO.slice(0, null !== (yO = kO[0]) && void 0 !== yO ? yO : EO.length)).doc;
+          return kO.map(((OO, yO) => {
+            var zO;
+            const nO = eO(EO.slice(OO, null !== (zO = kO[yO + 1]) && void 0 !== zO ? zO : EO.length)),
+              dO = {
+                name: EO[OO].match(PO)[1],
+                doc: LO,
+                lines: nO.lines
               };
-            return HY = qY.doc, BY
+            return LO = nO.doc, dO
           }))
         }
 
-        function kY(YY) {
-          var QY;
-          const bY = YY.match(/^readonly \[([\s\S]*)\]$/);
-          return bY ? null !== (QY = bY[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== QY ? QY : [] : null
+        function MO(OO) {
+          var yO;
+          const EO = OO.match(/^readonly \[([\s\S]*)\]$/);
+          return EO ? null !== (yO = EO[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== yO ? yO : [] : null
         }
 
-        function YQ(YY) {
-          if (!YY.startsWith("{") || !YY.endsWith("}")) return null;
-          const QY = {
+        function Oy(OO) {
+          if (!OO.startsWith("{") || !OO.endsWith("}")) return null;
+          const yO = {
               keys: [],
               values: []
             },
-            bY = YY => {
-              const bY = YY.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
-              bY && (QY.keys.push(bY[1].startsWith('"') ? bY[1] : `"${bY[1]}"`), QY.values.push(bY[2].trim()))
+            EO = OO => {
+              const EO = OO.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              EO && (yO.keys.push(EO[1].startsWith('"') ? EO[1] : `"${EO[1]}"`), yO.values.push(EO[2].trim()))
             };
-          let lY = 0,
-            HY = "";
-          for (const vY of YY.slice(1, -1)) "{[(".includes(vY) ? lY++ : "}])".includes(vY) && lY--, ";" === vY && 0 === lY ? (bY(HY), HY = "") : HY += vY;
-          return bY(HY), QY
+          let kO = 0,
+            LO = "";
+          for (const zO of OO.slice(1, -1)) "{[(".includes(zO) ? kO++ : "}])".includes(zO) && kO--, ";" === zO && 0 === kO ? (EO(LO), LO = "") : LO += zO;
+          return EO(LO), yO
         }
 
-        function QQ(YY) {
-          return YY.length > TY ? `\n\t| ${YY.join("\n\t| ")}` : YY.join(" | ")
+        function yy(OO) {
+          return OO.length > WO ? `\n\t| ${OO.join("\n\t| ")}` : OO.join(" | ")
         }
 
-        function bQ(YY, QY) {
-          const bY = function(YY, QY) {
-            return YY.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((YY, bY) => {
-              var lY;
-              const HY = null === (lY = QY.get(bY)) || void 0 === lY ? void 0 : lY.object;
-              return HY ? QQ(HY.values) : YY
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((YY, bY) => {
-              var lY, HY;
-              const vY = null === (lY = QY.get(bY)) || void 0 === lY || null === (HY = lY.object) || void 0 === HY ? void 0 : HY.values.map(kY);
-              return null !== vY && void 0 !== vY && vY.every((YY => null !== YY)) ? QQ([...new Set(vY.flat())]) : YY
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((YY, bY) => {
-              var lY;
-              const HY = null === (lY = QY.get(bY)) || void 0 === lY ? void 0 : lY.members;
-              return HY ? QQ(HY) : YY
-            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((YY, bY) => {
-              var lY;
-              const HY = null === (lY = QY.get(bY)) || void 0 === lY ? void 0 : lY.object;
-              return HY ? QQ(HY.keys) : YY
-            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((YY, bY) => {
-              var lY, HY;
-              return null !== (lY = null === (HY = QY.get(bY)) || void 0 === HY ? void 0 : HY.text) && void 0 !== lY ? lY : YY
+        function Ey(OO, yO) {
+          const EO = function(OO, yO) {
+            return OO.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((OO, EO) => {
+              var kO;
+              const LO = null === (kO = yO.get(EO)) || void 0 === kO ? void 0 : kO.object;
+              return LO ? yy(LO.values) : OO
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((OO, EO) => {
+              var kO, LO;
+              const zO = null === (kO = yO.get(EO)) || void 0 === kO || null === (LO = kO.object) || void 0 === LO ? void 0 : LO.values.map(MO);
+              return null !== zO && void 0 !== zO && zO.every((OO => null !== OO)) ? yy([...new Set(zO.flat())]) : OO
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((OO, EO) => {
+              var kO;
+              const LO = null === (kO = yO.get(EO)) || void 0 === kO ? void 0 : kO.members;
+              return LO ? yy(LO) : OO
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((OO, EO) => {
+              var kO;
+              const LO = null === (kO = yO.get(EO)) || void 0 === kO ? void 0 : kO.object;
+              return LO ? yy(LO.keys) : OO
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((OO, EO) => {
+              var kO, LO;
+              return null !== (kO = null === (LO = yO.get(EO)) || void 0 === LO ? void 0 : LO.text) && void 0 !== kO ? kO : OO
             }))
-          }(YY.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), QY);
-          return [YY.doc, bY].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+          }(OO.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), yO);
+          return [OO.doc, EO].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
         }
 
-        function lQ(YY) {
-          const QY = JY(YY),
-            bY = function(YY) {
-              const QY = new Map,
-                bY = YY.find((YY => "_TypeOf" === YY.name));
-              let lY = null;
-              const HY = () => {
-                if (lY) {
-                  const YY = lY.lines.join("\n");
-                  QY.set(lY.name, {
-                    text: YY,
-                    members: kY(YY),
-                    object: YQ(YY)
+        function ky(OO) {
+          const yO = SO(OO),
+            EO = function(OO) {
+              const yO = new Map,
+                EO = OO.find((OO => "_TypeOf" === OO.name));
+              let kO = null;
+              const LO = () => {
+                if (kO) {
+                  const OO = kO.lines.join("\n");
+                  yO.set(kO.name, {
+                    text: OO,
+                    members: MO(OO),
+                    object: Oy(OO)
                   })
                 }
               };
-              for (const vY of bY.lines.slice(1, -1)) {
-                const YY = vY.match(/^\t([\w$]+): (.+)$/);
-                YY ? (HY(), lY = {
-                  name: YY[1],
-                  lines: [YY[2]]
-                }) : lY && lY.lines.push(vY.replace(/^\t/, ""))
+              for (const zO of EO.lines.slice(1, -1)) {
+                const OO = zO.match(/^\t([\w$]+): (.+)$/);
+                OO ? (LO(), kO = {
+                  name: OO[1],
+                  lines: [OO[2]]
+                }) : kO && kO.lines.push(zO.replace(/^\t/, ""))
               }
-              return HY(), QY
-            }(QY),
-            lY = new Map;
-          for (const HY of QY) XY.has(HY.name) || lY.has(HY.name) || lY.set(HY.name, bQ(HY, bY));
-          return lY
+              return LO(), yO
+            }(yO),
+            kO = new Map;
+          for (const LO of yO) rO.has(LO.name) || kO.has(LO.name) || kO.set(LO.name, Ey(LO, EO));
+          return kO
         }
-        let HQ, vQ, qQ;
+        let Ly, zy, ny;
 
-        function BQ() {
-          return vQ ??= function(YY) {
-            const QY = JY(YY).find((YY => "GameApi" === YY.name)),
-              bY = new Map,
-              lY = QY.lines;
-            for (let vY = 0; vY < lY.length; vY++) {
-              var HY;
-              if (!lY[vY].trimStart().startsWith("/**")) continue;
-              const YY = vY;
-              for (; vY < lY.length && !lY[vY].includes("*/");) vY++;
-              const QY = null === (HY = lY[vY + 1]) || void 0 === HY ? void 0 : HY.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
-              if (!QY) continue;
-              let qY = null;
-              const BY = [];
-              let VY = "description",
-                yY = !1;
-              for (const bY of lY.slice(YY, vY + 1).join("\n").split("\n").map((YY => YY.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
-                const YY = bY.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
-                YY ? (qY = YY[1].trim(), VY = "deprecation") : bY.startsWith("@") ? (VY = "otherTag", yY = !0) : "" === bY.trim() ? yY || (VY = "description", BY.push(bY)) : "deprecation" !== VY || /^[A-Z]/.test(bY.trim()) ? "otherTag" !== VY && (VY = "description", BY.push(bY)) : qY = `${qY} ${bY.trim()}`.trim()
+        function dy() {
+          return zy ??= function(OO) {
+            const yO = SO(OO).find((OO => "GameApi" === OO.name)),
+              EO = new Map,
+              kO = yO.lines;
+            for (let zO = 0; zO < kO.length; zO++) {
+              var LO;
+              if (!kO[zO].trimStart().startsWith("/**")) continue;
+              const OO = zO;
+              for (; zO < kO.length && !kO[zO].includes("*/");) zO++;
+              const yO = null === (LO = kO[zO + 1]) || void 0 === LO ? void 0 : LO.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!yO) continue;
+              let nO = null;
+              const dO = [];
+              let BO = "description",
+                HO = !1;
+              for (const EO of kO.slice(OO, zO + 1).join("\n").split("\n").map((OO => OO.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const OO = EO.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                OO ? (nO = OO[1].trim(), BO = "deprecation") : EO.startsWith("@") ? (BO = "otherTag", HO = !0) : "" === EO.trim() ? HO || (BO = "description", dO.push(EO)) : "deprecation" !== BO || /^[A-Z]/.test(EO.trim()) ? "otherTag" !== BO && (BO = "description", dO.push(EO)) : nO = `${nO} ${EO.trim()}`.trim()
               }
-              bY.set(QY[1], {
-                deprecation: qY,
-                description: BY.join("\n").trim()
+              EO.set(yO[1], {
+                deprecation: nO,
+                description: dO.join("\n").trim()
               })
             }
-            return bY
-          }(MY.default), vQ
+            return EO
+          }(CO.default), zy
         }
 
-        function VQ() {
-          if (!qQ) {
-            qQ = new Map;
-            for (const YY of OY) {
-              const QY = (0, PY.u)(UY(YY)).flatMap((YY => YY.blocks));
-              for (const YY of (0, PY.i)(QY))
-                if ("ts" === YY.lang || "typescript" === YY.lang)
-                  for (const [QY, bY] of cY(YY.code)) qQ.set(QY, bY)
+        function By() {
+          if (!ny) {
+            ny = new Map;
+            for (const OO of TO) {
+              const yO = (0, GO.v)(NO(OO)).flatMap((OO => OO.blocks));
+              for (const OO of (0, GO.n)(yO))
+                if ("ts" === OO.lang || "typescript" === OO.lang)
+                  for (const [yO, EO] of JO(OO.code)) ny.set(yO, EO)
             }
-            for (const [YY, QY] of(HQ ??= lQ(MY.default), HQ)) qQ.has(YY) || qQ.set(YY, QY)
+            for (const [OO, yO] of(Ly ??= ky(CO.default), Ly)) ny.has(OO) || ny.set(OO, yO)
           }
-          return qQ
+          return ny
         }
-        const yQ = {
+        const Hy = {
           BlockName: "blockNames",
           BlockNameOrId: "blockNames",
           ItemName: "itemNames",
@@ -683,332 +683,332 @@ export const modules = {
           VehicleSetting: "vehicleSettings",
           SettableVehicleSetting: "vehicleSettings"
         };
-        let pQ;
+        let Qy;
 
-        function ZQ() {
-          if (!pQ) {
-            pQ = new Map;
-            for (const YY of OY)
-              if (hY(YY.layout))
-                for (const QY of UY(YY).sections) pQ.has(QY.heading.text) || pQ.set(QY.heading.text, {
-                  pageId: YY.id,
-                  anchor: QY.heading.anchor
+        function hy() {
+          if (!Qy) {
+            Qy = new Map;
+            for (const OO of TO)
+              if (pO(OO.layout))
+                for (const yO of NO(OO).sections) Qy.has(yO.heading.text) || Qy.set(yO.heading.text, {
+                  pageId: OO.id,
+                  anchor: yO.heading.anchor
                 })
           }
-          return pQ
+          return Qy
         }
 
-        function fQ(YY) {
-          const QY = YY.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
-          return QY ? ZQ().get(QY[1]) : void 0
+        function Vy(OO) {
+          const yO = OO.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return yO ? hy().get(yO[1]) : void 0
         }
-        var CQ = bY(1612);
-        const oQ = (0, lY.createContext)("/docs"),
-          FQ = (0, lY.createContext)(null),
-          xQ = (0, lY.createContext)(!1),
-          KQ = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+        var ty = EO(1452);
+        const gy = (0, kO.createContext)("/docs"),
+          wy = (0, kO.createContext)(null),
+          by = (0, kO.createContext)(!1),
+          Dy = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
 
-        function eQ(YY) {
-          const QY = YY.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
-          return QY ? QY[1] : null
+        function Uy(OO) {
+          const yO = OO.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return yO ? yO[1] : null
         }
 
-        function DQ(YY) {
+        function Ry(OO) {
           let {
-            colour: QY
-          } = YY;
-          return (0, oY.jsx)("span", {
+            colour: yO
+          } = OO;
+          return (0, gO.jsx)("span", {
             className: "DocsColourSwatch",
             style: {
-              background: QY
+              background: yO
             },
             "aria-hidden": "true"
           })
         }
 
-        function GQ(YY) {
-          const QY = [];
-          let bY = 0;
-          for (const lY of YY.matchAll(KQ)) QY.push(YY.slice(bY, lY.index), (0, oY.jsx)(DQ, {
-            colour: lY[0]
-          }), lY[0]), bY = lY.index + lY[0].length;
-          return QY.push(YY.slice(bY)), QY
+        function Ky(OO) {
+          const yO = [];
+          let EO = 0;
+          for (const kO of OO.matchAll(Dy)) yO.push(OO.slice(EO, kO.index), (0, gO.jsx)(Ry, {
+            colour: kO[0]
+          }), kO[0]), EO = kO.index + kO[0].length;
+          return yO.push(OO.slice(EO)), yO
         }
 
-        function AQ(YY) {
+        function cy(OO) {
           let {
-            href: QY,
-            children: bY
-          } = YY;
-          const HY = (0, lY.useContext)(oQ);
-          if (QY.startsWith("#")) {
-            const YY = IY(QY);
-            if (YY) return (0, oY.jsx)(qY.c, {
-              to: nY(HY, YY.page, YY.anchor),
-              children: (0, oY.jsx)(xQ.Provider, {
+            href: yO,
+            children: EO
+          } = OO;
+          const LO = (0, kO.useContext)(gy);
+          if (yO.startsWith("#")) {
+            const OO = YO(yO);
+            if (OO) return (0, gO.jsx)(nO.c, {
+              to: aO(LO, OO.page, OO.anchor),
+              children: (0, gO.jsx)(by.Provider, {
                 value: !0,
-                children: bY
+                children: EO
               })
             })
           }
-          return (0, oY.jsx)("a", {
-            href: QY,
+          return (0, gO.jsx)("a", {
+            href: yO,
             target: "_blank",
             rel: "noopener noreferrer",
-            children: (0, oY.jsx)(xQ.Provider, {
+            children: (0, gO.jsx)(by.Provider, {
               value: !0,
-              children: bY
+              children: EO
             })
           })
         }
 
-        function LQ(YY) {
+        function Fy(OO) {
           let {
-            code: QY
-          } = YY;
-          const bY = (0, lY.useContext)(oQ);
-          if ((0, lY.useContext)(xQ)) return (0, oY.jsx)("code", {
+            code: yO
+          } = OO;
+          const EO = (0, kO.useContext)(gy);
+          if ((0, kO.useContext)(by)) return (0, gO.jsx)("code", {
             className: "DocsInlineCode",
-            children: QY
+            children: yO
           });
-          if (VQ().has(QY)) return (0, oY.jsx)(jQ, {
-            type: QY
+          if (By().has(yO)) return (0, gO.jsx)(vy, {
+            type: yO
           });
-          const HY = fQ(QY);
-          if (HY) return (0, oY.jsx)(qY.c, {
+          const LO = Vy(yO);
+          if (LO) return (0, gO.jsx)(nO.c, {
             className: "DocsInlineCode DocsSymbolLink",
-            to: nY(bY, tY(HY.pageId), HY.anchor),
-            children: QY
+            to: aO(EO, qO(LO.pageId), LO.anchor),
+            children: yO
           });
-          const vY = eQ(QY);
-          return (0, oY.jsxs)("code", {
+          const zO = Uy(yO);
+          return (0, gO.jsxs)("code", {
             className: "DocsInlineCode",
-            children: [vY && (0, oY.jsx)(DQ, {
-              colour: vY
-            }), QY]
+            children: [zO && (0, gO.jsx)(Ry, {
+              colour: zO
+            }), yO]
           })
         }
 
-        function mQ(YY) {
+        function fy(OO) {
           let {
-            text: QY
-          } = YY;
-          const bY = [];
-          let HY = 0;
-          for (const lY of QY.matchAll(PY.g)) {
-            lY.index > HY && bY.push(...GQ(QY.slice(HY, lY.index)));
-            const [, YY, vY, qY, BY, VY] = lY;
-            YY ? bY.push((0, oY.jsx)(LQ, {
-              code: (0, PY.l)(YY, vY)
-            })) : qY ? bY.push((0, oY.jsx)("strong", {
-              children: (0, oY.jsx)(mQ, {
-                text: qY
+            text: yO
+          } = OO;
+          const EO = [];
+          let LO = 0;
+          for (const kO of yO.matchAll(GO.h)) {
+            kO.index > LO && EO.push(...Ky(yO.slice(LO, kO.index)));
+            const [, OO, zO, nO, dO, BO] = kO;
+            OO ? EO.push((0, gO.jsx)(Fy, {
+              code: (0, GO.o)(OO, zO)
+            })) : nO ? EO.push((0, gO.jsx)("strong", {
+              children: (0, gO.jsx)(fy, {
+                text: nO
               })
-            })) : bY.push((0, oY.jsx)(AQ, {
-              href: VY,
-              children: (0, oY.jsx)(mQ, {
-                text: BY
+            })) : EO.push((0, gO.jsx)(cy, {
+              href: BO,
+              children: (0, gO.jsx)(fy, {
+                text: dO
               })
-            })), HY = lY.index + lY[0].length
+            })), LO = kO.index + kO[0].length
           }
-          return HY < QY.length && bY.push(...GQ(QY.slice(HY))), (0, oY.jsx)(oY.Fragment, {
-            children: bY.map(((YY, QY) => (0, oY.jsx)(lY.Fragment, {
-              children: YY
-            }, QY)))
+          return LO < yO.length && EO.push(...Ky(yO.slice(LO))), (0, gO.jsx)(gO.Fragment, {
+            children: EO.map(((OO, yO) => (0, gO.jsx)(kO.Fragment, {
+              children: OO
+            }, yO)))
           })
         }
-        const PQ = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
-          rQ = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+        const Gy = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          Zy = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
 
-        function jQ(YY) {
+        function vy(OO) {
           let {
-            type: QY
-          } = YY;
-          const bY = VQ(),
-            HY = [];
-          for (const lY of QY.trim().matchAll(PQ)) {
-            const [YY, QY, vY, qY, BY] = lY;
-            QY ? HY.push((0, oY.jsx)("span", {
+            type: yO
+          } = OO;
+          const EO = By(),
+            LO = [];
+          for (const kO of yO.trim().matchAll(Gy)) {
+            const [OO, yO, zO, nO, dO] = kO;
+            yO ? LO.push((0, gO.jsx)("span", {
               className: "DocsTypeString",
-              children: YY
-            })) : vY && bY.has(vY) ? HY.push((0, oY.jsx)(dQ, {
-              name: vY,
-              definition: bY.get(vY)
-            })) : vY ? HY.push((0, oY.jsx)("span", {
-              className: rQ.has(vY) ? "DocsTypeKeyword" : "DocsTypeName",
-              children: YY
-            })) : qY ? HY.push((0, oY.jsx)("span", {
+              children: OO
+            })) : zO && EO.has(zO) ? LO.push((0, gO.jsx)(jy, {
+              name: zO,
+              definition: EO.get(zO)
+            })) : zO ? LO.push((0, gO.jsx)("span", {
+              className: Zy.has(zO) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: OO
+            })) : nO ? LO.push((0, gO.jsx)("span", {
               className: "DocsTypeNumber",
-              children: YY
-            })) : BY ? HY.push(" ") : HY.push((0, oY.jsx)("span", {
+              children: OO
+            })) : dO ? LO.push(" ") : LO.push((0, gO.jsx)("span", {
               className: "DocsTypePunctuation",
-              children: YY
+              children: OO
             }))
           }
-          return (0, oY.jsx)("code", {
+          return (0, gO.jsx)("code", {
             className: "DocsInlineCode DocsTypeText",
-            children: HY.map(((YY, QY) => (0, oY.jsx)(lY.Fragment, {
-              children: YY
-            }, QY)))
+            children: LO.map(((OO, yO) => (0, gO.jsx)(kO.Fragment, {
+              children: OO
+            }, yO)))
           })
         }
-        const cQ = 480,
-          hQ = 6;
-        let wQ = 0;
+        const Jy = 480,
+          py = 6;
+        let my = 0;
 
-        function dQ(YY) {
+        function jy(OO) {
           let {
-            name: QY,
-            definition: bY
-          } = YY;
-          const HY = (0, lY.useContext)(oQ),
-            vY = yQ[QY],
-            BY = (0, lY.useRef)(null),
-            VY = (0, lY.useRef)(null),
-            pY = (0, lY.useRef)(null),
-            [ZY, fY] = (0, lY.useState)(!1),
-            [CY, FY] = (0, lY.useState)(null),
-            KY = (0, lY.useRef)(),
-            eY = (0, lY.useContext)(FQ),
-            [DY] = (0, lY.useState)((() => "DocsTypePopover-" + wQ++)),
-            GY = () => {
-              clearTimeout(KY.current), fY(!0)
+            name: yO,
+            definition: EO
+          } = OO;
+          const LO = (0, kO.useContext)(gy),
+            zO = Hy[yO],
+            dO = (0, kO.useRef)(null),
+            BO = (0, kO.useRef)(null),
+            QO = (0, kO.useRef)(null),
+            [hO, VO] = (0, kO.useState)(!1),
+            [tO, wO] = (0, kO.useState)(null),
+            DO = (0, kO.useRef)(),
+            UO = (0, kO.useContext)(wy),
+            [RO] = (0, kO.useState)((() => "DocsTypePopover-" + my++)),
+            KO = () => {
+              clearTimeout(DO.current), VO(!0)
             },
-            AY = () => {
-              clearTimeout(KY.current), KY.current = setTimeout((() => {
-                fY(!1)
+            cO = () => {
+              clearTimeout(DO.current), DO.current = setTimeout((() => {
+                VO(!1)
               }), 120)
             };
-          return (0, lY.useEffect)((() => {
-            if (!ZY) return;
-            const YY = YY => {
-              if ("Escape" === YY.key) {
-                var QY, bY;
-                if (null !== (QY = VY.current) && void 0 !== QY && QY.contains(document.activeElement)) null === (bY = BY.current) || void 0 === bY || bY.focus();
-                fY(!1)
+          return (0, kO.useEffect)((() => {
+            if (!hO) return;
+            const OO = OO => {
+              if ("Escape" === OO.key) {
+                var yO, EO;
+                if (null !== (yO = BO.current) && void 0 !== yO && yO.contains(document.activeElement)) null === (EO = dO.current) || void 0 === EO || EO.focus();
+                VO(!1)
               }
             };
-            return document.addEventListener("keydown", YY), () => {
-              document.removeEventListener("keydown", YY)
+            return document.addEventListener("keydown", OO), () => {
+              document.removeEventListener("keydown", OO)
             }
-          }), [ZY]), (0, lY.useEffect)((() => () => {
-            clearTimeout(KY.current)
-          }), []), (0, lY.useLayoutEffect)((() => {
-            if (!ZY || !BY.current || !VY.current) return void FY(null);
-            const YY = BY.current.getBoundingClientRect(),
-              QY = VY.current.offsetHeight,
-              bY = Math.min(cQ, window.innerWidth - 32),
-              lY = Math.min(Math.max(16, YY.left), window.innerWidth - bY - 16),
-              HY = YY.bottom + hQ + QY < window.innerHeight;
-            FY({
-              left: lY,
-              top: HY ? YY.bottom + hQ : Math.max(16, YY.top - hQ - QY)
+          }), [hO]), (0, kO.useEffect)((() => () => {
+            clearTimeout(DO.current)
+          }), []), (0, kO.useLayoutEffect)((() => {
+            if (!hO || !dO.current || !BO.current) return void wO(null);
+            const OO = dO.current.getBoundingClientRect(),
+              yO = BO.current.offsetHeight,
+              EO = Math.min(Jy, window.innerWidth - 32),
+              kO = Math.min(Math.max(16, OO.left), window.innerWidth - EO - 16),
+              LO = OO.bottom + py + yO < window.innerHeight;
+            wO({
+              left: kO,
+              top: LO ? OO.bottom + py : Math.max(16, OO.top - py - yO)
             })
-          }), [ZY]), (0, oY.jsxs)(oY.Fragment, {
-            children: [(0, oY.jsx)("button", {
+          }), [hO]), (0, gO.jsxs)(gO.Fragment, {
+            children: [(0, gO.jsx)("button", {
               type: "button",
-              ref: BY,
+              ref: dO,
               className: "DocsTypeLink",
-              "aria-expanded": ZY,
-              "aria-describedby": ZY ? DY : void 0,
-              onMouseEnter: GY,
-              onMouseLeave: AY,
-              onFocus: GY,
-              onBlur: AY,
-              onKeyDown: YY => {
-                "Tab" === YY.key && !YY.shiftKey && pY.current && (YY.preventDefault(), pY.current.focus())
+              "aria-expanded": hO,
+              "aria-describedby": hO ? RO : void 0,
+              onMouseEnter: KO,
+              onMouseLeave: cO,
+              onFocus: KO,
+              onBlur: cO,
+              onKeyDown: OO => {
+                "Tab" === OO.key && !OO.shiftKey && QO.current && (OO.preventDefault(), QO.current.focus())
               },
-              onClick: GY,
-              children: QY
-            }), ZY && (0, yY.createPortal)((0, oY.jsxs)("span", {
-              ref: VY,
-              id: DY,
+              onClick: KO,
+              children: yO
+            }), hO && (0, HO.createPortal)((0, gO.jsxs)("span", {
+              ref: BO,
+              id: RO,
               className: "DocsTypePopover",
               role: "tooltip",
-              style: CY ? {
-                left: CY.left,
-                top: CY.top,
-                maxWidth: cQ
+              style: tO ? {
+                left: tO.left,
+                top: tO.top,
+                maxWidth: Jy
               } : {
                 visibility: "hidden"
               },
-              onMouseEnter: GY,
-              onMouseLeave: AY,
-              onFocus: GY,
-              onBlur: AY,
-              children: [(0, oY.jsxs)("span", {
+              onMouseEnter: KO,
+              onMouseLeave: cO,
+              onFocus: KO,
+              onBlur: cO,
+              children: [(0, gO.jsxs)("span", {
                 className: "DocsTypePopoverHeader",
-                children: [(0, oY.jsx)("span", {
+                children: [(0, gO.jsx)("span", {
                   className: "DocsTypePopoverTitle",
-                  children: QY
-                }), vY && (0, oY.jsxs)(qY.c, {
-                  ref: pY,
+                  children: yO
+                }), zO && (0, gO.jsxs)(nO.c, {
+                  ref: QO,
                   className: "DocsTypePopoverLink",
-                  to: nY(HY, tY(vY)),
+                  to: aO(LO, qO(zO)),
                   onClick: () => {
-                    fY(!1)
+                    VO(!1)
                   },
-                  onKeyDown: YY => {
-                    if ("Tab" === YY.key) {
-                      var QY;
-                      if (YY.preventDefault(), YY.shiftKey || !BY.current || ! function(YY, QY) {
-                          const bY = [...document.querySelectorAll(CQ.d)],
-                            lY = bY.slice(bY.indexOf(YY) + 1).find((YY => YY.getClientRects().length > 0 && !(null !== QY && void 0 !== QY && QY.contains(YY))));
-                          return null === lY || void 0 === lY || lY.focus(), void 0 !== lY
-                        }(BY.current, VY.current)) null === (QY = BY.current) || void 0 === QY || QY.focus();
-                      YY.shiftKey || fY(!1)
+                  onKeyDown: OO => {
+                    if ("Tab" === OO.key) {
+                      var yO;
+                      if (OO.preventDefault(), OO.shiftKey || !dO.current || ! function(OO, yO) {
+                          const EO = [...document.querySelectorAll(ty.b)],
+                            kO = EO.slice(EO.indexOf(OO) + 1).find((OO => OO.getClientRects().length > 0 && !(null !== yO && void 0 !== yO && yO.contains(OO))));
+                          return null === kO || void 0 === kO || kO.focus(), void 0 !== kO
+                        }(dO.current, BO.current)) null === (yO = dO.current) || void 0 === yO || yO.focus();
+                      OO.shiftKey || VO(!1)
                     }
                   },
-                  children: [tY(vY).title, (0, oY.jsx)(xY, {
+                  children: [qO(zO).title, (0, gO.jsx)(bO, {
                     name: "arrow-right"
                   })]
                 })]
-              }), (0, oY.jsx)(mY, {
+              }), (0, gO.jsx)(fO, {
                 lang: "ts",
-                code: bY,
+                code: EO,
                 compact: !0
               })]
-            }), null !== eY && void 0 !== eY ? eY : document.body)]
+            }), null !== UO && void 0 !== UO ? UO : document.body)]
           })
         }
-        var gQ = bY(912),
-          zQ = bY(7435),
-          iQ = bY(7437),
-          uQ = bY(7440);
-        const OQ = {
+        var sy = EO(809),
+          oy = EO(7238),
+          iy = EO(7242),
+          ly = EO(7249);
+        const Ty = {
           progressBar: {
-            cb: 30,
-            hb: .075,
-            wb: 5,
-            gb: !1,
+            lE: 30,
+            TE: .075,
+            uE: 5,
+            qE: !1,
             description: [{
               str: "Click repeatedly to complete!"
             }],
-            zb: "fa-solid fa-computer-mouse",
+            xE: "fa-solid fa-computer-mouse",
             scale: 3,
             rotation: 15
           },
           timedClick: {
-            ub: 3e3,
+            IE: 3e3,
             icon: "fa-solid fa-computer-mouse",
             label: [{
               str: "Click to complete the QTE!"
             }],
-            Ob: !0,
+            YE: !0,
             scale: 3,
             rotation: 15,
-            Wb: !1
+            XE: !1
           },
           gravityBar: {
-            cb: 30,
-            Eb: .25,
-            Ub: 3,
-            Nb: .8,
+            lE: 30,
+            CE: .25,
+            PE: 3,
+            rE: .8,
             gravity: 1,
-            Ib: 1.5,
-            sb: 8,
-            nb: 4,
-            gb: !1,
+            WE: 1.5,
+            AE: 8,
+            eE: 4,
+            qE: !1,
             description: [{
               str: "Hold to catch!"
             }],
@@ -1016,7 +1016,7 @@ export const modules = {
           },
           precisionBar: {
             speed: .5,
-            ab: .15,
+            ME: .15,
             label: [{
               str: "Click when the marker is within the green zone."
             }],
@@ -1025,30 +1025,30 @@ export const modules = {
             rotation: 0
           },
           rhythmClick: {
-            Tb: 5,
-            Rb: 1200,
-            Sb: .15,
-            Jb: 3,
+            yk: 5,
+            Ek: 1200,
+            kk: .15,
+            Lk: 3,
             label: [{
               str: "Click when the circles align!"
             }],
             icon: ""
           }
         };
-        var WQ = bY(438),
-          tQ = bY(2525);
+        var uy = EO(399),
+          qy = EO(2411);
 
-        function EQ(YY) {
-          return YY.startsWith("fa-")
+        function xy(OO) {
+          return OO.startsWith("fa-")
         }
-        const UQ = {
+        const Ny = {
             text: "Text",
             icon: "Icon",
             progressBar: "Progress bar",
             keyBinding: "Key binding",
             other: "Other"
           },
-          NQ = {
+          Iy = {
             text: "Text",
             icon: {
               icon: "Pixelated Heart"
@@ -1063,10 +1063,10 @@ export const modules = {
             }
           };
 
-        function IQ(YY) {
-          return "string" === typeof YY ? "text" : "entityName" in YY || "translationKey" in YY ? "other" : (0, WQ.Hb)(YY) ? "progressBar" : (0, WQ.Db)(YY) ? "keyBinding" : "icon" in YY ? "icon" : "str" in YY && "string" === typeof YY.str ? "text" : "other"
+        function Yy(OO) {
+          return "string" === typeof OO ? "text" : "entityName" in OO || "translationKey" in OO ? "other" : (0, uy.ob)(OO) ? "progressBar" : (0, uy.nb)(OO) ? "keyBinding" : "icon" in OO ? "icon" : "str" in OO && "string" === typeof OO.str ? "text" : "other"
         }
-        const sQ = [{
+        const Xy = [{
             path: ["style", "color"],
             label: "Colour",
             field: {
@@ -1104,7 +1104,7 @@ export const modules = {
             },
             defaultText: "1"
           }],
-          nQ = {
+          ay = {
             text: [{
               path: ["str"],
               label: "Text",
@@ -1113,7 +1113,7 @@ export const modules = {
                 multiline: !0
               },
               isRequired: !0
-            }, ...sQ],
+            }, ...Xy],
             icon: [{
               path: ["icon"],
               label: "Icon",
@@ -1184,360 +1184,360 @@ export const modules = {
               label: "Action",
               field: {
                 kind: "choice",
-                options: tQ.m
+                options: qy.l
               },
               isRequired: !0
-            }, ...sQ],
+            }, ...Xy],
             other: []
           };
 
-        function MQ(YY) {
-          return "string" === typeof YY ? {
-            str: YY
-          } : YY
+        function Cy(OO) {
+          return "string" === typeof OO ? {
+            str: OO
+          } : OO
         }
 
-        function aQ(YY, QY) {
-          let bY = MQ(YY);
-          for (const lY of QY) bY = bY && "object" === typeof bY ? bY[lY] : void 0;
-          return bY
+        function Py(OO, yO) {
+          let EO = Cy(OO);
+          for (const kO of yO) EO = EO && "object" === typeof EO ? EO[kO] : void 0;
+          return EO
         }
 
-        function XQ(YY, QY, bY) {
-          const lY = (YY, HY) => {
-            var vY;
-            const qY = QY[HY],
-              BY = {
-                ...YY
+        function ry(OO, yO, EO) {
+          const kO = (OO, LO) => {
+            var zO;
+            const nO = yO[LO],
+              dO = {
+                ...OO
               };
-            if (HY === QY.length - 1) return void 0 === bY ? delete BY[qY] : BY[qY] = bY, BY;
-            const VY = lY(null !== (vY = YY[qY]) && void 0 !== vY ? vY : {}, HY + 1);
-            return 0 === Object.keys(VY).length ? delete BY[qY] : BY[qY] = VY, BY
+            if (LO === yO.length - 1) return void 0 === EO ? delete dO[nO] : dO[nO] = EO, dO;
+            const BO = kO(null !== (zO = OO[nO]) && void 0 !== zO ? zO : {}, LO + 1);
+            return 0 === Object.keys(BO).length ? delete dO[nO] : dO[nO] = BO, dO
           };
-          return function(YY) {
-            const QY = Object.keys(YY);
-            return "string" === typeof YY.str && 1 === QY.length ? YY.str : YY
-          }(lY(MQ(YY), 0))
+          return function(OO) {
+            const yO = Object.keys(OO);
+            return "string" === typeof OO.str && 1 === yO.length ? OO.str : OO
+          }(kO(Cy(OO), 0))
         }
 
-        function TQ(YY, QY) {
-          const bY = IQ(YY),
-            lY = nQ[bY].find((YY => YY.path.join(".") === QY.join("."))),
-            HY = null !== lY && void 0 !== lY && lY.isRequired && "other" !== bY ? aQ(NQ[bY], QY) : void 0;
-          return XQ(YY, QY, HY)
+        function Wy(OO, yO) {
+          const EO = Yy(OO),
+            kO = ay[EO].find((OO => OO.path.join(".") === yO.join("."))),
+            LO = null !== kO && void 0 !== kO && kO.isRequired && "other" !== EO ? Py(Iy[EO], yO) : void 0;
+          return ry(OO, yO, LO)
         }
 
-        function RQ(YY) {
-          switch (IQ(YY)) {
+        function Ay(OO) {
+          switch (Yy(OO)) {
             case "text":
-              return String(aQ(YY, ["str"]));
+              return String(Py(OO, ["str"]));
             case "icon":
-              return String(aQ(YY, ["icon"]));
+              return String(Py(OO, ["icon"]));
             case "progressBar":
-              return `${Math.round(100*Number(aQ(YY,["progress"])))}%`;
+              return `${Math.round(100*Number(Py(OO,["progress"])))}%`;
             case "keyBinding":
-              return String(aQ(YY, ["action"]));
+              return String(Py(OO, ["action"]));
             case "other":
-              return JSON.stringify(YY)
+              return JSON.stringify(OO)
           }
         }
-        const SQ = /^[A-Za-z_$][\w$]*$/;
+        const ey = /^[A-Za-z_$][\w$]*$/;
 
-        function JQ(YY) {
-          if (Array.isArray(YY)) return `[${YY.map(JQ).join(", ")}]`;
-          if (YY && "object" === typeof YY) {
-            const QY = Object.entries(YY).map((YY => {
-              let [QY, bY] = YY;
-              return `${SQ.test(QY)?QY:JSON.stringify(QY)}: ${JQ(bY)}`
+        function Sy(OO) {
+          if (Array.isArray(OO)) return `[${OO.map(Sy).join(", ")}]`;
+          if (OO && "object" === typeof OO) {
+            const yO = Object.entries(OO).map((OO => {
+              let [yO, EO] = OO;
+              return `${ey.test(yO)?yO:JSON.stringify(yO)}: ${Sy(EO)}`
             }));
-            return 0 === QY.length ? "{}" : `{ ${QY.join(", ")} }`
+            return 0 === yO.length ? "{}" : `{ ${yO.join(", ")} }`
           }
-          return JSON.stringify(YY)
+          return JSON.stringify(OO)
         }
 
-        function kQ(YY) {
-          const QY = YY.map(JQ),
-            bY = `[${QY.join(", ")}]`;
-          return bY.length <= 60 ? bY : `[\n${QY.map((YY=>`    ${YY},`)).join("\n")}\n]`
+        function My(OO) {
+          const yO = OO.map(Sy),
+            EO = `[${yO.join(", ")}]`;
+          return EO.length <= 60 ? EO : `[\n${yO.map((OO=>`    ${OO},`)).join("\n")}\n]`
         }
-        const Yb = {
+        const OE = {
           "\n": "\\n",
           "\r": "\\r",
           "\t": "\\t"
         };
 
-        function Qb(YY) {
-          let QY = "";
-          for (let HY = 0; HY < YY.length; HY++) {
-            const vY = YY[HY];
-            if ("\\" === vY) {
-              var bY;
-              const lY = null !== (bY = YY[HY + 1]) && void 0 !== bY ? bY : "";
-              QY += "'" === lY ? "'" : vY + lY, HY++
-            } else if ('"' === vY) QY += '\\"';
+        function yE(OO) {
+          let yO = "";
+          for (let LO = 0; LO < OO.length; LO++) {
+            const zO = OO[LO];
+            if ("\\" === zO) {
+              var EO;
+              const kO = null !== (EO = OO[LO + 1]) && void 0 !== EO ? EO : "";
+              yO += "'" === kO ? "'" : zO + kO, LO++
+            } else if ('"' === zO) yO += '\\"';
             else {
-              var lY;
-              QY += null !== (lY = Yb[vY]) && void 0 !== lY ? lY : vY
+              var kO;
+              yO += null !== (kO = OE[zO]) && void 0 !== kO ? kO : zO
             }
           }
-          return `"${QY}"`
+          return `"${yO}"`
         }
 
-        function bb(YY) {
-          if ("string" === typeof YY) return !0;
-          if (!YY || "object" !== typeof YY || Array.isArray(YY)) return !1;
-          const QY = YY;
-          return "ProgressBar" === QY.type ? "number" === typeof QY.progress : "StyledKeyBinding" === QY.type ? tQ.m.includes(QY.action) : "string" === typeof QY.icon || "string" === typeof QY.str || "string" === typeof QY.entityName || "string" === typeof QY.translationKey
+        function EE(OO) {
+          if ("string" === typeof OO) return !0;
+          if (!OO || "object" !== typeof OO || Array.isArray(OO)) return !1;
+          const yO = OO;
+          return "ProgressBar" === yO.type ? "number" === typeof yO.progress : "StyledKeyBinding" === yO.type ? qy.l.includes(yO.action) : "string" === typeof yO.icon || "string" === typeof yO.str || "string" === typeof yO.entityName || "string" === typeof yO.translationKey
         }
 
-        function lb(YY) {
-          let QY;
+        function kE(OO) {
+          let yO;
           try {
-            QY = function(YY) {
-              let QY = "",
-                bY = "",
-                lY = 0;
-              const HY = () => {
-                QY += bY.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), bY = ""
+            yO = function(OO) {
+              let yO = "",
+                EO = "",
+                kO = 0;
+              const LO = () => {
+                yO += EO.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), EO = ""
               };
-              for (; lY < YY.length;) {
-                const vY = YY.slice(lY).search(/["'`]|\/\//);
-                if (-1 === vY) {
-                  bY += YY.slice(lY);
+              for (; kO < OO.length;) {
+                const zO = OO.slice(kO).search(/["'`]|\/\//);
+                if (-1 === zO) {
+                  EO += OO.slice(kO);
                   break
                 }
-                bY += YY.slice(lY, lY + vY);
-                const qY = lY + vY,
-                  BY = YY[qY];
-                if ("/" === BY) {
-                  const QY = YY.indexOf("\n", qY);
-                  lY = -1 === QY ? YY.length : QY;
+                EO += OO.slice(kO, kO + zO);
+                const nO = kO + zO,
+                  dO = OO[nO];
+                if ("/" === dO) {
+                  const yO = OO.indexOf("\n", nO);
+                  kO = -1 === yO ? OO.length : yO;
                   continue
                 }
-                if (HY(), "`" === BY) throw new Error("Use quotes rather than template strings.");
-                let VY = qY + 1;
-                for (; VY < YY.length && YY[VY] !== BY;) VY += "\\" === YY[VY] ? 2 : 1;
-                if (VY >= YY.length) throw new Error("A string is missing its closing quote.");
-                const yY = YY.slice(qY + 1, VY);
-                QY += Qb(yY), lY = VY + 1
+                if (LO(), "`" === dO) throw new Error("Use quotes rather than template strings.");
+                let BO = nO + 1;
+                for (; BO < OO.length && OO[BO] !== dO;) BO += "\\" === OO[BO] ? 2 : 1;
+                if (BO >= OO.length) throw new Error("A string is missing its closing quote.");
+                const HO = OO.slice(nO + 1, BO);
+                yO += yE(HO), kO = BO + 1
               }
-              return HY(), JSON.parse(QY)
-            }(YY.trim())
-          } catch (lY) {
+              return LO(), JSON.parse(yO)
+            }(OO.trim())
+          } catch (kO) {
             return {
               parts: null,
-              error: lY instanceof SyntaxError ? "This isn't a valid array yet." : lY.message
+              error: kO instanceof SyntaxError ? "This isn't a valid array yet." : kO.message
             }
           }
-          if (!Array.isArray(QY)) return {
+          if (!Array.isArray(yO)) return {
             parts: null,
             error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
           };
-          const bY = QY.findIndex((YY => !bb(YY)));
-          return -1 !== bY ? {
+          const EO = yO.findIndex((OO => !EE(OO)));
+          return -1 !== EO ? {
             parts: null,
-            error: `Part ${bY+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+            error: `Part ${EO+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
           } : {
-            parts: QY,
+            parts: yO,
             error: null
           }
         }
-        const Hb = 1 / gQ.f.clientTicksPerSecond,
-          vb = 700,
-          qb = {
+        const LE = 1 / sy.i.clientTicksPerSecond,
+          zE = 700,
+          nE = {
             type: null,
             parameters: null,
             state: null,
             isActive: !1
           },
-          Bb = {
-            progressBar: OQ.progressBar.zb,
-            timedClick: OQ.timedClick.icon,
-            gravityBar: OQ.gravityBar.icon,
-            precisionBar: OQ.precisionBar.icon,
-            rhythmClick: OQ.rhythmClick.icon
+          dE = {
+            progressBar: Ty.progressBar.xE,
+            timedClick: Ty.timedClick.icon,
+            gravityBar: Ty.gravityBar.icon,
+            precisionBar: Ty.precisionBar.icon,
+            rhythmClick: Ty.rhythmClick.icon
           };
 
-        function Vb(YY) {
+        function BE(OO) {
           let {
-            type: QY
-          } = YY;
-          const [bY, HY] = (0, lY.useState)("ready"), [qY, BY] = (0, lY.useState)(1), [VY, yY] = (0, lY.useState)(!0), pY = (0, lY.useRef)(null), ZY = (0, lY.useRef)(null), fY = (0, lY.useRef)(null), CY = (0, lY.useRef)(new Set), FY = (0, lY.useRef)(!1), KY = Bb[QY], eY = (0, lY.useMemo)((() => ({
+            type: yO
+          } = OO;
+          const [EO, LO] = (0, kO.useState)("ready"), [nO, dO] = (0, kO.useState)(1), [BO, HO] = (0, kO.useState)(!0), QO = (0, kO.useRef)(null), hO = (0, kO.useRef)(null), VO = (0, kO.useRef)(null), tO = (0, kO.useRef)(new Set), wO = (0, kO.useRef)(!1), DO = dE[yO], UO = (0, kO.useMemo)((() => ({
             getState: () => {
-              var YY, QY;
-              return null !== (YY = null === (QY = fY.current) || void 0 === QY ? void 0 : QY.getState()) && void 0 !== YY ? YY : qb
+              var OO, yO;
+              return null !== (OO = null === (yO = VO.current) || void 0 === yO ? void 0 : yO.getState()) && void 0 !== OO ? OO : nE
             },
-            onFrame: YY => (CY.current.add(YY), () => {
-              CY.current.delete(YY)
+            onFrame: OO => (tO.current.add(OO), () => {
+              tO.current.delete(OO)
             })
           })), []);
-          (0, lY.useEffect)((() => {
-            const YY = pY.current,
-              QY = ZY.current;
-            if (!YY || !QY) return;
-            const bY = new ResizeObserver((() => {
-              BY(YY.clientWidth / Math.max(1, QY.offsetWidth))
+          (0, kO.useEffect)((() => {
+            const OO = QO.current,
+              yO = hO.current;
+            if (!OO || !yO) return;
+            const EO = new ResizeObserver((() => {
+              dO(OO.clientWidth / Math.max(1, yO.offsetWidth))
             }));
-            return bY.observe(YY), () => {
-              bY.disconnect()
+            return EO.observe(OO), () => {
+              EO.disconnect()
             }
-          }), []), (0, lY.useEffect)((() => {
-            var YY;
-            if ("playing" !== bY) return;
-            let lY = !1;
-            const vY = new uQ.e[QY](OQ[QY], (YY => {
-              lY = !0, yY(!1), HY(YY ? "succeeded" : "failed")
+          }), []), (0, kO.useEffect)((() => {
+            var OO;
+            if ("playing" !== EO) return;
+            let kO = !1;
+            const zO = new ly.g[yO](Ty[yO], (OO => {
+              kO = !0, HO(!1), LO(OO ? "succeeded" : "failed")
             }), (() => {}));
-            fY.current = vY;
-            let qY = 0,
-              BY = performance.now(),
-              VY = requestAnimationFrame((function YY(QY) {
-                for (qY += Math.min(.25, (QY - BY) / 1e3), BY = QY; qY >= Hb && !lY;) qY -= Hb, vY.handleTick(Hb);
-                for (const bY of CY.current) bY();
-                lY || (VY = requestAnimationFrame(YY))
+            VO.current = zO;
+            let nO = 0,
+              dO = performance.now(),
+              BO = requestAnimationFrame((function OO(yO) {
+                for (nO += Math.min(.25, (yO - dO) / 1e3), dO = yO; nO >= LE && !kO;) nO -= LE, zO.handleTick(LE);
+                for (const EO of tO.current) EO();
+                kO || (BO = requestAnimationFrame(OO))
               }));
-            return null === (YY = pY.current) || void 0 === YY || YY.focus({
+            return null === (OO = QO.current) || void 0 === OO || OO.focus({
               preventScroll: !0
             }), () => {
-              cancelAnimationFrame(VY), vY.tearDown(), fY.current = null, FY.current = !1
+              cancelAnimationFrame(BO), zO.tearDown(), VO.current = null, wO.current = !1
             }
-          }), [bY, QY]), (0, lY.useEffect)((() => {
-            if (VY) return;
-            const YY = setTimeout((() => {
-              yY(!0)
-            }), vb);
+          }), [EO, yO]), (0, kO.useEffect)((() => {
+            if (BO) return;
+            const OO = setTimeout((() => {
+              HO(!0)
+            }), zE);
             return () => {
-              clearTimeout(YY)
+              clearTimeout(OO)
             }
-          }), [VY]);
-          const DY = YY => {
-            var QY;
-            "playing" === bY && FY.current !== YY && (FY.current = YY, null === (QY = fY.current) || void 0 === QY || QY.handleMouseInput(YY))
+          }), [BO]);
+          const RO = OO => {
+            var yO;
+            "playing" === EO && wO.current !== OO && (wO.current = OO, null === (yO = VO.current) || void 0 === yO || yO.handleMouseInput(OO))
           };
-          return (0, oY.jsxs)("div", {
+          return (0, gO.jsxs)("div", {
             className: "DocsQteDemo",
-            children: [(0, oY.jsxs)("div", {
-              ref: pY,
-              className: vY()("DocsQteStage", {
-                Playing: "playing" === bY
+            children: [(0, gO.jsxs)("div", {
+              ref: QO,
+              className: zO()("DocsQteStage", {
+                Playing: "playing" === EO
               }),
-              tabIndex: "playing" === bY ? 0 : -1,
-              role: "playing" === bY ? "button" : void 0,
-              "aria-label": "playing" === bY ? `${QY} quick time event: click or press Space` : void 0,
-              onPointerDown: YY => {
-                0 === YY.button && DY(!0)
+              tabIndex: "playing" === EO ? 0 : -1,
+              role: "playing" === EO ? "button" : void 0,
+              "aria-label": "playing" === EO ? `${yO} quick time event: click or press Space` : void 0,
+              onPointerDown: OO => {
+                0 === OO.button && RO(!0)
               },
               onPointerUp: () => {
-                DY(!1)
+                RO(!1)
               },
               onPointerLeave: () => {
-                DY(!1)
+                RO(!1)
               },
               onPointerCancel: () => {
-                DY(!1)
+                RO(!1)
               },
-              onKeyDown: YY => {
-                "playing" !== bY || " " !== YY.key && "Enter" !== YY.key || (YY.preventDefault(), DY(!0))
+              onKeyDown: OO => {
+                "playing" !== EO || " " !== OO.key && "Enter" !== OO.key || (OO.preventDefault(), RO(!0))
               },
-              onKeyUp: YY => {
-                "playing" !== bY || " " !== YY.key && "Enter" !== YY.key || DY(!1)
+              onKeyUp: OO => {
+                "playing" !== EO || " " !== OO.key && "Enter" !== OO.key || RO(!1)
               },
-              children: [(0, oY.jsx)("div", {
-                ref: ZY,
+              children: [(0, gO.jsx)("div", {
+                ref: hO,
                 className: "DocsQteScreen",
                 style: {
-                  transform: `scale(${qY})`
+                  transform: `scale(${nO})`
                 },
-                children: "playing" === bY && (0, oY.jsx)(iQ.c.Provider, {
-                  value: eY,
-                  children: (0, oY.jsx)(zQ.e, {
+                children: "playing" === EO && (0, gO.jsx)(iy.e.Provider, {
+                  value: UO,
+                  children: (0, gO.jsx)(oy.c, {
                     qte: {
-                      type: QY,
-                      parameters: OQ[QY]
+                      type: yO,
+                      parameters: Ty[yO]
                     }
                   })
                 })
-              }), "playing" !== bY && (0, oY.jsxs)("div", {
+              }), "playing" !== EO && (0, gO.jsxs)("div", {
                 className: "DocsQteOverlay",
-                children: ["ready" !== bY && (0, oY.jsxs)("div", {
-                  className: vY()("DocsQteResult", "succeeded" === bY ? "Succeeded" : "Failed"),
-                  children: [(0, oY.jsx)(xY, {
-                    name: "succeeded" === bY ? "check" : "cross",
+                children: ["ready" !== EO && (0, gO.jsxs)("div", {
+                  className: zO()("DocsQteResult", "succeeded" === EO ? "Succeeded" : "Failed"),
+                  children: [(0, gO.jsx)(bO, {
+                    name: "succeeded" === EO ? "check" : "cross",
                     isTinted: !0
-                  }), (0, oY.jsx)("span", {
-                    children: "succeeded" === bY ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  }), (0, gO.jsx)("span", {
+                    children: "succeeded" === EO ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
                   })]
-                }), (0, oY.jsxs)("button", {
+                }), (0, gO.jsxs)("button", {
                   type: "button",
                   className: "DocsQtePlay",
-                  disabled: !VY,
+                  disabled: !BO,
                   onClick: () => {
-                    HY("playing")
+                    LO("playing")
                   },
-                  children: [(0, oY.jsx)(xY, {
-                    name: "ready" === bY ? "play" : "replay"
-                  }), (0, oY.jsx)("span", {
-                    children: "ready" === bY ? `Try ${QY}` : "Play again"
+                  children: [(0, gO.jsx)(bO, {
+                    name: "ready" === EO ? "play" : "replay"
+                  }), (0, gO.jsx)("span", {
+                    children: "ready" === EO ? `Try ${yO}` : "Play again"
                   })]
                 })]
               })]
-            }), KY && !EQ(KY) && (0, oY.jsxs)("p", {
+            }), DO && !xy(DO) && (0, gO.jsxs)("p", {
               className: "DocsQteCaption",
-              children: ["The ", (0, oY.jsx)("code", {
-                children: KY
+              children: ["The ", (0, gO.jsx)("code", {
+                children: DO
               }), " icon is a Bloxd item, so it shows in game only."]
             })]
           })
         }
 
-        function yb(YY) {
+        function HE(OO) {
           let {
-            level: QY,
-            text: bY,
-            anchor: lY,
-            className: HY
-          } = YY;
-          const qY = `h${Math.min(QY,6)}`;
-          return (0, oY.jsxs)(qY, {
-                id: lY,
-                className: vY()("DocsHeading", HY),
-                children: [(0, oY.jsx)(mQ, {
-                      text: bY
-                    }), (0, oY.jsx)("a", {
+            level: yO,
+            text: EO,
+            anchor: kO,
+            className: LO
+          } = OO;
+          const nO = `h${Math.min(yO,6)}`;
+          return (0, gO.jsxs)(nO, {
+                id: kO,
+                className: zO()("DocsHeading", LO),
+                children: [(0, gO.jsx)(fy, {
+                      text: EO
+                    }), (0, gO.jsx)("a", {
                         className: "DocsHeadingAnchor",
-                        href: `#${lY}`,
-                        "aria-label": `Link to ${bY.replace(/`/g,"")}`,children:"#"})]})}function pb(YY){let{items:QY,ordered:bY}=YY;const lY=bY?"ol":"ul";return(0,oY.jsx)(lY,{className:"DocsList",children:QY.map(((YY,QY)=>(0,oY.jsxs)("li",{children:[(0,oY.jsx)(mQ,{text:YY.text}),YY.children.length>0&&(0,oY.jsx)(pb,{items:YY.children,ordered:bY})]},QY)))})}function Zb(YY){const QY=YY[0],bY="paragraph"===(null===QY||void 0===QY?void 0:QY.kind)?QY.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(bY)?"warning":/^\*\*(tip|prefer)/.test(bY)?"tip":"note"}function fb(YY){let{block:QY}=YY;switch(QY.kind){case"heading":return(0,oY.jsx)(yb,{level:QY.level,text:QY.text,anchor:QY.anchor});case"paragraph":return(0,oY.jsx)("p",{children:(0,oY.jsx)(mQ,{text:QY.text})});case"code":{const YY="ts"===QY.lang?function(YY){const QY=YY.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return QY&&Object.hasOwn(OQ,QY[1])?QY[1]:null}(QY.code):null;return(0,oY.jsxs)(oY.Fragment,{children:[(0,oY.jsx)(mY,{code:QY.code,lang:QY.lang}),YY&&(0,oY.jsx)(Vb,{type:YY})]})}case"table":return(0,oY.jsx)("div",{className:"DocsTableScroll",children:(0,oY.jsxs)("table",{className:"DocsTable",children:[(0,oY.jsx)("thead",{children:(0,oY.jsx)("tr",{children:QY.header.map(((YY,QY)=>(0,oY.jsx)("th",{children:(0,oY.jsx)(mQ,{text:YY})},QY)))})}),(0,oY.jsx)("tbody",{children:QY.rows.map(((YY,QY)=>(0,oY.jsx)("tr",{children:YY.map(((YY,QY)=>(0,oY.jsx)("td",{children:(0,oY.jsx)(mQ,{text:YY})},QY)))},QY)))})]})});case"list":return(0,oY.jsx)(pb,{items:QY.items,ordered:QY.ordered});case"quote":return(0,oY.jsx)("aside",{className:vY()("DocsCallout",Zb(QY.blocks)),children:(0,oY.jsx)(Cb,{blocks:QY.blocks})});case"rule":return(0,oY.jsx)("hr",{className:"DocsRule"})}}function Cb(YY){let{blocks:QY}=YY;return(0,oY.jsx)(oY.Fragment,{children:QY.map(((YY,QY)=>(0,oY.jsx)(fb,{block:YY},QY)))})}var ob=bY(7411),Fb=bY(7419);function xb(YY){return"blocks"===YY||"items"===YY}const Kb=new Map;function eb(YY){let QY=Kb.get(YY);return QY||(QY=function(YY){const QY={entries:[],legend:[],notes:[],examples:[]};let bY=!1;for(const vY of YY.split(/\r?\n/).slice(1)){if(vY.startsWith("#")){const YY=vY.replace(/^# ?/,""),lY=YY.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);lY?QY.legend.push({code:lY[1],meaning:lY[2],usage:lY[3].trim()}):/^Examples:/.test(YY.trim())?bY=!0:bY&&YY.trim()?QY.examples.push(YY.trim()):YY.trim()&&!/^\s/.test(YY)&&QY.notes.push(YY.trim());continue}const YY=vY.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var lY,HY;YY&&QY.entries.push({name:YY[1],variants:null!==(lY=null===(HY=YY[2])||void 0===HY?void 0:HY.split(","))&&void 0!==lY?lY:[]})}return QY}("blocks"===YY?ob:Fb),Kb.set(YY,QY)),QY}function Db(YY){let{className:QY,value:bY,placeholder:lY,label:HY,onChange:vY,count:qY,children:BY}=YY;return(0,oY.jsxs)("div",{className:QY,children:[(0,oY.jsx)(xY,{name:"magnifying-glass"}),(0,oY.jsx)("input",{type:"search",value:bY,placeholder:lY,"aria-label":HY,onChange:YY=>{vY(YY.target.value)}}),BY,qY&&(0,oY.jsxs)("span",{className:"DocsFilterCount",children:[qY.visible," of ",qY.total]})]})}var Gb=bY(1813);function Ab(YY){const QY=YY.trim().match(/^(` {
+                        href: `#${kO}`,
+                        "aria-label": `Link to ${EO.replace(/`/g,"")}`,children:"#"})]})}function QE(OO){let{items:yO,ordered:EO}=OO;const kO=EO?"ol":"ul";return(0,gO.jsx)(kO,{className:"DocsList",children:yO.map(((OO,yO)=>(0,gO.jsxs)("li",{children:[(0,gO.jsx)(fy,{text:OO.text}),OO.children.length>0&&(0,gO.jsx)(QE,{items:OO.children,ordered:EO})]},yO)))})}function hE(OO){const yO=OO[0],EO="paragraph"===(null===yO||void 0===yO?void 0:yO.kind)?yO.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(EO)?"warning":/^\*\*(tip|prefer)/.test(EO)?"tip":"note"}function VE(OO){let{block:yO}=OO;switch(yO.kind){case"heading":return(0,gO.jsx)(HE,{level:yO.level,text:yO.text,anchor:yO.anchor});case"paragraph":return(0,gO.jsx)("p",{children:(0,gO.jsx)(fy,{text:yO.text})});case"code":{const OO="ts"===yO.lang?function(OO){const yO=OO.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return yO&&Object.hasOwn(Ty,yO[1])?yO[1]:null}(yO.code):null;return(0,gO.jsxs)(gO.Fragment,{children:[(0,gO.jsx)(fO,{code:yO.code,lang:yO.lang}),OO&&(0,gO.jsx)(BE,{type:OO})]})}case"table":return(0,gO.jsx)("div",{className:"DocsTableScroll",children:(0,gO.jsxs)("table",{className:"DocsTable",children:[(0,gO.jsx)("thead",{children:(0,gO.jsx)("tr",{children:yO.header.map(((OO,yO)=>(0,gO.jsx)("th",{children:(0,gO.jsx)(fy,{text:OO})},yO)))})}),(0,gO.jsx)("tbody",{children:yO.rows.map(((OO,yO)=>(0,gO.jsx)("tr",{children:OO.map(((OO,yO)=>(0,gO.jsx)("td",{children:(0,gO.jsx)(fy,{text:OO})},yO)))},yO)))})]})});case"list":return(0,gO.jsx)(QE,{items:yO.items,ordered:yO.ordered});case"quote":return(0,gO.jsx)("aside",{className:zO()("DocsCallout",hE(yO.blocks)),children:(0,gO.jsx)(tE,{blocks:yO.blocks})});case"rule":return(0,gO.jsx)("hr",{className:"DocsRule"})}}function tE(OO){let{blocks:yO}=OO;return(0,gO.jsx)(gO.Fragment,{children:yO.map(((OO,yO)=>(0,gO.jsx)(VE,{block:OO},yO)))})}var gE=EO(7214),wE=EO(7220);function bE(OO){return"blocks"===OO||"items"===OO}const DE=new Map;function UE(OO){let yO=DE.get(OO);return yO||(yO=function(OO){const yO={entries:[],legend:[],notes:[],examples:[]};let EO=!1;for(const zO of OO.split(/\r?\n/).slice(1)){if(zO.startsWith("#")){const OO=zO.replace(/^# ?/,""),kO=OO.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);kO?yO.legend.push({code:kO[1],meaning:kO[2],usage:kO[3].trim()}):/^Examples:/.test(OO.trim())?EO=!0:EO&&OO.trim()?yO.examples.push(OO.trim()):OO.trim()&&!/^\s/.test(OO)&&yO.notes.push(OO.trim());continue}const OO=zO.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var kO,LO;OO&&yO.entries.push({name:OO[1],variants:null!==(kO=null===(LO=OO[2])||void 0===LO?void 0:LO.split(","))&&void 0!==kO?kO:[]})}return yO}("blocks"===OO?gE:wE),DE.set(OO,yO)),yO}function RE(OO){let{className:yO,value:EO,placeholder:kO,label:LO,onChange:zO,count:nO,children:dO}=OO;return(0,gO.jsxs)("div",{className:yO,children:[(0,gO.jsx)(bO,{name:"magnifying-glass"}),(0,gO.jsx)("input",{type:"search",value:EO,placeholder:kO,"aria-label":LO,onChange:OO=>{zO(OO.target.value)}}),dO,nO&&(0,gO.jsxs)("span",{className:"DocsFilterCount",children:[nO.visible," of ",nO.total]})]})}var KE=EO(1674);function cE(OO){const yO=OO.trim().match(/^(` {
                           1,
                           2
-                        })\ s * ([ ^ `]+?)\s*\1$/);return QY?QY[2]:null}function Lb(YY){return"paragraph"===YY.kind&&""===YY.text.trim()}function mb(YY){const QY={name:YY.heading.text,description:[],params:[],returns:null};let bY="description";for(const HY of YY.blocks)if(!Lb(HY))if("heading"===HY.kind&&/^Parameters:?$/.test(HY.text))bY="params";else if("heading"===HY.kind&&/^Returns:?$/.test(HY.text))bY="returns",QY.returns={type:"",description:[]};else if("params"!==bY||"table"!==HY.kind){if("returns"===bY&&"paragraph"===HY.kind&&""===QY.returns.type){const YY=Ab(HY.text);if(null!==YY){QY.returns.type=YY.replaceAll("\\|","|");continue}}"returns"===bY?QY.returns.description.push(HY):QY.description.push(HY)}else for(const[YY,bY,vY]of HY.rows){var lY;QY.params.push({name:YY,type:null!==(lY=Ab(bY))&&void 0!==lY?lY:bY,description:null!==vY&&void 0!==vY?vY:""})}return QY}const Pb=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function rb(YY){return YY.filter((YY=>!Lb(YY)))}const jb=/^[\w][\w .'&!:()-]*$/,cb=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function hb(YY){var QY;if("code"===YY.kind&&"text"===YY.lang){const QY=YY.code.split("\n").map((YY=>YY.trim())).filter(Boolean);return QY.length>0&&QY.every((YY=>jb.test(YY)))?QY.map((YY=>({name:YY}))):null}return"paragraph"===YY.kind&&cb.test(YY.text.trim())?[...YY.text.matchAll(/`([ ^ `]+)` / g)].flatMap((YY => YY[1].split(/,\s*/).map((YY => ({
-                              name: YY.trim()
-                            }))))): "table" === YY.kind && null !== (QY = YY.header[0]) && void 0 !== QY && QY.startsWith("Song") ? YY.rows.map((YY => {
-                              let [QY, bY] = YY;
+                        })\ s * ([ ^ `]+?)\s*\1$/);return yO?yO[2]:null}function FE(OO){return"paragraph"===OO.kind&&""===OO.text.trim()}function fE(OO){const yO={name:OO.heading.text,description:[],params:[],returns:null};let EO="description";for(const LO of OO.blocks)if(!FE(LO))if("heading"===LO.kind&&/^Parameters:?$/.test(LO.text))EO="params";else if("heading"===LO.kind&&/^Returns:?$/.test(LO.text))EO="returns",yO.returns={type:"",description:[]};else if("params"!==EO||"table"!==LO.kind){if("returns"===EO&&"paragraph"===LO.kind&&""===yO.returns.type){const OO=cE(LO.text);if(null!==OO){yO.returns.type=OO.replaceAll("\\|","|");continue}}"returns"===EO?yO.returns.description.push(LO):yO.description.push(LO)}else for(const[OO,EO,zO]of LO.rows){var kO;yO.params.push({name:OO,type:null!==(kO=cE(EO))&&void 0!==kO?kO:EO,description:null!==zO&&void 0!==zO?zO:""})}return yO}const GE=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function ZE(OO){return OO.filter((OO=>!FE(OO)))}const vE=/^[\w][\w .'&!:()-]*$/,JE=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function pE(OO){var yO;if("code"===OO.kind&&"text"===OO.lang){const yO=OO.code.split("\n").map((OO=>OO.trim())).filter(Boolean);return yO.length>0&&yO.every((OO=>vE.test(OO)))?yO.map((OO=>({name:OO}))):null}return"paragraph"===OO.kind&&JE.test(OO.text.trim())?[...OO.text.matchAll(/`([ ^ `]+)` / g)].flatMap((OO => OO[1].split(/,\s*/).map((OO => ({
+                              name: OO.trim()
+                            }))))): "table" === OO.kind && null !== (yO = OO.header[0]) && void 0 !== yO && yO.startsWith("Song") ? OO.rows.map((OO => {
+                              let [yO, EO] = OO;
                               return {
-                                name: QY.replace(/`/g, ""),
-                                caption: bY
+                                name: yO.replace(/`/g, ""),
+                                caption: EO
                               }
                             })) : null
                           }
 
-                          function wb(YY) {
-                            const QY = [];
-                            for (const bY of YY) {
-                              const YY = hb(bY),
-                                lY = QY.at(-1),
-                                HY = "table" === bY.kind;
-                              YY ? "names" === (null === lY || void 0 === lY ? void 0 : lY.kind) && lY.isSongs === HY ? lY.names.push(...YY) : QY.push({
+                          function mE(OO) {
+                            const yO = [];
+                            for (const EO of OO) {
+                              const OO = pE(EO),
+                                kO = yO.at(-1),
+                                LO = "table" === EO.kind;
+                              OO ? "names" === (null === kO || void 0 === kO ? void 0 : kO.kind) && kO.isSongs === LO ? kO.names.push(...OO) : yO.push({
                                 kind: "names",
-                                names: YY,
-                                isSongs: HY
-                              }) : QY.push({
+                                names: OO,
+                                isSongs: LO
+                              }) : yO.push({
                                 kind: "block",
-                                block: bY
+                                block: EO
                               })
                             }
-                            return QY
+                            return yO
                           }
-                          const db = {
+                          const jE = {
                             icons: "icon",
                             particles: "particle",
                             sounds: "sound",
@@ -1546,58 +1546,58 @@ export const modules = {
                             items: "item"
                           };
 
-                          function gb(YY, QY) {
-                            return `${db[YY]}-${(0,PY.q)(QY)}`
+                          function sE(OO, yO) {
+                            return `${jE[OO]}-${(0,GO.t)(yO)}`
                           }
-                          const zb = new WeakMap;
+                          const oE = new WeakMap;
 
-                          function ib(YY, QY, bY) {
-                            let lY = zb.get(QY);
-                            if (!lY) {
-                              lY = new Map;
-                              const bY = new Set;
-                              for (const HY of (0, PY.u)(QY)) {
-                                const QY = wb(rb(HY.blocks)).map((QY => {
-                                  if ("block" === QY.kind) return QY;
+                          function iE(OO, yO, EO) {
+                            let kO = oE.get(yO);
+                            if (!kO) {
+                              kO = new Map;
+                              const EO = new Set;
+                              for (const LO of (0, GO.v)(yO)) {
+                                const yO = mE(ZE(LO.blocks)).map((yO => {
+                                  if ("block" === yO.kind) return yO;
                                   return {
                                     kind: "names",
-                                    names: QY.names.map((QY => {
-                                      var lY, vY;
-                                      const qY = gb(YY, QY.name);
-                                      let BY = qY;
-                                      for (let YY = 2; bY.has(BY); YY++) BY = `${qY}-${YY}`;
-                                      return bY.add(BY), {
-                                        ...QY,
-                                        anchor: BY,
-                                        heading: null !== (lY = null === (vY = HY.heading) || void 0 === vY ? void 0 : vY.text) && void 0 !== lY ? lY : ""
+                                    names: yO.names.map((yO => {
+                                      var kO, zO;
+                                      const nO = sE(OO, yO.name);
+                                      let dO = nO;
+                                      for (let OO = 2; EO.has(dO); OO++) dO = `${nO}-${OO}`;
+                                      return EO.add(dO), {
+                                        ...yO,
+                                        anchor: dO,
+                                        heading: null !== (kO = null === (zO = LO.heading) || void 0 === zO ? void 0 : zO.text) && void 0 !== kO ? kO : ""
                                       }
                                     })),
-                                    isSongs: QY.isSongs
+                                    isSongs: yO.isSongs
                                   }
                                 }));
-                                lY.set(HY.blocks, QY)
+                                kO.set(LO.blocks, yO)
                               }
-                              zb.set(QY, lY)
+                              oE.set(yO, kO)
                             }
-                            const HY = lY.get(bY);
-                            if (!HY) throw new Error("Gallery blocks must be the page's intro or one of its sections");
-                            return HY
+                            const LO = kO.get(EO);
+                            if (!LO) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return LO
                           }
-                          const ub = "/textures/docs/skinPreviews",
-                            Ob = [{
+                          const lE = "/textures/docs/skinPreviews",
+                            TE = [{
                               heading: "NPC Skins",
                               prefix: "npc"
                             }, {
                               heading: "Poses",
                               prefix: "pose"
                             }];
-                          var Wb = bY(3837),
-                            tb = bY(3848);
+                          var uE = EO(3767),
+                            qE = EO(3784);
 
-                          function Eb(YY) {
-                            return Object.hasOwn(Wb.f, YY) ? Wb.f[YY] : null
+                          function xE(OO) {
+                            return Object.hasOwn(uE.g, OO) ? uE.g[OO] : null
                           }
-                          const Ub = {
+                          const NE = {
                             dir1: [-1, -1, -1],
                             dir2: [1, 1, 1],
                             texture: "bubble",
@@ -1619,453 +1619,453 @@ export const modules = {
                               factor: 1,
                               factor2: 1
                             }],
-                            blendMode: tb.g.Standard
+                            blendMode: qE.f.Standard
                           };
 
-                          function Nb(YY, QY, bY) {
-                            return QY + (bY - QY) * YY()
+                          function IE(OO, yO, EO) {
+                            return yO + (EO - yO) * OO()
                           }
 
-                          function Ib(YY, QY, bY) {
-                            return YY + (QY - YY) * bY
+                          function YE(OO, yO, EO) {
+                            return OO + (yO - OO) * EO
                           }
 
-                          function sb(YY) {
-                            return YY.length > 0 && "timeFraction" in YY[0]
+                          function XE(OO) {
+                            return OO.length > 0 && "timeFraction" in OO[0]
                           }
 
-                          function nb(YY, QY) {
-                            if (0 === YY.colorGradients.length) return [{
+                          function aE(OO, yO) {
+                            if (0 === OO.colorGradients.length) return [{
                               at: 0,
                               colour: [1, 1, 1, 1]
                             }];
-                            if (!sb(YY.colorGradients)) {
-                              const bY = YY.colorGradients,
+                            if (!XE(OO.colorGradients)) {
+                              const EO = OO.colorGradients,
                                 {
-                                  color: lY
-                                } = bY[Math.floor(QY() * bY.length) % bY.length];
+                                  color: kO
+                                } = EO[Math.floor(yO() * EO.length) % EO.length];
                               return [{
                                 at: 0,
-                                colour: [lY[0] / 255, lY[1] / 255, lY[2] / 255, 1]
+                                colour: [kO[0] / 255, kO[1] / 255, kO[2] / 255, 1]
                               }]
                             }
-                            return [...YY.colorGradients].sort(((YY, QY) => YY.timeFraction - QY.timeFraction)).map((YY => {
-                              var bY, lY, HY;
-                              const vY = YY.minColor,
-                                qY = null !== (bY = YY.maxColor) && void 0 !== bY ? bY : vY,
-                                BY = QY(),
-                                VY = [Ib(vY[0], qY[0], BY) / 255, Ib(vY[1], qY[1], BY) / 255, Ib(vY[2], qY[2], BY) / 255, Ib(null !== (lY = vY[3]) && void 0 !== lY ? lY : 1, null !== (HY = qY[3]) && void 0 !== HY ? HY : 1, BY)];
+                            return [...OO.colorGradients].sort(((OO, yO) => OO.timeFraction - yO.timeFraction)).map((OO => {
+                              var EO, kO, LO;
+                              const zO = OO.minColor,
+                                nO = null !== (EO = OO.maxColor) && void 0 !== EO ? EO : zO,
+                                dO = yO(),
+                                BO = [YE(zO[0], nO[0], dO) / 255, YE(zO[1], nO[1], dO) / 255, YE(zO[2], nO[2], dO) / 255, YE(null !== (kO = zO[3]) && void 0 !== kO ? kO : 1, null !== (LO = nO[3]) && void 0 !== LO ? LO : 1, dO)];
                               return {
-                                at: YY.timeFraction,
-                                colour: VY
+                                at: OO.timeFraction,
+                                colour: BO
                               }
                             }))
                           }
 
-                          function Mb(YY, QY, bY, lY) {
-                            const HY = Nb(lY, YY.minEmitPower, YY.maxEmitPower),
-                              vY = QY => Nb(lY, Math.min(YY.dir1[QY], YY.dir2[QY]), Math.max(YY.dir1[QY], YY.dir2[QY])) * HY,
-                              qY = [...YY.velocityGradients].sort(((YY, QY) => YY.timeFraction - QY.timeFraction)).map((YY => ({
-                                at: YY.timeFraction,
-                                factor: Nb(lY, YY.factor, YY.factor2)
+                          function CE(OO, yO, EO, kO) {
+                            const LO = IE(kO, OO.minEmitPower, OO.maxEmitPower),
+                              zO = yO => IE(kO, Math.min(OO.dir1[yO], OO.dir2[yO]), Math.max(OO.dir1[yO], OO.dir2[yO])) * LO,
+                              nO = [...OO.velocityGradients].sort(((OO, yO) => OO.timeFraction - yO.timeFraction)).map((OO => ({
+                                at: OO.timeFraction,
+                                factor: IE(kO, OO.factor, OO.factor2)
                               })));
                             return {
-                              pos: [Nb(lY, QY[0], bY[0]), Nb(lY, QY[1], bY[1]), Nb(lY, QY[2], bY[2])],
-                              dir: [vY(0), vY(1), vY(2)],
+                              pos: [IE(kO, yO[0], EO[0]), IE(kO, yO[1], EO[1]), IE(kO, yO[2], EO[2])],
+                              dir: [zO(0), zO(1), zO(2)],
                               age: 0,
-                              life: Nb(lY, YY.minLifeTime, YY.maxLifeTime),
-                              size: Nb(lY, YY.minSize, YY.maxSize),
-                              colours: nb(YY, lY),
-                              velocityFactors: qY
+                              life: IE(kO, OO.minLifeTime, OO.maxLifeTime),
+                              size: IE(kO, OO.minSize, OO.maxSize),
+                              colours: aE(OO, kO),
+                              velocityFactors: nO
                             }
                           }
 
-                          function ab(YY, QY, bY, lY) {
-                            if (QY < YY[0].at) return bY(Math.min(1, YY.length - 1));
-                            for (let HY = 0; HY < YY.length - 1; HY++)
-                              if (QY <= YY[HY + 1].at) {
-                                const vY = YY[HY + 1].at - YY[HY].at;
-                                return lY(bY(HY), bY(HY + 1), vY > 0 ? (QY - YY[HY].at) / vY : 1)
-                              } return bY(YY.length - 1)
+                          function PE(OO, yO, EO, kO) {
+                            if (yO < OO[0].at) return EO(Math.min(1, OO.length - 1));
+                            for (let LO = 0; LO < OO.length - 1; LO++)
+                              if (yO <= OO[LO + 1].at) {
+                                const zO = OO[LO + 1].at - OO[LO].at;
+                                return kO(EO(LO), EO(LO + 1), zO > 0 ? (yO - OO[LO].at) / zO : 1)
+                              } return EO(OO.length - 1)
                           }
 
-                          function Xb(YY) {
-                            return ab(YY.colours, YY.age / YY.life, (QY => YY.colours[QY].colour), ((YY, QY, bY) => [Ib(YY[0], QY[0], bY), Ib(YY[1], QY[1], bY), Ib(YY[2], QY[2], bY), Ib(YY[3], QY[3], bY)]))
+                          function rE(OO) {
+                            return PE(OO.colours, OO.age / OO.life, (yO => OO.colours[yO].colour), ((OO, yO, EO) => [YE(OO[0], yO[0], EO), YE(OO[1], yO[1], EO), YE(OO[2], yO[2], EO), YE(OO[3], yO[3], EO)]))
                           }
 
-                          function Tb(YY, QY, bY) {
-                            if (YY.age += bY, YY.age >= YY.life) return !1;
-                            const lY = function(YY) {
-                              return 0 === YY.velocityFactors.length ? 1 : ab(YY.velocityFactors, YY.age / YY.life, (QY => YY.velocityFactors[QY].factor), Ib)
-                            }(YY) * bY;
-                            for (let vY = 0; vY < 3; vY++) {
-                              var HY;
-                              YY.pos[vY] += YY.dir[vY] * lY, YY.dir[vY] += (null !== (HY = QY[vY]) && void 0 !== HY ? HY : 0) * bY
+                          function WE(OO, yO, EO) {
+                            if (OO.age += EO, OO.age >= OO.life) return !1;
+                            const kO = function(OO) {
+                              return 0 === OO.velocityFactors.length ? 1 : PE(OO.velocityFactors, OO.age / OO.life, (yO => OO.velocityFactors[yO].factor), YE)
+                            }(OO) * EO;
+                            for (let zO = 0; zO < 3; zO++) {
+                              var LO;
+                              OO.pos[zO] += OO.dir[zO] * kO, OO.dir[zO] += (null !== (LO = yO[zO]) && void 0 !== LO ? LO : 0) * EO
                             }
                             return !0
                           }
 
-                          function Rb(YY) {
-                            return String(Math.round(1e6 * YY) / 1e6)
+                          function AE(OO) {
+                            return String(Math.round(1e6 * OO) / 1e6)
                           }
 
-                          function Sb(YY) {
-                            return `[${YY.map(Rb).join(", ")}]`
+                          function eE(OO) {
+                            return `[${OO.map(AE).join(", ")}]`
                           }
 
-                          function Jb(YY, QY) {
-                            const bY = `${QY}    `;
-                            return `[\n${(sb(YY)?YY.map((YY=>{const QY=[`${bY}    timeFraction: ${Rb(YY.timeFraction)},`,`${bY}    minColor: ${Sb(YY.minColor)},`];return YY.maxColor&&QY.push(`${bY}    maxColor: ${Sb(YY.maxColor)},`),`${bY}{\n${QY.join("\n")}\n${bY}},`})):YY.map((YY=>`
+                          function SE(OO, yO) {
+                            const EO = `${yO}    `;
+                            return `[\n${(XE(OO)?OO.map((OO=>{const yO=[`${EO}    timeFraction: ${AE(OO.timeFraction)},`,`${EO}    minColor: ${eE(OO.minColor)},`];return OO.maxColor&&yO.push(`${EO}    maxColor: ${eE(OO.maxColor)},`),`${EO}{\n${yO.join("\n")}\n${EO}},`})):OO.map((OO=>`
                             $ {
-                              bY
+                              EO
                             } {
                               color: $ {
-                                Sb(YY.color)
+                                eE(OO.color)
                               }
-                            }, `))).join("\n")}\n${QY}]`
+                            }, `))).join("\n")}\n${yO}]`
                           }
-                          const kb = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
-                            Yl = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
-                          const Ql = .6;
+                          const ME = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            Ok = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const yk = .6;
 
-                          function bl(YY, QY) {
-                            return `${QY?"song":"sound"}:${YY}`
+                          function Ek(OO, yO) {
+                            return `${yO?"song":"sound"}:${OO}`
                           }
-                          let ll = {
+                          let kk = {
                               track: null,
-                              volume: Ql
+                              volume: yk
                             },
-                            Hl = null,
-                            vl = 0,
-                            ql = 0;
-                          const Bl = new Set;
+                            Lk = null,
+                            zk = 0,
+                            nk = 0;
+                          const dk = new Set;
 
-                          function Vl(YY) {
-                            ll = {
-                              ...ll,
-                              ...YY
-                            }, Bl.forEach((YY => {
-                              YY()
+                          function Bk(OO) {
+                            kk = {
+                              ...kk,
+                              ...OO
+                            }, dk.forEach((OO => {
+                              OO()
                             }))
                           }
 
-                          function yl(YY) {
-                            ll.track && Vl({
+                          function Hk(OO) {
+                            kk.track && Bk({
                               track: {
-                                ...ll.track,
-                                ...YY
+                                ...kk.track,
+                                ...OO
                               }
                             })
                           }
 
-                          function pl(YY) {
-                            const [QY, bY] = (0, lY.useState)((() => YY(ll))), HY = (0, lY.useRef)(YY);
-                            return HY.current = YY, (0, lY.useEffect)((() => {
-                              const YY = () => {
-                                bY((() => HY.current(ll)))
+                          function Qk(OO) {
+                            const [yO, EO] = (0, kO.useState)((() => OO(kk))), LO = (0, kO.useRef)(OO);
+                            return LO.current = OO, (0, kO.useEffect)((() => {
+                              const OO = () => {
+                                EO((() => LO.current(kk)))
                               };
-                              return Bl.add(YY), YY(), () => {
-                                Bl.delete(YY)
+                              return dk.add(OO), OO(), () => {
+                                dk.delete(OO)
                               }
-                            }), []), QY
+                            }), []), yO
                           }
 
-                          function Zl() {
-                            vl++;
-                            const YY = Hl;
-                            Hl = null, null === YY || void 0 === YY || YY.stop()
+                          function hk() {
+                            zk++;
+                            const OO = Lk;
+                            Lk = null, null === OO || void 0 === OO || OO.stop()
                           }
 
-                          function fl(YY, QY) {
-                            let lY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-                            Zl();
-                            const HY = vl,
+                          function Vk(OO, yO) {
+                            let kO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            hk();
+                            const LO = zk,
                               {
-                                track: vY
-                              } = ll,
-                              qY = vY && vY.name === YY && vY.isSong === QY ? vY.duration : 0;
-                            ql = lY, Vl({
+                                track: zO
+                              } = kk,
+                              nO = zO && zO.name === OO && zO.isSong === yO ? zO.duration : 0;
+                            nk = kO, Bk({
                               track: {
-                                name: YY,
-                                isSong: QY,
+                                name: OO,
+                                isSong: yO,
                                 status: "loading",
-                                duration: qY
+                                duration: nO
                               }
-                            }), Promise.all([bY.e(241), bY.e(318)]).then((() => bY(42366))).then((bY => {
+                            }), Promise.all([EO.e(241), EO.e(318)]).then((() => EO(42003))).then((EO => {
                               let {
-                                playDocsSound: vY
-                              } = bY;
-                              HY === vl && (Hl = vY(YY, QY, ll.volume, lY, {
-                                onPlay: YY => {
-                                  HY === vl && yl({
+                                playDocsSound: zO
+                              } = EO;
+                              LO === zk && (Lk = zO(OO, yO, kk.volume, kO, {
+                                onPlay: OO => {
+                                  LO === zk && Hk({
                                     status: "playing",
-                                    duration: YY
+                                    duration: OO
                                   })
                                 },
-                                onEnd: YY => {
-                                  var QY, bY;
-                                  HY === vl && (Hl = null, YY ? Vl({
+                                onEnd: OO => {
+                                  var yO, EO;
+                                  LO === zk && (Lk = null, OO ? Bk({
                                     track: null
-                                  }) : (ql = null !== (QY = null === (bY = ll.track) || void 0 === bY ? void 0 : bY.duration) && void 0 !== QY ? QY : 0, yl({
+                                  }) : (nk = null !== (yO = null === (EO = kk.track) || void 0 === EO ? void 0 : EO.duration) && void 0 !== yO ? yO : 0, Hk({
                                     status: "paused"
                                   })))
                                 }
                               }))
-                            })).catch((QY => {
-                              console.error(`Could not play docs sound ${YY}`, QY), HY === vl && Vl({
+                            })).catch((yO => {
+                              console.error(`Could not play docs sound ${OO}`, yO), LO === zk && Bk({
                                 track: null
                               })
                             }))
                           }
 
-                          function Cl() {
+                          function tk() {
                             const {
-                              track: YY
-                            } = ll;
-                            if (!YY) return;
-                            if ("playing" === YY.status && Hl) return ql = Hl.PD(), Hl.pause(), void yl({
+                              track: OO
+                            } = kk;
+                            if (!OO) return;
+                            if ("playing" === OO.status && Lk) return nk = Lk.oR(), Lk.pause(), void Hk({
                               status: "paused"
                             });
-                            if ("loading" === YY.status) return Zl(), void yl({
+                            if ("loading" === OO.status) return hk(), void Hk({
                               status: "paused"
                             });
-                            if (Hl) return void Hl.resume();
-                            const QY = YY.duration > 0 && ql >= YY.duration - .05;
-                            fl(YY.name, YY.isSong, QY ? 0 : ql)
+                            if (Lk) return void Lk.resume();
+                            const yO = OO.duration > 0 && nk >= OO.duration - .05;
+                            Vk(OO.name, OO.isSong, yO ? 0 : nk)
                           }
 
-                          function ol() {
-                            var YY;
-                            return Hl && "playing" === (null === (YY = ll.track) || void 0 === YY ? void 0 : YY.status) ? Hl.PD() : ql
+                          function gk() {
+                            var OO;
+                            return Lk && "playing" === (null === (OO = kk.track) || void 0 === OO ? void 0 : OO.status) ? Lk.oR() : nk
                           }
 
-                          function Fl(YY) {
-                            var QY;
-                            null === (QY = Hl) || void 0 === QY || QY.setVolume(YY), Vl({
-                              volume: YY
+                          function wk(OO) {
+                            var yO;
+                            null === (yO = Lk) || void 0 === yO || yO.setVolume(OO), Bk({
+                              volume: OO
                             })
                           }
 
-                          function xl() {
-                            Zl(), ql = 0, Vl({
+                          function bk() {
+                            hk(), nk = 0, Bk({
                               track: null
                             })
                           }
-                          const Kl = (0, lY.createContext)(null);
-                          let el = null;
+                          const Dk = (0, kO.createContext)(null);
+                          let Uk = null;
 
-                          function Dl() {
-                            const [YY, QY] = (0, lY.useState)(null);
-                            return (0, lY.useEffect)((() => {
-                              let YY = !1;
-                              return el ??= Promise.all([bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(247), bY.e(40), bY.e(317)]).then((() => bY(42319))), el.then((bY => {
-                                YY || QY(bY)
-                              }), (YY => {
-                                console.error("Could not load the docs gallery's textures", YY), el = null
+                          function Rk() {
+                            const [OO, yO] = (0, kO.useState)(null);
+                            return (0, kO.useEffect)((() => {
+                              let OO = !1;
+                              return Uk ??= Promise.all([EO.e(97), EO.e(98), EO.e(101), EO.e(100), EO.e(102), EO.e(99), EO.e(247), EO.e(40), EO.e(317)]).then((() => EO(41952))), Uk.then((EO => {
+                                OO || yO(EO)
+                              }), (OO => {
+                                console.error("Could not load the docs gallery's textures", OO), Uk = null
                               })), () => {
-                                YY = !0
+                                OO = !0
                               }
-                            }), []), YY
+                            }), []), OO
                           }
-                          const Gl = 24,
-                            Al = /^[a-z]+_(\d+(_\d+)?|none)$/;
+                          const Kk = 24,
+                            ck = /^[a-z]+_(\d+(_\d+)?|none)$/;
 
-                          function Ll(YY, QY) {
-                            const bY = "skins" === YY ? function(YY, QY) {
-                              const bY = Ob.find((QY => YY.startsWith(QY.heading)));
-                              return bY ? function(YY, QY) {
-                                return `${YY}-${QY}`
-                              }(bY.prefix, QY) : null
-                            }(QY.heading, QY.name) : null;
-                            return null === bY ? null : `${ub}/${bY}.webp`
+                          function Fk(OO, yO) {
+                            const EO = "skins" === OO ? function(OO, yO) {
+                              const EO = TE.find((yO => OO.startsWith(yO.heading)));
+                              return EO ? function(OO, yO) {
+                                return `${OO}-${yO}`
+                              }(EO.prefix, yO) : null
+                            }(yO.heading, yO.name) : null;
+                            return null === EO ? null : `${lE}/${EO}.webp`
                           }
 
-                          function ml(YY) {
+                          function fk(OO) {
                             let {
-                              kind: QY,
-                              entry: bY,
-                              assets: HY,
-                              renderedUrl: qY
-                            } = YY;
+                              kind: yO,
+                              entry: EO,
+                              assets: LO,
+                              renderedUrl: nO
+                            } = OO;
                             const {
-                              name: BY
-                            } = bY, [VY, yY] = (0, lY.useState)(!1);
-                            if ("icons" === QY && EQ(BY)) return (0, oY.jsx)(Gb.e, {
+                              name: dO
+                            } = EO, [BO, HO] = (0, kO.useState)(!1);
+                            if ("icons" === yO && xy(dO)) return (0, gO.jsx)(KE.c, {
                               className: "DocsTileIcon",
-                              name: BY
+                              name: dO
                             });
-                            let pY = null;
-                            var ZY;
-                            if ("icons" === QY) pY = null !== (ZY = null === HY || void 0 === HY ? void 0 : HY.getIngameIconUrl(BY)) && void 0 !== ZY ? ZY : null;
-                            else if ("particles" === QY) {
-                              var fY, CY, FY;
-                              pY = null !== (fY = null === HY || void 0 === HY ? void 0 : HY.getParticleTextureUrl(null !== (CY = null === (FY = Eb(BY)) || void 0 === FY ? void 0 : FY.texture) && void 0 !== CY ? CY : BY)) && void 0 !== fY ? fY : null
-                            } else "skins" === QY && (pY = null !== qY && void 0 !== qY ? qY : Al.test(BY) ? `/textures/charSkins/previews/${BY}_preview.png` : null);
-                            return !pY || VY ? (0, oY.jsx)(xY, {
+                            let QO = null;
+                            var hO;
+                            if ("icons" === yO) QO = null !== (hO = null === LO || void 0 === LO ? void 0 : LO.getIngameIconUrl(dO)) && void 0 !== hO ? hO : null;
+                            else if ("particles" === yO) {
+                              var VO, tO, wO;
+                              QO = null !== (VO = null === LO || void 0 === LO ? void 0 : LO.getParticleTextureUrl(null !== (tO = null === (wO = xE(dO)) || void 0 === wO ? void 0 : wO.texture) && void 0 !== tO ? tO : dO)) && void 0 !== VO ? VO : null
+                            } else "skins" === yO && (QO = null !== nO && void 0 !== nO ? nO : ck.test(dO) ? `/textures/charSkins/previews/${dO}_preview.png` : null);
+                            return !QO || BO ? (0, gO.jsx)(bO, {
                               className: "DocsTileIcon Placeholder",
-                              name: "skins" === QY ? "person" : "image"
-                            }) : (0, oY.jsx)("img", {
-                              className: vY()("DocsTileImage", {
-                                Pixelated: "skins" !== QY
+                              name: "skins" === yO ? "person" : "image"
+                            }) : (0, gO.jsx)("img", {
+                              className: zO()("DocsTileImage", {
+                                Pixelated: "skins" !== yO
                               }),
-                              src: pY,
-                              srcSet: pY === qY ? `${pY} 2x` : void 0,
+                              src: QO,
+                              srcSet: QO === nO ? `${QO} 2x` : void 0,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs gallery: could not load ${pY}`), yY(!0)
+                                console.warn(`Docs gallery: could not load ${QO}`), HO(!0)
                               }
                             })
                           }
 
-                          function Pl(YY) {
+                          function Gk(OO) {
                             let {
-                              entry: QY,
-                              isSong: bY
-                            } = YY;
-                            const lY = pl((YY => {
+                              entry: yO,
+                              isSong: EO
+                            } = OO;
+                            const kO = Qk((OO => {
                                 let {
-                                  track: lY
-                                } = YY;
-                                return (null === lY || void 0 === lY ? void 0 : lY.name) === QY.name && lY.isSong === bY ? lY.status : null
+                                  track: kO
+                                } = OO;
+                                return (null === kO || void 0 === kO ? void 0 : kO.name) === yO.name && kO.isSong === EO ? kO.status : null
                               })),
-                              HY = null !== lY && "paused" !== lY;
-                            return (0, oY.jsxs)("button", {
+                              LO = null !== kO && "paused" !== kO;
+                            return (0, gO.jsxs)("button", {
                               type: "button",
-                              id: QY.anchor,
-                              className: vY()("DocsSoundTile", {
-                                Playing: HY
+                              id: yO.anchor,
+                              className: zO()("DocsSoundTile", {
+                                Playing: LO
                               }),
-                              "data-docs-track": bl(QY.name, bY),
-                              "aria-label": HY ? `Pause ${QY.name}` : `Play ${QY.name}`,
+                              "data-docs-track": Ek(yO.name, EO),
+                              "aria-label": LO ? `Pause ${yO.name}` : `Play ${yO.name}`,
                               onClick: () => {
-                                null !== lY ? Cl() : fl(QY.name, bY)
+                                null !== kO ? tk() : Vk(yO.name, EO)
                               },
-                              children: [(0, oY.jsx)("span", {
+                              children: [(0, gO.jsx)("span", {
                                 className: "DocsSoundPlay",
-                                children: (0, oY.jsx)(xY, {
-                                  name: HY ? "pause" : "play"
+                                children: (0, gO.jsx)(bO, {
+                                  name: LO ? "pause" : "play"
                                 })
-                              }), (0, oY.jsx)("code", {
+                              }), (0, gO.jsx)("code", {
                                 className: "DocsSoundName",
-                                children: QY.name
-                              }), QY.caption && (0, oY.jsx)("span", {
+                                children: yO.name
+                              }), yO.caption && (0, gO.jsx)("span", {
                                 className: "DocsSoundCaption",
-                                children: QY.caption
+                                children: yO.caption
                               })]
                             })
                           }
 
-                          function rl(YY) {
+                          function Zk(OO) {
                             let {
-                              kind: QY,
-                              names: bY,
-                              isSongs: HY
-                            } = YY;
-                            const qY = Dl(),
-                              [BY, VY] = eY(),
-                              yY = !1 === (null === BY || void 0 === BY ? void 0 : BY.failed) ? BY.text : null,
-                              pY = (0, lY.useContext)(Kl),
-                              [ZY, fY] = (0, lY.useState)(""),
-                              CY = ZY.trim().toLowerCase(),
-                              FY = CY ? bY.filter((YY => YY.name.toLowerCase().includes(CY))) : bY;
-                            return (0, oY.jsxs)("div", {
+                              kind: yO,
+                              names: EO,
+                              isSongs: LO
+                            } = OO;
+                            const nO = Rk(),
+                              [dO, BO] = UO(),
+                              HO = !1 === (null === dO || void 0 === dO ? void 0 : dO.failed) ? dO.text : null,
+                              QO = (0, kO.useContext)(Dk),
+                              [hO, VO] = (0, kO.useState)(""),
+                              tO = hO.trim().toLowerCase(),
+                              wO = tO ? EO.filter((OO => OO.name.toLowerCase().includes(tO))) : EO;
+                            return (0, gO.jsxs)("div", {
                               className: "DocsGallery",
-                              children: [bY.length > Gl && (0, oY.jsx)(Db, {
+                              children: [EO.length > Kk && (0, gO.jsx)(RE, {
                                 className: "DocsGalleryFilter",
-                                value: ZY,
-                                placeholder: `Filter ${bY.length} names\u2026`,
+                                value: hO,
+                                placeholder: `Filter ${EO.length} names\u2026`,
                                 label: "Filter names",
-                                onChange: fY,
-                                count: CY ? {
-                                  visible: FY.length,
-                                  total: bY.length
+                                onChange: VO,
+                                count: tO ? {
+                                  visible: wO.length,
+                                  total: EO.length
                                 } : null
-                              }), (0, oY.jsx)("div", {
-                                className: vY()("DocsGalleryGrid", `Kind-${QY}`, {
-                                  Songs: HY
+                              }), (0, gO.jsx)("div", {
+                                className: zO()("DocsGalleryGrid", `Kind-${yO}`, {
+                                  Songs: LO
                                 }),
-                                children: FY.map((YY => {
-                                  if ("sounds" === QY) return (0, oY.jsx)(Pl, {
-                                    entry: YY,
-                                    isSong: HY
-                                  }, YY.anchor);
-                                  if (pY && "particles" === QY && Eb(YY.name)) return (0, oY.jsxs)("button", {
+                                children: wO.map((OO => {
+                                  if ("sounds" === yO) return (0, gO.jsx)(Gk, {
+                                    entry: OO,
+                                    isSong: LO
+                                  }, OO.anchor);
+                                  if (QO && "particles" === yO && xE(OO.name)) return (0, gO.jsxs)("button", {
                                     type: "button",
-                                    id: YY.anchor,
-                                    className: vY()("DocsTile Previewable", {
-                                      Copied: yY === YY.name
+                                    id: OO.anchor,
+                                    className: zO()("DocsTile Previewable", {
+                                      Copied: HO === OO.name
                                     }),
-                                    title: `Play "${YY.name}" in the playground and copy its name`,
+                                    title: `Play "${OO.name}" in the playground and copy its name`,
                                     onClick: () => {
-                                      pY(YY.name), VY(YY.name)
+                                      QO(OO.name), BO(OO.name)
                                     },
-                                    children: [(0, oY.jsxs)("span", {
+                                    children: [(0, gO.jsxs)("span", {
                                       className: "DocsTilePreview",
-                                      children: [(0, oY.jsx)(ml, {
-                                        kind: QY,
-                                        entry: YY,
-                                        assets: qY,
+                                      children: [(0, gO.jsx)(fk, {
+                                        kind: yO,
+                                        entry: OO,
+                                        assets: nO,
                                         renderedUrl: null
-                                      }), (0, oY.jsx)("span", {
+                                      }), (0, gO.jsx)("span", {
                                         className: "DocsTilePlayBadge",
-                                        children: (0, oY.jsx)(xY, {
+                                        children: (0, gO.jsx)(bO, {
                                           name: "play"
                                         })
                                       })]
-                                    }), (0, oY.jsx)("span", {
+                                    }), (0, gO.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: yY === YY.name ? "Copied!" : YY.name
+                                      children: HO === OO.name ? "Copied!" : OO.name
                                     })]
-                                  }, YY.anchor);
-                                  const bY = Ll(QY, YY);
-                                  return (0, oY.jsxs)("button", {
+                                  }, OO.anchor);
+                                  const EO = Fk(yO, OO);
+                                  return (0, gO.jsxs)("button", {
                                     type: "button",
-                                    id: YY.anchor,
-                                    className: vY()("DocsTile", {
-                                      Copied: yY === YY.name
+                                    id: OO.anchor,
+                                    className: zO()("DocsTile", {
+                                      Copied: HO === OO.name
                                     }),
-                                    title: `Copy "${YY.name}"`,
+                                    title: `Copy "${OO.name}"`,
                                     onClick: () => {
-                                      VY(YY.name)
+                                      BO(OO.name)
                                     },
-                                    children: [(0, oY.jsx)("span", {
-                                      className: vY()("DocsTilePreview", {
-                                        Rendered: null !== bY
+                                    children: [(0, gO.jsx)("span", {
+                                      className: zO()("DocsTilePreview", {
+                                        Rendered: null !== EO
                                       }),
-                                      children: (0, oY.jsx)(ml, {
-                                        kind: QY,
-                                        entry: YY,
-                                        assets: qY,
-                                        renderedUrl: bY
+                                      children: (0, gO.jsx)(fk, {
+                                        kind: yO,
+                                        entry: OO,
+                                        assets: nO,
+                                        renderedUrl: EO
                                       })
-                                    }), (0, oY.jsx)("span", {
+                                    }), (0, gO.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: yY === YY.name ? "Copied!" : YY.name
+                                      children: HO === OO.name ? "Copied!" : OO.name
                                     })]
-                                  }, YY.anchor)
+                                  }, OO.anchor)
                                 }))
                               })]
                             })
                           }
 
-                          function jl(YY) {
+                          function vk(OO) {
                             let {
-                              kind: QY,
-                              content: bY,
-                              blocks: lY
-                            } = YY;
-                            return (0, oY.jsx)(oY.Fragment, {
-                              children: ib(QY, bY, lY).map(((YY, bY) => "block" === YY.kind ? (0, oY.jsx)(fb, {
-                                block: YY.block
-                              }, bY) : (0, oY.jsx)(rl, {
-                                kind: QY,
-                                names: YY.names,
-                                isSongs: YY.isSongs
-                              }, bY)))
+                              kind: yO,
+                              content: EO,
+                              blocks: kO
+                            } = OO;
+                            return (0, gO.jsx)(gO.Fragment, {
+                              children: iE(yO, EO, kO).map(((OO, EO) => "block" === OO.kind ? (0, gO.jsx)(VE, {
+                                block: OO.block
+                              }, EO) : (0, gO.jsx)(Zk, {
+                                kind: yO,
+                                names: OO.names,
+                                isSongs: OO.isSongs
+                              }, EO)))
                             })
                           }
-                          const cl = [{
+                          const Jk = [{
                             pageId: "readme"
                           }, {
                             pageId: "snippets",
@@ -2083,782 +2083,782 @@ export const modules = {
                             countNoun: "options"
                           }];
 
-                          function hl(YY) {
+                          function pk(OO) {
                             let {
-                              cards: QY = cl,
-                              label: bY = "Start here"
-                            } = YY;
-                            const HY = (0, lY.useContext)(oQ);
-                            return (0, oY.jsx)("nav", {
+                              cards: yO = Jk,
+                              label: EO = "Start here"
+                            } = OO;
+                            const LO = (0, kO.useContext)(gy);
+                            return (0, gO.jsx)("nav", {
                               className: "DocsLandingCards",
-                              "aria-label": bY,
-                              children: QY.map((YY => {
+                              "aria-label": EO,
+                              children: yO.map((OO => {
                                 let {
-                                  pageId: QY,
-                                  countNoun: bY
-                                } = YY;
-                                const lY = tY(QY);
-                                return (0, oY.jsxs)(qY.c, {
-                                  to: nY(HY, lY),
+                                  pageId: yO,
+                                  countNoun: EO
+                                } = OO;
+                                const kO = qO(yO);
+                                return (0, gO.jsxs)(nO.c, {
+                                  to: aO(LO, kO),
                                   className: "DocsLandingCard",
-                                  children: [(0, oY.jsx)("span", {
+                                  children: [(0, gO.jsx)("span", {
                                     className: "DocsLandingCardIcon",
-                                    children: (0, oY.jsx)(xY, {
-                                      name: lY.icon
+                                    children: (0, gO.jsx)(bO, {
+                                      name: kO.icon
                                     })
-                                  }), (0, oY.jsx)("span", {
+                                  }), (0, gO.jsx)("span", {
                                     className: "DocsLandingCardTitle",
-                                    children: lY.title
-                                  }), (0, oY.jsx)("span", {
+                                    children: kO.title
+                                  }), (0, gO.jsx)("span", {
                                     className: "DocsLandingCardSummary",
-                                    children: lY.summary
-                                  }), bY && (0, oY.jsxs)("span", {
+                                    children: kO.summary
+                                  }), EO && (0, gO.jsxs)("span", {
                                     className: "DocsLandingCardCount",
-                                    children: [UY(lY).sections.length, " ", bY]
+                                    children: [NO(kO).sections.length, " ", EO]
                                   })]
-                                }, QY)
+                                }, yO)
                               }))
                             })
                           }
-                          const wl = 240;
+                          const mk = 240;
 
-                          function dl(YY) {
+                          function jk(OO) {
                             let {
-                              faces: QY
-                            } = YY;
-                            return (0, oY.jsxs)("span", {
+                              faces: yO
+                            } = OO;
+                            return (0, gO.jsxs)("span", {
                               className: "DocsCube",
                               "aria-hidden": "true",
-                              children: [(0, oY.jsx)("span", {
+                              children: [(0, gO.jsx)("span", {
                                 className: "DocsCubeFace Top",
                                 style: {
-                                  backgroundImage: `url("${QY.top}")`
+                                  backgroundImage: `url("${yO.top}")`
                                 }
-                              }), (0, oY.jsx)("span", {
+                              }), (0, gO.jsx)("span", {
                                 className: "DocsCubeFace Left",
                                 style: {
-                                  backgroundImage: `url("${QY.left}")`
+                                  backgroundImage: `url("${yO.left}")`
                                 }
-                              }), (0, oY.jsx)("span", {
+                              }), (0, gO.jsx)("span", {
                                 className: "DocsCubeFace Right",
                                 style: {
-                                  backgroundImage: `url("${QY.right}")`
+                                  backgroundImage: `url("${yO.right}")`
                                 }
                               })]
                             })
                           }
 
-                          function gl(YY) {
+                          function sk(OO) {
                             let {
-                              src: QY
-                            } = YY;
-                            const [bY, HY] = (0, lY.useState)(!1);
-                            return bY ? null : (0, oY.jsx)("img", {
-                              src: QY,
+                              src: yO
+                            } = OO;
+                            const [EO, LO] = (0, kO.useState)(!1);
+                            return EO ? null : (0, gO.jsx)("img", {
+                              src: yO,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs catalogue: could not load ${QY}`), HY(!0)
+                                console.warn(`Docs catalogue: could not load ${yO}`), LO(!0)
                               }
                             })
                           }
 
-                          function zl(YY) {
+                          function ik(OO) {
                             let {
-                              kind: QY
-                            } = YY;
-                            const bY = eb(QY),
-                              HY = Dl(),
-                              qY = (0, BY.r)(),
-                              [VY, yY] = (0, lY.useState)(""),
-                              [pY, ZY] = (0, lY.useState)(null),
-                              [fY, CY] = (0, lY.useState)(wl),
-                              [FY, KY] = (0, lY.useState)(null),
-                              eY = (0, lY.useRef)(null),
-                              GY = VY.trim().toLowerCase();
-                            (0, lY.useEffect)((() => {
-                              const YY = (0, PY.m)(qY.hash),
-                                lY = bY.entries.find((bY => gb(QY, bY.name) === YY));
-                              if (lY) eY.current = lY.name, yY(lY.name), ZY(null), KY(lY.name);
-                              else if (null !== eY.current) {
-                                const YY = eY.current;
-                                eY.current = null, yY((QY => QY === YY ? "" : QY)), KY(null)
+                              kind: yO
+                            } = OO;
+                            const EO = UE(yO),
+                              LO = Rk(),
+                              nO = (0, dO.s)(),
+                              [BO, HO] = (0, kO.useState)(""),
+                              [QO, hO] = (0, kO.useState)(null),
+                              [VO, tO] = (0, kO.useState)(mk),
+                              [wO, DO] = (0, kO.useState)(null),
+                              UO = (0, kO.useRef)(null),
+                              KO = BO.trim().toLowerCase();
+                            (0, kO.useEffect)((() => {
+                              const OO = (0, GO.q)(nO.hash),
+                                kO = EO.entries.find((EO => sE(yO, EO.name) === OO));
+                              if (kO) UO.current = kO.name, HO(kO.name), hO(null), DO(kO.name);
+                              else if (null !== UO.current) {
+                                const OO = UO.current;
+                                UO.current = null, HO((yO => yO === OO ? "" : yO)), DO(null)
                               }
-                            }), [bY, QY, qY.hash, qY.key]), (0, lY.useEffect)((() => {
-                              var YY;
-                              null !== FY && (null === (YY = document.getElementById(gb(QY, FY))) || void 0 === YY || YY.scrollIntoView({
+                            }), [EO, yO, nO.hash, nO.key]), (0, kO.useEffect)((() => {
+                              var OO;
+                              null !== wO && (null === (OO = document.getElementById(sE(yO, wO))) || void 0 === OO || OO.scrollIntoView({
                                 block: "center"
                               }))
-                            }), [QY, FY]);
-                            const AY = bY.entries.filter((YY => (!GY || YY.name.toLowerCase().includes(GY)) && (!pY || YY.variants.includes(pY))));
-                            return (0, oY.jsxs)("div", {
+                            }), [yO, wO]);
+                            const cO = EO.entries.filter((OO => (!KO || OO.name.toLowerCase().includes(KO)) && (!QO || OO.variants.includes(QO))));
+                            return (0, gO.jsxs)("div", {
                               className: "DocsCatalogue",
-                              children: [bY.notes.length > 0 && (0, oY.jsx)("div", {
+                              children: [EO.notes.length > 0 && (0, gO.jsx)("div", {
                                 className: "DocsProse",
-                                children: bY.notes.map((YY => (0, oY.jsx)("p", {
-                                  children: YY
-                                }, YY)))
-                              }), bY.legend.length > 0 && (0, oY.jsx)("div", {
+                                children: EO.notes.map((OO => (0, gO.jsx)("p", {
+                                  children: OO
+                                }, OO)))
+                              }), EO.legend.length > 0 && (0, gO.jsx)("div", {
                                 className: "DocsTableScroll",
-                                children: (0, oY.jsxs)("table", {
+                                children: (0, gO.jsxs)("table", {
                                   className: "DocsTable DocsVariantLegend",
-                                  children: [(0, oY.jsx)("thead", {
-                                    children: (0, oY.jsxs)("tr", {
-                                      children: [(0, oY.jsx)("th", {
+                                  children: [(0, gO.jsx)("thead", {
+                                    children: (0, gO.jsxs)("tr", {
+                                      children: [(0, gO.jsx)("th", {
                                         children: "Code"
-                                      }), (0, oY.jsx)("th", {
+                                      }), (0, gO.jsx)("th", {
                                         children: "Variant"
-                                      }), (0, oY.jsx)("th", {
+                                      }), (0, gO.jsx)("th", {
                                         children: "Name to use"
                                       })]
                                     })
-                                  }), (0, oY.jsx)("tbody", {
-                                    children: bY.legend.map((YY => (0, oY.jsxs)("tr", {
-                                      children: [(0, oY.jsx)("td", {
-                                        children: (0, oY.jsx)("button", {
+                                  }), (0, gO.jsx)("tbody", {
+                                    children: EO.legend.map((OO => (0, gO.jsxs)("tr", {
+                                      children: [(0, gO.jsx)("td", {
+                                        children: (0, gO.jsx)("button", {
                                           type: "button",
-                                          className: vY()("DocsVariantChip", {
-                                            Active: pY === YY.code
+                                          className: zO()("DocsVariantChip", {
+                                            Active: QO === OO.code
                                           }),
-                                          "aria-pressed": pY === YY.code,
-                                          title: `Show only ${QY} with ${YY.meaning} variants`,
+                                          "aria-pressed": QO === OO.code,
+                                          title: `Show only ${yO} with ${OO.meaning} variants`,
                                           onClick: () => {
-                                            ZY(pY === YY.code ? null : YY.code)
+                                            hO(QO === OO.code ? null : OO.code)
                                           },
-                                          children: YY.code
+                                          children: OO.code
                                         })
-                                      }), (0, oY.jsx)("td", {
-                                        children: YY.meaning
-                                      }), (0, oY.jsx)("td", {
-                                        children: (0, oY.jsx)("code", {
+                                      }), (0, gO.jsx)("td", {
+                                        children: OO.meaning
+                                      }), (0, gO.jsx)("td", {
+                                        children: (0, gO.jsx)("code", {
                                           className: "DocsInlineCode",
-                                          children: YY.usage
+                                          children: OO.usage
                                         })
                                       })]
-                                    }, YY.code)))
+                                    }, OO.code)))
                                   })]
                                 })
-                              }), bY.examples.length > 0 && (0, oY.jsx)(mY, {
+                              }), EO.examples.length > 0 && (0, gO.jsx)(fO, {
                                 lang: "text",
-                                code: bY.examples.join("\n")
-                              }), (0, oY.jsx)(Db, {
+                                code: EO.examples.join("\n")
+                              }), (0, gO.jsx)(RE, {
                                 className: "DocsFilterBar",
-                                value: VY,
-                                placeholder: `Search ${bY.entries.length} ${QY}\u2026`,
-                                label: `Search ${QY}`,
-                                onChange: YY => {
-                                  yY(YY), CY(wl)
+                                value: BO,
+                                placeholder: `Search ${EO.entries.length} ${yO}\u2026`,
+                                label: `Search ${yO}`,
+                                onChange: OO => {
+                                  HO(OO), tO(mk)
                                 },
-                                count: GY || pY ? {
-                                  visible: AY.length,
-                                  total: bY.entries.length
+                                count: KO || QO ? {
+                                  visible: cO.length,
+                                  total: EO.entries.length
                                 } : null,
-                                children: pY && (0, oY.jsxs)("button", {
+                                children: QO && (0, gO.jsxs)("button", {
                                   type: "button",
                                   className: "DocsVariantChip Active",
                                   onClick: () => {
-                                    ZY(null)
+                                    hO(null)
                                   },
-                                  children: [pY, " ", (0, oY.jsx)(xY, {
+                                  children: [QO, " ", (0, gO.jsx)(bO, {
                                     name: "cross"
                                   })]
                                 })
-                              }), (0, oY.jsx)("div", {
+                              }), (0, gO.jsx)("div", {
                                 className: "DocsCatalogueGrid",
-                                children: AY.slice(0, fY).map((YY => {
-                                  const bY = "blocks" === QY ? null === HY || void 0 === HY ? void 0 : HY.getBlockFaces(YY.name) : null,
-                                    lY = HY && !bY ? HY.getItemTextureUrl(YY.name) : null;
-                                  return (0, oY.jsxs)("div", {
-                                    id: gb(QY, YY.name),
-                                    className: vY()("DocsCatalogueTile", {
-                                      Linked: YY.name === FY
+                                children: cO.slice(0, VO).map((OO => {
+                                  const EO = "blocks" === yO ? null === LO || void 0 === LO ? void 0 : LO.getBlockFaces(OO.name) : null,
+                                    kO = LO && !EO ? LO.getItemTextureUrl(OO.name) : null;
+                                  return (0, gO.jsxs)("div", {
+                                    id: sE(yO, OO.name),
+                                    className: zO()("DocsCatalogueTile", {
+                                      Linked: OO.name === wO
                                     }),
-                                    children: [(0, oY.jsxs)("span", {
+                                    children: [(0, gO.jsxs)("span", {
                                       className: "DocsCatalogueTexture",
-                                      children: [bY && (0, oY.jsx)(dl, {
-                                        faces: bY
-                                      }), lY && (0, oY.jsx)(gl, {
-                                        src: lY
+                                      children: [EO && (0, gO.jsx)(jk, {
+                                        faces: EO
+                                      }), kO && (0, gO.jsx)(sk, {
+                                        src: kO
                                       })]
-                                    }), (0, oY.jsx)("span", {
+                                    }), (0, gO.jsx)("span", {
                                       className: "DocsCatalogueName",
-                                      children: YY.name
-                                    }), YY.variants.length > 0 && (0, oY.jsx)("span", {
+                                      children: OO.name
+                                    }), OO.variants.length > 0 && (0, gO.jsx)("span", {
                                       className: "DocsCatalogueVariants",
-                                      children: YY.variants.map((YY => (0, oY.jsx)("span", {
-                                        children: YY
-                                      }, YY)))
-                                    }), (0, oY.jsx)(DY, {
-                                      text: YY.name,
+                                      children: OO.variants.map((OO => (0, gO.jsx)("span", {
+                                        children: OO
+                                      }, OO)))
+                                    }), (0, gO.jsx)(RO, {
+                                      text: OO.name,
                                       className: "DocsCatalogueCopy"
                                     })]
-                                  }, YY.name)
+                                  }, OO.name)
                                 }))
-                              }), AY.length > fY && (0, oY.jsxs)("button", {
+                              }), cO.length > VO && (0, gO.jsxs)("button", {
                                 type: "button",
                                 className: "DocsShowMore",
                                 onClick: () => {
-                                  CY(AY.length)
+                                  tO(cO.length)
                                 },
-                                children: ["Show all ", AY.length]
-                              }), 0 === AY.length && (0, oY.jsxs)("p", {
+                                children: ["Show all ", cO.length]
+                              }), 0 === cO.length && (0, gO.jsxs)("p", {
                                 className: "DocsEmpty",
-                                children: ["No ", QY, " match."]
+                                children: ["No ", yO, " match."]
                               })]
                             })
                           }
-                          var il = bY(7487),
-                            ul = bY(773);
-                          const Ol = .95 * il.e;
+                          var lk = EO(7291),
+                            Tk = EO(716);
+                          const uk = .95 * lk.b;
 
-                          function Wl(YY) {
-                            return /^\s*```/.test(YY)
+                          function qk(OO) {
+                            return /^\s*```/.test(OO)
                           }
 
-                          function tl(YY, QY) {
-                            const bY = [
+                          function xk(OO, yO) {
+                            const EO = [
                               []
                             ];
-                            let lY = !1;
-                            for (const HY of YY.split("\n")) !lY && QY(HY) && bY.at(-1).length > 0 && bY.push([]), Wl(HY) && (lY = !lY), bY.at(-1).push(HY);
-                            return bY.map((YY => YY.join("\n").trim())).filter(Boolean)
+                            let kO = !1;
+                            for (const LO of OO.split("\n")) !kO && yO(LO) && EO.at(-1).length > 0 && EO.push([]), qk(LO) && (kO = !kO), EO.at(-1).push(LO);
+                            return EO.map((OO => OO.join("\n").trim())).filter(Boolean)
                           }
 
-                          function El(YY, QY) {
-                            const bY = `${"#".repeat(QY)} `,
-                              lY = [];
-                            let HY = !1;
-                            for (const vY of YY.split("\n")) Wl(vY) ? HY = !HY : !HY && vY.startsWith(bY) && lY.push(vY.slice(bY.length).trim());
-                            return lY
+                          function Nk(OO, yO) {
+                            const EO = `${"#".repeat(yO)} `,
+                              kO = [];
+                            let LO = !1;
+                            for (const zO of OO.split("\n")) qk(zO) ? LO = !LO : !LO && zO.startsWith(EO) && kO.push(zO.slice(EO.length).trim());
+                            return kO
                           }
 
-                          function Ul(YY) {
-                            return YY.markdown.replace(/^\s*# .*\n/, "").trim()
+                          function Ik(OO) {
+                            return OO.markdown.replace(/^\s*# .*\n/, "").trim()
                           }
-                          class Nl {
-                            constructor(YY, QY) {
-                              this.origin = QY, this.pages = void 0, this.partPaths = new Map;
-                              const bY = YY.map((YY => {
-                                const QY = QY => this.resolveLinks(YY, QY).length,
-                                  bY = function(YY, QY) {
-                                    const bY = YY.map((YY => QY(YY.markdown) + 2)),
-                                      lY = bY.reduce(((YY, QY) => YY + QY), 0),
-                                      HY = lY / Math.ceil(lY / Ol),
-                                      vY = [];
-                                    let qY = 0;
-                                    return YY.forEach(((YY, QY) => {
-                                      const lY = bY[QY];
-                                      (0 === vY.length || qY + lY > Ol || qY + lY / 2 > HY) && (vY.push([]), qY = 0), vY.at(-1).push(YY), qY += lY
-                                    })), vY
-                                  }(function(YY, QY) {
-                                    return tl(YY, (YY => YY.startsWith("## "))).flatMap((YY => {
-                                      var bY;
-                                      const lY = null !== (bY = El(YY, 2)[0]) && void 0 !== bY ? bY : "";
-                                      if (QY(YY) <= Ol) return [{
-                                        markdown: YY,
-                                        section: lY
+                          class Yk {
+                            constructor(OO, yO) {
+                              this.origin = yO, this.pages = void 0, this.partPaths = new Map;
+                              const EO = OO.map((OO => {
+                                const yO = yO => this.resolveLinks(OO, yO).length,
+                                  EO = function(OO, yO) {
+                                    const EO = OO.map((OO => yO(OO.markdown) + 2)),
+                                      kO = EO.reduce(((OO, yO) => OO + yO), 0),
+                                      LO = kO / Math.ceil(kO / uk),
+                                      zO = [];
+                                    let nO = 0;
+                                    return OO.forEach(((OO, yO) => {
+                                      const kO = EO[yO];
+                                      (0 === zO.length || nO + kO > uk || nO + kO / 2 > LO) && (zO.push([]), nO = 0), zO.at(-1).push(OO), nO += kO
+                                    })), zO
+                                  }(function(OO, yO) {
+                                    return xk(OO, (OO => OO.startsWith("## "))).flatMap((OO => {
+                                      var EO;
+                                      const kO = null !== (EO = Nk(OO, 2)[0]) && void 0 !== EO ? EO : "";
+                                      if (yO(OO) <= uk) return [{
+                                        markdown: OO,
+                                        section: kO
                                       }];
-                                      let HY = !1,
-                                        vY = "";
-                                      return tl(YY, (YY => {
-                                        const QY = HY && "" !== YY.trim();
-                                        return HY = "" === YY.trim(), QY
-                                      })).map((YY => {
-                                        var QY;
-                                        const bY = El(YY, 3),
-                                          HY = YY.startsWith("### ") ? bY[0] : vY;
-                                        return vY = null !== (QY = bY.at(-1)) && void 0 !== QY ? QY : vY, {
-                                          markdown: YY,
-                                          section: lY || HY
+                                      let LO = !1,
+                                        zO = "";
+                                      return xk(OO, (OO => {
+                                        const yO = LO && "" !== OO.trim();
+                                        return LO = "" === OO.trim(), yO
+                                      })).map((OO => {
+                                        var yO;
+                                        const EO = Nk(OO, 3),
+                                          LO = OO.startsWith("### ") ? EO[0] : zO;
+                                        return zO = null !== (yO = EO.at(-1)) && void 0 !== yO ? yO : zO, {
+                                          markdown: OO,
+                                          section: kO || LO
                                         }
                                       }))
                                     }))
-                                  }(Ul(YY), QY), QY);
+                                  }(Ik(OO), yO), yO);
                                 return {
-                                  page: YY,
-                                  groups: bY.length > 1 ? bY : []
+                                  page: OO,
+                                  groups: EO.length > 1 ? EO : []
                                 }
                               }));
                               for (const {
-                                  page: lY,
-                                  groups: HY
+                                  page: kO,
+                                  groups: LO
                                 }
-                                of bY) HY.forEach(((YY, QY) => {
-                                const bY = (0, il.B)(lY.slug, QY);
-                                for (const HY of YY.flatMap((YY => [...El(YY.markdown, 2), ...El(YY.markdown, 3)]))) {
-                                  const YY = `${lY.id}#${(0,PY.q)(HY)}`;
-                                  this.partPaths.has(YY) || this.partPaths.set(YY, bY)
+                                of EO) LO.forEach(((OO, yO) => {
+                                const EO = (0, lk.r)(kO.slug, yO);
+                                for (const LO of OO.flatMap((OO => [...Nk(OO.markdown, 2), ...Nk(OO.markdown, 3)]))) {
+                                  const OO = `${kO.id}#${(0,GO.t)(LO)}`;
+                                  this.partPaths.has(OO) || this.partPaths.set(OO, EO)
                                 }
                               }));
-                              this.pages = bY.map((YY => {
+                              this.pages = EO.map((OO => {
                                 let {
-                                  page: QY,
-                                  groups: bY
-                                } = YY;
+                                  page: yO,
+                                  groups: EO
+                                } = OO;
                                 return {
-                                  page: QY,
-                                  path: (0, il.x)(QY.slug),
-                                  markdown: `# ${QY.title}\n\n${this.resolveLinks(QY,Ul(QY))}\n`,
-                                  parts: bY.map(((YY, lY) => this.renderPart(QY, YY, lY, bY.length)))
+                                  page: yO,
+                                  path: (0, lk.o)(yO.slug),
+                                  markdown: `# ${yO.title}\n\n${this.resolveLinks(yO,Ik(yO))}\n`,
+                                  parts: EO.map(((OO, kO) => this.renderPart(yO, OO, kO, EO.length)))
                                 }
                               }))
                             }
-                            url(YY) {
-                              return `${this.origin}${YY}`
+                            url(OO) {
+                              return `${this.origin}${OO}`
                             }
-                            getPage(YY) {
-                              return this.pages.find((QY => QY.page.id === YY))
+                            getPage(OO) {
+                              return this.pages.find((yO => yO.page.id === OO))
                             }
                             oversizedFiles() {
-                              return this.pages.flatMap((YY => (YY.parts.length > 0 ? YY.parts : [{
-                                path: YY.path,
+                              return this.pages.flatMap((OO => (OO.parts.length > 0 ? OO.parts : [{
+                                path: OO.path,
                                 label: "",
-                                markdown: YY.markdown
-                              }]).filter((YY => YY.markdown.length > il.e))))
+                                markdown: OO.markdown
+                              }]).filter((OO => OO.markdown.length > lk.b))))
                             }
-                            markdownUrl(YY, QY) {
-                              const bY = QY && this.partPaths.get(`${YY.id}#${QY}`) || (0, il.x)(YY.slug);
-                              return this.url(QY ? `${bY}#${QY}` : bY)
+                            markdownUrl(OO, yO) {
+                              const EO = yO && this.partPaths.get(`${OO.id}#${yO}`) || (0, lk.o)(OO.slug);
+                              return this.url(yO ? `${EO}#${yO}` : EO)
                             }
-                            resolveLinks(YY, QY) {
-                              return QY.replace(/\]\((#[^)]+)\)/g, ((QY, bY) => {
-                                var lY;
-                                const HY = null !== (lY = IY(bY)) && void 0 !== lY ? lY : this.samePageTarget(YY, bY);
-                                return HY ? `](${this.markdownUrl(HY.page,HY.anchor)})` : QY
+                            resolveLinks(OO, yO) {
+                              return yO.replace(/\]\((#[^)]+)\)/g, ((yO, EO) => {
+                                var kO;
+                                const LO = null !== (kO = YO(EO)) && void 0 !== kO ? kO : this.samePageTarget(OO, EO);
+                                return LO ? `](${this.markdownUrl(LO.page,LO.anchor)})` : yO
                               }))
                             }
-                            samePageTarget(YY, QY) {
-                              const bY = (0, PY.q)(QY.slice(1));
-                              return NY(YY, bY) ? {
-                                page: YY,
-                                anchor: bY
+                            samePageTarget(OO, yO) {
+                              const EO = (0, GO.t)(yO.slice(1));
+                              return IO(OO, EO) ? {
+                                page: OO,
+                                anchor: EO
                               } : null
                             }
-                            renderPart(YY, QY, bY, lY) {
-                              const HY = function(YY) {
-                                  const QY = YY.map((YY => YY.section)).filter(Boolean);
-                                  if (0 === QY.length) return "";
-                                  const bY = QY[0],
-                                    lY = QY.at(-1);
-                                  return bY === lY ? bY : `${bY} to ${lY}`
-                                }(QY),
-                                vY = QY.map((YY => YY.markdown)).join("\n\n"),
-                                qY = HY ? `It covers ${HY}. ` : "",
-                                BY = `Part ${bY+1} of ${lY} of [${YY.title}](${this.url((0,il.x)(YY.slug))}). ${qY}[llms.txt](${this.url(il.m)}) lists every part.`;
+                            renderPart(OO, yO, EO, kO) {
+                              const LO = function(OO) {
+                                  const yO = OO.map((OO => OO.section)).filter(Boolean);
+                                  if (0 === yO.length) return "";
+                                  const EO = yO[0],
+                                    kO = yO.at(-1);
+                                  return EO === kO ? EO : `${EO} to ${kO}`
+                                }(yO),
+                                zO = yO.map((OO => OO.markdown)).join("\n\n"),
+                                nO = LO ? `It covers ${LO}. ` : "",
+                                dO = `Part ${EO+1} of ${kO} of [${OO.title}](${this.url((0,lk.o)(OO.slug))}). ${nO}[llms.txt](${this.url(lk.f)}) lists every part.`;
                               return {
-                                path: (0, il.B)(YY.slug, bY),
-                                label: HY,
-                                markdown: `# ${YY.title}, part ${bY+1} of ${lY}\n\n${BY}\n\n${this.resolveLinks(YY,vY)}\n`
+                                path: (0, lk.r)(OO.slug, EO),
+                                label: LO,
+                                markdown: `# ${OO.title}, part ${EO+1} of ${kO}\n\n${dO}\n\n${this.resolveLinks(OO,zO)}\n`
                               }
                             }
-                            llmsTxt(YY) {
-                              const QY = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${Il(il.e)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
-                              for (const bY of WY) {
-                                QY.push("", `## ${bY.title}`, "");
-                                for (const YY of bY.pageIds) {
-                                  const bY = this.getPage(YY),
+                            llmsTxt(OO) {
+                              const yO = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${Xk(lk.b)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const EO of uO) {
+                                yO.push("", `## ${EO.title}`, "");
+                                for (const OO of EO.pageIds) {
+                                  const EO = this.getPage(OO),
                                     {
-                                      page: lY,
-                                      parts: HY
-                                    } = bY,
-                                    vY = `About ${Il(bY.markdown.length)} tokens${HY.length>0?`, in ${HY.length} parts:`:"."}`;
-                                  QY.push(`- [${lY.title}](${this.url(bY.path)}): ${lY.summary} ${vY}`), HY.forEach(((YY, bY) => {
-                                    QY.push(`  - [Part ${bY+1}${YY.label?`: ${YY.label}`:""}](${this.url(YY.path)})`)
+                                      page: kO,
+                                      parts: LO
+                                    } = EO,
+                                    zO = `About ${Xk(EO.markdown.length)} tokens${LO.length>0?`, in ${LO.length} parts:`:"."}`;
+                                  yO.push(`- [${kO.title}](${this.url(EO.path)}): ${kO.summary} ${zO}`), LO.forEach(((OO, EO) => {
+                                    yO.push(`  - [Part ${EO+1}${OO.label?`: ${OO.label}`:""}](${this.url(OO.path)})`)
                                   }))
                                 }
                               }
-                              return QY.push("", "## Optional", "", `- [Every page in one file](${this.url(il.i)}): About ${Il(YY.length)} tokens, for a model with a large context window.`, ""), QY.join("\n")
+                              return yO.push("", "## Optional", "", `- [Every page in one file](${this.url(lk.c)}): About ${Xk(OO.length)} tokens, for a model with a large context window.`, ""), yO.join("\n")
                             }
                             llmsFullTxt() {
-                              return WY.flatMap((YY => YY.pageIds.map((YY => this.getPage(YY).markdown)))).join("\n---\n\n")
+                              return uO.flatMap((OO => OO.pageIds.map((OO => this.getPage(OO).markdown)))).join("\n---\n\n")
                             }
                             files() {
-                              const YY = this.llmsFullTxt(),
-                                QY = this.llmsTxt(YY),
-                                bY = new Map([
-                                  [il.t, QY],
-                                  [il.m, QY],
-                                  [il.i, YY]
+                              const OO = this.llmsFullTxt(),
+                                yO = this.llmsTxt(OO),
+                                EO = new Map([
+                                  [lk.h, yO],
+                                  [lk.f, yO],
+                                  [lk.c, OO]
                                 ]);
-                              for (const lY of this.pages) {
-                                bY.set(lY.path, lY.markdown);
-                                for (const YY of lY.parts) bY.set(YY.path, YY.markdown)
+                              for (const kO of this.pages) {
+                                EO.set(kO.path, kO.markdown);
+                                for (const OO of kO.parts) EO.set(OO.path, OO.markdown)
                               }
-                              return bY
+                              return EO
                             }
                           }
 
-                          function Il(YY) {
-                            return `${Math.max(1,Math.round(YY/4e3))}K`
+                          function Xk(OO) {
+                            return `${Math.max(1,Math.round(OO/4e3))}K`
                           }
-                          let sl = null;
+                          let ak = null;
 
-                          function nl() {
-                            return sl ??= new Nl(OY, ul.b), sl
+                          function Ck() {
+                            return ak ??= new Yk(TO, Tk.c), ak
                           }
-                          var Ml = bY(7490);
-                          const al = [Ml.e, Ml.l];
+                          var Pk = EO(7300);
+                          const rk = [Pk.d, Pk.m];
 
-                          function Xl(YY) {
-                            return nl().getPage(YY.id).parts.length > 0 ? `Read ${il.q}, then the parts of the Bloxd Code API's ${YY.title} page it lists, so I can ask questions about it.` : `Read ${ul.b}${(0,il.x)(YY.slug)} so I can ask questions about it. ${Ml.j}`
+                          function Wk(OO) {
+                            return Ck().getPage(OO.id).parts.length > 0 ? `Read ${lk.g}, then the parts of the Bloxd Code API's ${OO.title} page it lists, so I can ask questions about it.` : `Read ${Tk.c}${(0,lk.o)(OO.slug)} so I can ask questions about it. ${Pk.k}`
                           }
 
-                          function Tl(YY) {
+                          function Ak(OO) {
                             let {
-                              page: QY
-                            } = YY;
-                            const [bY, lY] = eY();
-                            return (0, oY.jsxs)("div", {
+                              page: yO
+                            } = OO;
+                            const [EO, kO] = UO();
+                            return (0, gO.jsxs)("div", {
                               className: "DocsPageAgentActions",
-                              children: [(0, oY.jsxs)("button", {
+                              children: [(0, gO.jsxs)("button", {
                                 type: "button",
                                 className: "DocsPageAgentAction",
                                 onClick: () => {
-                                  lY(nl().getPage(QY.id).markdown)
+                                  kO(Ck().getPage(yO.id).markdown)
                                 },
-                                children: [(0, oY.jsx)(xY, {
-                                  name: !1 === (null === bY || void 0 === bY ? void 0 : bY.failed) ? "check" : "copy"
-                                }), (0, oY.jsx)("span", {
-                                  children: bY ? bY.failed ? "Copy failed" : "Copied" : "Copy page"
+                                children: [(0, gO.jsx)(bO, {
+                                  name: !1 === (null === EO || void 0 === EO ? void 0 : EO.failed) ? "check" : "copy"
+                                }), (0, gO.jsx)("span", {
+                                  children: EO ? EO.failed ? "Copy failed" : "Copied" : "Copy page"
                                 })]
-                              }), al.map((YY => (0, oY.jsxs)("a", {
+                              }), rk.map((OO => (0, gO.jsxs)("a", {
                                 className: "DocsPageAgentAction",
-                                href: (0, Ml.d)(YY, Xl(QY)),
+                                href: (0, Pk.c)(OO, Wk(yO)),
                                 target: "_blank",
                                 rel: "noreferrer",
-                                children: [(0, oY.jsx)(xY, {
+                                children: [(0, gO.jsx)(bO, {
                                   name: "external-link"
-                                }), (0, oY.jsxs)("span", {
-                                  children: ["Open in ", YY.name]
+                                }), (0, gO.jsxs)("span", {
+                                  children: ["Open in ", OO.name]
                                 })]
-                              }, YY.name)))]
+                              }, OO.name)))]
                             })
                           }
-                          var Rl = bY(7498);
+                          var ek = EO(7302);
 
-                          function Sl(YY) {
+                          function Sk(OO) {
                             let {
-                              label: QY,
-                              min: bY,
-                              max: lY,
-                              step: HY,
-                              low: vY,
-                              high: qY,
-                              onChange: BY
-                            } = YY;
-                            return (0, oY.jsxs)("div", {
+                              label: yO,
+                              min: EO,
+                              max: kO,
+                              step: LO,
+                              low: zO,
+                              high: nO,
+                              onChange: dO
+                            } = OO;
+                            return (0, gO.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, oY.jsxs)("div", {
+                              children: [(0, gO.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, oY.jsx)("span", {
-                                  children: QY
-                                }), (0, oY.jsx)("span", {
+                                children: [(0, gO.jsx)("span", {
+                                  children: yO
+                                }), (0, gO.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: vY === qY ? vY : `${vY}\u2013${qY}`
+                                  children: zO === nO ? zO : `${zO}\u2013${nO}`
                                 })]
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsParticleRange",
-                                children: [(0, oY.jsx)("input", {
+                                children: [(0, gO.jsx)("input", {
                                   type: "range",
-                                  min: bY,
-                                  max: lY,
-                                  step: HY,
-                                  value: Math.min(lY, vY),
-                                  "aria-label": `Minimum ${QY.toLowerCase()}`,
-                                  onChange: YY => {
-                                    const QY = Number(YY.target.value);
-                                    BY(QY, Math.max(QY, qY))
+                                  min: EO,
+                                  max: kO,
+                                  step: LO,
+                                  value: Math.min(kO, zO),
+                                  "aria-label": `Minimum ${yO.toLowerCase()}`,
+                                  onChange: OO => {
+                                    const yO = Number(OO.target.value);
+                                    dO(yO, Math.max(yO, nO))
                                   }
-                                }), (0, oY.jsx)("input", {
+                                }), (0, gO.jsx)("input", {
                                   type: "range",
-                                  min: bY,
-                                  max: lY,
-                                  step: HY,
-                                  value: Math.min(lY, qY),
-                                  "aria-label": `Maximum ${QY.toLowerCase()}`,
-                                  onChange: YY => {
-                                    const QY = Number(YY.target.value);
-                                    BY(Math.min(QY, vY), QY)
+                                  min: EO,
+                                  max: kO,
+                                  step: LO,
+                                  value: Math.min(kO, nO),
+                                  "aria-label": `Maximum ${yO.toLowerCase()}`,
+                                  onChange: OO => {
+                                    const yO = Number(OO.target.value);
+                                    dO(Math.min(yO, zO), yO)
                                   }
                                 })]
                               })]
                             })
                           }
 
-                          function Jl(YY) {
+                          function Mk(OO) {
                             let {
-                              label: QY,
-                              min: bY,
-                              max: lY,
-                              step: HY,
-                              value: vY,
-                              onChange: qY,
-                              format: BY = String
-                            } = YY;
-                            return (0, oY.jsxs)("div", {
+                              label: yO,
+                              min: EO,
+                              max: kO,
+                              step: LO,
+                              value: zO,
+                              onChange: nO,
+                              format: dO = String
+                            } = OO;
+                            return (0, gO.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, oY.jsxs)("div", {
+                              children: [(0, gO.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, oY.jsx)("span", {
-                                  children: QY
-                                }), (0, oY.jsx)("span", {
+                                children: [(0, gO.jsx)("span", {
+                                  children: yO
+                                }), (0, gO.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: BY(vY)
+                                  children: dO(zO)
                                 })]
-                              }), (0, oY.jsx)("input", {
+                              }), (0, gO.jsx)("input", {
                                 type: "range",
-                                min: bY,
-                                max: lY,
-                                step: HY,
-                                value: Math.min(lY, Math.max(bY, vY)),
-                                "aria-label": QY,
-                                onChange: YY => {
-                                  qY(Number(YY.target.value))
+                                min: EO,
+                                max: kO,
+                                step: LO,
+                                value: Math.min(kO, Math.max(EO, zO)),
+                                "aria-label": yO,
+                                onChange: OO => {
+                                  nO(Number(OO.target.value))
                                 }
                               })]
                             })
                           }
 
-                          function kl(YY) {
+                          function OL(OO) {
                             let {
-                              opts: QY,
-                              onChange: bY
-                            } = YY;
-                            const lY = QY.colorGradients;
-                            if (!sb(lY)) return (0, oY.jsxs)("div", {
+                              opts: yO,
+                              onChange: EO
+                            } = OO;
+                            const kO = yO.colorGradients;
+                            if (!XE(kO)) return (0, gO.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, oY.jsx)("div", {
+                              children: [(0, gO.jsx)("div", {
                                 className: "DocsControlLabel",
-                                children: (0, oY.jsx)("span", {
+                                children: (0, gO.jsx)("span", {
                                   children: "Colours, one per particle"
                                 })
-                              }), (0, oY.jsx)("div", {
+                              }), (0, gO.jsx)("div", {
                                 className: "DocsParticleSwatches",
-                                children: lY.map(((YY, QY) => (0, oY.jsx)("input", {
+                                children: kO.map(((OO, yO) => (0, gO.jsx)("input", {
                                   type: "color",
-                                  value: (0, Rl.g)(YY.color),
-                                  "aria-label": `Colour ${QY+1}`,
-                                  onChange: YY => {
-                                    const HY = [...lY];
-                                    HY[QY] = {
-                                      color: (0, Rl.c)(YY.target.value)
-                                    }, bY(HY)
+                                  value: (0, ek.f)(OO.color),
+                                  "aria-label": `Colour ${yO+1}`,
+                                  onChange: OO => {
+                                    const LO = [...kO];
+                                    LO[yO] = {
+                                      color: (0, ek.b)(OO.target.value)
+                                    }, EO(LO)
                                   }
-                                }, QY)))
+                                }, yO)))
                               })]
                             });
-                            const HY = (YY, QY) => {
-                              const HY = [...lY];
-                              HY[YY] = QY, bY(HY)
+                            const LO = (OO, yO) => {
+                              const LO = [...kO];
+                              LO[OO] = yO, EO(LO)
                             };
-                            return (0, oY.jsxs)("div", {
+                            return (0, gO.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, oY.jsxs)("div", {
+                              children: [(0, gO.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, oY.jsx)("span", {
+                                children: [(0, gO.jsx)("span", {
                                   children: "Colour over lifetime"
-                                }), (0, oY.jsx)("span", {
+                                }), (0, gO.jsx)("span", {
                                   className: "DocsControlValue",
                                   children: "min \xb7 max"
                                 })]
-                              }), lY.map(((YY, QY) => {
-                                var bY;
-                                const lY = null !== (bY = YY.maxColor) && void 0 !== bY ? bY : YY.minColor;
-                                return (0, oY.jsxs)("div", {
+                              }), kO.map(((OO, yO) => {
+                                var EO;
+                                const kO = null !== (EO = OO.maxColor) && void 0 !== EO ? EO : OO.minColor;
+                                return (0, gO.jsxs)("div", {
                                   className: "DocsParticleStop",
-                                  children: [(0, oY.jsxs)("span", {
+                                  children: [(0, gO.jsxs)("span", {
                                     className: "DocsParticleStopTime",
-                                    children: [Math.round(100 * YY.timeFraction), "%"]
-                                  }), (0, oY.jsx)("span", {
+                                    children: [Math.round(100 * OO.timeFraction), "%"]
+                                  }), (0, gO.jsx)("span", {
                                     className: "DocsParticleStopBar",
                                     style: {
-                                      background: `linear-gradient(90deg, ${(0,Rl.g)(YY.minColor)}, ${(0,Rl.g)(lY)})`
+                                      background: `linear-gradient(90deg, ${(0,ek.f)(OO.minColor)}, ${(0,ek.f)(kO)})`
                                     }
-                                  }), (0, oY.jsx)("input", {
+                                  }), (0, gO.jsx)("input", {
                                     type: "color",
-                                    value: (0, Rl.g)(YY.minColor),
-                                    "aria-label": `Minimum colour at ${Math.round(100*YY.timeFraction)}%`,
-                                    onChange: bY => {
-                                      HY(QY, {
-                                        ...YY,
-                                        minColor: [...(0, Rl.c)(bY.target.value), YY.minColor[3]]
+                                    value: (0, ek.f)(OO.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*OO.timeFraction)}%`,
+                                    onChange: EO => {
+                                      LO(yO, {
+                                        ...OO,
+                                        minColor: [...(0, ek.b)(EO.target.value), OO.minColor[3]]
                                       })
                                     }
-                                  }), (0, oY.jsx)("input", {
+                                  }), (0, gO.jsx)("input", {
                                     type: "color",
-                                    value: (0, Rl.g)(lY),
-                                    "aria-label": `Maximum colour at ${Math.round(100*YY.timeFraction)}%`,
-                                    onChange: bY => {
-                                      HY(QY, {
-                                        ...YY,
-                                        maxColor: [...(0, Rl.c)(bY.target.value), lY[3]]
+                                    value: (0, ek.f)(kO),
+                                    "aria-label": `Maximum colour at ${Math.round(100*OO.timeFraction)}%`,
+                                    onChange: EO => {
+                                      LO(yO, {
+                                        ...OO,
+                                        maxColor: [...(0, ek.b)(EO.target.value), kO[3]]
                                       })
                                     }
                                   })]
-                                }, QY)
+                                }, yO)
                               }))]
                             })
                           }
-                          const YH = [-.5, -.5, -.5],
-                            QH = [.5, .5, .5],
-                            bH = [0, 1, 2, 3, 4, 5, 6, 7].map((YY => [1 & YY ? QH[0] : YH[0], 2 & YY ? QH[1] : YH[1], 4 & YY ? QH[2] : YH[2]]));class lH {
+                          const yL = [-.5, -.5, -.5],
+                            EL = [.5, .5, .5],
+                            kL = [0, 1, 2, 3, 4, 5, 6, 7].map((OO => [1 & OO ? EL[0] : yL[0], 2 & OO ? EL[1] : yL[1], 4 & OO ? EL[2] : yL[2]]));class LL {
                             constructor() {
                               this.tints = new WeakMap
                             }
-                            get(YY, QY, bY, lY) {
-                              const HY = Math.round(31 * QY),
-                                vY = Math.round(31 * bY),
-                                qY = Math.round(31 * lY),
-                                BY = `${HY}|${vY}|${qY}`;
-                              let VY = this.tints.get(YY);
-                              (!VY || VY.size > 2e3) && (VY = new Map, this.tints.set(YY, VY));
-                              let yY = VY.get(BY);
-                              if (yY) return yY;
-                              yY = document.createElement("canvas"), yY.width = YY.naturalWidth || 16, yY.height = YY.naturalHeight || 16;
-                              const pY = yY.getContext("2d");
-                              return pY ? (pY.imageSmoothingEnabled = !1, pY.drawImage(YY, 0, 0, yY.width, yY.height), pY.globalCompositeOperation = "multiply", pY.fillStyle = `rgb(${HY/31*255}, ${vY/31*255}, ${qY/31*255})`, pY.fillRect(0, 0, yY.width, yY.height), pY.globalCompositeOperation = "destination-in", pY.drawImage(YY, 0, 0, yY.width, yY.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), VY.set(BY, yY), yY
+                            get(OO, yO, EO, kO) {
+                              const LO = Math.round(31 * yO),
+                                zO = Math.round(31 * EO),
+                                nO = Math.round(31 * kO),
+                                dO = `${LO}|${zO}|${nO}`;
+                              let BO = this.tints.get(OO);
+                              (!BO || BO.size > 2e3) && (BO = new Map, this.tints.set(OO, BO));
+                              let HO = BO.get(dO);
+                              if (HO) return HO;
+                              HO = document.createElement("canvas"), HO.width = OO.naturalWidth || 16, HO.height = OO.naturalHeight || 16;
+                              const QO = HO.getContext("2d");
+                              return QO ? (QO.imageSmoothingEnabled = !1, QO.drawImage(OO, 0, 0, HO.width, HO.height), QO.globalCompositeOperation = "multiply", QO.fillStyle = `rgb(${LO/31*255}, ${zO/31*255}, ${nO/31*255})`, QO.fillRect(0, 0, HO.width, HO.height), QO.globalCompositeOperation = "destination-in", QO.drawImage(OO, 0, 0, HO.width, HO.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), BO.set(dO, HO), HO
                             }
                           }
 
-                          function HH(YY) {
+                          function zL(OO) {
                             let {
-                              opts: QY,
-                              textureUrl: bY,
-                              burst: HY,
-                              paused: vY
-                            } = YY;
-                            const qY = (0, lY.useRef)(null),
-                              BY = (0, lY.useRef)(QY);
-                            BY.current = QY;
-                            const VY = (0, lY.useRef)(vY);
-                            VY.current = vY;
-                            const yY = (0, lY.useRef)(null),
-                              pY = (0, lY.useRef)(null),
-                              ZY = (0, lY.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(YY) {
-                                let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-                                const bY = [-.5, -.5, -.5],
-                                  lY = [.5, .5, .5];
-                                let HY = .5;
-                                for (let vY = 0; vY < 40; vY++) {
-                                  const vY = Mb(YY, bY, lY, QY),
-                                    qY = Math.max(vY.life / 30, .001);
-                                  for (; Tb(vY, YY.gravity, qY);) HY = Math.max(HY, Math.hypot(vY.pos[0], vY.pos[1], vY.pos[2]) + vY.size / 2)
+                              opts: yO,
+                              textureUrl: EO,
+                              burst: LO,
+                              paused: zO
+                            } = OO;
+                            const nO = (0, kO.useRef)(null),
+                              dO = (0, kO.useRef)(yO);
+                            dO.current = yO;
+                            const BO = (0, kO.useRef)(zO);
+                            BO.current = zO;
+                            const HO = (0, kO.useRef)(null),
+                              QO = (0, kO.useRef)(null),
+                              hO = (0, kO.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(OO) {
+                                let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const EO = [-.5, -.5, -.5],
+                                  kO = [.5, .5, .5];
+                                let LO = .5;
+                                for (let zO = 0; zO < 40; zO++) {
+                                  const zO = CE(OO, EO, kO, yO),
+                                    nO = Math.max(zO.life / 30, .001);
+                                  for (; WE(zO, OO.gravity, nO);) LO = Math.max(LO, Math.hypot(zO.pos[0], zO.pos[1], zO.pos[2]) + zO.size / 2)
                                 }
-                                return HY
-                              }(QY)))), [QY]),
-                              fY = (0, lY.useRef)(ZY);
-                            return fY.current = ZY, (0, lY.useEffect)((() => {
-                              if (yY.current = null, !bY) return;
-                              const YY = new Image;
-                              let QY = !1;
-                              return YY.onload = () => {
-                                QY || (yY.current = YY)
-                              }, YY.onerror = () => {
-                                console.warn(`Particle preview: could not load the texture ${bY}`)
-                              }, YY.src = bY, () => {
-                                QY = !0
+                                return LO
+                              }(yO)))), [yO]),
+                              VO = (0, kO.useRef)(hO);
+                            return VO.current = hO, (0, kO.useEffect)((() => {
+                              if (HO.current = null, !EO) return;
+                              const OO = new Image;
+                              let yO = !1;
+                              return OO.onload = () => {
+                                yO || (HO.current = OO)
+                              }, OO.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${EO}`)
+                              }, OO.src = EO, () => {
+                                yO = !0
                               }
-                            }), [bY]), (0, lY.useEffect)((() => {
-                              var YY;
-                              null === (YY = pY.current) || void 0 === YY || YY.call(pY)
-                            }), [QY, HY]), (0, lY.useEffect)((() => {
-                              const YY = qY.current,
-                                QY = null === YY || void 0 === YY ? void 0 : YY.getContext("2d");
-                              if (!YY || !QY) return void console.warn("Particle preview: no 2D canvas context to draw on");
-                              const bY = new lH;
-                              let lY = [],
-                                HY = 0,
-                                vY = -.7,
-                                ZY = fY.current,
-                                CY = performance.now(),
-                                oY = 0,
-                                FY = !0,
-                                xY = null;
-                              const KY = () => {
-                                const YY = BY.current,
-                                  QY = Math.min(400, Math.max(0, Math.ceil(YY.manualEmitCount)));
-                                lY = [];
-                                for (let bY = 0; bY < QY; bY++) lY.push(Mb(YY, YH, QH, Math.random));
-                                HY = 0
+                            }), [EO]), (0, kO.useEffect)((() => {
+                              var OO;
+                              null === (OO = QO.current) || void 0 === OO || OO.call(QO)
+                            }), [yO, LO]), (0, kO.useEffect)((() => {
+                              const OO = nO.current,
+                                yO = null === OO || void 0 === OO ? void 0 : OO.getContext("2d");
+                              if (!OO || !yO) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const EO = new LL;
+                              let kO = [],
+                                LO = 0,
+                                zO = -.7,
+                                hO = VO.current,
+                                tO = performance.now(),
+                                gO = 0,
+                                wO = !0,
+                                bO = null;
+                              const DO = () => {
+                                const OO = dO.current,
+                                  yO = Math.min(400, Math.max(0, Math.ceil(OO.manualEmitCount)));
+                                kO = [];
+                                for (let EO = 0; EO < yO; EO++) kO.push(CE(OO, yL, EL, Math.random));
+                                LO = 0
                               };
-                              pY.current = KY, KY();
-                              const eY = qY => {
-                                oY = requestAnimationFrame(eY);
-                                const pY = Math.min(.05, (qY - CY) / 1e3);
-                                if (CY = qY, !FY) return;
-                                const DY = window.devicePixelRatio || 1,
-                                  GY = Math.round(YY.clientWidth * DY),
-                                  AY = Math.round(YY.clientHeight * DY);
-                                if (0 === GY || 0 === AY) return;
-                                YY.width === GY && YY.height === AY || (YY.width = GY, YY.height = AY);
-                                const LY = BY.current;
-                                null === xY && (vY += .18 * pY), ZY += (fY.current - ZY) * Math.min(1, 4 * pY);
-                                const mY = .6 * pY;
-                                lY = lY.filter((YY => Tb(YY, LY.gravity, mY))), 0 !== lY.length || VY.current || (HY += pY, HY > .6 && KY());
-                                const PY = function(YY, QY, bY, lY) {
-                                  const HY = 3.2 * lY,
-                                    vY = .44 * Math.min(YY, QY) * HY / lY,
-                                    qY = Math.cos(bY),
-                                    BY = Math.sin(bY),
-                                    VY = Math.cos(.42),
-                                    yY = Math.sin(.42);
-                                  return (bY, lY, pY) => {
-                                    const ZY = bY * BY + pY * qY,
-                                      fY = HY - (lY * yY + ZY * VY);
-                                    if (fY < .05) return null;
-                                    const CY = vY / fY;
+                              QO.current = DO, DO();
+                              const UO = nO => {
+                                gO = requestAnimationFrame(UO);
+                                const QO = Math.min(.05, (nO - tO) / 1e3);
+                                if (tO = nO, !wO) return;
+                                const RO = window.devicePixelRatio || 1,
+                                  KO = Math.round(OO.clientWidth * RO),
+                                  cO = Math.round(OO.clientHeight * RO);
+                                if (0 === KO || 0 === cO) return;
+                                OO.width === KO && OO.height === cO || (OO.width = KO, OO.height = cO);
+                                const FO = dO.current;
+                                null === bO && (zO += .18 * QO), hO += (VO.current - hO) * Math.min(1, 4 * QO);
+                                const fO = .6 * QO;
+                                kO = kO.filter((OO => WE(OO, FO.gravity, fO))), 0 !== kO.length || BO.current || (LO += QO, LO > .6 && DO());
+                                const GO = function(OO, yO, EO, kO) {
+                                  const LO = 3.2 * kO,
+                                    zO = .44 * Math.min(OO, yO) * LO / kO,
+                                    nO = Math.cos(EO),
+                                    dO = Math.sin(EO),
+                                    BO = Math.cos(.42),
+                                    HO = Math.sin(.42);
+                                  return (EO, kO, QO) => {
+                                    const hO = EO * dO + QO * nO,
+                                      VO = LO - (kO * HO + hO * BO);
+                                    if (VO < .05) return null;
+                                    const tO = zO / VO;
                                     return {
-                                      x: YY / 2 + (bY * qY - pY * BY) * CY,
-                                      y: QY / 2 - (lY * VY - ZY * yY) * CY,
-                                      scale: CY,
-                                      depth: fY
+                                      x: OO / 2 + (EO * nO - QO * dO) * tO,
+                                      y: yO / 2 - (kO * BO - hO * HO) * tO,
+                                      scale: tO,
+                                      depth: VO
                                     }
                                   }
-                                }(GY, AY, vY, ZY);
-                                ! function(YY, QY, bY, lY, HY) {
-                                  const vY = YY.createLinearGradient(0, 0, 0, bY);
-                                  vY.addColorStop(0, "#23262d"), vY.addColorStop(1, "#16181c"), YY.globalCompositeOperation = "source-over", YY.globalAlpha = 1, YY.fillStyle = vY, YY.fillRect(0, 0, QY, bY);
-                                  const qY = (QY, bY) => {
-                                      const HY = lY(QY[0], QY[1], QY[2]),
-                                        vY = lY(bY[0], bY[1], bY[2]);
-                                      HY && vY && (YY.beginPath(), YY.moveTo(HY.x, HY.y), YY.lineTo(vY.x, vY.y), YY.stroke())
+                                }(KO, cO, zO, hO);
+                                ! function(OO, yO, EO, kO, LO) {
+                                  const zO = OO.createLinearGradient(0, 0, 0, EO);
+                                  zO.addColorStop(0, "#23262d"), zO.addColorStop(1, "#16181c"), OO.globalCompositeOperation = "source-over", OO.globalAlpha = 1, OO.fillStyle = zO, OO.fillRect(0, 0, yO, EO);
+                                  const nO = (yO, EO) => {
+                                      const LO = kO(yO[0], yO[1], yO[2]),
+                                        zO = kO(EO[0], EO[1], EO[2]);
+                                      LO && zO && (OO.beginPath(), OO.moveTo(LO.x, LO.y), OO.lineTo(zO.x, zO.y), OO.stroke())
                                     },
-                                    BY = Math.ceil(HY) + 1,
-                                    VY = YH[1];
-                                  YY.lineWidth = 1, YY.strokeStyle = "rgba(255, 255, 255, 0.07)";
-                                  for (let yY = -BY; yY <= BY; yY++) qY([yY + .5, VY, .5 - BY], [yY + .5, VY, BY + .5]), qY([.5 - BY, VY, yY + .5], [BY + .5, VY, yY + .5]);
-                                  YY.strokeStyle = "rgba(255, 255, 255, 0.28)", YY.setLineDash([4, 4]);
-                                  for (const yY of bH)
-                                    for (const YY of bH) {
-                                      const QY = [0, 1, 2].filter((QY => yY[QY] !== YY[QY]));
-                                      1 === QY.length && yY[QY[0]] < YY[QY[0]] && qY(yY, YY)
+                                    dO = Math.ceil(LO) + 1,
+                                    BO = yL[1];
+                                  OO.lineWidth = 1, OO.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let HO = -dO; HO <= dO; HO++) nO([HO + .5, BO, .5 - dO], [HO + .5, BO, dO + .5]), nO([.5 - dO, BO, HO + .5], [dO + .5, BO, HO + .5]);
+                                  OO.strokeStyle = "rgba(255, 255, 255, 0.28)", OO.setLineDash([4, 4]);
+                                  for (const HO of kL)
+                                    for (const OO of kL) {
+                                      const yO = [0, 1, 2].filter((yO => HO[yO] !== OO[yO]));
+                                      1 === yO.length && HO[yO[0]] < OO[yO[0]] && nO(HO, OO)
                                     }
-                                  YY.setLineDash([])
-                                }(QY, GY, AY, PY, ZY);
-                                const rY = yY.current,
-                                  jY = lY.map((YY => ({
-                                    particle: YY,
-                                    at: PY(YY.pos[0], YY.pos[1], YY.pos[2])
-                                  }))).filter((YY => null !== YY.at)).sort(((YY, QY) => QY.at.depth - YY.at.depth));
-                                QY.imageSmoothingEnabled = !1;
-                                for (const YY of function(YY) {
-                                    switch (YY) {
-                                      case tb.g.OneOne:
+                                  OO.setLineDash([])
+                                }(yO, KO, cO, GO, hO);
+                                const ZO = HO.current,
+                                  vO = kO.map((OO => ({
+                                    particle: OO,
+                                    at: GO(OO.pos[0], OO.pos[1], OO.pos[2])
+                                  }))).filter((OO => null !== OO.at)).sort(((OO, yO) => yO.at.depth - OO.at.depth));
+                                yO.imageSmoothingEnabled = !1;
+                                for (const OO of function(OO) {
+                                    switch (OO) {
+                                      case qE.f.OneOne:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !1
                                         }];
-                                      case tb.g.Add:
+                                      case qE.f.Add:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !0
                                         }];
-                                      case tb.g.Multiply:
+                                      case qE.f.Multiply:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
                                         }];
-                                      case tb.g.MultiplyAdd:
+                                      case qE.f.MultiplyAdd:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
@@ -2872,665 +2872,665 @@ export const modules = {
                                           usesAlpha: !0
                                         }]
                                     }
-                                  }(LY.blendMode)) {
-                                  QY.globalCompositeOperation = YY.operation;
+                                  }(FO.blendMode)) {
+                                  yO.globalCompositeOperation = OO.operation;
                                   for (const {
-                                      particle: lY,
-                                      at: HY
+                                      particle: kO,
+                                      at: LO
                                     }
-                                    of jY) {
-                                    const [vY, qY, BY, VY] = Xb(lY), yY = Math.max(1, lY.size * HY.scale);
-                                    QY.globalAlpha = YY.usesAlpha ? Math.min(1, Math.max(0, VY)) : 1, rY ? QY.drawImage(bY.get(rY, vY, qY, BY), HY.x - yY / 2, HY.y - yY / 2, yY, yY) : (QY.fillStyle = `rgb(${255*vY}, ${255*qY}, ${255*BY})`, QY.fillRect(HY.x - yY / 2, HY.y - yY / 2, yY, yY))
+                                    of vO) {
+                                    const [zO, nO, dO, BO] = rE(kO), HO = Math.max(1, kO.size * LO.scale);
+                                    yO.globalAlpha = OO.usesAlpha ? Math.min(1, Math.max(0, BO)) : 1, ZO ? yO.drawImage(EO.get(ZO, zO, nO, dO), LO.x - HO / 2, LO.y - HO / 2, HO, HO) : (yO.fillStyle = `rgb(${255*zO}, ${255*nO}, ${255*dO})`, yO.fillRect(LO.x - HO / 2, LO.y - HO / 2, HO, HO))
                                   }
                                 }
-                                QY.globalCompositeOperation = "source-over", QY.globalAlpha = 1
+                                yO.globalCompositeOperation = "source-over", yO.globalAlpha = 1
                               };
-                              oY = requestAnimationFrame(eY);
-                              const DY = new IntersectionObserver((YY => {
-                                let [QY] = YY;
-                                FY = QY.isIntersecting
+                              gO = requestAnimationFrame(UO);
+                              const RO = new IntersectionObserver((OO => {
+                                let [yO] = OO;
+                                wO = yO.isIntersecting
                               }));
-                              DY.observe(YY);
-                              const GY = QY => {
-                                  xY = QY.clientX, YY.setPointerCapture(QY.pointerId)
+                              RO.observe(OO);
+                              const KO = yO => {
+                                  bO = yO.clientX, OO.setPointerCapture(yO.pointerId)
                                 },
-                                AY = YY => {
-                                  null !== xY && (vY += .01 * (YY.clientX - xY), xY = YY.clientX)
+                                cO = OO => {
+                                  null !== bO && (zO += .01 * (OO.clientX - bO), bO = OO.clientX)
                                 },
-                                LY = () => {
-                                  xY = null
+                                FO = () => {
+                                  bO = null
                                 };
-                              return YY.addEventListener("pointerdown", GY), YY.addEventListener("pointermove", AY), YY.addEventListener("pointerup", LY), YY.addEventListener("pointercancel", LY), () => {
-                                cancelAnimationFrame(oY), DY.disconnect(), pY.current = null, YY.removeEventListener("pointerdown", GY), YY.removeEventListener("pointermove", AY), YY.removeEventListener("pointerup", LY), YY.removeEventListener("pointercancel", LY)
+                              return OO.addEventListener("pointerdown", KO), OO.addEventListener("pointermove", cO), OO.addEventListener("pointerup", FO), OO.addEventListener("pointercancel", FO), () => {
+                                cancelAnimationFrame(gO), RO.disconnect(), QO.current = null, OO.removeEventListener("pointerdown", KO), OO.removeEventListener("pointermove", cO), OO.removeEventListener("pointerup", FO), OO.removeEventListener("pointercancel", FO)
                               }
-                            }), []), (0, oY.jsx)("canvas", {
-                              ref: qY,
+                            }), []), (0, gO.jsx)("canvas", {
+                              ref: nO,
                               className: "DocsParticleCanvas",
                               role: "img",
-                              "aria-label": `Preview of a ${QY.texture} particle effect. Drag to turn the view.`
+                              "aria-label": `Preview of a ${yO.texture} particle effect. Drag to turn the view.`
                             })
                           }
-                          const vH = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
-                            qH = [{
-                              mode: tb.g.OneOne,
+                          const nL = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            dL = [{
+                              mode: qE.f.OneOne,
                               label: "0 \xb7 OneOne (glow)"
                             }, {
-                              mode: tb.g.Standard,
+                              mode: qE.f.Standard,
                               label: "1 \xb7 Standard"
                             }, {
-                              mode: tb.g.Add,
+                              mode: qE.f.Add,
                               label: "2 \xb7 Add"
                             }, {
-                              mode: tb.g.Multiply,
+                              mode: qE.f.Multiply,
                               label: "3 \xb7 Multiply"
                             }, {
-                              mode: tb.g.MultiplyAdd,
+                              mode: qE.f.MultiplyAdd,
                               label: "4 \xb7 MultiplyAdd"
                             }],
-                            BH = (0, lY.forwardRef)((function(YY, QY) {
-                              var bY, HY;
+                            BL = (0, kO.forwardRef)((function(OO, yO) {
+                              var EO, LO;
                               let {
-                                textures: qY
-                              } = YY;
-                              const BY = Dl(),
-                                VY = (0, lY.useRef)(null),
-                                [yY, pY] = (0, lY.useState)(Ub),
-                                [ZY, fY] = (0, lY.useState)("example"),
-                                [CY, FY] = (0, lY.useState)(0),
-                                [KY, eY] = (0, lY.useState)(!1),
-                                GY = YY => {
-                                  const QY = "example" === YY ? Ub : Eb(YY);
-                                  QY && (pY(QY), fY(YY))
+                                textures: nO
+                              } = OO;
+                              const dO = Rk(),
+                                BO = (0, kO.useRef)(null),
+                                [HO, QO] = (0, kO.useState)(NE),
+                                [hO, VO] = (0, kO.useState)("example"),
+                                [tO, wO] = (0, kO.useState)(0),
+                                [DO, UO] = (0, kO.useState)(!1),
+                                KO = OO => {
+                                  const yO = "example" === OO ? NE : xE(OO);
+                                  yO && (QO(yO), VO(OO))
                                 };
-                              (0, lY.useImperativeHandle)(QY, (() => ({
-                                preview: YY => {
-                                  var QY;
-                                  GY(YY), null === (QY = VY.current) || void 0 === QY || QY.scrollIntoView({
+                              (0, kO.useImperativeHandle)(yO, (() => ({
+                                preview: OO => {
+                                  var yO;
+                                  KO(OO), null === (yO = BO.current) || void 0 === yO || yO.scrollIntoView({
                                     behavior: "smooth",
                                     block: "start"
                                   })
                                 }
                               })));
-                              const AY = YY => {
-                                  pY({
-                                    ...yY,
-                                    ...YY
-                                  }), fY(null)
+                              const cO = OO => {
+                                  QO({
+                                    ...HO,
+                                    ...OO
+                                  }), VO(null)
                                 },
-                                LY = function(YY, QY) {
-                                  if (null !== QY) return `${kb}    presetId: "${QY}",\n${Yl}\n})`;
-                                  const bY = YY.velocityGradients.map((YY => `        {\n            timeFraction: ${Rb(YY.timeFraction)},\n            factor: ${Rb(YY.factor)},\n            factor2: ${Rb(YY.factor2)},\n        },`)),
-                                    lY = [`    dir1: ${Sb(YY.dir1)},`, `    dir2: ${Sb(YY.dir2)},`, Yl, `    texture: "${YY.texture}",`, `    minLifeTime: ${Rb(YY.minLifeTime)},`, `    maxLifeTime: ${Rb(YY.maxLifeTime)},`, `    minEmitPower: ${Rb(YY.minEmitPower)},`, `    maxEmitPower: ${Rb(YY.maxEmitPower)},`, `    minSize: ${Rb(YY.minSize)},`, `    maxSize: ${Rb(YY.maxSize)},`, `    manualEmitCount: ${Rb(YY.manualEmitCount)},`, `    gravity: ${Sb(YY.gravity)},`, `    colorGradients: ${Jb(YY.colorGradients,"    ")},`, `    velocityGradients: ${bY.length>0?`[\n${bY.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${Rb(YY.blendMode)},`];
-                                  return void 0 !== YY.hideDist && lY.push(`    hideDist: ${Rb(YY.hideDist)},`), `${kb}${lY.join("\n")}\n})`
-                                }(yY, null === ZY || "example" === ZY ? null : ZY),
-                                PY = qY.includes(yY.texture) ? qY : [...qY, yY.texture];
-                              return (0, oY.jsxs)("section", {
-                                ref: VY,
+                                FO = function(OO, yO) {
+                                  if (null !== yO) return `${ME}    presetId: "${yO}",\n${Ok}\n})`;
+                                  const EO = OO.velocityGradients.map((OO => `        {\n            timeFraction: ${AE(OO.timeFraction)},\n            factor: ${AE(OO.factor)},\n            factor2: ${AE(OO.factor2)},\n        },`)),
+                                    kO = [`    dir1: ${eE(OO.dir1)},`, `    dir2: ${eE(OO.dir2)},`, Ok, `    texture: "${OO.texture}",`, `    minLifeTime: ${AE(OO.minLifeTime)},`, `    maxLifeTime: ${AE(OO.maxLifeTime)},`, `    minEmitPower: ${AE(OO.minEmitPower)},`, `    maxEmitPower: ${AE(OO.maxEmitPower)},`, `    minSize: ${AE(OO.minSize)},`, `    maxSize: ${AE(OO.maxSize)},`, `    manualEmitCount: ${AE(OO.manualEmitCount)},`, `    gravity: ${eE(OO.gravity)},`, `    colorGradients: ${SE(OO.colorGradients,"    ")},`, `    velocityGradients: ${EO.length>0?`[\n${EO.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${AE(OO.blendMode)},`];
+                                  return void 0 !== OO.hideDist && kO.push(`    hideDist: ${AE(OO.hideDist)},`), `${ME}${kO.join("\n")}\n})`
+                                }(HO, null === hO || "example" === hO ? null : hO),
+                                GO = nO.includes(HO.texture) ? nO : [...nO, HO.texture];
+                              return (0, gO.jsxs)("section", {
+                                ref: BO,
                                 className: "DocsPlayground DocsParticlePlayground",
                                 "aria-label": "Particle effect playground",
-                                children: [(0, oY.jsxs)("header", {
+                                children: [(0, gO.jsxs)("header", {
                                   className: "DocsPlaygroundHeader",
-                                  children: [(0, oY.jsxs)("div", {
-                                    children: [(0, oY.jsx)("div", {
+                                  children: [(0, gO.jsxs)("div", {
+                                    children: [(0, gO.jsx)("div", {
                                       className: "DocsPlaygroundTitle",
                                       children: "Try it: particle effects"
-                                    }), (0, oY.jsx)("div", {
+                                    }), (0, gO.jsx)("div", {
                                       className: "DocsPlaygroundHint",
                                       children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
                                     })]
-                                  }), (0, oY.jsx)(DY, {
-                                    text: LY,
+                                  }), (0, gO.jsx)(RO, {
+                                    text: FO,
                                     label: "Copy code"
                                   })]
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsPlaygroundPresets",
-                                  children: [(0, oY.jsx)("button", {
+                                  children: [(0, gO.jsx)("button", {
                                     type: "button",
-                                    className: vY()("DocsVariantChip", {
-                                      Active: "example" === ZY
+                                    className: zO()("DocsVariantChip", {
+                                      Active: "example" === hO
                                     }),
                                     onClick: () => {
-                                      GY("example")
+                                      KO("example")
                                     },
                                     children: "Example"
-                                  }), vH.filter((YY => null !== Eb(YY))).map((YY => (0, oY.jsx)("button", {
+                                  }), nL.filter((OO => null !== xE(OO))).map((OO => (0, gO.jsx)("button", {
                                     type: "button",
-                                    className: vY()("DocsVariantChip", {
-                                      Active: ZY === YY
+                                    className: zO()("DocsVariantChip", {
+                                      Active: hO === OO
                                     }),
                                     onClick: () => {
-                                      GY(YY)
+                                      KO(OO)
                                     },
-                                    children: YY
-                                  }, YY))), (0, oY.jsxs)("select", {
+                                    children: OO
+                                  }, OO))), (0, gO.jsxs)("select", {
                                     className: "DocsParticleSelect",
-                                    value: null !== ZY && void 0 !== ZY ? ZY : "custom",
+                                    value: null !== hO && void 0 !== hO ? hO : "custom",
                                     "aria-label": "Preset",
-                                    onChange: YY => {
-                                      GY(YY.target.value)
+                                    onChange: OO => {
+                                      KO(OO.target.value)
                                     },
-                                    children: [(0, oY.jsx)("option", {
+                                    children: [(0, gO.jsx)("option", {
                                       value: "example",
                                       children: "Example effect"
-                                    }), null === ZY && (0, oY.jsx)("option", {
+                                    }), null === hO && (0, gO.jsx)("option", {
                                       value: "custom",
                                       children: "Custom"
-                                    }), Wb.b.map((YY => (0, oY.jsx)("option", {
-                                      value: YY,
-                                      children: YY
-                                    }, YY)))]
+                                    }), uE.d.map((OO => (0, gO.jsx)("option", {
+                                      value: OO,
+                                      children: OO
+                                    }, OO)))]
                                   })]
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsParticleBody",
-                                  children: [(0, oY.jsxs)("div", {
+                                  children: [(0, gO.jsxs)("div", {
                                     className: "DocsParticleStageWrap",
-                                    children: [(0, oY.jsx)(HH, {
-                                      opts: yY,
-                                      textureUrl: null !== (bY = null === BY || void 0 === BY ? void 0 : BY.getParticleTextureUrl(yY.texture)) && void 0 !== bY ? bY : null,
-                                      burst: CY,
-                                      paused: KY
-                                    }), (0, oY.jsxs)("div", {
+                                    children: [(0, gO.jsx)(zL, {
+                                      opts: HO,
+                                      textureUrl: null !== (EO = null === dO || void 0 === dO ? void 0 : dO.getParticleTextureUrl(HO.texture)) && void 0 !== EO ? EO : null,
+                                      burst: tO,
+                                      paused: DO
+                                    }), (0, gO.jsxs)("div", {
                                       className: "DocsParticleStageButtons",
-                                      children: [(0, oY.jsxs)("button", {
+                                      children: [(0, gO.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
                                         onClick: () => {
-                                          FY(CY + 1)
+                                          wO(tO + 1)
                                         },
-                                        children: [(0, oY.jsx)(xY, {
+                                        children: [(0, gO.jsx)(bO, {
                                           name: "replay"
-                                        }), (0, oY.jsx)("span", {
+                                        }), (0, gO.jsx)("span", {
                                           children: "Replay"
                                         })]
-                                      }), (0, oY.jsxs)("button", {
+                                      }), (0, gO.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
-                                        "aria-pressed": KY,
+                                        "aria-pressed": DO,
                                         onClick: () => {
-                                          eY(!KY)
+                                          UO(!DO)
                                         },
-                                        children: [(0, oY.jsx)(xY, {
-                                          name: KY ? "play" : "pause"
-                                        }), (0, oY.jsx)("span", {
-                                          children: KY ? "Loop" : "Stop looping"
+                                        children: [(0, gO.jsx)(bO, {
+                                          name: DO ? "play" : "pause"
+                                        }), (0, gO.jsx)("span", {
+                                          children: DO ? "Loop" : "Stop looping"
                                         })]
                                       })]
                                     })]
-                                  }), (0, oY.jsxs)("div", {
+                                  }), (0, gO.jsxs)("div", {
                                     className: "DocsParticleControls",
-                                    children: [(0, oY.jsxs)("div", {
+                                    children: [(0, gO.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, oY.jsxs)("div", {
+                                      children: [(0, gO.jsxs)("div", {
                                         className: "DocsControlLabel",
-                                        children: [(0, oY.jsx)("span", {
+                                        children: [(0, gO.jsx)("span", {
                                           children: "Texture"
-                                        }), (0, oY.jsx)("code", {
+                                        }), (0, gO.jsx)("code", {
                                           className: "DocsControlValue",
-                                          children: yY.texture
+                                          children: HO.texture
                                         })]
-                                      }), (0, oY.jsx)("div", {
+                                      }), (0, gO.jsx)("div", {
                                         className: "DocsParticleTextures",
-                                        children: PY.map((YY => {
-                                          var QY;
-                                          const bY = null !== (QY = null === BY || void 0 === BY ? void 0 : BY.getParticleTextureUrl(YY)) && void 0 !== QY ? QY : null;
-                                          return (0, oY.jsx)("button", {
+                                        children: GO.map((OO => {
+                                          var yO;
+                                          const EO = null !== (yO = null === dO || void 0 === dO ? void 0 : dO.getParticleTextureUrl(OO)) && void 0 !== yO ? yO : null;
+                                          return (0, gO.jsx)("button", {
                                             type: "button",
-                                            className: vY()("DocsParticleTexture", {
-                                              Active: yY.texture === YY
+                                            className: zO()("DocsParticleTexture", {
+                                              Active: HO.texture === OO
                                             }),
-                                            title: YY,
-                                            "aria-label": YY,
-                                            "aria-pressed": yY.texture === YY,
+                                            title: OO,
+                                            "aria-label": OO,
+                                            "aria-pressed": HO.texture === OO,
                                             onClick: () => {
-                                              AY({
-                                                texture: YY
+                                              cO({
+                                                texture: OO
                                               })
                                             },
-                                            children: bY ? (0, oY.jsx)("img", {
-                                              src: bY,
+                                            children: EO ? (0, gO.jsx)("img", {
+                                              src: EO,
                                               alt: ""
-                                            }) : (0, oY.jsx)(xY, {
+                                            }) : (0, gO.jsx)(bO, {
                                               name: "image"
                                             })
-                                          }, YY)
+                                          }, OO)
                                         }))
                                       })]
-                                    }), (0, oY.jsx)(Jl, {
+                                    }), (0, gO.jsx)(Mk, {
                                       label: "Particles",
                                       min: 1,
                                       max: 400,
                                       step: 1,
-                                      value: yY.manualEmitCount,
-                                      onChange: YY => {
-                                        AY({
-                                          manualEmitCount: YY
+                                      value: HO.manualEmitCount,
+                                      onChange: OO => {
+                                        cO({
+                                          manualEmitCount: OO
                                         })
                                       }
-                                    }), (0, oY.jsx)(Sl, {
+                                    }), (0, gO.jsx)(Sk, {
                                       label: "Lifetime",
                                       min: .05,
                                       max: 3,
                                       step: .05,
-                                      low: yY.minLifeTime,
-                                      high: yY.maxLifeTime,
-                                      onChange: (YY, QY) => {
-                                        AY({
-                                          minLifeTime: YY,
-                                          maxLifeTime: QY
+                                      low: HO.minLifeTime,
+                                      high: HO.maxLifeTime,
+                                      onChange: (OO, yO) => {
+                                        cO({
+                                          minLifeTime: OO,
+                                          maxLifeTime: yO
                                         })
                                       }
-                                    }), (0, oY.jsx)(Sl, {
+                                    }), (0, gO.jsx)(Sk, {
                                       label: "Emit power",
                                       min: 0,
                                       max: 40,
                                       step: .5,
-                                      low: yY.minEmitPower,
-                                      high: yY.maxEmitPower,
-                                      onChange: (YY, QY) => {
-                                        AY({
-                                          minEmitPower: YY,
-                                          maxEmitPower: QY
+                                      low: HO.minEmitPower,
+                                      high: HO.maxEmitPower,
+                                      onChange: (OO, yO) => {
+                                        cO({
+                                          minEmitPower: OO,
+                                          maxEmitPower: yO
                                         })
                                       }
-                                    }), (0, oY.jsx)(Sl, {
+                                    }), (0, gO.jsx)(Sk, {
                                       label: "Size",
                                       min: .05,
                                       max: 2,
                                       step: .05,
-                                      low: yY.minSize,
-                                      high: yY.maxSize,
-                                      onChange: (YY, QY) => {
-                                        AY({
-                                          minSize: YY,
-                                          maxSize: QY
+                                      low: HO.minSize,
+                                      high: HO.maxSize,
+                                      onChange: (OO, yO) => {
+                                        cO({
+                                          minSize: OO,
+                                          maxSize: yO
                                         })
                                       }
-                                    }), (0, oY.jsx)(Jl, {
+                                    }), (0, gO.jsx)(Mk, {
                                       label: "Gravity (up)",
                                       min: -40,
                                       max: 40,
                                       step: 1,
-                                      value: null !== (HY = yY.gravity[1]) && void 0 !== HY ? HY : 0,
-                                      onChange: YY => {
-                                        var QY, bY;
-                                        AY({
-                                          gravity: [null !== (QY = yY.gravity[0]) && void 0 !== QY ? QY : 0, YY, null !== (bY = yY.gravity[2]) && void 0 !== bY ? bY : 0]
+                                      value: null !== (LO = HO.gravity[1]) && void 0 !== LO ? LO : 0,
+                                      onChange: OO => {
+                                        var yO, EO;
+                                        cO({
+                                          gravity: [null !== (yO = HO.gravity[0]) && void 0 !== yO ? yO : 0, OO, null !== (EO = HO.gravity[2]) && void 0 !== EO ? EO : 0]
                                         })
                                       }
-                                    }), (0, oY.jsxs)("div", {
+                                    }), (0, gO.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, oY.jsx)("div", {
+                                      children: [(0, gO.jsx)("div", {
                                         className: "DocsControlLabel",
-                                        children: (0, oY.jsx)("span", {
+                                        children: (0, gO.jsx)("span", {
                                           children: "Blend mode"
                                         })
-                                      }), (0, oY.jsx)("select", {
+                                      }), (0, gO.jsx)("select", {
                                         className: "DocsParticleSelect",
-                                        value: yY.blendMode,
+                                        value: HO.blendMode,
                                         "aria-label": "Blend mode",
-                                        onChange: YY => {
-                                          AY({
-                                            blendMode: Number(YY.target.value)
+                                        onChange: OO => {
+                                          cO({
+                                            blendMode: Number(OO.target.value)
                                           })
                                         },
-                                        children: qH.map((YY => {
+                                        children: dL.map((OO => {
                                           let {
-                                            mode: QY,
-                                            label: bY
-                                          } = YY;
-                                          return (0, oY.jsx)("option", {
-                                            value: QY,
-                                            children: bY
-                                          }, QY)
+                                            mode: yO,
+                                            label: EO
+                                          } = OO;
+                                          return (0, gO.jsx)("option", {
+                                            value: yO,
+                                            children: EO
+                                          }, yO)
                                         }))
                                       })]
-                                    }), (0, oY.jsx)(kl, {
-                                      opts: yY,
-                                      onChange: YY => {
-                                        AY({
-                                          colorGradients: YY
+                                    }), (0, gO.jsx)(OL, {
+                                      opts: HO,
+                                      onChange: OO => {
+                                        cO({
+                                          colorGradients: OO
                                         })
                                       }
                                     })]
                                   })]
-                                }), (0, oY.jsx)(mY, {
-                                  code: LY,
+                                }), (0, gO.jsx)(fO, {
+                                  code: FO,
                                   lang: "ts"
                                 })]
                               })
                             }));
-                          var VH = bY(7501),
-                            yH = bY(2503);
+                          var HL = EO(7309),
+                            QL = EO(2391);
 
-                          function pH(YY, QY) {
-                            return YY ? VH.b.includes(QY) ? YY.getIngameIconUrl(QY) : YY.getItemIconUrl(QY) : null
+                          function hL(OO, yO) {
+                            return OO ? HL.d.includes(yO) ? OO.getIngameIconUrl(yO) : OO.getItemIconUrl(yO) : null
                           }
 
-                          function ZH(YY) {
-                            var QY, bY, lY;
+                          function VL(OO) {
+                            var yO, EO, kO;
                             let {
-                              part: HY,
-                              assets: qY
-                            } = YY;
-                            const BY = pH(qY, HY.icon),
-                              VY = null !== (QY = null === (bY = HY.style) || void 0 === bY ? void 0 : bY.fontSize) && void 0 !== QY ? QY : "1.8em",
-                              yY = (0, WQ.hc)(HY.style);
-                            return (0, oY.jsxs)("span", {
-                              className: vY()("DocsBloxdTextIcon", {
-                                Missing: !BY
+                              part: LO,
+                              assets: nO
+                            } = OO;
+                            const dO = hL(nO, LO.icon),
+                              BO = null !== (yO = null === (EO = LO.style) || void 0 === EO ? void 0 : EO.fontSize) && void 0 !== yO ? yO : "1.8em",
+                              HO = (0, uy.Kb)(LO.style);
+                            return (0, gO.jsxs)("span", {
+                              className: zO()("DocsBloxdTextIcon", {
+                                Missing: !dO
                               }),
                               style: {
-                                width: VY,
-                                height: VY,
-                                opacity: null === (lY = HY.style) || void 0 === lY ? void 0 : lY.opacity
+                                width: BO,
+                                height: BO,
+                                opacity: null === (kO = LO.style) || void 0 === kO ? void 0 : kO.opacity
                               },
-                              title: BY ? void 0 : "No Bloxd icon, item or block has this name",
-                              children: [BY && yY && (0, oY.jsx)("span", {
+                              title: dO ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [dO && HO && (0, gO.jsx)("span", {
                                 className: "DocsBloxdTextIconTint",
                                 style: {
-                                  background: yY,
-                                  maskImage: `url("${BY}")`,
-                                  WebkitMaskImage: `url("${BY}")`
+                                  background: HO,
+                                  maskImage: `url("${dO}")`,
+                                  WebkitMaskImage: `url("${dO}")`
                                 }
-                              }), BY ? (0, oY.jsx)("img", {
-                                src: BY,
+                              }), dO ? (0, gO.jsx)("img", {
+                                src: dO,
                                 alt: "",
-                                className: vY()({
-                                  Tinted: yY
+                                className: zO()({
+                                  Tinted: HO
                                 })
-                              }) : (0, oY.jsx)(xY, {
+                              }) : (0, gO.jsx)(bO, {
                                 name: "image"
                               })]
                             })
                           }
 
-                          function fH(YY) {
+                          function tL(OO) {
                             let {
-                              parts: QY,
-                              className: bY
-                            } = YY;
-                            const lY = Dl(),
-                              HY = [];
-                            let qY = [];
-                            const BY = YY => {
-                              qY.length > 0 && (HY.push((0, oY.jsx)(yH.b, {
-                                text: qY
-                              }, `run-${YY}`)), qY = [])
+                              parts: yO,
+                              className: EO
+                            } = OO;
+                            const kO = Rk(),
+                              LO = [];
+                            let nO = [];
+                            const dO = OO => {
+                              nO.length > 0 && (LO.push((0, gO.jsx)(QL.b, {
+                                text: nO
+                              }, `run-${OO}`)), nO = [])
                             };
-                            return QY.forEach(((YY, QY) => {
-                              "icon" !== IQ(YY) || EQ(YY.icon) ? qY.push(YY) : (BY(QY), HY.push((0, oY.jsx)(ZH, {
-                                part: YY,
-                                assets: lY
-                              }, `icon-${QY}`)))
-                            })), BY(QY.length), (0, oY.jsx)("div", {
-                              className: vY()("DocsStyledTextPreview", bY),
-                              children: HY
+                            return yO.forEach(((OO, yO) => {
+                              "icon" !== Yy(OO) || xy(OO.icon) ? nO.push(OO) : (dO(yO), LO.push((0, gO.jsx)(VL, {
+                                part: OO,
+                                assets: kO
+                              }, `icon-${yO}`)))
+                            })), dO(yO.length), (0, gO.jsx)("div", {
+                              className: zO()("DocsStyledTextPreview", EO),
+                              children: LO
                             })
                           }
-                          const CH = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
-                          let oH = null;
+                          const gL = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let wL = null;
 
-                          function FH(YY) {
-                            if (oH ??= document.createElement("canvas").getContext("2d"), !oH) return "#000000";
-                            oH.fillStyle = "#000000", oH.fillStyle = YY;
-                            const QY = oH.fillStyle;
-                            return QY.startsWith("#") ? QY : "#000000"
+                          function bL(OO) {
+                            if (wL ??= document.createElement("canvas").getContext("2d"), !wL) return "#000000";
+                            wL.fillStyle = "#000000", wL.fillStyle = OO;
+                            const yO = wL.fillStyle;
+                            return yO.startsWith("#") ? yO : "#000000"
                           }
 
-                          function xH(YY) {
+                          function DL(OO) {
                             let {
-                              value: QY,
-                              label: bY,
-                              onChange: lY
-                            } = YY;
-                            return (0, oY.jsxs)("span", {
+                              value: yO,
+                              label: EO,
+                              onChange: kO
+                            } = OO;
+                            return (0, gO.jsxs)("span", {
                               className: "DocsColourInput",
-                              children: [(0, oY.jsx)("input", {
+                              children: [(0, gO.jsx)("input", {
                                 type: "color",
-                                value: FH(QY),
-                                "aria-label": `${bY} picker`,
-                                onChange: YY => {
-                                  lY(YY.target.value)
+                                value: bL(yO),
+                                "aria-label": `${EO} picker`,
+                                onChange: OO => {
+                                  kO(OO.target.value)
                                 }
-                              }), (0, oY.jsx)("input", {
+                              }), (0, gO.jsx)("input", {
                                 type: "text",
-                                value: QY,
+                                value: yO,
                                 placeholder: "#ffb914 or gold",
-                                "aria-label": bY,
+                                "aria-label": EO,
                                 spellCheck: !1,
-                                onChange: YY => {
-                                  lY(YY.target.value)
+                                onChange: OO => {
+                                  kO(OO.target.value)
                                 }
                               })]
                             })
                           }
 
-                          function KH(YY) {
+                          function UL(OO) {
                             let {
-                              value: QY,
-                              fontAwesomeIcons: bY,
-                              onChange: HY
-                            } = YY;
-                            const qY = Dl(),
-                              [BY, VY] = (0, lY.useState)(EQ(QY) ? "fontAwesome" : "bloxd"),
-                              [yY, pY] = (0, lY.useState)(""),
-                              ZY = yY.trim().toLowerCase(),
-                              fY = "bloxd" === BY ? VH.b : bY,
-                              CY = ZY ? fY.filter((YY => YY.toLowerCase().includes(ZY))) : fY;
-                            return (0, oY.jsxs)("div", {
+                              value: yO,
+                              fontAwesomeIcons: EO,
+                              onChange: LO
+                            } = OO;
+                            const nO = Rk(),
+                              [dO, BO] = (0, kO.useState)(xy(yO) ? "fontAwesome" : "bloxd"),
+                              [HO, QO] = (0, kO.useState)(""),
+                              hO = HO.trim().toLowerCase(),
+                              VO = "bloxd" === dO ? HL.d : EO,
+                              tO = hO ? VO.filter((OO => OO.toLowerCase().includes(hO))) : VO;
+                            return (0, gO.jsxs)("div", {
                               className: "DocsIconPicker",
-                              children: [(0, oY.jsx)("input", {
+                              children: [(0, gO.jsx)("input", {
                                 type: "text",
-                                value: QY,
+                                value: yO,
                                 "aria-label": "Icon name",
                                 spellCheck: !1,
-                                onChange: YY => {
-                                  HY(YY.target.value)
+                                onChange: OO => {
+                                  LO(OO.target.value)
                                 }
-                              }), (0, oY.jsx)("p", {
+                              }), (0, gO.jsx)("p", {
                                 className: "DocsTextFieldHint",
                                 children: "Pick one below, or type any item or block name."
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsIconPickerTabs",
                                 role: "tablist",
                                 children: [
-                                  ["bloxd", "fontAwesome"].map((YY => (0, oY.jsx)("button", {
+                                  ["bloxd", "fontAwesome"].map((OO => (0, gO.jsx)("button", {
                                     type: "button",
                                     role: "tab",
-                                    "aria-selected": BY === YY,
-                                    className: vY()("DocsVariantChip", {
-                                      Active: BY === YY
+                                    "aria-selected": dO === OO,
+                                    className: zO()("DocsVariantChip", {
+                                      Active: dO === OO
                                     }),
                                     onClick: () => {
-                                      VY(YY)
+                                      BO(OO)
                                     },
-                                    children: "bloxd" === YY ? `Bloxd icons (${VH.b.length})` : `Font Awesome (${bY.length})`
-                                  }, YY))), (0, oY.jsx)("input", {
+                                    children: "bloxd" === OO ? `Bloxd icons (${HL.d.length})` : `Font Awesome (${EO.length})`
+                                  }, OO))), (0, gO.jsx)("input", {
                                     type: "search",
-                                    value: yY,
+                                    value: HO,
                                     placeholder: "Filter\u2026",
                                     "aria-label": "Filter icons",
-                                    onChange: YY => {
-                                      pY(YY.target.value)
+                                    onChange: OO => {
+                                      QO(OO.target.value)
                                     }
                                   })
                                 ]
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsIconPickerGrid",
                                 role: "tabpanel",
-                                children: [CY.map((YY => {
-                                  const bY = "bloxd" === BY ? pH(qY, YY) : null;
-                                  return (0, oY.jsx)("button", {
+                                children: [tO.map((OO => {
+                                  const EO = "bloxd" === dO ? hL(nO, OO) : null;
+                                  return (0, gO.jsx)("button", {
                                     type: "button",
-                                    title: YY,
-                                    "aria-label": YY,
-                                    "aria-pressed": YY === QY,
-                                    className: vY()("DocsIconPickerOption", {
-                                      Active: YY === QY
+                                    title: OO,
+                                    "aria-label": OO,
+                                    "aria-pressed": OO === yO,
+                                    className: zO()("DocsIconPickerOption", {
+                                      Active: OO === yO
                                     }),
                                     onClick: () => {
-                                      HY(YY)
+                                      LO(OO)
                                     },
-                                    children: "fontAwesome" === BY ? (0, oY.jsx)(Gb.e, {
-                                      name: YY
-                                    }) : bY ? (0, oY.jsx)("img", {
-                                      src: bY,
+                                    children: "fontAwesome" === dO ? (0, gO.jsx)(KE.c, {
+                                      name: OO
+                                    }) : EO ? (0, gO.jsx)("img", {
+                                      src: EO,
                                       alt: ""
-                                    }) : (0, oY.jsx)(xY, {
+                                    }) : (0, gO.jsx)(bO, {
                                       name: "image"
                                     })
-                                  }, YY)
-                                })), 0 === CY.length && (0, oY.jsxs)("p", {
+                                  }, OO)
+                                })), 0 === tO.length && (0, gO.jsxs)("p", {
                                   className: "DocsTextFieldHint",
-                                  children: ["No icons match \u201c", yY, "\u201d."]
+                                  children: ["No icons match \u201c", HO, "\u201d."]
                                 })]
                               })]
                             })
                           }
 
-                          function eH(YY) {
+                          function RL(OO) {
                             let {
-                              property: QY,
-                              value: bY,
-                              fontAwesomeIcons: lY,
-                              onChange: HY
-                            } = YY;
+                              property: yO,
+                              value: EO,
+                              fontAwesomeIcons: kO,
+                              onChange: LO
+                            } = OO;
                             const {
-                              field: vY,
-                              label: qY
-                            } = QY, BY = YY => "" !== YY || QY.isRequired ? YY : void 0;
-                            switch (vY.kind) {
+                              field: zO,
+                              label: nO
+                            } = yO, dO = OO => "" !== OO || yO.isRequired ? OO : void 0;
+                            switch (zO.kind) {
                               case "text":
-                                return vY.multiline ? (0, oY.jsx)("textarea", {
-                                  value: String(null !== bY && void 0 !== bY ? bY : ""),
+                                return zO.multiline ? (0, gO.jsx)("textarea", {
+                                  value: String(null !== EO && void 0 !== EO ? EO : ""),
                                   rows: 2,
-                                  "aria-label": qY,
-                                  onChange: YY => {
-                                    HY(YY.target.value)
+                                  "aria-label": nO,
+                                  onChange: OO => {
+                                    LO(OO.target.value)
                                   }
-                                }) : (0, oY.jsx)("input", {
+                                }) : (0, gO.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== bY && void 0 !== bY ? bY : ""),
-                                  "aria-label": qY,
-                                  onChange: YY => {
-                                    HY(BY(YY.target.value))
+                                  value: String(null !== EO && void 0 !== EO ? EO : ""),
+                                  "aria-label": nO,
+                                  onChange: OO => {
+                                    LO(dO(OO.target.value))
                                   }
                                 });
                               case "size":
-                                return (0, oY.jsx)("input", {
+                                return (0, gO.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== bY && void 0 !== bY ? bY : ""),
-                                  placeholder: QY.defaultText,
+                                  value: String(null !== EO && void 0 !== EO ? EO : ""),
+                                  placeholder: yO.defaultText,
                                   list: "DocsTextSizeSuggestions",
-                                  "aria-label": qY,
+                                  "aria-label": nO,
                                   spellCheck: !1,
-                                  onChange: YY => {
-                                    HY(BY(YY.target.value.trim()))
+                                  onChange: OO => {
+                                    LO(dO(OO.target.value.trim()))
                                   }
                                 });
                               case "colour":
-                                return (0, oY.jsx)(xH, {
-                                  value: String(null !== bY && void 0 !== bY ? bY : ""),
-                                  label: qY,
-                                  onChange: YY => {
-                                    HY(BY(YY))
+                                return (0, gO.jsx)(DL, {
+                                  value: String(null !== EO && void 0 !== EO ? EO : ""),
+                                  label: nO,
+                                  onChange: OO => {
+                                    LO(dO(OO))
                                   }
                                 });
                               case "colours": {
-                                const YY = Array.isArray(bY) ? bY : [],
-                                  QY = YY => {
-                                    HY(YY.length > 0 ? YY : void 0)
+                                const OO = Array.isArray(EO) ? EO : [],
+                                  yO = OO => {
+                                    LO(OO.length > 0 ? OO : void 0)
                                   };
-                                return (0, oY.jsxs)("div", {
+                                return (0, gO.jsxs)("div", {
                                   className: "DocsColourList",
-                                  children: [YY.map(((bY, lY) => (0, oY.jsxs)("span", {
+                                  children: [OO.map(((EO, kO) => (0, gO.jsxs)("span", {
                                     className: "DocsColourListRow",
-                                    children: [(0, oY.jsx)(xH, {
-                                      value: bY,
-                                      label: `${qY} ${lY+1}`,
-                                      onChange: bY => {
-                                        QY(YY.map(((YY, QY) => QY === lY ? bY : YY)))
+                                    children: [(0, gO.jsx)(DL, {
+                                      value: EO,
+                                      label: `${nO} ${kO+1}`,
+                                      onChange: EO => {
+                                        yO(OO.map(((OO, yO) => yO === kO ? EO : OO)))
                                       }
-                                    }), (0, oY.jsx)("button", {
+                                    }), (0, gO.jsx)("button", {
                                       type: "button",
                                       className: "DocsTextIconButton",
-                                      "aria-label": `Remove colour ${lY+1}`,
+                                      "aria-label": `Remove colour ${kO+1}`,
                                       onClick: () => {
-                                        QY(YY.filter(((YY, QY) => QY !== lY)))
+                                        yO(OO.filter(((OO, yO) => yO !== kO)))
                                       },
-                                      children: (0, oY.jsx)(xY, {
+                                      children: (0, gO.jsx)(bO, {
                                         name: "cross"
                                       })
                                     })]
-                                  }, lY))), (0, oY.jsxs)("button", {
+                                  }, kO))), (0, gO.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextAddButton",
                                     onClick: () => {
-                                      var bY;
-                                      QY([...YY, null !== (bY = YY.at(-1)) && void 0 !== bY ? bY : "#ffffff"])
+                                      var EO;
+                                      yO([...OO, null !== (EO = OO.at(-1)) && void 0 !== EO ? EO : "#ffffff"])
                                     },
-                                    children: [(0, oY.jsx)(xY, {
+                                    children: [(0, gO.jsx)(bO, {
                                       name: "plus"
-                                    }), 0 === YY.length ? "Add a colour" : "Add a colour to the gradient"]
+                                    }), 0 === OO.length ? "Add a colour" : "Add a colour to the gradient"]
                                   })]
                                 })
                               }
                               case "fraction": {
-                                var VY;
-                                const YY = "number" === typeof bY ? bY : Number(null !== (VY = QY.defaultText) && void 0 !== VY ? VY : 0);
-                                return (0, oY.jsxs)("span", {
+                                var BO;
+                                const OO = "number" === typeof EO ? EO : Number(null !== (BO = yO.defaultText) && void 0 !== BO ? BO : 0);
+                                return (0, gO.jsxs)("span", {
                                   className: "DocsFractionInput",
-                                  children: [(0, oY.jsx)("input", {
+                                  children: [(0, gO.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: YY,
-                                    "aria-label": qY,
-                                    onChange: YY => {
-                                      HY(Number(YY.target.value))
+                                    value: OO,
+                                    "aria-label": nO,
+                                    onChange: OO => {
+                                      LO(Number(OO.target.value))
                                     }
-                                  }), (0, oY.jsx)("output", {
-                                    children: YY.toFixed(2)
+                                  }), (0, gO.jsx)("output", {
+                                    children: OO.toFixed(2)
                                   })]
                                 })
                               }
                               case "choice":
-                                return (0, oY.jsxs)("select", {
-                                  value: String(null !== bY && void 0 !== bY ? bY : ""),
-                                  "aria-label": qY,
-                                  onChange: YY => {
-                                    HY(BY(YY.target.value))
+                                return (0, gO.jsxs)("select", {
+                                  value: String(null !== EO && void 0 !== EO ? EO : ""),
+                                  "aria-label": nO,
+                                  onChange: OO => {
+                                    LO(dO(OO.target.value))
                                   },
-                                  children: [!QY.isRequired && (0, oY.jsxs)("option", {
+                                  children: [!yO.isRequired && (0, gO.jsxs)("option", {
                                     value: "",
-                                    children: ["Default (", QY.defaultText, ")"]
-                                  }), vY.options.map((YY => (0, oY.jsx)("option", {
-                                    value: YY,
-                                    children: YY
-                                  }, YY)))]
+                                    children: ["Default (", yO.defaultText, ")"]
+                                  }), zO.options.map((OO => (0, gO.jsx)("option", {
+                                    value: OO,
+                                    children: OO
+                                  }, OO)))]
                                 });
                               case "icon":
-                                return (0, oY.jsx)(KH, {
-                                  value: String(null !== bY && void 0 !== bY ? bY : ""),
-                                  fontAwesomeIcons: lY,
-                                  onChange: HY
+                                return (0, gO.jsx)(UL, {
+                                  value: String(null !== EO && void 0 !== EO ? EO : ""),
+                                  fontAwesomeIcons: kO,
+                                  onChange: LO
                                 })
                             }
                           }
 
-                          function DH(YY) {
-                            let QY;
+                          function KL(OO) {
+                            let yO;
                             try {
-                              QY = JSON.parse(YY)
-                            } catch (bY) {
+                              yO = JSON.parse(OO)
+                            } catch (EO) {
                               return {
                                 part: null,
-                                error: `Not valid JSON yet: ${bY.message}`
+                                error: `Not valid JSON yet: ${EO.message}`
                               }
                             }
-                            return bb(QY) ? {
-                              part: QY,
+                            return EE(yO) ? {
+                              part: yO,
                               error: null
                             } : {
                               part: null,
@@ -3538,150 +3538,150 @@ export const modules = {
                             }
                           }
 
-                          function GH(YY) {
+                          function cL(OO) {
                             let {
-                              parts: QY,
-                              index: bY,
-                              fontAwesomeIcons: HY,
-                              onChange: vY,
-                              fN: qY,
-                              onClose: BY
-                            } = YY;
-                            const VY = (0, lY.useContext)(FQ),
-                              pY = (0, lY.useRef)(null),
-                              ZY = QY[bY],
-                              fY = IQ(ZY),
-                              [CY, FY] = (0, lY.useState)((() => JSON.stringify(ZY, null, 2))),
-                              KY = (0, lY.useMemo)((() => "other" === fY ? DH(CY).error : null), [fY, CY]);
-                            (0, lY.useEffect)((() => {
-                              var YY;
-                              null === (YY = pY.current) || void 0 === YY || YY.focus()
+                              parts: yO,
+                              index: EO,
+                              fontAwesomeIcons: LO,
+                              onChange: zO,
+                              pT: nO,
+                              onClose: dO
+                            } = OO;
+                            const BO = (0, kO.useContext)(wy),
+                              QO = (0, kO.useRef)(null),
+                              hO = yO[EO],
+                              VO = Yy(hO),
+                              [tO, wO] = (0, kO.useState)((() => JSON.stringify(hO, null, 2))),
+                              DO = (0, kO.useMemo)((() => "other" === VO ? KL(tO).error : null), [VO, tO]);
+                            (0, kO.useEffect)((() => {
+                              var OO;
+                              null === (OO = QO.current) || void 0 === OO || OO.focus()
                             }), []);
-                            const eY = (0, oY.jsx)("div", {
+                            const UO = (0, gO.jsx)("div", {
                               className: "DocsTextDialogOverlay",
-                              onMouseDown: YY => {
-                                YY.target === YY.currentTarget && BY()
+                              onMouseDown: OO => {
+                                OO.target === OO.currentTarget && dO()
                               },
-                              children: (0, oY.jsxs)("div", {
-                                ref: pY,
+                              children: (0, gO.jsxs)("div", {
+                                ref: QO,
                                 className: "DocsTextDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
-                                "aria-label": `Edit part ${bY+1}: ${UQ[fY]}`,
+                                "aria-label": `Edit part ${EO+1}: ${Ny[VO]}`,
                                 tabIndex: -1,
-                                onKeyDown: YY => {
-                                  "Escape" === YY.key ? (YY.stopPropagation(), BY()) : "Tab" === YY.key && pY.current && function(YY, QY) {
-                                    const bY = Array.from(YY.querySelectorAll(CQ.d)),
-                                      lY = bY[0],
-                                      HY = bY.at(-1);
-                                    if (!lY || !HY) return;
-                                    const vY = document.activeElement;
-                                    !QY.shiftKey || vY !== lY && vY !== YY ? QY.shiftKey || vY !== HY || (QY.preventDefault(), lY.focus()) : (QY.preventDefault(), HY.focus())
-                                  }(pY.current, YY)
+                                onKeyDown: OO => {
+                                  "Escape" === OO.key ? (OO.stopPropagation(), dO()) : "Tab" === OO.key && QO.current && function(OO, yO) {
+                                    const EO = Array.from(OO.querySelectorAll(ty.b)),
+                                      kO = EO[0],
+                                      LO = EO.at(-1);
+                                    if (!kO || !LO) return;
+                                    const zO = document.activeElement;
+                                    !yO.shiftKey || zO !== kO && zO !== OO ? yO.shiftKey || zO !== LO || (yO.preventDefault(), kO.focus()) : (yO.preventDefault(), LO.focus())
+                                  }(QO.current, OO)
                                 },
-                                children: [(0, oY.jsxs)("header", {
+                                children: [(0, gO.jsxs)("header", {
                                   className: "DocsTextDialogHeader",
-                                  children: [(0, oY.jsxs)("div", {
-                                    children: [(0, oY.jsxs)("div", {
+                                  children: [(0, gO.jsxs)("div", {
+                                    children: [(0, gO.jsxs)("div", {
                                       className: "DocsTextDialogKind",
-                                      children: ["Part ", bY + 1]
-                                    }), (0, oY.jsx)("div", {
+                                      children: ["Part ", EO + 1]
+                                    }), (0, gO.jsx)("div", {
                                       className: "DocsTextDialogTitle",
-                                      children: UQ[fY]
+                                      children: Ny[VO]
                                     })]
-                                  }), (0, oY.jsx)("button", {
+                                  }), (0, gO.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextIconButton",
                                     "aria-label": "Close",
-                                    onClick: BY,
-                                    children: (0, oY.jsx)(xY, {
+                                    onClick: dO,
+                                    children: (0, gO.jsx)(bO, {
                                       name: "cross"
                                     })
                                   })]
-                                }), (0, oY.jsx)(fH, {
-                                  parts: QY,
+                                }), (0, gO.jsx)(tL, {
+                                  parts: yO,
                                   className: "DocsTextDialogPreview"
-                                }), (0, oY.jsx)("div", {
+                                }), (0, gO.jsx)("div", {
                                   className: "DocsTextDialogFields",
-                                  children: "other" === fY ? (0, oY.jsxs)("label", {
+                                  children: "other" === VO ? (0, gO.jsxs)("label", {
                                     className: "DocsTextField",
-                                    children: [(0, oY.jsx)("span", {
+                                    children: [(0, gO.jsx)("span", {
                                       className: "DocsTextFieldLabel",
                                       children: "JSON"
-                                    }), (0, oY.jsx)("textarea", {
+                                    }), (0, gO.jsx)("textarea", {
                                       className: "DocsTextJson",
-                                      value: CY,
+                                      value: tO,
                                       rows: 6,
                                       spellCheck: !1,
-                                      onChange: YY => {
-                                        FY(YY.target.value);
-                                        const QY = DH(YY.target.value);
-                                        null !== QY.part && vY(QY.part)
+                                      onChange: OO => {
+                                        wO(OO.target.value);
+                                        const yO = KL(OO.target.value);
+                                        null !== yO.part && zO(yO.part)
                                       }
-                                    }), KY && (0, oY.jsx)("span", {
+                                    }), DO && (0, gO.jsx)("span", {
                                       className: "DocsTextFieldError",
-                                      children: KY
+                                      children: DO
                                     })]
-                                  }) : nQ[fY].map((YY => {
-                                    const QY = aQ(ZY, YY.path),
-                                      bY = YY.isRequired ? JSON.stringify(TQ(ZY, YY.path)) === JSON.stringify(ZY) : void 0 === QY;
-                                    return (0, oY.jsxs)("div", {
+                                  }) : ay[VO].map((OO => {
+                                    const yO = Py(hO, OO.path),
+                                      EO = OO.isRequired ? JSON.stringify(Wy(hO, OO.path)) === JSON.stringify(hO) : void 0 === yO;
+                                    return (0, gO.jsxs)("div", {
                                       className: "DocsTextField",
-                                      children: [(0, oY.jsxs)("div", {
+                                      children: [(0, gO.jsxs)("div", {
                                         className: "DocsTextFieldLabel",
-                                        children: [(0, oY.jsx)("span", {
-                                          children: YY.label
-                                        }), (0, oY.jsxs)("button", {
+                                        children: [(0, gO.jsx)("span", {
+                                          children: OO.label
+                                        }), (0, gO.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextResetButton",
-                                          disabled: bY,
-                                          "aria-label": `Reset ${YY.label.toLowerCase()} to default`,
+                                          disabled: EO,
+                                          "aria-label": `Reset ${OO.label.toLowerCase()} to default`,
                                           onClick: () => {
-                                            vY(TQ(ZY, YY.path))
+                                            zO(Wy(hO, OO.path))
                                           },
-                                          children: [(0, oY.jsx)(xY, {
+                                          children: [(0, gO.jsx)(bO, {
                                             name: "replay"
                                           }), "Reset"]
                                         })]
-                                      }), (0, oY.jsx)(eH, {
-                                        property: YY,
-                                        value: QY,
-                                        fontAwesomeIcons: HY,
-                                        onChange: QY => {
-                                          vY(XQ(ZY, YY.path, QY))
+                                      }), (0, gO.jsx)(RL, {
+                                        property: OO,
+                                        value: yO,
+                                        fontAwesomeIcons: LO,
+                                        onChange: yO => {
+                                          zO(ry(hO, OO.path, yO))
                                         }
-                                      }), !YY.isRequired && (0, oY.jsxs)("span", {
+                                      }), !OO.isRequired && (0, gO.jsxs)("span", {
                                         className: "DocsTextFieldHint",
-                                        children: ["Default: ", YY.defaultText]
+                                        children: ["Default: ", OO.defaultText]
                                       })]
-                                    }, YY.path.join("."))
+                                    }, OO.path.join("."))
                                   }))
-                                }), (0, oY.jsxs)("footer", {
+                                }), (0, gO.jsxs)("footer", {
                                   className: "DocsTextDialogFooter",
-                                  children: [(0, oY.jsxs)("button", {
+                                  children: [(0, gO.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextRemoveButton",
-                                    onClick: qY,
-                                    children: [(0, oY.jsx)(xY, {
+                                    onClick: nO,
+                                    children: [(0, gO.jsx)(bO, {
                                       name: "trash"
                                     }), "Remove part"]
-                                  }), (0, oY.jsx)("button", {
+                                  }), (0, gO.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextDoneButton",
-                                    onClick: BY,
+                                    onClick: dO,
                                     children: "Done"
                                   })]
-                                }), (0, oY.jsx)("datalist", {
+                                }), (0, gO.jsx)("datalist", {
                                   id: "DocsTextSizeSuggestions",
-                                  children: CH.map((YY => (0, oY.jsx)("option", {
-                                    value: YY
-                                  }, YY)))
+                                  children: gL.map((OO => (0, gO.jsx)("option", {
+                                    value: OO
+                                  }, OO)))
                                 })]
                               })
                             });
-                            return VY ? (0, yY.createPortal)(eY, VY) : eY
+                            return BO ? (0, HO.createPortal)(UO, BO) : UO
                           }
-                          const AH = [{
+                          const FL = [{
                               label: "Icon and text",
                               parts: [{
                                 icon: "Pixelated Heart"
@@ -3725,266 +3725,266 @@ export const modules = {
                                 action: "jump"
                               }]
                             }],
-                            LH = Object.keys(NQ);
+                            fL = Object.keys(Iy);
 
-                          function mH(YY) {
+                          function GL(OO) {
                             let {
-                              fontAwesomeIcons: QY
-                            } = YY;
-                            const [bY, HY] = (0, lY.useState)(AH[0].parts), [qY, BY] = (0, lY.useState)((() => kQ(AH[0].parts))), [VY, yY] = (0, lY.useState)(null), [pY, ZY] = (0, lY.useState)(!1), [fY, CY] = (0, lY.useState)(null), [FY, KY] = (0, lY.useState)(!1), [eY, DY] = (0, lY.useState)(null), GY = (0, lY.useRef)(null), AY = kQ(bY);
-                            (0, lY.useLayoutEffect)((() => {
-                              var YY;
-                              if (!eY) return;
-                              const QY = YY => {
-                                  var QY;
-                                  return null === (QY = GY.current) || void 0 === QY ? void 0 : QY.querySelector(`[data-focus-key="${YY}"]`)
+                              fontAwesomeIcons: yO
+                            } = OO;
+                            const [EO, LO] = (0, kO.useState)(FL[0].parts), [nO, dO] = (0, kO.useState)((() => My(FL[0].parts))), [BO, HO] = (0, kO.useState)(null), [QO, hO] = (0, kO.useState)(!1), [VO, tO] = (0, kO.useState)(null), [wO, DO] = (0, kO.useState)(!1), [UO, RO] = (0, kO.useState)(null), KO = (0, kO.useRef)(null), cO = My(EO);
+                            (0, kO.useLayoutEffect)((() => {
+                              var OO;
+                              if (!UO) return;
+                              const yO = OO => {
+                                  var yO;
+                                  return null === (yO = KO.current) || void 0 === yO ? void 0 : yO.querySelector(`[data-focus-key="${OO}"]`)
                                 },
-                                bY = QY(eY.key);
-                              null === (YY = bY && !bY.disabled ? bY : QY(eY.fallback)) || void 0 === YY || YY.focus(), DY(null)
-                            }), [eY]);
-                            const LY = YY => {
-                                HY(YY), BY(kQ(YY)), yY(null)
+                                EO = yO(UO.key);
+                              null === (OO = EO && !EO.disabled ? EO : yO(UO.fallback)) || void 0 === OO || OO.focus(), RO(null)
+                            }), [UO]);
+                            const FO = OO => {
+                                LO(OO), dO(My(OO)), HO(null)
                               },
-                              PY = YY => {
-                                LY(bY.filter(((QY, bY) => bY !== YY))), DY({
-                                  key: `edit-${Math.min(YY,bY.length-2)}`,
+                              GO = OO => {
+                                FO(EO.filter(((yO, EO) => EO !== OO))), RO({
+                                  key: `edit-${Math.min(OO,EO.length-2)}`,
                                   fallback: "add"
                                 })
                               },
-                              rY = (YY, QY) => {
-                                const lY = [...bY],
-                                  [HY] = lY.splice(YY, 1);
-                                lY.splice(YY + QY, 0, HY), LY(lY);
-                                DY({
-                                  key: `${QY<0?"up":"down"}-${YY+QY}`,
-                                  fallback: `edit-${YY+QY}`
+                              ZO = (OO, yO) => {
+                                const kO = [...EO],
+                                  [LO] = kO.splice(OO, 1);
+                                kO.splice(OO + yO, 0, LO), FO(kO);
+                                RO({
+                                  key: `${yO<0?"up":"down"}-${OO+yO}`,
+                                  fallback: `edit-${OO+yO}`
                                 })
                               };
-                            return (0, oY.jsxs)("section", {
-                              ref: GY,
+                            return (0, gO.jsxs)("section", {
+                              ref: KO,
                               className: "DocsPlayground DocsTextEditor",
                               "aria-label": "Styled text editor",
-                              children: [(0, oY.jsx)("header", {
+                              children: [(0, gO.jsx)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: (0, oY.jsxs)("div", {
-                                  children: [(0, oY.jsx)("div", {
+                                children: (0, gO.jsxs)("div", {
+                                  children: [(0, gO.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Styled text editor"
-                                  }), (0, oY.jsx)("div", {
+                                  }), (0, gO.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
                                   })]
                                 })
-                              }), (0, oY.jsx)("div", {
+                              }), (0, gO.jsx)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: AH.map((YY => (0, oY.jsx)("button", {
+                                children: FL.map((OO => (0, gO.jsx)("button", {
                                   type: "button",
-                                  className: vY()("DocsVariantChip", {
-                                    Active: AY === kQ(YY.parts)
+                                  className: zO()("DocsVariantChip", {
+                                    Active: cO === My(OO.parts)
                                   }),
                                   onClick: () => {
-                                    LY(YY.parts)
+                                    FO(OO.parts)
                                   },
-                                  children: YY.label
-                                }, YY.label)))
-                              }), (0, oY.jsx)(fH, {
-                                parts: bY,
+                                  children: OO.label
+                                }, OO.label)))
+                              }), (0, gO.jsx)(tL, {
+                                parts: EO,
                                 className: "DocsTextEditorPreview"
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsTextEditorBody",
-                                children: [(0, oY.jsxs)("div", {
+                                children: [(0, gO.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, oY.jsx)("div", {
+                                  children: [(0, gO.jsx)("div", {
                                     className: "DocsTextEditorPanelTitle",
                                     children: "Parts"
-                                  }), (0, oY.jsxs)("ol", {
+                                  }), (0, gO.jsxs)("ol", {
                                     className: "DocsTextParts",
-                                    children: [bY.map(((YY, QY) => {
-                                      const lY = IQ(YY);
-                                      return (0, oY.jsxs)("li", {
+                                    children: [EO.map(((OO, yO) => {
+                                      const kO = Yy(OO);
+                                      return (0, gO.jsxs)("li", {
                                         className: "DocsTextPart",
-                                        children: [(0, oY.jsxs)("button", {
+                                        children: [(0, gO.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextPartMain",
-                                          "data-focus-key": `edit-${QY}`,
-                                          "aria-label": `Edit part ${QY+1}, ${UQ[lY]}`,
+                                          "data-focus-key": `edit-${yO}`,
+                                          "aria-label": `Edit part ${yO+1}, ${Ny[kO]}`,
                                           onClick: () => {
-                                            CY(QY)
+                                            tO(yO)
                                           },
-                                          children: [(0, oY.jsx)("span", {
+                                          children: [(0, gO.jsx)("span", {
                                             className: "DocsTextPartKind",
-                                            children: UQ[lY]
-                                          }), (0, oY.jsx)(fH, {
-                                            parts: [YY],
+                                            children: Ny[kO]
+                                          }), (0, gO.jsx)(tL, {
+                                            parts: [OO],
                                             className: "DocsTextPartPreview"
-                                          }), "text" !== lY && (0, oY.jsx)("code", {
+                                          }), "text" !== kO && (0, gO.jsx)("code", {
                                             className: "DocsTextPartName",
-                                            children: RQ(YY)
+                                            children: Ay(OO)
                                           })]
-                                        }), (0, oY.jsxs)("span", {
+                                        }), (0, gO.jsxs)("span", {
                                           className: "DocsTextPartActions",
-                                          children: [(0, oY.jsx)("button", {
+                                          children: [(0, gO.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${QY+1} up`,
-                                            "data-focus-key": `up-${QY}`,
-                                            disabled: 0 === QY,
+                                            "aria-label": `Move part ${yO+1} up`,
+                                            "data-focus-key": `up-${yO}`,
+                                            disabled: 0 === yO,
                                             onClick: () => {
-                                              rY(QY, -1)
+                                              ZO(yO, -1)
                                             },
-                                            children: (0, oY.jsx)(xY, {
+                                            children: (0, gO.jsx)(bO, {
                                               name: "chevron-up"
                                             })
-                                          }), (0, oY.jsx)("button", {
+                                          }), (0, gO.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${QY+1} down`,
-                                            "data-focus-key": `down-${QY}`,
-                                            disabled: QY === bY.length - 1,
+                                            "aria-label": `Move part ${yO+1} down`,
+                                            "data-focus-key": `down-${yO}`,
+                                            disabled: yO === EO.length - 1,
                                             onClick: () => {
-                                              rY(QY, 1)
+                                              ZO(yO, 1)
                                             },
-                                            children: (0, oY.jsx)(xY, {
+                                            children: (0, gO.jsx)(bO, {
                                               name: "chevron-down"
                                             })
-                                          }), (0, oY.jsx)("button", {
+                                          }), (0, gO.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Remove part ${QY+1}`,
+                                            "aria-label": `Remove part ${yO+1}`,
                                             onClick: () => {
-                                              PY(QY)
+                                              GO(yO)
                                             },
-                                            children: (0, oY.jsx)(xY, {
+                                            children: (0, gO.jsx)(bO, {
                                               name: "cross"
                                             })
                                           })]
                                         })]
-                                      }, QY)
-                                    })), 0 === bY.length && (0, oY.jsx)("li", {
+                                      }, yO)
+                                    })), 0 === EO.length && (0, gO.jsx)("li", {
                                       className: "DocsTextPartsEmpty",
                                       children: "No parts yet. Add one below."
                                     })]
-                                  }), (0, oY.jsxs)("div", {
+                                  }), (0, gO.jsxs)("div", {
                                     className: "DocsTextAddPart",
-                                    onKeyDown: YY => {
-                                      "Escape" === YY.key && FY && (YY.stopPropagation(), KY(!1), DY({
+                                    onKeyDown: OO => {
+                                      "Escape" === OO.key && wO && (OO.stopPropagation(), DO(!1), RO({
                                         key: "add",
                                         fallback: "add"
                                       }))
                                     },
-                                    children: [(0, oY.jsxs)("button", {
+                                    children: [(0, gO.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextAddPartButton",
                                       "data-focus-key": "add",
-                                      "aria-expanded": FY,
+                                      "aria-expanded": wO,
                                       "aria-controls": "DocsTextAddPartMenu",
                                       onClick: () => {
-                                        KY(!FY)
+                                        DO(!wO)
                                       },
-                                      children: [(0, oY.jsx)(xY, {
+                                      children: [(0, gO.jsx)(bO, {
                                         name: "plus"
-                                      }), "Add a part", (0, oY.jsx)(xY, {
-                                        name: FY ? "chevron-up" : "chevron-down"
+                                      }), "Add a part", (0, gO.jsx)(bO, {
+                                        name: wO ? "chevron-up" : "chevron-down"
                                       })]
-                                    }), FY && (0, oY.jsx)("ul", {
+                                    }), wO && (0, gO.jsx)("ul", {
                                       id: "DocsTextAddPartMenu",
                                       className: "DocsTextAddPartMenu",
-                                      children: LH.map((YY => (0, oY.jsx)("li", {
-                                        children: (0, oY.jsx)("button", {
+                                      children: fL.map((OO => (0, gO.jsx)("li", {
+                                        children: (0, gO.jsx)("button", {
                                           type: "button",
                                           onClick: () => {
-                                            (YY => {
-                                              LY([...bY, NQ[YY]]), KY(!1), CY(bY.length)
-                                            })(YY)
+                                            (OO => {
+                                              FO([...EO, Iy[OO]]), DO(!1), tO(EO.length)
+                                            })(OO)
                                           },
-                                          children: UQ[YY]
+                                          children: Ny[OO]
                                         })
-                                      }, YY)))
+                                      }, OO)))
                                     })]
                                   })]
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, oY.jsxs)("div", {
+                                  children: [(0, gO.jsxs)("div", {
                                     className: "DocsTextEditorPanelTitle",
-                                    children: ["Code", (0, oY.jsxs)("button", {
+                                    children: ["Code", (0, gO.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextEditCodeButton",
-                                      "aria-pressed": pY,
+                                      "aria-pressed": QO,
                                       onClick: () => {
-                                        ZY(!pY)
+                                        hO(!QO)
                                       },
-                                      children: [(0, oY.jsx)(xY, {
-                                        name: pY ? "check" : "pencil"
-                                      }), pY ? "Done" : "Edit"]
+                                      children: [(0, gO.jsx)(bO, {
+                                        name: QO ? "check" : "pencil"
+                                      }), QO ? "Done" : "Edit"]
                                     })]
-                                  }), pY ? (0, oY.jsxs)(oY.Fragment, {
-                                    children: [(0, oY.jsx)("textarea", {
+                                  }), QO ? (0, gO.jsxs)(gO.Fragment, {
+                                    children: [(0, gO.jsx)("textarea", {
                                       className: "DocsPlaygroundInput",
-                                      value: qY,
+                                      value: nO,
                                       spellCheck: !1,
                                       "aria-label": "Styled text as code",
-                                      onChange: YY => {
-                                        BY(YY.target.value);
-                                        const QY = lb(YY.target.value);
-                                        yY(QY.error), QY.parts && HY(QY.parts)
+                                      onChange: OO => {
+                                        dO(OO.target.value);
+                                        const yO = kE(OO.target.value);
+                                        HO(yO.error), yO.parts && LO(yO.parts)
                                       }
-                                    }), VY && (0, oY.jsx)("p", {
+                                    }), BO && (0, gO.jsx)("p", {
                                       className: "DocsPlaygroundError",
-                                      children: VY
+                                      children: BO
                                     })]
-                                  }) : (0, oY.jsx)(mY, {
+                                  }) : (0, gO.jsx)(fO, {
                                     lang: "js",
-                                    code: `api.sendMessage(playerId, ${AY})`
+                                    code: `api.sendMessage(playerId, ${cO})`
                                   })]
                                 })]
-                              }), null !== fY && fY < bY.length && (0, oY.jsx)(GH, {
-                                parts: bY,
-                                index: fY,
-                                fontAwesomeIcons: QY,
-                                onChange: YY => {
-                                  ((YY, QY) => {
-                                    LY(bY.map(((bY, lY) => lY === YY ? QY : bY)))
-                                  })(fY, YY)
+                              }), null !== VO && VO < EO.length && (0, gO.jsx)(cL, {
+                                parts: EO,
+                                index: VO,
+                                fontAwesomeIcons: yO,
+                                onChange: OO => {
+                                  ((OO, yO) => {
+                                    FO(EO.map(((EO, kO) => kO === OO ? yO : EO)))
+                                  })(VO, OO)
                                 },
-                                fN: () => {
-                                  PY(fY), CY(null)
+                                pT: () => {
+                                  GO(VO), tO(null)
                                 },
                                 onClose: () => {
-                                  CY(null), DY({
-                                    key: `edit-${fY}`,
+                                  tO(null), RO({
+                                    key: `edit-${VO}`,
                                     fallback: "add"
                                   })
                                 }
                               })]
                             })
                           }
-                          var PH = bY(7531),
-                            rH = bY(7507),
-                            jH = bY(7523),
-                            cH = bY(7536),
-                            hH = bY(6488);
-                          const wH = 40,
-                            dH = 800,
-                            gH = 150,
-                            zH = 8e3,
-                            iH = 2e3;
+                          var ZL = EO(7329),
+                            vL = EO(7316),
+                            JL = EO(7324),
+                            pL = EO(7335),
+                            mL = EO(6302);
+                          const jL = 40,
+                            sL = 800,
+                            oL = 150,
+                            iL = 8e3,
+                            lL = 2e3;
 
-                          function uH(YY, QY) {
-                            return 12 * Math.log2(QY / YY)
+                          function TL(OO, yO) {
+                            return 12 * Math.log2(yO / OO)
                           }
 
-                          function OH(YY, QY) {
-                            return Math.round(YY * 2 ** (QY / 12) * 10) / 10
+                          function uL(OO, yO) {
+                            return Math.round(OO * 2 ** (yO / 12) * 10) / 10
                           }
 
-                          function WH(YY) {
-                            return `${YY} ms`
+                          function qL(OO) {
+                            return `${OO} ms`
                           }
 
-                          function tH(YY) {
-                            return `${YY} st`
+                          function xL(OO) {
+                            return `${OO} st`
                           }
-                          const EH = [{
+                          const NL = [{
                             key: "variationSemitones",
                             label: "Word variation",
                             max: 6
@@ -4002,768 +4002,768 @@ export const modules = {
                             max: 12
                           }];
 
-                          function UH(YY) {
+                          function IL(OO) {
                             let {
-                              synth: QY,
-                              onChange: bY
-                            } = YY;
-                            const lY = (0, PH.h)(QY);
-                            return (0, oY.jsxs)("div", {
+                              synth: yO,
+                              onChange: EO
+                            } = OO;
+                            const kO = (0, ZL.j)(yO);
+                            return (0, gO.jsxs)("div", {
                               className: "DocsVoiceControls",
-                              children: [(0, oY.jsxs)("div", {
+                              children: [(0, gO.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, oY.jsx)("div", {
+                                children: [(0, gO.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Voice"
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsControl",
-                                  children: [(0, oY.jsx)("div", {
+                                  children: [(0, gO.jsx)("div", {
                                     className: "DocsControlLabel",
-                                    children: (0, oY.jsx)("span", {
+                                    children: (0, gO.jsx)("span", {
                                       children: "Tone"
                                     })
-                                  }), (0, oY.jsx)("div", {
+                                  }), (0, gO.jsx)("div", {
                                     className: "DocsVoiceWaveforms",
-                                    children: PH.e.map((YY => (0, oY.jsx)("button", {
+                                    children: ZL.g.map((OO => (0, gO.jsx)("button", {
                                       type: "button",
-                                      className: vY()("DocsVariantChip", {
-                                        Active: QY.waveform === YY
+                                      className: zO()("DocsVariantChip", {
+                                        Active: yO.waveform === OO
                                       }),
-                                      "aria-pressed": QY.waveform === YY,
+                                      "aria-pressed": yO.waveform === OO,
                                       onClick: () => {
-                                        bY({
-                                          waveform: YY
+                                        EO({
+                                          waveform: OO
                                         })
                                       },
-                                      children: YY
-                                    }, YY)))
+                                      children: OO
+                                    }, OO)))
                                   })]
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Pitch",
                                   min: 0,
-                                  max: uH(wH, dH),
+                                  max: TL(jL, sL),
                                   step: .1,
-                                  value: uH(wH, QY.pitchHz),
-                                  format: () => `${QY.pitchHz} Hz`,
-                                  onChange: YY => {
-                                    bY({
-                                      pitchHz: OH(wH, YY)
+                                  value: TL(jL, yO.pitchHz),
+                                  format: () => `${yO.pitchHz} Hz`,
+                                  onChange: OO => {
+                                    EO({
+                                      pitchHz: uL(jL, OO)
                                     })
                                   }
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Time per syllable",
                                   min: 25,
                                   max: 200,
                                   step: 1,
-                                  value: QY.syllableMs,
-                                  format: WH,
-                                  onChange: YY => {
-                                    bY({
-                                      syllableMs: YY
+                                  value: yO.syllableMs,
+                                  format: qL,
+                                  onChange: OO => {
+                                    EO({
+                                      syllableMs: OO
                                     })
                                   }
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Volume",
                                   min: 0,
                                   max: 2,
                                   step: .05,
-                                  value: QY.volume,
-                                  onChange: YY => {
-                                    bY({
-                                      volume: YY
+                                  value: yO.volume,
+                                  onChange: OO => {
+                                    EO({
+                                      volume: OO
                                     })
                                   }
                                 })]
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, oY.jsx)("div", {
+                                children: [(0, gO.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Each blip"
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Length",
                                   min: 10,
                                   max: 300,
                                   step: 1,
-                                  value: QY.durationMs,
-                                  format: WH,
-                                  onChange: YY => {
-                                    bY({
-                                      durationMs: YY
+                                  value: yO.durationMs,
+                                  format: qL,
+                                  onChange: OO => {
+                                    EO({
+                                      durationMs: OO
                                     })
                                   }
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Fade in",
                                   min: 0,
-                                  max: lY.durationMs,
+                                  max: kO.durationMs,
                                   step: 1,
-                                  value: lY.attackMs,
-                                  format: WH,
-                                  onChange: YY => {
-                                    bY({
-                                      attackMs: YY
+                                  value: kO.attackMs,
+                                  format: qL,
+                                  onChange: OO => {
+                                    EO({
+                                      attackMs: OO
                                     })
                                   }
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Fade out",
                                   min: 0,
-                                  max: lY.durationMs - lY.attackMs,
+                                  max: kO.durationMs - kO.attackMs,
                                   step: 1,
-                                  value: lY.releaseMs,
-                                  format: WH,
-                                  onChange: YY => {
-                                    bY({
-                                      releaseMs: YY
+                                  value: kO.releaseMs,
+                                  format: qL,
+                                  onChange: OO => {
+                                    EO({
+                                      releaseMs: OO
                                     })
                                   }
-                                }), (0, oY.jsx)(Jl, {
+                                }), (0, gO.jsx)(Mk, {
                                   label: "Glide",
                                   min: -12,
                                   max: 12,
                                   step: .1,
-                                  value: QY.glideSemitones,
-                                  format: tH,
-                                  onChange: YY => {
-                                    bY({
-                                      glideSemitones: YY
+                                  value: yO.glideSemitones,
+                                  format: xL,
+                                  onChange: OO => {
+                                    EO({
+                                      glideSemitones: OO
                                     })
                                   }
-                                }), (0, oY.jsxs)("label", {
+                                }), (0, gO.jsxs)("label", {
                                   className: "DocsVoiceToggle",
-                                  children: [(0, oY.jsx)(hH.c, {
-                                    checked: null !== QY.lowpassHz,
-                                    onChange: YY => {
-                                      bY({
-                                        lowpassHz: YY.target.checked ? iH : null
+                                  children: [(0, gO.jsx)(mL.d, {
+                                    checked: null !== yO.lowpassHz,
+                                    onChange: OO => {
+                                      EO({
+                                        lowpassHz: OO.target.checked ? lL : null
                                       })
                                     }
-                                  }), (0, oY.jsx)("span", {
+                                  }), (0, gO.jsx)("span", {
                                     children: "Muffle with a filter"
                                   })]
-                                }), null !== QY.lowpassHz && (0, oY.jsx)(Jl, {
+                                }), null !== yO.lowpassHz && (0, gO.jsx)(Mk, {
                                   label: "Filter",
                                   min: 0,
-                                  max: uH(gH, zH),
+                                  max: TL(oL, iL),
                                   step: .1,
-                                  value: uH(gH, QY.lowpassHz),
-                                  format: () => `${QY.lowpassHz} Hz`,
-                                  onChange: YY => {
-                                    bY({
-                                      lowpassHz: OH(gH, YY)
+                                  value: TL(oL, yO.lowpassHz),
+                                  format: () => `${yO.lowpassHz} Hz`,
+                                  onChange: OO => {
+                                    EO({
+                                      lowpassHz: uL(oL, OO)
                                     })
                                   }
                                 })]
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, oY.jsx)("div", {
+                                children: [(0, gO.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Intonation"
-                                }), EH.map((YY => {
+                                }), NL.map((OO => {
                                   let {
-                                    key: lY,
-                                    label: HY,
-                                    max: vY
-                                  } = YY;
-                                  return (0, oY.jsx)(Jl, {
-                                    label: HY,
+                                    key: kO,
+                                    label: LO,
+                                    max: zO
+                                  } = OO;
+                                  return (0, gO.jsx)(Mk, {
+                                    label: LO,
                                     min: 0,
-                                    max: vY,
+                                    max: zO,
                                     step: .1,
-                                    value: QY.intonation[lY],
-                                    format: tH,
-                                    onChange: YY => {
-                                      bY({
+                                    value: yO.intonation[kO],
+                                    format: xL,
+                                    onChange: OO => {
+                                      EO({
                                         intonation: {
-                                          ...QY.intonation,
-                                          [lY]: YY
+                                          ...yO.intonation,
+                                          [kO]: OO
                                         }
                                       })
                                     }
-                                  }, lY)
+                                  }, kO)
                                 }))]
                               })]
                             })
                           }
-                          const NH = Object.keys(PH.g),
-                            IH = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+                          const YL = Object.keys(ZL.h),
+                            XL = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
 
-                          function sH(YY) {
-                            var QY;
-                            const bY = JSON.stringify((0, PH.h)(YY));
-                            return null !== (QY = NH.find((YY => JSON.stringify((0, PH.h)(PH.g[YY])) === bY))) && void 0 !== QY ? QY : null
+                          function aL(OO) {
+                            var yO;
+                            const EO = JSON.stringify((0, ZL.j)(OO));
+                            return null !== (yO = YL.find((OO => JSON.stringify((0, ZL.j)(ZL.h[OO])) === EO))) && void 0 !== yO ? yO : null
                           }
 
-                          function nH(YY) {
-                            let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-                            if ("object" !== typeof YY || null === YY) return JSON.stringify(YY);
-                            return `{\n${Object.entries(YY).map((YY=>{let[bY,lY]=YY;return`${QY}    ${bY}: ${nH(lY,`${QY}    `)},`})).join("\n")}\n${QY}}`
+                          function CL(OO) {
+                            let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof OO || null === OO) return JSON.stringify(OO);
+                            return `{\n${Object.entries(OO).map((OO=>{let[EO,kO]=OO;return`${yO}    ${EO}: ${CL(kO,`${yO}    `)},`})).join("\n")}\n${yO}}`
                           }
 
-                          function MH(YY, QY, bY) {
-                            const lY = sH(YY),
-                              HY = [`    line: ${JSON.stringify(QY)},`];
-                            return bY && HY.push(`    speakerName: ${JSON.stringify(bY)},`), HY.push("    voice,"), `const voice = ${lY?JSON.stringify(lY):nH((0,PH.h)(YY))}\n\napi.setClientOption(playerId, "dialogue", {\n${HY.join("\n")}\n})`
+                          function PL(OO, yO, EO) {
+                            const kO = aL(OO),
+                              LO = [`    line: ${JSON.stringify(yO)},`];
+                            return EO && LO.push(`    speakerName: ${JSON.stringify(EO)},`), LO.push("    voice,"), `const voice = ${kO?JSON.stringify(kO):CL((0,ZL.j)(OO))}\n\napi.setClientOption(playerId, "dialogue", {\n${LO.join("\n")}\n})`
                           }
-                          const aH = 400,
-                            XH = 90;
-                          let TH = null;
+                          const rL = 400,
+                            WL = 90;
+                          let AL = null;
 
-                          function RH(YY, QY, bY) {
-                            return TH ??= new AudioContext, TH.resume(), (0, cH.d)(TH, TH.destination, YY, QY, bY, (() => {}))
+                          function eL(OO, yO, EO) {
+                            return AL ??= new AudioContext, AL.resume(), (0, pL.e)(AL, AL.destination, OO, yO, EO, (() => {}))
                           }
 
-                          function SH() {
-                            const [YY, QY] = (0, lY.useState)(PH.g.regular), [bY, HY] = (0, lY.useState)(IH[0]), [qY, BY] = (0, lY.useState)("Innkeeper"), [VY, yY] = (0, lY.useState)(0), pY = pl((YY => YY.volume)), ZY = (0, lY.useRef)(null), fY = (0, lY.useRef)(0), CY = (0, lY.useRef)(0), FY = () => {
-                              var YY;
-                              null === (YY = ZY.current) || void 0 === YY || YY.call(ZY), ZY.current = null
+                          function SL() {
+                            const [OO, yO] = (0, kO.useState)(ZL.h.regular), [EO, LO] = (0, kO.useState)(XL[0]), [nO, dO] = (0, kO.useState)("Innkeeper"), [BO, HO] = (0, kO.useState)(0), QO = Qk((OO => OO.volume)), hO = (0, kO.useRef)(null), VO = (0, kO.useRef)(0), tO = (0, kO.useRef)(0), wO = () => {
+                              var OO;
+                              null === (OO = hO.current) || void 0 === OO || OO.call(hO), hO.current = null
                             };
-                            (0, lY.useEffect)((() => () => {
-                              var YY;
-                              null === (YY = ZY.current) || void 0 === YY || YY.call(ZY), window.clearTimeout(fY.current)
+                            (0, kO.useEffect)((() => () => {
+                              var OO;
+                              null === (OO = hO.current) || void 0 === OO || OO.call(hO), window.clearTimeout(VO.current)
                             }), []);
-                            const KY = (0, lY.useMemo)((() => ({
-                                line: bY,
-                                speakerName: qY || void 0,
-                                voice: YY
-                              })), [bY, qY, YY]),
-                              eY = (0, lY.useRef)(KY);
-                            eY.current = KY;
-                            const GY = sH(YY),
-                              AY = YY => {
-                                window.clearTimeout(fY.current), FY();
+                            const DO = (0, kO.useMemo)((() => ({
+                                line: EO,
+                                speakerName: nO || void 0,
+                                voice: OO
+                              })), [EO, nO, OO]),
+                              UO = (0, kO.useRef)(DO);
+                            UO.current = DO;
+                            const KO = aL(OO),
+                              cO = OO => {
+                                window.clearTimeout(VO.current), wO();
                                 const {
-                                  plan: QY,
-                                  synth: bY
-                                } = (0, jH.g)(YY);
-                                bY && (ZY.current = RH(bY, QY.blips, pY)), yY((YY => YY + 1))
+                                  plan: yO,
+                                  synth: EO
+                                } = (0, JL.h)(OO);
+                                EO && (hO.current = eL(EO, yO.blips, QO)), HO((OO => OO + 1))
                               },
-                              LY = MH(YY, bY, qY);
-                            return (0, oY.jsxs)("section", {
+                              FO = PL(OO, EO, nO);
+                            return (0, gO.jsxs)("section", {
                               className: "DocsPlayground DocsVoicePlayground",
                               "aria-label": "Voice playground",
-                              children: [(0, oY.jsxs)("header", {
+                              children: [(0, gO.jsxs)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: [(0, oY.jsxs)("div", {
-                                  children: [(0, oY.jsx)("div", {
+                                children: [(0, gO.jsxs)("div", {
+                                  children: [(0, gO.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Try it: voices"
-                                  }), (0, oY.jsx)("div", {
+                                  }), (0, gO.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Start from a preset and change it to suit your character. The line replays as you go."
                                   })]
-                                }), (0, oY.jsx)(DY, {
-                                  text: LY,
+                                }), (0, gO.jsx)(RO, {
+                                  text: FO,
                                   label: "Copy code"
                                 })]
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: [NH.map((YY => (0, oY.jsx)("button", {
+                                children: [YL.map((OO => (0, gO.jsx)("button", {
                                   type: "button",
-                                  className: vY()("DocsVariantChip", {
-                                    Active: GY === YY
+                                  className: zO()("DocsVariantChip", {
+                                    Active: KO === OO
                                   }),
-                                  "aria-pressed": GY === YY,
+                                  "aria-pressed": KO === OO,
                                   onClick: () => {
-                                    (YY => {
-                                      const bY = PH.g[YY];
-                                      QY(bY), AY({
-                                        ...KY,
-                                        voice: bY
+                                    (OO => {
+                                      const EO = ZL.h[OO];
+                                      yO(EO), cO({
+                                        ...DO,
+                                        voice: EO
                                       })
-                                    })(YY)
+                                    })(OO)
                                   },
-                                  children: YY
-                                }, YY))), !GY && (0, oY.jsx)("span", {
+                                  children: OO
+                                }, OO))), !KO && (0, gO.jsx)("span", {
                                   className: "DocsVariantChip Active DocsVoiceCustomChip",
                                   children: "custom"
                                 })]
-                              }), (0, oY.jsxs)("div", {
+                              }), (0, gO.jsxs)("div", {
                                 className: "DocsVoiceBody",
-                                children: [(0, oY.jsxs)("div", {
+                                children: [(0, gO.jsxs)("div", {
                                   className: "DocsVoiceScene",
-                                  children: [(0, oY.jsx)("div", {
+                                  children: [(0, gO.jsx)("div", {
                                     className: "DocsVoiceStage",
-                                    children: (0, oY.jsx)(rH.b, {
-                                      display: KY
-                                    }, VY)
-                                  }), (0, oY.jsxs)("form", {
+                                    children: (0, gO.jsx)(vL.d, {
+                                      display: DO
+                                    }, BO)
+                                  }), (0, gO.jsxs)("form", {
                                     className: "DocsVoiceLineRow",
-                                    onSubmit: YY => {
-                                      YY.preventDefault(), AY(KY)
+                                    onSubmit: OO => {
+                                      OO.preventDefault(), cO(DO)
                                     },
-                                    children: [(0, oY.jsx)("input", {
-                                      value: bY,
+                                    children: [(0, gO.jsx)("input", {
+                                      value: EO,
                                       "aria-label": "Line",
                                       placeholder: "Type a line to hear it",
-                                      onChange: YY => {
-                                        HY(YY.target.value)
+                                      onChange: OO => {
+                                        LO(OO.target.value)
                                       }
-                                    }), (0, oY.jsxs)("button", {
+                                    }), (0, gO.jsxs)("button", {
                                       type: "submit",
                                       className: "DocsVoiceSpeakButton",
-                                      children: [(0, oY.jsx)(xY, {
+                                      children: [(0, gO.jsx)(bO, {
                                         name: "play"
-                                      }), (0, oY.jsx)("span", {
+                                      }), (0, gO.jsx)("span", {
                                         children: "Speak"
                                       })]
                                     })]
-                                  }), (0, oY.jsx)("div", {
+                                  }), (0, gO.jsx)("div", {
                                     className: "DocsVoiceSamples",
-                                    children: IH.map((YY => (0, oY.jsx)("button", {
+                                    children: XL.map((OO => (0, gO.jsx)("button", {
                                       type: "button",
-                                      className: vY()("DocsVariantChip", {
-                                        Active: bY === YY
+                                      className: zO()("DocsVariantChip", {
+                                        Active: EO === OO
                                       }),
                                       onClick: () => {
-                                        var QY;
-                                        HY(QY = YY), AY({
-                                          ...KY,
-                                          line: QY
+                                        var yO;
+                                        LO(yO = OO), cO({
+                                          ...DO,
+                                          line: yO
                                         })
                                       },
-                                      children: YY
-                                    }, YY)))
-                                  }), (0, oY.jsxs)("label", {
+                                      children: OO
+                                    }, OO)))
+                                  }), (0, gO.jsxs)("label", {
                                     className: "DocsVoiceSpeaker",
-                                    children: [(0, oY.jsx)("span", {
+                                    children: [(0, gO.jsx)("span", {
                                       children: "Speaker"
-                                    }), (0, oY.jsx)("input", {
-                                      value: qY,
+                                    }), (0, gO.jsx)("input", {
+                                      value: nO,
                                       placeholder: "No name",
-                                      onChange: YY => {
-                                        BY(YY.target.value)
+                                      onChange: OO => {
+                                        dO(OO.target.value)
                                       }
                                     })]
                                   })]
-                                }), (0, oY.jsx)(UH, {
-                                  synth: YY,
-                                  onChange: bY => {
-                                    const lY = {
-                                      ...YY,
-                                      ...bY
+                                }), (0, gO.jsx)(IL, {
+                                  synth: OO,
+                                  onChange: EO => {
+                                    const kO = {
+                                      ...OO,
+                                      ...EO
                                     };
-                                    QY(lY);
-                                    const HY = {
-                                        ...KY,
-                                        voice: lY
+                                    yO(kO);
+                                    const LO = {
+                                        ...DO,
+                                        voice: kO
                                       },
-                                      vY = performance.now();
-                                    if (vY - CY.current >= XH) {
-                                      CY.current = vY, FY();
-                                      const YY = (0, jH.g)(HY).plan.blips[0];
-                                      YY && (ZY.current = RH((0, PH.h)(lY), [{
-                                        ...YY,
+                                      zO = performance.now();
+                                    if (zO - tO.current >= WL) {
+                                      tO.current = zO, wO();
+                                      const OO = (0, JL.h)(LO).plan.blips[0];
+                                      OO && (hO.current = eL((0, ZL.j)(kO), [{
+                                        ...OO,
                                         atMs: 0
-                                      }], pY))
+                                      }], QO))
                                     }
-                                    window.clearTimeout(fY.current), fY.current = window.setTimeout((() => {
-                                      AY(eY.current)
-                                    }), aH)
+                                    window.clearTimeout(VO.current), VO.current = window.setTimeout((() => {
+                                      cO(UO.current)
+                                    }), rL)
                                   }
                                 })]
-                              }), (0, oY.jsx)(mY, {
-                                code: LY,
+                              }), (0, gO.jsx)(fO, {
+                                code: FO,
                                 lang: "ts"
                               })]
                             })
                           }
-                          var JH = bY(7554);
-                          const kH = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
-                            Yv = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
-                            Qv = [
-                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${Yv}`, "g"), JH.m],
+                          var ML = EO(7348);
+                          const Oz = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            yz = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            Ez = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${yz}`, "g"), ML.o],
                               [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
-                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, JH.m]
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, ML.o]
                             ];
 
-                          function bv(YY) {
-                            return `${YY.pageId}#${YY.anchor}`
+                          function kz(OO) {
+                            return `${OO.pageId}#${OO.anchor}`
                           }
-                          let lv, Hv, vv;
+                          let Lz, zz, nz;
 
-                          function qv(YY) {
-                            const QY = (0, PY.h)(YY),
-                              bY = new Set;
-                            for (const [, , lY] of QY.matchAll(PY.e)) {
-                              const YY = lY.startsWith("#") ? IY(lY) : null,
-                                QY = YY ? bv({
-                                  pageId: YY.page.id,
-                                  anchor: YY.anchor
+                          function dz(OO) {
+                            const yO = (0, GO.k)(OO),
+                              EO = new Set;
+                            for (const [, , kO] of yO.matchAll(GO.d)) {
+                              const OO = kO.startsWith("#") ? YO(kO) : null,
+                                yO = OO ? kz({
+                                  pageId: OO.page.id,
+                                  anchor: OO.anchor
                                 }) : null;
-                              null !== QY && (lv || (lv = new Set(OY.flatMap((YY => hY(YY.layout) ? UY(YY).sections.map((QY => bv({
-                                pageId: YY.id,
-                                anchor: QY.heading.anchor
-                              }))) : [])))), lv).has(QY) && bY.add(QY)
+                              null !== yO && (Lz || (Lz = new Set(TO.flatMap((OO => pO(OO.layout) ? NO(OO).sections.map((yO => kz({
+                                pageId: OO.id,
+                                anchor: yO.heading.anchor
+                              }))) : [])))), Lz).has(yO) && EO.add(yO)
                             }
-                            for (const [, , lY] of QY.matchAll(kH)) {
-                              const YY = fQ(lY);
-                              YY && bY.add(bv(YY))
+                            for (const [, , kO] of yO.matchAll(Oz)) {
+                              const OO = Vy(kO);
+                              OO && EO.add(kz(OO))
                             }
-                            return bY
+                            return EO
                           }
 
-                          function Bv(YY, QY) {
-                            const bY = new Set,
-                              lY = function(YY) {
-                                return YY.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
-                              }(YY);
-                            for (const [, HY] of lY.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) bY.add(HY);
-                            for (const [HY, vY] of Qv)
-                              for (const [, YY] of(0, JH.f)(lY, HY, vY)) QY.has(YY) && bY.add(YY);
-                            return bY
+                          function Bz(OO, yO) {
+                            const EO = new Set,
+                              kO = function(OO) {
+                                return OO.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(OO);
+                            for (const [, LO] of kO.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) EO.add(LO);
+                            for (const [LO, zO] of Ez)
+                              for (const [, OO] of(0, ML.g)(kO, LO, zO)) yO.has(OO) && EO.add(OO);
+                            return EO
                           }
 
-                          function Vv(YY, QY, bY, lY) {
-                            const HY = YY.get(QY);
-                            HY ? !lY && HY.some((YY => YY.pageId === bY.pageId)) || HY.push(bY) : YY.set(QY, [bY])
+                          function Hz(OO, yO, EO, kO) {
+                            const LO = OO.get(yO);
+                            LO ? !kO && LO.some((OO => OO.pageId === EO.pageId)) || LO.push(EO) : OO.set(yO, [EO])
                           }
-                          const yv = /^[A-Za-z_$][\w$]*$/;
+                          const Qz = /^[A-Za-z_$][\w$]*$/;
 
-                          function pv(YY) {
-                            return yv.test(YY.name) ? YY.name : "options"
-                          }
-
-                          function Zv(YY, QY) {
-                            const bY = YY.params.map(pv).join(", ");
-                            return QY ? `${YY.name} = (${bY}) => {\n\t\n}` : `api.${YY.name}(${bY})`
+                          function hz(OO) {
+                            return Qz.test(OO.name) ? OO.name : "options"
                           }
 
-                          function fv(YY) {
+                          function Vz(OO, yO) {
+                            const EO = OO.params.map(hz).join(", ");
+                            return yO ? `${OO.name} = (${EO}) => {\n\t\n}` : `api.${OO.name}(${EO})`
+                          }
+
+                          function tz(OO) {
                             let {
-                              method: QY,
-                              isCallback: bY
-                            } = YY;
-                            return (0, oY.jsxs)("div", {
+                              method: yO,
+                              isCallback: EO
+                            } = OO;
+                            return (0, gO.jsxs)("div", {
                               className: "DocsSignature",
-                              children: [(0, oY.jsxs)("span", {
+                              children: [(0, gO.jsxs)("span", {
                                 className: "DocsSignatureCode",
-                                children: [bY ? (0, oY.jsxs)(oY.Fragment, {
-                                  children: [(0, oY.jsx)("span", {
+                                children: [EO ? (0, gO.jsxs)(gO.Fragment, {
+                                  children: [(0, gO.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: QY.name
-                                  }), (0, oY.jsx)("span", {
+                                    children: yO.name
+                                  }), (0, gO.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: " = ("
                                   })]
-                                }) : (0, oY.jsxs)(oY.Fragment, {
-                                  children: [(0, oY.jsx)("span", {
+                                }) : (0, gO.jsxs)(gO.Fragment, {
+                                  children: [(0, gO.jsx)("span", {
                                     className: "DocsSignatureObject",
                                     children: "api."
-                                  }), (0, oY.jsx)("span", {
+                                  }), (0, gO.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: QY.name
-                                  }), (0, oY.jsx)("span", {
+                                    children: yO.name
+                                  }), (0, gO.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: "("
                                   })]
-                                }), QY.params.map(((YY, bY) => (0, oY.jsxs)(lY.Fragment, {
-                                  children: [bY > 0 && (0, oY.jsx)("span", {
+                                }), yO.params.map(((OO, EO) => (0, gO.jsxs)(kO.Fragment, {
+                                  children: [EO > 0 && (0, gO.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: ", "
-                                  }), (0, oY.jsx)("a", {
+                                  }), (0, gO.jsx)("a", {
                                     className: "DocsSignatureParam",
-                                    href: `#${QY.name}-${pv(YY)}`,
-                                    children: YY.name
+                                    href: `#${yO.name}-${hz(OO)}`,
+                                    children: OO.name
                                   })]
-                                }, YY.name))), (0, oY.jsx)("span", {
+                                }, OO.name))), (0, gO.jsx)("span", {
                                   className: "DocsTypePunctuation",
-                                  children: bY ? ") => " : ")"
-                                }), bY && !QY.returns && (0, oY.jsx)("span", {
+                                  children: EO ? ") => " : ")"
+                                }), EO && !yO.returns && (0, gO.jsx)("span", {
                                   className: "DocsTypeKeyword",
                                   children: "void"
                                 })]
-                              }), QY.returns && QY.returns.type && (0, oY.jsxs)("span", {
+                              }), yO.returns && yO.returns.type && (0, gO.jsxs)("span", {
                                 className: "DocsSignatureReturns",
-                                children: [!bY && (0, oY.jsx)("span", {
+                                children: [!EO && (0, gO.jsx)("span", {
                                   className: "DocsSignatureArrow",
                                   children: "\u2192"
-                                }), (0, oY.jsx)(jQ, {
-                                  type: QY.returns.type
+                                }), (0, gO.jsx)(vy, {
+                                  type: yO.returns.type
                                 })]
                               })]
                             })
                           }
 
-                          function Cv(YY) {
+                          function gz(OO) {
                             let {
-                              title: QY,
-                              references: bY
-                            } = YY;
-                            const HY = (0, lY.useContext)(oQ);
-                            return (0, oY.jsxs)("div", {
+                              title: yO,
+                              references: EO
+                            } = OO;
+                            const LO = (0, kO.useContext)(gy);
+                            return (0, gO.jsxs)("div", {
                               className: "DocsCardReferences",
-                              children: [(0, oY.jsx)("span", {
+                              children: [(0, gO.jsx)("span", {
                                 className: "DocsCardReferencesTitle",
-                                children: QY
-                              }), bY.map((YY => (0, oY.jsx)(qY.c, {
-                                to: nY(HY, tY(YY.pageId), YY.anchor),
-                                children: YY.label
-                              }, `${YY.pageId}#${YY.anchor}`)))]
+                                children: yO
+                              }), EO.map((OO => (0, gO.jsx)(nO.c, {
+                                to: aO(LO, qO(OO.pageId), OO.anchor),
+                                children: OO.label
+                              }, `${OO.pageId}#${OO.anchor}`)))]
                             })
                           }
 
-                          function ov(YY) {
-                            var QY, bY;
+                          function wz(OO) {
+                            var yO, EO;
                             let {
-                              pageId: lY,
-                              anchor: HY
-                            } = YY;
-                            const vY = bv({
-                                pageId: lY,
-                                anchor: HY
+                              pageId: kO,
+                              anchor: LO
+                            } = OO;
+                            const zO = kz({
+                                pageId: kO,
+                                anchor: LO
                               }),
-                              qY = null !== (QY = function() {
-                                if (!vv) {
-                                  vv = new Map;
-                                  const lY = new Set(OY.filter((YY => "callbacks" === YY.layout)).flatMap((YY => UY(YY).sections.map((YY => YY.heading.text)))));
-                                  for (const HY of OY)
-                                    if ("article" === HY.layout || "snippets" === HY.layout)
-                                      for (const vY of (0, PY.u)(UY(HY)))
+                              nO = null !== (yO = function() {
+                                if (!nz) {
+                                  nz = new Map;
+                                  const kO = new Set(TO.filter((OO => "callbacks" === OO.layout)).flatMap((OO => NO(OO).sections.map((OO => OO.heading.text)))));
+                                  for (const LO of TO)
+                                    if ("article" === LO.layout || "snippets" === LO.layout)
+                                      for (const zO of (0, GO.v)(NO(LO)))
                                         for (const {
-                                            code: qY
+                                            code: nO
                                           }
-                                          of(0, PY.i)(vY.blocks))
-                                          for (const BY of Bv(qY, lY)) {
-                                            const lY = ZQ().get(BY);
-                                            if (lY) {
-                                              var YY, QY, bY;
-                                              const qY = {
-                                                pageId: HY.id,
-                                                anchor: null !== (YY = null === (QY = vY.heading) || void 0 === QY ? void 0 : QY.anchor) && void 0 !== YY ? YY : "",
-                                                label: null !== (bY = HY.navTitle) && void 0 !== bY ? bY : HY.title
+                                          of(0, GO.n)(zO.blocks))
+                                          for (const dO of Bz(nO, kO)) {
+                                            const kO = hy().get(dO);
+                                            if (kO) {
+                                              var OO, yO, EO;
+                                              const nO = {
+                                                pageId: LO.id,
+                                                anchor: null !== (OO = null === (yO = zO.heading) || void 0 === yO ? void 0 : yO.anchor) && void 0 !== OO ? OO : "",
+                                                label: null !== (EO = LO.navTitle) && void 0 !== EO ? EO : LO.title
                                               };
-                                              Vv(vv, bv(lY), qY, !1)
+                                              Hz(nz, kz(kO), nO, !1)
                                             }
                                           }
                                 }
-                                return vv
-                              }().get(vY)) && void 0 !== QY ? QY : [],
-                              BY = null !== (bY = function() {
-                                if (!Hv) {
-                                  Hv = new Map;
-                                  const YY = tY("changelog");
-                                  for (const QY of UY(YY).sections) {
-                                    const bY = new Set(QY.blocks.flatMap((YY => [...qv(YY)])));
-                                    for (const lY of bY) {
-                                      const bY = {
-                                        pageId: YY.id,
-                                        anchor: QY.heading.anchor,
-                                        label: QY.heading.text
+                                return nz
+                              }().get(zO)) && void 0 !== yO ? yO : [],
+                              dO = null !== (EO = function() {
+                                if (!zz) {
+                                  zz = new Map;
+                                  const OO = qO("changelog");
+                                  for (const yO of NO(OO).sections) {
+                                    const EO = new Set(yO.blocks.flatMap((OO => [...dz(OO)])));
+                                    for (const kO of EO) {
+                                      const EO = {
+                                        pageId: OO.id,
+                                        anchor: yO.heading.anchor,
+                                        label: yO.heading.text
                                       };
-                                      Vv(Hv, lY, bY, !0)
+                                      Hz(zz, kO, EO, !0)
                                     }
                                   }
                                 }
-                                return Hv
-                              }().get(vY)) && void 0 !== bY ? bY : [];
-                            return 0 === qY.length && 0 === BY.length ? null : (0, oY.jsxs)("footer", {
+                                return zz
+                              }().get(zO)) && void 0 !== EO ? EO : [];
+                            return 0 === nO.length && 0 === dO.length ? null : (0, gO.jsxs)("footer", {
                               className: "DocsCardFooter",
-                              children: [qY.length > 0 && (0, oY.jsx)(Cv, {
+                              children: [nO.length > 0 && (0, gO.jsx)(gz, {
                                 title: "Used in",
-                                references: qY
-                              }), BY.length > 0 && (0, oY.jsx)(Cv, {
+                                references: nO
+                              }), dO.length > 0 && (0, gO.jsx)(gz, {
                                 title: "Changelog",
-                                references: BY
+                                references: dO
                               })]
                             })
                           }
 
-                          function Fv(YY) {
+                          function bz(OO) {
                             let {
-                              method: QY,
-                              pageId: bY,
-                              anchor: lY,
-                              isCallback: HY
-                            } = YY;
-                            const vY = HY ? void 0 : BQ().get(QY.name),
-                              qY = QY.description.length > 0 || null === vY || void 0 === vY || !vY.description ? QY.description : (0, PY.z)(vY.description);
-                            return (0, oY.jsxs)("article", {
+                              method: yO,
+                              pageId: EO,
+                              anchor: kO,
+                              isCallback: LO
+                            } = OO;
+                            const zO = LO ? void 0 : dy().get(yO.name),
+                              nO = yO.description.length > 0 || null === zO || void 0 === zO || !zO.description ? yO.description : (0, GO.A)(zO.description);
+                            return (0, gO.jsxs)("article", {
                               className: "DocsCard DocsMethodCard",
-                              children: [(0, oY.jsxs)("header", {
+                              children: [(0, gO.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, oY.jsx)(yb, {
+                                children: [(0, gO.jsx)(HE, {
                                   level: 2,
-                                  text: QY.name,
-                                  anchor: lY,
+                                  text: yO.name,
+                                  anchor: kO,
                                   className: "DocsCardTitle"
-                                }), (0, oY.jsx)(DY, {
-                                  text: Zv(QY, HY),
-                                  label: HY ? "Copy handler" : "Copy call",
+                                }), (0, gO.jsx)(RO, {
+                                  text: Vz(yO, LO),
+                                  label: LO ? "Copy handler" : "Copy call",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, oY.jsx)(fv, {
-                                method: QY,
-                                isCallback: HY
-                              }), vY && null !== vY.deprecation && (0, oY.jsxs)("aside", {
+                              }), (0, gO.jsx)(tz, {
+                                method: yO,
+                                isCallback: LO
+                              }), zO && null !== zO.deprecation && (0, gO.jsxs)("aside", {
                                 className: "DocsCallout warning DocsDeprecation",
-                                children: [(0, oY.jsx)("strong", {
+                                children: [(0, gO.jsx)("strong", {
                                   children: "Deprecated"
-                                }), vY.deprecation && (0, oY.jsxs)(oY.Fragment, {
-                                  children: [": ", (0, oY.jsx)(mQ, {
-                                    text: (BY = vY.deprecation, (0, JH.s)(BY, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, JH.k)("`\\w"), (YY => {
-                                      let [QY] = YY;
-                                      return ZQ().has(QY) ? `\`${QY}\`` : QY
+                                }), zO.deprecation && (0, gO.jsxs)(gO.Fragment, {
+                                  children: [": ", (0, gO.jsx)(fy, {
+                                    text: (dO = zO.deprecation, (0, ML.t)(dO, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, ML.n)("`\\w"), (OO => {
+                                      let [yO] = OO;
+                                      return hy().has(yO) ? `\`${yO}\`` : yO
                                     })))
                                   })]
                                 })]
-                              }), qY.length > 0 && (0, oY.jsx)("div", {
+                              }), nO.length > 0 && (0, gO.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, oY.jsx)(Cb, {
-                                  blocks: qY
+                                children: (0, gO.jsx)(tE, {
+                                  blocks: nO
                                 })
-                              }), QY.params.length > 0 && (0, oY.jsxs)("section", {
+                              }), yO.params.length > 0 && (0, gO.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, oY.jsx)("h3", {
+                                children: [(0, gO.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Parameters"
-                                }), (0, oY.jsx)("dl", {
+                                }), (0, gO.jsx)("dl", {
                                   className: "DocsParamList",
-                                  children: QY.params.map((YY => (0, oY.jsxs)("div", {
-                                    id: `${QY.name}-${pv(YY)}`,
+                                  children: yO.params.map((OO => (0, gO.jsxs)("div", {
+                                    id: `${yO.name}-${hz(OO)}`,
                                     className: "DocsParam",
-                                    children: [(0, oY.jsxs)("dt", {
-                                      children: [(0, oY.jsx)("code", {
+                                    children: [(0, gO.jsxs)("dt", {
+                                      children: [(0, gO.jsx)("code", {
                                         className: "DocsParamName",
-                                        children: YY.name
-                                      }), (0, oY.jsx)(jQ, {
-                                        type: YY.type
+                                        children: OO.name
+                                      }), (0, gO.jsx)(vy, {
+                                        type: OO.type
                                       })]
-                                    }), YY.description && (0, oY.jsx)("dd", {
-                                      children: (0, oY.jsx)(mQ, {
-                                        text: YY.description
+                                    }), OO.description && (0, gO.jsx)("dd", {
+                                      children: (0, gO.jsx)(fy, {
+                                        text: OO.description
                                       })
                                     })]
-                                  }, YY.name)))
+                                  }, OO.name)))
                                 })]
-                              }), QY.returns && (QY.returns.type || QY.returns.description.length > 0) && (0, oY.jsxs)("section", {
+                              }), yO.returns && (yO.returns.type || yO.returns.description.length > 0) && (0, gO.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, oY.jsx)("h3", {
+                                children: [(0, gO.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Returns"
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsReturns",
-                                  children: [QY.returns.type && (0, oY.jsx)(jQ, {
-                                    type: QY.returns.type
-                                  }), QY.returns.description.length > 0 && (0, oY.jsx)("div", {
+                                  children: [yO.returns.type && (0, gO.jsx)(vy, {
+                                    type: yO.returns.type
+                                  }), yO.returns.description.length > 0 && (0, gO.jsx)("div", {
                                     className: "DocsProse",
-                                    children: (0, oY.jsx)(Cb, {
-                                      blocks: QY.returns.description
+                                    children: (0, gO.jsx)(tE, {
+                                      blocks: yO.returns.description
                                     })
                                   })]
                                 })]
-                              }), (0, oY.jsx)(ov, {
-                                pageId: bY,
-                                anchor: lY
+                              }), (0, gO.jsx)(wz, {
+                                pageId: EO,
+                                anchor: kO
                               })]
                             });
-                            var BY
+                            var dO
                           }
 
-                          function xv(YY) {
-                            var QY;
-                            return null !== YY.defaultValue && "undefined" !== YY.defaultValue ? YY.defaultValue : null !== (QY = YY.example) && void 0 !== QY ? QY : "value"
+                          function Dz(OO) {
+                            var yO;
+                            return null !== OO.defaultValue && "undefined" !== OO.defaultValue ? OO.defaultValue : null !== (yO = OO.example) && void 0 !== yO ? yO : "value"
                           }
 
-                          function Kv(YY) {
+                          function Uz(OO) {
                             let {
-                              setting: QY,
-                              pageId: bY,
-                              anchor: lY,
-                              setterSnippet: HY
-                            } = YY;
-                            const vY = null === QY.defaultValue ? null : eQ(QY.defaultValue);
-                            return (0, oY.jsxs)("article", {
+                              setting: yO,
+                              pageId: EO,
+                              anchor: kO,
+                              setterSnippet: LO
+                            } = OO;
+                            const zO = null === yO.defaultValue ? null : Uy(yO.defaultValue);
+                            return (0, gO.jsxs)("article", {
                               className: "DocsCard DocsSettingCard",
-                              children: [(0, oY.jsxs)("header", {
+                              children: [(0, gO.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, oY.jsx)(yb, {
+                                children: [(0, gO.jsx)(HE, {
                                   level: 2,
-                                  text: QY.name,
-                                  anchor: lY,
+                                  text: yO.name,
+                                  anchor: kO,
                                   className: "DocsCardTitle"
-                                }), (0, oY.jsx)(DY, {
-                                  text: HY(QY.name, xv(QY)),
+                                }), (0, gO.jsx)(RO, {
+                                  text: LO(yO.name, Dz(yO)),
                                   label: "Copy setter",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, oY.jsxs)("dl", {
+                              }), (0, gO.jsxs)("dl", {
                                 className: "DocsSettingFacts",
-                                children: [(0, oY.jsxs)("div", {
-                                  children: [(0, oY.jsx)("dt", {
+                                children: [(0, gO.jsxs)("div", {
+                                  children: [(0, gO.jsx)("dt", {
                                     children: "Type"
-                                  }), (0, oY.jsx)("dd", {
-                                    children: (0, oY.jsx)(jQ, {
-                                      type: QY.type
+                                  }), (0, gO.jsx)("dd", {
+                                    children: (0, gO.jsx)(vy, {
+                                      type: yO.type
                                     })
                                   })]
-                                }), null !== QY.defaultValue && (0, oY.jsxs)("div", {
-                                  children: [(0, oY.jsx)("dt", {
+                                }), null !== yO.defaultValue && (0, gO.jsxs)("div", {
+                                  children: [(0, gO.jsx)("dt", {
                                     children: "Default"
-                                  }), (0, oY.jsx)("dd", {
-                                    children: (0, oY.jsxs)("code", {
+                                  }), (0, gO.jsx)("dd", {
+                                    children: (0, gO.jsxs)("code", {
                                       className: "DocsInlineCode DocsDefaultValue",
-                                      children: [vY && (0, oY.jsx)(DQ, {
-                                        colour: vY
-                                      }), QY.defaultValue]
+                                      children: [zO && (0, gO.jsx)(Ry, {
+                                        colour: zO
+                                      }), yO.defaultValue]
                                     })
                                   })]
-                                }), null !== QY.example && (0, oY.jsxs)("div", {
-                                  children: [(0, oY.jsx)("dt", {
+                                }), null !== yO.example && (0, gO.jsxs)("div", {
+                                  children: [(0, gO.jsx)("dt", {
                                     children: "Example"
-                                  }), (0, oY.jsx)("dd", {
-                                    children: (0, oY.jsx)("code", {
+                                  }), (0, gO.jsx)("dd", {
+                                    children: (0, gO.jsx)("code", {
                                       className: "DocsInlineCode",
-                                      children: QY.example
+                                      children: yO.example
                                     })
                                   })]
                                 })]
-                              }), QY.description.length > 0 && (0, oY.jsx)("div", {
+                              }), yO.description.length > 0 && (0, gO.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, oY.jsx)(Cb, {
-                                  blocks: QY.description
+                                children: (0, gO.jsx)(tE, {
+                                  blocks: yO.description
                                 })
-                              }), (0, oY.jsx)(ov, {
-                                pageId: bY,
-                                anchor: lY
+                              }), (0, gO.jsx)(wz, {
+                                pageId: EO,
+                                anchor: kO
                               })]
                             })
                           }
 
-                          function ev(YY) {
+                          function Rz(OO) {
                             let {
-                              section: QY
-                            } = YY;
-                            return (0, oY.jsxs)("article", {
+                              section: yO
+                            } = OO;
+                            return (0, gO.jsxs)("article", {
                               className: "DocsCard DocsSnippetCard",
-                              children: [(0, oY.jsx)(yb, {
+                              children: [(0, gO.jsx)(HE, {
                                 level: 2,
-                                text: QY.heading.text,
-                                anchor: QY.heading.anchor,
+                                text: yO.heading.text,
+                                anchor: yO.heading.anchor,
                                 className: "DocsCardTitle"
-                              }), (0, oY.jsx)("div", {
+                              }), (0, gO.jsx)("div", {
                                 className: "DocsProse",
-                                children: (0, oY.jsx)(Cb, {
-                                  blocks: QY.blocks
+                                children: (0, gO.jsx)(tE, {
+                                  blocks: yO.blocks
                                 })
                               })]
                             })
                           }
 
-                          function Dv(YY) {
+                          function Kz(OO) {
                             let {
-                              section: QY
-                            } = YY;
-                            return (0, oY.jsxs)("section", {
+                              section: yO
+                            } = OO;
+                            return (0, gO.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, oY.jsx)(yb, {
-                                level: QY.heading.level,
-                                text: QY.heading.text,
-                                anchor: QY.heading.anchor
-                              }), (0, oY.jsx)(Cb, {
-                                blocks: QY.blocks
+                              children: [(0, gO.jsx)(HE, {
+                                level: yO.heading.level,
+                                text: yO.heading.text,
+                                anchor: yO.heading.anchor
+                              }), (0, gO.jsx)(tE, {
+                                blocks: yO.blocks
                               })]
                             })
                           }
-                          const Gv = {
+                          const cz = {
                             methods: "methods",
                             callbacks: "callbacks",
                             settings: "settings",
@@ -4772,337 +4772,337 @@ export const modules = {
                             article: "sections"
                           };
 
-                          function Av(YY) {
+                          function Fz(OO) {
                             let {
-                              page: QY,
-                              section: bY
-                            } = YY;
-                            if ("methods" === QY.layout || "callbacks" === QY.layout) return (0, oY.jsx)(Fv, {
-                              method: mb(bY),
-                              pageId: QY.id,
-                              anchor: bY.heading.anchor,
-                              isCallback: "callbacks" === QY.layout
+                              page: yO,
+                              section: EO
+                            } = OO;
+                            if ("methods" === yO.layout || "callbacks" === yO.layout) return (0, gO.jsx)(bz, {
+                              method: fE(EO),
+                              pageId: yO.id,
+                              anchor: EO.heading.anchor,
+                              isCallback: "callbacks" === yO.layout
                             });
-                            if ("settings" === QY.layout) {
-                              const YY = function(YY) {
-                                const QY = {
-                                  name: YY.heading.text,
+                            if ("settings" === yO.layout) {
+                              const OO = function(OO) {
+                                const yO = {
+                                  name: OO.heading.text,
                                   type: "",
                                   defaultValue: null,
                                   example: null,
                                   description: []
                                 };
-                                for (const lY of YY.blocks) {
-                                  var bY;
-                                  if (Lb(lY)) continue;
-                                  const YY = "paragraph" === lY.kind ? lY.text.match(Pb) : null;
-                                  if (!YY) {
-                                    QY.description.push(lY);
+                                for (const kO of OO.blocks) {
+                                  var EO;
+                                  if (FE(kO)) continue;
+                                  const OO = "paragraph" === kO.kind ? kO.text.match(GE) : null;
+                                  if (!OO) {
+                                    yO.description.push(kO);
                                     continue
                                   }
-                                  const HY = null !== (bY = Ab(YY[2])) && void 0 !== bY ? bY : YY[2];
-                                  "Type" === YY[1] ? QY.type = HY : "Default" === YY[1] ? QY.defaultValue = HY : "" !== HY && (QY.example = HY)
+                                  const LO = null !== (EO = cE(OO[2])) && void 0 !== EO ? EO : OO[2];
+                                  "Type" === OO[1] ? yO.type = LO : "Default" === OO[1] ? yO.defaultValue = LO : "" !== LO && (yO.example = LO)
                                 }
-                                return QY.type ? QY : null
-                              }(bY);
-                              if (YY) return (0, oY.jsx)(Kv, {
-                                setting: YY,
-                                pageId: QY.id,
-                                anchor: bY.heading.anchor,
-                                setterSnippet: QY.setterSnippet
+                                return yO.type ? yO : null
+                              }(EO);
+                              if (OO) return (0, gO.jsx)(Uz, {
+                                setting: OO,
+                                pageId: yO.id,
+                                anchor: EO.heading.anchor,
+                                setterSnippet: yO.setterSnippet
                               })
                             }
-                            return "snippets" === QY.layout ? (0, oY.jsx)(ev, {
-                              section: bY
-                            }) : "changelog" === QY.layout ? (0, oY.jsxs)("section", {
+                            return "snippets" === yO.layout ? (0, gO.jsx)(Rz, {
+                              section: EO
+                            }) : "changelog" === yO.layout ? (0, gO.jsxs)("section", {
                               className: "DocsChangelogEntry",
-                              children: [(0, oY.jsx)("div", {
+                              children: [(0, gO.jsx)("div", {
                                 className: "DocsChangelogDate",
-                                children: (0, oY.jsx)(yb, {
+                                children: (0, gO.jsx)(HE, {
                                   level: 2,
-                                  text: bY.heading.text,
-                                  anchor: bY.heading.anchor
+                                  text: EO.heading.text,
+                                  anchor: EO.heading.anchor
                                 })
-                              }), (0, oY.jsx)("div", {
+                              }), (0, gO.jsx)("div", {
                                 className: "DocsProse DocsChangelogBody",
-                                children: (0, oY.jsx)(Cb, {
-                                  blocks: rb(bY.blocks)
+                                children: (0, gO.jsx)(tE, {
+                                  blocks: ZE(EO.blocks)
                                 })
                               })]
-                            }) : QY.gallery ? (0, oY.jsxs)("section", {
+                            }) : yO.gallery ? (0, gO.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, oY.jsx)(yb, {
-                                level: bY.heading.level,
-                                text: bY.heading.text,
-                                anchor: bY.heading.anchor
-                              }), (0, oY.jsx)(jl, {
-                                kind: QY.gallery,
-                                content: UY(QY),
-                                blocks: bY.blocks
+                              children: [(0, gO.jsx)(HE, {
+                                level: EO.heading.level,
+                                text: EO.heading.text,
+                                anchor: EO.heading.anchor
+                              }), (0, gO.jsx)(vk, {
+                                kind: yO.gallery,
+                                content: NO(yO),
+                                blocks: EO.blocks
                               })]
-                            }) : (0, oY.jsx)(Dv, {
-                              section: bY
+                            }) : (0, gO.jsx)(Kz, {
+                              section: EO
                             })
                           }
 
-                          function Lv(YY) {
+                          function fz(OO) {
                             let {
-                              page: QY,
-                              onTocChange: bY
-                            } = YY;
-                            const HY = UY(QY),
-                              [vY, qY] = (0, lY.useState)(""),
-                              BY = "article" !== QY.layout,
-                              VY = xb(QY.gallery) ? QY.gallery : null,
-                              yY = null !== VY,
-                              pY = vY.trim().toLowerCase(),
-                              ZY = (0, lY.useRef)(null),
-                              fY = (0, lY.useCallback)((YY => {
-                                var QY;
-                                null === (QY = ZY.current) || void 0 === QY || QY.preview(YY)
+                              page: yO,
+                              onTocChange: EO
+                            } = OO;
+                            const LO = NO(yO),
+                              [zO, nO] = (0, kO.useState)(""),
+                              dO = "article" !== yO.layout,
+                              BO = bE(yO.gallery) ? yO.gallery : null,
+                              HO = null !== BO,
+                              QO = zO.trim().toLowerCase(),
+                              hO = (0, kO.useRef)(null),
+                              VO = (0, kO.useCallback)((OO => {
+                                var yO;
+                                null === (yO = hO.current) || void 0 === yO || yO.preview(OO)
                               }), []),
-                              CY = (0, lY.useMemo)((() => {
-                                if (!QY.hasParticlePlayground) return [];
-                                const YY = wb(HY.intro).find((YY => "names" === YY.kind && !YY.names.some((YY => null !== Eb(YY.name)))));
-                                return "names" === (null === YY || void 0 === YY ? void 0 : YY.kind) ? YY.names.map((YY => YY.name)) : []
-                              }), [QY, HY]),
-                              FY = (0, lY.useMemo)((() => {
-                                if (!QY.hasTextPlayground) return [];
-                                const YY = HY.sections.flatMap((YY => YY.blocks.flatMap((YY => {
-                                  var QY;
-                                  return (null !== (QY = hb(YY)) && void 0 !== QY ? QY : []).flatMap((YY => EQ(YY.name) ? [YY.name] : []))
+                              tO = (0, kO.useMemo)((() => {
+                                if (!yO.hasParticlePlayground) return [];
+                                const OO = mE(LO.intro).find((OO => "names" === OO.kind && !OO.names.some((OO => null !== xE(OO.name)))));
+                                return "names" === (null === OO || void 0 === OO ? void 0 : OO.kind) ? OO.names.map((OO => OO.name)) : []
+                              }), [yO, LO]),
+                              wO = (0, kO.useMemo)((() => {
+                                if (!yO.hasTextPlayground) return [];
+                                const OO = LO.sections.flatMap((OO => OO.blocks.flatMap((OO => {
+                                  var yO;
+                                  return (null !== (yO = pE(OO)) && void 0 !== yO ? yO : []).flatMap((OO => xy(OO.name) ? [OO.name] : []))
                                 }))));
-                                return [...new Set(YY)]
-                              }), [QY, HY]),
-                              xY = (0, lY.useMemo)((() => pY ? HY.sections.filter((YY => function(YY, QY) {
-                                return !!YY.heading.text.toLowerCase().includes(QY) || YY.blocks.some((YY => (0, PY.h)(YY).toLowerCase().includes(QY)))
-                              }(YY, pY))) : HY.sections), [HY, pY]),
-                              KY = (0, lY.useMemo)((() => function(YY, QY) {
-                                return "article" !== YY.layout ? QY.map((YY => ({
-                                  anchor: YY.heading.anchor,
-                                  text: YY.heading.text,
+                                return [...new Set(OO)]
+                              }), [yO, LO]),
+                              bO = (0, kO.useMemo)((() => QO ? LO.sections.filter((OO => function(OO, yO) {
+                                return !!OO.heading.text.toLowerCase().includes(yO) || OO.blocks.some((OO => (0, GO.k)(OO).toLowerCase().includes(yO)))
+                              }(OO, QO))) : LO.sections), [LO, QO]),
+                              DO = (0, kO.useMemo)((() => function(OO, yO) {
+                                return "article" !== OO.layout ? yO.map((OO => ({
+                                  anchor: OO.heading.anchor,
+                                  text: OO.heading.text,
                                   level: 2
-                                }))) : QY.flatMap((YY => {
-                                  const QY = YY.blocks.flatMap((YY => "heading" === YY.kind && 3 === YY.level ? [{
-                                    anchor: YY.anchor,
-                                    text: YY.text,
+                                }))) : yO.flatMap((OO => {
+                                  const yO = OO.blocks.flatMap((OO => "heading" === OO.kind && 3 === OO.level ? [{
+                                    anchor: OO.anchor,
+                                    text: OO.text,
                                     level: 3
                                   }] : []));
                                   return [{
-                                    anchor: YY.heading.anchor,
-                                    text: YY.heading.text,
+                                    anchor: OO.heading.anchor,
+                                    text: OO.heading.text,
                                     level: 2
-                                  }, ...QY]
+                                  }, ...yO]
                                 }))
-                              }(QY, xY)), [QY, xY]);
-                            return (0, lY.useEffect)((() => {
-                              bY(KY)
-                            }), [KY, bY]), (0, oY.jsxs)("article", {
+                              }(yO, bO)), [yO, bO]);
+                            return (0, kO.useEffect)((() => {
+                              EO(DO)
+                            }), [DO, EO]), (0, gO.jsxs)("article", {
                               className: "DocsPage",
-                              children: [(0, oY.jsxs)("header", {
+                              children: [(0, gO.jsxs)("header", {
                                 className: "DocsPageHeader",
-                                children: [(0, oY.jsx)("h1", {
+                                children: [(0, gO.jsx)("h1", {
                                   className: "DocsPageTitle",
-                                  children: HY.title || QY.title
-                                }), (0, oY.jsx)("p", {
+                                  children: LO.title || yO.title
+                                }), (0, gO.jsx)("p", {
                                   className: "DocsPageSummary",
-                                  children: QY.summary
-                                }), (0, oY.jsx)(Tl, {
-                                  page: QY
-                                }), BY && (0, oY.jsx)("div", {
+                                  children: yO.summary
+                                }), (0, gO.jsx)(Ak, {
+                                  page: yO
+                                }), dO && (0, gO.jsx)("div", {
                                   className: "DocsPageStats",
-                                  children: (0, oY.jsxs)("span", {
-                                    children: [(0, oY.jsx)("strong", {
-                                      children: HY.sections.length
-                                    }), " ", Gv[QY.layout]]
+                                  children: (0, gO.jsxs)("span", {
+                                    children: [(0, gO.jsx)("strong", {
+                                      children: LO.sections.length
+                                    }), " ", cz[yO.layout]]
                                   })
                                 })]
-                              }), "" === QY.slug && (0, oY.jsx)(hl, {}), VY && (0, oY.jsx)(zl, {
-                                kind: VY
-                              }, VY), QY.hasParticlePlayground && (0, oY.jsx)(BH, {
-                                ref: ZY,
-                                textures: CY
-                              }), !yY && HY.intro.length > 0 && (0, oY.jsx)("div", {
+                              }), "" === yO.slug && (0, gO.jsx)(pk, {}), BO && (0, gO.jsx)(ik, {
+                                kind: BO
+                              }, BO), yO.hasParticlePlayground && (0, gO.jsx)(BL, {
+                                ref: hO,
+                                textures: tO
+                              }), !HO && LO.intro.length > 0 && (0, gO.jsx)("div", {
                                 className: "DocsProse DocsPageIntro",
-                                children: QY.gallery ? (0, oY.jsx)(Kl.Provider, {
-                                  value: QY.hasParticlePlayground ? fY : null,
-                                  children: (0, oY.jsx)(jl, {
-                                    kind: QY.gallery,
-                                    content: HY,
-                                    blocks: HY.intro
+                                children: yO.gallery ? (0, gO.jsx)(Dk.Provider, {
+                                  value: yO.hasParticlePlayground ? VO : null,
+                                  children: (0, gO.jsx)(vk, {
+                                    kind: yO.gallery,
+                                    content: LO,
+                                    blocks: LO.intro
                                   })
-                                }) : (0, oY.jsx)(Cb, {
-                                  blocks: rb(HY.intro)
+                                }) : (0, gO.jsx)(tE, {
+                                  blocks: ZE(LO.intro)
                                 })
-                              }), QY.hasTextPlayground && (0, oY.jsx)(mH, {
-                                fontAwesomeIcons: FY
-                              }), QY.hasVoicePlayground && (0, oY.jsx)(SH, {}), QY.childPageIds && (0, oY.jsx)(hl, {
-                                cards: QY.childPageIds.map((YY => ({
-                                  pageId: YY
+                              }), yO.hasTextPlayground && (0, gO.jsx)(GL, {
+                                fontAwesomeIcons: wO
+                              }), yO.hasVoicePlayground && (0, gO.jsx)(SL, {}), yO.childPageIds && (0, gO.jsx)(pk, {
+                                cards: yO.childPageIds.map((OO => ({
+                                  pageId: OO
                                 }))),
-                                label: QY.title
-                              }), BY && (0, oY.jsx)(Db, {
+                                label: yO.title
+                              }), dO && (0, gO.jsx)(RE, {
                                 className: "DocsFilterBar",
-                                value: vY,
-                                placeholder: `Filter ${HY.sections.length} ${Gv[QY.layout]}\u2026`,
-                                label: `Filter ${Gv[QY.layout]}`,
-                                onChange: qY,
-                                count: pY ? {
-                                  visible: xY.length,
-                                  total: HY.sections.length
+                                value: zO,
+                                placeholder: `Filter ${LO.sections.length} ${cz[yO.layout]}\u2026`,
+                                label: `Filter ${cz[yO.layout]}`,
+                                onChange: nO,
+                                count: QO ? {
+                                  visible: bO.length,
+                                  total: LO.sections.length
                                 } : null
-                              }), !yY && (0, oY.jsxs)("div", {
-                                className: `DocsSections Layout-${QY.layout}`,
-                                children: [xY.map((YY => (0, oY.jsx)(Av, {
-                                  page: QY,
-                                  section: YY
-                                }, YY.heading.anchor))), 0 === xY.length && (0, oY.jsxs)("p", {
+                              }), !HO && (0, gO.jsxs)("div", {
+                                className: `DocsSections Layout-${yO.layout}`,
+                                children: [bO.map((OO => (0, gO.jsx)(Fz, {
+                                  page: yO,
+                                  section: OO
+                                }, OO.heading.anchor))), 0 === bO.length && (0, gO.jsxs)("p", {
                                   className: "DocsEmpty",
-                                  children: ["No ", Gv[QY.layout], " match \u201c", vY, "\u201d."]
+                                  children: ["No ", cz[yO.layout], " match \u201c", zO, "\u201d."]
                                 })]
                               })]
                             })
                           }
-                          const mv = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+                          const Gz = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
 
-                          function Pv(YY) {
+                          function Zz(OO) {
                             let {
-                              entry: QY,
-                              isActive: bY,
-                              onNavigate: lY,
-                              label: HY,
-                              children: qY
-                            } = YY;
-                            return (0, oY.jsx)("a", {
-                              href: `#${QY.anchor}`,
-                              "aria-label": HY,
-                              className: vY()(`Level${QY.level}`, {
-                                Active: bY
+                              entry: yO,
+                              isActive: EO,
+                              onNavigate: kO,
+                              label: LO,
+                              children: nO
+                            } = OO;
+                            return (0, gO.jsx)("a", {
+                              href: `#${yO.anchor}`,
+                              "aria-label": LO,
+                              className: zO()(`Level${yO.level}`, {
+                                Active: EO
                               }),
-                              "aria-current": bY ? "location" : void 0,
-                              onClick: YY => {
-                                YY.preventDefault(), lY(QY.anchor)
+                              "aria-current": EO ? "location" : void 0,
+                              onClick: OO => {
+                                OO.preventDefault(), kO(yO.anchor)
                               },
-                              children: qY
+                              children: nO
                             })
                           }
 
-                          function rv(YY) {
+                          function vz(OO) {
                             let {
-                              toc: QY,
-                              activeAnchor: bY,
-                              onNavigate: HY
-                            } = YY;
-                            const qY = Math.max(0, QY.findIndex((YY => YY.anchor === bY))),
-                              BY = (0, lY.useRef)(null),
-                              VY = (0, lY.useRef)(!1);
-                            (0, lY.useEffect)((() => {
-                              var YY, bY;
-                              const lY = null === (YY = BY.current) || void 0 === YY ? void 0 : YY.closest(".DocsToc"),
-                                HY = null === (bY = BY.current) || void 0 === bY ? void 0 : bY.querySelector(".DocsTimelineNotch.Active");
-                              if (!lY || !HY) return;
-                              let vY = 0;
-                              if (qY === QY.length - 1) vY = lY.scrollHeight;
-                              else if (qY > 0) {
-                                const YY = lY.getBoundingClientRect(),
-                                  QY = HY.getBoundingClientRect();
-                                vY = lY.scrollTop + QY.top + QY.height / 2 - (YY.top + lY.clientHeight / 2)
+                              toc: yO,
+                              activeAnchor: EO,
+                              onNavigate: LO
+                            } = OO;
+                            const nO = Math.max(0, yO.findIndex((OO => OO.anchor === EO))),
+                              dO = (0, kO.useRef)(null),
+                              BO = (0, kO.useRef)(!1);
+                            (0, kO.useEffect)((() => {
+                              var OO, EO;
+                              const kO = null === (OO = dO.current) || void 0 === OO ? void 0 : OO.closest(".DocsToc"),
+                                LO = null === (EO = dO.current) || void 0 === EO ? void 0 : EO.querySelector(".DocsTimelineNotch.Active");
+                              if (!kO || !LO) return;
+                              let zO = 0;
+                              if (nO === yO.length - 1) zO = kO.scrollHeight;
+                              else if (nO > 0) {
+                                const OO = kO.getBoundingClientRect(),
+                                  yO = LO.getBoundingClientRect();
+                                zO = kO.scrollTop + yO.top + yO.height / 2 - (OO.top + kO.clientHeight / 2)
                               }
-                              lY.scrollTo({
-                                top: vY,
-                                behavior: VY.current ? "smooth" : "auto"
-                              }), VY.current = !0
-                            }), [qY, QY.length]);
-                            const yY = [];
-                            return QY.forEach(((YY, QY) => {
-                              var bY, lY, HY;
-                              const vY = function(YY) {
-                                  const QY = YY.trim().match(mv);
-                                  return QY ? {
-                                    day: QY[1],
-                                    month: `${QY[2]} ${QY[3]}`
+                              kO.scrollTo({
+                                top: zO,
+                                behavior: BO.current ? "smooth" : "auto"
+                              }), BO.current = !0
+                            }), [nO, yO.length]);
+                            const HO = [];
+                            return yO.forEach(((OO, yO) => {
+                              var EO, kO, LO;
+                              const zO = function(OO) {
+                                  const yO = OO.trim().match(Gz);
+                                  return yO ? {
+                                    day: yO[1],
+                                    month: `${yO[2]} ${yO[3]}`
                                   } : null
-                                }(YY.text),
-                                qY = null !== (bY = null === vY || void 0 === vY ? void 0 : vY.month) && void 0 !== bY ? bY : null;
-                              null !== qY && (null === (lY = yY.at(-1)) || void 0 === lY ? void 0 : lY.month) === qY || yY.push({
-                                month: qY,
+                                }(OO.text),
+                                nO = null !== (EO = null === zO || void 0 === zO ? void 0 : zO.month) && void 0 !== EO ? EO : null;
+                              null !== nO && (null === (kO = HO.at(-1)) || void 0 === kO ? void 0 : kO.month) === nO || HO.push({
+                                month: nO,
                                 entries: []
-                              }), yY.at(-1).entries.push({
-                                entry: YY,
-                                day: null !== (HY = null === vY || void 0 === vY ? void 0 : vY.day) && void 0 !== HY ? HY : null,
-                                index: QY
+                              }), HO.at(-1).entries.push({
+                                entry: OO,
+                                day: null !== (LO = null === zO || void 0 === zO ? void 0 : zO.day) && void 0 !== LO ? LO : null,
+                                index: yO
                               })
-                            })), (0, oY.jsx)("ol", {
-                              ref: BY,
+                            })), (0, gO.jsx)("ol", {
+                              ref: dO,
                               className: "DocsTimeline",
-                              children: yY.map((YY => {
+                              children: HO.map((OO => {
                                 let {
-                                  month: QY,
-                                  entries: bY
-                                } = YY;
-                                return (0, oY.jsxs)("li", {
+                                  month: yO,
+                                  entries: EO
+                                } = OO;
+                                return (0, gO.jsxs)("li", {
                                   className: "DocsTimelineMonth",
-                                  children: [QY && (0, oY.jsx)("span", {
+                                  children: [yO && (0, gO.jsx)("span", {
                                     className: "DocsTimelineMonthName",
-                                    children: QY
-                                  }), (0, oY.jsx)("ol", {
-                                    children: bY.map((YY => {
+                                    children: yO
+                                  }), (0, gO.jsx)("ol", {
+                                    children: EO.map((OO => {
                                       let {
-                                        entry: QY,
-                                        day: bY,
-                                        index: lY
-                                      } = YY;
-                                      return (0, oY.jsx)("li", {
-                                        className: vY()("DocsTimelineNotch", {
-                                          Passed: lY < qY,
-                                          Active: lY === qY
+                                        entry: yO,
+                                        day: EO,
+                                        index: kO
+                                      } = OO;
+                                      return (0, gO.jsx)("li", {
+                                        className: zO()("DocsTimelineNotch", {
+                                          Passed: kO < nO,
+                                          Active: kO === nO
                                         }),
-                                        children: (0, oY.jsx)(Pv, {
-                                          entry: QY,
-                                          isActive: lY === qY,
-                                          onNavigate: HY,
-                                          label: QY.text,
-                                          children: (0, oY.jsx)("span", {
+                                        children: (0, gO.jsx)(Zz, {
+                                          entry: yO,
+                                          isActive: kO === nO,
+                                          onNavigate: LO,
+                                          label: yO.text,
+                                          children: (0, gO.jsx)("span", {
                                             className: "DocsTimelineDay",
-                                            children: null !== bY && void 0 !== bY ? bY : QY.text
+                                            children: null !== EO && void 0 !== EO ? EO : yO.text
                                           })
                                         })
-                                      }, QY.anchor)
+                                      }, yO.anchor)
                                     }))
                                   })]
-                                }, bY[0].entry.anchor)
+                                }, EO[0].entry.anchor)
                               }))
                             })
                           }
 
-                          function jv(YY) {
+                          function Jz(OO) {
                             let {
-                              isChangelog: QY,
-                              toc: bY,
-                              activeAnchor: lY,
-                              onNavigate: HY
-                            } = YY;
-                            return 0 === bY.length ? null : (0, oY.jsxs)(oY.Fragment, {
-                              children: [(0, oY.jsx)("div", {
+                              isChangelog: yO,
+                              toc: EO,
+                              activeAnchor: kO,
+                              onNavigate: LO
+                            } = OO;
+                            return 0 === EO.length ? null : (0, gO.jsxs)(gO.Fragment, {
+                              children: [(0, gO.jsx)("div", {
                                 className: "DocsTocTitle",
-                                children: QY ? "Updates" : "On this page"
-                              }), QY ? (0, oY.jsx)(rv, {
-                                toc: bY,
-                                activeAnchor: lY,
-                                onNavigate: HY
-                              }) : (0, oY.jsx)("ul", {
-                                children: bY.map((YY => (0, oY.jsx)("li", {
-                                  children: (0, oY.jsx)(Pv, {
-                                    entry: YY,
-                                    isActive: YY.anchor === lY,
-                                    onNavigate: HY,
-                                    children: YY.text.replace(/`/g, "")
+                                children: yO ? "Updates" : "On this page"
+                              }), yO ? (0, gO.jsx)(vz, {
+                                toc: EO,
+                                activeAnchor: kO,
+                                onNavigate: LO
+                              }) : (0, gO.jsx)("ul", {
+                                children: EO.map((OO => (0, gO.jsx)("li", {
+                                  children: (0, gO.jsx)(Zz, {
+                                    entry: OO,
+                                    isActive: OO.anchor === kO,
+                                    onNavigate: LO,
+                                    children: OO.text.replace(/`/g, "")
                                   })
-                                }, YY.anchor)))
+                                }, OO.anchor)))
                               })]
                             })
                           }
-                          const cv = {
+                          const pz = {
                               methods: "Method",
                               callbacks: "Callback",
                               settings: "Setting",
@@ -5110,7 +5110,7 @@ export const modules = {
                               snippets: "Snippet",
                               article: "Section"
                             },
-                            hv = {
+                            mz = {
                               icons: "Icon",
                               particles: "Particle",
                               sounds: "Sound",
@@ -5118,1169 +5118,1169 @@ export const modules = {
                               blocks: "Block",
                               items: "Item"
                             },
-                            wv = 20,
-                            dv = 10,
-                            gv = 40,
-                            zv = 120;
-                          let iv;
+                            jz = 20,
+                            sz = 10,
+                            oz = 40,
+                            iz = 120;
+                          let lz;
 
-                          function uv(YY) {
-                            const QY = YY.gallery;
-                            if (!QY) return [];
-                            if (xb(QY)) return function(YY) {
-                              return eb(YY).entries.map((YY => YY.name))
-                            }(QY).map((bY => ({
-                              page: YY,
-                              anchor: gb(QY, bY),
-                              title: bY,
-                              kind: hv[QY],
+                          function Tz(OO) {
+                            const yO = OO.gallery;
+                            if (!yO) return [];
+                            if (bE(yO)) return function(OO) {
+                              return UE(OO).entries.map((OO => OO.name))
+                            }(yO).map((EO => ({
+                              page: OO,
+                              anchor: sE(yO, EO),
+                              title: EO,
+                              kind: mz[yO],
                               text: "",
-                              listedUnder: YY.title
+                              listedUnder: OO.title
                             })));
-                            const bY = UY(YY);
-                            return (0, PY.u)(bY).flatMap((lY => {
-                              const HY = lY.heading ? `${YY.title} \u203a ${lY.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : YY.title;
-                              return ib(QY, bY, lY.blocks).flatMap((bY => "names" !== bY.kind ? [] : bY.names.map((lY => {
-                                const vY = bY.isSongs ? "Song" : hv[QY];
+                            const EO = NO(OO);
+                            return (0, GO.v)(EO).flatMap((kO => {
+                              const LO = kO.heading ? `${OO.title} \u203a ${kO.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : OO.title;
+                              return iE(yO, EO, kO.blocks).flatMap((EO => "names" !== EO.kind ? [] : EO.names.map((kO => {
+                                const zO = EO.isSongs ? "Song" : mz[yO];
                                 return {
-                                  page: YY,
-                                  anchor: lY.anchor,
-                                  title: lY.name,
-                                  kind: vY,
+                                  page: OO,
+                                  anchor: kO.anchor,
+                                  title: kO.name,
+                                  kind: zO,
                                   text: "",
-                                  listedUnder: HY
+                                  listedUnder: LO
                                 }
                               }))))
                             }))
                           }
 
-                          function Ov(YY, QY, bY) {
-                            const lY = YY.title.toLowerCase();
-                            let HY = 0;
-                            if (lY === QY) HY = 100;
-                            else if (lY.startsWith(QY)) HY = 80;
-                            else if (lY.includes(QY)) HY = 60;
-                            else if (bY.every((YY => lY.includes(YY)))) HY = 45;
+                          function uz(OO, yO, EO) {
+                            const kO = OO.title.toLowerCase();
+                            let LO = 0;
+                            if (kO === yO) LO = 100;
+                            else if (kO.startsWith(yO)) LO = 80;
+                            else if (kO.includes(yO)) LO = 60;
+                            else if (EO.every((OO => kO.includes(OO)))) LO = 45;
                             else {
-                              if (!YY.text.toLowerCase().includes(QY)) return 0;
-                              HY = 20
+                              if (!OO.text.toLowerCase().includes(yO)) return 0;
+                              LO = 20
                             }
-                            return HY - Math.min(lY.length / 10, 9) + ("Page" === YY.kind ? 8 : "Method" === YY.kind ? 3 : 0) - (YY.listedUnder ? wv : 0)
+                            return LO - Math.min(kO.length / 10, 9) + ("Page" === OO.kind ? 8 : "Method" === OO.kind ? 3 : 0) - (OO.listedUnder ? jz : 0)
                           }
 
-                          function Wv(YY, QY) {
-                            const bY = YY.toLowerCase().indexOf(QY),
-                              lY = Math.max(0, bY - zv / 3);
-                            return `${lY>0?"\u2026":""}${YY.slice(lY,lY+zv)}${lY+zv<YY.length?"\u2026":""}`
+                          function qz(OO, yO) {
+                            const EO = OO.toLowerCase().indexOf(yO),
+                              kO = Math.max(0, EO - iz / 3);
+                            return `${kO>0?"\u2026":""}${OO.slice(kO,kO+iz)}${kO+iz<OO.length?"\u2026":""}`
                           }
 
-                          function tv(YY) {
+                          function xz(OO) {
                             let {
-                              text: QY,
-                              query: bY
-                            } = YY;
-                            const lY = bY ? QY.toLowerCase().indexOf(bY) : -1;
-                            return -1 === lY ? (0, oY.jsx)(oY.Fragment, {
-                              children: QY
-                            }) : (0, oY.jsxs)(oY.Fragment, {
-                              children: [QY.slice(0, lY), (0, oY.jsx)("mark", {
-                                children: QY.slice(lY, lY + bY.length)
-                              }), QY.slice(lY + bY.length)]
+                              text: yO,
+                              query: EO
+                            } = OO;
+                            const kO = EO ? yO.toLowerCase().indexOf(EO) : -1;
+                            return -1 === kO ? (0, gO.jsx)(gO.Fragment, {
+                              children: yO
+                            }) : (0, gO.jsxs)(gO.Fragment, {
+                              children: [yO.slice(0, kO), (0, gO.jsx)("mark", {
+                                children: yO.slice(kO, kO + EO.length)
+                              }), yO.slice(kO + EO.length)]
                             })
                           }
 
-                          function Ev(YY) {
+                          function Nz(OO) {
                             let {
-                              basePath: QY,
-                              onClose: bY
-                            } = YY;
-                            const HY = (0, BY.v)(),
-                              [qY, VY] = (0, lY.useState)(""),
-                              [yY, pY] = (0, lY.useState)(0),
-                              ZY = (0, lY.useRef)(null),
-                              fY = (0, lY.useRef)(null),
-                              CY = qY.trim().toLowerCase(),
-                              FY = (0, lY.useMemo)((() => {
-                                const YY = (iv || (iv = OY.flatMap((YY => {
-                                  const QY = UY(YY);
+                              basePath: yO,
+                              onClose: EO
+                            } = OO;
+                            const LO = (0, dO.v)(),
+                              [nO, BO] = (0, kO.useState)(""),
+                              [HO, QO] = (0, kO.useState)(0),
+                              hO = (0, kO.useRef)(null),
+                              VO = (0, kO.useRef)(null),
+                              tO = nO.trim().toLowerCase(),
+                              wO = (0, kO.useMemo)((() => {
+                                const OO = (lz || (lz = TO.flatMap((OO => {
+                                  const yO = NO(OO);
                                   return [{
-                                    page: YY,
+                                    page: OO,
                                     anchor: "",
-                                    title: YY.title,
+                                    title: OO.title,
                                     kind: "Page",
-                                    text: YY.summary
-                                  }, ...QY.sections.flatMap((QY => {
-                                    const bY = QY.blocks.filter((YY => "paragraph" === YY.kind)).map(PY.h).join(" ").replace(/[`*]/g, ""),
-                                      lY = {
-                                        page: YY,
-                                        anchor: QY.heading.anchor,
-                                        title: QY.heading.text.replace(/`/g, ""),
-                                        kind: cv[YY.layout],
-                                        text: bY
+                                    text: OO.summary
+                                  }, ...yO.sections.flatMap((yO => {
+                                    const EO = yO.blocks.filter((OO => "paragraph" === OO.kind)).map(GO.k).join(" ").replace(/[`*]/g, ""),
+                                      kO = {
+                                        page: OO,
+                                        anchor: yO.heading.anchor,
+                                        title: yO.heading.text.replace(/`/g, ""),
+                                        kind: pz[OO.layout],
+                                        text: EO
                                       },
-                                      HY = QY.blocks.flatMap((QY => "article" === YY.layout && "heading" === QY.kind && 3 === QY.level ? [{
-                                        page: YY,
-                                        anchor: QY.anchor,
-                                        title: QY.text.replace(/`/g, ""),
+                                      LO = yO.blocks.flatMap((yO => "article" === OO.layout && "heading" === yO.kind && 3 === yO.level ? [{
+                                        page: OO,
+                                        anchor: yO.anchor,
+                                        title: yO.text.replace(/`/g, ""),
                                         kind: "Section",
-                                        text: lY.title
+                                        text: kO.title
                                       }] : []));
-                                    return [lY, ...HY]
-                                  })), ...uv(YY)]
-                                }))), iv);
-                                if (!CY) return YY.filter((YY => "Page" === YY.kind));
-                                const QY = CY.split(/\s+/);
-                                let bY = 0;
-                                return YY.map((YY => ({
-                                  entry: YY,
-                                  score: Ov(YY, CY, QY)
-                                }))).filter((YY => YY.score > 0)).sort(((YY, QY) => QY.score - YY.score)).filter((YY => !YY.entry.listedUnder || (bY++, bY <= dv))).slice(0, gv).map((YY => YY.entry))
-                              }), [CY]);
-                            (0, lY.useEffect)((() => {
-                              pY(0)
-                            }), [CY]), (0, lY.useEffect)((() => {
-                              const YY = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                                    return [kO, ...LO]
+                                  })), ...Tz(OO)]
+                                }))), lz);
+                                if (!tO) return OO.filter((OO => "Page" === OO.kind));
+                                const yO = tO.split(/\s+/);
+                                let EO = 0;
+                                return OO.map((OO => ({
+                                  entry: OO,
+                                  score: uz(OO, tO, yO)
+                                }))).filter((OO => OO.score > 0)).sort(((OO, yO) => yO.score - OO.score)).filter((OO => !OO.entry.listedUnder || (EO++, EO <= sz))).slice(0, oz).map((OO => OO.entry))
+                              }), [tO]);
+                            (0, kO.useEffect)((() => {
+                              QO(0)
+                            }), [tO]), (0, kO.useEffect)((() => {
+                              const OO = document.activeElement instanceof HTMLElement ? document.activeElement : null;
                               return () => {
-                                null === YY || void 0 === YY || YY.focus()
+                                null === OO || void 0 === OO || OO.focus()
                               }
-                            }), []), (0, lY.useEffect)((() => {
-                              var YY, QY;
-                              null === (YY = ZY.current) || void 0 === YY || null === (QY = YY.querySelector(".Active")) || void 0 === QY || QY.scrollIntoView({
+                            }), []), (0, kO.useEffect)((() => {
+                              var OO, yO;
+                              null === (OO = hO.current) || void 0 === OO || null === (yO = OO.querySelector(".Active")) || void 0 === yO || yO.scrollIntoView({
                                 block: "nearest"
                               })
-                            }), [yY]);
-                            const KY = YY => {
-                              HY(nY(QY, YY.page, YY.anchor)), bY()
+                            }), [HO]);
+                            const DO = OO => {
+                              LO(aO(yO, OO.page, OO.anchor)), EO()
                             };
-                            return (0, oY.jsx)("div", {
+                            return (0, gO.jsx)("div", {
                               className: "DocsSearchOverlay",
-                              onMouseDown: YY => {
-                                YY.target === YY.currentTarget && bY()
+                              onMouseDown: OO => {
+                                OO.target === OO.currentTarget && EO()
                               },
-                              children: (0, oY.jsxs)("div", {
+                              children: (0, gO.jsxs)("div", {
                                 className: "DocsSearchDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
                                 "aria-label": "Search the docs",
-                                onMouseDown: YY => {
-                                  YY.target !== fY.current && YY.preventDefault()
+                                onMouseDown: OO => {
+                                  OO.target !== VO.current && OO.preventDefault()
                                 },
-                                onKeyDown: YY => {
-                                  if ("Escape" === YY.key) bY();
-                                  else if ("Tab" === YY.key) {
-                                    var QY;
-                                    YY.preventDefault(), null === (QY = fY.current) || void 0 === QY || QY.focus()
+                                onKeyDown: OO => {
+                                  if ("Escape" === OO.key) EO();
+                                  else if ("Tab" === OO.key) {
+                                    var yO;
+                                    OO.preventDefault(), null === (yO = VO.current) || void 0 === yO || yO.focus()
                                   }
                                 },
-                                children: [(0, oY.jsxs)("div", {
+                                children: [(0, gO.jsxs)("div", {
                                   className: "DocsSearchInputRow",
-                                  children: [(0, oY.jsx)(xY, {
+                                  children: [(0, gO.jsx)(bO, {
                                     name: "magnifying-glass"
-                                  }), (0, oY.jsx)("input", {
-                                    ref: fY,
+                                  }), (0, gO.jsx)("input", {
+                                    ref: VO,
                                     autoFocus: !0,
-                                    value: qY,
+                                    value: nO,
                                     placeholder: "Search methods, callbacks, settings and guides\u2026",
                                     "aria-label": "Search the docs",
                                     "aria-controls": "DocsSearchResults",
-                                    "aria-activedescendant": FY.length > 0 ? `DocsSearchResult-${yY}` : void 0,
-                                    onChange: YY => {
-                                      VY(YY.target.value)
+                                    "aria-activedescendant": wO.length > 0 ? `DocsSearchResult-${HO}` : void 0,
+                                    onChange: OO => {
+                                      BO(OO.target.value)
                                     },
-                                    onKeyDown: YY => {
-                                      if ("ArrowDown" === YY.key || "ArrowUp" === YY.key) {
-                                        YY.preventDefault();
-                                        const QY = "ArrowDown" === YY.key ? 1 : -1;
-                                        pY((yY + QY + FY.length) % Math.max(FY.length, 1))
-                                      } else "Enter" === YY.key && FY[yY] && KY(FY[yY])
+                                    onKeyDown: OO => {
+                                      if ("ArrowDown" === OO.key || "ArrowUp" === OO.key) {
+                                        OO.preventDefault();
+                                        const yO = "ArrowDown" === OO.key ? 1 : -1;
+                                        QO((HO + yO + wO.length) % Math.max(wO.length, 1))
+                                      } else "Enter" === OO.key && wO[HO] && DO(wO[HO])
                                     }
-                                  }), (0, oY.jsx)("kbd", {
+                                  }), (0, gO.jsx)("kbd", {
                                     children: "Esc"
                                   })]
-                                }), (0, oY.jsxs)("ul", {
+                                }), (0, gO.jsxs)("ul", {
                                   id: "DocsSearchResults",
-                                  ref: ZY,
+                                  ref: hO,
                                   className: "DocsSearchResults",
                                   role: "listbox",
-                                  children: [!CY && (0, oY.jsx)("li", {
+                                  children: [!tO && (0, gO.jsx)("li", {
                                     className: "DocsSearchHint",
                                     children: "Jump to a page"
-                                  }), FY.map(((YY, QY) => {
-                                    var bY;
-                                    return (0, oY.jsxs)("li", {
-                                      id: `DocsSearchResult-${QY}`,
+                                  }), wO.map(((OO, yO) => {
+                                    var EO;
+                                    return (0, gO.jsxs)("li", {
+                                      id: `DocsSearchResult-${yO}`,
                                       role: "option",
-                                      "aria-selected": QY === yY,
-                                      className: vY()("DocsSearchResult", {
-                                        Active: QY === yY
+                                      "aria-selected": yO === HO,
+                                      className: zO()("DocsSearchResult", {
+                                        Active: yO === HO
                                       }),
                                       onMouseMove: () => {
-                                        pY(QY)
+                                        QO(yO)
                                       },
                                       onClick: () => {
-                                        KY(YY)
+                                        DO(OO)
                                       },
-                                      children: [(0, oY.jsx)(xY, {
-                                        name: YY.page.icon
-                                      }), (0, oY.jsxs)("div", {
+                                      children: [(0, gO.jsx)(bO, {
+                                        name: OO.page.icon
+                                      }), (0, gO.jsxs)("div", {
                                         className: "DocsSearchResultText",
-                                        children: [(0, oY.jsx)("div", {
+                                        children: [(0, gO.jsx)("div", {
                                           className: "DocsSearchResultTitle",
-                                          children: (0, oY.jsx)(tv, {
-                                            text: YY.title,
-                                            query: CY
+                                          children: (0, gO.jsx)(xz, {
+                                            text: OO.title,
+                                            query: tO
                                           })
-                                        }), YY.text && (0, oY.jsx)("div", {
+                                        }), OO.text && (0, gO.jsx)("div", {
                                           className: "DocsSearchResultSnippet",
-                                          children: (0, oY.jsx)(tv, {
-                                            text: Wv(YY.text, CY),
-                                            query: CY
+                                          children: (0, gO.jsx)(xz, {
+                                            text: qz(OO.text, tO),
+                                            query: tO
                                           })
                                         })]
-                                      }), (0, oY.jsx)("span", {
+                                      }), (0, gO.jsx)("span", {
                                         className: "DocsSearchResultMeta",
-                                        children: "Page" === YY.kind ? "Page" : null !== (bY = YY.listedUnder) && void 0 !== bY ? bY : `${YY.kind} \xb7 ${YY.page.title}`
+                                        children: "Page" === OO.kind ? "Page" : null !== (EO = OO.listedUnder) && void 0 !== EO ? EO : `${OO.kind} \xb7 ${OO.page.title}`
                                       })]
-                                    }, `${YY.page.id}#${YY.anchor}`)
-                                  })), CY && 0 === FY.length && (0, oY.jsxs)("li", {
+                                    }, `${OO.page.id}#${OO.anchor}`)
+                                  })), tO && 0 === wO.length && (0, gO.jsxs)("li", {
                                     className: "DocsSearchHint",
-                                    children: ["Nothing matches \u201c", qY, "\u201d."]
+                                    children: ["Nothing matches \u201c", nO, "\u201d."]
                                   })]
                                 })]
                               })
                             })
                           }
 
-                          function Uv(YY, QY) {
-                            if (QY < 10) return `${YY.toFixed(1)}s`;
-                            const bY = Math.floor(YY);
-                            return `${Math.floor(bY/60)}:${String(bY%60).padStart(2,"0")}`
+                          function Iz(OO, yO) {
+                            if (yO < 10) return `${OO.toFixed(1)}s`;
+                            const EO = Math.floor(OO);
+                            return `${Math.floor(EO/60)}:${String(EO%60).padStart(2,"0")}`
                           }
 
-                          function Nv() {
-                            const YY = pl((YY => YY.track)),
-                              QY = pl((YY => YY.volume)),
-                              [bY, HY] = (0, lY.useState)(0),
-                              qY = (0, lY.useRef)(Ql);
-                            if ((0, lY.useEffect)((() => {
-                                if (!YY) return;
-                                if (HY(ol()), "playing" !== YY.status) return;
-                                let QY = 0;
-                                const bY = () => {
-                                  HY(ol()), QY = requestAnimationFrame(bY)
+                          function Yz() {
+                            const OO = Qk((OO => OO.track)),
+                              yO = Qk((OO => OO.volume)),
+                              [EO, LO] = (0, kO.useState)(0),
+                              nO = (0, kO.useRef)(yk);
+                            if ((0, kO.useEffect)((() => {
+                                if (!OO) return;
+                                if (LO(gk()), "playing" !== OO.status) return;
+                                let yO = 0;
+                                const EO = () => {
+                                  LO(gk()), yO = requestAnimationFrame(EO)
                                 };
-                                return QY = requestAnimationFrame(bY), () => {
-                                  cancelAnimationFrame(QY)
+                                return yO = requestAnimationFrame(EO), () => {
+                                  cancelAnimationFrame(yO)
                                 }
-                              }), [YY]), !YY) return null;
-                            const BY = "paused" !== YY.status,
-                              VY = Math.min(bY, YY.duration);
-                            return (0, oY.jsx)("div", {
+                              }), [OO]), !OO) return null;
+                            const dO = "paused" !== OO.status,
+                              BO = Math.min(EO, OO.duration);
+                            return (0, gO.jsx)("div", {
                               className: "DocsSoundPlayerDock",
-                              children: (0, oY.jsxs)("section", {
+                              children: (0, gO.jsxs)("section", {
                                 className: "DocsSoundPlayer",
                                 "aria-label": "Sound player",
-                                children: [(0, oY.jsx)("button", {
+                                children: [(0, gO.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerToggle",
-                                  "aria-label": BY ? `Pause ${YY.name}` : `Play ${YY.name}`,
-                                  onClick: Cl,
-                                  children: (0, oY.jsx)(xY, {
-                                    name: BY ? "pause" : "play"
+                                  "aria-label": dO ? `Pause ${OO.name}` : `Play ${OO.name}`,
+                                  onClick: tk,
+                                  children: (0, gO.jsx)(bO, {
+                                    name: dO ? "pause" : "play"
                                   })
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsSoundPlayerTrack",
-                                  children: [(0, oY.jsxs)("div", {
+                                  children: [(0, gO.jsxs)("div", {
                                     className: "DocsSoundPlayerTitle",
-                                    children: [(0, oY.jsx)("code", {
-                                      children: YY.name
-                                    }), (0, oY.jsx)("span", {
-                                      children: YY.isSong ? "Song" : "Sound"
+                                    children: [(0, gO.jsx)("code", {
+                                      children: OO.name
+                                    }), (0, gO.jsx)("span", {
+                                      children: OO.isSong ? "Song" : "Sound"
                                     })]
-                                  }), (0, oY.jsxs)("div", {
+                                  }), (0, gO.jsxs)("div", {
                                     className: "DocsSoundPlayerScrubber",
-                                    children: [(0, oY.jsx)("span", {
-                                      children: Uv(VY, YY.duration)
-                                    }), (0, oY.jsx)("input", {
+                                    children: [(0, gO.jsx)("span", {
+                                      children: Iz(BO, OO.duration)
+                                    }), (0, gO.jsx)("input", {
                                       type: "range",
                                       min: 0,
-                                      max: YY.duration || 1,
+                                      max: OO.duration || 1,
                                       step: .01,
-                                      value: VY,
-                                      disabled: 0 === YY.duration,
+                                      value: BO,
+                                      disabled: 0 === OO.duration,
                                       "aria-label": "Position",
-                                      "aria-valuetext": `${Uv(VY,YY.duration)} of ${Uv(YY.duration,YY.duration)}`,
-                                      onChange: YY => {
-                                        const QY = Number(YY.target.value);
-                                        ! function(YY) {
-                                          var QY;
-                                          ql = YY, null === (QY = Hl) || void 0 === QY || QY.seek(YY)
-                                        }(QY), HY(QY)
+                                      "aria-valuetext": `${Iz(BO,OO.duration)} of ${Iz(OO.duration,OO.duration)}`,
+                                      onChange: OO => {
+                                        const yO = Number(OO.target.value);
+                                        ! function(OO) {
+                                          var yO;
+                                          nk = OO, null === (yO = Lk) || void 0 === yO || yO.seek(OO)
+                                        }(yO), LO(yO)
                                       }
-                                    }), (0, oY.jsx)("span", {
-                                      children: YY.duration > 0 ? Uv(YY.duration, YY.duration) : "\u2013"
+                                    }), (0, gO.jsx)("span", {
+                                      children: OO.duration > 0 ? Iz(OO.duration, OO.duration) : "\u2013"
                                     })]
                                   })]
-                                }), (0, oY.jsxs)("div", {
+                                }), (0, gO.jsxs)("div", {
                                   className: "DocsSoundPlayerVolume",
-                                  children: [(0, oY.jsx)("button", {
+                                  children: [(0, gO.jsx)("button", {
                                     type: "button",
-                                    "aria-label": 0 === QY ? "Unmute" : "Mute",
+                                    "aria-label": 0 === yO ? "Unmute" : "Mute",
                                     onClick: () => {
-                                      0 === QY ? Fl(qY.current) : (qY.current = QY, Fl(0))
+                                      0 === yO ? wk(nO.current) : (nO.current = yO, wk(0))
                                     },
-                                    children: (0, oY.jsx)(xY, {
+                                    children: (0, gO.jsx)(bO, {
                                       name: "volume",
-                                      className: vY()({
-                                        Muted: 0 === QY
+                                      className: zO()({
+                                        Muted: 0 === yO
                                       })
                                     })
-                                  }), (0, oY.jsx)("input", {
+                                  }), (0, gO.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: QY,
+                                    value: yO,
                                     "aria-label": "Volume",
-                                    onChange: YY => {
-                                      Fl(Number(YY.target.value))
+                                    onChange: OO => {
+                                      wk(Number(OO.target.value))
                                     }
                                   })]
-                                }), (0, oY.jsx)("button", {
+                                }), (0, gO.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerClose",
                                   "aria-label": "Close the player",
                                   onClick: () => {
-                                    var QY;
-                                    null === (QY = document.querySelector(`[data-docs-track="${CSS.escape(bl(YY.name,YY.isSong))}"]`)) || void 0 === QY || QY.focus(), xl()
+                                    var yO;
+                                    null === (yO = document.querySelector(`[data-docs-track="${CSS.escape(Ek(OO.name,OO.isSong))}"]`)) || void 0 === yO || yO.focus(), bk()
                                   },
-                                  children: (0, oY.jsx)(xY, {
+                                  children: (0, gO.jsx)(bO, {
                                     name: "cross"
                                   })
                                 })]
                               })
                             })
                           }
-                          var Iv = bY(29);
-                          const sv = "docsTheme",
-                            nv = window.matchMedia("(prefers-color-scheme: light)");
+                          var Xz = EO(32);
+                          const az = "docsTheme",
+                            Cz = window.matchMedia("(prefers-color-scheme: light)");
 
-                          function Mv(YY) {
+                          function Pz(OO) {
                             let {
-                              theme: QY,
-                              onChange: bY
-                            } = YY;
-                            const lY = "dark" === QY ? "light" : "dark";
-                            return (0, oY.jsx)("button", {
+                              theme: yO,
+                              onChange: EO
+                            } = OO;
+                            const kO = "dark" === yO ? "light" : "dark";
+                            return (0, gO.jsx)("button", {
                               type: "button",
                               className: "DocsIconButton DocsThemeToggle",
-                              "aria-label": `Switch to ${lY} theme`,
-                              title: `Switch to ${lY} theme`,
+                              "aria-label": `Switch to ${kO} theme`,
+                              title: `Switch to ${kO} theme`,
                               onClick: () => {
-                                bY(lY)
+                                EO(kO)
                               },
-                              children: (0, oY.jsx)(xY, {
-                                name: "dark" === QY ? "moon" : "sun"
+                              children: (0, gO.jsx)(bO, {
+                                name: "dark" === yO ? "moon" : "sun"
                               })
                             })
                           }
-                          const av = "https://github.com/Bloxdy/code-api",
-                            Xv = "https://discord.gg/playbloxd",
-                            Tv = 180,
-                            Rv = /Mac|iPhone|iPad/.test(navigator.userAgent);
+                          const rz = "https://github.com/Bloxdy/code-api",
+                            Wz = "https://discord.gg/playbloxd",
+                            Az = 180,
+                            ez = /Mac|iPhone|iPad/.test(navigator.userAgent);
 
-                          function Sv(YY) {
+                          function Sz(OO) {
                             let {
-                              basePath: QY,
-                              activePageId: bY,
-                              onNavigate: lY
-                            } = YY;
-                            return (0, oY.jsx)("nav", {
+                              basePath: yO,
+                              activePageId: EO,
+                              onNavigate: kO
+                            } = OO;
+                            return (0, gO.jsx)("nav", {
                               className: "DocsNav",
                               "aria-label": "Documentation",
-                              children: WY.map((YY => (0, oY.jsxs)("div", {
+                              children: uO.map((OO => (0, gO.jsxs)("div", {
                                 className: "DocsNavGroup",
-                                children: [(0, oY.jsx)("div", {
+                                children: [(0, gO.jsx)("div", {
                                   className: "DocsNavGroupTitle",
-                                  children: YY.title
-                                }), YY.pageIds.map((YY => {
-                                  var HY;
-                                  const BY = tY(YY);
-                                  return (0, oY.jsxs)(qY.c, {
-                                    to: nY(QY, BY),
-                                    className: vY()("DocsNavLink", {
-                                      Active: BY.id === bY
+                                  children: OO.title
+                                }), OO.pageIds.map((OO => {
+                                  var LO;
+                                  const dO = qO(OO);
+                                  return (0, gO.jsxs)(nO.c, {
+                                    to: aO(yO, dO),
+                                    className: zO()("DocsNavLink", {
+                                      Active: dO.id === EO
                                     }),
-                                    "aria-current": BY.id === bY ? "page" : void 0,
-                                    onClick: lY,
-                                    children: [(0, oY.jsx)(xY, {
-                                      name: BY.icon
-                                    }), (0, oY.jsx)("span", {
-                                      children: null !== (HY = BY.navTitle) && void 0 !== HY ? HY : BY.title
+                                    "aria-current": dO.id === EO ? "page" : void 0,
+                                    onClick: kO,
+                                    children: [(0, gO.jsx)(bO, {
+                                      name: dO.icon
+                                    }), (0, gO.jsx)("span", {
+                                      children: null !== (LO = dO.navTitle) && void 0 !== LO ? LO : dO.title
                                     })]
-                                  }, BY.id)
+                                  }, dO.id)
                                 }))]
-                              }, YY.title)))
+                              }, OO.title)))
                             })
                           }
 
-                          function Jv(YY) {
+                          function Mz(OO) {
                             let {
-                              basePath: QY,
-                              pageId: bY
-                            } = YY;
-                            const lY = WY.flatMap((YY => YY.pageIds)),
-                              HY = lY.indexOf(bY),
-                              vY = HY > 0 ? tY(lY[HY - 1]) : null,
-                              BY = HY < lY.length - 1 ? tY(lY[HY + 1]) : null;
-                            return (0, oY.jsxs)("nav", {
+                              basePath: yO,
+                              pageId: EO
+                            } = OO;
+                            const kO = uO.flatMap((OO => OO.pageIds)),
+                              LO = kO.indexOf(EO),
+                              zO = LO > 0 ? qO(kO[LO - 1]) : null,
+                              dO = LO < kO.length - 1 ? qO(kO[LO + 1]) : null;
+                            return (0, gO.jsxs)("nav", {
                               className: "DocsPager",
                               "aria-label": "Pages",
-                              children: [vY ? (0, oY.jsxs)(qY.c, {
+                              children: [zO ? (0, gO.jsxs)(nO.c, {
                                 className: "DocsPagerLink Previous",
-                                to: nY(QY, vY),
-                                children: [(0, oY.jsx)("span", {
+                                to: aO(yO, zO),
+                                children: [(0, gO.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Previous"
-                                }), (0, oY.jsx)("span", {
+                                }), (0, gO.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: vY.title
+                                  children: zO.title
                                 })]
-                              }) : (0, oY.jsx)("span", {}), BY && (0, oY.jsxs)(qY.c, {
+                              }) : (0, gO.jsx)("span", {}), dO && (0, gO.jsxs)(nO.c, {
                                 className: "DocsPagerLink Next",
-                                to: nY(QY, BY),
-                                children: [(0, oY.jsx)("span", {
+                                to: aO(yO, dO),
+                                children: [(0, gO.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Next"
-                                }), (0, oY.jsx)("span", {
+                                }), (0, gO.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: BY.title
+                                  children: dO.title
                                 })]
                               })]
                             })
                           }
 
-                          function kv(YY) {
+                          function On(OO) {
                             let {
-                              basePath: QY,
-                              embedded: bY = !1
-                            } = YY;
+                              basePath: yO,
+                              embedded: EO = !1
+                            } = OO;
                             const {
-                              pageSlug: HY = ""
-                            } = (0, BY.B)(), yY = (0, BY.r)(), pY = (0, BY.v)(), ZY = (fY = HY, OY.find((YY => YY.slug === fY)));
-                            var fY;
-                            const [CY, FY] = function() {
-                              const [YY, QY] = (0, lY.useState)((() => {
-                                const YY = Iv.k.getItem(sv);
-                                return "dark" === YY || "light" === YY ? YY : null
-                              })), [bY, HY] = (0, lY.useState)(nv.matches ? "light" : "dark");
-                              return (0, lY.useEffect)((() => {
-                                const YY = () => {
-                                  HY(nv.matches ? "light" : "dark")
+                              pageSlug: LO = ""
+                            } = (0, dO.z)(), HO = (0, dO.s)(), QO = (0, dO.v)(), hO = (VO = LO, TO.find((OO => OO.slug === VO)));
+                            var VO;
+                            const [tO, wO] = function() {
+                              const [OO, yO] = (0, kO.useState)((() => {
+                                const OO = Xz.i.getItem(az);
+                                return "dark" === OO || "light" === OO ? OO : null
+                              })), [EO, LO] = (0, kO.useState)(Cz.matches ? "light" : "dark");
+                              return (0, kO.useEffect)((() => {
+                                const OO = () => {
+                                  LO(Cz.matches ? "light" : "dark")
                                 };
-                                return nv.addEventListener("change", YY), () => {
-                                  nv.removeEventListener("change", YY)
+                                return Cz.addEventListener("change", OO), () => {
+                                  Cz.removeEventListener("change", OO)
                                 }
-                              }), []), [null !== YY && void 0 !== YY ? YY : bY, YY => {
-                                Iv.k.setItem(sv, YY), QY(YY)
+                              }), []), [null !== OO && void 0 !== OO ? OO : EO, OO => {
+                                Xz.i.setItem(az, OO), yO(OO)
                               }]
-                            }(), [KY, eY] = (0, lY.useState)(null), [DY, GY] = (0, lY.useState)(!1), [AY, LY] = (0, lY.useState)(!1), [mY, rY] = (0, lY.useState)([]), jY = function(YY, QY) {
-                              const [bY, HY] = (0, lY.useState)("");
-                              return (0, lY.useEffect)((() => {
-                                if (!QY) return;
-                                let bY = 0;
-                                const lY = () => {
-                                    var lY, vY;
-                                    bY = 0;
-                                    const qY = QY.getBoundingClientRect().top + Tv;
-                                    let BY = null !== (lY = null === (vY = YY[0]) || void 0 === vY ? void 0 : vY.anchor) && void 0 !== lY ? lY : "";
-                                    for (const QY of YY) {
-                                      const YY = document.getElementById(QY.anchor);
-                                      YY && YY.getBoundingClientRect().top <= qY && (BY = QY.anchor)
+                            }(), [DO, UO] = (0, kO.useState)(null), [RO, KO] = (0, kO.useState)(!1), [cO, FO] = (0, kO.useState)(!1), [fO, ZO] = (0, kO.useState)([]), vO = function(OO, yO) {
+                              const [EO, LO] = (0, kO.useState)("");
+                              return (0, kO.useEffect)((() => {
+                                if (!yO) return;
+                                let EO = 0;
+                                const kO = () => {
+                                    var kO, zO;
+                                    EO = 0;
+                                    const nO = yO.getBoundingClientRect().top + Az;
+                                    let dO = null !== (kO = null === (zO = OO[0]) || void 0 === zO ? void 0 : zO.anchor) && void 0 !== kO ? kO : "";
+                                    for (const yO of OO) {
+                                      const OO = document.getElementById(yO.anchor);
+                                      OO && OO.getBoundingClientRect().top <= nO && (dO = yO.anchor)
                                     }
-                                    QY.scrollTop + QY.clientHeight >= QY.scrollHeight - 2 && QY.scrollTop > 0 && YY.length > 0 && (BY = YY[YY.length - 1].anchor), HY(BY)
+                                    yO.scrollTop + yO.clientHeight >= yO.scrollHeight - 2 && yO.scrollTop > 0 && OO.length > 0 && (dO = OO[OO.length - 1].anchor), LO(dO)
                                   },
-                                  vY = () => {
-                                    bY || (bY = requestAnimationFrame(lY))
+                                  zO = () => {
+                                    EO || (EO = requestAnimationFrame(kO))
                                   };
-                                return lY(), QY.addEventListener("scroll", vY, {
+                                return kO(), yO.addEventListener("scroll", zO, {
                                   passive: !0
                                 }), () => {
-                                  cancelAnimationFrame(bY), QY.removeEventListener("scroll", vY)
+                                  cancelAnimationFrame(EO), yO.removeEventListener("scroll", zO)
                                 }
-                              }), [YY, QY]), bY
-                            }(mY, KY), cY = "" === HY && yY.hash ? function(YY) {
-                              const QY = (0, PY.m)(YY);
-                              if (NY(tY("welcome"), QY)) return null;
-                              const bY = Object.hasOwn(sY, QY) ? sY[QY] : null;
-                              if (bY) return {
-                                page: tY(bY.pageId),
-                                anchor: bY.anchor
+                              }), [OO, yO]), EO
+                            }(fO, DO), JO = "" === LO && HO.hash ? function(OO) {
+                              const yO = (0, GO.q)(OO);
+                              if (IO(qO("welcome"), yO)) return null;
+                              const EO = Object.hasOwn(XO, yO) ? XO[yO] : null;
+                              if (EO) return {
+                                page: qO(EO.pageId),
+                                anchor: EO.anchor
                               };
-                              const lY = tY("readme");
-                              return NY(lY, QY) ? {
-                                page: lY,
-                                anchor: QY
-                              } : IY(`#${QY}`)
-                            }(yY.hash) : null;
-                            (0, lY.useEffect)((() => (VY.d.set({
+                              const kO = qO("readme");
+                              return IO(kO, yO) ? {
+                                page: kO,
+                                anchor: yO
+                              } : YO(`#${yO}`)
+                            }(HO.hash) : null;
+                            (0, kO.useEffect)((() => (BO.e.set({
                               musicOnFromPage: !1
                             }), () => {
-                              VY.d.set({
+                              BO.e.set({
                                 musicOnFromPage: !0
-                              }), xl()
-                            })), []), (0, lY.useEffect)((() => {
-                              const YY = YY => {
-                                const QY = YY.target;
-                                if (QY.closest(".DocsTextDialog")) return;
-                                const bY = QY.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(QY.tagName);
-                                "k" === YY.key && (YY.metaKey || YY.ctrlKey) || "/" === YY.key && !bY ? (YY.preventDefault(), LY(!0)) : "Escape" === YY.key && GY(!1)
+                              }), bk()
+                            })), []), (0, kO.useEffect)((() => {
+                              const OO = OO => {
+                                const yO = OO.target;
+                                if (yO.closest(".DocsTextDialog")) return;
+                                const EO = yO.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(yO.tagName);
+                                "k" === OO.key && (OO.metaKey || OO.ctrlKey) || "/" === OO.key && !EO ? (OO.preventDefault(), FO(!0)) : "Escape" === OO.key && KO(!1)
                               };
-                              return window.addEventListener("keydown", YY), () => {
-                                window.removeEventListener("keydown", YY)
+                              return window.addEventListener("keydown", OO), () => {
+                                window.removeEventListener("keydown", OO)
                               }
                             }), []);
-                            const hY = (0, lY.useRef)(null);
-                            (0, lY.useLayoutEffect)((() => {
-                              var YY, QY;
-                              if (!KY) return;
-                              const bY = hY.current === yY.pathname;
-                              hY.current = yY.pathname;
-                              const lY = (0, PY.m)(yY.hash),
-                                HY = lY ? document.getElementById(lY) : null;
-                              if (null === (YY = KY.querySelector(".DocsTargeted")) || void 0 === YY || YY.classList.remove("DocsTargeted"), null === HY || void 0 === HY || null === (QY = HY.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === QY || QY.classList.add("DocsTargeted"), HY) {
-                                var vY;
-                                const YY = HY.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
-                                (null !== (vY = HY.closest(".DocsChangelogEntry")) && void 0 !== vY ? vY : HY).scrollIntoView({
-                                  block: YY ? "center" : "start",
-                                  behavior: bY ? "smooth" : "auto"
+                            const pO = (0, kO.useRef)(null);
+                            (0, kO.useLayoutEffect)((() => {
+                              var OO, yO;
+                              if (!DO) return;
+                              const EO = pO.current === HO.pathname;
+                              pO.current = HO.pathname;
+                              const kO = (0, GO.q)(HO.hash),
+                                LO = kO ? document.getElementById(kO) : null;
+                              if (null === (OO = DO.querySelector(".DocsTargeted")) || void 0 === OO || OO.classList.remove("DocsTargeted"), null === LO || void 0 === LO || null === (yO = LO.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === yO || yO.classList.add("DocsTargeted"), LO) {
+                                var zO;
+                                const OO = LO.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (zO = LO.closest(".DocsChangelogEntry")) && void 0 !== zO ? zO : LO).scrollIntoView({
+                                  block: OO ? "center" : "start",
+                                  behavior: EO ? "smooth" : "auto"
                                 })
-                              } else bY || KY.scrollTo({
+                              } else EO || DO.scrollTo({
                                 top: 0
                               })
-                            }), [KY, yY.pathname, yY.hash, yY.key]);
-                            const wY = (0, lY.useCallback)((() => {
-                                GY(!1)
+                            }), [DO, HO.pathname, HO.hash, HO.key]);
+                            const mO = (0, kO.useCallback)((() => {
+                                KO(!1)
                               }), []),
-                              dY = (0, lY.useCallback)((YY => {
-                                pY({
-                                  hash: YY
+                              jO = (0, kO.useCallback)((OO => {
+                                QO({
+                                  hash: OO
                                 })
-                              }), [pY]);
-                            if (cY) return (0, oY.jsx)(BY.e, {
+                              }), [QO]);
+                            if (JO) return (0, gO.jsx)(dO.e, {
                               replace: !0,
-                              to: nY(QY, cY.page, cY.anchor)
+                              to: aO(yO, JO.page, JO.anchor)
                             });
-                            if (!ZY) return (0, oY.jsx)(BY.e, {
+                            if (!hO) return (0, gO.jsx)(dO.e, {
                               replace: !0,
-                              to: QY
+                              to: yO
                             });
-                            const gY = bY ? "div" : "main";
-                            return (0, oY.jsx)(oQ.Provider, {
-                              value: QY,
-                              children: (0, oY.jsx)(FQ.Provider, {
-                                value: KY,
-                                children: (0, oY.jsxs)("div", {
-                                  ref: eY,
-                                  className: vY()("DocsSite", {
-                                    Embedded: bY,
-                                    NavOpen: DY
+                            const sO = EO ? "div" : "main";
+                            return (0, gO.jsx)(gy.Provider, {
+                              value: yO,
+                              children: (0, gO.jsx)(wy.Provider, {
+                                value: DO,
+                                children: (0, gO.jsxs)("div", {
+                                  ref: UO,
+                                  className: zO()("DocsSite", {
+                                    Embedded: EO,
+                                    NavOpen: RO
                                   }),
-                                  "data-theme": CY,
-                                  children: [(0, oY.jsxs)("header", {
+                                  "data-theme": tO,
+                                  children: [(0, gO.jsxs)("header", {
                                     className: "DocsTopBar",
-                                    children: [(0, oY.jsx)("button", {
+                                    children: [(0, gO.jsx)("button", {
                                       type: "button",
                                       className: "DocsIconButton DocsMenuButton",
-                                      "aria-label": DY ? "Close menu" : "Open menu",
-                                      "aria-expanded": DY,
+                                      "aria-label": RO ? "Close menu" : "Open menu",
+                                      "aria-expanded": RO,
                                       onClick: () => {
-                                        GY(!DY)
+                                        KO(!RO)
                                       },
-                                      children: (0, oY.jsx)(xY, {
-                                        name: DY ? "cross" : "menu"
+                                      children: (0, gO.jsx)(bO, {
+                                        name: RO ? "cross" : "menu"
                                       })
-                                    }), (0, oY.jsxs)(qY.c, {
-                                      to: QY,
+                                    }), (0, gO.jsxs)(nO.c, {
+                                      to: yO,
                                       className: "DocsBrand",
-                                      children: [(0, oY.jsx)("img", {
+                                      children: [(0, gO.jsx)("img", {
                                         src: "/favicon.svg",
                                         alt: "",
                                         width: 28,
                                         height: 28
-                                      }), (0, oY.jsx)("span", {
+                                      }), (0, gO.jsx)("span", {
                                         className: "DocsBrandName",
                                         children: "Bloxd"
-                                      }), (0, oY.jsx)("span", {
+                                      }), (0, gO.jsx)("span", {
                                         className: "DocsBrandTag",
                                         children: "Code API"
                                       })]
-                                    }), (0, oY.jsxs)("button", {
+                                    }), (0, gO.jsxs)("button", {
                                       type: "button",
                                       className: "DocsSearchTrigger",
                                       onClick: () => {
-                                        LY(!0)
+                                        FO(!0)
                                       },
-                                      children: [(0, oY.jsx)(xY, {
+                                      children: [(0, gO.jsx)(bO, {
                                         name: "magnifying-glass"
-                                      }), (0, oY.jsx)("span", {
+                                      }), (0, gO.jsx)("span", {
                                         className: "DocsSearchTriggerLabel",
                                         children: "Search docs"
-                                      }), (0, oY.jsxs)("kbd", {
-                                        children: [Rv ? "\u2318" : "Ctrl", " K"]
+                                      }), (0, gO.jsxs)("kbd", {
+                                        children: [ez ? "\u2318" : "Ctrl", " K"]
                                       })]
-                                    }), (0, oY.jsxs)("div", {
+                                    }), (0, gO.jsxs)("div", {
                                       className: "DocsTopBarLinks",
-                                      children: [(0, oY.jsxs)("a", {
-                                        href: Xv,
+                                      children: [(0, gO.jsxs)("a", {
+                                        href: Wz,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, oY.jsx)(xY, {
+                                        children: [(0, gO.jsx)(bO, {
                                           name: "discord"
-                                        }), (0, oY.jsx)("span", {
+                                        }), (0, gO.jsx)("span", {
                                           children: "Discord"
                                         })]
-                                      }), (0, oY.jsxs)("a", {
-                                        href: av,
+                                      }), (0, gO.jsxs)("a", {
+                                        href: rz,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, oY.jsx)(xY, {
+                                        children: [(0, gO.jsx)(bO, {
                                           name: "external-link"
-                                        }), (0, oY.jsx)("span", {
+                                        }), (0, gO.jsx)("span", {
                                           children: "GitHub"
                                         })]
-                                      }), !bY && (0, oY.jsxs)(qY.c, {
+                                      }), !EO && (0, gO.jsxs)(nO.c, {
                                         to: "/",
                                         className: "DocsTopBarLink DocsPlayLink",
-                                        children: [(0, oY.jsx)(xY, {
+                                        children: [(0, gO.jsx)(bO, {
                                           name: "play"
-                                        }), (0, oY.jsx)("span", {
+                                        }), (0, gO.jsx)("span", {
                                           children: "Play Bloxd"
                                         })]
-                                      }), (0, oY.jsx)(Mv, {
-                                        theme: CY,
-                                        onChange: FY
+                                      }), (0, gO.jsx)(Pz, {
+                                        theme: tO,
+                                        onChange: wO
                                       })]
                                     })]
-                                  }), (0, oY.jsxs)("div", {
+                                  }), (0, gO.jsxs)("div", {
                                     className: "DocsSiteBody",
-                                    children: [(0, oY.jsx)("aside", {
+                                    children: [(0, gO.jsx)("aside", {
                                       className: "DocsSidebar",
-                                      children: (0, oY.jsx)(Sv, {
-                                        basePath: QY,
-                                        activePageId: ZY.id,
-                                        onNavigate: wY
+                                      children: (0, gO.jsx)(Sz, {
+                                        basePath: yO,
+                                        activePageId: hO.id,
+                                        onNavigate: mO
                                       })
-                                    }), (0, oY.jsx)("div", {
+                                    }), (0, gO.jsx)("div", {
                                       className: "DocsNavScrim",
-                                      onClick: wY
-                                    }), (0, oY.jsxs)(gY, {
+                                      onClick: mO
+                                    }), (0, gO.jsxs)(sO, {
                                       className: "DocsMain",
-                                      children: [(0, oY.jsx)(Lv, {
-                                        page: ZY,
-                                        onTocChange: rY
-                                      }, ZY.id), (0, oY.jsx)(Jv, {
-                                        basePath: QY,
-                                        pageId: ZY.id
+                                      children: [(0, gO.jsx)(fz, {
+                                        page: hO,
+                                        onTocChange: ZO
+                                      }, hO.id), (0, gO.jsx)(Mz, {
+                                        basePath: yO,
+                                        pageId: hO.id
                                       })]
-                                    }), (0, oY.jsx)("aside", {
-                                      className: vY()("DocsToc", {
-                                        Timeline: "changelog" === ZY.layout
+                                    }), (0, gO.jsx)("aside", {
+                                      className: zO()("DocsToc", {
+                                        Timeline: "changelog" === hO.layout
                                       }),
                                       "aria-label": "On this page",
-                                      children: (0, oY.jsx)(jv, {
-                                        isChangelog: "changelog" === ZY.layout,
-                                        toc: mY,
-                                        activeAnchor: jY,
-                                        onNavigate: dY
+                                      children: (0, gO.jsx)(Jz, {
+                                        isChangelog: "changelog" === hO.layout,
+                                        toc: fO,
+                                        activeAnchor: vO,
+                                        onNavigate: jO
                                       })
                                     })]
-                                  }), (0, oY.jsx)(Nv, {}), AY && (0, oY.jsx)(Ev, {
-                                    basePath: QY,
+                                  }), (0, gO.jsx)(Yz, {}), cO && (0, gO.jsx)(Nz, {
+                                    basePath: yO,
                                     onClose: () => {
-                                      LY(!1)
+                                      FO(!1)
                                     }
                                   })]
                                 })
                               })
                             })
                           }
-                        }, 7536: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            d: () => pY,
-                            f: () => ZY
+                        }, 7335: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            e: () => QO,
+                            i: () => hO
                           });
-                          var lY = bY(7544),
-                            HY = bY(16);
-                          const vY = .25,
-                            qY = .85,
-                            BY = .02,
-                            VY = .01;
+                          var kO = EO(7338),
+                            LO = EO(21);
+                          const zO = .25,
+                            nO = .85,
+                            dO = .02,
+                            BO = .01;
 
-                          function yY(YY, QY, bY, lY, HY, vY, BY) {
+                          function HO(OO, yO, EO, kO, LO, zO, dO) {
                             const {
-                              waveform: VY,
-                              pitchHz: yY,
-                              attackMs: pY,
-                              releaseMs: ZY,
-                              lowpassHz: fY
-                            } = bY, CY = HY + lY.durationMs / 1e3, oY = yY * 2 ** (lY.semitones / 12), FY = YY.createOscillator();
-                            FY.type = VY, FY.frequency.setValueAtTime(oY, HY), FY.frequency.exponentialRampToValueAtTime(oY * 2 ** (lY.glideSemitones / 12), CY);
-                            const xY = HY + Math.min(pY, lY.durationMs) / 1e3,
-                              KY = YY.createGain();
-                            KY.gain.setValueAtTime(0, HY), KY.gain.linearRampToValueAtTime(vY, xY), KY.gain.linearRampToValueAtTime(vY * qY, Math.max(xY, CY - ZY / 1e3)), KY.gain.linearRampToValueAtTime(0, CY);
-                            const eY = [FY];
-                            if (null !== fY) {
-                              const QY = YY.createBiquadFilter();
-                              QY.type = "lowpass", QY.frequency.value = fY, eY.push(QY)
+                              waveform: BO,
+                              pitchHz: HO,
+                              attackMs: QO,
+                              releaseMs: hO,
+                              lowpassHz: VO
+                            } = EO, tO = LO + kO.durationMs / 1e3, gO = HO * 2 ** (kO.semitones / 12), wO = OO.createOscillator();
+                            wO.type = BO, wO.frequency.setValueAtTime(gO, LO), wO.frequency.exponentialRampToValueAtTime(gO * 2 ** (kO.glideSemitones / 12), tO);
+                            const bO = LO + Math.min(QO, kO.durationMs) / 1e3,
+                              DO = OO.createGain();
+                            DO.gain.setValueAtTime(0, LO), DO.gain.linearRampToValueAtTime(zO, bO), DO.gain.linearRampToValueAtTime(zO * nO, Math.max(bO, tO - hO / 1e3)), DO.gain.linearRampToValueAtTime(0, tO);
+                            const UO = [wO];
+                            if (null !== VO) {
+                              const yO = OO.createBiquadFilter();
+                              yO.type = "lowpass", yO.frequency.value = VO, UO.push(yO)
                             }
-                            eY.push(KY, QY);
-                            for (let qY = 1; qY < eY.length; qY++) eY[qY - 1].connect(eY[qY]);
-                            return FY.onended = () => {
-                              for (const YY of eY.slice(0, -1)) YY.disconnect();
-                              BY()
-                            }, FY.start(HY), FY.stop(CY), FY
+                            UO.push(DO, yO);
+                            for (let nO = 1; nO < UO.length; nO++) UO[nO - 1].connect(UO[nO]);
+                            return wO.onended = () => {
+                              for (const OO of UO.slice(0, -1)) OO.disconnect();
+                              dO()
+                            }, wO.start(LO), wO.stop(tO), wO
                           }
 
-                          function pY(YY, QY, bY, lY, HY, qY) {
-                            if (0 === lY.length) return qY(), () => {};
-                            const pY = vY * bY.volume * HY,
-                              ZY = YY.createGain();
-                            ZY.connect(QY);
-                            const fY = YY.currentTime + BY,
-                              CY = new Set;
-                            for (const vY of lY) {
-                              const QY = yY(YY, ZY, bY, vY, fY + vY.atMs / 1e3, pY * vY.level, (() => {
-                                CY.delete(QY), 0 === CY.size && (ZY.disconnect(), qY())
+                          function QO(OO, yO, EO, kO, LO, nO) {
+                            if (0 === kO.length) return nO(), () => {};
+                            const QO = zO * EO.volume * LO,
+                              hO = OO.createGain();
+                            hO.connect(yO);
+                            const VO = OO.currentTime + dO,
+                              tO = new Set;
+                            for (const zO of kO) {
+                              const yO = HO(OO, hO, EO, zO, VO + zO.atMs / 1e3, QO * zO.level, (() => {
+                                tO.delete(yO), 0 === tO.size && (hO.disconnect(), nO())
                               }));
-                              CY.add(QY)
+                              tO.add(yO)
                             }
                             return () => {
-                              const QY = YY.currentTime;
-                              ZY.gain.setTargetAtTime(0, QY, VY);
-                              for (const YY of CY) try {
-                                YY.stop(QY + 5 * VY)
+                              const yO = OO.currentTime;
+                              hO.gain.setTargetAtTime(0, yO, BO);
+                              for (const OO of tO) try {
+                                OO.stop(yO + 5 * BO)
                               } catch {}
                             }
                           }
 
-                          function ZY(YY, QY) {
-                            var bY;
-                            const vY = lY.Howler.ctx,
-                              qY = lY.Howler.masterGain;
-                            if (!vY || !qY || !HY.d.get("soundOnFromAd")) return () => {};
-                            const BY = lY.Howler;
-                            return null === (bY = BY._autoResume) || void 0 === bY || bY.call(BY), pY(vY, qY, YY, QY, HY.d.get("soundVolume"), (() => {
-                              var YY;
-                              null === (YY = BY._autoSuspend) || void 0 === YY || YY.call(BY)
+                          function hO(OO, yO) {
+                            var EO;
+                            const zO = kO.Howler.ctx,
+                              nO = kO.Howler.masterGain;
+                            if (!zO || !nO || !LO.e.get("soundOnFromAd")) return () => {};
+                            const dO = kO.Howler;
+                            return null === (EO = dO._autoResume) || void 0 === EO || EO.call(dO), QO(zO, nO, OO, yO, LO.e.get("soundVolume"), (() => {
+                              var OO;
+                              null === (OO = dO._autoSuspend) || void 0 === OO || OO.call(dO)
                             }))
                           }
-                        }, 7490: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            d: () => BY,
-                            e: () => HY,
-                            h: () => VY,
-                            j: () => qY,
-                            l: () => vY
+                        }, 7300: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            c: () => dO,
+                            d: () => LO,
+                            h: () => BO,
+                            k: () => nO,
+                            m: () => zO
                           });
-                          var lY = bY(7487);
-                          const HY = {
+                          var kO = EO(7291);
+                          const LO = {
                               name: "ChatGPT",
                               url: "https://chatgpt.com/?hints=search&q="
                             },
-                            vY = {
+                            zO = {
                               name: "Claude",
                               url: "https://claude.ai/new?q="
                             },
-                            qY = `${lY.q} lists every page of the Bloxd Code API docs.`;
+                            nO = `${kO.g} lists every page of the Bloxd Code API docs.`;
 
-                          function BY(YY, QY) {
-                            return `${YY.url}${encodeURIComponent(QY.toWellFormed())}`
+                          function dO(OO, yO) {
+                            return `${OO.url}${encodeURIComponent(yO.toWellFormed())}`
                           }
 
-                          function VY(YY) {
-                            const QY = BY(HY, YY);
-                            return QY.length <= 3e4 ? {
-                              url: QY,
+                          function BO(OO) {
+                            const yO = dO(LO, OO);
+                            return yO.length <= 3e4 ? {
+                              url: yO,
                               sendsPrompt: !0
                             } : {
-                              url: new URL(HY.url).origin,
+                              url: new URL(LO.url).origin,
                               sendsPrompt: !1
                             }
                           }
-                        }, 7544: (YY, QY, bY) => {
-                          bY.r(QY), bY.d(QY, {
-                            Howl: () => HY.Howl,
-                            Howler: () => HY.Howler,
-                            howlerOutput: () => VY,
-                            howlerResumed: () => mY,
-                            musicOutput: () => GY,
-                            readyAudioContext: () => rY,
-                            resumeHowler: () => LY,
-                            whenAudioOutput: () => xY
+                        }, 7338: (OO, yO, EO) => {
+                          EO.r(yO), EO.d(yO, {
+                            Howl: () => LO.Howl,
+                            Howler: () => LO.Howler,
+                            howlerOutput: () => BO,
+                            howlerResumed: () => fO,
+                            musicOutput: () => KO,
+                            readyAudioContext: () => ZO,
+                            resumeHowler: () => FO,
+                            whenAudioOutput: () => bO
                           });
-                          var lY, HY = bY(7550),
-                            vY = bY(6080),
-                            qY = bY(6910);
-                          const BY = HY.Howler,
-                            VY = BY;
+                          var kO, LO = EO(7344),
+                            zO = EO(5947),
+                            nO = EO(6713);
+                          const dO = LO.Howler,
+                            BO = dO;
 
-                          function yY() {
-                            var YY, QY;
-                            if (BY.ctx || !BY.usingWebAudio || "undefined" === typeof AudioContext || !(0, qY.i)()) return;
-                            const bY = navigator.audioSession;
-                            let lY;
-                            "auto" === (null === bY || void 0 === bY ? void 0 : bY.type) && (bY.type = "ambient");
+                          function HO() {
+                            var OO, yO;
+                            if (dO.ctx || !dO.usingWebAudio || "undefined" === typeof AudioContext || !(0, nO.n)()) return;
+                            const EO = navigator.audioSession;
+                            let kO;
+                            "auto" === (null === EO || void 0 === EO ? void 0 : EO.type) && (EO.type = "ambient");
                             try {
-                              lY = new AudioContext({
+                              kO = new AudioContext({
                                 sampleRate: 44100
                               })
                             } catch {
                               return
                             }
-                            const HY = lY.createGain();
-                            HY.gain.setValueAtTime(BY._muted ? 0 : null !== (YY = BY._volume) && void 0 !== YY ? YY : 1, lY.currentTime), HY.connect(lY.destination), BY.ctx = lY, BY.masterGain = HY, null === (QY = BY._setup) || void 0 === QY || QY.call(BY)
+                            const LO = kO.createGain();
+                            LO.gain.setValueAtTime(dO._muted ? 0 : null !== (OO = dO._volume) && void 0 !== OO ? OO : 1, kO.currentTime), LO.connect(kO.destination), dO.ctx = kO, dO.masterGain = LO, null === (yO = dO._setup) || void 0 === yO || yO.call(dO)
                           }
-                          BY._mobileUnloaded = !0;
-                          const pY = BY.volume.bind(HY.Howler);
-                          BY.volume = function() {
-                            return yY(), pY(...arguments)
+                          dO._mobileUnloaded = !0;
+                          const QO = dO.volume.bind(LO.Howler);
+                          dO.volume = function() {
+                            return HO(), QO(...arguments)
                           };
-                          const ZY = BY.mute.bind(HY.Howler);
-                          BY.mute = YY => (yY(), ZY(YY));
-                          const fY = HY.Howl.prototype,
-                            CY = fY.init;
-                          fY.init = function(YY) {
-                            return yY(), CY.call(this, YY)
+                          const hO = dO.mute.bind(LO.Howler);
+                          dO.mute = OO => (HO(), hO(OO));
+                          const VO = LO.Howl.prototype,
+                            tO = VO.init;
+                          VO.init = function(OO) {
+                            return HO(), tO.call(this, OO)
                           };
-                          let oY = [];
-                          const FY = BY._setup;
+                          let gO = [];
+                          const wO = dO._setup;
 
-                          function xY(YY) {
-                            BY.ctx && BY.masterGain ? YY() : oY.push(YY)
+                          function bO(OO) {
+                            dO.ctx && dO.masterGain ? OO() : gO.push(OO)
                           }
 
-                          function KY() {
-                            for (; BY._html5AudioPool.length < BY.html5PoolSize;) {
-                              const YY = new Audio;
-                              YY._unlocked = !0, BY._releaseHtml5Audio(YY)
+                          function DO() {
+                            for (; dO._html5AudioPool.length < dO.html5PoolSize;) {
+                              const OO = new Audio;
+                              OO._unlocked = !0, dO._releaseHtml5Audio(OO)
                             }
-                            for (const QY of BY._howls)
-                              if (!QY._webAudio)
-                                for (const bY of QY._getSoundIds()) {
-                                  var YY;
-                                  const lY = null === (YY = QY._soundById(bY)) || void 0 === YY ? void 0 : YY._node;
-                                  lY && !lY._unlocked && (lY._unlocked = !0, lY.load())
+                            for (const yO of dO._howls)
+                              if (!yO._webAudio)
+                                for (const EO of yO._getSoundIds()) {
+                                  var OO;
+                                  const kO = null === (OO = yO._soundById(EO)) || void 0 === OO ? void 0 : OO._node;
+                                  kO && !kO._unlocked && (kO._unlocked = !0, kO.load())
                                 }
                           }
-                          BY._setup = function() {
-                            if (null === FY || void 0 === FY || FY.call(this), BY.ctx && BY.masterGain && oY.length > 0) {
-                              const QY = oY;
-                              oY = [];
-                              for (const bY of QY) try {
-                                bY()
-                              } catch (YY) {
-                                console.error("Audio output waiter failed", YY)
+                          dO._setup = function() {
+                            if (null === wO || void 0 === wO || wO.call(this), dO.ctx && dO.masterGain && gO.length > 0) {
+                              const yO = gO;
+                              gO = [];
+                              for (const EO of yO) try {
+                                EO()
+                              } catch (OO) {
+                                console.error("Audio output waiter failed", OO)
                               }
                             }
-                          }, (0, qY.i)() && (BY._unlockAudio = () => {
-                            const YY = BY.ctx;
-                            if (BY._audioUnlocked || !YY) return;
-                            BY.autoUnlock = !1;
-                            const QY = YY.createBuffer(1, 1, 22050);
-                            BY._scratchBuffer = QY;
-                            const bY = new AbortController;
-                            let lY = "afterPaint";
-                            const HY = () => {
-                                var lY;
-                                if (BY._audioUnlocked) return;
-                                null === (lY = BY._autoResume) || void 0 === lY || lY.call(BY);
-                                const HY = YY.createBufferSource();
-                                HY.buffer = QY, HY.connect(YY.destination), HY.start(0), YY.resume().catch((() => {})), HY.onended = () => {
-                                  HY.disconnect(0), BY._audioUnlocked = !0, bY.abort();
-                                  for (const YY of BY._howls) YY._emit("unlock")
+                          }, (0, nO.n)() && (dO._unlockAudio = () => {
+                            const OO = dO.ctx;
+                            if (dO._audioUnlocked || !OO) return;
+                            dO.autoUnlock = !1;
+                            const yO = OO.createBuffer(1, 1, 22050);
+                            dO._scratchBuffer = yO;
+                            const EO = new AbortController;
+                            let kO = "afterPaint";
+                            const LO = () => {
+                                var kO;
+                                if (dO._audioUnlocked) return;
+                                null === (kO = dO._autoResume) || void 0 === kO || kO.call(dO);
+                                const LO = OO.createBufferSource();
+                                LO.buffer = yO, LO.connect(OO.destination), LO.start(0), OO.resume().catch((() => {})), LO.onended = () => {
+                                  LO.disconnect(0), dO._audioUnlocked = !0, EO.abort();
+                                  for (const OO of dO._howls) OO._emit("unlock")
                                 }
                               },
-                              VY = () => {
-                                KY(), HY()
+                              BO = () => {
+                                DO(), LO()
                               },
-                              yY = QY => {
-                                if (KY(), "inTap" === lY) {
-                                  if ("running" === YY.state) return;
-                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), HY()
-                                } else "afterPaint" === lY && (lY = "queued", (0, vY.e)(QY.timeStamp, (() => {
-                                  lY = "inTap", HY()
+                              HO = yO => {
+                                if (DO(), "inTap" === kO) {
+                                  if ("running" === OO.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), LO()
+                                } else "afterPaint" === kO && (kO = "queued", (0, zO.b)(yO.timeStamp, (() => {
+                                  kO = "inTap", LO()
                                 })))
                               };
-                            for (const vY of ["touchstart", "touchend"]) document.addEventListener(vY, VY, {
+                            for (const zO of ["touchstart", "touchend"]) document.addEventListener(zO, BO, {
                               capture: !0,
-                              signal: bY.signal
+                              signal: EO.signal
                             });
-                            for (const vY of qY.b) document.addEventListener(vY, yY, {
+                            for (const zO of nO.e) document.addEventListener(zO, HO, {
                               capture: !0,
-                              signal: bY.signal
+                              signal: EO.signal
                             })
                           });
-                          let eY = 0;
-                          const DY = null === (lY = BY._autoSuspend) || void 0 === lY ? void 0 : lY.bind(HY.Howler);
+                          let UO = 0;
+                          const RO = null === (kO = dO._autoSuspend) || void 0 === kO ? void 0 : kO.bind(LO.Howler);
 
-                          function GY() {
-                            rY();
+                          function KO() {
+                            ZO();
                             const {
-                              ctx: YY,
-                              masterGain: QY
-                            } = BY;
-                            return YY && QY ? {
-                              ctx: YY,
-                              destination: QY,
-                              holdAwake: YY => {
-                                var QY, bY;
-                                (eY += YY ? 1 : -1, YY) ? null === (QY = BY._autoResume) || void 0 === QY || QY.call(BY): null === (bY = BY._autoSuspend) || void 0 === bY || bY.call(BY)
+                              ctx: OO,
+                              masterGain: yO
+                            } = dO;
+                            return OO && yO ? {
+                              ctx: OO,
+                              destination: yO,
+                              holdAwake: OO => {
+                                var yO, EO;
+                                (UO += OO ? 1 : -1, OO) ? null === (yO = dO._autoResume) || void 0 === yO || yO.call(dO): null === (EO = dO._autoSuspend) || void 0 === EO || EO.call(dO)
                               },
                               sleep: () => {
-                                var QY;
-                                if (eY > 0 || "suspending" === BY.state || "running" !== YY.state) return;
-                                AY(), null === (QY = BY._autoSuspend) || void 0 === QY || QY.call(BY);
-                                const bY = BY._suspendTimer;
-                                if (null === bY || void 0 === bY) return;
-                                clearTimeout(bY), BY._suspendTimer = null, BY.state = "suspending";
-                                const lY = () => {
-                                  var YY, QY;
-                                  (BY.state = "suspended", BY._resumeAfterSuspend) && (delete BY._resumeAfterSuspend, null === (YY = BY._autoResume) || void 0 === YY || YY.call(BY), null === (QY = BY._autoSuspend) || void 0 === QY || QY.call(BY))
+                                var yO;
+                                if (UO > 0 || "suspending" === dO.state || "running" !== OO.state) return;
+                                cO(), null === (yO = dO._autoSuspend) || void 0 === yO || yO.call(dO);
+                                const EO = dO._suspendTimer;
+                                if (null === EO || void 0 === EO) return;
+                                clearTimeout(EO), dO._suspendTimer = null, dO.state = "suspending";
+                                const kO = () => {
+                                  var OO, yO;
+                                  (dO.state = "suspended", dO._resumeAfterSuspend) && (delete dO._resumeAfterSuspend, null === (OO = dO._autoResume) || void 0 === OO || OO.call(dO), null === (yO = dO._autoSuspend) || void 0 === yO || yO.call(dO))
                                 };
-                                YY.suspend().then(lY, lY)
+                                OO.suspend().then(kO, kO)
                               },
-                              wake: LY
+                              wake: FO
                             } : null
                           }
 
-                          function AY() {
-                            BY._suspendTimer && (clearTimeout(BY._suspendTimer), BY._suspendTimer = null)
+                          function cO() {
+                            dO._suspendTimer && (clearTimeout(dO._suspendTimer), dO._suspendTimer = null)
                           }
 
-                          function LY() {
-                            const YY = BY.ctx;
-                            if (YY && "running" !== YY.state) {
-                              if ("suspending" === BY.state) return BY._resumeAfterSuspend = !0, void YY.resume().catch((() => {}));
-                              AY(), YY.resume().then(PY, (() => {}))
+                          function FO() {
+                            const OO = dO.ctx;
+                            if (OO && "running" !== OO.state) {
+                              if ("suspending" === dO.state) return dO._resumeAfterSuspend = !0, void OO.resume().catch((() => {}));
+                              cO(), OO.resume().then(GO, (() => {}))
                             }
                           }
 
-                          function mY() {
-                            "suspending" !== BY.state ? PY() : BY._resumeAfterSuspend = !0
+                          function fO() {
+                            "suspending" !== dO.state ? GO() : dO._resumeAfterSuspend = !0
                           }
 
-                          function PY() {
-                            var YY;
-                            BY.state = "running";
-                            for (const QY of BY._howls) QY._emit("resume");
-                            null === (YY = BY._autoSuspend) || void 0 === YY || YY.call(BY)
+                          function GO() {
+                            var OO;
+                            dO.state = "running";
+                            for (const yO of dO._howls) yO._emit("resume");
+                            null === (OO = dO._autoSuspend) || void 0 === OO || OO.call(dO)
                           }
 
-                          function rY() {
-                            var YY;
-                            (BY.volume(), BY.ctx && BY.autoUnlock) && (null === (YY = BY._unlockAudio) || void 0 === YY || YY.call(BY))
+                          function ZO() {
+                            var OO;
+                            (dO.volume(), dO.ctx && dO.autoUnlock) && (null === (OO = dO._unlockAudio) || void 0 === OO || OO.call(dO))
                           }
-                          DY && (BY._autoSuspend = () => eY > 0 ? HY.Howler : DY()), Promise.all([bY.e(241), bY.e(240)]).then((() => bY(12503))).catch((YY => {
-                            console.error("Button click sound failed to load", YY)
+                          RO && (dO._autoSuspend = () => UO > 0 ? LO.Howler : RO()), Promise.all([EO.e(241), EO.e(240)]).then((() => EO(12267))).catch((OO => {
+                            console.error("Button click sound failed to load", OO)
                           }))
-                        }, 7443: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            A: () => cY,
-                            B: () => hY,
-                            D: () => eY,
-                            G: () => qY,
-                            H: () => BY,
-                            L: () => rY,
-                            c: () => PY,
-                            d: () => GY,
-                            e: () => dY,
-                            i: () => wY,
-                            k: () => KY,
-                            m: () => LY,
-                            p: () => DY,
-                            t: () => AY,
-                            x: () => jY
+                        }, 7253: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            C: () => vO,
+                            D: () => JO,
+                            H: () => pO,
+                            J: () => UO,
+                            M: () => nO,
+                            O: () => dO,
+                            R: () => ZO,
+                            b: () => GO,
+                            f: () => KO,
+                            j: () => jO,
+                            l: () => mO,
+                            p: () => DO,
+                            s: () => FO,
+                            v: () => RO,
+                            z: () => cO
                           });
-                          var lY = bY(7450);
-                          const HY = {
+                          var kO = EO(7262);
+                          const LO = {
                             lockPointer: () => !1,
                             unlockPointer: () => {},
                             leaveGame: () => {}
                           };
-                          let vY = HY;
+                          let zO = LO;
 
-                          function qY(YY) {
-                            vY = null !== YY && void 0 !== YY ? YY : HY
+                          function nO(OO) {
+                            zO = null !== OO && void 0 !== OO ? OO : LO
                           }
 
-                          function BY() {
-                            return vY
+                          function dO() {
+                            return zO
                           }
-                          const VY = new Set,
-                            yY = new Set;
-                          let pY = -1;
-                          const ZY = new Set,
-                            fY = new Set;
-                          let CY = 0,
-                            oY = 0;
-                          const FY = new Set,
-                            xY = new Set;
+                          const BO = new Set,
+                            HO = new Set;
+                          let QO = -1;
+                          const hO = new Set,
+                            VO = new Set;
+                          let tO = 0,
+                            gO = 0;
+                          const wO = new Set,
+                            bO = new Set;
 
-                          function KY(YY) {
-                            return VY.add(YY), () => {
-                              VY.delete(YY)
+                          function DO(OO) {
+                            return BO.add(OO), () => {
+                              BO.delete(OO)
                             }
                           }
 
-                          function eY(YY, QY) {
-                            for (const lY of VY) try {
-                              lY(YY)
-                            } catch (bY) {
-                              QY(bY)
+                          function UO(OO, yO) {
+                            for (const kO of BO) try {
+                              kO(OO)
+                            } catch (EO) {
+                              yO(EO)
                             }
                           }
 
-                          function DY(YY) {
-                            return yY.add(YY), () => {
-                              yY.delete(YY)
+                          function RO(OO) {
+                            return HO.add(OO), () => {
+                              HO.delete(OO)
                             }
                           }
 
-                          function GY(YY, QY) {
-                            const bY = pY < 0 ? 0 : YY - pY;
-                            pY = YY;
-                            for (const HY of yY) try {
-                              HY(bY)
-                            } catch (lY) {
-                              QY(lY)
+                          function KO(OO, yO) {
+                            const EO = QO < 0 ? 0 : OO - QO;
+                            QO = OO;
+                            for (const LO of HO) try {
+                              LO(EO)
+                            } catch (kO) {
+                              yO(kO)
                             }
                           }
 
-                          function AY(YY) {
-                            return ZY.add(YY), () => {
-                              ZY.delete(YY)
+                          function cO(OO) {
+                            return hO.add(OO), () => {
+                              hO.delete(OO)
                             }
                           }
 
-                          function LY(YY) {
-                            return fY.add(YY), () => {
-                              fY.delete(YY)
+                          function FO(OO) {
+                            return VO.add(OO), () => {
+                              VO.delete(OO)
                             }
                           }
-                          let mY = 0;
+                          let fO = 0;
 
-                          function PY(YY) {
-                            mY += YY
+                          function GO(OO) {
+                            fO += OO
                           }
 
-                          function rY() {
-                            const YY = mY;
-                            return mY = 0, YY
+                          function ZO() {
+                            const OO = fO;
+                            return fO = 0, OO
                           }
 
-                          function jY(YY) {
-                            return FY.add(YY), () => {
-                              FY.delete(YY)
-                            }
-                          }
-
-                          function cY(YY) {
-                            return xY.add(YY), () => {
-                              xY.delete(YY)
+                          function vO(OO) {
+                            return wO.add(OO), () => {
+                              wO.delete(OO)
                             }
                           }
 
-                          function hY() {
-                            CY = 0, oY = 0, pY = -1
+                          function JO(OO) {
+                            return bO.add(OO), () => {
+                              bO.delete(OO)
+                            }
                           }
 
-                          function wY(YY, QY) {
-                            if ("paced" === YY) return oY += QY, null;
-                            if ("drawn" !== YY && "skipped" !== YY) return null;
-                            const bY = QY + oY;
-                            return oY = 0, bY
+                          function pO() {
+                            tO = 0, gO = 0, QO = -1
                           }
 
-                          function dY(YY, QY, bY, HY) {
-                            const vY = (0, lY.i)(QY),
-                              qY = YY > 0 ? performance.now() : 0;
-                            for (let lY = 0; lY < YY; lY++)
-                              for (const YY of FY) try {
-                                YY()
-                              } catch (BY) {
-                                HY(BY)
+                          function mO(OO, yO) {
+                            if ("paced" === OO) return gO += yO, null;
+                            if ("drawn" !== OO && "skipped" !== OO) return null;
+                            const EO = yO + gO;
+                            return gO = 0, EO
+                          }
+
+                          function jO(OO, yO, EO, LO) {
+                            const zO = (0, kO.i)(yO),
+                              nO = OO > 0 ? performance.now() : 0;
+                            for (let kO = 0; kO < OO; kO++)
+                              for (const OO of wO) try {
+                                OO()
+                              } catch (dO) {
+                                LO(dO)
                               }
-                            if (YY > 0 && PY(performance.now() - qY), null !== bY) {
-                              for (const YY of ZY) try {
-                                YY(bY)
-                              } catch (BY) {
-                                HY(BY)
+                            if (OO > 0 && GO(performance.now() - nO), null !== EO) {
+                              for (const OO of hO) try {
+                                OO(EO)
+                              } catch (dO) {
+                                LO(dO)
                               }
-                              CY += bY
+                              tO += EO
                             }
-                            if ("drawn" === QY) {
-                              const YY = CY;
-                              CY = 0;
-                              for (const QY of fY) try {
-                                QY(YY)
-                              } catch (BY) {
-                                HY(BY)
+                            if ("drawn" === yO) {
+                              const OO = tO;
+                              tO = 0;
+                              for (const yO of VO) try {
+                                yO(OO)
+                              } catch (dO) {
+                                LO(dO)
                               }
                             }
-                            for (const lY of xY) try {
-                              lY(YY, vY)
-                            } catch (BY) {
-                              HY(BY)
+                            for (const kO of bO) try {
+                              kO(OO, zO)
+                            } catch (dO) {
+                              LO(dO)
                             }
                           }
-                        }, 7471: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            c: () => VY,
-                            e: () => vY,
-                            h: () => BY
+                        }, 7275: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            b: () => BO,
+                            c: () => zO,
+                            f: () => dO
                           });
-                          var lY = bY(4127),
-                            HY = bY(7479);
+                          var kO = EO(4041),
+                            LO = EO(7279);
 
-                          function vY(YY) {
+                          function zO(OO) {
                             let {
-                              action: QY,
-                              flags: bY
-                            } = YY;
-                            return "mid-fire" === QY && 0 !== (bY & lY.d.AltLeftClick)
+                              action: yO,
+                              flags: EO
+                            } = OO;
+                            return "mid-fire" === yO && 0 !== (EO & kO.e.AltLeftClick)
                           }
-                          const qY = new Set;
+                          const nO = new Set;
 
-                          function BY(YY) {
-                            return qY.add(YY), () => {
-                              qY.delete(YY)
+                          function dO(OO) {
+                            return nO.add(OO), () => {
+                              nO.delete(OO)
                             }
                           }
 
-                          function VY(YY) {
-                            const QY = HY.c[255 & YY];
-                            if (void 0 === QY) return;
-                            const bY = YY >>> 8 & 255,
-                              vY = {
-                                action: QY,
-                                down: 0 !== (bY & lY.d.Down),
-                                flags: bY,
-                                press: YY >>> 16
+                          function BO(OO) {
+                            const yO = LO.d[255 & OO];
+                            if (void 0 === yO) return;
+                            const EO = OO >>> 8 & 255,
+                              zO = {
+                                action: yO,
+                                down: 0 !== (EO & kO.e.Down),
+                                flags: EO,
+                                press: OO >>> 16
                               };
-                            for (const lY of qY) lY(vY)
+                            for (const kO of nO) kO(zO)
                           }
-                        }, 7479: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            c: () => HY,
-                            e: () => vY,
-                            g: () => qY,
-                            h: () => lY,
-                            j: () => BY
+                        }, 7279: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            d: () => LO,
+                            f: () => zO,
+                            i: () => nO,
+                            k: () => kO,
+                            n: () => dO
                           });
-                          const lY = {
+                          const kO = {
                               Mouse1: 1,
                               Mouse2: 2,
                               Mouse3: 3,
@@ -6478,8 +6478,8 @@ export const modules = {
                               TouchAttack: 195,
                               TouchUse: 196
                             },
-                            HY = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-                            vY = {
+                            LO = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+                            zO = {
                               forward: [21, 46],
                               backward: [31, 49],
                               left: [30, 47],
@@ -6542,7 +6542,7 @@ export const modules = {
                               replayRecordKeyframe: [24],
                               replayExportVideo: [40]
                             },
-                            qY = {
+                            nO = {
                               jump: [188],
                               crouch: [189],
                               SwapCameraZoom: [190],
@@ -6550,419 +6550,419 @@ export const modules = {
                               "primary-fire": [195],
                               "alt-fire": [196]
                             },
-                            BY = [16]
-                        }, 7484: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            c: () => BY,
-                            d: () => qY,
-                            f: () => yY
+                            dO = [16]
+                        }, 7286: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            d: () => dO,
+                            e: () => nO,
+                            f: () => HO
                           });
-                          var lY = bY(4127),
-                            HY = bY(4133);
-                          const vY = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+                          var kO = EO(4041),
+                            LO = EO(4050);
+                          const zO = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-                          function qY(YY) {
-                            return YY instanceof HTMLElement && (!!(YY.isContentEditable || YY instanceof HTMLTextAreaElement || YY instanceof HTMLSelectElement) || YY instanceof HTMLInputElement && !vY.has(YY.type))
+                          function nO(OO) {
+                            return OO instanceof HTMLElement && (!!(OO.isContentEditable || OO instanceof HTMLTextAreaElement || OO instanceof HTMLSelectElement) || OO instanceof HTMLInputElement && !zO.has(OO.type))
                           }
 
-                          function BY(YY) {
-                            let QY = null;
-                            const bY = bY => {
-                                const HY = qY(bY);
-                                HY !== QY && (QY = HY, YY(lY.i.UiCapture, lY.x.Keyboard, 0, 0, HY ? lY.x.Keyboard : 0))
+                          function dO(OO) {
+                            let yO = null;
+                            const EO = EO => {
+                                const LO = nO(EO);
+                                LO !== yO && (yO = LO, OO(kO.j.UiCapture, kO.z.Keyboard, 0, 0, LO ? kO.z.Keyboard : 0))
                               },
-                              HY = YY => {
-                                bY(YY.target)
+                              LO = OO => {
+                                EO(OO.target)
                               },
-                              vY = YY => {
-                                bY(YY.relatedTarget)
+                              zO = OO => {
+                                EO(OO.relatedTarget)
                               },
-                              BY = () => {
-                                bY(document.activeElement)
+                              dO = () => {
+                                EO(document.activeElement)
                               },
-                              VY = {
+                              BO = {
                                 capture: !0,
                                 passive: !0
                               };
-                            return document.addEventListener("focusin", HY, VY), document.addEventListener("focusout", vY, VY), document.addEventListener("keydown", BY, VY), bY(document.activeElement), () => {
-                              document.removeEventListener("focusin", HY, VY), document.removeEventListener("focusout", vY, VY), document.removeEventListener("keydown", BY, VY)
+                            return document.addEventListener("focusin", LO, BO), document.addEventListener("focusout", zO, BO), document.addEventListener("keydown", dO, BO), EO(document.activeElement), () => {
+                              document.removeEventListener("focusin", LO, BO), document.removeEventListener("focusout", zO, BO), document.removeEventListener("keydown", dO, BO)
                             }
                           }
-                          const VY = new Map;
+                          const BO = new Map;
 
-                          function yY(YY, QY) {
-                            var bY;
-                            let lY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-                            VY.set(lY, (null !== (bY = VY.get(lY)) && void 0 !== bY ? bY : 0) & ~YY | QY & YY);
-                            let vY = 0;
-                            for (const HY of VY.values()) vY |= HY;
-                            return (0, HY.x)(YY, vY & YY)
+                          function HO(OO, yO) {
+                            var EO;
+                            let kO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+                            BO.set(kO, (null !== (EO = BO.get(kO)) && void 0 !== EO ? EO : 0) & ~OO | yO & OO);
+                            let zO = 0;
+                            for (const LO of BO.values()) zO |= LO;
+                            return (0, LO.B)(OO, zO & OO)
                           }
-                        }, 7422: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            e: () => lY,
-                            g: () => qY,
-                            h: () => xY,
-                            i: () => FY,
-                            l: () => BY,
-                            m: () => HY,
-                            q: () => vY,
-                            u: () => oY,
-                            w: () => CY,
-                            z: () => fY
+                        }, 7225: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            A: () => VO,
+                            d: () => kO,
+                            h: () => nO,
+                            k: () => bO,
+                            n: () => wO,
+                            o: () => dO,
+                            q: () => LO,
+                            t: () => zO,
+                            v: () => gO,
+                            z: () => tO
                           });
-                          const lY = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+                          const kO = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-                          function HY(YY) {
+                          function LO(OO) {
                             try {
-                              return decodeURIComponent(YY.slice(1))
+                              return decodeURIComponent(OO.slice(1))
                             } catch {
-                              return YY.slice(1)
+                              return OO.slice(1)
                             }
                           }
 
-                          function vY(YY) {
-                            return YY.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          function zO(OO) {
+                            return OO.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
                           }
-                          const qY = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${lY.source}`, "g");
+                          const nO = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${kO.source}`, "g");
 
-                          function BY(YY, QY) {
-                            return 2 === YY.length ? QY.replace(/^ (.*) $/, "$1") : QY
-                          }
-
-                          function VY(YY) {
-                            return "" === YY.trim()
+                          function dO(OO, yO) {
+                            return 2 === OO.length ? yO.replace(/^ (.*) $/, "$1") : yO
                           }
 
-                          function yY(YY) {
-                            const QY = [];
-                            for (const bY of YY.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) QY.length > 0 && QY[QY.length - 1].endsWith("\\") ? QY[QY.length - 1] += `|${bY}` : QY.push(bY);
-                            return QY.map((YY => YY.trim().replaceAll("\\|", "|")))
+                          function BO(OO) {
+                            return "" === OO.trim()
                           }
-                          const pY = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-                          function ZY(YY) {
-                            const QY = [],
-                              bY = [{
+                          function HO(OO) {
+                            const yO = [];
+                            for (const EO of OO.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) yO.length > 0 && yO[yO.length - 1].endsWith("\\") ? yO[yO.length - 1] += `|${EO}` : yO.push(EO);
+                            return yO.map((OO => OO.trim().replaceAll("\\|", "|")))
+                          }
+                          const QO = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function hO(OO) {
+                            const yO = [],
+                              EO = [{
                                 indent: -1,
-                                items: QY
+                                items: yO
                               }];
-                            let lY = null;
-                            for (const HY of YY) {
-                              const YY = HY.match(pY);
-                              if (!YY) {
-                                lY && (lY.text += ` ${HY.trim()}`);
+                            let kO = null;
+                            for (const LO of OO) {
+                              const OO = LO.match(QO);
+                              if (!OO) {
+                                kO && (kO.text += ` ${LO.trim()}`);
                                 continue
                               }
-                              const QY = YY[1].replace(/\t/g, "  ").length;
-                              for (; QY <= bY[bY.length - 1].indent;) bY.pop();
-                              lY = {
-                                text: YY[3].trim(),
+                              const yO = OO[1].replace(/\t/g, "  ").length;
+                              for (; yO <= EO[EO.length - 1].indent;) EO.pop();
+                              kO = {
+                                text: OO[3].trim(),
                                 children: []
-                              }, bY[bY.length - 1].items.push(lY), bY.push({
-                                indent: QY,
-                                items: lY.children
+                              }, EO[EO.length - 1].items.push(kO), EO.push({
+                                indent: yO,
+                                items: kO.children
                               })
                             }
-                            return QY
+                            return yO
                           }
 
-                          function fY(YY) {
-                            const QY = YY.replace(/\r\n/g, "\n").split("\n"),
-                              bY = [];
-                            let lY = 0;
-                            for (; lY < QY.length;) {
-                              const YY = QY[lY];
-                              if (VY(YY)) {
-                                lY++;
+                          function VO(OO) {
+                            const yO = OO.replace(/\r\n/g, "\n").split("\n"),
+                              EO = [];
+                            let kO = 0;
+                            for (; kO < yO.length;) {
+                              const OO = yO[kO];
+                              if (BO(OO)) {
+                                kO++;
                                 continue
                               }
-                              const HY = YY.match(/^\s*```\s*(\w*)\s*$/);
-                              if (HY) {
-                                const YY = [];
-                                for (lY++; lY < QY.length && !/^\s*```\s*$/.test(QY[lY]);) YY.push(QY[lY]), lY++;
-                                lY++, bY.push({
+                              const LO = OO.match(/^\s*```\s*(\w*)\s*$/);
+                              if (LO) {
+                                const OO = [];
+                                for (kO++; kO < yO.length && !/^\s*```\s*$/.test(yO[kO]);) OO.push(yO[kO]), kO++;
+                                kO++, EO.push({
                                   kind: "code",
-                                  lang: HY[1] || "text",
-                                  code: YY.join("\n").replace(/\s+$/, "")
+                                  lang: LO[1] || "text",
+                                  code: OO.join("\n").replace(/\s+$/, "")
                                 });
                                 continue
                               }
-                              const qY = YY.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-                              if (qY) {
-                                const YY = qY[2].trim();
-                                bY.push({
+                              const nO = OO.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (nO) {
+                                const OO = nO[2].trim();
+                                EO.push({
                                   kind: "heading",
-                                  level: qY[1].length,
-                                  text: YY,
-                                  anchor: vY(YY)
-                                }), lY++;
+                                  level: nO[1].length,
+                                  text: OO,
+                                  anchor: zO(OO)
+                                }), kO++;
                                 continue
                               }
-                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(YY)) {
-                                bY.push({
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(OO)) {
+                                EO.push({
                                   kind: "rule"
-                                }), lY++;
+                                }), kO++;
                                 continue
                               }
-                              if (YY.trim().startsWith("|") && lY + 1 < QY.length && /^\s*\|[\s:|-]+\|\s*$/.test(QY[lY + 1])) {
-                                const HY = yY(YY),
-                                  vY = [];
-                                for (lY += 2; lY < QY.length && QY[lY].trim().startsWith("|");) vY.push(yY(QY[lY])), lY++;
-                                bY.push({
+                              if (OO.trim().startsWith("|") && kO + 1 < yO.length && /^\s*\|[\s:|-]+\|\s*$/.test(yO[kO + 1])) {
+                                const LO = HO(OO),
+                                  zO = [];
+                                for (kO += 2; kO < yO.length && yO[kO].trim().startsWith("|");) zO.push(HO(yO[kO])), kO++;
+                                EO.push({
                                   kind: "table",
-                                  header: HY,
-                                  rows: vY
+                                  header: LO,
+                                  rows: zO
                                 });
                                 continue
                               }
-                              if (YY.startsWith(">")) {
-                                const YY = [];
-                                for (; lY < QY.length && QY[lY].startsWith(">");) YY.push(QY[lY].replace(/^>\s?/, "")), lY++;
-                                bY.push({
+                              if (OO.startsWith(">")) {
+                                const OO = [];
+                                for (; kO < yO.length && yO[kO].startsWith(">");) OO.push(yO[kO].replace(/^>\s?/, "")), kO++;
+                                EO.push({
                                   kind: "quote",
-                                  blocks: fY(YY.join("\n"))
+                                  blocks: VO(OO.join("\n"))
                                 });
                                 continue
                               }
-                              if (pY.test(YY)) {
-                                const HY = [],
-                                  vY = /^\s*\d+\./.test(YY);
-                                for (; lY < QY.length && !VY(QY[lY]) && (pY.test(QY[lY]) || /^\s+\S/.test(QY[lY]));) HY.push(QY[lY]), lY++;
-                                bY.push({
+                              if (QO.test(OO)) {
+                                const LO = [],
+                                  zO = /^\s*\d+\./.test(OO);
+                                for (; kO < yO.length && !BO(yO[kO]) && (QO.test(yO[kO]) || /^\s+\S/.test(yO[kO]));) LO.push(yO[kO]), kO++;
+                                EO.push({
                                   kind: "list",
-                                  ordered: vY,
-                                  items: ZY(HY)
+                                  ordered: zO,
+                                  items: hO(LO)
                                 });
                                 continue
                               }
-                              const BY = [];
-                              for (; lY < QY.length && !VY(QY[lY]) && !/^\s*```/.test(QY[lY]) && !/^#{1,6}\s/.test(QY[lY]) && !QY[lY].startsWith(">") && !pY.test(QY[lY]) && (!QY[lY].trim().startsWith("|") || 0 !== BY.length);) BY.push(QY[lY].trim()), lY++;
-                              0 === BY.length && (BY.push(QY[lY].trim()), lY++), bY.push({
+                              const dO = [];
+                              for (; kO < yO.length && !BO(yO[kO]) && !/^\s*```/.test(yO[kO]) && !/^#{1,6}\s/.test(yO[kO]) && !yO[kO].startsWith(">") && !QO.test(yO[kO]) && (!yO[kO].trim().startsWith("|") || 0 !== dO.length);) dO.push(yO[kO].trim()), kO++;
+                              0 === dO.length && (dO.push(yO[kO].trim()), kO++), EO.push({
                                 kind: "paragraph",
-                                text: BY.join(" ")
+                                text: dO.join(" ")
                               })
                             }
-                            return bY
+                            return EO
                           }
 
-                          function CY(YY) {
-                            let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-                            const bY = fY(YY);
-                            let lY = "";
-                            const HY = [],
-                              vY = [],
-                              qY = new Map;
-                            for (const yY of bY) {
-                              if ("heading" === yY.kind) {
-                                var BY;
-                                const YY = (null !== (BY = qY.get(yY.anchor)) && void 0 !== BY ? BY : 0) + 1;
-                                qY.set(yY.anchor, YY), YY > 1 && (yY.anchor = `${yY.anchor}-${YY}`)
+                          function tO(OO) {
+                            let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const EO = VO(OO);
+                            let kO = "";
+                            const LO = [],
+                              zO = [],
+                              nO = new Map;
+                            for (const HO of EO) {
+                              if ("heading" === HO.kind) {
+                                var dO;
+                                const OO = (null !== (dO = nO.get(HO.anchor)) && void 0 !== dO ? dO : 0) + 1;
+                                nO.set(HO.anchor, OO), OO > 1 && (HO.anchor = `${HO.anchor}-${OO}`)
                               }
-                              if ("heading" === yY.kind && 1 === yY.level && !lY) {
-                                lY = yY.text;
+                              if ("heading" === HO.kind && 1 === HO.level && !kO) {
+                                kO = HO.text;
                                 continue
                               }
-                              if ("heading" === yY.kind && yY.level <= QY) {
-                                vY.push({
-                                  heading: yY,
+                              if ("heading" === HO.kind && HO.level <= yO) {
+                                zO.push({
+                                  heading: HO,
                                   blocks: []
                                 });
                                 continue
                               }
-                              const YY = vY.at(-1);
-                              YY ? YY.blocks.push(yY) : HY.push(yY)
+                              const OO = zO.at(-1);
+                              OO ? OO.blocks.push(HO) : LO.push(HO)
                             }
-                            const VY = YY => {
+                            const BO = OO => {
                               for (;
-                                "rule" === (null === (QY = YY.at(-1)) || void 0 === QY ? void 0 : QY.kind);) {
-                                var QY;
-                                YY.pop()
+                                "rule" === (null === (yO = OO.at(-1)) || void 0 === yO ? void 0 : yO.kind);) {
+                                var yO;
+                                OO.pop()
                               }
                             };
-                            VY(HY);
-                            for (const yY of vY) VY(yY.blocks);
+                            BO(LO);
+                            for (const HO of zO) BO(HO.blocks);
                             return {
-                              title: lY,
-                              intro: HY,
-                              sections: vY
+                              title: kO,
+                              intro: LO,
+                              sections: zO
                             }
                           }
 
-                          function oY(YY) {
+                          function gO(OO) {
                             return [{
                               heading: null,
-                              blocks: YY.intro
-                            }, ...YY.sections.map((YY => ({
-                              heading: YY.heading,
-                              blocks: YY.blocks
+                              blocks: OO.intro
+                            }, ...OO.sections.map((OO => ({
+                              heading: OO.heading,
+                              blocks: OO.blocks
                             })))]
                           }
 
-                          function FY(YY) {
-                            return YY.flatMap((YY => "code" === YY.kind ? [YY] : "quote" === YY.kind ? FY(YY.blocks) : []))
+                          function wO(OO) {
+                            return OO.flatMap((OO => "code" === OO.kind ? [OO] : "quote" === OO.kind ? wO(OO.blocks) : []))
                           }
 
-                          function xY(YY) {
-                            switch (YY.kind) {
+                          function bO(OO) {
+                            switch (OO.kind) {
                               case "heading":
                               case "paragraph":
-                                return YY.text;
+                                return OO.text;
                               case "code":
-                                return YY.code;
+                                return OO.code;
                               case "table":
-                                return [YY.header, ...YY.rows].map((YY => YY.join(" "))).join(" ");
+                                return [OO.header, ...OO.rows].map((OO => OO.join(" "))).join(" ");
                               case "list": {
-                                const QY = YY => YY.map((YY => `${YY.text} ${QY(YY.children)}`)).join(" ");
-                                return QY(YY.items)
+                                const yO = OO => OO.map((OO => `${OO.text} ${yO(OO.children)}`)).join(" ");
+                                return yO(OO.items)
                               }
                               case "quote":
-                                return YY.blocks.map(xY).join(" ");
+                                return OO.blocks.map(bO).join(" ");
                               case "rule":
                                 return ""
                             }
                           }
-                        }, 7487: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            B: () => ZY,
-                            D: () => FY,
-                            E: () => CY,
-                            e: () => HY,
-                            i: () => VY,
-                            m: () => vY,
-                            q: () => qY,
-                            t: () => BY,
-                            v: () => xY,
-                            x: () => pY
+                        }, 7291: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            b: () => LO,
+                            c: () => BO,
+                            f: () => zO,
+                            g: () => nO,
+                            h: () => dO,
+                            l: () => bO,
+                            o: () => QO,
+                            r: () => hO,
+                            v: () => wO,
+                            z: () => tO
                           });
-                          var lY = bY(773);
-                          const HY = 24e3,
-                            vY = "/docs/llms.txt",
-                            qY = `${lY.b}${vY}`,
-                            BY = "/llms.txt",
-                            VY = "/docs/llms-full.txt";
+                          var kO = EO(716);
+                          const LO = 24e3,
+                            zO = "/docs/llms.txt",
+                            nO = `${kO.c}${zO}`,
+                            dO = "/llms.txt",
+                            BO = "/docs/llms-full.txt";
 
-                          function yY(YY) {
-                            return YY || "index"
+                          function HO(OO) {
+                            return OO || "index"
                           }
 
-                          function pY(YY) {
-                            return `/docs/${yY(YY)}.md`
+                          function QO(OO) {
+                            return `/docs/${HO(OO)}.md`
                           }
 
-                          function ZY(YY, QY) {
-                            return `/docs/${yY(YY)}/${QY+1}.md`
+                          function hO(OO, yO) {
+                            return `/docs/${HO(OO)}/${yO+1}.md`
                           }
-                          const fY = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+                          const VO = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-                          function CY(YY) {
-                            const QY = fY.exec(YY);
-                            return null === QY ? null : {
-                              name: QY[1],
-                              part: void 0 === QY[2] ? null : Number(QY[2])
+                          function tO(OO) {
+                            const yO = VO.exec(OO);
+                            return null === yO ? null : {
+                              name: yO[1],
+                              part: void 0 === yO[2] ? null : Number(yO[2])
                             }
                           }
-                          const oY = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+                          const gO = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-                          function FY(YY) {
-                            const QY = oY.exec(YY);
-                            if (null === QY) return null;
-                            const [, bY = "", lY] = QY;
-                            return void 0 === lY ? pY(bY) : ZY(bY, Number(lY) - 1)
+                          function wO(OO) {
+                            const yO = gO.exec(OO);
+                            if (null === yO) return null;
+                            const [, EO = "", kO] = yO;
+                            return void 0 === kO ? QO(EO) : hO(EO, Number(kO) - 1)
                           }
 
-                          function xY(YY) {
-                            return `/docsHtml/${yY(YY)}.html`
+                          function bO(OO) {
+                            return `/docsHtml/${HO(OO)}.html`
                           }
-                        }, 7554: (YY, QY, bY) => {
-                          function lY(YY) {
+                        }, 7348: (OO, yO, EO) => {
+                          function kO(OO) {
                             return {
-                              notAfter: YY
+                              notAfter: OO
                             }
                           }
-                          bY.d(QY, {
-                            d: () => VY,
-                            f: () => yY,
-                            j: () => BY,
-                            k: () => lY,
-                            m: () => HY,
-                            n: () => vY,
-                            o: () => qY,
-                            s: () => pY,
-                            u: () => ZY
+                          EO.d(yO, {
+                            e: () => BO,
+                            g: () => HO,
+                            k: () => dO,
+                            n: () => kO,
+                            o: () => LO,
+                            p: () => zO,
+                            q: () => nO,
+                            t: () => QO,
+                            x: () => hO
                           });
-                          const HY = lY("\\w$."),
-                            vY = lY("\\w.,");
+                          const LO = kO("\\w$."),
+                            zO = kO("\\w.,");
 
-                          function qY(YY) {
-                            return QY => VY(QY, YY)
+                          function nO(OO) {
+                            return yO => BO(yO, OO)
                           }
 
-                          function BY(YY) {
-                            return QY => !YY.test(QY.input.slice(0, QY.index))
+                          function dO(OO) {
+                            return yO => !OO.test(yO.input.slice(0, yO.index))
                           }
 
-                          function VY(YY, QY) {
-                            return YY.index > 0 && new RegExp(`[${QY}]`).test(YY.input[YY.index - 1])
+                          function BO(OO, yO) {
+                            return OO.index > 0 && new RegExp(`[${yO}]`).test(OO.input[OO.index - 1])
                           }
 
-                          function yY(YY, QY, bY) {
-                            return function(YY) {
-                              return void 0 !== YY && "function" !== typeof YY
-                            }(bY) ? function(YY, QY, bY) {
-                              const lY = QY.flags.replace(/[gy]/g, ""),
-                                HY = new RegExp(`[^${bY}](?:${QY.source})`, `${lY}g`),
-                                vY = [],
-                                qY = bY => {
-                                  const lY = bY.index + bY[0].length;
-                                  return ("" === bY[0] ? fY(YY, QY, lY) : lY) - 1
+                          function HO(OO, yO, EO) {
+                            return function(OO) {
+                              return void 0 !== OO && "function" !== typeof OO
+                            }(EO) ? function(OO, yO, EO) {
+                              const kO = yO.flags.replace(/[gy]/g, ""),
+                                LO = new RegExp(`[^${EO}](?:${yO.source})`, `${kO}g`),
+                                zO = [],
+                                nO = EO => {
+                                  const kO = EO.index + EO[0].length;
+                                  return ("" === EO[0] ? VO(OO, yO, kO) : kO) - 1
                                 },
-                                BY = new RegExp(`(?:${QY.source})`, `${lY}y`).exec(YY);
-                              if (BY) {
-                                if (vY.push(BY), !QY.global) return vY;
-                                HY.lastIndex = qY(BY)
+                                dO = new RegExp(`(?:${yO.source})`, `${kO}y`).exec(OO);
+                              if (dO) {
+                                if (zO.push(dO), !yO.global) return zO;
+                                LO.lastIndex = nO(dO)
                               }
-                              for (let VY = HY.exec(YY); VY; VY = HY.exec(YY)) {
-                                const bY = fY(YY, QY, VY.index) - VY.index;
-                                if (VY[0] = VY[0].slice(bY), VY.index += bY, vY.push(VY), !QY.global) break;
-                                HY.lastIndex = qY(VY)
+                              for (let BO = LO.exec(OO); BO; BO = LO.exec(OO)) {
+                                const EO = VO(OO, yO, BO.index) - BO.index;
+                                if (BO[0] = BO[0].slice(EO), BO.index += EO, zO.push(BO), !yO.global) break;
+                                LO.lastIndex = nO(BO)
                               }
-                              return vY
-                            }(YY, QY, bY.notAfter) : function(YY, QY, bY) {
-                              const lY = new RegExp(QY.source, `${QY.flags.replace(/[gy]/g,"")}g`),
-                                HY = [];
-                              for (let vY = lY.exec(YY); vY; vY = lY.exec(YY))
-                                if (!bY || bY(vY)) {
-                                  if (HY.push(vY), !QY.global) break;
-                                  "" === vY[0] && (lY.lastIndex = fY(YY, QY, lY.lastIndex))
-                                } else lY.lastIndex = fY(YY, QY, vY.index);
-                              return HY
-                            }(YY, QY, bY)
+                              return zO
+                            }(OO, yO, EO.notAfter) : function(OO, yO, EO) {
+                              const kO = new RegExp(yO.source, `${yO.flags.replace(/[gy]/g,"")}g`),
+                                LO = [];
+                              for (let zO = kO.exec(OO); zO; zO = kO.exec(OO))
+                                if (!EO || EO(zO)) {
+                                  if (LO.push(zO), !yO.global) break;
+                                  "" === zO[0] && (kO.lastIndex = VO(OO, yO, kO.lastIndex))
+                                } else kO.lastIndex = VO(OO, yO, zO.index);
+                              return LO
+                            }(OO, yO, EO)
                           }
 
-                          function pY(YY, QY, bY, lY) {
-                            let HY = "",
-                              vY = 0;
-                            for (const qY of yY(YY, QY, bY)) HY += YY.slice(vY, qY.index) + lY(qY), vY = qY.index + qY[0].length;
-                            return HY + YY.slice(vY)
+                          function QO(OO, yO, EO, kO) {
+                            let LO = "",
+                              zO = 0;
+                            for (const nO of HO(OO, yO, EO)) LO += OO.slice(zO, nO.index) + kO(nO), zO = nO.index + nO[0].length;
+                            return LO + OO.slice(zO)
                           }
 
-                          function ZY(YY, QY, bY) {
-                            const lY = [];
-                            let HY = 0;
-                            for (const vY of yY(YY, QY, bY)) lY.push(YY.slice(HY, vY.index)), HY = vY.index + vY[0].length;
-                            return [...lY, YY.slice(HY)]
+                          function hO(OO, yO, EO) {
+                            const kO = [];
+                            let LO = 0;
+                            for (const zO of HO(OO, yO, EO)) kO.push(OO.slice(LO, zO.index)), LO = zO.index + zO[0].length;
+                            return [...kO, OO.slice(LO)]
                           }
 
-                          function fY(YY, QY, bY) {
-                            var lY;
-                            return bY + (QY.unicode && (null !== (lY = YY.codePointAt(bY)) && void 0 !== lY ? lY : 0) > 65535 ? 2 : 1)
+                          function VO(OO, yO, EO) {
+                            var kO;
+                            return EO + (yO.unicode && (null !== (kO = OO.codePointAt(EO)) && void 0 !== kO ? kO : 0) > 65535 ? 2 : 1)
                           }
-                        }, 7501: (YY, QY, bY) => {
-                          bY.d(QY, {
-                            b: () => lY
+                        }, 7309: (OO, yO, EO) => {
+                          EO.d(yO, {
+                            d: () => kO
                           });
-                          const lY = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+                          const kO = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
                         }
                       }; Object.freeze(modules);
-                      for (const YY in modules) Object.freeze(modules[YY]);
+                      for (const OO in modules) Object.freeze(modules[OO]);

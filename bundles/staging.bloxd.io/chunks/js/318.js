@@ -1,78 +1,78 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  42366: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      playDocsSound: () => VY
+  42003: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      playDocsSound: () => BO
     });
-    var lY = bY(7544),
-      HY = bY(12515),
-      vY = bY(1521),
-      qY = bY(12510);
-    const BY = new Map;
+    var kO = EO(7338),
+      LO = EO(12277),
+      zO = EO(1363),
+      nO = EO(12273);
+    const dO = new Map;
 
-    function VY(YY, QY, bY, VY, yY) {
-      let pY, ZY = 0;
-      if (QY) pY = new lY.Howl({
-        src: [`${vY.clientSideServerUrls.staticUrl}/sounds/music/${YY}.mp3`],
+    function BO(OO, yO, EO, BO, HO) {
+      let QO, hO = 0;
+      if (yO) QO = new kO.Howl({
+        src: [`${zO.clientSideServerUrls.staticUrl}/sounds/music/${OO}.mp3`],
         html5: !0,
-        volume: bY
+        volume: EO
       });
       else {
-        const QY = (0, HY.s)(YY);
-        ZY = QY.ms / 1e3, pY = BY.get(YY), pY || (pY = new lY.Howl({
-          src: [...QY.src],
+        const yO = (0, LO.x)(OO);
+        hO = yO.ms / 1e3, QO = dO.get(OO), QO || (QO = new kO.Howl({
+          src: [...yO.src],
           volume: 1
-        }), BY.set(YY, pY))
+        }), dO.set(OO, QO))
       }
-      const fY = QY ? pY.play() : pY.play(qY.c);
-      (0, qY.d)(pY, bY, fY), VY > 0 && pY.seek(VY, fY);
-      const CY = () => {
-        const YY = pY.duration();
-        return QY || YY > 0 ? YY : ZY
+      const VO = yO ? QO.play() : QO.play(nO.e);
+      (0, nO.g)(QO, EO, VO), BO > 0 && QO.seek(BO, VO);
+      const tO = () => {
+        const OO = QO.duration();
+        return yO || OO > 0 ? OO : hO
       };
-      let oY = !1;
-      const FY = YY => {
-          oY || (oY = !0, pY.off("play", xY, fY), pY.off("end", KY, fY), pY.off("loaderror", DY), pY.off("playerror", eY, fY), QY && pY.unload(), yY.onEnd(YY))
+      let gO = !1;
+      const wO = OO => {
+          gO || (gO = !0, QO.off("play", bO, VO), QO.off("end", DO, VO), QO.off("loaderror", RO), QO.off("playerror", UO, VO), yO && QO.unload(), HO.onEnd(OO))
         },
-        xY = () => {
-          yY.onPlay(CY())
+        bO = () => {
+          HO.onPlay(tO())
         },
-        KY = () => {
-          FY(!1)
+        DO = () => {
+          wO(!1)
         },
-        eY = (QY, bY) => {
-          console.error(`Could not play docs sound ${YY}`, bY), FY(!0)
+        UO = (yO, EO) => {
+          console.error(`Could not play docs sound ${OO}`, EO), wO(!0)
         },
-        DY = (bY, lY) => {
-          QY || BY.get(YY) !== pY || (BY.delete(YY), pY.unload()), eY(bY, lY)
+        RO = (EO, kO) => {
+          yO || dO.get(OO) !== QO || (dO.delete(OO), QO.unload()), UO(EO, kO)
         };
-      return pY.on("play", xY, fY), pY.once("end", KY, fY), pY.once("loaderror", DY), pY.once("playerror", eY, fY), {
+      return QO.on("play", bO, VO), QO.once("end", DO, VO), QO.once("loaderror", RO), QO.once("playerror", UO, VO), {
         pause: () => {
-          pY.pause(fY)
+          QO.pause(VO)
         },
         resume: () => {
-          pY.play(fY)
+          QO.play(VO)
         },
-        seek: YY => {
-          const QY = CY(),
-            bY = Math.max(YY, 0);
-          pY.seek(QY > 0 ? Math.min(bY, QY) : bY, fY)
+        seek: OO => {
+          const yO = tO(),
+            EO = Math.max(OO, 0);
+          QO.seek(yO > 0 ? Math.min(EO, yO) : EO, VO)
         },
-        PD: () => {
-          const YY = pY.seek(fY);
-          return "number" === typeof YY ? Math.max(0, YY) : 0
+        oR: () => {
+          const OO = QO.seek(VO);
+          return "number" === typeof OO ? Math.max(0, OO) : 0
         },
-        getDuration: CY,
-        setVolume: YY => {
-          (0, qY.d)(pY, YY, fY)
+        getDuration: tO,
+        setVolume: OO => {
+          (0, nO.g)(QO, OO, VO)
         },
         stop: () => {
-          oY || (pY.stop(fY), FY(!1))
+          gO || (QO.stop(VO), wO(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,394 +1,394 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  41393: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY,
-      e: () => qY,
-      f: () => HY
+  41091: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => dO,
+      g: () => nO,
+      h: () => LO
     });
-    const lY = 1024,
-      HY = 16,
-      vY = 36e4;
-    class qY {
-      constructor(YY) {
-        this.boneCount = YY, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * YY), this.position = new Float64Array(3 * YY), this.scale = new Float64Array(3 * YY).fill(1), this.touched = new Uint8Array(YY)
+    const kO = 1024,
+      LO = 16,
+      zO = 36e4;
+    class nO {
+      constructor(OO) {
+        this.boneCount = OO, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * OO), this.position = new Float64Array(3 * OO), this.scale = new Float64Array(3 * OO).fill(1), this.touched = new Uint8Array(OO)
       }
       clampToLimits() {
-        for (let YY = 0; YY < this.boneCount; YY++)
-          if (0 !== this.touched[YY])
-            for (let QY = 3 * YY; QY < 3 * YY + 3; QY++) {
-              const YY = this.rotation[QY],
-                bY = this.position[QY],
-                qY = this.scale[QY];
-              YY >= -36e4 && YY <= vY || (this.rotation[QY] = VY(YY, vY)), bY >= -1024 && bY <= lY || (this.position[QY] = VY(bY, lY)), qY >= -HY && qY <= HY || (this.scale[QY] = VY(qY, HY, 1))
+        for (let OO = 0; OO < this.boneCount; OO++)
+          if (0 !== this.touched[OO])
+            for (let yO = 3 * OO; yO < 3 * OO + 3; yO++) {
+              const OO = this.rotation[yO],
+                EO = this.position[yO],
+                nO = this.scale[yO];
+              OO >= -36e4 && OO <= zO || (this.rotation[yO] = BO(OO, zO)), EO >= -1024 && EO <= kO || (this.position[yO] = BO(EO, kO)), nO >= -LO && nO <= LO || (this.scale[yO] = BO(nO, LO, 1))
             }
       }
       reset() {
-        for (let YY = 0; YY < this.boneCount; YY++)
-          if (0 !== this.touched[YY]) {
-            this.touched[YY] = 0;
-            for (let QY = 3 * YY; QY < 3 * YY + 3; QY++) this.rotation[QY] = 0, this.position[QY] = 0, this.scale[QY] = 1
+        for (let OO = 0; OO < this.boneCount; OO++)
+          if (0 !== this.touched[OO]) {
+            this.touched[OO] = 0;
+            for (let yO = 3 * OO; yO < 3 * OO + 3; yO++) this.rotation[yO] = 0, this.position[yO] = 0, this.scale[yO] = 1
           }
       }
     }
-    class BY {
-      constructor(YY) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * YY), this.position = new Float64Array(3 * YY), this.scaleDelta = new Float64Array(3 * YY), this.boneWeight = new Float64Array(YY), this.touched = new Uint8Array(YY), this.overrides = new Uint8Array(YY), this.touchedBones = new Int32Array(YY)
+    class dO {
+      constructor(OO) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * OO), this.position = new Float64Array(3 * OO), this.scaleDelta = new Float64Array(3 * OO), this.boneWeight = new Float64Array(OO), this.touched = new Uint8Array(OO), this.overrides = new Uint8Array(OO), this.touchedBones = new Int32Array(OO)
       }
-      touch(YY, QY, bY) {
-        0 === this.touched[YY] && (this.touched[YY] = 1, this.touchedBones[this.touchedCount++] = YY), this.boneWeight[YY] += QY, bY && (this.overrides[YY] = 1)
+      touch(OO, yO, EO) {
+        0 === this.touched[OO] && (this.touched[OO] = 1, this.touchedBones[this.touchedCount++] = OO), this.boneWeight[OO] += yO, EO && (this.overrides[OO] = 1)
       }
-      applyTo(YY, QY, bY) {
-        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let HY = 0; HY < this.touchedCount; HY++) {
-          const vY = this.touchedBones[HY],
-            qY = this.boneWeight[vY];
-          if (bY || 1 === this.overrides[vY]) {
-            const bY = QY * Math.min(1, qY);
-            for (let QY = 3 * vY; QY < 3 * vY + 3; QY++) YY.rotation[QY] += (this.rotation[QY] / qY - YY.rotation[QY]) * bY, YY.position[QY] += (this.position[QY] / qY - YY.position[QY]) * bY, YY.scale[QY] += (1 + this.scaleDelta[QY] / qY - YY.scale[QY]) * bY
+      applyTo(OO, yO, EO) {
+        let kO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let LO = 0; LO < this.touchedCount; LO++) {
+          const zO = this.touchedBones[LO],
+            nO = this.boneWeight[zO];
+          if (EO || 1 === this.overrides[zO]) {
+            const EO = yO * Math.min(1, nO);
+            for (let yO = 3 * zO; yO < 3 * zO + 3; yO++) OO.rotation[yO] += (this.rotation[yO] / nO - OO.rotation[yO]) * EO, OO.position[yO] += (this.position[yO] / nO - OO.position[yO]) * EO, OO.scale[yO] += (1 + this.scaleDelta[yO] / nO - OO.scale[yO]) * EO
           } else {
-            const bY = lY && qY > 1 ? QY / qY : QY;
-            for (let QY = 3 * vY; QY < 3 * vY + 3; QY++) YY.rotation[QY] += this.rotation[QY] * bY, YY.position[QY] += this.position[QY] * bY, YY.scale[QY] *= 1 + this.scaleDelta[QY] * bY
+            const EO = kO && nO > 1 ? yO / nO : yO;
+            for (let yO = 3 * zO; yO < 3 * zO + 3; yO++) OO.rotation[yO] += this.rotation[yO] * EO, OO.position[yO] += this.position[yO] * EO, OO.scale[yO] *= 1 + this.scaleDelta[yO] * EO
           }
-          YY.touched[vY] = 1
+          OO.touched[zO] = 1
         }
       }
       clear() {
-        for (let YY = 0; YY < this.touchedCount; YY++) {
-          const QY = this.touchedBones[YY];
-          this.touched[QY] = 0, this.overrides[QY] = 0, this.boneWeight[QY] = 0;
-          for (let YY = 3 * QY; YY < 3 * QY + 3; YY++) this.rotation[YY] = 0, this.position[YY] = 0, this.scaleDelta[YY] = 0
+        for (let OO = 0; OO < this.touchedCount; OO++) {
+          const yO = this.touchedBones[OO];
+          this.touched[yO] = 0, this.overrides[yO] = 0, this.boneWeight[yO] = 0;
+          for (let OO = 3 * yO; OO < 3 * yO + 3; OO++) this.rotation[OO] = 0, this.position[OO] = 0, this.scaleDelta[OO] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function VY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(YY) ? bY : Math.min(QY, Math.max(-QY, YY))
+    function BO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(OO) ? EO : Math.min(yO, Math.max(-yO, OO))
     }
   },
-  41388: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => VY,
-      h: () => BY
+  41084: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => BO,
+      c: () => dO
     });
-    var lY = bY(41402),
-      HY = bY(446),
-      vY = bY(2494),
-      qY = bY(41393);
+    var kO = EO(41094),
+      LO = EO(404),
+      zO = EO(2382),
+      nO = EO(41091);
 
-    function BY(YY) {
-      if ("Wv" in YY) return rY.createAnimationScript(YY);
-      return new pY(YY).createAnimationScript()
+    function dO(OO) {
+      if ("Xz" in OO) return ZO.createAnimationScript(OO);
+      return new QO(OO).createAnimationScript()
     }
 
-    function VY(YY, QY, bY, HY) {
-      const vY = YY.Wv <= 0 ? 1 : QY + bY * Math.max(0, HY) / YY.Wv;
-      return YY.tv === lY.l.LoopOnLastFrame ? vY % 1 : YY.tv === lY.l.NoLoop && vY >= 1 ? null : Math.min(1, vY)
+    function BO(OO, yO, EO, LO) {
+      const zO = OO.Xz <= 0 ? 1 : yO + EO * Math.max(0, LO) / OO.Xz;
+      return OO.az === kO.m.LoopOnLastFrame ? zO % 1 : OO.az === kO.m.NoLoop && zO >= 1 ? null : Math.min(1, zO)
     }
-    class yY {
-      createAnimationScript(YY) {
+    class HO {
+      createAnimationScript(OO) {
         const {
-          Wv: QY,
-          loop: bY,
-          Ev: lY
-        } = YY;
+          Xz: yO,
+          loop: EO,
+          Cz: kO
+        } = OO;
         return {
-          Wv: Math.round(QY),
-          tv: this.createLoopMode(null !== bY && void 0 !== bY && bY),
-          Ev: this.createNodeSkeletonAnimationScript(null !== lY && void 0 !== lY ? lY : null)
+          Xz: Math.round(yO),
+          az: this.createLoopMode(null !== EO && void 0 !== EO && EO),
+          Cz: this.createNodeSkeletonAnimationScript(null !== kO && void 0 !== kO ? kO : null)
         }
       }
-      createLoopMode(YY) {
-        switch (YY) {
+      createLoopMode(OO) {
+        switch (OO) {
           case !1:
-            return lY.l.NoLoop;
+            return kO.m.NoLoop;
           case !0:
-            return lY.l.LoopOnLastFrame;
+            return kO.m.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return lY.l.HoldOnLastFrame
+            return kO.m.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${YY}`)
+        throw new Error(`Invalid loop mode schema: ${OO}`)
       }
-      createNodeSkeletonAnimationScript(YY) {
-        if (null === YY) return null;
-        const QY = {};
-        for (const bY in YY) {
-          const lY = YY[bY];
-          QY[bY] = this.createNodeAnimationScript(lY)
+      createNodeSkeletonAnimationScript(OO) {
+        if (null === OO) return null;
+        const yO = {};
+        for (const EO in OO) {
+          const kO = OO[EO];
+          yO[EO] = this.createNodeAnimationScript(kO)
         }
-        return QY
+        return yO
       }
-      createNodeAnimationScript(YY) {
+      createNodeAnimationScript(OO) {
         const {
-          timeline: QY
-        } = YY, bY = QY.filter((YY => Number.isFinite(YY.timeFraction)));
-        return bY.sort(((YY, QY) => YY.timeFraction - QY.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(bY, "rotation", CY),
-          position: this.createTimelineFromKeyframes(bY, "position", FY),
-          scale: this.createTimelineFromKeyframes(bY, "scale", FY, KY)
+          timeline: yO
+        } = OO, EO = yO.filter((OO => Number.isFinite(OO.timeFraction)));
+        return EO.sort(((OO, yO) => OO.timeFraction - yO.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(EO, "rotation", tO),
+          position: this.createTimelineFromKeyframes(EO, "position", wO),
+          scale: this.createTimelineFromKeyframes(EO, "scale", wO, DO)
         }
       }
-      createTimelineFromKeyframes(YY, QY, bY) {
-        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : YY => YY;
-        const HY = [];
-        for (const yY of YY) {
-          const YY = yY[QY];
-          if (YY) {
-            const QY = this.createAnimationFrameWithoutPrecomputes(yY.timeFraction, YY, lY);
-            ZY(QY) && HY.push(QY)
+      createTimelineFromKeyframes(OO, yO, EO) {
+        let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : OO => OO;
+        const LO = [];
+        for (const HO of OO) {
+          const OO = HO[yO];
+          if (OO) {
+            const yO = this.createAnimationFrameWithoutPrecomputes(HO.timeFraction, OO, kO);
+            hO(yO) && LO.push(yO)
           }
         }
-        const vY = [];
-        for (let yY = 0; yY < HY.length; yY++) {
-          var qY, BY, VY;
-          const YY = HY[yY],
-            QY = null !== (qY = HY[yY - 1]) && void 0 !== qY ? qY : YY,
-            lY = null !== (BY = HY[yY + 1]) && void 0 !== BY ? BY : YY,
-            pY = null !== (VY = HY[yY + 2]) && void 0 !== VY ? VY : lY;
-          vY.push({
-            ...YY,
-            ...bY(QY.post, QY.timeFraction, YY.post, YY.timeFraction, lY.pre, lY.timeFraction, pY.pre, pY.timeFraction)
+        const zO = [];
+        for (let HO = 0; HO < LO.length; HO++) {
+          var nO, dO, BO;
+          const OO = LO[HO],
+            yO = null !== (nO = LO[HO - 1]) && void 0 !== nO ? nO : OO,
+            kO = null !== (dO = LO[HO + 1]) && void 0 !== dO ? dO : OO,
+            QO = null !== (BO = LO[HO + 2]) && void 0 !== BO ? BO : kO;
+          zO.push({
+            ...OO,
+            ...EO(yO.post, yO.timeFraction, OO.post, OO.timeFraction, kO.pre, kO.timeFraction, QO.pre, QO.timeFraction)
           })
         }
-        return vY
+        return zO
       }
-      createAnimationFrameWithoutPrecomputes(YY, QY, bY) {
-        let lY, HY, vY = null;
-        var qY;
-        if ("object" === typeof QY && "point" in QY) vY = null !== (qY = QY.Iv) && void 0 !== qY ? qY : null, lY = QY.point, HY = QY.point;
-        else if ("object" === typeof QY && "pre" in QY) {
-          var BY;
-          vY = null !== (BY = QY.Iv) && void 0 !== BY ? BY : null, lY = QY.pre, HY = QY.post
-        } else lY = QY, HY = QY;
+      createAnimationFrameWithoutPrecomputes(OO, yO, EO) {
+        let kO, LO, zO = null;
+        var nO;
+        if ("object" === typeof yO && "point" in yO) zO = null !== (nO = yO.Wz) && void 0 !== nO ? nO : null, kO = yO.point, LO = yO.point;
+        else if ("object" === typeof yO && "pre" in yO) {
+          var dO;
+          zO = null !== (dO = yO.Wz) && void 0 !== dO ? dO : null, kO = yO.pre, LO = yO.post
+        } else kO = yO, LO = yO;
         return {
-          timeFraction: YY,
-          Iv: this.createLerpMode(vY),
-          pre: bY(lY),
-          post: bY(HY)
+          timeFraction: OO,
+          Wz: this.createLerpMode(zO),
+          pre: EO(kO),
+          post: EO(LO)
         }
       }
-      createLerpMode(YY) {
-        return null === YY ? lY.k.Linear : yY.LERP_MODE_SCHEMA_MAPPING[YY]
+      createLerpMode(OO) {
+        return null === OO ? kO.k.Linear : HO.LERP_MODE_SCHEMA_MAPPING[OO]
       }
     }
-    yY.LERP_MODE_SCHEMA_MAPPING = {
-      linear: lY.k.Linear,
-      "catmull-rom-spline": lY.k.CatmullRomSpline
+    HO.LERP_MODE_SCHEMA_MAPPING = {
+      linear: kO.k.Linear,
+      "catmull-rom-spline": kO.k.CatmullRomSpline
     };
-    class pY {
-      constructor(YY) {
-        this.animationSchema = YY
+    class QO {
+      constructor(OO) {
+        this.animationSchema = OO
       }
       createAnimationScript() {
         const {
-          animation_length: YY,
-          loop: QY,
-          bones: bY
+          animation_length: OO,
+          loop: yO,
+          bones: EO
         } = this.animationSchema;
         return {
-          Wv: Math.round(1e3 * YY),
-          tv: this.createLoopMode(null !== QY && void 0 !== QY && QY),
-          Ev: this.createNodeSkeletonAnimationScript(null !== bY && void 0 !== bY ? bY : null)
+          Xz: Math.round(1e3 * OO),
+          az: this.createLoopMode(null !== yO && void 0 !== yO && yO),
+          Cz: this.createNodeSkeletonAnimationScript(null !== EO && void 0 !== EO ? EO : null)
         }
       }
-      createLoopMode(YY) {
-        switch (YY) {
+      createLoopMode(OO) {
+        switch (OO) {
           case !1:
-            return lY.l.NoLoop;
+            return kO.m.NoLoop;
           case !0:
-            return lY.l.LoopOnLastFrame;
+            return kO.m.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return lY.l.HoldOnLastFrame
+            return kO.m.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${YY}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${OO}`)
       }
-      createNodeSkeletonAnimationScript(YY) {
-        if (null === YY) return null;
-        const QY = {};
-        for (const bY in YY) {
-          const lY = YY[bY];
-          QY[bY] = this.createNodeAnimationScript(lY)
+      createNodeSkeletonAnimationScript(OO) {
+        if (null === OO) return null;
+        const yO = {};
+        for (const EO in OO) {
+          const kO = OO[EO];
+          yO[EO] = this.createNodeAnimationScript(kO)
         }
-        return QY
+        return yO
       }
-      createNodeAnimationScript(YY) {
+      createNodeAnimationScript(OO) {
         const {
-          rotation: QY,
-          position: bY,
-          scale: lY
-        } = YY;
+          rotation: yO,
+          position: EO,
+          scale: kO
+        } = OO;
         return {
-          rotation: this.createAnimationTimeline(null !== QY && void 0 !== QY ? QY : null, DY, CY, !0),
-          position: this.createAnimationTimeline(null !== bY && void 0 !== bY ? bY : null, AY, FY, !1),
-          scale: this.createAnimationTimeline(null !== lY && void 0 !== lY ? lY : null, xY, FY, !1)
+          rotation: this.createAnimationTimeline(null !== yO && void 0 !== yO ? yO : null, RO, tO, !0),
+          position: this.createAnimationTimeline(null !== EO && void 0 !== EO ? EO : null, cO, wO, !1),
+          scale: this.createAnimationTimeline(null !== kO && void 0 !== kO ? kO : null, bO, wO, !1)
         }
       }
-      createAnimationTimeline(YY, QY, bY, lY) {
-        if (null === YY) return [];
-        (Array.isArray(YY) || "number" === typeof YY) && (YY = {
-          "0.0": YY
+      createAnimationTimeline(OO, yO, EO, kO) {
+        if (null === OO) return [];
+        (Array.isArray(OO) || "number" === typeof OO) && (OO = {
+          "0.0": OO
         });
-        const HY = Object.entries(YY).map((YY => {
-          let [bY, lY] = YY;
-          const HY = Number(bY) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(HY, lY, QY)
-        })).filter(ZY);
-        HY.sort(((YY, QY) => YY.timeFraction - QY.timeFraction)), lY && function(YY) {
-          for (let QY = 1; QY < YY.length; QY++) {
-            const bY = YY[QY - 1].post,
-              lY = YY[QY],
-              HY = LY(lY.pre),
-              vY = LY(lY.post),
-              qY = PY(bY, lY.pre);
-            PY(bY, HY) < qY && (YY[QY] = {
-              ...lY,
-              pre: HY,
-              post: vY
+        const LO = Object.entries(OO).map((OO => {
+          let [EO, kO] = OO;
+          const LO = Number(EO) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(LO, kO, yO)
+        })).filter(hO);
+        LO.sort(((OO, yO) => OO.timeFraction - yO.timeFraction)), kO && function(OO) {
+          for (let yO = 1; yO < OO.length; yO++) {
+            const EO = OO[yO - 1].post,
+              kO = OO[yO],
+              LO = FO(kO.pre),
+              zO = FO(kO.post),
+              nO = GO(EO, kO.pre);
+            GO(EO, LO) < nO && (OO[yO] = {
+              ...kO,
+              pre: LO,
+              post: zO
             })
           }
-        }(HY);
-        const vY = [];
-        for (let yY = 0; yY < HY.length; yY++) {
-          var qY, BY, VY;
-          const YY = HY[yY],
-            QY = null !== (qY = HY[yY - 1]) && void 0 !== qY ? qY : YY,
-            lY = null !== (BY = HY[yY + 1]) && void 0 !== BY ? BY : YY,
-            pY = null !== (VY = HY[yY + 2]) && void 0 !== VY ? VY : lY;
-          vY.push({
-            ...YY,
-            ...bY(QY.post, QY.timeFraction, YY.post, YY.timeFraction, lY.pre, lY.timeFraction, pY.pre, pY.timeFraction)
+        }(LO);
+        const zO = [];
+        for (let HO = 0; HO < LO.length; HO++) {
+          var nO, dO, BO;
+          const OO = LO[HO],
+            yO = null !== (nO = LO[HO - 1]) && void 0 !== nO ? nO : OO,
+            kO = null !== (dO = LO[HO + 1]) && void 0 !== dO ? dO : OO,
+            QO = null !== (BO = LO[HO + 2]) && void 0 !== BO ? BO : kO;
+          zO.push({
+            ...OO,
+            ...EO(yO.post, yO.timeFraction, OO.post, OO.timeFraction, kO.pre, kO.timeFraction, QO.pre, QO.timeFraction)
           })
         }
-        return vY
+        return zO
       }
-      createAnimationFrameWithoutPrecomputes(YY, QY, bY) {
-        let lY, HY, vY = null;
-        if ("object" === typeof QY && "post" in QY) {
-          var qY;
-          vY = null !== (qY = QY.lerp_mode) && void 0 !== qY ? qY : null, HY = bY(QY.post), lY = void 0 !== QY.pre ? bY(QY.pre) : HY
+      createAnimationFrameWithoutPrecomputes(OO, yO, EO) {
+        let kO, LO, zO = null;
+        if ("object" === typeof yO && "post" in yO) {
+          var nO;
+          zO = null !== (nO = yO.lerp_mode) && void 0 !== nO ? nO : null, LO = EO(yO.post), kO = void 0 !== yO.pre ? EO(yO.pre) : LO
         } else {
-          const YY = bY(QY);
-          HY = YY, lY = YY
+          const OO = EO(yO);
+          LO = OO, kO = OO
         }
         return {
-          timeFraction: YY,
-          Iv: this.createLerpMode(vY),
-          pre: lY,
-          post: HY
+          timeFraction: OO,
+          Wz: this.createLerpMode(zO),
+          pre: kO,
+          post: LO
         }
       }
-      createLerpMode(YY) {
-        return null === YY ? lY.k.Linear : pY.LERP_MODE_SCHEMA_MAPPING[YY]
+      createLerpMode(OO) {
+        return null === OO ? kO.k.Linear : QO.LERP_MODE_SCHEMA_MAPPING[OO]
       }
     }
 
-    function ZY(YY) {
-      return Number.isFinite(YY.timeFraction) && fY(YY.pre) && fY(YY.post)
+    function hO(OO) {
+      return Number.isFinite(OO.timeFraction) && VO(OO.pre) && VO(OO.post)
     }
 
-    function fY(YY) {
-      return Number.isFinite(YY[0]) && Number.isFinite(YY[1]) && Number.isFinite(YY[2])
+    function VO(OO) {
+      return Number.isFinite(OO[0]) && Number.isFinite(OO[1]) && Number.isFinite(OO[2])
     }
 
-    function CY(YY, QY, bY, lY, HY, vY, qY, BY) {
-      const VY = vY - QY,
-        yY = vY - lY,
-        pY = BY - lY,
-        ZY = [null, null, null];
-      for (let fY = 0; fY < ZY.length; fY++) ZY[fY] = oY(YY[fY], bY[fY], HY[fY], qY[fY], VY, pY);
+    function tO(OO, yO, EO, kO, LO, zO, nO, dO) {
+      const BO = zO - yO,
+        HO = zO - kO,
+        QO = dO - kO,
+        hO = [null, null, null];
+      for (let VO = 0; VO < hO.length; VO++) hO[VO] = gO(OO[VO], EO[VO], LO[VO], nO[VO], BO, QO);
       return {
-        sv: yY,
-        nv: ZY
+        Az: HO,
+        ez: hO
       }
     }
 
-    function oY(YY, QY, bY, lY, vY, qY) {
+    function gO(OO, yO, EO, kO, zO, nO) {
       return {
-        av: HY.d.computeShortestRotation(YY, bY) / vY,
-        Xv: HY.d.computeShortestRotation(QY, lY) / qY,
-        delta: HY.d.computeShortestRotation(QY, bY)
+        Mz: LO.c.computeShortestRotation(OO, EO) / zO,
+        yn: LO.c.computeShortestRotation(yO, kO) / nO,
+        delta: LO.c.computeShortestRotation(yO, EO)
       }
     }
 
-    function FY(YY, QY, bY, lY, HY, vY, qY, BY) {
-      const VY = vY - QY,
-        yY = vY - lY,
-        pY = BY - lY,
-        ZY = [null, null, null];
-      for (let fY = 0; fY < ZY.length; fY++) ZY[fY] = {
-        av: (HY[fY] - YY[fY]) / VY,
-        Xv: (qY[fY] - bY[fY]) / pY,
-        delta: HY[fY] - bY[fY]
+    function wO(OO, yO, EO, kO, LO, zO, nO, dO) {
+      const BO = zO - yO,
+        HO = zO - kO,
+        QO = dO - kO,
+        hO = [null, null, null];
+      for (let VO = 0; VO < hO.length; VO++) hO[VO] = {
+        Mz: (LO[VO] - OO[VO]) / BO,
+        yn: (nO[VO] - EO[VO]) / QO,
+        delta: LO[VO] - EO[VO]
       };
       return {
-        sv: yY,
-        nv: ZY
+        Az: HO,
+        ez: hO
       }
     }
 
-    function xY(YY) {
-      return KY("number" === typeof YY ? [YY, YY, YY] : YY)
+    function bO(OO) {
+      return DO("number" === typeof OO ? [OO, OO, OO] : OO)
     }
 
-    function KY(YY) {
-      return [eY(YY[0]), eY(YY[1]), eY(YY[2])]
+    function DO(OO) {
+      return [UO(OO[0]), UO(OO[1]), UO(OO[2])]
     }
 
-    function eY(YY) {
-      return Number.isFinite(YY) ? Math.min(qY.f, Math.max(-qY.f, YY)) : YY
+    function UO(OO) {
+      return Number.isFinite(OO) ? Math.min(nO.h, Math.max(-nO.h, OO)) : OO
     }
 
-    function DY(YY) {
-      const [QY, bY, lY] = YY, qY = -(0, vY.j)(QY), BY = -(0, vY.j)(bY), VY = (0, vY.j)(lY), yY = HY.d.quaternionFromEulerZYX(qY, BY, VY);
-      return HY.d.eulerYXZFromQuaternion(yY)
+    function RO(OO) {
+      const [yO, EO, kO] = OO, nO = -(0, zO.h)(yO), dO = -(0, zO.h)(EO), BO = (0, zO.h)(kO), HO = LO.c.quaternionFromEulerZYX(nO, dO, BO);
+      return LO.c.eulerYXZFromQuaternion(HO)
     }
-    pY.LERP_MODE_SCHEMA_MAPPING = {
-      linear: lY.k.Linear,
-      catmullrom: lY.k.CatmullRomSpline
+    QO.LERP_MODE_SCHEMA_MAPPING = {
+      linear: kO.k.Linear,
+      catmullrom: kO.k.CatmullRomSpline
     };
-    const GY = 1 / 16;
+    const KO = 1 / 16;
 
-    function AY(YY) {
-      return [-YY[0] * GY, YY[1] * GY, YY[2] * GY]
+    function cO(OO) {
+      return [-OO[0] * KO, OO[1] * KO, OO[2] * KO]
     }
 
-    function LY(YY) {
-      const [QY, bY, lY] = YY;
-      return [QY >= 0 ? Math.PI - QY : -Math.PI - QY, mY(bY + Math.PI), mY(lY + Math.PI)]
+    function FO(OO) {
+      const [yO, EO, kO] = OO;
+      return [yO >= 0 ? Math.PI - yO : -Math.PI - yO, fO(EO + Math.PI), fO(kO + Math.PI)]
     }
 
-    function mY(YY) {
-      return HY.d.mod(YY + Math.PI, 2 * Math.PI) - Math.PI
+    function fO(OO) {
+      return LO.c.mod(OO + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function PY(YY, QY) {
-      return Math.abs(HY.d.computeShortestRotation(YY[0], QY[0])) + Math.abs(HY.d.computeShortestRotation(YY[1], QY[1])) + Math.abs(HY.d.computeShortestRotation(YY[2], QY[2]))
+    function GO(OO, yO) {
+      return Math.abs(LO.c.computeShortestRotation(OO[0], yO[0])) + Math.abs(LO.c.computeShortestRotation(OO[1], yO[1])) + Math.abs(LO.c.computeShortestRotation(OO[2], yO[2]))
     }
-    const rY = new yY
+    const ZO = new HO
   },
-  41402: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      g: () => vY,
-      k: () => lY,
-      l: () => HY
+  41094: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => nO,
+      g: () => zO,
+      k: () => kO,
+      m: () => LO
     });
-    let lY = function(YY) {
-        return YY[YY.Linear = 0] = "Linear", YY[YY.CatmullRomSpline = 1] = "CatmullRomSpline", YY
+    let kO = function(OO) {
+        return OO[OO.Linear = 0] = "Linear", OO[OO.CatmullRomSpline = 1] = "CatmullRomSpline", OO
       }({}),
-      HY = function(YY) {
-        return YY[YY.NoLoop = 0] = "NoLoop", YY[YY.LoopOnLastFrame = 1] = "LoopOnLastFrame", YY[YY.HoldOnLastFrame = 2] = "HoldOnLastFrame", YY
+      LO = function(OO) {
+        return OO[OO.NoLoop = 0] = "NoLoop", OO[OO.LoopOnLastFrame = 1] = "LoopOnLastFrame", OO[OO.HoldOnLastFrame = 2] = "HoldOnLastFrame", OO
       }({}),
-      vY = function(YY) {
-        return YY[YY.Movement = 0] = "Movement", YY[YY.Action = 1] = "Action", YY[YY.Emote = 2] = "Emote", YY[YY.Custom = 3] = "Custom", YY
+      zO = function(OO) {
+        return OO[OO.Movement = 0] = "Movement", OO[OO.Action = 1] = "Action", OO[OO.Emote = 2] = "Emote", OO[OO.Custom = 3] = "Custom", OO
       }({}),
-      qY = function(YY) {
-        return YY[YY.Start = 0] = "Start", YY[YY.Stop = 1] = "Stop", YY
+      nO = function(OO) {
+        return OO[OO.Start = 0] = "Start", OO[OO.Stop = 1] = "Stop", OO
       }({})
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

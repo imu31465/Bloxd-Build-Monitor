@@ -1,174 +1,174 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  37911: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      compilePagePack: () => pY,
-      prefetchCompiler: () => VY,
-      reconcileHint: () => yY
+  37586: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      compilePagePack: () => QO,
+      prefetchCompiler: () => BO,
+      reconcileHint: () => HO
     });
-    var lY = bY(9432),
-      HY = bY(9471),
-      vY = bY(5552),
-      qY = bY(9456),
-      BY = bY(9465);
+    var kO = EO(9164),
+      LO = EO(9204),
+      zO = EO(5425),
+      nO = EO(9186),
+      dO = EO(9195);
 
-    function VY() {
-      (0, lY.loadPageShaderPackCompiler)()
+    function BO() {
+      (0, kO.loadPageShaderPackCompiler)()
     }
-    async function yY() {
-      const YY = await (0, lY.loadPageShaderPackCompiler)();
-      await (YY ? (0, HY.reconcileStoredShaderPackHint)(YY) : (0, HY.forgetShaderPackActiveHint)())
+    async function HO() {
+      const OO = await (0, kO.loadPageShaderPackCompiler)();
+      await (OO ? (0, LO.reconcileStoredShaderPackHint)(OO) : (0, LO.forgetShaderPackActiveHint)())
     }
-    async function pY(YY) {
-      var QY;
-      const bY = await (0, lY.loadPageShaderPackCompiler)();
-      if (!bY) return {
+    async function QO(OO) {
+      var yO;
+      const EO = await (0, kO.loadPageShaderPackCompiler)();
+      if (!EO) return {
         status: "none"
       };
-      const VY = await (0, BY.withCurrentPreset)(YY, bY);
-      let yY = null;
-      const pY = () => yY ??= bY.rM((0, HY.storedShaderPackFiles)(VY), (0, vY.shaderPackTextures)()),
-        ZY = await (0, qY.f)(VY, bY, pY),
-        fY = (0, HY.storedPackOutcome)(ZY, bY);
-      if ("none" === fY.kind || void 0 !== (null === (QY = YY.validation) || void 0 === QY ? void 0 : QY.failedInGame)) return {
+      const BO = await (0, dO.withCurrentPreset)(OO, EO);
+      let HO = null;
+      const QO = () => HO ??= EO.Cx((0, LO.storedShaderPackFiles)(BO), (0, zO.shaderPackTextures)()),
+        hO = await (0, nO.f)(BO, EO, QO),
+        VO = (0, LO.storedPackOutcome)(hO, EO);
+      if ("none" === VO.kind || void 0 !== (null === (yO = OO.validation) || void 0 === yO ? void 0 : yO.failedInGame)) return {
         status: "none"
       };
-      const CY = pY();
-      if ("blocked" === fY.kind) return {
+      const tO = QO();
+      if ("blocked" === VO.kind) return {
         status: "blocked",
-        messageKey: fY.messageKey,
-        variants: 0 === CY.errors.length ? CY.variants : null
+        messageKey: VO.messageKey,
+        variants: 0 === tO.errors.length ? tO.variants : null
       };
-      if (CY.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", CY.errors), {
+      if (tO.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", tO.errors), {
         status: "none"
       };
       const {
-        name: oY,
-        keepCircleShadows: FY
-      } = ZY.manifest, xY = (0, BY.shippedPresetOf)(ZY);
+        name: gO,
+        keepCircleShadows: wO
+      } = hO.manifest, bO = (0, dO.shippedPresetOf)(hO);
       return {
         status: "active",
         pack: {
-          name: oY,
-          variants: CY.variants,
-          keepCircleShadows: !0 === FY,
-          ...xY && {
-            preset: xY,
-            presetCopy: ZY
+          name: gO,
+          variants: tO.variants,
+          keepCircleShadows: !0 === wO,
+          ...bO && {
+            preset: bO,
+            presetCopy: hO
           }
         }
       }
     }
   },
-  9456: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => pY,
-      f: () => CY,
-      j: () => ZY
+  9186: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => QO,
+      f: () => tO,
+      j: () => hO
     });
-    var lY = bY(5481),
-      HY = bY(9465),
-      vY = bY(9471),
-      qY = bY(5552),
-      BY = bY(789);
-    const VY = 100,
-      yY = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var kO = EO(5354),
+      LO = EO(9195),
+      zO = EO(9204),
+      nO = EO(5425),
+      dO = EO(725);
+    const BO = 100,
+      HO = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function pY(YY) {
-      var QY;
-      const bY = null !== (QY = YY.warnings) && void 0 !== QY ? QY : [],
-        lY = YY.errors.length > 0 && 0 === YY.moreErrors && YY.errors.every((YY => null !== YY.file && yY.some((QY => YY.message.includes(QY))) && bY.some((QY => QY.file === YY.file && QY.line === YY.line))));
-      return lY ? {
-        forWarnings: lY,
-        errors: bY,
+    function QO(OO) {
+      var yO;
+      const EO = null !== (yO = OO.warnings) && void 0 !== yO ? yO : [],
+        kO = OO.errors.length > 0 && 0 === OO.moreErrors && OO.errors.every((OO => null !== OO.file && HO.some((yO => OO.message.includes(yO))) && EO.some((yO => yO.file === OO.file && yO.line === OO.line))));
+      return kO ? {
+        forWarnings: kO,
+        errors: EO,
         warnings: []
       } : {
-        forWarnings: lY,
-        errors: YY.errors,
-        warnings: bY
+        forWarnings: kO,
+        errors: OO.errors,
+        warnings: EO
       }
     }
 
-    function ZY(YY, QY, bY) {
-      let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, BY.w)();
-      return fY(YY, YY.rM(QY, (0, qY.shaderPackTextures)()), bY, lY)
+    function hO(OO, yO, EO) {
+      let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dO.q)();
+      return VO(OO, OO.Cx(yO, (0, nO.shaderPackTextures)()), EO, kO)
     }
-    async function fY(YY, QY, bY, HY) {
-      if (QY.errors.length > 0) return oY(YY, QY.errors, QY);
-      const vY = await
-      function(YY) {
-        return (0, BY.d)(YY, "validate the shader pack")
-      }(HY);
-      if (!vY) return null;
-      if (void 0 !== bY && (0, lY.n)(bY)) return oY(YY, [], QY);
-      const qY = await async function(YY) {
+    async function VO(OO, yO, EO, LO) {
+      if (yO.errors.length > 0) return gO(OO, yO.errors, yO);
+      const zO = await
+      function(OO) {
+        return (0, dO.d)(OO, "validate the shader pack")
+      }(LO);
+      if (!zO) return null;
+      if (void 0 !== EO && (0, kO.o)(EO)) return gO(OO, [], yO);
+      const nO = await async function(OO) {
         try {
-          return await YY.requestDevice()
-        } catch (QY) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", QY), null
+          return await OO.requestDevice()
+        } catch (yO) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", yO), null
         }
-      }(vY);
-      if (!qY) return null;
-      let VY = !1;
-      qY.lost.then((() => {
-        VY = !0
+      }(zO);
+      if (!nO) return null;
+      let BO = !1;
+      nO.lost.then((() => {
+        BO = !0
       }));
       try {
-        const bY = await Promise.all(QY.validationModules.map((QY => async function(YY, QY, bY) {
-          QY.pushErrorScope("validation");
-          const lY = QY.createShaderModule({
-              code: bY.code
+        const EO = await Promise.all(yO.validationModules.map((yO => async function(OO, yO, EO) {
+          yO.pushErrorScope("validation");
+          const kO = yO.createShaderModule({
+              code: EO.code
             }),
-            HY = QY.popErrorScope(),
+            LO = yO.popErrorScope(),
             {
-              messages: vY
-            } = await lY.getCompilationInfo(),
-            qY = vY.filter((YY => "error" === YY.type)).map((QY => YY.mapValidationMessage(bY, QY))),
-            BY = await HY;
-          BY && 0 === qY.length && qY.push({
+              messages: zO
+            } = await kO.getCompilationInfo(),
+            nO = zO.filter((OO => "error" === OO.type)).map((yO => OO.mapValidationMessage(EO, yO))),
+            dO = await LO;
+          dO && 0 === nO.length && nO.push({
             file: null,
             line: 0,
-            message: BY.message,
-            variants: [bY.key]
+            message: dO.message,
+            variants: [EO.key]
           });
-          return qY
-        }(YY, qY, QY))));
-        return VY ? null : oY(YY, YY.gM(bY.flat()), QY)
-      } catch (yY) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", yY), null
+          return nO
+        }(OO, nO, yO))));
+        return BO ? null : gO(OO, OO.kN(EO.flat()), yO)
+      } catch (HO) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", HO), null
       } finally {
-        qY.destroy()
+        nO.destroy()
       }
     }
-    async function CY(YY, QY) {
-      var bY, lY;
-      let VY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => QY.rM((0, vY.storedShaderPackFiles)(YY), (0, qY.shaderPackTextures)());
-      if (!(0, vY.shaderPackNeedsCheck)(YY, QY) || (0, vY.isOtherApiVersion)(YY) || null !== (bY = YY.validation) && void 0 !== bY && bY.failedInGame) return YY;
-      const yY = await fY(QY, VY(), (0, HY.shippedPresetOf)(YY), (0, BY.w)());
-      if (!yY) return YY;
-      const pY = !1 === (null === (lY = YY.validation) || void 0 === lY ? void 0 : lY.ok) && !YY.validation.fromRecheck,
-        ZY = {
-          ...YY,
-          validation: pY ? yY : {
-            ...yY,
+    async function tO(OO, yO) {
+      var EO, kO;
+      let BO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => yO.Cx((0, zO.storedShaderPackFiles)(OO), (0, nO.shaderPackTextures)());
+      if (!(0, zO.shaderPackNeedsCheck)(OO, yO) || (0, zO.isOtherApiVersion)(OO) || null !== (EO = OO.validation) && void 0 !== EO && EO.failedInGame) return OO;
+      const HO = await VO(yO, BO(), (0, LO.shippedPresetOf)(OO), (0, dO.q)());
+      if (!HO) return OO;
+      const QO = !1 === (null === (kO = OO.validation) || void 0 === kO ? void 0 : kO.ok) && !OO.validation.fromRecheck,
+        hO = {
+          ...OO,
+          validation: QO ? HO : {
+            ...HO,
             fromRecheck: !0
           }
         };
-      return await (0, vY.replaceShaderPack)(YY, ZY, QY) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), ZY
+      return await (0, zO.replaceShaderPack)(OO, hO, yO) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), hO
     }
 
-    function oY(YY, QY, bY) {
+    function gO(OO, yO, EO) {
       return {
-        headerVersion: (0, vY.pageShaderPackValidationVersion)(YY),
-        ok: 0 === QY.length,
-        errors: QY.slice(0, VY),
-        moreErrors: Math.max(0, QY.length - VY),
-        offInStrict: bY.offInStrict,
-        warnings: bY.warnings
+        headerVersion: (0, zO.pageShaderPackValidationVersion)(OO),
+        ok: 0 === yO.length,
+        errors: yO.slice(0, BO),
+        moreErrors: Math.max(0, yO.length - BO),
+        offInStrict: EO.offInStrict,
+        warnings: EO.warnings
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

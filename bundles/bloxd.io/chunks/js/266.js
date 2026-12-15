@@ -1,458 +1,458 @@
 export const id = 266;
 export const ids = [266, 279];
 export const modules = {
-  38546: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => pY
+  38262: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => QO
     });
-    var lY = bY(1011),
-      HY = bY(2235),
-      vY = bY(2623),
-      qY = bY(1517),
-      BY = bY(4674),
-      VY = bY(1418);
+    var kO = EO(892),
+      LO = EO(2096),
+      zO = EO(2531),
+      nO = EO(1358),
+      dO = EO(4572),
+      BO = EO(1265);
 
-    function yY() {
-      return (0, BY.d)(lY.H, null !== HY.appBridge.appHello && null === (0, vY.appHelloStore)())
+    function HO() {
+      return (0, dO.c)(kO.L, null !== LO.appBridge.appHello && null === (0, zO.appHelloStore)())
     }
 
-    function pY() {
+    function QO() {
       const {
-        t: YY
-      } = (0, qY.B)();
-      return yY() ? (0, VY.jsx)("div", {
+        t: OO
+      } = (0, nO.B)();
+      return HO() ? (0, BO.jsx)("div", {
         className: "StoreAppUpdateLine SmallTextLight",
-        children: YY("dailyDrop:updateAppToBuy")
+        children: OO("dailyDrop:updateAppToBuy")
       }) : null
     }
   },
-  38351: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => LY,
-      f: () => AY
+  38060: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => FO,
+      h: () => cO
     });
-    bY(38356);
-    var lY = bY(64),
-      HY = bY(1914),
-      vY = bY(38038),
-      qY = bY(1440),
-      BY = bY(2623),
-      VY = bY(4719),
-      yY = bY(1447),
-      pY = bY(438),
-      ZY = bY(3140),
-      fY = bY(700),
-      CY = bY(1393),
-      oY = bY(18),
-      FY = bY(1897),
-      xY = bY(5085),
-      KY = bY(1517),
-      eY = bY(1418);
-    const DY = (0, lY.lazy)((() => (0, VY.c)((YY => YY.loadCharacterCustomisationUI()), (YY => YY.CharacterCustomisationUI)))),
-      GY = "openCustomisationTab";
+    EO(38064);
+    var kO = EO(58),
+      LO = EO(1772),
+      zO = EO(37715),
+      nO = EO(1284),
+      dO = EO(2531),
+      BO = EO(4614),
+      HO = EO(1286),
+      QO = EO(399),
+      hO = EO(3074),
+      VO = EO(672),
+      tO = EO(1235),
+      gO = EO(24),
+      wO = EO(1759),
+      bO = EO(4978),
+      DO = EO(1358),
+      UO = EO(1265);
+    const RO = (0, kO.lazy)((() => (0, BO.c)((OO => OO.loadCharacterCustomisationUI()), (OO => OO.CharacterCustomisationUI)))),
+      KO = "openCustomisationTab";
 
-    function AY(YY) {
-      oY.n.Rp(GY, YY), CY.c.openPage(pY.n.CUSTOMISATION)
+    function cO(OO) {
+      gO.l.Bh(KO, OO), tO.c.openPage(QO.m.CUSTOMISATION)
     }
 
-    function LY(YY) {
-      var QY, bY, VY;
+    function FO(OO) {
+      var yO, EO, BO;
       let {
-        show: CY
-      } = YY;
+        show: tO
+      } = OO;
       const {
-        t: oY
-      } = (0, KY.B)(), {
-        userContext: AY
-      } = (0, qY.c)(), LY = (0, BY.usePurchasesAllowed)(), mY = (0, lY.useRef)(null);
-      var PY, rY;
-      AY !== yY.NULL_USER_CONTEXT && (null === (QY = mY.current) || void 0 === QY ? void 0 : QY.whamm) !== AY.whamm && (mY.current = {
-        whamm: AY.whamm,
-        mountKey: (null !== (PY = null === (rY = mY.current) || void 0 === rY ? void 0 : rY.mountKey) && void 0 !== PY ? PY : -1) + 1
+        t: gO
+      } = (0, DO.B)(), {
+        userContext: cO
+      } = (0, nO.d)(), FO = (0, dO.usePurchasesAllowed)(), fO = (0, kO.useRef)(null);
+      var GO, ZO;
+      cO !== HO.NULL_USER_CONTEXT && (null === (yO = fO.current) || void 0 === yO ? void 0 : yO.whamm) !== cO.whamm && (fO.current = {
+        whamm: cO.whamm,
+        mountKey: (null !== (GO = null === (ZO = fO.current) || void 0 === ZO ? void 0 : ZO.mountKey) && void 0 !== GO ? GO : -1) + 1
       });
-      const [jY, cY] = (0, lY.useState)("characters"), [hY, wY] = (0, lY.useState)({
+      const [vO, JO] = (0, kO.useState)("characters"), [pO, mO] = (0, kO.useState)({
         tab: "characters",
         seq: 0
-      }), dY = YY => {
-        wY((QY => ({
-          tab: YY,
-          seq: QY.seq + 1
+      }), jO = OO => {
+        mO((yO => ({
+          tab: OO,
+          seq: yO.seq + 1
         })))
       };
-      (0, FY.e)(GY, dY);
-      const gY = null !== (0, xY.g)(),
-        zY = AY.getOwnedCosmeticPacks(),
-        iY = pY.Zb.filter((YY => "pet" === YY || "aura" === YY || "hands" === YY || "walk" === YY ? gY || (0, ZY.w)(YY).some((QY => QY !== `${YY}_none` && (0, ZY.G)(YY, QY, zY))) : "cape" !== YY && "nameColour" !== YY || ((0, fY.e)(AY.getPlayerRanks()) || LY || "cape" === YY && (0, ZY.w)(YY).some((QY => !(0, ZY.y)(YY, QY) && (0, ZY.G)(YY, QY, zY)))))).join(),
-        uY = (0, lY.useMemo)((() => iY.split(",")), [iY]);
-      return CY ? (0, eY.jsx)(vY.d, {
-        tabs: uY.map((YY => ({
-          value: YY,
-          icon: pY.G[YY],
-          label: oY(pY.K[YY])
+      (0, wO.g)(KO, jO);
+      const sO = null !== (0, bO.j)(),
+        oO = cO.getOwnedCosmeticPacks(),
+        iO = QO.Db.filter((OO => "pet" === OO || "aura" === OO || "hands" === OO || "walk" === OO ? sO || (0, hO.k)(OO).some((yO => yO !== `${OO}_none` && (0, hO.z)(OO, yO, oO))) : "cape" !== OO && "nameColour" !== OO || ((0, VO.d)(cO.getPlayerRanks()) || FO || "cape" === OO && (0, hO.k)(OO).some((yO => !(0, hO.r)(OO, yO) && (0, hO.z)(OO, yO, oO)))))).join(),
+        lO = (0, kO.useMemo)((() => iO.split(",")), [iO]);
+      return tO ? (0, UO.jsx)(zO.g, {
+        tabs: lO.map((OO => ({
+          value: OO,
+          icon: QO.C[OO],
+          label: gO(QO.F[OO])
         }))),
-        value: jY,
-        ariaLabel: oY("general:customize"),
+        value: vO,
+        ariaLabel: gO("general:customize"),
         reselectable: !0,
-        onChange: dY,
-        children: (0, eY.jsx)("div", {
+        onChange: jO,
+        children: (0, UO.jsx)("div", {
           className: "Menu CharCustomisation",
-          children: (0, eY.jsx)("div", {
+          children: (0, UO.jsx)("div", {
             className: "CharCustomisationMain",
-            children: (0, eY.jsx)(lY.Suspense, {
-              fallback: (0, eY.jsx)("div", {
+            children: (0, UO.jsx)(kO.Suspense, {
+              fallback: (0, UO.jsx)("div", {
                 className: "CharacterCustomisationLoading",
-                children: (0, eY.jsx)(HY.d, {})
+                children: (0, UO.jsx)(LO.d, {})
               }),
-              children: (0, eY.jsx)(DY, {
-                sections: uY,
-                jump: hY,
-                onSectionShown: cY
-              }, null !== (bY = null === (VY = mY.current) || void 0 === VY ? void 0 : VY.mountKey) && void 0 !== bY ? bY : 0)
+              children: (0, UO.jsx)(RO, {
+                sections: lO,
+                jump: pO,
+                onSectionShown: JO
+              }, null !== (EO = null === (BO = fO.current) || void 0 === BO ? void 0 : BO.mountKey) && void 0 !== EO ? EO : 0)
             })
           })
         })
       }) : null
     }
   },
-  38543: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => QQ,
-      f: () => YQ
+  38254: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => yy,
+      e: () => Oy
     });
-    bY(4518);
-    var lY = bY(1517),
-      HY = bY(3059),
-      vY = bY(4414),
-      qY = bY(64),
-      BY = bY(438),
-      VY = bY(1393);
-    var yY = bY(1391),
-      pY = bY.n(yY),
-      ZY = bY(1587),
-      fY = bY(1900),
-      CY = bY(2750),
-      oY = bY(1921),
-      FY = bY(4454),
-      xY = bY(1418);
+    EO(4413);
+    var kO = EO(1358),
+      LO = EO(2992),
+      zO = EO(4280),
+      nO = EO(58),
+      dO = EO(399),
+      BO = EO(1235);
+    var HO = EO(1230),
+      QO = EO.n(HO),
+      hO = EO(1431),
+      VO = EO(1768),
+      tO = EO(2648),
+      gO = EO(1777),
+      wO = EO(4317),
+      bO = EO(1265);
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        state: QY,
-        view: bY,
-        claiming: HY,
-        onOpen: vY
-      } = YY;
+        state: yO,
+        view: EO,
+        claiming: LO,
+        onOpen: zO
+      } = OO;
       const {
-        t: BY
-      } = (0, lY.B)(), VY = (0, qY.useRef)(null), yY = "ready" === bY.kind;
-      return (0, oY.d)(VY, yY), (0, xY.jsxs)(ZY.c, {
+        t: dO
+      } = (0, kO.B)(), BO = (0, nO.useRef)(null), HO = "ready" === EO.kind;
+      return (0, gO.b)(BO, HO), (0, bO.jsxs)(hO.b, {
         level: 3,
-        ref: VY,
-        className: pY()("DailyDropTile", {
-          DailyDropTileReady: yY
+        ref: BO,
+        className: QO()("DailyDropTile", {
+          DailyDropTileReady: HO
         }),
-        children: [yY && (0, xY.jsx)(CY.c, {
+        children: [HO && (0, bO.jsx)(tO.c, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, xY.jsx)("div", {
+        }), (0, bO.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: BY("dailyDrop:name")
-        }), (0, xY.jsxs)("div", {
+          children: dO("dailyDrop:name")
+        }), (0, bO.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, xY.jsx)(FY.b, {
+          children: [(0, bO.jsx)(wO.b, {
             className: "DailyDropTileBlock"
-          }), (0, xY.jsxs)("div", {
+          }), (0, bO.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, xY.jsx)("span", {
-              children: BY("dailyDrop:basicItems")
-            }), " ", (0, xY.jsx)("span", {
-              children: BY("dailyDrop:collected", {
-                count: QY.collected.length,
-                total: QY.total
+            children: [(0, bO.jsx)("span", {
+              children: dO("dailyDrop:basicItems")
+            }), " ", (0, bO.jsx)("span", {
+              children: dO("dailyDrop:collected", {
+                count: yO.collected.length,
+                total: yO.total
               })
             })]
           })]
-        }), "ready" === bY.kind && (0, xY.jsx)(fY.n, {
+        }), "ready" === EO.kind && (0, bO.jsx)(VO.j, {
           className: "DailyDropTileOpen",
-          onClick: vY,
-          loading: HY,
-          children: BY("dailyDrop:open")
-        }), "waiting" === bY.kind && (0, xY.jsx)("div", {
+          onClick: zO,
+          loading: LO,
+          children: dO("dailyDrop:open")
+        }), "waiting" === EO.kind && (0, bO.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: BY("dailyDrop:nextIn", {
-            count: bY.hours
+          children: dO("dailyDrop:nextIn", {
+            count: EO.hours
           })
         })]
       })
     }
-    var eY = bY(3148),
-      DY = bY(38351),
-      GY = bY(1440),
-      AY = bY(2860),
-      LY = bY(16),
-      mY = bY(6682),
-      PY = bY(2827),
-      rY = bY(1813),
-      jY = bY(4710);
-    const cY = 24,
-      hY = Math.PI / 180;
+    var UO = EO(3080),
+      RO = EO(38060),
+      KO = EO(1284),
+      cO = EO(2762),
+      FO = EO(21),
+      fO = EO(6501),
+      GO = EO(2730),
+      ZO = EO(1674),
+      vO = EO(4606);
+    const JO = 24,
+      pO = Math.PI / 180;
 
-    function wY(YY) {
-      return YY / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cY) * 2 * Math.PI
+    function mO(OO) {
+      return OO / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JO) * 2 * Math.PI
     }
 
-    function dY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cY;
-      const lY = (YY / (2 * Math.PI / bY) % bY + bY) % bY;
-      let HY = null,
-        vY = 1 / 0;
-      for (let qY = 0; qY < bY; qY++) {
-        if (!QY[qY]) continue;
-        const YY = Math.abs(qY - lY),
-          BY = Math.min(YY, bY - YY);
-        BY < vY && (HY = qY, vY = BY)
+    function jO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JO;
+      const kO = (OO / (2 * Math.PI / EO) % EO + EO) % EO;
+      let LO = null,
+        zO = 1 / 0;
+      for (let nO = 0; nO < EO; nO++) {
+        if (!yO[nO]) continue;
+        const OO = Math.abs(nO - kO),
+          dO = Math.min(OO, EO - OO);
+        dO < zO && (LO = nO, zO = dO)
       }
-      return HY
+      return LO
     }
 
-    function gY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cY;
-      const lY = dY(YY, QY, bY);
-      if (null === lY) return YY;
-      const HY = wY(lY, bY) - YY;
-      return YY + HY - 2 * Math.PI * Math.round(HY / (2 * Math.PI))
+    function sO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JO;
+      const kO = jO(OO, yO, EO);
+      if (null === kO) return OO;
+      const LO = mO(kO, EO) - OO;
+      return OO + LO - 2 * Math.PI * Math.round(LO / (2 * Math.PI))
     }
-    const zY = 32,
-      iY = 1e3,
-      uY = 3e3;
+    const oO = 32,
+      iO = 1e3,
+      lO = 3e3;
 
-    function OY(YY) {
-      if (0 === YY.width || 0 === YY.height) return !0;
-      const QY = document.createElement("canvas");
-      QY.width = zY, QY.height = zY;
-      const bY = QY.getContext("2d", {
+    function TO(OO) {
+      if (0 === OO.width || 0 === OO.height) return !0;
+      const yO = document.createElement("canvas");
+      yO.width = oO, yO.height = oO;
+      const EO = yO.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!bY) return !0;
-      bY.drawImage(YY, 0, 0, zY, zY);
+      if (!EO) return !0;
+      EO.drawImage(OO, 0, 0, oO, oO);
       const {
-        data: lY
-      } = bY.getImageData(0, 0, zY, zY);
-      for (let HY = 3; HY < lY.length; HY += 4)
-        if (lY[HY] > 0) return !1;
+        data: kO
+      } = EO.getImageData(0, 0, oO, oO);
+      for (let LO = 3; LO < kO.length; LO += 4)
+        if (kO[LO] > 0) return !1;
       return !0
     }
 
-    function WY(YY) {
-      YY.width = 0, YY.height = 0
+    function uO(OO) {
+      OO.width = 0, OO.height = 0
     }
 
-    function tY() {
+    function qO() {
       return "hidden" === document.visibilityState
     }
-    async function EY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => iY;
+    async function xO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => iO;
       for (;;) {
-        await (tY() ? new Promise((YY => {
-          const QY = () => {
-            tY() || (document.removeEventListener("visibilitychange", QY), YY())
+        await (qO() ? new Promise((OO => {
+          const yO = () => {
+            qO() || (document.removeEventListener("visibilitychange", yO), OO())
           };
-          document.addEventListener("visibilitychange", QY)
+          document.addEventListener("visibilitychange", yO)
         })) : Promise.resolve());
-        const bY = Math.min(QY(), iY);
-        if (bY <= 0) return null;
-        const lY = await YY.captureFrame(bY);
-        if (null !== lY || !tY()) return null !== lY && OY(lY) ? (WY(lY), null) : lY
+        const EO = Math.min(yO(), iO);
+        if (EO <= 0) return null;
+        const kO = await OO.captureFrame(EO);
+        if (null !== kO || !qO()) return null !== kO && TO(kO) ? (uO(kO), null) : kO
       }
     }
-    async function UY(YY, QY) {
-      const bY = performance.now();
-      let lY = 0,
-        HY = tY() ? bY : null;
-      const vY = () => {
-          tY() ? HY ??= performance.now() : null !== HY && (lY += performance.now() - HY, HY = null)
+    async function NO(OO, yO) {
+      const EO = performance.now();
+      let kO = 0,
+        LO = qO() ? EO : null;
+      const zO = () => {
+          qO() ? LO ??= performance.now() : null !== LO && (kO += performance.now() - LO, LO = null)
         },
-        qY = () => {
-          const YY = performance.now();
-          return uY - (YY - bY - lY - (null === HY ? 0 : YY - HY))
+        nO = () => {
+          const OO = performance.now();
+          return lO - (OO - EO - kO - (null === LO ? 0 : OO - LO))
         };
-      document.addEventListener("visibilitychange", vY);
+      document.addEventListener("visibilitychange", zO);
       try {
-        let bY = await EY(YY);
-        for (; null === bY && QY() && qY() > 0;) bY = await EY(YY, qY);
-        return bY
+        let EO = await xO(OO);
+        for (; null === EO && yO() && nO() > 0;) EO = await xO(OO, nO);
+        return EO
       } finally {
-        document.removeEventListener("visibilitychange", vY)
+        document.removeEventListener("visibilitychange", zO)
       }
     }
-    var NY = bY(1914),
-      IY = bY(4110);
-    const sY = 1e4;
+    var IO = EO(1772),
+      YO = EO(4028);
+    const XO = 1e4;
 
-    function nY(YY) {
+    function aO(OO) {
       let {
-        cosmetics: QY
-      } = YY;
-      return (0, xY.jsx)("div", {
+        cosmetics: yO
+      } = OO;
+      return (0, bO.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, xY.jsx)(IY.e, {
-          cosmetics: QY
+        children: (0, bO.jsx)(YO.d, {
+          cosmetics: yO
         })
       })
     }
 
-    function MY(YY) {
+    function CO(OO) {
       let {
-        worn: QY,
-        Yl: bY,
-        Ql: HY,
-        prompting: BY,
-        className: VY
-      } = YY;
+        worn: yO,
+        nk: EO,
+        dk: LO,
+        prompting: dO,
+        className: BO
+      } = OO;
       const {
-        t: yY
-      } = (0, lY.B)(), fY = (0, qY.useRef)(null), [CY, oY] = (0, qY.useState)(null), [FY, KY] = (0, qY.useState)(!1), eY = (0, qY.useRef)([]), DY = (0, qY.useRef)(null), GY = (0, qY.useRef)(0), AY = (0, qY.useRef)(null), LY = (0, qY.useRef)(!0), mY = (0, qY.useCallback)((() => {
-        const YY = DY.current,
-          QY = eY.current,
-          bY = dY(GY.current, QY),
-          lY = null === bY ? null : QY[bY],
-          HY = null === YY || void 0 === YY ? void 0 : YY.getContext("2d");
-        YY && lY && HY && (YY.width === lY.width && YY.height === lY.height || (YY.width = lY.width, YY.height = lY.height), HY.clearRect(0, 0, YY.width, YY.height), HY.drawImage(lY, 0, 0))
+        t: HO
+      } = (0, kO.B)(), VO = (0, nO.useRef)(null), [tO, gO] = (0, nO.useState)(null), [wO, DO] = (0, nO.useState)(!1), UO = (0, nO.useRef)([]), RO = (0, nO.useRef)(null), KO = (0, nO.useRef)(0), cO = (0, nO.useRef)(null), FO = (0, nO.useRef)(!0), fO = (0, nO.useCallback)((() => {
+        const OO = RO.current,
+          yO = UO.current,
+          EO = jO(KO.current, yO),
+          kO = null === EO ? null : yO[EO],
+          LO = null === OO || void 0 === OO ? void 0 : OO.getContext("2d");
+        OO && kO && LO && (OO.width === kO.width && OO.height === kO.height || (OO.width = kO.width, OO.height = kO.height), LO.clearRect(0, 0, OO.width, OO.height), LO.drawImage(kO, 0, 0))
       }), []);
-      async function PY(YY, QY) {
-        const bY = performance.now(),
-          lY = () => fY.current === YY;
-        let HY = 0;
-        for (const vY of function() {
-            let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cY;
-            const QY = [],
-              bY = new Set;
-            for (let lY = YY / 2; lY >= 1 && Number.isInteger(lY); lY /= 2)
-              for (let HY = 0; HY < YY; HY += lY) bY.has(HY) || (bY.add(HY), QY.push(HY));
-            for (let lY = 0; lY < YY; lY++) bY.has(lY) || QY.push(lY);
-            return QY
+      async function GO(OO, yO) {
+        const EO = performance.now(),
+          kO = () => VO.current === OO;
+        let LO = 0;
+        for (const zO of function() {
+            let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : JO;
+            const yO = [],
+              EO = new Set;
+            for (let kO = OO / 2; kO >= 1 && Number.isInteger(kO); kO /= 2)
+              for (let LO = 0; LO < OO; LO += kO) EO.has(LO) || (EO.add(LO), yO.push(LO));
+            for (let kO = 0; kO < OO; kO++) EO.has(kO) || yO.push(kO);
+            return yO
           }()) {
-          if (!lY()) break;
-          YY.turnCamera(wY(vY));
-          const bY = 0 === vY ? await UY(QY, lY) : await EY(QY);
-          if (!lY()) {
-            null !== bY && WY(bY);
+          if (!kO()) break;
+          OO.turnCamera(mO(zO));
+          const EO = 0 === zO ? await NO(yO, kO) : await xO(yO);
+          if (!kO()) {
+            null !== EO && uO(EO);
             break
           }
-          if (null !== bY) eY.current[vY] = bY, HY++, 0 === vY && oY("stills");
-          else if (0 === vY) break
+          if (null !== EO) UO.current[zO] = EO, LO++, 0 === zO && gO("stills");
+          else if (0 === zO) break
         }
-        HY > 0 && console.info(`Lucky Skin Block's Before: ${HY} stills in ${Math.round(performance.now()-bY)} ms`)
+        LO > 0 && console.info(`Lucky Skin Block's Before: ${LO} stills in ${Math.round(performance.now()-EO)} ms`)
       }
 
-      function zY(YY) {
-        var QY, bY;
-        (null === (QY = AY.current) || void 0 === QY ? void 0 : QY.pointerId) === YY.pointerId && (AY.current = null, LY.current || (GY.current = gY(GY.current, eY.current), mY(), null === (bY = fY.current) || void 0 === bY || bY.turnCamera(GY.current)))
-      }(0, qY.useEffect)((() => {
-        "stills" === CY && mY()
-      }), [CY, mY]), (0, qY.useEffect)((() => () => {
-        for (const YY of eY.current) YY && WY(YY);
-        eY.current = []
+      function oO(OO) {
+        var yO, EO;
+        (null === (yO = cO.current) || void 0 === yO ? void 0 : yO.pointerId) === OO.pointerId && (cO.current = null, FO.current || (KO.current = sO(KO.current, UO.current), fO(), null === (EO = VO.current) || void 0 === EO || EO.turnCamera(KO.current)))
+      }(0, nO.useEffect)((() => {
+        "stills" === tO && fO()
+      }), [tO, fO]), (0, nO.useEffect)((() => () => {
+        for (const OO of UO.current) OO && uO(OO);
+        UO.current = []
       }), []);
-      const iY = BY,
-        uY = iY ? {
-          onPointerDown: YY => {
-            null === AY.current && (YY.currentTarget.setPointerCapture(YY.pointerId), AY.current = {
-              pointerId: YY.pointerId,
-              startX: YY.clientX,
-              startTurn: GY.current
+      const iO = dO,
+        lO = iO ? {
+          onPointerDown: OO => {
+            null === cO.current && (OO.currentTarget.setPointerCapture(OO.pointerId), cO.current = {
+              pointerId: OO.pointerId,
+              startX: OO.clientX,
+              startTurn: KO.current
             })
           },
-          onPointerMove: YY => {
-            const QY = AY.current;
-            var bY;
-            null !== QY && QY.pointerId === YY.pointerId && (GY.current = QY.startTurn - (YY.clientX - QY.startX) * hY, mY(), LY.current || null === (bY = fY.current) || void 0 === bY || bY.turnCamera(GY.current))
+          onPointerMove: OO => {
+            const yO = cO.current;
+            var EO;
+            null !== yO && yO.pointerId === OO.pointerId && (KO.current = yO.startTurn - (OO.clientX - yO.startX) * pO, fO(), FO.current || null === (EO = VO.current) || void 0 === EO || EO.turnCamera(KO.current))
           },
-          onPointerUp: zY,
-          onPointerCancel: zY
+          onPointerUp: oO,
+          onPointerCancel: oO
         } : {};
-      return (0, xY.jsxs)("div", {
-        className: pY()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: iY
-        }, VY),
-        children: [(0, xY.jsxs)("div", {
+      return (0, bO.jsxs)("div", {
+        className: QO()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: iO
+        }, BO),
+        children: [(0, bO.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, xY.jsxs)(ZY.c, {
+          children: [(0, bO.jsxs)(hO.b, {
             level: 2,
             surface: "card",
             className: "DailyDropRevealFigureArt",
-            ...uY,
-            children: ["stills" === CY && (0, xY.jsx)("canvas", {
-              ref: DY,
+            ...lO,
+            children: ["stills" === tO && (0, bO.jsx)("canvas", {
+              ref: RO,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === CY && (0, xY.jsx)(nY, {
-              cosmetics: QY
-            }), null === CY && (0, xY.jsx)(NY.d, {})]
-          }), (0, xY.jsx)("span", {
+            }), "head" === tO && (0, bO.jsx)(aO, {
+              cosmetics: yO
+            }), null === tO && (0, bO.jsx)(IO.d, {})]
+          }), (0, bO.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: yY("dailyDrop:before")
+            children: HO("dailyDrop:before")
           })]
-        }), (0, xY.jsx)(rY.e, {
+        }), (0, bO.jsx)(ZO.c, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, xY.jsxs)("div", {
+        }), (0, bO.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, xY.jsxs)(ZY.c, {
+          children: [(0, bO.jsxs)(hO.b, {
             level: 2,
             surface: "card",
             className: "DailyDropRevealFigureArt",
-            children: [(0, xY.jsx)("div", {
-              className: pY()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: FY
+            children: [(0, bO.jsx)("div", {
+              className: QO()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: wO
               }),
-              children: (0, xY.jsx)(qY.Suspense, {
+              children: (0, bO.jsx)(nO.Suspense, {
                 fallback: null,
-                children: (0, xY.jsx)(jY.e, {
-                  ref: fY,
+                children: (0, bO.jsx)(vO.b, {
+                  ref: VO,
                   onReady: () => {
-                    var YY, bY;
-                    null === (YY = fY.current) || void 0 === YY || YY.resetCamera(), null === (bY = fY.current) || void 0 === bY || bY.setAllCosmetics(QY)
+                    var OO, EO;
+                    null === (OO = VO.current) || void 0 === OO || OO.resetCamera(), null === (EO = VO.current) || void 0 === EO || EO.setAllCosmetics(yO)
                   },
                   onDrawn: () => {
                     requestAnimationFrame((() => {
                       !async function() {
-                        const YY = fY.current;
-                        if (!YY) return;
-                        const QY = YY.getDevTools();
+                        const OO = VO.current;
+                        if (!OO) return;
+                        const yO = OO.getDevTools();
                         try {
-                          QY && await PY(YY, QY)
-                        } catch (qY) {
-                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", qY)
+                          yO && await GO(OO, yO)
+                        } catch (nO) {
+                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", nO)
                         } finally {
-                          LY.current = !1
+                          FO.current = !1
                         }
-                        if (fY.current !== YY) return;
-                        eY.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, vY.s)("daily_drop.before_head", "no_front_still"), oY("head")), null === AY.current && (GY.current = gY(GY.current, eY.current)), YY.turnCamera(GY.current), mY(), YY.updateCosmetic(bY, HY);
-                        const lY = new Promise((YY => {
-                          setTimeout(YY, sY)
+                        if (VO.current !== OO) return;
+                        UO.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, zO.o)("daily_drop.before_head", "no_front_still"), gO("head")), null === cO.current && (KO.current = sO(KO.current, UO.current)), OO.turnCamera(KO.current), fO(), OO.updateCosmetic(EO, LO);
+                        const kO = new Promise((OO => {
+                          setTimeout(OO, XO)
                         }));
-                        await Promise.race([YY.ensureReadyForCapture(bY), lY]).catch((YY => {
-                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", YY)
-                        })), fY.current === YY && KY(!0)
+                        await Promise.race([OO.ensureReadyForCapture(EO), kO]).catch((OO => {
+                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", OO)
+                        })), VO.current === OO && DO(!0)
                       }()
                     }))
                   }
                 })
               })
-            }), !FY && (0, xY.jsx)(NY.d, {}), (0, xY.jsx)("div", {
+            }), !wO && (0, bO.jsx)(IO.d, {}), (0, bO.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...uY
+              ...lO
             })]
-          }), (0, xY.jsx)("span", {
+          }), (0, bO.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: yY("dailyDrop:after")
+            children: HO("dailyDrop:after")
           })]
         })]
       })
     }
-    var aY = bY(38177),
-      XY = bY(3009);
-    const TY = {
+    var PO = EO(37868),
+      rO = EO(2930);
+    const WO = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -460,390 +460,390 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      RY = {
+      AO = {
         opening: 900,
         shrinking: 700
       };
 
-    function SY(YY) {
+    function eO(OO) {
       let {
-        drop: QY,
-        onClose: bY
-      } = YY;
+        drop: yO,
+        onClose: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, lY.B)(), {
-        userContext: BY
-      } = (0, GY.c)(), {
-        state: VY,
-        view: yY
-      } = (0, vY.x)(), [CY, oY] = (0, qY.useState)("closed"), [KY] = (0, qY.useState)((() => ({
-        ...BY.getPlayerCosmetics()
-      }))), [jY] = (0, qY.useState)((() => (0, vY.i)(QY, KY))), [cY, hY] = (0, qY.useState)(!1), [wY, dY] = (0, qY.useState)(!1), [gY] = (0, qY.useState)((() => null === VY ? Promise.resolve(null) : (0, aY.e)(VY))), [zY, iY] = (0, qY.useState)(null), uY = (0, AY.e)(), {
-        gameState: OY
-      } = (0, LY.o)(["gameState"]);
-      async function WY() {
-        const YY = await gY;
-        uY.current && (null === YY ? (bY(), (0, aY.i)(VY)) : ((0, XY.h)(), iY(YY), oY("remind")))
+        t: LO
+      } = (0, kO.B)(), {
+        userContext: dO
+      } = (0, KO.d)(), {
+        state: BO,
+        view: HO
+      } = (0, zO.w)(), [tO, gO] = (0, nO.useState)("closed"), [DO] = (0, nO.useState)((() => ({
+        ...dO.getPlayerCosmetics()
+      }))), [vO] = (0, nO.useState)((() => (0, zO.g)(yO, DO))), [JO, pO] = (0, nO.useState)(!1), [mO, jO] = (0, nO.useState)(!1), [sO] = (0, nO.useState)((() => null === BO ? Promise.resolve(null) : (0, PO.g)(BO))), [oO, iO] = (0, nO.useState)(null), lO = (0, cO.e)(), {
+        gameState: TO
+      } = (0, FO.r)(["gameState"]);
+      async function uO() {
+        const OO = await sO;
+        lO.current && (null === OO ? (EO(), (0, PO.o)(BO)) : ((0, rO.h)(), iO(OO), gO("remind")))
       }
 
-      function tY(YY) {
-        null !== zY && (0, aY.d)(zY, YY), bY()
-      }(0, qY.useEffect)((() => {
-        (0, vY.s)("daily_drop.reveal_step", CY)
-      }), [CY]), (0, qY.useEffect)((() => {
-        const YY = RY[CY];
-        if (void 0 === YY) return;
-        const QY = setTimeout((() => {
-          oY(TY[CY])
-        }), YY);
+      function qO(OO) {
+        null !== oO && (0, PO.c)(oO, OO), EO()
+      }(0, nO.useEffect)((() => {
+        (0, zO.o)("daily_drop.reveal_step", tO)
+      }), [tO]), (0, nO.useEffect)((() => {
+        const OO = AO[tO];
+        if (void 0 === OO) return;
+        const yO = setTimeout((() => {
+          gO(WO[tO])
+        }), OO);
         return () => {
-          clearTimeout(QY)
+          clearTimeout(yO)
         }
-      }), [CY]);
-      const EY = HY(`dailyDrop:kind_${jY.Yl}`),
-        UY = VY && HY("dailyDrop:collected", {
-          count: VY.collected.length,
-          total: VY.total
+      }), [tO]);
+      const xO = LO(`dailyDrop:kind_${vO.nk}`),
+        NO = BO && LO("dailyDrop:collected", {
+          count: BO.collected.length,
+          total: BO.total
         }),
-        NY = "revealed" === CY || "shrinking" === CY,
-        IY = "equip" !== CY && "remind" !== CY;
-      return (0, xY.jsx)(mY.c, {
+        IO = "revealed" === tO || "shrinking" === tO,
+        YO = "equip" !== tO && "remind" !== tO;
+      return (0, bO.jsx)(fO.e, {
         className: "DailyDropRevealScreen",
-        close: "remind" === CY ? () => {
-          tY(!1)
-        } : bY,
+        close: "remind" === tO ? () => {
+          qO(!1)
+        } : EO,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, xY.jsxs)(ZY.c, {
+        children: (0, bO.jsxs)(hO.b, {
           level: 3,
           size: "large",
           surface: "panel",
-          className: pY()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === CY,
-            DailyDropRevealShrinking: "shrinking" === CY,
-            DailyDropRevealFiguresShown: "shrinking" === CY || "equip" === CY || "remind" === CY
+          className: QO()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === tO,
+            DailyDropRevealShrinking: "shrinking" === tO,
+            DailyDropRevealFiguresShown: "shrinking" === tO || "equip" === tO || "remind" === tO
           }),
-          children: [(0, xY.jsxs)("div", {
+          children: [(0, bO.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, xY.jsx)(MY, {
+            children: [(0, bO.jsx)(CO, {
               className: "DailyDropRevealStageFigures",
-              worn: KY,
-              Yl: jY.Yl,
-              Ql: jY.Ql,
-              prompting: !IY
-            }), ("closed" === CY || "opening" === CY) && (0, xY.jsx)(FY.b, {
+              worn: DO,
+              nk: vO.nk,
+              dk: vO.dk,
+              prompting: !YO
+            }), ("closed" === tO || "opening" === tO) && (0, bO.jsx)(wO.b, {
               className: "DailyDropRevealBlock",
-              open: "opening" === CY
-            }), NY && (0, xY.jsx)("div", {
+              open: "opening" === tO
+            }), IO && (0, bO.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, xY.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,eY.k)(jY.Yl,jY.Ql).previewTex}.png`,
-                alt: EY,
+              children: (0, bO.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,UO.j)(vO.nk,vO.dk).previewTex}.png`,
+                alt: xO,
                 draggable: !1
               })
             })]
-          }), IY && (0, xY.jsxs)(xY.Fragment, {
-            children: [(0, xY.jsxs)("div", {
+          }), YO && (0, bO.jsxs)(bO.Fragment, {
+            children: [(0, bO.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, xY.jsx)("div", {
+              children: [(0, bO.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: NY ? EY : HY("dailyDrop:name")
-              }), "closed" === CY && (0, xY.jsx)("div", {
+                children: IO ? xO : LO("dailyDrop:name")
+              }), "closed" === tO && (0, bO.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: HY("dailyDrop:tapToOpen")
-              }), "revealed" === CY && (0, xY.jsx)("div", {
+                children: LO("dailyDrop:tapToOpen")
+              }), "revealed" === tO && (0, bO.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: HY("dailyDrop:tapToContinue")
+                children: LO("dailyDrop:tapToContinue")
               })]
-            }), (0, xY.jsx)("button", {
+            }), (0, bO.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": HY("closed" === CY ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": LO("closed" === tO ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                oY(TY[CY])
+                gO(WO[tO])
               }
             })]
-          }), "equip" === CY && (0, xY.jsxs)("div", {
+          }), "equip" === tO && (0, bO.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, xY.jsx)("div", {
+            children: [(0, bO.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: EY
-            }), (0, xY.jsx)("div", {
+              children: xO
+            }), (0, bO.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: HY("dailyDrop:equipQuestion")
-            }), (0, xY.jsxs)("div", {
+              children: LO("dailyDrop:equipQuestion")
+            }), (0, bO.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, xY.jsx)(fY.e, {
+              children: [(0, bO.jsx)(VO.d, {
                 className: "DailyDropRevealButton",
-                disabled: cY,
+                disabled: JO,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, vY.s)("daily_drop.not_now", QY), WY()
+                  (0, zO.o)("daily_drop.not_now", yO), uO()
                 },
-                children: HY("dailyDrop:notNow")
-              }), (0, xY.jsx)(fY.e, {
+                children: LO("dailyDrop:notNow")
+              }), (0, bO.jsx)(VO.d, {
                 className: "DailyDropRevealButton",
-                loading: cY,
+                loading: JO,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, vY.s)("daily_drop.equip", QY), hY(!0), dY(!1);
+                    (0, zO.o)("daily_drop.equip", yO), pO(!0), jO(!1);
                     try {
-                      await (0, vY.h)(BY, jY.Yl, jY.Ql)
-                    } catch (YY) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", YY), hY(!1), void dY(!0)
+                      await (0, zO.e)(dO, vO.nk, vO.dk)
+                    } catch (OO) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", OO), pO(!1), void jO(!0)
                     }
-                    await WY()
+                    await uO()
                   }()
                 },
-                children: HY("dailyDrop:equip")
+                children: LO("dailyDrop:equip")
               })]
-            }), wY && (0, xY.jsx)("div", {
+            }), mO && (0, bO.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: HY("dailyDrop:equipFailed")
-            }), !(0, LY.f)(OY) && (0, xY.jsxs)(PY.e, {
-              disabled: cY,
+              children: LO("dailyDrop:equipFailed")
+            }), !(0, FO.h)(TO) && (0, bO.jsxs)(GO.e, {
+              disabled: JO,
               onClick: () => {
-                (0, vY.s)("daily_drop.customise", QY), (0, DY.f)(jY.Yl), bY()
+                (0, zO.o)("daily_drop.customise", yO), (0, RO.h)(vO.nk), EO()
               },
-              children: [HY("dailyDrop:customise"), " ", (0, xY.jsx)(rY.e, {
+              children: [LO("dailyDrop:customise"), " ", (0, bO.jsx)(ZO.c, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), UY && (0, xY.jsxs)("div", {
+            }), NO && (0, bO.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [UY, "waiting" === (null === yY || void 0 === yY ? void 0 : yY.kind) && ` \xb7 ${HY("dailyDrop:nextInInline",{count:yY.hours})}`]
+              children: [NO, "waiting" === (null === HO || void 0 === HO ? void 0 : HO.kind) && ` \xb7 ${LO("dailyDrop:nextInInline",{count:HO.hours})}`]
             })]
-          }), "remind" === CY && (0, xY.jsxs)("div", {
+          }), "remind" === tO && (0, bO.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, xY.jsx)("div", {
+            children: [(0, bO.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: HY("dailyDrop:remindTitle")
-            }), (0, xY.jsx)("div", {
+              children: LO("dailyDrop:remindTitle")
+            }), (0, bO.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: HY("dailyDrop:remindSubtitle")
-            }), (0, xY.jsxs)("div", {
+              children: LO("dailyDrop:remindSubtitle")
+            }), (0, bO.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, xY.jsx)(fY.e, {
+              children: [(0, bO.jsx)(VO.d, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  tY(!1)
+                  qO(!1)
                 },
-                children: HY("dailyDrop:remindNo")
-              }), (0, xY.jsx)(fY.n, {
+                children: LO("dailyDrop:remindNo")
+              }), (0, bO.jsx)(VO.j, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  tY(!0)
+                  qO(!0)
                 },
-                children: HY("dailyDrop:remindYes")
+                children: LO("dailyDrop:remindYes")
               })]
             })]
           })]
         })
       })
     }
-    var JY = bY(38546),
-      kY = bY(38038);
+    var SO = EO(38262),
+      MO = EO(37715);
 
-    function YQ(YY, QY) {
+    function Oy(OO, yO) {
       const {
-        t: bY
-      } = (0, lY.B)(), HY = function(YY, QY) {
+        t: EO
+      } = (0, kO.B)(), LO = function(OO, yO) {
         const {
-          state: bY,
-          view: lY
-        } = (0, vY.x)(), [HY, yY] = (0, qY.useState)(!1), [pY, ZY] = (0, qY.useState)(!1), [fY, CY] = (0, qY.useState)(null), oY = (0, qY.useRef)(null), FY = (0, qY.useRef)(!1), xY = QY && "ready" === (null === lY || void 0 === lY ? void 0 : lY.kind);
-        (0, qY.useEffect)((() => {
-          YY ? xY && !FY.current && (FY.current = !0, (0, vY.s)("daily_drop.shown", "tile")) : FY.current = !1
-        }), [YY, xY]), (0, qY.useEffect)((() => {
-          YY || (GY(), ZY(!1))
-        }), [YY]);
-        const KY = YY && null === fY && !(0, vY.o)(lY);
-        (0, qY.useEffect)((() => {
-          KY && VY.c.openPage(BY.n.CUSTOMISATION)
-        }), [KY]);
-        const eY = (0, qY.useRef)(!1),
-          DY = (0, qY.useRef)(YY);
+          state: EO,
+          view: kO
+        } = (0, zO.w)(), [LO, HO] = (0, nO.useState)(!1), [QO, hO] = (0, nO.useState)(!1), [VO, tO] = (0, nO.useState)(null), gO = (0, nO.useRef)(null), wO = (0, nO.useRef)(!1), bO = yO && "ready" === (null === kO || void 0 === kO ? void 0 : kO.kind);
+        (0, nO.useEffect)((() => {
+          OO ? bO && !wO.current && (wO.current = !0, (0, zO.o)("daily_drop.shown", "tile")) : wO.current = !1
+        }), [OO, bO]), (0, nO.useEffect)((() => {
+          OO || (KO(), hO(!1))
+        }), [OO]);
+        const DO = OO && null === VO && !(0, zO.m)(kO);
+        (0, nO.useEffect)((() => {
+          DO && BO.c.openPage(dO.m.CUSTOMISATION)
+        }), [DO]);
+        const UO = (0, nO.useRef)(!1),
+          RO = (0, nO.useRef)(OO);
 
-        function GY() {
-          null !== oY.current && (oY.current = null, CY(null))
+        function KO() {
+          null !== gO.current && (gO.current = null, tO(null))
         }
-        return DY.current = YY, {
-          state: bY,
-          view: lY,
-          claiming: HY,
-          claimFailed: pY,
-          reveal: fY,
+        return RO.current = OO, {
+          state: EO,
+          view: kO,
+          claiming: LO,
+          claimFailed: QO,
+          reveal: VO,
           open: async function() {
-            if (!eY.current) {
-              eY.current = !0, yY(!0), ZY(!1);
+            if (!UO.current) {
+              UO.current = !0, HO(!0), hO(!1);
               try {
                 const {
-                  state: YY,
-                  drop: QY
-                } = await (0, vY.e)();
-                if (null === YY || null === QY) return;
-                if (!DY.current) return;
-                (0, vY.s)("daily_drop.open", QY), oY.current = {
-                  state: YY,
-                  drop: QY
-                }, CY(oY.current)
-              } catch (YY) {
-                console.error("Failed to claim the Lucky Skin Block", YY), DY.current && ZY(!0)
+                  state: OO,
+                  drop: yO
+                } = await (0, zO.b)();
+                if (null === OO || null === yO) return;
+                if (!RO.current) return;
+                (0, zO.o)("daily_drop.open", yO), gO.current = {
+                  state: OO,
+                  drop: yO
+                }, tO(gO.current)
+              } catch (OO) {
+                console.error("Failed to claim the Lucky Skin Block", OO), RO.current && hO(!0)
               } finally {
-                eY.current = !1, yY(!1)
+                UO.current = !1, HO(!1)
               }
             }
           },
-          closeReveal: GY
+          closeReveal: KO
         }
-      }(YY, QY);
+      }(OO, yO);
       return {
-        shown: (0, vY.o)(HY.view) || null !== HY.reveal,
-        tile: HY.state && HY.view && (0, xY.jsx)(KY, {
-          state: HY.state,
-          view: HY.view,
-          claiming: HY.claiming,
-          onOpen: HY.open
+        shown: (0, zO.m)(LO.view) || null !== LO.reveal,
+        tile: LO.state && LO.view && (0, bO.jsx)(DO, {
+          state: LO.state,
+          view: LO.view,
+          claiming: LO.claiming,
+          onOpen: LO.open
         }),
-        claimFailed: HY.claimFailed && (0, xY.jsx)("div", {
+        claimFailed: LO.claimFailed && (0, bO.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: bY("dailyDrop:claimFailed")
+          children: EO("dailyDrop:claimFailed")
         }),
-        reveal: HY.reveal && (0, xY.jsx)(SY, {
-          drop: HY.reveal.drop,
-          onClose: HY.closeReveal
+        reveal: LO.reveal && (0, bO.jsx)(eO, {
+          drop: LO.reveal.drop,
+          onClose: LO.closeReveal
         })
       }
     }
 
-    function QQ(YY) {
+    function yy(OO) {
       let {
-        show: QY
-      } = YY;
-      const bY = YQ(QY, QY);
-      return (0, HY.B)(QY && bY.shown, (0, HY.D)(), (YY => {
-        (0, vY.s)("daily_drop.store_only_open", YY)
-      })), QY && bY.shown ? (0, xY.jsx)(kY.b, {
+        show: yO
+      } = OO;
+      const EO = Oy(yO, yO);
+      return (0, LO.F)(yO && EO.shown, (0, LO.I)(), (OO => {
+        (0, zO.o)("daily_drop.store_only_open", OO)
+      })), yO && EO.shown ? (0, bO.jsx)(MO.c, {
         className: "Store",
-        children: (0, xY.jsxs)("div", {
+        children: (0, bO.jsxs)("div", {
           className: "StoreScroller StoreDailyDropOnly",
-          children: [bY.claimFailed, bY.tile && (0, xY.jsxs)("div", {
+          children: [EO.claimFailed, EO.tile && (0, bO.jsxs)("div", {
             className: "StoreDailyDropOnlyTile",
-            children: [bY.tile, (0, xY.jsx)(JY.c, {})]
-          }), bY.reveal]
+            children: [EO.tile, (0, bO.jsx)(SO.d, {})]
+          }), EO.reveal]
         })
       }) : null
     }
   },
-  38177: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => oY,
-      e: () => CY,
-      h: () => KY,
-      i: () => eY
+  37868: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => gO,
+      g: () => tO,
+      k: () => DO,
+      o: () => UO
     });
-    var lY = bY(16),
-      HY = bY(3009),
-      vY = bY(3025),
-      qY = bY(2116),
-      BY = bY(3034),
-      VY = bY(29),
-      yY = bY(1447),
-      pY = bY(4414);
-    const ZY = "dailyDropReminderAsked_";
-    async function fY() {
-      const YY = await yY.userContextManager.getCurrentUserContext();
-      return ZY + YY.whamm
+    var kO = EO(21),
+      LO = EO(2930),
+      zO = EO(2944),
+      nO = EO(1986),
+      dO = EO(2955),
+      BO = EO(32),
+      HO = EO(1286),
+      QO = EO(4280);
+    const hO = "dailyDropReminderAsked_";
+    async function VO() {
+      const OO = await HO.userContextManager.getCurrentUserContext();
+      return hO + OO.whamm
     }
 
-    function CY(YY) {
-      return async function(YY) {
-        if (YY.remindersOn || (0, lY.f)(lY.d.get("gameState"))) return null;
-        const QY = await fY();
-        if (null !== VY.k.getItem(QY)) return null;
-        const [bY, qY] = await Promise.all([(0, vY.d)().catch((YY => (console.error("Couldn't tell whether this device can take push notifications:", YY), null))), FY()]);
-        if (null === bY && !qY) return null;
-        if (null !== bY && ((0, HY.d)() || (0, vY.h)())) return null;
+    function tO(OO) {
+      return async function(OO) {
+        if (OO.remindersOn || (0, kO.h)(kO.e.get("gameState"))) return null;
+        const yO = await VO();
+        if (null !== BO.i.getItem(yO)) return null;
+        const [EO, nO] = await Promise.all([(0, zO.f)().catch((OO => (console.error("Couldn't tell whether this device can take push notifications:", OO), null))), wO()]);
+        if (null === EO && !nO) return null;
+        if (null !== EO && ((0, LO.e)() || (0, zO.j)())) return null;
         return {
-          askedKey: QY,
-          requester: bY
+          askedKey: yO,
+          requester: EO
         }
-      }(YY).catch((YY => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", YY), null)))
+      }(OO).catch((OO => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", OO), null)))
     }
 
-    function oY(YY, QY) {
-      VY.k.setItem(YY.askedKey, !0), (0, vY.j)(), (0, pY.s)("daily_drop.remind", QY ? "yes" : "no"), QY && xY(YY.requester)
+    function gO(OO, yO) {
+      BO.i.setItem(OO.askedKey, !0), (0, zO.m)(), (0, QO.o)("daily_drop.remind", yO ? "yes" : "no"), yO && bO(OO.requester)
     }
 
-    function FY() {
-      return (0, BY.b)().then((YY => YY.app + YY.browser + YY.msnPlay > 0), (YY => (console.error("Couldn't tell where push notifications reach this account:", YY), !0)))
+    function wO() {
+      return (0, dO.c)().then((OO => OO.app + OO.browser + OO.msnPlay > 0), (OO => (console.error("Couldn't tell where push notifications reach this account:", OO), !0)))
     }
-    async function xY(YY) {
-      const QY = (0, pY.w)({
+    async function bO(OO) {
+      const yO = (0, QO.s)({
           remindersOn: !0
         }),
-        bY = null === YY ? Promise.resolve() : YY(),
-        [lY, HY] = await Promise.allSettled([QY, bY]);
-      "rejected" === lY.status && console.error("Failed to turn on Lucky Skin Block reminders:", lY.reason), "rejected" === HY.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", HY.reason), "rejected" !== lY.status && "rejected" !== HY.status || qY.j.showMessage({
+        EO = null === OO ? Promise.resolve() : OO(),
+        [kO, LO] = await Promise.allSettled([yO, EO]);
+      "rejected" === kO.status && console.error("Failed to turn on Lucky Skin Block reminders:", kO.reason), "rejected" === LO.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", LO.reason), "rejected" !== kO.status && "rejected" !== LO.status || nO.k.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
 
-    function KY() {
-      fY().then((YY => {
-        VY.k.setItem(YY, !0)
-      }), (YY => {
-        console.error("Failed to keep the Lucky Skin Block reminders choice:", YY)
+    function DO() {
+      VO().then((OO => {
+        BO.i.setItem(OO, !0)
+      }), (OO => {
+        console.error("Failed to keep the Lucky Skin Block reminders choice:", OO)
       }))
     }
-    async function eY(YY) {
-      let QY = null;
+    async function UO(OO) {
+      let yO = null;
       try {
-        const bY = await fY();
-        null === YY || YY.remindersOn || null !== VY.k.getItem(bY) || (QY = bY)
-      } catch (lY) {
-        console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", lY)
+        const EO = await VO();
+        null === OO || OO.remindersOn || null !== BO.i.getItem(EO) || (yO = EO)
+      } catch (kO) {
+        console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", kO)
       }
-      if (null === QY) return void await (0, HY.m)("dailyDrop");
-      const bY = QY;
-      await (0, HY.m)("dailyDrop", {
+      if (null === yO) return void await (0, LO.o)("dailyDrop");
+      const EO = yO;
+      await (0, LO.o)("dailyDrop", {
         copy: {
           title: "mobilePushNotifications:optInTitle",
           subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
         },
         onAllow: () => {
-          VY.k.setItem(bY, !0), xY(null)
+          BO.i.setItem(EO, !0), bO(null)
         }
       })
     }
   },
-  38337: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => KY,
-      h: () => CY
+  38048: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => DO,
+      d: () => tO
     });
-    var lY = bY(64),
-      HY = bY(105),
-      vY = bY(5767),
-      qY = bY(1517),
-      BY = bY(1813),
-      VY = bY(1587),
-      yY = bY(1900),
-      pY = bY(38334),
-      ZY = bY(1418);
-    const fY = 1024;
+    var kO = EO(58),
+      LO = EO(92),
+      zO = EO(5651),
+      nO = EO(1358),
+      dO = EO(1674),
+      BO = EO(1431),
+      HO = EO(1768),
+      QO = EO(38039),
+      hO = EO(1265);
+    const VO = 1024;
 
-    function CY() {
-      return !(0, HY.isMobileApp)()
+    function tO() {
+      return !(0, LO.isMobileApp)()
     }
-    const oY = {
+    const gO = {
       png: "image/png",
       jpg: "image/jpeg",
       jpeg: "image/jpeg",
@@ -852,120 +852,120 @@ export const modules = {
       webm: "video/webm"
     };
 
-    function FY(YY) {
-      var QY;
-      const bY = null === (QY = /\.([a-z0-9]+)$/i.exec(YY.name)) || void 0 === QY ? void 0 : QY[1].toLowerCase(),
-        lY = "" === YY.type && void 0 !== bY ? oY[bY] : void 0;
-      return void 0 === lY ? YY : new File([YY], YY.name, {
-        type: lY,
-        lastModified: YY.lastModified
+    function wO(OO) {
+      var yO;
+      const EO = null === (yO = /\.([a-z0-9]+)$/i.exec(OO.name)) || void 0 === yO ? void 0 : yO[1].toLowerCase(),
+        kO = "" === OO.type && void 0 !== EO ? gO[EO] : void 0;
+      return void 0 === kO ? OO : new File([OO], OO.name, {
+        type: kO,
+        lastModified: OO.lastModified
       })
     }
 
-    function xY(YY, QY) {
-      return YY.contentTypes.some((YY => YY === QY))
+    function bO(OO, yO) {
+      return OO.contentTypes.some((OO => OO === yO))
     }
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        files: QY,
-        onChange: bY,
-        limits: HY,
-        disabled: CY
-      } = YY;
+        files: yO,
+        onChange: EO,
+        limits: LO,
+        disabled: tO
+      } = OO;
       const {
-        t: oY
-      } = (0, qY.B)(), KY = (0, lY.useRef)(null), [eY, DY] = (0, lY.useState)(null), GY = (0, pY.p)(HY);
-      return (0, ZY.jsxs)("div", {
+        t: gO
+      } = (0, nO.B)(), DO = (0, kO.useRef)(null), [UO, RO] = (0, kO.useState)(null), KO = (0, QO.p)(LO);
+      return (0, hO.jsxs)("div", {
         className: "PlayerFeedbackAttachments",
-        children: [(0, ZY.jsxs)("div", {
+        children: [(0, hO.jsxs)("div", {
           className: "PlayerFeedbackAttachRow",
-          children: [(0, ZY.jsxs)("div", {
+          children: [(0, hO.jsxs)("div", {
             className: "PlayerFeedbackHint",
-            children: [(0, pY.x)(HY) && oY("feedback:attachHintClips", GY), !(0, pY.x)(HY) && oY("feedback:attachHintImages", GY)]
-          }), (0, ZY.jsx)("input", {
-            ref: KY,
+            children: [(0, QO.F)(LO) && gO("feedback:attachHintClips", KO), !(0, QO.F)(LO) && gO("feedback:attachHintImages", KO)]
+          }), (0, hO.jsx)("input", {
+            ref: DO,
             type: "file",
-            accept: HY.contentTypes.join(","),
+            accept: LO.contentTypes.join(","),
             multiple: !0,
             hidden: !0,
-            onChange: YY => {
-              var lY;
-              const vY = Array.from(null !== (lY = YY.target.files) && void 0 !== lY ? lY : []);
-              YY.target.value = "";
-              const qY = function(YY, QY, bY) {
-                const lY = [...YY];
-                let HY = null;
-                for (const vY of QY.map(FY)) {
-                  let YY = null;
-                  xY(bY, vY.type) ? 0 === vY.size ? YY = "invalid" : vY.size > bY.maxFileBytes ? YY = "attachmentTooLarge" : lY.length >= bY.maxFiles && (YY = "tooManyAttachments") : YY = "attachmentTypeNotAllowed", null === YY ? lY.push(vY) : HY ??= YY
+            onChange: OO => {
+              var kO;
+              const zO = Array.from(null !== (kO = OO.target.files) && void 0 !== kO ? kO : []);
+              OO.target.value = "";
+              const nO = function(OO, yO, EO) {
+                const kO = [...OO];
+                let LO = null;
+                for (const zO of yO.map(wO)) {
+                  let OO = null;
+                  bO(EO, zO.type) ? 0 === zO.size ? OO = "invalid" : zO.size > EO.maxFileBytes ? OO = "attachmentTooLarge" : kO.length >= EO.maxFiles && (OO = "tooManyAttachments") : OO = "attachmentTypeNotAllowed", null === OO ? kO.push(zO) : LO ??= OO
                 }
                 return {
-                  files: lY,
-                  refusal: HY
+                  files: kO,
+                  refusal: LO
                 }
-              }(QY, vY, HY);
-              DY(qY.refusal), bY(qY.files)
+              }(yO, zO, LO);
+              RO(nO.refusal), EO(nO.files)
             }
-          }), (0, ZY.jsx)(yY.e, {
+          }), (0, hO.jsx)(HO.d, {
             className: "PlayerFeedbackAttachButton",
-            disabled: CY || QY.length >= HY.maxFiles,
+            disabled: tO || yO.length >= LO.maxFiles,
             padMouseOnly: !0,
             onClick: () => {
-              (0, vY.e)(KY.current)
+              (0, zO.f)(DO.current)
             },
-            children: oY("feedback:attach")
+            children: gO("feedback:attach")
           })]
-        }), QY.length > 0 && (0, ZY.jsx)("ul", {
+        }), yO.length > 0 && (0, hO.jsx)("ul", {
           className: "PlayerFeedbackFiles",
           "data-replay-redact": !0,
-          children: QY.map(((YY, lY) => {
-            return (0, ZY.jsxs)(VY.c, {
+          children: yO.map(((OO, kO) => {
+            return (0, hO.jsxs)(BO.b, {
               level: 2,
               surface: "card",
               as: "li",
               className: "PlayerFeedbackFile",
-              children: [(0, ZY.jsx)("span", {
+              children: [(0, hO.jsx)("span", {
                 className: "PlayerFeedbackFileName",
-                children: YY.name
-              }), (0, ZY.jsx)("span", {
+                children: OO.name
+              }), (0, hO.jsx)("span", {
                 className: "PlayerFeedbackFileSize",
-                children: (HY = YY.size, HY >= pY.c ? `${(HY/pY.c).toFixed(1)} MB` : `${Math.max(1,Math.round(HY/fY))} KB`)
-              }), (0, ZY.jsx)("button", {
+                children: (LO = OO.size, LO >= QO.c ? `${(LO/QO.c).toFixed(1)} MB` : `${Math.max(1,Math.round(LO/VO))} KB`)
+              }), (0, hO.jsx)("button", {
                 type: "button",
                 className: "PlayerFeedbackFileRemove",
-                "aria-label": oY("feedback:removeFile", {
-                  name: YY.name
+                "aria-label": gO("feedback:removeFile", {
+                  name: OO.name
                 }),
                 onClick: () => {
-                  DY(null), bY(QY.filter(((YY, QY) => QY !== lY)))
+                  RO(null), EO(yO.filter(((OO, yO) => yO !== kO)))
                 },
-                children: (0, ZY.jsx)(BY.e, {
+                children: (0, hO.jsx)(dO.c, {
                   name: "xmark"
                 })
               })]
-            }, `${lY}:${YY.name}`);
-            var HY
+            }, `${kO}:${OO.name}`);
+            var LO
           }))
-        }), null !== eY && (0, ZY.jsx)("div", {
+        }), null !== UO && (0, hO.jsx)("div", {
           className: "PlayerFeedbackFileRefusal",
           role: "alert",
-          children: oY((0, pY.r)(eY, HY), GY)
+          children: gO((0, QO.s)(UO, LO), KO)
         })]
       })
     }
   },
-  38325: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => oY,
-      g: () => FY,
-      k: () => ZY,
-      m: () => CY,
-      n: () => fY
+  38037: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => gO,
+      d: () => wO,
+      f: () => hO,
+      j: () => tO,
+      l: () => VO
     });
-    var lY = bY(1447);
-    const HY = "guest",
-      vY = {
+    var kO = EO(1286);
+    const LO = "guest",
+      zO = {
         kind: "bug",
         categories: {
           bug: null,
@@ -978,76 +978,76 @@ export const modules = {
         text: "",
         game: ""
       };
-    let qY = vY,
-      BY = null,
-      VY = 0;
+    let nO = zO,
+      dO = null,
+      BO = 0;
 
-    function yY() {
-      var YY;
-      const QY = lY.userContextManager.peekCurrentUserContextOwner();
-      return null === QY ? null : null !== (YY = QY.signedInAccountId()) && void 0 !== YY ? YY : HY
+    function HO() {
+      var OO;
+      const yO = kO.userContextManager.peekCurrentUserContextOwner();
+      return null === yO ? null : null !== (OO = yO.signedInAccountId()) && void 0 !== OO ? OO : LO
     }
 
-    function pY(YY, QY) {
-      return YY.kind === QY.kind && YY.categories.bug === QY.categories.bug && YY.categories.feedback === QY.categories.feedback && YY.severities.bug === QY.severities.bug && YY.severities.feedback === QY.severities.feedback && YY.text === QY.text && YY.game === QY.game
+    function QO(OO, yO) {
+      return OO.kind === yO.kind && OO.categories.bug === yO.categories.bug && OO.categories.feedback === yO.categories.feedback && OO.severities.bug === yO.severities.bug && OO.severities.feedback === yO.severities.feedback && OO.text === yO.text && OO.game === yO.game
     }
 
-    function ZY() {
-      const YY = yY();
-      return null !== YY && null !== BY && YY !== BY && xY(), {
-        opened: qY,
-        owner: null !== YY && void 0 !== YY ? YY : BY,
-        confirmedSends: VY
+    function hO() {
+      const OO = HO();
+      return null !== OO && null !== dO && OO !== dO && bO(), {
+        opened: nO,
+        owner: null !== OO && void 0 !== OO ? OO : dO,
+        confirmedSends: BO
       }
     }
 
-    function fY(YY, QY) {
-      qY = function(YY) {
+    function VO(OO, yO) {
+      nO = function(OO) {
         let {
-          categories: QY,
-          text: bY,
-          game: lY
-        } = YY;
-        return null === QY.bug && null === QY.feedback && "" === bY && "" === lY
-      }(YY) ? vY : YY, BY = null !== QY && void 0 !== QY ? QY : yY()
+          categories: yO,
+          text: EO,
+          game: kO
+        } = OO;
+        return null === yO.bug && null === yO.feedback && "" === EO && "" === kO
+      }(OO) ? zO : OO, dO = null !== yO && void 0 !== yO ? yO : HO()
     }
 
-    function CY(YY, QY) {
-      QY.confirmedSends !== VY && pY(YY, QY.opened) || fY(YY, QY.owner)
+    function tO(OO, yO) {
+      yO.confirmedSends !== BO && QO(OO, yO.opened) || VO(OO, yO.owner)
     }
 
-    function oY(YY) {
-      VY++, pY(qY, YY) && xY()
+    function gO(OO) {
+      BO++, QO(nO, OO) && bO()
     }
 
-    function FY(YY) {
-      const QY = yY();
-      return pY(qY, YY) && (null === QY || null === BY || QY === BY)
+    function wO(OO) {
+      const yO = HO();
+      return QO(nO, OO) && (null === yO || null === dO || yO === dO)
     }
 
-    function xY() {
-      qY = vY, BY = null
+    function bO() {
+      nO = zO, dO = null
     }
   },
-  38334: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => pY,
-      e: () => HY,
-      h: () => VY,
-      k: () => vY,
-      m: () => lY,
-      p: () => fY,
-      r: () => oY,
-      s: () => yY,
-      u: () => BY,
-      w: () => qY,
-      x: () => ZY
+  38039: (OO, yO, EO) => {
+    EO.d(yO, {
+      C: () => nO,
+      F: () => hO,
+      c: () => QO,
+      d: () => LO,
+      h: () => BO,
+      l: () => zO,
+      o: () => kO,
+      p: () => VO,
+      s: () => gO,
+      w: () => HO,
+      y: () => dO
     });
-    const lY = {
+    const kO = {
         bug: "feedback:kindBug",
         feedback: "feedback:kindFeedback"
       },
-      HY = {
+      LO = {
         performance: "feedback:bugPerformance",
         connection: "feedback:bugConnection",
         gameplay: "feedback:bugGameplay",
@@ -1061,18 +1061,18 @@ export const modules = {
         social: "feedback:bugSocial",
         other: "feedback:other"
       },
-      vY = {
+      zO = {
         idea: "feedback:feedbackIdea",
         balance: "feedback:feedbackBalance",
         like: "feedback:feedbackLike",
         dislike: "feedback:feedbackDislike",
         other: "feedback:other"
       },
-      qY = {
+      nO = {
         bug: "feedback:howBad",
         feedback: "feedback:howImportant"
       },
-      BY = {
+      dO = {
         bug: {
           minor: "feedback:severityMinor",
           moderate: "feedback:severityModerate",
@@ -1084,28 +1084,28 @@ export const modules = {
           urgent: "feedback:importanceHigh"
         }
       },
-      VY = {
+      BO = {
         bug: "feedback:describeBug",
         feedback: "feedback:describeFeedback"
       },
-      yY = {
+      HO = {
         bug: "feedback:sent",
         feedback: "feedback:sentFeedback"
       },
-      pY = 1048576;
+      QO = 1048576;
 
-    function ZY(YY) {
-      return YY.contentTypes.some((YY => YY.startsWith("video/")))
+    function hO(OO) {
+      return OO.contentTypes.some((OO => OO.startsWith("video/")))
     }
 
-    function fY(YY) {
+    function VO(OO) {
       return {
-        min: String(YY.minTextLength),
-        max: String(YY.maxFiles),
-        size: String(Math.floor(YY.maxFileBytes / pY))
+        min: String(OO.minTextLength),
+        max: String(OO.maxFiles),
+        size: String(Math.floor(OO.maxFileBytes / QO))
       }
     }
-    const CY = {
+    const tO = {
       textTooShort: "feedback:tooShort",
       textTooLong: "feedback:invalid",
       badCategory: "feedback:invalid",
@@ -1116,450 +1116,450 @@ export const modules = {
       invalid: "feedback:invalid"
     };
 
-    function oY(YY, QY) {
-      return "attachmentTypeNotAllowed" !== YY || ZY(QY) ? CY[YY] : "feedback:fileTypeImages"
+    function gO(OO, yO) {
+      return "attachmentTypeNotAllowed" !== OO || hO(yO) ? tO[OO] : "feedback:fileTypeImages"
     }
   },
-  38346: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY
+  38056: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => dO
     });
-    var lY = bY(438),
-      HY = bY(1393),
-      vY = bY(105),
-      qY = bY(2116);
+    var kO = EO(399),
+      LO = EO(1235),
+      zO = EO(92),
+      nO = EO(1986);
 
-    function BY(YY) {
-      "inGame" === YY ? (HY.c.openPage(lY.n.LOBBY_LEADERBOARD), qY.j.showMessage({
+    function dO(OO) {
+      "inGame" === OO ? (LO.c.openPage(kO.m.LOBBY_LEADERBOARD), nO.k.showMessage({
         translationKey: "feedback:reportPlayerInGame"
-      })) : vY.featureFlags.useSocialFeatures ? (HY.c.openPage(lY.n.SOCIAL), qY.j.showMessage({
+      })) : zO.featureFlags.useSocialFeatures ? (LO.c.openPage(kO.m.SOCIAL), nO.k.showMessage({
         translationKey: "feedback:reportPlayerOutOfGame"
-      })) : qY.j.showMessage({
+      })) : nO.k.showMessage({
         translationKey: "general:reportFromGame"
       })
     }
   },
-  38008: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => vY
+  37688: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO
     });
-    var lY = bY(64),
-      HY = bY(38012);
+    var kO = EO(58),
+      LO = EO(37696);
 
-    function vY() {
-      const [YY, QY] = (0, lY.useState)(HY.n);
-      return (0, lY.useEffect)((() => {
-        const YY = () => {
-          QY((0, HY.n)())
+    function zO() {
+      const [OO, yO] = (0, kO.useState)(LO.u);
+      return (0, kO.useEffect)((() => {
+        const OO = () => {
+          yO((0, LO.u)())
         };
-        return YY(), (0, HY.c)(YY)
-      }), []), YY
+        return OO(), (0, LO.d)(OO)
+      }), []), OO
     }
   },
-  38551: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => ZY
+  38264: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => hO
     });
-    var lY = bY(64),
-      HY = bY(1517),
-      vY = bY(4830),
-      qY = bY(1587),
-      BY = bY(4460),
-      VY = bY(38555),
-      yY = bY(38565),
-      pY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1358),
+      zO = EO(4720),
+      nO = EO(1431),
+      dO = EO(4331),
+      BO = EO(38266),
+      HO = EO(38271),
+      QO = EO(1265);
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        view: QY,
-        highlight: bY,
-        scrollSignal: ZY,
-        onScrolledIntoView: fY
-      } = YY;
+        view: yO,
+        highlight: EO,
+        scrollSignal: hO,
+        onScrolledIntoView: VO
+      } = OO;
       const {
-        t: CY
-      } = (0, HY.B)(), {
-        purchaseUnderWay: oY,
-        notice: FY,
-        needsLogin: xY,
-        buyPack: KY
-      } = (0, yY.i)("banner");
-      (0, BY.R)(QY.arm, "banner");
-      const eY = (0, lY.useRef)(null);
-      return (0, lY.useEffect)((() => {
-        var YY;
-        ZY > 0 && (null === (YY = eY.current) || void 0 === YY || YY.scrollIntoView({
+        t: tO
+      } = (0, LO.B)(), {
+        purchaseUnderWay: gO,
+        notice: wO,
+        needsLogin: bO,
+        buyPack: DO
+      } = (0, HO.h)("banner");
+      (0, dO.Q)(yO.arm, "banner");
+      const UO = (0, kO.useRef)(null);
+      return (0, kO.useEffect)((() => {
+        var OO;
+        hO > 0 && (null === (OO = UO.current) || void 0 === OO || OO.scrollIntoView({
           block: "nearest"
-        }), fY())
-      }), [ZY]), (0, pY.jsxs)(qY.c, {
+        }), VO())
+      }), [hO]), (0, QO.jsxs)(nO.b, {
         level: 3,
         size: "medium",
-        ref: eY,
+        ref: UO,
         className: "NewPlayerDealBanner",
-        children: [(0, pY.jsxs)("div", {
+        children: [(0, QO.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, pY.jsx)("div", {
+          children: [(0, QO.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: CY("newPlayerDeal:title")
-          }), (0, pY.jsx)(VY.c, {
-            endsAt: QY.endsAt
+            children: tO("newPlayerDeal:title")
+          }), (0, QO.jsx)(BO.b, {
+            endsAt: yO.endsAt
           })]
-        }), (0, pY.jsx)(VY.f, {
-          view: QY,
-          needsLogin: xY,
-          busy: oY,
-          highlight: bY,
-          onBuy: YY => {
-            KY(QY, YY)
+        }), (0, QO.jsx)(BO.e, {
+          view: yO,
+          needsLogin: bO,
+          busy: gO,
+          highlight: EO,
+          onBuy: OO => {
+            DO(yO, OO)
           }
-        }), (0, pY.jsx)(vY.f, {
-          notice: FY,
+        }), (0, QO.jsx)(zO.f, {
+          notice: wO,
           className: "SmallTextBold NewPlayerDealNotice",
           boxed: !0
         })]
       })
     }
   },
-  38555: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => FY,
-      f: () => KY
+  38266: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => wO,
+      e: () => DO
     });
-    bY(38557);
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1517),
-      BY = bY(1587),
-      VY = bY(1900),
-      yY = bY(4476),
-      pY = bY(1813),
-      ZY = bY(4120),
-      fY = bY(4815),
-      CY = bY(3067),
-      oY = bY(1418);
+    EO(38268);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1358),
+      dO = EO(1431),
+      BO = EO(1768),
+      HO = EO(4358),
+      QO = EO(1674),
+      hO = EO(4038),
+      VO = EO(4696),
+      tO = EO(2998),
+      gO = EO(1265);
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        endsAt: QY,
-        className: bY,
-        children: lY
-      } = YY;
-      return (0, oY.jsxs)(BY.c, {
+        endsAt: yO,
+        className: EO,
+        children: kO
+      } = OO;
+      return (0, gO.jsxs)(dO.b, {
         level: 2,
         as: "span",
-        className: vY()("NewPlayerDealClock", bY),
-        children: [(0, oY.jsx)(pY.e, {
+        className: zO()("NewPlayerDealClock", EO),
+        children: [(0, gO.jsx)(QO.c, {
           name: "hourglass"
-        }), (0, oY.jsx)(yY.g, {
-          toTime: QY
-        }), lY]
+        }), (0, gO.jsx)(HO.i, {
+          toTime: yO
+        }), kO]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        offered: QY,
-        needsLogin: bY,
-        busy: lY,
-        highlight: HY,
-        lit: yY,
-        onBuy: pY
-      } = YY;
+        offered: yO,
+        needsLogin: EO,
+        busy: kO,
+        highlight: LO,
+        lit: HO,
+        onBuy: QO
+      } = OO;
       const {
-        t: FY
-      } = (0, qY.B)(), {
-        pack: xY
-      } = QY, KY = (0, fY.g)(QY.package), eY = FY("newPlayerDeal:split", {
-        usual: xY.usualGems.toLocaleString(),
-        bonus: (xY.gems - xY.usualGems).toLocaleString()
+        t: wO
+      } = (0, nO.B)(), {
+        pack: bO
+      } = yO, DO = (0, VO.e)(yO.package), UO = wO("newPlayerDeal:split", {
+        usual: bO.usualGems.toLocaleString(),
+        bonus: (bO.gems - bO.usualGems).toLocaleString()
       });
-      return (0, oY.jsxs)(BY.c, {
+      return (0, gO.jsxs)(dO.b, {
         level: 2,
-        className: vY()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: HY
+        className: zO()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: LO
         }),
-        children: [(0, oY.jsxs)("div", {
+        children: [(0, gO.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [yY && (0, oY.jsxs)("span", {
+          children: [HO && (0, gO.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, oY.jsx)("span", {
+            children: [(0, gO.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, oY.jsx)("i", {
+            }), (0, gO.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, oY.jsx)("i", {
+            }), (0, gO.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, oY.jsx)("i", {
+            }), (0, gO.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, oY.jsx)("img", {
-            src: CY.b[QY.tier],
+          }), (0, gO.jsx)("img", {
+            src: tO.d[yO.tier],
             alt: "",
             draggable: !1
-          }), (0, oY.jsx)(BY.c, {
+          }), (0, gO.jsx)(dO.b, {
             level: 3,
             as: "span",
             className: "NewPlayerDealTag",
-            children: FY("newPlayerDeal:tag")
+            children: wO("newPlayerDeal:tag")
           })]
-        }), (0, oY.jsxs)("div", {
+        }), (0, gO.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, oY.jsx)(ZY.c, {
+          children: [(0, gO.jsx)(hO.b, {
             className: "NewPlayerDealPackAmount",
-            amount: xY.gems
-          }), yY && (0, oY.jsx)(BY.c, {
+            amount: bO.gems
+          }), HO && (0, gO.jsx)(dO.b, {
             level: 2,
             as: "span",
             className: "NewPlayerDealSplit",
-            children: eY
-          }), !yY && (0, oY.jsx)("span", {
+            children: UO
+          }), !HO && (0, gO.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: eY
+            children: UO
           })]
-        }), (0, oY.jsx)(VY.n, {
+        }), (0, gO.jsx)(BO.j, {
           className: "NewPlayerDealBuy",
-          loading: lY,
-          onClick: pY,
-          ariaLabel: FY("newPlayerDeal:buyLabel", {
-            amount: xY.gems.toLocaleString(),
-            price: KY
+          loading: kO,
+          onClick: QO,
+          ariaLabel: wO("newPlayerDeal:buyLabel", {
+            amount: bO.gems.toLocaleString(),
+            price: DO
           }),
-          children: FY(bY ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: KY
+          children: wO(EO ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: DO
           })
         })]
       })
     }
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        view: QY,
-        needsLogin: bY,
-        busy: HY,
-        highlight: VY,
-        lit: yY = !1,
-        limitBelow: pY = !0,
-        onBuy: ZY
-      } = YY;
+        view: yO,
+        needsLogin: EO,
+        busy: LO,
+        highlight: BO,
+        lit: HO = !1,
+        limitBelow: QO = !0,
+        onBuy: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, qY.B)();
-      return (0, oY.jsxs)("div", {
-        className: vY()("NewPlayerDealPacks", QY.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [QY.packs.map(((YY, QY) => (0, oY.jsxs)(lY.Fragment, {
-          children: [QY > 0 && (0, oY.jsx)("div", {
+        t: VO
+      } = (0, nO.B)();
+      return (0, gO.jsxs)("div", {
+        className: zO()("NewPlayerDealPacks", yO.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [yO.packs.map(((OO, yO) => (0, gO.jsxs)(kO.Fragment, {
+          children: [yO > 0 && (0, gO.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, oY.jsx)("i", {})
-          }), (0, oY.jsx)(xY, {
-            offered: YY,
-            needsLogin: bY,
-            busy: HY,
-            highlight: VY === YY.pack.packageId,
-            lit: yY,
+            children: (0, gO.jsx)("i", {})
+          }), (0, gO.jsx)(bO, {
+            offered: OO,
+            needsLogin: EO,
+            busy: LO,
+            highlight: BO === OO.pack.packageId,
+            lit: HO,
             onBuy: () => {
-              ZY(YY)
+              hO(OO)
             }
           })]
-        }, YY.pack.packageId))), pY && (0, oY.jsx)("div", {
+        }, OO.pack.packageId))), QO && (0, gO.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, oY.jsx)(BY.c, {
+          children: (0, gO.jsx)(dO.b, {
             level: 2,
             as: "span",
             className: "NewPlayerDealLimit",
-            children: fY("newPlayerDeal:limit")
+            children: VO("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  38569: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => fY
+  38273: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => VO
     });
-    bY(38557);
-    var lY = bY(1517),
-      HY = bY(1776),
-      vY = bY(4492),
-      qY = bY(1900),
-      BY = bY(4120),
-      VY = bY(4462),
-      yY = bY(1418);
+    EO(38268);
+    var kO = EO(1358),
+      LO = EO(1631),
+      zO = EO(4374),
+      nO = EO(1768),
+      dO = EO(4038),
+      BO = EO(4335),
+      HO = EO(1265);
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        wallet: QY,
-        close: bY
-      } = YY;
+        wallet: yO,
+        close: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, lY.B)();
-      return (0, yY.jsxs)("div", {
+        t: LO
+      } = (0, kO.B)();
+      return (0, HO.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, yY.jsxs)("div", {
+        children: [(0, HO.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, yY.jsx)("span", {
-            children: HY("newPlayerDeal:giftable")
-          }), (0, yY.jsx)(BY.c, {
-            amount: (0, vY.getGiftableBalance)(QY)
-          }), (0, yY.jsx)("span", {
-            children: HY("newPlayerDeal:ungiftable")
-          }), (0, yY.jsx)(BY.c, {
-            amount: QY.ungiftable
+          children: [(0, HO.jsx)("span", {
+            children: LO("newPlayerDeal:giftable")
+          }), (0, HO.jsx)(dO.b, {
+            amount: (0, zO.getGiftableBalance)(yO)
+          }), (0, HO.jsx)("span", {
+            children: LO("newPlayerDeal:ungiftable")
+          }), (0, HO.jsx)(dO.b, {
+            amount: yO.ungiftable
           })]
-        }), (0, yY.jsx)("div", {
+        }), (0, HO.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: HY("newPlayerDeal:ungiftableWhy")
-        }), (0, yY.jsx)(qY.n, {
+          children: LO("newPlayerDeal:ungiftableWhy")
+        }), (0, HO.jsx)(nO.j, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: bY,
-          children: HY("general:ok")
+          onClick: EO,
+          children: LO("general:ok")
         })]
       })
     }
 
-    function ZY(YY) {
-      HY.NotificationProvider.showCustomPopup({
-        body: QY => (0, yY.jsx)(pY, {
-          wallet: YY,
-          close: QY
+    function hO(OO) {
+      LO.NotificationProvider.showCustomPopup({
+        body: yO => (0, HO.jsx)(QO, {
+          wallet: OO,
+          close: yO
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    async function fY(YY) {
-      var QY;
-      if ("gift" === (null === (QY = (0, VY.n)()) || void 0 === QY ? void 0 : QY.show)) return void ZY(VY.e);
-      const bY = await (0, vY.getPremiumCurrencyWallet)();
-      null !== bY && bY.ungiftable > 0 && YY() && ZY(bY)
+    async function VO(OO) {
+      var yO;
+      if ("gift" === (null === (yO = (0, BO.m)()) || void 0 === yO ? void 0 : yO.show)) return void hO(BO.e);
+      const EO = await (0, zO.getPremiumCurrencyWallet)();
+      null !== EO && EO.ungiftable > 0 && OO() && hO(EO)
     }
   },
-  38565: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => mY,
-      i: () => rY
+  38271: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => fO,
+      h: () => ZO
     });
-    bY(38557);
-    var lY = bY(4550),
-      HY = bY(1932),
-      vY = bY(4539),
-      qY = bY(4584),
-      BY = bY(4639),
-      VY = bY(4570),
-      yY = bY(1517),
-      pY = bY(1776),
-      ZY = bY(1440),
-      fY = bY(1900),
-      CY = bY(1813),
-      oY = bY(4120),
-      FY = bY(4492),
-      xY = bY(4608),
-      KY = bY(4460),
-      eY = bY(4462),
-      DY = bY(4466),
-      GY = bY(1418);
-    const AY = new BY.d(VY.getBillingClient, VY.addPurchaseRecordListener);
+    EO(38268);
+    var kO = EO(4449),
+      LO = EO(1787),
+      zO = EO(4432),
+      nO = EO(4486),
+      dO = EO(4533),
+      BO = EO(4466),
+      HO = EO(1358),
+      QO = EO(1631),
+      hO = EO(1284),
+      VO = EO(1768),
+      tO = EO(1674),
+      gO = EO(4038),
+      wO = EO(4374),
+      bO = EO(4506),
+      DO = EO(4331),
+      UO = EO(4335),
+      RO = EO(4342),
+      KO = EO(1265);
+    const cO = new dO.d(BO.getBillingClient, BO.addPurchaseRecordListener);
 
-    function LY(YY, QY) {
-      return (null === YY || !(0, KY.p)(YY)) && ((0, HY.reportAnalyticsClick)({
+    function FO(OO, yO) {
+      return (null === OO || !(0, DO.r)(OO)) && ((0, LO.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${QY.pack.packageId}`
-      }), null !== YY && (0, KY.r)(YY), (0, xY.r)() || mY(QY.pack.gems), !0)
+        value: `self:${yO.pack.packageId}`
+      }), null !== OO && (0, DO.t)(OO), (0, bO.v)() || fO(yO.pack.gems), !0)
     }
 
-    function mY(YY) {
-      pY.NotificationProvider.showCustomPopup({
-        body: QY => (0, GY.jsx)(PY, {
-          gems: YY,
-          close: QY
+    function fO(OO) {
+      QO.NotificationProvider.showCustomPopup({
+        body: yO => (0, KO.jsx)(GO, {
+          gems: OO,
+          close: yO
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function PY(YY) {
+    function GO(OO) {
       let {
-        gems: QY,
-        close: bY
-      } = YY;
+        gems: yO,
+        close: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, yY.B)();
-      return (0, GY.jsxs)("div", {
+        t: kO
+      } = (0, HO.B)();
+      return (0, KO.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, GY.jsxs)("div", {
+        children: [(0, KO.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, GY.jsx)(CY.e, {
+          children: [(0, KO.jsx)(tO.c, {
             name: "circle-check"
-          }), (0, GY.jsx)(oY.c, {
-            amount: QY
-          }), (0, GY.jsx)("span", {
-            children: lY("newPlayerDeal:added")
+          }), (0, KO.jsx)(gO.b, {
+            amount: yO
+          }), (0, KO.jsx)("span", {
+            children: kO("newPlayerDeal:added")
           })]
-        }), (0, GY.jsx)(fY.n, {
+        }), (0, KO.jsx)(VO.j, {
           className: "NewPlayerDealAddedOk",
-          onClick: bY,
-          children: lY("general:ok")
+          onClick: EO,
+          children: kO("general:ok")
         })]
       })
     }
 
-    function rY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function ZO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: bY
-      } = (0, ZY.c)(), HY = (YY, bY) => {
-        QY(), (0, vY.c)(YY, bY, {
+        userContext: EO
+      } = (0, hO.d)(), LO = (OO, EO) => {
+        yO(), (0, zO.e)(OO, EO, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: BY,
-        notice: yY,
-        buy: pY
-      } = (0, qY.d)(HY), fY = (0, VY.usePageBillingEligible)(bY), CY = (0, eY.n)(), oY = null === CY ? !fY : CY.guest && !bY.isLoggedIn();
+        purchaseUnderWay: dO,
+        notice: HO,
+        buy: QO
+      } = (0, nO.c)(LO), VO = (0, BO.usePageBillingEligible)(EO), tO = (0, UO.m)(), gO = null === tO ? !VO : tO.guest && !EO.isLoggedIn();
       return {
-        purchaseUnderWay: BY,
-        notice: yY,
-        needsLogin: oY,
-        buyPack: function(QY, vY) {
-          (0, KY.B)("new_player_deal.buy", (0, DY.e)(QY.arm, YY, vY.pack.packageId)), null === CY ? pY(function(YY) {
+        purchaseUnderWay: dO,
+        notice: HO,
+        needsLogin: gO,
+        buyPack: function(yO, zO) {
+          (0, DO.D)("new_player_deal.buy", (0, RO.d)(yO.arm, OO, zO.pack.packageId)), null === tO ? QO(function(OO) {
             return {
-              sku: YY.pack.packageId,
-              tier: YY.tier,
-              amount: YY.pack.gems,
+              sku: OO.pack.packageId,
+              tier: OO.tier,
+              amount: OO.pack.gems,
               bonusPercent: 0,
-              package: YY.package
+              package: OO.package
             }
-          }(vY), null, "newPlayerDeal", {
+          }(zO), null, "newPlayerDeal", {
             followPending: !1
-          }).then((YY => {
-            ! function(YY, QY, bY) {
-              const HY = (0, KY.b)(QY);
-              switch (YY.kind) {
+          }).then((OO => {
+            ! function(OO, yO, EO) {
+              const LO = (0, DO.c)(yO);
+              switch (OO.kind) {
                 case "completed":
-                  LY(HY, bY);
+                  FO(LO, EO);
                   break;
                 case "pending":
                 case "blocked":
-                  AY.followForPage(YY.intentId, (() => {
-                    FY.premiumCurrencyWalletStore.refresh(), LY(HY, bY)
+                  cO.followForPage(OO.intentId, (() => {
+                    wO.premiumCurrencyWalletStore.refresh(), FO(LO, EO)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, KY.I)(QY, null);
+                  (0, DO.L)(yO, null);
                   break;
                 case "failed":
-                  YY.errorKey === lY.c.newPlayerDealUnavailable && (0, KY.I)(QY, null)
+                  OO.errorKey === kO.b.newPlayerDealUnavailable && (0, DO.L)(yO, null)
               }
-            }(YY, bY, vY)
-          })) : oY ? HY(vY.pack.packageId, null) : LY((0, KY.b)(bY), vY) && (0, xY.r)() && (0, xY.y)({
-            amount: vY.pack.gems,
+            }(OO, EO, zO)
+          })) : gO ? LO(zO.pack.packageId, null) : FO((0, DO.c)(EO), zO) && (0, bO.v)() && (0, bO.J)({
+            amount: zO.pack.gems,
             bonus: 0,
             bonusTrack: null,
-            tier: vY.tier,
+            tier: zO.tier,
             key: null,
             heldInWallet: 0
           })
@@ -1567,833 +1567,833 @@ export const modules = {
       }
     }
   },
-  38640: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => MY
+  38346: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => CO
     });
-    bY(38644);
-    var lY = bY(1517),
-      HY = bY(6826),
-      vY = bY(1914),
-      qY = bY(1440),
-      BY = bY(1391),
-      VY = bY.n(BY),
-      yY = bY(1587),
-      pY = bY(1813),
-      ZY = bY(1792),
-      fY = bY(2001),
-      CY = bY(4801);
+    EO(38353);
+    var kO = EO(1358),
+      LO = EO(6631),
+      zO = EO(1772),
+      nO = EO(1284),
+      dO = EO(1230),
+      BO = EO.n(dO),
+      HO = EO(1431),
+      QO = EO(1674),
+      hO = EO(1643),
+      VO = EO(1868),
+      tO = EO(4684);
 
-    function oY(YY, QY) {
-      return null === YY ? {
-        name: QY("seasonPass:giftingUltraCharacter"),
+    function gO(OO, yO) {
+      return null === OO ? {
+        name: yO("seasonPass:giftingUltraCharacter"),
         previewUrl: null
-      } : FY(YY)
+      } : wO(OO)
     }
 
-    function FY(YY) {
-      var QY;
+    function wO(OO) {
+      var yO;
       return {
-        name: null !== (QY = fY.c[YY].displayName) && void 0 !== QY ? QY : YY,
-        previewUrl: (0, CY.b)(YY)
+        name: null !== (yO = VO.b[OO].displayName) && void 0 !== yO ? yO : OO,
+        previewUrl: (0, tO.c)(OO)
       }
     }
-    var xY = bY(64),
-      KY = bY(4904),
-      eY = bY(1621),
-      DY = bY(4120),
-      GY = bY(4787),
-      AY = bY(2623),
-      LY = bY(3059),
-      mY = bY(1900),
-      PY = bY(1418);
+    var bO = EO(58),
+      DO = EO(4794),
+      UO = EO(1461),
+      RO = EO(4038),
+      KO = EO(4668),
+      cO = EO(2531),
+      FO = EO(2992),
+      fO = EO(1768),
+      GO = EO(1265);
 
-    function rY(YY) {
+    function ZO(OO) {
       let {
-        className: QY,
-        onBeforeOpen: bY
-      } = YY;
+        className: yO,
+        onBeforeOpen: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, lY.B)();
-      return (0, AY.usePurchasesAllowed)() ? (0, PY.jsxs)(mY.n, {
-        className: QY,
+        t: LO
+      } = (0, kO.B)();
+      return (0, cO.usePurchasesAllowed)() ? (0, GO.jsxs)(fO.j, {
+        className: yO,
         onClick: () => {
-          null === bY || void 0 === bY || bY(), (0, LY.o)({
+          null === EO || void 0 === EO || EO(), (0, FO.r)({
             mode: "gift",
             source: "seasonPass"
           })
         },
-        children: [(0, PY.jsx)(pY.e, {
+        children: [(0, GO.jsx)(QO.c, {
           name: "gift"
-        }), " ", HY("store:sendGift")]
+        }), " ", LO("store:sendGift")]
       }) : null
     }
-    var jY = bY(38596);
+    var vO = EO(38304);
 
-    function cY(YY, QY, bY) {
-      let lY = null;
-      return null !== bY && (lY = bY.unlocked[QY] ? 0 : YY.superGems - bY.superGems), {
-        pack: YY.pack,
-        earnedBy: (0, PY.jsx)(DY.c, {
-          amount: YY.superGems
+    function JO(OO, yO, EO) {
+      let kO = null;
+      return null !== EO && (kO = EO.unlocked[yO] ? 0 : OO.superGems - EO.superGems), {
+        pack: OO.pack,
+        earnedBy: (0, GO.jsx)(RO.b, {
+          amount: OO.superGems
         }),
-        toGo: lY
+        toGo: kO
       }
     }
 
-    function hY(YY, QY) {
-      (0, jY.i)((0, PY.jsx)(wY, {
-        prize: YY,
-        accruing: QY
+    function pO(OO, yO) {
+      (0, vO.h)((0, GO.jsx)(mO, {
+        prize: OO,
+        accruing: yO
       }))
     }
 
-    function wY(YY) {
+    function mO(OO) {
       let {
         prize: {
-          pack: QY,
-          earnedBy: bY,
-          toGo: HY,
-          topPlaces: vY
+          pack: yO,
+          earnedBy: EO,
+          toGo: LO,
+          topPlaces: zO
         },
-        accruing: qY
-      } = YY;
+        accruing: nO
+      } = OO;
       const {
-        t: BY
-      } = (0, lY.B)(), yY = oY(QY, BY), ZY = (0, xY.useMemo)((() => null === QY ? null : (0, KY.l)(QY)), [QY]), CY = function(YY, QY, bY) {
-        if (null === QY) return null;
-        if (0 === QY) return YY("seasonPass:giftingUnlocked");
-        return bY ? YY("seasonPass:giftingPreviewLocked", {
-          superGems: QY.toLocaleString()
-        }) : YY("seasonPass:seasonOver")
-      }(BY, HY, qY);
-      return (0, PY.jsxs)("div", {
+        t: dO
+      } = (0, kO.B)(), HO = gO(yO, dO), hO = (0, bO.useMemo)((() => null === yO ? null : (0, DO.k)(yO)), [yO]), tO = function(OO, yO, EO) {
+        if (null === yO) return null;
+        if (0 === yO) return OO("seasonPass:giftingUnlocked");
+        return EO ? OO("seasonPass:giftingPreviewLocked", {
+          superGems: yO.toLocaleString()
+        }) : OO("seasonPass:seasonOver")
+      }(dO, LO, nO);
+      return (0, GO.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, PY.jsx)(eY.e, {
-          children: yY.name
-        }), (0, PY.jsxs)("div", {
+        children: [(0, GO.jsx)(UO.c, {
+          children: HO.name
+        }), (0, GO.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, PY.jsx)("span", {
+          children: [(0, GO.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: bY
-          }), (0, PY.jsxs)("span", {
+            children: EO
+          }), (0, GO.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: [(0, PY.jsx)(pY.e, {
+            children: [(0, GO.jsx)(QO.c, {
               name: "gift"
-            }), BY("seasonPass:giftingTab")]
+            }), dO("seasonPass:giftingTab")]
           })]
-        }), (0, PY.jsxs)("div", {
+        }), (0, GO.jsxs)("div", {
           className: "SeasonPassRewardPreviewStage",
-          children: [null !== ZY && (0, PY.jsx)(jY.d, {
-            outfit: ZY
-          }), null === ZY && (0, PY.jsx)("div", {
+          children: [null !== hO && (0, GO.jsx)(vO.c, {
+            outfit: hO
+          }), null === hO && (0, GO.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, PY.jsxs)("span", {
+            children: (0, GO.jsxs)("span", {
               className: "SeasonPassRewardIcon",
-              children: [null !== yY.previewUrl && (0, PY.jsx)("img", {
+              children: [null !== HO.previewUrl && (0, GO.jsx)("img", {
                 className: "SeasonPassRewardIconPreview",
-                src: yY.previewUrl,
+                src: HO.previewUrl,
                 alt: "",
                 draggable: !1
-              }), null === yY.previewUrl && (0, PY.jsx)(pY.e, {
+              }), null === HO.previewUrl && (0, GO.jsx)(QO.c, {
                 name: "crown"
               })]
             })
           })]
-        }), null === QY && (0, PY.jsx)("p", {
+        }), null === yO && (0, GO.jsx)("p", {
           className: "SeasonPassRewardPreviewDescription",
-          children: BY("seasonPass:giftingUltraCharacterText")
-        }), null !== QY && void 0 !== vY && (0, PY.jsxs)("p", {
+          children: dO("seasonPass:giftingUltraCharacterText")
+        }), null !== yO && void 0 !== zO && (0, GO.jsxs)("p", {
           className: "SeasonPassRewardPreviewDescription SeasonGiftingPrizeTopPlaces",
-          children: [(0, PY.jsx)(GY.b, {
-            tier: fY.c[QY].tier
-          }), BY("seasonPass:giftingTopPrizeText", {
-            places: vY
+          children: [(0, GO.jsx)(KO.d, {
+            tier: VO.b[yO].tier
+          }), dO("seasonPass:giftingTopPrizeText", {
+            places: zO
           })]
-        }), null !== CY && (0, PY.jsxs)("div", {
-          className: VY()("SeasonPassRewardPreviewState SmallTextBold", {
-            "SeasonPassRewardPreviewState-claimed": 0 === HY
+        }), null !== tO && (0, GO.jsxs)("div", {
+          className: BO()("SeasonPassRewardPreviewState SmallTextBold", {
+            "SeasonPassRewardPreviewState-claimed": 0 === LO
           }),
-          children: [(0, PY.jsx)(pY.e, {
-            name: 0 === HY ? "check" : "lock"
-          }), CY]
-        }), 0 !== HY && qY && (0, PY.jsx)("div", {
+          children: [(0, GO.jsx)(QO.c, {
+            name: 0 === LO ? "check" : "lock"
+          }), tO]
+        }), 0 !== LO && nO && (0, GO.jsx)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: (0, PY.jsx)(rY, {
-            onBeforeOpen: jY.f
+          children: (0, GO.jsx)(ZO, {
+            onBeforeOpen: vO.e
           })
         })]
       })
     }
-    var dY = bY(5056);
+    var jO = EO(4945);
 
-    function gY(YY) {
+    function sO(OO) {
       let {
-        config: QY,
-        own: bY,
-        accruing: HY
-      } = YY;
+        config: yO,
+        own: EO,
+        accruing: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, lY.B)(), qY = (0, AY.usePurchasesAllowed)(), BY = (0, dY.d)(HY && qY);
-      return (0, PY.jsxs)(yY.c, {
+        t: zO
+      } = (0, kO.B)(), nO = (0, cO.usePurchasesAllowed)(), dO = (0, jO.i)(LO && nO);
+      return (0, GO.jsxs)(HO.b, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "aside",
         className: "SeasonGiftingCard SeasonGiftingExplainer",
-        children: [(0, PY.jsxs)("div", {
-          children: [(0, PY.jsxs)("div", {
+        children: [(0, GO.jsxs)("div", {
+          children: [(0, GO.jsxs)("div", {
             className: "SeasonGiftingExplainerTitleRow",
-            children: [(0, PY.jsx)("h2", {
+            children: [(0, GO.jsx)("h2", {
               className: "SeasonGiftingCardTitle",
-              children: vY("seasonPass:giftingExplainerTitle")
-            }), (0, PY.jsx)(ZY.d, {
+              children: zO("seasonPass:giftingExplainerTitle")
+            }), (0, GO.jsx)(hO.e, {
               className: "SeasonGiftingExplainerInfo",
               icon: "circle-question",
-              hoverInfo: (0, PY.jsxs)("ul", {
+              hoverInfo: (0, GO.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, PY.jsx)("li", {
-                  children: vY("seasonPass:giftingUltraCharacterText")
-                }), (0, PY.jsx)("li", {
-                  children: vY("seasonPass:giftingFootnote")
+                children: [(0, GO.jsx)("li", {
+                  children: zO("seasonPass:giftingUltraCharacterText")
+                }), (0, GO.jsx)("li", {
+                  children: zO("seasonPass:giftingFootnote")
                 })]
               })
             })]
-          }), (0, PY.jsx)("p", {
+          }), (0, GO.jsx)("p", {
             className: "SeasonGiftingExplainerText",
-            children: vY("seasonPass:giftingExplainerText")
+            children: zO("seasonPass:giftingExplainerText")
           })]
-        }), (0, PY.jsxs)("div", {
+        }), (0, GO.jsxs)("div", {
           className: "SeasonGiftingExplainerPrizes",
-          children: [QY.tiers.map(((YY, QY) => (0, PY.jsx)(zY, {
-            prize: cY(YY, QY, bY),
-            accruing: HY
-          }, YY.pack))), (0, PY.jsx)("hr", {
+          children: [yO.tiers.map(((OO, yO) => (0, GO.jsx)(oO, {
+            prize: JO(OO, yO, EO),
+            accruing: LO
+          }, OO.pack))), (0, GO.jsx)("hr", {
             className: "SeasonGiftingExplainerDivider"
-          }), QY.topPacks.map(((YY, QY) => {
+          }), yO.topPacks.map(((OO, yO) => {
             let {
-              pack: lY,
-              places: qY
-            } = YY;
-            return (0, PY.jsx)(zY, {
+              pack: kO,
+              places: nO
+            } = OO;
+            return (0, GO.jsx)(oO, {
               prize: {
-                pack: lY,
-                earnedBy: vY("seasonPass:giftingTopPlaces", {
-                  places: qY
+                pack: kO,
+                earnedBy: zO("seasonPass:giftingTopPlaces", {
+                  places: nO
                 }),
-                toGo: null !== bY && void 0 !== bY && bY.topPacksOwned[QY] ? 0 : null,
-                topPlaces: qY
+                toGo: null !== EO && void 0 !== EO && EO.topPacksOwned[yO] ? 0 : null,
+                topPlaces: nO
               },
-              accruing: HY
-            }, lY)
-          })), (0, PY.jsx)(zY, {
+              accruing: LO
+            }, kO)
+          })), (0, GO.jsx)(oO, {
             prize: {
               pack: null,
-              earnedBy: vY("seasonPass:giftingFirstPlace"),
+              earnedBy: zO("seasonPass:giftingFirstPlace"),
               toGo: null
             },
-            accruing: HY
+            accruing: LO
           })]
-        }), HY && (0, PY.jsx)(rY, {
+        }), LO && (0, GO.jsx)(ZO, {
           className: "SeasonGiftingExplainerCta"
-        }), BY && (0, PY.jsx)(dY.c, {
+        }), dO && (0, GO.jsx)(jO.e, {
           className: "SeasonGiftingExplainerCta SeasonGiftingExplainerTierGift",
           source: "seasonGiftingTierGift"
         })]
       })
     }
 
-    function zY(YY) {
+    function oO(OO) {
       let {
-        prize: QY,
-        accruing: bY
-      } = YY;
+        prize: yO,
+        accruing: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, lY.B)(), vY = oY(QY.pack, HY);
-      return (0, PY.jsxs)("button", {
+        t: LO
+      } = (0, kO.B)(), zO = gO(yO.pack, LO);
+      return (0, GO.jsxs)("button", {
         type: "button",
-        className: VY()("SeasonGiftingExplainerPrize", {
-          SeasonGiftingExplainerPrizeUltra: null === QY.pack
+        className: BO()("SeasonGiftingExplainerPrize", {
+          SeasonGiftingExplainerPrizeUltra: null === yO.pack
         }),
         onClick: () => {
-          hY(QY, bY)
+          pO(yO, EO)
         },
-        children: [(0, PY.jsxs)("span", {
+        children: [(0, GO.jsxs)("span", {
           className: "SeasonGiftingExplainerThumb",
-          children: [null !== vY.previewUrl && (0, PY.jsx)("img", {
-            src: vY.previewUrl,
+          children: [null !== zO.previewUrl && (0, GO.jsx)("img", {
+            src: zO.previewUrl,
             alt: "",
             draggable: !1
-          }), null === vY.previewUrl && (0, PY.jsx)(pY.e, {
+          }), null === zO.previewUrl && (0, GO.jsx)(QO.c, {
             name: "crown"
           })]
-        }), (0, PY.jsx)("span", {
+        }), (0, GO.jsx)("span", {
           className: "SeasonGiftingExplainerPrizeName",
-          children: vY.name
-        }), (0, PY.jsx)("span", {
+          children: zO.name
+        }), (0, GO.jsx)("span", {
           className: "SeasonGiftingExplainerEarnedBy",
-          children: QY.earnedBy
+          children: yO.earnedBy
         })]
       })
     }
-    bY(38649);
-    var iY = bY(6833),
-      uY = bY(4937),
-      OY = bY(4734);
+    EO(38356);
+    var iO = EO(6640),
+      lO = EO(4826),
+      TO = EO(4626);
 
-    function WY(YY) {
-      var QY, bY;
+    function uO(OO) {
+      var yO, EO;
       let {
-        leaderboard: vY,
-        config: BY,
-        accruing: ZY
-      } = YY;
+        leaderboard: zO,
+        config: dO,
+        accruing: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, lY.B)(), oY = (0, HY.i)(vY), FY = (0, CY.b)((0, iY.f)(BY).pack), {
-        userContext: xY
-      } = (0, qY.c)(), KY = (0, iY.h)(BY.tiers, vY.own.superGems, xY.playerHasRank("developer"), !0 === vY.totalsForAll) ? vY.own.superGems : null, eY = BY.tiers.length, DY = void 0 !== vY.around && vY.around.length > 0 ? vY.around : null, GY = null !== DY && DY[0].rank > (null !== (QY = null === (bY = vY.entries.at(-1)) || void 0 === bY ? void 0 : bY.rank) && void 0 !== QY ? QY : 0) + 1;
-      return (0, PY.jsxs)(yY.c, {
+        t: VO
+      } = (0, kO.B)(), gO = (0, LO.d)(zO), wO = (0, tO.c)((0, iO.g)(dO).pack), {
+        userContext: bO
+      } = (0, nO.d)(), DO = (0, iO.h)(dO.tiers, zO.own.superGems, bO.playerHasRank("developer"), !0 === zO.totalsForAll) ? zO.own.superGems : null, UO = dO.tiers.length, RO = void 0 !== zO.around && zO.around.length > 0 ? zO.around : null, KO = null !== RO && RO[0].rank > (null !== (yO = null === (EO = zO.entries.at(-1)) || void 0 === EO ? void 0 : EO.rank) && void 0 !== yO ? yO : 0) + 1;
+      return (0, GO.jsxs)(HO.b, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "section",
         className: "SeasonGiftingCard SeasonGiftingLeaderboard",
-        children: [(0, PY.jsx)("h2", {
+        children: [(0, GO.jsx)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: fY("seasonPass:giftingLeaderboard")
-        }), 0 === vY.entries.length && (0, PY.jsx)("p", {
+          children: VO("seasonPass:giftingLeaderboard")
+        }), 0 === zO.entries.length && (0, GO.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: fY("seasonPass:giftingEmpty")
-        }), vY.entries.length > 0 && (0, PY.jsx)("ol", {
+          children: VO("seasonPass:giftingEmpty")
+        }), zO.entries.length > 0 && (0, GO.jsx)("ol", {
           className: "SeasonGiftingRows",
-          children: vY.entries.map((YY => (0, PY.jsx)(tY, {
-            entry: YY,
-            totalsForAll: !0 === vY.totalsForAll,
-            config: BY,
-            accruing: ZY,
-            topPackUrl: FY,
-            lastTier: eY
-          }, YY.player.name)))
-        }), null !== DY && (0, PY.jsxs)("div", {
-          className: VY()("SeasonGiftingAround", {
-            SeasonGiftingAroundPinned: !0 === vY.totalsForAll
+          children: zO.entries.map((OO => (0, GO.jsx)(qO, {
+            entry: OO,
+            totalsForAll: !0 === zO.totalsForAll,
+            config: dO,
+            accruing: hO,
+            topPackUrl: wO,
+            lastTier: UO
+          }, OO.player.name)))
+        }), null !== RO && (0, GO.jsxs)("div", {
+          className: BO()("SeasonGiftingAround", {
+            SeasonGiftingAroundPinned: !0 === zO.totalsForAll
           }),
-          children: [GY && (0, PY.jsx)("span", {
+          children: [KO && (0, GO.jsx)("span", {
             className: "SeasonGiftingAroundGap",
             "aria-hidden": "true",
-            children: (0, PY.jsx)(pY.e, {
+            children: (0, GO.jsx)(QO.c, {
               name: "ellipsis"
             })
-          }), (0, PY.jsx)("ol", {
-            className: VY()("SeasonGiftingAroundRows", {
-              SeasonGiftingAroundRowsFirst: !GY
+          }), (0, GO.jsx)("ol", {
+            className: BO()("SeasonGiftingAroundRows", {
+              SeasonGiftingAroundRowsFirst: !KO
             }),
             role: "list",
-            children: DY.map((YY => (0, PY.jsx)(tY, {
-              entry: YY,
-              totalsForAll: !0 === vY.totalsForAll,
-              config: BY,
-              accruing: ZY,
-              topPackUrl: FY,
-              lastTier: eY
-            }, YY.player.name)))
+            children: RO.map((OO => (0, GO.jsx)(qO, {
+              entry: OO,
+              totalsForAll: !0 === zO.totalsForAll,
+              config: dO,
+              accruing: hO,
+              topPackUrl: wO,
+              lastTier: UO
+            }, OO.player.name)))
           })]
-        }), null === DY && null !== oY && (0, PY.jsxs)("div", {
-          className: VY()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
-            SeasonGiftingOwnRowPinned: !0 === vY.totalsForAll
+        }), null === RO && null !== gO && (0, GO.jsxs)("div", {
+          className: BO()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
+            SeasonGiftingOwnRowPinned: !0 === zO.totalsForAll
           }),
-          children: ["number" === typeof oY && (0, PY.jsxs)(PY.Fragment, {
-            children: [(0, PY.jsx)("span", {
+          children: ["number" === typeof gO && (0, GO.jsxs)(GO.Fragment, {
+            children: [(0, GO.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: oY.toLocaleString()
-            }), (0, PY.jsx)("span", {
+              children: gO.toLocaleString()
+            }), (0, GO.jsx)("span", {
               className: "SeasonGiftingPlayer",
-              children: fY("seasonPass:giftingYou")
+              children: VO("seasonPass:giftingYou")
             })]
-          }), "unnumbered" === oY && (0, PY.jsx)("span", {
+          }), "unnumbered" === gO && (0, GO.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: fY("seasonPass:giftingYou")
-          }), "unranked" === oY && (0, PY.jsx)("span", {
+            children: VO("seasonPass:giftingYou")
+          }), "unranked" === gO && (0, GO.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: fY("seasonPass:giftingNotRanked", {
-              places: uY.g.toLocaleString()
+            children: VO("seasonPass:giftingNotRanked", {
+              places: lO.e.toLocaleString()
             })
-          }), (0, PY.jsx)(NY, {
-            superGems: KY,
-            lastTier: eY
+          }), (0, GO.jsx)(IO, {
+            superGems: DO,
+            lastTier: UO
           })]
         })]
       })
     }
 
-    function tY(YY) {
+    function qO(OO) {
       let {
-        entry: QY,
-        totalsForAll: bY,
-        config: HY,
-        accruing: vY,
-        topPackUrl: qY,
-        lastTier: BY
-      } = YY;
+        entry: yO,
+        totalsForAll: EO,
+        config: LO,
+        accruing: zO,
+        topPackUrl: nO,
+        lastTier: dO
+      } = OO;
       const {
-        t: yY
-      } = (0, lY.B)();
-      return (0, PY.jsxs)("li", {
-        className: VY()("SeasonGiftingRow", {
-          SeasonGiftingRowOwn: QY.isOwn,
-          SeasonGiftingRowTop: null !== QY.topPlace
+        t: HO
+      } = (0, kO.B)();
+      return (0, GO.jsxs)("li", {
+        className: BO()("SeasonGiftingRow", {
+          SeasonGiftingRowOwn: yO.isOwn,
+          SeasonGiftingRowTop: null !== yO.topPlace
         }),
-        children: [(0, PY.jsx)("span", {
+        children: [(0, GO.jsx)("span", {
           className: "SeasonGiftingRank",
-          children: QY.rank.toLocaleString()
-        }), (0, PY.jsx)("div", {
+          children: yO.rank.toLocaleString()
+        }), (0, GO.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, PY.jsx)(OY.f, {
+          children: (0, GO.jsx)(TO.d, {
             playerSocialPreview: {
-              ...QY.player,
+              ...yO.player,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1
           })
-        }), bY && (0, PY.jsx)(UY, {
-          topPlace: QY.topPlace,
-          config: HY,
-          accruing: vY
-        }), !bY && (0, PY.jsxs)(PY.Fragment, {
-          children: [1 === QY.topPlace && (0, PY.jsx)("span", {
+        }), EO && (0, GO.jsx)(NO, {
+          topPlace: yO.topPlace,
+          config: LO,
+          accruing: zO
+        }), !EO && (0, GO.jsxs)(GO.Fragment, {
+          children: [1 === yO.topPlace && (0, GO.jsx)("span", {
             className: "SeasonGiftingRowCrown",
-            title: yY("seasonPass:giftingWinsCharacter"),
-            "aria-label": yY("seasonPass:giftingWinsCharacter"),
+            title: HO("seasonPass:giftingWinsCharacter"),
+            "aria-label": HO("seasonPass:giftingWinsCharacter"),
             role: "img",
-            children: (0, PY.jsx)(pY.e, {
+            children: (0, GO.jsx)(QO.c, {
               name: "crown"
             })
-          }), null !== QY.topPlace && null !== qY && (0, PY.jsx)("img", {
+          }), null !== yO.topPlace && null !== nO && (0, GO.jsx)("img", {
             className: "SeasonGiftingRowCape",
-            src: qY,
-            alt: yY("seasonPass:giftingWinsCape"),
-            title: yY("seasonPass:giftingWinsCape"),
+            src: nO,
+            alt: HO("seasonPass:giftingWinsCape"),
+            title: HO("seasonPass:giftingWinsCape"),
             draggable: !1
           })]
-        }), (0, PY.jsx)(NY, {
-          superGems: QY.superGems,
-          lastTier: BY
+        }), (0, GO.jsx)(IO, {
+          superGems: yO.superGems,
+          lastTier: dO
         })]
       })
     }
-    const EY = {
+    const xO = {
       seasonGifting1GiftBot: "robot"
     };
 
-    function UY(YY) {
+    function NO(OO) {
       let {
-        topPlace: QY,
-        config: bY,
-        accruing: HY
-      } = YY;
+        topPlace: yO,
+        config: EO,
+        accruing: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, lY.B)(), BY = (0, qY.c)().userContext.getOwnedCosmeticPacks();
-      if (null === QY) return null;
-      const yY = [];
-      1 === QY && yY.push({
+        t: zO
+      } = (0, kO.B)(), dO = (0, nO.d)().userContext.getOwnedCosmeticPacks();
+      if (null === yO) return null;
+      const HO = [];
+      1 === yO && HO.push({
         key: "ultra",
-        name: vY("seasonPass:giftingUltraCharacter"),
+        name: zO("seasonPass:giftingUltraCharacter"),
         previewUrl: null,
         icon: "crown",
         prize: {
           pack: null,
-          earnedBy: vY("seasonPass:giftingFirstPlace"),
+          earnedBy: zO("seasonPass:giftingFirstPlace"),
           toGo: null
         }
       });
-      const ZY = [...bY.topPacks].sort(((YY, QY) => YY.places - QY.places));
+      const hO = [...EO.topPacks].sort(((OO, yO) => OO.places - yO.places));
       for (const {
-          pack: lY,
-          places: qY
+          pack: kO,
+          places: nO
         }
-        of ZY)
-        if (QY <= qY) {
-          var fY;
-          const YY = FY(lY);
-          yY.push({
-            key: lY,
-            name: YY.name,
-            previewUrl: YY.previewUrl,
-            icon: null !== (fY = EY[lY]) && void 0 !== fY ? fY : null,
+        of hO)
+        if (yO <= nO) {
+          var VO;
+          const OO = wO(kO);
+          HO.push({
+            key: kO,
+            name: OO.name,
+            previewUrl: OO.previewUrl,
+            icon: null !== (VO = xO[kO]) && void 0 !== VO ? VO : null,
             prize: {
-              pack: lY,
-              earnedBy: vY("seasonPass:giftingTopPlaces", {
-                places: qY
+              pack: kO,
+              earnedBy: zO("seasonPass:giftingTopPlaces", {
+                places: nO
               }),
-              toGo: BY.includes(lY) ? 0 : null,
-              topPlaces: qY
+              toGo: dO.includes(kO) ? 0 : null,
+              topPlaces: nO
             }
           })
-        } return (0, PY.jsx)(PY.Fragment, {
-        children: yY.map((YY => {
+        } return (0, GO.jsx)(GO.Fragment, {
+        children: HO.map((OO => {
           let {
-            key: QY,
-            name: bY,
-            previewUrl: lY,
-            icon: vY,
-            prize: qY
-          } = YY;
-          return (0, PY.jsxs)("button", {
+            key: yO,
+            name: EO,
+            previewUrl: kO,
+            icon: zO,
+            prize: nO
+          } = OO;
+          return (0, GO.jsxs)("button", {
             type: "button",
-            className: VY()("SeasonGiftingRowPrize", {
-              SeasonGiftingRowCrown: "crown" === vY
+            className: BO()("SeasonGiftingRowPrize", {
+              SeasonGiftingRowCrown: "crown" === zO
             }),
-            title: bY,
-            "aria-label": bY,
+            title: EO,
+            "aria-label": EO,
             onClick: () => {
-              hY(qY, HY)
+              pO(nO, LO)
             },
-            children: [null !== vY && (0, PY.jsx)(pY.e, {
-              name: vY
-            }), null === vY && null !== lY && (0, PY.jsx)("img", {
+            children: [null !== zO && (0, GO.jsx)(QO.c, {
+              name: zO
+            }), null === zO && null !== kO && (0, GO.jsx)("img", {
               className: "SeasonGiftingRowCape",
-              src: lY,
+              src: kO,
               alt: "",
               draggable: !1
             })]
-          }, QY)
+          }, yO)
         }))
       })
     }
 
-    function NY(YY) {
+    function IO(OO) {
       let {
-        superGems: QY,
-        lastTier: bY
-      } = YY;
+        superGems: yO,
+        lastTier: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, lY.B)();
-      return null === QY ? (0, PY.jsx)(ZY.d, {
+        t: LO
+      } = (0, kO.B)();
+      return null === yO ? (0, GO.jsx)(hO.e, {
         className: "SeasonGiftingRowGemsHidden",
         icon: "circle-question",
-        hoverInfo: HY("seasonPass:giftingTotalsHidden", {
-          tier: bY
+        hoverInfo: LO("seasonPass:giftingTotalsHidden", {
+          tier: EO
         })
-      }) : (0, PY.jsx)(DY.c, {
+      }) : (0, GO.jsx)(RO.b, {
         className: "SeasonGiftingRowGems SmallTextBold",
-        amount: QY
+        amount: yO
       })
     }
 
-    function IY(YY) {
-      var QY, bY;
+    function YO(OO) {
+      var yO, EO;
       let {
-        config: vY,
-        own: qY,
-        accruing: BY
-      } = YY;
+        config: zO,
+        own: nO,
+        accruing: dO
+      } = OO;
       const {
-        t: ZY
-      } = (0, lY.B)(), fY = null !== (QY = null === qY || void 0 === qY ? void 0 : qY.superGems) && void 0 !== QY ? QY : 0, CY = null !== (bY = null === qY || void 0 === qY ? void 0 : qY.unlocked) && void 0 !== bY ? bY : [], oY = vY.tiers[vY.tiers.length - 1], KY = null !== qY && CY.every(Boolean), eY = Math.min((0, iY.e)(vY.tiers, fY), vY.tiers.length - 1);
-      return (0, PY.jsxs)(yY.c, {
+        t: hO
+      } = (0, kO.B)(), VO = null !== (yO = null === nO || void 0 === nO ? void 0 : nO.superGems) && void 0 !== yO ? yO : 0, tO = null !== (EO = null === nO || void 0 === nO ? void 0 : nO.unlocked) && void 0 !== EO ? EO : [], gO = zO.tiers[zO.tiers.length - 1], DO = null !== nO && tO.every(Boolean), UO = Math.min((0, iO.d)(zO.tiers, VO), zO.tiers.length - 1);
+      return (0, GO.jsxs)(HO.b, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "section",
         className: "SeasonGiftingCard SeasonGiftingRoad",
-        children: [(0, PY.jsxs)("div", {
+        children: [(0, GO.jsxs)("div", {
           className: "SeasonGiftingRoadHeader",
-          children: [(0, PY.jsx)("h2", {
+          children: [(0, GO.jsx)("h2", {
             className: "SeasonGiftingCardTitle",
-            children: ZY("seasonPass:giftingYourGifts")
-          }), KY && BY && (0, PY.jsx)("span", {
+            children: hO("seasonPass:giftingYourGifts")
+          }), DO && dO && (0, GO.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: ZY("seasonPass:giftingAllUnlocked")
-          }), !BY && (0, PY.jsx)("span", {
+            children: hO("seasonPass:giftingAllUnlocked")
+          }), !dO && (0, GO.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: ZY("seasonPass:seasonOver")
+            children: hO("seasonPass:seasonOver")
           })]
-        }), null !== qY && (0, PY.jsx)("div", {
+        }), null !== nO && (0, GO.jsx)("div", {
           className: "VisuallyHidden",
           role: "progressbar",
-          "aria-label": ZY("seasonPass:giftingYourGifts"),
+          "aria-label": hO("seasonPass:giftingYourGifts"),
           "aria-valuemin": 0,
-          "aria-valuemax": oY.superGems,
-          "aria-valuenow": Math.min(fY, oY.superGems),
-          "aria-valuetext": ZY("seasonPass:giftingTotalA11y", {
-            superGems: fY.toLocaleString()
+          "aria-valuemax": gO.superGems,
+          "aria-valuenow": Math.min(VO, gO.superGems),
+          "aria-valuetext": hO("seasonPass:giftingTotalA11y", {
+            superGems: VO.toLocaleString()
           })
-        }), (0, PY.jsx)("div", {
+        }), (0, GO.jsx)("div", {
           className: "SeasonGiftingRoadStops",
-          children: vY.tiers.map(((YY, QY) => {
-            const bY = FY(YY.pack),
-              lY = (0, HY.e)(vY.tiers, QY, fY);
-            return (0, PY.jsxs)(xY.Fragment, {
-              children: [(0, PY.jsxs)("div", {
+          children: zO.tiers.map(((OO, yO) => {
+            const EO = wO(OO.pack),
+              kO = (0, LO.c)(zO.tiers, yO, VO);
+            return (0, GO.jsxs)(bO.Fragment, {
+              children: [(0, GO.jsxs)("div", {
                 className: "SeasonGiftingRoadSegment",
-                children: [(0, PY.jsx)("div", {
+                children: [(0, GO.jsx)("div", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadFill",
                   style: {
-                    width: 100 * lY + "%"
+                    width: 100 * kO + "%"
                   }
-                }), null !== qY && QY === eY && (0, PY.jsx)(yY.c, {
+                }), null !== nO && yO === UO && (0, GO.jsx)(HO.b, {
                   level: 3,
                   surface: "raised",
                   as: "span",
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadTotal SmallTextBold",
                   style: {
-                    "--gifting-fill": lY
+                    "--gifting-fill": kO
                   },
-                  children: (0, PY.jsx)(DY.c, {
-                    amount: fY
+                  children: (0, GO.jsx)(RO.b, {
+                    amount: VO
                   })
                 })]
-              }), (0, PY.jsxs)("button", {
+              }), (0, GO.jsxs)("button", {
                 type: "button",
-                className: VY()("SeasonGiftingRoadPrize", {
-                  SeasonGiftingRoadPrizeUnlocked: CY[QY]
+                className: BO()("SeasonGiftingRoadPrize", {
+                  SeasonGiftingRoadPrizeUnlocked: tO[yO]
                 }),
                 onClick: () => {
-                  hY(cY(YY, QY, qY), BY)
+                  pO(JO(OO, yO, nO), dO)
                 },
-                children: [(0, PY.jsxs)("span", {
+                children: [(0, GO.jsxs)("span", {
                   className: "SeasonGiftingRoadCard",
-                  children: [(0, PY.jsx)("span", {
+                  children: [(0, GO.jsx)("span", {
                     className: "SeasonGiftingRoadTier SmallTextBold",
-                    children: ZY("seasonPass:previewTier", {
-                      tier: QY + 1
+                    children: hO("seasonPass:previewTier", {
+                      tier: yO + 1
                     })
-                  }), null !== bY.previewUrl && (0, PY.jsx)("img", {
-                    src: bY.previewUrl,
+                  }), null !== EO.previewUrl && (0, GO.jsx)("img", {
+                    src: EO.previewUrl,
                     alt: "",
                     draggable: !1
-                  }), CY[QY] && (0, PY.jsx)("span", {
+                  }), tO[yO] && (0, GO.jsx)("span", {
                     className: "SeasonGiftingRoadCheck",
-                    title: ZY("seasonPass:giftingUnlocked"),
-                    children: (0, PY.jsx)(pY.e, {
+                    title: hO("seasonPass:giftingUnlocked"),
+                    children: (0, GO.jsx)(QO.c, {
                       name: "check"
                     })
                   })]
-                }), (0, PY.jsx)("span", {
+                }), (0, GO.jsx)("span", {
                   className: "SeasonGiftingRoadName SmallTextBold",
-                  children: bY.name
-                }), (0, PY.jsx)(DY.c, {
+                  children: EO.name
+                }), (0, GO.jsx)(RO.b, {
                   className: "SeasonGiftingRoadAmount",
-                  amount: YY.superGems
+                  amount: OO.superGems
                 })]
               })]
-            }, YY.pack)
+            }, OO.pack)
           }))
         })]
       })
     }
-    var sY = bY(38652),
-      nY = bY(6838);
+    var XO = EO(38360),
+      aO = EO(6648);
 
-    function MY(YY) {
+    function CO(OO) {
       let {
-        seasonId: QY,
-        config: bY,
-        accruing: BY
-      } = YY;
+        seasonId: yO,
+        config: EO,
+        accruing: dO
+      } = OO;
       const {
-        t: VY
-      } = (0, lY.B)(), {
-        state: yY,
-        retry: pY
-      } = (0, nY.d)(QY, !0), ZY = (0, qY.c)().userContext.getOwnedCosmeticPacks(), fY = "loaded" === yY.status ? {
-        superGems: yY.leaderboard.own.superGems,
-        unlocked: (0, HY.m)(bY.tiers, yY.leaderboard.own.superGems, ZY),
-        topPacksOwned: bY.topPacks.map((YY => {
+        t: BO
+      } = (0, kO.B)(), {
+        state: HO,
+        retry: QO
+      } = (0, aO.d)(yO, !0), hO = (0, nO.d)().userContext.getOwnedCosmeticPacks(), VO = "loaded" === HO.status ? {
+        superGems: HO.leaderboard.own.superGems,
+        unlocked: (0, LO.f)(EO.tiers, HO.leaderboard.own.superGems, hO),
+        topPacksOwned: EO.topPacks.map((OO => {
           let {
-            pack: QY
-          } = YY;
-          return ZY.includes(QY)
+            pack: yO
+          } = OO;
+          return hO.includes(yO)
         }))
       } : null;
-      return (0, PY.jsxs)("div", {
+      return (0, GO.jsxs)("div", {
         className: "SeasonGifting",
-        children: [(0, PY.jsxs)("div", {
+        children: [(0, GO.jsxs)("div", {
           className: "SeasonGiftingMain",
-          children: ["loading" === yY.status && (0, PY.jsxs)(PY.Fragment, {
-            children: [(0, PY.jsx)(IY, {
-              config: bY,
+          children: ["loading" === HO.status && (0, GO.jsxs)(GO.Fragment, {
+            children: [(0, GO.jsx)(YO, {
+              config: EO,
               own: null,
-              accruing: BY
-            }), (0, PY.jsx)("div", {
+              accruing: dO
+            }), (0, GO.jsx)("div", {
               className: "SeasonGiftingStatus",
-              children: (0, PY.jsx)(vY.d, {})
+              children: (0, GO.jsx)(zO.d, {})
             })]
-          }), "error" === yY.status && (0, PY.jsx)("div", {
+          }), "error" === HO.status && (0, GO.jsx)("div", {
             className: "SeasonGiftingStatus",
-            children: (0, PY.jsx)(sY.e, {
-              message: VY("seasonPass:errorLoadGifting"),
-              onRetry: pY
+            children: (0, GO.jsx)(XO.b, {
+              message: BO("seasonPass:errorLoadGifting"),
+              onRetry: QO
             })
-          }), "loaded" === yY.status && null !== fY && (0, PY.jsxs)(PY.Fragment, {
-            children: [(0, PY.jsx)(IY, {
-              config: bY,
-              own: fY,
-              accruing: BY
-            }), (0, PY.jsx)(WY, {
-              leaderboard: yY.leaderboard,
-              config: bY,
-              accruing: BY
+          }), "loaded" === HO.status && null !== VO && (0, GO.jsxs)(GO.Fragment, {
+            children: [(0, GO.jsx)(YO, {
+              config: EO,
+              own: VO,
+              accruing: dO
+            }), (0, GO.jsx)(uO, {
+              leaderboard: HO.leaderboard,
+              config: EO,
+              accruing: dO
             })]
           })]
-        }), (0, PY.jsx)(gY, {
-          config: bY,
-          own: fY,
-          accruing: BY
+        }), (0, GO.jsx)(sO, {
+          config: EO,
+          own: VO,
+          accruing: dO
         })]
       })
     }
   },
-  38583: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => BY
+  38291: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => dO
     });
-    var lY = bY(1517),
-      HY = bY(5085),
-      vY = bY(1900),
-      qY = bY(1418);
+    var kO = EO(1358),
+      LO = EO(4978),
+      zO = EO(1768),
+      nO = EO(1265);
 
-    function BY(YY) {
+    function dO(OO) {
       let {
-        count: QY,
-        claiming: bY
-      } = YY;
+        count: yO,
+        claiming: EO
+      } = OO;
       const {
-        t: BY
-      } = (0, lY.B)();
-      return 0 === QY ? null : (0, qY.jsx)(vY.n, {
+        t: dO
+      } = (0, kO.B)();
+      return 0 === yO ? null : (0, nO.jsx)(zO.j, {
         className: "SeasonPassClaimAllButton",
-        loading: bY,
+        loading: EO,
         onClick: () => {
-          HY.d.claimAll().catch((YY => {
-            console.error("Failed to claim all season pass rewards", YY)
+          LO.e.claimAll().catch((OO => {
+            console.error("Failed to claim all season pass rewards", OO)
           }))
         },
-        children: BY("seasonPass:claimAll", {
-          count: QY
+        children: dO("seasonPass:claimAll", {
+          count: yO
         })
       })
     }
   },
-  38652: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY
+  38360: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO
     });
-    var lY = bY(1517),
-      HY = bY(1900),
-      vY = bY(1418);
+    var kO = EO(1358),
+      LO = EO(1768),
+      zO = EO(1265);
 
-    function qY(YY) {
+    function nO(OO) {
       let {
-        message: QY,
-        onRetry: bY
-      } = YY;
+        message: yO,
+        onRetry: EO
+      } = OO;
       const {
-        t: qY
-      } = (0, lY.B)();
-      return (0, vY.jsxs)("div", {
+        t: nO
+      } = (0, kO.B)();
+      return (0, zO.jsxs)("div", {
         className: "SeasonPassScreenNotice",
-        children: [(0, vY.jsx)("p", {
+        children: [(0, zO.jsx)("p", {
           className: "SeasonPassScreenMessage",
-          children: QY
-        }), (0, vY.jsx)(HY.e, {
+          children: yO
+        }), (0, zO.jsx)(LO.d, {
           className: "SeasonPassScreenRetry",
-          onClick: bY,
-          children: qY("seasonPass:retry")
+          onClick: EO,
+          children: nO("seasonPass:retry")
         })]
       })
     }
   },
-  38631: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38339: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => zO
     });
-    const lY = {
+    const kO = {
         left: 1,
         right: 1
       },
-      HY = {
+      LO = {
         left: 0,
         right: 0
       };
 
-    function vY(YY, QY, bY, vY, qY) {
-      const BY = Math.max(0, Math.min(1, qY));
-      if (YY < QY) return lY;
-      const VY = vY && QY < bY;
-      return YY === QY ? VY ? {
+    function zO(OO, yO, EO, zO, nO) {
+      const dO = Math.max(0, Math.min(1, nO));
+      if (OO < yO) return kO;
+      const BO = zO && yO < EO;
+      return OO === yO ? BO ? {
         left: 1,
-        right: Math.min(1, 2 * BY)
-      } : lY : VY && YY === QY + 1 ? {
-        left: 0 === QY ? BY : Math.max(0, 2 * BY - 1),
+        right: Math.min(1, 2 * dO)
+      } : kO : BO && OO === yO + 1 ? {
+        left: 0 === yO ? dO : Math.max(0, 2 * dO - 1),
         right: 0
-      } : HY
+      } : LO
     }
   },
-  38129: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => pY,
-      i: () => yY
+  37808: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => QO,
+      h: () => HO
     });
-    var lY = bY(438),
-      HY = bY(38105),
-      vY = bY(1517),
-      qY = bY(4312),
-      BY = bY(1418);
-    const VY = {
+    var kO = EO(399),
+      LO = EO(37780),
+      zO = EO(1358),
+      nO = EO(4200),
+      dO = EO(1265);
+    const BO = {
       appStore: {
-        name: HY.k.appStore,
-        ...lY.fc.appStore
+        name: LO.j.appStore,
+        ...kO.Jb.appStore
       },
       googlePlay: {
-        name: HY.k.googlePlay,
-        ...lY.fc.googlePlay
+        name: LO.j.googlePlay,
+        ...kO.Jb.googlePlay
       },
       discord: {
-        name: HY.k.discord,
-        ...lY.fc.discord
+        name: LO.j.discord,
+        ...kO.Jb.discord
       }
     };
 
-    function yY(YY) {
+    function HO(OO) {
       let {
-        warning: QY,
-        subscriptions: bY
-      } = YY;
+        warning: yO,
+        subscriptions: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, vY.B)();
-      return null !== bY && 0 === bY.length ? (0, BY.jsx)(BY.Fragment, {
-        children: lY(QY)
-      }) : (0, BY.jsxs)("div", {
+        t: kO
+      } = (0, zO.B)();
+      return null !== EO && 0 === EO.length ? (0, dO.jsx)(dO.Fragment, {
+        children: kO(yO)
+      }) : (0, dO.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [lY(QY), null === bY && (0, BY.jsx)("div", {
+        children: [kO(yO), null === EO && (0, dO.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: lY("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== bY && (0, BY.jsxs)(BY.Fragment, {
-          children: [(0, BY.jsx)("div", {
+          children: kO("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== EO && (0, dO.jsxs)(dO.Fragment, {
+          children: [(0, dO.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: lY("auth:deleteAccountStoreSubscriptions")
-          }), (0, BY.jsx)(qY.b, {
+            children: kO("auth:deleteAccountStoreSubscriptions")
+          }), (0, dO.jsx)(nO.d, {
             className: "DeleteAccountSubtitleLinks",
-            links: bY.map((YY => {
+            links: EO.map((OO => {
               let {
-                store: QY,
-                managementUrl: bY
-              } = YY;
+                store: yO,
+                managementUrl: EO
+              } = OO;
               return {
-                ...VY[QY],
-                url: bY
+                ...BO[yO],
+                url: EO
               }
             }))
           })]
@@ -2401,426 +2401,426 @@ export const modules = {
       })
     }
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        deletion: QY
-      } = YY;
+        deletion: yO
+      } = OO;
       const {
-        t: bY,
-        selectedLanguage: lY
-      } = (0, vY.B)(), HY = YY => null === YY ? "" : (0, vY.e)(lY.code, QY.message, YY, {
+        t: EO,
+        selectedLanguage: kO
+      } = (0, zO.B)(), LO = OO => null === OO ? "" : (0, zO.h)(kO.code, yO.message, OO, {
         dateStyle: "medium"
       });
-      return (0, BY.jsxs)("div", {
+      return (0, dO.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [bY(QY.message, {
-          date: HY(QY.erasesAt),
-          until: HY(QY.keptUntil),
-          reviewDate: HY(QY.reviewAt)
-        }), (0, BY.jsx)("div", {
+        children: [EO(yO.message, {
+          date: LO(yO.erasesAt),
+          until: LO(yO.keptUntil),
+          reviewDate: LO(yO.reviewAt)
+        }), (0, dO.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: bY("auth:accountDeletionFooter")
+          children: EO("auth:accountDeletionFooter")
         })]
       })
     }
   },
-  38180: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => ZY
+  37875: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => hO
     });
-    var lY = bY(64),
-      HY = bY(16),
-      vY = bY(1192),
-      qY = bY(1517),
-      BY = bY(1203),
-      VY = bY(1197);
-    var yY = bY(9493),
-      pY = bY(1418);
+    var kO = EO(58),
+      LO = EO(21),
+      zO = EO(1069),
+      nO = EO(1358),
+      dO = EO(1085),
+      BO = EO(1077);
+    var HO = EO(9224),
+      QO = EO(1265);
 
-    function ZY() {
+    function hO() {
       const {
-        t: YY
-      } = (0, qY.B)(), {
-        clientEscMenuOptions: QY
-      } = (0, HY.o)(["clientEscMenuOptions"]), bY = (0, VY.n)(vY.p), ZY = (0, lY.useRef)({
+        t: OO
+      } = (0, nO.B)(), {
+        clientEscMenuOptions: yO
+      } = (0, LO.r)(["clientEscMenuOptions"]), EO = (0, BO.p)(zO.f), hO = (0, kO.useRef)({
         landscape: !1,
         portrait: !1
       });
-      ZY.current.landscape ||= (0, BY.c)(), ZY.current.portrait ||= (0, BY.d)();
-      const fY = function(YY, QY, bY) {
-        return YY ? QY ? ["portrait", "landscape"] : ["portrait"] : bY ? ["landscape", "portrait"] : ["landscape"]
-      }(bY, ZY.current.landscape, ZY.current.portrait);
-      return (0, pY.jsx)(pY.Fragment, {
-        children: fY.map((bY => {
-          const lY = function(YY) {
-              return "portrait" === YY ? "cameraFOVPortrait" : "cameraFOV"
-            }(bY),
-            qY = "portrait" === bY || fY.length > 1,
-            BY = YY("portrait" === bY ? "fovSettings:portrait" : "fovSettings:landscape");
-          return (0, pY.jsx)(yY.k, {
-            name: qY ? `${YY("settingsMenu:fieldOfView")} (${BY})` : YY("settingsMenu:fieldOfView"),
-            min: vY.h,
-            max: vY.g,
+      hO.current.landscape ||= (0, dO.b)(), hO.current.portrait ||= (0, dO.e)();
+      const VO = function(OO, yO, EO) {
+        return OO ? yO ? ["portrait", "landscape"] : ["portrait"] : EO ? ["landscape", "portrait"] : ["landscape"]
+      }(EO, hO.current.landscape, hO.current.portrait);
+      return (0, QO.jsx)(QO.Fragment, {
+        children: VO.map((EO => {
+          const kO = function(OO) {
+              return "portrait" === OO ? "cameraFOVPortrait" : "cameraFOV"
+            }(EO),
+            nO = "portrait" === EO || VO.length > 1,
+            dO = OO("portrait" === EO ? "fovSettings:portrait" : "fovSettings:landscape");
+          return (0, QO.jsx)(HO.i, {
+            name: nO ? `${OO("settingsMenu:fieldOfView")} (${dO})` : OO("settingsMenu:fieldOfView"),
+            min: zO.d,
+            max: zO.c,
             step: 1,
-            initValue: QY[lY],
-            onChange: YY => {
-              HY.d.setClientEscMenuOptions("cameraFOVPortrait" === lY ? {
-                cameraFOVPortrait: YY
+            initValue: yO[kO],
+            onChange: OO => {
+              LO.e.setClientEscMenuOptions("cameraFOVPortrait" === kO ? {
+                cameraFOVPortrait: OO
               } : {
-                cameraFOV: YY
+                cameraFOV: OO
               })
             }
-          }, bY)
+          }, EO)
         }))
       })
     }
   },
-  38205: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => CY
+  37897: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => tO
     });
-    var lY = bY(64),
-      HY = bY(16),
-      vY = bY(105),
-      qY = bY(6621),
-      BY = bY(1517),
-      VY = bY(38210),
-      yY = bY(1900),
-      pY = bY(1897),
-      ZY = bY(9493),
-      fY = bY(1418);
+    var kO = EO(58),
+      LO = EO(21),
+      zO = EO(92),
+      nO = EO(6444),
+      dO = EO(1358),
+      BO = EO(37905),
+      HO = EO(1768),
+      QO = EO(1759),
+      hO = EO(9224),
+      VO = EO(1265);
 
-    function CY() {
-      var YY;
+    function tO() {
+      var OO;
       const {
-        t: QY
-      } = (0, BY.B)(), {
-        clientEscMenuOptions: bY
-      } = (0, HY.o)(["clientEscMenuOptions"]), [vY, yY] = (0, lY.useState)(!1), [CY, FY] = (0, lY.useState)(!1), xY = () => {
-        yY((0, VY.u)()), FY((0, qY.i)("pixelScale"))
+        t: yO
+      } = (0, dO.B)(), {
+        clientEscMenuOptions: EO
+      } = (0, LO.r)(["clientEscMenuOptions"]), [zO, HO] = (0, kO.useState)(!1), [tO, wO] = (0, kO.useState)(!1), bO = () => {
+        HO((0, BO.u)()), wO((0, nO.e)("pixelScale"))
       };
-      (0, lY.useEffect)((() => (xY(), (0, VY.A)(xY))), []), (0, pY.e)("appManagerUpdated|clientEscMenuOptions", xY);
-      const KY = bY.pixelSmoothing && (CY || vY) ? (0, fY.jsx)(oY, {
-        on: !CY
+      (0, kO.useEffect)((() => (bO(), (0, BO.E)(bO))), []), (0, QO.g)("appManagerUpdated|clientEscMenuOptions", bO);
+      const DO = EO.pixelSmoothing && (tO || zO) ? (0, VO.jsx)(gO, {
+        on: !tO
       }) : null;
-      return (0, fY.jsx)(ZY.k, {
-        name: QY("settingsMenu:pixelScale"),
+      return (0, VO.jsx)(hO.i, {
+        name: yO("settingsMenu:pixelScale"),
         min: 1,
         max: 8,
         step: 1,
-        initValue: null !== (YY = bY.pixelScale) && void 0 !== YY ? YY : 1,
-        onChange: YY => {
-          const QY = YY !== HY.d.get("clientEscMenuOptions").pixelScale || (0, VY.t)();
-          QY && (0, qY.k)("pixelScale"), HY.d.setClientEscMenuOptions({
-            pixelScale: YY
-          }), QY && (0, VY.f)()
+        initValue: null !== (OO = EO.pixelScale) && void 0 !== OO ? OO : 1,
+        onChange: OO => {
+          const yO = OO !== LO.e.get("clientEscMenuOptions").pixelScale || (0, BO.q)();
+          yO && (0, nO.i)("pixelScale"), LO.e.setClientEscMenuOptions({
+            pixelScale: OO
+          }), yO && (0, BO.f)()
         },
-        circleInfoText: QY("settingsMenu:pixelScaleInfo"),
-        note: vY ? QY("settingsMenu:pixelScaleLowered") : void 0,
-        format: YY => `${YY}x`,
-        labelAction: KY
+        circleInfoText: yO("settingsMenu:pixelScaleInfo"),
+        note: zO ? yO("settingsMenu:pixelScaleLowered") : void 0,
+        format: OO => `${OO}x`,
+        labelAction: DO
       })
     }
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        on: QY
-      } = YY;
+        on: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, BY.B)();
-      return (0, fY.jsx)(yY.Y, {
-        ariaLabel: bY("settingsMenu:pixelScaleAutoLabel"),
-        active: QY,
-        pressed: QY,
+        t: EO
+      } = (0, dO.B)();
+      return (0, VO.jsx)(HO.X, {
+        ariaLabel: EO("settingsMenu:pixelScaleAutoLabel"),
+        active: yO,
+        pressed: yO,
         onClick: () => {
-          QY ? (0, qY.k)("pixelScale") : ((0, qY.e)("pixelScale"), HY.d.setClientEscMenuOptions({
-            pixelScale: (0, vY.getDeviceDefaultPixelScale)()
-          })), (0, VY.f)()
+          yO ? (0, nO.i)("pixelScale") : ((0, nO.b)("pixelScale"), LO.e.setClientEscMenuOptions({
+            pixelScale: (0, zO.getDeviceDefaultPixelScale)()
+          })), (0, BO.f)()
         },
-        children: bY("settingsMenu:pixelScaleAuto")
+        children: EO("settingsMenu:pixelScaleAuto")
       })
     }
   },
-  38175: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => CY
+  37865: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => tO
     });
-    var lY = bY(64),
-      HY = bY(1517),
-      vY = bY(16),
-      qY = bY(1897),
-      BY = bY(3034),
-      VY = bY(3025),
-      yY = bY(2860),
-      pY = bY(1900),
-      ZY = bY(1418);
-    const fY = {
+    var kO = EO(58),
+      LO = EO(1358),
+      zO = EO(21),
+      nO = EO(1759),
+      dO = EO(2955),
+      BO = EO(2944),
+      HO = EO(2762),
+      QO = EO(1768),
+      hO = EO(1265);
+    const VO = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function CY() {
+    function tO() {
       const {
-        t: YY
-      } = (0, HY.B)(), QY = (0, yY.e)(), {
-        mobilePushNotificationsCanAsk: bY
-      } = (0, vY.o)(["mobilePushNotificationsCanAsk"]), [CY, oY] = (0, lY.useState)(null), [FY, xY] = (0, lY.useState)(!1), [KY, eY] = (0, lY.useState)(null), [DY, GY] = (0, lY.useState)(!1), AY = (0, lY.useCallback)((() => {
-        (0, BY.b)().then((YY => {
-          QY.current && (oY(YY), xY(!1))
-        })).catch((YY => {
-          console.error("Failed to load push notification targets:", YY), QY.current && xY(!0)
+        t: OO
+      } = (0, LO.B)(), yO = (0, HO.e)(), {
+        mobilePushNotificationsCanAsk: EO
+      } = (0, zO.r)(["mobilePushNotificationsCanAsk"]), [tO, gO] = (0, kO.useState)(null), [wO, bO] = (0, kO.useState)(!1), [DO, UO] = (0, kO.useState)(null), [RO, KO] = (0, kO.useState)(!1), cO = (0, kO.useCallback)((() => {
+        (0, dO.c)().then((OO => {
+          yO.current && (gO(OO), bO(!1))
+        })).catch((OO => {
+          console.error("Failed to load push notification targets:", OO), yO.current && bO(!0)
         }))
-      }), [QY]), LY = (0, lY.useCallback)((() => {
-        (0, VY.d)().then((YY => {
-          QY.current && eY((() => YY))
+      }), [yO]), FO = (0, kO.useCallback)((() => {
+        (0, BO.f)().then((OO => {
+          yO.current && UO((() => OO))
         }))
-      }), [QY]);
-      (0, lY.useEffect)((() => {
-        AY()
-      }), [AY]), (0, lY.useEffect)((() => {
-        LY()
-      }), [LY, bY]), (0, qY.e)(BY.g, AY);
-      const mY = null === CY ? [] : Object.keys(fY).filter((YY => CY[YY] > 0));
-      return (0, ZY.jsxs)("div", {
+      }), [yO]);
+      (0, kO.useEffect)((() => {
+        cO()
+      }), [cO]), (0, kO.useEffect)((() => {
+        FO()
+      }), [FO, EO]), (0, nO.g)(dO.i, cO);
+      const fO = null === tO ? [] : Object.keys(VO).filter((OO => tO[OO] > 0));
+      return (0, hO.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, ZY.jsx)("div", {
+        children: [(0, hO.jsx)("div", {
           className: "SliderText",
-          children: YY("notificationSettings:pushNotifications")
-        }), null === CY && FY && (0, ZY.jsx)("div", {
+          children: OO("notificationSettings:pushNotifications")
+        }), null === tO && wO && (0, hO.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: YY("notificationSettings:pushTargetsLoadFailed")
-        }), null !== CY && 0 === mY.length && (0, ZY.jsx)("div", {
+          children: OO("notificationSettings:pushTargetsLoadFailed")
+        }), null !== tO && 0 === fO.length && (0, hO.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: YY("notificationSettings:pushTargetsNone")
-        }), mY.length > 0 && (0, ZY.jsx)("ul", {
+          children: OO("notificationSettings:pushTargetsNone")
+        }), fO.length > 0 && (0, hO.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: mY.map((QY => {
-            var bY;
-            return (0, ZY.jsx)("li", {
-              children: YY(fY[QY], {
-                count: null !== (bY = null === CY || void 0 === CY ? void 0 : CY[QY]) && void 0 !== bY ? bY : 0
+          children: fO.map((yO => {
+            var EO;
+            return (0, hO.jsx)("li", {
+              children: OO(VO[yO], {
+                count: null !== (EO = null === tO || void 0 === tO ? void 0 : tO[yO]) && void 0 !== EO ? EO : 0
               })
-            }, QY)
+            }, yO)
           }))
-        }), null !== KY && (0, ZY.jsx)(pY.e, {
+        }), null !== DO && (0, hO.jsx)(QO.d, {
           className: "PushNotificationSettingsButton",
-          loading: DY,
+          loading: RO,
           onClick: () => {
-            GY(!0), KY().catch((YY => {
-              console.error("Failed to turn on push notifications:", YY)
+            KO(!0), DO().catch((OO => {
+              console.error("Failed to turn on push notifications:", OO)
             })).finally((() => {
-              QY.current && (GY(!1), LY())
+              yO.current && (KO(!1), FO())
             }))
           },
-          children: YY("notificationSettings:pushTurnOn")
+          children: OO("notificationSettings:pushTurnOn")
         })]
       })
     }
   },
-  38119: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => ZY
+  37802: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => hO
     });
-    var lY = bY(64),
-      HY = bY(2623),
-      vY = bY(1517),
-      qY = bY(4997),
-      BY = bY(5030),
-      VY = bY(4079),
-      yY = bY(1900),
-      pY = bY(1418);
+    var kO = EO(58),
+      LO = EO(2531),
+      zO = EO(1358),
+      nO = EO(4881),
+      dO = EO(4919),
+      BO = EO(3990),
+      HO = EO(1768),
+      QO = EO(1265);
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        subscribable: QY,
-        days: bY,
-        price: ZY,
-        buying: fY,
-        onBuyDays: CY
-      } = YY;
+        subscribable: yO,
+        days: EO,
+        price: hO,
+        buying: VO,
+        onBuyDays: tO
+      } = OO;
       const {
-        t: oY
-      } = (0, vY.B)(), [FY, xY] = (0, lY.useState)(HY.subscriptionsSold), KY = (0, qY.e)(QY && FY);
-      return (0, pY.jsxs)(pY.Fragment, {
-        children: [QY && (0, pY.jsx)("div", {
+        t: gO
+      } = (0, zO.B)(), [wO, bO] = (0, kO.useState)(LO.subscriptionsSold), DO = (0, nO.i)(yO && wO);
+      return (0, QO.jsxs)(QO.Fragment, {
+        children: [yO && (0, QO.jsx)("div", {
           className: "AccountSettingsHyperRankSubscribe",
-          children: (0, pY.jsx)(BY.d, {
-            onOfferedChange: xY,
+          children: (0, QO.jsx)(dO.e, {
+            onOfferedChange: bO,
             source: "accountSettings"
           })
-        }), KY && (0, pY.jsx)(qY.c, {
-          days: bY,
-          price: ZY,
-          disabled: fY,
-          onClick: CY
-        }), !KY && (0, pY.jsxs)(yY.n, {
+        }), DO && (0, QO.jsx)(nO.e, {
+          days: EO,
+          price: hO,
+          disabled: VO,
+          onClick: tO
+        }), !DO && (0, QO.jsxs)(HO.j, {
           className: "AccountSettingsHyperRankProlong",
-          loading: fY,
-          onClick: CY,
-          children: [(0, pY.jsx)(VY.k, {}), oY("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-            days: bY,
-            price: ZY
+          loading: VO,
+          onClick: tO,
+          children: [(0, QO.jsx)(BO.h, {}), gO("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+            days: EO,
+            price: hO
           })]
         })]
       })
     }
   },
-  38302: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => GY
+  38012: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => KO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1900),
-      BY = bY(38307),
-      VY = bY(2547),
-      yY = bY(2596),
-      pY = bY(6310),
-      ZY = bY(16),
-      fY = bY(1393),
-      CY = bY(2506),
-      oY = bY(9493),
-      FY = bY(4158),
-      xY = bY(38313),
-      KY = bY(12191),
-      eY = bY(1150),
-      DY = bY(1418);
-    const GY = (0, lY.memo)((function() {
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1768),
+      dO = EO(38018),
+      BO = EO(2436),
+      HO = EO(2498),
+      QO = EO(6153),
+      hO = EO(21),
+      VO = EO(1235),
+      tO = EO(2400),
+      gO = EO(9224),
+      wO = EO(4082),
+      bO = EO(38027),
+      DO = EO(11939),
+      UO = EO(1030),
+      RO = EO(1265);
+    const KO = (0, kO.memo)((function() {
       const {
-        clientEscMenuOptions: YY
-      } = (0, ZY.o)(["clientEscMenuOptions"]), {
-        recording: QY,
-        clipping: bY,
-        hasClipBuffer: HY
-      } = (0, yY.k)("replayRecorder"), GY = (0, yY.h)("connectedGame", (YY => YY.replay)), AY = (0, pY.j)(), LY = !1 === (0, FY.k)("canRecordReplays"), mY = !(0, xY.j)();
-      (0, lY.useEffect)((() => {
-        VY.gameBridge.send("setRecorderPrefs", {
-          clipping: YY.enableClipping,
-          clipSeconds: YY.clipDurationSeconds
+        clientEscMenuOptions: OO
+      } = (0, hO.r)(["clientEscMenuOptions"]), {
+        recording: yO,
+        clipping: EO,
+        hasClipBuffer: LO
+      } = (0, HO.k)("replayRecorder"), KO = (0, HO.h)("connectedGame", (OO => OO.replay)), cO = (0, QO.l)(), FO = !1 === (0, wO.k)("canRecordReplays"), fO = !(0, bO.j)();
+      (0, kO.useEffect)((() => {
+        BO.gameBridge.send("setRecorderPrefs", {
+          clipping: OO.enableClipping,
+          clipSeconds: OO.clipDurationSeconds
         })
-      }), [YY.enableClipping, YY.clipDurationSeconds]);
-      const PY = AY || GY,
-        rY = !PY && !LY && !mY,
-        jY = QY || rY,
-        cY = rY,
-        hY = cY && bY && !QY;
+      }), [OO.enableClipping, OO.clipDurationSeconds]);
+      const GO = cO || KO,
+        ZO = !GO && !FO && !fO,
+        vO = yO || ZO,
+        JO = ZO,
+        pO = JO && EO && !yO;
 
-      function wY() {
-        jY && VY.gameBridge.send("toggleRecording", null)
+      function mO() {
+        vO && BO.gameBridge.send("toggleRecording", null)
       }
-      return (0, DY.jsxs)("div", {
+      return (0, RO.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, DY.jsxs)("div", {
+        children: [(0, RO.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, DY.jsx)("div", {
+          children: [(0, RO.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: QY ? (0, DY.jsxs)(DY.Fragment, {
-              children: [(0, DY.jsxs)(qY.R, {
+            children: yO ? (0, RO.jsxs)(RO.Fragment, {
+              children: [(0, RO.jsxs)(nO.N, {
                 className: "ReplayViewerCategoryButton",
-                onClick: wY,
-                disabled: !jY,
-                children: [(0, DY.jsx)("span", {
+                onClick: mO,
+                disabled: !vO,
+                children: [(0, RO.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, DY.jsx)(CY.b, {
+                }), (0, RO.jsx)(tO.c, {
                   noaAction: "recordGame"
                 })]
-              }), (0, DY.jsx)(BY.d, {
+              }), (0, RO.jsx)(dO.d, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, DY.jsxs)(qY.e, {
+            }) : (0, RO.jsxs)(nO.d, {
               className: "ReplayViewerCategoryButton",
-              onClick: wY,
-              disabled: !jY,
-              children: [(0, DY.jsx)("span", {
+              onClick: mO,
+              disabled: !vO,
+              children: [(0, RO.jsx)("span", {
                 children: "Start Recording"
-              }), (0, DY.jsx)(CY.b, {
+              }), (0, RO.jsx)(tO.c, {
                 noaAction: "recordGame"
               })]
             })
-          }), mY && (0, DY.jsx)("div", {
+          }), fO && (0, RO.jsx)("div", {
             className: "ReplayViewerCategoryHint",
-            children: KY.e.appCantSave.text
-          }), LY && !mY && (0, DY.jsx)("div", {
+            children: DO.c.appCantSave.text
+          }), FO && !fO && (0, RO.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), PY && !QY && !mY && (0, DY.jsx)("div", {
+          }), GO && !yO && !fO && (0, RO.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, DY.jsxs)("div", {
+        }), (0, RO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, DY.jsx)(oY.c, {
+          children: [(0, RO.jsx)(gO.d, {
             label: "Enable clipping",
-            checked: YY.enableClipping,
-            disabled: !cY,
-            onClick: function(YY) {
-              cY && ZY.d.setClientEscMenuOptions({
-                enableClipping: YY
+            checked: OO.enableClipping,
+            disabled: !JO,
+            onClick: function(OO) {
+              JO && hO.e.setClientEscMenuOptions({
+                enableClipping: OO
               })
             },
-            className: vY()({
-              SettingBoxDisabled: !cY
+            className: zO()({
+              SettingBoxDisabled: !JO
             })
-          }), (0, DY.jsx)(oY.k, {
+          }), (0, RO.jsx)(gO.i, {
             name: "Clip duration (seconds)",
-            min: eY.n,
-            max: eY.k,
-            step: eY.e,
-            initValue: YY.clipDurationSeconds,
-            onChange: function(YY) {
-              ZY.d.setClientEscMenuOptions({
-                clipDurationSeconds: YY
+            min: UO.o,
+            max: UO.k,
+            step: UO.d,
+            initValue: OO.clipDurationSeconds,
+            onChange: function(OO) {
+              hO.e.setClientEscMenuOptions({
+                clipDurationSeconds: OO
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !cY || !YY.enableClipping
+            disabled: !JO || !OO.enableClipping
           })]
-        }), (0, DY.jsxs)("div", {
+        }), (0, RO.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, DY.jsxs)(qY.e, {
+          children: [(0, RO.jsxs)(nO.d, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              hY && VY.gameBridge.send("saveClip", null)
+              pO && BO.gameBridge.send("saveClip", null)
             },
-            disabled: !hY,
-            children: [(0, DY.jsx)("span", {
+            disabled: !pO,
+            children: [(0, RO.jsx)("span", {
               children: "Record clip"
-            }), (0, DY.jsx)(CY.b, {
+            }), (0, RO.jsx)(tO.c, {
               noaAction: "recordClip"
             })]
-          }), YY.enableClipping && !HY && cY && !QY && (0, DY.jsx)("div", {
+          }), OO.enableClipping && !LO && JO && !yO && (0, RO.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), QY && (0, DY.jsx)("div", {
+          }), yO && (0, RO.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, DY.jsxs)("div", {
+        }), (0, RO.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, DY.jsxs)(qY.e, {
+          children: [(0, RO.jsxs)(nO.d, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, pY.h)(!0), fY.c.close()
+              (0, QO.k)(!0), VO.c.close()
             },
-            disabled: AY,
-            children: [(0, DY.jsx)("span", {
+            disabled: cO,
+            children: [(0, RO.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, DY.jsx)(CY.b, {
+            }), (0, RO.jsx)(tO.c, {
               noaAction: "replayViewerOpen"
             })]
-          }), AY && (0, DY.jsx)("div", {
+          }), cO && (0, RO.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, DY.jsxs)("div", {
+        }), (0, RO.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, DY.jsx)("div", {
+          children: [(0, RO.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, DY.jsx)("iframe", {
+          }), (0, RO.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -2832,226 +2832,226 @@ export const modules = {
       })
     }))
   },
-  37999: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => KY,
-      f: () => CY,
-      g: () => xY,
-      h: () => FY,
-      j: () => eY
+  37684: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => DO,
+      f: () => tO,
+      j: () => bO,
+      k: () => wO,
+      l: () => UO
     });
-    var lY = bY(2494),
-      HY = bY(38006),
-      vY = bY(739),
-      qY = bY(16),
-      BY = bY(2547),
-      VY = bY(6617),
-      yY = bY(29),
-      pY = bY(6496);
-    const ZY = new Map([
+    var kO = EO(2382),
+      LO = EO(37686),
+      zO = EO(692),
+      nO = EO(21),
+      dO = EO(2436),
+      BO = EO(6435),
+      HO = EO(32),
+      QO = EO(6311);
+    const hO = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function fY(YY) {
-      return ZY.has(YY) ? BY.gameBridge.lookup("lG", null) : null
+    function VO(OO) {
+      return hO.has(OO) ? dO.gameBridge.lookup("GK", null) : null
     }
 
-    function CY(YY) {
-      if (!(0, vY.E)(qY.d.get("clientEscMenuOptions")[YY])) return qY.d.get("clientEscMenuOptions")[YY];
-      const QY = fY(YY);
-      return null !== QY ? QY[ZY.get(YY)] : yY.k.getItem(YY)
+    function tO(OO) {
+      if (!(0, zO.C)(nO.e.get("clientEscMenuOptions")[OO])) return nO.e.get("clientEscMenuOptions")[OO];
+      const yO = VO(OO);
+      return null !== yO ? yO[hO.get(OO)] : HO.i.getItem(OO)
     }
 
-    function oY(YY, QY, bY) {
-      return null !== bY && YY >= QY && bY > YY
+    function gO(OO, yO, EO) {
+      return null !== EO && OO >= yO && EO > OO
     }
 
-    function FY(YY) {
-      let QY, bY = null;
-      const qY = {
-        own(qY) {
-          const BY = function(YY, QY) {
-            if ((0, vY.E)(yY.k.getItem(YY))) return null;
-            const bY = "vertical" === ZY.get(YY) ? 1 : 0;
-            return (0, lY.g)((0, VY.h)()[bY], QY[bY], (0, HY.d)(QY)[bY])
-          }(YY, qY);
-          return void 0 !== QY && BY === QY || (bY = BY), bY
+    function wO(OO) {
+      let yO, EO = null;
+      const nO = {
+        own(nO) {
+          const dO = function(OO, yO) {
+            if ((0, zO.C)(HO.i.getItem(OO))) return null;
+            const EO = "vertical" === hO.get(OO) ? 1 : 0;
+            return (0, kO.c)((0, BO.g)()[EO], yO[EO], (0, LO.c)(yO)[EO])
+          }(OO, nO);
+          return void 0 !== yO && dO === yO || (EO = dO), EO
         },
-        toSave(YY, bY, lY) {
-          const HY = qY.own(lY);
-          return QY = oY(YY, bY, HY) ? HY : YY, QY
+        toSave(OO, EO, kO) {
+          const LO = nO.own(kO);
+          return yO = gO(OO, EO, LO) ? LO : OO, yO
         }
       };
-      return qY
+      return nO
     }
 
-    function xY(YY, QY, bY) {
-      return lY => {
-        const HY = QY.own(bY);
-        return oY(lY, YY, HY) ? `\u2066${`${HY}\xa0\u2192\xa0${lY}`}\u2069` : String(lY)
+    function bO(OO, yO, EO) {
+      return kO => {
+        const LO = yO.own(EO);
+        return gO(kO, OO, LO) ? `\u2066${`${LO}\xa0\u2192\xa0${kO}`}\u2069` : String(kO)
       }
     }
 
-    function KY(YY, QY) {
-      return !0 === YY.showFog && YY.fogChunkDistance > QY
+    function DO(OO, yO) {
+      return !0 === OO.showFog && OO.fogChunkDistance > yO
     }
 
-    function eY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : QY;
-      if ("useTouchControls" === YY) return void(0, pY.d)(QY);
-      YY in qY.d.get("clientEscMenuOptions") && qY.d.setClientEscMenuOptions({
-        [YY]: QY
+    function UO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : yO;
+      if ("useTouchControls" === OO) return void(0, QO.b)(yO);
+      OO in nO.e.get("clientEscMenuOptions") && nO.e.setClientEscMenuOptions({
+        [OO]: yO
       });
-      const lY = fY(YY);
-      null !== lY && BY.gameBridge.send("setChunkAddDistance", {
-        ...lY,
-        [ZY.get(YY)]: QY
-      }), yY.k.setItem(YY, bY)
+      const kO = VO(OO);
+      null !== kO && dO.gameBridge.send("setChunkAddDistance", {
+        ...kO,
+        [hO.get(OO)]: yO
+      }), HO.i.setItem(OO, EO)
     }
   },
-  38189: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  37881: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => LO
     });
-    var lY = bY(38198);
+    var kO = EO(37890);
 
-    function HY(YY, QY, bY, HY, vY, qY) {
-      return qY ? {
+    function LO(OO, yO, EO, LO, zO, nO) {
+      return nO ? {
         translationKey: "ios27WebGpuPause:graphicsLabel",
         checked: !1,
         disabled: !0
-      } : (0, lY.d)(bY, HY) && !0 === QY ? {
+      } : (0, kO.d)(EO, LO) && !0 === yO ? {
         translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
         checked: !0,
         disabled: !0
       } : {
-        translationKey: !1 !== QY ? "settingsMenu:newWebGpu" : vY ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-        checked: YY && !1 !== QY,
-        disabled: !0 !== QY
+        translationKey: !1 !== yO ? "settingsMenu:newWebGpu" : zO ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+        checked: OO && !1 !== yO,
+        disabled: !0 !== yO
       }
     }
   },
-  38374: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => jl
+  38075: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => vk
     });
-    var lY = bY(1587),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1393),
-      BY = bY(1900),
-      VY = bY(438),
-      yY = bY(5223),
-      pY = bY(105),
-      ZY = bY(11898),
-      fY = bY(2547),
-      CY = bY(2596),
-      oY = bY(38383),
-      FY = bY(446),
-      xY = bY(38394),
-      KY = bY(1760),
-      eY = bY(6057),
-      DY = bY(739),
-      GY = bY(1813),
-      AY = bY(2676),
-      LY = bY(7568),
-      mY = bY(1418);
+    var kO = EO(1431),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1235),
+      dO = EO(1768),
+      BO = EO(399),
+      HO = EO(5107),
+      QO = EO(92),
+      hO = EO(11658),
+      VO = EO(2436),
+      tO = EO(2498),
+      gO = EO(38077),
+      wO = EO(404),
+      bO = EO(38087),
+      DO = EO(1603),
+      UO = EO(5922),
+      RO = EO(692),
+      KO = EO(1674),
+      cO = EO(2574),
+      FO = EO(7374),
+      fO = EO(1265);
 
-    function PY(YY) {
+    function GO(OO) {
       let {
-        item: QY,
-        size: bY
-      } = YY;
+        item: yO,
+        size: EO
+      } = OO;
       const {
-        image: lY,
-        schematicId: HY,
-        imageColour: vY
-      } = QY;
-      if (HY) return (0, mY.jsx)("div", {
+        image: kO,
+        schematicId: LO,
+        imageColour: zO
+      } = yO;
+      if (LO) return (0, fO.jsx)("div", {
         className: "ShopSchematic",
-        style: bY && {
-          width: `${bY.width}rem`,
-          height: `${bY.height}rem`
+        style: EO && {
+          width: `${EO.width}rem`,
+          height: `${EO.height}rem`
         },
-        children: (0, mY.jsx)(LY.c, {
+        children: (0, fO.jsx)(FO.b, {
           game: {
-            schematicId: HY
+            schematicId: LO
           }
         })
       });
-      var qY, BY, VY;
-      if ((0, AY.f)(lY)) return bY ? (0, mY.jsx)("div", {
+      var nO, dO, BO;
+      if ((0, cO.g)(kO)) return EO ? (0, fO.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${bY.width}rem`,
+          minWidth: `${EO.width}rem`,
           height: "0",
-          minHeight: `${bY.height}rem`
+          minHeight: `${EO.height}rem`
         },
-        children: (0, mY.jsx)(AY.d, {
-          itemName: lY,
-          amount: null !== (qY = QY.amount) && void 0 !== qY ? qY : 0,
-          amountFontSize: bY.height / 4 + "rem",
-          enchantmentTier: null === (BY = QY.enchant) || void 0 === BY ? void 0 : BY.tier
+        children: (0, fO.jsx)(cO.c, {
+          itemName: kO,
+          amount: null !== (nO = yO.amount) && void 0 !== nO ? nO : 0,
+          amountFontSize: EO.height / 4 + "rem",
+          enchantmentTier: null === (dO = yO.enchant) || void 0 === dO ? void 0 : dO.tier
         })
-      }) : (0, mY.jsx)(AY.d, {
-        itemName: lY,
+      }) : (0, fO.jsx)(cO.c, {
+        itemName: kO,
         amount: 0,
-        enchantmentTier: null === (VY = QY.enchant) || void 0 === VY ? void 0 : VY.tier
+        enchantmentTier: null === (BO = yO.enchant) || void 0 === BO ? void 0 : BO.tier
       });
-      const yY = lY.slice(-4);
-      return ".jpg" === yY || ".png" === yY ? (0, mY.jsx)(rY, {
-        image: lY,
-        width: null === bY || void 0 === bY ? void 0 : bY.width
-      }) : (0, mY.jsx)(GY.e, {
-        name: lY,
+      const HO = kO.slice(-4);
+      return ".jpg" === HO || ".png" === HO ? (0, fO.jsx)(ZO, {
+        image: kO,
+        width: null === EO || void 0 === EO ? void 0 : EO.width
+      }) : (0, fO.jsx)(KO.c, {
+        name: kO,
         className: "SelectedItemImage",
         style: {
-          color: vY
+          color: zO
         }
       })
     }
 
-    function rY(YY) {
+    function ZO(OO) {
       let {
-        image: QY,
-        width: bY
-      } = YY;
+        image: yO,
+        width: EO
+      } = OO;
       const {
-        gameNameWithVariation: lY
-      } = (0, CY.k)("connectedGame"), HY = QY.endsWith(".jpg");
-      return (0, mY.jsx)("img", {
-        className: vY()({
-          ShopPixelImage: !HY
+        gameNameWithVariation: kO
+      } = (0, tO.k)("connectedGame"), LO = yO.endsWith(".jpg");
+      return (0, fO.jsx)("img", {
+        className: zO()({
+          ShopPixelImage: !LO
         }),
-        style: void 0 === bY ? void 0 : {
-          width: `${HY?1.6*bY:bY}rem`,
+        style: void 0 === EO ? void 0 : {
+          width: `${LO?1.6*EO:EO}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,FY.Wb)(lY)}/${QY}`,
-        alt: QY,
+        src: `/textures/games/${(0,wO.Cb)(kO)}/${yO}`,
+        alt: yO,
         draggable: !1
       })
     }
-    var jY = bY(18),
-      cY = bY(1897),
-      hY = bY(4158),
-      wY = bY(2750),
-      dY = bY(38068),
-      gY = bY(2503),
-      zY = bY(38401),
-      iY = bY(2213),
-      uY = bY(64),
-      OY = bY(1517),
-      WY = bY(1574),
-      tY = bY(425),
-      EY = bY(2193),
-      UY = bY(12006),
-      NY = bY(4179),
-      IY = bY(4186),
-      sY = bY(38403);
-    const nY = [{
+    var vO = EO(24),
+      JO = EO(1759),
+      pO = EO(4082),
+      mO = EO(2648),
+      jO = EO(37742),
+      sO = EO(2391),
+      oO = EO(38089),
+      iO = EO(2086),
+      lO = EO(58),
+      TO = EO(1358),
+      uO = EO(1409),
+      qO = EO(393),
+      xO = EO(2070),
+      NO = EO(11763),
+      IO = EO(4096),
+      YO = EO(4102),
+      XO = EO(38092);
+    const aO = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -3065,264 +3065,264 @@ export const modules = {
       suffix: "K"
     }];
 
-    function MY(YY) {
+    function CO(OO) {
       for (const {
-          threshold: QY,
-          suffix: bY
+          threshold: yO,
+          suffix: EO
         }
-        of nY)
-        if (YY >= QY) {
-          const lY = YY / QY;
-          return lY >= 100 ? `${Math.floor(lY)}${bY}` : lY >= 10 ? `${lY.toFixed(1).replace(/\.0$/,"")}${bY}` : `${lY.toFixed(2).replace(/\.?0+$/,"")}${bY}`
-        } return String(YY)
+        of aO)
+        if (OO >= yO) {
+          const kO = OO / yO;
+          return kO >= 100 ? `${Math.floor(kO)}${EO}` : kO >= 10 ? `${kO.toFixed(1).replace(/\.0$/,"")}${EO}` : `${kO.toFixed(2).replace(/\.?0+$/,"")}${EO}`
+        } return String(OO)
     }
-    var aY = bY(1914),
-      XY = bY(4846);
-    const TY = {
+    var PO = EO(1772),
+      rO = EO(4740);
+    const WO = {
         normal: "0.8em",
         big: "1em"
       },
-      RY = (0, uY.memo)((function(YY) {
+      AO = (0, lO.memo)((function(OO) {
         let {
-          item: QY,
-          amount: bY = 0,
-          size: lY = "normal",
-          tier: HY = null
-        } = YY;
-        return (0, mY.jsx)("div", {
-          className: vY()("SmpSlot", `SmpSlot-${lY}`),
-          children: QY && (0, mY.jsx)(AY.d, {
-            itemName: QY,
-            amount: bY > 1 ? bY : 0,
-            amountFontSize: TY[lY],
-            enchantmentTier: HY
+          item: yO,
+          amount: EO = 0,
+          size: kO = "normal",
+          tier: LO = null
+        } = OO;
+        return (0, fO.jsx)("div", {
+          className: zO()("SmpSlot", `SmpSlot-${kO}`),
+          children: yO && (0, fO.jsx)(cO.c, {
+            itemName: yO,
+            amount: EO > 1 ? EO : 0,
+            amountFontSize: WO[kO],
+            enchantmentTier: LO
           })
         })
       }));
 
-    function SY(YY) {
+    function eO(OO) {
       let {
-        enchant: QY
-      } = YY;
-      const bY = QY ? (0, oY.i)(QY.enchantments) : [];
-      return 0 === bY.length ? null : (0, mY.jsx)("small", {
+        enchant: yO
+      } = OO;
+      const EO = yO ? (0, gO.f)(yO.enchantments) : [];
+      return 0 === EO.length ? null : (0, fO.jsx)("small", {
         className: "SmpEnchantments",
-        children: bY.map((YY => {
-          let [bY, lY] = YY;
-          return (0, mY.jsxs)("span", {
-            children: [(0, mY.jsx)(gY.b, {
+        children: EO.map((OO => {
+          let [EO, kO] = OO;
+          return (0, fO.jsxs)("span", {
+            children: [(0, fO.jsx)(sO.b, {
               text: [{
-                icon: (0, oY.f)(bY, null === QY || void 0 === QY ? void 0 : QY.enchantmentData)
+                icon: (0, gO.d)(EO, null === yO || void 0 === yO ? void 0 : yO.enchantmentData)
               }]
-            }), (0, oY.h)(bY, lY)]
-          }, bY)
+            }), (0, gO.e)(EO, kO)]
+          }, EO)
         }))
       })
     }
 
-    function JY(YY) {
+    function SO(OO) {
       let {
-        amount: QY,
-        exact: bY = !1,
-        className: lY
-      } = YY;
-      return (0, mY.jsxs)("span", {
-        className: vY()("SmpGold", lY),
-        children: [(0, mY.jsx)("span", {
+        amount: yO,
+        exact: EO = !1,
+        className: kO
+      } = OO;
+      return (0, fO.jsxs)("span", {
+        className: zO()("SmpGold", kO),
+        children: [(0, fO.jsx)("span", {
           className: "SmpCoin",
-          children: (0, mY.jsx)(AY.d, {
+          children: (0, fO.jsx)(cO.c, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), bY ? QY.toLocaleString("en-US") : MY(QY)]
+        }), EO ? yO.toLocaleString("en-US") : CO(yO)]
       })
     }
 
-    function kY(YY) {
+    function MO(OO) {
       let {
-        count: QY = 5,
-        grid: bY = !1
-      } = YY;
-      return (0, mY.jsx)("div", {
-        className: bY ? "SmpCardGrid" : "SmpList",
+        count: yO = 5,
+        grid: EO = !1
+      } = OO;
+      return (0, fO.jsx)("div", {
+        className: EO ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: QY
-        }, ((YY, QY) => (0, mY.jsxs)("div", {
-          className: vY()(bY ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, mY.jsx)("div", {
-            className: vY()("SmpSlot", bY ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, mY.jsxs)("div", {
+          length: yO
+        }, ((OO, yO) => (0, fO.jsxs)("div", {
+          className: zO()(EO ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, fO.jsx)("div", {
+            className: zO()("SmpSlot", EO ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, fO.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, mY.jsx)("b", {}), (0, mY.jsx)("small", {})]
-          }), (0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("b", {}), (0, fO.jsx)("small", {})]
+          }), (0, fO.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, QY)))
+        }, yO)))
       })
     }
 
-    function YQ(YY) {
+    function Oy(OO) {
       let {
-        title: QY,
-        children: bY
-      } = YY;
-      return (0, mY.jsxs)(lY.c, {
+        title: yO,
+        children: EO
+      } = OO;
+      return (0, fO.jsxs)(kO.b, {
         level: 2,
         surface: "raised",
         className: "SmpEmpty",
-        children: [(0, mY.jsx)("b", {
-          children: QY
-        }), bY && (0, mY.jsx)("small", {
-          children: bY
+        children: [(0, fO.jsx)("b", {
+          children: yO
+        }), EO && (0, fO.jsx)("small", {
+          children: EO
         })]
       })
     }
 
-    function QQ(YY) {
+    function yy(OO) {
       let {
-        entry: QY
-      } = YY;
-      return (0, mY.jsx)(YQ, {
-        title: (0, mY.jsx)(gY.b, {
-          text: QY.item.customTitle
+        entry: yO
+      } = OO;
+      return (0, fO.jsx)(Oy, {
+        title: (0, fO.jsx)(sO.b, {
+          text: yO.item.customTitle
         }),
-        children: (0, mY.jsx)(gY.b, {
-          text: QY.item.description
+        children: (0, fO.jsx)(sO.b, {
+          text: yO.item.description
         })
       })
     }
 
-    function bQ(YY) {
-      return (0, mY.jsx)(XY.e, {
-        ...YY,
-        className: vY()("SmpChoice", YY.className),
+    function Ey(OO) {
+      return (0, fO.jsx)(rO.c, {
+        ...OO,
+        className: zO()("SmpChoice", OO.className),
         reselectable: !0
       })
     }
 
-    function lQ() {
-      return (0, mY.jsx)("span", {
+    function ky() {
+      return (0, fO.jsx)("span", {
         className: "SmpLoader",
-        children: (0, mY.jsx)(aY.d, {})
+        children: (0, fO.jsx)(PO.d, {})
       })
     }
 
-    function HQ(YY) {
+    function Ly(OO) {
       let {
-        value: QY,
-        onChange: bY,
-        min: lY = 1,
-        max: HY,
-        step: vY = 1,
-        label: qY
-      } = YY;
-      const BY = (0, uY.useRef)(null),
-        VY = (0, uY.useRef)(QY);
-      VY.current = QY;
-      const [yY, pY] = (0, uY.useState)(null), ZY = YY => Math.max(lY, Math.min(HY, Math.floor(YY))), fY = YY => {
-        const QY = VY.current,
-          lY = "function" === typeof vY ? vY(QY, YY) : vY,
-          HY = ZY(QY + lY * YY);
-        VY.current = HY, bY(HY)
+        value: yO,
+        onChange: EO,
+        min: kO = 1,
+        max: LO,
+        step: zO = 1,
+        label: nO
+      } = OO;
+      const dO = (0, lO.useRef)(null),
+        BO = (0, lO.useRef)(yO);
+      BO.current = yO;
+      const [HO, QO] = (0, lO.useState)(null), hO = OO => Math.max(kO, Math.min(LO, Math.floor(OO))), VO = OO => {
+        const yO = BO.current,
+          kO = "function" === typeof zO ? zO(yO, OO) : zO,
+          LO = hO(yO + kO * OO);
+        BO.current = LO, EO(LO)
       };
-      (0, uY.useEffect)((() => {
-        if (null === yY) return;
-        let YY;
-        const QY = () => {
-            pY(null)
+      (0, lO.useEffect)((() => {
+        if (null === HO) return;
+        let OO;
+        const yO = () => {
+            QO(null)
           },
-          bY = setTimeout((() => {
-            YY = setInterval((() => {
-              fY(yY);
-              const YY = VY.current;
-              (yY > 0 ? YY >= HY : YY <= lY) && QY()
+          EO = setTimeout((() => {
+            OO = setInterval((() => {
+              VO(HO);
+              const OO = BO.current;
+              (HO > 0 ? OO >= LO : OO <= kO) && yO()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", QY), window.addEventListener("pointercancel", QY), window.addEventListener("blur", QY), () => {
-          clearTimeout(bY), clearInterval(YY), window.removeEventListener("pointerup", QY), window.removeEventListener("pointercancel", QY), window.removeEventListener("blur", QY)
+        return window.addEventListener("pointerup", yO), window.addEventListener("pointercancel", yO), window.addEventListener("blur", yO), () => {
+          clearTimeout(EO), clearInterval(OO), window.removeEventListener("pointerup", yO), window.removeEventListener("pointercancel", yO), window.removeEventListener("blur", yO)
         }
-      }), [yY]), (0, uY.useEffect)((() => {
-        const YY = BY.current;
-        YY && document.activeElement !== YY && YY.value !== String(QY) && (YY.value = String(QY))
-      }), [QY]), (0, uY.useEffect)((() => {
-        const YY = BY.current;
-        if (!YY) return;
-        const QY = () => {
-          YY.value = String(VY.current)
+      }), [HO]), (0, lO.useEffect)((() => {
+        const OO = dO.current;
+        OO && document.activeElement !== OO && OO.value !== String(yO) && (OO.value = String(yO))
+      }), [yO]), (0, lO.useEffect)((() => {
+        const OO = dO.current;
+        if (!OO) return;
+        const yO = () => {
+          OO.value = String(BO.current)
         };
-        return YY.addEventListener("blur", QY), () => {
-          YY.removeEventListener("blur", QY)
+        return OO.addEventListener("blur", yO), () => {
+          OO.removeEventListener("blur", yO)
         }
       }), []);
-      const CY = YY => (0, mY.jsx)("button", {
+      const tO = OO => (0, fO.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${YY>0?"More":"Less"} ${qY}`,
-        disabled: YY > 0 ? QY >= HY : QY <= lY,
-        onPointerDown: QY => {
-          0 === QY.button && (fY(YY), pY(YY))
+        "aria-label": `${OO>0?"More":"Less"} ${nO}`,
+        disabled: OO > 0 ? yO >= LO : yO <= kO,
+        onPointerDown: yO => {
+          0 === yO.button && (VO(OO), QO(OO))
         },
-        onKeyDown: QY => {
-          "Enter" !== QY.key && " " !== QY.key || fY(YY)
+        onKeyDown: yO => {
+          "Enter" !== yO.key && " " !== yO.key || VO(OO)
         },
-        onContextMenu: YY => {
-          YY.preventDefault()
+        onContextMenu: OO => {
+          OO.preventDefault()
         },
-        children: YY > 0 ? "+" : "\u2212"
+        children: OO > 0 ? "+" : "\u2212"
       });
-      return (0, mY.jsxs)("div", {
+      return (0, fO.jsxs)("div", {
         className: "SmpStepper",
-        children: [CY(-1), (0, mY.jsx)(iY.b, {
+        children: [tO(-1), (0, fO.jsx)(iO.d, {
           className: "SmpStepperInput",
-          domRef: BY,
-          defaultValue: String(QY),
-          ariaLabel: qY,
+          domRef: dO,
+          defaultValue: String(yO),
+          ariaLabel: nO,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: YY => {
-            const QY = YY.replace(/[^\d]/g, "");
-            BY.current && QY !== YY && (BY.current.value = QY), "" !== QY && bY(ZY(Number(QY)))
+          onValueChange: OO => {
+            const yO = OO.replace(/[^\d]/g, "");
+            dO.current && yO !== OO && (dO.current.value = yO), "" !== yO && EO(hO(Number(yO)))
           }
-        }), CY(1)]
+        }), tO(1)]
       })
     }
 
-    function vQ(YY) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, YY))) - 1))
+    function zy(OO) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, OO))) - 1))
     }
-    var qQ = bY(38412),
-      BQ = bY(769);
-    const VQ = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    BQ.r, FY.Pc.length;
+    var ny = EO(38100),
+      dy = EO(709);
+    const By = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    dy.u, wO.vc.length;
     new Map;
-    var yQ = bY(5916);
+    var Hy = EO(5807);
 
-    function pQ(YY, QY) {
-      var bY;
-      return QY && (null === (bY = YY[QY]) || void 0 === bY ? void 0 : bY.smp) || null
+    function Qy(OO, yO) {
+      var EO;
+      return yO && (null === (EO = OO[yO]) || void 0 === EO ? void 0 : EO.smp) || null
     }
 
-    function ZQ(YY, QY) {
-      const bY = [];
-      for (const HY of (0, sY.r)(YY)) {
-        var lY;
-        const vY = YY[HY];
-        (null === (lY = vY.smp) || void 0 === lY ? void 0 : lY.kind) === QY && bY.push({
-          key: HY,
-          item: vY,
-          meta: vY.smp
+    function hy(OO, yO) {
+      const EO = [];
+      for (const LO of (0, XO.j)(OO)) {
+        var kO;
+        const zO = OO[LO];
+        (null === (kO = zO.smp) || void 0 === kO ? void 0 : kO.kind) === yO && EO.push({
+          key: LO,
+          item: zO,
+          meta: zO.smp
         })
       }
-      return bY
+      return EO
     }
 
-    function fQ(YY, QY) {
-      var bY;
-      return null !== (bY = ZQ(YY, QY)[0]) && void 0 !== bY ? bY : null
+    function Vy(OO, yO) {
+      var EO;
+      return null !== (EO = hy(OO, yO)[0]) && void 0 !== EO ? EO : null
     }
-    const CQ = "50% 0% 50% 0%",
-      oQ = [{
+    const ty = "50% 0% 50% 0%",
+      gy = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -3336,749 +3336,749 @@ export const modules = {
         suffix: "s"
       }];
 
-    function FQ(YY) {
-      const QY = YY - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function wy(OO) {
+      const yO = OO - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: bY,
-          suffix: lY
+          divisor: EO,
+          suffix: kO
         }
-        of oQ)
-        if (QY >= bY) return `${Math.floor(QY/bY)}${lY}`;
+        of gy)
+        if (yO >= EO) return `${Math.floor(yO/EO)}${kO}`;
       return "<1s"
     }
 
-    function xQ(YY) {
-      const QY = YY.map(ZY.i),
-        bY = [];
-      return QY.forEach(((YY, lY) => {
-        const HY = function(YY) {
-            const QY = YY.match(/\d+/);
-            return QY ? Number(QY[0]) : 0
-          }(YY),
-          vY = lY === QY.length - 1;
-        (vY || 1 === HY || 10 === HY || 100 === HY) && bY.push({
-          label: YY,
-          quantity: HY,
-          isAll: vY
+    function by(OO) {
+      const yO = OO.map(hO.c),
+        EO = [];
+      return yO.forEach(((OO, kO) => {
+        const LO = function(OO) {
+            const yO = OO.match(/\d+/);
+            return yO ? Number(yO[0]) : 0
+          }(OO),
+          zO = kO === yO.length - 1;
+        (zO || 1 === LO || 10 === LO || 100 === LO) && EO.push({
+          label: OO,
+          quantity: LO,
+          isAll: zO
         })
-      })), bY
+      })), EO
     }
-    let KQ = null;
+    let Dy = null;
 
-    function eQ(YY, QY) {
-      const bY = QY.trim().toLowerCase();
-      if (!bY) return [];
-      const lY = YY => {
-          if (YY === bY) return 0;
-          if (YY.startsWith(bY)) return 1;
-          const QY = YY.indexOf(bY);
-          return -1 === QY ? -1 : 2 + QY
+    function Uy(OO, yO) {
+      const EO = yO.trim().toLowerCase();
+      if (!EO) return [];
+      const kO = OO => {
+          if (OO === EO) return 0;
+          if (OO.startsWith(EO)) return 1;
+          const yO = OO.indexOf(EO);
+          return -1 === yO ? -1 : 2 + yO
         },
-        HY = [];
-      for (const BY of YY) {
-        const YY = [lY(BY.lowerLabel), lY(BY.lowerName)].filter((YY => -1 !== YY));
-        YY.length && HY.push({
-          item: BY,
-          rank: Math.min(...YY)
+        LO = [];
+      for (const dO of OO) {
+        const OO = [kO(dO.lowerLabel), kO(dO.lowerName)].filter((OO => -1 !== OO));
+        OO.length && LO.push({
+          item: dO,
+          rank: Math.min(...OO)
         })
       }
-      if (HY.length > 0) return HY.sort(((YY, QY) => YY.rank - QY.rank)).map((YY => YY.item));
-      const vY = [...bY],
-        qY = YY => {
-          let QY = 0;
-          for (const bY of vY) {
-            if (QY = YY.indexOf(bY, QY), -1 === QY) return !1;
-            QY++
+      if (LO.length > 0) return LO.sort(((OO, yO) => OO.rank - yO.rank)).map((OO => OO.item));
+      const zO = [...EO],
+        nO = OO => {
+          let yO = 0;
+          for (const EO of zO) {
+            if (yO = OO.indexOf(EO, yO), -1 === yO) return !1;
+            yO++
           }
           return !0
         };
-      return YY.filter((YY => qY(YY.lowerLabel) || qY(YY.lowerName)))
+      return OO.filter((OO => nO(OO.lowerLabel) || nO(OO.lowerName)))
     }
 
-    function DQ(YY, QY) {
-      var bY;
-      return null !== (bY = null === YY || void 0 === YY ? void 0 : YY[QY]) && void 0 !== bY ? bY : QY
+    function Ry(OO, yO) {
+      var EO;
+      return null !== (EO = null === OO || void 0 === OO ? void 0 : OO[yO]) && void 0 !== EO ? EO : yO
     }
 
-    function GQ(YY, QY) {
-      const bY = YY.userInput;
-      return void 0 !== QY && "dropdown" === (null === bY || void 0 === bY ? void 0 : bY.type) && bY.dropdownOptions.map(ZY.i).includes(QY) ? QY : function(YY) {
-        const QY = YY.userInput;
-        if ("dropdown" !== (null === QY || void 0 === QY ? void 0 : QY.type) || 0 === QY.dropdownOptions.length) return null;
-        const bY = QY.dropdownOptions.map(ZY.i);
-        return QY.initialValue && bY.includes(QY.initialValue) ? QY.initialValue : bY[bY.length - 1]
-      }(YY)
+    function Ky(OO, yO) {
+      const EO = OO.userInput;
+      return void 0 !== yO && "dropdown" === (null === EO || void 0 === EO ? void 0 : EO.type) && EO.dropdownOptions.map(hO.c).includes(yO) ? yO : function(OO) {
+        const yO = OO.userInput;
+        if ("dropdown" !== (null === yO || void 0 === yO ? void 0 : yO.type) || 0 === yO.dropdownOptions.length) return null;
+        const EO = yO.dropdownOptions.map(hO.c);
+        return yO.initialValue && EO.includes(yO.initialValue) ? yO.initialValue : EO[EO.length - 1]
+      }(OO)
     }
 
-    function AQ(YY) {
-      return void 0 === YY ? "" : JSON.stringify(YY)
+    function cy(OO) {
+      return void 0 === OO ? "" : JSON.stringify(OO)
     }
-    const LQ = (0, uY.createContext)(null);
+    const Fy = (0, lO.createContext)(null);
 
-    function mQ() {
-      return (0, uY.useContext)(LQ)
+    function fy() {
+      return (0, lO.useContext)(Fy)
     }
-    var PQ = bY(5267);
-    const rQ = (0, uY.memo)((function(YY) {
+    var Gy = EO(5155);
+    const Zy = (0, lO.memo)((function(OO) {
         let {
-          name: QY,
-          label: bY,
-          onPick: lY
-        } = YY;
-        return (0, mY.jsxs)("button", {
+          name: yO,
+          label: EO,
+          onPick: kO
+        } = OO;
+        return (0, fO.jsxs)("button", {
           type: "button",
           className: "SmpCatalogueTile",
-          title: bY,
+          title: EO,
           onClick: () => {
-            lY(QY)
+            kO(yO)
           },
-          children: [(0, mY.jsx)(RY, {
-            item: QY,
+          children: [(0, fO.jsx)(AO, {
+            item: yO,
             size: "big"
-          }), (0, mY.jsx)("span", {
-            children: bY
+          }), (0, fO.jsx)("span", {
+            children: EO
           })]
         })
       })),
-      jQ = (0, uY.memo)((function(YY) {
+      vy = (0, lO.memo)((function(OO) {
         let {
-          items: QY,
-          query: bY,
-          onPick: lY
-        } = YY;
+          items: yO,
+          query: EO,
+          onPick: kO
+        } = OO;
         const {
-          t: HY
-        } = (0, OY.B)(), [vY, qY] = (0, uY.useState)(new Set), BY = (0, uY.useMemo)((() => function(YY) {
-          const QY = new Map;
-          for (const bY of YY) {
-            let YY = QY.get(bY.category);
-            YY || (YY = [], QY.set(bY.category, YY)), YY.push(bY)
+          t: LO
+        } = (0, TO.B)(), [zO, nO] = (0, lO.useState)(new Set), dO = (0, lO.useMemo)((() => function(OO) {
+          const yO = new Map;
+          for (const EO of OO) {
+            let OO = yO.get(EO.category);
+            OO || (OO = [], yO.set(EO.category, OO)), OO.push(EO)
           }
-          return [...VQ, "other"].filter((YY => QY.has(YY))).map((YY => ({
-            category: YY,
-            items: QY.get(YY)
+          return [...By, "other"].filter((OO => yO.has(OO))).map((OO => ({
+            category: OO,
+            items: yO.get(OO)
           })))
-        }(QY)), [QY]), VY = (0, uY.useMemo)((() => eQ(QY, bY).slice(0, 60)), [QY, bY]);
-        return bY.trim() ? 0 === VY.length ? (0, mY.jsx)(YQ, {
-          title: HY("smpShop:noItemsFound", {
-            query: bY.trim()
+        }(yO)), [yO]), BO = (0, lO.useMemo)((() => Uy(yO, EO).slice(0, 60)), [yO, EO]);
+        return EO.trim() ? 0 === BO.length ? (0, fO.jsx)(Oy, {
+          title: LO("smpShop:noItemsFound", {
+            query: EO.trim()
           }),
-          children: HY("smpShop:tryShorterName")
-        }) : (0, mY.jsx)(PQ.b, {
+          children: LO("smpShop:tryShorterName")
+        }) : (0, fO.jsx)(Gy.b, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: CQ,
-          observerUpdateDeps: [bY],
-          children: VY.map((YY => (0, mY.jsx)(rQ, {
-            name: YY.name,
-            label: YY.label,
-            onPick: lY
-          }, YY.name)))
-        }) : (0, mY.jsx)(mY.Fragment, {
-          children: BY.map((YY => {
+          rootMargin: ty,
+          observerUpdateDeps: [EO],
+          children: BO.map((OO => (0, fO.jsx)(Zy, {
+            name: OO.name,
+            label: OO.label,
+            onPick: kO
+          }, OO.name)))
+        }) : (0, fO.jsx)(fO.Fragment, {
+          children: dO.map((OO => {
             let {
-              category: QY,
-              items: bY
-            } = YY;
-            const BY = vY.has(QY) || bY.length <= 48,
-              VY = BY ? bY : bY.slice(0, 48);
-            return (0, mY.jsxs)("section", {
+              category: yO,
+              items: EO
+            } = OO;
+            const dO = zO.has(yO) || EO.length <= 48,
+              BO = dO ? EO : EO.slice(0, 48);
+            return (0, fO.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, mY.jsxs)("h4", {
-                children: [HY("other" === QY ? "smpShop:otherItems" : `creativeInventory:${QY}`), !BY && (0, mY.jsx)("button", {
+              children: [(0, fO.jsxs)("h4", {
+                children: [LO("other" === yO ? "smpShop:otherItems" : `creativeInventory:${yO}`), !dO && (0, fO.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    qY(new Set([...vY, QY]))
+                    nO(new Set([...zO, yO]))
                   },
-                  children: HY("smpShop:showAll", {
-                    count: bY.length
+                  children: LO("smpShop:showAll", {
+                    count: EO.length
                   })
                 })]
-              }), (0, mY.jsx)(PQ.b, {
+              }), (0, fO.jsx)(Gy.b, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: CQ,
-                observerUpdateDeps: [BY],
-                children: VY.map((YY => (0, mY.jsx)(rQ, {
-                  name: YY.name,
-                  label: YY.label,
-                  onPick: lY
-                }, YY.name)))
+                rootMargin: ty,
+                observerUpdateDeps: [dO],
+                children: BO.map((OO => (0, fO.jsx)(Zy, {
+                  name: OO.name,
+                  label: OO.label,
+                  onPick: kO
+                }, OO.name)))
               })]
-            }, QY)
+            }, yO)
           }))
         })
       }));
 
-    function cQ(YY, QY) {
+    function Jy(OO, yO) {
       const {
-        searched: bY,
-        shown: lY,
-        searchFor: HY,
-        loading: vY
-      } = function(YY, QY) {
-        var bY;
-        const lY = mQ(),
-          [HY, vY] = (0, uY.useState)(void 0),
-          qY = (0, uY.useRef)(void 0),
-          BY = (0, uY.useRef)(0),
-          VY = (0, uY.useRef)(void 0),
-          yY = null !== (bY = null === YY || void 0 === YY ? void 0 : YY.meta.item) && void 0 !== bY ? bY : null,
-          pY = !!YY && lY.isPending(YY.key);
-        (0, uY.useEffect)((() => {
-          if (!YY || pY || !QY || void 0 === HY || HY === yY) return;
-          const bY = HY === qY.current && lY.gaveUpAt(YY.key) > BY.current && VY.current !== HY;
-          (HY !== qY.current || bY) && lY.act(YY.key, null !== HY && void 0 !== HY ? HY : "*", bY) && (bY && (VY.current = HY), qY.current = HY, BY.current = Date.now())
-        }), [YY, pY, QY, HY, yY, lY]);
-        const ZY = (0, uY.useCallback)((YY => {
-            qY.current = void 0, VY.current = void 0, vY(YY)
+        searched: EO,
+        shown: kO,
+        searchFor: LO,
+        loading: zO
+      } = function(OO, yO) {
+        var EO;
+        const kO = fy(),
+          [LO, zO] = (0, lO.useState)(void 0),
+          nO = (0, lO.useRef)(void 0),
+          dO = (0, lO.useRef)(0),
+          BO = (0, lO.useRef)(void 0),
+          HO = null !== (EO = null === OO || void 0 === OO ? void 0 : OO.meta.item) && void 0 !== EO ? EO : null,
+          QO = !!OO && kO.isPending(OO.key);
+        (0, lO.useEffect)((() => {
+          if (!OO || QO || !yO || void 0 === LO || LO === HO) return;
+          const EO = LO === nO.current && kO.gaveUpAt(OO.key) > dO.current && BO.current !== LO;
+          (LO !== nO.current || EO) && kO.act(OO.key, null !== LO && void 0 !== LO ? LO : "*", EO) && (EO && (BO.current = LO), nO.current = LO, dO.current = Date.now())
+        }), [OO, QO, yO, LO, HO, kO]);
+        const hO = (0, lO.useCallback)((OO => {
+            nO.current = void 0, BO.current = void 0, zO(OO)
           }), []),
-          fY = void 0 !== HY && HY !== yY && (pY || qY.current !== HY);
+          VO = void 0 !== LO && LO !== HO && (QO || nO.current !== LO);
         return {
-          searched: yY,
-          shown: fY ? HY : yY,
-          searchFor: ZY,
-          loading: fY || pY || null !== yY && !QY
+          searched: HO,
+          shown: VO ? LO : HO,
+          searchFor: hO,
+          loading: VO || QO || null !== HO && !yO
         }
-      }(YY, QY), qY = (0, uY.useMemo)((() => function() {
-        var YY;
-        let QY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          lY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const HY = `${(0,yQ.h)()}\x1f${QY.join("\x1e")}\x1f${bY.join("\x1e")}\x1f${JSON.stringify(lY)}`;
-        if ((null === (YY = KQ) || void 0 === YY ? void 0 : YY.key) === HY) return KQ.items;
-        const vY = new Set(bY),
-          qY = new Set,
-          BY = [],
-          VY = (YY, QY) => {
-            var bY;
-            if (!YY || qY.has(YY) || vY.has(YY)) return;
-            qY.add(YY);
-            const HY = null !== (bY = lY[YY]) && void 0 !== bY ? bY : YY;
-            BY.push({
-              name: YY,
-              label: HY,
-              lowerLabel: HY.toLowerCase(),
-              lowerName: YY.toLowerCase(),
-              category: QY
+      }(OO, yO), nO = (0, lO.useMemo)((() => function() {
+        var OO;
+        let yO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          EO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          kO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const LO = `${(0,Hy.e)()}\x1f${yO.join("\x1e")}\x1f${EO.join("\x1e")}\x1f${JSON.stringify(kO)}`;
+        if ((null === (OO = Dy) || void 0 === OO ? void 0 : OO.key) === LO) return Dy.items;
+        const zO = new Set(EO),
+          nO = new Set,
+          dO = [],
+          BO = (OO, yO) => {
+            var EO;
+            if (!OO || nO.has(OO) || zO.has(OO)) return;
+            nO.add(OO);
+            const LO = null !== (EO = kO[OO]) && void 0 !== EO ? EO : OO;
+            dO.push({
+              name: OO,
+              label: LO,
+              lowerLabel: LO.toLowerCase(),
+              lowerName: OO.toLowerCase(),
+              category: yO
             })
           };
-        for (const pY of (0, qQ.creativeItemIds)()) {
-          var yY;
-          (0, qQ.itemIsDisabled)(pY, !0, !0, !1) || (0, qQ.showOnlyInCreativeSearch)(pY) || VY((0, yQ.g)(pY), null !== (yY = (0, qQ.creativeCategoryOf)(pY)) && void 0 !== yY ? yY : "other")
+        for (const QO of (0, ny.creativeItemIds)()) {
+          var HO;
+          (0, ny.itemIsDisabled)(QO, !0, !0, !1) || (0, ny.showOnlyInCreativeSearch)(QO) || BO((0, Hy.d)(QO), null !== (HO = (0, ny.creativeCategoryOf)(QO)) && void 0 !== HO ? HO : "other")
         }
-        for (const pY of QY) VY(pY, "other");
-        return KQ = {
-          key: HY,
-          items: BY
-        }, BY
-      }(null === YY || void 0 === YY ? void 0 : YY.meta.extra, null === YY || void 0 === YY ? void 0 : YY.meta.excluded, null === YY || void 0 === YY ? void 0 : YY.meta.names)), [null === YY || void 0 === YY ? void 0 : YY.meta.extra, null === YY || void 0 === YY ? void 0 : YY.meta.excluded, null === YY || void 0 === YY ? void 0 : YY.meta.names]), [BY, VY] = (0, uY.useState)(""), [yY, pY] = (0, uY.useState)(0), [ZY, fY] = (0, uY.useState)("recent"), CY = (0, uY.useCallback)((YY => {
-        VY(""), pY((YY => YY + 1)), HY(YY)
-      }), [HY]), oY = "browse" === ZY || "" !== BY.trim();
+        for (const QO of yO) BO(QO, "other");
+        return Dy = {
+          key: LO,
+          items: dO
+        }, dO
+      }(null === OO || void 0 === OO ? void 0 : OO.meta.extra, null === OO || void 0 === OO ? void 0 : OO.meta.excluded, null === OO || void 0 === OO ? void 0 : OO.meta.names)), [null === OO || void 0 === OO ? void 0 : OO.meta.extra, null === OO || void 0 === OO ? void 0 : OO.meta.excluded, null === OO || void 0 === OO ? void 0 : OO.meta.names]), [dO, BO] = (0, lO.useState)(""), [HO, QO] = (0, lO.useState)(0), [hO, VO] = (0, lO.useState)("recent"), tO = (0, lO.useCallback)((OO => {
+        BO(""), QO((OO => OO + 1)), LO(OO)
+      }), [LO]), gO = "browse" === hO || "" !== dO.trim();
       return {
-        searched: bY,
-        shown: lY,
-        searchFor: HY,
-        loading: vY,
-        catalogue: qY,
-        names: null === YY || void 0 === YY ? void 0 : YY.meta.names,
-        query: BY,
-        setQuery: VY,
-        searchBoxKey: yY,
-        pickItem: CY,
-        setView: fY,
-        browsing: oY
+        searched: EO,
+        shown: kO,
+        searchFor: LO,
+        loading: zO,
+        catalogue: nO,
+        names: null === OO || void 0 === OO ? void 0 : OO.meta.names,
+        query: dO,
+        setQuery: BO,
+        searchBoxKey: HO,
+        pickItem: tO,
+        setView: VO,
+        browsing: gO
       }
     }
 
-    function hQ(YY) {
+    function py(OO) {
       let {
-        browser: QY,
-        children: bY
-      } = YY;
+        browser: yO,
+        children: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, OY.B)(), HY = mQ();
-      return (0, mY.jsxs)("div", {
+        t: kO
+      } = (0, TO.B)(), LO = fy();
+      return (0, fO.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, mY.jsx)("div", {
+        children: [(0, fO.jsx)("div", {
           className: "SmpSearch",
-          children: (0, mY.jsx)(iY.b, {
+          children: (0, fO.jsx)(iO.d, {
             className: "SmpSearchInput",
-            placeholderText: lY("smpShop:searchPlaceholder"),
-            defaultValue: QY.query,
-            onValueChange: YY => {
-              QY.setQuery(YY), QY.searched && YY.trim() && QY.searchFor(null)
+            placeholderText: kO("smpShop:searchPlaceholder"),
+            defaultValue: yO.query,
+            onValueChange: OO => {
+              yO.setQuery(OO), yO.searched && OO.trim() && yO.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const YY = eQ(QY.catalogue, QY.query)[0];
-              YY ? QY.pickItem(YY.name) : QY.query.trim() && HY.notify(lY("smpShop:noItemsFound", {
-                query: QY.query.trim()
+              const OO = Uy(yO.catalogue, yO.query)[0];
+              OO ? yO.pickItem(OO.name) : yO.query.trim() && LO.notify(kO("smpShop:noItemsFound", {
+                query: yO.query.trim()
               }))
             }
-          }, QY.searchBoxKey)
-        }), bY]
+          }, yO.searchBoxKey)
+        }), EO]
       })
     }
 
-    function wQ(YY) {
+    function my(OO) {
       let {
-        browser: QY,
-        recentLabel: bY,
-        children: lY
-      } = YY;
+        browser: yO,
+        recentLabel: EO,
+        children: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, OY.B)();
-      return (0, mY.jsxs)("div", {
+        t: LO
+      } = (0, TO.B)();
+      return (0, fO.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, mY.jsx)(bQ, {
+        children: [(0, fO.jsx)(Ey, {
           options: [{
             value: "recent",
-            label: bY
+            label: EO
           }, {
             value: "browse",
-            label: HY("smpShop:browseItems")
+            label: LO("smpShop:browseItems")
           }],
-          value: QY.browsing ? "browse" : "recent",
-          onChange: QY.setView,
-          ariaLabel: HY("smpShop:show")
-        }), !QY.browsing && lY]
+          value: yO.browsing ? "browse" : "recent",
+          onChange: yO.setView,
+          ariaLabel: LO("smpShop:show")
+        }), !yO.browsing && kO]
       })
     }
 
-    function dQ(YY) {
+    function jy(OO) {
       let {
-        item: QY,
-        names: bY,
-        summary: lY,
-        onBack: HY,
-        children: vY
-      } = YY;
+        item: yO,
+        names: EO,
+        summary: kO,
+        onBack: LO,
+        children: zO
+      } = OO;
       const {
-        t: qY
-      } = (0, OY.B)();
-      return (0, mY.jsxs)("div", {
+        t: nO
+      } = (0, TO.B)();
+      return (0, fO.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, mY.jsx)(BY.c, {
+        children: [(0, fO.jsx)(dO.c, {
           className: "SmpBackButton",
-          onClick: HY,
-          children: qY("general:back")
-        }), (0, mY.jsx)(RY, {
-          item: QY,
+          onClick: LO,
+          children: nO("general:back")
+        }), (0, fO.jsx)(AO, {
+          item: yO,
           size: "big"
-        }), (0, mY.jsxs)("div", {
+        }), (0, fO.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, mY.jsx)("b", {
-            children: DQ(bY, QY)
-          }), lY && (0, mY.jsx)("small", {
-            children: lY
+          children: [(0, fO.jsx)("b", {
+            children: Ry(EO, yO)
+          }), kO && (0, fO.jsx)("small", {
+            children: kO
           })]
-        }), vY]
+        }), zO]
       })
     }
 
-    function gQ(YY) {
+    function sy(OO) {
       let {
-        browser: QY,
-        className: bY,
-        action: lY,
-        above: HY,
-        list: qY,
-        summary: BY,
-        recentLabel: VY,
-        listControls: yY,
-        onBack: pY
-      } = YY;
-      return (0, mY.jsxs)("div", {
-        className: vY()("SmpScreen", bY),
-        children: [(0, mY.jsx)(hQ, {
-          browser: QY,
-          children: lY
-        }), QY.shown && (0, mY.jsx)(dQ, {
-          item: QY.shown,
-          names: QY.names,
-          summary: !QY.loading && BY,
+        browser: yO,
+        className: EO,
+        action: kO,
+        above: LO,
+        list: nO,
+        summary: dO,
+        recentLabel: BO,
+        listControls: HO,
+        onBack: QO
+      } = OO;
+      return (0, fO.jsxs)("div", {
+        className: zO()("SmpScreen", EO),
+        children: [(0, fO.jsx)(py, {
+          browser: yO,
+          children: kO
+        }), yO.shown && (0, fO.jsx)(jy, {
+          item: yO.shown,
+          names: yO.names,
+          summary: !yO.loading && dO,
           onBack: () => {
-            null === pY || void 0 === pY || pY(), QY.searchFor(null)
+            null === QO || void 0 === QO || QO(), yO.searchFor(null)
           },
-          children: yY
-        }), HY, QY.shown ? qY : (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsx)(wQ, {
-            browser: QY,
-            recentLabel: VY,
-            children: yY
-          }), QY.browsing ? (0, mY.jsx)(jQ, {
-            items: QY.catalogue,
-            query: QY.query,
-            onPick: QY.pickItem
-          }) : qY]
+          children: HO
+        }), LO, yO.shown ? nO : (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsx)(my, {
+            browser: yO,
+            recentLabel: BO,
+            children: HO
+          }), yO.browsing ? (0, fO.jsx)(vy, {
+            items: yO.catalogue,
+            query: yO.query,
+            onPick: yO.pickItem
+          }) : nO]
         })]
       })
     }
 
-    function zQ(YY, QY) {
-      const bY = YY.map((YY => {
+    function oy(OO, yO) {
+      const EO = OO.map((OO => {
         let {
-          meta: QY
-        } = YY;
-        return QY.pricePerItem
+          meta: yO
+        } = OO;
+        return yO.pricePerItem
       }));
-      return "min" === QY ? Math.min(...bY) : Math.max(...bY)
+      return "min" === yO ? Math.min(...EO) : Math.max(...EO)
     }
-    var iQ = bY(9403);
-    const uQ = (0, uY.memo)((function(YY) {
-      var QY, bY, lY;
+    var iy = EO(9128);
+    const ly = (0, lO.memo)((function(OO) {
+      var yO, EO, kO;
       const {
-        t: HY
-      } = (0, OY.B)(), vY = null === YY.seller, qY = YY.quantity * YY.pricePerItem;
-      return (0, mY.jsxs)("div", {
-        className: YY.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, mY.jsx)(RY, {
-          item: YY.item,
-          amount: YY.quantity,
-          size: YY.grid ? "big" : "normal",
-          tier: null !== (QY = null === (bY = YY.enchant) || void 0 === bY ? void 0 : bY.tier) && void 0 !== QY ? QY : null
-        }), (0, mY.jsxs)("div", {
+        t: LO
+      } = (0, TO.B)(), zO = null === OO.seller, nO = OO.quantity * OO.pricePerItem;
+      return (0, fO.jsxs)("div", {
+        className: OO.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, fO.jsx)(AO, {
+          item: OO.item,
+          amount: OO.quantity,
+          size: OO.grid ? "big" : "normal",
+          tier: null !== (yO = null === (EO = OO.enchant) || void 0 === EO ? void 0 : EO.tier) && void 0 !== yO ? yO : null
+        }), (0, fO.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, mY.jsx)("b", {
-            children: (0, mY.jsx)(gY.b, {
-              text: null !== (lY = YY.title) && void 0 !== lY ? lY : `${YY.quantity}x ${YY.item}`
+          children: [(0, fO.jsx)("b", {
+            children: (0, fO.jsx)(sO.b, {
+              text: null !== (kO = OO.title) && void 0 !== kO ? kO : `${OO.quantity}x ${OO.item}`
             })
-          }), (0, mY.jsx)(SY, {
-            enchant: YY.enchant
-          }), (0, mY.jsxs)("small", {
+          }), (0, fO.jsx)(eO, {
+            enchant: OO.enchant
+          }), (0, fO.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, mY.jsx)("span", {
-              children: vY ? HY("smpShop:you") : (0, mY.jsx)(gY.b, {
+            children: [(0, fO.jsx)("span", {
+              children: zO ? LO("smpShop:you") : (0, fO.jsx)(sO.b, {
                 text: [{
-                  entityName: YY.seller
+                  entityName: OO.seller
                 }]
               })
-            }), (0, mY.jsx)("span", {
-              children: HY("smpShop:timeLeft", {
-                time: FQ(YY.expiresAt)
+            }), (0, fO.jsx)("span", {
+              children: LO("smpShop:timeLeft", {
+                time: wy(OO.expiresAt)
               })
             })]
           })]
-        }), (0, mY.jsxs)("div", {
+        }), (0, fO.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, mY.jsx)(JY, {
-            amount: YY.pricePerItem
-          }), (0, mY.jsx)("small", {
-            children: HY("smpShop:each")
+          children: [(0, fO.jsx)(SO, {
+            amount: OO.pricePerItem
+          }), (0, fO.jsx)("small", {
+            children: LO("smpShop:each")
           })]
-        }), (0, mY.jsx)(BY.e, {
+        }), (0, fO.jsx)(dO.d, {
           className: "SmpBuyButton",
-          disabled: vY || !YY.canAfford && !YY.busy,
-          loading: YY.busy,
+          disabled: zO || !OO.canAfford && !OO.busy,
+          loading: OO.busy,
           onClick: () => {
-            YY.onBuy(YY.itemKey)
+            OO.onBuy(OO.itemKey)
           },
-          children: vY ? HY("smpShop:yours") : (0, mY.jsx)(JY, {
-            amount: qY
+          children: zO ? LO("smpShop:yours") : (0, fO.jsx)(SO, {
+            amount: nO
           })
         })]
       })
     }));
 
-    function OQ(YY) {
+    function Ty(OO) {
       let {
-        view: QY,
-        onChange: bY
-      } = YY;
+        view: yO,
+        onChange: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, OY.B)();
-      return (0, mY.jsx)(XY.e, {
+        t: kO
+      } = (0, TO.B)();
+      return (0, fO.jsx)(rO.c, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: lY("smpShop:layout"),
+        ariaLabel: kO("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, mY.jsx)(GY.e, {
+          label: (0, fO.jsx)(KO.c, {
             name: "list"
           }),
-          ariaLabel: lY("smpShop:listView")
+          ariaLabel: kO("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, mY.jsx)(GY.e, {
+          label: (0, fO.jsx)(KO.c, {
             name: "grid-2"
           }),
-          ariaLabel: lY("smpShop:gridView")
+          ariaLabel: kO("smpShop:gridView")
         }],
-        value: QY,
-        onChange: bY
+        value: yO,
+        onChange: EO
       })
     }
 
-    function WQ(YY) {
+    function uy(OO) {
       let {
-        entries: QY,
-        view: bY
-      } = YY;
+        entries: yO,
+        view: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, OY.B)(), HY = mQ(), vY = "grid" === bY;
-      return (0, mY.jsxs)(mY.Fragment, {
-        children: [!vY && (0, mY.jsxs)("div", {
+        t: kO
+      } = (0, TO.B)(), LO = fy(), zO = "grid" === EO;
+      return (0, fO.jsxs)(fO.Fragment, {
+        children: [!zO && (0, fO.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, mY.jsx)("span", {}), (0, mY.jsx)("span", {
-            children: lY("smpShop:columnItem")
-          }), (0, mY.jsx)("span", {
-            children: lY("smpShop:columnPriceEach")
-          }), (0, mY.jsx)("span", {
-            children: lY("smpShop:columnTotal")
+          children: [(0, fO.jsx)("span", {}), (0, fO.jsx)("span", {
+            children: kO("smpShop:columnItem")
+          }), (0, fO.jsx)("span", {
+            children: kO("smpShop:columnPriceEach")
+          }), (0, fO.jsx)("span", {
+            children: kO("smpShop:columnTotal")
           })]
-        }), (0, mY.jsx)(PQ.b, {
-          lazyLoadedClassName: vY ? "SmpCardGrid" : "SmpList",
+        }), (0, fO.jsx)(Gy.b, {
+          lazyLoadedClassName: zO ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: CQ,
-          observerUpdateDeps: [QY.length],
-          children: QY.map((YY => {
+          rootMargin: ty,
+          observerUpdateDeps: [yO.length],
+          children: yO.map((OO => {
             let {
-              key: QY,
-              item: bY,
-              meta: lY
-            } = YY;
-            const qY = lY.quantity * lY.pricePerItem;
-            return (0, mY.jsx)(uQ, {
-              itemKey: QY,
-              item: lY.item,
-              title: bY.customTitle,
-              quantity: lY.quantity,
-              pricePerItem: lY.pricePerItem,
-              seller: lY.seller,
-              expiresAt: lY.expiresAt,
-              enchant: bY.enchant,
-              busy: HY.isPending(QY) || null !== lY.seller && !1 === bY.canBuy,
-              canAfford: HY.canAfford(bY, qY),
-              grid: vY,
-              onBuy: HY.act
-            }, QY)
+              key: yO,
+              item: EO,
+              meta: kO
+            } = OO;
+            const nO = kO.quantity * kO.pricePerItem;
+            return (0, fO.jsx)(ly, {
+              itemKey: yO,
+              item: kO.item,
+              title: EO.customTitle,
+              quantity: kO.quantity,
+              pricePerItem: kO.pricePerItem,
+              seller: kO.seller,
+              expiresAt: kO.expiresAt,
+              enchant: EO.enchant,
+              busy: LO.isPending(yO) || null !== kO.seller && !1 === EO.canBuy,
+              canAfford: LO.canAfford(EO, nO),
+              grid: zO,
+              onBuy: LO.act
+            }, yO)
           }))
-        }, bY)]
+        }, EO)]
       })
     }
-    const tQ = [1, 10, 100],
-      EQ = [1, 10, 100, 999];
+    const qy = [1, 10, 100],
+      xy = [1, 10, 100, 999];
 
-    function UQ(YY) {
-      var QY, bY, HY, qY, VY, yY, pY, ZY, fY, CY;
+    function Ny(OO) {
+      var yO, EO, LO, nO, BO, HO, QO, hO, VO, tO;
       const {
-        t: oY
-      } = (0, OY.B)(), FY = mQ(), {
-        creator: xY,
-        mode: KY
-      } = YY, [eY, DY] = (0, uY.useState)(null !== (QY = null === xY || void 0 === xY ? void 0 : xY.meta.item) && void 0 !== QY ? QY : null), [AY, LY] = (0, uY.useState)(1), [PY, rY] = (0, uY.useState)(0), [jY, cY] = (0, uY.useState)(""), [hY, wY] = (0, uY.useState)(0), dY = (0, uY.useRef)(eY), gY = (0, uY.useRef)(!1), [zY, WY] = (0, uY.useState)(!1), tY = null !== (bY = null === xY || void 0 === xY ? void 0 : xY.meta.item) && void 0 !== bY ? bY : null, EY = null !== (HY = null === xY || void 0 === xY ? void 0 : xY.meta.owned) && void 0 !== HY ? HY : 0;
-      (0, uY.useEffect)((() => {
-        YY.searching || null === tY || tY === dY.current || (dY.current = tY, gY.current = !1, DY(tY), rY(0), LY("list" === KY ? Math.max(1, EY) : 1))
-      }), [tY, YY.searching]);
-      const UY = !!xY && !!eY && xY.meta.item === eY,
-        NY = UY ? xY.meta.owned : null !== (qY = null === (VY = YY.inventory) || void 0 === VY || null === (yY = VY.find((YY => YY.item === eY))) || void 0 === yY ? void 0 : yY.quantity) && void 0 !== qY ? qY : 0,
-        IY = "list" === KY ? Math.max(1, NY) : 45954,
-        sY = null !== (pY = YY.prices[0]) && void 0 !== pY ? pY : null,
-        nY = YY.prices.length ? Math.round(YY.prices.reduce(((YY, QY) => YY + QY), 0) / YY.prices.length) : null,
-        aY = null === (ZY = YY.inventory) || void 0 === ZY || null === (fY = ZY.find((YY => YY.item === eY))) || void 0 === fY ? void 0 : fY.sellPrice;
-      (0, uY.useEffect)((() => {
-        var YY;
-        UY && (LY((YY => "list" === KY ? Math.min(Math.max(1, YY), Math.max(1, NY)) : YY)), gY.current || rY(null !== (YY = null !== sY && void 0 !== sY ? sY : nY) && void 0 !== YY ? YY : Math.max(1, null !== aY && void 0 !== aY ? aY : 1)))
-      }), [UY, NY, eY, sY, nY]);
-      const XY = YY => {
-          gY.current = !0, rY(YY)
+        t: gO
+      } = (0, TO.B)(), wO = fy(), {
+        creator: bO,
+        mode: DO
+      } = OO, [UO, RO] = (0, lO.useState)(null !== (yO = null === bO || void 0 === bO ? void 0 : bO.meta.item) && void 0 !== yO ? yO : null), [cO, FO] = (0, lO.useState)(1), [GO, ZO] = (0, lO.useState)(0), [vO, JO] = (0, lO.useState)(""), [pO, mO] = (0, lO.useState)(0), jO = (0, lO.useRef)(UO), sO = (0, lO.useRef)(!1), [oO, uO] = (0, lO.useState)(!1), qO = null !== (EO = null === bO || void 0 === bO ? void 0 : bO.meta.item) && void 0 !== EO ? EO : null, xO = null !== (LO = null === bO || void 0 === bO ? void 0 : bO.meta.owned) && void 0 !== LO ? LO : 0;
+      (0, lO.useEffect)((() => {
+        OO.searching || null === qO || qO === jO.current || (jO.current = qO, sO.current = !1, RO(qO), ZO(0), FO("list" === DO ? Math.max(1, xO) : 1))
+      }), [qO, OO.searching]);
+      const NO = !!bO && !!UO && bO.meta.item === UO,
+        IO = NO ? bO.meta.owned : null !== (nO = null === (BO = OO.inventory) || void 0 === BO || null === (HO = BO.find((OO => OO.item === UO))) || void 0 === HO ? void 0 : HO.quantity) && void 0 !== nO ? nO : 0,
+        YO = "list" === DO ? Math.max(1, IO) : 45954,
+        XO = null !== (QO = OO.prices[0]) && void 0 !== QO ? QO : null,
+        aO = OO.prices.length ? Math.round(OO.prices.reduce(((OO, yO) => OO + yO), 0) / OO.prices.length) : null,
+        PO = null === (hO = OO.inventory) || void 0 === hO || null === (VO = hO.find((OO => OO.item === UO))) || void 0 === VO ? void 0 : VO.sellPrice;
+      (0, lO.useEffect)((() => {
+        var OO;
+        NO && (FO((OO => "list" === DO ? Math.min(Math.max(1, OO), Math.max(1, IO)) : OO)), sO.current || ZO(null !== (OO = null !== XO && void 0 !== XO ? XO : aO) && void 0 !== OO ? OO : Math.max(1, null !== PO && void 0 !== PO ? PO : 1)))
+      }), [NO, IO, UO, XO, aO]);
+      const rO = OO => {
+          sO.current = !0, ZO(OO)
         },
-        TY = QY => {
-          var bY, lY, HY;
-          dY.current = QY, gY.current = !1, WY(!1), cY(""), wY((YY => YY + 1)), DY(QY), rY(0), LY("list" === KY && null !== (bY = null === (lY = YY.inventory) || void 0 === lY || null === (HY = lY.find((YY => YY.item === QY))) || void 0 === HY ? void 0 : HY.quantity) && void 0 !== bY ? bY : 1), (null === xY || void 0 === xY ? void 0 : xY.meta.item) !== QY && YY.onPickItem(QY)
+        WO = yO => {
+          var EO, kO, LO;
+          jO.current = yO, sO.current = !1, uO(!1), JO(""), mO((OO => OO + 1)), RO(yO), ZO(0), FO("list" === DO && null !== (EO = null === (kO = OO.inventory) || void 0 === kO || null === (LO = kO.find((OO => OO.item === yO))) || void 0 === LO ? void 0 : LO.quantity) && void 0 !== EO ? EO : 1), (null === bO || void 0 === bO ? void 0 : bO.meta.item) !== yO && OO.onPickItem(yO)
         },
-        SY = AY * PY,
-        kY = "list" === KY && null !== xY && void 0 !== xY && xY.meta.fee ? function(YY, QY) {
-          const bY = Math.max(0, QY - YY.taxFreeAllowance);
-          return Math.ceil(Math.round(bY * YY.rate * 1e6) / 1e6)
-        }(xY.meta.fee, SY) : 0,
-        YQ = !!xY && FY.isPending(xY.key),
-        QQ = UY && !YY.searching && AY >= 1 && PY >= 1 && ("order" === KY || NY >= AY) && !YQ,
-        qQ = !!eY && !UY && !YY.searching && AY >= 1 && PY >= 1,
-        BQ = () => {
-          QQ ? FY.act(xY.key, `${AY}|${PY}`) : qQ && (YY.onPickItem(eY), WY(!0))
+        eO = cO * GO,
+        MO = "list" === DO && null !== bO && void 0 !== bO && bO.meta.fee ? function(OO, yO) {
+          const EO = Math.max(0, yO - OO.taxFreeAllowance);
+          return Math.ceil(Math.round(EO * OO.rate * 1e6) / 1e6)
+        }(bO.meta.fee, eO) : 0,
+        Oy = !!bO && wO.isPending(bO.key),
+        yy = NO && !OO.searching && cO >= 1 && GO >= 1 && ("order" === DO || IO >= cO) && !Oy,
+        ny = !!UO && !NO && !OO.searching && cO >= 1 && GO >= 1,
+        dy = () => {
+          yy ? wO.act(bO.key, `${cO}|${GO}`) : ny && (OO.onPickItem(UO), uO(!0))
         };
-      (0, uY.useEffect)((() => {
-        zY && UY && !YY.searching && (WY(!1), BQ())
-      }), [zY, UY, YY.searching]);
-      const VQ = !!eY && !UY && (YY.searching || zY),
-        yQ = eY ? DQ(YY.names, eY) : "",
-        pQ = (0, uY.useMemo)((() => eQ(YY.catalogue, jY).slice(0, 8)), [YY.catalogue, jY]),
-        ZQ = ("list" === KY ? tQ.filter((YY => YY < NY)) : EQ).map((YY => ({
-          value: YY,
-          label: String(YY)
+      (0, lO.useEffect)((() => {
+        oO && NO && !OO.searching && (uO(!1), dy())
+      }), [oO, NO, OO.searching]);
+      const By = !!UO && !NO && (OO.searching || oO),
+        Hy = UO ? Ry(OO.names, UO) : "",
+        Qy = (0, lO.useMemo)((() => Uy(OO.catalogue, vO).slice(0, 8)), [OO.catalogue, vO]),
+        hy = ("list" === DO ? qy.filter((OO => OO < IO)) : xy).map((OO => ({
+          value: OO,
+          label: String(OO)
         })));
-      "list" === KY && NY > 0 && ZQ.push({
-        value: NY,
-        label: oY("smpShop:all", {
-          count: NY
+      "list" === DO && IO > 0 && hy.push({
+        value: IO,
+        label: gO("smpShop:all", {
+          count: IO
         })
       });
-      const fQ = [];
-      return null !== sY && (sY > 1 && fQ.push({
-        value: sY - 1,
-        label: oY("smpShop:undercut", {
-          price: MY(sY - 1)
+      const Vy = [];
+      return null !== XO && (XO > 1 && Vy.push({
+        value: XO - 1,
+        label: gO("smpShop:undercut", {
+          price: CO(XO - 1)
         })
-      }), fQ.push({
-        value: sY,
-        label: oY("smpShop:lowest", {
-          price: MY(sY)
+      }), Vy.push({
+        value: XO,
+        label: gO("smpShop:lowest", {
+          price: CO(XO)
         })
-      })), null !== nY && nY !== sY && fQ.push({
-        value: nY,
-        label: oY("smpShop:average", {
-          price: MY(nY)
+      })), null !== aO && aO !== XO && Vy.push({
+        value: aO,
+        label: gO("smpShop:average", {
+          price: CO(aO)
         })
-      }), (0, mY.jsxs)(lY.c, {
+      }), (0, fO.jsxs)(kO.b, {
         level: 3,
         surface: "panel",
         className: "SmpTradeForm",
-        children: [(0, mY.jsxs)("div", {
+        children: [(0, fO.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, mY.jsx)("b", {
-            children: oY("list" === KY ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, mY.jsx)("button", {
+          children: [(0, fO.jsx)("b", {
+            children: gO("list" === DO ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, fO.jsx)("button", {
             type: "button",
             className: "SmpIconButton",
-            "aria-label": oY("smpShop:close"),
-            onClick: YY.onClose,
-            children: (0, mY.jsx)(GY.e, {
+            "aria-label": gO("smpShop:close"),
+            onClick: OO.onClose,
+            children: (0, fO.jsx)(KO.c, {
               name: "xmark"
             })
           })]
-        }), "list" === KY && (0, mY.jsx)("div", {
+        }), "list" === DO && (0, fO.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (CY = YY.inventory) && void 0 !== CY && CY.length ? YY.inventory.map((YY => {
+          children: null !== (tO = OO.inventory) && void 0 !== tO && tO.length ? OO.inventory.map((OO => {
             let {
-              item: QY,
-              quantity: bY
-            } = YY;
-            return (0, mY.jsx)("button", {
+              item: yO,
+              quantity: EO
+            } = OO;
+            return (0, fO.jsx)("button", {
               type: "button",
-              title: QY,
-              className: vY()("SmpPickerSlot", {
-                SmpPickerSlotOn: QY === eY
+              title: yO,
+              className: zO()("SmpPickerSlot", {
+                SmpPickerSlotOn: yO === UO
               }),
               onClick: () => {
-                TY(QY)
+                WO(yO)
               },
-              children: (0, mY.jsx)(RY, {
-                item: QY,
-                amount: bY
+              children: (0, fO.jsx)(AO, {
+                item: yO,
+                amount: EO
               })
-            }, QY)
-          })) : (0, mY.jsx)("span", {
+            }, yO)
+          })) : (0, fO.jsx)("span", {
             className: "SmpMuted",
-            children: oY("smpShop:nothingToList")
+            children: gO("smpShop:nothingToList")
           })
-        }), ("list" === KY || !eY) && (0, mY.jsxs)("div", {
+        }), ("list" === DO || !UO) && (0, fO.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, mY.jsx)(iY.b, {
+          children: [(0, fO.jsx)(iO.d, {
             className: "SmpSearchInput",
-            placeholderText: oY("list" === KY ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: jY,
-            onValueChange: cY,
+            placeholderText: gO("list" === DO ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: vO,
+            onValueChange: JO,
             blurOnEnter: !0,
             onEnter: () => {
-              pQ[0] && TY(pQ[0].name)
+              Qy[0] && WO(Qy[0].name)
             }
-          }, hY), pQ.length > 0 && (0, mY.jsx)("div", {
+          }, pO), Qy.length > 0 && (0, fO.jsx)("div", {
             className: "SmpPicker",
-            children: pQ.map((YY => {
+            children: Qy.map((OO => {
               let {
-                name: QY
-              } = YY;
-              return (0, mY.jsx)("button", {
+                name: yO
+              } = OO;
+              return (0, fO.jsx)("button", {
                 type: "button",
-                title: QY,
-                className: vY()("SmpPickerSlot", {
-                  SmpPickerSlotOn: QY === eY
+                title: yO,
+                className: zO()("SmpPickerSlot", {
+                  SmpPickerSlotOn: yO === UO
                 }),
                 onClick: () => {
-                  TY(QY)
+                  WO(yO)
                 },
-                children: (0, mY.jsx)(RY, {
-                  item: QY
+                children: (0, fO.jsx)(AO, {
+                  item: yO
                 })
-              }, QY)
+              }, yO)
             }))
           })]
-        }), eY && (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsxs)("div", {
+        }), UO && (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsxs)("div", {
             className: "SmpPickedName",
-            children: [yQ, VQ && (0, mY.jsx)(lQ, {})]
-          }), (0, mY.jsxs)("div", {
+            children: [Hy, By && (0, fO.jsx)(ky, {})]
+          }), (0, fO.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, mY.jsxs)("div", {
+            children: [(0, fO.jsxs)("div", {
               className: "SmpField",
-              children: [(0, mY.jsxs)("span", {
-                children: [oY("smpShop:quantity"), "list" === KY && UY && (0, mY.jsx)("small", {
-                  children: oY("smpShop:youHave", {
-                    count: NY
+              children: [(0, fO.jsxs)("span", {
+                children: [gO("smpShop:quantity"), "list" === DO && NO && (0, fO.jsx)("small", {
+                  children: gO("smpShop:youHave", {
+                    count: IO
                   })
                 })]
-              }), (0, mY.jsx)(HQ, {
-                value: AY,
-                onChange: LY,
-                max: IY,
-                label: oY("smpShop:quantity")
-              }), (0, mY.jsx)(bQ, {
-                options: ZQ,
-                value: AY,
-                onChange: LY,
-                ariaLabel: oY("smpShop:quantity")
+              }), (0, fO.jsx)(Ly, {
+                value: cO,
+                onChange: FO,
+                max: YO,
+                label: gO("smpShop:quantity")
+              }), (0, fO.jsx)(Ey, {
+                options: hy,
+                value: cO,
+                onChange: FO,
+                ariaLabel: gO("smpShop:quantity")
               })]
-            }), (0, mY.jsxs)("div", {
+            }), (0, fO.jsxs)("div", {
               className: "SmpField",
-              children: [(0, mY.jsx)("span", {
-                children: oY("smpShop:pricePerItem")
-              }), (0, mY.jsx)(HQ, {
-                value: Math.max(1, PY),
-                onChange: XY,
+              children: [(0, fO.jsx)("span", {
+                children: gO("smpShop:pricePerItem")
+              }), (0, fO.jsx)(Ly, {
+                value: Math.max(1, GO),
+                onChange: rO,
                 max: 9999999,
-                step: vQ,
-                label: oY("smpShop:pricePerItem")
-              }), (0, mY.jsx)(bQ, {
-                options: fQ,
-                value: PY,
-                onChange: XY,
-                ariaLabel: oY("smpShop:pricePerItem")
+                step: zy,
+                label: gO("smpShop:pricePerItem")
+              }), (0, fO.jsx)(Ey, {
+                options: Vy,
+                value: GO,
+                onChange: rO,
+                ariaLabel: gO("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === KY && (0, mY.jsxs)("div", {
+          }), "list" === DO && (0, fO.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, mY.jsxs)("span", {
-              children: [oY("smpShop:youGet"), " ", (0, mY.jsx)(JY, {
-                amount: Math.max(0, SY - kY),
+            children: [(0, fO.jsxs)("span", {
+              children: [gO("smpShop:youGet"), " ", (0, fO.jsx)(SO, {
+                amount: Math.max(0, eO - MO),
                 exact: !0
               })]
-            }), (0, mY.jsx)("small", {
-              children: kY > 0 ? oY("smpShop:listingFee", {
-                fee: kY.toLocaleString("en-US")
-              }) : oY("smpShop:listingRules")
+            }), (0, fO.jsx)("small", {
+              children: MO > 0 ? gO("smpShop:listingFee", {
+                fee: MO.toLocaleString("en-US")
+              }) : gO("smpShop:listingRules")
             })]
-          }), (0, mY.jsx)(BY.s, {
+          }), (0, fO.jsx)(dO.o, {
             className: "SmpSubmit",
-            disabled: !QQ && !qQ && !YQ,
-            loading: YQ || VQ || UY && YY.searching,
-            onClick: BQ,
-            children: "list" === KY ? oY("smpShop:listButton", {
-              count: AY,
-              item: yQ
-            }) : (0, mY.jsxs)(mY.Fragment, {
-              children: [oY("smpShop:orderButton", {
-                count: AY,
-                item: yQ
-              }), " ", PY >= 1 && (0, mY.jsx)(JY, {
-                amount: SY
+            disabled: !yy && !ny && !Oy,
+            loading: Oy || By || NO && OO.searching,
+            onClick: dy,
+            children: "list" === DO ? gO("smpShop:listButton", {
+              count: cO,
+              item: Hy
+            }) : (0, fO.jsxs)(fO.Fragment, {
+              children: [gO("smpShop:orderButton", {
+                count: cO,
+                item: Hy
+              }), " ", GO >= 1 && (0, fO.jsx)(SO, {
+                amount: eO
               })]
             })
           })]
@@ -4086,663 +4086,663 @@ export const modules = {
       })
     }
 
-    function NQ() {
-      var YY;
+    function Iy() {
+      var OO;
       const {
-        t: QY
-      } = (0, OY.B)(), bY = mQ(), lY = null === (YY = bY.shopInfo[bY.categoryKey]) || void 0 === YY ? void 0 : YY.items, HY = fQ(lY, "search"), vY = fQ(lY, "creator"), qY = ZQ(lY, "enchantedCreator"), VY = ZQ(lY, "listing"), yY = fQ(lY, "empty"), pY = cQ(HY, VY.length > 0 || null !== yY), {
-        searched: ZY,
-        shown: fY,
-        loading: CY
-      } = pY, [oY, FY] = (0, uY.useState)(!1), [xY, KY] = function() {
-        const [YY, QY] = (0, iQ.b)("smpMarketView", "list");
-        return ["grid" === YY ? "grid" : "list", QY]
-      }(), eY = "grid" === xY, DY = (0, uY.useMemo)((() => VY.filter((YY => {
+        t: yO
+      } = (0, TO.B)(), EO = fy(), kO = null === (OO = EO.shopInfo[EO.categoryKey]) || void 0 === OO ? void 0 : OO.items, LO = Vy(kO, "search"), zO = Vy(kO, "creator"), nO = hy(kO, "enchantedCreator"), BO = hy(kO, "listing"), HO = Vy(kO, "empty"), QO = Jy(LO, BO.length > 0 || null !== HO), {
+        searched: hO,
+        shown: VO,
+        loading: tO
+      } = QO, [gO, wO] = (0, lO.useState)(!1), [bO, DO] = function() {
+        const [OO, yO] = (0, iy.c)("smpMarketView", "list");
+        return ["grid" === OO ? "grid" : "list", yO]
+      }(), UO = "grid" === bO, RO = (0, lO.useMemo)((() => BO.filter((OO => {
         let {
-          meta: QY
-        } = YY;
-        return null !== QY.seller && QY.item === ZY
-      })).map((YY => {
+          meta: yO
+        } = OO;
+        return null !== yO.seller && yO.item === hO
+      })).map((OO => {
         let {
-          meta: QY
-        } = YY;
-        return QY.pricePerItem
-      })).sort(((YY, QY) => YY - QY))), [VY, ZY]), GY = (0, uY.useMemo)((() => {
-        const YY = new Set(pY.catalogue.map((YY => {
+          meta: yO
+        } = OO;
+        return yO.pricePerItem
+      })).sort(((OO, yO) => OO - yO))), [BO, hO]), KO = (0, lO.useMemo)((() => {
+        const OO = new Set(QO.catalogue.map((OO => {
           let {
-            name: QY
-          } = YY;
-          return QY
+            name: yO
+          } = OO;
+          return yO
         })));
-        return function(YY) {
-          for (const QY in YY)
-            if ("sell" === YY[QY].smp) return ZQ(YY[QY].items, "sell").filter((YY => {
+        return function(OO) {
+          for (const yO in OO)
+            if ("sell" === OO[yO].smp) return hy(OO[yO].items, "sell").filter((OO => {
               let {
-                item: QY
-              } = YY;
-              return !QY.enchant
-            })).map((YY => {
+                item: yO
+              } = OO;
+              return !yO.enchant
+            })).map((OO => {
               let {
-                meta: QY
-              } = YY;
+                meta: yO
+              } = OO;
               return {
-                item: QY.item,
-                quantity: QY.quantity,
-                sellPrice: QY.pricePerItem
+                item: yO.item,
+                quantity: yO.quantity,
+                sellPrice: yO.pricePerItem
               }
             }));
           return []
-        }(bY.shopInfo).filter((QY => {
+        }(EO.shopInfo).filter((yO => {
           let {
-            item: bY
-          } = QY;
-          return YY.has(bY)
+            item: EO
+          } = yO;
+          return OO.has(EO)
         }))
-      }), [bY.shopInfo, pY.catalogue]);
-      return (0, mY.jsx)(gQ, {
-        browser: pY,
+      }), [EO.shopInfo, QO.catalogue]);
+      return (0, fO.jsx)(sy, {
+        browser: QO,
         className: "SmpMarketTab",
-        recentLabel: QY("smpShop:recentlyListed"),
-        action: (0, mY.jsx)(BY.s, {
+        recentLabel: yO("smpShop:recentlyListed"),
+        action: (0, fO.jsx)(dO.o, {
           className: "SmpSellButton",
           onClick: () => {
-            FY((YY => !YY))
+            wO((OO => !OO))
           },
-          children: QY("smpShop:sell")
+          children: yO("smpShop:sell")
         }),
-        above: oY && (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsx)(UQ, {
+        above: gO && (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsx)(Ny, {
             mode: "list",
-            creator: vY,
-            inventory: GY,
-            catalogue: pY.catalogue,
-            names: pY.names,
-            searching: CY,
-            prices: DY,
-            onPickItem: pY.searchFor,
+            creator: zO,
+            inventory: KO,
+            catalogue: QO.catalogue,
+            names: QO.names,
+            searching: tO,
+            prices: RO,
+            onPickItem: QO.searchFor,
             onClose: () => {
-              FY(!1)
+              wO(!1)
             }
-          }), qY.length > 0 && (0, mY.jsx)(IQ, {
-            entries: qY
+          }), nO.length > 0 && (0, fO.jsx)(Yy, {
+            entries: nO
           })]
         }),
-        listControls: (0, mY.jsx)(OQ, {
-          view: xY,
-          onChange: KY
+        listControls: (0, fO.jsx)(Ty, {
+          view: bO,
+          onChange: DO
         }),
-        summary: fY && (VY.length > 0 ? QY(1 === VY.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: VY.length,
-          price: MY(zQ(VY, "min"))
-        }) : QY("smpShop:noOneSelling", {
-          item: DQ(pY.names, fY)
+        summary: VO && (BO.length > 0 ? yO(1 === BO.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: BO.length,
+          price: CO(oy(BO, "min"))
+        }) : yO("smpShop:noOneSelling", {
+          item: Ry(QO.names, VO)
         })),
-        list: CY ? (0, mY.jsx)(kY, {
-          grid: eY
-        }) : VY.length > 0 ? (0, mY.jsx)(WQ, {
-          entries: VY,
-          view: xY
-        }) : yY ? (0, mY.jsx)(QQ, {
-          entry: yY
-        }) : (0, mY.jsx)(kY, {
+        list: tO ? (0, fO.jsx)(MO, {
+          grid: UO
+        }) : BO.length > 0 ? (0, fO.jsx)(uy, {
+          entries: BO,
+          view: bO
+        }) : HO ? (0, fO.jsx)(yy, {
+          entry: HO
+        }) : (0, fO.jsx)(MO, {
           count: 3,
-          grid: eY
+          grid: UO
         })
       })
     }
 
-    function IQ(YY) {
+    function Yy(OO) {
       let {
-        entries: QY
-      } = YY;
+        entries: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, OY.B)(), lY = mQ(), [HY, vY] = (0, uY.useState)({});
-      return (0, mY.jsx)("div", {
+        t: EO
+      } = (0, TO.B)(), kO = fy(), [LO, zO] = (0, lO.useState)({});
+      return (0, fO.jsx)("div", {
         className: "SmpList",
-        children: QY.map((YY => {
-          var QY, qY, VY;
+        children: yO.map((OO => {
+          var yO, nO, BO;
           let {
-            key: yY,
-            item: pY,
-            meta: ZY
-          } = YY;
-          const fY = null !== (QY = HY[yY]) && void 0 !== QY ? QY : 1;
-          return (0, mY.jsxs)("div", {
+            key: HO,
+            item: QO,
+            meta: hO
+          } = OO;
+          const VO = null !== (yO = LO[HO]) && void 0 !== yO ? yO : 1;
+          return (0, fO.jsxs)("div", {
             className: "SmpRow",
-            children: [(0, mY.jsx)(RY, {
-              item: ZY.item,
-              amount: ZY.quantity,
-              tier: null !== (qY = null === (VY = pY.enchant) || void 0 === VY ? void 0 : VY.tier) && void 0 !== qY ? qY : null
-            }), (0, mY.jsxs)("div", {
+            children: [(0, fO.jsx)(AO, {
+              item: hO.item,
+              amount: hO.quantity,
+              tier: null !== (nO = null === (BO = QO.enchant) || void 0 === BO ? void 0 : BO.tier) && void 0 !== nO ? nO : null
+            }), (0, fO.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, mY.jsx)("b", {
-                children: (0, mY.jsx)(gY.b, {
-                  text: pY.customTitle
+              children: [(0, fO.jsx)("b", {
+                children: (0, fO.jsx)(sO.b, {
+                  text: QO.customTitle
                 })
-              }), (0, mY.jsx)(SY, {
-                enchant: pY.enchant
+              }), (0, fO.jsx)(eO, {
+                enchant: QO.enchant
               })]
-            }), (0, mY.jsx)(HQ, {
-              value: fY,
-              onChange: YY => {
-                vY({
-                  ...HY,
-                  [yY]: YY
+            }), (0, fO.jsx)(Ly, {
+              value: VO,
+              onChange: OO => {
+                zO({
+                  ...LO,
+                  [HO]: OO
                 })
               },
               max: 9999999,
-              step: vQ,
-              label: bY("smpShop:pricePerItem")
-            }), (0, mY.jsxs)(BY.s, {
-              loading: lY.isPending(yY),
+              step: zy,
+              label: EO("smpShop:pricePerItem")
+            }), (0, fO.jsxs)(dO.o, {
+              loading: kO.isPending(HO),
               onClick: () => {
-                lY.act(yY, String(fY))
+                kO.act(HO, String(VO))
               },
-              children: [bY("smpShop:list"), " ", (0, mY.jsx)(JY, {
-                amount: fY
+              children: [EO("smpShop:list"), " ", (0, fO.jsx)(SO, {
+                amount: VO
               })]
             })]
-          }, yY)
+          }, HO)
         }))
       })
     }
-    const sQ = (0, uY.memo)((function(YY) {
+    const Xy = (0, lO.memo)((function(OO) {
       let {
-        itemKey: QY,
-        item: bY,
-        quantity: lY,
-        pricePerItem: HY,
-        tier: qY,
-        selected: BY,
-        onSelect: VY
-      } = YY;
-      return (0, mY.jsxs)("button", {
+        itemKey: yO,
+        item: EO,
+        quantity: kO,
+        pricePerItem: LO,
+        tier: nO,
+        selected: dO,
+        onSelect: BO
+      } = OO;
+      return (0, fO.jsxs)("button", {
         type: "button",
-        className: vY()("SmpInventorySlot", {
-          SmpInventorySlotOn: BY
+        className: zO()("SmpInventorySlot", {
+          SmpInventorySlotOn: dO
         }),
-        title: bY,
+        title: EO,
         onClick: () => {
-          VY(QY)
+          BO(yO)
         },
-        children: [(0, mY.jsx)(RY, {
-          item: bY,
-          amount: lY,
-          tier: qY
-        }), (0, mY.jsx)(JY, {
-          amount: HY
+        children: [(0, fO.jsx)(AO, {
+          item: EO,
+          amount: kO,
+          tier: nO
+        }), (0, fO.jsx)(SO, {
+          amount: LO
         })]
       })
     }));
 
-    function nQ() {
-      var YY;
+    function ay() {
+      var OO;
       const {
-        t: QY
-      } = (0, OY.B)(), bY = mQ(), HY = null === (YY = bY.shopInfo[bY.categoryKey]) || void 0 === YY ? void 0 : YY.items, qY = ZQ(HY, "sell"), BY = fQ(HY, "empty"), [VY, yY] = (0, uY.useState)(null), [pY, ZY] = (0, uY.useState)({}), fY = qY.find((YY => {
+        t: yO
+      } = (0, TO.B)(), EO = fy(), LO = null === (OO = EO.shopInfo[EO.categoryKey]) || void 0 === OO ? void 0 : OO.items, nO = hy(LO, "sell"), dO = Vy(LO, "empty"), [BO, HO] = (0, lO.useState)(null), [QO, hO] = (0, lO.useState)({}), VO = nO.find((OO => {
         let {
-          key: QY
-        } = YY;
-        return QY === VY
+          key: yO
+        } = OO;
+        return yO === BO
       }));
-      return 0 === qY.length ? (0, mY.jsx)("div", {
+      return 0 === nO.length ? (0, fO.jsx)("div", {
         className: "SmpScreen",
-        children: (0, mY.jsx)(YQ, {
-          title: BY ? (0, mY.jsx)(gY.b, {
-            text: BY.item.customTitle
-          }) : QY("smpShop:nothingToSell"),
-          children: BY && (0, mY.jsx)(gY.b, {
-            text: BY.item.description
+        children: (0, fO.jsx)(Oy, {
+          title: dO ? (0, fO.jsx)(sO.b, {
+            text: dO.item.customTitle
+          }) : yO("smpShop:nothingToSell"),
+          children: dO && (0, fO.jsx)(sO.b, {
+            text: dO.item.description
           })
         })
-      }) : (0, mY.jsxs)("div", {
+      }) : (0, fO.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, mY.jsx)("div", {
+        children: [(0, fO.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: qY.map((YY => {
-            var QY, bY;
+          children: nO.map((OO => {
+            var yO, EO;
             let {
-              key: lY,
-              item: HY,
-              meta: vY
-            } = YY;
-            return (0, mY.jsx)(sQ, {
-              itemKey: lY,
-              item: vY.item,
-              quantity: vY.quantity,
-              pricePerItem: vY.pricePerItem,
-              tier: null !== (QY = null === (bY = HY.enchant) || void 0 === bY ? void 0 : bY.tier) && void 0 !== QY ? QY : null,
-              selected: lY === VY,
-              onSelect: yY
-            }, lY)
+              key: kO,
+              item: LO,
+              meta: zO
+            } = OO;
+            return (0, fO.jsx)(Xy, {
+              itemKey: kO,
+              item: zO.item,
+              quantity: zO.quantity,
+              pricePerItem: zO.pricePerItem,
+              tier: null !== (yO = null === (EO = LO.enchant) || void 0 === EO ? void 0 : EO.tier) && void 0 !== yO ? yO : null,
+              selected: kO === BO,
+              onSelect: HO
+            }, kO)
           }))
-        }), (0, mY.jsx)(lY.c, {
+        }), (0, fO.jsx)(kO.b, {
           level: 3,
           surface: "panel",
-          className: vY()("SmpSellBar", {
-            SmpSellBarIdle: !fY
+          className: zO()("SmpSellBar", {
+            SmpSellBarIdle: !VO
           }),
-          children: fY ? (0, mY.jsx)(MQ, {
-            entry: fY,
-            choice: GQ(fY.item, pY[fY.key]),
-            onChoose: YY => {
-              ZY({
-                ...pY,
-                [fY.key]: YY
+          children: VO ? (0, fO.jsx)(Cy, {
+            entry: VO,
+            choice: Ky(VO.item, QO[VO.key]),
+            onChoose: OO => {
+              hO({
+                ...QO,
+                [VO.key]: OO
               })
             }
-          }) : (0, mY.jsx)("span", {
+          }) : (0, fO.jsx)("span", {
             className: "SmpMuted",
-            children: QY("smpShop:tapToSell")
+            children: yO("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function MQ(YY) {
-      var QY, bY, lY, HY;
+    function Cy(OO) {
+      var yO, EO, kO, LO;
       let {
-        entry: vY,
-        choice: qY,
-        onChoose: VY
-      } = YY;
+        entry: zO,
+        choice: nO,
+        onChoose: BO
+      } = OO;
       const {
-        t: yY
-      } = (0, OY.B)(), pY = mQ(), {
-        key: fY,
-        item: CY,
-        meta: oY
-      } = vY, FY = xQ("dropdown" === (null === (QY = CY.userInput) || void 0 === QY ? void 0 : QY.type) ? CY.userInput.dropdownOptions : []), xY = null === qY ? 0 : -(0, ZY.e)(CY, qY);
-      return (0, mY.jsxs)(mY.Fragment, {
-        children: [(0, mY.jsx)(RY, {
-          item: oY.item,
-          amount: oY.quantity,
-          tier: null !== (bY = null === (lY = CY.enchant) || void 0 === lY ? void 0 : lY.tier) && void 0 !== bY ? bY : null
-        }), (0, mY.jsxs)("div", {
+        t: HO
+      } = (0, TO.B)(), QO = fy(), {
+        key: VO,
+        item: tO,
+        meta: gO
+      } = zO, wO = by("dropdown" === (null === (yO = tO.userInput) || void 0 === yO ? void 0 : yO.type) ? tO.userInput.dropdownOptions : []), bO = null === nO ? 0 : -(0, hO.b)(tO, nO);
+      return (0, fO.jsxs)(fO.Fragment, {
+        children: [(0, fO.jsx)(AO, {
+          item: gO.item,
+          amount: gO.quantity,
+          tier: null !== (EO = null === (kO = tO.enchant) || void 0 === kO ? void 0 : kO.tier) && void 0 !== EO ? EO : null
+        }), (0, fO.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, mY.jsx)("b", {
-            children: (0, mY.jsx)(gY.b, {
-              text: null !== (HY = CY.customTitle) && void 0 !== HY ? HY : oY.item
+          children: [(0, fO.jsx)("b", {
+            children: (0, fO.jsx)(sO.b, {
+              text: null !== (LO = tO.customTitle) && void 0 !== LO ? LO : gO.item
             })
-          }), (0, mY.jsx)(SY, {
-            enchant: CY.enchant
-          }), (0, mY.jsx)("small", {
-            children: yY("smpShop:sellEach", {
-              count: oY.quantity
+          }), (0, fO.jsx)(eO, {
+            enchant: tO.enchant
+          }), (0, fO.jsx)("small", {
+            children: HO("smpShop:sellEach", {
+              count: gO.quantity
             })
           })]
-        }), (0, mY.jsx)(bQ, {
-          options: FY.map((YY => {
+        }), (0, fO.jsx)(Ey, {
+          options: wO.map((OO => {
             let {
-              label: QY,
-              quantity: bY,
-              isAll: lY
-            } = YY;
+              label: yO,
+              quantity: EO,
+              isAll: kO
+            } = OO;
             return {
-              value: QY,
-              label: lY ? yY("smpShop:all", {
-                count: bY
-              }) : String(bY)
+              value: yO,
+              label: kO ? HO("smpShop:all", {
+                count: EO
+              }) : String(EO)
             }
           })),
-          value: qY,
-          onChange: VY,
-          ariaLabel: yY("smpShop:quantity")
-        }), (0, mY.jsxs)(BY.s, {
-          loading: pY.isPending(fY),
-          disabled: null === qY,
+          value: nO,
+          onChange: BO,
+          ariaLabel: HO("smpShop:quantity")
+        }), (0, fO.jsxs)(dO.o, {
+          loading: QO.isPending(VO),
+          disabled: null === nO,
           onClick: () => {
-            pY.act(fY, qY)
+            QO.act(VO, nO)
           },
-          children: [yY("smpShop:sellButton"), " ", (0, mY.jsx)(JY, {
-            amount: xY
+          children: [HO("smpShop:sellButton"), " ", (0, fO.jsx)(SO, {
+            amount: bO
           })]
         })]
       })
     }
-    var aQ = bY(700),
-      XQ = bY(3876),
-      TQ = bY(1440),
-      RQ = bY(2693),
-      SQ = bY(2617),
-      JQ = bY(3874);
+    var Py = EO(672),
+      ry = EO(3820),
+      Wy = EO(1284),
+      Ay = EO(2593),
+      ey = EO(2523),
+      Sy = EO(3811);
 
-    function kQ(YY) {
+    function My(OO) {
       let {
-        count: QY
-      } = YY;
+        count: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, OY.B)(), lY = (0, TQ.c)().userContext.getPlayerRanks().includes(aQ.g.rank), HY = (0, SQ.d)(), vY = lY ? XQ.i : XQ.g;
-      return (0, mY.jsxs)("h3", {
+        t: EO
+      } = (0, TO.B)(), kO = (0, Wy.d)().userContext.getPlayerRanks().includes(Py.g.rank), LO = (0, ey.h)(), zO = kO ? ry.k : ry.h;
+      return (0, fO.jsxs)("h3", {
         className: "SmpSectionTitle SmpListingsTitle",
-        children: [bY(QY > vY ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
-          count: QY,
-          limit: vY
-        }), !lY && HY && (0, mY.jsxs)("button", {
+        children: [EO(yO > zO ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
+          count: yO,
+          limit: zO
+        }), !kO && LO && (0, fO.jsxs)("button", {
           type: "button",
           className: "SmpLink SmpHyperLimit",
           onClick: () => {
-            (0, JQ.p)("smpListings", "hyperLimit:smpListings")
+            (0, Sy.p)("smpListings", "hyperLimit:smpListings")
           },
-          children: [(0, mY.jsx)(RQ.d, {}), " ", bY("smpShop:hyperRankUpTo", {
-            count: XQ.i
+          children: [(0, fO.jsx)(Ay.b, {}), " ", EO("smpShop:hyperRankUpTo", {
+            count: ry.k
           })]
         })]
       })
     }
 
-    function Yb() {
-      var YY;
+    function OE() {
+      var OO;
       const {
-        t: QY
-      } = (0, OY.B)(), bY = mQ(), lY = null === (YY = bY.shopInfo[bY.categoryKey]) || void 0 === YY ? void 0 : YY.items, HY = ZQ(lY, "collect"), vY = ZQ(lY, "myListing"), qY = (YY, QY) => bY.isPending(YY) || !1 === QY.canBuy;
-      return (0, mY.jsxs)("div", {
+        t: yO
+      } = (0, TO.B)(), EO = fy(), kO = null === (OO = EO.shopInfo[EO.categoryKey]) || void 0 === OO ? void 0 : OO.items, LO = hy(kO, "collect"), zO = hy(kO, "myListing"), nO = (OO, yO) => EO.isPending(OO) || !1 === yO.canBuy;
+      return (0, fO.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, mY.jsx)("h3", {
+        children: [(0, fO.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: QY("smpShop:readyToCollect")
-        }), HY.length > 0 ? (0, mY.jsx)("div", {
+          children: yO("smpShop:readyToCollect")
+        }), LO.length > 0 ? (0, fO.jsx)("div", {
           className: "SmpList",
-          children: HY.map((YY => {
-            var lY, HY;
+          children: LO.map((OO => {
+            var kO, LO;
             let {
-              key: vY,
-              item: VY,
-              meta: yY
-            } = YY;
-            return (0, mY.jsxs)("div", {
+              key: zO,
+              item: BO,
+              meta: HO
+            } = OO;
+            return (0, fO.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, mY.jsx)(RY, {
-                item: "sold" === yY.type ? "Gold Coin" : yY.item,
-                amount: "sold" === yY.type ? 0 : yY.quantity,
-                tier: null !== (lY = null === (HY = VY.enchant) || void 0 === HY ? void 0 : HY.tier) && void 0 !== lY ? lY : null
-              }), (0, mY.jsxs)("div", {
+              children: [(0, fO.jsx)(AO, {
+                item: "sold" === HO.type ? "Gold Coin" : HO.item,
+                amount: "sold" === HO.type ? 0 : HO.quantity,
+                tier: null !== (kO = null === (LO = BO.enchant) || void 0 === LO ? void 0 : LO.tier) && void 0 !== kO ? kO : null
+              }), (0, fO.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, mY.jsx)("b", {
-                  children: (0, mY.jsx)(gY.b, {
-                    text: VY.customTitle
+                children: [(0, fO.jsx)("b", {
+                  children: (0, fO.jsx)(sO.b, {
+                    text: BO.customTitle
                   })
-                }), (0, mY.jsx)(SY, {
-                  enchant: VY.enchant
-                }), (0, mY.jsx)("small", {
-                  children: (0, mY.jsx)(gY.b, {
-                    text: VY.description
+                }), (0, fO.jsx)(eO, {
+                  enchant: BO.enchant
+                }), (0, fO.jsx)("small", {
+                  children: (0, fO.jsx)(sO.b, {
+                    text: BO.description
                   })
                 })]
-              }), (0, mY.jsx)(BY.n, {
-                loading: qY(vY, VY),
+              }), (0, fO.jsx)(dO.j, {
+                loading: nO(zO, BO),
                 onClick: () => {
-                  bY.act(vY)
+                  EO.act(zO)
                 },
-                children: QY("smpShop:collect")
+                children: yO("smpShop:collect")
               })]
-            }, vY)
+            }, zO)
           }))
-        }) : (0, mY.jsx)(YQ, {
-          title: QY("smpShop:nothingToCollect"),
-          children: QY("smpShop:nothingToCollectHint")
-        }), (0, mY.jsx)(kQ, {
-          count: vY.length
-        }), vY.length > 0 ? (0, mY.jsx)("div", {
+        }) : (0, fO.jsx)(Oy, {
+          title: yO("smpShop:nothingToCollect"),
+          children: yO("smpShop:nothingToCollectHint")
+        }), (0, fO.jsx)(My, {
+          count: zO.length
+        }), zO.length > 0 ? (0, fO.jsx)("div", {
           className: "SmpList",
-          children: vY.map((YY => {
-            var lY, HY;
+          children: zO.map((OO => {
+            var kO, LO;
             let {
-              key: vY,
-              item: VY,
-              meta: yY
-            } = YY;
-            return (0, mY.jsxs)("div", {
+              key: zO,
+              item: BO,
+              meta: HO
+            } = OO;
+            return (0, fO.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, mY.jsx)(RY, {
-                item: yY.item,
-                amount: yY.quantity,
-                tier: null !== (lY = null === (HY = VY.enchant) || void 0 === HY ? void 0 : HY.tier) && void 0 !== lY ? lY : null
-              }), (0, mY.jsxs)("div", {
+              children: [(0, fO.jsx)(AO, {
+                item: HO.item,
+                amount: HO.quantity,
+                tier: null !== (kO = null === (LO = BO.enchant) || void 0 === LO ? void 0 : LO.tier) && void 0 !== kO ? kO : null
+              }), (0, fO.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, mY.jsx)("b", {
-                  children: (0, mY.jsx)(gY.b, {
-                    text: VY.customTitle
+                children: [(0, fO.jsx)("b", {
+                  children: (0, fO.jsx)(sO.b, {
+                    text: BO.customTitle
                   })
-                }), (0, mY.jsx)(SY, {
-                  enchant: VY.enchant
-                }), (0, mY.jsx)("small", {
-                  children: QY("smpShop:timeLeft", {
-                    time: FQ(yY.expiresAt)
+                }), (0, fO.jsx)(eO, {
+                  enchant: BO.enchant
+                }), (0, fO.jsx)("small", {
+                  children: yO("smpShop:timeLeft", {
+                    time: wy(HO.expiresAt)
                   })
                 })]
-              }), (0, mY.jsxs)("div", {
+              }), (0, fO.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, mY.jsx)(JY, {
-                  amount: yY.pricePerItem
-                }), (0, mY.jsx)("small", {
-                  children: QY("smpShop:each")
+                children: [(0, fO.jsx)(SO, {
+                  amount: HO.pricePerItem
+                }), (0, fO.jsx)("small", {
+                  children: yO("smpShop:each")
                 })]
-              }), (0, mY.jsx)(BY.R, {
-                loading: qY(vY, VY),
+              }), (0, fO.jsx)(dO.N, {
+                loading: nO(zO, BO),
                 onClick: () => {
-                  bY.act(vY)
+                  EO.act(zO)
                 },
-                children: QY("smpShop:cancel")
+                children: yO("smpShop:cancel")
               })]
-            }, vY)
+            }, zO)
           }))
-        }) : (0, mY.jsx)(YQ, {
-          title: QY("smpShop:noActiveListings"),
-          children: QY("smpShop:noActiveListingsHint")
+        }) : (0, fO.jsx)(Oy, {
+          title: yO("smpShop:noActiveListings"),
+          children: yO("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function Qb(YY) {
+    function yE(OO) {
       let {
-        done: QY,
-        of: bY
-      } = YY;
-      return (0, mY.jsx)("span", {
+        done: yO,
+        of: EO
+      } = OO;
+      return (0, fO.jsx)("span", {
         className: "SmpProgress",
-        children: (0, mY.jsx)("i", {
+        children: (0, fO.jsx)("i", {
           style: {
-            width: `${Math.min(100,QY/Math.max(1,bY)*100)}%`
+            width: `${Math.min(100,yO/Math.max(1,EO)*100)}%`
           }
         })
       })
     }
 
-    function bb(YY) {
-      var QY, bY, lY;
+    function EE(OO) {
+      var yO, EO, kO;
       let {
-        entry: HY,
-        choice: vY,
-        onChoose: qY
-      } = YY;
+        entry: LO,
+        choice: zO,
+        onChoose: nO
+      } = OO;
       const {
-        t: VY
-      } = (0, OY.B)(), yY = mQ(), {
-        key: pY,
-        item: ZY,
-        meta: fY
-      } = HY, CY = "dropdown" === (null === (QY = ZY.userInput) || void 0 === QY ? void 0 : QY.type) ? ZY.userInput.dropdownOptions : [], oY = !0 === fY.processing, FY = null !== fY.creator && (fY.owned > 0 || oY), xY = FY && fY.owned > 0 ? xQ(CY) : [], KY = null === vY ? 0 : null !== (bY = null === (lY = xY.find((YY => YY.label === vY))) || void 0 === lY ? void 0 : lY.quantity) && void 0 !== bY ? bY : 0;
-      return (0, mY.jsxs)("div", {
+        t: BO
+      } = (0, TO.B)(), HO = fy(), {
+        key: QO,
+        item: hO,
+        meta: VO
+      } = LO, tO = "dropdown" === (null === (yO = hO.userInput) || void 0 === yO ? void 0 : yO.type) ? hO.userInput.dropdownOptions : [], gO = !0 === VO.processing, wO = null !== VO.creator && (VO.owned > 0 || gO), bO = wO && VO.owned > 0 ? by(tO) : [], DO = null === zO ? 0 : null !== (EO = null === (kO = bO.find((OO => OO.label === zO))) || void 0 === kO ? void 0 : kO.quantity) && void 0 !== EO ? EO : 0;
+      return (0, fO.jsxs)("div", {
         className: "SmpRow SmpOrderRow",
-        children: [(0, mY.jsx)(RY, {
-          item: fY.item
-        }), (0, mY.jsxs)("div", {
+        children: [(0, fO.jsx)(AO, {
+          item: VO.item
+        }), (0, fO.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, mY.jsx)("b", {
-            children: (0, mY.jsx)(gY.b, {
-              text: ZY.customTitle
+          children: [(0, fO.jsx)("b", {
+            children: (0, fO.jsx)(sO.b, {
+              text: hO.customTitle
             })
-          }), (0, mY.jsxs)("small", {
-            children: [(0, mY.jsx)(JY, {
-              amount: fY.pricePerItem
-            }), " ", VY("smpShop:each"), " \xb7", " ", null === fY.creator ? VY("smpShop:you") : (0, mY.jsx)(gY.b, {
+          }), (0, fO.jsxs)("small", {
+            children: [(0, fO.jsx)(SO, {
+              amount: VO.pricePerItem
+            }), " ", BO("smpShop:each"), " \xb7", " ", null === VO.creator ? BO("smpShop:you") : (0, fO.jsx)(sO.b, {
               text: [{
-                entityName: fY.creator
+                entityName: VO.creator
               }]
             })]
-          }), (0, mY.jsx)(Qb, {
-            done: fY.delivered,
-            of: fY.wanted
+          }), (0, fO.jsx)(yE, {
+            done: VO.delivered,
+            of: VO.wanted
           })]
-        }), FY ? (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsx)(bQ, {
-            options: xY.map((YY => {
+        }), wO ? (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsx)(Ey, {
+            options: bO.map((OO => {
               let {
-                label: QY,
-                quantity: bY,
-                isAll: lY
-              } = YY;
+                label: yO,
+                quantity: EO,
+                isAll: kO
+              } = OO;
               return {
-                value: QY,
-                label: lY ? VY("smpShop:max", {
-                  count: bY
-                }) : String(bY)
+                value: yO,
+                label: kO ? BO("smpShop:max", {
+                  count: EO
+                }) : String(EO)
               }
             })),
-            value: vY,
-            onChange: qY,
-            ariaLabel: VY("smpShop:quantity")
-          }), (0, mY.jsxs)(BY.s, {
-            loading: yY.isPending(pY) || oY,
-            disabled: null === vY,
+            value: zO,
+            onChange: nO,
+            ariaLabel: BO("smpShop:quantity")
+          }), (0, fO.jsxs)(dO.o, {
+            loading: HO.isPending(QO) || gO,
+            disabled: null === zO,
             onClick: () => {
-              yY.act(pY, vY)
+              HO.act(QO, zO)
             },
-            children: [VY("smpShop:deliver"), " ", (0, mY.jsx)(JY, {
-              amount: KY * fY.pricePerItem
+            children: [BO("smpShop:deliver"), " ", (0, fO.jsx)(SO, {
+              amount: DO * VO.pricePerItem
             })]
           })]
-        }) : (0, mY.jsx)("span", {
+        }) : (0, fO.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === fY.creator ? VY("smpShop:yourOrder") : VY("smpShop:youHave", {
+          children: null === VO.creator ? BO("smpShop:yourOrder") : BO("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function lb() {
-      var YY;
+    function kE() {
+      var OO;
       const {
-        t: QY
-      } = (0, OY.B)(), bY = mQ(), lY = null === (YY = bY.shopInfo[bY.categoryKey]) || void 0 === YY ? void 0 : YY.items, HY = fQ(lY, "search"), vY = fQ(lY, "creator"), qY = ZQ(lY, "order"), VY = fQ(lY, "empty"), yY = cQ(HY, qY.length > 0 || null !== VY), [pY, ZY] = (0, uY.useState)(!1), [fY, CY] = (0, uY.useState)({});
-      return (0, mY.jsx)(gQ, {
-        browser: yY,
-        recentLabel: QY("smpShop:recentOrders"),
-        action: (0, mY.jsx)(BY.s, {
+        t: yO
+      } = (0, TO.B)(), EO = fy(), kO = null === (OO = EO.shopInfo[EO.categoryKey]) || void 0 === OO ? void 0 : OO.items, LO = Vy(kO, "search"), zO = Vy(kO, "creator"), nO = hy(kO, "order"), BO = Vy(kO, "empty"), HO = Jy(LO, nO.length > 0 || null !== BO), [QO, hO] = (0, lO.useState)(!1), [VO, tO] = (0, lO.useState)({});
+      return (0, fO.jsx)(sy, {
+        browser: HO,
+        recentLabel: yO("smpShop:recentOrders"),
+        action: (0, fO.jsx)(dO.o, {
           onClick: () => {
-            ZY((YY => !YY))
+            hO((OO => !OO))
           },
-          children: QY("smpShop:createOrder")
+          children: yO("smpShop:createOrder")
         }),
-        above: pY && (0, mY.jsx)(UQ, {
+        above: QO && (0, fO.jsx)(Ny, {
           mode: "order",
-          creator: vY,
-          catalogue: yY.catalogue,
-          names: yY.names,
-          searching: yY.loading,
+          creator: zO,
+          catalogue: HO.catalogue,
+          names: HO.names,
+          searching: HO.loading,
           prices: [],
-          onPickItem: yY.searchFor,
+          onPickItem: HO.searchFor,
           onClose: () => {
-            ZY(!1)
+            hO(!1)
           }
         }),
         onBack: () => {
-          ZY(!1)
+          hO(!1)
         },
-        summary: qY.length > 0 && QY(1 === qY.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: qY.length,
-          price: MY(zQ(qY, "max"))
+        summary: nO.length > 0 && yO(1 === nO.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: nO.length,
+          price: CO(oy(nO, "max"))
         }),
-        list: yY.loading ? (0, mY.jsx)(kY, {}) : qY.length > 0 ? (0, mY.jsx)(PQ.b, {
+        list: HO.loading ? (0, fO.jsx)(MO, {}) : nO.length > 0 ? (0, fO.jsx)(Gy.b, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: CQ,
-          observerUpdateDeps: [qY.length],
-          children: qY.map((YY => (0, mY.jsx)(bb, {
-            entry: YY,
-            choice: GQ(YY.item, fY[YY.key]),
-            onChoose: QY => {
-              CY({
-                ...fY,
-                [YY.key]: QY
+          rootMargin: ty,
+          observerUpdateDeps: [nO.length],
+          children: nO.map((OO => (0, fO.jsx)(EE, {
+            entry: OO,
+            choice: Ky(OO.item, VO[OO.key]),
+            onChoose: yO => {
+              tO({
+                ...VO,
+                [OO.key]: yO
               })
             }
-          }, YY.key)))
-        }) : VY ? (0, mY.jsx)(QQ, {
-          entry: VY
-        }) : (0, mY.jsx)(kY, {
+          }, OO.key)))
+        }) : BO ? (0, fO.jsx)(yy, {
+          entry: BO
+        }) : (0, fO.jsx)(MO, {
           count: 3
         })
       })
     }
 
-    function Hb() {
-      var YY;
+    function LE() {
+      var OO;
       const {
-        t: QY
-      } = (0, OY.B)(), bY = mQ(), lY = ZQ(null === (YY = bY.shopInfo[bY.categoryKey]) || void 0 === YY ? void 0 : YY.items, "myOrder");
-      return 0 === lY.length ? (0, mY.jsx)("div", {
+        t: yO
+      } = (0, TO.B)(), EO = fy(), kO = hy(null === (OO = EO.shopInfo[EO.categoryKey]) || void 0 === OO ? void 0 : OO.items, "myOrder");
+      return 0 === kO.length ? (0, fO.jsx)("div", {
         className: "SmpScreen",
-        children: (0, mY.jsx)(YQ, {
-          title: QY("smpShop:noOrders"),
-          children: QY("smpShop:noOrdersHint")
+        children: (0, fO.jsx)(Oy, {
+          title: yO("smpShop:noOrders"),
+          children: yO("smpShop:noOrdersHint")
         })
-      }) : (0, mY.jsx)("div", {
+      }) : (0, fO.jsx)("div", {
         className: "SmpScreen",
-        children: (0, mY.jsx)("div", {
+        children: (0, fO.jsx)("div", {
           className: "SmpList",
-          children: lY.map((YY => {
+          children: kO.map((OO => {
             let {
-              key: lY,
-              item: HY,
-              meta: vY
-            } = YY;
-            const qY = bY.isPending(lY) || !1 === HY.canBuy;
-            return (0, mY.jsxs)("div", {
+              key: kO,
+              item: LO,
+              meta: zO
+            } = OO;
+            const nO = EO.isPending(kO) || !1 === LO.canBuy;
+            return (0, fO.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, mY.jsx)(RY, {
-                item: vY.item,
-                amount: vY.collectable
-              }), (0, mY.jsxs)("div", {
+              children: [(0, fO.jsx)(AO, {
+                item: zO.item,
+                amount: zO.collectable
+              }), (0, fO.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, mY.jsx)("b", {
-                  children: (0, mY.jsx)(gY.b, {
-                    text: HY.customTitle
+                children: [(0, fO.jsx)("b", {
+                  children: (0, fO.jsx)(sO.b, {
+                    text: LO.customTitle
                   })
-                }), (0, mY.jsxs)("small", {
-                  children: [(0, mY.jsx)(JY, {
-                    amount: vY.pricePerItem
-                  }), " ", QY("smpShop:each"), vY.collectable > 0 && ` \xb7 ${QY("smpShop:readyCount",{count:vY.collectable})}`]
-                }), (0, mY.jsx)(Qb, {
-                  done: vY.delivered,
-                  of: vY.wanted
+                }), (0, fO.jsxs)("small", {
+                  children: [(0, fO.jsx)(SO, {
+                    amount: zO.pricePerItem
+                  }), " ", yO("smpShop:each"), zO.collectable > 0 && ` \xb7 ${yO("smpShop:readyCount",{count:zO.collectable})}`]
+                }), (0, fO.jsx)(yE, {
+                  done: zO.delivered,
+                  of: zO.wanted
                 })]
-              }), vY.collectable > 0 ? (0, mY.jsx)(BY.n, {
-                loading: qY,
+              }), zO.collectable > 0 ? (0, fO.jsx)(dO.j, {
+                loading: nO,
                 onClick: () => {
-                  bY.act(lY)
+                  EO.act(kO)
                 },
-                children: QY("smpShop:collectCount", {
-                  count: vY.collectable
+                children: yO("smpShop:collectCount", {
+                  count: zO.collectable
                 })
-              }) : (0, mY.jsx)(BY.R, {
-                loading: qY,
+              }) : (0, fO.jsx)(dO.N, {
+                loading: nO,
                 onClick: () => {
-                  bY.act(lY)
+                  EO.act(kO)
                 },
-                children: QY("smpShop:cancel")
+                children: yO("smpShop:cancel")
               })]
-            }, lY)
+            }, kO)
           }))
         })
       })
     }
-    const vb = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      qb = {
+    const zE = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      nE = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -4750,313 +4750,313 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function Bb(YY, QY) {
-      let bY = !1;
-      const lY = {};
-      for (const HY in YY) QY(HY, YY[HY]) ? lY[HY] = YY[HY] : bY = !0;
-      return bY ? lY : YY
+    function dE(OO, yO) {
+      let EO = !1;
+      const kO = {};
+      for (const LO in OO) yO(LO, OO[LO]) ? kO[LO] = OO[LO] : EO = !0;
+      return EO ? kO : OO
     }
 
-    function Vb(YY) {
-      var QY, bY, HY, qY;
+    function BE(OO) {
+      var yO, EO, LO, nO;
       const {
-        show: BY,
-        shopInfo: VY,
-        selectedCategoryKey: yY
-      } = YY, {
-        t: pY
-      } = (0, OY.B)(), fY = null !== yY && void 0 !== yY ? yY : "", CY = pQ(VY, fY), oY = null === (QY = VY[fY]) || void 0 === QY ? void 0 : QY.items, FY = null !== CY, [xY, KY] = (0, uY.useState)({}), [eY, DY] = (0, uY.useState)([]), [AY, LY] = (0, uY.useState)(!1), [PY, rY] = (0, uY.useState)(null), [, jY] = (0, uY.useState)(0), cY = (0, uY.useRef)(0), hY = (0, uY.useRef)({}), wY = (0, uY.useRef)({
-        items: oY,
-        pending: xY,
-        shopInfo: VY,
-        active: FY,
-        show: BY,
-        canAfford: YY.canAfford,
-        buy: YY.buy
+        show: dO,
+        shopInfo: BO,
+        selectedCategoryKey: HO
+      } = OO, {
+        t: QO
+      } = (0, TO.B)(), VO = null !== HO && void 0 !== HO ? HO : "", tO = Qy(BO, VO), gO = null === (yO = BO[VO]) || void 0 === yO ? void 0 : yO.items, wO = null !== tO, [bO, DO] = (0, lO.useState)({}), [UO, RO] = (0, lO.useState)([]), [cO, FO] = (0, lO.useState)(!1), [GO, ZO] = (0, lO.useState)(null), [, vO] = (0, lO.useState)(0), JO = (0, lO.useRef)(0), pO = (0, lO.useRef)({}), mO = (0, lO.useRef)({
+        items: gO,
+        pending: bO,
+        shopInfo: BO,
+        active: wO,
+        show: dO,
+        canAfford: OO.canAfford,
+        buy: OO.buy
       });
-      wY.current = {
-        items: oY,
-        pending: xY,
-        shopInfo: VY,
-        active: FY,
-        show: BY,
-        canAfford: YY.canAfford,
-        buy: YY.buy
+      mO.current = {
+        items: gO,
+        pending: bO,
+        shopInfo: BO,
+        active: wO,
+        show: dO,
+        canAfford: OO.canAfford,
+        buy: OO.buy
       };
-      const dY = (0, uY.useCallback)((YY => {
-        cY.current++;
-        const QY = cY.current;
-        DY((bY => [{
-          id: QY,
-          text: YY
-        }, ...bY].slice(0, 8))), rY(QY)
+      const jO = (0, lO.useCallback)((OO => {
+        JO.current++;
+        const yO = JO.current;
+        RO((EO => [{
+          id: yO,
+          text: OO
+        }, ...EO].slice(0, 8))), ZO(yO)
       }), []);
-      (0, uY.useEffect)((() => {
-        if (null === PY) return;
-        const YY = setTimeout((() => {
-          rY(null)
-        }), sY.b);
+      (0, lO.useEffect)((() => {
+        if (null === GO) return;
+        const OO = setTimeout((() => {
+          ZO(null)
+        }), XO.b);
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), [PY]), (0, uY.useEffect)((() => {
-        const QY = YY.message;
-        if (!QY) return;
+      }), [GO]), (0, lO.useEffect)((() => {
+        const yO = OO.message;
+        if (!yO) return;
         const {
-          shopInfo: bY,
-          active: lY,
-          items: HY
-        } = wY.current, vY = null !== QY.categoryKey ? null !== pQ(bY, QY.categoryKey) : lY;
-        (vY || lY) && dY(QY.text), vY && KY((YY => Bb(YY, (YY => {
-          var QY, bY;
-          return !vb.has(null === HY || void 0 === HY || null === (QY = HY[YY]) || void 0 === QY || null === (bY = QY.smp) || void 0 === bY ? void 0 : bY.kind)
+          shopInfo: EO,
+          active: kO,
+          items: LO
+        } = mO.current, zO = null !== yO.categoryKey ? null !== Qy(EO, yO.categoryKey) : kO;
+        (zO || kO) && jO(yO.text), zO && DO((OO => dE(OO, (OO => {
+          var yO, EO;
+          return !zE.has(null === LO || void 0 === LO || null === (yO = LO[OO]) || void 0 === yO || null === (EO = yO.smp) || void 0 === EO ? void 0 : EO.kind)
         }))))
-      }), [YY.message, dY]), (0, uY.useEffect)((() => {
-        KY((YY => Bb(YY, ((YY, QY) => AQ(null === oY || void 0 === oY ? void 0 : oY[YY]) === QY.snapshot))))
-      }), [VY, oY]);
-      const zY = Object.keys(xY).length > 0;
-      (0, uY.useEffect)((() => {
-        if (!zY) return;
-        const YY = setInterval((() => {
+      }), [OO.message, jO]), (0, lO.useEffect)((() => {
+        DO((OO => dE(OO, ((OO, yO) => cy(null === gO || void 0 === gO ? void 0 : gO[OO]) === yO.snapshot))))
+      }), [BO, gO]);
+      const oO = Object.keys(bO).length > 0;
+      (0, lO.useEffect)((() => {
+        if (!oO) return;
+        const OO = setInterval((() => {
           const {
-            pending: YY,
-            items: QY,
-            show: bY
-          } = wY.current;
-          if (!bY) return;
-          jY((YY => YY + 1));
-          const lY = Date.now(),
-            HY = Object.keys(YY).filter((bY => lY - YY[bY].at >= 12e3 && AQ(null === QY || void 0 === QY ? void 0 : QY[bY]) === YY[bY].snapshot));
-          if (0 === HY.length) return;
-          const vY = HY.some((bY => {
-            var lY, HY;
-            return "search" !== (null === QY || void 0 === QY || null === (lY = QY[bY]) || void 0 === lY || null === (HY = lY.smp) || void 0 === HY ? void 0 : HY.kind) || YY[bY].resend
+            pending: OO,
+            items: yO,
+            show: EO
+          } = mO.current;
+          if (!EO) return;
+          vO((OO => OO + 1));
+          const kO = Date.now(),
+            LO = Object.keys(OO).filter((EO => kO - OO[EO].at >= 12e3 && cy(null === yO || void 0 === yO ? void 0 : yO[EO]) === OO[EO].snapshot));
+          if (0 === LO.length) return;
+          const zO = LO.some((EO => {
+            var kO, LO;
+            return "search" !== (null === yO || void 0 === yO || null === (kO = yO[EO]) || void 0 === kO || null === (LO = kO.smp) || void 0 === LO ? void 0 : LO.kind) || OO[EO].resend
           }));
-          for (const qY of HY) hY.current[qY] = lY;
-          KY((YY => Bb(YY, (YY => !HY.includes(YY))))), vY && dY(pY("smpShop:noAnswer"))
+          for (const nO of LO) pO.current[nO] = kO;
+          DO((OO => dE(OO, (OO => !LO.includes(OO))))), zO && jO(QO("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(YY)
+          clearInterval(OO)
         }
-      }), [zY]), (0, uY.useEffect)((() => {
-        KY({})
-      }), [fY]), (0, uY.useEffect)((() => {
-        BY || LY(!1)
-      }), [BY]);
-      const iY = (0, uY.useCallback)((function(YY, QY) {
-          let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [oO]), (0, lO.useEffect)((() => {
+        DO({})
+      }), [VO]), (0, lO.useEffect)((() => {
+        dO || FO(!1)
+      }), [dO]);
+      const iO = (0, lO.useCallback)((function(OO, yO) {
+          let EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: lY,
-            pending: HY,
-            canAfford: vY,
-            buy: qY
-          } = wY.current, BY = null === lY || void 0 === lY ? void 0 : lY[YY];
-          if (!BY || YY in HY || !1 === BY.canBuy) return !1;
-          if (!vY(BY, (0, ZY.e)(BY, QY))) return !1;
-          qY(YY, BY, QY);
-          const VY = {
-            snapshot: AQ(BY),
+            items: kO,
+            pending: LO,
+            canAfford: zO,
+            buy: nO
+          } = mO.current, dO = null === kO || void 0 === kO ? void 0 : kO[OO];
+          if (!dO || OO in LO || !1 === dO.canBuy) return !1;
+          if (!zO(dO, (0, hO.b)(dO, yO))) return !1;
+          nO(OO, dO, yO);
+          const BO = {
+            snapshot: cy(dO),
             at: Date.now(),
-            resend: bY
+            resend: EO
           };
-          return wY.current.pending = {
-            ...wY.current.pending,
-            [YY]: VY
-          }, KY((QY => ({
-            ...QY,
-            [YY]: VY
+          return mO.current.pending = {
+            ...mO.current.pending,
+            [OO]: BO
+          }, DO((yO => ({
+            ...yO,
+            [OO]: BO
           }))), !0
         }), []),
-        WY = (0, uY.useMemo)((() => ({
-          shopInfo: VY,
-          categoryKey: fY,
-          canAfford: YY.canAfford,
-          isPending: YY => YY in xY,
-          gaveUpAt: YY => {
-            var QY;
-            return null !== (QY = hY.current[YY]) && void 0 !== QY ? QY : 0
+        uO = (0, lO.useMemo)((() => ({
+          shopInfo: BO,
+          categoryKey: VO,
+          canAfford: OO.canAfford,
+          isPending: OO => OO in bO,
+          gaveUpAt: OO => {
+            var yO;
+            return null !== (yO = pO.current[OO]) && void 0 !== yO ? yO : 0
           },
-          act: iY,
-          notify: dY
-        })), [VY, fY, YY.canAfford, xY, iY, dY]),
-        tY = Math.min(...Object.values(xY).map((YY => YY.at))),
-        EY = zY && Date.now() - tY > 1500,
-        UY = eY.length > 1,
-        NY = null !== (bY = null === (HY = VY[fY]) || void 0 === HY ? void 0 : HY.customTitle) && void 0 !== bY ? bY : fY,
-        IY = null === (qY = VY[fY]) || void 0 === qY ? void 0 : qY.description;
-      let nY = null;
-      return "market" === CY ? nY = (0, mY.jsx)(NQ, {}) : "sell" === CY ? nY = (0, mY.jsx)(nQ, {}) : "collect" === CY ? nY = (0, mY.jsx)(Yb, {}) : "orders" === CY ? nY = (0, mY.jsx)(lb, {}) : "myOrders" === CY && (nY = (0, mY.jsx)(Hb, {})), (0, mY.jsx)(LQ.Provider, {
-        value: WY,
-        children: (0, mY.jsx)("div", {
+          act: iO,
+          notify: jO
+        })), [BO, VO, OO.canAfford, bO, iO, jO]),
+        qO = Math.min(...Object.values(bO).map((OO => OO.at))),
+        xO = oO && Date.now() - qO > 1500,
+        NO = UO.length > 1,
+        IO = null !== (EO = null === (LO = BO[VO]) || void 0 === LO ? void 0 : LO.customTitle) && void 0 !== EO ? EO : VO,
+        YO = null === (nO = BO[VO]) || void 0 === nO ? void 0 : nO.description;
+      let aO = null;
+      return "market" === tO ? aO = (0, fO.jsx)(Iy, {}) : "sell" === tO ? aO = (0, fO.jsx)(ay, {}) : "collect" === tO ? aO = (0, fO.jsx)(OE, {}) : "orders" === tO ? aO = (0, fO.jsx)(kE, {}) : "myOrders" === tO && (aO = (0, fO.jsx)(LE, {})), (0, fO.jsx)(Fy.Provider, {
+        value: uO,
+        children: (0, fO.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !FY,
-          children: (0, mY.jsxs)("div", {
+          hidden: !wO,
+          children: (0, fO.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, mY.jsx)("header", {
+            children: [(0, fO.jsx)("header", {
               className: "SmpHeader",
-              children: (0, mY.jsxs)("div", {
+              children: (0, fO.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, mY.jsxs)("h2", {
-                  children: [CY && (0, mY.jsx)(GY.e, {
-                    name: qb[CY]
-                  }), pY(NY)]
-                }), IY && (0, mY.jsx)("p", {
-                  children: (0, mY.jsx)(gY.b, {
-                    text: IY
+                children: [(0, fO.jsxs)("h2", {
+                  children: [tO && (0, fO.jsx)(KO.c, {
+                    name: nE[tO]
+                  }), QO(IO)]
+                }), YO && (0, fO.jsx)("p", {
+                  children: (0, fO.jsx)(sO.b, {
+                    text: YO
                   })
                 })]
               })
-            }), (0, mY.jsx)("main", {
+            }), (0, fO.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: BY && nY
-            }), (0, mY.jsxs)("button", {
+              children: dO && aO
+            }), (0, fO.jsxs)("button", {
               type: "button",
-              className: vY()("SmpStatus", {
-                SmpStatusWaiting: zY,
-                SmpStatusFresh: !zY && null !== PY,
-                SmpStatusHasHistory: UY
+              className: zO()("SmpStatus", {
+                SmpStatusWaiting: oO,
+                SmpStatusFresh: !oO && null !== GO,
+                SmpStatusHasHistory: NO
               }),
               "aria-live": "polite",
-              "aria-expanded": UY ? AY : void 0,
+              "aria-expanded": NO ? cO : void 0,
               onClick: () => {
-                UY && LY((YY => !YY))
+                NO && FO((OO => !OO))
               },
-              children: [zY ? (0, mY.jsxs)("span", {
+              children: [oO ? (0, fO.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, mY.jsx)(lQ, {}), pY(EY ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : eY[0] ? (0, mY.jsx)("span", {
+                children: [(0, fO.jsx)(ky, {}), QO(xO ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : UO[0] ? (0, fO.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, mY.jsx)(gY.b, {
-                  text: eY[0].text
+                children: (0, fO.jsx)(sO.b, {
+                  text: UO[0].text
                 })
-              }, eY[0].id) : (0, mY.jsx)("span", {
+              }, UO[0].id) : (0, fO.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: pY("smpShop:ready")
-              }), UY && (0, mY.jsx)("small", {
-                children: pY("smpShop:recentMessages", {
-                  count: eY.length
+                children: QO("smpShop:ready")
+              }), NO && (0, fO.jsx)("small", {
+                children: QO("smpShop:recentMessages", {
+                  count: UO.length
                 })
               })]
-            }), AY && UY && (0, mY.jsx)(lY.c, {
+            }), cO && NO && (0, fO.jsx)(kO.b, {
               level: 3,
               surface: "panel",
               className: "SmpStatusHistory",
-              children: eY.map((YY => (0, mY.jsx)("div", {
-                children: (0, mY.jsx)(gY.b, {
-                  text: YY.text
+              children: UO.map((OO => (0, fO.jsx)("div", {
+                children: (0, fO.jsx)(sO.b, {
+                  text: OO.text
                 })
-              }, YY.id)))
+              }, OO.id)))
             })]
           })
         })
       })
     }
-    var yb = bY(2569),
-      pb = bY(38415);
-    const Zb = "\x1floadout";
+    var HE = EO(2463),
+      QE = EO(38102);
+    const hE = "\x1floadout";
 
-    function fb(YY) {
-      const QY = [];
-      for (const bY in YY) {
-        const lY = YY[bY].loadout;
-        lY && QY.push({
-          categoryKey: bY,
-          config: lY
+    function VE(OO) {
+      const yO = [];
+      for (const EO in OO) {
+        const kO = OO[EO].loadout;
+        kO && yO.push({
+          categoryKey: EO,
+          config: kO
         })
       }
-      return QY.sort(((YY, QY) => Cb(YY.config) - Cb(QY.config)))
+      return yO.sort(((OO, yO) => tE(OO.config) - tE(yO.config)))
     }
 
-    function Cb(YY) {
-      return "gun" === YY.slot ? 0 : YY.tier
+    function tE(OO) {
+      return "gun" === OO.slot ? 0 : OO.tier
     }
 
-    function ob(YY) {
-      const QY = [];
-      for (const bY of (0, sY.r)(YY)) YY[bY].loadout ? QY.includes(Zb) || QY.push(Zb) : QY.push(bY);
-      return QY
+    function gE(OO) {
+      const yO = [];
+      for (const EO of (0, XO.j)(OO)) OO[EO].loadout ? yO.includes(hE) || yO.push(hE) : yO.push(EO);
+      return yO
     }
 
-    function Fb(YY, QY) {
-      const bY = [];
-      for (const lY in YY) {
-        const HY = YY[lY].loadout;
-        (null === HY || void 0 === HY ? void 0 : HY.kind) === QY && bY.push({
-          key: lY,
-          item: YY[lY],
-          meta: HY
+    function wE(OO, yO) {
+      const EO = [];
+      for (const kO in OO) {
+        const LO = OO[kO].loadout;
+        (null === LO || void 0 === LO ? void 0 : LO.kind) === yO && EO.push({
+          key: kO,
+          item: OO[kO],
+          meta: LO
         })
       }
-      return bY.sort(((YY, QY) => {
-        const bY = Kb(YY.meta) - Kb(QY.meta);
-        return 0 !== bY ? bY : YY.meta.free !== QY.meta.free ? YY.meta.free ? -1 : 1 : YY.key.localeCompare(QY.key)
+      return EO.sort(((OO, yO) => {
+        const EO = DE(OO.meta) - DE(yO.meta);
+        return 0 !== EO ? EO : OO.meta.free !== yO.meta.free ? OO.meta.free ? -1 : 1 : OO.key.localeCompare(yO.key)
       }))
     }
-    const xb = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const bE = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function Kb(YY) {
-      return "gun" === YY.kind ? xb.indexOf(YY.gunClass) : 0
+    function DE(OO) {
+      return "gun" === OO.kind ? bE.indexOf(OO.gunClass) : 0
     }
-    const eb = ["damage", "fireRate", "accuracy"];
+    const UE = ["damage", "fireRate", "accuracy"];
 
-    function Db(YY, QY) {
-      var bY, lY, HY;
-      const vY = pb.e[YY];
-      if (!vY) return null;
-      const qY = {
-        ...vY,
-        ...QY
+    function RE(OO, yO) {
+      var EO, kO, LO;
+      const zO = QE.d[OO];
+      if (!zO) return null;
+      const nO = {
+        ...zO,
+        ...yO
       };
       return {
-        damage: qY.damage * (null !== (bY = qY.shotPelletCount) && void 0 !== bY ? bY : 1),
-        fireRate: Gb(qY.fireRate, null !== (lY = qY.burstCount) && void 0 !== lY ? lY : 1, null !== (HY = qY.burstDelay) && void 0 !== HY ? HY : 0),
-        accuracy: -(qY.altInaccuracyStanding + qY.altInaccuracyFromShot),
-        clipSize: qY.clipSize
+        damage: nO.damage * (null !== (EO = nO.shotPelletCount) && void 0 !== EO ? EO : 1),
+        fireRate: KE(nO.fireRate, null !== (kO = nO.burstCount) && void 0 !== kO ? kO : 1, null !== (LO = nO.burstDelay) && void 0 !== LO ? LO : 0),
+        accuracy: -(nO.altInaccuracyStanding + nO.altInaccuracyFromShot),
+        clipSize: nO.clipSize
       }
     }
 
-    function Gb(YY, QY, bY) {
-      return 6e4 * QY / (6e4 / YY + (QY - 1) * bY)
+    function KE(OO, yO, EO) {
+      return 6e4 * yO / (6e4 / OO + (yO - 1) * EO)
     }
 
-    function Ab(YY, QY, bY, lY) {
-      if ("accuracy" !== YY) return bY <= 0 ? 1 : QY / bY;
-      const HY = Math.sqrt(-lY) - Math.sqrt(-bY);
-      return HY <= 0 ? 1 : 1 - (Math.sqrt(-QY) - Math.sqrt(-bY)) / HY * .94
+    function cE(OO, yO, EO, kO) {
+      if ("accuracy" !== OO) return EO <= 0 ? 1 : yO / EO;
+      const LO = Math.sqrt(-kO) - Math.sqrt(-EO);
+      return LO <= 0 ? 1 : 1 - (Math.sqrt(-yO) - Math.sqrt(-EO)) / LO * .94
     }
 
-    function Lb(YY) {
+    function FE(OO) {
       let {
-        iconName: QY
-      } = YY;
-      return fY.gameBridge.lookup("isItemName", QY) ? (0, mY.jsx)(AY.d, {
-        itemName: QY,
+        iconName: yO
+      } = OO;
+      return VO.gameBridge.lookup("isItemName", yO) ? (0, fO.jsx)(cO.c, {
+        itemName: yO,
         amount: 1
-      }) : (0, mY.jsx)(GY.e, {
-        name: QY,
+      }) : (0, fO.jsx)(KO.c, {
+        name: yO,
         className: "2x"
       })
     }
 
-    function mb(YY) {
+    function fE(OO) {
       let {
-        currency: QY,
-        className: bY,
-        iconRef: lY
-      } = YY;
-      return (0, mY.jsx)("span", {
-        ref: lY,
-        className: bY,
+        currency: yO,
+        className: EO,
+        iconRef: kO
+      } = OO;
+      return (0, fO.jsx)("span", {
+        ref: kO,
+        className: EO,
         style: {
-          color: QY.iconColour
+          color: yO.iconColour
         },
-        children: (0, mY.jsx)(Lb, {
-          iconName: QY.icon
+        children: (0, fO.jsx)(FE, {
+          iconName: yO.icon
         })
       })
     }
-    const Pb = {
+    const GE = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -5068,246 +5068,246 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function rb(YY) {
+    function ZE(OO) {
       let {
-        entry: QY,
-        stats: bY,
-        bars: lY,
-        compared: HY,
-        buy: qY,
-        canAfford: BY,
-        currency: VY
-      } = YY;
+        entry: yO,
+        stats: EO,
+        bars: kO,
+        compared: LO,
+        buy: nO,
+        canAfford: dO,
+        currency: BO
+      } = OO;
       const {
-        t: yY
-      } = (0, OY.B)(), {
-        meta: pY
-      } = QY;
-      return (0, mY.jsxs)("div", {
-        className: vY()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: pY.equipped,
-          LoadoutCardLocked: !pY.unlocked
+        t: HO
+      } = (0, TO.B)(), {
+        meta: QO
+      } = yO;
+      return (0, fO.jsxs)("div", {
+        className: zO()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: QO.equipped,
+          LoadoutCardLocked: !QO.unlocked
         }),
-        children: [!pY.unlocked && (0, mY.jsx)(GY.e, {
+        children: [!QO.unlocked && (0, fO.jsx)(KO.c, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, mY.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, mY.jsx)(AY.d, {
-            itemName: pY.gun,
+          children: (0, fO.jsx)(cO.c, {
+            itemName: QO.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, mY.jsxs)("div", {
+        }), (0, fO.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, mY.jsx)("b", {
-            children: QY.key
-          }), (0, mY.jsxs)("small", {
-            children: [yY(Pb[pY.gunClass]), bY && (0, mY.jsxs)(mY.Fragment, {
-              children: [" \xb7 ", yY("loadoutShop:rounds", {
-                count: bY.clipSize
+          children: [(0, fO.jsx)("b", {
+            children: yO.key
+          }), (0, fO.jsxs)("small", {
+            children: [HO(GE[QO.gunClass]), EO && (0, fO.jsxs)(fO.Fragment, {
+              children: [" \xb7 ", HO("loadoutShop:rounds", {
+                count: EO.clipSize
               })]
             })]
           })]
-        }), bY && lY && (0, mY.jsx)("div", {
+        }), EO && kO && (0, fO.jsx)("div", {
           className: "LoadoutStats",
-          children: eb.map((YY => {
-            const QY = HY ? function(YY, QY) {
-              const bY = Math.max(Math.abs(YY), Math.abs(QY), 1);
-              return Math.abs(YY - QY) / bY < .05 ? null : YY > QY ? "better" : "worse"
-            }(bY[YY], HY[YY]) : null;
-            return (0, mY.jsxs)("div", {
+          children: UE.map((OO => {
+            const yO = LO ? function(OO, yO) {
+              const EO = Math.max(Math.abs(OO), Math.abs(yO), 1);
+              return Math.abs(OO - yO) / EO < .05 ? null : OO > yO ? "better" : "worse"
+            }(EO[OO], LO[OO]) : null;
+            return (0, fO.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, mY.jsx)("span", {
-                children: yY(`loadoutShop:${YY}`)
-              }), (0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("span", {
+                children: HO(`loadoutShop:${OO}`)
+              }), (0, fO.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, mY.jsx)("i", {
-                  className: vY()({
-                    LoadoutBarBetter: "better" === QY,
-                    LoadoutBarWorse: "worse" === QY
+                children: (0, fO.jsx)("i", {
+                  className: zO()({
+                    LoadoutBarBetter: "better" === yO,
+                    LoadoutBarWorse: "worse" === yO
                   }),
                   style: {
-                    width: 100 * lY[YY] + "%"
+                    width: 100 * kO[OO] + "%"
                   }
                 })
               })]
-            }, YY)
+            }, OO)
           }))
-        }), (0, mY.jsx)(cb, {
-          entry: QY,
-          buy: qY,
-          canAfford: BY,
-          currency: VY
+        }), (0, fO.jsx)(JE, {
+          entry: yO,
+          buy: nO,
+          canAfford: dO,
+          currency: BO
         })]
       })
     }
 
-    function jb(YY) {
+    function vE(OO) {
       let {
-        entry: QY,
-        buy: bY,
-        canAfford: lY,
-        currency: HY
-      } = YY;
+        entry: yO,
+        buy: EO,
+        canAfford: kO,
+        currency: LO
+      } = OO;
       const {
-        meta: qY
-      } = QY;
-      return (0, mY.jsxs)("div", {
-        className: vY()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: qY.equipped,
-          LoadoutCardLocked: !qY.unlocked
+        meta: nO
+      } = yO;
+      return (0, fO.jsxs)("div", {
+        className: zO()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: nO.equipped,
+          LoadoutCardLocked: !nO.unlocked
         }),
-        children: [!qY.unlocked && (0, mY.jsx)(GY.e, {
+        children: [!nO.unlocked && (0, fO.jsx)(KO.c, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, mY.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, mY.jsx)(GY.e, {
-            name: qY.icon
+          children: (0, fO.jsx)(KO.c, {
+            name: nO.icon
           })
-        }), (0, mY.jsxs)("div", {
+        }), (0, fO.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, mY.jsx)("b", {
-            children: QY.key
-          }), (0, mY.jsx)("small", {
-            children: qY.description
+          children: [(0, fO.jsx)("b", {
+            children: yO.key
+          }), (0, fO.jsx)("small", {
+            children: nO.description
           })]
-        }), (0, mY.jsx)(cb, {
-          entry: QY,
-          buy: bY,
-          canAfford: lY,
-          currency: HY
+        }), (0, fO.jsx)(JE, {
+          entry: yO,
+          buy: EO,
+          canAfford: kO,
+          currency: LO
         })]
       })
     }
 
-    function cb(YY) {
+    function JE(OO) {
       let {
-        entry: QY,
-        buy: bY,
-        canAfford: lY,
-        currency: HY
-      } = YY;
+        entry: yO,
+        buy: EO,
+        canAfford: kO,
+        currency: LO
+      } = OO;
       const {
-        t: qY
-      } = (0, OY.B)(), {
-        meta: VY,
-        item: yY
-      } = QY, pY = () => {
-        bY(QY.key, yY)
+        t: nO
+      } = (0, TO.B)(), {
+        meta: BO,
+        item: HO
+      } = yO, QO = () => {
+        EO(yO.key, HO)
       };
-      return (0, mY.jsxs)("div", {
+      return (0, fO.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [VY.equipped && (0, mY.jsxs)("span", {
+        children: [BO.equipped && (0, fO.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, mY.jsx)(GY.e, {
+          children: [(0, fO.jsx)(KO.c, {
             name: "check"
-          }), qY("loadoutShop:equipped")]
-        }), VY.unlocked && !VY.equipped && (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsx)("span", {
+          }), nO("loadoutShop:equipped")]
+        }), BO.unlocked && !BO.equipped && (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsx)("span", {
             className: "LoadoutCardState",
-            children: VY.free ? qY("loadoutShop:free") : qY("loadoutShop:owned")
-          }), (0, mY.jsx)(BY.e, {
+            children: BO.free ? nO("loadoutShop:free") : nO("loadoutShop:owned")
+          }), (0, fO.jsx)(dO.d, {
             className: "LoadoutCardButton",
-            disabled: !lY,
-            onClick: pY,
-            children: qY("loadoutShop:equip")
+            disabled: !kO,
+            onClick: QO,
+            children: nO("loadoutShop:equip")
           })]
-        }), !VY.unlocked && (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsxs)("span", {
-            className: vY()("LoadoutPrice", {
-              LoadoutPriceShort: !lY
+        }), !BO.unlocked && (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsxs)("span", {
+            className: zO()("LoadoutPrice", {
+              LoadoutPriceShort: !kO
             }),
-            children: [HY && (0, mY.jsx)(mb, {
-              currency: HY,
+            children: [LO && (0, fO.jsx)(fE, {
+              currency: LO,
               className: "LoadoutPriceIcon"
-            }), yY.cost]
-          }), (0, mY.jsx)(BY.n, {
+            }), HO.cost]
+          }), (0, fO.jsx)(dO.j, {
             className: "LoadoutCardButton",
-            disabled: !lY,
-            onClick: pY,
-            children: qY("loadoutShop:unlock")
+            disabled: !kO,
+            onClick: QO,
+            children: nO("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function hb(YY) {
+    function pE(OO) {
       let {
-        shopInfo: QY,
-        selectedCategoryKey: bY,
-        selectCategory: lY,
-        buy: HY,
-        canAfford: vY,
-        currencyAmounts: qY
-      } = YY;
+        shopInfo: yO,
+        selectedCategoryKey: EO,
+        selectCategory: kO,
+        buy: LO,
+        canAfford: zO,
+        currencyAmounts: nO
+      } = OO;
       const {
-        t: BY
-      } = (0, OY.B)(), VY = fb(QY), {
-        loadout: yY,
-        items: pY
-      } = QY[bY], fY = YY => vY(YY, (0, ZY.e)(YY, null)), CY = {
-        buy: (YY, QY) => {
-          fY(QY) && HY(YY, QY)
+        t: dO
+      } = (0, TO.B)(), BO = VE(yO), {
+        loadout: HO,
+        items: QO
+      } = yO[EO], VO = OO => zO(OO, (0, hO.b)(OO, null)), tO = {
+        buy: (OO, yO) => {
+          VO(yO) && LO(OO, yO)
         },
-        affordable: fY,
-        currencyAmounts: qY
+        affordable: VO,
+        currencyAmounts: nO
       };
-      return (0, mY.jsx)("div", {
+      return (0, fO.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, mY.jsxs)("div", {
+        children: (0, fO.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, mY.jsxs)("header", {
+          children: [(0, fO.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, mY.jsx)("h2", {
-              children: BY("loadoutShop:title")
-            }), (0, mY.jsx)("p", {
-              children: BY("loadoutShop:subtitle")
+            children: [(0, fO.jsx)("h2", {
+              children: dO("loadoutShop:title")
+            }), (0, fO.jsx)("p", {
+              children: dO("loadoutShop:subtitle")
             })]
-          }), (0, mY.jsx)("nav", {
+          }), (0, fO.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: VY.map((YY => {
-              var HY, vY;
+            children: BO.map((OO => {
+              var LO, zO;
               const {
-                config: BY
-              } = YY;
-              return (0, mY.jsxs)(uY.Fragment, {
-                children: ["perk" === BY.slot && (0, mY.jsx)(db, {
-                  points: BY.points,
-                  reached: (null !== (HY = null === qY || void 0 === qY || null === (vY = qY[BY.pointsCurrency]) || void 0 === vY ? void 0 : vY.amount) && void 0 !== HY ? HY : 0) >= BY.points
-                }), (0, mY.jsx)(gb, {
-                  slot: YY,
-                  items: QY[YY.categoryKey].items,
-                  selected: YY.categoryKey === bY,
+                config: dO
+              } = OO;
+              return (0, fO.jsxs)(lO.Fragment, {
+                children: ["perk" === dO.slot && (0, fO.jsx)(jE, {
+                  points: dO.points,
+                  reached: (null !== (LO = null === nO || void 0 === nO || null === (zO = nO[dO.pointsCurrency]) || void 0 === zO ? void 0 : zO.amount) && void 0 !== LO ? LO : 0) >= dO.points
+                }), (0, fO.jsx)(sE, {
+                  slot: OO,
+                  items: yO[OO.categoryKey].items,
+                  selected: OO.categoryKey === EO,
                   onClick: () => {
-                    lY(YY.categoryKey)
+                    kO(OO.categoryKey)
                   }
                 })]
-              }, YY.categoryKey)
+              }, OO.categoryKey)
             }))
-          }), (0, mY.jsxs)("main", {
+          }), (0, fO.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === yY || void 0 === yY ? void 0 : yY.slot) && (0, mY.jsx)(ib, {
-              items: pY,
-              ...CY
-            }), "perk" === (null === yY || void 0 === yY ? void 0 : yY.slot) && (0, mY.jsxs)(mY.Fragment, {
-              children: [(0, mY.jsx)("p", {
+            children: ["gun" === (null === HO || void 0 === HO ? void 0 : HO.slot) && (0, fO.jsx)(iE, {
+              items: QO,
+              ...tO
+            }), "perk" === (null === HO || void 0 === HO ? void 0 : HO.slot) && (0, fO.jsxs)(fO.Fragment, {
+              children: [(0, fO.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: BY("loadoutShop:tierPicker", {
-                  tier: yY.tier,
-                  points: yY.points
+                children: dO("loadoutShop:tierPicker", {
+                  tier: HO.tier,
+                  points: HO.points
                 })
-              }), (0, mY.jsx)("div", {
+              }), (0, fO.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: Fb(pY, "perk").map((YY => (0, mY.jsx)(jb, {
-                  entry: YY,
-                  buy: CY.buy,
-                  canAfford: fY(YY.item),
-                  currency: wb(qY, YY.item)
-                }, YY.key)))
+                children: wE(QO, "perk").map((OO => (0, fO.jsx)(vE, {
+                  entry: OO,
+                  buy: tO.buy,
+                  canAfford: VO(OO.item),
+                  currency: mE(nO, OO.item)
+                }, OO.key)))
               })]
             })]
           })]
@@ -5315,455 +5315,455 @@ export const modules = {
       })
     }
 
-    function wb(YY, QY) {
-      return QY.currency ? null === YY || void 0 === YY ? void 0 : YY[QY.currency] : void 0
+    function mE(OO, yO) {
+      return yO.currency ? null === OO || void 0 === OO ? void 0 : OO[yO.currency] : void 0
     }
 
-    function db(YY) {
+    function jE(OO) {
       let {
-        points: QY,
-        reached: bY
-      } = YY;
+        points: yO,
+        reached: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, OY.B)();
-      return (0, mY.jsxs)("div", {
-        className: vY()("LoadoutStep", {
-          LoadoutStepReached: bY
+        t: kO
+      } = (0, TO.B)();
+      return (0, fO.jsxs)("div", {
+        className: zO()("LoadoutStep", {
+          LoadoutStepReached: EO
         }),
-        title: lY("loadoutShop:pointsTooltip", {
-          points: QY
+        title: kO("loadoutShop:pointsTooltip", {
+          points: yO
         }),
-        children: [(0, mY.jsx)(GY.e, {
+        children: [(0, fO.jsx)(KO.c, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, mY.jsxs)("span", {
-          children: [bY && (0, mY.jsx)(GY.e, {
+        }), (0, fO.jsxs)("span", {
+          children: [EO && (0, fO.jsx)(KO.c, {
             name: "check"
-          }), lY("loadoutShop:points", {
-            points: QY
+          }), kO("loadoutShop:points", {
+            points: yO
           })]
         })]
       })
     }
 
-    function gb(YY) {
+    function sE(OO) {
       let {
-        slot: QY,
-        items: bY,
-        selected: lY,
-        onClick: HY
-      } = YY;
+        slot: yO,
+        items: EO,
+        selected: kO,
+        onClick: LO
+      } = OO;
       const {
-        t: qY
-      } = (0, OY.B)(), {
-        config: BY
-      } = QY, VY = "gun" === BY.slot ? zb(Fb(bY, "gun")) : zb(Fb(bY, "perk")), yY = "gun" === BY.slot ? qY("loadoutShop:gun") : qY("loadoutShop:tier", {
-        tier: BY.tier
+        t: nO
+      } = (0, TO.B)(), {
+        config: dO
+      } = yO, BO = "gun" === dO.slot ? oE(wE(EO, "gun")) : oE(wE(EO, "perk")), HO = "gun" === dO.slot ? nO("loadoutShop:gun") : nO("loadoutShop:tier", {
+        tier: dO.tier
       });
-      return (0, mY.jsxs)("button", {
+      return (0, fO.jsxs)("button", {
         type: "button",
-        className: vY()("LoadoutSlot", {
-          LoadoutSlotSelected: lY,
-          LoadoutSlotEmpty: !VY
+        className: zO()("LoadoutSlot", {
+          LoadoutSlotSelected: kO,
+          LoadoutSlotEmpty: !BO
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": lY ? "true" : void 0,
-        "aria-pressed": lY,
-        onClick: HY,
-        children: [(0, mY.jsxs)("span", {
+        "data-pad-selected": kO ? "true" : void 0,
+        "aria-pressed": kO,
+        onClick: LO,
+        children: [(0, fO.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === VY || void 0 === VY ? void 0 : VY.meta.kind) && (0, mY.jsx)(AY.d, {
-            itemName: VY.meta.gun,
+          children: ["gun" === (null === BO || void 0 === BO ? void 0 : BO.meta.kind) && (0, fO.jsx)(cO.c, {
+            itemName: BO.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === VY || void 0 === VY ? void 0 : VY.meta.kind) && (0, mY.jsx)(GY.e, {
-            name: VY.meta.icon
-          }), !VY && (0, mY.jsx)(GY.e, {
+          }), "perk" === (null === BO || void 0 === BO ? void 0 : BO.meta.kind) && (0, fO.jsx)(KO.c, {
+            name: BO.meta.icon
+          }), !BO && (0, fO.jsx)(KO.c, {
             name: "plus"
           })]
-        }), (0, mY.jsxs)("span", {
+        }), (0, fO.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, mY.jsx)("small", {
-            children: yY
-          }), (0, mY.jsx)("b", {
-            children: VY ? VY.key : qY("gun" === BY.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, fO.jsx)("small", {
+            children: HO
+          }), (0, fO.jsx)("b", {
+            children: BO ? BO.key : nO("gun" === dO.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function zb(YY) {
-      var QY;
-      return null !== (QY = YY.find((YY => YY.meta.equipped))) && void 0 !== QY ? QY : null
+    function oE(OO) {
+      var yO;
+      return null !== (yO = OO.find((OO => OO.meta.equipped))) && void 0 !== yO ? yO : null
     }
 
-    function ib(YY) {
+    function iE(OO) {
       let {
-        items: QY,
-        buy: bY,
-        affordable: lY,
-        currencyAmounts: HY
-      } = YY;
+        items: yO,
+        buy: EO,
+        affordable: kO,
+        currencyAmounts: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, OY.B)(), qY = Fb(QY, "gun"), BY = zb(qY), VY = {};
+        t: zO
+      } = (0, TO.B)(), nO = wE(yO, "gun"), dO = oE(nO), BO = {};
       for (const {
-          meta: CY
+          meta: tO
         }
-        of qY) {
-        const YY = yb.c.get(`${CY.gun}GunStats`),
-          QY = Db(CY.gun, YY);
-        QY && (VY[CY.gun] = QY)
+        of nO) {
+        const OO = HE.e.get(`${tO.gun}GunStats`),
+          yO = RE(tO.gun, OO);
+        yO && (BO[tO.gun] = yO)
       }
-      const yY = function(YY) {
-          const QY = {},
-            bY = {};
-          for (const HY of eb) {
-            QY[HY] = -1 / 0, bY[HY] = 1 / 0;
-            for (const lY in YY) QY[HY] = Math.max(QY[HY], YY[lY][HY]), bY[HY] = Math.min(bY[HY], YY[lY][HY])
+      const HO = function(OO) {
+          const yO = {},
+            EO = {};
+          for (const LO of UE) {
+            yO[LO] = -1 / 0, EO[LO] = 1 / 0;
+            for (const kO in OO) yO[LO] = Math.max(yO[LO], OO[kO][LO]), EO[LO] = Math.min(EO[LO], OO[kO][LO])
           }
-          const lY = {};
-          for (const HY in YY) {
-            lY[HY] = {};
-            for (const vY of eb) lY[HY][vY] = Math.max(.06, Ab(vY, YY[HY][vY], QY[vY], bY[vY]))
+          const kO = {};
+          for (const LO in OO) {
+            kO[LO] = {};
+            for (const zO of UE) kO[LO][zO] = Math.max(.06, cE(zO, OO[LO][zO], yO[zO], EO[zO]))
           }
-          return lY
-        }(VY),
-        pY = BY ? VY[BY.meta.gun] : void 0,
-        [ZY, fY] = vY("loadoutShop:comparing", {
+          return kO
+        }(BO),
+        QO = dO ? BO[dO.meta.gun] : void 0,
+        [hO, VO] = zO("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, mY.jsxs)(mY.Fragment, {
-        children: [BY && (0, mY.jsxs)("p", {
+      return (0, fO.jsxs)(fO.Fragment, {
+        children: [dO && (0, fO.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [ZY, (0, mY.jsx)("b", {
+          children: [hO, (0, fO.jsx)("b", {
             className: "LoadoutGold",
-            children: BY.key
-          }), fY]
-        }), (0, mY.jsx)("div", {
+            children: dO.key
+          }), VO]
+        }), (0, fO.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: qY.map((YY => (0, mY.jsx)(rb, {
-            entry: YY,
-            stats: VY[YY.meta.gun],
-            bars: yY[YY.meta.gun],
-            compared: YY.meta.equipped ? void 0 : pY,
-            buy: bY,
-            canAfford: lY(YY.item),
-            currency: wb(HY, YY.item)
-          }, YY.key)))
+          children: nO.map((OO => (0, fO.jsx)(ZE, {
+            entry: OO,
+            stats: BO[OO.meta.gun],
+            bars: HO[OO.meta.gun],
+            compared: OO.meta.equipped ? void 0 : QO,
+            buy: EO,
+            canAfford: kO(OO.item),
+            currency: mE(LO, OO.item)
+          }, OO.key)))
         })]
       })
     }
-    var ub = bY(16),
-      Ob = bY(2297),
-      Wb = bY(38417),
-      tb = bY(1197),
-      Eb = bY(6048),
-      Ub = bY(38419);
+    var lE = EO(21),
+      TE = EO(2158),
+      uE = EO(38104),
+      qE = EO(1077),
+      xE = EO(5913),
+      NE = EO(38111);
 
-    function Nb(YY, QY, bY) {
-      const lY = YY.filter((YY => YY !== QY));
-      return lY.splice(bY, 0, QY), lY
+    function IE(OO, yO, EO) {
+      const kO = OO.filter((OO => OO !== yO));
+      return kO.splice(EO, 0, yO), kO
     }
 
-    function Ib(YY, QY) {
-      return YY.length === QY.length && YY.every(((YY, bY) => YY === QY[bY]))
+    function YE(OO, yO) {
+      return OO.length === yO.length && OO.every(((OO, EO) => OO === yO[EO]))
     }
-    var sb = bY(38430);
+    var XE = EO(38124);
 
-    function nb(YY) {
+    function aE(OO) {
       let {
-        count: QY,
-        max: bY,
-        canReset: HY,
-        onReset: qY,
-        onDone: BY
-      } = YY;
+        count: yO,
+        max: EO,
+        canReset: LO,
+        onReset: nO,
+        onDone: dO
+      } = OO;
       const {
-        t: VY
-      } = (0, OY.B)(), [yY, pY] = (0, uY.useState)(!1);
-      return (0, uY.useEffect)((() => {
-        if (!yY) return;
-        const YY = window.setTimeout((() => {
-          pY(!1)
+        t: BO
+      } = (0, TO.B)(), [HO, QO] = (0, lO.useState)(!1);
+      return (0, lO.useEffect)((() => {
+        if (!HO) return;
+        const OO = window.setTimeout((() => {
+          QO(!1)
         }), 3e3);
         return () => {
-          window.clearTimeout(YY)
+          window.clearTimeout(OO)
         }
-      }), [yY]), (0, mY.jsxs)("div", {
+      }), [HO]), (0, fO.jsxs)("div", {
         className: "BedwarsQuickBuyEditBar",
-        children: [(0, mY.jsx)("span", {
+        children: [(0, fO.jsx)("span", {
           className: "BedwarsQuickBuyEditLabel",
-          children: VY("bedwarsShop:editing")
-        }), (0, mY.jsxs)(lY.c, {
+          children: BO("bedwarsShop:editing")
+        }), (0, fO.jsxs)(kO.b, {
           level: 2,
           surface: "sunken",
           as: "span",
-          className: vY()("BedwarsQuickBuyEditCount", {
-            BedwarsQuickBuyEditCountFull: QY >= bY
+          className: zO()("BedwarsQuickBuyEditCount", {
+            BedwarsQuickBuyEditCountFull: yO >= EO
           }),
-          title: VY("bedwarsShop:pinnedCount", {
-            pinned: QY,
-            max: bY
+          title: BO("bedwarsShop:pinnedCount", {
+            pinned: yO,
+            max: EO
           }),
-          children: [(0, mY.jsx)(GY.e, {
+          children: [(0, fO.jsx)(KO.c, {
             name: "thumbs-up"
-          }), QY, "/", bY]
-        }), (0, mY.jsxs)(lY.c, {
+          }), yO, "/", EO]
+        }), (0, fO.jsxs)(kO.b, {
           level: 2,
           surface: "raised",
           as: "button",
           type: "button",
-          className: vY()("BedwarsQuickBuyEditButton", {
-            BedwarsQuickBuyEditResetArmed: yY
+          className: zO()("BedwarsQuickBuyEditButton", {
+            BedwarsQuickBuyEditResetArmed: HO
           }),
-          disabled: !HY,
-          "aria-label": VY("bedwarsShop:resetQuickBuy"),
-          title: VY("bedwarsShop:resetQuickBuy"),
+          disabled: !LO,
+          "aria-label": BO("bedwarsShop:resetQuickBuy"),
+          title: BO("bedwarsShop:resetQuickBuy"),
           onClick: () => {
-            yY ? (pY(!1), qY()) : pY(!0)
+            HO ? (QO(!1), nO()) : QO(!0)
           },
-          children: [(0, mY.jsx)(GY.e, {
+          children: [(0, fO.jsx)(KO.c, {
             name: "rotate-left"
-          }), yY && VY("bedwarsShop:resetConfirm")]
-        }), (0, mY.jsxs)(lY.c, {
+          }), HO && BO("bedwarsShop:resetConfirm")]
+        }), (0, fO.jsxs)(kO.b, {
           level: 2,
           surface: "raised",
           as: "button",
           type: "button",
           className: "BedwarsQuickBuyEditButton BedwarsQuickBuyEditDone",
-          onClick: BY,
-          children: [(0, mY.jsx)(GY.e, {
+          onClick: dO,
+          children: [(0, fO.jsx)(KO.c, {
             name: "check"
-          }), VY("bedwarsShop:done")]
+          }), BO("bedwarsShop:done")]
         })]
       })
     }
-    var Mb = bY(2506),
-      ab = bY(38433),
-      Xb = bY(1929);
+    var CE = EO(2400),
+      PE = EO(38130),
+      rE = EO(1784);
 
-    function Tb(YY) {
+    function WE(OO) {
       let {
-        item: QY,
-        state: bY,
-        currency: lY
-      } = YY;
+        item: yO,
+        state: EO,
+        currency: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, OY.B)();
-      if ("done" === bY || "lost" === bY) {
-        var vY;
-        const YY = null === (vY = QY.bedwars) || void 0 === vY ? void 0 : vY.tiers,
-          lY = void 0 !== YY && YY.owned >= YY.total;
-        return (0, mY.jsxs)("span", {
+        t: LO
+      } = (0, TO.B)();
+      if ("done" === EO || "lost" === EO) {
+        var zO;
+        const OO = null === (zO = yO.bedwars) || void 0 === zO ? void 0 : zO.tiers,
+          kO = void 0 !== OO && OO.owned >= OO.total;
+        return (0, fO.jsxs)("span", {
           className: "BedwarsTilePrice",
-          children: [(0, mY.jsx)(GY.e, {
-            name: "done" === bY ? "check" : "xmark"
-          }), lY && HY("bedwarsShop:max"), !lY && QY.buyButtonText && (0, mY.jsx)(gY.b, {
-            text: QY.buyButtonText
+          children: [(0, fO.jsx)(KO.c, {
+            name: "done" === EO ? "check" : "xmark"
+          }), kO && LO("bedwarsShop:max"), !kO && yO.buyButtonText && (0, fO.jsx)(sO.b, {
+            text: yO.buyButtonText
           })]
         })
       }
-      return (0, mY.jsxs)("span", {
+      return (0, fO.jsxs)("span", {
         className: "BedwarsTilePrice",
-        children: [lY && (0, mY.jsx)(mb, {
-          currency: lY,
+        children: [kO && (0, fO.jsx)(fE, {
+          currency: kO,
           className: "BedwarsTilePriceIcon"
-        }), (0, mY.jsx)("b", {
-          children: (0, ZY.e)(QY, null)
-        }), "short" === bY && (0, mY.jsx)(GY.e, {
+        }), (0, fO.jsx)("b", {
+          children: (0, hO.b)(yO, null)
+        }), "short" === EO && (0, fO.jsx)(KO.c, {
           name: "lock"
         })]
       })
     }
 
-    function Rb(YY) {
+    function AE(OO) {
       let {
-        paid: QY,
-        price: bY
-      } = YY;
-      return (0, mY.jsxs)("span", {
+        paid: yO,
+        price: EO
+      } = OO;
+      return (0, fO.jsxs)("span", {
         className: "BedwarsTileChipIn",
-        children: [(0, mY.jsx)("span", {
+        children: [(0, fO.jsx)("span", {
           className: "BedwarsTileChipInFill",
           style: {
-            width: 100 * QY / bY + "%"
+            width: 100 * yO / EO + "%"
           }
-        }), (0, mY.jsxs)("b", {
-          children: [QY, "/", bY]
+        }), (0, fO.jsxs)("b", {
+          children: [yO, "/", EO]
         })]
       })
     }
 
-    function Sb(YY) {
-      var QY;
+    function eE(OO) {
+      var yO;
       let {
-        item: bY
-      } = YY;
-      return (0, mY.jsx)("span", {
+        item: EO
+      } = OO;
+      return (0, fO.jsx)("span", {
         className: "BedwarsTileArt",
-        children: (0, mY.jsxs)("span", {
+        children: (0, fO.jsxs)("span", {
           className: "BedwarsTileArtBox",
-          children: [bY.image && (0, mY.jsx)(PY, {
-            item: bY
-          }), (null !== (QY = bY.amount) && void 0 !== QY ? QY : 0) > 1 && (0, mY.jsx)("b", {
+          children: [EO.image && (0, fO.jsx)(GO, {
+            item: EO
+          }), (null !== (yO = EO.amount) && void 0 !== yO ? yO : 0) > 1 && (0, fO.jsx)("b", {
             className: "BedwarsTileAmount",
-            children: bY.amount
+            children: EO.amount
           })]
         })
       })
     }
 
-    function Jb(YY) {
-      var QY, bY, HY, qY, BY, VY;
+    function SE(OO) {
+      var yO, EO, LO, nO, dO, BO;
       let {
-        itemKey: yY,
-        keyCode: pY,
-        touch: ZY,
-        item: fY,
-        state: CY,
-        currency: oY,
-        waiting: FY,
-        actions: xY
-      } = YY;
+        itemKey: HO,
+        keyCode: QO,
+        touch: hO,
+        item: VO,
+        state: tO,
+        currency: gO,
+        waiting: wO,
+        actions: bO
+      } = OO;
       const {
-        t: KY
-      } = (0, OY.B)(), eY = (0, uY.useRef)(null), DY = (0, uY.useRef)({
-        itemKey: yY,
-        state: CY,
-        actions: xY
+        t: DO
+      } = (0, TO.B)(), UO = (0, lO.useRef)(null), RO = (0, lO.useRef)({
+        itemKey: HO,
+        state: tO,
+        actions: bO
       });
-      DY.current = {
-        itemKey: yY,
-        state: CY,
-        actions: xY
+      RO.current = {
+        itemKey: HO,
+        state: tO,
+        actions: bO
       };
-      const AY = (0, uY.useRef)(null),
-        LY = (0, uY.useRef)(0),
-        PY = (0, uY.useRef)(0),
-        rY = (0, uY.useRef)(null),
-        jY = (0, uY.useRef)(!1),
-        cY = !0 === (null === (QY = fY.bedwars) || void 0 === QY ? void 0 : QY.stackable),
-        hY = null === (bY = fY.bedwars) || void 0 === bY ? void 0 : bY.board,
-        wY = () => {
-          var YY, QY;
-          window.clearTimeout(LY.current), window.clearInterval(PY.current), null === (YY = rY.current) || void 0 === YY || YY.abort(), rY.current = null, AY.current = null, null === (QY = eY.current) || void 0 === QY || QY.classList.remove("BedwarsTileHolding")
+      const cO = (0, lO.useRef)(null),
+        FO = (0, lO.useRef)(0),
+        GO = (0, lO.useRef)(0),
+        ZO = (0, lO.useRef)(null),
+        vO = (0, lO.useRef)(!1),
+        JO = !0 === (null === (yO = VO.bedwars) || void 0 === yO ? void 0 : yO.stackable),
+        pO = null === (EO = VO.bedwars) || void 0 === EO ? void 0 : EO.board,
+        mO = () => {
+          var OO, yO;
+          window.clearTimeout(FO.current), window.clearInterval(GO.current), null === (OO = ZO.current) || void 0 === OO || OO.abort(), ZO.current = null, cO.current = null, null === (yO = UO.current) || void 0 === yO || yO.classList.remove("BedwarsTileHolding")
         };
-      (0, uY.useEffect)((() => wY), []);
-      return (0, mY.jsxs)("button", {
-        ref: eY,
+      (0, lO.useEffect)((() => mO), []);
+      return (0, fO.jsxs)("button", {
+        ref: UO,
         type: "button",
-        className: vY()("BedwarsTile", `BedwarsTile-${CY}`),
-        "data-key-code": null !== pY && void 0 !== pY ? pY : void 0,
-        "aria-disabled": "done" === CY || "lost" === CY || void 0,
-        "data-pad-repeat": null !== (HY = (0, UY.d)(fY)) && void 0 !== HY ? HY : void 0,
-        "data-pad-repeat-wait": FY || void 0,
-        onPointerDown: YY => {
-          if (YY.button > 0 || (0, EY.k)(YY.nativeEvent)) return;
-          wY(), jY.current = !1, AY.current = {
-            x: YY.clientX,
-            y: YY.clientY
+        className: zO()("BedwarsTile", `BedwarsTile-${tO}`),
+        "data-key-code": null !== QO && void 0 !== QO ? QO : void 0,
+        "aria-disabled": "done" === tO || "lost" === tO || void 0,
+        "data-pad-repeat": null !== (LO = (0, NO.b)(VO)) && void 0 !== LO ? LO : void 0,
+        "data-pad-repeat-wait": wO || void 0,
+        onPointerDown: OO => {
+          if (OO.button > 0 || (0, xO.m)(OO.nativeEvent)) return;
+          mO(), vO.current = !1, cO.current = {
+            x: OO.clientX,
+            y: OO.clientY
           };
-          const QY = "mouse" !== YY.pointerType;
-          LY.current = window.setTimeout((() => {
-            (YY => {
-              const QY = eY.current;
-              if (!AY.current || !QY) return;
-              const bY = cY && "buy" === DY.current.state;
-              if ((bY || YY) && (jY.current = !0, YY && DY.current.actions.showTip(DY.current.itemKey, QY), bY && DY.current.actions.attempt(DY.current.itemKey, QY, !1))) {
-                QY.classList.add("BedwarsTileHolding");
-                const YY = new AbortController;
-                window.addEventListener("pointerdown", wY, {
+          const yO = "mouse" !== OO.pointerType;
+          FO.current = window.setTimeout((() => {
+            (OO => {
+              const yO = UO.current;
+              if (!cO.current || !yO) return;
+              const EO = JO && "buy" === RO.current.state;
+              if ((EO || OO) && (vO.current = !0, OO && RO.current.actions.showTip(RO.current.itemKey, yO), EO && RO.current.actions.attempt(RO.current.itemKey, yO, !1))) {
+                yO.classList.add("BedwarsTileHolding");
+                const OO = new AbortController;
+                window.addEventListener("pointerdown", mO, {
                   capture: !0,
-                  signal: YY.signal
-                }), window.addEventListener("blur", wY, {
-                  signal: YY.signal
-                }), document.addEventListener("visibilitychange", wY, {
-                  signal: YY.signal
-                }), rY.current = YY;
-                let bY = 0;
-                PY.current = window.setInterval((() => {
-                  (++bY > 16 || !DY.current.actions.attempt(DY.current.itemKey, QY, !0)) && wY()
+                  signal: OO.signal
+                }), window.addEventListener("blur", mO, {
+                  signal: OO.signal
+                }), document.addEventListener("visibilitychange", mO, {
+                  signal: OO.signal
+                }), ZO.current = OO;
+                let EO = 0;
+                GO.current = window.setInterval((() => {
+                  (++EO > 16 || !RO.current.actions.attempt(RO.current.itemKey, yO, !0)) && mO()
                 }), 250)
               }
-            })(QY)
+            })(yO)
           }), 380)
         },
-        onPointerMove: YY => {
-          const QY = AY.current;
-          !QY || jY.current || (0, Xb.e)(QY, YY) || window.clearTimeout(LY.current)
+        onPointerMove: OO => {
+          const yO = cO.current;
+          !yO || vO.current || (0, rE.e)(yO, OO) || window.clearTimeout(FO.current)
         },
-        onPointerUp: wY,
-        onPointerCancel: wY,
-        onPointerLeave: YY => {
-          wY(), "mouse" === YY.pointerType && xY.showTip(null, null)
+        onPointerUp: mO,
+        onPointerCancel: mO,
+        onPointerLeave: OO => {
+          mO(), "mouse" === OO.pointerType && bO.showTip(null, null)
         },
-        onPointerEnter: YY => {
-          "mouse" === YY.pointerType && eY.current && xY.showTip(yY, eY.current)
+        onPointerEnter: OO => {
+          "mouse" === OO.pointerType && UO.current && bO.showTip(HO, UO.current)
         },
-        onContextMenu: YY => {
-          YY.preventDefault()
+        onContextMenu: OO => {
+          OO.preventDefault()
         },
-        onClick: YY => {
-          const QY = jY.current && YY.detail > 0;
-          YY.detail > 0 && (jY.current = !1), QY || eY.current && xY.attempt(yY, eY.current, !1)
+        onClick: OO => {
+          const yO = vO.current && OO.detail > 0;
+          OO.detail > 0 && (vO.current = !1), yO || UO.current && bO.attempt(HO, UO.current, !1)
         },
-        children: [(pY || ZY || fY.badge) && (0, mY.jsxs)("span", {
+        children: [(QO || hO || VO.badge) && (0, fO.jsxs)("span", {
           className: "BedwarsTileCorner",
-          children: [pY && (0, mY.jsx)(Mb.b, {
-            keyCode: pY,
+          children: [QO && (0, fO.jsx)(CE.c, {
+            keyCode: QO,
             padHidesKey: !0
-          }), ZY && (0, mY.jsx)(lY.c, {
+          }), hO && (0, fO.jsx)(kO.b, {
             level: 2,
             surface: "raised",
             as: "span",
             className: "BedwarsTileInfo",
             "aria-hidden": "true",
-            onPointerDown: YY => {
-              YY.stopPropagation()
+            onPointerDown: OO => {
+              OO.stopPropagation()
             },
-            onClick: YY => {
-              YY.stopPropagation(), xY.showTip(yY, eY.current)
+            onClick: OO => {
+              OO.stopPropagation(), bO.showTip(HO, UO.current)
             },
-            children: (0, mY.jsx)(GY.e, {
+            children: (0, fO.jsx)(KO.c, {
               name: "circle-info"
             })
-          }), fY.badge && (0, mY.jsx)("span", {
+          }), VO.badge && (0, fO.jsx)("span", {
             className: "BedwarsTileBadge",
-            children: (0, mY.jsx)(gY.b, {
-              text: fY.badge.text
+            children: (0, fO.jsx)(sO.b, {
+              text: VO.badge.text
             })
           })]
-        }), (null === (qY = fY.bedwars) || void 0 === qY ? void 0 : qY.tiers) && (0, mY.jsx)(ab.b, {
-          owned: fY.bedwars.tiers.owned,
-          total: fY.bedwars.tiers.total
-        }), (0, mY.jsx)(Sb, {
-          item: fY
-        }), (0, mY.jsxs)("span", {
+        }), (null === (nO = VO.bedwars) || void 0 === nO ? void 0 : nO.tiers) && (0, fO.jsx)(PE.d, {
+          owned: VO.bedwars.tiers.owned,
+          total: VO.bedwars.tiers.total
+        }), (0, fO.jsx)(eE, {
+          item: VO
+        }), (0, fO.jsxs)("span", {
           className: "BedwarsTileName",
-          children: [hY && KY(`bedwarsShop:${hY}`), !hY && (0, mY.jsx)(gY.b, {
-            text: null !== (BY = fY.customTitle) && void 0 !== BY ? BY : yY
+          children: [pO && DO(`bedwarsShop:${pO}`), !pO && (0, fO.jsx)(sO.b, {
+            text: null !== (dO = VO.customTitle) && void 0 !== dO ? dO : HO
           })]
-        }), hY && (0, mY.jsx)("span", {
+        }), pO && (0, fO.jsx)("span", {
           className: "BedwarsTileText",
-          children: (0, mY.jsx)(gY.b, {
-            text: fY.description
+          children: (0, fO.jsx)(sO.b, {
+            text: VO.description
           })
-        }), (null === (VY = fY.bedwars) || void 0 === VY ? void 0 : VY.chipIn) && (0, mY.jsx)(Rb, {
-          paid: fY.bedwars.chipIn.paid,
-          price: fY.bedwars.chipIn.price
-        }), (0, mY.jsx)(Tb, {
-          item: fY,
-          state: CY,
-          currency: oY
+        }), (null === (BO = VO.bedwars) || void 0 === BO ? void 0 : BO.chipIn) && (0, fO.jsx)(AE, {
+          paid: VO.bedwars.chipIn.paid,
+          price: VO.bedwars.chipIn.price
+        }), (0, fO.jsx)(WE, {
+          item: VO,
+          state: tO,
+          currency: gO
         })]
       })
     }
 
-    function kb(YY) {
-      YY.animate([{
+    function ME(OO) {
+      OO.animate([{
         translate: "0"
       }, {
         translate: "-6px"
@@ -5780,292 +5780,292 @@ export const modules = {
       })
     }
 
-    function Yl(YY) {
-      var QY, bY;
+    function Ok(OO) {
+      var yO, EO;
       let {
-        itemKey: lY,
-        item: HY,
-        className: qY,
-        corner: BY,
-        extra: VY,
-        bar: yY,
-        ...pY
-      } = YY;
-      return (0, mY.jsxs)("button", {
+        itemKey: kO,
+        item: LO,
+        className: nO,
+        corner: dO,
+        extra: BO,
+        bar: HO,
+        ...QO
+      } = OO;
+      return (0, fO.jsxs)("button", {
         type: "button",
-        className: vY()("BedwarsTile", "BedwarsEditTile", qY),
-        onContextMenu: YY => {
-          YY.preventDefault()
+        className: zO()("BedwarsTile", "BedwarsEditTile", nO),
+        onContextMenu: OO => {
+          OO.preventDefault()
         },
-        ...pY,
-        children: [(0, mY.jsx)("span", {
+        ...QO,
+        children: [(0, fO.jsx)("span", {
           className: "BedwarsTileCorner",
-          children: BY
-        }), VY, (null === (QY = HY.bedwars) || void 0 === QY ? void 0 : QY.tiers) && (0, mY.jsx)(ab.b, {
-          owned: HY.bedwars.tiers.owned,
-          total: HY.bedwars.tiers.total
-        }), (0, mY.jsx)(Sb, {
-          item: HY
-        }), (0, mY.jsx)("span", {
+          children: dO
+        }), BO, (null === (yO = LO.bedwars) || void 0 === yO ? void 0 : yO.tiers) && (0, fO.jsx)(PE.d, {
+          owned: LO.bedwars.tiers.owned,
+          total: LO.bedwars.tiers.total
+        }), (0, fO.jsx)(eE, {
+          item: LO
+        }), (0, fO.jsx)("span", {
           className: "BedwarsTileName",
-          children: (0, mY.jsx)(gY.b, {
-            text: null !== (bY = HY.customTitle) && void 0 !== bY ? bY : lY
+          children: (0, fO.jsx)(sO.b, {
+            text: null !== (EO = LO.customTitle) && void 0 !== EO ? EO : kO
           })
-        }), yY]
+        }), HO]
       })
     }
 
-    function Ql(YY) {
+    function yk(OO) {
       let {
-        shopInfo: QY,
-        categoryKey: bY,
-        editable: HY,
-        draft: qY,
-        setDraft: BY,
-        touch: VY,
-        tileStateOf: yY,
-        currencyOf: pY,
-        keyCodes: ZY
-      } = YY;
+        shopInfo: yO,
+        categoryKey: EO,
+        editable: LO,
+        draft: nO,
+        setDraft: dO,
+        touch: BO,
+        tileStateOf: HO,
+        currencyOf: QO,
+        keyCodes: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, OY.B)(), CY = HY.maxPins, [oY, FY] = (0, uY.useState)(null), xY = null !== oY && qY.includes(oY) ? oY : null, KY = function(YY) {
-        const [QY, bY] = (0, uY.useState)(null), lY = (0, uY.useRef)(null), HY = (0, uY.useRef)(null), vY = (0, uY.useRef)(!1), qY = (0, uY.useRef)(YY);
-        return qY.current = YY, (0, uY.useEffect)((() => () => {
-          var YY;
-          null === (YY = HY.current) || void 0 === YY || YY.abort()
+        t: VO
+      } = (0, TO.B)(), tO = LO.maxPins, [gO, wO] = (0, lO.useState)(null), bO = null !== gO && nO.includes(gO) ? gO : null, DO = function(OO) {
+        const [yO, EO] = (0, lO.useState)(null), kO = (0, lO.useRef)(null), LO = (0, lO.useRef)(null), zO = (0, lO.useRef)(!1), nO = (0, lO.useRef)(OO);
+        return nO.current = OO, (0, lO.useEffect)((() => () => {
+          var OO;
+          null === (OO = LO.current) || void 0 === OO || OO.abort()
         }), []), {
-          dragging: QY,
-          ghostRef: lY,
-          onPointerDown: (YY, QY) => {
-            var BY;
-            if (vY.current = !1, QY.button > 0 || (0, EY.k)(QY.nativeEvent)) return;
-            null === (BY = HY.current) || void 0 === BY || BY.abort();
-            const VY = new AbortController;
-            HY.current = VY;
-            const yY = {
-                x: QY.clientX,
-                y: QY.clientY
+          dragging: yO,
+          ghostRef: kO,
+          onPointerDown: (OO, yO) => {
+            var dO;
+            if (zO.current = !1, yO.button > 0 || (0, xO.m)(yO.nativeEvent)) return;
+            null === (dO = LO.current) || void 0 === dO || dO.abort();
+            const BO = new AbortController;
+            LO.current = BO;
+            const HO = {
+                x: yO.clientX,
+                y: yO.clientY
               },
-              pY = QY.pointerId;
-            let ZY = !1;
-            window.addEventListener("pointermove", (QY => {
-              if (QY.pointerId !== pY || !ZY && (0, Xb.e)(yY, QY)) return;
-              ZY || (ZY = !0, bY({
-                pin: YY,
-                x: QY.clientX,
-                y: QY.clientY
+              QO = yO.pointerId;
+            let hO = !1;
+            window.addEventListener("pointermove", (yO => {
+              if (yO.pointerId !== QO || !hO && (0, rE.e)(HO, yO)) return;
+              hO || (hO = !0, EO({
+                pin: OO,
+                x: yO.clientX,
+                y: yO.clientY
               }));
-              const HY = lY.current;
-              HY && (HY.style.left = `${QY.clientX}px`, HY.style.top = `${QY.clientY}px`), qY.current(YY, QY.clientX, QY.clientY)
+              const LO = kO.current;
+              LO && (LO.style.left = `${yO.clientX}px`, LO.style.top = `${yO.clientY}px`), nO.current(OO, yO.clientX, yO.clientY)
             }), {
-              signal: VY.signal
+              signal: BO.signal
             });
-            const fY = YY => {
-              YY.pointerId === pY && (VY.abort(), ZY && (vY.current = !0, bY(null)))
+            const VO = OO => {
+              OO.pointerId === QO && (BO.abort(), hO && (zO.current = !0, EO(null)))
             };
-            window.addEventListener("pointerup", fY, {
-              signal: VY.signal
-            }), window.addEventListener("pointercancel", fY, {
-              signal: VY.signal
+            window.addEventListener("pointerup", VO, {
+              signal: BO.signal
+            }), window.addEventListener("pointercancel", VO, {
+              signal: BO.signal
             })
           },
           endsDrag: () => {
-            const YY = vY.current;
-            return vY.current = !1, YY
+            const OO = zO.current;
+            return zO.current = !1, OO
           }
         }
-      }(((YY, QY, bY) => {
-        var lY;
-        const HY = null === (lY = document.elementFromPoint(QY, bY)) || void 0 === lY ? void 0 : lY.closest("[data-qb-slot]"),
-          vY = HY ? Math.min(Number(HY.dataset.qbSlot), qY.length - 1) : -1; - 1 !== vY && qY[vY] !== YY && BY(Nb(qY, YY, vY))
-      })), eY = QY[bY].items;
-      if (bY !== HY.categoryKey) return (0, mY.jsx)("div", {
+      }(((OO, yO, EO) => {
+        var kO;
+        const LO = null === (kO = document.elementFromPoint(yO, EO)) || void 0 === kO ? void 0 : kO.closest("[data-qb-slot]"),
+          zO = LO ? Math.min(Number(LO.dataset.qbSlot), nO.length - 1) : -1; - 1 !== zO && nO[zO] !== OO && dO(IE(nO, OO, zO))
+      })), UO = yO[EO].items;
+      if (EO !== LO.categoryKey) return (0, fO.jsx)("div", {
         className: "BedwarsShopGrid",
-        children: (0, Ub.I)(eY).map((YY => {
-          var QY;
-          const bY = eY[YY],
-            lY = null === (QY = bY.bedwars) || void 0 === QY ? void 0 : QY.pin,
-            HY = void 0 !== lY && qY.includes(lY);
-          return (0, mY.jsx)(Yl, {
-            itemKey: YY,
-            item: bY,
-            className: vY()({
-              BedwarsEditTilePinned: HY,
-              BedwarsEditTileOff: void 0 === lY || !HY && qY.length >= CY
+        children: (0, NE.H)(UO).map((OO => {
+          var yO;
+          const EO = UO[OO],
+            kO = null === (yO = EO.bedwars) || void 0 === yO ? void 0 : yO.pin,
+            LO = void 0 !== kO && nO.includes(kO);
+          return (0, fO.jsx)(Ok, {
+            itemKey: OO,
+            item: EO,
+            className: zO()({
+              BedwarsEditTilePinned: LO,
+              BedwarsEditTileOff: void 0 === kO || !LO && nO.length >= tO
             }),
-            "aria-disabled": void 0 === lY || void 0,
-            "aria-pressed": HY,
+            "aria-disabled": void 0 === kO || void 0,
+            "aria-pressed": LO,
             corner: null,
-            bar: (0, mY.jsxs)("span", {
+            bar: (0, fO.jsxs)("span", {
               className: "BedwarsTilePrice",
-              children: [(0, mY.jsx)(GY.e, {
-                name: HY ? "check" : "plus"
-              }), fY(HY ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
+              children: [(0, fO.jsx)(KO.c, {
+                name: LO ? "check" : "plus"
+              }), VO(LO ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
             }),
-            onClick: YY => {
-              const QY = void 0 === lY ? null : function(YY, QY, bY) {
-                return YY.includes(QY) ? YY.filter((YY => YY !== QY)) : YY.length < bY ? [...YY, QY] : null
-              }(qY, lY, CY);
-              QY ? BY(QY) : kb(YY.currentTarget)
+            onClick: OO => {
+              const yO = void 0 === kO ? null : function(OO, yO, EO) {
+                return OO.includes(yO) ? OO.filter((OO => OO !== yO)) : OO.length < EO ? [...OO, yO] : null
+              }(nO, kO, tO);
+              yO ? dO(yO) : ME(OO.currentTarget)
             }
-          }, YY)
+          }, OO)
         }))
       });
-      const DY = function(YY) {
-          const QY = new Map;
+      const RO = function(OO) {
+          const yO = new Map;
           for (const {
-              categoryKey: lY,
-              tab: HY
+              categoryKey: kO,
+              tab: LO
             }
-            of(0, Ub.j)(YY)) {
-            if (null === HY || "quickBuy" === HY) continue;
-            const vY = YY[lY].items;
-            for (const YY in vY) {
-              var bY;
-              const HY = null === (bY = vY[YY].bedwars) || void 0 === bY ? void 0 : bY.pin;
-              void 0 === HY || QY.has(HY) || QY.set(HY, {
-                categoryKey: lY,
-                itemKey: YY
+            of(0, NE.h)(OO)) {
+            if (null === LO || "quickBuy" === LO) continue;
+            const zO = OO[kO].items;
+            for (const OO in zO) {
+              var EO;
+              const LO = null === (EO = zO[OO].bedwars) || void 0 === EO ? void 0 : EO.pin;
+              void 0 === LO || yO.has(LO) || yO.set(LO, {
+                categoryKey: kO,
+                itemKey: OO
               })
             }
           }
-          return QY
-        }(QY),
-        AY = qY.flatMap((YY => {
-          const bY = DY.get(YY);
-          return bY ? [{
-            pin: YY,
-            ...bY,
-            item: QY[bY.categoryKey].items[bY.itemKey]
+          return yO
+        }(yO),
+        cO = nO.flatMap((OO => {
+          const EO = RO.get(OO);
+          return EO ? [{
+            pin: OO,
+            ...EO,
+            item: yO[EO.categoryKey].items[EO.itemKey]
           }] : []
         })),
-        LY = function(YY) {
-          return (0, Ub.I)(YY).filter((QY => {
-            var bY;
-            return void 0 === (null === (bY = YY[QY].bedwars) || void 0 === bY ? void 0 : bY.pin)
+        FO = function(OO) {
+          return (0, NE.H)(OO).filter((yO => {
+            var EO;
+            return void 0 === (null === (EO = OO[yO].bedwars) || void 0 === EO ? void 0 : EO.pin)
           }))
-        }(eY),
-        rY = Math.max(0, CY - AY.length),
-        jY = KY.dragging && DY.get(KY.dragging.pin),
-        cY = YY => {
-          null !== xY && BY(Nb(qY, xY, Math.min(YY, qY.length - 1))), FY(null)
+        }(UO),
+        ZO = Math.max(0, tO - cO.length),
+        vO = DO.dragging && RO.get(DO.dragging.pin),
+        JO = OO => {
+          null !== bO && dO(IE(nO, bO, Math.min(OO, nO.length - 1))), wO(null)
         };
-      return (0, mY.jsxs)("div", {
+      return (0, fO.jsxs)("div", {
         className: "BedwarsShopGrid BedwarsQuickBuyEditGrid",
-        children: [AY.map(((YY, QY) => {
-          var bY, HY;
+        children: [cO.map(((OO, yO) => {
+          var EO, LO;
           let {
-            pin: CY,
-            itemKey: oY,
-            item: eY
-          } = YY;
-          const DY = VY ? null : null !== (bY = ZY[QY]) && void 0 !== bY ? bY : null;
-          return (0, mY.jsx)(Yl, {
-            itemKey: oY,
-            item: eY,
-            className: vY()("BedwarsEditTileMovable", `BedwarsTile-${yY(eY)}`, {
-              BedwarsEditTileSelected: xY === CY,
-              BedwarsEditTileDragging: (null === (HY = KY.dragging) || void 0 === HY ? void 0 : HY.pin) === CY
+            pin: tO,
+            itemKey: gO,
+            item: UO
+          } = OO;
+          const RO = BO ? null : null !== (EO = hO[yO]) && void 0 !== EO ? EO : null;
+          return (0, fO.jsx)(Ok, {
+            itemKey: gO,
+            item: UO,
+            className: zO()("BedwarsEditTileMovable", `BedwarsTile-${HO(UO)}`, {
+              BedwarsEditTileSelected: bO === tO,
+              BedwarsEditTileDragging: (null === (LO = DO.dragging) || void 0 === LO ? void 0 : LO.pin) === tO
             }),
-            "data-qb-slot": QY,
-            "data-pad-key": `quickBuy-${CY}`,
-            "aria-pressed": xY === CY,
-            corner: (0, mY.jsxs)(mY.Fragment, {
-              children: [DY && (0, mY.jsx)(Mb.b, {
-                keyCode: DY,
+            "data-qb-slot": yO,
+            "data-pad-key": `quickBuy-${tO}`,
+            "aria-pressed": bO === tO,
+            corner: (0, fO.jsxs)(fO.Fragment, {
+              children: [RO && (0, fO.jsx)(CE.c, {
+                keyCode: RO,
                 padHidesKey: !0
-              }), VY && (0, mY.jsx)(GY.e, {
+              }), BO && (0, fO.jsx)(KO.c, {
                 name: "grip-dots-vertical"
               })]
             }),
-            extra: (0, mY.jsx)(lY.c, {
+            extra: (0, fO.jsx)(kO.b, {
               level: 2,
               as: "span",
               className: "BedwarsEditRemove",
-              "aria-label": fY("bedwarsShop:removePin"),
+              "aria-label": VO("bedwarsShop:removePin"),
               "data-pad-secondary": "bedwarsShop:removePin",
-              onPointerDown: YY => {
-                YY.stopPropagation()
+              onPointerDown: OO => {
+                OO.stopPropagation()
               },
-              onClick: YY => {
-                YY.stopPropagation(), FY(null), BY(qY.filter((YY => YY !== CY)))
+              onClick: OO => {
+                OO.stopPropagation(), wO(null), dO(nO.filter((OO => OO !== tO)))
               },
-              children: (0, mY.jsx)(GY.e, {
+              children: (0, fO.jsx)(KO.c, {
                 name: "xmark"
               })
             }),
-            bar: (0, mY.jsx)(Tb, {
-              item: eY,
-              state: yY(eY),
-              currency: pY(eY)
+            bar: (0, fO.jsx)(WE, {
+              item: UO,
+              state: HO(UO),
+              currency: QO(UO)
             }),
-            onPointerDown: YY => {
-              KY.onPointerDown(CY, YY)
+            onPointerDown: OO => {
+              DO.onPointerDown(tO, OO)
             },
             onClick: () => {
-              KY.endsDrag() || (null === xY || xY === CY ? FY(xY === CY ? null : CY) : cY(QY))
+              DO.endsDrag() || (null === bO || bO === tO ? wO(bO === tO ? null : tO) : JO(yO))
             }
-          }, CY)
-        })), LY.map(((YY, QY) => {
-          var bY;
-          const lY = eY[YY],
-            HY = VY ? null : null !== (bY = ZY[AY.length + QY]) && void 0 !== bY ? bY : null;
-          return (0, mY.jsx)(Yl, {
-            itemKey: YY,
-            item: lY,
-            className: vY()("BedwarsEditTileLocked", `BedwarsTile-${yY(lY)}`),
-            "data-qb-slot": AY.length + QY,
-            title: fY("bedwarsShop:luckyLocked"),
-            corner: (0, mY.jsxs)(mY.Fragment, {
-              children: [HY && (0, mY.jsx)(Mb.b, {
-                keyCode: HY,
+          }, tO)
+        })), FO.map(((OO, yO) => {
+          var EO;
+          const kO = UO[OO],
+            LO = BO ? null : null !== (EO = hO[cO.length + yO]) && void 0 !== EO ? EO : null;
+          return (0, fO.jsx)(Ok, {
+            itemKey: OO,
+            item: kO,
+            className: zO()("BedwarsEditTileLocked", `BedwarsTile-${HO(kO)}`),
+            "data-qb-slot": cO.length + yO,
+            title: VO("bedwarsShop:luckyLocked"),
+            corner: (0, fO.jsxs)(fO.Fragment, {
+              children: [LO && (0, fO.jsx)(CE.c, {
+                keyCode: LO,
                 padHidesKey: !0
-              }), lY.badge && (0, mY.jsx)("span", {
+              }), kO.badge && (0, fO.jsx)("span", {
                 className: "BedwarsTileBadge",
-                children: (0, mY.jsx)(gY.b, {
-                  text: lY.badge.text
+                children: (0, fO.jsx)(sO.b, {
+                  text: kO.badge.text
                 })
               })]
             }),
-            extra: (0, mY.jsx)("span", {
+            extra: (0, fO.jsx)("span", {
               className: "BedwarsEditLock",
-              children: (0, mY.jsx)(GY.e, {
+              children: (0, fO.jsx)(KO.c, {
                 name: "lock"
               })
             }),
-            bar: (0, mY.jsx)(Tb, {
-              item: lY,
-              state: yY(lY),
-              currency: pY(lY)
+            bar: (0, fO.jsx)(WE, {
+              item: kO,
+              state: HO(kO),
+              currency: QO(kO)
             }),
-            onClick: YY => {
-              null === xY ? kb(YY.currentTarget) : cY(qY.length - 1)
+            onClick: OO => {
+              null === bO ? ME(OO.currentTarget) : JO(nO.length - 1)
             }
-          }, YY)
+          }, OO)
         })), Array.from({
-          length: rY
-        }, ((YY, QY) => (0, mY.jsx)("span", {
+          length: ZO
+        }, ((OO, yO) => (0, fO.jsx)("span", {
           className: "BedwarsEditFree",
-          "data-qb-slot": AY.length + LY.length + QY,
-          children: (0, mY.jsx)(GY.e, {
+          "data-qb-slot": cO.length + FO.length + yO,
+          children: (0, fO.jsx)(KO.c, {
             name: "plus"
           })
-        }, QY))), KY.dragging && jY && (0, mY.jsx)("span", {
-          ref: KY.ghostRef,
+        }, yO))), DO.dragging && vO && (0, fO.jsx)("span", {
+          ref: DO.ghostRef,
           className: "BedwarsEditGhost",
           style: {
-            left: KY.dragging.x,
-            top: KY.dragging.y
+            left: DO.dragging.x,
+            top: DO.dragging.y
           },
-          children: (0, mY.jsx)(PY, {
-            item: QY[jY.categoryKey].items[jY.itemKey]
+          children: (0, fO.jsx)(GO, {
+            item: yO[vO.categoryKey].items[vO.itemKey]
           })
         })]
       })
     }
-    var bl = bY(2575);
-    const ll = {
+    var Ek = EO(2470);
+    const kk = {
         quickBuy: "thumbs-up",
         blocks: "cubes",
         combat: "sword",
@@ -6076,273 +6076,273 @@ export const modules = {
         luckyBlocks: "cube",
         recycle: "recycle"
       },
-      Hl = new Map([
-        [bl.i, "shield-halved"],
-        [bl.m, "gavel"],
-        [bl.o, "hammer"]
+      Lk = new Map([
+        [Ek.h, "shield-halved"],
+        [Ek.k, "gavel"],
+        [Ek.m, "hammer"]
       ]);
 
-    function vl(YY) {
+    function zk(OO) {
       let {
-        tabs: QY,
-        labels: bY,
-        named: HY,
-        selectedCategoryKey: qY,
-        selectCategory: BY,
-        traderDot: VY,
-        disabled: yY,
-        editKey: pY,
-        manageLobby: ZY
-      } = YY;
+        tabs: yO,
+        labels: EO,
+        named: LO,
+        selectedCategoryKey: nO,
+        selectCategory: dO,
+        traderDot: BO,
+        disabled: HO,
+        editKey: QO,
+        manageLobby: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, OY.B)();
-      return (0, mY.jsxs)("nav", {
-        className: vY()("BedwarsShopTabs", {
-          BedwarsShopTabsNamed: HY
+        t: VO
+      } = (0, TO.B)();
+      return (0, fO.jsxs)("nav", {
+        className: zO()("BedwarsShopTabs", {
+          BedwarsShopTabsNamed: LO
         }),
         "data-pad-tabs": "2",
-        children: [QY.map(((YY, QY) => {
-          var pY;
+        children: [yO.map(((OO, yO) => {
+          var QO;
           const {
-            categoryKey: ZY,
-            tab: fY
-          } = YY, CY = ZY === qY, oY = bY[QY];
-          return (0, mY.jsxs)(lY.c, {
+            categoryKey: hO,
+            tab: VO
+          } = OO, tO = hO === nO, gO = EO[yO];
+          return (0, fO.jsxs)(kO.b, {
             level: 2,
             surface: "raised",
             as: "button",
             type: "button",
-            className: vY()("BedwarsShopTab", {
-              BedwarsShopTabSelected: CY
+            className: zO()("BedwarsShopTab", {
+              BedwarsShopTabSelected: tO
             }),
-            "aria-label": HY ? void 0 : oY,
-            title: HY ? void 0 : oY,
-            "aria-pressed": CY,
-            disabled: yY(YY),
+            "aria-label": LO ? void 0 : gO,
+            title: LO ? void 0 : gO,
+            "aria-pressed": tO,
+            disabled: HO(OO),
             "data-pad-tab": !0,
-            "data-pad-selected": CY ? "true" : void 0,
-            "data-pad-default-focus": CY && (0, UY.e)(ZY) || void 0,
+            "data-pad-selected": tO ? "true" : void 0,
+            "data-pad-default-focus": tO && (0, NO.e)(hO) || void 0,
             onClick: () => {
-              BY(ZY)
+              dO(hO)
             },
-            children: [(0, mY.jsx)(GY.e, {
-              name: null === fY ? null !== (pY = Hl.get(ZY)) && void 0 !== pY ? pY : "list" : ll[fY]
-            }), HY && (0, mY.jsx)("span", {
+            children: [(0, fO.jsx)(KO.c, {
+              name: null === VO ? null !== (QO = Lk.get(hO)) && void 0 !== QO ? QO : "list" : kk[VO]
+            }), LO && (0, fO.jsx)("span", {
               className: "BedwarsShopTabName",
-              children: oY
-            }), (0, Ub.z)(fY) && !CY && VY && (0, mY.jsx)(wY.c, {
+              children: gO
+            }), (0, NE.x)(VO) && !tO && BO && (0, fO.jsx)(mO.c, {
               gold: !0,
               top: "3px",
               right: "3px"
             })]
-          }, ZY)
-        })), pY && (0, mY.jsx)(lY.c, {
+          }, hO)
+        })), QO && (0, fO.jsx)(kO.b, {
           level: 2,
           surface: "raised",
           as: "button",
           type: "button",
-          className: vY()("BedwarsShopTab", {
-            BedwarsShopTabSelected: pY.editing
+          className: zO()("BedwarsShopTab", {
+            BedwarsShopTabSelected: QO.editing
           }),
-          "aria-label": fY(pY.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          title: fY(pY.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          "aria-pressed": pY.editing,
-          disabled: pY.disabled,
-          onClick: pY.toggle,
-          children: (0, mY.jsx)(GY.e, {
-            name: pY.editing ? "check" : "pen"
+          "aria-label": VO(QO.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          title: VO(QO.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          "aria-pressed": QO.editing,
+          disabled: QO.disabled,
+          onClick: QO.toggle,
+          children: (0, fO.jsx)(KO.c, {
+            name: QO.editing ? "check" : "pen"
           })
-        }), ZY && (0, mY.jsx)(lY.c, {
+        }), hO && (0, fO.jsx)(kO.b, {
           level: 2,
           surface: "raised",
           as: "button",
           type: "button",
           className: "BedwarsShopTab",
-          "aria-label": fY("lobbyManageEntry:manageLobby"),
-          title: fY("lobbyManageEntry:manageLobby"),
-          onClick: ZY,
+          "aria-label": VO("lobbyManageEntry:manageLobby"),
+          title: VO("lobbyManageEntry:manageLobby"),
+          onClick: hO,
           "data-pad-destructive": !0,
-          children: (0, mY.jsx)(GY.e, {
+          children: (0, fO.jsx)(KO.c, {
             name: "users-gear"
           })
         })]
       })
     }
 
-    function ql(YY) {
-      var QY;
-      const bY = function(YY) {
-          var QY;
-          const bY = (0, Ub.j)(YY).find((YY => {
+    function nk(OO) {
+      var yO;
+      const EO = function(OO) {
+          var yO;
+          const EO = (0, NE.h)(OO).find((OO => {
               let {
-                tab: QY
-              } = YY;
-              return "quickBuy" === QY
+                tab: yO
+              } = OO;
+              return "quickBuy" === yO
             })),
-            lY = bY && (null === (QY = YY[bY.categoryKey].bedwars) || void 0 === QY ? void 0 : QY.quickBuy);
-          return bY && lY ? {
-            categoryKey: bY.categoryKey,
-            ...lY
+            kO = EO && (null === (yO = OO[EO.categoryKey].bedwars) || void 0 === yO ? void 0 : yO.quickBuy);
+          return EO && kO ? {
+            categoryKey: EO.categoryKey,
+            ...kO
           } : null
-        }(YY),
-        [lY, HY] = (0, uY.useState)(null),
-        vY = (0, uY.useRef)(lY);
-      vY.current = lY;
-      const qY = null === bY || void 0 === bY ? void 0 : bY.pins,
-        BY = (0, uY.useRef)(qY);
-      BY.current = qY;
-      const [VY, yY] = (0, uY.useState)(null), pY = () => {
-        var YY;
-        const QY = vY.current;
-        if (!QY) return null;
-        const bY = null !== (YY = BY.current) && void 0 !== YY ? YY : QY.from;
-        return Ib(QY.pins, QY.from) || Ib(QY.pins, bY) ? null : (fY.gameBridge.send("saveBedwarsQuickBuy", {
-          pins: QY.pins
-        }), bY)
-      }, ZY = () => {
-        const YY = pY();
-        YY && yY(YY), HY(null)
-      }, CY = null !== bY;
-      (0, uY.useEffect)((() => {
-        !CY && vY.current && ZY()
-      }), [CY]), (0, uY.useEffect)((() => () => {
-        pY()
+        }(OO),
+        [kO, LO] = (0, lO.useState)(null),
+        zO = (0, lO.useRef)(kO);
+      zO.current = kO;
+      const nO = null === EO || void 0 === EO ? void 0 : EO.pins,
+        dO = (0, lO.useRef)(nO);
+      dO.current = nO;
+      const [BO, HO] = (0, lO.useState)(null), QO = () => {
+        var OO;
+        const yO = zO.current;
+        if (!yO) return null;
+        const EO = null !== (OO = dO.current) && void 0 !== OO ? OO : yO.from;
+        return YE(yO.pins, yO.from) || YE(yO.pins, EO) ? null : (VO.gameBridge.send("saveBedwarsQuickBuy", {
+          pins: yO.pins
+        }), EO)
+      }, hO = () => {
+        const OO = QO();
+        OO && HO(OO), LO(null)
+      }, tO = null !== EO;
+      (0, lO.useEffect)((() => {
+        !tO && zO.current && hO()
+      }), [tO]), (0, lO.useEffect)((() => () => {
+        QO()
       }), []);
-      const oY = null !== VY && void 0 !== qY && Ib(qY, VY);
-      return VY && !oY && yY(null), {
-        editable: bY,
-        saving: oY,
-        draft: null !== (QY = null === lY || void 0 === lY ? void 0 : lY.pins) && void 0 !== QY ? QY : null,
-        setDraft: YY => {
-          HY((QY => QY && {
-            from: QY.from,
-            pins: YY
+      const gO = null !== BO && void 0 !== nO && YE(nO, BO);
+      return BO && !gO && HO(null), {
+        editable: EO,
+        saving: gO,
+        draft: null !== (yO = null === kO || void 0 === kO ? void 0 : kO.pins) && void 0 !== yO ? yO : null,
+        setDraft: OO => {
+          LO((yO => yO && {
+            from: yO.from,
+            pins: OO
           }))
         },
         start: () => {
-          bY && HY({
-            from: bY.pins,
-            pins: [...bY.pins]
+          EO && LO({
+            from: EO.pins,
+            pins: [...EO.pins]
           })
         },
-        finish: ZY
+        finish: hO
       }
     }
 
-    function Bl(YY) {
+    function dk(OO) {
       let {
-        scrollerRef: QY
-      } = YY;
-      const bY = (0, uY.useRef)(null),
-        HY = (0, uY.useRef)(null);
-      (0, uY.useEffect)((() => {
-        const YY = QY.current,
-          lY = bY.current,
-          vY = HY.current;
-        if (!YY || !lY || !vY) return;
-        const qY = () => {
-          const QY = YY.clientHeight / Math.max(1, YY.scrollHeight);
-          lY.classList.toggle("BedwarsShopScrollbarIdle", YY.scrollHeight - YY.clientHeight <= 1);
-          const bY = Math.max(28, Math.round(lY.clientHeight * Math.min(1, QY))),
-            HY = Math.max(1, YY.scrollHeight - YY.clientHeight);
-          vY.style.height = `${bY}px`, vY.style.transform = `translateY(${Math.round((lY.clientHeight-bY)*YY.scrollTop/HY)}px)`
+        scrollerRef: yO
+      } = OO;
+      const EO = (0, lO.useRef)(null),
+        LO = (0, lO.useRef)(null);
+      (0, lO.useEffect)((() => {
+        const OO = yO.current,
+          kO = EO.current,
+          zO = LO.current;
+        if (!OO || !kO || !zO) return;
+        const nO = () => {
+          const yO = OO.clientHeight / Math.max(1, OO.scrollHeight);
+          kO.classList.toggle("BedwarsShopScrollbarIdle", OO.scrollHeight - OO.clientHeight <= 1);
+          const EO = Math.max(28, Math.round(kO.clientHeight * Math.min(1, yO))),
+            LO = Math.max(1, OO.scrollHeight - OO.clientHeight);
+          zO.style.height = `${EO}px`, zO.style.transform = `translateY(${Math.round((kO.clientHeight-EO)*OO.scrollTop/LO)}px)`
         };
-        qY(), YY.addEventListener("scroll", qY, {
+        nO(), OO.addEventListener("scroll", nO, {
           passive: !0
         });
-        const BY = new ResizeObserver(qY);
-        return BY.observe(YY), YY.firstElementChild && BY.observe(YY.firstElementChild), () => {
-          YY.removeEventListener("scroll", qY), BY.disconnect()
+        const dO = new ResizeObserver(nO);
+        return dO.observe(OO), OO.firstElementChild && dO.observe(OO.firstElementChild), () => {
+          OO.removeEventListener("scroll", nO), dO.disconnect()
         }
-      }), [QY]);
-      return (0, mY.jsx)("div", {
-        ref: bY,
+      }), [yO]);
+      return (0, fO.jsx)("div", {
+        ref: EO,
         className: "BedwarsShopScrollbar",
-        onPointerDown: YY => {
-          const bY = QY.current,
-            lY = HY.current;
-          if (!bY || !lY || YY.target !== YY.currentTarget) return;
-          const vY = YY.clientY < lY.getBoundingClientRect().top;
-          bY.scrollBy({
-            top: (vY ? -1 : 1) * bY.clientHeight * .8,
+        onPointerDown: OO => {
+          const EO = yO.current,
+            kO = LO.current;
+          if (!EO || !kO || OO.target !== OO.currentTarget) return;
+          const zO = OO.clientY < kO.getBoundingClientRect().top;
+          EO.scrollBy({
+            top: (zO ? -1 : 1) * EO.clientHeight * .8,
             behavior: "smooth"
           })
         },
         "aria-hidden": !0,
-        children: (0, mY.jsx)(lY.c, {
+        children: (0, fO.jsx)(kO.b, {
           level: 2,
           surface: "control",
-          ref: HY,
+          ref: LO,
           className: "BedwarsShopScrollbarThumb",
-          onPointerDown: YY => {
-            const lY = QY.current,
-              vY = bY.current,
-              qY = HY.current;
-            if (!lY || !vY || !qY) return;
-            YY.preventDefault(), YY.stopPropagation(), qY.setPointerCapture(YY.pointerId);
-            const BY = YY.clientY,
-              VY = lY.scrollTop,
-              yY = (lY.scrollHeight - lY.clientHeight) / Math.max(1, vY.clientHeight - qY.offsetHeight),
-              pY = YY => {
-                lY.scrollTop = VY + (YY.clientY - BY) * yY
+          onPointerDown: OO => {
+            const kO = yO.current,
+              zO = EO.current,
+              nO = LO.current;
+            if (!kO || !zO || !nO) return;
+            OO.preventDefault(), OO.stopPropagation(), nO.setPointerCapture(OO.pointerId);
+            const dO = OO.clientY,
+              BO = kO.scrollTop,
+              HO = (kO.scrollHeight - kO.clientHeight) / Math.max(1, zO.clientHeight - nO.offsetHeight),
+              QO = OO => {
+                kO.scrollTop = BO + (OO.clientY - dO) * HO
               },
-              ZY = () => {
-                qY.removeEventListener("pointermove", pY), qY.removeEventListener("pointerup", ZY), qY.removeEventListener("pointercancel", ZY)
+              hO = () => {
+                nO.removeEventListener("pointermove", QO), nO.removeEventListener("pointerup", hO), nO.removeEventListener("pointercancel", hO)
               };
-            qY.addEventListener("pointermove", pY), qY.addEventListener("pointerup", ZY), qY.addEventListener("pointercancel", ZY)
+            nO.addEventListener("pointermove", QO), nO.addEventListener("pointerup", hO), nO.addEventListener("pointercancel", hO)
           }
         })
       })
     }
-    var Vl = bY(38443),
-      yl = bY(4499),
-      pl = bY(38435);
+    var Bk = EO(38142),
+      Hk = EO(4380),
+      Qk = EO(38137);
 
-    function Zl(YY) {
+    function hk(OO) {
       let {
-        currencyAmounts: QY,
-        fx: bY,
-        onFxEnd: lY
-      } = YY;
-      return (0, mY.jsx)("div", {
+        currencyAmounts: yO,
+        fx: EO,
+        onFxEnd: kO
+      } = OO;
+      return (0, fO.jsx)("div", {
         className: "BedwarsShopWallet",
-        children: QY && fl(Object.keys(QY)).map((YY => {
-          const HY = QY[YY];
-          return HY.hidden ? null : (0, mY.jsx)(Cl, {
-            currency: YY,
-            info: HY,
-            fx: bY.filter((QY => QY.currency === YY)),
-            onFxEnd: lY
-          }, YY)
+        children: yO && Vk(Object.keys(yO)).map((OO => {
+          const LO = yO[OO];
+          return LO.hidden ? null : (0, fO.jsx)(tk, {
+            currency: OO,
+            info: LO,
+            fx: EO.filter((yO => yO.currency === OO)),
+            onFxEnd: kO
+          }, OO)
         }))
       })
     }
 
-    function fl(YY) {
-      const QY = YY => {
-        const QY = pl.c.indexOf(YY);
-        return -1 === QY ? pl.c.length : QY
+    function Vk(OO) {
+      const yO = OO => {
+        const yO = Qk.c.indexOf(OO);
+        return -1 === yO ? Qk.c.length : yO
       };
-      return [...YY].sort(((YY, bY) => QY(YY) - QY(bY)))
+      return [...OO].sort(((OO, EO) => yO(OO) - yO(EO)))
     }
 
-    function Cl(YY) {
-      var QY;
+    function tk(OO) {
+      var yO;
       let {
-        currency: bY,
-        info: HY,
-        fx: qY,
-        onFxEnd: BY
-      } = YY;
-      const VY = (0, uY.useRef)(null),
-        yY = (0, uY.useRef)(null);
-      (0, yl.k)(bY, yY);
-      const pY = (0, yl.m)(bY, HY.amount),
-        ZY = null === (QY = qY.findLast((YY => null === YY.amount))) || void 0 === QY ? void 0 : QY.id;
-      return (0, uY.useEffect)((() => {
-        var YY;
-        void 0 !== ZY && (null === (YY = VY.current) || void 0 === YY || YY.animate([{
+        currency: EO,
+        info: LO,
+        fx: nO,
+        onFxEnd: dO
+      } = OO;
+      const BO = (0, lO.useRef)(null),
+        HO = (0, lO.useRef)(null);
+      (0, Hk.g)(EO, HO);
+      const QO = (0, Hk.h)(EO, LO.amount),
+        hO = null === (yO = nO.findLast((OO => null === OO.amount))) || void 0 === yO ? void 0 : yO.id;
+      return (0, lO.useEffect)((() => {
+        var OO;
+        void 0 !== hO && (null === (OO = BO.current) || void 0 === OO || OO.animate([{
           scale: "1"
         }, {
           scale: "1.12"
@@ -6355,111 +6355,111 @@ export const modules = {
         }], {
           duration: 700
         }))
-      }), [ZY]), (0, mY.jsxs)(lY.c, {
+      }), [hO]), (0, fO.jsxs)(kO.b, {
         level: 2,
         surface: "sunken",
         as: "span",
-        ref: VY,
-        className: vY()("BedwarsShopChip", {
-          BedwarsShopChipEmpty: 0 === pY
+        ref: BO,
+        className: zO()("BedwarsShopChip", {
+          BedwarsShopChipEmpty: 0 === QO
         }),
-        title: bY,
-        children: [(0, mY.jsx)(mb, {
-          currency: HY,
+        title: EO,
+        children: [(0, fO.jsx)(fE, {
+          currency: LO,
           className: "BedwarsShopChipIcon",
-          iconRef: yY
-        }), (0, mY.jsx)("b", {
-          children: (0, Vl.c)(pY, 4)
-        }), qY.map((YY => (0, mY.jsx)("i", {
-          className: null === YY.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
+          iconRef: HO
+        }), (0, fO.jsx)("b", {
+          children: (0, Bk.b)(QO, 4)
+        }), nO.map((OO => (0, fO.jsx)("i", {
+          className: null === OO.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
           onAnimationEnd: () => {
-            BY(YY.id)
+            dO(OO.id)
           },
-          children: null !== YY.amount && `-${YY.amount}`
-        }, YY.id)))]
+          children: null !== OO.amount && `-${OO.amount}`
+        }, OO.id)))]
       })
     }
-    var ol = bY(38447);
-    const Fl = ["upgrades", "luckyUpgrades"],
-      xl = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
+    var gk = EO(38149);
+    const wk = ["upgrades", "luckyUpgrades"],
+      bk = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
 
-    function Kl(YY) {
-      var QY, bY, HY;
+    function Dk(OO) {
+      var yO, EO, LO;
       const {
-        shopInfo: qY,
-        selectedCategoryKey: BY,
-        selectCategory: VY,
-        canAfford: yY,
-        currencyAmounts: pY,
-        awaitingPurchase: fY,
-        message: CY,
-        renderCategoryRows: oY,
-        manageLobby: FY
-      } = YY, {
-        t: xY
-      } = (0, OY.B)(), {
-        isTouchScreen: KY
-      } = (0, ub.o)(["isTouchScreen"]), eY = !0 === (null === (QY = (0, sb.e)()) || void 0 === QY ? void 0 : QY.goldDot), DY = (0, uY.useContext)(Wb.e), GY = (0, tb.n)(Ub.g), AY = (0, Ub.d)(qY, GY), {
-        rows: LY,
-        scrolls: rY
-      } = (0, Ub.C)(qY, AY), jY = (0, uY.useRef)(null), cY = (0, uY.useRef)(0), [hY, wY] = (0, uY.useState)(null), [dY, zY] = (0, uY.useState)([]), [iY, WY] = (0, uY.useState)([]), tY = ql(qY), EY = tY.draft, UY = (0, Ub.j)(qY), NY = (0, uY.useRef)(null), IY = UY.map((YY => {
-        var QY;
+        shopInfo: nO,
+        selectedCategoryKey: dO,
+        selectCategory: BO,
+        canAfford: HO,
+        currencyAmounts: QO,
+        awaitingPurchase: VO,
+        message: tO,
+        renderCategoryRows: gO,
+        manageLobby: wO
+      } = OO, {
+        t: bO
+      } = (0, TO.B)(), {
+        isTouchScreen: DO
+      } = (0, lE.r)(["isTouchScreen"]), UO = !0 === (null === (yO = (0, XE.g)()) || void 0 === yO ? void 0 : yO.goldDot), RO = (0, lO.useContext)(uE.d), KO = (0, qE.p)(NE.d), cO = (0, NE.b)(nO, KO), {
+        rows: FO,
+        scrolls: ZO
+      } = (0, NE.B)(nO, cO), vO = (0, lO.useRef)(null), JO = (0, lO.useRef)(0), [pO, mO] = (0, lO.useState)(null), [jO, oO] = (0, lO.useState)([]), [iO, uO] = (0, lO.useState)([]), qO = nk(nO), xO = qO.draft, NO = (0, NE.h)(nO), IO = (0, lO.useRef)(null), YO = NO.map((OO => {
+        var yO;
         let {
-          categoryKey: bY,
-          tab: lY
-        } = YY;
-        return xY(null === lY ? null !== (QY = qY[bY].customTitle) && void 0 !== QY ? QY : bY : `bedwarsShop:${lY}`)
-      })), sY = function(YY, QY) {
-        const [bY, lY] = (0, uY.useState)(""), [HY, vY] = (0, uY.useState)("measureIcons"), qY = (0, uY.useRef)(0);
-        return (0, uY.useLayoutEffect)((() => {
-          const QY = YY.current,
-            bY = null === QY || void 0 === QY ? void 0 : QY.querySelector(".BedwarsShopWallet");
-          if (!QY || !bY) return;
-          const HY = new ResizeObserver((() => {
-            lY(`${QY.offsetWidth}:${bY.offsetWidth}`)
+          categoryKey: EO,
+          tab: kO
+        } = OO;
+        return bO(null === kO ? null !== (yO = nO[EO].customTitle) && void 0 !== yO ? yO : EO : `bedwarsShop:${kO}`)
+      })), XO = function(OO, yO) {
+        const [EO, kO] = (0, lO.useState)(""), [LO, zO] = (0, lO.useState)("measureIcons"), nO = (0, lO.useRef)(0);
+        return (0, lO.useLayoutEffect)((() => {
+          const yO = OO.current,
+            EO = null === yO || void 0 === yO ? void 0 : yO.querySelector(".BedwarsShopWallet");
+          if (!yO || !EO) return;
+          const LO = new ResizeObserver((() => {
+            kO(`${yO.offsetWidth}:${EO.offsetWidth}`)
           }));
-          return HY.observe(QY), HY.observe(bY), () => {
-            HY.disconnect()
+          return LO.observe(yO), LO.observe(EO), () => {
+            LO.disconnect()
           }
-        }), [YY]), (0, uY.useLayoutEffect)((() => {
-          vY("measureIcons")
-        }), [bY, QY]), (0, uY.useLayoutEffect)((() => {
-          const QY = YY.current;
-          QY && 0 !== QY.offsetWidth && ("measureIcons" === HY ? (qY.current = QY.offsetHeight, vY("measureNames")) : "measureNames" === HY && vY(QY.offsetHeight > qY.current || QY.scrollWidth > QY.clientWidth + 1 ? "icons" : "names"))
-        }), [HY, bY, YY]), "names" === HY || "measureNames" === HY
-      }(NY, [...IY, FY && "manageLobby", tY.editable && "editQuickBuy", EY && "editing"].join()), nY = null === (bY = UY.find((YY => YY.categoryKey === BY))) || void 0 === bY ? void 0 : bY.tab, MY = (0, Ub.y)(null !== nY && void 0 !== nY ? nY : null), aY = qY[BY].items, XY = (0, Ub.l)(aY), TY = (0, Ub.I)(aY), RY = (0, Ub.N)(qY, BY, GY), SY = YY => yY(YY, (0, ZY.e)(YY, null)), JY = YY => YY.currency ? null === pY || void 0 === pY ? void 0 : pY[YY.currency] : void 0, kY = (0, uY.useRef)({
-        props: YY,
-        items: aY,
-        selectedTab: nY
+        }), [OO]), (0, lO.useLayoutEffect)((() => {
+          zO("measureIcons")
+        }), [EO, yO]), (0, lO.useLayoutEffect)((() => {
+          const yO = OO.current;
+          yO && 0 !== yO.offsetWidth && ("measureIcons" === LO ? (nO.current = yO.offsetHeight, zO("measureNames")) : "measureNames" === LO && zO(yO.offsetHeight > nO.current || yO.scrollWidth > yO.clientWidth + 1 ? "icons" : "names"))
+        }), [LO, EO, OO]), "names" === LO || "measureNames" === LO
+      }(IO, [...YO, wO && "manageLobby", qO.editable && "editQuickBuy", xO && "editing"].join()), aO = null === (EO = NO.find((OO => OO.categoryKey === dO))) || void 0 === EO ? void 0 : EO.tab, CO = (0, NE.t)(null !== aO && void 0 !== aO ? aO : null), PO = nO[dO].items, rO = (0, NE.i)(PO), WO = (0, NE.H)(PO), AO = (0, NE.K)(nO, dO, KO), eO = OO => HO(OO, (0, hO.b)(OO, null)), SO = OO => OO.currency ? null === QO || void 0 === QO ? void 0 : QO[OO.currency] : void 0, MO = (0, lO.useRef)({
+        props: OO,
+        items: PO,
+        selectedTab: aO
       });
-      kY.current = {
-        props: YY,
-        items: aY,
-        selectedTab: nY
-      }, (0, uY.useEffect)((() => {
-        var YY;
-        null === (YY = jY.current) || void 0 === YY || YY.scrollTo({
+      MO.current = {
+        props: OO,
+        items: PO,
+        selectedTab: aO
+      }, (0, lO.useEffect)((() => {
+        var OO;
+        null === (OO = vO.current) || void 0 === OO || OO.scrollTo({
           top: 0
-        }), wY(null)
-      }), [BY]), (0, Eb.b)((YY => !KY && xl.includes(YY.code) && !YY.ctrlKey && !YY.altKey && !YY.metaKey && !(0, Ob.isTypingInInput)()), (YY => {
-        var QY, bY;
-        (YY.stopPropagation(), YY.repeat) || (null === (QY = jY.current) || void 0 === QY || null === (bY = QY.querySelector(`.BedwarsTile[data-key-code="${YY.code}"]`)) || void 0 === bY || bY.click())
+        }), mO(null)
+      }), [dO]), (0, xE.d)((OO => !DO && bk.includes(OO.code) && !OO.ctrlKey && !OO.altKey && !OO.metaKey && !(0, TE.isTypingInInput)()), (OO => {
+        var yO, EO;
+        (OO.stopPropagation(), OO.repeat) || (null === (yO = vO.current) || void 0 === yO || null === (EO = yO.querySelector(`.BedwarsTile[data-key-code="${OO.code}"]`)) || void 0 === EO || EO.click())
       }));
-      const YQ = YY => {
-          zY((QY => [...QY, YY]))
+      const Oy = OO => {
+          oO((yO => [...yO, OO]))
         },
-        QQ = {
-          attempt: (YY, QY, bY) => {
+        yy = {
+          attempt: (OO, yO, EO) => {
             const {
-              props: lY,
-              items: HY,
-              selectedTab: vY
-            } = kY.current, qY = HY[YY];
-            if (!qY) return !1;
-            if (bY && lY.awaitingPurchase) return !0;
-            const BY = (0, ZY.e)(qY, null),
-              VY = (0, Ub.J)(qY, lY.canAfford(qY, BY));
-            if ("buy" !== VY) return QY.animate([{
+              props: kO,
+              items: LO,
+              selectedTab: zO
+            } = MO.current, nO = LO[OO];
+            if (!nO) return !1;
+            if (EO && kO.awaitingPurchase) return !0;
+            const dO = (0, hO.b)(nO, null),
+              BO = (0, NE.J)(nO, kO.canAfford(nO, dO));
+            if ("buy" !== BO) return yO.animate([{
               translate: "0"
             }, {
               translate: "-6px"
@@ -6473,926 +6473,926 @@ export const modules = {
               translate: "0"
             }], {
               duration: 420
-            }), "short" === VY && qY.currency && YQ({
-              id: cY.current++,
-              currency: qY.currency,
+            }), "short" === BO && nO.currency && Oy({
+              id: JO.current++,
+              currency: nO.currency,
               amount: null
             }), !1;
-            lY.buy(YY, qY), QY.animate([{
+            kO.buy(OO, nO), yO.animate([{
               filter: "brightness(1.7)"
             }, {
               filter: "brightness(1)"
             }], {
               duration: 450
-            }), qY.currency && BY > 0 && YQ({
-              id: cY.current++,
-              currency: qY.currency,
-              amount: BY
+            }), nO.currency && dO > 0 && Oy({
+              id: JO.current++,
+              currency: nO.currency,
+              amount: dO
             });
-            const yY = QY.querySelector(".BedwarsTileArtBox");
-            if (yY && vY && !Fl.includes(vY)) {
-              const YY = yY.getBoundingClientRect(),
-                QY = {
-                  id: cY.current++,
-                  item: qY,
-                  left: YY.left,
-                  top: YY.top,
-                  size: YY.width,
-                  drop: window.innerHeight - YY.top
+            const HO = yO.querySelector(".BedwarsTileArtBox");
+            if (HO && zO && !wk.includes(zO)) {
+              const OO = HO.getBoundingClientRect(),
+                yO = {
+                  id: JO.current++,
+                  item: nO,
+                  left: OO.left,
+                  top: OO.top,
+                  size: OO.width,
+                  drop: window.innerHeight - OO.top
                 };
-              WY((YY => [...YY, QY]))
+              uO((OO => [...OO, yO]))
             }
             return !0
           },
-          showTip: (YY, QY) => {
-            if (null === YY || null === QY) return void wY(null);
-            const bY = QY.getBoundingClientRect();
-            wY({
-              itemKey: YY,
-              left: bY.left + bY.width / 2,
-              top: bY.top,
-              bottom: bY.bottom
+          showTip: (OO, yO) => {
+            if (null === OO || null === yO) return void mO(null);
+            const EO = yO.getBoundingClientRect();
+            mO({
+              itemKey: OO,
+              left: EO.left + EO.width / 2,
+              top: EO.top,
+              bottom: EO.bottom
             })
           }
         },
-        bQ = (YY, QY, bY) => {
-          var lY;
-          const HY = aY[QY];
-          return (0, mY.jsx)(Jb, {
-            itemKey: QY,
-            keyCode: null !== (lY = xl[bY]) && void 0 !== lY ? lY : null,
-            touch: KY,
-            item: HY,
-            state: (0, Ub.J)(HY, SY(HY)),
-            currency: JY(HY),
-            waiting: fY,
-            actions: QQ
-          }, YY)
+        Ey = (OO, yO, EO) => {
+          var kO;
+          const LO = PO[yO];
+          return (0, fO.jsx)(SE, {
+            itemKey: yO,
+            keyCode: null !== (kO = bk[EO]) && void 0 !== kO ? kO : null,
+            touch: DO,
+            item: LO,
+            state: (0, NE.J)(LO, eO(LO)),
+            currency: SO(LO),
+            waiting: VO,
+            actions: yy
+          }, OO)
         },
-        lQ = tY.editable,
-        HQ = lQ && {
-          editing: null !== EY,
-          disabled: tY.saving,
+        ky = qO.editable,
+        Ly = ky && {
+          editing: null !== xO,
+          disabled: qO.saving,
           toggle: () => {
-            null === EY ? tY.start() : tY.finish(), VY(lQ.categoryKey)
+            null === xO ? qO.start() : qO.finish(), BO(ky.categoryKey)
           }
         },
-        vQ = hY ? aY[hY.itemKey] : void 0;
-      (0, ol.k)(void 0 !== vQ, wY);
-      const qQ = {
-        "--bwRows": LY,
-        "--bwCols": AY.columns,
-        "--bwTileMinW": `${AY.minTileWidth}px`,
+        zy = pO ? PO[pO.itemKey] : void 0;
+      (0, gk.i)(void 0 !== zy, mO);
+      const ny = {
+        "--bwRows": FO,
+        "--bwCols": cO.columns,
+        "--bwTileMinW": `${cO.minTileWidth}px`,
         "--bwRepeat": "250ms"
       };
-      return (0, mY.jsxs)("div", {
-        className: vY()("BedwarsShopHost", {
-          BedwarsShopTouch: KY,
-          BedwarsShopScrolls: rY,
-          BedwarsShopFullTiles: AY.fullTiles
+      return (0, fO.jsxs)("div", {
+        className: zO()("BedwarsShopHost", {
+          BedwarsShopTouch: DO,
+          BedwarsShopScrolls: ZO,
+          BedwarsShopFullTiles: cO.fullTiles
         }),
-        style: qQ,
-        children: [(0, mY.jsxs)(lY.c, {
+        style: ny,
+        children: [(0, fO.jsxs)(kO.b, {
           level: 3,
           surface: "panel",
-          className: vY()("BedwarsShop", {
-            BedwarsShopEditing: EY
+          className: zO()("BedwarsShop", {
+            BedwarsShopEditing: xO
           }),
-          children: [(0, mY.jsx)("div", {
-            ref: DY,
+          children: [(0, fO.jsx)("div", {
+            ref: RO,
             className: "BedwarsShopClose"
-          }), (0, mY.jsxs)("header", {
-            ref: NY,
+          }), (0, fO.jsxs)("header", {
+            ref: IO,
             className: "BedwarsShopHead",
-            children: [(0, mY.jsx)(vl, {
-              tabs: UY,
-              labels: IY,
-              named: sY,
-              selectedCategoryKey: BY,
-              selectCategory: VY,
-              traderDot: eY,
-              disabled: YY => {
+            children: [(0, fO.jsx)(zk, {
+              tabs: NO,
+              labels: YO,
+              named: XO,
+              selectedCategoryKey: dO,
+              selectCategory: BO,
+              traderDot: UO,
+              disabled: OO => {
                 let {
-                  categoryKey: QY,
-                  tab: bY
-                } = YY;
-                return null !== EY && ! function(YY, QY) {
-                  return "quickBuy" === YY || Object.values(QY).some((YY => {
-                    var QY;
-                    return void 0 !== (null === (QY = YY.bedwars) || void 0 === QY ? void 0 : QY.pin)
+                  categoryKey: yO,
+                  tab: EO
+                } = OO;
+                return null !== xO && ! function(OO, yO) {
+                  return "quickBuy" === OO || Object.values(yO).some((OO => {
+                    var yO;
+                    return void 0 !== (null === (yO = OO.bedwars) || void 0 === yO ? void 0 : yO.pin)
                   }))
-                }(bY, qY[QY].items)
+                }(EO, nO[yO].items)
               },
-              editKey: HQ,
-              manageLobby: FY
-            }), EY && lQ && HQ && (0, mY.jsx)(nb, {
-              count: EY.length,
-              max: lQ.maxPins,
-              canReset: !Ib(EY, lQ.defaults),
+              editKey: Ly,
+              manageLobby: wO
+            }), xO && ky && Ly && (0, fO.jsx)(aE, {
+              count: xO.length,
+              max: ky.maxPins,
+              canReset: !YE(xO, ky.defaults),
               onReset: () => {
-                tY.setDraft([...lQ.defaults])
+                qO.setDraft([...ky.defaults])
               },
-              onDone: HQ.toggle
-            }), !EY && (0, mY.jsx)(Zl, {
-              currencyAmounts: pY,
-              fx: dY,
-              onFxEnd: YY => {
-                zY((QY => QY.filter((QY => QY.id !== YY))))
+              onDone: Ly.toggle
+            }), !xO && (0, fO.jsx)(hk, {
+              currencyAmounts: QO,
+              fx: jO,
+              onFxEnd: OO => {
+                oO((yO => yO.filter((yO => yO.id !== OO))))
               }
             })]
-          }), (0, mY.jsxs)(lY.c, {
+          }), (0, fO.jsxs)(kO.b, {
             level: 2,
             surface: "sunken",
             className: "BedwarsShopMain",
-            children: [(0, mY.jsx)("div", {
-              ref: jY,
+            children: [(0, fO.jsx)("div", {
+              ref: vO,
               className: "BedwarsShopWell",
               "data-pad-initial-area": !0,
               onScroll: () => {
-                wY(null)
+                mO(null)
               },
-              children: (0, mY.jsxs)("div", {
-                className: vY()("BedwarsShopWellInner", {
-                  BedwarsShopWellChipIn: (0, Ub.t)(aY)
+              children: (0, fO.jsxs)("div", {
+                className: zO()("BedwarsShopWellInner", {
+                  BedwarsShopWellChipIn: (0, NE.o)(PO)
                 }),
-                children: [MY && (0, mY.jsx)("div", {
+                children: [CO && (0, fO.jsx)("div", {
                   className: "BedwarsShopRows",
-                  children: oY()
-                }), XY.length > 0 && (0, mY.jsx)("div", {
+                  children: gO()
+                }), rO.length > 0 && (0, fO.jsx)("div", {
                   className: "BedwarsShopBoard",
                   style: {
-                    "--bwStats": XY.length
+                    "--bwStats": rO.length
                   },
-                  children: XY.map(((YY, QY) => {
+                  children: rO.map(((OO, yO) => {
                     let {
-                      stat: bY,
-                      itemKey: lY
-                    } = YY;
-                    return bQ(bY, lY, QY)
+                      stat: EO,
+                      itemKey: kO
+                    } = OO;
+                    return Ey(EO, kO, yO)
                   }))
-                }), EY && lQ && !MY && (0, mY.jsx)(Ql, {
-                  shopInfo: qY,
-                  categoryKey: BY,
-                  editable: lQ,
-                  draft: EY,
-                  setDraft: tY.setDraft,
-                  touch: KY,
-                  tileStateOf: YY => (0, Ub.J)(YY, SY(YY)),
-                  currencyOf: JY,
-                  keyCodes: xl
-                }, BY), !EY && !MY && (0, mY.jsx)("div", {
-                  className: vY()("BedwarsShopGrid", {
-                    BedwarsShopGridTransposed: null !== RY
+                }), xO && ky && !CO && (0, fO.jsx)(yk, {
+                  shopInfo: nO,
+                  categoryKey: dO,
+                  editable: ky,
+                  draft: xO,
+                  setDraft: qO.setDraft,
+                  touch: DO,
+                  tileStateOf: OO => (0, NE.J)(OO, eO(OO)),
+                  currencyOf: SO,
+                  keyCodes: bk
+                }, dO), !xO && !CO && (0, fO.jsx)("div", {
+                  className: zO()("BedwarsShopGrid", {
+                    BedwarsShopGridTransposed: null !== AO
                   }),
-                  style: null === RY ? void 0 : {
-                    "--bwGridRows": RY
+                  style: null === AO ? void 0 : {
+                    "--bwGridRows": AO
                   },
-                  children: TY.map(((YY, QY) => bQ(YY, YY, XY.length + QY)))
+                  children: WO.map(((OO, yO) => Ey(OO, OO, rO.length + yO)))
                 })]
               })
-            }), (0, mY.jsx)(Bl, {
-              scrollerRef: jY
+            }), (0, fO.jsx)(dk, {
+              scrollerRef: vO
             })]
-          }), CY]
-        }), hY && vQ && (0, mY.jsxs)(lY.c, {
+          }), tO]
+        }), pO && zy && (0, fO.jsxs)(kO.b, {
           level: 3,
           surface: "page",
-          className: vY()("BedwarsShopTip", {
-            BedwarsShopTipBelow: hY.top < 120
+          className: zO()("BedwarsShopTip", {
+            BedwarsShopTipBelow: pO.top < 120
           }),
           style: {
-            "--bwTipX": `${hY.left}px`,
-            top: hY.top < 120 ? hY.bottom : hY.top
+            "--bwTipX": `${pO.left}px`,
+            top: pO.top < 120 ? pO.bottom : pO.top
           },
-          children: [(0, mY.jsx)("b", {
-            children: (0, mY.jsx)(gY.b, {
-              text: null !== (HY = vQ.customTitle) && void 0 !== HY ? HY : hY.itemKey
+          children: [(0, fO.jsx)("b", {
+            children: (0, fO.jsx)(sO.b, {
+              text: null !== (LO = zy.customTitle) && void 0 !== LO ? LO : pO.itemKey
             })
-          }), (0, mY.jsx)(gY.b, {
-            text: vQ.description
+          }), (0, fO.jsx)(sO.b, {
+            text: zy.description
           })]
-        }), iY.map((YY => (0, mY.jsx)("span", {
+        }), iO.map((OO => (0, fO.jsx)("span", {
           className: "BedwarsShopFlyer",
           style: {
-            left: YY.left,
-            top: YY.top,
-            width: YY.size,
-            height: YY.size,
-            "--bwDrop": `${YY.drop}px`
+            left: OO.left,
+            top: OO.top,
+            width: OO.size,
+            height: OO.size,
+            "--bwDrop": `${OO.drop}px`
           },
           onAnimationEnd: () => {
-            WY((QY => QY.filter((QY => QY.id !== YY.id))))
+            uO((yO => yO.filter((yO => yO.id !== OO.id))))
           },
-          children: YY.item.image && (0, mY.jsx)(PY, {
-            item: YY.item
+          children: OO.item.image && (0, fO.jsx)(GO, {
+            item: OO.item
           })
-        }, YY.id)))]
+        }, OO.id)))]
       })
     }
 
-    function el(YY) {
+    function Uk(OO) {
       let {
-        currency: QY,
-        info: bY,
-        smaller: lY,
-        show: HY
-      } = YY;
-      const qY = (0, uY.useRef)(null);
-      (0, yl.k)(QY, qY, HY);
-      const BY = (0, yl.m)(QY, bY.amount);
-      return (0, mY.jsxs)("div", {
-        className: vY()("ShopCurrencyDiv", {
-          SmallText: lY
+        currency: yO,
+        info: EO,
+        smaller: kO,
+        show: LO
+      } = OO;
+      const nO = (0, lO.useRef)(null);
+      (0, Hk.g)(yO, nO, LO);
+      const dO = (0, Hk.h)(yO, EO.amount);
+      return (0, fO.jsxs)("div", {
+        className: zO()("ShopCurrencyDiv", {
+          SmallText: kO
         }),
-        children: [(0, mY.jsxs)("div", {
+        children: [(0, fO.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, mY.jsx)("div", {
-            ref: qY,
+          children: [(0, fO.jsx)("div", {
+            ref: nO,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: bY.iconColour
+              color: EO.iconColour
             },
-            children: (0, mY.jsx)(Lb, {
-              iconName: bY.icon
+            children: (0, fO.jsx)(FE, {
+              iconName: EO.icon
             })
-          }), "\xa0", (0, Vl.c)(BY, 6)]
-        }), void 0 !== bY.subtext && bY.subtext.length > 0 && (0, mY.jsx)("div", {
+          }), "\xa0", (0, Bk.b)(dO, 6)]
+        }), void 0 !== EO.subtext && EO.subtext.length > 0 && (0, fO.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, mY.jsx)(gY.b, {
-            text: bY.subtext
+          children: (0, fO.jsx)(sO.b, {
+            text: EO.subtext
           })
         })]
       })
     }
-    var Dl = bY(802);
-    class Gl {
-      constructor(YY) {
-        this.info = YY
+    var Rk = EO(741);
+    class Kk {
+      constructor(OO) {
+        this.info = OO
       }
-      static fromShopInfo(YY) {
-        const QY = {};
-        for (const bY in YY) {
-          const lY = !0 === YY[bY].redDot && !0 !== YY[bY].forceRemoveRedDot;
-          QY[bY] = {
-            redDot: lY,
+      static fromShopInfo(OO) {
+        const yO = {};
+        for (const EO in OO) {
+          const kO = !0 === OO[EO].redDot && !0 !== OO[EO].forceRemoveRedDot;
+          yO[EO] = {
+            redDot: kO,
             items: {}
           };
-          for (const HY in YY[bY].items) {
-            const lY = YY[bY].items[HY],
-              vY = !0 === lY.redDot && !0 !== lY.forceRemoveRedDot;
-            QY[bY].items[HY] = {
-              redDot: vY
+          for (const LO in OO[EO].items) {
+            const kO = OO[EO].items[LO],
+              zO = !0 === kO.redDot && !0 !== kO.forceRemoveRedDot;
+            yO[EO].items[LO] = {
+              redDot: zO
             }
           }
         }
-        return new Gl(QY)
+        return new Kk(yO)
       }
       anyCategoryHasRedDots() {
-        for (const YY in this.info)
-          if (this.categoryHasRedDot(YY)) return !0;
+        for (const OO in this.info)
+          if (this.categoryHasRedDot(OO)) return !0;
         return !1
       }
-      doesCategoryExist(YY) {
-        return !(0, DY.E)(this.info[YY])
+      doesCategoryExist(OO) {
+        return !(0, RO.C)(this.info[OO])
       }
-      categoryHasRedDot(YY) {
-        return !0 === this.info[YY].redDot
+      categoryHasRedDot(OO) {
+        return !0 === this.info[OO].redDot
       }
-      updateCategoryRedDot(YY, QY) {
-        this.info[YY].redDot = QY
+      updateCategoryRedDot(OO, yO) {
+        this.info[OO].redDot = yO
       }
-      doesItemExist(YY, QY) {
-        return this.doesCategoryExist(YY) && !(0, DY.E)(this.info[YY].items[QY])
+      doesItemExist(OO, yO) {
+        return this.doesCategoryExist(OO) && !(0, RO.C)(this.info[OO].items[yO])
       }
-      itemHasRedDot(YY, QY) {
-        return !0 === this.info[YY].items[QY].redDot
+      itemHasRedDot(OO, yO) {
+        return !0 === this.info[OO].items[yO].redDot
       }
-      updateItemRedDot(YY, QY, bY) {
-        this.info[YY].items[QY].redDot = bY
+      updateItemRedDot(OO, yO, EO) {
+        this.info[OO].items[yO].redDot = EO
       }
       shallowCopy() {
-        return new Gl(this.info)
+        return new Kk(this.info)
       }
     }
 
-    function Al(YY, QY) {
-      return `${YY}\x1f${QY}`
+    function ck(OO, yO) {
+      return `${OO}\x1f${yO}`
     }
 
-    function Ll(YY, QY, bY) {
-      const lY = Gl.fromShopInfo(YY);
-      for (const BY in YY) {
-        var HY;
-        if (bY.doesCategoryExist(BY)) {
-          (null === (HY = QY[BY]) || void 0 === HY ? void 0 : HY.redDot) === YY[BY].redDot && lY.updateCategoryRedDot(BY, bY.categoryHasRedDot(BY));
-          for (const HY in YY[BY].items) {
-            var vY, qY;
-            bY.doesItemExist(BY, HY) && ((null === (vY = QY[BY]) || void 0 === vY || null === (qY = vY.items[HY]) || void 0 === qY ? void 0 : qY.redDot) === YY[BY].items[HY].redDot && lY.updateItemRedDot(BY, HY, bY.itemHasRedDot(BY, HY)))
+    function Fk(OO, yO, EO) {
+      const kO = Kk.fromShopInfo(OO);
+      for (const dO in OO) {
+        var LO;
+        if (EO.doesCategoryExist(dO)) {
+          (null === (LO = yO[dO]) || void 0 === LO ? void 0 : LO.redDot) === OO[dO].redDot && kO.updateCategoryRedDot(dO, EO.categoryHasRedDot(dO));
+          for (const LO in OO[dO].items) {
+            var zO, nO;
+            EO.doesItemExist(dO, LO) && ((null === (zO = yO[dO]) || void 0 === zO || null === (nO = zO.items[LO]) || void 0 === nO ? void 0 : nO.redDot) === OO[dO].items[LO].redDot && kO.updateItemRedDot(dO, LO, EO.itemHasRedDot(dO, LO)))
           }
         }
       }
-      return lY
+      return kO
     }
 
-    function ml(YY, QY, bY, lY, HY) {
-      if (null !== QY && !lY) return QY;
-      if (null === bY || !YY[bY] || HY && !lY) {
-        const QY = (0, Ub.p)(YY);
-        return QY.length > 0 ? QY[0] : null
+    function fk(OO, yO, EO, kO, LO) {
+      if (null !== yO && !kO) return yO;
+      if (null === EO || !OO[EO] || LO && !kO) {
+        const yO = (0, NE.k)(OO);
+        return yO.length > 0 ? yO[0] : null
       }
-      return bY
+      return EO
     }
 
-    function Pl(YY, QY, bY) {
-      if ((0, DY.E)(YY) || 0 === Object.keys(YY).length) return {
+    function Gk(OO, yO, EO) {
+      if ((0, RO.C)(OO) || 0 === Object.keys(OO).length) return {
         shopInfo: {},
-        redDotInfo: Gl.fromShopInfo({}),
+        redDotInfo: Kk.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: lY,
-        autoSelectCategory: HY
-      } = function(YY) {
-        const QY = Dl.siteUsedData[Dl.siteUsed].adConfig.showRewardedAds,
-          bY = {};
-        let lY = null;
-        for (const HY in YY) {
-          const vY = YY[HY],
-            qY = {};
-          let BY = !1;
-          for (const YY in vY.items) {
-            const bY = vY.items[YY];
-            (0, ZY.n)(bY, QY) && (qY[YY] = bY, BY = !0)
+        shopInfo: kO,
+        autoSelectCategory: LO
+      } = function(OO) {
+        const yO = Rk.siteUsedData[Rk.siteUsed].adConfig.showRewardedAds,
+          EO = {};
+        let kO = null;
+        for (const LO in OO) {
+          const zO = OO[LO],
+            nO = {};
+          let dO = !1;
+          for (const OO in zO.items) {
+            const EO = zO.items[OO];
+            (0, hO.e)(EO, yO) && (nO[OO] = EO, dO = !0)
           }
-          BY && (bY[HY] = {
-            ...vY,
-            items: qY
-          }, !0 === vY.autoSelectCategory && (lY = HY))
+          dO && (EO[LO] = {
+            ...zO,
+            items: nO
+          }, !0 === zO.autoSelectCategory && (kO = LO))
         }
         return {
-          shopInfo: bY,
-          autoSelectCategory: lY
+          shopInfo: EO,
+          autoSelectCategory: kO
         }
-      }(YY);
+      }(OO);
       return {
-        shopInfo: lY,
-        redDotInfo: Ll(lY, QY.shopInfo, QY.redDotInfo),
-        selectedCategoryKey: ml(lY, HY, QY.selectedCategoryKey, bY, (0, Ub.x)(lY) && !(0, Ub.x)(QY.shopInfo))
+        shopInfo: kO,
+        redDotInfo: Fk(kO, yO.shopInfo, yO.redDotInfo),
+        selectedCategoryKey: fk(kO, LO, yO.selectedCategoryKey, EO, (0, NE.q)(kO) && !(0, NE.q)(yO.shopInfo))
       }
     }
 
-    function rl(YY, QY, bY, lY, HY) {
-      const vY = {},
-        qY = (YY, QY, qY, BY) => {
-          var VY, yY;
-          const pY = Al(YY, QY),
-            fY = null !== (VY = bY[pY]) && void 0 !== VY ? VY : bY[QY];
-          if (null !== (yY = BY.userInput) && void 0 !== yY && yY.type) switch (BY.userInput.type) {
+    function Zk(OO, yO, EO, kO, LO) {
+      const zO = {},
+        nO = (OO, yO, nO, dO) => {
+          var BO, HO;
+          const QO = ck(OO, yO),
+            VO = null !== (BO = EO[QO]) && void 0 !== BO ? BO : EO[yO];
+          if (null !== (HO = dO.userInput) && void 0 !== HO && HO.type) switch (dO.userInput.type) {
             case "dropdown": {
-              var CY;
-              const YY = !fY || !BY.userInput.dropdownOptions.some((YY => (0, ZY.i)(YY) === fY)),
-                QY = BY.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === qY || void 0 === qY || null === (CY = qY.userInput) || void 0 === CY ? void 0 : CY.type) || JSON.stringify(qY.userInput.dropdownOptions) !== JSON.stringify(BY.userInput.dropdownOptions)),
-                bY = BY.userInput,
-                lY = !(0, DY.E)(bY.initialValue) && bY.dropdownOptions.some((YY => (0, ZY.i)(YY) === bY.initialValue));
-              var oY;
-              if (YY || QY)
-                if (lY) vY[pY] = null !== (oY = BY.userInput.initialValue) && void 0 !== oY ? oY : null;
-                else BY.userInput.dropdownOptions.length > 0 ? vY[pY] = (0, ZY.i)(BY.userInput.dropdownOptions[0]) : vY[pY] = null;
-              else vY[pY] = fY;
+              var tO;
+              const OO = !VO || !dO.userInput.dropdownOptions.some((OO => (0, hO.c)(OO) === VO)),
+                yO = dO.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === nO || void 0 === nO || null === (tO = nO.userInput) || void 0 === tO ? void 0 : tO.type) || JSON.stringify(nO.userInput.dropdownOptions) !== JSON.stringify(dO.userInput.dropdownOptions)),
+                EO = dO.userInput,
+                kO = !(0, RO.C)(EO.initialValue) && EO.dropdownOptions.some((OO => (0, hO.c)(OO) === EO.initialValue));
+              var gO;
+              if (OO || yO)
+                if (kO) zO[QO] = null !== (gO = dO.userInput.initialValue) && void 0 !== gO ? gO : null;
+                else dO.userInput.dropdownOptions.length > 0 ? zO[QO] = (0, hO.c)(dO.userInput.dropdownOptions[0]) : zO[QO] = null;
+              else zO[QO] = VO;
               return
             }
             case "text":
             case "number":
-              var FY, xY, KY;
-              if ((null === qY || void 0 === qY ? void 0 : qY.userInput) !== BY.userInput) vY[pY] = null !== (FY = null !== (xY = BY.userInput.initialValue) && void 0 !== xY ? xY : fY) && void 0 !== FY ? FY : "";
-              else vY[pY] = null !== (KY = null !== fY && void 0 !== fY ? fY : BY.userInput.initialValue) && void 0 !== KY ? KY : "";
+              var wO, bO, DO;
+              if ((null === nO || void 0 === nO ? void 0 : nO.userInput) !== dO.userInput) zO[QO] = null !== (wO = null !== (bO = dO.userInput.initialValue) && void 0 !== bO ? bO : VO) && void 0 !== wO ? wO : "";
+              else zO[QO] = null !== (DO = null !== VO && void 0 !== VO ? VO : dO.userInput.initialValue) && void 0 !== DO ? DO : "";
               return;
             case "color":
-              var eY, GY, AY;
-              if ((null === qY || void 0 === qY ? void 0 : qY.userInput) !== BY.userInput) vY[pY] = null !== (eY = null !== (GY = BY.userInput.initialValue) && void 0 !== GY ? GY : fY) && void 0 !== eY ? eY : "#000000";
-              else vY[pY] = null !== (AY = null !== fY && void 0 !== fY ? fY : BY.userInput.initialValue) && void 0 !== AY ? AY : "#000000";
+              var UO, KO, cO;
+              if ((null === nO || void 0 === nO ? void 0 : nO.userInput) !== dO.userInput) zO[QO] = null !== (UO = null !== (KO = dO.userInput.initialValue) && void 0 !== KO ? KO : VO) && void 0 !== UO ? UO : "#000000";
+              else zO[QO] = null !== (cO = null !== VO && void 0 !== VO ? VO : dO.userInput.initialValue) && void 0 !== cO ? cO : "#000000";
               return;
             case "player": {
-              const YY = (0, ZY.l)(lY, HY, BY.userInput);
-              return void(fY && YY.includes(fY) ? vY[pY] = fY : vY[pY] = YY.length > 0 ? YY[0] : null)
+              const OO = (0, hO.d)(kO, LO, dO.userInput);
+              return void(VO && OO.includes(VO) ? zO[QO] = VO : zO[QO] = OO.length > 0 ? OO[0] : null)
             }
           }
         };
-      for (const VY in YY)
-        for (const bY in YY[VY].items) {
-          var BY;
-          const lY = YY[VY].items[bY];
-          qY(VY, bY, null === (BY = QY[VY]) || void 0 === BY ? void 0 : BY.items[bY], lY)
+      for (const BO in OO)
+        for (const EO in OO[BO].items) {
+          var dO;
+          const kO = OO[BO].items[EO];
+          nO(BO, EO, null === (dO = yO[BO]) || void 0 === dO ? void 0 : dO.items[EO], kO)
         }
-      return vY
+      return zO
     }
-    const jl = (0, uY.memo)((function(YY) {
+    const vk = (0, lO.memo)((function(OO) {
       let {
-        show: QY,
-        LegacySidebar: bY
-      } = YY;
+        show: yO,
+        LegacySidebar: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, OY.B)(), yY = (0, CY.h)("players", dl), pY = (0, CY.h)("players", gl), DY = (0, NY.b)(), [GY, AY] = (0, uY.useState)({
+        t: LO
+      } = (0, TO.B)(), HO = (0, tO.h)("players", jk), QO = (0, tO.h)("players", sk), RO = (0, IO.e)(), [KO, cO] = (0, lO.useState)({
         shopInfo: {},
         userInputsPerItem: {},
-        redDotInfo: Gl.fromShopInfo({}),
+        redDotInfo: Kk.fromShopInfo({}),
         currencyAmounts: {},
         selectedCategoryKey: null,
         onBoughtInfo: null,
         awaitingPurchase: !1
-      }), LY = (0, uY.useRef)(""), rY = (0, uY.useRef)(null), iY = (0, uY.useRef)(0), WY = (0, uY.useRef)(void 0), tY = (0, uY.useRef)(null), nY = (0, uY.useRef)(GY), MY = (0, uY.useRef)(null), aY = (0, uY.useRef)(!1), XY = GY.redDotInfo.anyCategoryHasRedDots(), [TY, RY] = (0, uY.useState)(null), SY = (0, uY.useRef)(!1);
-      let JY = !1,
-        kY = 0,
-        YQ = 0;
-      if (GY.currencyAmounts) {
-        for (const YY in GY.currencyAmounts) {
-          var QQ;
-          const QY = GY.currencyAmounts[YY];
-          QY.hidden || (kY++, (null === (QQ = QY.subtext) || void 0 === QQ ? void 0 : QQ.length) > 0 && YQ++)
+      }), FO = (0, lO.useRef)(""), ZO = (0, lO.useRef)(null), iO = (0, lO.useRef)(0), uO = (0, lO.useRef)(void 0), qO = (0, lO.useRef)(null), aO = (0, lO.useRef)(KO), CO = (0, lO.useRef)(null), PO = (0, lO.useRef)(!1), rO = KO.redDotInfo.anyCategoryHasRedDots(), [WO, AO] = (0, lO.useState)(null), eO = (0, lO.useRef)(!1);
+      let SO = !1,
+        MO = 0,
+        Oy = 0;
+      if (KO.currencyAmounts) {
+        for (const OO in KO.currencyAmounts) {
+          var yy;
+          const yO = KO.currencyAmounts[OO];
+          yO.hidden || (MO++, (null === (yy = yO.subtext) || void 0 === yy ? void 0 : yy.length) > 0 && Oy++)
         }
-        JY = kY + YQ > 4
-      }(0, uY.useEffect)((() => {
-        jY.n.Rp("showShopIconRedDot", XY, !0)
-      }), [XY]), (0, uY.useEffect)((() => {
-        fY.gameBridge.send("setShopOpen", QY), QY || (clearTimeout(WY.current), AY((YY => YY.awaitingPurchase ? {
-          ...YY,
+        SO = MO + Oy > 4
+      }(0, lO.useEffect)((() => {
+        vO.l.Bh("showShopIconRedDot", rO, !0)
+      }), [rO]), (0, lO.useEffect)((() => {
+        VO.gameBridge.send("setShopOpen", yO), yO || (clearTimeout(uO.current), cO((OO => OO.awaitingPurchase ? {
+          ...OO,
           awaitingPurchase: !1
-        } : YY)))
-      }), [QY]), (0, uY.useEffect)((() => () => {
-        fY.gameBridge.send("setShopOpen", !1), clearTimeout(WY.current)
-      }), []), (0, uY.useEffect)((() => {
-        var YY;
-        nY.current = GY, (0, sb.c)((null !== (YY = MY.current) && void 0 !== YY ? YY : GY).shopInfo, GY.currencyAmounts)
-      }), [GY]), (0, uY.useEffect)((() => {
-        if (null === TY) return;
-        return (0, EY.b)("pointerdown", (YY => {
-          const QY = YY.target;
-          null !== QY && void 0 !== QY && QY.closest(".ShopItem") || RY(null)
+        } : OO)))
+      }), [yO]), (0, lO.useEffect)((() => () => {
+        VO.gameBridge.send("setShopOpen", !1), clearTimeout(uO.current)
+      }), []), (0, lO.useEffect)((() => {
+        var OO;
+        aO.current = KO, (0, XE.c)((null !== (OO = CO.current) && void 0 !== OO ? OO : KO).shopInfo, KO.currencyAmounts)
+      }), [KO]), (0, lO.useEffect)((() => {
+        if (null === WO) return;
+        return (0, xO.c)("pointerdown", (OO => {
+          const yO = OO.target;
+          null !== yO && void 0 !== yO && yO.closest(".ShopItem") || AO(null)
         }))
-      }), [TY]);
-      const bQ = YY => {
-          AY((QY => ({
-            ...QY,
-            ...YY
+      }), [WO]);
+      const Ey = OO => {
+          cO((yO => ({
+            ...yO,
+            ...OO
           })))
         },
-        lQ = YY => {
-          var QY;
-          clearTimeout(null === (QY = GY.onBoughtInfo) || void 0 === QY ? void 0 : QY.timeout);
-          const bY = setTimeout((() => {
-            bQ({
+        ky = OO => {
+          var yO;
+          clearTimeout(null === (yO = KO.onBoughtInfo) || void 0 === yO ? void 0 : yO.timeout);
+          const EO = setTimeout((() => {
+            Ey({
               onBoughtInfo: null
             })
-          }), sY.b);
-          LY.current = YY, bQ({
+          }), XO.b);
+          FO.current = OO, Ey({
             onBoughtInfo: {
-              text: YY,
-              timeout: bY,
-              categoryKey: rY.current
+              text: OO,
+              timeout: EO,
+              categoryKey: ZO.current
             }
           })
         },
-        HQ = YY => {
-          const QY = Pl(YY, GY, !0);
-          return (0 === Object.keys(QY.shopInfo).length || aY.current && !(0, Ub.x)(QY.shopInfo)) && qY.c.closePage(VY.n.SHOP), {
-            ...QY,
-            userInputsPerItem: rl(QY.shopInfo, GY.shopInfo, GY.userInputsPerItem, yY, pY)
+        Ly = OO => {
+          const yO = Gk(OO, KO, !0);
+          return (0 === Object.keys(yO.shopInfo).length || PO.current && !(0, NE.q)(yO.shopInfo)) && nO.c.closePage(BO.m.SHOP), {
+            ...yO,
+            userInputsPerItem: Zk(yO.shopInfo, KO.shopInfo, KO.userInputsPerItem, HO, QO)
           }
         },
-        vQ = () => {
-          var YY;
-          return null !== (YY = MY.current) && void 0 !== YY ? YY : GY
+        zy = () => {
+          var OO;
+          return null !== (OO = CO.current) && void 0 !== OO ? OO : KO
         },
-        qQ = YY => {
-          const QY = vQ(),
-            bY = Pl(YY, QY, !1);
-          MY.current = bY, (0, sb.c)(bY.shopInfo, nY.current.currencyAmounts);
-          const lY = bY.redDotInfo.anyCategoryHasRedDots();
-          lY !== QY.redDotInfo.anyCategoryHasRedDots() && jY.n.Rp("showShopIconRedDot", lY, !0)
+        ny = OO => {
+          const yO = zy(),
+            EO = Gk(OO, yO, !1);
+          CO.current = EO, (0, XE.c)(EO.shopInfo, aO.current.currencyAmounts);
+          const kO = EO.redDotInfo.anyCategoryHasRedDots();
+          kO !== yO.redDotInfo.anyCategoryHasRedDots() && vO.l.Bh("showShopIconRedDot", kO, !0)
         },
-        BQ = () => {
-          const YY = MY.current;
-          null !== YY && (MY.current = null, AY((QY => {
-            const bY = rl(YY.shopInfo, QY.shopInfo, QY.userInputsPerItem, yY, pY);
+        dy = () => {
+          const OO = CO.current;
+          null !== OO && (CO.current = null, cO((yO => {
+            const EO = Zk(OO.shopInfo, yO.shopInfo, yO.userInputsPerItem, HO, QO);
             return {
-              ...QY,
-              ...YY,
-              userInputsPerItem: bY
+              ...yO,
+              ...OO,
+              userInputsPerItem: EO
             }
           })))
         },
-        VQ = (YY, QY, bY) => {
-          const lY = GY.selectedCategoryKey,
-            HY = Al(lY, YY),
-            vY = null !== bY && void 0 !== bY ? bY : GY.userInputsPerItem[HY],
-            qY = {
-              categoryKey: lY,
-              itemKey: YY,
-              userInput: vY
+        By = (OO, yO, EO) => {
+          const kO = KO.selectedCategoryKey,
+            LO = ck(kO, OO),
+            zO = null !== EO && void 0 !== EO ? EO : KO.userInputsPerItem[LO],
+            nO = {
+              categoryKey: kO,
+              itemKey: OO,
+              userInput: zO
             };
-          if (rY.current = lY, QY.isRewardedAd) {
-            if (Date.now() - iY.current < 5e3) return;
-            (0, KY.jb)((() => {
-              var bY, lY, vY;
+          if (ZO.current = kO, yO.isRewardedAd) {
+            if (Date.now() - iO.current < 5e3) return;
+            (0, DO.gb)((() => {
+              var EO, kO, zO;
               console.log("bought rewarded ad");
-              const BY = MY.current,
-                VY = (null !== BY && void 0 !== BY ? BY : nY.current).shopInfo,
-                yY = qY.categoryKey ? null === (bY = VY[qY.categoryKey]) || void 0 === bY ? void 0 : bY.items[YY] : null;
-              if (!yY || !yY.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (lY = QY.userInput) || void 0 === lY ? void 0 : lY.type) === (null === yY || void 0 === yY || null === (vY = yY.userInput) || void 0 === vY ? void 0 : vY.type))) return void console.warn("Shop item input type changed, early out");
+              const dO = CO.current,
+                BO = (null !== dO && void 0 !== dO ? dO : aO.current).shopInfo,
+                HO = nO.categoryKey ? null === (EO = BO[nO.categoryKey]) || void 0 === EO ? void 0 : EO.items[OO] : null;
+              if (!HO || !HO.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (kO = yO.userInput) || void 0 === kO ? void 0 : kO.type) === (null === HO || void 0 === HO || null === (zO = HO.userInput) || void 0 === zO ? void 0 : zO.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: pY,
-                userInputsPerItem: ZY
-              } = nY.current, CY = fQ.current;
-              qY.userInput = (null === BY ? ZY : rl(BY.shopInfo, pY, ZY, CY.playerIds, CY.localPlayerId))[HY], fY.gameBridge.send("buyShopItem", qY), QY.onBoughtMessage && lQ(QY.onBoughtMessage)
-            })), iY.current = Date.now()
+                shopInfo: QO,
+                userInputsPerItem: hO
+              } = aO.current, tO = Vy.current;
+              nO.userInput = (null === dO ? hO : Zk(dO.shopInfo, QO, hO, tO.playerIds, tO.localPlayerId))[LO], VO.gameBridge.send("buyShopItem", nO), yO.onBoughtMessage && ky(yO.onBoughtMessage)
+            })), iO.current = Date.now()
           } else {
-            fY.gameBridge.send("buyShopItem", qY), bQ({
+            VO.gameBridge.send("buyShopItem", nO), Ey({
               awaitingPurchase: !0
-            }), clearTimeout(WY.current), WY.current = setTimeout((() => {
-              tY.current = null, bQ({
+            }), clearTimeout(uO.current), uO.current = setTimeout((() => {
+              qO.current = null, Ey({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const YY = (0, ZY.e)(QY, vY);
-            if (tY.current = null, !isNaN(YY) && (0, sY.j)(GY.currencyAmounts, QY.currency)) {
-              0 !== YY && (tY.current = {
-                currency: QY.currency,
-                amountBefore: GY.currencyAmounts[QY.currency].amount
+            const OO = (0, hO.b)(yO, zO);
+            if (qO.current = null, !isNaN(OO) && (0, XO.e)(KO.currencyAmounts, yO.currency)) {
+              0 !== OO && (qO.current = {
+                currency: yO.currency,
+                amountBefore: KO.currencyAmounts[yO.currency].amount
               });
-              const bY = {
-                ...GY.currencyAmounts
+              const EO = {
+                ...KO.currencyAmounts
               };
-              bY[QY.currency].amount -= YY, bQ({
-                currencyAmounts: bY
+              EO[yO.currency].amount -= OO, Ey({
+                currencyAmounts: EO
               })
             }
-            QY.onBoughtMessage && lQ(QY.onBoughtMessage)
+            yO.onBoughtMessage && ky(yO.onBoughtMessage)
           }
         },
-        yQ = (YY, QY) => {
-          if (null === QY || !YY.shopInfo[QY]) return YY;
-          let bY = YY.redDotInfo;
-          return bY.categoryHasRedDot(QY) && (bY.updateCategoryRedDot(QY, !1), bY = bY.shallowCopy()), {
-            ...YY,
-            selectedCategoryKey: QY,
-            redDotInfo: bY
+        Hy = (OO, yO) => {
+          if (null === yO || !OO.shopInfo[yO]) return OO;
+          let EO = OO.redDotInfo;
+          return EO.categoryHasRedDot(yO) && (EO.updateCategoryRedDot(yO, !1), EO = EO.shallowCopy()), {
+            ...OO,
+            selectedCategoryKey: yO,
+            redDotInfo: EO
           }
         },
-        ZQ = YY => {
-          BQ(), AY((QY => yQ(QY, YY)))
+        hy = OO => {
+          dy(), cO((yO => Hy(yO, OO)))
         };
-      (0, cY.e)(UY.j, (() => {
-        BQ(), AY((YY => {
-          const QY = (0, UY.l)((0, Ub.p)(YY.shopInfo), YY.selectedCategoryKey, (QY => (0, UY.i)(YY.shopInfo[QY].items)));
-          return QY === YY.selectedCategoryKey ? YY : yQ(YY, QY)
+      (0, JO.g)(NO.j, (() => {
+        dy(), cO((OO => {
+          const yO = (0, NO.n)((0, NE.k)(OO.shopInfo), OO.selectedCategoryKey, (yO => (0, NO.g)(OO.shopInfo[yO].items)));
+          return yO === OO.selectedCategoryKey ? OO : Hy(OO, yO)
         }))
-      })), (0, cY.e)("showShopFromServer", (YY => {
+      })), (0, JO.g)("showShopFromServer", (OO => {
         let {
-          toggle: bY,
-          aH: lY
-        } = YY;
-        const HY = 0 !== Object.keys(vQ().shopInfo).length;
-        lY && ZQ(lY), !HY || bY && QY ? qY.c.closePage(VY.n.SHOP) : qY.c.openPage(VY.n.SHOP)
-      })), (0, cY.e)(sY.n, (YY => {
-        ZQ(YY), qY.c.openPage(VY.n.SHOP)
-      })), (0, cY.e)("closeShopOnDamaged", (() => {
-        QY && qY.c.close()
-      })), (0, cY.e)("overShopInfo", (YY => {
-        lQ(YY)
-      })), (0, hY.h)("currencyAmounts", (YY => {
-        var QY;
-        const bY = tY.current;
-        bY && (null === YY || void 0 === YY || null === (QY = YY[bY.currency]) || void 0 === QY ? void 0 : QY.amount) === bY.amountBefore ? bQ({
-          currencyAmounts: YY
-        }) : (tY.current = null, bQ({
-          currencyAmounts: YY,
+          toggle: EO,
+          eL: kO
+        } = OO;
+        const LO = 0 !== Object.keys(zy().shopInfo).length;
+        kO && hy(kO), !LO || EO && yO ? nO.c.closePage(BO.m.SHOP) : nO.c.openPage(BO.m.SHOP)
+      })), (0, JO.g)(XO.h, (OO => {
+        hy(OO), nO.c.openPage(BO.m.SHOP)
+      })), (0, JO.g)("closeShopOnDamaged", (() => {
+        yO && nO.c.close()
+      })), (0, JO.g)("overShopInfo", (OO => {
+        ky(OO)
+      })), (0, pO.h)("currencyAmounts", (OO => {
+        var yO;
+        const EO = qO.current;
+        EO && (null === OO || void 0 === OO || null === (yO = OO[EO.currency]) || void 0 === yO ? void 0 : yO.amount) === EO.amountBefore ? Ey({
+          currencyAmounts: OO
+        }) : (qO.current = null, Ey({
+          currencyAmounts: OO,
           awaitingPurchase: !1
         }))
-      })), (0, hY.h)("shopInfo", (YY => {
-        QY ? bQ({
-          ...HQ(YY),
+      })), (0, pO.h)("shopInfo", (OO => {
+        yO ? Ey({
+          ...Ly(OO),
           awaitingPurchase: !1
-        }) : qQ(YY)
-      })), (0, uY.useLayoutEffect)((() => {
-        QY && (aY.current = (0, Ub.x)(vQ().shopInfo), BQ())
-      }), [QY]);
-      const fQ = (0, uY.useRef)({
-        playerIds: yY,
-        localPlayerId: pY
+        }) : ny(OO)
+      })), (0, lO.useLayoutEffect)((() => {
+        yO && (PO.current = (0, NE.q)(zy().shopInfo), dy())
+      }), [yO]);
+      const Vy = (0, lO.useRef)({
+        playerIds: HO,
+        localPlayerId: QO
       });
-      (0, uY.useEffect)((() => {
-        fQ.current.playerIds === yY && fQ.current.localPlayerId === pY || (fQ.current = {
-          playerIds: yY,
-          localPlayerId: pY
-        }, QY ? AY((YY => {
-          const QY = HQ(YY.shopInfo);
+      (0, lO.useEffect)((() => {
+        Vy.current.playerIds === HO && Vy.current.localPlayerId === QO || (Vy.current = {
+          playerIds: HO,
+          localPlayerId: QO
+        }, yO ? cO((OO => {
+          const yO = Ly(OO.shopInfo);
           return {
-            ...YY,
-            ...QY
+            ...OO,
+            ...yO
           }
-        })) : qQ(vQ().shopInfo))
-      }), [yY, pY]);
-      const CQ = GY.selectedCategoryKey,
-        oQ = (0, SQ.d)(),
-        FQ = (YY, QY) => (0, sY.f)(GY.currencyAmounts, YY, QY),
-        xQ = (YY, QY) => {
-          var bY, HY, qY;
-          const VY = Al(CQ, YY),
-            yY = GY.shopInfo[CQ].items[YY],
-            pY = oQ ? yY : function(YY) {
-              var QY, bY, lY, HY, vY;
-              const qY = YY.ifHyperRankUnsold;
-              if (!qY) return YY;
+        })) : ny(zy().shopInfo))
+      }), [HO, QO]);
+      const ty = KO.selectedCategoryKey,
+        gy = (0, ey.h)(),
+        wy = (OO, yO) => (0, XO.d)(KO.currencyAmounts, OO, yO),
+        by = (OO, yO) => {
+          var EO, LO, nO;
+          const BO = ck(ty, OO),
+            HO = KO.shopInfo[ty].items[OO],
+            QO = gy ? HO : function(OO) {
+              var yO, EO, kO, LO, zO;
+              const nO = OO.ifHyperRankUnsold;
+              if (!nO) return OO;
               return {
-                ...YY,
-                canBuy: null !== (QY = qY.canBuy) && void 0 !== QY ? QY : YY.canBuy,
-                buyButtonText: null !== (bY = qY.buyButtonText) && void 0 !== bY ? bY : YY.buyButtonText,
-                customTitle: null !== (lY = qY.customTitle) && void 0 !== lY ? lY : YY.customTitle,
-                description: null !== (HY = qY.description) && void 0 !== HY ? HY : YY.description,
-                hidden: null !== (vY = qY.hidden) && void 0 !== vY ? vY : YY.hidden
+                ...OO,
+                canBuy: null !== (yO = nO.canBuy) && void 0 !== yO ? yO : OO.canBuy,
+                buyButtonText: null !== (EO = nO.buyButtonText) && void 0 !== EO ? EO : OO.buyButtonText,
+                customTitle: null !== (kO = nO.customTitle) && void 0 !== kO ? kO : OO.customTitle,
+                description: null !== (LO = nO.description) && void 0 !== LO ? LO : OO.description,
+                hidden: null !== (zO = nO.hidden) && void 0 !== zO ? zO : OO.hidden
               }
-            }(yY);
-          if (pY.hidden) return null;
-          const fY = GY.userInputsPerItem[VY],
-            CY = (0, ZY.e)(pY, fY),
-            KY = FQ(pY, CY),
-            eY = pY.enchant,
-            DY = eY ? (0, FY.vb)(null !== (bY = pY.customTitle) && void 0 !== bY ? bY : YY, {
-              colour: FY.mb[eY.tier]
-            }) : null !== (HY = pY.customTitle) && void 0 !== HY ? HY : YY,
-            AY = QY => {
-              const bY = null !== QY && void 0 !== QY ? QY : fY,
-                lY = void 0 !== QY ? (0, ZY.e)(pY, QY) : CY;
-              FQ(pY, lY) && null !== bY && VQ(YY, pY, QY);
-              let HY = GY.redDotInfo;
-              HY.itemHasRedDot(CQ, YY) && (HY.updateItemRedDot(CQ, YY, !1), HY = HY.shallowCopy()), bQ({
-                redDotInfo: HY
+            }(HO);
+          if (QO.hidden) return null;
+          const VO = KO.userInputsPerItem[BO],
+            tO = (0, hO.b)(QO, VO),
+            DO = wy(QO, tO),
+            UO = QO.enchant,
+            RO = UO ? (0, wO.kb)(null !== (EO = QO.customTitle) && void 0 !== EO ? EO : OO, {
+              colour: wO.cb[UO.tier]
+            }) : null !== (LO = QO.customTitle) && void 0 !== LO ? LO : OO,
+            cO = yO => {
+              const EO = null !== yO && void 0 !== yO ? yO : VO,
+                kO = void 0 !== yO ? (0, hO.b)(QO, yO) : tO;
+              wy(QO, kO) && null !== EO && By(OO, QO, yO);
+              let LO = KO.redDotInfo;
+              LO.itemHasRedDot(ty, OO) && (LO.updateItemRedDot(ty, OO, !1), LO = LO.shallowCopy()), Ey({
+                redDotInfo: LO
               })
             };
-          return pY.hyperRankOffer && !pY.userInput ? (0, mY.jsx)(zY.b, {
-            title: DY,
-            buttonText: pY.buyButtonText,
+          return QO.hyperRankOffer && !QO.userInput ? (0, fO.jsx)(oO.b, {
+            title: RO,
+            buttonText: QO.buyButtonText,
             onClick: () => {
-              AY()
+              cO()
             }
-          }, VY) : (0, mY.jsxs)(lY.c, {
+          }, BO) : (0, fO.jsxs)(kO.b, {
             level: 3,
             size: "medium",
-            interactive: !pY.userInput && KY,
-            className: vY()("ShopItem", {
-              ShopItemNoInput: !pY.userInput,
-              ShopItemNoInputCanBuy: !pY.userInput && KY,
-              ShopItemNoInputSelected: pY.isSelected,
-              ShopItemEnchant: !!eY
+            interactive: !QO.userInput && DO,
+            className: zO()("ShopItem", {
+              ShopItemNoInput: !QO.userInput,
+              ShopItemNoInputCanBuy: !QO.userInput && DO,
+              ShopItemNoInputSelected: QO.isSelected,
+              ShopItemEnchant: !!UO
             }),
-            "data-pad-focusable": !pY.userInput || void 0,
-            "data-pad-unavailable": !pY.userInput && !KY || void 0,
-            "data-pad-repeat": null !== (qY = (0, UY.d)(pY)) && void 0 !== qY ? qY : void 0,
-            "data-pad-repeat-wait": GY.awaitingPurchase || void 0,
+            "data-pad-focusable": !QO.userInput || void 0,
+            "data-pad-unavailable": !QO.userInput && !DO || void 0,
+            "data-pad-repeat": null !== (nO = (0, NO.b)(QO)) && void 0 !== nO ? nO : void 0,
+            "data-pad-repeat-wait": KO.awaitingPurchase || void 0,
             onClick: () => {
-              if (eY && SY.current) {
-                if (TY !== VY) return void RY(VY);
-                RY(null)
+              if (UO && eO.current) {
+                if (WO !== BO) return void AO(BO);
+                AO(null)
               }
-              pY.userInput || AY()
+              QO.userInput || cO()
             },
-            onPointerDown: YY => {
-              eY && (SY.current = (0, xY.v)(YY))
+            onPointerDown: OO => {
+              UO && (eO.current = (0, bO.v)(OO))
             },
-            onPointerEnter: YY => {
-              eY && !(0, xY.v)(YY) && RY(VY)
+            onPointerEnter: OO => {
+              UO && !(0, bO.v)(OO) && AO(BO)
             },
-            onPointerLeave: YY => {
-              eY && !(0, xY.v)(YY) && RY((YY => YY === VY ? null : YY))
+            onPointerLeave: OO => {
+              UO && !(0, bO.v)(OO) && AO((OO => OO === BO ? null : OO))
             },
             style: {
-              zIndex: Object.keys(GY.shopInfo[CQ].items).length - QY
+              zIndex: Object.keys(KO.shopInfo[ty].items).length - yO
             },
-            children: [GY.redDotInfo.itemHasRedDot(CQ, YY) && (0, mY.jsx)(wY.c, {
+            children: [KO.redDotInfo.itemHasRedDot(ty, OO) && (0, fO.jsx)(mO.c, {
               top: "-6px",
               right: "-6px"
-            }), pY.badge && (0, mY.jsx)("div", {
+            }), QO.badge && (0, fO.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, mY.jsx)("div", {
-                className: vY()("ShopBadgeMain", pY.badge.type),
-                children: (0, mY.jsx)(gY.b, {
-                  text: pY.badge.text
+              children: (0, fO.jsx)("div", {
+                className: zO()("ShopBadgeMain", QO.badge.type),
+                children: (0, fO.jsx)(sO.b, {
+                  text: QO.badge.text
                 })
               })
-            }), (0, mY.jsx)("div", {
+            }), (0, fO.jsx)("div", {
               className: "ShopItemLeft",
-              children: pY.image && (0, mY.jsx)(PY, {
-                item: pY,
+              children: QO.image && (0, fO.jsx)(GO, {
+                item: QO,
                 size: {
                   width: 5,
                   height: 4.8
                 }
               })
-            }), (0, mY.jsxs)("div", {
+            }), (0, fO.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, mY.jsxs)("div", {
+              children: [(0, fO.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, mY.jsx)("div", {
+                children: [(0, fO.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, mY.jsx)(gY.b, {
-                    text: DY
+                  children: (0, fO.jsx)(sO.b, {
+                    text: RO
                   })
-                }), (0, mY.jsx)("div", {
+                }), (0, fO.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, mY.jsx)(gY.b, {
-                    text: pY.description
+                  children: (0, fO.jsx)(sO.b, {
+                    text: QO.description
                   })
                 })]
-              }), pY.userInput && (0, mY.jsxs)("div", {
+              }), QO.userInput && (0, fO.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: YY => {
-                  YY.stopPropagation()
+                onClick: OO => {
+                  OO.stopPropagation()
                 },
-                children: [(0, mY.jsx)(hl, {
-                  item: pY,
-                  currInput: fY,
-                  updateInput: QY => {
-                    ((YY, QY, bY) => {
-                      const lY = Al(YY, QY),
-                        HY = {
-                          ...GY.userInputsPerItem
+                children: [(0, fO.jsx)(pk, {
+                  item: QO,
+                  currInput: VO,
+                  updateInput: yO => {
+                    ((OO, yO, EO) => {
+                      const kO = ck(OO, yO),
+                        LO = {
+                          ...KO.userInputsPerItem
                         };
-                      HY[lY] = bY, bQ({
-                        userInputsPerItem: HY
+                      LO[kO] = EO, Ey({
+                        userInputsPerItem: LO
                       })
-                    })(CQ, YY, QY)
+                    })(ty, OO, yO)
                   },
-                  onSubmit: YY => {
-                    AY(YY)
+                  onSubmit: OO => {
+                    cO(OO)
                   }
-                }), ("dropdown" !== pY.userInput.type || !pY.userInput.autoSubmit) && (0, mY.jsx)(BY.e, {
+                }), ("dropdown" !== QO.userInput.type || !QO.userInput.autoSubmit) && (0, fO.jsx)(dO.d, {
                   className: "ItemCostButton",
-                  disabled: !KY && null !== fY,
+                  disabled: !DO && null !== VO,
                   onClick: () => {
-                    AY()
+                    cO()
                   },
-                  children: (0, mY.jsx)(cl, {
-                    item: pY,
-                    cost: CY,
-                    currencyAmounts: GY.currencyAmounts
+                  children: (0, fO.jsx)(Jk, {
+                    item: QO,
+                    cost: tO,
+                    currencyAmounts: KO.currencyAmounts
                   })
                 })]
               })]
-            }), !pY.userInput && (0, mY.jsx)("div", {
+            }), !QO.userInput && (0, fO.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, mY.jsx)(cl, {
-                item: pY,
-                cost: CY,
-                currencyAmounts: GY.currencyAmounts
+              children: (0, fO.jsx)(Jk, {
+                item: QO,
+                cost: tO,
+                currencyAmounts: KO.currencyAmounts
               })
-            }), eY && TY === VY && (0, mY.jsxs)(lY.c, {
+            }), UO && WO === BO && (0, fO.jsxs)(kO.b, {
               level: 2,
               surface: "page",
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, mY.jsx)(gY.b, {
-                text: DY
-              }), (0, mY.jsx)("div", {
+              children: [(0, fO.jsx)(sO.b, {
+                text: RO
+              }), (0, fO.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, mY.jsx)(gY.b, {
-                  text: (0, oY.c)("", eY.enchantments, eY.enchantmentData)
+                children: (0, fO.jsx)(sO.b, {
+                  text: (0, gO.b)("", UO.enchantments, UO.enchantmentData)
                 })
               })]
             })]
-          }, VY)
+          }, BO)
         },
-        KQ = function(YY) {
-          for (const QY in YY)
-            if (YY[QY].smp) return !0;
+        Dy = function(OO) {
+          for (const yO in OO)
+            if (OO[yO].smp) return !0;
           return !1
-        }(GY.shopInfo),
-        eQ = pQ(GY.shopInfo, CQ),
-        DQ = function(YY, QY) {
-          var bY;
-          return !!QY && !(null === (bY = YY[QY]) || void 0 === bY || !bY.loadout)
-        }(GY.shopInfo, CQ),
-        GQ = () => {
-          (0, IY.g)({
-            page: (0, IY.c)(),
+        }(KO.shopInfo),
+        Uy = Qy(KO.shopInfo, ty),
+        Ry = function(OO, yO) {
+          var EO;
+          return !!yO && !(null === (EO = OO[yO]) || void 0 === EO || !EO.loadout)
+        }(KO.shopInfo, ty),
+        Ky = () => {
+          (0, YO.h)({
+            page: (0, YO.d)(),
             source: "shop"
           })
         },
-        AQ = (0, Ub.x)(GY.shopInfo),
-        LQ = AQ && QY,
-        mQ = () => {
-          var YY, bY;
-          return (0, mY.jsxs)(mY.Fragment, {
-            children: [(null === (YY = GY.shopInfo[CQ]) || void 0 === YY ? void 0 : YY.description) && (0, mY.jsx)(lY.c, {
+        cy = (0, NE.q)(KO.shopInfo),
+        Fy = cy && yO,
+        fy = () => {
+          var OO, EO;
+          return (0, fO.jsxs)(fO.Fragment, {
+            children: [(null === (OO = KO.shopInfo[ty]) || void 0 === OO ? void 0 : OO.description) && (0, fO.jsx)(kO.b, {
               level: 2,
               surface: "raised",
               className: "ShopCategoryDescription",
-              children: (0, mY.jsx)(gY.b, {
-                text: GY.shopInfo[CQ].description
+              children: (0, fO.jsx)(sO.b, {
+                text: KO.shopInfo[ty].description
               })
-            }), QY && (0, mY.jsx)("div", {
+            }), yO && (0, fO.jsx)("div", {
               className: "ShopItems",
               "data-pad-initial-area": !0,
-              children: (0, sY.r)(null === (bY = GY.shopInfo[CQ]) || void 0 === bY ? void 0 : bY.items).map(((YY, QY) => xQ(YY, QY)))
+              children: (0, XO.j)(null === (EO = KO.shopInfo[ty]) || void 0 === EO ? void 0 : EO.items).map(((OO, yO) => by(OO, yO)))
             })]
           })
         },
-        PQ = (0, mY.jsx)("div", {
-          className: vY()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== GY.onBoughtInfo
+        Gy = (0, fO.jsx)("div", {
+          className: zO()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== KO.onBoughtInfo
           }),
-          children: (0, mY.jsx)(gY.b, {
-            text: LY.current
+          children: (0, fO.jsx)(sO.b, {
+            text: FO.current
           })
         });
-      return (0, mY.jsxs)(eY.e, {
-        className: vY()("Menu ShopBody", {
-          ShopBodyBedwars: LQ
+      return (0, fO.jsxs)(UO.b, {
+        className: zO()("Menu ShopBody", {
+          ShopBodyBedwars: Fy
         }),
-        show: QY,
-        children: [LQ && GY.shopInfo[CQ] && (0, mY.jsx)(Kl, {
-          shopInfo: GY.shopInfo,
-          selectedCategoryKey: CQ,
-          selectCategory: ZQ,
-          buy: VQ,
-          canAfford: FQ,
-          currencyAmounts: GY.currencyAmounts,
-          awaitingPurchase: GY.awaitingPurchase,
-          message: PQ,
-          renderCategoryRows: mQ,
-          manageLobby: DY ? GQ : null
-        }), 0 !== Object.keys(GY.shopInfo).length && !AQ && (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsxs)("div", {
+        show: yO,
+        children: [Fy && KO.shopInfo[ty] && (0, fO.jsx)(Dk, {
+          shopInfo: KO.shopInfo,
+          selectedCategoryKey: ty,
+          selectCategory: hy,
+          buy: By,
+          canAfford: wy,
+          currencyAmounts: KO.currencyAmounts,
+          awaitingPurchase: KO.awaitingPurchase,
+          message: Gy,
+          renderCategoryRows: fy,
+          manageLobby: RO ? Ky : null
+        }), 0 !== Object.keys(KO.shopInfo).length && !cy && (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsxs)("div", {
             className: "MenuSideBar",
             children: [(() => {
-              const YY = YY => bY ? YY : HY(YY),
-                QY = {
-                  items: ob(GY.shopInfo).map((QY => {
-                    var bY;
-                    return QY === Zb ? {
-                      id: QY,
-                      title: YY("loadoutShop:title"),
+              const OO = OO => EO ? OO : LO(OO),
+                yO = {
+                  items: gE(KO.shopInfo).map((yO => {
+                    var EO;
+                    return yO === hE ? {
+                      id: yO,
+                      title: OO("loadoutShop:title"),
                       redDot: !1
                     } : {
-                      id: QY,
-                      title: YY(null !== (bY = GY.shopInfo[QY].customTitle) && void 0 !== bY ? bY : QY),
-                      redDot: GY.redDotInfo.categoryHasRedDot(QY)
+                      id: yO,
+                      title: OO(null !== (EO = KO.shopInfo[yO].customTitle) && void 0 !== EO ? EO : yO),
+                      redDot: KO.redDotInfo.categoryHasRedDot(yO)
                     }
                   })),
-                  link: DY ? {
+                  link: RO ? {
                     faIcon: "users-gear",
-                    title: YY("lobbyManageEntry:manageLobby"),
-                    onClick: GQ
+                    title: OO("lobbyManageEntry:manageLobby"),
+                    onClick: Ky
                   } : void 0,
-                  selectedItemId: DQ ? Zb : CQ,
-                  onClick: YY => {
-                    YY !== Zb ? ZQ(YY) : DQ || ZQ(fb(GY.shopInfo)[0].categoryKey)
+                  selectedItemId: Ry ? hE : ty,
+                  onClick: OO => {
+                    OO !== hE ? hy(OO) : Ry || hy(VE(KO.shopInfo)[0].categoryKey)
                   },
-                  padStartsOnTab: (0, UY.e)(CQ)
+                  padStartsOnTab: (0, NO.e)(ty)
                 };
-              return bY ? (0, mY.jsx)(bY, {
-                ...QY
-              }) : (0, mY.jsx)(dY.c, {
-                ...QY
+              return EO ? (0, fO.jsx)(EO, {
+                ...yO
+              }) : (0, fO.jsx)(jO.d, {
+                ...yO
               })
-            })(), (0, mY.jsx)("div", {
+            })(), (0, fO.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: GY.currencyAmounts && Object.keys(GY.currencyAmounts).map((YY => {
-                const bY = GY.currencyAmounts[YY];
-                return bY.hidden ? null : (0, mY.jsx)(el, {
-                  currency: YY,
-                  info: bY,
-                  smaller: JY,
-                  show: QY
-                }, YY)
+              children: KO.currencyAmounts && Object.keys(KO.currencyAmounts).map((OO => {
+                const EO = KO.currencyAmounts[OO];
+                return EO.hidden ? null : (0, fO.jsx)(Uk, {
+                  currency: OO,
+                  info: EO,
+                  smaller: SO,
+                  show: yO
+                }, OO)
               }))
             })]
-          }), (0, mY.jsxs)("div", {
+          }), (0, fO.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [KQ && (0, mY.jsx)(Vb, {
-              show: QY,
-              shopInfo: GY.shopInfo,
-              selectedCategoryKey: CQ,
-              buy: (YY, QY, bY) => {
-                VQ(YY, QY, bY)
+            children: [Dy && (0, fO.jsx)(BE, {
+              show: yO,
+              shopInfo: KO.shopInfo,
+              selectedCategoryKey: ty,
+              buy: (OO, yO, EO) => {
+                By(OO, yO, EO)
               },
-              canAfford: FQ,
-              message: GY.onBoughtInfo
-            }), DQ && QY && (0, mY.jsxs)(mY.Fragment, {
-              children: [PQ, (0, mY.jsx)(hb, {
-                shopInfo: GY.shopInfo,
-                selectedCategoryKey: CQ,
-                selectCategory: ZQ,
-                buy: VQ,
-                canAfford: FQ,
-                currencyAmounts: GY.currencyAmounts
+              canAfford: wy,
+              message: KO.onBoughtInfo
+            }), Ry && yO && (0, fO.jsxs)(fO.Fragment, {
+              children: [Gy, (0, fO.jsx)(pE, {
+                shopInfo: KO.shopInfo,
+                selectedCategoryKey: ty,
+                selectCategory: hy,
+                buy: By,
+                canAfford: wy,
+                currencyAmounts: KO.currencyAmounts
               })]
-            }), null === eQ && !DQ && (0, mY.jsxs)(mY.Fragment, {
-              children: [PQ, (0, mY.jsx)("div", {
+            }), null === Uy && !Ry && (0, fO.jsxs)(fO.Fragment, {
+              children: [Gy, (0, fO.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, mY.jsx)("div", {
+                children: (0, fO.jsx)("div", {
                   className: "ShopItemsInner",
-                  children: mQ()
+                  children: fy()
                 })
               })]
             })]
@@ -7401,227 +7401,227 @@ export const modules = {
       })
     }));
 
-    function cl(YY) {
+    function Jk(OO) {
       let {
-        item: QY,
-        cost: bY,
-        currencyAmounts: lY
-      } = YY;
-      const HY = !isNaN(bY) && 0 !== bY && (0, sY.j)(lY, QY.currency);
-      let vY = null;
-      return QY.buyButtonText ? vY = QY.buyButtonText : HY ? (vY = bY, QY.sell && (vY = -1 * bY), vY = vY.toString()) : 0 === bY ? vY = "Free" : QY.isRewardedAd && (vY = "Watch ad"), (0, DY.E)(vY) || " " === vY ? null : (0, mY.jsxs)("div", {
+        item: yO,
+        cost: EO,
+        currencyAmounts: kO
+      } = OO;
+      const LO = !isNaN(EO) && 0 !== EO && (0, XO.e)(kO, yO.currency);
+      let zO = null;
+      return yO.buyButtonText ? zO = yO.buyButtonText : LO ? (zO = EO, yO.sell && (zO = -1 * EO), zO = zO.toString()) : 0 === EO ? zO = "Free" : yO.isRewardedAd && (zO = "Watch ad"), (0, RO.C)(zO) || " " === zO ? null : (0, fO.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [HY && (0, mY.jsx)("div", {
+        children: [LO && (0, fO.jsx)("div", {
           style: {
-            color: lY[QY.currency].iconColour
+            color: kO[yO.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, mY.jsx)(Lb, {
-            iconName: lY[QY.currency].icon
+          children: (0, fO.jsx)(FE, {
+            iconName: kO[yO.currency].icon
           })
-        }), (0, mY.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, mY.jsx)(gY.b, {
-            text: vY
+          children: (0, fO.jsx)(sO.b, {
+            text: zO
           })
         })]
       })
     }
 
-    function hl(YY) {
+    function pk(OO) {
       let {
-        item: QY,
-        currInput: bY,
-        updateInput: lY,
-        onSubmit: HY
-      } = YY;
+        item: yO,
+        currInput: EO,
+        updateInput: kO,
+        onSubmit: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, OY.B)(), qY = (0, uY.useRef)(null);
-      if ((0, uY.useEffect)((() => {
-          const YY = qY.current;
-          YY && YY.value !== bY && document.activeElement !== YY && (YY.value = null !== bY && void 0 !== bY ? bY : "")
-        }), [bY]), !QY.userInput) return null;
-      let BY = QY.userInput;
-      if (pY.featureFlags.sanitizeShopInput && "text" === QY.userInput.type && (BY = {
+        t: zO
+      } = (0, TO.B)(), nO = (0, lO.useRef)(null);
+      if ((0, lO.useEffect)((() => {
+          const OO = nO.current;
+          OO && OO.value !== EO && document.activeElement !== OO && (OO.value = null !== EO && void 0 !== EO ? EO : "")
+        }), [EO]), !yO.userInput) return null;
+      let dO = yO.userInput;
+      if (QO.featureFlags.sanitizeShopInput && "text" === yO.userInput.type && (dO = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === BY.type || "number" === BY.type) {
-        var VY, fY;
-        console.assert(void 0 !== bY, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(QY)}`);
-        const YY = "text" === BY.type && BY.wordCharsOnly;
-        return (0, mY.jsx)("div", {
+        }), "text" === dO.type || "number" === dO.type) {
+        var BO, VO;
+        console.assert(void 0 !== EO, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(yO)}`);
+        const OO = "text" === dO.type && dO.wordCharsOnly;
+        return (0, fO.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, mY.jsx)(iY.b, {
+          children: (0, fO.jsx)(iO.d, {
             className: "ShopItemUserInputText",
-            placeholderText: vY(BY.placeholderText),
-            defaultValue: bY,
-            domRef: qY,
-            onValueChange: (QY, bY) => {
-              !0 === YY && (QY = (0, tY.ab)(QY)), qY.current.value = QY, lY(QY)
+            placeholderText: zO(dO.placeholderText),
+            defaultValue: EO,
+            domRef: nO,
+            onValueChange: (yO, EO) => {
+              !0 === OO && (yO = (0, qO.$)(yO)), nO.current.value = yO, kO(yO)
             },
-            onEnter: HY,
-            type: BY.type
-          }, (null !== (VY = BY.initialValue) && void 0 !== VY ? VY : "") + (null !== (fY = BY.placeholderText) && void 0 !== fY ? fY : ""))
+            onEnter: LO,
+            type: dO.type
+          }, (null !== (BO = dO.initialValue) && void 0 !== BO ? BO : "") + (null !== (VO = dO.placeholderText) && void 0 !== VO ? VO : ""))
         })
       }
-      if ("dropdown" === BY.type) {
-        console.assert(void 0 !== bY, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(QY)}`);
-        const YY = BY.autoSubmit;
-        return (0, mY.jsx)("div", {
+      if ("dropdown" === dO.type) {
+        console.assert(void 0 !== EO, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(yO)}`);
+        const OO = dO.autoSubmit;
+        return (0, fO.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, mY.jsx)(yY.d, {
+          children: (0, fO.jsx)(HO.c, {
             revealOnOpen: !0,
-            options: BY.dropdownOptions.map((YY => (0, ZY.i)(YY))),
-            value: bY,
-            onChange: QY => {
+            options: dO.dropdownOptions.map((OO => (0, hO.c)(OO))),
+            value: EO,
+            onChange: yO => {
               let {
-                value: bY
-              } = QY;
-              lY(bY), YY && HY(bY)
+                value: EO
+              } = yO;
+              kO(EO), OO && LO(EO)
             }
           })
         })
       }
-      return "player" === BY.type ? (0, mY.jsx)(wl, {
-        userInput: BY,
-        currInput: bY,
-        updateInput: lY
-      }) : "color" === BY.type ? (0, mY.jsx)("div", {
+      return "player" === dO.type ? (0, fO.jsx)(mk, {
+        userInput: dO,
+        currInput: EO,
+        updateInput: kO
+      }) : "color" === dO.type ? (0, fO.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, mY.jsx)("input", {
+        children: (0, fO.jsx)("input", {
           type: "color",
-          value: bY,
-          onChange: YY => {
-            lY(YY.target.value)
+          value: EO,
+          onChange: OO => {
+            kO(OO.target.value)
           }
         })
       }) : null
     }
 
-    function wl(YY) {
+    function mk(OO) {
       let {
-        userInput: QY,
-        currInput: bY,
-        updateInput: lY
-      } = YY;
-      const HY = (0, CY.k)("players"),
-        vY = (0, CY.k)("hiddenPlayerNames"),
-        qY = (0, ZY.l)(HY.ids, HY.localId, QY);
-      return (0, mY.jsx)("div", {
+        userInput: yO,
+        currInput: EO,
+        updateInput: kO
+      } = OO;
+      const LO = (0, tO.k)("players"),
+        zO = (0, tO.k)("hiddenPlayerNames"),
+        nO = (0, hO.d)(LO.ids, LO.localId, yO);
+      return (0, fO.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, mY.jsx)(yY.d, {
+        children: (0, fO.jsx)(HO.c, {
           revealOnOpen: !0,
-          options: qY.map((YY => {
+          options: nO.map((OO => {
             const {
-              name: QY
-            } = HY.byId[YY];
+              name: yO
+            } = LO.byId[OO];
             return {
-              value: YY,
-              label: null === QY ? "" : (0, WY.g)(QY, vY)
+              value: OO,
+              label: null === yO ? "" : (0, uO.h)(yO, zO)
             }
           })),
-          value: bY,
-          onChange: YY => {
+          value: EO,
+          onChange: OO => {
             let {
-              value: QY
-            } = YY;
-            lY(QY)
+              value: yO
+            } = OO;
+            kO(yO)
           }
         })
       })
     }
 
-    function dl(YY) {
+    function jk(OO) {
       let {
-        ids: QY
-      } = YY;
-      return QY
+        ids: yO
+      } = OO;
+      return yO
     }
 
-    function gl(YY) {
+    function sk(OO) {
       let {
-        localId: QY
-      } = YY;
-      return QY
+        localId: yO
+      } = OO;
+      return yO
     }
   },
-  38401: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => fY
+  38089: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => VO
     });
-    var lY = bY(1587),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1932),
-      BY = bY(1929),
-      VY = bY(2693),
-      yY = bY(2503),
-      pY = bY(1418);
+    var kO = EO(1431),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1787),
+      dO = EO(1784),
+      BO = EO(2593),
+      HO = EO(2391),
+      QO = EO(1265);
 
-    function ZY(YY) {
-      return Array.isArray(YY) ? YY.map((YY => "object" === typeof YY && "style" in YY && YY.style ? {
-        ...YY,
+    function hO(OO) {
+      return Array.isArray(OO) ? OO.map((OO => "object" === typeof OO && "style" in OO && OO.style ? {
+        ...OO,
         style: {
-          ...YY.style,
+          ...OO.style,
           colour: void 0,
           color: void 0
         }
-      } : YY)) : YY
+      } : OO)) : OO
     }
 
-    function fY(YY) {
-      var QY, bY;
+    function VO(OO) {
+      var yO, EO;
       let {
-        title: HY,
-        buttonText: fY,
-        onClick: CY,
-        analyticsClick: oY,
-        touchPressOn: FY,
-        compact: xY = !1
-      } = YY;
-      return (0, pY.jsxs)(lY.c, {
+        title: LO,
+        buttonText: VO,
+        onClick: tO,
+        analyticsClick: gO,
+        touchPressOn: wO,
+        compact: bO = !1
+      } = OO;
+      return (0, QO.jsxs)(kO.b, {
         level: 2,
-        className: vY()("ShopHyperOffer", {
-          Compact: xY
+        className: zO()("ShopHyperOffer", {
+          Compact: bO
         }),
         "data-pad-focusable": !0,
-        ...(0, qY.getAnalyticsClickAttributes)(oY),
-        ...FY ? (0, BY.i)(CY, FY) : {
-          onClick: CY
+        ...(0, nO.getAnalyticsClickAttributes)(gO),
+        ...wO ? (0, dO.h)(tO, wO) : {
+          onClick: tO
         },
-        children: [(0, pY.jsx)(VY.d, {
+        children: [(0, QO.jsx)(BO.b, {
           className: "ShopHyperOfferLogo"
-        }), (0, pY.jsx)("div", {
+        }), (0, QO.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, pY.jsx)(yY.b, {
-            text: null !== (QY = ZY(HY)) && void 0 !== QY ? QY : ""
+          children: (0, QO.jsx)(HO.b, {
+            text: null !== (yO = hO(LO)) && void 0 !== yO ? yO : ""
           })
-        }), !xY && void 0 !== fY && (0, pY.jsx)("div", {
+        }), !bO && void 0 !== VO && (0, QO.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, pY.jsx)(yY.b, {
-            text: null !== (bY = ZY(fY)) && void 0 !== bY ? bY : ""
+          children: (0, QO.jsx)(HO.b, {
+            text: null !== (EO = hO(VO)) && void 0 !== EO ? EO : ""
           })
         })]
       })
     }
   },
-  38123: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => KY
+  37804: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => DO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(6799),
-      qY = bY(1517),
-      BY = bY(1813),
-      VY = bY(1900),
-      yY = bY(1956),
-      pY = bY(1776),
-      ZY = bY(4314),
-      fY = bY(1587),
-      CY = bY(1418);
-    const oY = {
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(6601),
+      nO = EO(1358),
+      dO = EO(1674),
+      BO = EO(1768),
+      HO = EO(1812),
+      QO = EO(1631),
+      hO = EO(4206),
+      VO = EO(1431),
+      tO = EO(1265);
+    const gO = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -7649,417 +7649,417 @@ export const modules = {
       }
     };
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        platform: QY
-      } = YY;
-      const bY = "youtube" === QY;
-      return (0, CY.jsxs)("span", {
-        className: HY()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: bY
+        platform: yO
+      } = OO;
+      const EO = "youtube" === yO;
+      return (0, tO.jsxs)("span", {
+        className: LO()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: EO
         }),
-        children: [bY && (0, CY.jsx)(ZY.e, {
+        children: [EO && (0, tO.jsx)(hO.d, {
           variant: "white"
-        }), !bY && (0, CY.jsx)(BY.e, {
-          name: oY[QY].icon,
+        }), !EO && (0, tO.jsx)(dO.c, {
+          name: gO[yO].icon,
           kit: "brands"
         })]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        platform: QY,
-        link: bY,
-        editable: lY,
-        userContext: HY,
-        onLinksUpdated: ZY
-      } = YY;
+        platform: yO,
+        link: EO,
+        editable: kO,
+        userContext: LO,
+        onLinksUpdated: hO
+      } = OO;
       const {
-        t: xY
-      } = (0, qY.B)(), KY = oY[QY];
-      if (!bY && !lY) return null;
+        t: bO
+      } = (0, nO.B)(), DO = gO[yO];
+      if (!EO && !kO) return null;
 
-      function eY() {
-        var YY;
-        if (!HY || !ZY) return;
-        pY.NotificationProvider.showInputPopup({
+      function UO() {
+        var OO;
+        if (!LO || !hO) return;
+        QO.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: KY.name
+              platform: DO.name
             }
           },
-          prefixText: vY.u[QY],
+          prefixText: zO.s[yO],
           placeholderText: "playBloxd",
-          initialValue: null !== (YY = null === bY || void 0 === bY ? void 0 : bY.handle) && void 0 !== YY ? YY : "",
+          initialValue: null !== (OO = null === EO || void 0 === EO ? void 0 : EO.handle) && void 0 !== OO ? OO : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: bY ? "general:remove" : void 0
-        }).getResult().then((async YY => {
-          if ("notificationTornDown" !== YY && null !== YY) try {
-            "submit" === YY.type ? await yY.c.setSocialLink(HY, QY, YY.value) : await yY.c.clearSocialLink(HY, QY), ZY()
-          } catch (bY) {
-            console.error("Failed to update social link", bY), pY.NotificationProvider.showAlertPopup({
-              title: bY.errorMessageForUser,
+          secondaryButtonText: EO ? "general:remove" : void 0
+        }).getResult().then((async OO => {
+          if ("notificationTornDown" !== OO && null !== OO) try {
+            "submit" === OO.type ? await HO.d.setSocialLink(LO, yO, OO.value) : await HO.d.clearSocialLink(LO, yO), hO()
+          } catch (EO) {
+            console.error("Failed to update social link", EO), QO.NotificationProvider.showAlertPopup({
+              title: EO.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (bY) {
-        const YY = `@${bY.handle}`;
-        return (0, CY.jsxs)(fY.c, {
+      if (EO) {
+        const OO = `@${EO.handle}`;
+        return (0, tO.jsxs)(VO.b, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": KY.color
+            "--boxBackground": DO.color
           },
-          href: bY.profileUrl,
+          href: EO.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, CY.jsxs)("div", {
+          children: [(0, tO.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, CY.jsx)(FY, {
-              platform: QY
-            }), (0, CY.jsx)("span", {
+            children: [(0, tO.jsx)(wO, {
+              platform: yO
+            }), (0, tO.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, CY.jsx)("span", {
+              children: (0, tO.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: YY
+                children: OO
               })
             })]
-          }), lY && (0, CY.jsx)(fY.c, {
+          }), kO && (0, tO.jsx)(VO.b, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, VY.fb)({
+            ...(0, BO.gb)({
               stopPropagation: !0
             }),
-            onClick: YY => {
-              YY.stopPropagation(), YY.preventDefault(), eY()
+            onClick: OO => {
+              OO.stopPropagation(), OO.preventDefault(), UO()
             },
-            children: (0, CY.jsx)(BY.e, {
+            children: (0, tO.jsx)(dO.c, {
               name: "pen-to-square"
             })
-          }), !lY && (0, CY.jsx)("span", {
+          }), !kO && (0, tO.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, CY.jsx)(BY.e, {
+            children: (0, tO.jsx)(dO.c, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, CY.jsxs)(fY.c, {
+      return (0, tO.jsxs)(VO.b, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": KY.color
+          "--boxBackground": DO.color
         },
-        ...(0, VY.fb)(),
+        ...(0, BO.gb)(),
         onClick: () => {
-          eY()
+          UO()
         },
-        children: [(0, CY.jsx)(FY, {
-          platform: QY
-        }), (0, CY.jsxs)("span", {
+        children: [(0, tO.jsx)(wO, {
+          platform: yO
+        }), (0, tO.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, CY.jsx)("span", {
+          children: [(0, tO.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: KY.name
-          }), (0, CY.jsx)("span", {
+            children: DO.name
+          }), (0, tO.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: xY("homePage:profileSocialLinkAdd")
+            children: bO("homePage:profileSocialLinkAdd")
           })]
-        }), (0, CY.jsx)(fY.c, {
+        }), (0, tO.jsx)(VO.b, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, CY.jsx)(BY.e, {
+          children: (0, tO.jsx)(dO.c, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        socialLinks: QY,
-        editable: bY = !1,
-        userContext: lY,
-        onLinksUpdated: HY
-      } = YY;
-      if (!bY && 0 === QY.length) return null;
-      const qY = new Map(QY.map((YY => [YY.platform, YY]))),
-        BY = bY ? vY.q : QY.map((YY => YY.platform));
-      return (0, CY.jsx)("div", {
+        socialLinks: yO,
+        editable: EO = !1,
+        userContext: kO,
+        onLinksUpdated: LO
+      } = OO;
+      if (!EO && 0 === yO.length) return null;
+      const nO = new Map(yO.map((OO => [OO.platform, OO]))),
+        dO = EO ? zO.q : yO.map((OO => OO.platform));
+      return (0, tO.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, CY.jsx)("div", {
+        children: (0, tO.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: BY.map((YY => (0, CY.jsx)(xY, {
-            platform: YY,
-            link: qY.get(YY),
-            editable: bY,
-            userContext: lY,
-            onLinksUpdated: HY
-          }, YY)))
+          children: dO.map((OO => (0, tO.jsx)(bO, {
+            platform: OO,
+            link: nO.get(OO),
+            editable: EO,
+            userContext: kO,
+            onLinksUpdated: LO
+          }, OO)))
         })
       })
     }
   },
-  38097: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => OY
+  37777: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => TO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(2623),
-      qY = bY(38105),
-      BY = bY(64),
-      VY = bY(4581),
-      yY = bY(4576),
-      pY = bY(700),
-      ZY = bY(139),
-      fY = bY(446),
-      CY = bY(2814),
-      oY = bY(4079),
-      FY = bY(1440),
-      xY = bY(2107),
-      KY = bY(802),
-      eY = bY(1561),
-      DY = bY(4354),
-      GY = bY(4641),
-      AY = bY(38111),
-      LY = bY(4564),
-      mY = bY(4570);
-    const PY = {
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(2531),
+      nO = EO(37780),
+      dO = EO(58),
+      BO = EO(4480),
+      HO = EO(4476),
+      QO = EO(672),
+      hO = EO(118),
+      VO = EO(404),
+      tO = EO(2710),
+      gO = EO(3990),
+      wO = EO(1284),
+      bO = EO(1973),
+      DO = EO(741),
+      UO = EO(1400),
+      RO = EO(4239),
+      KO = EO(4539),
+      cO = EO(37788),
+      FO = EO(4462),
+      fO = EO(4466);
+    const GO = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function rY() {
-      (0, CY.e)({
+    function ZO() {
+      (0, tO.d)({
         titleKey: "payments:logInToManageSubscription"
       })
     }
-    async function jY() {
+    async function vO() {
       try {
-        var YY;
+        var OO;
         const {
-          offering: QY
-        } = await (0, mY.getBillingClient)().getOfferings((0, oY.n)(pY.g.id).placementId);
-        return null !== (YY = null === QY || void 0 === QY ? void 0 : QY.packages.find(LY.isPricedPackage)) && void 0 !== YY ? YY : null
-      } catch (QY) {
-        return console.warn("Billing: loading the rank plan's price failed:", QY), null
+          offering: yO
+        } = await (0, fO.getBillingClient)().getOfferings((0, gO.o)(QO.g.id).placementId);
+        return null !== (OO = null === yO || void 0 === yO ? void 0 : yO.packages.find(FO.isPricedPackage)) && void 0 !== OO ? OO : null
+      } catch (yO) {
+        return console.warn("Billing: loading the rank plan's price failed:", yO), null
       }
     }
 
-    function cY(YY) {
+    function JO(OO) {
       const {
-        userContext: QY
-      } = (0, FY.c)(), {
-        superRankInfo: bY
-      } = QY, lY = (0, vY.usePurchasesAllowed)(), HY = (0, fY.Hc)(bY), CY = YY && lY && (HY || QY.ranksMayChange), [oY, LY] = (0, BY.useState)(null), [cY, hY] = (0, BY.useState)(!1), [wY, dY] = (0, BY.useState)(!1), [gY, zY] = (0, BY.useState)(null);
-      (0, BY.useEffect)((() => {
-        if (!CY) return;
-        let YY = !1;
-        const bY = () => {
-          Promise.all([(0, mY.getBillingClient)().getSubscriptions(), jY()]).then((bY => {
-            let [lY, HY] = bY;
-            YY || (LY({
-              for: QY,
-              answer: lY,
-              pkg: HY
-            }), hY(!1))
-          }), (QY => {
-            console.error("Billing: loading the player's subscriptions failed:", QY), YY || hY(!0)
+        userContext: yO
+      } = (0, wO.d)(), {
+        superRankInfo: EO
+      } = yO, kO = (0, zO.usePurchasesAllowed)(), LO = (0, VO.nc)(EO), tO = OO && kO && (LO || yO.ranksMayChange), [gO, FO] = (0, dO.useState)(null), [JO, pO] = (0, dO.useState)(!1), [mO, jO] = (0, dO.useState)(!1), [sO, oO] = (0, dO.useState)(null);
+      (0, dO.useEffect)((() => {
+        if (!tO) return;
+        let OO = !1;
+        const EO = () => {
+          Promise.all([(0, fO.getBillingClient)().getSubscriptions(), vO()]).then((EO => {
+            let [kO, LO] = EO;
+            OO || (FO({
+              for: yO,
+              answer: kO,
+              pkg: LO
+            }), pO(!1))
+          }), (yO => {
+            console.error("Billing: loading the player's subscriptions failed:", yO), OO || pO(!0)
           }))
         };
-        bY();
-        const lY = xY.b.addRefetchListener("billing", bY);
+        EO();
+        const kO = bO.e.addRefetchListener("billing", EO);
         return () => {
-          YY = !0, lY()
+          OO = !0, kO()
         }
-      }), [CY, QY]);
-      const iY = CY && HY && null !== oY && oY.for === QY ? function(YY, QY, bY, lY) {
-        var HY;
+      }), [tO, yO]);
+      const iO = tO && LO && null !== gO && gO.for === yO ? function(OO, yO, EO, kO) {
+        var LO;
         const {
-          customerInfo: BY,
-          actions: VY
-        } = YY, fY = pY.o[(0, pY.j)(pY.o, QY)], CY = void 0 === fY ? void 0 : (0, ZY.e)(BY.entitlements, fY.entitlementId), oY = (0, AY.b)(BY, QY, lY);
-        if (void 0 === CY || null === oY) return null;
-        const FY = Object.entries(BY.subscriptions).find((YY => {
-          let [, QY] = YY;
-          return QY.productId === CY.productId && QY.store === CY.store && !(0, yY.i)(QY.status)
+          customerInfo: dO,
+          actions: BO
+        } = OO, VO = QO.q[(0, QO.m)(QO.q, yO)], tO = void 0 === VO ? void 0 : (0, hO.e)(dO.entitlements, VO.entitlementId), gO = (0, cO.b)(dO, yO, kO);
+        if (void 0 === tO || null === gO) return null;
+        const wO = Object.entries(dO.subscriptions).find((OO => {
+          let [, yO] = OO;
+          return yO.productId === tO.productId && yO.store === tO.store && !(0, HO.i)(yO.status)
         }));
-        if (void 0 === FY) return null;
-        const [xY, KY] = FY, eY = (0, vY.getBillingStore)(), DY = (null === bY || void 0 === bY ? void 0 : bY.productId) === KY.productId && KY.store === eY;
+        if (void 0 === wO) return null;
+        const [bO, DO] = wO, UO = (0, zO.getBillingStore)(), RO = (null === EO || void 0 === EO ? void 0 : EO.productId) === DO.productId && DO.store === UO;
         return {
-          key: xY,
-          tierId: QY,
-          info: KY,
-          actions: null !== (HY = (0, ZY.e)(VY, xY)) && void 0 !== HY ? HY : PY,
-          date: oY,
-          pkg: DY ? bY : null,
-          storePage: (0, qY.g)(KY, eY)
+          key: bO,
+          tierId: yO,
+          info: DO,
+          actions: null !== (LO = (0, hO.e)(BO, bO)) && void 0 !== LO ? LO : GO,
+          date: gO,
+          pkg: RO ? EO : null,
+          storePage: (0, nO.e)(DO, UO)
         }
-      }(oY.answer, bY.tier, oY.pkg, Date.now()) : null;
+      }(gO.answer, EO.tier, gO.pkg, Date.now()) : null;
 
-      function uY() {
-        return !(0, vY.sessionActsForAccount)(QY) && (rY(), !0)
+      function lO() {
+        return !(0, zO.sessionActsForAccount)(yO) && (ZO(), !0)
       }
 
-      function OY(YY) {
-        YY instanceof VY.c && "loginRequired" === YY.code ? rY() : zY(function(YY) {
-          return YY instanceof VY.c && "storeUnavailable" === YY.code ? (console.warn("Billing: the store didn't take a subscription change:", YY), "store:subscriptionStoreUnavailable") : YY instanceof VY.c && "subscriptionActionUnavailable" === YY.code ? (console.warn("Billing: a subscription action billing no longer offers:", YY), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", YY), "store:subscriptionChangeFailed")
-        }(YY))
+      function TO(OO) {
+        OO instanceof BO.e && "loginRequired" === OO.code ? ZO() : oO(function(OO) {
+          return OO instanceof BO.e && "storeUnavailable" === OO.code ? (console.warn("Billing: the store didn't take a subscription change:", OO), "store:subscriptionStoreUnavailable") : OO instanceof BO.e && "subscriptionActionUnavailable" === OO.code ? (console.warn("Billing: a subscription action billing no longer offers:", OO), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", OO), "store:subscriptionChangeFailed")
+        }(OO))
       }
       return {
-        subscription: iY,
-        loadFailed: CY && HY && cY,
-        busy: wY,
-        errorKey: gY,
-        change: async function(YY, bY) {
-          if (null === iY || wY || uY()) return;
-          if (void 0 !== bY && !await bY()) return;
-          dY(!0), zY(null);
-          const lY = (0, mY.getBillingClient)();
+        subscription: iO,
+        loadFailed: tO && LO && JO,
+        busy: mO,
+        errorKey: sO,
+        change: async function(OO, EO) {
+          if (null === iO || mO || lO()) return;
+          if (void 0 !== EO && !await EO()) return;
+          jO(!0), oO(null);
+          const kO = (0, fO.getBillingClient)();
           try {
-            const bY = await ("cancel" === YY ? lY.cancelSubscription(iY.key) : lY.resumeSubscription(iY.key));
-            LY({
-              for: QY,
-              answer: bY,
-              pkg: iY.pkg
-            }), (0, GY.f)()
-          } catch (HY) {
-            OY(HY)
+            const EO = await ("cancel" === OO ? kO.cancelSubscription(iO.key) : kO.resumeSubscription(iO.key));
+            FO({
+              for: yO,
+              answer: EO,
+              pkg: iO.pkg
+            }), (0, KO.i)()
+          } catch (LO) {
+            TO(LO)
           } finally {
-            dY(!1)
+            jO(!1)
           }
         },
         openManagePage: async function() {
-          if (null === iY || wY || uY()) return;
-          const YY = (0, KY.isDiscordClient)() ? null : window.open("", "_blank");
-          dY(!0), zY(null);
+          if (null === iO || mO || lO()) return;
+          const OO = (0, DO.isDiscordClient)() ? null : window.open("", "_blank");
+          jO(!0), oO(null);
           try {
-            const QY = await (0, mY.getBillingClient)().subscriptionManagementUrl(iY.key, eY.g.get().getCurrentLanguageCode());
-            null === YY ? await (0, DY.i)(QY) : (YY.opener = null, YY.location.href = QY)
-          } catch (QY) {
-            null === YY || void 0 === YY || YY.close(), OY(QY)
+            const yO = await (0, fO.getBillingClient)().subscriptionManagementUrl(iO.key, UO.d.get().getCurrentLanguageCode());
+            null === OO ? await (0, RO.e)(yO) : (OO.opener = null, OO.location.href = yO)
+          } catch (yO) {
+            null === OO || void 0 === OO || OO.close(), TO(yO)
           } finally {
-            dY(!1)
+            jO(!1)
           }
         }
       }
     }
-    var hY = bY(1517),
-      wY = bY(1776),
-      dY = bY(4815),
-      gY = bY(1813),
-      zY = bY(1900),
-      iY = bY(1418);
+    var pO = EO(1358),
+      mO = EO(1631),
+      jO = EO(4696),
+      sO = EO(1674),
+      oO = EO(1768),
+      iO = EO(1265);
 
-    function uY(YY, QY) {
-      return new Date(YY).toLocaleDateString(QY, {
+    function lO(OO, yO) {
+      return new Date(OO).toLocaleDateString(yO, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function OY(YY) {
-      var QY;
+    function TO(OO) {
+      var yO;
       let {
-        showing: bY = !0,
-        className: lY
-      } = YY;
+        showing: EO = !0,
+        className: kO
+      } = OO;
       const {
-        t: BY,
-        selectedLanguage: VY
-      } = (0, hY.B)(), {
-        subscription: yY,
-        loadFailed: pY,
-        busy: ZY,
-        errorKey: fY,
-        change: CY,
-        openManagePage: FY
-      } = cY(bY);
-      if (pY) return (0, iY.jsx)("div", {
-        className: HY()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", lY),
-        children: BY("store:subscriptionLoadFailed")
+        t: dO,
+        selectedLanguage: BO
+      } = (0, pO.B)(), {
+        subscription: HO,
+        loadFailed: QO,
+        busy: hO,
+        errorKey: VO,
+        change: tO,
+        openManagePage: wO
+      } = JO(EO);
+      if (QO) return (0, iO.jsx)("div", {
+        className: LO()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", kO),
+        children: dO("store:subscriptionLoadFailed")
       });
-      if (null === yY) return null;
+      if (null === HO) return null;
       const {
-        date: xY,
-        info: KY,
-        actions: eY,
-        pkg: GY,
-        storePage: AY
-      } = yY, LY = xY.renews ? "store:renewsOn" : "store:endsOn", mY = uY(xY.at, (0, hY.p)(VY.code, LY)), PY = BY((0, oY.n)(yY.tierId).nameKey), rY = null !== KY.billingIssueDetectedAt, jY = null === AY ? null : BY("store:manageInStore", {
-        store: qY.k[AY.store]
-      }), OY = null !== (QY = null === AY || void 0 === AY ? void 0 : AY.url) && void 0 !== QY ? QY : null;
-      return (0, iY.jsxs)("div", {
-        className: HY()("RankSubscriptionManage", lY),
-        children: [(0, iY.jsxs)("div", {
+        date: bO,
+        info: DO,
+        actions: UO,
+        pkg: KO,
+        storePage: cO
+      } = HO, FO = bO.renews ? "store:renewsOn" : "store:endsOn", fO = lO(bO.at, (0, pO.q)(BO.code, FO)), GO = dO((0, gO.o)(HO.tierId).nameKey), ZO = null !== DO.billingIssueDetectedAt, vO = null === cO ? null : dO("store:manageInStore", {
+        store: nO.j[cO.store]
+      }), TO = null !== (yO = null === cO || void 0 === cO ? void 0 : cO.url) && void 0 !== yO ? yO : null;
+      return (0, iO.jsxs)("div", {
+        className: LO()("RankSubscriptionManage", kO),
+        children: [(0, iO.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [BY(LY, {
-            date: mY
-          }), xY.renews && null !== GY && (0, vY.subscriptionsSold)() && (0, iY.jsxs)(iY.Fragment, {
-            children: [" \xb7 ", BY("store:pricePerMonth", {
-              price: (0, dY.g)(GY)
+          children: [dO(FO, {
+            date: fO
+          }), bO.renews && null !== KO && (0, zO.subscriptionsSold)() && (0, iO.jsxs)(iO.Fragment, {
+            children: [" \xb7 ", dO("store:pricePerMonth", {
+              price: (0, jO.e)(KO)
             })]
           })]
-        }), rY && (0, iY.jsxs)("div", {
+        }), ZO && (0, iO.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, iY.jsx)(gY.e, {
+          children: [(0, iO.jsx)(sO.c, {
             name: "triangle-exclamation"
-          }), " ", BY("store:paymentFailing", {
-            rank: PY
+          }), " ", dO("store:paymentFailing", {
+            rank: GO
           })]
-        }), null !== jY && null === OY && (0, iY.jsx)("div", {
+        }), null !== vO && null === TO && (0, iO.jsx)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: jY
-        }), (0, iY.jsxs)("div", {
+          children: vO
+        }), (0, iO.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [null !== OY && (0, iY.jsx)(zY.g, {
+          children: [null !== TO && (0, iO.jsx)(oO.g, {
             onClick: () => {
-              (0, DY.i)(OY).catch((() => {}))
+              (0, RO.e)(TO).catch((() => {}))
             },
-            children: jY
-          }), eY.manage && (0, iY.jsx)(zY.g, {
-            disabled: ZY,
+            children: vO
+          }), UO.manage && (0, iO.jsx)(oO.g, {
+            disabled: hO,
             onClick: () => {
-              FY()
+              wO()
             },
-            children: BY(rY ? "store:updatePayment" : "payments:manageSubscription")
-          }), eY.resume && (0, iY.jsx)(zY.e, {
-            loading: ZY,
+            children: dO(ZO ? "store:updatePayment" : "payments:manageSubscription")
+          }), UO.resume && (0, iO.jsx)(oO.d, {
+            loading: hO,
             onClick: () => {
-              CY("resume")
+              tO("resume")
             },
-            children: BY("store:resumeSubscription")
-          }), eY.cancel && (0, iY.jsx)(zY.R, {
-            loading: ZY,
+            children: dO("store:resumeSubscription")
+          }), UO.cancel && (0, iO.jsx)(oO.N, {
+            loading: hO,
             onClick: () => {
-              CY("cancel", (() => async function(YY, QY, bY) {
-                const lY = Date.now() >= YY.info.currentPeriodEnd;
-                return !0 === await wY.NotificationProvider.showPromptPopup({
+              tO("cancel", (() => async function(OO, yO, EO) {
+                const kO = Date.now() >= OO.info.currentPeriodEnd;
+                return !0 === await mO.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: lY ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: kO ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: QY
+                      rank: yO
                     },
                     subtitle: {
-                      rank: QY,
-                      date: bY
+                      rank: yO,
+                      date: EO
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -8069,175 +8069,175 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              }(yY, PY, uY(KY.currentPeriodEnd, (0, hY.p)(VY.code, "store:cancelKeepsUntil")))))
+              }(HO, GO, lO(DO.currentPeriodEnd, (0, pO.q)(BO.code, "store:cancelKeepsUntil")))))
             },
-            children: BY("store:cancelSubscription")
+            children: dO("store:cancelSubscription")
           })]
-        }), null !== fY && (0, iY.jsx)("div", {
+        }), null !== VO && (0, iO.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: BY(fY)
+          children: dO(VO)
         })]
       })
     }
   },
-  38086: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => eY
+  37764: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => UO
     });
-    var lY = bY(64),
-      HY = bY(1544),
-      vY = bY(700),
-      qY = bY(720),
-      BY = bY(4544),
-      VY = bY(1517),
-      yY = bY(1776),
-      pY = bY(4492),
-      ZY = bY(1447),
-      fY = bY(1900),
-      CY = bY(4887),
-      oY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1387),
+      zO = EO(672),
+      nO = EO(685),
+      dO = EO(4441),
+      BO = EO(1358),
+      HO = EO(1631),
+      QO = EO(4374),
+      hO = EO(1286),
+      VO = EO(1768),
+      tO = EO(4776),
+      gO = EO(1265);
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        preview: QY
-      } = YY;
+        preview: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, VY.B)(), lY = (0, CY.i)(QY, "store:retiredRankRefundText"), qY = QY.premiumCurrency.toLocaleString();
-      return (0, oY.jsx)(oY.Fragment, {
-        children: bY("store:retiredRankRefundText", {
-          time: lY,
-          amount: qY,
-          superFriendLimit: (0, HY.d)([vY.r.rank]),
-          friendLimit: (0, HY.d)([])
+        t: EO
+      } = (0, BO.B)(), kO = (0, tO.f)(yO, "store:retiredRankRefundText"), nO = yO.premiumCurrency.toLocaleString();
+      return (0, gO.jsx)(gO.Fragment, {
+        children: EO("store:retiredRankRefundText", {
+          time: kO,
+          amount: nO,
+          superFriendLimit: (0, LO.b)([zO.u.rank]),
+          friendLimit: (0, LO.b)([])
         })
       })
     }
 
-    function xY(YY, QY) {
-      yY.NotificationProvider.showAlertPopup({
-        title: YY,
-        textOpts: QY,
+    function bO(OO, yO) {
+      HO.NotificationProvider.showAlertPopup({
+        title: OO,
+        textOpts: yO,
         confirmText: "general:ok",
         unlockPointerKey: "retiredRankRefund"
       })
     }
 
-    function KY(YY, QY, bY) {
-      const lY = QY instanceof qY.d ? QY.errorMessageForUser : null;
-      null === lY && console.error(`Retired rank refund: ${YY} failed:`, QY), xY(null !== lY && void 0 !== lY ? lY : bY)
+    function DO(OO, yO, EO) {
+      const kO = yO instanceof nO.b ? yO.errorMessageForUser : null;
+      null === kO && console.error(`Retired rank refund: ${OO} failed:`, yO), bO(null !== kO && void 0 !== kO ? kO : EO)
     }
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        className: QY
-      } = YY;
+        className: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, VY.B)(), [HY, vY] = (0, lY.useState)(!1);
-      return (0, oY.jsx)(fY.g, {
-        className: QY,
-        loading: HY,
+        t: EO
+      } = (0, BO.B)(), [LO, zO] = (0, kO.useState)(!1);
+      return (0, gO.jsx)(VO.g, {
+        className: yO,
+        loading: LO,
         analyticsClick: {
           id: "store.retired_rank_refund"
         },
         onClick: () => {
-          vY(!0), async function() {
-            let YY;
+          zO(!0), async function() {
+            let OO;
             try {
-              YY = await (0, BY.k)()
-            } catch (QY) {
-              return void KY("loading the preview", QY, "store:rankCheckFailed")
+              OO = await (0, dO.h)()
+            } catch (yO) {
+              return void DO("loading the preview", yO, "store:rankCheckFailed")
             }
-            if (!0 === await yY.NotificationProvider.showPromptPopup({
+            if (!0 === await HO.NotificationProvider.showPromptPopup({
                 title: "store:retiredRankRefundTitle",
-                subtitle: (0, oY.jsx)(FY, {
-                  preview: YY
+                subtitle: (0, gO.jsx)(wO, {
+                  preview: OO
                 }),
                 confirmText: "store:retiredRankRefundConfirm",
                 cancelText: "general:cancel",
                 unlockPointerKey: "retiredRankRefundConfirm"
               }).getResult()) try {
-              const YY = await (0, BY.n)();
-              (await ZY.userContextManager.getCurrentUserContext()).setRanks(YY.ranks), pY.premiumCurrencyWalletStore.refresh(), xY("store:retiredRankRefunded", {
+              const OO = await (0, dO.m)();
+              (await hO.userContextManager.getCurrentUserContext()).setRanks(OO.ranks), QO.premiumCurrencyWalletStore.refresh(), bO("store:retiredRankRefunded", {
                 title: {
-                  amount: YY.premiumCurrency.toLocaleString()
+                  amount: OO.premiumCurrency.toLocaleString()
                 }
               })
-            } catch (QY) {
-              KY("refunding", QY, "store:retiredRankRefundFailed")
+            } catch (yO) {
+              DO("refunding", yO, "store:retiredRankRefundFailed")
             }
           }().finally((() => {
-            vY(!1)
+            zO(!1)
           }))
         },
-        children: bY("store:retiredRankRefund")
+        children: EO("store:retiredRankRefund")
       })
     }
   },
-  38484: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => XY
+  38199: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => rO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(4815),
-      BY = bY(2001),
-      VY = bY(4980),
-      yY = bY(38488),
-      pY = bY(1996),
-      ZY = bY(4084),
-      fY = bY(1517),
-      CY = bY(1926),
-      oY = bY(4904),
-      FY = bY(2989),
-      xY = bY(4688),
-      KY = bY(1813),
-      eY = bY(1968),
-      DY = bY(1587),
-      GY = bY(38474),
-      AY = bY(1921),
-      LY = bY(3067),
-      mY = bY(2004),
-      PY = bY(38514),
-      rY = bY(4710),
-      jY = bY(38506),
-      cY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(4696),
+      dO = EO(1868),
+      BO = EO(4869),
+      HO = EO(38202),
+      QO = EO(1865),
+      hO = EO(3998),
+      VO = EO(1358),
+      tO = EO(1779),
+      gO = EO(4794),
+      wO = EO(2900),
+      bO = EO(4579),
+      DO = EO(1674),
+      UO = EO(1829),
+      RO = EO(1431),
+      KO = EO(38180),
+      cO = EO(1777),
+      FO = EO(2998),
+      fO = EO(1877),
+      GO = EO(38226),
+      ZO = EO(4606),
+      vO = EO(38217),
+      JO = EO(1265);
 
-    function hY(YY) {
+    function pO(OO) {
       let {
-        character: QY,
-        drawn: bY,
-        onDrawn: lY
-      } = YY;
-      const qY = (0, vY.useRef)(null);
-      if ((0, vY.useContext)(jY.d)) return null;
-      const BY = (0, PY.c)(QY);
-      return (0, cY.jsx)("div", {
-        className: HY()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: bY
+        character: yO,
+        drawn: EO,
+        onDrawn: kO
+      } = OO;
+      const nO = (0, zO.useRef)(null);
+      if ((0, zO.useContext)(vO.e)) return null;
+      const dO = (0, GO.b)(yO);
+      return (0, JO.jsx)("div", {
+        className: LO()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: EO
         }),
-        children: (0, cY.jsx)(vY.Suspense, {
+        children: (0, JO.jsx)(zO.Suspense, {
           fallback: null,
-          children: (0, cY.jsx)(rY.e, {
-            ref: qY,
+          children: (0, JO.jsx)(ZO.b, {
+            ref: nO,
             framing: "store",
-            turntableFromYaw: bY ? BY.yaw : null,
+            turntableFromYaw: EO ? dO.yaw : null,
             onReady: () => {
-              var YY, bY;
-              null === (YY = qY.current) || void 0 === YY || YY.setOrbit(BY), null === (bY = qY.current) || void 0 === bY || bY.setAllCosmetics(mY.e[QY].cosmetics)
+              var OO, EO;
+              null === (OO = nO.current) || void 0 === OO || OO.setOrbit(dO), null === (EO = nO.current) || void 0 === EO || EO.setAllCosmetics(fO.b[yO].cosmetics)
             },
-            onDrawn: lY
+            onDrawn: kO
           })
         })
       })
     }
-    var wY = bY(4787),
-      dY = bY(4790),
-      gY = bY(4795),
-      zY = bY(4929);
-    const iY = {
+    var mO = EO(4668),
+      jO = EO(4674),
+      sO = EO(4681),
+      oO = EO(4819);
+    const iO = {
         common: "StoreCharacterCardCommon",
         uncommon: "StoreCharacterCardUncommon",
         rare: "StoreCharacterCardRare",
@@ -8246,174 +8246,174 @@ export const modules = {
         mythic: "StoreCharacterCardMythic",
         ultra: "StoreCharacterCardUltra"
       },
-      uY = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
+      lO = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
 
-    function OY(YY) {
-      var QY;
+    function TO(OO) {
+      var yO;
       let {
-        tile: bY,
-        seasonPass: lY,
-        canGoLive: qY,
-        live: yY,
-        busy: FY,
-        highlight: mY,
-        onLiveStart: PY,
-        onLiveEnd: rY,
-        onOpen: jY,
-        onAct: zY,
-        onNeedRecipient: OY
-      } = YY;
+        tile: EO,
+        seasonPass: kO,
+        canGoLive: nO,
+        live: HO,
+        busy: wO,
+        highlight: fO,
+        onLiveStart: GO,
+        onLiveEnd: ZO,
+        onOpen: vO,
+        onAct: oO,
+        onNeedRecipient: TO
+      } = OO;
       const {
-        t: WY
-      } = (0, fY.B)(), {
-        pack: tY,
-        state: EY
-      } = bY, UY = BY.c[tY], NY = (0, BY.f)(tY), IY = (0, LY.n)(tY), sY = xY.g[IY], nY = uY.has(IY), {
-        tier: MY
-      } = UY, aY = (0, gY.f)(tY), XY = "legendary" === MY || "mythic" === MY || "ultra" === MY, TY = (0, vY.useRef)(null);
-      (0, AY.d)(TY, "epic" === MY || XY || nY);
-      const [RY, SY] = (0, vY.useState)(!1);
-      return !yY && RY && SY(!1), (0, cY.jsxs)(DY.c, {
+        t: uO
+      } = (0, VO.B)(), {
+        pack: qO,
+        state: xO
+      } = EO, NO = dO.b[qO], IO = (0, dO.d)(qO), YO = (0, FO.o)(qO), XO = bO.h[YO], aO = lO.has(YO), {
+        tier: CO
+      } = NO, PO = (0, sO.g)(qO), rO = "legendary" === CO || "mythic" === CO || "ultra" === CO, WO = (0, zO.useRef)(null);
+      (0, cO.b)(WO, "epic" === CO || rO || aO);
+      const [AO, eO] = (0, zO.useState)(!1);
+      return !HO && AO && eO(!1), (0, JO.jsxs)(RO.b, {
         level: 3,
         size: "medium",
         interactive: !0,
         surface: "content",
-        ref: TY,
-        className: HY()("StoreCharacterCard", iY[MY], {
-          StoreCharacterCardOwned: "owned" === EY || "recipientOwns" === EY,
-          StoreCharacterCardGift: (0, VY.l)(EY),
-          StoreCharacterCardItem: void 0 === NY
+        ref: WO,
+        className: LO()("StoreCharacterCard", iO[CO], {
+          StoreCharacterCardOwned: "owned" === xO || "recipientOwns" === xO,
+          StoreCharacterCardGift: (0, BO.j)(xO),
+          StoreCharacterCardItem: void 0 === IO
         }),
-        onPointerMove: YY => {
-          "mouse" !== YY.pointerType || 0 === YY.movementX && 0 === YY.movementY || !qY || yY || void 0 === NY || PY()
+        onPointerMove: OO => {
+          "mouse" !== OO.pointerType || 0 === OO.movementX && 0 === OO.movementY || !nO || HO || void 0 === IO || GO()
         },
-        onPointerLeave: rY,
-        children: [(0, cY.jsx)("div", {
+        onPointerLeave: ZO,
+        children: [(0, JO.jsx)("div", {
           className: "StoreCharacterBackdrop",
-          children: sY && (0, cY.jsx)(sY, {
+          children: XO && (0, JO.jsx)(XO, {
             simple: !0
           })
-        }), XY && (0, cY.jsx)("div", {
+        }), rO && (0, JO.jsx)("div", {
           className: "StoreCharacterRays"
-        }), (0, cY.jsxs)(eY.LinkPreserveSearch, {
+        }), (0, JO.jsxs)(UO.LinkPreserveSearch, {
           className: "StoreCharacterLink",
-          to: (0, pY.h)({
+          to: (0, QO.c)({
             kind: "pack",
-            pack: tY
+            pack: qO
           }, Date.now()),
-          "data-store-item": tY,
-          onClick: YY => {
-            (0, CY.d)(YY) && (YY.preventDefault(), jY())
+          "data-store-item": qO,
+          onClick: OO => {
+            (0, tO.e)(OO) && (OO.preventDefault(), vO())
           },
-          children: [(0, cY.jsxs)("div", {
+          children: [(0, JO.jsxs)("div", {
             className: "StoreCharacterStage",
-            children: [(0, cY.jsx)("div", {
+            children: [(0, JO.jsx)("div", {
               className: "StoreCharacterHalo"
-            }), (0, cY.jsx)("div", {
-              className: HY()("StoreCharacterFigure", {
-                StoreCharacterFigureCovered: RY
+            }), (0, JO.jsx)("div", {
+              className: LO()("StoreCharacterFigure", {
+                StoreCharacterFigureCovered: AO
               }),
               style: {
-                backgroundImage: `url(${(0,LY.s)(tY)})`
+                backgroundImage: `url(${(0,FO.w)(qO)})`
               }
-            }), yY && void 0 !== NY && (0, cY.jsx)(hY, {
-              character: NY,
-              drawn: RY,
+            }), HO && void 0 !== IO && (0, JO.jsx)(pO, {
+              character: IO,
+              drawn: AO,
               onDrawn: () => {
-                SY(!0)
+                eO(!0)
               }
             })]
-          }), (0, cY.jsx)("div", {
+          }), (0, JO.jsx)("div", {
             className: "StoreCharacterName",
-            children: null !== (QY = UY.displayName) && void 0 !== QY ? QY : tY
-          }), (0, cY.jsxs)("div", {
+            children: null !== (yO = NO.displayName) && void 0 !== yO ? yO : qO
+          }), (0, JO.jsxs)("div", {
             className: "StoreCharacterTierLine",
-            children: [(0, cY.jsx)(wY.b, {
-              tier: MY
-            }), aY && (0, cY.jsxs)("span", {
+            children: [(0, JO.jsx)(mO.d, {
+              tier: CO
+            }), PO && (0, JO.jsxs)("span", {
               className: "StoreTierLabel StoreCharacterAnimated",
-              children: [(0, cY.jsx)(KY.e, {
+              children: [(0, JO.jsx)(DO.c, {
                 name: "film"
-              }), WY("packPerks:badgeAnimated")]
-            }), null !== lY && (0, oY.J)(lY, tY) && (0, cY.jsx)("span", {
+              }), uO("packPerks:badgeAnimated")]
+            }), null !== kO && (0, gO.J)(kO, qO) && (0, JO.jsx)("span", {
               className: "StoreTierLabel StoreCharacterInSeasonPass",
-              children: WY("store:inBlockPass", {
-                emoji: lY.emoji
+              children: uO("store:inBlockPass", {
+                emoji: kO.emoji
               })
             })]
           })]
-        }), (0, cY.jsx)("div", {
+        }), (0, JO.jsx)("div", {
           className: "StoreCharacterScrim"
-        }), nY && (0, cY.jsx)("span", {
+        }), aO && (0, JO.jsx)("span", {
           className: "StoreCharacterNew",
-          children: (0, cY.jsx)(GY.d, {})
-        }), (0, cY.jsx)(dY.d, {
-          pack: tY,
+          children: (0, JO.jsx)(KO.e, {})
+        }), (0, JO.jsx)(jO.e, {
+          pack: qO,
           iconOnly: !0,
-          className: HY()({
-            PackAnimatedBadgeBelowOwned: "owned" === EY
+          className: LO()({
+            PackAnimatedBadgeBelowOwned: "owned" === xO
           })
-        }), "owned" === EY && (0, cY.jsx)("span", {
+        }), "owned" === xO && (0, JO.jsx)("span", {
           className: "StoreCharacterOwned",
-          title: WY("general:owned"),
-          "aria-label": WY("general:owned"),
-          children: (0, cY.jsx)(KY.e, {
+          title: uO("general:owned"),
+          "aria-label": uO("general:owned"),
+          children: (0, JO.jsx)(DO.c, {
             name: "check"
           })
-        }), (0, cY.jsx)("div", {
+        }), (0, JO.jsx)("div", {
           className: "StoreCharacterPlate",
-          children: (0, cY.jsx)(VY.i, {
-            state: EY,
-            item: tY,
-            price: (0, ZY.e)(tY),
-            busy: FY,
-            highlight: mY,
-            onAct: zY,
-            onNeedRecipient: OY
+          children: (0, JO.jsx)(BO.g, {
+            state: xO,
+            item: qO,
+            price: (0, hO.h)(qO),
+            busy: wO,
+            highlight: fO,
+            onAct: oO,
+            onNeedRecipient: TO
           })
         })]
       })
     }
 
-    function WY(YY) {
+    function uO(OO) {
       let {
-        tiles: QY,
-        busy: bY,
-        highlightItem: lY,
-        onOpen: HY,
-        onAct: qY,
-        onNeedRecipient: BY,
-        livePack: VY,
-        setLivePack: yY
-      } = YY;
-      const [pY] = (0, vY.useState)(FY.k), ZY = (0, zY.d)();
-      return (0, cY.jsx)("div", {
+        tiles: yO,
+        busy: EO,
+        highlightItem: kO,
+        onOpen: LO,
+        onAct: nO,
+        onNeedRecipient: dO,
+        livePack: BO,
+        setLivePack: HO
+      } = OO;
+      const [QO] = (0, zO.useState)(wO.k), hO = (0, oO.d)();
+      return (0, JO.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: QY.map((YY => (0, cY.jsx)(OY, {
-          tile: YY,
-          seasonPass: ZY,
-          canGoLive: !pY,
-          live: VY === YY.pack,
-          busy: bY,
-          highlight: lY === YY.pack,
+        children: yO.map((OO => (0, JO.jsx)(TO, {
+          tile: OO,
+          seasonPass: hO,
+          canGoLive: !QO,
+          live: BO === OO.pack,
+          busy: EO,
+          highlight: kO === OO.pack,
           onLiveStart: () => {
-            yY(YY.pack)
+            HO(OO.pack)
           },
           onLiveEnd: () => {
-            yY((QY => QY === YY.pack ? null : QY))
+            HO((yO => yO === OO.pack ? null : yO))
           },
           onOpen: () => {
-            HY(YY.pack)
+            LO(OO.pack)
           },
           onAct: () => {
-            qY(YY.pack)
+            nO(OO.pack)
           },
-          onNeedRecipient: BY
-        }, YY.pack)))
+          onNeedRecipient: dO
+        }, OO.pack)))
       })
     }
-    const tY = ["infernalCharacter", "wildSpiritsShark", "wildSpiritsWolfKnight"],
-      EY = [
+    const qO = ["infernalCharacter", "wildSpiritsShark", "wildSpiritsWolfKnight"],
+      xO = [
         ["edgarCharacter", "bubblesCharacter", "yetiCharacter", "camillaCharacter"],
         ["astroVex", "astroNova", "astroRex", "astroZara"],
         ["wildSpiritsKitsune", "wildSpiritsBear"],
@@ -8422,201 +8422,201 @@ export const modules = {
         ["springDaisy", "springHarry", "springGnome", "springPoppy"],
         ["snorklesonCharacter", "robinCharacter", "sableCharacter", "ronCharacter"]
       ].flat();
-    var UY = bY(978);
-    const NY = new URLSearchParams(window.location.search).has("storeFeatured"),
-      IY = NY || "featured" === UY.b.store_featured_v1;
-    var sY = bY(4079),
-      nY = bY(38533);
+    var NO = EO(860);
+    const IO = new URLSearchParams(window.location.search).has("storeFeatured"),
+      YO = IO || "featured" === NO.c.store_featured_v1;
+    var XO = EO(3990),
+      aO = EO(38243);
 
-    function MY(YY) {
+    function CO(OO) {
       let {
-        title: QY
-      } = YY;
-      return (0, cY.jsx)("h2", {
+        title: yO
+      } = OO;
+      return (0, JO.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, cY.jsx)("span", {
+        children: (0, JO.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: QY
+          children: yO
         })
       })
     }
 
-    function aY(YY) {
+    function PO(OO) {
       let {
-        mountAtOnce: QY,
-        children: bY
-      } = YY;
-      const lY = (0, vY.useRef)(null),
-        [HY, qY] = (0, vY.useState)(QY),
-        BY = (0, nY.c)();
-      return (0, vY.useLayoutEffect)((() => {
-        const YY = lY.current;
-        YY && YY.getBoundingClientRect().top < YY.parentElement.getBoundingClientRect().bottom && qY(!0)
-      }), []), HY || BY ? (0, cY.jsx)(cY.Fragment, {
-        children: bY
-      }) : (0, cY.jsx)("div", {
-        ref: lY
+        mountAtOnce: yO,
+        children: EO
+      } = OO;
+      const kO = (0, zO.useRef)(null),
+        [LO, nO] = (0, zO.useState)(yO),
+        dO = (0, aO.c)();
+      return (0, zO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        OO && OO.getBoundingClientRect().top < OO.parentElement.getBoundingClientRect().bottom && nO(!0)
+      }), []), LO || dO ? (0, JO.jsx)(JO.Fragment, {
+        children: EO
+      }) : (0, JO.jsx)("div", {
+        ref: kO
       })
     }
 
-    function XY(YY) {
-      const [QY, bY] = (0, vY.useState)(null), [lY, HY] = (0, vY.useState)(YY.hidden);
-      return lY !== YY.hidden && (HY(YY.hidden), YY.hidden || bY(null)), (0, cY.jsx)(jY.d.Provider, {
-        value: YY.hidden,
-        children: (0, cY.jsx)(TY, {
-          ...YY,
-          livePack: QY,
-          setLivePack: bY
+    function rO(OO) {
+      const [yO, EO] = (0, zO.useState)(null), [kO, LO] = (0, zO.useState)(OO.hidden);
+      return kO !== OO.hidden && (LO(OO.hidden), OO.hidden || EO(null)), (0, JO.jsx)(vO.e.Provider, {
+        value: OO.hidden,
+        children: (0, JO.jsx)(WO, {
+          ...OO,
+          livePack: yO,
+          setLivePack: EO
         })
       })
     }
-    const TY = (0, vY.memo)(RY, ((YY, QY) => QY.hidden));
+    const WO = (0, zO.memo)(AO, ((OO, yO) => yO.hidden));
 
-    function RY(YY) {
+    function AO(OO) {
       let {
-        layout: QY,
-        livePack: bY,
-        setLivePack: lY,
-        mountAtOnce: pY,
-        bundleGift: ZY,
-        superRankTotalDays: CY,
-        busy: oY,
-        highlightItem: FY,
-        onOpen: xY,
-        onAct: KY,
-        onNeedRecipient: eY,
-        dailyDropTile: DY,
-        dealBanner: GY,
-        rankWearer: AY,
-        portrait: LY
-      } = YY;
+        layout: yO,
+        livePack: EO,
+        setLivePack: kO,
+        mountAtOnce: QO,
+        bundleGift: hO,
+        superRankTotalDays: tO,
+        busy: gO,
+        highlightItem: wO,
+        onOpen: bO,
+        onAct: DO,
+        onNeedRecipient: UO,
+        dailyDropTile: RO,
+        dealBanner: KO,
+        rankWearer: cO,
+        portrait: FO
+      } = OO;
       const {
-        t: mY
-      } = (0, fY.B)(), PY = QY.packs.filter((YY => void 0 === (0, BY.f)(YY.pack) && !(0, BY.i)(YY.pack))), rY = QY.packs.filter((YY => void 0 !== (0, BY.f)(YY.pack))), jY = QY.packs.filter((YY => (0, BY.i)(YY.pack))), {
-        featured: hY,
-        rest: wY
-      } = IY ? function(YY, QY) {
-        const bY = new Map(YY.map((YY => [YY.pack, YY]))),
-          lY = YY => YY.flatMap((YY => {
-            const QY = bY.get(YY);
-            return QY ? [QY] : []
+        t: fO
+      } = (0, VO.B)(), GO = yO.packs.filter((OO => void 0 === (0, dO.d)(OO.pack) && !(0, dO.j)(OO.pack))), ZO = yO.packs.filter((OO => void 0 !== (0, dO.d)(OO.pack))), vO = yO.packs.filter((OO => (0, dO.j)(OO.pack))), {
+        featured: pO,
+        rest: mO
+      } = YO ? function(OO, yO) {
+        const EO = new Map(OO.map((OO => [OO.pack, OO]))),
+          kO = OO => OO.flatMap((OO => {
+            const yO = EO.get(OO);
+            return yO ? [yO] : []
           })),
-          HY = lY(tY),
-          vY = QY ? HY.slice(0, HY.length - HY.length % 2) : HY,
-          qY = new Set([...tY, ...EY]),
-          BY = YY.filter((YY => !qY.has(YY.pack)));
+          LO = kO(qO),
+          zO = yO ? LO.slice(0, LO.length - LO.length % 2) : LO,
+          nO = new Set([...qO, ...xO]),
+          dO = OO.filter((OO => !nO.has(OO.pack)));
         return {
-          featured: vY,
-          rest: [...HY.slice(vY.length), ...lY(EY), ...BY]
+          featured: zO,
+          rest: [...LO.slice(zO.length), ...kO(xO), ...dO]
         }
-      }(rY, LY) : {
+      }(ZO, FO) : {
         featured: [],
-        rest: rY
-      }, dY = hY.length > 0, gY = dY && null !== QY.superRank && "hyper" === (0, sY.u)(Date.now()).look;
-      (0, vY.useEffect)((() => {
-        !NY && (0, UY.n)("store_featured_v1") && (0, UY.r)("store_featured_v1")
+        rest: ZO
+      }, jO = pO.length > 0, sO = jO && null !== yO.superRank && "hyper" === (0, XO.s)(Date.now()).look;
+      (0, zO.useEffect)((() => {
+        !IO && (0, NO.m)("store_featured_v1") && (0, NO.p)("store_featured_v1")
       }), []);
-      const zY = null === bY,
-        iY = null !== QY.superRank && (0, cY.jsx)(yY.d, {
-          state: QY.superRank.state,
-          urgent: QY.superRank.urgent,
-          daysLeft: QY.superRankDaysLeft,
-          totalDays: CY,
-          recipientHasSuperRank: QY.recipientHasSuperRank,
-          wearer: AY,
-          live: zY,
-          portrait: LY,
-          half: gY,
-          busy: oY,
-          highlight: "superRank" === FY,
+      const oO = null === EO,
+        iO = null !== yO.superRank && (0, JO.jsx)(HO.c, {
+          state: yO.superRank.state,
+          urgent: yO.superRank.urgent,
+          daysLeft: yO.superRankDaysLeft,
+          totalDays: tO,
+          recipientHasSuperRank: yO.recipientHasSuperRank,
+          wearer: cO,
+          live: oO,
+          portrait: FO,
+          half: sO,
+          busy: gO,
+          highlight: "superRank" === wO,
           onOpen: () => {
-            xY("superRank")
+            bO("superRank")
           },
           onAct: () => {
-            KY("superRank")
+            DO("superRank")
           },
-          onNeedRecipient: eY
+          onNeedRecipient: UO
         });
-      return (0, cY.jsxs)(cY.Fragment, {
-        children: [(0, cY.jsx)(qY.c, {
+      return (0, JO.jsxs)(JO.Fragment, {
+        children: [(0, JO.jsx)(nO.d, {
           className: "StoreSuperGems",
-          gift: ZY,
-          highlightSku: FY,
-          leadingTile: DY,
-          afterLeadingTile: GY
-        }), iY && !gY && (0, cY.jsxs)(cY.Fragment, {
-          children: [(0, cY.jsx)(MY, {
-            title: mY("store:rank")
-          }), iY]
-        }), dY && (0, cY.jsxs)(cY.Fragment, {
-          children: [(0, cY.jsx)(MY, {
-            title: mY("store:featured")
-          }), (0, cY.jsx)("div", {
+          gift: hO,
+          highlightSku: wO,
+          leadingTile: RO,
+          afterLeadingTile: KO
+        }), iO && !sO && (0, JO.jsxs)(JO.Fragment, {
+          children: [(0, JO.jsx)(CO, {
+            title: fO("store:rank")
+          }), iO]
+        }), jO && (0, JO.jsxs)(JO.Fragment, {
+          children: [(0, JO.jsx)(CO, {
+            title: fO("store:featured")
+          }), (0, JO.jsx)("div", {
             className: "StoreFeaturedBand",
-            children: (0, cY.jsxs)("div", {
-              className: HY()("StoreFeaturedBandGrid", {
-                StoreFeaturedBandWithRank: gY
+            children: (0, JO.jsxs)("div", {
+              className: LO()("StoreFeaturedBandGrid", {
+                StoreFeaturedBandWithRank: sO
               }),
               style: {
-                "--featuredCount": hY.length
+                "--featuredCount": pO.length
               },
-              children: [gY && iY, (0, cY.jsx)(WY, {
-                tiles: hY,
-                busy: oY,
-                highlightItem: FY,
-                onOpen: xY,
-                onAct: KY,
-                onNeedRecipient: eY,
-                livePack: bY,
-                setLivePack: lY
+              children: [sO && iO, (0, JO.jsx)(uO, {
+                tiles: pO,
+                busy: gO,
+                highlightItem: wO,
+                onOpen: bO,
+                onAct: DO,
+                onNeedRecipient: UO,
+                livePack: EO,
+                setLivePack: kO
               })]
             })
           })]
-        }), (0, cY.jsxs)(aY, {
-          mountAtOnce: pY,
-          children: [PY.length > 0 && (0, cY.jsxs)(cY.Fragment, {
-            children: [(0, cY.jsx)(MY, {
-              title: mY("store:bundles")
-            }), (0, cY.jsx)("div", {
+        }), (0, JO.jsxs)(PO, {
+          mountAtOnce: QO,
+          children: [GO.length > 0 && (0, JO.jsxs)(JO.Fragment, {
+            children: [(0, JO.jsx)(CO, {
+              title: fO("store:bundles")
+            }), (0, JO.jsx)("div", {
               className: "StorePackGrid",
-              children: PY.map((YY => (0, cY.jsx)(VY.c, {
-                pack: YY.pack,
-                state: YY.state,
-                busy: oY,
+              children: GO.map((OO => (0, JO.jsx)(BO.d, {
+                pack: OO.pack,
+                state: OO.state,
+                busy: gO,
                 onOpen: () => {
-                  xY(YY.pack)
+                  bO(OO.pack)
                 },
                 onAct: () => {
-                  KY(YY.pack)
+                  DO(OO.pack)
                 },
-                onNeedRecipient: eY
-              }, YY.pack)))
+                onNeedRecipient: UO
+              }, OO.pack)))
             })]
-          }), (0, cY.jsxs)(aY, {
-            mountAtOnce: pY,
-            children: [(0, cY.jsx)(MY, {
-              title: mY("store:characters")
-            }), (0, cY.jsx)(WY, {
-              tiles: wY,
-              busy: oY,
-              highlightItem: FY,
-              onOpen: xY,
-              onAct: KY,
-              onNeedRecipient: eY,
-              livePack: bY,
-              setLivePack: lY
-            }), jY.length > 0 && (0, cY.jsxs)(cY.Fragment, {
-              children: [(0, cY.jsx)(MY, {
-                title: mY("store:premiumItems")
-              }), (0, cY.jsx)(WY, {
-                tiles: jY,
-                busy: oY,
-                highlightItem: FY,
-                onOpen: xY,
-                onAct: KY,
-                onNeedRecipient: eY,
-                livePack: bY,
-                setLivePack: lY
+          }), (0, JO.jsxs)(PO, {
+            mountAtOnce: QO,
+            children: [(0, JO.jsx)(CO, {
+              title: fO("store:characters")
+            }), (0, JO.jsx)(uO, {
+              tiles: mO,
+              busy: gO,
+              highlightItem: wO,
+              onOpen: bO,
+              onAct: DO,
+              onNeedRecipient: UO,
+              livePack: EO,
+              setLivePack: kO
+            }), vO.length > 0 && (0, JO.jsxs)(JO.Fragment, {
+              children: [(0, JO.jsx)(CO, {
+                title: fO("store:premiumItems")
+              }), (0, JO.jsx)(uO, {
+                tiles: vO,
+                busy: gO,
+                highlightItem: wO,
+                onOpen: bO,
+                onAct: DO,
+                onNeedRecipient: UO,
+                livePack: EO,
+                setLivePack: kO
               })]
             })]
           })]
@@ -8624,198 +8624,198 @@ export const modules = {
       })
     }
   },
-  38488: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => rY,
-      g: () => mY
+  38202: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => ZO,
+      g: () => fO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1544),
-      BY = bY(2007),
-      VY = bY(1517),
-      yY = bY(1813),
-      pY = bY(1587),
-      ZY = bY(38113),
-      fY = bY(2623),
-      CY = bY(38494),
-      oY = bY(4980),
-      FY = bY(4079),
-      xY = bY(2651),
-      KY = bY(5379),
-      eY = bY(4955),
-      DY = bY(5030),
-      GY = bY(38506),
-      AY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1387),
+      dO = EO(1885),
+      BO = EO(1358),
+      HO = EO(1674),
+      QO = EO(1431),
+      hO = EO(37795),
+      VO = EO(2531),
+      tO = EO(38211),
+      gO = EO(4869),
+      wO = EO(3990),
+      bO = EO(2554),
+      DO = EO(5262),
+      UO = EO(4845),
+      RO = EO(4919),
+      KO = EO(38217),
+      cO = EO(1265);
 
-    function LY() {
+    function FO() {
       const {
-        t: YY
-      } = (0, VY.B)();
-      return (0, AY.jsxs)("ul", {
+        t: OO
+      } = (0, BO.B)();
+      return (0, cO.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, AY.jsxs)("li", {
-          children: [(0, AY.jsx)(yY.e, {
+        children: [(0, cO.jsxs)("li", {
+          children: [(0, cO.jsx)(HO.c, {
             name: "check"
-          }), (0, AY.jsx)(oY.e, {
-            text: YY("store:colourfulNames")
+          }), (0, cO.jsx)(gO.f, {
+            text: OO("store:colourfulNames")
           })]
-        }), (0, AY.jsxs)("li", {
-          children: [(0, AY.jsx)(yY.e, {
+        }), (0, cO.jsxs)("li", {
+          children: [(0, cO.jsx)(HO.c, {
             name: "check"
-          }), YY("store:perkCapes")]
-        }), (0, AY.jsxs)("li", {
-          children: [(0, AY.jsx)(yY.e, {
+          }), OO("store:perkCapes")]
+        }), (0, cO.jsxs)("li", {
+          children: [(0, cO.jsx)(HO.c, {
             name: "check"
-          }), YY("store:perkNoAdverts")]
-        }), (0, AY.jsxs)("li", {
-          children: [(0, AY.jsx)(yY.e, {
+          }), OO("store:perkNoAdverts")]
+        }), (0, cO.jsxs)("li", {
+          children: [(0, cO.jsx)(HO.c, {
             name: "check"
-          }), YY("store:perkFriends", {
-            count: (0, qY.d)(["super"])
+          }), OO("store:perkFriends", {
+            count: (0, nO.b)(["super"])
           })]
         })]
       })
     }
 
-    function mY(YY, QY) {
-      return 1 === QY ? YY("store:oneDayLeft") : YY("store:daysLeft", {
-        days: QY
+    function fO(OO, yO) {
+      return 1 === yO ? OO("store:oneDayLeft") : OO("store:daysLeft", {
+        days: yO
       })
     }
 
-    function PY(YY) {
+    function GO(OO) {
       let {
-        daysLeft: QY,
-        totalDays: bY,
-        urgent: lY
-      } = YY;
+        daysLeft: yO,
+        totalDays: EO,
+        urgent: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, VY.B)(), qY = bY > 0 ? Math.min(1, Math.max(.03, QY / bY)) : 1;
-      return (0, AY.jsxs)("div", {
-        className: vY()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: lY
+        t: LO
+      } = (0, BO.B)(), nO = EO > 0 ? Math.min(1, Math.max(.03, yO / EO)) : 1;
+      return (0, cO.jsxs)("div", {
+        className: zO()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: kO
         }),
-        children: [(0, AY.jsx)("span", {
+        children: [(0, cO.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: mY(HY, QY)
-        }), (0, AY.jsx)("div", {
+          children: fO(LO, yO)
+        }), (0, cO.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, AY.jsx)("i", {
+          children: (0, cO.jsx)("i", {
             style: {
-              width: 100 * qY + "%"
+              width: 100 * nO + "%"
             }
           })
         })]
       })
     }
 
-    function rY(YY) {
-      var QY;
+    function ZO(OO) {
+      var yO;
       let {
-        state: bY,
-        urgent: HY,
-        daysLeft: qY,
-        totalDays: yY,
-        recipientHasSuperRank: mY,
-        busy: rY,
-        highlight: jY,
-        onOpen: cY,
-        onAct: hY,
-        onNeedRecipient: wY,
-        wearer: dY,
-        live: gY,
-        portrait: zY,
-        half: iY = !1
-      } = YY;
+        state: EO,
+        urgent: LO,
+        daysLeft: nO,
+        totalDays: HO,
+        recipientHasSuperRank: fO,
+        busy: ZO,
+        highlight: vO,
+        onOpen: JO,
+        onAct: pO,
+        onNeedRecipient: mO,
+        wearer: jO,
+        live: sO,
+        portrait: oO,
+        half: iO = !1
+      } = OO;
       const {
-        t: uY
-      } = (0, VY.B)(), OY = Date.now(), WY = (0, FY.u)(OY), tY = "hyper" === WY.look, EY = tY ? void 0 : CY.i, UY = (0, oY.l)(bY), NY = (0, FY.v)(OY), {
-        days: IY
-      } = NY.product, sY = uY("store:recipientHasSuperRank", {
-        giftDays: IY
-      }), nY = null === (QY = (0, ZY.e)("subscribed" === bY)) || void 0 === QY ? void 0 : QY.text, MY = tY && !UY && "subscribed" !== bY && "pending" !== bY && (0, fY.subscriptionsSold)(), [aY, XY] = (0, lY.useState)(!0), TY = (0, lY.useContext)(GY.d);
-      return (0, AY.jsxs)(pY.c, {
+        t: lO
+      } = (0, BO.B)(), TO = Date.now(), uO = (0, wO.s)(TO), qO = "hyper" === uO.look, xO = qO ? void 0 : tO.f, NO = (0, gO.j)(EO), IO = (0, wO.t)(TO), {
+        days: YO
+      } = IO.product, XO = lO("store:recipientHasSuperRank", {
+        giftDays: YO
+      }), aO = null === (yO = (0, hO.b)("subscribed" === EO)) || void 0 === yO ? void 0 : yO.text, CO = qO && !NO && "subscribed" !== EO && "pending" !== EO && (0, VO.subscriptionsSold)(), [PO, rO] = (0, kO.useState)(!0), WO = (0, kO.useContext)(KO.e);
+      return (0, cO.jsxs)(QO.b, {
         level: 3,
         size: "medium",
         interactive: !0,
         surface: "content",
-        className: vY()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: UY,
-          StoreSuperRankTileUrgent: "recharge" === bY && HY,
-          StoreSuperRankTileWithChip: mY,
-          StoreSuperRankTileGiftReady: "gift" === bY,
-          StoreHyperRankTile: tY,
-          StoreHyperRankTileHalf: iY
+        className: zO()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: NO,
+          StoreSuperRankTileUrgent: "recharge" === EO && LO,
+          StoreSuperRankTileWithChip: fO,
+          StoreSuperRankTileGiftReady: "gift" === EO,
+          StoreHyperRankTile: qO,
+          StoreHyperRankTileHalf: iO
         }),
-        ...(0, oY.j)(uY(WY.nameKey)),
+        ...(0, gO.i)(lO(uO.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: EY,
-        onFocus: EY,
-        onClick: cY,
-        children: [tY && (0, AY.jsx)(KY.b, {
+        onPointerEnter: xO,
+        onFocus: xO,
+        onClick: JO,
+        children: [qO && (0, cO.jsx)(DO.c, {
           className: "StoreHyperRankTileStage",
-          wearer: dY,
-          active: gY && !TY,
+          wearer: jO,
+          active: sO && !WO,
           turnable: !0
-        }), !tY && (0, AY.jsx)("div", {
+        }), !qO && (0, cO.jsx)("div", {
           className: "StoreSuperRankArt",
           style: {
-            backgroundImage: `url(${WY.artUrl})`
+            backgroundImage: `url(${uO.artUrl})`
           }
-        }), UY && (0, AY.jsx)("div", {
+        }), NO && (0, cO.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, AY.jsxs)("div", {
+        }), (0, cO.jsxs)("div", {
           className: "StoreTileContent",
-          children: [mY && (0, AY.jsx)("span", {
+          children: [fO && (0, cO.jsx)("span", {
             className: "StoreChip StoreChipGift",
-            title: sY,
-            children: sY
-          }), (0, AY.jsx)("div", {
+            title: XO,
+            children: XO
+          }), (0, cO.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, AY.jsx)(FY.g, {
-              tierId: (0, xY.j)(OY).id
+            children: (0, cO.jsx)(wO.e, {
+              tierId: (0, bO.g)(TO).id
             })
-          }), UY && (0, AY.jsx)("div", {
+          }), NO && (0, cO.jsx)("div", {
             className: "StoreTilePitch",
-            children: uY("store:giftPitch", {
-              days: IY
+            children: lO("store:giftPitch", {
+              days: YO
             })
-          }), "recharge" === bY && (0, AY.jsx)(PY, {
-            daysLeft: qY,
-            totalDays: yY,
-            urgent: HY
-          }), nY && (0, AY.jsx)("div", {
+          }), "recharge" === EO && (0, cO.jsx)(GO, {
+            daysLeft: nO,
+            totalDays: HO,
+            urgent: LO
+          }), aO && (0, cO.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, AY.jsx)("span", {
+            children: (0, cO.jsx)("span", {
               className: "StoreSuperRankDaysLeft",
-              children: nY
+              children: aO
             })
-          }), tY && (0, AY.jsx)(eY.e, {
-            portrait: zY,
-            summary: iY
-          }), !tY && (0, AY.jsx)(LY, {}), (0, AY.jsxs)("div", {
+          }), qO && (0, cO.jsx)(UO.i, {
+            portrait: oO,
+            summary: iO
+          }), !qO && (0, cO.jsx)(FO, {}), (0, cO.jsxs)("div", {
             className: "StoreTileActions",
-            children: [MY && (0, AY.jsx)(DY.d, {
-              onOfferedChange: XY
-            }), (0, BY.h)(NY.product.tierId, OY) && (0, AY.jsx)(oY.i, {
-              state: bY,
+            children: [CO && (0, cO.jsx)(RO.e, {
+              onOfferedChange: rO
+            }), (0, dO.e)(IO.product.tierId, TO) && (0, cO.jsx)(gO.g, {
+              state: EO,
               item: "superRank",
-              price: NY.price,
-              busy: rY,
-              highlight: jY,
-              quiet: MY && aY,
-              onAct: hY,
-              onNeedRecipient: wY
-            }), "needsRecipient" === bY && (0, AY.jsx)("span", {
+              price: IO.price,
+              busy: ZO,
+              highlight: vO,
+              quiet: CO && PO,
+              onAct: pO,
+              onNeedRecipient: mO
+            }), "needsRecipient" === EO && (0, cO.jsx)("span", {
               className: "StoreTileNote StoreTileNoteGift",
-              children: uY("store:pickRecipientFirst")
-            }), "recharge" === bY && HY && (0, AY.jsx)("span", {
+              children: lO("store:pickRecipientFirst")
+            }), "recharge" === EO && LO && (0, cO.jsx)("span", {
               className: "StoreTileNote StoreSuperRankEnding",
-              children: 1 === qY ? uY("store:endsInOneDay") : uY("store:endsInDays", {
-                days: qY
+              children: 1 === nO ? lO("store:endsInOneDay") : lO("store:endsInDays", {
+                days: nO
               })
             })]
           })]
@@ -8823,250 +8823,250 @@ export const modules = {
       })
     }
   },
-  38538: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => AY
+  38249: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => cO
     });
-    var lY = bY(64),
-      HY = bY(700),
-      vY = bY(2007),
-      qY = bY(1517),
-      BY = bY(4354),
-      VY = bY(1900),
-      yY = bY(3172),
-      pY = bY(4980),
-      ZY = bY(38488),
-      fY = bY(38494),
-      CY = bY(38113),
-      oY = bY(2623),
-      FY = bY(5030),
-      xY = bY(38097),
-      KY = bY(4079),
-      eY = bY(2651),
-      DY = bY(1418);
+    var kO = EO(58),
+      LO = EO(672),
+      zO = EO(1885),
+      nO = EO(1358),
+      dO = EO(4239),
+      BO = EO(1768),
+      HO = EO(3104),
+      QO = EO(4869),
+      hO = EO(38202),
+      VO = EO(38211),
+      tO = EO(37795),
+      gO = EO(2531),
+      wO = EO(4919),
+      bO = EO(37777),
+      DO = EO(3990),
+      UO = EO(2554),
+      RO = EO(1265);
 
-    function GY(YY) {
+    function KO(OO) {
       let {
-        giftName: QY,
-        onChooseRecipient: bY
-      } = YY;
+        giftName: yO,
+        onChooseRecipient: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)();
-      return QY ? (0, DY.jsxs)("span", {
+        t: kO
+      } = (0, nO.B)();
+      return yO ? (0, RO.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: lY("store:giftFor", {
-          name: QY
+        title: kO("store:giftFor", {
+          name: yO
         }),
-        children: [yY.c, " ", lY("store:giftFor", {
-          name: QY
+        children: [HO.c, " ", kO("store:giftFor", {
+          name: yO
         })]
-      }) : (0, DY.jsxs)("div", {
-        ...(0, VY.fb)(),
+      }) : (0, RO.jsxs)("div", {
+        ...(0, BO.gb)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: bY,
-        children: [yY.c, " ", lY("store:chooseRecipient")]
+        onClick: EO,
+        children: [HO.c, " ", kO("store:chooseRecipient")]
       })
     }
 
-    function AY(YY) {
-      return (0, eY.e)(Date.now()) ? (0, DY.jsx)(mY, {
-        ...YY
-      }) : (0, DY.jsx)(LY, {
-        ...YY
+    function cO(OO) {
+      return (0, UO.d)(Date.now()) ? (0, RO.jsx)(fO, {
+        ...OO
+      }) : (0, RO.jsx)(FO, {
+        ...OO
       })
     }
 
-    function LY(YY) {
+    function FO(OO) {
       let {
-        state: QY,
-        wearer: bY,
-        mode: lY,
-        giftName: vY,
-        busy: VY,
-        highlight: yY,
-        purchaseError: ZY,
-        onBack: oY,
-        onChooseRecipient: FY,
-        onAct: xY
-      } = YY;
+        state: yO,
+        wearer: EO,
+        mode: kO,
+        giftName: zO,
+        busy: BO,
+        highlight: HO,
+        purchaseError: hO,
+        onBack: gO,
+        onChooseRecipient: wO,
+        onAct: bO
+      } = OO;
       const {
-        t: eY
-      } = (0, qY.B)(), AY = (0, CY.e)("gift" !== lY);
-      return (0, DY.jsx)(fY.e, {
-        tierId: HY.r.id,
-        wearer: bY,
-        onBack: oY,
-        recipient: "gift" === lY && (0, DY.jsx)(GY, {
-          giftName: vY,
-          onChooseRecipient: FY
+        t: UO
+      } = (0, nO.B)(), cO = (0, tO.b)("gift" !== kO);
+      return (0, RO.jsx)(VO.e, {
+        tierId: LO.u.id,
+        wearer: EO,
+        onBack: gO,
+        recipient: "gift" === kO && (0, RO.jsx)(KO, {
+          giftName: zO,
+          onChooseRecipient: wO
         }),
-        cta: (0, DY.jsx)(pY.i, {
-          state: QY,
+        cta: (0, RO.jsx)(QO.g, {
+          state: yO,
           item: "superRank",
-          price: (0, KY.v)(Date.now()).price,
-          busy: VY,
-          highlight: yY,
-          onAct: xY,
-          onNeedRecipient: FY
+          price: (0, DO.t)(Date.now()).price,
+          busy: BO,
+          highlight: HO,
+          onAct: bO,
+          onNeedRecipient: wO
         }),
-        afterCta: (0, DY.jsxs)(DY.Fragment, {
-          children: [AY && (0, DY.jsx)("span", {
+        afterCta: (0, RO.jsxs)(RO.Fragment, {
+          children: [cO && (0, RO.jsx)("span", {
             className: "StoreTileNote",
-            children: AY.text
-          }), (null === AY || void 0 === AY ? void 0 : AY.manageUrl) && (0, DY.jsx)("a", {
+            children: cO.text
+          }), (null === cO || void 0 === cO ? void 0 : cO.manageUrl) && (0, RO.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: AY.manageUrl,
+            href: cO.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            onClick: YY => {
-              (0, BY.h)(YY, AY.manageUrl)
+            onClick: OO => {
+              (0, dO.d)(OO, cO.manageUrl)
             },
-            children: eY("payments:manageSubscription")
-          }), ZY && (0, DY.jsx)("span", {
+            children: UO("payments:manageSubscription")
+          }), hO && (0, RO.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: eY(ZY)
+            children: UO(hO)
           })]
         })
       })
     }
 
-    function mY(YY) {
+    function fO(OO) {
       let {
-        state: QY,
-        daysLeft: bY,
-        wearer: BY,
-        mode: VY,
-        giftName: yY,
-        busy: CY,
-        highlight: eY,
-        purchaseError: AY,
-        onBack: LY,
-        onChooseRecipient: mY,
-        onAct: PY
-      } = YY;
+        state: yO,
+        daysLeft: EO,
+        wearer: dO,
+        mode: BO,
+        giftName: HO,
+        busy: tO,
+        highlight: UO,
+        purchaseError: cO,
+        onBack: FO,
+        onChooseRecipient: fO,
+        onAct: GO
+      } = OO;
       const {
-        t: rY
-      } = (0, qY.B)(), jY = Date.now(), cY = "gift" !== VY, hY = cY && "subscribed" === QY, wY = cY && !hY && "pending" !== QY && (0, oY.subscriptionsSold)(), [dY, gY] = (0, lY.useState)(!0);
-      return (0, DY.jsx)(fY.e, {
-        tierId: HY.g.id,
-        wearer: BY,
-        onBack: LY,
-        recipient: !cY && (0, DY.jsx)(GY, {
-          giftName: yY,
-          onChooseRecipient: mY
+        t: ZO
+      } = (0, nO.B)(), vO = Date.now(), JO = "gift" !== BO, pO = JO && "subscribed" === yO, mO = JO && !pO && "pending" !== yO && (0, gO.subscriptionsSold)(), [jO, sO] = (0, kO.useState)(!0);
+      return (0, RO.jsx)(VO.e, {
+        tierId: LO.g.id,
+        wearer: dO,
+        onBack: FO,
+        recipient: !JO && (0, RO.jsx)(KO, {
+          giftName: HO,
+          onChooseRecipient: fO
         }),
-        cta: (0, DY.jsxs)(DY.Fragment, {
-          children: ["recharge" === QY && bY > 0 && (0, DY.jsx)("span", {
+        cta: (0, RO.jsxs)(RO.Fragment, {
+          children: ["recharge" === yO && EO > 0 && (0, RO.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: (0, ZY.g)(rY, bY)
-          }), wY && (0, DY.jsx)(FY.d, {
-            onOfferedChange: gY
-          }), cY && (0, DY.jsx)(xY.e, {}), !hY && (0, vY.h)(HY.g.id, jY) && (0, DY.jsx)(pY.i, {
-            state: QY,
+            children: (0, hO.g)(ZO, EO)
+          }), mO && (0, RO.jsx)(wO.e, {
+            onOfferedChange: sO
+          }), JO && (0, RO.jsx)(bO.c, {}), !pO && (0, zO.e)(LO.g.id, vO) && (0, RO.jsx)(QO.g, {
+            state: yO,
             item: "superRank",
-            price: (0, KY.v)(jY).price,
-            busy: CY,
-            highlight: eY,
-            quiet: wY && dY,
-            onAct: PY,
-            onNeedRecipient: mY
+            price: (0, DO.t)(vO).price,
+            busy: tO,
+            highlight: UO,
+            quiet: mO && jO,
+            onAct: GO,
+            onNeedRecipient: fO
           })]
         }),
-        afterCta: AY && (0, DY.jsx)("span", {
+        afterCta: cO && (0, RO.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: rY(AY)
+          children: ZO(cO)
         })
       })
     }
   },
-  38494: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => LY,
-      i: () => GY
+  38211: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => FO,
+      f: () => KO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(1517),
-      BY = bY(1521),
-      VY = bY(6271),
-      yY = bY(1900),
-      pY = bY(2860),
-      ZY = bY(1813),
-      fY = bY(5757),
-      CY = bY(4079),
-      oY = bY(5379),
-      FY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(1358),
+      dO = EO(1363),
+      BO = EO(6123),
+      HO = EO(1768),
+      QO = EO(2762),
+      hO = EO(1674),
+      VO = EO(5635),
+      tO = EO(3990),
+      gO = EO(5262),
+      wO = EO(1265);
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        wearer: QY
-      } = YY;
-      return (0, FY.jsx)(oY.b, {
+        wearer: yO
+      } = OO;
+      return (0, wO.jsx)(gO.c, {
         className: "HyperRankShowcase",
-        wearer: QY,
+        wearer: yO,
         active: !0,
         glow: !1,
         turnable: !0
       })
     }
-    var KY = bY(4955),
-      eY = bY(3088);
-    const DY = bY.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    var DO = EO(4845),
+      UO = EO(3026);
+    const RO = EO.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function GY() {
-      (0, eY.h)(DY, {
+    function KO() {
+      (0, UO.k)(RO, {
         lowPriority: !1
       })
     }
 
-    function AY() {
+    function cO() {
       const {
-        t: YY
-      } = (0, qY.B)(), [QY, bY] = (0, vY.useState)("starting"), lY = (0, vY.useRef)(null), HY = (0, pY.e)(), fY = (0, vY.useRef)(null), CY = (0, vY.useCallback)((() => {
-        const YY = lY.current;
-        null !== YY.error && YY.load();
-        const QY = YY.play();
-        fY.current = QY, QY.catch((YY => {
-          (0, VY.d)("Failed to play Super Rank video", YY), HY.current && fY.current === QY && bY("failed")
+        t: OO
+      } = (0, nO.B)(), [yO, EO] = (0, zO.useState)("starting"), kO = (0, zO.useRef)(null), LO = (0, QO.e)(), VO = (0, zO.useRef)(null), tO = (0, zO.useCallback)((() => {
+        const OO = kO.current;
+        null !== OO.error && OO.load();
+        const yO = OO.play();
+        VO.current = yO, yO.catch((OO => {
+          (0, BO.d)("Failed to play Super Rank video", OO), LO.current && VO.current === yO && EO("failed")
         }))
-      }), [HY]);
-      return (0, vY.useEffect)((() => {
-        const YY = lY.current;
-        let QY;
+      }), [LO]);
+      return (0, zO.useEffect)((() => {
+        const OO = kO.current;
+        let yO;
 
-        function bY() {
-          clearTimeout(QY), QY = setTimeout(CY, 3e3)
+        function EO() {
+          clearTimeout(yO), yO = setTimeout(tO, 3e3)
         }
-        return CY(), YY.addEventListener("ended", bY), () => {
-          clearTimeout(QY), YY.removeEventListener("ended", bY)
+        return tO(), OO.addEventListener("ended", EO), () => {
+          clearTimeout(yO), OO.removeEventListener("ended", EO)
         }
-      }), [CY]), (0, FY.jsxs)("div", {
+      }), [tO]), (0, wO.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, FY.jsx)("video", {
-          ref: lY,
-          src: `${BY.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: DY,
+        children: [(0, wO.jsx)("video", {
+          ref: kO,
+          src: `${dO.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: RO,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === QY,
+          controls: "playing" === yO,
           onPlaying: () => {
-            bY("playing")
+            EO("playing")
           },
           onError: () => {
-            bY("failed")
+            EO("failed")
           }
-        }), ("failed" === QY || "loading" === QY) && (0, FY.jsx)("div", {
+        }), ("failed" === yO || "loading" === yO) && (0, wO.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, FY.jsx)(yY.e, {
-            ariaLabel: YY("general:play"),
-            loading: "loading" === QY,
+          children: (0, wO.jsx)(HO.d, {
+            ariaLabel: OO("general:play"),
+            loading: "loading" === yO,
             onClick: () => {
-              bY("loading"), CY()
+              EO("loading"), tO()
             },
             touchPressOn: "pointerup",
-            children: (0, FY.jsx)(ZY.e, {
+            children: (0, wO.jsx)(hO.c, {
               name: "play"
             })
           })
@@ -9074,283 +9074,283 @@ export const modules = {
       })
     }
 
-    function LY(YY) {
+    function FO(OO) {
       let {
-        tierId: QY,
-        wearer: bY,
-        onBack: lY,
-        cta: vY,
-        recipient: BY,
-        afterCta: VY
-      } = YY;
+        tierId: yO,
+        wearer: EO,
+        onBack: kO,
+        cta: zO,
+        recipient: dO,
+        afterCta: BO
+      } = OO;
       const {
-        t: pY
-      } = (0, qY.B)(), ZY = "hyper" === (0, CY.n)(QY).look;
-      return (0, FY.jsxs)("div", {
-        className: HY()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: ZY
+        t: QO
+      } = (0, nO.B)(), hO = "hyper" === (0, tO.o)(yO).look;
+      return (0, wO.jsxs)("div", {
+        className: LO()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: hO
         }),
-        children: [(0, FY.jsxs)("div", {
+        children: [(0, wO.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, FY.jsx)(yY.c, {
+          children: [(0, wO.jsx)(HO.c, {
             className: "StoreDetailBackButton",
-            onClick: lY,
+            onClick: kO,
             padBack: !0,
             showPress: !0,
-            children: pY("general:back")
-          }), (0, FY.jsx)("div", {
+            children: QO("general:back")
+          }), (0, wO.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, FY.jsx)(CY.g, {
-              tierId: QY
+            children: (0, wO.jsx)(tO.e, {
+              tierId: yO
             })
-          }), BY]
-        }), (0, FY.jsxs)("div", {
+          }), dO]
+        }), (0, wO.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [ZY && (0, FY.jsx)(xY, {
-            wearer: bY
-          }), !ZY && (0, FY.jsx)(AY, {}), (0, FY.jsxs)("div", {
+          children: [hO && (0, wO.jsx)(bO, {
+            wearer: EO
+          }), !hO && (0, wO.jsx)(cO, {}), (0, wO.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [ZY && (0, FY.jsx)(KY.d, {}), !ZY && (0, FY.jsx)("div", {
+            children: [hO && (0, wO.jsx)(DO.e, {}), !hO && (0, wO.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, FY.jsx)(fY.c, {
-                tierId: QY
+              children: (0, wO.jsx)(VO.e, {
+                tierId: yO
               })
-            }), (0, FY.jsxs)("div", {
+            }), (0, wO.jsxs)("div", {
               className: "StoreTileActions",
-              children: [vY, VY]
+              children: [zO, BO]
             })]
           })]
         })]
       })
     }
   },
-  38506: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY
+  38217: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => kO
     });
-    const lY = (0, bY(64).createContext)(!1)
+    const kO = (0, EO(58).createContext)(!1)
   },
-  38482: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => fY
+  38190: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => VO
     });
-    var lY = bY(64),
-      HY = bY(6951),
-      vY = bY(945),
-      qY = bY(2989),
-      BY = bY(4570),
-      VY = bY(1843);
-    const yY = 2e3,
-      pY = 5e3,
-      ZY = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var kO = EO(58),
+      LO = EO(6746),
+      zO = EO(834),
+      nO = EO(2900),
+      dO = EO(4466),
+      BO = EO(1693);
+    const HO = 2e3,
+      QO = 5e3,
+      hO = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
 
-    function fY(YY, QY) {
-      const [fY] = (0, lY.useState)(qY.k), [CY, oY] = (0, lY.useState)(!1);
-      fY && QY && !CY && oY(!0);
-      const FY = (0, VY.y)(),
-        xY = fY && CY && YY && !FY;
-      (0, lY.useEffect)((() => {
-        if (!xY) return;
-        let YY = null,
-          QY = null,
-          lY = null;
-        const qY = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, BY.getBillingClient)().purchaseUnderWay,
-          VY = () => {
-            var bY;
-            null === (bY = lY) || void 0 === bY || bY(), lY = null, null !== YY && (clearTimeout(YY), YY = null), null !== QY && (clearTimeout(QY), QY = null)
+    function VO(OO, yO) {
+      const [VO] = (0, kO.useState)(nO.k), [tO, gO] = (0, kO.useState)(!1);
+      VO && yO && !tO && gO(!0);
+      const wO = (0, BO.x)(),
+        bO = VO && tO && OO && !wO;
+      (0, kO.useEffect)((() => {
+        if (!bO) return;
+        let OO = null,
+          yO = null,
+          kO = null;
+        const nO = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, dO.getBillingClient)().purchaseUnderWay,
+          BO = () => {
+            var EO;
+            null === (EO = kO) || void 0 === EO || EO(), kO = null, null !== OO && (clearTimeout(OO), OO = null), null !== yO && (clearTimeout(yO), yO = null)
           },
-          fY = () => {
-            (0, HY.l)(!1), (0, HY.i)(!1), VY(), YY = setTimeout((() => {
-              YY = null, lY = (0, vY.d)((() => {
-                lY = null, qY() ? fY() : ((0, HY.l)(!0), QY = setTimeout((() => {
-                  QY = null, lY = (0, vY.d)((() => {
-                    lY = null, qY() ? fY() : (0, HY.i)(!0)
+          VO = () => {
+            (0, LO.r)(!1), (0, LO.n)(!1), BO(), OO = setTimeout((() => {
+              OO = null, kO = (0, zO.b)((() => {
+                kO = null, nO() ? VO() : ((0, LO.r)(!0), yO = setTimeout((() => {
+                  yO = null, kO = (0, zO.b)((() => {
+                    kO = null, nO() ? VO() : (0, LO.n)(!0)
                   }))
-                }), pY - yY), Promise.resolve().then((() => bY(6939))).then((YY => {
-                  YY.startBackgroundGameSetup()
-                }), (YY => {
-                  console.warn("Background game setup: its chunk failed to load", YY)
+                }), QO - HO), Promise.resolve().then((() => EO(6736))).then((OO => {
+                  OO.startBackgroundGameSetup()
+                }), (OO => {
+                  console.warn("Background game setup: its chunk failed to load", OO)
                 })))
               }))
-            }), yY)
+            }), HO)
           };
-        for (const bY of ZY) window.addEventListener(bY, fY, {
+        for (const EO of hO) window.addEventListener(EO, VO, {
           capture: !0,
           passive: !0
         });
-        return fY(), () => {
-          for (const YY of ZY) window.removeEventListener(YY, fY, {
+        return VO(), () => {
+          for (const OO of hO) window.removeEventListener(OO, VO, {
             capture: !0
           });
-          VY(), (0, HY.l)(!1), (0, HY.i)(!1)
+          BO(), (0, LO.r)(!1), (0, LO.n)(!1)
         }
-      }), [xY])
+      }), [bO])
     }
   },
-  38092: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY
+  37771: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO
     });
-    var lY = bY(1011),
-      HY = bY(4674),
-      vY = bY(6443),
-      qY = bY(6448);
+    var kO = EO(892),
+      LO = EO(4572),
+      zO = EO(6254),
+      nO = EO(6262);
 
-    function BY() {
-      var YY;
-      return (0, HY.d)(lY.R, (null !== (YY = (0, qY.h)()) && void 0 !== YY ? YY : vY.n).settingsLine)
+    function dO() {
+      var OO;
+      return (0, LO.c)(kO.U, (null !== (OO = (0, nO.g)()) && void 0 !== OO ? OO : zO.i).settingsLine)
     }
   },
-  38474: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  38180: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => LO
     });
-    var lY = bY(1418);
+    var kO = EO(1265);
 
-    function HY() {
-      return (0, lY.jsx)("span", {
+    function LO() {
+      return (0, kO.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
   },
-  38433: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => qY
+  38130: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => nO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1265);
 
-    function qY(YY) {
+    function nO(OO) {
       let {
-        owned: QY,
-        total: bY
-      } = YY;
-      return bY <= 1 ? null : (0, vY.jsx)("span", {
+        owned: yO,
+        total: EO
+      } = OO;
+      return EO <= 1 ? null : (0, zO.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: bY
-        }, ((YY, bY) => (0, vY.jsx)("span", {
-          className: HY()("TierPip", {
-            Filled: bY < QY
+          length: EO
+        }, ((OO, EO) => (0, zO.jsx)("span", {
+          className: LO()("TierPip", {
+            Filled: EO < yO
           })
-        }, bY)))
+        }, EO)))
       })
     }
   },
-  38533: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => vY
+  38243: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(64),
-      HY = bY(6080);
+    var kO = EO(58),
+      LO = EO(5947);
 
-    function vY() {
-      const [YY, QY] = (0, lY.useState)(!1);
-      return (0, lY.useLayoutEffect)((() => {
-        let YY = !0;
-        return (0, HY.f)().then((() => {
-          YY && QY(!0)
+    function zO() {
+      const [OO, yO] = (0, kO.useState)(!1);
+      return (0, kO.useLayoutEffect)((() => {
+        let OO = !0;
+        return (0, LO.c)().then((() => {
+          OO && yO(!0)
         })), () => {
-          YY = !1
+          OO = !1
         }
-      }), []), YY
+      }), []), OO
     }
   },
-  38624: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      f: () => BY
+  38330: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO,
+      d: () => dO
     });
-    var lY = bY(64),
-      HY = bY(945);
-    const vY = 2e3,
-      qY = {
+    var kO = EO(58),
+      LO = EO(834);
+    const zO = 2e3,
+      nO = {
         display: "none"
       };
 
-    function BY(YY) {
-      const [QY, bY] = (0, lY.useState)({
-        show: YY,
+    function dO(OO) {
+      const [yO, EO] = (0, kO.useState)({
+        show: OO,
         key: 0,
         hiddenKeys: []
       });
-      QY.show !== YY && bY(YY ? {
-        ...QY,
-        show: YY
+      yO.show !== OO && EO(OO ? {
+        ...yO,
+        show: OO
       } : {
-        show: YY,
-        key: QY.key + 1,
-        hiddenKeys: [...QY.hiddenKeys, QY.key]
+        show: OO,
+        key: yO.key + 1,
+        hiddenKeys: [...yO.hiddenKeys, yO.key]
       });
-      const qY = QY.hiddenKeys.length > 0;
-      return (0, lY.useEffect)((() => {
-        if (qY) return (0, HY.d)((() => {
-          bY((YY => ({
-            ...YY,
+      const nO = yO.hiddenKeys.length > 0;
+      return (0, kO.useEffect)((() => {
+        if (nO) return (0, LO.b)((() => {
+          EO((OO => ({
+            ...OO,
             hiddenKeys: []
           })))
         }), {
-          timeoutMs: vY
+          timeoutMs: zO
         })
-      }), [qY]), YY ? {
-        keys: [...QY.hiddenKeys, QY.key],
-        shownKey: QY.key
+      }), [nO]), OO ? {
+        keys: [...yO.hiddenKeys, yO.key],
+        shownKey: yO.key
       } : {
-        keys: QY.hiddenKeys,
+        keys: yO.hiddenKeys,
         shownKey: null
       }
     }
   },
-  38447: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY,
-      h: () => qY,
-      k: () => BY
+  38149: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => LO,
+      f: () => nO,
+      i: () => dO
     });
-    var lY = bY(64);
-    const HY = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDiv", "EverythingMenuBody"];
-    let vY = !1;
+    var kO = EO(58);
+    const LO = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDiv", "EverythingMenuBody"];
+    let zO = !1;
 
-    function qY() {
-      return !vY
+    function nO() {
+      return !zO
     }
 
-    function BY(YY, QY) {
-      const bY = (0, lY.useRef)(YY);
-      bY.current = YY, (0, lY.useEffect)((() => {
-        const YY = () => {
-          vY = bY.current, QY(null)
+    function dO(OO, yO) {
+      const EO = (0, kO.useRef)(OO);
+      EO.current = OO, (0, kO.useEffect)((() => {
+        const OO = () => {
+          zO = EO.current, yO(null)
         };
-        return window.addEventListener("pointerdown", YY, {
+        return window.addEventListener("pointerdown", OO, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", YY, {
+          window.removeEventListener("pointerdown", OO, {
             capture: !0
-          }), vY = !1
+          }), zO = !1
         }
-      }), [QY])
+      }), [yO])
     }
   },
-  38246: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => oY
+  37952: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => gO
     });
-    var lY = bY(1517),
-      HY = bY(9493),
-      vY = bY(12147),
-      qY = bY(38251),
-      BY = bY(1418);
-    const VY = {
+    var kO = EO(1358),
+      LO = EO(9224),
+      zO = EO(11893),
+      nO = EO(37959),
+      dO = EO(1265);
+    const BO = {
         color: 16777215,
         name: "white"
       },
-      yY = {
+      HO = {
         color: 0,
         name: "black"
       },
-      pY = [VY, {
+      QO = [BO, {
         color: 5046092,
         name: "green"
       }, {
@@ -9365,262 +9365,262 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, yY],
-      ZY = [yY, VY];
+      }, HO],
+      hO = [HO, BO];
 
-    function fY(YY) {
-      return `${YY} px`
+    function VO(OO) {
+      return `${OO} px`
     }
 
-    function CY(YY) {
-      return `${YY}%`
+    function tO(OO) {
+      return `${OO}%`
     }
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        settings: QY,
-        onChange: bY
-      } = YY;
+        settings: yO,
+        onChange: EO
+      } = OO;
       const {
-        t: VY
-      } = (0, lY.B)(), yY = (YY, lY) => {
-        bY((0, qY.t)(QY, YY, lY))
-      }, oY = function(YY, bY) {
-        let lY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fY;
+        t: BO
+      } = (0, kO.B)(), HO = (OO, kO) => {
+        EO((0, nO.r)(yO, OO, kO))
+      }, gO = function(OO, EO) {
+        let kO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : VO;
         const {
-          min: vY,
-          max: VY,
-          step: pY
-        } = qY.c[YY];
-        return (0, BY.jsx)(HY.k, {
-          name: bY,
-          min: vY,
-          max: VY,
-          step: pY,
-          initValue: QY[YY],
-          format: lY,
-          onChange: QY => {
-            yY(YY, QY)
+          min: zO,
+          max: BO,
+          step: QO
+        } = nO.c[OO];
+        return (0, dO.jsx)(LO.i, {
+          name: EO,
+          min: zO,
+          max: BO,
+          step: QO,
+          initValue: yO[OO],
+          format: kO,
+          onChange: yO => {
+            HO(OO, yO)
           }
-        }, YY)
-      }, FY = (YY, bY, lY) => (0, BY.jsx)(vY.e, {
-        label: YY,
-        value: (0, qY.l)(QY[bY]),
-        swatches: lY.map((YY => {
+        }, OO)
+      }, wO = (OO, EO, kO) => (0, dO.jsx)(zO.b, {
+        label: OO,
+        value: (0, nO.j)(yO[EO]),
+        swatches: kO.map((OO => {
           let {
-            color: QY,
-            name: bY
-          } = YY;
+            color: yO,
+            name: EO
+          } = OO;
           return {
-            colour: (0, qY.l)(QY),
-            label: VY(`crosshairSettings:color_${bY}`)
+            colour: (0, nO.j)(yO),
+            label: BO(`crosshairSettings:color_${EO}`)
           }
         })),
-        customLabel: VY("crosshairSettings:customColor"),
-        onChange: YY => {
-          const QY = (0, qY.o)(YY);
-          null !== QY && yY(bY, QY)
+        customLabel: BO("crosshairSettings:customColor"),
+        onChange: OO => {
+          const yO = (0, nO.l)(OO);
+          null !== yO && HO(EO, yO)
         }
-      }), xY = ["lines", "dot", "circle"].filter((YY => QY[YY])), KY = (YY, bY, lY) => (0, BY.jsx)(HY.c, {
-        label: bY,
-        checked: QY[YY],
-        disabled: 1 === xY.length && xY[0] === YY,
-        circleInfoText: lY,
-        onClick: QY => {
-          yY(YY, QY)
+      }), bO = ["lines", "dot", "circle"].filter((OO => yO[OO])), DO = (OO, EO, kO) => (0, dO.jsx)(LO.d, {
+        label: EO,
+        checked: yO[OO],
+        disabled: 1 === bO.length && bO[0] === OO,
+        circleInfoText: kO,
+        onClick: yO => {
+          HO(OO, yO)
         }
-      }, YY), eY = "shapes" === QY.style;
-      return (0, BY.jsxs)(BY.Fragment, {
-        children: [(0, BY.jsx)(HY.g, {
-          label: VY("crosshairSettings:style"),
+      }, OO), UO = "shapes" === yO.style;
+      return (0, dO.jsxs)(dO.Fragment, {
+        children: [(0, dO.jsx)(LO.e, {
+          label: BO("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: VY("crosshairSettings:styleClassic")
+            label: BO("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: VY("crosshairSettings:styleShapes")
+            label: BO("crosshairSettings:styleShapes")
           }],
-          value: QY.style,
-          onChange: YY => {
-            yY("style", YY)
+          value: yO.style,
+          onChange: OO => {
+            HO("style", OO)
           }
-        }), FY(VY("crosshairSettings:color"), "color", pY), oY("opacity", VY("crosshairSettings:opacity"), CY), !eY && oY("size", VY("crosshairSettings:size"), CY), eY && (0, BY.jsxs)("div", {
+        }), wO(BO("crosshairSettings:color"), "color", QO), gO("opacity", BO("crosshairSettings:opacity"), tO), !UO && gO("size", BO("crosshairSettings:size"), tO), UO && (0, dO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [KY("lines", VY("crosshairSettings:lines")), QY.lines && oY("lineLength", VY("crosshairSettings:lineLength")), QY.lines && oY("lineThickness", VY("crosshairSettings:lineThickness")), QY.lines && oY("gap", VY("crosshairSettings:gap")), QY.lines && KY("tStyle", VY("crosshairSettings:tStyle"))]
-        }), eY && (0, BY.jsxs)("div", {
+          children: [DO("lines", BO("crosshairSettings:lines")), yO.lines && gO("lineLength", BO("crosshairSettings:lineLength")), yO.lines && gO("lineThickness", BO("crosshairSettings:lineThickness")), yO.lines && gO("gap", BO("crosshairSettings:gap")), yO.lines && DO("tStyle", BO("crosshairSettings:tStyle"))]
+        }), UO && (0, dO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [KY("dot", VY("crosshairSettings:dot")), QY.dot && oY("dotSize", VY("crosshairSettings:dotSize"))]
-        }), eY && (0, BY.jsxs)("div", {
+          children: [DO("dot", BO("crosshairSettings:dot")), yO.dot && gO("dotSize", BO("crosshairSettings:dotSize"))]
+        }), UO && (0, dO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [KY("circle", VY("crosshairSettings:circle")), QY.circle && oY("circleRadius", VY("crosshairSettings:circleRadius")), QY.circle && oY("circleThickness", VY("crosshairSettings:circleThickness"))]
-        }), (0, BY.jsxs)("div", {
+          children: [DO("circle", BO("crosshairSettings:circle")), yO.circle && gO("circleRadius", BO("crosshairSettings:circleRadius")), yO.circle && gO("circleThickness", BO("crosshairSettings:circleThickness"))]
+        }), (0, dO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [oY("outline", VY("crosshairSettings:outline"), (YY => YY > 0 ? fY(YY) : VY("crosshairSettings:off"))), QY.outline > 0 && FY(VY("crosshairSettings:outlineColor"), "outlineColor", ZY)]
-        }), KY("growOnClick", VY("crosshairSettings:growOnClick")), eY && KY("forGuns", VY("crosshairSettings:forGuns"), VY("crosshairSettings:forGunsInfo"))]
+          children: [gO("outline", BO("crosshairSettings:outline"), (OO => OO > 0 ? VO(OO) : BO("crosshairSettings:off"))), yO.outline > 0 && wO(BO("crosshairSettings:outlineColor"), "outlineColor", hO)]
+        }), DO("growOnClick", BO("crosshairSettings:growOnClick")), UO && DO("forGuns", BO("crosshairSettings:forGuns"), BO("crosshairSettings:forGunsInfo"))]
       })
     }
   },
-  38254: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => GY
+  37966: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => KO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(84),
-      BY = bY(16),
-      VY = bY(1598),
-      yY = bY(1517),
-      pY = bY(1587),
-      ZY = bY(1900),
-      fY = bY(1813),
-      CY = bY(38262),
-      oY = bY(38265),
-      FY = bY(38246),
-      xY = bY(38280),
-      KY = bY(38267),
-      eY = bY(1418);
-    const DY = "crosshairFullScreen";
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(74),
+      dO = EO(21),
+      BO = EO(1443),
+      HO = EO(1358),
+      QO = EO(1431),
+      hO = EO(1768),
+      VO = EO(1674),
+      tO = EO(37971),
+      gO = EO(37980),
+      wO = EO(37952),
+      bO = EO(37992),
+      DO = EO(37983),
+      UO = EO(1265);
+    const RO = "crosshairFullScreen";
 
-    function GY(YY) {
+    function KO(OO) {
       let {
-        settings: QY,
-        touch: bY,
-        backdrop: lY,
-        onBackdrop: GY,
-        inGame: AY,
-        onChange: LY,
-        onClose: mY
-      } = YY;
+        settings: yO,
+        touch: EO,
+        backdrop: kO,
+        onBackdrop: KO,
+        inGame: cO,
+        onChange: FO,
+        onClose: fO
+      } = OO;
       const {
-        t: PY
-      } = (0, yY.B)(), rY = (0, vY.useRef)(null);
-      (0, VY.s)("popup", rY, mY),
-      function(YY) {
-        const QY = (0, vY.useRef)(YY);
-        QY.current = YY, (0, vY.useEffect)((() => {
+        t: GO
+      } = (0, HO.B)(), ZO = (0, zO.useRef)(null);
+      (0, BO.s)("popup", ZO, fO),
+      function(OO) {
+        const yO = (0, zO.useRef)(OO);
+        yO.current = OO, (0, zO.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [DY]: !0
+            [RO]: !0
           }, "");
-          let YY = !1;
-          const bY = () => {
-            YY = !0, QY.current()
+          let OO = !1;
+          const EO = () => {
+            OO = !0, yO.current()
           };
-          return window.addEventListener("popstate", bY), () => {
-            var QY;
-            window.removeEventListener("popstate", bY), !YY && null !== (QY = window.history.state) && void 0 !== QY && QY[DY] && window.history.back()
+          return window.addEventListener("popstate", EO), () => {
+            var yO;
+            window.removeEventListener("popstate", EO), !OO && null !== (yO = window.history.state) && void 0 !== yO && yO[RO] && window.history.back()
           }
         }), [])
-      }(mY);
-      const jY = (0, vY.useRef)(mY);
-      jY.current = mY, (0, vY.useEffect)((() => {
-        function YY(YY) {
-          "Escape" === YY.key && (YY.stopPropagation(), jY.current())
+      }(fO);
+      const vO = (0, zO.useRef)(fO);
+      vO.current = fO, (0, zO.useEffect)((() => {
+        function OO(OO) {
+          "Escape" === OO.key && (OO.stopPropagation(), vO.current())
         }
-        return window.addEventListener("keydown", YY, !0), () => {
-          window.removeEventListener("keydown", YY, !0)
+        return window.addEventListener("keydown", OO, !0), () => {
+          window.removeEventListener("keydown", OO, !0)
         }
       }), []);
-      const cY = (0, xY.g)(QY, ".CrosshairFullScreenPanel"),
-        [hY, wY] = (0, vY.useState)(!0),
-        dY = hY && AY;
-      (0, vY.useEffect)((() => {
-        if (dY) return BY.d.set({
+      const JO = (0, bO.g)(yO, ".CrosshairFullScreenPanel"),
+        [pO, mO] = (0, zO.useState)(!0),
+        jO = pO && cO;
+      (0, zO.useEffect)((() => {
+        if (jO) return dO.e.set({
           crosshairGameView: !0
         }), () => {
-          BY.d.set({
+          dO.e.set({
             crosshairGameView: !1
           })
         }
-      }), [dY]);
-      const [gY, zY] = (0, vY.useState)(!0);
-      return (0, qY.createPortal)((0, eY.jsxs)("div", {
-        ref: rY,
+      }), [jO]);
+      const [sO, oO] = (0, zO.useState)(!0);
+      return (0, nO.createPortal)((0, UO.jsxs)("div", {
+        ref: ZO,
         className: "CrosshairFullScreen",
-        style: dY ? void 0 : (0, CY.e)(lY),
-        ...cY.handlers,
-        children: [(0, eY.jsx)(KY.d, {
-          settings: QY,
-          touch: bY,
+        style: jO ? void 0 : (0, tO.d)(kO),
+        ...JO.handlers,
+        children: [(0, UO.jsx)(DO.e, {
+          settings: yO,
+          touch: EO,
           inEditor: !0,
-          ...cY.view
-        }), (0, eY.jsxs)(pY.c, {
+          ...JO.view
+        }), (0, UO.jsxs)(QO.b, {
           level: 2,
-          className: HY()("CrosshairFullScreenPanel", {
-            Collapsed: !gY
+          className: LO()("CrosshairFullScreenPanel", {
+            Collapsed: !sO
           }),
-          children: [(0, eY.jsxs)("div", {
+          children: [(0, UO.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, eY.jsx)(oY.e, {
-              backdrop: lY,
-              onChange: YY => {
-                wY(!1), GY(YY)
+            children: [(0, UO.jsx)(gO.e, {
+              backdrop: kO,
+              onChange: OO => {
+                mO(!1), KO(OO)
               },
-              game: AY ? {
-                selected: dY,
+              game: cO ? {
+                selected: jO,
                 onSelect: () => {
-                  wY(!0)
+                  mO(!0)
                 }
               } : void 0
-            }), (0, eY.jsx)(ZY.Y, {
+            }), (0, UO.jsx)(hO.X, {
               className: "CrosshairPanelToggle",
-              ariaLabel: PY(gY ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: GO(sO ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                zY(!gY)
+                oO(!sO)
               },
-              children: (0, eY.jsx)(fY.e, {
-                name: gY ? "caret-up" : "pen"
+              children: (0, UO.jsx)(VO.c, {
+                name: sO ? "caret-up" : "pen"
               })
-            }), (0, eY.jsx)(ZY.e, {
+            }), (0, UO.jsx)(hO.d, {
               className: "CrosshairFullScreenDone",
-              onClick: mY,
+              onClick: fO,
               padDefaultFocus: !0,
-              children: PY("crosshairSettings:done")
+              children: GO("crosshairSettings:done")
             })]
-          }), gY && (0, eY.jsxs)("div", {
+          }), sO && (0, UO.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, eY.jsx)(oY.i, {
-              settings: QY,
-              touch: bY,
-              backdrop: lY,
-              onChange: LY
-            }), (0, eY.jsx)(FY.e, {
-              settings: QY,
-              onChange: LY
+            children: [(0, UO.jsx)(gO.g, {
+              settings: yO,
+              touch: EO,
+              backdrop: kO,
+              onChange: FO
+            }), (0, UO.jsx)(wO.b, {
+              settings: yO,
+              onChange: FO
             })]
           })]
         })]
       }), document.body)
     }
   },
-  38265: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => FY,
-      i: () => xY
+  37980: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => wO,
+      g: () => bO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1517),
-      qY = bY(1813),
-      BY = bY(38262),
-      VY = bY(38251);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1358),
+      nO = EO(1674),
+      dO = EO(37971),
+      BO = EO(37959);
 
-    function yY(YY) {
+    function HO(OO) {
       return Object.freeze({
-        ...VY.g,
+        ...BO.d,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...YY
+        ...OO
       })
     }
-    const pY = [{
+    const QO = [{
         id: "default",
-        settings: VY.g
+        settings: BO.d
       }, {
         id: "cross",
-        settings: yY({
+        settings: HO({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -9629,7 +9629,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: yY({
+        settings: HO({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -9640,13 +9640,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: yY({
+        settings: HO({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: yY({
+        settings: HO({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -9655,7 +9655,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: yY({
+        settings: HO({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -9665,7 +9665,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: yY({
+        settings: HO({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -9674,7 +9674,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: yY({
+        settings: HO({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -9682,314 +9682,314 @@ export const modules = {
           outline: 1.5
         })
       }],
-      ZY = ["growOnClick", "forGuns"];
-    var fY = bY(38267),
-      CY = bY(1418);
+      hO = ["growOnClick", "forGuns"];
+    var VO = EO(37983),
+      tO = EO(1265);
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        label: QY,
-        selected: bY,
-        onClick: lY,
-        className: vY,
-        style: qY,
-        children: BY
-      } = YY;
-      return (0, CY.jsx)("button", {
+        label: yO,
+        selected: EO,
+        onClick: kO,
+        className: zO,
+        style: nO,
+        children: dO
+      } = OO;
+      return (0, tO.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": bY,
-        title: QY,
-        "aria-label": QY,
+        "aria-checked": EO,
+        title: yO,
+        "aria-label": yO,
         "data-pad-focusable": !0,
-        className: HY()("CrosshairBackdropSwatch", vY, {
-          Selected: bY
+        className: LO()("CrosshairBackdropSwatch", zO, {
+          Selected: EO
         }),
-        style: qY,
-        onClick: lY,
-        children: BY
+        style: nO,
+        onClick: kO,
+        children: dO
       })
     }
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        backdrop: QY,
-        onChange: bY,
-        game: lY
-      } = YY;
+        backdrop: yO,
+        onChange: EO,
+        game: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, vY.B)();
-      return (0, CY.jsxs)("div", {
+        t: LO
+      } = (0, zO.B)();
+      return (0, tO.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": HY("crosshairSettings:background"),
-        children: [lY && (0, CY.jsx)(oY, {
-          label: HY("crosshairSettings:bg_game"),
-          selected: lY.selected,
-          onClick: lY.onSelect,
+        "aria-label": LO("crosshairSettings:background"),
+        children: [kO && (0, tO.jsx)(gO, {
+          label: LO("crosshairSettings:bg_game"),
+          selected: kO.selected,
+          onClick: kO.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, CY.jsx)(qY.e, {
+          children: (0, tO.jsx)(nO.c, {
             name: "cube"
           })
-        }), BY.d.map((YY => (0, CY.jsx)(oY, {
-          label: HY(`crosshairSettings:bg_${YY}`),
-          selected: !(null !== lY && void 0 !== lY && lY.selected) && YY === QY,
-          style: (0, BY.e)(YY),
+        }), dO.c.map((OO => (0, tO.jsx)(gO, {
+          label: LO(`crosshairSettings:bg_${OO}`),
+          selected: !(null !== kO && void 0 !== kO && kO.selected) && OO === yO,
+          style: (0, dO.d)(OO),
           onClick: () => {
-            bY(YY)
+            EO(OO)
           }
-        }, YY)))]
+        }, OO)))]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        settings: QY,
-        touch: bY,
-        backdrop: lY,
-        onChange: qY
-      } = YY;
+        settings: yO,
+        touch: EO,
+        backdrop: kO,
+        onChange: nO
+      } = OO;
       const {
-        t: yY
-      } = (0, vY.B)(), oY = function(YY) {
-        var QY;
-        return null !== (QY = pY.find((QY => (0, VY.s)(QY.settings, YY, ZY)))) && void 0 !== QY ? QY : null
-      }(QY);
-      return (0, CY.jsx)("div", {
+        t: HO
+      } = (0, zO.B)(), gO = function(OO) {
+        var yO;
+        return null !== (yO = QO.find((yO => (0, BO.p)(yO.settings, OO, hO)))) && void 0 !== yO ? yO : null
+      }(yO);
+      return (0, tO.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": yY("crosshairSettings:presets"),
-        children: pY.map((YY => {
-          const vY = (null === oY || void 0 === oY ? void 0 : oY.id) === YY.id;
-          return (0, CY.jsxs)("button", {
+        "aria-label": HO("crosshairSettings:presets"),
+        children: QO.map((OO => {
+          const zO = (null === gO || void 0 === gO ? void 0 : gO.id) === OO.id;
+          return (0, tO.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": vY,
+            "aria-checked": zO,
             "data-pad-focusable": !0,
-            className: HY()("CrosshairPreset", {
-              Selected: vY
+            className: LO()("CrosshairPreset", {
+              Selected: zO
             }),
             onClick: () => {
-              qY(function(YY, QY) {
+              nO(function(OO, yO) {
                 return {
-                  ...QY.settings,
-                  growOnClick: YY.growOnClick,
-                  forGuns: YY.forGuns
+                  ...yO.settings,
+                  growOnClick: OO.growOnClick,
+                  forGuns: OO.forGuns
                 }
-              }(QY, YY))
+              }(yO, OO))
             },
-            children: [(0, CY.jsx)("div", {
+            children: [(0, tO.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: (0, BY.e)(lY),
-              children: (0, CY.jsx)(fY.d, {
-                settings: YY.settings,
-                touch: bY,
+              style: (0, dO.d)(kO),
+              children: (0, tO.jsx)(VO.e, {
+                settings: OO.settings,
+                touch: EO,
                 inPreview: !0
               })
-            }), (0, CY.jsx)("div", {
+            }), (0, tO.jsx)("div", {
               className: "CrosshairPresetName",
-              children: yY(`crosshairSettings:preset_${YY.id}`)
+              children: HO(`crosshairSettings:preset_${OO.id}`)
             })]
-          }, YY.id)
+          }, OO.id)
         }))
       })
     }
   },
-  38287: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => CY
+  37999: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => tO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(1517),
-      BY = bY(5163),
-      VY = bY(1813),
-      yY = bY(1900),
-      pY = bY(2213),
-      ZY = bY(38294),
-      fY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(1358),
+      dO = EO(5056),
+      BO = EO(1674),
+      HO = EO(1768),
+      QO = EO(2086),
+      hO = EO(38001),
+      VO = EO(1265);
 
-    function CY(YY) {
+    function tO(OO) {
       let {
-        settings: QY,
-        onChange: bY
-      } = YY;
+        settings: yO,
+        onChange: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)(), CY = (0, ZY.f)(QY), [oY, FY] = (0, BY.j)(), [xY, KY] = (0, vY.useState)(!1), eY = (0, vY.useRef)(null), [DY, GY] = (0, BY.j)(), [AY, LY] = (0, vY.useState)(!1);
-      return (0, fY.jsxs)("div", {
+        t: kO
+      } = (0, nO.B)(), tO = (0, hO.j)(yO), [gO, wO] = (0, dO.h)(), [bO, DO] = (0, zO.useState)(!1), UO = (0, zO.useRef)(null), [RO, KO] = (0, dO.h)(), [cO, FO] = (0, zO.useState)(!1);
+      return (0, VO.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, fY.jsxs)("div", {
+        children: [(0, VO.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, fY.jsxs)(yY.Y, {
-            className: HY()("CrosshairCopy", {
-              ActiveSecondaryButton: oY
+          children: [(0, VO.jsxs)(HO.X, {
+            className: LO()("CrosshairCopy", {
+              ActiveSecondaryButton: gO
             }),
             onClick: () => {
-              (0, BY.g)(CY, {
+              (0, dO.g)(tO, {
                 useShareSheet: !1,
-                onOutcome: YY => {
-                  KY("failed" === YY), "copied" === YY && FY()
+                onOutcome: OO => {
+                  DO("failed" === OO), "copied" === OO && wO()
                 }
               })
             },
-            children: [(0, fY.jsx)(VY.e, {
-              name: oY ? "check" : "copy"
-            }), " ", lY(oY ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, fY.jsx)(pY.b, {
+            children: [(0, VO.jsx)(BO.c, {
+              name: gO ? "check" : "copy"
+            }), " ", kO(gO ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, VO.jsx)(QO.d, {
             className: "CrosshairPaste",
-            domRef: eY,
-            ariaLabel: lY("crosshairSettings:paste"),
-            placeholderText: lY("crosshairSettings:paste"),
-            onValueChange: YY => {
-              const QY = (0, ZY.d)(YY);
-              LY(!QY && YY.trim().length >= ZY.c), QY && (bY(QY), eY.current.value = "", GY())
+            domRef: UO,
+            ariaLabel: kO("crosshairSettings:paste"),
+            placeholderText: kO("crosshairSettings:paste"),
+            onValueChange: OO => {
+              const yO = (0, hO.g)(OO);
+              FO(!yO && OO.trim().length >= hO.c), yO && (EO(yO), UO.current.value = "", KO())
             }
           })]
-        }), xY && (0, fY.jsx)("input", {
+        }), bO && (0, VO.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: CY,
-          "aria-label": lY("crosshairSettings:copy"),
-          onFocus: YY => {
-            YY.currentTarget.select()
+          value: tO,
+          "aria-label": kO("crosshairSettings:copy"),
+          onFocus: OO => {
+            OO.currentTarget.select()
           }
-        }), (0, fY.jsxs)("div", {
+        }), (0, VO.jsxs)("div", {
           "aria-live": "polite",
-          children: [AY && (0, fY.jsx)("div", {
+          children: [cO && (0, VO.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: lY("crosshairSettings:pasteInvalid")
-          }), DY && !AY && (0, fY.jsx)("div", {
+            children: kO("crosshairSettings:pasteInvalid")
+          }), RO && !cO && (0, VO.jsx)("div", {
             className: "CrosshairShareNote",
-            children: lY("crosshairSettings:applied")
+            children: kO("crosshairSettings:applied")
           })]
         })]
       })
     }
   },
-  38280: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => oY,
-      g: () => CY
+  37992: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => gO,
+      g: () => tO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(2198),
-      BY = bY(1587),
-      VY = bY(38262),
-      yY = bY(38267),
-      pY = bY(1418);
-    const ZY = 6,
-      fY = 600;
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(2074),
+      dO = EO(1431),
+      BO = EO(37971),
+      HO = EO(37983),
+      QO = EO(1265);
+    const hO = 6,
+      VO = 600;
 
-    function CY(YY, QY) {
-      const [bY, lY] = (0, vY.useState)(!1), HY = () => {
-        lY(!1)
-      }, [BY, VY] = (0, vY.useState)(!1), yY = (0, vY.useRef)({
-        growOnClick: YY.growOnClick,
-        forGuns: YY.forGuns
+    function tO(OO, yO) {
+      const [EO, kO] = (0, zO.useState)(!1), LO = () => {
+        kO(!1)
+      }, [dO, BO] = (0, zO.useState)(!1), HO = (0, zO.useRef)({
+        growOnClick: OO.growOnClick,
+        forGuns: OO.forGuns
       });
-      (0, vY.useEffect)((() => {
-        const QY = yY.current;
-        yY.current = {
-          growOnClick: YY.growOnClick,
-          forGuns: YY.forGuns
-        }, (YY.growOnClick && !QY.growOnClick || YY.forGuns && !QY.forGuns) && VY(!0)
-      }), [YY.growOnClick, YY.forGuns]), (0, vY.useEffect)((() => {
-        if (!BY) return;
-        const YY = setTimeout((() => {
-          VY(!1)
-        }), fY);
+      (0, zO.useEffect)((() => {
+        const yO = HO.current;
+        HO.current = {
+          growOnClick: OO.growOnClick,
+          forGuns: OO.forGuns
+        }, (OO.growOnClick && !yO.growOnClick || OO.forGuns && !yO.forGuns) && BO(!0)
+      }), [OO.growOnClick, OO.forGuns]), (0, zO.useEffect)((() => {
+        if (!dO) return;
+        const OO = setTimeout((() => {
+          BO(!1)
+        }), VO);
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), [BY]);
-      const pY = bY || BY;
+      }), [dO]);
+      const QO = EO || dO;
       return {
         view: {
-          pressed: pY,
-          spread: pY && YY.forGuns && !YY.growOnClick ? ZY : 0
+          pressed: QO,
+          spread: QO && OO.forGuns && !OO.growOnClick ? hO : 0
         },
         handlers: {
-          onPointerDown: YY => {
-            !YY.target.closest(QY) && (0, qY.c)(YY.currentTarget, YY.pointerId) && lY(!0)
+          onPointerDown: OO => {
+            !OO.target.closest(yO) && (0, nO.c)(OO.currentTarget, OO.pointerId) && kO(!0)
           },
-          onPointerUp: HY,
-          onPointerCancel: HY,
-          onLostPointerCapture: HY
+          onPointerUp: LO,
+          onPointerCancel: LO,
+          onLostPointerCapture: LO
         }
       }
     }
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        settings: QY,
-        touch: bY,
-        backdrop: lY,
-        className: vY,
-        children: qY,
-        label: ZY
-      } = YY;
-      const fY = CY(QY, ".CrosshairStageControls");
-      return (0, pY.jsxs)(BY.c, {
+        settings: yO,
+        touch: EO,
+        backdrop: kO,
+        className: zO,
+        children: nO,
+        label: hO
+      } = OO;
+      const VO = tO(yO, ".CrosshairStageControls");
+      return (0, QO.jsxs)(dO.b, {
         level: 2,
-        className: HY()("CrosshairStage", vY),
-        style: (0, VY.e)(lY),
-        ...fY.handlers,
-        children: [(0, pY.jsx)("div", {
+        className: LO()("CrosshairStage", zO),
+        style: (0, BO.d)(kO),
+        ...VO.handlers,
+        children: [(0, QO.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": ZY,
-          children: (0, pY.jsx)(yY.d, {
-            settings: QY,
-            touch: bY,
+          "aria-label": hO,
+          children: (0, QO.jsx)(HO.e, {
+            settings: yO,
+            touch: EO,
             inPreview: !0,
-            ...fY.view
+            ...VO.view
           })
-        }), qY]
+        }), nO]
       })
     }
   },
-  38262: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => BY,
-      e: () => pY
+  37971: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO,
+      d: () => QO
     });
-    var lY = bY(7061),
-      HY = bY(7177),
-      vY = bY(7207),
-      qY = bY(7222);
-    const BY = ["sky", "grass", "stone", "sand", "snow", "night"],
-      VY = "4rem";
+    var kO = EO(6845),
+      LO = EO(6967),
+      zO = EO(7008),
+      nO = EO(7022);
+    const dO = ["sky", "grass", "stone", "sand", "snow", "night"],
+      BO = "4rem";
 
-    function yY(YY) {
+    function HO(OO) {
       return {
-        backgroundImage: `url(${YY})`,
-        backgroundSize: `${VY} ${VY}`,
+        backgroundImage: `url(${OO})`,
+        backgroundSize: `${BO} ${BO}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function pY(YY) {
+    function QO(OO) {
       return {
         ...(() => {
-          switch (YY) {
+          switch (OO) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return yY(lY);
+              return HO(kO);
             case "stone":
-              return yY(HY);
+              return HO(LO);
             case "sand":
-              return yY(vY);
+              return HO(zO);
             case "snow":
-              return yY(qY);
+              return HO(nO);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -10000,202 +10000,202 @@ export const modules = {
       }
     }
   },
-  38417: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => lY
+  38104: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO
     });
-    const lY = (0, bY(64).createContext)((() => {
+    const kO = (0, EO(58).createContext)((() => {
       console.warn("MenuCloseSlotContext used outside EverythingMenu")
     }))
   },
-  38155: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY
+  37839: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => BO
     });
-    var lY = bY(2596),
-      HY = bY(1517),
-      vY = bY(12074),
-      qY = bY(38157),
-      BY = bY(1418);
+    var kO = EO(2498),
+      LO = EO(1358),
+      zO = EO(11841),
+      nO = EO(37843),
+      dO = EO(1265);
 
-    function VY() {
+    function BO() {
       const {
-        t: YY
-      } = (0, HY.B)();
-      return (0, lY.k)("localPlayerAlive") ? (0, BY.jsx)(vY.b, {
+        t: OO
+      } = (0, LO.B)();
+      return (0, kO.k)("localPlayerAlive") ? (0, dO.jsx)(zO.e, {
         icon: "camera-alt",
-        title: YY("screenshotMode:title"),
-        sub: YY("screenshotMode:entrySub"),
-        onClick: qY.g
+        title: OO("screenshotMode:title"),
+        sub: OO("screenshotMode:entrySub"),
+        onClick: nO.g
       }) : null
     }
   },
-  38111: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => qY
+  37788: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO
     });
-    var lY = bY(4576),
-      HY = bY(700),
-      vY = bY(139);
+    var kO = EO(4476),
+      LO = EO(672),
+      zO = EO(118);
 
-    function qY(YY, QY, bY) {
-      const qY = HY.o[(0, HY.j)(HY.o, QY)],
-        BY = void 0 === qY ? void 0 : (0, vY.e)(YY.entitlements, qY.entitlementId);
-      return void 0 === BY || null === BY.expiresAt || (0, lY.d)(BY) <= bY ? null : BY.willRenew && null === BY.billingIssueDetectedAt ? {
+    function nO(OO, yO, EO) {
+      const nO = LO.q[(0, LO.m)(LO.q, yO)],
+        dO = void 0 === nO ? void 0 : (0, zO.e)(OO.entitlements, nO.entitlementId);
+      return void 0 === dO || null === dO.expiresAt || (0, kO.e)(dO) <= EO ? null : dO.willRenew && null === dO.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(BY.expiresAt, bY)
+        at: Math.max(dO.expiresAt, EO)
       } : {
         renews: !1,
-        at: (0, lY.d)(BY)
+        at: (0, kO.e)(dO)
       }
     }
   },
-  38105: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => ZY,
-      g: () => pY,
-      h: () => yY,
-      k: () => BY
+  37780: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => hO,
+      e: () => QO,
+      f: () => HO,
+      j: () => dO
     });
-    var lY = bY(4576),
-      HY = bY(2634),
-      vY = bY(1180),
-      qY = bY(4570);
-    const BY = {
+    var kO = EO(4476),
+      LO = EO(2541),
+      zO = EO(1056),
+      nO = EO(4466);
+    const dO = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function VY(YY, QY) {
-      return null !== QY && void 0 !== QY ? QY : lY.k[YY]
+    function BO(OO, yO) {
+      return null !== yO && void 0 !== yO ? yO : kO.l[OO]
     }
 
-    function yY(YY, QY) {
-      const bY = Object.values(YY.subscriptions).find((YY => YY.store === QY && !(0, lY.i)(YY.status)));
-      return void 0 === bY ? null : VY(QY, bY.managementUrl)
+    function HO(OO, yO) {
+      const EO = Object.values(OO.subscriptions).find((OO => OO.store === yO && !(0, kO.i)(OO.status)));
+      return void 0 === EO ? null : BO(yO, EO.managementUrl)
     }
 
-    function pY(YY, QY) {
+    function QO(OO, yO) {
       let {
-        store: bY,
-        managementUrl: vY
-      } = YY;
-      if (!(0, lY.h)(bY)) return null;
+        store: EO,
+        managementUrl: zO
+      } = OO;
+      if (!(0, kO.f)(EO)) return null;
       return {
-        store: bY,
-        url: bY === QY || !(0, HY.d)(QY) ? VY(bY, vY) : null
+        store: EO,
+        url: EO === yO || !(0, LO.d)(yO) ? BO(EO, zO) : null
       }
     }
-    async function ZY() {
+    async function hO() {
       try {
-        return function(YY) {
-          const QY = new Map;
+        return function(OO) {
+          const yO = new Map;
           for (const {
-              store: bY,
-              status: HY,
-              autoRenewStatus: vY,
-              managementUrl: qY
+              store: EO,
+              status: LO,
+              autoRenewStatus: zO,
+              managementUrl: nO
             }
-            of Object.values(YY.subscriptions)) !(0, lY.h)(bY) || (0, lY.i)(HY) || "willNotRenew" === vY || QY.has(bY) || QY.set(bY, VY(bY, qY));
-          return Array.from(QY, (YY => {
-            let [QY, bY] = YY;
+            of Object.values(OO.subscriptions)) !(0, kO.f)(EO) || (0, kO.i)(LO) || "willNotRenew" === zO || yO.has(EO) || yO.set(EO, BO(EO, nO));
+          return Array.from(yO, (OO => {
+            let [yO, EO] = OO;
             return {
-              store: QY,
-              managementUrl: bY
+              store: yO,
+              managementUrl: EO
             }
           }))
-        }(await (0, vY.h)((0, qY.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (YY) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", YY), null
+        }(await (0, zO.l)((0, nO.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (OO) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", OO), null
       }
     }
   },
-  38113: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => oY
+  37795: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => gO
     });
-    var lY = bY(64),
-      HY = bY(4576),
-      vY = bY(446),
-      qY = bY(1440),
-      BY = bY(4497),
-      VY = bY(2107),
-      yY = bY(1517),
-      pY = bY(2623),
-      ZY = bY(4641),
-      fY = bY(38111),
-      CY = bY(38105);
+    var kO = EO(58),
+      LO = EO(4476),
+      zO = EO(404),
+      nO = EO(1284),
+      dO = EO(4376),
+      BO = EO(1973),
+      HO = EO(1358),
+      QO = EO(2531),
+      hO = EO(4539),
+      VO = EO(37788),
+      tO = EO(37780);
 
-    function oY(YY) {
+    function gO(OO) {
       const {
-        t: QY,
-        selectedLanguage: bY
-      } = (0, yY.B)(), {
-        userContext: oY
-      } = (0, qY.c)(), {
-        superRankInfo: FY
-      } = oY, xY = (0, pY.usePurchasesAllowed)(), KY = YY && ((0, vY.Hc)(FY) || oY.ranksMayChange) && xY, {
-        accountId: eY,
-        data: DY
-      } = (0, BY.j)(ZY.c, KY);
-      if ((0, lY.useEffect)((() => {
-          if (KY) return ZY.c.watchAccount(), VY.b.addRefetchListener("billing", ((YY, QY) => {
-            "reconnected" === YY ? ZY.c.refreshAfterReconnect(QY) : ZY.c.refresh()
+        t: yO,
+        selectedLanguage: EO
+      } = (0, HO.B)(), {
+        userContext: gO
+      } = (0, nO.d)(), {
+        superRankInfo: wO
+      } = gO, bO = (0, QO.usePurchasesAllowed)(), DO = OO && ((0, zO.nc)(wO) || gO.ranksMayChange) && bO, {
+        accountId: UO,
+        data: RO
+      } = (0, dO.g)(hO.e, DO);
+      if ((0, kO.useEffect)((() => {
+          if (DO) return hO.e.watchAccount(), BO.e.addRefetchListener("billing", ((OO, yO) => {
+            "reconnected" === OO ? hO.e.refreshAfterReconnect(yO) : hO.e.refresh()
           }))
-        }), [KY]), !KY || !(0, vY.Hc)(FY) || null === DY || eY !== oY.whamm) return null;
-      const GY = (0, fY.b)(DY, FY.tier, Date.now());
-      if (null === GY) return null;
-      const AY = GY.renews ? "store:renewsOn" : "store:endsOn",
-        LY = (0, yY.e)(bY.code, AY, GY.at, {
+        }), [DO]), !DO || !(0, zO.nc)(wO) || null === RO || UO !== gO.whamm) return null;
+      const KO = (0, VO.b)(RO, wO.tier, Date.now());
+      if (null === KO) return null;
+      const cO = KO.renews ? "store:renewsOn" : "store:endsOn",
+        FO = (0, HO.h)(EO.code, cO, KO.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        mY = (0, pY.getBillingStore)(),
-        PY = null !== mY && (0, HY.h)(mY) ? (0, CY.h)(DY, mY) : null;
+        fO = (0, QO.getBillingStore)(),
+        GO = null !== fO && (0, LO.f)(fO) ? (0, tO.f)(RO, fO) : null;
       return {
-        text: QY(AY, {
-          date: LY
+        text: yO(cO, {
+          date: FO
         }),
-        manageUrl: PY
+        manageUrl: GO
       }
     }
   },
-  38449: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => lY
+  38151: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => kO
     });
-    const lY = (0, bY(1853).h)((YY => YY.PadLobbyShortcuts))
+    const kO = (0, EO(1710).i)((OO => OO.PadLobbyShortcuts))
   },
-  38012: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BQ,
-      d: () => vY,
-      e: () => qY,
-      f: () => HY,
-      i: () => yQ,
-      k: () => VY,
-      n: () => qQ,
-      r: () => oQ
+  37696: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => dy,
+      g: () => zO,
+      j: () => nO,
+      l: () => LO,
+      o: () => Hy,
+      q: () => BO,
+      u: () => ny,
+      y: () => gy
     });
-    const lY = "/index/player-report/submit",
-      HY = ["bug", "feedback"],
-      vY = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
-      qY = ["idea", "balance", "like", "dislike", "other"],
-      BY = {
-        bug: vY,
-        feedback: qY
+    const kO = "/index/player-report/submit",
+      LO = ["bug", "feedback"],
+      zO = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
+      nO = ["idea", "balance", "like", "dislike", "other"],
+      dO = {
+        bug: zO,
+        feedback: nO
       },
-      VY = ["minor", "moderate", "urgent"];
-    const yY = 10,
-      pY = 1e3,
-      ZY = ["image/png", "image/jpeg", "image/webp"],
-      fY = [...ZY, "video/mp4", "video/webm"],
-      CY = 10485760,
-      oY = 5,
-      FY = 2;
-    const xY = {
+      BO = ["minor", "moderate", "urgent"];
+    const HO = 10,
+      QO = 1e3,
+      hO = ["image/png", "image/jpeg", "image/webp"],
+      VO = [...hO, "video/mp4", "video/webm"],
+      tO = 10485760,
+      gO = 5,
+      wO = 2;
+    const bO = {
         stringLength: 200,
         userAgentLength: 500,
         routeLength: 300,
@@ -10205,281 +10205,281 @@ export const modules = {
         recentErrorMessageLength: 300,
         recentErrorFieldLength: 100
       },
-      KY = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
-    var eY = bY(38028),
-      DY = bY(720),
-      GY = bY(1538),
-      AY = bY(1521),
-      LY = bY(1447);
-    const mY = 1024 * Number.parseInt("32KB", 10),
-      PY = 4096,
-      rY = 512,
-      jY = ["recentErrors", "deviceLines"];
+      DO = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
+    var UO = EO(37704),
+      RO = EO(685),
+      KO = EO(1378),
+      cO = EO(1363),
+      FO = EO(1286);
+    const fO = 1024 * Number.parseInt("32KB", 10),
+      GO = 4096,
+      ZO = 512,
+      vO = ["recentErrors", "deviceLines"];
 
-    function cY(YY) {
-      var QY;
-      return (new TextEncoder).encode(null !== (QY = JSON.stringify(YY)) && void 0 !== QY ? QY : "").length
+    function JO(OO) {
+      var yO;
+      return (new TextEncoder).encode(null !== (yO = JSON.stringify(OO)) && void 0 !== yO ? yO : "").length
     }
 
-    function hY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
-          var YY, QY;
-          const bY = null !== (YY = null === (QY = LY.userContextManager.peekCurrentUserContext()) || void 0 === QY ? void 0 : QY.getMetricsCookies()) && void 0 !== YY ? YY : null;
-          return mY - (null === bY ? PY : cY(bY) + rY)
+    function pO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
+          var OO, yO;
+          const EO = null !== (OO = null === (yO = FO.userContextManager.peekCurrentUserContext()) || void 0 === yO ? void 0 : yO.getMetricsCookies()) && void 0 !== OO ? OO : null;
+          return fO - (null === EO ? GO : JO(EO) + ZO)
         }(),
-        bY = YY;
-      for (const lY of jY) {
-        if (cY(bY) <= QY) break;
-        const YY = {
-          ...bY.context
+        EO = OO;
+      for (const kO of vO) {
+        if (JO(EO) <= yO) break;
+        const OO = {
+          ...EO.context
         };
-        delete YY[lY], bY = {
-          ...bY,
-          context: YY
+        delete OO[kO], EO = {
+          ...EO,
+          context: OO
         }
       }
-      return bY
+      return EO
     }
-    var wY = bY(745),
-      dY = bY(425),
-      gY = bY(1935),
-      zY = bY(2235),
-      iY = bY(5742),
-      uY = bY(2393),
-      OY = bY(1765),
-      WY = bY(1273),
-      tY = bY(802),
-      EY = bY(1561);
-    async function UY(YY, QY) {
-      let bY;
-      const lY = new Promise((YY => {
-        bY = setTimeout((() => {
-          YY(!1)
-        }), QY)
+    var mO = EO(696),
+      jO = EO(393),
+      sO = EO(1796),
+      oO = EO(2096),
+      iO = EO(5619),
+      lO = EO(2264),
+      TO = EO(1611),
+      uO = EO(1144),
+      qO = EO(741),
+      xO = EO(1400);
+    async function NO(OO, yO) {
+      let EO;
+      const kO = new Promise((OO => {
+        EO = setTimeout((() => {
+          OO(!1)
+        }), yO)
       }));
       try {
-        return await Promise.race([YY.then((() => !0)), lY])
+        return await Promise.race([OO.then((() => !0)), kO])
       } finally {
-        clearTimeout(bY)
+        clearTimeout(EO)
       }
     }
-    var NY = bY(1263),
-      IY = bY(1767),
-      sY = bY(38020),
-      nY = bY(2367);
-    const MY = 1500,
-      aY = 300,
-      XY = "private";
-    async function TY(YY) {
-      const QY = xY,
-        lY = (0, WY.c)(),
-        HY = {
-          build: "" === lY ? String(wY.e) : `${wY.e}+${lY}`,
-          client: uY.p.client,
-          site: tY.siteUsed,
-          userAgent: navigator.userAgent.slice(0, QY.userAgentLength),
-          language: EY.g.get().getCurrentLanguageCode()
+    var IO = EO(1136),
+      YO = EO(1618),
+      XO = EO(37701),
+      aO = EO(2224);
+    const CO = 1500,
+      PO = 300,
+      rO = "private";
+    async function WO(OO) {
+      const yO = bO,
+        kO = (0, uO.i)(),
+        LO = {
+          build: "" === kO ? String(mO.b) : `${mO.b}+${kO}`,
+          client: lO.s.client,
+          site: qO.siteUsed,
+          userAgent: navigator.userAgent.slice(0, yO.userAgentLength),
+          language: xO.d.get().getCurrentLanguageCode()
         },
-        vY = (0, NY.peekVisitSessionId)();
-      null !== vY && (HY.visitSessionId = vY);
-      const qY = (0, gY.b)().route.slice(0, QY.routeLength);
-      "" !== qY && (HY.route = qY), HY.viewport = (0, sY.g)().slice(0, QY.stringLength);
-      const BY = (0, iY.j)();
-      null !== BY && (HY.replayRecordingId = BY);
-      const VY = zY.appBridge.appHello;
-      if (VY) {
-        HY.app = {
-          platform: VY.platform
+        zO = (0, IO.peekVisitSessionId)();
+      null !== zO && (LO.visitSessionId = zO);
+      const nO = (0, sO.d)().route.slice(0, yO.routeLength);
+      "" !== nO && (LO.route = nO), LO.viewport = (0, XO.c)().slice(0, yO.stringLength);
+      const dO = (0, iO.k)();
+      null !== dO && (LO.replayRecordingId = dO);
+      const BO = oO.appBridge.appHello;
+      if (BO) {
+        LO.app = {
+          platform: BO.platform
         };
-        const YY = [VY.appVersion, "" === VY.build ? "" : `(${VY.build})`].filter(Boolean).join(" ");
-        "" !== YY && (HY.app.version = YY.slice(0, QY.stringLength))
+        const OO = [BO.appVersion, "" === BO.build ? "" : `(${BO.build})`].filter(Boolean).join(" ");
+        "" !== OO && (LO.app.version = OO.slice(0, yO.stringLength))
       }
-      const yY = (0, IY.l)();
-      null !== yY.renderBackend && (HY.renderBackend = yY.renderBackend.slice(0, QY.stringLength));
-      const pY = (0, OY.e)();
-      if (null !== pY.gameNameWithVariation) {
-        HY.game = pY.gameNameWithVariation, null !== pY.lobbyName && (HY.lobby = (0, dY.B)(pY.lobbyName) ? String(pY.lobbyName) : XY);
-        const YY = function(YY) {
-          if (null !== YY) try {
-            return new URL(YY).host || void 0
+      const HO = (0, YO.m)();
+      null !== HO.renderBackend && (LO.renderBackend = HO.renderBackend.slice(0, yO.stringLength));
+      const QO = (0, TO.e)();
+      if (null !== QO.gameNameWithVariation) {
+        LO.game = QO.gameNameWithVariation, null !== QO.lobbyName && (LO.lobby = (0, jO.E)(QO.lobbyName) ? String(QO.lobbyName) : rO);
+        const OO = function(OO) {
+          if (null !== OO) try {
+            return new URL(OO).host || void 0
           } catch {
             return
           }
-        }(pY.websocketUrl);
-        void 0 !== YY && (HY.serverId = YY.slice(0, QY.stringLength)), null !== yY.fps && (HY.fps = Math.round(10 * yY.fps) / 10), null !== yY.pingMs && (HY.pingMs = Math.round(yY.pingMs))
-      } else void 0 !== YY && "" !== YY && (HY.game = YY.slice(0, QY.stringLength));
-      const ZY = function() {
-        const YY = xY.recentErrorFieldLength;
-        return (0, nY.s)().slice(-xY.recentErrors).map((QY => {
+        }(QO.websocketUrl);
+        void 0 !== OO && (LO.serverId = OO.slice(0, yO.stringLength)), null !== HO.fps && (LO.fps = Math.round(10 * HO.fps) / 10), null !== HO.pingMs && (LO.pingMs = Math.round(HO.pingMs))
+      } else void 0 !== OO && "" !== OO && (LO.game = OO.slice(0, yO.stringLength));
+      const hO = function() {
+        const OO = bO.recentErrorFieldLength;
+        return (0, aO.m)().slice(-bO.recentErrors).map((yO => {
           let {
-            atMs: bY,
-            kind: lY,
-            code: HY,
-            message: vY,
-            fingerprint: qY
-          } = QY;
-          const BY = {
-            atMs: Math.round(bY),
-            kind: lY.slice(0, YY),
-            code: HY.slice(0, YY),
-            message: vY
+            atMs: EO,
+            kind: kO,
+            code: LO,
+            message: zO,
+            fingerprint: nO
+          } = yO;
+          const dO = {
+            atMs: Math.round(EO),
+            kind: kO.slice(0, OO),
+            code: LO.slice(0, OO),
+            message: zO
           };
-          return null !== qY && (BY.fingerprint = qY), BY
+          return null !== nO && (dO.fingerprint = nO), dO
         }))
       }();
-      ZY.length > 0 && (HY.recentErrors = ZY);
-      const fY = await async function() {
-        let YY;
-        return await UY((async () => {
-          const QY = await bY.e(39).then((() => bY(9537)));
-          await UY(QY.clientHintsRead, aY), YY = QY.debugDeviceLines().slice(0, xY.deviceLines).map((YY => YY.slice(0, xY.deviceLineLength)))
-        })().catch((YY => {
-          console.warn("The player report's device lines didn't load", YY)
-        })), MY), YY
+      hO.length > 0 && (LO.recentErrors = hO);
+      const VO = await async function() {
+        let OO;
+        return await NO((async () => {
+          const yO = await EO.e(39).then((() => EO(9277)));
+          await NO(yO.clientHintsRead, PO), OO = yO.debugDeviceLines().slice(0, bO.deviceLines).map((OO => OO.slice(0, bO.deviceLineLength)))
+        })().catch((OO => {
+          console.warn("The player report's device lines didn't load", OO)
+        })), CO), OO
       }();
-      return void 0 !== fY && (HY.deviceLines = fY), HY
+      return void 0 !== VO && (LO.deviceLines = VO), LO
     }
-    var RY = bY(1011),
-      SY = bY(1730);
-    let JY = null,
-      kY = !1,
-      YQ = null,
-      QQ = 0;
-    const bQ = 6e4,
-      lQ = new Set;
+    var AO = EO(892),
+      eO = EO(1571);
+    let SO = null,
+      MO = !1,
+      Oy = null,
+      yy = 0;
+    const Ey = 6e4,
+      ky = new Set;
 
-    function HQ() {
-      return !0 === JY && !kY
+    function Ly() {
+      return !0 === SO && !MO
     }
 
-    function vQ() {
-      for (const QY of [...lQ]) try {
-        QY()
-      } catch (YY) {
-        console.warn("A player report listener threw", YY)
+    function zy() {
+      for (const yO of [...ky]) try {
+        yO()
+      } catch (OO) {
+        console.warn("A player report listener threw", OO)
       }
     }
 
-    function qQ() {
-      return null !== YQ || null !== JY || performance.now() < QQ || (YQ = (0, SY.i)(RY.C).catch((YY => (console.warn("The player reports flag couldn't be read", YY), null))).then((YY => {
-        if (YQ = null, null === YY) return void(QQ = performance.now() + bQ);
-        const QY = HQ();
-        JY = YY, HQ() !== QY && vQ()
-      }))), HQ()
+    function ny() {
+      return null !== Oy || null !== SO || performance.now() < yy || (Oy = (0, eO.n)(AO.F).catch((OO => (console.warn("The player reports flag couldn't be read", OO), null))).then((OO => {
+        if (Oy = null, null === OO) return void(yy = performance.now() + Ey);
+        const yO = Ly();
+        SO = OO, Ly() !== yO && zy()
+      }))), Ly()
     }
 
-    function BQ(YY) {
-      return lQ.add(YY), () => {
-        lQ.delete(YY)
+    function dy(OO) {
+      return ky.add(OO), () => {
+        ky.delete(OO)
       }
     }
 
-    function VQ(YY) {
+    function By(OO) {
       const {
-        maxAttachments: QY,
-        contentTypes: bY
-      } = function(YY) {
-        return YY ? {
-          maxAttachments: FY,
-          contentTypes: ZY
+        maxAttachments: yO,
+        contentTypes: EO
+      } = function(OO) {
+        return OO ? {
+          maxAttachments: wO,
+          contentTypes: hO
         } : {
-          maxAttachments: oY,
-          contentTypes: fY
+          maxAttachments: gO,
+          contentTypes: VO
         }
-      }(YY);
+      }(OO);
       return {
-        maxFiles: QY,
-        contentTypes: bY,
-        maxFileBytes: CY,
-        minTextLength: yY,
-        maxTextLength: pY
+        maxFiles: yO,
+        contentTypes: EO,
+        maxFileBytes: tO,
+        minTextLength: HO,
+        maxTextLength: QO
       }
     }
 
-    function yQ() {
-      return VQ(function() {
-        var YY;
-        const QY = null === (YY = LY.userContextManager.peekCurrentUserContext()) || void 0 === YY ? void 0 : YY.signedInAccountId();
-        return void 0 === QY || null === QY
+    function Hy() {
+      return By(function() {
+        var OO;
+        const yO = null === (OO = FO.userContextManager.peekCurrentUserContext()) || void 0 === OO ? void 0 : OO.signedInAccountId();
+        return void 0 === yO || null === yO
       }())
     }
 
-    function pQ(YY, QY) {
+    function Qy(OO, yO) {
       let {
-        kind: bY,
-        category: lY,
-        severity: HY,
-        text: vY,
-        files: qY
-      } = YY;
-      if (!(bY in BY)) return "invalid";
-      if (!BY[bY].includes(lY)) return "badCategory";
-      if (! function(YY, QY) {
-          return void 0 === QY || null === QY ? "bug" !== YY : VY.includes(QY)
-        }(bY, HY)) return "badSeverity";
-      if (vY.length < QY.minTextLength) return "textTooShort";
-      if (vY.length > QY.maxTextLength) return "textTooLong";
-      if (qY.length > QY.maxFiles) return "tooManyAttachments";
-      for (const BY of qY) {
-        if (!QY.contentTypes.includes(BY.type)) return "attachmentTypeNotAllowed";
-        if (BY.size < 1) return "invalid";
-        if (BY.size > QY.maxFileBytes) return "attachmentTooLarge"
+        kind: EO,
+        category: kO,
+        severity: LO,
+        text: zO,
+        files: nO
+      } = OO;
+      if (!(EO in dO)) return "invalid";
+      if (!dO[EO].includes(kO)) return "badCategory";
+      if (! function(OO, yO) {
+          return void 0 === yO || null === yO ? "bug" !== OO : BO.includes(yO)
+        }(EO, LO)) return "badSeverity";
+      if (zO.length < yO.minTextLength) return "textTooShort";
+      if (zO.length > yO.maxTextLength) return "textTooLong";
+      if (nO.length > yO.maxFiles) return "tooManyAttachments";
+      for (const dO of nO) {
+        if (!yO.contentTypes.includes(dO.type)) return "attachmentTypeNotAllowed";
+        if (dO.size < 1) return "invalid";
+        if (dO.size > yO.maxFileBytes) return "attachmentTooLarge"
       }
       return null
     }
-    async function ZQ(YY, QY) {
-      const bY = new Set,
-        lY = new Set;
-      return await Promise.all(YY.map((async YY => {
-        const HY = QY[YY.index];
-        void 0 === HY || lY.has(YY.index) || (lY.add(YY.index), await async function(YY, QY) {
+    async function hy(OO, yO) {
+      const EO = new Set,
+        kO = new Set;
+      return await Promise.all(OO.map((async OO => {
+        const LO = yO[OO.index];
+        void 0 === LO || kO.has(OO.index) || (kO.add(OO.index), await async function(OO, yO) {
           try {
-            const bY = await fetch(YY.uploadUrl, {
+            const EO = await fetch(OO.uploadUrl, {
                 method: "PUT",
-                headers: YY.headers,
-                body: QY,
+                headers: OO.headers,
+                body: yO,
                 credentials: "omit",
                 referrerPolicy: "no-referrer",
-                signal: (0, GY.q)(eY.q + (0, eY.t)(QY.size))
+                signal: (0, KO.B)(UO.v + (0, UO.z)(yO.size))
               }),
-              lY = bY.ok || 412 === bY.status;
-            return lY || console.warn(`A player report attachment's upload was answered ${bY.status}`), lY
-          } catch (bY) {
-            return console.warn("A player report attachment didn't upload", bY instanceof Error ? bY.name : ""), !1
+              kO = EO.ok || 412 === EO.status;
+            return kO || console.warn(`A player report attachment's upload was answered ${EO.status}`), kO
+          } catch (EO) {
+            return console.warn("A player report attachment didn't upload", EO instanceof Error ? EO.name : ""), !1
           }
-        }(YY, HY) && bY.add(YY.index))
-      }))), QY.flatMap(((YY, QY) => bY.has(QY) ? [] : [QY]))
+        }(OO, LO) && EO.add(OO.index))
+      }))), yO.flatMap(((OO, yO) => EO.has(yO) ? [] : [yO]))
     }
 
-    function fQ(YY) {
-      if (!(YY instanceof DY.d)) return {
+    function Vy(OO) {
+      if (!(OO instanceof RO.b)) return {
         ok: !1,
         reason: "failed"
       };
-      if (435 === YY.httpCode) {
-        const QY = YY.responseBody,
-          bY = function(YY) {
-            return "string" === typeof YY && KY.includes(YY)
-          }(null === QY || void 0 === QY ? void 0 : QY.reason) ? QY.reason : "invalid";
-        return "disabled" === bY ? (function() {
-          const YY = HQ();
-          kY = !0, YY && vQ()
+      if (435 === OO.httpCode) {
+        const yO = OO.responseBody,
+          EO = function(OO) {
+            return "string" === typeof OO && DO.includes(OO)
+          }(null === yO || void 0 === yO ? void 0 : yO.reason) ? yO.reason : "invalid";
+        return "disabled" === EO ? (function() {
+          const OO = Ly();
+          MO = !0, OO && zy()
         }(), {
           ok: !1,
-          reason: bY
-        }) : "rateLimited" === bY ? {
+          reason: EO
+        }) : "rateLimited" === EO ? {
           ok: !1,
-          reason: bY
+          reason: EO
         } : {
           ok: !1,
           reason: "refused",
-          refusal: bY
+          refusal: EO
         }
       }
-      return 429 === YY.httpCode ? {
+      return 429 === OO.httpCode ? {
         ok: !1,
         reason: "rateLimited"
-      } : 413 === YY.httpCode || 400 === YY.httpCode ? {
+      } : 413 === OO.httpCode || 400 === OO.httpCode ? {
         ok: !1,
         reason: "refused",
         refusal: "invalid"
@@ -10489,179 +10489,179 @@ export const modules = {
       }
     }
 
-    function CQ(YY) {
-      return (0, LY.postJsonWithMetricsCookiesAndJsonResponse)(`${AY.clientSideServerUrls.indexUrl}${lY}`, YY, {
+    function ty(OO) {
+      return (0, FO.postJsonWithMetricsCookiesAndJsonResponse)(`${cO.clientSideServerUrls.indexUrl}${kO}`, OO, {
         retries: 0
       })
     }
-    async function oQ(YY) {
+    async function gy(OO) {
       try {
-        if (!1 === JY || kY) return {
+        if (!1 === SO || MO) return {
           ok: !1,
           reason: "disabled"
         };
-        const bY = {
-            ...YY,
-            text: YY.text.trim(),
-            files: [...YY.files]
+        const EO = {
+            ...OO,
+            text: OO.text.trim(),
+            files: [...OO.files]
           },
-          lY = pQ(bY, yQ());
-        if (null !== lY) return {
+          kO = Qy(EO, Hy());
+        if (null !== kO) return {
           ok: !1,
           reason: "refused",
-          refusal: lY
+          refusal: kO
         };
-        const HY = bY.files.map((YY => ({
-            contentType: YY.type,
-            byteLength: YY.size
+        const LO = EO.files.map((OO => ({
+            contentType: OO.type,
+            byteLength: OO.size
           }))),
-          vY = await TY(bY.game).catch((YY => (console.warn("A player report's context couldn't be read", YY), {}))),
-          qY = {
-            kind: bY.kind,
-            category: bY.category,
-            text: bY.text,
-            attachments: HY,
-            context: vY
+          zO = await WO(EO.game).catch((OO => (console.warn("A player report's context couldn't be read", OO), {}))),
+          nO = {
+            kind: EO.kind,
+            category: EO.category,
+            text: EO.text,
+            attachments: LO,
+            context: zO
           };
-        let BY;
-        void 0 !== bY.severity && (qY.severity = bY.severity);
+        let dO;
+        void 0 !== EO.severity && (nO.severity = EO.severity);
         try {
-          BY = await async function(YY) {
-            const QY = hY(YY);
+          dO = await async function(OO) {
+            const yO = pO(OO);
             try {
-              return await CQ(QY)
-            } catch (bY) {
-              const lY = hY(YY, 0);
-              if (!(bY instanceof DY.d) || 413 !== bY.httpCode || JSON.stringify(lY) === JSON.stringify(QY)) throw bY;
-              return await CQ(lY)
+              return await ty(yO)
+            } catch (EO) {
+              const kO = pO(OO, 0);
+              if (!(EO instanceof RO.b) || 413 !== EO.httpCode || JSON.stringify(kO) === JSON.stringify(yO)) throw EO;
+              return await ty(kO)
             }
-          }(qY)
-        } catch (QY) {
-          return fQ(QY)
+          }(nO)
+        } catch (yO) {
+          return Vy(yO)
         }
-        const VY = !0 === BY.attachmentsRefused,
-          yY = VY ? [] : await ZQ(Array.isArray(BY.uploads) ? BY.uploads : [], bY.files);
+        const BO = !0 === dO.attachmentsRefused,
+          HO = BO ? [] : await hy(Array.isArray(dO.uploads) ? dO.uploads : [], EO.files);
         return {
           ok: !0,
-          reportId: String(BY.reportId),
-          attachmentsFailed: yY.length,
-          attachmentsRefused: VY
+          reportId: String(dO.reportId),
+          attachmentsFailed: HO.length,
+          attachmentsRefused: BO
         }
-      } catch (bY) {
-        return console.warn("A player report couldn't be sent", bY instanceof Error ? bY.name : ""), {
+      } catch (EO) {
+        return console.warn("A player report couldn't be sent", EO instanceof Error ? EO.name : ""), {
           ok: !1,
           reason: "failed"
         }
       }
     }
   },
-  38020: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => yY,
-      g: () => pY
+  37701: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => HO,
+      c: () => QO
     });
-    var lY = bY(1882);
+    var kO = EO(1745);
 
-    function HY(YY, QY) {
-      const bY = 10 ** QY;
-      return Math.round(YY * bY) / bY
+    function LO(OO, yO) {
+      const EO = 10 ** yO;
+      return Math.round(OO * EO) / EO
     }
 
-    function vY(YY, QY) {
-      return `${HY(YY,1)}x${HY(QY,1)}`
+    function zO(OO, yO) {
+      return `${LO(OO,1)}x${LO(yO,1)}`
     }
 
-    function qY(YY, QY, bY, lY) {
-      return `${vY(YY,QY)}+${HY(bY,1)}+${HY(lY,1)}`
+    function nO(OO, yO, EO, kO) {
+      return `${zO(OO,yO)}+${LO(EO,1)}+${LO(kO,1)}`
     }
 
-    function BY() {
-      var YY, QY;
-      const bY = [`inner ${vY(window.innerWidth,window.innerHeight)}`, `screen ${vY(window.screen.width,window.screen.height)}`],
-        BY = window.visualViewport;
-      BY && bY.push(`visual ${qY(BY.width,BY.height,BY.offsetLeft,BY.offsetTop)}@${HY(BY.scale,2)}`), bY.push(`dpr ${HY(window.devicePixelRatio,2)}`, "fullscreen " + ((0, lY.u)() ? "yes" : "no"));
-      const VY = null === (YY = window.screen.orientation) || void 0 === YY ? void 0 : YY.type;
-      VY && bY.push(`orientation ${VY}`);
-      const yY = null !== (QY = document.getElementById("wasm-game-canvas")) && void 0 !== QY ? QY : document.getElementById("noa-canvas");
-      if (yY) {
-        const YY = yY.getBoundingClientRect(),
-          QY = "hidden" === getComputedStyle(yY).visibility ? " hidden" : "";
-        bY.push(`canvas ${qY(YY.width,YY.height,YY.left,YY.top)}${QY}`)
-      } else bY.push("canvas none");
-      return bY.join(" ")
+    function dO() {
+      var OO, yO;
+      const EO = [`inner ${zO(window.innerWidth,window.innerHeight)}`, `screen ${zO(window.screen.width,window.screen.height)}`],
+        dO = window.visualViewport;
+      dO && EO.push(`visual ${nO(dO.width,dO.height,dO.offsetLeft,dO.offsetTop)}@${LO(dO.scale,2)}`), EO.push(`dpr ${LO(window.devicePixelRatio,2)}`, "fullscreen " + ((0, kO.l)() ? "yes" : "no"));
+      const BO = null === (OO = window.screen.orientation) || void 0 === OO ? void 0 : OO.type;
+      BO && EO.push(`orientation ${BO}`);
+      const HO = null !== (yO = document.getElementById("wasm-game-canvas")) && void 0 !== yO ? yO : document.getElementById("noa-canvas");
+      if (HO) {
+        const OO = HO.getBoundingClientRect(),
+          yO = "hidden" === getComputedStyle(HO).visibility ? " hidden" : "";
+        EO.push(`canvas ${nO(OO.width,OO.height,OO.left,OO.top)}${yO}`)
+      } else EO.push("canvas none");
+      return EO.join(" ")
     }
-    let VY = null;
+    let BO = null;
 
-    function yY() {
+    function HO() {
       try {
-        VY = BY()
-      } catch (YY) {
-        VY = null, console.warn("The player report's viewport wasn't read", YY)
+        BO = dO()
+      } catch (OO) {
+        BO = null, console.warn("The player report's viewport wasn't read", OO)
       }
     }
 
-    function pY() {
-      var YY;
-      return null !== (YY = VY) && void 0 !== YY ? YY : BY()
+    function QO() {
+      var OO;
+      return null !== (OO = BO) && void 0 !== OO ? OO : dO()
     }
   },
-  38435: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => CY,
-      E: () => fY,
-      F: () => VY,
-      I: () => pY,
-      M: () => eY,
-      c: () => vY,
-      d: () => HY,
-      f: () => BY,
-      j: () => ZY,
-      n: () => yY,
-      r: () => qY,
-      t: () => FY,
-      x: () => xY,
-      y: () => DY
+  38137: (OO, yO, EO) => {
+    EO.d(yO, {
+      A: () => tO,
+      D: () => VO,
+      H: () => BO,
+      I: () => QO,
+      M: () => UO,
+      c: () => zO,
+      g: () => LO,
+      h: () => dO,
+      j: () => hO,
+      n: () => HO,
+      p: () => nO,
+      t: () => wO,
+      v: () => bO,
+      w: () => RO
     });
-    var lY = bY(446);
-    const HY = "bedwarsHud:",
-      vY = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var kO = EO(404);
+    const LO = "bedwarsHud:",
+      zO = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function qY(YY) {
-      if ("" !== YY) return {
-        "--team": (0, lY.U)(YY),
-        "--teamText": (0, lY.V)(YY)
+    function nO(OO) {
+      if ("" !== OO) return {
+        "--team": (0, kO.L)(OO),
+        "--teamText": (0, kO.P)(OO)
       }
     }
 
-    function BY(YY) {
-      return `${(0,lY.R)(YY)} Bed`
+    function dO(OO) {
+      return `${(0,kO.J)(OO)} Bed`
     }
 
-    function VY(YY) {
-      const QY = /^_?(\w+) Bed$/.exec(YY);
-      return QY ? (0, lY.J)(QY[1]) : null
+    function BO(OO) {
+      const yO = /^_?(\w+) Bed$/.exec(OO);
+      return yO ? (0, kO.D)(yO[1]) : null
     }
 
-    function yY(YY, QY) {
-      return YY(`${HY}team_${QY}`)
+    function HO(OO, yO) {
+      return OO(`${LO}team_${yO}`)
     }
 
-    function pY(YY, QY) {
-      return [...YY.filter((YY => {
-        let [bY] = YY;
-        return bY === QY
-      })), ...YY.filter((YY => {
-        let [bY] = YY;
-        return bY !== QY
+    function QO(OO, yO) {
+      return [...OO.filter((OO => {
+        let [EO] = OO;
+        return EO === yO
+      })), ...OO.filter((OO => {
+        let [EO] = OO;
+        return EO !== yO
       }))]
     }
 
-    function ZY(YY, QY) {
-      return YY(`${HY}phase_${QY}`)
+    function hO(OO, yO) {
+      return OO(`${LO}phase_${yO}`)
     }
 
-    function fY(YY) {
-      switch (YY) {
+    function VO(OO) {
+      switch (OO) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -10680,282 +10680,282 @@ export const modules = {
       }
     }
 
-    function CY(YY) {
-      return "slowerRespawns" === YY ? "hourglass" : "shield-halved"
+    function tO(OO) {
+      return "slowerRespawns" === OO ? "hourglass" : "shield-halved"
     }
-    const oY = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const gO = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function FY(YY, QY, bY) {
-      return oY.has(QY) ? YY(`${HY}upgrade_${QY}`, {
-        level: (0, lY.M)(bY)
-      }) : YY("alarm" === QY && bY >= 2 ? `${HY}upgrade_recallAlarm` : `${HY}upgrade_${QY}`)
+    function wO(OO, yO, EO) {
+      return gO.has(yO) ? OO(`${LO}upgrade_${yO}`, {
+        level: (0, kO.F)(EO)
+      }) : OO("alarm" === yO && EO >= 2 ? `${LO}upgrade_recallAlarm` : `${LO}upgrade_${yO}`)
     }
 
-    function xY(YY) {
-      return YY.chest ? null : vY.map((QY => {
-        let bY = 0;
-        for (const HY of YY.player) {
-          var lY;
-          if ((null === HY || void 0 === HY ? void 0 : HY.name) === QY) bY += null !== (lY = HY.amount) && void 0 !== lY ? lY : 1
+    function bO(OO) {
+      return OO.chest ? null : zO.map((yO => {
+        let EO = 0;
+        for (const LO of OO.player) {
+          var kO;
+          if ((null === LO || void 0 === LO ? void 0 : LO.name) === yO) EO += null !== (kO = LO.amount) && void 0 !== kO ? kO : 1
         }
-        return bY
+        return EO
       })).join(",")
     }
 
-    function KY(YY) {
-      return YY.split(",").map(Number)
+    function DO(OO) {
+      return OO.split(",").map(Number)
     }
 
-    function eY(YY, QY) {
-      const bY = null === QY ? void 0 : KY(QY);
-      return Object.fromEntries(vY.map(((QY, lY) => {
-        var HY;
-        const vY = YY[QY],
-          qY = null !== (HY = null === vY || void 0 === vY ? void 0 : vY.amount) && void 0 !== HY ? HY : 0,
-          BY = null === vY || void 0 === vY ? void 0 : vY.inventoryAmount;
-        return [QY, bY && void 0 !== BY ? Math.max(0, qY + bY[lY] - BY) : qY]
+    function UO(OO, yO) {
+      const EO = null === yO ? void 0 : DO(yO);
+      return Object.fromEntries(zO.map(((yO, kO) => {
+        var LO;
+        const zO = OO[yO],
+          nO = null !== (LO = null === zO || void 0 === zO ? void 0 : zO.amount) && void 0 !== LO ? LO : 0,
+          dO = null === zO || void 0 === zO ? void 0 : zO.inventoryAmount;
+        return [yO, EO && void 0 !== dO ? Math.max(0, nO + EO[kO] - dO) : nO]
       })))
     }
 
-    function DY(YY, QY) {
-      const bY = KY(QY);
-      return vY.every(((QY, lY) => {
-        var HY;
-        return (null === (HY = YY[QY]) || void 0 === HY ? void 0 : HY.inventoryAmount) === bY[lY]
+    function RO(OO, yO) {
+      const EO = DO(yO);
+      return zO.every(((yO, kO) => {
+        var LO;
+        return (null === (LO = OO[yO]) || void 0 === LO ? void 0 : LO.inventoryAmount) === EO[kO]
       }))
     }
   },
-  38198: (YY, QY, bY) => {
-    function lY(YY, QY) {
-      return YY && !QY
+  37890: (OO, yO, EO) => {
+    function kO(OO, yO) {
+      return OO && !yO
     }
-    bY.d(QY, {
-      d: () => lY
+    EO.d(yO, {
+      d: () => kO
     })
   },
-  38081: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => eY,
-      f: () => yY,
-      g: () => FY,
-      h: () => oY
+  37762: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => UO,
+      f: () => HO,
+      j: () => wO,
+      l: () => gO
     });
-    var lY = bY(720),
-      HY = bY(1577),
-      vY = bY(1521),
-      qY = bY(1447),
-      BY = bY(2289);
-    const VY = {
+    var kO = EO(685),
+      LO = EO(1418),
+      zO = EO(1363),
+      nO = EO(1286),
+      dO = EO(2149);
+    const BO = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function yY(YY) {
-      return VY[YY]
+    function HO(OO) {
+      return BO[OO]
     }
 
-    function pY(YY) {
-      return (0, BY.b)(YY) ? "outdated" : YY instanceof lY.d ? 429 === YY.httpCode ? "busy" : "server" : "offline"
+    function QO(OO) {
+      return (0, dO.d)(OO) ? "outdated" : OO instanceof kO.b ? 429 === OO.httpCode ? "busy" : "server" : "offline"
     }
 
-    function ZY(YY, QY, bY) {
-      return (0, qY.postJsonWithMetricsCookiesAndJsonResponse)(`${vY.clientSideServerUrls.indexUrl}${QY}`, bY, {
+    function hO(OO, yO, EO) {
+      return (0, nO.postJsonWithMetricsCookiesAndJsonResponse)(`${zO.clientSideServerUrls.indexUrl}${yO}`, EO, {
         retries: 3
-      }, YY.getMetricsCookies()).catch((YY => (console.error("Bad response from the server when trying to change name:", QY, YY), {
+      }, OO.getMetricsCookies()).catch((OO => (console.error("Bad response from the server when trying to change name:", yO, OO), {
         outcome: "failed",
-        failure: pY(YY)
+        failure: QO(OO)
       })))
     }
 
-    function fY(YY) {
-      return "outcome" in YY && "failed" === YY.outcome
+    function VO(OO) {
+      return "outcome" in OO && "failed" === OO.outcome
     }
 
-    function CY(YY) {
-      return console.error("Error when trying to get with new name from DB", YY), {
+    function tO(OO) {
+      return console.error("Error when trying to get with new name from DB", OO), {
         outcome: "refused",
-        message: YY
+        message: OO
       }
     }
-    async function oY(YY) {
-      const QY = await ZY(YY, "/index/name/random", {});
-      return fY(QY) ? QY : "err" in QY ? CY(QY.err) : (YY.setPlayerName(QY.name), {
+    async function gO(OO) {
+      const yO = await hO(OO, "/index/name/random", {});
+      return VO(yO) ? yO : "err" in yO ? tO(yO.err) : (OO.setPlayerName(yO.name), {
         outcome: "changed",
-        name: QY.name
+        name: yO.name
       })
     }
-    async function FY(YY, QY) {
-      const bY = await ZY(YY, "/index/name/update", {
-        name: QY
+    async function wO(OO, yO) {
+      const EO = await hO(OO, "/index/name/update", {
+        name: yO
       });
-      return fY(bY) ? bY : "err" in bY ? CY(bY.err) : bY.nameExists ? {
+      return VO(EO) ? EO : "err" in EO ? tO(EO.err) : EO.nameExists ? {
         outcome: "taken"
-      } : (YY.setPlayerName(QY), {
+      } : (OO.setPlayerName(yO), {
         outcome: "changed",
-        name: QY
+        name: yO
       })
     }
 
-    function xY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const lY = 1 === QY ? 1 : 10 ** (QY - 1),
-        vY = String(lY + Math.floor(bY() * (10 ** QY - lY)));
-      return `${YY.slice(0,HY.j-QY)}${vY}`
+    function bO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const kO = 1 === yO ? 1 : 10 ** (yO - 1),
+        zO = String(kO + Math.floor(EO() * (10 ** yO - kO)));
+      return `${OO.slice(0,LO.i-yO)}${zO}`
     }
-    const KY = [1, 2, 3, 4];
-    async function eY(YY, QY) {
-      const bY = await FY(YY, QY);
-      if ("taken" !== bY.outcome) return bY;
-      for (const lY of KY) {
-        const bY = xY(QY, lY),
-          HY = await FY(YY, bY);
-        if ("taken" !== HY.outcome) return HY
+    const DO = [1, 2, 3, 4];
+    async function UO(OO, yO) {
+      const EO = await wO(OO, yO);
+      if ("taken" !== EO.outcome) return EO;
+      for (const kO of DO) {
+        const EO = bO(yO, kO),
+          LO = await wO(OO, EO);
+        if ("taken" !== LO.outcome) return LO
       }
       return {
         outcome: "taken"
       }
     }
   },
-  38576: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => VY
+  38282: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => BO
     });
-    var lY = bY(2012),
-      HY = bY(5068),
-      vY = bY(4929);
-    let qY = null,
-      BY = 0;
+    var kO = EO(1889),
+      LO = EO(4960),
+      zO = EO(4819);
+    let nO = null,
+      dO = 0;
 
-    function VY(YY) {
-      var QY;
-      let bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const VY = (0, vY.z)(bY),
-        yY = (0, lY.f)(VY);
-      if (null === yY) return null;
-      if ((null === (QY = qY) || void 0 === QY ? void 0 : QY.config) !== yY || qY.state.hasHyperRank !== YY || BY !== (0, vY.g)()) {
-        BY = (0, vY.g)();
-        const QY = {
-          seasonId: yY.seasonId,
-          seasonNumber: yY.seasonNumber,
+    function BO(OO) {
+      var yO;
+      let EO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const BO = (0, zO.t)(EO),
+        HO = (0, kO.g)(BO);
+      if (null === HO) return null;
+      if ((null === (yO = nO) || void 0 === yO ? void 0 : yO.config) !== HO || nO.state.hasHyperRank !== OO || dO !== (0, zO.e)()) {
+        dO = (0, zO.e)();
+        const yO = {
+          seasonId: HO.seasonId,
+          seasonNumber: HO.seasonNumber,
           xp: 0,
-          endsInMs: yY.endsAtMs - VY,
-          claimEndsInMs: yY.endsAtMs + yY.claimGraceMs - VY,
-          hasHyperRank: YY,
+          endsInMs: HO.endsAtMs - BO,
+          claimEndsInMs: HO.endsAtMs + HO.claimGraceMs - BO,
+          hasHyperRank: OO,
           claimedFree: [],
           claimedHyper: [],
           xpBoost: null
         };
-        qY = {
-          ...(0, HY.e)(yY, QY, bY),
+        nO = {
+          ...(0, LO.h)(HO, yO, EO),
           claimable: [],
           placeholder: !0
         }
       }
-      return qY
+      return nO
     }
   },
-  38229: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => BY,
-      f: () => vY,
-      h: () => qY
+  37924: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => dO,
+      f: () => zO,
+      j: () => nO
     });
-    var lY = bY(38006);
-    let HY = null;
+    var kO = EO(37686);
+    let LO = null;
 
-    function vY(YY) {
-      HY = null === YY ? null : {
-        ...YY
+    function zO(OO) {
+      LO = null === OO ? null : {
+        ...OO
       }
     }
 
-    function qY(YY) {
-      return null === HY ? YY : {
-        horizontal: Math.min(YY.horizontal, HY.horizontal),
-        vertical: Math.min(YY.vertical, HY.vertical)
+    function nO(OO) {
+      return null === LO ? OO : {
+        horizontal: Math.min(OO.horizontal, LO.horizontal),
+        vertical: Math.min(OO.vertical, LO.vertical)
       }
     }
 
-    function BY(YY) {
-      const [QY, bY] = (0, lY.d)(YY);
-      return null === HY ? [QY, bY] : [Math.max(YY[0], Math.min(QY, HY.horizontal)), Math.max(YY[1], Math.min(bY, HY.vertical))]
+    function dO(OO) {
+      const [yO, EO] = (0, kO.c)(OO);
+      return null === LO ? [yO, EO] : [Math.max(OO[0], Math.min(yO, LO.horizontal)), Math.max(OO[1], Math.min(EO, LO.vertical))]
     }
   },
-  38225: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY,
-      d: () => VY
+  37916: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => dO,
+      e: () => BO
     });
-    var lY = bY(16);
-    const HY = 24,
-      vY = "farNametags",
-      qY = 1e5;
+    var kO = EO(21);
+    const LO = 24,
+      zO = "farNametags",
+      nO = 1e5;
 
-    function BY() {
-      var YY;
-      return null === (YY = lY.d.get("showDistantNametags")) || void 0 === YY || YY
+    function dO() {
+      var OO;
+      return null === (OO = kO.e.get("showDistantNametags")) || void 0 === OO || OO
     }
 
-    function VY() {
-      var YY;
-      return null !== (YY = function() {
-        const YY = new URLSearchParams(window.location.search).get(vY),
-          QY = null === YY || "" === YY ? NaN : Number(YY);
-        return Number.isFinite(QY) && QY >= 0 ? Math.min(QY, qY) : null
-      }()) && void 0 !== YY ? YY : BY() ? 0 : HY
+    function BO() {
+      var OO;
+      return null !== (OO = function() {
+        const OO = new URLSearchParams(window.location.search).get(zO),
+          yO = null === OO || "" === OO ? NaN : Number(OO);
+        return Number.isFinite(yO) && yO >= 0 ? Math.min(yO, nO) : null
+      }()) && void 0 !== OO ? OO : dO() ? 0 : LO
     }
   },
-  38233: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY,
-      d: () => pY,
-      g: () => yY
+  37932: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => BO,
+      c: () => QO,
+      f: () => HO
     });
-    var lY = bY(962),
-      HY = bY(105),
-      vY = bY(792),
-      qY = bY(1073);
-    const BY = new Set;
+    var kO = EO(849),
+      LO = EO(92),
+      zO = EO(728),
+      nO = EO(960);
+    const dO = new Set;
 
-    function VY() {
-      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : BY;
-      if (qY.f) return;
-      const QY = (0, HY.pageOperatingSystem)();
-      if ("android" !== QY && "windows" !== QY) return;
-      if ("windows" === QY) {
-        if ((0, qY.e)("webgl_default")) return;
-        return YY => "qualcomm" === (0, HY.normaliseGpuVendor)((0, vY.b)(YY).vendor)
+    function BO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dO;
+      if (nO.f) return;
+      const yO = (0, LO.pageOperatingSystem)();
+      if ("android" !== yO && "windows" !== yO) return;
+      if ("windows" === yO) {
+        if ((0, nO.d)("webgl_default")) return;
+        return OO => "qualcomm" === (0, LO.normaliseGpuVendor)((0, zO.d)(OO).vendor)
       }
-      const bY = (0, lY.r)();
-      return null !== bY && YY.has(bY) ? YY => (0, lY.q)((0, vY.b)(YY).vendor, bY) : void 0
+      const EO = (0, kO.o)();
+      return null !== EO && OO.has(EO) ? OO => (0, kO.m)((0, zO.d)(OO).vendor, EO) : void 0
     }
 
-    function yY(YY, QY) {
-      return "override" === YY ? () => !0 : QY()
+    function HO(OO, yO) {
+      return "override" === OO ? () => !0 : yO()
     }
-    async function pY() {
+    async function QO() {
       try {
-        const YY = VY(),
-          QY = navigator.gpu;
-        if (void 0 === YY || void 0 === QY) return !1;
-        const bY = await (0, vY.l)(QY, {
+        const OO = BO(),
+          yO = navigator.gpu;
+        if (void 0 === OO || void 0 === yO) return !1;
+        const EO = await (0, zO.s)(yO, {
           seed: !1,
-          compatibility: YY
+          compatibility: OO
         });
-        return "string" !== typeof bY && bY.compatibility && !(0, vY.g)(bY.adapter)
-      } catch (YY) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", YY), !1
+        return "string" !== typeof EO && EO.compatibility && !(0, zO.l)(EO.adapter)
+      } catch (OO) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", OO), !1
       }
     }
   },
-  38443: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => HY,
-      g: () => qY
+  38142: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO,
+      c: () => nO
     });
-    const lY = [{
+    const kO = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -11137,129 +11137,129 @@ export const modules = {
       suffix: "K"
     }];
 
-    function HY(YY) {
-      let QY, bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof YY) {
-        if (!Number.isFinite(YY)) return "0";
-        if (Math.abs(YY) < 100) {
-          const QY = YY < 0 ? "-" : "",
-            bY = Math.abs(YY);
-          return bY >= 10 ? `${QY}${bY.toFixed(1).replace(/\.0$/,"")}` : `${QY}${bY.toFixed(2).replace(/\.?0+$/,"")}`
+    function LO(OO) {
+      let yO, EO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof OO) {
+        if (!Number.isFinite(OO)) return "0";
+        if (Math.abs(OO) < 100) {
+          const yO = OO < 0 ? "-" : "",
+            EO = Math.abs(OO);
+          return EO >= 10 ? `${yO}${EO.toFixed(1).replace(/\.0$/,"")}` : `${yO}${EO.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        QY = BigInt(Math.floor(YY))
-      } else QY = YY;
-      const HY = QY < 0n ? -QY : QY,
-        vY = QY < 0n ? "-" : "",
-        qY = HY.toString();
-      if (qY.length <= bY) return `${vY}${qY}`;
-      const BY = 3 * Math.floor((qY.length - 1) / 3);
-      if (BY < 3) return `${vY}${qY}`;
-      if (BY > 3 * lY.length) {
-        const YY = qY[0],
-          QY = qY.slice(1, 3).replace(/0+$/, "");
-        return `${vY}${QY?`${YY}.${QY}`:YY}e${qY.length-1}`
+        yO = BigInt(Math.floor(OO))
+      } else yO = OO;
+      const LO = yO < 0n ? -yO : yO,
+        zO = yO < 0n ? "-" : "",
+        nO = LO.toString();
+      if (nO.length <= EO) return `${zO}${nO}`;
+      const dO = 3 * Math.floor((nO.length - 1) / 3);
+      if (dO < 3) return `${zO}${nO}`;
+      if (dO > 3 * kO.length) {
+        const OO = nO[0],
+          yO = nO.slice(1, 3).replace(/0+$/, "");
+        return `${zO}${yO?`${OO}.${yO}`:OO}e${nO.length-1}`
       }
       const {
-        threshold: VY,
-        suffix: yY
-      } = lY[lY.length - BY / 3], pY = HY / VY, ZY = Number(1000n * (HY % VY) / VY), fY = Number(pY) + ZY / 1e3;
-      let CY;
-      return CY = fY >= 100 ? Math.floor(fY).toString() : fY >= 10 ? fY.toFixed(1).replace(/\.0$/, "") : fY.toFixed(2).replace(/\.?0+$/, ""), `${vY}${CY}${yY}`
+        threshold: BO,
+        suffix: HO
+      } = kO[kO.length - dO / 3], QO = LO / BO, hO = Number(1000n * (LO % BO) / BO), VO = Number(QO) + hO / 1e3;
+      let tO;
+      return tO = VO >= 100 ? Math.floor(VO).toString() : VO >= 10 ? VO.toFixed(1).replace(/\.0$/, "") : VO.toFixed(2).replace(/\.?0+$/, ""), `${zO}${tO}${HO}`
     }
-    const vY = lY.map((YY => {
+    const zO = kO.map((OO => {
       let {
-        threshold: QY,
-        suffix: bY
-      } = YY;
+        threshold: yO,
+        suffix: EO
+      } = OO;
       return {
-        threshold: Number(QY),
-        suffix: bY
+        threshold: Number(yO),
+        suffix: EO
       }
-    })).filter((YY => {
+    })).filter((OO => {
       let {
-        threshold: QY
-      } = YY;
-      return Number.isFinite(QY)
+        threshold: yO
+      } = OO;
+      return Number.isFinite(yO)
     }));
 
-    function qY(YY) {
-      const QY = Math.abs(YY),
-        bY = YY < 0 ? "-" : "";
+    function nO(OO) {
+      const yO = Math.abs(OO),
+        EO = OO < 0 ? "-" : "";
       for (const {
-          threshold: lY,
-          suffix: HY
+          threshold: kO,
+          suffix: LO
         }
-        of vY)
-        if (QY >= lY) {
-          const YY = QY / lY;
-          if (YY >= 1e3) return `${bY}${QY.toExponential(2).replace("e+","e")}`;
-          let vY;
-          return vY = YY >= 100 ? Math.floor(YY).toString() : YY >= 10 ? YY.toFixed(1).replace(/\.0$/, "") : YY.toFixed(2).replace(/\.?0+$/, ""), `${bY}${vY}${HY}`
-        } return `${bY}${QY}`
+        of zO)
+        if (yO >= kO) {
+          const OO = yO / kO;
+          if (OO >= 1e3) return `${EO}${yO.toExponential(2).replace("e+","e")}`;
+          let zO;
+          return zO = OO >= 100 ? Math.floor(OO).toString() : OO >= 10 ? OO.toFixed(1).replace(/\.0$/, "") : OO.toFixed(2).replace(/\.?0+$/, ""), `${EO}${zO}${LO}`
+        } return `${EO}${yO}`
     }
   },
-  38006: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  37686: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => LO
     });
-    var lY = bY(912);
+    var kO = EO(809);
 
-    function HY(YY) {
-      return [Math.max(lY.f.maxChunkHorizAddDistance, YY[0]), Math.max(lY.f.maxChunkVertAddDistance, YY[1])]
+    function LO(OO) {
+      return [Math.max(kO.i.maxChunkHorizAddDistance, OO[0]), Math.max(kO.i.maxChunkVertAddDistance, OO[1])]
     }
   },
-  38588: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => lY
+  38300: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO
     });
-    const lY = 10
+    const kO = 10
   },
-  38032: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY,
-      h: () => HY,
-      j: () => BY,
-      k: () => vY,
-      n: () => qY
+  37710: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => kO,
+      f: () => LO,
+      h: () => dO,
+      i: () => zO,
+      j: () => nO
     });
-    const lY = 4194304,
-      HY = 16777216,
-      vY = 25,
-      qY = 4096,
-      BY = 8192
+    const kO = 4194304,
+      LO = 16777216,
+      zO = 25,
+      nO = 4096,
+      dO = 8192
   },
-  38028: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY,
-      f: () => VY,
-      g: () => HY,
-      i: () => BY,
-      l: () => qY,
-      o: () => pY,
-      q: () => yY,
-      t: () => ZY
+  37704: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO,
+      f: () => BO,
+      j: () => LO,
+      m: () => dO,
+      q: () => nO,
+      t: () => QO,
+      v: () => HO,
+      z: () => hO
     });
-    var lY = bY(38032);
-    const HY = "/v1/part",
-      vY = "/v1/finish",
-      qY = "/v1/release",
-      BY = "/v1/relay",
-      VY = lY.d,
-      yY = 6e4,
-      pY = 15e3;
+    var kO = EO(37710);
+    const LO = "/v1/part",
+      zO = "/v1/finish",
+      nO = "/v1/release",
+      dO = "/v1/relay",
+      BO = kO.c,
+      HO = 6e4,
+      QO = 15e3;
 
-    function ZY(YY) {
-      return Math.ceil(YY / 16384 * 1e3)
+    function hO(OO) {
+      return Math.ceil(OO / 16384 * 1e3)
     }
   },
-  38356: () => {},
-  38320: () => {},
-  38557: () => {},
-  38079: () => {},
-  38134: () => {},
-  38138: () => {},
-  38478: () => {},
-  38239: () => {}
+  38064: () => {},
+  38035: () => {},
+  38268: () => {},
+  37759: () => {},
+  37816: () => {},
+  37820: () => {},
+  38184: () => {},
+  37939: () => {}
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

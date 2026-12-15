@@ -1,650 +1,650 @@
 export const id = 257;
 export const ids = [255, 257];
 export const modules = {
-  41365: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      openTeamRace: () => pQ,
-      showTeamRaceResult: () => ZQ
+  41057: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      openTeamRace: () => Qy,
+      showTeamRaceResult: () => hy
     });
-    bY(4526), bY(38644), bY(38649);
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(1517),
-      BY = bY(1776),
-      VY = bY(37820),
-      yY = bY(4044),
-      pY = bY(1813),
-      ZY = bY(3059),
-      fY = bY(1900),
-      CY = bY(1914),
-      oY = bY(4120),
-      FY = bY(4734),
-      xY = bY(4846),
-      KY = bY(2004),
-      eY = bY(4801),
-      DY = bY(4904),
-      GY = bY(3928),
-      AY = bY(38596),
-      LY = bY(3067),
-      mY = bY(4476),
-      PY = bY(1921),
-      rY = bY(6843),
-      jY = bY(1418);
+    EO(4420), EO(38353), EO(38356);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(1358),
+      dO = EO(1631),
+      BO = EO(37505),
+      HO = EO(3966),
+      QO = EO(1674),
+      hO = EO(2992),
+      VO = EO(1768),
+      tO = EO(1772),
+      gO = EO(4038),
+      wO = EO(4626),
+      bO = EO(4740),
+      DO = EO(1877),
+      UO = EO(4684),
+      RO = EO(4794),
+      KO = EO(3871),
+      cO = EO(38304),
+      FO = EO(2998),
+      fO = EO(4358),
+      GO = EO(1777),
+      ZO = EO(6652),
+      vO = EO(1265);
 
-    function cY(YY, QY) {
-      return YY(`teamRace:team_${QY}`)
+    function JO(OO, yO) {
+      return OO(`teamRace:team_${yO}`)
     }
 
-    function hY(YY) {
-      return `TeamRaceTeam-${YY}`
+    function pO(OO) {
+      return `TeamRaceTeam-${OO}`
     }
 
-    function wY(YY) {
+    function mO(OO) {
       let {
-        team: QY
-      } = YY;
+        team: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)();
-      return (0, jY.jsxs)("span", {
-        className: HY()("TeamRaceTeamName", hY(QY)),
-        children: [(0, jY.jsx)(rY.b, {
-          team: QY
-        }), " ", cY(bY, QY)]
+        t: EO
+      } = (0, nO.B)();
+      return (0, vO.jsxs)("span", {
+        className: LO()("TeamRaceTeamName", pO(yO)),
+        children: [(0, vO.jsx)(ZO.e, {
+          team: yO
+        }), " ", JO(EO, yO)]
       })
     }
 
-    function dY(YY) {
-      const [QY, bY] = YY.teams, lY = QY.superGems + bY.superGems;
-      if (lY <= 0 || QY.superGems === bY.superGems) return [50, 50];
-      const HY = QY.superGems > bY.superGems,
-        [vY, qY] = HY ? [QY.superGems, bY.superGems] : [bY.superGems, QY.superGems],
-        BY = qY > 0 ? Math.min(Math.ceil(100 * vY / lY), 99) : 100;
-      return HY ? [BY, 100 - BY] : [100 - BY, BY]
+    function jO(OO) {
+      const [yO, EO] = OO.teams, kO = yO.superGems + EO.superGems;
+      if (kO <= 0 || yO.superGems === EO.superGems) return [50, 50];
+      const LO = yO.superGems > EO.superGems,
+        [zO, nO] = LO ? [yO.superGems, EO.superGems] : [EO.superGems, yO.superGems],
+        dO = nO > 0 ? Math.min(Math.ceil(100 * zO / kO), 99) : 100;
+      return LO ? [dO, 100 - dO] : [100 - dO, dO]
     }
 
-    function gY(YY) {
+    function sO(OO) {
       let {
-        race: QY
-      } = YY;
+        race: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)(), [lY, BY] = QY.teams, VY = dY(QY), yY = VY[0], [pY, ZY] = (0, vY.useState)(50);
-      return (0, vY.useEffect)((() => {
-        const YY = requestAnimationFrame((() => {
-          ZY(yY)
+        t: EO
+      } = (0, nO.B)(), [kO, dO] = yO.teams, BO = jO(yO), HO = BO[0], [QO, hO] = (0, zO.useState)(50);
+      return (0, zO.useEffect)((() => {
+        const OO = requestAnimationFrame((() => {
+          hO(HO)
         }));
         return () => {
-          cancelAnimationFrame(YY)
+          cancelAnimationFrame(OO)
         }
-      }), [yY]), (0, jY.jsxs)("div", {
+      }), [HO]), (0, vO.jsxs)("div", {
         className: "TeamRaceVersus",
-        children: [(0, jY.jsx)("div", {
+        children: [(0, vO.jsx)("div", {
           className: "TeamRaceVersusTeams",
-          children: QY.teams.map(((YY, lY) => {
+          children: yO.teams.map(((OO, kO) => {
             let {
-              team: qY
-            } = YY;
-            return (0, jY.jsxs)(vY.Fragment, {
-              children: [1 === lY && (0, jY.jsx)("div", {
+              team: nO
+            } = OO;
+            return (0, vO.jsxs)(zO.Fragment, {
+              children: [1 === kO && (0, vO.jsx)("div", {
                 className: "TeamRaceVs",
-                children: bY("teamRace:vs")
-              }), (0, jY.jsxs)("div", {
-                className: HY()("TeamRaceCrest", hY(qY), {
-                  TeamRaceCrestOwn: qY === QY.own.team
+                children: EO("teamRace:vs")
+              }), (0, vO.jsxs)("div", {
+                className: LO()("TeamRaceCrest", pO(nO), {
+                  TeamRaceCrestOwn: nO === yO.own.team
                 }),
-                children: [(0, jY.jsx)("div", {
+                children: [(0, vO.jsx)("div", {
                   className: "TeamRaceCrestEmblem",
-                  children: (0, jY.jsx)(rY.b, {
-                    team: qY,
+                  children: (0, vO.jsx)(ZO.e, {
+                    team: nO,
                     large: !0
                   })
-                }), (0, jY.jsxs)("div", {
+                }), (0, vO.jsxs)("div", {
                   className: "TeamRaceCrestText",
-                  children: [(0, jY.jsx)("span", {
+                  children: [(0, vO.jsx)("span", {
                     className: "TeamRaceTeamName",
-                    children: cY(bY, qY)
-                  }), (0, jY.jsx)("span", {
+                    children: JO(EO, nO)
+                  }), (0, vO.jsx)("span", {
                     className: "TeamRaceShare",
-                    children: bY("teamRace:share", {
-                      share: VY[lY]
+                    children: EO("teamRace:share", {
+                      share: BO[kO]
                     })
                   })]
                 })]
               })]
-            }, qY)
+            }, nO)
           }))
-        }), (0, jY.jsxs)("div", {
-          className: HY()("TeamRaceTugBar", hY(BY.team)),
+        }), (0, vO.jsxs)("div", {
+          className: LO()("TeamRaceTugBar", pO(dO.team)),
           role: "img",
-          "aria-label": bY("teamRace:sharesA11y", {
-            first: cY(bY, lY.team),
-            firstShare: VY[0],
-            second: cY(bY, BY.team),
-            secondShare: VY[1]
+          "aria-label": EO("teamRace:sharesA11y", {
+            first: JO(EO, kO.team),
+            firstShare: BO[0],
+            second: JO(EO, dO.team),
+            secondShare: BO[1]
           }),
-          children: [(0, jY.jsx)("div", {
-            className: HY()("TeamRaceTugFill", hY(lY.team)),
+          children: [(0, vO.jsx)("div", {
+            className: LO()("TeamRaceTugFill", pO(kO.team)),
             style: {
-              transform: `scaleX(${pY/100})`
+              transform: `scaleX(${QO/100})`
             }
-          }), (0, jY.jsx)("div", {
+          }), (0, vO.jsx)("div", {
             className: "TeamRaceTugEdge",
             style: {
-              transform: `translateX(${pY}%)`
+              transform: `translateX(${QO}%)`
             }
           })]
         })]
       })
     }
 
-    function zY(YY) {
+    function oO(OO) {
       let {
-        race: QY
-      } = YY;
+        race: yO
+      } = OO;
       const {
-        t: bY,
-        selectedLanguage: lY
-      } = (0, qY.B)();
-      if (Date.now() >= QY.endsAtMs) {
-        const YY = (0, qY.e)(lY.code, "teamRace:raceOver", QY.fixAtMs, {
+        t: EO,
+        selectedLanguage: kO
+      } = (0, nO.B)();
+      if (Date.now() >= yO.endsAtMs) {
+        const OO = (0, nO.h)(kO.code, "teamRace:raceOver", yO.fixAtMs, {
           day: "numeric",
           month: "short"
         });
-        return (0, jY.jsx)("span", {
+        return (0, vO.jsx)("span", {
           className: "TeamRaceOver SmallTextBold",
-          children: bY("teamRace:raceOver", {
-            date: YY
+          children: EO("teamRace:raceOver", {
+            date: OO
           })
         })
       }
-      return (0, jY.jsxs)("span", {
+      return (0, vO.jsxs)("span", {
         className: "TeamRaceClock",
-        children: [(0, jY.jsx)(pY.e, {
+        children: [(0, vO.jsx)(QO.c, {
           name: "hourglass"
-        }), (0, jY.jsx)(mY.g, {
-          toTime: QY.endsAtMs,
+        }), (0, vO.jsx)(fO.i, {
+          toTime: yO.endsAtMs,
           short: !0
         })]
       })
     }
-    const iY = "nova";
+    const iO = "nova";
 
-    function uY(YY, QY) {
-      return "boots" === QY && null !== YY.restPack ? {
-        pack: YY.restPack,
+    function lO(OO, yO) {
+      return "boots" === yO && null !== OO.restPack ? {
+        pack: OO.restPack,
         cut: !1
       } : {
-        pack: YY.topPack,
-        cut: "boots" === QY
+        pack: OO.topPack,
+        cut: "boots" === yO
       }
     }
 
-    function OY(YY, QY) {
-      return null === uY(YY, QY).pack
+    function TO(OO, yO) {
+      return null === lO(OO, yO).pack
     }
 
-    function WY(YY, QY) {
-      var bY, lY;
+    function uO(OO, yO) {
+      var EO, kO;
       const {
-        pack: HY,
-        cut: vY
-      } = uY(YY, QY), qY = null !== (bY = null === HY ? null : null === (lY = (0, DY.l)(HY)) || void 0 === lY ? void 0 : lY.cosmetics) && void 0 !== bY ? bY : KY.e[iY].cosmetics;
-      return vY ? {
-        shoes: qY.shoes
-      } : qY
+        pack: LO,
+        cut: zO
+      } = lO(OO, yO), nO = null !== (EO = null === LO ? null : null === (kO = (0, RO.k)(LO)) || void 0 === kO ? void 0 : kO.cosmetics) && void 0 !== EO ? EO : DO.b[iO].cosmetics;
+      return zO ? {
+        shoes: nO.shoes
+      } : nO
     }
 
-    function tY(YY) {
-      var QY;
+    function qO(OO) {
+      var yO;
       let {
-        prizes: bY,
-        piece: lY,
-        className: vY,
-        onOpen: BY
-      } = YY;
+        prizes: EO,
+        piece: kO,
+        className: zO,
+        onOpen: dO
+      } = OO;
       const {
-        t: VY
-      } = (0, qY.B)(), {
-        pack: yY,
-        cut: ZY
-      } = uY(bY, lY), fY = null !== (QY = null === yY ? null : (0, eY.b)(yY)) && void 0 !== QY ? QY : (0, LY.j)(iY), CY = HY()("TeamRaceArt", vY, {
-        TeamRaceArtFeet: ZY
-      }), oY = (0, jY.jsx)("img", {
-        src: fY,
+        t: BO
+      } = (0, nO.B)(), {
+        pack: HO,
+        cut: hO
+      } = lO(EO, kO), VO = null !== (yO = null === HO ? null : (0, UO.c)(HO)) && void 0 !== yO ? yO : (0, FO.j)(iO), tO = LO()("TeamRaceArt", zO, {
+        TeamRaceArtFeet: hO
+      }), gO = (0, vO.jsx)("img", {
+        src: VO,
         alt: "",
         draggable: !1
       });
-      return void 0 === BY ? (0, jY.jsx)("div", {
-        className: CY,
-        children: oY
-      }) : (0, jY.jsxs)("button", {
+      return void 0 === dO ? (0, vO.jsx)("div", {
+        className: tO,
+        children: gO
+      }) : (0, vO.jsxs)("button", {
         type: "button",
-        className: HY()(CY, "TeamRaceArtButton"),
-        "aria-label": VY("teamRace:seePrize"),
-        onClick: BY,
-        children: [oY, (0, jY.jsx)(pY.e, {
+        className: LO()(tO, "TeamRaceArtButton"),
+        "aria-label": BO("teamRace:seePrize"),
+        onClick: dO,
+        children: [gO, (0, vO.jsx)(QO.c, {
           className: "TeamRaceArtZoom",
           name: "magnifying-glass-plus"
         })]
       })
     }
 
-    function EY(YY, QY) {
+    function xO(OO, yO) {
       const {
-        topPack: bY,
-        restPack: lY
-      } = YY;
-      return (0, vY.useMemo)((() => ({
-        cosmetics: WY({
-          topPack: bY,
-          restPack: lY
-        }, QY),
+        topPack: EO,
+        restPack: kO
+      } = OO;
+      return (0, zO.useMemo)((() => ({
+        cosmetics: uO({
+          topPack: EO,
+          restPack: kO
+        }, yO),
         emote: null
-      })), [bY, lY, QY])
+      })), [EO, kO, yO])
     }
 
-    function UY(YY) {
+    function NO(OO) {
       let {
-        prizes: QY,
-        piece: bY,
-        name: lY
-      } = YY;
-      const HY = EY(QY, bY);
-      return (0, jY.jsx)("div", {
+        prizes: yO,
+        piece: EO,
+        name: kO
+      } = OO;
+      const LO = xO(yO, EO);
+      return (0, vO.jsx)("div", {
         className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
         role: "img",
-        "aria-label": lY,
-        children: (0, jY.jsx)(AY.d, {
-          outfit: HY,
-          fallback: (0, jY.jsx)(tY, {
-            prizes: QY,
-            piece: bY,
+        "aria-label": kO,
+        children: (0, vO.jsx)(cO.c, {
+          outfit: LO,
+          fallback: (0, vO.jsx)(qO, {
+            prizes: yO,
+            piece: EO,
             className: "TeamRaceHeroWornFallback"
           })
         })
       })
     }
 
-    function NY(YY, QY) {
-      return "boots" === QY && (null !== YY.restPack || null === YY.topPack)
+    function IO(OO, yO) {
+      return "boots" === yO && (null !== OO.restPack || null === OO.topPack)
     }
 
-    function IY(YY) {
+    function YO(OO) {
       let {
-        prizes: QY,
-        piece: bY,
-        reveal: lY = !1,
-        onOpen: BY,
-        name: VY = "",
-        children: yY
-      } = YY;
+        prizes: yO,
+        piece: EO,
+        reveal: kO = !1,
+        onOpen: dO,
+        name: BO = "",
+        children: HO
+      } = OO;
       const {
-        t: pY
-      } = (0, qY.B)(), ZY = (0, vY.useRef)(null);
-      return (0, PY.d)(ZY), (0, jY.jsxs)("div", {
-        className: HY()("TeamRaceHero", {
-          TeamRaceHeroReveal: lY
+        t: QO
+      } = (0, nO.B)(), hO = (0, zO.useRef)(null);
+      return (0, GO.b)(hO), (0, vO.jsxs)("div", {
+        className: LO()("TeamRaceHero", {
+          TeamRaceHeroReveal: kO
         }),
-        children: [(0, jY.jsx)("div", {
-          ref: ZY,
+        children: [(0, vO.jsx)("div", {
+          ref: hO,
           className: "TeamRaceRays",
           "aria-hidden": !0
-        }), lY && (0, jY.jsx)(sY, {}), lY && NY(QY, bY) ? (0, jY.jsx)(UY, {
-          prizes: QY,
-          piece: bY,
-          name: VY
-        }) : (0, jY.jsx)(tY, {
-          prizes: QY,
-          piece: bY,
+        }), kO && (0, vO.jsx)(XO, {}), kO && IO(yO, EO) ? (0, vO.jsx)(NO, {
+          prizes: yO,
+          piece: EO,
+          name: BO
+        }) : (0, vO.jsx)(qO, {
+          prizes: yO,
+          piece: EO,
           className: "TeamRaceHeroArt",
-          onOpen: BY
-        }), OY(QY, bY) && (0, jY.jsx)("div", {
+          onOpen: dO
+        }), TO(yO, EO) && (0, vO.jsx)("div", {
           className: "TeamRaceArtComing SmallTextBold",
-          children: pY("teamRace:artComingSoon")
-        }), yY]
+          children: QO("teamRace:artComingSoon")
+        }), HO]
       })
     }
 
-    function sY() {
-      return (0, jY.jsx)("div", {
+    function XO() {
+      return (0, vO.jsx)("div", {
         className: "TeamRaceBurst",
         "aria-hidden": !0,
         children: Array.from({
           length: 8
-        }, ((YY, QY) => (0, jY.jsx)("span", {
+        }, ((OO, yO) => (0, vO.jsx)("span", {
           style: {
-            transform: `rotate(${45*QY}deg)`
+            transform: `rotate(${45*yO}deg)`
           }
-        }, QY)))
+        }, yO)))
       })
     }
 
-    function nY(YY) {
+    function aO(OO) {
       let {
-        team: QY
-      } = YY;
+        team: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)();
-      return (0, jY.jsxs)("span", {
-        className: HY()("TeamRaceBadge", hY(QY)),
-        children: [(0, jY.jsx)(pY.e, {
+        t: EO
+      } = (0, nO.B)();
+      return (0, vO.jsxs)("span", {
+        className: LO()("TeamRaceBadge", pO(yO)),
+        children: [(0, vO.jsx)(QO.c, {
           name: "award"
-        }), bY("teamRace:profileBadge")]
+        }), EO("teamRace:profileBadge")]
       })
     }
 
-    function MY(YY) {
-      return "rest" === YY ? "boots" : "skin"
+    function CO(OO) {
+      return "rest" === OO ? "boots" : "skin"
     }
 
-    function aY(YY, QY, bY) {
-      return "boots" === bY ? function(YY, QY) {
-        return null === QY ? YY("teamRace:skinBoots") : (0, GY.h)(QY)
-      }(YY, QY.restPack) : function(YY, QY) {
-        return null === QY ? YY("teamRace:fullSkin") : (0, GY.h)(QY)
-      }(YY, QY.topPack)
+    function PO(OO, yO, EO) {
+      return "boots" === EO ? function(OO, yO) {
+        return null === yO ? OO("teamRace:skinBoots") : (0, KO.f)(yO)
+      }(OO, yO.restPack) : function(OO, yO) {
+        return null === yO ? OO("teamRace:fullSkin") : (0, KO.f)(yO)
+      }(OO, yO.topPack)
     }
-    const XY = "\0";
+    const rO = "\0";
 
-    function TY(YY) {
+    function WO(OO) {
       let {
-        labelKey: QY,
-        gems: bY,
-        options: lY
-      } = YY;
+        labelKey: yO,
+        gems: EO,
+        options: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, qY.B)(), [vY, BY = ""] = HY(QY, {
-        ...lY,
-        gems: XY
-      }).split(XY).map((YY => YY.replace(/^ | $/g, "\xa0")));
-      return (0, jY.jsxs)(jY.Fragment, {
-        children: [vY, void 0 === bY ? (0, jY.jsx)(oY.g, {}) : (0, jY.jsx)(oY.c, {
-          amount: bY
-        }), BY]
+        t: LO
+      } = (0, nO.B)(), [zO, dO = ""] = LO(yO, {
+        ...kO,
+        gems: rO
+      }).split(rO).map((OO => OO.replace(/^ | $/g, "\xa0")));
+      return (0, vO.jsxs)(vO.Fragment, {
+        children: [zO, void 0 === EO ? (0, vO.jsx)(gO.d, {}) : (0, vO.jsx)(gO.b, {
+          amount: EO
+        }), dO]
       })
     }
 
-    function RY(YY, QY) {
-      return null !== QY && QY <= YY.topPlaces ? "top" : null !== QY && QY <= YY.prizePlaces ? "skin" : "rest"
+    function AO(OO, yO) {
+      return null !== yO && yO <= OO.topPlaces ? "top" : null !== yO && yO <= OO.prizePlaces ? "skin" : "rest"
     }
 
-    function SY(YY) {
+    function eO(OO) {
       let {
-        race: QY,
-        team: bY,
-        openPrize: lY
-      } = YY;
+        race: yO,
+        team: EO,
+        openPrize: kO
+      } = OO;
       const {
-        t: vY
-      } = (0, qY.B)(), BY = QY.prizes[bY], VY = cY(vY, bY), yY = null === QY.result && QY.own.team === bY && QY.own.superGems > 0 ? MY(RY(QY, QY.own.place)) : null, ZY = [{
+        t: zO
+      } = (0, nO.B)(), dO = yO.prizes[EO], BO = JO(zO, EO), HO = null === yO.result && yO.own.team === EO && yO.own.superGems > 0 ? CO(AO(yO, yO.own.place)) : null, hO = [{
         piece: "skin",
-        title: vY("teamRace:topPlayers", {
-          places: QY.prizePlaces,
-          team: VY
+        title: zO("teamRace:topPlayers", {
+          places: yO.prizePlaces,
+          team: BO
         })
       }, {
         piece: "boots",
-        title: vY("teamRace:everyoneElse")
+        title: zO("teamRace:everyoneElse")
       }];
-      return (0, jY.jsxs)("div", {
+      return (0, vO.jsxs)("div", {
         className: "TeamRacePrizeShow",
-        children: [(0, jY.jsx)(IY, {
-          prizes: BY,
+        children: [(0, vO.jsx)(YO, {
+          prizes: dO,
           piece: "skin",
           onOpen: () => {
-            lY("skin")
+            kO("skin")
           },
-          children: (0, jY.jsxs)("div", {
+          children: (0, vO.jsxs)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, jY.jsx)(rY.b, {
-              team: bY
-            }), " ", vY("teamRace:ifTeamWins", {
-              team: VY
+            children: [(0, vO.jsx)(ZO.e, {
+              team: EO
+            }), " ", zO("teamRace:ifTeamWins", {
+              team: BO
             })]
           })
-        }), (0, jY.jsx)("div", {
+        }), (0, vO.jsx)("div", {
           className: "TeamRaceTiers",
-          children: ZY.map((YY => {
+          children: hO.map((OO => {
             let {
-              piece: QY,
-              title: bY
-            } = YY;
-            const qY = aY(vY, BY, QY);
-            return (0, jY.jsxs)("button", {
+              piece: yO,
+              title: EO
+            } = OO;
+            const nO = PO(zO, dO, yO);
+            return (0, vO.jsxs)("button", {
               type: "button",
-              className: HY()("TeamRaceTier", `TeamRaceTier-${QY}`, {
-                TeamRaceTierOwn: yY === QY
+              className: LO()("TeamRaceTier", `TeamRaceTier-${yO}`, {
+                TeamRaceTierOwn: HO === yO
               }),
-              "aria-label": `${bY}: ${qY}. ${vY("teamRace:seePrize")}`,
+              "aria-label": `${EO}: ${nO}. ${zO("teamRace:seePrize")}`,
               onClick: () => {
-                lY(QY)
+                kO(yO)
               },
-              children: [(0, jY.jsx)(tY, {
-                prizes: BY,
-                piece: QY
-              }), (0, jY.jsxs)("div", {
+              children: [(0, vO.jsx)(qO, {
+                prizes: dO,
+                piece: yO
+              }), (0, vO.jsxs)("div", {
                 className: "TeamRaceTierText",
-                children: [(0, jY.jsx)("span", {
+                children: [(0, vO.jsx)("span", {
                   className: "TeamRaceTierRank SmallTextBold",
-                  children: bY
-                }), (0, jY.jsx)("span", {
+                  children: EO
+                }), (0, vO.jsx)("span", {
                   className: "TeamRaceTierPrize",
-                  children: qY
+                  children: nO
                 })]
-              }), (0, jY.jsx)(pY.e, {
+              }), (0, vO.jsx)(QO.c, {
                 className: "TeamRaceTierZoom",
                 name: "magnifying-glass-plus"
-              }), yY === QY && (0, jY.jsx)("span", {
+              }), HO === yO && (0, vO.jsx)("span", {
                 className: "TeamRaceTierYou SmallTextBold",
-                children: vY("teamRace:you")
+                children: zO("teamRace:you")
               })]
-            }, QY)
+            }, yO)
           }))
         })]
       })
     }
 
-    function JY(YY) {
+    function SO(OO) {
       let {
-        race: QY,
-        team: bY,
-        piece: lY,
-        back: vY
-      } = YY;
+        race: yO,
+        team: EO,
+        piece: kO,
+        back: zO
+      } = OO;
       const {
-        t: BY
-      } = (0, qY.B)(), VY = QY.prizes[bY], yY = cY(BY, bY), ZY = EY(VY, lY);
-      return (0, jY.jsxs)("div", {
+        t: dO
+      } = (0, nO.B)(), BO = yO.prizes[EO], HO = JO(dO, EO), hO = xO(BO, kO);
+      return (0, vO.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, jY.jsx)("div", {
+        children: [(0, vO.jsx)("div", {
           className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-          children: aY(BY, VY, lY)
-        }), (0, jY.jsxs)("div", {
+          children: PO(dO, BO, kO)
+        }), (0, vO.jsxs)("div", {
           className: "TeamRacePrizeDetailStage",
-          children: [(0, jY.jsx)(AY.d, {
-            outfit: ZY
-          }), OY(VY, lY) && (0, jY.jsx)("div", {
+          children: [(0, vO.jsx)(cO.c, {
+            outfit: hO
+          }), TO(BO, kO) && (0, vO.jsx)("div", {
             className: "TeamRaceArtComing SmallTextBold",
-            children: BY("teamRace:artComingSoon")
+            children: dO("teamRace:artComingSoon")
           })]
-        }), null === QY.result && (0, jY.jsxs)("div", {
+        }), null === yO.result && (0, vO.jsxs)("div", {
           className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === lY ? BY("teamRace:bootsGoTo", {
-            team: yY
-          }) : BY("teamRace:skinGoesTo", {
-            team: yY,
-            places: QY.prizePlaces
-          }), "skin" === lY && (0, jY.jsxs)("span", {
-            className: HY()("TeamRacePrizeDetailBadge", hY(bY)),
-            children: [(0, jY.jsx)(pY.e, {
+          children: ["boots" === kO ? dO("teamRace:bootsGoTo", {
+            team: HO
+          }) : dO("teamRace:skinGoesTo", {
+            team: HO,
+            places: yO.prizePlaces
+          }), "skin" === kO && (0, vO.jsxs)("span", {
+            className: LO()("TeamRacePrizeDetailBadge", pO(EO)),
+            children: [(0, vO.jsx)(QO.c, {
               className: "TeamRacePrizeDetailBadgeIcon",
               name: "award"
-            }), (0, jY.jsxs)("span", {
+            }), (0, vO.jsxs)("span", {
               className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, jY.jsx)("span", {
+              children: [(0, vO.jsx)("span", {
                 className: "TeamRacePrizeDetailBadgeName",
-                children: BY("teamRace:profileBadge")
-              }), BY("teamRace:badgeGoesTo", {
-                team: yY,
-                places: QY.topPlaces
+                children: dO("teamRace:profileBadge")
+              }), dO("teamRace:badgeGoesTo", {
+                team: HO,
+                places: yO.topPlaces
               })]
             })]
           })]
-        }), (0, jY.jsx)(fY.Y, {
+        }), (0, vO.jsx)(VO.X, {
           className: "TeamRaceAction",
-          onClick: vY,
-          children: BY("teamRace:back")
+          onClick: zO,
+          children: dO("teamRace:back")
         })]
       })
     }
 
-    function kY(YY, QY) {
-      const [bY, lY] = (0, vY.useState)(null);
-      return [null === bY ? null : (0, jY.jsx)(JY, {
-        race: YY,
-        team: bY.team,
-        piece: bY.piece,
+    function MO(OO, yO) {
+      const [EO, kO] = (0, zO.useState)(null);
+      return [null === EO ? null : (0, vO.jsx)(SO, {
+        race: OO,
+        team: EO.team,
+        piece: EO.piece,
         back: () => {
-          lY(null)
+          kO(null)
         }
-      }), function(YY) {
-        lY({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QY,
-          piece: YY
+      }), function(OO) {
+        kO({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yO,
+          piece: OO
         })
       }]
     }
 
-    function YQ(YY) {
+    function Oy(OO) {
       let {
-        race: QY
-      } = YY;
+        race: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)(), {
-        team: lY,
-        place: HY,
-        prizeCutoff: vY,
-        superGems: BY
-      } = QY.own, VY = cY(bY, lY);
-      if (null !== QY.result) return null;
-      if (BY > 0 && "rest" !== RY(QY, HY) || null === vY) return null;
-      const yY = Math.max(vY - BY + 1, 1);
-      return (0, jY.jsx)("span", {
+        t: EO
+      } = (0, nO.B)(), {
+        team: kO,
+        place: LO,
+        prizeCutoff: zO,
+        superGems: dO
+      } = yO.own, BO = JO(EO, kO);
+      if (null !== yO.result) return null;
+      if (dO > 0 && "rest" !== AO(yO, LO) || null === zO) return null;
+      const HO = Math.max(zO - dO + 1, 1);
+      return (0, vO.jsx)("span", {
         className: "TeamRaceStanding",
-        children: (0, jY.jsx)(TY, {
+        children: (0, vO.jsx)(WO, {
           labelKey: "teamRace:gemsToTopPlayers",
-          gems: yY,
+          gems: HO,
           options: {
-            team: VY,
-            places: QY.prizePlaces
+            team: BO,
+            places: yO.prizePlaces
           }
         })
       })
     }
-    const QQ = -1,
-      bQ = ["gold", "silver", "bronze"];
+    const yy = -1,
+      Ey = ["gold", "silver", "bronze"];
 
-    function lQ(YY) {
+    function ky(OO) {
       let {
-        race: QY,
-        team: bY,
-        row: lY,
-        rowKey: vY,
-        open: BY,
-        toggle: VY,
-        openPrize: yY,
-        rowRef: ZY
-      } = YY;
+        race: yO,
+        team: EO,
+        row: kO,
+        rowKey: zO,
+        open: dO,
+        toggle: BO,
+        openPrize: HO,
+        rowRef: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, qY.B)(), {
-        place: CY,
-        superGems: xY,
-        isOwn: KY,
-        player: eY
-      } = lY, DY = RY(QY, CY), GY = null !== CY && CY <= bQ.length ? bQ[CY - 1] : null, AY = null === QY.result, LY = MY(DY), mY = QY.prizes[bY], PY = cY(fY, bY), rY = HY()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: KY,
-        SeasonGiftingOwnRow: null === eY
-      }), hY = (0, jY.jsxs)(jY.Fragment, {
-        children: [(0, jY.jsx)("span", {
-          className: HY()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== GY
-          }, null !== GY && `TeamRaceMedal-${GY}`),
-          children: null === CY ? "-" : CY.toLocaleString()
-        }), null === eY ? (0, jY.jsx)("span", {
+        t: VO
+      } = (0, nO.B)(), {
+        place: tO,
+        superGems: bO,
+        isOwn: DO,
+        player: UO
+      } = kO, RO = AO(yO, tO), KO = null !== tO && tO <= Ey.length ? Ey[tO - 1] : null, cO = null === yO.result, FO = CO(RO), fO = yO.prizes[EO], GO = JO(VO, EO), ZO = LO()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: DO,
+        SeasonGiftingOwnRow: null === UO
+      }), pO = (0, vO.jsxs)(vO.Fragment, {
+        children: [(0, vO.jsx)("span", {
+          className: LO()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== KO
+          }, null !== KO && `TeamRaceMedal-${KO}`),
+          children: null === tO ? "-" : tO.toLocaleString()
+        }), null === UO ? (0, vO.jsx)("span", {
           className: "SeasonGiftingPlayer",
-          children: fY("teamRace:you")
-        }) : (0, jY.jsx)("div", {
+          children: VO("teamRace:you")
+        }) : (0, vO.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, jY.jsx)(FY.f, {
+          children: (0, vO.jsx)(wO.d, {
             playerSocialPreview: {
-              ...eY,
+              ...UO,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1,
-            opensProfileCard: !AY
+            opensProfileCard: !cO
           })
-        }), (0, jY.jsx)(oY.c, {
+        }), (0, vO.jsx)(gO.b, {
           className: "SeasonGiftingRowGems SmallTextBold",
-          amount: xY
+          amount: bO
         })]
       });
-      return (0, jY.jsxs)("li", {
-        ref: ZY,
-        className: HY()("TeamRaceRow", {
-          TeamRaceRowOpen: BY,
-          TeamRaceRowBadgePlace: "top" === DY,
-          TeamRaceRowLastBadgePlace: CY === QY.topPlaces
+      return (0, vO.jsxs)("li", {
+        ref: hO,
+        className: LO()("TeamRaceRow", {
+          TeamRaceRowOpen: dO,
+          TeamRaceRowBadgePlace: "top" === RO,
+          TeamRaceRowLastBadgePlace: tO === yO.topPlaces
         }),
-        children: [AY ? (0, jY.jsx)("button", {
+        children: [cO ? (0, vO.jsx)("button", {
           type: "button",
-          className: HY()(rY, "TeamRaceRowButton"),
-          "aria-expanded": BY,
+          className: LO()(ZO, "TeamRaceRowButton"),
+          "aria-expanded": dO,
           onClick: () => {
-            VY(vY)
+            BO(zO)
           },
-          children: hY
-        }) : (0, jY.jsx)("div", {
-          className: rY,
-          children: hY
-        }), AY && BY && (0, jY.jsxs)("div", {
+          children: pO
+        }) : (0, vO.jsx)("div", {
+          className: ZO,
+          children: pO
+        }), cO && dO && (0, vO.jsxs)("div", {
           className: "TeamRaceRowPrize",
-          children: [(0, jY.jsx)(tY, {
-            prizes: mY,
-            piece: LY,
+          children: [(0, vO.jsx)(qO, {
+            prizes: fO,
+            piece: FO,
             onOpen: () => {
-              yY(LY, bY)
+              HO(FO, EO)
             }
-          }), (0, jY.jsxs)("div", {
+          }), (0, vO.jsxs)("div", {
             className: "TeamRaceRowPrizeText",
-            children: [(0, jY.jsx)("span", {
+            children: [(0, vO.jsx)("span", {
               className: "TeamRaceRowPrizeName SmallTextBold",
-              children: aY(fY, mY, LY)
-            }), "top" === DY && (0, jY.jsxs)("span", {
+              children: PO(VO, fO, FO)
+            }), "top" === RO && (0, vO.jsxs)("span", {
               className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, jY.jsx)(pY.e, {
+              children: [(0, vO.jsx)(QO.c, {
                 name: "award"
-              }), " ", fY("teamRace:profileBadge")]
-            }), (0, jY.jsx)("span", {
+              }), " ", VO("teamRace:profileBadge")]
+            }), (0, vO.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: "rest" === DY ? fY("teamRace:bootsGoTo", {
-                team: PY
-              }) : fY("teamRace:skinGoesTo", {
-                team: PY,
-                places: "top" === DY ? QY.topPlaces : QY.prizePlaces
+              children: "rest" === RO ? VO("teamRace:bootsGoTo", {
+                team: GO
+              }) : VO("teamRace:skinGoesTo", {
+                team: GO,
+                places: "top" === RO ? yO.topPlaces : yO.prizePlaces
               })
-            }), "top" === DY && (0, jY.jsx)("span", {
+            }), "top" === RO && (0, vO.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: fY("teamRace:badgeEitherWay", {
-                team: PY,
-                places: QY.topPlaces
+              children: VO("teamRace:badgeEitherWay", {
+                team: GO,
+                places: yO.topPlaces
               })
             })]
           })]
@@ -652,695 +652,695 @@ export const modules = {
       })
     }
 
-    function HQ(YY) {
+    function Ly(OO) {
       let {
-        race: QY,
-        teamState: bY,
-        share: lY,
-        lists: BY,
-        shown: VY,
-        openPrize: yY,
-        openKey: pY,
-        setOpenKey: ZY,
-        scrollMemory: fY
-      } = YY;
+        race: yO,
+        teamState: EO,
+        share: kO,
+        lists: dO,
+        shown: BO,
+        openPrize: HO,
+        openKey: QO,
+        setOpenKey: hO,
+        scrollMemory: VO
+      } = OO;
       const {
-        t: oY
-      } = (0, qY.B)(), {
-        team: FY,
-        top: xY
-      } = bY, KY = YY => {
-        ZY(FY, pY === YY ? null : YY)
-      }, eY = "loaded" === BY, DY = eY && xY.some((YY => YY.isOwn)), GY = eY && QY.own.team === FY && !DY && QY.own.superGems > 0, AY = (0, vY.useRef)(null), LY = (0, vY.useRef)(null), mY = (0, vY.useRef)(!1);
-      return (0, vY.useEffect)((() => {
-        const YY = AY.current,
-          QY = LY.current;
-        if (mY.current || null === YY || 0 === YY.clientHeight) return;
-        const bY = fY[FY];
-        null !== bY ? (YY.scrollTop = bY, mY.current = !0) : null !== QY && (YY.scrollTop = QY.offsetTop - YY.offsetTop - YY.clientHeight / 2, mY.current = !0)
-      }), [DY, VY, eY, fY, FY]), (0, jY.jsxs)("section", {
-        className: HY()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", hY(FY)),
-        children: [(0, jY.jsxs)("h2", {
+        t: gO
+      } = (0, nO.B)(), {
+        team: wO,
+        top: bO
+      } = EO, DO = OO => {
+        hO(wO, QO === OO ? null : OO)
+      }, UO = "loaded" === dO, RO = UO && bO.some((OO => OO.isOwn)), KO = UO && yO.own.team === wO && !RO && yO.own.superGems > 0, cO = (0, zO.useRef)(null), FO = (0, zO.useRef)(null), fO = (0, zO.useRef)(!1);
+      return (0, zO.useEffect)((() => {
+        const OO = cO.current,
+          yO = FO.current;
+        if (fO.current || null === OO || 0 === OO.clientHeight) return;
+        const EO = VO[wO];
+        null !== EO ? (OO.scrollTop = EO, fO.current = !0) : null !== yO && (OO.scrollTop = yO.offsetTop - OO.offsetTop - OO.clientHeight / 2, fO.current = !0)
+      }), [RO, BO, UO, VO, wO]), (0, vO.jsxs)("section", {
+        className: LO()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", pO(wO)),
+        children: [(0, vO.jsxs)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: [(0, jY.jsx)(wY, {
-            team: FY
-          }), (0, jY.jsx)("span", {
+          children: [(0, vO.jsx)(mO, {
+            team: wO
+          }), (0, vO.jsx)("span", {
             className: "TeamRaceListShare",
-            children: oY("teamRace:share", {
-              share: lY
+            children: gO("teamRace:share", {
+              share: kO
             })
           })]
-        }), !eY && (0, jY.jsx)("div", {
+        }), !UO && (0, vO.jsx)("div", {
           className: "SeasonGiftingStatus",
-          children: "error" === BY ? oY("teamRace:leaderboardError") : (0, jY.jsx)(CY.d, {})
-        }), eY && 0 === xY.length && !GY && (0, jY.jsx)("p", {
+          children: "error" === dO ? gO("teamRace:leaderboardError") : (0, vO.jsx)(tO.d, {})
+        }), UO && 0 === bO.length && !KO && (0, vO.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: oY("teamRace:noScoreYet")
-        }), eY && xY.length > 0 && (0, jY.jsx)("ol", {
-          ref: AY,
+          children: gO("teamRace:noScoreYet")
+        }), UO && bO.length > 0 && (0, vO.jsx)("ol", {
+          ref: cO,
           className: "SeasonGiftingRows",
-          onScroll: YY => {
-            fY[FY] = YY.currentTarget.scrollTop
+          onScroll: OO => {
+            VO[wO] = OO.currentTarget.scrollTop
           },
-          children: xY.map((YY => (0, jY.jsx)(lQ, {
-            race: QY,
-            team: FY,
+          children: bO.map((OO => (0, vO.jsx)(ky, {
+            race: yO,
+            team: wO,
             row: {
-              place: YY.place,
-              superGems: YY.superGems,
-              isOwn: YY.isOwn,
-              player: YY.player
+              place: OO.place,
+              superGems: OO.superGems,
+              isOwn: OO.isOwn,
+              player: OO.player
             },
-            rowKey: YY.place,
-            open: pY === YY.place,
-            toggle: KY,
-            openPrize: yY,
-            rowRef: YY.isOwn ? LY : void 0
-          }, YY.place)))
-        }), GY && (0, jY.jsxs)("div", {
+            rowKey: OO.place,
+            open: QO === OO.place,
+            toggle: DO,
+            openPrize: HO,
+            rowRef: OO.isOwn ? FO : void 0
+          }, OO.place)))
+        }), KO && (0, vO.jsxs)("div", {
           className: "TeamRaceOwnStanding",
-          children: [(0, jY.jsx)("ol", {
+          children: [(0, vO.jsx)("ol", {
             className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, jY.jsx)(lQ, {
-              race: QY,
-              team: FY,
+            children: (0, vO.jsx)(ky, {
+              race: yO,
+              team: wO,
               row: {
-                place: QY.own.place,
-                superGems: QY.own.superGems,
+                place: yO.own.place,
+                superGems: yO.own.superGems,
                 isOwn: !0,
                 player: null
               },
-              rowKey: QQ,
-              open: pY === QQ,
-              toggle: KY,
-              openPrize: yY
+              rowKey: yy,
+              open: QO === yy,
+              toggle: DO,
+              openPrize: HO
             })
-          }), (0, jY.jsx)(YQ, {
-            race: QY
+          }), (0, vO.jsx)(Oy, {
+            race: yO
           })]
         })]
       })
     }
 
-    function vQ(YY) {
+    function zy(OO) {
       let {
-        race: QY,
-        lists: bY
-      } = YY;
+        race: yO,
+        lists: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)(), [BY, VY] = (0, vY.useState)(QY.own.team), [yY, pY] = kY(QY, QY.own.team), [ZY, fY] = (0, vY.useState)({
+        t: kO
+      } = (0, nO.B)(), [dO, BO] = (0, zO.useState)(yO.own.team), [HO, QO] = MO(yO, yO.own.team), [hO, VO] = (0, zO.useState)({
         sun: null,
         moon: null
-      }), CY = (YY, QY) => {
-        fY((bY => ({
-          ...bY,
-          [YY]: QY
+      }), tO = (OO, yO) => {
+        VO((EO => ({
+          ...EO,
+          [OO]: yO
         })))
-      }, oY = (0, vY.useRef)({
+      }, gO = (0, zO.useRef)({
         sun: null,
         moon: null
-      }), FY = dY(QY);
-      return null !== yY ? yY : (0, jY.jsxs)("div", {
+      }), wO = jO(yO);
+      return null !== HO ? HO : (0, vO.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, jY.jsxs)("div", {
+        children: [(0, vO.jsxs)("div", {
           className: "TeamRaceHead",
-          children: [(0, jY.jsx)("div", {
+          children: [(0, vO.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: lY("teamRace:leaderboard")
-          }), null === QY.result && (0, jY.jsx)(zY, {
-            race: QY
+            children: kO("teamRace:leaderboard")
+          }), null === yO.result && (0, vO.jsx)(oO, {
+            race: yO
           })]
-        }), (0, jY.jsx)(xY.e, {
+        }), (0, vO.jsx)(bO.c, {
           className: "TeamRaceTabs",
-          ariaLabel: lY("teamRace:teamTabs"),
-          value: BY,
-          onChange: VY,
-          options: QY.teams.map(((YY, QY) => {
+          ariaLabel: kO("teamRace:teamTabs"),
+          value: dO,
+          onChange: BO,
+          options: yO.teams.map(((OO, yO) => {
             let {
-              team: bY
-            } = YY;
+              team: EO
+            } = OO;
             return {
-              value: bY,
-              label: (0, jY.jsxs)(jY.Fragment, {
-                children: [(0, jY.jsx)(wY, {
-                  team: bY
-                }), " ", lY("teamRace:share", {
-                  share: FY[QY]
+              value: EO,
+              label: (0, vO.jsxs)(vO.Fragment, {
+                children: [(0, vO.jsx)(mO, {
+                  team: EO
+                }), " ", kO("teamRace:share", {
+                  share: wO[yO]
                 })]
               })
             }
           }))
-        }), (0, jY.jsx)("div", {
+        }), (0, vO.jsx)("div", {
           className: "SeasonGifting TeamRaceLists",
-          children: QY.teams.map(((YY, lY) => (0, jY.jsx)("div", {
-            className: HY()("TeamRaceListSlot", {
-              TeamRaceListShown: YY.team === BY
+          children: yO.teams.map(((OO, kO) => (0, vO.jsx)("div", {
+            className: LO()("TeamRaceListSlot", {
+              TeamRaceListShown: OO.team === dO
             }),
-            children: (0, jY.jsx)(HQ, {
-              race: QY,
-              teamState: YY,
-              share: FY[lY],
-              lists: bY,
-              shown: YY.team === BY,
-              openPrize: pY,
-              openKey: ZY[YY.team],
-              setOpenKey: CY,
-              scrollMemory: oY.current
+            children: (0, vO.jsx)(Ly, {
+              race: yO,
+              teamState: OO,
+              share: wO[kO],
+              lists: EO,
+              shown: OO.team === dO,
+              openPrize: QO,
+              openKey: hO[OO.team],
+              setOpenKey: tO,
+              scrollMemory: gO.current
             })
-          }, YY.team)))
+          }, OO.team)))
         })]
       })
     }
-    var qQ = bY(6848),
-      BQ = bY(6853);
+    var ny = EO(6657),
+      dy = EO(6659);
 
-    function VQ(YY) {
-      (0, vY.useEffect)((() => {
-        YY && VY.soundManager.play("exp_levelup", .6)
-      }), [YY])
+    function By(OO) {
+      (0, zO.useEffect)((() => {
+        OO && BO.soundManager.play("exp_levelup", .6)
+      }), [OO])
     }
 
-    function yQ(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      BY.NotificationProvider.showCustomPopup({
-        body: YY,
-        middleScreenPopupClassName: HY()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: QY
+    function Hy(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      dO.NotificationProvider.showCustomPopup({
+        body: OO,
+        middleScreenPopupClassName: LO()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: yO
         }),
         unlockPointerKey: "teamRace"
       })
     }
 
-    function pQ(YY, QY) {
-      null !== YY.result ? ((0, qQ.g)("result", YY.raceId, QY), ZQ(YY, YY.result, !0)) : (0, qQ.c)("intro", YY.raceId, QY) ? fQ(YY) : ((0, qQ.g)("intro", YY.raceId, QY), yQ((QY => (0, jY.jsx)(oQ, {
-        race: YY,
-        close: QY
+    function Qy(OO, yO) {
+      null !== OO.result ? ((0, ny.g)("result", OO.raceId, yO), hy(OO, OO.result, !0)) : (0, ny.e)("intro", OO.raceId, yO) ? Vy(OO) : ((0, ny.g)("intro", OO.raceId, yO), Hy((yO => (0, vO.jsx)(gy, {
+        race: OO,
+        close: yO
       }))))
     }
 
-    function ZQ(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      yQ((lY => (0, jY.jsx)(DQ, {
-        race: YY,
-        result: QY,
-        close: lY,
-        sting: bY
+    function hy(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      Hy((kO => (0, vO.jsx)(Ry, {
+        race: OO,
+        result: yO,
+        close: kO,
+        sting: EO
       })))
     }
 
-    function fQ(YY) {
-      yQ((QY => (0, jY.jsx)(KQ, {
-        opened: YY,
-        close: QY
+    function Vy(OO) {
+      Hy((yO => (0, vO.jsx)(Dy, {
+        opened: OO,
+        close: yO
       })))
     }
 
-    function CQ(YY) {
+    function ty(OO) {
       let {
-        opened: QY
-      } = YY;
-      const bY = (0, BQ.e)(!0, !0),
-        lY = "loaded" === bY.status && bY.race.raceId === QY.raceId;
-      return (0, jY.jsx)(vQ, {
-        race: lY ? bY.race : QY,
-        lists: lY ? "loaded" : "loading" === bY.status ? "loading" : "error"
+        opened: yO
+      } = OO;
+      const EO = (0, dy.e)(!0, !0),
+        kO = "loaded" === EO.status && EO.race.raceId === yO.raceId;
+      return (0, vO.jsx)(zy, {
+        race: kO ? EO.race : yO,
+        lists: kO ? "loaded" : "loading" === EO.status ? "loading" : "error"
       })
     }
 
-    function oQ(YY) {
+    function gy(OO) {
       let {
-        race: QY,
-        close: bY
-      } = YY;
+        race: yO,
+        close: EO
+      } = OO;
       const {
-        t: lY,
-        selectedLanguage: vY
-      } = (0, qY.B)(), BY = QY.own.team, VY = cY(lY, BY), [yY, pY] = kY(QY, BY);
-      if (VQ(!0), null !== yY) return yY;
-      const ZY = YY => (0, qY.e)(vY.code, "teamRace:dates", YY, {
+        t: kO,
+        selectedLanguage: zO
+      } = (0, nO.B)(), dO = yO.own.team, BO = JO(kO, dO), [HO, QO] = MO(yO, dO);
+      if (By(!0), null !== HO) return HO;
+      const hO = OO => (0, nO.h)(zO.code, "teamRace:dates", OO, {
         day: "numeric",
         month: "short"
       });
-      return (0, jY.jsxs)("div", {
+      return (0, vO.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, jY.jsx)("div", {
+        children: [(0, vO.jsx)("div", {
           className: "TeamRaceKicker SmallTextBold",
-          children: lY("teamRace:dates", {
-            from: ZY(QY.startsAtMs),
-            to: ZY(QY.endsAtMs)
+          children: kO("teamRace:dates", {
+            from: hO(yO.startsAtMs),
+            to: hO(yO.endsAtMs)
           })
-        }), (0, jY.jsxs)("div", {
-          className: HY()("TeamRaceReveal", hY(BY)),
-          children: [(0, jY.jsxs)("div", {
+        }), (0, vO.jsxs)("div", {
+          className: LO()("TeamRaceReveal", pO(dO)),
+          children: [(0, vO.jsxs)("div", {
             className: "TeamRaceRevealEmblem",
-            children: [(0, jY.jsx)(sY, {}), (0, jY.jsx)(rY.b, {
-              team: BY,
+            children: [(0, vO.jsx)(XO, {}), (0, vO.jsx)(ZO.e, {
+              team: dO,
               large: !0
             })]
-          }), (0, jY.jsx)("div", {
+          }), (0, vO.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam",
-            children: lY("teamRace:yourTeam", {
-              team: VY
+            children: kO("teamRace:yourTeam", {
+              team: BO
             })
           })]
-        }), (0, jY.jsx)(gY, {
-          race: QY
-        }), (0, jY.jsx)("div", {
+        }), (0, vO.jsx)(sO, {
+          race: yO
+        }), (0, vO.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, jY.jsx)(TY, {
+          children: (0, vO.jsx)(WO, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, jY.jsx)("div", {
+        }), (0, vO.jsx)("div", {
           className: "TeamRaceLine",
-          children: lY("teamRace:howItScores", {
-            team: VY
+          children: kO("teamRace:howItScores", {
+            team: BO
           })
-        }), (0, jY.jsx)(SY, {
-          race: QY,
-          team: BY,
-          openPrize: pY
-        }), (0, jY.jsx)(fY.n, {
+        }), (0, vO.jsx)(eO, {
+          race: yO,
+          team: dO,
+          openPrize: QO
+        }), (0, vO.jsx)(VO.j, {
           className: "TeamRaceAction",
           onClick: () => {
-            bY(), fQ(QY)
+            EO(), Vy(yO)
           },
-          children: lY("teamRace:letsGo")
+          children: kO("teamRace:letsGo")
         })]
       })
     }
 
-    function FQ(YY) {
+    function wy(OO) {
       let {
-        race: QY,
-        close: bY,
-        from: lY
-      } = YY;
+        race: yO,
+        close: EO,
+        from: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, qY.B)();
-      return (0, jY.jsxs)(fY.Y, {
+        t: LO
+      } = (0, nO.B)();
+      return (0, vO.jsxs)(VO.X, {
         className: "TeamRaceLeaderboardLink",
         analyticsClick: {
           id: "team_race.leaderboard",
-          value: lY
+          value: kO
         },
         onClick: () => {
-          bY(),
-            function(YY) {
-              yQ((() => (0, jY.jsx)(CQ, {
-                opened: YY
+          EO(),
+            function(OO) {
+              Hy((() => (0, vO.jsx)(ty, {
+                opened: OO
               })), !0)
-            }(QY)
+            }(yO)
         },
-        children: [(0, jY.jsx)(pY.e, {
+        children: [(0, vO.jsx)(QO.c, {
           name: "ranking-star"
-        }), " ", HY("teamRace:leaderboard")]
+        }), " ", LO("teamRace:leaderboard")]
       })
     }
 
-    function xQ(YY) {
+    function by(OO) {
       let {
-        race: QY,
-        close: bY
-      } = YY;
+        race: yO,
+        close: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)(), {
-        team: vY,
-        superGems: BY,
-        place: VY
-      } = QY.own, yY = cY(lY, vY);
-      return (0, jY.jsxs)("div", {
-        className: HY()("TeamRaceYou SmallTextBold", hY(vY)),
-        children: [(0, jY.jsxs)("span", {
+        t: kO
+      } = (0, nO.B)(), {
+        team: zO,
+        superGems: dO,
+        place: BO
+      } = yO.own, HO = JO(kO, zO);
+      return (0, vO.jsxs)("div", {
+        className: LO()("TeamRaceYou SmallTextBold", pO(zO)),
+        children: [(0, vO.jsxs)("span", {
           className: "TeamRaceYouScore",
-          children: [(0, jY.jsx)(rY.b, {
-            team: vY
-          }), 0 === BY && lY("teamRace:yourTeam", {
-            team: yY
-          }), BY > 0 && (0, jY.jsxs)(jY.Fragment, {
-            children: [(0, jY.jsx)(TY, {
+          children: [(0, vO.jsx)(ZO.e, {
+            team: zO
+          }), 0 === dO && kO("teamRace:yourTeam", {
+            team: HO
+          }), dO > 0 && (0, vO.jsxs)(vO.Fragment, {
+            children: [(0, vO.jsx)(WO, {
               labelKey: "teamRace:yourScore",
-              gems: BY
-            }), null !== VY && (0, jY.jsx)("span", {
+              gems: dO
+            }), null !== BO && (0, vO.jsx)("span", {
               className: "TeamRacePlace",
-              children: lY("teamRace:placeOnTeam", {
-                place: VY.toLocaleString(),
-                team: yY
+              children: kO("teamRace:placeOnTeam", {
+                place: BO.toLocaleString(),
+                team: HO
               })
             })]
           })]
-        }), (0, jY.jsx)(FQ, {
-          race: QY,
-          close: bY,
+        }), (0, vO.jsx)(wy, {
+          race: yO,
+          close: EO,
           from: "panel"
-        }), (0, jY.jsx)(YQ, {
-          race: QY
+        }), (0, vO.jsx)(Oy, {
+          race: yO
         })]
       })
     }
 
-    function KQ(YY) {
+    function Dy(OO) {
       let {
-        opened: QY,
-        close: bY
-      } = YY;
+        opened: yO,
+        close: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)(), HY = function(YY) {
-        const QY = (0, BQ.e)(!0);
-        return "loaded" === QY.status && QY.race.raceId === YY.raceId ? QY.race : YY
-      }(QY), [vY, BY] = kY(HY, HY.own.team);
-      return null !== vY ? vY : (0, jY.jsxs)("div", {
+        t: kO
+      } = (0, nO.B)(), LO = function(OO) {
+        const yO = (0, dy.e)(!0);
+        return "loaded" === yO.status && yO.race.raceId === OO.raceId ? yO.race : OO
+      }(yO), [zO, dO] = MO(LO, LO.own.team);
+      return null !== zO ? zO : (0, vO.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, jY.jsxs)("div", {
+        children: [(0, vO.jsxs)("div", {
           className: "TeamRaceHead",
-          children: [(0, jY.jsx)("div", {
+          children: [(0, vO.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: lY("teamRace:title")
-          }), (0, jY.jsx)(zY, {
-            race: HY
+            children: kO("teamRace:title")
+          }), (0, vO.jsx)(oO, {
+            race: LO
           })]
-        }), (0, jY.jsx)(gY, {
-          race: HY
-        }), (0, jY.jsx)("div", {
+        }), (0, vO.jsx)(sO, {
+          race: LO
+        }), (0, vO.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, jY.jsx)(TY, {
+          children: (0, vO.jsx)(WO, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, jY.jsx)(xQ, {
-          race: HY,
-          close: bY
-        }), (0, jY.jsx)(SY, {
-          race: HY,
-          team: HY.own.team,
-          openPrize: BY
-        }), Date.now() < HY.endsAtMs && (0, jY.jsx)(fY.n, {
+        }), (0, vO.jsx)(by, {
+          race: LO,
+          close: EO
+        }), (0, vO.jsx)(eO, {
+          race: LO,
+          team: LO.own.team,
+          openPrize: dO
+        }), Date.now() < LO.endsAtMs && (0, vO.jsx)(VO.j, {
           className: "TeamRaceAction",
           analyticsClick: {
             id: "team_race.open_store"
           },
           onClick: () => {
-            bY(), (0, ZY.o)({
+            EO(), (0, hO.r)({
               mode: "self",
               source: "teamRace"
             })
           },
-          children: lY("teamRace:openStore")
+          children: kO("teamRace:openStore")
         })]
       })
     }
 
-    function eQ(YY) {
+    function Uy(OO) {
       let {
-        race: QY,
-        result: bY,
-        className: lY
-      } = YY;
+        race: yO,
+        result: EO,
+        className: kO
+      } = OO;
       const {
-        t: vY
-      } = (0, qY.B)(), {
-        team: BY,
-        superGems: VY,
-        place: yY
-      } = QY.own, pY = bY.winningTeam === BY && "top" !== bY.ownPrize && "skin" !== bY.ownPrize && null !== yY && yY <= QY.prizePlaces, ZY = null !== yY && !pY;
-      return (0, jY.jsxs)("span", {
-        className: HY()("TeamRaceFinalScore", lY, hY(BY)),
-        children: [(0, jY.jsx)(TY, {
+        t: zO
+      } = (0, nO.B)(), {
+        team: dO,
+        superGems: BO,
+        place: HO
+      } = yO.own, QO = EO.winningTeam === dO && "top" !== EO.ownPrize && "skin" !== EO.ownPrize && null !== HO && HO <= yO.prizePlaces, hO = null !== HO && !QO;
+      return (0, vO.jsxs)("span", {
+        className: LO()("TeamRaceFinalScore", kO, pO(dO)),
+        children: [(0, vO.jsx)(WO, {
           labelKey: "teamRace:yourScore",
-          gems: VY
-        }), ZY && (0, jY.jsx)("span", {
+          gems: BO
+        }), hO && (0, vO.jsx)("span", {
           className: "TeamRacePlace",
-          children: vY("teamRace:placeOnTeam", {
-            place: yY.toLocaleString(),
-            team: cY(vY, BY)
+          children: zO("teamRace:placeOnTeam", {
+            place: HO.toLocaleString(),
+            team: JO(zO, dO)
           })
         })]
       })
     }
 
-    function DQ(YY) {
+    function Ry(OO) {
       let {
-        race: QY,
-        result: bY,
-        close: lY,
-        sting: vY
-      } = YY;
+        race: yO,
+        result: EO,
+        close: kO,
+        sting: zO
+      } = OO;
       const {
-        t: BY
-      } = (0, qY.B)(), {
-        winningTeam: VY,
-        ownPrize: ZY,
-        restPrizeTo: CY
-      } = bY, {
-        team: oY,
-        superGems: FY
-      } = QY.own, xY = VY === oY, KY = QY.prizes[oY], eY = cY(BY, oY), DY = MY(null !== ZY && void 0 !== ZY ? ZY : "skin"), GY = aY(BY, KY, DY), AY = null === ZY ? null : "rest" === ZY ? KY.restPack : KY.topPack, [LY, mY] = kY(QY, oY);
-      return VQ(vY && null !== ZY), null !== LY ? LY : (0, jY.jsxs)("div", {
-        className: HY()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !xY
+        t: dO
+      } = (0, nO.B)(), {
+        winningTeam: BO,
+        ownPrize: hO,
+        restPrizeTo: tO
+      } = EO, {
+        team: gO,
+        superGems: wO
+      } = yO.own, bO = BO === gO, DO = yO.prizes[gO], UO = JO(dO, gO), RO = CO(null !== hO && void 0 !== hO ? hO : "skin"), KO = PO(dO, DO, RO), cO = null === hO ? null : "rest" === hO ? DO.restPack : DO.topPack, [FO, fO] = MO(yO, gO);
+      return By(zO && null !== hO), null !== FO ? FO : (0, vO.jsxs)("div", {
+        className: LO()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !bO
         }),
-        children: [(0, jY.jsxs)("div", {
-          className: HY()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", hY(VY)),
-          children: [xY && (0, jY.jsxs)(jY.Fragment, {
-            children: [(0, jY.jsx)(pY.e, {
+        children: [(0, vO.jsxs)("div", {
+          className: LO()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", pO(BO)),
+          children: [bO && (0, vO.jsxs)(vO.Fragment, {
+            children: [(0, vO.jsx)(QO.c, {
               name: "trophy"
-            }), " ", BY("teamRace:won", {
-              team: eY
+            }), " ", dO("teamRace:won", {
+              team: UO
             })]
-          }), !xY && (0, jY.jsxs)(jY.Fragment, {
-            children: [(0, jY.jsx)(rY.b, {
-              team: VY
-            }), " ", BY("teamRace:otherTeamWon", {
-              team: cY(BY, VY)
+          }), !bO && (0, vO.jsxs)(vO.Fragment, {
+            children: [(0, vO.jsx)(ZO.e, {
+              team: BO
+            }), " ", dO("teamRace:otherTeamWon", {
+              team: JO(dO, BO)
             })]
           })]
-        }), null !== ZY && (0, jY.jsxs)(IY, {
-          prizes: KY,
-          piece: DY,
+        }), null !== hO && (0, vO.jsxs)(YO, {
+          prizes: DO,
+          piece: RO,
           reveal: !0,
-          name: GY,
+          name: KO,
           onOpen: () => {
-            mY(DY)
+            fO(RO)
           },
-          children: [(0, jY.jsx)("div", {
+          children: [(0, vO.jsx)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: BY("teamRace:youGot")
-          }), (0, jY.jsx)("div", {
+            children: dO("teamRace:youGot")
+          }), (0, vO.jsx)("div", {
             className: "TeamRaceHeroName",
-            children: GY
-          }), "top" === ZY && (0, jY.jsx)(nY, {
-            team: oY
-          }), FY > 0 && (0, jY.jsx)(eQ, {
+            children: KO
+          }), "top" === hO && (0, vO.jsx)(aO, {
+            team: gO
+          }), wO > 0 && (0, vO.jsx)(Uy, {
             className: "TeamRaceHeroScore",
-            race: QY,
-            result: bY
+            race: yO,
+            result: EO
           })]
-        }), (0, jY.jsx)(gY, {
-          race: QY
-        }), xY && null === ZY && (0, jY.jsx)("div", {
+        }), (0, vO.jsx)(sO, {
+          race: yO
+        }), bO && null === hO && (0, vO.jsx)("div", {
           className: "TeamRaceLine",
-          children: BY("spentDuringRace" === CY ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: eY
+          children: dO("spentDuringRace" === tO ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: UO
           })
-        }), !xY && (0, jY.jsx)("div", {
+        }), !bO && (0, vO.jsx)("div", {
           className: "TeamRaceLine",
-          children: BY("teamRace:lostThanks", {
-            team: eY
+          children: dO("teamRace:lostThanks", {
+            team: UO
           })
-        }), !xY && FY > 0 && (0, jY.jsx)(eQ, {
+        }), !bO && wO > 0 && (0, vO.jsx)(Uy, {
           className: "TeamRaceLine",
-          race: QY,
-          result: bY
-        }), !xY && (0, jY.jsx)("div", {
+          race: yO,
+          result: EO
+        }), !bO && (0, vO.jsx)("div", {
           className: "TeamRaceLine TeamRaceMuted",
-          children: BY("teamRace:lostNoPrize")
-        }), !xY && bY.ownBadge && (0, jY.jsxs)("div", {
+          children: dO("teamRace:lostNoPrize")
+        }), !bO && EO.ownBadge && (0, vO.jsxs)("div", {
           className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, jY.jsx)(nY, {
-            team: oY
-          }), BY("teamRace:lostBadge", {
-            team: eY,
-            places: QY.topPlaces
+          children: [(0, vO.jsx)(aO, {
+            team: gO
+          }), dO("teamRace:lostBadge", {
+            team: UO,
+            places: yO.topPlaces
           })]
-        }), (0, jY.jsxs)("div", {
+        }), (0, vO.jsxs)("div", {
           className: "TeamRaceActions",
-          children: [(0, jY.jsx)(FQ, {
-            race: QY,
-            close: lY,
+          children: [(0, vO.jsx)(wy, {
+            race: yO,
+            close: kO,
             from: "result"
-          }), (0, jY.jsx)(fY.n, {
+          }), (0, vO.jsx)(VO.j, {
             className: "TeamRaceAction",
-            analyticsClick: null !== AY ? {
+            analyticsClick: null !== cO ? {
               id: "team_race.wear_it",
-              value: null !== ZY && void 0 !== ZY ? ZY : void 0
+              value: null !== hO && void 0 !== hO ? hO : void 0
             } : void 0,
             onClick: () => {
-              lY(), null !== AY && (0, yY.c)("packGranted")
+              kO(), null !== cO && (0, HO.c)("packGranted")
             },
-            children: BY(null !== AY ? "teamRace:wearIt" : "general:ok")
+            children: dO(null !== cO ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  38525: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38235: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO
     });
-    const lY = {
+    const kO = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      HY = {
-        ...lY,
+      LO = {
+        ...kO,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      vY = {
-        player: lY,
-        store: HY,
+      zO = {
+        player: kO,
+        store: LO,
         showcase: {
-          ...HY,
+          ...LO,
           target: [0, 1.9, 0]
         }
       }
   },
-  37830: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  37513: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => LO
     });
-    var lY = bY(3213);
+    var kO = EO(3154);
 
-    function HY(YY) {
-      return YY === (0, lY.d)().YM ? (0, lY.d)().pM : YY
+    function LO(OO) {
+      return OO === (0, kO.h)().vx ? (0, kO.h)().Nx : OO
     }
   },
-  37820: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      soundManager: () => cY,
-      soundVolumes: () => PY
+  37505: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      soundManager: () => JO,
+      soundVolumes: () => GO
     });
-    var lY = bY(12515),
-      HY = bY(912),
-      vY = bY(7544),
-      qY = bY(12510),
-      BY = bY(37822),
-      VY = bY(37895),
-      yY = bY(37830),
-      pY = bY(457),
-      ZY = bY.n(pY),
-      fY = bY(3213),
-      CY = bY(37887),
-      oY = bY(18),
-      FY = bY(16),
-      xY = bY(37837),
-      KY = bY(37839),
-      eY = bY(37846),
-      DY = bY(37855),
-      GY = bY(37868),
-      AY = bY(37873),
-      LY = bY(37882);
-    const mY = new Set(["note"]),
-      PY = {
+    var kO = EO(12277),
+      LO = EO(809),
+      zO = EO(7338),
+      nO = EO(12273),
+      dO = EO(37510),
+      BO = EO(37571),
+      HO = EO(37513),
+      QO = EO(412),
+      hO = EO.n(QO),
+      VO = EO(3154),
+      tO = EO(37566),
+      gO = EO(24),
+      wO = EO(21),
+      bO = EO(37517),
+      DO = EO(37520),
+      UO = EO(37528),
+      RO = EO(37535),
+      KO = EO(37546),
+      cO = EO(37552),
+      FO = EO(37559);
+    const fO = new Set(["note"]),
+      GO = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const rY = {
-      stop: () => rY,
-      fade: () => rY,
-      rate: () => rY,
+    const ZO = {
+      stop: () => ZO,
+      fade: () => ZO,
+      rate: () => ZO,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => rY,
-      setPannerAttr: () => rY,
-      setPosition: () => rY,
-      setMuffle: () => rY
+      setRelativeVolume: () => ZO,
+      setPannerAttr: () => ZO,
+      setPosition: () => ZO,
+      setMuffle: () => ZO
     };
-    class jY {
-      constructor(YY, QY) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new VY.f, this._volumeMultiplier.setMultiplierType("globalVolume", QY), this._howl = (0, BY.countDecodesAs)(new vY.Howl({
-          src: [...(0, lY.s)(YY).src],
+    class vO {
+      constructor(OO, yO) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new BO.i, this._volumeMultiplier.setMultiplierType("globalVolume", yO), this._howl = (0, dO.countDecodesAs)(new zO.Howl({
+          src: [...(0, kO.x)(OO).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const QY = this._howl.play(qY.c);
-        YY && this._howl.loop(!0, QY);
-        let bY = 1;
-        (0, qY.d)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), QY);
-        const lY = {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const yO = this._howl.play(nO.e);
+        OO && this._howl.loop(!0, yO);
+        let EO = 1;
+        (0, nO.g)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), yO);
+        const kO = {
           stop: () => {
-            var YY;
-            return null === (YY = this.liveHowl()) || void 0 === YY || YY.stop(QY), lY
+            var OO;
+            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(yO), kO
           },
-          fade: (YY, bY, HY) => {
-            var vY;
-            return null === (vY = this.liveHowl()) || void 0 === vY || vY.fade(YY, bY, HY, QY), lY
+          fade: (OO, EO, LO) => {
+            var zO;
+            return null === (zO = this.liveHowl()) || void 0 === zO || zO.fade(OO, EO, LO, yO), kO
           },
-          rate: YY => {
-            var bY;
-            return null === (bY = this.liveHowl()) || void 0 === bY || bY.rate(YY, QY), lY
+          rate: OO => {
+            var EO;
+            return null === (EO = this.liveHowl()) || void 0 === EO || EO.rate(OO, yO), kO
           },
-          stopsAtOnce: () => this._howl.playing(QY) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(yO) && !this._howl._playLock,
           isAlive: () => {
-            const YY = this._howl._soundById(QY);
-            return !this._loadFailed && !!YY && !YY._ended
+            const OO = this._howl._soundById(yO);
+            return !this._loadFailed && !!OO && !OO._ended
           },
-          getDurationMs: () => this._howl._soundById(QY) ? 1e3 * this._howl.duration(QY) / this._howl.rate(QY) : 0,
-          getVolume: () => bY * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => bY,
-          setRelativeVolume: YY => {
-            if (YY > 1) throw new Error("Volume should be <= 1");
-            bY = FY.d.get("soundOnFromAd") ? YY : 0;
-            const HY = this.liveHowl();
-            return HY && (0, qY.d)(HY, Math.min(1, bY * this._volumeMultiplier.getTotalMultipliedVal()), QY), lY
+          getDurationMs: () => this._howl._soundById(yO) ? 1e3 * this._howl.duration(yO) / this._howl.rate(yO) : 0,
+          getVolume: () => EO * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => EO,
+          setRelativeVolume: OO => {
+            if (OO > 1) throw new Error("Volume should be <= 1");
+            EO = wO.e.get("soundOnFromAd") ? OO : 0;
+            const LO = this.liveHowl();
+            return LO && (0, nO.g)(LO, Math.min(1, EO * this._volumeMultiplier.getTotalMultipliedVal()), yO), kO
           },
-          setPannerAttr: YY => {
+          setPannerAttr: OO => {
             let {
-              coneInnerAngle: bY,
-              coneOuterAngle: HY = 360,
-              coneOuterGain: vY,
-              distanceModel: qY,
-              maxDistance: BY,
-              panningModel: VY,
-              refDistance: yY,
-              rolloffFactor: pY
-            } = YY;
+              coneInnerAngle: EO,
+              coneOuterAngle: LO = 360,
+              coneOuterGain: zO,
+              distanceModel: nO,
+              maxDistance: dO,
+              panningModel: BO,
+              refDistance: HO,
+              rolloffFactor: QO
+            } = OO;
             return this._setPannerAttr({
-              id: QY,
-              coneInnerAngle: bY,
-              coneOuterAngle: HY,
-              coneOuterGain: vY,
-              distanceModel: qY,
-              maxDistance: BY,
-              panningModel: VY,
-              refDistance: yY,
-              rolloffFactor: pY
-            }), lY
+              id: yO,
+              coneInnerAngle: EO,
+              coneOuterAngle: LO,
+              coneOuterGain: zO,
+              distanceModel: nO,
+              maxDistance: dO,
+              panningModel: BO,
+              refDistance: HO,
+              rolloffFactor: QO
+            }), kO
           },
-          setPosition: YY => {
-            var bY;
-            return null === (bY = this.liveHowl()) || void 0 === bY || bY.pos(YY[2], YY[1], YY[0], QY), lY
+          setPosition: OO => {
+            var EO;
+            return null === (EO = this.liveHowl()) || void 0 === EO || EO.pos(OO[2], OO[1], OO[0], yO), kO
           },
-          setMuffle: YY => {
-            const bY = this.liveHowl();
-            return bY && (0, LY.c)(bY, QY, YY), lY
+          setMuffle: OO => {
+            const EO = this.liveHowl();
+            return EO && (0, FO.b)(EO, yO, OO), kO
           }
         };
-        return lY
+        return kO
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1349,143 +1349,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, qY.e)(this._howl, (() => {
+        (0, nO.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(YY) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", YY), this._howl.volume(YY)
+      setGlobalVolume(OO) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
       }
-      _setPannerAttr(YY) {
+      _setPannerAttr(OO) {
         let {
-          id: QY,
-          coneInnerAngle: bY = 360,
-          coneOuterAngle: lY = 360,
-          coneOuterGain: HY = 0,
-          distanceModel: vY = "inverse",
-          maxDistance: qY = 1e3,
-          panningModel: BY = "HRTF",
-          refDistance: VY = CY.f,
-          rolloffFactor: yY = 1
-        } = YY;
-        const pY = this.liveHowl();
-        if (null === pY) return;
-        pY.pannerAttr({
-          coneOuterAngle: lY
-        }, QY);
-        const ZY = {
-          coneInnerAngle: bY,
-          coneOuterAngle: lY,
-          coneOuterGain: HY,
-          distanceModel: vY,
-          maxDistance: qY,
-          panningModel: BY,
-          refDistance: VY,
-          rolloffFactor: yY
+          id: yO,
+          coneInnerAngle: EO = 360,
+          coneOuterAngle: kO = 360,
+          coneOuterGain: LO = 0,
+          distanceModel: zO = "inverse",
+          maxDistance: nO = 1e3,
+          panningModel: dO = "HRTF",
+          refDistance: BO = tO.e,
+          rolloffFactor: HO = 1
+        } = OO;
+        const QO = this.liveHowl();
+        if (null === QO) return;
+        QO.pannerAttr({
+          coneOuterAngle: kO
+        }, yO);
+        const hO = {
+          coneInnerAngle: EO,
+          coneOuterAngle: kO,
+          coneOuterGain: LO,
+          distanceModel: zO,
+          maxDistance: nO,
+          panningModel: dO,
+          refDistance: BO,
+          rolloffFactor: HO
         };
-        pY.pannerAttr(ZY, QY)
+        QO.pannerAttr(hO, yO)
       }
     }
-    const cY = new class {
+    const JO = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xY.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, oY.n.subscribe("appManagerUpdated|soundVolume", (YY => {
-          const QY = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const bY of QY) bY.setGlobalVolume(YY)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new bO.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, gO.l.subscribe("appManagerUpdated|soundVolume", (OO => {
+          const yO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const EO of yO) EO.setGlobalVolume(OO)
         }))
       }
-      play(YY, QY) {
-        var bY;
-        let vY, qY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (bY = (0, fY.d)()) || void 0 === bY ? void 0 : bY.pM,
-          BY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CY.c,
-          VY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CY.f,
-          pY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var oY;
-        (0, fY.d)() ? vY = !!Array.isArray(qY) || (0, yY.d)(qY) !== (null === (oY = (0, fY.d)()) || void 0 === oY ? void 0 : oY.pM): vY = !1;
-        const FY = (0, lY.k)(YY),
-          KY = this.loadSound(vY ? this.spatialSounds : this.stereoSounds, YY);
-        if (!vY) {
-          const YY = KY.play(pY);
-          return YY.setRelativeVolume(QY), YY
+      play(OO, yO) {
+        var EO;
+        let zO, nO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (EO = (0, VO.h)()) || void 0 === EO ? void 0 : EO.Nx,
+          dO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tO.b,
+          BO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tO.e,
+          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var gO;
+        (0, VO.h)() ? zO = !!Array.isArray(nO) || (0, HO.d)(nO) !== (null === (gO = (0, VO.h)()) || void 0 === gO ? void 0 : gO.Nx): zO = !1;
+        const wO = (0, kO.n)(OO),
+          DO = this.loadSound(zO ? this.spatialSounds : this.stereoSounds, OO);
+        if (!zO) {
+          const OO = DO.play(QO);
+          return OO.setRelativeVolume(yO), OO
         }
-        const eY = (0, fY.d)(),
-          DY = Array.isArray(qY) ? qY : eY.Xw.PD(qY),
-          GY = eY.Xw.PD(eY.pM);
-        if (!DY || ZY().sqrDist(DY, GY) > BY * BY) return rY;
-        let LY;
-        if (!pY) {
+        const UO = (0, VO.h)(),
+          RO = Array.isArray(nO) ? nO : UO.WG.oR(nO),
+          KO = UO.WG.oR(UO.Nx);
+        if (!RO || hO().sqrDist(RO, KO) > dO * dO) return ZO;
+        let FO;
+        if (!QO) {
           if (!this.spatialVoices.admit({
-              group: mY.has(FY) ? null : (0, xY.j)(YY),
-              loudness: (0, xY.g)(QY, ZY().GV(DY, GY), VY),
+              group: fO.has(wO) ? null : (0, bO.i)(OO),
+              loudness: (0, bO.f)(yO, hO().qB(RO, KO), BO),
               startMs: performance.now(),
               getDurationMs: () => {
-                var YY, QY;
-                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.getDurationMs()) && void 0 !== YY ? YY : 0
+                var OO, yO;
+                return null !== (OO = null === (yO = FO) || void 0 === yO ? void 0 : yO.getDurationMs()) && void 0 !== OO ? OO : 0
               },
               isAlive: () => {
-                var YY, QY;
-                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.isAlive()) && void 0 !== YY && YY
+                var OO, yO;
+                return null !== (OO = null === (yO = FO) || void 0 === yO ? void 0 : yO.isAlive()) && void 0 !== OO && OO
               },
               canStop: () => {
-                var YY, QY;
-                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.stopsAtOnce()) && void 0 !== YY && YY
+                var OO, yO;
+                return null !== (OO = null === (yO = FO) || void 0 === yO ? void 0 : yO.stopsAtOnce()) && void 0 !== OO && OO
               },
               stop: () => {
-                var YY;
-                null === (YY = LY) || void 0 === YY || YY.stop()
+                var OO;
+                null === (OO = FO) || void 0 === OO || OO.stop()
               }
-            })) return rY
+            })) return ZO
         }
-        return LY = KY.play(pY), LY.setRelativeVolume(QY), LY.setPannerAttr({
-          refDistance: VY
-        }), LY.setPosition([DY[0], DY[1] + HY.f.Mf * HY.f.playerEyeToHeightRatio, DY[2]]), !pY && (0, AY.j)() && (0, AY.g)(FY, YY, DY[0] - GY[0], DY[2] - GY[2]), LY
+        return FO = DO.play(QO), FO.setRelativeVolume(yO), FO.setPannerAttr({
+          refDistance: BO
+        }), FO.setPosition([RO[0], RO[1] + LO.i.Ot * LO.i.playerEyeToHeightRatio, RO[2]]), !QO && (0, cO.g)() && (0, cO.e)(wO, OO, RO[0] - KO[0], RO[2] - KO[2]), FO
       }
-      preload(YY) {
-        const QY = (0, lY.q)(YY) ? [YY] : (0, lY.w)(YY);
-        if (0 === QY.length) throw new Error(`Invalid sound name ${YY} (no sound has it or starts with it)`);
-        for (const bY of QY) this.loadSound(this.stereoSounds, bY)
+      preload(OO) {
+        const yO = (0, kO.r)(OO) ? [OO] : (0, kO.y)(OO);
+        if (0 === yO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
+        for (const EO of yO) this.loadSound(this.stereoSounds, EO)
       }
-      preloadAtIdle(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DY.d;
-        const bY = YY.filter((YY => !this.idlePreloads.has(YY)));
-        for (const HY of bY) this.idlePreloads.add(HY);
-        const lY = this.idlePreloadGeneration;
-        (0, eY.e)(bY, {
-          ...QY,
-          iQ: () => lY !== this.idlePreloadGeneration,
-          fetchFile: YY => {
-            this.idlePreloads.delete(YY);
+      preloadAtIdle(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RO.c;
+        const EO = OO.filter((OO => !this.idlePreloads.has(OO)));
+        for (const LO of EO) this.idlePreloads.add(LO);
+        const kO = this.idlePreloadGeneration;
+        (0, UO.d)(EO, {
+          ...yO,
+          xy: () => kO !== this.idlePreloadGeneration,
+          fetchFile: OO => {
+            this.idlePreloads.delete(OO);
             try {
-              return this.preload(YY), Promise.resolve()
-            } catch (QY) {
-              return Promise.reject(QY)
+              return this.preload(OO), Promise.resolve()
+            } catch (yO) {
+              return Promise.reject(yO)
             }
           }
         })
       }
-      loadSound(YY, QY) {
-        const bY = YY[QY];
-        if (bY) return bY;
-        const HY = this.makeSound(YY, QY);
-        for (const qY of null !== (vY = (0, lY.r)(QY)) && void 0 !== vY ? vY : []) {
-          var vY;
-          YY[qY] || this.makeSound(YY, qY)
+      loadSound(OO, yO) {
+        const EO = OO[yO];
+        if (EO) return EO;
+        const LO = this.makeSound(OO, yO);
+        for (const nO of null !== (zO = (0, kO.t)(yO)) && void 0 !== zO ? zO : []) {
+          var zO;
+          OO[nO] || this.makeSound(OO, nO)
         }
-        return HY
+        return LO
       }
-      makeSound(YY, QY) {
-        (0, DY.e)(QY);
-        const bY = new jY(QY, FY.d.get("soundVolume"));
-        return YY[QY] = bY, bY
+      makeSound(OO, yO) {
+        (0, RO.g)(yO);
+        const EO = new vO(yO, wO.e.get("soundVolume"));
+        return OO[yO] = EO, EO
       }
       freeSoundsAfterGame() {
-        (0, GY.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, KO.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const YY of [this.stereoSounds, this.spatialSounds])
-          for (const [QY, bY] of Object.entries(YY)) !KY.e.has((0, lY.k)(QY)) && bY.loaded() && (bY.unloadOnceIdle(), delete YY[QY])
+        for (const OO of [this.stereoSounds, this.spatialSounds])
+          for (const [yO, EO] of Object.entries(OO)) !DO.b.has((0, kO.n)(yO)) && EO.loaded() && (EO.unloadOnceIdle(), delete OO[yO])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

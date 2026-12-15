@@ -1,204 +1,204 @@
 export const id = 210;
 export const ids = [210];
 export const modules = {
-  12158: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => iQ
+  11907: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => iy
     });
-    var lY = bY(1976),
-      HY = bY(16),
-      vY = bY(6939),
-      qY = bY(64),
-      BY = bY(1897);
-    var VY = bY(2547),
-      yY = bY(1968),
-      pY = bY(1776),
-      ZY = bY(1517),
-      fY = bY(12164),
-      CY = bY(12170),
-      oY = bY(12179),
-      FY = bY(2953),
-      xY = bY(720),
-      KY = bY(1447),
-      eY = bY(1508),
-      DY = bY(18),
-      GY = bY(1555),
-      AY = bY(2297),
-      LY = bY(105),
-      mY = bY(802),
-      PY = bY(2814),
-      rY = bY(1760),
-      jY = bY(1882),
-      cY = bY(6086),
-      hY = bY(6664),
-      wY = bY(6484),
-      dY = bY(6383),
-      gY = bY(5887),
-      zY = bY(2969),
-      iY = bY(124),
-      uY = bY(12185),
-      OY = bY(131),
-      WY = bY(432),
-      tY = bY(753),
-      EY = bY(6414),
-      UY = bY(425),
-      NY = bY(1956),
-      IY = bY(1785),
-      sY = bY(12199),
-      nY = bY(5733),
-      MY = bY(1418);
+    var kO = EO(1836),
+      LO = EO(21),
+      zO = EO(6736),
+      nO = EO(58),
+      dO = EO(1759);
+    var BO = EO(2436),
+      HO = EO(1829),
+      QO = EO(1631),
+      hO = EO(1358),
+      VO = EO(11910),
+      tO = EO(11919),
+      gO = EO(11924),
+      wO = EO(2854),
+      bO = EO(685),
+      DO = EO(1286),
+      UO = EO(1352),
+      RO = EO(24),
+      KO = EO(1391),
+      cO = EO(2158),
+      FO = EO(92),
+      fO = EO(741),
+      GO = EO(2710),
+      ZO = EO(1603),
+      vO = EO(1745),
+      JO = EO(5952),
+      pO = EO(6492),
+      mO = EO(6295),
+      jO = EO(6212),
+      sO = EO(5777),
+      oO = EO(2871),
+      iO = EO(109),
+      lO = EO(11930),
+      TO = EO(111),
+      uO = EO(395),
+      qO = EO(699),
+      xO = EO(6235),
+      NO = EO(393),
+      IO = EO(1812),
+      YO = EO(1637),
+      XO = EO(11948),
+      aO = EO(5614),
+      CO = EO(1265);
 
-    function aY() {
-      (0, qY.useEffect)((() => {
-        nY.g.skipPlayWait()
+    function PO() {
+      (0, nO.useEffect)((() => {
+        aO.g.skipPlayWait()
       }), [])
     }
 
-    function XY(YY) {
+    function rO(OO) {
       let {
-        onApply: QY,
-        onSkip: bY
-      } = YY;
+        onApply: yO,
+        onSkip: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, ZY.B)();
-      return aY(), (0, MY.jsx)(IY.h, {
+        t: kO
+      } = (0, hO.B)();
+      return PO(), (0, CO.jsx)(YO.g, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, MY.jsxs)("div", {
+        subtitle: (0, CO.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [lY("customTexturePack:downloadPrompt"), (0, MY.jsx)("div", {
+          children: [kO("customTexturePack:downloadPrompt"), (0, CO.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: lY("customTexturePack:authorWarning")
-          }), (0, MY.jsx)("div", {
+            children: kO("customTexturePack:authorWarning")
+          }), (0, CO.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: lY("customTexturePack:existingPackSaved")
+            children: kO("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: QY
+          onClick: yO
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: bY
+          onClick: EO
         }
       })
     }
 
-    function TY(YY) {
+    function WO(OO) {
       let {
-        onRetry: QY,
-        onSkip: bY
-      } = YY;
-      return aY(), (0, MY.jsx)(IY.h, {
+        onRetry: yO,
+        onSkip: EO
+      } = OO;
+      return PO(), (0, CO.jsx)(YO.g, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: QY
+          onClick: yO
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: bY
+          onClick: EO
         }
       })
     }
-    async function RY(YY, QY) {
-      let bY = !1;
-      const lY = pY.NotificationProvider.showCustomPopup({
-          body: QY => YY((() => {
-            bY = !0, QY()
-          }), QY),
+    async function AO(OO, yO) {
+      let EO = !1;
+      const kO = QO.NotificationProvider.showCustomPopup({
+          body: yO => OO((() => {
+            EO = !0, yO()
+          }), yO),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        HY = () => {
-          lY.tearDownNotification()
+        LO = () => {
+          kO.tearDownNotification()
         };
-      return null === QY || void 0 === QY || QY.addEventListener("abort", HY, {
+      return null === yO || void 0 === yO || yO.addEventListener("abort", LO, {
         once: !0
-      }), await lY.getResult(), null === QY || void 0 === QY || QY.removeEventListener("abort", HY), bY && !(null !== QY && void 0 !== QY && QY.aborted)
+      }), await kO.getResult(), null === yO || void 0 === yO || yO.removeEventListener("abort", LO), EO && !(null !== yO && void 0 !== yO && yO.aborted)
     }
 
-    function SY() {
-      return RY(((YY, QY) => (0, MY.jsx)(XY, {
-        onApply: YY,
-        onSkip: QY
+    function eO() {
+      return AO(((OO, yO) => (0, CO.jsx)(rO, {
+        onApply: OO,
+        onSkip: yO
       })))
     }
-    SY.failed = (YY, QY) => {
-      return (0, NY.d)(QY) ? Promise.resolve(!1) : RY(((YY, QY) => (0, MY.jsx)(TY, {
-        onRetry: YY,
-        onSkip: QY
-      })), bY);
-      var bY
+    eO.failed = (OO, yO) => {
+      return (0, IO.g)(yO) ? Promise.resolve(!1) : AO(((OO, yO) => (0, CO.jsx)(WO, {
+        onRetry: OO,
+        onSkip: yO
+      })), EO);
+      var EO
     };
-    let JY = {
+    let SO = {
       wanted: !1
     };
-    let kY = null;
+    let MO = null;
 
-    function YQ(YY) {
-      YY.setGamePackConfirm(SY), kY = YY
+    function Oy(OO) {
+      OO.setGamePackConfirm(eO), MO = OO
     }
-    var QQ = bY(1243),
-      bQ = bY(6400),
-      lQ = bY(6372),
-      HQ = bY(2371),
-      vQ = bY(12207),
-      qQ = bY(2345),
-      BQ = bY(12212),
-      VQ = bY(2875),
-      yQ = bY(12218),
-      pQ = bY(6152);
-    class ZQ extends Error {
+    var yy = EO(1123),
+      Ey = EO(6226),
+      ky = EO(6200),
+      Ly = EO(2231),
+      zy = EO(11954),
+      ny = EO(2195),
+      dy = EO(11960),
+      By = EO(2772),
+      Hy = EO(11965),
+      Qy = EO(6017);
+    class hy extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var fQ = bY(7015),
-      CQ = bY(12220),
-      oQ = bY(1636),
-      FQ = bY(2289),
-      xQ = bY(12228),
-      KQ = bY(1192),
-      eQ = bY(12235),
-      DQ = bY(1951),
-      GQ = bY(1203),
-      AQ = bY(3177),
-      LQ = bY(978);
+    var Vy = EO(6806),
+      ty = EO(11973),
+      gy = EO(1478),
+      wy = EO(2149),
+      by = EO(11979),
+      Dy = EO(1069),
+      Uy = EO(11985),
+      Ry = EO(1807),
+      Ky = EO(1085),
+      cy = EO(3117),
+      Fy = EO(860);
 
-    function mQ() {
-      !(0, LQ.j)("portrait_fov_v1") && (0, GQ.g)() && ((0, LQ.r)("portrait_fov_v1"), (0, AQ.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, DQ.flushClientAnalyticsEvents)())
+    function fy() {
+      !(0, Fy.k)("portrait_fov_v1") && (0, Ky.i)() && ((0, Fy.p)("portrait_fov_v1"), (0, cy.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Ry.flushClientAnalyticsEvents)())
     }
-    var PQ = bY(1180);
+    var Gy = EO(1056);
 
-    function rQ(YY, QY, bY) {
-      let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, uY.h)();
-      const HY = (0, uY.e)((0, iY.b)(YY, QY), lY);
-      return void 0 === bY ? HY : (0, iY.o)(HY, bY)
+    function Zy(OO, yO, EO) {
+      let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, lO.i)();
+      const LO = (0, lO.f)((0, iO.b)(OO, yO), kO);
+      return void 0 === EO ? LO : (0, iO.m)(LO, EO)
     }
 
-    function jQ() {
-      VY.gameBridge.send("setLookSensitivity", (0, eQ.c)())
+    function vy() {
+      BO.gameBridge.send("setLookSensitivity", (0, Uy.e)())
     }
-    const cQ = 45e3;
+    const Jy = 45e3;
 
-    function hQ(YY) {
-      return FY.e.setupDiscordLobby(YY, "classic").then((() => ({
+    function py(OO) {
+      return wO.b.setupDiscordLobby(OO, "classic").then((() => ({
         next: "matchmake",
-        discordContext: YY
-      }))).catch((YY => (console.error("Failed to setup discord lobby", YY), {
+        discordContext: OO
+      }))).catch((OO => (console.error("Failed to setup discord lobby", OO), {
         next: "back"
       })))
     }
 
-    function wQ(YY) {
-      switch (YY.next) {
+    function my(OO) {
+      switch (OO.next) {
         case "joinWithContext":
-          return hQ(YY.discordContext);
+          return py(OO.discordContext);
         case "discordLogin":
           return {
             next: "discordLogin"
@@ -210,545 +210,545 @@ export const modules = {
       }
     }
 
-    function dQ(YY) {
-      if (null === YY || void 0 === YY || !YY.isError()) return !1;
-      const QY = YY.asError();
-      return QY.code === xY.l.REQUEST_TO_MATCHMAKING && !(0, FQ.b)(QY.debugResult.error)
+    function jy(OO) {
+      if (null === OO || void 0 === OO || !OO.isError()) return !1;
+      const yO = OO.asError();
+      return yO.code === bO.n.REQUEST_TO_MATCHMAKING && !(0, wy.d)(yO.debugResult.error)
     }
 
-    function gQ(YY) {
-      return !0 === (null === YY || void 0 === YY ? void 0 : YY.isError()) && !0 === YY.asError().debugResult.serverWaitEnded
+    function sy(OO) {
+      return !0 === (null === OO || void 0 === OO ? void 0 : OO.isError()) && !0 === OO.asError().debugResult.serverWaitEnded
     }
-    async function zQ(YY, QY, bY, lY) {
-      const qY = (0, fQ.P)(QY);
-      async function BY(YY, QY, bY, BY) {
-        if (BY.aborted) return null;
-        null === HY.d.get("gameEntrySource") && (0, HY.l)("directPlayUrl"), (0, sY.loadWasmPlay)().catch((() => {})), HY.d.set({
+    async function oy(OO, yO, EO, kO) {
+      const nO = (0, Vy.K)(yO);
+      async function dO(OO, yO, EO, dO) {
+        if (dO.aborted) return null;
+        null === LO.e.get("gameEntrySource") && (0, LO.n)("directPlayUrl"), (0, XO.loadWasmPlay)().catch((() => {})), LO.e.set({
           gameState: "findingLobby"
-        }), DY.n.Rp("loadingScreenState", "loadingPage:findingLobby");
-        const yY = await KY.userContextManager.getCurrentUserContext();
-        yY.markTrafficCodeWanted(), yY.playerHasRank("admin") || VY.gameBridge.send("setRequestedReview", null), VY.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: QY,
-          discordContext: YY instanceof WY.e ? YY.getSerialisableParams() : null
+        }), RO.l.Bh("loadingScreenState", "loadingPage:findingLobby");
+        const HO = await DO.userContextManager.getCurrentUserContext();
+        HO.markTrafficCodeWanted(), HO.playerHasRank("admin") || BO.gameBridge.send("setRequestedReview", null), BO.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: yO,
+          discordContext: OO instanceof uO.h ? OO.getSerialisableParams() : null
         });
-        const pY = nY.g.playInputAt();
-        (0, HQ.h)(null !== pY && void 0 !== pY ? pY : performance.now()), lY.fromTap = null !== pY, lY.mark("phase_join_started");
-        const ZY = await async function(YY, QY, bY, lY, HY, qY, BY) {
+        const QO = aO.g.playInputAt();
+        (0, Ly.i)(null !== QO && void 0 !== QO ? QO : performance.now()), kO.fromTap = null !== QO, kO.mark("phase_join_started");
+        const hO = await async function(OO, yO, EO, kO, LO, nO, dO) {
           try {
-            await (0, PQ.h)(vY.reqLibsLoadedPromise, cQ, "Required libraries timed out")
-          } catch (VY) {
-            const YY = VY instanceof PQ.e ? `Required libraries still loading after ${cQ/1e3} s: ${(0,vY.requiredLibsPending)().join(", ")}` : VY.toString();
-            return GY.d.errorWithCode(YY, xY.l.LOAD_REQUIRED_LIBS, {
-              error: VY,
+            await (0, Gy.l)(zO.reqLibsLoadedPromise, Jy, "Required libraries timed out")
+          } catch (BO) {
+            const OO = BO instanceof Gy.f ? `Required libraries still loading after ${Jy/1e3} s: ${(0,zO.requiredLibsPending)().join(", ")}` : BO.toString();
+            return KO.e.errorWithCode(OO, bO.n.LOAD_REQUIRED_LIBS, {
+              error: BO,
               severity: "medium"
             })
           }
-          return DY.n.Rp("matchmakeAndPlayStepCompleted", {
-            step: xY.l.LOAD_REQUIRED_LIBS,
+          return RO.l.Bh("matchmakeAndPlayStepCompleted", {
+            step: bO.n.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), BY.mark("phase_libs"), (0, vY.matchmakeAndPlayMaybeUnloaded)(YY, QY, bY, lY, HY, qY, BY)
-        }(YY, QY, bY, yY, BY, qY, lY), fY = ZY.isError() ? ZY.asError() : null;
-        if (BY.aborted) return fY && (0, BQ.c)(ZY), VY.gameBridge.send("leaveGame", {
+          }), dO.mark("phase_libs"), (0, zO.matchmakeAndPlayMaybeUnloaded)(OO, yO, EO, kO, LO, nO, dO)
+        }(OO, yO, EO, HO, dO, nO, kO), VO = hO.isError() ? hO.asError() : null;
+        if (dO.aborted) return VO && (0, dy.g)(hO), BO.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== fY && void 0 !== fY && fY.debugResult.iQ) return console.log("Join cancelled:", fY.message), null;
-        if (fY) return ZY;
+        if (null !== VO && void 0 !== VO && VO.debugResult.xy) return console.log("Join cancelled:", VO.message), null;
+        if (VO) return hO;
         const {
-          gameNameWithVariation: CY,
-          lobbyName: oY
-        } = ZY.getValue();
-        return jQ(), (0, oQ.Y)().setGameViewShown(!0), yY.recordJoin(CY, oY), (0, EY.d)(CY), (0, rY.Y)(), ZY
+          gameNameWithVariation: tO,
+          lobbyName: gO
+        } = hO.getValue();
+        return vy(), (0, gy.T)().setGameViewShown(!0), HO.recordJoin(tO, gO), (0, xO.h)(tO), (0, ZO.R)(), hO
       }
-      return qY && (0, HY.l)("updateRejoin"), (0, VQ.j)((async HY => {
-        lY.mark("phase_prepared");
-        const vY = eY.f.waitOnCheckFromPlay();
+      return nO && (0, LO.n)("updateRejoin"), (0, By.h)((async LO => {
+        kO.mark("phase_prepared");
+        const zO = UO.m.waitOnCheckFromPlay();
         try {
-          var yY;
-          let lY = YY,
-            vY = await BY(lY, QY, bY, HY);
-          for (let YY = 0; qY && YY < fQ.k; YY++) {
-            if (gQ(vY)) {
-              if ("string" !== typeof lY || !(0, UY.B)(lY)) break;
-              YY = fQ.k - 1, (0, CQ.f)(HY)
+          var HO;
+          let kO = OO,
+            zO = await dO(kO, yO, EO, LO);
+          for (let OO = 0; nO && OO < Vy.j; OO++) {
+            if (sy(zO)) {
+              if ("string" !== typeof kO || !(0, NO.E)(kO)) break;
+              OO = Vy.j - 1, (0, ty.k)(LO)
             }
-            if (!dQ(vY) || !await (0, fQ.T)((0, fQ.r)(YY), HY)) break;
-            lY = (0, fQ.v)(lY, YY + 1, "string" === typeof lY && (0, UY.B)(lY)), vY = await BY(lY, QY, bY, HY)
+            if (!jy(zO) || !await (0, Vy.L)((0, Vy.r)(OO), LO)) break;
+            kO = (0, Vy.t)(kO, OO + 1, "string" === typeof kO && (0, NO.E)(kO)), zO = await dO(kO, yO, EO, LO)
           }
-          return null !== (yY = vY) && void 0 !== yY && yY.isError() && (0, BQ.c)(vY), vY
-        } catch (pY) {
-          if ((0, qQ.reportClientError)("matchmake_failed", pY, "unexpected"), VY.gameBridge.send("leaveGame", {
-              reloadPath: HY.aborted ? null : "/"
-            }), HY.aborted) return null;
-          throw pY
+          return null !== (HO = zO) && void 0 !== HO && HO.isError() && (0, dy.g)(zO), zO
+        } catch (QO) {
+          if ((0, ny.reportClientError)("matchmake_failed", QO, "unexpected"), BO.gameBridge.send("leaveGame", {
+              reloadPath: LO.aborted ? null : "/"
+            }), LO.aborted) return null;
+          throw QO
         } finally {
-          vY()
+          zO()
         }
-      }), (async YY => {
-        var bY;
-        if (qY) return;
-        const lY = (0, rY.G)();
-        null !== lY && (await lY, YY.aborted) || (null !== (bY = OY.d[QY]) && void 0 !== bY && bY.playAdBeforeMatchmaking ? (nY.g.skipPlayWait(), await new Promise((YY => {
-          (0, rY.mb)((() => {
-            YY(!0)
+      }), (async OO => {
+        var EO;
+        if (nO) return;
+        const kO = (0, ZO.H)();
+        null !== kO && (await kO, OO.aborted) || (null !== (EO = TO.b[yO]) && void 0 !== EO && EO.playAdBeforeMatchmaking ? (aO.g.skipPlayWait(), await new Promise((OO => {
+          (0, ZO.hb)((() => {
+            OO(!0)
           }), "video_start")
-        }))) : (0, rY.mb)((() => {}), "video_start"))
+        }))) : (0, ZO.hb)((() => {}), "video_start"))
       }))
     }
 
-    function iQ() {
+    function iy() {
       const {
-        t: YY
-      } = (0, ZY.B)(), QY = (0, yY.useNavigatePreserveSearch)(), bY = (0, lY.r)(), FY = (0, lY.B)(), eY = (0, qY.useRef)({
-        t: YY,
-        navigate: QY
+        t: OO
+      } = (0, hO.B)(), yO = (0, HO.useNavigatePreserveSearch)(), EO = (0, kO.s)(), wO = (0, kO.z)(), UO = (0, nO.useRef)({
+        t: OO,
+        navigate: yO
       });
-      eY.current = {
-        t: YY,
-        navigate: QY
+      UO.current = {
+        t: OO,
+        navigate: yO
       };
-      const iY = (0, qY.useRef)("");
-      iY.current = bY.pathname + bY.search;
+      const iO = (0, nO.useRef)("");
+      iO.current = EO.pathname + EO.search;
       const {
-        gameState: WY,
-        clientEscMenuOptions: EY
-      } = (0, HY.o)(["gameState", "clientEscMenuOptions"]), NY = (0, qY.useRef)(null), IY = (0, qY.useRef)(!1), aY = (0, qY.useRef)(!1), [XY, TY] = (0, qY.useState)(0);
-      (0, BY.e)(oQ.d, (() => {
-        aY.current = !0, TY((YY => YY + 1))
-      })), (0, qY.useEffect)((() => () => {
-        DY.n.Rp("leftPlayPage")
-      }), []), (0, VQ.l)(), (0, VQ.n)(), (0, qY.useEffect)((() => {
-        let YY = !0;
-        return (0, sY.loadWasmPlay)().then((QY => {
-          YY && YQ(QY)
+        gameState: uO,
+        clientEscMenuOptions: xO
+      } = (0, LO.r)(["gameState", "clientEscMenuOptions"]), IO = (0, nO.useRef)(null), YO = (0, nO.useRef)(!1), PO = (0, nO.useRef)(!1), [rO, WO] = (0, nO.useState)(0);
+      (0, dO.g)(gy.d, (() => {
+        PO.current = !0, WO((OO => OO + 1))
+      })), (0, nO.useEffect)((() => () => {
+        RO.l.Bh("leftPlayPage")
+      }), []), (0, By.l)(), (0, By.o)(), (0, nO.useEffect)((() => {
+        let OO = !0;
+        return (0, XO.loadWasmPlay)().then((yO => {
+          OO && Oy(yO)
         })).catch((() => {})), () => {
-          var QY;
-          YY = !1, JY.wanted = !1, null === (QY = kY) || void 0 === QY || QY.setGamePackConfirm(null), kY = null
+          var yO;
+          OO = !1, SO.wanted = !1, null === (yO = MO) || void 0 === yO || yO.setGamePackConfirm(null), MO = null
         }
-      }), []), (0, qY.useEffect)((() => {
-        var YY, QY, lY, qY;
-        const BY = aY.current;
-        aY.current = !1;
+      }), []), (0, nO.useEffect)((() => {
+        var OO, yO, kO, nO;
+        const dO = PO.current;
+        PO.current = !1;
         const {
-          t: ZY,
-          navigate: jY
-        } = eY.current, cY = (0, QQ.p)(FY, bY.search);
-        if (FY.lobbyName && !new URLSearchParams(bY.search).has("lobby")) return void jY(rQ(cY.gameNameWithVariation, cY.lobbyName, cY.review), {
+          t: hO,
+          navigate: vO
+        } = UO.current, JO = (0, yy.r)(wO, EO.search);
+        if (wO.lobbyName && !new URLSearchParams(EO.search).has("lobby")) return void vO(Zy(JO.gameNameWithVariation, JO.lobbyName, JO.review), {
           replace: !0
         });
-        let WY = Promise.resolve({
+        let uO = Promise.resolve({
           next: "matchmake"
         });
-        const EY = (0, QQ.h)(bY.pathname, cY.lobbyName, HY.d.get("discordContext"));
-        if (bY.pathname === QQ.d) {
-          if (null === EY) return void jY("/")
-        } else if (!cY.gameNameWithVariation || !(0, UY.A)(cY.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${cY.gameNameWithVariation}`), void jY(-1);
-        const XY = NY.current;
-        if (!BY && null !== XY && cY.gameNameWithVariation === XY.gameNameWithVariation && cY.lobbyName === XY.lobbyName) return;
-        if (VY.gameBridge.latest("connectedGame").replay) return void(0, VQ.h)(null);
-        if ("releaseCountdown" === (null === (YY = (0, zY.i)(cY.gameNameWithVariation)) || void 0 === YY ? void 0 : YY.type)) return console.error(`Game hasn't been released yet: ${cY.gameNameWithVariation}`), void jY(-1);
-        null !== EY ? WY = hQ(EY) : (0, mY.isDiscordClient)() && (0, QQ.j)(cY.lobbyName) && (WY = (0, QQ.l)(cY.lobbyName, {
-          getActivitySdk: () => rY.bloxdSdkManager.discordActivity(),
-          getUserContext: () => KY.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: bQ.b
-        }).then(wQ, (() => ({
+        const xO = (0, yy.g)(EO.pathname, JO.lobbyName, LO.e.get("discordContext"));
+        if (EO.pathname === yy.e) {
+          if (null === xO) return void vO("/")
+        } else if (!JO.gameNameWithVariation || !(0, NO.B)(JO.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${JO.gameNameWithVariation}`), void vO(-1);
+        const rO = IO.current;
+        if (!dO && null !== rO && JO.gameNameWithVariation === rO.gameNameWithVariation && JO.lobbyName === rO.lobbyName) return;
+        if (BO.gameBridge.latest("connectedGame").replay) return void(0, By.d)(null);
+        if ("releaseCountdown" === (null === (OO = (0, oO.g)(JO.gameNameWithVariation)) || void 0 === OO ? void 0 : OO.type)) return console.error(`Game hasn't been released yet: ${JO.gameNameWithVariation}`), void vO(-1);
+        null !== xO ? uO = py(xO) : (0, fO.isDiscordClient)() && (0, yy.k)(JO.lobbyName) && (uO = (0, yy.o)(JO.lobbyName, {
+          getActivitySdk: () => ZO.bloxdSdkManager.discordActivity(),
+          getUserContext: () => DO.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: Ey.d
+        }).then(my, (() => ({
           next: "matchmake"
         }))));
-        const TY = IY.current;
-        IY.current = !1, (0, rY.R)(), VY.gameBridge.send("setRequestedReview", null !== (QY = cY.review) && void 0 !== QY ? QY : null), HY.d.set({
+        const WO = YO.current;
+        YO.current = !1, (0, ZO.L)(), BO.gameBridge.send("setRequestedReview", null !== (yO = JO.review) && void 0 !== yO ? yO : null), LO.e.set({
           gameState: "loadingScreen"
         });
-        const RY = function() {
-            JY.wanted = !1;
-            const YY = {
+        const AO = function() {
+            SO.wanted = !1;
+            const OO = {
               wanted: !0
             };
-            return JY = YY, () => YY.wanted
+            return SO = OO, () => OO.wanted
           }(),
-          SY = new vQ.b,
-          kY = cY.gameNameWithVariation,
-          qQ = void 0 !== kY && (0, tY.m)(kY);
-        let BQ = Promise.resolve();
-        if (kY) {
-          const YY = Promise.all([(0, sY.loadWasmPlay)(), KY.userContextManager.getCurrentUserContext()]).then((YY => {
-            let [QY, bY] = YY;
-            if (SY.mark("phase_pack_begin"), RY()) return (0, xQ.i)(), YQ(QY), QY.packForGame(kY, bY, RY)
-          })).catch((YY => {
-            console.error("Failed to check for custom texture pack", YY)
+          eO = new zy.d,
+          MO = JO.gameNameWithVariation,
+          ny = void 0 !== MO && (0, qO.k)(MO);
+        let dy = Promise.resolve();
+        if (MO) {
+          const OO = Promise.all([(0, XO.loadWasmPlay)(), DO.userContextManager.getCurrentUserContext()]).then((OO => {
+            let [yO, EO] = OO;
+            if (eO.mark("phase_pack_begin"), AO()) return (0, by.g)(), Oy(yO), yO.packForGame(MO, EO, AO)
+          })).catch((OO => {
+            console.error("Failed to check for custom texture pack", OO)
           })).then((() => {
-            SY.mark("phase_pack")
+            eO.mark("phase_pack")
           }));
-          BQ = YY;
-          const QY = qQ ? YY : (0, sY.loadWasmPlay)().catch((() => {})),
-            bY = WY;
-          WY = QY.then((() => bY))
-        }(0, xQ.k)(BQ);
-        const fQ = {
-          game: cY.gameNameWithVariation,
-          custom: qQ,
-          lobbyName: null !== (lY = cY.lobbyName) && void 0 !== lY ? lY : null,
-          direct: null !== cY.directJoinVmUrl && void 0 !== cY.directJoinVmUrl,
-          discord: null !== EY || (0, QQ.j)(cY.lobbyName),
-          adBeforeMatchmaking: void 0 !== kY && !0 === (null === (qY = OY.d[kY]) || void 0 === qY ? void 0 : qY.playAdBeforeMatchmaking),
-          afterAnother: null !== NY.current || (0, VQ.d)()
+          dy = OO;
+          const yO = ny ? OO : (0, XO.loadWasmPlay)().catch((() => {})),
+            EO = uO;
+          uO = yO.then((() => EO))
+        }(0, by.k)(dy);
+        const Vy = {
+          game: JO.gameNameWithVariation,
+          custom: ny,
+          lobbyName: null !== (kO = JO.lobbyName) && void 0 !== kO ? kO : null,
+          direct: null !== JO.directJoinVmUrl && void 0 !== JO.directJoinVmUrl,
+          discord: null !== xO || (0, yy.k)(JO.lobbyName),
+          adBeforeMatchmaking: void 0 !== MO && !0 === (null === (nO = TO.b[MO]) || void 0 === nO ? void 0 : nO.playAdBeforeMatchmaking),
+          afterAnother: null !== IO.current || (0, By.b)()
         };
-        (0, yQ.k)(null), (0, pQ.c)();
-        const CQ = void 0 === (oQ = fQ).game || oQ.custom || oQ.direct || oQ.discord || oQ.adBeforeMatchmaking || oQ.afterAnother ? null : () => {
-          (0, HQ.g)(function() {
-            var YY;
-            return null !== (YY = nY.g.playInputAt()) && void 0 !== YY ? YY : performance.now()
+        (0, Hy.k)(null), (0, Qy.b)();
+        const ty = void 0 === (gy = Vy).game || gy.custom || gy.direct || gy.discord || gy.adBeforeMatchmaking || gy.afterAnother ? null : () => {
+          (0, Ly.e)(function() {
+            var OO;
+            return null !== (OO = aO.g.playInputAt()) && void 0 !== OO ? OO : performance.now()
           }()),
-          function(YY, QY, bY, lY) {
-            const HY = (0, yQ.g)();
-            vY.matchmakingLibrariesPromise.then((YY => {
-              YY.loadGameAheadOfCode(QY, lY)
-            })).catch((() => {})), (0, yQ.k)({
-              key: (0, yQ.d)(YY, QY),
-              settled: Promise.all([vY.matchmakingLibrariesPromise, KY.userContextManager.getCurrentUserContext()]).then((lY => {
-                let [vY, qY] = lY;
-                if ((0, yQ.g)() !== HY) throw new ZQ;
-                return bY.mark("phase_ahead_sent"), vY.matchmakeForAhead(YY, QY, qY).then((YY => (bY.markAnswer("ahead", YY), YY)))
-              })).catch((YY => ({
-                result: YY instanceof ZQ ? GY.d.errorWithCode(YY.message, xY.l.REQUEST_TO_MATCHMAKING, {
+          function(OO, yO, EO, kO) {
+            const LO = (0, Hy.h)();
+            zO.matchmakingLibrariesPromise.then((OO => {
+              OO.loadGameAheadOfCode(yO, kO)
+            })).catch((() => {})), (0, Hy.k)({
+              key: (0, Hy.d)(OO, yO),
+              settled: Promise.all([zO.matchmakingLibrariesPromise, DO.userContextManager.getCurrentUserContext()]).then((kO => {
+                let [zO, nO] = kO;
+                if ((0, Hy.h)() !== LO) throw new hy;
+                return EO.mark("phase_ahead_sent"), zO.matchmakeForAhead(OO, yO, nO).then((OO => (EO.markAnswer("ahead", OO), OO)))
+              })).catch((OO => ({
+                result: OO instanceof hy ? KO.e.errorWithCode(OO.message, bO.n.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  iQ: !0
-                }) : GY.d.errorWithCode(String(YY), xY.l.REQUEST_TO_MATCHMAKING, {
-                  error: YY,
+                  xy: !0
+                }) : KO.e.errorWithCode(String(OO), bO.n.REQUEST_TO_MATCHMAKING, {
+                  error: OO,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(fQ.lobbyName, fQ.game, SY, AQ)
+          }(Vy.lobbyName, Vy.game, eO, cy)
         };
-        var oQ;
-        const KQ = null !== NY.current;
-        NY.current = null, (0, VQ.h)(null);
-        const eQ = () => {
-          TY || VY.gameBridge.latest("connectedGame").review ? (0, yY.navigateToHomePage)() : (IY.current = KQ, jY(-1))
+        var gy;
+        const Dy = null !== IO.current;
+        IO.current = null, (0, By.d)(null);
+        const Uy = () => {
+          WO || BO.gameBridge.latest("connectedGame").review ? (0, HO.navigateToHomePage)() : (YO.current = Dy, vO(-1))
         };
-        let DQ = !1;
-        const GQ = bY.pathname + bY.search,
-          AQ = () => !DQ && iY.current === GQ;
-        return (0, yQ.c)(WY, CQ, (YY => {
+        let Ry = !1;
+        const Ky = EO.pathname + EO.search,
+          cy = () => !Ry && iO.current === Ky;
+        return (0, Hy.b)(uO, ty, (OO => {
           let {
-            next: QY,
-            discordContext: bY
-          } = YY;
-          AQ() && (SY.mark("phase_gate"), "matchmake" === QY ? zQ(null !== bY && void 0 !== bY ? bY : cY.lobbyName, bY ? "classic" : cY.gameNameWithVariation, cY.directJoinVmUrl, SY).then((YY => {
-            if (null !== YY && AQ())
-              if (YY.isError()) {
-                var QY, bY;
-                const lY = YY.asError(),
-                  vY = null !== (QY = lY.debugResult.severity) && void 0 !== QY ? QY : "high";
-                if (DY.n.Rp("joinFailed", {
-                    step: null !== (bY = lY.code) && void 0 !== bY ? bY : null,
-                    severity: vY
-                  }), (0, FQ.b)(lY.debugResult.error)) return void FQ.c.reload();
-                if (lY.code === xY.l.SHADER_PACK) return void(0, lQ.c)(lY.message, jY);
-                const qY = HY.d.get("gameEntrySource"),
-                  BY = (0, uY.h)(),
-                  yY = lY.code === xY.l.INITIALISE_WEBGL ? (0, wY.b)() : null,
+            next: yO,
+            discordContext: EO
+          } = OO;
+          cy() && (eO.mark("phase_gate"), "matchmake" === yO ? oy(null !== EO && void 0 !== EO ? EO : JO.lobbyName, EO ? "classic" : JO.gameNameWithVariation, JO.directJoinVmUrl, eO).then((OO => {
+            if (null !== OO && cy())
+              if (OO.isError()) {
+                var yO, EO;
+                const kO = OO.asError(),
+                  zO = null !== (yO = kO.debugResult.severity) && void 0 !== yO ? yO : "high";
+                if (RO.l.Bh("joinFailed", {
+                    step: null !== (EO = kO.code) && void 0 !== EO ? EO : null,
+                    severity: zO
+                  }), (0, wy.d)(kO.debugResult.error)) return void wy.e.reload();
+                if (kO.code === bO.n.SHADER_PACK) return void(0, ky.d)(kO.message, vO);
+                const nO = LO.e.get("gameEntrySource"),
+                  dO = (0, lO.i)(),
+                  HO = kO.code === bO.n.INITIALISE_WEBGL ? (0, mO.b)() : null,
                   {
-                    error: FY
-                  } = lY.debugResult;
-                let KY;
-                if ((0, oY.b)(ZY, lY)) KY = Promise.resolve(!1);
-                else if (null !== yY) KY = (0, wY.i)(yY);
-                else if (FY instanceof gY.m) KY = (0, dY.c)(FY);
+                    error: wO
+                  } = kO.debugResult;
+                let DO;
+                if ((0, gO.c)(hO, kO)) DO = Promise.resolve(!1);
+                else if (null !== HO) DO = (0, mO.g)(HO);
+                else if (wO instanceof sO.h) DO = (0, jO.h)(wO);
                 else {
-                  let YY;
-                  switch (vY) {
+                  let OO;
+                  switch (zO) {
                     case "low":
-                      YY = "face-diagonal-mouth";
+                      OO = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      YY = "face-worried";
+                      OO = "face-worried";
                       break;
                     case "high":
-                      YY = "face-dizzy"
+                      OO = "face-dizzy"
                   }
-                  const QY = FY instanceof PQ.e;
-                  let bY = (0, fY.f)(lY.message);
-                  QY ? bY = ZY("general:gameFilesStalled") : lY.debugResult.gameServerUnreachable ? bY = ZY((0, LY.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, CY.f)(lY.debugResult.joinFailure) && (bY = ZY((0, CY.n)()));
-                  KY = pY.NotificationProvider.showPromptPopup({
-                    icon: YY,
-                    title: xY.G[lY.code],
-                    subtitle: (0, MY.jsxs)(MY.Fragment, {
-                      children: [bY, FY instanceof Error && !QY && (0, MY.jsx)("div", {
+                  const yO = wO instanceof Gy.f;
+                  let EO = (0, VO.e)(kO.message);
+                  yO ? EO = hO("general:gameFilesStalled") : kO.debugResult.gameServerUnreachable ? EO = hO((0, FO.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, tO.d)(kO.debugResult.joinFailure) && (EO = hO((0, tO.h)()));
+                  DO = QO.NotificationProvider.showPromptPopup({
+                    icon: OO,
+                    title: bO.E[kO.code],
+                    subtitle: (0, CO.jsxs)(CO.Fragment, {
+                      children: [EO, wO instanceof Error && !yO && (0, CO.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, MY.jsx)(hY.b, {
-                          errorString: FY.stack
+                        children: (0, CO.jsx)(pO.c, {
+                          errorString: wO.stack
                         })
                       })]
                     }),
-                    confirmText: ZY("general:tryAgain"),
-                    cancelText: ZY("general:cancel")
-                  }).getResult().then((YY => !0 === YY))
+                    confirmText: hO("general:tryAgain"),
+                    cancelText: hO("general:cancel")
+                  }).getResult().then((OO => !0 === OO))
                 }
-                KY.then((YY => {
-                  if (YY) {
-                    (0, HY.l)(qY);
-                    const YY = rQ(cY.gameNameWithVariation, cY.lobbyName, cY.review, BY);
-                    "low" === vY ? jY(YY) : (0, AY.reloadBloxd)(YY)
+                DO.then((OO => {
+                  if (OO) {
+                    (0, LO.n)(nO);
+                    const OO = Zy(JO.gameNameWithVariation, JO.lobbyName, JO.review, dO);
+                    "low" === zO ? vO(OO) : (0, cO.reloadBloxd)(OO)
                   }
-                })), VY.gameBridge.send("leaveGame", {
+                })), BO.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), eQ()
+                }), Uy()
               } else {
                 const {
-                  gameNameWithVariation: QY,
-                  lobbyName: bY
-                } = YY.getValue();
-                NY.current = {
-                  gameNameWithVariation: QY,
-                  lobbyName: bY
+                  gameNameWithVariation: yO,
+                  lobbyName: EO
+                } = OO.getValue();
+                IO.current = {
+                  gameNameWithVariation: yO,
+                  lobbyName: EO
                 };
-                const lY = rQ(QY, bY, cY.review);
-                jY(lY, {
+                const kO = Zy(yO, EO, JO.review);
+                vO(kO, {
                   replace: !0
                 })
               }
-          })).catch((YY => {
-            if (!AQ()) return;
-            DY.n.Rp("joinFailed", {
+          })).catch((OO => {
+            if (!cy()) return;
+            RO.l.Bh("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const QY = (0, uY.h)();
-            pY.NotificationProvider.showPromptPopup({
+            const yO = (0, lO.i)();
+            QO.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, MY.jsxs)(MY.Fragment, {
-                children: [ZY("homePage:pleaseCopyError"), (0, MY.jsx)("div", {
+              subtitle: (0, CO.jsxs)(CO.Fragment, {
+                children: [hO("homePage:pleaseCopyError"), (0, CO.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, MY.jsx)(hY.b, {
-                    errorString: YY.stack
+                  children: (0, CO.jsx)(pO.c, {
+                    errorString: OO.stack
                   })
                 })]
               }),
-              confirmText: ZY("general:tryAgain"),
-              cancelText: ZY("general:cancel")
-            }).getResult().then((YY => {
-              !0 === YY && (0, AY.reloadBloxd)(rQ(cY.gameNameWithVariation, cY.lobbyName, cY.review, QY))
-            })), eQ()
-          })) : "discordLogin" === QY ? ((0, PY.d)(), (0, yY.navigateToHomePage)()) : jY(-1))
-        }), AQ), () => {
-          DQ = !0
+              confirmText: hO("general:tryAgain"),
+              cancelText: hO("general:cancel")
+            }).getResult().then((OO => {
+              !0 === OO && (0, cO.reloadBloxd)(Zy(JO.gameNameWithVariation, JO.lobbyName, JO.review, yO))
+            })), Uy()
+          })) : "discordLogin" === yO ? ((0, GO.c)(), (0, HO.navigateToHomePage)()) : vO(-1))
+        }), cy), () => {
+          Ry = !0
         }
-      }), [FY, bY.search, bY.pathname, XY]), (0, qY.useEffect)((() => {
-        const YY = "inGame" === WY && (0, cY.l)();
-        EY.disableFullscreen && (0, jY.e)() ? (0, jY.m)() : EY.disableFullscreen || !(0, jY.i)() || YY || (0, jY.v)({
+      }), [wO, EO.search, EO.pathname, rO]), (0, nO.useEffect)((() => {
+        const OO = "inGame" === uO && (0, JO.o)();
+        xO.disableFullscreen && (0, vO.e)() ? (0, vO.g)() : xO.disableFullscreen || !(0, vO.f)() || OO || (0, vO.m)({
           automatic: !0
         })
-      }), [WY, EY]), (0, qY.useEffect)((() => {
-        "inGame" === WY && jQ()
-      }), [WY, EY]), (0, qY.useEffect)((() => {
-        if ("inGame" !== WY) return;
-        const YY = (0, KQ.z)(jQ),
-          QY = (0, DY.p)("appManagerUpdated|isTouchScreen", jQ),
-          bY = ((0, KQ.s)() && mQ(), (0, KQ.z)((YY => {
-            YY && mQ()
+      }), [uO, xO]), (0, nO.useEffect)((() => {
+        "inGame" === uO && vy()
+      }), [uO, xO]), (0, nO.useEffect)((() => {
+        if ("inGame" !== uO) return;
+        const OO = (0, Dy.p)(vy),
+          yO = (0, RO.n)("appManagerUpdated|isTouchScreen", vy),
+          EO = ((0, Dy.j)() && fy(), (0, Dy.p)((OO => {
+            OO && fy()
           })));
         return () => {
-          YY(), QY(), bY()
+          OO(), yO(), EO()
         }
-      }), [WY]);
-      const RY = function(YY) {
-          const QY = (0, HY.j)(YY),
-            [bY, lY] = (0, qY.useState)(0),
-            [vY, VY] = (0, qY.useState)(!1);
-          (0, BY.e)("gameJoined", (() => {
-            (0, HY.j)(HY.d.get("gameState")) && (lY((YY => YY + 1)), VY(!0))
-          })), (0, qY.useEffect)((() => {
-            QY || VY(!1)
-          }), [QY]);
-          const yY = "inGame" === YY;
+      }), [uO]);
+      const AO = function(OO) {
+          const yO = (0, LO.l)(OO),
+            [EO, kO] = (0, nO.useState)(0),
+            [zO, BO] = (0, nO.useState)(!1);
+          (0, dO.g)("gameJoined", (() => {
+            (0, LO.l)(LO.e.get("gameState")) && (kO((OO => OO + 1)), BO(!0))
+          })), (0, nO.useEffect)((() => {
+            yO || BO(!1)
+          }), [yO]);
+          const HO = "inGame" === OO;
           return {
-            mounted: yY || QY && vY,
-            shown: yY,
-            key: bY
+            mounted: HO || yO && zO,
+            shown: HO,
+            key: EO
           }
-        }(WY),
-        SY = function() {
-          const [, YY] = (0, qY.useState)(0);
-          return (0, qY.useEffect)((() => {
-            if (void 0 !== vY.JoinWaitPrewarm) return;
-            let QY = !0;
-            return vY.inGameUiLibrariesPromise.then((() => {
-              QY && YY((YY => YY + 1))
+        }(uO),
+        eO = function() {
+          const [, OO] = (0, nO.useState)(0);
+          return (0, nO.useEffect)((() => {
+            if (void 0 !== zO.JoinWaitPrewarm) return;
+            let yO = !0;
+            return zO.inGameUiLibrariesPromise.then((() => {
+              yO && OO((OO => OO + 1))
             }), (() => {})), () => {
-              QY = !1
+              yO = !1
             }
-          }), []), vY.JoinWaitPrewarm
+          }), []), zO.JoinWaitPrewarm
         }();
-      return (0, MY.jsxs)(MY.Fragment, {
-        children: [(0, HY.j)(WY) && void 0 !== SY && (0, MY.jsx)(SY, {}), RY.mounted && (0, MY.jsx)(vY.InGameUi, {
-          shown: RY.shown
-        }, RY.key)]
+      return (0, CO.jsxs)(CO.Fragment, {
+        children: [(0, LO.l)(uO) && void 0 !== eO && (0, CO.jsx)(eO, {}), AO.mounted && (0, CO.jsx)(zO.InGameUi, {
+          shown: AO.shown
+        }, AO.key)]
       })
     }
   },
-  12179: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => xY,
-      e: () => KY
+  11924: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => bO,
+      g: () => DO
     });
-    var lY = bY(720),
-      HY = bY(912),
-      vY = bY(753),
-      qY = bY(1354),
-      BY = bY(425),
-      VY = bY(2547),
-      yY = bY(2969),
-      pY = bY(1956),
-      ZY = bY(1776),
-      fY = bY(1447),
-      CY = bY(12170),
-      oY = bY(1968),
-      FY = bY(1991);
+    var kO = EO(685),
+      LO = EO(809),
+      zO = EO(699),
+      nO = EO(1213),
+      dO = EO(393),
+      BO = EO(2436),
+      HO = EO(2871),
+      QO = EO(1812),
+      hO = EO(1631),
+      VO = EO(1286),
+      tO = EO(11919),
+      gO = EO(1829),
+      wO = EO(1850);
 
-    function xY(YY, QY) {
-      const bY = !0 === QY.debugResult.gameRefused,
-        vY = bY || QY.code === lY.l.REQUEST_TO_MATCHMAKING ? (0, CY.o)(QY.message) : null;
-      if (null !== vY) return AY(YY, YY((0, CY.s)(vY)), YY(CY.p[vY])), !0;
-      if (bY) return async function(YY) {
+    function bO(OO, yO) {
+      const EO = !0 === yO.debugResult.gameRefused,
+        zO = EO || yO.code === kO.n.REQUEST_TO_MATCHMAKING ? (0, tO.l)(yO.message) : null;
+      if (null !== zO) return cO(OO, OO((0, tO.r)(zO)), OO(tO.n[zO])), !0;
+      if (EO) return async function(OO) {
         const {
-          gameNameWithVariation: QY,
-          lobbyName: bY,
-          shownLobbyName: lY
-        } = VY.gameBridge.latest("connectedGame"), HY = "classic" === QY && (0, BY.x)(bY) ? lY : await (0, yY.f)(YY, QY, bY);
-        return "" !== HY ? YY("general:cantJoinGame", {
-          game: HY
-        }) : YY("general:cantJoinThisGame")
-      }(YY).then((bY => {
-        AY(YY, bY, QY.message)
+          gameNameWithVariation: yO,
+          lobbyName: EO,
+          shownLobbyName: kO
+        } = BO.gameBridge.latest("connectedGame"), LO = "classic" === yO && (0, dO.z)(EO) ? kO : await (0, HO.e)(OO, yO, EO);
+        return "" !== LO ? OO("general:cantJoinGame", {
+          game: LO
+        }) : OO("general:cantJoinThisGame")
+      }(OO).then((EO => {
+        cO(OO, EO, yO.message)
       })), !0;
       const {
-        joinFailure: qY
-      } = QY.debugResult, pY = "refused" === (null === qY || void 0 === qY ? void 0 : qY.at) ? qY.code : null;
-      return pY === HY.e.reviewLobbyEmpty.code ? (AY(YY, YY("general:cantJoinThisGame"), HY.e.reviewLobbyEmpty.text), !0) : pY === HY.e.schematicNotPublished.code ? (async function(YY, QY) {
-        const bY = eY(),
-          lY = await GY(bY);
-        if (null === lY || lY.gamePublished || !await async function(YY) {
-            const QY = await fY.userContextManager.getCurrentUserContext();
-            return !QY.playerHasRank("developer") || QY.getPlayerName() === YY.owner.name
-          }(lY)) return void AY(YY, YY("general:cantJoinThisGame"), QY);
-        await DY(YY, "rocket-launch", YY("studio:gameNotPublishedTitle", {
-          game: lY.name
-        }), YY("studio:publishInStudio"), bY)
-      }(YY, QY.message), !0) : (pY === HY.e.schematicBanned.code || pY === HY.e.customGameTakenDown.code) && (GY(eY()).then((QY => {
-        KY(YY, QY)
+        joinFailure: nO
+      } = yO.debugResult, QO = "refused" === (null === nO || void 0 === nO ? void 0 : nO.at) ? nO.code : null;
+      return QO === LO.e.reviewLobbyEmpty.code ? (cO(OO, OO("general:cantJoinThisGame"), LO.e.reviewLobbyEmpty.text), !0) : QO === LO.e.schematicNotPublished.code ? (async function(OO, yO) {
+        const EO = UO(),
+          kO = await KO(EO);
+        if (null === kO || kO.gamePublished || !await async function(OO) {
+            const yO = await VO.userContextManager.getCurrentUserContext();
+            return !yO.playerHasRank("developer") || yO.getPlayerName() === OO.owner.name
+          }(kO)) return void cO(OO, OO("general:cantJoinThisGame"), yO);
+        await RO(OO, "rocket-launch", OO("studio:gameNotPublishedTitle", {
+          game: kO.name
+        }), OO("studio:publishInStudio"), EO)
+      }(OO, yO.message), !0) : (QO === LO.e.schematicBanned.code || QO === LO.e.customGameTakenDown.code) && (KO(UO()).then((yO => {
+        DO(OO, yO)
       })), !0)
     }
 
-    function KY(YY, QY) {
-      !0 !== (null === QY || void 0 === QY ? void 0 : QY.takenDown) ? AY(YY, YY("general:cantJoinThisGame"), HY.e.customGameTakenDown.text) : DY(YY, "lock", YY("studio:gameTakenDownTitle", {
-        game: QY.name
-      }), YY("studio:viewInStudio"), QY.schematicId)
+    function DO(OO, yO) {
+      !0 !== (null === yO || void 0 === yO ? void 0 : yO.takenDown) ? cO(OO, OO("general:cantJoinThisGame"), LO.e.customGameTakenDown.text) : RO(OO, "lock", OO("studio:gameTakenDownTitle", {
+        game: yO.name
+      }), OO("studio:viewInStudio"), yO.schematicId)
     }
 
-    function eY() {
-      return (0, vY.x)(VY.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function UO() {
+      return (0, zO.r)(BO.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function DY(YY, QY, bY, lY, HY) {
-      !0 === await ZY.NotificationProvider.showPromptPopup({
-        icon: QY,
-        title: bY,
-        confirmText: lY,
-        cancelText: YY("general:cancel")
-      }).getResult() && (0, oY.navigatePreserveSearch)((0, FY.u)((0, qY.e)(HY), "manage"))
+    async function RO(OO, yO, EO, kO, LO) {
+      !0 === await hO.NotificationProvider.showPromptPopup({
+        icon: yO,
+        title: EO,
+        confirmText: kO,
+        cancelText: OO("general:cancel")
+      }).getResult() && (0, gO.navigatePreserveSearch)((0, wO.r)((0, nO.d)(LO), "manage"))
     }
-    async function GY(YY) {
+    async function KO(OO) {
       try {
-        return await pY.c.getGame(await fY.userContextManager.getCurrentUserContext(), YY, !0)
-      } catch (QY) {
-        return (0, pY.d)(QY) || console.error(`Failed to get game ${YY}`, QY), null
+        return await QO.d.getGame(await VO.userContextManager.getCurrentUserContext(), OO, !0)
+      } catch (yO) {
+        return (0, QO.g)(yO) || console.error(`Failed to get game ${OO}`, yO), null
       }
     }
 
-    function AY(YY, QY, bY) {
-      ZY.NotificationProvider.showPromptPopup({
+    function cO(OO, yO, EO) {
+      hO.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: QY,
-        subtitle: bY,
-        confirmText: YY("general:ok"),
+        title: yO,
+        subtitle: EO,
+        confirmText: OO("general:ok"),
         cancelText: ""
       })
     }
   },
-  12185: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => FY,
-      e: () => oY,
-      h: () => CY,
-      j: () => fY
+  11930: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => wO,
+      f: () => gO,
+      i: () => tO,
+      j: () => VO
     });
-    const lY = {
+    const kO = {
       reason: "matchNotKept"
     };
-    const HY = "replays/m/",
-      vY = "A-Za-z0-9_",
-      qY = new RegExp(`^${HY.replace(/\//g,"\\/")}\\d{8}\\/[${vY}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var BY = bY(720),
-      VY = bY(1956),
-      yY = bY(118),
-      pY = bY(1447),
-      ZY = bY(12191);
+    const LO = "replays/m/",
+      zO = "A-Za-z0-9_",
+      nO = new RegExp(`^${LO.replace(/\//g,"\\/")}\\d{8}\\/[${zO}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var dO = EO(685),
+      BO = EO(1812),
+      HO = EO(104),
+      QO = EO(1286),
+      hO = EO(11939);
 
-    function fY() {
-      const YY = yY.currentUrl.getSearchParam(yY.MATCH_REPLAY_PARAM);
-      return null === YY ? null : (yY.currentUrl.removeSearchParam(yY.MATCH_REPLAY_PARAM), function(YY) {
-        return "string" === typeof YY && qY.test(YY)
-      }(YY) ? YY : null)
+    function VO() {
+      const OO = HO.currentUrl.getSearchParam(HO.MATCH_REPLAY_PARAM);
+      return null === OO ? null : (HO.currentUrl.removeSearchParam(HO.MATCH_REPLAY_PARAM), function(OO) {
+        return "string" === typeof OO && nO.test(OO)
+      }(OO) ? OO : null)
     }
 
-    function CY() {
-      return yY.currentUrl.getSearchParam(yY.MATCH_REPLAY_PARAM)
+    function tO() {
+      return HO.currentUrl.getSearchParam(HO.MATCH_REPLAY_PARAM)
     }
 
-    function oY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CY();
-      if (null === QY) return YY;
-      const bY = new URL(YY, window.location.origin);
-      return bY.searchParams.set(yY.MATCH_REPLAY_PARAM, QY), bY.pathname + bY.search + bY.hash
+    function gO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tO();
+      if (null === yO) return OO;
+      const EO = new URL(OO, window.location.origin);
+      return EO.searchParams.set(HO.MATCH_REPLAY_PARAM, yO), EO.pathname + EO.search + EO.hash
     }
-    async function FY(YY) {
-      (0, ZY.k)(ZY.e.matchDownloading);
+    async function wO(OO) {
+      (0, hO.i)(hO.c.matchDownloading);
       try {
         return {
-          bytes: await VY.c.getMatchReplay(await pY.userContextManager.getCurrentUserContext(), YY),
+          bytes: await BO.d.getMatchReplay(await QO.userContextManager.getCurrentUserContext(), OO),
           source: {
-            fileName: YY.slice(YY.lastIndexOf("/") + 1)
+            fileName: OO.slice(OO.lastIndexOf("/") + 1)
           }
         }
-      } catch (bY) {
-        const YY = bY instanceof BY.d && 435 === bY.httpCode && ("object" === typeof(QY = bY.responseBody) && null !== QY && QY.reason === lY.reason) ? ZY.e.matchNotKept : ZY.e.matchDownloadFailed;
-        throw new Error(YY.text, {
-          cause: bY
+      } catch (EO) {
+        const OO = EO instanceof dO.b && 435 === EO.httpCode && ("object" === typeof(yO = EO.responseBody) && null !== yO && yO.reason === kO.reason) ? hO.c.matchNotKept : hO.c.matchDownloadFailed;
+        throw new Error(OO.text, {
+          cause: EO
         })
       } finally {
-        (0, ZY.i)(ZY.e.matchDownloading)
+        (0, hO.f)(hO.c.matchDownloading)
       }
-      var QY
+      var yO
     }
   },
-  12191: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      i: () => yY,
-      k: () => pY,
-      l: () => VY
+  11939: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => nO,
+      f: () => HO,
+      i: () => QO,
+      k: () => BO
     });
-    var lY = bY(18);
-    const HY = 1500,
-      vY = 1e3,
-      qY = {
+    var kO = EO(24);
+    const LO = 1500,
+      zO = 1e3,
+      nO = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -857,160 +857,160 @@ export const modules = {
           type: "Error"
         }
       },
-      BY = new Set(Object.values(qY).filter((YY => "Error" === YY.type)).map((YY => YY.text)));
+      dO = new Set(Object.values(nO).filter((OO => "Error" === OO.type)).map((OO => OO.text)));
 
-    function VY(YY) {
-      return YY instanceof Error && BY.has(YY.message) ? YY.message : void 0
+    function BO(OO) {
+      return OO instanceof Error && dO.has(OO.message) ? OO.message : void 0
     }
 
-    function yY(YY) {
-      lY.n.Rp("hideBottomMessage", YY.text)
+    function HO(OO) {
+      kO.l.Bh("hideBottomMessage", OO.text)
     }
 
-    function pY(YY) {
-      var QY;
-      const bY = null !== (QY = YY.timeoutMs) && void 0 !== QY ? QY : "Error" === YY.type ? HY : vY;
-      lY.n.Rp("showBottomMessage", {
-        message: YY.text,
-        timeoutLength: bY,
-        type: YY.type
+    function QO(OO) {
+      var yO;
+      const EO = null !== (yO = OO.timeoutMs) && void 0 !== yO ? yO : "Error" === OO.type ? LO : zO;
+      kO.l.Bh("showBottomMessage", {
+        message: OO.text,
+        timeoutLength: EO,
+        type: OO.type
       })
     }
   },
-  12228: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => VY,
-      f: () => qY,
-      i: () => BY,
-      k: () => vY
+  11979: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => BO,
+      f: () => nO,
+      g: () => dO,
+      k: () => zO
     });
-    let lY = Promise.resolve(),
-      HY = !1;
+    let kO = Promise.resolve(),
+      LO = !1;
 
-    function vY(YY) {
-      lY = YY, HY = !1;
-      const QY = () => {
-        lY === YY && (HY = !1)
+    function zO(OO) {
+      kO = OO, LO = !1;
+      const yO = () => {
+        kO === OO && (LO = !1)
       };
-      YY.then(QY, QY)
+      OO.then(yO, yO)
     }
 
-    function qY() {
-      return lY
+    function nO() {
+      return kO
     }
 
-    function BY() {
-      HY = !0
+    function dO() {
+      LO = !0
     }
 
-    function VY() {
-      return HY
+    function BO() {
+      return LO
     }
   },
-  12170: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => vY,
-      f: () => VY,
-      j: () => qY,
-      n: () => pY,
-      o: () => ZY,
-      p: () => CY,
-      s: () => fY
+  11919: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => zO,
+      d: () => BO,
+      f: () => nO,
+      h: () => QO,
+      l: () => hO,
+      n: () => tO,
+      r: () => VO
     });
-    var lY = bY(912),
-      HY = bY(6793);
+    var kO = EO(809),
+      LO = EO(6594);
 
-    function vY(YY) {
-      return qY(YY) === lY.e.gameOrPluginOnPlayerAuthRejected.code
+    function zO(OO) {
+      return nO(OO) === kO.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function qY(YY) {
-      return "object" === typeof YY && null !== YY ? YY.code : void 0
+    function nO(OO) {
+      return "object" === typeof OO && null !== OO ? OO.code : void 0
     }
-    const BY = new Set([lY.e.failedConnectionArgs.code, lY.e.failedConnectionArgs2.code, lY.e.failedConnectionArgs4.code, lY.e.failedConnectionArgs5.code]);
+    const dO = new Set([kO.e.failedConnectionArgs.code, kO.e.failedConnectionArgs2.code, kO.e.failedConnectionArgs4.code, kO.e.failedConnectionArgs5.code]);
 
-    function VY(YY) {
-      return "refused" === (null === YY || void 0 === YY ? void 0 : YY.at) && BY.has(YY.code)
+    function BO(OO) {
+      return "refused" === (null === OO || void 0 === OO ? void 0 : OO.at) && dO.has(OO.code)
     }
-    let yY = 0;
+    let HO = 0;
 
-    function pY() {
-      return yY++, 1 === yY ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function ZY(YY) {
-      var QY;
-      return null !== (QY = Object.keys(HY.d).find((QY => HY.d[QY] === YY))) && void 0 !== QY ? QY : null
+    function QO() {
+      return HO++, 1 === HO ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function fY(YY) {
-      return "notWhitelisted" === YY ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function hO(OO) {
+      var yO;
+      return null !== (yO = Object.keys(LO.d).find((yO => LO.d[yO] === OO))) && void 0 !== yO ? yO : null
     }
-    const CY = {
+
+    function VO(OO) {
+      return "notWhitelisted" === OO ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const tO = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  12235: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => qY
+  11985: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => nO
     });
-    var lY = bY(16),
-      HY = bY(1192),
-      vY = bY(105);
+    var kO = EO(21),
+      LO = EO(1069),
+      zO = EO(92);
 
-    function qY() {
-      const YY = lY.d.get("clientEscMenuOptions");
-      return lY.d.get("isTouchScreen") || (0, vY.isMobile)() ? (0, HY.v)(YY) : YY.mouseSensitivity
+    function nO() {
+      const OO = kO.e.get("clientEscMenuOptions");
+      return kO.e.get("isTouchScreen") || (0, zO.isMobile)() ? (0, LO.n)(OO) : OO.mouseSensitivity
     }
   },
-  12164: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => yY,
-      f: () => VY
+  11910: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => HO,
+      e: () => BO
     });
-    var lY = bY(446);
+    var kO = EO(404);
 
-    function HY(YY) {
-      if (!YY.startsWith("{")) return YY;
-      let QY;
+    function LO(OO) {
+      if (!OO.startsWith("{")) return OO;
+      let yO;
       try {
-        QY = JSON.parse(YY)
+        yO = JSON.parse(OO)
       } catch {
-        return YY
+        return OO
       }
-      return function(YY) {
-        if (null === (0, lY._d)(YY)) return !1;
+      return function(OO) {
+        if (null === (0, kO.zd)(OO)) return !1;
         const {
-          params: QY
-        } = YY;
-        return void 0 === QY || "object" === typeof QY && null !== QY && Object.values(QY).every((YY => "string" === typeof YY))
-      }(QY) ? QY : YY
+          params: yO
+        } = OO;
+        return void 0 === yO || "object" === typeof yO && null !== yO && Object.values(yO).every((OO => "string" === typeof OO))
+      }(yO) ? yO : OO
     }
-    var vY = bY(1517),
-      qY = bY(1561);
+    var zO = EO(1358),
+      nO = EO(1400);
 
-    function BY(YY) {
-      return (0, vY.w)(qY.g.get().getCurrentLanguageCode(), YY.translationKey, YY.params)
-    }
-
-    function VY(YY) {
-      const QY = HY(YY);
-      return "string" === typeof QY ? QY : BY(QY)
+    function dO(OO) {
+      return (0, zO.x)(nO.d.get().getCurrentLanguageCode(), OO.translationKey, OO.params)
     }
 
-    function yY(YY) {
-      const QY = HY(YY);
-      return "string" === typeof QY ? QY : BY({
+    function BO(OO) {
+      const yO = LO(OO);
+      return "string" === typeof yO ? yO : dO(yO)
+    }
+
+    function HO(OO) {
+      const yO = LO(OO);
+      return "string" === typeof yO ? yO : dO({
         translationKey: "moderation:kicked",
         params: {
-          reason: BY(QY)
+          reason: dO(yO)
         }
       })
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

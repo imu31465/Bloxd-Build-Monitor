@@ -1,30 +1,30 @@
 export const id = 76;
 export const ids = [76];
 export const modules = {
-  55806: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      startPageTexturePackFeed: () => qY
+  55484: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      startPageTexturePackFeed: () => nO
     });
-    var lY = bY(1521),
-      HY = bY(29),
-      vY = bY(55800);
+    var kO = EO(1363),
+      LO = EO(32),
+      zO = EO(55471);
 
-    function qY(YY, QY) {
-      const bY = new vY.e({
-        store: HY.h,
-        warn: YY,
-        oneShot: QY,
-        fetchLatest: async YY => {
-          const QY = await fetch(`${lY.clientSideServerUrls.texturePackUrl}/${YY}.json`, {
+    function nO(OO, yO) {
+      const EO = new zO.d({
+        store: LO.g,
+        warn: OO,
+        oneShot: yO,
+        fetchLatest: async OO => {
+          const yO = await fetch(`${kO.clientSideServerUrls.texturePackUrl}/${OO}.json`, {
             cache: "reload"
           });
-          if (!QY.ok) throw new Error(`fetching texture pack ${YY} answered HTTP ${QY.status}`);
-          return await QY.json()
+          if (!yO.ok) throw new Error(`fetching texture pack ${OO} answered HTTP ${yO.status}`);
+          return await yO.json()
         }
       });
-      return (0, vY.h)(bY), bY
+      return (0, zO.e)(EO), EO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

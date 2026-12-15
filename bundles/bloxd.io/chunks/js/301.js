@@ -1,141 +1,141 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  41240: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => cY
+  40915: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => JO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(1976),
-      BY = bY(1379),
-      VY = bY(131),
-      yY = bY(1517),
-      pY = bY(2566),
-      ZY = bY(1900),
-      fY = bY(1968),
-      CY = bY(6248),
-      oY = bY(1813),
-      FY = bY(6173),
-      xY = bY(1418);
-    const KY = 2;
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(1836),
+      dO = EO(1226),
+      BO = EO(111),
+      HO = EO(1358),
+      QO = EO(2456),
+      hO = EO(1768),
+      VO = EO(1829),
+      tO = EO(6109),
+      gO = EO(1674),
+      wO = EO(6040),
+      bO = EO(1265);
+    const DO = 2;
 
-    function eY(YY) {
-      return "firstPartyGame" === YY.type ? {
+    function UO(OO) {
+      return "firstPartyGame" === OO.type ? {
         type: "game",
-        gameNameWithVariation: YY.gameNameWithVariation
+        gameNameWithVariation: OO.gameNameWithVariation
       } : {
         type: "preview",
-        preview: YY.preview
+        preview: OO.preview
       }
     }
 
-    function DY(YY) {
+    function RO(OO) {
       let {
-        game: QY,
-        showPlaceholder: bY
-      } = YY;
-      return null !== QY ? (0, xY.jsx)(FY.f, {
-        source: eY(QY),
+        game: yO,
+        showPlaceholder: EO
+      } = OO;
+      return null !== yO ? (0, bO.jsx)(wO.d, {
+        source: UO(yO),
         gameWidth: "100%",
         useLongRatio: !0,
         entrySource: "customGamePlace"
-      }) : bY ? (0, xY.jsx)(FY.e, {
+      }) : EO ? (0, bO.jsx)(wO.c, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function GY(YY) {
-      var QY;
+    function KO(OO) {
+      var yO;
       let {
-        category: bY,
-        title: lY,
-        tintColour: HY,
-        layout: vY,
-        gameCount: qY,
-        games: BY,
-        landscape: VY = !1
-      } = YY;
-      const yY = null !== (QY = null === BY || void 0 === BY ? void 0 : BY.slice(0, qY)) && void 0 !== QY ? QY : [],
-        pY = {
-          "--custom-game-place-tint": HY
+        category: EO,
+        title: kO,
+        tintColour: LO,
+        layout: zO,
+        gameCount: nO,
+        games: dO,
+        landscape: BO = !1
+      } = OO;
+      const HO = null !== (yO = null === dO || void 0 === dO ? void 0 : dO.slice(0, nO)) && void 0 !== yO ? yO : [],
+        QO = {
+          "--custom-game-place-tint": LO
         },
-        ZY = vY.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        CY = vY.bigTiles ? 1 : KY;
-      return (0, xY.jsxs)("div", {
+        hO = zO.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        tO = zO.bigTiles ? 1 : DO;
+      return (0, bO.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: pY,
-        children: [(0, xY.jsx)("h2", {
+        style: QO,
+        children: [(0, bO.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, xY.jsxs)(fY.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(bY)}`,
+          children: (0, bO.jsxs)(VO.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(EO)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, xY.jsx)("span", {
-              children: lY
-            }), (0, xY.jsx)(oY.e, {
+            children: [(0, bO.jsx)("span", {
+              children: kO
+            }), (0, bO.jsx)(gO.c, {
               name: "arrow-up"
             })]
           })
-        }), (0, xY.jsx)("div", {
+        }), (0, bO.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${VY?vY.columnCount:CY}, ${VY?ZY:"minmax(0, 1fr)"})`,
-            rowGap: VY && vY.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${BO?zO.columnCount:tO}, ${BO?hO:"minmax(0, 1fr)"})`,
+            rowGap: BO && zO.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: qY
-          }, ((YY, QY) => {
-            var bY;
-            return (0, xY.jsx)(DY, {
-              game: null !== (bY = yY[QY]) && void 0 !== bY ? bY : null,
-              showPlaceholder: !BY
-            }, QY)
+            length: nO
+          }, ((OO, yO) => {
+            var EO;
+            return (0, bO.jsx)(RO, {
+              game: null !== (EO = HO[yO]) && void 0 !== EO ? EO : null,
+              showPlaceholder: !dO
+            }, yO)
           }))
         })]
       })
     }
-    const AY = {
-      parkourPlace: YY => (0, xY.jsxs)("div", {
+    const cO = {
+      parkourPlace: OO => (0, bO.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, xY.jsxs)("div", {
+        children: [(0, bO.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, xY.jsxs)("div", {
+          children: [(0, bO.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, xY.jsxs)("div", {
+            children: [(0, bO.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [YY(0), YY(2)]
-            }), YY(1)]
-          }), YY(4)]
-        }), (0, xY.jsxs)("div", {
+              children: [OO(0), OO(2)]
+            }), OO(1)]
+          }), OO(4)]
+        }), (0, bO.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [YY(3), YY(5)]
+          children: [OO(3), OO(5)]
         })]
       }),
-      holidayPlace: YY => (0, xY.jsx)("div", {
+      holidayPlace: OO => (0, bO.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, xY.jsxs)("div", {
+        children: (0, bO.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [YY(0), YY(1)]
+          children: [OO(0), OO(1)]
         })
       })
     };
 
-    function LY(YY) {
+    function FO(OO) {
       let {
-        place: QY,
-        categories: bY
-      } = YY;
-      return AY[QY]((YY => {
-        const QY = bY[YY];
-        return (0, xY.jsx)(GY, {
-          ...QY,
+        place: yO,
+        categories: EO
+      } = OO;
+      return cO[yO]((OO => {
+        const yO = EO[OO];
+        return (0, bO.jsx)(KO, {
+          ...yO,
           landscape: !0
-        }, QY.id)
+        }, yO.id)
       }))
     }
-    const mY = {
+    const fO = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -156,364 +156,364 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var PY = bY(1436),
-      rY = bY(41228);
-    const jY = !1;
+    var GO = EO(1280),
+      ZO = EO(40901);
+    const vO = !1;
 
-    function cY() {
-      var YY;
+    function JO() {
+      var OO;
       const {
-        t: QY
-      } = (0, yY.B)(), bY = (0, qY.B)(), lY = (0, PY.t)(), oY = (0, CY.c)({
+        t: yO
+      } = (0, HO.B)(), EO = (0, nO.z)(), kO = (0, GO.m)(), gO = (0, tO.e)({
         refresh: !0
-      }), FY = function(YY) {
-        const [QY, bY] = (0, vY.useState)((() => Date.now())), lY = (0, BY.p)(YY) ? (0, BY.j)(YY, QY) : null;
-        return (0, vY.useEffect)((() => {
-          if (null === lY) return;
-          const YY = setTimeout((() => {
-            bY(Date.now())
-          }), Math.min(lY, pY.b));
+      }), wO = function(OO) {
+        const [yO, EO] = (0, zO.useState)((() => Date.now())), kO = (0, dO.t)(OO) ? (0, dO.g)(OO, yO) : null;
+        return (0, zO.useEffect)((() => {
+          if (null === kO) return;
+          const OO = setTimeout((() => {
+            EO(Date.now())
+          }), Math.min(kO, QO.e));
           return () => {
-            clearTimeout(YY)
+            clearTimeout(OO)
           }
-        }), [lY]), jY && (0, BY.p)(YY) ? (0, BY.o)(YY, QY) : null
-      }(bY.customGamePlace), KY = bY.customGamePlace;
-      if (!(0, BY.p)(KY)) return (0, xY.jsx)(fY.NavigatePreserveSearch, {
+        }), [kO]), vO && (0, dO.t)(OO) ? (0, dO.p)(OO, yO) : null
+      }(EO.customGamePlace), DO = EO.customGamePlace;
+      if (!(0, dO.t)(DO)) return (0, bO.jsx)(VO.NavigatePreserveSearch, {
         to: "/"
       });
-      const eY = VY.d[KY],
-        DY = BY.d[KY],
-        AY = null !== (YY = null === oY || void 0 === oY ? void 0 : oY[KY]) && void 0 !== YY ? YY : null,
-        cY = mY[KY],
-        hY = DY.map(((YY, bY) => {
-          var lY;
+      const UO = BO.b[DO],
+        RO = dO.c[DO],
+        cO = null !== (OO = null === gO || void 0 === gO ? void 0 : gO[DO]) && void 0 !== OO ? OO : null,
+        JO = fO[DO],
+        pO = RO.map(((OO, EO) => {
+          var kO;
           return {
-            id: YY.id,
-            category: YY.category,
-            title: QY(YY.displayTranslationKey),
-            tintColour: YY.tintColour,
-            layout: cY[bY],
-            gameCount: YY.maxGames,
-            games: null !== (lY = null === AY || void 0 === AY ? void 0 : AY[YY.id]) && void 0 !== lY ? lY : null
+            id: OO.id,
+            category: OO.category,
+            title: yO(OO.displayTranslationKey),
+            tintColour: OO.tintColour,
+            layout: JO[EO],
+            gameCount: OO.maxGames,
+            games: null !== (kO = null === cO || void 0 === cO ? void 0 : cO[OO.id]) && void 0 !== kO ? kO : null
           }
         }));
-      return (0, xY.jsxs)("div", {
-        className: HY()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === KY
+      return (0, bO.jsxs)("div", {
+        className: LO()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === DO
         }),
-        children: [(0, xY.jsx)("div", {
+        children: [(0, bO.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${KY}/${eY.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${DO}/${UO.largePicture}.png)`
           }
-        }), (0, xY.jsx)("h1", {
+        }), (0, bO.jsx)("h1", {
           className: "VisuallyHidden",
-          children: QY(eY.title)
-        }), (0, xY.jsx)("div", {
+          children: yO(UO.title)
+        }), (0, bO.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, xY.jsx)(ZY.c, {
-            onClick: () => (0, fY.navigatePreserveSearch)("/"),
-            children: QY("homePage:backToGames")
+          children: (0, bO.jsx)(hO.c, {
+            onClick: () => (0, VO.navigatePreserveSearch)("/"),
+            children: yO("homePage:backToGames")
           })
-        }), !lY && (0, xY.jsx)(LY, {
-          place: KY,
-          categories: hY
-        }), lY && (0, xY.jsx)("div", {
-          className: HY()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: hY.map((YY => (0, xY.jsx)(GY, {
-            ...YY
-          }, YY.id)))
-        }), null !== FY && (0, xY.jsx)(rY.c, {
-          eventName: FY,
+        }), !kO && (0, bO.jsx)(FO, {
+          place: DO,
+          categories: pO
+        }), kO && (0, bO.jsx)("div", {
+          className: LO()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: pO.map((OO => (0, bO.jsx)(KO, {
+            ...OO
+          }, OO.id)))
+        }), null !== wO && (0, bO.jsx)(ZO.e, {
+          eventName: wO,
           inPlace: !0
         })]
       })
     }
   },
-  41228: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => GY
+  40901: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => KO
     });
-    var lY = bY(1587),
-      HY = bY(1388),
-      vY = bY(1391),
-      qY = bY.n(vY),
-      BY = bY(64),
-      VY = bY(1956),
-      yY = bY(4801),
-      pY = bY(1517),
-      ZY = bY(3937),
-      fY = bY(1914),
-      CY = bY(4734),
-      oY = bY(4476),
-      FY = bY(4846),
-      xY = bY(1440),
-      KY = bY(1418);
-    const eY = 15e3,
-      DY = 2500;
+    var kO = EO(1431),
+      LO = EO(1228),
+      zO = EO(1230),
+      nO = EO.n(zO),
+      dO = EO(58),
+      BO = EO(1812),
+      HO = EO(4684),
+      QO = EO(1358),
+      hO = EO(3875),
+      VO = EO(1772),
+      tO = EO(4626),
+      gO = EO(4358),
+      wO = EO(4740),
+      bO = EO(1284),
+      DO = EO(1265);
+    const UO = 15e3,
+      RO = 2500;
 
-    function GY(YY) {
-      var QY;
+    function KO(OO) {
+      var yO;
       let {
-        eventName: bY,
-        inPlace: vY = !1,
-        children: GY
-      } = YY;
+        eventName: EO,
+        inPlace: zO = !1,
+        children: KO
+      } = OO;
       const {
-        t: LY
-      } = (0, pY.B)(), mY = HY.e[bY], [PY, rY] = (0, BY.useState)((() => Date.now() >= mY.endsAt.getTime())), [jY, cY] = (0, BY.useState)("overall"), hY = function(YY, QY) {
+        t: FO
+      } = (0, QO.B)(), fO = LO.g[EO], [GO, ZO] = (0, dO.useState)((() => Date.now() >= fO.endsAt.getTime())), [vO, JO] = (0, dO.useState)("overall"), pO = function(OO, yO) {
         const {
-          userContext: bY,
-          isUserContextUpdating: lY
-        } = (0, xY.c)(), HY = `${YY}:${QY}`, [vY, qY] = (0, BY.useState)({
-          requestKey: HY,
+          userContext: EO,
+          isUserContextUpdating: kO
+        } = (0, bO.d)(), LO = `${OO}:${yO}`, [zO, nO] = (0, dO.useState)({
+          requestKey: LO,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, BY.useEffect)((() => {
-          if (lY) return;
-          let vY, BY = !1;
-          const yY = async () => {
+        return (0, dO.useEffect)((() => {
+          if (kO) return;
+          let zO, dO = !1;
+          const HO = async () => {
             if ("visible" === document.visibilityState) try {
-              const lY = await VY.c.getGameEventLeaderboard(bY, {
-                event: YY,
-                scope: QY
+              const kO = await BO.d.getGameEventLeaderboard(EO, {
+                event: OO,
+                scope: yO
               });
-              BY || qY({
-                requestKey: HY,
+              dO || nO({
+                requestKey: LO,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: lY
+                  leaderboard: kO
                 }
               })
             } catch {
-              BY || qY((YY => YY.requestKey === HY && "loaded" === YY.leaderboard.status ? YY : {
-                requestKey: HY,
+              dO || nO((OO => OO.requestKey === LO && "loaded" === OO.leaderboard.status ? OO : {
+                requestKey: LO,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            BY || (vY = setTimeout(yY, eY))
+            dO || (zO = setTimeout(HO, UO))
           };
-          return yY(), () => {
-            BY = !0, clearTimeout(vY)
+          return HO(), () => {
+            dO = !0, clearTimeout(zO)
           }
-        }), [YY, QY, HY, bY, lY]), vY.requestKey === HY ? vY.leaderboard : {
+        }), [OO, yO, LO, EO, kO]), zO.requestKey === LO ? zO.leaderboard : {
           status: "loading"
         }
-      }(bY, jY), wY = function(YY) {
-        const QY = (0, BY.useRef)(null),
-          bY = (0, BY.useRef)(0),
-          lY = (0, BY.useRef)(),
-          [HY, vY] = (0, BY.useState)({});
-        return (0, BY.useEffect)((() => {
-          const HY = null === YY || void 0 === YY ? void 0 : YY.entries;
-          if (!HY) return;
-          const qY = new Map(HY.map((YY => [YY.player.name, YY.value]))),
-            BY = QY.current;
-          if (QY.current = qY, null === BY) return;
-          const VY = {};
-          for (const [YY, QY] of qY) {
-            const lY = BY.get(YY);
-            void 0 !== lY && QY > lY && (VY[YY] = {
-              amount: QY - lY,
-              key: bY.current++
+      }(EO, vO), mO = function(OO) {
+        const yO = (0, dO.useRef)(null),
+          EO = (0, dO.useRef)(0),
+          kO = (0, dO.useRef)(),
+          [LO, zO] = (0, dO.useState)({});
+        return (0, dO.useEffect)((() => {
+          const LO = null === OO || void 0 === OO ? void 0 : OO.entries;
+          if (!LO) return;
+          const nO = new Map(LO.map((OO => [OO.player.name, OO.value]))),
+            dO = yO.current;
+          if (yO.current = nO, null === dO) return;
+          const BO = {};
+          for (const [OO, yO] of nO) {
+            const kO = dO.get(OO);
+            void 0 !== kO && yO > kO && (BO[OO] = {
+              amount: yO - kO,
+              key: EO.current++
             })
           }
-          0 !== Object.keys(VY).length && (vY(VY), clearTimeout(lY.current), lY.current = setTimeout((() => {
-            vY({})
-          }), DY))
-        }), [YY]), (0, BY.useEffect)((() => () => {
-          clearTimeout(lY.current)
-        }), []), HY
-      }("loaded" === hY.status ? hY.leaderboard : null), dY = function(YY) {
-        const [QY, bY] = (0, BY.useState)(null), lY = "loaded" === YY.status ? YY.leaderboard.goalProgress : void 0;
-        return (0, BY.useEffect)((() => {
-          lY && bY(lY)
-        }), [lY]), QY
-      }(hY), gY = ZY.f[`profileEffect_${mY.prizePack}`], zY = gY ? null : (0, yY.b)(mY.prizePack);
-      if (PY) return null;
-      const iY = "loaded" === hY.status ? hY.leaderboard : null,
-        uY = null !== (QY = null === iY || void 0 === iY ? void 0 : iY.entries) && void 0 !== QY ? QY : null,
-        OY = null !== iY && void 0 !== iY && iY.own && null !== uY && !uY.some((YY => YY.isOwn)) ? iY.own : null;
-      return (0, KY.jsx)("section", {
-        className: qY()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: vY
+          0 !== Object.keys(BO).length && (zO(BO), clearTimeout(kO.current), kO.current = setTimeout((() => {
+            zO({})
+          }), RO))
+        }), [OO]), (0, dO.useEffect)((() => () => {
+          clearTimeout(kO.current)
+        }), []), LO
+      }("loaded" === pO.status ? pO.leaderboard : null), jO = function(OO) {
+        const [yO, EO] = (0, dO.useState)(null), kO = "loaded" === OO.status ? OO.leaderboard.goalProgress : void 0;
+        return (0, dO.useEffect)((() => {
+          kO && EO(kO)
+        }), [kO]), yO
+      }(pO), sO = hO.c[`profileEffect_${fO.prizePack}`], oO = sO ? null : (0, HO.c)(fO.prizePack);
+      if (GO) return null;
+      const iO = "loaded" === pO.status ? pO.leaderboard : null,
+        lO = null !== (yO = null === iO || void 0 === iO ? void 0 : iO.entries) && void 0 !== yO ? yO : null,
+        TO = null !== iO && void 0 !== iO && iO.own && null !== lO && !lO.some((OO => OO.isOwn)) ? iO.own : null;
+      return (0, DO.jsx)("section", {
+        className: nO()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: zO
         }),
-        children: (0, KY.jsxs)(lY.c, {
+        children: (0, DO.jsxs)(kO.b, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, KY.jsxs)("div", {
+          children: [(0, DO.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, KY.jsxs)("div", {
+            children: [(0, DO.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, KY.jsxs)("span", {
+              children: [(0, DO.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, KY.jsx)("span", {
+                children: [(0, DO.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), LY("gameEvents:live")]
-              }), (0, KY.jsxs)("span", {
+                }), FO("gameEvents:live")]
+              }), (0, DO.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [LY("gameEvents:endsIn"), (0, KY.jsx)(oY.c, {
-                  toTime: mY.endsAt,
+                children: [FO("gameEvents:endsIn"), (0, DO.jsx)(gO.e, {
+                  toTime: fO.endsAt,
                   onReachEndOfCountdown: () => {
-                    rY(!0)
+                    ZO(!0)
                   }
                 })]
               })]
-            }), (0, KY.jsx)("h2", {
+            }), (0, DO.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: LY(mY.titleKey)
-            }), mY.descriptionKey && (0, KY.jsx)("p", {
+              children: FO(fO.titleKey)
+            }), fO.descriptionKey && (0, DO.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: LY(mY.descriptionKey)
-            }), (0, KY.jsxs)("div", {
+              children: FO(fO.descriptionKey)
+            }), (0, DO.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, KY.jsxs)("div", {
+              children: [(0, DO.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(gY || zY) && (0, KY.jsxs)("div", {
+                children: [(sO || oO) && (0, DO.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [gY && (0, KY.jsx)(gY, {}), zY && (0, KY.jsx)("img", {
+                  children: [sO && (0, DO.jsx)(sO, {}), oO && (0, DO.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: zY,
+                    src: oO,
                     alt: ""
                   })]
-                }), (0, KY.jsxs)("div", {
+                }), (0, DO.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, KY.jsx)("div", {
+                  children: [(0, DO.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: LY("gameEvents:prize")
-                  }), (0, KY.jsx)("div", {
+                    children: FO("gameEvents:prize")
+                  }), (0, DO.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: LY(mY.prizeNameKey)
+                    children: FO(fO.prizeNameKey)
                   })]
                 })]
-              }), (0, KY.jsx)(AY, {
-                event: mY,
-                progress: dY
+              }), (0, DO.jsx)(cO, {
+                event: fO,
+                progress: jO
               })]
             })]
-          }), (0, KY.jsxs)("div", {
+          }), (0, DO.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, KY.jsxs)("div", {
+            children: [(0, DO.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, KY.jsx)("h3", {
+              children: [(0, DO.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: LY(mY.leaderboard.titleKey)
-              }), (0, KY.jsx)(FY.e, {
-                ariaLabel: LY("gameEvents:leaderboardScope"),
-                options: HY.d.map((YY => ({
-                  value: YY,
-                  label: LY(`gameEvents:${YY}Scope`)
+                children: FO(fO.leaderboard.titleKey)
+              }), (0, DO.jsx)(wO.c, {
+                ariaLabel: FO("gameEvents:leaderboardScope"),
+                options: LO.d.map((OO => ({
+                  value: OO,
+                  label: FO(`gameEvents:${OO}Scope`)
                 }))),
-                value: jY,
-                onChange: cY
+                value: vO,
+                onChange: JO
               })]
-            }), "loading" === hY.status && (0, KY.jsx)("div", {
+            }), "loading" === pO.status && (0, DO.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, KY.jsx)(fY.d, {})
-            }), ("unavailable" === hY.status || "loaded" === hY.status && null === uY) && (0, KY.jsx)("div", {
+              children: (0, DO.jsx)(VO.d, {})
+            }), ("unavailable" === pO.status || "loaded" === pO.status && null === lO) && (0, DO.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: LY("gameEvents:leaderboardUnavailable")
-            }), null !== uY && 0 === uY.length && (0, KY.jsx)("div", {
+              children: FO("gameEvents:leaderboardUnavailable")
+            }), null !== lO && 0 === lO.length && (0, DO.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: LY("friends" === jY ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== uY && uY.length > 0 && (0, KY.jsx)("ol", {
+              children: FO("friends" === vO ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== lO && lO.length > 0 && (0, DO.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: uY.map((YY => {
-                const QY = wY[YY.player.name];
-                return (0, KY.jsxs)("li", {
-                  className: qY()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: YY.isOwn,
-                    GameEventPanelRowTop: YY.rank <= 3
+              children: lO.map((OO => {
+                const yO = mO[OO.player.name];
+                return (0, DO.jsxs)("li", {
+                  className: nO()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: OO.isOwn,
+                    GameEventPanelRowTop: OO.rank <= 3
                   }),
-                  children: [(0, KY.jsxs)("span", {
+                  children: [(0, DO.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", YY.rank]
-                  }), (0, KY.jsx)("div", {
+                    children: ["#", OO.rank]
+                  }), (0, DO.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, KY.jsx)(CY.f, {
+                    children: (0, DO.jsx)(tO.d, {
                       playerSocialPreview: {
-                        ...YY.player,
+                        ...OO.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== QY && (0, KY.jsxs)("span", {
+                  }), void 0 !== yO && (0, DO.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", QY.amount.toLocaleString()]
-                  }, QY.key), (0, KY.jsx)("span", {
+                    children: ["+", yO.amount.toLocaleString()]
+                  }, yO.key), (0, DO.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: YY.value.toLocaleString()
+                    children: OO.value.toLocaleString()
                   })]
-                }, YY.player.name)
+                }, OO.player.name)
               }))
-            }), OY && (0, KY.jsxs)("div", {
+            }), TO && (0, DO.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, KY.jsxs)("span", {
+              children: [(0, DO.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", OY.rank.toLocaleString()]
-              }), (0, KY.jsx)("span", {
+                children: ["#", TO.rank.toLocaleString()]
+              }), (0, DO.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: LY("gameEvents:yourPlace")
-              }), (0, KY.jsx)("span", {
+                children: FO("gameEvents:yourPlace")
+              }), (0, DO.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: OY.value.toLocaleString()
+                children: TO.value.toLocaleString()
               })]
             })]
-          }), GY]
+          }), KO]
         })
       })
     }
 
-    function AY(YY) {
+    function cO(OO) {
       let {
-        event: QY,
-        progress: bY
-      } = YY;
+        event: yO,
+        progress: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, pY.B)(), HY = null !== bY && QY.prizeGoals.some(((YY, QY) => bY[QY] >= YY.target));
-      let vY = 1 === QY.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return HY && (vY = "gameEvents:prizeEarned"), (0, KY.jsxs)("div", {
+        t: kO
+      } = (0, QO.B)(), LO = null !== EO && yO.prizeGoals.some(((OO, yO) => EO[yO] >= OO.target));
+      let zO = 1 === yO.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return LO && (zO = "gameEvents:prizeEarned"), (0, DO.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, KY.jsx)("div", {
+        children: [(0, DO.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: lY(vY)
-        }), (0, KY.jsx)("div", {
+          children: kO(zO)
+        }), (0, DO.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: QY.prizeGoals.map(((YY, QY) => {
-            const HY = null === bY ? null : Math.min(bY[QY], YY.target);
-            return (0, KY.jsxs)(BY.Fragment, {
-              children: [QY > 0 && (0, KY.jsx)("div", {
+          children: yO.prizeGoals.map(((OO, yO) => {
+            const LO = null === EO ? null : Math.min(EO[yO], OO.target);
+            return (0, DO.jsxs)(dO.Fragment, {
+              children: [yO > 0 && (0, DO.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: lY("gameEvents:goalsOr")
-              }), (0, KY.jsxs)("div", {
-                className: qY()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: HY === YY.target
+                children: kO("gameEvents:goalsOr")
+              }), (0, DO.jsxs)("div", {
+                className: nO()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: LO === OO.target
                 }),
-                children: [(0, KY.jsx)("span", {
+                children: [(0, DO.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: lY(YY.labelKey)
-                }), (0, KY.jsxs)("div", {
+                  children: kO(OO.labelKey)
+                }), (0, DO.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, KY.jsx)("div", {
+                  children: [(0, DO.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== HY && void 0 !== HY ? HY : 0) / YY.target * 100 + "%"
+                      width: (null !== LO && void 0 !== LO ? LO : 0) / OO.target * 100 + "%"
                     }
-                  }), null !== HY && (0, KY.jsxs)("span", {
+                  }), null !== LO && (0, DO.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [HY.toLocaleString(), " / ", YY.target.toLocaleString()]
+                    children: [LO.toLocaleString(), " / ", OO.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, YY.board)
+            }, OO.board)
           }))
         })]
       })
@@ -521,4 +521,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,336 +1,336 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  38365: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38069: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(6691),
-      HY = bY(6673);
+    var kO = EO(6510),
+      LO = EO(6496);
 
-    function vY(YY) {
+    function zO(OO) {
       let {
-        children: QY,
-        showing: bY,
-        globallyUniqueKey: vY,
-        alwaysMountChildren: qY = !1,
-        doGameplayStartStopOnShow: BY = !0,
-        keepsMovement: VY = !1
-      } = YY;
-      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
+        children: yO,
+        showing: EO,
+        globallyUniqueKey: zO,
+        alwaysMountChildren: nO = !1,
+        doGameplayStartStopOnShow: dO = !0,
+        keepsMovement: BO = !1
+      } = OO;
+      return (0, LO.b)(!0, EO, zO, BO), (0, kO.c)(dO, EO), EO || nO ? yO : null
     }
   },
-  38720: (YY, QY, bY) => {
-    bY.d(QY, {
-      B: () => DY,
-      D: () => GY,
-      H: () => AY,
-      J: () => fY,
-      N: () => rY,
-      d: () => eY,
-      e: () => KY,
-      h: () => FY,
-      l: () => xY,
-      p: () => VY,
-      t: () => yY,
-      x: () => pY,
-      y: () => ZY
+  38415: (OO, yO, EO) => {
+    EO.d(yO, {
+      A: () => cO,
+      B: () => VO,
+      F: () => ZO,
+      d: () => UO,
+      e: () => DO,
+      h: () => wO,
+      k: () => bO,
+      n: () => BO,
+      r: () => HO,
+      s: () => QO,
+      t: () => hO,
+      w: () => RO,
+      z: () => KO
     });
-    var lY = bY(64),
-      HY = bY(4809),
-      vY = bY(4293),
-      qY = bY(18),
-      BY = bY(6335);
-    const VY = 8,
-      yY = "InGameHeaderContainer",
-      pY = "TopRightElements",
-      ZY = "TopRightAlerts";
+    var kO = EO(58),
+      LO = EO(4692),
+      zO = EO(4185),
+      nO = EO(24),
+      dO = EO(6173);
+    const BO = 8,
+      HO = "InGameHeaderContainer",
+      QO = "TopRightElements",
+      hO = "TopRightAlerts";
 
-    function fY(YY) {
-      const [QY] = (0, HY.c)(), [bY, vY] = (0, lY.useState)(!1);
-      return (0, lY.useLayoutEffect)((() => {
-        if (!YY) return;
-        const QY = document.querySelector(`.${yY}`),
-          bY = document.querySelector(`.${pY}`),
-          lY = () => {
-            const lY = YY.getBoundingClientRect(),
-              HY = QY ? QY.getBoundingClientRect().right : 0,
-              qY = bY ? bY.getBoundingClientRect().left : window.innerWidth,
-              BY = lY.left < HY + VY,
-              yY = lY.right > qY - VY;
-            vY(BY || yY)
+    function VO(OO) {
+      const [yO] = (0, LO.c)(), [EO, zO] = (0, kO.useState)(!1);
+      return (0, kO.useLayoutEffect)((() => {
+        if (!OO) return;
+        const yO = document.querySelector(`.${HO}`),
+          EO = document.querySelector(`.${QO}`),
+          kO = () => {
+            const kO = OO.getBoundingClientRect(),
+              LO = yO ? yO.getBoundingClientRect().right : 0,
+              nO = EO ? EO.getBoundingClientRect().left : window.innerWidth,
+              dO = kO.left < LO + BO,
+              HO = kO.right > nO - BO;
+            zO(dO || HO)
           };
-        lY();
-        const HY = new ResizeObserver(lY);
-        return HY.observe(YY), QY && HY.observe(QY), bY && HY.observe(bY), () => {
-          HY.disconnect()
+        kO();
+        const LO = new ResizeObserver(kO);
+        return LO.observe(OO), yO && LO.observe(yO), EO && LO.observe(EO), () => {
+          LO.disconnect()
         }
-      }), [YY, QY]), bY
+      }), [OO, yO]), EO
     }
-    const CY = `.InGameUi .${yY}`,
-      oY = [CY, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      FY = `.InGameUi .${pY}`,
-      xY = `${FY} .${BY.b}`,
-      KY = "cornerPushed",
-      eY = 1e3;
+    const tO = `.InGameUi .${HO}`,
+      gO = [tO, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      wO = `.InGameUi .${QO}`,
+      bO = `${wO} .${dO.b}`,
+      DO = "cornerPushed",
+      UO = 1e3;
 
-    function DY(YY, QY, bY) {
-      for (const lY of bY) QY.includes(lY) || YY.observe(lY);
-      for (const lY of QY) bY.includes(lY) || YY.unobserve(lY);
-      return bY
-    }
-
-    function GY(YY, QY) {
-      return LY(YY).some((YY => mY(YY, QY)))
+    function RO(OO, yO, EO) {
+      for (const kO of EO) yO.includes(kO) || OO.observe(kO);
+      for (const kO of yO) EO.includes(kO) || OO.unobserve(kO);
+      return EO
     }
 
-    function AY(YY, QY) {
-      return LY(YY).some((YY => {
-        var bY;
-        return YY.getBoundingClientRect().bottom > QY.top && 0 !== (null === (bY = YY.closest(`.${BY.f}-exit`)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().height) && mY(YY, QY)
+    function KO(OO, yO) {
+      return FO(OO).some((OO => fO(OO, yO)))
+    }
+
+    function cO(OO, yO) {
+      return FO(OO).some((OO => {
+        var EO;
+        return OO.getBoundingClientRect().bottom > yO.top && 0 !== (null === (EO = OO.closest(`.${dO.e}-exit`)) || void 0 === EO ? void 0 : EO.getBoundingClientRect().height) && fO(OO, yO)
       }))
     }
 
-    function LY(YY) {
-      return Array.from(YY.querySelectorAll(`:scope > .${BY.f} .NotificationToast`))
+    function FO(OO) {
+      return Array.from(OO.querySelectorAll(`:scope > .${dO.e} .NotificationToast`))
     }
 
-    function mY(YY, QY) {
-      const bY = YY.getBoundingClientRect(),
-        lY = new DOMMatrixReadOnly(getComputedStyle(YY).transform).m41;
-      return bY.width > 0 && QY.left < bY.right - lY + VY && QY.right > bY.left - lY - VY
+    function fO(OO, yO) {
+      const EO = OO.getBoundingClientRect(),
+        kO = new DOMMatrixReadOnly(getComputedStyle(OO).transform).m41;
+      return EO.width > 0 && yO.left < EO.right - kO + BO && yO.right > EO.left - kO - BO
     }
-    const PY = {
+    const GO = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function rY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY,
-        bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        HY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [BY, yY] = (0, lY.useState)(PY), pY = (0, lY.useRef)(null);
-      return (0, lY.useLayoutEffect)((() => {
-        if (!YY) return;
-        const lY = new ResizeObserver((() => {
-          LY()
+    function ZO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO,
+        EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        LO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dO, HO] = (0, kO.useState)(GO), QO = (0, kO.useRef)(null);
+      return (0, kO.useLayoutEffect)((() => {
+        if (!OO) return;
+        const kO = new ResizeObserver((() => {
+          FO()
         }));
-        lY.observe(YY), QY && QY !== YY && lY.observe(QY);
-        let BY = [],
-          fY = null;
+        kO.observe(OO), yO && yO !== OO && kO.observe(yO);
+        let dO = [],
+          VO = null;
 
-        function KY(YY, QY, bY) {
-          yY((lY => lY.top === YY && lY.bottom === QY && lY.belowToasts === bY ? lY : {
-            top: YY,
-            bottom: QY,
-            belowToasts: bY
+        function DO(OO, yO, EO) {
+          HO((kO => kO.top === OO && kO.bottom === yO && kO.belowToasts === EO ? kO : {
+            top: OO,
+            bottom: yO,
+            belowToasts: EO
           }))
         }
 
-        function AY(YY) {
-          var bY, lY;
-          const HY = null !== (bY = null === QY || void 0 === QY || null === (lY = QY.offsetParent) || void 0 === lY ? void 0 : lY.getBoundingClientRect().top) && void 0 !== bY ? bY : 0;
-          return Math.ceil(YY + VY / 2) - Math.round(HY)
+        function cO(OO) {
+          var EO, kO;
+          const LO = null !== (EO = null === yO || void 0 === yO || null === (kO = yO.offsetParent) || void 0 === kO ? void 0 : kO.getBoundingClientRect().top) && void 0 !== EO ? EO : 0;
+          return Math.ceil(OO + BO / 2) - Math.round(LO)
         }
 
-        function LY() {
-          var QY;
-          const vY = YY.getBoundingClientRect(),
-            qY = Math.ceil(vY.bottom),
-            yY = function() {
-              var YY, QY;
-              const bY = oY.map((YY => document.querySelector(YY))).filter((YY => null !== YY));
-              fY = HY ? document.querySelector(xY) : null;
-              const vY = null === (YY = fY) || void 0 === YY ? void 0 : YY.closest(FY),
-                qY = null === (QY = fY) || void 0 === QY ? void 0 : QY.closest(`.${ZY}`);
-              return BY = DY(lY, BY, fY && vY && qY ? [...bY, fY, vY, qY] : bY), bY
+        function FO() {
+          var yO;
+          const zO = OO.getBoundingClientRect(),
+            nO = Math.ceil(zO.bottom),
+            HO = function() {
+              var OO, yO;
+              const EO = gO.map((OO => document.querySelector(OO))).filter((OO => null !== OO));
+              VO = LO ? document.querySelector(bO) : null;
+              const zO = null === (OO = VO) || void 0 === OO ? void 0 : OO.closest(wO),
+                nO = null === (yO = VO) || void 0 === yO ? void 0 : yO.closest(`.${hO}`);
+              return dO = RO(kO, dO, VO && zO && nO ? [...EO, VO, zO, nO] : EO), EO
             }(),
-            pY = function(YY) {
-              if (!fY) return null;
-              const QY = fY.getBoundingClientRect();
-              return QY.height <= 0 ? null : GY(fY, YY) ? AY(QY.bottom) : null
-            }(vY),
-            eY = yY.filter((YY => {
-              const QY = YY.getBoundingClientRect();
-              return QY.width > 0 && QY.height > 0 && vY.left < QY.right + VY && vY.right > QY.left - VY
+            QO = function(OO) {
+              if (!VO) return null;
+              const yO = VO.getBoundingClientRect();
+              return yO.height <= 0 ? null : KO(VO, OO) ? cO(yO.bottom) : null
+            }(zO),
+            UO = HO.filter((OO => {
+              const yO = OO.getBoundingClientRect();
+              return yO.width > 0 && yO.height > 0 && zO.left < yO.right + BO && zO.right > yO.left - BO
             }));
-          if (0 === eY.length && !bY) return void KY(null, qY, pY);
-          const LY = yY.find((YY => YY.matches(CY)));
-          KY(AY(Math.max(null !== (QY = null === LY || void 0 === LY ? void 0 : LY.getBoundingClientRect().bottom) && void 0 !== QY ? QY : 0, ...eY.map((YY => YY.getBoundingClientRect().bottom)))), qY, pY)
+          if (0 === UO.length && !EO) return void DO(null, nO, QO);
+          const FO = HO.find((OO => OO.matches(tO)));
+          DO(cO(Math.max(null !== (yO = null === FO || void 0 === FO ? void 0 : FO.getBoundingClientRect().bottom) && void 0 !== yO ? yO : 0, ...UO.map((OO => OO.getBoundingClientRect().bottom)))), nO, QO)
         }
-        pY.current = LY;
-        const mY = setInterval(LY, eY);
-        LY(), window.addEventListener("resize", LY);
-        const PY = (0, qY.p)(vY.f, LY);
+        QO.current = FO;
+        const fO = setInterval(FO, UO);
+        FO(), window.addEventListener("resize", FO);
+        const GO = (0, nO.n)(zO.c, FO);
         return () => {
-          pY.current = null, lY.disconnect(), clearInterval(mY), window.removeEventListener("resize", LY), PY()
+          QO.current = null, kO.disconnect(), clearInterval(fO), window.removeEventListener("resize", FO), GO()
         }
-      }), [YY, QY, bY, HY]), (0, lY.useLayoutEffect)((() => {
-        var YY;
-        null === (YY = pY.current) || void 0 === YY || YY.call(pY)
-      }), [BY.top, BY.belowToasts]), BY
+      }), [OO, yO, EO, LO]), (0, kO.useLayoutEffect)((() => {
+        var OO;
+        null === (OO = QO.current) || void 0 === OO || OO.call(QO)
+      }), [dO.top, dO.belowToasts]), dO
     }
   },
-  65971: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => vY
+  65544: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(64),
-      HY = bY(1418);
-    const vY = (0, lY.memo)((function(YY) {
+    var kO = EO(58),
+      LO = EO(1265);
+    const zO = (0, kO.memo)((function(OO) {
       let {
-        controller: QY
-      } = YY;
-      return (0, HY.jsxs)("div", {
+        controller: yO
+      } = OO;
+      return (0, LO.jsxs)("div", {
         className: "DamageFeedback",
-        ref: QY.bindElement,
-        children: [(0, HY.jsx)("div", {
+        ref: yO.bindElement,
+        children: [(0, LO.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, HY.jsx)("div", {
+          children: (0, LO.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, HY.jsx)("div", {
+        }), (0, LO.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  65966: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY
+  65538: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => BO
     });
-    var lY = bY(4171),
-      HY = bY(18);
-    const vY = "DamageFeedbackArcsShown",
-      qY = .45,
-      BY = .2;
-    class VY {
-      constructor(YY, QY) {
+    var kO = EO(4087),
+      LO = EO(24);
+    const zO = "DamageFeedbackArcsShown",
+      nO = .45,
+      dO = .2;
+    class BO {
+      constructor(OO, yO) {
         let {
-          arcs: bY = !0,
-          edgeGlow: lY = !0,
-          lowHealthShade: vY = !0,
-          enabled: qY = !0
+          arcs: EO = !0,
+          edgeGlow: kO = !0,
+          lowHealthShade: zO = !0,
+          enabled: nO = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = YY, this.localPlayerId = QY, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = OO, this.localPlayerId = yO, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.hQ = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = YY => {
-          var QY, bY;
-          this.clearHits(), this.root = YY, this.lowLayer = null !== (QY = null === YY || void 0 === YY ? void 0 : YY.querySelector(".DamageFeedbackLow")) && void 0 !== QY ? QY : null, this.arcLayer = null !== (bY = null === YY || void 0 === YY ? void 0 : YY.querySelector(".DamageFeedbackArcs")) && void 0 !== bY ? bY : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.iy = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = OO => {
+          var yO, EO;
+          this.clearHits(), this.root = OO, this.lowLayer = null !== (yO = null === OO || void 0 === OO ? void 0 : OO.querySelector(".DamageFeedbackLow")) && void 0 !== yO ? yO : null, this.arcLayer = null !== (EO = null === OO || void 0 === OO ? void 0 : OO.querySelector(".DamageFeedbackArcs")) && void 0 !== EO ? EO : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: bY,
-          edgeGlow: lY,
-          lowHealthShade: vY
-        }, this.enabled = qY, this.token = HY.n.subscribe("damagedByOtherPlayer", (YY => {
+          arcs: EO,
+          edgeGlow: kO,
+          lowHealthShade: zO
+        }, this.enabled = nO, this.token = LO.l.subscribe("damagedByOtherPlayer", (OO => {
           let {
-            direction: QY,
-            jQ: bY
-          } = YY;
-          this.onHurt(QY, bY)
+            direction: yO,
+            jy: EO
+          } = OO;
+          this.onHurt(yO, EO)
         })), this.syncHealth(), this.showCustomDamage()
       }
-      sG(YY) {
-        YY !== this.enabled && (this.enabled = YY, this.showCustomDamage(), YY || this.clearHits(), this.showRoot())
+      JF(OO) {
+        OO !== this.enabled && (this.enabled = OO, this.showCustomDamage(), OO || this.clearHits(), this.showRoot())
       }
-      frame(YY) {
-        this.syncHealth(), this.cameraHeading = YY;
-        for (const QY of this.arcs) this.drawArcAngle(QY)
+      frame(OO) {
+        this.syncHealth(), this.cameraHeading = OO;
+        for (const yO of this.arcs) this.drawArcAngle(yO)
       }
       dispose() {
-        HY.n.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(vY)
+        LO.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(zO)
       }
       showCustomDamage() {
-        document.body.classList.toggle(vY, this.enabled && this.parts.arcs)
+        document.body.classList.toggle(zO, this.enabled && this.parts.arcs)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        var YY;
-        const QY = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          bY = null !== (YY = null === QY || void 0 === QY ? void 0 : QY.watchingId) && void 0 !== YY ? YY : null;
-        bY !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+        var OO;
+        const yO = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          EO = null !== (OO = null === yO || void 0 === yO ? void 0 : yO.watchingId) && void 0 !== OO ? OO : null;
+        EO !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.clearHits()), this.readWatching = bY);
-        const HY = (0, lY.f)(QY, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          vY = (0, lY.f)(QY, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          qY = (0, lY.f)(QY, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(HY, this.readHealth) && Object.is(vY, this.readShield) && Object.is(qY, this.readMaxHealth)) return;
-        if (this.readHealth = HY, this.readShield = vY, this.readMaxHealth = qY, null === HY || void 0 === HY || !qY) return this.lastHealthPool = null, this.maxHealth = null, this.hQ = 1, this.dead = !1, void this.drawLow();
-        const BY = HY + (null !== vY && void 0 !== vY ? vY : 0);
-        if (null !== this.lastHealthPool && BY < this.lastHealthPool) {
-          const YY = performance.now(),
-            QY = (this.lastHealthPool - BY) / qY;
-          this.lastDrop = YY - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + QY,
+        }, this.clearHits()), this.readWatching = EO);
+        const LO = (0, kO.f)(yO, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          zO = (0, kO.f)(yO, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          nO = (0, kO.f)(yO, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(LO, this.readHealth) && Object.is(zO, this.readShield) && Object.is(nO, this.readMaxHealth)) return;
+        if (this.readHealth = LO, this.readShield = zO, this.readMaxHealth = nO, null === LO || void 0 === LO || !nO) return this.lastHealthPool = null, this.maxHealth = null, this.iy = 1, this.dead = !1, void this.drawLow();
+        const dO = LO + (null !== zO && void 0 !== zO ? zO : 0);
+        if (null !== this.lastHealthPool && dO < this.lastHealthPool) {
+          const OO = performance.now(),
+            yO = (this.lastHealthPool - dO) / nO;
+          this.lastDrop = OO - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + yO,
             at: this.lastDrop.at
           } : {
-            frac: QY,
-            at: YY
+            frac: yO,
+            at: OO
           }
         }
-        this.dead = HY <= 0, this.dead && this.clearHits(), this.lastHealthPool = BY, this.maxHealth = qY, this.hQ = HY > 0 ? HY / qY : 1, this.drawLow()
+        this.dead = LO <= 0, this.dead && this.clearHits(), this.lastHealthPool = dO, this.maxHealth = nO, this.iy = LO > 0 ? LO / nO : 1, this.drawLow()
       }
-      onHurt(YY, QY) {
+      onHurt(OO, yO) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const bY = Math.min(1, this.takeDamageFrac(QY) / .3);
-        null !== YY && this.parts.arcs && this.showArc(YY, bY), this.parts.edgeGlow && this.flashEdge(null === YY ? null : YY - this.cameraHeading, .4 + .6 * bY)
+        const EO = Math.min(1, this.takeDamageFrac(yO) / .3);
+        null !== OO && this.parts.arcs && this.showArc(OO, EO), this.parts.edgeGlow && this.flashEdge(null === OO ? null : OO - this.cameraHeading, .4 + .6 * EO)
       }
-      takeDamageFrac(YY) {
-        if (void 0 !== YY && this.maxHealth) return YY / this.maxHealth;
+      takeDamageFrac(OO) {
+        if (void 0 !== OO && this.maxHealth) return OO / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: QY
+          frac: yO
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, QY
+        }, yO
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const YY = pY((qY - this.hQ) / .25),
-          QY = pY((BY - this.hQ) / .15000000000000002),
-          bY = this.hQ < qY;
-        this.lowLayer.classList.toggle("Active", bY), this.lowLayer.classList.toggle("Critical", this.hQ < BY), this.lowLayer.style.opacity = String(bY ? .55 + .3 * YY + .15 * QY : 0)
+        const OO = QO((nO - this.iy) / .25),
+          yO = QO((dO - this.iy) / .15000000000000002),
+          EO = this.iy < nO;
+        this.lowLayer.classList.toggle("Active", EO), this.lowLayer.classList.toggle("Critical", this.iy < dO), this.lowLayer.style.opacity = String(EO ? .55 + .3 * OO + .15 * yO : 0)
       }
-      showArc(YY, QY) {
-        var bY, lY;
+      showArc(OO, yO) {
+        var EO, kO;
         if (!this.arcLayer) return;
-        let HY = this.arcs.find((QY => yY(QY.direction, YY) < .6));
-        if (!HY) {
-          const QY = document.createElement("div");
-          QY.className = "DamageFeedbackArc", QY.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(QY), HY = {
-            element: QY,
-            direction: YY,
+        let LO = this.arcs.find((yO => HO(yO.direction, OO) < .6));
+        if (!LO) {
+          const yO = document.createElement("div");
+          yO.className = "DamageFeedbackArc", yO.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(yO), LO = {
+            element: yO,
+            direction: OO,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(HY)
+          }, this.arcs.push(LO)
         }
-        HY.direction = YY, this.drawArcAngle(HY);
-        const vY = HY.fade ? Number(getComputedStyle(HY.element).opacity) : 0;
-        null === (bY = HY.fade) || void 0 === bY || bY.cancel(), null === (lY = HY.pop) || void 0 === lY || lY.cancel(), HY.element.style.opacity = "1";
-        const qY = HY.element.animate([{
-          opacity: vY
+        LO.direction = OO, this.drawArcAngle(LO);
+        const zO = LO.fade ? Number(getComputedStyle(LO.element).opacity) : 0;
+        null === (EO = LO.fade) || void 0 === EO || EO.cancel(), null === (kO = LO.pop) || void 0 === kO || kO.cancel(), LO.element.style.opacity = "1";
+        const nO = LO.element.animate([{
+          opacity: zO
         }, {
           opacity: 1
         }], 144);
-        HY.fade = qY, HY.pop = HY.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * QY
+        LO.fade = nO, LO.pop = LO.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * yO
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const BY = HY;
-        qY.onfinish = () => {
-          if (BY.fade !== qY) return;
-          const YY = BY.element.animate([{
+        const dO = LO;
+        nO.onfinish = () => {
+          if (dO.fade !== nO) return;
+          const OO = dO.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -340,120 +340,120 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          YY.startTime = qY.startTime, BY.fade = YY, YY.onfinish = () => {
-            BY.fade === YY && (BY.element.remove(), ZY(this.arcs, BY))
+          OO.startTime = nO.startTime, dO.fade = OO, OO.onfinish = () => {
+            dO.fade === OO && (dO.element.remove(), hO(this.arcs, dO))
           }
         }
       }
-      drawArcAngle(YY) {
-        const QY = YY.direction - this.cameraHeading;
-        (null === YY.drawnAngle || Math.abs(QY - YY.drawnAngle) > .005) && (YY.drawnAngle = QY, YY.element.style.rotate = `${QY}rad`)
+      drawArcAngle(OO) {
+        const yO = OO.direction - this.cameraHeading;
+        (null === OO.drawnAngle || Math.abs(yO - OO.drawnAngle) > .005) && (OO.drawnAngle = yO, OO.element.style.rotate = `${yO}rad`)
       }
-      flashEdge(YY, QY) {
-        var bY, lY, HY;
+      flashEdge(OO, yO) {
+        var EO, kO, LO;
         if (!this.root) return;
-        let vY = this.flashes.find((QY => null === QY.angle || null === YY ? QY.angle === YY : yY(QY.angle, YY) < .5));
-        if (!vY) {
-          const QY = document.createElement("div");
-          QY.className = "DamageFeedbackFlash";
-          const bY = QY.appendChild(document.createElement("div"));
-          bY.className = "DamageFeedbackFlashGlow", this.root.insertBefore(QY, this.arcLayer), vY = {
-            element: QY,
-            glow: bY,
-            angle: YY,
+        let zO = this.flashes.find((yO => null === yO.angle || null === OO ? yO.angle === OO : HO(yO.angle, OO) < .5));
+        if (!zO) {
+          const yO = document.createElement("div");
+          yO.className = "DamageFeedbackFlash";
+          const EO = yO.appendChild(document.createElement("div"));
+          EO.className = "DamageFeedbackFlashGlow", this.root.insertBefore(yO, this.arcLayer), zO = {
+            element: yO,
+            glow: EO,
+            angle: OO,
             level: 0,
             animation: null
-          }, this.flashes.push(vY)
+          }, this.flashes.push(zO)
         }
-        const qY = null === (bY = vY.animation) || void 0 === bY || null === (lY = bY.effect) || void 0 === lY ? void 0 : lY.getComputedTiming().progress,
-          BY = null === qY || void 0 === qY ? 0 : vY.level * (1 - qY);
-        vY.level = Math.min(1, Math.max(QY, BY + .6 * QY)), vY.angle = YY;
+        const nO = null === (EO = zO.animation) || void 0 === EO || null === (kO = EO.effect) || void 0 === kO ? void 0 : kO.getComputedTiming().progress,
+          dO = null === nO || void 0 === nO ? 0 : zO.level * (1 - nO);
+        zO.level = Math.min(1, Math.max(yO, dO + .6 * yO)), zO.angle = OO;
         const {
-          x: VY,
-          y: pY,
-          rx: fY,
-          ry: CY
-        } = function(YY, QY) {
-          const bY = window.innerWidth,
-            lY = window.innerHeight;
-          if (null === YY) return {
-            x: bY / 2,
-            y: lY / 2,
+          x: BO,
+          y: QO,
+          rx: VO,
+          ry: tO
+        } = function(OO, yO) {
+          const EO = window.innerWidth,
+            kO = window.innerHeight;
+          if (null === OO) return {
+            x: EO / 2,
+            y: kO / 2,
             rx: 0,
             ry: 0
           };
-          const HY = Math.sin(YY),
-            vY = -Math.cos(YY),
-            qY = bY / 2 / Math.max(1e-6, Math.abs(HY)),
-            BY = lY / 2 / Math.max(1e-6, Math.abs(vY)),
-            VY = Math.min(qY, BY),
-            yY = Math.round(bY / 2 + HY * VY),
-            pY = Math.round(lY / 2 + vY * VY),
-            ZY = lY / 100 * (.85 + .25 * QY),
-            fY = qY <= BY,
-            CY = Math.round((fY ? 30 : 74) * ZY),
-            oY = Math.round((fY ? 58 : 26) * ZY);
+          const LO = Math.sin(OO),
+            zO = -Math.cos(OO),
+            nO = EO / 2 / Math.max(1e-6, Math.abs(LO)),
+            dO = kO / 2 / Math.max(1e-6, Math.abs(zO)),
+            BO = Math.min(nO, dO),
+            HO = Math.round(EO / 2 + LO * BO),
+            QO = Math.round(kO / 2 + zO * BO),
+            hO = kO / 100 * (.85 + .25 * yO),
+            VO = nO <= dO,
+            tO = Math.round((VO ? 30 : 74) * hO),
+            gO = Math.round((VO ? 58 : 26) * hO);
           return {
-            x: yY,
-            y: pY,
-            rx: CY,
-            ry: oY
+            x: HO,
+            y: QO,
+            rx: tO,
+            ry: gO
           }
-        }(YY, vY.level), {
-          style: oY
-        } = vY.glow;
-        vY.glow.classList.toggle("Everywhere", null === YY), oY.setProperty("--glowX", `${VY}px`), oY.setProperty("--glowY", `${pY}px`), oY.setProperty("--glowRx", `${fY}px`), oY.setProperty("--glowRy", `${CY}px`), vY.element.style.transformOrigin = `${VY}px ${pY}px`, null === (HY = vY.animation) || void 0 === HY || HY.cancel();
-        const FY = vY.element.animate([{
+        }(OO, zO.level), {
+          style: gO
+        } = zO.glow;
+        zO.glow.classList.toggle("Everywhere", null === OO), gO.setProperty("--glowX", `${BO}px`), gO.setProperty("--glowY", `${QO}px`), gO.setProperty("--glowRx", `${VO}px`), gO.setProperty("--glowRy", `${tO}px`), zO.element.style.transformOrigin = `${BO}px ${QO}px`, null === (LO = zO.animation) || void 0 === LO || LO.cancel();
+        const wO = zO.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: vY.level,
+          opacity: zO.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * vY.level,
+          opacity: .8 * zO.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * vY.level
+          duration: 520 + 180 * zO.level
         });
-        vY.animation = FY;
-        const xY = vY;
-        FY.onfinish = () => {
-          xY.animation === FY && (xY.element.remove(), ZY(this.flashes, xY))
+        zO.animation = wO;
+        const bO = zO;
+        wO.onfinish = () => {
+          bO.animation === wO && (bO.element.remove(), hO(this.flashes, bO))
         }
       }
       clearHits() {
-        for (const lY of this.arcs) {
-          var YY, QY;
-          null === (YY = lY.fade) || void 0 === YY || YY.cancel(), lY.fade = null, null === (QY = lY.pop) || void 0 === QY || QY.cancel(), lY.element.remove()
+        for (const kO of this.arcs) {
+          var OO, yO;
+          null === (OO = kO.fade) || void 0 === OO || OO.cancel(), kO.fade = null, null === (yO = kO.pop) || void 0 === yO || yO.cancel(), kO.element.remove()
         }
         this.arcs.length = 0;
-        for (const lY of this.flashes) {
-          var bY;
-          null === (bY = lY.animation) || void 0 === bY || bY.cancel(), lY.element.remove()
+        for (const kO of this.flashes) {
+          var EO;
+          null === (EO = kO.animation) || void 0 === EO || EO.cancel(), kO.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function yY(YY, QY) {
-      return Math.abs(Math.atan2(Math.sin(YY - QY), Math.cos(YY - QY)))
+    function HO(OO, yO) {
+      return Math.abs(Math.atan2(Math.sin(OO - yO), Math.cos(OO - yO)))
     }
 
-    function pY(YY) {
-      return Math.max(0, Math.min(1, YY))
+    function QO(OO) {
+      return Math.max(0, Math.min(1, OO))
     }
 
-    function ZY(YY, QY) {
-      const bY = YY.indexOf(QY); - 1 !== bY && YY.splice(bY, 1)
+    function hO(OO, yO) {
+      const EO = OO.indexOf(yO); - 1 !== EO && OO.splice(EO, 1)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

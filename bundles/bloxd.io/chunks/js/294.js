@@ -1,223 +1,223 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  40865: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      rasterNametag: () => qY
+  40508: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      rasterNametag: () => nO
     });
-    var lY = bY(40873),
-      HY = bY(40878),
-      vY = bY(40951);
-    async function qY(YY) {
-      var QY;
-      await vY.j.load();
-      const bY = {
-          name: YY.name,
+    var kO = EO(40514),
+      LO = EO(40519),
+      zO = EO(40606);
+    async function nO(OO) {
+      var yO;
+      await zO.i.load();
+      const EO = {
+          name: OO.name,
           info: null,
-          colour: null !== (QY = YY.nameColour) && void 0 !== QY ? QY : "default",
-          ranks: YY.ranks,
+          colour: null !== (yO = OO.nameColour) && void 0 !== yO ? yO : "default",
+          ranks: OO.ranks,
           effects: [],
           health: null,
-          GV: null,
+          qB: null,
           hideNameSeed: null,
-          player: !YY.isYou && void 0 === YY.relation
+          player: !OO.isYou && void 0 === OO.relation
         },
-        qY = document.createElement("canvas");
-      qY.getContext("2d", {
+        nO = document.createElement("canvas");
+      nO.getContext("2d", {
         willReadFrequently: !0
       });
-      const [BY, VY] = (0, HY.b)((0, HY.c)(lY.d.Nametag, bY), qY, !0);
-      return 0 === BY || 0 === VY ? null : {
-        src: qY.toDataURL("image/png"),
-        width: BY,
-        height: VY
+      const [dO, BO] = (0, LO.e)((0, LO.h)(kO.e.Nametag, EO), nO, !0);
+      return 0 === dO || 0 === BO ? null : {
+        src: nO.toDataURL("image/png"),
+        width: dO,
+        height: BO
       }
     }
   },
-  40834: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      capturePreviewPicture: () => rY,
-      holdPreviewsLow: () => vY.f,
-      openLiveFigure: () => PY,
-      pageRenderBackend: () => GY.M,
-      rasterNametag: () => DY.rasterNametag,
-      yoursOnly: () => AY
+  40466: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      capturePreviewPicture: () => ZO,
+      holdPreviewsLow: () => zO.d,
+      openLiveFigure: () => GO,
+      pageRenderBackend: () => KO.I,
+      rasterNametag: () => RO.rasterNametag,
+      yoursOnly: () => cO
     });
-    var lY = bY(38525),
-      HY = bY(38514),
-      vY = bY(40842),
-      qY = bY(40844),
-      BY = bY(5383),
-      VY = bY(6121);
-    var yY = bY(40847),
-      pY = bY(40856);
-    const ZY = 16,
-      fY = 40;
-    let CY = null;
+    var kO = EO(38235),
+      LO = EO(38226),
+      zO = EO(40471),
+      nO = EO(40475),
+      dO = EO(5270),
+      BO = EO(5993);
+    var HO = EO(40483),
+      QO = EO(40492);
+    const hO = 16,
+      VO = 40;
+    let tO = null;
 
-    function oY(YY, QY) {
+    function gO(OO, yO) {
       let {
-        canvas: bY,
-        x: lY,
-        width: HY
-      } = YY;
-      if (0 === HY || 0 === bY.height) return null;
-      if (CY ??= document.createElement("canvas").getContext("2d", {
+        canvas: EO,
+        x: kO,
+        width: LO
+      } = OO;
+      if (0 === LO || 0 === EO.height) return null;
+      if (tO ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === CY) return null;
-      const vY = CY.canvas;
-      vY.height = Math.min(bY.height, QY), vY.width = Math.max(1, Math.round(HY * vY.height / bY.height));
-      const qY = CY;
-      return qY.imageSmoothingQuality = "high", qY.drawImage(bY, lY, 0, HY, bY.height, 0, 0, vY.width, vY.height), {
-        cols: vY.width,
-        rows: vY.height,
-        pixels: qY.getImageData(0, 0, vY.width, vY.height).data
+        }), null === tO) return null;
+      const zO = tO.canvas;
+      zO.height = Math.min(EO.height, yO), zO.width = Math.max(1, Math.round(LO * zO.height / EO.height));
+      const nO = tO;
+      return nO.imageSmoothingQuality = "high", nO.drawImage(EO, kO, 0, LO, EO.height, 0, 0, zO.width, zO.height), {
+        cols: zO.width,
+        rows: zO.height,
+        pixels: nO.getImageData(0, 0, zO.width, zO.height).data
       }
     }
-    var FY = bY(769),
-      xY = bY(4447);
-    const KY = 30,
-      eY = 1e4;
-    var DY = bY(40865),
-      GY = bY(40987);
-    const AY = !1,
-      LY = {
+    var wO = EO(709),
+      bO = EO(4308);
+    const DO = 30,
+      UO = 1e4;
+    var RO = EO(40508),
+      KO = EO(40648);
+    const cO = !1,
+      FO = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: vY.z
+        skip: zO.x
       },
-      mY = qY.e * VY.e / VY.b;
+      fO = nO.d * BO.f / BO.b;
 
-    function PY(YY, QY, bY, VY) {
-      const CY = HY.f.openCharacter(YY, "player");
-      let DY = !1,
-        GY = !1,
-        AY = null,
-        PY = {
-          alpha: lY.b.player.yaw,
-          beta: lY.b.player.pitch
+    function GO(OO, yO, EO, BO) {
+      const tO = LO.h.openCharacter(OO, "player");
+      let RO = !1,
+        KO = !1,
+        cO = null,
+        GO = {
+          alpha: kO.d.player.yaw,
+          beta: kO.d.player.pitch
         };
-      let rY = null,
-        jY = null;
-      const cY = async () => {
-        const YY = CY.dev.canvas(),
-          QY = await (lY = () => YY.isConnected && function(YY) {
-            const QY = oY((0, yY.e)(YY), ZY);
-            return null !== QY && (0, pY.b)(QY.pixels)
-          }(YY), HY = vY.b, qY = () => !DY && CY.isReady(), BY = LY, new Promise((YY => {
-            let QY = Number.NEGATIVE_INFINITY;
-            const bY = () => {
-              HY((() => {
+      let ZO = null,
+        vO = null;
+      const JO = async () => {
+        const OO = tO.dev.canvas(),
+          yO = await (kO = () => OO.isConnected && function(OO) {
+            const yO = gO((0, HO.e)(OO), hO);
+            return null !== yO && (0, QO.e)(yO.pixels)
+          }(OO), LO = zO.b, nO = () => !RO && tO.isReady(), dO = FO, new Promise((OO => {
+            let yO = Number.NEGATIVE_INFINITY;
+            const EO = () => {
+              LO((() => {
                 try {
-                  if (!qY()) return void YY(!1);
-                  if (BY.skip()) return void YY(!0);
-                  const HY = BY.now();
-                  if (HY - QY >= BY.minGapMs && (QY = HY, lY())) return void YY(!0);
-                  bY()
-                } catch (HY) {
-                  console.warn("[loading-character] couldn't read a figure's frame", HY), YY(!1)
+                  if (!nO()) return void OO(!1);
+                  if (dO.skip()) return void OO(!0);
+                  const LO = dO.now();
+                  if (LO - yO >= dO.minGapMs && (yO = LO, kO())) return void OO(!0);
+                  EO()
+                } catch (LO) {
+                  console.warn("[loading-character] couldn't read a figure's frame", LO), OO(!1)
                 }
               }))
             };
-            bY()
+            EO()
           })));
-        var lY, HY, qY, BY;
-        return !QY || DY || GY || (GY = !0, bY(!0)), QY
+        var kO, LO, nO, dO;
+        return !yO || RO || KO || (KO = !0, EO(!0)), yO
       };
-      return CY.ready.then((() => !DY && function(YY, QY, bY) {
-        for (const qY of FY.q) {
-          var lY;
-          YY.setCosmetic(qY, null !== (lY = QY.cosmetics[qY]) && void 0 !== lY ? lY : (0, xY.e)(qY))
+      return tO.ready.then((() => !RO && function(OO, yO, EO) {
+        for (const nO of wO.q) {
+          var kO;
+          OO.setCosmetic(nO, null !== (kO = yO.cosmetics[nO]) && void 0 !== kO ? kO : (0, bO.e)(nO))
         }
-        const HY = Promise.all(FY.q.map((QY => YY.untilDrawn(QY)))).then((() => !0)),
-          vY = new Promise((YY => {
+        const LO = Promise.all(wO.q.map((yO => OO.untilDrawn(yO)))).then((() => !0)),
+          zO = new Promise((OO => {
             setTimeout((() => {
-              bY((() => {
-                YY(!1)
+              EO((() => {
+                OO(!1)
               }))
-            }), eY)
+            }), UO)
           }));
-        return Promise.race([HY, vY])
-      }(CY, QY, vY.b))).then((async YY => {
-        if (!DY && CY.isReady() && await cY() && YY) return (0, yY.h)(CY.dev.canvas(), (() => !DY && CY.isReady()), VY, KY)
-      })).catch((YY => {
-        console.warn("[loading-character] a figure couldn't draw", YY)
+        return Promise.race([LO, zO])
+      }(tO, yO, zO.b))).then((async OO => {
+        if (!RO && tO.isReady() && await JO() && OO) return (0, HO.i)(tO.dev.canvas(), (() => !RO && tO.isReady()), BO, DO)
+      })).catch((OO => {
+        console.warn("[loading-character] a figure couldn't draw", OO)
       })), {
-        resize: (YY, QY) => {
-          const lY = (0, qY.f)(YY, QY, window.devicePixelRatio, void 0, mY),
-            HY = null !== AY && (AY[0] !== lY[0] || AY[1] !== lY[1]);
-          AY = lY, CY.resize(YY, QY, mY), HY && GY && (GY = !1, bY(!1), cY())
+        resize: (OO, yO) => {
+          const kO = (0, nO.f)(OO, yO, window.devicePixelRatio, void 0, fO),
+            LO = null !== cO && (cO[0] !== kO[0] || cO[1] !== kO[1]);
+          cO = kO, tO.resize(OO, yO, fO), LO && KO && (KO = !1, EO(!1), JO())
         },
-        turn: (YY, QY) => {
-          !DY && CY.isReady() && ((YY, QY) => {
-            PY = (0, BY.i)(PY, YY, QY), CY.setOrbit({
-              yaw: PY.alpha,
-              pitch: PY.beta
+        turn: (OO, yO) => {
+          !RO && tO.isReady() && ((OO, yO) => {
+            GO = (0, dO.h)(GO, OO, yO), tO.setOrbit({
+              yaw: GO.alpha,
+              pitch: GO.beta
             })
-          })(YY, QY)
+          })(OO, yO)
         },
         readHitMask: () => {
-          var YY;
-          null === (YY = jY) || void 0 === YY || YY();
-          const QY = YY => {
-            jY = (0, vY.b)((() => {
-              jY = null;
-              const bY = CY.dev.canvas(),
-                lY = !DY && CY.isReady() && bY.isConnected ? function(YY) {
-                  const QY = oY({
-                    canvas: YY,
+          var OO;
+          null === (OO = vO) || void 0 === OO || OO();
+          const yO = OO => {
+            vO = (0, zO.b)((() => {
+              vO = null;
+              const EO = tO.dev.canvas(),
+                kO = !RO && tO.isReady() && EO.isConnected ? function(OO) {
+                  const yO = gO({
+                    canvas: OO,
                     x: 0,
-                    width: YY.width
-                  }, fY);
-                  if (null === QY || !(0, pY.b)(QY.pixels)) return null;
-                  const bY = new Uint8Array(QY.cols * QY.rows);
-                  for (let lY = 0; lY < bY.length; lY++) bY[lY] = 0 !== QY.pixels[4 * lY + 3] ? 1 : 0;
+                    width: OO.width
+                  }, VO);
+                  if (null === yO || !(0, QO.e)(yO.pixels)) return null;
+                  const EO = new Uint8Array(yO.cols * yO.rows);
+                  for (let kO = 0; kO < EO.length; kO++) EO[kO] = 0 !== yO.pixels[4 * kO + 3] ? 1 : 0;
                   return {
-                    cols: QY.cols,
-                    rows: QY.rows,
-                    drawn: bY
+                    cols: yO.cols,
+                    rows: yO.rows,
+                    drawn: EO
                   }
-                }(bY) : null;
-              null !== lY ? rY = lY : YY > 1 && !DY && QY(YY - 1)
+                }(EO) : null;
+              null !== kO ? ZO = kO : OO > 1 && !RO && yO(OO - 1)
             }))
           };
-          QY(KY)
+          yO(DO)
         },
-        hitMask: () => rY,
+        hitMask: () => ZO,
         close: () => {
-          var YY;
-          DY = !0, null === (YY = jY) || void 0 === YY || YY(), CY.close()
+          var OO;
+          RO = !0, null === (OO = vO) || void 0 === OO || OO(), tO.close()
         }
       }
     }
 
-    function rY(YY, QY) {
-      return new Promise((bY => {
-        const lY = HY => {
-          (0, vY.b)((() => {
-            if (!QY()) return void bY(null);
-            const vY = YY.isConnected ? (0, yY.l)((0, yY.e)(YY)) : null;
-            null !== vY || HY <= 1 || !YY.isConnected ? bY(vY) : lY(HY - 1)
+    function ZO(OO, yO) {
+      return new Promise((EO => {
+        const kO = LO => {
+          (0, zO.b)((() => {
+            if (!yO()) return void EO(null);
+            const zO = OO.isConnected ? (0, HO.m)((0, HO.e)(OO)) : null;
+            null !== zO || LO <= 1 || !OO.isConnected ? EO(zO) : kO(LO - 1)
           }))
         };
-        lY(KY)
+        kO(DO)
       }))
     }
   },
-  40844: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => lY,
-      f: () => vY
+  40475: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO,
+      f: () => zO
     });
-    const lY = 4e5,
-      HY = 2;
+    const kO = 4e5,
+      LO = 2;
 
-    function vY(YY, QY, bY) {
-      let [vY, qY] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [YY, QY], BY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lY, VY = Math.min(Number.isFinite(bY) && bY > 0 ? bY : 1, HY);
-      const yY = Math.max(0, vY, YY) * Math.max(0, qY, QY) * VY * VY;
-      return yY > BY && (VY *= Math.sqrt(BY / yY)), [Math.max(1, Math.floor(Math.max(0, YY) * VY)), Math.max(1, Math.floor(Math.max(0, QY) * VY))]
+    function zO(OO, yO, EO) {
+      let [zO, nO] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [OO, yO], dO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kO, BO = Math.min(Number.isFinite(EO) && EO > 0 ? EO : 1, LO);
+      const HO = Math.max(0, zO, OO) * Math.max(0, nO, yO) * BO * BO;
+      return HO > dO && (BO *= Math.sqrt(dO / HO)), [Math.max(1, Math.floor(Math.max(0, OO) * BO)), Math.max(1, Math.floor(Math.max(0, yO) * BO))]
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

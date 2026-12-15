@@ -1,23 +1,23 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  42047: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      InGameUi: () => HY.e,
-      JoinWaitPrewarm: () => vY.b,
-      LobbyLeaderboard: () => qY.c,
-      loadCharacterCustomisationUI: () => lY.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => lY.loadCharacterPreview,
-      loadGameAheadOfCode: () => lY.loadGameAheadOfCode,
-      matchmakeAndPlay: () => lY.matchmakeAndPlay,
-      matchmakeForAhead: () => lY.matchmakeForAhead,
-      setUpGame: () => lY.setUpGame
+  41700: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      InGameUi: () => LO.c,
+      JoinWaitPrewarm: () => zO.b,
+      LobbyLeaderboard: () => nO.e,
+      loadCharacterCustomisationUI: () => kO.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => kO.loadCharacterPreview,
+      loadGameAheadOfCode: () => kO.loadGameAheadOfCode,
+      matchmakeAndPlay: () => kO.matchmakeAndPlay,
+      matchmakeForAhead: () => kO.matchmakeForAhead,
+      setUpGame: () => kO.setUpGame
     });
-    var lY = bY(41427),
-      HY = bY(41500),
-      vY = bY(42038),
-      qY = bY(42030)
+    var kO = EO(41109),
+      LO = EO(41160),
+      zO = EO(41695),
+      nO = EO(41682)
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

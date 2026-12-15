@@ -1,196 +1,196 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  43477: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => fY,
-      f: () => VY,
-      i: () => pY
+  43171: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => VO,
+      f: () => BO,
+      g: () => QO
     });
-    var lY = bY(2553),
-      HY = bY(1628),
-      vY = bY(43171),
-      qY = bY(43175),
-      BY = bY(43187);
-    const VY = new class {
+    var kO = EO(2441),
+      LO = EO(1475),
+      zO = EO(42822),
+      nO = EO(42824),
+      dO = EO(42847);
+    const BO = new class {
       constructor() {
         this.members = new Map
       }
-      apply(YY) {
-        const QY = {
+      apply(OO) {
+        const yO = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const lY of YY.eY) {
-          let YY = this.members.get(lY.DY);
-          if (YY || (YY = {
+        for (const kO of OO.UO) {
+          let OO = this.members.get(kO.RO);
+          if (OO || (OO = {
               name: null,
               settings: {}
-            }, this.members.set(lY.DY, YY), QY.added.push(lY.DY)), null !== lY.GY && (YY.name = lY.GY), null !== lY.AY || lY.LY.length > 0) {
-            const bY = null === lY.AY ? {} : JSON.parse(lY.AY);
-            Object.assign(YY.settings, bY);
-            for (const QY of lY.LY) delete YY.settings[QY], bY[QY] = void 0;
-            QY.settingChanges.push({
-              playerId: lY.DY,
-              settings: bY
+            }, this.members.set(kO.RO, OO), yO.added.push(kO.RO)), null !== kO.KO && (OO.name = kO.KO), null !== kO.cO || kO.FO.length > 0) {
+            const EO = null === kO.cO ? {} : JSON.parse(kO.cO);
+            Object.assign(OO.settings, EO);
+            for (const yO of kO.FO) delete OO.settings[yO], EO[yO] = void 0;
+            yO.settingChanges.push({
+              playerId: kO.RO,
+              settings: EO
             })
           }
         }
-        for (const lY of YY.mY) {
-          const YY = this.members.get(lY);
-          var bY;
-          if (YY) this.members.delete(lY), QY.removed.push({
-            playerId: lY,
-            name: null !== (bY = YY.name) && void 0 !== bY ? bY : void 0
+        for (const kO of OO.fO) {
+          const OO = this.members.get(kO);
+          var EO;
+          if (OO) this.members.delete(kO), yO.removed.push({
+            playerId: kO,
+            name: null !== (EO = OO.name) && void 0 !== EO ? EO : void 0
           })
         }
-        return QY
+        return yO
       }
-      has(YY) {
-        return this.members.has(YY)
+      has(OO) {
+        return this.members.has(OO)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(YY) {
-        var QY, bY;
-        return null !== (QY = null === (bY = this.members.get(YY)) || void 0 === bY ? void 0 : bY.name) && void 0 !== QY ? QY : void 0
+      getName(OO) {
+        var yO, EO;
+        return null !== (yO = null === (EO = this.members.get(OO)) || void 0 === EO ? void 0 : EO.name) && void 0 !== yO ? yO : void 0
       }
-      getSettings(YY) {
-        var QY;
-        return null === (QY = this.members.get(YY)) || void 0 === QY ? void 0 : QY.settings
+      getSettings(OO) {
+        var yO;
+        return null === (yO = this.members.get(OO)) || void 0 === yO ? void 0 : yO.settings
       }
-      getSetting(YY, QY) {
-        var bY;
-        return null === (bY = this.members.get(YY)) || void 0 === bY ? void 0 : bY.settings[QY]
+      getSetting(OO, yO) {
+        var EO;
+        return null === (EO = this.members.get(OO)) || void 0 === EO ? void 0 : EO.settings[yO]
       }
       clear() {
         this.members.clear()
       }
     };
-    let yY = {};
+    let HO = {};
 
-    function pY(YY) {
-      return yY[YY]
+    function QO(OO) {
+      return HO[OO]
     }
-    const ZY = new HY.d;
+    const hO = new LO.d;
 
-    function fY(YY) {
-      return ZY.add(YY)
+    function VO(OO) {
+      return hO.add(OO)
     }
 
-    function CY(YY) {
-      ZY.callEach(YY, "a roster listener")
-    }(0, BY.k)(vY.Z, (YY => {
-      const QY = (0, qY.d)(vY.Z, YY);
-      if (void 0 === QY) return;
-      const bY = QY.eY.some((YY => {
+    function tO(OO) {
+      hO.callEach(OO, "a roster listener")
+    }(0, dO.j)(zO.$, (OO => {
+      const yO = (0, nO.f)(zO.$, OO);
+      if (void 0 === yO) return;
+      const EO = yO.UO.some((OO => {
           let {
-            DY: QY,
-            GY: bY
-          } = YY;
-          return null !== bY && VY.has(QY) && VY.getName(QY) !== bY
+            RO: yO,
+            KO: EO
+          } = OO;
+          return null !== EO && BO.has(yO) && BO.getName(yO) !== EO
         })),
         {
-          added: HY,
-          removed: BY,
-          settingChanges: yY
-        } = VY.apply(QY),
-        pY = new Set;
-      for (const lY of yY)
-        for (const YY in lY.settings) pY.add(YY);
-      const ZY = bY || HY.length > 0 || BY.length > 0;
-      (ZY || pY.has("hideNameSeed")) && function() {
-        const YY = new Map;
-        for (const QY of VY.ids()) {
-          const bY = VY.getName(QY),
-            lY = VY.getSetting(QY, "hideNameSeed");
-          void 0 !== bY && void 0 !== lY && null !== lY && YY.set(bY, lY)
+          added: LO,
+          removed: dO,
+          settingChanges: HO
+        } = BO.apply(yO),
+        QO = new Set;
+      for (const kO of HO)
+        for (const OO in kO.settings) QO.add(OO);
+      const hO = EO || LO.length > 0 || dO.length > 0;
+      (hO || QO.has("hideNameSeed")) && function() {
+        const OO = new Map;
+        for (const yO of BO.ids()) {
+          const EO = BO.getName(yO),
+            kO = BO.getSetting(yO, "hideNameSeed");
+          void 0 !== EO && void 0 !== kO && null !== kO && OO.set(EO, kO)
         }
-        lY.d.replaceAll(YY)
-      }(), CY({
+        kO.c.replaceAll(OO)
+      }(), tO({
         kind: "roster",
-        members: ZY,
-        settings: pY
+        members: hO,
+        settings: QO
       })
-    })), (0, BY.k)(vY.L, (YY => {
-      const QY = (0, qY.d)(vY.L, YY);
-      if (void 0 !== QY) {
+    })), (0, dO.j)(zO.T, (OO => {
+      const yO = (0, nO.f)(zO.T, OO);
+      if (void 0 !== yO) {
         for (const {
-            kb: YY,
-            Yl: bY,
-            Ql: lY
+            zk: OO,
+            nk: EO,
+            dk: kO
           }
-          of QY) yY[YY] = {
-          ...yY[YY],
-          [bY]: lY
+          of yO) HO[OO] = {
+          ...HO[OO],
+          [EO]: kO
         };
-        CY({
+        tO({
           kind: "cosmetics",
-          updates: QY
+          updates: yO
         })
       }
-    })), (0, BY.f)((() => {
-      VY.clear(), yY = {}, lY.d.clear(), CY({
+    })), (0, dO.g)((() => {
+      BO.clear(), HO = {}, kO.c.clear(), tO({
         kind: "reset",
         resume: !1
       })
-    })), (0, BY.i)((() => {
-      VY.clear(), CY({
+    })), (0, dO.i)((() => {
+      BO.clear(), tO({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  55789: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      packetTapSource: () => fY
+  55455: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      packetTapSource: () => VO
     });
-    var lY = bY(2569),
-      HY = bY(43147),
-      vY = bY(7443),
-      qY = bY(43477),
-      BY = bY(41137),
-      VY = bY(16),
-      yY = (bY(1765), bY(41691), bY(7455));
+    var kO = EO(2463),
+      LO = EO(42791),
+      zO = EO(7253),
+      nO = EO(43171),
+      dO = EO(40807),
+      BO = EO(21),
+      HO = (EO(1611), EO(41350), EO(7266));
 
-    function pY(YY) {
-      const QY = YY.host(),
-        bY = [],
-        lY = [NaN, NaN, NaN];
-      let vY = Number.MAX_SAFE_INTEGER,
-        qY = !1;
-      if (null !== QY && void 0 !== QY && QY.isCoreRunning)
-        if (QY.api.readPosition(QY.api.localId, lY)) {
-          qY = QY.chunks.isLoaded(lY[0], lY[1], lY[2]);
-          const YY = QY.api.apiView;
-          vY = Math.max(Math.abs(HY.v.localVel(YY, 0, 0)), Math.abs(HY.v.localVel(YY, 0, 1)), Math.abs(HY.v.localVel(YY, 0, 2))), qY || bY.push("the player's chunk isn't stored")
-        } else bY.push("the local player hasn't spawned");
-      else bY.push("no game session");
-      const BY = YY.header();
-      let pY = !0;
-      if (YY.rendererBound()) {
-        var ZY, fY;
-        const YY = null !== (ZY = null === BY || void 0 === BY ? void 0 : BY.firstView) && void 0 !== ZY ? ZY : yY.R.NotYet,
-          QY = null !== (fY = null === BY || void 0 === BY ? void 0 : BY.renderPending) && void 0 !== fY ? fY : 0;
-        YY === yY.R.NotYet && (pY = !1, bY.push("the first view hasn't drawn")), 0 !== QY && (pY = !1, bY.push(`${QY} renderer jobs pending`))
+    function QO(OO) {
+      const yO = OO.host(),
+        EO = [],
+        kO = [NaN, NaN, NaN];
+      let zO = Number.MAX_SAFE_INTEGER,
+        nO = !1;
+      if (null !== yO && void 0 !== yO && yO.isCoreRunning)
+        if (yO.api.readPosition(yO.api.localId, kO)) {
+          nO = yO.chunks.isLoaded(kO[0], kO[1], kO[2]);
+          const OO = yO.api.apiView;
+          zO = Math.max(Math.abs(LO.r.localVel(OO, 0, 0)), Math.abs(LO.r.localVel(OO, 0, 1)), Math.abs(LO.r.localVel(OO, 0, 2))), nO || EO.push("the player's chunk isn't stored")
+        } else EO.push("the local player hasn't spawned");
+      else EO.push("no game session");
+      const dO = OO.header();
+      let QO = !0;
+      if (OO.rendererBound()) {
+        var hO, VO;
+        const OO = null !== (hO = null === dO || void 0 === dO ? void 0 : dO.firstView) && void 0 !== hO ? hO : HO.Z.NotYet,
+          yO = null !== (VO = null === dO || void 0 === dO ? void 0 : dO.renderPending) && void 0 !== VO ? VO : 0;
+        OO === HO.Z.NotYet && (QO = !1, EO.push("the first view hasn't drawn")), 0 !== yO && (QO = !1, EO.push(`${yO} renderer jobs pending`))
       }
-      const CY = qY ? 0 : 1;
+      const tO = nO ? 0 : 1;
       return {
-        gameState: VY.d.get("gameState"),
-        playerChunkReady: qY,
-        pendingChunks: CY,
+        gameState: BO.e.get("gameState"),
+        playerChunkReady: nO,
+        pendingChunks: tO,
         pendingByQueue: {
-          playerChunk: CY
+          playerChunk: tO
         },
-        sceneReady: pY,
-        notReady: bY,
-        playerPosition: lY,
-        playerSpeed: vY
+        sceneReady: QO,
+        notReady: EO,
+        playerPosition: kO,
+        playerSpeed: zO
       }
     }
-    const ZY = [
+    const hO = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function fY(YY) {
-      const QY = () => {
-          const YY = (0, BY.i)();
-          return null !== YY && void 0 !== YY && YY.isCoreRunning ? YY : null
+    function VO(OO) {
+      const yO = () => {
+          const OO = (0, dO.i)();
+          return null !== OO && void 0 !== OO && OO.isCoreRunning ? OO : null
         },
-        bY = [0, 0, 0];
+        EO = [0, 0, 0];
       return {
         loadState: () => {
-          const bY = pY({
-              host: BY.i,
-              ...YY
+          const EO = QO({
+              host: dO.i,
+              ...OO
             }),
-            lY = QY(),
-            [vY, qY, VY] = bY.playerPosition;
-          let yY = 0;
-          if (lY && Number.isFinite(vY) && Number.isFinite(qY) && Number.isFinite(VY))
-            for (const [YY, QY, BY] of ZY) lY.chunks.isLoaded(vY + YY * HY.F, qY + QY * HY.F, VY + BY * HY.F) || yY++;
-          else yY = 1;
+            kO = yO(),
+            [zO, nO, BO] = EO.playerPosition;
+          let HO = 0;
+          if (kO && Number.isFinite(zO) && Number.isFinite(nO) && Number.isFinite(BO))
+            for (const [OO, yO, dO] of hO) kO.chunks.isLoaded(zO + OO * LO.x, nO + yO * LO.x, BO + dO * LO.x) || HO++;
+          else HO = 1;
           return {
-            ...bY,
-            pendingChunks: yY,
+            ...EO,
+            pendingChunks: HO,
             pendingByQueue: {
-              ...bY.pendingByQueue,
-              toRequest: yY,
+              ...EO.pendingByQueue,
+              toRequest: HO,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var QY, bY;
-          return null !== (QY = null === (bY = YY.header()) || void 0 === bY ? void 0 : bY.tickIndex) && void 0 !== QY ? QY : null
+          var yO, EO;
+          return null !== (yO = null === (EO = OO.header()) || void 0 === EO ? void 0 : EO.tickIndex) && void 0 !== yO ? yO : null
         },
         pose: () => {
-          const YY = QY();
-          if (null === YY || void 0 === YY || !YY.api.readPosition(YY.api.localId, bY)) return null;
-          const lY = YY.api.apiView;
+          const OO = yO();
+          if (null === OO || void 0 === OO || !OO.api.readPosition(OO.api.localId, EO)) return null;
+          const kO = OO.api.apiView;
           return {
-            p: [bY[0], bY[1], bY[2]],
-            h: HY.v.heading(lY, 0),
-            pi: HY.v.pitch(lY, 0)
+            p: [EO[0], EO[1], EO[2]],
+            h: LO.r.heading(kO, 0),
+            pi: LO.r.pitch(kO, 0)
           }
         },
         eye: () => {
-          const YY = QY();
-          if (!YY) return null;
-          const bY = YY.api.apiView;
-          return [HY.v.ZbY(bY, 0, 0), HY.v.ZbY(bY, 0, 1), HY.v.ZbY(bY, 0, 2)]
+          const OO = yO();
+          if (!OO) return null;
+          const EO = OO.api.apiView;
+          return [LO.r.yEO(EO, 0, 0), LO.r.yEO(EO, 0, 1), LO.r.yEO(EO, 0, 2)]
         },
-        look: YY => {
-          const bY = QY();
-          return !!bY && (bY.clientApi.turnCamera([YY[0], YY[1], YY[2]], 0), !0)
+        look: OO => {
+          const EO = yO();
+          return !!EO && (EO.clientApi.turnCamera([OO[0], OO[1], OO[2]], 0), !0)
         },
-        move: YY => {
-          var bY;
-          const lY = QY();
-          return null !== (bY = null === lY || void 0 === lY ? void 0 : lY.padMove(YY.x, YY.y, YY.speed, YY.headingOffset, YY.padBits, 0)) && void 0 !== bY && bY
+        move: OO => {
+          var EO;
+          const kO = yO();
+          return null !== (EO = null === kO || void 0 === kO ? void 0 : kO.padMove(OO.x, OO.y, OO.speed, OO.headingOffset, OO.padBits, 0)) && void 0 !== EO && EO
         },
-        blockAt: (YY, bY, lY) => {
-          const HY = QY();
-          return HY ? HY.chunks.yq(YY, bY, lY) : null
+        blockAt: (OO, EO, kO) => {
+          const LO = yO();
+          return LO ? LO.chunks.bn(OO, EO, kO) : null
         },
-        roomPlayers: () => qY.f.ids().length,
+        roomPlayers: () => nO.f.ids().length,
         otherPlayerNames: () => {
-          var YY;
-          const bY = null === (YY = QY()) || void 0 === YY ? void 0 : YY.api.localId;
-          return qY.f.ids().filter((YY => +YY !== bY)).map((YY => qY.f.getName(YY))).filter((YY => !!YY))
+          var OO;
+          const EO = null === (OO = yO()) || void 0 === OO ? void 0 : OO.api.localId;
+          return nO.f.ids().filter((OO => +OO !== EO)).map((OO => nO.f.getName(OO))).filter((OO => !!OO))
         },
-        clientOption: YY => lY.c.values[YY],
-        onTicks: YY => (0, vY.A)((QY => {
-          QY > 0 && YY()
+        clientOption: OO => kO.e.values[OO],
+        onTicks: OO => (0, zO.D)((yO => {
+          yO > 0 && OO()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,668 +1,668 @@
 export const id = 314;
 export const ids = [314];
 export const modules = {
-  43601: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY,
-      d: () => BY
+  43301: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => BO,
+      i: () => dO
     });
-    var lY = bY(4343),
-      HY = bY(1517),
-      vY = bY(41278),
-      qY = bY(1418);
+    var kO = EO(4230),
+      LO = EO(1358),
+      zO = EO(40957),
+      nO = EO(1265);
 
-    function BY(YY) {
-      return `AchievementDifficulty-${YY}`
+    function dO(OO) {
+      return `AchievementDifficulty-${OO}`
     }
 
-    function VY(YY) {
+    function BO(OO) {
       let {
-        difficulty: QY,
-        labelShown: bY = !0
-      } = YY;
+        difficulty: yO,
+        labelShown: EO = !0
+      } = OO;
       const {
-        t: VY
-      } = (0, HY.B)(), yY = lY.g.indexOf(QY) + 1;
-      return (0, qY.jsxs)("span", {
-        className: `AchievementDifficultyPips ${BY(QY)}`,
-        children: [(0, qY.jsx)("span", {
+        t: BO
+      } = (0, LO.B)(), HO = kO.e.indexOf(yO) + 1;
+      return (0, nO.jsxs)("span", {
+        className: `AchievementDifficultyPips ${dO(yO)}`,
+        children: [(0, nO.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: lY.g.map(((YY, QY) => (0, qY.jsx)("span", {
-            className: QY < yY ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, YY)))
-        }), (0, qY.jsx)("span", {
-          className: bY ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, vY.n)(VY, QY)
+          children: kO.e.map(((OO, yO) => (0, nO.jsx)("span", {
+            className: yO < HO ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, OO)))
+        }), (0, nO.jsx)("span", {
+          className: EO ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, zO.o)(BO, yO)
         })]
       })
     }
   },
-  43628: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY
+  43330: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => dO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1517),
-      qY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1358),
+      nO = EO(1265);
 
-    function BY(YY) {
+    function dO(OO) {
       let {
-        value: QY,
-        target: bY,
-        compact: lY = !1
-      } = YY;
+        value: yO,
+        target: EO,
+        compact: kO = !1
+      } = OO;
       const {
-        t: BY,
-        selectedLanguage: VY
-      } = (0, vY.B)(), yY = BY("achievements:progress", {
-        value: QY.toLocaleString(VY.code),
-        target: bY.toLocaleString(VY.code)
+        t: dO,
+        selectedLanguage: BO
+      } = (0, zO.B)(), HO = dO("achievements:progress", {
+        value: yO.toLocaleString(BO.code),
+        target: EO.toLocaleString(BO.code)
       });
-      return (0, qY.jsxs)("div", {
-        className: HY()("AchievementProgress", {
-          Compact: lY
+      return (0, nO.jsxs)("div", {
+        className: LO()("AchievementProgress", {
+          Compact: kO
         }),
-        children: [(0, qY.jsx)("div", {
+        children: [(0, nO.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": bY,
-          "aria-valuenow": QY,
-          "aria-valuetext": yY,
-          children: (0, qY.jsx)("div", {
+          "aria-valuemax": EO,
+          "aria-valuenow": yO,
+          "aria-valuetext": HO,
+          children: (0, nO.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*QY/bY)}%`
+              width: `${Math.min(100,100*yO/EO)}%`
             }
           })
-        }), (0, qY.jsx)("span", {
+        }), (0, nO.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: yY
+          children: HO
         })]
       })
     }
   },
-  43634: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => yY
+  43339: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => HO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1517),
-      qY = bY(1813),
-      BY = bY(41278),
-      VY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1358),
+      nO = EO(1674),
+      dO = EO(40957),
+      BO = EO(1265);
 
-    function yY(YY) {
+    function HO(OO) {
       let {
-        rarity: QY,
-        className: bY
-      } = YY;
+        rarity: yO,
+        className: EO
+      } = OO;
       const {
-        t: lY,
-        selectedLanguage: yY
-      } = (0, vY.B)();
-      return (0, VY.jsxs)("span", {
-        className: HY()("AchievementRarityLabel", `AchievementRarity-${QY.tier}`, bY),
-        children: [(0, VY.jsx)(qY.e, {
+        t: kO,
+        selectedLanguage: HO
+      } = (0, zO.B)();
+      return (0, BO.jsxs)("span", {
+        className: LO()("AchievementRarityLabel", `AchievementRarity-${yO.tier}`, EO),
+        children: [(0, BO.jsx)(nO.c, {
           name: "gem"
-        }), (0, BY.x)(lY, yY.code, QY)]
+        }), (0, dO.v)(kO, HO.code, yO)]
       })
     }
   },
-  43582: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => CY,
-      g: () => ZY,
-      h: () => xY,
-      l: () => BY,
-      m: () => fY,
-      o: () => KY,
-      r: () => eY,
-      u: () => FY,
-      w: () => yY,
-      x: () => oY,
-      y: () => pY
+  43289: (OO, yO, EO) => {
+    EO.d(yO, {
+      D: () => QO,
+      e: () => tO,
+      f: () => hO,
+      g: () => bO,
+      h: () => dO,
+      l: () => VO,
+      m: () => DO,
+      o: () => UO,
+      r: () => wO,
+      v: () => HO,
+      z: () => gO
     });
-    var lY = bY(4343),
-      HY = bY(43537),
-      vY = bY(43587);
+    var kO = EO(4230),
+      LO = EO(43243),
+      zO = EO(43291);
 
-    function qY(YY) {
-      var QY, bY;
-      const lY = YY.filter((YY => null !== YY.unlockedAt)),
-        HY = null !== (QY = lY.at(-1)) && void 0 !== QY ? QY : YY[0],
-        vY = null !== (bY = YY.slice(null === HY.unlockedAt ? 0 : YY.indexOf(HY) + 1).find((YY => null === YY.unlockedAt))) && void 0 !== bY ? bY : null,
-        qY = lY.filter((YY => YY.toClaim));
+    function nO(OO) {
+      var yO, EO;
+      const kO = OO.filter((OO => null !== OO.unlockedAt)),
+        LO = null !== (yO = kO.at(-1)) && void 0 !== yO ? yO : OO[0],
+        zO = null !== (EO = OO.slice(null === LO.unlockedAt ? 0 : OO.indexOf(LO) + 1).find((OO => null === OO.unlockedAt))) && void 0 !== EO ? EO : null,
+        nO = kO.filter((OO => OO.toClaim));
       return {
-        key: YY[0].key,
-        tiers: YY,
-        face: HY,
-        next: vY,
-        toClaim: qY
+        key: OO[0].key,
+        tiers: OO,
+        face: LO,
+        next: zO,
+        toClaim: nO
       }
     }
 
-    function BY(YY) {
-      if (0 === YY.toClaim.length) return null;
-      const QY = YY.toClaim.filter((YY => YY.claimableHere)),
-        bY = QY.length > 0 ? QY : YY.toClaim;
-      let lY = 0;
-      for (const HY of bY) lY += HY.xp;
+    function dO(OO) {
+      if (0 === OO.toClaim.length) return null;
+      const yO = OO.toClaim.filter((OO => OO.claimableHere)),
+        EO = yO.length > 0 ? yO : OO.toClaim;
+      let kO = 0;
+      for (const LO of EO) kO += LO.xp;
       return {
-        keys: QY.map((YY => YY.key)),
-        xp: lY,
-        rewards: (0, HY.k)(bY.map((YY => YY.reward))),
-        here: QY.length > 0
+        keys: yO.map((OO => OO.key)),
+        xp: kO,
+        rewards: (0, LO.i)(EO.map((OO => OO.reward))),
+        here: yO.length > 0
       }
     }
 
-    function VY(YY) {
-      let QY = null;
-      for (const bY of YY.toClaim) bY.claimableHere && (null === QY || bY.unlockedAt > QY) && (QY = bY.unlockedAt);
-      return QY
+    function BO(OO) {
+      let yO = null;
+      for (const EO of OO.toClaim) EO.claimableHere && (null === yO || EO.unlockedAt > yO) && (yO = EO.unlockedAt);
+      return yO
     }
 
-    function yY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return ZY((0, vY.r)(YY, QY, bY).filter((YY => !(0, lY.fb)(YY.definition, bY))), (0, lY.W)(QY))
+    function HO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return hO((0, zO.o)(OO, yO, EO).filter((OO => !(0, kO.jb)(OO.definition, EO))), (0, kO.bb)(yO))
     }
 
-    function pY(YY, QY) {
-      return (0, lY.ab)(YY, QY).length > 0
+    function QO(OO, yO) {
+      return (0, kO.gb)(OO, yO).length > 0
     }
 
-    function ZY(YY, QY) {
-      const bY = new Map(YY.map((YY => [YY.id, YY]))),
-        lY = new Map;
-      for (const vY of QY) {
-        const YY = vY.ids.flatMap((YY => {
-          var QY;
-          return null !== (QY = bY.get(YY)) && void 0 !== QY ? QY : []
+    function hO(OO, yO) {
+      const EO = new Map(OO.map((OO => [OO.id, OO]))),
+        kO = new Map;
+      for (const zO of yO) {
+        const OO = zO.ids.flatMap((OO => {
+          var yO;
+          return null !== (yO = EO.get(OO)) && void 0 !== yO ? yO : []
         }));
-        for (const QY of vY.ids) lY.set(QY, YY)
+        for (const yO of zO.ids) kO.set(yO, OO)
       }
-      const HY = [];
-      for (const vY of YY) {
-        const YY = lY.get(vY.id);
-        YY ? YY[0] === vY && HY.push(qY(YY)) : HY.push(qY([vY]))
+      const LO = [];
+      for (const zO of OO) {
+        const OO = kO.get(zO.id);
+        OO ? OO[0] === zO && LO.push(nO(OO)) : LO.push(nO([zO]))
       }
-      return HY
+      return LO
     }
 
-    function fY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const bY = YY.scopes.filter((YY => YY !== lY.bb)),
-        HY = YY => {
-          if (YY.scope === lY.bb) return bY.length;
-          const QY = bY.indexOf(YY.scope);
-          return -1 === QY ? bY.length + 1 : QY
+    function VO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const EO = OO.scopes.filter((OO => OO !== kO.ib)),
+        LO = OO => {
+          if (OO.scope === kO.ib) return EO.length;
+          const yO = EO.indexOf(OO.scope);
+          return -1 === yO ? EO.length + 1 : yO
         };
-      return YY.shown.sets.filter((YY => pY(YY, QY))).sort(((YY, QY) => HY(YY) - HY(QY)))
+      return OO.shown.sets.filter((OO => QO(OO, yO))).sort(((OO, yO) => LO(OO) - LO(yO)))
     }
 
-    function CY(YY, QY) {
-      return YY.tiers.some((YY => YY.key === QY))
+    function tO(OO, yO) {
+      return OO.tiers.some((OO => OO.key === yO))
     }
 
-    function oY(YY, QY) {
-      var bY;
-      return null !== (bY = YY.tiers.find((YY => YY.key === QY))) && void 0 !== bY ? bY : YY.face
+    function gO(OO, yO) {
+      var EO;
+      return null !== (EO = OO.tiers.find((OO => OO.key === yO))) && void 0 !== EO ? EO : OO.face
     }
 
-    function FY(YY, QY) {
-      return YY.tiers.filter((YY => YY !== QY))
+    function wO(OO, yO) {
+      return OO.tiers.filter((OO => OO !== yO))
     }
 
-    function xY(YY, QY) {
-      var bY;
-      return null !== (bY = YY.find((YY => CY(YY, QY)))) && void 0 !== bY ? bY : null
+    function bO(OO, yO) {
+      var EO;
+      return null !== (EO = OO.find((OO => tO(OO, yO)))) && void 0 !== EO ? EO : null
     }
 
-    function KY(YY) {
-      var QY, bY;
-      let lY = null;
-      for (const qY of YY) {
-        var HY;
+    function DO(OO) {
+      var yO, EO;
+      let kO = null;
+      for (const nO of OO) {
+        var LO;
         const {
-          next: YY
-        } = qY;
-        if (!YY || !(0, vY.x)(YY)) continue;
-        const QY = null === (HY = lY) || void 0 === HY ? void 0 : HY.next;
-        (!QY || (0, vY.f)(YY, QY) < 0) && (lY = qY)
+          next: OO
+        } = nO;
+        if (!OO || !(0, zO.t)(OO)) continue;
+        const yO = null === (LO = kO) || void 0 === LO ? void 0 : LO.next;
+        (!yO || (0, zO.e)(OO, yO) < 0) && (kO = nO)
       }
-      return null !== (QY = null === (bY = lY) || void 0 === bY ? void 0 : bY.key) && void 0 !== QY ? QY : null
+      return null !== (yO = null === (EO = kO) || void 0 === EO ? void 0 : EO.key) && void 0 !== yO ? yO : null
     }
 
-    function eY(YY, QY) {
-      var bY, lY, HY, qY, BY;
-      let yY = null;
-      for (const vY of QY) {
-        const YY = VY(vY);
-        null !== YY && (null === yY || YY > yY.at) && (yY = {
-          key: vY.key,
-          at: YY
+    function UO(OO, yO) {
+      var EO, kO, LO, nO, dO;
+      let HO = null;
+      for (const zO of yO) {
+        const OO = BO(zO);
+        null !== OO && (null === HO || OO > HO.at) && (HO = {
+          key: zO.key,
+          at: OO
         })
       }
-      if (yY) return yY.key;
-      const pY = null === (bY = QY[0]) || void 0 === bY ? void 0 : bY.face.scope,
-        ZY = void 0 !== pY && YY.scopes.includes(pY) ? KY(QY) : null;
-      if (null !== ZY) return ZY;
-      const fY = null !== (lY = null !== (HY = null !== (qY = QY.find((YY => {
+      if (HO) return HO.key;
+      const QO = null === (EO = yO[0]) || void 0 === EO ? void 0 : EO.face.scope,
+        hO = void 0 !== QO && OO.scopes.includes(QO) ? DO(yO) : null;
+      if (null !== hO) return hO;
+      const VO = null !== (kO = null !== (LO = null !== (nO = yO.find((OO => {
         let {
-          next: QY
-        } = YY;
-        return null !== QY && (0, vY.x)(QY)
-      }))) && void 0 !== qY ? qY : QY.find((YY => {
+          next: yO
+        } = OO;
+        return null !== yO && (0, zO.t)(yO)
+      }))) && void 0 !== nO ? nO : yO.find((OO => {
         let {
-          next: QY
-        } = YY;
-        return null !== QY && !QY.hidden
-      }))) && void 0 !== HY ? HY : QY.find((YY => {
+          next: yO
+        } = OO;
+        return null !== yO && !yO.hidden
+      }))) && void 0 !== LO ? LO : yO.find((OO => {
         let {
-          next: QY
-        } = YY;
-        return null !== QY
-      }))) && void 0 !== lY ? lY : QY[0];
-      return null !== (BY = null === fY || void 0 === fY ? void 0 : fY.key) && void 0 !== BY ? BY : null
+          next: yO
+        } = OO;
+        return null !== yO
+      }))) && void 0 !== kO ? kO : yO[0];
+      return null !== (dO = null === VO || void 0 === VO ? void 0 : VO.key) && void 0 !== dO ? dO : null
     }
   },
-  43572: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => ZY,
-      g: () => yY,
-      j: () => CY
+  43279: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => hO,
+      f: () => HO,
+      i: () => tO
     });
-    var lY = bY(64),
-      HY = bY(43530);
+    var kO = EO(58),
+      LO = EO(43237);
 
-    function vY(YY) {
+    function zO(OO) {
       let {
-        achRarities: QY
-      } = YY;
-      return new Map(Object.entries(QY).map((YY => {
-        let [QY, {
-          achPercent: bY,
-          achTier: lY
-        }] = YY;
-        return [QY, {
-          percent: bY,
-          tier: lY
+        achRarities: yO
+      } = OO;
+      return new Map(Object.entries(yO).map((OO => {
+        let [yO, {
+          achPercent: EO,
+          achTier: kO
+        }] = OO;
+        return [yO, {
+          percent: EO,
+          tier: kO
         }]
       })))
     }
-    var qY = bY(1956),
-      BY = bY(1447),
-      VY = bY(16);
+    var nO = EO(1812),
+      dO = EO(1286),
+      BO = EO(21);
 
-    function yY() {
-      const [YY, QY] = (0, lY.useState)((() => HY.achievementClientState.getSnapshot()));
-      return (0, lY.useEffect)((() => (QY(HY.achievementClientState.getSnapshot()), HY.achievementClientState.subscribe((() => {
-        QY(HY.achievementClientState.getSnapshot())
-      })))), []), YY
+    function HO() {
+      const [OO, yO] = (0, kO.useState)((() => LO.achievementClientState.getSnapshot()));
+      return (0, kO.useEffect)((() => (yO(LO.achievementClientState.getSnapshot()), LO.achievementClientState.subscribe((() => {
+        yO(LO.achievementClientState.getSnapshot())
+      })))), []), OO
     }
-    const pY = new class {
-      constructor(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = YY, this.now = QY, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const QO = new class {
+      constructor(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = OO, this.now = yO, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(YY) {
-        return this.listeners.add(YY), () => {
-          this.listeners.delete(YY)
+      subscribe(OO) {
+        return this.listeners.add(OO), () => {
+          this.listeners.delete(OO)
         }
       }
       load() {
-        const YY = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && YY - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = YY, this.fetchRarities().then((YY => {
-          this.mocked || this.set(vY(YY))
-        }), (YY => {
-          console.error("Failed to load achievement rarities", YY)
+        const OO = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && OO - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = OO, this.fetchRarities().then((OO => {
+          this.mocked || this.set(zO(OO))
+        }), (OO => {
+          console.error("Failed to load achievement rarities", OO)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(YY) {
-        this.mocked = !0, this.set(vY(YY))
+      setMock(OO) {
+        this.mocked = !0, this.set(zO(OO))
       }
-      set(YY) {
-        this.rarities = YY;
-        for (const QY of this.listeners) QY()
+      set(OO) {
+        this.rarities = OO;
+        for (const yO of this.listeners) yO()
       }
-    }((async () => qY.c.makeSocialApiRequest("/social/get-achievement-rarity", await BY.userContextManager.getCurrentUserContext())));
+    }((async () => nO.d.makeSocialApiRequest("/social/get-achievement-rarity", await dO.userContextManager.getCurrentUserContext())));
 
-    function ZY() {
-      const [YY, QY] = (0, lY.useState)((() => pY.get()));
-      return (0, lY.useEffect)((() => (pY.load(), QY(pY.get()), pY.subscribe((() => {
-        QY(pY.get())
-      })))), []), YY
+    function hO() {
+      const [OO, yO] = (0, kO.useState)((() => QO.get()));
+      return (0, kO.useEffect)((() => (QO.load(), yO(QO.get()), QO.subscribe((() => {
+        yO(QO.get())
+      })))), []), OO
     }
-    const fY = (0, lY.createContext)(null);
+    const VO = (0, kO.createContext)(null);
 
-    function CY() {
-      const YY = (0, lY.useContext)(fY),
+    function tO() {
+      const OO = (0, kO.useContext)(VO),
         {
-          gameState: QY
-        } = (0, VY.o)(["gameState"]),
+          gameState: yO
+        } = (0, BO.r)(["gameState"]),
         {
-          hasRecord: bY
-        } = yY();
-      return null !== YY && void 0 !== YY ? YY : "inGame" === QY && bY
+          hasRecord: EO
+        } = HO();
+      return null !== OO && void 0 !== OO ? OO : "inGame" === yO && EO
     }
   },
-  43612: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => ZY,
-      f: () => FY,
-      h: () => GY,
-      i: () => eY,
-      k: () => KY,
-      l: () => xY,
-      n: () => AY
+  43321: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => hO,
+      f: () => wO,
+      i: () => KO,
+      m: () => UO,
+      n: () => DO,
+      o: () => bO,
+      q: () => cO
     });
-    var lY = bY(64),
-      HY = bY(4343),
-      vY = bY(43582),
-      qY = bY(41278),
-      BY = bY(43587);
-    const VY = 6e4,
-      yY = 60 * VY,
-      pY = 24 * yY;
+    var kO = EO(58),
+      LO = EO(4230),
+      zO = EO(43289),
+      nO = EO(40957),
+      dO = EO(43291);
+    const BO = 6e4,
+      HO = 60 * BO,
+      QO = 24 * HO;
 
-    function ZY(YY, QY) {
-      const bY = YY - QY;
-      return bY <= 0 ? null : bY >= pY ? {
+    function hO(OO, yO) {
+      const EO = OO - yO;
+      return EO <= 0 ? null : EO >= QO ? {
         unit: "days",
-        count: Math.floor(bY / pY)
-      } : bY >= yY ? {
+        count: Math.floor(EO / QO)
+      } : EO >= HO ? {
         unit: "hours",
-        count: Math.floor(bY / yY)
+        count: Math.floor(EO / HO)
       } : {
         unit: "minutes",
-        count: Math.max(1, Math.floor(bY / VY))
+        count: Math.max(1, Math.floor(EO / BO))
       }
     }
 
-    function fY(YY) {
+    function VO(OO) {
       let {
-        retiresAt: QY
-      } = YY;
-      return void 0 === QY ? null : Date.parse(QY)
+        retiresAt: yO
+      } = OO;
+      return void 0 === yO ? null : Date.parse(yO)
     }
 
-    function CY(YY) {
-      return YY.hidesCountdown ? null : fY(YY)
+    function tO(OO) {
+      return OO.hidesCountdown ? null : VO(OO)
     }
 
-    function oY(YY, QY) {
-      return (0, HY.fb)(YY, QY) ? null : CY(YY)
+    function gO(OO, yO) {
+      return (0, LO.jb)(OO, yO) ? null : tO(OO)
     }
 
-    function FY(YY, QY) {
-      let bY = null;
-      for (const lY of YY.tiers) {
-        const YY = null === lY.unlockedAt ? oY(lY.definition, QY) : null;
-        null !== YY && (null === bY || YY < bY) && (bY = YY)
+    function wO(OO, yO) {
+      let EO = null;
+      for (const kO of OO.tiers) {
+        const OO = null === kO.unlockedAt ? gO(kO.definition, yO) : null;
+        null !== OO && (null === EO || OO < EO) && (EO = OO)
       }
-      return bY
+      return EO
     }
 
-    function xY(YY) {
-      const QY = Object.values(YY.achievements).map((YY => {
-        var QY;
-        return null !== (QY = CY(YY)) && void 0 !== QY ? QY : Number.NaN
+    function bO(OO) {
+      const yO = Object.values(OO.achievements).map((OO => {
+        var yO;
+        return null !== (yO = tO(OO)) && void 0 !== yO ? yO : Number.NaN
       }));
-      return QY.length > 0 && !Number.isNaN(QY[0]) && QY.every((YY => YY === QY[0])) ? QY[0] : null
+      return yO.length > 0 && !Number.isNaN(yO[0]) && yO.every((OO => OO === yO[0])) ? yO[0] : null
     }
 
-    function KY(YY) {
-      if (void 0 === YY.retiresAt) return null;
-      const QY = void 0 === YY.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(YY.addedAt);
-      return Math.max(QY, Date.parse(YY.retiresAt) - pY)
+    function DO(OO) {
+      if (void 0 === OO.retiresAt) return null;
+      const yO = void 0 === OO.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(OO.addedAt);
+      return Math.max(yO, Date.parse(OO.retiresAt) - QO)
     }
 
-    function eY(YY, QY, bY, lY) {
+    function UO(OO, yO, EO, kO) {
       let {
-        definition: vY,
-        unlockedAt: BY
-      } = bY;
-      const VY = null === BY ? oY(vY, lY) : null,
-        yY = null === VY ? null : ZY(VY, lY);
-      if (null !== yY) return (0, qY.r)(YY, QY, yY);
-      if (!(0, HY.fb)(vY, lY)) return null;
-      const pY = KY(vY);
-      return null === pY ? YY("achievements:limitedTime") : YY("achievements:limitedTimeOn", {
-        date: (0, qY.e)(QY, pY)
+        definition: zO,
+        unlockedAt: dO
+      } = EO;
+      const BO = null === dO ? gO(zO, kO) : null,
+        HO = null === BO ? null : hO(BO, kO);
+      if (null !== HO) return (0, nO.p)(OO, yO, HO);
+      if (!(0, LO.jb)(zO, kO)) return null;
+      const QO = DO(zO);
+      return null === QO ? OO("achievements:limitedTime") : OO("achievements:limitedTimeOn", {
+        date: (0, nO.e)(yO, QO)
       })
     }
 
-    function DY(YY, QY, bY) {
-      const lY = Object.keys(QY.achievements).filter((YY => (0, HY.fb)(QY.achievements[YY], bY))).map((bY => (0, BY.m)(YY, QY, bY))).filter((YY => null !== YY.unlockedAt)),
-        qY = Object.keys(QY.counters).map((YY => ({
-          counter: YY,
-          ids: (0, HY.L)(QY, YY)
+    function RO(OO, yO, EO) {
+      const kO = Object.keys(yO.achievements).filter((OO => (0, LO.jb)(yO.achievements[OO], EO))).map((EO => (0, dO.l)(OO, yO, EO))).filter((OO => null !== OO.unlockedAt)),
+        nO = Object.keys(yO.counters).map((OO => ({
+          counter: OO,
+          ids: (0, LO.P)(yO, OO)
         })));
-      return (0, vY.g)(lY, qY)
+      return (0, zO.f)(kO, nO)
     }
 
-    function GY(YY, QY) {
-      const bY = [],
-        lY = [];
-      for (const HY of YY.shown.sets) {
-        const qY = DY(YY, HY, QY);
-        0 !== qY.length && ((0, vY.y)(HY, QY) ? bY.push(...qY) : lY.push({
-          set: HY,
-          badges: qY
+    function KO(OO, yO) {
+      const EO = [],
+        kO = [];
+      for (const LO of OO.shown.sets) {
+        const nO = RO(OO, LO, yO);
+        0 !== nO.length && ((0, zO.D)(LO, yO) ? EO.push(...nO) : kO.push({
+          set: LO,
+          badges: nO
         }))
       }
-      return bY.length > 0 ? [{
+      return EO.length > 0 ? [{
         set: null,
-        badges: bY
-      }, ...lY] : lY
+        badges: EO
+      }, ...kO] : kO
     }
 
-    function AY(YY) {
-      const [QY, bY] = (0, lY.useState)(Date.now);
-      let vY = Number.POSITIVE_INFINITY;
-      for (const lY of YY)
-        for (const YY of Object.values(lY.achievements)) {
-          const bY = (0, HY.fb)(YY, QY) ? null : fY(YY);
-          vY = Math.min(vY, null !== bY && void 0 !== bY ? bY : Number.POSITIVE_INFINITY)
+    function cO(OO) {
+      const [yO, EO] = (0, kO.useState)(Date.now);
+      let zO = Number.POSITIVE_INFINITY;
+      for (const kO of OO)
+        for (const OO of Object.values(kO.achievements)) {
+          const EO = (0, LO.jb)(OO, yO) ? null : VO(OO);
+          zO = Math.min(zO, null !== EO && void 0 !== EO ? EO : Number.POSITIVE_INFINITY)
         }
-      return (0, lY.useEffect)((() => {
-        if (vY === Number.POSITIVE_INFINITY) return;
-        const YY = setTimeout((() => {
-          bY(Date.now())
-        }), Math.min(VY, vY - QY));
+      return (0, kO.useEffect)((() => {
+        if (zO === Number.POSITIVE_INFINITY) return;
+        const OO = setTimeout((() => {
+          EO(Date.now())
+        }), Math.min(BO, zO - yO));
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), [QY, vY]), QY
+      }), [yO, zO]), yO
     }
   },
-  43587: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => oY,
-      f: () => mY,
-      j: () => KY,
-      m: () => CY,
-      p: () => xY,
-      r: () => DY,
-      u: () => FY,
-      x: () => LY,
-      y: () => GY,
-      z: () => rY
+  43291: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => gO,
+      e: () => fO,
+      h: () => DO,
+      l: () => tO,
+      n: () => bO,
+      o: () => RO,
+      q: () => wO,
+      t: () => FO,
+      w: () => KO,
+      y: () => ZO
     });
-    var lY = bY(139),
-      HY = bY(4343),
-      vY = bY(4334),
-      qY = bY(41265),
-      BY = bY(43555),
-      VY = bY(41301),
-      yY = bY(4322);
-    const pY = new Map;
+    var kO = EO(118),
+      LO = EO(4230),
+      zO = EO(4226),
+      nO = EO(40942),
+      dO = EO(43252),
+      BO = EO(40977),
+      HO = EO(4213);
+    const QO = new Map;
 
-    function ZY(YY) {
-      let QY = pY.get(YY);
-      if (!QY) {
-        QY = new Map;
-        for (const bY of (0, HY.W)(YY)) bY.ids.forEach(((YY, lY) => {
-          QY.set(YY, {
-            index: lY + 1,
-            count: bY.ids.length
+    function hO(OO) {
+      let yO = QO.get(OO);
+      if (!yO) {
+        yO = new Map;
+        for (const EO of (0, LO.bb)(OO)) EO.ids.forEach(((OO, kO) => {
+          yO.set(OO, {
+            index: kO + 1,
+            count: EO.ids.length
           })
         }));
-        pY.set(YY, QY)
+        QO.set(OO, yO)
       }
-      return QY
+      return yO
     }
 
-    function fY(YY, QY) {
-      var bY;
-      const lY = null === (bY = QY.progress) || void 0 === bY ? void 0 : bY.counter;
-      return YY.scope === HY.bb && void 0 !== lY && HY.B.includes(lY)
+    function VO(OO, yO) {
+      var EO;
+      const kO = null === (EO = yO.progress) || void 0 === EO ? void 0 : EO.counter;
+      return OO.scope === LO.ib && void 0 !== kO && LO.D.includes(kO)
     }
 
-    function CY(YY, QY, bY) {
-      var BY, VY, yY, pY;
-      const CY = QY.achievements[bY],
-        oY = (0, vY.f)(QY.scope, bY),
-        FY = Object.hasOwn(YY.unlocks, oY) ? YY.unlocks[oY] : null,
-        xY = null !== FY && !Object.hasOwn(YY.claims, oY),
-        KY = null !== (BY = null === (VY = CY.progress) || void 0 === VY ? void 0 : VY.target) && void 0 !== BY ? BY : 0,
-        eY = CY.progress && (0, vY.f)(QY.scope, CY.progress.counter),
-        DY = eY && Object.hasOwn(YY.counters, eY) ? YY.counters[eY] : 0,
-        GY = void 0 !== YY.otherPlayer,
-        AY = !GY && null === FY && void 0 !== CY.progress && KY > 1;
+    function tO(OO, yO, EO) {
+      var dO, BO, HO, QO;
+      const tO = yO.achievements[EO],
+        gO = (0, zO.c)(yO.scope, EO),
+        wO = Object.hasOwn(OO.unlocks, gO) ? OO.unlocks[gO] : null,
+        bO = null !== wO && !Object.hasOwn(OO.claims, gO),
+        DO = null !== (dO = null === (BO = tO.progress) || void 0 === BO ? void 0 : BO.target) && void 0 !== dO ? dO : 0,
+        UO = tO.progress && (0, zO.c)(yO.scope, tO.progress.counter),
+        RO = UO && Object.hasOwn(OO.counters, UO) ? OO.counters[UO] : 0,
+        KO = void 0 !== OO.otherPlayer,
+        cO = !KO && null === wO && void 0 !== tO.progress && DO > 1;
       return {
-        key: oY,
-        scope: QY.scope,
-        id: bY,
-        definition: CY,
-        difficulty: (0, HY.I)(CY),
-        xp: (0, HY.Y)(CY),
-        unlockedAt: FY,
-        undated: GY && null !== FY,
-        toClaim: xY,
-        claimableHere: xY && qY.f.isClaimableIn(oY, YY.rewardScopes),
-        reward: qY.f.getReward(oY),
-        progress: AY ? {
-          value: Math.min(DY, KY),
-          target: KY
+        key: gO,
+        scope: yO.scope,
+        id: EO,
+        definition: tO,
+        difficulty: (0, LO.N)(tO),
+        xp: (0, LO.eb)(tO),
+        unlockedAt: wO,
+        undated: KO && null !== wO,
+        toClaim: bO,
+        claimableHere: bO && nO.f.isClaimableIn(gO, OO.rewardScopes),
+        reward: nO.f.getReward(gO),
+        progress: cO ? {
+          value: Math.min(RO, DO),
+          target: DO
         } : null,
-        tier: null !== (yY = ZY(QY).get(bY)) && void 0 !== yY ? yY : null,
-        hidden: null === FY && !0 === CY.secret,
-        meta: fY(QY, CY),
-        progressLimit: (0, HY.N)(QY, CY),
-        companion: null === FY ? null : null !== (pY = (0, lY.e)(YY.companions, oY)) && void 0 !== pY ? pY : null,
-        countsIn: (0, HY.F)(QY, bY),
-        countsInMaxPerMinute: (0, HY.O)(QY, CY)
+        tier: null !== (HO = hO(yO).get(EO)) && void 0 !== HO ? HO : null,
+        hidden: null === wO && !0 === tO.secret,
+        meta: VO(yO, tO),
+        progressLimit: (0, LO.R)(yO, tO),
+        companion: null === wO ? null : null !== (QO = (0, kO.e)(OO.companions, gO)) && void 0 !== QO ? QO : null,
+        countsIn: (0, LO.J)(yO, EO),
+        countsInMaxPerMinute: (0, LO.V)(yO, tO)
       }
     }
 
-    function oY(YY, QY, bY) {
-      var HY, vY;
-      const yY = (0, lY.h)();
-      for (const lY of QY.achUnlocked) yY[lY] = 0;
+    function gO(OO, yO, EO) {
+      var LO, zO;
+      const HO = (0, kO.k)();
+      for (const kO of yO.achUnlocked) HO[kO] = 0;
       return {
         hasRecord: !0,
-        releasedScopes: bY,
-        shown: (0, BY.c)(qY.f, bY).shown,
+        releasedScopes: EO,
+        shown: (0, dO.c)(nO.f, EO).shown,
         scopes: [],
         rewardScopes: [],
-        unlocks: yY,
-        claims: yY,
-        counters: (0, lY.h)(),
-        xp: null !== (HY = YY.achXp) && void 0 !== HY ? HY : 0,
-        level: (0, VY.f)(null !== (vY = YY.achXp) && void 0 !== vY ? vY : 0),
+        unlocks: HO,
+        claims: HO,
+        counters: (0, kO.k)(),
+        xp: null !== (LO = OO.achXp) && void 0 !== LO ? LO : 0,
+        level: (0, BO.j)(null !== (zO = OO.achXp) && void 0 !== zO ? zO : 0),
         unclaimed: [],
         claimable: [],
-        showcase: YY.achShowcase,
+        showcase: OO.achShowcase,
         creatorGames: [],
         creatorSet: null,
-        companions: (0, lY.h)(),
+        companions: (0, kO.k)(),
         otherPlayer: {
-          secrets: QY.achSecrets
+          secrets: yO.achSecrets
         }
       }
     }
 
-    function FY(YY, QY) {
-      var bY, HY, vY;
-      return null !== (bY = (0, lY.e)(null !== (HY = null === (vY = YY.otherPlayer) || void 0 === vY ? void 0 : vY.secrets) && void 0 !== HY ? HY : {}, QY)) && void 0 !== bY ? bY : 0
+    function wO(OO, yO) {
+      var EO, LO, zO;
+      return null !== (EO = (0, kO.e)(null !== (LO = null === (zO = OO.otherPlayer) || void 0 === zO ? void 0 : zO.secrets) && void 0 !== LO ? LO : {}, yO)) && void 0 !== EO ? EO : 0
     }
 
-    function xY(YY) {
-      const QY = new Map;
+    function bO(OO) {
+      const yO = new Map;
       for (const {
-          definition: lY
+          definition: kO
         }
-        of YY) {
-        var bY;
-        if (lY.hint) QY.set(lY.hint, (null !== (bY = QY.get(lY.hint)) && void 0 !== bY ? bY : 0) + 1)
+        of OO) {
+        var EO;
+        if (kO.hint) yO.set(kO.hint, (null !== (EO = yO.get(kO.hint)) && void 0 !== EO ? EO : 0) + 1)
       }
-      return [...QY]
+      return [...yO]
     }
 
-    function KY(YY, QY) {
-      const bY = (0, vY.l)(QY),
-        lY = bY && YY.shown.getAchievementSet(bY.scope);
-      return lY && Object.hasOwn(lY.achievements, bY.name) ? CY(YY, lY, bY.name) : null
+    function DO(OO, yO) {
+      const EO = (0, zO.e)(yO),
+        kO = EO && OO.shown.getAchievementSet(EO.scope);
+      return kO && Object.hasOwn(kO.achievements, EO.name) ? tO(OO, kO, EO.name) : null
     }
 
-    function eY(YY, QY) {
-      return (0, yY.g)(QY) || Object.hasOwn(YY.unlocks, QY)
+    function UO(OO, yO) {
+      return (0, HO.g)(yO) || Object.hasOwn(OO.unlocks, yO)
     }
 
-    function DY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(QY.achievements).map((bY => CY(YY, QY, bY))).filter((QY => eY(YY, QY.key) && (!(0, HY.fb)(QY.definition, bY) || null !== QY.unlockedAt)))
+    function RO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(yO.achievements).map((EO => tO(OO, yO, EO))).filter((yO => UO(OO, yO.key) && (!(0, LO.jb)(yO.definition, EO) || null !== yO.unlockedAt)))
     }
 
-    function GY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        lY = 0,
-        qY = 0,
-        BY = 0;
-      const VY = [];
-      for (const yY of (0, HY.ab)(QY, bY)) {
-        const bY = (0, vY.f)(QY.scope, yY);
-        if (!eY(YY, bY)) continue;
-        VY.push(yY);
-        const pY = (0, HY.Y)(QY.achievements[yY]);
-        BY += pY, Object.hasOwn(YY.unlocks, bY) && (lY++, qY += Object.hasOwn(YY.claims, bY) ? pY : 0)
+    function KO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        kO = 0,
+        nO = 0,
+        dO = 0;
+      const BO = [];
+      for (const HO of (0, LO.gb)(yO, EO)) {
+        const EO = (0, zO.c)(yO.scope, HO);
+        if (!UO(OO, EO)) continue;
+        BO.push(HO);
+        const QO = (0, LO.eb)(yO.achievements[HO]);
+        dO += QO, Object.hasOwn(OO.unlocks, EO) && (kO++, nO += Object.hasOwn(OO.claims, EO) ? QO : 0)
       }
-      return lY = Math.min(VY.length, lY + FY(YY, QY.scope)), {
-        scope: QY.scope,
-        unlocked: lY,
-        total: VY.length,
-        toClaim: YY.unclaimed.filter((YY => {
-          const bY = (0, vY.l)(YY);
-          return (null === bY || void 0 === bY ? void 0 : bY.scope) === QY.scope && VY.includes(bY.name)
+      return kO = Math.min(BO.length, kO + wO(OO, yO.scope)), {
+        scope: yO.scope,
+        unlocked: kO,
+        total: BO.length,
+        toClaim: OO.unclaimed.filter((OO => {
+          const EO = (0, zO.e)(OO);
+          return (null === EO || void 0 === EO ? void 0 : EO.scope) === yO.scope && BO.includes(EO.name)
         })).length,
-        earnedXp: qY,
-        totalXp: BY,
-        fraction: 0 === VY.length ? 0 : lY / VY.length,
-        mastered: VY.length > 0 && lY === VY.length
+        earnedXp: nO,
+        totalXp: dO,
+        fraction: 0 === BO.length ? 0 : kO / BO.length,
+        mastered: BO.length > 0 && kO === BO.length
       }
     }
 
-    function AY(YY) {
-      return null === YY.progress ? 0 : YY.progress.value / YY.progress.target
+    function cO(OO) {
+      return null === OO.progress ? 0 : OO.progress.value / OO.progress.target
     }
 
-    function LY(YY) {
-      return null === YY.unlockedAt && !YY.hidden && !(0, HY.fb)(YY.definition) && null !== YY.progress && YY.progress.value > 0
+    function FO(OO) {
+      return null === OO.unlockedAt && !OO.hidden && !(0, LO.jb)(OO.definition) && null !== OO.progress && OO.progress.value > 0
     }
 
-    function mY(YY, QY) {
-      return AY(QY) - AY(YY) || YY.xp - QY.xp
+    function fO(OO, yO) {
+      return cO(yO) - cO(OO) || OO.xp - yO.xp
     }
-    const PY = [
+    const GO = [
       [10, "X"],
       [9, "IX"],
       [5, "V"],
@@ -670,33 +670,33 @@ export const modules = {
       [1, "I"]
     ];
 
-    function rY(YY) {
-      let QY = YY,
-        bY = "";
-      for (const [lY, HY] of PY)
-        for (; QY >= lY;) bY += HY, QY -= lY;
-      return bY
+    function ZO(OO) {
+      let yO = OO,
+        EO = "";
+      for (const [kO, LO] of GO)
+        for (; yO >= kO;) EO += LO, yO -= kO;
+      return EO
     }
   },
-  41882: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => HY,
-      g: () => lY,
-      i: () => BY
+  41531: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO,
+      c: () => kO,
+      g: () => dO
     });
-    const lY = "Plugin|Achievements",
-      HY = 8,
-      vY = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const kO = "Plugin|Achievements",
+      LO = 8,
+      zO = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function qY(YY) {
-      return "object" === typeof YY && null !== YY && !Array.isArray(YY)
+    function nO(OO) {
+      return "object" === typeof OO && null !== OO && !Array.isArray(OO)
     }
 
-    function BY(YY) {
-      return qY(YY) && vY.includes(YY.achKind) ? YY : (console.warn("Ignored a malformed achievements message"), null)
+    function dO(OO) {
+      return nO(OO) && zO.includes(OO.achKind) ? OO : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  43645: () => {}
+  43346: () => {}
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

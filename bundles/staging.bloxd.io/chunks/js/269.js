@@ -1,270 +1,270 @@
 export const id = 269;
 export const ids = [269];
 export const modules = {
-  41331: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      isMoreOptionsInFooter: () => XY,
-      isOnboardingShort: () => TY,
-      showOnboardingPopup: () => RY
+  41011: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      isMoreOptionsInFooter: () => rO,
+      isOnboardingShort: () => WO,
+      showOnboardingPopup: () => AO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1517),
-      BY = bY(1604),
-      VY = bY(1776),
-      yY = bY(2814),
-      pY = bY(1900),
-      ZY = bY(1621),
-      fY = bY(1197),
-      CY = bY(6405),
-      oY = bY(2004),
-      FY = bY(446),
-      xY = bY(2001),
-      KY = bY(3148),
-      eY = bY(1447),
-      DY = bY(38605),
-      GY = bY(4110),
-      AY = bY(2860),
-      LY = bY(1440),
-      mY = bY(1813),
-      PY = bY(1418);
-    const rY = "OnboardingMorePanel";
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1358),
+      dO = EO(1450),
+      BO = EO(1631),
+      HO = EO(2710),
+      QO = EO(1768),
+      hO = EO(1461),
+      VO = EO(1077),
+      tO = EO(6229),
+      gO = EO(1877),
+      wO = EO(404),
+      bO = EO(1868),
+      DO = EO(3080),
+      UO = EO(1286),
+      RO = EO(38308),
+      KO = EO(4028),
+      cO = EO(2762),
+      FO = EO(1284),
+      fO = EO(1674),
+      GO = EO(1265);
+    const ZO = "OnboardingMorePanel";
 
-    function jY(YY) {
+    function vO(OO) {
       let {
-        open: QY,
-        onToggle: bY
-      } = YY;
+        open: yO,
+        onToggle: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)();
-      return (0, PY.jsxs)("button", {
+        t: kO
+      } = (0, nO.B)();
+      return (0, GO.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": QY,
-        "aria-controls": QY ? rY : void 0,
+        "aria-expanded": yO,
+        "aria-controls": yO ? ZO : void 0,
         onClick: () => {
-          QY || (0, CY.n)("more"), bY()
+          yO || (0, tO.k)("more"), EO()
         },
-        children: [lY("homePage:onboardingMoreOptions"), (0, PY.jsx)(mY.e, {
-          name: QY ? "caret-up" : "caret-down"
+        children: [kO("homePage:onboardingMoreOptions"), (0, GO.jsx)(fO.c, {
+          name: yO ? "caret-up" : "caret-down"
         })]
       })
     }
-    const cY = Object.entries(oY.e).filter((YY => {
-      let [, QY] = YY;
-      return "default" === QY.cosmeticPack
+    const JO = Object.entries(gO.b).filter((OO => {
+      let [, yO] = OO;
+      return "default" === yO.cosmeticPack
     }));
 
-    function hY(YY) {
-      return xY.c.default.colourGroups[YY].colours.map(((YY, QY) => {
+    function pO(OO) {
+      return bO.b.default.colourGroups[OO].colours.map(((OO, yO) => {
         let {
-          rbg: bY,
-          order: lY
-        } = YY;
+          rbg: EO,
+          order: kO
+        } = OO;
         return {
-          rbg: bY,
-          order: lY,
-          index: QY
+          rbg: EO,
+          order: kO,
+          index: yO
         }
-      })).sort(((YY, QY) => YY.order - QY.order))
+      })).sort(((OO, yO) => OO.order - yO.order))
     }
-    const wY = hY("eyes"),
-      dY = hY("skin");
+    const mO = pO("eyes"),
+      jO = pO("skin");
 
-    function gY(YY, QY) {
-      var bY;
-      if (void 0 === QY || "default" !== (null === (bY = (0, KY.k)(YY, QY)) || void 0 === bY ? void 0 : bY.cosmeticPack)) return null;
-      const lY = (0, KY.h)(QY);
-      return lY && [lY[0], Number(lY[1])]
-    }
-
-    function zY(YY, QY, bY) {
-      return `${YY}_${QY}_${bY}`
+    function sO(OO, yO) {
+      var EO;
+      if (void 0 === yO || "default" !== (null === (EO = (0, DO.j)(OO, yO)) || void 0 === EO ? void 0 : EO.cosmeticPack)) return null;
+      const kO = (0, DO.h)(yO);
+      return kO && [kO[0], Number(kO[1])]
     }
 
-    function iY(YY) {
+    function oO(OO, yO, EO) {
+      return `${OO}_${yO}_${EO}`
+    }
+
+    function iO(OO) {
       let {
-        label: QY,
-        colours: bY,
-        picked: lY,
-        onPick: HY
-      } = YY;
+        label: yO,
+        colours: EO,
+        picked: kO,
+        onPick: LO
+      } = OO;
       const {
-        t: BY
-      } = (0, qY.B)();
-      return (0, PY.jsxs)("div", {
+        t: dO
+      } = (0, nO.B)();
+      return (0, GO.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, PY.jsx)("div", {
+        children: [(0, GO.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: QY
-        }), (0, PY.jsx)("div", {
+          children: yO
+        }), (0, GO.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": QY,
-          children: bY.map(((YY, QY) => {
+          "aria-label": yO,
+          children: EO.map(((OO, yO) => {
             let {
-              rbg: bY,
-              index: qY
-            } = YY;
-            return (0, PY.jsx)("button", {
+              rbg: EO,
+              index: nO
+            } = OO;
+            return (0, GO.jsx)("button", {
               type: "button",
-              className: vY()("OnboardingSwatch", {
-                OnboardingSwatchSelected: qY === lY
+              className: zO()("OnboardingSwatch", {
+                OnboardingSwatchSelected: nO === kO
               }),
               style: {
-                backgroundColor: `rgb(${bY.join(",")})`
+                backgroundColor: `rgb(${EO.join(",")})`
               },
               role: "radio",
-              "aria-checked": qY === lY,
-              "aria-label": BY("homePage:onboardingColour", {
-                number: QY + 1
+              "aria-checked": nO === kO,
+              "aria-label": dO("homePage:onboardingColour", {
+                number: yO + 1
               }),
               onClick: () => {
-                HY(qY)
+                LO(nO)
               }
-            }, qY)
+            }, nO)
           }))
         })]
       })
     }
 
-    function uY(YY) {
+    function lO(OO) {
       let {
-        moreOptions: QY,
-        onToggleMoreOptions: bY,
-        moreOptionsBelowPresets: HY
-      } = YY;
+        moreOptions: yO,
+        onToggleMoreOptions: EO,
+        moreOptionsBelowPresets: LO
+      } = OO;
       const {
-        t: BY
-      } = (0, qY.B)(), {
-        userContext: VY,
-        isUserContextUpdating: yY
-      } = (0, LY.c)(), [, pY] = (0, lY.useReducer)((YY => YY + 1), 0), ZY = (0, lY.useRef)({}), fY = (0, lY.useRef)(null), oY = (0, lY.useRef)({}), xY = (0, AY.e)(), KY = {
-        ...VY.getPlayerCosmetics(),
-        ...fY.current
-      }, mY = (0, lY.useRef)(null);
-      (0, lY.useEffect)((() => {
-        var YY;
-        QY && (null === (YY = mY.current) || void 0 === YY || YY.scrollIntoView({
+        t: dO
+      } = (0, nO.B)(), {
+        userContext: BO,
+        isUserContextUpdating: HO
+      } = (0, FO.d)(), [, QO] = (0, kO.useReducer)((OO => OO + 1), 0), hO = (0, kO.useRef)({}), VO = (0, kO.useRef)(null), gO = (0, kO.useRef)({}), bO = (0, cO.e)(), DO = {
+        ...BO.getPlayerCosmetics(),
+        ...VO.current
+      }, fO = (0, kO.useRef)(null);
+      (0, kO.useEffect)((() => {
+        var OO;
+        yO && (null === (OO = fO.current) || void 0 === OO || OO.scrollIntoView({
           block: "nearest"
         }))
-      }), [QY]);
-      const hY = (YY, QY) => {
-          (0, DY.b)(YY, Object.entries(QY)), xY.current ? pY() : YY.publishUpdateIfCurrent()
+      }), [yO]);
+      const pO = (OO, yO) => {
+          (0, RO.b)(OO, Object.entries(yO)), bO.current ? QO() : OO.publishUpdateIfCurrent()
         },
-        uY = function(YY) {
+        lO = function(OO) {
           let {
-            isDefault: QY = !1
+            isDefault: yO = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const bY = {
-            ...!yY && VY.isLoggedIn() ? oY.current : fY.current,
-            ...YY
+          const EO = {
+            ...!HO && BO.isLoggedIn() ? gO.current : VO.current,
+            ...OO
           };
-          if (!yY) return fY.current = null, oY.current = {}, void hY(VY, bY);
-          fY.current = bY, QY || (oY.current = {
-            ...oY.current,
-            ...YY
-          }), pY(), eY.userContextManager.getCurrentUserContext().then((YY => {
-            if (fY.current !== bY) return;
-            fY.current = null;
-            const QY = oY.current;
-            oY.current = {};
-            const lY = YY.isLoggedIn() ? QY : bY;
-            0 !== Object.keys(lY).length ? hY(YY, lY) : xY.current && pY()
-          })).catch((YY => {
-            console.warn("Couldn't put on the onboarding look held for the account", YY), fY.current === bY && (fY.current = null, oY.current = {}, xY.current && pY())
+          if (!HO) return VO.current = null, gO.current = {}, void pO(BO, EO);
+          VO.current = EO, yO || (gO.current = {
+            ...gO.current,
+            ...OO
+          }), QO(), UO.userContextManager.getCurrentUserContext().then((OO => {
+            if (VO.current !== EO) return;
+            VO.current = null;
+            const yO = gO.current;
+            gO.current = {};
+            const kO = OO.isLoggedIn() ? yO : EO;
+            0 !== Object.keys(kO).length ? pO(OO, kO) : bO.current && QO()
+          })).catch((OO => {
+            console.warn("Couldn't put on the onboarding look held for the account", OO), VO.current === EO && (VO.current = null, gO.current = {}, bO.current && QO())
           }))
         },
-        OY = (0, lY.useRef)(!1);
-      (0, lY.useEffect)((() => {
-        OY.current || (OY.current = !0, !yY && VY.isLoggedIn() || uY((0, FY.jc)(cY)[1].cosmetics, {
+        TO = (0, kO.useRef)(!1);
+      (0, kO.useEffect)((() => {
+        TO.current || (TO.current = !0, !HO && BO.isLoggedIn() || lO((0, wO.Pb)(JO)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, lY.useEffect)((() => () => {
-        VY.publishUpdateIfCurrent()
-      }), [VY]);
-      const WY = gY("eyes", KY.eyes),
-        tY = gY("skin", KY.skin);
-      return (0, PY.jsxs)(PY.Fragment, {
-        children: [(0, PY.jsx)("div", {
+      }), []), (0, kO.useEffect)((() => () => {
+        BO.publishUpdateIfCurrent()
+      }), [BO]);
+      const uO = sO("eyes", DO.eyes),
+        qO = sO("skin", DO.skin);
+      return (0, GO.jsxs)(GO.Fragment, {
+        children: [(0, GO.jsx)("div", {
           className: "OnboardingPresets",
-          children: cY.map(((YY, QY) => {
-            let [bY, {
-              cosmetics: lY
-            }] = YY;
-            const HY = function(YY, QY) {
-              return Object.entries(QY).every((QY => {
-                let [bY, lY] = QY;
-                return "skin" === bY || ("eyes" === bY ? (null === (HY = gY("eyes", YY.eyes)) || void 0 === HY ? void 0 : HY[0]) === (null === (vY = gY("eyes", lY)) || void 0 === vY ? void 0 : vY[0]) : YY[bY] === lY);
-                var HY, vY
+          children: JO.map(((OO, yO) => {
+            let [EO, {
+              cosmetics: kO
+            }] = OO;
+            const LO = function(OO, yO) {
+              return Object.entries(yO).every((yO => {
+                let [EO, kO] = yO;
+                return "skin" === EO || ("eyes" === EO ? (null === (LO = sO("eyes", OO.eyes)) || void 0 === LO ? void 0 : LO[0]) === (null === (zO = sO("eyes", kO)) || void 0 === zO ? void 0 : zO[0]) : OO[EO] === kO);
+                var LO, zO
               }))
-            }(KY, lY);
-            return (0, PY.jsx)("button", {
+            }(DO, kO);
+            return (0, GO.jsx)("button", {
               type: "button",
-              className: vY()("OnboardingPreset", {
-                OnboardingPresetSelected: HY
+              className: zO()("OnboardingPreset", {
+                OnboardingPresetSelected: LO
               }),
-              "aria-label": BY("homePage:onboardingPreset", {
-                number: QY + 1
+              "aria-label": dO("homePage:onboardingPreset", {
+                number: yO + 1
               }),
-              "aria-pressed": HY,
+              "aria-pressed": LO,
               onClick: () => {
-                (0, CY.n)(`preset.${bY}`);
+                (0, tO.k)(`preset.${EO}`);
                 const {
-                  eyes: YY,
-                  skin: QY
-                } = ZY.current;
-                uY({
-                  ...lY,
-                  ...void 0 !== YY && {
-                    eyes: zY("eyes", gY("eyes", lY.eyes)[0], YY)
+                  eyes: OO,
+                  skin: yO
+                } = hO.current;
+                lO({
+                  ...kO,
+                  ...void 0 !== OO && {
+                    eyes: oO("eyes", sO("eyes", kO.eyes)[0], OO)
                   },
-                  ...void 0 !== QY && {
-                    skin: zY("skin", "0", QY)
+                  ...void 0 !== yO && {
+                    skin: oO("skin", "0", yO)
                   }
                 })
               },
-              children: (0, PY.jsx)("div", {
+              children: (0, GO.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${bY}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${EO}_preview.png)`
                 }
               })
-            }, bY)
+            }, EO)
           }))
-        }), HY && (0, PY.jsx)(jY, {
-          open: QY,
-          onToggle: bY
-        }), QY && (0, PY.jsxs)("div", {
-          ref: mY,
-          id: rY,
+        }), LO && (0, GO.jsx)(vO, {
+          open: yO,
+          onToggle: EO
+        }), yO && (0, GO.jsxs)("div", {
+          ref: fO,
+          id: ZO,
           className: "OnboardingMore",
-          children: [(0, PY.jsx)("div", {
+          children: [(0, GO.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, PY.jsx)(GY.e, {
-              cosmetics: KY
+            children: (0, GO.jsx)(KO.d, {
+              cosmetics: DO
             })
-          }), (0, PY.jsxs)("div", {
+          }), (0, GO.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, PY.jsx)(iY, {
-              label: BY("homePage:onboardingEyeColour"),
-              colours: wY,
-              picked: null === WY || void 0 === WY ? void 0 : WY[1],
-              onPick: YY => {
-                var QY;
-                (0, CY.n)("eyes"), ZY.current.eyes = YY, uY({
-                  eyes: zY("eyes", null !== (QY = null === WY || void 0 === WY ? void 0 : WY[0]) && void 0 !== QY ? QY : "0", YY)
+            children: [(0, GO.jsx)(iO, {
+              label: dO("homePage:onboardingEyeColour"),
+              colours: mO,
+              picked: null === uO || void 0 === uO ? void 0 : uO[1],
+              onPick: OO => {
+                var yO;
+                (0, tO.k)("eyes"), hO.current.eyes = OO, lO({
+                  eyes: oO("eyes", null !== (yO = null === uO || void 0 === uO ? void 0 : uO[0]) && void 0 !== yO ? yO : "0", OO)
                 })
               }
-            }), (0, PY.jsx)(iY, {
-              label: BY("homePage:onboardingSkinColour"),
-              colours: dY,
-              picked: null === tY || void 0 === tY ? void 0 : tY[1],
-              onPick: YY => {
-                (0, CY.n)("skin"), ZY.current.skin = YY, uY({
-                  skin: zY("skin", "0", YY)
+            }), (0, GO.jsx)(iO, {
+              label: dO("homePage:onboardingSkinColour"),
+              colours: jO,
+              picked: null === qO || void 0 === qO ? void 0 : qO[1],
+              onPick: OO => {
+                (0, tO.k)("skin"), hO.current.skin = OO, lO({
+                  skin: oO("skin", "0", OO)
                 })
               }
             })]
@@ -272,494 +272,494 @@ export const modules = {
         })]
       })
     }
-    var OY = bY(978),
-      WY = bY(105),
-      tY = bY(2806);
+    var TO = EO(860),
+      uO = EO(92),
+      qO = EO(2699);
 
-    function EY(YY) {
+    function xO(OO) {
       let {
-        disabled: QY,
-        loading: bY,
-        onPress: lY,
-        withIcon: HY
-      } = YY;
+        disabled: yO,
+        loading: EO,
+        onPress: kO,
+        withIcon: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, qY.B)();
-      return (0, PY.jsxs)(pY.e, {
+        t: zO
+      } = (0, nO.B)();
+      return (0, GO.jsxs)(QO.d, {
         className: "OnboardingSignInButton",
-        disabled: QY,
-        loading: bY,
-        onClick: lY,
-        children: [HY && (0, PY.jsx)(mY.e, {
+        disabled: yO,
+        loading: EO,
+        onClick: kO,
+        children: [LO && (0, GO.jsx)(fO.c, {
           name: "user"
-        }), vY("appPrompts:signInAction")]
+        }), zO("appPrompts:signInAction")]
       })
     }
 
-    function UY(YY) {
+    function NO(OO) {
       const {
-        t: QY
-      } = (0, qY.B)();
-      return (0, PY.jsxs)("div", {
+        t: yO
+      } = (0, nO.B)();
+      return (0, GO.jsxs)("div", {
         className: "OnboardingSignIn",
-        children: [(0, PY.jsx)(mY.e, {
+        children: [(0, GO.jsx)(fO.c, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, PY.jsxs)("div", {
+        }), (0, GO.jsxs)("div", {
           className: "OnboardingSignInText",
-          children: [(0, PY.jsx)("span", {
-            children: QY("appPrompts:signInTitle")
-          }), (0, PY.jsx)("span", {
+          children: [(0, GO.jsx)("span", {
+            children: yO("appPrompts:signInTitle")
+          }), (0, GO.jsx)("span", {
             className: "OnboardingSignInOptional",
-            children: QY("appPrompts:optional")
+            children: yO("appPrompts:optional")
           })]
-        }), (0, PY.jsx)(EY, {
-          ...YY,
+        }), (0, GO.jsx)(xO, {
+          ...OO,
           withIcon: !1
         })]
       })
     }
-    var NY = bY(1577),
-      IY = bY(16),
-      sY = bY(38081),
-      nY = bY(1914),
-      MY = bY(2213);
+    var IO = EO(1418),
+      YO = EO(21),
+      XO = EO(37762),
+      aO = EO(1772),
+      CO = EO(2086);
 
-    function aY(YY) {
+    function PO(OO) {
       const {
-        t: QY
-      } = (0, qY.B)(), {
-        userContext: bY,
-        isUserContextUpdating: HY
-      } = (0, LY.c)(), vY = HY ? null : bY.getPlayerName(), BY = (0, lY.useRef)(null), [VY, yY] = (0, lY.useState)((() => null === vY ? (0, NY.f)() : null)), [ZY, fY] = (0, lY.useState)(null), [oY, FY] = (0, lY.useState)(!1), [xY, KY] = (0, lY.useState)(!1), eY = (0, lY.useRef)("kp"), DY = (0, AY.e)(), GY = (0, lY.useRef)(null !== VY), rY = (0, lY.useRef)(!1), jY = (0, lY.useRef)(null), cY = null !== VY && void 0 !== VY ? VY : vY, hY = (0, lY.useRef)(null), wY = YY => {
-        BY.current && (BY.current.value = YY), yY(YY)
-      }, dY = (0, lY.useRef)(!1);
-      (0, lY.useEffect)((() => {
-        var YY, QY;
-        !xY && dY.current && (dY.current = !1, null === (YY = BY.current) || void 0 === YY || YY.focus(), null === (QY = BY.current) || void 0 === QY || QY.select())
-      }), [xY]);
-      const gY = (0, lY.useRef)(null);
-      (0, lY.useEffect)((() => {
-        var YY;
-        null !== ZY && (null === (YY = gY.current) || void 0 === YY || YY.scrollIntoView({
+        t: yO
+      } = (0, nO.B)(), {
+        userContext: EO,
+        isUserContextUpdating: LO
+      } = (0, FO.d)(), zO = LO ? null : EO.getPlayerName(), dO = (0, kO.useRef)(null), [BO, HO] = (0, kO.useState)((() => null === zO ? (0, IO.g)() : null)), [hO, VO] = (0, kO.useState)(null), [gO, wO] = (0, kO.useState)(!1), [bO, DO] = (0, kO.useState)(!1), UO = (0, kO.useRef)("hh"), RO = (0, cO.e)(), KO = (0, kO.useRef)(null !== BO), ZO = (0, kO.useRef)(!1), vO = (0, kO.useRef)(null), JO = null !== BO && void 0 !== BO ? BO : zO, pO = (0, kO.useRef)(null), mO = OO => {
+        dO.current && (dO.current.value = OO), HO(OO)
+      }, jO = (0, kO.useRef)(!1);
+      (0, kO.useEffect)((() => {
+        var OO, yO;
+        !bO && jO.current && (jO.current = !1, null === (OO = dO.current) || void 0 === OO || OO.focus(), null === (yO = dO.current) || void 0 === yO || yO.select())
+      }), [bO]);
+      const sO = (0, kO.useRef)(null);
+      (0, kO.useEffect)((() => {
+        var OO;
+        null !== hO && (null === (OO = sO.current) || void 0 === OO || OO.scrollIntoView({
           block: "nearest"
         }))
-      }), [ZY]);
-      const zY = (YY, QY) => {
-        const bY = document.activeElement === BY.current || dY.current;
-        KY(!0), fY(null), YY.then((YY => {
-          DY.current && (KY(!1), dY.current = bY, QY(YY))
+      }), [hO]);
+      const oO = (OO, yO) => {
+        const EO = document.activeElement === dO.current || jO.current;
+        DO(!0), VO(null), OO.then((OO => {
+          RO.current && (DO(!1), jO.current = EO, yO(OO))
         }))
       };
-      (0, lY.useEffect)((() => {
-        var YY, QY;
-        IY.d.get("isTouchScreen") || (null === (YY = BY.current) || void 0 === YY || YY.focus(), null === (QY = BY.current) || void 0 === QY || QY.select())
+      (0, kO.useEffect)((() => {
+        var OO, yO;
+        YO.e.get("isTouchScreen") || (null === (OO = dO.current) || void 0 === OO || OO.focus(), null === (yO = dO.current) || void 0 === yO || yO.select())
       }), []);
-      const iY = () => {
-          (0, CY.q)(eY.current), YY()
+      const iO = () => {
+          (0, tO.o)(UO.current), OO()
         },
-        uY = (YY, QY) => {
-          var bY, lY;
-          if (jY.current === YY) return eY.current = null !== (bY = null === (lY = hY.current) || void 0 === lY ? void 0 : lY.outcome) && void 0 !== bY ? bY : "kp", void iY();
-          jY.current = YY, fY(QY)
+        lO = (OO, yO) => {
+          var EO, kO;
+          if (vO.current === OO) return UO.current = null !== (EO = null === (kO = pO.current) || void 0 === kO ? void 0 : kO.outcome) && void 0 !== EO ? EO : "hh", void iO();
+          vO.current = OO, VO(yO)
         },
-        OY = YY => "refused" === YY.outcome ? YY.message : QY((0, sY.f)(YY.failure)),
-        WY = YY => !(YY.length >= NY.n) && (fY({
+        TO = OO => "refused" === OO.outcome ? OO.message : yO((0, XO.f)(OO.failure)),
+        uO = OO => !(OO.length >= IO.j) && (VO({
           kind: "error",
-          message: QY("homePage:changeNameMinLengthError", {
-            length: NY.n
+          message: yO("homePage:changeNameMinLengthError", {
+            length: IO.j
           })
         }), !0),
-        tY = YY => {
-          var lY, HY, qY;
-          YY.toLowerCase() !== (null === (lY = null !== (HY = null === (qY = hY.current) || void 0 === qY ? void 0 : qY.name) && void 0 !== HY ? HY : vY) || void 0 === lY ? void 0 : lY.toLowerCase()) ? WY(YY) || zY((0, sY.b)(bY, YY), (bY => {
-            "taken" !== bY.outcome ? "refused" !== bY.outcome && "failed" !== bY.outcome ? bY.name !== YY ? (eY.current = "suffixed", hY.current = {
-              name: bY.name,
-              outcome: eY.current
-            }, wY(bY.name), fY({
+        qO = OO => {
+          var kO, LO, nO;
+          OO.toLowerCase() !== (null === (kO = null !== (LO = null === (nO = pO.current) || void 0 === nO ? void 0 : nO.name) && void 0 !== LO ? LO : zO) || void 0 === kO ? void 0 : kO.toLowerCase()) ? uO(OO) || oO((0, XO.e)(EO, OO), (EO => {
+            "taken" !== EO.outcome ? "refused" !== EO.outcome && "failed" !== EO.outcome ? EO.name !== OO ? (UO.current = "suffixed", pO.current = {
+              name: EO.name,
+              outcome: UO.current
+            }, mO(EO.name), VO({
               kind: "suffixed",
-              taken: YY,
-              name: bY.name
-            })) : iY() : uY(YY, {
+              taken: OO,
+              name: EO.name
+            })) : iO() : lO(OO, {
               kind: "error",
-              message: OY(bY)
-            }) : uY(YY, {
+              message: TO(EO)
+            }) : lO(OO, {
               kind: "error",
-              message: QY("homePage:onboardingNameAllTaken")
+              message: yO("homePage:onboardingNameAllTaken")
             })
-          })) : iY()
+          })) : iO()
         };
-      (0, lY.useEffect)((() => {
-        if (!xY || null !== vY || !rY.current) return;
-        const YY = setTimeout((() => {
-          rY.current = !1, KY(!1), uY(cY, {
+      (0, kO.useEffect)((() => {
+        if (!bO || null !== zO || !ZO.current) return;
+        const OO = setTimeout((() => {
+          ZO.current = !1, DO(!1), lO(JO, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), [xY, vY]), (0, lY.useEffect)((() => {
-        if (null === vY) return;
-        const YY = GY.current && "kp" === eY.current && bY.isLoggedIn();
-        GY.current = !1, jY.current = null, "noAccount" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) && fY(null), YY && wY(vY), rY.current && (rY.current = !1, KY(!1), tY(YY ? vY : cY))
-      }), [vY]);
-      const EY = "error" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) ? ZY.message : "noAccount" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) ? QY("homePage:onboardingNameNoAccount") : null;
+      }), [bO, zO]), (0, kO.useEffect)((() => {
+        if (null === zO) return;
+        const OO = KO.current && "hh" === UO.current && EO.isLoggedIn();
+        KO.current = !1, vO.current = null, "noAccount" === (null === hO || void 0 === hO ? void 0 : hO.kind) && VO(null), OO && mO(zO), ZO.current && (ZO.current = !1, DO(!1), qO(OO ? zO : JO))
+      }), [zO]);
+      const xO = "error" === (null === hO || void 0 === hO ? void 0 : hO.kind) ? hO.message : "noAccount" === (null === hO || void 0 === hO ? void 0 : hO.kind) ? yO("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, PY.jsxs)("div", {
+        field: (0, GO.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: gY,
-          onFocus: YY => {
-            YY.target === BY.current && FY(!0)
+          ref: sO,
+          onFocus: OO => {
+            OO.target === dO.current && wO(!0)
           },
-          children: [(0, PY.jsx)("div", {
+          children: [(0, GO.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: QY("general:name")
-          }), null === cY && (0, PY.jsx)(nY.d, {}), null !== cY && (0, PY.jsxs)("div", {
+            children: yO("general:name")
+          }), null === JO && (0, GO.jsx)(aO.d, {}), null !== JO && (0, GO.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, PY.jsx)(MY.b, {
+            children: [(0, GO.jsx)(CO.d, {
               className: "OnboardingNameInput",
-              ariaLabel: QY("general:name"),
-              maxLength: NY.j,
-              defaultValue: cY,
-              domRef: BY,
-              forcedText: xY ? cY : null,
+              ariaLabel: yO("general:name"),
+              maxLength: IO.i,
+              defaultValue: JO,
+              domRef: dO,
+              forcedText: bO ? JO : null,
               onEnter: () => {
-                var YY;
-                null === (YY = BY.current) || void 0 === YY || YY.blur()
+                var OO;
+                null === (OO = dO.current) || void 0 === OO || OO.blur()
               },
-              onValueChange: YY => {
-                const bY = (0, NY.v)(YY);
-                bY !== YY && BY.current && (BY.current.value = bY), fY(bY !== YY ? {
+              onValueChange: OO => {
+                const EO = (0, IO.q)(OO);
+                EO !== OO && dO.current && (dO.current.value = EO), VO(EO !== OO ? {
                   kind: "error",
-                  message: QY("homePage:nameCharacters")
-                } : null), bY !== cY && (eY.current = "changed"), yY(bY)
+                  message: yO("homePage:nameCharacters")
+                } : null), EO !== JO && (UO.current = "changed"), HO(EO)
               }
-            }), (0, PY.jsx)(pY.e, {
+            }), (0, GO.jsx)(QO.d, {
               className: "OnboardingRandomName",
-              ariaLabel: QY("homePage:onboardingRandomName"),
-              disabled: xY,
+              ariaLabel: yO("homePage:onboardingRandomName"),
+              disabled: bO,
               onClick: () => {
                 (() => {
-                  if (fY(null), null === vY || bY.isLoggedIn()) return wY((0, NY.f)()), void(eY.current = "rolled");
-                  zY((0, sY.h)(bY), (YY => {
-                    var QY, lY;
-                    if ("refused" === YY.outcome || "failed" === YY.outcome) return wY(bY.getPlayerName()), eY.current = null !== (QY = null === (lY = hY.current) || void 0 === lY ? void 0 : lY.outcome) && void 0 !== QY ? QY : "kp", void fY({
+                  if (VO(null), null === zO || EO.isLoggedIn()) return mO((0, IO.g)()), void(UO.current = "rolled");
+                  oO((0, XO.l)(EO), (OO => {
+                    var yO, kO;
+                    if ("refused" === OO.outcome || "failed" === OO.outcome) return mO(EO.getPlayerName()), UO.current = null !== (yO = null === (kO = pO.current) || void 0 === kO ? void 0 : kO.outcome) && void 0 !== yO ? yO : "hh", void VO({
                       kind: "error",
-                      message: OY(YY)
+                      message: TO(OO)
                     });
-                    eY.current = "rolled", hY.current = {
-                      name: YY.name,
+                    UO.current = "rolled", pO.current = {
+                      name: OO.name,
                       outcome: "rolled"
-                    }, wY(YY.name)
+                    }, mO(OO.name)
                   }))
                 })()
               },
-              children: (0, PY.jsx)(mY.e, {
+              children: (0, GO.jsx)(fO.c, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) && (0, PY.jsx)("div", {
+          }), "suffixed" === (null === hO || void 0 === hO ? void 0 : hO.kind) && (0, GO.jsx)("div", {
             className: "OnboardingNameNote",
-            children: QY("homePage:onboardingNameSuffixed", {
-              taken: ZY.taken,
-              name: ZY.name
+            children: yO("homePage:onboardingNameSuffixed", {
+              taken: hO.taken,
+              name: hO.name
             })
-          }), null !== EY && (0, PY.jsx)("div", {
+          }), null !== xO && (0, GO.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: EY
+            children: xO
           })]
         }),
         submit: () => {
-          if (!xY && null !== cY) {
-            if (null === vY) {
-              if (WY(cY)) return;
-              return dY.current = document.activeElement === BY.current, rY.current = !0, KY(!0), void fY(null)
+          if (!bO && null !== JO) {
+            if (null === zO) {
+              if (uO(JO)) return;
+              return jO.current = document.activeElement === dO.current, ZO.current = !0, DO(!0), void VO(null)
             }
-            tY(cY)
+            qO(JO)
           }
         },
-        busy: xY,
-        ready: null !== cY,
-        hadFocus: oY
+        busy: bO,
+        ready: null !== JO,
+        hadFocus: gO
       }
     }
 
-    function XY(YY) {
-      return YY < 500
+    function rO(OO) {
+      return OO < 500
     }
 
-    function TY(YY) {
-      return YY < 320
+    function WO(OO) {
+      return OO < 320
     }
 
-    function RY() {
-      const YY = {
+    function AO() {
+      const OO = {
           finished: !1,
           signIn: !1
         },
-        QY = {
+        yO = {
           press: null
         };
-      return VY.NotificationProvider.showCustomPopup({
-        body: bY => (0, PY.jsx)(SY, {
-          onFinish: QY => {
-            YY.finished || ((0, CY.k)(), QY && (0, CY.y)(), YY.finished = !0, YY.signIn = QY, bY())
+      return BO.NotificationProvider.showCustomPopup({
+        body: EO => (0, GO.jsx)(eO, {
+          onFinish: yO => {
+            OO.finished || ((0, tO.h)(), yO && (0, tO.x)(), OO.finished = !0, OO.signIn = yO, EO())
           },
-          doneRef: QY
+          doneRef: yO
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var YY;
-          null === (YY = QY.press) || void 0 === YY || YY.call(QY)
+          var OO;
+          null === (OO = yO.press) || void 0 === OO || OO.call(yO)
         },
         onClose: () => {
-          YY.finished || (0, CY.g)(), YY.signIn && (0, yY.e)()
+          OO.finished || (0, tO.g)(), OO.signIn && (0, HO.d)()
         }
       })
     }
 
-    function SY(YY) {
+    function eO(OO) {
       let {
-        onFinish: QY,
-        doneRef: bY
-      } = YY;
+        onFinish: yO,
+        doneRef: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, qY.B)(), [VY, yY] = (0, lY.useState)(!1), oY = (0, lY.useRef)(!1), FY = aY((() => {
-        QY(oY.current)
-      })), xY = YY => {
-        oY.current = YY, yY(YY), FY.submit()
+        t: LO
+      } = (0, nO.B)(), [BO, HO] = (0, kO.useState)(!1), gO = (0, kO.useRef)(!1), wO = PO((() => {
+        yO(gO.current)
+      })), bO = OO => {
+        gO.current = OO, HO(OO), wO.submit()
       };
-      (0, lY.useEffect)((() => {
-        !FY.busy && VY && yY(!1)
-      }), [FY.busy, VY]);
-      const KY = FY.busy ? VY ? "signIn" : "done" : null,
-        eY = YY => ({
-          loading: KY === YY,
-          disabled: !FY.ready || null !== KY && KY !== YY
+      (0, kO.useEffect)((() => {
+        !wO.busy && BO && HO(!1)
+      }), [wO.busy, BO]);
+      const DO = wO.busy ? BO ? "signIn" : "done" : null,
+        UO = OO => ({
+          loading: DO === OO,
+          disabled: !wO.ready || null !== DO && DO !== OO
         }),
-        DY = FY.ready && !FY.busy ? () => {
-          xY(!1)
+        RO = wO.ready && !wO.busy ? () => {
+          bO(!1)
         } : null,
-        GY = function() {
-          const YY = "one_screen_signin" === OY.b.onboarding_popup_v1 && (0, WY.isMobileApp)(),
-            [QY, bY] = (0, lY.useState)(!1),
-            HY = (0, AY.e)();
-          (0, lY.useEffect)((() => {
-            YY && (0, tY.e)().then((YY => {
-              HY.current && bY(YY)
+        KO = function() {
+          const OO = "one_screen_signin" === TO.c.onboarding_popup_v1 && (0, uO.isMobileApp)(),
+            [yO, EO] = (0, kO.useState)(!1),
+            LO = (0, cO.e)();
+          (0, kO.useEffect)((() => {
+            OO && (0, qO.f)().then((OO => {
+              LO.current && EO(OO)
             }))
-          }), [YY, HY]);
+          }), [OO, LO]);
           const {
-            userContext: vY,
-            isUserContextUpdating: qY
-          } = (0, LY.c)(), [BY, VY] = (0, lY.useState)(!qY);
-          (0, lY.useEffect)((() => {
-            qY || VY(!0)
-          }), [qY]);
-          const yY = YY && QY && BY && !vY.isLoggedIn(),
-            pY = (0, lY.useRef)(!1);
-          return (0, lY.useEffect)((() => {
-            yY && !pY.current && (pY.current = !0, (0, CY.v)())
-          }), [yY]), yY
+            userContext: zO,
+            isUserContextUpdating: nO
+          } = (0, FO.d)(), [dO, BO] = (0, kO.useState)(!nO);
+          (0, kO.useEffect)((() => {
+            nO || BO(!0)
+          }), [nO]);
+          const HO = OO && yO && dO && !zO.isLoggedIn(),
+            QO = (0, kO.useRef)(!1);
+          return (0, kO.useEffect)((() => {
+            HO && !QO.current && (QO.current = !0, (0, tO.u)())
+          }), [HO]), HO
         }(),
-        mY = () => {
-          xY(!0)
+        fO = () => {
+          bO(!0)
         };
-      (0, lY.useEffect)((() => (bY.press = DY, () => {
-        bY.press = null
+      (0, kO.useEffect)((() => (EO.press = RO, () => {
+        EO.press = null
       })));
-      const [rY, cY] = (0, lY.useState)(!1), hY = function(YY) {
-        const [QY, bY] = (0, lY.useState)(!1);
-        return (0, lY.useLayoutEffect)((() => {
-          if (YY) return (0, BY.b)((YY => {
+      const [ZO, JO] = (0, kO.useState)(!1), pO = function(OO) {
+        const [yO, EO] = (0, kO.useState)(!1);
+        return (0, kO.useLayoutEffect)((() => {
+          if (OO) return (0, dO.d)((OO => {
             let {
-              height: QY
-            } = YY;
-            bY(TY(QY))
+              height: yO
+            } = OO;
+            EO(WO(yO))
           }))
-        }), [YY]), YY && QY
-      }(FY.hadFocus), wY = (0, lY.useRef)(null);
-      (0, lY.useLayoutEffect)((() => {
-        hY && wY.current && (wY.current.scrollTop = 0)
-      }), [hY]);
-      const dY = (0, fY.n)(((YY, QY) => XY(QY))) || hY,
-        gY = () => {
-          cY(!rY)
+        }), [OO]), OO && yO
+      }(wO.hadFocus), mO = (0, kO.useRef)(null);
+      (0, kO.useLayoutEffect)((() => {
+        pO && mO.current && (mO.current.scrollTop = 0)
+      }), [pO]);
+      const jO = (0, VO.p)(((OO, yO) => rO(yO))) || pO,
+        sO = () => {
+          JO(!ZO)
         };
-      return (0, lY.useEffect)((() => {
-        (0, CY.r)()
-      }), []), (0, PY.jsxs)("div", {
-        className: vY()("Onboarding", {
-          OnboardingShort: hY
+      return (0, kO.useEffect)((() => {
+        (0, tO.q)()
+      }), []), (0, GO.jsxs)("div", {
+        className: zO()("Onboarding", {
+          OnboardingShort: pO
         }),
-        children: [(0, PY.jsx)(ZY.e, {
-          children: HY("homePage:onboardingTitle")
-        }), (0, PY.jsxs)("div", {
+        children: [(0, GO.jsx)(hO.c, {
+          children: LO("homePage:onboardingTitle")
+        }), (0, GO.jsxs)("div", {
           className: "OnboardingBody",
-          ref: wY,
-          children: [FY.field, (0, PY.jsx)(uY, {
-            moreOptions: rY,
-            onToggleMoreOptions: gY,
-            moreOptionsBelowPresets: !dY
+          ref: mO,
+          children: [wO.field, (0, GO.jsx)(lO, {
+            moreOptions: ZO,
+            onToggleMoreOptions: sO,
+            moreOptionsBelowPresets: !jO
           })]
-        }), GY && !dY && (0, PY.jsx)(UY, {
-          ...eY("signIn"),
-          onPress: mY
-        }), (0, PY.jsxs)("div", {
+        }), KO && !jO && (0, GO.jsx)(NO, {
+          ...UO("signIn"),
+          onPress: fO
+        }), (0, GO.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [dY && (0, PY.jsx)(jY, {
-            open: rY,
-            onToggle: gY
-          }), GY && dY && (0, PY.jsx)(EY, {
-            ...eY("signIn"),
-            onPress: mY,
+          children: [jO && (0, GO.jsx)(vO, {
+            open: ZO,
+            onToggle: sO
+          }), KO && jO && (0, GO.jsx)(xO, {
+            ...UO("signIn"),
+            onPress: fO,
             withIcon: !0
-          }), (0, PY.jsx)(pY.n, {
+          }), (0, GO.jsx)(QO.j, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...eY("done"),
+            ...UO("done"),
             onClick: () => {
-              xY(!1)
+              bO(!1)
             },
-            children: HY("homePage:onboardingDone")
+            children: LO("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  38605: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => qY
+  38308: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO
     });
-    var lY = bY(2547),
-      HY = bY(1956);
-    const vY = new class {
+    var kO = EO(2436),
+      LO = EO(1812);
+    const zO = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(YY, QY) {
-        YY !== this.userContext && this.sendHeld(), this.userContext = YY;
-        for (const [lY, HY] of QY) this.pending.set(lY, HY);
+      save(OO, yO) {
+        OO !== this.userContext && this.sendHeld(), this.userContext = OO;
+        for (const [kO, LO] of yO) this.pending.set(kO, LO);
         if (null !== this.timer) return;
-        const bY = this.lastSentAt + 1100 - Date.now();
-        bY <= 0 ? this.send(YY) : (this.timer = setTimeout((() => {
+        const EO = this.lastSentAt + 1100 - Date.now();
+        EO <= 0 ? this.send(OO) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), bY), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), EO), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(YY) {
-        const QY = Array.from(this.pending, (YY => {
-          let [QY, bY] = YY;
+      send(OO) {
+        const yO = Array.from(this.pending, (OO => {
+          let [yO, EO] = OO;
           return {
-            Yl: QY,
-            Ql: bY
+            nk: yO,
+            dk: EO
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), HY.c.updateCosmetics(YY, QY).catch((YY => {
-          console.error("Failed to update cosmetics", YY)
+        this.pending.clear(), this.lastSentAt = Date.now(), LO.d.updateCosmetics(OO, yO).catch((OO => {
+          console.error("Failed to update cosmetics", OO)
         }))
       }
     };
 
-    function qY(YY, QY) {
-      for (const [bY, lY] of QY) YY.setPlayerCosmetics(bY, lY);
-      if (null === lY.gameBridge.latest("connectedGame").websocketUrl) vY.save(YY, QY);
+    function nO(OO, yO) {
+      for (const [EO, kO] of yO) OO.setPlayerCosmetics(EO, kO);
+      if (null === kO.gameBridge.latest("connectedGame").websocketUrl) zO.save(OO, yO);
       else
-        for (const [bY, HY] of QY) lY.gameBridge.send("updateMyCosmetic", {
-          Yl: bY,
-          Ql: HY
+        for (const [EO, LO] of yO) kO.gameBridge.send("updateMyCosmetic", {
+          nk: EO,
+          dk: LO
         })
     }
   },
-  38081: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => eY,
-      f: () => yY,
-      g: () => FY,
-      h: () => oY
+  37762: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => UO,
+      f: () => HO,
+      j: () => wO,
+      l: () => gO
     });
-    var lY = bY(720),
-      HY = bY(1577),
-      vY = bY(1521),
-      qY = bY(1447),
-      BY = bY(2289);
-    const VY = {
+    var kO = EO(685),
+      LO = EO(1418),
+      zO = EO(1363),
+      nO = EO(1286),
+      dO = EO(2149);
+    const BO = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function yY(YY) {
-      return VY[YY]
+    function HO(OO) {
+      return BO[OO]
     }
 
-    function pY(YY) {
-      return (0, BY.b)(YY) ? "outdated" : YY instanceof lY.d ? 429 === YY.httpCode ? "busy" : "server" : "offline"
+    function QO(OO) {
+      return (0, dO.d)(OO) ? "outdated" : OO instanceof kO.b ? 429 === OO.httpCode ? "busy" : "server" : "offline"
     }
 
-    function ZY(YY, QY, bY) {
-      return (0, qY.postJsonWithMetricsCookiesAndJsonResponse)(`${vY.clientSideServerUrls.indexUrl}${QY}`, bY, {
+    function hO(OO, yO, EO) {
+      return (0, nO.postJsonWithMetricsCookiesAndJsonResponse)(`${zO.clientSideServerUrls.indexUrl}${yO}`, EO, {
         retries: 3
-      }, YY.getMetricsCookies()).catch((YY => (console.error("Bad response from the server when trying to change name:", QY, YY), {
+      }, OO.getMetricsCookies()).catch((OO => (console.error("Bad response from the server when trying to change name:", yO, OO), {
         outcome: "failed",
-        failure: pY(YY)
+        failure: QO(OO)
       })))
     }
 
-    function fY(YY) {
-      return "outcome" in YY && "failed" === YY.outcome
+    function VO(OO) {
+      return "outcome" in OO && "failed" === OO.outcome
     }
 
-    function CY(YY) {
-      return console.error("Error when trying to get with new name from DB", YY), {
+    function tO(OO) {
+      return console.error("Error when trying to get with new name from DB", OO), {
         outcome: "refused",
-        message: YY
+        message: OO
       }
     }
-    async function oY(YY) {
-      const QY = await ZY(YY, "/index/name/random", {});
-      return fY(QY) ? QY : "err" in QY ? CY(QY.err) : (YY.setPlayerName(QY.name), {
+    async function gO(OO) {
+      const yO = await hO(OO, "/index/name/random", {});
+      return VO(yO) ? yO : "err" in yO ? tO(yO.err) : (OO.setPlayerName(yO.name), {
         outcome: "changed",
-        name: QY.name
+        name: yO.name
       })
     }
-    async function FY(YY, QY) {
-      const bY = await ZY(YY, "/index/name/update", {
-        name: QY
+    async function wO(OO, yO) {
+      const EO = await hO(OO, "/index/name/update", {
+        name: yO
       });
-      return fY(bY) ? bY : "err" in bY ? CY(bY.err) : bY.nameExists ? {
+      return VO(EO) ? EO : "err" in EO ? tO(EO.err) : EO.nameExists ? {
         outcome: "taken"
-      } : (YY.setPlayerName(QY), {
+      } : (OO.setPlayerName(yO), {
         outcome: "changed",
-        name: QY
+        name: yO
       })
     }
 
-    function xY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const lY = 1 === QY ? 1 : 10 ** (QY - 1),
-        vY = String(lY + Math.floor(bY() * (10 ** QY - lY)));
-      return `${YY.slice(0,HY.j-QY)}${vY}`
+    function bO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const kO = 1 === yO ? 1 : 10 ** (yO - 1),
+        zO = String(kO + Math.floor(EO() * (10 ** yO - kO)));
+      return `${OO.slice(0,LO.i-yO)}${zO}`
     }
-    const KY = [1, 2, 3, 4];
-    async function eY(YY, QY) {
-      const bY = await FY(YY, QY);
-      if ("taken" !== bY.outcome) return bY;
-      for (const lY of KY) {
-        const bY = xY(QY, lY),
-          HY = await FY(YY, bY);
-        if ("taken" !== HY.outcome) return HY
+    const DO = [1, 2, 3, 4];
+    async function UO(OO, yO) {
+      const EO = await wO(OO, yO);
+      if ("taken" !== EO.outcome) return EO;
+      for (const kO of DO) {
+        const EO = bO(yO, kO),
+          LO = await wO(OO, EO);
+        if ("taken" !== LO.outcome) return LO
       }
       return {
         outcome: "taken"
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

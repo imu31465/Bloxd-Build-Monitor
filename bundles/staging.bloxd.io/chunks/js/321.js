@@ -1,58 +1,58 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  42832: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => jY
+  42478: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => vO
     });
-    var lY = bY(42610),
-      HY = bY(42618),
-      vY = bY(42582),
-      qY = bY(42839),
-      BY = bY(42871),
-      VY = bY(42801),
-      yY = bY(42706);
-    let pY = (() => {
-      var YY;
-      let QY, bY, qY, BY, pY, ZY, fY, CY, oY, FY, xY, KY = [],
-        eY = [],
-        DY = [],
-        GY = [],
-        AY = [],
-        LY = [],
-        mY = [],
-        PY = [],
-        rY = [],
-        jY = [],
-        cY = [],
-        hY = [],
-        wY = [],
-        dY = [],
-        gY = [],
-        zY = [],
-        iY = [],
-        uY = [],
-        OY = [],
-        WY = [],
-        tY = [],
-        EY = [];
-      return YY = class {
+    var kO = EO(42254),
+      LO = EO(42259),
+      zO = EO(42213),
+      nO = EO(42483),
+      dO = EO(42519),
+      BO = EO(42445),
+      HO = EO(42358);
+    let QO = (() => {
+      var OO;
+      let yO, EO, nO, dO, QO, hO, VO, tO, gO, wO, bO, DO = [],
+        UO = [],
+        RO = [],
+        KO = [],
+        cO = [],
+        FO = [],
+        fO = [],
+        GO = [],
+        ZO = [],
+        vO = [],
+        JO = [],
+        pO = [],
+        mO = [],
+        jO = [],
+        sO = [],
+        oO = [],
+        iO = [],
+        lO = [],
+        TO = [],
+        uO = [],
+        qO = [],
+        xO = [];
+      return OO = class {
         constructor() {
-          this.keysUp = (0, lY.l)(this, KY, [38]), this.keysUpward = ((0, lY.l)(this, eY), (0, lY.l)(this, DY, [33])), this.keysDown = ((0, lY.l)(this, GY), (0, lY.l)(this, AY, [40])), this.keysDownward = ((0, lY.l)(this, LY), (0, lY.l)(this, mY, [34])), this.keysLeft = ((0, lY.l)(this, PY), (0, lY.l)(this, rY, [37])), this.keysRight = ((0, lY.l)(this, jY), (0, lY.l)(this, cY, [39])), this.rotationSpeed = ((0, lY.l)(this, hY), (0, lY.l)(this, wY, .5)), this.keysRotateLeft = ((0, lY.l)(this, dY), (0, lY.l)(this, gY, [])), this.keysRotateRight = ((0, lY.l)(this, zY), (0, lY.l)(this, iY, [])), this.keysRotateUp = ((0, lY.l)(this, uY), (0, lY.l)(this, OY, [])), this.keysRotateDown = ((0, lY.l)(this, WY), (0, lY.l)(this, tY, [])), this._keys = ((0, lY.l)(this, EY), new Array)
+          this.keysUp = (0, kO.p)(this, DO, [38]), this.keysUpward = ((0, kO.p)(this, UO), (0, kO.p)(this, RO, [33])), this.keysDown = ((0, kO.p)(this, KO), (0, kO.p)(this, cO, [40])), this.keysDownward = ((0, kO.p)(this, FO), (0, kO.p)(this, fO, [34])), this.keysLeft = ((0, kO.p)(this, GO), (0, kO.p)(this, ZO, [37])), this.keysRight = ((0, kO.p)(this, vO), (0, kO.p)(this, JO, [39])), this.rotationSpeed = ((0, kO.p)(this, pO), (0, kO.p)(this, mO, .5)), this.keysRotateLeft = ((0, kO.p)(this, jO), (0, kO.p)(this, sO, [])), this.keysRotateRight = ((0, kO.p)(this, oO), (0, kO.p)(this, iO, [])), this.keysRotateUp = ((0, kO.p)(this, lO), (0, kO.p)(this, TO, [])), this.keysRotateDown = ((0, kO.p)(this, uO), (0, kO.p)(this, qO, [])), this._keys = ((0, kO.p)(this, xO), new Array)
         }
-        attachControl(YY) {
-          YY = yY.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.F_(), this._engine = this._scene.GK(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(OO) {
+          OO = HO.i.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.p_(), this._engine = this._scene.IU(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((QY => {
-            const bY = QY.event;
-            if (!bY.metaKey)
-              if (QY.type === VY.b.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(bY.keyCode) || -1 !== this.keysDown.indexOf(bY.keyCode) || -1 !== this.keysLeft.indexOf(bY.keyCode) || -1 !== this.keysRight.indexOf(bY.keyCode) || -1 !== this.keysUpward.indexOf(bY.keyCode) || -1 !== this.keysDownward.indexOf(bY.keyCode) || -1 !== this.keysRotateLeft.indexOf(bY.keyCode) || -1 !== this.keysRotateRight.indexOf(bY.keyCode) || -1 !== this.keysRotateUp.indexOf(bY.keyCode) || -1 !== this.keysRotateDown.indexOf(bY.keyCode)) {
-                  -1 === this._keys.indexOf(bY.keyCode) && this._keys.push(bY.keyCode), YY || bY.preventDefault()
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((yO => {
+            const EO = yO.event;
+            if (!EO.metaKey)
+              if (yO.type === BO.b.KEYDOWN) {
+                if (-1 !== this.keysUp.indexOf(EO.keyCode) || -1 !== this.keysDown.indexOf(EO.keyCode) || -1 !== this.keysLeft.indexOf(EO.keyCode) || -1 !== this.keysRight.indexOf(EO.keyCode) || -1 !== this.keysUpward.indexOf(EO.keyCode) || -1 !== this.keysDownward.indexOf(EO.keyCode) || -1 !== this.keysRotateLeft.indexOf(EO.keyCode) || -1 !== this.keysRotateRight.indexOf(EO.keyCode) || -1 !== this.keysRotateUp.indexOf(EO.keyCode) || -1 !== this.keysRotateDown.indexOf(EO.keyCode)) {
+                  -1 === this._keys.indexOf(EO.keyCode) && this._keys.push(EO.keyCode), OO || EO.preventDefault()
                 }
-              } else if (-1 !== this.keysUp.indexOf(bY.keyCode) || -1 !== this.keysDown.indexOf(bY.keyCode) || -1 !== this.keysLeft.indexOf(bY.keyCode) || -1 !== this.keysRight.indexOf(bY.keyCode) || -1 !== this.keysUpward.indexOf(bY.keyCode) || -1 !== this.keysDownward.indexOf(bY.keyCode) || -1 !== this.keysRotateLeft.indexOf(bY.keyCode) || -1 !== this.keysRotateRight.indexOf(bY.keyCode) || -1 !== this.keysRotateUp.indexOf(bY.keyCode) || -1 !== this.keysRotateDown.indexOf(bY.keyCode)) {
-              const QY = this._keys.indexOf(bY.keyCode);
-              QY >= 0 && this._keys.splice(QY, 1), YY || bY.preventDefault()
+              } else if (-1 !== this.keysUp.indexOf(EO.keyCode) || -1 !== this.keysDown.indexOf(EO.keyCode) || -1 !== this.keysLeft.indexOf(EO.keyCode) || -1 !== this.keysRight.indexOf(EO.keyCode) || -1 !== this.keysUpward.indexOf(EO.keyCode) || -1 !== this.keysDownward.indexOf(EO.keyCode) || -1 !== this.keysRotateLeft.indexOf(EO.keyCode) || -1 !== this.keysRotateRight.indexOf(EO.keyCode) || -1 !== this.keysRotateUp.indexOf(EO.keyCode) || -1 !== this.keysRotateDown.indexOf(EO.keyCode)) {
+              const yO = this._keys.indexOf(EO.keyCode);
+              yO >= 0 && this._keys.splice(yO, 1), OO || EO.preventDefault()
             }
           })))
         }
@@ -61,18 +61,18 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const YY = this.camera,
-              QY = YY.movement.input,
-              bY = QY.getEntry("keyboard", "translate"),
-              lY = QY.getEntry("keyboard", "rotate"),
-              HY = lY?.sensitivity ?? 1,
-              qY = YY._localDirection.TbY(0, 0, 0);
-            for (let vY = 0; vY < this._keys.length; vY++) {
-              const QY = this._keys[vY]; - 1 !== this.keysLeft.indexOf(QY) ? qY.x -= 1 : -1 !== this.keysUp.indexOf(QY) ? qY.z += 1 : -1 !== this.keysRight.indexOf(QY) ? qY.x += 1 : -1 !== this.keysDown.indexOf(QY) ? qY.z -= 1 : -1 !== this.keysUpward.indexOf(QY) ? qY.y += 1 : -1 !== this.keysDownward.indexOf(QY) ? qY.y -= 1 : -1 !== this.keysRotateLeft.indexOf(QY) ? lY && (YY.cameraRotation.y -= this._getLocalRotation() * HY) : -1 !== this.keysRotateRight.indexOf(QY) ? lY && (YY.cameraRotation.y += this._getLocalRotation() * HY) : -1 !== this.keysRotateUp.indexOf(QY) ? lY && (YY.cameraRotation.x -= this._getLocalRotation() * HY) : -1 !== this.keysRotateDown.indexOf(QY) && lY && (YY.cameraRotation.x += this._getLocalRotation() * HY)
+            const OO = this.camera,
+              yO = OO.movement.input,
+              EO = yO.getEntry("keyboard", "translate"),
+              kO = yO.getEntry("keyboard", "rotate"),
+              LO = kO?.sensitivity ?? 1,
+              nO = OO._localDirection.xEO(0, 0, 0);
+            for (let zO = 0; zO < this._keys.length; zO++) {
+              const yO = this._keys[zO]; - 1 !== this.keysLeft.indexOf(yO) ? nO.x -= 1 : -1 !== this.keysUp.indexOf(yO) ? nO.z += 1 : -1 !== this.keysRight.indexOf(yO) ? nO.x += 1 : -1 !== this.keysDown.indexOf(yO) ? nO.z -= 1 : -1 !== this.keysUpward.indexOf(yO) ? nO.y += 1 : -1 !== this.keysDownward.indexOf(yO) ? nO.y -= 1 : -1 !== this.keysRotateLeft.indexOf(yO) ? kO && (OO.cameraRotation.y -= this._getLocalRotation() * LO) : -1 !== this.keysRotateRight.indexOf(yO) ? kO && (OO.cameraRotation.y += this._getLocalRotation() * LO) : -1 !== this.keysRotateUp.indexOf(yO) ? kO && (OO.cameraRotation.x -= this._getLocalRotation() * LO) : -1 !== this.keysRotateDown.indexOf(yO) && kO && (OO.cameraRotation.x += this._getLocalRotation() * LO)
             }
-            if (bY && (0 !== qY.x || 0 !== qY.y || 0 !== qY.z)) {
-              const QY = YY._computeLocalCameraSpeed() * (bY.sensitivity ?? 1);
-              qY.normalize().scaleInPlace(QY), YY.F_().useRightHandedSystem && (qY.z *= -1), YY.getViewMatrix().invertToRef(YY._cameraTransformMatrix), vY.l.TransformNormalToRef(qY, YY._cameraTransformMatrix, YY._transformedDirection), YY.cameraDirection.addInPlace(YY._transformedDirection)
+            if (EO && (0 !== nO.x || 0 !== nO.y || 0 !== nO.z)) {
+              const yO = OO._computeLocalCameraSpeed() * (EO.sensitivity ?? 1);
+              nO.normalize().scaleInPlace(yO), OO.p_().useRightHandedSystem && (nO.z *= -1), OO.getViewMatrix().invertToRef(OO._cameraTransformMatrix), zO.p.TransformNormalToRef(nO, OO._cameraTransformMatrix, OO._transformedDirection), OO.cameraDirection.addInPlace(OO._transformedDirection)
             }
           }
         }
@@ -86,237 +86,237 @@ export const modules = {
           return "keyboard"
         }
         _getLocalRotation() {
-          const YY = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * YY
+          const OO = this.camera._calculateHandednessMultiplier();
+          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * OO
         }
       }, (() => {
-        const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        QY = [(0, HY.F)()], bY = [(0, HY.F)()], qY = [(0, HY.F)()], BY = [(0, HY.F)()], pY = [(0, HY.F)()], ZY = [(0, HY.F)()], fY = [(0, HY.F)()], CY = [(0, HY.F)()], oY = [(0, HY.F)()], FY = [(0, HY.F)()], xY = [(0, HY.F)()], (0, lY.k)(null, null, QY, {
+        const zO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        yO = [(0, LO.O)()], EO = [(0, LO.O)()], nO = [(0, LO.O)()], dO = [(0, LO.O)()], QO = [(0, LO.O)()], hO = [(0, LO.O)()], VO = [(0, LO.O)()], tO = [(0, LO.O)()], gO = [(0, LO.O)()], wO = [(0, LO.O)()], bO = [(0, LO.O)()], (0, kO.l)(null, null, yO, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysUp" in YY,
-            get: YY => YY.keysUp,
-            set: (YY, QY) => {
-              YY.keysUp = QY
+            has: OO => "keysUp" in OO,
+            get: OO => OO.keysUp,
+            set: (OO, yO) => {
+              OO.keysUp = yO
             }
           },
-          metadata: vY
-        }, KY, eY), (0, lY.k)(null, null, bY, {
+          metadata: zO
+        }, DO, UO), (0, kO.l)(null, null, EO, {
           kind: "field",
           name: "keysUpward",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysUpward" in YY,
-            get: YY => YY.keysUpward,
-            set: (YY, QY) => {
-              YY.keysUpward = QY
+            has: OO => "keysUpward" in OO,
+            get: OO => OO.keysUpward,
+            set: (OO, yO) => {
+              OO.keysUpward = yO
             }
           },
-          metadata: vY
-        }, DY, GY), (0, lY.k)(null, null, qY, {
+          metadata: zO
+        }, RO, KO), (0, kO.l)(null, null, nO, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysDown" in YY,
-            get: YY => YY.keysDown,
-            set: (YY, QY) => {
-              YY.keysDown = QY
+            has: OO => "keysDown" in OO,
+            get: OO => OO.keysDown,
+            set: (OO, yO) => {
+              OO.keysDown = yO
             }
           },
-          metadata: vY
-        }, AY, LY), (0, lY.k)(null, null, BY, {
+          metadata: zO
+        }, cO, FO), (0, kO.l)(null, null, dO, {
           kind: "field",
           name: "keysDownward",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysDownward" in YY,
-            get: YY => YY.keysDownward,
-            set: (YY, QY) => {
-              YY.keysDownward = QY
+            has: OO => "keysDownward" in OO,
+            get: OO => OO.keysDownward,
+            set: (OO, yO) => {
+              OO.keysDownward = yO
             }
           },
-          metadata: vY
-        }, mY, PY), (0, lY.k)(null, null, pY, {
+          metadata: zO
+        }, fO, GO), (0, kO.l)(null, null, QO, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysLeft" in YY,
-            get: YY => YY.keysLeft,
-            set: (YY, QY) => {
-              YY.keysLeft = QY
+            has: OO => "keysLeft" in OO,
+            get: OO => OO.keysLeft,
+            set: (OO, yO) => {
+              OO.keysLeft = yO
             }
           },
-          metadata: vY
-        }, rY, jY), (0, lY.k)(null, null, ZY, {
+          metadata: zO
+        }, ZO, vO), (0, kO.l)(null, null, hO, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysRight" in YY,
-            get: YY => YY.keysRight,
-            set: (YY, QY) => {
-              YY.keysRight = QY
+            has: OO => "keysRight" in OO,
+            get: OO => OO.keysRight,
+            set: (OO, yO) => {
+              OO.keysRight = yO
             }
           },
-          metadata: vY
-        }, cY, hY), (0, lY.k)(null, null, fY, {
+          metadata: zO
+        }, JO, pO), (0, kO.l)(null, null, VO, {
           kind: "field",
           name: "rotationSpeed",
           static: !1,
           private: !1,
           access: {
-            has: YY => "rotationSpeed" in YY,
-            get: YY => YY.rotationSpeed,
-            set: (YY, QY) => {
-              YY.rotationSpeed = QY
+            has: OO => "rotationSpeed" in OO,
+            get: OO => OO.rotationSpeed,
+            set: (OO, yO) => {
+              OO.rotationSpeed = yO
             }
           },
-          metadata: vY
-        }, wY, dY), (0, lY.k)(null, null, CY, {
+          metadata: zO
+        }, mO, jO), (0, kO.l)(null, null, tO, {
           kind: "field",
           name: "keysRotateLeft",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysRotateLeft" in YY,
-            get: YY => YY.keysRotateLeft,
-            set: (YY, QY) => {
-              YY.keysRotateLeft = QY
+            has: OO => "keysRotateLeft" in OO,
+            get: OO => OO.keysRotateLeft,
+            set: (OO, yO) => {
+              OO.keysRotateLeft = yO
             }
           },
-          metadata: vY
-        }, gY, zY), (0, lY.k)(null, null, oY, {
+          metadata: zO
+        }, sO, oO), (0, kO.l)(null, null, gO, {
           kind: "field",
           name: "keysRotateRight",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysRotateRight" in YY,
-            get: YY => YY.keysRotateRight,
-            set: (YY, QY) => {
-              YY.keysRotateRight = QY
+            has: OO => "keysRotateRight" in OO,
+            get: OO => OO.keysRotateRight,
+            set: (OO, yO) => {
+              OO.keysRotateRight = yO
             }
           },
-          metadata: vY
-        }, iY, uY), (0, lY.k)(null, null, FY, {
+          metadata: zO
+        }, iO, lO), (0, kO.l)(null, null, wO, {
           kind: "field",
           name: "keysRotateUp",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysRotateUp" in YY,
-            get: YY => YY.keysRotateUp,
-            set: (YY, QY) => {
-              YY.keysRotateUp = QY
+            has: OO => "keysRotateUp" in OO,
+            get: OO => OO.keysRotateUp,
+            set: (OO, yO) => {
+              OO.keysRotateUp = yO
             }
           },
-          metadata: vY
-        }, OY, WY), (0, lY.k)(null, null, xY, {
+          metadata: zO
+        }, TO, uO), (0, kO.l)(null, null, bO, {
           kind: "field",
           name: "keysRotateDown",
           static: !1,
           private: !1,
           access: {
-            has: YY => "keysRotateDown" in YY,
-            get: YY => YY.keysRotateDown,
-            set: (YY, QY) => {
-              YY.keysRotateDown = QY
+            has: OO => "keysRotateDown" in OO,
+            get: OO => OO.keysRotateDown,
+            set: (OO, yO) => {
+              OO.keysRotateDown = yO
             }
           },
-          metadata: vY
-        }, tY, EY), vY && Object.defineProperty(YY, Symbol.metadata, {
+          metadata: zO
+        }, qO, xO), zO && Object.defineProperty(OO, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: vY
+          value: zO
         })
-      })(), YY
+      })(), OO
     })();
-    BY.b.FreeCameraKeyboardMoveInput = pY;
-    var ZY = bY(42421),
-      fY = bY(42792);
-    let CY = (() => {
-      var YY;
-      let QY, bY, vY = [],
-        qY = [],
-        BY = [],
-        VY = [];
-      return YY = class {
-        _applyPointerRotation(YY, QY) {
+    dO.e.FreeCameraKeyboardMoveInput = QO;
+    var hO = EO(42057),
+      VO = EO(42443);
+    let tO = (() => {
+      var OO;
+      let yO, EO, zO = [],
+        nO = [],
+        dO = [],
+        BO = [];
+      return OO = class {
+        _applyPointerRotation(OO, yO) {
           this._pointerConditions.button = this._currentActiveButton;
-          const bY = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!bY || "rotate" !== bY.interaction) return;
-          const lY = bY.xJ ?? bY.sensitivity ?? 1 / this.angularSensibility,
-            HY = bY.LJ ?? bY.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += YY * lY, this.camera.cameraRotation.x += QY * HY
+          const EO = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
+          if (!EO || "rotate" !== EO.interaction) return;
+          const kO = EO.nC ?? EO.sensitivity ?? 1 / this.angularSensibility,
+            LO = EO.hC ?? EO.sensitivity ?? 1 / this.angularSensibility;
+          this.camera.cameraRotation.y += OO * kO, this.camera.cameraRotation.x += yO * LO
         }
         constructor() {
-          let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = YY, this.buttons = (0, lY.l)(this, vY, [0, 1, 2]), this.angularSensibility = ((0, lY.l)(this, qY), (0, lY.l)(this, BY, 2e3)), this._pointerInput = (0, lY.l)(this, VY), this._previousPosition = null, this.onPointerMovedObservable = new ZY.d, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
+          let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+          this.touchEnabled = OO, this.buttons = (0, kO.p)(this, zO, [0, 1, 2]), this.angularSensibility = ((0, kO.p)(this, nO), (0, kO.p)(this, dO, 2e3)), this._pointerInput = (0, kO.p)(this, BO), this._previousPosition = null, this.onPointerMovedObservable = new hO.c, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
         }
-        attachControl(YY) {
-          YY = yY.f.BackCompatCameraNoPreventDefault(arguments);
-          const QY = this.camera.GK(),
-            bY = QY.getInputElement();
-          this._pointerInput || (this._pointerInput = lY => {
-            const HY = lY.event,
-              vY = "touch" === HY.pointerType;
-            if (!this.touchEnabled && vY) return;
-            if (lY.type !== fY.c.POINTERMOVE && -1 === this.buttons.indexOf(HY.button)) return;
-            const qY = HY.target;
-            if (lY.type === fY.c.POINTERDOWN) {
-              if (vY && -1 !== this._activePointerId || !vY && -1 !== this._currentActiveButton) return;
-              this._activePointerId = HY.pointerId;
+        attachControl(OO) {
+          OO = HO.i.BackCompatCameraNoPreventDefault(arguments);
+          const yO = this.camera.IU(),
+            EO = yO.getInputElement();
+          this._pointerInput || (this._pointerInput = kO => {
+            const LO = kO.event,
+              zO = "touch" === LO.pointerType;
+            if (!this.touchEnabled && zO) return;
+            if (kO.type !== VO.b.POINTERMOVE && -1 === this.buttons.indexOf(LO.button)) return;
+            const nO = LO.target;
+            if (kO.type === VO.b.POINTERDOWN) {
+              if (zO && -1 !== this._activePointerId || !zO && -1 !== this._currentActiveButton) return;
+              this._activePointerId = LO.pointerId;
               try {
-                qY?.setPointerCapture(HY.pointerId)
-              } catch (BY) {} - 1 === this._currentActiveButton && (this._currentActiveButton = HY.button), this._previousPosition = {
-                x: HY.clientX,
-                y: HY.clientY
-              }, YY || (HY.preventDefault(), bY && bY.focus()), QY.isPointerLock && this._onMouseMove && this._onMouseMove(lY.event)
-            } else if (lY.type === fY.c.POINTERUP) {
-              if (vY && this._activePointerId !== HY.pointerId || !vY && this._currentActiveButton !== HY.button) return;
+                nO?.setPointerCapture(LO.pointerId)
+              } catch (dO) {} - 1 === this._currentActiveButton && (this._currentActiveButton = LO.button), this._previousPosition = {
+                x: LO.clientX,
+                y: LO.clientY
+              }, OO || (LO.preventDefault(), EO && EO.focus()), yO.isPointerLock && this._onMouseMove && this._onMouseMove(kO.event)
+            } else if (kO.type === VO.b.POINTERUP) {
+              if (zO && this._activePointerId !== LO.pointerId || !zO && this._currentActiveButton !== LO.button) return;
               try {
-                qY?.releasePointerCapture(HY.pointerId)
-              } catch (BY) {}
-              this._currentActiveButton = -1, this._previousPosition = null, YY || HY.preventDefault(), this._activePointerId = -1
-            } else if (lY.type === fY.c.POINTERMOVE && (this._activePointerId === HY.pointerId || !vY))
-              if (QY.isPointerLock && this._onMouseMove) this._onMouseMove(lY.event);
+                nO?.releasePointerCapture(LO.pointerId)
+              } catch (dO) {}
+              this._currentActiveButton = -1, this._previousPosition = null, OO || LO.preventDefault(), this._activePointerId = -1
+            } else if (kO.type === VO.b.POINTERMOVE && (this._activePointerId === LO.pointerId || !zO))
+              if (yO.isPointerLock && this._onMouseMove) this._onMouseMove(kO.event);
               else if (this._previousPosition) {
-              const QY = this.camera._calculateHandednessMultiplier(),
-                bY = (HY.clientX - this._previousPosition.x) * QY,
-                lY = (HY.clientY - this._previousPosition.y) * QY;
-              this._allowCameraRotation && this._applyPointerRotation(bY, lY), this.onPointerMovedObservable.notifyObservers({
-                offsetX: bY,
-                offsetY: lY
+              const yO = this.camera._calculateHandednessMultiplier(),
+                EO = (LO.clientX - this._previousPosition.x) * yO,
+                kO = (LO.clientY - this._previousPosition.y) * yO;
+              this._allowCameraRotation && this._applyPointerRotation(EO, kO), this.onPointerMovedObservable.notifyObservers({
+                offsetX: EO,
+                offsetY: kO
               }), this._previousPosition = {
-                x: HY.clientX,
-                y: HY.clientY
-              }, YY || HY.preventDefault()
+                x: LO.clientX,
+                y: LO.clientY
+              }, OO || LO.preventDefault()
             }
-          }), this._onMouseMove = bY => {
-            if (!QY.isPointerLock) return;
-            const lY = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(bY.movementX * lY, bY.movementY * lY), this._previousPosition = null, YY || bY.preventDefault()
-          }, this._observer = this.camera.F_()._inputManager._addCameraPointerObserver(this._pointerInput, fY.c.POINTERDOWN | fY.c.POINTERUP | fY.c.POINTERMOVE), bY && (this._contextMenuBind = YY => this.onContextMenu(YY), bY.addEventListener("contextmenu", this._contextMenuBind, !1))
+          }), this._onMouseMove = EO => {
+            if (!yO.isPointerLock) return;
+            const kO = this.camera._calculateHandednessMultiplier();
+            this._applyPointerRotation(EO.movementX * kO, EO.movementY * kO), this._previousPosition = null, OO || EO.preventDefault()
+          }, this._observer = this.camera.p_()._inputManager._addCameraPointerObserver(this._pointerInput, VO.b.POINTERDOWN | VO.b.POINTERUP | VO.b.POINTERMOVE), EO && (this._contextMenuBind = OO => this.onContextMenu(OO), EO.addEventListener("contextmenu", this._contextMenuBind, !1))
         }
-        onContextMenu(YY) {
-          YY.preventDefault()
+        onContextMenu(OO) {
+          OO.preventDefault()
         }
         detachControl() {
           if (this._observer) {
-            if (this.camera.F_()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const YY = this.camera.GK().getInputElement();
-              YY && YY.removeEventListener("contextmenu", this._contextMenuBind)
+            if (this.camera.p_()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
+              const OO = this.camera.IU().getInputElement();
+              OO && OO.removeEventListener("contextmenu", this._contextMenuBind)
             }
             this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
           }
@@ -329,65 +329,65 @@ export const modules = {
           return "mouse"
         }
       }, (() => {
-        const yY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        QY = [(0, HY.F)()], bY = [(0, HY.F)()], (0, lY.k)(null, null, QY, {
+        const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        yO = [(0, LO.O)()], EO = [(0, LO.O)()], (0, kO.l)(null, null, yO, {
           kind: "field",
           name: "buttons",
           static: !1,
           private: !1,
           access: {
-            has: YY => "buttons" in YY,
-            get: YY => YY.buttons,
-            set: (YY, QY) => {
-              YY.buttons = QY
+            has: OO => "buttons" in OO,
+            get: OO => OO.buttons,
+            set: (OO, yO) => {
+              OO.buttons = yO
             }
           },
-          metadata: yY
-        }, vY, qY), (0, lY.k)(null, null, bY, {
+          metadata: HO
+        }, zO, nO), (0, kO.l)(null, null, EO, {
           kind: "field",
           name: "angularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: YY => "angularSensibility" in YY,
-            get: YY => YY.angularSensibility,
-            set: (YY, QY) => {
-              YY.angularSensibility = QY
+            has: OO => "angularSensibility" in OO,
+            get: OO => OO.angularSensibility,
+            set: (OO, yO) => {
+              OO.angularSensibility = yO
             }
           },
-          metadata: yY
-        }, BY, VY), yY && Object.defineProperty(YY, Symbol.metadata, {
+          metadata: HO
+        }, dO, BO), HO && Object.defineProperty(OO, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: yY
+          value: HO
         })
-      })(), YY
+      })(), OO
     })();
-    BY.b.FreeCameraMouseInput = CY;
-    var oY = bY(42806);
-    let FY = (() => {
-      var YY;
-      let QY, bY, vY, qY = [],
-        BY = [],
-        VY = [],
-        pY = [],
-        CY = [],
-        FY = [];
-      return YY = class {
+    dO.e.FreeCameraMouseInput = tO;
+    var gO = EO(42448);
+    let wO = (() => {
+      var OO;
+      let yO, EO, zO, nO = [],
+        dO = [],
+        BO = [],
+        QO = [],
+        tO = [],
+        wO = [];
+      return OO = class {
         constructor() {
-          this.wheelPrecisionX = (0, lY.l)(this, qY, 3), this.wheelPrecisionY = ((0, lY.l)(this, BY), (0, lY.l)(this, VY, 3)), this.wheelPrecisionZ = ((0, lY.l)(this, pY), (0, lY.l)(this, CY, 3)), this.onChangedObservable = ((0, lY.l)(this, FY), new ZY.d), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
+          this.wheelPrecisionX = (0, kO.p)(this, nO, 3), this.wheelPrecisionY = ((0, kO.p)(this, dO), (0, kO.p)(this, BO, 3)), this.wheelPrecisionZ = ((0, kO.p)(this, QO), (0, kO.p)(this, tO, 3)), this.onChangedObservable = ((0, kO.p)(this, wO), new hO.c), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
         }
-        attachControl(YY) {
-          YY = yY.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = QY => {
-            if (QY.type !== fY.c.POINTERWHEEL) return;
-            const bY = QY.event,
-              lY = bY.deltaMode === oY.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * lY * bY.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * lY * bY.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * lY * bY.deltaZ / this._normalize, bY.preventDefault && (YY || bY.preventDefault())
-          }, this._observer = this.camera.F_()._inputManager._addCameraPointerObserver(this._wheel, fY.c.POINTERWHEEL)
+        attachControl(OO) {
+          OO = HO.i.BackCompatCameraNoPreventDefault(arguments), this._wheel = yO => {
+            if (yO.type !== VO.b.POINTERWHEEL) return;
+            const EO = yO.event,
+              kO = EO.deltaMode === gO.b.DOM_DELTA_LINE ? this._ffMultiplier : 1;
+            this._wheelDeltaX += this.wheelPrecisionX * kO * EO.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * kO * EO.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * kO * EO.deltaZ / this._normalize, EO.preventDefault && (OO || EO.preventDefault())
+          }, this._observer = this.camera.p_()._inputManager._addCameraPointerObserver(this._wheel, VO.b.POINTERWHEEL)
         }
         detachControl() {
-          this._observer && (this.camera.F_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
+          this._observer && (this.camera.p_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
         }
         checkInputs() {
           this.onChangedObservable.notifyObservers({
@@ -403,325 +403,325 @@ export const modules = {
           return "mousewheel"
         }
       }, (() => {
-        const yY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        QY = [(0, HY.F)()], bY = [(0, HY.F)()], vY = [(0, HY.F)()], (0, lY.k)(null, null, QY, {
+        const HO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        yO = [(0, LO.O)()], EO = [(0, LO.O)()], zO = [(0, LO.O)()], (0, kO.l)(null, null, yO, {
           kind: "field",
           name: "wheelPrecisionX",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelPrecisionX" in YY,
-            get: YY => YY.wheelPrecisionX,
-            set: (YY, QY) => {
-              YY.wheelPrecisionX = QY
+            has: OO => "wheelPrecisionX" in OO,
+            get: OO => OO.wheelPrecisionX,
+            set: (OO, yO) => {
+              OO.wheelPrecisionX = yO
             }
           },
-          metadata: yY
-        }, qY, BY), (0, lY.k)(null, null, bY, {
+          metadata: HO
+        }, nO, dO), (0, kO.l)(null, null, EO, {
           kind: "field",
           name: "wheelPrecisionY",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelPrecisionY" in YY,
-            get: YY => YY.wheelPrecisionY,
-            set: (YY, QY) => {
-              YY.wheelPrecisionY = QY
+            has: OO => "wheelPrecisionY" in OO,
+            get: OO => OO.wheelPrecisionY,
+            set: (OO, yO) => {
+              OO.wheelPrecisionY = yO
             }
           },
-          metadata: yY
-        }, VY, pY), (0, lY.k)(null, null, vY, {
+          metadata: HO
+        }, BO, QO), (0, kO.l)(null, null, zO, {
           kind: "field",
           name: "wheelPrecisionZ",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelPrecisionZ" in YY,
-            get: YY => YY.wheelPrecisionZ,
-            set: (YY, QY) => {
-              YY.wheelPrecisionZ = QY
+            has: OO => "wheelPrecisionZ" in OO,
+            get: OO => OO.wheelPrecisionZ,
+            set: (OO, yO) => {
+              OO.wheelPrecisionZ = yO
             }
           },
-          metadata: yY
-        }, CY, FY), yY && Object.defineProperty(YY, Symbol.metadata, {
+          metadata: HO
+        }, tO, wO), HO && Object.defineProperty(OO, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: yY
+          value: HO
         })
-      })(), YY
+      })(), OO
     })();
-    var xY;
-    ! function(YY) {
-      YY[YY.MoveRelative = 0] = "MoveRelative", YY[YY.RotateRelative = 1] = "RotateRelative", YY[YY.MoveScene = 2] = "MoveScene"
-    }(xY || (xY = {}));
-    let KY = (() => {
-      var YY;
-      let QY, bY, qY, BY, VY, yY, pY, ZY, fY, CY = FY,
-        oY = [];
-      return YY = class extends CY {
+    var bO;
+    ! function(OO) {
+      OO[OO.MoveRelative = 0] = "MoveRelative", OO[OO.RotateRelative = 1] = "RotateRelative", OO[OO.MoveScene = 2] = "MoveScene"
+    }(bO || (bO = {}));
+    let DO = (() => {
+      var OO;
+      let yO, EO, nO, dO, BO, HO, QO, hO, VO, tO = wO,
+        gO = [];
+      return OO = class extends tO {
         constructor() {
-          super(...arguments), this.camera = (0, lY.l)(this, oY), this._moveRelative = vY.l.Zero(), this._rotateRelative = vY.l.Zero(), this._moveScene = vY.l.Zero(), this._wheelXAction = xY.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = xY.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
+          super(...arguments), this.camera = (0, kO.p)(this, gO), this._moveRelative = zO.p.Zero(), this._rotateRelative = zO.p.Zero(), this._moveScene = zO.p.Zero(), this._wheelXAction = bO.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = bO.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
         }
         getClassName() {
           return "FreeCameraMouseWheelInput"
         }
-        set wheelXMoveRelative(YY) {
-          null === YY && this._wheelXAction !== xY.MoveRelative || (this._wheelXAction = xY.MoveRelative, this._wheelXActionCoordinate = YY)
+        set wheelXMoveRelative(OO) {
+          null === OO && this._wheelXAction !== bO.MoveRelative || (this._wheelXAction = bO.MoveRelative, this._wheelXActionCoordinate = OO)
         }
         get wheelXMoveRelative() {
-          return this._wheelXAction !== xY.MoveRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== bO.MoveRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveRelative(YY) {
-          null === YY && this._wheelYAction !== xY.MoveRelative || (this._wheelYAction = xY.MoveRelative, this._wheelYActionCoordinate = YY)
+        set wheelYMoveRelative(OO) {
+          null === OO && this._wheelYAction !== bO.MoveRelative || (this._wheelYAction = bO.MoveRelative, this._wheelYActionCoordinate = OO)
         }
         get wheelYMoveRelative() {
-          return this._wheelYAction !== xY.MoveRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== bO.MoveRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveRelative(YY) {
-          null === YY && this._wheelZAction !== xY.MoveRelative || (this._wheelZAction = xY.MoveRelative, this._wheelZActionCoordinate = YY)
+        set wheelZMoveRelative(OO) {
+          null === OO && this._wheelZAction !== bO.MoveRelative || (this._wheelZAction = bO.MoveRelative, this._wheelZActionCoordinate = OO)
         }
         get wheelZMoveRelative() {
-          return this._wheelZAction !== xY.MoveRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== bO.MoveRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXRotateRelative(YY) {
-          null === YY && this._wheelXAction !== xY.RotateRelative || (this._wheelXAction = xY.RotateRelative, this._wheelXActionCoordinate = YY)
+        set wheelXRotateRelative(OO) {
+          null === OO && this._wheelXAction !== bO.RotateRelative || (this._wheelXAction = bO.RotateRelative, this._wheelXActionCoordinate = OO)
         }
         get wheelXRotateRelative() {
-          return this._wheelXAction !== xY.RotateRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== bO.RotateRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYRotateRelative(YY) {
-          null === YY && this._wheelYAction !== xY.RotateRelative || (this._wheelYAction = xY.RotateRelative, this._wheelYActionCoordinate = YY)
+        set wheelYRotateRelative(OO) {
+          null === OO && this._wheelYAction !== bO.RotateRelative || (this._wheelYAction = bO.RotateRelative, this._wheelYActionCoordinate = OO)
         }
         get wheelYRotateRelative() {
-          return this._wheelYAction !== xY.RotateRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== bO.RotateRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZRotateRelative(YY) {
-          null === YY && this._wheelZAction !== xY.RotateRelative || (this._wheelZAction = xY.RotateRelative, this._wheelZActionCoordinate = YY)
+        set wheelZRotateRelative(OO) {
+          null === OO && this._wheelZAction !== bO.RotateRelative || (this._wheelZAction = bO.RotateRelative, this._wheelZActionCoordinate = OO)
         }
         get wheelZRotateRelative() {
-          return this._wheelZAction !== xY.RotateRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== bO.RotateRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXMoveScene(YY) {
-          null === YY && this._wheelXAction !== xY.MoveScene || (this._wheelXAction = xY.MoveScene, this._wheelXActionCoordinate = YY)
+        set wheelXMoveScene(OO) {
+          null === OO && this._wheelXAction !== bO.MoveScene || (this._wheelXAction = bO.MoveScene, this._wheelXActionCoordinate = OO)
         }
         get wheelXMoveScene() {
-          return this._wheelXAction !== xY.MoveScene ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== bO.MoveScene ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveScene(YY) {
-          null === YY && this._wheelYAction !== xY.MoveScene || (this._wheelYAction = xY.MoveScene, this._wheelYActionCoordinate = YY)
+        set wheelYMoveScene(OO) {
+          null === OO && this._wheelYAction !== bO.MoveScene || (this._wheelYAction = bO.MoveScene, this._wheelYActionCoordinate = OO)
         }
         get wheelYMoveScene() {
-          return this._wheelYAction !== xY.MoveScene ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== bO.MoveScene ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveScene(YY) {
-          null === YY && this._wheelZAction !== xY.MoveScene || (this._wheelZAction = xY.MoveScene, this._wheelZActionCoordinate = YY)
+        set wheelZMoveScene(OO) {
+          null === OO && this._wheelZAction !== bO.MoveScene || (this._wheelZAction = bO.MoveScene, this._wheelZActionCoordinate = OO)
         }
         get wheelZMoveScene() {
-          return this._wheelZAction !== xY.MoveScene ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== bO.MoveScene ? null : this._wheelZActionCoordinate
         }
         checkInputs() {
           if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.W8(0), this._rotateRelative.W8(0), this._moveScene.W8(0), this._updateCamera(), this.camera.F_().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const YY = vY.d.Zero();
-          this.camera.getViewMatrix().invertToRef(YY);
-          const QY = vY.l.Zero();
-          vY.l.TransformNormalToRef(this._moveRelative, YY, QY), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(QY), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
+          this._moveRelative.H0(0), this._rotateRelative.H0(0), this._moveScene.H0(0), this._updateCamera(), this.camera.p_().useRightHandedSystem && (this._moveRelative.z *= -1);
+          const OO = zO.d.Zero();
+          this.camera.getViewMatrix().invertToRef(OO);
+          const yO = zO.p.Zero();
+          zO.p.TransformNormalToRef(this._moveRelative, OO, yO), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(yO), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
         }
         _updateCamera() {
           this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
         }
-        _updateCameraProperty(YY, QY, bY) {
-          if (0 === YY) return;
-          if (null === QY || null === bY) return;
-          let lY = null;
-          switch (QY) {
-            case xY.MoveRelative:
-              lY = this._moveRelative;
+        _updateCameraProperty(OO, yO, EO) {
+          if (0 === OO) return;
+          if (null === yO || null === EO) return;
+          let kO = null;
+          switch (yO) {
+            case bO.MoveRelative:
+              kO = this._moveRelative;
               break;
-            case xY.RotateRelative:
-              lY = this._rotateRelative;
+            case bO.RotateRelative:
+              kO = this._rotateRelative;
               break;
-            case xY.MoveScene:
-              lY = this._moveScene
+            case bO.MoveScene:
+              kO = this._moveScene
           }
-          switch (bY) {
+          switch (EO) {
             case 0:
-              lY.set(YY, 0, 0);
+              kO.set(OO, 0, 0);
               break;
             case 1:
-              lY.set(0, YY, 0);
+              kO.set(0, OO, 0);
               break;
             case 2:
-              lY.set(0, 0, YY)
+              kO.set(0, 0, OO)
           }
         }
       }, (() => {
-        const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(CY[Symbol.metadata] ?? null) : void 0;
-        QY = [(0, HY.F)()], bY = [(0, HY.F)()], qY = [(0, HY.F)()], BY = [(0, HY.F)()], VY = [(0, HY.F)()], yY = [(0, HY.F)()], pY = [(0, HY.F)()], ZY = [(0, HY.F)()], fY = [(0, HY.F)()], (0, lY.k)(YY, null, QY, {
+        const zO = "function" === typeof Symbol && Symbol.metadata ? Object.create(tO[Symbol.metadata] ?? null) : void 0;
+        yO = [(0, LO.O)()], EO = [(0, LO.O)()], nO = [(0, LO.O)()], dO = [(0, LO.O)()], BO = [(0, LO.O)()], HO = [(0, LO.O)()], QO = [(0, LO.O)()], hO = [(0, LO.O)()], VO = [(0, LO.O)()], (0, kO.l)(OO, null, yO, {
           kind: "setter",
           name: "wheelXMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelXMoveRelative" in YY,
-            set: (YY, QY) => {
-              YY.wheelXMoveRelative = QY
+            has: OO => "wheelXMoveRelative" in OO,
+            set: (OO, yO) => {
+              OO.wheelXMoveRelative = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, bY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, EO, {
           kind: "setter",
           name: "wheelYMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelYMoveRelative" in YY,
-            set: (YY, QY) => {
-              YY.wheelYMoveRelative = QY
+            has: OO => "wheelYMoveRelative" in OO,
+            set: (OO, yO) => {
+              OO.wheelYMoveRelative = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, qY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, nO, {
           kind: "setter",
           name: "wheelZMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelZMoveRelative" in YY,
-            set: (YY, QY) => {
-              YY.wheelZMoveRelative = QY
+            has: OO => "wheelZMoveRelative" in OO,
+            set: (OO, yO) => {
+              OO.wheelZMoveRelative = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, BY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, dO, {
           kind: "setter",
           name: "wheelXRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelXRotateRelative" in YY,
-            set: (YY, QY) => {
-              YY.wheelXRotateRelative = QY
+            has: OO => "wheelXRotateRelative" in OO,
+            set: (OO, yO) => {
+              OO.wheelXRotateRelative = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, VY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, BO, {
           kind: "setter",
           name: "wheelYRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelYRotateRelative" in YY,
-            set: (YY, QY) => {
-              YY.wheelYRotateRelative = QY
+            has: OO => "wheelYRotateRelative" in OO,
+            set: (OO, yO) => {
+              OO.wheelYRotateRelative = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, yY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, HO, {
           kind: "setter",
           name: "wheelZRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelZRotateRelative" in YY,
-            set: (YY, QY) => {
-              YY.wheelZRotateRelative = QY
+            has: OO => "wheelZRotateRelative" in OO,
+            set: (OO, yO) => {
+              OO.wheelZRotateRelative = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, pY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, QO, {
           kind: "setter",
           name: "wheelXMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelXMoveScene" in YY,
-            set: (YY, QY) => {
-              YY.wheelXMoveScene = QY
+            has: OO => "wheelXMoveScene" in OO,
+            set: (OO, yO) => {
+              OO.wheelXMoveScene = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, ZY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, hO, {
           kind: "setter",
           name: "wheelYMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelYMoveScene" in YY,
-            set: (YY, QY) => {
-              YY.wheelYMoveScene = QY
+            has: OO => "wheelYMoveScene" in OO,
+            set: (OO, yO) => {
+              OO.wheelYMoveScene = yO
             }
           },
-          metadata: vY
-        }, null, oY), (0, lY.k)(YY, null, fY, {
+          metadata: zO
+        }, null, gO), (0, kO.l)(OO, null, VO, {
           kind: "setter",
           name: "wheelZMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: YY => "wheelZMoveScene" in YY,
-            set: (YY, QY) => {
-              YY.wheelZMoveScene = QY
+            has: OO => "wheelZMoveScene" in OO,
+            set: (OO, yO) => {
+              OO.wheelZMoveScene = yO
             }
           },
-          metadata: vY
-        }, null, oY), vY && Object.defineProperty(YY, Symbol.metadata, {
+          metadata: zO
+        }, null, gO), zO && Object.defineProperty(OO, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: vY
+          value: zO
         })
-      })(), YY
+      })(), OO
     })();
-    BY.b.FreeCameraMouseWheelInput = KY;
-    let eY = (() => {
-      var YY;
-      let QY, bY, qY = [],
-        BY = [],
-        VY = [],
-        pY = [];
-      return YY = class {
+    dO.e.FreeCameraMouseWheelInput = DO;
+    let UO = (() => {
+      var OO;
+      let yO, EO, nO = [],
+        dO = [],
+        BO = [],
+        QO = [];
+      return OO = class {
         constructor() {
-          let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = YY, this.touchAngularSensibility = (0, lY.l)(this, qY, 2e5), this.touchMoveSensibility = ((0, lY.l)(this, BY), (0, lY.l)(this, VY, 250)), this.singleFingerRotate = ((0, lY.l)(this, pY), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = yY.f.IsSafari()
+          let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          this.allowMouse = OO, this.touchAngularSensibility = (0, kO.p)(this, nO, 2e5), this.touchMoveSensibility = ((0, kO.p)(this, dO), (0, kO.p)(this, BO, 250)), this.singleFingerRotate = ((0, kO.p)(this, QO), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = HO.i.IsSafari()
         }
-        attachControl(YY) {
-          YY = yY.f.BackCompatCameraNoPreventDefault(arguments);
-          let QY = null;
+        attachControl(OO) {
+          OO = HO.i.BackCompatCameraNoPreventDefault(arguments);
+          let yO = null;
           if (void 0 === this._pointerInput && (this._onLostFocus = () => {
               this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = bY => {
-              const lY = bY.event,
-                HY = "mouse" === lY.pointerType || this._isSafari && "undefined" === typeof lY.pointerType;
-              if (this.allowMouse || !HY)
-                if (bY.type === fY.c.POINTERDOWN) {
-                  if (YY || lY.preventDefault(), this._pointerPressed.push(lY.pointerId), 1 !== this._pointerPressed.length) return;
-                  QY = {
-                    x: lY.clientX,
-                    y: lY.clientY
+            }, this._pointerInput = EO => {
+              const kO = EO.event,
+                LO = "mouse" === kO.pointerType || this._isSafari && "undefined" === typeof kO.pointerType;
+              if (this.allowMouse || !LO)
+                if (EO.type === VO.b.POINTERDOWN) {
+                  if (OO || kO.preventDefault(), this._pointerPressed.push(kO.pointerId), 1 !== this._pointerPressed.length) return;
+                  yO = {
+                    x: kO.clientX,
+                    y: kO.clientY
                   }
-                } else if (bY.type === fY.c.POINTERUP) {
-                YY || lY.preventDefault();
-                const bY = this._pointerPressed.indexOf(lY.pointerId);
-                if (-1 === bY) return;
-                if (this._pointerPressed.splice(bY, 1), 0 != bY) return;
-                QY = null, this._offsetX = null, this._offsetY = null
-              } else if (bY.type === fY.c.POINTERMOVE) {
-                if (YY || lY.preventDefault(), !QY) return;
-                if (0 != this._pointerPressed.indexOf(lY.pointerId)) return;
-                this._offsetX = lY.clientX - QY.x, this._offsetY = -(lY.clientY - QY.y)
+                } else if (EO.type === VO.b.POINTERUP) {
+                OO || kO.preventDefault();
+                const EO = this._pointerPressed.indexOf(kO.pointerId);
+                if (-1 === EO) return;
+                if (this._pointerPressed.splice(EO, 1), 0 != EO) return;
+                yO = null, this._offsetX = null, this._offsetY = null
+              } else if (EO.type === VO.b.POINTERMOVE) {
+                if (OO || kO.preventDefault(), !yO) return;
+                if (0 != this._pointerPressed.indexOf(kO.pointerId)) return;
+                this._offsetX = kO.clientX - yO.x, this._offsetY = -(kO.clientY - yO.y)
               }
-            }), this._observer = this.camera.F_()._inputManager._addCameraPointerObserver(this._pointerInput, fY.c.POINTERDOWN | fY.c.POINTERUP | fY.c.POINTERMOVE), this._onLostFocus) {
-            const YY = this.camera.GK().getInputElement();
-            YY && YY.addEventListener("blur", this._onLostFocus)
+            }), this._observer = this.camera.p_()._inputManager._addCameraPointerObserver(this._pointerInput, VO.b.POINTERDOWN | VO.b.POINTERUP | VO.b.POINTERMOVE), this._onLostFocus) {
+            const OO = this.camera.IU().getInputElement();
+            OO && OO.addEventListener("blur", this._onLostFocus)
           }
         }
         detachControl() {
           if (this._pointerInput) {
-            if (this._observer && (this.camera.F_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const YY = this.camera.GK().getInputElement();
-              YY && YY.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
+            if (this._observer && (this.camera.p_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
+              const OO = this.camera.IU().getInputElement();
+              OO && OO.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
             }
             this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
           }
@@ -729,21 +729,21 @@ export const modules = {
         checkInputs() {
           if (null === this._offsetX || null === this._offsetY) return;
           if (0 === this._offsetX && 0 === this._offsetY) return;
-          const YY = this.camera,
-            QY = YY.movement.input,
-            bY = QY.getEntry("touch", "rotate"),
-            lY = QY.getEntry("touch", "translate"),
-            HY = YY._calculateHandednessMultiplier(),
-            qY = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (bY) {
-            const QY = bY.sensitivity ?? 1 / this.touchAngularSensibility;
-            YY.cameraRotation.y = this._offsetX * HY * QY, qY && (YY.cameraRotation.x = -this._offsetY * HY * QY)
+          const OO = this.camera,
+            yO = OO.movement.input,
+            EO = yO.getEntry("touch", "rotate"),
+            kO = yO.getEntry("touch", "translate"),
+            LO = OO._calculateHandednessMultiplier(),
+            nO = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
+          if (EO) {
+            const yO = EO.sensitivity ?? 1 / this.touchAngularSensibility;
+            OO.cameraRotation.y = this._offsetX * LO * yO, nO && (OO.cameraRotation.x = -this._offsetY * LO * yO)
           }
-          if (!qY && lY) {
-            const QY = YY._computeLocalCameraSpeed(),
-              bY = lY.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              HY = vY.h.Rm[0];
-            HY.TbY(0, 0, QY * this._offsetY * bY), vY.d.RotationYawPitchRollToRef(YY.rotation.y, YY.rotation.x, 0, YY._cameraRotationMatrix), vY.l.TransformCoordinatesToRef(HY, YY._cameraRotationMatrix, HY), YY.cameraDirection.addInPlace(HY)
+          if (!nO && kO) {
+            const yO = OO._computeLocalCameraSpeed(),
+              EO = kO.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
+              LO = zO.k.mG[0];
+            LO.xEO(0, 0, yO * this._offsetY * EO), zO.d.RotationYawPitchRollToRef(OO.rotation.y, OO.rotation.x, 0, OO._cameraRotationMatrix), zO.p.TransformCoordinatesToRef(LO, OO._cameraRotationMatrix, LO), OO.cameraDirection.addInPlace(LO)
           }
         }
         getClassName() {
@@ -753,204 +753,204 @@ export const modules = {
           return "touch"
         }
       }, (() => {
-        const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        QY = [(0, HY.F)()], bY = [(0, HY.F)()], (0, lY.k)(null, null, QY, {
+        const zO = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        yO = [(0, LO.O)()], EO = [(0, LO.O)()], (0, kO.l)(null, null, yO, {
           kind: "field",
           name: "touchAngularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: YY => "touchAngularSensibility" in YY,
-            get: YY => YY.touchAngularSensibility,
-            set: (YY, QY) => {
-              YY.touchAngularSensibility = QY
+            has: OO => "touchAngularSensibility" in OO,
+            get: OO => OO.touchAngularSensibility,
+            set: (OO, yO) => {
+              OO.touchAngularSensibility = yO
             }
           },
-          metadata: vY
-        }, qY, BY), (0, lY.k)(null, null, bY, {
+          metadata: zO
+        }, nO, dO), (0, kO.l)(null, null, EO, {
           kind: "field",
           name: "touchMoveSensibility",
           static: !1,
           private: !1,
           access: {
-            has: YY => "touchMoveSensibility" in YY,
-            get: YY => YY.touchMoveSensibility,
-            set: (YY, QY) => {
-              YY.touchMoveSensibility = QY
+            has: OO => "touchMoveSensibility" in OO,
+            get: OO => OO.touchMoveSensibility,
+            set: (OO, yO) => {
+              OO.touchMoveSensibility = yO
             }
           },
-          metadata: vY
-        }, VY, pY), vY && Object.defineProperty(YY, Symbol.metadata, {
+          metadata: zO
+        }, BO, QO), zO && Object.defineProperty(OO, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: vY
+          value: zO
         })
-      })(), YY
+      })(), OO
     })();
-    BY.b.FreeCameraTouchInput = eY;
-    var DY, GY, AY, LY = bY(42479);
-    class mY extends BY.d {
-      constructor(YY) {
-        super(YY), this._mouseInput = null, this._mouseWheelInput = null
+    dO.e.FreeCameraTouchInput = UO;
+    var RO, KO, cO, FO = EO(42109);
+    class fO extends dO.h {
+      constructor(OO) {
+        super(OO), this._mouseInput = null, this._mouseWheelInput = null
       }
       addKeyboard() {
-        return this.add(new pY), this
+        return this.add(new QO), this
       }
       addMouse() {
-        let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new CY(YY), this.add(this._mouseInput)), this
+        let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._mouseInput || (this._mouseInput = new tO(OO), this.add(this._mouseInput)), this
       }
       removeMouse() {
         return this._mouseInput && this.remove(this._mouseInput), this
       }
       addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new KY, this.add(this._mouseWheelInput)), this
+        return this._mouseWheelInput || (this._mouseWheelInput = new DO, this.add(this._mouseWheelInput)), this
       }
       removeMouseWheel() {
         return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
       }
       addTouch() {
-        return this.add(new eY), this
+        return this.add(new UO), this
       }
       clear() {
         super.clear(), this._mouseInput = null
       }
-    }(DY = mY.prototype).addDeviceOrientation ?? (DY.addDeviceOrientation = (0, LY.e)("FreeCameraInputsManager", "addDeviceOrientation")), (GY = mY.prototype).addVirtualJoystick ?? (GY.addVirtualJoystick = (0, LY.e)("FreeCameraInputsManager", "addVirtualJoystick")), (AY = mY.prototype).addGamepad ?? (AY.addGamepad = (0, LY.e)("FreeCameraInputsManager", "addGamepad"));
-    var PY = bY(42493),
-      rY = bY(42601);
-    let jY = (() => {
-        var YY;
-        let QY, bY, BY, VY, pY = qY.c,
-          ZY = [],
-          fY = [],
-          CY = [],
-          oY = [],
-          FY = [],
-          xY = [],
-          KY = [],
-          eY = [];
-        return YY = class extends pY {
+    }(RO = fO.prototype).addDeviceOrientation ?? (RO.addDeviceOrientation = (0, FO.k)("FreeCameraInputsManager", "addDeviceOrientation")), (KO = fO.prototype).addVirtualJoystick ?? (KO.addVirtualJoystick = (0, FO.k)("FreeCameraInputsManager", "addVirtualJoystick")), (cO = fO.prototype).addGamepad ?? (cO.addGamepad = (0, FO.k)("FreeCameraInputsManager", "addGamepad"));
+    var GO = EO(42122),
+      ZO = EO(42246);
+    let vO = (() => {
+        var OO;
+        let yO, EO, dO, BO, QO = nO.e,
+          hO = [],
+          VO = [],
+          tO = [],
+          gO = [],
+          wO = [],
+          bO = [],
+          DO = [],
+          UO = [];
+        return OO = class extends QO {
           get angularSensibility() {
-            const YY = this.inputs.attached.mouse;
-            return YY ? YY.angularSensibility : 0
+            const OO = this.inputs.attached.mouse;
+            return OO ? OO.angularSensibility : 0
           }
-          set angularSensibility(YY) {
-            const QY = this.inputs.attached.mouse;
-            QY && (QY.angularSensibility = YY)
+          set angularSensibility(OO) {
+            const yO = this.inputs.attached.mouse;
+            yO && (yO.angularSensibility = OO)
           }
           get keysUp() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysUp : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysUp : []
           }
-          set keysUp(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysUp = YY)
+          set keysUp(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysUp = OO)
           }
           get keysUpward() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysUpward : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysUpward : []
           }
-          set keysUpward(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysUpward = YY)
+          set keysUpward(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysUpward = OO)
           }
           get keysDown() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysDown : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysDown : []
           }
-          set keysDown(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysDown = YY)
+          set keysDown(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysDown = OO)
           }
           get keysDownward() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysDownward : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysDownward : []
           }
-          set keysDownward(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysDownward = YY)
+          set keysDownward(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysDownward = OO)
           }
           get keysLeft() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysLeft : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysLeft : []
           }
-          set keysLeft(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysLeft = YY)
+          set keysLeft(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysLeft = OO)
           }
           get keysRight() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysRight : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysRight : []
           }
-          set keysRight(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysRight = YY)
+          set keysRight(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysRight = OO)
           }
           get keysRotateLeft() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysRotateLeft : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysRotateLeft : []
           }
-          set keysRotateLeft(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysRotateLeft = YY)
+          set keysRotateLeft(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysRotateLeft = OO)
           }
           get keysRotateRight() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysRotateRight : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysRotateRight : []
           }
-          set keysRotateRight(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysRotateRight = YY)
+          set keysRotateRight(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysRotateRight = OO)
           }
           get keysRotateUp() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysRotateUp : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysRotateUp : []
           }
-          set keysRotateUp(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysRotateUp = YY)
+          set keysRotateUp(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysRotateUp = OO)
           }
           get keysRotateDown() {
-            const YY = this.inputs.attached.keyboard;
-            return YY ? YY.keysRotateDown : []
+            const OO = this.inputs.attached.keyboard;
+            return OO ? OO.keysRotateDown : []
           }
-          set keysRotateDown(YY) {
-            const QY = this.inputs.attached.keyboard;
-            QY && (QY.keysRotateDown = YY)
+          set keysRotateDown(OO) {
+            const yO = this.inputs.attached.keyboard;
+            yO && (yO.keysRotateDown = OO)
           }
-          constructor(YY, QY, bY) {
-            var HY;
-            super(YY, QY, bY, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), HY = this, this.ellipsoid = (0, lY.l)(this, ZY, new vY.l(.5, 1, .5)), this.ellipsoidOffset = ((0, lY.l)(this, fY), (0, lY.l)(this, CY, new vY.l(0, 0, 0))), this.checkCollisions = ((0, lY.l)(this, oY), (0, lY.l)(this, FY, !1)), this.applyGravity = ((0, lY.l)(this, xY), (0, lY.l)(this, KY, !1)), this.inputs = (0, lY.l)(this, eY), this._needMoveForGravity = !1, this._oldPosition = vY.l.Zero(), this._diffPosition = vY.l.Zero(), this._newPosition = vY.l.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(YY, QY) {
-              let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              HY._newPosition.K3(QY), HY._newPosition.subtractToRef(HY._oldPosition, HY._diffPosition), HY._diffPosition.length() > PY.e.CollisionsEpsilon && (HY.position.addToRef(HY._diffPosition, HY._deferredPositionUpdate), HY._deferOnly ? HY._deferredUpdated = !0 : HY.position.K3(HY._deferredPositionUpdate), HY.Vo && bY && HY.Vo(bY))
-            }, this.inputs = new mY(this), this.inputs.addKeyboard().addMouse()
+          constructor(OO, yO, EO) {
+            var LO;
+            super(OO, yO, EO, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), LO = this, this.ellipsoid = (0, kO.p)(this, hO, new zO.p(.5, 1, .5)), this.ellipsoidOffset = ((0, kO.p)(this, VO), (0, kO.p)(this, tO, new zO.p(0, 0, 0))), this.checkCollisions = ((0, kO.p)(this, gO), (0, kO.p)(this, wO, !1)), this.applyGravity = ((0, kO.p)(this, bO), (0, kO.p)(this, DO, !1)), this.inputs = (0, kO.p)(this, UO), this._needMoveForGravity = !1, this._oldPosition = zO.p.Zero(), this._diffPosition = zO.p.Zero(), this._newPosition = zO.p.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(OO, yO) {
+              let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              LO._newPosition.bS(yO), LO._newPosition.subtractToRef(LO._oldPosition, LO._diffPosition), LO._diffPosition.length() > GO.e.CollisionsEpsilon && (LO.position.addToRef(LO._diffPosition, LO._deferredPositionUpdate), LO._deferOnly ? LO._deferredUpdated = !0 : LO.position.bS(LO._deferredPositionUpdate), LO.Rg && EO && LO.Rg(EO))
+            }, this.inputs = new fO(this), this.inputs.addKeyboard().addMouse()
           }
-          attachControl(YY, QY) {
-            QY = yY.f.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(QY)
+          attachControl(OO, yO) {
+            yO = HO.i.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(yO)
           }
           detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new vY.l(0, 0, 0), this.cameraRotation = new vY.i(0, 0)
+            this.inputs.detachElement(), this.cameraDirection = new zO.p(0, 0, 0), this.cameraRotation = new zO.o(0, 0)
           }
           get collisionMask() {
             return this._collisionMask
           }
-          set collisionMask(YY) {
-            this._collisionMask = isNaN(YY) ? -1 : YY
+          set collisionMask(OO) {
+            this._collisionMask = isNaN(OO) ? -1 : OO
           }
-          _collideWithWorld(YY) {
-            let QY;
-            QY = this.parent ? vY.l.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, QY.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const bY = this.F_().collisionCoordinator;
-            this._collider || (this._collider = bY.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let lY = YY;
-            this.applyGravity && (lY = YY.add(this.F_().gravity)), bY.getNewPosition(this._oldPosition, lY, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+          _collideWithWorld(OO) {
+            let yO;
+            yO = this.parent ? zO.p.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, yO.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
+            const EO = this.p_().collisionCoordinator;
+            this._collider || (this._collider = EO.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
+            let kO = OO;
+            this.applyGravity && (kO = OO.add(this.p_().gravity)), EO.getNewPosition(this._oldPosition, kO, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
           }
           _checkInputs() {
-            this._localDirection || (this._localDirection = vY.l.Zero(), this._transformedDirection = vY.l.Zero()), this.inputs.checkInputs(), super._checkInputs()
+            this._localDirection || (this._localDirection = zO.p.Zero(), this._transformedDirection = zO.p.Zero()), this.inputs.checkInputs(), super._checkInputs()
           }
-          set needMoveForGravity(YY) {
-            this._needMoveForGravity = YY
+          set needMoveForGravity(OO) {
+            this._needMoveForGravity = OO
           }
           get needMoveForGravity() {
             return this._needMoveForGravity
@@ -959,7 +959,7 @@ export const modules = {
             return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
           }
           _updatePosition() {
-            this.checkCollisions && this.F_().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
+            this.checkCollisions && this.p_().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -968,96 +968,96 @@ export const modules = {
             return "FreeCamera"
           }
         }, (() => {
-          const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(pY[Symbol.metadata] ?? null) : void 0;
-          QY = [(0, HY.C)()], bY = [(0, HY.C)()], BY = [(0, HY.F)()], VY = [(0, HY.F)()], (0, lY.k)(null, null, QY, {
+          const zO = "function" === typeof Symbol && Symbol.metadata ? Object.create(QO[Symbol.metadata] ?? null) : void 0;
+          yO = [(0, LO.N)()], EO = [(0, LO.N)()], dO = [(0, LO.O)()], BO = [(0, LO.O)()], (0, kO.l)(null, null, yO, {
             kind: "field",
             name: "ellipsoid",
             static: !1,
             private: !1,
             access: {
-              has: YY => "ellipsoid" in YY,
-              get: YY => YY.ellipsoid,
-              set: (YY, QY) => {
-                YY.ellipsoid = QY
+              has: OO => "ellipsoid" in OO,
+              get: OO => OO.ellipsoid,
+              set: (OO, yO) => {
+                OO.ellipsoid = yO
               }
             },
-            metadata: vY
-          }, ZY, fY), (0, lY.k)(null, null, bY, {
+            metadata: zO
+          }, hO, VO), (0, kO.l)(null, null, EO, {
             kind: "field",
             name: "ellipsoidOffset",
             static: !1,
             private: !1,
             access: {
-              has: YY => "ellipsoidOffset" in YY,
-              get: YY => YY.ellipsoidOffset,
-              set: (YY, QY) => {
-                YY.ellipsoidOffset = QY
+              has: OO => "ellipsoidOffset" in OO,
+              get: OO => OO.ellipsoidOffset,
+              set: (OO, yO) => {
+                OO.ellipsoidOffset = yO
               }
             },
-            metadata: vY
-          }, CY, oY), (0, lY.k)(null, null, BY, {
+            metadata: zO
+          }, tO, gO), (0, kO.l)(null, null, dO, {
             kind: "field",
             name: "checkCollisions",
             static: !1,
             private: !1,
             access: {
-              has: YY => "checkCollisions" in YY,
-              get: YY => YY.checkCollisions,
-              set: (YY, QY) => {
-                YY.checkCollisions = QY
+              has: OO => "checkCollisions" in OO,
+              get: OO => OO.checkCollisions,
+              set: (OO, yO) => {
+                OO.checkCollisions = yO
               }
             },
-            metadata: vY
-          }, FY, xY), (0, lY.k)(null, null, VY, {
+            metadata: zO
+          }, wO, bO), (0, kO.l)(null, null, BO, {
             kind: "field",
             name: "applyGravity",
             static: !1,
             private: !1,
             access: {
-              has: YY => "applyGravity" in YY,
-              get: YY => YY.applyGravity,
-              set: (YY, QY) => {
-                YY.applyGravity = QY
+              has: OO => "applyGravity" in OO,
+              get: OO => OO.applyGravity,
+              set: (OO, yO) => {
+                OO.applyGravity = yO
               }
             },
-            metadata: vY
-          }, KY, eY), vY && Object.defineProperty(YY, Symbol.metadata, {
+            metadata: zO
+          }, DO, UO), zO && Object.defineProperty(OO, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: vY
+            value: zO
           })
-        })(), YY
+        })(), OO
       })(),
-      cY = !1;
-    cY || (cY = !0, (0, rY.h)("BABYLON.FreeCamera", jY))
+      JO = !1;
+    JO || (JO = !0, (0, ZO.d)("BABYLON.FreeCamera", vO))
   },
-  43045: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => AY,
-      i: () => PY
+  42696: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => cO,
+      d: () => GO
     });
-    var lY = bY(42659),
-      HY = bY(42751),
-      vY = bY(43003),
-      qY = bY(43050),
-      BY = bY(42907),
-      VY = bY(42642),
-      yY = bY(42699),
-      pY = bY(42582),
-      ZY = bY(42963),
-      fY = bY(42961),
-      CY = bY(42952),
-      oY = bY(42948),
-      FY = bY(42973);
-    const xY = {
+    var kO = EO(42297),
+      LO = EO(42406),
+      zO = EO(42660),
+      nO = EO(42699),
+      dO = EO(42549),
+      BO = EO(42284),
+      HO = EO(42353),
+      QO = EO(42213),
+      hO = EO(42623),
+      VO = EO(42615),
+      tO = EO(42601),
+      gO = EO(42592),
+      wO = EO(42633);
+    const bO = {
       effect: null,
       subMesh: null
     };
-    class KY extends fY.b {
-      constructor(YY, QY, bY) {
-        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(YY, QY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new pY.d, this._cachedWorldViewProjectionMatrix = new pY.d, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = bY, this._options = {
+    class DO extends VO.c {
+      constructor(OO, yO, EO) {
+        let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(OO, yO, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new QO.d, this._cachedWorldViewProjectionMatrix = new QO.d, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = EO, this._options = {
           needAlphaBlending: !1,
           needAlphaTesting: !1,
           attributes: ["position", "normal", "uv"],
@@ -1069,14 +1069,14 @@ export const modules = {
           storageBuffers: [],
           defines: [],
           useClipPlane: !1,
-          ...lY
+          ...kO
         }
       }
       get shaderPath() {
         return this._shaderPath
       }
-      set shaderPath(YY) {
-        this._shaderPath = YY
+      set shaderPath(OO) {
+        this._shaderPath = OO
       }
       get options() {
         return this._options
@@ -1093,414 +1093,414 @@ export const modules = {
       needAlphaTesting() {
         return this._options.needAlphaTesting
       }
-      _checkUniform(YY) {
-        -1 === this._options.uniforms.indexOf(YY) && this._options.uniforms.push(YY)
+      _checkUniform(OO) {
+        -1 === this._options.uniforms.indexOf(OO) && this._options.uniforms.push(OO)
       }
-      setTexture(YY, QY) {
-        return -1 === this._options.samplers.indexOf(YY) && this._options.samplers.push(YY), this._textures[YY] = QY, this
+      setTexture(OO, yO) {
+        return -1 === this._options.samplers.indexOf(OO) && this._options.samplers.push(OO), this._textures[OO] = yO, this
       }
-      setInternalTexture(YY, QY) {
-        return -1 === this._options.samplers.indexOf(YY) && this._options.samplers.push(YY), this._internalTextures[YY] = QY, this
+      setInternalTexture(OO, yO) {
+        return -1 === this._options.samplers.indexOf(OO) && this._options.samplers.push(OO), this._internalTextures[OO] = yO, this
       }
-      removeTexture(YY) {
-        delete this._textures[YY]
+      removeTexture(OO) {
+        delete this._textures[OO]
       }
-      setTextureArray(YY, QY) {
-        return -1 === this._options.samplers.indexOf(YY) && this._options.samplers.push(YY), this._checkUniform(YY), this._textureArrays[YY] = QY, this
+      setTextureArray(OO, yO) {
+        return -1 === this._options.samplers.indexOf(OO) && this._options.samplers.push(OO), this._checkUniform(OO), this._textureArrays[OO] = yO, this
       }
-      setExternalTexture(YY, QY) {
-        return -1 === this._options.externalTextures.indexOf(YY) && this._options.externalTextures.push(YY), this._externalTextures[YY] = QY, this
+      setExternalTexture(OO, yO) {
+        return -1 === this._options.externalTextures.indexOf(OO) && this._options.externalTextures.push(OO), this._externalTextures[OO] = yO, this
       }
-      setFloat(YY, QY) {
-        return this._checkUniform(YY), this._floats[YY] = QY, this
+      setFloat(OO, yO) {
+        return this._checkUniform(OO), this._floats[OO] = yO, this
       }
-      setInt(YY, QY) {
-        return this._checkUniform(YY), this._ints[YY] = QY, this
+      setInt(OO, yO) {
+        return this._checkUniform(OO), this._ints[OO] = yO, this
       }
-      setUInt(YY, QY) {
-        return this._checkUniform(YY), this._uints[YY] = QY, this
+      setUInt(OO, yO) {
+        return this._checkUniform(OO), this._uints[OO] = yO, this
       }
-      setFloats(YY, QY) {
-        return this._checkUniform(YY), this._floatsArrays[YY] = QY, this
+      setFloats(OO, yO) {
+        return this._checkUniform(OO), this._floatsArrays[OO] = yO, this
       }
-      setColor3(YY, QY) {
-        return this._checkUniform(YY), this._colors3[YY] = QY, this
+      setColor3(OO, yO) {
+        return this._checkUniform(OO), this._colors3[OO] = yO, this
       }
-      setColor3Array(YY, QY) {
-        return this._checkUniform(YY), this._colors3Arrays[YY] = QY.reduce(((YY, QY) => (YY.push(QY.r, QY.g, QY.b), YY)), []), this
+      setColor3Array(OO, yO) {
+        return this._checkUniform(OO), this._colors3Arrays[OO] = yO.reduce(((OO, yO) => (OO.push(yO.r, yO.g, yO.b), OO)), []), this
       }
-      setColor4(YY, QY) {
-        return this._checkUniform(YY), this._colors4[YY] = QY, this
+      setColor4(OO, yO) {
+        return this._checkUniform(OO), this._colors4[OO] = yO, this
       }
-      setColor4Array(YY, QY) {
-        return this._checkUniform(YY), this._colors4Arrays[YY] = QY.reduce(((YY, QY) => (YY.push(QY.r, QY.g, QY.b, QY.a), YY)), []), this
+      setColor4Array(OO, yO) {
+        return this._checkUniform(OO), this._colors4Arrays[OO] = yO.reduce(((OO, yO) => (OO.push(yO.r, yO.g, yO.b, yO.a), OO)), []), this
       }
-      setVector2(YY, QY) {
-        return this._checkUniform(YY), this._vectors2[YY] = QY, this
+      setVector2(OO, yO) {
+        return this._checkUniform(OO), this._vectors2[OO] = yO, this
       }
-      setVector3(YY, QY) {
-        return this._checkUniform(YY), this._vectors3[YY] = QY, this
+      setVector3(OO, yO) {
+        return this._checkUniform(OO), this._vectors3[OO] = yO, this
       }
-      setVector4(YY, QY) {
-        return this._checkUniform(YY), this._vectors4[YY] = QY, this
+      setVector4(OO, yO) {
+        return this._checkUniform(OO), this._vectors4[OO] = yO, this
       }
-      setQuaternion(YY, QY) {
-        return this._checkUniform(YY), this._quaternions[YY] = QY, this
+      setQuaternion(OO, yO) {
+        return this._checkUniform(OO), this._quaternions[OO] = yO, this
       }
-      setQuaternionArray(YY, QY) {
-        return this._checkUniform(YY), this._quaternionsArrays[YY] = QY.reduce(((YY, QY) => (QY.toArray(YY, YY.length), YY)), []), this
+      setQuaternionArray(OO, yO) {
+        return this._checkUniform(OO), this._quaternionsArrays[OO] = yO.reduce(((OO, yO) => (yO.toArray(OO, OO.length), OO)), []), this
       }
-      setMatrix(YY, QY) {
-        return this._checkUniform(YY), this._matrices[YY] = QY, this
+      setMatrix(OO, yO) {
+        return this._checkUniform(OO), this._matrices[OO] = yO, this
       }
-      setMatrices(YY, QY) {
-        this._checkUniform(YY);
-        const bY = new Float32Array(16 * QY.length);
-        for (let lY = 0; lY < QY.length; lY++) {
-          QY[lY].copyToArray(bY, 16 * lY)
+      setMatrices(OO, yO) {
+        this._checkUniform(OO);
+        const EO = new Float32Array(16 * yO.length);
+        for (let kO = 0; kO < yO.length; kO++) {
+          yO[kO].copyToArray(EO, 16 * kO)
         }
-        return this._matrixArrays[YY] = bY, this
+        return this._matrixArrays[OO] = EO, this
       }
-      setMatrix3x3(YY, QY) {
-        return this._checkUniform(YY), this._matrices3x3[YY] = QY, this
+      setMatrix3x3(OO, yO) {
+        return this._checkUniform(OO), this._matrices3x3[OO] = yO, this
       }
-      setMatrix2x2(YY, QY) {
-        return this._checkUniform(YY), this._matrices2x2[YY] = QY, this
+      setMatrix2x2(OO, yO) {
+        return this._checkUniform(OO), this._matrices2x2[OO] = yO, this
       }
-      setArray2(YY, QY) {
-        return this._checkUniform(YY), this._vectors2Arrays[YY] = QY, this
+      setArray2(OO, yO) {
+        return this._checkUniform(OO), this._vectors2Arrays[OO] = yO, this
       }
-      setArray3(YY, QY) {
-        return this._checkUniform(YY), this._vectors3Arrays[YY] = QY, this
+      setArray3(OO, yO) {
+        return this._checkUniform(OO), this._vectors3Arrays[OO] = yO, this
       }
-      setArray4(YY, QY) {
-        return this._checkUniform(YY), this._vectors4Arrays[YY] = QY, this
+      setArray4(OO, yO) {
+        return this._checkUniform(OO), this._vectors4Arrays[OO] = yO, this
       }
-      setUniformBuffer(YY, QY) {
-        return -1 === this._options.uniformBuffers.indexOf(YY) && this._options.uniformBuffers.push(YY), this._uniformBuffers[YY] = QY, this
+      setUniformBuffer(OO, yO) {
+        return -1 === this._options.uniformBuffers.indexOf(OO) && this._options.uniformBuffers.push(OO), this._uniformBuffers[OO] = yO, this
       }
-      setTextureSampler(YY, QY) {
-        return -1 === this._options.samplerObjects.indexOf(YY) && this._options.samplerObjects.push(YY), this._textureSamplers[YY] = QY, this
+      setTextureSampler(OO, yO) {
+        return -1 === this._options.samplerObjects.indexOf(OO) && this._options.samplerObjects.push(OO), this._textureSamplers[OO] = yO, this
       }
-      setStorageBuffer(YY, QY) {
-        return -1 === this._options.storageBuffers.indexOf(YY) && this._options.storageBuffers.push(YY), this._storageBuffers[YY] = QY, this
+      setStorageBuffer(OO, yO) {
+        return -1 === this._options.storageBuffers.indexOf(OO) && this._options.storageBuffers.push(OO), this._storageBuffers[OO] = yO, this
       }
-      setDefine(YY, QY) {
-        const bY = YY.trimEnd() + " ",
-          lY = this.options.defines.findIndex((QY => QY === YY || QY.startsWith(bY)));
-        return lY >= 0 && this.options.defines.splice(lY, 1), ("boolean" !== typeof QY || QY) && this.options.defines.push(bY + QY), this
+      setDefine(OO, yO) {
+        const EO = OO.trimEnd() + " ",
+          kO = this.options.defines.findIndex((yO => yO === OO || yO.startsWith(EO)));
+        return kO >= 0 && this.options.defines.splice(kO, 1), ("boolean" !== typeof yO || yO) && this.options.defines.push(EO + yO), this
       }
-      isReadyForSubMesh(YY, QY, bY) {
-        return this.isReady(YY, bY, QY)
+      isReadyForSubMesh(OO, yO, EO) {
+        return this.isReady(OO, EO, yO)
       }
-      isReady(YY, QY, bY) {
-        const lY = bY && this._storeEffectOnSubMeshes;
+      isReady(OO, yO, EO) {
+        const kO = EO && this._storeEffectOnSubMeshes;
         if (this.isFrozen) {
-          const YY = lY ? bY._drawWrapper : this._drawWrapper;
-          if (YY.effect && YY._wasPreviouslyReady && YY._wasPreviouslyUsingInstances === QY) return !0
+          const OO = kO ? EO._drawWrapper : this._drawWrapper;
+          if (OO.effect && OO._wasPreviouslyReady && OO._wasPreviouslyUsingInstances === yO) return !0
         }
-        const vY = this.F_(),
-          qY = vY.GK(),
-          BY = [],
-          VY = [];
-        let pY = null,
-          fY = this._shaderPath,
-          KY = this._options.uniforms,
-          eY = this._options.uniformBuffers,
-          DY = this._options.samplers;
-        qY.getCaps().multiview && vY.activeCamera && vY.activeCamera.outputRenderTarget && vY.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, BY.push("#define MULTIVIEW"), -1 !== KY.indexOf("viewProjection") && -1 === KY.indexOf("viewProjectionR") && KY.push("viewProjectionR"));
-        for (let HY = 0; HY < this._options.defines.length; HY++) {
-          const YY = 0 === this._options.defines[HY].indexOf("#define") ? this._options.defines[HY] : `#define ${this._options.defines[HY]}`;
-          BY.push(YY)
+        const zO = this.p_(),
+          nO = zO.IU(),
+          dO = [],
+          BO = [];
+        let QO = null,
+          VO = this._shaderPath,
+          DO = this._options.uniforms,
+          UO = this._options.uniformBuffers,
+          RO = this._options.samplers;
+        nO.getCaps().multiview && zO.activeCamera && zO.activeCamera.outputRenderTarget && zO.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, dO.push("#define MULTIVIEW"), -1 !== DO.indexOf("viewProjection") && -1 === DO.indexOf("viewProjectionR") && DO.push("viewProjectionR"));
+        for (let LO = 0; LO < this._options.defines.length; LO++) {
+          const OO = 0 === this._options.defines[LO].indexOf("#define") ? this._options.defines[LO] : `#define ${this._options.defines[LO]}`;
+          dO.push(OO)
         }
-        for (let HY = 0; HY < this._options.attributes.length; HY++) VY.push(this._options.attributes[HY]);
-        if (YY && YY.isVerticesDataPresent(HY.l.ColorKind) && (-1 === VY.indexOf(HY.l.ColorKind) && VY.push(HY.l.ColorKind), BY.push("#define VERTEXCOLOR")), QY && (BY.push("#define INSTANCES"), (0, oY.pb)(VY, this._materialHelperNeedsPreviousMatrices), YY?.hasThinInstances && (BY.push("#define THIN_INSTANCES"), YY && YY.isVerticesDataPresent(HY.l.ColorInstanceKind) && (VY.push(HY.l.ColorInstanceKind), BY.push("#define INSTANCESCOLOR")))), YY && YY.useBones && YY.computeBonesUsingShaders && YY.skeleton) {
-          VY.push(HY.l.MatricesIndicesKind), VY.push(HY.l.MatricesWeightsKind), YY.numBoneInfluencers > 4 && (VY.push(HY.l.MatricesIndicesExtraKind), VY.push(HY.l.MatricesWeightsExtraKind));
-          const QY = YY.skeleton;
-          BY.push("#define NUM_BONE_INFLUENCERS " + YY.numBoneInfluencers), pY = new ZY.e, pY.addCPUSkinningFallback(0, YY), QY.isUsingTextureForMatrices ? (BY.push("#define BONETEXTURE"), -1 === KY.indexOf("boneTextureInfo") && KY.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (BY.push("#define BonesPerMesh " + (QY.bones.length + 1)), -1 === KY.indexOf("mBones") && KY.push("mBones"))
-        } else BY.push("#define NUM_BONE_INFLUENCERS 0");
-        let GY = 0;
-        const AY = YY ? YY.morphTargetManager : null;
-        if (AY) {
-          const QY = -1 !== BY.indexOf("#define UV1"),
-            bY = -1 !== BY.indexOf("#define UV2"),
-            lY = -1 !== BY.indexOf("#define TANGENT"),
-            HY = -1 !== BY.indexOf("#define NORMAL"),
-            vY = -1 !== BY.indexOf("#define VERTEXCOLOR");
-          GY = (0, oY.N)(AY, BY, VY, YY, !0, HY, lY, QY, bY, vY), AY.isUsingTextureForTargets && (-1 === KY.indexOf("morphTargetTextureIndices") && KY.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), GY > 0 && (KY = KY.slice(), KY.push("morphTargetInfluences"), KY.push("morphTargetCount"), KY.push("morphTargetTextureInfo"), KY.push("morphTargetTextureIndices"))
-        } else BY.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (YY) {
-          const bY = YY.bakedVertexAnimationManager;
-          bY && bY.isEnabled && (BY.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === KY.indexOf("bakedVertexAnimationSettings") && KY.push("bakedVertexAnimationSettings"), -1 === KY.indexOf("bakedVertexAnimationTextureSizeInverted") && KY.push("bakedVertexAnimationTextureSizeInverted"), -1 === KY.indexOf("bakedVertexAnimationTime") && KY.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), QY && VY.push("bakedVertexAnimationSettingsInstanced"))
+        for (let LO = 0; LO < this._options.attributes.length; LO++) BO.push(this._options.attributes[LO]);
+        if (OO && OO.isVerticesDataPresent(LO.h.ColorKind) && (-1 === BO.indexOf(LO.h.ColorKind) && BO.push(LO.h.ColorKind), dO.push("#define VERTEXCOLOR")), yO && (dO.push("#define INSTANCES"), (0, gO.rb)(BO, this._materialHelperNeedsPreviousMatrices), OO?.hasThinInstances && (dO.push("#define THIN_INSTANCES"), OO && OO.isVerticesDataPresent(LO.h.ColorInstanceKind) && (BO.push(LO.h.ColorInstanceKind), dO.push("#define INSTANCESCOLOR")))), OO && OO.useBones && OO.computeBonesUsingShaders && OO.skeleton) {
+          BO.push(LO.h.MatricesIndicesKind), BO.push(LO.h.MatricesWeightsKind), OO.numBoneInfluencers > 4 && (BO.push(LO.h.MatricesIndicesExtraKind), BO.push(LO.h.MatricesWeightsExtraKind));
+          const yO = OO.skeleton;
+          dO.push("#define NUM_BONE_INFLUENCERS " + OO.numBoneInfluencers), QO = new hO.e, QO.addCPUSkinningFallback(0, OO), yO.isUsingTextureForMatrices ? (dO.push("#define BONETEXTURE"), -1 === DO.indexOf("boneTextureInfo") && DO.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (dO.push("#define BonesPerMesh " + (yO.bones.length + 1)), -1 === DO.indexOf("mBones") && DO.push("mBones"))
+        } else dO.push("#define NUM_BONE_INFLUENCERS 0");
+        let KO = 0;
+        const cO = OO ? OO.morphTargetManager : null;
+        if (cO) {
+          const yO = -1 !== dO.indexOf("#define UV1"),
+            EO = -1 !== dO.indexOf("#define UV2"),
+            kO = -1 !== dO.indexOf("#define TANGENT"),
+            LO = -1 !== dO.indexOf("#define NORMAL"),
+            zO = -1 !== dO.indexOf("#define VERTEXCOLOR");
+          KO = (0, gO.P)(cO, dO, BO, OO, !0, LO, kO, yO, EO, zO), cO.isUsingTextureForTargets && (-1 === DO.indexOf("morphTargetTextureIndices") && DO.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), KO > 0 && (DO = DO.slice(), DO.push("morphTargetInfluences"), DO.push("morphTargetCount"), DO.push("morphTargetTextureInfo"), DO.push("morphTargetTextureIndices"))
+        } else dO.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (OO) {
+          const EO = OO.bakedVertexAnimationManager;
+          EO && EO.isEnabled && (dO.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === DO.indexOf("bakedVertexAnimationSettings") && DO.push("bakedVertexAnimationSettings"), -1 === DO.indexOf("bakedVertexAnimationTextureSizeInverted") && DO.push("bakedVertexAnimationTextureSizeInverted"), -1 === DO.indexOf("bakedVertexAnimationTime") && DO.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), yO && BO.push("bakedVertexAnimationSettingsInstanced"))
         }
-        for (const HY in this._textures)
-          if (!this._textures[HY].isReady()) return !1;
-        for (const HY in this._internalTextures)
-          if (!this._internalTextures[HY].isReady) return !1;
-        YY && this.needAlphaTestingForMesh(YY) && BY.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, CY.e)(KY), (0, CY.j)(this, vY, BY)), vY.fogEnabled && YY?.applyFog && vY.fogMode !== yY.i.FOGMODE_NONE && (BY.push("#define FOG"), -1 === KY.indexOf("view") && KY.push("view"), -1 === KY.indexOf("vFogInfos") && KY.push("vFogInfos"), -1 === KY.indexOf("vFogColor") && KY.push("vFogColor")), this._useLogarithmicDepth && (BY.push("#define LOGARITHMICDEPTH"), -1 === KY.indexOf("logarithmicDepthConstant") && KY.push("logarithmicDepthConstant"));
-        const LY = bY ? bY.getRenderingMesh() : YY;
-        if (LY && this.useVertexPulling) {
-          const YY = LY.geometry;
-          YY && (this._vertexPullingMetadata = (0, FY.e)(YY), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((YY, QY) => {
-            KY.push(`vp_${QY}_info`)
-          }))), BY.push("#define USE_VERTEX_PULLING");
-          const QY = LY.geometry?.getIndexBuffer();
-          QY && !LY.isUnIndexed && (BY.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), QY.is32Bits && BY.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        for (const LO in this._textures)
+          if (!this._textures[LO].isReady()) return !1;
+        for (const LO in this._internalTextures)
+          if (!this._internalTextures[LO].isReady) return !1;
+        OO && this.needAlphaTestingForMesh(OO) && dO.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, tO.d)(DO), (0, tO.n)(this, zO, dO)), zO.fogEnabled && OO?.applyFog && zO.fogMode !== HO.h.FOGMODE_NONE && (dO.push("#define FOG"), -1 === DO.indexOf("view") && DO.push("view"), -1 === DO.indexOf("vFogInfos") && DO.push("vFogInfos"), -1 === DO.indexOf("vFogColor") && DO.push("vFogColor")), this._useLogarithmicDepth && (dO.push("#define LOGARITHMICDEPTH"), -1 === DO.indexOf("logarithmicDepthConstant") && DO.push("logarithmicDepthConstant"));
+        const FO = EO ? EO.getRenderingMesh() : OO;
+        if (FO && this.useVertexPulling) {
+          const OO = FO.geometry;
+          OO && (this._vertexPullingMetadata = (0, wO.g)(OO), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((OO, yO) => {
+            DO.push(`vp_${yO}_info`)
+          }))), dO.push("#define USE_VERTEX_PULLING");
+          const yO = FO.geometry?.getIndexBuffer();
+          yO && !FO.isUnIndexed && (dO.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), yO.is32Bits && dO.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
         }
-        this.customShaderNameResolve && (KY = KY.slice(), eY = eY.slice(), DY = DY.slice(), fY = this.customShaderNameResolve(this.name, KY, eY, DY, BY, VY));
-        const mY = lY ? bY._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          PY = mY?.effect ?? null,
-          rY = mY?.defines ?? null,
-          jY = BY.join("\n");
-        let cY = PY;
-        return rY !== jY && (cY = qY.createEffect(fY, {
-          attributes: VY,
-          uniformsNames: KY,
-          uniformBuffersNames: eY,
-          samplers: DY,
-          defines: jY,
-          fallbacks: pY,
+        this.customShaderNameResolve && (DO = DO.slice(), UO = UO.slice(), RO = RO.slice(), VO = this.customShaderNameResolve(this.name, DO, UO, RO, dO, BO));
+        const fO = kO ? EO._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          GO = fO?.effect ?? null,
+          ZO = fO?.defines ?? null,
+          vO = dO.join("\n");
+        let JO = GO;
+        return ZO !== vO && (JO = nO.createEffect(VO, {
+          attributes: BO,
+          uniformsNames: DO,
+          uniformBuffersNames: UO,
+          samplers: RO,
+          defines: vO,
+          fallbacks: QO,
           onCompiled: this.onCompiled,
           onError: this.onError,
           indexParameters: {
-            maxSimultaneousMorphTargets: GY
+            maxSimultaneousMorphTargets: KO
           },
           shaderLanguage: this._options.shaderLanguage,
           extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, qY), lY ? bY.setEffect(cY, jY, this._materialContext) : mY && mY.setEffect(cY, jY), this._onEffectCreatedObservable && (xY.effect = cY, xY.subMesh = bY ?? YY?.Gw[0] ?? null, this._onEffectCreatedObservable.notifyObservers(xY))), mY._wasPreviouslyUsingInstances = !!QY, !!cY?.isReady() && (PY !== cY && vY.resetCachedMaterial(), mY._wasPreviouslyReady = !0, !0)
+        }, nO), kO ? EO.setEffect(JO, vO, this._materialContext) : fO && fO.setEffect(JO, vO), this._onEffectCreatedObservable && (bO.effect = JO, bO.subMesh = EO ?? OO?.xG[0] ?? null, this._onEffectCreatedObservable.notifyObservers(bO))), fO._wasPreviouslyUsingInstances = !!yO, !!JO?.isReady() && (GO !== JO && zO.resetCachedMaterial(), fO._wasPreviouslyReady = !0, !0)
       }
-      bindOnlyWorldMatrix(YY, QY) {
-        const bY = QY ?? this.getEffect();
-        if (!bY) return;
-        const lY = this._options.uniforms; - 1 !== lY.indexOf("world") && bY.setMatrix("world", YY);
-        const HY = this.F_(); - 1 !== lY.indexOf("worldView") && (YY.multiplyToRef(HY.getViewMatrix(), this._cachedWorldViewMatrix), bY.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== lY.indexOf("worldViewProjection") && (YY.multiplyToRef(HY.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), bY.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== lY.indexOf("view") && bY.setMatrix("view", HY.getViewMatrix())
+      bindOnlyWorldMatrix(OO, yO) {
+        const EO = yO ?? this.getEffect();
+        if (!EO) return;
+        const kO = this._options.uniforms; - 1 !== kO.indexOf("world") && EO.setMatrix("world", OO);
+        const LO = this.p_(); - 1 !== kO.indexOf("worldView") && (OO.multiplyToRef(LO.getViewMatrix(), this._cachedWorldViewMatrix), EO.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== kO.indexOf("worldViewProjection") && (OO.multiplyToRef(LO.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), EO.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== kO.indexOf("view") && EO.setMatrix("view", LO.getViewMatrix())
       }
-      bindForSubMesh(YY, QY, bY) {
-        this.bind(YY, QY, bY._drawWrapperOverride?.effect, bY)
+      bindForSubMesh(OO, yO, EO) {
+        this.bind(OO, yO, EO._drawWrapperOverride?.effect, EO)
       }
-      bind(YY, QY, bY, lY) {
-        const HY = lY && this._storeEffectOnSubMeshes,
-          vY = bY ?? (HY ? lY.effect : this.getEffect());
-        if (!vY) return;
-        const qY = this.F_();
-        this._activeEffect = vY, this.bindOnlyWorldMatrix(YY, bY);
-        const BY = this._options.uniformBuffers;
-        let VY = !1;
-        if (vY && BY && BY.length > 0 && qY.GK().supportsUniformBuffers)
-          for (let pY = 0; pY < BY.length; ++pY) {
-            switch (BY[pY]) {
+      bind(OO, yO, EO, kO) {
+        const LO = kO && this._storeEffectOnSubMeshes,
+          zO = EO ?? (LO ? kO.effect : this.getEffect());
+        if (!zO) return;
+        const nO = this.p_();
+        this._activeEffect = zO, this.bindOnlyWorldMatrix(OO, EO);
+        const dO = this._options.uniformBuffers;
+        let BO = !1;
+        if (zO && dO && dO.length > 0 && nO.IU().supportsUniformBuffers)
+          for (let QO = 0; QO < dO.length; ++QO) {
+            switch (dO[QO]) {
               case "Mesh":
-                QY && (QY.getMeshUniformBuffer().bindToEffect(vY, "Mesh"), QY.transferToEffect(YY));
+                yO && (yO.getMeshUniformBuffer().bindToEffect(zO, "Mesh"), yO.transferToEffect(OO));
                 break;
               case "Scene":
-                (0, oY.x)(vY, qY.getSceneUniformBuffer()), qY.finalizeSceneUbo(), VY = !0
+                (0, gO.u)(zO, nO.getSceneUniformBuffer()), nO.finalizeSceneUbo(), BO = !0
             }
           }
-        const yY = QY && HY ? this._mustRebind(qY, vY, lY, QY.visibility) : qY.getCachedMaterial() !== this;
-        if (vY && yY) {
-          let YY;
-          for (YY in VY || -1 === this._options.uniforms.indexOf("view") || vY.setMatrix("view", qY.getViewMatrix()), VY || -1 === this._options.uniforms.indexOf("projection") || vY.setMatrix("projection", qY.getProjectionMatrix()), VY || -1 === this._options.uniforms.indexOf("viewProjection") || (vY.setMatrix("viewProjection", qY.getTransformMatrix()), this._multiview && vY.setMatrix("viewProjectionR", qY._transformMatrixR)), qY.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && vY.setVector3("cameraPosition", qY.activeCamera.globalPosition), (0, oY.e)(QY, vY), (0, CY.f)(vY, this, qY), this._vertexPullingMetadata && (0, FY.c)(vY, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, oY.r)(HY ? lY.materialDefines : vY.defines, vY, qY), QY && (0, oY.h)(qY, QY, vY), this._textures) vY.setTexture(YY, this._textures[YY]);
-          for (YY in this._internalTextures) vY._bindTexture(YY, this._internalTextures[YY]);
-          for (YY in this._textureArrays) vY.setTextureArray(YY, this._textureArrays[YY]);
-          for (YY in this._ints) vY.setInt(YY, this._ints[YY]);
-          for (YY in this._uints) vY.setUInt(YY, this._uints[YY]);
-          for (YY in this._floats) vY.setFloat(YY, this._floats[YY]);
-          for (YY in this._floatsArrays) vY.setArray(YY, this._floatsArrays[YY]);
-          for (YY in this._colors3) vY.setColor3(YY, this._colors3[YY]);
-          for (YY in this._colors3Arrays) vY.setArray3(YY, this._colors3Arrays[YY]);
-          for (YY in this._colors4) {
-            const QY = this._colors4[YY];
-            vY.setFloat4(YY, QY.r, QY.g, QY.b, QY.a)
+        const HO = yO && LO ? this._mustRebind(nO, zO, kO, yO.visibility) : nO.getCachedMaterial() !== this;
+        if (zO && HO) {
+          let OO;
+          for (OO in BO || -1 === this._options.uniforms.indexOf("view") || zO.setMatrix("view", nO.getViewMatrix()), BO || -1 === this._options.uniforms.indexOf("projection") || zO.setMatrix("projection", nO.getProjectionMatrix()), BO || -1 === this._options.uniforms.indexOf("viewProjection") || (zO.setMatrix("viewProjection", nO.getTransformMatrix()), this._multiview && zO.setMatrix("viewProjectionR", nO._transformMatrixR)), nO.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && zO.setVector3("cameraPosition", nO.activeCamera.globalPosition), (0, gO.g)(yO, zO), (0, tO.g)(zO, this, nO), this._vertexPullingMetadata && (0, wO.c)(zO, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, gO.p)(LO ? kO.materialDefines : zO.defines, zO, nO), yO && (0, gO.j)(nO, yO, zO), this._textures) zO.setTexture(OO, this._textures[OO]);
+          for (OO in this._internalTextures) zO._bindTexture(OO, this._internalTextures[OO]);
+          for (OO in this._textureArrays) zO.setTextureArray(OO, this._textureArrays[OO]);
+          for (OO in this._ints) zO.setInt(OO, this._ints[OO]);
+          for (OO in this._uints) zO.setUInt(OO, this._uints[OO]);
+          for (OO in this._floats) zO.setFloat(OO, this._floats[OO]);
+          for (OO in this._floatsArrays) zO.setArray(OO, this._floatsArrays[OO]);
+          for (OO in this._colors3) zO.setColor3(OO, this._colors3[OO]);
+          for (OO in this._colors3Arrays) zO.setArray3(OO, this._colors3Arrays[OO]);
+          for (OO in this._colors4) {
+            const yO = this._colors4[OO];
+            zO.setFloat4(OO, yO.r, yO.g, yO.b, yO.a)
           }
-          for (YY in this._colors4Arrays) vY.setArray4(YY, this._colors4Arrays[YY]);
-          for (YY in this._vectors2) vY.setVector2(YY, this._vectors2[YY]);
-          for (YY in this._vectors3) vY.setVector3(YY, this._vectors3[YY]);
-          for (YY in this._vectors4) vY.setVector4(YY, this._vectors4[YY]);
-          for (YY in this._quaternions) vY.setQuaternion(YY, this._quaternions[YY]);
-          for (YY in this._matrices) vY.setMatrix(YY, this._matrices[YY]);
-          for (YY in this._matrixArrays) vY.setMatrices(YY, this._matrixArrays[YY]);
-          for (YY in this._matrices3x3) vY.setMatrix3x3(YY, this._matrices3x3[YY]);
-          for (YY in this._matrices2x2) vY.setMatrix2x2(YY, this._matrices2x2[YY]);
-          for (YY in this._vectors2Arrays) vY.setArray2(YY, this._vectors2Arrays[YY]);
-          for (YY in this._vectors3Arrays) vY.setArray3(YY, this._vectors3Arrays[YY]);
-          for (YY in this._vectors4Arrays) vY.setArray4(YY, this._vectors4Arrays[YY]);
-          for (YY in this._quaternionsArrays) vY.setArray4(YY, this._quaternionsArrays[YY]);
-          for (YY in this._uniformBuffers) {
-            const QY = this._uniformBuffers[YY].getBuffer();
-            QY && vY.bindUniformBuffer(QY, YY)
+          for (OO in this._colors4Arrays) zO.setArray4(OO, this._colors4Arrays[OO]);
+          for (OO in this._vectors2) zO.setVector2(OO, this._vectors2[OO]);
+          for (OO in this._vectors3) zO.setVector3(OO, this._vectors3[OO]);
+          for (OO in this._vectors4) zO.setVector4(OO, this._vectors4[OO]);
+          for (OO in this._quaternions) zO.setQuaternion(OO, this._quaternions[OO]);
+          for (OO in this._matrices) zO.setMatrix(OO, this._matrices[OO]);
+          for (OO in this._matrixArrays) zO.setMatrices(OO, this._matrixArrays[OO]);
+          for (OO in this._matrices3x3) zO.setMatrix3x3(OO, this._matrices3x3[OO]);
+          for (OO in this._matrices2x2) zO.setMatrix2x2(OO, this._matrices2x2[OO]);
+          for (OO in this._vectors2Arrays) zO.setArray2(OO, this._vectors2Arrays[OO]);
+          for (OO in this._vectors3Arrays) zO.setArray3(OO, this._vectors3Arrays[OO]);
+          for (OO in this._vectors4Arrays) zO.setArray4(OO, this._vectors4Arrays[OO]);
+          for (OO in this._quaternionsArrays) zO.setArray4(OO, this._quaternionsArrays[OO]);
+          for (OO in this._uniformBuffers) {
+            const yO = this._uniformBuffers[OO].getBuffer();
+            yO && zO.bindUniformBuffer(yO, OO)
           }
-          const bY = qY.GK(),
-            BY = bY.setExternalTexture;
-          if (BY)
-            for (YY in this._externalTextures) BY.call(bY, YY, this._externalTextures[YY]);
-          const yY = bY.setTextureSampler;
-          if (yY)
-            for (YY in this._textureSamplers) yY.call(bY, YY, this._textureSamplers[YY]);
-          const pY = bY.setStorageBuffer;
-          if (pY)
-            for (YY in this._storageBuffers) pY.call(bY, YY, this._storageBuffers[YY])
+          const EO = nO.IU(),
+            dO = EO.setExternalTexture;
+          if (dO)
+            for (OO in this._externalTextures) dO.call(EO, OO, this._externalTextures[OO]);
+          const HO = EO.setTextureSampler;
+          if (HO)
+            for (OO in this._textureSamplers) HO.call(EO, OO, this._textureSamplers[OO]);
+          const QO = EO.setStorageBuffer;
+          if (QO)
+            for (OO in this._storageBuffers) QO.call(EO, OO, this._storageBuffers[OO])
         }
-        if (vY && QY && (yY || !this.isFrozen)) {
-          (0, oY.v)(QY, vY), QY.morphTargetManager && QY.morphTargetManager.isUsingTextureForTargets && QY.morphTargetManager._bind(vY);
-          const YY = QY.bakedVertexAnimationManager;
-          if (YY && YY.isEnabled) {
-            const YY = HY ? lY._drawWrapper : this._drawWrapper;
-            QY.bakedVertexAnimationManager?.bind(vY, !!YY._wasPreviouslyUsingInstances)
+        if (zO && yO && (HO || !this.isFrozen)) {
+          (0, gO.t)(yO, zO), yO.morphTargetManager && yO.morphTargetManager.isUsingTextureForTargets && yO.morphTargetManager._bind(zO);
+          const OO = yO.bakedVertexAnimationManager;
+          if (OO && OO.isEnabled) {
+            const OO = LO ? kO._drawWrapper : this._drawWrapper;
+            yO.bakedVertexAnimationManager?.bind(zO, !!OO._wasPreviouslyUsingInstances)
           }
         }
-        this._afterBind(QY, vY, lY)
+        this._afterBind(yO, zO, kO)
       }
       getActiveTextures() {
-        const YY = super.getActiveTextures();
-        for (const QY in this._textures) YY.push(this._textures[QY]);
-        for (const QY in this._textureArrays) {
-          const bY = this._textureArrays[QY];
-          for (let QY = 0; QY < bY.length; QY++) YY.push(bY[QY])
+        const OO = super.getActiveTextures();
+        for (const yO in this._textures) OO.push(this._textures[yO]);
+        for (const yO in this._textureArrays) {
+          const EO = this._textureArrays[yO];
+          for (let yO = 0; yO < EO.length; yO++) OO.push(EO[yO])
         }
-        return YY
+        return OO
       }
-      hasTexture(YY) {
-        if (super.hasTexture(YY)) return !0;
-        for (const bY in this._textures)
-          if (this._textures[bY] === YY) return !0;
-        const QY = YY.getInternalTexture();
-        for (const bY in this._internalTextures)
-          if (this._internalTextures[bY] === QY) return !0;
-        for (const bY in this._textureArrays) {
-          const QY = this._textureArrays[bY];
-          for (let bY = 0; bY < QY.length; bY++)
-            if (QY[bY] === YY) return !0
+      hasTexture(OO) {
+        if (super.hasTexture(OO)) return !0;
+        for (const EO in this._textures)
+          if (this._textures[EO] === OO) return !0;
+        const yO = OO.getInternalTexture();
+        for (const EO in this._internalTextures)
+          if (this._internalTextures[EO] === yO) return !0;
+        for (const EO in this._textureArrays) {
+          const yO = this._textureArrays[EO];
+          for (let EO = 0; EO < yO.length; EO++)
+            if (yO[EO] === OO) return !0
         }
         return !1
       }
-      clone(YY) {
-        const QY = VY.e.Clone((() => new KY(YY, this.F_(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        QY.name = YY, QY.id = YY, "object" === typeof QY._shaderPath && (QY._shaderPath = {
-          ...QY._shaderPath
+      clone(OO) {
+        const yO = BO.c.Clone((() => new DO(OO, this.p_(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        yO.name = OO, yO.id = OO, "object" === typeof yO._shaderPath && (yO._shaderPath = {
+          ...yO._shaderPath
         }), this._options = {
           ...this._options
         };
-        const bY = Object.keys(this._options);
-        for (const lY of bY) {
-          const YY = this._options[lY];
-          Array.isArray(YY) && (this._options[lY] = YY.slice(0))
+        const EO = Object.keys(this._options);
+        for (const kO of EO) {
+          const OO = this._options[kO];
+          Array.isArray(OO) && (this._options[kO] = OO.slice(0))
         }
-        this.stencil.copyTo(QY.stencil);
-        for (const lY in this._textures) QY.setTexture(lY, this._textures[lY]);
-        for (const lY in this._internalTextures) QY.setInternalTexture(lY, this._internalTextures[lY]);
-        for (const lY in this._textureArrays) QY.setTextureArray(lY, this._textureArrays[lY]);
-        for (const lY in this._externalTextures) QY.setExternalTexture(lY, this._externalTextures[lY]);
-        for (const lY in this._ints) QY.setInt(lY, this._ints[lY]);
-        for (const lY in this._uints) QY.setUInt(lY, this._uints[lY]);
-        for (const lY in this._floats) QY.setFloat(lY, this._floats[lY]);
-        for (const lY in this._floatsArrays) QY.setFloats(lY, this._floatsArrays[lY]);
-        for (const lY in this._colors3) QY.setColor3(lY, this._colors3[lY]);
-        for (const lY in this._colors3Arrays) QY._colors3Arrays[lY] = this._colors3Arrays[lY];
-        for (const lY in this._colors4) QY.setColor4(lY, this._colors4[lY]);
-        for (const lY in this._colors4Arrays) QY._colors4Arrays[lY] = this._colors4Arrays[lY];
-        for (const lY in this._vectors2) QY.setVector2(lY, this._vectors2[lY]);
-        for (const lY in this._vectors3) QY.setVector3(lY, this._vectors3[lY]);
-        for (const lY in this._vectors4) QY.setVector4(lY, this._vectors4[lY]);
-        for (const lY in this._quaternions) QY.setQuaternion(lY, this._quaternions[lY]);
-        for (const lY in this._quaternionsArrays) QY._quaternionsArrays[lY] = this._quaternionsArrays[lY];
-        for (const lY in this._matrices) QY.setMatrix(lY, this._matrices[lY]);
-        for (const lY in this._matrixArrays) QY._matrixArrays[lY] = this._matrixArrays[lY].slice();
-        for (const lY in this._matrices3x3) QY.setMatrix3x3(lY, this._matrices3x3[lY]);
-        for (const lY in this._matrices2x2) QY.setMatrix2x2(lY, this._matrices2x2[lY]);
-        for (const lY in this._vectors2Arrays) QY.setArray2(lY, this._vectors2Arrays[lY]);
-        for (const lY in this._vectors3Arrays) QY.setArray3(lY, this._vectors3Arrays[lY]);
-        for (const lY in this._vectors4Arrays) QY.setArray4(lY, this._vectors4Arrays[lY]);
-        for (const lY in this._uniformBuffers) QY.setUniformBuffer(lY, this._uniformBuffers[lY]);
-        for (const lY in this._textureSamplers) QY.setTextureSampler(lY, this._textureSamplers[lY]);
-        for (const lY in this._storageBuffers) QY.setStorageBuffer(lY, this._storageBuffers[lY]);
-        return QY
+        this.stencil.copyTo(yO.stencil);
+        for (const kO in this._textures) yO.setTexture(kO, this._textures[kO]);
+        for (const kO in this._internalTextures) yO.setInternalTexture(kO, this._internalTextures[kO]);
+        for (const kO in this._textureArrays) yO.setTextureArray(kO, this._textureArrays[kO]);
+        for (const kO in this._externalTextures) yO.setExternalTexture(kO, this._externalTextures[kO]);
+        for (const kO in this._ints) yO.setInt(kO, this._ints[kO]);
+        for (const kO in this._uints) yO.setUInt(kO, this._uints[kO]);
+        for (const kO in this._floats) yO.setFloat(kO, this._floats[kO]);
+        for (const kO in this._floatsArrays) yO.setFloats(kO, this._floatsArrays[kO]);
+        for (const kO in this._colors3) yO.setColor3(kO, this._colors3[kO]);
+        for (const kO in this._colors3Arrays) yO._colors3Arrays[kO] = this._colors3Arrays[kO];
+        for (const kO in this._colors4) yO.setColor4(kO, this._colors4[kO]);
+        for (const kO in this._colors4Arrays) yO._colors4Arrays[kO] = this._colors4Arrays[kO];
+        for (const kO in this._vectors2) yO.setVector2(kO, this._vectors2[kO]);
+        for (const kO in this._vectors3) yO.setVector3(kO, this._vectors3[kO]);
+        for (const kO in this._vectors4) yO.setVector4(kO, this._vectors4[kO]);
+        for (const kO in this._quaternions) yO.setQuaternion(kO, this._quaternions[kO]);
+        for (const kO in this._quaternionsArrays) yO._quaternionsArrays[kO] = this._quaternionsArrays[kO];
+        for (const kO in this._matrices) yO.setMatrix(kO, this._matrices[kO]);
+        for (const kO in this._matrixArrays) yO._matrixArrays[kO] = this._matrixArrays[kO].slice();
+        for (const kO in this._matrices3x3) yO.setMatrix3x3(kO, this._matrices3x3[kO]);
+        for (const kO in this._matrices2x2) yO.setMatrix2x2(kO, this._matrices2x2[kO]);
+        for (const kO in this._vectors2Arrays) yO.setArray2(kO, this._vectors2Arrays[kO]);
+        for (const kO in this._vectors3Arrays) yO.setArray3(kO, this._vectors3Arrays[kO]);
+        for (const kO in this._vectors4Arrays) yO.setArray4(kO, this._vectors4Arrays[kO]);
+        for (const kO in this._uniformBuffers) yO.setUniformBuffer(kO, this._uniformBuffers[kO]);
+        for (const kO in this._textureSamplers) yO.setTextureSampler(kO, this._textureSamplers[kO]);
+        for (const kO in this._storageBuffers) yO.setStorageBuffer(kO, this._storageBuffers[kO]);
+        return yO
       }
-      dispose(YY, QY, bY) {
-        if (QY) {
-          let YY;
-          for (YY in this._textures) this._textures[YY].dispose();
-          for (YY in this._internalTextures) this._internalTextures[YY].dispose();
-          for (YY in this._textureArrays) {
-            const QY = this._textureArrays[YY];
-            for (let YY = 0; YY < QY.length; YY++) QY[YY].dispose()
+      dispose(OO, yO, EO) {
+        if (yO) {
+          let OO;
+          for (OO in this._textures) this._textures[OO].dispose();
+          for (OO in this._internalTextures) this._internalTextures[OO].dispose();
+          for (OO in this._textureArrays) {
+            const yO = this._textureArrays[OO];
+            for (let OO = 0; OO < yO.length; OO++) yO[OO].dispose()
           }
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(YY, QY, bY)
+        this._textures = {}, this._internalTextures = {}, super.dispose(OO, yO, EO)
       }
       serialize() {
-        const YY = VY.e.Serialize(this);
-        let QY;
-        for (QY in YY.customType = "BABYLON.ShaderMaterial", YY.uniqueId = this.uniqueId, YY.options = this._options, YY.shaderPath = this._shaderPath, YY.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, YY.stencil = this.stencil.serialize(), YY.textures = {}, this._textures) YY.textures[QY] = this._textures[QY].serialize();
-        for (QY in YY.textureArrays = {}, this._textureArrays) {
-          YY.textureArrays[QY] = [];
-          const bY = this._textureArrays[QY];
-          for (let lY = 0; lY < bY.length; lY++) YY.textureArrays[QY].push(bY[lY].serialize())
+        const OO = BO.c.Serialize(this);
+        let yO;
+        for (yO in OO.customType = "BABYLON.ShaderMaterial", OO.uniqueId = this.uniqueId, OO.options = this._options, OO.shaderPath = this._shaderPath, OO.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, OO.stencil = this.stencil.serialize(), OO.textures = {}, this._textures) OO.textures[yO] = this._textures[yO].serialize();
+        for (yO in OO.textureArrays = {}, this._textureArrays) {
+          OO.textureArrays[yO] = [];
+          const EO = this._textureArrays[yO];
+          for (let kO = 0; kO < EO.length; kO++) OO.textureArrays[yO].push(EO[kO].serialize())
         }
-        for (QY in YY.ints = {}, this._ints) YY.ints[QY] = this._ints[QY];
-        for (QY in YY.uints = {}, this._uints) YY.uints[QY] = this._uints[QY];
-        for (QY in YY.floats = {}, this._floats) YY.floats[QY] = this._floats[QY];
-        for (QY in YY.floatsArrays = {}, this._floatsArrays) YY.floatsArrays[QY] = this._floatsArrays[QY];
-        for (QY in YY.colors3 = {}, this._colors3) {
-          const bY = this._colors3[QY];
-          YY.colors3[QY] = [bY.r, bY.g, bY.b]
+        for (yO in OO.ints = {}, this._ints) OO.ints[yO] = this._ints[yO];
+        for (yO in OO.uints = {}, this._uints) OO.uints[yO] = this._uints[yO];
+        for (yO in OO.floats = {}, this._floats) OO.floats[yO] = this._floats[yO];
+        for (yO in OO.floatsArrays = {}, this._floatsArrays) OO.floatsArrays[yO] = this._floatsArrays[yO];
+        for (yO in OO.colors3 = {}, this._colors3) {
+          const EO = this._colors3[yO];
+          OO.colors3[yO] = [EO.r, EO.g, EO.b]
         }
-        for (QY in YY.colors3Arrays = {}, this._colors3Arrays) YY.colors3Arrays[QY] = this._colors3Arrays[QY];
-        for (QY in YY.colors4 = {}, this._colors4) {
-          const bY = this._colors4[QY];
-          YY.colors4[QY] = [bY.r, bY.g, bY.b, bY.a]
+        for (yO in OO.colors3Arrays = {}, this._colors3Arrays) OO.colors3Arrays[yO] = this._colors3Arrays[yO];
+        for (yO in OO.colors4 = {}, this._colors4) {
+          const EO = this._colors4[yO];
+          OO.colors4[yO] = [EO.r, EO.g, EO.b, EO.a]
         }
-        for (QY in YY.colors4Arrays = {}, this._colors4Arrays) YY.colors4Arrays[QY] = this._colors4Arrays[QY];
-        for (QY in YY.vectors2 = {}, this._vectors2) {
-          const bY = this._vectors2[QY];
-          YY.vectors2[QY] = [bY.x, bY.y]
+        for (yO in OO.colors4Arrays = {}, this._colors4Arrays) OO.colors4Arrays[yO] = this._colors4Arrays[yO];
+        for (yO in OO.vectors2 = {}, this._vectors2) {
+          const EO = this._vectors2[yO];
+          OO.vectors2[yO] = [EO.x, EO.y]
         }
-        for (QY in YY.vectors3 = {}, this._vectors3) {
-          const bY = this._vectors3[QY];
-          YY.vectors3[QY] = [bY.x, bY.y, bY.z]
+        for (yO in OO.vectors3 = {}, this._vectors3) {
+          const EO = this._vectors3[yO];
+          OO.vectors3[yO] = [EO.x, EO.y, EO.z]
         }
-        for (QY in YY.vectors4 = {}, this._vectors4) {
-          const bY = this._vectors4[QY];
-          YY.vectors4[QY] = [bY.x, bY.y, bY.z, bY.w]
+        for (yO in OO.vectors4 = {}, this._vectors4) {
+          const EO = this._vectors4[yO];
+          OO.vectors4[yO] = [EO.x, EO.y, EO.z, EO.w]
         }
-        for (QY in YY.quaternions = {}, this._quaternions) YY.quaternions[QY] = this._quaternions[QY].nbY();
-        for (QY in YY.matrices = {}, this._matrices) YY.matrices[QY] = this._matrices[QY].nbY();
-        for (QY in YY.matrixArray = {}, this._matrixArrays) YY.matrixArray[QY] = this._matrixArrays[QY];
-        for (QY in YY.matrices3x3 = {}, this._matrices3x3) YY.matrices3x3[QY] = this._matrices3x3[QY];
-        for (QY in YY.matrices2x2 = {}, this._matrices2x2) YY.matrices2x2[QY] = this._matrices2x2[QY];
-        for (QY in YY.vectors2Arrays = {}, this._vectors2Arrays) YY.vectors2Arrays[QY] = this._vectors2Arrays[QY];
-        for (QY in YY.vectors3Arrays = {}, this._vectors3Arrays) YY.vectors3Arrays[QY] = this._vectors3Arrays[QY];
-        for (QY in YY.vectors4Arrays = {}, this._vectors4Arrays) YY.vectors4Arrays[QY] = this._vectors4Arrays[QY];
-        for (QY in YY.quaternionsArrays = {}, this._quaternionsArrays) YY.quaternionsArrays[QY] = this._quaternionsArrays[QY];
-        return YY
+        for (yO in OO.quaternions = {}, this._quaternions) OO.quaternions[yO] = this._quaternions[yO].lEO();
+        for (yO in OO.matrices = {}, this._matrices) OO.matrices[yO] = this._matrices[yO].lEO();
+        for (yO in OO.matrixArray = {}, this._matrixArrays) OO.matrixArray[yO] = this._matrixArrays[yO];
+        for (yO in OO.matrices3x3 = {}, this._matrices3x3) OO.matrices3x3[yO] = this._matrices3x3[yO];
+        for (yO in OO.matrices2x2 = {}, this._matrices2x2) OO.matrices2x2[yO] = this._matrices2x2[yO];
+        for (yO in OO.vectors2Arrays = {}, this._vectors2Arrays) OO.vectors2Arrays[yO] = this._vectors2Arrays[yO];
+        for (yO in OO.vectors3Arrays = {}, this._vectors3Arrays) OO.vectors3Arrays[yO] = this._vectors3Arrays[yO];
+        for (yO in OO.vectors4Arrays = {}, this._vectors4Arrays) OO.vectors4Arrays[yO] = this._vectors4Arrays[yO];
+        for (yO in OO.quaternionsArrays = {}, this._quaternionsArrays) OO.quaternionsArrays[yO] = this._quaternionsArrays[yO];
+        return OO
       }
     }
-    KY.SnippetUrl = "https://snippet.babylonjs.com";
-    var eY, DY, GY = bY(42479);
-    class AY extends vY.d {
-      _isShaderMaterial(YY) {
-        return !!YY && "ShaderMaterial" === YY.getClassName()
+    DO.SnippetUrl = "https://snippet.babylonjs.com";
+    var UO, RO, KO = EO(42109);
+    class cO extends zO.c {
+      _isShaderMaterial(OO) {
+        return !!OO && "ShaderMaterial" === OO.getClassName()
       }
-      constructor(YY) {
-        let QY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          vY = arguments.length > 5 ? arguments[5] : void 0,
-          qY = arguments.length > 6 ? arguments[6] : void 0,
-          BY = arguments.length > 7 ? arguments[7] : void 0;
-        super(YY, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, QY, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = vY, this.useVertexAlpha = qY, this.color = new lY.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, QY && (this.color = QY.color.clone(), this.alpha = QY.alpha, this.useVertexColor = QY.useVertexColor, this.useVertexAlpha = QY.useVertexAlpha), this.intersectionThreshold = .1;
-        const VY = {
-          attributes: [HY.l.PositionKind],
+      constructor(OO) {
+        let yO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          zO = arguments.length > 5 ? arguments[5] : void 0,
+          nO = arguments.length > 6 ? arguments[6] : void 0,
+          dO = arguments.length > 7 ? arguments[7] : void 0;
+        super(OO, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, yO, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = zO, this.useVertexAlpha = nO, this.color = new kO.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, yO && (this.color = yO.color.clone(), this.alpha = yO.alpha, this.useVertexColor = yO.useVertexColor, this.useVertexAlpha = yO.useVertexAlpha), this.intersectionThreshold = .1;
+        const BO = {
+          attributes: [LO.h.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? VY.defines.push("#define VERTEXALPHA") : VY.needAlphaBlending = !1, this.useVertexColor ? (VY.defines.push("#define VERTEXCOLOR"), VY.attributes.push(HY.l.ColorKind)) : (VY.uniforms.push("color"), this._color4 = new lY.f), BY) this.material = BY;
+        if (this.useVertexAlpha ? BO.defines.push("#define VERTEXALPHA") : BO.needAlphaBlending = !1, this.useVertexColor ? (BO.defines.push("#define VERTEXCOLOR"), BO.attributes.push(LO.h.ColorKind)) : (BO.uniforms.push("color"), this._color4 = new kO.e), dO) this.material = dO;
         else {
-          this.F_().GK().isWebGPU && !AY.ForceGLSL && (this._shaderLanguage = 1), VY.shaderLanguage = this._shaderLanguage, VY.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([bY.e(385).then((() => bY(55727))), bY.e(388).then((() => bY(55736)))]) : await Promise.all([bY.e(375).then((() => bY(55739))), bY.e(378).then((() => bY(55747)))])
+          this.p_().IU().isWebGPU && !cO.ForceGLSL && (this._shaderLanguage = 1), BO.shaderLanguage = this._shaderLanguage, BO.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([EO.e(385).then((() => EO(55393))), EO.e(388).then((() => EO(55400)))]) : await Promise.all([EO.e(375).then((() => EO(55404))), EO.e(378).then((() => EO(55408)))])
           };
-          const YY = new KY("colorShader", this.F_(), "color", VY, !1);
-          YY.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(YY)
+          const OO = new DO("colorShader", this.p_(), "color", BO, !1);
+          OO.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(OO)
         }
       }
       getClassName() {
@@ -1509,81 +1509,81 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(YY) {
-        const QY = this.material;
-        if (QY === YY) return;
-        const bY = QY && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(YY), bY && QY?.dispose()
+      set material(OO) {
+        const yO = this.material;
+        if (yO === OO) return;
+        const EO = yO && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(OO), EO && yO?.dispose()
       }
-      _setInternalMaterial(YY) {
-        this._setMaterial(YY), this.material && (this.material.fillMode = BY.e.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(OO) {
+        this._setMaterial(OO), this.material && (this.material.fillMode = dO.d.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(YY) {}
-      _bind(YY, QY) {
+      set checkCollisions(OO) {}
+      _bind(OO, yO) {
         if (!this._geometry) return this;
-        const bY = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(QY, bY) : this._geometry._bind(QY, bY, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const EO = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(yO, EO) : this._geometry._bind(yO, EO, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: YY,
-            g: QY,
-            b: bY
+            r: OO,
+            g: yO,
+            b: EO
           } = this.color;
-          this._color4.set(YY, QY, bY, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(OO, yO, EO, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(YY, QY, bY) {
+      _draw(OO, yO, EO) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const lY = this.F_().GK();
-        return this._unIndexed ? lY.drawArraysType(BY.e.LineListDrawMode, YY.verticesStart, YY.verticesCount, bY) : lY.drawElementsType(BY.e.LineListDrawMode, YY.indexStart, YY.indexCount, bY), this
+        const kO = this.p_().IU();
+        return this._unIndexed ? kO.drawArraysType(dO.d.LineListDrawMode, OO.verticesStart, OO.verticesCount, EO) : kO.drawElementsType(dO.d.LineListDrawMode, OO.indexStart, OO.indexCount, EO), this
       }
-      dispose(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || QY) && this.material?.dispose(!1, !1, !0), super.dispose(YY)
+      dispose(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || yO) && this.material?.dispose(!1, !1, !0), super.dispose(OO)
       }
-      clone(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          bY = arguments.length > 2 ? arguments[2] : void 0;
-        if (QY && void 0 === QY._addToSceneRootNodes) {
-          const bY = QY;
-          return bY.source = this, new AY(YY, this.F_(), bY.parent, bY.source, bY.doNotCloneChildren)
+      clone(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          EO = arguments.length > 2 ? arguments[2] : void 0;
+        if (yO && void 0 === yO._addToSceneRootNodes) {
+          const EO = yO;
+          return EO.source = this, new cO(OO, this.p_(), EO.parent, EO.source, EO.doNotCloneChildren)
         }
-        return new AY(YY, this.F_(), QY, this, bY)
+        return new cO(OO, this.p_(), yO, this, EO)
       }
-      createInstance(YY) {
-        const QY = new LY(YY, this);
-        if (this.GHY) {
-          QY.GHY = {};
-          for (const YY in this.GHY) QY.GHY[YY] = this.GHY[YY]
+      createInstance(OO) {
+        const yO = new FO(OO, this);
+        if (this.bLO) {
+          yO.bLO = {};
+          for (const OO in this.bLO) yO.bLO[OO] = this.bLO[OO]
         }
-        return QY
+        return yO
       }
-      serialize(YY) {
-        super.serialize(YY), YY.color = this.color.nbY(), YY.alpha = this.alpha
+      serialize(OO) {
+        super.serialize(OO), OO.color = this.color.lEO(), OO.alpha = this.alpha
       }
-      static Parse(YY, QY) {
-        const bY = new AY(YY.name, QY);
-        return bY.color = lY.d.FromArray(YY.color), bY.alpha = YY.alpha, bY
+      static Parse(OO, yO) {
+        const EO = new cO(OO.name, yO);
+        return EO.color = kO.d.FromArray(OO.color), EO.alpha = OO.alpha, EO
       }
     }
-    AY.ForceGLSL = !1;
-    class LY extends qY.d {
-      constructor(YY, QY) {
-        super(YY, QY), this.intersectionThreshold = QY.intersectionThreshold
+    cO.ForceGLSL = !1;
+    class FO extends nO.b {
+      constructor(OO, yO) {
+        super(OO, yO), this.intersectionThreshold = yO.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let mY = !1;
+    let fO = !1;
 
-    function PY() {
-      mY || (mY = !0, vY.d._LinesMeshParser = (YY, QY) => AY.Parse(YY, QY))
-    }(eY = AY.prototype).enableEdgesRendering ?? (eY.enableEdgesRendering = (0, GY.e)("LinesMesh", "enableEdgesRendering")), (DY = LY.prototype).enableEdgesRendering ?? (DY.enableEdgesRendering = (0, GY.e)("InstancedLinesMesh", "enableEdgesRendering"))
+    function GO() {
+      fO || (fO = !0, zO.c._LinesMeshParser = (OO, yO) => cO.Parse(OO, yO))
+    }(UO = cO.prototype).enableEdgesRendering ?? (UO.enableEdgesRendering = (0, KO.k)("LinesMesh", "enableEdgesRendering")), (RO = FO.prototype).enableEdgesRendering ?? (RO.enableEdgesRendering = (0, KO.k)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,470 +1,470 @@
 export const id = 209;
 export const ids = [209, 279];
 export const modules = {
-  41254: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => xY,
-      f: () => CY,
-      j: () => FY
+  40932: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => bO,
+      i: () => tO,
+      m: () => wO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(4334),
-      qY = bY(41265),
-      BY = bY(41285),
-      VY = bY(1517),
-      yY = bY(41260),
-      pY = bY(41278),
-      ZY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(4226),
+      nO = EO(40942),
+      dO = EO(40964),
+      BO = EO(1358),
+      HO = EO(40940),
+      QO = EO(40957),
+      hO = EO(1265);
 
-    function fY(YY) {
+    function VO(OO) {
       let {
-        achievementKey: QY,
-        unlockedAt: bY
-      } = YY;
+        achievementKey: yO,
+        unlockedAt: EO
+      } = OO;
       const {
-        t: lY,
-        selectedLanguage: HY
-      } = (0, VY.B)(), BY = (0, vY.l)(QY), fY = qY.f.getDefinition(QY);
-      if (!BY || !fY) return null;
-      const CY = null === bY ? fY.title : `${fY.title}\n${lY("achievements:unlockedOn",{date:(0,pY.d)(HY.code,bY)})}`;
-      return (0, ZY.jsx)("span", {
+        t: kO,
+        selectedLanguage: LO
+      } = (0, BO.B)(), dO = (0, zO.e)(yO), VO = nO.f.getDefinition(yO);
+      if (!dO || !VO) return null;
+      const tO = null === EO ? VO.title : `${VO.title}\n${kO("achievements:unlockedOn",{date:(0,QO.d)(LO.code,EO)})}`;
+      return (0, hO.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: CY,
-        children: (0, ZY.jsx)(yY.b, {
-          scope: BY.scope,
-          id: BY.name,
+        title: tO,
+        children: (0, hO.jsx)(HO.d, {
+          scope: dO.scope,
+          id: dO.name,
           locked: !1
         })
       })
     }
 
-    function CY(YY) {
-      var QY;
+    function tO(OO) {
+      var yO;
       let {
-        unlock: bY,
-        onPick: lY
-      } = YY;
+        unlock: EO,
+        onPick: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, VY.B)(), vY = null === bY.achKey ? null : qY.f.getDefinition(bY.achKey);
-      if (null !== bY.achKey && !vY) return null;
-      const BY = null !== bY.achKey ? (0, ZY.jsx)(fY, {
-        achievementKey: bY.achKey,
-        unlockedAt: bY.achUnlockedAt
-      }) : (0, ZY.jsx)("span", {
+        t: LO
+      } = (0, BO.B)(), zO = null === EO.achKey ? null : nO.f.getDefinition(EO.achKey);
+      if (null !== EO.achKey && !zO) return null;
+      const dO = null !== EO.achKey ? (0, hO.jsx)(VO, {
+        achievementKey: EO.achKey,
+        unlockedAt: EO.achUnlockedAt
+      }) : (0, hO.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: HY("achievements:secretTitle"),
-        children: (0, ZY.jsx)(oY, {
-          scope: bY.achScope
+        title: LO("achievements:secretTitle"),
+        children: (0, hO.jsx)(gO, {
+          scope: EO.achScope
         })
       });
-      return lY ? (0, ZY.jsx)("button", {
+      return kO ? (0, hO.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (QY = null === vY || void 0 === vY ? void 0 : vY.title) && void 0 !== QY ? QY : HY("achievements:secretTitle"),
-        onClick: lY,
-        children: BY
-      }) : BY
+        "aria-label": null !== (yO = null === zO || void 0 === zO ? void 0 : zO.title) && void 0 !== yO ? yO : LO("achievements:secretTitle"),
+        onClick: kO,
+        children: dO
+      }) : dO
     }
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        scope: QY
-      } = YY;
-      return (0, ZY.jsx)(yY.b, {
-        scope: QY,
+        scope: yO
+      } = OO;
+      return (0, hO.jsx)(HO.d, {
+        scope: yO,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function FY(YY) {
-      return qY.f.getKnownKeys(YY)
+    function wO(OO) {
+      return nO.f.getKnownKeys(OO)
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        showcase: QY,
-        compact: bY = !1,
-        showsEmptySlots: lY = !1,
-        onPick: vY
-      } = YY;
-      const VY = FY(QY);
-      return (0, ZY.jsx)("div", {
-        className: HY()("AchievementShowcaseBanner", {
-          Compact: bY
+        showcase: yO,
+        compact: EO = !1,
+        showsEmptySlots: kO = !1,
+        onPick: zO
+      } = OO;
+      const BO = wO(yO);
+      return (0, hO.jsx)("div", {
+        className: LO()("AchievementShowcaseBanner", {
+          Compact: EO
         }),
         children: Array.from({
-          length: lY ? BY.f : VY.length
-        }, ((YY, QY) => {
-          const lY = QY < VY.length ? VY[QY] : null,
-            BY = null === lY ? null : qY.f.getDefinition(lY),
-            yY = (0, ZY.jsxs)(ZY.Fragment, {
-              children: [null !== lY && (0, ZY.jsx)(fY, {
-                achievementKey: lY,
+          length: kO ? dO.d : BO.length
+        }, ((OO, yO) => {
+          const kO = yO < BO.length ? BO[yO] : null,
+            dO = null === kO ? null : nO.f.getDefinition(kO),
+            HO = (0, hO.jsxs)(hO.Fragment, {
+              children: [null !== kO && (0, hO.jsx)(VO, {
+                achievementKey: kO,
                 unlockedAt: null
-              }), !bY && BY && (0, ZY.jsx)("span", {
+              }), !EO && dO && (0, hO.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: BY.title
+                children: dO.title
               })]
             });
-          return vY && null !== lY && BY ? (0, ZY.jsx)("button", {
+          return zO && null !== kO && dO ? (0, hO.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": BY.title,
+            "aria-label": dO.title,
             onClick: () => {
-              vY(lY)
+              zO(kO)
             },
-            children: yY
-          }, lY) : (0, ZY.jsx)("div", {
-            className: HY()("AchievementShowcaseSlot", {
-              Empty: null === BY
+            children: HO
+          }, kO) : (0, hO.jsx)("div", {
+            className: LO()("AchievementShowcaseSlot", {
+              Empty: null === dO
             }),
-            children: yY
-          }, null !== lY && void 0 !== lY ? lY : `empty${QY}`)
+            children: HO
+          }, null !== kO && void 0 !== kO ? kO : `empty${yO}`)
         }))
       })
     }
   },
-  54723: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => VY
+  54355: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => BO
     });
-    var lY = bY(1517),
-      HY = bY(1900),
-      vY = bY(43595),
-      qY = bY(41278),
-      BY = bY(1418);
+    var kO = EO(1358),
+      LO = EO(1768),
+      zO = EO(43298),
+      nO = EO(40957),
+      dO = EO(1265);
 
-    function VY(YY) {
+    function BO(OO) {
       let {
-        claim: QY,
-        onClaim: bY
-      } = YY;
+        claim: yO,
+        onClaim: EO
+      } = OO;
       const {
-        t: VY,
-        selectedLanguage: yY
-      } = (0, lY.B)(), pY = yY.code, ZY = (0, vY.k)(QY.keys.join()), fY = QY.keys.length, CY = fY > 0, oY = (0, qY.R)(VY, pY, QY.xp);
-      let FY = null;
-      if (QY.inGames > 0) {
-        const YY = {
-          count: QY.inGames.toLocaleString(pY)
+        t: BO,
+        selectedLanguage: HO
+      } = (0, kO.B)(), QO = HO.code, hO = (0, zO.k)(yO.keys.join()), VO = yO.keys.length, tO = VO > 0, gO = (0, nO.V)(BO, QO, yO.xp);
+      let wO = null;
+      if (yO.inGames > 0) {
+        const OO = {
+          count: yO.inGames.toLocaleString(QO)
         };
-        FY = null === QY.inGameScope ? VY(CY ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", YY) : VY(CY ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...YY,
-          game: (0, qY.B)(VY, QY.inGameScope)
+        wO = null === yO.inGameScope ? BO(tO ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", OO) : BO(tO ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...OO,
+          game: (0, nO.x)(BO, yO.inGameScope)
         })
       }
-      return (0, BY.jsxs)("div", {
+      return (0, dO.jsxs)("div", {
         className: "PlayerProfileAchievementsClaim",
-        children: [fY > 0 && (0, BY.jsx)(HY.n, {
+        children: [VO > 0 && (0, dO.jsx)(LO.j, {
           className: "PlayerProfileAchievementsClaimButton",
-          disabled: ZY.claiming,
+          disabled: hO.claiming,
           onClick: () => {
-            ZY.send((() => bY(QY.keys)))
+            hO.send((() => EO(yO.keys)))
           },
-          children: [1 === fY ? VY("achievements:profileClaimOne") : VY("achievements:profileClaimMany", {
-            count: fY.toLocaleString(pY)
-          }), ...null === oY ? [] : [oY]].join(" \xb7 ")
-        }), ZY.failed && (0, BY.jsx)("span", {
+          children: [1 === VO ? BO("achievements:profileClaimOne") : BO("achievements:profileClaimMany", {
+            count: VO.toLocaleString(QO)
+          }), ...null === gO ? [] : [gO]].join(" \xb7 ")
+        }), hO.failed && (0, dO.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: VY("achievements:claimFailed")
-        }), null !== FY && (0, BY.jsx)("span", {
+          children: BO("achievements:claimFailed")
+        }), null !== wO && (0, dO.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: FY
+          children: wO
         })]
       })
     }
   },
-  41294: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => fY,
-      e: () => VY,
-      f: () => ZY,
-      h: () => yY,
-      j: () => qY,
-      n: () => BY
+  40973: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => VO,
+      f: () => BO,
+      i: () => hO,
+      j: () => HO,
+      l: () => nO,
+      n: () => dO
     });
-    var lY = bY(41265),
-      HY = bY(4343),
-      vY = bY(4334);
+    var kO = EO(40942),
+      LO = EO(4230),
+      zO = EO(4226);
 
-    function qY(YY) {
-      return YY.achRecent.length > 0 || YY.achSets.some((YY => YY.achUnlocked > 0))
+    function nO(OO) {
+      return OO.achRecent.length > 0 || OO.achSets.some((OO => OO.achUnlocked > 0))
     }
 
-    function BY(YY, QY) {
-      var bY;
-      return QY || (null !== (bY = YY.achXp) && void 0 !== bY ? bY : 0) > 0 || qY(YY)
+    function dO(OO, yO) {
+      var EO;
+      return yO || (null !== (EO = OO.achXp) && void 0 !== EO ? EO : 0) > 0 || nO(OO)
     }
 
-    function VY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lY.f;
-      const bY = [],
-        qY = [];
-      let BY = 0;
-      for (const lY of YY) {
-        const YY = QY.getDefinition(lY);
-        YY && (QY.isClaimableIn(lY, []) ? (bY.push(lY), BY += (0, HY.Y)(YY)) : qY.push((0, vY.l)(lY).scope))
+    function BO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kO.f;
+      const EO = [],
+        nO = [];
+      let dO = 0;
+      for (const kO of OO) {
+        const OO = yO.getDefinition(kO);
+        OO && (yO.isClaimableIn(kO, []) ? (EO.push(kO), dO += (0, LO.eb)(OO)) : nO.push((0, zO.e)(kO).scope))
       }
-      if (0 === bY.length && 0 === qY.length) return null;
-      const VY = new Set(qY);
+      if (0 === EO.length && 0 === nO.length) return null;
+      const BO = new Set(nO);
       return {
-        keys: bY,
-        xp: BY,
-        inGames: qY.length,
-        inGameScope: 1 === VY.size ? [...VY][0] : null
+        keys: EO,
+        xp: dO,
+        inGames: nO.length,
+        inGameScope: 1 === BO.size ? [...BO][0] : null
       }
     }
 
-    function yY(YY) {
-      return YY.achSets.filter((YY => YY.achScope !== HY.bb && YY.achUnlocked > 0)).sort(((YY, QY) => QY.achUnlocked - YY.achUnlocked || QY.achUnlocked / QY.achTotal - YY.achUnlocked / YY.achTotal))
+    function HO(OO) {
+      return OO.achSets.filter((OO => OO.achScope !== LO.ib && OO.achUnlocked > 0)).sort(((OO, yO) => yO.achUnlocked - OO.achUnlocked || yO.achUnlocked / yO.achTotal - OO.achUnlocked / OO.achTotal))
     }
-    const pY = 4;
+    const QO = 4;
 
-    function ZY(YY) {
-      return YY > pY + 1 ? pY : YY
+    function hO(OO) {
+      return OO > QO + 1 ? QO : OO
     }
 
-    function fY(YY) {
-      return YY.achRecent.filter((QY => null === QY.achKey || !YY.achShowcase.includes(QY.achKey)))
+    function VO(OO) {
+      return OO.achRecent.filter((yO => null === yO.achKey || !OO.achShowcase.includes(yO.achKey)))
     }
   },
-  54730: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      LegacyPlayerProfileAchievements: () => mY,
-      default: () => LY
+  54360: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      LegacyPlayerProfileAchievements: () => fO,
+      default: () => FO
     });
-    bY(54708), bY(41250);
-    var lY = bY(64),
-      HY = bY(41301),
-      vY = bY(1517),
-      qY = bY(43671),
-      BY = bY(43683),
-      VY = bY(43680),
-      yY = (bY(54716), bY(1776)),
-      pY = bY(43572),
-      ZY = bY(44828),
-      fY = bY(1621),
-      CY = bY(41292),
-      oY = bY(1418);
+    EO(54343), EO(40928);
+    var kO = EO(58),
+      LO = EO(40977),
+      zO = EO(1358),
+      nO = EO(43362),
+      dO = EO(43371),
+      BO = EO(43368),
+      HO = (EO(54350), EO(1631)),
+      QO = EO(43279),
+      hO = EO(44487),
+      VO = EO(1461),
+      tO = EO(40967),
+      gO = EO(1265);
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        player: QY,
-        own: bY,
-        openOnKey: lY
-      } = YY;
-      const HY = (0, CY.h)({
-        ...(0, CY.e)(QY),
+        player: yO,
+        own: EO,
+        openOnKey: kO
+      } = OO;
+      const LO = (0, tO.f)({
+        ...(0, tO.c)(yO),
         achAll: !0
       });
-      return (0, oY.jsx)(xY, {
-        name: QY.name,
-        state: HY,
-        own: bY,
-        openOnKey: lY
+      return (0, gO.jsx)(bO, {
+        name: yO.name,
+        state: LO,
+        own: EO,
+        openOnKey: kO
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        name: QY,
-        state: bY,
-        own: lY = null,
-        openOnKey: HY = null
-      } = YY;
+        name: yO,
+        state: EO,
+        own: kO = null,
+        openOnKey: LO = null
+      } = OO;
       const {
-        t: BY
-      } = (0, vY.B)(), yY = (0, pY.d)(), CY = "loaded" === bY.status ? bY.response : null, FY = (0, VY.f)(CY, lY), {
-        snapshot: xY
-      } = FY, KY = {
-        claims: FY.claims,
-        saveShowcase: FY.saveShowcase,
-        rarities: yY,
+        t: dO
+      } = (0, zO.B)(), HO = (0, QO.b)(), tO = "loaded" === EO.status ? EO.response : null, wO = (0, BO.g)(tO, kO), {
+        snapshot: bO
+      } = wO, DO = {
+        claims: wO.claims,
+        saveShowcase: wO.saveShowcase,
+        rarities: HO,
         friends: null
       };
-      return (0, oY.jsxs)("div", {
+      return (0, gO.jsxs)("div", {
         className: "PlayerAchievementsCabinet",
-        children: [(0, oY.jsx)(fY.e, {
-          children: BY("achievements:playerAchievements", {
-            name: QY
+        children: [(0, gO.jsx)(VO.c, {
+          children: dO("achievements:playerAchievements", {
+            name: yO
           })
-        }), xY && (0, oY.jsx)("div", {
+        }), bO && (0, gO.jsx)("div", {
           className: "PlayerAchievementsCabinetLevel",
-          children: (0, oY.jsx)(qY.d, {
-            level: xY.level
+          children: (0, gO.jsx)(nO.d, {
+            level: bO.level
           })
-        }), "loading" === bY.status && (0, oY.jsx)("div", {
+        }), "loading" === EO.status && (0, gO.jsx)("div", {
           className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === bY.status || CY && !xY) && (0, oY.jsx)("div", {
+        }), ("failed" === EO.status || tO && !bO) && (0, gO.jsx)("div", {
           className: "PlayerAchievementsCabinetNote",
-          children: BY("achievements:loadFailed")
-        }), xY && (0, oY.jsx)(ZY.d, {
-          snapshot: xY,
-          context: KY,
-          openOnKey: HY
+          children: dO("achievements:loadFailed")
+        }), bO && (0, gO.jsx)(hO.d, {
+          snapshot: bO,
+          context: DO,
+          openOnKey: LO
         })]
       })
     }
-    var KY = bY(43628),
-      eY = bY(41254),
-      DY = bY(41278),
-      GY = bY(41294),
-      AY = bY(54723);
+    var DO = EO(43330),
+      UO = EO(40932),
+      RO = EO(40957),
+      KO = EO(40973),
+      cO = EO(54355);
 
-    function LY(YY) {
+    function FO(OO) {
       let {
-        player: QY,
-        isOwnProfile: bY
-      } = YY;
-      const lY = (0, CY.h)((0, CY.e)(QY));
-      return (0, oY.jsx)(mY, {
-        state: lY,
-        isOwnProfile: bY,
-        onClaim: BY.c,
-        onSeeAll: YY => {
-          ! function(YY, QY) {
-            let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-            yY.NotificationProvider.showCustomPopup({
-              body: (0, oY.jsx)(FY, {
-                player: YY,
-                own: QY,
-                openOnKey: bY
+        player: yO,
+        isOwnProfile: EO
+      } = OO;
+      const kO = (0, tO.f)((0, tO.c)(yO));
+      return (0, gO.jsx)(fO, {
+        state: kO,
+        isOwnProfile: EO,
+        onClaim: dO.c,
+        onSeeAll: OO => {
+          ! function(OO, yO) {
+            let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+            HO.NotificationProvider.showCustomPopup({
+              body: (0, gO.jsx)(wO, {
+                player: OO,
+                own: yO,
+                openOnKey: EO
               }),
               middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
             })
-          }(QY, bY ? VY.b : null, YY)
+          }(yO, EO ? BO.b : null, OO)
         }
       })
     }
 
-    function mY(YY) {
-      var QY;
+    function fO(OO) {
+      var yO;
       let {
-        state: bY,
-        isOwnProfile: lY,
-        onClaim: HY,
-        onSeeAll: qY
-      } = YY;
+        state: EO,
+        isOwnProfile: kO,
+        onClaim: LO,
+        onSeeAll: nO
+      } = OO;
       const {
-        t: BY
-      } = (0, vY.B)(), VY = "loaded" === bY.status ? bY.response.achView : void 0;
-      if (null === VY || VY && !(0, GY.n)(VY, lY)) return null;
-      const yY = "loaded" === bY.status && lY ? bY.response.achOwnClaimable : null;
-      return (0, oY.jsxs)("section", {
+        t: dO
+      } = (0, zO.B)(), BO = "loaded" === EO.status ? EO.response.achView : void 0;
+      if (null === BO || BO && !(0, KO.n)(BO, kO)) return null;
+      const HO = "loaded" === EO.status && kO ? EO.response.achOwnClaimable : null;
+      return (0, gO.jsxs)("section", {
         className: "PlayerProfileAchievements",
-        children: [(0, oY.jsx)("h2", {
+        children: [(0, gO.jsx)("h2", {
           className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: BY("achievements:tab")
-        }), "loading" === bY.status && (0, oY.jsx)("div", {
+          children: dO("achievements:tab")
+        }), "loading" === EO.status && (0, gO.jsx)("div", {
           className: "PlayerProfileAchievementsLoading"
-        }), "failed" === bY.status && (0, oY.jsx)("div", {
+        }), "failed" === EO.status && (0, gO.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: BY("achievements:loadFailed")
-        }), VY && ((null !== (QY = VY.achXp) && void 0 !== QY ? QY : 0) > 0 || (0, GY.j)(VY) ? (0, oY.jsx)(PY, {
-          view: VY,
-          isOwnProfile: lY,
-          claim: yY && (0, GY.e)(yY),
-          onClaim: HY,
-          onSeeAll: qY
-        }) : (0, oY.jsx)("div", {
+          children: dO("achievements:loadFailed")
+        }), BO && ((null !== (yO = BO.achXp) && void 0 !== yO ? yO : 0) > 0 || (0, KO.l)(BO) ? (0, gO.jsx)(GO, {
+          view: BO,
+          isOwnProfile: kO,
+          claim: HO && (0, KO.f)(HO),
+          onClaim: LO,
+          onSeeAll: nO
+        }) : (0, gO.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: BY("achievements:noRecordYet")
+          children: dO("achievements:noRecordYet")
         }))]
       })
     }
 
-    function PY(YY) {
-      var QY;
+    function GO(OO) {
+      var yO;
       let {
-        view: bY,
-        isOwnProfile: BY,
-        claim: VY,
-        onClaim: yY,
-        onSeeAll: pY
-      } = YY;
+        view: EO,
+        isOwnProfile: dO,
+        claim: BO,
+        onClaim: HO,
+        onSeeAll: QO
+      } = OO;
       const {
-        t: ZY,
-        selectedLanguage: fY
-      } = (0, vY.B)(), [CY, FY] = (0, lY.useState)(!1), xY = (0, eY.j)(bY.achShowcase), LY = (0, GY.h)(bY), mY = (0, GY.f)(LY.length), PY = (0, GY.c)(bY);
-      return (0, oY.jsxs)("div", {
+        t: hO,
+        selectedLanguage: VO
+      } = (0, zO.B)(), [tO, wO] = (0, kO.useState)(!1), bO = (0, UO.m)(EO.achShowcase), FO = (0, KO.j)(EO), fO = (0, KO.i)(FO.length), GO = (0, KO.e)(EO);
+      return (0, gO.jsxs)("div", {
         className: "PlayerProfileAchievementsBody",
-        children: [HY.c && (0, oY.jsx)(qY.d, {
-          level: (0, HY.f)(null !== (QY = bY.achXp) && void 0 !== QY ? QY : 0),
-          totalXp: BY ? bY.achXp : void 0
-        }), VY && (0, oY.jsx)(AY.c, {
-          claim: VY,
-          onClaim: yY
-        }), (xY.length > 0 || BY) && (0, oY.jsxs)("div", {
+        children: [LO.b && (0, gO.jsx)(nO.d, {
+          level: (0, LO.j)(null !== (yO = EO.achXp) && void 0 !== yO ? yO : 0),
+          totalXp: dO ? EO.achXp : void 0
+        }), BO && (0, gO.jsx)(cO.e, {
+          claim: BO,
+          onClaim: HO
+        }), (bO.length > 0 || dO) && (0, gO.jsxs)("div", {
           className: "PlayerProfileAchievementsPennant",
-          children: [(0, oY.jsx)(eY.d, {
-            showcase: xY,
-            showsEmptySlots: BY,
-            onPick: pY
-          }), BY && 0 === xY.length && (0, oY.jsx)("div", {
+          children: [(0, gO.jsx)(UO.e, {
+            showcase: bO,
+            showsEmptySlots: dO,
+            onPick: QO
+          }), dO && 0 === bO.length && (0, gO.jsx)("div", {
             className: "PlayerProfileAchievementsNote",
-            children: ZY("achievements:showcaseHint")
+            children: hO("achievements:showcaseHint")
           })]
-        }), LY.length > 0 && (0, oY.jsx)("div", {
+        }), FO.length > 0 && (0, gO.jsx)("div", {
           className: "PlayerProfileAchievementsSets",
-          children: (CY ? LY : LY.slice(0, mY)).map((YY => (0, oY.jsxs)("div", {
+          children: (tO ? FO : FO.slice(0, fO)).map((OO => (0, gO.jsxs)("div", {
             className: "PlayerProfileAchievementsSet",
-            children: [(0, oY.jsx)("span", {
+            children: [(0, gO.jsx)("span", {
               className: "PlayerProfileAchievementsSetName",
-              children: (0, DY.B)(ZY, YY.achScope)
-            }), (0, oY.jsx)(KY.c, {
-              value: YY.achUnlocked,
-              target: YY.achTotal,
+              children: (0, RO.x)(hO, OO.achScope)
+            }), (0, gO.jsx)(DO.b, {
+              value: OO.achUnlocked,
+              target: OO.achTotal,
               compact: !0
             })]
-          }, YY.achScope)))
-        }), mY < LY.length && (0, oY.jsx)("button", {
+          }, OO.achScope)))
+        }), fO < FO.length && (0, gO.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsMore",
-          "aria-expanded": CY,
+          "aria-expanded": tO,
           onClick: () => {
-            FY(!CY)
+            wO(!tO)
           },
-          children: CY ? ZY("achievements:showLess") : ZY("achievements:moreGames", {
-            count: (LY.length - mY).toLocaleString(fY.code)
+          children: tO ? hO("achievements:showLess") : hO("achievements:moreGames", {
+            count: (FO.length - fO).toLocaleString(VO.code)
           })
-        }), PY.length > 0 && (0, oY.jsxs)("div", {
+        }), GO.length > 0 && (0, gO.jsxs)("div", {
           className: "PlayerProfileAchievementsRecent",
-          children: [(0, oY.jsx)("span", {
+          children: [(0, gO.jsx)("span", {
             className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: ZY("achievements:latest")
-          }), PY.map(((YY, QY) => {
-            var bY;
-            return (0, oY.jsx)(eY.f, {
-              unlock: YY,
+            children: hO("achievements:latest")
+          }), GO.map(((OO, yO) => {
+            var EO;
+            return (0, gO.jsx)(UO.i, {
+              unlock: OO,
               onPick: () => {
-                pY(YY.achKey)
+                QO(OO.achKey)
               }
-            }, null !== (bY = YY.achKey) && void 0 !== bY ? bY : `secret${QY}`)
+            }, null !== (EO = OO.achKey) && void 0 !== EO ? EO : `secret${yO}`)
           }))]
-        }), (0, oY.jsx)("button", {
+        }), (0, gO.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsSeeAll",
           onClick: () => {
-            pY(null)
+            QO(null)
           },
-          children: ZY("achievements:seeAll")
+          children: hO("achievements:seeAll")
         })]
       })
     }
   },
-  12062: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY,
-      h: () => VY
+  11824: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO,
+      g: () => BO
     });
-    var lY = bY(16),
-      HY = bY(1765),
-      vY = bY(105);
-    const qY = {
+    var kO = EO(21),
+      LO = EO(1611),
+      zO = EO(92);
+    const nO = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -512,38 +512,38 @@ export const modules = {
       }
     };
 
-    function BY() {
-      return (0, vY.isMobile)() && "function" === typeof navigator.vibrate
+    function dO() {
+      return (0, zO.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const VY = new class {
-      constructor(YY) {
-        this.deps = YY, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const BO = new class {
+      constructor(OO) {
+        this.deps = OO, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(YY, QY) {
-        var bY;
+      play(OO, yO) {
+        var EO;
         if (!this.deps.enabled()) return;
-        const lY = qY[YY],
-          HY = null !== QY && void 0 !== QY ? QY : lY.pattern;
-        if (null === HY) return void console.warn("No vibration pattern for", YY);
-        const vY = this.deps.now();
-        vY - this.lastAnyAt < 40 && lY.priority < this.playingPriority || vY - (null !== (bY = this.lastAt.get(YY)) && void 0 !== bY ? bY : -1 / 0) < lY.minGapMs || vY < this.playingUntil && lY.priority < this.playingPriority || (this.lastAt.set(YY, vY), this.lastAnyAt = vY, this.playingUntil = vY + HY.reduce(((YY, QY) => YY + QY), 0), this.playingPriority = lY.priority, this.deps.vibrate(HY))
+        const kO = nO[OO],
+          LO = null !== yO && void 0 !== yO ? yO : kO.pattern;
+        if (null === LO) return void console.warn("No vibration pattern for", OO);
+        const zO = this.deps.now();
+        zO - this.lastAnyAt < 40 && kO.priority < this.playingPriority || zO - (null !== (EO = this.lastAt.get(OO)) && void 0 !== EO ? EO : -1 / 0) < kO.minGapMs || zO < this.playingUntil && kO.priority < this.playingPriority || (this.lastAt.set(OO, zO), this.lastAnyAt = zO, this.playingUntil = zO + LO.reduce(((OO, yO) => OO + yO), 0), this.playingPriority = kO.priority, this.deps.vibrate(LO))
       }
     }({
-      vibrate: YY => {
-        navigator.vibrate([...YY])
+      vibrate: OO => {
+        navigator.vibrate([...OO])
       },
       now: () => performance.now(),
-      enabled: () => BY() && lY.d.get("isTouchScreen") && lY.d.get("clientEscMenuOptions").vibration && !(0, HY.g)()
+      enabled: () => dO() && kO.e.get("isTouchScreen") && kO.e.get("clientEscMenuOptions").vibration && !(0, LO.f)()
     })
   },
-  38588: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => lY
+  38300: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO
     });
-    const lY = 10
+    const kO = 10
   },
-  54716: () => {},
-  54708: () => {}
+  54350: () => {},
+  54343: () => {}
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

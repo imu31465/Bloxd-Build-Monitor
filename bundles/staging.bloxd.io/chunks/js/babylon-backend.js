@@ -1,46 +1,46 @@
 export const id = 0;
 export const ids = [0];
 export const modules = {
-  65494: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      addBabylonLights: () => yb,
-      createSceneParticleSystem: () => Cb,
-      default: () => Fb
+  65037: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      addBabylonLights: () => HE,
+      createSceneParticleSystem: () => tE,
+      default: () => wE
     });
-    var lY = bY(65498),
-      HY = (bY(42570), bY(44719), bY(43059), bY(65504)),
-      vY = bY(42991),
-      qY = bY(42996),
-      BY = bY(65511),
-      VY = bY(65519),
-      yY = bY(43940),
-      pY = (bY(44735), bY(65536)),
-      ZY = bY(65525),
-      fY = bY(43893);
-    const CY = new Map([
-      [0, fY.e.ALPHA_ONEONE],
-      [1, fY.e.ALPHA_COMBINE],
-      [2, fY.e.ALPHA_ADD],
-      [3, fY.e.ALPHA_MULTIPLY],
-      [-1, fY.e.ALPHA_SUBTRACT]
+    var kO = EO(65042),
+      LO = (EO(42200), EO(44382), EO(42706), EO(65049)),
+      zO = EO(42645),
+      nO = EO(42652),
+      dO = EO(65055),
+      BO = EO(65063),
+      HO = EO(43639),
+      QO = (EO(44397), EO(65091)),
+      hO = EO(65075),
+      VO = EO(43589);
+    const tO = new Map([
+      [0, VO.b.ALPHA_ONEONE],
+      [1, VO.b.ALPHA_COMBINE],
+      [2, VO.b.ALPHA_ADD],
+      [3, VO.b.ALPHA_MULTIPLY],
+      [-1, VO.b.ALPHA_SUBTRACT]
     ]);
 
-    function oY(YY) {
-      var QY;
-      return null !== (QY = CY.get(YY)) && void 0 !== QY ? QY : YY
+    function gO(OO) {
+      var yO;
+      return null !== (yO = tO.get(OO)) && void 0 !== yO ? yO : OO
     }
-    const FY = [3, 2],
-      xY = new Map;
+    const wO = [3, 2],
+      bO = new Map;
 
-    function KY(YY) {
-      if (4 === YY) return FY;
-      let QY = xY.get(YY);
-      return QY || (QY = [YY], xY.set(YY, QY)), QY
+    function DO(OO) {
+      if (4 === OO) return wO;
+      let yO = bO.get(OO);
+      return yO || (yO = [OO], bO.set(OO, yO)), yO
     }
-    var eY = bY(42448);
-    const DY = 16,
-      GY = 256,
-      AY = {
+    var UO = EO(42085);
+    const RO = 16,
+      KO = 256,
+      cO = {
         position: 0,
         time: 3,
         direction: 4,
@@ -49,8 +49,8 @@ export const modules = {
         seed: 9,
         colour: 12
       },
-      LY = 256,
-      mY = {
+      FO = 256,
+      fO = {
         gravity: 0,
         colorCount: 3,
         colorDead: 4,
@@ -60,32 +60,32 @@ export const modules = {
         colorPositions: 12,
         color1: 28,
         color2: 92,
-        kF: 156,
+        Lb: 156,
         remap: 220
       },
-      PY = [mY.colorCount, mY.velocityCount, mY.remapCount, mY.ramp],
-      rY = "gpuParticles",
-      jY = "gpuParticlesSummed",
-      cY = mY,
-      hY = YY => YY / 4,
-      wY = (YY, QY, bY, lY) => Array.from({
-        length: QY
-      }, ((HY, vY) => `(${((YY,QY,bY)=>0===QY?`${YY} < 1`:QY===bY-1?`${YY} >= ${QY}`:`${YY} == ${QY}`)(YY,vY,QY)} ? ${bY(vY)} : ${lY})`)).join("\n\t\t+ "),
-      dY = (YY, QY, bY) => `vec4 ${YY}(int i) {\n\treturn ${wY("i",bY,(YY=>`gpuParticleSystem[${QY+YY}]`),"vec4(0.0)")};\n}\n`,
-      gY = `\n${dY("colorPositionsAt",hY(cY.colorPositions),4)}\n${dY("color1At",hY(cY.color1),DY)}\n${dY("color2At",hY(cY.color2),DY)}\n${dY("velocityAt",hY(cY.kF),DY)}\n${dY("remapStopAt",hY(cY.remap),DY)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${wY("j",4,(YY=>`v[${YY}]`),"0.0")};\n}\n`,
-      zY = (YY, QY, bY, lY) => YY ? `${bY}(${lY})` : `gpuParticleSystem[${QY} + ${lY}]`,
-      iY = YY => `gpuParticleSystem[${YY>>2}].${"xyzw"[3&YY]}`,
-      uY = YY => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS 16\n#define COLOR_POSITIONS ${hY(cY.colorPositions)}\n#define COLOR1 ${hY(cY.color1)}\n#define COLOR2 ${hY(cY.color2)}\n#define VELOCITY ${hY(cY.kF)}\n#define REMAP ${hY(cY.remap)}\n#define RECORDS_PER_ROW 256\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[71];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${iY(cY.gravity)}, ${iY(cY.gravity+1)}, ${iY(cY.gravity+2)}); }\nint colorCount() { return int(${iY(cY.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${hY(cY.colorDead)}]; }\nint velocityCount() { return int(${iY(cY.velocityCount)}); }\nint remapCount() { return int(${iY(cY.remapCount)}); }\n${YY?gY:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${YY?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${zY(YY,"COLOR1","color1At","i")}, ${zY(YY,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${zY(YY,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${zY(YY,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${zY(YY,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${zY(YY,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${zY(YY,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${zY(YY,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${zY(YY,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
-      OY = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
-    eY.c.ShadersStore[`${rY}VertexShader`] = uY(!1), eY.c.ShadersStore[`${rY}PixelShader`] = OY, eY.c.ShadersStore[`${jY}VertexShader`] = uY(!0), eY.c.ShadersStore[`${jY}PixelShader`] = OY;
-    const WY = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
-      tY = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
-    var EY = bY(42597);
-    class UY {
-      constructor(YY) {
-        this.capacity = YY, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
-        const QY = Math.max(1, YY);
-        this.records = new Float32Array(16 * QY), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(QY).fill(-1 / 0)
+      GO = [fO.colorCount, fO.velocityCount, fO.remapCount, fO.ramp],
+      ZO = "gpuParticles",
+      vO = "gpuParticlesSummed",
+      JO = fO,
+      pO = OO => OO / 4,
+      mO = (OO, yO, EO, kO) => Array.from({
+        length: yO
+      }, ((LO, zO) => `(${((OO,yO,EO)=>0===yO?`${OO} < 1`:yO===EO-1?`${OO} >= ${yO}`:`${OO} == ${yO}`)(OO,zO,yO)} ? ${EO(zO)} : ${kO})`)).join("\n\t\t+ "),
+      jO = (OO, yO, EO) => `vec4 ${OO}(int i) {\n\treturn ${mO("i",EO,(OO=>`gpuParticleSystem[${yO+OO}]`),"vec4(0.0)")};\n}\n`,
+      sO = `\n${jO("colorPositionsAt",pO(JO.colorPositions),4)}\n${jO("color1At",pO(JO.color1),RO)}\n${jO("color2At",pO(JO.color2),RO)}\n${jO("velocityAt",pO(JO.Lb),RO)}\n${jO("remapStopAt",pO(JO.remap),RO)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${mO("j",4,(OO=>`v[${OO}]`),"0.0")};\n}\n`,
+      oO = (OO, yO, EO, kO) => OO ? `${EO}(${kO})` : `gpuParticleSystem[${yO} + ${kO}]`,
+      iO = OO => `gpuParticleSystem[${OO>>2}].${"xyzw"[3&OO]}`,
+      lO = OO => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS 16\n#define COLOR_POSITIONS ${pO(JO.colorPositions)}\n#define COLOR1 ${pO(JO.color1)}\n#define COLOR2 ${pO(JO.color2)}\n#define VELOCITY ${pO(JO.Lb)}\n#define REMAP ${pO(JO.remap)}\n#define RECORDS_PER_ROW 256\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[71];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${iO(JO.gravity)}, ${iO(JO.gravity+1)}, ${iO(JO.gravity+2)}); }\nint colorCount() { return int(${iO(JO.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${pO(JO.colorDead)}]; }\nint velocityCount() { return int(${iO(JO.velocityCount)}); }\nint remapCount() { return int(${iO(JO.remapCount)}); }\n${OO?sO:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${OO?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${oO(OO,"COLOR1","color1At","i")}, ${oO(OO,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${oO(OO,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${oO(OO,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${oO(OO,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${oO(OO,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${oO(OO,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${oO(OO,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${oO(OO,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
+      TO = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
+    UO.e.ShadersStore[`${ZO}VertexShader`] = lO(!1), UO.e.ShadersStore[`${ZO}PixelShader`] = TO, UO.e.ShadersStore[`${vO}VertexShader`] = lO(!0), UO.e.ShadersStore[`${vO}PixelShader`] = TO;
+    const uO = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
+      qO = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
+    var xO = EO(42229);
+    class NO {
+      constructor(OO) {
+        this.capacity = OO, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
+        const yO = Math.max(1, OO);
+        this.records = new Float32Array(16 * yO), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(yO).fill(-1 / 0)
       }
       restart() {
         this.cursor = 0, this.highWater = 0
@@ -93,30 +93,30 @@ export const modules = {
       clear() {
         this.deaths.fill(-1 / 0), this.restart(), this.uploadFrom = -1, this.wrapTo = 0
       }
-      freeSlot(YY) {
-        const QY = this.capacity;
-        for (let bY = 0; bY < QY; bY++) {
-          const bY = this.cursor;
-          if (this.cursor = bY + 1 === QY ? 0 : bY + 1, this.deaths[bY] <= YY) return bY
+      freeSlot(OO) {
+        const yO = this.capacity;
+        for (let EO = 0; EO < yO; EO++) {
+          const EO = this.cursor;
+          if (this.cursor = EO + 1 === yO ? 0 : EO + 1, this.deaths[EO] <= OO) return EO
         }
         return -1
       }
-      written(YY, QY) {
-        this.deaths[YY] = QY, YY >= this.highWater && (this.highWater = YY + 1), this.uploadFrom < 0 ? (this.uploadFrom = YY, this.uploadTo = YY + 1) : YY >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, YY + 1) : this.wrapTo = Math.max(this.wrapTo, YY + 1)
+      written(OO, yO) {
+        this.deaths[OO] = yO, OO >= this.highWater && (this.highWater = OO + 1), this.uploadFrom < 0 ? (this.uploadFrom = OO, this.uploadTo = OO + 1) : OO >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, OO + 1) : this.wrapTo = Math.max(this.wrapTo, OO + 1)
       }
-      shiftTimes(YY) {
-        const QY = this.records,
-          bY = 16 * this.highWater;
-        for (let lY = AY.time; lY < bY; lY += 16) QY[lY] -= YY;
+      shiftTimes(OO) {
+        const yO = this.records,
+          EO = 16 * this.highWater;
+        for (let kO = cO.time; kO < EO; kO += 16) yO[kO] -= OO;
         this.highWater > 0 && (this.uploadFrom = 0, this.uploadTo = this.highWater, this.wrapTo = 0)
       }
-      takeUploads(YY) {
-        this.uploadFrom >= 0 && (YY(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && YY(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
+      takeUploads(OO) {
+        this.uploadFrom >= 0 && (OO(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && OO(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
       }
-      liveCount(YY) {
-        let QY = 0;
-        for (let bY = 0; bY < this.highWater; bY++) this.deaths[bY] > YY && QY++;
-        return QY
+      liveCount(OO) {
+        let yO = 0;
+        for (let EO = 0; EO < this.highWater; EO++) this.deaths[EO] > OO && yO++;
+        return yO
       }
       drawCount() {
         return this.highWater
@@ -125,105 +125,105 @@ export const modules = {
         return this.cursor < this.highWater ? this.cursor : 0
       }
     }
-    var NY = bY(65522),
-      IY = bY(65528);
-    class sY {
+    var IO = EO(65066),
+      YO = EO(65083);
+    class XO {
       constructor() {
-        this.particleEmitterType = new IY.b, this.texture = null, this.blendMode = 0, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = qY.l.Zero(), this.worldOffset = new qY.l(0, 0, 0), this.color1 = new vY.g(1, 1, 1, 1), this.color2 = new vY.g(1, 1, 1, 1), this.colorDead = new vY.g(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
+        this.particleEmitterType = new YO.e, this.texture = null, this.blendMode = 0, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = nO.m.Zero(), this.worldOffset = new nO.m(0, 0, 0), this.color1 = new zO.f(1, 1, 1, 1), this.color2 = new zO.f(1, 1, 1, 1), this.colorDead = new zO.f(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
       }
       get direction1() {
-        var YY;
-        return null !== (YY = nY(this).direction1) && void 0 !== YY ? YY : qY.l.Zero()
+        var OO;
+        return null !== (OO = aO(this).direction1) && void 0 !== OO ? OO : nO.m.Zero()
       }
-      set direction1(YY) {
-        const QY = nY(this);
-        QY.direction1 && (QY.direction1 = YY)
+      set direction1(OO) {
+        const yO = aO(this);
+        yO.direction1 && (yO.direction1 = OO)
       }
       get direction2() {
-        var YY;
-        return null !== (YY = nY(this).direction2) && void 0 !== YY ? YY : qY.l.Zero()
+        var OO;
+        return null !== (OO = aO(this).direction2) && void 0 !== OO ? OO : nO.m.Zero()
       }
-      set direction2(YY) {
-        const QY = nY(this);
-        QY.direction2 && (QY.direction2 = YY)
+      set direction2(OO) {
+        const yO = aO(this);
+        yO.direction2 && (yO.direction2 = OO)
       }
       get minEmitBox() {
-        var YY;
-        return null !== (YY = nY(this).minEmitBox) && void 0 !== YY ? YY : qY.l.Zero()
+        var OO;
+        return null !== (OO = aO(this).minEmitBox) && void 0 !== OO ? OO : nO.m.Zero()
       }
-      set minEmitBox(YY) {
-        const QY = nY(this);
-        QY.minEmitBox && (QY.minEmitBox = YY)
+      set minEmitBox(OO) {
+        const yO = aO(this);
+        yO.minEmitBox && (yO.minEmitBox = OO)
       }
       get maxEmitBox() {
-        var YY;
-        return null !== (YY = nY(this).maxEmitBox) && void 0 !== YY ? YY : qY.l.Zero()
+        var OO;
+        return null !== (OO = aO(this).maxEmitBox) && void 0 !== OO ? OO : nO.m.Zero()
       }
-      set maxEmitBox(YY) {
-        const QY = nY(this);
-        QY.maxEmitBox && (QY.maxEmitBox = YY)
+      set maxEmitBox(OO) {
+        const yO = aO(this);
+        yO.maxEmitBox && (yO.maxEmitBox = OO)
       }
-      createBoxEmitter(YY, QY, bY, lY) {
-        const HY = new IY.b;
-        return this.particleEmitterType = HY, HY.direction1 = YY, HY.direction2 = QY, HY.minEmitBox = bY, HY.maxEmitBox = lY, HY
+      createBoxEmitter(OO, yO, EO, kO) {
+        const LO = new YO.e;
+        return this.particleEmitterType = LO, LO.direction1 = OO, LO.direction2 = yO, LO.minEmitBox = EO, LO.maxEmitBox = kO, LO
       }
-      addColorGradient(YY, QY, bY) {
-        return this.colorGradients ??= [], this.colorGradients.push(new NY.b(YY, QY, bY)), this.colorGradients.sort(MY), this
+      addColorGradient(OO, yO, EO) {
+        return this.colorGradients ??= [], this.colorGradients.push(new IO.b(OO, yO, EO)), this.colorGradients.sort(CO), this
       }
-      removeColorGradient(YY) {
-        return aY(this.colorGradients, YY), this
+      removeColorGradient(OO) {
+        return PO(this.colorGradients, OO), this
       }
       getColorGradients() {
         return this.colorGradients
       }
-      addVelocityGradient(YY, QY, bY) {
-        return this.velocityGradients ??= [], this.velocityGradients.push(new NY.i(YY, QY, bY)), this.velocityGradients.sort(MY), this
+      addVelocityGradient(OO, yO, EO) {
+        return this.velocityGradients ??= [], this.velocityGradients.push(new IO.h(OO, yO, EO)), this.velocityGradients.sort(CO), this
       }
       getVelocityGradients() {
         return this.velocityGradients
       }
-      addColorRemapGradient(YY, QY, bY) {
-        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new NY.i(YY, QY, bY)), this.colorRemapGradients.sort(MY), this
+      addColorRemapGradient(OO, yO, EO) {
+        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new IO.h(OO, yO, EO)), this.colorRemapGradients.sort(CO), this
       }
       getColorRemapGradients() {
         return this.colorRemapGradients
       }
-      addRampGradient(YY, QY) {
-        return this.rampGradients ??= [], this.rampGradients.push(new NY.e(YY, QY)), this.rampGradients.sort(MY), this
+      addRampGradient(OO, yO) {
+        return this.rampGradients ??= [], this.rampGradients.push(new IO.f(OO, yO)), this.rampGradients.sort(CO), this
       }
-      removeRampGradient(YY) {
-        return aY(this.rampGradients, YY), this
+      removeRampGradient(OO) {
+        return PO(this.rampGradients, OO), this
       }
       getRampGradients() {
         return this.rampGradients
       }
     }
 
-    function nY(YY) {
-      return YY.particleEmitterType
+    function aO(OO) {
+      return OO.particleEmitterType
     }
 
-    function MY(YY, QY) {
-      return YY.gradient < QY.gradient ? -1 : YY.gradient > QY.gradient ? 1 : 0
+    function CO(OO, yO) {
+      return OO.gradient < yO.gradient ? -1 : OO.gradient > yO.gradient ? 1 : 0
     }
 
-    function aY(YY, QY) {
-      const bY = YY ? YY.findIndex((YY => YY.gradient === QY)) : -1;
-      bY >= 0 && YY.splice(bY, 1)
+    function PO(OO, yO) {
+      const EO = OO ? OO.findIndex((OO => OO.gradient === yO)) : -1;
+      EO >= 0 && OO.splice(EO, 1)
     }
-    class XY extends sY {
-      constructor(YY, QY, bY) {
-        super(), this.name = YY, this.host = bY, this.onDispose = TY, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = qY.l.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.Sf = !1, this.emitterMatrix = new qY.e, this.inverseEmitterMatrix = new qY.e, this.spawned = {
-          position: new qY.l,
-          direction: new qY.l
-        }, this.ring = new UY(QY)
+    class rO extends XO {
+      constructor(OO, yO, EO) {
+        super(), this.name = OO, this.host = EO, this.onDispose = WO, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = nO.m.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.zt = !1, this.emitterMatrix = new nO.c, this.inverseEmitterMatrix = new nO.c, this.spawned = {
+          position: new nO.m,
+          direction: new nO.m
+        }, this.ring = new NO(yO)
       }
       get emitter() {
         return this.emitterValue
       }
-      set emitter(YY) {
-        var QY;
-        null === (QY = this.emitterDisposed) || void 0 === QY || QY.remove(), this.emitterDisposed = null, this.emitterValue = YY, YY && RY(YY) && (this.emitterDisposed = YY.h_.add((() => {
+      set emitter(OO) {
+        var yO;
+        null === (yO = this.emitterDisposed) || void 0 === yO || yO.remove(), this.emitterDisposed = null, this.emitterValue = OO, OO && AO(OO) && (this.emitterDisposed = OO.T_.add((() => {
           this.emitterDisposed = null, this.dispose()
         })))
       }
@@ -243,12 +243,12 @@ export const modules = {
         return this.started && !this.stopped
       }
       isReady() {
-        return !this.Sf && null !== this.emitterValue && this.host.canDraw(this)
+        return !this.zt && null !== this.emitterValue && this.host.canDraw(this)
       }
       dispose() {
-        var YY;
-        let QY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this.Sf || (this.Sf = !0, null === (YY = this.emitterDisposed) || void 0 === YY || YY.remove(), this.emitterDisposed = null, QY && ((0, yY.o)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
+        var OO;
+        let yO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this.zt || (this.zt = !0, null === (OO = this.emitterDisposed) || void 0 === OO || OO.remove(), this.emitterDisposed = null, yO && ((0, HO.v)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
       }
       reset() {
         this.liveUntil = -1 / 0, this.alive = !1, this.ring.clear()
@@ -256,165 +256,165 @@ export const modules = {
       getActiveCount() {
         return this.ring.liveCount(this.time)
       }
-      animateIfActive(YY) {
-        const QY = this.emitter;
-        return !!QY && !(RY(QY) && !QY.isEnabled()) && this.animate(YY)
+      animateIfActive(OO) {
+        const yO = this.emitter;
+        return !!yO && !(AO(yO) && !yO.isEnabled()) && this.animate(OO)
       }
-      animate(YY) {
+      animate(OO) {
         if (!this.started) return !1;
         if (!this.isReady()) return this.endIfSpent(), !1;
-        const QY = this.updateSpeed * YY;
-        let bY;
-        return this.manualEmitCount > -1 ? (bY = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (bY = this.emitRate * QY | 0, this.newPartsExcess += this.emitRate * QY - bY), this.newPartsExcess > 1 && (bY += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (bY = 0), this.alive = this.liveUntil > this.time, this.time += QY, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), bY > 0 && this.spawn(bY), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
+        const yO = this.updateSpeed * OO;
+        let EO;
+        return this.manualEmitCount > -1 ? (EO = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (EO = this.emitRate * yO | 0, this.newPartsExcess += this.emitRate * yO - EO), this.newPartsExcess > 1 && (EO += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (EO = 0), this.alive = this.liveUntil > this.time, this.time += yO, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), EO > 0 && this.spawn(EO), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
       }
       endIfSpent() {
-        this.started && this.stopped && !this.Sf && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
+        this.started && this.stopped && !this.zt && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
       }
       end() {
-        var YY;
-        return this.started = !1, null === (YY = this.onAnimationEnd) || void 0 === YY || YY.call(this), !!this.Sf || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
+        var OO;
+        return this.started = !1, null === (OO = this.onAnimationEnd) || void 0 === OO || OO.call(this), !!this.zt || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
       }
       hasLiveParticles() {
         return this.liveUntil > this.time
       }
-      drawOffset(YY, QY) {
-        YY[QY] = this.anchor[0] + this.shift[0] + this.worldOffset.x, YY[QY + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, YY[QY + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
+      drawOffset(OO, yO) {
+        OO[yO] = this.anchor[0] + this.shift[0] + this.worldOffset.x, OO[yO + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, OO[yO + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
       }
       drawTime() {
         return this.time - this.epoch
       }
-      vlY(YY, QY) {
-        this.emitterValue && RY(this.emitterValue) ? (this.shift[0] -= YY[0], this.shift[1] -= YY[1], this.shift[2] -= YY[2]) : this.worldOffset.set(-QY[0], -QY[1], -QY[2])
+      AEO(OO, yO) {
+        this.emitterValue && AO(this.emitterValue) ? (this.shift[0] -= OO[0], this.shift[1] -= OO[1], this.shift[2] -= OO[2]) : this.worldOffset.set(-yO[0], -yO[1], -yO[2])
       }
-      spawn(YY) {
-        var QY, bY;
-        const lY = this.emitterValue,
-          HY = RY(lY) ? lY.getWorldMatrix() : qY.e.TranslationToRef(lY.x, lY.y, lY.z, this.emitterMatrix);
-        HY.invertToRef(this.inverseEmitterMatrix);
+      spawn(OO) {
+        var yO, EO;
+        const kO = this.emitterValue,
+          LO = AO(kO) ? kO.getWorldMatrix() : nO.c.TranslationToRef(kO.x, kO.y, kO.z, this.emitterMatrix);
+        LO.invertToRef(this.inverseEmitterMatrix);
         const {
-          position: vY,
-          direction: BY
-        } = this.spawned, VY = this.spawned, yY = this.ring, pY = this.liveUntil <= this.time;
-        pY && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, yY.restart());
+          position: zO,
+          direction: dO
+        } = this.spawned, BO = this.spawned, HO = this.ring, QO = this.liveUntil <= this.time;
+        QO && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, HO.restart());
         const {
-          records: ZY,
-          recordBits: fY
-        } = yY, CY = AY, oY = null === (QY = this.getColorGradients()) || void 0 === QY ? void 0 : QY[0], FY = oY ? oY.color1 : this.color1, xY = oY ? null !== (bY = oY.color2) && void 0 !== bY ? bY : oY.color1 : this.color2;
-        for (let qY = 0; qY < YY; qY++) {
-          const YY = yY.freeSlot(this.time);
-          if (YY < 0) break;
-          const QY = (0, EY.r)(this.minLifeTime, this.maxLifeTime),
-            bY = (0, EY.r)(this.minEmitPower, this.maxEmitPower);
-          this.particleEmitterType.startPositionFunction(HY, vY, VY, !1), this.particleEmitterType.startDirectionFunction(HY, BY, VY, !1, this.inverseEmitterMatrix), 0 === bY ? BY.set(0, 0, 0) : BY.scaleInPlace(bY);
-          const lY = (0, EY.r)(this.minSize, this.maxSize);
-          pY && 0 === qY && (this.anchor[0] = vY.x, this.anchor[1] = vY.y, this.anchor[2] = vY.z);
-          const oY = 16 * YY;
-          ZY[oY + CY.position] = vY.x - this.anchor[0] - this.shift[0], ZY[oY + CY.position + 1] = vY.y - this.anchor[1] - this.shift[1], ZY[oY + CY.position + 2] = vY.z - this.anchor[2] - this.shift[2], ZY[oY + CY.time] = this.time - this.epoch, ZY[oY + CY.direction] = BY.x, ZY[oY + CY.direction + 1] = BY.y, ZY[oY + CY.direction + 2] = BY.z, ZY[oY + CY.lifeTime] = QY, ZY[oY + CY.size] = lY, fY[oY + CY.seed] = 4294967296 * Math.random() >>> 0;
-          const KY = Math.random();
-          ZY[oY + CY.colour] = FY.r + (xY.r - FY.r) * KY, ZY[oY + CY.colour + 1] = FY.g + (xY.g - FY.g) * KY, ZY[oY + CY.colour + 2] = FY.b + (xY.b - FY.b) * KY, ZY[oY + CY.colour + 3] = FY.a + (xY.a - FY.a) * KY;
-          const eY = this.time + QY;
-          eY > this.liveUntil && (this.liveUntil = eY), yY.written(YY, eY)
+          records: hO,
+          recordBits: VO
+        } = HO, tO = cO, gO = null === (yO = this.getColorGradients()) || void 0 === yO ? void 0 : yO[0], wO = gO ? gO.color1 : this.color1, bO = gO ? null !== (EO = gO.color2) && void 0 !== EO ? EO : gO.color1 : this.color2;
+        for (let nO = 0; nO < OO; nO++) {
+          const OO = HO.freeSlot(this.time);
+          if (OO < 0) break;
+          const yO = (0, xO.n)(this.minLifeTime, this.maxLifeTime),
+            EO = (0, xO.n)(this.minEmitPower, this.maxEmitPower);
+          this.particleEmitterType.startPositionFunction(LO, zO, BO, !1), this.particleEmitterType.startDirectionFunction(LO, dO, BO, !1, this.inverseEmitterMatrix), 0 === EO ? dO.set(0, 0, 0) : dO.scaleInPlace(EO);
+          const kO = (0, xO.n)(this.minSize, this.maxSize);
+          QO && 0 === nO && (this.anchor[0] = zO.x, this.anchor[1] = zO.y, this.anchor[2] = zO.z);
+          const gO = 16 * OO;
+          hO[gO + tO.position] = zO.x - this.anchor[0] - this.shift[0], hO[gO + tO.position + 1] = zO.y - this.anchor[1] - this.shift[1], hO[gO + tO.position + 2] = zO.z - this.anchor[2] - this.shift[2], hO[gO + tO.time] = this.time - this.epoch, hO[gO + tO.direction] = dO.x, hO[gO + tO.direction + 1] = dO.y, hO[gO + tO.direction + 2] = dO.z, hO[gO + tO.lifeTime] = yO, hO[gO + tO.size] = kO, VO[gO + tO.seed] = 4294967296 * Math.random() >>> 0;
+          const DO = Math.random();
+          hO[gO + tO.colour] = wO.r + (bO.r - wO.r) * DO, hO[gO + tO.colour + 1] = wO.g + (bO.g - wO.g) * DO, hO[gO + tO.colour + 2] = wO.b + (bO.b - wO.b) * DO, hO[gO + tO.colour + 3] = wO.a + (bO.a - wO.a) * DO;
+          const UO = this.time + yO;
+          UO > this.liveUntil && (this.liveUntil = UO), HO.written(OO, UO)
         }
       }
     }
 
-    function TY() {}
+    function WO() {}
 
-    function RY(YY) {
-      return void 0 !== YY.position
+    function AO(OO) {
+      return void 0 !== OO.position
     }
 
-    function SY(YY, QY, bY, lY) {
-      const HY = mY;
-      QY.fill(0), YY.gravity.toArray(QY, HY.gravity), YY.colorDead.toArray(QY, HY.colorDead), bY[HY.ramp] = YY.useRampGradients ? 1 : 0;
-      const vY = YY.getColorGradients(),
-        qY = bQ(YY, vY, "colour", lY);
-      bY[HY.colorCount] = qY;
-      for (let fY = 0; fY < qY; fY++) {
-        var BY;
-        const YY = vY[lQ(vY, fY)];
-        QY[HY.colorPositions + fY] = YY.gradient, YY.color1.toArray(QY, HY.color1 + 4 * fY), (null !== (BY = YY.color2) && void 0 !== BY ? BY : YY.color1).toArray(QY, HY.color2 + 4 * fY)
+    function eO(OO, yO, EO, kO) {
+      const LO = fO;
+      yO.fill(0), OO.gravity.toArray(yO, LO.gravity), OO.colorDead.toArray(yO, LO.colorDead), EO[LO.ramp] = OO.useRampGradients ? 1 : 0;
+      const zO = OO.getColorGradients(),
+        nO = Ey(OO, zO, "colour", kO);
+      EO[LO.colorCount] = nO;
+      for (let VO = 0; VO < nO; VO++) {
+        var dO;
+        const OO = zO[ky(zO, VO)];
+        yO[LO.colorPositions + VO] = OO.gradient, OO.color1.toArray(yO, LO.color1 + 4 * VO), (null !== (dO = OO.color2) && void 0 !== dO ? dO : OO.color1).toArray(yO, LO.color2 + 4 * VO)
       }
-      const VY = YY.getVelocityGradients(),
-        yY = bQ(YY, VY, "kF", lY);
-      bY[HY.velocityCount] = yY;
-      for (let fY = 0; fY < yY; fY++) qQ(QY, HY.kF + 4 * fY, VY[lQ(VY, fY)]);
-      const pY = YY.useRampGradients ? YY.getColorRemapGradients() : null,
-        ZY = bQ(YY, pY, "colour remap", lY);
-      bY[HY.remapCount] = ZY;
-      for (let fY = 0; fY < ZY; fY++) qQ(QY, HY.remap + 4 * fY, pY[lQ(pY, fY)])
+      const BO = OO.getVelocityGradients(),
+        HO = Ey(OO, BO, "Lb", kO);
+      EO[LO.velocityCount] = HO;
+      for (let VO = 0; VO < HO; VO++) ny(yO, LO.Lb + 4 * VO, BO[ky(BO, VO)]);
+      const QO = OO.useRampGradients ? OO.getColorRemapGradients() : null,
+        hO = Ey(OO, QO, "colour remap", kO);
+      EO[LO.remapCount] = hO;
+      for (let VO = 0; VO < hO; VO++) ny(yO, LO.remap + 4 * VO, QO[ky(QO, VO)])
     }
-    const JY = [];
+    const SO = [];
 
-    function kY(YY, QY) {
-      return YQ(YY, JY), !vQ(JY, QY.key) && (QY.key.length = 0, QY.key.push(...JY), QY.key.length > 0 && function(YY, QY) {
-        for (let bY = 0; bY < GY; bY++) NY.k.GetCurrentGradient(bY / GY, YY, ((YY, QY, bY) => {
-          vY.d.LerpToRef(YY.color, QY.color, bY, QQ)
-        })), QY[4 * bY] = 255 * QQ.r, QY[4 * bY + 1] = 255 * QQ.g, QY[4 * bY + 2] = 255 * QQ.b, QY[4 * bY + 3] = 255
-      }(YY.getRampGradients(), QY.texels), !0)
+    function MO(OO, yO) {
+      return Oy(OO, SO), !zy(SO, yO.key) && (yO.key.length = 0, yO.key.push(...SO), yO.key.length > 0 && function(OO, yO) {
+        for (let EO = 0; EO < KO; EO++) IO.l.GetCurrentGradient(EO / KO, OO, ((OO, yO, EO) => {
+          zO.c.LerpToRef(OO.color, yO.color, EO, yy)
+        })), yO[4 * EO] = 255 * yy.r, yO[4 * EO + 1] = 255 * yy.g, yO[4 * EO + 2] = 255 * yy.b, yO[4 * EO + 3] = 255
+      }(OO.getRampGradients(), yO.texels), !0)
     }
 
-    function YQ(YY, QY) {
-      QY.length = 0;
-      const bY = YY.useRampGradients ? YY.getRampGradients() : null;
-      if (null !== bY && void 0 !== bY && bY.length) {
-        QY.push(bY.length);
-        for (const YY of bY) QY.push(YY.gradient, YY.color.r, YY.color.g, YY.color.b)
+    function Oy(OO, yO) {
+      yO.length = 0;
+      const EO = OO.useRampGradients ? OO.getRampGradients() : null;
+      if (null !== EO && void 0 !== EO && EO.length) {
+        yO.push(EO.length);
+        for (const OO of EO) yO.push(OO.gradient, OO.color.r, OO.color.g, OO.color.b)
       }
     }
-    const QQ = new vY.d;
+    const yy = new zO.c;
 
-    function bQ(YY, QY, bY, lY) {
-      return QY ? QY.length > DY ? (lY(`particleStops:${bY}`, `GPU particles use the first 2 and last 14 of more than 16 ${bY} gradient stops (${YY.name})`), DY) : QY.length : 0
+    function Ey(OO, yO, EO, kO) {
+      return yO ? yO.length > RO ? (kO(`particleStops:${EO}`, `GPU particles use the first 2 and last 14 of more than 16 ${EO} gradient stops (${OO.name})`), RO) : yO.length : 0
     }
 
-    function lQ(YY, QY) {
-      return QY < 2 || YY.length <= DY ? QY : YY.length - DY + QY
+    function ky(OO, yO) {
+      return yO < 2 || OO.length <= RO ? yO : OO.length - RO + yO
     }
-    const HQ = new Float32Array(284);
-    new Uint32Array(HQ.buffer);
+    const Ly = new Float32Array(284);
+    new Uint32Array(Ly.buffer);
 
-    function vQ(YY, QY) {
-      if (YY.length !== QY.length) return !1;
-      for (let bY = 0; bY < YY.length; bY++)
-        if (YY[bY] !== QY[bY]) return !1;
+    function zy(OO, yO) {
+      if (OO.length !== yO.length) return !1;
+      for (let EO = 0; EO < OO.length; EO++)
+        if (OO[EO] !== yO[EO]) return !1;
       return !0
     }
 
-    function qQ(YY, QY, bY) {
-      var lY;
-      YY[QY] = bY.gradient, YY[QY + 1] = bY.factor1, YY[QY + 2] = null !== (lY = bY.factor2) && void 0 !== lY ? lY : bY.factor1
+    function ny(OO, yO, EO) {
+      var kO;
+      OO[yO] = EO.gradient, OO[yO + 1] = EO.factor1, OO[yO + 2] = null !== (kO = EO.factor2) && void 0 !== kO ? kO : EO.factor1
     }
-    class BQ extends XY {
-      constructor(YY, QY, bY, lY) {
-        super(YY, QY, bY), this.renderer = bY, this.KB = lY, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(284), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = {
+    class dy extends rO {
+      constructor(OO, yO, EO, kO) {
+        super(OO, yO, EO), this.renderer = EO, this.TO = kO, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(284), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = {
           key: [],
           texels: new Uint8Array(1024)
-        }, this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (YY, QY) => {
+        }, this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (OO, yO) => {
           const {
-            engine: bY
-          } = this, lY = bY._gl;
-          bY._bindTextureDirectly(lY.TEXTURE_2D, this.records, !0), bY._unpackFlipY(!1);
-          const HY = this.ring.recordBits;
-          for (let vY = YY; vY < QY;) {
-            const YY = Math.floor(vY / LY),
-              bY = Math.min(QY, (YY + 1) * LY);
-            lY.texSubImage2D(lY.TEXTURE_2D, 0, vY % LY * 4, YY, 4 * (bY - vY), 1, lY.RGBA_INTEGER, lY.UNSIGNED_INT, HY, 16 * vY), vY = bY
+            engine: EO
+          } = this, kO = EO._gl;
+          EO._bindTextureDirectly(kO.TEXTURE_2D, this.records, !0), EO._unpackFlipY(!1);
+          const LO = this.ring.recordBits;
+          for (let zO = OO; zO < yO;) {
+            const OO = Math.floor(zO / FO),
+              EO = Math.min(yO, (OO + 1) * FO);
+            kO.texSubImage2D(kO.TEXTURE_2D, 0, zO % FO * 4, OO, 4 * (EO - zO), 1, kO.RGBA_INTEGER, kO.UNSIGNED_INT, LO, 16 * zO), zO = EO
           }
-          bY._bindTextureDirectly(lY.TEXTURE_2D, null)
-        }, this.id = YY;
-        const HY = lY.GK();
-        this.engine = HY;
-        const vY = Math.max(1, QY),
-          qY = Math.min(vY, LY);
-        this.records = HY.createRawTexture(null, 4 * qY, Math.ceil(vY / qY), pY.e.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, pY.e.TEXTURE_NEAREST_SAMPLINGMODE, null, pY.e.TEXTURETYPE_UNSIGNED_INTEGER)
+          EO._bindTextureDirectly(kO.TEXTURE_2D, null)
+        }, this.id = OO;
+        const LO = kO.IU();
+        this.engine = LO;
+        const zO = Math.max(1, yO),
+          nO = Math.min(zO, FO);
+        this.records = LO.createRawTexture(null, 4 * nO, Math.ceil(zO / nO), QO.d.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, QO.d.TEXTURE_NEAREST_SAMPLINGMODE, null, QO.d.TEXTURETYPE_UNSIGNED_INTEGER)
       }
       animate() {
-        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.KB.getAnimationRatio() || 1;
-        const QY = this.KB.getFrameId();
-        if (QY === this.animatedFrame) return !1;
-        const bY = super.animate(YY);
-        return bY && (this.animatedFrame = QY, this.ring.takeUploads(this.uploadSlots)), bY
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.TO.getAnimationRatio() || 1;
+        const yO = this.TO.getFrameId();
+        if (yO === this.animatedFrame) return !1;
+        const EO = super.animate(OO);
+        return EO && (this.animatedFrame = yO, this.ring.takeUploads(this.uploadSlots)), EO
       }
       render() {
         return this.renderer.render(this)
@@ -423,765 +423,765 @@ export const modules = {
       clone() {
         return null
       }
-      prepareDraw(YY) {
-        SY(this, this.uniforms, this.uniformBits, YY);
-        for (const bY of PY) this.uniforms[bY] = this.uniformBits[bY];
-        var QY;
-        kY(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (QY = this.ramp) || void 0 === QY || QY.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = ZY.e.CreateRGBATexture(this.rampTexels.texels, GY, 1, this.KB, !1, !1, pY.e.TEXTURE_NEAREST_SAMPLINGMODE))
+      prepareDraw(OO) {
+        eO(this, this.uniforms, this.uniformBits, OO);
+        for (const EO of GO) this.uniforms[EO] = this.uniformBits[EO];
+        var yO;
+        MO(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (yO = this.ramp) || void 0 === yO || yO.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = hO.d.CreateRGBATexture(this.rampTexels.texels, KO, 1, this.TO, !1, !1, QO.d.TEXTURE_NEAREST_SAMPLINGMODE))
       }
       releaseGl() {
-        var YY;
-        this.records.dispose(), null === (YY = this.ramp) || void 0 === YY || YY.dispose(), this.ramp = null
+        var OO;
+        this.records.dispose(), null === (OO = this.ramp) || void 0 === OO || OO.dispose(), this.ramp = null
       }
     }
-    const VQ = "the context was lost before the programs linked";
-    class yQ {
-      constructor(YY, QY) {
-        this.KB = YY, this.reportFailure = QY, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = rY, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = function() {
-          let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const QY = new Set;
-          return (bY, lY) => {
-            QY.has(bY) || (QY.add(bY), console.warn(YY + lY))
+    const By = "the context was lost before the programs linked";
+    class Hy {
+      constructor(OO, yO) {
+        this.TO = OO, this.reportFailure = yO, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = ZO, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = function() {
+          let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const yO = new Set;
+          return (EO, kO) => {
+            yO.has(EO) || (yO.add(EO), console.warn(OO + kO))
           }
-        }(), this.engine = YY.GK(), this.whiteRamp = ZY.e.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, YY, !1, !1, pY.e.TEXTURE_NEAREST_SAMPLINGMODE);
-        const bY = this.linkPair(rY),
-          lY = null !== bY && bY !== VQ ? this.linkPair(jY) : bY;
-        null === lY && null !== bY ? (console.warn(`GPU particles link their fallback here: ${bY}`), this.reportFailure(bY, !0)) : null !== lY && this.fail(lY === VQ ? VQ : null !== bY && void 0 !== bY ? bY : lY)
+        }(), this.engine = OO.IU(), this.whiteRamp = hO.d.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, OO, !1, !1, QO.d.TEXTURE_NEAREST_SAMPLINGMODE);
+        const EO = this.linkPair(ZO),
+          kO = null !== EO && EO !== By ? this.linkPair(vO) : EO;
+        null === kO && null !== EO ? (console.warn(`GPU particles link their fallback here: ${EO}`), this.reportFailure(EO, !0)) : null !== kO && this.fail(kO === By ? By : null !== EO && void 0 !== EO ? EO : kO)
       }
-      K8(YY, QY) {
-        const bY = LY * this.engine.getCaps().maxTextureSize;
-        QY > bY && this.warnOnce(`capacity:${YY}`, `particle system ${YY} holds ${bY} particles, not ${QY}: its records texture's limit`);
-        const lY = new BQ(YY, Math.min(QY, bY), this, this.KB);
-        return this.KB.addParticleSystem(lY), lY
+      XM(OO, yO) {
+        const EO = FO * this.engine.getCaps().maxTextureSize;
+        yO > EO && this.warnOnce(`capacity:${OO}`, `particle system ${OO} holds ${EO} particles, not ${yO}: its records texture's limit`);
+        const kO = new dy(OO, Math.min(yO, EO), this, this.TO);
+        return this.TO.addParticleSystem(kO), kO
       }
-      canDraw(YY) {
-        var QY, bY;
-        if (this.failed || null === (QY = YY.texture) || void 0 === QY || null === (bY = QY.mirror) || void 0 === bY || !bY.isReady()) return !1;
-        for (const lY of KY(YY.blendMode))
-          if (!this.effectFor(lY).isReady()) return !1;
+      canDraw(OO) {
+        var yO, EO;
+        if (this.failed || null === (yO = OO.texture) || void 0 === yO || null === (EO = yO.mirror) || void 0 === EO || !EO.isReady()) return !1;
+        for (const kO of DO(OO.blendMode))
+          if (!this.effectFor(kO).isReady()) return !1;
         return !0
       }
-      disposeStopped(YY) {
-        this.KB._toBeDisposed.push(YY)
+      disposeStopped(OO) {
+        this.TO._toBeDisposed.push(OO)
       }
-      remove(YY) {
-        this.KB.removeParticleSystem(YY), YY.releaseGl()
+      remove(OO) {
+        this.TO.removeParticleSystem(OO), OO.releaseGl()
       }
-      render(YY) {
-        var QY;
-        if (!YY.isReady() || !YY.hasLiveParticles()) return 0;
+      render(OO) {
+        var yO;
+        if (!OO.isReady() || !OO.hasLiveParticles()) return 0;
         const {
-          engine: bY,
-          KB: lY,
-          frame: HY
+          engine: EO,
+          TO: kO,
+          frame: LO
         } = this;
-        YY.prepareDraw(this.warnOnce), YY.drawOffset(HY, 0), HY[3] = YY.drawTime();
-        const vY = YY.ring.drawStart(),
-          qY = YY.ring.drawCount(),
-          BY = null !== (QY = YY.ramp) && void 0 !== QY ? QY : this.whiteRamp;
-        bY.setState(!1);
-        for (const VY of KY(YY.blendMode)) {
-          const QY = this.effectFor(VY);
-          bY.enableEffect(QY), QY.setTexture("gpuParticleTexture", YY.texture.mirror), QY.setTexture("gpuParticleRampTexture", BY), QY._bindTexture("gpuParticleRecords", YY.records), QY.setMatrix("gpuParticleView", lY.getViewMatrix()), QY.setMatrix("gpuParticleProjection", lY.getProjectionMatrix()), QY.setFloatArray4("gpuParticleSystem", YY.uniforms), QY.setFloat4("gpuParticleFrame", HY[0], HY[1], HY[2], HY[3]), QY.setFloat2("gpuParticleRange", vY, qY), QY.setFloat("gpuParticleRamp", YY.uniforms[mY.ramp]), bY.bindBuffers(this.vertexBuffers, null, QY), bY.setAlphaMode(oY(VY)), bY.drawArraysType(pY.e.MATERIAL_TriangleStripDrawMode, 0, 4, qY), QY._bindTexture("gpuParticleRecords", null)
+        OO.prepareDraw(this.warnOnce), OO.drawOffset(LO, 0), LO[3] = OO.drawTime();
+        const zO = OO.ring.drawStart(),
+          nO = OO.ring.drawCount(),
+          dO = null !== (yO = OO.ramp) && void 0 !== yO ? yO : this.whiteRamp;
+        EO.setState(!1);
+        for (const BO of DO(OO.blendMode)) {
+          const yO = this.effectFor(BO);
+          EO.enableEffect(yO), yO.setTexture("gpuParticleTexture", OO.texture.mirror), yO.setTexture("gpuParticleRampTexture", dO), yO._bindTexture("gpuParticleRecords", OO.records), yO.setMatrix("gpuParticleView", kO.getViewMatrix()), yO.setMatrix("gpuParticleProjection", kO.getProjectionMatrix()), yO.setFloatArray4("gpuParticleSystem", OO.uniforms), yO.setFloat4("gpuParticleFrame", LO[0], LO[1], LO[2], LO[3]), yO.setFloat2("gpuParticleRange", zO, nO), yO.setFloat("gpuParticleRamp", OO.uniforms[fO.ramp]), EO.bindBuffers(this.vertexBuffers, null, yO), EO.setAlphaMode(gO(BO)), EO.drawArraysType(QO.d.MATERIAL_TriangleStripDrawMode, 0, 4, nO), yO._bindTexture("gpuParticleRecords", null)
         }
-        return bY.setAlphaMode(pY.e.ALPHA_DISABLE), qY
+        return EO.setAlphaMode(QO.d.ALPHA_DISABLE), nO
       }
-      linkPair(YY) {
-        this.shader = YY, this.pairFailure = null, this.linkingPair = !0;
+      linkPair(OO) {
+        this.shader = OO, this.pairFailure = null, this.linkingPair = !0;
         try {
-          return this.effect = this.createEffect(YY, ""), this.multiplyEffect = this.createEffect(YY, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
+          return this.effect = this.createEffect(OO, ""), this.multiplyEffect = this.createEffect(OO, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
         } finally {
           this.linkingPair = !1
         }
       }
-      awaitLink(YY) {
-        const QY = YY.getPipelineContext(),
-          bY = this.gl();
-        bY && null === this.pairFailure && (!QY || QY.isParallelCompiled && !QY.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : QY.isParallelCompiled && QY.program && (bY.getProgramParameter(QY.program, bY.LINK_STATUS) || this.programFailed(function(YY, QY, bY) {
-          if (YY.isContextLost()) return VQ;
-          for (const [lY, HY] of [
-              ["VERTEX SHADER", QY.vertexShader],
-              ["FRAGMENT SHADER", QY.fragmentShader]
+      awaitLink(OO) {
+        const yO = OO.getPipelineContext(),
+          EO = this.gl();
+        EO && null === this.pairFailure && (!yO || yO.isParallelCompiled && !yO.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : yO.isParallelCompiled && yO.program && (EO.getProgramParameter(yO.program, EO.LINK_STATUS) || this.programFailed(function(OO, yO, EO) {
+          if (OO.isContextLost()) return By;
+          for (const [kO, LO] of [
+              ["VERTEX SHADER", yO.vertexShader],
+              ["FRAGMENT SHADER", yO.fragmentShader]
             ]) {
-            const QY = HY && !YY.getShaderParameter(HY, YY.COMPILE_STATUS) ? YY.getShaderInfoLog(HY) : null;
-            if (QY) return `${lY} ${QY}`
+            const yO = LO && !OO.getShaderParameter(LO, OO.COMPILE_STATUS) ? OO.getShaderInfoLog(LO) : null;
+            if (yO) return `${kO} ${yO}`
           }
-          return YY.getProgramInfoLog(bY) || "a program did not link"
-        }(bY, QY, QY.program))))
+          return OO.getProgramInfoLog(EO) || "a program did not link"
+        }(EO, yO, yO.program))))
       }
       gl() {
         return this.engine._gl
       }
-      effectFor(YY) {
-        return 3 === YY ? this.multiplyEffect : this.effect
+      effectFor(OO) {
+        return 3 === OO ? this.multiplyEffect : this.effect
       }
-      createEffect(YY, QY) {
-        return this.engine.createEffect(YY, [], WY, tY, QY, void 0, void 0, ((QY, bY) => {
-          var lY;
-          YY === this.shader && this.programFailed(null !== (lY = this.gl()) && void 0 !== lY && lY.isContextLost() ? VQ : function(YY) {
-            const QY = YY.split("\n    at ")[0];
-            return /^\S*@\S*:\d+:\d+/.test(QY) ? "a program failed, its log not in this browser's stack" : QY.replace(/^Error: /, "")
-          }(bY))
+      createEffect(OO, yO) {
+        return this.engine.createEffect(OO, [], uO, qO, yO, void 0, void 0, ((yO, EO) => {
+          var kO;
+          OO === this.shader && this.programFailed(null !== (kO = this.gl()) && void 0 !== kO && kO.isContextLost() ? By : function(OO) {
+            const yO = OO.split("\n    at ")[0];
+            return /^\S*@\S*:\d+:\d+/.test(yO) ? "a program failed, its log not in this browser's stack" : yO.replace(/^Error: /, "")
+          }(EO))
         }))
       }
-      programFailed(YY) {
-        this.linkingPair ? this.pairFailure ??= YY : this.fail(YY)
+      programFailed(OO) {
+        this.linkingPair ? this.pairFailure ??= OO : this.fail(OO)
       }
-      fail(YY) {
+      fail(OO) {
         if (!this.failed) {
-          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${YY}`), this.reportFailure(YY, !1);
-          for (const YY of this.KB.mw.slice()) YY instanceof BQ && YY.disposeOnStop && YY.dispose()
+          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${OO}`), this.reportFailure(OO, !1);
+          for (const OO of this.TO.IG.slice()) OO instanceof dy && OO.disposeOnStop && OO.dispose()
         }
       }
     }
-    var pQ = bY(42412);
-    class ZQ extends pQ.c {
+    var Qy = EO(42043);
+    class hy extends Qy.e {
       createEffect() {
-        const YY = super.createEffect(...arguments);
-        return CQ(YY), fQ.has(YY) || (fQ.add(YY), YY.onCompileObservable.add((() => {
-          CQ(YY)
-        }))), YY
+        const OO = super.createEffect(...arguments);
+        return ty(OO), Vy.has(OO) || (Vy.add(OO), OO.onCompileObservable.add((() => {
+          ty(OO)
+        }))), OO
       }
     }
-    const fQ = new WeakSet;
+    const Vy = new WeakSet;
 
-    function CQ(YY) {
-      YY._vertexSourceCodeBeforeMigration = "", YY._fragmentSourceCodeBeforeMigration = ""
+    function ty(OO) {
+      OO._vertexSourceCodeBeforeMigration = "", OO._fragmentSourceCodeBeforeMigration = ""
     }
-    var oQ = bY(42832),
-      FQ = bY(43822),
-      xQ = bY(42544),
-      KQ = bY(42777),
-      eQ = bY(42773),
-      DQ = bY(42690),
-      GQ = bY(44775),
-      AQ = bY(44118),
-      LQ = bY(65540),
-      mQ = bY(65544),
-      PQ = bY(65549),
-      rQ = bY(42718),
-      jQ = bY(44077),
-      cQ = bY(44071),
-      hQ = bY(42931);
+    var gy = EO(42478),
+      wy = EO(43507),
+      by = EO(42179),
+      Dy = EO(42427),
+      Uy = EO(42419),
+      Ry = EO(42346),
+      Ky = EO(44430),
+      cy = EO(43820),
+      Fy = EO(65098),
+      fy = EO(65100),
+      Gy = EO(65102),
+      Zy = EO(42377),
+      vy = EO(43778),
+      Jy = EO(43775),
+      py = EO(42577);
     new Uint8Array(0), new Uint8Array(0);
-    const wQ = "noa_terrain_material_override";
+    const my = "noa_terrain_material_override";
     new WeakMap, new WeakMap;
     new Uint32Array(0);
 
-    function dQ(YY) {
-      if (YY.visibility < 1 || !YY.isVisible || !YY.isEnabled() || YY.metadata[wQ] || !YY.isReady()) return !0;
-      const QY = YY.Gw;
-      if (!QY || 0 === QY.length) return !0;
-      for (let bY = 0; bY < QY.length; bY++) {
-        const lY = QY[bY],
-          HY = lY.olY();
-        if (!HY || !HY.isReadyForSubMesh(YY, lY, !1)) return !0
+    function jy(OO) {
+      if (OO.visibility < 1 || !OO.isVisible || !OO.isEnabled() || OO.metadata[my] || !OO.isReady()) return !0;
+      const yO = OO.xG;
+      if (!yO || 0 === yO.length) return !0;
+      for (let EO = 0; EO < yO.length; EO++) {
+        const kO = yO[EO],
+          LO = kO.dkO();
+        if (!LO || !LO.isReadyForSubMesh(OO, kO, !1)) return !0
       }
       return !1
     }
-    class gQ {
-      constructor(YY, QY) {
-        this.hf = YY, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, QY.onBeforeActiveMeshesEvaluationObservable.add((() => {
+    class sy {
+      constructor(OO, yO) {
+        this.uV = OO, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, yO.onBeforeActiveMeshesEvaluationObservable.add((() => {
           this.armed = !0
         }))
       }
-      CZ(YY) {
-        var QY;
-        const bY = this.armed;
-        if (this.armed = !1, this.vis = null, !bY) return !1;
+      ph(OO) {
+        var yO;
+        const EO = this.armed;
+        if (this.armed = !1, this.vis = null, !EO) return !1;
         this.culled = 0;
         const {
-          hf: lY
-        } = this, HY = null === (QY = lY.eW) || void 0 === QY ? void 0 : QY.visibility;
-        if (!HY || !YY || lY.DZ.zW) return !1;
-        if (!(lY.rZ.xlY[0] >= 4)) return !1;
-        const vY = YY.getProjectionMatrix().m;
-        if (0 !== vY[15]) return !1;
-        const qY = lY.eo,
-          BY = YY.globalPosition,
-          VY = this.eye;
-        return VY[0] = BY.x + qY[0], VY[1] = BY.y + qY[1], VY[2] = BY.z + qY[2], !!HY.eyeClear(VY[0], VY[1], VY[2], YY.minZ, vY, lY.rZ) && (this.vis = HY, this.passable.clear(), this.count = 0, !0)
+          uV: kO
+        } = this, LO = null === (yO = kO.uZ) || void 0 === yO ? void 0 : yO.visibility;
+        if (!LO || !OO || kO.uh.QJ) return !1;
+        if (!(kO.Xh.QkO[0] >= 4)) return !1;
+        const zO = OO.getProjectionMatrix().m;
+        if (0 !== zO[15]) return !1;
+        const nO = kO.mg,
+          dO = OO.globalPosition,
+          BO = this.eye;
+        return BO[0] = dO.x + nO[0], BO[1] = dO.y + nO[1], BO[2] = dO.z + nO[2], !!LO.eyeClear(BO[0], BO[1], BO[2], OO.minZ, zO, kO.Xh) && (this.vis = LO, this.passable.clear(), this.count = 0, !0)
       }
-      see(YY, QY) {
-        const bY = this.count++;
-        if (bY === this.cellSlots.length) {
-          const YY = new Int32Array(2 * bY);
-          YY.set(this.cellSlots), this.cellSlots = YY
+      see(OO, yO) {
+        const EO = this.count++;
+        if (EO === this.cellSlots.length) {
+          const OO = new Int32Array(2 * EO);
+          OO.set(this.cellSlots), this.cellSlots = OO
         }
-        this.cellSlots[bY] = QY, this.meshes[bY] = YY
+        this.cellSlots[EO] = yO, this.meshes[EO] = OO
       }
-      seeThrough(YY) {
-        this.passable.add(YY)
+      seeThrough(OO) {
+        this.passable.add(OO)
       }
-      finish(YY, QY) {
+      finish(OO, yO) {
         const {
-          vis: bY,
-          eye: lY,
-          meshes: HY,
-          count: vY,
-          cellSlots: qY
+          vis: EO,
+          eye: kO,
+          meshes: LO,
+          count: zO,
+          cellSlots: nO
         } = this, {
-          rZ: BY
-        } = this.hf, [VY, yY] = BY.xlY, pY = null !== bY && bY.update(lY[0], lY[1], lY[2], BY.fZ, VY, yY, this.passable);
-        let ZY = 0;
-        for (let fY = 0; fY < vY; fY++) {
-          const lY = HY[fY];
-          if (pY) {
-            const YY = 3 * qY[fY];
-            if (YY >= 0 && !bY.isDrawn(QY[YY], QY[YY + 1], QY[YY + 2])) {
-              ZY++;
+          Xh: dO
+        } = this.uV, [BO, HO] = dO.QkO, QO = null !== EO && EO.update(kO[0], kO[1], kO[2], dO.Jh, BO, HO, this.passable);
+        let hO = 0;
+        for (let VO = 0; VO < zO; VO++) {
+          const kO = LO[VO];
+          if (QO) {
+            const OO = 3 * nO[VO];
+            if (OO >= 0 && !EO.isDrawn(yO[OO], yO[OO + 1], yO[OO + 2])) {
+              hO++;
               continue
             }
           }
-          rQ.h.prototype.push.call(YY, lY)
+          Zy.d.prototype.push.call(OO, kO)
         }
-        HY.fill(null, 0, vY), this.count = 0, this.vis = null, this.culled = ZY
+        LO.fill(null, 0, zO), this.count = 0, this.vis = null, this.culled = hO
       }
     }
-    const zQ = [0, 2, 4, 1, 3, 5, 0, 2],
-      iQ = [1, 0, 3, 2, 5, 4];
-    for (let xb = 6; xb < zQ.length; xb++)
-      if (zQ[xb] !== zQ[xb - 6]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const uQ = zQ.length + 1;
+    const oy = [0, 2, 4, 1, 3, 5, 0, 2],
+      iy = [1, 0, 3, 2, 5, 4];
+    for (let bE = 6; bE < oy.length; bE++)
+      if (oy[bE] !== oy[bE - 6]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const ly = oy.length + 1;
     (() => {
-      const YY = [];
-      for (let QY = 0; QY < 6; QY++) YY[zQ[QY]] = QY
+      const OO = [];
+      for (let yO = 0; yO < 6; yO++) OO[oy[yO]] = yO
     })();
 
-    function OQ(YY, QY) {
-      return .0625 + .015625 * YY * YY / QY
+    function Ty(OO, yO) {
+      return .0625 + .015625 * OO * OO / yO
     }
 
-    function WQ(YY, QY, bY, lY, HY) {
-      const vY = uQ;
-      return function(YY, QY, bY, lY, HY, vY, qY, BY, VY, yY) {
-        return (qY <= YY - yY ? 0 : 1) | (qY >= QY + yY ? 0 : 2) | (BY <= bY - yY ? 0 : 4) | (BY >= lY + yY ? 0 : 8) | (VY <= HY - yY ? 0 : 16) | (VY >= vY + yY ? 0 : 32)
-      }(YY[vY], YY[vY + 1], YY[vY + 2], YY[vY + 3], YY[vY + 4], YY[vY + 5], QY, bY, lY, HY)
+    function uy(OO, yO, EO, kO, LO) {
+      const zO = ly;
+      return function(OO, yO, EO, kO, LO, zO, nO, dO, BO, HO) {
+        return (nO <= OO - HO ? 0 : 1) | (nO >= yO + HO ? 0 : 2) | (dO <= EO - HO ? 0 : 4) | (dO >= kO + HO ? 0 : 8) | (BO <= LO - HO ? 0 : 16) | (BO >= zO + HO ? 0 : 32)
+      }(OO[zO], OO[zO + 1], OO[zO + 2], OO[zO + 3], OO[zO + 4], OO[zO + 5], yO, EO, kO, LO)
     }(() => {
-      const YY = [];
-      for (let QY = 0; QY < zQ.length; QY++) {
-        let bY = 0;
-        for (let lY = QY + 1; lY <= zQ.length; lY++) {
-          const HY = 1 << zQ[lY - 1];
-          if (bY & HY) break;
-          bY |= HY, YY.push({
-            start: QY,
-            end: lY,
-            hY: bY
+      const OO = [];
+      for (let yO = 0; yO < oy.length; yO++) {
+        let EO = 0;
+        for (let kO = yO + 1; kO <= oy.length; kO++) {
+          const LO = 1 << oy[kO - 1];
+          if (EO & LO) break;
+          EO |= LO, OO.push({
+            start: yO,
+            end: kO,
+            pO: EO
           })
         }
       }
     })();
-    let tQ = 0;
+    let qy = 0;
 
-    function EQ(YY, QY, bY) {
-      let lY = -1,
-        HY = 0;
-      for (let vY = 0; vY < 6; vY++) {
-        const bY = YY[vY],
-          qY = YY[vY + 1];
-        qY > bY && QY & 1 << iQ[vY] && (lY < 0 && (lY = bY), HY = qY)
+    function xy(OO, yO, EO) {
+      let kO = -1,
+        LO = 0;
+      for (let zO = 0; zO < 6; zO++) {
+        const EO = OO[zO],
+          nO = OO[zO + 1];
+        nO > EO && yO & 1 << iy[zO] && (kO < 0 && (kO = EO), LO = nO)
       }
-      return lY < 0 ? (bY[0] = 0, bY[1] = 0, 0) : (bY[0] = lY, bY[1] = HY - lY, HY - lY)
+      return kO < 0 ? (EO[0] = 0, EO[1] = 0, 0) : (EO[0] = kO, EO[1] = LO - kO, LO - kO)
     }
-    class UQ {
-      constructor(YY, QY) {
-        this.ZZ = YY, this.engine = QY, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class Ny {
+      constructor(OO, yO) {
+        this.Zh = OO, this.engine = yO, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(YY, QY) {
-        if (!QY) return;
-        const bY = QY.getProjectionMatrix().m,
-          lY = 0 === tQ && 0 === bY[15],
-          HY = QY.globalPosition,
+      apply(OO, yO) {
+        if (!yO) return;
+        const EO = yO.getProjectionMatrix().m,
+          kO = 0 === qy && 0 === EO[15],
+          LO = yO.globalPosition,
           {
-            engine: vY
+            engine: zO
           } = this,
-          qY = lY ? function(YY, QY, bY) {
-            return Math.min(Math.abs(YY[0] * QY), Math.abs(YY[5] * bY)) / 2
-          }(bY, vY.getRenderWidth(), vY.getRenderHeight()) : 0;
-        HY.x === this.eyeX && HY.y === this.eyeY && HY.z === this.eyeZ && qY === this.focalPx && lY === this.culling || (this.epoch++, this.eyeX = HY.x, this.eyeY = HY.y, this.eyeZ = HY.z, this.focalPx = qY, this.culling = lY);
+          nO = kO ? function(OO, yO, EO) {
+            return Math.min(Math.abs(OO[0] * yO), Math.abs(OO[5] * EO)) / 2
+          }(EO, zO.getRenderWidth(), zO.getRenderHeight()) : 0;
+        LO.x === this.eyeX && LO.y === this.eyeY && LO.z === this.eyeZ && nO === this.focalPx && kO === this.culling || (this.epoch++, this.eyeX = LO.x, this.eyeY = LO.y, this.eyeZ = LO.z, this.focalPx = nO, this.culling = kO);
         const {
-          epoch: BY,
-          range: VY
-        } = this, yY = this.ZZ / 2, pY = yY * Math.sqrt(3), ZY = YY.data, fY = YY.length;
-        let CY = 0;
-        for (let FY = 0; FY < fY; FY++) {
-          const YY = ZY[FY],
-            QY = YY._noaFaceGroups;
-          if (QY && (YY._noaFaceEpoch !== BY || YY._noaFaceMaterial !== YY.material)) {
-            YY._noaFaceEpoch = BY, YY._noaFaceMaterial = YY.material;
-            const bY = YY.Gw,
-              vY = bY && 1 === bY.length ? bY[0] : null;
-            let ZY = -1;
-            if (lY && vY && ((oY = YY.material) && oY.backFaceCulling && (0 === oY.transparencyMode || 1 === oY.transparencyMode))) {
-              const bY = YY.position,
-                lY = HY.x - bY.x,
-                vY = HY.y - bY.y,
-                BY = HY.z - bY.z,
-                VY = lY - yY,
-                fY = vY - yY,
-                CY = BY - yY;
-              ZY = WQ(QY, lY, vY, BY, OQ(Math.sqrt(VY * VY + fY * fY + CY * CY) + pY, qY))
+          epoch: dO,
+          range: BO
+        } = this, HO = this.Zh / 2, QO = HO * Math.sqrt(3), hO = OO.data, VO = OO.length;
+        let tO = 0;
+        for (let wO = 0; wO < VO; wO++) {
+          const OO = hO[wO],
+            yO = OO._noaFaceGroups;
+          if (yO && (OO._noaFaceEpoch !== dO || OO._noaFaceMaterial !== OO.material)) {
+            OO._noaFaceEpoch = dO, OO._noaFaceMaterial = OO.material;
+            const EO = OO.xG,
+              zO = EO && 1 === EO.length ? EO[0] : null;
+            let hO = -1;
+            if (kO && zO && ((gO = OO.material) && gO.backFaceCulling && (0 === gO.transparencyMode || 1 === gO.transparencyMode))) {
+              const EO = OO.position,
+                kO = LO.x - EO.x,
+                zO = LO.y - EO.y,
+                dO = LO.z - EO.z,
+                BO = kO - HO,
+                VO = zO - HO,
+                tO = dO - HO;
+              hO = uy(yO, kO, zO, dO, Ty(Math.sqrt(BO * BO + VO * VO + tO * tO) + QO, nO))
             }
-            if (vY && ZY !== YY._noaFaceMask) {
-              YY._noaFaceMask = ZY;
-              let bY = 0,
-                lY = QY[6]; - 1 !== ZY && (lY = EQ(QY, ZY, VY), bY = VY[0]), YY._noaFaceCount = lY, vY.indexStart = 6 * bY, vY.indexCount = 6 * lY, vY.setBoundingInfo(YY.x_())
+            if (zO && hO !== OO._noaFaceMask) {
+              OO._noaFaceMask = hO;
+              let EO = 0,
+                kO = yO[6]; - 1 !== hO && (kO = xy(yO, hO, BO), EO = BO[0]), OO._noaFaceCount = kO, zO.indexStart = 6 * EO, zO.indexCount = 6 * kO, zO.setBoundingInfo(OO.m_())
             }
           }
-          QY && 0 === YY._noaFaceCount || (ZY[CY++] = YY)
+          yO && 0 === OO._noaFaceCount || (hO[tO++] = OO)
         }
-        var oY;
-        YY.length = CY
+        var gO;
+        OO.length = tO
       }
     }
-    var NQ = bY(44088),
-      IQ = bY(42907),
-      sQ = bY(65557),
-      nQ = bY(42913),
-      MQ = bY(42849);
-    let aQ = 1;
-    const XQ = new WeakSet;
+    var Iy = EO(43788),
+      Yy = EO(42549),
+      Xy = EO(65107),
+      ay = EO(42558),
+      Cy = EO(42494);
+    let Py = 1;
+    const ry = new WeakSet;
 
-    function TQ() {
-      return aQ
+    function Wy() {
+      return Py
     }
 
-    function RQ() {
-      aQ = aQ >= 1073741823 ? 1 : aQ + 1
+    function Ay() {
+      Py = Py >= 1073741823 ? 1 : Py + 1
     }
 
-    function SQ(YY) {
-      const QY = YY.metadata;
-      if (!QY || !0 !== QY[cQ.f]) return;
-      const bY = QY[cQ.j],
-        lY = null === bY || void 0 === bY ? void 0 : bY._noaStamps;
-      if (!bY || !lY) return;
-      const HY = bY.entries.indexOf(YY);
-      HY >= 0 && (lY[HY] = 0)
+    function ey(OO) {
+      const yO = OO.metadata;
+      if (!yO || !0 !== yO[Jy.h]) return;
+      const EO = yO[Jy.j],
+        kO = null === EO || void 0 === EO ? void 0 : EO._noaStamps;
+      if (!EO || !kO) return;
+      const LO = EO.entries.indexOf(OO);
+      LO >= 0 && (kO[LO] = 0)
     }
 
-    function JQ(YY) {
-      const QY = YY.Gw;
-      for (let bY = 0; bY < QY.length; bY++) {
-        const YY = QY[bY].olY();
-        if (YY && !YY.isFrozen) return !1
+    function Sy(OO) {
+      const yO = OO.xG;
+      for (let EO = 0; EO < yO.length; EO++) {
+        const OO = yO[EO].dkO();
+        if (OO && !OO.isFrozen) return !1
       }
-      for (let bY = 0; bY < QY.length; bY++) {
-        const YY = QY[bY].olY();
-        YY && XQ.add(YY)
+      for (let EO = 0; EO < yO.length; EO++) {
+        const OO = yO[EO].dkO();
+        OO && ry.add(OO)
       }
       return !0
     }
-    let kQ = !1;
-    const Yb = new WeakSet;
+    let My = !1;
+    const OE = new WeakSet;
 
-    function Qb(YY, QY) {
-      const bY = YY[QY];
-      if ("function" !== typeof bY) throw new Error(`terrainDrawState: Babylon has no ${QY} to hook`);
-      return bY
+    function yE(OO, yO) {
+      const EO = OO[yO];
+      if ("function" !== typeof EO) throw new Error(`terrainDrawState: Babylon has no ${yO} to hook`);
+      return EO
     }
 
-    function bb(YY, QY, bY, lY, HY) {
-      const vY = bY.rZ.fZ,
-        qY = new Map;
-      let BY = 0;
-      const VY = new gQ(bY, YY),
-        yY = new UQ(vY, YY.GK());
-      ! function(YY) {
-        if (Yb.has(YY) || (Yb.add(YY), YY.onContextLostObservable.add(RQ), YY.YlY.add(RQ)), kQ) return;
-        kQ = !0;
-        const QY = sQ.e.prototype,
-          bY = Qb(QY, "_markSubMeshesAsDirty");
-        Object.assign(QY, {
-          _markSubMeshesAsDirty(YY) {
-            bY.call(this, YY), SQ(this)
+    function EE(OO, yO, EO, kO, LO) {
+      const zO = EO.Xh.Jh,
+        nO = new Map;
+      let dO = 0;
+      const BO = new sy(EO, OO),
+        HO = new Ny(zO, OO.IU());
+      ! function(OO) {
+        if (OE.has(OO) || (OE.add(OO), OO.onContextLostObservable.add(Ay), OO.aEO.add(Ay)), My) return;
+        My = !0;
+        const yO = Xy.b.prototype,
+          EO = yE(yO, "_markSubMeshesAsDirty");
+        Object.assign(yO, {
+          _markSubMeshesAsDirty(OO) {
+            EO.call(this, OO), ey(this)
           }
         });
-        const lY = Qb(MQ.e.prototype, "_syncParentEnabledState");
-        Object.assign(MQ.e.prototype, {
+        const kO = yE(Cy.c.prototype, "_syncParentEnabledState");
+        Object.assign(Cy.c.prototype, {
           _syncParentEnabledState() {
-            lY.call(this), SQ(this)
+            kO.call(this), ey(this)
           }
         });
-        const HY = Qb(nQ.e.prototype, "resetDrawCache");
-        nQ.e.prototype.resetDrawCache = function(YY, QY) {
-          HY.call(this, YY, QY), SQ(this.getMesh())
+        const LO = yE(ay.b.prototype, "resetDrawCache");
+        ay.b.prototype.resetDrawCache = function(OO, yO) {
+          LO.call(this, OO, yO), ey(this.getMesh())
         };
-        const vY = IQ.e.prototype,
-          qY = Qb(vY, "markDirty");
-        vY.markDirty = function(YY) {
-          qY.call(this, YY), XQ.has(this) && RQ()
+        const zO = Yy.d.prototype,
+          nO = yE(zO, "markDirty");
+        zO.markDirty = function(OO) {
+          nO.call(this, OO), ry.has(this) && Ay()
         };
-        const BY = Qb(vY, "_markAllSubMeshesAsDirty");
-        Object.assign(vY, {
-          _markAllSubMeshesAsDirty(YY) {
-            BY.call(this, YY), XQ.has(this) && RQ()
+        const dO = yE(zO, "_markAllSubMeshesAsDirty");
+        Object.assign(zO, {
+          _markAllSubMeshesAsDirty(OO) {
+            dO.call(this, OO), ry.has(this) && Ay()
           }
         })
-      }(YY.GK());
-      let pY = new Float64Array(384),
-        ZY = new Int32Array(64),
-        fY = new Uint8Array(64),
-        CY = new Float64Array(64),
-        oY = new Int32Array(192),
-        FY = 0;
-      const xY = [],
-        KY = new Float64Array(24),
-        eY = () => {
-          const YY = xY.pop();
-          return void 0 !== YY ? (ZY[YY] = 0, YY) : (FY === ZY.length && (pY = lb(pY, new Float64Array(2 * pY.length)), ZY = lb(ZY, new Int32Array(2 * ZY.length)), fY = lb(fY, new Uint8Array(2 * fY.length)), CY = lb(CY, new Float64Array(2 * CY.length)), oY = lb(oY, new Int32Array(2 * oY.length))), FY++)
+      }(OO.IU());
+      let QO = new Float64Array(384),
+        hO = new Int32Array(64),
+        VO = new Uint8Array(64),
+        tO = new Float64Array(64),
+        gO = new Int32Array(192),
+        wO = 0;
+      const bO = [],
+        DO = new Float64Array(24),
+        UO = () => {
+          const OO = bO.pop();
+          return void 0 !== OO ? (hO[OO] = 0, OO) : (wO === hO.length && (QO = kE(QO, new Float64Array(2 * QO.length)), hO = kE(hO, new Int32Array(2 * hO.length)), VO = kE(VO, new Uint8Array(2 * VO.length)), tO = kE(tO, new Float64Array(2 * tO.length)), gO = kE(gO, new Int32Array(2 * gO.length))), wO++)
         },
-        DY = YY => {
-          const QY = 6 * YY._noaSlot,
-            bY = YY.rlY[0],
-            lY = YY.rlY[1];
-          pY[QY] = bY.x, pY[QY + 1] = bY.y, pY[QY + 2] = bY.z, pY[QY + 3] = lY.x, pY[QY + 4] = lY.y, pY[QY + 5] = lY.z
+        RO = OO => {
+          const yO = 6 * OO._noaSlot,
+            EO = OO.RkO[0],
+            kO = OO.RkO[1];
+          QO[yO] = EO.x, QO[yO + 1] = EO.y, QO[yO + 2] = EO.z, QO[yO + 3] = kO.x, QO[yO + 4] = kO.y, QO[yO + 5] = kO.z
         },
-        GY = (YY, QY, bY) => {
-          if (!bY) return VY.see(YY, -1), !1;
-          const lY = dQ(YY);
-          return lY && VY.seeThrough(CY[QY]), VY.see(YY, QY), !lY
+        KO = (OO, yO, EO) => {
+          if (!EO) return BO.see(OO, -1), !1;
+          const kO = jy(OO);
+          return kO && BO.seeThrough(tO[yO]), BO.see(OO, yO), !kO
         };
-      let AY = -1;
-      return YY.getActiveMeshCandidates = () => {
-        const bY = YY.frustumPlanes,
-          lY = QY._selectionContent;
-        lY.reset(), (bY => {
-          const lY = YY.frustumPlanes;
-          BY = BY + 1 | 0 || 1;
-          const HY = QY.blocks,
-            vY = VY.CZ(YY.activeCamera),
-            qY = vY && !0;
-          if (qY) {
-            const QY = YY.GK().currentRenderPassId;
-            QY !== AY && (AY = QY, RQ())
+      let cO = -1;
+      return OO.getActiveMeshCandidates = () => {
+        const EO = OO.frustumPlanes,
+          kO = yO._selectionContent;
+        kO.reset(), (EO => {
+          const kO = OO.frustumPlanes;
+          dO = dO + 1 | 0 || 1;
+          const LO = yO.blocks,
+            zO = BO.ph(OO.activeCamera),
+            nO = zO && !0;
+          if (nO) {
+            const yO = OO.IU().currentRenderPassId;
+            yO !== cO && (cO = yO, Ay())
           }
-          const yY = TQ(),
-            CY = qY && !1;
-          HY.length > 0 && function(YY, QY) {
-            for (let bY = 0; bY < 6; bY++) {
-              const lY = YY[bY],
-                HY = lY.normal;
-              QY[4 * bY] = HY.x, QY[4 * bY + 1] = HY.y, QY[4 * bY + 2] = HY.z, QY[4 * bY + 3] = lY.d
+          const HO = Wy(),
+            tO = nO && !1;
+          LO.length > 0 && function(OO, yO) {
+            for (let EO = 0; EO < 6; EO++) {
+              const kO = OO[EO],
+                LO = kO.normal;
+              yO[4 * EO] = LO.x, yO[4 * EO + 1] = LO.y, yO[4 * EO + 2] = LO.z, yO[4 * EO + 3] = kO.d
             }
-          }(lY, KY);
-          const FY = pY,
-            xY = ZY,
-            eY = fY;
-          for (let YY = 0; YY < HY.length; YY++) {
-            const QY = HY[YY];
-            if (!hQ.c.IsInFrustum(QY.rlY, lY)) continue;
-            const pY = QY.entries;
+          }(kO, DO);
+          const wO = QO,
+            bO = hO,
+            UO = VO;
+          for (let OO = 0; OO < LO.length; OO++) {
+            const yO = LO[OO];
+            if (!py.e.IsInFrustum(yO.RkO, kO)) continue;
+            const QO = yO.entries;
             {
-              const YY = QY._noaSlots,
-                lY = QY._noaStamps,
-                HY = QY._noaTerrain;
-              for (let QY = 0; QY < pY.length; QY++) {
-                const ZY = YY[QY];
-                if (xY[ZY] !== BY && (xY[ZY] = BY, eY[ZY] = Hb(FY, 6 * ZY, KY) ? 1 : 0), 0 === eY[ZY]) continue;
-                const fY = pY[QY];
-                if (qY && lY[QY] === yY) CY && 1 === HY[QY] && dQ(fY) && 0, VY.see(fY, 1 === HY[QY] ? ZY : -1);
-                else if (qY) {
-                  lY[QY] = yY;
-                  const YY = !0 === fY.metadata[NQ.b];
-                  HY[QY] = YY ? 1 : 0;
-                  const bY = GY(fY, ZY, YY);
-                  !YY || bY && JQ(fY) || (lY[QY] = 0)
-                } else vY ? GY(fY, ZY, !0 === fY.metadata[NQ.b]) : rQ.h.prototype.push.call(bY, fY)
+              const OO = yO._noaSlots,
+                kO = yO._noaStamps,
+                LO = yO._noaTerrain;
+              for (let yO = 0; yO < QO.length; yO++) {
+                const hO = OO[yO];
+                if (bO[hO] !== dO && (bO[hO] = dO, UO[hO] = LE(wO, 6 * hO, DO) ? 1 : 0), 0 === UO[hO]) continue;
+                const VO = QO[yO];
+                if (nO && kO[yO] === HO) tO && 1 === LO[yO] && jy(VO) && 0, BO.see(VO, 1 === LO[yO] ? hO : -1);
+                else if (nO) {
+                  kO[yO] = HO;
+                  const OO = !0 === VO.metadata[Iy.c];
+                  LO[yO] = OO ? 1 : 0;
+                  const EO = KO(VO, hO, OO);
+                  !OO || EO && Sy(VO) || (kO[yO] = 0)
+                } else zO ? KO(VO, hO, !0 === VO.metadata[Iy.c]) : Zy.d.prototype.push.call(EO, VO)
               }
               continue
             }
           }
-          vY && VY.finish(bY, oY)
-        })(lY), yY.apply(lY, YY.activeCamera);
-        const vY = QY.PlY;
-        for (let YY = 0; YY < vY.length; YY++) {
-          const QY = vY[YY];
-          QY.isEnabled() && rQ.h.prototype.push.call(lY, QY)
+          zO && BO.finish(EO, gO)
+        })(kO), HO.apply(kO, OO.activeCamera);
+        const zO = yO.UkO;
+        for (let OO = 0; OO < zO.length; OO++) {
+          const yO = zO[OO];
+          yO.isEnabled() && Zy.d.prototype.push.call(kO, yO)
         }
-        return HY(lY, bY), lY
+        return LO(kO, EO), kO
       }, {
-        clY: () => VY.culled,
-        llY: (YY, QY) => {
-          const HY = Math.floor(QY[0] / vY),
-            BY = Math.floor(QY[1] / vY),
-            VY = Math.floor(QY[2] / vY),
-            yY = `${HY}|${BY}|${VY}`;
-          let pY = qY.get(yY);
-          if (!pY) {
-            const YY = [0, 0, 0];
-            bY.hlY([HY * vY - 1, BY * vY - 1, VY * vY - 1], null, YY), pY = Object.assign(lY(YY, vY + 2), {
-              wlY: yY,
-              dlY: 0,
+        ckO: () => BO.culled,
+        rEO: (OO, yO) => {
+          const LO = Math.floor(yO[0] / zO),
+            dO = Math.floor(yO[1] / zO),
+            BO = Math.floor(yO[2] / zO),
+            HO = `${LO}|${dO}|${BO}`;
+          let QO = nO.get(HO);
+          if (!QO) {
+            const OO = [0, 0, 0];
+            EO.FkO([LO * zO - 1, dO * zO - 1, BO * zO - 1], null, OO), QO = Object.assign(kO(OO, zO + 2), {
+              fkO: HO,
+              GkO: 0,
               _selectionId: 0,
               _inFrustum: !1,
-              _noaSlot: eY()
-            }), DY(pY), CY[pY._noaSlot] = (0, jQ.i)(HY, BY, VY), oY[3 * pY._noaSlot] = HY, oY[3 * pY._noaSlot + 1] = BY, oY[3 * pY._noaSlot + 2] = VY, qY.set(yY, pY)
+              _noaSlot: UO()
+            }), RO(QO), tO[QO._noaSlot] = (0, vy.g)(LO, dO, BO), gO[3 * QO._noaSlot] = LO, gO[3 * QO._noaSlot + 1] = dO, gO[3 * QO._noaSlot + 2] = BO, nO.set(HO, QO)
           }
-          pY.dlY++, YY.metadata[cQ.n] = pY
+          QO.GkO++, OO.metadata[Jy.k] = QO
         },
-        glY: YY => {
-          const QY = YY.metadata[cQ.n];
-          QY && (QY.dlY--, QY.dlY <= 0 && (qY.delete(QY.wlY), xY.push(QY._noaSlot)), YY.metadata[cQ.n] = null)
+        ZkO: OO => {
+          const yO = OO.metadata[Jy.k];
+          yO && (yO.GkO--, yO.GkO <= 0 && (nO.delete(yO.fkO), bO.push(yO._noaSlot)), OO.metadata[Jy.k] = null)
         },
-        mlY: (YY, QY) => {
-          const bY = YY,
-            lY = QY.metadata[cQ.n];
-          (bY._noaSlots ??= []).push(lY._noaSlot), (bY._noaStamps ??= []).push(0), (bY._noaTerrain ??= []).push(0), bY.entries.push(QY)
+        DkO: (OO, yO) => {
+          const EO = OO,
+            kO = yO.metadata[Jy.k];
+          (EO._noaSlots ??= []).push(kO._noaSlot), (EO._noaStamps ??= []).push(0), (EO._noaTerrain ??= []).push(0), EO.entries.push(yO)
         },
-        removeEntry: (YY, QY) => {
-          const bY = YY,
-            lY = bY.entries,
-            HY = lY.indexOf(QY);
-          if (HY < 0) return;
-          const vY = bY._noaSlots,
-            qY = bY._noaStamps,
-            BY = bY._noaTerrain,
-            VY = lY.length - 1;
-          lY[HY] = lY[VY], vY[HY] = vY[VY], qY[HY] = qY[VY], BY[HY] = BY[VY], lY.pop(), vY.pop(), qY.pop(), BY.pop()
+        removeEntry: (OO, yO) => {
+          const EO = OO,
+            kO = EO.entries,
+            LO = kO.indexOf(yO);
+          if (LO < 0) return;
+          const zO = EO._noaSlots,
+            nO = EO._noaStamps,
+            dO = EO._noaTerrain,
+            BO = kO.length - 1;
+          kO[LO] = kO[BO], zO[LO] = zO[BO], nO[LO] = nO[BO], dO[LO] = dO[BO], kO.pop(), zO.pop(), nO.pop(), dO.pop()
         },
-        vlY: YY => {
-          for (const QY of qY.values()) {
-            QY.abY.ilY(YY), QY.MbY.ilY(YY);
-            for (const bY of QY.rlY) bY.ilY(YY);
-            DY(QY)
+        AEO: OO => {
+          for (const yO of nO.values()) {
+            yO.uEO.pkO(OO), yO.TEO.pkO(OO);
+            for (const EO of yO.RkO) EO.pkO(OO);
+            RO(yO)
           }
         }
       }
     }
 
-    function lb(YY, QY) {
-      return QY.set(YY), QY
+    function kE(OO, yO) {
+      return yO.set(OO), yO
     }
 
-    function Hb(YY, QY, bY) {
-      const lY = YY[QY],
-        HY = YY[QY + 1],
-        vY = YY[QY + 2],
-        qY = YY[QY + 3],
-        BY = YY[QY + 4],
-        VY = YY[QY + 5];
-      for (let yY = 0; yY < 24; yY += 4) {
-        const YY = bY[yY],
-          QY = bY[yY + 1],
-          pY = bY[yY + 2];
-        if (!(YY * (YY >= 0 ? qY : lY) + QY * (QY >= 0 ? BY : HY) + pY * (pY >= 0 ? VY : vY) + bY[yY + 3] >= 0)) return !1
+    function LE(OO, yO, EO) {
+      const kO = OO[yO],
+        LO = OO[yO + 1],
+        zO = OO[yO + 2],
+        nO = OO[yO + 3],
+        dO = OO[yO + 4],
+        BO = OO[yO + 5];
+      for (let HO = 0; HO < 24; HO += 4) {
+        const OO = EO[HO],
+          yO = EO[HO + 1],
+          QO = EO[HO + 2];
+        if (!(OO * (OO >= 0 ? nO : kO) + yO * (yO >= 0 ? dO : LO) + QO * (QO >= 0 ? BO : zO) + EO[HO + 3] >= 0)) return !1
       }
       return !0
     }
 
-    function vb(YY, QY) {
-      const bY = YY.KZ,
-        lY = YY.metadata[cQ.t] * Math.max(Math.abs(bY.x), Math.abs(bY.y), Math.abs(bY.z)),
-        HY = YY.position;
-      for (let vY = 0; vY < 6; vY++) {
-        const YY = QY[vY],
-          bY = YY.normal;
-        if (bY.x * HY.x + bY.y * HY.y + bY.z * HY.z + YY.d <= -lY) return !1
+    function zE(OO, yO) {
+      const EO = OO.ih,
+        kO = OO.metadata[Jy.u] * Math.max(Math.abs(EO.x), Math.abs(EO.y), Math.abs(EO.z)),
+        LO = OO.position;
+      for (let zO = 0; zO < 6; zO++) {
+        const OO = yO[zO],
+          EO = OO.normal;
+        if (EO.x * LO.x + EO.y * LO.y + EO.z * LO.z + OO.d <= -kO) return !1
       }
       return !0
     }
-    class qb {
-      constructor(YY, QY) {
-        var bY = YY.KB;
-        bY.qJ(new PQ.d(bY));
-        var lY = new LQ.d(VY);
-        bY.WlY = lY, lY.blocks = [];
-        var HY, vY = {},
-          BY = [];
-        this.textPlanes = BY, this.clY = () => HY.clY(), this.vlY = YY => {
-          pY(lY, YY), HY.vlY(YY)
-        }, this.llY = (QY, bY, qY) => {
-          if (!QY.metadata) throw new Error("Mesh should have mesh.metadata property");
-          if (!QY.metadata[cQ.j] && !QY.metadata[cQ.d]) {
-            if (!bY) {
-              var VY = lY.PlY;
-              if (QY.metadata[cQ.r] && !QY.parent) {
-                VY = BY;
-                var pY = QY.x_().UlY;
-                QY.metadata[cQ.t] = pY.center.length() + pY.radius, QY.jT = !0
+    class nE {
+      constructor(OO, yO) {
+        var EO = OO.TO;
+        EO.zC(new Gy.e(EO));
+        var kO = new Fy.b(BO);
+        EO.skO = kO, kO.blocks = [];
+        var LO, zO = {},
+          dO = [];
+        this.textPlanes = dO, this.ckO = () => LO.ckO(), this.AEO = OO => {
+          QO(kO, OO), LO.AEO(OO)
+        }, this.rEO = (yO, EO, nO) => {
+          if (!yO.metadata) throw new Error("Mesh should have mesh.metadata property");
+          if (!yO.metadata[Jy.j] && !yO.metadata[Jy.d]) {
+            if (!EO) {
+              var BO = kO.UkO;
+              if (yO.metadata[Jy.q] && !yO.parent) {
+                BO = dO;
+                var QO = yO.m_().lkO;
+                yO.metadata[Jy.u] = QO.center.length() + QO.radius, yO.iN = !0
               }
-              return VY.push(QY), QY.metadata[cQ.b] = VY, void(QY.metadata[cQ.d] = !0)
+              return BO.push(yO), yO.metadata[Jy.c] = BO, void(yO.metadata[Jy.d] = !0)
             }
-            var fY = Math.floor(qY[0] / yY),
-              CY = Math.floor(qY[1] / yY),
-              oY = Math.floor(qY[2] / yY),
-              FY = fY + "|" + CY + "|" + oY,
-              xY = vY[FY];
-            if (!xY) {
-              var KY = [fY * yY, CY * yY, oY * yY],
-                eY = [0, 0, 0];
-              YY.hf.hlY(KY, null, eY), xY = ZY(eY, yY), lY.blocks.push(xY), vY[FY] = xY, xY.wlY = FY
+            var VO = Math.floor(nO[0] / HO),
+              tO = Math.floor(nO[1] / HO),
+              gO = Math.floor(nO[2] / HO),
+              wO = VO + "|" + tO + "|" + gO,
+              bO = zO[wO];
+            if (!bO) {
+              var DO = [VO * HO, tO * HO, gO * HO],
+                UO = [0, 0, 0];
+              OO.uV.FkO(DO, null, UO), bO = hO(UO, HO), kO.blocks.push(bO), zO[wO] = bO, bO.fkO = wO
             }
-            HY.llY(QY, qY), HY.mlY(xY, QY), xY.dlY = (xY.dlY || 0) + 1, QY.metadata[cQ.j] = xY, QY.metadata[cQ.f] = !0, QY.jT = !0
+            LO.rEO(yO, nO), LO.DkO(bO, yO), bO.GkO = (bO.GkO || 0) + 1, yO.metadata[Jy.j] = bO, yO.metadata[Jy.h] = !0, yO.iN = !0
           }
-        }, this.glY = YY => {
-          if (YY.metadata) {
-            YY.metadata[cQ.d] && ((0, jQ.n)(YY.metadata[cQ.b], YY), YY.metadata[cQ.d] = !1), YY.metadata[cQ.b] === BY && (YY.jT = !1), YY.metadata[cQ.b] = void 0, YY.metadata[cQ.t] = void 0;
-            var QY = YY.metadata[cQ.j];
-            QY && QY.entries && (YY.metadata[cQ.f] && HY.removeEntry(QY, YY), QY.dlY--, QY.dlY <= 0 && (delete vY[QY.wlY], (0, jQ.n)(lY.blocks, QY))), HY.glY(YY), YY.metadata[cQ.j] = null, YY.metadata[cQ.f] = !1
+        }, this.ZkO = OO => {
+          if (OO.metadata) {
+            OO.metadata[Jy.d] && ((0, vy.j)(OO.metadata[Jy.c], OO), OO.metadata[Jy.d] = !1), OO.metadata[Jy.c] === dO && (OO.iN = !1), OO.metadata[Jy.c] = void 0, OO.metadata[Jy.u] = void 0;
+            var yO = OO.metadata[Jy.j];
+            yO && yO.entries && (OO.metadata[Jy.h] && LO.removeEntry(yO, OO), yO.GkO--, yO.GkO <= 0 && (delete zO[yO.fkO], (0, vy.j)(kO.blocks, yO))), LO.ZkO(OO), OO.metadata[Jy.j] = null, OO.metadata[Jy.h] = !1
           }
-        }, this.tlY = function(YY) {
-          let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (YY.metadata[cQ.j]) {
-            if (YY.metadata[cQ.f] === QY) return;
-            var bY = YY.metadata[cQ.j];
-            bY && bY.entries && (QY ? HY.mlY(bY, YY) : HY.removeEntry(bY, YY)), YY.metadata[cQ.f] = QY
+        }, this.okO = function(OO) {
+          let yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (OO.metadata[Jy.j]) {
+            if (OO.metadata[Jy.h] === yO) return;
+            var EO = OO.metadata[Jy.j];
+            EO && EO.entries && (yO ? LO.DkO(EO, OO) : LO.removeEntry(EO, OO)), OO.metadata[Jy.h] = yO
           } else {
-            if (YY.metadata[cQ.d] === QY) return;
-            var vY = YY.metadata[cQ.b] || lY.PlY;
-            QY ? vY.push(YY) : (0, jQ.n)(vY, YY), YY.metadata[cQ.d] = QY
+            if (OO.metadata[Jy.d] === yO) return;
+            var zO = OO.metadata[Jy.c] || kO.UkO;
+            yO ? zO.push(OO) : (0, vy.j)(zO, OO), OO.metadata[Jy.d] = yO
           }
         };
-        var VY = () => {},
-          yY = QY * YY.hf.rZ.fZ,
-          pY = (YY, QY) => {
-            YY.blocks.forEach((YY => {
-              YY.abY.ilY(QY), YY.MbY.ilY(QY), YY.rlY.forEach((YY => YY.ilY(QY))), YY.blocks && pY(YY, QY)
+        var BO = () => {},
+          HO = yO * OO.uV.Xh.Jh,
+          QO = (OO, yO) => {
+            OO.blocks.forEach((OO => {
+              OO.uEO.pkO(yO), OO.TEO.pkO(yO), OO.RkO.forEach((OO => OO.pkO(yO))), OO.blocks && QO(OO, yO)
             }))
           },
-          ZY = (YY, QY) => {
-            var bY = new qY.l(YY[0], YY[1], YY[2]),
-              lY = new qY.l(YY[0] + QY, YY[1] + QY, YY[2] + QY);
-            return new mQ.d(bY, lY, void 0, void 0, void 0, VY)
+          hO = (OO, yO) => {
+            var EO = new nO.m(OO[0], OO[1], OO[2]),
+              kO = new nO.m(OO[0] + yO, OO[1] + yO, OO[2] + yO);
+            return new fy.d(EO, kO, void 0, void 0, void 0, BO)
           };
-        HY = bb(bY, lY, YY.hf, ZY, ((YY, QY) => {
-          for (var bY = 0; bY < BY.length; bY++) {
-            var lY = BY[bY];
-            lY.isEnabled(!1) && (vb(lY, QY) && rQ.h.prototype.push.call(YY, lY))
+        LO = EE(EO, kO, OO.uV, hO, ((OO, yO) => {
+          for (var EO = 0; EO < dO.length; EO++) {
+            var kO = dO[EO];
+            kO.isEnabled(!1) && (zE(kO, yO) && Zy.d.prototype.push.call(OO, kO))
           }
         }))
       }
     }
 
-    function Bb(YY) {
+    function dE(OO) {
       const {
-        holderPosition: QY,
-        holderRotation: bY,
-        p_: lY,
-        fov: HY,
-        near: vY,
-        far: qY
-      } = YY.model.y_, BY = YY.alY;
-      BY.position.TbY(QY[0], QY[1], QY[2]), BY.rotation.TbY(bY[0], bY[1], bY[2]);
-      const VY = YY.camera;
-      VY.position.TbY(lY[0], lY[1], lY[2]), VY.fov = HY, VY.minZ = vY, VY.maxZ = qY
+        holderPosition: yO,
+        holderRotation: EO,
+        F_: kO,
+        fov: LO,
+        near: zO,
+        far: nO
+      } = OO.model.R_, dO = OO.IkO;
+      dO.position.xEO(yO[0], yO[1], yO[2]), dO.rotation.xEO(EO[0], EO[1], EO[2]);
+      const BO = OO.camera;
+      BO.position.xEO(kO[0], kO[1], kO[2]), BO.fov = LO, BO.minZ = zO, BO.maxZ = nO
     }
 
-    function Vb(YY) {
-      const QY = YY.GK(),
-        bY = QY,
-        lY = bY._gl;
-      if (!lY || bY.Mw < 2 || QY.B3 || lY.getParameter(lY.DEPTH_BITS) < 24) return !1;
-      const HY = YY._renderingManager,
-        vY = HY.getRenderingGroup(-1),
-        qY = HY.getRenderingGroup(0),
-        BY = KQ.c.prototype.render;
-      return vY.render = function(YY, QY, bY, lY, HY, vY, VY, yY, pY) {
-        (YY || qY._empty) && BY.call(this, YY, QY, bY, lY, HY, vY, VY, yY, pY)
-      }, qY.render = function(YY, bY, HY, qY) {
-        let VY = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          yY = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          ZY = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          fY = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          CY = arguments.length > 8 ? arguments[8] : void 0;
-        YY ? BY.call(this, YY, bY, HY, qY, VY, yY, ZY, fY, CY) : (QY.setAlphaMode(pY.e.ALPHA_DISABLE), BY.call(this, null, !1, !1, qY, VY, yY, ZY, !1), vY._empty || (lY.depthRange(1, 1), BY.call(vY, null, bY, HY, qY, VY, yY, ZY, fY, CY), lY.depthRange(0, 1)), BY.call(this, null, bY, HY, qY, !1, !1, !1, fY, CY))
+    function BE(OO) {
+      const yO = OO.IU(),
+        EO = yO,
+        kO = EO._gl;
+      if (!kO || EO.rG < 2 || yO.kS || kO.getParameter(kO.DEPTH_BITS) < 24) return !1;
+      const LO = OO._renderingManager,
+        zO = LO.getRenderingGroup(-1),
+        nO = LO.getRenderingGroup(0),
+        dO = Dy.d.prototype.render;
+      return zO.render = function(OO, yO, EO, kO, LO, zO, BO, HO, QO) {
+        (OO || nO._empty) && dO.call(this, OO, yO, EO, kO, LO, zO, BO, HO, QO)
+      }, nO.render = function(OO, EO, LO, nO) {
+        let BO = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          HO = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          hO = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          VO = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          tO = arguments.length > 8 ? arguments[8] : void 0;
+        OO ? dO.call(this, OO, EO, LO, nO, BO, HO, hO, VO, tO) : (yO.setAlphaMode(QO.d.ALPHA_DISABLE), dO.call(this, null, !1, !1, nO, BO, HO, hO, !1), zO._empty || (kO.depthRange(1, 1), dO.call(zO, null, EO, LO, nO, BO, HO, hO, VO, tO), kO.depthRange(0, 1)), dO.call(this, null, EO, LO, nO, !1, !1, !1, VO, tO))
       }, !0
     }
 
-    function yb(YY, QY) {
-      return [QY, AQ.i].map(((QY, bY) => {
-        const lY = new HY.b("light", qY.l.FromArray(QY), YY);
-        return lY.diffuse = vY.d.FromArray([1, 1, 1]), lY.specular = vY.d.FromArray([1, 1, 1]), lY.intensity = AQ.e[bY], lY
+    function HE(OO, yO) {
+      return [yO, cy.e].map(((yO, EO) => {
+        const kO = new LO.d("light", nO.m.FromArray(yO), OO);
+        return kO.diffuse = zO.c.FromArray([1, 1, 1]), kO.specular = zO.c.FromArray([1, 1, 1]), kO.intensity = cy.c[EO], kO
       }))
     }
-    class pb extends VY.c {
+    class QE extends BO.c {
       constructor() {
         super(...arguments), this.heldTexture = null
       }
       get texture() {
         return this.heldTexture
       }
-      set texture(YY) {
-        var QY;
-        this.heldTexture = YY, this.particleTexture = null !== (QY = null === YY || void 0 === YY ? void 0 : YY.mirror) && void 0 !== QY ? QY : null
+      set texture(OO) {
+        var yO;
+        this.heldTexture = OO, this.particleTexture = null !== (yO = null === OO || void 0 === OO ? void 0 : OO.mirror) && void 0 !== yO ? yO : null
       }
       isEmitting() {
         return this.isStarted() && !this._stopped
       }
       dispose() {
-        let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        YY && (this.particleTexture = null, (0, yY.o)(this.heldTexture), this.heldTexture = null), super.dispose(YY, QY, bY)
+        let OO = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        OO && (this.particleTexture = null, (0, HO.v)(this.heldTexture), this.heldTexture = null), super.dispose(OO, yO, EO)
       }
     }
 
-    function Zb(YY, QY, bY, lY) {
-      return QY && !QY.failed ? QY.K8(bY, lY) : new pb(bY, lY, YY)
+    function hE(OO, yO, EO, kO) {
+      return yO && !yO.failed ? yO.XM(EO, kO) : new QE(EO, kO, OO)
     }
-    const fb = new WeakMap;
+    const VE = new WeakMap;
 
-    function Cb(YY, QY, bY) {
-      var lY;
-      let HY = null !== (lY = fb.get(YY)) && void 0 !== lY ? lY : null;
-      return !HY && YY.GK().Mw >= 2 && (HY = new yQ(YY, (QY => {
-        console.error(`Particle programs failed in scene ${YY.uid}: ${QY}`)
-      })), fb.set(YY, HY)), Zb(YY, HY, QY, bY)
+    function tE(OO, yO, EO) {
+      var kO;
+      let LO = null !== (kO = VE.get(OO)) && void 0 !== kO ? kO : null;
+      return !LO && OO.IU().rG >= 2 && (LO = new Hy(OO, (yO => {
+        console.error(`Particle programs failed in scene ${OO.uid}: ${yO}`)
+      })), VE.set(OO, LO)), hE(OO, LO, yO, EO)
     }
-    const ob = lY.b.Zero();
-    const Fb = {
-      klY: function(YY, QY) {
-        return new ZQ(YY, QY.FX, {
-          preserveDrawingBuffer: QY.preserveDrawingBuffer,
+    const gE = kO.c.Zero();
+    const wE = {
+      rkO: function(OO, yO) {
+        return new hy(OO, yO.dN, {
+          preserveDrawingBuffer: yO.preserveDrawingBuffer,
           powerPreference: "high-performance",
           alpha: !1,
           stencil: !1
         })
       },
-      SlY: function(YY, QY) {
-        ! function(YY, QY, bY) {
-          const lY = new DQ.e(YY.engine);
-          YY.KB = lY, lY.detachControl(), lY.autoClear = !1, eQ.e.MIN_RENDERINGGROUPS = -1;
-          for (let vY = eQ.e.MIN_RENDERINGGROUPS; vY <= 1; vY++) lY.setRenderingOrder(vY, KQ.c.PainterSortCompare, KQ.c.PainterSortCompare, KQ.c.PainterSortCompare);
-          lY.setRenderingAutoClearDepthStencil(0, !1), xQ.c.Enabled = !1, YY.slY = new qb(YY, Math.round(QY.nlY)), YY.alY = new FQ.d("camHolder", lY), YY.camera = new oQ.e("camera", new qY.l(0, 0, 0), lY), YY.camera.parent = YY.alY, Bb(YY), (0, AQ.l)(YY, ((YY, QY, bY) => (0, GQ.j)(QY, bY, YY.KB))), lY.clearColor = vY.g.FromArray(QY.clearColor), lY.ambientColor = vY.d.FromArray(QY.ambientColor);
-          const HY = bY(lY, QY.RlY);
-          lY.onNewLightAddedObservable.add((YY => {
-            HY.some((QY => QY === YY)) || console.error(`Light "${YY.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
-          })), lY.skipPointerMovePicking = !0
-        }(YY, QY, yb), Vb(YY.KB)
+      CkO: function(OO, yO) {
+        ! function(OO, yO, EO) {
+          const kO = new Ry.d(OO.engine);
+          OO.TO = kO, kO.detachControl(), kO.autoClear = !1, Uy.b.MIN_RENDERINGGROUPS = -1;
+          for (let zO = Uy.b.MIN_RENDERINGGROUPS; zO <= 1; zO++) kO.setRenderingOrder(zO, Dy.d.PainterSortCompare, Dy.d.PainterSortCompare, Dy.d.PainterSortCompare);
+          kO.setRenderingAutoClearDepthStencil(0, !1), by.b.Enabled = !1, OO.qkO = new nE(OO, Math.round(yO.xkO)), OO.IkO = new wy.d("camHolder", kO), OO.camera = new gy.c("camera", new nO.m(0, 0, 0), kO), OO.camera.parent = OO.IkO, dE(OO), (0, cy.f)(OO, ((OO, yO, EO) => (0, Ky.f)(yO, EO, OO.TO))), kO.clearColor = zO.f.FromArray(yO.clearColor), kO.ambientColor = zO.c.FromArray(yO.ambientColor);
+          const LO = EO(kO, yO.akO);
+          kO.onNewLightAddedObservable.add((OO => {
+            LO.some((yO => yO === OO)) || console.error(`Light "${OO.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
+          })), kO.skipPointerMovePicking = !0
+        }(OO, yO, HE), BE(OO.TO)
       },
-      MlY: Bb,
-      setBabylonFog: function(YY, QY, bY, lY) {
-        const HY = YY.KB;
-        HY.fogMode = 3, HY.fogStart = QY, HY.fogEnd = bY, HY.fogColor.set(lY[0], lY[1], lY[2])
+      NkO: dE,
+      setBabylonFog: function(OO, yO, EO, kO) {
+        const LO = OO.TO;
+        LO.fogMode = 3, LO.fogStart = yO, LO.fogEnd = EO, LO.fogColor.set(kO[0], kO[1], kO[2])
       },
-      YHY: function(YY, QY, bY) {
-        return YY.engine.Mw >= 2 && !YY.QHY && (YY.QHY = new yQ(YY.KB, YY.bHY)), Zb(YY.KB, YY.QHY, QY, bY)
+      AkO: function(OO, yO, EO) {
+        return OO.engine.rG >= 2 && !OO.ekO && (OO.ekO = new Hy(OO.TO, OO.SkO)), hE(OO.TO, OO.ekO, yO, EO)
       },
-      HHY: function(YY, QY) {
-        YY.KB.mw.forEach((bY => {
-          if (bY instanceof BQ) return void bY.vlY(QY, YY.hf.eo);
-          const lY = bY;
-          if (lY.emitter.getConnectedParticleSystems)
-            for (const YY of lY._particles) YY.position.set(YY.position.x - QY[0], YY.position.y - QY[1], YY.position.z - QY[2]);
+      OLO: function(OO, yO) {
+        OO.TO.IG.forEach((EO => {
+          if (EO instanceof dy) return void EO.AEO(yO, OO.uV.mg);
+          const kO = EO;
+          if (kO.emitter.getConnectedParticleSystems)
+            for (const OO of kO._particles) OO.position.set(OO.position.x - yO[0], OO.position.y - yO[1], OO.position.z - yO[2]);
           else {
-            if (!lY.worldOffset) throw new Error("Particle system has no world offset");
-            lY.worldOffset.x = -YY.hf.eo[0], lY.worldOffset.y = -YY.hf.eo[1], lY.worldOffset.z = -YY.hf.eo[2]
+            if (!kO.worldOffset) throw new Error("Particle system has no world offset");
+            kO.worldOffset.x = -OO.uV.mg[0], kO.worldOffset.y = -OO.uV.mg[1], kO.worldOffset.z = -OO.uV.mg[2]
           }
         }))
       },
-      linesFromArrays: function(YY, QY, bY) {
-        const lY = new BY.c(QY, YY.KB, null, void 0, void 0, !1);
-        return (0, GQ.f)(QY, bY, YY.KB, lY), lY
+      linesFromArrays: function(OO, yO, EO) {
+        const kO = new dO.e(yO, OO.TO, null, void 0, void 0, !1);
+        return (0, Ky.c)(yO, EO, OO.TO, kO), kO
       },
-      GlY: SQ,
-      lHY: function(YY, QY) {
-        return ob.origin.K3(QY.origin), ob.direction.K3(QY.direction), ob.length = QY.length, ob.epsilon = QY.epsilon, ob.lHY(YY, !1, void 0, !1, void 0, !0).pickedPoint
+      tkO: ey,
+      MkO: function(OO, yO) {
+        return gE.origin.bS(yO.origin), gE.direction.bS(yO.direction), gE.length = yO.length, gE.epsilon = yO.epsilon, gE.MkO(OO, !1, void 0, !1, void 0, !0).pickedPoint
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

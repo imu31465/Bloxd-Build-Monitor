@@ -1,106 +1,106 @@
 export const id = 91;
 export const ids = [83, 91, 127];
 export const modules = {
-  38313: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => vY,
-      f: () => qY,
-      j: () => VY,
-      n: () => yY,
-      q: () => BY
+  38027: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => zO,
+      h: () => nO,
+      j: () => BO,
+      k: () => HO,
+      l: () => dO
     });
-    var lY = bY(105),
-      HY = bY(2310);
-    const vY = ".bloxdreplay",
-      qY = "application/octet-stream";
+    var kO = EO(92),
+      LO = EO(2175);
+    const zO = ".bloxdreplay",
+      nO = "application/octet-stream";
 
-    function BY() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${vY}`
+    function dO() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${zO}`
     }
 
-    function VY() {
-      return !(0, lY.isMobileApp)()
+    function BO() {
+      return !(0, kO.isMobileApp)()
     }
 
-    function yY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BY();
-      return (0, HY.b)(new Blob([YY], {
-        type: qY
-      }), QY), QY
+    function HO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dO();
+      return (0, LO.e)(new Blob([OO], {
+        type: nO
+      }), yO), yO
     }
   },
-  42007: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => ZY,
-      h: () => fY
+  41655: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => hO,
+      h: () => VO
     });
-    var lY = bY(739),
-      HY = bY(29),
-      vY = bY(12191);
-    const qY = "replayFileKeptForReload",
-      BY = "replayFileKeptForReloadAt",
-      VY = "replayFileKeptForReloadTab",
-      yY = 3e5,
-      pY = 5e3;
-    async function ZY(YY, QY) {
-      const bY = Date.now(),
-        vY = {
-          at: bY,
-          bytes: YY,
-          source: QY
+    var kO = EO(692),
+      LO = EO(32),
+      zO = EO(11939);
+    const nO = "replayFileKeptForReload",
+      dO = "replayFileKeptForReloadAt",
+      BO = "replayFileKeptForReloadTab",
+      HO = 3e5,
+      QO = 5e3;
+    async function hO(OO, yO) {
+      const EO = Date.now(),
+        zO = {
+          at: EO,
+          bytes: OO,
+          source: yO
         },
-        yY = await Promise.race([(async () => await HY.h.setItem(BY, bY) && HY.h.setItem(qY, vY))(), (0, lY.M)(pY).then((() => !1))]);
-      yY || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
-      const ZY = {
-        at: bY,
-        kp: yY
+        HO = await Promise.race([(async () => await LO.g.setItem(dO, EO) && LO.g.setItem(nO, zO))(), (0, kO.I)(QO).then((() => !1))]);
+      HO || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
+      const hO = {
+        at: EO,
+        hh: HO
       };
-      HY.m.setItem(VY, ZY)
+      LO.k.setItem(BO, hO)
     }
-    async function fY() {
-      var YY;
-      const QY = HY.m.getItem(VY);
-      null !== QY && HY.m.removeItem(VY);
-      const bY = Date.now(),
-        lY = await HY.h.getItem(BY),
-        pY = null !== QY && bY - QY.at <= yY,
-        ZY = null !== QY && lY === QY.at;
-      let fY = null;
-      if (null !== lY && (ZY || ("number" !== typeof lY || bY - lY > yY)) && (fY = pY && ZY && QY.kp ? await HY.h.getItem(qY) : null, await Promise.all([HY.h.removeItem(BY), HY.h.removeItem(qY)])), !pY) return null;
-      if ((null === (YY = fY) || void 0 === YY ? void 0 : YY.at) !== QY.at) throw new Error(vY.e.replayNotKept.text);
+    async function VO() {
+      var OO;
+      const yO = LO.k.getItem(BO);
+      null !== yO && LO.k.removeItem(BO);
+      const EO = Date.now(),
+        kO = await LO.g.getItem(dO),
+        QO = null !== yO && EO - yO.at <= HO,
+        hO = null !== yO && kO === yO.at;
+      let VO = null;
+      if (null !== kO && (hO || ("number" !== typeof kO || EO - kO > HO)) && (VO = QO && hO && yO.hh ? await LO.g.getItem(nO) : null, await Promise.all([LO.g.removeItem(dO), LO.g.removeItem(nO)])), !QO) return null;
+      if ((null === (OO = VO) || void 0 === OO ? void 0 : OO.at) !== yO.at) throw new Error(zO.c.replayNotKept.text);
       return {
-        bytes: fY.bytes,
-        source: fY.source
+        bytes: VO.bytes,
+        source: VO.source
       }
     }
   },
-  41999: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY,
-      f: () => vY,
-      j: () => HY
+  41651: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => kO,
+      e: () => zO,
+      f: () => LO
     });
-    const lY = [9];
+    const kO = [9];
 
-    function HY(YY) {
-      return lY.includes(YY)
+    function LO(OO) {
+      return kO.includes(OO)
     }
 
-    function vY(YY) {
-      return null !== YY && YY >= 3 && YY < lY[0]
+    function zO(OO) {
+      return null !== OO && OO >= 3 && OO < kO[0]
     }
   },
-  12191: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      i: () => yY,
-      k: () => pY,
-      l: () => VY
+  11939: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => nO,
+      f: () => HO,
+      i: () => QO,
+      k: () => BO
     });
-    var lY = bY(18);
-    const HY = 1500,
-      vY = 1e3,
-      qY = {
+    var kO = EO(24);
+    const LO = 1500,
+      zO = 1e3,
+      nO = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -209,232 +209,232 @@ export const modules = {
           type: "Error"
         }
       },
-      BY = new Set(Object.values(qY).filter((YY => "Error" === YY.type)).map((YY => YY.text)));
+      dO = new Set(Object.values(nO).filter((OO => "Error" === OO.type)).map((OO => OO.text)));
 
-    function VY(YY) {
-      return YY instanceof Error && BY.has(YY.message) ? YY.message : void 0
+    function BO(OO) {
+      return OO instanceof Error && dO.has(OO.message) ? OO.message : void 0
     }
 
-    function yY(YY) {
-      lY.n.Rp("hideBottomMessage", YY.text)
+    function HO(OO) {
+      kO.l.Bh("hideBottomMessage", OO.text)
     }
 
-    function pY(YY) {
-      var QY;
-      const bY = null !== (QY = YY.timeoutMs) && void 0 !== QY ? QY : "Error" === YY.type ? HY : vY;
-      lY.n.Rp("showBottomMessage", {
-        message: YY.text,
-        timeoutLength: bY,
-        type: YY.type
+    function QO(OO) {
+      var yO;
+      const EO = null !== (yO = OO.timeoutMs) && void 0 !== yO ? yO : "Error" === OO.type ? LO : zO;
+      kO.l.Bh("showBottomMessage", {
+        message: OO.text,
+        timeoutLength: EO,
+        type: OO.type
       })
     }
   },
-  7544: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      Howl: () => HY.Howl,
-      Howler: () => HY.Howler,
-      howlerOutput: () => VY,
-      howlerResumed: () => mY,
-      musicOutput: () => GY,
-      readyAudioContext: () => rY,
-      resumeHowler: () => LY,
-      whenAudioOutput: () => xY
+  7338: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      Howl: () => LO.Howl,
+      Howler: () => LO.Howler,
+      howlerOutput: () => BO,
+      howlerResumed: () => fO,
+      musicOutput: () => KO,
+      readyAudioContext: () => ZO,
+      resumeHowler: () => FO,
+      whenAudioOutput: () => bO
     });
-    var lY, HY = bY(7550),
-      vY = bY(6080),
-      qY = bY(6910);
-    const BY = HY.Howler,
-      VY = BY;
+    var kO, LO = EO(7344),
+      zO = EO(5947),
+      nO = EO(6713);
+    const dO = LO.Howler,
+      BO = dO;
 
-    function yY() {
-      var YY, QY;
-      if (BY.ctx || !BY.usingWebAudio || "undefined" === typeof AudioContext || !(0, qY.i)()) return;
-      const bY = navigator.audioSession;
-      let lY;
-      "auto" === (null === bY || void 0 === bY ? void 0 : bY.type) && (bY.type = "ambient");
+    function HO() {
+      var OO, yO;
+      if (dO.ctx || !dO.usingWebAudio || "undefined" === typeof AudioContext || !(0, nO.n)()) return;
+      const EO = navigator.audioSession;
+      let kO;
+      "auto" === (null === EO || void 0 === EO ? void 0 : EO.type) && (EO.type = "ambient");
       try {
-        lY = new AudioContext({
+        kO = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const HY = lY.createGain();
-      HY.gain.setValueAtTime(BY._muted ? 0 : null !== (YY = BY._volume) && void 0 !== YY ? YY : 1, lY.currentTime), HY.connect(lY.destination), BY.ctx = lY, BY.masterGain = HY, null === (QY = BY._setup) || void 0 === QY || QY.call(BY)
+      const LO = kO.createGain();
+      LO.gain.setValueAtTime(dO._muted ? 0 : null !== (OO = dO._volume) && void 0 !== OO ? OO : 1, kO.currentTime), LO.connect(kO.destination), dO.ctx = kO, dO.masterGain = LO, null === (yO = dO._setup) || void 0 === yO || yO.call(dO)
     }
-    BY._mobileUnloaded = !0;
-    const pY = BY.volume.bind(HY.Howler);
-    BY.volume = function() {
-      return yY(), pY(...arguments)
+    dO._mobileUnloaded = !0;
+    const QO = dO.volume.bind(LO.Howler);
+    dO.volume = function() {
+      return HO(), QO(...arguments)
     };
-    const ZY = BY.mute.bind(HY.Howler);
-    BY.mute = YY => (yY(), ZY(YY));
-    const fY = HY.Howl.prototype,
-      CY = fY.init;
-    fY.init = function(YY) {
-      return yY(), CY.call(this, YY)
+    const hO = dO.mute.bind(LO.Howler);
+    dO.mute = OO => (HO(), hO(OO));
+    const VO = LO.Howl.prototype,
+      tO = VO.init;
+    VO.init = function(OO) {
+      return HO(), tO.call(this, OO)
     };
-    let oY = [];
-    const FY = BY._setup;
+    let gO = [];
+    const wO = dO._setup;
 
-    function xY(YY) {
-      BY.ctx && BY.masterGain ? YY() : oY.push(YY)
+    function bO(OO) {
+      dO.ctx && dO.masterGain ? OO() : gO.push(OO)
     }
 
-    function KY() {
-      for (; BY._html5AudioPool.length < BY.html5PoolSize;) {
-        const YY = new Audio;
-        YY._unlocked = !0, BY._releaseHtml5Audio(YY)
+    function DO() {
+      for (; dO._html5AudioPool.length < dO.html5PoolSize;) {
+        const OO = new Audio;
+        OO._unlocked = !0, dO._releaseHtml5Audio(OO)
       }
-      for (const QY of BY._howls)
-        if (!QY._webAudio)
-          for (const bY of QY._getSoundIds()) {
-            var YY;
-            const lY = null === (YY = QY._soundById(bY)) || void 0 === YY ? void 0 : YY._node;
-            lY && !lY._unlocked && (lY._unlocked = !0, lY.load())
+      for (const yO of dO._howls)
+        if (!yO._webAudio)
+          for (const EO of yO._getSoundIds()) {
+            var OO;
+            const kO = null === (OO = yO._soundById(EO)) || void 0 === OO ? void 0 : OO._node;
+            kO && !kO._unlocked && (kO._unlocked = !0, kO.load())
           }
     }
-    BY._setup = function() {
-      if (null === FY || void 0 === FY || FY.call(this), BY.ctx && BY.masterGain && oY.length > 0) {
-        const QY = oY;
-        oY = [];
-        for (const bY of QY) try {
-          bY()
-        } catch (YY) {
-          console.error("Audio output waiter failed", YY)
+    dO._setup = function() {
+      if (null === wO || void 0 === wO || wO.call(this), dO.ctx && dO.masterGain && gO.length > 0) {
+        const yO = gO;
+        gO = [];
+        for (const EO of yO) try {
+          EO()
+        } catch (OO) {
+          console.error("Audio output waiter failed", OO)
         }
       }
-    }, (0, qY.i)() && (BY._unlockAudio = () => {
-      const YY = BY.ctx;
-      if (BY._audioUnlocked || !YY) return;
-      BY.autoUnlock = !1;
-      const QY = YY.createBuffer(1, 1, 22050);
-      BY._scratchBuffer = QY;
-      const bY = new AbortController;
-      let lY = "afterPaint";
-      const HY = () => {
-          var lY;
-          if (BY._audioUnlocked) return;
-          null === (lY = BY._autoResume) || void 0 === lY || lY.call(BY);
-          const HY = YY.createBufferSource();
-          HY.buffer = QY, HY.connect(YY.destination), HY.start(0), YY.resume().catch((() => {})), HY.onended = () => {
-            HY.disconnect(0), BY._audioUnlocked = !0, bY.abort();
-            for (const YY of BY._howls) YY._emit("unlock")
+    }, (0, nO.n)() && (dO._unlockAudio = () => {
+      const OO = dO.ctx;
+      if (dO._audioUnlocked || !OO) return;
+      dO.autoUnlock = !1;
+      const yO = OO.createBuffer(1, 1, 22050);
+      dO._scratchBuffer = yO;
+      const EO = new AbortController;
+      let kO = "afterPaint";
+      const LO = () => {
+          var kO;
+          if (dO._audioUnlocked) return;
+          null === (kO = dO._autoResume) || void 0 === kO || kO.call(dO);
+          const LO = OO.createBufferSource();
+          LO.buffer = yO, LO.connect(OO.destination), LO.start(0), OO.resume().catch((() => {})), LO.onended = () => {
+            LO.disconnect(0), dO._audioUnlocked = !0, EO.abort();
+            for (const OO of dO._howls) OO._emit("unlock")
           }
         },
-        VY = () => {
-          KY(), HY()
+        BO = () => {
+          DO(), LO()
         },
-        yY = QY => {
-          if (KY(), "inTap" === lY) {
-            if ("running" === YY.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), HY()
-          } else "afterPaint" === lY && (lY = "queued", (0, vY.e)(QY.timeStamp, (() => {
-            lY = "inTap", HY()
+        HO = yO => {
+          if (DO(), "inTap" === kO) {
+            if ("running" === OO.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), LO()
+          } else "afterPaint" === kO && (kO = "queued", (0, zO.b)(yO.timeStamp, (() => {
+            kO = "inTap", LO()
           })))
         };
-      for (const vY of ["touchstart", "touchend"]) document.addEventListener(vY, VY, {
+      for (const zO of ["touchstart", "touchend"]) document.addEventListener(zO, BO, {
         capture: !0,
-        signal: bY.signal
+        signal: EO.signal
       });
-      for (const vY of qY.b) document.addEventListener(vY, yY, {
+      for (const zO of nO.e) document.addEventListener(zO, HO, {
         capture: !0,
-        signal: bY.signal
+        signal: EO.signal
       })
     });
-    let eY = 0;
-    const DY = null === (lY = BY._autoSuspend) || void 0 === lY ? void 0 : lY.bind(HY.Howler);
+    let UO = 0;
+    const RO = null === (kO = dO._autoSuspend) || void 0 === kO ? void 0 : kO.bind(LO.Howler);
 
-    function GY() {
-      rY();
+    function KO() {
+      ZO();
       const {
-        ctx: YY,
-        masterGain: QY
-      } = BY;
-      return YY && QY ? {
-        ctx: YY,
-        destination: QY,
-        holdAwake: YY => {
-          var QY, bY;
-          (eY += YY ? 1 : -1, YY) ? null === (QY = BY._autoResume) || void 0 === QY || QY.call(BY): null === (bY = BY._autoSuspend) || void 0 === bY || bY.call(BY)
+        ctx: OO,
+        masterGain: yO
+      } = dO;
+      return OO && yO ? {
+        ctx: OO,
+        destination: yO,
+        holdAwake: OO => {
+          var yO, EO;
+          (UO += OO ? 1 : -1, OO) ? null === (yO = dO._autoResume) || void 0 === yO || yO.call(dO): null === (EO = dO._autoSuspend) || void 0 === EO || EO.call(dO)
         },
         sleep: () => {
-          var QY;
-          if (eY > 0 || "suspending" === BY.state || "running" !== YY.state) return;
-          AY(), null === (QY = BY._autoSuspend) || void 0 === QY || QY.call(BY);
-          const bY = BY._suspendTimer;
-          if (null === bY || void 0 === bY) return;
-          clearTimeout(bY), BY._suspendTimer = null, BY.state = "suspending";
-          const lY = () => {
-            var YY, QY;
-            (BY.state = "suspended", BY._resumeAfterSuspend) && (delete BY._resumeAfterSuspend, null === (YY = BY._autoResume) || void 0 === YY || YY.call(BY), null === (QY = BY._autoSuspend) || void 0 === QY || QY.call(BY))
+          var yO;
+          if (UO > 0 || "suspending" === dO.state || "running" !== OO.state) return;
+          cO(), null === (yO = dO._autoSuspend) || void 0 === yO || yO.call(dO);
+          const EO = dO._suspendTimer;
+          if (null === EO || void 0 === EO) return;
+          clearTimeout(EO), dO._suspendTimer = null, dO.state = "suspending";
+          const kO = () => {
+            var OO, yO;
+            (dO.state = "suspended", dO._resumeAfterSuspend) && (delete dO._resumeAfterSuspend, null === (OO = dO._autoResume) || void 0 === OO || OO.call(dO), null === (yO = dO._autoSuspend) || void 0 === yO || yO.call(dO))
           };
-          YY.suspend().then(lY, lY)
+          OO.suspend().then(kO, kO)
         },
-        wake: LY
+        wake: FO
       } : null
     }
 
-    function AY() {
-      BY._suspendTimer && (clearTimeout(BY._suspendTimer), BY._suspendTimer = null)
+    function cO() {
+      dO._suspendTimer && (clearTimeout(dO._suspendTimer), dO._suspendTimer = null)
     }
 
-    function LY() {
-      const YY = BY.ctx;
-      if (YY && "running" !== YY.state) {
-        if ("suspending" === BY.state) return BY._resumeAfterSuspend = !0, void YY.resume().catch((() => {}));
-        AY(), YY.resume().then(PY, (() => {}))
+    function FO() {
+      const OO = dO.ctx;
+      if (OO && "running" !== OO.state) {
+        if ("suspending" === dO.state) return dO._resumeAfterSuspend = !0, void OO.resume().catch((() => {}));
+        cO(), OO.resume().then(GO, (() => {}))
       }
     }
 
-    function mY() {
-      "suspending" !== BY.state ? PY() : BY._resumeAfterSuspend = !0
+    function fO() {
+      "suspending" !== dO.state ? GO() : dO._resumeAfterSuspend = !0
     }
 
-    function PY() {
-      var YY;
-      BY.state = "running";
-      for (const QY of BY._howls) QY._emit("resume");
-      null === (YY = BY._autoSuspend) || void 0 === YY || YY.call(BY)
+    function GO() {
+      var OO;
+      dO.state = "running";
+      for (const yO of dO._howls) yO._emit("resume");
+      null === (OO = dO._autoSuspend) || void 0 === OO || OO.call(dO)
     }
 
-    function rY() {
-      var YY;
-      (BY.volume(), BY.ctx && BY.autoUnlock) && (null === (YY = BY._unlockAudio) || void 0 === YY || YY.call(BY))
+    function ZO() {
+      var OO;
+      (dO.volume(), dO.ctx && dO.autoUnlock) && (null === (OO = dO._unlockAudio) || void 0 === OO || OO.call(dO))
     }
-    DY && (BY._autoSuspend = () => eY > 0 ? HY.Howler : DY()), Promise.all([bY.e(241), bY.e(240)]).then((() => bY(12503))).catch((YY => {
-      console.error("Button click sound failed to load", YY)
+    RO && (dO._autoSuspend = () => UO > 0 ? LO.Howler : RO()), Promise.all([EO.e(241), EO.e(240)]).then((() => EO(12267))).catch((OO => {
+      console.error("Button click sound failed to load", OO)
     }))
   },
-  54395: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => lY,
-      e: () => HY
+  53999: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO,
+      f: () => LO
     });
-    const lY = ["recording", "freecam", "keyframe"];
+    const kO = ["recording", "freecam", "keyframe"];
 
-    function HY() {
-      const YY = crypto.getRandomValues(new Uint32Array(2));
-      return BigInt(YY[1]) << 32n | BigInt(YY[0])
+    function LO() {
+      const OO = crypto.getRandomValues(new Uint32Array(2));
+      return BigInt(OO[1]) << 32n | BigInt(OO[0])
     }
   },
-  65434: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      HOLD_TIMEOUT_MS: () => yY,
-      ReplayViewer: () => ZY
+  64987: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      HOLD_TIMEOUT_MS: () => HO,
+      ReplayViewer: () => hO
     });
-    var lY = bY(12191),
-      HY = bY(42007),
-      vY = bY(41999),
-      qY = bY(6922),
-      BY = bY(7455),
-      VY = bY(54395);
-    const yY = 1e4,
-      pY = new Set(["Cf"]);
-    class ZY {
-      constructor(YY) {
-        var QY;
-        this.deps = YY, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (QY = YY.now) && void 0 !== QY ? QY : () => performance.now()
+    var kO = EO(11939),
+      LO = EO(41655),
+      zO = EO(41651),
+      nO = EO(6723),
+      dO = EO(7266),
+      BO = EO(53999);
+    const HO = 1e4,
+      QO = new Set(["fV"]);
+    class hO {
+      constructor(OO) {
+        var yO;
+        this.deps = OO, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (yO = OO.now) && void 0 !== yO ? yO : () => performance.now()
       }
       get inPlayback() {
         return this.playback
@@ -443,7 +443,7 @@ export const modules = {
         return this.lastView
       }
       get isOpen() {
-        return null !== this.lastView && this.lastView.state !== BY.qd.None
+        return null !== this.lastView && this.lastView.state !== dO.sd.None
       }
       get keyframes() {
         return this.deps.client.keyframes()
@@ -455,112 +455,112 @@ export const modules = {
         return null !== this.pendingSave
       }
       get saveRefusal() {
-        return this.cropping ? lY.e.cropBusy.text : null
+        return this.cropping ? kO.c.cropBusy.text : null
       }
       get cropping() {
         return this.cropAsked || this.cropRunning
       }
-      async open(YY, QY) {
-        var bY, vY, qY, VY;
+      async open(OO, yO) {
+        var EO, zO, nO, BO;
         const {
-          client: yY
+          client: HO
         } = this.deps;
         if (!this.playback) {
-          if (!yY.setPlayback(!0)) throw new Error(lY.e.cantOpen.text);
+          if (!HO.setPlayback(!0)) throw new Error(kO.c.cantOpen.text);
           this.playback = !0, this.deps.onChange()
         }
         this.hold("opening"), this.loadingOpens++;
-        const pY = this.epoch;
-        let ZY;
+        const QO = this.epoch;
+        let hO;
         try {
-          var fY;
-          ZY = await yY.open(YY, (() => (0, HY.e)(YY, QY)), null !== (fY = QY.followEntityId) && void 0 !== fY ? fY : null)
+          var VO;
+          hO = await HO.open(OO, (() => (0, LO.d)(OO, yO)), null !== (VO = yO.followEntityId) && void 0 !== VO ? VO : null)
         } finally {
           this.loadingOpens--
         }
-        if (pY !== this.epoch && "reloading" !== ZY) throw new Error(lY.e.coreStopped.text);
-        if ("opening" !== ZY) {
+        if (QO !== this.epoch && "reloading" !== hO) throw new Error(kO.c.coreStopped.text);
+        if ("opening" !== hO) {
           this.opening || 0 !== this.loadingOpens || this.release("opening");
-          const YY = function(YY) {
-            switch (YY) {
+          const OO = function(OO) {
+            switch (OO) {
               case "reloading":
                 return null;
               case "stopped":
-              case BY.ed.ModuleTrap:
-                return lY.e.coreStopped;
-              case BY.ed.ModuleLoad:
-                return lY.e.viewerLoadFailed;
-              case BY.ed.TooLarge:
-                return lY.e.cantOpen
+              case dO.id.ModuleTrap:
+                return kO.c.coreStopped;
+              case dO.id.ModuleLoad:
+                return kO.c.viewerLoadFailed;
+              case dO.id.TooLarge:
+                return kO.c.cantOpen
             }
-          }(ZY);
-          if (null === YY) return;
-          throw new Error(YY.text)
+          }(hO);
+          if (null === OO) return;
+          throw new Error(OO.text)
         }
-        return this.rejectSave(new Error(lY.e.saveClosed.text)), this.fileName = null !== (bY = null !== (vY = QY.fileName) && void 0 !== vY ? vY : null === (qY = QY.fileHandle) || void 0 === qY ? void 0 : qY.name) && void 0 !== bY ? bY : null, this.fileHandle = null !== (VY = QY.fileHandle) && void 0 !== VY ? VY : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((YY, QY) => {
+        return this.rejectSave(new Error(kO.c.saveClosed.text)), this.fileName = null !== (EO = null !== (zO = yO.fileName) && void 0 !== zO ? zO : null === (nO = yO.fileHandle) || void 0 === nO ? void 0 : nO.name) && void 0 !== EO ? EO : null, this.fileHandle = null !== (BO = yO.fileHandle) && void 0 !== BO ? BO : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((OO, yO) => {
           this.pendingOpen = {
-            resolve: YY,
-            reject: QY
+            resolve: OO,
+            reject: yO
           }
         }))
       }
       play() {
-        this.holds.has("Cf") || this.deps.client.play()
+        this.holds.has("fV") || this.deps.client.play()
       }
       pause() {
         this.deps.client.pause()
       }
       holdForShaderPackFailure() {
-        this.isOpen && this.pause(), this.hold("Cf")
+        this.isOpen && this.pause(), this.hold("fV")
       }
-      seek(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const bY = this.lastView;
-        null !== bY && (QY || YY < bY.AZ) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(YY, QY)
+      seek(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const EO = this.lastView;
+        null !== EO && (yO || OO < EO.xh) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(OO, yO)
       }
-      setSpeed(YY) {
-        this.deps.client.setSpeed(YY)
+      setSpeed(OO) {
+        this.deps.client.setSpeed(OO)
       }
-      setCameraMode(YY) {
-        this.deps.client.setCameraMode(YY)
+      setCameraMode(OO) {
+        this.deps.client.setCameraMode(OO)
       }
       cycleCameraMode() {
-        const YY = this.lastView;
-        null !== YY && YY.state !== BY.qd.None && this.setCameraMode(VY.b[(VY.b.indexOf(YY.cameraMode) + 1) % VY.b.length])
+        const OO = this.lastView;
+        null !== OO && OO.state !== dO.sd.None && this.setCameraMode(BO.d[(BO.d.indexOf(OO.cameraMode) + 1) % BO.d.length])
       }
       addKeyframe() {
         this.edited(this.deps.client.addKeyframe())
       }
-      setKeyframe(YY) {
-        this.edited(this.deps.client.setKeyframe(YY))
+      setKeyframe(OO) {
+        this.edited(this.deps.client.setKeyframe(OO))
       }
-      moveKeyframe(YY, QY) {
-        this.edited(this.deps.client.moveKeyframe(YY, QY))
+      moveKeyframe(OO, yO) {
+        this.edited(this.deps.client.moveKeyframe(OO, yO))
       }
-      deleteKeyframes(YY, QY) {
-        this.edited(this.deps.client.deleteKeyframes(YY, QY))
+      deleteKeyframes(OO, yO) {
+        this.edited(this.deps.client.deleteKeyframes(OO, yO))
       }
-      setMark(YY) {
-        this.edited(this.deps.client.setMark(YY))
+      setMark(OO) {
+        this.edited(this.deps.client.setMark(OO))
       }
-      crop(YY, QY) {
-        return !(QY <= YY) && (null !== this.pendingSave ? (this.deps.notify(lY.e.saveBusy), !1) : !!this.deps.client.crop(YY, QY) && (this.cropAsked = !0, this.hold("crop"), !0))
+      crop(OO, yO) {
+        return !(yO <= OO) && (null !== this.pendingSave ? (this.deps.notify(kO.c.saveBusy), !1) : !!this.deps.client.crop(OO, yO) && (this.cropAsked = !0, this.hold("crop"), !0))
       }
       save() {
-        return null !== this.pendingSave ? Promise.reject(new Error(lY.e.saveBusy.text)) : new Promise(((YY, QY) => {
-          const bY = {
-            resolve: YY,
-            reject: QY
+        return null !== this.pendingSave ? Promise.reject(new Error(kO.c.saveBusy.text)) : new Promise(((OO, yO) => {
+          const EO = {
+            resolve: OO,
+            reject: yO
           };
-          this.pendingSave = bY, this.editsAtSave = this.edits, this.deps.client.save((0, VY.e)()).then((YY => {
-            this.pendingSave === bY && this.saveStarted(YY)
-          }), (YY => {
-            this.pendingSave === bY && this.rejectSave(YY instanceof Error ? YY : new Error(String(YY)))
+          this.pendingSave = EO, this.editsAtSave = this.edits, this.deps.client.save((0, BO.f)()).then((OO => {
+            this.pendingSave === EO && this.saveStarted(OO)
+          }), (OO => {
+            this.pendingSave === EO && this.rejectSave(OO instanceof Error ? OO : new Error(String(OO)))
           }))
         }))
       }
-      saveStarted(YY) {
-        switch (YY) {
+      saveStarted(OO) {
+        switch (OO) {
           case "sealing":
             return;
           case "busy":
@@ -571,40 +571,40 @@ export const modules = {
             return void this.saveFailed(!1)
         }
       }
-      markSaved(YY, QY) {
-        var bY, lY;
-        this.fileHandle = YY, this.fileName = null !== (bY = null !== (lY = null === YY || void 0 === YY ? void 0 : YY.name) && void 0 !== lY ? lY : QY) && void 0 !== bY ? bY : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
+      markSaved(OO, yO) {
+        var EO, kO;
+        this.fileHandle = OO, this.fileName = null !== (EO = null !== (kO = null === OO || void 0 === OO ? void 0 : OO.name) && void 0 !== kO ? kO : yO) && void 0 !== EO ? EO : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
       }
       end() {
-        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(lY.e.coreStopped.text)), this.rejectSave(new Error(lY.e.saveClosed.text)), this.lastView = null, this.deps.onChange()
+        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(kO.c.coreStopped.text)), this.rejectSave(new Error(kO.c.saveClosed.text)), this.lastView = null, this.deps.onChange()
       }
       afterFrame() {
-        var YY, QY, bY;
-        const lY = this.deps.client.view(),
-          HY = lY !== this.lastView;
-        this.lastView = lY, this.opening && null !== lY && lY.state !== BY.qd.None && lY.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, qY.c)()), this.cropAsked ? (this.cropAsked = !1, null !== lY && lY.state === BY.qd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== lY && lY.state !== BY.qd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
-        const vY = 0 === this.settleFrames && 0 === (null !== (YY = null === (QY = (bY = this.deps).meshPending) || void 0 === QY ? void 0 : QY.call(bY)) && void 0 !== YY ? YY : 0);
-        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && vY && this.release("opening"), this.holds.has("seek") && vY && this.release("seek"), this.holds.has("crop") && !this.cropRunning && vY && this.release("crop");
-        const VY = this.now();
-        for (const [qY, BY] of this.holds) !pY.has(qY) && VY - BY >= yY && this.release(qY);
-        this.saveRefused && !this.cropping && this.saveFailed(!1), HY && this.deps.onChange()
+        var OO, yO, EO;
+        const kO = this.deps.client.view(),
+          LO = kO !== this.lastView;
+        this.lastView = kO, this.opening && null !== kO && kO.state !== dO.sd.None && kO.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, nO.g)()), this.cropAsked ? (this.cropAsked = !1, null !== kO && kO.state === dO.sd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== kO && kO.state !== dO.sd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
+        const zO = 0 === this.settleFrames && 0 === (null !== (OO = null === (yO = (EO = this.deps).meshPending) || void 0 === yO ? void 0 : yO.call(EO)) && void 0 !== OO ? OO : 0);
+        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && zO && this.release("opening"), this.holds.has("seek") && zO && this.release("seek"), this.holds.has("crop") && !this.cropRunning && zO && this.release("crop");
+        const BO = this.now();
+        for (const [nO, dO] of this.holds) !QO.has(nO) && BO - dO >= HO && this.release(nO);
+        this.saveRefused && !this.cropping && this.saveFailed(!1), LO && this.deps.onChange()
       }
       cropped() {
-        (0, qY.c)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
+        (0, nO.g)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
       }
-      onFailed(YY) {
-        switch (YY.reason) {
-          case BY.ed.TooLarge:
+      onFailed(OO) {
+        switch (OO.reason) {
+          case dO.id.TooLarge:
             break;
-          case BY.ed.Open:
-          case BY.ed.NothingStaged: {
+          case dO.id.Open:
+          case dO.id.NothingStaged: {
             this.opening = !1, this.release("opening");
-            const QY = (0, vY.f)(YY.version) ? lY.e.replayTooOld : lY.e.cantOpen;
-            null === this.pendingOpen && this.deps.notify(QY), this.settleOpen(new Error(QY.text));
+            const yO = (0, zO.e)(OO.version) ? kO.c.replayTooOld : kO.c.cantOpen;
+            null === this.pendingOpen && this.deps.notify(yO), this.settleOpen(new Error(yO.text));
             break
           }
-          case BY.ed.Crop:
-            if (YY.code === BY.bd.Busy) {
+          case dO.id.Crop:
+            if (OO.code === dO.hd.Busy) {
               this.cropBusy();
               break
             }
@@ -612,93 +612,93 @@ export const modules = {
               this.saveFailed(!1);
               break
             }
-            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(lY.e.cropFailed);
+            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(kO.c.cropFailed);
             break;
-          case BY.ed.ModuleTrap:
-          case BY.ed.ModuleLoad:
-          case BY.ed.Port:
-            this.moduleEnded(YY.reason === BY.ed.ModuleTrap ? lY.e.coreStopped : lY.e.cantOpen);
+          case dO.id.ModuleTrap:
+          case dO.id.ModuleLoad:
+          case dO.id.Port:
+            this.moduleEnded(OO.reason === dO.id.ModuleTrap ? kO.c.coreStopped : kO.c.cantOpen);
             break;
-          case BY.ed.NotLive:
+          case dO.id.NotLive:
             console.warn("[bloxd-wasm-client] the core refused a recorder command in playback");
             break;
           default:
-            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${YY.reason})`), this.seekAsked = !1, this.release("seek")
+            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${OO.reason})`), this.seekAsked = !1, this.release("seek")
         }
         this.deps.onChange()
       }
-      moduleEnded(YY) {
-        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(YY), this.settleOpen(new Error(YY.text))
+      moduleEnded(OO) {
+        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(OO), this.settleOpen(new Error(OO.text))
       }
-      saveDone(YY) {
-        const QY = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === QY || void 0 === QY || QY.resolve(YY)
+      saveDone(OO) {
+        const yO = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === yO || void 0 === yO || yO.resolve(OO)
       }
-      saveFailed(YY) {
-        this.rejectSave(new Error(YY ? lY.e.saveBusy.text : "The replay couldn't be saved"))
+      saveFailed(OO) {
+        this.rejectSave(new Error(OO ? kO.c.saveBusy.text : "The replay couldn't be saved"))
       }
-      edited(YY) {
-        YY && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
+      edited(OO) {
+        OO && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
       }
       cropBusy() {
-        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(lY.e.cropBusy.text)) : this.deps.notify(lY.e.cropBusy)
+        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(kO.c.cropBusy.text)) : this.deps.notify(kO.c.cropBusy)
       }
       resetInFlight() {
         this.opening = !1, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0
       }
-      settleOpen(YY) {
-        const QY = this.pendingOpen;
-        this.pendingOpen = null, null === YY ? null === QY || void 0 === QY || QY.resolve() : null === QY || void 0 === QY || QY.reject(YY)
+      settleOpen(OO) {
+        const yO = this.pendingOpen;
+        this.pendingOpen = null, null === OO ? null === yO || void 0 === yO || yO.resolve() : null === yO || void 0 === yO || yO.reject(OO)
       }
-      rejectSave(YY) {
-        const QY = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === QY || void 0 === QY || QY.reject(YY)
+      rejectSave(OO) {
+        const yO = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === yO || void 0 === yO || yO.reject(OO)
       }
-      hold(YY) {
-        const QY = 0 === this.holds.size;
-        this.holds.set(YY, this.now()), QY && this.deps.setHoldDraws(!0)
+      hold(OO) {
+        const yO = 0 === this.holds.size;
+        this.holds.set(OO, this.now()), yO && this.deps.setHoldDraws(!0)
       }
-      release(YY) {
-        this.holds.delete(YY) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
+      release(OO) {
+        this.holds.delete(OO) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
       }
       releaseAll() {
         this.holds.size > 0 && (this.holds.clear(), this.deps.setHoldDraws(!1))
       }
     }
   },
-  65426: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      MESH_TAIL_MS: () => UY,
-      PLAY_START_TIMEOUT_MS: () => tY,
-      startWasmReplayVideoExport: () => IY
+  64985: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      MESH_TAIL_MS: () => NO,
+      PLAY_START_TIMEOUT_MS: () => qO,
+      startWasmReplayVideoExport: () => YO
     });
-    var lY = bY(2310),
-      HY = bY(1776),
-      vY = bY(64),
-      qY = bY(1391),
-      BY = bY.n(qY),
-      VY = bY(1900),
-      yY = bY(1621),
-      pY = bY(105);
-    const ZY = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
-      fY = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
+    var kO = EO(2175),
+      LO = EO(1631),
+      zO = EO(58),
+      nO = EO(1230),
+      dO = EO.n(nO),
+      BO = EO(1768),
+      HO = EO(1461),
+      QO = EO(92);
+    const hO = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
+      VO = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
 
-    function CY(YY) {
-      return "webm" === YY ? ZY : fY
+    function tO(OO) {
+      return "webm" === OO ? hO : VO
     }
 
-    function oY(YY) {
-      for (const QY of YY)
-        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(QY)) return QY;
+    function gO(OO) {
+      for (const yO of OO)
+        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(yO)) return yO;
       return null
     }
 
-    function FY(YY) {
-      return null !== oY(CY(YY))
+    function wO(OO) {
+      return null !== gO(tO(OO))
     }
-    var xY = bY(1587),
-      KY = bY(1418);
-    const eY = [{
+    var bO = EO(1431),
+      DO = EO(1265);
+    const UO = [{
       id: "webm",
       label: "WebM",
       description: "Usually less screen tearing, but may not play in all media players."
@@ -708,179 +708,179 @@ export const modules = {
       description: "Works in more players, but may show graphical glitches on some devices."
     }];
 
-    function DY() {
-      return FY("webm") ? "webm" : FY("mp4") ? "mp4" : "webm"
+    function RO() {
+      return wO("webm") ? "webm" : wO("mp4") ? "mp4" : "webm"
     }
 
-    function GY(YY) {
+    function KO(OO) {
       let {
-        cards: QY
-      } = YY;
-      return (0, KY.jsx)("div", {
+        cards: yO
+      } = OO;
+      return (0, DO.jsx)("div", {
         className: "ReplayVideoExportOptionCards",
-        children: QY.map((YY => (0, KY.jsxs)("div", {
+        children: yO.map((OO => (0, DO.jsxs)("div", {
           className: "ReplayVideoExportOptionColumn",
-          children: [(0, KY.jsx)(xY.c, {
+          children: [(0, DO.jsx)(bO.b, {
             level: 2,
-            className: BY()("ReplayVideoExportOptionCard", {
-              Selected: YY.selected,
-              Disabled: YY.disabled
+            className: dO()("ReplayVideoExportOptionCard", {
+              Selected: OO.selected,
+              Disabled: OO.disabled
             }),
             onClick: () => {
-              YY.disabled || YY.onSelect()
+              OO.disabled || OO.onSelect()
             },
-            children: (0, KY.jsxs)("div", {
+            children: (0, DO.jsxs)("div", {
               className: "ReplayVideoExportOptionCardBody",
-              children: [(0, KY.jsx)("div", {
+              children: [(0, DO.jsx)("div", {
                 className: "ReplayVideoExportOptionCardLabel",
-                children: YY.label
-              }), (0, KY.jsx)("div", {
+                children: OO.label
+              }), (0, DO.jsx)("div", {
                 className: "ReplayVideoExportOptionCardDescription",
-                children: YY.description
+                children: OO.description
               })]
             })
-          }), YY.disabled && YY.disabledReason && (0, KY.jsx)(xY.c, {
+          }), OO.disabled && OO.disabledReason && (0, DO.jsx)(bO.b, {
             level: 2,
             className: "ReplayVideoExportOptionError SmallTextLight",
-            children: YY.disabledReason
+            children: OO.disabledReason
           })]
-        }, YY.id)))
+        }, OO.id)))
       })
     }
-    const AY = (0, vY.memo)((function(YY) {
+    const cO = (0, zO.memo)((function(OO) {
       let {
-        hasPlaybackMark: QY,
-        canIncludeUi: bY,
-        includeUiDisabledReason: lY,
-        selectionRef: HY,
-        closePopup: qY
-      } = YY;
-      const BY = FY("webm") || FY("mp4"),
-        [ZY, fY] = (0, vY.useState)(DY),
-        [CY, oY] = (0, vY.useState)(bY),
-        xY = BY && FY(ZY);
-      if (!BY) {
-        const YY = (0, pY.isMobile)() ? "screen recording" : "OBS";
-        return (0, KY.jsxs)("div", {
+        hasPlaybackMark: yO,
+        canIncludeUi: EO,
+        includeUiDisabledReason: kO,
+        selectionRef: LO,
+        closePopup: nO
+      } = OO;
+      const dO = wO("webm") || wO("mp4"),
+        [hO, VO] = (0, zO.useState)(RO),
+        [tO, gO] = (0, zO.useState)(EO),
+        bO = dO && wO(hO);
+      if (!dO) {
+        const OO = (0, QO.isMobile)() ? "screen recording" : "OBS";
+        return (0, DO.jsxs)("div", {
           className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-          children: [(0, KY.jsx)(yY.e, {
+          children: [(0, DO.jsx)(HO.c, {
             children: "Can't export video"
-          }), (0, KY.jsx)("div", {
+          }), (0, DO.jsx)("div", {
             className: "PromptGenericPopupSubtitle SmallTextLight",
-            children: `Your device does not support exporting. Try recording with an external software like ${YY}.`
-          }), (0, KY.jsx)("div", {
+            children: `Your device does not support exporting. Try recording with an external software like ${OO}.`
+          }), (0, DO.jsx)("div", {
             className: "PromptGenericPopupBody",
-            children: (0, KY.jsx)(VY.R, {
+            children: (0, DO.jsx)(BO.N, {
               className: "PromptGenericPopupBodyButton",
               onClick: () => {
-                HY.options = null, qY()
+                LO.options = null, nO()
               },
               children: "Close"
             })
           })]
         })
       }
-      const AY = QY ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
-        LY = [{
+      const cO = yO ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
+        FO = [{
           id: "withoutUi",
           label: "Without UI",
           description: "Usually cleaner and sharper.",
-          selected: !CY,
+          selected: !tO,
           disabled: !1,
           disabledReason: null,
           onSelect: () => {
-            oY(!1)
+            gO(!1)
           }
         }, {
           id: "withUi",
           label: "With UI",
           description: "Includes HUD elements. May look worse on some devices.",
-          selected: CY,
-          disabled: !bY,
-          disabledReason: lY,
+          selected: tO,
+          disabled: !EO,
+          disabledReason: kO,
           onSelect: () => {
-            oY(!0)
+            gO(!0)
           }
         }],
-        mY = eY.map((YY => {
-          const QY = FY(YY.id);
+        fO = UO.map((OO => {
+          const yO = wO(OO.id);
           return {
-            id: YY.id,
-            label: YY.label,
-            description: YY.description,
-            selected: ZY === YY.id,
-            disabled: !QY,
+            id: OO.id,
+            label: OO.label,
+            description: OO.description,
+            selected: hO === OO.id,
+            disabled: !yO,
             disabledReason: "Your device doesn't support this format",
             onSelect: () => {
-              fY(YY.id)
+              VO(OO.id)
             }
           }
         }));
-      return (0, KY.jsxs)("div", {
+      return (0, DO.jsxs)("div", {
         className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-        children: [(0, KY.jsx)(yY.e, {
+        children: [(0, DO.jsx)(HO.c, {
           children: "Export video?"
-        }), (0, KY.jsx)("div", {
+        }), (0, DO.jsx)("div", {
           className: "PromptGenericPopupSubtitle SmallTextLight",
-          children: AY
-        }), (0, KY.jsxs)("div", {
+          children: cO
+        }), (0, DO.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, KY.jsx)("div", {
+          children: [(0, DO.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "UI"
-          }), (0, KY.jsx)(GY, {
-            cards: LY
+          }), (0, DO.jsx)(KO, {
+            cards: FO
           })]
-        }), (0, KY.jsxs)("div", {
+        }), (0, DO.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, KY.jsx)("div", {
+          children: [(0, DO.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "Format"
-          }), (0, KY.jsx)(GY, {
-            cards: mY
+          }), (0, DO.jsx)(KO, {
+            cards: fO
           })]
-        }), (0, KY.jsxs)("div", {
+        }), (0, DO.jsxs)("div", {
           className: "PromptGenericPopupBody",
-          children: [(0, KY.jsx)(VY.n, {
+          children: [(0, DO.jsx)(BO.j, {
             className: "PromptGenericPopupBodyButton PromptGenericPopupBodyPrimaryButton",
-            disabled: !xY,
+            disabled: !bO,
             onClick: () => {
-              HY.options = {
-                format: ZY,
-                includeUi: bY && CY
-              }, qY()
+              LO.options = {
+                format: hO,
+                includeUi: EO && tO
+              }, nO()
             },
             children: "Export"
-          }), (0, KY.jsx)(VY.R, {
+          }), (0, DO.jsx)(BO.N, {
             className: "PromptGenericPopupBodyButton",
             onClick: () => {
-              HY.options = null, qY()
+              LO.options = null, nO()
             },
             children: "Cancel"
           })]
         })]
       })
     }));
-    var LY = bY(38313),
-      mY = bY(12191),
-      PY = bY(7544),
-      rY = bY(6928),
-      jY = bY(6922);
-    let cY = null;
+    var FO = EO(38027),
+      fO = EO(11939),
+      GO = EO(7338),
+      ZO = EO(6726),
+      vO = EO(6723);
+    let JO = null;
 
-    function hY() {
+    function pO() {
       return function() {
-        const YY = (0, jY.b)();
+        const OO = (0, vO.e)();
         for (const {
-            group: QY,
-            dataAttr: bY
+            group: yO,
+            dataAttr: EO
           }
-          of rY.i)
-          if (bY && YY[QY]) return !0;
+          of ZO.f)
+          if (EO && OO[yO]) return !0;
         return !1
       }() ? function() {
-        var YY;
-        return "function" === typeof(null === (YY = navigator.mediaDevices) || void 0 === YY ? void 0 : YY.getDisplayMedia)
+        var OO;
+        return "function" === typeof(null === (OO = navigator.mediaDevices) || void 0 === OO ? void 0 : OO.getDisplayMedia)
       }() ? {
         canIncludeUi: !0,
         includeUiDisabledReason: null
@@ -892,298 +892,298 @@ export const modules = {
         includeUiDisabledReason: "No UI to include"
       }
     }
-    async function wY(YY, QY, bY) {
-      return YY ? async function() {
-        const YY = await navigator.mediaDevices.getDisplayMedia({
+    async function mO(OO, yO, EO) {
+      return OO ? async function() {
+        const OO = await navigator.mediaDevices.getDisplayMedia({
           video: !0,
           audio: !1,
           preferCurrentTab: !0,
           selfBrowserSurface: "include"
         });
-        for (const QY of YY.getAudioTracks()) QY.stop(), YY.removeTrack(QY);
-        return YY
-      }(): QY().captureStream(Math.max(1, Math.round(bY)))
+        for (const yO of OO.getAudioTracks()) yO.stop(), OO.removeTrack(yO);
+        return OO
+      }(): yO().captureStream(Math.max(1, Math.round(EO)))
     }
-    var dY = bY(43268);
-    let gY = !1;
+    var jO = EO(42955);
+    let sO = !1;
 
-    function zY(YY) {
-      YY.holdInput(!1), (0, dY.e)(!1)
+    function oO(OO) {
+      OO.holdInput(!1), (0, jO.c)(!1)
     }
-    async function iY(YY) {
-      var QY, bY;
-      if ((0, dY.b)() || gY) return;
-      const vY = YY();
-      if (!vY) return;
-      if (!(0, LY.j)()) return void HY.NotificationProvider.showAlertPopup({
+    async function iO(OO) {
+      var yO, EO;
+      if ((0, jO.b)() || sO) return;
+      const zO = OO();
+      if (!zO) return;
+      if (!(0, FO.j)()) return void LO.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: mY.e.appCantSave.text,
+        subtitle: fO.c.appCantSave.text,
         confirmText: "OK"
       });
-      gY = !0;
-      let qY = null;
-      const BY = vY.playbackMarkInTick,
+      sO = !0;
+      let nO = null;
+      const dO = zO.playbackMarkInTick,
         {
-          canIncludeUi: VY,
-          includeUiDisabledReason: yY
-        } = hY();
+          canIncludeUi: BO,
+          includeUiDisabledReason: HO
+        } = pO();
       try {
-        qY = await async function(YY) {
+        nO = await async function(OO) {
           let {
-            hasPlaybackMark: QY,
-            canIncludeUi: bY,
-            includeUiDisabledReason: lY
-          } = YY;
-          const vY = {
+            hasPlaybackMark: yO,
+            canIncludeUi: EO,
+            includeUiDisabledReason: kO
+          } = OO;
+          const zO = {
               options: null
             },
-            qY = HY.NotificationProvider.showCustomPopup({
-              body: YY => (0, KY.jsx)(AY, {
-                hasPlaybackMark: QY,
-                canIncludeUi: bY,
-                includeUiDisabledReason: lY,
-                selectionRef: vY,
-                closePopup: YY
+            nO = LO.NotificationProvider.showCustomPopup({
+              body: OO => (0, DO.jsx)(cO, {
+                hasPlaybackMark: yO,
+                canIncludeUi: EO,
+                includeUiDisabledReason: kO,
+                selectionRef: zO,
+                closePopup: OO
               }),
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "replayVideoExportOptions"
             });
-          return "notificationTornDown" === await qY.getResult() ? null : vY.options
+          return "notificationTornDown" === await nO.getResult() ? null : zO.options
         }({
-          hasPlaybackMark: null !== BY,
-          canIncludeUi: VY,
-          includeUiDisabledReason: yY
+          hasPlaybackMark: null !== dO,
+          canIncludeUi: BO,
+          includeUiDisabledReason: HO
         })
       } finally {
-        gY = !1
+        sO = !1
       }
-      if (!qY) return;
-      const pY = null !== (QY = null === (bY = vY.startFailure) || void 0 === bY ? void 0 : bY.call(vY)) && void 0 !== QY ? QY : null;
-      if (null !== pY) return void HY.NotificationProvider.showAlertPopup({
+      if (!nO) return;
+      const QO = null !== (yO = null === (EO = zO.startFailure) || void 0 === EO ? void 0 : EO.call(zO)) && void 0 !== yO ? yO : null;
+      if (null !== QO) return void LO.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: pY
+        subtitle: QO
       });
-      if (! function(YY) {
-          return !(0, dY.b)() && ((0, dY.e)(!0), YY.holdInput(!0), !0)
-        }(vY)) return;
-      let ZY = null;
+      if (! function(OO) {
+          return !(0, jO.b)() && ((0, jO.c)(!0), OO.holdInput(!0), !0)
+        }(zO)) return;
+      let hO = null;
       try {
-        ZY = await wY(qY.includeUi, (() => vY.canvas()), vY.Yf)
-      } catch (jY) {
-        return console.error("Failed to create video stream for export", jY), zY(vY), void HY.NotificationProvider.showAlertPopup({
+        hO = await mO(nO.includeUi, (() => zO.canvas()), zO.QV)
+      } catch (vO) {
+        return console.error("Failed to create video stream for export", vO), oO(zO), void LO.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: jY instanceof Error ? jY.message : "Could not start capture."
+          subtitle: vO instanceof Error ? vO.message : "Could not start capture."
         })
       }
-      let fY = null;
-      const FY = [];
-      let xY = null,
-        eY = null;
+      let VO = null;
+      const wO = [];
+      let bO = null,
+        UO = null;
       try {
-        var DY, GY, rY;
-        fY = vY.playbackSpeed(), vY.closeViewer(), vY.setPlaybackSpeed(1), vY.pause(), vY.seekToTick(null !== BY && void 0 !== BY ? BY : 0);
-        const YY = await async function() {
-          const YY = PY.Howler.masterGain;
-          if (!PY.Howler.ctx || !YY) return null;
-          await PY.Howler.ctx.resume();
-          const QY = PY.Howler.ctx.createMediaStreamDestination();
-          YY.connect(QY), cY = QY;
-          const [bY] = QY.stream.getAudioTracks();
-          return null !== bY && void 0 !== bY ? bY : null
+        var RO, KO, ZO;
+        VO = zO.playbackSpeed(), zO.closeViewer(), zO.setPlaybackSpeed(1), zO.pause(), zO.seekToTick(null !== dO && void 0 !== dO ? dO : 0);
+        const OO = await async function() {
+          const OO = GO.Howler.masterGain;
+          if (!GO.Howler.ctx || !OO) return null;
+          await GO.Howler.ctx.resume();
+          const yO = GO.Howler.ctx.createMediaStreamDestination();
+          OO.connect(yO), JO = yO;
+          const [EO] = yO.stream.getAudioTracks();
+          return null !== EO && void 0 !== EO ? EO : null
         }();
-        eY = new MediaStream;
-        for (const lY of ZY.getVideoTracks()) eY.addTrack(lY);
-        YY && eY.addTrack(YY);
-        const QY = function(YY) {
-          const QY = oY(CY(YY));
-          if (!QY) throw new Error(`No MediaRecorder mime type available for ${YY}`);
-          return QY
-        }(qY.format);
-        xY = new MediaRecorder(eY, {
-          mimeType: QY,
+        UO = new MediaStream;
+        for (const kO of hO.getVideoTracks()) UO.addTrack(kO);
+        OO && UO.addTrack(OO);
+        const yO = function(OO) {
+          const yO = gO(tO(OO));
+          if (!yO) throw new Error(`No MediaRecorder mime type available for ${OO}`);
+          return yO
+        }(nO.format);
+        bO = new MediaRecorder(UO, {
+          mimeType: yO,
           videoBitsPerSecond: 8e6
-        }), xY.ondataavailable = YY => {
-          YY.data.size > 0 && FY.push(YY.data)
+        }), bO.ondataavailable = OO => {
+          OO.data.size > 0 && wO.push(OO.data)
         };
-        const bY = new Promise((YY => {
-          xY.onstop = () => {
-            YY()
+        const EO = new Promise((OO => {
+          bO.onstop = () => {
+            OO()
           }
         }));
-        await (null === (DY = vY.seekSettled) || void 0 === DY ? void 0 : DY.call(vY));
-        const [VY] = ZY.getVideoTracks();
-        xY.start(250), vY.play();
-        const yY = await
-        function(YY, QY, bY) {
-          return new Promise((lY => {
-            let HY = !1;
-            const vY = YY => {
-                HY || (HY = !0, BY(), QY.removeEventListener("ended", qY), lY(YY))
+        await (null === (RO = zO.seekSettled) || void 0 === RO ? void 0 : RO.call(zO));
+        const [BO] = hO.getVideoTracks();
+        bO.start(250), zO.play();
+        const HO = await
+        function(OO, yO, EO) {
+          return new Promise((kO => {
+            let LO = !1;
+            const zO = OO => {
+                LO || (LO = !0, dO(), yO.removeEventListener("ended", nO), kO(OO))
               },
-              qY = () => {
-                vY("captureLost")
+              nO = () => {
+                zO("captureLost")
               },
-              BY = YY.watchPlayback((() => {
-                YY.isPlaying() || vY("completed")
+              dO = OO.watchPlayback((() => {
+                OO.isPlaying() || zO("completed")
               }));
-            QY.addEventListener("ended", qY), bY.onerror = () => {
-              vY("recorderError")
-            }, "ended" !== QY.readyState ? YY.isPlaying() || vY("completed") : vY("captureLost")
+            yO.addEventListener("ended", nO), EO.onerror = () => {
+              zO("recorderError")
+            }, "ended" !== yO.readyState ? OO.isPlaying() || zO("completed") : zO("captureLost")
           }))
-        }(vY, VY, xY);
-        if (vY.pause(), "inactive" !== xY.state && xY.stop(), await bY, "captureLost" === yY) return void HY.NotificationProvider.showAlertPopup({
+        }(zO, BO, bO);
+        if (zO.pause(), "inactive" !== bO.state && bO.stop(), await EO, "captureLost" === HO) return void LO.NotificationProvider.showAlertPopup({
           title: "Video export stopped",
           subtitle: "Screen sharing ended before the replay finished. Nothing was saved."
         });
-        if ("recorderError" === yY) return void HY.NotificationProvider.showAlertPopup({
+        if ("recorderError" === HO) return void LO.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "The recorder encountered an error. Nothing was saved."
         });
-        const pY = null !== (GY = null === (rY = vY.playbackFailure) || void 0 === rY ? void 0 : rY.call(vY)) && void 0 !== GY ? GY : null;
-        if (null !== pY) return void HY.NotificationProvider.showAlertPopup({
+        const QO = null !== (KO = null === (ZO = zO.playbackFailure) || void 0 === ZO ? void 0 : ZO.call(zO)) && void 0 !== KO ? KO : null;
+        if (null !== QO) return void LO.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: `${pY} Nothing was saved.`
+          subtitle: `${QO} Nothing was saved.`
         });
-        const KY = new Blob(FY, {
-          type: QY
+        const DO = new Blob(wO, {
+          type: yO
         });
-        KY.size > 0 ? (0, lY.b)(KY, function(YY, QY) {
-          const bY = function(YY) {
-            return "mp4" === YY ? "mp4" : "webm"
-          }(QY);
-          if (YY) return `${YY.replace(/\.bloxdreplay$/i,"")}.${bY}`;
-          return `bloxd-replay-${Date.now()}.${bY}`
-        }(vY.fileName(), qY.format)) : HY.NotificationProvider.showAlertPopup({
+        DO.size > 0 ? (0, kO.e)(DO, function(OO, yO) {
+          const EO = function(OO) {
+            return "mp4" === OO ? "mp4" : "webm"
+          }(yO);
+          if (OO) return `${OO.replace(/\.bloxdreplay$/i,"")}.${EO}`;
+          return `bloxd-replay-${Date.now()}.${EO}`
+        }(zO.fileName(), nO.format)) : LO.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "No video data was captured. Try again."
         })
-      } catch (jY) {
-        console.error("Replay video export failed", jY), HY.NotificationProvider.showAlertPopup({
+      } catch (vO) {
+        console.error("Replay video export failed", vO), LO.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: jY instanceof Error ? jY.message : "Something went wrong while exporting."
+          subtitle: vO instanceof Error ? vO.message : "Something went wrong while exporting."
         })
       } finally {
-        if (xY && "inactive" !== xY.state) try {
-          xY.stop()
-        } catch (jY) {
-          console.error("Failed to stop MediaRecorder", jY)
+        if (bO && "inactive" !== bO.state) try {
+          bO.stop()
+        } catch (vO) {
+          console.error("Failed to stop MediaRecorder", vO)
         }! function() {
-          const YY = PY.Howler.masterGain;
-          if (cY && YY) {
+          const OO = GO.Howler.masterGain;
+          if (JO && OO) {
             try {
-              YY.disconnect(cY)
-            } catch (jY) {
-              console.error("Failed to disconnect Howler export tee", jY)
+              OO.disconnect(JO)
+            } catch (vO) {
+              console.error("Failed to disconnect Howler export tee", vO)
             }
-            cY = null
-          } else cY = null
+            JO = null
+          } else JO = null
         }();
-        for (const YY of ZY.getTracks()) YY.stop();
-        if (eY)
-          for (const YY of eY.getTracks()) YY.stop();
-        null !== fY && vY.setPlaybackSpeed(fY), vY.pause(), zY(vY), vY.reopenViewer()
+        for (const OO of hO.getTracks()) OO.stop();
+        if (UO)
+          for (const OO of UO.getTracks()) OO.stop();
+        null !== VO && zO.setPlaybackSpeed(VO), zO.pause(), oO(zO), zO.reopenViewer()
       }
     }
-    var uY = bY(65434),
-      OY = bY(7455),
-      WY = bY(4139);
-    const tY = uY.HOLD_TIMEOUT_MS + 5e3,
-      EY = 50,
-      UY = 200;
+    var lO = EO(64987),
+      TO = EO(7266),
+      uO = EO(4054);
+    const qO = lO.HOLD_TIMEOUT_MS + 5e3,
+      xO = 50,
+      NO = 200;
 
-    function NY(YY) {
-      var QY;
-      return (null === (QY = YY.view) || void 0 === QY ? void 0 : QY.state) === OY.qd.Cropping || YY.held.includes("crop")
+    function IO(OO) {
+      var yO;
+      return (null === (yO = OO.view) || void 0 === yO ? void 0 : yO.state) === TO.sd.Cropping || OO.held.includes("crop")
     }
 
-    function IY(YY) {
-      return iY((() => function(YY) {
-        var QY, bY, lY, HY, vY, qY;
-        const BY = YY.viewer(),
-          VY = null !== (QY = null === BY || void 0 === BY ? void 0 : BY.view) && void 0 !== QY ? QY : null,
-          yY = YY.canvas();
-        if (!BY || !VY || VY.state === OY.qd.None || 0 === VY.totalTicks || !yY || NY(BY)) return null;
-        const pY = null !== (bY = YY.now) && void 0 !== bY ? bY : () => performance.now(),
-          ZY = BY.id,
-          fY = () => {
-            const QY = YY.viewer();
-            return QY === BY && QY.id === ZY && QY.isOpen ? QY : null
+    function YO(OO) {
+      return iO((() => function(OO) {
+        var yO, EO, kO, LO, zO, nO;
+        const dO = OO.viewer(),
+          BO = null !== (yO = null === dO || void 0 === dO ? void 0 : dO.view) && void 0 !== yO ? yO : null,
+          HO = OO.canvas();
+        if (!dO || !BO || BO.state === TO.sd.None || 0 === BO.totalTicks || !HO || IO(dO)) return null;
+        const QO = null !== (EO = OO.now) && void 0 !== EO ? EO : () => performance.now(),
+          hO = dO.id,
+          VO = () => {
+            const yO = OO.viewer();
+            return yO === dO && yO.id === hO && yO.isOpen ? yO : null
           },
-          CY = Math.min(null !== (lY = null === (HY = VY.mark) || void 0 === HY ? void 0 : HY.outTick) && void 0 !== lY ? lY : 1 / 0, VY.totalTicks - 1);
-        let oY = null,
-          FY = !1;
-        const xY = () => {
-          var YY, QY;
-          return (null === (YY = fY()) || void 0 === YY || null === (QY = YY.view) || void 0 === QY ? void 0 : QY.state) === OY.qd.Playing
+          tO = Math.min(null !== (kO = null === (LO = BO.mark) || void 0 === LO ? void 0 : LO.outTick) && void 0 !== kO ? kO : 1 / 0, BO.totalTicks - 1);
+        let gO = null,
+          wO = !1;
+        const bO = () => {
+          var OO, yO;
+          return (null === (OO = VO()) || void 0 === OO || null === (yO = OO.view) || void 0 === yO ? void 0 : yO.state) === TO.sd.Playing
         };
         return {
-          Yf: OY.Id,
-          playbackMarkInTick: null !== (vY = null === (qY = VY.mark) || void 0 === qY ? void 0 : qY.inTick) && void 0 !== vY ? vY : null,
+          QV: TO.Ld,
+          playbackMarkInTick: null !== (zO = null === (nO = BO.mark) || void 0 === nO ? void 0 : nO.inTick) && void 0 !== zO ? zO : null,
           startFailure: () => {
-            const YY = fY();
-            return null === YY ? "Another replay opened. Export it again from there." : NY(YY) ? "Wait for the crop to finish, then export again." : null
+            const OO = VO();
+            return null === OO ? "Another replay opened. Export it again from there." : IO(OO) ? "Wait for the crop to finish, then export again." : null
           },
           fileName: () => {
-            var YY, QY;
-            return null !== (YY = null === (QY = fY()) || void 0 === QY ? void 0 : QY.fileName) && void 0 !== YY ? YY : null
+            var OO, yO;
+            return null !== (OO = null === (yO = VO()) || void 0 === yO ? void 0 : yO.fileName) && void 0 !== OO ? OO : null
           },
           playbackSpeed: () => {
-            var YY, QY, bY;
-            return null !== (YY = null === (QY = fY()) || void 0 === QY || null === (bY = QY.view) || void 0 === bY ? void 0 : bY.speed) && void 0 !== YY ? YY : 1
+            var OO, yO, EO;
+            return null !== (OO = null === (yO = VO()) || void 0 === yO || null === (EO = yO.view) || void 0 === EO ? void 0 : EO.speed) && void 0 !== OO ? OO : 1
           },
-          setPlaybackSpeed: YY => {
-            var QY;
-            null === (QY = fY()) || void 0 === QY || QY.setSpeed(YY)
+          setPlaybackSpeed: OO => {
+            var yO;
+            null === (yO = VO()) || void 0 === yO || yO.setSpeed(OO)
           },
           play: () => {
-            var YY;
-            FY = !1, oY = pY(), null === (YY = fY()) || void 0 === YY || YY.play()
+            var OO;
+            wO = !1, gO = QO(), null === (OO = VO()) || void 0 === OO || OO.play()
           },
           pause: () => {
-            var YY;
-            null === (YY = fY()) || void 0 === YY || YY.pause()
+            var OO;
+            null === (OO = VO()) || void 0 === OO || OO.pause()
           },
-          seekToTick: YY => {
-            var QY;
-            null === (QY = fY()) || void 0 === QY || QY.seek(YY, !0)
+          seekToTick: OO => {
+            var yO;
+            null === (yO = VO()) || void 0 === yO || yO.seek(OO, !0)
           },
-          seekSettled: () => new Promise((YY => {
-            const QY = setInterval((() => {
-              const bY = fY();
-              null === bY ? (clearInterval(QY), YY()) : bY.held.includes("seek") || (clearInterval(QY), setTimeout(YY, UY))
-            }), EY)
+          seekSettled: () => new Promise((OO => {
+            const yO = setInterval((() => {
+              const EO = VO();
+              null === EO ? (clearInterval(yO), OO()) : EO.held.includes("seek") || (clearInterval(yO), setTimeout(OO, NO))
+            }), xO)
           })),
           isPlaying: () => {
-            var YY, QY, bY;
-            return null !== oY && null !== fY() && (!!xY() || !FY && (null !== (YY = null === (QY = fY()) || void 0 === QY || null === (bY = QY.view) || void 0 === bY ? void 0 : bY.AZ) && void 0 !== YY ? YY : 0) < CY && pY() - oY < tY)
+            var OO, yO, EO;
+            return null !== gO && null !== VO() && (!!bO() || !wO && (null !== (OO = null === (yO = VO()) || void 0 === yO || null === (EO = yO.view) || void 0 === EO ? void 0 : EO.xh) && void 0 !== OO ? OO : 0) < tO && QO() - gO < qO)
           },
-          watchPlayback: QY => {
-            const bY = YY.watchViewer((() => {
-                FY ||= null !== oY && xY(), QY()
+          watchPlayback: yO => {
+            const EO = OO.watchViewer((() => {
+                wO ||= null !== gO && bO(), yO()
               })),
-              lY = setTimeout(QY, tY + 1);
+              kO = setTimeout(yO, qO + 1);
             return () => {
-              clearTimeout(lY), bY()
+              clearTimeout(kO), EO()
             }
           },
           playbackFailure: () => {
-            var YY, QY;
-            const bY = fY();
-            return null === bY ? "The replay closed before the video finished." : (null !== (YY = null === (QY = bY.view) || void 0 === QY ? void 0 : QY.AZ) && void 0 !== YY ? YY : 0) >= CY ? null : FY ? "The replay stopped before the video finished." : "The replay didn't start playing."
+            var OO, yO;
+            const EO = VO();
+            return null === EO ? "The replay closed before the video finished." : (null !== (OO = null === (yO = EO.view) || void 0 === yO ? void 0 : yO.xh) && void 0 !== OO ? OO : 0) >= tO ? null : wO ? "The replay stopped before the video finished." : "The replay didn't start playing."
           },
-          canvas: () => yY,
+          canvas: () => HO,
           closeViewer: () => {
-            YY.requestViewer("close")
+            OO.requestViewer("close")
           },
           reopenViewer: () => {
-            YY.requestViewer("open")
+            OO.requestViewer("open")
           },
-          holdInput: WY.h
+          holdInput: uO.e
         }
-      }(YY)))
+      }(OO)))
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,307 +1,307 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  40847: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => mY,
-      h: () => PY,
-      l: () => jY
+  40483: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => fO,
+      i: () => GO,
+      m: () => vO
     });
-    var lY = bY(40842),
-      HY = bY(6121),
-      vY = bY(40856),
-      qY = bY(6137);
-    const BY = new(bY(40861).d)(new URL(bY.p + bY.u(44), bY.b), {
+    var kO = EO(40471),
+      LO = EO(5993),
+      zO = EO(40492),
+      nO = EO(6004);
+    const dO = new(EO(40500).b)(new URL(EO.p + EO.u(44), EO.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var VY = bY(1180),
-      yY = bY(105);
-    const pY = 3e4,
-      ZY = 1e4;
-    let fY = null,
-      CY = !1,
-      oY = 0;
-    const FY = new Map;
-    const xY = !1;
+    var BO = EO(1056),
+      HO = EO(92);
+    const QO = 3e4,
+      hO = 1e4;
+    let VO = null,
+      tO = !1,
+      gO = 0;
+    const wO = new Map;
+    const bO = !1;
 
-    function KY() {
-      return !CY && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, yY.isWebKit)()
+    function DO() {
+      return !tO && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, HO.isWebKit)()
     }
 
-    function eY(YY) {
-      var QY;
-      CY || console.warn(`[loading-character] pictures are taken on the page, as their worker ${YY}`), CY = !0, null === (QY = fY) || void 0 === QY || QY.then((YY => {
-        YY.terminate()
-      }), (() => {})), fY = null;
-      for (const bY of FY.values()) bY("failed");
-      FY.clear()
+    function UO(OO) {
+      var yO;
+      tO || console.warn(`[loading-character] pictures are taken on the page, as their worker ${OO}`), tO = !0, null === (yO = VO) || void 0 === yO || yO.then((OO => {
+        OO.terminate()
+      }), (() => {})), VO = null;
+      for (const EO of wO.values()) EO("failed");
+      wO.clear()
     }
 
-    function DY() {
-      return fY ??= (async () => {
-        const YY = await async function() {
-          return await BY.ready(), BY.start()
-        }(), QY = new Promise(((QY, bY) => {
-          YY.onmessage = bY => {
-            var lY;
+    function RO() {
+      return VO ??= (async () => {
+        const OO = await async function() {
+          return await dO.ready(), dO.start()
+        }(), yO = new Promise(((yO, EO) => {
+          OO.onmessage = EO => {
+            var kO;
             let {
-              data: HY
-            } = bY;
-            "started" !== HY.type ? "failed" !== HY.type ? (null === (lY = FY.get(HY.id)) || void 0 === lY || lY(HY.url), FY.delete(HY.id)) : eY(`failed a picture (${HY.message})`) : QY(YY)
-          }, YY.onerror = YY => {
-            YY.preventDefault();
-            const QY = YY.message || "its script did not load or run";
-            eY(`stopped (${QY})`), bY(new Error(QY))
+              data: LO
+            } = EO;
+            "started" !== LO.type ? "failed" !== LO.type ? (null === (kO = wO.get(LO.id)) || void 0 === kO || kO(LO.url), wO.delete(LO.id)) : UO(`failed a picture (${LO.message})`) : yO(OO)
+          }, OO.onerror = OO => {
+            OO.preventDefault();
+            const yO = OO.message || "its script did not load or run";
+            UO(`stopped (${yO})`), EO(new Error(yO))
           }
         }));
-        return (0, VY.h)(QY, pY, `did not start in ${pY/1e3} s`).catch((QY => {
-          throw YY.terminate(), QY
+        return (0, BO.l)(yO, QO, `did not start in ${QO/1e3} s`).catch((yO => {
+          throw OO.terminate(), yO
         }))
-      })(), fY
+      })(), VO
     }
-    const GY = 480,
-      AY = {
+    const KO = 480,
+      cO = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function LY(YY, QY) {
+    function FO(OO, yO) {
       try {
-        performance.measure(YY, {
-          start: QY,
+        performance.measure(OO, {
+          start: yO,
           end: performance.now()
         })
       } catch {}
     }
 
-    function mY(YY) {
-      const QY = Math.min(YY.width, Math.round(YY.height * HY.e));
+    function fO(OO) {
+      const yO = Math.min(OO.width, Math.round(OO.height * LO.f));
       return {
-        canvas: YY,
-        x: Math.round((YY.width - QY) / 2),
-        width: QY,
+        canvas: OO,
+        x: Math.round((OO.width - yO) / 2),
+        width: yO,
         y: 0,
-        height: YY.height
+        height: OO.height
       }
     }
 
-    function PY(YY, QY, bY, HY) {
-      return new Promise((vY => {
-        let BY = !1;
-        const pY = HY => {
-          (0, lY.b)((() => {
-            if (!QY() || !YY.isConnected) return void vY();
-            const lY = mY(YY),
-              fY = rY(lY);
-            if (null === fY) return void vY();
-            if ("kp" === bY.wanted(fY.height)) return bY.kp(), void vY();
-            const GY = (0, qY.k)(),
-              PY = () => {
-                HY > 1 && QY() ? pY(HY - 1) : vY()
+    function GO(OO, yO, EO, LO) {
+      return new Promise((zO => {
+        let dO = !1;
+        const QO = LO => {
+          (0, kO.b)((() => {
+            if (!yO() || !OO.isConnected) return void zO();
+            const kO = fO(OO),
+              VO = ZO(kO);
+            if (null === VO) return void zO();
+            if ("hh" === EO.wanted(VO.height)) return EO.hh(), void zO();
+            const KO = (0, nO.w)(),
+              GO = () => {
+                LO > 1 && yO() ? QO(LO - 1) : zO()
               },
-              cY = YY => {
-                const QY = performance.now();
-                bY.taken(YY, fY.height, GY), LY(AY.keep, QY)
+              JO = OO => {
+                const yO = performance.now();
+                EO.taken(OO, VO.height, KO), FO(cO.keep, yO)
               },
-              hY = performance.now(),
-              wY = !BY && xY && KY() ? function(YY, QY) {
+              pO = performance.now(),
+              mO = !dO && bO && DO() ? function(OO, yO) {
                 const {
-                  canvas: bY,
-                  x: lY,
-                  width: HY
-                } = YY;
+                  canvas: EO,
+                  x: kO,
+                  width: LO
+                } = OO;
                 try {
-                  if ((0, yY.isBlink)()) {
-                    const YY = {
-                      resizeWidth: QY.width,
-                      resizeHeight: QY.height,
+                  if ((0, HO.isBlink)()) {
+                    const OO = {
+                      resizeWidth: yO.width,
+                      resizeHeight: yO.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(bY, lY, 0, HY, bY.height, YY).then((YY => ({
-                      bitmap: YY,
+                    return createImageBitmap(EO, kO, 0, LO, EO.height, OO).then((OO => ({
+                      bitmap: OO,
                       crop: {
                         x: 0,
-                        width: YY.width
+                        width: OO.width
                       }
                     })))
                   }
-                  return createImageBitmap(bY).then((YY => ({
-                    bitmap: YY,
+                  return createImageBitmap(EO).then((OO => ({
+                    bitmap: OO,
                     crop: {
-                      x: lY,
-                      width: HY
+                      x: kO,
+                      width: LO
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(lY, fY) : null;
-            if (null === wY) {
-              const YY = jY(lY);
-              return LY(AY.page, hY), null === YY ? void PY() : (cY(YY), void vY())
+              }(kO, VO) : null;
+            if (null === mO) {
+              const OO = vO(kO);
+              return FO(cO.page, pO), null === OO ? void GO() : (JO(OO), void zO())
             }
-            LY(AY.snapshot, hY);
+            FO(cO.snapshot, pO);
             (async () => {
-              let YY;
+              let OO;
               try {
-                YY = await wY
+                OO = await mO
               } catch {
-                return BY = !0, void PY()
+                return dO = !0, void GO()
               }
-              const QY = await async function(YY, QY, bY, lY) {
-                let HY = null;
-                if (!CY) try {
-                  HY = await DY()
-                } catch (pY) {
-                  eY(`did not start (${String(pY)})`)
+              const yO = await async function(OO, yO, EO, kO) {
+                let LO = null;
+                if (!tO) try {
+                  LO = await RO()
+                } catch (QO) {
+                  UO(`did not start (${String(QO)})`)
                 }
-                if (null === HY || CY) return YY.close(), "failed";
-                const vY = ++oY,
-                  qY = new Promise((YY => {
-                    FY.set(vY, YY)
+                if (null === LO || tO) return OO.close(), "failed";
+                const zO = ++gO,
+                  nO = new Promise((OO => {
+                    wO.set(zO, OO)
                   })),
-                  BY = {
+                  dO = {
                     type: "picture",
-                    id: vY,
-                    bitmap: YY,
-                    crop: QY,
-                    width: bY,
-                    height: lY
+                    id: zO,
+                    bitmap: OO,
+                    crop: yO,
+                    width: EO,
+                    height: kO
                   };
                 try {
-                  HY.postMessage(BY, [YY])
-                } catch (pY) {
-                  return FY.delete(vY), YY.close(), eY(`refused a picture (${String(pY)})`), "failed"
+                  LO.postMessage(dO, [OO])
+                } catch (QO) {
+                  return wO.delete(zO), OO.close(), UO(`refused a picture (${String(QO)})`), "failed"
                 }
-                const yY = `did not answer in ${ZY/1e3} s`;
-                return (0, VY.h)(qY, ZY, yY).catch((() => (eY(yY), "failed")))
-              }(YY.bitmap, YY.crop, fY.width, fY.height).catch((() => "failed"));
-              LY(AY.worker, hY), null !== QY && "failed" !== QY ? (cY(QY), vY()) : PY()
+                const HO = `did not answer in ${hO/1e3} s`;
+                return (0, BO.l)(nO, hO, HO).catch((() => (UO(HO), "failed")))
+              }(OO.bitmap, OO.crop, VO.width, VO.height).catch((() => "failed"));
+              FO(cO.worker, pO), null !== yO && "failed" !== yO ? (JO(yO), zO()) : GO()
             })()
           }))
         };
-        pY(HY)
+        QO(LO)
       }))
     }
 
-    function rY(YY) {
+    function ZO(OO) {
       let {
-        width: QY,
-        height: bY
-      } = YY;
-      if (QY <= 0 || bY <= 0) return null;
-      const lY = Math.min(1, GY / bY);
+        width: yO,
+        height: EO
+      } = OO;
+      if (yO <= 0 || EO <= 0) return null;
+      const kO = Math.min(1, KO / EO);
       return {
-        width: Math.max(1, Math.round(QY * lY)),
-        height: Math.max(1, Math.round(bY * lY))
+        width: Math.max(1, Math.round(yO * kO)),
+        height: Math.max(1, Math.round(EO * kO))
       }
     }
 
-    function jY(YY) {
-      const QY = rY(YY);
-      if (null === QY) return null;
+    function vO(OO) {
+      const yO = ZO(OO);
+      if (null === yO) return null;
       const {
-        canvas: bY,
-        x: lY,
-        width: HY,
-        y: qY,
-        height: BY
-      } = YY, VY = document.createElement("canvas");
-      VY.width = QY.width, VY.height = QY.height;
-      const yY = VY.getContext("2d", {
+        canvas: EO,
+        x: kO,
+        width: LO,
+        y: nO,
+        height: dO
+      } = OO, BO = document.createElement("canvas");
+      BO.width = yO.width, BO.height = yO.height;
+      const HO = BO.getContext("2d", {
         willReadFrequently: !0
       });
-      return yY ? (yY.drawImage(bY, lY, qY, HY, BY, 0, 0, VY.width, VY.height), (0, vY.b)(yY.getImageData(0, 0, VY.width, VY.height).data) ? VY.toDataURL("image/webp", .85) : null) : null
+      return HO ? (HO.drawImage(EO, kO, nO, LO, dO, 0, 0, BO.width, BO.height), (0, zO.e)(HO.getImageData(0, 0, BO.width, BO.height).data) ? BO.toDataURL("image/webp", .85) : null) : null
     }
   },
-  40856: (YY, QY, bY) => {
-    function lY(YY) {
-      for (let QY = 3; QY < YY.length; QY += 4)
-        if (0 !== YY[QY]) return !0;
+  40492: (OO, yO, EO) => {
+    function kO(OO) {
+      for (let yO = 3; yO < OO.length; yO += 4)
+        if (0 !== OO[yO]) return !0;
       return !1
     }
-    bY.d(QY, {
-      b: () => lY
+    EO.d(yO, {
+      e: () => kO
     })
   },
-  38525: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38235: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO
     });
-    const lY = {
+    const kO = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      HY = {
-        ...lY,
+      LO = {
+        ...kO,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      vY = {
-        player: lY,
-        store: HY,
+      zO = {
+        player: kO,
+        store: LO,
         showcase: {
-          ...HY,
+          ...LO,
           target: [0, 1.9, 0]
         }
       }
   },
-  38520: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY,
-      f: () => yY
+  38230: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO,
+      g: () => HO
     });
-    var lY = bY(2004),
-      HY = bY(38525);
+    var kO = EO(1877),
+      LO = EO(38235);
 
-    function vY(YY) {
-      var QY;
+    function zO(OO) {
+      var yO;
       return {
-        ...HY.b.store,
-        yaw: HY.b.store.yaw + (null !== (QY = lY.e[YY].previewYaw) && void 0 !== QY ? QY : 0)
+        ...LO.d.store,
+        yaw: LO.d.store.yaw + (null !== (yO = kO.b[OO].previewYaw) && void 0 !== yO ? yO : 0)
       }
     }
 
-    function qY(YY, QY) {
-      YY instanceof Promise ? YY.then(QY).catch((YY => {
-        console.error("Couldn't open the preview", YY)
-      })) : QY(YY)
+    function nO(OO, yO) {
+      OO instanceof Promise ? OO.then(yO).catch((OO => {
+        console.error("Couldn't open the preview", OO)
+      })) : yO(OO)
     }
-    class BY {
-      constructor(YY) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, qY(YY, (YY => {
-          this.closed ? YY.close() : (this.opened = YY, null !== this.size && YY.resize(this.size.width, this.size.height), null !== this.view && YY.show(this.view))
+    class dO {
+      constructor(OO) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, nO(OO, (OO => {
+          this.closed ? OO.close() : (this.opened = OO, null !== this.size && OO.resize(this.size.width, this.size.height), null !== this.view && OO.show(this.view))
         }))
       }
-      show(YY) {
-        var QY;
-        this.view = YY, null === (QY = this.opened) || void 0 === QY || QY.show(YY)
+      show(OO) {
+        var yO;
+        this.view = OO, null === (yO = this.opened) || void 0 === yO || yO.show(OO)
       }
-      resize(YY, QY) {
-        var bY;
+      resize(OO, yO) {
+        var EO;
         this.size = {
-          width: YY,
-          height: QY
-        }, null === (bY = this.opened) || void 0 === bY || bY.resize(YY, QY)
+          width: OO,
+          height: yO
+        }, null === (EO = this.opened) || void 0 === EO || EO.resize(OO, yO)
       }
       close() {
-        var YY;
-        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
+        var OO;
+        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
       }
     }
-    class VY {
-      constructor(YY) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(YY).then((YY => YY.ready)), qY(YY, (YY => {
-          if (this.closed) YY.close();
+    class BO {
+      constructor(OO) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(OO).then((OO => OO.ready)), nO(OO, (OO => {
+          if (this.closed) OO.close();
           else {
-            this.opened = YY, null !== this.size && YY.resize(...this.size);
-            for (const [QY, bY] of this.cosmetics) YY.setCosmetic(QY, bY);
-            null !== this.armour && YY.setArmour(this.armour), this.still && YY.setStill(!0), this.parked && YY.setParked(!0)
+            this.opened = OO, null !== this.size && OO.resize(...this.size);
+            for (const [yO, EO] of this.cosmetics) OO.setCosmetic(yO, EO);
+            null !== this.armour && OO.setArmour(this.armour), this.still && OO.setStill(!0), this.parked && OO.setParked(!0)
           }
         }))
       }
@@ -309,67 +309,67 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var YY, QY;
-        return null !== (YY = null === (QY = this.opened) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
+        var OO, yO;
+        return null !== (OO = null === (yO = this.opened) || void 0 === yO ? void 0 : yO.isReady()) && void 0 !== OO && OO
       }
-      setCosmetic(YY, QY) {
-        var bY;
-        this.cosmetics.set(YY, QY), null === (bY = this.opened) || void 0 === bY || bY.setCosmetic(YY, QY)
+      setCosmetic(OO, yO) {
+        var EO;
+        this.cosmetics.set(OO, yO), null === (EO = this.opened) || void 0 === EO || EO.setCosmetic(OO, yO)
       }
-      setNametag(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.setNametag(YY)
+      setNametag(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.setNametag(OO)
       }
-      playEmote(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.playEmote(YY)
+      playEmote(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.playEmote(OO)
       }
-      setArmour(YY) {
-        var QY;
-        this.armour = YY, null === (QY = this.opened) || void 0 === QY || QY.setArmour(YY)
+      setArmour(OO) {
+        var yO;
+        this.armour = OO, null === (yO = this.opened) || void 0 === yO || yO.setArmour(OO)
       }
-      setParked(YY) {
-        var QY;
-        this.parked = YY, null === (QY = this.opened) || void 0 === QY || QY.setParked(YY)
+      setParked(OO) {
+        var yO;
+        this.parked = OO, null === (yO = this.opened) || void 0 === yO || yO.setParked(OO)
       }
-      setStill(YY) {
-        var QY;
-        this.still = YY, null === (QY = this.opened) || void 0 === QY || QY.setStill(YY)
+      setStill(OO) {
+        var yO;
+        this.still = OO, null === (yO = this.opened) || void 0 === yO || yO.setStill(OO)
       }
-      setOrbit(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.setOrbit(YY)
+      setOrbit(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.setOrbit(OO)
       }
       resetCamera() {
-        var YY;
-        null === (YY = this.opened) || void 0 === YY || YY.resetCamera()
+        var OO;
+        null === (OO = this.opened) || void 0 === OO || OO.resetCamera()
       }
-      setZoom(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.setZoom(YY)
+      setZoom(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.setZoom(OO)
       }
-      async untilDrawn(YY) {
-        var QY;
-        await this.ready, await (null === (QY = this.opened) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
+      async untilDrawn(OO) {
+        var yO;
+        await this.ready, await (null === (yO = this.opened) || void 0 === yO ? void 0 : yO.untilDrawn(OO))
       }
       resize() {
-        for (var YY, QY = arguments.length, bY = new Array(QY), lY = 0; lY < QY; lY++) bY[lY] = arguments[lY];
-        this.size = bY, null === (YY = this.opened) || void 0 === YY || YY.resize(...bY)
+        for (var OO, yO = arguments.length, EO = new Array(yO), kO = 0; kO < yO; kO++) EO[kO] = arguments[kO];
+        this.size = EO, null === (OO = this.opened) || void 0 === OO || OO.resize(...EO)
       }
       close() {
-        var YY;
-        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
+        var OO;
+        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
       }
     }
-    const yY = new class {
+    const HO = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(YY) {
-        this.host = YY
+      setHost(OO) {
+        this.host = OO
       }
-      setDefaultHost(YY) {
-        this.makeDefault = YY
+      setDefaultHost(OO) {
+        this.makeDefault = OO
       }
       current() {
         if (null === this.host) {
@@ -378,14 +378,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(YY) {
-        return new BY(this.current().openMob(YY))
+      openMob(OO) {
+        return new dO(this.current().openMob(OO))
       }
-      openPet(YY) {
-        return new BY(this.current().openPet(YY))
+      openPet(OO) {
+        return new dO(this.current().openPet(OO))
       }
-      openMobLineup(YY) {
-        return new BY(this.current().openMobLineup(YY))
+      openMobLineup(OO) {
+        return new dO(this.current().openMobLineup(OO))
       }
       client() {
         return this.current().client
@@ -393,152 +393,152 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(YY, QY) {
-        return new VY(this.current().openCharacter(YY, QY))
+      openCharacter(OO, yO) {
+        return new BO(this.current().openCharacter(OO, yO))
       }
     }
   },
-  38514: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => lY.b,
-      d: () => qY,
-      f: () => lY.f
+  38226: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => kO.d,
+      f: () => nO,
+      h: () => kO.g
     });
-    var lY = bY(38520);
-    class HY {
-      constructor(YY) {
-        this.load = YY, this.loaded = null, this.loading = null
+    var kO = EO(38230);
+    class LO {
+      constructor(OO) {
+        this.load = OO, this.loaded = null, this.loading = null
       }
-      run(YY) {
-        return null !== this.loaded ? YY(this.loaded) : (this.loading ??= this.load().then((YY => (this.loaded = YY, YY)), (YY => {
-          throw this.loading = null, YY
-        })), this.loading.then(YY))
+      run(OO) {
+        return null !== this.loaded ? OO(this.loaded) : (this.loading ??= this.load().then((OO => (this.loaded = OO, OO)), (OO => {
+          throw this.loading = null, OO
+        })), this.loading.then(OO))
       }
     }
-    class vY {
+    class zO {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(130), bY.e(308), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(298)]).then((() => bY(43803))))), this.characterScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(199), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(273), bY.e(130), bY.e(308), bY.e(125), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(206)]).then((() => bY(44786)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new LO((() => Promise.all([EO.e(132), EO.e(97), EO.e(98), EO.e(101), EO.e(100), EO.e(102), EO.e(99), EO.e(344), EO.e(320), EO.e(319), EO.e(104), EO.e(241), EO.e(130), EO.e(308), EO.e(247), EO.e(155), EO.e(208), EO.e(103), EO.e(343), EO.e(121), EO.e(298)]).then((() => EO(43487))))), this.characterScene = new LO((() => Promise.all([EO.e(132), EO.e(97), EO.e(98), EO.e(101), EO.e(100), EO.e(102), EO.e(99), EO.e(199), EO.e(344), EO.e(320), EO.e(319), EO.e(104), EO.e(241), EO.e(273), EO.e(130), EO.e(308), EO.e(125), EO.e(247), EO.e(155), EO.e(208), EO.e(103), EO.e(343), EO.e(121), EO.e(206)]).then((() => EO(44444)))))
       }
-      openMob(YY) {
-        return this.mobScene.run((QY => QY.openMobPreview(YY)))
+      openMob(OO) {
+        return this.mobScene.run((yO => yO.openMobPreview(OO)))
       }
-      openPet(YY) {
-        return this.mobScene.run((QY => QY.openPetPreview(YY)))
+      openPet(OO) {
+        return this.mobScene.run((yO => yO.openPetPreview(OO)))
       }
-      openMobLineup(YY) {
-        return this.mobScene.run((QY => QY.openMobLineupPreview(YY)))
+      openMobLineup(OO) {
+        return this.mobScene.run((yO => yO.openMobLineupPreview(OO)))
       }
-      openCharacter(YY, QY) {
-        return this.characterScene.run((bY => bY.openCharacterPreview(YY, QY)))
+      openCharacter(OO, yO) {
+        return this.characterScene.run((EO => EO.openCharacterPreview(OO, yO)))
       }
     }
 
-    function qY(YY) {
-      return lY.f.openMobLineup(YY)
+    function nO(OO) {
+      return kO.g.openMobLineup(OO)
     }
-    lY.f.setDefaultHost((() => new vY))
+    kO.g.setDefaultHost((() => new zO))
   },
-  40842: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => DY,
-      f: () => fY,
-      h: () => xY,
-      j: () => oY,
-      l: () => CY,
-      p: () => GY,
-      r: () => KY,
-      v: () => eY,
-      z: () => FY
+  40471: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => RO,
+      d: () => VO,
+      g: () => bO,
+      j: () => gO,
+      n: () => tO,
+      o: () => KO,
+      s: () => DO,
+      t: () => UO,
+      x: () => wO
     });
-    var lY = bY(6861);
-    const HY = 30,
-      vY = 4;
-    let qY = 0,
-      BY = [],
-      VY = !1,
-      yY = !1,
-      pY = Number.NEGATIVE_INFINITY,
-      ZY = [];
+    var kO = EO(6672);
+    const LO = 30,
+      zO = 4;
+    let nO = 0,
+      dO = [],
+      BO = !1,
+      HO = !1,
+      QO = Number.NEGATIVE_INFINITY,
+      hO = [];
 
-    function fY() {
-      0 === qY && (VY = !1, yY = !1), qY++;
-      let YY = !1;
+    function VO() {
+      0 === nO && (BO = !1, HO = !1), nO++;
+      let OO = !1;
       return () => {
-        YY || (YY = !0, qY--)
+        OO || (OO = !0, nO--)
       }
     }
 
-    function CY() {
-      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HY;
-      qY + BY.length === 0 && (VY = !1);
-      const QY = {
-        fps: YY
+    function tO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : LO;
+      nO + dO.length === 0 && (BO = !1);
+      const yO = {
+        fps: OO
       };
-      return BY.push(QY), () => {
-        const YY = BY.indexOf(QY);
-        YY >= 0 && BY.splice(YY, 1)
+      return dO.push(yO), () => {
+        const OO = dO.indexOf(yO);
+        OO >= 0 && dO.splice(OO, 1)
       }
     }
 
-    function oY(YY) {
-      YY && (yY = !0)
+    function gO(OO) {
+      OO && (HO = !0)
     }
 
-    function FY() {
-      return yY
+    function wO() {
+      return HO
     }
 
-    function xY(YY) {
-      VY = YY
+    function bO(OO) {
+      BO = OO
     }
 
-    function KY() {
-      return qY > 0
+    function DO() {
+      return nO > 0
     }
 
-    function eY(YY) {
-      return (0, lY.e)(YY), !(qY + BY.length > 0 && (VY || YY - pY < 1e3 / Math.min(qY > 0 ? HY : 1 / 0, ...BY.map((YY => YY.fps))) - vY)) && (pY = YY, !0)
+    function UO(OO) {
+      return (0, kO.b)(OO), !(nO + dO.length > 0 && (BO || OO - QO < 1e3 / Math.min(nO > 0 ? LO : 1 / 0, ...dO.map((OO => OO.fps))) - zO)) && (QO = OO, !0)
     }
 
-    function DY(YY) {
-      return ZY.push(YY), () => {
-        ZY = ZY.filter((QY => QY !== YY))
+    function RO(OO) {
+      return hO.push(OO), () => {
+        hO = hO.filter((yO => yO !== OO))
       }
     }
 
-    function GY() {
-      if (0 === ZY.length) return;
-      const YY = ZY;
-      ZY = [];
-      for (const bY of YY) try {
-        bY()
-      } catch (QY) {
-        console.warn("[bloxd-previews] an after-draw callback threw", QY)
+    function KO() {
+      if (0 === hO.length) return;
+      const OO = hO;
+      hO = [];
+      for (const EO of OO) try {
+        EO()
+      } catch (yO) {
+        console.warn("[bloxd-previews] an after-draw callback threw", yO)
       }
     }
   },
-  40861: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  40500: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO
     });
-    const lY = {
-      wait: function(YY) {
-        return new Promise((QY => {
-          setTimeout(QY, YY)
+    const kO = {
+      wait: function(OO) {
+        return new Promise((yO => {
+          setTimeout(yO, OO)
         }))
       },
       stallMs: 2e4
     };
-    class HY {
-      constructor(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lY;
-        this.url = YY, this.options = QY, this.timing = bY, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = YY
+    class LO {
+      constructor(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kO;
+        this.url = OO, this.options = yO, this.timing = EO, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = OO
       }
       ready() {
         if (null === this.fetched) {
-          const YY = new AbortController;
-          this.fetchAbort = YY, this.fetched = this.fetchWithRetries(YY.signal).then((QY => (this.fetchAbort === YY && (this.fetchAbort = null), QY)))
+          const OO = new AbortController;
+          this.fetchAbort = OO, this.fetched = this.fetchWithRetries(OO.signal).then((yO => (this.fetchAbort === OO && (this.fetchAbort = null), yO)))
         }
         return this.fetched
       }
@@ -554,51 +554,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(YY) {
-        for (let QY = 0;; QY++) {
-          const bY = new URL(this.url);
-          if (QY > 0 && bY.searchParams.set("cache-bust", `${Date.now()}-${QY}`), await this.fetchWhole(bY, YY)) return this.scriptUrl = bY, !0;
-          if (QY >= 3 || YY.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** QY), YY.aborted) return !1
+      async fetchWithRetries(OO) {
+        for (let yO = 0;; yO++) {
+          const EO = new URL(this.url);
+          if (yO > 0 && EO.searchParams.set("cache-bust", `${Date.now()}-${yO}`), await this.fetchWhole(EO, OO)) return this.scriptUrl = EO, !0;
+          if (yO >= 3 || OO.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** yO), OO.aborted) return !1
         }
       }
-      async fetchWhole(YY, QY) {
-        const bY = new AbortController;
-        let lY;
-        const HY = () => {
-            clearTimeout(lY), lY = setTimeout((() => {
-              bY.abort()
+      async fetchWhole(OO, yO) {
+        const EO = new AbortController;
+        let kO;
+        const LO = () => {
+            clearTimeout(kO), kO = setTimeout((() => {
+              EO.abort()
             }), this.timing.stallMs)
           },
-          vY = () => {
-            bY.abort()
+          zO = () => {
+            EO.abort()
           };
-        QY.addEventListener("abort", vY, {
+        yO.addEventListener("abort", zO, {
           once: !0
-        }), HY();
+        }), LO();
         try {
-          var qY;
-          const QY = await fetch(YY, {
-            signal: bY.signal
+          var nO;
+          const yO = await fetch(OO, {
+            signal: EO.signal
           });
-          if (!QY.ok) return !1;
-          const lY = null === (qY = QY.body) || void 0 === qY ? void 0 : qY.getReader();
-          if (!lY) return !1;
+          if (!yO.ok) return !1;
+          const kO = null === (nO = yO.body) || void 0 === nO ? void 0 : nO.getReader();
+          if (!kO) return !1;
           for (;;) {
             const {
-              done: YY
-            } = await lY.read();
-            if (YY) return !0;
-            HY()
+              done: OO
+            } = await kO.read();
+            if (OO) return !0;
+            LO()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(lY), QY.removeEventListener("abort", vY)
+          clearTimeout(kO), yO.removeEventListener("abort", zO)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

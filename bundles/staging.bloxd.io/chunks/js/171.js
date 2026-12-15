@@ -1,16 +1,16 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  43707: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => yY
+  43405: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => HO
     });
-    var lY = bY(9465),
-      HY = bY(4846),
-      vY = bY(7667),
-      qY = bY(43715),
-      BY = bY(1418);
-    const VY = {
+    var kO = EO(9195),
+      LO = EO(4740),
+      zO = EO(7483),
+      nO = EO(43413),
+      dO = EO(1265);
+    const BO = {
       none: {
         title: "shaderPack:choiceNone",
         subtitle: "shaderPack:noneSubtitle"
@@ -33,52 +33,52 @@ export const modules = {
       }
     };
 
-    function yY(YY) {
+    function HO(OO) {
       let {
-        value: QY,
-        onChange: bY,
-        busy: yY,
-        presetsDisabled: pY,
-        onlyNone: ZY,
-        ownPackName: fY,
-        t: CY
-      } = YY;
-      const oY = qY.e.map((YY => {
-        const QY = VY[YY];
+        value: yO,
+        onChange: EO,
+        busy: HO,
+        presetsDisabled: QO,
+        onlyNone: hO,
+        ownPackName: VO,
+        t: tO
+      } = OO;
+      const gO = nO.b.map((OO => {
+        const yO = BO[OO];
         return {
-          value: YY,
-          label: (0, BY.jsxs)(BY.Fragment, {
-            children: [(0, BY.jsx)("span", {
+          value: OO,
+          label: (0, dO.jsxs)(dO.Fragment, {
+            children: [(0, dO.jsx)("span", {
               className: "ShaderPackChoiceTitle",
-              children: CY(QY.title)
-            }), (0, BY.jsx)("span", {
+              children: tO(yO.title)
+            }), (0, dO.jsx)("span", {
               className: "ShaderPackChoiceSubtitle",
-              children: "custom" === YY && null !== fY ? (0, vY.h)(CY, "shaderPack:customSubtitlePack", {
-                name: fY
-              }) : CY(QY.subtitle)
+              children: "custom" === OO && null !== VO ? (0, zO.i)(tO, "shaderPack:customSubtitlePack", {
+                name: VO
+              }) : tO(yO.subtitle)
             })]
           }),
-          disabled: yY || ZY && "none" !== YY || (0, lY.isShaderPackPreset)(YY) && pY
+          disabled: HO || hO && "none" !== OO || (0, kO.isShaderPackPreset)(OO) && QO
         }
       }));
-      return (0, BY.jsx)(HY.e, {
+      return (0, dO.jsx)(LO.c, {
         className: "ShaderPackChoices",
-        options: oY,
-        value: QY,
-        onChange: bY,
-        ariaLabel: CY("settingsMenu:shaderPack")
+        options: gO,
+        value: yO,
+        onChange: EO,
+        ariaLabel: tO("settingsMenu:shaderPack")
       })
     }
   },
-  9422: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY,
-      g: () => VY
+  9147: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => dO,
+      i: () => BO
     });
-    var lY = bY(1813),
-      HY = bY(7667),
-      vY = bY(1418);
-    const qY = {
+    var kO = EO(1674),
+      LO = EO(7483),
+      zO = EO(1265);
+    const nO = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -87,320 +87,320 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function BY(YY) {
+    function dO(OO) {
       let {
-        diagnostics: QY,
-        more: bY = 0,
-        t: lY
-      } = YY;
-      return (0, vY.jsxs)("ul", {
+        diagnostics: yO,
+        more: EO = 0,
+        t: kO
+      } = OO;
+      return (0, zO.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [QY.map(((YY, QY) => {
-          const bY = (0, HY.e)(YY),
-            BY = function(YY, QY) {
-              const bY = (0, HY.d)(null !== YY && void 0 !== YY ? YY : []);
-              if (0 === bY.length) return null;
-              return bY.map((YY => YY.map((YY => QY(qY[YY]))).join(", "))).join("; ")
-            }(YY.variants, lY);
-          return (0, vY.jsxs)("li", {
-            children: [bY && (0, vY.jsx)("span", {
+        children: [yO.map(((OO, yO) => {
+          const EO = (0, LO.f)(OO),
+            dO = function(OO, yO) {
+              const EO = (0, LO.e)(null !== OO && void 0 !== OO ? OO : []);
+              if (0 === EO.length) return null;
+              return EO.map((OO => OO.map((OO => yO(nO[OO]))).join(", "))).join("; ")
+            }(OO.variants, kO);
+          return (0, zO.jsxs)("li", {
+            children: [EO && (0, zO.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: bY
-            }), YY.message, BY && (0, vY.jsx)("span", {
+              children: EO
+            }), OO.message, dO && (0, zO.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: lY("shaderPack:onlyIn", {
-                variants: BY
+              children: kO("shaderPack:onlyIn", {
+                variants: dO
               })
             })]
-          }, QY)
-        })), bY > 0 && (0, vY.jsx)("li", {
-          children: lY("shaderPack:moreErrors", {
-            count: String(bY)
+          }, yO)
+        })), EO > 0 && (0, zO.jsx)("li", {
+          children: kO("shaderPack:moreErrors", {
+            count: String(EO)
           })
         })]
       })
     }
 
-    function VY(YY) {
+    function BO(OO) {
       let {
-        className: QY,
-        label: bY,
-        diagnostics: HY,
-        t: qY
-      } = YY;
-      return 0 === HY.length ? null : (0, vY.jsxs)(vY.Fragment, {
-        children: [(0, vY.jsxs)("div", {
-          className: QY,
-          children: [(0, vY.jsx)(lY.e, {
+        className: yO,
+        label: EO,
+        diagnostics: LO,
+        t: nO
+      } = OO;
+      return 0 === LO.length ? null : (0, zO.jsxs)(zO.Fragment, {
+        children: [(0, zO.jsxs)("div", {
+          className: yO,
+          children: [(0, zO.jsx)(kO.c, {
             name: "triangle-exclamation"
-          }), " ", qY(bY)]
-        }), (0, vY.jsx)(BY, {
-          diagnostics: HY,
-          t: qY
+          }), " ", nO(EO)]
+        }), (0, zO.jsx)(dO, {
+          diagnostics: LO,
+          t: nO
         })]
       })
     }
   },
-  9424: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => FY,
-      f: () => xY
+  9151: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => wO,
+      e: () => bO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(7630),
-      BY = bY(1914),
-      VY = bY(1813),
-      yY = bY(1517),
-      pY = bY(9426),
-      ZY = bY(5811),
-      fY = bY(7667),
-      CY = bY(7670),
-      oY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(7438),
+      dO = EO(1772),
+      BO = EO(1674),
+      HO = EO(1358),
+      QO = EO(9156),
+      hO = EO(5700),
+      VO = EO(7483),
+      tO = EO(7491),
+      gO = EO(1265);
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        busy: QY,
-        disabled: bY,
-        onFiles: lY
-      } = YY;
+        busy: yO,
+        disabled: EO,
+        onFiles: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, yY.B)(), {
-        getRootProps: pY,
-        getInputProps: ZY,
-        isDragActive: fY,
-        open: FY
-      } = (0, qY.e)({
-        onDrop: lY,
+        t: LO
+      } = (0, HO.B)(), {
+        getRootProps: QO,
+        getInputProps: hO,
+        isDragActive: VO,
+        open: wO
+      } = (0, nO.b)({
+        onDrop: kO,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: bY
+        disabled: EO
       });
-      return (0, oY.jsxs)("div", {
-        ...pY({
-          className: vY()("ShaderPackDropZone", {
-            ActiveDrag: fY,
-            Disabled: bY
+      return (0, gO.jsxs)("div", {
+        ...QO({
+          className: zO()("ShaderPackDropZone", {
+            ActiveDrag: VO,
+            Disabled: EO
           })
         }),
-        children: [(0, oY.jsx)("input", {
-          ...ZY({
+        children: [(0, gO.jsx)("input", {
+          ...hO({
             webkitdirectory: "true"
           })
-        }), QY && (0, oY.jsx)(BY.d, {}), !QY && (0, oY.jsxs)(oY.Fragment, {
-          children: [(0, oY.jsx)("div", {
+        }), yO && (0, gO.jsx)(dO.d, {}), !yO && (0, gO.jsxs)(gO.Fragment, {
+          children: [(0, gO.jsx)("div", {
             className: "ShaderPackDropZoneIcon",
-            children: (0, oY.jsx)(VY.e, {
+            children: (0, gO.jsx)(BO.c, {
               name: "up-from-bracket"
             })
-          }), (0, oY.jsx)("div", {
+          }), (0, gO.jsx)("div", {
             className: "ShaderPackDropZoneInstructions",
-            children: HY((0, CY.f)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-          }), (0, oY.jsx)(CY.d, {
-            disabled: bY,
-            openFolderPicker: FY,
-            onFiles: lY
+            children: LO((0, tO.c)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+          }), (0, gO.jsx)(tO.b, {
+            disabled: EO,
+            openFolderPicker: wO,
+            onFiles: kO
           })]
         })]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       const {
-        t: QY
-      } = (0, yY.B)(), [bY, HY] = (0, lY.useState)(!1), [vY, qY] = (0, lY.useState)(null), BY = (0, lY.useRef)(!1);
+        t: yO
+      } = (0, HO.B)(), [EO, LO] = (0, kO.useState)(!1), [zO, nO] = (0, kO.useState)(null), dO = (0, kO.useRef)(!1);
       return {
-        loading: bY,
-        error: vY,
-        setError: qY,
-        onFiles: async function(bY) {
-          if (!BY.current) {
-            BY.current = !0, HY(!0), qY(null);
+        loading: EO,
+        error: zO,
+        setError: nO,
+        onFiles: async function(EO) {
+          if (!dO.current) {
+            dO.current = !0, LO(!0), nO(null);
             try {
-              await YY(await (0, pY.d)(bY))
-            } catch (lY) {
-              lY instanceof ZY.e ? qY((0, fY.h)(QY, lY.translationKey, lY.params)) : (console.error("Failed to load the shader pack", lY), qY(QY("shaderPack:unexpectedError")))
+              await OO(await (0, QO.c)(EO))
+            } catch (kO) {
+              kO instanceof hO.d ? nO((0, VO.i)(yO, kO.translationKey, kO.params)) : (console.error("Failed to load the shader pack", kO), nO(yO("shaderPack:unexpectedError")))
             } finally {
-              BY.current = !1, HY(!1)
+              dO.current = !1, LO(!1)
             }
           }
         }
       }
     }
   },
-  43721: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => KY,
-      h: () => eY
+  43418: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => DO,
+      g: () => UO
     });
-    var lY = bY(64),
-      HY = bY(1976),
-      vY = bY(1968),
-      qY = bY(16),
-      BY = bY(2547),
-      VY = bY(2092),
-      yY = bY(118),
-      pY = bY(105),
-      ZY = bY(38699),
-      fY = bY(9379),
-      CY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1836),
+      zO = EO(1829),
+      nO = EO(21),
+      dO = EO(2436),
+      BO = EO(1962),
+      HO = EO(104),
+      QO = EO(92),
+      hO = EO(38402),
+      VO = EO(9098),
+      tO = EO(1265);
 
-    function oY() {
+    function gO() {
       const {
-        gameState: YY
-      } = (0, qY.o)(["gameState"]);
-      return "landingPage" === YY || "studio" === YY ? "inPlace" : pY.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
+        gameState: OO
+      } = (0, nO.r)(["gameState"]);
+      return "landingPage" === OO || "studio" === OO ? "inPlace" : QO.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
     }
 
-    function FY() {
+    function wO() {
       const {
-        pathname: YY,
-        search: QY
-      } = (0, HY.r)();
+        pathname: OO,
+        search: yO
+      } = (0, LO.s)();
       return function() {
-        let bY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${YY}${QY}`;
-        (0, fY.G)(bY), (0, VY.l)()
+        let EO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${OO}${yO}`;
+        (0, VO.H)(EO), (0, BO.i)()
       }
     }
 
-    function xY(YY) {
-      const QY = FY(),
-        bY = (0, vY.useNavigatePreserveSearch)(),
-        HY = (0, lY.useRef)(!1);
-      return lY => {
-        if ("newTab" !== YY) return "inPlace" === YY ? (QY(), void bY(lY)) : void(HY.current || (HY.current = !0, async function() {
-          const YY = "shaderPackListing:leaveGameToBrowse";
-          return BY.gameBridge.latest("connectedGame").replay ? (0, ZY.e)(YY) : (0, ZY.i)(YY)
-        }().then((YY => {
-          YY && (QY("/"), bY(lY))
+    function bO(OO) {
+      const yO = wO(),
+        EO = (0, zO.useNavigatePreserveSearch)(),
+        LO = (0, kO.useRef)(!1);
+      return kO => {
+        if ("newTab" !== OO) return "inPlace" === OO ? (yO(), void EO(kO)) : void(LO.current || (LO.current = !0, async function() {
+          const OO = "shaderPackListing:leaveGameToBrowse";
+          return dO.gameBridge.latest("connectedGame").replay ? (0, hO.c)(OO) : (0, hO.g)(OO)
+        }().then((OO => {
+          OO && (yO("/"), EO(kO))
         })).finally((() => {
-          HY.current = !1
+          LO.current = !1
         }))));
-        window.open(yY.currentUrl.mergeSearchParamsInto(lY), "_blank", "noopener")
+        window.open(HO.currentUrl.mergeSearchParamsInto(kO), "_blank", "noopener")
       }
     }
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        to: QY,
-        className: bY,
-        children: lY
-      } = YY;
-      const HY = oY(),
-        qY = FY(),
-        BY = xY(HY);
-      return "leaveGame" === HY ? (0, CY.jsx)("a", {
-        className: bY,
+        to: yO,
+        className: EO,
+        children: kO
+      } = OO;
+      const LO = gO(),
+        nO = wO(),
+        dO = bO(LO);
+      return "leaveGame" === LO ? (0, tO.jsx)("a", {
+        className: EO,
         role: "link",
         tabIndex: 0,
         "data-pad-focusable": !0,
         onClick: () => {
-          BY(QY)
+          dO(yO)
         },
-        onKeyDown: YY => {
-          "Enter" === YY.key && YY.target === YY.currentTarget && (YY.preventDefault(), BY(QY))
+        onKeyDown: OO => {
+          "Enter" === OO.key && OO.target === OO.currentTarget && (OO.preventDefault(), dO(yO))
         },
-        children: lY
-      }) : (0, CY.jsx)(vY.LinkPreserveSearch, {
-        to: QY,
-        className: bY,
-        target: "newTab" === HY ? "_blank" : void 0,
+        children: kO
+      }) : (0, tO.jsx)(zO.LinkPreserveSearch, {
+        to: yO,
+        className: EO,
+        target: "newTab" === LO ? "_blank" : void 0,
         onClick: () => {
-          "inPlace" === HY && qY()
+          "inPlace" === LO && nO()
         },
-        children: lY
+        children: kO
       })
     }
 
-    function eY() {
-      return xY(oY())
+    function UO() {
+      return bO(gO())
     }
   },
-  43732: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => ZY
+  43428: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => hO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1900),
-      qY = bY(9379),
-      BY = bY(7667),
-      VY = bY(43721),
-      yY = bY(43724),
-      pY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1768),
+      nO = EO(9098),
+      dO = EO(7483),
+      BO = EO(43418),
+      HO = EO(43423),
+      QO = EO(1265);
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        pack: QY,
-        keptAside: bY,
-        removeDisabled: lY,
-        fN: ZY,
-        paused: fY,
-        t: CY,
-        ...oY
-      } = YY;
+        pack: yO,
+        keptAside: EO,
+        removeDisabled: kO,
+        pT: hO,
+        paused: VO,
+        t: tO,
+        ...gO
+      } = OO;
       const {
-        name: FY,
-        author: xY,
-        description: KY
-      } = QY.manifest;
-      return (0, pY.jsxs)("div", {
-        className: HY()("SettingBox ShaderPackSummary", {
-          KeptAside: bY
+        name: wO,
+        author: bO,
+        description: DO
+      } = yO.manifest;
+      return (0, QO.jsxs)("div", {
+        className: LO()("SettingBox ShaderPackSummary", {
+          KeptAside: EO
         }),
-        children: [(0, pY.jsxs)("div", {
+        children: [(0, QO.jsxs)("div", {
           className: "ShaderPackSummaryHeader",
-          children: [(0, pY.jsxs)("div", {
-            children: [(0, pY.jsx)("div", {
+          children: [(0, QO.jsxs)("div", {
+            children: [(0, QO.jsx)("div", {
               className: "ShaderPackName",
-              children: FY
-            }), xY && (0, pY.jsx)("div", {
+              children: wO
+            }), bO && (0, QO.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, BY.h)(CY, "shaderPack:byAuthor", {
-                author: xY
+              children: (0, dO.i)(tO, "shaderPack:byAuthor", {
+                author: bO
               })
-            }), KY && (0, pY.jsx)("div", {
+            }), DO && (0, QO.jsx)("div", {
               className: "ShaderPackDescription",
-              children: KY
-            }), QY.listing && (0, pY.jsx)("div", {
+              children: DO
+            }), yO.listing && (0, QO.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, pY.jsx)(VY.e, {
-                to: (0, qY.S)(QY.listing.packId),
+              children: (0, QO.jsx)(BO.d, {
+                to: (0, nO._)(yO.listing.packId),
                 className: "ShaderPackListingLink",
-                children: CY("shaderPackListing:openPackPage")
+                children: tO("shaderPackListing:openPackPage")
               })
             })]
-          }), (0, pY.jsx)(vY.U, {
-            disabled: lY,
-            onClick: ZY,
-            children: CY("shaderPack:removePack")
+          }), (0, QO.jsx)(zO.R, {
+            disabled: kO,
+            onClick: hO,
+            children: tO("shaderPack:removePack")
           })]
-        }), !bY && !fY && (0, pY.jsx)(yY.e, {
-          stored: QY,
-          t: CY,
-          ...oY
+        }), !EO && !VO && (0, QO.jsx)(HO.b, {
+          stored: yO,
+          t: tO,
+          ...gO
         })]
       })
     }
   },
-  43724: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => FY
+  43423: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => wO
     });
-    bY(64);
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(5517),
-      qY = bY(1813),
-      BY = bY(5479),
-      VY = bY(9456),
-      yY = bY(9422),
-      pY = bY(43715),
-      ZY = bY(1418);
-    const fY = {
+    EO(58);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(5394),
+      nO = EO(1674),
+      dO = EO(5346),
+      BO = EO(9186),
+      HO = EO(9147),
+      QO = EO(43413),
+      hO = EO(1265);
+    const VO = {
         ready: "shaderPack:statusReady",
         readyAfterReload: "shaderPack:statusReadyAfterReload",
         noWebGpu: "shaderPack:statusNoWebGpu",
@@ -412,157 +412,157 @@ export const modules = {
         unchecked: "shaderPack:statusUnchecked",
         noCompiler: "shaderPack:statusNoCompiler"
       },
-      CY = {
+      tO = {
         failed: "shaderPack:statusFailedPreset",
         failedRecheck: "shaderPack:statusFailedRecheckPreset",
         unchecked: "shaderPack:statusUncheckedPreset",
         noWebGpu: "shaderPack:statusOffNoWebGpu"
       };
 
-    function oY(YY, QY, bY) {
-      const lY = void 0 !== QY.preset ? CY[YY] : void 0;
-      return void 0 !== lY ? lY : "failed" === YY && bY ? "shaderPack:notThisBrowser" : "failedRecheck" === YY && QY.listing ? "shaderPack:statusFailedRecheckListed" : fY[YY]
+    function gO(OO, yO, EO) {
+      const kO = void 0 !== yO.preset ? tO[OO] : void 0;
+      return void 0 !== kO ? kO : "failed" === OO && EO ? "shaderPack:notThisBrowser" : "failedRecheck" === OO && yO.listing ? "shaderPack:statusFailedRecheckListed" : VO[OO]
     }
 
-    function FY(YY) {
-      var QY, bY;
+    function wO(OO) {
+      var yO, EO;
       let {
-        stored: lY,
-        checking: fY,
-        webGpuUsable: CY,
-        changePending: FY,
-        compiler: xY,
-        t: KY
-      } = YY;
-      const eY = (0, pY.k)(lY, fY, CY, FY, xY),
-        DY = "failed" === eY || "failedRecheck" === eY,
-        GY = DY || "wrongApiVersion" === eY || "noCompiler" === eY,
-        AY = "ready" === eY || "readyAfterReload" === eY,
-        LY = AY ? lY.validation.offInStrict : [],
-        mY = DY ? (0, VY.d)(lY.validation) : null,
-        PY = null !== (QY = null === mY || void 0 === mY ? void 0 : mY.warnings) && void 0 !== QY ? QY : AY && null !== (bY = lY.validation.warnings) && void 0 !== bY ? bY : [];
-      return (0, ZY.jsxs)(ZY.Fragment, {
-        children: [(0, ZY.jsxs)("div", {
-          className: HY()("ShaderPackStatus", {
-            Ready: "ready" === eY,
-            Failed: GY
+        stored: kO,
+        checking: VO,
+        webGpuUsable: tO,
+        changePending: wO,
+        compiler: bO,
+        t: DO
+      } = OO;
+      const UO = (0, QO.e)(kO, VO, tO, wO, bO),
+        RO = "failed" === UO || "failedRecheck" === UO,
+        KO = RO || "wrongApiVersion" === UO || "noCompiler" === UO,
+        cO = "ready" === UO || "readyAfterReload" === UO,
+        FO = cO ? kO.validation.offInStrict : [],
+        fO = RO ? (0, BO.e)(kO.validation) : null,
+        GO = null !== (yO = null === fO || void 0 === fO ? void 0 : fO.warnings) && void 0 !== yO ? yO : cO && null !== (EO = kO.validation.warnings) && void 0 !== EO ? EO : [];
+      return (0, hO.jsxs)(hO.Fragment, {
+        children: [(0, hO.jsxs)("div", {
+          className: LO()("ShaderPackStatus", {
+            Ready: "ready" === UO,
+            Failed: KO
           }),
-          children: ["ready" === eY && (0, ZY.jsx)(qY.e, {
+          children: ["ready" === UO && (0, hO.jsx)(nO.c, {
             name: "circle-check"
-          }), GY && (0, ZY.jsx)(qY.e, {
+          }), KO && (0, hO.jsx)(nO.c, {
             name: "triangle-exclamation"
-          }), "harnessBuild" === eY ? (0, BY.f)() : KY(oY(eY, lY, !0 === (null === mY || void 0 === mY ? void 0 : mY.forWarnings)), {
-            packVersion: String(lY.manifest.apiVersion),
-            version: String(vY.e)
+          }), "harnessBuild" === UO ? (0, dO.g)() : DO(gO(UO, kO, !0 === (null === fO || void 0 === fO ? void 0 : fO.forWarnings)), {
+            packVersion: String(kO.manifest.apiVersion),
+            version: String(zO.e)
           })]
-        }), mY && (0, ZY.jsx)(yY.e, {
-          diagnostics: mY.errors,
-          more: lY.validation.moreErrors,
-          t: KY
-        }), (0, ZY.jsx)(yY.g, {
+        }), fO && (0, hO.jsx)(HO.e, {
+          diagnostics: fO.errors,
+          more: kO.validation.moreErrors,
+          t: DO
+        }), (0, hO.jsx)(HO.i, {
           className: "ShaderPackStatus OffInStrict",
           label: "shaderPack:offInStrict",
-          diagnostics: LY,
-          t: KY
-        }), (0, ZY.jsx)(yY.g, {
+          diagnostics: FO,
+          t: DO
+        }), (0, hO.jsx)(HO.i, {
           className: "ShaderPackStatus NotEveryBrowser",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: PY,
-          t: KY
+          diagnostics: GO,
+          t: DO
         })]
       })
     }
   },
-  43715: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      g: () => pY,
-      j: () => BY,
-      k: () => VY
+  43413: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO,
+      c: () => QO,
+      d: () => dO,
+      e: () => BO
     });
-    var lY = bY(5479),
-      HY = bY(9465),
-      vY = bY(9471);
-    const qY = ["none", ...HY.SHADER_PACK_PRESETS, "custom"];
+    var kO = EO(5346),
+      LO = EO(9195),
+      zO = EO(9204);
+    const nO = ["none", ...LO.SHADER_PACK_PRESETS, "custom"];
 
-    function BY(YY) {
-      return null === YY ? "none" : (0, HY.isShaderPackPreset)(YY.preset) ? YY.preset : "custom"
+    function dO(OO) {
+      return null === OO ? "none" : (0, LO.isShaderPackPreset)(OO.preset) ? OO.preset : "custom"
     }
 
-    function VY(YY, QY, bY, HY, qY) {
-      const BY = (0, vY.storedPackOutcome)(YY, qY);
-      return "none" === BY.kind ? "noCompiler" === BY.reason ? QY ? "checking" : "noCompiler" : "presetOff" === BY.reason ? (0, vY.shaderPackNeedsCheck)(YY, qY) ? yY(QY, bY) : "failedRecheck" : "otherApiVersion" === BY.reason ? "wrongApiVersion" : "failed" : (0, lY.m)() ? "harnessBuild" : "blocked" === BY.kind ? (0, vY.shaderPackNeedsCheck)(YY, qY) ? yY(QY, bY) : "failedRecheck" : !1 === bY ? "offNoWebGpu" : HY ? "readyAfterReload" : "ready"
+    function BO(OO, yO, EO, LO, nO) {
+      const dO = (0, zO.storedPackOutcome)(OO, nO);
+      return "none" === dO.kind ? "noCompiler" === dO.reason ? yO ? "checking" : "noCompiler" : "presetOff" === dO.reason ? (0, zO.shaderPackNeedsCheck)(OO, nO) ? HO(yO, EO) : "failedRecheck" : "otherApiVersion" === dO.reason ? "wrongApiVersion" : "failed" : (0, kO.n)() ? "harnessBuild" : "blocked" === dO.kind ? (0, zO.shaderPackNeedsCheck)(OO, nO) ? HO(yO, EO) : "failedRecheck" : !1 === EO ? "offNoWebGpu" : LO ? "readyAfterReload" : "ready"
     }
 
-    function yY(YY, QY) {
-      return YY ? "checking" : !1 === QY ? "noWebGpu" : "unchecked"
+    function HO(OO, yO) {
+      return OO ? "checking" : !1 === yO ? "noWebGpu" : "unchecked"
     }
 
-    function pY(YY, QY, bY, lY) {
-      return bY || ZY(YY, lY) || ZY(QY, lY)
+    function QO(OO, yO, EO, kO) {
+      return EO || hO(OO, kO) || hO(yO, kO)
     }
 
-    function ZY(YY, QY) {
-      const bY = (0, vY.storedPackOutcome)(YY, QY);
-      return "none" !== bY.kind || "noCompiler" === bY.reason || "presetOff" === bY.reason && null !== YY && null !== QY && (0, vY.shaderPackNeedsCheck)(YY, QY)
+    function hO(OO, yO) {
+      const EO = (0, zO.storedPackOutcome)(OO, yO);
+      return "none" !== EO.kind || "noCompiler" === EO.reason || "presetOff" === EO.reason && null !== OO && null !== yO && (0, zO.shaderPackNeedsCheck)(OO, yO)
     }
   },
-  9379: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => KY,
-      E: () => cY,
-      G: () => pY,
-      I: () => wY,
-      J: () => FY,
-      M: () => tY,
-      N: () => OY,
-      O: () => qY,
-      P: () => WY,
-      S: () => VY,
-      U: () => BY,
-      W: () => iY,
-      Z: () => uY,
-      b: () => eY,
-      bb: () => DY,
-      d: () => rY,
-      db: () => hY,
-      f: () => xY,
-      h: () => fY,
-      l: () => ZY,
-      n: () => dY,
-      r: () => CY,
-      s: () => gY,
-      v: () => EY,
-      z: () => oY
+  9098: (OO, yO, EO) => {
+    EO.d(yO, {
+      $: () => dO,
+      D: () => gO,
+      F: () => DO,
+      G: () => JO,
+      H: () => QO,
+      J: () => mO,
+      K: () => wO,
+      N: () => qO,
+      R: () => TO,
+      V: () => nO,
+      Y: () => uO,
+      _: () => BO,
+      d: () => UO,
+      db: () => iO,
+      fb: () => lO,
+      g: () => ZO,
+      i: () => bO,
+      jb: () => RO,
+      l: () => VO,
+      n: () => hO,
+      nb: () => pO,
+      r: () => jO,
+      s: () => tO,
+      v: () => sO,
+      z: () => xO
     });
-    var lY = bY(9387),
-      HY = bY(720),
-      vY = bY(6724);
-    const qY = "/shader-packs",
-      BY = `${qY}/publish`;
+    var kO = EO(9106),
+      LO = EO(685),
+      zO = EO(6539);
+    const nO = "/shader-packs",
+      dO = `${nO}/publish`;
 
-    function VY(YY) {
-      return `${qY}/${encodeURIComponent(YY)}`
+    function BO(OO) {
+      return `${nO}/${encodeURIComponent(OO)}`
     }
-    let yY = null;
+    let HO = null;
 
-    function pY(YY) {
-      yY = YY
-    }
-
-    function ZY() {
-      return yY
+    function QO(OO) {
+      HO = OO
     }
 
-    function fY() {
-      yY = null
+    function hO() {
+      return HO
     }
 
-    function CY(YY) {
-      return YY.playerHasRank("developer") || YY.playerHasRank("admin")
+    function VO() {
+      HO = null
     }
-    const oY = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      FY = {
+
+    function tO(OO) {
+      return OO.playerHasRank("developer") || OO.playerHasRank("admin")
+    }
+    const gO = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      wO = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -571,89 +571,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function xY(YY, QY) {
-      return YY.withFeatures.includes(QY) ? "with" : YY.withoutFeatures.includes(QY) ? "without" : null
+    function bO(OO, yO) {
+      return OO.withFeatures.includes(yO) ? "with" : OO.withoutFeatures.includes(yO) ? "without" : null
     }
 
-    function KY(YY) {
-      return null === YY ? "with" : "with" === YY ? "without" : null
+    function DO(OO) {
+      return null === OO ? "with" : "with" === OO ? "without" : null
     }
 
-    function eY(YY) {
-      return "with" === YY ? "only" : null === YY ? "include" : void 0
+    function UO(OO) {
+      return "with" === OO ? "only" : null === OO ? "include" : void 0
     }
 
-    function DY(YY, QY) {
-      const bY = xY(YY, QY),
-        lY = YY => YY.filter((YY => YY !== QY));
+    function RO(OO, yO) {
+      const EO = bO(OO, yO),
+        kO = OO => OO.filter((OO => OO !== yO));
       return {
-        withFeatures: null === bY ? [...YY.withFeatures, QY] : lY(YY.withFeatures),
-        withoutFeatures: "with" === bY ? [...YY.withoutFeatures, QY] : lY(YY.withoutFeatures)
+        withFeatures: null === EO ? [...OO.withFeatures, yO] : kO(OO.withFeatures),
+        withoutFeatures: "with" === EO ? [...OO.withoutFeatures, yO] : kO(OO.withoutFeatures)
       }
     }
-    const GY = "section",
-      AY = "sort",
-      LY = "filters",
-      mY = "q",
-      PY = "banned",
-      rY = "popular",
-      jY = "strict";
+    const KO = "section",
+      cO = "sort",
+      FO = "filters",
+      fO = "q",
+      GO = "banned",
+      ZO = "popular",
+      vO = "strict";
 
-    function cY(YY) {
-      var QY, bY, HY;
-      const qY = YY.get(GY),
-        BY = (null !== (QY = YY.get(LY)) && void 0 !== QY ? QY : jY).split(","),
-        VY = YY.get(PY);
+    function JO(OO) {
+      var yO, EO, LO;
+      const nO = OO.get(KO),
+        dO = (null !== (yO = OO.get(FO)) && void 0 !== yO ? yO : vO).split(","),
+        BO = OO.get(GO);
       return {
-        section: "favourites" === qY || "mine" === qY ? qY : "explore",
-        sort: null !== (bY = lY.E.find((QY => QY === YY.get(AY)))) && void 0 !== bY ? bY : rY,
-        withFeatures: oY.filter((YY => BY.includes(YY) && !BY.includes(`-${YY}`))),
-        withoutFeatures: oY.filter((YY => BY.includes(`-${YY}`))),
-        searchQuery: (null === (HY = YY.get(mY)) || void 0 === HY ? void 0 : HY.slice(0, lY.P)) || null,
-        pageNumber: (0, vY.e)(YY.get(vY.d)),
-        banned: "only" === VY ? "with" : "include" === VY ? null : "without"
+        section: "favourites" === nO || "mine" === nO ? nO : "explore",
+        sort: null !== (EO = kO.E.find((yO => yO === OO.get(cO)))) && void 0 !== EO ? EO : ZO,
+        withFeatures: gO.filter((OO => dO.includes(OO) && !dO.includes(`-${OO}`))),
+        withoutFeatures: gO.filter((OO => dO.includes(`-${OO}`))),
+        searchQuery: (null === (LO = OO.get(fO)) || void 0 === LO ? void 0 : LO.slice(0, kO.O)) || null,
+        pageNumber: (0, zO.g)(OO.get(zO.e)),
+        banned: "only" === BO ? "with" : "include" === BO ? null : "without"
       }
     }
 
-    function hY(YY, QY) {
-      var bY;
-      const lY = zY(QY);
-      (0, vY.i)(YY, GY, "explore" === QY.section ? null : QY.section), (0, vY.i)(YY, AY, QY.sort === rY ? null : QY.sort), (0, vY.i)(YY, LY, lY === jY ? null : lY), (0, vY.i)(YY, mY, QY.searchQuery), (0, vY.i)(YY, PY, null !== (bY = eY(QY.banned)) && void 0 !== bY ? bY : null), (0, vY.l)(YY, QY.pageNumber)
+    function pO(OO, yO) {
+      var EO;
+      const kO = oO(yO);
+      (0, zO.h)(OO, KO, "explore" === yO.section ? null : yO.section), (0, zO.h)(OO, cO, yO.sort === ZO ? null : yO.sort), (0, zO.h)(OO, FO, kO === vO ? null : kO), (0, zO.h)(OO, fO, yO.searchQuery), (0, zO.h)(OO, GO, null !== (EO = UO(yO.banned)) && void 0 !== EO ? EO : null), (0, zO.k)(OO, yO.pageNumber)
     }
 
-    function wY(YY) {
-      const QY = new URLSearchParams;
-      return hY(QY, {
+    function mO(OO) {
+      const yO = new URLSearchParams;
+      return pO(yO, {
         section: "explore",
-        sort: rY,
-        withFeatures: "strict" === YY ? [YY] : [YY, "strict"],
+        sort: ZO,
+        withFeatures: "strict" === OO ? [OO] : [OO, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${qY}?${QY.toString()}`
+      }), `${nO}?${yO.toString()}`
     }
 
-    function dY(YY) {
-      return zY(YY) === jY
+    function jO(OO) {
+      return oO(OO) === vO
     }
 
-    function gY(YY) {
-      return null !== YY.searchQuery || "with" === YY.banned || zY(YY) !== jY
+    function sO(OO) {
+      return null !== OO.searchQuery || "with" === OO.banned || oO(OO) !== vO
     }
 
-    function zY(YY) {
-      return oY.flatMap((QY => {
-        const bY = xY(YY, QY);
-        return "with" === bY ? [QY] : "without" === bY ? [`-${QY}`] : []
+    function oO(OO) {
+      return gO.flatMap((yO => {
+        const EO = bO(OO, yO);
+        return "with" === EO ? [yO] : "without" === EO ? [`-${yO}`] : []
       })).join(",")
     }
-    const iY = {
+    const iO = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      uY = {
+      lO = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -661,188 +661,188 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function OY(YY) {
-      return Math.round(100 * Math.max(0, 1 - 1 / YY))
+    function TO(OO) {
+      return Math.round(100 * Math.max(0, 1 - 1 / OO))
     }
 
-    function WY(YY, QY, bY, HY) {
-      const vY = [];
-      YY.isBanned && vY.push({
+    function uO(OO, yO, EO, LO) {
+      const zO = [];
+      OO.isBanned && zO.push({
         tone: "warning",
-        text: HY("shaderPackListing:ownerBanned"),
+        text: LO("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: qY
-      } = YY;
-      if (null === YY.brokenError || qY && !qY.error || vY.push({
+        pending: nO
+      } = OO;
+      if (null === OO.brokenError || nO && !nO.error || zO.push({
           tone: "warning",
-          text: HY("shaderPackListing:ownerBroken"),
-          detail: YY.brokenError
-        }), null !== qY && void 0 !== qY && qY.error) vY.push({
+          text: LO("shaderPackListing:ownerBroken"),
+          detail: OO.brokenError
+        }), null !== nO && void 0 !== nO && nO.error) zO.push({
         tone: "warning",
-        text: HY(QY ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, lY.j)(qY.error) ? null : qY.error
+        text: LO(yO ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, kO.o)(nO.error) ? null : nO.error
       });
-      else if (qY) {
-        const YY = null === qY.renderNotBefore ? 0 : qY.renderNotBefore - bY,
-          lY = String(Math.ceil(YY / 6e4)),
-          BY = HY(QY ? YY > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : YY > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: lY
+      else if (nO) {
+        const OO = null === nO.renderNotBefore ? 0 : nO.renderNotBefore - EO,
+          kO = String(Math.ceil(OO / 6e4)),
+          dO = LO(yO ? OO > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : OO > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: kO
           });
-        vY.push({
+        zO.push({
           tone: "info",
-          text: BY,
+          text: dO,
           detail: null
         })
       }
-      return YY.listed || vY.push({
+      return OO.listed || zO.push({
         tone: "info",
-        text: HY("shaderPackListing:ownerUnlisted"),
+        text: LO("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), vY
+      }), zO
     }
 
-    function tY(YY) {
-      return Math.max(1, Math.round(YY / 1024))
+    function qO(OO) {
+      return Math.max(1, Math.round(OO / 1024))
     }
 
-    function EY(YY, QY, bY) {
-      return YY instanceof HY.d && YY.errorMessageForUser ? YY.errorMessageForUser : QY(bY)
+    function xO(OO, yO, EO) {
+      return OO instanceof LO.b && OO.errorMessageForUser ? OO.errorMessageForUser : yO(EO)
     }
   },
-  9456: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => pY,
-      f: () => CY,
-      j: () => ZY
+  9186: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => QO,
+      f: () => tO,
+      j: () => hO
     });
-    var lY = bY(5481),
-      HY = bY(9465),
-      vY = bY(9471),
-      qY = bY(5552),
-      BY = bY(789);
-    const VY = 100,
-      yY = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var kO = EO(5354),
+      LO = EO(9195),
+      zO = EO(9204),
+      nO = EO(5425),
+      dO = EO(725);
+    const BO = 100,
+      HO = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function pY(YY) {
-      var QY;
-      const bY = null !== (QY = YY.warnings) && void 0 !== QY ? QY : [],
-        lY = YY.errors.length > 0 && 0 === YY.moreErrors && YY.errors.every((YY => null !== YY.file && yY.some((QY => YY.message.includes(QY))) && bY.some((QY => QY.file === YY.file && QY.line === YY.line))));
-      return lY ? {
-        forWarnings: lY,
-        errors: bY,
+    function QO(OO) {
+      var yO;
+      const EO = null !== (yO = OO.warnings) && void 0 !== yO ? yO : [],
+        kO = OO.errors.length > 0 && 0 === OO.moreErrors && OO.errors.every((OO => null !== OO.file && HO.some((yO => OO.message.includes(yO))) && EO.some((yO => yO.file === OO.file && yO.line === OO.line))));
+      return kO ? {
+        forWarnings: kO,
+        errors: EO,
         warnings: []
       } : {
-        forWarnings: lY,
-        errors: YY.errors,
-        warnings: bY
+        forWarnings: kO,
+        errors: OO.errors,
+        warnings: EO
       }
     }
 
-    function ZY(YY, QY, bY) {
-      let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, BY.w)();
-      return fY(YY, YY.rM(QY, (0, qY.shaderPackTextures)()), bY, lY)
+    function hO(OO, yO, EO) {
+      let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dO.q)();
+      return VO(OO, OO.Cx(yO, (0, nO.shaderPackTextures)()), EO, kO)
     }
-    async function fY(YY, QY, bY, HY) {
-      if (QY.errors.length > 0) return oY(YY, QY.errors, QY);
-      const vY = await
-      function(YY) {
-        return (0, BY.d)(YY, "validate the shader pack")
-      }(HY);
-      if (!vY) return null;
-      if (void 0 !== bY && (0, lY.n)(bY)) return oY(YY, [], QY);
-      const qY = await async function(YY) {
+    async function VO(OO, yO, EO, LO) {
+      if (yO.errors.length > 0) return gO(OO, yO.errors, yO);
+      const zO = await
+      function(OO) {
+        return (0, dO.d)(OO, "validate the shader pack")
+      }(LO);
+      if (!zO) return null;
+      if (void 0 !== EO && (0, kO.o)(EO)) return gO(OO, [], yO);
+      const nO = await async function(OO) {
         try {
-          return await YY.requestDevice()
-        } catch (QY) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", QY), null
+          return await OO.requestDevice()
+        } catch (yO) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", yO), null
         }
-      }(vY);
-      if (!qY) return null;
-      let VY = !1;
-      qY.lost.then((() => {
-        VY = !0
+      }(zO);
+      if (!nO) return null;
+      let BO = !1;
+      nO.lost.then((() => {
+        BO = !0
       }));
       try {
-        const bY = await Promise.all(QY.validationModules.map((QY => async function(YY, QY, bY) {
-          QY.pushErrorScope("validation");
-          const lY = QY.createShaderModule({
-              code: bY.code
+        const EO = await Promise.all(yO.validationModules.map((yO => async function(OO, yO, EO) {
+          yO.pushErrorScope("validation");
+          const kO = yO.createShaderModule({
+              code: EO.code
             }),
-            HY = QY.popErrorScope(),
+            LO = yO.popErrorScope(),
             {
-              messages: vY
-            } = await lY.getCompilationInfo(),
-            qY = vY.filter((YY => "error" === YY.type)).map((QY => YY.mapValidationMessage(bY, QY))),
-            BY = await HY;
-          BY && 0 === qY.length && qY.push({
+              messages: zO
+            } = await kO.getCompilationInfo(),
+            nO = zO.filter((OO => "error" === OO.type)).map((yO => OO.mapValidationMessage(EO, yO))),
+            dO = await LO;
+          dO && 0 === nO.length && nO.push({
             file: null,
             line: 0,
-            message: BY.message,
-            variants: [bY.key]
+            message: dO.message,
+            variants: [EO.key]
           });
-          return qY
-        }(YY, qY, QY))));
-        return VY ? null : oY(YY, YY.gM(bY.flat()), QY)
-      } catch (yY) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", yY), null
+          return nO
+        }(OO, nO, yO))));
+        return BO ? null : gO(OO, OO.kN(EO.flat()), yO)
+      } catch (HO) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", HO), null
       } finally {
-        qY.destroy()
+        nO.destroy()
       }
     }
-    async function CY(YY, QY) {
-      var bY, lY;
-      let VY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => QY.rM((0, vY.storedShaderPackFiles)(YY), (0, qY.shaderPackTextures)());
-      if (!(0, vY.shaderPackNeedsCheck)(YY, QY) || (0, vY.isOtherApiVersion)(YY) || null !== (bY = YY.validation) && void 0 !== bY && bY.failedInGame) return YY;
-      const yY = await fY(QY, VY(), (0, HY.shippedPresetOf)(YY), (0, BY.w)());
-      if (!yY) return YY;
-      const pY = !1 === (null === (lY = YY.validation) || void 0 === lY ? void 0 : lY.ok) && !YY.validation.fromRecheck,
-        ZY = {
-          ...YY,
-          validation: pY ? yY : {
-            ...yY,
+    async function tO(OO, yO) {
+      var EO, kO;
+      let BO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => yO.Cx((0, zO.storedShaderPackFiles)(OO), (0, nO.shaderPackTextures)());
+      if (!(0, zO.shaderPackNeedsCheck)(OO, yO) || (0, zO.isOtherApiVersion)(OO) || null !== (EO = OO.validation) && void 0 !== EO && EO.failedInGame) return OO;
+      const HO = await VO(yO, BO(), (0, LO.shippedPresetOf)(OO), (0, dO.q)());
+      if (!HO) return OO;
+      const QO = !1 === (null === (kO = OO.validation) || void 0 === kO ? void 0 : kO.ok) && !OO.validation.fromRecheck,
+        hO = {
+          ...OO,
+          validation: QO ? HO : {
+            ...HO,
             fromRecheck: !0
           }
         };
-      return await (0, vY.replaceShaderPack)(YY, ZY, QY) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), ZY
+      return await (0, zO.replaceShaderPack)(OO, hO, yO) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), hO
     }
 
-    function oY(YY, QY, bY) {
+    function gO(OO, yO, EO) {
       return {
-        headerVersion: (0, vY.pageShaderPackValidationVersion)(YY),
-        ok: 0 === QY.length,
-        errors: QY.slice(0, VY),
-        moreErrors: Math.max(0, QY.length - VY),
-        offInStrict: bY.offInStrict,
-        warnings: bY.warnings
+        headerVersion: (0, zO.pageShaderPackValidationVersion)(OO),
+        ok: 0 === yO.length,
+        errors: yO.slice(0, BO),
+        moreErrors: Math.max(0, yO.length - BO),
+        offInStrict: EO.offInStrict,
+        warnings: EO.warnings
       }
     }
   },
-  9387: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => LY,
-      E: () => vY,
-      F: () => BY,
-      H: () => qY,
-      I: () => lY,
-      M: () => fY,
-      P: () => pY,
-      T: () => AY,
-      V: () => ZY,
-      X: () => yY,
-      b: () => FY,
-      d: () => KY,
-      f: () => xY,
-      g: () => CY,
-      j: () => GY,
-      n: () => oY,
-      q: () => mY,
-      s: () => VY,
-      w: () => HY
+  9106: (OO, yO, EO) => {
+    EO.d(yO, {
+      D: () => FO,
+      E: () => zO,
+      G: () => dO,
+      I: () => nO,
+      L: () => kO,
+      N: () => VO,
+      O: () => QO,
+      R: () => cO,
+      S: () => hO,
+      W: () => HO,
+      c: () => wO,
+      f: () => DO,
+      g: () => bO,
+      k: () => tO,
+      o: () => KO,
+      s: () => gO,
+      v: () => fO,
+      w: () => BO,
+      z: () => LO
     });
-    const lY = ["forest", "desert", "water", "night", "cave"];
-    const HY = {
+    const kO = ["forest", "desert", "water", "night", "cave"];
+    const LO = {
         full: {
           width: 3840,
           height: 2160
@@ -856,59 +856,59 @@ export const modules = {
           height: 360
         }
       },
-      vY = ["popular", "updated", "newest"],
-      qY = 3,
-      BY = 32,
-      VY = 300;
+      zO = ["popular", "updated", "newest"],
+      nO = 3,
+      dO = 32,
+      BO = 300;
 
-    function yY(YY, QY) {
-      return YY.slice(0, QY).replace(/[\uD800-\uDBFF]$/, "")
+    function HO(OO, yO) {
+      return OO.slice(0, yO).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const pY = 64,
-      ZY = 512,
-      fY = 18e5;
+    const QO = 64,
+      hO = 512,
+      VO = 18e5;
 
-    function CY(YY) {
-      const QY = YY,
-        bY = null === QY || void 0 === QY ? void 0 : QY.files;
-      return "number" === typeof(null === QY || void 0 === QY ? void 0 : QY.apiVersion) && "string" === typeof QY.name && (null === QY.author || "string" === typeof QY.author) && (void 0 === QY.keepCircleShadows || "boolean" === typeof QY.keepCircleShadows) && "object" === typeof bY && null !== bY && Object.values(bY).every((YY => "string" === typeof YY))
+    function tO(OO) {
+      const yO = OO,
+        EO = null === yO || void 0 === yO ? void 0 : yO.files;
+      return "number" === typeof(null === yO || void 0 === yO ? void 0 : yO.apiVersion) && "string" === typeof yO.name && (null === yO.author || "string" === typeof yO.author) && (void 0 === yO.keepCircleShadows || "boolean" === typeof yO.keepCircleShadows) && "object" === typeof EO && null !== EO && Object.values(EO).every((OO => "string" === typeof OO))
     }
 
-    function oY(YY, QY) {
+    function gO(OO, yO) {
       return {
-        apiVersion: QY.apiVersion,
-        name: YY.name,
-        author: YY.ownerName,
-        description: YY.description || null,
-        keepCircleShadows: !0 === QY.keepCircleShadows
+        apiVersion: yO.apiVersion,
+        name: OO.name,
+        author: OO.ownerName,
+        description: OO.description || null,
+        keepCircleShadows: !0 === yO.keepCircleShadows
       }
     }
-    const FY = "Bloxdhub",
-      xY = "https://bloxdhub.com/shaders";
+    const wO = "Bloxdhub",
+      bO = "https://bloxdhub.com/shaders";
 
-    function KY(YY) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(YY)}`
+    function DO(OO) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(OO)}`
     }
-    const eY = "Screenshot generation failed.",
-      DY = "Its screenshots couldn't be generated:";
+    const UO = "Screenshot generation failed.",
+      RO = "Its screenshots couldn't be generated:";
 
-    function GY(YY) {
-      var QY;
-      return YY === eY || null !== (QY = null === YY || void 0 === YY ? void 0 : YY.startsWith(DY)) && void 0 !== QY && QY
-    }
-
-    function AY(YY, QY) {
-      return `shaderPacks/${YY}/${QY}.json`
+    function KO(OO) {
+      var yO;
+      return OO === UO || null !== (yO = null === OO || void 0 === OO ? void 0 : OO.startsWith(RO)) && void 0 !== yO && yO
     }
 
-    function LY(YY, QY, bY, lY) {
-      return null === QY.renderId ? mY(YY, QY.baselineVersion, bY, lY) : `${YY}/${function(YY,QY,bY,lY){return`shaderPacks/${YY}/${QY}/${bY}-${lY}.webp`}(QY.packId,QY.renderId,bY,lY)}`
+    function cO(OO, yO) {
+      return `shaderPacks/${OO}/${yO}.json`
     }
 
-    function mY(YY, QY, bY, lY) {
-      return `${YY}/${function(YY,QY,bY){return`shaderPacks/baseline/${YY}/${QY}-${bY}.webp`}(QY,bY,lY)}`
+    function FO(OO, yO, EO, kO) {
+      return null === yO.renderId ? fO(OO, yO.baselineVersion, EO, kO) : `${OO}/${function(OO,yO,EO,kO){return`shaderPacks/${OO}/${yO}/${EO}-${kO}.webp`}(yO.packId,yO.renderId,EO,kO)}`
+    }
+
+    function fO(OO, yO, EO, kO) {
+      return `${OO}/${function(OO,yO,EO){return`shaderPacks/baseline/${OO}/${yO}-${EO}.webp`}(yO,EO,kO)}`
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

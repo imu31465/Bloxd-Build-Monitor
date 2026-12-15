@@ -1,26 +1,26 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  7559: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => GY
+  7352: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => KO
     });
-    var lY = bY(1976),
-      HY = bY(64),
-      vY = bY(1517),
-      qY = bY(1440),
-      BY = bY(1436),
-      VY = bY(2758),
-      yY = bY(1968),
-      pY = bY(1914),
-      ZY = bY(1431),
-      fY = bY(1393),
-      CY = bY(1900),
-      oY = bY(1813),
-      FY = bY(5090),
-      xY = bY(1991),
-      KY = bY(1418);
-    const eY = [{
+    var kO = EO(1836),
+      LO = EO(58),
+      zO = EO(1358),
+      nO = EO(1284),
+      dO = EO(1280),
+      BO = EO(2653),
+      HO = EO(1829),
+      QO = EO(1772),
+      hO = EO(1275),
+      VO = EO(1235),
+      tO = EO(1768),
+      gO = EO(1674),
+      wO = EO(4980),
+      bO = EO(1850),
+      DO = EO(1265);
+    const UO = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,76 +33,76 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      DY = {
+      RO = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function GY() {
+    function KO() {
       const {
-        t: YY
-      } = (0, vY.B)(), QY = (0, yY.useNavigatePreserveSearch)(), bY = (0, lY.r)(), {
-        isUserContextUpdating: GY
-      } = (0, qY.c)(), AY = (0, VY.g)("studio"), LY = (0, BY.t)(), mY = (PY = bY.pathname).startsWith(xY.v) ? null : PY.startsWith(DY.docs) ? "docs" : PY.startsWith(DY.leaderboard) ? "leaderboard" : "myGames";
-      var PY;
-      const rY = function(YY) {
-        return YY.startsWith(xY.v) ? {
+        t: OO
+      } = (0, zO.B)(), yO = (0, HO.useNavigatePreserveSearch)(), EO = (0, kO.s)(), {
+        isUserContextUpdating: KO
+      } = (0, nO.d)(), cO = (0, BO.f)("studio"), FO = (0, dO.m)(), fO = (GO = EO.pathname).startsWith(bO.u) ? null : GO.startsWith(RO.docs) ? "docs" : GO.startsWith(RO.leaderboard) ? "leaderboard" : "myGames";
+      var GO;
+      const ZO = function(OO) {
+        return OO.startsWith(bO.u) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: DY.myGames
+          to: RO.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(bY.pathname);
-      return (0, HY.useEffect)((() => {
-        fY.c.close({
+      }(EO.pathname);
+      return (0, LO.useEffect)((() => {
+        VO.c.close({
           gameState: "studio"
         })
-      }), []), (0, KY.jsxs)("div", {
+      }), []), (0, DO.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [AY && (0, KY.jsx)("aside", {
+        children: [cO && (0, DO.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, KY.jsx)(FY.e, {})
-        }), (0, KY.jsxs)("div", {
+          children: (0, DO.jsx)(wO.c, {})
+        }), (0, DO.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, KY.jsxs)("div", {
+          children: [(0, DO.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, KY.jsx)(ZY.c, {
+            children: [(0, DO.jsx)(hO.d, {
               show: !0,
-              socialBarIsDocked: AY
-            }), (0, KY.jsxs)("nav", {
+              socialBarIsDocked: cO
+            }), (0, DO.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, KY.jsx)(CY.c, {
-                icon: rY.icon,
+              children: [(0, DO.jsx)(tO.c, {
+                icon: ZO.icon,
                 onClick: () => {
-                  QY(rY.to)
+                  yO(ZO.to)
                 },
-                children: YY(rY.title)
-              }), (0, KY.jsx)("div", {
+                children: OO(ZO.title)
+              }), (0, DO.jsx)("div", {
                 className: "StudioNavTabs",
-                children: eY.map((bY => (0, KY.jsxs)(CY.Y, {
-                  active: mY === bY.id,
-                  href: DY[bY.id],
+                children: UO.map((EO => (0, DO.jsxs)(tO.X, {
+                  active: fO === EO.id,
+                  href: RO[EO.id],
                   onClick: () => {
-                    QY(DY[bY.id])
+                    yO(RO[EO.id])
                   },
-                  children: [(0, KY.jsx)(oY.e, {
-                    name: bY.icon
-                  }), !LY && YY(bY.title)]
-                }, bY.id)))
+                  children: [(0, DO.jsx)(gO.c, {
+                    name: EO.icon
+                  }), !FO && OO(EO.title)]
+                }, EO.id)))
               })]
             })]
-          }), (0, KY.jsxs)("main", {
+          }), (0, DO.jsxs)("main", {
             className: "StudioBottom",
-            children: [GY && (0, KY.jsx)("div", {
+            children: [KO && (0, DO.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, KY.jsx)(pY.d, {})
-            }), !GY && (0, KY.jsx)("div", {
+              children: (0, DO.jsx)(QO.d, {})
+            }), !KO && (0, DO.jsx)("div", {
               className: "StudioContent",
-              children: (0, KY.jsx)(lY.f, {})
+              children: (0, DO.jsx)(kO.g, {})
             })]
           })]
         })]
@@ -111,4 +111,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,54 +1,54 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  40865: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      rasterNametag: () => qY
+  40508: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      rasterNametag: () => nO
     });
-    var lY = bY(40873),
-      HY = bY(40878),
-      vY = bY(40951);
-    async function qY(YY) {
-      var QY;
-      await vY.j.load();
-      const bY = {
-          name: YY.name,
+    var kO = EO(40514),
+      LO = EO(40519),
+      zO = EO(40606);
+    async function nO(OO) {
+      var yO;
+      await zO.i.load();
+      const EO = {
+          name: OO.name,
           info: null,
-          colour: null !== (QY = YY.nameColour) && void 0 !== QY ? QY : "default",
-          ranks: YY.ranks,
+          colour: null !== (yO = OO.nameColour) && void 0 !== yO ? yO : "default",
+          ranks: OO.ranks,
           effects: [],
           health: null,
-          GV: null,
+          qB: null,
           hideNameSeed: null,
-          player: !YY.isYou && void 0 === YY.relation
+          player: !OO.isYou && void 0 === OO.relation
         },
-        qY = document.createElement("canvas");
-      qY.getContext("2d", {
+        nO = document.createElement("canvas");
+      nO.getContext("2d", {
         willReadFrequently: !0
       });
-      const [BY, VY] = (0, HY.b)((0, HY.c)(lY.d.Nametag, bY), qY, !0);
-      return 0 === BY || 0 === VY ? null : {
-        src: qY.toDataURL("image/png"),
-        width: BY,
-        height: VY
+      const [dO, BO] = (0, LO.e)((0, LO.h)(kO.e.Nametag, EO), nO, !0);
+      return 0 === dO || 0 === BO ? null : {
+        src: nO.toDataURL("image/png"),
+        width: dO,
+        height: BO
       }
     }
   },
-  40885: (YY, QY, bY) => {
-    function lY(YY, QY, bY) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(YY, QY).getContext("2d", bY);
-      const lY = document.createElement("canvas");
-      return lY.width = YY, lY.height = QY, lY.getContext("2d", bY)
+  40525: (OO, yO, EO) => {
+    function kO(OO, yO, EO) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(OO, yO).getContext("2d", EO);
+      const kO = document.createElement("canvas");
+      return kO.width = OO, kO.height = yO, kO.getContext("2d", EO)
     }
 
-    function HY(YY, QY) {
-      return YY.getContext("2d", QY)
+    function LO(OO, yO) {
+      return OO.getContext("2d", yO)
     }
-    bY.d(QY, {
-      b: () => HY,
-      e: () => lY
+    EO.d(yO, {
+      b: () => LO,
+      d: () => kO
     })
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

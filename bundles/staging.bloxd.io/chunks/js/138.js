@@ -1,1036 +1,1036 @@
 export const id = 138;
 export const ids = [138];
 export const modules = {
-  38665: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => OY,
-      g: () => WY,
-      i: () => EY,
-      m: () => tY
+  38374: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => TO,
+      h: () => uO,
+      i: () => xO,
+      l: () => qO
     });
-    var lY = bY(64),
-      HY = bY(438),
-      vY = bY(4158),
-      qY = bY(1587),
-      BY = bY(1900),
-      VY = bY(1813),
-      yY = bY(1517),
-      pY = bY(16),
-      ZY = bY(1406),
-      fY = bY(38667),
-      CY = bY(38673),
-      oY = bY(38713);
-    const FY = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var kO = EO(58),
+      LO = EO(399),
+      zO = EO(4082),
+      nO = EO(1431),
+      dO = EO(1768),
+      BO = EO(1674),
+      HO = EO(1358),
+      QO = EO(21),
+      hO = EO(1245),
+      VO = EO(38378),
+      tO = EO(38386),
+      gO = EO(38409);
+    const wO = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function xY(YY, QY) {
-      const bY = 0 === YY.kills ? null : QY(1 === YY.kills && YY.finalKill ? "postMatch:potgFinalKill" : FY[Math.min(YY.kills, FY.length - 1)]);
-      if (0 === YY.beds) return null !== bY && void 0 !== bY ? bY : "";
-      if (null === bY) return 1 === YY.beds ? QY("postMatch:potgBedBreak") : QY("postMatch:potgBedBreaks", {
-        count: String(YY.beds)
+    function bO(OO, yO) {
+      const EO = 0 === OO.kills ? null : yO(1 === OO.kills && OO.finalKill ? "postMatch:potgFinalKill" : wO[Math.min(OO.kills, wO.length - 1)]);
+      if (0 === OO.beds) return null !== EO && void 0 !== EO ? EO : "";
+      if (null === EO) return 1 === OO.beds ? yO("postMatch:potgBedBreak") : yO("postMatch:potgBedBreaks", {
+        count: String(OO.beds)
       });
-      const lY = 1 === YY.beds ? QY("postMatch:potgBedBreakJoined") : QY("postMatch:potgBedBreaks", {
-        count: String(YY.beds)
+      const kO = 1 === OO.beds ? yO("postMatch:potgBedBreakJoined") : yO("postMatch:potgBedBreaks", {
+        count: String(OO.beds)
       });
-      return QY("postMatch:potgKillsAndBeds", {
-        kills: bY,
-        beds: lY
+      return yO("postMatch:potgKillsAndBeds", {
+        kills: EO,
+        beds: kO
       })
     }
-    var KY = bY(38718),
-      eY = bY(1897),
-      DY = bY(38720),
-      GY = bY(4293),
-      AY = bY(6335),
-      LY = bY(18);
-    const mY = "--below-hud",
-      PY = `.InGameUi .${DY.x}`,
-      rY = [`${PY} .UiRequests`, `${PY} .${AY.b}`, `body > .${AY.c}`, ".InGameUi .ChatInputWrapper"],
-      jY = [".InGameUi .Chat"],
-      cY = "data-hidden-under-hud";
+    var DO = EO(38411),
+      UO = EO(1759),
+      RO = EO(38415),
+      KO = EO(4185),
+      cO = EO(6173),
+      FO = EO(24);
+    const fO = "--below-hud",
+      GO = `.InGameUi .${RO.s}`,
+      ZO = [`${GO} .UiRequests`, `${GO} .${cO.b}`, `body > .${cO.c}`, ".InGameUi .ChatInputWrapper"],
+      vO = [".InGameUi .Chat"],
+      JO = "data-hidden-under-hud";
 
-    function hY(YY, QY) {
-      (0, lY.useLayoutEffect)((() => {
-        const bY = YY.current;
-        if (!QY || null === bY) return;
-        const lY = new ResizeObserver((() => {
-          qY()
+    function pO(OO, yO) {
+      (0, kO.useLayoutEffect)((() => {
+        const EO = OO.current;
+        if (!yO || null === EO) return;
+        const kO = new ResizeObserver((() => {
+          nO()
         }));
-        let HY = [];
+        let LO = [];
 
-        function vY(YY) {
-          return YY.map((YY => document.querySelector(YY))).filter((YY => null !== YY))
+        function zO(OO) {
+          return OO.map((OO => document.querySelector(OO))).filter((OO => null !== OO))
         }
 
-        function qY() {
-          var YY;
-          const QY = function() {
-              const YY = vY(rY),
-                QY = [...YY, ...vY(jY)];
-              for (const bY of QY) HY.includes(bY) || lY.observe(bY);
-              for (const bY of HY) QY.includes(bY) || lY.unobserve(bY);
-              return HY = QY, YY
+        function nO() {
+          var OO;
+          const yO = function() {
+              const OO = zO(ZO),
+                yO = [...OO, ...zO(vO)];
+              for (const EO of yO) LO.includes(EO) || kO.observe(EO);
+              for (const EO of LO) yO.includes(EO) || kO.unobserve(EO);
+              return LO = yO, OO
             }(),
-            qY = bY.offsetParent;
-          if (bY.style.removeProperty(mY), bY.removeAttribute(cY), null === qY) return;
-          const BY = bY.getBoundingClientRect(),
-            VY = qY.getBoundingClientRect(),
-            yY = function(YY, QY, bY) {
-              const lY = QY.filter((QY => QY.height > 0 && QY.left < YY.right && QY.right > YY.left));
-              let HY = YY.top,
-                vY = !1;
-              for (let qY = 0; qY <= lY.length; qY++) {
-                const QY = HY + YY.height,
-                  bY = lY.filter((YY => YY.top < QY && YY.bottom + DY.p > HY));
-                if (0 === bY.length) break;
-                HY = Math.max(...bY.map((YY => YY.bottom + DY.p))), vY = !0
+            nO = EO.offsetParent;
+          if (EO.style.removeProperty(fO), EO.removeAttribute(JO), null === nO) return;
+          const dO = EO.getBoundingClientRect(),
+            BO = nO.getBoundingClientRect(),
+            HO = function(OO, yO, EO) {
+              const kO = yO.filter((yO => yO.height > 0 && yO.left < OO.right && yO.right > OO.left));
+              let LO = OO.top,
+                zO = !1;
+              for (let nO = 0; nO <= kO.length; nO++) {
+                const yO = LO + OO.height,
+                  EO = kO.filter((OO => OO.top < yO && OO.bottom + RO.n > LO));
+                if (0 === EO.length) break;
+                LO = Math.max(...EO.map((OO => OO.bottom + RO.n))), zO = !0
               }
-              return vY ? Math.ceil(HY - bY.top) : null
-            }(BY, QY.map((YY => YY.getBoundingClientRect())), VY);
-          if (null === yY) return;
-          bY.style.setProperty(mY, `${yY}px`);
-          const pY = null === (YY = document.querySelector(".InGameUi .JoystickBase")) || void 0 === YY ? void 0 : YY.getBoundingClientRect(),
-            ZY = VY.top + yY;
-          (void 0 !== pY && pY.height > 0 && pY.left < BY.right && pY.right > BY.left && pY.top < ZY + BY.height && pY.bottom > ZY || yY + BY.height > .5 * VY.height + DY.p) && bY.setAttribute(cY, "")
+              return zO ? Math.ceil(LO - EO.top) : null
+            }(dO, yO.map((OO => OO.getBoundingClientRect())), BO);
+          if (null === HO) return;
+          EO.style.setProperty(fO, `${HO}px`);
+          const QO = null === (OO = document.querySelector(".InGameUi .JoystickBase")) || void 0 === OO ? void 0 : OO.getBoundingClientRect(),
+            hO = BO.top + HO;
+          (void 0 !== QO && QO.height > 0 && QO.left < dO.right && QO.right > dO.left && QO.top < hO + dO.height && QO.bottom > hO || HO + dO.height > .5 * BO.height + RO.n) && EO.setAttribute(JO, "")
         }
-        lY.observe(bY);
-        for (const YY of document.querySelectorAll(`${PY}, ${PY} .${DY.y}`)) lY.observe(YY);
-        qY();
-        const BY = setInterval(qY, 1e3);
-        window.addEventListener("resize", qY);
-        const VY = (0, LY.p)(GY.f, qY);
+        kO.observe(EO);
+        for (const OO of document.querySelectorAll(`${GO}, ${GO} .${RO.t}`)) kO.observe(OO);
+        nO();
+        const dO = setInterval(nO, 1e3);
+        window.addEventListener("resize", nO);
+        const BO = (0, FO.n)(KO.c, nO);
         return () => {
-          lY.disconnect(), clearInterval(BY), window.removeEventListener("resize", qY), VY(), bY.style.removeProperty(mY), bY.removeAttribute(cY)
+          kO.disconnect(), clearInterval(dO), window.removeEventListener("resize", nO), BO(), EO.style.removeProperty(fO), EO.removeAttribute(JO)
         }
-      }), [YY, QY])
+      }), [OO, yO])
     }
-    bY(2512);
-    var wY = bY(1418);
-    let dY = null;
-    const gY = new Set;
+    EO(2403);
+    var mO = EO(1265);
+    let jO = null;
+    const sO = new Set;
 
-    function zY(YY) {
-      dY = YY;
-      for (const QY of gY) QY()
+    function oO(OO) {
+      jO = OO;
+      for (const yO of sO) yO()
     }
 
-    function iY() {
-      const YY = tY(),
-        QY = function() {
-          const [YY, QY] = (0, lY.useState)(dY);
-          return (0, lY.useEffect)((() => {
-            const YY = () => {
-              QY(dY)
+    function iO() {
+      const OO = qO(),
+        yO = function() {
+          const [OO, yO] = (0, kO.useState)(jO);
+          return (0, kO.useEffect)((() => {
+            const OO = () => {
+              yO(jO)
             };
-            return gY.add(YY), YY(), () => {
-              gY.delete(YY)
+            return sO.add(OO), OO(), () => {
+              sO.delete(OO)
             }
-          }), []), YY
+          }), []), OO
         }(),
-        bY = (0, KY.k)(),
-        HY = (0, fY.c)(),
+        EO = (0, DO.j)(),
+        LO = (0, VO.b)(),
         {
-          isUiHidden: vY
-        } = (0, pY.o)(["isUiHidden"]);
-      return null === YY || QY === YY.key || bY || HY || vY ? null : YY
+          isUiHidden: zO
+        } = (0, QO.r)(["isUiHidden"]);
+      return null === OO || yO === OO.key || EO || LO || zO ? null : OO
     }
 
-    function uY() {
+    function lO() {
       const {
-        isTouchScreen: YY,
-        menuStack: QY
-      } = (0, pY.o)(["isTouchScreen", "menuStack"]);
-      return !YY && (0, ZY.j)(QY) && !(0, ZY.k)(QY, HY.n.SHOP) && !(0, ZY.k)(QY, HY.n.WORLD_CODE)
+        isTouchScreen: OO,
+        menuStack: yO
+      } = (0, QO.r)(["isTouchScreen", "menuStack"]);
+      return !OO && (0, hO.h)(yO) && !(0, hO.l)(yO, LO.m.SHOP) && !(0, hO.l)(yO, LO.m.WORLD_CODE)
     }
-    const OY = (0, lY.memo)((function() {
-      const YY = iY(),
-        QY = uY(),
-        bY = null !== YY && !QY,
-        HY = (0, lY.useRef)(null);
-      return hY(HY, bY), bY ? (0, wY.jsx)("div", {
-        ref: HY,
+    const TO = (0, kO.memo)((function() {
+      const OO = iO(),
+        yO = lO(),
+        EO = null !== OO && !yO,
+        LO = (0, kO.useRef)(null);
+      return pO(LO, EO), EO ? (0, mO.jsx)("div", {
+        ref: LO,
         className: "MatchReplayCardStandalone",
-        children: (0, wY.jsx)(EY, {
-          offer: YY,
+        children: (0, mO.jsx)(xO, {
+          offer: OO,
           escHint: !0,
           close: () => {
-            zY(YY.key)
+            oO(OO.key)
           }
         })
       }) : null
     }));
 
-    function WY() {
-      const YY = iY(),
-        QY = uY(),
+    function uO() {
+      const OO = iO(),
+        yO = lO(),
         {
-          crosshairGameView: bY
-        } = (0, pY.o)(["crosshairGameView"]);
-      return null === YY || !QY || bY ? null : (0, wY.jsx)("div", {
+          crosshairGameView: EO
+        } = (0, QO.r)(["crosshairGameView"]);
+      return null === OO || !yO || EO ? null : (0, mO.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, wY.jsx)(EY, {
-          offer: YY,
+        children: (0, mO.jsx)(xO, {
+          offer: OO,
           close: () => {
-            zY(YY.key)
+            oO(OO.key)
           }
         })
       })
     }
 
-    function tY() {
-      const YY = (0, vY.k)("matchReplay");
-      return null !== YY && (0, CY.d)(YY.key) ? null : YY
+    function qO() {
+      const OO = (0, zO.k)("matchReplay");
+      return null !== OO && (0, tO.c)(OO.key) ? null : OO
     }
 
-    function EY(YY) {
+    function xO(OO) {
       let {
-        offer: QY,
-        close: bY,
-        escHint: lY = !1
-      } = YY;
+        offer: yO,
+        close: EO,
+        escHint: kO = !1
+      } = OO;
       const {
-        t: HY
-      } = (0, yY.B)(), vY = (0, eY.f)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
-        isTouchScreen: ZY
-      } = (0, pY.o)(["isTouchScreen"]);
-      return (0, wY.jsxs)(qY.c, {
+        t: LO
+      } = (0, HO.B)(), zO = (0, UO.k)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
+        isTouchScreen: hO
+      } = (0, QO.r)(["isTouchScreen"]);
+      return (0, mO.jsxs)(nO.b, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== QY.play && (0, wY.jsxs)("div", {
+        children: [null !== yO.play && (0, mO.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, wY.jsx)("div", {
+          children: [(0, mO.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: HY("postMatch:playOfTheGame", {
-              name: QY.play.name
+            children: LO("postMatch:playOfTheGame", {
+              name: yO.play.name
             })
-          }), (0, wY.jsx)("div", {
+          }), (0, mO.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: xY(QY.play, HY)
+            children: bO(yO.play, LO)
           })]
-        }), (0, wY.jsxs)(BY.g, {
+        }), (0, mO.jsxs)(dO.g, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var YY, bY;
-            (0, CY.j)(QY.key, null !== (YY = null === (bY = QY.play) || void 0 === bY ? void 0 : bY.playerEntityId) && void 0 !== YY ? YY : null).catch(oY.d)
+            var OO, EO;
+            (0, tO.h)(yO.key, null !== (OO = null === (EO = yO.play) || void 0 === EO ? void 0 : EO.playerEntityId) && void 0 !== OO ? OO : null).catch(gO.g)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [lY && vY && !ZY && (0, wY.jsx)("div", {
+          children: [kO && zO && !hO && (0, mO.jsx)("div", {
             className: "KeyboardButtonRepresentation MatchReplayCardKey",
             children: "Esc"
-          }), (0, wY.jsx)(VY.e, {
+          }), (0, mO.jsx)(BO.c, {
             name: "play"
-          }), " ", null !== QY.play ? HY("postMatch:watch") : HY("postMatch:watchMatch")]
-        }), void 0 !== bY && (0, wY.jsx)(BY.j, {
+          }), " ", null !== yO.play ? LO("postMatch:watch") : LO("postMatch:watchMatch")]
+        }), void 0 !== EO && (0, mO.jsx)(dO.h, {
           className: "MatchReplayCardClose",
-          onClick: bY,
+          onClick: EO,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  38718: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => oY,
-      g: () => FY,
-      k: () => VY,
-      o: () => pY,
-      r: () => CY
+  38411: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => gO,
+      f: () => wO,
+      j: () => BO,
+      k: () => QO,
+      m: () => tO
     });
-    var lY = bY(64),
-      HY = bY(1628),
-      vY = bY(16);
-    let qY = !1;
-    const BY = new HY.d;
+    var kO = EO(58),
+      LO = EO(1475),
+      zO = EO(21);
+    let nO = !1;
+    const dO = new LO.d;
 
-    function VY() {
-      const [YY, QY] = (0, lY.useState)(qY);
-      return (0, lY.useEffect)((() => (QY(qY), BY.add(QY))), []), YY
+    function BO() {
+      const [OO, yO] = (0, kO.useState)(nO);
+      return (0, kO.useEffect)((() => (yO(nO), dO.add(yO))), []), OO
     }
-    const yY = 800;
+    const HO = 800;
 
-    function pY(YY) {
-      return function(YY) {
-        const [QY, bY] = (0, lY.useState)((() => performance.now() >= YY));
-        return (0, lY.useEffect)((() => {
-          const QY = YY - performance.now();
-          if (QY <= 0) return void bY(!0);
-          const lY = window.setTimeout((() => {
-            bY(!0)
-          }), QY);
+    function QO(OO) {
+      return function(OO) {
+        const [yO, EO] = (0, kO.useState)((() => performance.now() >= OO));
+        return (0, kO.useEffect)((() => {
+          const yO = OO - performance.now();
+          if (yO <= 0) return void EO(!0);
+          const kO = window.setTimeout((() => {
+            EO(!0)
+          }), yO);
           return () => {
-            window.clearTimeout(lY)
+            window.clearTimeout(kO)
           }
-        }), [YY]), QY
-      }(YY + yY)
+        }), [OO]), yO
+      }(OO + HO)
     }
-    let ZY = 0,
-      fY = 0;
+    let hO = 0,
+      VO = 0;
 
-    function CY(YY) {
-      (0, lY.useEffect)((() => {
-        if (YY) return xY(ZY + 1, fY), () => {
-          xY(ZY - 1, fY)
+    function tO(OO) {
+      (0, kO.useEffect)((() => {
+        if (OO) return bO(hO + 1, VO), () => {
+          bO(hO - 1, VO)
         }
-      }), [YY])
+      }), [OO])
     }
 
-    function oY(YY) {
-      (0, lY.useEffect)((() => {
-        if (YY) return vY.d.set({
+    function gO(OO) {
+      (0, kO.useEffect)((() => {
+        if (OO) return zO.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          vY.d.set({
+          zO.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [YY])
+      }), [OO])
     }
 
-    function FY(YY) {
-      (0, lY.useEffect)((() => {
-        if (YY) return xY(ZY, fY + 1), () => {
-          xY(ZY, fY - 1)
+    function wO(OO) {
+      (0, kO.useEffect)((() => {
+        if (OO) return bO(hO, VO + 1), () => {
+          bO(hO, VO - 1)
         }
-      }), [YY])
+      }), [OO])
     }
 
-    function xY(YY, QY) {
-      ZY = YY, fY = QY, vY.d.set({
-        isUiHiddenByPostMatch: YY > 0
+    function bO(OO, yO) {
+      hO = OO, VO = yO, zO.e.set({
+        isUiHiddenByPostMatch: OO > 0
       });
-      const bY = YY + QY > 0;
-      bY !== qY && (qY = bY, BY.forEach((YY => {
-        YY(bY)
+      const EO = OO + yO > 0;
+      EO !== nO && (nO = EO, dO.forEach((OO => {
+        OO(EO)
       })))
     }
   },
-  38690: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => HY
+  38400: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => LO
     });
-    var lY = bY(38699);
+    var kO = EO(38402);
 
-    function HY() {
-      return (0, lY.i)("Leave current game and play recording?")
+    function LO() {
+      return (0, kO.g)("Leave current game and play recording?")
     }
   },
-  38713: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY,
-      d: () => BY,
-      f: () => qY
+  38409: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => zO,
+      g: () => dO,
+      k: () => nO
     });
-    var lY = bY(1776),
-      HY = bY(12191);
-    const vY = "Failed to load recording";
+    var kO = EO(1631),
+      LO = EO(11939);
+    const zO = "Failed to load recording";
 
-    function qY(YY, QY, bY) {
-      var vY;
-      console.error(QY), lY.NotificationProvider.showAlertPopup({
-        title: YY,
-        subtitle: null !== (vY = (0, HY.l)(QY)) && void 0 !== vY ? vY : bY,
+    function nO(OO, yO, EO) {
+      var zO;
+      console.error(yO), kO.NotificationProvider.showAlertPopup({
+        title: OO,
+        subtitle: null !== (zO = (0, LO.k)(yO)) && void 0 !== zO ? zO : EO,
         confirmText: "OK"
       })
     }
 
-    function BY(YY) {
-      qY(vY, YY, HY.e.cantOpen.text)
+    function dO(OO) {
+      nO(zO, OO, LO.c.cantOpen.text)
     }
   },
-  38678: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => fY,
-      e: () => ZY,
-      f: () => CY
+  38392: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => VO,
+      h: () => hO,
+      i: () => tO
     });
-    var lY = bY(64),
-      HY = bY(2547),
-      vY = bY(38686),
-      qY = bY(446);
-    const BY = "Someone";
-    class VY {
-      constructor(YY, QY) {
-        this.found = YY, this.scope = QY, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = YY.me, this.myTeam = null === YY.me ? void 0 : YY.teams.get(YY.me), this.subject = YY.ownRecording || "me" === QY ? YY.me : null
+    var kO = EO(58),
+      LO = EO(2436),
+      zO = EO(38398),
+      nO = EO(404);
+    const dO = "Someone";
+    class BO {
+      constructor(OO, yO) {
+        this.found = OO, this.scope = yO, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = OO.me, this.myTeam = null === OO.me ? void 0 : OO.teams.get(OO.me), this.subject = OO.ownRecording || "me" === yO ? OO.me : null
       }
-      shows(YY) {
+      shows(OO) {
         const {
-          me: QY,
-          myTeam: bY
-        } = this, lY = "me" === this.scope;
-        switch (YY.kind) {
+          me: yO,
+          myTeam: EO
+        } = this, kO = "me" === this.scope;
+        switch (OO.kind) {
           case "kill":
-            return !lY || YY.killer === QY || YY.victim === QY;
+            return !kO || OO.killer === yO || OO.victim === yO;
           case "death":
-            return !lY || YY.victim === QY;
+            return !kO || OO.victim === yO;
           case "bed":
-            return !lY || YY.breaker === QY || YY.team === bY;
+            return !kO || OO.breaker === yO || OO.team === EO;
           case "feed":
-            return !lY || YY.actor === QY || YY.targetId === QY;
+            return !kO || OO.actor === yO || OO.targetId === yO;
           case "armour":
-            return !lY && !this.found.ownRecording || YY.player === QY;
+            return !kO && !this.found.ownRecording || OO.player === yO;
           case "upgrade":
-            return !lY && !this.found.ownRecording || YY.team === bY
+            return !kO && !this.found.ownRecording || OO.team === EO
         }
       }
-      marker(YY) {
+      marker(OO) {
         const {
-          subject: QY
-        } = this, bY = null === QY ? void 0 : this.myTeam;
-        switch (YY.kind) {
+          subject: yO
+        } = this, EO = null === yO ? void 0 : this.myTeam;
+        switch (OO.kind) {
           case "kill": {
-            const bY = YY.streak > 0 ? ` \xb7 ${YY.streak} kill streak` : "",
-              lY = `${YY.finalKill?"Final kill: ":""}${this.name(YY.killer)} eliminated ${this.name(YY.victim,"you")}${bY}`;
-            if (YY.victim === QY) return {
-              AZ: YY.AZ,
+            const EO = OO.streak > 0 ? ` \xb7 ${OO.streak} kill streak` : "",
+              kO = `${OO.finalKill?"Final kill: ":""}${this.name(OO.killer)} eliminated ${this.name(OO.victim,"you")}${EO}`;
+            if (OO.victim === yO) return {
+              xh: OO.xh,
               icon: "skull",
               tone: "bad",
-              label: lY
+              label: kO
             };
-            const HY = YY.finalKill ? "star" : YY.streak > 0 ? "fire" : "swords";
+            const LO = OO.finalKill ? "star" : OO.streak > 0 ? "fire" : "swords";
             return {
-              AZ: YY.AZ,
-              icon: HY,
-              tone: YY.killer === QY ? "good" : "neutral",
-              label: lY
+              xh: OO.xh,
+              icon: LO,
+              tone: OO.killer === yO ? "good" : "neutral",
+              label: kO
             }
           }
           case "death":
             return {
-              AZ: YY.AZ, icon: "skull", tone: YY.victim === QY ? "bad" : "neutral", label: `${this.name(YY.victim)} died`
+              xh: OO.xh, icon: "skull", tone: OO.victim === yO ? "bad" : "neutral", label: `${this.name(OO.victim)} died`
             };
           case "bed": {
-            var lY;
-            const HY = null === YY.breaker ? null !== (lY = YY.breakerName) && void 0 !== lY ? lY : "Something" : this.name(YY.breaker),
-              vY = YY.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,qY.J)(YY.team)} bed`,
-              BY = YY.team === bY ? "bad" : YY.breaker === QY && null !== QY ? "good" : "neutral";
+            var kO;
+            const LO = null === OO.breaker ? null !== (kO = OO.breakerName) && void 0 !== kO ? kO : "Something" : this.name(OO.breaker),
+              zO = OO.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,nO.D)(OO.team)} bed`,
+              dO = OO.team === EO ? "bad" : OO.breaker === yO && null !== yO ? "good" : "neutral";
             return {
-              AZ: YY.AZ,
+              xh: OO.xh,
               icon: "hammer",
-              tone: BY,
-              label: `${HY} broke ${vY}`
+              tone: dO,
+              label: `${LO} broke ${zO}`
             }
           }
           case "feed": {
-            const QY = null === YY.targetId ? YY.targetName : this.name(YY.targetId, "you"),
-              bY = null === QY ? "" : ` \u2192 ${QY}`,
-              lY = "" === YY.withItem ? "" : ` (${YY.withItem})`;
+            const yO = null === OO.targetId ? OO.targetName : this.name(OO.targetId, "you"),
+              EO = null === yO ? "" : ` \u2192 ${yO}`,
+              kO = "" === OO.withItem ? "" : ` (${OO.withItem})`;
             return {
-              AZ: YY.AZ,
+              xh: OO.xh,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(YY.actor)}${bY}${lY}`
+              label: `${this.name(OO.actor)}${EO}${kO}`
             }
           }
           case "armour":
             return {
-              AZ: YY.AZ, icon: "shield", tone: YY.player === QY ? "good" : "neutral", label: `${this.name(YY.player)} got ${YY.material} armour`
+              xh: OO.xh, icon: "shield", tone: OO.player === yO ? "good" : "neutral", label: `${this.name(OO.player)} got ${OO.material} armour`
             };
           case "upgrade": {
-            const QY = YY.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,qY.J)(YY.team)} team`;
+            const yO = OO.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,nO.D)(OO.team)} team`;
             return {
-              AZ: YY.AZ,
+              xh: OO.xh,
               icon: "angles-up",
-              tone: YY.team === bY ? "good" : "neutral",
-              label: `${QY} upgraded armour to ${YY.tier}`
+              tone: OO.team === EO ? "good" : "neutral",
+              label: `${yO} upgraded armour to ${OO.tier}`
             }
           }
         }
       }
-      name(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return YY === this.me && this.found.ownRecording ? QY : this.found.names.get(YY) || BY
+      name(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return OO === this.me && this.found.ownRecording ? yO : this.found.names.get(OO) || dO
       }
     }
-    var yY = bY(1628);
-    const pY = new class {
-      constructor(YY, QY, bY) {
-        this.scan = YY, this.replayId = QY, this.playbackMark = bY, this.listeners = new yY.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var HO = EO(1475);
+    const QO = new class {
+      constructor(OO, yO, EO) {
+        this.scan = OO, this.replayId = yO, this.playbackMark = EO, this.listeners = new HO.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(YY, QY) {
-        var bY, lY;
-        const HY = ++this.opens;
-        this.opening.add(HY), this.crop = null;
-        const vY = this.startScan(YY, HY);
+      async open(OO, yO) {
+        var EO, kO;
+        const LO = ++this.opens;
+        this.opening.add(LO), this.crop = null;
+        const zO = this.startScan(OO, LO);
         try {
-          await QY()
-        } catch (yY) {
-          var qY;
-          throw this.opening.delete(HY), null === (qY = this.scanning.get(HY)) || void 0 === qY || qY.abort(), this.showSettled(), yY
+          await yO()
+        } catch (HO) {
+          var nO;
+          throw this.opening.delete(LO), null === (nO = this.scanning.get(LO)) || void 0 === nO || nO.abort(), this.showSettled(), HO
         }
-        this.opening.delete(HY);
-        const BY = this.replayId(),
-          VY = this.playbackMark();
-        null !== BY && HY > (null !== (bY = null === (lY = this.settled) || void 0 === lY ? void 0 : lY.open) && void 0 !== bY ? bY : this.shownOpen) && (this.settled = {
-          open: HY,
-          replayId: BY,
-          scan: vY,
-          openedMark: VY
+        this.opening.delete(LO);
+        const dO = this.replayId(),
+          BO = this.playbackMark();
+        null !== dO && LO > (null !== (EO = null === (kO = this.settled) || void 0 === kO ? void 0 : kO.open) && void 0 !== EO ? EO : this.shownOpen) && (this.settled = {
+          open: LO,
+          replayId: dO,
+          scan: zO,
+          openedMark: BO
         }), this.showSettled()
       }
-      noteCrop(YY, QY, bY) {
-        var lY;
-        const HY = (null === (lY = this.shown) || void 0 === lY ? void 0 : lY.replayId) === YY ? this.shown : null;
-        this.crop = HY && {
-          fromId: YY,
-          scan: HY.scan,
-          crops: [...HY.crops, {
-            start: QY,
-            end: bY
+      noteCrop(OO, yO, EO) {
+        var kO;
+        const LO = (null === (kO = this.shown) || void 0 === kO ? void 0 : kO.replayId) === OO ? this.shown : null;
+        this.crop = LO && {
+          fromId: OO,
+          scan: LO.scan,
+          crops: [...LO.crops, {
+            start: yO,
+            end: EO
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(YY) {
+      noteReplayId(OO) {
         const {
-          crop: QY
+          crop: yO
         } = this;
-        null !== QY && null !== YY && YY !== QY.fromId && (this.crop = null, this.show(YY, QY.scan, QY.crops, null))
+        null !== yO && null !== OO && OO !== yO.fromId && (this.crop = null, this.show(OO, yO.scan, yO.crops, null))
       }
-      momentsFor(YY) {
-        return null !== this.shown && this.shown.replayId === YY ? this.shown.moments : null
+      momentsFor(OO) {
+        return null !== this.shown && this.shown.replayId === OO ? this.shown.moments : null
       }
-      scopeFor(YY) {
-        return null !== this.shown && this.shown.replayId === YY ? this.shown.scan.scope : null
+      scopeFor(OO) {
+        return null !== this.shown && this.shown.replayId === OO ? this.shown.scan.scope : null
       }
-      openedMarkFor(YY) {
-        return null !== this.shown && this.shown.replayId === YY ? this.shown.openedMark : null
+      openedMarkFor(OO) {
+        return null !== this.shown && this.shown.replayId === OO ? this.shown.openedMark : null
       }
-      chooseScope(YY, QY) {
-        var bY;
-        (null === (bY = this.shown) || void 0 === bY ? void 0 : bY.replayId) === YY && (this.shown.scan.scope = QY, this.changed())
+      chooseScope(OO, yO) {
+        var EO;
+        (null === (EO = this.shown) || void 0 === EO ? void 0 : EO.replayId) === OO && (this.shown.scan.scope = yO, this.changed())
       }
-      subscribe(YY) {
-        return this.listeners.add(YY)
+      subscribe(OO) {
+        return this.listeners.add(OO)
       }
-      startScan(YY, QY) {
-        const bY = {
+      startScan(OO, yO) {
+        const EO = {
             found: null,
             scope: null
           },
-          lY = new AbortController;
-        return this.scanning.set(QY, lY), this.scan(YY, lY.signal).then((YY => {
-          var QY;
-          bY.found = YY, (null === (QY = this.shown) || void 0 === QY ? void 0 : QY.scan) === bY && this.show(this.shown.replayId, bY, this.shown.crops, this.shown.openedMark)
-        }), (YY => {
-          console.error(YY)
+          kO = new AbortController;
+        return this.scanning.set(yO, kO), this.scan(OO, kO.signal).then((OO => {
+          var yO;
+          EO.found = OO, (null === (yO = this.shown) || void 0 === yO ? void 0 : yO.scan) === EO && this.show(this.shown.replayId, EO, this.shown.crops, this.shown.openedMark)
+        }), (OO => {
+          console.error(OO)
         })).finally((() => {
-          this.scanning.delete(QY)
-        })), bY
+          this.scanning.delete(yO)
+        })), EO
       }
       showSettled() {
         const {
-          settled: YY
+          settled: OO
         } = this;
-        if (null !== YY && ![...this.opening].some((QY => QY > YY.open)) && (this.settled = null, this.replayId() === YY.replayId)) {
-          for (const [QY, bY] of this.scanning) QY < YY.open && bY.abort();
-          this.shownOpen = YY.open, this.show(YY.replayId, YY.scan, [], YY.openedMark)
+        if (null !== OO && ![...this.opening].some((yO => yO > OO.open)) && (this.settled = null, this.replayId() === OO.replayId)) {
+          for (const [yO, EO] of this.scanning) yO < OO.open && EO.abort();
+          this.shownOpen = OO.open, this.show(OO.replayId, OO.scan, [], OO.openedMark)
         }
       }
-      show(YY, QY, bY, lY) {
-        const HY = QY.found && bY.reduce(((YY, QY) => function(YY, QY, bY) {
-          const lY = YY.moments.filter((YY => YY.AZ >= QY && YY.AZ <= bY)).map((YY => ({
-            ...YY,
-            AZ: YY.AZ - QY
+      show(OO, yO, EO, kO) {
+        const LO = yO.found && EO.reduce(((OO, yO) => function(OO, yO, EO) {
+          const kO = OO.moments.filter((OO => OO.xh >= yO && OO.xh <= EO)).map((OO => ({
+            ...OO,
+            xh: OO.xh - yO
           })));
           return {
-            ...YY,
-            moments: lY
+            ...OO,
+            moments: kO
           }
-        }(YY, QY.start, QY.end)), QY.found);
+        }(OO, yO.start, yO.end)), yO.found);
         this.shown = {
-          replayId: YY,
-          scan: QY,
-          crops: bY,
-          moments: HY,
-          openedMark: lY
+          replayId: OO,
+          scan: yO,
+          crops: EO,
+          moments: LO,
+          openedMark: kO
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((YY => {
-          YY()
+        this.listeners.forEach((OO => {
+          OO()
         }))
       }
-    }((async function(YY, QY) {
-      var lY;
-      if (YY.byteLength > (null !== (lY = (0, vY.e)().maxBytes) && void 0 !== lY ? lY : 1 / 0)) return null;
-      const HY = YY.slice(),
-        qY = await bY.e(289).then((() => bY(44818)));
-      if (QY.aborted) return null;
-      const BY = new qY.default;
-      return new Promise(((YY, bY) => {
-        QY.addEventListener("abort", (() => {
-          BY.terminate(), YY(null)
-        })), BY.onmessage = QY => {
-          BY.terminate(), YY(QY.data)
-        }, BY.onerror = YY => {
-          BY.terminate(), bY(new Error(`Reading the replay's moments failed: ${YY.message}`))
-        }, BY.postMessage(HY, [HY.buffer])
+    }((async function(OO, yO) {
+      var kO;
+      if (OO.byteLength > (null !== (kO = (0, zO.e)().maxBytes) && void 0 !== kO ? kO : 1 / 0)) return null;
+      const LO = OO.slice(),
+        nO = await EO.e(289).then((() => EO(44477)));
+      if (yO.aborted) return null;
+      const dO = new nO.default;
+      return new Promise(((OO, EO) => {
+        yO.addEventListener("abort", (() => {
+          dO.terminate(), OO(null)
+        })), dO.onmessage = yO => {
+          dO.terminate(), OO(yO.data)
+        }, dO.onerror = OO => {
+          dO.terminate(), EO(new Error(`Reading the replay's moments failed: ${OO.message}`))
+        }, dO.postMessage(LO, [LO.buffer])
       }))
     }), (() => {
-      var YY, QY;
-      return null !== (YY = null === (QY = HY.gameBridge.latest("replay")) || void 0 === QY ? void 0 : QY.id) && void 0 !== YY ? YY : null
+      var OO, yO;
+      return null !== (OO = null === (yO = LO.gameBridge.latest("replay")) || void 0 === yO ? void 0 : yO.id) && void 0 !== OO ? OO : null
     }), (() => {
-      var YY, QY;
-      return null !== (YY = null === (QY = HY.gameBridge.latest("replayEdits")) || void 0 === QY ? void 0 : QY.playbackMark) && void 0 !== YY ? YY : null
+      var OO, yO;
+      return null !== (OO = null === (yO = LO.gameBridge.latest("replayEdits")) || void 0 === yO ? void 0 : yO.playbackMark) && void 0 !== OO ? OO : null
     }));
 
-    function ZY(YY, QY) {
-      return pY.open(YY, (() => (0, vY.e)().open(YY, QY)))
+    function hO(OO, yO) {
+      return QO.open(OO, (() => (0, zO.e)().open(OO, yO)))
     }
 
-    function fY(YY, QY, bY) {
-      pY.noteCrop(YY, QY, bY)
+    function VO(OO, yO, EO) {
+      QO.noteCrop(OO, yO, EO)
     }
 
-    function CY(YY) {
-      const [, QY] = (0, lY.useReducer)((YY => YY + 1), 0);
-      (0, lY.useEffect)((() => (QY(), pY.subscribe(QY))), []), (0, lY.useEffect)((() => {
-        pY.noteReplayId(YY)
-      }), [YY]);
-      const bY = pY.momentsFor(YY),
-        HY = pY.openedMarkFor(YY),
-        vY = pY.scopeFor(YY),
-        qY = null === bY || null === bY.me ? "all" : null !== vY && void 0 !== vY ? vY : bY.ownRecording ? "me" : "all",
-        yY = (0, lY.useMemo)((() => null === bY ? [] : function(YY, QY) {
-          const bY = new VY(YY, null === YY.me ? "all" : QY);
-          return YY.moments.filter((YY => bY.shows(YY))).map((YY => bY.marker(YY)))
-        }(bY, qY)), [bY, qY]),
-        ZY = (0, lY.useCallback)((QY => {
-          null !== YY && pY.chooseScope(YY, QY)
-        }), [YY]);
-      return (0, lY.useMemo)((() => {
-        if (null === bY || 0 === bY.moments.length) return null;
-        const YY = null === bY.me ? null : bY.ownRecording ? "Me" : bY.names.get(bY.me) || BY,
-          QY = bY.ownRecording ? null : HY;
+    function tO(OO) {
+      const [, yO] = (0, kO.useReducer)((OO => OO + 1), 0);
+      (0, kO.useEffect)((() => (yO(), QO.subscribe(yO))), []), (0, kO.useEffect)((() => {
+        QO.noteReplayId(OO)
+      }), [OO]);
+      const EO = QO.momentsFor(OO),
+        LO = QO.openedMarkFor(OO),
+        zO = QO.scopeFor(OO),
+        nO = null === EO || null === EO.me ? "all" : null !== zO && void 0 !== zO ? zO : EO.ownRecording ? "me" : "all",
+        HO = (0, kO.useMemo)((() => null === EO ? [] : function(OO, yO) {
+          const EO = new BO(OO, null === OO.me ? "all" : yO);
+          return OO.moments.filter((OO => EO.shows(OO))).map((OO => EO.marker(OO)))
+        }(EO, nO)), [EO, nO]),
+        hO = (0, kO.useCallback)((yO => {
+          null !== OO && QO.chooseScope(OO, yO)
+        }), [OO]);
+      return (0, kO.useMemo)((() => {
+        if (null === EO || 0 === EO.moments.length) return null;
+        const OO = null === EO.me ? null : EO.ownRecording ? "Me" : EO.names.get(EO.me) || dO,
+          yO = EO.ownRecording ? null : LO;
         return {
-          markers: yY,
-          followed: YY,
-          scope: qY,
-          onScopeChange: ZY,
-          gameMark: QY
+          markers: HO,
+          followed: OO,
+          scope: nO,
+          onScopeChange: hO,
+          gameMark: yO
         }
-      }), [bY, yY, ZY, HY, qY])
+      }), [EO, HO, hO, LO, nO])
     }
   },
-  38667: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => vY
+  38378: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => zO
     });
-    var lY = bY(2596),
-      HY = bY(6310);
+    var kO = EO(2498),
+      LO = EO(6153);
 
-    function vY() {
-      const YY = (0, HY.j)(),
-        QY = (0, lY.h)("replay", (YY => null !== YY));
-      return YY || QY
+    function zO() {
+      const OO = (0, LO.l)(),
+        yO = (0, kO.h)("replay", (OO => null !== OO));
+      return OO || yO
     }
   },
-  38673: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => oY,
-      h: () => FY,
-      j: () => xY
+  38386: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => gO,
+      e: () => wO,
+      h: () => bO
     });
-    var lY = bY(2547),
-      HY = bY(2569),
-      vY = bY(12185),
-      qY = bY(12191),
-      BY = bY(6310),
-      VY = bY(38678),
-      yY = bY(38690),
-      pY = bY(38704),
-      ZY = bY(2092);
-    let fY = !1;
-    const CY = new Set;
+    var kO = EO(2436),
+      LO = EO(2463),
+      zO = EO(11930),
+      nO = EO(11939),
+      dO = EO(6153),
+      BO = EO(38392),
+      HO = EO(38400),
+      QO = EO(38404),
+      hO = EO(1962);
+    let VO = !1;
+    const tO = new Set;
 
-    function oY(YY) {
-      return CY.has(YY)
+    function gO(OO) {
+      return tO.has(OO)
     }
-    async function FY(YY) {
-      await DY(await (0, vY.b)(YY))
+    async function wO(OO) {
+      await RO(await (0, zO.d)(OO))
     }
-    async function xY(YY, QY) {
-      if (!fY && KY(YY)) {
-        fY = !0;
+    async function bO(OO, yO) {
+      if (!VO && DO(OO)) {
+        VO = !0;
         try {
-          if (!await (0, yY.b)() || !KY(YY)) return;
-          const lY = await (0, vY.b)(YY).catch((QY => {
-            var bY;
-            QY instanceof Error && QY.message === qY.e.matchNotKept.text && (CY.add(YY), (null === (bY = HY.c.values.matchReplay) || void 0 === bY ? void 0 : bY.key) === YY && HY.c.apply({
+          if (!await (0, HO.c)() || !DO(OO)) return;
+          const kO = await (0, zO.d)(OO).catch((yO => {
+            var EO;
+            yO instanceof Error && yO.message === nO.c.matchNotKept.text && (tO.add(OO), (null === (EO = LO.e.values.matchReplay) || void 0 === EO ? void 0 : EO.key) === OO && LO.e.apply({
               matchReplay: null
             }));
-            throw QY
+            throw yO
           }));
-          if (!KY(YY)) return;
-          (0, ZY.l)();
+          if (!DO(OO)) return;
+          (0, hO.i)();
           const {
-            pathname: BY,
-            search: VY
+            pathname: dO,
+            search: BO
           } = window.location;
-          BY.startsWith("/play/") && (0, pY.h)(BY + VY);
+          dO.startsWith("/play/") && (0, QO.h)(dO + BO);
           try {
-            await DY({
-              bytes: lY.bytes,
+            await RO({
+              bytes: kO.bytes,
               source: {
-                ...lY.source,
-                followEntityId: QY
+                ...kO.source,
+                followEntityId: yO
               }
             })
-          } catch (bY) {
-            throw eY() && (0, pY.h)("/"), bY
+          } catch (EO) {
+            throw UO() && (0, QO.h)("/"), EO
           }
         } finally {
-          fY = !1
+          VO = !1
         }
       }
     }
 
-    function KY(YY) {
-      var QY;
-      return (null === (QY = HY.c.values.matchReplay) || void 0 === QY ? void 0 : QY.key) === YY && eY() && !(0, BY.e)()
+    function DO(OO) {
+      var yO;
+      return (null === (yO = LO.e.values.matchReplay) || void 0 === yO ? void 0 : yO.key) === OO && UO() && !(0, dO.g)()
     }
 
-    function eY() {
+    function UO() {
       const {
-        websocketUrl: YY,
-        replay: QY
-      } = lY.gameBridge.latest("connectedGame");
-      return null !== YY && !QY
+        websocketUrl: OO,
+        replay: yO
+      } = kO.gameBridge.latest("connectedGame");
+      return null !== OO && !yO
     }
-    async function DY(YY) {
-      (0, BY.h)(!0), await (0, VY.e)(YY.bytes, YY.source), lY.gameBridge.send("setReplayPlaying", !0)
+    async function RO(OO) {
+      (0, dO.k)(!0), await (0, BO.h)(OO.bytes, OO.source), kO.gameBridge.send("setReplayPlaying", !0)
     }
   },
-  7568: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => fY
+  7374: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => VO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1813),
-      qY = bY(1914),
-      BY = bY(4969),
-      VY = bY(802),
-      yY = bY(4918),
-      pY = bY(6216),
-      ZY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1674),
+      nO = EO(1772),
+      dO = EO(4856),
+      BO = EO(741),
+      HO = EO(4804),
+      QO = EO(6079),
+      hO = EO(1265);
 
-    function fY(YY) {
+    function VO(OO) {
       let {
-        game: QY
-      } = YY;
-      const bY = (0, VY.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        lY = (0, yY.f)(QY, bY),
-        fY = (0, BY.e)(lY),
-        CY = void 0 !== fY.blurhash;
-      return (0, ZY.jsxs)("div", {
+        game: yO
+      } = OO;
+      const EO = (0, BO.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kO = (0, HO.g)(yO, EO),
+        VO = (0, dO.f)(kO),
+        tO = void 0 !== VO.blurhash;
+      return (0, hO.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [fY.isLoading && !CY && (0, ZY.jsx)(qY.d, {
+        children: [VO.isLoading && !tO && (0, hO.jsx)(nO.d, {
           loaderType: "Secondary"
-        }), !fY.failed && (null !== fY.src || CY) && (0, ZY.jsx)("div", {
-          className: HY()("SchematicImage", pY.j, {
-            SchematicImageFadeIn: fY.fadeIn && !CY
+        }), !VO.failed && (null !== VO.src || tO) && (0, hO.jsx)("div", {
+          className: LO()("SchematicImage", QO.h, {
+            SchematicImageFadeIn: VO.fadeIn && !tO
           }),
-          style: (0, pY.h)(fY),
-          children: (0, ZY.jsx)(pY.d, {
-            image: fY
+          style: (0, QO.e)(VO),
+          children: (0, hO.jsx)(QO.b, {
+            image: VO
           })
-        }), fY.failed && (0, ZY.jsx)("div", {
+        }), VO.failed && (0, hO.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ZY.jsx)(vY.e, {
+          children: (0, hO.jsx)(zO.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  38365: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38069: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(6691),
-      HY = bY(6673);
+    var kO = EO(6510),
+      LO = EO(6496);
 
-    function vY(YY) {
+    function zO(OO) {
       let {
-        children: QY,
-        showing: bY,
-        globallyUniqueKey: vY,
-        alwaysMountChildren: qY = !1,
-        doGameplayStartStopOnShow: BY = !0,
-        keepsMovement: VY = !1
-      } = YY;
-      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
+        children: yO,
+        showing: EO,
+        globallyUniqueKey: zO,
+        alwaysMountChildren: nO = !1,
+        doGameplayStartStopOnShow: dO = !0,
+        keepsMovement: BO = !1
+      } = OO;
+      return (0, LO.b)(!0, EO, zO, BO), (0, kO.c)(dO, EO), EO || nO ? yO : null
     }
   },
-  38720: (YY, QY, bY) => {
-    bY.d(QY, {
-      B: () => DY,
-      D: () => GY,
-      H: () => AY,
-      J: () => fY,
-      N: () => rY,
-      d: () => eY,
-      e: () => KY,
-      h: () => FY,
-      l: () => xY,
-      p: () => VY,
-      t: () => yY,
-      x: () => pY,
-      y: () => ZY
+  38415: (OO, yO, EO) => {
+    EO.d(yO, {
+      A: () => cO,
+      B: () => VO,
+      F: () => ZO,
+      d: () => UO,
+      e: () => DO,
+      h: () => wO,
+      k: () => bO,
+      n: () => BO,
+      r: () => HO,
+      s: () => QO,
+      t: () => hO,
+      w: () => RO,
+      z: () => KO
     });
-    var lY = bY(64),
-      HY = bY(4809),
-      vY = bY(4293),
-      qY = bY(18),
-      BY = bY(6335);
-    const VY = 8,
-      yY = "InGameHeaderContainer",
-      pY = "TopRightElements",
-      ZY = "TopRightAlerts";
+    var kO = EO(58),
+      LO = EO(4692),
+      zO = EO(4185),
+      nO = EO(24),
+      dO = EO(6173);
+    const BO = 8,
+      HO = "InGameHeaderContainer",
+      QO = "TopRightElements",
+      hO = "TopRightAlerts";
 
-    function fY(YY) {
-      const [QY] = (0, HY.c)(), [bY, vY] = (0, lY.useState)(!1);
-      return (0, lY.useLayoutEffect)((() => {
-        if (!YY) return;
-        const QY = document.querySelector(`.${yY}`),
-          bY = document.querySelector(`.${pY}`),
-          lY = () => {
-            const lY = YY.getBoundingClientRect(),
-              HY = QY ? QY.getBoundingClientRect().right : 0,
-              qY = bY ? bY.getBoundingClientRect().left : window.innerWidth,
-              BY = lY.left < HY + VY,
-              yY = lY.right > qY - VY;
-            vY(BY || yY)
+    function VO(OO) {
+      const [yO] = (0, LO.c)(), [EO, zO] = (0, kO.useState)(!1);
+      return (0, kO.useLayoutEffect)((() => {
+        if (!OO) return;
+        const yO = document.querySelector(`.${HO}`),
+          EO = document.querySelector(`.${QO}`),
+          kO = () => {
+            const kO = OO.getBoundingClientRect(),
+              LO = yO ? yO.getBoundingClientRect().right : 0,
+              nO = EO ? EO.getBoundingClientRect().left : window.innerWidth,
+              dO = kO.left < LO + BO,
+              HO = kO.right > nO - BO;
+            zO(dO || HO)
           };
-        lY();
-        const HY = new ResizeObserver(lY);
-        return HY.observe(YY), QY && HY.observe(QY), bY && HY.observe(bY), () => {
-          HY.disconnect()
+        kO();
+        const LO = new ResizeObserver(kO);
+        return LO.observe(OO), yO && LO.observe(yO), EO && LO.observe(EO), () => {
+          LO.disconnect()
         }
-      }), [YY, QY]), bY
+      }), [OO, yO]), EO
     }
-    const CY = `.InGameUi .${yY}`,
-      oY = [CY, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      FY = `.InGameUi .${pY}`,
-      xY = `${FY} .${BY.b}`,
-      KY = "cornerPushed",
-      eY = 1e3;
+    const tO = `.InGameUi .${HO}`,
+      gO = [tO, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      wO = `.InGameUi .${QO}`,
+      bO = `${wO} .${dO.b}`,
+      DO = "cornerPushed",
+      UO = 1e3;
 
-    function DY(YY, QY, bY) {
-      for (const lY of bY) QY.includes(lY) || YY.observe(lY);
-      for (const lY of QY) bY.includes(lY) || YY.unobserve(lY);
-      return bY
-    }
-
-    function GY(YY, QY) {
-      return LY(YY).some((YY => mY(YY, QY)))
+    function RO(OO, yO, EO) {
+      for (const kO of EO) yO.includes(kO) || OO.observe(kO);
+      for (const kO of yO) EO.includes(kO) || OO.unobserve(kO);
+      return EO
     }
 
-    function AY(YY, QY) {
-      return LY(YY).some((YY => {
-        var bY;
-        return YY.getBoundingClientRect().bottom > QY.top && 0 !== (null === (bY = YY.closest(`.${BY.f}-exit`)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().height) && mY(YY, QY)
+    function KO(OO, yO) {
+      return FO(OO).some((OO => fO(OO, yO)))
+    }
+
+    function cO(OO, yO) {
+      return FO(OO).some((OO => {
+        var EO;
+        return OO.getBoundingClientRect().bottom > yO.top && 0 !== (null === (EO = OO.closest(`.${dO.e}-exit`)) || void 0 === EO ? void 0 : EO.getBoundingClientRect().height) && fO(OO, yO)
       }))
     }
 
-    function LY(YY) {
-      return Array.from(YY.querySelectorAll(`:scope > .${BY.f} .NotificationToast`))
+    function FO(OO) {
+      return Array.from(OO.querySelectorAll(`:scope > .${dO.e} .NotificationToast`))
     }
 
-    function mY(YY, QY) {
-      const bY = YY.getBoundingClientRect(),
-        lY = new DOMMatrixReadOnly(getComputedStyle(YY).transform).m41;
-      return bY.width > 0 && QY.left < bY.right - lY + VY && QY.right > bY.left - lY - VY
+    function fO(OO, yO) {
+      const EO = OO.getBoundingClientRect(),
+        kO = new DOMMatrixReadOnly(getComputedStyle(OO).transform).m41;
+      return EO.width > 0 && yO.left < EO.right - kO + BO && yO.right > EO.left - kO - BO
     }
-    const PY = {
+    const GO = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function rY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY,
-        bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        HY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [BY, yY] = (0, lY.useState)(PY), pY = (0, lY.useRef)(null);
-      return (0, lY.useLayoutEffect)((() => {
-        if (!YY) return;
-        const lY = new ResizeObserver((() => {
-          LY()
+    function ZO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO,
+        EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        LO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dO, HO] = (0, kO.useState)(GO), QO = (0, kO.useRef)(null);
+      return (0, kO.useLayoutEffect)((() => {
+        if (!OO) return;
+        const kO = new ResizeObserver((() => {
+          FO()
         }));
-        lY.observe(YY), QY && QY !== YY && lY.observe(QY);
-        let BY = [],
-          fY = null;
+        kO.observe(OO), yO && yO !== OO && kO.observe(yO);
+        let dO = [],
+          VO = null;
 
-        function KY(YY, QY, bY) {
-          yY((lY => lY.top === YY && lY.bottom === QY && lY.belowToasts === bY ? lY : {
-            top: YY,
-            bottom: QY,
-            belowToasts: bY
+        function DO(OO, yO, EO) {
+          HO((kO => kO.top === OO && kO.bottom === yO && kO.belowToasts === EO ? kO : {
+            top: OO,
+            bottom: yO,
+            belowToasts: EO
           }))
         }
 
-        function AY(YY) {
-          var bY, lY;
-          const HY = null !== (bY = null === QY || void 0 === QY || null === (lY = QY.offsetParent) || void 0 === lY ? void 0 : lY.getBoundingClientRect().top) && void 0 !== bY ? bY : 0;
-          return Math.ceil(YY + VY / 2) - Math.round(HY)
+        function cO(OO) {
+          var EO, kO;
+          const LO = null !== (EO = null === yO || void 0 === yO || null === (kO = yO.offsetParent) || void 0 === kO ? void 0 : kO.getBoundingClientRect().top) && void 0 !== EO ? EO : 0;
+          return Math.ceil(OO + BO / 2) - Math.round(LO)
         }
 
-        function LY() {
-          var QY;
-          const vY = YY.getBoundingClientRect(),
-            qY = Math.ceil(vY.bottom),
-            yY = function() {
-              var YY, QY;
-              const bY = oY.map((YY => document.querySelector(YY))).filter((YY => null !== YY));
-              fY = HY ? document.querySelector(xY) : null;
-              const vY = null === (YY = fY) || void 0 === YY ? void 0 : YY.closest(FY),
-                qY = null === (QY = fY) || void 0 === QY ? void 0 : QY.closest(`.${ZY}`);
-              return BY = DY(lY, BY, fY && vY && qY ? [...bY, fY, vY, qY] : bY), bY
+        function FO() {
+          var yO;
+          const zO = OO.getBoundingClientRect(),
+            nO = Math.ceil(zO.bottom),
+            HO = function() {
+              var OO, yO;
+              const EO = gO.map((OO => document.querySelector(OO))).filter((OO => null !== OO));
+              VO = LO ? document.querySelector(bO) : null;
+              const zO = null === (OO = VO) || void 0 === OO ? void 0 : OO.closest(wO),
+                nO = null === (yO = VO) || void 0 === yO ? void 0 : yO.closest(`.${hO}`);
+              return dO = RO(kO, dO, VO && zO && nO ? [...EO, VO, zO, nO] : EO), EO
             }(),
-            pY = function(YY) {
-              if (!fY) return null;
-              const QY = fY.getBoundingClientRect();
-              return QY.height <= 0 ? null : GY(fY, YY) ? AY(QY.bottom) : null
-            }(vY),
-            eY = yY.filter((YY => {
-              const QY = YY.getBoundingClientRect();
-              return QY.width > 0 && QY.height > 0 && vY.left < QY.right + VY && vY.right > QY.left - VY
+            QO = function(OO) {
+              if (!VO) return null;
+              const yO = VO.getBoundingClientRect();
+              return yO.height <= 0 ? null : KO(VO, OO) ? cO(yO.bottom) : null
+            }(zO),
+            UO = HO.filter((OO => {
+              const yO = OO.getBoundingClientRect();
+              return yO.width > 0 && yO.height > 0 && zO.left < yO.right + BO && zO.right > yO.left - BO
             }));
-          if (0 === eY.length && !bY) return void KY(null, qY, pY);
-          const LY = yY.find((YY => YY.matches(CY)));
-          KY(AY(Math.max(null !== (QY = null === LY || void 0 === LY ? void 0 : LY.getBoundingClientRect().bottom) && void 0 !== QY ? QY : 0, ...eY.map((YY => YY.getBoundingClientRect().bottom)))), qY, pY)
+          if (0 === UO.length && !EO) return void DO(null, nO, QO);
+          const FO = HO.find((OO => OO.matches(tO)));
+          DO(cO(Math.max(null !== (yO = null === FO || void 0 === FO ? void 0 : FO.getBoundingClientRect().bottom) && void 0 !== yO ? yO : 0, ...UO.map((OO => OO.getBoundingClientRect().bottom)))), nO, QO)
         }
-        pY.current = LY;
-        const mY = setInterval(LY, eY);
-        LY(), window.addEventListener("resize", LY);
-        const PY = (0, qY.p)(vY.f, LY);
+        QO.current = FO;
+        const fO = setInterval(FO, UO);
+        FO(), window.addEventListener("resize", FO);
+        const GO = (0, nO.n)(zO.c, FO);
         return () => {
-          pY.current = null, lY.disconnect(), clearInterval(mY), window.removeEventListener("resize", LY), PY()
+          QO.current = null, kO.disconnect(), clearInterval(fO), window.removeEventListener("resize", FO), GO()
         }
-      }), [YY, QY, bY, HY]), (0, lY.useLayoutEffect)((() => {
-        var YY;
-        null === (YY = pY.current) || void 0 === YY || YY.call(pY)
-      }), [BY.top, BY.belowToasts]), BY
+      }), [OO, yO, EO, LO]), (0, kO.useLayoutEffect)((() => {
+        var OO;
+        null === (OO = QO.current) || void 0 === OO || OO.call(QO)
+      }), [dO.top, dO.belowToasts]), dO
     }
   },
-  12185: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => FY,
-      e: () => oY,
-      h: () => CY,
-      j: () => fY
+  11930: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => wO,
+      f: () => gO,
+      i: () => tO,
+      j: () => VO
     });
-    const lY = {
+    const kO = {
       reason: "matchNotKept"
     };
-    const HY = "replays/m/",
-      vY = "A-Za-z0-9_",
-      qY = new RegExp(`^${HY.replace(/\//g,"\\/")}\\d{8}\\/[${vY}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var BY = bY(720),
-      VY = bY(1956),
-      yY = bY(118),
-      pY = bY(1447),
-      ZY = bY(12191);
+    const LO = "replays/m/",
+      zO = "A-Za-z0-9_",
+      nO = new RegExp(`^${LO.replace(/\//g,"\\/")}\\d{8}\\/[${zO}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var dO = EO(685),
+      BO = EO(1812),
+      HO = EO(104),
+      QO = EO(1286),
+      hO = EO(11939);
 
-    function fY() {
-      const YY = yY.currentUrl.getSearchParam(yY.MATCH_REPLAY_PARAM);
-      return null === YY ? null : (yY.currentUrl.removeSearchParam(yY.MATCH_REPLAY_PARAM), function(YY) {
-        return "string" === typeof YY && qY.test(YY)
-      }(YY) ? YY : null)
+    function VO() {
+      const OO = HO.currentUrl.getSearchParam(HO.MATCH_REPLAY_PARAM);
+      return null === OO ? null : (HO.currentUrl.removeSearchParam(HO.MATCH_REPLAY_PARAM), function(OO) {
+        return "string" === typeof OO && nO.test(OO)
+      }(OO) ? OO : null)
     }
 
-    function CY() {
-      return yY.currentUrl.getSearchParam(yY.MATCH_REPLAY_PARAM)
+    function tO() {
+      return HO.currentUrl.getSearchParam(HO.MATCH_REPLAY_PARAM)
     }
 
-    function oY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CY();
-      if (null === QY) return YY;
-      const bY = new URL(YY, window.location.origin);
-      return bY.searchParams.set(yY.MATCH_REPLAY_PARAM, QY), bY.pathname + bY.search + bY.hash
+    function gO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tO();
+      if (null === yO) return OO;
+      const EO = new URL(OO, window.location.origin);
+      return EO.searchParams.set(HO.MATCH_REPLAY_PARAM, yO), EO.pathname + EO.search + EO.hash
     }
-    async function FY(YY) {
-      (0, ZY.k)(ZY.e.matchDownloading);
+    async function wO(OO) {
+      (0, hO.i)(hO.c.matchDownloading);
       try {
         return {
-          bytes: await VY.c.getMatchReplay(await pY.userContextManager.getCurrentUserContext(), YY),
+          bytes: await BO.d.getMatchReplay(await QO.userContextManager.getCurrentUserContext(), OO),
           source: {
-            fileName: YY.slice(YY.lastIndexOf("/") + 1)
+            fileName: OO.slice(OO.lastIndexOf("/") + 1)
           }
         }
-      } catch (bY) {
-        const YY = bY instanceof BY.d && 435 === bY.httpCode && ("object" === typeof(QY = bY.responseBody) && null !== QY && QY.reason === lY.reason) ? ZY.e.matchNotKept : ZY.e.matchDownloadFailed;
-        throw new Error(YY.text, {
-          cause: bY
+      } catch (EO) {
+        const OO = EO instanceof dO.b && 435 === EO.httpCode && ("object" === typeof(yO = EO.responseBody) && null !== yO && yO.reason === kO.reason) ? hO.c.matchNotKept : hO.c.matchDownloadFailed;
+        throw new Error(OO.text, {
+          cause: EO
         })
       } finally {
-        (0, ZY.i)(ZY.e.matchDownloading)
+        (0, hO.f)(hO.c.matchDownloading)
       }
-      var QY
+      var yO
     }
   },
-  38704: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY,
-      g: () => vY,
-      h: () => HY
+  38404: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => dO,
+      f: () => zO,
+      h: () => LO
     });
-    let lY = "/";
+    let kO = "/";
 
-    function HY(YY) {
-      lY = YY
+    function LO(OO) {
+      kO = OO
     }
 
-    function vY() {
-      return lY
+    function zO() {
+      return kO
     }
-    let qY = !1;
-    async function BY(YY, QY) {
-      if (!qY) {
-        qY = !0;
+    let nO = !1;
+    async function dO(OO, yO) {
+      if (!nO) {
+        nO = !0;
         try {
           const [{
-            reloadBloxd: lY
+            reloadBloxd: kO
           }, {
-            NotificationProvider: HY
-          }] = await Promise.all([Promise.resolve().then((() => bY(2297))), Promise.resolve().then((() => bY(1776)))]);
-          if (!YY || !0 === await HY.showPromptPopup({
+            NotificationProvider: LO
+          }] = await Promise.all([Promise.resolve().then((() => EO(2158))), Promise.resolve().then((() => EO(1631)))]);
+          if (!OO || !0 === await LO.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void lY(QY)
-        } catch (lY) {
-          console.error("Leaving the replay failed", lY)
+            }).getResult()) return void kO(yO)
+        } catch (kO) {
+          console.error("Leaving the replay failed", kO)
         }
-        qY = !1
+        nO = !1
       }
     }
   },
-  38699: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => vY,
-      i: () => qY
+  38402: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO,
+      g: () => nO
     });
-    var lY = bY(2547),
-      HY = bY(1776);
-    async function vY(YY) {
-      return !0 === await HY.NotificationProvider.showPromptPopup({
-        title: YY,
+    var kO = EO(2436),
+      LO = EO(1631);
+    async function zO(OO) {
+      return !0 === await LO.NotificationProvider.showPromptPopup({
+        title: OO,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function qY(YY) {
-      return null === lY.gameBridge.latest("connectedGame").websocketUrl || vY(YY)
+    async function nO(OO) {
+      return null === kO.gameBridge.latest("connectedGame").websocketUrl || zO(OO)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var YY = __webpack_require__.u,
-        QY = __webpack_require__.e,
-        bY = {},
-        lY = {};
-      __webpack_require__.u = function(QY) {
-        return YY(QY) + (bY.hasOwnProperty(QY) ? "?" + bY[QY] : "")
-      }, __webpack_require__.e = function(HY) {
-        return QY(HY).catch((function(QY) {
-          var vY = lY.hasOwnProperty(HY) ? lY[HY] : 4;
-          if (vY < 1) {
-            var qY = YY(HY);
-            if (QY.message = "Loading chunk " + HY + " failed after 4 retries.\n(" + qY + ")", QY.request = qY, bY[HY] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete lY[HY]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === QY.code) {
-              var BY = __webpack_require__.miniCssF(HY);
-              QY.message = QY.message.replace("Loading chunk", "Loading CSS chunk").replace(qY, BY), QY.request = BY, "function" === typeof reportError ? reportError(QY) : console.error(QY);
-              var VY = [];
-              return __webpack_require__.f.j(HY, VY), Promise.all(VY)
+      var OO = __webpack_require__.u,
+        yO = __webpack_require__.e,
+        EO = {},
+        kO = {};
+      __webpack_require__.u = function(yO) {
+        return OO(yO) + (EO.hasOwnProperty(yO) ? "?" + EO[yO] : "")
+      }, __webpack_require__.e = function(LO) {
+        return yO(LO).catch((function(yO) {
+          var zO = kO.hasOwnProperty(LO) ? kO[LO] : 4;
+          if (zO < 1) {
+            var nO = OO(LO);
+            if (yO.message = "Loading chunk " + LO + " failed after 4 retries.\n(" + nO + ")", yO.request = nO, EO[LO] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete kO[LO]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === yO.code) {
+              var dO = __webpack_require__.miniCssF(LO);
+              yO.message = yO.message.replace("Loading chunk", "Loading CSS chunk").replace(nO, dO), yO.request = dO, "function" === typeof reportError ? reportError(yO) : console.error(yO);
+              var BO = [];
+              return __webpack_require__.f.j(LO, BO), Promise.all(BO)
             }
-            throw QY
+            throw yO
           }
-          return new Promise((function(YY) {
-            var QY = 4 - vY + 1;
+          return new Promise((function(OO) {
+            var yO = 4 - zO + 1;
             setTimeout((function() {
-              var QY = "cache-bust=" + Date.now();
-              bY[HY] = QY, lY[HY] = vY - 1, YY(__webpack_require__.e(HY))
-            }), function(YY) {
-              return 500 * Math.pow(2, YY)
-            }(QY))
+              var yO = "cache-bust=" + Date.now();
+              EO[LO] = yO, kO[LO] = zO - 1, OO(__webpack_require__.e(LO))
+            }), function(OO) {
+              return 500 * Math.pow(2, OO)
+            }(yO))
           }))
         }))
       }
     }
   })();
-  const YY = Math.SQRT1_2,
-    QY = Math.SQRT1_2 / 2,
-    bY = Math.sqrt(3) / 2,
-    lY = 2 * YY,
-    HY = 2 * QY + bY;
+  const OO = Math.SQRT1_2,
+    yO = Math.SQRT1_2 / 2,
+    EO = Math.sqrt(3) / 2,
+    kO = 2 * OO,
+    LO = 2 * yO + EO;
 
-  function vY(QY, bY) {
-    const lY = bY > 0 ? bY + 1 : 0,
-      vY = .6 * QY - bY / YY;
-    return Math.max(0, Math.min(vY, (QY - 2 * lY) / HY))
+  function zO(yO, EO) {
+    const kO = EO > 0 ? EO + 1 : 0,
+      zO = .6 * yO - EO / OO;
+    return Math.max(0, Math.min(zO, (yO - 2 * kO) / LO))
   }
-  const qY = [15, 15, 15],
-    BY = {
+  const nO = [15, 15, 15],
+    dO = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function VY(YY, QY, bY, qY) {
+  function BO(OO, yO, EO, nO) {
     const {
-      vertices: BY,
-      uvs: VY,
-      indices: yY,
-      shades: pY
-    } = YY, fY = function(YY, QY) {
-      const bY = vY(YY, QY),
-        qY = lY * bY,
-        BY = HY * bY;
+      vertices: dO,
+      uvs: BO,
+      indices: HO,
+      shades: QO
+    } = OO, VO = function(OO, yO) {
+      const EO = zO(OO, yO),
+        nO = kO * EO,
+        dO = LO * EO;
       return {
-        left: (YY - qY) / 2,
-        top: (YY - BY) / 2,
-        width: qY,
-        height: BY
+        left: (OO - nO) / 2,
+        top: (OO - dO) / 2,
+        width: nO,
+        height: dO
       }
-    }(bY, qY), CY = new Float32Array(BY.length);
-    for (let lY = 0; lY < BY.length; lY += 3) CY[lY] = fY.left + BY[lY] * fY.width, CY[lY + 1] = fY.top + BY[lY + 1] * fY.height, CY[lY + 2] = BY[lY + 2];
-    const oY = new Float32Array(bY * bY).fill(-1 / 0),
-      FY = new Uint8ClampedArray(bY * bY * 4),
-      xY = 255 * YY.alphaCutoff;
-    for (let lY = 0; lY < yY.length; lY += 3) {
-      const [YY, HY, vY] = [yY[lY], yY[lY + 1], yY[lY + 2]], [qY, BY, ZY] = [3 * YY, 3 * HY, 3 * vY], [fY, KY, eY, DY, GY, AY] = [CY[qY], CY[qY + 1], CY[BY], CY[BY + 1], CY[ZY], CY[ZY + 1]], LY = (eY - fY) * (AY - KY) - (GY - fY) * (DY - KY);
-      if (Math.abs(LY) < 1e-9) continue;
-      const mY = pY[lY / 3],
-        [PY, rY, jY, cY, hY, wY] = [VY[2 * YY], VY[2 * YY + 1], VY[2 * HY], VY[2 * HY + 1], VY[2 * vY], VY[2 * vY + 1]],
-        dY = Math.max(0, Math.floor(Math.min(fY, eY, GY))),
-        gY = Math.min(bY - 1, Math.ceil(Math.max(fY, eY, GY))),
-        zY = Math.max(0, Math.floor(Math.min(KY, DY, AY))),
-        iY = Math.min(bY - 1, Math.ceil(Math.max(KY, DY, AY)));
-      for (let lY = zY; lY <= iY; lY++)
-        for (let YY = dY; YY <= gY; YY++) {
-          const [HY, vY] = [YY + .5, lY + .5], VY = ((HY - fY) * (AY - KY) - (GY - fY) * (vY - KY)) / LY, yY = ((eY - fY) * (vY - KY) - (HY - fY) * (DY - KY)) / LY, pY = 1 - VY - yY;
-          if (pY < 0 || VY < 0 || yY < 0) continue;
-          const dY = pY * CY[qY + 2] + VY * CY[BY + 2] + yY * CY[ZY + 2],
-            gY = lY * bY + YY;
-          if (dY <= oY[gY]) continue;
-          const zY = Math.max(0, Math.min(QY.width - 1, Math.floor((pY * PY + VY * jY + yY * hY) * QY.width))),
-            iY = 4 * (Math.max(0, Math.min(QY.height - 1, Math.floor((pY * rY + VY * cY + yY * wY) * QY.height))) * QY.width + zY);
-          QY.pixels[iY + 3] < xY || (oY[gY] = dY, FY[4 * gY] = QY.pixels[iY] * mY, FY[4 * gY + 1] = QY.pixels[iY + 1] * mY, FY[4 * gY + 2] = QY.pixels[iY + 2] * mY, FY[4 * gY + 3] = 255)
+    }(EO, nO), tO = new Float32Array(dO.length);
+    for (let kO = 0; kO < dO.length; kO += 3) tO[kO] = VO.left + dO[kO] * VO.width, tO[kO + 1] = VO.top + dO[kO + 1] * VO.height, tO[kO + 2] = dO[kO + 2];
+    const gO = new Float32Array(EO * EO).fill(-1 / 0),
+      wO = new Uint8ClampedArray(EO * EO * 4),
+      bO = 255 * OO.alphaCutoff;
+    for (let kO = 0; kO < HO.length; kO += 3) {
+      const [OO, LO, zO] = [HO[kO], HO[kO + 1], HO[kO + 2]], [nO, dO, hO] = [3 * OO, 3 * LO, 3 * zO], [VO, DO, UO, RO, KO, cO] = [tO[nO], tO[nO + 1], tO[dO], tO[dO + 1], tO[hO], tO[hO + 1]], FO = (UO - VO) * (cO - DO) - (KO - VO) * (RO - DO);
+      if (Math.abs(FO) < 1e-9) continue;
+      const fO = QO[kO / 3],
+        [GO, ZO, vO, JO, pO, mO] = [BO[2 * OO], BO[2 * OO + 1], BO[2 * LO], BO[2 * LO + 1], BO[2 * zO], BO[2 * zO + 1]],
+        jO = Math.max(0, Math.floor(Math.min(VO, UO, KO))),
+        sO = Math.min(EO - 1, Math.ceil(Math.max(VO, UO, KO))),
+        oO = Math.max(0, Math.floor(Math.min(DO, RO, cO))),
+        iO = Math.min(EO - 1, Math.ceil(Math.max(DO, RO, cO)));
+      for (let kO = oO; kO <= iO; kO++)
+        for (let OO = jO; OO <= sO; OO++) {
+          const [LO, zO] = [OO + .5, kO + .5], BO = ((LO - VO) * (cO - DO) - (KO - VO) * (zO - DO)) / FO, HO = ((UO - VO) * (zO - DO) - (LO - VO) * (RO - DO)) / FO, QO = 1 - BO - HO;
+          if (QO < 0 || BO < 0 || HO < 0) continue;
+          const jO = QO * tO[nO + 2] + BO * tO[dO + 2] + HO * tO[hO + 2],
+            sO = kO * EO + OO;
+          if (jO <= gO[sO]) continue;
+          const oO = Math.max(0, Math.min(yO.width - 1, Math.floor((QO * GO + BO * vO + HO * pO) * yO.width))),
+            iO = 4 * (Math.max(0, Math.min(yO.height - 1, Math.floor((QO * ZO + BO * JO + HO * mO) * yO.height))) * yO.width + oO);
+          yO.pixels[iO + 3] < bO || (gO[sO] = jO, wO[4 * sO] = yO.pixels[iO] * fO, wO[4 * sO + 1] = yO.pixels[iO + 1] * fO, wO[4 * sO + 2] = yO.pixels[iO + 2] * fO, wO[4 * sO + 3] = 255)
         }
     }
-    return ZY(FY, bY, qY), FY
+    return hO(wO, EO, nO), wO
   }
-  let yY = NaN,
-    pY = new Int32Array(0);
+  let HO = NaN,
+    QO = new Int32Array(0);
 
-  function ZY(YY, QY, bY) {
-    let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : QY => 0 !== YY[4 * QY + 3];
-    const HY = new Uint8Array(QY * QY);
-    for (let qY = 0; qY < QY * QY; qY++) HY[qY] = lY(qY) ? 1 : 0;
-    const vY = (YY, bY) => YY >= 0 && bY >= 0 && YY < QY && bY < QY && 0 === HY[bY * QY + YY],
-      BY = new Float32Array(QY * QY).fill(1 / 0),
-      VY = function(YY) {
-        if (YY !== yY) {
-          const QY = Math.ceil(YY + 1),
-            bY = [];
-          for (let lY = -QY; lY <= QY; lY++)
-            for (let HY = -QY; HY <= QY; HY++) {
-              const QY = HY * HY + lY * lY;
-              QY > 0 && QY < (YY + 1) ** 2 && bY.push(HY, lY, QY)
+  function hO(OO, yO, EO) {
+    let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : yO => 0 !== OO[4 * yO + 3];
+    const LO = new Uint8Array(yO * yO);
+    for (let nO = 0; nO < yO * yO; nO++) LO[nO] = kO(nO) ? 1 : 0;
+    const zO = (OO, EO) => OO >= 0 && EO >= 0 && OO < yO && EO < yO && 0 === LO[EO * yO + OO],
+      dO = new Float32Array(yO * yO).fill(1 / 0),
+      BO = function(OO) {
+        if (OO !== HO) {
+          const yO = Math.ceil(OO + 1),
+            EO = [];
+          for (let kO = -yO; kO <= yO; kO++)
+            for (let LO = -yO; LO <= yO; LO++) {
+              const yO = LO * LO + kO * kO;
+              yO > 0 && yO < (OO + 1) ** 2 && EO.push(LO, kO, yO)
             }
-          yY = YY, pY = Int32Array.from(bY)
+          HO = OO, QO = Int32Array.from(EO)
         }
-        return pY
-      }(bY);
-    for (let qY = 0; qY < QY; qY++)
-      for (let YY = 0; YY < QY; YY++) {
-        if (1 === HY[qY * QY + YY] && (vY(YY - 1, qY) || vY(YY + 1, qY) || vY(YY, qY - 1) || vY(YY, qY + 1)))
-          for (let bY = 0; bY < VY.length; bY += 3) {
-            const lY = YY + VY[bY],
-              HY = qY + VY[bY + 1];
-            if (lY >= 0 && HY >= 0 && lY < QY && HY < QY) {
-              const YY = HY * QY + lY;
-              BY[YY] = Math.min(BY[YY], VY[bY + 2])
+        return QO
+      }(EO);
+    for (let nO = 0; nO < yO; nO++)
+      for (let OO = 0; OO < yO; OO++) {
+        if (1 === LO[nO * yO + OO] && (zO(OO - 1, nO) || zO(OO + 1, nO) || zO(OO, nO - 1) || zO(OO, nO + 1)))
+          for (let EO = 0; EO < BO.length; EO += 3) {
+            const kO = OO + BO[EO],
+              LO = nO + BO[EO + 1];
+            if (kO >= 0 && LO >= 0 && kO < yO && LO < yO) {
+              const OO = LO * yO + kO;
+              dO[OO] = Math.min(dO[OO], BO[EO + 2])
             }
           }
       }
-    for (let yY = 0; yY < QY * QY; yY++) 1 !== HY[yY] && BY[yY] !== 1 / 0 && (YY.set(qY, 4 * yY), YY[4 * yY + 3] = Math.round(255 * Math.min(1, bY + 1 - Math.sqrt(BY[yY]))))
+    for (let HO = 0; HO < yO * yO; HO++) 1 !== LO[HO] && dO[HO] !== 1 / 0 && (OO.set(nO, 4 * HO), OO[4 * HO + 3] = Math.round(255 * Math.min(1, EO + 1 - Math.sqrt(dO[HO]))))
   }
-  const fY = {
+  const VO = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    CY = {
+    tO = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    oY = {
+    gO = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const FY = 1e-6;
+  const wO = 1e-6;
 
-  function xY(YY, QY, bY, lY) {
+  function bO(OO, yO, EO, kO) {
     let {
-      origin: HY,
-      across: vY,
-      down: qY,
-      texture: BY,
-      rect: [VY, yY, pY, ZY],
-      shade: fY
-    } = lY;
-    const CY = vY.x * qY.y - vY.y * qY.x;
-    if (Math.abs(CY) < 1e-9) return;
-    const oY = [HY.x, HY.x + vY.x, HY.x + qY.x, HY.x + vY.x + qY.x],
-      xY = [HY.y, HY.y + vY.y, HY.y + qY.y, HY.y + vY.y + qY.y],
-      KY = Math.max(0, Math.floor(Math.min(...oY))),
-      eY = Math.min(bY - 1, Math.ceil(Math.max(...oY))),
-      DY = Math.max(0, Math.floor(Math.min(...xY))),
-      GY = Math.min(bY - 1, Math.ceil(Math.max(...xY)));
-    for (let AY = DY; AY <= GY; AY++)
-      for (let lY = KY; lY <= eY; lY++) {
-        const oY = lY + .5 - HY.x,
-          xY = AY + .5 - HY.y,
-          KY = (oY * qY.y - xY * qY.x) / CY,
-          eY = (vY.x * xY - vY.y * oY) / CY;
-        if (KY < -FY || KY > 1 + FY || eY < -FY || eY > 1 + FY) continue;
-        const DY = AY * bY + lY;
-        QY[DY] = 1;
-        const GY = VY + Math.min(Math.max(KY, 0), 1) * (pY - VY),
-          LY = yY + Math.min(Math.max(eY, 0), 1) * (ZY - yY),
-          mY = Math.min(BY.width - 1, Math.floor(GY * BY.width)),
-          PY = 4 * (Math.min(BY.height - 1, Math.floor(LY * BY.height)) * BY.width + mY),
-          rY = BY.pixels[PY + 3] / 255;
-        if (0 === rY) continue;
-        const jY = 4 * DY,
-          cY = YY[jY + 3] / 255 * (1 - rY),
-          hY = rY + cY;
-        for (let QY = 0; QY < 3; QY++) YY[jY + QY] = (BY.pixels[PY + QY] * fY * rY + YY[jY + QY] * cY) / hY;
-        YY[jY + 3] = 255 * hY
+      origin: LO,
+      across: zO,
+      down: nO,
+      texture: dO,
+      rect: [BO, HO, QO, hO],
+      shade: VO
+    } = kO;
+    const tO = zO.x * nO.y - zO.y * nO.x;
+    if (Math.abs(tO) < 1e-9) return;
+    const gO = [LO.x, LO.x + zO.x, LO.x + nO.x, LO.x + zO.x + nO.x],
+      bO = [LO.y, LO.y + zO.y, LO.y + nO.y, LO.y + zO.y + nO.y],
+      DO = Math.max(0, Math.floor(Math.min(...gO))),
+      UO = Math.min(EO - 1, Math.ceil(Math.max(...gO))),
+      RO = Math.max(0, Math.floor(Math.min(...bO))),
+      KO = Math.min(EO - 1, Math.ceil(Math.max(...bO)));
+    for (let cO = RO; cO <= KO; cO++)
+      for (let kO = DO; kO <= UO; kO++) {
+        const gO = kO + .5 - LO.x,
+          bO = cO + .5 - LO.y,
+          DO = (gO * nO.y - bO * nO.x) / tO,
+          UO = (zO.x * bO - zO.y * gO) / tO;
+        if (DO < -wO || DO > 1 + wO || UO < -wO || UO > 1 + wO) continue;
+        const RO = cO * EO + kO;
+        yO[RO] = 1;
+        const KO = BO + Math.min(Math.max(DO, 0), 1) * (QO - BO),
+          FO = HO + Math.min(Math.max(UO, 0), 1) * (hO - HO),
+          fO = Math.min(dO.width - 1, Math.floor(KO * dO.width)),
+          GO = 4 * (Math.min(dO.height - 1, Math.floor(FO * dO.height)) * dO.width + fO),
+          ZO = dO.pixels[GO + 3] / 255;
+        if (0 === ZO) continue;
+        const vO = 4 * RO,
+          JO = OO[vO + 3] / 255 * (1 - ZO),
+          pO = ZO + JO;
+        for (let yO = 0; yO < 3; yO++) OO[vO + yO] = (dO.pixels[GO + yO] * VO * ZO + OO[vO + yO] * JO) / pO;
+        OO[vO + 3] = 255 * pO
       }
   }
 
-  function KY(YY, QY, bY) {
-    const lY = YY.get(QY);
-    if (void 0 === lY) throw new Error(`no ${bY} was sent for ${QY.slice(0,100)}`);
-    return lY
+  function DO(OO, yO, EO) {
+    const kO = OO.get(yO);
+    if (void 0 === kO) throw new Error(`no ${EO} was sent for ${yO.slice(0,100)}`);
+    return kO
   }
-  const eY = {
-      pixelsOf(YY) {
-        const QY = new OffscreenCanvas(YY.width, YY.height),
-          bY = QY.getContext("2d");
-        if (!bY) throw new Error("no 2D context");
-        return bY.drawImage(YY, 0, 0), YY.close(), {
-          width: QY.width,
-          height: QY.height,
-          pixels: bY.getImageData(0, 0, QY.width, QY.height).data
+  const UO = {
+      pixelsOf(OO) {
+        const yO = new OffscreenCanvas(OO.width, OO.height),
+          EO = yO.getContext("2d");
+        if (!EO) throw new Error("no 2D context");
+        return EO.drawImage(OO, 0, 0), OO.close(), {
+          width: yO.width,
+          height: yO.height,
+          pixels: EO.getImageData(0, 0, yO.width, yO.height).data
         }
       },
-      async encode(YY, QY) {
-        const bY = new OffscreenCanvas(QY, QY),
-          lY = bY.getContext("2d");
-        if (!lY) throw new Error("no 2D context");
-        lY.putImageData(new ImageData(YY, QY, QY), 0, 0);
-        const HY = await bY.convertToBlob();
-        return new Promise(((YY, QY) => {
-          const bY = new FileReader;
-          bY.onload = () => {
-            YY(bY.result)
-          }, bY.onerror = () => {
-            var YY;
-            QY(null !== (YY = bY.error) && void 0 !== YY ? YY : new Error("the icon did not encode"))
-          }, bY.readAsDataURL(HY)
+      async encode(OO, yO) {
+        const EO = new OffscreenCanvas(yO, yO),
+          kO = EO.getContext("2d");
+        if (!kO) throw new Error("no 2D context");
+        kO.putImageData(new ImageData(OO, yO, yO), 0, 0);
+        const LO = await EO.convertToBlob();
+        return new Promise(((OO, yO) => {
+          const EO = new FileReader;
+          EO.onload = () => {
+            OO(EO.result)
+          }, EO.onerror = () => {
+            var OO;
+            yO(null !== (OO = EO.error) && void 0 !== OO ? OO : new Error("the icon did not encode"))
+          }, EO.readAsDataURL(LO)
         }))
       }
     },
-    DY = globalThis.WorkerGlobalScope;
-  void 0 !== DY && globalThis instanceof DY && function(lY, HY) {
-    const qY = new Map,
-      yY = new Map,
-      pY = (YY, QY, bY) => {
+    RO = globalThis.WorkerGlobalScope;
+  void 0 !== RO && globalThis instanceof RO && function(kO, LO) {
+    const nO = new Map,
+      HO = new Map,
+      QO = (OO, yO, EO) => {
         (async () => {
           try {
-            lY.postMessage({
+            kO.postMessage({
               type: "drawn",
-              id: YY,
-              url: await HY.encode(bY(), QY)
+              id: OO,
+              url: await LO.encode(EO(), yO)
             })
-          } catch (vY) {
-            lY.postMessage({
+          } catch (zO) {
+            kO.postMessage({
               type: "failed",
-              message: String(vY)
+              message: String(zO)
             })
           }
         })()
       };
-    lY.onmessage = lY => {
+    kO.onmessage = kO => {
       let {
-        data: FY
-      } = lY;
-      if ("texture" === FY.type) qY.set(FY.url, HY.pixelsOf(FY.bitmap));
-      else if ("model" === FY.type) yY.set(FY.name, {
-        geometry: FY.geometry,
-        texture: HY.pixelsOf(FY.bitmap)
+        data: wO
+      } = kO;
+      if ("texture" === wO.type) nO.set(wO.url, LO.pixelsOf(wO.bitmap));
+      else if ("model" === wO.type) HO.set(wO.name, {
+        geometry: wO.geometry,
+        texture: LO.pixelsOf(wO.bitmap)
       });
-      else if ("draw" === FY.type) {
+      else if ("draw" === wO.type) {
         const {
-          id: lY,
-          top: HY,
-          left: VY,
-          right: yY,
-          itemType: eY,
-          size: DY,
-          outlineWidth: GY
-        } = FY;
-        pY(lY, DY, (() => function(lY, HY, qY, VY) {
-          const yY = vY(qY, VY),
-            pY = yY * YY,
-            fY = yY * QY,
-            CY = yY * bY,
-            oY = Math.max(...HY.boxes.map((YY => YY[4]))),
-            FY = qY / 2,
-            KY = fY + (qY - fY - fY - oY * CY) / 2,
-            eY = (YY, QY, bY) => ({
-              x: FY + (YY - bY) * pY,
-              y: KY - fY + (YY + bY) * fY + (oY - QY) * CY
+          id: kO,
+          top: LO,
+          left: BO,
+          right: HO,
+          itemType: UO,
+          size: RO,
+          outlineWidth: KO
+        } = wO;
+        QO(kO, RO, (() => function(kO, LO, nO, BO) {
+          const HO = zO(nO, BO),
+            QO = HO * OO,
+            VO = HO * yO,
+            tO = HO * EO,
+            gO = Math.max(...LO.boxes.map((OO => OO[4]))),
+            wO = nO / 2,
+            DO = VO + (nO - VO - VO - gO * tO) / 2,
+            UO = (OO, yO, EO) => ({
+              x: wO + (OO - EO) * QO,
+              y: DO - VO + (OO + EO) * VO + (gO - yO) * tO
             }),
-            DY = (YY, QY, bY, lY, vY, qY) => ({
-              origin: YY,
+            RO = (OO, yO, EO, kO, zO, nO) => ({
+              origin: OO,
               across: {
-                x: QY.x - YY.x,
-                y: QY.y - YY.y
+                x: yO.x - OO.x,
+                y: yO.y - OO.y
               },
               down: {
-                x: bY.x - YY.x,
-                y: bY.y - YY.y
+                x: EO.x - OO.x,
+                y: EO.y - OO.y
               },
-              texture: lY,
-              rect: HY.cropFaces ? vY : [0, 0, 1, 1],
-              shade: qY
+              texture: kO,
+              rect: LO.cropFaces ? zO : [0, 0, 1, 1],
+              shade: nO
             }),
-            GY = new Uint8ClampedArray(qY * qY * 4),
-            AY = new Uint8Array(qY * qY),
-            LY = BY;
-          for (const [YY, QY, bY, vY, BY, ZY] of HY.boxes) {
-            const HY = DY(eY(vY, BY, ZY), eY(vY, BY, bY), eY(vY, QY, ZY), lY.right, [1 - ZY, 1 - BY, 1 - bY, 1 - QY], LY.right),
-              VY = DY(eY(YY, BY, ZY), eY(vY, BY, ZY), eY(YY, QY, ZY), lY.left, [YY, 1 - BY, vY, 1 - QY], LY.left),
-              yY = DY(eY(YY, BY, bY), eY(vY, BY, bY), eY(YY, BY, ZY), lY.top, [YY, bY, vY, ZY], LY.top);
-            for (const YY of [HY, VY, yY]) xY(GY, AY, qY, YY)
+            KO = new Uint8ClampedArray(nO * nO * 4),
+            cO = new Uint8Array(nO * nO),
+            FO = dO;
+          for (const [OO, yO, EO, zO, dO, hO] of LO.boxes) {
+            const LO = RO(UO(zO, dO, hO), UO(zO, dO, EO), UO(zO, yO, hO), kO.right, [1 - hO, 1 - dO, 1 - EO, 1 - yO], FO.right),
+              BO = RO(UO(OO, dO, hO), UO(zO, dO, hO), UO(OO, yO, hO), kO.left, [OO, 1 - dO, zO, 1 - yO], FO.left),
+              HO = RO(UO(OO, dO, EO), UO(zO, dO, EO), UO(OO, dO, hO), kO.top, [OO, EO, zO, hO], FO.top);
+            for (const OO of [LO, BO, HO]) bO(KO, cO, nO, OO)
           }
-          return ZY(GY, qY, VY, (YY => 1 === AY[YY])), GY
+          return hO(KO, nO, BO, (OO => 1 === cO[OO])), KO
         }({
-          top: KY(qY, HY, "texture"),
-          left: KY(qY, VY, "texture"),
-          right: KY(qY, yY, "texture")
-        }, function(YY) {
-          return "SlabBlock" === YY ? CY : "StairsBlock" === YY ? oY : fY
-        }(eY), DY, GY)))
+          top: DO(nO, LO, "texture"),
+          left: DO(nO, BO, "texture"),
+          right: DO(nO, HO, "texture")
+        }, function(OO) {
+          return "SlabBlock" === OO ? tO : "StairsBlock" === OO ? gO : VO
+        }(UO), RO, KO)))
       } else {
         const {
-          id: YY,
-          name: QY,
-          size: bY,
-          outlineWidth: lY
-        } = FY;
-        pY(YY, bY, (() => {
+          id: OO,
+          name: yO,
+          size: EO,
+          outlineWidth: kO
+        } = wO;
+        QO(OO, EO, (() => {
           const {
-            geometry: YY,
-            texture: HY
-          } = KY(yY, QY, "model");
-          return VY(YY, HY, bY, lY)
+            geometry: OO,
+            texture: LO
+          } = DO(HO, yO, "model");
+          return BO(OO, LO, EO, kO)
         }))
       }
-    }, lY.postMessage({
+    }, kO.postMessage({
       type: "started"
     })
-  }(globalThis, eY)
+  }(globalThis, UO)
 })();

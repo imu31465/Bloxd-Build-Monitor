@@ -1,248 +1,248 @@
 export const id = 256;
 export const ids = [255, 256];
 export const modules = {
-  41346: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      GiftOpening: () => qQ
+  41024: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      GiftOpening: () => ny
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1517),
-      BY = bY(16),
-      VY = bY(1932),
-      yY = bY(38525),
-      pY = bY(6682),
-      ZY = bY(1900),
-      fY = bY(1813),
-      CY = bY(4120),
-      oY = bY(4710),
-      FY = bY(4110),
-      xY = bY(1440),
-      KY = bY(5769),
-      eY = bY(1418);
-    const DY = {
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1358),
+      dO = EO(21),
+      BO = EO(1787),
+      HO = EO(38235),
+      QO = EO(6501),
+      hO = EO(1768),
+      VO = EO(1674),
+      tO = EO(4038),
+      gO = EO(4606),
+      wO = EO(4028),
+      bO = EO(1284),
+      DO = EO(5658),
+      UO = EO(1265);
+    const RO = {
       festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
       sweater: "\u2744"
     };
 
-    function GY(YY) {
+    function KO(OO) {
       let {
-        wrap: QY,
-        className: bY,
-        rootRef: lY,
-        bodyRef: HY,
-        lidRef: qY,
-        seamRef: BY
-      } = YY;
-      const VY = DY[QY];
-      return (0, eY.jsxs)("div", {
-        className: vY()("GiftBox", `GiftBoxWrap_${QY}`, bY),
-        ref: lY,
-        children: [(0, eY.jsx)("div", {
+        wrap: yO,
+        className: EO,
+        rootRef: kO,
+        bodyRef: LO,
+        lidRef: nO,
+        seamRef: dO
+      } = OO;
+      const BO = RO[yO];
+      return (0, UO.jsxs)("div", {
+        className: zO()("GiftBox", `GiftBoxWrap_${yO}`, EO),
+        ref: kO,
+        children: [(0, UO.jsx)("div", {
           className: "GiftBoxPlinth"
-        }), (0, eY.jsxs)("div", {
+        }), (0, UO.jsxs)("div", {
           className: "GiftBoxBody",
-          ref: HY,
-          children: [(0, eY.jsxs)("div", {
+          ref: LO,
+          children: [(0, UO.jsxs)("div", {
             className: "GiftBoxCube",
-            children: [(0, eY.jsxs)("div", {
+            children: [(0, UO.jsxs)("div", {
               className: "GiftBoxFace GiftBoxFront",
-              children: [VY && (0, eY.jsx)("span", {
+              children: [BO && (0, UO.jsx)("span", {
                 className: "GiftBoxPrint",
-                children: VY
-              }), "blocks" === QY && (0, eY.jsxs)("svg", {
+                children: BO
+              }), "blocks" === yO && (0, UO.jsxs)("svg", {
                 className: "GiftBoxCracks",
                 viewBox: "0 0 100 80",
                 "aria-hidden": !0,
-                children: [(0, eY.jsx)("polyline", {
+                children: [(0, UO.jsx)("polyline", {
                   points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, eY.jsx)("polyline", {
+                }), (0, UO.jsx)("polyline", {
                   points: "44,18 24,26 14,44"
-                }), (0, eY.jsx)("polyline", {
+                }), (0, UO.jsx)("polyline", {
                   points: "56,30 78,36 90,58"
                 })]
               })]
-            }), (0, eY.jsx)("div", {
+            }), (0, UO.jsx)("div", {
               className: "GiftBoxFace GiftBoxSide"
-            }), (0, eY.jsxs)("div", {
+            }), (0, UO.jsxs)("div", {
               className: "GiftBoxLid",
-              ref: qY,
-              children: [(0, eY.jsx)("div", {
+              ref: nO,
+              children: [(0, UO.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, eY.jsx)("div", {
+              }), (0, UO.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, eY.jsx)("div", {
+              }), (0, UO.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, eY.jsxs)("div", {
+              }), (0, UO.jsxs)("div", {
                 className: "GiftBoxBow",
-                children: [(0, eY.jsx)("div", {
+                children: [(0, UO.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, eY.jsx)("div", {
+                }), (0, UO.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, eY.jsx)("div", {
+                }), (0, UO.jsx)("div", {
                   className: "GiftBoxBowKnot"
                 })]
               })]
             })]
-          }), (0, eY.jsx)("div", {
+          }), (0, UO.jsx)("div", {
             className: "GiftBoxSeam",
-            ref: BY
+            ref: dO
           })]
         })]
       })
     }
-    var AY = bY(6457),
-      LY = bY(4869),
-      mY = bY(3928);
+    var cO = EO(6271),
+      FO = EO(4756),
+      fO = EO(3871);
 
-    function PY(YY, QY) {
-      const [bY] = QY.cosmeticPacks;
-      return void 0 !== bY ? (0, mY.h)(bY) : QY.superDays > 0 ? YY("paymentHistory:superRankDays", {
-        count: QY.superDays
-      }) : QY.hyperDays > 0 ? YY("paymentHistory:hyperRankDays", {
-        count: QY.hyperDays
-      }) : void 0 !== QY.seasonPassLevel ? YY("paymentHistory:seasonPassLevel", {
-        level: QY.seasonPassLevel
-      }) : YY("paymentHistory:premiumCurrency", {
-        count: QY.premiumCurrency
+    function GO(OO, yO) {
+      const [EO] = yO.cosmeticPacks;
+      return void 0 !== EO ? (0, fO.f)(EO) : yO.superDays > 0 ? OO("paymentHistory:superRankDays", {
+        count: yO.superDays
+      }) : yO.hyperDays > 0 ? OO("paymentHistory:hyperRankDays", {
+        count: yO.hyperDays
+      }) : void 0 !== yO.seasonPassLevel ? OO("paymentHistory:seasonPassLevel", {
+        level: yO.seasonPassLevel
+      }) : OO("paymentHistory:premiumCurrency", {
+        count: yO.premiumCurrency
       })
     }
 
-    function rY(YY) {
-      var QY, bY;
+    function ZO(OO) {
+      var yO, EO;
       const {
-        t: lY
-      } = (0, qY.B)(), HY = (0, LY.e)(null !== (QY = YY.message) && void 0 !== QY ? QY : "");
-      return null === HY ? null : lY(HY.key, {
-        name: YY.recipientName,
-        tier: null !== (bY = YY.tierLabel) && void 0 !== bY ? bY : ""
+        t: kO
+      } = (0, nO.B)(), LO = (0, FO.i)(null !== (yO = OO.message) && void 0 !== yO ? yO : "");
+      return null === LO ? null : kO(LO.key, {
+        name: OO.recipientName,
+        tier: null !== (EO = OO.tierLabel) && void 0 !== EO ? EO : ""
       })
     }
 
-    function jY(YY) {
+    function vO(OO) {
       let {
-        gift: QY,
-        shown: bY
-      } = YY;
+        gift: yO,
+        shown: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, qY.B)(), HY = rY(QY);
-      return (0, eY.jsxs)("div", {
-        className: vY()("GiftOpeningCard", {
-          GiftOpeningCardShown: bY
+        t: kO
+      } = (0, nO.B)(), LO = ZO(yO);
+      return (0, UO.jsxs)("div", {
+        className: zO()("GiftOpeningCard", {
+          GiftOpeningCardShown: EO
         }),
-        children: [(0, eY.jsx)("div", {
+        children: [(0, UO.jsx)("div", {
           className: "GiftOpeningItem SmallTextBold",
-          children: PY(lY, QY.items)
-        }), null !== HY && (0, eY.jsx)("div", {
+          children: GO(kO, yO.items)
+        }), null !== LO && (0, UO.jsx)("div", {
           className: "GiftOpeningCardMessage SmallTextLight",
-          children: HY
-        }), (0, eY.jsx)("div", {
+          children: LO
+        }), (0, UO.jsx)("div", {
           className: "GiftOpeningFrom SmallTextLight",
-          children: QY.senderName
+          children: yO.senderName
         })]
       })
     }
 
-    function cY(YY) {
+    function JO(OO) {
       let {
-        gift: QY
-      } = YY;
-      const bY = rY(QY);
-      return null === bY ? null : (0, eY.jsx)("div", {
+        gift: yO
+      } = OO;
+      const EO = ZO(yO);
+      return null === EO ? null : (0, UO.jsx)("div", {
         className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${bY}"`
+        children: `"${EO}"`
       })
     }
 
-    function hY(YY) {
+    function pO(OO) {
       let {
-        gift: QY,
-        preview: bY,
-        analyticsValue: lY,
-        onReplay: HY,
-        onClose: vY
-      } = YY;
+        gift: yO,
+        preview: EO,
+        analyticsValue: kO,
+        onReplay: LO,
+        onClose: zO
+      } = OO;
       const {
-        t: yY
-      } = (0, qY.B)(), {
-        gameState: pY
-      } = (0, BY.o)(["gameState"]), CY = !bY && QY.items.cosmeticPacks.length > 0 && !(0, BY.f)(pY);
-      return (0, eY.jsxs)("div", {
+        t: HO
+      } = (0, nO.B)(), {
+        gameState: QO
+      } = (0, dO.r)(["gameState"]), tO = !EO && yO.items.cosmeticPacks.length > 0 && !(0, dO.h)(QO);
+      return (0, UO.jsxs)("div", {
         className: "GiftOpeningButtons",
-        children: [bY && (0, eY.jsxs)(ZY.e, {
+        children: [EO && (0, UO.jsxs)(hO.d, {
           className: "GiftOpeningButton",
           touchPressOn: "pointerup",
-          onClick: HY,
-          children: [(0, eY.jsx)(fY.e, {
+          onClick: LO,
+          children: [(0, UO.jsx)(VO.c, {
             name: "rotate-right"
-          }), " ", yY("giftOpening:replay")]
-        }), CY && (0, eY.jsx)(ZY.e, {
+          }), " ", HO("giftOpening:replay")]
+        }), tO && (0, UO.jsx)(hO.d, {
           className: "GiftOpeningButton",
           padDefaultFocus: !0,
           touchPressOn: "pointerup",
           onClick: () => {
-            (0, VY.reportAnalyticsClick)({
+            (0, BO.reportAnalyticsClick)({
               id: "gift.open_customise",
-              value: lY
-            }), (0, mY.o)(), vY()
+              value: kO
+            }), (0, fO.l)(), zO()
           },
-          children: yY("general:customize")
-        }), (0, eY.jsx)(ZY.e, {
+          children: HO("general:customize")
+        }), (0, UO.jsx)(hO.d, {
           className: "GiftOpeningButton",
-          padDefaultFocus: !CY,
+          padDefaultFocus: !tO,
           touchPressOn: "pointerup",
-          onClick: vY,
-          children: yY(bY ? "giftOpening:back" : "giftOpening:done")
+          onClick: zO,
+          children: HO(EO ? "giftOpening:back" : "giftOpening:done")
         })]
       })
     }
-    var wY = bY(37820);
-    const dY = {
+    var mO = EO(37505);
+    const jO = {
         1: "harp_pling",
         2: "exp_levelup",
         3: "trumpetFlare"
       },
-      gY = {
+      sO = {
         wobble: "chestClose",
         pop: "chestOpen",
         sparkle: "exp_collect"
       },
-      zY = {
+      oO = {
         wobble: .55,
         pop: .8,
         sparkle: .4,
         sting: .7
       };
 
-    function iY(YY, QY) {
-      return "sting" === YY ? dY[QY] : gY[YY]
+    function iO(OO, yO) {
+      return "sting" === OO ? jO[yO] : sO[OO]
     }
 
-    function uY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+    function lO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
       try {
-        wY.soundManager.play(iY(YY, QY), zY[YY]).rate(Math.pow(2, 2 * bY / 12))
-      } catch (lY) {
-        console.warn("[gift-opening] a sound failed to play", lY)
+        mO.soundManager.play(iO(OO, yO), oO[OO]).rate(Math.pow(2, 2 * EO / 12))
+      } catch (kO) {
+        console.warn("[gift-opening] a sound failed to play", kO)
       }
     }
-    const OY = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class WY {
-      constructor(YY, QY) {
-        this.parts = YY, this.options = QY, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+    const TO = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class uO {
+      constructor(OO, yO) {
+        this.parts = OO, this.options = yO, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
       }
-      setPhase(YY) {
-        this.phase = YY, this.options.onPhase(YY)
+      setPhase(OO) {
+        this.phase = OO, this.options.onPhase(OO)
       }
-      at(YY, QY) {
-        this.timers.push(setTimeout(QY, YY))
+      at(OO, yO) {
+        this.timers.push(setTimeout(yO, OO))
       }
-      animate(YY, QY, bY) {
-        this.animations.push(YY.animate(QY, {
+      animate(OO, yO, EO) {
+        this.animations.push(OO.animate(yO, {
           fill: "forwards",
-          ...bY
+          ...EO
         }))
       }
       markOpened() {
@@ -250,9 +250,9 @@ export const modules = {
       }
       arrive() {
         const {
-          timeline: YY,
-          reducedMotion: QY
-        } = this.options, bY = QY ? [{
+          timeline: OO,
+          reducedMotion: yO
+        } = this.options, EO = yO ? [{
           opacity: 0
         }, {
           opacity: 1
@@ -270,10 +270,10 @@ export const modules = {
         }, {
           transform: "none"
         }];
-        this.animate(this.parts.body, bY, {
-          duration: QY ? 200 : YY.arriveMs,
+        this.animate(this.parts.body, EO, {
+          duration: yO ? 200 : OO.arriveMs,
           fill: "none"
-        }), this.at(QY ? 200 : YY.arriveMs, (() => {
+        }), this.at(yO ? 200 : OO.arriveMs, (() => {
           this.setPhase("wait")
         }))
       }
@@ -303,105 +303,105 @@ export const modules = {
           transform: "none"
         }], {
           duration: 300
-        }), uY("sting", this.options.tier), this.at(300, (() => {
+        }), lO("sting", this.options.tier), this.at(300, (() => {
           this.setPhase("done")
         }))
       }
       charge() {
         const {
-          timeline: YY,
-          tier: QY,
-          fx: bY
+          timeline: OO,
+          tier: yO,
+          fx: EO
         } = this.options;
         this.setPhase("charge");
-        const lY = YY.wobbles,
-          HY = YY.burstAt,
-          vY = (YY.chargeMs - 80) / lY.length,
-          qY = [{
+        const kO = OO.wobbles,
+          LO = OO.burstAt,
+          zO = (OO.chargeMs - 80) / kO.length,
+          nO = [{
             transform: "none",
             offset: 0
           }, {
             transform: "scale(1.06, 0.92)",
-            offset: 80 / HY
+            offset: 80 / LO
           }];
-        lY.forEach(((YY, bY) => {
-          const lY = 80 + bY * vY;
-          qY.push({
-            transform: `rotate(${YY}deg) translateX(${.3*YY}px)`,
-            offset: (lY + .3 * vY) / HY
-          }), qY.push({
-            transform: `rotate(${-YY}deg) translateX(${.3*-YY}px)`,
-            offset: (lY + .75 * vY) / HY
-          }), this.at(lY, (() => {
-            uY("wobble", QY, bY)
+        kO.forEach(((OO, EO) => {
+          const kO = 80 + EO * zO;
+          nO.push({
+            transform: `rotate(${OO}deg) translateX(${.3*OO}px)`,
+            offset: (kO + .3 * zO) / LO
+          }), nO.push({
+            transform: `rotate(${-OO}deg) translateX(${.3*-OO}px)`,
+            offset: (kO + .75 * zO) / LO
+          }), this.at(kO, (() => {
+            lO("wobble", yO, EO)
           }))
-        })), qY.push({
+        })), nO.push({
           transform: "rotate(0deg)",
-          offset: YY.chargeMs / HY
-        }), qY.push({
+          offset: OO.chargeMs / LO
+        }), nO.push({
           transform: "scale(1.12, 0.84)",
-          offset: (YY.chargeMs + 40) / HY
-        }), qY.push({
+          offset: (OO.chargeMs + 40) / LO
+        }), nO.push({
           transform: "scale(1.12, 0.84)",
           offset: 1
-        }), this.animate(this.parts.body, qY, {
-          duration: HY
+        }), this.animate(this.parts.body, nO, {
+          duration: LO
         });
-        const BY = [{
+        const dO = [{
           opacity: 0,
           transform: "translate(-50%, -50%) scale(0.6)"
         }];
-        lY.forEach(((YY, QY) => {
-          const bY = (QY + 1) / (lY.length + .5);
-          BY.push({
-            opacity: bY,
-            transform: `translate(-50%, -50%) scale(${.7+.5*bY})`,
-            offset: (80 + (QY + 1) * vY) / HY
+        kO.forEach(((OO, yO) => {
+          const EO = (yO + 1) / (kO.length + .5);
+          dO.push({
+            opacity: EO,
+            transform: `translate(-50%, -50%) scale(${.7+.5*EO})`,
+            offset: (80 + (yO + 1) * zO) / LO
           })
-        })), BY.push({
+        })), dO.push({
           opacity: 1,
           transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, BY, {
-          duration: HY,
+        }), this.animate(this.parts.seam, dO, {
+          duration: LO,
           easing: "linear"
         });
-        const VY = this.parts.box.querySelector(".GiftBoxCracks");
-        VY && this.animate(VY, [{
+        const BO = this.parts.box.querySelector(".GiftBoxCracks");
+        BO && this.animate(BO, [{
           opacity: 0
         }, {
           opacity: 1
         }], {
-          duration: HY,
+          duration: LO,
           easing: "steps(3, end)"
         });
         const {
-          x: yY,
-          y: pY
+          x: HO,
+          y: QO
         } = this.boxCentre();
-        null === bY || void 0 === bY || bY.charge(yY, pY, YY.chargeMs), this.at(HY, (() => {
-          this.burst(HY)
+        null === EO || void 0 === EO || EO.charge(HO, QO, OO.chargeMs), this.at(LO, (() => {
+          this.burst(LO)
         }))
       }
       boxCentre() {
-        const YY = this.parts.box.getBoundingClientRect();
+        const OO = this.parts.box.getBoundingClientRect();
         return {
-          x: YY.left + YY.width / 2,
-          y: YY.top + .45 * YY.height,
-          floorY: YY.bottom
+          x: OO.left + OO.width / 2,
+          y: OO.top + .45 * OO.height,
+          floorY: OO.bottom
         }
       }
-      burst(YY) {
+      burst(OO) {
         const {
-          timeline: QY,
-          tier: bY,
-          fx: lY
+          timeline: yO,
+          tier: EO,
+          fx: kO
         } = this.options;
         if (this.popped) return;
         this.popped = !0, this.markOpened();
-        const HY = QY => Math.max(0, QY - YY),
-          vY = {
+        const LO = yO => Math.max(0, yO - OO),
+          zO = {
             duration: 620,
-            easing: OY
+            easing: TO
           };
         this.animate(this.parts.lid, [{
           transform: "translateY(-0.36em)"
@@ -410,15 +410,15 @@ export const modules = {
           offset: .55
         }, {
           transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], vY);
-        for (const yY of this.parts.lid.querySelectorAll(":scope > *")) this.animate(yY, [{
+        }], zO);
+        for (const HO of this.parts.lid.querySelectorAll(":scope > *")) this.animate(HO, [{
           opacity: 1
         }, {
           opacity: 1,
           offset: .55
         }, {
           opacity: 0
-        }], vY);
+        }], zO);
         if (this.animate(this.parts.body, [{
             transform: "scale(1.12, 0.84)"
           }, {
@@ -437,11 +437,11 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3)"
           }], {
             duration: 380,
-            easing: OY
-          }), QY.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            easing: TO
+          }), yO.flashAlpha > 0 && this.animate(this.parts.flash, [{
             opacity: 0
           }, {
-            opacity: QY.flashAlpha,
+            opacity: yO.flashAlpha,
             offset: .2
           }, {
             opacity: 0
@@ -456,7 +456,7 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3.6)"
           }], {
             duration: 520,
-            easing: OY
+            easing: TO
           }), this.animate(this.parts.beam, [{
             opacity: 0,
             transform: "translateX(-50%) scaleY(0)"
@@ -469,17 +469,17 @@ export const modules = {
             transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
           }], {
             duration: 900,
-            easing: OY
-          }), QY.kickPx > 0) {
-          const YY = QY.kickPx;
+            easing: TO
+          }), yO.kickPx > 0) {
+          const OO = yO.kickPx;
           this.animate(this.parts.shake, [{
             transform: "none"
           }, {
-            transform: `translate(${YY}px, ${-YY}px)`
+            transform: `translate(${OO}px, ${-OO}px)`
           }, {
-            transform: `translate(${.7*-YY}px, ${.5*YY}px)`
+            transform: `translate(${.7*-OO}px, ${.5*OO}px)`
           }, {
-            transform: `translate(${.4*YY}px, ${.3*YY}px)`
+            transform: `translate(${.4*OO}px, ${.3*OO}px)`
           }, {
             transform: "none"
           }], {
@@ -488,25 +488,25 @@ export const modules = {
             fill: "none"
           })
         }
-        uY("pop", bY), uY("sparkle", bY, 2);
+        lO("pop", EO), lO("sparkle", EO, 2);
         const {
-          x: qY,
-          y: BY,
-          floorY: VY
+          x: nO,
+          y: dO,
+          floorY: BO
         } = this.boxCentre();
-        null === lY || void 0 === lY || lY.burst(qY, BY, QY.burstParticles, VY), this.at(HY(QY.revealAt), (() => {
+        null === kO || void 0 === kO || kO.burst(nO, dO, yO.burstParticles, BO), this.at(LO(yO.revealAt), (() => {
           this.reveal()
-        })), this.at(HY(QY.cardAt), (() => {
+        })), this.at(LO(yO.cardAt), (() => {
           this.setPhase("card")
-        })), this.at(HY(QY.buttonsAt), (() => {
+        })), this.at(LO(yO.buttonsAt), (() => {
           this.setPhase("done")
         }))
       }
       reveal() {
         const {
-          timeline: YY,
-          tier: QY,
-          fx: bY
+          timeline: OO,
+          tier: yO,
+          fx: EO
         } = this.options;
         this.setPhase("reveal"), this.animate(this.parts.character, [{
           opacity: 0,
@@ -520,7 +520,7 @@ export const modules = {
           transform: "none"
         }], {
           duration: 520,
-          easing: OY
+          easing: TO
         }), this.animate(this.parts.body, [{
           opacity: 1,
           transform: "none"
@@ -531,31 +531,31 @@ export const modules = {
           duration: 420,
           delay: 120,
           easing: "ease-in"
-        }), uY("sting", QY), null === bY || void 0 === bY || bY.linger(this.boxCentre().x, YY.buttonsAt - YY.revealAt + 1500, YY.rain)
+        }), lO("sting", yO), null === EO || void 0 === EO || EO.linger(this.boxCentre().x, OO.buttonsAt - OO.revealAt + 1500, OO.rain)
       }
       skip() {
-        var YY;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (YY = this.options.fx) || void 0 === YY || YY.clear());
+        var OO;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (OO = this.options.fx) || void 0 === OO || OO.clear());
         this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
       }
       cancelAnimations() {
-        for (const YY of this.animations) YY.cancel();
+        for (const OO of this.animations) OO.cancel();
         this.animations = []
       }
       clearTimers() {
-        for (const YY of this.timers) clearTimeout(YY);
+        for (const OO of this.timers) clearTimeout(OO);
         this.timers = []
       }
       dispose() {
         this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
       }
     }
-    var tY = bY(4871);
-    const EY = {
+    var qO = EO(4760);
+    const xO = {
       2: 500,
       3: 1200
     };
-    const UY = {
+    const NO = {
       1: {
         arriveMs: 450,
         wobbles: [5, 9],
@@ -597,71 +597,71 @@ export const modules = {
       }
     };
 
-    function NY(YY) {
-      const QY = UY[YY];
+    function IO(OO) {
+      const yO = NO[OO];
       return {
-        ...QY,
-        burstAt: QY.chargeMs + QY.hitStopMs
+        ...yO,
+        burstAt: yO.chargeMs + yO.hitStopMs
       }
     }
-    const IY = {
+    const YO = {
       1: "#5ab8ff",
       2: "#b673ff",
       3: "#ffc83d"
     };
 
-    function sY(YY, QY, bY) {
-      const lY = document.createElement("canvas"),
-        HY = Math.ceil(YY * QY);
-      lY.width = HY, lY.height = HY;
-      const vY = lY.getContext("2d");
-      return vY && bY(vY, HY), {
-        image: lY
+    function XO(OO, yO, EO) {
+      const kO = document.createElement("canvas"),
+        LO = Math.ceil(OO * yO);
+      kO.width = LO, kO.height = LO;
+      const zO = kO.getContext("2d");
+      return zO && EO(zO, LO), {
+        image: kO
       }
     }
 
-    function nY(YY, QY) {
-      return sY(16, QY, ((QY, bY) => {
-        QY.fillStyle = YY, QY.fillRect(.3 * bY, 0, .4 * bY, bY)
+    function aO(OO, yO) {
+      return XO(16, yO, ((yO, EO) => {
+        yO.fillStyle = OO, yO.fillRect(.3 * EO, 0, .4 * EO, EO)
       }))
     }
 
-    function MY(YY, QY, bY) {
-      return sY(14, bY, ((bY, lY) => {
-        bY.fillStyle = QY, bY.fillRect(0, 0, lY, lY), bY.fillStyle = YY, bY.fillRect(0, 0, lY, .35 * lY)
+    function CO(OO, yO, EO) {
+      return XO(14, EO, ((EO, kO) => {
+        EO.fillStyle = yO, EO.fillRect(0, 0, kO, kO), EO.fillStyle = OO, EO.fillRect(0, 0, kO, .35 * kO)
       }))
     }
 
-    function aY(YY, QY) {
-      return sY(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, QY, ((QY, bY) => {
-        const lY = bY / 2;
-        QY.fillStyle = YY, QY.beginPath();
-        for (let YY = 0; YY < 10; YY++) {
-          const bY = YY % 2 === 0 ? lY : .45 * lY,
-            HY = -Math.PI / 2 + YY * Math.PI / 5;
-          QY.lineTo(lY + Math.cos(HY) * bY, lY + Math.sin(HY) * bY)
+    function PO(OO, yO) {
+      return XO(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, yO, ((yO, EO) => {
+        const kO = EO / 2;
+        yO.fillStyle = OO, yO.beginPath();
+        for (let OO = 0; OO < 10; OO++) {
+          const EO = OO % 2 === 0 ? kO : .45 * kO,
+            LO = -Math.PI / 2 + OO * Math.PI / 5;
+          yO.lineTo(kO + Math.cos(LO) * EO, kO + Math.sin(LO) * EO)
         }
-        QY.closePath(), QY.fill()
+        yO.closePath(), yO.fill()
       }))
     }
 
-    function XY(YY, QY) {
-      return sY(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, QY, ((QY, bY) => {
-        const lY = QY.createRadialGradient(bY / 2, bY / 2, 0, bY / 2, bY / 2, bY / 2);
-        lY.addColorStop(0, "rgba(255,255,255,1)"), lY.addColorStop(.25, YY), lY.addColorStop(1, "rgba(0,0,0,0)"), QY.fillStyle = lY, QY.fillRect(0, 0, bY, bY)
+    function rO(OO, yO) {
+      return XO(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, yO, ((yO, EO) => {
+        const kO = yO.createRadialGradient(EO / 2, EO / 2, 0, EO / 2, EO / 2, EO / 2);
+        kO.addColorStop(0, "rgba(255,255,255,1)"), kO.addColorStop(.25, OO), kO.addColorStop(1, "rgba(0,0,0,0)"), yO.fillStyle = kO, yO.fillRect(0, 0, EO, EO)
       }))
     }
-    const TY = {
-      classic: YY => [nY("#e63946", YY), nY("#ffffff", YY), nY("#ffd166", YY), nY("#2a9d8f", YY), aY("#ffd166", YY, 14)],
-      blocks: YY => [MY("#6abe30", "#8a5a33", YY), MY("#8a5a33", "#6d4426", YY), MY("#9da3a6", "#7b8083", YY), MY("#7ff3f0", "#3fb7c0", YY)],
-      sweater: YY => [XY("#ffffff", YY, 18), XY("#dff3ff", YY, 12), aY("#ffffff", YY, 12)],
-      festive: YY => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((QY => function(YY, QY) {
-        return sY(26, QY, ((QY, bY) => {
-          QY.font = `${Math.round(.8*bY)}px sans-serif`, QY.textAlign = "center", QY.textBaseline = "middle", QY.fillText(YY, bY / 2, bY / 2 + .05 * bY)
+    const WO = {
+      classic: OO => [aO("#e63946", OO), aO("#ffffff", OO), aO("#ffd166", OO), aO("#2a9d8f", OO), PO("#ffd166", OO, 14)],
+      blocks: OO => [CO("#6abe30", "#8a5a33", OO), CO("#8a5a33", "#6d4426", OO), CO("#9da3a6", "#7b8083", OO), CO("#7ff3f0", "#3fb7c0", OO)],
+      sweater: OO => [rO("#ffffff", OO, 18), rO("#dff3ff", OO, 12), PO("#ffffff", OO, 12)],
+      festive: OO => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((yO => function(OO, yO) {
+        return XO(26, yO, ((yO, EO) => {
+          yO.font = `${Math.round(.8*EO)}px sans-serif`, yO.textAlign = "center", yO.textBaseline = "middle", yO.fillText(OO, EO / 2, EO / 2 + .05 * EO)
         }))
-      }(QY, YY)))
+      }(yO, OO)))
     };
-    const RY = {
+    const AO = {
       classic: {
         gravity: 1e3,
         speed: [380, 760],
@@ -696,612 +696,612 @@ export const modules = {
       }
     };
 
-    function SY(YY) {
-      let [QY, bY] = YY;
-      return QY + Math.random() * (bY - QY)
+    function eO(OO) {
+      let [yO, EO] = OO;
+      return yO + Math.random() * (EO - yO)
     }
 
-    function JY(YY) {
-      return YY[Math.floor(Math.random() * YY.length)]
+    function SO(OO) {
+      return OO[Math.floor(Math.random() * OO.length)]
     }
-    class kY {
-      constructor(YY, QY) {
-        var bY, lY, HY;
-        this.canvas = YY, this.options = QY, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.AZ = YY => {
-          const QY = Math.min(YY - this.lastAt, 50);
-          this.lastAt = YY, this.spawnLingering(QY), this.step(QY), this.draw();
-          const bY = YY < this.embersUntil || YY < this.rainUntil;
-          this.frame = this.particles.length > 0 || bY ? requestAnimationFrame(this.AZ) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = YY.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, QY.phone ? 1.5 : 2), this.sprites = (bY = QY.wrap, lY = IY[QY.tier], HY = this.scale, {
-          burst: TY[bY](HY),
-          spark: XY(lY, HY),
-          rain: [aY("#ffc83d", HY, 16), nY("#ffc83d", HY), nY("#fff1b8", HY)]
+    class MO {
+      constructor(OO, yO) {
+        var EO, kO, LO;
+        this.canvas = OO, this.options = yO, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.xh = OO => {
+          const yO = Math.min(OO - this.lastAt, 50);
+          this.lastAt = OO, this.spawnLingering(yO), this.step(yO), this.draw();
+          const EO = OO < this.embersUntil || OO < this.rainUntil;
+          this.frame = this.particles.length > 0 || EO ? requestAnimationFrame(this.xh) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = OO.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, yO.phone ? 1.5 : 2), this.sprites = (EO = yO.wrap, kO = YO[yO.tier], LO = this.scale, {
+          burst: WO[EO](LO),
+          spark: rO(kO, LO),
+          rain: [PO("#ffc83d", LO, 16), aO("#ffc83d", LO), aO("#fff1b8", LO)]
         }), this.resize()
       }
       resize() {
         const {
-          clientWidth: YY,
-          clientHeight: QY
+          clientWidth: OO,
+          clientHeight: yO
         } = this.canvas;
-        this.canvas.width = Math.round(YY * this.scale), this.canvas.height = Math.round(QY * this.scale)
+        this.canvas.width = Math.round(OO * this.scale), this.canvas.height = Math.round(yO * this.scale)
       }
-      count(YY) {
-        return Math.round(this.options.phone ? YY / 2 : YY)
+      count(OO) {
+        return Math.round(this.options.phone ? OO / 2 : OO)
       }
-      add(YY) {
+      add(OO) {
         this.particles.push({
           motion: "fall",
-          kU: 0,
+          Tm: 0,
           vy: 0,
           gravity: 0,
           drag: 0,
           rotation: Math.random() * Math.PI * 2,
           spin: 0,
           flutterSpeed: 0,
-          fromX: YY.x,
-          fromY: YY.y,
-          toX: YY.x,
-          toY: YY.y,
+          fromX: OO.x,
+          fromY: OO.y,
+          toX: OO.x,
+          toY: OO.y,
           floorY: 1 / 0,
           additive: !1,
-          ...YY,
+          ...OO,
           flutter: Math.random() * Math.PI * 2,
           ageMs: 0
         }), this.wake()
       }
-      charge(YY, QY, bY) {
-        for (let lY = 0; lY < this.count(18 + 8 * this.options.tier); lY++) {
-          const lY = Math.random() * Math.PI * 2,
-            HY = SY([120, 240]);
+      charge(OO, yO, EO) {
+        for (let kO = 0; kO < this.count(18 + 8 * this.options.tier); kO++) {
+          const kO = Math.random() * Math.PI * 2,
+            LO = eO([120, 240]);
           this.add({
             sprite: this.sprites.spark,
             motion: "converge",
-            x: YY,
-            y: QY,
-            fromX: YY + Math.cos(lY) * HY,
-            fromY: QY + Math.sin(lY) * HY,
-            size: SY([.5, 1]),
-            lifeMs: bY * SY([.55, 1]),
+            x: OO,
+            y: yO,
+            fromX: OO + Math.cos(kO) * LO,
+            fromY: yO + Math.sin(kO) * LO,
+            size: eO([.5, 1]),
+            lifeMs: EO * eO([.55, 1]),
             additive: !0
           })
         }
       }
-      burst(YY, QY, bY, lY) {
-        const HY = RY[this.options.wrap];
-        for (let vY = 0; vY < this.count(bY); vY++) {
-          const bY = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            vY = SY(HY.speed);
+      burst(OO, yO, EO, kO) {
+        const LO = AO[this.options.wrap];
+        for (let zO = 0; zO < this.count(EO); zO++) {
+          const EO = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            zO = eO(LO.speed);
           this.add({
-            sprite: JY(this.sprites.burst),
-            x: YY + 30 * (Math.random() - .5),
-            y: QY,
-            kU: Math.cos(bY) * vY,
-            vy: Math.sin(bY) * vY,
-            gravity: HY.gravity,
-            drag: HY.drag,
+            sprite: SO(this.sprites.burst),
+            x: OO + 30 * (Math.random() - .5),
+            y: yO,
+            Tm: Math.cos(EO) * zO,
+            vy: Math.sin(EO) * zO,
+            gravity: LO.gravity,
+            drag: LO.drag,
             spin: 14 * (Math.random() - .5),
-            flutterSpeed: HY.flutter ? SY([8, 16]) : 0,
-            size: SY([.7, 1.15]),
-            lifeMs: SY(HY.lifeMs),
-            floorY: HY.bounce ? lY : 1 / 0
+            flutterSpeed: LO.flutter ? eO([8, 16]) : 0,
+            size: eO([.7, 1.15]),
+            lifeMs: eO(LO.lifeMs),
+            floorY: LO.bounce ? kO : 1 / 0
           })
         }
-        for (let vY = 0; vY < this.count(16 + 8 * this.options.tier); vY++) {
-          const bY = Math.random() * Math.PI * 2,
-            lY = SY([300, 900]);
+        for (let zO = 0; zO < this.count(16 + 8 * this.options.tier); zO++) {
+          const EO = Math.random() * Math.PI * 2,
+            kO = eO([300, 900]);
           this.add({
             sprite: this.sprites.spark,
-            x: YY,
-            y: QY,
-            kU: Math.cos(bY) * lY,
-            vy: Math.sin(bY) * lY,
+            x: OO,
+            y: yO,
+            Tm: Math.cos(EO) * kO,
+            vy: Math.sin(EO) * kO,
             gravity: 200,
             drag: .05,
-            size: SY([.4, .9]),
-            lifeMs: SY([350, 700]),
+            size: eO([.4, .9]),
+            lifeMs: eO([350, 700]),
             additive: !0
           })
         }
       }
-      linger(YY, QY, bY) {
-        const lY = performance.now();
-        this.embersX = YY, this.embersUntil = lY + QY, this.rainUntil = bY ? lY + Math.min(QY, 1800) : 0, this.wake()
+      linger(OO, yO, EO) {
+        const kO = performance.now();
+        this.embersX = OO, this.embersUntil = kO + yO, this.rainUntil = EO ? kO + Math.min(yO, 1800) : 0, this.wake()
       }
-      spawnLingering(YY) {
+      spawnLingering(OO) {
         const {
-          clientWidth: QY,
-          clientHeight: bY
-        } = this.canvas, lY = performance.now(), HY = (lY < this.embersUntil ? this.count(14) : 0) + (lY < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += HY * YY / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, lY < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: JY(this.sprites.rain),
-          x: Math.random() * QY,
+          clientWidth: yO,
+          clientHeight: EO
+        } = this.canvas, kO = performance.now(), LO = (kO < this.embersUntil ? this.count(14) : 0) + (kO < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += LO * OO / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, kO < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: SO(this.sprites.rain),
+          x: Math.random() * yO,
           y: -20,
-          kU: 60 * (Math.random() - .5),
-          vy: SY([160, 320]),
+          Tm: 60 * (Math.random() - .5),
+          vy: eO([160, 320]),
           gravity: 500,
           drag: .2,
           spin: 8 * (Math.random() - .5),
-          flutterSpeed: SY([6, 12]),
-          size: SY([.6, 1]),
+          flutterSpeed: eO([6, 12]),
+          size: eO([.6, 1]),
           lifeMs: 2200
         }) : this.add({
           sprite: this.sprites.spark,
           motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(QY, 420),
-          y: bY * SY([.55, .8]),
-          kU: 20 * (Math.random() - .5),
-          vy: -SY([30, 70]),
+          x: this.embersX + (Math.random() - .5) * Math.min(yO, 420),
+          y: EO * eO([.55, .8]),
+          Tm: 20 * (Math.random() - .5),
+          vy: -eO([30, 70]),
           drag: .6,
-          size: SY([.3, .6]),
-          lifeMs: SY([1200, 2e3]),
+          size: eO([.3, .6]),
+          lifeMs: eO([1200, 2e3]),
           additive: !0
         })
       }
       clear() {
-        var YY;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (YY = this.context) || void 0 === YY || YY.clearRect(0, 0, this.canvas.width, this.canvas.height)
+        var OO;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (OO = this.context) || void 0 === OO || OO.clearRect(0, 0, this.canvas.width, this.canvas.height)
       }
       stop() {
         this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
       }
       wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.AZ), this.canvas.style.visibility = "visible")
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.xh), this.canvas.style.visibility = "visible")
       }
-      step(YY) {
-        const QY = YY / 1e3;
-        let bY = 0;
-        for (const lY of this.particles)
-          if (lY.ageMs += YY, !(lY.ageMs >= lY.lifeMs)) {
-            if ("converge" === lY.motion) {
-              const YY = lY.ageMs / lY.lifeMs,
-                QY = YY * YY * YY;
-              lY.x = lY.fromX + (lY.toX - lY.fromX) * QY, lY.y = lY.fromY + (lY.toY - lY.fromY) * QY
+      step(OO) {
+        const yO = OO / 1e3;
+        let EO = 0;
+        for (const kO of this.particles)
+          if (kO.ageMs += OO, !(kO.ageMs >= kO.lifeMs)) {
+            if ("converge" === kO.motion) {
+              const OO = kO.ageMs / kO.lifeMs,
+                yO = OO * OO * OO;
+              kO.x = kO.fromX + (kO.toX - kO.fromX) * yO, kO.y = kO.fromY + (kO.toY - kO.fromY) * yO
             } else {
-              const YY = Math.pow(1 - lY.drag, QY);
-              lY.kU *= YY, lY.vy = lY.vy * YY + lY.gravity * QY, lY.x += lY.kU * QY, lY.y += lY.vy * QY, lY.y > lY.floorY && lY.vy > 0 && (lY.y = lY.floorY, lY.vy *= -.35, lY.kU *= .6, lY.floorY = 1 / 0)
+              const OO = Math.pow(1 - kO.drag, yO);
+              kO.Tm *= OO, kO.vy = kO.vy * OO + kO.gravity * yO, kO.x += kO.Tm * yO, kO.y += kO.vy * yO, kO.y > kO.floorY && kO.vy > 0 && (kO.y = kO.floorY, kO.vy *= -.35, kO.Tm *= .6, kO.floorY = 1 / 0)
             }
-            lY.rotation += lY.spin * QY, lY.flutter += lY.flutterSpeed * QY, this.particles[bY++] = lY
-          } this.particles.length = bY
+            kO.rotation += kO.spin * yO, kO.flutter += kO.flutterSpeed * yO, this.particles[EO++] = kO
+          } this.particles.length = EO
       }
       draw() {
-        const YY = this.context;
-        if (YY) {
-          YY.setTransform(1, 0, 0, 1, 0, 0), YY.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const QY of this.particles) {
-            const bY = QY.ageMs / QY.lifeMs,
-              lY = "converge" === QY.motion ? .35 + .65 * bY : Math.min(1, 4 * (1 - bY)),
-              HY = QY.size,
-              vY = Math.cos(QY.rotation) * HY,
-              qY = Math.sin(QY.rotation) * HY,
-              BY = 0 === QY.flutterSpeed ? 1 : Math.cos(QY.flutter);
-            YY.globalAlpha = lY, YY.globalCompositeOperation = QY.additive ? "lighter" : "source-over", YY.setTransform(vY * BY, qY * BY, -qY, vY, QY.x * this.scale, QY.y * this.scale);
+        const OO = this.context;
+        if (OO) {
+          OO.setTransform(1, 0, 0, 1, 0, 0), OO.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const yO of this.particles) {
+            const EO = yO.ageMs / yO.lifeMs,
+              kO = "converge" === yO.motion ? .35 + .65 * EO : Math.min(1, 4 * (1 - EO)),
+              LO = yO.size,
+              zO = Math.cos(yO.rotation) * LO,
+              nO = Math.sin(yO.rotation) * LO,
+              dO = 0 === yO.flutterSpeed ? 1 : Math.cos(yO.flutter);
+            OO.globalAlpha = kO, OO.globalCompositeOperation = yO.additive ? "lighter" : "source-over", OO.setTransform(zO * dO, nO * dO, -nO, zO, yO.x * this.scale, yO.y * this.scale);
             const {
-              image: VY
-            } = QY.sprite;
-            YY.drawImage(VY, -VY.width / 2, -VY.height / 2)
+              image: BO
+            } = yO.sprite;
+            OO.drawImage(BO, -BO.width / 2, -BO.height / 2)
           }
-          YY.globalAlpha = 1, YY.globalCompositeOperation = "source-over"
+          OO.globalAlpha = 1, OO.globalCompositeOperation = "source-over"
         }
       }
     }
-    var YQ = bY(4087),
-      QQ = bY(2001),
-      bQ = bY(2004),
-      lQ = bY(3140);
-    var HQ = bY(4630);
-    const vQ = 5e3;
+    var Oy = EO(4004),
+      yy = EO(1868),
+      Ey = EO(1877),
+      ky = EO(3074);
+    var Ly = EO(4524);
+    const zy = 5e3;
 
-    function qQ(YY) {
+    function ny(OO) {
       let {
-        request: QY
-      } = YY;
+        request: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)(), {
-        userContext: HY
-      } = (0, xY.c)(), {
-        gift: DY,
-        preview: LY
-      } = QY, {
-        isTouchScreen: mY
-      } = (0, BY.o)(["isTouchScreen"]), PY = function(YY) {
-        var QY;
-        const bY = tY.l.find((QY => QY.id === YY));
-        return null !== (QY = null === bY || void 0 === bY ? void 0 : bY.id) && void 0 !== QY ? QY : "classic"
-      }(DY.wrap), rY = (dY = DY.gems) >= EY[3] ? 3 : dY >= EY[2] ? 2 : 1;
-      var dY;
-      const gY = `${PY}:t${rY}`,
-        [zY] = (0, lY.useState)((() => function(YY, QY) {
-          const [bY] = YY.cosmeticPacks;
-          let lY = null;
-          if ((0, YQ.f)(YY) ? lY = "rank" : void 0 === bY && YY.premiumCurrency > 0 && (lY = "gems"), void 0 === bY) return {
-            cosmetics: QY,
-            badge: lY
+        t: EO
+      } = (0, nO.B)(), {
+        userContext: LO
+      } = (0, bO.d)(), {
+        gift: RO,
+        preview: FO
+      } = yO, {
+        isTouchScreen: fO
+      } = (0, dO.r)(["isTouchScreen"]), GO = function(OO) {
+        var yO;
+        const EO = qO.j.find((yO => yO.id === OO));
+        return null !== (yO = null === EO || void 0 === EO ? void 0 : EO.id) && void 0 !== yO ? yO : "classic"
+      }(RO.wrap), ZO = (jO = RO.gems) >= xO[3] ? 3 : jO >= xO[2] ? 2 : 1;
+      var jO;
+      const sO = `${GO}:t${ZO}`,
+        [oO] = (0, kO.useState)((() => function(OO, yO) {
+          const [EO] = OO.cosmeticPacks;
+          let kO = null;
+          if ((0, Oy.f)(OO) ? kO = "rank" : void 0 === EO && OO.premiumCurrency > 0 && (kO = "gems"), void 0 === EO) return {
+            cosmetics: yO,
+            badge: kO
           };
-          const HY = (0, QQ.f)(bY),
-            vY = void 0 === HY ? void 0 : bQ.e[HY];
-          if (void 0 !== vY) return {
-            cosmetics: vY.cosmetics,
-            badge: lY
+          const LO = (0, yy.d)(EO),
+            zO = void 0 === LO ? void 0 : Ey.b[LO];
+          if (void 0 !== zO) return {
+            cosmetics: zO.cosmetics,
+            badge: kO
           };
-          const qY = {
-              ...QY
+          const nO = {
+              ...yO
             },
-            BY = new Set;
-          for (const VY of (0, lQ.l)(bY)) {
-            const [YY, QY] = VY.split("|");
-            BY.has(YY) || (BY.add(YY), qY[YY] = QY)
+            dO = new Set;
+          for (const BO of (0, ky.f)(EO)) {
+            const [OO, yO] = BO.split("|");
+            dO.has(OO) || (dO.add(OO), nO[OO] = yO)
           }
           return {
-            cosmetics: qY,
-            badge: lY
+            cosmetics: nO,
+            badge: kO
           }
-        }(DY.items, {
-          ...HY.getPlayerCosmetics()
+        }(RO.items, {
+          ...LO.getPlayerCosmetics()
         }))),
-        [uY, OY] = (0, lY.useState)("arrive"),
-        [UY, sY] = (0, lY.useState)(0),
-        [nY, MY] = (0, lY.useState)(!1),
-        [aY, XY] = (0, lY.useState)(!1),
-        TY = (0, lY.useRef)(null),
-        RY = (0, lY.useRef)(null),
-        SY = {
-          box: (0, lY.useRef)(null),
-          body: (0, lY.useRef)(null),
-          lid: (0, lY.useRef)(null),
-          seam: (0, lY.useRef)(null),
-          character: (0, lY.useRef)(null),
-          ring: (0, lY.useRef)(null),
-          beam: (0, lY.useRef)(null),
-          flash: (0, lY.useRef)(null),
-          shake: (0, lY.useRef)(null),
-          canvas: (0, lY.useRef)(null)
+        [lO, TO] = (0, kO.useState)("arrive"),
+        [NO, XO] = (0, kO.useState)(0),
+        [aO, CO] = (0, kO.useState)(!1),
+        [PO, rO] = (0, kO.useState)(!1),
+        WO = (0, kO.useRef)(null),
+        AO = (0, kO.useRef)(null),
+        eO = {
+          box: (0, kO.useRef)(null),
+          body: (0, kO.useRef)(null),
+          lid: (0, kO.useRef)(null),
+          seam: (0, kO.useRef)(null),
+          character: (0, kO.useRef)(null),
+          ring: (0, kO.useRef)(null),
+          beam: (0, kO.useRef)(null),
+          flash: (0, kO.useRef)(null),
+          shake: (0, kO.useRef)(null),
+          canvas: (0, kO.useRef)(null)
         };
-      (0, KY.h)("paused"), (0, lY.useEffect)((() => {
-        const YY = setTimeout((() => {
-          XY(!0)
-        }), vQ);
+      (0, DO.g)("paused"), (0, kO.useEffect)((() => {
+        const OO = setTimeout((() => {
+          rO(!0)
+        }), zy);
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), []), (0, lY.useEffect)((() => {
-        const YY = (0, HQ.e)(),
-          bY = SY.canvas.current,
-          lY = bY && !YY ? new kY(bY, {
-            wrap: PY,
-            tier: rY,
-            phone: mY
+      }), []), (0, kO.useEffect)((() => {
+        const OO = (0, Ly.b)(),
+          EO = eO.canvas.current,
+          kO = EO && !OO ? new MO(EO, {
+            wrap: GO,
+            tier: ZO,
+            phone: fO
           }) : null,
-          HY = () => {
-            null === lY || void 0 === lY || lY.resize()
+          LO = () => {
+            null === kO || void 0 === kO || kO.resize()
           };
-        window.addEventListener("resize", HY),
-          function(YY) {
-            for (const QY of ["wobble", "pop", "sparkle", "sting"]) wY.soundManager.preload(iY(QY, YY))
-          }(rY), OY("arrive");
-        const vY = new WY({
-          box: SY.box.current,
-          body: SY.body.current,
-          lid: SY.lid.current,
-          seam: SY.seam.current,
-          character: SY.character.current,
-          ring: SY.ring.current,
-          beam: SY.beam.current,
-          flash: SY.flash.current,
-          shake: SY.shake.current
+        window.addEventListener("resize", LO),
+          function(OO) {
+            for (const yO of ["wobble", "pop", "sparkle", "sting"]) mO.soundManager.preload(iO(yO, OO))
+          }(ZO), TO("arrive");
+        const zO = new uO({
+          box: eO.box.current,
+          body: eO.body.current,
+          lid: eO.lid.current,
+          seam: eO.seam.current,
+          character: eO.character.current,
+          ring: eO.ring.current,
+          beam: eO.beam.current,
+          flash: eO.flash.current,
+          shake: eO.shake.current
         }, {
-          tier: rY,
-          timeline: NY(rY),
-          reducedMotion: YY,
-          fx: lY,
-          onPhase: OY,
+          tier: ZO,
+          timeline: IO(ZO),
+          reducedMotion: OO,
+          fx: kO,
+          onPhase: TO,
           onOpened: () => {
-            var YY;
-            LY || ((0, VY.reportAnalyticsClick)({
+            var OO;
+            FO || ((0, BO.reportAnalyticsClick)({
               id: "gift.open_anim",
-              value: gY
-            }), null === (YY = QY.onOpened) || void 0 === YY || YY.call(QY))
+              value: sO
+            }), null === (OO = yO.onOpened) || void 0 === OO || OO.call(yO))
           }
         });
-        return RY.current = vY, vY.arrive(), () => {
-          window.removeEventListener("resize", HY), vY.dispose(), lY && (! function(YY) {
-            if (YY.frameMs.length < 10) return;
-            const QY = [...YY.frameMs].sort(((YY, QY) => YY - QY)),
-              bY = {
-                frames: QY.length,
-                medianFps: Math.round(1e3 / Math.max(QY[Math.floor(QY.length / 2)], 1)),
-                p95FrameMs: Math.round(QY[Math.floor(.95 * QY.length)])
+        return AO.current = zO, zO.arrive(), () => {
+          window.removeEventListener("resize", LO), zO.dispose(), kO && (! function(OO) {
+            if (OO.frameMs.length < 10) return;
+            const yO = [...OO.frameMs].sort(((OO, yO) => OO - yO)),
+              EO = {
+                frames: yO.length,
+                medianFps: Math.round(1e3 / Math.max(yO[Math.floor(yO.length / 2)], 1)),
+                p95FrameMs: Math.round(yO[Math.floor(.95 * yO.length)])
               };
-            window.giftOpeningFrames = bY, console.info("[gift-opening] frames", bY)
-          }(lY), lY.stop())
+            window.giftOpeningFrames = EO, console.info("[gift-opening] frames", EO)
+          }(kO), kO.stop())
         }
-      }), [UY]);
-      const JY = () => {
-          (0, AY.b)(QY)
+      }), [NO]);
+      const SO = () => {
+          (0, cO.d)(yO)
         },
-        qQ = () => {
-          var YY;
-          LY || (0, VY.reportAnalyticsClick)({
+        ny = () => {
+          var OO;
+          FO || (0, BO.reportAnalyticsClick)({
             id: "gift.open_skip",
-            value: `${gY}:${uY}`
-          }), null === (YY = RY.current) || void 0 === YY || YY.skip()
+            value: `${sO}:${lO}`
+          }), null === (OO = AO.current) || void 0 === OO || OO.skip()
         },
-        BQ = nY || aY,
-        VQ = "arrive" === uY || "wait" === uY || "charge" === uY,
-        yQ = "charge" === uY || "reveal" === uY || "card" === uY || "wait" === uY && BQ,
-        pQ = {
-          "--gift-tier": IY[rY]
+        dy = aO || PO,
+        By = "arrive" === lO || "wait" === lO || "charge" === lO,
+        Hy = "charge" === lO || "reveal" === lO || "card" === lO || "wait" === lO && dy,
+        Qy = {
+          "--gift-tier": YO[ZO]
         };
-      return (0, eY.jsx)(pY.c, {
+      return (0, UO.jsx)(QO.e, {
         className: "GiftOpeningScreen",
-        close: "done" === uY ? JY : yQ ? qQ : () => {},
+        close: "done" === lO ? SO : Hy ? ny : () => {},
         togglePointerLock: !0,
         forcePointerUnlock: !0,
         globallyUniqueKey: "giftOpening",
         closeOnPressBackground: !1,
-        children: (0, eY.jsxs)("div", {
-          className: vY()("GiftOpening", `GiftOpeningTier${rY}`, `GiftOpeningPhase_${uY}`, {
-            GiftOpeningDrawn: nY
+        children: (0, UO.jsxs)("div", {
+          className: zO()("GiftOpening", `GiftOpeningTier${ZO}`, `GiftOpeningPhase_${lO}`, {
+            GiftOpeningDrawn: aO
           }),
-          style: pQ,
-          ref: SY.shake,
-          children: [(0, eY.jsx)("div", {
+          style: Qy,
+          ref: eO.shake,
+          children: [(0, UO.jsx)("div", {
             className: "GiftOpeningBackdrop"
-          }), (0, eY.jsx)("div", {
+          }), (0, UO.jsx)("div", {
             className: "GiftOpeningRays"
-          }), (0, eY.jsxs)("div", {
+          }), (0, UO.jsxs)("div", {
             className: "GiftOpeningStage",
-            children: [(0, eY.jsx)("div", {
+            children: [(0, UO.jsx)("div", {
               className: "GiftOpeningBeam",
-              ref: SY.beam
-            }), (0, eY.jsxs)("div", {
+              ref: eO.beam
+            }), (0, UO.jsxs)("div", {
               className: "GiftOpeningCharacter",
-              ref: SY.character,
-              children: [(0, eY.jsx)(lY.Suspense, {
+              ref: eO.character,
+              children: [(0, UO.jsx)(kO.Suspense, {
                 fallback: null,
-                children: (0, eY.jsx)(oY.e, {
-                  ref: TY,
+                children: (0, UO.jsx)(gO.b, {
+                  ref: WO,
                   framing: "store",
                   owner: "other",
-                  turntableFromYaw: VQ ? null : yY.b.store.yaw,
+                  turntableFromYaw: By ? null : HO.d.store.yaw,
                   onReady: () => {
-                    var YY, QY;
-                    null === (YY = TY.current) || void 0 === YY || YY.resetCamera(), null === (QY = TY.current) || void 0 === QY || QY.setAllCosmetics(zY.cosmetics)
+                    var OO, yO;
+                    null === (OO = WO.current) || void 0 === OO || OO.resetCamera(), null === (yO = WO.current) || void 0 === yO || yO.setAllCosmetics(oO.cosmetics)
                   },
                   onDrawn: () => {
-                    MY(!0)
+                    CO(!0)
                   }
                 })
-              }), !VQ && !nY && (0, eY.jsx)("div", {
+              }), !By && !aO && (0, UO.jsx)("div", {
                 className: "GiftOpeningHead",
-                children: (0, eY.jsx)(FY.e, {
-                  cosmetics: zY.cosmetics
+                children: (0, UO.jsx)(wO.d, {
+                  cosmetics: oO.cosmetics
                 })
-              }), zY.badge && (0, eY.jsx)("div", {
+              }), oO.badge && (0, UO.jsx)("div", {
                 className: "GiftOpeningBadge",
-                children: "gems" === zY.badge ? (0, eY.jsx)(CY.g, {}) : (0, eY.jsx)(fY.e, {
+                children: "gems" === oO.badge ? (0, UO.jsx)(tO.d, {}) : (0, UO.jsx)(VO.c, {
                   name: "bolt"
                 })
               })]
-            }), (0, eY.jsx)(GY, {
-              wrap: PY,
-              className: vY()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === uY
+            }), (0, UO.jsx)(KO, {
+              wrap: GO,
+              className: zO()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === lO
               }),
-              rootRef: SY.box,
-              bodyRef: SY.body,
-              lidRef: SY.lid,
-              seamRef: SY.seam
-            }), (0, eY.jsx)("div", {
+              rootRef: eO.box,
+              bodyRef: eO.body,
+              lidRef: eO.lid,
+              seamRef: eO.seam
+            }), (0, UO.jsx)("div", {
               className: "GiftOpeningRing",
-              ref: SY.ring
+              ref: eO.ring
             })]
-          }), (0, eY.jsx)("canvas", {
+          }), (0, UO.jsx)("canvas", {
             className: "GiftOpeningFx",
-            ref: SY.canvas
-          }), (0, eY.jsx)("div", {
+            ref: eO.canvas
+          }), (0, UO.jsx)("div", {
             className: "GiftOpeningFlash",
-            ref: SY.flash
-          }), VQ && (0, eY.jsxs)("div", {
+            ref: eO.flash
+          }), By && (0, UO.jsxs)("div", {
             className: "GiftOpeningTitle",
-            children: [(0, eY.jsx)("div", {
+            children: [(0, UO.jsx)("div", {
               className: "SmallTextBold",
-              children: bY("giftOpening:sentYou", {
-                name: DY.senderName
+              children: EO("giftOpening:sentYou", {
+                name: RO.senderName
               })
-            }), (0, eY.jsx)(cY, {
-              gift: DY
+            }), (0, UO.jsx)(JO, {
+              gift: RO
             })]
-          }), "wait" === uY && BQ && (0, eY.jsx)("div", {
+          }), "wait" === lO && dy && (0, UO.jsx)("div", {
             className: "GiftOpeningHint SmallTextBold",
-            children: bY("giftOpening:tapToOpen")
-          }), (0, eY.jsx)(jY, {
-            gift: DY,
-            shown: "card" === uY || "done" === uY
-          }), "done" !== uY && (0, eY.jsx)("button", {
+            children: EO("giftOpening:tapToOpen")
+          }), (0, UO.jsx)(vO, {
+            gift: RO,
+            shown: "card" === lO || "done" === lO
+          }), "done" !== lO && (0, UO.jsx)("button", {
             type: "button",
             className: "GiftOpeningTap",
             "data-pad-default-focus": !0,
-            "aria-label": bY("giftOpening:tapToOpen"),
+            "aria-label": EO("giftOpening:tapToOpen"),
             onClick: () => {
-              var YY;
-              ("wait" !== uY || BQ) && (null === (YY = RY.current) || void 0 === YY || YY.tap())
+              var OO;
+              ("wait" !== lO || dy) && (null === (OO = AO.current) || void 0 === OO || OO.tap())
             }
-          }), yQ && (0, eY.jsxs)(ZY.g, {
+          }), Hy && (0, UO.jsxs)(hO.g, {
             className: "GiftOpeningSkip",
-            onClick: qQ,
-            children: [bY("giftOpening:skip"), " ", (0, eY.jsx)(fY.e, {
+            onClick: ny,
+            children: [EO("giftOpening:skip"), " ", (0, UO.jsx)(VO.c, {
               name: "arrow-right"
             })]
-          }), "done" === uY && (0, eY.jsx)(hY, {
-            gift: DY,
-            preview: LY,
-            analyticsValue: gY,
+          }), "done" === lO && (0, UO.jsx)(pO, {
+            gift: RO,
+            preview: FO,
+            analyticsValue: sO,
             onReplay: () => {
-              sY(UY + 1)
+              XO(NO + 1)
             },
-            onClose: JY
+            onClose: SO
           })]
         })
       })
     }
   },
-  38525: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38235: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO
     });
-    const lY = {
+    const kO = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      HY = {
-        ...lY,
+      LO = {
+        ...kO,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      vY = {
-        player: lY,
-        store: HY,
+      zO = {
+        player: kO,
+        store: LO,
         showcase: {
-          ...HY,
+          ...LO,
           target: [0, 1.9, 0]
         }
       }
   },
-  37830: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  37513: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => LO
     });
-    var lY = bY(3213);
+    var kO = EO(3154);
 
-    function HY(YY) {
-      return YY === (0, lY.d)().YM ? (0, lY.d)().pM : YY
+    function LO(OO) {
+      return OO === (0, kO.h)().vx ? (0, kO.h)().Nx : OO
     }
   },
-  37820: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      soundManager: () => cY,
-      soundVolumes: () => PY
+  37505: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      soundManager: () => JO,
+      soundVolumes: () => GO
     });
-    var lY = bY(12515),
-      HY = bY(912),
-      vY = bY(7544),
-      qY = bY(12510),
-      BY = bY(37822),
-      VY = bY(37895),
-      yY = bY(37830),
-      pY = bY(457),
-      ZY = bY.n(pY),
-      fY = bY(3213),
-      CY = bY(37887),
-      oY = bY(18),
-      FY = bY(16),
-      xY = bY(37837),
-      KY = bY(37839),
-      eY = bY(37846),
-      DY = bY(37855),
-      GY = bY(37868),
-      AY = bY(37873),
-      LY = bY(37882);
-    const mY = new Set(["note"]),
-      PY = {
+    var kO = EO(12277),
+      LO = EO(809),
+      zO = EO(7338),
+      nO = EO(12273),
+      dO = EO(37510),
+      BO = EO(37571),
+      HO = EO(37513),
+      QO = EO(412),
+      hO = EO.n(QO),
+      VO = EO(3154),
+      tO = EO(37566),
+      gO = EO(24),
+      wO = EO(21),
+      bO = EO(37517),
+      DO = EO(37520),
+      UO = EO(37528),
+      RO = EO(37535),
+      KO = EO(37546),
+      cO = EO(37552),
+      FO = EO(37559);
+    const fO = new Set(["note"]),
+      GO = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const rY = {
-      stop: () => rY,
-      fade: () => rY,
-      rate: () => rY,
+    const ZO = {
+      stop: () => ZO,
+      fade: () => ZO,
+      rate: () => ZO,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => rY,
-      setPannerAttr: () => rY,
-      setPosition: () => rY,
-      setMuffle: () => rY
+      setRelativeVolume: () => ZO,
+      setPannerAttr: () => ZO,
+      setPosition: () => ZO,
+      setMuffle: () => ZO
     };
-    class jY {
-      constructor(YY, QY) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new VY.f, this._volumeMultiplier.setMultiplierType("globalVolume", QY), this._howl = (0, BY.countDecodesAs)(new vY.Howl({
-          src: [...(0, lY.s)(YY).src],
+    class vO {
+      constructor(OO, yO) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new BO.i, this._volumeMultiplier.setMultiplierType("globalVolume", yO), this._howl = (0, dO.countDecodesAs)(new zO.Howl({
+          src: [...(0, kO.x)(OO).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const QY = this._howl.play(qY.c);
-        YY && this._howl.loop(!0, QY);
-        let bY = 1;
-        (0, qY.d)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), QY);
-        const lY = {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const yO = this._howl.play(nO.e);
+        OO && this._howl.loop(!0, yO);
+        let EO = 1;
+        (0, nO.g)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), yO);
+        const kO = {
           stop: () => {
-            var YY;
-            return null === (YY = this.liveHowl()) || void 0 === YY || YY.stop(QY), lY
+            var OO;
+            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(yO), kO
           },
-          fade: (YY, bY, HY) => {
-            var vY;
-            return null === (vY = this.liveHowl()) || void 0 === vY || vY.fade(YY, bY, HY, QY), lY
+          fade: (OO, EO, LO) => {
+            var zO;
+            return null === (zO = this.liveHowl()) || void 0 === zO || zO.fade(OO, EO, LO, yO), kO
           },
-          rate: YY => {
-            var bY;
-            return null === (bY = this.liveHowl()) || void 0 === bY || bY.rate(YY, QY), lY
+          rate: OO => {
+            var EO;
+            return null === (EO = this.liveHowl()) || void 0 === EO || EO.rate(OO, yO), kO
           },
-          stopsAtOnce: () => this._howl.playing(QY) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(yO) && !this._howl._playLock,
           isAlive: () => {
-            const YY = this._howl._soundById(QY);
-            return !this._loadFailed && !!YY && !YY._ended
+            const OO = this._howl._soundById(yO);
+            return !this._loadFailed && !!OO && !OO._ended
           },
-          getDurationMs: () => this._howl._soundById(QY) ? 1e3 * this._howl.duration(QY) / this._howl.rate(QY) : 0,
-          getVolume: () => bY * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => bY,
-          setRelativeVolume: YY => {
-            if (YY > 1) throw new Error("Volume should be <= 1");
-            bY = FY.d.get("soundOnFromAd") ? YY : 0;
-            const HY = this.liveHowl();
-            return HY && (0, qY.d)(HY, Math.min(1, bY * this._volumeMultiplier.getTotalMultipliedVal()), QY), lY
+          getDurationMs: () => this._howl._soundById(yO) ? 1e3 * this._howl.duration(yO) / this._howl.rate(yO) : 0,
+          getVolume: () => EO * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => EO,
+          setRelativeVolume: OO => {
+            if (OO > 1) throw new Error("Volume should be <= 1");
+            EO = wO.e.get("soundOnFromAd") ? OO : 0;
+            const LO = this.liveHowl();
+            return LO && (0, nO.g)(LO, Math.min(1, EO * this._volumeMultiplier.getTotalMultipliedVal()), yO), kO
           },
-          setPannerAttr: YY => {
+          setPannerAttr: OO => {
             let {
-              coneInnerAngle: bY,
-              coneOuterAngle: HY = 360,
-              coneOuterGain: vY,
-              distanceModel: qY,
-              maxDistance: BY,
-              panningModel: VY,
-              refDistance: yY,
-              rolloffFactor: pY
-            } = YY;
+              coneInnerAngle: EO,
+              coneOuterAngle: LO = 360,
+              coneOuterGain: zO,
+              distanceModel: nO,
+              maxDistance: dO,
+              panningModel: BO,
+              refDistance: HO,
+              rolloffFactor: QO
+            } = OO;
             return this._setPannerAttr({
-              id: QY,
-              coneInnerAngle: bY,
-              coneOuterAngle: HY,
-              coneOuterGain: vY,
-              distanceModel: qY,
-              maxDistance: BY,
-              panningModel: VY,
-              refDistance: yY,
-              rolloffFactor: pY
-            }), lY
+              id: yO,
+              coneInnerAngle: EO,
+              coneOuterAngle: LO,
+              coneOuterGain: zO,
+              distanceModel: nO,
+              maxDistance: dO,
+              panningModel: BO,
+              refDistance: HO,
+              rolloffFactor: QO
+            }), kO
           },
-          setPosition: YY => {
-            var bY;
-            return null === (bY = this.liveHowl()) || void 0 === bY || bY.pos(YY[2], YY[1], YY[0], QY), lY
+          setPosition: OO => {
+            var EO;
+            return null === (EO = this.liveHowl()) || void 0 === EO || EO.pos(OO[2], OO[1], OO[0], yO), kO
           },
-          setMuffle: YY => {
-            const bY = this.liveHowl();
-            return bY && (0, LY.c)(bY, QY, YY), lY
+          setMuffle: OO => {
+            const EO = this.liveHowl();
+            return EO && (0, FO.b)(EO, yO, OO), kO
           }
         };
-        return lY
+        return kO
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1310,143 +1310,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, qY.e)(this._howl, (() => {
+        (0, nO.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(YY) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", YY), this._howl.volume(YY)
+      setGlobalVolume(OO) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
       }
-      _setPannerAttr(YY) {
+      _setPannerAttr(OO) {
         let {
-          id: QY,
-          coneInnerAngle: bY = 360,
-          coneOuterAngle: lY = 360,
-          coneOuterGain: HY = 0,
-          distanceModel: vY = "inverse",
-          maxDistance: qY = 1e3,
-          panningModel: BY = "HRTF",
-          refDistance: VY = CY.f,
-          rolloffFactor: yY = 1
-        } = YY;
-        const pY = this.liveHowl();
-        if (null === pY) return;
-        pY.pannerAttr({
-          coneOuterAngle: lY
-        }, QY);
-        const ZY = {
-          coneInnerAngle: bY,
-          coneOuterAngle: lY,
-          coneOuterGain: HY,
-          distanceModel: vY,
-          maxDistance: qY,
-          panningModel: BY,
-          refDistance: VY,
-          rolloffFactor: yY
+          id: yO,
+          coneInnerAngle: EO = 360,
+          coneOuterAngle: kO = 360,
+          coneOuterGain: LO = 0,
+          distanceModel: zO = "inverse",
+          maxDistance: nO = 1e3,
+          panningModel: dO = "HRTF",
+          refDistance: BO = tO.e,
+          rolloffFactor: HO = 1
+        } = OO;
+        const QO = this.liveHowl();
+        if (null === QO) return;
+        QO.pannerAttr({
+          coneOuterAngle: kO
+        }, yO);
+        const hO = {
+          coneInnerAngle: EO,
+          coneOuterAngle: kO,
+          coneOuterGain: LO,
+          distanceModel: zO,
+          maxDistance: nO,
+          panningModel: dO,
+          refDistance: BO,
+          rolloffFactor: HO
         };
-        pY.pannerAttr(ZY, QY)
+        QO.pannerAttr(hO, yO)
       }
     }
-    const cY = new class {
+    const JO = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xY.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, oY.n.subscribe("appManagerUpdated|soundVolume", (YY => {
-          const QY = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const bY of QY) bY.setGlobalVolume(YY)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new bO.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, gO.l.subscribe("appManagerUpdated|soundVolume", (OO => {
+          const yO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const EO of yO) EO.setGlobalVolume(OO)
         }))
       }
-      play(YY, QY) {
-        var bY;
-        let vY, qY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (bY = (0, fY.d)()) || void 0 === bY ? void 0 : bY.pM,
-          BY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CY.c,
-          VY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CY.f,
-          pY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var oY;
-        (0, fY.d)() ? vY = !!Array.isArray(qY) || (0, yY.d)(qY) !== (null === (oY = (0, fY.d)()) || void 0 === oY ? void 0 : oY.pM): vY = !1;
-        const FY = (0, lY.k)(YY),
-          KY = this.loadSound(vY ? this.spatialSounds : this.stereoSounds, YY);
-        if (!vY) {
-          const YY = KY.play(pY);
-          return YY.setRelativeVolume(QY), YY
+      play(OO, yO) {
+        var EO;
+        let zO, nO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (EO = (0, VO.h)()) || void 0 === EO ? void 0 : EO.Nx,
+          dO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tO.b,
+          BO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tO.e,
+          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var gO;
+        (0, VO.h)() ? zO = !!Array.isArray(nO) || (0, HO.d)(nO) !== (null === (gO = (0, VO.h)()) || void 0 === gO ? void 0 : gO.Nx): zO = !1;
+        const wO = (0, kO.n)(OO),
+          DO = this.loadSound(zO ? this.spatialSounds : this.stereoSounds, OO);
+        if (!zO) {
+          const OO = DO.play(QO);
+          return OO.setRelativeVolume(yO), OO
         }
-        const eY = (0, fY.d)(),
-          DY = Array.isArray(qY) ? qY : eY.Xw.PD(qY),
-          GY = eY.Xw.PD(eY.pM);
-        if (!DY || ZY().sqrDist(DY, GY) > BY * BY) return rY;
-        let LY;
-        if (!pY) {
+        const UO = (0, VO.h)(),
+          RO = Array.isArray(nO) ? nO : UO.WG.oR(nO),
+          KO = UO.WG.oR(UO.Nx);
+        if (!RO || hO().sqrDist(RO, KO) > dO * dO) return ZO;
+        let FO;
+        if (!QO) {
           if (!this.spatialVoices.admit({
-              group: mY.has(FY) ? null : (0, xY.j)(YY),
-              loudness: (0, xY.g)(QY, ZY().GV(DY, GY), VY),
+              group: fO.has(wO) ? null : (0, bO.i)(OO),
+              loudness: (0, bO.f)(yO, hO().qB(RO, KO), BO),
               startMs: performance.now(),
               getDurationMs: () => {
-                var YY, QY;
-                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.getDurationMs()) && void 0 !== YY ? YY : 0
+                var OO, yO;
+                return null !== (OO = null === (yO = FO) || void 0 === yO ? void 0 : yO.getDurationMs()) && void 0 !== OO ? OO : 0
               },
               isAlive: () => {
-                var YY, QY;
-                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.isAlive()) && void 0 !== YY && YY
+                var OO, yO;
+                return null !== (OO = null === (yO = FO) || void 0 === yO ? void 0 : yO.isAlive()) && void 0 !== OO && OO
               },
               canStop: () => {
-                var YY, QY;
-                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.stopsAtOnce()) && void 0 !== YY && YY
+                var OO, yO;
+                return null !== (OO = null === (yO = FO) || void 0 === yO ? void 0 : yO.stopsAtOnce()) && void 0 !== OO && OO
               },
               stop: () => {
-                var YY;
-                null === (YY = LY) || void 0 === YY || YY.stop()
+                var OO;
+                null === (OO = FO) || void 0 === OO || OO.stop()
               }
-            })) return rY
+            })) return ZO
         }
-        return LY = KY.play(pY), LY.setRelativeVolume(QY), LY.setPannerAttr({
-          refDistance: VY
-        }), LY.setPosition([DY[0], DY[1] + HY.f.Mf * HY.f.playerEyeToHeightRatio, DY[2]]), !pY && (0, AY.j)() && (0, AY.g)(FY, YY, DY[0] - GY[0], DY[2] - GY[2]), LY
+        return FO = DO.play(QO), FO.setRelativeVolume(yO), FO.setPannerAttr({
+          refDistance: BO
+        }), FO.setPosition([RO[0], RO[1] + LO.i.Ot * LO.i.playerEyeToHeightRatio, RO[2]]), !QO && (0, cO.g)() && (0, cO.e)(wO, OO, RO[0] - KO[0], RO[2] - KO[2]), FO
       }
-      preload(YY) {
-        const QY = (0, lY.q)(YY) ? [YY] : (0, lY.w)(YY);
-        if (0 === QY.length) throw new Error(`Invalid sound name ${YY} (no sound has it or starts with it)`);
-        for (const bY of QY) this.loadSound(this.stereoSounds, bY)
+      preload(OO) {
+        const yO = (0, kO.r)(OO) ? [OO] : (0, kO.y)(OO);
+        if (0 === yO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
+        for (const EO of yO) this.loadSound(this.stereoSounds, EO)
       }
-      preloadAtIdle(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DY.d;
-        const bY = YY.filter((YY => !this.idlePreloads.has(YY)));
-        for (const HY of bY) this.idlePreloads.add(HY);
-        const lY = this.idlePreloadGeneration;
-        (0, eY.e)(bY, {
-          ...QY,
-          iQ: () => lY !== this.idlePreloadGeneration,
-          fetchFile: YY => {
-            this.idlePreloads.delete(YY);
+      preloadAtIdle(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RO.c;
+        const EO = OO.filter((OO => !this.idlePreloads.has(OO)));
+        for (const LO of EO) this.idlePreloads.add(LO);
+        const kO = this.idlePreloadGeneration;
+        (0, UO.d)(EO, {
+          ...yO,
+          xy: () => kO !== this.idlePreloadGeneration,
+          fetchFile: OO => {
+            this.idlePreloads.delete(OO);
             try {
-              return this.preload(YY), Promise.resolve()
-            } catch (QY) {
-              return Promise.reject(QY)
+              return this.preload(OO), Promise.resolve()
+            } catch (yO) {
+              return Promise.reject(yO)
             }
           }
         })
       }
-      loadSound(YY, QY) {
-        const bY = YY[QY];
-        if (bY) return bY;
-        const HY = this.makeSound(YY, QY);
-        for (const qY of null !== (vY = (0, lY.r)(QY)) && void 0 !== vY ? vY : []) {
-          var vY;
-          YY[qY] || this.makeSound(YY, qY)
+      loadSound(OO, yO) {
+        const EO = OO[yO];
+        if (EO) return EO;
+        const LO = this.makeSound(OO, yO);
+        for (const nO of null !== (zO = (0, kO.t)(yO)) && void 0 !== zO ? zO : []) {
+          var zO;
+          OO[nO] || this.makeSound(OO, nO)
         }
-        return HY
+        return LO
       }
-      makeSound(YY, QY) {
-        (0, DY.e)(QY);
-        const bY = new jY(QY, FY.d.get("soundVolume"));
-        return YY[QY] = bY, bY
+      makeSound(OO, yO) {
+        (0, RO.g)(yO);
+        const EO = new vO(yO, wO.e.get("soundVolume"));
+        return OO[yO] = EO, EO
       }
       freeSoundsAfterGame() {
-        (0, GY.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, KO.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const YY of [this.stereoSounds, this.spatialSounds])
-          for (const [QY, bY] of Object.entries(YY)) !KY.e.has((0, lY.k)(QY)) && bY.loaded() && (bY.unloadOnceIdle(), delete YY[QY])
+        for (const OO of [this.stereoSounds, this.spatialSounds])
+          for (const [yO, EO] of Object.entries(OO)) !DO.b.has((0, kO.n)(yO)) && EO.loaded() && (EO.unloadOnceIdle(), delete OO[yO])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

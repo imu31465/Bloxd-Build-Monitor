@@ -1,82 +1,82 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  42319: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      getBlockFaces: () => fY,
-      getIngameIconUrl: () => FY,
-      getItemIconUrl: () => oY,
-      getItemTextureUrl: () => CY,
-      getParticleTextureUrl: () => xY
+  41952: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      getBlockFaces: () => VO,
+      getIngameIconUrl: () => wO,
+      getItemIconUrl: () => gO,
+      getItemTextureUrl: () => tO,
+      getParticleTextureUrl: () => bO
     });
-    var lY = bY(12637),
-      HY = bY(42321),
-      vY = bY(12536),
-      qY = bY(5805);
-    const BY = new Set,
-      VY = new Set;
-    let yY = null;
+    var kO = EO(12386),
+      LO = EO(41956),
+      zO = EO(12297),
+      nO = EO(5698);
+    const dO = new Set,
+      BO = new Set;
+    let HO = null;
 
-    function pY(YY) {
-      BY.has(YY) || (BY.add(YY), VY.add(YY), yY ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${VY.size} names`, [...VY]), VY.clear(), yY = null
+    function QO(OO) {
+      dO.has(OO) || (dO.add(OO), BO.add(OO), HO ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${BO.size} names`, [...BO]), BO.clear(), HO = null
       }), 1e3))
     }
 
-    function ZY(YY, QY) {
+    function hO(OO, yO) {
       try {
-        return (0, vY.getDefaultTexture)(YY, QY).url
+        return (0, zO.getDefaultTexture)(OO, yO).url
       } catch {
-        return pY(YY), null
+        return QO(OO), null
       }
     }
 
-    function fY(YY) {
-      var QY, bY;
-      const vY = HY.n[YY];
-      if (!vY || vY.itemTexture || !vY.textureInfo) return null;
+    function VO(OO) {
+      var yO, EO;
+      const zO = LO.n[OO];
+      if (!zO || zO.itemTexture || !zO.textureInfo) return null;
       const {
-        textureInfo: BY,
-        texturePerSide: VY
-      } = vY, yY = YY => {
-        return "string" === typeof(QY = VY && Array.isArray(BY) ? BY[VY[YY]] : BY) ? ZY(QY, qY.h.BLOCK) : QY && "object" === typeof QY && "animTextures" in QY ? ZY((0, lY.k)(QY), qY.h.BLOCK) : null;
-        var QY
-      }, pY = yY(2);
-      return pY ? {
-        top: pY,
-        left: null !== (QY = yY(4)) && void 0 !== QY ? QY : pY,
-        right: null !== (bY = yY(0)) && void 0 !== bY ? bY : pY
+        textureInfo: dO,
+        texturePerSide: BO
+      } = zO, HO = OO => {
+        return "string" === typeof(yO = BO && Array.isArray(dO) ? dO[BO[OO]] : dO) ? hO(yO, nO.h.BLOCK) : yO && "object" === typeof yO && "animTextures" in yO ? hO((0, kO.k)(yO), nO.h.BLOCK) : null;
+        var yO
+      }, QO = HO(2);
+      return QO ? {
+        top: QO,
+        left: null !== (yO = HO(4)) && void 0 !== yO ? yO : QO,
+        right: null !== (EO = HO(0)) && void 0 !== EO ? EO : QO
       } : null
     }
 
-    function CY(YY) {
-      var QY;
-      const bY = HY.n[YY];
-      return ZY(null !== (QY = null === bY || void 0 === bY ? void 0 : bY.itemTexture) && void 0 !== QY ? QY : "string" === typeof(null === bY || void 0 === bY ? void 0 : bY.textureInfo) ? bY.textureInfo : YY, qY.h.ITEM)
+    function tO(OO) {
+      var yO;
+      const EO = LO.n[OO];
+      return hO(null !== (yO = null === EO || void 0 === EO ? void 0 : EO.itemTexture) && void 0 !== yO ? yO : "string" === typeof(null === EO || void 0 === EO ? void 0 : EO.textureInfo) ? EO.textureInfo : OO, nO.h.ITEM)
     }
 
-    function oY(YY) {
-      var QY, bY;
-      return HY.n[YY] ? null !== (QY = null === (bY = fY(YY)) || void 0 === bY ? void 0 : bY.top) && void 0 !== QY ? QY : CY(YY) : null
+    function gO(OO) {
+      var yO, EO;
+      return LO.n[OO] ? null !== (yO = null === (EO = VO(OO)) || void 0 === EO ? void 0 : EO.top) && void 0 !== yO ? yO : tO(OO) : null
     }
 
-    function FY(YY) {
-      return ZY(YY, qY.h.ICON)
+    function wO(OO) {
+      return hO(OO, nO.h.ICON)
     }
 
-    function xY(YY) {
+    function bO(OO) {
       try {
-        return bY(5945)(`./${YY}.png`)
+        return EO(5833)(`./${OO}.png`)
       } catch {
-        return pY(YY), null
+        return QO(OO), null
       }
     }
   },
-  42349: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY
+  41987: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => kO
     });
-    const lY = {
+    const kO = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

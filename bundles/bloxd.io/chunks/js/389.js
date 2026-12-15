@@ -1,68 +1,68 @@
 export const id = 389;
 export const ids = [389];
 export const modules = {
-  55725: (YY, QY, bY) => {
-    function lY(YY) {
-      return Math.floor(YY / 8)
+  55389: (OO, yO, EO) => {
+    function kO(OO) {
+      return Math.floor(OO / 8)
     }
 
-    function HY(YY) {
-      return 1 << YY % 8
+    function LO(OO) {
+      return 1 << OO % 8
     }
-    bY.d(QY, {
-      OptimizeIndices: () => qY
+    EO.d(yO, {
+      OptimizeIndices: () => nO
     });
-    class vY {
-      constructor(YY) {
-        this.size = YY, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class zO {
+      constructor(OO) {
+        this.size = OO, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(YY) {
-        if (YY >= this.size) throw new RangeError("Bit index out of range");
-        const QY = lY(YY),
-          bY = HY(YY);
-        return 0 !== (this._byteArray[QY] & bY)
+      get(OO) {
+        if (OO >= this.size) throw new RangeError("Bit index out of range");
+        const yO = kO(OO),
+          EO = LO(OO);
+        return 0 !== (this._byteArray[yO] & EO)
       }
-      set(YY, QY) {
-        if (YY >= this.size) throw new RangeError("Bit index out of range");
-        const bY = lY(YY),
-          vY = HY(YY);
-        QY ? this._byteArray[bY] |= vY : this._byteArray[bY] &= ~vY
+      set(OO, yO) {
+        if (OO >= this.size) throw new RangeError("Bit index out of range");
+        const EO = kO(OO),
+          zO = LO(OO);
+        yO ? this._byteArray[EO] |= zO : this._byteArray[EO] &= ~zO
       }
     }
 
-    function qY(YY) {
-      const QY = [],
-        bY = YY.length / 3;
-      for (let vY = 0; vY < bY; vY++) QY.push([YY[3 * vY], YY[3 * vY + 1], YY[3 * vY + 2]]);
-      const lY = new Map;
-      for (let vY = 0; vY < QY.length; vY++) {
-        const YY = QY[vY];
-        for (const QY of YY) {
-          let YY = lY.get(QY);
-          YY || lY.set(QY, YY = []), YY.push(vY)
+    function nO(OO) {
+      const yO = [],
+        EO = OO.length / 3;
+      for (let zO = 0; zO < EO; zO++) yO.push([OO[3 * zO], OO[3 * zO + 1], OO[3 * zO + 2]]);
+      const kO = new Map;
+      for (let zO = 0; zO < yO.length; zO++) {
+        const OO = yO[zO];
+        for (const yO of OO) {
+          let OO = kO.get(yO);
+          OO || kO.set(yO, OO = []), OO.push(zO)
         }
       }
-      const HY = new vY(bY),
-        qY = [],
-        BY = YY => {
-          const bY = [YY];
-          for (; bY.length > 0;) {
-            const YY = bY.pop();
-            if (!HY.get(YY)) {
-              HY.set(YY, !0), qY.push(QY[YY]);
-              for (const vY of QY[YY]) {
-                const YY = lY.get(vY);
-                if (!YY) return;
-                for (const QY of YY) HY.get(QY) || bY.push(QY)
+      const LO = new zO(EO),
+        nO = [],
+        dO = OO => {
+          const EO = [OO];
+          for (; EO.length > 0;) {
+            const OO = EO.pop();
+            if (!LO.get(OO)) {
+              LO.set(OO, !0), nO.push(yO[OO]);
+              for (const zO of yO[OO]) {
+                const OO = kO.get(zO);
+                if (!OO) return;
+                for (const yO of OO) LO.get(yO) || EO.push(yO)
               }
             }
           }
         };
-      for (let vY = 0; vY < bY; vY++) HY.get(vY) || BY(vY);
-      let VY = 0;
-      for (const vY of qY) YY[VY++] = vY[0], YY[VY++] = vY[1], YY[VY++] = vY[2]
+      for (let zO = 0; zO < EO; zO++) LO.get(zO) || dO(zO);
+      let BO = 0;
+      for (const zO of nO) OO[BO++] = zO[0], OO[BO++] = zO[1], OO[BO++] = zO[2]
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -2,17 +2,17 @@
  "context": {
   "module": "bloxd_wasm_workers_bg",
   "environment": "bloxd.io",
-  "build": "v5qzeo.0542a4bb",
-  "url": "https://bloxd.io/static/media/bloxd_wasm_workers_bg.d15423f479801d32c7e5.wasm",
-  "sha256": "09ce7ac5f10604816afc4d1c358e313dc81cc176bea6b865bd32d2f5e6919482",
-  "analyzed_at": "2026-12-15T07:40:47+09:00",
+  "build": "bgtm8b.a4ed267c",
+  "url": "https://bloxd.io/static/media/bloxd_wasm_workers_bg.a92e78445250d55569d9.wasm",
+  "sha256": "78e1798ff8cad3c813c01d2e763ae3692b37819667193fb6e257a27f1089b18c",
+  "analyzed_at": "2026-12-15T20:42:33+09:00",
   "referenced_by": "178.js"
  },
  "facts": {
   "schema": 1,
   "header": {
    "version": 1,
-   "size": 222769
+   "size": 222745
   },
   "sections": [
    {
@@ -77,7 +77,7 @@
    {
     "id": 11,
     "name": "data",
-    "bytes": 10378,
+    "bytes": 10354,
     "count": 10
    },
    {
@@ -133,36 +133,36 @@
   },
   "imports": [
    {
-    "module": "Uu3Z",
-    "name": "Kqm3",
+    "module": "duXW",
+    "name": "V0tO",
     "kind": "func",
     "index": 0,
     "type": "(i32) -> ()"
    },
    {
-    "module": "Uu3Z",
-    "name": "sexM",
+    "module": "duXW",
+    "name": "jvqI",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "Uu3Z",
-    "name": "pW2W",
+    "module": "duXW",
+    "name": "SGkI",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "Uu3Z",
-    "name": "BC40",
+    "module": "duXW",
+    "name": "fGxm",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "Uu3Z",
-    "name": "j36K",
+    "module": "duXW",
+    "name": "PrFZ",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -170,34 +170,46 @@
   ],
   "exports": [
    {
-    "name": "XzqE",
+    "name": "kAzs",
     "kind": "func",
-    "index": 157,
-    "type": "(i32 i32 i32) -> ()"
-   },
-   {
-    "name": "XM76",
-    "kind": "func",
-    "index": 102,
+    "index": 151,
     "type": "() -> (i32)"
    },
    {
-    "name": "CALV",
+    "name": "Y6Q0",
     "kind": "func",
-    "index": 55,
+    "index": 176,
     "type": "() -> (i32)"
    },
    {
-    "name": "WMVn",
+    "name": "LqZF",
     "kind": "func",
-    "index": 133,
+    "index": 134,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "NbXK",
+    "name": "I3NO",
     "kind": "func",
-    "index": 143,
-    "type": "(i32 i32) -> (i32)"
+    "index": 130,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "G67A",
+    "kind": "func",
+    "index": 121,
+    "type": "(i32) -> ()"
+   },
+   {
+    "name": "AOP7",
+    "kind": "global",
+    "index": 2,
+    "type": ""
+   },
+   {
+    "name": "XOWI",
+    "kind": "func",
+    "index": 44,
+    "type": "() -> (i32)"
    },
    {
     "name": "memory",
@@ -206,166 +218,154 @@
     "type": ""
    },
    {
-    "name": "g3Xg",
-    "kind": "func",
-    "index": 132,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "Xeqa",
-    "kind": "func",
-    "index": 151,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "IEIg",
-    "kind": "func",
-    "index": 146,
-    "type": "() -> (i32 i32)"
-   },
-   {
-    "name": "ZX4d",
-    "kind": "func",
-    "index": 106,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "JLzO",
-    "kind": "func",
-    "index": 15,
-    "type": "(i32 i32 i32) -> ()"
-   },
-   {
-    "name": "F4l2",
-    "kind": "func",
-    "index": 62,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "XKsY",
-    "kind": "func",
-    "index": 145,
-    "type": "(i32 i32 i32) -> (i32 i32)"
-   },
-   {
-    "name": "O5mx",
-    "kind": "func",
-    "index": 176,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "jv12",
-    "kind": "func",
-    "index": 131,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "IzEY",
-    "kind": "func",
-    "index": 110,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "H0tl",
-    "kind": "func",
-    "index": 77,
-    "type": "(i32 i32) -> ()"
-   },
-   {
-    "name": "dG9q",
-    "kind": "func",
-    "index": 44,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "MmfP",
+    "name": "H6UZ",
     "kind": "func",
     "index": 135,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "zG50",
-    "kind": "func",
-    "index": 134,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "L3fb",
+    "name": "wGJm",
     "kind": "func",
     "index": 142,
     "type": "() -> ()"
    },
    {
-    "name": "fhBJ",
+    "name": "vgnk",
     "kind": "func",
-    "index": 142,
-    "type": "() -> ()"
+    "index": 77,
+    "type": "(i32 i32) -> ()"
    },
    {
-    "name": "FCjv",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "vFQZ",
+    "name": "H23I",
     "kind": "func",
-    "index": 130,
+    "index": 131,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "RrEl",
+    "name": "WbsS",
     "kind": "func",
-    "index": 174,
-    "type": "(i32) -> ()"
+    "index": 55,
+    "type": "() -> (i32)"
    },
    {
-    "name": "KmMF",
-    "kind": "func",
-    "index": 5,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "cn3d",
-    "kind": "func",
-    "index": 121,
-    "type": "(i32) -> ()"
-   },
-   {
-    "name": "ROI8",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "f1Md",
+    "name": "V3WY",
     "kind": "func",
     "index": 98,
     "type": "(i32 i32) -> ()"
    },
    {
-    "name": "SFNT",
-    "kind": "func",
-    "index": 144,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "C5un",
-    "kind": "func",
-    "index": 173,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "Quru",
+    "name": "VPDc",
     "kind": "func",
     "index": 118,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "OqtJ",
+    "name": "AI3n",
     "kind": "func",
     "index": 123,
     "type": "(f64) -> (i32)"
+   },
+   {
+    "name": "O42b",
+    "kind": "func",
+    "index": 106,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "wrkY",
+    "kind": "func",
+    "index": 145,
+    "type": "(i32 i32 i32) -> (i32 i32)"
+   },
+   {
+    "name": "fHgR",
+    "kind": "func",
+    "index": 62,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "iuMH",
+    "kind": "func",
+    "index": 173,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "RMV3",
+    "kind": "func",
+    "index": 157,
+    "type": "(i32 i32 i32) -> ()"
+   },
+   {
+    "name": "s8g0",
+    "kind": "func",
+    "index": 142,
+    "type": "() -> ()"
+   },
+   {
+    "name": "ou4j",
+    "kind": "func",
+    "index": 5,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "ILv6",
+    "kind": "func",
+    "index": 133,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "B84W",
+    "kind": "func",
+    "index": 15,
+    "type": "(i32 i32 i32) -> ()"
+   },
+   {
+    "name": "hL2X",
+    "kind": "func",
+    "index": 102,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "JRau",
+    "kind": "func",
+    "index": 144,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "ntIR",
+    "kind": "func",
+    "index": 143,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "g9lk",
+    "kind": "func",
+    "index": 110,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "qmvA",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "xjOi",
+    "kind": "func",
+    "index": 174,
+    "type": "(i32) -> ()"
+   },
+   {
+    "name": "TZBJ",
+    "kind": "func",
+    "index": 132,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "mrzm",
+    "kind": "func",
+    "index": 146,
+    "type": "() -> (i32 i32)"
    }
   ],
   "globals": [
@@ -379,13 +379,13 @@
     "index": 1,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1059528"
+    "init": "i32.const 1059504"
    },
    {
     "index": 2,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1059744"
+    "init": "i32.const 1059728"
    }
   ],
   "memories": [
@@ -415,56 +415,56 @@
   },
   "data": {
    "segments": 10,
-   "bytes": 10288,
+   "bytes": 10264,
    "details": [
     {
      "mode": 0,
      "offset": "i32.const 1048576",
-     "bytes": 2461
+     "bytes": 2437
     },
     {
      "mode": 0,
-     "offset": "i32.const 1051048",
+     "offset": "i32.const 1051024",
      "bytes": 2865
     },
     {
      "mode": 0,
-     "offset": "i32.const 1054044",
+     "offset": "i32.const 1054020",
      "bytes": 353
     },
     {
      "mode": 0,
-     "offset": "i32.const 1054408",
+     "offset": "i32.const 1054384",
      "bytes": 193
     },
     {
      "mode": 0,
-     "offset": "i32.const 1054612",
+     "offset": "i32.const 1054588",
      "bytes": 2493
     },
     {
      "mode": 0,
-     "offset": "i32.const 1057120",
+     "offset": "i32.const 1057096",
      "bytes": 281
     },
     {
      "mode": 0,
-     "offset": "i32.const 1057412",
+     "offset": "i32.const 1057388",
      "bytes": 553
     },
     {
      "mode": 0,
-     "offset": "i32.const 1057974",
+     "offset": "i32.const 1057950",
      "bytes": 911
     },
     {
      "mode": 0,
-     "offset": "i32.const 1058896",
+     "offset": "i32.const 1058872",
      "bytes": 167
     },
     {
      "mode": 0,
-     "offset": "i32.const 1059518",
+     "offset": "i32.const 1059494",
      "bytes": 11
     }
    ],
@@ -1166,7 +1166,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "8106fe15401e884e.833",
+   "module_name": "afdb1248fb80823a.833",
    "producers": {}
   },
   "strings": [
@@ -1185,10 +1185,6 @@
    {
     "len": 145,
     "text": "resumesteerdepenetrationRisechunkHashmeshLightchunkIngestblockEditsmovementTicknetReadnetSendcoreFramereplaySteplightComputebloxd-wasm debug trap"
-   },
-   {
-    "len": 101,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs"
    },
    {
     "len": 96,
@@ -1221,6 +1217,10 @@
    {
     "len": 76,
     "text": "assertion failed: blk.len() == att.len() && queue.len().is_power_of_two() &&"
+   },
+   {
+    "len": 75,
+    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/string.rs"
    },
    {
     "len": 74,
@@ -1263,8 +1263,8 @@
     "text": "4 mat_colour values, not 3 per mat_colour_set entry ("
    },
    {
-    "len": 52,
-    "text": "cannot modify the panic hook from a panicking thread"
+    "len": 53,
+    "text": "cannot modify the panic hook from a panicking thread|"
    },
    {
     "len": 46,
@@ -1416,15 +1416,6 @@
  },
  "history": [
   {
-   "build": "c6caxy.bad429cd",
-   "at": "2026-12-08T00:21:57+09:00",
-   "size": 222024,
-   "sha256": "4d497318d56ea064",
-   "functions": 173,
-   "exports": 33,
-   "imports": 5
-  },
-  {
    "build": "0b7cto.2022fe5f",
    "at": "2026-12-08T03:48:57+09:00",
    "size": 222024,
@@ -1519,6 +1510,15 @@
    "at": "2026-12-15T07:40:47+09:00",
    "size": 222769,
    "sha256": "09ce7ac5f1060481",
+   "functions": 173,
+   "exports": 33,
+   "imports": 5
+  },
+  {
+   "build": "bgtm8b.a4ed267c",
+   "at": "2026-12-15T20:42:33+09:00",
+   "size": 222745,
+   "sha256": "78e1798ff8cad3c8",
    "functions": 173,
    "exports": 33,
    "imports": 5

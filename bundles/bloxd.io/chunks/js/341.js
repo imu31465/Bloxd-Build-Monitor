@@ -1,35 +1,35 @@
 export const id = 341;
 export const ids = [341];
 export const modules = {
-  43704: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      ShaderPackCategory: () => wY
+  43402: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      ShaderPackCategory: () => mO
     });
-    var lY = bY(64),
-      HY = bY(1900),
-      vY = bY(1517),
-      qY = bY(105),
-      BY = bY(9432),
-      VY = bY(1033),
-      yY = bY(5508),
-      pY = bY(9471),
-      ZY = bY(9456),
-      fY = bY(5536),
-      CY = bY(9465),
-      oY = bY(5542),
-      FY = bY(9379),
-      xY = bY(9493),
-      KY = bY(43707),
-      eY = bY(9424),
-      DY = bY(43721),
-      GY = bY(43715),
-      AY = bY(43724),
-      LY = bY(1932),
-      mY = bY(1115),
-      PY = bY(43732),
-      rY = bY(38233),
-      jY = bY(1418);
-    const cY = {
+    var kO = EO(58),
+      LO = EO(1768),
+      zO = EO(1358),
+      nO = EO(92),
+      dO = EO(9164),
+      BO = EO(922),
+      HO = EO(5386),
+      QO = EO(9204),
+      hO = EO(9186),
+      VO = EO(5411),
+      tO = EO(9195),
+      gO = EO(5416),
+      wO = EO(9098),
+      bO = EO(9224),
+      DO = EO(43405),
+      UO = EO(9151),
+      RO = EO(43418),
+      KO = EO(43413),
+      cO = EO(43423),
+      FO = EO(1787),
+      fO = EO(999),
+      GO = EO(43428),
+      ZO = EO(37932),
+      vO = EO(1265);
+    const JO = {
       none: "settings.shader_pack_preset.none",
       low: "settings.shader_pack_preset.low",
       high: "settings.shader_pack_preset.high",
@@ -37,173 +37,173 @@ export const modules = {
       custom: "settings.shader_pack_preset.custom"
     };
 
-    function hY(YY) {
-      return null !== YY && void 0 === YY.preset ? YY : null
+    function pO(OO) {
+      return null !== OO && void 0 === OO.preset ? OO : null
     }
 
-    function wY(YY) {
-      var QY;
+    function mO(OO) {
+      var yO;
       let {
-        setApplySettingsCallback: bY
-      } = YY;
+        setApplySettingsCallback: EO
+      } = OO;
       const {
-        t: wY
-      } = (0, vY.B)(), dY = (0, DY.h)(), [gY, zY] = (0, lY.useState)(null), [iY, uY] = (0, lY.useState)(null), [OY, WY] = (0, lY.useState)(null), [tY, EY] = (0, lY.useState)(null), [UY] = (0, lY.useState)(VY.l), [NY, IY] = (0, lY.useState)(!1), [sY, nY] = (0, lY.useState)(!0), [MY, aY] = (0, lY.useState)(!1), XY = (0, mY.e)(), [TY, RY] = (0, lY.useState)(null), {
-        loading: SY,
-        error: JY,
-        setError: kY,
-        onFiles: YQ
-      } = (0, eY.f)((async YY => {
-        const QY = await (0, BY.loadPageShaderPackCompiler)();
-        if (!QY) return void kY(wY("shaderPack:compilerUnavailable"));
-        WY(QY);
-        const bY = (0, pY.toStoredShaderPack)(YY, await (0, ZY.j)(QY, YY.files));
-        (0, oY.noteShaderPackChosen)(), await (0, pY.saveShaderPack)(bY, QY) ? (uY(null), zY(bY), QQ(gY, bY, QY)) : kY(wY("shaderPack:saveFailed"))
+        t: mO
+      } = (0, zO.B)(), jO = (0, RO.g)(), [sO, oO] = (0, kO.useState)(null), [iO, lO] = (0, kO.useState)(null), [TO, uO] = (0, kO.useState)(null), [qO, xO] = (0, kO.useState)(null), [NO] = (0, kO.useState)(BO.i), [IO, YO] = (0, kO.useState)(!1), [XO, aO] = (0, kO.useState)(!0), [CO, PO] = (0, kO.useState)(!1), rO = (0, fO.e)(), [WO, AO] = (0, kO.useState)(null), {
+        loading: eO,
+        error: SO,
+        setError: MO,
+        onFiles: Oy
+      } = (0, UO.e)((async OO => {
+        const yO = await (0, dO.loadPageShaderPackCompiler)();
+        if (!yO) return void MO(mO("shaderPack:compilerUnavailable"));
+        uO(yO);
+        const EO = (0, QO.toStoredShaderPack)(OO, await (0, hO.j)(yO, OO.files));
+        (0, gO.noteShaderPackChosen)(), await (0, QO.saveShaderPack)(EO, yO) ? (lO(null), oO(EO), yy(sO, EO, yO)) : MO(mO("shaderPack:saveFailed"))
       }));
 
-      function QQ(YY, QY, lY) {
-        (0, GY.g)(YY, QY, (0, yY.c)(), lY) && ((0, yY.g)(), bY(xY.o))
+      function yy(OO, yO, kO) {
+        (0, KO.c)(OO, yO, (0, HO.e)(), kO) && ((0, HO.h)(), EO(bO.l))
       }
-      async function bQ(YY, QY) {
-        nY(!0), RY(YY), kY(null), (0, oY.noteShaderPackChosen)();
+      async function Ey(OO, yO) {
+        aO(!0), AO(OO), MO(null), (0, gO.noteShaderPackChosen)();
         try {
-          await QY()
-        } catch (bY) {
-          console.error("Failed to change the shader pack", bY), kY(wY("shaderPack:unexpectedError"))
+          await yO()
+        } catch (EO) {
+          console.error("Failed to change the shader pack", EO), MO(mO("shaderPack:unexpectedError"))
         } finally {
-          nY(!1), RY(null)
+          aO(!1), AO(null)
         }
-      }(0, lY.useEffect)((() => {
-        let YY = !1;
+      }(0, kO.useEffect)((() => {
+        let OO = !1;
         return async function() {
-          const QY = (0, qY.hasUsableWebGpuAdapter)(),
-            [bY, lY] = await Promise.all([(0, fY.g)(), (0, pY.loadOwnShaderPack)()]);
-          if (YY) return;
-          zY(bY), uY(lY), aY(!0), nY(!1);
-          const HY = null !== bY ? (0, BY.loadPageShaderPackCompiler)() : null,
-            vY = await QY;
-          if (YY) return;
-          EY(vY), vY || (0, rY.d)().then((QY => {
-            YY || IY(QY)
+          const yO = (0, nO.hasUsableWebGpuAdapter)(),
+            [EO, kO] = await Promise.all([(0, VO.h)(), (0, QO.loadOwnShaderPack)()]);
+          if (OO) return;
+          oO(EO), lO(kO), PO(!0), aO(!1);
+          const LO = null !== EO ? (0, dO.loadPageShaderPackCompiler)() : null,
+            zO = await yO;
+          if (OO) return;
+          xO(zO), zO || (0, ZO.c)().then((yO => {
+            OO || YO(yO)
           }));
-          const VY = await HY;
-          if (YY) return;
-          if (WY(VY), null === bY || null === VY) return;
-          const yY = await (0, CY.withCurrentPreset)(bY, VY),
-            oY = vY && !(0, mY.e)() && (0, pY.shaderPackNeedsCheck)(yY, VY) ? await (0, ZY.f)(yY, VY) : yY;
-          YY || oY === bY || zY((YY => YY === bY ? oY : YY))
-        }().catch((QY => {
-          console.error("Failed to load the stored shader pack", QY), YY || kY(wY("shaderPack:unexpectedError"))
+          const BO = await LO;
+          if (OO) return;
+          if (uO(BO), null === EO || null === BO) return;
+          const HO = await (0, tO.withCurrentPreset)(EO, BO),
+            gO = zO && !(0, fO.e)() && (0, QO.shaderPackNeedsCheck)(HO, BO) ? await (0, hO.f)(HO, BO) : HO;
+          OO || gO === EO || oO((OO => OO === EO ? gO : OO))
+        }().catch((yO => {
+          console.error("Failed to load the stored shader pack", yO), OO || MO(mO("shaderPack:unexpectedError"))
         })).finally((() => {
-          YY || (nY(!1), aY(!1))
+          OO || (aO(!1), PO(!1))
         })), () => {
-          YY = !0
+          OO = !0
         }
       }), []);
-      const lQ = null !== TY && void 0 !== TY ? TY : sY ? null : (0, GY.j)(gY),
-        HQ = hY(gY),
-        vQ = null !== HQ && void 0 !== HQ ? HQ : iY,
-        qQ = {
-          checking: MY,
-          webGpuUsable: tY,
-          changePending: (0, yY.c)(),
-          compiler: OY,
-          t: wY
+      const ky = null !== WO && void 0 !== WO ? WO : XO ? null : (0, KO.d)(sO),
+        Ly = pO(sO),
+        zy = null !== Ly && void 0 !== Ly ? Ly : iO,
+        ny = {
+          checking: CO,
+          webGpuUsable: qO,
+          changePending: (0, HO.e)(),
+          compiler: TO,
+          t: mO
         };
-      return (0, jY.jsxs)("div", {
+      return (0, vO.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, jY.jsx)("div", {
+        children: [(0, vO.jsx)("div", {
           className: "ShaderPackIntro",
-          children: wY("shaderPack:intro")
-        }), (0, jY.jsx)(KY.e, {
-          value: lQ,
-          onChange: function(YY) {
-            const QY = (0, GY.j)(gY);
-            YY !== QY && ("custom" === YY && null === iY || (0, LY.reportAnalyticsClick)({
-              id: cY[YY],
-              value: QY
-            }), "custom" !== YY ? function(YY) {
-              bQ(YY, (async () => {
-                let QY = OY,
-                  bY = null;
-                if ("none" !== YY) {
-                  if (QY = await (0, BY.loadPageShaderPackCompiler)(), !QY) return void kY(wY("shaderPack:compilerUnavailable"));
-                  WY(QY);
-                  const lY = await (0, CY.loadShaderPackPreset)(YY);
-                  bY = (0, CY.toStoredPreset)(lY, await (0, ZY.j)(QY, lY.files, YY), YY)
+          children: mO("shaderPack:intro")
+        }), (0, vO.jsx)(DO.e, {
+          value: ky,
+          onChange: function(OO) {
+            const yO = (0, KO.d)(sO);
+            OO !== yO && ("custom" === OO && null === iO || (0, FO.reportAnalyticsClick)({
+              id: JO[OO],
+              value: yO
+            }), "custom" !== OO ? function(OO) {
+              Ey(OO, (async () => {
+                let yO = TO,
+                  EO = null;
+                if ("none" !== OO) {
+                  if (yO = await (0, dO.loadPageShaderPackCompiler)(), !yO) return void MO(mO("shaderPack:compilerUnavailable"));
+                  uO(yO);
+                  const kO = await (0, tO.loadShaderPackPreset)(OO);
+                  EO = (0, tO.toStoredPreset)(kO, await (0, hO.j)(yO, kO.files, OO), OO)
                 }
-                if (!await (0, pY.switchShaderPack)(bY, QY)) return void kY(wY("shaderPack:saveFailed"));
-                "low" === YY && (0, oY.noteLowPresetChosen)();
-                const lY = hY(gY);
-                null !== lY && uY(lY), zY(bY), QQ(XY ? null : gY, bY, QY)
+                if (!await (0, QO.switchShaderPack)(EO, yO)) return void MO(mO("shaderPack:saveFailed"));
+                "low" === OO && (0, gO.noteLowPresetChosen)();
+                const kO = pO(sO);
+                null !== kO && lO(kO), oO(EO), yy(rO ? null : sO, EO, yO)
               }))
-            }(YY) : null !== iY ? bQ("custom", (async () => {
-              const YY = null !== OY && void 0 !== OY ? OY : await (0, BY.loadPageShaderPackCompiler)();
-              WY(YY);
-              const QY = await (0, pY.restoreOwnShaderPack)(YY);
-              if (null !== QY) {
-                if (uY(null), zY(QY), QQ(gY, QY, YY), tY && null !== YY && (0, pY.shaderPackNeedsCheck)(QY, YY)) {
-                  aY(!0);
+            }(OO) : null !== iO ? Ey("custom", (async () => {
+              const OO = null !== TO && void 0 !== TO ? TO : await (0, dO.loadPageShaderPackCompiler)();
+              uO(OO);
+              const yO = await (0, QO.restoreOwnShaderPack)(OO);
+              if (null !== yO) {
+                if (lO(null), oO(yO), yy(sO, yO, OO), qO && null !== OO && (0, QO.shaderPackNeedsCheck)(yO, OO)) {
+                  PO(!0);
                   try {
-                    const bY = await (0, ZY.f)(QY, YY);
-                    zY((YY => YY === QY ? bY : YY))
+                    const EO = await (0, hO.f)(yO, OO);
+                    oO((OO => OO === yO ? EO : OO))
                   } finally {
-                    aY(!1)
+                    PO(!1)
                   }
                 }
-              } else kY(wY("shaderPack:saveFailed"))
-            })) : dY(FY.O))
+              } else MO(mO("shaderPack:saveFailed"))
+            })) : jO(wO.V))
           },
-          busy: sY || SY,
-          presetsDisabled: MY || !0 !== tY,
-          onlyNone: XY,
-          ownPackName: null !== (QY = null === vQ || void 0 === vQ ? void 0 : vQ.manifest.name) && void 0 !== QY ? QY : null,
-          t: wY
-        }), XY ? (0, jY.jsx)("div", {
+          busy: XO || eO,
+          presetsDisabled: CO || !0 !== qO,
+          onlyNone: rO,
+          ownPackName: null !== (yO = null === zy || void 0 === zy ? void 0 : zy.manifest.name) && void 0 !== yO ? yO : null,
+          t: mO
+        }), rO ? (0, vO.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: wY(null !== gY ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === tY && (0, jY.jsx)("div", {
+          children: mO(null !== sO ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === qO && (0, vO.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: wY(UY ? "shaderPack:needsWebGpuDisabledUntilRestart" : NY ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== JY && (0, jY.jsxs)("div", {
+          children: mO(NO ? "shaderPack:needsWebGpuDisabledUntilRestart" : IO ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== SO && (0, vO.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [wY("general:error"), ": ", JY]
-        }), (0, CY.isShaderPackPreset)(lQ) && !XY && (0, jY.jsx)("div", {
+          children: [mO("general:error"), ": ", SO]
+        }), (0, tO.isShaderPackPreset)(ky) && !rO && (0, vO.jsx)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: (null === gY || void 0 === gY ? void 0 : gY.preset) === lQ && null === TY ? (0, jY.jsx)(AY.e, {
-            stored: gY,
-            ...qQ
-          }) : (0, jY.jsx)("div", {
+          children: (null === sO || void 0 === sO ? void 0 : sO.preset) === ky && null === WO ? (0, vO.jsx)(cO.b, {
+            stored: sO,
+            ...ny
+          }) : (0, vO.jsx)("div", {
             className: "ShaderPackStatus",
-            children: wY("shaderPack:statusChecking")
+            children: mO("shaderPack:statusChecking")
           })
-        }), (0, jY.jsx)(DY.e, {
-          to: FY.O,
+        }), (0, vO.jsx)(RO.d, {
+          to: wO.V,
           className: "ShaderPackBrowseLink",
-          children: (0, jY.jsx)(HY.n, {
+          children: (0, vO.jsx)(LO.j, {
             className: "ShaderPackBrowseButton",
-            children: wY("shaderPackListing:browse")
+            children: mO("shaderPackListing:browse")
           })
-        }), vQ && (0, jY.jsx)(PY.b, {
-          pack: vQ,
-          keptAside: null === HQ,
-          removeDisabled: sY || SY,
-          fN: function() {
-            return bQ(null, (async () => {
-              if (null === hY(gY)) return await (0, pY.forgetOwnShaderPack)(), void uY(null);
-              await (0, pY.removeShaderPack)(), zY(null), QQ(XY ? null : gY, null, OY)
+        }), zy && (0, vO.jsx)(GO.d, {
+          pack: zy,
+          keptAside: null === Ly,
+          removeDisabled: XO || eO,
+          pT: function() {
+            return Ey(null, (async () => {
+              if (null === pO(sO)) return await (0, QO.forgetOwnShaderPack)(), void lO(null);
+              await (0, QO.removeShaderPack)(), oO(null), yy(rO ? null : sO, null, TO)
             }))
           },
-          paused: XY,
-          ...qQ
-        }), (0, jY.jsx)(eY.e, {
-          busy: sY || SY || MY,
-          disabled: sY || SY || MY || !0 !== tY || XY,
-          onFiles: YQ
+          paused: rO,
+          ...ny
+        }), (0, vO.jsx)(UO.d, {
+          busy: XO || eO || CO,
+          disabled: XO || eO || CO || !0 !== qO || rO,
+          onFiles: Oy
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

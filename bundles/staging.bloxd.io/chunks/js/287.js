@@ -1,14 +1,14 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  38762: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => gY,
-      f: () => dY,
-      g: () => wY
+  38456: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => sO,
+      f: () => jO,
+      g: () => mO
     });
-    var lY = bY(38764);
-    const HY = {
+    var kO = EO(38462);
+    const LO = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      vY = {
+      zO = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,373 +28,373 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      qY = 1048576,
-      BY = "is not a binary glTF 2.0 file",
-      VY = "loads data from outside the file",
-      yY = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      pY = {
+      nO = 1048576,
+      dO = "is not a binary glTF 2.0 file",
+      BO = "loads data from outside the file",
+      HO = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      QO = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      ZY = {
+      hO = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      fY = {
+      VO = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: ZY,
-        TEXCOORD_2: ZY,
-        TEXCOORD_3: ZY,
-        TEXCOORD_4: ZY,
-        TEXCOORD_5: ZY
+        TEXCOORD_1: hO,
+        TEXCOORD_2: hO,
+        TEXCOORD_3: hO,
+        TEXCOORD_4: hO,
+        TEXCOORD_5: hO
       },
-      CY = new Set(lY.h.map((YY => {
-        let [QY] = YY;
-        return QY
+      tO = new Set(kO.g.map((OO => {
+        let [yO] = OO;
+        return yO
       }))),
-      oY = {
+      gO = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      FY = 5126;
+      wO = 5126;
 
-    function xY(YY) {
-      return YY.toLocaleString("en-US")
+    function bO(OO) {
+      return OO.toLocaleString("en-US")
     }
 
-    function KY(YY, QY, bY) {
-      return YY > QY ? `has ${xY(YY)} ${bY} (the limit is ${xY(QY)})` : null
+    function DO(OO, yO, EO) {
+      return OO > yO ? `has ${bO(OO)} ${EO} (the limit is ${bO(yO)})` : null
     }
 
-    function eY(YY, QY) {
-      return Number.isInteger(YY) && YY >= 0 && YY < (null !== QY && void 0 !== QY ? QY : 0)
+    function UO(OO, yO) {
+      return Number.isInteger(OO) && OO >= 0 && OO < (null !== yO && void 0 !== yO ? yO : 0)
     }
 
-    function DY(YY) {
-      return Number.isInteger(YY) && YY >= 0
+    function RO(OO) {
+      return Number.isInteger(OO) && OO >= 0
     }
 
-    function GY(YY, QY) {
-      return void 0 !== YY && (!Array.isArray(YY) || YY.length > QY)
+    function KO(OO, yO) {
+      return void 0 !== OO && (!Array.isArray(OO) || OO.length > yO)
     }
 
-    function AY(YY, QY) {
-      return "object" === typeof YY && null !== YY && Object.keys(YY).length > QY
+    function cO(OO, yO) {
+      return "object" === typeof OO && null !== OO && Object.keys(OO).length > yO
     }
 
-    function LY(YY) {
-      var QY;
-      return `${YY.normalized?"normalized ":""}${null!==(QY=lY.g[YY.componentType])&&void 0!==QY?QY:YY.componentType} ${YY.type}`
+    function FO(OO) {
+      var yO;
+      return `${OO.normalized?"normalized ":""}${null!==(yO=kO.f[OO.componentType])&&void 0!==yO?yO:OO.componentType} ${OO.type}`
     }
 
-    function mY(YY) {
-      const QY = QY => {
-        var bY;
-        return null !== (bY = YY[QY]) && void 0 !== bY ? bY : -1
+    function fO(OO) {
+      const yO = yO => {
+        var EO;
+        return null !== (EO = OO[yO]) && void 0 !== EO ? EO : -1
       };
-      return 255 === QY(0) && 216 === QY(1) ? "JPEG" : 82 === QY(0) && 73 === QY(1) && 87 === QY(8) && 69 === QY(9) ? "WebP" : 171 === QY(0) && 75 === QY(1) && 84 === QY(2) && 88 === QY(3) ? "KTX2" : "non-PNG"
+      return 255 === yO(0) && 216 === yO(1) ? "JPEG" : 82 === yO(0) && 73 === yO(1) && 87 === yO(8) && 69 === yO(9) ? "WebP" : 171 === yO(0) && 75 === yO(1) && 84 === yO(2) && 88 === yO(3) ? "KTX2" : "non-PNG"
     }
 
-    function PY(YY) {
-      return YY.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((QY, bY) => YY[bY] === QY)) && 73 === YY[12] && 72 === YY[13] && 68 === YY[14] && 82 === YY[15]
+    function GO(OO) {
+      return OO.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((yO, EO) => OO[EO] === yO)) && 73 === OO[12] && 72 === OO[13] && 68 === OO[14] && 82 === OO[15]
     }
 
-    function rY(YY) {
-      return /^[aeiou]/i.test(YY) ? `an ${YY}` : `a ${YY}`
+    function ZO(OO) {
+      return /^[aeiou]/i.test(OO) ? `an ${OO}` : `a ${OO}`
     }
 
-    function jY(YY) {
-      const QY = YY.byteStride;
-      return void 0 === QY || Number.isInteger(QY) && QY >= 4 && QY <= 252 && QY % 4 === 0
+    function vO(OO) {
+      const yO = OO.byteStride;
+      return void 0 === yO || Number.isInteger(yO) && yO >= 4 && yO <= 252 && yO % 4 === 0
     }
 
-    function cY(YY, QY, bY) {
-      var lY, HY;
-      const vY = null === (lY = YY.bufferViews) || void 0 === lY ? void 0 : lY[bY];
-      if (!vY || !QY || 0 !== vY.buffer) return null;
-      const qY = null !== (HY = vY.byteOffset) && void 0 !== HY ? HY : 0;
-      return !DY(qY) || !DY(vY.byteLength) || qY + vY.byteLength > QY.byteLength ? null : QY.subarray(qY, qY + vY.byteLength)
+    function JO(OO, yO, EO) {
+      var kO, LO;
+      const zO = null === (kO = OO.bufferViews) || void 0 === kO ? void 0 : kO[EO];
+      if (!zO || !yO || 0 !== zO.buffer) return null;
+      const nO = null !== (LO = zO.byteOffset) && void 0 !== LO ? LO : 0;
+      return !RO(nO) || !RO(zO.byteLength) || nO + zO.byteLength > yO.byteLength ? null : yO.subarray(nO, nO + zO.byteLength)
     }
 
-    function hY(YY, QY) {
-      var bY, HY, vY;
-      const qY = lY.q[QY.type],
-        BY = lY.e[QY.componentType];
-      if (!qY || !BY || !Number.isInteger(QY.count) || QY.count < 0) return !1;
-      if (void 0 === QY.bufferView) return !0;
-      const VY = null === (bY = YY.bufferViews) || void 0 === bY ? void 0 : bY[QY.bufferView],
-        yY = null !== (HY = QY.byteOffset) && void 0 !== HY ? HY : 0;
-      if (!VY || !DY(yY) || yY % BY !== 0) return !1;
-      const pY = qY * BY,
-        ZY = null !== (vY = VY.byteStride) && void 0 !== vY ? vY : pY;
-      if (ZY < pY) return !1;
-      return (0 === QY.count ? 0 : yY + ZY * (QY.count - 1) + pY) <= VY.byteLength
+    function pO(OO, yO) {
+      var EO, LO, zO;
+      const nO = kO.r[yO.type],
+        dO = kO.b[yO.componentType];
+      if (!nO || !dO || !Number.isInteger(yO.count) || yO.count < 0) return !1;
+      if (void 0 === yO.bufferView) return !0;
+      const BO = null === (EO = OO.bufferViews) || void 0 === EO ? void 0 : EO[yO.bufferView],
+        HO = null !== (LO = yO.byteOffset) && void 0 !== LO ? LO : 0;
+      if (!BO || !RO(HO) || HO % dO !== 0) return !1;
+      const QO = nO * dO,
+        hO = null !== (zO = BO.byteStride) && void 0 !== zO ? zO : QO;
+      if (hO < QO) return !1;
+      return (0 === yO.count ? 0 : HO + hO * (yO.count - 1) + QO) <= BO.byteLength
     }
 
-    function wY(YY) {
-      return YY > HY.fileBytes ? `is ${(YY/qY).toFixed(1)} MiB (the limit is ${HY.fileBytes/qY} MiB)` : null
+    function mO(OO) {
+      return OO > LO.fileBytes ? `is ${(OO/nO).toFixed(1)} MiB (the limit is ${LO.fileBytes/nO} MiB)` : null
     }
 
-    function dY(YY, QY) {
+    function jO(OO, yO) {
       try {
-        return function(YY, QY) {
-          var bY, qY, ZY, xY, DY, wY, dY, gY, zY, iY, uY, OY, WY, tY, EY, UY, NY;
-          const IY = Array.isArray(YY.extensionsUsed) && YY.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(YY, QY) {
-              var bY, lY;
+        return function(OO, yO) {
+          var EO, nO, hO, bO, RO, mO, jO, sO, oO, iO, lO, TO, uO, qO, xO, NO, IO;
+          const YO = Array.isArray(OO.extensionsUsed) && OO.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(OO, yO) {
+              var EO, kO;
               const {
-                items: HY,
-                perFile: qY,
-                surfaces: BY,
-                few: VY,
-                bounds: yY,
-                attributeMembers: pY
-              } = vY;
-              if (GY(YY.extensionsRequired, VY) || GY(YY.animations, 1 / 0) || GY(YY.skins, 1 / 0)) return !0;
-              if (null !== (bY = YY.animations) && void 0 !== bY && bY.length || null !== (lY = YY.skins) && void 0 !== lY && lY.length) return !1;
+                items: LO,
+                perFile: nO,
+                surfaces: dO,
+                few: BO,
+                bounds: HO,
+                attributeMembers: QO
+              } = zO;
+              if (KO(OO.extensionsRequired, BO) || KO(OO.animations, 1 / 0) || KO(OO.skins, 1 / 0)) return !0;
+              if (null !== (EO = OO.animations) && void 0 !== EO && EO.length || null !== (kO = OO.skins) && void 0 !== kO && kO.length) return !1;
               if ([
-                  [YY.buffers, VY],
-                  [YY.scenes, VY],
-                  [YY.bufferViews, HY],
-                  [YY.accessors, HY],
-                  [YY.nodes, HY],
-                  [YY.meshes, HY],
-                  [YY.materials, BY],
-                  [YY.textures, BY],
-                  [YY.samplers, BY],
-                  [YY.images, BY]
-                ].some((YY => {
-                  let [QY, bY] = YY;
-                  return GY(QY, bY)
+                  [OO.buffers, BO],
+                  [OO.scenes, BO],
+                  [OO.bufferViews, LO],
+                  [OO.accessors, LO],
+                  [OO.nodes, LO],
+                  [OO.meshes, LO],
+                  [OO.materials, dO],
+                  [OO.textures, dO],
+                  [OO.samplers, dO],
+                  [OO.images, dO]
+                ].some((OO => {
+                  let [yO, EO] = OO;
+                  return KO(yO, EO)
                 }))) return !0;
-              for (const vY of null !== (ZY = YY.accessors) && void 0 !== ZY ? ZY : []) {
-                var ZY, fY, CY;
-                if (Number.isInteger(vY.count) && (!Number.isSafeInteger(vY.count) || Object.is(vY.count, -0)) || GY(null !== (fY = vY.min) && void 0 !== fY ? fY : void 0, yY) || GY(null !== (CY = vY.max) && void 0 !== CY ? CY : void 0, yY)) return !0
+              for (const zO of null !== (hO = OO.accessors) && void 0 !== hO ? hO : []) {
+                var hO, VO, tO;
+                if (Number.isInteger(zO.count) && (!Number.isSafeInteger(zO.count) || Object.is(zO.count, -0)) || KO(null !== (VO = zO.min) && void 0 !== VO ? VO : void 0, HO) || KO(null !== (tO = zO.max) && void 0 !== tO ? tO : void 0, HO)) return !0
               }
-              for (const vY of null !== (oY = YY.scenes) && void 0 !== oY ? oY : []) {
-                var oY;
-                if (GY(vY.nodes, HY)) return !0
+              for (const zO of null !== (gO = OO.scenes) && void 0 !== gO ? gO : []) {
+                var gO;
+                if (KO(zO.nodes, LO)) return !0
               }
-              let FY = 0;
-              for (const vY of null !== (xY = YY.nodes) && void 0 !== xY ? xY : []) {
-                var xY, KY, eY;
-                if (GY(vY.children, qY)) return !0;
-                FY += null !== (KY = null === (eY = vY.children) || void 0 === eY ? void 0 : eY.length) && void 0 !== KY ? KY : 0
+              let wO = 0;
+              for (const zO of null !== (bO = OO.nodes) && void 0 !== bO ? bO : []) {
+                var bO, DO, UO;
+                if (KO(zO.children, nO)) return !0;
+                wO += null !== (DO = null === (UO = zO.children) || void 0 === UO ? void 0 : UO.length) && void 0 !== DO ? DO : 0
               }
-              if (FY > qY) return !0;
-              let DY = 0;
-              for (const vY of null !== (LY = YY.meshes) && void 0 !== LY ? LY : []) {
-                var LY;
-                if (!Array.isArray(vY.primitives)) return !0;
-                if (DY += vY.primitives.length, DY > qY) return !0;
-                for (const YY of vY.primitives) {
-                  var mY;
-                  const bY = QY ? null === (mY = YY.extensions) || void 0 === mY ? void 0 : mY.KHR_draco_mesh_compression : void 0;
-                  if (AY(YY.attributes, pY) || AY(null === bY || void 0 === bY ? void 0 : bY.attributes, pY)) return !0
+              if (wO > nO) return !0;
+              let RO = 0;
+              for (const zO of null !== (FO = OO.meshes) && void 0 !== FO ? FO : []) {
+                var FO;
+                if (!Array.isArray(zO.primitives)) return !0;
+                if (RO += zO.primitives.length, RO > nO) return !0;
+                for (const OO of zO.primitives) {
+                  var fO;
+                  const EO = yO ? null === (fO = OO.extensions) || void 0 === fO ? void 0 : fO.KHR_draco_mesh_compression : void 0;
+                  if (cO(OO.attributes, QO) || cO(null === EO || void 0 === EO ? void 0 : EO.attributes, QO)) return !0
                 }
               }
               return !1
-            }(YY, IY)) return BY;
-          const sY = null === (bY = YY.asset) || void 0 === bY ? void 0 : bY.version;
-          if ("string" !== typeof sY || !/^2\.\d+/.test(sY)) return `uses glTF version ${null!==sY&&void 0!==sY?sY:"(none)"}`;
-          const nY = null === (qY = YY.asset) || void 0 === qY ? void 0 : qY.minVersion;
-          if (void 0 !== nY && "2.0" !== nY) return `uses glTF version ${nY}`;
-          for (const lY of null !== (MY = YY.extensionsRequired) && void 0 !== MY ? MY : []) {
-            var MY;
-            if (!yY.has(lY)) return `requires the glTF extension ${lY}`
+            }(OO, YO)) return dO;
+          const XO = null === (EO = OO.asset) || void 0 === EO ? void 0 : EO.version;
+          if ("string" !== typeof XO || !/^2\.\d+/.test(XO)) return `uses glTF version ${null!==XO&&void 0!==XO?XO:"(none)"}`;
+          const aO = null === (nO = OO.asset) || void 0 === nO ? void 0 : nO.minVersion;
+          if (void 0 !== aO && "2.0" !== aO) return `uses glTF version ${aO}`;
+          for (const kO of null !== (CO = OO.extensionsRequired) && void 0 !== CO ? CO : []) {
+            var CO;
+            if (!HO.has(kO)) return `requires the glTF extension ${kO}`
           }
-          if (null !== (ZY = YY.animations) && void 0 !== ZY && ZY.length) return "has animations";
-          if (null !== (xY = YY.skins) && void 0 !== xY && xY.length) return "uses skins";
-          const aY = null !== (DY = YY.buffers) && void 0 !== DY ? DY : [];
-          for (const [lY, HY] of aY.entries()) {
-            if (void 0 !== HY.uri) return VY;
-            if (lY > 0 || !QY) return BY
+          if (null !== (hO = OO.animations) && void 0 !== hO && hO.length) return "has animations";
+          if (null !== (bO = OO.skins) && void 0 !== bO && bO.length) return "uses skins";
+          const PO = null !== (RO = OO.buffers) && void 0 !== RO ? RO : [];
+          for (const [kO, LO] of PO.entries()) {
+            if (void 0 !== LO.uri) return BO;
+            if (kO > 0 || !yO) return dO
           }
-          for (const [lY, HY] of(null !== (XY = YY.bufferViews) && void 0 !== XY ? XY : []).entries()) {
-            var XY;
-            if (!cY(YY, QY, lY) || !jY(HY)) return BY
+          for (const [kO, LO] of(null !== (rO = OO.bufferViews) && void 0 !== rO ? rO : []).entries()) {
+            var rO;
+            if (!JO(OO, yO, kO) || !vO(LO)) return dO
           }
-          const TY = null !== (wY = YY.accessors) && void 0 !== wY ? wY : [];
-          for (const lY of TY) {
-            if (void 0 !== lY.sparse) return "uses sparse accessors";
-            const QY = Number.isInteger(lY.count) ? KY(lY.count, HY.accessorElements, "elements in an accessor") : null;
-            if (QY) return QY;
-            if (!hY(YY, lY)) return BY
+          const WO = null !== (mO = OO.accessors) && void 0 !== mO ? mO : [];
+          for (const kO of WO) {
+            if (void 0 !== kO.sparse) return "uses sparse accessors";
+            const yO = Number.isInteger(kO.count) ? DO(kO.count, LO.accessorElements, "elements in an accessor") : null;
+            if (yO) return yO;
+            if (!pO(OO, kO)) return dO
           }
-          const RY = null !== (dY = YY.scenes) && void 0 !== dY ? dY : [];
-          if (1 !== RY.length) return `has ${RY.length} scenes`;
-          const SY = (0, lY.x)(YY);
-          if (void 0 !== SY && 0 !== SY) return BY;
-          const JY = null !== (gY = YY.nodes) && void 0 !== gY ? gY : [],
-            kY = null !== (zY = YY.meshes) && void 0 !== zY ? zY : [],
-            YQ = null !== (iY = YY.materials) && void 0 !== iY ? iY : [],
-            QQ = null !== (uY = YY.textures) && void 0 !== uY ? uY : [],
-            bQ = null !== (OY = YY.images) && void 0 !== OY ? OY : [],
-            lQ = null !== (WY = null !== (tY = null !== (EY = KY(JY.length, HY.nodes, "nodes")) && void 0 !== EY ? EY : KY(kY.length, HY.meshes, "meshes")) && void 0 !== tY ? tY : KY(YQ.length, HY.materials, "materials")) && void 0 !== WY ? WY : KY(bQ.length, HY.images, "images");
-          if (lQ) return lQ;
-          const HQ = new Set;
-          for (const lY of JY)
-            for (const YY of null !== (vQ = lY.children) && void 0 !== vQ ? vQ : []) {
-              var vQ;
-              if (!eY(YY, JY.length) || HQ.has(YY)) return BY;
-              HQ.add(YY)
+          const AO = null !== (jO = OO.scenes) && void 0 !== jO ? jO : [];
+          if (1 !== AO.length) return `has ${AO.length} scenes`;
+          const eO = (0, kO.y)(OO);
+          if (void 0 !== eO && 0 !== eO) return dO;
+          const SO = null !== (sO = OO.nodes) && void 0 !== sO ? sO : [],
+            MO = null !== (oO = OO.meshes) && void 0 !== oO ? oO : [],
+            Oy = null !== (iO = OO.materials) && void 0 !== iO ? iO : [],
+            yy = null !== (lO = OO.textures) && void 0 !== lO ? lO : [],
+            Ey = null !== (TO = OO.images) && void 0 !== TO ? TO : [],
+            ky = null !== (uO = null !== (qO = null !== (xO = DO(SO.length, LO.nodes, "nodes")) && void 0 !== xO ? xO : DO(MO.length, LO.meshes, "meshes")) && void 0 !== qO ? qO : DO(Oy.length, LO.materials, "materials")) && void 0 !== uO ? uO : DO(Ey.length, LO.images, "images");
+          if (ky) return ky;
+          const Ly = new Set;
+          for (const kO of SO)
+            for (const OO of null !== (zy = kO.children) && void 0 !== zy ? zy : []) {
+              var zy;
+              if (!UO(OO, SO.length) || Ly.has(OO)) return dO;
+              Ly.add(OO)
             }
-          const qQ = new Set,
-            BQ = YY => {
-              var QY;
-              return !qQ.has(YY) && (qQ.add(YY), (null !== (QY = JY[YY].children) && void 0 !== QY ? QY : []).every(BQ))
+          const ny = new Set,
+            dy = OO => {
+              var yO;
+              return !ny.has(OO) && (ny.add(OO), (null !== (yO = SO[OO].children) && void 0 !== yO ? yO : []).every(dy))
             };
-          for (const lY of null !== (VQ = RY[0].nodes) && void 0 !== VQ ? VQ : []) {
-            var VQ;
-            if (!eY(lY, JY.length) || HQ.has(lY) || !BQ(lY)) return BY
+          for (const kO of null !== (By = AO[0].nodes) && void 0 !== By ? By : []) {
+            var By;
+            if (!UO(kO, SO.length) || Ly.has(kO) || !dy(kO)) return dO
           }
-          for (const lY of JY) {
-            if (void 0 !== lY.matrix) return "uses node matrices";
-            if (void 0 !== lY.skin) return "uses skins";
-            if (void 0 !== lY.weights) return "uses morph targets";
-            if (void 0 !== lY.mesh && !eY(lY.mesh, kY.length)) return BY;
-            const YY = [
-              [lY.translation, 3],
-              [lY.rotation, 4],
-              [lY.scale, 3]
+          for (const kO of SO) {
+            if (void 0 !== kO.matrix) return "uses node matrices";
+            if (void 0 !== kO.skin) return "uses skins";
+            if (void 0 !== kO.weights) return "uses morph targets";
+            if (void 0 !== kO.mesh && !UO(kO.mesh, MO.length)) return dO;
+            const OO = [
+              [kO.translation, 3],
+              [kO.rotation, 4],
+              [kO.scale, 3]
             ];
-            for (const [QY, bY] of YY)
-              if (void 0 !== QY && (!Array.isArray(QY) || QY.length !== bY || !QY.every((YY => Number.isFinite(YY))))) return BY
+            for (const [yO, EO] of OO)
+              if (void 0 !== yO && (!Array.isArray(yO) || yO.length !== EO || !yO.every((OO => Number.isFinite(OO))))) return dO
           }
-          let yQ = -1,
-            pQ = 0,
-            ZQ = 0,
-            fQ = null;
-          for (const HY of kY) {
-            if (void 0 !== HY.weights) return "uses morph targets";
-            if (0 === HY.primitives.length) return BY;
-            for (const bY of HY.primitives) {
-              var CQ, oQ;
-              const HY = null !== (CQ = bY.mode) && void 0 !== CQ ? CQ : 4;
-              var FQ;
-              if (4 !== HY && 0 !== HY) return `uses ${null!==(FQ=oY[HY])&&void 0!==FQ?FQ:`mode ${HY}`} primitives`;
-              if (void 0 !== bY.targets) return "uses morph targets";
-              if (void 0 !== bY.material && !eY(bY.material, YQ.length)) return BY;
-              const vY = IY ? null === (oQ = bY.extensions) || void 0 === oQ ? void 0 : oQ.KHR_draco_mesh_compression : void 0;
-              if (vY) {
-                if (4 !== HY) return "uses Draco-compressed points";
-                if (!cY(YY, QY, vY.bufferView) || "object" !== typeof vY.attributes) return BY
+          let Hy = -1,
+            Qy = 0,
+            hy = 0,
+            Vy = null;
+          for (const LO of MO) {
+            if (void 0 !== LO.weights) return "uses morph targets";
+            if (0 === LO.primitives.length) return dO;
+            for (const EO of LO.primitives) {
+              var ty, gy;
+              const LO = null !== (ty = EO.mode) && void 0 !== ty ? ty : 4;
+              var wy;
+              if (4 !== LO && 0 !== LO) return `uses ${null!==(wy=gO[LO])&&void 0!==wy?wy:`mode ${LO}`} primitives`;
+              if (void 0 !== EO.targets) return "uses morph targets";
+              if (void 0 !== EO.material && !UO(EO.material, Oy.length)) return dO;
+              const zO = YO ? null === (gy = EO.extensions) || void 0 === gy ? void 0 : gy.KHR_draco_mesh_compression : void 0;
+              if (zO) {
+                if (4 !== LO) return "uses Draco-compressed points";
+                if (!JO(OO, yO, zO.bufferView) || "object" !== typeof zO.attributes) return dO
               }
-              const qY = bY.attributes;
-              if ("object" !== typeof qY || null === qY) return BY;
-              if (void 0 === qY.POSITION) return "has a primitive with no positions";
-              if (!eY(qY.POSITION, TY.length)) return BY;
-              const VY = TY[qY.POSITION].count;
-              for (const [YY, QY] of Object.entries(qY)) {
-                if (!eY(QY, TY.length)) return BY;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(YY)) return "uses skins";
-                const bY = TY[QY],
-                  lY = pY[YY];
-                if (lY && (bY.componentType !== FY || bY.normalized || bY.type !== lY)) return `stores ${YY} as ${LY(bY)}`;
-                const HY = fY[YY];
-                if (HY && (bY.type !== HY.type || !HY.componentTypes.includes(bY.componentType) || bY.componentType === FY === !!bY.normalized)) return `stores ${YY} as ${LY(bY)}`;
-                if (CY.has(YY) && bY.count !== VY) return "has vertex attributes of different lengths"
+              const nO = EO.attributes;
+              if ("object" !== typeof nO || null === nO) return dO;
+              if (void 0 === nO.POSITION) return "has a primitive with no positions";
+              if (!UO(nO.POSITION, WO.length)) return dO;
+              const BO = WO[nO.POSITION].count;
+              for (const [OO, yO] of Object.entries(nO)) {
+                if (!UO(yO, WO.length)) return dO;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(OO)) return "uses skins";
+                const EO = WO[yO],
+                  kO = QO[OO];
+                if (kO && (EO.componentType !== wO || EO.normalized || EO.type !== kO)) return `stores ${OO} as ${FO(EO)}`;
+                const LO = VO[OO];
+                if (LO && (EO.type !== LO.type || !LO.componentTypes.includes(EO.componentType) || EO.componentType === wO === !!EO.normalized)) return `stores ${OO} as ${FO(EO)}`;
+                if (tO.has(OO) && EO.count !== BO) return "has vertex attributes of different lengths"
               }
-              if (vY) {
-                if (void 0 === bY.indices) return BY;
-                for (const QY in vY.attributes)
-                  if (CY.has(QY) && void 0 === qY[QY]) return BY;
-                if (void 0 === vY.attributes.POSITION) return BY;
-                const YY = eY(bY.indices, TY.length) ? TY[bY.indices].count : -1;
-                if (0 === YY) return BY;
-                if (-1 === yQ) yQ = vY.bufferView, pQ = VY, ZQ = YY;
+              if (zO) {
+                if (void 0 === EO.indices) return dO;
+                for (const yO in zO.attributes)
+                  if (tO.has(yO) && void 0 === nO[yO]) return dO;
+                if (void 0 === zO.attributes.POSITION) return dO;
+                const OO = UO(EO.indices, WO.length) ? WO[EO.indices].count : -1;
+                if (0 === OO) return dO;
+                if (-1 === Hy) Hy = zO.bufferView, Qy = BO, hy = OO;
                 else {
-                  fQ ??= new Map([
-                    [yQ, [pQ, ZQ]]
+                  Vy ??= new Map([
+                    [Hy, [Qy, hy]]
                   ]);
-                  const QY = fQ.get(vY.bufferView);
-                  if (QY && (QY[0] !== VY || QY[1] !== YY)) return BY;
-                  fQ.set(vY.bufferView, null !== QY && void 0 !== QY ? QY : [VY, YY])
+                  const yO = Vy.get(zO.bufferView);
+                  if (yO && (yO[0] !== BO || yO[1] !== OO)) return dO;
+                  Vy.set(zO.bufferView, null !== yO && void 0 !== yO ? yO : [BO, OO])
                 }
               }
-              let yY = VY;
-              if (void 0 !== bY.indices) {
-                if (!eY(bY.indices, TY.length)) return BY;
-                const YY = TY[bY.indices];
-                if ("SCALAR" !== YY.type) return BY;
-                if (5121 === YY.componentType) return "uses 8-bit indices";
-                var xQ;
-                if (5123 !== YY.componentType && 5125 !== YY.componentType) return `stores indices as ${null!==(xQ=lY.g[YY.componentType])&&void 0!==xQ?xQ:YY.componentType}`;
-                if (!vY && void 0 === YY.bufferView) return BY;
-                yY = YY.count
+              let HO = BO;
+              if (void 0 !== EO.indices) {
+                if (!UO(EO.indices, WO.length)) return dO;
+                const OO = WO[EO.indices];
+                if ("SCALAR" !== OO.type) return dO;
+                if (5121 === OO.componentType) return "uses 8-bit indices";
+                var by;
+                if (5123 !== OO.componentType && 5125 !== OO.componentType) return `stores indices as ${null!==(by=kO.f[OO.componentType])&&void 0!==by?by:OO.componentType}`;
+                if (!zO && void 0 === OO.bufferView) return dO;
+                HO = OO.count
               }
-              if (4 === HY && yY % 3 !== 0) return BY
+              if (4 === LO && HO % 3 !== 0) return dO
             }
           }
-          let KQ = 0,
-            eQ = 0,
-            DQ = 0;
-          for (let lY = 0; lY < JY.length; lY++) {
-            const YY = JY[lY].mesh;
-            if (void 0 !== YY && qQ.has(lY))
-              for (const QY of kY[YY].primitives) DQ++, KQ += TY[QY.attributes.POSITION].count, void 0 !== QY.indices && (eQ += TY[QY.indices].count)
+          let Dy = 0,
+            Uy = 0,
+            Ry = 0;
+          for (let kO = 0; kO < SO.length; kO++) {
+            const OO = SO[kO].mesh;
+            if (void 0 !== OO && ny.has(kO))
+              for (const yO of MO[OO].primitives) Ry++, Dy += WO[yO.attributes.POSITION].count, void 0 !== yO.indices && (Uy += WO[yO.indices].count)
           }
-          const GQ = null !== (UY = null !== (NY = KY(KQ, HY.vertices, "vertices")) && void 0 !== NY ? NY : KY(eQ, HY.indices, "indices")) && void 0 !== UY ? UY : KY(DQ, HY.primitives, "primitives");
-          if (GQ) return GQ;
-          for (const lY of YQ) {
-            var AQ, LQ;
-            if (void 0 !== lY.emissiveTexture) return "uses an emissive texture";
-            const QY = null !== (AQ = lY.alphaMode) && void 0 !== AQ ? AQ : "OPAQUE";
-            if ("OPAQUE" !== QY && "MASK" !== QY && "BLEND" !== QY) return BY;
-            const bY = null === (LQ = lY.pbrMetallicRoughness) || void 0 === LQ ? void 0 : LQ.baseColorTexture;
-            if (bY) {
-              var mQ, PQ, rQ, jQ, cQ;
-              const QY = null !== (mQ = YY.extensionsUsed) && void 0 !== mQ && mQ.includes("KHR_texture_transform") ? null === (PQ = bY.extensions) || void 0 === PQ ? void 0 : PQ.KHR_texture_transform : void 0;
-              if (0 !== (null !== (rQ = bY.texCoord) && void 0 !== rQ ? rQ : 0) || 0 !== (null !== (jQ = null === QY || void 0 === QY ? void 0 : QY.texCoord) && void 0 !== jQ ? jQ : 0)) return "uses a second UV set";
-              const lY = QQ[bY.index];
-              if (!lY || !eY(lY.source, bQ.length) || void 0 !== lY.sampler && !eY(lY.sampler, null === (cQ = YY.samplers) || void 0 === cQ ? void 0 : cQ.length)) return BY
+          const Ky = null !== (NO = null !== (IO = DO(Dy, LO.vertices, "vertices")) && void 0 !== IO ? IO : DO(Uy, LO.indices, "indices")) && void 0 !== NO ? NO : DO(Ry, LO.primitives, "primitives");
+          if (Ky) return Ky;
+          for (const kO of Oy) {
+            var cy, Fy;
+            if (void 0 !== kO.emissiveTexture) return "uses an emissive texture";
+            const yO = null !== (cy = kO.alphaMode) && void 0 !== cy ? cy : "OPAQUE";
+            if ("OPAQUE" !== yO && "MASK" !== yO && "BLEND" !== yO) return dO;
+            const EO = null === (Fy = kO.pbrMetallicRoughness) || void 0 === Fy ? void 0 : Fy.baseColorTexture;
+            if (EO) {
+              var fy, Gy, Zy, vy, Jy;
+              const yO = null !== (fy = OO.extensionsUsed) && void 0 !== fy && fy.includes("KHR_texture_transform") ? null === (Gy = EO.extensions) || void 0 === Gy ? void 0 : Gy.KHR_texture_transform : void 0;
+              if (0 !== (null !== (Zy = EO.texCoord) && void 0 !== Zy ? Zy : 0) || 0 !== (null !== (vy = null === yO || void 0 === yO ? void 0 : yO.texCoord) && void 0 !== vy ? vy : 0)) return "uses a second UV set";
+              const kO = yy[EO.index];
+              if (!kO || !UO(kO.source, Ey.length) || void 0 !== kO.sampler && !UO(kO.sampler, null === (Jy = OO.samplers) || void 0 === Jy ? void 0 : Jy.length)) return dO
             }
           }
-          for (const lY of bQ) {
-            if (void 0 !== lY.uri) return VY;
-            if (void 0 === lY.bufferView) return BY;
-            const bY = cY(YY, QY, lY.bufferView);
-            if (!bY) return BY;
-            if ("image/png" !== lY.mimeType) {
-              var hQ, wQ, dQ;
-              return `has ${rY(null!==(hQ=null!==(wQ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(dQ=lY.mimeType)&&void 0!==dQ?dQ:""])&&void 0!==wQ?wQ:lY.mimeType)&&void 0!==hQ?hQ:"untyped")} image`
+          for (const kO of Ey) {
+            if (void 0 !== kO.uri) return BO;
+            if (void 0 === kO.bufferView) return dO;
+            const EO = JO(OO, yO, kO.bufferView);
+            if (!EO) return dO;
+            if ("image/png" !== kO.mimeType) {
+              var py, my, jy;
+              return `has ${ZO(null!==(py=null!==(my={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(jy=kO.mimeType)&&void 0!==jy?jy:""])&&void 0!==my?my:kO.mimeType)&&void 0!==py?py:"untyped")} image`
             }
-            if (!PY(bY)) return `has ${rY(mY(bY))} image`;
-            const vY = new DataView(bY.buffer, bY.byteOffset, bY.byteLength),
-              qY = vY.getUint32(16),
-              yY = vY.getUint32(20);
-            if (qY > HY.imageSide || yY > HY.imageSide) return `has a ${qY} \xd7 ${yY} image (the limit is ${HY.imageSide})`
+            if (!GO(EO)) return `has ${ZO(fO(EO))} image`;
+            const zO = new DataView(EO.buffer, EO.byteOffset, EO.byteLength),
+              nO = zO.getUint32(16),
+              HO = zO.getUint32(20);
+            if (nO > LO.imageSide || HO > LO.imageSide) return `has a ${nO} \xd7 ${HO} image (the limit is ${LO.imageSide})`
           }
           return null
-        }(YY, QY)
+        }(OO, yO)
       } catch {
-        return BY
+        return dO
       }
     }
 
-    function gY(YY) {
-      const QY = wY(YY.byteLength);
-      if (QY) return QY;
+    function sO(OO) {
+      const yO = mO(OO.byteLength);
+      if (yO) return yO;
       try {
         const {
-          json: QY,
-          bin: bY
-        } = (0, lY.A)(YY);
-        return dY(QY, bY)
-      } catch (bY) {
-        if (bY instanceof lY.o) return bY.reason;
-        throw bY
+          json: yO,
+          bin: EO
+        } = (0, kO.C)(OO);
+        return jO(yO, EO)
+      } catch (EO) {
+        if (EO instanceof kO.o) return EO.reason;
+        throw EO
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

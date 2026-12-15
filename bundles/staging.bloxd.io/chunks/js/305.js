@@ -1,51 +1,51 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  41337: (YY, QY, bY) => {
-    bY.d(QY, {
-      showInterestPopup: () => VY
+  41013: (OO, yO, EO) => {
+    EO.d(yO, {
+      showInterestPopup: () => BO
     });
-    bY(6802);
-    var lY = bY(64),
-      HY = bY(1776),
-      vY = bY(6808),
-      qY = bY(6414),
-      BY = bY(1418);
+    EO(6605);
+    var kO = EO(58),
+      LO = EO(1631),
+      zO = EO(6609),
+      nO = EO(6235),
+      dO = EO(1265);
 
-    function VY() {
-      const YY = {
+    function BO() {
+      const OO = {
         saved: !1
       };
-      return HY.NotificationProvider.showCustomPopup({
-        body: QY => (0, BY.jsx)(yY, {
-          onSave: bY => {
-            YY.saved = !0, (0, qY.n)(bY), QY()
+      return LO.NotificationProvider.showCustomPopup({
+        body: yO => (0, dO.jsx)(HO, {
+          onSave: EO => {
+            OO.saved = !0, (0, nO.s)(EO), yO()
           },
-          onSkip: QY
+          onSkip: yO
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          YY.saved || (0, qY.r)("popup")
+          OO.saved || (0, nO.t)("popup")
         }
       })
     }
 
-    function yY(YY) {
+    function HO(OO) {
       let {
-        onSave: QY,
-        onSkip: bY
-      } = YY;
-      return (0, lY.useEffect)((() => {
-        (0, qY.j)()
-      }), []), (0, BY.jsx)(vY.c, {
-        onSave: QY,
-        onSkip: bY,
+        onSave: yO,
+        onSkip: EO
+      } = OO;
+      return (0, kO.useEffect)((() => {
+        (0, nO.p)()
+      }), []), (0, dO.jsx)(zO.e, {
+        onSave: yO,
+        onSkip: EO,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

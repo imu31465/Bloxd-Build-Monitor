@@ -1,131 +1,131 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  9397: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => fY,
-      h: () => CY,
-      l: () => ZY,
-      p: () => oY
+  9123: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => VO,
+      h: () => tO,
+      j: () => hO,
+      k: () => gO
     });
-    var lY = bY(64),
-      HY = bY(9387),
-      vY = bY(1956),
-      qY = bY(9379),
-      BY = bY(9403),
-      VY = bY(1440);
-    const yY = "shaderPackListingView",
-      pY = "shaderPackListingFilterOpen";
+    var kO = EO(58),
+      LO = EO(9106),
+      zO = EO(1812),
+      nO = EO(9098),
+      dO = EO(9128),
+      BO = EO(1284);
+    const HO = "shaderPackListingView",
+      QO = "shaderPackListingFilterOpen";
 
-    function ZY() {
-      var YY;
-      const [QY, bY] = (0, BY.b)(yY, HY.I[0]);
-      return [null !== (YY = HY.I.find((YY => YY === QY))) && void 0 !== YY ? YY : HY.I[0], bY]
+    function hO() {
+      var OO;
+      const [yO, EO] = (0, dO.c)(HO, LO.L[0]);
+      return [null !== (OO = LO.L.find((OO => OO === yO))) && void 0 !== OO ? OO : LO.L[0], EO]
     }
 
-    function fY() {
-      (0, lY.useEffect)((() => () => {
-        window.location.pathname.startsWith(qY.O) || (0, qY.h)()
+    function VO() {
+      (0, kO.useEffect)((() => () => {
+        window.location.pathname.startsWith(nO.V) || (0, nO.l)()
       }), [])
     }
 
-    function CY() {
-      return (0, BY.b)(pY, !1)
+    function tO() {
+      return (0, dO.c)(QO, !1)
     }
 
-    function oY() {
+    function gO() {
       const {
-        userContext: YY,
-        isUserContextUpdating: QY
-      } = (0, VY.c)(), [bY, HY] = (0, lY.useState)(null), qY = (0, lY.useRef)(new Set);
+        userContext: OO,
+        isUserContextUpdating: yO
+      } = (0, BO.d)(), [EO, LO] = (0, kO.useState)(null), nO = (0, kO.useRef)(new Set);
 
-      function BY(YY, QY) {
-        HY((bY => {
-          const lY = new Set(bY);
-          return QY ? lY.add(YY) : lY.delete(YY), lY
+      function dO(OO, yO) {
+        LO((EO => {
+          const kO = new Set(EO);
+          return yO ? kO.add(OO) : kO.delete(OO), kO
         }))
       }
-      return (0, lY.useEffect)((() => {
-        if (QY) return;
-        let bY = !1;
-        return vY.c.getFavouriteShaderPacks(YY).then((YY => {
-          bY || HY(new Set(YY))
-        })).catch((YY => {
-          console.error("Failed to get favourite shader packs", YY), bY || HY(new Set)
+      return (0, kO.useEffect)((() => {
+        if (yO) return;
+        let EO = !1;
+        return zO.d.getFavouriteShaderPacks(OO).then((OO => {
+          EO || LO(new Set(OO))
+        })).catch((OO => {
+          console.error("Failed to get favourite shader packs", OO), EO || LO(new Set)
         })), () => {
-          bY = !0
+          EO = !0
         }
-      }), [YY, QY]), {
-        isFavourite: YY => null === bY ? null : bY.has(YY),
-        toggle: function(QY) {
-          if (null === bY || qY.current.has(QY)) return;
-          qY.current.add(QY);
-          const lY = !bY.has(QY);
-          BY(QY, lY), (lY ? vY.c.favouriteShaderPack(YY, QY) : vY.c.unfavouriteShaderPack(YY, QY)).catch((YY => {
-            console.error("Failed to change a favourite shader pack", YY), BY(QY, !lY)
+      }), [OO, yO]), {
+        isFavourite: OO => null === EO ? null : EO.has(OO),
+        toggle: function(yO) {
+          if (null === EO || nO.current.has(yO)) return;
+          nO.current.add(yO);
+          const kO = !EO.has(yO);
+          dO(yO, kO), (kO ? zO.d.favouriteShaderPack(OO, yO) : zO.d.unfavouriteShaderPack(OO, yO)).catch((OO => {
+            console.error("Failed to change a favourite shader pack", OO), dO(yO, !kO)
           })).finally((() => {
-            qY.current.delete(QY)
+            nO.current.delete(yO)
           }))
         }
       }
     }
   },
-  9379: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => KY,
-      E: () => cY,
-      G: () => pY,
-      I: () => wY,
-      J: () => FY,
-      M: () => tY,
-      N: () => OY,
-      O: () => qY,
-      P: () => WY,
-      S: () => VY,
-      U: () => BY,
-      W: () => iY,
-      Z: () => uY,
-      b: () => eY,
-      bb: () => DY,
-      d: () => rY,
-      db: () => hY,
-      f: () => xY,
-      h: () => fY,
-      l: () => ZY,
-      n: () => dY,
-      r: () => CY,
-      s: () => gY,
-      v: () => EY,
-      z: () => oY
+  9098: (OO, yO, EO) => {
+    EO.d(yO, {
+      $: () => dO,
+      D: () => gO,
+      F: () => DO,
+      G: () => JO,
+      H: () => QO,
+      J: () => mO,
+      K: () => wO,
+      N: () => qO,
+      R: () => TO,
+      V: () => nO,
+      Y: () => uO,
+      _: () => BO,
+      d: () => UO,
+      db: () => iO,
+      fb: () => lO,
+      g: () => ZO,
+      i: () => bO,
+      jb: () => RO,
+      l: () => VO,
+      n: () => hO,
+      nb: () => pO,
+      r: () => jO,
+      s: () => tO,
+      v: () => sO,
+      z: () => xO
     });
-    var lY = bY(9387),
-      HY = bY(720),
-      vY = bY(6724);
-    const qY = "/shader-packs",
-      BY = `${qY}/publish`;
+    var kO = EO(9106),
+      LO = EO(685),
+      zO = EO(6539);
+    const nO = "/shader-packs",
+      dO = `${nO}/publish`;
 
-    function VY(YY) {
-      return `${qY}/${encodeURIComponent(YY)}`
+    function BO(OO) {
+      return `${nO}/${encodeURIComponent(OO)}`
     }
-    let yY = null;
+    let HO = null;
 
-    function pY(YY) {
-      yY = YY
-    }
-
-    function ZY() {
-      return yY
+    function QO(OO) {
+      HO = OO
     }
 
-    function fY() {
-      yY = null
+    function hO() {
+      return HO
     }
 
-    function CY(YY) {
-      return YY.playerHasRank("developer") || YY.playerHasRank("admin")
+    function VO() {
+      HO = null
     }
-    const oY = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      FY = {
+
+    function tO(OO) {
+      return OO.playerHasRank("developer") || OO.playerHasRank("admin")
+    }
+    const gO = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      wO = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -134,89 +134,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function xY(YY, QY) {
-      return YY.withFeatures.includes(QY) ? "with" : YY.withoutFeatures.includes(QY) ? "without" : null
+    function bO(OO, yO) {
+      return OO.withFeatures.includes(yO) ? "with" : OO.withoutFeatures.includes(yO) ? "without" : null
     }
 
-    function KY(YY) {
-      return null === YY ? "with" : "with" === YY ? "without" : null
+    function DO(OO) {
+      return null === OO ? "with" : "with" === OO ? "without" : null
     }
 
-    function eY(YY) {
-      return "with" === YY ? "only" : null === YY ? "include" : void 0
+    function UO(OO) {
+      return "with" === OO ? "only" : null === OO ? "include" : void 0
     }
 
-    function DY(YY, QY) {
-      const bY = xY(YY, QY),
-        lY = YY => YY.filter((YY => YY !== QY));
+    function RO(OO, yO) {
+      const EO = bO(OO, yO),
+        kO = OO => OO.filter((OO => OO !== yO));
       return {
-        withFeatures: null === bY ? [...YY.withFeatures, QY] : lY(YY.withFeatures),
-        withoutFeatures: "with" === bY ? [...YY.withoutFeatures, QY] : lY(YY.withoutFeatures)
+        withFeatures: null === EO ? [...OO.withFeatures, yO] : kO(OO.withFeatures),
+        withoutFeatures: "with" === EO ? [...OO.withoutFeatures, yO] : kO(OO.withoutFeatures)
       }
     }
-    const GY = "section",
-      AY = "sort",
-      LY = "filters",
-      mY = "q",
-      PY = "banned",
-      rY = "popular",
-      jY = "strict";
+    const KO = "section",
+      cO = "sort",
+      FO = "filters",
+      fO = "q",
+      GO = "banned",
+      ZO = "popular",
+      vO = "strict";
 
-    function cY(YY) {
-      var QY, bY, HY;
-      const qY = YY.get(GY),
-        BY = (null !== (QY = YY.get(LY)) && void 0 !== QY ? QY : jY).split(","),
-        VY = YY.get(PY);
+    function JO(OO) {
+      var yO, EO, LO;
+      const nO = OO.get(KO),
+        dO = (null !== (yO = OO.get(FO)) && void 0 !== yO ? yO : vO).split(","),
+        BO = OO.get(GO);
       return {
-        section: "favourites" === qY || "mine" === qY ? qY : "explore",
-        sort: null !== (bY = lY.E.find((QY => QY === YY.get(AY)))) && void 0 !== bY ? bY : rY,
-        withFeatures: oY.filter((YY => BY.includes(YY) && !BY.includes(`-${YY}`))),
-        withoutFeatures: oY.filter((YY => BY.includes(`-${YY}`))),
-        searchQuery: (null === (HY = YY.get(mY)) || void 0 === HY ? void 0 : HY.slice(0, lY.P)) || null,
-        pageNumber: (0, vY.e)(YY.get(vY.d)),
-        banned: "only" === VY ? "with" : "include" === VY ? null : "without"
+        section: "favourites" === nO || "mine" === nO ? nO : "explore",
+        sort: null !== (EO = kO.E.find((yO => yO === OO.get(cO)))) && void 0 !== EO ? EO : ZO,
+        withFeatures: gO.filter((OO => dO.includes(OO) && !dO.includes(`-${OO}`))),
+        withoutFeatures: gO.filter((OO => dO.includes(`-${OO}`))),
+        searchQuery: (null === (LO = OO.get(fO)) || void 0 === LO ? void 0 : LO.slice(0, kO.O)) || null,
+        pageNumber: (0, zO.g)(OO.get(zO.e)),
+        banned: "only" === BO ? "with" : "include" === BO ? null : "without"
       }
     }
 
-    function hY(YY, QY) {
-      var bY;
-      const lY = zY(QY);
-      (0, vY.i)(YY, GY, "explore" === QY.section ? null : QY.section), (0, vY.i)(YY, AY, QY.sort === rY ? null : QY.sort), (0, vY.i)(YY, LY, lY === jY ? null : lY), (0, vY.i)(YY, mY, QY.searchQuery), (0, vY.i)(YY, PY, null !== (bY = eY(QY.banned)) && void 0 !== bY ? bY : null), (0, vY.l)(YY, QY.pageNumber)
+    function pO(OO, yO) {
+      var EO;
+      const kO = oO(yO);
+      (0, zO.h)(OO, KO, "explore" === yO.section ? null : yO.section), (0, zO.h)(OO, cO, yO.sort === ZO ? null : yO.sort), (0, zO.h)(OO, FO, kO === vO ? null : kO), (0, zO.h)(OO, fO, yO.searchQuery), (0, zO.h)(OO, GO, null !== (EO = UO(yO.banned)) && void 0 !== EO ? EO : null), (0, zO.k)(OO, yO.pageNumber)
     }
 
-    function wY(YY) {
-      const QY = new URLSearchParams;
-      return hY(QY, {
+    function mO(OO) {
+      const yO = new URLSearchParams;
+      return pO(yO, {
         section: "explore",
-        sort: rY,
-        withFeatures: "strict" === YY ? [YY] : [YY, "strict"],
+        sort: ZO,
+        withFeatures: "strict" === OO ? [OO] : [OO, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${qY}?${QY.toString()}`
+      }), `${nO}?${yO.toString()}`
     }
 
-    function dY(YY) {
-      return zY(YY) === jY
+    function jO(OO) {
+      return oO(OO) === vO
     }
 
-    function gY(YY) {
-      return null !== YY.searchQuery || "with" === YY.banned || zY(YY) !== jY
+    function sO(OO) {
+      return null !== OO.searchQuery || "with" === OO.banned || oO(OO) !== vO
     }
 
-    function zY(YY) {
-      return oY.flatMap((QY => {
-        const bY = xY(YY, QY);
-        return "with" === bY ? [QY] : "without" === bY ? [`-${QY}`] : []
+    function oO(OO) {
+      return gO.flatMap((yO => {
+        const EO = bO(OO, yO);
+        return "with" === EO ? [yO] : "without" === EO ? [`-${yO}`] : []
       })).join(",")
     }
-    const iY = {
+    const iO = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      uY = {
+      lO = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -224,95 +224,95 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function OY(YY) {
-      return Math.round(100 * Math.max(0, 1 - 1 / YY))
+    function TO(OO) {
+      return Math.round(100 * Math.max(0, 1 - 1 / OO))
     }
 
-    function WY(YY, QY, bY, HY) {
-      const vY = [];
-      YY.isBanned && vY.push({
+    function uO(OO, yO, EO, LO) {
+      const zO = [];
+      OO.isBanned && zO.push({
         tone: "warning",
-        text: HY("shaderPackListing:ownerBanned"),
+        text: LO("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: qY
-      } = YY;
-      if (null === YY.brokenError || qY && !qY.error || vY.push({
+        pending: nO
+      } = OO;
+      if (null === OO.brokenError || nO && !nO.error || zO.push({
           tone: "warning",
-          text: HY("shaderPackListing:ownerBroken"),
-          detail: YY.brokenError
-        }), null !== qY && void 0 !== qY && qY.error) vY.push({
+          text: LO("shaderPackListing:ownerBroken"),
+          detail: OO.brokenError
+        }), null !== nO && void 0 !== nO && nO.error) zO.push({
         tone: "warning",
-        text: HY(QY ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, lY.j)(qY.error) ? null : qY.error
+        text: LO(yO ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, kO.o)(nO.error) ? null : nO.error
       });
-      else if (qY) {
-        const YY = null === qY.renderNotBefore ? 0 : qY.renderNotBefore - bY,
-          lY = String(Math.ceil(YY / 6e4)),
-          BY = HY(QY ? YY > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : YY > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: lY
+      else if (nO) {
+        const OO = null === nO.renderNotBefore ? 0 : nO.renderNotBefore - EO,
+          kO = String(Math.ceil(OO / 6e4)),
+          dO = LO(yO ? OO > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : OO > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: kO
           });
-        vY.push({
+        zO.push({
           tone: "info",
-          text: BY,
+          text: dO,
           detail: null
         })
       }
-      return YY.listed || vY.push({
+      return OO.listed || zO.push({
         tone: "info",
-        text: HY("shaderPackListing:ownerUnlisted"),
+        text: LO("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), vY
+      }), zO
     }
 
-    function tY(YY) {
-      return Math.max(1, Math.round(YY / 1024))
+    function qO(OO) {
+      return Math.max(1, Math.round(OO / 1024))
     }
 
-    function EY(YY, QY, bY) {
-      return YY instanceof HY.d && YY.errorMessageForUser ? YY.errorMessageForUser : QY(bY)
+    function xO(OO, yO, EO) {
+      return OO instanceof LO.b && OO.errorMessageForUser ? OO.errorMessageForUser : yO(EO)
     }
   },
-  9403: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  9128: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(64),
-      HY = bY(29);
+    var kO = EO(58),
+      LO = EO(32);
 
-    function vY(YY, QY) {
-      var bY;
-      const [vY, qY] = (0, lY.useState)(null !== (bY = HY.k.getItem(YY)) && void 0 !== bY ? bY : QY);
-      return [vY, QY => {
-        HY.k.setItem(YY, QY), qY(QY)
+    function zO(OO, yO) {
+      var EO;
+      const [zO, nO] = (0, kO.useState)(null !== (EO = LO.i.getItem(OO)) && void 0 !== EO ? EO : yO);
+      return [zO, yO => {
+        LO.i.setItem(OO, yO), nO(yO)
       }]
     }
   },
-  9387: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => LY,
-      E: () => vY,
-      F: () => BY,
-      H: () => qY,
-      I: () => lY,
-      M: () => fY,
-      P: () => pY,
-      T: () => AY,
-      V: () => ZY,
-      X: () => yY,
-      b: () => FY,
-      d: () => KY,
-      f: () => xY,
-      g: () => CY,
-      j: () => GY,
-      n: () => oY,
-      q: () => mY,
-      s: () => VY,
-      w: () => HY
+  9106: (OO, yO, EO) => {
+    EO.d(yO, {
+      D: () => FO,
+      E: () => zO,
+      G: () => dO,
+      I: () => nO,
+      L: () => kO,
+      N: () => VO,
+      O: () => QO,
+      R: () => cO,
+      S: () => hO,
+      W: () => HO,
+      c: () => wO,
+      f: () => DO,
+      g: () => bO,
+      k: () => tO,
+      o: () => KO,
+      s: () => gO,
+      v: () => fO,
+      w: () => BO,
+      z: () => LO
     });
-    const lY = ["forest", "desert", "water", "night", "cave"];
-    const HY = {
+    const kO = ["forest", "desert", "water", "night", "cave"];
+    const LO = {
         full: {
           width: 3840,
           height: 2160
@@ -326,59 +326,59 @@ export const modules = {
           height: 360
         }
       },
-      vY = ["popular", "updated", "newest"],
-      qY = 3,
-      BY = 32,
-      VY = 300;
+      zO = ["popular", "updated", "newest"],
+      nO = 3,
+      dO = 32,
+      BO = 300;
 
-    function yY(YY, QY) {
-      return YY.slice(0, QY).replace(/[\uD800-\uDBFF]$/, "")
+    function HO(OO, yO) {
+      return OO.slice(0, yO).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const pY = 64,
-      ZY = 512,
-      fY = 18e5;
+    const QO = 64,
+      hO = 512,
+      VO = 18e5;
 
-    function CY(YY) {
-      const QY = YY,
-        bY = null === QY || void 0 === QY ? void 0 : QY.files;
-      return "number" === typeof(null === QY || void 0 === QY ? void 0 : QY.apiVersion) && "string" === typeof QY.name && (null === QY.author || "string" === typeof QY.author) && (void 0 === QY.keepCircleShadows || "boolean" === typeof QY.keepCircleShadows) && "object" === typeof bY && null !== bY && Object.values(bY).every((YY => "string" === typeof YY))
+    function tO(OO) {
+      const yO = OO,
+        EO = null === yO || void 0 === yO ? void 0 : yO.files;
+      return "number" === typeof(null === yO || void 0 === yO ? void 0 : yO.apiVersion) && "string" === typeof yO.name && (null === yO.author || "string" === typeof yO.author) && (void 0 === yO.keepCircleShadows || "boolean" === typeof yO.keepCircleShadows) && "object" === typeof EO && null !== EO && Object.values(EO).every((OO => "string" === typeof OO))
     }
 
-    function oY(YY, QY) {
+    function gO(OO, yO) {
       return {
-        apiVersion: QY.apiVersion,
-        name: YY.name,
-        author: YY.ownerName,
-        description: YY.description || null,
-        keepCircleShadows: !0 === QY.keepCircleShadows
+        apiVersion: yO.apiVersion,
+        name: OO.name,
+        author: OO.ownerName,
+        description: OO.description || null,
+        keepCircleShadows: !0 === yO.keepCircleShadows
       }
     }
-    const FY = "Bloxdhub",
-      xY = "https://bloxdhub.com/shaders";
+    const wO = "Bloxdhub",
+      bO = "https://bloxdhub.com/shaders";
 
-    function KY(YY) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(YY)}`
+    function DO(OO) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(OO)}`
     }
-    const eY = "Screenshot generation failed.",
-      DY = "Its screenshots couldn't be generated:";
+    const UO = "Screenshot generation failed.",
+      RO = "Its screenshots couldn't be generated:";
 
-    function GY(YY) {
-      var QY;
-      return YY === eY || null !== (QY = null === YY || void 0 === YY ? void 0 : YY.startsWith(DY)) && void 0 !== QY && QY
-    }
-
-    function AY(YY, QY) {
-      return `shaderPacks/${YY}/${QY}.json`
+    function KO(OO) {
+      var yO;
+      return OO === UO || null !== (yO = null === OO || void 0 === OO ? void 0 : OO.startsWith(RO)) && void 0 !== yO && yO
     }
 
-    function LY(YY, QY, bY, lY) {
-      return null === QY.renderId ? mY(YY, QY.baselineVersion, bY, lY) : `${YY}/${function(YY,QY,bY,lY){return`shaderPacks/${YY}/${QY}/${bY}-${lY}.webp`}(QY.packId,QY.renderId,bY,lY)}`
+    function cO(OO, yO) {
+      return `shaderPacks/${OO}/${yO}.json`
     }
 
-    function mY(YY, QY, bY, lY) {
-      return `${YY}/${function(YY,QY,bY){return`shaderPacks/baseline/${YY}/${QY}-${bY}.webp`}(QY,bY,lY)}`
+    function FO(OO, yO, EO, kO) {
+      return null === yO.renderId ? fO(OO, yO.baselineVersion, EO, kO) : `${OO}/${function(OO,yO,EO,kO){return`shaderPacks/${OO}/${yO}/${EO}-${kO}.webp`}(yO.packId,yO.renderId,EO,kO)}`
+    }
+
+    function fO(OO, yO, EO, kO) {
+      return `${OO}/${function(OO,yO,EO){return`shaderPacks/baseline/${OO}/${yO}-${EO}.webp`}(yO,EO,kO)}`
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

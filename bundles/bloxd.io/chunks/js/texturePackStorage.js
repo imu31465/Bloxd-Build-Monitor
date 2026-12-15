@@ -1,72 +1,72 @@
 export const id = 77;
 export const ids = [77];
 export const modules = {
-  38737: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      announceStoredTexturePack: () => HY.c,
-      takeOneShotTexturePack: () => lY.i
+  38430: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      announceStoredTexturePack: () => LO.e,
+      takeOneShotTexturePack: () => kO.j
     });
-    var lY = bY(38746),
-      HY = bY(38751)
+    var kO = EO(38433),
+      LO = EO(38442)
   },
-  38751: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => HY,
-      e: () => vY
+  38442: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => LO,
+      h: () => zO
     });
-    var lY = bY(5895);
+    var kO = EO(5790);
 
-    function HY() {
+    function LO() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const YY = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const OO = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const QY = new BroadcastChannel(lY.i);
-        QY.postMessage({
-          stored: YY
-        }), QY.close()
+        const yO = new BroadcastChannel(kO.m);
+        yO.postMessage({
+          stored: OO
+        }), yO.close()
       } catch {
         return null
       }
-      return YY
+      return OO
     }
 
-    function vY(YY) {
-      const QY = "object" === typeof YY && null !== YY ? YY.stored : null;
-      return "string" === typeof QY ? QY : null
+    function zO(OO) {
+      const yO = "object" === typeof OO && null !== OO ? OO.stored : null;
+      return "string" === typeof yO ? yO : null
     }
   },
-  38746: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => qY,
-      f: () => HY,
-      i: () => vY
+  38433: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => nO,
+      i: () => LO,
+      j: () => zO
     });
-    var lY = bY(5895);
-    async function HY(YY, QY, bY) {
-      let HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const vY = qY(await YY.getItem(lY.e, QY));
-      if (null === vY || HY()) return null;
-      const BY = await YY.getItem(lY.f, QY);
-      return HY() ? null : (await async function(YY) {
-        await Promise.all([YY.removeItem(lY.e), YY.removeItem(lY.f)])
-      }(YY).catch(bY), {
-        pack: vY,
-        source: "string" === typeof BY ? BY : null
+    var kO = EO(5790);
+    async function LO(OO, yO, EO) {
+      let LO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const zO = nO(await OO.getItem(kO.i, yO));
+      if (null === zO || LO()) return null;
+      const dO = await OO.getItem(kO.l, yO);
+      return LO() ? null : (await async function(OO) {
+        await Promise.all([OO.removeItem(kO.i), OO.removeItem(kO.l)])
+      }(OO).catch(EO), {
+        pack: zO,
+        source: "string" === typeof dO ? dO : null
       })
     }
 
-    function vY(YY) {
-      return (0, lY.n)() ? Promise.resolve(null) : HY(YY, !1, (YY => {
-        console.error("Error removing temporary texture pack: ", YY)
-      }), lY.n)
+    function zO(OO) {
+      return (0, kO.t)() ? Promise.resolve(null) : LO(OO, !1, (OO => {
+        console.error("Error removing temporary texture pack: ", OO)
+      }), kO.t)
     }
 
-    function qY(YY) {
-      if ("object" !== typeof YY || null === YY) return null;
-      const QY = YY.metaData;
-      return "object" !== typeof QY || null === QY || "string" !== typeof QY.id ? null : YY
+    function nO(OO) {
+      if ("object" !== typeof OO || null === OO) return null;
+      const yO = OO.metaData;
+      return "object" !== typeof yO || null === yO || "string" !== typeof yO.id ? null : OO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

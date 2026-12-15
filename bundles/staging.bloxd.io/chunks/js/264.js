@@ -1,83 +1,83 @@
 export const id = 264;
 export const ids = [264, 265];
 export const modules = {
-  37936: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      reportJsMainStall: () => BY,
-      resetJsMainStallReport: () => VY
+  37616: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      reportJsMainStall: () => dO,
+      resetJsMainStallReport: () => BO
     });
-    var lY = bY(37938),
-      HY = bY(2345),
-      vY = bY(37947);
-    let qY = !1;
+    var kO = EO(37625),
+      LO = EO(2195),
+      zO = EO(37630);
+    let nO = !1;
 
-    function BY(YY, QY, bY, BY) {
-      qY || (qY = !0, (0, HY.reportClientError)("wasm_load", (0, vY.e)(YY, QY, bY, BY, (0, vY.h)()), "JS-mainStall", !0, lY.CAPPED_COUNTS_VISIT_CAP))
+    function dO(OO, yO, EO, dO) {
+      nO || (nO = !0, (0, LO.reportClientError)("wasm_load", (0, zO.c)(OO, yO, EO, dO, (0, zO.f)()), "JS-mainStall", !0, kO.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function VY() {
-      qY = !1
+    function BO() {
+      nO = !1
     }
   },
-  37947: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      h: () => vY
+  37630: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => nO,
+      f: () => zO
     });
-    var lY = bY(962),
-      HY = bY(37949);
+    var kO = EO(849),
+      LO = EO(37635);
 
-    function vY() {
-      var YY;
-      return null !== (YY = (0, lY.z)()) && void 0 !== YY ? YY : "unknown"
+    function zO() {
+      var OO;
+      return null !== (OO = (0, kO.t)()) && void 0 !== OO ? OO : "unknown"
     }
 
-    function qY(YY, QY, bY, lY, vY) {
-      const qY = null === QY ? "untimed" : `${Math.round(QY)} ms`;
-      return `frames stalled, ${bY}, gpu ${(0,HY.b)(vY)}, blocking ${qY}, drawn ${Math.round(YY)} ms apart, timers ${lY.timers}, timer gap ${Math.round(lY.longestGapMs)} ms`
+    function nO(OO, yO, EO, kO, zO) {
+      const nO = null === yO ? "untimed" : `${Math.round(yO)} ms`;
+      return `frames stalled, ${EO}, gpu ${(0,LO.d)(zO)}, blocking ${nO}, drawn ${Math.round(OO)} ms apart, timers ${kO.timers}, timer gap ${Math.round(kO.longestGapMs)} ms`
     }
   },
-  37938: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      CAPPED_COUNTS_VISIT_CAP: () => vY,
-      reportCappedWasmFailure: () => VY,
-      reportUncappedWasmFailure: () => BY,
-      reportWasmCrash: () => HY,
-      reportWasmFailure: () => qY
+  37625: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      CAPPED_COUNTS_VISIT_CAP: () => zO,
+      reportCappedWasmFailure: () => BO,
+      reportUncappedWasmFailure: () => dO,
+      reportWasmCrash: () => LO,
+      reportWasmFailure: () => nO
     });
-    var lY = bY(2345);
+    var kO = EO(2195);
 
-    function HY(YY) {
-      (0, lY.reportClientError)("wasm_load", YY.message, YY.code)
+    function LO(OO) {
+      (0, kO.reportClientError)("wasm_load", OO.message, OO.code)
     }
-    const vY = lY.MAX_ERRORS_PER_VISIT - 4;
+    const zO = kO.MAX_ERRORS_PER_VISIT - 4;
 
-    function qY(YY, QY, bY, HY) {
-      (0, lY.reportClientError)(YY, QY, bY, !1, lY.MAX_ERRORS_PER_VISIT, {
-        context: HY
+    function nO(OO, yO, EO, LO) {
+      (0, kO.reportClientError)(OO, yO, EO, !1, kO.MAX_ERRORS_PER_VISIT, {
+        context: LO
       })
     }
 
-    function BY(YY, QY, bY, HY) {
-      (0, lY.reportClientError)(YY, QY, bY, !1, 1 / 0, {
-        context: HY
+    function dO(OO, yO, EO, LO) {
+      (0, kO.reportClientError)(OO, yO, EO, !1, 1 / 0, {
+        context: LO
       })
     }
 
-    function VY(YY, QY, bY, HY) {
-      (0, lY.reportClientError)(YY, QY, bY, !1, vY, {
-        context: HY
+    function BO(OO, yO, EO, LO) {
+      (0, kO.reportClientError)(OO, yO, EO, !1, zO, {
+        context: LO
       })
     }
   },
-  37949: (YY, QY, bY) => {
-    function lY(YY) {
-      return String(YY).replace(/\d/g, (YY => String.fromCharCode(97 + Number(YY))))
+  37635: (OO, yO, EO) => {
+    function kO(OO) {
+      return String(OO).replace(/\d/g, (OO => String.fromCharCode(97 + Number(OO))))
     }
-    bY.d(QY, {
-      b: () => lY
+    EO.d(yO, {
+      d: () => kO
     })
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

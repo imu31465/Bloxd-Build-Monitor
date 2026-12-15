@@ -1,26 +1,26 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  54877: (YY, QY, bY) => {
-    function lY() {
-      return lY = Object.assign ? Object.assign.bind() : function(YY) {
-        for (var QY = 1; QY < arguments.length; QY++) {
-          var bY = arguments[QY];
-          for (var lY in bY)({}).hasOwnProperty.call(bY, lY) && (YY[lY] = bY[lY])
+  54516: (OO, yO, EO) => {
+    function kO() {
+      return kO = Object.assign ? Object.assign.bind() : function(OO) {
+        for (var yO = 1; yO < arguments.length; yO++) {
+          var EO = arguments[yO];
+          for (var kO in EO)({}).hasOwnProperty.call(EO, kO) && (OO[kO] = EO[kO])
         }
-        return YY
-      }, lY.apply(null, arguments)
+        return OO
+      }, kO.apply(null, arguments)
     }
-    bY.d(QY, {
-      d: () => fY,
-      e: () => BY
+    EO.d(yO, {
+      c: () => VO,
+      e: () => dO
     });
-    var HY = !1;
+    var LO = !1;
     try {
-      HY = "undefined" !== typeof localStorage
-    } catch (oY) {}
-    var vY = "undefined" !== typeof process,
-      qY = HY && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || vY && {
+      LO = "undefined" !== typeof localStorage
+    } catch (gO) {}
+    var zO = "undefined" !== typeof process,
+      nO = LO && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || zO && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(YY) {
+      }.DEBUG ? console.log : function(OO) {
         return ""
       };
 
-    function BY(YY, QY, bY, HY, vY) {
-      void 0 === HY && (HY = {});
-      var qY = lY({}, pY(bY), HY),
-        BY = function(YY, QY, bY, HY, vY) {
-          var qY = [].concat(QY),
-            BY = CY(YY, bY, HY),
-            VY = BY.compilerHost,
-            yY = BY.updateFile,
-            pY = BY.deleteFile,
-            ZY = new Map,
-            fY = 0,
-            oY = lY({}, VY, {
+    function dO(OO, yO, EO, LO, zO) {
+      void 0 === LO && (LO = {});
+      var nO = kO({}, QO(EO), LO),
+        dO = function(OO, yO, EO, LO, zO) {
+          var nO = [].concat(yO),
+            dO = tO(OO, EO, LO),
+            BO = dO.compilerHost,
+            HO = dO.updateFile,
+            QO = dO.deleteFile,
+            hO = new Map,
+            VO = 0,
+            gO = kO({}, BO, {
               getProjectVersion: function() {
-                return fY.toString()
+                return VO.toString()
               },
               getCompilationSettings: function() {
-                return bY
+                return EO
               },
               getCustomTransformers: function() {
-                return vY
+                return zO
               },
               getScriptFileNames: function() {
-                return qY.slice()
+                return nO.slice()
               },
-              getScriptSnapshot: function(QY) {
-                var bY = YY.readFile(QY);
-                if (bY && "string" === typeof bY) return HY.ScriptSnapshot.fromString(bY)
+              getScriptSnapshot: function(yO) {
+                var EO = OO.readFile(yO);
+                if (EO && "string" === typeof EO) return LO.ScriptSnapshot.fromString(EO)
               },
-              getScriptVersion: function(YY) {
-                return ZY.get(YY) || "0"
+              getScriptVersion: function(OO) {
+                return hO.get(OO) || "0"
               },
-              writeFile: YY.writeFile
+              writeFile: OO.writeFile
             }),
-            FY = {
-              languageServiceHost: oY,
-              updateFile: function(YY) {
-                fY++, ZY.set(YY.fileName, fY.toString()), qY.includes(YY.fileName) || qY.push(YY.fileName), yY(YY)
+            wO = {
+              languageServiceHost: gO,
+              updateFile: function(OO) {
+                VO++, hO.set(OO.fileName, VO.toString()), nO.includes(OO.fileName) || nO.push(OO.fileName), HO(OO)
               },
-              deleteFile: function(YY) {
-                fY++, ZY.set(YY.fileName, fY.toString());
-                var QY = qY.indexOf(YY.fileName); - 1 !== QY && qY.splice(QY, 1), pY(YY)
+              deleteFile: function(OO) {
+                VO++, hO.set(OO.fileName, VO.toString());
+                var yO = nO.indexOf(OO.fileName); - 1 !== yO && nO.splice(yO, 1), QO(OO)
               }
             };
-          return FY
-        }(YY, QY, qY, bY, vY),
-        VY = BY.languageServiceHost,
-        yY = BY.updateFile,
-        ZY = BY.deleteFile,
-        fY = bY.createLanguageService(VY),
-        oY = fY.getCompilerOptionsDiagnostics();
-      if (oY.length) {
-        var FY = CY(YY, HY, bY);
-        throw new Error(bY.formatDiagnostics(oY, FY.compilerHost))
+          return wO
+        }(OO, yO, nO, EO, zO),
+        BO = dO.languageServiceHost,
+        HO = dO.updateFile,
+        hO = dO.deleteFile,
+        VO = EO.createLanguageService(BO),
+        gO = VO.getCompilerOptionsDiagnostics();
+      if (gO.length) {
+        var wO = tO(OO, LO, EO);
+        throw new Error(EO.formatDiagnostics(gO, wO.compilerHost))
       }
       return {
         name: "vfs",
-        sys: YY,
-        languageService: fY,
-        getSourceFile: function(YY) {
-          var QY;
-          return null == (QY = fY.getProgram()) ? void 0 : QY.getSourceFile(YY)
+        sys: OO,
+        languageService: VO,
+        getSourceFile: function(OO) {
+          var yO;
+          return null == (yO = VO.getProgram()) ? void 0 : yO.getSourceFile(OO)
         },
-        createFile: function(YY, QY) {
-          yY(bY.createSourceFile(YY, QY, qY.target, !1))
+        createFile: function(OO, yO) {
+          HO(EO.createSourceFile(OO, yO, nO.target, !1))
         },
-        updateFile: function(YY, QY, lY) {
-          var HY = fY.getProgram().getSourceFile(YY);
-          if (!HY) throw new Error("Did not find a source file for " + YY);
-          var vY = HY.text,
-            qY = null != lY ? lY : bY.createTextSpan(0, vY.length),
-            BY = vY.slice(0, qY.start) + QY + vY.slice(qY.start + qY.length),
-            VY = bY.updateSourceFile(HY, BY, {
-              span: qY,
-              newLength: QY.length
+        updateFile: function(OO, yO, kO) {
+          var LO = VO.getProgram().getSourceFile(OO);
+          if (!LO) throw new Error("Did not find a source file for " + OO);
+          var zO = LO.text,
+            nO = null != kO ? kO : EO.createTextSpan(0, zO.length),
+            dO = zO.slice(0, nO.start) + yO + zO.slice(nO.start + nO.length),
+            BO = EO.updateSourceFile(LO, dO, {
+              span: nO,
+              newLength: yO.length
             });
-          yY(VY)
+          HO(BO)
         },
-        deleteFile: function(YY) {
-          var QY = fY.getProgram().getSourceFile(YY);
-          QY && ZY(QY)
+        deleteFile: function(OO) {
+          var yO = VO.getProgram().getSourceFile(OO);
+          yO && hO(yO)
         }
       }
     }
 
-    function VY(YY) {
-      throw new Error("Method '" + YY + "' is not implemented.")
+    function BO(OO) {
+      throw new Error("Method '" + OO + "' is not implemented.")
     }
 
-    function yY(YY, QY) {
+    function HO(OO, yO) {
       return function() {
-        for (var bY = arguments.length, lY = new Array(bY), HY = 0; HY < bY; HY++) lY[HY] = arguments[HY];
-        var vY = QY.apply(void 0, lY),
-          BY = "string" === typeof vY ? vY.slice(0, 80) + "..." : vY;
-        return qY.apply(void 0, ["> " + YY].concat(lY)), qY("< " + BY), vY
+        for (var EO = arguments.length, kO = new Array(EO), LO = 0; LO < EO; LO++) kO[LO] = arguments[LO];
+        var zO = yO.apply(void 0, kO),
+          dO = "string" === typeof zO ? zO.slice(0, 80) + "..." : zO;
+        return nO.apply(void 0, ["> " + OO].concat(kO)), nO("< " + dO), zO
       }
     }
-    var pY = function(YY) {
-        return lY({}, YY.getDefaultCompilerOptions(), {
-          jsx: YY.JsxEmit.React,
+    var QO = function(OO) {
+        return kO({}, OO.getDefaultCompilerOptions(), {
+          jsx: OO.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: YY.ModuleKind.ESNext,
+          module: OO.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, YY.versionMajorMinor && Number(YY.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, OO.versionMajorMinor && Number(OO.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: YY.ModuleResolutionKind.NodeJs
+          moduleResolution: OO.ModuleResolutionKind.NodeJs
         })
       },
-      ZY = function(YY) {
-        return YY.replace("/", "/lib.").toLowerCase()
+      hO = function(OO) {
+        return OO.replace("/", "/lib.").toLowerCase()
       };
 
-    function fY(YY) {
+    function VO(OO) {
       return {
         args: [],
         createDirectory: function() {
-          return VY("createDirectory")
+          return BO("createDirectory")
         },
-        directoryExists: yY("directoryExists", (function(QY) {
-          return Array.from(YY.keys()).some((function(YY) {
-            return YY.startsWith(QY)
+        directoryExists: HO("directoryExists", (function(yO) {
+          return Array.from(OO.keys()).some((function(OO) {
+            return OO.startsWith(yO)
           }))
         })),
         exit: function() {
-          return VY("exit")
+          return BO("exit")
         },
-        fileExists: yY("fileExists", (function(QY) {
-          return YY.has(QY) || YY.has(ZY(QY))
+        fileExists: HO("fileExists", (function(yO) {
+          return OO.has(yO) || OO.has(hO(yO))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return VY("getExecutingFilePath")
+          return BO("getExecutingFilePath")
         },
-        readDirectory: yY("readDirectory", (function(QY) {
-          return "/" === QY ? Array.from(YY.keys()) : []
+        readDirectory: HO("readDirectory", (function(yO) {
+          return "/" === yO ? Array.from(OO.keys()) : []
         })),
-        readFile: yY("readFile", (function(QY) {
-          var bY;
-          return null != (bY = YY.get(QY)) ? bY : YY.get(ZY(QY))
+        readFile: HO("readFile", (function(yO) {
+          var EO;
+          return null != (EO = OO.get(yO)) ? EO : OO.get(hO(yO))
         })),
-        resolvePath: function(YY) {
-          return YY
+        resolvePath: function(OO) {
+          return OO
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return VY("write")
+          return BO("write")
         },
-        writeFile: function(QY, bY) {
-          YY.set(QY, bY)
+        writeFile: function(yO, EO) {
+          OO.set(yO, EO)
         },
-        deleteFile: function(QY) {
-          YY.delete(QY)
+        deleteFile: function(yO) {
+          OO.delete(yO)
         }
       }
     }
 
-    function CY(YY, QY, bY) {
-      var HY = new Map;
+    function tO(OO, yO, EO) {
+      var LO = new Map;
       return {
-        compilerHost: lY({}, YY, {
-          getCanonicalFileName: function(YY) {
-            return YY
+        compilerHost: kO({}, OO, {
+          getCanonicalFileName: function(OO) {
+            return OO
           },
           getDefaultLibFileName: function() {
-            return "/" + bY.getDefaultLibFileName(QY)
+            return "/" + EO.getDefaultLibFileName(yO)
           },
           getNewLine: function() {
-            return YY.newLine
+            return OO.newLine
           },
-          getSourceFile: function(lY, vY) {
-            var qY, BY;
-            return HY.get(lY) || (BY = bY.createSourceFile(lY, YY.readFile(lY), null != (qY = null != vY ? vY : QY.target) ? qY : pY(bY).target, !1), HY.set(BY.fileName, BY), BY)
+          getSourceFile: function(kO, zO) {
+            var nO, dO;
+            return LO.get(kO) || (dO = EO.createSourceFile(kO, OO.readFile(kO), null != (nO = null != zO ? zO : yO.target) ? nO : QO(EO).target, !1), LO.set(dO.fileName, dO), dO)
           },
           useCaseSensitiveFileNames: function() {
-            return YY.useCaseSensitiveFileNames
+            return OO.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(QY) {
-          var bY = HY.has(QY.fileName);
-          return YY.writeFile(QY.fileName, QY.text), HY.set(QY.fileName, QY), bY
+        updateFile: function(yO) {
+          var EO = LO.has(yO.fileName);
+          return OO.writeFile(yO.fileName, yO.text), LO.set(yO.fileName, yO), EO
         },
-        deleteFile: function(QY) {
-          var bY = HY.has(QY.fileName);
-          return HY.delete(QY.fileName), YY.deleteFile(QY.fileName), bY
+        deleteFile: function(yO) {
+          var EO = LO.has(yO.fileName);
+          return LO.delete(yO.fileName), OO.deleteFile(yO.fileName), EO
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

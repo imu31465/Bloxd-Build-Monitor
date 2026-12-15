@@ -1,196 +1,196 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  37802: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => VY
+  37490: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => BO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(64),
-      qY = bY(6744),
-      BY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(58),
+      nO = EO(6556),
+      dO = EO(1265);
 
-    function VY(YY) {
+    function BO(OO) {
       let {
-        locked: QY,
-        children: bY
-      } = YY;
-      const lY = (0, vY.useRef)(null),
-        VY = (0, qY.f)(lY, "y");
-      return (0, BY.jsx)("div", {
-        ref: lY,
-        className: HY()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: VY.before,
-          CreateCustomLobbyBodyMoreBelow: VY.after
+        locked: yO,
+        children: EO
+      } = OO;
+      const kO = (0, zO.useRef)(null),
+        BO = (0, nO.f)(kO, "y");
+      return (0, dO.jsx)("div", {
+        ref: kO,
+        className: LO()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: BO.before,
+          CreateCustomLobbyBodyMoreBelow: BO.after
         }),
-        "data-pad-ignore": QY || void 0,
-        children: bY
+        "data-pad-ignore": yO || void 0,
+        children: EO
       })
     }
   },
-  41363: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      showFirstWorldSetupPopup: () => KY
+  41050: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      showFirstWorldSetupPopup: () => DO
     });
-    bY(7600), bY(37788);
-    var lY = bY(6793),
-      HY = bY(64),
-      vY = bY(2953),
-      qY = bY(1517),
-      BY = bY(1776),
-      VY = bY(37802),
-      yY = bY(1813),
-      pY = bY(7604),
-      ZY = bY(1900),
-      fY = bY(1621),
-      CY = bY(2860),
-      oY = bY(37800),
-      FY = bY(6784),
-      xY = bY(1418);
+    EO(7405), EO(37472);
+    var kO = EO(6594),
+      LO = EO(58),
+      zO = EO(2854),
+      nO = EO(1358),
+      dO = EO(1631),
+      BO = EO(37490),
+      HO = EO(1674),
+      QO = EO(7413),
+      hO = EO(1768),
+      VO = EO(1461),
+      tO = EO(2762),
+      gO = EO(37483),
+      wO = EO(6588),
+      bO = EO(1265);
 
-    function KY(YY) {
-      const QY = {
+    function DO(OO) {
+      const yO = {
         requested: !1,
         closed: !1,
         requestClose: () => {}
       };
-      BY.NotificationProvider.showCustomPopup({
-        body: bY => (0, xY.jsx)(eY, {
-          flow: QY,
-          close: bY,
-          ...YY
+      dO.NotificationProvider.showCustomPopup({
+        body: EO => (0, bO.jsx)(UO, {
+          flow: yO,
+          close: EO,
+          ...OO
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         ignoreBackgroundPress: !0,
         onExitButton: () => {
-          QY.requestClose("x")
+          yO.requestClose("x")
         },
         dismiss: () => {
-          QY.requestClose("back")
+          yO.requestClose("back")
         },
         onClose: () => {
-          QY.closed = !0, QY.requested || (0, FY.q)("none")
+          yO.closed = !0, yO.requested || (0, wO.l)("none")
         }
       })
     }
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        flow: QY,
-        close: bY,
-        onCreating: BY,
-        onCreated: KY,
-        onFailedClosed: eY,
-        join: DY
-      } = YY;
+        flow: yO,
+        close: EO,
+        onCreating: dO,
+        onCreated: DO,
+        onFailedClosed: UO,
+        join: RO
+      } = OO;
       const {
-        t: GY
-      } = (0, qY.B)(), [AY, LY] = (0, HY.useState)(lY.u), [mY, PY] = (0, HY.useState)(!1), [rY, jY] = (0, HY.useState)(!1), [cY, hY] = (0, HY.useState)(""), wY = (0, HY.useRef)(performance.now()), dY = (0, CY.e)();
-      (0, HY.useEffect)((() => {
-        (0, FY.u)()
+        t: KO
+      } = (0, nO.B)(), [cO, FO] = (0, LO.useState)(kO.t), [fO, GO] = (0, LO.useState)(!1), [ZO, vO] = (0, LO.useState)(!1), [JO, pO] = (0, LO.useState)(""), mO = (0, LO.useRef)(performance.now()), jO = (0, tO.e)();
+      (0, LO.useEffect)((() => {
+        (0, wO.q)()
       }), []);
-      const gY = () => (performance.now() - wY.current) / 1e3,
-        zY = YY => ({
-          isEnabled: () => AY.plugins[YY],
-          sG: QY => {
-            (0, FY.r)({
-              plugin: YY,
-              enabled: QY
-            }), LY({
-              ...AY,
+      const sO = () => (performance.now() - mO.current) / 1e3,
+        oO = OO => ({
+          isEnabled: () => cO.plugins[OO],
+          JF: yO => {
+            (0, wO.n)({
+              plugin: OO,
+              enabled: yO
+            }), FO({
+              ...cO,
               plugins: {
-                ...AY.plugins,
-                [YY]: QY
+                ...cO.plugins,
+                [OO]: yO
               }
             })
           }
         }),
-        iY = YY => {
-          (0, FY.m)(YY, gY()), QY.requested = !0, jY(!0), BY(!0), hY(""), (0, FY.s)(AY), vY.e.createPersonalWorld(AY).then((YY => {
-            BY(!1);
-            const lY = KY(YY);
-            !QY.closed && dY.current ? (bY(), DY(YY)) : lY || (0, FY.q)("kp")
-          }), (YY => {
-            if (console.error("Failed to create personal world:", YY), BY(!1), QY.requested = !1, QY.closed || !dY.current) return (0, FY.q)("none"), void eY(YY);
-            hY(YY.message), jY(!1)
+        iO = OO => {
+          (0, wO.g)(OO, sO()), yO.requested = !0, vO(!0), dO(!0), pO(""), (0, wO.o)(cO), zO.b.createPersonalWorld(cO).then((OO => {
+            dO(!1);
+            const kO = DO(OO);
+            !yO.closed && jO.current ? (EO(), RO(OO)) : kO || (0, wO.l)("hh")
+          }), (OO => {
+            if (console.error("Failed to create personal world:", OO), dO(!1), yO.requested = !1, yO.closed || !jO.current) return (0, wO.l)("none"), void UO(OO);
+            pO(OO.message), vO(!1)
           }))
         };
-      (0, HY.useLayoutEffect)((() => {
-        QY.requestClose = YY => {
-          if (QY.requested || cY) return (0, FY.m)(YY, gY()), void bY();
-          iY(YY)
+      (0, LO.useLayoutEffect)((() => {
+        yO.requestClose = OO => {
+          if (yO.requested || JO) return (0, wO.g)(OO, sO()), void EO();
+          iO(OO)
         }
       }));
-      const uY = (0, FY.i)(AY, GY);
-      return (0, xY.jsxs)("div", {
+      const lO = (0, wO.f)(cO, KO);
+      return (0, bO.jsxs)("div", {
         className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, xY.jsx)(fY.e, {
-          children: GY("homePage:myWorld")
-        }), (0, xY.jsxs)("div", {
+        children: [(0, bO.jsx)(VO.c, {
+          children: KO("homePage:myWorld")
+        }), (0, bO.jsxs)("div", {
           className: "FirstWorldSetupLead",
-          children: [(0, xY.jsx)("div", {
+          children: [(0, bO.jsx)("div", {
             className: "FirstWorldSetupSummary",
-            children: uY
-          }), (0, xY.jsx)(ZY.n, {
+            children: lO
+          }), (0, bO.jsx)(hO.j, {
             className: "FirstWorldSetupPlay",
             padDefaultFocus: !0,
-            loading: rY,
+            loading: ZO,
             onClick: () => {
-              iY("play")
+              iO("play")
             },
-            children: GY("general:play")
-          }), cY && (0, xY.jsx)("div", {
+            children: KO("general:play")
+          }), JO && (0, bO.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: cY
-          }), (0, xY.jsxs)("button", {
+            children: JO
+          }), (0, bO.jsxs)("button", {
             type: "button",
             className: "FirstWorldSetupCustomise",
-            "aria-expanded": mY,
-            disabled: rY,
+            "aria-expanded": fO,
+            disabled: ZO,
             onClick: () => {
-              mY || (0, FY.o)(), PY(!mY)
+              fO || (0, wO.i)(), GO(!fO)
             },
-            children: [GY("general:customize"), (0, xY.jsx)(yY.e, {
-              name: mY ? "caret-up" : "caret-down"
+            children: [KO("general:customize"), (0, bO.jsx)(HO.c, {
+              name: fO ? "caret-up" : "caret-down"
             })]
           })]
-        }), mY && (0, xY.jsx)(VY.e, {
-          locked: rY,
-          children: (0, xY.jsxs)("div", {
+        }), fO && (0, bO.jsx)(BO.b, {
+          locked: ZO,
+          children: (0, bO.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, xY.jsx)(oY.c, {
-              value: AY.defaultGamemode,
-              onChange: YY => {
-                (0, lY.x)(YY) && YY !== AY.defaultGamemode && ((0, FY.r)({
-                  defaultGamemode: YY
-                }), LY({
-                  ...AY,
-                  defaultGamemode: YY
+            children: [(0, bO.jsx)(gO.d, {
+              value: cO.defaultGamemode,
+              onChange: OO => {
+                (0, kO.u)(OO) && OO !== cO.defaultGamemode && ((0, wO.n)({
+                  defaultGamemode: OO
+                }), FO({
+                  ...cO,
+                  defaultGamemode: OO
                 }))
               },
               showAll: !1,
-              disabled: rY
-            }), (0, xY.jsx)(oY.e, {
-              mapTypes: lY.j,
-              value: AY.mapType,
-              onChange: YY => {
-                (0, lY.z)(YY) && YY !== AY.mapType && ((0, FY.r)({
-                  mapType: YY
-                }), LY({
-                  ...AY,
-                  mapType: YY
+              disabled: ZO
+            }), (0, bO.jsx)(gO.h, {
+              mapTypes: kO.i,
+              value: cO.mapType,
+              onChange: OO => {
+                (0, kO.w)(OO) && OO !== cO.mapType && ((0, wO.n)({
+                  mapType: OO
+                }), FO({
+                  ...cO,
+                  mapType: OO
                 }))
               },
               showAll: !1,
-              disabled: rY
-            }), (0, xY.jsx)(pY.c, {
+              disabled: ZO
+            }), (0, bO.jsx)(QO.b, {
               callbacks: {
-                dayNight: zY("dayNight"),
-                fallDamage: zY("fallDamage"),
-                survivalGuns: zY("survivalGuns")
+                dayNight: oO("dayNight"),
+                fallDamage: oO("fallDamage"),
+                survivalGuns: oO("survivalGuns")
               },
-              disabled: rY,
+              disabled: ZO,
               advancedMode: !1
             })]
           })
@@ -198,93 +198,93 @@ export const modules = {
       })
     }
   },
-  7604: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => pY
+  7413: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => QO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(6793),
-      qY = bY(1517),
-      BY = bY(1587),
-      VY = bY(1418);
-    const yY = [...vY.n, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(6594),
+      nO = EO(1358),
+      dO = EO(1431),
+      BO = EO(1265);
+    const HO = [...zO.k, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function pY(YY) {
+    function QO(OO) {
       const {
-        disabled: QY,
-        hideWrapper: bY
-      } = YY, {
-        t: lY
-      } = (0, qY.B)(), HY = (YY.advancedMode ? yY.map((QY => [QY, YY.callbacks[QY]])) : vY.n.map((QY => [QY, YY.callbacks[QY]]))).map((YY => {
-        let [bY, lY] = YY;
-        return (0, VY.jsx)(ZY, {
-          plugin: bY,
-          callbacks: lY,
-          disabled: QY
-        }, bY)
+        disabled: yO,
+        hideWrapper: EO
+      } = OO, {
+        t: kO
+      } = (0, nO.B)(), LO = (OO.advancedMode ? HO.map((yO => [yO, OO.callbacks[yO]])) : zO.k.map((yO => [yO, OO.callbacks[yO]]))).map((OO => {
+        let [EO, kO] = OO;
+        return (0, BO.jsx)(hO, {
+          plugin: EO,
+          callbacks: kO,
+          disabled: yO
+        }, EO)
       }));
-      return bY ? (0, VY.jsx)("div", {
+      return EO ? (0, BO.jsx)("div", {
         className: "PluginsGrid",
-        children: HY
-      }) : (0, VY.jsxs)("div", {
+        children: LO
+      }) : (0, BO.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, VY.jsx)("div", {
+        children: [(0, BO.jsx)("div", {
           className: "SectionTitle",
-          children: lY("worldBuilder:pluginsSection")
-        }), (0, VY.jsx)(BY.c, {
+          children: kO("worldBuilder:pluginsSection")
+        }), (0, BO.jsx)(dO.b, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: HY
+          children: LO
         })]
       })
     }
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        plugin: QY,
+        plugin: yO,
         callbacks: {
-          isEnabled: bY,
-          sG: lY
+          isEnabled: EO,
+          JF: kO
         },
-        disabled: vY
-      } = YY;
+        disabled: zO
+      } = OO;
       const {
-        t: yY
-      } = (0, qY.B)(), pY = bY();
-      return (0, VY.jsxs)(BY.c, {
+        t: HO
+      } = (0, nO.B)(), QO = EO();
+      return (0, BO.jsxs)(dO.b, {
         level: 2,
-        className: HY()("PluginCard", {
-          PluginCardEnabled: pY,
-          PluginCardDisabledForm: vY
+        className: LO()("PluginCard", {
+          PluginCardEnabled: QO,
+          PluginCardDisabledForm: zO
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": vY || void 0,
+        "aria-disabled": zO || void 0,
         onClick: () => {
-          vY || lY(!pY)
+          zO || kO(!QO)
         },
-        children: [(0, VY.jsx)("div", {
+        children: [(0, BO.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, VY.jsx)("img", {
-            src: `/textures/games/classic/customGames/${QY}.png`,
-            alt: QY
+          children: (0, BO.jsx)("img", {
+            src: `/textures/games/classic/customGames/${yO}.png`,
+            alt: yO
           })
-        }), (0, VY.jsxs)("div", {
+        }), (0, BO.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, VY.jsx)("div", {
+          children: [(0, BO.jsx)("div", {
             className: "PluginCardTitle",
-            children: yY(fY[QY])
-          }), (0, VY.jsx)("div", {
+            children: HO(VO[yO])
+          }), (0, BO.jsx)("div", {
             className: "PluginCardDescription",
-            children: yY(CY[QY])
+            children: HO(tO[yO])
           })]
-        }), (0, VY.jsx)("span", {
+        }), (0, BO.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: yY(pY ? "general:on" : "general:off")
+          children: HO(QO ? "general:on" : "general:off")
         })]
       })
     }
-    const fY = {
+    const VO = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -293,7 +293,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      CY = {
+      tO = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -303,99 +303,99 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  37800: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => pY,
-      e: () => ZY
+  37483: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => QO,
+      h: () => hO
     });
-    var lY = bY(1587),
-      HY = (bY(64), bY(1391)),
-      vY = bY.n(HY),
-      qY = bY(6793),
-      BY = bY(438),
-      VY = bY(1517),
-      yY = bY(1418);
+    var kO = EO(1431),
+      LO = (EO(58), EO(1230)),
+      zO = EO.n(LO),
+      nO = EO(6594),
+      dO = EO(399),
+      BO = EO(1358),
+      HO = EO(1265);
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        value: QY,
-        onChange: bY,
-        showAll: HY,
-        disabled: pY = !1
-      } = YY;
+        value: yO,
+        onChange: EO,
+        showAll: LO,
+        disabled: QO = !1
+      } = OO;
       const {
-        t: ZY
-      } = (0, VY.B)();
-      return (0, yY.jsxs)("div", {
-        className: vY()("BloxdForm GamemodeForm", {
-          BasicOptions: !HY
+        t: hO
+      } = (0, BO.B)();
+      return (0, HO.jsxs)("div", {
+        className: zO()("BloxdForm GamemodeForm", {
+          BasicOptions: !LO
         }),
-        children: [(0, yY.jsx)("div", {
+        children: [(0, HO.jsx)("div", {
           className: "SectionTitle",
-          children: ZY("classic:defaultGamemode")
-        }), (0, yY.jsx)(lY.c, {
+          children: hO("classic:defaultGamemode")
+        }), (0, HO.jsx)(kO.b, {
           level: 2,
           className: "SectionBody",
-          children: qY.D.map((YY => HY || (0, qY.x)(YY) ? (0, yY.jsx)("button", {
+          children: nO.D.map((OO => LO || (0, nO.u)(OO) ? (0, HO.jsx)("button", {
             type: "button",
-            className: vY()("WorldGamemode", {
-              Selected: QY === YY
+            className: zO()("WorldGamemode", {
+              Selected: yO === OO
             }),
-            disabled: pY,
+            disabled: QO,
             onClick: () => {
-              bY(YY)
+              EO(OO)
             },
             style: {
-              "--background-image": `url(${BY.s[YY]})`
+              "--background-image": `url(${dO.t[OO]})`
             },
-            children: BY.r[YY]
-          }, YY) : null))
+            children: dO.q[OO]
+          }, OO) : null))
         })]
       })
     }
 
-    function ZY(YY) {
+    function hO(OO) {
       let {
-        mapTypes: QY,
-        value: bY,
-        onChange: HY,
-        showAll: pY,
-        disabled: ZY = !1,
-        children: fY
-      } = YY;
+        mapTypes: yO,
+        value: EO,
+        onChange: LO,
+        showAll: QO,
+        disabled: hO = !1,
+        children: VO
+      } = OO;
       const {
-        t: CY
-      } = (0, VY.B)();
-      return (0, yY.jsxs)("div", {
-        className: vY()("BloxdForm MapTypeForm", {
-          BasicOptions: !pY
+        t: tO
+      } = (0, BO.B)();
+      return (0, HO.jsxs)("div", {
+        className: zO()("BloxdForm MapTypeForm", {
+          BasicOptions: !QO
         }),
-        children: [(0, yY.jsx)("div", {
+        children: [(0, HO.jsx)("div", {
           className: "SectionTitle",
-          children: CY("customLobby:mapType")
-        }), (0, yY.jsx)(lY.c, {
+          children: tO("customLobby:mapType")
+        }), (0, HO.jsx)(kO.b, {
           level: 2,
           className: "SectionBody",
-          children: QY.map((YY => pY || (0, qY.z)(YY) ? (0, yY.jsx)("button", {
+          children: yO.map((OO => QO || (0, nO.w)(OO) ? (0, HO.jsx)("button", {
             type: "button",
-            className: vY()("MapType", {
-              Selected: bY === YY
+            className: zO()("MapType", {
+              Selected: EO === OO
             }),
-            disabled: ZY,
+            disabled: hO,
             onClick: () => {
-              HY(YY)
+              LO(OO)
             },
             style: {
-              "--background-image": `url(${BY.m[YY]})`
+              "--background-image": `url(${dO.k[OO]})`
             },
-            children: BY.l[YY]
-          }, YY) : null))
-        }), fY]
+            children: dO.i[OO]
+          }, OO) : null))
+        }), VO]
       })
     }
   },
-  7600: () => {},
-  37788: () => {}
+  7405: () => {},
+  37472: () => {}
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,173 +1,173 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  9503: (YY, QY, bY) => {
-    function lY(YY) {
-      return lY = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(YY) {
-        return typeof YY
-      } : function(YY) {
-        return YY && "function" == typeof Symbol && YY.constructor === Symbol && YY !== Symbol.prototype ? "symbol" : typeof YY
-      }, lY(YY)
+  9236: (OO, yO, EO) => {
+    function kO(OO) {
+      return kO = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(OO) {
+        return typeof OO
+      } : function(OO) {
+        return OO && "function" == typeof Symbol && OO.constructor === Symbol && OO !== Symbol.prototype ? "symbol" : typeof OO
+      }, kO(OO)
     }
-    Object.defineProperty(QY, "__esModule", {
+    Object.defineProperty(yO, "__esModule", {
       value: !0
-    }), QY.default = void 0;
-    var HY = ZY(bY(1391)),
-      vY = function(YY, QY) {
-        if (!QY && YY && YY.__esModule) return YY;
-        if (null === YY || "object" !== lY(YY) && "function" !== typeof YY) return {
-          default: YY
+    }), yO.default = void 0;
+    var LO = hO(EO(1230)),
+      zO = function(OO, yO) {
+        if (!yO && OO && OO.__esModule) return OO;
+        if (null === OO || "object" !== kO(OO) && "function" !== typeof OO) return {
+          default: OO
         };
-        var bY = pY(QY);
-        if (bY && bY.has(YY)) return bY.get(YY);
-        var HY = {},
-          vY = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var qY in YY)
-          if ("default" !== qY && Object.prototype.hasOwnProperty.call(YY, qY)) {
-            var BY = vY ? Object.getOwnPropertyDescriptor(YY, qY) : null;
-            BY && (BY.get || BY.set) ? Object.defineProperty(HY, qY, BY) : HY[qY] = YY[qY]
-          } HY.default = YY, bY && bY.set(YY, HY);
-        return HY
-      }(bY(64)),
-      qY = ZY(bY(7636)),
-      BY = ZY(bY(9511)),
-      VY = bY(9514),
-      yY = bY(1418);
+        var EO = QO(yO);
+        if (EO && EO.has(OO)) return EO.get(OO);
+        var LO = {},
+          zO = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var nO in OO)
+          if ("default" !== nO && Object.prototype.hasOwnProperty.call(OO, nO)) {
+            var dO = zO ? Object.getOwnPropertyDescriptor(OO, nO) : null;
+            dO && (dO.get || dO.set) ? Object.defineProperty(LO, nO, dO) : LO[nO] = OO[nO]
+          } LO.default = OO, EO && EO.set(OO, LO);
+        return LO
+      }(EO(58)),
+      nO = hO(EO(7444)),
+      dO = hO(EO(9242)),
+      BO = EO(9249),
+      HO = EO(1265);
 
-    function pY(YY) {
+    function QO(OO) {
       if ("function" !== typeof WeakMap) return null;
-      var QY = new WeakMap,
-        bY = new WeakMap;
-      return (pY = function(YY) {
-        return YY ? bY : QY
-      })(YY)
+      var yO = new WeakMap,
+        EO = new WeakMap;
+      return (QO = function(OO) {
+        return OO ? EO : yO
+      })(OO)
     }
 
-    function ZY(YY) {
-      return YY && YY.__esModule ? YY : {
-        default: YY
+    function hO(OO) {
+      return OO && OO.__esModule ? OO : {
+        default: OO
       }
     }
 
-    function fY(YY, QY) {
-      var bY = "undefined" !== typeof Symbol && YY[Symbol.iterator] || YY["@@iterator"];
-      if (!bY) {
-        if (Array.isArray(YY) || (bY = function(YY, QY) {
-            if (!YY) return;
-            if ("string" === typeof YY) return CY(YY, QY);
-            var bY = Object.prototype.toString.call(YY).slice(8, -1);
-            "Object" === bY && YY.constructor && (bY = YY.constructor.name);
-            if ("Map" === bY || "Set" === bY) return Array.from(YY);
-            if ("Arguments" === bY || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(bY)) return CY(YY, QY)
-          }(YY)) || QY && YY && "number" === typeof YY.length) {
-          bY && (YY = bY);
-          var lY = 0,
-            HY = function() {};
+    function VO(OO, yO) {
+      var EO = "undefined" !== typeof Symbol && OO[Symbol.iterator] || OO["@@iterator"];
+      if (!EO) {
+        if (Array.isArray(OO) || (EO = function(OO, yO) {
+            if (!OO) return;
+            if ("string" === typeof OO) return tO(OO, yO);
+            var EO = Object.prototype.toString.call(OO).slice(8, -1);
+            "Object" === EO && OO.constructor && (EO = OO.constructor.name);
+            if ("Map" === EO || "Set" === EO) return Array.from(OO);
+            if ("Arguments" === EO || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(EO)) return tO(OO, yO)
+          }(OO)) || yO && OO && "number" === typeof OO.length) {
+          EO && (OO = EO);
+          var kO = 0,
+            LO = function() {};
           return {
-            s: HY,
+            s: LO,
             n: function() {
-              return lY >= YY.length ? {
+              return kO >= OO.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: YY[lY++]
+                value: OO[kO++]
               }
             },
-            e: function(YY) {
-              throw YY
+            e: function(OO) {
+              throw OO
             },
-            f: HY
+            f: LO
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var vY, qY = !0,
-        BY = !1;
+      var zO, nO = !0,
+        dO = !1;
       return {
         s: function() {
-          bY = bY.call(YY)
+          EO = EO.call(OO)
         },
         n: function() {
-          var YY = bY.next();
-          return qY = YY.done, YY
+          var OO = EO.next();
+          return nO = OO.done, OO
         },
-        e: function(YY) {
-          BY = !0, vY = YY
+        e: function(OO) {
+          dO = !0, zO = OO
         },
         f: function() {
           try {
-            qY || null == bY.return || bY.return()
+            nO || null == EO.return || EO.return()
           } finally {
-            if (BY) throw vY
+            if (dO) throw zO
           }
         }
       }
     }
 
-    function CY(YY, QY) {
-      (null == QY || QY > YY.length) && (QY = YY.length);
-      for (var bY = 0, lY = new Array(QY); bY < QY; bY++) lY[bY] = YY[bY];
-      return lY
+    function tO(OO, yO) {
+      (null == yO || yO > OO.length) && (yO = OO.length);
+      for (var EO = 0, kO = new Array(yO); EO < yO; EO++) kO[EO] = OO[EO];
+      return kO
     }
 
-    function oY(YY, QY) {
-      for (var bY = 0; bY < QY.length; bY++) {
-        var lY = QY[bY];
-        lY.enumerable = lY.enumerable || !1, lY.configurable = !0, "value" in lY && (lY.writable = !0), Object.defineProperty(YY, lY.key, lY)
+    function gO(OO, yO) {
+      for (var EO = 0; EO < yO.length; EO++) {
+        var kO = yO[EO];
+        kO.enumerable = kO.enumerable || !1, kO.configurable = !0, "value" in kO && (kO.writable = !0), Object.defineProperty(OO, kO.key, kO)
       }
     }
 
-    function FY(YY, QY) {
-      return FY = Object.setPrototypeOf || function(YY, QY) {
-        return YY.__proto__ = QY, YY
-      }, FY(YY, QY)
+    function wO(OO, yO) {
+      return wO = Object.setPrototypeOf || function(OO, yO) {
+        return OO.__proto__ = yO, OO
+      }, wO(OO, yO)
     }
 
-    function xY(YY) {
-      var QY = function() {
+    function bO(OO) {
+      var yO = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (YY) {
+        } catch (OO) {
           return !1
         }
       }();
       return function() {
-        var bY, HY = eY(YY);
-        if (QY) {
-          var vY = eY(this).constructor;
-          bY = Reflect.construct(HY, arguments, vY)
-        } else bY = HY.apply(this, arguments);
-        return function(YY, QY) {
-          if (QY && ("object" === lY(QY) || "function" === typeof QY)) return QY;
-          if (void 0 !== QY) throw new TypeError("Derived constructors may only return object or undefined");
-          return KY(YY)
-        }(this, bY)
+        var EO, LO = UO(OO);
+        if (yO) {
+          var zO = UO(this).constructor;
+          EO = Reflect.construct(LO, arguments, zO)
+        } else EO = LO.apply(this, arguments);
+        return function(OO, yO) {
+          if (yO && ("object" === kO(yO) || "function" === typeof yO)) return yO;
+          if (void 0 !== yO) throw new TypeError("Derived constructors may only return object or undefined");
+          return DO(OO)
+        }(this, EO)
       }
     }
 
-    function KY(YY) {
-      if (void 0 === YY) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return YY
+    function DO(OO) {
+      if (void 0 === OO) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return OO
     }
 
-    function eY(YY) {
-      return eY = Object.setPrototypeOf ? Object.getPrototypeOf : function(YY) {
-        return YY.__proto__ || Object.getPrototypeOf(YY)
-      }, eY(YY)
+    function UO(OO) {
+      return UO = Object.setPrototypeOf ? Object.getPrototypeOf : function(OO) {
+        return OO.__proto__ || Object.getPrototypeOf(OO)
+      }, UO(OO)
     }
 
-    function DY(YY, QY, bY) {
-      return QY in YY ? Object.defineProperty(YY, QY, {
-        value: bY,
+    function RO(OO, yO, EO) {
+      return yO in OO ? Object.defineProperty(OO, yO, {
+        value: EO,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : YY[QY] = bY, YY
+      }) : OO[yO] = EO, OO
     }
-    var GY = {
+    var KO = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      AY = function(YY) {
-        ! function(YY, QY) {
-          if ("function" !== typeof QY && null !== QY) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(YY, "prototype", {
-            value: Object.create(QY && QY.prototype, {
+      cO = function(OO) {
+        ! function(OO, yO) {
+          if ("function" !== typeof yO && null !== yO) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(OO, "prototype", {
+            value: Object.create(yO && yO.prototype, {
               constructor: {
-                value: YY,
+                value: OO,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), QY && FY(YY, QY)
-        }(qY, YY);
-        var QY, bY, lY, vY = xY(qY);
+          }), yO && wO(OO, yO)
+        }(nO, OO);
+        var yO, EO, kO, zO = bO(nO);
 
-        function qY(YY, QY) {
-          var bY;
-          return function(YY, QY) {
-            if (!(YY instanceof QY)) throw new TypeError("Cannot call a class as a function")
-          }(this, qY), DY(KY(bY = vY.call(this, YY, QY)), "handleFormat", (function(YY) {
-            var QY = bY.props.format;
-            return QY ? QY(YY) : YY
-          })), DY(KY(bY), "handleUpdate", (function() {
-            if (bY.slider) {
-              var YY = bY.props.orientation,
-                QY = (0, VY.capitalize)(GY.orientation[YY].dimension),
-                lY = bY.slider["offset".concat(QY)],
-                HY = bY.handle["offset".concat(QY)];
-              bY.setState({
-                limit: lY - HY,
-                grab: HY / 2
+        function nO(OO, yO) {
+          var EO;
+          return function(OO, yO) {
+            if (!(OO instanceof yO)) throw new TypeError("Cannot call a class as a function")
+          }(this, nO), RO(DO(EO = zO.call(this, OO, yO)), "handleFormat", (function(OO) {
+            var yO = EO.props.format;
+            return yO ? yO(OO) : OO
+          })), RO(DO(EO), "handleUpdate", (function() {
+            if (EO.slider) {
+              var OO = EO.props.orientation,
+                yO = (0, BO.capitalize)(KO.orientation[OO].dimension),
+                kO = EO.slider["offset".concat(yO)],
+                LO = EO.handle["offset".concat(yO)];
+              EO.setState({
+                limit: kO - LO,
+                grab: LO / 2
               })
             }
-          })), DY(KY(bY), "handleStart", (function(YY) {
-            var QY = bY.props.onChangeStart;
-            document.addEventListener("mousemove", bY.handleDrag), document.addEventListener("mouseup", bY.handleEnd), bY.setState({
+          })), RO(DO(EO), "handleStart", (function(OO) {
+            var yO = EO.props.onChangeStart;
+            document.addEventListener("mousemove", EO.handleDrag), document.addEventListener("mouseup", EO.handleEnd), EO.setState({
               active: !0
             }, (function() {
-              QY && QY(YY)
+              yO && yO(OO)
             }))
-          })), DY(KY(bY), "handleDrag", (function(YY) {
-            YY.stopPropagation();
-            var QY = bY.props.onChange,
-              lY = YY.target,
-              HY = lY.className,
-              vY = lY.classList,
-              qY = lY.dataset;
-            if (QY && "rangeslider__labels" !== HY) {
-              var BY = bY.position(YY);
-              vY && vY.contains("rangeslider__label-item") && qY.value && (BY = parseFloat(qY.value)), QY && QY(BY, YY)
+          })), RO(DO(EO), "handleDrag", (function(OO) {
+            OO.stopPropagation();
+            var yO = EO.props.onChange,
+              kO = OO.target,
+              LO = kO.className,
+              zO = kO.classList,
+              nO = kO.dataset;
+            if (yO && "rangeslider__labels" !== LO) {
+              var dO = EO.position(OO);
+              zO && zO.contains("rangeslider__label-item") && nO.value && (dO = parseFloat(nO.value)), yO && yO(dO, OO)
             }
-          })), DY(KY(bY), "handleEnd", (function(YY) {
-            var QY = bY.props.onChangeComplete;
-            bY.setState({
+          })), RO(DO(EO), "handleEnd", (function(OO) {
+            var yO = EO.props.onChangeComplete;
+            EO.setState({
               active: !1
             }, (function() {
-              QY && QY(YY)
-            })), document.removeEventListener("mousemove", bY.handleDrag), document.removeEventListener("mouseup", bY.handleEnd)
-          })), DY(KY(bY), "handleKeyDown", (function(YY) {
-            YY.preventDefault();
-            var QY, lY = YY.keyCode,
-              HY = bY.props,
-              vY = HY.value,
-              qY = HY.min,
-              BY = HY.max,
-              VY = HY.step,
-              yY = HY.onChange;
-            switch (lY) {
+              yO && yO(OO)
+            })), document.removeEventListener("mousemove", EO.handleDrag), document.removeEventListener("mouseup", EO.handleEnd)
+          })), RO(DO(EO), "handleKeyDown", (function(OO) {
+            OO.preventDefault();
+            var yO, kO = OO.keyCode,
+              LO = EO.props,
+              zO = LO.value,
+              nO = LO.min,
+              dO = LO.max,
+              BO = LO.step,
+              HO = LO.onChange;
+            switch (kO) {
               case 38:
               case 39:
-                QY = vY + VY > BY ? BY : vY + VY, yY && yY(QY, YY);
+                yO = zO + BO > dO ? dO : zO + BO, HO && HO(yO, OO);
                 break;
               case 37:
               case 40:
-                QY = vY - VY < qY ? qY : vY - VY, yY && yY(QY, YY)
+                yO = zO - BO < nO ? nO : zO - BO, HO && HO(yO, OO)
             }
-          })), DY(KY(bY), "getPositionFromValue", (function(YY) {
-            var QY = bY.state.limit,
-              lY = bY.props,
-              HY = lY.min,
-              vY = (YY - HY) / (lY.max - HY);
-            return Math.round(vY * QY)
-          })), DY(KY(bY), "getValueFromPosition", (function(YY) {
-            var QY = bY.state.limit,
-              lY = bY.props,
-              HY = lY.orientation,
-              vY = lY.min,
-              qY = lY.max,
-              BY = lY.step,
-              yY = (0, VY.clamp)(YY, 0, QY) / (QY || 1),
-              pY = BY * Math.round(yY * (qY - vY) / BY),
-              ZY = "horizontal" === HY ? pY + vY : qY - pY;
-            return (0, VY.clamp)(ZY, vY, qY)
-          })), DY(KY(bY), "position", (function(YY) {
-            var QY = bY.state.grab,
-              lY = bY.props,
-              HY = lY.orientation,
-              vY = lY.reverse,
-              qY = bY.slider,
-              BY = GY.orientation[HY].coordinate,
-              yY = vY ? GY.orientation[HY].reverseDirection : GY.orientation[HY].direction,
-              pY = "client".concat((0, VY.capitalize)(BY)),
-              ZY = YY.touches ? YY.touches[0][pY] : YY[pY],
-              fY = qY.getBoundingClientRect()[yY],
-              CY = vY ? fY - ZY - QY : ZY - fY - QY;
-            return bY.getValueFromPosition(CY)
-          })), DY(KY(bY), "coordinates", (function(YY) {
-            var QY = bY.state,
-              lY = QY.limit,
-              HY = QY.grab,
-              vY = bY.props.orientation,
-              qY = bY.getValueFromPosition(YY),
-              BY = bY.getPositionFromValue(qY),
-              VY = "horizontal" === vY ? BY + HY : BY;
+          })), RO(DO(EO), "getPositionFromValue", (function(OO) {
+            var yO = EO.state.limit,
+              kO = EO.props,
+              LO = kO.min,
+              zO = (OO - LO) / (kO.max - LO);
+            return Math.round(zO * yO)
+          })), RO(DO(EO), "getValueFromPosition", (function(OO) {
+            var yO = EO.state.limit,
+              kO = EO.props,
+              LO = kO.orientation,
+              zO = kO.min,
+              nO = kO.max,
+              dO = kO.step,
+              HO = (0, BO.clamp)(OO, 0, yO) / (yO || 1),
+              QO = dO * Math.round(HO * (nO - zO) / dO),
+              hO = "horizontal" === LO ? QO + zO : nO - QO;
+            return (0, BO.clamp)(hO, zO, nO)
+          })), RO(DO(EO), "position", (function(OO) {
+            var yO = EO.state.grab,
+              kO = EO.props,
+              LO = kO.orientation,
+              zO = kO.reverse,
+              nO = EO.slider,
+              dO = KO.orientation[LO].coordinate,
+              HO = zO ? KO.orientation[LO].reverseDirection : KO.orientation[LO].direction,
+              QO = "client".concat((0, BO.capitalize)(dO)),
+              hO = OO.touches ? OO.touches[0][QO] : OO[QO],
+              VO = nO.getBoundingClientRect()[HO],
+              tO = zO ? VO - hO - yO : hO - VO - yO;
+            return EO.getValueFromPosition(tO)
+          })), RO(DO(EO), "coordinates", (function(OO) {
+            var yO = EO.state,
+              kO = yO.limit,
+              LO = yO.grab,
+              zO = EO.props.orientation,
+              nO = EO.getValueFromPosition(OO),
+              dO = EO.getPositionFromValue(nO),
+              BO = "horizontal" === zO ? dO + LO : dO;
             return {
-              fill: "horizontal" === vY ? VY : lY - VY,
-              handle: VY,
-              label: VY
+              fill: "horizontal" === zO ? BO : kO - BO,
+              handle: BO,
+              label: BO
             }
-          })), DY(KY(bY), "renderLabels", (function(YY) {
-            return (0, yY.jsx)("ul", {
-              ref: function(YY) {
-                bY.labels = YY
+          })), RO(DO(EO), "renderLabels", (function(OO) {
+            return (0, HO.jsx)("ul", {
+              ref: function(OO) {
+                EO.labels = OO
               },
-              className: (0, HY.default)("rangeslider__labels"),
-              children: YY
+              className: (0, LO.default)("rangeslider__labels"),
+              children: OO
             })
-          })), bY.state = {
+          })), EO.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, bY
+          }, EO
         }
-        return QY = qY, (bY = [{
+        return yO = nO, (EO = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new BY.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new dO.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var YY = this,
-              QY = this.props,
-              bY = QY.value,
-              lY = QY.orientation,
-              vY = QY.className,
-              qY = QY.tooltip,
-              BY = QY.reverse,
-              VY = QY.labels,
-              pY = QY.min,
-              ZY = QY.max,
-              CY = QY.handleLabel,
-              oY = this.state.active,
-              FY = GY.orientation[lY].dimension,
-              xY = BY ? GY.orientation[lY].reverseDirection : GY.orientation[lY].direction,
-              KY = this.getPositionFromValue(bY),
-              eY = this.coordinates(KY),
-              AY = DY({}, FY, "".concat(eY.fill, "px")),
-              LY = DY({}, xY, "".concat(eY.handle, "px")),
-              mY = qY && oY,
-              PY = [],
-              rY = Object.keys(VY);
-            if (rY.length > 0) {
-              var jY, cY = fY(rY = rY.sort((function(YY, QY) {
-                return BY ? YY - QY : QY - YY
+            var OO = this,
+              yO = this.props,
+              EO = yO.value,
+              kO = yO.orientation,
+              zO = yO.className,
+              nO = yO.tooltip,
+              dO = yO.reverse,
+              BO = yO.labels,
+              QO = yO.min,
+              hO = yO.max,
+              tO = yO.handleLabel,
+              gO = this.state.active,
+              wO = KO.orientation[kO].dimension,
+              bO = dO ? KO.orientation[kO].reverseDirection : KO.orientation[kO].direction,
+              DO = this.getPositionFromValue(EO),
+              UO = this.coordinates(DO),
+              cO = RO({}, wO, "".concat(UO.fill, "px")),
+              FO = RO({}, bO, "".concat(UO.handle, "px")),
+              fO = nO && gO,
+              GO = [],
+              ZO = Object.keys(BO);
+            if (ZO.length > 0) {
+              var vO, JO = VO(ZO = ZO.sort((function(OO, yO) {
+                return dO ? OO - yO : yO - OO
               })));
               try {
-                for (cY.s(); !(jY = cY.n()).done;) {
-                  var hY = jY.value,
-                    wY = this.getPositionFromValue(hY),
-                    dY = this.coordinates(wY),
-                    gY = DY({}, xY, "".concat(dY.label, "px"));
-                  PY.push((0, yY.jsx)("li", {
-                    className: (0, HY.default)("rangeslider__label-item"),
-                    "data-value": hY,
+                for (JO.s(); !(vO = JO.n()).done;) {
+                  var pO = vO.value,
+                    mO = this.getPositionFromValue(pO),
+                    jO = this.coordinates(mO),
+                    sO = RO({}, bO, "".concat(jO.label, "px"));
+                  GO.push((0, HO.jsx)("li", {
+                    className: (0, LO.default)("rangeslider__label-item"),
+                    "data-value": pO,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: gY,
-                    children: this.props.labels[hY]
-                  }, hY))
+                    style: sO,
+                    children: this.props.labels[pO]
+                  }, pO))
                 }
-              } catch (zY) {
-                cY.e(zY)
+              } catch (oO) {
+                JO.e(oO)
               } finally {
-                cY.f()
+                JO.f()
               }
             }
-            return (0, yY.jsxs)("div", {
-              ref: function(QY) {
-                YY.slider = QY
+            return (0, HO.jsxs)("div", {
+              ref: function(yO) {
+                OO.slider = yO
               },
-              className: (0, HY.default)("rangeslider", "rangeslider-".concat(lY), {
-                "rangeslider-reverse": BY
-              }, vY),
+              className: (0, LO.default)("rangeslider", "rangeslider-".concat(kO), {
+                "rangeslider-reverse": dO
+              }, zO),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": pY,
-              "aria-valuemax": ZY,
-              "aria-valuenow": bY,
-              "aria-orientation": lY,
-              children: [(0, yY.jsx)("div", {
+              "aria-valuemin": QO,
+              "aria-valuemax": hO,
+              "aria-valuenow": EO,
+              "aria-orientation": kO,
+              children: [(0, HO.jsx)("div", {
                 className: "rangeslider__fill",
-                style: AY
-              }), (0, yY.jsxs)("div", {
-                ref: function(QY) {
-                  YY.handle = QY
+                style: cO
+              }), (0, HO.jsxs)("div", {
+                ref: function(yO) {
+                  OO.handle = yO
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: LY,
+                style: FO,
                 tabIndex: 0,
-                children: [mY && (0, yY.jsx)("div", {
-                  ref: function(QY) {
-                    YY.tooltip = QY
+                children: [fO && (0, HO.jsx)("div", {
+                  ref: function(yO) {
+                    OO.tooltip = yO
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, yY.jsx)("span", {
-                    children: this.handleFormat(bY)
+                  children: (0, HO.jsx)("span", {
+                    children: this.handleFormat(EO)
                   })
-                }), (0, yY.jsx)("div", {
+                }), (0, HO.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: CY
+                  children: tO
                 })]
-              }), VY && this.renderLabels(PY)]
+              }), BO && this.renderLabels(GO)]
             })
           }
-        }]) && oY(QY.prototype, bY), lY && oY(QY, lY), Object.defineProperty(QY, "prototype", {
+        }]) && gO(yO.prototype, EO), kO && gO(yO, kO), Object.defineProperty(yO, "prototype", {
           writable: !1
-        }), qY
-      }(vY.Component);
-    DY(AY, "propTypes", {
-      min: qY.default.number,
-      max: qY.default.number,
-      step: qY.default.number,
-      value: qY.default.number,
-      orientation: qY.default.string,
-      tooltip: qY.default.bool,
-      reverse: qY.default.bool,
-      labels: qY.default.object,
-      handleLabel: qY.default.string,
-      format: qY.default.func,
-      onChangeStart: qY.default.func,
-      onChange: qY.default.func,
-      onChangeComplete: qY.default.func
-    }), DY(AY, "defaultProps", {
+        }), nO
+      }(zO.Component);
+    RO(cO, "propTypes", {
+      min: nO.default.number,
+      max: nO.default.number,
+      step: nO.default.number,
+      value: nO.default.number,
+      orientation: nO.default.string,
+      tooltip: nO.default.bool,
+      reverse: nO.default.bool,
+      labels: nO.default.object,
+      handleLabel: nO.default.string,
+      format: nO.default.func,
+      onChangeStart: nO.default.func,
+      onChange: nO.default.func,
+      onChangeComplete: nO.default.func
+    }), RO(cO, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var LY = AY;
-    QY.default = LY
+    var FO = cO;
+    yO.default = FO
   },
-  9498: (YY, QY, bY) => {
-    var lY;
-    QY.c = void 0;
-    var HY = ((lY = bY(9503)) && lY.__esModule ? lY : {
-      default: lY
+  9227: (OO, yO, EO) => {
+    var kO;
+    yO.d = void 0;
+    var LO = ((kO = EO(9236)) && kO.__esModule ? kO : {
+      default: kO
     }).default;
-    QY.c = HY
+    yO.d = LO
   },
-  9514: (YY, QY) => {
-    Object.defineProperty(QY, "__esModule", {
+  9249: (OO, yO) => {
+    Object.defineProperty(yO, "__esModule", {
       value: !0
-    }), QY.capitalize = function(YY) {
-      return YY.charAt(0).toUpperCase() + YY.substr(1)
-    }, QY.clamp = function(YY, QY, bY) {
-      return Math.min(Math.max(YY, QY), bY)
+    }), yO.capitalize = function(OO) {
+      return OO.charAt(0).toUpperCase() + OO.substr(1)
+    }, yO.clamp = function(OO, yO, EO) {
+      return Math.min(Math.max(OO, yO), EO)
     }
   },
-  7643: (YY, QY, bY) => {
-    var lY = bY(7646);
+  7446: (OO, yO, EO) => {
+    var kO = EO(7449);
 
-    function HY() {}
+    function LO() {}
 
-    function vY() {}
-    vY.resetWarningCache = HY, YY.exports = function() {
-      function YY(YY, QY, bY, HY, vY, qY) {
-        if (qY !== lY) {
-          var BY = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw BY.name = "Invariant Violation", BY
+    function zO() {}
+    zO.resetWarningCache = LO, OO.exports = function() {
+      function OO(OO, yO, EO, LO, zO, nO) {
+        if (nO !== kO) {
+          var dO = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw dO.name = "Invariant Violation", dO
         }
       }
 
-      function QY() {
-        return YY
+      function yO() {
+        return OO
       }
-      YY.isRequired = YY;
-      var bY = {
-        array: YY,
-        bigint: YY,
-        bool: YY,
-        func: YY,
-        number: YY,
-        object: YY,
-        string: YY,
-        symbol: YY,
-        any: YY,
-        arrayOf: QY,
-        element: YY,
-        elementType: YY,
-        instanceOf: QY,
-        node: YY,
-        objectOf: QY,
-        oneOf: QY,
-        oneOfType: QY,
-        shape: QY,
-        exact: QY,
-        checkPropTypes: vY,
-        resetWarningCache: HY
+      OO.isRequired = OO;
+      var EO = {
+        array: OO,
+        bigint: OO,
+        bool: OO,
+        func: OO,
+        number: OO,
+        object: OO,
+        string: OO,
+        symbol: OO,
+        any: OO,
+        arrayOf: yO,
+        element: OO,
+        elementType: OO,
+        instanceOf: yO,
+        node: OO,
+        objectOf: yO,
+        oneOf: yO,
+        oneOfType: yO,
+        shape: yO,
+        exact: yO,
+        checkPropTypes: zO,
+        resetWarningCache: LO
       };
-      return bY.PropTypes = bY, bY
+      return EO.PropTypes = EO, EO
     }
   },
-  7636: (YY, QY, bY) => {
-    YY.exports = bY(7643)()
+  7444: (OO, yO, EO) => {
+    OO.exports = EO(7446)()
   },
-  7646: YY => {
-    YY.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7449: OO => {
+    OO.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  9511: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => PY
+  9242: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => GO
     });
-    var lY = function() {
+    var kO = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function YY(YY, QY) {
-          var bY = -1;
-          return YY.some((function(YY, lY) {
-            return YY[0] === QY && (bY = lY, !0)
-          })), bY
+        function OO(OO, yO) {
+          var EO = -1;
+          return OO.some((function(OO, kO) {
+            return OO[0] === yO && (EO = kO, !0)
+          })), EO
         }
         return function() {
-          function QY() {
+          function yO() {
             this.__entries__ = []
           }
-          return Object.defineProperty(QY.prototype, "size", {
+          return Object.defineProperty(yO.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), QY.prototype.get = function(QY) {
-            var bY = YY(this.__entries__, QY),
-              lY = this.__entries__[bY];
-            return lY && lY[1]
-          }, QY.prototype.set = function(QY, bY) {
-            var lY = YY(this.__entries__, QY);
-            ~lY ? this.__entries__[lY][1] = bY : this.__entries__.push([QY, bY])
-          }, QY.prototype.delete = function(QY) {
-            var bY = this.__entries__,
-              lY = YY(bY, QY);
-            ~lY && bY.splice(lY, 1)
-          }, QY.prototype.has = function(QY) {
-            return !!~YY(this.__entries__, QY)
-          }, QY.prototype.clear = function() {
+          }), yO.prototype.get = function(yO) {
+            var EO = OO(this.__entries__, yO),
+              kO = this.__entries__[EO];
+            return kO && kO[1]
+          }, yO.prototype.set = function(yO, EO) {
+            var kO = OO(this.__entries__, yO);
+            ~kO ? this.__entries__[kO][1] = EO : this.__entries__.push([yO, EO])
+          }, yO.prototype.delete = function(yO) {
+            var EO = this.__entries__,
+              kO = OO(EO, yO);
+            ~kO && EO.splice(kO, 1)
+          }, yO.prototype.has = function(yO) {
+            return !!~OO(this.__entries__, yO)
+          }, yO.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, QY.prototype.forEach = function(YY, QY) {
-            void 0 === QY && (QY = null);
-            for (var bY = 0, lY = this.__entries__; bY < lY.length; bY++) {
-              var HY = lY[bY];
-              YY.call(QY, HY[1], HY[0])
+          }, yO.prototype.forEach = function(OO, yO) {
+            void 0 === yO && (yO = null);
+            for (var EO = 0, kO = this.__entries__; EO < kO.length; EO++) {
+              var LO = kO[EO];
+              OO.call(yO, LO[1], LO[0])
             }
-          }, QY
+          }, yO
         }()
       }(),
-      HY = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      vY = "undefined" !== typeof bY.g && bY.g.Math === Math ? bY.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      qY = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(vY) : function(YY) {
+      LO = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      zO = "undefined" !== typeof EO.g && EO.g.Math === Math ? EO.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      nO = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(zO) : function(OO) {
         return setTimeout((function() {
-          return YY(Date.now())
+          return OO(Date.now())
         }), 1e3 / 60)
       };
-    var BY = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      VY = "undefined" !== typeof MutationObserver,
-      yY = function() {
-        function YY() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(YY, QY) {
-            var bY = !1,
-              lY = !1,
-              HY = 0;
+    var dO = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      BO = "undefined" !== typeof MutationObserver,
+      HO = function() {
+        function OO() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(OO, yO) {
+            var EO = !1,
+              kO = !1,
+              LO = 0;
 
-            function vY() {
-              bY && (bY = !1, YY()), lY && VY()
+            function zO() {
+              EO && (EO = !1, OO()), kO && BO()
             }
 
-            function BY() {
-              qY(vY)
+            function dO() {
+              nO(zO)
             }
 
-            function VY() {
-              var YY = Date.now();
-              if (bY) {
-                if (YY - HY < 2) return;
-                lY = !0
-              } else bY = !0, lY = !1, setTimeout(BY, QY);
-              HY = YY
+            function BO() {
+              var OO = Date.now();
+              if (EO) {
+                if (OO - LO < 2) return;
+                kO = !0
+              } else EO = !0, kO = !1, setTimeout(dO, yO);
+              LO = OO
             }
-            return VY
+            return BO
           }(this.refresh.bind(this), 20)
         }
-        return YY.prototype.addObserver = function(YY) {
-          ~this.observers_.indexOf(YY) || this.observers_.push(YY), this.connected_ || this.connect_()
-        }, YY.prototype.removeObserver = function(YY) {
-          var QY = this.observers_,
-            bY = QY.indexOf(YY);
-          ~bY && QY.splice(bY, 1), !QY.length && this.connected_ && this.disconnect_()
-        }, YY.prototype.refresh = function() {
+        return OO.prototype.addObserver = function(OO) {
+          ~this.observers_.indexOf(OO) || this.observers_.push(OO), this.connected_ || this.connect_()
+        }, OO.prototype.removeObserver = function(OO) {
+          var yO = this.observers_,
+            EO = yO.indexOf(OO);
+          ~EO && yO.splice(EO, 1), !yO.length && this.connected_ && this.disconnect_()
+        }, OO.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, YY.prototype.updateObservers_ = function() {
-          var YY = this.observers_.filter((function(YY) {
-            return YY.gatherActive(), YY.hasActive()
+        }, OO.prototype.updateObservers_ = function() {
+          var OO = this.observers_.filter((function(OO) {
+            return OO.gatherActive(), OO.hasActive()
           }));
-          return YY.forEach((function(YY) {
-            return YY.broadcastActive()
-          })), YY.length > 0
-        }, YY.prototype.connect_ = function() {
-          HY && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), VY ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return OO.forEach((function(OO) {
+            return OO.broadcastActive()
+          })), OO.length > 0
+        }, OO.prototype.connect_ = function() {
+          LO && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), BO ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, YY.prototype.disconnect_ = function() {
-          HY && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, YY.prototype.onTransitionEnd_ = function(YY) {
-          var QY = YY.propertyName,
-            bY = void 0 === QY ? "" : QY;
-          BY.some((function(YY) {
-            return !!~bY.indexOf(YY)
+        }, OO.prototype.disconnect_ = function() {
+          LO && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, OO.prototype.onTransitionEnd_ = function(OO) {
+          var yO = OO.propertyName,
+            EO = void 0 === yO ? "" : yO;
+          dO.some((function(OO) {
+            return !!~EO.indexOf(OO)
           })) && this.refresh()
-        }, YY.getInstance = function() {
-          return this.instance_ || (this.instance_ = new YY), this.instance_
-        }, YY.instance_ = null, YY
+        }, OO.getInstance = function() {
+          return this.instance_ || (this.instance_ = new OO), this.instance_
+        }, OO.instance_ = null, OO
       }(),
-      pY = function(YY, QY) {
-        for (var bY = 0, lY = Object.keys(QY); bY < lY.length; bY++) {
-          var HY = lY[bY];
-          Object.defineProperty(YY, HY, {
-            value: QY[HY],
+      QO = function(OO, yO) {
+        for (var EO = 0, kO = Object.keys(yO); EO < kO.length; EO++) {
+          var LO = kO[EO];
+          Object.defineProperty(OO, LO, {
+            value: yO[LO],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return YY
+        return OO
       },
-      ZY = function(YY) {
-        return YY && YY.ownerDocument && YY.ownerDocument.defaultView || vY
+      hO = function(OO) {
+        return OO && OO.ownerDocument && OO.ownerDocument.defaultView || zO
       },
-      fY = eY(0, 0, 0, 0);
+      VO = UO(0, 0, 0, 0);
 
-    function CY(YY) {
-      return parseFloat(YY) || 0
+    function tO(OO) {
+      return parseFloat(OO) || 0
     }
 
-    function oY(YY) {
-      for (var QY = [], bY = 1; bY < arguments.length; bY++) QY[bY - 1] = arguments[bY];
-      return QY.reduce((function(QY, bY) {
-        return QY + CY(YY["border-" + bY + "-width"])
+    function gO(OO) {
+      for (var yO = [], EO = 1; EO < arguments.length; EO++) yO[EO - 1] = arguments[EO];
+      return yO.reduce((function(yO, EO) {
+        return yO + tO(OO["border-" + EO + "-width"])
       }), 0)
     }
 
-    function FY(YY) {
-      var QY = YY.clientWidth,
-        bY = YY.clientHeight;
-      if (!QY && !bY) return fY;
-      var lY = ZY(YY).getComputedStyle(YY),
-        HY = function(YY) {
-          for (var QY = {}, bY = 0, lY = ["top", "right", "bottom", "left"]; bY < lY.length; bY++) {
-            var HY = lY[bY],
-              vY = YY["padding-" + HY];
-            QY[HY] = CY(vY)
+    function wO(OO) {
+      var yO = OO.clientWidth,
+        EO = OO.clientHeight;
+      if (!yO && !EO) return VO;
+      var kO = hO(OO).getComputedStyle(OO),
+        LO = function(OO) {
+          for (var yO = {}, EO = 0, kO = ["top", "right", "bottom", "left"]; EO < kO.length; EO++) {
+            var LO = kO[EO],
+              zO = OO["padding-" + LO];
+            yO[LO] = tO(zO)
           }
-          return QY
-        }(lY),
-        vY = HY.left + HY.right,
-        qY = HY.top + HY.bottom,
-        BY = CY(lY.width),
-        VY = CY(lY.height);
-      if ("border-box" === lY.boxSizing && (Math.round(BY + vY) !== QY && (BY -= oY(lY, "left", "right") + vY), Math.round(VY + qY) !== bY && (VY -= oY(lY, "top", "bottom") + qY)), ! function(YY) {
-          return YY === ZY(YY).document.documentElement
-        }(YY)) {
-        var yY = Math.round(BY + vY) - QY,
-          pY = Math.round(VY + qY) - bY;
-        1 !== Math.abs(yY) && (BY -= yY), 1 !== Math.abs(pY) && (VY -= pY)
+          return yO
+        }(kO),
+        zO = LO.left + LO.right,
+        nO = LO.top + LO.bottom,
+        dO = tO(kO.width),
+        BO = tO(kO.height);
+      if ("border-box" === kO.boxSizing && (Math.round(dO + zO) !== yO && (dO -= gO(kO, "left", "right") + zO), Math.round(BO + nO) !== EO && (BO -= gO(kO, "top", "bottom") + nO)), ! function(OO) {
+          return OO === hO(OO).document.documentElement
+        }(OO)) {
+        var HO = Math.round(dO + zO) - yO,
+          QO = Math.round(BO + nO) - EO;
+        1 !== Math.abs(HO) && (dO -= HO), 1 !== Math.abs(QO) && (BO -= QO)
       }
-      return eY(HY.left, HY.top, BY, VY)
+      return UO(LO.left, LO.top, dO, BO)
     }
-    var xY = "undefined" !== typeof SVGGraphicsElement ? function(YY) {
-      return YY instanceof ZY(YY).SVGGraphicsElement
-    } : function(YY) {
-      return YY instanceof ZY(YY).SVGElement && "function" === typeof YY.getBBox
+    var bO = "undefined" !== typeof SVGGraphicsElement ? function(OO) {
+      return OO instanceof hO(OO).SVGGraphicsElement
+    } : function(OO) {
+      return OO instanceof hO(OO).SVGElement && "function" === typeof OO.getBBox
     };
 
-    function KY(YY) {
-      return HY ? xY(YY) ? function(YY) {
-        var QY = YY.getBBox();
-        return eY(0, 0, QY.width, QY.height)
-      }(YY) : FY(YY) : fY
+    function DO(OO) {
+      return LO ? bO(OO) ? function(OO) {
+        var yO = OO.getBBox();
+        return UO(0, 0, yO.width, yO.height)
+      }(OO) : wO(OO) : VO
     }
 
-    function eY(YY, QY, bY, lY) {
+    function UO(OO, yO, EO, kO) {
       return {
-        x: YY,
-        y: QY,
-        width: bY,
-        height: lY
+        x: OO,
+        y: yO,
+        width: EO,
+        height: kO
       }
     }
-    var DY = function() {
-        function YY(YY) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = eY(0, 0, 0, 0), this.target = YY
+    var RO = function() {
+        function OO(OO) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = UO(0, 0, 0, 0), this.target = OO
         }
-        return YY.prototype.isActive = function() {
-          var YY = KY(this.target);
-          return this.contentRect_ = YY, YY.width !== this.broadcastWidth || YY.height !== this.broadcastHeight
-        }, YY.prototype.broadcastRect = function() {
-          var YY = this.contentRect_;
-          return this.broadcastWidth = YY.width, this.broadcastHeight = YY.height, YY
-        }, YY
+        return OO.prototype.isActive = function() {
+          var OO = DO(this.target);
+          return this.contentRect_ = OO, OO.width !== this.broadcastWidth || OO.height !== this.broadcastHeight
+        }, OO.prototype.broadcastRect = function() {
+          var OO = this.contentRect_;
+          return this.broadcastWidth = OO.width, this.broadcastHeight = OO.height, OO
+        }, OO
       }(),
-      GY = function(YY, QY) {
-        var bY = function(YY) {
-          var QY = YY.x,
-            bY = YY.y,
-            lY = YY.width,
-            HY = YY.height,
-            vY = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            qY = Object.create(vY.prototype);
-          return pY(qY, {
-            x: QY,
-            y: bY,
-            width: lY,
-            height: HY,
-            top: bY,
-            right: QY + lY,
-            bottom: HY + bY,
-            left: QY
-          }), qY
-        }(QY);
-        pY(this, {
-          target: YY,
-          contentRect: bY
+      KO = function(OO, yO) {
+        var EO = function(OO) {
+          var yO = OO.x,
+            EO = OO.y,
+            kO = OO.width,
+            LO = OO.height,
+            zO = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            nO = Object.create(zO.prototype);
+          return QO(nO, {
+            x: yO,
+            y: EO,
+            width: kO,
+            height: LO,
+            top: EO,
+            right: yO + kO,
+            bottom: LO + EO,
+            left: yO
+          }), nO
+        }(yO);
+        QO(this, {
+          target: OO,
+          contentRect: EO
         })
       },
-      AY = function() {
-        function YY(YY, QY, bY) {
-          if (this.activeObservations_ = [], this.observations_ = new lY, "function" !== typeof YY) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = YY, this.controller_ = QY, this.callbackCtx_ = bY
+      cO = function() {
+        function OO(OO, yO, EO) {
+          if (this.activeObservations_ = [], this.observations_ = new kO, "function" !== typeof OO) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = OO, this.controller_ = yO, this.callbackCtx_ = EO
         }
-        return YY.prototype.observe = function(YY) {
+        return OO.prototype.observe = function(OO) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(YY instanceof ZY(YY).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var QY = this.observations_;
-            QY.has(YY) || (QY.set(YY, new DY(YY)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(OO instanceof hO(OO).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var yO = this.observations_;
+            yO.has(OO) || (yO.set(OO, new RO(OO)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, YY.prototype.unobserve = function(YY) {
+        }, OO.prototype.unobserve = function(OO) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(YY instanceof ZY(YY).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var QY = this.observations_;
-            QY.has(YY) && (QY.delete(YY), QY.size || this.controller_.removeObserver(this))
+            if (!(OO instanceof hO(OO).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var yO = this.observations_;
+            yO.has(OO) && (yO.delete(OO), yO.size || this.controller_.removeObserver(this))
           }
-        }, YY.prototype.disconnect = function() {
+        }, OO.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, YY.prototype.gatherActive = function() {
-          var YY = this;
-          this.clearActive(), this.observations_.forEach((function(QY) {
-            QY.isActive() && YY.activeObservations_.push(QY)
+        }, OO.prototype.gatherActive = function() {
+          var OO = this;
+          this.clearActive(), this.observations_.forEach((function(yO) {
+            yO.isActive() && OO.activeObservations_.push(yO)
           }))
-        }, YY.prototype.broadcastActive = function() {
+        }, OO.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var YY = this.callbackCtx_,
-              QY = this.activeObservations_.map((function(YY) {
-                return new GY(YY.target, YY.broadcastRect())
+            var OO = this.callbackCtx_,
+              yO = this.activeObservations_.map((function(OO) {
+                return new KO(OO.target, OO.broadcastRect())
               }));
-            this.callback_.call(YY, QY, YY), this.clearActive()
+            this.callback_.call(OO, yO, OO), this.clearActive()
           }
-        }, YY.prototype.clearActive = function() {
+        }, OO.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, YY.prototype.hasActive = function() {
+        }, OO.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, YY
+        }, OO
       }(),
-      LY = "undefined" !== typeof WeakMap ? new WeakMap : new lY,
-      mY = function YY(QY) {
-        if (!(this instanceof YY)) throw new TypeError("Cannot call a class as a function.");
+      FO = "undefined" !== typeof WeakMap ? new WeakMap : new kO,
+      fO = function OO(yO) {
+        if (!(this instanceof OO)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var bY = yY.getInstance(),
-          lY = new AY(QY, bY, this);
-        LY.set(this, lY)
+        var EO = HO.getInstance(),
+          kO = new cO(yO, EO, this);
+        FO.set(this, kO)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(YY) {
-      mY.prototype[YY] = function() {
-        var QY;
-        return (QY = LY.get(this))[YY].apply(QY, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(OO) {
+      fO.prototype[OO] = function() {
+        var yO;
+        return (yO = FO.get(this))[OO].apply(yO, arguments)
       }
     }));
-    const PY = "undefined" !== typeof vY.ResizeObserver ? vY.ResizeObserver : mY
+    const GO = "undefined" !== typeof zO.ResizeObserver ? zO.ResizeObserver : fO
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

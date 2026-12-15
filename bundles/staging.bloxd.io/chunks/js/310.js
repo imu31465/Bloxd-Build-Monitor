@@ -1,106 +1,106 @@
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  43276: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      reportShaderPackCouldntRun: () => ZY,
-      reportShaderPackFailedInGame: () => fY,
-      reportShaderPackSession: () => CY
+  42959: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      reportShaderPackCouldntRun: () => hO,
+      reportShaderPackFailedInGame: () => VO,
+      reportShaderPackSession: () => tO
     });
-    var lY = bY(720),
-      HY = bY(898),
-      vY = bY(1943),
-      qY = bY(2345),
-      BY = bY(1956),
-      VY = bY(41448),
-      yY = bY(1263),
-      pY = bY(5470);
+    var kO = EO(685),
+      LO = EO(803),
+      zO = EO(1801),
+      nO = EO(2195),
+      dO = EO(1812),
+      BO = EO(41126),
+      HO = EO(1136),
+      QO = EO(5341);
 
-    function ZY(YY) {
-      (0, qY.reportClientError)("matchmake_failed", YY, lY.l[lY.l.SHADER_PACK])
+    function hO(OO) {
+      (0, nO.reportClientError)("matchmake_failed", OO, kO.n[kO.n.SHADER_PACK])
     }
 
-    function fY() {
-      ZY("shaderPack:failedToCompile"), pY.shaderPackPage.loadActivePreset().then((async YY => {
-        if (null !== YY && void 0 !== YY && YY.presetCopy) {
+    function VO() {
+      hO("shaderPack:failedToCompile"), QO.shaderPackPage.loadActivePreset().then((async OO => {
+        if (null !== OO && void 0 !== OO && OO.presetCopy) {
           const {
-            turnOffFailedPreset: QY
-          } = await bY.e(175).then((() => bY(9465)));
-          await QY(YY.presetCopy)
+            turnOffFailedPreset: yO
+          } = await EO.e(175).then((() => EO(9195)));
+          await yO(OO.presetCopy)
         }
-      })).catch((YY => {
-        console.error("Failed to turn off the shader pack preset", YY)
+      })).catch((OO => {
+        console.error("Failed to turn off the shader pack preset", OO)
       }))
     }
-    async function CY(YY, QY) {
-      var bY;
-      const lY = null === (bY = await pY.shaderPackPage.preload()) || void 0 === bY ? void 0 : bY.listing,
-        qY = (0, VY.c)();
-      lY && null !== qY && await BY.c.reportShaderPackSession(YY, {
-        packId: lY.packId,
-        sourceHash: lY.sourceHash,
-        game: (0, vY.g)(QY, HY.B, "other"),
-        playSessionId: qY,
-        visitSessionId: (0, yY.getVisitSessionId)()
+    async function tO(OO, yO) {
+      var EO;
+      const kO = null === (EO = await QO.shaderPackPage.preload()) || void 0 === EO ? void 0 : EO.listing,
+        nO = (0, BO.d)();
+      kO && null !== nO && await dO.d.reportShaderPackSession(OO, {
+        packId: kO.packId,
+        sourceHash: kO.sourceHash,
+        game: (0, zO.f)(yO, LO.B, "other"),
+        playSessionId: nO,
+        visitSessionId: (0, HO.getVisitSessionId)()
       })
     }
   },
-  41448: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => fY,
-      e: () => pY,
-      i: () => CY,
-      m: () => ZY
+  41126: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => VO,
+      h: () => QO,
+      k: () => tO,
+      n: () => hO
     });
-    var lY = bY(446),
-      HY = bY(1171),
-      vY = bY(1271),
-      qY = bY(29);
-    const BY = {
+    var kO = EO(404),
+      LO = EO(1048),
+      zO = EO(1140),
+      nO = EO(32);
+    const dO = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      VY = "playSessionGameNameWithVariation",
-      yY = "wasMatchmakePlayer";
+      BO = "playSessionGameNameWithVariation",
+      HO = "wasMatchmakePlayer";
 
-    function pY() {
-      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
-      (0, vY.i)(YY, BY)
+    function QO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nO.k;
+      (0, zO.f)(OO, dO)
     }
 
-    function ZY() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).setItem(yY, !0)
+    function hO() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nO.k).setItem(HO, !0)
     }
 
-    function fY() {
-      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
-      return (0, vY.d)(YY, BY)
+    function VO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nO.k;
+      return (0, zO.c)(OO, dO)
     }
 
-    function CY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qY.m;
-      const bY = (0, vY.d)(QY, BY),
-        pY = function(YY) {
-          const QY = YY.getItem(VY);
-          return "string" !== typeof QY ? null : QY
-        }(QY),
-        ZY = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).getItem(yY)
-        }(QY);
-      let fY;
-      return fY = null !== bY && null !== pY && (0, vY.g)(QY, BY) && function(YY, QY, bY) {
-          const HY = (0, lY.Wb)(YY),
-            vY = (0, lY.Wb)(QY),
-            qY = (0, lY.Pb)(YY),
-            BY = (0, lY.Pb)(QY);
-          return !(HY !== vY || !bY) || HY === vY && qY === BY
-        }(pY, YY, ZY) ? bY : (0, HY.f)(), (0, vY.k)(QY, BY, fY), QY.setItem(VY, YY),
+    function tO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nO.k;
+      const EO = (0, zO.c)(yO, dO),
+        QO = function(OO) {
+          const yO = OO.getItem(BO);
+          return "string" !== typeof yO ? null : yO
+        }(yO),
+        hO = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nO.k).getItem(HO)
+        }(yO);
+      let VO;
+      return VO = null !== EO && null !== QO && (0, zO.d)(yO, dO) && function(OO, yO, EO) {
+          const LO = (0, kO.Cb)(OO),
+            zO = (0, kO.Cb)(yO),
+            nO = (0, kO.Ab)(OO),
+            dO = (0, kO.Ab)(yO);
+          return !(LO !== zO || !EO) || LO === zO && nO === dO
+        }(QO, OO, hO) ? EO : (0, LO.g)(), (0, zO.i)(yO, dO, VO), yO.setItem(BO, OO),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).removeItem(yY)
-        }(QY), fY
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nO.k).removeItem(HO)
+        }(yO), VO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

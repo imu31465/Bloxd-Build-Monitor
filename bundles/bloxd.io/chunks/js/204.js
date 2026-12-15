@@ -1,294 +1,294 @@
 export const id = 204;
 export const ids = [204];
 export const modules = {
-  41701: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => xY,
-      g: () => eY,
-      j: () => CY,
-      n: () => GY,
-      p: () => fY,
-      t: () => DY,
-      x: () => KY
+  41363: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => bO,
+      d: () => UO,
+      g: () => tO,
+      j: () => KO,
+      n: () => VO,
+      o: () => RO,
+      r: () => DO
     });
-    var lY = bY(38365),
-      HY = bY(4196),
-      vY = bY(4204),
-      qY = bY(11844),
-      BY = bY(1897),
-      VY = bY(41315),
-      yY = bY(64),
-      pY = bY(84),
-      ZY = bY(1418);
+    var kO = EO(38069),
+      LO = EO(4114),
+      zO = EO(4119),
+      nO = EO(11585),
+      dO = EO(1759),
+      BO = EO(40989),
+      HO = EO(58),
+      QO = EO(74),
+      hO = EO(1265);
 
-    function fY() {
-      var YY;
-      return (0, BY.f)(HY.g, (0, HY.I)()), (0, ZY.jsx)(ZY.Fragment, {
-        children: null === (YY = (0, HY.I)()) || void 0 === YY ? void 0 : YY.content
+    function VO() {
+      var OO;
+      return (0, dO.k)(LO.f, (0, LO.z)()), (0, hO.jsx)(hO.Fragment, {
+        children: null === (OO = (0, LO.z)()) || void 0 === OO ? void 0 : OO.content
       })
     }
 
-    function CY(YY) {
-      var QY;
+    function tO(OO) {
+      var yO;
       let {
-        show: bY
-      } = YY;
-      (0, BY.f)(HY.g, (0, HY.I)());
-      const VY = null === (QY = (0, HY.I)()) || void 0 === QY ? void 0 : QY.menu;
-      return (0, yY.useEffect)((() => {
-        var YY;
-        bY || (null === VY || void 0 === VY || null === (YY = VY.onClose) || void 0 === YY || YY.call(VY), (0, vY.l)())
-      }), [bY, VY]), (0, yY.useEffect)((() => bY ? (0, qY.f)(vY.v, vY.e) : void 0), [bY]), (0, ZY.jsx)(lY.b, {
-        showing: bY,
+        show: EO
+      } = OO;
+      (0, dO.k)(LO.f, (0, LO.z)());
+      const BO = null === (yO = (0, LO.z)()) || void 0 === yO ? void 0 : yO.menu;
+      return (0, HO.useEffect)((() => {
+        var OO;
+        EO || (null === BO || void 0 === BO || null === (OO = BO.onClose) || void 0 === OO || OO.call(BO), (0, zO.m)())
+      }), [EO, BO]), (0, HO.useEffect)((() => EO ? (0, nO.f)(zO.s, zO.c) : void 0), [EO]), (0, hO.jsx)(kO.c, {
+        showing: EO,
         globallyUniqueKey: "clientGameMenu",
-        children: null === VY || void 0 === VY ? void 0 : VY.content
+        children: null === BO || void 0 === BO ? void 0 : BO.content
       })
     }
-    const oY = new Map;
+    const gO = new Map;
 
-    function FY(YY) {
-      let QY = oY.get(YY);
-      return QY || (QY = new VY.e, oY.set(YY, QY)), QY
+    function wO(OO) {
+      let yO = gO.get(OO);
+      return yO || (yO = new BO.c, gO.set(OO, yO)), yO
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        placement: QY = "bottom"
-      } = YY;
-      const bY = (0, yY.useRef)(null);
-      return (0, yY.useLayoutEffect)((() => FY(QY).claim(bY.current)), [QY]), (0, ZY.jsx)("div", {
-        ref: bY,
-        id: `clientGameHud-${QY}`,
+        placement: yO = "bottom"
+      } = OO;
+      const EO = (0, HO.useRef)(null);
+      return (0, HO.useLayoutEffect)((() => wO(yO).claim(EO.current)), [yO]), (0, hO.jsx)("div", {
+        ref: EO,
+        id: `clientGameHud-${yO}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function KY(YY) {
-      return (0, VY.h)(FY(YY))
+    function DO(OO) {
+      return (0, BO.f)(wO(OO))
     }
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        children: QY,
-        placement: bY = "bottom"
-      } = YY;
-      const lY = KY(bY);
-      return lY ? (0, pY.createPortal)(QY, lY) : null
+        children: yO,
+        placement: EO = "bottom"
+      } = OO;
+      const kO = DO(EO);
+      return kO ? (0, QO.createPortal)(yO, kO) : null
     }
-    const DY = new VY.e;
+    const RO = new BO.c;
 
-    function GY() {
-      const YY = (0, VY.h)(DY);
-      return (0, ZY.jsx)("div", {
+    function KO() {
+      const OO = (0, BO.f)(RO);
+      return (0, hO.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === YY ? void 0 : {
-          "--top-hud-floor": `${YY}px`
+        style: null === OO ? void 0 : {
+          "--top-hud-floor": `${OO}px`
         },
-        children: (0, ZY.jsx)(xY, {
+        children: (0, hO.jsx)(bO, {
           placement: "topCentre"
         })
       })
     }
   },
-  38365: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38069: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(6691),
-      HY = bY(6673);
+    var kO = EO(6510),
+      LO = EO(6496);
 
-    function vY(YY) {
+    function zO(OO) {
       let {
-        children: QY,
-        showing: bY,
-        globallyUniqueKey: vY,
-        alwaysMountChildren: qY = !1,
-        doGameplayStartStopOnShow: BY = !0,
-        keepsMovement: VY = !1
-      } = YY;
-      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
+        children: yO,
+        showing: EO,
+        globallyUniqueKey: zO,
+        alwaysMountChildren: nO = !1,
+        doGameplayStartStopOnShow: dO = !0,
+        keepsMovement: BO = !1
+      } = OO;
+      return (0, LO.b)(!0, EO, zO, BO), (0, kO.c)(dO, EO), EO || nO ? yO : null
     }
   },
-  11844: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => vY,
-      f: () => HY
+  11585: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO,
+      f: () => LO
     });
-    let lY = null;
-    const HY = function(YY) {
-        const QY = {
-          cycle: YY,
+    let kO = null;
+    const LO = function(OO) {
+        const yO = {
+          cycle: OO,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return lY = QY, () => {
-          lY === QY && (lY = null)
+        return kO = yO, () => {
+          kO === yO && (kO = null)
         }
       },
-      vY = () => {
-        var YY;
-        return null !== (YY = lY) && void 0 !== YY && YY.canCycle() ? lY.cycle : null
+      zO = () => {
+        var OO;
+        return null !== (OO = kO) && void 0 !== OO && OO.canCycle() ? kO.cycle : null
       }
   },
-  68263: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      Smp2OnboardingUi: () => xY
+  67689: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      Smp2OnboardingUi: () => bO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(65790),
-      BY = bY(18),
-      VY = bY(41701),
-      yY = bY(3911),
-      pY = bY(2676),
-      ZY = bY(1587),
-      fY = bY(5098),
-      CY = bY(1393),
-      oY = bY(65786),
-      FY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(65358),
+      dO = EO(24),
+      BO = EO(41363),
+      HO = EO(3852),
+      QO = EO(2574),
+      hO = EO(1431),
+      VO = EO(4988),
+      tO = EO(1235),
+      gO = EO(65355),
+      wO = EO(1265);
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        store: QY
-      } = YY;
-      const bY = function(YY) {
-          const [QY, bY] = (0, lY.useState)((() => YY.get()));
-          return (0, lY.useEffect)((() => {
-            const QY = BY.n.subscribe(oY.e, (YY => {
-              bY(YY)
+        store: yO
+      } = OO;
+      const EO = function(OO) {
+          const [yO, EO] = (0, kO.useState)((() => OO.get()));
+          return (0, kO.useEffect)((() => {
+            const yO = dO.l.subscribe(gO.b, (OO => {
+              EO(OO)
             }));
-            return bY(YY.get()), () => {
-              BY.n.unsubscribe(QY)
+            return EO(OO.get()), () => {
+              dO.l.unsubscribe(yO)
             }
-          }), [YY]), QY
-        }(QY),
-        HY = (0, fY.b)(),
-        vY = (0, CY.h)().length > 0,
-        qY = !HY && !vY;
-      (0, lY.useEffect)((() => {
-        QY.setShowing(qY)
-      }), [QY, qY]);
-      const xY = Boolean(bY.path);
-      return (0, lY.useEffect)((() => {
-        if (xY) return (0, yY.d)()
-      }), [xY]), qY ? (0, FY.jsxs)(FY.Fragment, {
-        children: [bY.path && (0, FY.jsx)(VY.g, {
+          }), [OO]), yO
+        }(yO),
+        LO = (0, VO.e)(),
+        zO = (0, tO.h)().length > 0,
+        nO = !LO && !zO;
+      (0, kO.useEffect)((() => {
+        yO.setShowing(nO)
+      }), [yO, nO]);
+      const bO = Boolean(EO.path);
+      return (0, kO.useEffect)((() => {
+        if (bO) return (0, HO.f)()
+      }), [bO]), nO ? (0, wO.jsxs)(wO.Fragment, {
+        children: [EO.path && (0, wO.jsx)(BO.d, {
           placement: "topRight",
-          children: (0, FY.jsx)(KY, {
-            path: bY.path
+          children: (0, wO.jsx)(DO, {
+            path: EO.path
           })
-        }), bY.reward && (0, FY.jsxs)(ZY.c, {
+        }), EO.reward && (0, wO.jsxs)(hO.b, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${oY.f}ms`
+            "--smp2-reward-show-ms": `${gO.c}ms`
           },
-          children: [(0, FY.jsx)("span", {
+          children: [(0, wO.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, FY.jsx)("div", {
+          }), (0, wO.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, FY.jsx)(pY.d, {
-              itemName: bY.reward.icon,
+            children: (0, wO.jsx)(QO.c, {
+              itemName: EO.reward.icon,
               amount: 1
             })
-          }), (0, FY.jsxs)("div", {
+          }), (0, wO.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, FY.jsx)("strong", {
-              children: bY.reward.title
-            }), (0, FY.jsx)("span", {
-              children: bY.reward.text
+            children: [(0, wO.jsx)("strong", {
+              children: EO.reward.title
+            }), (0, wO.jsx)("span", {
+              children: EO.reward.text
             })]
           })]
-        }, bY.reward.id)]
+        }, EO.reward.id)]
       }) : null
     }
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        path: QY
-      } = YY;
-      const bY = QY.steps[QY.step],
-        lY = (0, qY.j)(bY);
-      return (0, FY.jsxs)(ZY.c, {
+        path: yO
+      } = OO;
+      const EO = yO.steps[yO.step],
+        kO = (0, nO.k)(EO);
+      return (0, wO.jsxs)(hO.b, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, FY.jsx)("span", {
+        children: [(0, wO.jsx)("span", {
           className: "Smp2PathTitle",
-          children: QY.title
-        }), (0, FY.jsx)("div", {
+          children: yO.title
+        }), (0, wO.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: QY.steps.map(((YY, bY) => (0, FY.jsx)("span", {
-            className: vY()("Smp2PathSegment", {
-              Filled: bY < QY.step,
-              Current: bY === QY.step
+          children: yO.steps.map(((OO, EO) => (0, wO.jsx)("span", {
+            className: zO()("Smp2PathSegment", {
+              Filled: EO < yO.step,
+              Current: EO === yO.step
             })
-          }, YY.key)))
-        }), (0, FY.jsxs)("div", {
+          }, OO.key)))
+        }), (0, wO.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, FY.jsx)(ZY.c, {
+          children: [(0, wO.jsx)(hO.b, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, FY.jsx)(pY.d, {
-              itemName: bY.icon,
+            children: (0, wO.jsx)(QO.c, {
+              itemName: EO.icon,
               amount: 1
             })
-          }), (0, FY.jsx)("span", {
+          }), (0, wO.jsx)("span", {
             className: "Smp2PathStepText",
-            children: bY.text
-          }), lY > 1 && (0, FY.jsxs)("span", {
+            children: EO.text
+          }), kO > 1 && (0, wO.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [QY.progress, "/", lY]
+            children: [yO.progress, "/", kO]
           })]
-        }, `${QY.step}`)]
+        }, `${yO.step}`)]
       })
     }
   },
-  41315: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => HY,
-      h: () => vY
+  40989: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => LO,
+      f: () => zO
     });
-    var lY = bY(64);
-    class HY {
+    var kO = EO(58);
+    class LO {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(YY) {
-        if (YY !== this.value) {
-          this.value = YY;
-          for (const YY of this.listeners) YY()
+      set(OO) {
+        if (OO !== this.value) {
+          this.value = OO;
+          for (const OO of this.listeners) OO()
         }
       }
-      claim(YY) {
-        return this.set(YY), () => {
-          this.value === YY && this.set(null)
+      claim(OO) {
+        return this.set(OO), () => {
+          this.value === OO && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(YY) {
-        return this.listeners.add(YY), () => {
-          this.listeners.delete(YY)
+      subscribe(OO) {
+        return this.listeners.add(OO), () => {
+          this.listeners.delete(OO)
         }
       }
     }
 
-    function vY(YY) {
-      const [QY, bY] = (0, lY.useState)((() => YY.get()));
-      return (0, lY.useEffect)((() => (bY(YY.get()), YY.subscribe((() => {
-        bY(YY.get())
-      })))), [YY]), QY
+    function zO(OO) {
+      const [yO, EO] = (0, kO.useState)((() => OO.get()));
+      return (0, kO.useEffect)((() => (EO(OO.get()), OO.subscribe((() => {
+        EO(OO.get())
+      })))), [OO]), yO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

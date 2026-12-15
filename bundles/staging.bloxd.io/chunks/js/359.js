@@ -1,80 +1,80 @@
 export const id = 359;
 export const ids = [359];
 export const modules = {
-  55163: (YY, QY, bY) => {
-    bY.d(QY, {
-      ensureLocalBloxdTypes: () => KY
+  54818: (OO, yO, EO) => {
+    EO.d(yO, {
+      ensureLocalBloxdTypes: () => DO
     });
-    var lY = bY(7430),
-      HY = bY(54869),
-      vY = bY(54864),
-      qY = bY(41884),
-      BY = bY(41899),
-      VY = bY(41912);
-    const yY = JSON.stringify({
+    var kO = EO(7233),
+      LO = EO(54513),
+      zO = EO(54508),
+      nO = EO(41539),
+      dO = EO(41551),
+      BO = EO(41564);
+    const HO = JSON.stringify({
       name: "@bloxd",
       types: "index.d.ts"
     }, null, "\t") + "\n";
 
-    function pY(YY) {
-      return YY.replace(/^\//, "")
+    function QO(OO) {
+      return OO.replace(/^\//, "")
     }
 
-    function ZY(YY) {
-      return pY((0, BY.q)(YY.name, "")).replace(/\/$/, "")
+    function hO(OO) {
+      return QO((0, dO.t)(OO.name, "")).replace(/\/$/, "")
     }
 
-    function fY(YY) {
-      return YY.typesVfsPath.slice(YY.typesVfsPath.lastIndexOf("/") + 1)
+    function VO(OO) {
+      return OO.typesVfsPath.slice(OO.typesVfsPath.lastIndexOf("/") + 1)
     }
 
-    function CY(YY) {
+    function tO(OO) {
       return JSON.stringify({
-        name: YY.specifier,
-        types: fY(YY)
+        name: OO.specifier,
+        types: VO(OO)
       }, null, "\t") + "\n"
     }
-    async function oY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const bY = [];
-      for await (const [lY, HY] of YY.entries()) {
-        const YY = QY ? `${QY}/${lY}` : lY;
-        "directory" !== HY.kind ? bY.push(YY) : bY.push(...await oY(HY, YY))
+    async function gO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+      const EO = [];
+      for await (const [kO, LO] of OO.entries()) {
+        const OO = yO ? `${yO}/${kO}` : kO;
+        "directory" !== LO.kind ? EO.push(OO) : EO.push(...await gO(LO, OO))
       }
-      return bY
+      return EO
     }
-    async function FY(YY, QY, bY) {
-      const lY = ZY(QY),
-        HY = await (0, VY.j)(YY, lY);
-      if (!HY) return;
-      const vY = new Set([fY(QY), "package.json"]);
-      if (bY)
-        for (const VY of Object.keys(QY.files)) vY.add(VY);
-      const qY = await oY(HY),
-        BY = new Set;
-      for (const ZY of qY) {
-        if (vY.has(ZY)) continue;
-        await (0, VY.C)(YY, `${lY}/${ZY}`);
-        const QY = ZY.split("/");
-        for (let YY = 1; YY < QY.length; YY++) BY.add(QY.slice(0, YY).join("/"))
+    async function wO(OO, yO, EO) {
+      const kO = hO(yO),
+        LO = await (0, BO.n)(OO, kO);
+      if (!LO) return;
+      const zO = new Set([VO(yO), "package.json"]);
+      if (EO)
+        for (const BO of Object.keys(yO.files)) zO.add(BO);
+      const nO = await gO(LO),
+        dO = new Set;
+      for (const hO of nO) {
+        if (zO.has(hO)) continue;
+        await (0, BO.E)(OO, `${kO}/${hO}`);
+        const yO = hO.split("/");
+        for (let OO = 1; OO < yO.length; OO++) dO.add(yO.slice(0, OO).join("/"))
       }
-      const yY = [...BY].sort(((YY, QY) => QY.split("/").length - YY.split("/").length));
-      for (const ZY of yY) try {
-        await (0, VY.C)(YY, `${lY}/${ZY}`)
-      } catch (pY) {
-        if (pY instanceof DOMException && "InvalidModificationError" === pY.name) continue;
-        throw pY
+      const HO = [...dO].sort(((OO, yO) => yO.split("/").length - OO.split("/").length));
+      for (const hO of HO) try {
+        await (0, BO.E)(OO, `${kO}/${hO}`)
+      } catch (QO) {
+        if (QO instanceof DOMException && "InvalidModificationError" === QO.name) continue;
+        throw QO
       }
     }
 
-    function xY(YY) {
-      const QY = {
+    function bO(OO) {
+      const yO = {
         "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
       };
-      for (const lY of Object.values(qY.i)) QY[lY.specifier] = [`.${lY.typesVfsPath}`];
-      const bY = [];
-      for (const lY of YY)
-        for (const YY of Object.keys(lY.files)) bY.push(pY((0, BY.q)(lY.name, YY)));
+      for (const kO of Object.values(nO.h)) yO[kO.specifier] = [`.${kO.typesVfsPath}`];
+      const EO = [];
+      for (const kO of OO)
+        for (const OO of Object.keys(kO.files)) EO.push(QO((0, dO.t)(kO.name, OO)));
       return JSON.stringify({
         compilerOptions: {
           allowJs: !0,
@@ -87,26 +87,26 @@ export const modules = {
           noLib: !0,
           skipLibCheck: !0,
           baseUrl: ".",
-          paths: QY
+          paths: yO
         },
         include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...bY]
+        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...EO]
       }, null, "\t") + "\n"
     }
-    async function KY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const bY = new Set(QY.map((YY => YY.name))),
-        fY = Object.values(qY.i).flatMap((QY => {
-          const lY = pY(QY.typesVfsPath),
-            HY = `${ZY(QY)}/package.json`;
-          return [...bY.has(QY.name) ? Object.entries(QY.files).map((bY => {
-            let [lY, HY] = bY;
-            return (0, VY.K)(YY, pY((0, BY.q)(QY.name, lY)), HY)
-          })) : [], (0, VY.K)(YY, lY, QY.types), (0, VY.K)(YY, HY, CY(QY))]
+    async function DO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+      const EO = new Set(yO.map((OO => OO.name))),
+        VO = Object.values(nO.h).flatMap((yO => {
+          const kO = QO(yO.typesVfsPath),
+            LO = `${hO(yO)}/package.json`;
+          return [...EO.has(yO.name) ? Object.entries(yO.files).map((EO => {
+            let [kO, LO] = EO;
+            return (0, BO.J)(OO, QO((0, dO.t)(yO.name, kO)), LO)
+          })) : [], (0, BO.J)(OO, kO, yO.types), (0, BO.J)(OO, LO, tO(yO))]
         }));
-      await Promise.all([(0, VY.K)(YY, "node_modules/@bloxd/index.d.ts", lY.default), (0, VY.K)(YY, "node_modules/@bloxd/globals.d.ts", vY.b), (0, VY.K)(YY, "node_modules/@bloxd/lib.d.ts", HY.c), (0, VY.K)(YY, "node_modules/@bloxd/package.json", yY), (0, VY.K)(YY, "tsconfig.json", xY(QY)), ...fY]), await Promise.all(Object.values(qY.i).map((QY => FY(YY, QY, bY.has(QY.name)))))
+      await Promise.all([(0, BO.J)(OO, "node_modules/@bloxd/index.d.ts", kO.default), (0, BO.J)(OO, "node_modules/@bloxd/globals.d.ts", zO.e), (0, BO.J)(OO, "node_modules/@bloxd/lib.d.ts", LO.d), (0, BO.J)(OO, "node_modules/@bloxd/package.json", HO), (0, BO.J)(OO, "tsconfig.json", bO(yO)), ...VO]), await Promise.all(Object.values(nO.h).map((yO => wO(OO, yO, EO.has(yO.name)))))
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

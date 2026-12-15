@@ -1,46 +1,46 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  41461: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY,
-      g: () => qY,
-      i: () => VY,
-      m: () => yY
+  41130: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO,
+      g: () => nO,
+      i: () => BO,
+      l: () => HO
     });
-    let lY = 0;
-    const HY = new Set;
+    let kO = 0;
+    const LO = new Set;
 
-    function vY() {
-      for (const YY of [...HY]) YY()
+    function zO() {
+      for (const OO of [...LO]) OO()
     }
 
-    function qY(YY) {
-      let QY = !0;
-      lY++, 1 === lY && vY();
-      const bY = () => {
-        QY && (QY = !1, null === YY || void 0 === YY || YY.removeEventListener("abort", bY), lY--, 0 === lY && vY())
+    function nO(OO) {
+      let yO = !0;
+      kO++, 1 === kO && zO();
+      const EO = () => {
+        yO && (yO = !1, null === OO || void 0 === OO || OO.removeEventListener("abort", EO), kO--, 0 === kO && zO())
       };
-      return null !== YY && void 0 !== YY && YY.aborted ? bY() : null === YY || void 0 === YY || YY.addEventListener("abort", bY, {
+      return null !== OO && void 0 !== OO && OO.aborted ? EO() : null === OO || void 0 === OO || OO.addEventListener("abort", EO, {
         once: !0
-      }), bY
+      }), EO
     }
 
-    function BY(YY, QY) {
-      const bY = qY(QY);
-      return YY.then(bY, bY), YY
+    function dO(OO, yO) {
+      const EO = nO(yO);
+      return OO.then(EO, EO), OO
     }
 
-    function VY() {
-      return lY > 0
+    function BO() {
+      return kO > 0
     }
 
-    function yY(YY) {
-      return HY.add(YY), () => {
-        HY.delete(YY)
+    function HO(OO) {
+      return LO.add(OO), () => {
+        LO.delete(OO)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

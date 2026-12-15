@@ -1,121 +1,121 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  43175: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY,
-      d: () => BY,
-      f: () => qY
+  42824: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => BO,
+      f: () => dO,
+      i: () => nO
     });
-    var lY = bY(43179),
-      HY = bY(7455),
-      vY = bY(43182);
+    var kO = EO(42833),
+      LO = EO(7266),
+      zO = EO(42842);
 
-    function qY(YY) {
-      return YY.payloadKind === HY.mc.Msgpack ? (0, lY.b)(YY.payload) : void 0
+    function nO(OO) {
+      return OO.payloadKind === LO.sc.Msgpack ? (0, kO.b)(OO.payload) : void 0
     }
 
-    function BY(YY, QY) {
-      if (QY.payloadKind === HY.mc.Bytes || QY.payloadKind === HY.mc.MsgpackBin) return (0, vY.e)(YY, QY.payload)
+    function dO(OO, yO) {
+      if (yO.payloadKind === LO.sc.Bytes || yO.payloadKind === LO.sc.MsgpackBin) return (0, zO.b)(OO, yO.payload)
     }
 
-    function VY(YY) {
-      return null !== YY && "object" === typeof YY
+    function BO(OO) {
+      return null !== OO && "object" === typeof OO
     }
   },
-  43187: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => ZY,
-      f: () => fY,
-      i: () => CY,
-      k: () => pY,
-      n: () => xY
+  42847: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => hO,
+      g: () => VO,
+      i: () => tO,
+      j: () => QO,
+      k: () => bO
     });
-    var lY = bY(7455),
-      HY = bY(41092);
-    const vY = new Map,
-      qY = new Set,
-      BY = new Set;
-    let VY = 0,
-      yY = 0;
+    var kO = EO(7266),
+      LO = EO(40767);
+    const zO = new Map,
+      nO = new Set,
+      dO = new Set;
+    let BO = 0,
+      HO = 0;
 
-    function pY(YY, QY) {
-      let bY = vY.get(YY);
-      return bY || (bY = new Set, vY.set(YY, bY)), bY.add(QY), () => {
-        bY.delete(QY)
+    function QO(OO, yO) {
+      let EO = zO.get(OO);
+      return EO || (EO = new Set, zO.set(OO, EO)), EO.add(yO), () => {
+        EO.delete(yO)
       }
     }
 
-    function ZY() {
-      return 0 !== VY
+    function hO() {
+      return 0 !== BO
     }
 
-    function fY(YY) {
-      return qY.add(YY), () => {
-        qY.delete(YY)
+    function VO(OO) {
+      return nO.add(OO), () => {
+        nO.delete(OO)
       }
     }
 
-    function CY(YY) {
-      return BY.add(YY), () => {
-        BY.delete(YY)
+    function tO(OO) {
+      return dO.add(OO), () => {
+        dO.delete(OO)
       }
     }
-    const oY = "A raw message listener threw";
+    const gO = "A raw message listener threw";
 
-    function FY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qY;
-      for (const lY of QY) try {
-        lY()
-      } catch (bY) {
-        YY ? (0, HY.m)(bY, oY) : console.error(oY, bY)
+    function wO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nO;
+      for (const kO of yO) try {
+        kO()
+      } catch (EO) {
+        OO ? (0, LO.m)(EO, gO) : console.error(gO, EO)
       }
     }
-    const xY = {
-      fire: function(YY) {
-        if ("connection" === YY.type) {
-          const QY = YY.phase === lY.D.Activated && YY.conn !== VY && YY.conn > yY,
-            bY = (YY.phase === lY.D.Left || YY.phase === lY.D.Closed) && YY.conn === VY;
-          return void(QY || bY ? (VY = QY ? YY.conn : 0, FY(!0)) : YY.phase === lY.D.Resumed && 0 !== VY && YY.conn > yY && (VY = YY.conn, FY(!0, BY)))
+    const bO = {
+      fire: function(OO) {
+        if ("connection" === OO.type) {
+          const yO = OO.phase === kO.C.Activated && OO.conn !== BO && OO.conn > HO,
+            EO = (OO.phase === kO.C.Left || OO.phase === kO.C.Closed) && OO.conn === BO;
+          return void(yO || EO ? (BO = yO ? OO.conn : 0, wO(!0)) : OO.phase === kO.C.Resumed && 0 !== BO && OO.conn > HO && (BO = OO.conn, wO(!0, dO)))
         }
-        const QY = vY.get(YY.vB);
-        if (QY && YY.conn === VY && 0 !== VY)
-          for (const lY of QY) try {
-            lY(YY)
-          } catch (bY) {
-            (0, HY.m)(bY, oY)
+        const yO = zO.get(OO.Rd);
+        if (yO && OO.conn === BO && 0 !== BO)
+          for (const kO of yO) try {
+            kO(OO)
+          } catch (EO) {
+            (0, LO.m)(EO, gO)
           }
       },
-      close: function(YY) {
-        yY = Math.max(yY, YY, VY), 0 !== VY && (VY = 0, FY(!1))
+      close: function(OO) {
+        HO = Math.max(HO, OO, BO), 0 !== BO && (BO = 0, wO(!1))
       }
     }
   },
-  43179: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => HY,
-      d: () => pY
+  42833: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO,
+      e: () => QO
     });
-    const lY = new TextDecoder;
+    const kO = new TextDecoder;
 
-    function HY(YY) {
-      const QY = new vY(YY),
-        bY = QY.value();
-      if (QY.at !== YY.length) throw new Error(`msgpack: ${YY.length-QY.at} bytes after the value`);
-      return bY
+    function LO(OO) {
+      const yO = new zO(OO),
+        EO = yO.value();
+      if (yO.at !== OO.length) throw new Error(`msgpack: ${OO.length-yO.at} bytes after the value`);
+      return EO
     }
-    class vY {
-      constructor(YY) {
-        this.bytes = YY, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(YY.buffer, YY.byteOffset, YY.byteLength)
+    class zO {
+      constructor(OO) {
+        this.bytes = OO, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(OO.buffer, OO.byteOffset, OO.byteLength)
       }
       value() {
-        const YY = this.u8();
-        if (YY <= 127) return YY;
-        if (YY >= 224) return YY - 256;
-        if (YY >= 128 && YY <= 143) return this.map(15 & YY);
-        if (YY >= 144 && YY <= 159) return this.array(15 & YY);
-        if (YY >= 160 && YY <= 191) return this.str(31 & YY);
-        switch (YY) {
+        const OO = this.u8();
+        if (OO <= 127) return OO;
+        if (OO >= 224) return OO - 256;
+        if (OO >= 128 && OO <= 143) return this.map(15 & OO);
+        if (OO >= 144 && OO <= 159) return this.array(15 & OO);
+        if (OO >= 160 && OO <= 191) return this.str(31 & OO);
+        switch (OO) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${YY.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${OO.toString(16)} at ${this.at-1}`)
         }
       }
-      take(YY) {
-        const QY = this.at;
-        if (QY + YY > this.bytes.length) throw new Error(`msgpack: ${YY} bytes past the end at ${QY}`);
-        return this.at = QY + YY, QY
+      take(OO) {
+        const yO = this.at;
+        if (yO + OO > this.bytes.length) throw new Error(`msgpack: ${OO} bytes past the end at ${yO}`);
+        return this.at = yO + OO, yO
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,931 +196,931 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(YY) {
-        const QY = this.take(8);
-        return YY ? this.view.getBigInt64(QY, !1) : this.view.getBigUint64(QY, !1)
+      int64(OO) {
+        const yO = this.take(8);
+        return OO ? this.view.getBigInt64(yO, !1) : this.view.getBigUint64(yO, !1)
       }
-      str(YY) {
-        const QY = this.take(YY),
-          bY = this.bytes;
-        if (YY < 16) {
-          let HY = "";
-          for (let vY = QY; vY < QY + YY; vY++) {
-            const qY = bY[vY];
-            if (qY >= 128) return lY.decode(bY.subarray(QY, QY + YY));
-            HY += String.fromCharCode(qY)
+      str(OO) {
+        const yO = this.take(OO),
+          EO = this.bytes;
+        if (OO < 16) {
+          let LO = "";
+          for (let zO = yO; zO < yO + OO; zO++) {
+            const nO = EO[zO];
+            if (nO >= 128) return kO.decode(EO.subarray(yO, yO + OO));
+            LO += String.fromCharCode(nO)
           }
-          return HY
+          return LO
         }
-        return lY.decode(bY.subarray(QY, QY + YY))
+        return kO.decode(EO.subarray(yO, yO + OO))
       }
-      bin(YY) {
-        const QY = this.take(YY);
-        return this.bytes.subarray(QY, QY + YY)
+      bin(OO) {
+        const yO = this.take(OO);
+        return this.bytes.subarray(yO, yO + OO)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(YY) {
+      array(OO) {
         this.enter();
-        const QY = [];
-        for (let bY = 0; bY < YY; bY++) QY.push(this.value());
-        return this.depth--, QY
+        const yO = [];
+        for (let EO = 0; EO < OO; EO++) yO.push(this.value());
+        return this.depth--, yO
       }
-      map(YY) {
+      map(OO) {
         this.enter();
-        const QY = {};
-        for (let bY = 0; bY < YY; bY++) {
-          const YY = this.value(),
-            bY = this.value();
-          QY["__proto__" === YY ? "__proto_" : String(YY)] = bY
+        const yO = {};
+        for (let EO = 0; EO < OO; EO++) {
+          const OO = this.value(),
+            EO = this.value();
+          yO["__proto__" === OO ? "__proto_" : String(OO)] = EO
         }
-        return this.depth--, QY
+        return this.depth--, yO
       }
-      ext(YY) {
-        const QY = this.view.getInt8(this.take(1)),
-          bY = this.take(YY);
-        if (0 !== QY) {
-          if (-1 === QY) {
-            if (1 === YY) return new Date(NaN);
-            if (4 === YY) return new Date(1e3 * this.view.getUint32(bY, !1));
-            if (8 === YY) {
-              const YY = this.view.getUint32(bY, !1),
-                QY = YY >>> 2,
-                lY = 4294967296 * (3 & YY) + this.view.getUint32(bY + 4, !1);
-              return new Date(1e3 * lY + QY / 1e6)
+      ext(OO) {
+        const yO = this.view.getInt8(this.take(1)),
+          EO = this.take(OO);
+        if (0 !== yO) {
+          if (-1 === yO) {
+            if (1 === OO) return new Date(NaN);
+            if (4 === OO) return new Date(1e3 * this.view.getUint32(EO, !1));
+            if (8 === OO) {
+              const OO = this.view.getUint32(EO, !1),
+                yO = OO >>> 2,
+                kO = 4294967296 * (3 & OO) + this.view.getUint32(EO + 4, !1);
+              return new Date(1e3 * kO + yO / 1e6)
             }
-            if (12 === YY) {
-              const YY = this.view.getUint32(bY, !1),
-                QY = 4294967296 * this.view.getInt32(bY + 4, !1) + this.view.getUint32(bY + 8, !1);
-              return new Date(1e3 * QY + YY / 1e6)
+            if (12 === OO) {
+              const OO = this.view.getUint32(EO, !1),
+                yO = 4294967296 * this.view.getInt32(EO + 4, !1) + this.view.getUint32(EO + 8, !1);
+              return new Date(1e3 * yO + OO / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${QY} of ${YY} bytes`)
+          throw new Error(`msgpack: ext type ${yO} of ${OO} bytes`)
         }
       }
     }
-    const qY = new TextEncoder,
-      BY = -(2n ** 63n),
-      VY = 2n ** 63n - 1n,
-      yY = 2n ** 64n - 1n;
+    const nO = new TextEncoder,
+      dO = -(2n ** 63n),
+      BO = 2n ** 63n - 1n,
+      HO = 2n ** 64n - 1n;
 
-    function pY(YY) {
-      const QY = new ZY;
-      return QY.value(YY, 0), QY.bytes()
+    function QO(OO) {
+      const yO = new hO;
+      return yO.value(OO, 0), yO.bytes()
     }
-    class ZY {
+    class hO {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(YY, QY) {
-        if (QY > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof YY) {
+      value(OO, yO) {
+        if (yO > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof OO) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(YY ? 195 : 194);
+            return void this.u8(OO ? 195 : 194);
           case "number":
-            return void this.number(YY);
+            return void this.number(OO);
           case "bigint":
-            return void this.bigint(YY);
+            return void this.bigint(OO);
           case "string":
-            return void this.string(YY);
+            return void this.string(OO);
           case "object":
-            if (null === YY) this.u8(192);
-            else if (YY instanceof Uint8Array) this.head(YY.length, 196, -1, 197, 198), this.room(YY.length), this.buf.set(YY, this.at), this.at += YY.length;
-            else if (Array.isArray(YY)) {
-              this.head(YY.length, 220, 144, 220, 221);
-              for (const bY of YY) this.value(bY, QY + 1)
+            if (null === OO) this.u8(192);
+            else if (OO instanceof Uint8Array) this.head(OO.length, 196, -1, 197, 198), this.room(OO.length), this.buf.set(OO, this.at), this.at += OO.length;
+            else if (Array.isArray(OO)) {
+              this.head(OO.length, 220, 144, 220, 221);
+              for (const EO of OO) this.value(EO, yO + 1)
             } else {
-              var bY, lY;
-              if (Object.getPrototypeOf(YY) !== Object.prototype && null !== Object.getPrototypeOf(YY)) throw new Error(`msgpack: can't encode a ${null!==(bY=null===(lY=YY.constructor)||void 0===lY?void 0:lY.name)&&void 0!==bY?bY:"object"}`);
+              var EO, kO;
+              if (Object.getPrototypeOf(OO) !== Object.prototype && null !== Object.getPrototypeOf(OO)) throw new Error(`msgpack: can't encode a ${null!==(EO=null===(kO=OO.constructor)||void 0===kO?void 0:kO.name)&&void 0!==EO?EO:"object"}`);
               {
-                const bY = Object.keys(YY);
-                this.head(bY.length, 222, 128, 222, 223);
-                for (const lY of bY) this.string(lY), this.value(YY[lY], QY + 1)
+                const EO = Object.keys(OO);
+                this.head(EO.length, 222, 128, 222, 223);
+                for (const kO of EO) this.string(kO), this.value(OO[kO], yO + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof YY)
+            throw new Error("msgpack: can't encode a " + typeof OO)
         }
       }
-      number(YY) {
-        Number.isInteger(YY) && YY >= -2147483648 && YY <= 4294967295 ? YY >= 0 ? YY < 128 ? this.u8(YY) : YY < 256 ? (this.u8(204), this.u8(YY)) : YY < 65536 ? (this.u8(205), this.u16(YY)) : (this.u8(206), this.u32(YY)) : YY >= -32 ? this.u8(YY + 256) : YY >= -128 ? (this.u8(208), this.u8(YY + 256)) : YY >= -32768 ? (this.u8(209), this.u16(YY + 65536)) : (this.u8(210), this.u32(YY >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, YY, !1), this.at += 8)
+      number(OO) {
+        Number.isInteger(OO) && OO >= -2147483648 && OO <= 4294967295 ? OO >= 0 ? OO < 128 ? this.u8(OO) : OO < 256 ? (this.u8(204), this.u8(OO)) : OO < 65536 ? (this.u8(205), this.u16(OO)) : (this.u8(206), this.u32(OO)) : OO >= -32 ? this.u8(OO + 256) : OO >= -128 ? (this.u8(208), this.u8(OO + 256)) : OO >= -32768 ? (this.u8(209), this.u16(OO + 65536)) : (this.u8(210), this.u32(OO >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, OO, !1), this.at += 8)
       }
-      bigint(YY) {
-        const QY = YY >= BY && YY <= VY;
-        if (!QY && (YY < 0n || YY > yY)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(QY ? 211 : 207), this.room(8), QY ? this.view.setBigInt64(this.at, YY, !1) : this.view.setBigUint64(this.at, YY, !1), this.at += 8
+      bigint(OO) {
+        const yO = OO >= dO && OO <= BO;
+        if (!yO && (OO < 0n || OO > HO)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(yO ? 211 : 207), this.room(8), yO ? this.view.setBigInt64(this.at, OO, !1) : this.view.setBigUint64(this.at, OO, !1), this.at += 8
       }
-      string(YY) {
-        const QY = qY.encode(YY);
-        this.head(QY.length, 217, 160, 218, 219), this.room(QY.length), this.buf.set(QY, this.at), this.at += QY.length
+      string(OO) {
+        const yO = nO.encode(OO);
+        this.head(yO.length, 217, 160, 218, 219), this.room(yO.length), this.buf.set(yO, this.at), this.at += yO.length
       }
-      head(YY, QY, bY, lY, HY) {
-        bY >= 0 && YY < (160 === bY ? 32 : 16) ? this.u8(bY | YY) : QY !== lY && YY < 256 ? (this.u8(QY), this.u8(YY)) : YY < 65536 ? (this.u8(lY), this.u16(YY)) : (this.u8(HY), this.u32(YY))
+      head(OO, yO, EO, kO, LO) {
+        EO >= 0 && OO < (160 === EO ? 32 : 16) ? this.u8(EO | OO) : yO !== kO && OO < 256 ? (this.u8(yO), this.u8(OO)) : OO < 65536 ? (this.u8(kO), this.u16(OO)) : (this.u8(LO), this.u32(OO))
       }
-      room(YY) {
-        if (this.at + YY <= this.buf.length) return;
-        let QY = 2 * this.buf.length;
-        for (; QY < this.at + YY;) QY *= 2;
-        const bY = new Uint8Array(QY);
-        bY.set(this.buf.subarray(0, this.at)), this.buf = bY, this.view = new DataView(bY.buffer)
+      room(OO) {
+        if (this.at + OO <= this.buf.length) return;
+        let yO = 2 * this.buf.length;
+        for (; yO < this.at + OO;) yO *= 2;
+        const EO = new Uint8Array(yO);
+        EO.set(this.buf.subarray(0, this.at)), this.buf = EO, this.view = new DataView(EO.buffer)
       }
-      u8(YY) {
-        this.room(1), this.buf[this.at++] = YY
+      u8(OO) {
+        this.room(1), this.buf[this.at++] = OO
       }
-      u16(YY) {
-        this.room(2), this.view.setUint16(this.at, YY, !1), this.at += 2
+      u16(OO) {
+        this.room(2), this.view.setUint16(this.at, OO, !1), this.at += 2
       }
-      u32(YY) {
-        this.room(4), this.view.setUint32(this.at, YY, !1), this.at += 4
+      u32(OO) {
+        this.room(4), this.view.setUint32(this.at, OO, !1), this.at += 4
       }
     }
   },
-  43182: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY
+  42842: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO
     });
-    var lY = bY(43171);
-    const HY = new TextDecoder("utf-8", {
+    var kO = EO(42822);
+    const LO = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class vY {
-      constructor(YY) {
-        this.buf = YY, this.at = 0, this.view = null
+    class zO {
+      constructor(OO) {
+        this.buf = OO, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let YY = this.u8(),
-          QY = 127 & YY,
-          bY = 128;
-        for (; 128 & YY;) {
-          if (bY > 2 ** 63) throw new RangeError("avro: varint too long");
-          YY = this.u8(), QY += (127 & YY) * bY, bY *= 128
+        let OO = this.u8(),
+          yO = 127 & OO,
+          EO = 128;
+        for (; 128 & OO;) {
+          if (EO > 2 ** 63) throw new RangeError("avro: varint too long");
+          OO = this.u8(), yO += (127 & OO) * EO, EO *= 128
         }
-        return QY % 2 === 1 ? -(QY + 1) / 2 : QY / 2
+        return yO % 2 === 1 ? -(yO + 1) / 2 : yO / 2
       }
       float() {
-        const YY = this.take(4);
-        return this.floats().getFloat32(YY, !0)
+        const OO = this.take(4);
+        return this.floats().getFloat32(OO, !0)
       }
       double() {
-        const YY = this.take(8);
-        return this.floats().getFloat64(YY, !0)
+        const OO = this.take(8);
+        return this.floats().getFloat64(OO, !0)
       }
       str() {
-        const YY = this.size(),
-          QY = this.take(YY),
-          bY = QY + YY;
-        if (YY <= 32) {
-          let YY = "";
-          for (let lY = QY; lY < bY; lY++) {
-            const vY = this.buf[lY];
-            if (vY >= 128) return HY.decode(this.buf.subarray(QY, bY));
-            YY += String.fromCharCode(vY)
+        const OO = this.size(),
+          yO = this.take(OO),
+          EO = yO + OO;
+        if (OO <= 32) {
+          let OO = "";
+          for (let kO = yO; kO < EO; kO++) {
+            const zO = this.buf[kO];
+            if (zO >= 128) return LO.decode(this.buf.subarray(yO, EO));
+            OO += String.fromCharCode(zO)
           }
-          return YY
+          return OO
         }
-        return HY.decode(this.buf.subarray(QY, bY))
+        return LO.decode(this.buf.subarray(yO, EO))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(YY) {
-        const QY = this.take(YY);
-        return this.buf.slice(QY, QY + YY)
+      fixed(OO) {
+        const yO = this.take(OO);
+        return this.buf.slice(yO, yO + OO)
       }
-      index(YY) {
-        const QY = this.long();
-        if (!(QY >= 0 && QY < YY)) throw new RangeError(`avro: index ${QY} of ${YY}`);
-        return QY
+      index(OO) {
+        const yO = this.long();
+        if (!(yO >= 0 && yO < OO)) throw new RangeError(`avro: index ${yO} of ${OO}`);
+        return yO
       }
-      bZ(YY) {
-        const QY = [];
-        for (let bY = this.long(); 0 !== bY; bY = this.long()) {
-          bY = this.block(bY);
-          for (let lY = 0; lY < bY; lY++) QY.push(YY(this))
+      wh(OO) {
+        const yO = [];
+        for (let EO = this.long(); 0 !== EO; EO = this.long()) {
+          EO = this.block(EO);
+          for (let kO = 0; kO < EO; kO++) yO.push(OO(this))
         }
-        return QY
+        return yO
       }
-      map(YY) {
-        const QY = {};
-        for (let bY = this.long(); 0 !== bY; bY = this.long()) {
-          bY = this.block(bY);
-          for (let lY = 0; lY < bY; lY++) {
-            QY[this.str()] = YY(this)
+      map(OO) {
+        const yO = {};
+        for (let EO = this.long(); 0 !== EO; EO = this.long()) {
+          EO = this.block(EO);
+          for (let kO = 0; kO < EO; kO++) {
+            yO[this.str()] = OO(this)
           }
         }
-        return QY
+        return yO
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(YY) {
-        let QY = YY;
-        if (QY < 0 && (QY = -QY, this.long()), QY > this.buf.length - this.at) throw new RangeError(`avro: block of ${QY} items in ${this.buf.length-this.at} bytes`);
-        return QY
+      block(OO) {
+        let yO = OO;
+        if (yO < 0 && (yO = -yO, this.long()), yO > this.buf.length - this.at) throw new RangeError(`avro: block of ${yO} items in ${this.buf.length-this.at} bytes`);
+        return yO
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const YY = this.long();
-        if (YY < 0) throw new RangeError(`avro: length ${YY}`);
-        return YY
+        const OO = this.long();
+        if (OO < 0) throw new RangeError(`avro: length ${OO}`);
+        return OO
       }
       u8() {
-        const YY = this.buf[this.at];
-        if (void 0 === YY) throw new RangeError("avro: truncated");
-        return this.at++, YY
+        const OO = this.buf[this.at];
+        if (void 0 === OO) throw new RangeError("avro: truncated");
+        return this.at++, OO
       }
-      take(YY) {
-        const QY = this.at;
-        if (YY > this.buf.length - QY) throw new RangeError("avro: truncated");
-        return this.at = QY + YY, QY
+      take(OO) {
+        const yO = this.at;
+        if (OO > this.buf.length - yO) throw new RangeError("avro: truncated");
+        return this.at = yO + OO, yO
       }
     }
 
-    function qY(YY, QY) {
-      const bY = new vY(QY),
-        HY = (0, lY.hb)(YY, bY);
-      return bY.end(), HY
+    function nO(OO, yO) {
+      const EO = new zO(yO),
+        LO = (0, kO.lb)(OO, EO);
+      return EO.end(), LO
     }
   },
-  43171: (YY, QY, bY) => {
-    bY.d(QY, {
-      $: () => oY,
-      C: () => qY,
-      E: () => cY,
-      G: () => HY,
-      J: () => BY,
-      K: () => CY,
-      L: () => rY,
-      O: () => PY,
-      R: () => LY,
-      U: () => pY,
-      W: () => ZY,
-      Z: () => jY,
-      bb: () => DY,
-      cb: () => FY,
-      d: () => AY,
-      eb: () => VY,
-      h: () => xY,
-      hb: () => hY,
-      l: () => KY,
-      m: () => eY,
-      n: () => mY,
-      o: () => lY,
-      p: () => vY,
-      t: () => GY,
-      x: () => fY,
-      z: () => yY
+  42822: (OO, yO, EO) => {
+    EO.d(yO, {
+      $: () => vO,
+      A: () => HO,
+      C: () => nO,
+      F: () => JO,
+      J: () => LO,
+      M: () => dO,
+      P: () => tO,
+      T: () => ZO,
+      U: () => GO,
+      Y: () => FO,
+      Z: () => QO,
+      _: () => hO,
+      c: () => cO,
+      cb: () => gO,
+      d: () => bO,
+      fb: () => RO,
+      h: () => DO,
+      hb: () => wO,
+      i: () => UO,
+      kb: () => BO,
+      l: () => fO,
+      lb: () => pO,
+      p: () => kO,
+      r: () => zO,
+      u: () => KO,
+      y: () => VO
     });
-    const lY = 2,
-      HY = 12,
-      vY = 27,
-      qY = 40,
-      BY = 52,
-      VY = 59,
-      yY = 63,
-      pY = 83,
-      ZY = 84,
-      fY = 89,
-      CY = 91,
-      oY = 93,
-      FY = 94,
-      xY = 95,
-      KY = 97,
-      eY = 101,
-      DY = 102,
-      GY = 73,
-      AY = 16,
-      LY = 86,
-      mY = 60,
-      PY = 17,
-      rY = 56,
-      jY = 100,
-      cY = 81;
+    const kO = 2,
+      LO = 12,
+      zO = 27,
+      nO = 40,
+      dO = 52,
+      BO = 59,
+      HO = 63,
+      QO = 83,
+      hO = 84,
+      VO = 89,
+      tO = 91,
+      gO = 93,
+      wO = 94,
+      bO = 95,
+      DO = 97,
+      UO = 101,
+      RO = 102,
+      KO = 73,
+      cO = 16,
+      FO = 86,
+      fO = 60,
+      GO = 17,
+      ZO = 56,
+      vO = 100,
+      JO = 81;
 
-    function hY(YY, QY) {
-      switch (YY) {
-        case lY:
-          return function(YY) {
+    function pO(OO, yO) {
+      switch (OO) {
+        case kO:
+          return function(OO) {
             return {
-              wY: TY(YY),
-              dY: YY.float(),
-              gY: YY.long()
+              mO: WO(OO),
+              jO: OO.float(),
+              sO: OO.long()
             }
-          }(QY);
-        case HY:
-          return function(YY) {
+          }(yO);
+        case LO:
+          return function(OO) {
             return {
-              vY: iY(YY),
-              qY: iY(YY)
+              zO: iO(OO),
+              nO: iO(OO)
             }
-          }(QY);
-        case vY:
-          return function(YY) {
+          }(yO);
+        case zO:
+          return function(OO) {
             return {
-              nH: YY.bool(),
-              aH: iY(YY)
+              AL: OO.bool(),
+              eL: iO(OO)
             }
-          }(QY);
-        case qY:
-          return QY.str();
-        case BY:
-          return function(YY) {
+          }(yO);
+        case nO:
+          return yO.str();
+        case dO:
+          return function(OO) {
             return {
-              id: YY.long(),
-              mb: qQ(YY)
+              id: OO.long(),
+              jE: ny(OO)
             }
-          }(QY);
-        case VY:
-          return function(YY) {
+          }(yO);
+        case BO:
+          return function(OO) {
             return {
-              wQ: iY(YY),
-              dQ: VQ(YY)
+              ly: iO(OO),
+              Ty: By(OO)
             }
-          }(QY);
-        case yY:
-          return QY.str();
-        case pY:
-        case ZY:
-          return QY.long();
-        case fY:
-          return function(YY) {
+          }(yO);
+        case HO:
+          return yO.str();
+        case QO:
+        case hO:
+          return yO.long();
+        case VO:
+          return function(OO) {
             return {
-              lQ: YY.long(),
-              vQ: YY.bool(),
-              qQ: YY.float()
+              zy: OO.long(),
+              ny: OO.bool(),
+              By: OO.float()
             }
-          }(QY);
-        case CY:
-          return QY.long();
-        case oY:
-          return function(YY) {
+          }(yO);
+        case tO:
+          return yO.long();
+        case gO:
+          return function(OO) {
             return {
-              UY: YY.bool(),
-              NY: ZQ(YY)
+              YO: OO.bool(),
+              XO: hy(OO)
             }
-          }(QY);
-        case FY:
-          return function(YY) {
+          }(yO);
+        case wO:
+          return function(OO) {
             return {
-              id: YY.str(),
-              position: pQ(YY),
-              yY: fQ(YY),
-              style: UY(YY),
-              CY: YY.bool()
+              id: OO.str(),
+              position: Qy(OO),
+              HO: Vy(OO),
+              style: NO(OO),
+              tO: OO.bool()
             }
-          }(QY);
-        case xY:
-          return function(YY) {
+          }(yO);
+        case bO:
+          return function(OO) {
             return {
-              id: iY(YY)
+              id: iO(OO)
             }
-          }(QY);
-        case KY:
-          return function(YY) {
+          }(yO);
+        case DO:
+          return function(OO) {
             return {
-              Vv: YY.long(),
-              yv: YY.str(),
-              pv: HQ(YY),
-              Zv: HQ(YY),
-              fv: iY(YY),
-              Cv: iY(YY),
-              ov: iY(YY),
-              Fv: iY(YY),
-              xv: iY(YY),
-              Kv: HQ(YY),
-              ev: HQ(YY),
-              Dv: iY(YY),
-              Gv: iY(YY),
-              Av: iY(YY)
+              gz: OO.long(),
+              wz: OO.str(),
+              bz: Ly(OO),
+              Dz: Ly(OO),
+              Uz: iO(OO),
+              Rz: iO(OO),
+              Kz: iO(OO),
+              cz: iO(OO),
+              Fz: iO(OO),
+              fz: Ly(OO),
+              Gz: Ly(OO),
+              Zz: iO(OO),
+              vz: iO(OO),
+              Jz: iO(OO)
             }
-          }(QY);
-        case eY:
-          return QY.str();
-        case DY:
-          return QY.long();
-        case GY:
-          return function(YY) {
+          }(yO);
+        case UO:
+          return yO.str();
+        case RO:
+          return yO.long();
+        case KO:
+          return function(OO) {
             return {
-              FH: YY.long(),
-              xH: YY.str(),
-              KH: YY.float()
+              cL: OO.long(),
+              FL: OO.str(),
+              fL: OO.float()
             }
-          }(QY);
-        case AY:
-          return function(YY) {
+          }(yO);
+        case cO:
+          return function(OO) {
             return {
-              pb: YY.bool(),
-              Zb: iY(YY),
-              fb: YY.str(),
-              Cb: oQ(YY),
-              ob: oQ(YY),
-              Fb: YY.bool(),
-              xb: YY.long(),
-              Kb: FQ(YY)
+              DE: OO.bool(),
+              UE: iO(OO),
+              RE: OO.str(),
+              KE: gy(OO),
+              cE: gy(OO),
+              FE: OO.bool(),
+              fE: OO.long(),
+              GE: wy(OO)
             }
-          }(QY);
-        case LY:
-          return function(YY) {
+          }(yO);
+        case FO:
+          return function(OO) {
             return {
-              Bv: iY(YY)
+              tz: iO(OO)
             }
-          }(QY);
-        case mY:
-          return function(YY) {
+          }(yO);
+        case fO:
+          return function(OO) {
             return {
-              kH: YY.str(),
-              Yv: YY.str(),
-              Qv: xQ(YY),
-              Lv: YY.str(),
-              mv: JY(YY),
-              Pv: YY.float()
+              Lz: OO.str(),
+              zz: OO.str(),
+              nz: by(OO),
+              pz: OO.str(),
+              mz: SO(OO),
+              jz: OO.float()
             }
-          }(QY);
-        case PY:
-          return function(YY) {
+          }(yO);
+        case GO:
+          return function(OO) {
             return {
-              kH: YY.str(),
-              Yv: YY.str(),
-              Qv: xQ(YY)
+              Lz: OO.str(),
+              zz: OO.str(),
+              nz: by(OO)
             }
-          }(QY);
-        case rY:
-          return function(YY) {
-            return YY.bZ(KQ)
-          }(QY);
-        case jY:
-          return function(YY) {
+          }(yO);
+        case ZO:
+          return function(OO) {
+            return OO.wh(Dy)
+          }(yO);
+        case vO:
+          return function(OO) {
             return {
-              eY: DQ(YY),
-              mY: sY(YY)
+              UO: Ry(OO),
+              fO: XO(OO)
             }
-          }(QY);
-        case cY:
-          return function(YY) {
+          }(yO);
+        case JO:
+          return function(OO) {
             return {
-              Cl: YY.bool(),
-              ol: iY(YY),
-              Fl: AQ(YY),
-              Kl: WQ(YY)
+              Uk: OO.bool(),
+              Rk: iO(OO),
+              Kk: cy(OO),
+              Fk: uy(OO)
             }
-          }(QY);
+          }(yO);
         default:
-          throw new Error(`no reader for to-client message ${YY}`)
+          throw new Error(`no reader for to-client message ${OO}`)
       }
     }
 
-    function wY(YY) {
+    function mO(OO) {
       return {
-        entityName: YY.str()
+        entityName: OO.str()
       }
     }
 
-    function dY(YY) {
-      const QY = YY.index(4);
-      return 0 === QY ? YY.str() : 1 === QY ? YY.long() : 2 === QY ? YY.bool() : wY(YY)
+    function jO(OO) {
+      const yO = OO.index(4);
+      return 0 === yO ? OO.str() : 1 === yO ? OO.long() : 2 === yO ? OO.bool() : mO(OO)
     }
 
-    function gY(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
-        return YY.map(dY)
-      }(YY)
+    function sO(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
+        return OO.map(jO)
+      }(OO)
     }
 
-    function zY(YY) {
+    function oO(OO) {
       return {
-        translationKey: YY.str(),
-        params: gY(YY)
+        translationKey: OO.str(),
+        params: sO(OO)
       }
     }
 
-    function iY(YY) {
-      return 0 === YY.index(2) ? null : YY.str()
+    function iO(OO) {
+      return 0 === OO.index(2) ? null : OO.str()
     }
 
-    function uY(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function lO(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          color: iY(YY),
-          colour: iY(YY),
-          fontSize: iY(YY)
+          color: iO(OO),
+          colour: iO(OO),
+          fontSize: iO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function OY(YY) {
+    function TO(OO) {
       return {
-        icon: YY.str(),
-        style: uY(YY)
+        icon: OO.str(),
+        style: lO(OO)
       }
     }
 
-    function WY(YY) {
-      const QY = YY.index(3);
-      return 0 === QY ? {
-        string: YY.str()
-      } : 1 === QY ? {
-        styledEntityName: wY(YY)
+    function uO(OO) {
+      const yO = OO.index(3);
+      return 0 === yO ? {
+        string: OO.str()
+      } : 1 === yO ? {
+        styledEntityName: mO(OO)
       } : {
-        styledTranslatedText: zY(YY)
+        styledTranslatedText: oO(OO)
       }
     }
 
-    function tY(YY) {
-      const QY = YY.index(3);
-      return 0 === QY ? null : 1 === QY ? YY.str() : YY.long()
+    function qO(OO) {
+      const yO = OO.index(3);
+      return 0 === yO ? null : 1 === yO ? OO.str() : OO.long()
     }
 
-    function EY(YY) {
-      return 0 === YY.index(2) ? null : YY.float()
+    function xO(OO) {
+      return 0 === OO.index(2) ? null : OO.float()
     }
 
-    function UY(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function NO(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          color: iY(YY),
-          colour: iY(YY),
-          fontWeight: tY(YY),
-          fontStyle: iY(YY),
-          fontSize: iY(YY),
-          opacity: EY(YY)
+          color: iO(OO),
+          colour: iO(OO),
+          fontWeight: qO(OO),
+          fontStyle: iO(OO),
+          fontSize: iO(OO),
+          opacity: xO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function NY(YY) {
+    function IO(OO) {
       return {
-        str: WY(YY),
-        style: UY(YY),
-        clickableUrl: iY(YY)
+        str: uO(OO),
+        style: NO(OO),
+        clickableUrl: iO(OO)
       }
     }
 
-    function IY(YY) {
-      return YY.str()
+    function YO(OO) {
+      return OO.str()
     }
 
-    function sY(YY) {
-      return YY.bZ(IY)
+    function XO(OO) {
+      return OO.wh(YO)
     }
 
-    function nY(YY) {
-      return 0 === YY.index(2) ? null : sY(YY)
+    function aO(OO) {
+      return 0 === OO.index(2) ? null : XO(OO)
     }
 
-    function MY(YY) {
+    function CO(OO) {
       return {
-        type: YY.str(),
-        progress: YY.float(),
-        width: iY(YY),
-        height: iY(YY),
-        colours: nY(YY),
-        backgroundColour: iY(YY)
+        type: OO.str(),
+        progress: OO.float(),
+        width: iO(OO),
+        height: iO(OO),
+        colours: aO(OO),
+        backgroundColour: iO(OO)
       }
     }
 
-    function aY(YY) {
+    function PO(OO) {
       return {
-        type: YY.str(),
-        action: YY.str(),
-        style: UY(YY)
+        type: OO.str(),
+        action: OO.str(),
+        style: NO(OO)
       }
     }
 
-    function XY(YY) {
-      const QY = YY.index(7);
-      return 0 === QY ? {
-        string: YY.str()
-      } : 1 === QY ? {
-        entityName: wY(YY)
-      } : 2 === QY ? {
-        translatedText: zY(YY)
-      } : 3 === QY ? {
-        styledIcon: OY(YY)
-      } : 4 === QY ? {
-        pY: NY(YY)
-      } : 5 === QY ? {
-        styledProgressBar: MY(YY)
+    function rO(OO) {
+      const yO = OO.index(7);
+      return 0 === yO ? {
+        string: OO.str()
+      } : 1 === yO ? {
+        entityName: mO(OO)
+      } : 2 === yO ? {
+        translatedText: oO(OO)
+      } : 3 === yO ? {
+        styledIcon: TO(OO)
+      } : 4 === yO ? {
+        QO: IO(OO)
+      } : 5 === yO ? {
+        styledProgressBar: CO(OO)
       } : {
-        styledKeyBinding: aY(YY)
+        styledKeyBinding: PO(OO)
       }
     }
 
-    function TY(YY) {
-      return YY.bZ(XY)
+    function WO(OO) {
+      return OO.wh(rO)
     }
-    const RY = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const AO = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function SY(YY) {
-      return RY[YY.index(5)]
-    }
-
-    function JY(YY) {
-      return 0 === YY.index(2) ? null : YY.double()
+    function eO(OO) {
+      return AO[OO.index(5)]
     }
 
-    function kY(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function SO(OO) {
+      return 0 === OO.index(2) ? null : OO.double()
+    }
+
+    function MO(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          cb: JY(YY),
-          hb: YY.double(),
-          wb: YY.double(),
-          gb: YY.bool(),
-          description: TY(YY),
-          zb: YY.str(),
-          scale: JY(YY),
-          rotation: JY(YY)
+          lE: SO(OO),
+          TE: OO.double(),
+          uE: OO.double(),
+          qE: OO.bool(),
+          description: WO(OO),
+          xE: OO.str(),
+          scale: SO(OO),
+          rotation: SO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function YQ(YY) {
-      return 0 === YY.index(2) ? null : YY.bool()
+    function Oy(OO) {
+      return 0 === OO.index(2) ? null : OO.bool()
     }
 
-    function QQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function yy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          ub: YY.double(),
-          icon: YY.str(),
-          label: TY(YY),
-          Ob: YY.bool(),
-          scale: JY(YY),
-          rotation: JY(YY),
-          Wb: YQ(YY)
+          IE: OO.double(),
+          icon: OO.str(),
+          label: WO(OO),
+          YE: OO.bool(),
+          scale: SO(OO),
+          rotation: SO(OO),
+          XE: Oy(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function bQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function Ey(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          cb: JY(YY),
-          Eb: YY.double(),
-          Ub: YY.double(),
-          Nb: YY.double(),
-          gravity: YY.double(),
-          Ib: YY.double(),
-          sb: YY.double(),
-          nb: YY.double(),
-          gb: YY.bool(),
-          description: TY(YY),
-          icon: iY(YY)
+          lE: SO(OO),
+          CE: OO.double(),
+          PE: OO.double(),
+          rE: OO.double(),
+          gravity: OO.double(),
+          WE: OO.double(),
+          AE: OO.double(),
+          eE: OO.double(),
+          qE: OO.bool(),
+          description: WO(OO),
+          icon: iO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function lQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function ky(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          speed: YY.double(),
-          ab: YY.double(),
-          label: TY(YY),
-          icon: iY(YY),
-          scale: JY(YY),
-          rotation: JY(YY)
+          speed: OO.double(),
+          ME: OO.double(),
+          label: WO(OO),
+          icon: iO(OO),
+          scale: SO(OO),
+          rotation: SO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function HQ(YY) {
-      return 0 === YY.index(2) ? null : YY.long()
+    function Ly(OO) {
+      return 0 === OO.index(2) ? null : OO.long()
     }
 
-    function vQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function zy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          Tb: YY.long(),
-          Rb: YY.double(),
-          Sb: YY.double(),
-          Jb: HQ(YY),
-          label: TY(YY),
-          icon: iY(YY)
+          yk: OO.long(),
+          Ek: OO.double(),
+          kk: OO.double(),
+          Lk: Ly(OO),
+          label: WO(OO),
+          icon: iO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function qQ(YY) {
+    function ny(OO) {
       return {
-        type: SY(YY),
-        progressBar: kY(YY),
-        timedClick: QQ(YY),
-        gravityBar: bQ(YY),
-        precisionBar: lQ(YY),
-        rhythmClick: vQ(YY)
+        type: eO(OO),
+        progressBar: MO(OO),
+        timedClick: yy(OO),
+        gravityBar: Ey(OO),
+        precisionBar: ky(OO),
+        rhythmClick: zy(OO)
       }
     }
-    const BQ = ["playerGone", "rateLimited"];
+    const dy = ["playerGone", "rateLimited"];
 
-    function VQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
-        return BQ[YY.index(2)]
-      }(YY)
+    function By(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
+        return dy[OO.index(2)]
+      }(OO)
     }
 
-    function yQ(YY) {
-      return YY.float()
+    function Hy(OO) {
+      return OO.float()
     }
 
-    function pQ(YY) {
-      return YY.bZ(yQ)
+    function Qy(OO) {
+      return OO.wh(Hy)
     }
 
-    function ZQ(YY) {
-      return 0 === YY.index(2) ? null : pQ(YY)
+    function hy(OO) {
+      return 0 === OO.index(2) ? null : Qy(OO)
     }
 
-    function fQ(YY) {
-      return 0 === YY.index(2) ? null : TY(YY)
+    function Vy(OO) {
+      return 0 === OO.index(2) ? null : WO(OO)
     }
 
-    function CQ(YY) {
-      return YY.long()
+    function ty(OO) {
+      return OO.long()
     }
 
-    function oQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
-        return YY.bZ(CQ)
-      }(YY)
+    function gy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
+        return OO.wh(ty)
+      }(OO)
     }
 
-    function FQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function wy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          XY: YY.str(),
-          YQ: YY.long()
+          AO: OO.str(),
+          Ey: OO.long()
         }
-      }(YY)
+      }(OO)
     }
 
-    function xQ(YY) {
-      const QY = YY.index(3);
-      return 0 === QY ? null : 1 === QY ? YY.str() : zY(YY)
+    function by(OO) {
+      const yO = OO.index(3);
+      return 0 === yO ? null : 1 === yO ? OO.str() : oO(OO)
     }
 
-    function KQ(YY) {
+    function Dy(OO) {
       return {
-        kb: YY.str(),
-        Yl: YY.str(),
-        Ql: YY.str()
+        zk: OO.str(),
+        nk: OO.str(),
+        dk: OO.str()
       }
     }
 
-    function eQ(YY) {
+    function Uy(OO) {
       return {
-        DY: YY.str(),
-        GY: iY(YY),
-        AY: iY(YY),
-        LY: sY(YY)
+        RO: OO.str(),
+        KO: iO(OO),
+        cO: iO(OO),
+        FO: XO(OO)
       }
     }
 
-    function DQ(YY) {
-      return YY.bZ(eQ)
+    function Ry(OO) {
+      return OO.wh(Uy)
     }
 
-    function GQ(YY) {
+    function Ky(OO) {
       return {
-        xl: YY.str(),
-        x: YY.long(),
-        y: YY.long(),
-        z: YY.long()
+        ck: OO.str(),
+        x: OO.long(),
+        y: OO.long(),
+        z: OO.long()
       }
     }
 
-    function AQ(YY) {
-      return YY.bZ(GQ)
+    function cy(OO) {
+      return OO.wh(Ky)
     }
 
-    function LQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function Fy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          tl: YY.float(),
-          El: YY.long(),
-          Ul: YY.long()
+          ak: OO.float(),
+          Ck: OO.long(),
+          Pk: OO.long()
         }
-      }(YY)
+      }(OO)
     }
 
-    function mQ(YY) {
+    function fy(OO) {
       return {
-        blockName: YY.str(),
-        wl: YY.bool(),
-        dl: YY.bool(),
-        gl: YY.bool(),
-        zl: YY.float(),
-        il: YY.float(),
-        ul: YY.long(),
-        Ol: LQ(YY)
+        blockName: OO.str(),
+        Tk: OO.bool(),
+        uk: OO.bool(),
+        qk: OO.bool(),
+        xk: OO.float(),
+        Nk: OO.float(),
+        Ik: OO.long(),
+        Yk: Fy(OO)
       }
     }
 
-    function PQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
-        return YY.bZ(mQ)
-      }(YY)
+    function Gy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
+        return OO.wh(fy)
+      }(OO)
     }
 
-    function rQ(YY) {
+    function Zy(OO) {
       return {
-        jl: YY.str(),
-        cl: PQ(YY)
+        sk: OO.str(),
+        ik: Gy(OO)
       }
     }
 
-    function jQ(YY) {
+    function vy(OO) {
       return {
-        blockName: YY.str(),
-        frequency: YY.float()
+        blockName: OO.str(),
+        frequency: OO.float()
       }
     }
 
-    function cQ(YY) {
-      return YY.bZ(jQ)
+    function Jy(OO) {
+      return OO.wh(vy)
     }
 
-    function hQ(YY) {
+    function py(OO) {
       return {
-        sl: YY.str(),
-        nl: YY.str(),
-        frequency: YY.float(),
-        Ml: cQ(YY)
+        Ak: OO.str(),
+        ek: OO.str(),
+        frequency: OO.float(),
+        Sk: Jy(OO)
       }
     }
 
-    function wQ(YY) {
-      return YY.bZ(hQ)
+    function my(OO) {
+      return OO.wh(py)
     }
 
-    function dQ(YY) {
+    function jy(OO) {
       return {
-        blockName: YY.str(),
-        radius: YY.long(),
-        Rl: YY.long(),
-        Gl: YY.long(),
-        Al: YY.long(),
-        Sl: YY.float()
+        blockName: OO.str(),
+        radius: OO.long(),
+        EL: OO.long(),
+        Zk: OO.long(),
+        vk: OO.long(),
+        kL: OO.float()
       }
     }
 
-    function gQ(YY) {
-      return YY.bZ(dQ)
+    function sy(OO) {
+      return OO.wh(jy)
     }
 
-    function zQ(YY) {
+    function oy(OO) {
       return {
-        Gl: YY.long(),
-        Al: YY.long(),
-        Ll: YY.long(),
-        ml: YY.bool(),
-        Pl: rQ(YY),
-        Nl: wQ(YY),
-        Xl: gQ(YY)
+        Zk: OO.long(),
+        vk: OO.long(),
+        Jk: OO.long(),
+        pk: OO.bool(),
+        mk: Zy(OO),
+        rk: my(OO),
+        OL: sy(OO)
       }
     }
 
-    function iQ(YY) {
-      return YY.bZ(zQ)
+    function iy(OO) {
+      return OO.wh(oy)
     }
 
-    function uQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function ly(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          name: YY.str(),
-          QH: iY(YY)
+          name: OO.str(),
+          dL: iO(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function OQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function Ty(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          terrain: uQ(YY),
-          bH: gQ(YY)
+          terrain: ly(OO),
+          BL: sy(OO)
         }
-      }(YY)
+      }(OO)
     }
 
-    function WQ(YY) {
-      return 0 === YY.index(2) ? null : function(YY) {
+    function uy(OO) {
+      return 0 === OO.index(2) ? null : function(OO) {
         return {
-          layers: iQ(YY),
-          Jl: OQ(YY)
+          layers: iy(OO),
+          LL: Ty(OO)
         }
-      }(YY)
+      }(OO)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

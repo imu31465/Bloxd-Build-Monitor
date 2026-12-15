@@ -1,44 +1,44 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  65614: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => vY
+  65178: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => zO
     });
-    var lY = bY(65618),
-      HY = bY(65624);
-    const vY = function(YY, QY, bY) {
-      let vY;
-      const qY = new HY.c({
+    var kO = EO(65185),
+      LO = EO(65188);
+    const zO = function(OO, yO, EO) {
+      let zO;
+      const nO = new LO.e({
         wallet: !0,
         mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==bY&&void 0!==bY?bY:"4v4v4v4"}`,
+        boardTitleKey: `mode_${null!==EO&&void 0!==EO?EO:"4v4v4v4"}`,
         noTierLossKey: "nothingLost",
         matchEvents: !1
       });
       return {
         plugins: {
-          placeAgainstBeds: (0, lY.c)()
+          placeAgainstBeds: (0, kO.c)()
         },
-        onCreate: YY => {
-          vY = YY, qY.open(vY)
+        onCreate: OO => {
+          zO = OO, nO.open(zO)
         },
         onClose: () => {
-          qY.close()
+          nO.close()
         },
-        onReceivedMessageFromServer: (YY, QY) => {
-          qY.eZ(YY, QY)
+        onReceivedMessageFromServer: (OO, yO) => {
+          nO.Th(OO, yO)
         },
-        onPlayerAltAction: (YY, QY, bY, lY, HY, qY) => {
-          ((YY, QY) => {
-            if (!QY || "Mesh" !== vY.getEntityType(QY)) return;
-            const bY = vY.getEntityName(QY);
-            "Upgrades" === bY ? vY.openShop(YY, !1, "Upgrades") : "Items" === bY && vY.openShop(YY, !1, "Recommended")
-          })(YY, qY)
+        onPlayerAltAction: (OO, yO, EO, kO, LO, nO) => {
+          ((OO, yO) => {
+            if (!yO || "Mesh" !== zO.getEntityType(yO)) return;
+            const EO = zO.getEntityName(yO);
+            "Upgrades" === EO ? zO.openShop(OO, !1, "Upgrades") : "Items" === EO && zO.openShop(OO, !1, "Recommended")
+          })(OO, nO)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

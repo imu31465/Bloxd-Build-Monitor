@@ -1,90 +1,90 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  38662: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY
+  38368: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => LO
     });
-    var lY = bY(64);
+    var kO = EO(58);
 
-    function HY(YY, QY) {
-      (0, lY.useLayoutEffect)((() => {
-        if (!QY) return;
-        const bY = document.documentElement.classList;
-        return bY.add(YY), () => {
-          bY.remove(YY)
+    function LO(OO, yO) {
+      (0, kO.useLayoutEffect)((() => {
+        if (!yO) return;
+        const EO = document.documentElement.classList;
+        return EO.add(OO), () => {
+          EO.remove(OO)
         }
-      }), [YY, QY])
+      }), [OO, yO])
     }
   },
-  65978: (YY, QY, bY) => {
-    function lY(YY, QY, bY) {
-      var lY;
+  65554: (OO, yO, EO) => {
+    function kO(OO, yO, EO) {
+      var kO;
       const {
-        width: HY,
-        height: vY
-      } = bY, qY = null !== (lY = YY.text) && void 0 !== lY ? lY : YY, BY = (qY.x / 100 - .5) * HY, VY = (qY.y / 100 - .5) * vY, yY = HY / 2 - QY.x;
-      if (null !== YY.text && Math.abs(BY) <= yY && VY >= QY.top - vY / 2 && VY <= vY / 2 - QY.bottom) return {
-        x: qY.x,
-        y: qY.y
+        width: LO,
+        height: zO
+      } = EO, nO = null !== (kO = OO.text) && void 0 !== kO ? kO : OO, dO = (nO.x / 100 - .5) * LO, BO = (nO.y / 100 - .5) * zO, HO = LO / 2 - yO.x;
+      if (null !== OO.text && Math.abs(dO) <= HO && BO >= yO.top - zO / 2 && BO <= zO / 2 - yO.bottom) return {
+        x: nO.x,
+        y: nO.y
       };
-      const pY = Math.min(0 === BY ? 1 / 0 : yY / Math.abs(BY), VY > 0 ? (vY / 2 - QY.bottom) / VY : VY < 0 ? (QY.top - vY / 2) / VY : 1 / 0);
-      return !Number.isFinite(pY) || pY < 0 ? {
+      const QO = Math.min(0 === dO ? 1 / 0 : HO / Math.abs(dO), BO > 0 ? (zO / 2 - yO.bottom) / BO : BO < 0 ? (yO.top - zO / 2) / BO : 1 / 0);
+      return !Number.isFinite(QO) || QO < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + BY * pY / HY * 100,
-        y: 50 + VY * pY / vY * 100
+        x: 50 + dO * QO / LO * 100,
+        y: 50 + BO * QO / zO * 100
       }
     }
-    bY.d(QY, {
-      e: () => lY
+    EO.d(yO, {
+      c: () => kO
     })
   },
-  65649: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => HY
+  65224: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => LO
     });
-    const lY = 1e3;
+    const kO = 1e3;
 
-    function HY(YY, QY) {
-      const bY = performance.now() + YY;
-      return 0 !== QY && Math.abs(bY - QY) < lY ? QY : bY
+    function LO(OO, yO) {
+      const EO = performance.now() + OO;
+      return 0 !== yO && Math.abs(EO - yO) < kO ? yO : EO
     }
   },
-  66318: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => XQ
+  65885: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => ry
     });
-    let lY = function(YY) {
-      return YY[YY.Info = 0] = "Info", YY[YY.Own = 1] = "Own", YY[YY.Present = 2] = "Present", YY[YY.Urgent = 3] = "Urgent", YY
+    let kO = function(OO) {
+      return OO[OO.Info = 0] = "Info", OO[OO.Own = 1] = "Own", OO[OO.Present = 2] = "Present", OO[OO.Urgent = 3] = "Urgent", OO
     }({});
-    const HY = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      vY = 2.5,
-      qY = 1500,
-      BY = {
+    const LO = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      zO = 2.5,
+      nO = 1500,
+      dO = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var VY = bY(64),
-      yY = bY(4196),
-      pY = bY(66068),
-      ZY = bY(66075),
-      fY = bY(1391),
-      CY = bY.n(fY),
-      oY = bY(41701),
-      FY = bY(1517),
-      xY = bY(38720),
-      KY = bY(1897),
-      eY = bY(38662),
-      DY = bY(41727),
-      GY = bY(18),
-      AY = bY(29),
-      LY = bY(65649);
-    const mY = 180,
-      PY = {
+    var BO = EO(58),
+      HO = EO(4114),
+      QO = EO(65646),
+      hO = EO(65648),
+      VO = EO(1230),
+      tO = EO.n(VO),
+      gO = EO(41363),
+      wO = EO(1358),
+      bO = EO(38415),
+      DO = EO(1759),
+      UO = EO(38368),
+      RO = EO(41397),
+      KO = EO(24),
+      cO = EO(32),
+      FO = EO(65224);
+    const fO = 180,
+      GO = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -92,80 +92,80 @@ export const modules = {
         waiting: []
       };
 
-    function rY(YY, QY, bY) {
-      const [, , ...lY] = YY;
-      return [QY, bY, ...lY]
+    function ZO(OO, yO, EO) {
+      const [, , ...kO] = OO;
+      return [yO, EO, ...kO]
     }
 
-    function jY(YY, QY, bY) {
-      const lY = JSON.stringify(QY.wire[1]),
-        HY = YY.waiting.filter((YY => JSON.stringify(YY.wire[1]) !== lY)),
-        vY = QY.wire[5],
-        qY = HY.findIndex((YY => YY.wire[5] < vY)),
-        BY = -1 === qY ? [...HY, QY] : [...HY.slice(0, qY), QY, ...HY.slice(qY)];
-      if (BY.length > 4) {
-        const YY = BY[BY.length - 1].wire[5];
-        BY.splice(BY.findIndex((QY => QY.wire[5] === YY)), 1)
+    function vO(OO, yO, EO) {
+      const kO = JSON.stringify(yO.wire[1]),
+        LO = OO.waiting.filter((OO => JSON.stringify(OO.wire[1]) !== kO)),
+        zO = yO.wire[5],
+        nO = LO.findIndex((OO => OO.wire[5] < zO)),
+        dO = -1 === nO ? [...LO, yO] : [...LO.slice(0, nO), yO, ...LO.slice(nO)];
+      if (dO.length > 4) {
+        const OO = dO[dO.length - 1].wire[5];
+        dO.splice(dO.findIndex((yO => yO.wire[5] === OO)), 1)
       }
       const {
-        plate: VY
-      } = YY, yY = null !== VY && VY.until > bY ? {
-        ...VY,
-        until: Math.max(bY, Math.min(VY.until, YY.plateShownAt + 1800))
-      } : VY;
+        plate: BO
+      } = OO, HO = null !== BO && BO.until > EO ? {
+        ...BO,
+        until: Math.max(EO, Math.min(BO.until, OO.plateShownAt + 1800))
+      } : BO;
       return {
-        ...YY,
-        plate: yY,
-        waiting: BY
+        ...OO,
+        plate: HO,
+        waiting: dO
       }
     }
 
-    function cY(YY, QY) {
-      let bY = YY;
-      if (bY.big && QY >= bY.big.until + mY && (bY = {
-          ...bY,
+    function JO(OO, yO) {
+      let EO = OO;
+      if (EO.big && yO >= EO.big.until + fO && (EO = {
+          ...EO,
           big: null
-        }), bY.plate && QY < bY.plate.until + mY) return bY;
-      const lY = bY.waiting.filter((YY => QY - YY.at < 8e3));
-      if (0 === lY.length) return null === bY.plate && 0 === bY.waiting.length ? bY : {
-        ...bY,
+        }), EO.plate && yO < EO.plate.until + fO) return EO;
+      const kO = EO.waiting.filter((OO => yO - OO.at < 8e3));
+      if (0 === kO.length) return null === EO.plate && 0 === EO.waiting.length ? EO : {
+        ...EO,
         plate: null,
         waiting: []
       };
-      const [HY, ...vY] = lY, qY = vY.length > 0 ? Math.min(HY.wire[3], 1800) : HY.wire[3];
+      const [LO, ...zO] = kO, nO = zO.length > 0 ? Math.min(LO.wire[3], 1800) : LO.wire[3];
       return {
-        ...bY,
+        ...EO,
         plate: {
-          ...HY,
-          until: QY + qY
+          ...LO,
+          until: yO + nO
         },
-        plateShownAt: QY,
-        waiting: vY
+        plateShownAt: yO,
+        waiting: zO
       }
     }
-    const hY = "fortsRoundChanged",
-      wY = "fortsSelfChanged",
-      dY = "fortsToastChanged",
-      gY = "fortsMarkersChanged",
-      zY = "fortsRoundEndChanged",
-      iY = "fortsFrozenByChanged",
-      uY = "fortsItemChanged",
-      OY = "fortsBoardChanged",
-      WY = "fortsIntroChanged",
-      tY = ["", !1, 0, 0, [], null],
-      EY = "snowballFortsHintsSeen";
+    const pO = "fortsRoundChanged",
+      mO = "fortsSelfChanged",
+      jO = "fortsToastChanged",
+      sO = "fortsMarkersChanged",
+      oO = "fortsRoundEndChanged",
+      iO = "fortsFrozenByChanged",
+      lO = "fortsItemChanged",
+      TO = "fortsBoardChanged",
+      uO = "fortsIntroChanged",
+      qO = ["", !1, 0, 0, [], null],
+      xO = "snowballFortsHintsSeen";
 
-    function UY() {
-      var YY;
-      return null !== (YY = AY.k.getItem(EY)) && void 0 !== YY ? YY : []
+    function NO() {
+      var OO;
+      return null !== (OO = cO.i.getItem(xO)) && void 0 !== OO ? OO : []
     }
 
-    function NY(YY) {
-      var QY;
-      const bY = YY[1][0];
-      return null !== (QY = HY.find((YY => YY === bY))) && void 0 !== QY ? QY : null
+    function IO(OO) {
+      var yO;
+      const EO = OO[1][0];
+      return null !== (yO = LO.find((OO => OO === EO))) && void 0 !== yO ? yO : null
     }
-    class IY {
+    class YO {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -176,7 +176,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = PY, this.intro = {
+        }, this.toasts = GO, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -192,154 +192,154 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: tY,
+          wire: qO,
           startsAt: 0
         }, this.toastKey = 0, this.moveKey = 0, this.moveAt = 0, this.toastTimer = 0
       }
-      receiveRound(YY) {
-        const QY = "round" === YY[0] && "starting" !== YY[5] ? (0, LY.e)(YY[4], this.round.endsAt) : 0;
+      receiveRound(OO) {
+        const yO = "round" === OO[0] && "starting" !== OO[5] ? (0, FO.d)(OO[4], this.round.endsAt) : 0;
         this.round = {
-          wire: YY,
-          endsAt: QY,
-          move: this.lineMove(YY)
-        }, "round" === YY[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === YY[0] && this.receiveBoard(tY), GY.n.Rp(hY, this.round, !0)
+          wire: OO,
+          endsAt: yO,
+          move: this.lineMove(OO)
+        }, "round" === OO[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === OO[0] && this.receiveBoard(qO), KO.l.Bh(pO, this.round, !0)
       }
-      lineMove(YY) {
-        const QY = this.round.wire;
-        if ("round" !== YY[0] || "starting" === YY[5]) return null;
-        if ("round" !== QY[0] || "starting" === QY[5] || QY[2] === YY[2]) return this.round.move;
-        const bY = YY[2] - QY[2],
-          lY = bY > 0 ? "Ice" : "Snow",
-          HY = Math.abs(bY),
-          vY = performance.now(),
-          qY = this.round.move,
-          BY = (null === qY || void 0 === qY ? void 0 : qY.gainer) === lY && vY - this.moveAt < 100;
-        return this.moveAt = vY, {
-          gainer: lY,
-          rows: BY ? qY.rows + HY : HY,
+      lineMove(OO) {
+        const yO = this.round.wire;
+        if ("round" !== OO[0] || "starting" === OO[5]) return null;
+        if ("round" !== yO[0] || "starting" === yO[5] || yO[2] === OO[2]) return this.round.move;
+        const EO = OO[2] - yO[2],
+          kO = EO > 0 ? "Ice" : "Snow",
+          LO = Math.abs(EO),
+          zO = performance.now(),
+          nO = this.round.move,
+          dO = (null === nO || void 0 === nO ? void 0 : nO.gainer) === kO && zO - this.moveAt < 100;
+        return this.moveAt = zO, {
+          gainer: kO,
+          rows: dO ? nO.rows + LO : LO,
           key: ++this.moveKey
         }
       }
-      receiveSelf(YY) {
-        let [, , QY, bY, lY] = YY;
-        const HY = performance.now(),
-          vY = this.self.frozenEndsAt > HY;
+      receiveSelf(OO) {
+        let [, , yO, EO, kO] = OO;
+        const LO = performance.now(),
+          zO = this.self.frozenEndsAt > LO;
         this.self = {
-          frozenEndsAt: QY > 0 ? HY + QY : 0,
-          frozenMs: QY > 0 ? vY ? this.self.frozenMs : QY : 1,
-          thawing: bY,
-          protectedEndsAt: lY > 0 ? HY + lY : 0
-        }, GY.n.Rp(wY, this.self, !0)
+          frozenEndsAt: yO > 0 ? LO + yO : 0,
+          frozenMs: yO > 0 ? zO ? this.self.frozenMs : yO : 1,
+          thawing: EO,
+          protectedEndsAt: kO > 0 ? LO + kO : 0
+        }, KO.l.Bh(mO, this.self, !0)
       }
-      receiveToast(YY) {
-        const QY = this.unseenOnly(YY);
-        QY && this.setToasts(function(YY, QY, bY, HY) {
-          const vY = {
-            wire: QY,
-            key: bY,
-            at: HY,
-            until: HY + QY[3]
+      receiveToast(OO) {
+        const yO = this.unseenOnly(OO);
+        yO && this.setToasts(function(OO, yO, EO, LO) {
+          const zO = {
+            wire: yO,
+            key: EO,
+            at: LO,
+            until: LO + yO[3]
           };
-          if ("big" === QY[0]) {
-            if (QY[5] === lY.Urgent || HY - YY.lastBigAt >= 15e3) {
+          if ("big" === yO[0]) {
+            if (yO[5] === kO.Urgent || LO - OO.lastBigAt >= 15e3) {
               const {
-                big: QY
-              } = YY;
-              return cY({
-                ...null !== QY && QY.until - HY > QY.wire[3] / 2 && QY.wire[5] !== lY.Urgent ? jY(YY, {
-                  ...QY,
-                  at: HY,
-                  wire: rY(QY.wire, "plate", QY.wire[1])
-                }, HY) : YY,
-                big: vY,
-                lastBigAt: HY
-              }, HY)
+                big: yO
+              } = OO;
+              return JO({
+                ...null !== yO && yO.until - LO > yO.wire[3] / 2 && yO.wire[5] !== kO.Urgent ? vO(OO, {
+                  ...yO,
+                  at: LO,
+                  wire: ZO(yO.wire, "plate", yO.wire[1])
+                }, LO) : OO,
+                big: zO,
+                lastBigAt: LO
+              }, LO)
             }
-            return cY(jY(YY, {
-              ...vY,
-              wire: rY(QY, "plate", QY[1])
-            }, HY), HY)
+            return JO(vO(OO, {
+              ...zO,
+              wire: ZO(yO, "plate", yO[1])
+            }, LO), LO)
           }
-          return cY(jY(YY, vY, HY), HY)
-        }(this.toasts, QY, ++this.toastKey, performance.now()))
+          return JO(vO(OO, zO, LO), LO)
+        }(this.toasts, yO, ++this.toastKey, performance.now()))
       }
-      receiveIntro(YY) {
-        let [QY, bY, lY, HY] = YY;
+      receiveIntro(OO) {
+        let [yO, EO, kO, LO] = OO;
         this.intro = {
-          map: QY,
-          isNew: bY,
-          modifier: lY,
+          map: yO,
+          isNew: EO,
+          modifier: kO,
           key: this.intro.key + 1,
-          until: performance.now() + HY
-        }, GY.n.Rp(WY, this.intro, !0)
+          until: performance.now() + LO
+        }, KO.l.Bh(uO, this.intro, !0)
       }
-      receiveMarkers(YY) {
-        this.markers = YY, this.markersAt = performance.now(), GY.n.Rp(gY, this.markers, !0)
+      receiveMarkers(OO) {
+        this.markers = OO, this.markersAt = performance.now(), KO.l.Bh(sO, this.markers, !0)
       }
-      receiveRoundEnd(YY) {
-        const QY = "roundEnd" === YY[0] ? performance.now() + YY[6] : 0;
+      receiveRoundEnd(OO) {
+        const yO = "roundEnd" === OO[0] ? performance.now() + OO[6] : 0;
         this.roundEnd = {
-          wire: YY,
+          wire: OO,
           key: this.roundEnd.key + 1,
-          closesAt: QY
-        }, GY.n.Rp(zY, this.roundEnd, !0)
+          closesAt: yO
+        }, KO.l.Bh(oO, this.roundEnd, !0)
       }
-      receiveItem(YY) {
-        let [QY, bY, lY, HY] = YY;
+      receiveItem(OO) {
+        let [yO, EO, kO, LO] = OO;
         this.item = {
-          item: QY,
-          charges: bY,
-          endsAt: performance.now() + lY,
-          ms: Math.max(1, HY)
-        }, GY.n.Rp(uY, this.item, !0)
+          item: yO,
+          charges: EO,
+          endsAt: performance.now() + kO,
+          ms: Math.max(1, LO)
+        }, KO.l.Bh(lO, this.item, !0)
       }
-      receiveBoard(YY) {
+      receiveBoard(OO) {
         this.board = {
-          wire: YY,
-          startsAt: (0, LY.e)(YY[2], this.board.startsAt)
-        }, GY.n.Rp(OY, this.board, !0)
+          wire: OO,
+          startsAt: (0, FO.d)(OO[2], this.board.startsAt)
+        }, KO.l.Bh(TO, this.board, !0)
       }
-      receiveFrozenBy(YY) {
-        this.frozenBy = YY, GY.n.Rp(iY, this.frozenBy, !0)
+      receiveFrozenBy(OO) {
+        this.frozenBy = OO, KO.l.Bh(iO, this.frozenBy, !0)
       }
-      unseenOnly(YY) {
-        const QY = NY(YY);
-        return QY && UY().includes(QY) ? "warmGot" === QY ? rY(YY, YY[0], ["warmReady"]) : null : YY
+      unseenOnly(OO) {
+        const yO = IO(OO);
+        return yO && NO().includes(yO) ? "warmGot" === yO ? ZO(OO, OO[0], ["warmReady"]) : null : OO
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(YY) {
-        var QY;
+      setToasts(OO) {
+        var yO;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: bY
-        } = YY;
-        bY && bY.key !== (null === (QY = this.toasts.plate) || void 0 === QY ? void 0 : QY.key) && function(YY) {
-          const QY = NY(YY),
-            bY = UY();
-          QY && !bY.includes(QY) && AY.k.setItem(EY, [...bY, QY])
-        }(bY.wire), YY !== this.toasts && (this.toasts = YY, GY.n.Rp(dY, this.toasts, !0));
-        const lY = function(YY) {
-          const QY = [YY.big, YY.plate].filter((YY => null !== YY)).map((YY => YY.until + mY));
-          return QY.length > 0 ? Math.min(...QY) : null
-        }(YY);
-        null !== lY && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(cY(this.toasts, performance.now()))
-        }), Math.max(0, lY - performance.now())))
+          plate: EO
+        } = OO;
+        EO && EO.key !== (null === (yO = this.toasts.plate) || void 0 === yO ? void 0 : yO.key) && function(OO) {
+          const yO = IO(OO),
+            EO = NO();
+          yO && !EO.includes(yO) && cO.i.setItem(xO, [...EO, yO])
+        }(EO.wire), OO !== this.toasts && (this.toasts = OO, KO.l.Bh(jO, this.toasts, !0));
+        const kO = function(OO) {
+          const yO = [OO.big, OO.plate].filter((OO => null !== OO)).map((OO => OO.until + fO));
+          return yO.length > 0 ? Math.min(...yO) : null
+        }(OO);
+        null !== kO && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(JO(this.toasts, performance.now()))
+        }), Math.max(0, kO - performance.now())))
       }
     }
-    const sY = {
+    const XO = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      nY = {
+      aO = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      MY = {
+      CO = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -353,7 +353,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      aY = {
+      PO = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -423,7 +423,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      XY = {
+      rO = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -441,12 +441,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      TY = {
+      WO = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      RY = {
+      AO = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -454,79 +454,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function SY(YY) {
-      return YY.length > 12 ? `${YY.slice(0,12)}\u2026` : YY
+    function eO(OO) {
+      return OO.length > 12 ? `${OO.slice(0,12)}\u2026` : OO
     }
-    var JY = bY(1418);
+    var SO = EO(1265);
 
-    function kY(YY) {
+    function MO(OO) {
       let {
-        className: QY
-      } = YY;
-      return (0, JY.jsx)("svg", {
-        className: QY,
+        className: yO
+      } = OO;
+      return (0, SO.jsx)("svg", {
+        className: yO,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, JY.jsx)("g", {
+        children: (0, SO.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((YY => (0, JY.jsxs)("g", {
-            transform: `rotate(${YY})`,
-            children: [(0, JY.jsx)("line", {
+          children: [0, 60, 120].map((OO => (0, SO.jsxs)("g", {
+            transform: `rotate(${OO})`,
+            children: [(0, SO.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, JY.jsx)("polyline", {
+            }), (0, SO.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, JY.jsx)("polyline", {
+            }), (0, SO.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, YY)))
+          }, OO)))
         })
       })
     }
 
-    function YQ(YY) {
+    function Oy(OO) {
       let {
-        className: QY
-      } = YY;
-      return (0, JY.jsxs)("svg", {
-        className: QY,
+        className: yO
+      } = OO;
+      return (0, SO.jsxs)("svg", {
+        className: yO,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, JY.jsx)("circle", {
+        children: [(0, SO.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, JY.jsx)("circle", {
+        }), (0, SO.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, JY.jsx)("rect", {
+        }), (0, SO.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, JY.jsx)("circle", {
+        }), (0, SO.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, JY.jsx)("circle", {
+        }), (0, SO.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, JY.jsx)("path", {
+        }), (0, SO.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, JY.jsx)("rect", {
+        }), (0, SO.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -536,48 +536,48 @@ export const modules = {
       })
     }
 
-    function QQ(YY) {
+    function yy(OO) {
       let {
-        className: QY
-      } = YY;
-      return (0, JY.jsxs)("svg", {
-        className: QY,
+        className: yO
+      } = OO;
+      return (0, SO.jsxs)("svg", {
+        className: yO,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, JY.jsx)("rect", {
+        children: [(0, SO.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, JY.jsx)("rect", {
+        }), (0, SO.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, JY.jsx)("rect", {
+        }), (0, SO.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, JY.jsx)("path", {
+        }), (0, SO.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function bQ(YY) {
+    function Ey(OO) {
       let {
-        className: QY
-      } = YY;
-      return (0, JY.jsx)("svg", {
-        className: QY,
+        className: yO
+      } = OO;
+      return (0, SO.jsx)("svg", {
+        className: yO,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, JY.jsx)("path", {
+        children: (0, SO.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -586,12 +586,12 @@ export const modules = {
         })
       })
     }
-    const lQ = {
+    const ky = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      HQ = {
+      Ly = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -601,141 +601,141 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      vQ = (0, VY.memo)((function(YY) {
+      zy = (0, BO.memo)((function(OO) {
         let {
-          store: QY
-        } = YY;
+          store: yO
+        } = OO;
         const {
-          t: bY
-        } = (0, FY.B)(), lY = (0, KY.f)(zY, QY.roundEnd), HY = Math.max(0, Math.ceil((0, DY.e)(lY.closesAt))), {
-          wire: vY
-        } = lY, qY = "roundEnd" === vY[0];
-        if ((0, eY.d)("FortsStateRoundOver", qY), !qY) return null;
-        const [, BY, VY, yY, pY, ZY, , fY, oY, xY] = vY, GY = function(YY, QY) {
-          let [, , bY, lY, HY, , , , , , vY] = QY;
-          if (!bY) return "suddenDeathTime" === vY ? YY("snowballFortsHud:decidedLevel") : "";
-          const qY = YY(sY[bY]),
-            BY = YY(sY["Ice" === bY ? "Snow" : "Ice"]),
-            VY = "Ice" === bY ? lY : HY - lY;
-          switch (vY) {
+          t: EO
+        } = (0, wO.B)(), kO = (0, DO.k)(oO, yO.roundEnd), LO = Math.max(0, Math.ceil((0, RO.h)(kO.closesAt))), {
+          wire: zO
+        } = kO, nO = "roundEnd" === zO[0];
+        if ((0, UO.e)("FortsStateRoundOver", nO), !nO) return null;
+        const [, dO, BO, HO, QO, hO, , VO, gO, bO] = zO, KO = function(OO, yO) {
+          let [, , EO, kO, LO, , , , , , zO] = yO;
+          if (!EO) return "suddenDeathTime" === zO ? OO("snowballFortsHud:decidedLevel") : "";
+          const nO = OO(XO[EO]),
+            dO = OO(XO["Ice" === EO ? "Snow" : "Ice"]),
+            BO = "Ice" === EO ? kO : LO - kO;
+          switch (zO) {
             case "fort":
-              return YY("snowballFortsHud:decidedFort", {
-                team: qY,
-                loser: BY
+              return OO("snowballFortsHud:decidedFort", {
+                team: nO,
+                loser: dO
               });
             case "ground":
-              return YY("snowballFortsHud:decidedGround", {
-                team: qY,
-                won: VY,
-                lost: HY - VY
+              return OO("snowballFortsHud:decidedGround", {
+                team: nO,
+                won: BO,
+                lost: LO - BO
               });
             case "suddenDeath":
-              return YY("snowballFortsHud:decidedSuddenDeath", {
-                team: qY
+              return OO("snowballFortsHud:decidedSuddenDeath", {
+                team: nO
               });
             case "suddenDeathTime":
-              return YY("snowballFortsHud:decidedSuddenDeathTime", {
-                team: qY
+              return OO("snowballFortsHud:decidedSuddenDeathTime", {
+                team: nO
               });
             case "teamLeft":
-              return YY("snowballFortsHud:decidedTeamLeft", {
-                team: qY,
-                loser: BY
+              return OO("snowballFortsHud:decidedTeamLeft", {
+                team: nO,
+                loser: dO
               });
             default:
-              return YY("snowballFortsHud:teamWins", {
-                team: qY
+              return OO("snowballFortsHud:teamWins", {
+                team: nO
               })
           }
-        }(bY, vY);
-        return (0, JY.jsxs)("div", {
-          className: CY()("FortsRoundEnd", `Result-${BY}`, VY && `Winner-${VY}`),
-          children: [(0, JY.jsx)("div", {
+        }(EO, zO);
+        return (0, SO.jsxs)("div", {
+          className: tO()("FortsRoundEnd", `Result-${dO}`, BO && `Winner-${BO}`),
+          children: [(0, SO.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, JY.jsx)("div", {
+            children: (0, SO.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, JY.jsx)("span", {
-                children: bY(lQ[BY])
+              children: (0, SO.jsx)("span", {
+                children: EO(ky[dO])
               })
             })
-          }), GY && (0, JY.jsx)("div", {
+          }), KO && (0, SO.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: GY
-          }), (0, JY.jsxs)("div", {
+            children: KO
+          }), (0, SO.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, JY.jsx)(kY, {
+            children: [(0, SO.jsx)(MO, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, JY.jsxs)("div", {
+            }), (0, SO.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, JY.jsx)("i", {
+              children: [(0, SO.jsx)("i", {
                 style: {
-                  width: yY / pY * 100 + "%"
+                  width: HO / QO * 100 + "%"
                 }
-              }), (0, JY.jsx)("b", {
+              }), (0, SO.jsx)("b", {
                 style: {
-                  left: yY / pY * 100 + "%"
+                  left: HO / QO * 100 + "%"
                 }
               })]
-            }), (0, JY.jsx)(YQ, {
+            }), (0, SO.jsx)(Oy, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, JY.jsx)("div", {
+          }), (0, SO.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: bY("snowballFortsHud:youStats", {
-              freezes: oY,
-              thaws: xY
+            children: EO("snowballFortsHud:youStats", {
+              freezes: gO,
+              thaws: bO
             })
-          }), ZY.length > 0 && (0, JY.jsx)("div", {
+          }), hO.length > 0 && (0, SO.jsx)("div", {
             className: "FortsAwards",
-            children: ZY.map((YY => {
-              let [QY, lY, HY, vY] = YY;
-              return (0, JY.jsxs)("div", {
-                className: CY()("FortsAward", `Team-${vY}`),
-                children: [(0, JY.jsx)("div", {
+            children: hO.map((OO => {
+              let [yO, kO, LO, zO] = OO;
+              return (0, SO.jsxs)("div", {
+                className: tO()("FortsAward", `Team-${zO}`),
+                children: [(0, SO.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: bY(HQ[QY].title)
-                }), (0, JY.jsx)("div", {
-                  className: CY()("FortsAwardName", {
-                    Long: lY.length > 14
+                  children: EO(Ly[yO].title)
+                }), (0, SO.jsx)("div", {
+                  className: tO()("FortsAwardName", {
+                    Long: kO.length > 14
                   }),
-                  children: lY
-                }), (0, JY.jsx)("div", {
+                  children: kO
+                }), (0, SO.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: bY(HQ[QY].count, {
-                    count: HY
+                  children: EO(Ly[yO].count, {
+                    count: LO
                   })
                 })]
-              }, QY)
+              }, yO)
             }))
-          }), (0, JY.jsxs)("div", {
+          }), (0, SO.jsxs)("div", {
             className: "FortsNextRound",
-            children: [bY("snowballFortsHud:toLobby", {
-              seconds: HY
-            }), fY && (0, JY.jsx)("b", {
-              children: bY("snowballFortsHud:nextMap", {
-                map: fY
+            children: [EO("snowballFortsHud:toLobby", {
+              seconds: LO
+            }), VO && (0, SO.jsx)("b", {
+              children: EO("snowballFortsHud:nextMap", {
+                map: VO
               })
             })]
           })]
-        }, lY.key)
+        }, kO.key)
       }));
-    var qQ = bY(16),
-      BQ = bY(1843);
-    const VQ = {
+    var ny = EO(21),
+      dy = EO(1693);
+    const By = {
       gift: {
-        Icon: QQ,
+        Icon: yy,
         fill: "Gold"
       },
       crate: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsx)("rect", {
+            children: [(0, SO.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -743,11 +743,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, JY.jsx)("rect", {
+            }), (0, SO.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -756,7 +756,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, JY.jsx)("rect", {
+            }), (0, SO.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -768,34 +768,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsx)("path", {
+            children: [(0, SO.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, JY.jsx)("circle", {
+            }), (0, SO.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -807,27 +807,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsx)("path", {
+            children: [(0, SO.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -839,25 +839,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsxs)("g", {
+            children: [(0, SO.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, JY.jsx)("path", {
+              children: [(0, SO.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, JY.jsx)("path", {
+              }), (0, SO.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, JY.jsx)("ellipse", {
+            }), (0, SO.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -865,19 +865,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, JY.jsx)("circle", {
+            }), (0, SO.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, JY.jsx)("circle", {
+            }), (0, SO.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, JY.jsx)("circle", {
+            }), (0, SO.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -888,45 +888,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsx)("path", {
+            children: [(0, SO.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, JY.jsx)("circle", {
+            }), (0, SO.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, JY.jsx)("circle", {
+            }), (0, SO.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -939,21 +939,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsx)("path", {
+            children: [(0, SO.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -962,27 +962,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: kY,
+        Icon: MO,
         fill: "Ice"
       },
       snowman: {
-        Icon: YQ,
+        Icon: Oy,
         fill: "Ice"
       },
       star: {
-        Icon: bQ,
+        Icon: Ey,
         fill: "Pine"
       },
       wall: {
-        Icon: function(YY) {
+        Icon: function(OO) {
           let {
-            className: QY
-          } = YY;
-          return (0, JY.jsxs)("svg", {
-            className: QY,
+            className: yO
+          } = OO;
+          return (0, SO.jsxs)("svg", {
+            className: yO,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, JY.jsx)("rect", {
+            children: [(0, SO.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -990,7 +990,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, JY.jsx)("path", {
+            }), (0, SO.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -1001,709 +1001,709 @@ export const modules = {
       }
     };
 
-    function yQ(YY) {
+    function Hy(OO) {
       let {
-        icon: QY,
-        className: bY
-      } = YY;
-      if (!QY || !(QY in VQ)) return null;
+        icon: yO,
+        className: EO
+      } = OO;
+      if (!yO || !(yO in By)) return null;
       const {
-        Icon: lY,
-        fill: HY
-      } = VQ[QY];
-      return (0, JY.jsx)("div", {
-        className: `FortsBadge Fill-${HY}${bY?` ${bY}`:""}`,
-        children: (0, JY.jsx)(lY, {})
+        Icon: kO,
+        fill: LO
+      } = By[yO];
+      return (0, SO.jsx)("div", {
+        className: `FortsBadge Fill-${LO}${EO?` ${EO}`:""}`,
+        children: (0, SO.jsx)(kO, {})
       })
     }
-    const pQ = "snowballFortsIntroShown";
+    const Qy = "snowballFortsIntroShown";
 
-    function ZQ(YY) {
-      var QY;
-      const bY = (0, KY.f)(WY, YY.intro),
-        [lY, HY] = (0, VY.useState)(null);
-      (0, VY.useEffect)((() => {
-        var YY;
-        const QY = performance.now();
-        if (bY.until <= QY) return;
-        const lY = null !== (YY = AY.k.getItem(pQ)) && void 0 !== YY ? YY : 0;
-        AY.k.setItem(pQ, lY + 1);
-        const vY = lY < 3;
-        HY({
-          view: bY,
-          card: vY,
-          until: vY ? QY + 11e3 : bY.until,
-          closableAt: QY + 1e3
+    function hy(OO) {
+      var yO;
+      const EO = (0, DO.k)(uO, OO.intro),
+        [kO, LO] = (0, BO.useState)(null);
+      (0, BO.useEffect)((() => {
+        var OO;
+        const yO = performance.now();
+        if (EO.until <= yO) return;
+        const kO = null !== (OO = cO.i.getItem(Qy)) && void 0 !== OO ? OO : 0;
+        cO.i.setItem(Qy, kO + 1);
+        const zO = kO < 3;
+        LO({
+          view: EO,
+          card: zO,
+          until: zO ? yO + 11e3 : EO.until,
+          closableAt: yO + 1e3
         })
-      }), [bY]);
+      }), [EO]);
       return {
-        shown: function(YY) {
-          const [, QY] = (0, VY.useState)(0);
-          return (0, VY.useEffect)((() => {
-            const bY = YY - performance.now();
-            if (bY <= 0) return;
-            const lY = window.setTimeout((() => {
-              QY((YY => YY + 1))
-            }), bY);
+        shown: function(OO) {
+          const [, yO] = (0, BO.useState)(0);
+          return (0, BO.useEffect)((() => {
+            const EO = OO - performance.now();
+            if (EO <= 0) return;
+            const kO = window.setTimeout((() => {
+              yO((OO => OO + 1))
+            }), EO);
             return () => {
-              window.clearTimeout(lY)
+              window.clearTimeout(kO)
             }
-          }), [YY]), YY > performance.now()
-        }(null !== (QY = null === lY || void 0 === lY ? void 0 : lY.until) && void 0 !== QY ? QY : 0) ? lY : null,
-        close: (0, VY.useCallback)((() => {
-          HY(null)
+          }), [OO]), OO > performance.now()
+        }(null !== (yO = null === kO || void 0 === kO ? void 0 : kO.until) && void 0 !== yO ? yO : 0) ? kO : null,
+        close: (0, BO.useCallback)((() => {
+          LO(null)
         }), [])
       }
     }
 
-    function fQ(YY) {
+    function Vy(OO) {
       let {
-        view: QY
-      } = YY;
+        view: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, FY.B)();
-      return (0, JY.jsxs)(JY.Fragment, {
-        children: [QY.map, QY.isNew && (0, JY.jsx)("span", {
+        t: EO
+      } = (0, wO.B)();
+      return (0, SO.jsxs)(SO.Fragment, {
+        children: [yO.map, yO.isNew && (0, SO.jsx)("span", {
           className: "FortsNewMap",
-          children: bY("clientGameLobby:new")
-        }), QY.modifier && `${QY.map?" \xb7 ":""}${bY(MY[QY.modifier].name)}`]
+          children: EO("clientGameLobby:new")
+        }), yO.modifier && `${yO.map?" \xb7 ":""}${EO(CO[yO.modifier].name)}`]
       })
     }
 
-    function CQ(YY) {
-      var QY, bY;
+    function ty(OO) {
+      var yO, EO;
       let {
-        shown: lY,
-        team: HY,
-        close: vY
-      } = YY;
+        shown: kO,
+        team: LO,
+        close: zO
+      } = OO;
       const {
-        t: qY
-      } = (0, FY.B)(), {
-        isTouchScreen: BY
-      } = (0, qQ.o)(["isTouchScreen"]), yY = (0, BQ.y)(), [pY, ZY] = (0, VY.useState)(null), {
-        top: fY
-      } = (0, xY.N)(pY), oY = null !== (QY = null === lY || void 0 === lY ? void 0 : lY.card) && void 0 !== QY && QY;
-      (0, eY.d)("FortsStateIntro", oY);
-      const KY = null !== (bY = null === lY || void 0 === lY ? void 0 : lY.closableAt) && void 0 !== bY ? bY : 0;
-      if ((0, VY.useEffect)((() => {
-          if (!oY) return;
-          const YY = () => {
-            performance.now() >= KY && vY()
+        t: nO
+      } = (0, wO.B)(), {
+        isTouchScreen: dO
+      } = (0, ny.r)(["isTouchScreen"]), HO = (0, dy.x)(), [QO, hO] = (0, BO.useState)(null), {
+        top: VO
+      } = (0, bO.F)(QO), gO = null !== (yO = null === kO || void 0 === kO ? void 0 : kO.card) && void 0 !== yO && yO;
+      (0, UO.e)("FortsStateIntro", gO);
+      const DO = null !== (EO = null === kO || void 0 === kO ? void 0 : kO.closableAt) && void 0 !== EO ? EO : 0;
+      if ((0, BO.useEffect)((() => {
+          if (!gO) return;
+          const OO = () => {
+            performance.now() >= DO && zO()
           };
-          return window.addEventListener("pointerdown", YY, !0), () => {
-            window.removeEventListener("pointerdown", YY, !0)
+          return window.addEventListener("pointerdown", OO, !0), () => {
+            window.removeEventListener("pointerdown", OO, !0)
           }
-        }), [oY, KY, vY]), !oY || !lY) return null;
-      const DY = Boolean(lY.view.map || lY.view.modifier);
-      return (0, JY.jsxs)("div", {
-        ref: ZY,
-        className: CY()("FortsIntro", `Team-${HY}`),
-        style: null === fY ? void 0 : {
-          top: `max(${fY}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [gO, DO, zO]), !gO || !kO) return null;
+      const RO = Boolean(kO.view.map || kO.view.modifier);
+      return (0, SO.jsxs)("div", {
+        ref: hO,
+        className: tO()("FortsIntro", `Team-${LO}`),
+        style: null === VO ? void 0 : {
+          top: `max(${VO}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [DY && (0, JY.jsx)("div", {
+        children: [RO && (0, SO.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, JY.jsx)(fQ, {
-            view: lY.view
+          children: (0, SO.jsx)(Vy, {
+            view: kO.view
           })
-        }), (0, JY.jsx)("div", {
+        }), (0, SO.jsx)("div", {
           className: "FortsIntroLead",
-          children: qY("snowballFortsHud:youreOn")
-        }), (0, JY.jsxs)("div", {
+          children: nO("snowballFortsHud:youreOn")
+        }), (0, SO.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === HY ? (0, JY.jsx)(kY, {
+          children: ["Ice" === LO ? (0, SO.jsx)(MO, {
             className: "FortsIntroCrest"
-          }) : (0, JY.jsx)(YQ, {
+          }) : (0, SO.jsx)(Oy, {
             className: "FortsIntroCrest"
-          }), qY(sY[HY])]
-        }), (0, JY.jsx)("div", {
+          }), nO(XO[LO])]
+        }), (0, SO.jsx)("div", {
           className: "FortsIntroGoal",
-          children: qY("snowballFortsHud:introGoal")
-        }), (0, JY.jsxs)("div", {
+          children: nO("snowballFortsHud:introGoal")
+        }), (0, SO.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, JY.jsx)(FQ, {
+          children: [(0, SO.jsx)(wy, {
             icon: "snowflake",
-            text: qY("snowballFortsHud:stepThrow")
-          }), (0, JY.jsx)(FQ, {
+            text: nO("snowballFortsHud:stepThrow")
+          }), (0, SO.jsx)(wy, {
             icon: "wall",
-            text: qY("snowballFortsHud:stepBuild")
-          }), (0, JY.jsx)(FQ, {
+            text: nO("snowballFortsHud:stepBuild")
+          }), (0, SO.jsx)(wy, {
             icon: "snowman",
-            text: qY("snowballFortsHud:stepThaw")
+            text: nO("snowballFortsHud:stepThaw")
           })]
-        }), !yY && (0, JY.jsx)("div", {
+        }), !HO && (0, SO.jsx)("div", {
           className: "FortsIntroClose",
-          children: qY(BY ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: nO(dO ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, lY.view.key)
+      }, kO.view.key)
     }
 
-    function oQ(YY) {
+    function gy(OO) {
       let {
-        shown: QY,
-        team: bY
-      } = YY;
+        shown: yO,
+        team: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, FY.B)();
-      if (!QY || QY.card) return null;
-      const HY = Boolean(QY.view.map || QY.view.modifier);
-      return (0, JY.jsxs)("div", {
-        className: CY()("FortsTeamChip", `Team-${bY}`),
-        children: ["Ice" === bY ? (0, JY.jsx)(kY, {
+        t: kO
+      } = (0, wO.B)();
+      if (!yO || yO.card) return null;
+      const LO = Boolean(yO.view.map || yO.view.modifier);
+      return (0, SO.jsxs)("div", {
+        className: tO()("FortsTeamChip", `Team-${EO}`),
+        children: ["Ice" === EO ? (0, SO.jsx)(MO, {
           className: "FortsTeamChipCrest"
-        }) : (0, JY.jsx)(YQ, {
+        }) : (0, SO.jsx)(Oy, {
           className: "FortsTeamChipCrest"
-        }), (0, JY.jsx)("b", {
-          children: lY(sY[bY])
-        }), HY && (0, JY.jsx)("span", {
-          children: (0, JY.jsx)(fQ, {
-            view: QY.view
+        }), (0, SO.jsx)("b", {
+          children: kO(XO[EO])
+        }), LO && (0, SO.jsx)("span", {
+          children: (0, SO.jsx)(Vy, {
+            view: yO.view
           })
         })]
-      }, QY.view.key)
+      }, yO.view.key)
     }
 
-    function FQ(YY) {
+    function wy(OO) {
       let {
-        icon: QY,
-        text: bY
-      } = YY;
-      return (0, JY.jsxs)("div", {
+        icon: yO,
+        text: EO
+      } = OO;
+      return (0, SO.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, JY.jsx)(yQ, {
-          icon: QY,
+        children: [(0, SO.jsx)(Hy, {
+          icon: yO,
           className: "FortsStepBadge"
-        }), (0, JY.jsx)("span", {
-          children: bY
+        }), (0, SO.jsx)("span", {
+          children: EO
         })]
       })
     }
-    var xQ = bY(65651),
-      KQ = bY(65658);
+    var by = EO(65227),
+      Dy = EO(65234);
 
-    function eQ(YY) {
+    function Uy(OO) {
       let {
-        store: QY,
-        roundOver: bY
-      } = YY;
+        store: yO,
+        roundOver: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, FY.B)(), {
-        wire: HY,
-        startsAt: vY
-      } = (0, KY.f)(OY, QY.board), [qY, BY, , VY, , yY] = HY, pY = VY > 0;
-      return !qY || bY && !pY ? null : (0, JY.jsx)(xQ.b, {
-        status: (0, JY.jsx)(KQ.k, {
-          waiting: pY,
-          waitingFor: VY,
-          startsAt: vY,
-          lead: (0, JY.jsxs)(JY.Fragment, {
-            children: [qY, BY && (0, JY.jsx)("span", {
+        t: kO
+      } = (0, wO.B)(), {
+        wire: LO,
+        startsAt: zO
+      } = (0, DO.k)(TO, yO.board), [nO, dO, , BO, , HO] = LO, QO = BO > 0;
+      return !nO || EO && !QO ? null : (0, SO.jsx)(by.b, {
+        status: (0, SO.jsx)(Dy.j, {
+          waiting: QO,
+          waitingFor: BO,
+          startsAt: zO,
+          lead: (0, SO.jsxs)(SO.Fragment, {
+            children: [nO, dO && (0, SO.jsx)("span", {
               className: "FortsNewMap",
-              children: lY("clientGameLobby:new")
+              children: kO("clientGameLobby:new")
             })]
           }),
-          children: yY ? (0, JY.jsx)(GQ, {
-            prize: yY
+          children: HO ? (0, SO.jsx)(Ky, {
+            prize: HO
           }) : void 0
         }),
         cards: null
       })
     }
 
-    function DQ(YY) {
+    function Ry(OO) {
       let {
-        store: QY
-      } = YY;
+        store: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, FY.B)(), lY = (0, KY.f)(OY, QY.board).wire[4];
-      return 0 === lY.length ? null : (0, JY.jsxs)("div", {
+        t: EO
+      } = (0, wO.B)(), kO = (0, DO.k)(TO, yO.board).wire[4];
+      return 0 === kO.length ? null : (0, SO.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, JY.jsxs)("div", {
+        children: [(0, SO.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, JY.jsx)(bQ, {
+          children: [(0, SO.jsx)(Ey, {
             className: "FortsStarBoardIcon"
-          }), bY("snowballFortsHud:starBoard")]
-        }), lY.map(((YY, QY) => {
-          let [bY, lY] = YY;
-          return (0, JY.jsxs)("div", {
+          }), EO("snowballFortsHud:starBoard")]
+        }), kO.map(((OO, yO) => {
+          let [EO, kO] = OO;
+          return (0, SO.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, JY.jsx)("b", {
-              children: QY + 1
-            }), (0, JY.jsx)("span", {
-              children: bY
-            }), (0, JY.jsxs)("em", {
-              children: ["\u2b50 ", lY]
+            children: [(0, SO.jsx)("b", {
+              children: yO + 1
+            }), (0, SO.jsx)("span", {
+              children: EO
+            }), (0, SO.jsxs)("em", {
+              children: ["\u2b50 ", kO]
             })]
-          }, bY)
-        })), (0, JY.jsx)("div", {
+          }, EO)
+        })), (0, SO.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: bY("snowballFortsHud:starBoardHint")
+          children: EO("snowballFortsHud:starBoardHint")
         })]
       })
     }
 
-    function GQ(YY) {
+    function Ky(OO) {
       let {
-        prize: [QY, bY]
-      } = YY;
+        prize: [yO, EO]
+      } = OO;
       const {
-        t: lY
-      } = (0, FY.B)();
-      return QY >= bY ? (0, JY.jsxs)("span", {
+        t: kO
+      } = (0, wO.B)();
+      return yO >= EO ? (0, SO.jsxs)("span", {
         className: "FortsPrize FortsPrizeEarned",
-        children: [(0, JY.jsx)(QQ, {
+        children: [(0, SO.jsx)(yy, {
           className: "FortsPrizeIcon"
-        }), lY("snowballFortsHud:prizeEarned")]
-      }) : (0, JY.jsxs)("span", {
+        }), kO("snowballFortsHud:prizeEarned")]
+      }) : (0, SO.jsxs)("span", {
         className: "FortsPrize",
-        children: [(0, JY.jsx)(QQ, {
+        children: [(0, SO.jsx)(yy, {
           className: "FortsPrizeIcon"
-        }), (0, JY.jsx)("span", {
-          children: lY("snowballFortsHud:prizeGoal", {
-            target: bY
+        }), (0, SO.jsx)("span", {
+          children: kO("snowballFortsHud:prizeGoal", {
+            target: EO
           })
-        }), (0, JY.jsxs)("span", {
+        }), (0, SO.jsxs)("span", {
           className: "FortsPrizeProgress",
-          children: [(0, JY.jsx)("span", {
+          children: [(0, SO.jsx)("span", {
             className: "FortsPrizeBar",
-            children: (0, JY.jsx)("span", {
+            children: (0, SO.jsx)("span", {
               className: "FortsPrizeFill",
               style: {
-                width: QY / bY * 100 + "%"
+                width: yO / EO * 100 + "%"
               }
             })
-          }), (0, JY.jsxs)("span", {
+          }), (0, SO.jsxs)("span", {
             className: "FortsPrizeCount",
-            children: [QY, "/", bY]
+            children: [yO, "/", EO]
           })]
         })]
       })
     }
-    const AQ = {
+    const cy = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function LQ(YY) {
+    function Fy(OO) {
       let {
-        store: QY
-      } = YY;
+        store: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, FY.B)(), lY = (0, KY.f)(uY, QY.item), HY = (0, DY.e)(lY.endsAt);
-      if (!lY.item || HY <= 0) return null;
-      const vY = BY[lY.item];
-      return (0, JY.jsxs)("div", {
-        className: CY()("FortsItemChip", `Item-${lY.item}`),
-        children: [(0, JY.jsx)(yQ, {
-          icon: lY.item,
+        t: EO
+      } = (0, wO.B)(), kO = (0, DO.k)(lO, yO.item), LO = (0, RO.h)(kO.endsAt);
+      if (!kO.item || LO <= 0) return null;
+      const zO = dO[kO.item];
+      return (0, SO.jsxs)("div", {
+        className: tO()("FortsItemChip", `Item-${kO.item}`),
+        children: [(0, SO.jsx)(Hy, {
+          icon: kO.item,
           className: "FortsItemBadge"
-        }), (0, JY.jsxs)("div", {
+        }), (0, SO.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, JY.jsxs)("div", {
+          children: [(0, SO.jsxs)("div", {
             className: "FortsItemName",
-            children: [bY(nY[lY.item]), vY > 0 && (0, JY.jsx)("span", {
+            children: [EO(aO[kO.item]), zO > 0 && (0, SO.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: vY
-              }, ((YY, QY) => (0, JY.jsx)("i", {
-                className: CY()({
-                  Spent: QY >= lY.charges
+                length: zO
+              }, ((OO, yO) => (0, SO.jsx)("i", {
+                className: tO()({
+                  Spent: yO >= kO.charges
                 })
-              }, QY)))
+              }, yO)))
             })]
-          }), (0, JY.jsx)("div", {
+          }), (0, SO.jsx)("div", {
             className: "FortsItemHint",
-            children: bY(AQ[lY.item])
-          }), (0, JY.jsx)("div", {
+            children: EO(cy[kO.item])
+          }), (0, SO.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, JY.jsx)("i", {
+            children: (0, SO.jsx)("i", {
               style: {
-                animationDuration: `${lY.ms}ms`,
-                animationDelay: `${Math.round(1e3*HY-lY.ms)}ms`
+                animationDuration: `${kO.ms}ms`,
+                animationDelay: `${Math.round(1e3*LO-kO.ms)}ms`
               }
             })
           })]
         })]
-      }, `${lY.item}${lY.endsAt}`)
+      }, `${kO.item}${kO.endsAt}`)
     }
-    const mQ = (0, VY.forwardRef)((function(YY, QY) {
+    const fy = (0, BO.forwardRef)((function(OO, yO) {
         let {
-          item: bY
-        } = YY;
+          item: EO
+        } = OO;
         const {
-          t: lY
-        } = (0, FY.B)(), {
-          Icon: HY,
-          fill: vY
-        } = VQ[bY && bY in VQ ? bY : "crate"];
-        return (0, JY.jsxs)("div", {
-          ref: QY,
+          t: kO
+        } = (0, wO.B)(), {
+          Icon: LO,
+          fill: zO
+        } = By[EO && EO in By ? EO : "crate"];
+        return (0, SO.jsxs)("div", {
+          ref: yO,
           className: "FortsMarker Kind-crate",
-          children: [(0, JY.jsx)("div", {
-            className: `FortsCrateBadge Fill-${vY}`,
-            children: (0, JY.jsx)(HY, {
+          children: [(0, SO.jsx)("div", {
+            className: `FortsCrateBadge Fill-${zO}`,
+            children: (0, SO.jsx)(LO, {
               className: "FortsMarkerIcon"
             })
-          }), (0, JY.jsx)("span", {
-            children: lY(bY && bY in nY ? nY[bY] : "snowballFortsHud:grab")
+          }), (0, SO.jsx)("span", {
+            children: kO(EO && EO in aO ? aO[EO] : "snowballFortsHud:grab")
           })]
         })
       })),
-      PQ = "--fortsTopBarBottom",
-      rQ = 2 * Math.PI * 15;
+      Gy = "--fortsTopBarBottom",
+      Zy = 2 * Math.PI * 15;
 
-    function jQ(YY) {
+    function vy(OO) {
       let {
-        store: QY,
-        reticle: bY,
-        markers: lY
-      } = YY;
-      const HY = (0, KY.f)(hY, QY.round),
-        vY = (0, KY.f)(wY, QY.self),
-        qY = (0, KY.f)(dY, QY.toasts),
-        BY = (0, KY.f)(gY, QY.markers),
-        VY = (0, KY.f)(iY, QY.frozenBy),
-        yY = "roundEnd" === (0, KY.f)(zY, QY.roundEnd).wire[0],
-        pY = "round" === HY.wire[0] ? HY.wire[1] : null,
-        ZY = ZQ(QY);
-      return (0, JY.jsxs)(JY.Fragment, {
-        children: [(0, JY.jsx)(zQ, {
-          wire: BY,
-          markers: lY
-        }), (0, JY.jsx)(gQ, {
-          self: vY,
-          frozenByName: VY[0],
-          markers: lY
-        }), (0, JY.jsx)(dQ, {
-          reticle: bY
-        }), pY && (0, JY.jsx)(CQ, {
-          shown: ZY.shown,
-          team: pY,
-          close: ZY.close
-        }), (0, JY.jsx)(vQ, {
-          store: QY
-        }), (0, JY.jsx)(iQ, {
-          toast: qY.big,
+        store: yO,
+        reticle: EO,
+        markers: kO
+      } = OO;
+      const LO = (0, DO.k)(pO, yO.round),
+        zO = (0, DO.k)(mO, yO.self),
+        nO = (0, DO.k)(jO, yO.toasts),
+        dO = (0, DO.k)(sO, yO.markers),
+        BO = (0, DO.k)(iO, yO.frozenBy),
+        HO = "roundEnd" === (0, DO.k)(oO, yO.roundEnd).wire[0],
+        QO = "round" === LO.wire[0] ? LO.wire[1] : null,
+        hO = hy(yO);
+      return (0, SO.jsxs)(SO.Fragment, {
+        children: [(0, SO.jsx)(oy, {
+          wire: dO,
+          markers: kO
+        }), (0, SO.jsx)(sy, {
+          self: zO,
+          frozenByName: BO[0],
+          markers: kO
+        }), (0, SO.jsx)(jy, {
+          reticle: EO
+        }), QO && (0, SO.jsx)(ty, {
+          shown: hO.shown,
+          team: QO,
+          close: hO.close
+        }), (0, SO.jsx)(zy, {
+          store: yO
+        }), (0, SO.jsx)(iy, {
+          toast: nO.big,
           className: "FortsBig"
-        }), !yY && (0, JY.jsx)(cQ, {
-          round: HY,
-          markers: lY,
-          intro: ZY.shown
-        }), !pY && (0, JY.jsx)(eQ, {
-          store: QY,
-          roundOver: yY
-        }), !pY && !yY && (0, JY.jsx)(DQ, {
-          store: QY
-        }), (0, JY.jsxs)(oY.g, {
-          children: [(0, JY.jsx)(LQ, {
-            store: QY
-          }), (0, JY.jsx)(iQ, {
-            toast: qY.plate,
+        }), !HO && (0, SO.jsx)(Jy, {
+          round: LO,
+          markers: kO,
+          intro: hO.shown
+        }), !QO && (0, SO.jsx)(Uy, {
+          store: yO,
+          roundOver: HO
+        }), !QO && !HO && (0, SO.jsx)(Ry, {
+          store: yO
+        }), (0, SO.jsxs)(gO.d, {
+          children: [(0, SO.jsx)(Fy, {
+            store: yO
+          }), (0, SO.jsx)(iy, {
+            toast: nO.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const cQ = (0, VY.memo)((function(YY) {
+    const Jy = (0, BO.memo)((function(OO) {
       let {
-        round: QY,
-        markers: bY,
-        intro: lY
-      } = YY;
+        round: yO,
+        markers: EO,
+        intro: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, FY.B)(), [vY, qY] = (0, VY.useState)(null), {
-        top: BY
-      } = (0, xY.N)(vY), yY = "round" === QY.wire[0] ? QY.wire[5] : null;
-      if ((0, VY.useLayoutEffect)((() => {
-          if (!vY) return;
-          const YY = vY.querySelector(".FortsClock"),
-            QY = () => {
-              var QY, lY;
-              const HY = (null !== YY && void 0 !== YY ? YY : vY).getBoundingClientRect().bottom;
-              bY.setTopBarBottom(HY), bY.refreshRootFont();
-              const qY = null !== (QY = null === (lY = vY.offsetParent) || void 0 === lY ? void 0 : lY.getBoundingClientRect().top) && void 0 !== QY ? QY : 0;
-              document.documentElement.style.setProperty(PQ, `${Math.ceil(HY-qY)}px`)
+        t: LO
+      } = (0, wO.B)(), [zO, nO] = (0, BO.useState)(null), {
+        top: dO
+      } = (0, bO.F)(zO), HO = "round" === yO.wire[0] ? yO.wire[5] : null;
+      if ((0, BO.useLayoutEffect)((() => {
+          if (!zO) return;
+          const OO = zO.querySelector(".FortsClock"),
+            yO = () => {
+              var yO, kO;
+              const LO = (null !== OO && void 0 !== OO ? OO : zO).getBoundingClientRect().bottom;
+              EO.setTopBarBottom(LO), EO.refreshRootFont();
+              const nO = null !== (yO = null === (kO = zO.offsetParent) || void 0 === kO ? void 0 : kO.getBoundingClientRect().top) && void 0 !== yO ? yO : 0;
+              document.documentElement.style.setProperty(Gy, `${Math.ceil(LO-nO)}px`)
             };
-          QY();
-          const lY = new ResizeObserver(QY);
-          return lY.observe(vY), null === YY || void 0 === YY || YY.addEventListener("transitionend", QY), YY && lY.observe(YY), () => {
-            lY.disconnect(), null === YY || void 0 === YY || YY.removeEventListener("transitionend", QY), bY.setTopBarBottom(0), document.documentElement.style.removeProperty(PQ)
+          yO();
+          const kO = new ResizeObserver(yO);
+          return kO.observe(zO), null === OO || void 0 === OO || OO.addEventListener("transitionend", yO), OO && kO.observe(OO), () => {
+            kO.disconnect(), null === OO || void 0 === OO || OO.removeEventListener("transitionend", yO), EO.setTopBarBottom(0), document.documentElement.style.removeProperty(Gy)
           }
-        }), [vY, BY, yY, bY]), "round" !== QY.wire[0]) return null;
-      const [, pY, ZY, fY, , oY] = QY.wire, KY = ZY / fY * 100;
-      return (0, JY.jsxs)("div", {
-        ref: qY,
-        className: CY()("FortsTopBar", `You-${pY}`, `Phase-${oY}`),
-        style: null === BY ? void 0 : {
-          top: BY
+        }), [zO, dO, HO, EO]), "round" !== yO.wire[0]) return null;
+      const [, QO, hO, VO, , gO] = yO.wire, DO = hO / VO * 100;
+      return (0, SO.jsxs)("div", {
+        ref: nO,
+        className: tO()("FortsTopBar", `You-${QO}`, `Phase-${gO}`),
+        style: null === dO ? void 0 : {
+          top: dO
         },
-        children: [(0, JY.jsxs)("div", {
+        children: [(0, SO.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, JY.jsx)(kY, {
+          children: [(0, SO.jsx)(MO, {
             className: "FortsCrestIcon"
-          }), (0, JY.jsx)("span", {
-            children: HY("snowballFortsHud:ice")
-          }), "Ice" === pY && (0, JY.jsx)("em", {
-            children: HY("snowballFortsHud:you")
+          }), (0, SO.jsx)("span", {
+            children: LO("snowballFortsHud:ice")
+          }), "Ice" === QO && (0, SO.jsx)("em", {
+            children: LO("snowballFortsHud:you")
           })]
-        }), (0, JY.jsx)(hQ, {
+        }), (0, SO.jsx)(py, {
           team: "Ice",
-          rows: ZY,
-          leading: 2 * ZY > fY,
-          move: QY.move
-        }), (0, JY.jsxs)("div", {
+          rows: hO,
+          leading: 2 * hO > VO,
+          move: yO.move
+        }), (0, SO.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, JY.jsx)("div", {
+          children: [(0, SO.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${KY}%`
+              width: `${DO}%`
             }
-          }), (0, JY.jsx)("div", {
+          }), (0, SO.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${KY}%`
+              left: `${DO}%`
             }
-          }, ZY)]
-        }), (0, JY.jsx)(hQ, {
+          }, hO)]
+        }), (0, SO.jsx)(py, {
           team: "Snow",
-          rows: fY - ZY,
-          leading: 2 * ZY < fY,
-          move: QY.move
-        }), (0, JY.jsxs)("div", {
+          rows: VO - hO,
+          leading: 2 * hO < VO,
+          move: yO.move
+        }), (0, SO.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, JY.jsx)(YQ, {
+          children: [(0, SO.jsx)(Oy, {
             className: "FortsCrestIcon"
-          }), (0, JY.jsx)("span", {
-            children: HY("snowballFortsHud:snow")
-          }), "Snow" === pY && (0, JY.jsx)("em", {
-            children: HY("snowballFortsHud:you")
+          }), (0, SO.jsx)("span", {
+            children: LO("snowballFortsHud:snow")
+          }), "Snow" === QO && (0, SO.jsx)("em", {
+            children: LO("snowballFortsHud:you")
           })]
-        }), (0, JY.jsx)(wQ, {
-          round: QY
-        }), (0, JY.jsx)(oQ, {
-          shown: lY,
-          team: pY
+        }), (0, SO.jsx)(my, {
+          round: yO
+        }), (0, SO.jsx)(gy, {
+          shown: kO,
+          team: QO
         })]
       })
     }));
 
-    function hQ(YY) {
-      var QY, bY;
+    function py(OO) {
+      var yO, EO;
       let {
-        team: lY,
-        rows: HY,
-        leading: vY,
-        move: qY
-      } = YY;
-      const BY = (null === qY || void 0 === qY ? void 0 : qY.gainer) === lY ? qY : null,
-        [yY, pY] = (0, VY.useState)(null !== (QY = null === BY || void 0 === BY ? void 0 : BY.key) && void 0 !== QY ? QY : 0),
-        ZY = null !== BY && BY.key !== yY;
-      return (0, JY.jsxs)("div", {
-        className: CY()("FortsRowsHeld", lY, {
-          Leading: vY
+        team: kO,
+        rows: LO,
+        leading: zO,
+        move: nO
+      } = OO;
+      const dO = (null === nO || void 0 === nO ? void 0 : nO.gainer) === kO ? nO : null,
+        [HO, QO] = (0, BO.useState)(null !== (yO = null === dO || void 0 === dO ? void 0 : dO.key) && void 0 !== yO ? yO : 0),
+        hO = null !== dO && dO.key !== HO;
+      return (0, SO.jsxs)("div", {
+        className: tO()("FortsRowsHeld", kO, {
+          Leading: zO
         }),
-        children: [(0, JY.jsx)("b", {
-          className: CY()({
-            Gained: ZY
+        children: [(0, SO.jsx)("b", {
+          className: tO()({
+            Gained: hO
           }),
-          children: HY
-        }, `rows${null!==(bY=null===BY||void 0===BY?void 0:BY.key)&&void 0!==bY?bY:0}`), ZY && (0, JY.jsxs)("span", {
+          children: LO
+        }, `rows${null!==(EO=null===dO||void 0===dO?void 0:dO.key)&&void 0!==EO?EO:0}`), hO && (0, SO.jsxs)("span", {
           className: "FortsRowsGain",
           onAnimationEnd: () => {
-            pY(BY.key)
+            QO(dO.key)
           },
-          children: ["+", BY.rows]
-        }, `gain${BY.key}`)]
+          children: ["+", dO.rows]
+        }, `gain${dO.key}`)]
       })
     }
 
-    function wQ(YY) {
+    function my(OO) {
       let {
-        round: QY
-      } = YY;
+        round: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, FY.B)(), lY = Math.max(0, Math.ceil((0, DY.e)(QY.endsAt)));
-      if ("round" !== QY.wire[0]) return null;
-      const HY = QY.wire[5],
-        vY = "starting" === HY ? Math.ceil(QY.wire[4] / 1e3) : lY,
-        qY = "starting" !== HY && lY <= 10;
-      return (0, JY.jsxs)("div", {
-        className: CY()("FortsClock", {
-          Urgent: qY
+        t: EO
+      } = (0, wO.B)(), kO = Math.max(0, Math.ceil((0, RO.h)(yO.endsAt)));
+      if ("round" !== yO.wire[0]) return null;
+      const LO = yO.wire[5],
+        zO = "starting" === LO ? Math.ceil(yO.wire[4] / 1e3) : kO,
+        nO = "starting" !== LO && kO <= 10;
+      return (0, SO.jsxs)("div", {
+        className: tO()("FortsClock", {
+          Urgent: nO
         }),
-        children: ["blizzard" === HY && (0, JY.jsx)("span", {
+        children: ["blizzard" === LO && (0, SO.jsx)("span", {
           className: "FortsClockTag",
-          children: bY("snowballFortsHud:blizzard")
-        }), "suddenDeath" === HY && (0, JY.jsx)("span", {
+          children: EO("snowballFortsHud:blizzard")
+        }), "suddenDeath" === LO && (0, SO.jsx)("span", {
           className: "FortsClockTag",
-          children: bY("snowballFortsHud:suddenDeath")
-        }), (0, JY.jsxs)("span", {
+          children: EO("snowballFortsHud:suddenDeath")
+        }), (0, SO.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(vY / 60), ":", String(vY % 60).padStart(2, "0")]
-        }, qY ? vY : "time")]
+          children: [Math.floor(zO / 60), ":", String(zO % 60).padStart(2, "0")]
+        }, nO ? zO : "time")]
       })
     }
-    const dQ = (0, VY.memo)((function(YY) {
+    const jy = (0, BO.memo)((function(OO) {
       let {
-        reticle: QY
-      } = YY;
-      return (0, JY.jsxs)("div", {
+        reticle: yO
+      } = OO;
+      return (0, SO.jsxs)("div", {
         className: "FortsReticle",
-        ref: QY.bindElement,
-        children: [(0, JY.jsxs)("svg", {
+        ref: yO.bindElement,
+        children: [(0, SO.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, JY.jsx)("circle", {
+          children: [(0, SO.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, JY.jsx)("circle", {
+          }), (0, SO.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: rQ
+              strokeDasharray: Zy
             }
-          }), (0, JY.jsx)("circle", {
+          }), (0, SO.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, JY.jsx)("path", {
+          }), (0, SO.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, JY.jsx)(kY, {
+        }), (0, SO.jsx)(MO, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function gQ(YY) {
+    function sy(OO) {
       let {
-        self: QY,
-        frozenByName: bY,
-        markers: lY
-      } = YY;
+        self: yO,
+        frozenByName: EO,
+        markers: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, FY.B)(), vY = (0, DY.e)(QY.frozenEndsAt), qY = 0 !== QY.frozenEndsAt && vY > 0, BY = (0, DY.e)(QY.protectedEndsAt) > 0 && 0 !== QY.protectedEndsAt;
-      return (0, eY.d)("FortsStateFrozen", qY), qY ? (0, JY.jsxs)("div", {
-        className: CY()("FortsFrozen", {
-          Thawing: QY.thawing
+        t: LO
+      } = (0, wO.B)(), zO = (0, RO.h)(yO.frozenEndsAt), nO = 0 !== yO.frozenEndsAt && zO > 0, dO = (0, RO.h)(yO.protectedEndsAt) > 0 && 0 !== yO.protectedEndsAt;
+      return (0, UO.e)("FortsStateFrozen", nO), nO ? (0, SO.jsxs)("div", {
+        className: tO()("FortsFrozen", {
+          Thawing: yO.thawing
         }),
-        children: [(0, JY.jsx)("div", {
+        children: [(0, SO.jsx)("div", {
           className: "FortsFrost"
-        }), (0, JY.jsxs)("div", {
+        }), (0, SO.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, JY.jsxs)("div", {
+          children: [(0, SO.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, JY.jsx)(kY, {
+            children: [(0, SO.jsx)(MO, {
               className: "FortsFrozenIcon"
-            }), HY("snowballFortsHud:frozen")]
-          }), bY && (0, JY.jsxs)("div", {
+            }), LO("snowballFortsHud:frozen")]
+          }), EO && (0, SO.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, JY.jsx)("span", {
+            children: [(0, SO.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: lY.bindArrow,
+              ref: kO.bindArrow,
               children: "\u25b2"
-            }), HY("snowballFortsHud:frozenBy", {
-              name: SY(bY)
+            }), LO("snowballFortsHud:frozenBy", {
+              name: eO(EO)
             })]
-          }), (0, JY.jsxs)("div", {
+          }), (0, SO.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, JY.jsx)("div", {
+            children: [(0, SO.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, JY.jsx)("i", {
+              children: (0, SO.jsx)("i", {
                 style: {
-                  animationDuration: `${QY.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*vY-QY.frozenMs)}ms`
+                  animationDuration: `${yO.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*zO-yO.frozenMs)}ms`
                 }
-              }, QY.frozenEndsAt)
-            }), (0, JY.jsx)("b", {
+              }, yO.frozenEndsAt)
+            }), (0, SO.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(vY)
+              children: Math.ceil(zO)
             })]
-          }), (0, JY.jsx)("div", {
+          }), (0, SO.jsx)("div", {
             className: "FortsFrozenHint",
-            children: QY.thawing ? HY("snowballFortsHud:thawing") : HY("snowballFortsHud:friendCanThawFaster")
+            children: yO.thawing ? LO("snowballFortsHud:thawing") : LO("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : BY ? (0, JY.jsx)("div", {
+      }) : dO ? (0, SO.jsx)("div", {
         className: "FortsSafe",
-        children: HY("snowballFortsHud:safe")
+        children: LO("snowballFortsHud:safe")
       }) : null
     }
-    const zQ = (0, VY.memo)((function(YY) {
+    const oy = (0, BO.memo)((function(OO) {
       let {
-        wire: QY,
-        markers: bY
-      } = YY;
+        wire: yO,
+        markers: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, FY.B)();
-      return (0, JY.jsxs)("div", {
-        ref: bY.bindRoot,
+        t: kO
+      } = (0, wO.B)();
+      return (0, SO.jsxs)("div", {
+        ref: EO.bindRoot,
         className: "FortsMarkers",
-        children: [(0, JY.jsxs)("div", {
-          ref: bY.bindThawBar,
+        children: [(0, SO.jsxs)("div", {
+          ref: EO.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, JY.jsx)("span", {
-            children: lY("snowballFortsHud:thawingFriend")
-          }), (0, JY.jsx)("div", {
+          children: [(0, SO.jsx)("span", {
+            children: kO("snowballFortsHud:thawingFriend")
+          }), (0, SO.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, JY.jsx)("div", {
+            children: (0, SO.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, JY.jsx)("b", {
+          }), (0, SO.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, JY.jsx)("svg", {
+        }), (0, SO.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: QY.map(((YY, QY) => {
-            let [lY] = YY;
-            return "frozenFriend" === lY ? (0, JY.jsxs)("g", {
-              ref: bY.bindRing(QY),
-              children: [(0, JY.jsx)("path", {
+          children: yO.map(((OO, yO) => {
+            let [kO] = OO;
+            return "frozenFriend" === kO ? (0, SO.jsxs)("g", {
+              ref: EO.bindRing(yO),
+              children: [(0, SO.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, JY.jsx)("path", {
+              }), (0, SO.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${lY}${QY}`) : null
+            }, `${kO}${yO}`) : null
           }))
-        }), QY.map(((YY, QY) => {
-          let [HY, , , , , , vY] = YY;
-          return "crate" === HY ? (0, JY.jsx)(mQ, {
-            ref: bY.bindMarker(QY),
-            item: null !== vY && void 0 !== vY ? vY : ""
-          }, `${HY}${QY}`) : "present" === HY ? (0, JY.jsxs)("div", {
-            ref: bY.bindMarker(QY),
+        }), yO.map(((OO, yO) => {
+          let [LO, , , , , , zO] = OO;
+          return "crate" === LO ? (0, SO.jsx)(fy, {
+            ref: EO.bindMarker(yO),
+            item: null !== zO && void 0 !== zO ? zO : ""
+          }, `${LO}${yO}`) : "present" === LO ? (0, SO.jsxs)("div", {
+            ref: EO.bindMarker(yO),
             className: "FortsMarker Kind-present",
-            children: [(0, JY.jsx)(QQ, {
+            children: [(0, SO.jsx)(yy, {
               className: "FortsMarkerIcon"
-            }), (0, JY.jsx)("span", {
-              children: lY("snowballFortsHud:grab")
+            }), (0, SO.jsx)("span", {
+              children: kO("snowballFortsHud:grab")
             })]
-          }, `${HY}${QY}`) : (0, JY.jsxs)("div", {
-            ref: bY.bindMarker(QY),
+          }, `${LO}${yO}`) : (0, SO.jsxs)("div", {
+            ref: EO.bindMarker(yO),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, JY.jsxs)("div", {
+            children: [(0, SO.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, JY.jsx)(kY, {
+              children: [(0, SO.jsx)(MO, {
                 className: "FortsMarkerIcon"
-              }), (0, JY.jsx)("svg", {
+              }), (0, SO.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, JY.jsx)("circle", {
+                children: (0, SO.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1711,144 +1711,144 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, JY.jsx)("span", {
+            }), (0, SO.jsx)("span", {
               className: "FortsThawOut",
-              children: lY("snowballFortsHud:thaw")
-            }), (0, JY.jsx)("span", {
+              children: kO("snowballFortsHud:thaw")
+            }), (0, SO.jsx)("span", {
               className: "FortsThawBlocked",
-              children: lY("snowballFortsHud:thawBlocked")
-            }), (0, JY.jsxs)("span", {
+              children: kO("snowballFortsHud:thawBlocked")
+            }), (0, SO.jsxs)("span", {
               className: "FortsThawIn",
-              children: [lY("snowballFortsHud:thawStay"), " ", (0, JY.jsx)("b", {
+              children: [kO("snowballFortsHud:thawStay"), " ", (0, SO.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${HY}${QY}`)
+          }, `${LO}${yO}`)
         }))]
       })
     }));
 
-    function iQ(YY) {
+    function iy(OO) {
       let {
-        toast: QY,
-        className: bY
-      } = YY;
+        toast: yO,
+        className: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, FY.B)(), HY = function(YY) {
-        const [, QY] = (0, VY.useState)(0);
-        (0, VY.useEffect)((() => {
-          if (!YY) return;
-          const bY = [YY.until, YY.until + mY].map((YY => window.setTimeout((() => {
-            QY((YY => YY + 1))
-          }), Math.max(0, YY - performance.now()))));
+        t: kO
+      } = (0, wO.B)(), LO = function(OO) {
+        const [, yO] = (0, BO.useState)(0);
+        (0, BO.useEffect)((() => {
+          if (!OO) return;
+          const EO = [OO.until, OO.until + fO].map((OO => window.setTimeout((() => {
+            yO((OO => OO + 1))
+          }), Math.max(0, OO - performance.now()))));
           return () => {
-            for (const YY of bY) window.clearTimeout(YY)
+            for (const OO of EO) window.clearTimeout(OO)
           }
-        }), [YY]);
-        const bY = performance.now();
-        if (!YY || bY >= YY.until + mY) return "hidden";
-        return bY >= YY.until ? "leaving" : "shown"
-      }(QY);
-      if ("hidden" === HY || !QY) return null;
-      const [, vY, qY, , BY] = QY.wire, {
-        title: yY,
-        detail: pY
-      } = function(YY, QY) {
-        switch (QY[0]) {
+        }), [OO]);
+        const EO = performance.now();
+        if (!OO || EO >= OO.until + fO) return "hidden";
+        return EO >= OO.until ? "leaving" : "shown"
+      }(yO);
+      if ("hidden" === LO || !yO) return null;
+      const [, zO, nO, , dO] = yO.wire, {
+        title: HO,
+        detail: QO
+      } = function(OO, yO) {
+        switch (yO[0]) {
           case "countdown":
             return {
-              title: String(QY[1]), detail: ""
+              title: String(yO[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: YY(aY[QY[1]].title), detail: YY("snowballFortsHud:toastMomentSoon", {
-                seconds: QY[2]
+              title: OO(PO[yO[1]].title), detail: OO("snowballFortsHud:toastMomentSoon", {
+                seconds: yO[2]
               })
             };
           case "moment":
             return {
-              title: YY(aY[QY[1]].title), detail: YY(aY[QY[1]].detail)
+              title: OO(PO[yO[1]].title), detail: OO(PO[yO[1]].detail)
             };
           case "modifier": {
-            const bY = MY[QY[1]];
+            const EO = CO[yO[1]];
             return {
-              title: YY("snowballFortsHud:toastModifier", {
-                name: YY(bY.name)
+              title: OO("snowballFortsHud:toastModifier", {
+                name: OO(EO.name)
               }),
-              detail: YY(bY.detail)
+              detail: OO(EO.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: YY("streakLost" === QY[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: YY("snowballFortsHud:toastStreakEnded", {
-                by: SY(QY[1]),
-                name: SY(QY[2]),
-                rows: QY[3]
+              title: OO("streakLost" === yO[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: OO("snowballFortsHud:toastStreakEnded", {
+                by: eO(yO[1]),
+                name: eO(yO[2]),
+                rows: yO[3]
               })
             };
           case "streakYou":
             return {
-              title: YY("snowballFortsHud:toastStreakYou", {
-                count: QY[1]
-              }), detail: YY("snowballFortsHud:toastStreakYouDetail")
+              title: OO("snowballFortsHud:toastStreakYou", {
+                count: yO[1]
+              }), detail: OO("snowballFortsHud:toastStreakYouDetail")
             };
           case "crateDrop":
             return {
-              title: QY[1] ? YY("snowballFortsHud:toastCrateFor", {
-                team: YY(sY[QY[1]])
-              }) : YY("snowballFortsHud:toastCrateDrop"), detail: YY(QY[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: yO[1] ? OO("snowballFortsHud:toastCrateFor", {
+                team: OO(XO[yO[1]])
+              }) : OO("snowballFortsHud:toastCrateDrop"), detail: OO(yO[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: YY("snowballFortsHud:toastAlreadyHaveItem", {
-                item: YY(nY[QY[1]])
-              }), detail: YY("snowballFortsHud:toastLeaveForTeammate")
+              title: OO("snowballFortsHud:toastAlreadyHaveItem", {
+                item: OO(aO[yO[1]])
+              }), detail: OO("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: YY(TY[QY[0]], {
-                item: YY(nY[QY[1]])
+              title: OO(WO[yO[0]], {
+                item: OO(aO[yO[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: YY("snowballFortsHud:toastEnemyHasItem", {
-                name: SY(QY[1]),
-                item: YY(nY[QY[2]])
-              }), detail: YY("snowballFortsHud:toastFreezeBeforeUse")
+              title: OO("snowballFortsHud:toastEnemyHasItem", {
+                name: eO(yO[1]),
+                item: OO(aO[yO[2]])
+              }), detail: OO("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === QY[1] ? YY("snowballFortsHud:toastMistletoeThawedOne") : YY("snowballFortsHud:toastMistletoeThawedMany", {
-                count: QY[1]
-              }), detail: YY("snowballFortsHud:toastTeamwork")
+              title: 1 === yO[1] ? OO("snowballFortsHud:toastMistletoeThawedOne") : OO("snowballFortsHud:toastMistletoeThawedMany", {
+                count: yO[1]
+              }), detail: OO("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return QY[2] ? {
-              title: YY("snowballFortsHud:toastPresentForYou"),
-              detail: YY("snowballFortsHud:toastPresentGrab", {
-                rows: QY[3]
+            return yO[2] ? {
+              title: OO("snowballFortsHud:toastPresentForYou"),
+              detail: OO("snowballFortsHud:toastPresentGrab", {
+                rows: yO[3]
               })
             } : {
-              title: YY("snowballFortsHud:toastPresentFor", {
-                team: YY(sY[QY[1]])
+              title: OO("snowballFortsHud:toastPresentFor", {
+                team: OO(XO[yO[1]])
               }),
-              detail: YY("snowballFortsHud:toastPresentHeadStart")
+              detail: OO("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: YY("snowballFortsHud:toastGotPresent"), detail: YY("snowballFortsHud:toastPresentMoves", {
-                rows: QY[1]
+              title: OO("snowballFortsHud:toastGotPresent"), detail: OO("snowballFortsHud:toastPresentMoves", {
+                rows: yO[1]
               })
             };
           case "almostThere":
             return {
-              title: YY("snowballFortsHud:toastAlmostThere"), detail: YY("snowballFortsHud:toastPushInto", {
-                team: YY(sY[QY[1]])
+              title: OO("snowballFortsHud:toastAlmostThere"), detail: OO("snowballFortsHud:toastPushInto", {
+                team: OO(XO[yO[1]])
               })
             };
           case "thawedYou":
@@ -1856,361 +1856,361 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [bY, lY] = RY[QY[0]];
+            const [EO, kO] = AO[yO[0]];
             return {
-              title: YY(bY, {
-                name: SY(QY[1])
+              title: OO(EO, {
+                name: eO(yO[1])
               }),
-              detail: YY(lY)
+              detail: OO(kO)
             }
           }
           default: {
-            const [bY, lY] = XY[QY[0]];
+            const [EO, kO] = rO[yO[0]];
             return {
-              title: YY(bY),
-              detail: lY ? YY(lY) : ""
+              title: OO(EO),
+              detail: kO ? OO(kO) : ""
             }
           }
         }
-      }(lY, vY), ZY = (0, JY.jsxs)("div", {
-        className: CY()(bY, `Tone-${qY}`, {
-          Leaving: "leaving" === HY,
-          HasIcon: !!BY
+      }(kO, zO), hO = (0, SO.jsxs)("div", {
+        className: tO()(EO, `Tone-${nO}`, {
+          Leaving: "leaving" === LO,
+          HasIcon: !!dO
         }),
-        children: [(0, JY.jsx)(yQ, {
-          icon: BY,
-          className: `${bY}Badge`
-        }), (0, JY.jsxs)("div", {
-          className: `${bY}Text`,
-          children: [(0, JY.jsx)("div", {
-            className: `${bY}Title`,
-            children: yY
-          }), pY && (0, JY.jsx)("div", {
-            className: `${bY}Detail`,
-            children: pY
+        children: [(0, SO.jsx)(Hy, {
+          icon: dO,
+          className: `${EO}Badge`
+        }), (0, SO.jsxs)("div", {
+          className: `${EO}Text`,
+          children: [(0, SO.jsx)("div", {
+            className: `${EO}Title`,
+            children: HO
+          }), QO && (0, SO.jsx)("div", {
+            className: `${EO}Detail`,
+            children: QO
           })]
         })]
-      }, QY.key);
-      return "FortsPlate" === bY ? (0, JY.jsx)("div", {
-        className: CY()("FortsPlateWrap", {
-          Leaving: "leaving" === HY
+      }, yO.key);
+      return "FortsPlate" === EO ? (0, SO.jsx)("div", {
+        className: tO()("FortsPlateWrap", {
+          Leaving: "leaving" === LO
         }),
-        children: ZY
-      }, QY.key) : ZY
+        children: hO
+      }, yO.key) : hO
     }
-    var uQ = bY(65734),
-      OQ = bY(65978);
-    const WQ = {
+    var ly = EO(65316),
+      Ty = EO(65554);
+    const uy = {
       frozenFriend: 0,
       crate: 1,
       present: 2
     };
-    class tQ {
-      constructor(YY, QY, bY) {
-        this.api = YY, this.localPlayerId = QY, this.store = bY, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class qy {
+      constructor(OO, yO, EO) {
+        this.api = OO, this.localPlayerId = yO, this.store = EO, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = EQ(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = YY => {
-          this.bar = YY ? {
-            root: YY,
-            fill: YY.querySelector(".FortsThawBarFill"),
-            seconds: YY.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = xy(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = OO => {
+          this.bar = OO ? {
+            root: OO,
+            fill: OO.querySelector(".FortsThawBarFill"),
+            seconds: OO.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = YY => {
-          this.root = YY, this.shownSelfFrozen = !1
-        }, this.bindArrow = YY => {
-          this.arrow = YY, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.WK = () => {
+        }, this.bindRoot = OO => {
+          this.root = OO, this.shownSelfFrozen = !1
+        }, this.bindArrow = OO => {
+          this.arrow = OO, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.kR = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = EQ()
-        }, window.addEventListener("resize", this.WK)
+          }, this.rootFontPx = xy()
+        }, window.addEventListener("resize", this.kR)
       }
-      bindMarker(YY) {
-        let QY = this.refs.get(YY);
-        return QY || (QY = QY => {
-          this.shownFlags.delete(YY), this.shownEdgeDeg.delete(YY), QY ? this.markers.set(YY, {
-            marker: QY,
-            meter: QY.querySelector(".FortsThawMeterFill"),
-            seconds: QY.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(YY)
-        }, this.refs.set(YY, QY)), QY
+      bindMarker(OO) {
+        let yO = this.refs.get(OO);
+        return yO || (yO = yO => {
+          this.shownFlags.delete(OO), this.shownEdgeDeg.delete(OO), yO ? this.markers.set(OO, {
+            marker: yO,
+            meter: yO.querySelector(".FortsThawMeterFill"),
+            seconds: yO.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(OO)
+        }, this.refs.set(OO, yO)), yO
       }
-      bindRing(YY) {
-        let QY = this.ringRefs.get(YY);
-        return QY || (QY = QY => {
-          QY ? this.rings.set(YY, {
-            group: QY,
-            paths: [...QY.querySelectorAll("path")]
-          }) : this.rings.delete(YY)
-        }, this.ringRefs.set(YY, QY)), QY
+      bindRing(OO) {
+        let yO = this.ringRefs.get(OO);
+        return yO || (yO = yO => {
+          yO ? this.rings.set(OO, {
+            group: yO,
+            paths: [...yO.querySelectorAll("path")]
+          }) : this.rings.delete(OO)
+        }, this.ringRefs.set(OO, yO)), yO
       }
-      setTopBarBottom(YY) {
-        this.topBarBottom = YY
+      setTopBarBottom(OO) {
+        this.topBarBottom = OO
       }
       refreshRootFont() {
-        this.rootFontPx = EQ()
+        this.rootFontPx = xy()
       }
-      frame(YY) {
-        const QY = (50 - YY.screenBandPct.y) / 100 * this.viewport.height,
-          bY = {
+      frame(OO) {
+        const yO = (50 - OO.screenBandPct.y) / 100 * this.viewport.height,
+          EO = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + QY
+            bottom: 22 + yO
           },
-          lY = this.api.checkValid(this.localPlayerId) ? this.api.PD(this.localPlayerId) : null,
-          HY = performance.now(),
-          qY = this.store.self.frozenEndsAt > HY;
-        this.root && qY !== this.shownSelfFrozen && (this.shownSelfFrozen = qY, this.root.classList.toggle("SelfFrozen", qY)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((YY => {
-          let [QY] = YY;
-          return "frozenFriend" === QY
+          kO = this.api.checkValid(this.localPlayerId) ? this.api.oR(this.localPlayerId) : null,
+          LO = performance.now(),
+          nO = this.store.self.frozenEndsAt > LO;
+        this.root && nO !== this.shownSelfFrozen && (this.shownSelfFrozen = nO, this.root.classList.toggle("SelfFrozen", nO)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((OO => {
+          let [yO] = OO;
+          return "frozenFriend" === yO
         })).length));
-        let BY = -1;
+        let dO = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const VY = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          yY = this.store.markers.map(((YY, QY) => QY)).sort(((YY, QY) => {
-            var bY, lY;
-            return (null !== (bY = WQ[this.store.markers[YY][0]]) && void 0 !== bY ? bY : 9) - (null !== (lY = WQ[this.store.markers[QY][0]]) && void 0 !== lY ? lY : 9)
+        const BO = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          HO = this.store.markers.map(((OO, yO) => yO)).sort(((OO, yO) => {
+            var EO, kO;
+            return (null !== (EO = uy[this.store.markers[OO][0]]) && void 0 !== EO ? EO : 9) - (null !== (kO = uy[this.store.markers[yO][0]]) && void 0 !== kO ? kO : 9)
           }));
-        for (const pY of yY) {
-          const [QY, yY, ZY, fY, CY, oY] = this.store.markers[pY], FY = this.markers.get(pY);
-          if (!FY) continue;
-          this.target[0] = yY, this.target[1] = ZY + 3.3, this.target[2] = fY;
-          const xY = YY.projectWorldPosToViewport(this.target),
-            KY = null !== xY && void 0 !== xY ? xY : YY.projectWorldPosToScreenPos(this.target),
-            eY = (0, OQ.e)({
-              x: KY.x,
-              y: KY.y,
-              text: xY
-            }, bY, this.viewport),
-            DY = !xY || eY.x !== KY.x || eY.y !== KY.y;
-          if (DY && this.touch && eY.y > 55 && (eY.x = Math.min(eY.x, 78)), DY) {
-            this.spreadOnEdge(eY);
-            const YY = Math.round(180 * Math.atan2((eY.y - 50) / 100 * this.viewport.height, (eY.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(pY) !== YY && (this.shownEdgeDeg.set(pY, YY), FY.marker.style.setProperty("--edgeDeg", 5 * YY + "deg"))
+        for (const QO of HO) {
+          const [yO, HO, hO, VO, tO, gO] = this.store.markers[QO], wO = this.markers.get(QO);
+          if (!wO) continue;
+          this.target[0] = HO, this.target[1] = hO + 3.3, this.target[2] = VO;
+          const bO = OO.projectWorldPosToViewport(this.target),
+            DO = null !== bO && void 0 !== bO ? bO : OO.projectWorldPosToScreenPos(this.target),
+            UO = (0, Ty.c)({
+              x: DO.x,
+              y: DO.y,
+              text: bO
+            }, EO, this.viewport),
+            RO = !bO || UO.x !== DO.x || UO.y !== DO.y;
+          if (RO && this.touch && UO.y > 55 && (UO.x = Math.min(UO.x, 78)), RO) {
+            this.spreadOnEdge(UO);
+            const OO = Math.round(180 * Math.atan2((UO.y - 50) / 100 * this.viewport.height, (UO.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(QO) !== OO && (this.shownEdgeDeg.set(QO, OO), wO.marker.style.setProperty("--edgeDeg", 5 * OO + "deg"))
           }
-          DY || this.spreadOnScreen(eY);
-          const GY = !DY && Math.hypot((eY.x - 50) / 100 * this.viewport.width, (eY.y - 50) / 100 * this.viewport.height) < VY;
-          if (this.showFlags(pY, FY.marker, DY, GY), (0, uQ.e)(FY.marker, Math.round(100 * eY.x) / 100, Math.round(100 * eY.y) / 100), "frozenFriend" === QY) {
-            const QY = lY && !qY ? Math.hypot(lY[0] - yY, lY[2] - fY) : 1 / 0,
-              bY = this.runThaw(pY, FY, QY <= vY, CY, oY, HY);
-            QY <= vY && (BY = Math.max(BY, bY)), this.drawRing(pY, YY, yY, ZY, fY, QY)
+          RO || this.spreadOnScreen(UO);
+          const KO = !RO && Math.hypot((UO.x - 50) / 100 * this.viewport.width, (UO.y - 50) / 100 * this.viewport.height) < BO;
+          if (this.showFlags(QO, wO.marker, RO, KO), (0, ly.e)(wO.marker, Math.round(100 * UO.x) / 100, Math.round(100 * UO.y) / 100), "frozenFriend" === yO) {
+            const yO = kO && !nO ? Math.hypot(kO[0] - HO, kO[2] - VO) : 1 / 0,
+              EO = this.runThaw(QO, wO, yO <= zO, tO, gO, LO);
+            yO <= zO && (dO = Math.max(dO, EO)), this.drawRing(QO, OO, HO, hO, VO, yO)
           }
         }
-        this.showBar(BY), this.turnArrow(YY.cameraHeading)
+        this.showBar(dO), this.turnArrow(OO.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.WK), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.kR), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(YY, QY, bY, lY, HY, vY) {
-        let BY = this.thaw.get(YY);
-        BY || (BY = {
+      runThaw(OO, yO, EO, kO, LO, zO) {
+        let dO = this.thaw.get(OO);
+        dO || (dO = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(YY, BY)), bY && !BY.inRange && (BY.enteredAt = vY);
-        let VY = 0;
-        var yY;
-        (HY && (VY = lY + (vY - this.store.markersAt) / qY * 100), bY && (VY = Math.max(VY, (vY - BY.enteredAt) / qY * 100)), VY = bY || HY ? Math.min(100, Math.max(VY, BY.shownPct)) : 0, bY !== BY.inRange && (BY.inRange = bY, QY.marker.classList.toggle("InRange", bY)), Math.round(VY) !== Math.round(BY.shownPct)) && (null === (yY = QY.meter) || void 0 === yY || yY.style.setProperty("stroke-dashoffset", String(100 - Math.round(VY))));
-        BY.shownPct = VY;
-        const pY = UQ(VY);
-        return QY.seconds && pY !== BY.seconds && (BY.seconds = pY, QY.seconds.textContent = pY), VY
+        }, this.thaw.set(OO, dO)), EO && !dO.inRange && (dO.enteredAt = zO);
+        let BO = 0;
+        var HO;
+        (LO && (BO = kO + (zO - this.store.markersAt) / nO * 100), EO && (BO = Math.max(BO, (zO - dO.enteredAt) / nO * 100)), BO = EO || LO ? Math.min(100, Math.max(BO, dO.shownPct)) : 0, EO !== dO.inRange && (dO.inRange = EO, yO.marker.classList.toggle("InRange", EO)), Math.round(BO) !== Math.round(dO.shownPct)) && (null === (HO = yO.meter) || void 0 === HO || HO.style.setProperty("stroke-dashoffset", String(100 - Math.round(BO))));
+        dO.shownPct = BO;
+        const QO = Ny(BO);
+        return yO.seconds && QO !== dO.seconds && (dO.seconds = QO, yO.seconds.textContent = QO), BO
       }
-      showFlags(YY, QY, bY, lY) {
-        const HY = (bY ? 1 : 0) | (lY ? 2 : 0);
-        this.shownFlags.get(YY) === HY && this.shownMarkerEls.get(YY) === QY || (this.shownFlags.set(YY, HY), this.shownMarkerEls.set(YY, QY), QY.classList.toggle("AtEdge", bY), QY.classList.toggle("NearCentre", lY))
+      showFlags(OO, yO, EO, kO) {
+        const LO = (EO ? 1 : 0) | (kO ? 2 : 0);
+        this.shownFlags.get(OO) === LO && this.shownMarkerEls.get(OO) === yO || (this.shownFlags.set(OO, LO), this.shownMarkerEls.set(OO, yO), yO.classList.toggle("AtEdge", EO), yO.classList.toggle("NearCentre", kO))
       }
-      spreadOnScreen(YY) {
+      spreadOnScreen(OO) {
         const {
-          width: QY,
-          height: bY
+          width: yO,
+          height: EO
         } = this.viewport;
-        for (let lY = 0; lY < 4; lY++) {
-          const lY = this.screenPlaced.find((lY => Math.hypot((lY.x - YY.x) / 100 * QY, (lY.y - YY.y) / 100 * bY) < 52));
-          if (!lY) break;
-          const HY = YY.x >= lY.x ? 1 : -1;
-          YY.x = Math.max(2, Math.min(98, lY.x + HY * (60 / QY) * 100))
+        for (let kO = 0; kO < 4; kO++) {
+          const kO = this.screenPlaced.find((kO => Math.hypot((kO.x - OO.x) / 100 * yO, (kO.y - OO.y) / 100 * EO) < 52));
+          if (!kO) break;
+          const LO = OO.x >= kO.x ? 1 : -1;
+          OO.x = Math.max(2, Math.min(98, kO.x + LO * (60 / yO) * 100))
         }
         this.screenPlaced.push({
-          x: YY.x,
-          y: YY.y
+          x: OO.x,
+          y: OO.y
         })
       }
-      spreadOnEdge(YY) {
+      spreadOnEdge(OO) {
         const {
-          width: QY,
-          height: bY
-        } = this.viewport, lY = Math.abs(YY.x - 50) / 100 >= Math.abs(YY.y - 50) / 100 - .001 && (YY.x < 10 || YY.x > 90);
-        for (let HY = 0; HY < 6; HY++) {
-          if (!this.edgePlaced.some((lY => Math.hypot((lY.x - YY.x) / 100 * QY, (lY.y - YY.y) / 100 * bY) < 48))) break;
-          lY ? YY.y = Math.min(90, YY.y + 48 / bY * 100) : YY.x = Math.min(90, YY.x + 48 / QY * 100)
+          width: yO,
+          height: EO
+        } = this.viewport, kO = Math.abs(OO.x - 50) / 100 >= Math.abs(OO.y - 50) / 100 - .001 && (OO.x < 10 || OO.x > 90);
+        for (let LO = 0; LO < 6; LO++) {
+          if (!this.edgePlaced.some((kO => Math.hypot((kO.x - OO.x) / 100 * yO, (kO.y - OO.y) / 100 * EO) < 48))) break;
+          kO ? OO.y = Math.min(90, OO.y + 48 / EO * 100) : OO.x = Math.min(90, OO.x + 48 / yO * 100)
         }
         this.edgePlaced.push({
-          x: YY.x,
-          y: YY.y
+          x: OO.x,
+          y: OO.y
         })
       }
-      showBar(YY) {
-        var QY;
+      showBar(OO) {
+        var yO;
         if (!this.bar) return;
-        const bY = Math.round(YY);
-        if (bY === this.barShownPct) return;
-        const lY = bY >= 0;
-        if (lY !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", lY), this.barShownPct = bY, bY < 0) return;
-        null === (QY = this.bar.fill) || void 0 === QY || QY.style.setProperty("transform", `scaleX(${bY/100})`);
-        const HY = UQ(YY);
-        this.bar.seconds && HY !== this.barSeconds && (this.barSeconds = HY, this.bar.seconds.textContent = HY)
+        const EO = Math.round(OO);
+        if (EO === this.barShownPct) return;
+        const kO = EO >= 0;
+        if (kO !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", kO), this.barShownPct = EO, EO < 0) return;
+        null === (yO = this.bar.fill) || void 0 === yO || yO.style.setProperty("transform", `scaleX(${EO/100})`);
+        const LO = Ny(OO);
+        this.bar.seconds && LO !== this.barSeconds && (this.barSeconds = LO, this.bar.seconds.textContent = LO)
       }
-      keepThawFor(YY) {
-        YY !== this.shownCount && (this.shownCount = YY, this.thaw.clear())
+      keepThawFor(OO) {
+        OO !== this.shownCount && (this.shownCount = OO, this.thaw.clear())
       }
-      drawRing(YY, QY, bY, lY, HY, qY) {
-        var BY;
-        const VY = this.rings.get(YY);
-        if (!VY) return;
-        const yY = qY <= vY;
-        VY.group.classList.contains("InRange") !== yY && VY.group.classList.toggle("InRange", yY);
-        let pY = "";
-        if (qY <= 24) {
-          let YY = !1;
-          for (let qY = 0; qY <= 40; qY++) {
-            const BY = qY / 40 * Math.PI * 2;
-            this.target[0] = bY + Math.cos(BY) * vY, this.target[1] = lY + .06, this.target[2] = HY + Math.sin(BY) * vY;
-            const VY = QY.projectWorldPosToViewport(this.target);
-            VY ? (pY += `${YY?"L":"M"}${VY.x.toFixed(2)} ${VY.y.toFixed(2)}`, YY = !0) : YY = !1
+      drawRing(OO, yO, EO, kO, LO, nO) {
+        var dO;
+        const BO = this.rings.get(OO);
+        if (!BO) return;
+        const HO = nO <= zO;
+        BO.group.classList.contains("InRange") !== HO && BO.group.classList.toggle("InRange", HO);
+        let QO = "";
+        if (nO <= 24) {
+          let OO = !1;
+          for (let nO = 0; nO <= 40; nO++) {
+            const dO = nO / 40 * Math.PI * 2;
+            this.target[0] = EO + Math.cos(dO) * zO, this.target[1] = kO + .06, this.target[2] = LO + Math.sin(dO) * zO;
+            const BO = yO.projectWorldPosToViewport(this.target);
+            BO ? (QO += `${OO?"L":"M"}${BO.x.toFixed(2)} ${BO.y.toFixed(2)}`, OO = !0) : OO = !1
           }
         }
-        if ((null === (BY = VY.paths[0]) || void 0 === BY ? void 0 : BY.getAttribute("d")) !== pY)
-          for (const vY of VY.paths) vY.setAttribute("d", pY)
+        if ((null === (dO = BO.paths[0]) || void 0 === dO ? void 0 : dO.getAttribute("d")) !== QO)
+          for (const zO of BO.paths) zO.setAttribute("d", QO)
       }
-      turnArrow(YY) {
-        const [QY, bY, lY] = this.store.frozenBy;
-        if (!this.arrow || !QY || !this.api.checkValid(this.localPlayerId)) return;
-        const HY = this.api.PD(this.localPlayerId),
-          vY = Math.round(180 * (Math.atan2(bY - HY[0], lY - HY[2]) - YY) / Math.PI);
-        vY !== this.shownArrowDeg && (this.shownArrowDeg = vY, this.arrow.style.transform = `rotate(${vY}deg)`)
+      turnArrow(OO) {
+        const [yO, EO, kO] = this.store.frozenBy;
+        if (!this.arrow || !yO || !this.api.checkValid(this.localPlayerId)) return;
+        const LO = this.api.oR(this.localPlayerId),
+          zO = Math.round(180 * (Math.atan2(EO - LO[0], kO - LO[2]) - OO) / Math.PI);
+        zO !== this.shownArrowDeg && (this.shownArrowDeg = zO, this.arrow.style.transform = `rotate(${zO}deg)`)
       }
     }
-    const EQ = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      UQ = YY => `${Math.max(0,(100-YY)/100*1.5).toFixed(1)}s`;
-    var NQ = bY(44686),
-      IQ = bY(38244);
-    const sQ = "FortsHudActive";
-    class nQ {
-      constructor(YY, QY, bY) {
-        this.api = YY, this.localPlayerId = QY, this.store = bY, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const xy = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      Ny = OO => `${Math.max(0,(100-OO)/100*1.5).toFixed(1)}s`;
+    var Iy = EO(44358),
+      Yy = EO(37946);
+    const Xy = "FortsHudActive";
+    class ay {
+      constructor(OO, yO, EO) {
+        this.api = OO, this.localPlayerId = yO, this.store = EO, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = YY => {
-          this.element = YY, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = YY => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = OO => {
+          this.element = OO, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = OO => {
           let {
-            duration: QY
-          } = YY;
-          if (!(QY >= 300) || !this.holdsLauncher()) return;
-          const bY = performance.now();
-          this.firedAt = bY, this.readyAt = bY + QY, this.fireMs = QY
-        }, this.onTouchEnd = YY => {
-          const QY = YY.changedTouches[0];
-          QY && YY.target instanceof HTMLCanvasElement && (this.tap = {
-            x: QY.clientX,
-            y: QY.clientY,
+            duration: yO
+          } = OO;
+          if (!(yO >= 300) || !this.holdsLauncher()) return;
+          const EO = performance.now();
+          this.firedAt = EO, this.readyAt = EO + yO, this.fireMs = yO
+        }, this.onTouchEnd = OO => {
+          const yO = OO.changedTouches[0];
+          yO && OO.target instanceof HTMLCanvasElement && (this.tap = {
+            x: yO.clientX,
+            y: yO.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(sQ), this.barToken = GY.n.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(Xy), this.barToken = KO.l.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const YY = this.element;
-        if (!YY) return;
-        const QY = performance.now(),
-          bY = this.store.self.frozenEndsAt > QY,
-          lY = Math.max(0, this.readyAt - QY),
-          HY = Math.round(48 * (1 - Math.min(1, lY / this.fireMs))) / 48;
-        HY !== this.shownFill && (this.shownFill = HY, YY.style.setProperty("--fortsReload", String(HY)));
-        const vY = 0 === lY;
-        vY !== this.shownReady && (vY && !1 === this.shownReady && !bY && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = vY, YY.classList.toggle("Ready", vY)), bY !== this.shownFrozen && (this.shownFrozen = bY, YY.classList.toggle("Frozen", bY));
-        const qY = (0, IQ.c)();
-        qY !== this.shownTapAim && (this.shownTapAim = qY, YY.classList.toggle("TapAim", qY)), vY || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const BY = qY && this.tapPlaced && QY < this.tapShownUntil;
-        BY !== this.shownTapVisible && (this.shownTapVisible = BY, YY.classList.toggle("TapShown", BY))
+        const OO = this.element;
+        if (!OO) return;
+        const yO = performance.now(),
+          EO = this.store.self.frozenEndsAt > yO,
+          kO = Math.max(0, this.readyAt - yO),
+          LO = Math.round(48 * (1 - Math.min(1, kO / this.fireMs))) / 48;
+        LO !== this.shownFill && (this.shownFill = LO, OO.style.setProperty("--fortsReload", String(LO)));
+        const zO = 0 === kO;
+        zO !== this.shownReady && (zO && !1 === this.shownReady && !EO && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = zO, OO.classList.toggle("Ready", zO)), EO !== this.shownFrozen && (this.shownFrozen = EO, OO.classList.toggle("Frozen", EO));
+        const nO = (0, Yy.d)();
+        nO !== this.shownTapAim && (this.shownTapAim = nO, OO.classList.toggle("TapAim", nO)), zO || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const dO = nO && this.tapPlaced && yO < this.tapShownUntil;
+        dO !== this.shownTapVisible && (this.shownTapVisible = dO, OO.classList.toggle("TapShown", dO))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const YY = performance.now();
-        if (!(this.store.self.frozenEndsAt > YY) && this.holdsLauncher()) {
-          if ((0, IQ.c)()) {
-            if (YY - this.tap.at > 150) return;
+        const OO = performance.now();
+        if (!(this.store.self.frozenEndsAt > OO) && this.holdsLauncher()) {
+          if ((0, Yy.d)()) {
+            if (OO - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          YY >= this.readyAt - NQ.d || YY - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          OO >= this.readyAt - Iy.d || OO - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const YY of this.timers.values()) window.clearTimeout(YY);
-        GY.n.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const OO of this.timers.values()) window.clearTimeout(OO);
+        KO.l.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(sQ), this.element = null
+        }), document.body.classList.remove(Xy), this.element = null
       }
       holdsLauncher() {
-        var YY;
-        return "Snowball Launcher" === (null === (YY = this.api.wR(this.localPlayerId)) || void 0 === YY ? void 0 : YY.name)
+        var OO;
+        return "Snowball Launcher" === (null === (OO = this.api.fY(this.localPlayerId)) || void 0 === OO ? void 0 : OO.name)
       }
       placeAtTap() {
-        const YY = this.element;
-        YY && (this.tapPlaced = !0, YY.style.setProperty("--fortsTapX", `${this.tap.x}px`), YY.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const OO = this.element;
+        OO && (this.tapPlaced = !0, OO.style.setProperty("--fortsTapX", `${this.tap.x}px`), OO.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(YY, QY) {
-        const bY = this.element;
-        bY && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + QY), bY.classList.remove(YY), bY.offsetWidth, bY.classList.add(YY), window.clearTimeout(this.timers.get(YY)), this.timers.set(YY, window.setTimeout((() => {
-          bY.classList.remove(YY)
-        }), QY)))
+      flash(OO, yO) {
+        const EO = this.element;
+        EO && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + yO), EO.classList.remove(OO), EO.offsetWidth, EO.classList.add(OO), window.clearTimeout(this.timers.get(OO)), this.timers.set(OO, window.setTimeout((() => {
+          EO.classList.remove(OO)
+        }), yO)))
       }
     }
-    class MQ {
-      constructor(YY) {
-        this.api = YY, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class Cy {
+      constructor(OO) {
+        this.api = OO, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(YY, QY) {
-        const bY = document.createElement("div");
-        bY.className = "FortsSplat Froze", bY.hidden = !0;
-        for (let HY = 0; HY < 8; HY++) {
-          const YY = document.createElement("i");
-          YY.style.rotate = 45 * HY + "deg", bY.append(YY)
+      add(OO, yO) {
+        const EO = document.createElement("div");
+        EO.className = "FortsSplat Froze", EO.hidden = !0;
+        for (let LO = 0; LO < 8; LO++) {
+          const OO = document.createElement("i");
+          OO.style.rotate = 45 * LO + "deg", EO.append(OO)
         }
-        const lY = document.createElement("b");
-        lY.textContent = "FROZEN!", bY.append(lY), this.root.append(bY), this.splats.push({
-          element: bY,
-          victimId: YY,
-          feet: QY,
+        const kO = document.createElement("b");
+        kO.textContent = "FROZEN!", EO.append(kO), this.root.append(EO), this.splats.push({
+          element: EO,
+          victimId: OO,
+          feet: yO,
           until: performance.now() + 800
         })
       }
-      frame(YY) {
+      frame(OO) {
         if (0 === this.splats.length) return;
-        const QY = performance.now();
-        this.splats = this.splats.filter((bY => {
-          var lY;
-          if (QY >= bY.until) return bY.element.remove(), !1;
-          const HY = null !== (lY = this.api.getPositionView(bY.victimId)) && void 0 !== lY ? lY : bY.feet;
-          this.target[0] = HY[0], this.target[1] = HY[1] + 1.1, this.target[2] = HY[2];
-          const vY = YY.projectWorldPosToViewport(this.target);
-          return (0, uQ.h)(bY.element, !vY), vY && (0, uQ.e)(bY.element, vY.x, vY.y), !0
+        const yO = performance.now();
+        this.splats = this.splats.filter((EO => {
+          var kO;
+          if (yO >= EO.until) return EO.element.remove(), !1;
+          const LO = null !== (kO = this.api.getPositionView(EO.victimId)) && void 0 !== kO ? kO : EO.feet;
+          this.target[0] = LO[0], this.target[1] = LO[1] + 1.1, this.target[2] = LO[2];
+          const zO = OO.projectWorldPosToViewport(this.target);
+          return (0, ly.g)(EO.element, !zO), zO && (0, ly.e)(EO.element, zO.x, zO.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const aQ = {
-      ...ZY.d,
+    const Py = {
+      ...hO.f,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2221,432 +2221,432 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const XQ = function(YY, QY, bY, lY) {
+    const ry = function(OO, yO, EO, kO) {
       let {
-        localPlayerId: HY
-      } = lY;
-      const vY = new IY;
-      let qY = null,
-        BY = null,
-        ZY = null,
-        fY = null,
-        CY = null;
+        localPlayerId: LO
+      } = kO;
+      const zO = new YO;
+      let nO = null,
+        dO = null,
+        hO = null,
+        VO = null,
+        tO = null;
       return {
-        onCreate: YY => {
-          qY = new nQ(YY, HY, vY), BY = new tQ(YY, HY, vY), ZY = new MQ(YY), fY = new pY.e(YY, aQ), CY = (0, yY.X)((0, VY.createElement)(jQ, {
-            store: vY,
-            reticle: qY,
-            markers: BY
+        onCreate: OO => {
+          nO = new ay(OO, LO, zO), dO = new qy(OO, LO, zO), hO = new Cy(OO), VO = new QO.d(OO, Py), tO = (0, HO.S)((0, BO.createElement)(vy, {
+            store: zO,
+            reticle: nO,
+            markers: dO
           }))
         },
         onClose: () => {
-          var YY, QY, bY, lY, HY;
-          null === (YY = CY) || void 0 === YY || YY(), null === (QY = qY) || void 0 === QY || QY.dispose(), qY = null, null === (bY = BY) || void 0 === bY || bY.dispose(), BY = null, null === (lY = ZY) || void 0 === lY || lY.dispose(), ZY = null, null === (HY = fY) || void 0 === HY || HY.dispose(), fY = null, vY.dispose()
+          var OO, yO, EO, kO, LO;
+          null === (OO = tO) || void 0 === OO || OO(), null === (yO = nO) || void 0 === yO || yO.dispose(), nO = null, null === (EO = dO) || void 0 === EO || EO.dispose(), dO = null, null === (kO = hO) || void 0 === kO || kO.dispose(), hO = null, null === (LO = VO) || void 0 === LO || LO.dispose(), VO = null, zO.dispose()
         },
-        onAfterRender: (YY, QY) => {
-          var bY, lY, HY, VY;
-          null === (bY = qY) || void 0 === bY || bY.frame(), null === (lY = BY) || void 0 === lY || lY.frame(QY), null === (HY = ZY) || void 0 === HY || HY.frame(QY), null === (VY = fY) || void 0 === VY || VY.onAfterRender(QY.cameraPosition, function(YY) {
-            const QY = YY.round.wire;
-            return "round" !== QY[0] ? 0 : "blizzard" === QY[5] || "suddenDeath" === QY[5] ? 1 : .25
-          }(vY))
+        onAfterRender: (OO, yO) => {
+          var EO, kO, LO, BO;
+          null === (EO = nO) || void 0 === EO || EO.frame(), null === (kO = dO) || void 0 === kO || kO.frame(yO), null === (LO = hO) || void 0 === LO || LO.frame(yO), null === (BO = VO) || void 0 === BO || BO.onAfterRender(yO.cameraPosition, function(OO) {
+            const yO = OO.round.wire;
+            return "round" !== yO[0] ? 0 : "blizzard" === yO[5] || "suddenDeath" === yO[5] ? 1 : .25
+          }(zO))
         },
-        onPlayerClick: YY => {
-          var QY;
-          YY === HY && (null === (QY = qY) || void 0 === QY || QY.clicked())
+        onPlayerClick: OO => {
+          var yO;
+          OO === LO && (null === (yO = nO) || void 0 === yO || yO.clicked())
         },
-        onReceivedMessageFromServer: (YY, QY) => {
-          switch (YY) {
+        onReceivedMessageFromServer: (OO, yO) => {
+          switch (OO) {
             case "fortsRound":
-              vY.receiveRound(QY);
+              zO.receiveRound(yO);
               break;
             case "fortsSelf":
-              vY.receiveSelf(QY);
+              zO.receiveSelf(yO);
               break;
             case "fortsToast":
-              vY.receiveToast(QY);
+              zO.receiveToast(yO);
               break;
             case "fortsIntro":
-              vY.receiveIntro(QY);
+              zO.receiveIntro(yO);
               break;
             case "fortsHit": {
-              var bY, lY;
-              const [YY, HY, vY, BY] = QY;
-              null === (bY = qY) || void 0 === bY || bY.hit(), null === (lY = ZY) || void 0 === lY || lY.add(YY, [HY, vY, BY]);
+              var EO, kO;
+              const [OO, LO, zO, dO] = yO;
+              null === (EO = nO) || void 0 === EO || EO.hit(), null === (kO = hO) || void 0 === kO || kO.add(OO, [LO, zO, dO]);
               break
             }
             case "fortsFrozenBy":
-              vY.receiveFrozenBy(QY);
+              zO.receiveFrozenBy(yO);
               break;
             case "fortsMarkers":
-              vY.receiveMarkers(QY);
+              zO.receiveMarkers(yO);
               break;
             case "fortsBoard":
-              vY.receiveBoard(QY);
+              zO.receiveBoard(yO);
               break;
             case "fortsItem":
-              vY.receiveItem(QY);
+              zO.receiveItem(yO);
               break;
             case "fortsRoundEnd":
-              vY.receiveRoundEnd(QY)
+              zO.receiveRoundEnd(yO)
           }
         }
       }
     }
   },
-  65651: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => qY
+  65227: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO
     });
-    var lY = bY(2596),
-      HY = bY(65643),
-      vY = bY(1418);
+    var kO = EO(2498),
+      LO = EO(65211),
+      zO = EO(1265);
 
-    function qY(YY) {
+    function nO(OO) {
       let {
-        status: QY,
-        cards: bY
-      } = YY;
-      const qY = (0, lY.k)("localPlayerAlive");
-      return (0, HY.l)() ? null : (0, vY.jsxs)(vY.Fragment, {
-        children: [QY, qY && bY]
+        status: yO,
+        cards: EO
+      } = OO;
+      const nO = (0, kO.k)("localPlayerAlive");
+      return (0, LO.l)() ? null : (0, zO.jsxs)(zO.Fragment, {
+        children: [yO, nO && EO]
       })
     }
   },
-  65658: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => xY,
-      h: () => eY,
-      k: () => oY,
-      o: () => KY
+  65234: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => bO,
+      h: () => UO,
+      j: () => gO,
+      l: () => DO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1813),
-      BY = bY(1587),
-      VY = bY(38720),
-      yY = bY(41727),
-      pY = bY(16),
-      ZY = bY(1517),
-      fY = bY(1418);
-    const CY = 10;
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1674),
+      dO = EO(1431),
+      BO = EO(38415),
+      HO = EO(41397),
+      QO = EO(21),
+      hO = EO(1358),
+      VO = EO(1265);
+    const tO = 10;
 
-    function oY(YY) {
+    function gO(OO) {
       let {
-        waiting: QY,
-        waitingFor: bY,
-        startsAt: HY,
-        lead: vY,
-        children: qY
-      } = YY;
-      const [yY, pY] = (0, lY.useState)(null), [ZY, CY] = (0, lY.useState)(null), {
-        top: oY
-      } = (0, VY.N)(yY, ZY);
-      return (0, fY.jsx)("div", {
-        ref: CY,
+        waiting: yO,
+        waitingFor: EO,
+        startsAt: LO,
+        lead: zO,
+        children: nO
+      } = OO;
+      const [HO, QO] = (0, kO.useState)(null), [hO, tO] = (0, kO.useState)(null), {
+        top: gO
+      } = (0, BO.F)(HO, hO);
+      return (0, VO.jsx)("div", {
+        ref: tO,
         className: "LobbyStatusContainer",
-        style: null === oY ? void 0 : {
-          top: oY
+        style: null === gO ? void 0 : {
+          top: gO
         },
-        children: (0, fY.jsxs)("div", {
-          ref: pY,
+        children: (0, VO.jsxs)("div", {
+          ref: QO,
           className: "LobbyStatus",
-          children: [(0, fY.jsx)(FY, {
-            waiting: QY,
-            waitingFor: bY,
-            startsAt: HY,
-            lead: vY
-          }), void 0 !== qY && (0, fY.jsx)(BY.c, {
+          children: [(0, VO.jsx)(wO, {
+            waiting: yO,
+            waitingFor: EO,
+            startsAt: LO,
+            lead: zO
+          }), void 0 !== nO && (0, VO.jsx)(dO.b, {
             level: 3,
             surface: "hud",
             className: "LobbyStatusRow",
-            children: qY
+            children: nO
           })]
         })
       })
     }
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        waiting: QY,
-        waitingFor: bY,
-        startsAt: lY,
-        lead: HY
-      } = YY;
+        waiting: yO,
+        waitingFor: EO,
+        startsAt: kO,
+        lead: LO
+      } = OO;
       const {
-        t: qY
-      } = (0, ZY.B)(), VY = (0, yY.f)(QY ? 0 : lY);
-      return (0, fY.jsxs)(BY.c, {
+        t: nO
+      } = (0, hO.B)(), BO = (0, HO.j)(yO ? 0 : kO);
+      return (0, VO.jsxs)(dO.b, {
         level: 3,
         surface: "hud",
         className: "LobbyCountdown",
-        children: [void 0 !== HY && (0, fY.jsx)("span", {
+        children: [void 0 !== LO && (0, VO.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: HY
-        }), QY && (0, fY.jsx)("span", {
+          children: LO
+        }), yO && (0, VO.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === bY ? qY("clientGameLobby:waiting") : qY(1 === bY ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: bY
+          children: void 0 === EO ? nO("clientGameLobby:waiting") : nO(1 === EO ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: EO
           })
-        }), !QY && (0, fY.jsxs)(fY.Fragment, {
-          children: [(0, fY.jsx)("span", {
+        }), !yO && (0, VO.jsxs)(VO.Fragment, {
+          children: [(0, VO.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: qY("clientGameLobby:startingIn")
-          }), (0, fY.jsx)("span", {
-            className: vY()("LobbyCountdownTime", {
-              Soon: VY < CY
+            children: nO("clientGameLobby:startingIn")
+          }), (0, VO.jsx)("span", {
+            className: zO()("LobbyCountdownTime", {
+              Soon: BO < tO
             }),
-            children: (0, yY.c)(VY)
+            children: (0, HO.e)(BO)
           })]
         })]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        count: QY,
-        cap: bY,
-        mine: lY,
-        style: HY,
-        label: qY,
-        className: BY,
-        title: VY
-      } = YY;
+        count: yO,
+        cap: EO,
+        mine: kO,
+        style: LO,
+        label: nO,
+        className: dO,
+        title: BO
+      } = OO;
       const {
-        t: yY
-      } = (0, ZY.B)();
-      return (0, fY.jsxs)("span", {
-        className: vY()("LobbyPad", BY, {
-          Mine: lY,
-          Full: QY >= bY
+        t: HO
+      } = (0, hO.B)();
+      return (0, VO.jsxs)("span", {
+        className: zO()("LobbyPad", dO, {
+          Mine: kO,
+          Full: yO >= EO
         }),
-        style: HY,
-        title: VY,
-        children: [qY, (0, fY.jsx)("span", {
+        style: LO,
+        title: BO,
+        children: [nO, (0, VO.jsx)("span", {
           className: "LobbyPadCount",
-          children: yY("clientGameLobby:teamCount", {
-            count: QY,
-            cap: bY
+          children: HO("clientGameLobby:teamCount", {
+            count: yO,
+            cap: EO
           })
         })]
       })
     }
 
-    function KY(YY) {
+    function DO(OO) {
       let {
-        onPad: QY
-      } = YY;
+        onPad: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, ZY.B)(), {
-        isTouchScreen: lY
-      } = (0, pY.o)(["isTouchScreen"]);
-      return (0, fY.jsx)("span", {
+        t: EO
+      } = (0, hO.B)(), {
+        isTouchScreen: kO
+      } = (0, QO.r)(["isTouchScreen"]);
+      return (0, VO.jsx)("span", {
         className: "LobbyTeamHint",
-        children: bY(lY ? "clientGameLobby:teamHintTouch" : QY ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: EO(kO ? "clientGameLobby:teamHintTouch" : yO ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        count: QY,
-        max: bY
-      } = YY;
+        count: yO,
+        max: EO
+      } = OO;
       const {
-        t: lY
-      } = (0, ZY.B)();
-      return (0, fY.jsxs)("span", {
+        t: kO
+      } = (0, hO.B)();
+      return (0, VO.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, fY.jsx)(qY.e, {
+        children: [(0, VO.jsx)(nO.c, {
           name: "user-group"
-        }), lY("clientGameLobby:players", {
-          count: QY,
-          max: bY
+        }), kO("clientGameLobby:players", {
+          count: yO,
+          max: EO
         })]
       })
     }
   },
-  65643: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => fY,
-      g: () => xY,
-      h: () => FY,
-      k: () => CY,
-      l: () => oY,
-      m: () => ZY
+  65211: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => VO,
+      g: () => bO,
+      h: () => wO,
+      j: () => tO,
+      l: () => gO,
+      m: () => hO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(2596),
-      BY = bY(4110),
-      VY = bY(1587),
-      yY = bY(1574),
-      pY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(2498),
+      dO = EO(4028),
+      BO = EO(1431),
+      HO = EO(1409),
+      QO = EO(1265);
 
-    function ZY() {
-      const YY = (0, qY.k)("hiddenPlayerNames");
-      return (0, lY.useCallback)((QY => "" === QY ? "" : (0, yY.g)(QY, YY)), [YY])
+    function hO() {
+      const OO = (0, nO.k)("hiddenPlayerNames");
+      return (0, kO.useCallback)((yO => "" === yO ? "" : (0, HO.h)(yO, OO)), [OO])
     }
 
-    function fY(YY) {
-      var QY;
+    function VO(OO) {
+      var yO;
       let {
-        playerId: bY
-      } = YY;
-      const lY = null === (QY = (0, qY.k)("players").byId[bY]) || void 0 === QY ? void 0 : QY.cosmetics;
-      return (0, pY.jsx)(BY.e, {
-        cosmetics: null !== lY && void 0 !== lY ? lY : {}
+        playerId: EO
+      } = OO;
+      const kO = null === (yO = (0, nO.k)("players").byId[EO]) || void 0 === yO ? void 0 : yO.cosmetics;
+      return (0, QO.jsx)(dO.d, {
+        cosmetics: null !== kO && void 0 !== kO ? kO : {}
       })
     }
 
-    function CY() {
-      return (0, qY.h)("players", (YY => YY.localId))
+    function tO() {
+      return (0, nO.h)("players", (OO => OO.localId))
     }
 
-    function oY() {
-      return (0, qY.h)("connectedGame", (YY => YY.replay))
+    function gO() {
+      return (0, nO.h)("connectedGame", (OO => OO.replay))
     }
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        icon: QY,
-        value: bY,
-        label: lY,
-        gold: HY = !1,
-        surface: qY
-      } = YY;
-      return (0, pY.jsxs)(VY.c, {
+        icon: yO,
+        value: EO,
+        label: kO,
+        gold: LO = !1,
+        surface: nO
+      } = OO;
+      return (0, QO.jsxs)(BO.b, {
         level: 2,
-        surface: qY,
+        surface: nO,
         className: "MatchStat",
-        children: [(0, pY.jsxs)("b", {
-          className: vY()("FullyFancyText", {
-            Gold: HY
+        children: [(0, QO.jsxs)("b", {
+          className: zO()("FullyFancyText", {
+            Gold: LO
           }),
-          children: [QY, bY]
-        }), (0, pY.jsx)("span", {
+          children: [yO, EO]
+        }), (0, QO.jsx)("span", {
           className: "SmallTextBold",
-          children: lY
+          children: kO
         })]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        children: QY
-      } = YY;
-      return (0, pY.jsx)("div", {
+        children: yO
+      } = OO;
+      return (0, QO.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: QY
+        children: yO
       })
     }
   },
-  65734: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY,
-      h: () => vY
+  65316: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => nO,
+      g: () => zO
     });
-    const lY = new WeakMap;
+    const kO = new WeakMap;
 
-    function HY(YY) {
-      let QY = lY.get(YY);
-      return QY || (QY = {
-        hidden: YY.hidden,
+    function LO(OO) {
+      let yO = kO.get(OO);
+      return yO || (yO = {
+        hidden: OO.hidden,
         x: NaN,
         y: NaN
-      }, lY.set(YY, QY)), QY
+      }, kO.set(OO, yO)), yO
     }
 
-    function vY(YY, QY) {
-      const bY = HY(YY);
-      bY.hidden !== QY && (bY.hidden = QY, YY.hidden = QY)
+    function zO(OO, yO) {
+      const EO = LO(OO);
+      EO.hidden !== yO && (EO.hidden = yO, OO.hidden = yO)
     }
 
-    function qY(YY, QY, bY) {
-      const lY = HY(YY);
-      lY.x === QY && lY.y === bY || (lY.x = QY, lY.y = bY, YY.style.translate = `${QY}vw ${bY}vh`)
+    function nO(OO, yO, EO) {
+      const kO = LO(OO);
+      kO.x === yO && kO.y === EO || (kO.x = yO, kO.y = EO, OO.style.translate = `${yO}vw ${EO}vh`)
     }
   },
-  44686: (YY, QY, bY) => {
-    function lY(YY) {
-      return void 0 !== YY && null !== YY && YY > 0 ? YY : void 0
+  44358: (OO, yO, EO) => {
+    function kO(OO) {
+      return void 0 !== OO && null !== OO && OO > 0 ? OO : void 0
     }
 
-    function HY(YY, QY) {
-      var bY, HY;
-      const vY = YY.msPerRound,
-        qY = lY(QY.fireRate),
-        BY = void 0 === qY ? void 0 : 60 / qY * 1e3,
-        VY = null !== BY && void 0 !== BY ? BY : vY,
-        yY = lY(QY.fireRateWithHeldTouch),
-        pY = void 0 === yY ? VY : 60 / yY * 1e3,
-        ZY = lY(QY.cadenceMs),
-        fY = null !== (bY = null !== (HY = null !== ZY && void 0 !== ZY ? ZY : BY) && void 0 !== HY ? HY : YY.cadenceMs) && void 0 !== bY ? bY : vY,
-        CY = void 0 !== (oY = QY.equipDelay) && null !== oY && oY >= 0 ? oY : void 0;
-      var oY;
-      const FY = QY => null !== CY && void 0 !== CY ? CY : QY || void 0 !== ZY ? void 0 : YY.equipDelay;
+    function LO(OO, yO) {
+      var EO, LO;
+      const zO = OO.msPerRound,
+        nO = kO(yO.fireRate),
+        dO = void 0 === nO ? void 0 : 60 / nO * 1e3,
+        BO = null !== dO && void 0 !== dO ? dO : zO,
+        HO = kO(yO.fireRateWithHeldTouch),
+        QO = void 0 === HO ? BO : 60 / HO * 1e3,
+        hO = kO(yO.cadenceMs),
+        VO = null !== (EO = null !== (LO = null !== hO && void 0 !== hO ? hO : dO) && void 0 !== LO ? LO : OO.cadenceMs) && void 0 !== EO ? EO : zO,
+        tO = void 0 !== (gO = yO.equipDelay) && null !== gO && gO >= 0 ? gO : void 0;
+      var gO;
+      const wO = yO => null !== tO && void 0 !== tO ? tO : yO || void 0 !== hO ? void 0 : OO.equipDelay;
       return {
-        mouseMs: VY,
-        touchMs: pY,
-        cadenceMs: fY,
-        mouseEquipDelay: FY(void 0 !== qY),
-        touchEquipDelay: FY(void 0 !== qY || void 0 !== yY)
+        mouseMs: BO,
+        touchMs: QO,
+        cadenceMs: VO,
+        mouseEquipDelay: wO(void 0 !== nO),
+        touchEquipDelay: wO(void 0 !== nO || void 0 !== HO)
       }
     }
 
-    function vY(YY, QY) {
-      return QY ? YY.touchMs : YY.mouseMs
+    function zO(OO, yO) {
+      return yO ? OO.touchMs : OO.mouseMs
     }
-    bY.d(QY, {
-      d: () => VY,
-      g: () => BY,
-      i: () => yY,
-      m: () => qY,
-      p: () => pY,
-      q: () => ZY,
-      t: () => vY,
-      v: () => HY
+    EO.d(yO, {
+      d: () => BO,
+      f: () => dO,
+      g: () => HO,
+      j: () => nO,
+      n: () => QO,
+      r: () => hO,
+      u: () => zO,
+      v: () => LO
     });
-    const qY = 1e3 / bY(912).f.clientTicksPerSecond / 2,
-      BY = 70,
-      VY = 50,
-      yY = 1.2;
-    class pY {
-      constructor(YY) {
-        this.catchUpMs = YY, this.next = 0, this.restart = !0
+    const nO = 1e3 / EO(809).i.clientTicksPerSecond / 2,
+      dO = 70,
+      BO = 50,
+      HO = 1.2;
+    class QO {
+      constructor(OO) {
+        this.catchUpMs = OO, this.next = 0, this.restart = !0
       }
-      arm(YY) {
-        this.next = YY, this.restart = !0
+      arm(OO) {
+        this.next = OO, this.restart = !0
       }
       nextDue() {
         return this.next
       }
-      due(YY) {
-        return function(YY, QY) {
-          return QY > YY - qY
-        }(this.next, YY)
+      due(OO) {
+        return function(OO, yO) {
+          return yO > OO - nO
+        }(this.next, OO)
       }
-      fired(YY, QY, bY) {
-        const lY = this.restart ? YY : function(YY, QY, bY, lY, HY) {
-          return !HY || QY - YY > Math.max(bY, lY) ? Math.max(YY, QY) : Math.max(YY, QY - (lY - qY))
-        }(this.next, YY, QY, this.catchUpMs, bY);
-        return this.follow(lY, QY), lY
+      fired(OO, yO, EO) {
+        const kO = this.restart ? OO : function(OO, yO, EO, kO, LO) {
+          return !LO || yO - OO > Math.max(EO, kO) ? Math.max(OO, yO) : Math.max(OO, yO - (kO - nO))
+        }(this.next, OO, yO, this.catchUpMs, EO);
+        return this.follow(kO, yO), kO
       }
-      follow(YY, QY) {
-        this.next = YY + QY, this.restart = !1
+      follow(OO, yO) {
+        this.next = OO + yO, this.restart = !1
       }
     }
 
-    function ZY(YY, QY, bY) {
-      const lY = bY - .9 * YY.cadenceMs,
-        HY = QY ? YY.touchEquipDelay : YY.mouseEquipDelay;
+    function hO(OO, yO, EO) {
+      const kO = EO - .9 * OO.cadenceMs,
+        LO = yO ? OO.touchEquipDelay : OO.mouseEquipDelay;
       return {
-        firstShotDue: void 0 === HY ? lY + vY(YY, QY) + qY : bY + Math.max(HY, qY),
-        soundLastRoundFired: lY
+        firstShotDue: void 0 === LO ? kO + zO(OO, yO) + nO : EO + Math.max(LO, nO),
+        soundLastRoundFired: kO
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

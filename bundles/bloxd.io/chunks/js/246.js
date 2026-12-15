@@ -1,1168 +1,1168 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  38725: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      LegacyEverythingMenu: () => Fq
+  38417: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      LegacyEverythingMenu: () => bn
     });
-    var lY = bY(64),
-      HY = bY(84),
-      vY = bY(16),
-      qY = bY(1900),
-      BY = bY(1593),
-      VY = bY(1929),
-      yY = bY(38365),
-      pY = bY(6682),
-      ZY = bY(1517),
-      fY = bY(802),
-      CY = bY(1760),
-      oY = bY(6057),
-      FY = bY(438),
-      xY = bY(6159),
-      KY = bY(38374),
-      eY = bY(1391),
-      DY = bY.n(eY),
-      GY = bY(1813),
-      AY = bY(2750),
-      LY = bY(1436),
-      mY = bY(1418);
+    var kO = EO(58),
+      LO = EO(74),
+      zO = EO(21),
+      nO = EO(1768),
+      dO = EO(1434),
+      BO = EO(1784),
+      HO = EO(38069),
+      QO = EO(6501),
+      hO = EO(1358),
+      VO = EO(741),
+      tO = EO(1603),
+      gO = EO(5922),
+      wO = EO(399),
+      bO = EO(6029),
+      DO = EO(38075),
+      UO = EO(1230),
+      RO = EO.n(UO),
+      KO = EO(1674),
+      cO = EO(2648),
+      FO = EO(1280),
+      fO = EO(1265);
 
-    function PY(YY) {
-      return !!YY.iconElement || !!YY.faIcon
+    function GO(OO) {
+      return !!OO.iconElement || !!OO.faIcon
     }
 
-    function rY(YY) {
+    function ZO(OO) {
       let {
-        items: QY,
-        link: bY,
-        onClick: lY,
-        selectedItemId: HY,
-        className: vY,
-        padStartsOnTab: BY = !0
-      } = YY;
+        items: yO,
+        link: EO,
+        onClick: kO,
+        selectedItemId: LO,
+        className: zO,
+        padStartsOnTab: dO = !0
+      } = OO;
       const {
-        t: VY
-      } = (0, ZY.B)(), yY = (0, LY.t)(), pY = [];
-      for (const qY of QY) {
-        var fY;
-        const YY = pY[pY.length - 1];
-        var CY;
-        if (YY && YY.title === (null !== (fY = qY.section) && void 0 !== fY ? fY : null)) YY.items.push(qY);
-        else pY.push({
-          title: null !== (CY = qY.section) && void 0 !== CY ? CY : null,
-          items: [qY]
+        t: BO
+      } = (0, hO.B)(), HO = (0, FO.m)(), QO = [];
+      for (const nO of yO) {
+        var VO;
+        const OO = QO[QO.length - 1];
+        var tO;
+        if (OO && OO.title === (null !== (VO = nO.section) && void 0 !== VO ? VO : null)) OO.items.push(nO);
+        else QO.push({
+          title: null !== (tO = nO.section) && void 0 !== tO ? tO : null,
+          items: [nO]
         })
       }
-      const oY = yY && QY.every(PY);
-      return (0, mY.jsxs)("div", {
-        className: DY()("LegacyMenuSideBarBody", vY),
+      const gO = HO && yO.every(GO);
+      return (0, fO.jsxs)("div", {
+        className: RO()("LegacyMenuSideBarBody", zO),
         "data-pad-tabs": "2",
-        children: [pY.map(((YY, QY) => {
-          var bY;
-          return (0, mY.jsxs)("div", {
+        children: [QO.map(((OO, yO) => {
+          var EO;
+          return (0, fO.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [YY.title && (0, mY.jsx)("div", {
+            children: [OO.title && (0, fO.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: VY(YY.title)
-            }), YY.items.map((YY => {
-              var QY;
-              const bY = PY(YY);
-              return (0, mY.jsxs)("div", {
+              children: BO(OO.title)
+            }), OO.items.map((OO => {
+              var yO;
+              const EO = GO(OO);
+              return (0, fO.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-menu-tab": YY.id,
-                "data-pad-selected": HY === YY.id ? "true" : void 0,
-                "data-pad-default-focus": BY && HY === YY.id || void 0,
-                className: DY()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: HY === YY.id
+                "data-menu-tab": OO.id,
+                "data-pad-selected": LO === OO.id ? "true" : void 0,
+                "data-pad-default-focus": dO && LO === OO.id || void 0,
+                className: RO()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: LO === OO.id
                 }),
                 onClick: () => {
-                  lY(YY.id)
+                  kO(OO.id)
                 },
-                children: [bY && (0, mY.jsx)("div", {
+                children: [EO && (0, fO.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (QY = YY.iconElement) && void 0 !== QY ? QY : (0, mY.jsx)(GY.e, {
-                    name: YY.faIcon
+                  children: null !== (yO = OO.iconElement) && void 0 !== yO ? yO : (0, fO.jsx)(KO.c, {
+                    name: OO.faIcon
                   })
-                }), (!yY || !bY) && (0, mY.jsx)("div", {
-                  children: VY(YY.title)
-                }), YY.redDot && (0, mY.jsx)(AY.c, {
+                }), (!HO || !EO) && (0, fO.jsx)("div", {
+                  children: BO(OO.title)
+                }), OO.redDot && (0, fO.jsx)(cO.c, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, YY.id)
+              }, OO.id)
             }))]
-          }, null !== (bY = YY.title) && void 0 !== bY ? bY : QY)
-        })), bY && (0, mY.jsxs)("div", {
-          ...(0, qY.fb)(),
+          }, null !== (EO = OO.title) && void 0 !== EO ? EO : yO)
+        })), EO && (0, fO.jsxs)("div", {
+          ...(0, nO.gb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          "aria-label": oY ? VY(bY.title) : void 0,
-          title: oY ? VY(bY.title) : void 0,
-          onClick: bY.onClick,
-          children: [(0, mY.jsx)("div", {
+          "aria-label": gO ? BO(EO.title) : void 0,
+          title: gO ? BO(EO.title) : void 0,
+          onClick: EO.onClick,
+          children: [(0, fO.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, mY.jsx)(GY.e, {
-              name: bY.faIcon
+            children: (0, fO.jsx)(KO.c, {
+              name: EO.faIcon
             })
-          }), !oY && (0, mY.jsx)("div", {
-            children: VY(bY.title)
-          }), !oY && (0, mY.jsx)(GY.e, {
+          }), !gO && (0, fO.jsx)("div", {
+            children: BO(EO.title)
+          }), !gO && (0, fO.jsx)(KO.c, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var jY = bY(38447),
-      cY = bY(3059),
-      hY = bY(4485),
-      wY = bY(2506),
-      dY = bY(1843),
-      gY = bY(12001),
-      zY = bY(11803),
-      iY = bY(2623),
-      uY = bY(5431),
-      OY = bY(105),
-      WY = bY(1440),
-      tY = bY(2974),
-      EY = bY(5108),
-      UY = bY(5103),
-      NY = bY(5228);
+    var vO = EO(38149),
+      JO = EO(2992),
+      pO = EO(4365),
+      mO = EO(2400),
+      jO = EO(1693),
+      sO = EO(11756),
+      oO = EO(11534),
+      iO = EO(2531),
+      lO = EO(5303),
+      TO = EO(92),
+      uO = EO(1284),
+      qO = EO(2879),
+      xO = EO(4996),
+      NO = EO(4991),
+      IO = EO(5121);
 
-    function IY() {
+    function YO() {
       const {
-        t: YY
-      } = (0, ZY.B)(), {
-        partyInformation: QY
-      } = (0, tY.k)();
-      return (0, mY.jsx)(qY.H, {
+        t: OO
+      } = (0, hO.B)(), {
+        partyInformation: yO
+      } = (0, qO.i)();
+      return (0, fO.jsx)(nO.E, {
         className: "PlayWithFriendsButton SmallTextLight PlayWithFriendsButtonIconOnly",
         showPress: !0,
-        ariaLabel: YY("socialBar:playWithFriends"),
-        title: YY("socialBar:playWithFriends"),
-        analyticsClick: (0, UY.j)("in_game_menu", null !== QY),
+        ariaLabel: OO("socialBar:playWithFriends"),
+        title: OO("socialBar:playWithFriends"),
+        analyticsClick: (0, NO.m)("in_game_menu", null !== yO),
         onClick: () => {
-          (0, EY.c)()
+          (0, xO.d)()
         },
-        children: (0, mY.jsx)(GY.e, {
+        children: (0, fO.jsx)(KO.c, {
           name: "user-group"
         })
       })
     }
 
-    function sY() {
+    function XO() {
       const {
-        gameState: YY
-      } = (0, vY.o)(["gameState"]);
-      return "inGame" !== YY || !OY.featureFlags.useSocialFeatures || (0, NY.c)() ? null : (0, mY.jsx)(IY, {})
+        gameState: OO
+      } = (0, zO.r)(["gameState"]);
+      return "inGame" !== OO || !TO.featureFlags.useSocialFeatures || (0, IO.c)() ? null : (0, fO.jsx)(YO, {})
     }
-    var nY = bY(4393),
-      MY = bY(1932),
-      aY = bY(4904),
-      XY = bY(38474),
-      TY = bY(38417),
-      RY = bY(4044),
-      SY = bY(4414),
-      JY = bY(38660),
-      kY = bY(5672),
-      YQ = bY(38665),
-      QQ = bY(4347),
-      bQ = bY(5085),
-      lQ = bY(1393),
-      HQ = bY(1406),
-      vQ = bY(1626),
-      qQ = bY(6744);
+    var aO = EO(4268),
+      CO = EO(1787),
+      PO = EO(4794),
+      rO = EO(38180),
+      WO = EO(38104),
+      AO = EO(3966),
+      eO = EO(4280),
+      SO = EO(38366),
+      MO = EO(5555),
+      Oy = EO(38374),
+      yy = EO(4234),
+      Ey = EO(4978),
+      ky = EO(1235),
+      Ly = EO(1245),
+      zy = EO(1468),
+      ny = EO(6556);
 
-    function BQ(YY) {
+    function dy(OO) {
       let {
-        columnRef: QY,
-        shown: bY = !0,
-        ...HY
-      } = YY;
-      const vY = (0, lY.useRef)(null),
+        columnRef: yO,
+        shown: EO = !0,
+        ...LO
+      } = OO;
+      const zO = (0, kO.useRef)(null),
         {
-          before: qY,
-          after: BY
-        } = (0, qQ.f)(vY, "y");
-      return (0, lY.useLayoutEffect)((() => {
-        const YY = vY.current,
-          QY = YY.querySelector(".ActiveMenuSideBarBodyTab");
-        if (!QY || 0 === YY.clientHeight) return;
-        const bY = parseFloat(getComputedStyle(YY).scrollPaddingTop) || 0,
-          lY = YY.getBoundingClientRect(),
-          HY = QY.getBoundingClientRect();
-        HY.top < lY.top + bY ? YY.scrollTop -= lY.top + bY - HY.top : HY.bottom > lY.bottom - bY && (YY.scrollTop += HY.bottom - (lY.bottom - bY))
-      }), [HY.selectedItemId, bY]), (0, mY.jsxs)("div", {
-        ref: QY,
+          before: nO,
+          after: dO
+        } = (0, ny.f)(zO, "y");
+      return (0, kO.useLayoutEffect)((() => {
+        const OO = zO.current,
+          yO = OO.querySelector(".ActiveMenuSideBarBodyTab");
+        if (!yO || 0 === OO.clientHeight) return;
+        const EO = parseFloat(getComputedStyle(OO).scrollPaddingTop) || 0,
+          kO = OO.getBoundingClientRect(),
+          LO = yO.getBoundingClientRect();
+        LO.top < kO.top + EO ? OO.scrollTop -= kO.top + EO - LO.top : LO.bottom > kO.bottom - EO && (OO.scrollTop += LO.bottom - (kO.bottom - EO))
+      }), [LO.selectedItemId, EO]), (0, fO.jsxs)("div", {
+        ref: yO,
         className: "MenuSideBar MenuSidebarScrollColumn",
-        children: [(0, mY.jsx)("div", {
-          ref: vY,
-          className: DY()("LegacyMenuSideBarBody MenuSidebarScroll", {
-            MenuSidebarScrollMoreAbove: qY,
-            MenuSidebarScrollMoreBelow: BY
+        children: [(0, fO.jsx)("div", {
+          ref: zO,
+          className: RO()("LegacyMenuSideBarBody MenuSidebarScroll", {
+            MenuSidebarScrollMoreAbove: nO,
+            MenuSidebarScrollMoreBelow: dO
           }),
-          children: (0, mY.jsx)(rY, {
-            ...HY
+          children: (0, fO.jsx)(ZO, {
+            ...LO
           })
-        }), BY && (0, mY.jsx)("div", {
+        }), dO && (0, fO.jsx)("div", {
           className: "MenuSidebarMoreBelowCue",
           "aria-hidden": "true",
-          children: (0, mY.jsx)(GY.e, {
+          children: (0, fO.jsx)(KO.c, {
             name: "angle-down"
           })
         })]
       })
     }
-    var VQ = bY(3865),
-      yQ = bY(1231),
-      pQ = bY(4158),
-      ZQ = bY(4809),
-      fQ = bY(2547),
-      CQ = bY(4063),
-      oQ = bY(4072),
-      FQ = bY(2213),
-      xQ = bY(1914),
-      KQ = bY(9493),
-      eQ = bY(38071),
-      DQ = bY(4369);
+    var By = EO(3806),
+      Hy = EO(1115),
+      Qy = EO(4082),
+      hy = EO(4692),
+      Vy = EO(2436),
+      ty = EO(3979),
+      gy = EO(3981),
+      wy = EO(2086),
+      by = EO(1772),
+      Dy = EO(9224),
+      Uy = EO(37744),
+      Ry = EO(4252);
 
-    function GQ(YY) {
+    function Ky(OO) {
       let {
-        setApplySettingsCallback: QY
-      } = YY;
+        setApplySettingsCallback: yO
+      } = OO;
       const {
-        clientEscMenuOptions: bY
-      } = (0, vY.o)(["clientEscMenuOptions"]), [HY, BY] = (0, lY.useState)(!1), [VY, yY] = (0, lY.useState)(!1), [pY, ZY] = (0, lY.useState)(6400), [fY, CY] = (0, lY.useState)(3600), [oY, FY] = (0, lY.useState)(!1), [xY, KY] = (0, lY.useState)(!1);
+        clientEscMenuOptions: EO
+      } = (0, zO.r)(["clientEscMenuOptions"]), [LO, dO] = (0, kO.useState)(!1), [BO, HO] = (0, kO.useState)(!1), [QO, hO] = (0, kO.useState)(6400), [VO, tO] = (0, kO.useState)(3600), [gO, wO] = (0, kO.useState)(!1), [bO, DO] = (0, kO.useState)(!1);
 
-      function eY(YY) {
-        const QY = "screenshot" === YY ? yY : BY;
-        QY(!0);
-        const bY = oY ? "normals" : xY ? "depth" : null;
-        eQ.devTools.downloadScene(YY, {
-          width: pY,
-          height: fY,
-          colouring: bY
-        }).catch((YY => {
-          console.error("Couldn't download the scene", YY)
+      function UO(OO) {
+        const yO = "screenshot" === OO ? HO : dO;
+        yO(!0);
+        const EO = gO ? "normals" : bO ? "depth" : null;
+        Uy.devTools.downloadScene(OO, {
+          width: QO,
+          height: VO,
+          colouring: EO
+        }).catch((OO => {
+          console.error("Couldn't download the scene", OO)
         })).finally((() => {
-          QY(!1)
+          yO(!1)
         }))
       }
-      return (0, mY.jsxs)("div", {
+      return (0, fO.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, mY.jsxs)("div", {
+        children: [(0, fO.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, mY.jsx)("div", {
+          children: [(0, fO.jsx)("div", {
             className: "SettingLabel",
             children: "Console logs"
-          }), (0, mY.jsx)(qY.e, {
-            onClick: DQ.f,
+          }), (0, fO.jsx)(nO.d, {
+            onClick: Ry.e,
             children: "Open Console"
           })]
-        }), (0, mY.jsx)(KQ.c, {
+        }), (0, fO.jsx)(Dy.d, {
           label: "Disable Ambient Occlusion",
-          checked: bY.disableAmbientOcclusion,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              disableAmbientOcclusion: YY
-            }), QY((() => KQ.o))
+          checked: EO.disableAmbientOcclusion,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              disableAmbientOcclusion: OO
+            }), yO((() => Dy.l))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), eQ.devTools.supports("ambientLight") && (0, mY.jsx)(KQ.k, {
+        }), Uy.devTools.supports("ambientLight") && (0, fO.jsx)(Dy.i, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: bY.ambientLightIntensity,
-          onChange: YY => {
-            eQ.devTools.setAmbientLightIntensity(YY).then((() => {
-              vY.d.setClientEscMenuOptions({
-                ambientLightIntensity: YY
+          initValue: EO.ambientLightIntensity,
+          onChange: OO => {
+            Uy.devTools.setAmbientLightIntensity(OO).then((() => {
+              zO.e.setClientEscMenuOptions({
+                ambientLightIntensity: OO
               })
-            })).catch((YY => {
-              console.error("Couldn't set the ambient light", YY)
+            })).catch((OO => {
+              console.error("Couldn't set the ambient light", OO)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), eQ.devTools.supports("weaponRaycasts") && (0, mY.jsx)(KQ.c, {
+        }), Uy.devTools.supports("weaponRaycasts") && (0, fO.jsx)(Dy.d, {
           label: "Show Weapon Raycasts",
-          checked: bY.showWeaponRaycasts,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              showWeaponRaycasts: YY
+          checked: EO.showWeaponRaycasts,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              showWeaponRaycasts: OO
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), (0, mY.jsx)(KQ.c, {
+        }), (0, fO.jsx)(Dy.d, {
           label: "Hide Nametags",
-          checked: bY.hideNametags,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              hideNametags: YY
+          checked: EO.hideNametags,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              hideNametags: OO
             })
           },
           circleInfoText: "Hides nametags and the text boxes over entities, as the Hide UI key does with Hide UI Toggle on, whatever the replay viewer's Nametags box says. Stays on, across reloads, until unticked."
-        }), eQ.devTools.supports("sceneDownload") && (0, mY.jsxs)("div", {
+        }), Uy.devTools.supports("sceneDownload") && (0, fO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, mY.jsxs)("div", {
+          children: [(0, fO.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, mY.jsx)(KQ.c, {
+            children: [(0, fO.jsx)(Dy.d, {
               label: "Apply normal-based coloring",
-              checked: oY,
-              onClick: YY => {
-                FY(YY), YY && KY(!1)
+              checked: gO,
+              onClick: OO => {
+                wO(OO), OO && DO(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, mY.jsx)(KQ.c, {
+            }), (0, fO.jsx)(Dy.d, {
               label: "Apply depth-based coloring",
-              checked: xY,
-              onClick: YY => {
-                KY(YY), YY && FY(!1)
+              checked: bO,
+              onClick: OO => {
+                DO(OO), OO && wO(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, mY.jsxs)("div", {
+            }), (0, fO.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, mY.jsx)(FQ.b, {
+              }), (0, fO.jsx)(wy.d, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (YY, QY) => {
-                  const bY = parseInt(YY) || 6400;
-                  ZY(bY)
+                onValueChange: (OO, yO) => {
+                  const EO = parseInt(OO) || 6400;
+                  hO(EO)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: pY.toString()
-              }), (0, mY.jsx)("span", {
+                defaultValue: QO.toString()
+              }), (0, fO.jsx)("span", {
                 children: "X"
-              }), (0, mY.jsx)(FQ.b, {
+              }), (0, fO.jsx)(wy.d, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (YY, QY) => {
-                  const bY = parseInt(YY) || 3600;
-                  CY(bY)
+                onValueChange: (OO, yO) => {
+                  const EO = parseInt(OO) || 3600;
+                  tO(EO)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: fY.toString()
+                defaultValue: VO.toString()
               })]
-            }), (0, mY.jsxs)("div", {
+            }), (0, fO.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, mY.jsxs)(qY.e, {
+              children: [(0, fO.jsxs)(nO.d, {
                 onClick: () => {
-                  eY("screenshot")
+                  UO("screenshot")
                 },
-                disabled: VY,
-                children: [VY && (0, mY.jsx)(xQ.d, {}), "Download Screenshot"]
-              }), (0, mY.jsxs)(qY.e, {
+                disabled: BO,
+                children: [BO && (0, fO.jsx)(by.d, {}), "Download Screenshot"]
+              }), (0, fO.jsxs)(nO.d, {
                 onClick: () => {
-                  eY("glb")
+                  UO("glb")
                 },
-                disabled: HY,
-                children: [HY && (0, mY.jsx)(xQ.d, {}), "Download GLB"]
+                disabled: LO,
+                children: [LO && (0, fO.jsx)(by.d, {}), "Download GLB"]
               })]
             })]
-          }), (0, mY.jsx)("div", {
+          }), (0, fO.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    bY(38079);
-    var AQ = bY(5443),
-      LQ = bY(1447),
-      mQ = bY(6931),
-      PQ = bY(38081),
-      rQ = bY(4695),
-      jQ = bY(4707),
-      cQ = bY(1968),
-      hQ = bY(1577),
-      wQ = bY(765),
-      dQ = bY(2700),
-      gQ = bY(2825),
-      zQ = bY(1956),
-      iQ = bY(446),
-      uQ = bY(700),
-      OQ = bY(4079),
-      WQ = bY(2651),
-      tQ = bY(6450),
-      EQ = bY(38086),
-      UQ = bY(38092),
-      NQ = bY(6325),
-      IQ = bY(4701),
-      sQ = bY(38097),
-      nQ = bY(4515),
-      MQ = bY(38113),
-      aQ = bY(38119),
-      XQ = bY(1587),
-      TQ = bY(1544),
-      RQ = bY(38123),
-      SQ = bY(5367),
-      JQ = bY(4497),
-      kQ = bY(4115);
+    EO(37759);
+    var cy = EO(5315),
+      Fy = EO(1286),
+      fy = EO(6734),
+      Gy = EO(37762),
+      Zy = EO(4585),
+      vy = EO(4597),
+      Jy = EO(1829),
+      py = EO(1418),
+      my = EO(704),
+      jy = EO(2601),
+      sy = EO(2728),
+      oy = EO(1812),
+      iy = EO(404),
+      ly = EO(672),
+      Ty = EO(3990),
+      uy = EO(2554),
+      qy = EO(6268),
+      xy = EO(37764),
+      Ny = EO(37771),
+      Iy = EO(6160),
+      Yy = EO(4592),
+      Xy = EO(37777),
+      ay = EO(4407),
+      Cy = EO(37795),
+      Py = EO(37802),
+      ry = EO(1431),
+      Wy = EO(1387),
+      Ay = EO(37804),
+      ey = EO(5248),
+      Sy = EO(4376),
+      My = EO(4031);
 
-    function Yb(YY) {
+    function OE(OO) {
       let {
-        showing: QY
-      } = YY;
+        showing: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, ZY.B)(), {
-        data: lY,
-        failed: HY
-      } = (0, JQ.j)(SQ.f, QY);
-      return 0 === (null === lY || void 0 === lY ? void 0 : lY.length) || null === lY && !HY ? null : (0, mY.jsxs)("div", {
+        t: EO
+      } = (0, hO.B)(), {
+        data: kO,
+        failed: LO
+      } = (0, Sy.g)(ey.e, yO);
+      return 0 === (null === kO || void 0 === kO ? void 0 : kO.length) || null === kO && !LO ? null : (0, fO.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, mY.jsx)("div", {
+        children: [(0, fO.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: bY("paymentHistory:title")
-        }), null === lY && HY && (0, mY.jsx)("div", {
+          children: EO("paymentHistory:title")
+        }), null === kO && LO && (0, fO.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: bY("paymentHistory:loadFailed")
-        }), null !== lY && (0, mY.jsx)("ul", {
+          children: EO("paymentHistory:loadFailed")
+        }), null !== kO && (0, fO.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: lY.map((YY => (0, mY.jsxs)("li", {
+          children: kO.map((OO => (0, fO.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, mY.jsx)(kQ.c, {
-              entry: YY
-            }), (0, mY.jsxs)("div", {
+            children: [(0, fO.jsx)(My.d, {
+              entry: OO
+            }), (0, fO.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, mY.jsx)("div", {
-                children: (0, kQ.j)(bY, YY)
-              }), (0, mY.jsxs)("div", {
+              children: [(0, fO.jsx)("div", {
+                children: (0, My.i)(EO, OO)
+              }), (0, fO.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(YY.at).toLocaleDateString(), "number" === typeof YY.orderId && ` \xb7 ${bY("paymentHistory:order",{orderId:YY.orderId})}`]
+                children: [new Date(OO.at).toLocaleDateString(), "number" === typeof OO.orderId && ` \xb7 ${EO("paymentHistory:order",{orderId:OO.orderId})}`]
               })]
             })]
-          }, (0, SQ.d)(YY))))
+          }, (0, ey.b)(OO))))
         })]
       })
     }
-    var Qb = bY(5039),
-      bb = bY(1555),
-      lb = bY(1776),
-      Hb = bY(1180),
-      vb = bY(1521),
-      qb = bY(38105),
-      Bb = bY(38129),
-      Vb = bY(6963);
+    var yE = EO(4927),
+      EE = EO(1391),
+      kE = EO(1631),
+      LE = EO(1056),
+      zE = EO(1363),
+      nE = EO(37780),
+      dE = EO(37808),
+      BE = EO(6760);
 
-    function yb(YY) {
+    function HE(OO) {
       let {
-        showing: QY
-      } = YY;
+        showing: yO
+      } = OO;
       const {
-        userContext: bY,
-        isUserContextUpdating: HY
-      } = (0, WY.c)(), {
-        t: BY
-      } = (0, ZY.B)(), [VY, yY] = (0, lY.useState)(!1), [pY, oY] = (0, lY.useState)(null), [FY, xY] = (0, lY.useState)(null), KY = (0, lY.useRef)(QY);
-      (0, lY.useEffect)((() => (KY.current = QY, () => {
-        KY.current = !1
-      })), [QY]);
-      const eY = HY || VY,
-        DY = VY || HY && (null === FY || void 0 === FY ? void 0 : FY.account) === bY.whamm;
-      return (0, mY.jsxs)("div", {
+        userContext: EO,
+        isUserContextUpdating: LO
+      } = (0, uO.d)(), {
+        t: dO
+      } = (0, hO.B)(), [BO, HO] = (0, kO.useState)(!1), [QO, gO] = (0, kO.useState)(null), [wO, bO] = (0, kO.useState)(null), DO = (0, kO.useRef)(yO);
+      (0, kO.useEffect)((() => (DO.current = yO, () => {
+        DO.current = !1
+      })), [yO]);
+      const UO = LO || BO,
+        RO = BO || LO && (null === wO || void 0 === wO ? void 0 : wO.account) === EO.whamm;
+      return (0, fO.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, mY.jsxs)(qY.R, {
+        children: [(0, fO.jsxs)(nO.N, {
           onClick: async function() {
-            if (!VY) {
-              yY(!0);
+            if (!BO) {
+              HO(!0);
               try {
-                const YY = await async function() {
-                  const [YY, QY] = await Promise.all([(0, qb.c)(), Zb(bY)]);
-                  if (!KY.current) return bb.d.ok();
-                  const lY = (0, hQ.b)(bY.getPlayerName(), !OY.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await lb.NotificationProvider.showPromptPopup({
+                const OO = await async function() {
+                  const [OO, yO] = await Promise.all([(0, nE.d)(), hE(EO)]);
+                  if (!DO.current) return EE.e.ok();
+                  const kO = (0, py.c)(EO.getPlayerName(), !TO.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await kE.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: lY
+                          playerName: kO
                         }
                       },
-                      subtitle: (0, mY.jsx)(Bb.i, {
-                        warning: pb(bY.hasLogin(), QY),
-                        subscriptions: YY
+                      subtitle: (0, fO.jsx)(dE.h, {
+                        warning: QE(EO.hasLogin(), yO),
+                        subscriptions: OO
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: QY ? BY("auth:deleteAccountTypedConfirm", {
-                        playerName: lY
+                      typedConfirm: yO ? dO("auth:deleteAccountTypedConfirm", {
+                        playerName: kO
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return bb.d.ok();
-                  const HY = await (0, LQ.postJsonWithMetricsCookiesAndJsonResponse)(`${vb.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: vY.d.get("gameState")
+                    }).getResult()) return EE.e.ok();
+                  const LO = await (0, Fy.postJsonWithMetricsCookiesAndJsonResponse)(`${zE.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: zO.e.get("gameState")
                   }, {
                     retries: 3
-                  }, bY.getMetricsCookies());
-                  if (HY.error) return bb.d.error(HY.error);
+                  }, EO.getMetricsCookies());
+                  if (LO.error) return EE.e.error(LO.error);
                   const {
-                    deletion: qY
-                  } = HY;
-                  await lb.NotificationProvider.showAlertPopup({
+                    deletion: nO
+                  } = LO;
+                  await kE.NotificationProvider.showAlertPopup({
                     title: "auth:accountDeletionTitle",
-                    subtitle: (0, mY.jsx)(Bb.e, {
-                      deletion: qY
+                    subtitle: (0, fO.jsx)(dE.d, {
+                      deletion: nO
                     }),
                     confirmText: "general:ok"
-                  }).getResult(), (0, fY.isDiscordClient)() && (await CY.bloxdSdkManager.discordActivity()).exit("User deleted their account");
-                  return Vb.d.stopRecordingHere("the player deleted their account", {
+                  }).getResult(), (0, VO.isDiscordClient)() && (await tO.bloxdSdkManager.discordActivity()).exit("User deleted their account");
+                  return BE.c.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), xY({
-                    account: bY.whamm
-                  }), (0, mQ.f)(bY.whamm, {
+                  }), bO({
+                    account: EO.whamm
+                  }), (0, fy.g)(EO.whamm, {
                     keepStoredGuest: !0
-                  }), bb.d.ok()
-                }(), QY = YY.isError() ? YY.asError().message : null;
-                oY(QY)
-              } catch (YY) {
-                console.error("Failed to delete account:", YY), oY(BY("auth:genericDeleteAccountError"))
+                  }), EE.e.ok()
+                }(), yO = OO.isError() ? OO.asError().message : null;
+                gO(yO)
+              } catch (OO) {
+                console.error("Failed to delete account:", OO), gO(dO("auth:genericDeleteAccountError"))
               }
-              yY(!1)
+              HO(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: eY,
-          children: [DY && (0, mY.jsx)("div", {
+          disabled: UO,
+          children: [RO && (0, fO.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, mY.jsx)(xQ.d, {})
-          }), BY("auth:deleteAccount")]
-        }), pY && (0, mY.jsx)("div", {
+            children: (0, fO.jsx)(by.d, {})
+          }), dO("auth:deleteAccount")]
+        }), QO && (0, fO.jsx)("div", {
           className: "DeleteAccountError",
-          children: pY
+          children: QO
         })]
       })
     }
 
-    function pb(YY, QY) {
-      return (0, fY.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : YY ? "auth:deleteAccountLossWarning" : QY ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function QE(OO, yO) {
+      return (0, VO.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : OO ? "auth:deleteAccountLossWarning" : yO ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function Zb(YY) {
+    async function hE(OO) {
       try {
         const {
-          accountCreatedAt: QY
-        } = await (0, Hb.h)(zQ.c.getPlayerProfile(YY, {
-          lowerCaseName: YY.getPlayerName().toLowerCase()
+          accountCreatedAt: yO
+        } = await (0, LE.l)(oy.d.getPlayerProfile(OO, {
+          lowerCaseName: OO.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== QY && Date.now() - QY >= 7 * iQ.i
-      } catch (QY) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", QY), !0
+        return null !== yO && Date.now() - yO >= 7 * iy.f
+      } catch (yO) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", yO), !0
       }
     }
-    bY(38134);
-    var fb = bY(5133),
-      Cb = bY(6284),
-      ob = bY(6281);
+    EO(37816);
+    var VE = EO(5024),
+      tE = EO(6135),
+      gE = EO(6130);
 
-    function Fb(YY) {
+    function wE(OO) {
       let {
-        showing: QY
-      } = YY;
+        showing: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, ZY.B)(), {
-        data: lY,
-        failed: HY
-      } = (0, JQ.j)(fb.e, QY), vY = null === lY ? null : (0, fb.f)(lY);
-      return (0, mY.jsxs)("div", {
+        t: EO
+      } = (0, hO.B)(), {
+        data: kO,
+        failed: LO
+      } = (0, Sy.g)(VE.c, yO), zO = null === kO ? null : (0, VE.e)(kO);
+      return (0, fO.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, mY.jsx)("div", {
+        children: [(0, fO.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: bY("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === vY && !HY && (0, mY.jsx)(xQ.d, {}), null === vY && HY && (0, mY.jsxs)("div", {
+          children: EO("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === zO && !LO && (0, fO.jsx)(by.d, {}), null === zO && LO && (0, fO.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [bY("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, mY.jsx)(qY.e, {
+          children: [EO("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, fO.jsx)(nO.d, {
             className: "SmallTextLight",
             onClick: () => {
-              fb.e.refresh()
+              VE.c.refresh()
             },
-            children: bY("general:tryAgain")
+            children: EO("general:tryAgain")
           })]
-        }), 0 === (null === vY || void 0 === vY ? void 0 : vY.length) && (0, mY.jsx)("div", {
+        }), 0 === (null === zO || void 0 === zO ? void 0 : zO.length) && (0, fO.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: bY("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== vY && vY.length > 0 && (0, mY.jsx)("ul", {
+          children: EO("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== zO && zO.length > 0 && (0, fO.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: vY.map((YY => {
+          children: zO.map((OO => {
             let {
-              name: QY,
-              exclusion: lY
-            } = YY;
-            const HY = ob.i[lY];
-            return (0, mY.jsxs)("li", {
+              name: yO,
+              exclusion: kO
+            } = OO;
+            const LO = gE.g[kO];
+            return (0, fO.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: QY
-              }), (0, mY.jsx)(qY.g, {
+                children: yO
+              }), (0, fO.jsx)(nO.g, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, Cb.g)(HY, QY, {
+                  (0, tE.e)(LO, yO, {
                     chatMessage: null
                   })
                 },
-                children: bY(ob.j[HY].text)
+                children: EO(gE.k[LO].text)
               })]
-            }, QY)
+            }, yO)
           }))
         })]
       })
     }
-    const xb = (0, lY.memo)((function(YY) {
-      var QY, bY;
+    const bE = (0, kO.memo)((function(OO) {
+      var yO, EO;
       let {
-        showing: HY,
-        inGame: BY
-      } = YY;
+        showing: LO,
+        inGame: dO
+      } = OO;
       const {
-        t: VY,
-        selectedLanguage: yY
-      } = (0, ZY.B)(), {
-        hideSocialLocationFrom: pY
-      } = (0, vY.o)(["hideSocialLocationFrom"]), CY = (0, iY.usePurchasesAllowed)(), oY = (0, Qb.i)();
-      (0, IQ.j)();
-      const FY = (0, VQ.c)(),
+        t: BO,
+        selectedLanguage: HO
+      } = (0, hO.B)(), {
+        hideSocialLocationFrom: QO
+      } = (0, zO.r)(["hideSocialLocationFrom"]), tO = (0, iO.usePurchasesAllowed)(), gO = (0, yE.i)();
+      (0, Yy.f)();
+      const wO = (0, By.d)(),
         {
-          userContext: xY,
-          isUserContextUpdating: KY
-        } = (0, WY.c)(),
-        [eY, AY] = (0, lY.useState)(null !== (QY = xY.getPlayerName()) && void 0 !== QY ? QY : ""),
-        [LY, PY] = (0, lY.useState)(null),
-        rY = (0, iQ.nc)((0, ZY.p)(yY.code, "general:timeLeft"), xY.superRankInfo),
-        jY = null === (bY = (0, MQ.e)(HY)) || void 0 === bY ? void 0 : bY.text,
-        hY = Date.now(),
-        wY = (0, WQ.j)(hY),
-        dY = (0, OQ.v)(hY),
-        gY = (0, WQ.g)(hY),
-        zY = (0, OQ.n)(wY.id),
+          userContext: bO,
+          isUserContextUpdating: DO
+        } = (0, uO.d)(),
+        [UO, cO] = (0, kO.useState)(null !== (yO = bO.getPlayerName()) && void 0 !== yO ? yO : ""),
+        [FO, GO] = (0, kO.useState)(null),
+        ZO = (0, iy.Wb)((0, hO.q)(HO.code, "general:timeLeft"), bO.superRankInfo),
+        vO = null === (EO = (0, Cy.b)(LO)) || void 0 === EO ? void 0 : EO.text,
+        pO = Date.now(),
+        mO = (0, uy.g)(pO),
+        jO = (0, Ty.t)(pO),
+        sO = (0, uy.e)(pO),
+        oO = (0, Ty.o)(mO.id),
         {
-          purchasing: uY,
-          error: tY,
-          purchase: EY
-        } = (0, rQ.d)(jQ.c),
-        UY = gY && (0, mY.jsxs)(qY.n, {
+          purchasing: lO,
+          error: qO,
+          purchase: xO
+        } = (0, Zy.d)(vy.c),
+        NO = sO && (0, fO.jsxs)(nO.j, {
           className: "AccountSettingsHyperRankProlong",
           onClick: () => {
-            (0, nQ.d)({
-              productId: dY.id,
+            (0, ay.e)({
+              productId: jO.id,
               start: "ask",
               source: "accountSettings"
             })
           },
-          children: [(0, mY.jsx)(OQ.k, {}), VY(zY.giftKey)]
+          children: [(0, fO.jsx)(Ty.h, {}), BO(oO.giftKey)]
         }),
-        NY = (0, OQ.l)(xY.getPlayerRanks(), hY),
-        IY = (0, OQ.r)(xY.superRankInfo, hY),
-        sY = (0, UQ.e)(),
-        nY = (0, NQ.e)(null !== IY && void 0 !== IY ? IY : hY, "superRankEnds:settingsLine"),
-        aY = wY.id !== uQ.r.id || (0, iQ.Hc)(xY.superRankInfo),
-        XY = aY && !NY && (0, iQ.Hc)(xY.superRankInfo) ? xY.superRankInfo : null,
-        TY = rY ? VY("general:timeLeft", {
-          time: rY
-        }) : !(aY && CY) && jY,
-        [RY, SY] = (0, lY.useState)(!1),
-        [JY, kY] = (0, lY.useState)(!1),
-        YQ = (0, lY.useRef)(null),
-        QQ = (0, lY.useRef)(null);
-      (0, AQ.c)(QQ, BY);
-      const bQ = (0, lY.useRef)(null),
-        HQ = (0, dQ.c)({
+        IO = (0, Ty.l)(bO.getPlayerRanks(), pO),
+        YO = (0, Ty.q)(bO.superRankInfo, pO),
+        XO = (0, Ny.c)(),
+        aO = (0, Iy.b)(null !== YO && void 0 !== YO ? YO : pO, "superRankEnds:settingsLine"),
+        PO = mO.id !== ly.u.id || (0, iy.nc)(bO.superRankInfo),
+        rO = PO && !IO && (0, iy.nc)(bO.superRankInfo) ? bO.superRankInfo : null,
+        WO = ZO ? BO("general:timeLeft", {
+          time: ZO
+        }) : !(PO && tO) && vO,
+        [AO, eO] = (0, kO.useState)(!1),
+        [SO, MO] = (0, kO.useState)(!1),
+        Oy = (0, kO.useRef)(null),
+        yy = (0, kO.useRef)(null);
+      (0, cy.d)(yy, dO);
+      const Ey = (0, kO.useRef)(null),
+        Ly = (0, jy.d)({
           showProgressUpdateMessage: !0,
           enabled: !0
         }),
-        vQ = xY !== LQ.NULL_USER_CONTEXT && !xY.isLoggedIn(),
-        qQ = vQ && 0 !== (null === HQ || void 0 === HQ ? void 0 : HQ.length),
-        BQ = vQ && !xY.hasLogin(),
-        [yQ, pQ] = (0, lY.useState)([]),
-        [ZQ, fQ] = (0, lY.useState)(!1),
-        CQ = xY.playerHasRank("youtuber"),
-        oQ = (0, lY.useCallback)((() => zQ.c.getPlayerProfile(xY, {
-          lowerCaseName: xY.getPlayerName().toLowerCase()
-        }).then((YY => {
-          pQ(YY.socialLinks)
-        })).catch((YY => {
-          console.error("Failed to refresh social links", YY)
-        }))), [xY]);
+        zy = bO !== Fy.NULL_USER_CONTEXT && !bO.isLoggedIn(),
+        ny = zy && 0 !== (null === Ly || void 0 === Ly ? void 0 : Ly.length),
+        dy = zy && !bO.hasLogin(),
+        [Hy, Qy] = (0, kO.useState)([]),
+        [hy, Vy] = (0, kO.useState)(!1),
+        ty = bO.playerHasRank("youtuber"),
+        gy = (0, kO.useCallback)((() => oy.d.getPlayerProfile(bO, {
+          lowerCaseName: bO.getPlayerName().toLowerCase()
+        }).then((OO => {
+          Qy(OO.socialLinks)
+        })).catch((OO => {
+          console.error("Failed to refresh social links", OO)
+        }))), [bO]);
 
-      function eQ(YY) {
-        YY !== eY && ((0, hQ.r)(YY) ? (YY = (0, hQ.v)(YY), PY(VY("homePage:nameCharacters"))) : PY(null), YQ.current && (YQ.current.value = YY), AY(YY))
+      function Uy(OO) {
+        OO !== UO && ((0, py.m)(OO) ? (OO = (0, py.q)(OO), GO(BO("homePage:nameCharacters"))) : GO(null), Oy.current && (Oy.current.value = OO), cO(OO))
       }
-      return (0, lY.useEffect)((() => (!0 === HY ? (clearInterval(bQ.current), bQ.current = setInterval(FY, 1e3)) : clearInterval(bQ.current), () => {
-        clearInterval(bQ.current)
-      })), [HY, FY]), (0, lY.useEffect)((() => {
-        var YY;
-        AY(null !== (YY = xY.getPlayerName()) && void 0 !== YY ? YY : "")
-      }), [xY]), (0, lY.useEffect)((() => {
-        if (!HY || !CQ || KY) return;
-        let YY = !1;
-        return fQ(!0), pQ([]), zQ.c.getPlayerProfile(xY, {
-          lowerCaseName: xY.getPlayerName().toLowerCase()
-        }).then((QY => {
-          YY || pQ(QY.socialLinks)
-        })).catch((YY => {
-          console.error("Failed to load social links", YY)
+      return (0, kO.useEffect)((() => (!0 === LO ? (clearInterval(Ey.current), Ey.current = setInterval(wO, 1e3)) : clearInterval(Ey.current), () => {
+        clearInterval(Ey.current)
+      })), [LO, wO]), (0, kO.useEffect)((() => {
+        var OO;
+        cO(null !== (OO = bO.getPlayerName()) && void 0 !== OO ? OO : "")
+      }), [bO]), (0, kO.useEffect)((() => {
+        if (!LO || !ty || DO) return;
+        let OO = !1;
+        return Vy(!0), Qy([]), oy.d.getPlayerProfile(bO, {
+          lowerCaseName: bO.getPlayerName().toLowerCase()
+        }).then((yO => {
+          OO || Qy(yO.socialLinks)
+        })).catch((OO => {
+          console.error("Failed to load social links", OO)
         })).finally((() => {
-          YY || fQ(!1)
+          OO || Vy(!1)
         })), () => {
-          YY = !0
+          OO = !0
         }
-      }), [HY, CQ, KY, xY]), (0, mY.jsxs)("div", {
+      }), [LO, ty, DO, bO]), (0, fO.jsxs)("div", {
         className: "SettingsMenuRightInner AccountSettings",
-        children: [BY && (0, mY.jsx)(XQ.c, {
+        children: [dO && (0, fO.jsx)(ry.b, {
           level: 3,
           className: "AccountSettingsInGameWarning",
-          children: VY("settingsMenu:accountSettingsInGameWarning")
-        }), (0, mY.jsxs)("div", {
-          ref: QQ,
-          className: DY()("AccountSettingsLockable", {
-            AccountSettingsLocked: BY
+          children: BO("settingsMenu:accountSettingsInGameWarning")
+        }), (0, fO.jsxs)("div", {
+          ref: yy,
+          className: RO()("AccountSettingsLockable", {
+            AccountSettingsLocked: dO
           }),
-          "data-pad-ignore": BY || void 0,
-          children: [(0, mY.jsxs)("div", {
+          "data-pad-ignore": dO || void 0,
+          children: [(0, fO.jsxs)("div", {
             className: "SettingBox SetAccountNameDiv SmallTextLight",
-            children: [(0, mY.jsxs)("div", {
+            children: [(0, fO.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsNameLabel",
-              children: [VY("homePage:discordNamePopupTitle"), (0, mY.jsxs)(cQ.LinkPreserveSearch, {
+              children: [BO("homePage:discordNamePopupTitle"), (0, fO.jsxs)(Jy.LinkPreserveSearch, {
                 className: "AccountSettingsViewProfile",
-                to: (0, wQ.g)({
-                  name: xY.getPlayerName()
+                to: (0, my.i)({
+                  name: bO.getPlayerName()
                 }),
                 onClick: () => {
-                  lQ.c.close()
+                  ky.c.close()
                 },
-                children: [(0, mY.jsx)(GY.e, {
+                children: [(0, fO.jsx)(KO.c, {
                   name: "arrow-up-right-from-square"
-                }), " ", VY("profileCard:viewProfile")]
+                }), " ", BO("profileCard:viewProfile")]
               })]
-            }), (0, mY.jsxs)("div", {
+            }), (0, fO.jsxs)("div", {
               className: "EnterAccNameDivWrapper",
               "data-pad-initial-area": !0,
-              children: [(0, mY.jsxs)("div", {
+              children: [(0, fO.jsxs)("div", {
                 className: "EnterAccNameInputRow",
-                children: [OY.featureFlags.canChangeName && (0, mY.jsx)(FQ.b, {
+                children: [TO.featureFlags.canChangeName && (0, fO.jsx)(wy.d, {
                   className: "EnterName",
-                  placeholderText: VY("homePage:enterName"),
-                  maxLength: hQ.j,
-                  defaultValue: eY,
-                  onValueChange: YY => {
-                    eQ(YY)
+                  placeholderText: BO("homePage:enterName"),
+                  maxLength: py.i,
+                  defaultValue: UO,
+                  onValueChange: OO => {
+                    Uy(OO)
                   },
-                  forcedText: RY || !OY.featureFlags.canChangeName ? eY : null,
+                  forcedText: AO || !TO.featureFlags.canChangeName ? UO : null,
                   blurOnEnter: !0,
-                  domRef: YQ
-                }), (0, mY.jsx)(qY.e, {
+                  domRef: Oy
+                }), (0, fO.jsx)(nO.d, {
                   className: "ChooseRandomNameButton",
                   onClick: () => {
-                    eQ((0, hQ.f)())
+                    Uy((0, py.g)())
                   },
-                  children: (0, mY.jsx)(GY.e, {
+                  children: (0, fO.jsx)(KO.c, {
                     name: "dice",
                     className: "ChooseRandomNameIcon"
                   })
-                }), !OY.featureFlags.canChangeName && (0, mY.jsx)("div", {
+                }), !TO.featureFlags.canChangeName && (0, fO.jsx)("div", {
                   className: "EnterName NoInput",
-                  children: (0, hQ.b)(eY, !OY.featureFlags.canSeeRealPlayerNames)
+                  children: (0, py.c)(UO, !TO.featureFlags.canSeeRealPlayerNames)
                 })]
-              }), (0, mY.jsx)(qY.e, {
+              }), (0, fO.jsx)(nO.d, {
                 className: "ChooseNameButton",
-                disabled: RY || eY === xY.getPlayerName(),
+                disabled: AO || UO === bO.getPlayerName(),
                 onClick: () => {
-                  eY.length < hQ.n ? PY(VY("homePage:changeNameMinLengthError", {
-                    length: hQ.n
-                  })) : eY.length > hQ.j ? PY(VY("homePage:changeNameMaxLengthError", {
-                    length: hQ.j
-                  })) : (SY(!0), PY(null), (0, PQ.g)(xY, eY).then((YY => {
-                    SY(!1), "taken" === YY.outcome ? PY(VY("homePage:nameTaken")) : "refused" === YY.outcome ? PY(YY.message) : "failed" === YY.outcome && PY(VY((0, PQ.f)(YY.failure)))
+                  UO.length < py.j ? GO(BO("homePage:changeNameMinLengthError", {
+                    length: py.j
+                  })) : UO.length > py.i ? GO(BO("homePage:changeNameMaxLengthError", {
+                    length: py.i
+                  })) : (eO(!0), GO(null), (0, Gy.j)(bO, UO).then((OO => {
+                    eO(!1), "taken" === OO.outcome ? GO(BO("homePage:nameTaken")) : "refused" === OO.outcome ? GO(OO.message) : "failed" === OO.outcome && GO(BO((0, Gy.f)(OO.failure)))
                   })))
                 },
-                children: VY("general:choose")
+                children: BO("general:choose")
               })]
-            }), LY && (0, mY.jsx)("div", {
+            }), FO && (0, fO.jsx)("div", {
               className: "ChooseAccNameError",
-              children: LY
+              children: FO
             })]
-          }), (0, mY.jsx)(KQ.c, {
+          }), (0, fO.jsx)(Dy.d, {
             label: (() => {
-              if ((0, TQ.k)(pY)) {
-                const YY = (0, ZY.p)(yY.code, "general:timeLeft"),
-                  QY = (0, iQ.bb)(YY, Date.now(), pY + TQ.h);
-                return `${VY("settingsMenu:hideSocialLocation")} (${VY("general:timeLeft",{time:QY})})`
+              if ((0, Wy.n)(QO)) {
+                const OO = (0, hO.q)(HO.code, "general:timeLeft"),
+                  yO = (0, iy.W)(OO, Date.now(), QO + Wy.j);
+                return `${BO("settingsMenu:hideSocialLocation")} (${BO("general:timeLeft",{time:yO})})`
               }
-              return VY("settingsMenu:hideSocialLocation")
+              return BO("settingsMenu:hideSocialLocation")
             })(),
             onClick: () => {
-              const YY = !(0, TQ.k)(pY);
-              (0, MY.reportAnalyticsClick)({
+              const OO = !(0, Wy.n)(QO);
+              (0, CO.reportAnalyticsClick)({
                 id: "social.hide_location",
-                value: YY ? "on" : "off"
-              }), kY(!0), zQ.c.setHideSocialLocation(xY, YY).then((() => {
-                vY.d.set({
-                  hideSocialLocationFrom: YY ? Date.now() : null
+                value: OO ? "on" : "off"
+              }), MO(!0), oy.d.setHideSocialLocation(bO, OO).then((() => {
+                zO.e.set({
+                  hideSocialLocationFrom: OO ? Date.now() : null
                 })
               })).finally((() => {
-                kY(!1)
+                MO(!1)
               }))
             },
-            checked: (0, TQ.k)(pY),
-            disabled: JY
-          }), CQ && (0, mY.jsxs)("div", {
+            checked: (0, Wy.n)(QO),
+            disabled: SO
+          }), ty && (0, fO.jsxs)("div", {
             className: "SettingBox AccountSettingsSocialLinks",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: VY("settingsMenu:socialLinks")
-            }), ZQ && (0, mY.jsx)(xQ.d, {}), !ZQ && (0, mY.jsx)(RQ.e, {
-              socialLinks: yQ,
+              children: BO("settingsMenu:socialLinks")
+            }), hy && (0, fO.jsx)(by.d, {}), !hy && (0, fO.jsx)(Ay.d, {
+              socialLinks: Hy,
               editable: !0,
-              userContext: xY,
-              onLinksUpdated: oQ
+              userContext: bO,
+              onLinksUpdated: gy
             })]
-          }), (0, mY.jsxs)("div", {
+          }), (0, fO.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: VY(qQ ? "auth:loginOrSwitchAccount" : "auth:login")
-            }), (0, mY.jsx)(gQ.c, {
+              children: BO(ny ? "auth:loginOrSwitchAccount" : "auth:login")
+            }), (0, fO.jsx)(sy.e, {
               showProgressUpdateMessage: !0,
               screenLocksInGame: !0,
               withLostAccountLink: !0
-            }), OY.featureFlags.useLogin && (null !== xY.loggedInInfo || xY.isLoggedIn()) && (0, mY.jsxs)(mY.Fragment, {
-              children: [(0, mY.jsx)("div", {
+            }), TO.featureFlags.useLogin && (null !== bO.loggedInInfo || bO.isLoggedIn()) && (0, fO.jsxs)(fO.Fragment, {
+              children: [(0, fO.jsx)("div", {
                 className: "AccountSettingsLoginDivider"
-              }), (0, mY.jsxs)(qY.R, {
+              }), (0, fO.jsxs)(nO.N, {
                 onClick: () => {
-                  (0, mQ.f)(xY.whamm)
+                  (0, fy.g)(bO.whamm)
                 },
                 analyticsClick: {
                   id: "auth.sign_out",
-                  value: xY.type
+                  value: bO.type
                 },
                 className: "AccountSettingsSignedInButton",
-                children: [(0, mY.jsx)(GY.e, {
+                children: [(0, fO.jsx)(KO.c, {
                   name: "right-from-bracket"
-                }), VY("auth:signOut")]
+                }), BO("auth:signOut")]
               })]
             })]
-          }), null !== XY && (0, mY.jsxs)("div", {
+          }), null !== rO && (0, fO.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: (0, mY.jsx)(OQ.g, {
-                tierId: XY.tier
+              children: (0, fO.jsx)(Ty.e, {
+                tierId: rO.tier
               })
-            }), (0, mY.jsx)(sQ.e, {
-              showing: HY
+            }), (0, fO.jsx)(Xy.c, {
+              showing: LO
             })]
-          }), !NY && CY && (0, mY.jsxs)("div", {
+          }), !IO && tO && (0, fO.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: (0, mY.jsx)(OQ.g, {
-                tierId: wY.id
+              children: (0, fO.jsx)(Ty.e, {
+                tierId: mO.id
               })
-            }), null !== IY && (0, mY.jsx)(tQ.b, {
+            }), null !== YO && (0, fO.jsx)(qy.e, {
               className: "AccountSettingsHyperRankRetired SmallTextBold",
-              until: IY,
-              timeLeft: sY ? nY : void 0
-            }), (0, mY.jsxs)("div", {
+              until: YO,
+              timeLeft: XO ? aO : void 0
+            }), (0, fO.jsxs)("div", {
               className: "AccountSettingsHyperRankProlongContainer",
-              children: [(0, mY.jsxs)(qY.n, {
+              children: [(0, fO.jsxs)(nO.j, {
                 className: "AccountSettingsHyperRankProlong",
                 onClick: () => {
-                  (0, cY.o)({
+                  (0, JO.r)({
                     mode: "self",
                     source: "accountSettings",
                     openItem: "superRank"
                   })
                 },
-                children: [(0, mY.jsx)(OQ.k, {}), VY(null !== IY ? "store:upgradeToHyperRank" : zY.getKey)]
-              }), null !== IY && (0, mY.jsx)(EQ.c, {
+                children: [(0, fO.jsx)(Ty.h, {}), BO(null !== YO ? "store:upgradeToHyperRank" : oO.getKey)]
+              }), null !== YO && (0, fO.jsx)(xy.b, {
                 className: "AccountSettingsHyperRankProlong"
-              }), UY]
-            }), (0, mY.jsx)(Qb.d, {
-              ...oY
+              }), NO]
+            }), (0, fO.jsx)(yE.b, {
+              ...gO
             })]
-          }), NY && (0, mY.jsxs)("div", {
+          }), IO && (0, fO.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, mY.jsxs)("div", {
+            children: [(0, fO.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: [(0, mY.jsx)(OQ.g, {
-                tierId: wY.id
-              }), TY && (0, mY.jsxs)("div", {
+              children: [(0, fO.jsx)(Ty.e, {
+                tierId: mO.id
+              }), WO && (0, fO.jsxs)("div", {
                 className: "AccountSettingsHyperRankTimeLeft",
-                children: ["(", TY, ")"]
+                children: ["(", WO, ")"]
               })]
-            }), aY && (0, mY.jsx)(sQ.e, {
-              showing: HY
-            }), CY && gY && (0, mY.jsxs)("div", {
+            }), PO && (0, fO.jsx)(Xy.c, {
+              showing: LO
+            }), tO && sO && (0, fO.jsxs)("div", {
               className: "AccountSettingsHyperRankProlongContainer",
-              children: [!(0, iQ.Hc)(xY.superRankInfo) && (0, mY.jsx)(aQ.d, {
-                subscribable: wY.id === uQ.g.id,
-                days: dY.product.days,
-                price: dY.price,
-                buying: uY,
+              children: [!(0, iy.nc)(bO.superRankInfo) && (0, fO.jsx)(Py.c, {
+                subscribable: mO.id === ly.g.id,
+                days: jO.product.days,
+                price: jO.price,
+                buying: lO,
                 onBuyDays: () => {
-                  EY(dY.id, "accountSettings")
+                  xO(jO.id, "accountSettings")
                 }
-              }), UY]
-            }), tY && (0, mY.jsx)("div", {
+              }), NO]
+            }), qO && (0, fO.jsx)("div", {
               className: "AccountSettingsHyperRankProlongError SmallTextBold",
-              children: VY(tY)
-            }), (0, mY.jsx)(Qb.d, {
-              ...oY
+              children: BO(qO)
+            }), (0, fO.jsx)(yE.b, {
+              ...gO
             })]
-          }), (0, mY.jsx)(Yb, {
-            showing: HY
-          }), OY.featureFlags.useSocialFeatures && (0, mY.jsx)(Fb, {
-            showing: HY
-          }), (0, mY.jsxs)("div", {
+          }), (0, fO.jsx)(OE, {
+            showing: LO
+          }), TO.featureFlags.useSocialFeatures && (0, fO.jsx)(wE, {
+            showing: LO
+          }), (0, fO.jsxs)("div", {
             className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-            children: [(0, mY.jsxs)("div", {
+            children: [(0, fO.jsxs)("div", {
               className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: VY(Kb(BQ, qQ))
-              }), (0, fY.isDiscordClient)() && (0, mY.jsx)("div", {
+                children: BO(DE(dy, ny))
+              }), (0, VO.isDiscordClient)() && (0, fO.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: VY("auth:discordActivityKickWarning")
-              }), (0, mY.jsx)(yb, {
-                showing: HY
+                children: BO("auth:discordActivityKickWarning")
+              }), (0, fO.jsx)(HE, {
+                showing: LO
               })]
-            }), (0, mY.jsx)("div", {
+            }), (0, fO.jsx)("div", {
               className: "SettingBox SettingsBoxWarning",
-              children: VY(BQ ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
+              children: BO(dy ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
             })]
           })]
         })]
       })
     }));
 
-    function Kb(YY, QY) {
-      return YY ? QY ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
+    function DE(OO, yO) {
+      return OO ? yO ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
     }
-    bY(38138);
-    var eb = bY(38144),
-      Db = bY(5223),
-      Gb = bY(1561),
-      Ab = bY(1882),
-      Lb = bY(38155),
-      mb = bY(38169);
-    const Pb = [.8, .9, 1, 1.1, 1.25],
-      rb = (0, lY.memo)((function(YY) {
+    EO(37820);
+    var UE = EO(37829),
+      RE = EO(5107),
+      KE = EO(1400),
+      cE = EO(1745),
+      FE = EO(37839),
+      fE = EO(37858);
+    const GE = [.8, .9, 1, 1.1, 1.25],
+      ZE = (0, kO.memo)((function(OO) {
         let {
-          inGame: QY
-        } = YY;
+          inGame: yO
+        } = OO;
         const {
-          t: bY,
-          selectedLanguage: lY
-        } = (0, ZY.B)(), {
-          clientEscMenuOptions: HY,
-          showDebugOverlay: qY,
-          isTouchScreen: BY
-        } = (0, vY.o)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), VY = (0, pQ.k)("hideCoordinates");
-        let yY = "settingsMenu:showCoordinates",
-          pY = "settingsMenu:showChunkCoordinates";
+          t: EO,
+          selectedLanguage: kO
+        } = (0, hO.B)(), {
+          clientEscMenuOptions: LO,
+          showDebugOverlay: nO,
+          isTouchScreen: dO
+        } = (0, zO.r)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), BO = (0, Qy.k)("hideCoordinates");
+        let HO = "settingsMenu:showCoordinates",
+          QO = "settingsMenu:showChunkCoordinates";
 
-        function fY(YY) {
-          const QY = new Intl.DisplayNames([YY], {
+        function VO(OO) {
+          const yO = new Intl.DisplayNames([OO], {
             type: "language"
-          }).of(YY);
-          return QY.charAt(0).toUpperCase() + QY.slice(1)
+          }).of(OO);
+          return yO.charAt(0).toUpperCase() + yO.slice(1)
         }
-        return VY && (yY = "settingsMenu:showCoordinatesHidden", pY = "settingsMenu:showChunkCoordinatesHidden"), (0, mY.jsxs)("div", {
+        return BO && (HO = "settingsMenu:showCoordinatesHidden", QO = "settingsMenu:showChunkCoordinatesHidden"), (0, fO.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [QY && OY.featureFlags.canUseInviteLinks && (0, mY.jsxs)("div", {
+          children: [yO && TO.featureFlags.canUseInviteLinks && (0, fO.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: bY("settingsMenu:inviteLink")
-            }), (0, mY.jsx)(eb.h, {})]
-          }), (0, mY.jsxs)("div", {
+              children: EO("settingsMenu:inviteLink")
+            }), (0, fO.jsx)(UE.c, {})]
+          }), (0, fO.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: bY("settingsMenu:language")
-            }), (0, mY.jsx)(Db.d, {
-              options: Object.entries(ZY.i).map((YY => {
-                let [QY, bY] = YY;
+              children: EO("settingsMenu:language")
+            }), (0, fO.jsx)(RE.c, {
+              options: Object.entries(hO.n).map((OO => {
+                let [yO, EO] = OO;
                 return {
-                  label: (0, mY.jsxs)("div", {
+                  label: (0, fO.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, mY.jsx)("img", {
-                      src: bY.flagImg,
+                    children: [(0, fO.jsx)("img", {
+                      src: EO.flagImg,
                       alt: "flag"
-                    }), (0, mY.jsxs)("span", {
-                      children: [fY(QY), " ", (0, mY.jsxs)("span", {
+                    }), (0, fO.jsxs)("span", {
+                      children: [VO(yO), " ", (0, fO.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", QY, ")"]
+                        children: ["(", yO, ")"]
                       })]
                     })]
                   }),
-                  value: QY
+                  value: yO
                 }
               })),
-              value: lY.code,
-              onChange: YY => {
-                Gb.g.get().setCurrentLanguage(YY.value)
+              value: kO.code,
+              onChange: OO => {
+                KE.d.get().setCurrentLanguage(OO.value)
               }
             })]
-          }), (0, mY.jsx)(KQ.g, {
-            label: bY("settingsMenu:uiSize"),
-            options: Pb.map((YY => ({
-              value: String(YY),
-              label: `${Math.round(100*YY)}%`
+          }), (0, fO.jsx)(Dy.e, {
+            label: EO("settingsMenu:uiSize"),
+            options: GE.map((OO => ({
+              value: String(OO),
+              label: `${Math.round(100*OO)}%`
             }))),
-            value: String(HY.uiSize),
-            onChange: YY => {
-              vY.d.setClientEscMenuOptions({
-                uiSize: Number(YY)
+            value: String(LO.uiSize),
+            onChange: OO => {
+              zO.e.setClientEscMenuOptions({
+                uiSize: Number(OO)
               })
             },
-            circleInfoText: bY("settingsMenu:uiSizeInfo")
-          }), QY && BY && (0, mb.e)() && (0, mY.jsx)(Lb.b, {}), !(0, OY.isMobileApp)() && (0, Ab.i)() && OY.featureFlags.useForceRotateForceFullscreenOverlay && (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:disableFullscreenMode"),
-            checked: HY.disableFullscreen,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                disableFullscreen: YY
+            circleInfoText: EO("settingsMenu:uiSizeInfo")
+          }), yO && dO && (0, fE.c)() && (0, fO.jsx)(FE.e, {}), !(0, TO.isMobileApp)() && (0, cE.f)() && TO.featureFlags.useForceRotateForceFullscreenOverlay && (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:disableFullscreenMode"),
+            checked: LO.disableFullscreen,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                disableFullscreen: OO
               })
             }
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY(yY),
-            checked: HY.showCoordinates,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showCoordinates: YY
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO(HO),
+            checked: LO.showCoordinates,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showCoordinates: OO
               })
             },
-            disabled: VY
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY(pY),
-            checked: HY.showChunkCoordinates,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showChunkCoordinates: YY
+            disabled: BO
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO(QO),
+            checked: LO.showChunkCoordinates,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showChunkCoordinates: OO
               })
             },
-            disabled: VY
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:showFps"),
-            checked: HY.showFPS,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showFPS: YY
+            disabled: BO
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:showFps"),
+            checked: LO.showFPS,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showFPS: OO
               })
             }
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:disableBunnyHopping"),
-            checked: HY.disableBunnyHopping,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                disableBunnyHopping: YY
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:disableBunnyHopping"),
+            checked: LO.disableBunnyHopping,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                disableBunnyHopping: OO
               })
             }
-          }), (0, CY.x)() && (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:showChat"),
-            checked: HY.showChat,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showChat: YY
+          }), (0, tO.v)() && (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:showChat"),
+            checked: LO.showChat,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showChat: OO
               })
             }
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:showDebugOverlay"),
-            checked: qY,
-            onClick: YY => {
-              vY.d.set({
-                showDebugOverlay: YY
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:showDebugOverlay"),
+            checked: nO,
+            onClick: OO => {
+              zO.e.set({
+                showDebugOverlay: OO
               })
             }
-          }), OY.featureFlags.useSocialFeatures && (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:showFriendOnlineToasts"),
-            checked: HY.showFriendOnlineToasts,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showFriendOnlineToasts: YY
+          }), TO.featureFlags.useSocialFeatures && (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:showFriendOnlineToasts"),
+            checked: LO.showFriendOnlineToasts,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showFriendOnlineToasts: OO
               })
             }
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:showNewItemIndicator"),
-            checked: HY.showNewItemIndicator,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showNewItemIndicator: YY
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:showNewItemIndicator"),
+            checked: LO.showNewItemIndicator,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showNewItemIndicator: OO
               })
             }
-          }), (0, mY.jsx)(KQ.c, {
-            label: bY("settingsMenu:showTeamSymbols"),
-            checked: HY.showTeamSymbols,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showTeamSymbols: YY
+          }), (0, fO.jsx)(Dy.d, {
+            label: EO("settingsMenu:showTeamSymbols"),
+            checked: LO.showTeamSymbols,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showTeamSymbols: OO
               })
             },
-            circleInfoText: bY("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: EO("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      jb = (0, lY.memo)((function() {
+      vE = (0, kO.memo)((function() {
         const {
-          t: YY
-        } = (0, ZY.B)(), {
-          soundVolume: QY,
-          musicVolume: bY,
-          clientEscMenuOptions: lY
-        } = (0, vY.o)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, mY.jsxs)("div", {
+          t: OO
+        } = (0, hO.B)(), {
+          soundVolume: yO,
+          musicVolume: EO,
+          clientEscMenuOptions: kO
+        } = (0, zO.r)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, fO.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, mY.jsx)(KQ.k, {
-            name: YY("settingsMenu:musicVolume"),
+          children: [(0, fO.jsx)(Dy.i, {
+            name: OO("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: bY,
-            onChange: YY => {
-              vY.d.set({
-                musicVolume: Math.round(100 * YY) / 100
+            initValue: EO,
+            onChange: OO => {
+              zO.e.set({
+                musicVolume: Math.round(100 * OO) / 100
               })
             },
-            format: YY => YY.toFixed(2)
-          }), (0, mY.jsx)(KQ.k, {
-            name: YY("settingsMenu:soundEffectsVolume"),
+            format: OO => OO.toFixed(2)
+          }), (0, fO.jsx)(Dy.i, {
+            name: OO("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: QY,
-            onChange: YY => {
-              vY.d.set({
-                soundVolume: Math.round(100 * YY) / 100
+            initValue: yO,
+            onChange: OO => {
+              zO.e.set({
+                soundVolume: Math.round(100 * OO) / 100
               })
             },
-            format: YY => YY.toFixed(2)
-          }), (0, mY.jsx)(KQ.c, {
-            label: YY("settingsMenu:showSoundDirections"),
-            checked: lY.showSoundDirections,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showSoundDirections: YY
+            format: OO => OO.toFixed(2)
+          }), (0, fO.jsx)(Dy.d, {
+            label: OO("settingsMenu:showSoundDirections"),
+            checked: kO.showSoundDirections,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showSoundDirections: OO
               })
             },
-            circleInfoText: YY("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: OO("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var cb = bY(1141),
-      hb = bY(38175),
-      wb = bY(2860),
-      db = bY(38177),
-      gb = bY(3025);
-    const zb = {
+    var JE = EO(1022),
+      pE = EO(37865),
+      mE = EO(2762),
+      jE = EO(37868),
+      sE = EO(2944);
+    const oE = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1176,7 +1176,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      ib = {
+      iE = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1187,702 +1187,702 @@ export const modules = {
         }
       };
 
-    function ub(YY) {
+    function lE(OO) {
       let {
-        setting: QY,
-        value: bY
-      } = YY;
+        setting: yO,
+        value: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, ZY.B)(), vY = (0, wb.e)(), [qY, BY] = (0, lY.useState)(null), [VY, yY] = (0, lY.useState)(!1), [pY, fY] = (0, lY.useState)(null);
-      return (0, lY.useEffect)((() => {
-        "remindersOn" === QY && (0, gb.d)().then((YY => {
-          vY.current && fY((() => YY))
-        }), (YY => {
-          console.error("Couldn't tell whether this device can take push notifications:", YY)
+        t: LO
+      } = (0, hO.B)(), zO = (0, mE.e)(), [nO, dO] = (0, kO.useState)(null), [BO, HO] = (0, kO.useState)(!1), [QO, VO] = (0, kO.useState)(null);
+      return (0, kO.useEffect)((() => {
+        "remindersOn" === yO && (0, sE.f)().then((OO => {
+          zO.current && VO((() => OO))
+        }), (OO => {
+          console.error("Couldn't tell whether this device can take push notifications:", OO)
         }))
-      }), [QY, vY]), (0, mY.jsx)(KQ.c, {
-        className: DY()({
-          DailyDropSettingFailed: VY
+      }), [yO, zO]), (0, fO.jsx)(Dy.d, {
+        className: RO()({
+          DailyDropSettingFailed: BO
         }),
-        label: HY(ib[QY].label),
-        checked: null !== qY && void 0 !== qY ? qY : bY,
-        note: VY ? HY("dailyDrop:settingFailed") : void 0,
-        onClick: YY => {
-          null === qY && (BY(YY), yY(!1), YY && null !== pY && pY().catch((YY => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", YY)
-          })), (0, SY.s)("daily_drop.setting", `${ib[QY].reportAs}_${YY?"on":"off"}`), "remindersOn" === QY && (0, db.h)(), (0, SY.w)("hidden" === QY ? {
-            hidden: YY
+        label: LO(iE[yO].label),
+        checked: null !== nO && void 0 !== nO ? nO : EO,
+        note: BO ? LO("dailyDrop:settingFailed") : void 0,
+        onClick: OO => {
+          null === nO && (dO(OO), HO(!1), OO && null !== QO && QO().catch((OO => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", OO)
+          })), (0, eO.o)("daily_drop.setting", `${iE[yO].reportAs}_${OO?"on":"off"}`), "remindersOn" === yO && (0, jE.k)(), (0, eO.s)("hidden" === yO ? {
+            hidden: OO
           } : {
-            remindersOn: YY
-          }).catch((YY => {
-            console.error(`Failed to save the Lucky Skin Block's ${QY} setting:`, YY), vY.current && yY(!0)
+            remindersOn: OO
+          }).catch((OO => {
+            console.error(`Failed to save the Lucky Skin Block's ${yO} setting:`, OO), zO.current && HO(!0)
           })).finally((() => {
-            vY.current && BY(null)
+            zO.current && dO(null)
           })))
         }
       })
     }
-    const Ob = (0, lY.memo)((function() {
+    const TE = (0, kO.memo)((function() {
       const {
-        t: YY
-      } = (0, ZY.B)(), {
-        clientEscMenuOptions: QY
-      } = (0, vY.o)(["clientEscMenuOptions"]), {
-        userContext: bY
-      } = (0, WY.c)(), lY = bY.dailyDrop;
-      return (0, mY.jsxs)("div", {
+        t: OO
+      } = (0, hO.B)(), {
+        clientEscMenuOptions: yO
+      } = (0, zO.r)(["clientEscMenuOptions"]), {
+        userContext: EO
+      } = (0, uO.d)(), kO = EO.dailyDrop;
+      return (0, fO.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [OY.featureFlags.useSocialFeatures && (0, mY.jsx)(KQ.g, {
-          label: YY("notificationSettings:friendRequests"),
-          options: cb.e.map((QY => ({
-            value: QY,
-            label: YY(zb[QY].label)
+        children: [TO.featureFlags.useSocialFeatures && (0, fO.jsx)(Dy.e, {
+          label: OO("notificationSettings:friendRequests"),
+          options: JE.b.map((yO => ({
+            value: yO,
+            label: OO(oE[yO].label)
           }))),
-          value: QY.friendRequestNotifications,
-          onChange: YY => {
-            vY.d.setClientEscMenuOptions({
-              friendRequestNotifications: YY
+          value: yO.friendRequestNotifications,
+          onChange: OO => {
+            zO.e.setClientEscMenuOptions({
+              friendRequestNotifications: OO
             })
           },
-          circleInfoText: (0, mY.jsx)("div", {
+          circleInfoText: (0, fO.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: cb.e.map((QY => (0, mY.jsxs)("div", {
-              children: [(0, mY.jsx)("b", {
-                children: YY(zb[QY].label)
-              }), ": ", YY(zb[QY].info)]
-            }, QY)))
+            children: JE.b.map((yO => (0, fO.jsxs)("div", {
+              children: [(0, fO.jsx)("b", {
+                children: OO(oE[yO].label)
+              }), ": ", OO(oE[yO].info)]
+            }, yO)))
           })
-        }), null !== lY && (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsx)(ub, {
+        }), null !== kO && (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsx)(lE, {
             setting: "remindersOn",
-            value: lY.remindersOn
-          }), (0, mY.jsx)(ub, {
+            value: kO.remindersOn
+          }), (0, fO.jsx)(lE, {
             setting: "hidden",
-            value: lY.hidden
+            value: kO.hidden
           })]
-        }), (0, mY.jsx)(hb.e, {})]
+        }), (0, fO.jsx)(pE.e, {})]
       })
     }));
-    var Wb = bY(38006),
-      tb = bY(912),
-      Eb = bY(1033),
-      Ub = bY(1092),
-      Nb = bY(5536),
-      Ib = bY(5529),
-      sb = bY(739),
-      nb = bY(18),
-      Mb = bY(38180),
-      ab = bY(38189),
-      Xb = bY(37999),
-      Tb = bY(38205),
-      Rb = bY(6621),
-      Sb = bY(38225),
-      Jb = bY(38229),
-      kb = bY(38233),
-      Yl = bY(29);
+    var uE = EO(37686),
+      qE = EO(809),
+      xE = EO(922),
+      NE = EO(984),
+      IE = EO(5411),
+      YE = EO(5402),
+      XE = EO(692),
+      aE = EO(24),
+      CE = EO(37875),
+      PE = EO(37881),
+      rE = EO(37684),
+      WE = EO(37897),
+      AE = EO(6444),
+      eE = EO(37916),
+      SE = EO(37924),
+      ME = EO(37932),
+      Ok = EO(32);
 
-    function Ql(YY) {
-      var QY, HY, qY;
+    function yk(OO) {
+      var yO, LO, nO;
       let {
-        minChunkAddDist: BY,
-        getValue: VY,
-        onChange: yY,
-        setApplySettingsCallback: pY
-      } = YY;
+        minChunkAddDist: dO,
+        getValue: BO,
+        onChange: HO,
+        setApplySettingsCallback: QO
+      } = OO;
       const {
-        t: fY
-      } = (0, ZY.B)(), {
-        clientEscMenuOptions: CY
-      } = (0, vY.o)(["clientEscMenuOptions", "showDistantNametags"]), oY = (0, lY.useRef)(CY.antiAliasing), xY = (0, lY.useRef)(CY.useWebGpu), [KY, eY] = (0, lY.useState)(null), [GY, AY] = (0, lY.useState)(!1), [LY, PY] = (0, lY.useState)((() => (0, Ib.g)(OY.featureFlags.settings.canUseShaderPacks))), [rY] = (0, lY.useState)((() => vY.d.isWebGpuDefaultOff())), [jY] = (0, lY.useState)(Eb.l), [cY] = (0, lY.useState)(Ub.e), [hY] = (0, lY.useState)((() => !0 === Yl.k.getItem(FY.vc)));
-      (0, lY.useEffect)((() => {
-        let YY = !1;
-        return (0, OY.hasUsableWebGpuAdapter)().then((async QY => {
-          const bY = !QY && await (0, kb.d)();
-          YY || (eY(QY || bY), AY(bY))
-        })), (0, Ib.k)(OY.featureFlags.settings.canUseShaderPacks) && (0, Nb.g)().then((async QY => {
-          const lY = null !== QY && await async function(YY) {
+        t: VO
+      } = (0, hO.B)(), {
+        clientEscMenuOptions: tO
+      } = (0, zO.r)(["clientEscMenuOptions", "showDistantNametags"]), gO = (0, kO.useRef)(tO.antiAliasing), bO = (0, kO.useRef)(tO.useWebGpu), [DO, UO] = (0, kO.useState)(null), [KO, cO] = (0, kO.useState)(!1), [FO, GO] = (0, kO.useState)((() => (0, YE.f)(TO.featureFlags.settings.canUseShaderPacks))), [ZO] = (0, kO.useState)((() => zO.e.isWebGpuDefaultOff())), [vO] = (0, kO.useState)(xE.i), [JO] = (0, kO.useState)(NE.h), [pO] = (0, kO.useState)((() => !0 === Ok.i.getItem(wO.Wb)));
+      (0, kO.useEffect)((() => {
+        let OO = !1;
+        return (0, TO.hasUsableWebGpuAdapter)().then((async yO => {
+          const EO = !yO && await (0, ME.c)();
+          OO || (UO(yO || EO), cO(EO))
+        })), (0, YE.m)(TO.featureFlags.settings.canUseShaderPacks) && (0, IE.h)().then((async yO => {
+          const kO = null !== yO && await async function(OO) {
             const [{
-              isShaderPackActive: QY
+              isShaderPackActive: yO
             }, {
-              loadPageShaderPackCompiler: lY
-            }] = await Promise.all([bY.e(183).then((() => bY(9471))), Promise.all([bY.e(104), bY.e(176)]).then((() => bY(9432)))]);
-            return QY(YY, await lY())
-          }(QY);
-          YY || PY(lY)
+              loadPageShaderPackCompiler: kO
+            }] = await Promise.all([EO.e(183).then((() => EO(9204))), Promise.all([EO.e(104), EO.e(176)]).then((() => EO(9164)))]);
+            return yO(OO, await kO())
+          }(yO);
+          OO || GO(kO)
         })), () => {
-          YY = !0
+          OO = !0
         }
       }), []);
-      const wY = (!(LY && !hY) || !GY) && KY,
-        dY = (0, ab.d)(CY.useWebGpu, wY, LY, rY, jY, cY),
-        gY = (0, pQ.k)("lightingOverride"),
-        zY = !(0, sb.E)(gY);
-      let iY = "settingsMenu:enableLighting";
-      zY && (iY = gY ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const uY = YY => {
-          var QY, bY;
-          const lY = null !== (QY = YY.antiAliasing) && void 0 !== QY ? QY : CY.antiAliasing,
-            HY = null !== (bY = YY.useWebGpu) && void 0 !== bY ? bY : CY.useWebGpu,
-            vY = lY !== oY.current || HY !== xY.current;
-          pY(vY ? () => KQ.o : null)
+      const mO = (!(FO && !pO) || !KO) && DO,
+        jO = (0, PE.c)(tO.useWebGpu, mO, FO, ZO, vO, JO),
+        sO = (0, Qy.k)("lightingOverride"),
+        oO = !(0, XE.C)(sO);
+      let iO = "settingsMenu:enableLighting";
+      oO && (iO = sO ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const lO = OO => {
+          var yO, EO;
+          const kO = null !== (yO = OO.antiAliasing) && void 0 !== yO ? yO : tO.antiAliasing,
+            LO = null !== (EO = OO.useWebGpu) && void 0 !== EO ? EO : tO.useWebGpu,
+            zO = kO !== gO.current || LO !== bO.current;
+          QO(zO ? () => Dy.l : null)
         },
-        WY = (0, pQ.k)("fogChunkDistanceOverride"),
-        tY = (0, pQ.k)("fogBlockDistanceOverride"),
-        EY = !(0, sb.E)(WY) || !(0, sb.E)(tY),
-        UY = EY ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [NY, IY] = (0, Wb.d)(BY),
-        [sY, nY] = (0, Jb.b)(BY),
-        MY = fY("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        aY = Math.min(null !== (QY = VY("chunkHorizAddDist")) && void 0 !== QY ? QY : BY[0], sY),
-        [XY] = (0, lY.useState)((() => (0, Xb.h)("chunkHorizAddDist"))),
-        [TY] = (0, lY.useState)((() => (0, Xb.h)("chunkVertAddDist"))),
-        RY = !EY && (0, Xb.c)(CY, aY);
-      return (0, mY.jsxs)("div", {
+        uO = (0, Qy.k)("fogChunkDistanceOverride"),
+        qO = (0, Qy.k)("fogBlockDistanceOverride"),
+        xO = !(0, XE.C)(uO) || !(0, XE.C)(qO),
+        NO = xO ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [IO, YO] = (0, uE.c)(dO),
+        [XO, aO] = (0, SE.b)(dO),
+        CO = VO("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        PO = Math.min(null !== (yO = BO("chunkHorizAddDist")) && void 0 !== yO ? yO : dO[0], XO),
+        [rO] = (0, kO.useState)((() => (0, rE.k)("chunkHorizAddDist"))),
+        [WO] = (0, kO.useState)((() => (0, rE.k)("chunkVertAddDist"))),
+        AO = !xO && (0, rE.d)(tO, PO);
+      return (0, fO.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, mY.jsx)(KQ.k, {
-          name: fY("settingsMenu:horizontalChunkLoadDistance"),
-          min: BY[0],
-          max: NY,
-          selectableMax: sY,
-          cappedNote: MY,
+        children: [(0, fO.jsx)(Dy.i, {
+          name: VO("settingsMenu:horizontalChunkLoadDistance"),
+          min: dO[0],
+          max: IO,
+          selectableMax: XO,
+          cappedNote: CO,
           cappedNoteOnPush: !0,
-          formatLabel: (0, Xb.g)(sY, XY, BY),
+          formatLabel: (0, rE.j)(XO, rO, dO),
           step: 1,
-          initValue: aY,
-          onChange: YY => {
-            !0 === VY("showFog") && YY < VY("fogChunkDistance") && yY("fogChunkDistance", YY), yY("chunkHorizAddDist", YY, XY.toSave(YY, sY, BY)), nb.n.Rp("updatedChunkLoadDist")
+          initValue: PO,
+          onChange: OO => {
+            !0 === BO("showFog") && OO < BO("fogChunkDistance") && HO("fogChunkDistance", OO), HO("chunkHorizAddDist", OO, rO.toSave(OO, XO, dO)), aE.l.Bh("updatedChunkLoadDist")
           },
-          circleInfoText: fY("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, mY.jsx)(KQ.k, {
-          name: fY("settingsMenu:verticalChunkLoadDistance"),
-          min: BY[1],
-          max: IY,
-          selectableMax: nY,
-          cappedNote: MY,
+          circleInfoText: VO("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, fO.jsx)(Dy.i, {
+          name: VO("settingsMenu:verticalChunkLoadDistance"),
+          min: dO[1],
+          max: YO,
+          selectableMax: aO,
+          cappedNote: CO,
           cappedNoteOnPush: !0,
-          formatLabel: (0, Xb.g)(nY, TY, BY),
+          formatLabel: (0, rE.j)(aO, WO, dO),
           step: 1,
-          initValue: Math.min(null !== (HY = VY("chunkVertAddDist")) && void 0 !== HY ? HY : BY[1], nY),
-          onChange: YY => {
-            yY("chunkVertAddDist", YY, TY.toSave(YY, nY, BY)), nb.n.Rp("updatedChunkLoadDist")
+          initValue: Math.min(null !== (LO = BO("chunkVertAddDist")) && void 0 !== LO ? LO : dO[1], aO),
+          onChange: OO => {
+            HO("chunkVertAddDist", OO, WO.toSave(OO, aO, dO)), aE.l.Bh("updatedChunkLoadDist")
           },
-          circleInfoText: fY("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: VO("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, mY.jsx)(KQ.c, {
-          label: fY("settingsMenu:chunkFadeIn"),
-          checked: CY.chunkFadeIn,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              chunkFadeIn: YY
+        }), (0, fO.jsx)(Dy.d, {
+          label: VO("settingsMenu:chunkFadeIn"),
+          checked: tO.chunkFadeIn,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              chunkFadeIn: OO
             })
           },
-          circleInfoText: fY("settingsMenu:chunkFadeInInfo")
-        }), eQ.devTools.supports("chunkBorders") && (0, mY.jsx)(KQ.c, {
-          label: fY("settingsMenu:showChunkBorders"),
-          checked: CY.showChunkBorders,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              showChunkBorders: YY
+          circleInfoText: VO("settingsMenu:chunkFadeInInfo")
+        }), Uy.devTools.supports("chunkBorders") && (0, fO.jsx)(Dy.d, {
+          label: VO("settingsMenu:showChunkBorders"),
+          checked: tO.showChunkBorders,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              showChunkBorders: OO
             })
           },
-          circleInfoText: fY("settingsMenu:showChunkBordersInfo")
-        }), (0, mY.jsx)(KQ.c, {
-          label: fY(iY),
-          checked: CY.enableLighting,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              enableLighting: YY
+          circleInfoText: VO("settingsMenu:showChunkBordersInfo")
+        }), (0, fO.jsx)(Dy.d, {
+          label: VO(iO),
+          checked: tO.enableLighting,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              enableLighting: OO
             })
           },
-          disabled: zY
-        }), (0, mY.jsxs)("div", {
+          disabled: oO
+        }), (0, fO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, mY.jsx)(KQ.c, {
-            label: fY(UY),
-            checked: CY.showFog,
-            onClick: YY => {
-              vY.d.setClientEscMenuOptions({
-                showFog: YY
+          children: [(0, fO.jsx)(Dy.d, {
+            label: VO(NO),
+            checked: tO.showFog,
+            onClick: OO => {
+              zO.e.setClientEscMenuOptions({
+                showFog: OO
               })
             },
-            disabled: EY,
-            className: DY()({
-              SettingBoxWarning: RY
+            disabled: xO,
+            className: RO()({
+              SettingBoxWarning: AO
             })
-          }), (0, mY.jsx)(KQ.k, {
-            name: fY("settingsMenu:fogChunkDistance"),
-            min: BY[0],
-            max: tb.f.maxChunkHorizAddDistance,
+          }), (0, fO.jsx)(Dy.i, {
+            name: VO("settingsMenu:fogChunkDistance"),
+            min: dO[0],
+            max: qE.i.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (qY = CY.fogChunkDistance) && void 0 !== qY ? qY : BY[0],
-            onChange: YY => {
-              vY.d.setClientEscMenuOptions({
-                fogChunkDistance: YY
-              }), nb.n.Rp("fogChunkDistanceChanged", YY)
+            initValue: null !== (nO = tO.fogChunkDistance) && void 0 !== nO ? nO : dO[0],
+            onChange: OO => {
+              zO.e.setClientEscMenuOptions({
+                fogChunkDistance: OO
+              }), aE.l.Bh("fogChunkDistanceChanged", OO)
             },
-            circleInfoText: fY("settingsMenu:fogChunkDistanceInfo"),
-            disabled: EY || !1 === VY("showFog"),
-            className: DY()({
-              SettingBoxWarning: RY
+            circleInfoText: VO("settingsMenu:fogChunkDistanceInfo"),
+            disabled: xO || !1 === BO("showFog"),
+            className: RO()({
+              SettingBoxWarning: AO
             })
-          }), RY && (0, mY.jsx)("div", {
+          }), AO && (0, fO.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: fY("settingsMenu:fogChunkDistanceInfo")
+            children: VO("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), (0, mY.jsx)(Mb.d, {}), (0, mY.jsx)(KQ.c, {
-          label: fY("settingsMenu:disableViewBobbing"),
-          checked: CY.disableBobbing,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              disableBobbing: YY
+        }), (0, fO.jsx)(CE.e, {}), (0, fO.jsx)(Dy.d, {
+          label: VO("settingsMenu:disableViewBobbing"),
+          checked: tO.disableBobbing,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              disableBobbing: OO
             })
           },
-          circleInfoText: fY("settingsMenu:disableViewBobbingInfo")
-        }), (0, mY.jsx)(KQ.c, {
-          label: fY("settingsMenu:antiAliasing"),
-          checked: CY.antiAliasing,
-          onClick: YY => {
-            uY({
-              antiAliasing: YY
-            }), (0, Rb.k)("antiAliasing"), vY.d.setClientEscMenuOptions({
-              antiAliasing: YY
+          circleInfoText: VO("settingsMenu:disableViewBobbingInfo")
+        }), (0, fO.jsx)(Dy.d, {
+          label: VO("settingsMenu:antiAliasing"),
+          checked: tO.antiAliasing,
+          onClick: OO => {
+            lO({
+              antiAliasing: OO
+            }), (0, AE.i)("antiAliasing"), zO.e.setClientEscMenuOptions({
+              antiAliasing: OO
             })
           },
-          circleInfoText: fY("settingsMenu:antiAliasingInfo")
-        }), (0, mY.jsx)(Tb.e, {}), (0, mY.jsx)(KQ.c, {
-          label: fY("settingsMenu:pixelSmoothing"),
-          checked: CY.pixelSmoothing,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              pixelSmoothing: YY
+          circleInfoText: VO("settingsMenu:antiAliasingInfo")
+        }), (0, fO.jsx)(WE.e, {}), (0, fO.jsx)(Dy.d, {
+          label: VO("settingsMenu:pixelSmoothing"),
+          checked: tO.pixelSmoothing,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              pixelSmoothing: OO
             })
           },
-          circleInfoText: fY("settingsMenu:pixelSmoothingInfo")
-        }), (0, mY.jsx)(KQ.c, {
-          label: fY("settingsMenu:distantNametags"),
-          checked: (0, Sb.c)(),
-          onClick: YY => {
-            vY.d.set({
-              showDistantNametags: YY
+          circleInfoText: VO("settingsMenu:pixelSmoothingInfo")
+        }), (0, fO.jsx)(Dy.d, {
+          label: VO("settingsMenu:distantNametags"),
+          checked: (0, eE.b)(),
+          onClick: OO => {
+            zO.e.set({
+              showDistantNametags: OO
             })
           },
-          circleInfoText: fY("settingsMenu:distantNametagsInfo")
-        }), (0, mY.jsx)(KQ.c, {
-          label: fY(dY.translationKey),
-          checked: dY.checked,
-          onClick: YY => {
-            uY({
-              useWebGpu: YY
-            }), vY.d.setWebGpuSettingByToggle(YY)
+          circleInfoText: VO("settingsMenu:distantNametagsInfo")
+        }), (0, fO.jsx)(Dy.d, {
+          label: VO(jO.translationKey),
+          checked: jO.checked,
+          onClick: OO => {
+            lO({
+              useWebGpu: OO
+            }), zO.e.setWebGpuSettingByToggle(OO)
           },
-          circleInfoText: fY("settingsMenu:newWebGpuInfo"),
-          disabled: dY.disabled
+          circleInfoText: VO("settingsMenu:newWebGpuInfo"),
+          disabled: jO.disabled
         })]
       })
     }
-    var bl = bY(6617),
-      ll = (bY(12031), bY(2520)),
-      Hl = bY(2525),
-      vl = bY(781),
-      ql = bY(978),
-      Bl = bY(2528),
-      Vl = bY(2532),
-      yl = bY(12034),
-      pl = bY(12039),
-      Zl = bY(12042),
-      fl = bY(12047),
-      Cl = bY(12054),
-      ol = bY(12065),
-      Fl = bY(12532);
+    var Ek = EO(6435),
+      kk = (EO(11779), EO(2407)),
+      Lk = EO(2411),
+      zk = EO(718),
+      nk = EO(860),
+      dk = EO(2417),
+      Bk = EO(2423),
+      Hk = EO(11784),
+      Qk = EO(11792),
+      hk = EO(11797),
+      Vk = EO(11804),
+      tk = EO(11818),
+      gk = EO(11833),
+      wk = EO(12290);
 
-    function xl() {
-      var YY, QY, bY, lY;
-      const HY = (0, Fl.i)(),
-        vY = (0, Fl.c)();
-      return (0, mY.jsx)(ol.e, {
+    function bk() {
+      var OO, yO, EO, kO;
+      const LO = (0, wk.h)(),
+        zO = (0, wk.c)();
+      return (0, fO.jsx)(gk.f, {
         legacyRow: {
-          rowIcons: HY,
+          rowIcons: LO,
           pinnedIcons: {
-            rightOfCamera: null !== (YY = null === (QY = vY.rightOfCamera) || void 0 === QY ? void 0 : QY.icon) && void 0 !== YY ? YY : null,
-            leftEnd: null !== (bY = null === (lY = vY.leftEnd) || void 0 === lY ? void 0 : lY.icon) && void 0 !== bY ? bY : null
+            rightOfCamera: null !== (OO = null === (yO = zO.rightOfCamera) || void 0 === yO ? void 0 : yO.icon) && void 0 !== OO ? OO : null,
+            leftEnd: null !== (EO = null === (kO = zO.leftEnd) || void 0 === kO ? void 0 : kO.icon) && void 0 !== EO ? EO : null
           }
         }
       })
     }
-    const Kl = [function() {
-      return (0, mY.jsx)(ol.c, {
-        Editor: xl
+    const Dk = [function() {
+      return (0, fO.jsx)(gk.d, {
+        Editor: bk
       })
-    }, fl.e, Zl.e, function() {
-      return (0, mY.jsx)(pl.c, {})
-    }, Cl.b];
+    }, Vk.c, hk.c, function() {
+      return (0, fO.jsx)(Qk.c, {})
+    }, tk.c];
 
-    function el() {
-      return (0, mY.jsx)(mY.Fragment, {
-        children: Kl.map(((YY, QY) => (0, mY.jsx)(YY, {}, QY)))
+    function Uk() {
+      return (0, fO.jsx)(fO.Fragment, {
+        children: Dk.map(((OO, yO) => (0, fO.jsx)(OO, {}, yO)))
       })
     }
-    var Dl = bY(12153),
-      Gl = bY(6496);
+    var Rk = EO(11898),
+      Kk = EO(6311);
 
-    function Al() {
+    function ck() {
       const {
-        t: YY
-      } = (0, ZY.B)(), {
-        isTouchScreen: QY,
-        clientEscMenuOptions: bY,
-        gameState: HY
-      } = (0, vY.o)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), BY = (0, pQ.k)("ezBridging"), VY = (0, pQ.k)("ezTowering"), yY = "inGame" !== HY || !0 === BY, pY = (0, ql.f)(), fY = null !== pY && ("inGame" !== HY || !0 === VY), [, CY] = (0, lY.useReducer)((YY => YY + 1), 0), oY = (0, yl.g)(), [FY, xY] = (0, lY.useState)(Gl.g);
-      return (0, mY.jsxs)("div", {
+        t: OO
+      } = (0, hO.B)(), {
+        isTouchScreen: yO,
+        clientEscMenuOptions: EO,
+        gameState: LO
+      } = (0, zO.r)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), dO = (0, Qy.k)("ezBridging"), BO = (0, Qy.k)("ezTowering"), HO = "inGame" !== LO || !0 === dO, QO = (0, nk.g)(), VO = null !== QO && ("inGame" !== LO || !0 === BO), [, tO] = (0, kO.useReducer)((OO => OO + 1), 0), gO = (0, Hk.c)(), [wO, bO] = (0, kO.useState)(Kk.d);
+      return (0, fO.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [oY && (0, mY.jsxs)("div", {
+        children: [gO && (0, fO.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, mY.jsx)("div", {
-            children: YY("controller:settingsControlsNote")
-          }), (0, mY.jsx)(qY.Y, {
+          children: [(0, fO.jsx)("div", {
+            children: OO("controller:settingsControlsNote")
+          }), (0, fO.jsx)(nO.X, {
             onClick: () => {
-              vY.d.set({
+              zO.e.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: YY("controller:settingsOpenController")
+            children: OO("controller:settingsOpenController")
           })]
-        }), (0, OY.isTouchscreen)() && !(0, OY.isMobile)() ? (0, mY.jsx)(mY.Fragment, {
-          children: (0, mY.jsx)(KQ.c, {
-            label: YY("settingsMenu:useTouchControls"),
-            checked: FY,
-            onClick: YY => {
-              (0, Gl.d)(YY), xY(YY)
+        }), (0, TO.isTouchscreen)() && !(0, TO.isMobile)() ? (0, fO.jsx)(fO.Fragment, {
+          children: (0, fO.jsx)(Dy.d, {
+            label: OO("settingsMenu:useTouchControls"),
+            checked: wO,
+            onClick: OO => {
+              (0, Kk.b)(OO), bO(OO)
             }
           })
-        }) : null, QY && (0, mY.jsx)(el, {}), (QY || oY) && (0, mY.jsx)(Dl.e, {}), yY && (0, mY.jsx)(KQ.c, {
-          label: YY("settingsMenu:ezBridging"),
-          checked: bY.ezBridging,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              ezBridging: YY
+        }) : null, yO && (0, fO.jsx)(Uk, {}), (yO || gO) && (0, fO.jsx)(Rk.e, {}), HO && (0, fO.jsx)(Dy.d, {
+          label: OO("settingsMenu:ezBridging"),
+          checked: EO.ezBridging,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              ezBridging: OO
             })
           },
-          circleInfoText: YY("settingsMenu:ezBridgingInfo")
-        }), fY && (0, mY.jsx)(KQ.c, {
-          label: YY("settingsMenu:ezTowering"),
-          checked: bY.ezTowering,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              ezTowering: YY
+          circleInfoText: OO("settingsMenu:ezBridgingInfo")
+        }), VO && (0, fO.jsx)(Dy.d, {
+          label: OO("settingsMenu:ezTowering"),
+          checked: EO.ezTowering,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              ezTowering: OO
             })
           },
-          circleInfoText: YY("jump" === pY ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, mY.jsx)(KQ.c, {
-          label: YY("settingsMenu:crouchToggle"),
-          checked: bY.crouchIsToggle,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              crouchIsToggle: YY
+          circleInfoText: OO("jump" === QO ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, fO.jsx)(Dy.d, {
+          label: OO("settingsMenu:crouchToggle"),
+          checked: EO.crouchIsToggle,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              crouchIsToggle: OO
             })
           },
-          circleInfoText: YY("settingsMenu:crouchToggleInfo")
-        }), (0, mY.jsx)(KQ.c, {
-          label: YY("settingsMenu:hideUiToggle"),
-          checked: bY.hideUiIsToggle,
-          onClick: YY => {
-            vY.d.setClientEscMenuOptions({
-              hideUiIsToggle: YY
+          circleInfoText: OO("settingsMenu:crouchToggleInfo")
+        }), (0, fO.jsx)(Dy.d, {
+          label: OO("settingsMenu:hideUiToggle"),
+          checked: EO.hideUiIsToggle,
+          onClick: OO => {
+            zO.e.setClientEscMenuOptions({
+              hideUiIsToggle: OO
             })
           },
-          circleInfoText: YY("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, vl.c)() && (0, mY.jsx)(KQ.k, {
-          name: YY("settingsMenu:touchscreenSensitivity"),
+          circleInfoText: OO("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, zk.d)() && (0, fO.jsx)(Dy.i, {
+          name: OO("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: bY.touchscreenSensitivity,
-          onChange: YY => {
-            vY.d.setClientEscMenuOptions({
-              touchscreenSensitivity: YY
+          initValue: EO.touchscreenSensitivity,
+          onChange: OO => {
+            zO.e.setClientEscMenuOptions({
+              touchscreenSensitivity: OO
             })
           }
-        }), !(0, OY.isMobile)() && (0, mY.jsx)(KQ.k, {
-          name: YY("settingsMenu:mouseSensitivity"),
+        }), !(0, TO.isMobile)() && (0, fO.jsx)(Dy.i, {
+          name: OO("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: bY.mouseSensitivity,
-          onChange: YY => {
-            vY.d.setClientEscMenuOptions({
-              mouseSensitivity: YY
+          initValue: EO.mouseSensitivity,
+          onChange: OO => {
+            zO.e.setClientEscMenuOptions({
+              mouseSensitivity: OO
             })
           }
-        }), !(0, OY.isMobile)() && (0, mY.jsxs)("div", {
+        }), !(0, TO.isMobile)() && (0, fO.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, mY.jsx)("div", {
+          children: [(0, fO.jsx)("div", {
             className: "SliderText",
-            children: YY("settingsMenu:keyBindings")
-          }), ll.g.map((QY => (0, mY.jsx)(Ll, {
-            title: YY(QY.name.translationKey, QY.name.params),
-            defaultOpen: ll.h.has(QY.id),
-            children: QY.actions.map((YY => (0, mY.jsx)(ml, {
-              noaAction: YY,
-              forceUpdate: CY,
-              clashesWith: QY.clashesWith,
-              showPadGlyph: oY
-            }, YY)))
-          }, QY.name.translationKey))), (0, mY.jsx)(qY.R, {
+            children: OO("settingsMenu:keyBindings")
+          }), kk.f.map((yO => (0, fO.jsx)(Fk, {
+            title: OO(yO.name.translationKey, yO.name.params),
+            defaultOpen: kk.h.has(yO.id),
+            children: yO.actions.map((OO => (0, fO.jsx)(fk, {
+              noaAction: OO,
+              forceUpdate: tO,
+              clashesWith: yO.clashesWith,
+              showPadGlyph: gO
+            }, OO)))
+          }, yO.name.translationKey))), (0, fO.jsx)(nO.N, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, ll.G)(), CY()
+              (0, kk.F)(), tO()
             },
-            children: YY("controls:resetBindings")
+            children: OO("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function Ll(YY) {
+    function Fk(OO) {
       let {
-        title: QY,
-        defaultOpen: bY,
-        children: HY
-      } = YY;
-      const [vY, qY] = (0, lY.useState)(bY);
-      return (0, mY.jsxs)("div", {
-        className: DY()("ControlsSection", {
-          Collapsed: !vY
+        title: yO,
+        defaultOpen: EO,
+        children: LO
+      } = OO;
+      const [zO, nO] = (0, kO.useState)(EO);
+      return (0, fO.jsxs)("div", {
+        className: RO()("ControlsSection", {
+          Collapsed: !zO
         }),
-        children: [(0, mY.jsxs)("div", {
+        children: [(0, fO.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            qY(!vY)
+            nO(!zO)
           },
-          children: [(0, mY.jsx)("div", {
+          children: [(0, fO.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: QY
-          }), (0, mY.jsx)("div", {
+            children: yO
+          }), (0, fO.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), vY && (0, mY.jsx)("div", {
+        }), zO && (0, fO.jsx)("div", {
           className: "ControlsSectionRows",
-          children: HY
+          children: LO
         })]
       })
     }
 
-    function ml(YY) {
+    function fk(OO) {
       let {
-        noaAction: QY,
-        forceUpdate: bY,
-        clashesWith: HY,
-        showPadGlyph: vY
-      } = YY;
+        noaAction: yO,
+        forceUpdate: EO,
+        clashesWith: LO,
+        showPadGlyph: zO
+      } = OO;
       const {
-        t: BY
-      } = (0, ZY.B)(), VY = (0, Vl.e)(QY), [yY, pY] = (0, lY.useState)(!1), [fY, CY] = (0, lY.useState)("controls:clickToEnterNewBinding"), [oY, FY] = (0, lY.useState)(null), [xY, KY] = (0, lY.useState)(null), eY = (0, lY.useRef)(null);
-      (0, lY.useEffect)((() => {
-        yY && eY.current && eY.current.focus()
-      }), [yY]);
-      const GY = ll.v[QY].filter((YY => Hl.j[YY]));
-      let AY = null;
-      const LY = [],
-        PY = HY.flatMap((YY => {
-          var QY, bY;
-          return null !== (QY = null === (bY = ll.g.find((QY => QY.id === YY))) || void 0 === bY ? void 0 : bY.actions) && void 0 !== QY ? QY : []
+        t: dO
+      } = (0, hO.B)(), BO = (0, Bk.e)(yO), [HO, QO] = (0, kO.useState)(!1), [VO, tO] = (0, kO.useState)("controls:clickToEnterNewBinding"), [gO, wO] = (0, kO.useState)(null), [bO, DO] = (0, kO.useState)(null), UO = (0, kO.useRef)(null);
+      (0, kO.useEffect)((() => {
+        HO && UO.current && UO.current.focus()
+      }), [HO]);
+      const KO = kk.w[yO].filter((OO => Lk.i[OO]));
+      let cO = null;
+      const FO = [],
+        GO = LO.flatMap((OO => {
+          var yO, EO;
+          return null !== (yO = null === (EO = kk.f.find((yO => yO.id === OO))) || void 0 === EO ? void 0 : EO.actions) && void 0 !== yO ? yO : []
         }));
-      for (const lY of PY) {
-        if (lY === QY) continue;
-        const YY = ll.v[lY];
-        for (const QY of YY) GY.includes(QY) && LY.push(BY(ll.x[lY].translationKey, ll.x[lY].params))
+      for (const kO of GO) {
+        if (kO === yO) continue;
+        const OO = kk.w[kO];
+        for (const yO of OO) KO.includes(yO) && FO.push(dO(kk.x[kO].translationKey, kk.x[kO].params))
       }
-      LY.length > 0 && (AY = BY("controls:sharedBindingsWarning") + " ", AY += LY.join(", "));
-      const rY = () => {
-          pY(!1), FY(null), CY("controls:clickToEnterNewBinding"), KY(null)
+      FO.length > 0 && (cO = dO("controls:sharedBindingsWarning") + " ", cO += FO.join(", "));
+      const ZO = () => {
+          QO(!1), wO(null), tO("controls:clickToEnterNewBinding"), DO(null)
         },
-        jY = () => "BindingInput_" + QY;
-      return (0, mY.jsxs)(XQ.c, {
+        vO = () => "BindingInput_" + yO;
+      return (0, fO.jsxs)(ry.b, {
         level: 3,
         surface: "panel",
-        className: DY()("ControlRow", {
-          WarningBorder: null !== AY
+        className: RO()("ControlRow", {
+          WarningBorder: null !== cO
         }),
-        children: [(0, mY.jsxs)("div", {
+        children: [(0, fO.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, mY.jsxs)("div", {
+          children: [(0, fO.jsxs)("div", {
             className: "ControlName",
-            children: [BY(ll.x[QY].translationKey, ll.x[QY].params), vY && VY && (0, mY.jsx)(Bl.b, {
-              glyph: VY,
+            children: [dO(kk.x[yO].translationKey, kk.x[yO].params), zO && BO && (0, fO.jsx)(dk.b, {
+              glyph: BO,
               className: "ControlPadGlyph"
             })]
-          }), (0, mY.jsxs)("div", {
+          }), (0, fO.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, mY.jsxs)("div", {
+            children: [(0, fO.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [GY.map((YY => (0, mY.jsxs)("div", {
+              children: [KO.map((OO => (0, fO.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, mY.jsx)("div", {
-                  children: (0, ll.l)(YY)
-                }), (0, mY.jsx)("div", {
+                children: [(0, fO.jsx)("div", {
+                  children: (0, kk.n)(OO)
+                }), (0, fO.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const lY = (0, ll.B)(QY, YY);
-                    lY.isError() ? KY(lY.asError().message) : KY(null), bY()
+                    const kO = (0, kk.B)(yO, OO);
+                    kO.isError() ? DO(kO.asError().message) : DO(null), EO()
                   },
                   children: "\xd7"
                 })]
-              }, YY))), !yY && (0, mY.jsx)("div", {
+              }, OO))), !HO && (0, fO.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  pY(!0), KY(null)
+                  QO(!0), DO(null)
                 },
-                children: (0, mY.jsx)("div", {
+                children: (0, fO.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), yY && (0, mY.jsxs)("div", {
+            }), HO && (0, fO.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, mY.jsxs)("div", {
+              children: [(0, fO.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, mY.jsx)("div", {
+                children: [(0, fO.jsx)("div", {
                   className: "InputOverlay",
-                  children: oY ? (0, ll.l)(oY) : (0, mY.jsx)("div", {
+                  children: gO ? (0, kk.n)(gO) : (0, fO.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: BY(fY)
+                    children: dO(VO)
                   })
-                }), (0, mY.jsx)("input", {
-                  ref: eY,
-                  id: jY(),
+                }), (0, fO.jsx)("input", {
+                  ref: UO,
+                  id: vO(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: YY => {
-                    if ("Escape" === YY.code) return rY(), YY.preventDefault(), void YY.stopPropagation();
-                    const QY = YY.code;
-                    Hl.e.includes(QY) ? (KY(null), FY(QY)) : (KY("controls:keyIsReserved"), FY(null)), YY.preventDefault(), YY.stopPropagation()
+                  onKeyDown: OO => {
+                    if ("Escape" === OO.code) return ZO(), OO.preventDefault(), void OO.stopPropagation();
+                    const yO = OO.code;
+                    Lk.d.includes(yO) ? (DO(null), wO(yO)) : (DO("controls:keyIsReserved"), wO(null)), OO.preventDefault(), OO.stopPropagation()
                   },
-                  onMouseDown: YY => {
-                    const QY = "Mouse" + (YY.button + 1);
-                    document.activeElement && document.activeElement.id === jY() ? Hl.e.includes(QY) ? (KY(null), FY(QY)) : (KY("controls:keyIsReserved"), FY(null)) : CY("controls:enterNewBinding"), YY.stopPropagation()
+                  onMouseDown: OO => {
+                    const yO = "Mouse" + (OO.button + 1);
+                    document.activeElement && document.activeElement.id === vO() ? Lk.d.includes(yO) ? (DO(null), wO(yO)) : (DO("controls:keyIsReserved"), wO(null)) : tO("controls:enterNewBinding"), OO.stopPropagation()
                   },
                   onBlur: () => {
-                    CY("controls:clickToEnterNewBinding")
+                    tO("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, mY.jsx)(qY.e, {
-                onPointerDown: YY => {
-                  YY.preventDefault()
+              }), (0, fO.jsx)(nO.d, {
+                onPointerDown: OO => {
+                  OO.preventDefault()
                 },
                 onClick: () => {
-                  (0, ll.d)(QY, oY), bY(), rY()
+                  (0, kk.e)(yO, gO), EO(), ZO()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === oY,
-                children: BY("general:add")
-              }), (0, mY.jsx)("div", {
+                disabled: null === gO,
+                children: dO("general:add")
+              }), (0, fO.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  rY()
+                  ZO()
                 },
                 children: "\xd7"
               })]
-            }), xY && (0, mY.jsx)("div", {
+            }), bO && (0, fO.jsx)("div", {
               className: "ControlBindingError",
-              children: BY(xY)
+              children: dO(bO)
             })]
           })]
-        }), AY && (0, mY.jsx)("div", {
+        }), cO && (0, fO.jsx)("div", {
           className: "ControlRowWarning",
-          children: AY
+          children: cO
         })]
       })
     }
-    bY(38239);
-    var Pl = bY(38244),
-      rl = bY(38246),
-      jl = bY(38254),
-      cl = bY(38265),
-      hl = bY(38280),
-      wl = bY(38287),
-      dl = bY(38296);
-    let gl = "sky";
+    EO(37939);
+    var Gk = EO(37946),
+      Zk = EO(37952),
+      vk = EO(37966),
+      Jk = EO(37980),
+      pk = EO(37992),
+      mk = EO(37999),
+      jk = EO(38003);
+    let sk = "sky";
 
-    function zl(YY) {
+    function ik(OO) {
       let {
-        showing: QY
-      } = YY;
+        showing: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, ZY.B)(), {
-        isTouchScreen: HY,
-        gameState: BY,
-        clientEscMenuOptions: VY
-      } = (0, vY.o)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), yY = (0, dl.l)(), [pY, fY] = (0, lY.useState)(gl), CY = YY => {
-        gl = YY, fY(YY)
-      }, [oY, FY] = (0, lY.useState)(!1);
-      return (0, lY.useEffect)((() => {
-        QY || FY(!1)
-      }), [QY]), (0, mY.jsxs)("div", {
+        t: EO
+      } = (0, hO.B)(), {
+        isTouchScreen: LO,
+        gameState: dO,
+        clientEscMenuOptions: BO
+      } = (0, zO.r)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), HO = (0, jk.i)(), [QO, VO] = (0, kO.useState)(sk), tO = OO => {
+        sk = OO, VO(OO)
+      }, [gO, wO] = (0, kO.useState)(!1);
+      return (0, kO.useEffect)((() => {
+        yO || wO(!1)
+      }), [yO]), (0, fO.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, mY.jsx)("div", {
+        children: [(0, fO.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, mY.jsx)(hl.c, {
+          children: (0, fO.jsx)(pk.c, {
             className: "CrosshairPreviewStage",
-            settings: yY,
-            touch: HY,
-            backdrop: pY,
-            label: bY("crosshairSettings:preview"),
-            children: (0, mY.jsxs)("div", {
+            settings: HO,
+            touch: LO,
+            backdrop: QO,
+            label: EO("crosshairSettings:preview"),
+            children: (0, fO.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, mY.jsx)(cl.e, {
-                backdrop: pY,
-                onChange: CY
-              }), (0, mY.jsxs)(qY.Y, {
+              children: [(0, fO.jsx)(Jk.e, {
+                backdrop: QO,
+                onChange: tO
+              }), (0, fO.jsxs)(nO.X, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  FY(!0)
+                  wO(!0)
                 },
-                children: [(0, mY.jsx)(GY.e, {
+                children: [(0, fO.jsx)(KO.c, {
                   name: "expand"
-                }), " ", bY("crosshairSettings:fullScreen")]
+                }), " ", EO("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, mY.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "SettingBox",
-          children: (0, mY.jsx)(cl.i, {
-            settings: yY,
-            touch: HY,
-            backdrop: pY,
-            onChange: dl.e
+          children: (0, fO.jsx)(Jk.g, {
+            settings: HO,
+            touch: LO,
+            backdrop: QO,
+            onChange: jk.d
           })
-        }), (0, mY.jsx)(wl.d, {
-          settings: yY,
-          onChange: dl.e
-        }), HY && (0, mY.jsx)(pl.c, {
-          note: (0, Pl.e)(HY, VY.touchActionButtons) ? bY("crosshairSettings:touchNote") : void 0
-        }), (0, mY.jsx)(rl.e, {
-          settings: yY,
-          onChange: dl.e
-        }), oY && (0, mY.jsx)(jl.c, {
-          settings: yY,
-          touch: HY,
-          backdrop: pY,
-          onBackdrop: CY,
-          inGame: "inGame" === BY,
-          onChange: dl.e,
+        }), (0, fO.jsx)(mk.c, {
+          settings: HO,
+          onChange: jk.d
+        }), LO && (0, fO.jsx)(Qk.c, {
+          note: (0, Gk.g)(LO, BO.touchActionButtons) ? EO("crosshairSettings:touchNote") : void 0
+        }), (0, fO.jsx)(Zk.b, {
+          settings: HO,
+          onChange: jk.d
+        }), gO && (0, fO.jsx)(vk.d, {
+          settings: HO,
+          touch: LO,
+          backdrop: QO,
+          onBackdrop: tO,
+          inGame: "inGame" === dO,
+          onChange: jk.d,
           onClose: () => {
-            FY(!1)
+            wO(!1)
           }
         })]
       })
     }
-    var il = bY(1850),
-      ul = bY(7660),
-      Ol = bY(38302),
-      Wl = bY(1897),
-      tl = bY(2494);
-    const El = {
+    var lk = EO(1705),
+      Tk = EO(7470),
+      uk = EO(38012),
+      qk = EO(1759),
+      xk = EO(2382);
+    const Nk = {
       account: {
         icon: "fa-solid fa-user",
         displayName: "homePage:account"
@@ -1904,7 +1904,7 @@ export const modules = {
         displayName: "settingsMenu:graphics"
       },
       controls: {
-        icon: bY(4899).e,
+        icon: EO(4790).c,
         displayName: "settingsMenu:controls"
       },
       crosshair: {
@@ -1919,7 +1919,7 @@ export const modules = {
         icon: "fa-solid fa-folder-image",
         displayName: "settingsMenu:texturePack"
       },
-      Cf: {
+      fV: {
         icon: "fa-solid fa-sparkle",
         displayName: "settingsMenu:shaderPack"
       },
@@ -1949,1290 +1949,1290 @@ export const modules = {
       }
     };
 
-    function Ul() {
-      return Promise.all([bY.e(104), bY.e(176), bY.e(175), bY.e(171), bY.e(346)]).then((() => bY(44835))).then((YY => ({
-        default: YY.LegacyShaderPackCategory
-      })), (YY => (console.error("Failed to load the shader pack settings", YY), {
-        default: Nl
+    function Ik() {
+      return Promise.all([EO.e(104), EO.e(176), EO.e(175), EO.e(171), EO.e(346)]).then((() => EO(44490))).then((OO => ({
+        default: OO.LegacyShaderPackCategory
+      })), (OO => (console.error("Failed to load the shader pack settings", OO), {
+        default: Yk
       })))
     }
 
-    function Nl() {
+    function Yk() {
       const {
-        t: YY
-      } = (0, ZY.B)();
-      return (0, mY.jsx)("div", {
+        t: OO
+      } = (0, hO.B)();
+      return (0, fO.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: YY("shaderPack:tabLoadFailed")
+        children: OO("shaderPack:tabLoadFailed")
       })
     }
-    var Il = bY(898);
-    const sl = /party\s*voice/i;
-    let nl = !1;
+    var Xk = EO(803);
+    const ak = /party\s*voice/i;
+    let Ck = !1;
 
-    function Ml(YY) {
-      return Object.keys(YY).some((YY => YY.startsWith("__reactFiber$")))
+    function Pk(OO) {
+      return Object.keys(OO).some((OO => OO.startsWith("__reactFiber$")))
     }
-    const al = ".LegacyMenuSideBarBody, .MenuSideBarSection";
+    const rk = ".LegacyMenuSideBarBody, .MenuSideBarSection";
 
-    function Xl(YY) {
-      var QY;
-      return (null !== (QY = YY.textContent) && void 0 !== QY ? QY : "").replace(/\s+/g, " ").trim()
+    function Wk(OO) {
+      var yO;
+      return (null !== (yO = OO.textContent) && void 0 !== yO ? yO : "").replace(/\s+/g, " ").trim()
     }
 
-    function Tl(YY) {
-      for (const QY of function(YY) {
-          const QY = new Set;
-          for (const bY of YY.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) QY.add(bY);
-          for (const bY of [YY, ...YY.querySelectorAll(al)])
-            for (const YY of bY.children) QY.add(YY);
-          return [...QY]
-        }(YY))
-        if (!Ml(QY) || !QY.matches(al) && sl.test(Xl(QY))) return QY;
+    function Ak(OO) {
+      for (const yO of function(OO) {
+          const yO = new Set;
+          for (const EO of OO.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) yO.add(EO);
+          for (const EO of [OO, ...OO.querySelectorAll(rk)])
+            for (const OO of EO.children) yO.add(OO);
+          return [...yO]
+        }(OO))
+        if (!Pk(yO) || !yO.matches(rk) && ak.test(Wk(yO))) return yO;
       return null
     }
 
-    function Rl(YY) {
-      return YY.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function ek(OO) {
+      return OO.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const Sl = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const Sk = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function Jl(YY) {
-      const QY = document.createTreeWalker(YY, NodeFilter.SHOW_TEXT, {
-        acceptNode: YY => {
-          var QY, bY;
-          return Sl.has(null !== (QY = null === (bY = YY.parentElement) || void 0 === bY ? void 0 : bY.tagName.toUpperCase()) && void 0 !== QY ? QY : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function Mk(OO) {
+      const yO = document.createTreeWalker(OO, NodeFilter.SHOW_TEXT, {
+        acceptNode: OO => {
+          var yO, EO;
+          return Sk.has(null !== (yO = null === (EO = OO.parentElement) || void 0 === EO ? void 0 : EO.tagName.toUpperCase()) && void 0 !== yO ? yO : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let vY = QY.nextNode(); null !== vY; vY = QY.nextNode()) {
-        var bY;
-        const YY = (null !== (bY = vY.textContent) && void 0 !== bY ? bY : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== YY) {
-          var lY, HY;
-          return (null !== (lY = null === (HY = YY.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === HY ? void 0 : HY[0]) && void 0 !== lY ? lY : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let zO = yO.nextNode(); null !== zO; zO = yO.nextNode()) {
+        var EO;
+        const OO = (null !== (EO = zO.textContent) && void 0 !== EO ? EO : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== OO) {
+          var kO, LO;
+          return (null !== (kO = null === (LO = OO.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === LO ? void 0 : LO[0]) && void 0 !== kO ? kO : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function kl(YY, QY) {
-      const bY = Rl(QY).slice(0, 40) || "blank";
-      return `${(Rl(YY.toLowerCase())||"none").slice(0,Math.max(23,Il.bb-1-bY.length))}:${bY}`.slice(0, Il.bb)
+    function OL(OO, yO) {
+      const EO = ek(yO).slice(0, 40) || "blank";
+      return `${(ek(OO.toLowerCase())||"none").slice(0,Math.max(23,Xk.lb-1-EO.length))}:${EO}`.slice(0, Xk.lb)
     }
-    var YH = bY(38020),
-      QH = (bY(38320), bY(38012)),
-      bH = bY(2116),
-      lH = bY(4846),
-      HH = bY(38325),
-      vH = bY(38334),
-      qH = bY(38337),
-      BH = bY(38346);
+    var yL = EO(37701),
+      EL = (EO(38035), EO(37696)),
+      kL = EO(1986),
+      LL = EO(4740),
+      zL = EO(38037),
+      nL = EO(38039),
+      dL = EO(38048),
+      BL = EO(38056);
 
-    function VH(YY, QY, bY) {
-      return YY.attachmentsRefused && QY > 0 ? "feedback:sentWithoutAttachments" : YY.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : vH.s[bY]
+    function HL(OO, yO, EO) {
+      return OO.attachmentsRefused && yO > 0 ? "feedback:sentWithoutAttachments" : OO.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : nL.w[EO]
     }
 
-    function yH(YY) {
+    function QL(OO) {
       let {
-        shown: QY,
-        onSent: bY
-      } = YY;
+        shown: yO,
+        onSent: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, ZY.B)(), {
-        gameState: BY
-      } = (0, vY.o)(["gameState"]), VY = (0, QH.i)(), [yY] = (0, lY.useState)(HH.k), {
-        opened: pY
-      } = yY, [fY, CY] = (0, lY.useState)(pY.kind), [oY, FY] = (0, lY.useState)(pY.categories), [xY, KY] = (0, lY.useState)(pY.severities), [eY, DY] = (0, lY.useState)(pY.text), [GY, AY] = (0, lY.useState)(pY.game), [LY, PY] = (0, lY.useState)([]), [rY, jY] = (0, lY.useState)(!1), [cY, hY] = (0, lY.useState)(null), [wY, dY] = (0, lY.useState)(0), gY = (0, lY.useRef)(!0), zY = (0, lY.useRef)(QY);
-      zY.current = QY;
-      const iY = (0, lY.useRef)(!1),
-        uY = (0, lY.useRef)(pY);
-      uY.current = {
-        kind: fY,
-        categories: oY,
-        severities: xY,
-        text: eY,
-        game: GY
-      }, (0, lY.useEffect)((() => () => {
-        gY.current = !1, iY.current || (0, HH.m)(uY.current, yY)
-      }), [yY]);
-      const OY = "bug" === fY,
-        WY = oY[fY],
-        tY = xY[fY],
-        EY = eY.trim(),
-        UY = EY.length >= VY.minTextLength,
-        NY = null !== WY && UY && !rY,
-        IY = "inGame" !== BY,
-        sY = (0, qH.h)(),
-        nY = (0, vH.p)(VY),
-        MY = async () => {
-          if (null === WY || !NY) return;
-          jY(!0), hY(null);
-          const YY = GY.trim(),
-            QY = {
-              kind: fY,
-              category: WY,
-              ...null === tY ? {} : {
-                severity: tY
+        t: LO
+      } = (0, hO.B)(), {
+        gameState: dO
+      } = (0, zO.r)(["gameState"]), BO = (0, EL.o)(), [HO] = (0, kO.useState)(zL.f), {
+        opened: QO
+      } = HO, [VO, tO] = (0, kO.useState)(QO.kind), [gO, wO] = (0, kO.useState)(QO.categories), [bO, DO] = (0, kO.useState)(QO.severities), [UO, RO] = (0, kO.useState)(QO.text), [KO, cO] = (0, kO.useState)(QO.game), [FO, GO] = (0, kO.useState)([]), [ZO, vO] = (0, kO.useState)(!1), [JO, pO] = (0, kO.useState)(null), [mO, jO] = (0, kO.useState)(0), sO = (0, kO.useRef)(!0), oO = (0, kO.useRef)(yO);
+      oO.current = yO;
+      const iO = (0, kO.useRef)(!1),
+        lO = (0, kO.useRef)(QO);
+      lO.current = {
+        kind: VO,
+        categories: gO,
+        severities: bO,
+        text: UO,
+        game: KO
+      }, (0, kO.useEffect)((() => () => {
+        sO.current = !1, iO.current || (0, zL.j)(lO.current, HO)
+      }), [HO]);
+      const TO = "bug" === VO,
+        uO = gO[VO],
+        qO = bO[VO],
+        xO = UO.trim(),
+        NO = xO.length >= BO.minTextLength,
+        IO = null !== uO && NO && !ZO,
+        YO = "inGame" !== dO,
+        XO = (0, dL.d)(),
+        aO = (0, nL.p)(BO),
+        CO = async () => {
+          if (null === uO || !IO) return;
+          vO(!0), pO(null);
+          const OO = KO.trim(),
+            yO = {
+              kind: VO,
+              category: uO,
+              ...null === qO ? {} : {
+                severity: qO
               },
-              text: EY,
-              files: LY,
-              ...IY && "" !== YY ? {
-                game: YY
+              text: xO,
+              files: FO,
+              ...YO && "" !== OO ? {
+                game: OO
               } : {}
             },
-            lY = uY.current;
-          let HY;
-          iY.current = !0, (0, HH.n)(lY, yY.owner);
+            kO = lO.current;
+          let LO;
+          iO.current = !0, (0, zL.l)(kO, HO.owner);
           try {
-            HY = await (0, QH.r)(QY)
-          } catch (qY) {
-            console.warn("The feedback form's report threw", qY), HY = {
+            LO = await (0, EL.y)(yO)
+          } catch (nO) {
+            console.warn("The feedback form's report threw", nO), LO = {
               ok: !1,
               reason: "failed"
             }
           }
-          if (!0 === HY.ok) return (0, HH.d)(lY), bH.j.showMessage({
-            translationKey: VH(HY, LY.length, fY)
-          }), void bY();
-          if (!gY.current || !zY.current) {
-            const YY = "disabled" === HY.reason ? "feedback:disabled" : (0, HH.g)(lY) ? "feedback:failedKept" : "feedback:failed";
-            bH.j.showMessage({
-              translationKey: YY
+          if (!0 === LO.ok) return (0, zL.c)(kO), kL.k.showMessage({
+            translationKey: HL(LO, FO.length, VO)
+          }), void EO();
+          if (!sO.current || !oO.current) {
+            const OO = "disabled" === LO.reason ? "feedback:disabled" : (0, zL.d)(kO) ? "feedback:failedKept" : "feedback:failed";
+            kL.k.showMessage({
+              translationKey: OO
             })
           }
-          if (!gY.current) return;
-          const vY = function(YY, QY) {
-            switch (YY.reason) {
+          if (!sO.current) return;
+          const zO = function(OO, yO) {
+            switch (OO.reason) {
               case "rateLimited":
                 return "feedback:rateLimited";
               case "disabled":
                 return "feedback:disabled";
               case "refused":
-                return (0, vH.r)(YY.refusal, QY);
+                return (0, nL.s)(OO.refusal, yO);
               default:
                 return "feedback:failed"
             }
-          }(HY, VY);
-          iY.current = !1, jY(!1), hY(vY)
-        }, aY = OY ? QH.d.map((YY => ({
-          value: YY,
-          label: HY(vH.e[YY])
-        }))) : QH.e.map((YY => ({
-          value: YY,
-          label: HY(vH.k[YY])
+          }(LO, BO);
+          iO.current = !1, vO(!1), pO(zO)
+        }, PO = TO ? EL.g.map((OO => ({
+          value: OO,
+          label: LO(nL.d[OO])
+        }))) : EL.j.map((OO => ({
+          value: OO,
+          label: LO(nL.l[OO])
         })));
-      return (0, mY.jsxs)("div", {
+      return (0, fO.jsxs)("div", {
         className: "PlayerFeedbackForm",
-        children: [(0, mY.jsx)("fieldset", {
+        children: [(0, fO.jsx)("fieldset", {
           className: "PlayerFeedbackFieldset",
-          disabled: rY,
-          children: (0, mY.jsxs)("div", {
+          disabled: ZO,
+          children: (0, fO.jsxs)("div", {
             className: "PlayerFeedbackFields",
-            children: [(0, mY.jsx)("div", {
+            children: [(0, fO.jsx)("div", {
               className: "PlayerFeedbackRow",
-              children: (0, mY.jsx)(lH.e, {
+              children: (0, fO.jsx)(LL.c, {
                 className: "PlayerFeedbackKind",
-                ariaLabel: HY("feedback:title"),
-                options: QH.f.map((YY => ({
-                  value: YY,
-                  label: HY(vH.m[YY])
+                ariaLabel: LO("feedback:title"),
+                options: EL.l.map((OO => ({
+                  value: OO,
+                  label: LO(nL.o[OO])
                 }))),
-                value: fY,
-                onChange: CY
+                value: VO,
+                onChange: tO
               })
-            }), (0, mY.jsxs)("div", {
+            }), (0, fO.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: HY("feedback:type")
-              }), (0, mY.jsx)(Db.d, {
-                options: aY,
-                value: null !== WY && void 0 !== WY ? WY : "",
-                placeholder: HY("feedback:chooseType"),
-                disabled: rY,
+                children: LO("feedback:type")
+              }), (0, fO.jsx)(RE.c, {
+                options: PO,
+                value: null !== uO && void 0 !== uO ? uO : "",
+                placeholder: LO("feedback:chooseType"),
+                disabled: ZO,
                 revealOnOpen: !0,
                 keyboard: !0,
-                onChange: YY => {
-                  if (OY && "social" === YY.value) return dY(wY + 1), void(0, BH.e)(BY);
-                  FY(OY ? {
-                    ...oY,
-                    bug: YY.value
+                onChange: OO => {
+                  if (TO && "social" === OO.value) return jO(mO + 1), void(0, BL.d)(dO);
+                  wO(TO ? {
+                    ...gO,
+                    bug: OO.value
                   } : {
-                    ...oY,
-                    feedback: YY.value
+                    ...gO,
+                    feedback: OO.value
                   })
                 }
-              }, `${fY}-${wY}`)]
-            }), (0, mY.jsxs)("div", {
+              }, `${VO}-${mO}`)]
+            }), (0, fO.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: HY(vH.w[fY])
-              }), (0, mY.jsx)(lH.e, {
+                children: LO(nL.C[VO])
+              }), (0, fO.jsx)(LL.c, {
                 className: "PlayerFeedbackSeverity",
-                ariaLabel: HY(vH.w[fY]),
-                options: QH.k.map((YY => ({
-                  value: YY,
-                  label: HY(vH.u[fY][YY])
+                ariaLabel: LO(nL.C[VO]),
+                options: EL.q.map((OO => ({
+                  value: OO,
+                  label: LO(nL.y[VO][OO])
                 }))),
-                value: tY,
-                onChange: YY => {
-                  KY({
-                    ...xY,
-                    [fY]: YY
+                value: qO,
+                onChange: OO => {
+                  DO({
+                    ...bO,
+                    [VO]: OO
                   })
                 }
               })]
-            }), IY && (0, mY.jsxs)("div", {
+            }), YO && (0, fO.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: HY("general:game")
-              }), (0, mY.jsx)(FQ.b, {
+                children: LO("general:game")
+              }), (0, fO.jsx)(wy.d, {
                 className: "PlayerFeedbackGame",
                 maxLength: 40,
-                defaultValue: pY.game,
-                placeholderText: HY("feedback:gamePlaceholder"),
-                ariaLabel: HY("feedback:gamePlaceholder"),
-                onValueChange: AY
+                defaultValue: QO.game,
+                placeholderText: LO("feedback:gamePlaceholder"),
+                ariaLabel: LO("feedback:gamePlaceholder"),
+                onValueChange: cO
               })]
-            }), (0, mY.jsx)(FQ.b, {
+            }), (0, fO.jsx)(wy.d, {
               className: "PlayerFeedbackText",
               useTextarea: !0,
-              maxLength: VY.maxTextLength,
-              defaultValue: pY.text,
-              placeholderText: HY(vH.h[fY]),
-              ariaLabel: HY(vH.h[fY]),
-              onValueChange: DY
-            }), (0, mY.jsxs)("div", {
+              maxLength: BO.maxTextLength,
+              defaultValue: QO.text,
+              placeholderText: LO(nL.h[VO]),
+              ariaLabel: LO(nL.h[VO]),
+              onValueChange: RO
+            }), (0, fO.jsxs)("div", {
               className: "PlayerFeedbackUnderText",
-              children: [(0, mY.jsxs)("div", {
+              children: [(0, fO.jsxs)("div", {
                 className: "PlayerFeedbackHint",
-                children: [!UY && HY("feedback:tooShort", nY), UY && null === WY && HY("feedback:chooseTypeToSend")]
-              }), (0, mY.jsx)("div", {
+                children: [!NO && LO("feedback:tooShort", aO), NO && null === uO && LO("feedback:chooseTypeToSend")]
+              }), (0, fO.jsx)("div", {
                 className: "PlayerFeedbackCount",
-                children: `${eY.length} / ${VY.maxTextLength}`
+                children: `${UO.length} / ${BO.maxTextLength}`
               })]
-            }), sY && (0, mY.jsx)(qH.e, {
-              files: LY,
-              onChange: PY,
-              limits: VY,
-              disabled: rY
-            }), OY && (0, mY.jsx)("div", {
+            }), XO && (0, fO.jsx)(dL.c, {
+              files: FO,
+              onChange: GO,
+              limits: BO,
+              disabled: ZO
+            }), TO && (0, fO.jsx)("div", {
               className: "PlayerFeedbackHint",
-              children: HY("feedback:playerReportNote")
+              children: LO("feedback:playerReportNote")
             })]
           })
-        }), null !== cY && (0, mY.jsx)("div", {
+        }), null !== JO && (0, fO.jsx)("div", {
           className: "PlayerFeedbackError",
           role: "alert",
-          children: HY(cY, nY)
-        }), (0, mY.jsx)("div", {
+          children: LO(JO, aO)
+        }), (0, fO.jsx)("div", {
           className: "PlayerFeedbackActions",
-          children: (0, mY.jsx)(qY.e, {
+          children: (0, fO.jsx)(nO.d, {
             className: "PlayerFeedbackSend",
             onClick: () => {
-              MY()
+              CO()
             },
-            disabled: !NY,
-            loading: rY,
-            children: HY("feedback:send")
+            disabled: !IO,
+            loading: ZO,
+            children: LO("feedback:send")
           })
         })]
       })
     }
 
-    function pH(YY) {
+    function hL(OO) {
       let {
-        showing: QY
-      } = YY;
-      const [bY, HY] = (0, lY.useState)(0);
-      return (0, lY.useEffect)((() => {
-        QY && (0, YH.c)()
-      }), [QY]), (0, mY.jsx)("div", {
+        showing: yO
+      } = OO;
+      const [EO, LO] = (0, kO.useState)(0);
+      return (0, kO.useEffect)((() => {
+        yO && (0, yL.b)()
+      }), [yO]), (0, fO.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, mY.jsx)(yH, {
-          shown: QY,
+        children: (0, fO.jsx)(QL, {
+          shown: yO,
           onSent: () => {
-            HY((YY => YY + 1))
+            LO((OO => OO + 1))
           }
-        }, bY)
+        }, EO)
       })
     }
-    var ZH = bY(38008);
-    const fH = (0, lY.lazy)((() => bY.e(339).then((() => bY(43691))).then((YY => ({
-        default: YY.BloxdInformation
+    var VL = EO(37688);
+    const tL = (0, kO.lazy)((() => EO.e(339).then((() => EO(43385))).then((OO => ({
+        default: OO.BloxdInformation
       }))))),
-      CH = (0, lY.lazy)(Ul);
+      gL = (0, kO.lazy)(Ik);
 
-    function oH(YY) {
-      return YY ? "general" : "account"
+    function wL(OO) {
+      return OO ? "general" : "account"
     }
-    const FH = new Map,
-      xH = (0, lY.memo)((function(YY) {
+    const bL = new Map,
+      DL = (0, kO.memo)((function(OO) {
         let {
-          show: QY,
-          setBeforeResumeCallback: bY
-        } = YY;
-        (0, ZQ.c)();
+          show: yO,
+          setBeforeResumeCallback: EO
+        } = OO;
+        (0, hy.c)();
         const {
-          gameState: HY,
-          openSettingsCategory: BY
-        } = (0, vY.o)(["gameState", "openSettingsCategory"]), {
-          userContext: VY
-        } = (0, WY.c)(), {
-          t: yY
-        } = (0, ZY.B)(), pY = (0, VQ.c)(), CY = (0, ZH.e)(), oY = (0, pQ.k)("minChunkAddDist"), xY = "inGame" === HY, [KY, eY] = (0, lY.useState)(oH(xY)), [DY, AY] = (0, lY.useState)(null), [LY, PY] = (0, lY.useState)([]), rY = (0, lY.useRef)(function() {
-          const YY = new Date,
-            QY = 6 * (YY.getMonth() + YY.getDate()) % FY.z.length;
-          return [...FY.z, ...FY.z].slice(QY, QY + 6)
-        }()), jY = (0, lY.useRef)(null), cY = (0, lY.useRef)(null), hY = (0, Wl.f)(il.l, (0, il.d)()), wY = Object.keys(El).filter((YY => {
-          switch (YY) {
+          gameState: LO,
+          openSettingsCategory: dO
+        } = (0, zO.r)(["gameState", "openSettingsCategory"]), {
+          userContext: BO
+        } = (0, uO.d)(), {
+          t: HO
+        } = (0, hO.B)(), QO = (0, By.d)(), tO = (0, VL.d)(), gO = (0, Qy.k)("minChunkAddDist"), bO = "inGame" === LO, [DO, UO] = (0, kO.useState)(wL(bO)), [RO, cO] = (0, kO.useState)(null), [FO, GO] = (0, kO.useState)([]), ZO = (0, kO.useRef)(function() {
+          const OO = new Date,
+            yO = 6 * (OO.getMonth() + OO.getDate()) % wO.x.length;
+          return [...wO.x, ...wO.x].slice(yO, yO + 6)
+        }()), vO = (0, kO.useRef)(null), JO = (0, kO.useRef)(null), pO = (0, qk.k)(lk.f, (0, lk.d)()), mO = Object.keys(Nk).filter((OO => {
+          switch (OO) {
             case "replayViewer":
-              return xY;
+              return bO;
             case "developerTools":
-              return (0, yQ.d)(VY);
+              return (0, Hy.e)(BO);
             case "texturePack":
-              return OY.featureFlags.settings.canChangeTexturePack;
-            case "Cf":
-              return OY.featureFlags.settings.canUseShaderPacks;
+              return TO.featureFlags.settings.canChangeTexturePack;
+            case "fV":
+              return TO.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return OY.featureFlags.useSocialFeatures || null !== VY.dailyDrop;
+              return TO.featureFlags.useSocialFeatures || null !== BO.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== fY.siteUsed;
+              return "crazygames" !== VO.siteUsed;
             case "controller":
-              return OY.featureFlags.useControllerSupport && (hY || "controller" === KY);
+              return TO.featureFlags.useControllerSupport && (pO || "controller" === DO);
             case "feedback":
-              return CY;
+              return tO;
             default:
               return !0
           }
         }));
-        (0, Wl.e)("toggleFullCoordinateOverlay", (() => {
-          const YY = (0, Xb.f)("showCoordinates") && (0, Xb.f)("showChunkCoordinates") && (0, Xb.f)("showFPS");
-          (0, Xb.j)("showCoordinates", !YY), (0, Xb.j)("showChunkCoordinates", !YY), (0, Xb.j)("showFPS", !YY), pY()
-        })), (0, Wl.e)("updatedChunkLoadDist", (() => {
-          pY()
-        })), (0, lY.useEffect)((() => {
-          if (AY(null), null === vY.d.get("openSettingsCategory")) {
-            const YY = (0, dY.k)() ? FH.get(xY) : void 0;
-            eY(YY && wY.includes(YY) ? YY : oH(xY))
+        (0, qk.g)("toggleFullCoordinateOverlay", (() => {
+          const OO = (0, rE.f)("showCoordinates") && (0, rE.f)("showChunkCoordinates") && (0, rE.f)("showFPS");
+          (0, rE.l)("showCoordinates", !OO), (0, rE.l)("showChunkCoordinates", !OO), (0, rE.l)("showFPS", !OO), QO()
+        })), (0, qk.g)("updatedChunkLoadDist", (() => {
+          QO()
+        })), (0, kO.useEffect)((() => {
+          if (cO(null), null === zO.e.get("openSettingsCategory")) {
+            const OO = (0, jO.k)() ? bL.get(bO) : void 0;
+            UO(OO && mO.includes(OO) ? OO : wL(bO))
           }
-        }), [QY]), (0, lY.useEffect)((() => {
-          if (QY && cY.current) return function(YY) {
-            if (nl) return () => {};
-            let QY = null,
-              bY = null;
-            const lY = () => {
-                var YY;
-                null !== bY && (clearTimeout(bY), bY = null), null === (YY = QY) || void 0 === YY || YY.disconnect(), QY = null
+        }), [yO]), (0, kO.useEffect)((() => {
+          if (yO && JO.current) return function(OO) {
+            if (Ck) return () => {};
+            let yO = null,
+              EO = null;
+            const kO = () => {
+                var OO;
+                null !== EO && (clearTimeout(EO), EO = null), null === (OO = yO) || void 0 === OO || OO.disconnect(), yO = null
               },
-              HY = () => {
-                const QY = Tl(YY);
-                null !== QY && (nl = !0, lY(), (0, MY.reportAnalyticsClick)({
+              LO = () => {
+                const yO = Ak(OO);
+                null !== yO && (Ck = !0, kO(), (0, CO.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: kl(window.location.hostname, Jl(QY))
+                  value: OL(window.location.hostname, Mk(yO))
                 }))
               };
-            return bY = setTimeout((() => {
-              bY = null, HY(), nl || (QY = new MutationObserver(HY), QY.observe(YY, {
+            return EO = setTimeout((() => {
+              EO = null, LO(), Ck || (yO = new MutationObserver(LO), yO.observe(OO, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), lY
-          }(cY.current)
-        }), [QY]), (0, lY.useEffect)((() => {
-          null !== BY && (eY(BY), FH.set(xY, BY), vY.d.set({
+            }), 2e3), kO
+          }(JO.current)
+        }), [yO]), (0, kO.useEffect)((() => {
+          null !== dO && (UO(dO), bL.set(bO, dO), zO.e.set({
             openSettingsCategory: null
           }))
-        }), [BY, xY]), (0, lY.useLayoutEffect)((() => {
-          jY.current && (jY.current.scrollTop = 0)
-        }), [KY, QY]), (0, lY.useEffect)((() => {
-          "updateLog" === KY && (0, oQ.c)().then(PY)
-        }), [KY]), (0, lY.useEffect)((() => {
-          if ((0, sb.E)(oY)) return;
-          const [YY, QY] = (0, bl.h)(), [bY, lY] = (0, Wb.d)(oY), HY = (0, tl.g)(oY[0], YY, bY), vY = (0, tl.g)(oY[1], QY, lY);
-          fQ.gameBridge.send("setChunkAddDistance", {
-            horizontal: HY,
-            vertical: vY
+        }), [dO, bO]), (0, kO.useLayoutEffect)((() => {
+          vO.current && (vO.current.scrollTop = 0)
+        }), [DO, yO]), (0, kO.useEffect)((() => {
+          "updateLog" === DO && (0, gy.c)().then(GO)
+        }), [DO]), (0, kO.useEffect)((() => {
+          if ((0, XE.C)(gO)) return;
+          const [OO, yO] = (0, Ek.g)(), [EO, kO] = (0, uE.c)(gO), LO = (0, xk.c)(gO[0], OO, EO), zO = (0, xk.c)(gO[1], yO, kO);
+          Vy.gameBridge.send("setChunkAddDistance", {
+            horizontal: LO,
+            vertical: zO
           })
-        }), [oY]);
-        const gY = (0, lY.useCallback)((async () => {
-          DY && (await DY(), AY(null))
-        }), [DY]);
+        }), [gO]);
+        const sO = (0, kO.useCallback)((async () => {
+          RO && (await RO(), cO(null))
+        }), [RO]);
 
-        function zY() {
-          lQ.c.close()
+        function oO() {
+          ky.c.close()
         }
-        return (0, lY.useEffect)((() => {
-          bY((() => gY))
-        }), [gY, bY]), (0, mY.jsxs)("div", {
+        return (0, kO.useEffect)((() => {
+          EO((() => sO))
+        }), [sO, EO]), (0, fO.jsxs)("div", {
           className: "LegacySettingsMenu Menu",
-          style: QY ? {} : {
+          style: yO ? {} : {
             display: "none"
           },
-          children: [(0, mY.jsx)(BQ, {
-            columnRef: cY,
-            shown: QY,
-            items: wY.map((YY => {
-              const QY = El[YY].icon;
+          children: [(0, fO.jsx)(dy, {
+            columnRef: JO,
+            shown: yO,
+            items: mO.map((OO => {
+              const yO = Nk[OO].icon;
               return {
-                id: YY,
-                faIcon: "string" === typeof QY ? QY : void 0,
-                iconElement: "string" === typeof QY ? void 0 : (0, mY.jsx)(QY, {}),
-                title: yY(El[YY].displayName),
+                id: OO,
+                faIcon: "string" === typeof yO ? yO : void 0,
+                iconElement: "string" === typeof yO ? void 0 : (0, fO.jsx)(yO, {}),
+                title: HO(Nk[OO].displayName),
                 redDot: !1
               }
             })),
-            selectedItemId: KY,
-            onClick: YY => {
-              !async function(YY) {
-                await gY(), eY(YY), FH.set(xY, YY)
-              }(YY)
+            selectedItemId: DO,
+            onClick: OO => {
+              !async function(OO) {
+                await sO(), UO(OO), bL.set(bO, OO)
+              }(OO)
             }
-          }), (0, mY.jsxs)("div", {
-            ref: jY,
+          }), (0, fO.jsxs)("div", {
+            ref: vO,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === KY && (0, mY.jsx)(xb, {
-              showing: QY,
-              inGame: xY
-            }), "general" === KY && (0, mY.jsx)(rb, {
-              inGame: xY
-            }), "audio" === KY && (0, mY.jsx)(jb, {}), "notifications" === KY && (0, mY.jsx)(Ob, {}), "graphics" === KY && (0, mY.jsx)(Ql, {
-              minChunkAddDist: null !== oY && void 0 !== oY ? oY : [2, 2],
-              getValue: Xb.f,
-              onChange: Xb.j,
-              setApplySettingsCallback: AY
-            }), "controls" === KY && (0, mY.jsx)(Al, {}), "crosshair" === KY && (0, mY.jsx)(zl, {
-              showing: QY
-            }), "controller" === KY && OY.featureFlags.useControllerSupport && (0, mY.jsx)(yl.c, {}), OY.featureFlags.settings.canChangeTexturePack && "texturePack" === KY && (0, mY.jsx)(ul.c, {}), OY.featureFlags.settings.canUseShaderPacks && "Cf" === KY && (0, mY.jsx)(lY.Suspense, {
+            children: ["account" === DO && (0, fO.jsx)(bE, {
+              showing: yO,
+              inGame: bO
+            }), "general" === DO && (0, fO.jsx)(ZE, {
+              inGame: bO
+            }), "audio" === DO && (0, fO.jsx)(vE, {}), "notifications" === DO && (0, fO.jsx)(TE, {}), "graphics" === DO && (0, fO.jsx)(yk, {
+              minChunkAddDist: null !== gO && void 0 !== gO ? gO : [2, 2],
+              getValue: rE.f,
+              onChange: rE.l,
+              setApplySettingsCallback: cO
+            }), "controls" === DO && (0, fO.jsx)(ck, {}), "crosshair" === DO && (0, fO.jsx)(ik, {
+              showing: yO
+            }), "controller" === DO && TO.featureFlags.useControllerSupport && (0, fO.jsx)(Hk.b, {}), TO.featureFlags.settings.canChangeTexturePack && "texturePack" === DO && (0, fO.jsx)(Tk.e, {}), TO.featureFlags.settings.canUseShaderPacks && "fV" === DO && (0, fO.jsx)(kO.Suspense, {
               fallback: null,
-              children: (0, mY.jsx)(CH, {
-                setApplySettingsCallback: AY
+              children: (0, fO.jsx)(gL, {
+                setApplySettingsCallback: cO
               })
-            }), "updateLog" === KY && (0, mY.jsx)("div", {
+            }), "updateLog" === DO && (0, fO.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, mY.jsx)("div", {
+              children: (0, fO.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: LY.map(((YY, QY) => (0, mY.jsx)(CQ.d, {
-                  updateLog: YY,
-                  index: QY,
-                  close: zY
-                }, QY)))
+                children: FO.map(((OO, yO) => (0, fO.jsx)(ty.e, {
+                  updateLog: OO,
+                  index: yO,
+                  close: oO
+                }, yO)))
               })
-            }), "information" === KY && (0, mY.jsx)("div", {
+            }), "information" === DO && (0, fO.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, mY.jsx)(lY.Suspense, {
+              children: (0, fO.jsx)(kO.Suspense, {
                 fallback: null,
-                children: (0, mY.jsx)(fH, {})
+                children: (0, fO.jsx)(tL, {})
               })
-            }), "alternativeDomains" === KY && (0, mY.jsxs)("div", {
+            }), "alternativeDomains" === DO && (0, fO.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, mY.jsx)("div", {
+              children: [(0, fO.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: yY("settingsMenu:unblockedDomainsDescription")
-              }), (0, mY.jsx)("div", {
+                children: HO("settingsMenu:unblockedDomainsDescription")
+              }), (0, fO.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: rY.current.map((YY => (0, mY.jsxs)(qY.e, {
+                children: ZO.current.map((OO => (0, fO.jsxs)(nO.d, {
                   onClick: () => {
-                    window.open(`https://${YY}`)
+                    window.open(`https://${OO}`)
                   },
-                  children: [(0, mY.jsx)(GY.e, {
+                  children: [(0, fO.jsx)(KO.c, {
                     name: "arrow-up-right-from-square"
-                  }), " ", YY]
-                }, YY)))
+                  }), " ", OO]
+                }, OO)))
               })]
-            }), "replayViewer" === KY && (0, mY.jsx)(Ol.c, {}), "developerTools" === KY && (0, mY.jsx)("div", {
+            }), "replayViewer" === DO && (0, fO.jsx)(uk.d, {}), "developerTools" === DO && (0, fO.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, mY.jsx)(GQ, {
-                setApplySettingsCallback: AY
+              children: (0, fO.jsx)(Ky, {
+                setApplySettingsCallback: cO
               })
-            }), "feedback" === KY && (0, mY.jsx)(pH, {
-              showing: QY
-            }), null !== DY && (0, mY.jsx)("div", {
+            }), "feedback" === DO && (0, fO.jsx)(hL, {
+              showing: yO
+            }), null !== RO && (0, fO.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, mY.jsx)(qY.e, {
+              children: (0, fO.jsx)(nO.d, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: gY,
-                children: yY("general:apply")
+                onClick: sO,
+                children: HO("general:apply")
               })
             })]
           })]
         })
       }));
-    var KH = bY(4719),
-      eH = bY(3140);
-    const DH = (0, lY.lazy)((() => (0, KH.c)((YY => YY.loadCharacterCustomisationUI()), (YY => YY.CharacterCustomisationUI))));
+    var UL = EO(4614),
+      RL = EO(3074);
+    const KL = (0, kO.lazy)((() => (0, UL.c)((OO => OO.loadCharacterCustomisationUI()), (OO => OO.CharacterCustomisationUI))));
 
-    function GH(YY) {
-      var QY, bY, HY;
+    function cL(OO) {
+      var yO, EO, LO;
       let {
-        show: vY
-      } = YY;
+        show: zO
+      } = OO;
       const {
-        userContext: qY
-      } = (0, WY.c)(), BY = (0, iY.usePurchasesAllowed)(), VY = (0, lY.useRef)(null);
-      var yY, pY;
-      qY !== LQ.NULL_USER_CONTEXT && (null === (QY = VY.current) || void 0 === QY ? void 0 : QY.whamm) !== qY.whamm && (VY.current = {
-        whamm: qY.whamm,
-        mountKey: (null !== (yY = null === (pY = VY.current) || void 0 === pY ? void 0 : pY.mountKey) && void 0 !== yY ? yY : -1) + 1
+        userContext: nO
+      } = (0, uO.d)(), dO = (0, iO.usePurchasesAllowed)(), BO = (0, kO.useRef)(null);
+      var HO, QO;
+      nO !== Fy.NULL_USER_CONTEXT && (null === (yO = BO.current) || void 0 === yO ? void 0 : yO.whamm) !== nO.whamm && (BO.current = {
+        whamm: nO.whamm,
+        mountKey: (null !== (HO = null === (QO = BO.current) || void 0 === QO ? void 0 : QO.mountKey) && void 0 !== HO ? HO : -1) + 1
       });
-      const [ZY, fY] = (0, lY.useState)("characters"), [CY, oY] = (0, lY.useState)({
+      const [hO, VO] = (0, kO.useState)("characters"), [tO, gO] = (0, kO.useState)({
         tab: "characters",
         seq: 0
-      }), xY = YY => {
-        oY((QY => ({
-          tab: YY,
-          seq: QY.seq + 1
+      }), bO = OO => {
+        gO((yO => ({
+          tab: OO,
+          seq: yO.seq + 1
         })))
       };
-      (0, Wl.e)("openCustomisationTab", xY);
-      const KY = null !== (0, bQ.g)(),
-        eY = qY.getOwnedCosmeticPacks(),
-        DY = FY.Zb.filter((YY => "pet" === YY || "aura" === YY || "hands" === YY || "walk" === YY ? KY || (0, eH.w)(YY).some((QY => QY !== `${YY}_none` && (0, eH.G)(YY, QY, eY))) : "cape" !== YY && "nameColour" !== YY || ((0, uQ.e)(qY.getPlayerRanks()) || BY || "cape" === YY && (0, eH.w)(YY).some((QY => !(0, eH.y)(YY, QY) && (0, eH.G)(YY, QY, eY)))))).join(),
-        GY = (0, lY.useMemo)((() => DY.split(",")), [DY]);
-      if (!vY) return null;
-      const AY = GY.map((YY => ({
-        id: YY,
-        faIcon: FY.G[YY],
-        title: FY.K[YY],
+      (0, qk.g)("openCustomisationTab", bO);
+      const DO = null !== (0, Ey.j)(),
+        UO = nO.getOwnedCosmeticPacks(),
+        RO = wO.Db.filter((OO => "pet" === OO || "aura" === OO || "hands" === OO || "walk" === OO ? DO || (0, RL.k)(OO).some((yO => yO !== `${OO}_none` && (0, RL.z)(OO, yO, UO))) : "cape" !== OO && "nameColour" !== OO || ((0, ly.d)(nO.getPlayerRanks()) || dO || "cape" === OO && (0, RL.k)(OO).some((yO => !(0, RL.r)(OO, yO) && (0, RL.z)(OO, yO, UO)))))).join(),
+        KO = (0, kO.useMemo)((() => RO.split(",")), [RO]);
+      if (!zO) return null;
+      const cO = KO.map((OO => ({
+        id: OO,
+        faIcon: wO.C[OO],
+        title: wO.F[OO],
         redDot: !1
       })));
-      return (0, mY.jsxs)("div", {
+      return (0, fO.jsxs)("div", {
         className: "Menu LegacyCharCustomisation",
-        children: [(0, mY.jsx)(BQ, {
-          items: AY,
-          selectedItemId: ZY,
-          onClick: YY => {
-            xY(YY)
+        children: [(0, fO.jsx)(dy, {
+          items: cO,
+          selectedItemId: hO,
+          onClick: OO => {
+            bO(OO)
           }
-        }), (0, mY.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "MenuBody",
-          children: (0, mY.jsx)(lY.Suspense, {
-            fallback: (0, mY.jsx)("div", {
+          children: (0, fO.jsx)(kO.Suspense, {
+            fallback: (0, fO.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, mY.jsx)(xQ.d, {})
+              children: (0, fO.jsx)(by.d, {})
             }),
-            children: (0, mY.jsx)(DH, {
-              sections: GY,
-              jump: CY,
-              onSectionShown: fY
-            }, null !== (bY = null === (HY = VY.current) || void 0 === HY ? void 0 : HY.mountKey) && void 0 !== bY ? bY : 0)
+            children: (0, fO.jsx)(KL, {
+              sections: KO,
+              jump: tO,
+              onSectionShown: VO
+            }, null !== (EO = null === (LO = BO.current) || void 0 === LO ? void 0 : LO.mountKey) && void 0 !== EO ? EO : 0)
           })
         })]
       })
     }
-    var AH = bY(38449),
-      LH = bY(4179);
-    const mH = (0, lY.lazy)((() => Promise.resolve().then((() => bY(6939))).then((YY => YY.inGameUiLoaded().then((() => bY.e(141).then((() => bY(44842))).then((YY => ({
-        default: YY.LegacyLobbyLeaderboard
+    var FL = EO(38151),
+      fL = EO(4096);
+    const GL = (0, kO.lazy)((() => Promise.resolve().then((() => EO(6736))).then((OO => OO.inGameUiLoaded().then((() => EO.e(141).then((() => EO(44492))).then((OO => ({
+        default: OO.LegacyLobbyLeaderboard
       }))))))))),
-      PH = (0, lY.lazy)((() => Promise.all([bY.e(312), bY.e(342), bY.e(347)]).then((() => bY(44848))).then((YY => ({
-        default: YY.LegacyLobbyManageView
+      ZL = (0, kO.lazy)((() => Promise.all([EO.e(312), EO.e(342), EO.e(347)]).then((() => EO(44499))).then((OO => ({
+        default: OO.LegacyLobbyManageView
       })))));
 
-    function rH(YY) {
+    function vL(OO) {
       let {
-        show: QY
-      } = YY;
-      return QY ? (0, mY.jsx)(jH, {}) : null
+        show: yO
+      } = OO;
+      return yO ? (0, fO.jsx)(JL, {}) : null
     }
 
-    function jH() {
-      const YY = (0, LH.b)();
-      return (0, mY.jsxs)(mY.Fragment, {
-        children: [(0, mY.jsx)(AH.b, {}), (0, mY.jsxs)(lY.Suspense, {
-          fallback: (0, mY.jsx)("div", {
+    function JL() {
+      const OO = (0, fL.e)();
+      return (0, fO.jsxs)(fO.Fragment, {
+        children: [(0, fO.jsx)(FL.b, {}), (0, fO.jsxs)(kO.Suspense, {
+          fallback: (0, fO.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, mY.jsx)(xQ.d, {})
+            children: (0, fO.jsx)(by.d, {})
           }),
-          children: [YY && (0, mY.jsx)(PH, {
-            leaderboard: (0, mY.jsx)(mH, {})
-          }), !YY && (0, mY.jsx)(mH, {})]
+          children: [OO && (0, fO.jsx)(ZL, {
+            leaderboard: (0, fO.jsx)(GL, {})
+          }), !OO && (0, fO.jsx)(GL, {})]
         })]
       })
     }
-    bY(4518), bY(38478);
-    var cH = bY(2001),
-      hH = bY(4084),
-      wH = bY(4550),
-      dH = bY(4564),
-      gH = bY(4492),
-      zH = bY(1905),
-      iH = bY(4688),
-      uH = bY(4558),
-      OH = bY(4852),
-      WH = bY(3172),
-      tH = bY(5016),
-      EH = bY(3168),
-      UH = bY(38482),
-      NH = bY(3067),
-      IH = bY(5010),
-      sH = bY(5020),
-      nH = bY(4980),
-      MH = bY(38484),
-      aH = bY(38538),
-      XH = bY(4704),
-      TH = bY(38543),
-      RH = bY(4460),
-      SH = bY(38551),
-      JH = bY(38569);
-    const kH = {
+    EO(4413), EO(38184);
+    var pL = EO(1868),
+      mL = EO(3998),
+      jL = EO(4449),
+      sL = EO(4462),
+      oL = EO(4374),
+      iL = EO(1770),
+      lL = EO(4579),
+      TL = EO(4455),
+      uL = EO(4745),
+      qL = EO(3104),
+      xL = EO(4899),
+      NL = EO(3099),
+      IL = EO(38190),
+      YL = EO(2998),
+      XL = EO(4892),
+      aL = EO(4907),
+      CL = EO(4869),
+      PL = EO(38199),
+      rL = EO(38249),
+      WL = EO(4594),
+      AL = EO(38254),
+      eL = EO(4331),
+      SL = EO(38264),
+      ML = EO(38273);
+    const Oz = {
         kind: "board"
       },
-      Yv = {
+      yz = {
         display: "none"
       };
-    let Qv = !1;
-    (0, cY.w)(dH.prefetchBillingOfferings);
-    const bv = (0, lY.memo)((function(YY) {
-      var QY;
+    let Ez = !1;
+    (0, JO.x)(sL.prefetchBillingOfferings);
+    const kz = (0, kO.memo)((function(OO) {
+      var yO;
       let {
-        show: bY
-      } = YY;
+        show: EO
+      } = OO;
       const {
-        t: HY
-      } = (0, ZY.B)(), {
-        userContext: qY
-      } = (0, WY.c)(), BY = (0, iY.usePurchasesAllowed)(), VY = qY !== LQ.NULL_USER_CONTEXT, yY = (0, tH.k)(qY, bY), [pY, fY] = (0, ZQ.c)(), {
-        page: CY,
-        urlMode: oY,
-        goTo: FY
-      } = (0, EH.f)(), xY = function(YY) {
-        return "superRank" === YY.kind ? "superRank" : "pack" === YY.kind ? YY.pack : null
-      }(CY), {
-        gameState: KY
-      } = (0, vY.o)(["gameState"]), eY = null !== (0, HQ.w)((0, lQ.h)()), GY = "landingPage" === KY;
-      (0, UH.b)(bY && eY && GY, "pack" === CY.kind), (0, IQ.j)(bY), (0, lY.useEffect)((() => {
-        eY && (0, dH.prefetchBillingOfferings)()
-      }), [eY]), (0, lY.useEffect)((() => {
-        eY && !bY && GY && (0, NH.t)()
-      }), [eY, bY, GY]);
-      const [AY, LY] = (0, lY.useState)(0), [PY, rY] = (0, lY.useState)(null), [jY, hY] = (0, lY.useState)(null), [wY, dY] = (0, lY.useState)(null), [gY, zY] = (0, lY.useState)(null), [uY, OY] = (0, lY.useState)(0), tY = (0, lY.useRef)(null), EY = (0, lY.useRef)(null), [UY, NY] = (0, lY.useState)(!1), IY = (0, lY.useRef)(null), sY = (0, lY.useRef)(null), nY = (0, lY.useRef)(null), aY = (0, lY.useRef)(!1), XY = (0, cY.D)(), TY = (0, lY.useRef)(0);
+        t: LO
+      } = (0, hO.B)(), {
+        userContext: nO
+      } = (0, uO.d)(), dO = (0, iO.usePurchasesAllowed)(), BO = nO !== Fy.NULL_USER_CONTEXT, HO = (0, xL.n)(nO, EO), [QO, VO] = (0, hy.c)(), {
+        page: tO,
+        urlMode: gO,
+        goTo: wO
+      } = (0, NL.g)(), bO = function(OO) {
+        return "superRank" === OO.kind ? "superRank" : "pack" === OO.kind ? OO.pack : null
+      }(tO), {
+        gameState: DO
+      } = (0, zO.r)(["gameState"]), UO = null !== (0, Ly.u)((0, ky.h)()), KO = "landingPage" === DO;
+      (0, IL.d)(EO && UO && KO, "pack" === tO.kind), (0, Yy.f)(EO), (0, kO.useEffect)((() => {
+        UO && (0, sL.prefetchBillingOfferings)()
+      }), [UO]), (0, kO.useEffect)((() => {
+        UO && !EO && KO && (0, YL.A)()
+      }), [UO, EO, KO]);
+      const [cO, FO] = (0, kO.useState)(0), [GO, ZO] = (0, kO.useState)(null), [vO, pO] = (0, kO.useState)(null), [mO, jO] = (0, kO.useState)(null), [sO, oO] = (0, kO.useState)(null), [lO, TO] = (0, kO.useState)(0), qO = (0, kO.useRef)(null), xO = (0, kO.useRef)(null), [NO, IO] = (0, kO.useState)(!1), YO = (0, kO.useRef)(null), XO = (0, kO.useRef)(null), aO = (0, kO.useRef)(null), PO = (0, kO.useRef)(!1), rO = (0, JO.I)(), WO = (0, kO.useRef)(0);
 
-      function RY() {
-        LY((YY => YY + 1))
-      }(0, lY.useEffect)((() => {
-        if (bY) {
-          if (Qv = !0, (0, cY.l)(), XY && XY.seq !== TY.current) {
-            var YY;
-            TY.current = XY.seq, "loginResume" !== XY.source && (0, cY.A)();
-            const QY = (0, cY.b)(XY);
-            oY || FY(QY), zY(null !== (YY = XY.highlight) && void 0 !== YY ? YY : null);
-            const bY = "newPlayerDeal" === XY.source || "loginResume" === XY.source && void 0 !== XY.highlight && (0, RH.d)(qY).includes(XY.highlight);
-            OY((YY => bY ? YY + 1 : 0)), hY(null), "gift" === XY.mode && XY.giftRecipientName ? yY.choose(XY.giftRecipientName, "prefilled") : yY.clear(), "gift" !== XY.mode || XY.giftRecipientName || RY()
+      function AO() {
+        FO((OO => OO + 1))
+      }(0, kO.useEffect)((() => {
+        if (EO) {
+          if (Ez = !0, (0, JO.q)(), rO && rO.seq !== WO.current) {
+            var OO;
+            WO.current = rO.seq, "loginResume" !== rO.source && (0, JO.D)();
+            const yO = (0, JO.e)(rO);
+            gO || wO(yO), oO(null !== (OO = rO.highlight) && void 0 !== OO ? OO : null);
+            const EO = "newPlayerDeal" === rO.source || "loginResume" === rO.source && void 0 !== rO.highlight && (0, eL.f)(nO).includes(rO.highlight);
+            TO((OO => EO ? OO + 1 : 0)), pO(null), "gift" === rO.mode && rO.giftRecipientName ? HO.choose(rO.giftRecipientName, "prefilled") : HO.clear(), "gift" !== rO.mode || rO.giftRecipientName || AO()
           }
-        } else OY(0)
-      }), [bY, XY]), (0, cY.B)(bY, XY, (YY => {
-        (0, MY.reportAnalyticsClick)({
+        } else TO(0)
+      }), [EO, rO]), (0, JO.F)(EO, rO, (OO => {
+        (0, CO.reportAnalyticsClick)({
           id: "store.open",
-          value: YY
+          value: OO
         })
       }));
-      const SY = (0, RH.O)(),
-        JY = null !== gY && null === SY && null === (0, RH.f)((0, RH.b)(qY)) && (0, RH.d)(qY).includes(gY);
-      (0, lY.useEffect)((() => {
-        if (!gY) return;
-        const YY = setTimeout((() => {
-          zY(null)
-        }), JY ? 15e3 : 4e3);
+      const eO = (0, eL.N)(),
+        SO = null !== sO && null === eO && null === (0, eL.j)((0, eL.c)(nO)) && (0, eL.f)(nO).includes(sO);
+      (0, kO.useEffect)((() => {
+        if (!sO) return;
+        const OO = setTimeout((() => {
+          oO(null)
+        }), SO ? 15e3 : 4e3);
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), [gY, JY]), (0, lY.useLayoutEffect)((() => {
-        if (!bY) return sY.current = null, void(nY.current = null);
-        var YY, QY;
-        if (xY) return sY.current = xY, void(null === (YY = EY.current) || void 0 === YY || null === (QY = YY.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === QY || QY.focus());
-        const lY = tY.current;
-        if (lY && sY.current) {
-          const YY = nY.current;
-          null !== YY && (lY.scrollTop = YY);
-          const QY = lY.querySelector(`[data-store-item="${sY.current}"]`);
-          if (QY) {
-            const bY = QY.getBoundingClientRect(),
-              HY = lY.getBoundingClientRect();
-            QY.focus({
-              preventScroll: null !== YY && bY.bottom > HY.top && bY.top < HY.bottom
+      }), [sO, SO]), (0, kO.useLayoutEffect)((() => {
+        if (!EO) return XO.current = null, void(aO.current = null);
+        var OO, yO;
+        if (bO) return XO.current = bO, void(null === (OO = xO.current) || void 0 === OO || null === (yO = OO.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === yO || yO.focus());
+        const kO = qO.current;
+        if (kO && XO.current) {
+          const OO = aO.current;
+          null !== OO && (kO.scrollTop = OO);
+          const yO = kO.querySelector(`[data-store-item="${XO.current}"]`);
+          if (yO) {
+            const EO = yO.getBoundingClientRect(),
+              LO = kO.getBoundingClientRect();
+            yO.focus({
+              preventScroll: null !== OO && EO.bottom > LO.top && EO.top < LO.bottom
             })
           }
-          sY.current = null
+          XO.current = null
         }
-      }), [xY, bY]), (0, lY.useEffect)((() => {
-        hY(null)
-      }), [yY.query, xY]), (0, lY.useEffect)((() => {
-        if (!wY) return;
-        const YY = setTimeout((() => {
-          dY(null)
+      }), [bO, EO]), (0, kO.useEffect)((() => {
+        pO(null)
+      }), [HO.query, bO]), (0, kO.useEffect)((() => {
+        if (!mO) return;
+        const OO = setTimeout((() => {
+          jO(null)
         }), 8e3);
         return () => {
-          clearTimeout(YY)
+          clearTimeout(OO)
         }
-      }), [wY]);
-      const kY = qY.superRankInfo,
-        YQ = qY.getOwnedCosmeticPacks(),
-        QQ = (0, WH.t)(yY.query),
-        bQ = (0, WH.e)({
-          mode: QQ,
-          playerKnown: VY,
-          superRankInfo: kY,
-          soldTierId: (0, OQ.v)(Date.now()).product.tierId,
+      }), [mO]);
+      const MO = nO.superRankInfo,
+        Oy = nO.getOwnedCosmeticPacks(),
+        yy = (0, qL.p)(HO.query),
+        Ey = (0, qL.g)({
+          mode: yy,
+          playerKnown: BO,
+          superRankInfo: MO,
+          soldTierId: (0, Ty.t)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: YQ,
-          packs: cH.q,
-          recipient: yY.recipient
+          ownedPacks: Oy,
+          packs: pL.p,
+          recipient: HO.recipient
         }),
-        vQ = qY.isLoggedIn();
-      (0, lY.useEffect)((() => {
-        if (!vQ || !bY) return;
-        const YY = (0, RH.d)(qY),
-          QY = (0, cY.A)((QY => !0 !== QY.newPlayerDeal && !YY.includes(QY.item))),
-          lY = QY && (0, WH.p)(QY, cH.q);
-        QY && lY && ((0, MY.reportAnalyticsClick)({
+        zy = nO.isLoggedIn();
+      (0, kO.useEffect)((() => {
+        if (!zy || !EO) return;
+        const OO = (0, eL.f)(nO),
+          yO = (0, JO.D)((yO => !0 !== yO.newPlayerDeal && !OO.includes(yO.item))),
+          kO = yO && (0, qL.l)(yO, pL.p);
+        yO && kO && ((0, CO.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: QY.item
-        }), (0, cY.o)(lY))
-      }), [vQ, bY]);
-      const qQ = bY && "gift" === QQ,
-        BQ = (0, lY.useRef)(qQ);
-      BQ.current = qQ;
-      const VQ = "none" !== yY.recipient.status,
-        yQ = (0, lY.useRef)(!1);
-      (0, lY.useEffect)((() => {
-        qQ ? VQ && !yQ.current && (yQ.current = !0, (0, JH.b)((() => BQ.current))) : yQ.current = !1
-      }), [qQ, VQ]);
-      const pQ = (0, WH.v)({
-        superRankDaysLeft: bQ.superRankDaysLeft,
-        openedThisSession: Qv || bY,
-        seenNewItems: (0, cY.k)()
+          value: yO.item
+        }), (0, JO.r)(kO))
+      }), [zy, EO]);
+      const ny = EO && "gift" === yy,
+        dy = (0, kO.useRef)(ny);
+      dy.current = ny;
+      const By = "none" !== HO.recipient.status,
+        Hy = (0, kO.useRef)(!1);
+      (0, kO.useEffect)((() => {
+        ny ? By && !Hy.current && (Hy.current = !0, (0, ML.b)((() => dy.current))) : Hy.current = !1
+      }), [ny, By]);
+      const Qy = (0, qL.s)({
+        superRankDaysLeft: Ey.superRankDaysLeft,
+        openedThisSession: Ez || EO,
+        seenNewItems: (0, JO.p)()
       });
-      (0, lY.useEffect)((() => {
-        (0, cY.x)(pQ)
-      }), [pQ]);
-      const fQ = "self" === QQ,
-        CQ = (0, TH.f)(bY, bY && fQ && "board" === CY.kind);
-      if (!bY || !BY) return UY && NY(!1), null;
-      const oQ = fY > pY && pY <= 700,
-        FQ = !oQ && fY <= 420,
-        xQ = "gift" === QQ ? (0, WH.l)(yY.recipient) : null,
-        KQ = null !== PY,
-        eQ = "gift" === QQ ? {
-          name: xQ,
-          cosmetics: yY.recipientCosmetics,
+      (0, kO.useEffect)((() => {
+        (0, JO.A)(Qy)
+      }), [Qy]);
+      const Vy = "self" === yy,
+        ty = (0, AL.e)(EO, EO && Vy && "board" === tO.kind);
+      if (!EO || !dO) return NO && IO(!1), null;
+      const gy = VO > QO && QO <= 700,
+        wy = !gy && VO <= 420,
+        by = "gift" === yy ? (0, qL.k)(HO.recipient) : null,
+        Dy = null !== GO,
+        Uy = "gift" === yy ? {
+          name: by,
+          cosmetics: HO.recipientCosmetics,
           gift: !0
         } : {
-          name: VY && qY.getPlayerName() || null,
-          cosmetics: qY.getPlayerCosmetics(),
+          name: BO && nO.getPlayerName() || null,
+          cosmetics: nO.getPlayerCosmetics(),
           gift: !1
         };
 
-      function DQ(YY, QY) {
-        (0, MY.reportAnalyticsClick)({
+      function Ry(OO, yO) {
+        (0, CO.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${QY?"gift":"self"}:${YY}`
-        }), QY && (yY.recordGift(QY.name, YY), GQ(QY))
+          value: `${yO?"gift":"self"}:${OO}`
+        }), yO && (HO.recordGift(yO.name, OO), Ky(yO))
       }
 
-      function GQ(YY) {
-        (0, tH.g)({
-          name: YY.name,
-          cosmetics: YY.cosmetics
-        }), FY(kH), dY((QY => {
-          var bY;
+      function Ky(OO) {
+        (0, xL.k)({
+          name: OO.name,
+          cosmetics: OO.cosmetics
+        }), wO(Oz), jO((yO => {
+          var EO;
           return {
-            name: YY.name,
-            seq: (null !== (bY = null === QY || void 0 === QY ? void 0 : QY.seq) && void 0 !== bY ? bY : 0) + 1
+            name: OO.name,
+            seq: (null !== (EO = null === yO || void 0 === yO ? void 0 : yO.seq) && void 0 !== EO ? EO : 0) + 1
           }
         }))
       }
-      async function AQ(YY) {
-        var QY, bY;
-        if (aY.current) return;
-        hY(null), zY(null);
-        const lY = "gift" === QQ ? {
-          name: (0, WH.l)(yY.recipient),
-          cosmetics: yY.recipientCosmetics
+      async function cy(OO) {
+        var yO, EO;
+        if (PO.current) return;
+        pO(null), oO(null);
+        const kO = "gift" === yy ? {
+          name: (0, qL.k)(HO.recipient),
+          cosmetics: HO.recipientCosmetics
         } : null;
-        if (lY && !lY.name) return void RY();
-        const HY = "superRank" === YY ? (0, OQ.v)(Date.now()).id : (0, hH.b)(YY),
-          vY = (0, cY.g)();
-        aY.current = !0;
-        const qY = await (0, uH.f)(HY, null !== (QY = null === lY || void 0 === lY ? void 0 : lY.name) && void 0 !== QY ? QY : null, jQ.e, vY);
-        if (aY.current = !1, !qY) return;
-        rY(YY);
-        const BY = await gH.premiumCurrencyWalletStore.purchase(HY, null !== (bY = null === lY || void 0 === lY ? void 0 : lY.name) && void 0 !== bY ? bY : null, qY, vY);
-        if (rY(null), BY) return BY === wH.c.rankTierNotSold && (0, IQ.e)(HY), void hY(BY);
-        DQ(YY, lY), lY ? (0, OH.j)(qY) : (0, XH.b)(HY)
+        if (kO && !kO.name) return void AO();
+        const LO = "superRank" === OO ? (0, Ty.t)(Date.now()).id : (0, mL.e)(OO),
+          zO = (0, JO.m)();
+        PO.current = !0;
+        const nO = await (0, TL.i)(LO, null !== (yO = null === kO || void 0 === kO ? void 0 : kO.name) && void 0 !== yO ? yO : null, vy.e, zO);
+        if (PO.current = !1, !nO) return;
+        ZO(OO);
+        const dO = await oL.premiumCurrencyWalletStore.purchase(LO, null !== (EO = null === kO || void 0 === kO ? void 0 : kO.name) && void 0 !== EO ? EO : null, nO, zO);
+        if (ZO(null), dO) return dO === jL.b.rankTierNotSold && (0, Yy.c)(LO), void pO(dO);
+        Ry(OO, kO), kO ? (0, uL.g)(nO) : (0, WL.b)(LO)
       }
-      const mQ = DY()("Store LegacyStore", {
-        StoreGift: "gift" === QQ,
-        StorePortrait: oQ,
-        StoreCompact: FQ
+      const fy = RO()("Store LegacyStore", {
+        StoreGift: "gift" === yy,
+        StorePortrait: gy,
+        StoreCompact: wy
       });
-      let PQ = null;
-      if ("pack" === CY.kind) {
-        const YY = CY.pack,
-          QY = bQ.packs.find((QY => QY.pack === YY)),
-          bY = "error" === yY.recipient.status ? yY.recipient.error : null,
-          lY = null !== jY && void 0 !== jY ? jY : bY;
-        PQ = (0, mY.jsx)("div", {
-          ref: EY,
+      let Gy = null;
+      if ("pack" === tO.kind) {
+        const OO = tO.pack,
+          yO = Ey.packs.find((yO => yO.pack === OO)),
+          EO = "error" === HO.recipient.status ? HO.recipient.error : null,
+          kO = null !== vO && void 0 !== vO ? vO : EO;
+        Gy = (0, fO.jsx)("div", {
+          ref: xO,
           className: "CosmeticShopContainer LegacyCosmeticShopContainer",
-          children: (0, mY.jsx)(iH.b, {
-            pack: YY,
+          children: (0, fO.jsx)(lL.b, {
+            pack: OO,
             onBack: () => {
-              FY(kH)
+              wO(Oz)
             },
             onPurchased: () => {
-              DQ(YY, null)
+              Ry(OO, null)
             },
-            giftCta: QY && (0, mY.jsx)(nH.i, {
-              state: "gift" === QQ ? QY.state : "needsRecipient",
-              item: YY,
-              price: (rQ = YY, "superRank" === rQ ? (0, OQ.v)(Date.now()).price : (0, hH.e)(rQ)),
-              busy: KQ,
+            giftCta: yO && (0, fO.jsx)(CL.g, {
+              state: "gift" === yy ? yO.state : "needsRecipient",
+              item: OO,
+              price: (Zy = OO, "superRank" === Zy ? (0, Ty.t)(Date.now()).price : (0, mL.h)(Zy)),
+              busy: Dy,
               onAct: () => {
-                AQ(YY)
+                cy(OO)
               },
               onNeedRecipient: () => {
-                IY.current ? IY.current.focus() : (FY(kH), RY())
+                YO.current ? YO.current.focus() : (wO(Oz), AO())
               },
-              highlight: gY === YY
+              highlight: sO === OO
             }),
-            giftNote: lY && HY(lY),
-            recipientInput: (0, mY.jsx)(sH.d, {
+            giftNote: kO && LO(kO),
+            recipientInput: (0, fO.jsx)(aL.d, {
               className: "CosmeticShopGiftRecipientInput",
-              placeholderText: HY("socialBar:enterPlayerName"),
-              giftRecipient: yY,
-              inputRef: IY,
-              text: yY.query
+              placeholderText: LO("socialBar:enterPlayerName"),
+              giftRecipient: HO,
+              inputRef: YO,
+              text: HO.query
             }),
-            onBuyForYourself: yY.clear,
-            ownedPacks: YQ,
-            startAsGift: "gift" === QQ,
-            highlightCta: gY === YY
-          }, YY)
+            onBuyForYourself: HO.clear,
+            ownedPacks: Oy,
+            startAsGift: "gift" === yy,
+            highlightCta: sO === OO
+          }, OO)
         })
       }
-      var rQ;
-      "superRank" === CY.kind && null !== bQ.superRank && (PQ = (0, mY.jsx)("div", {
-        ref: EY,
-        className: DY()(mQ, "StoreDetailView"),
-        children: (0, mY.jsx)(aH.d, {
-          state: bQ.superRank.state,
-          daysLeft: bQ.superRankDaysLeft,
-          wearer: eQ,
-          mode: QQ,
-          giftName: xQ,
-          busy: KQ,
-          highlight: "superRank" === gY,
-          purchaseError: jY,
+      var Zy;
+      "superRank" === tO.kind && null !== Ey.superRank && (Gy = (0, fO.jsx)("div", {
+        ref: xO,
+        className: RO()(fy, "StoreDetailView"),
+        children: (0, fO.jsx)(rL.e, {
+          state: Ey.superRank.state,
+          daysLeft: Ey.superRankDaysLeft,
+          wearer: Uy,
+          mode: yy,
+          giftName: by,
+          busy: Dy,
+          highlight: "superRank" === sO,
+          purchaseError: vO,
           onBack: () => {
-            FY(kH)
+            wO(Oz)
           },
           onChooseRecipient: () => {
-            FY(kH), RY()
+            wO(Oz), AO()
           },
           onAct: () => {
-            AQ("superRank")
+            cy("superRank")
           }
         })
       }));
-      const cQ = null === PQ;
-      return cQ && !UY && NY(!0), cQ || UY ? (0, mY.jsxs)(mY.Fragment, {
-        children: [PQ, (0, mY.jsxs)("div", {
-          ref: tY,
-          className: mQ,
-          style: cQ ? void 0 : Yv,
-          onScroll: YY => {
-            cQ && (nY.current = YY.currentTarget.scrollTop)
+      const Jy = null === Gy;
+      return Jy && !NO && IO(!0), Jy || NO ? (0, fO.jsxs)(fO.Fragment, {
+        children: [Gy, (0, fO.jsxs)("div", {
+          ref: qO,
+          className: fy,
+          style: Jy ? void 0 : yz,
+          onScroll: OO => {
+            Jy && (aO.current = OO.currentTarget.scrollTop)
           },
-          children: [(0, mY.jsx)("div", {
+          children: [(0, fO.jsx)("div", {
             className: "StoreTopRow",
-            children: (0, mY.jsx)(IH.d, {
-              selfName: VY ? qY.getPlayerName() : "",
-              giftRecipient: yY,
-              suggestionsVersion: null !== (QY = null === wY || void 0 === wY ? void 0 : wY.seq) && void 0 !== QY ? QY : 0,
-              pulseSignal: cQ ? AY : 0,
-              disabled: KQ || !VY
+            children: (0, fO.jsx)(XL.e, {
+              selfName: BO ? nO.getPlayerName() : "",
+              giftRecipient: HO,
+              suggestionsVersion: null !== (yO = null === mO || void 0 === mO ? void 0 : mO.seq) && void 0 !== yO ? yO : 0,
+              pulseSignal: Jy ? cO : 0,
+              disabled: Dy || !BO
             })
-          }), wY && (0, mY.jsxs)(XQ.c, {
+          }), mO && (0, fO.jsxs)(ry.b, {
             level: 3,
             className: "StoreNotice StoreNoticeGiftSent",
             onClick: () => {
-              dY(null)
+              jO(null)
             },
-            children: [(0, mY.jsx)(zH.c, {
-              showSignal: wY.seq
-            }), WH.c, " ", HY("store:giftSent", {
-              name: wY.name
+            children: [(0, fO.jsx)(iL.c, {
+              showSignal: mO.seq
+            }), qL.c, " ", LO("store:giftSent", {
+              name: mO.name
             })]
-          }, wY.seq), !wY && jY && (0, mY.jsx)("div", {
+          }, mO.seq), !mO && vO && (0, fO.jsx)("div", {
             className: "StoreNotice StoreNoticeError",
-            children: HY(jY)
-          }), fQ && CQ.claimFailed, (0, mY.jsx)(MH.e, {
-            layout: bQ,
-            hidden: !cQ,
-            mountAtOnce: null !== sY.current,
-            bundleGift: "gift" === QQ ? {
-              recipientName: xQ,
-              lookingUp: "pending" === yY.recipient.status,
-              busy: KQ,
-              onNeedRecipient: RY,
-              onSent: YY => {
-                (0, MY.reportAnalyticsClick)({
+            children: LO(vO)
+          }), Vy && ty.claimFailed, (0, fO.jsx)(PL.d, {
+            layout: Ey,
+            hidden: !Jy,
+            mountAtOnce: null !== XO.current,
+            bundleGift: "gift" === yy ? {
+              recipientName: by,
+              lookingUp: "pending" === HO.recipient.status,
+              busy: Dy,
+              onNeedRecipient: AO,
+              onSent: OO => {
+                (0, CO.reportAnalyticsClick)({
                   id: "store.purchase_done",
                   value: "gift:superGems"
-                }), GQ({
-                  name: YY,
-                  cosmetics: yY.recipientCosmetics
+                }), Ky({
+                  name: OO,
+                  cosmetics: HO.recipientCosmetics
                 })
               }
             } : null,
-            superRankTotalDays: (0, WH.z)(kY),
-            busy: KQ,
-            highlightItem: gY,
-            onOpen: function(YY) {
-              (0, MY.reportAnalyticsClick)({
+            superRankTotalDays: (0, qL.u)(MO),
+            busy: Dy,
+            highlightItem: sO,
+            onOpen: function(OO) {
+              (0, CO.reportAnalyticsClick)({
                 id: "store.item_open",
-                value: YY
-              }), FY((0, cY.d)(YY))
+                value: OO
+              }), wO((0, JO.i)(OO))
             },
-            onAct: AQ,
-            onNeedRecipient: RY,
-            dailyDropTile: fQ && CQ.tile,
-            rankWearer: eQ,
-            portrait: oQ,
-            dealBanner: "self" === QQ && null !== SY && (0, mY.jsx)(SH.c, {
-              view: SY,
-              highlight: gY,
-              scrollSignal: uY,
+            onAct: cy,
+            onNeedRecipient: AO,
+            dailyDropTile: Vy && ty.tile,
+            rankWearer: Uy,
+            portrait: gy,
+            dealBanner: "self" === yy && null !== eO && (0, fO.jsx)(SL.e, {
+              view: eO,
+              highlight: sO,
+              scrollSignal: lO,
               onScrolledIntoView: () => {
-                OY(0)
+                TO(0)
               }
             })
-          }), CQ.reveal]
+          }), ty.reveal]
         })]
-      }) : PQ
+      }) : Gy
     }));
-    var lv = bY(38546);
+    var Lz = EO(38262);
 
-    function Hv(YY) {
+    function zz(OO) {
       let {
-        show: QY
-      } = YY;
-      const bY = (0, TH.f)(QY, QY);
-      return (0, cY.B)(QY && bY.shown, (0, cY.D)(), (YY => {
-        (0, SY.s)("daily_drop.store_only_open", YY)
-      })), QY && bY.shown ? (0, mY.jsxs)("div", {
+        show: yO
+      } = OO;
+      const EO = (0, AL.e)(yO, yO);
+      return (0, JO.F)(yO && EO.shown, (0, JO.I)(), (OO => {
+        (0, eO.o)("daily_drop.store_only_open", OO)
+      })), yO && EO.shown ? (0, fO.jsxs)("div", {
         className: "Store LegacyStore StoreDailyDropOnly",
-        children: [bY.claimFailed, bY.tile && (0, mY.jsxs)("div", {
+        children: [EO.claimFailed, EO.tile && (0, fO.jsxs)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: [bY.tile, (0, mY.jsx)(lv.c, {})]
-        }), bY.reveal]
+          children: [EO.tile, (0, fO.jsx)(Lz.d, {})]
+        }), EO.reveal]
       }) : null
     }
-    var vv = bY(2107),
-      qv = bY(1792),
-      Bv = bY(5114),
-      Vv = bY(5260),
-      yv = bY(5119),
-      pv = bY(5292),
-      Zv = bY(5275),
-      fv = bY(5314),
-      Cv = bY(5141),
-      ov = bY(5267),
-      Fv = bY(5363);
+    var nz = EO(1973),
+      dz = EO(1643),
+      Bz = EO(5004),
+      Hz = EO(5148),
+      Qz = EO(5008),
+      hz = EO(5173),
+      Vz = EO(5161),
+      tz = EO(5197),
+      gz = EO(5032),
+      wz = EO(5155),
+      bz = EO(5245);
 
-    function xv() {
+    function Dz() {
       const {
-        t: YY
-      } = (0, ZY.B)(), {
-        state: QY
-      } = (0, Cv.m)(), bY = (0, fv.m)("loaded" === QY.status ? QY.recentPlayers : []), lY = (0, fv.q)(), HY = "loaded" === QY.status && 0 === bY.length;
-      return (0, mY.jsxs)(Fv.c, {
-        className: DY()("SocialMenuBox SocialMenuRecentPlayers", {
-          SocialMenuBoxEmpty: HY
+        t: OO
+      } = (0, hO.B)(), {
+        state: yO
+      } = (0, gz.h)(), EO = (0, tz.n)("loaded" === yO.status ? yO.recentPlayers : []), kO = (0, tz.o)(), LO = "loaded" === yO.status && 0 === EO.length;
+      return (0, fO.jsxs)(bz.e, {
+        className: RO()("SocialMenuBox SocialMenuRecentPlayers", {
+          SocialMenuBoxEmpty: LO
         }),
-        children: [(0, mY.jsx)(Zv.e, {
-          label: YY("recentPlayers:title"),
-          meta: "loaded" === QY.status ? bY.length : void 0
-        }), "loading" === QY.status && (0, mY.jsx)("div", {
+        children: [(0, fO.jsx)(Vz.i, {
+          label: OO("recentPlayers:title"),
+          meta: "loaded" === yO.status ? EO.length : void 0
+        }), "loading" === yO.status && (0, fO.jsx)("div", {
           className: "SocialMenuLoading",
-          children: (0, mY.jsx)(xQ.d, {})
-        }), "error" === QY.status && (0, mY.jsx)("div", {
+          children: (0, fO.jsx)(by.d, {})
+        }), "error" === yO.status && (0, fO.jsx)("div", {
           className: "SocialMenuEmpty",
-          children: YY("recentPlayers:loadFailed")
-        }), HY && (0, mY.jsx)("div", {
+          children: OO("recentPlayers:loadFailed")
+        }), LO && (0, fO.jsx)("div", {
           className: "SocialMenuEmpty",
-          children: YY("recentPlayers:empty")
-        }), bY.length > 0 && (0, mY.jsx)("div", {
+          children: OO("recentPlayers:empty")
+        }), EO.length > 0 && (0, fO.jsx)("div", {
           className: "PlayerRows",
-          children: (0, mY.jsx)(ov.b, {
+          children: (0, fO.jsx)(wz.b, {
             lazyLoadedClassName: "SocialMenuRecentPlayersLazy",
-            observerUpdateDeps: [bY],
-            children: bY.map(((YY, QY) => (0, mY.jsx)(fv.g, {
-              recentPlayer: YY,
-              now: lY,
-              zIndex: bY.length - QY,
+            observerUpdateDeps: [EO],
+            children: EO.map(((OO, yO) => (0, fO.jsx)(tz.f, {
+              recentPlayer: OO,
+              now: kO,
+              zIndex: EO.length - yO,
               source: "recently_played"
-            }, YY.preview.name)))
+            }, OO.preview.name)))
           })
         })]
       })
     }
-    var Kv = bY(4101),
-      ev = bY(2919),
-      Dv = bY(3002),
-      Gv = bY(2603),
-      Av = bY(5240),
-      Lv = bY(5237),
-      mv = bY(3043),
-      Pv = bY(1305),
-      rv = bY(1200);
+    var Uz = EO(4016),
+      Rz = EO(2823),
+      Kz = EO(2919),
+      cz = EO(2510),
+      Fz = EO(5135),
+      fz = EO(5127),
+      Gz = EO(2973),
+      Zz = EO(1168),
+      vz = EO(1079);
 
-    function jv(YY) {
+    function Jz(OO) {
       let {
-        friends: QY,
-        loading: bY,
-        followsLeader: lY,
-        showHiddenLocationWarning: HY
-      } = YY;
+        friends: yO,
+        loading: EO,
+        followsLeader: kO,
+        showHiddenLocationWarning: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, ZY.B)(), {
-        userContext: qY
-      } = (0, WY.c)();
-      return (0, mY.jsxs)(Fv.c, {
+        t: zO
+      } = (0, hO.B)(), {
+        userContext: nO
+      } = (0, uO.d)();
+      return (0, fO.jsxs)(bz.e, {
         className: "SocialMenuBox SocialMenuFriends",
-        children: [HY && (0, mY.jsxs)("div", {
+        children: [LO && (0, fO.jsxs)("div", {
           className: "SocialMenuHiddenLocationWarning",
-          children: [(0, mY.jsx)("div", {
+          children: [(0, fO.jsx)("div", {
             className: "SocialMenuHiddenLocationWarningIcon",
-            children: (0, mY.jsx)(GY.e, {
+            children: (0, fO.jsx)(KO.c, {
               name: "info-circle"
             })
-          }), (0, mY.jsx)("div", {
+          }), (0, fO.jsx)("div", {
             className: "SocialMenuHiddenLocationWarningText",
-            children: vY("socialBar:locationIsHidden")
+            children: zO("socialBar:locationIsHidden")
           })]
-        }), (0, mY.jsx)(Zv.e, {
-          label: (0, mY.jsxs)(mY.Fragment, {
-            children: [(0, mY.jsx)(GY.e, {
-              name: Gv.e
-            }), " ", vY("socialBar:friends")]
+        }), (0, fO.jsx)(Vz.i, {
+          label: (0, fO.jsxs)(fO.Fragment, {
+            children: [(0, fO.jsx)(KO.c, {
+              name: cz.c
+            }), " ", zO("socialBar:friends")]
           }),
-          meta: (0, mY.jsxs)(mY.Fragment, {
-            children: [QY.length, QY.length >= (0, TQ.d)(qY.getPlayerRanks()) && (0, mY.jsx)("span", {
+          meta: (0, fO.jsxs)(fO.Fragment, {
+            children: [yO.length, yO.length >= (0, Wy.b)(nO.getPlayerRanks()) && (0, fO.jsx)("span", {
               className: "SocialSectionTitleLimit",
-              children: vY("socialBar:limitReached")
+              children: zO("socialBar:limitReached")
             })]
           })
-        }), bY && (0, mY.jsx)("div", {
+        }), EO && (0, fO.jsx)("div", {
           className: "SocialMenuLoading",
-          children: (0, mY.jsx)(xQ.d, {})
-        }), !bY && 0 === QY.length && (0, mY.jsx)("div", {
+          children: (0, fO.jsx)(by.d, {})
+        }), !EO && 0 === yO.length && (0, fO.jsx)("div", {
           className: "SocialMenuEmpty",
-          children: vY("socialBar:noFriends")
-        }), !bY && QY.length > 0 && (0, mY.jsx)("div", {
+          children: zO("socialBar:noFriends")
+        }), !EO && yO.length > 0 && (0, fO.jsx)("div", {
           className: "PlayerRows",
-          children: (0, mY.jsx)(ov.b, {
+          children: (0, fO.jsx)(wz.b, {
             lazyLoadedClassName: "SocialMenuFriendsLazy",
-            observerUpdateDeps: [QY],
-            children: QY.map(((YY, bY) => (0, mY.jsx)(yv.e, {
-              playerSocialPreview: YY,
+            observerUpdateDeps: [yO],
+            children: yO.map(((OO, EO) => (0, fO.jsx)(Qz.f, {
+              playerSocialPreview: OO,
               isFriend: !0,
               hideFriendBadge: !0,
-              onFriendRemoved: YY => {
-                vv.b.removeFriendFromState(YY)
+              onFriendRemoved: OO => {
+                nz.e.removeFriendFromState(OO)
               },
-              zIndex: QY.length - bY,
-              children: (0, mY.jsx)(yv.b, {
-                friend: YY,
-                followsLeader: lY,
+              zIndex: yO.length - EO,
+              children: (0, fO.jsx)(Qz.d, {
+                friend: OO,
+                followsLeader: kO,
                 analyticsSurface: "social_menu"
               })
-            }, `${YY.name}_${YY.isError}`)))
+            }, `${OO.name}_${OO.isError}`)))
           })
         })]
       })
     }
 
-    function cv(YY) {
+    function pz(OO) {
       let {
-        show: QY
-      } = YY;
-      return QY ? (0, mY.jsx)(hv, {}) : null
+        show: yO
+      } = OO;
+      return yO ? (0, fO.jsx)(mz, {}) : null
     }
 
-    function hv() {
+    function mz() {
       const {
-        t: YY
-      } = (0, ZY.B)(), {
-        followsLeader: QY,
-        partyInformation: bY
-      } = (0, tY.k)(), {
-        loading: HY,
-        friends: BY,
-        requests: VY,
-        invites: yY,
-        sameNetwork: pY
-      } = (0, vv.k)(), {
-        hideSocialLocationFrom: fY
-      } = (0, vY.o)(["hideSocialLocationFrom"]), CY = Pv.i && (0, TQ.k)(fY), [oY, FY] = (0, lY.useState)(mv.i);
-      (0, lY.useEffect)((() => {
-        (0, mv.b)()
+        t: OO
+      } = (0, hO.B)(), {
+        followsLeader: yO,
+        partyInformation: EO
+      } = (0, qO.i)(), {
+        loading: LO,
+        friends: dO,
+        requests: BO,
+        invites: HO,
+        sameNetwork: QO
+      } = (0, nz.l)(), {
+        hideSocialLocationFrom: VO
+      } = (0, zO.r)(["hideSocialLocationFrom"]), tO = Zz.l && (0, Wy.n)(VO), [gO, wO] = (0, kO.useState)(Gz.n);
+      (0, kO.useEffect)((() => {
+        (0, Gz.b)()
       }), []);
-      const xY = VY.map((YY => YY.name)),
+      const bO = BO.map((OO => OO.name)),
         {
-          state: KY,
-          recentRequesters: eY
-        } = (0, Cv.m)(),
-        AY = new Map([...("loaded" === KY.status ? KY.recentPlayers : []).map((YY => [YY.preview.name, YY])), ...eY.map((YY => [YY.name, YY]))]),
-        PY = (0, rv.e)("(min-width: 600px) and (orientation: landscape)") && (0, LY.m)() && !(0, NY.c)(),
-        rY = (0, mY.jsxs)(mY.Fragment, {
-          children: [(0, mY.jsxs)(Fv.c, {
+          state: DO,
+          recentRequesters: UO
+        } = (0, gz.h)(),
+        cO = new Map([...("loaded" === DO.status ? DO.recentPlayers : []).map((OO => [OO.preview.name, OO])), ...UO.map((OO => [OO.name, OO]))]),
+        GO = (0, vz.i)("(min-width: 600px) and (orientation: landscape)") && (0, FO.i)() && !(0, IO.c)(),
+        ZO = (0, fO.jsxs)(fO.Fragment, {
+          children: [(0, fO.jsxs)(bz.e, {
             className: "SocialMenuBox SocialMenuParty",
-            children: [(0, mY.jsx)(Zv.e, {
-              label: YY("socialBar:party")
-            }), (0, mY.jsx)(Bv.b, {}), !(0, NY.c)() && (0, mY.jsx)(Vv.c, {
-              title: YY("socialBar:inviteFriendsToParty"),
-              players: (0, Vv.i)(BY, bY),
+            children: [(0, fO.jsx)(Vz.i, {
+              label: OO("socialBar:party")
+            }), (0, fO.jsx)(Bz.e, {}), !(0, IO.c)() && (0, fO.jsx)(Hz.e, {
+              title: OO("socialBar:inviteFriendsToParty"),
+              players: (0, Hz.i)(dO, EO),
               areFriends: !0,
               surface: "party_box",
               shownBeforeMore: 3
             })]
-          }), Pv.i && !HY && pY.length > 0 && (0, mY.jsxs)(Fv.c, {
+          }), Zz.l && !LO && QO.length > 0 && (0, fO.jsxs)(bz.e, {
             className: "SocialMenuBox SocialMenuSameNetwork",
-            children: [(0, mY.jsx)(Zv.e, {
-              label: (0, mY.jsxs)(mY.Fragment, {
-                children: [(0, mY.jsx)(GY.e, {
+            children: [(0, fO.jsx)(Vz.i, {
+              label: (0, fO.jsxs)(fO.Fragment, {
+                children: [(0, fO.jsx)(KO.c, {
                   name: "wifi"
-                }), " ", YY("socialBar:sameNetwork")]
+                }), " ", OO("socialBar:sameNetwork")]
               }),
-              meta: pY.length
-            }), (0, mY.jsx)(pv.c, {
-              players: pY,
-              friends: BY,
-              followsLeader: QY
+              meta: QO.length
+            }), (0, fO.jsx)(hz.b, {
+              players: QO,
+              friends: dO,
+              followsLeader: yO
             })]
           })]
         }),
-        jY = (0, mY.jsx)(jv, {
-          friends: BY,
-          loading: HY,
-          followsLeader: QY,
-          showHiddenLocationWarning: CY
+        vO = (0, fO.jsx)(Jz, {
+          friends: dO,
+          loading: LO,
+          followsLeader: yO,
+          showHiddenLocationWarning: tO
         });
-      return (0, mY.jsx)("div", {
+      return (0, fO.jsx)("div", {
         className: "SocialMenu",
-        children: (0, mY.jsxs)("div", {
-          className: DY()("SocialMenuInner", {
-            SocialMenuFriendsOwnColumn: PY
+        children: (0, fO.jsxs)("div", {
+          className: RO()("SocialMenuInner", {
+            SocialMenuFriendsOwnColumn: GO
           }),
-          children: [PY && (0, mY.jsx)("div", {
+          children: [GO && (0, fO.jsx)("div", {
             className: "SocialMenuColumn",
-            children: jY
-          }), (0, mY.jsxs)("div", {
+            children: vO
+          }), (0, fO.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [PY && rY, (0, mY.jsxs)(Fv.c, {
+            children: [GO && ZO, (0, fO.jsxs)(bz.e, {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, mY.jsx)(Zv.e, {
-                label: YY("socialBar:addFriend")
-              }), (0, mY.jsx)(Lv.e, {
+              children: [(0, fO.jsx)(Vz.i, {
+                label: OO("socialBar:addFriend")
+              }), (0, fO.jsx)(fz.b, {
                 analyticsValue: "social_menu"
-              }), (0, mY.jsx)(Av.e, {
+              }), (0, fO.jsx)(Fz.e, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), yY.length > 0 && (0, mY.jsxs)(Fv.c, {
+            }), HO.length > 0 && (0, fO.jsxs)(bz.e, {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, mY.jsx)(Zv.e, {
-                label: YY("socialBar:invites"),
-                meta: yY.length
-              }), yY.map((QY => (0, mY.jsxs)("div", {
+              children: [(0, fO.jsx)(Vz.i, {
+                label: OO("socialBar:invites"),
+                meta: HO.length
+              }), HO.map((yO => (0, fO.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, mY.jsx)("div", {
+                children: [(0, fO.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, mY.jsx)(Kv.c, {
-                    invite: QY
+                  children: (0, fO.jsx)(Uz.c, {
+                    invite: yO
                   })
-                }), (0, mY.jsx)("div", {
+                }), (0, fO.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, mY.jsx)(Kv.f, {
-                    invite: QY
+                  children: (0, fO.jsx)(Uz.f, {
+                    invite: yO
                   })
-                }), (0, mY.jsx)(qY.n, {
+                }), (0, fO.jsx)(nO.j, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, ev.i)(QY)
+                    (0, Rz.e)(yO)
                   },
-                  analyticsClick: (0, ev.k)(QY, !0, "social_menu"),
-                  children: "playRequest" === QY.destination.kind ? YY("general:accept") : YY("general:join")
-                }), (0, mY.jsx)(qv.g, {
-                  tooltipInner: (0, mY.jsx)(mY.Fragment, {
-                    children: YY("general:decline")
+                  analyticsClick: (0, Rz.g)(yO, !0, "social_menu"),
+                  children: "playRequest" === yO.destination.kind ? OO("general:accept") : OO("general:join")
+                }), (0, fO.jsx)(dz.g, {
+                  tooltipInner: (0, fO.jsx)(fO.Fragment, {
+                    children: OO("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, mY.jsx)(qY.g, {
+                  children: (0, fO.jsx)(nO.g, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === oY || void 0 === oY ? void 0 : oY.kind) && oY.inviteId === QY.id,
+                    padDefaultFocus: "invite" === (null === gO || void 0 === gO ? void 0 : gO.kind) && gO.inviteId === yO.id,
                     onClick: () => {
-                      vv.b.declineInvite(QY.id)
+                      nz.e.declineInvite(yO.id)
                     },
-                    analyticsClick: (0, ev.k)(QY, !1, "social_menu"),
-                    children: (0, mY.jsx)(GY.e, {
+                    analyticsClick: (0, Rz.g)(yO, !1, "social_menu"),
+                    children: (0, fO.jsx)(KO.c, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, QY.id)))]
-            }), (0, mY.jsxs)(Fv.c, {
-              className: DY()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !HY && 0 === VY.length
+              }, yO.id)))]
+            }), (0, fO.jsxs)(bz.e, {
+              className: RO()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !LO && 0 === BO.length
               }),
-              children: [(0, mY.jsx)(Zv.e, {
-                label: (0, mY.jsxs)(mY.Fragment, {
-                  children: [(0, mY.jsx)(GY.e, {
-                    name: Gv.g
-                  }), " ", YY("socialBar:requests")]
+              children: [(0, fO.jsx)(Vz.i, {
+                label: (0, fO.jsxs)(fO.Fragment, {
+                  children: [(0, fO.jsx)(KO.c, {
+                    name: cz.g
+                  }), " ", OO("socialBar:requests")]
                 }),
-                meta: (0, mY.jsxs)(mY.Fragment, {
-                  children: [VY.length, VY.length === TQ.q && (0, mY.jsx)("span", {
+                meta: (0, fO.jsxs)(fO.Fragment, {
+                  children: [BO.length, BO.length === Wy.u && (0, fO.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: YY("socialBar:limitReached")
+                    children: OO("socialBar:limitReached")
                   })]
                 })
-              }), HY && (0, mY.jsx)("div", {
+              }), LO && (0, fO.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, mY.jsx)(xQ.d, {})
-              }), !HY && 0 === VY.length && (0, mY.jsx)("div", {
+                children: (0, fO.jsx)(by.d, {})
+              }), !LO && 0 === BO.length && (0, fO.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: YY("socialBar:noFriendRequests")
-              }), !HY && VY.length > 0 && (0, mY.jsx)("div", {
+                children: OO("socialBar:noFriendRequests")
+              }), !LO && BO.length > 0 && (0, fO.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, mY.jsx)(ov.b, {
+                children: (0, fO.jsx)(wz.b, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [VY],
-                  children: VY.map(((QY, bY) => {
-                    const lY = AY.get(QY.name);
-                    return (0, mY.jsxs)(yv.e, {
-                      playerSocialPreview: QY,
-                      zIndex: VY.length - bY,
-                      padDefaultFocus: (0, mv.f)(oY, QY.name, bY),
-                      status: lY && (0, mY.jsx)(fv.d, {
-                        gameNameWithVariation: lY.gameNameWithVariation,
-                        isPrivateLobby: lY.isPrivateLobby
+                  observerUpdateDeps: [BO],
+                  children: BO.map(((yO, EO) => {
+                    const kO = cO.get(yO.name);
+                    return (0, fO.jsxs)(Qz.f, {
+                      playerSocialPreview: yO,
+                      zIndex: BO.length - EO,
+                      padDefaultFocus: (0, Gz.j)(gO, yO.name, EO),
+                      status: kO && (0, fO.jsx)(tz.c, {
+                        gameNameWithVariation: kO.gameNameWithVariation,
+                        isPrivateLobby: kO.isPrivateLobby
                       }),
-                      children: [(0, mY.jsx)(qv.g, {
-                        tooltipInner: (0, mY.jsx)(mY.Fragment, {
-                          children: YY("general:accept")
+                      children: [(0, fO.jsx)(dz.g, {
+                        tooltipInner: (0, fO.jsx)(fO.Fragment, {
+                          children: OO("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, mY.jsx)(qY.e, {
+                        children: (0, fO.jsx)(nO.d, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            FY((0, mv.e)(xY, bY)), (0, Dv.g)(QY.name, !0, {
+                            wO((0, Gz.f)(bO, EO)), (0, Kz.g)(yO.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -3241,19 +3241,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, mY.jsx)(GY.e, {
+                          children: (0, fO.jsx)(KO.c, {
                             name: "check"
                           })
                         })
-                      }), (0, mY.jsx)(qv.g, {
-                        tooltipInner: (0, mY.jsx)(mY.Fragment, {
-                          children: YY("general:decline")
+                      }), (0, fO.jsx)(dz.g, {
+                        tooltipInner: (0, fO.jsx)(fO.Fragment, {
+                          children: OO("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, mY.jsx)(qY.g, {
+                        children: (0, fO.jsx)(nO.g, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            FY((0, mv.e)(xY, bY)), (0, Dv.g)(QY.name, !1, {
+                            wO((0, Gz.f)(bO, EO)), (0, Kz.g)(yO.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -3261,981 +3261,981 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, mY.jsx)(GY.e, {
+                          children: (0, fO.jsx)(KO.c, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${QY.name}_${QY.isError}`)
+                    }, `${yO.name}_${yO.isError}`)
                   }))
                 })
               })]
-            }), (0, mY.jsx)(xv, {})]
-          }), !PY && (0, mY.jsxs)("div", {
+            }), (0, fO.jsx)(Dz, {})]
+          }), !GO && (0, fO.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [rY, jY]
+            children: [ZO, vO]
           })]
         })
       })
     }
-    var wv = bY(4944),
-      dv = bY(3047),
-      gv = bY(5068),
-      zv = bY(38576),
-      iv = bY(38588),
-      uv = bY(1233),
-      Ov = bY(4911),
-      Wv = bY(38583);
+    var jz = EO(4833),
+      sz = EO(2982),
+      oz = EO(4960),
+      iz = EO(38282),
+      lz = EO(38300),
+      Tz = EO(1118),
+      uz = EO(4802),
+      qz = EO(38291);
 
-    function tv(YY) {
+    function xz(OO) {
       let {
-        view: QY,
-        claiming: bY,
-        tabs: lY
-      } = YY;
+        view: yO,
+        claiming: EO,
+        tabs: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, ZY.B)(), {
-        userContext: vY
-      } = (0, WY.c)(), {
-        config: qY,
-        state: BY,
-        tier: VY,
-        xpIntoTier: yY,
-        xpForNextTier: pY,
-        placeholder: fY
-      } = QY, CY = Date.now(), oY = (0, gv.k)(QY, CY), FY = VY >= qY.tierCount, xY = !fY && oY && !FY && pY > 0, KY = pY > 0 && !FY ? Math.min(100, yY / pY * 100) : 100, eY = (0, gv.h)(QY, CY);
-      return (0, mY.jsxs)("header", {
-        className: DY()("SeasonPassHeader", {
-          SeasonPassHeaderWithTabs: null !== lY
+        t: LO
+      } = (0, hO.B)(), {
+        userContext: zO
+      } = (0, uO.d)(), {
+        config: nO,
+        state: dO,
+        tier: BO,
+        xpIntoTier: HO,
+        xpForNextTier: QO,
+        placeholder: VO
+      } = yO, tO = Date.now(), gO = (0, oz.q)(yO, tO), wO = BO >= nO.tierCount, bO = !VO && gO && !wO && QO > 0, DO = QO > 0 && !wO ? Math.min(100, HO / QO * 100) : 100, UO = (0, oz.k)(yO, tO);
+      return (0, fO.jsxs)("header", {
+        className: RO()("SeasonPassHeader", {
+          SeasonPassHeaderWithTabs: null !== kO
         }),
-        children: [(0, mY.jsxs)("div", {
+        children: [(0, fO.jsxs)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: [(0, mY.jsxs)("div", {
+          children: [(0, fO.jsxs)("div", {
             className: "SeasonPassHeaderTitleRow",
-            children: [(0, mY.jsx)("h1", {
+            children: [(0, fO.jsx)("h1", {
               className: "SeasonPassHeaderTitle",
-              children: HY("seasonPass:titleSeason", {
-                season: (0, aY.E)(HY, BY.seasonId)
+              children: LO("seasonPass:titleSeason", {
+                season: (0, PO.H)(LO, dO.seasonId)
               })
-            }), (0, mY.jsx)(qv.d, {
+            }), (0, fO.jsx)(dz.e, {
               className: "SeasonPassHeaderInfo",
               icon: "circle-question",
-              hoverInfo: (0, mY.jsxs)("ul", {
+              hoverInfo: (0, fO.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, mY.jsx)("li", {
-                  children: HY("seasonPass:infoEarnXp", {
-                    xp: iv.b
+                children: [(0, fO.jsx)("li", {
+                  children: LO("seasonPass:infoEarnXp", {
+                    xp: lz.d
                   })
-                }), (0, mY.jsx)("li", {
-                  children: HY("seasonPass:infoTiers", {
-                    xp: qY.xpPerTier,
-                    tiers: qY.tierCount
+                }), (0, fO.jsx)("li", {
+                  children: LO("seasonPass:infoTiers", {
+                    xp: nO.xpPerTier,
+                    tiers: nO.tierCount
                   })
-                }), (0, mY.jsx)("li", {
-                  children: HY("seasonPass:infoTracks")
-                }), (0, mY.jsx)("li", {
-                  children: HY("seasonPass:infoHyperLater")
+                }), (0, fO.jsx)("li", {
+                  children: LO("seasonPass:infoTracks")
+                }), (0, fO.jsx)("li", {
+                  children: LO("seasonPass:infoHyperLater")
                 })]
               })
             })]
-          }), (0, mY.jsxs)("span", {
+          }), (0, fO.jsxs)("span", {
             className: "SeasonPassHeaderTimeLeft",
-            children: [(0, mY.jsx)(GY.e, {
+            children: [(0, fO.jsx)(KO.c, {
               name: "hourglass"
-            }), " ", oY ? HY("seasonPass:endsIn", {
-              time: (0, Ov.d)((QY.endsAtMs - CY) / 6e4)
-            }) : (0, aY.c)(QY.claimEndsAtMs, HY, CY)]
+            }), " ", gO ? LO("seasonPass:endsIn", {
+              time: (0, uz.c)((yO.endsAtMs - tO) / 6e4)
+            }) : (0, PO.d)(yO.claimEndsAtMs, LO, tO)]
           })]
-        }), (0, mY.jsxs)("div", {
+        }), (0, fO.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, mY.jsxs)("div", {
+          children: [(0, fO.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, mY.jsx)("span", {
+            children: [(0, fO.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: HY("seasonPass:tier"),
-              "aria-label": fY ? void 0 : `${HY("seasonPass:tier")} ${VY}`,
-              children: !fY && VY
-            }), (0, mY.jsxs)("div", {
+              title: LO("seasonPass:tier"),
+              "aria-label": VO ? void 0 : `${LO("seasonPass:tier")} ${BO}`,
+              children: !VO && BO
+            }), (0, fO.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": fY ? void 0 : Math.round(KY),
-              "aria-busy": fY,
-              children: [(0, mY.jsx)("div", {
+              "aria-valuenow": VO ? void 0 : Math.round(DO),
+              "aria-busy": VO,
+              children: [(0, fO.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${KY}%`
+                  width: `${DO}%`
                 }
-              }), (0, mY.jsxs)("span", {
+              }), (0, fO.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [!fY && FY && HY("seasonPass:passComplete"), xY && HY("seasonPass:xpProgress", {
-                  xp: yY,
-                  xpForNextTier: pY
+                children: [!VO && wO && LO("seasonPass:passComplete"), bO && LO("seasonPass:xpProgress", {
+                  xp: HO,
+                  xpForNextTier: QO
                 })]
               })]
-            }), xY && (0, mY.jsxs)(mY.Fragment, {
-              children: [(0, mY.jsx)(GY.e, {
+            }), bO && (0, fO.jsxs)(fO.Fragment, {
+              children: [(0, fO.jsx)(KO.c, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, mY.jsx)("span", {
+              }), (0, fO.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: VY + 1
+                children: BO + 1
               })]
             })]
-          }), (0, mY.jsxs)("div", {
+          }), (0, fO.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [oY && !FY && eY && (0, mY.jsxs)("span", {
+            children: [gO && !wO && UO && (0, fO.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, mY.jsx)(GY.e, {
+              children: [(0, fO.jsx)(KO.c, {
                 name: "angles-up"
-              }), " ", HY("seasonPass:xpBoostActive", {
-                multiplier: eY.multiplier,
-                time: (0, Ov.d)(Math.ceil((eY.endsAtMs - CY) / 6e4))
+              }), " ", LO("seasonPass:xpBoostActive", {
+                multiplier: UO.multiplier,
+                time: (0, uz.c)(Math.ceil((UO.endsAtMs - tO) / 6e4))
               })]
-            }), oY && !FY && !eY && (0, mY.jsx)("span", {
+            }), gO && !wO && !UO && (0, fO.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: HY("seasonPass:playToEarn")
-            }), vY.type === uv.b.ANONYMOUS && (0, mY.jsx)("span", {
+              children: LO("seasonPass:playToEarn")
+            }), zO.type === Tz.e.ANONYMOUS && (0, fO.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: HY("seasonPass:logInToKeep")
+              children: LO("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, mY.jsx)(Wv.b, {
-          count: QY.claimable.length,
-          claiming: bY
-        }), null !== lY && (0, mY.jsx)(lH.e, {
+        }), (0, fO.jsx)(qz.e, {
+          count: yO.claimable.length,
+          claiming: EO
+        }), null !== kO && (0, fO.jsx)(LL.c, {
           className: "SeasonPassHeaderTabs",
-          ariaLabel: HY("seasonPass:title"),
+          ariaLabel: LO("seasonPass:title"),
           options: [{
             value: "pass",
-            label: HY("seasonPass:passTab")
+            label: LO("seasonPass:passTab")
           }, {
             value: "gifting",
-            label: `\ud83c\udf81 ${HY("seasonPass:giftingTab")}`
+            label: `\ud83c\udf81 ${LO("seasonPass:giftingTab")}`
           }],
-          value: lY.value,
-          onChange: lY.onChange,
+          value: kO.value,
+          onChange: kO.onChange,
           padTabs: "2"
         })]
       })
     }
-    var Ev = bY(4960),
-      Uv = bY(4823),
-      Nv = bY(38596),
-      Iv = bY(38612),
-      sv = bY(4120),
-      nv = bY(38608);
+    var Nz = EO(4849),
+      Iz = EO(4711),
+      Yz = EO(38304),
+      Xz = EO(38318),
+      az = EO(4038),
+      Cz = EO(38316);
 
-    function Mv(YY) {
+    function Pz(OO) {
       let {
-        view: QY
-      } = YY;
+        view: yO
+      } = OO;
       const {
-        t: bY,
-        selectedLanguage: HY
-      } = (0, ZY.B)(), {
-        config: vY,
-        state: BY
-      } = QY, VY = vY.tierCount, yY = (0, gv.k)(QY) ? (0, wv.h)(vY, BY.xp, VY) : null, [pY, fY] = (0, lY.useState)(null), CY = (0, lY.useRef)(!0);
-      if ((0, lY.useEffect)((() => (CY.current = !0, () => {
-          CY.current = !1
-        })), []), null === yY && null === pY) return null;
-      return (0, mY.jsx)("div", {
+        t: EO,
+        selectedLanguage: LO
+      } = (0, hO.B)(), {
+        config: zO,
+        state: dO
+      } = yO, BO = zO.tierCount, HO = (0, oz.q)(yO) ? (0, jz.j)(zO, dO.xp, BO) : null, [QO, VO] = (0, kO.useState)(null), tO = (0, kO.useRef)(!0);
+      if ((0, kO.useEffect)((() => (tO.current = !0, () => {
+          tO.current = !1
+        })), []), null === HO && null === QO) return null;
+      return (0, fO.jsx)("div", {
         className: "SeasonPassTrackUnlockAll",
-        children: (0, mY.jsx)(qv.g, {
-          tooltipInner: (0, mY.jsx)("div", {
+        children: (0, fO.jsx)(dz.g, {
+          tooltipInner: (0, fO.jsx)("div", {
             className: "CircleInfoTooltip",
-            children: bY(BY.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+            children: EO(dO.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
           }),
           placement: "top",
-          children: (0, mY.jsx)(qY.n, {
-            loading: null !== pY,
+          children: (0, fO.jsx)(nO.j, {
+            loading: null !== QO,
             onClick: () => {
-              null !== yY && null === pY && (async YY => {
-                const QY = (0, wv.g)(vY, {
-                  tier: VY,
-                  track: BY.hasHyperRank ? "hyper" : "free"
+              null !== HO && null === QO && (async OO => {
+                const yO = (0, jz.f)(zO, {
+                  tier: BO,
+                  track: dO.hasHyperRank ? "hyper" : "free"
                 });
-                if (!await (0, nv.c)(bY, HY.code, QY, VY, YY)) return;
-                fY(YY);
-                const lY = await (0, nv.f)(VY, YY);
-                CY.current && fY(null), null !== lY && bH.j.showMessage({
-                  translationKey: lY
+                if (!await (0, Cz.e)(EO, LO.code, yO, BO, OO)) return;
+                VO(OO);
+                const kO = await (0, Cz.f)(BO, OO);
+                tO.current && VO(null), null !== kO && kL.k.showMessage({
+                  translationKey: kO
                 })
-              })(yY)
+              })(HO)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${VY}:${yY}`
+              value: `${BO}:${HO}`
             },
-            children: (0, mY.jsxs)("span", {
+            children: (0, fO.jsxs)("span", {
               className: "SeasonPassTrackUnlockAllLabel",
-              children: [bY("seasonPass:unlockAll"), (0, mY.jsx)("span", {
+              children: [EO("seasonPass:unlockAll"), (0, fO.jsx)("span", {
                 children: "\xb7"
-              }), (0, mY.jsx)(sv.c, {
-                amount: null !== yY && void 0 !== yY ? yY : pY
+              }), (0, fO.jsx)(az.b, {
+                amount: null !== HO && void 0 !== HO ? HO : QO
               })]
             })
           })
         })
       })
     }
-    var av = bY(38620),
-      Xv = bY(1921),
-      Tv = bY(6856),
-      Rv = bY(38624),
-      Sv = bY(38631);
+    var rz = EO(38327),
+      Wz = EO(1777),
+      Az = EO(6668),
+      ez = EO(38330),
+      Sz = EO(38339);
 
-    function Jv(YY) {
-      var QY, bY;
+    function Mz(OO) {
+      var yO, EO;
       let {
-        view: HY,
-        claimingKeys: vY,
-        hyperWaitingCount: qY,
-        onClaim: BY,
-        hidden: VY = !1
-      } = YY;
+        view: LO,
+        claimingKeys: zO,
+        hyperWaitingCount: nO,
+        onClaim: dO,
+        hidden: BO = !1
+      } = OO;
       const {
-        t: yY
-      } = (0, ZY.B)(), pY = (0, lY.useRef)(null), fY = (0, lY.useRef)(null);
-      (0, Xv.d)(fY);
+        t: HO
+      } = (0, hO.B)(), QO = (0, kO.useRef)(null), VO = (0, kO.useRef)(null);
+      (0, Wz.b)(VO);
       const {
-        config: CY,
-        tier: oY,
-        xpIntoTier: FY,
-        xpForNextTier: xY,
-        state: KY
-      } = HY, eY = (0, WY.c)().userContext.getOwnedCosmeticPacks(), GY = (0, gv.k)(HY), AY = (0, Iv.j)(KY.hasHyperRank, GY), LY = (0, lY.useRef)(!1);
-      (0, lY.useLayoutEffect)((() => {
-        HY.placeholder || (LY.current = !1)
-      }), [HY.placeholder]);
-      const PY = null !== (QY = null === (bY = HY.claimable[0]) || void 0 === bY ? void 0 : bY.tier) && void 0 !== QY ? QY : Math.min(oY + 1, CY.tierCount),
+        config: tO,
+        tier: gO,
+        xpIntoTier: wO,
+        xpForNextTier: bO,
+        state: DO
+      } = LO, UO = (0, uO.d)().userContext.getOwnedCosmeticPacks(), KO = (0, oz.q)(LO), cO = (0, Xz.i)(DO.hasHyperRank, KO), FO = (0, kO.useRef)(!1);
+      (0, kO.useLayoutEffect)((() => {
+        LO.placeholder || (FO.current = !1)
+      }), [LO.placeholder]);
+      const GO = null !== (yO = null === (EO = LO.claimable[0]) || void 0 === EO ? void 0 : EO.tier) && void 0 !== yO ? yO : Math.min(gO + 1, tO.tierCount),
         {
-          drawn: rY,
-          allDrawn: jY,
-          show: cY,
-          showAll: hY
-        } = (0, Tv.l)(CY.tierCount, kv, VY),
-        wY = (0, lY.useRef)(null);
-      (0, lY.useLayoutEffect)((() => {
-        const YY = pY.current;
-        if (!LY.current) {
-          const QY = YY.querySelector(`[data-tier="${PY}"]`).getBoundingClientRect(),
-            bY = YY.getBoundingClientRect();
-          YY.scrollLeft += QY.left - bY.left - .3 * YY.clientWidth, YY.scrollTop += QY.top - bY.top - .3 * YY.clientHeight, wY.current = {
-            left: YY.scrollLeft,
-            top: YY.scrollTop
+          drawn: ZO,
+          allDrawn: vO,
+          show: JO,
+          showAll: pO
+        } = (0, Az.f)(tO.tierCount, On, BO),
+        mO = (0, kO.useRef)(null);
+      (0, kO.useLayoutEffect)((() => {
+        const OO = QO.current;
+        if (!FO.current) {
+          const yO = OO.querySelector(`[data-tier="${GO}"]`).getBoundingClientRect(),
+            EO = OO.getBoundingClientRect();
+          OO.scrollLeft += yO.left - EO.left - .3 * OO.clientWidth, OO.scrollTop += yO.top - EO.top - .3 * OO.clientHeight, mO.current = {
+            left: OO.scrollLeft,
+            top: OO.scrollTop
           }
         }
-        jY || cY((0, Tv.e)(YY, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
-      }), [PY, HY.placeholder]), (0, lY.useLayoutEffect)((() => {
-        if (jY) return;
-        const YY = pY.current;
-        return (0, Tv.h)(YY, (() => {
-          cY((0, Tv.e)(YY, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+        vO || JO((0, Az.b)(OO, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+      }), [GO, LO.placeholder]), (0, kO.useLayoutEffect)((() => {
+        if (vO) return;
+        const OO = QO.current;
+        return (0, Az.c)(OO, (() => {
+          JO((0, Az.b)(OO, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
         }))
-      }), [jY, cY]), (0, lY.useEffect)((() => {
-        const YY = pY.current;
+      }), [vO, JO]), (0, kO.useEffect)((() => {
+        const OO = QO.current;
 
-        function QY(QY) {
-          LY.current = !0, Math.abs(QY.deltaY) <= Math.abs(QY.deltaX) || YY.scrollWidth <= YY.clientWidth || (QY.preventDefault(), YY.scrollLeft += QY.deltaY)
+        function yO(yO) {
+          FO.current = !0, Math.abs(yO.deltaY) <= Math.abs(yO.deltaX) || OO.scrollWidth <= OO.clientWidth || (yO.preventDefault(), OO.scrollLeft += yO.deltaY)
         }
-        return YY.addEventListener("wheel", QY, {
+        return OO.addEventListener("wheel", yO, {
           passive: !1
         }), () => {
-          YY.removeEventListener("wheel", QY)
+          OO.removeEventListener("wheel", yO)
         }
       }), []);
-      const dY = xY > 0 ? FY / xY : 1;
-      return (0, mY.jsxs)("div", {
-        className: DY()("SeasonPassTrack", {
-          SeasonPassTrackHyperLocked: !KY.hasHyperRank
+      const jO = bO > 0 ? wO / bO : 1;
+      return (0, fO.jsxs)("div", {
+        className: RO()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !DO.hasHyperRank
         }),
-        style: VY ? Rv.e : void 0,
-        children: [(0, mY.jsxs)("div", {
+        style: BO ? ez.b : void 0,
+        children: [(0, fO.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, mY.jsxs)("div", {
-            className: DY()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
-              SeasonPassTrackLabelWithUpsell: !KY.hasHyperRank || AY
+          children: [(0, fO.jsxs)("div", {
+            className: RO()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !DO.hasHyperRank || cO
             }),
-            ref: fY,
-            children: [(0, mY.jsx)(Uv.c, {
+            ref: VO,
+            children: [(0, fO.jsx)(Iz.d, {
               track: "hyper",
-              name: yY("seasonPass:hyperTrack"),
-              locked: !KY.hasHyperRank
-            }), (0, mY.jsx)(Iv.c, {
-              waitingCount: qY,
-              hasHyperRank: KY.hasHyperRank,
-              accruing: GY
+              name: HO("seasonPass:hyperTrack"),
+              locked: !DO.hasHyperRank
+            }), (0, fO.jsx)(Xz.e, {
+              waitingCount: nO,
+              hasHyperRank: DO.hasHyperRank,
+              accruing: KO
             })]
-          }), (0, mY.jsx)("div", {
+          }), (0, fO.jsx)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: (0, mY.jsx)(Uv.c, {
+            children: (0, fO.jsx)(Iz.d, {
               track: "free",
-              name: yY("seasonPass:freeTrack")
+              name: HO("seasonPass:freeTrack")
             })
           })]
-        }), (0, mY.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: pY,
+          ref: QO,
           onPointerDown: () => {
-            LY.current = !0
+            FO.current = !0
           },
-          onScroll: YY => {
-            const QY = wY.current,
+          onScroll: OO => {
+            const yO = mO.current,
               {
-                scrollLeft: bY,
-                scrollTop: lY
-              } = YY.currentTarget;
-            jY || (null === QY || void 0 === QY ? void 0 : QY.left) === bY && QY.top === lY || hY()
+                scrollLeft: EO,
+                scrollTop: kO
+              } = OO.currentTarget;
+            vO || (null === yO || void 0 === yO ? void 0 : yO.left) === EO && yO.top === kO || pO()
           },
-          children: (0, mY.jsxs)("div", {
+          children: (0, fO.jsxs)("div", {
             className: "SeasonPassTrackRow",
-            children: [CY.tiers.map((YY => {
-              const QY = YY.tier,
-                bY = function(YY, QY, bY) {
-                  if (YY <= QY) return "reached";
-                  return bY && YY === QY + 1 ? "earning" : "locked"
-                }(QY, oY, GY),
-                lY = "earning" === bY,
-                qY = QY === CY.tierCount,
-                VY = (0, Sv.b)(QY, oY, CY.tierCount, GY, dY);
-              return (0, mY.jsx)(Yq, {
-                tierRewards: YY,
-                final: qY,
-                drawTiles: qY || QY >= rY.from && QY <= rY.to,
-                nodeState: bY,
-                roadFillLeft: VY.left,
-                roadFillRight: VY.right,
-                progress: lY ? dY : 0,
-                freeState: HY.tileState({
-                  tier: QY,
+            children: [tO.tiers.map((OO => {
+              const yO = OO.tier,
+                EO = function(OO, yO, EO) {
+                  if (OO <= yO) return "reached";
+                  return EO && OO === yO + 1 ? "earning" : "locked"
+                }(yO, gO, KO),
+                kO = "earning" === EO,
+                nO = yO === tO.tierCount,
+                BO = (0, Sz.e)(yO, gO, tO.tierCount, KO, jO);
+              return (0, fO.jsx)(yn, {
+                tierRewards: OO,
+                final: nO,
+                drawTiles: nO || yO >= ZO.from && yO <= ZO.to,
+                nodeState: EO,
+                roadFillLeft: BO.left,
+                roadFillRight: BO.right,
+                progress: kO ? jO : 0,
+                freeState: LO.tileState({
+                  tier: yO,
                   track: "free"
                 }),
-                hyperState: HY.tileState({
-                  tier: QY,
+                hyperState: LO.tileState({
+                  tier: yO,
                   track: "hyper"
                 }),
-                freeClaiming: vY.has((0, gv.p)({
-                  tier: QY,
+                freeClaiming: zO.has((0, oz.w)({
+                  tier: yO,
                   track: "free"
                 })),
-                hyperClaiming: vY.has((0, gv.p)({
-                  tier: QY,
+                hyperClaiming: zO.has((0, oz.w)({
+                  tier: yO,
                   track: "hyper"
                 })),
-                freeOwnedSuperGems: (0, aY.h)(CY, {
-                  tier: QY,
+                freeOwnedSuperGems: (0, PO.j)(tO, {
+                  tier: yO,
                   track: "free"
-                }, eY),
-                hyperOwnedSuperGems: (0, aY.h)(CY, {
-                  tier: QY,
+                }, UO),
+                hyperOwnedSuperGems: (0, PO.j)(tO, {
+                  tier: yO,
                   track: "hyper"
-                }, eY),
-                hasHyperRank: KY.hasHyperRank,
-                onClaim: BY
-              }, QY)
-            })), !HY.placeholder && (0, mY.jsx)(Mv, {
-              view: HY
+                }, UO),
+                hasHyperRank: DO.hasHyperRank,
+                onClaim: dO
+              }, yO)
+            })), !LO.placeholder && (0, fO.jsx)(Pz, {
+              view: LO
             })]
           })
         })]
       })
     }
-    const kv = 2;
-    const Yq = (0, lY.memo)((function(YY) {
+    const On = 2;
+    const yn = (0, kO.memo)((function(OO) {
       let {
-        tierRewards: QY,
-        final: bY,
-        drawTiles: lY,
-        nodeState: HY,
-        roadFillLeft: vY,
-        roadFillRight: qY,
-        progress: BY,
-        freeState: VY,
-        hyperState: yY,
-        freeClaiming: pY,
-        hyperClaiming: ZY,
-        freeOwnedSuperGems: fY,
-        hyperOwnedSuperGems: CY,
-        hasHyperRank: oY,
-        onClaim: FY
-      } = YY;
+        tierRewards: yO,
+        final: EO,
+        drawTiles: kO,
+        nodeState: LO,
+        roadFillLeft: zO,
+        roadFillRight: nO,
+        progress: dO,
+        freeState: BO,
+        hyperState: HO,
+        freeClaiming: QO,
+        hyperClaiming: hO,
+        freeOwnedSuperGems: VO,
+        hyperOwnedSuperGems: tO,
+        hasHyperRank: gO,
+        onClaim: wO
+      } = OO;
       const {
-        tier: xY
-      } = QY;
-      return (0, mY.jsxs)("div", {
-        className: DY()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnFinal: bY
+        tier: bO
+      } = yO;
+      return (0, fO.jsxs)("div", {
+        className: RO()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: EO
         }),
-        "data-tier": xY,
-        children: [(0, mY.jsx)(lq, {
-          tier: xY,
+        "data-tier": bO,
+        children: [(0, fO.jsx)(Ln, {
+          tier: bO,
           track: "hyper",
-          reward: lY ? QY.hyper : null,
-          tileState: yY,
-          claiming: ZY,
-          ownedSuperGems: CY,
-          hyperMark: bq(oY, yY),
-          final: bY,
-          onClaim: FY
-        }), (0, mY.jsxs)("div", {
+          reward: kO ? yO.hyper : null,
+          tileState: HO,
+          claiming: hO,
+          ownedSuperGems: tO,
+          hyperMark: kn(gO, HO),
+          final: EO,
+          onClaim: wO
+        }), (0, fO.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, mY.jsx)(Qq, {
+          children: [(0, fO.jsx)(En, {
             side: "left",
-            fill: vY
-          }), (0, mY.jsx)(Qq, {
+            fill: zO
+          }), (0, fO.jsx)(En, {
             side: "right",
-            fill: qY
-          }), (0, mY.jsx)(av.c, {
-            tier: xY,
-            state: HY,
-            progress: BY
+            fill: nO
+          }), (0, fO.jsx)(rz.e, {
+            tier: bO,
+            state: LO,
+            progress: dO
           })]
-        }), (0, mY.jsx)(lq, {
-          tier: xY,
+        }), (0, fO.jsx)(Ln, {
+          tier: bO,
           track: "free",
-          reward: lY ? QY.free : null,
-          tileState: VY,
-          claiming: pY,
-          ownedSuperGems: fY,
+          reward: kO ? yO.free : null,
+          tileState: BO,
+          claiming: QO,
+          ownedSuperGems: VO,
           hyperMark: null,
-          final: bY,
-          onClaim: FY
+          final: EO,
+          onClaim: wO
         })]
       })
     }));
 
-    function Qq(YY) {
+    function En(OO) {
       let {
-        side: QY,
-        fill: bY
-      } = YY;
-      return (0, mY.jsx)("span", {
-        className: DY()("SeasonPassTrackRoadHalf", {
-          SeasonPassTrackRoadLeft: "left" === QY,
-          SeasonPassTrackRoadRight: "right" === QY,
-          SeasonPassTrackRoadFilled: bY >= 1
+        side: yO,
+        fill: EO
+      } = OO;
+      return (0, fO.jsx)("span", {
+        className: RO()("SeasonPassTrackRoadHalf", {
+          SeasonPassTrackRoadLeft: "left" === yO,
+          SeasonPassTrackRoadRight: "right" === yO,
+          SeasonPassTrackRoadFilled: EO >= 1
         }),
-        children: bY > 0 && bY < 1 && (0, mY.jsx)("span", {
+        children: EO > 0 && EO < 1 && (0, fO.jsx)("span", {
           className: "SeasonPassTrackRoadProgress",
           style: {
-            "--seasonPassRoadFill": bY
+            "--seasonPassRoadFill": EO
           }
         })
       })
     }
 
-    function bq(YY, QY) {
-      return YY ? null : "claimed" === QY ? "bolt" : "padlock"
+    function kn(OO, yO) {
+      return OO ? null : "claimed" === yO ? "bolt" : "padlock"
     }
 
-    function lq(YY) {
+    function Ln(OO) {
       let {
-        tier: QY,
-        track: bY,
-        reward: lY,
-        tileState: HY,
-        claiming: vY,
-        ownedSuperGems: qY,
-        hyperMark: BY,
-        final: VY,
-        onClaim: yY
-      } = YY;
+        tier: yO,
+        track: EO,
+        reward: kO,
+        tileState: LO,
+        claiming: zO,
+        ownedSuperGems: nO,
+        hyperMark: dO,
+        final: BO,
+        onClaim: HO
+      } = OO;
       const {
-        t: pY
-      } = (0, ZY.B)();
-      return lY ? (0, mY.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${bY}`,
-        children: (0, mY.jsx)(Ev.e, {
-          reward: lY,
-          tileState: HY,
-          track: bY,
+        t: QO
+      } = (0, hO.B)();
+      return kO ? (0, fO.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${EO}`,
+        children: (0, fO.jsx)(Nz.f, {
+          reward: kO,
+          tileState: LO,
+          track: EO,
           size: "large",
           onClaim: () => {
-            yY({
-              tier: QY,
-              track: bY
+            HO({
+              tier: yO,
+              track: EO
             })
           },
-          claiming: vY,
-          hyperMark: BY,
-          ownedSuperGems: qY,
+          claiming: zO,
+          hyperMark: dO,
+          ownedSuperGems: nO,
           onPreview: () => {
-            (0, Nv.k)(lY, {
-              tier: QY,
-              track: bY
+            (0, Yz.k)(kO, {
+              tier: yO,
+              track: EO
             })
           },
-          children: VY && (0, mY.jsx)("span", {
+          children: BO && (0, fO.jsx)("span", {
             className: "SeasonPassTrackFinalRibbon",
-            children: pY("seasonPass:finalReward")
+            children: QO("seasonPass:finalReward")
           })
         })
-      }) : (0, mY.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${bY}`
+      }) : (0, fO.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${EO}`
       })
     }
-    var Hq = bY(5083),
-      vq = bY(38640),
-      qq = bY(38652);
+    var zn = EO(4976),
+      nn = EO(38346),
+      dn = EO(38360);
 
-    function Bq(YY) {
+    function Bn(OO) {
       let {
-        show: QY
-      } = YY;
+        show: yO
+      } = OO;
       const {
-        keys: bY,
-        shownKey: lY
-      } = (0, Rv.f)(QY);
-      return (0, mY.jsx)(mY.Fragment, {
-        children: bY.map((YY => (0, mY.jsx)(Vq, {
-          show: YY === lY
-        }, YY)))
+        keys: EO,
+        shownKey: kO
+      } = (0, ez.d)(yO);
+      return (0, fO.jsx)(fO.Fragment, {
+        children: EO.map((OO => (0, fO.jsx)(Hn, {
+          show: OO === kO
+        }, OO)))
       })
     }
 
-    function Vq(YY) {
+    function Hn(OO) {
       let {
-        show: QY
-      } = YY;
+        show: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, ZY.B)(), HY = (0, bQ.f)();
-      (0, lY.useEffect)((() => QY ? Nv.f : void 0), [QY]);
-      const [vY, qY] = (0, dv.i)((YY => {
-        (0, MY.reportAnalyticsClick)({
+        t: EO
+      } = (0, hO.B)(), LO = (0, Ey.i)();
+      (0, kO.useEffect)((() => yO ? Yz.e : void 0), [yO]);
+      const [zO, nO] = (0, sz.c)((OO => {
+        (0, CO.reportAnalyticsClick)({
           id: "season_pass.open",
-          value: YY
+          value: OO
         })
       })), {
-        userContext: BY
-      } = (0, WY.c)(), VY = "loaded" === HY.status ? HY.view : "noSeason" === HY.status ? null : (0, zv.d)(BY.getPlayerRanks().includes("hyper"));
-      return (0, mY.jsxs)("div", {
+        userContext: dO
+      } = (0, uO.d)(), BO = "loaded" === LO.status ? LO.view : "noSeason" === LO.status ? null : (0, iz.d)(dO.getPlayerRanks().includes("hyper"));
+      return (0, fO.jsxs)("div", {
         className: "SeasonPassScreen",
-        style: QY ? void 0 : Rv.e,
-        children: [null === VY && "loading" === HY.status && (0, mY.jsx)(xQ.d, {}), null === VY && "error" === HY.status && (0, mY.jsx)(yq, {}), "noSeason" === HY.status && (0, mY.jsx)("div", {
+        style: yO ? void 0 : ez.b,
+        children: [null === BO && "loading" === LO.status && (0, fO.jsx)(by.d, {}), null === BO && "error" === LO.status && (0, fO.jsx)(Qn, {}), "noSeason" === LO.status && (0, fO.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, mY.jsx)("p", {
+          children: (0, fO.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, aY.g)(bY)
+            children: (0, PO.g)(EO)
           })
-        }), null !== VY && (0, mY.jsx)(Zq, {
-          show: QY,
-          view: VY,
-          claimingKeys: "loaded" === HY.status ? HY.claimingKeys : pq,
-          loadFailed: "error" === HY.status,
-          tab: vY,
-          onTabChange: qY
+        }), null !== BO && (0, fO.jsx)(Vn, {
+          show: yO,
+          view: BO,
+          claimingKeys: "loaded" === LO.status ? LO.claimingKeys : hn,
+          loadFailed: "error" === LO.status,
+          tab: zO,
+          onTabChange: nO
         })]
       })
     }
 
-    function yq() {
+    function Qn() {
       const {
-        t: YY
-      } = (0, ZY.B)();
-      return (0, mY.jsx)(qq.e, {
-        message: YY("seasonPass:errorLoad"),
+        t: OO
+      } = (0, hO.B)();
+      return (0, fO.jsx)(dn.b, {
+        message: OO("seasonPass:errorLoad"),
         onRetry: () => {
-          bQ.d.retry()
+          Ey.e.retry()
         }
       })
     }
-    const pq = new Set;
+    const hn = new Set;
 
-    function Zq(YY) {
+    function Vn(OO) {
       let {
-        show: QY,
-        view: bY,
-        claimingKeys: HY,
-        loadFailed: vY,
-        tab: qY,
-        onTabChange: BY
-      } = YY;
-      const VY = bY.config.gifting,
-        yY = null !== VY && "gifting" === qY,
-        pY = bY.config.tiers.filter((YY => "needsHyper" === bY.tileState({
-          tier: YY.tier,
+        show: yO,
+        view: EO,
+        claimingKeys: LO,
+        loadFailed: zO,
+        tab: nO,
+        onTabChange: dO
+      } = OO;
+      const BO = EO.config.gifting,
+        HO = null !== BO && "gifting" === nO,
+        QO = EO.config.tiers.filter((OO => "needsHyper" === EO.tileState({
+          tier: OO.tier,
           track: "hyper"
         }))).length,
-        ZY = HY.size > 0,
-        fY = (0, Hq.x)(),
-        CY = (0, lY.useRef)({
-          view: bY,
-          itemsEnabled: fY
+        hO = LO.size > 0,
+        VO = (0, zn.A)(),
+        tO = (0, kO.useRef)({
+          view: EO,
+          itemsEnabled: VO
         });
-      CY.current = {
-        view: bY,
-        itemsEnabled: fY
+      tO.current = {
+        view: EO,
+        itemsEnabled: VO
       };
-      const oY = (0, lY.useCallback)((YY => {
+      const gO = (0, kO.useCallback)((OO => {
           const {
-            view: QY,
-            itemsEnabled: bY
-          } = CY.current, lY = (0, wv.g)(QY.config, YY);
-          null !== lY && (0, gv.m)(lY, QY, bY) ? (0, Nv.k)(lY, YY) : function(YY) {
-            bQ.d.claim(YY).catch((YY => {
-              console.error("Failed to claim season pass reward", YY)
+            view: yO,
+            itemsEnabled: EO
+          } = tO.current, kO = (0, jz.f)(yO.config, OO);
+          null !== kO && (0, oz.t)(kO, yO, EO) ? (0, Yz.k)(kO, OO) : function(OO) {
+            Ey.e.claim(OO).catch((OO => {
+              console.error("Failed to claim season pass reward", OO)
             }))
-          }(YY)
+          }(OO)
         }), []),
         {
-          keys: FY,
-          shownKey: xY
-        } = (0, Rv.f)(!yY && !vY);
-      return (0, mY.jsxs)("div", {
-        className: DY()("SeasonPassScreenLoaded", {
-          SeasonPassScreenLoadedGifting: yY,
-          SeasonPassScreenPlaceholder: bY.placeholder
+          keys: wO,
+          shownKey: bO
+        } = (0, ez.d)(!HO && !zO);
+      return (0, fO.jsxs)("div", {
+        className: RO()("SeasonPassScreenLoaded", {
+          SeasonPassScreenLoadedGifting: HO,
+          SeasonPassScreenPlaceholder: EO.placeholder
         }),
-        children: [(0, mY.jsx)(tv, {
-          view: bY,
-          claiming: ZY,
-          tabs: null !== VY ? {
-            value: qY,
-            onChange: BY
+        children: [(0, fO.jsx)(xz, {
+          view: EO,
+          claiming: hO,
+          tabs: null !== BO ? {
+            value: nO,
+            onChange: dO
           } : null
-        }), yY && (0, mY.jsx)(vq.b, {
-          seasonId: bY.state.seasonId,
-          config: VY,
-          accruing: (0, gv.k)(bY)
-        }, bY.state.seasonId), !yY && vY && (0, mY.jsx)(yq, {}), FY.map((YY => {
-          const vY = !QY || YY !== xY;
-          return (0, mY.jsxs)(lY.Fragment, {
-            children: [(0, mY.jsx)(Jv, {
-              view: bY,
-              claimingKeys: HY,
-              hyperWaitingCount: pY,
-              onClaim: oY,
-              hidden: vY
-            }), (0, mY.jsxs)("div", {
+        }), HO && (0, fO.jsx)(nn.e, {
+          seasonId: EO.state.seasonId,
+          config: BO,
+          accruing: (0, oz.q)(EO)
+        }, EO.state.seasonId), !HO && zO && (0, fO.jsx)(Qn, {}), wO.map((OO => {
+          const zO = !yO || OO !== bO;
+          return (0, fO.jsxs)(kO.Fragment, {
+            children: [(0, fO.jsx)(Mz, {
+              view: EO,
+              claimingKeys: LO,
+              hyperWaitingCount: QO,
+              onClaim: gO,
+              hidden: zO
+            }), (0, fO.jsxs)("div", {
               className: "SeasonPassScreenActions",
-              style: vY ? Rv.e : void 0,
-              children: [(0, mY.jsx)(Wv.b, {
-                count: bY.claimable.length,
-                claiming: ZY
-              }), (0, mY.jsx)(Iv.c, {
-                waitingCount: pY,
-                hasHyperRank: bY.state.hasHyperRank,
-                accruing: (0, gv.k)(bY)
+              style: zO ? ez.b : void 0,
+              children: [(0, fO.jsx)(qz.e, {
+                count: EO.claimable.length,
+                claiming: hO
+              }), (0, fO.jsx)(Xz.e, {
+                waitingCount: QO,
+                hasHyperRank: EO.state.hasHyperRank,
+                accruing: (0, oz.q)(EO)
               })]
             })]
-          }, YY)
+          }, OO)
         }))]
       })
     }
-    const fq = () => Promise.all([bY.e(303), bY.e(334), bY.e(302), bY.e(314), bY.e(337), bY.e(345), bY.e(338)]).then((() => bY(44822))),
-      Cq = (0, QQ.c)() ? {
-        Label: (0, lY.lazy)((() => fq().then((YY => ({
-          default: YY.LegacyAchievementsTabLabel
+    const tn = () => Promise.all([EO.e(303), EO.e(334), EO.e(302), EO.e(314), EO.e(337), EO.e(345), EO.e(338)]).then((() => EO(44483))),
+      gn = (0, yy.b)() ? {
+        Label: (0, kO.lazy)((() => tn().then((OO => ({
+          default: OO.LegacyAchievementsTabLabel
         }))))),
-        Shown: (0, lY.lazy)((() => fq().then((YY => ({
-          default: YY.LegacyAchievementsTabShown
+        Shown: (0, kO.lazy)((() => tn().then((OO => ({
+          default: OO.LegacyAchievementsTabShown
         }))))),
-        Body: (0, lY.lazy)(fq)
+        Body: (0, kO.lazy)(tn)
       } : null,
-      oq = YY => {
+      wn = OO => {
         let {
-          action: QY,
-          padAction: bY
-        } = YY;
+          action: yO,
+          padAction: EO
+        } = OO;
         const {
-          isTouchScreen: lY
-        } = (0, vY.o)(["isTouchScreen"]), HY = (0, dY.y)();
-        return lY && !HY ? null : (0, mY.jsx)(wY.b, {
+          isTouchScreen: kO
+        } = (0, zO.r)(["isTouchScreen"]), LO = (0, jO.x)();
+        return kO && !LO ? null : (0, fO.jsx)(mO.c, {
           className: "EverythingMenuTabKey",
-          noaAction: QY,
+          noaAction: yO,
           padHidesKey: !0,
-          padMenuShortcut: bY
+          padMenuShortcut: EO
         })
       },
-      Fq = (0, lY.memo)((function() {
+      bn = (0, kO.memo)((function() {
         const {
-          t: YY
-        } = (0, ZY.B)(), {
-          gameState: QY,
-          crosshairGameView: bY,
-          everythingMenuOverLoadingScreen: eY
-        } = (0, vY.o)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen"]), GY = (0, HQ.w)((0, lQ.h)()), {
-          userContext: AY
-        } = (0, WY.c)(), LY = (0, bQ.g)(), PY = (0, iY.usePurchasesAllowed)(), wY = (0, cY.E)(), {
-          view: dY
-        } = (0, SY.x)(), tY = "dot" === wY || null === wY && "ready" === (null === dY || void 0 === dY ? void 0 : dY.kind), EY = (YY, QY) => (0, mY.jsx)(oq, {
-          action: YY,
-          padAction: QY
-        }), [UY, NY] = (0, lY.useState)(null), [IY, QQ] = (0, lY.useState)(null), qQ = (0, lY.useRef)(null), BQ = (0, lY.useRef)(null);
-        (0, lY.useEffect)((() => {
-          var YY;
-          const QY = null === (YY = BQ.current) || void 0 === YY ? void 0 : YY.querySelector(".EverythingMenuTabActive");
-          null === QY || void 0 === QY || QY.scrollIntoView({
+          t: OO
+        } = (0, hO.B)(), {
+          gameState: yO,
+          crosshairGameView: EO,
+          everythingMenuOverLoadingScreen: UO
+        } = (0, zO.r)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen"]), KO = (0, Ly.u)((0, ky.h)()), {
+          userContext: cO
+        } = (0, uO.d)(), FO = (0, Ey.j)(), GO = (0, iO.usePurchasesAllowed)(), mO = (0, JO.K)(), {
+          view: jO
+        } = (0, eO.w)(), qO = "dot" === mO || null === mO && "ready" === (null === jO || void 0 === jO ? void 0 : jO.kind), xO = (OO, yO) => (0, fO.jsx)(wn, {
+          action: OO,
+          padAction: yO
+        }), [NO, IO] = (0, kO.useState)(null), [YO, yy] = (0, kO.useState)(null), ny = (0, kO.useRef)(null), dy = (0, kO.useRef)(null);
+        (0, kO.useEffect)((() => {
+          var OO;
+          const yO = null === (OO = dy.current) || void 0 === OO ? void 0 : OO.querySelector(".EverythingMenuTabActive");
+          null === yO || void 0 === yO || yO.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [GY]);
-        const VQ = {
-            ..."inGame" === QY ? {} : (0, qY.fb)({
+        }), [KO]);
+        const By = {
+            ..."inGame" === yO ? {} : (0, nO.gb)({
               focusOnClick: !1
             }),
-            ...BY.h
+            ...dO.d
           },
-          yQ = YY => {
-            const QY = (0, VY.i)((QY => {
-              (0, qY.cb)(QY.currentTarget), lQ.c.openPage(YY)
+          Hy = OO => {
+            const yO = (0, BO.h)((yO => {
+              (0, nO.$)(yO.currentTarget), ky.c.openPage(OO)
             }), "pointerup");
             return {
-              ...VQ,
-              onPointerDown: YY => {
-                VQ.onPointerDown(YY), QY.onPointerDown(YY)
+              ...By,
+              onPointerDown: OO => {
+                By.onPointerDown(OO), yO.onPointerDown(OO)
               },
-              onPointerUp: YY => {
-                VQ.onPointerUp(YY), QY.onPointerUp(YY)
+              onPointerUp: OO => {
+                By.onPointerUp(OO), yO.onPointerUp(OO)
               },
-              onClick: QY.onClick
+              onClick: yO.onClick
             }
           },
-          pQ = Cq && (0, mY.jsx)("div", {
-            ...yQ(FY.w),
+          Qy = gn && (0, fO.jsx)("div", {
+            ...Hy(wO.u),
             "data-pad-tab": !0,
-            "data-pad-selected": GY === FY.w ? "true" : void 0,
-            className: DY()("EverythingMenuTab EverythingMenuTabAchievements", {
-              EverythingMenuTabActive: GY === FY.w
+            "data-pad-selected": KO === wO.u ? "true" : void 0,
+            className: RO()("EverythingMenuTab EverythingMenuTabAchievements", {
+              EverythingMenuTabActive: KO === wO.u
             }),
-            children: (0, mY.jsx)(lY.Suspense, {
+            children: (0, fO.jsx)(kO.Suspense, {
               fallback: null,
-              children: (0, mY.jsx)(Cq.Label, {})
+              children: (0, fO.jsx)(gn.Label, {})
             })
           }),
-          ZQ = null !== GY;
-        (0, lY.useEffect)((() => {
-          GY === FY.n.CUSTOMISATION ? (0, MY.reportAnalyticsClick)({
+          hy = null !== KO;
+        (0, kO.useEffect)((() => {
+          KO === wO.m.CUSTOMISATION ? (0, CO.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, RY.e)()
-          }) : null === GY && vY.d.get("everythingMenuOverLoadingScreen") && vY.d.set({
+            value: (0, AO.d)()
+          }) : null === KO && zO.e.get("everythingMenuOverLoadingScreen") && zO.e.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [GY]);
-        const fQ = GY !== FY.n.COSMETIC_SHOP && !bY,
-          CQ = GY === FY.n.SHOP;
-        async function oQ() {
+        }), [KO]);
+        const Vy = KO !== wO.m.COSMETIC_SHOP && !EO,
+          ty = KO === wO.m.SHOP;
+        async function gy() {
           await async function() {
-            if (!UY) return;
-            await UY(), NY(null)
-          }(), lQ.c.close()
+            if (!NO) return;
+            await NO(), IO(null)
+          }(), ky.c.close()
         }
-        const FQ = (0, lY.useRef)(null),
-          xQ = (0, lY.useCallback)((() => null !== FQ.current && (0, zY.i)(FQ.current)), []);
+        const wy = (0, kO.useRef)(null),
+          by = (0, kO.useCallback)((() => null !== wy.current && (0, oO.d)(wy.current)), []);
 
-        function KQ() {
-          lQ.c.back()
-        }(0, lY.useEffect)((() => lQ.c.registerStepBack((() => !!xQ() || !!UY && (oQ(), !0)))), [xQ, UY]);
-        const eQ = (0, lY.useMemo)((() => "inGame" === QY ? {
-            text: YY("settingsMenu:exitGame"),
+        function Dy() {
+          ky.c.back()
+        }(0, kO.useEffect)((() => ky.c.registerStepBack((() => !!by() || !!NO && (gy(), !0)))), [by, NO]);
+        const Uy = (0, kO.useMemo)((() => "inGame" === yO ? {
+            text: OO("settingsMenu:exitGame"),
             onClick: () => {
-              (0, gY.e)()
+              (0, sO.e)()
             }
-          } : (0, fY.isDiscordClient)() ? {
-            text: YY("settingsMenu:exitGame"),
+          } : (0, VO.isDiscordClient)() ? {
+            text: OO("settingsMenu:exitGame"),
             onClick: () => {
-              (0, CY.q)()
+              (0, tO.p)()
             }
-          } : null), [QY, YY]),
-          DQ = ZQ && !bY,
-          GQ = "inGame" !== QY,
-          AQ = DQ && GQ,
-          LQ = GQ || GY === FY.w;
-        (0, lY.useLayoutEffect)((() => {
-          if (AQ) return vY.d.set({
+          } : null), [yO, OO]),
+          Ry = hy && !EO,
+          Ky = "inGame" !== yO,
+          cy = Ry && Ky,
+          Fy = Ky || KO === wO.u;
+        (0, kO.useLayoutEffect)((() => {
+          if (cy) return zO.e.set({
             menuCoversPage: !0
           }), () => {
-            vY.d.set({
+            zO.e.set({
               menuCoversPage: !1
             })
           }
-        }), [AQ]);
-        const mQ = (0, lY.useRef)(null),
-          PQ = DQ && !(0, HQ.h)(GY) && "inGame" === QY;
-        (0, JY.g)(mQ, PQ, ".EverythingMenuBackButton", "leave"), (0, JY.g)(mQ, PQ, ".EverythingMenuBody", "menu");
-        const rQ = (0, mY.jsx)("div", {
-          className: DY()("EverythingMenuCloseButtonClickZone", {
-            EverythingMenuCloseButtonInSlot: null !== IY
+        }), [cy]);
+        const fy = (0, kO.useRef)(null),
+          Gy = Ry && !(0, Ly.d)(KO) && "inGame" === yO;
+        (0, SO.f)(fy, Gy, ".EverythingMenuBackButton", "leave"), (0, SO.f)(fy, Gy, ".EverythingMenuBody", "menu");
+        const Zy = (0, fO.jsx)("div", {
+          className: RO()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== YO
           }),
-          onClick: KQ,
-          children: (0, mY.jsx)(qY.j, {
+          onClick: Dy,
+          children: (0, fO.jsx)(nO.h, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, mY.jsx)(yY.b, {
-          showing: ZQ,
-          globallyUniqueKey: vQ.e,
+        return (0, fO.jsx)(HO.c, {
+          showing: hy,
+          globallyUniqueKey: zy.b,
           alwaysMountChildren: !0,
-          keepsMovement: CQ,
-          doGameplayStartStopOnShow: "inGame" === QY,
-          children: (0, mY.jsx)(oY.e, {
-            className: DY()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: eY
+          keepsMovement: ty,
+          doGameplayStartStopOnShow: "inGame" === yO,
+          children: (0, fO.jsx)(gO.b, {
+            className: RO()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: UO
             }),
-            show: DQ,
-            children: (0, mY.jsx)(pY.c, {
-              close: KQ,
+            show: Ry,
+            children: (0, fO.jsx)(QO.e, {
+              close: Dy,
               togglePointerLock: !1,
-              closeClassnameList: null !== IY ? jY.d : void 0,
-              closeOnPressBackground: jY.h,
-              children: (0, mY.jsxs)("div", {
+              closeClassnameList: null !== YO ? vO.e : void 0,
+              closeOnPressBackground: vO.f,
+              children: (0, fO.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: mQ,
+                ref: fy,
                 style: {
-                  "--everythingMenuBodyBackgroundOpacity": LQ ? "1" : "0.85"
+                  "--everythingMenuBodyBackgroundOpacity": Fy ? "1" : "0.85"
                 },
-                children: [!(0, HQ.h)(GY) && (0, mY.jsxs)("div", {
+                children: [!(0, Ly.d)(KO) && (0, fO.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, mY.jsxs)("div", {
+                  children: [(0, fO.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [eQ && (0, mY.jsx)(qY.c, {
+                    children: [Uy && (0, fO.jsx)(nO.c, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
-                      onClick: eQ.onClick,
-                      children: eQ.text
-                    }), (0, mY.jsx)(sY, {}), ZQ && PY && (0, mY.jsx)("div", {
-                      ...VQ,
+                      onClick: Uy.onClick,
+                      children: Uy.text
+                    }), (0, fO.jsx)(XO, {}), hy && GO && (0, fO.jsx)("div", {
+                      ...By,
                       className: "EverythingMenuWallet",
-                      title: YY("homePage:getPremiumCurrency"),
+                      title: OO("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, cY.o)({
+                        (0, JO.r)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, mY.jsx)(hY.i, {})
+                      children: (0, fO.jsx)(pO.e, {})
                     })]
-                  }), (0, mY.jsxs)("div", {
+                  }), (0, fO.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: BQ,
+                    ref: dy,
                     "data-pad-tabs": "1",
-                    children: [(0, mY.jsxs)("div", {
-                      ...yQ(FY.n.SETTINGS),
+                    children: [(0, fO.jsxs)("div", {
+                      ...Hy(wO.m.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": GY === FY.n.SETTINGS ? "true" : void 0,
-                      className: DY()("EverythingMenuTab EverythingMenuTabSettings", {
-                        EverythingMenuTabActive: GY === FY.n.SETTINGS
+                      "data-pad-selected": KO === wO.m.SETTINGS ? "true" : void 0,
+                      className: RO()("EverythingMenuTab EverythingMenuTabSettings", {
+                        EverythingMenuTabActive: KO === wO.m.SETTINGS
                       }),
-                      children: [YY("general:settings"), EY("OpenSettings", "pause")]
-                    }), (0, mY.jsxs)("div", {
-                      ...yQ(FY.n.CUSTOMISATION),
+                      children: [OO("general:settings"), xO("OpenSettings", "pause")]
+                    }), (0, fO.jsxs)("div", {
+                      ...Hy(wO.m.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": GY === FY.n.CUSTOMISATION ? "true" : void 0,
-                      className: DY()("EverythingMenuTab", {
-                        EverythingMenuTabActive: GY === FY.n.CUSTOMISATION
+                      "data-pad-selected": KO === wO.m.CUSTOMISATION ? "true" : void 0,
+                      className: RO()("EverythingMenuTab", {
+                        EverythingMenuTabActive: KO === wO.m.CUSTOMISATION
                       }),
-                      children: [YY("general:player"), EY("OpenCharacterCustomization")]
-                    }), OY.featureFlags.useSocialFeatures && (0, mY.jsxs)("div", {
-                      ...yQ(FY.n.SOCIAL),
+                      children: [OO("general:player"), xO("OpenCharacterCustomization")]
+                    }), TO.featureFlags.useSocialFeatures && (0, fO.jsxs)("div", {
+                      ...Hy(wO.m.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": GY === FY.n.SOCIAL ? "true" : void 0,
-                      className: DY()("EverythingMenuTab", {
-                        EverythingMenuTabActive: GY === FY.n.SOCIAL
+                      "data-pad-selected": KO === wO.m.SOCIAL ? "true" : void 0,
+                      className: RO()("EverythingMenuTab", {
+                        EverythingMenuTabActive: KO === wO.m.SOCIAL
                       }),
-                      ...(0, MY.getAnalyticsClickAttributes)({
+                      ...(0, CO.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, GY === FY.n.SOCIAL),
-                      children: [YY("socialBar:social"), (0, mY.jsx)(nY.e, {})]
-                    }), LY && (0, mY.jsx)("div", {
-                      ...yQ(FY.n.SEASON_PASS),
+                      }, KO === wO.m.SOCIAL),
+                      children: [OO("socialBar:social"), (0, fO.jsx)(aO.e, {})]
+                    }), FO && (0, fO.jsx)("div", {
+                      ...Hy(wO.m.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": GY === FY.n.SEASON_PASS ? "true" : void 0,
-                      className: DY()("EverythingMenuTab", {
-                        EverythingMenuTabActive: GY === FY.n.SEASON_PASS
+                      "data-pad-selected": KO === wO.m.SEASON_PASS ? "true" : void 0,
+                      className: RO()("EverythingMenuTab", {
+                        EverythingMenuTabActive: KO === wO.m.SEASON_PASS
                       }),
-                      children: (0, aY.E)(YY, LY.seasonId)
-                    }), pQ && Cq && (0, mY.jsx)(lY.Suspense, {
-                      fallback: pQ,
-                      children: (0, mY.jsx)(Cq.Shown, {
-                        children: pQ
+                      children: (0, PO.H)(OO, FO.seasonId)
+                    }), Qy && gn && (0, fO.jsx)(kO.Suspense, {
+                      fallback: Qy,
+                      children: (0, fO.jsx)(gn.Shown, {
+                        children: Qy
                       })
-                    }), (0, SY.o)(dY) && (0, mY.jsxs)("div", {
-                      ...yQ(FY.n.COSMETIC_SHOP),
+                    }), (0, eO.m)(jO) && (0, fO.jsxs)("div", {
+                      ...Hy(wO.m.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": GY === FY.n.COSMETIC_SHOP ? "true" : void 0,
-                      className: DY()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: GY === FY.n.COSMETIC_SHOP
+                      "data-pad-selected": KO === wO.m.COSMETIC_SHOP ? "true" : void 0,
+                      className: RO()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: KO === wO.m.COSMETIC_SHOP
                       }),
-                      children: [(0, mY.jsx)("span", {
+                      children: [(0, fO.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: YY("store:title")
-                      }), "new" === wY && (0, mY.jsx)(XY.d, {}), tY && (0, mY.jsx)("span", {
+                        children: OO("store:title")
+                      }), "new" === mO && (0, fO.jsx)(rO.e, {}), qO && (0, fO.jsx)("span", {
                         className: "EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === QY && (0, mY.jsxs)("div", {
-                      ...yQ(FY.n.LOBBY_LEADERBOARD),
+                    }), "inGame" === yO && (0, fO.jsxs)("div", {
+                      ...Hy(wO.m.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": GY === FY.n.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: DY()("EverythingMenuTab", {
-                        EverythingMenuTabActive: GY === FY.n.LOBBY_LEADERBOARD
+                      "data-pad-selected": KO === wO.m.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: RO()("EverythingMenuTab", {
+                        EverythingMenuTabActive: KO === wO.m.LOBBY_LEADERBOARD
                       }),
-                      children: [YY("general:lobby"), EY("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [OO("general:lobby"), xO("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, mY.jsx)("div", {
+                  }), (0, fO.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: rQ
+                    children: Zy
                   })]
-                }), (0, HQ.h)(GY) && null === IY && rQ, (0, HQ.h)(GY) && null !== IY && (0, HY.createPortal)(rQ, IY), (0, mY.jsxs)("div", {
-                  ref: FQ,
+                }), (0, Ly.d)(KO) && null === YO && Zy, (0, Ly.d)(KO) && null !== YO && (0, LO.createPortal)(Zy, YO), (0, fO.jsxs)("div", {
+                  ref: wy,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
-                  children: [(0, mY.jsx)(xH, {
-                    show: GY === FY.n.SETTINGS,
-                    setBeforeResumeCallback: NY
-                  }), (0, mY.jsx)(GH, {
-                    show: GY === FY.n.CUSTOMISATION
-                  }), (0, mY.jsx)(TY.e.Provider, {
-                    value: QQ,
-                    children: (0, mY.jsx)(lY.Suspense, {
+                  children: [(0, fO.jsx)(DL, {
+                    show: KO === wO.m.SETTINGS,
+                    setBeforeResumeCallback: IO
+                  }), (0, fO.jsx)(cL, {
+                    show: KO === wO.m.CUSTOMISATION
+                  }), (0, fO.jsx)(WO.d.Provider, {
+                    value: yy,
+                    children: (0, fO.jsx)(kO.Suspense, {
                       fallback: null,
-                      children: (0, mY.jsx)(KY.d, {
-                        show: GY === FY.n.SHOP,
-                        LegacySidebar: rY
+                      children: (0, fO.jsx)(DO.d, {
+                        show: KO === wO.m.SHOP,
+                        LegacySidebar: ZO
                       })
                     })
-                  }), (0, mY.jsx)(rH, {
-                    show: GY === FY.n.LOBBY_LEADERBOARD
-                  }), PY && (0, mY.jsx)(bv, {
-                    show: GY === FY.n.COSMETIC_SHOP
-                  }), !PY && (0, mY.jsx)(Hv, {
-                    show: GY === FY.n.COSMETIC_SHOP
-                  }), (0, mY.jsx)(cv, {
-                    show: GY === FY.n.SOCIAL
-                  }), (0, mY.jsx)(Bq, {
-                    show: GY === FY.n.SEASON_PASS
-                  }), Cq && GY === FY.w && (0, mY.jsx)(lY.Suspense, {
+                  }), (0, fO.jsx)(vL, {
+                    show: KO === wO.m.LOBBY_LEADERBOARD
+                  }), GO && (0, fO.jsx)(kz, {
+                    show: KO === wO.m.COSMETIC_SHOP
+                  }), !GO && (0, fO.jsx)(zz, {
+                    show: KO === wO.m.COSMETIC_SHOP
+                  }), (0, fO.jsx)(pz, {
+                    show: KO === wO.m.SOCIAL
+                  }), (0, fO.jsx)(Bn, {
+                    show: KO === wO.m.SEASON_PASS
+                  }), gn && KO === wO.u && (0, fO.jsx)(kO.Suspense, {
                     fallback: null,
-                    children: (0, mY.jsx)(Cq.Body, {})
+                    children: (0, fO.jsx)(gn.Body, {})
                   })]
-                }), (0, mY.jsx)(lY.Suspense, {
+                }), (0, fO.jsx)(kO.Suspense, {
                   fallback: null,
-                  children: (0, mY.jsx)(YQ.g, {})
-                }), !(0, OY.isMobileApp)() && (0, kY.o)() && (0, xY.e)(AY.getPlayerRanks()) && (0, mY.jsx)(oY.e, {
-                  ref: qQ,
-                  className: DY()("EverythingMenuBannerDiv", {
-                    EverythingMenuBannerDivShop: CQ
+                  children: (0, fO.jsx)(Oy.h, {})
+                }), !(0, TO.isMobileApp)() && (0, MO.m)() && (0, bO.h)(cO.getPlayerRanks()) && (0, fO.jsx)(gO.b, {
+                  ref: ny,
+                  className: RO()("EverythingMenuBannerDiv", {
+                    EverythingMenuBannerDivShop: ty
                   }),
-                  show: fQ,
+                  show: Vy,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, mY.jsx)(uY.d, {
+                  children: (0, fO.jsx)(lO.c, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: qQ
+                      parentRef: ny
                     },
-                    showing: ZQ && fQ,
+                    showing: hy && Vy,
                     verticalAlign: "center",
-                    horizontalAlign: CQ ? "end" : "center",
+                    horizontalAlign: ty ? "end" : "center",
                     noFillShowBloxdAdProbability: 1
                   })
                 })]
@@ -4245,81 +4245,81 @@ export const modules = {
         })
       }))
   },
-  12532: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => LY,
-      g: () => GY,
-      i: () => AY
+  12290: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => FO,
+      d: () => KO,
+      h: () => cO
     });
-    var lY = bY(2547),
-      HY = bY(2596),
-      vY = bY(4210),
-      qY = bY(4148),
-      BY = bY(4217),
-      VY = bY(4283),
-      yY = bY(4141),
-      pY = bY(4179),
-      ZY = bY(4158),
-      fY = bY(4214);
-    const CY = {
-        ...yY.x,
+    var kO = EO(2436),
+      LO = EO(2498),
+      zO = EO(4123),
+      nO = EO(4067),
+      dO = EO(4134),
+      BO = EO(4180),
+      HO = EO(4060),
+      QO = EO(4096),
+      hO = EO(4082),
+      VO = EO(4125);
+    const tO = {
+        ...HO.y,
         hudId: "tasks"
       },
-      oY = {
-        ...yY.h,
+      gO = {
+        ...HO.k,
         hudId: "cosmetics"
       },
-      FY = {
-        ...yY.r,
+      wO = {
+        ...HO.s,
         hudId: "scoreboard"
       },
-      xY = {
-        ...yY.l,
+      bO = {
+        ...HO.m,
         hudId: "emotes"
       },
-      KY = {
-        ...yY.o,
+      DO = {
+        ...HO.p,
         hudId: "invite"
       },
-      eY = {
-        ...yY.E,
+      UO = {
+        ...HO.J,
         hudId: "invite"
       },
-      DY = {
+      RO = {
         id: "CodeEditor",
         icon: "code",
         noaAction: null,
         open: () => {
-          (0, qY.k)(lY.gameBridge.lookup("localPos", null), "touch_button")
+          (0, nO.s)(kO.gameBridge.lookup("localPos", null), "touch_button")
         }
       };
 
-    function GY() {
-      return function(YY, QY) {
-        const bY = [...YY, ...QY];
-        return (0, VY.B)(BY.B).flatMap((YY => bY.filter((QY => QY.hudId === YY))))
+    function KO() {
+      return function(OO, yO) {
+        const EO = [...OO, ...yO];
+        return (0, BO.E)(dO.E).flatMap((OO => EO.filter((yO => yO.hudId === OO))))
       }(function() {
-        const YY = !!(0, ZY.k)("canCustomiseChar"),
-          QY = [];
-        return (0, yY.B)() && QY.push(CY), YY && QY.push(oY), QY.push(FY, xY), QY
+        const OO = !!(0, hO.k)("canCustomiseChar"),
+          yO = [];
+        return (0, HO.C)() && yO.push(tO), OO && yO.push(gO), yO.push(wO, bO), yO
       }(), function() {
-        const YY = (0, HY.h)("connectedGame", fY.d);
-        return (0, vY.e)() ? [KY] : YY ? [eY] : []
+        const OO = (0, LO.h)("connectedGame", VO.d);
+        return (0, zO.b)() ? [DO] : OO ? [UO] : []
       }())
     }
 
-    function AY() {
-      const YY = GY();
-      return BY.B.filter((QY => !VY.k.has(QY) || YY.some((YY => YY.hudId === QY))))
+    function cO() {
+      const OO = KO();
+      return dO.E.filter((yO => !BO.k.has(yO) || OO.some((OO => OO.hudId === yO))))
     }
 
-    function LY() {
+    function FO() {
       return {
-        rightOfCamera: (0, pY.b)() ? yY.t : null,
-        leftEnd: null === (0, yY.A)() ? null : DY
+        rightOfCamera: (0, QO.e)() ? HO.u : null,
+        leftEnd: null === (0, HO.A)() ? null : RO
       }
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

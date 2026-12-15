@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  7360: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY,
-      f: () => VY,
-      j: () => fY,
-      k: () => qY,
-      o: () => CY,
-      r: () => oY
+  7146: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => dO,
+      e: () => BO,
+      g: () => VO,
+      j: () => nO,
+      l: () => tO,
+      n: () => gO
     });
-    var lY = bY(1765),
-      HY = bY(7366);
-    const vY = "skyblock_hub";
+    var kO = EO(1611),
+      LO = EO(7154);
+    const zO = "skyblock_hub";
 
-    function qY() {
-      var YY;
-      const QY = (0, lY.e)();
-      return QY.gameNameWithVariation !== vY || null === QY.websocketUrl ? null : `${QY.websocketUrl} ${null!==(YY=QY.lobbyName)&&void 0!==YY?YY:""}`
+    function nO() {
+      var OO;
+      const yO = (0, kO.e)();
+      return yO.gameNameWithVariation !== zO || null === yO.websocketUrl ? null : `${yO.websocketUrl} ${null!==(OO=yO.lobbyName)&&void 0!==OO?OO:""}`
     }
-    const BY = new Map([
+    const dO = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      VY = "other",
-      yY = new Map;
-    let pY = null,
-      ZY = new Map;
+      BO = "other",
+      HO = new Map;
+    let QO = null,
+      hO = new Map;
 
-    function fY() {
-      yY.clear(), pY = null
+    function VO() {
+      HO.clear(), QO = null
     }
 
-    function CY(YY, QY, bY, lY) {
-      var vY, fY;
-      const CY = qY();
-      if (null === CY) return;
-      CY !== pY && (yY.clear(), pY = CY);
-      const oY = (0, HY.l)(YY, {}),
-        FY = "string" === typeof oY.opts ? oY.opts : null,
-        xY = "string" === typeof oY.top ? oY.top : null,
-        KY = JSON.stringify(null !== (vY = oY.around) && void 0 !== vY ? vY : null),
-        eY = function(YY) {
-          var QY;
-          const bY = null === (QY = (0, HY.l)(YY, null)) || void 0 === QY ? void 0 : QY.leaderboard;
-          return "string" === typeof bY ? bY : ""
-        }(FY),
-        DY = null !== (fY = BY.get(eY)) && void 0 !== fY ? fY : VY;
-      let GY = ZY.get(DY);
-      void 0 === GY && (GY = {
+    function tO(OO, yO, EO, kO) {
+      var zO, VO;
+      const tO = nO();
+      if (null === tO) return;
+      tO !== QO && (HO.clear(), QO = tO);
+      const gO = (0, LO.n)(OO, {}),
+        wO = "string" === typeof gO.opts ? gO.opts : null,
+        bO = "string" === typeof gO.top ? gO.top : null,
+        DO = JSON.stringify(null !== (zO = gO.around) && void 0 !== zO ? zO : null),
+        UO = function(OO) {
+          var yO;
+          const EO = null === (yO = (0, LO.n)(OO, null)) || void 0 === yO ? void 0 : yO.leaderboard;
+          return "string" === typeof EO ? EO : ""
+        }(wO),
+        RO = null !== (VO = dO.get(UO)) && void 0 !== VO ? VO : BO;
+      let KO = hO.get(RO);
+      void 0 === KO && (KO = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, ZY.set(DY, GY)), GY.rasters++, GY.pixels += QY * bY, GY.ms += lY;
-      const AY = yY.get(eY);
-      void 0 === AY ? GY.first++ : AY.text === YY ? GY.same++ : AY.top !== xY ? GY.top++ : AY.around !== KY ? GY.around++ : GY.opts++, yY.set(eY, {
-        text: YY,
-        top: xY,
-        around: KY
+      }, hO.set(RO, KO)), KO.rasters++, KO.pixels += yO * EO, KO.ms += kO;
+      const cO = HO.get(UO);
+      void 0 === cO ? KO.first++ : cO.text === OO ? KO.same++ : cO.top !== bO ? KO.top++ : cO.around !== DO ? KO.around++ : KO.opts++, HO.set(UO, {
+        text: OO,
+        top: bO,
+        around: DO
       })
     }
 
-    function oY() {
-      const YY = ZY;
-      return ZY = new Map, YY
+    function gO() {
+      const OO = hO;
+      return hO = new Map, OO
     }
   },
-  7355: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      startBoardRasterDebug: () => FY
+  7137: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      startBoardRasterDebug: () => wO
     });
-    var lY = bY(7360);
-    const HY = 6e4,
-      vY = 5,
-      qY = [...lY.c.values(), lY.f];
-    var BY = bY(1688);
-    const VY = 1e3,
-      yY = [];
-    let pY = 0,
-      ZY = 0,
-      fY = 0,
-      CY = 0,
-      oY = !1;
+    var kO = EO(7146);
+    const LO = 6e4,
+      zO = 5,
+      nO = [...kO.d.values(), kO.e];
+    var dO = EO(1527);
+    const BO = 1e3,
+      HO = [];
+    let QO = 0,
+      hO = 0,
+      VO = 0,
+      tO = 0,
+      gO = !1;
 
-    function FY() {
-      (0, BY.r)() && (0, BY.y)((() => {
-        KY(), eY()
-      })), CY = Date.now(), document.addEventListener("visibilitychange", (() => {
-        oY ||= document.hidden
-      })), setInterval(xY, VY)
+    function wO() {
+      (0, dO.p)() && (0, dO.y)((() => {
+        DO(), UO()
+      })), tO = Date.now(), document.addEventListener("visibilitychange", (() => {
+        gO ||= document.hidden
+      })), setInterval(bO, BO)
     }
 
-    function xY() {
-      const YY = Date.now(),
-        QY = Math.max(0, YY - CY);
-      CY = YY;
-      const bY = oY || document.hidden;
-      if (oY = document.hidden, null === (0, lY.k)()) return KY(), void(0, lY.j)();
-      ZY += QY, bY && (fY += QY), ZY >= HY && KY()
+    function bO() {
+      const OO = Date.now(),
+        yO = Math.max(0, OO - tO);
+      tO = OO;
+      const EO = gO || document.hidden;
+      if (gO = document.hidden, null === (0, kO.j)()) return DO(), void(0, kO.g)();
+      hO += yO, EO && (VO += yO), hO >= LO && DO()
     }
 
-    function KY() {
-      const YY = (0, lY.r)();
-      if (0 === YY.size && (0 === ZY || fY >= ZY)) return ZY = 0, void(fY = 0);
-      const QY = function(YY) {
+    function DO() {
+      const OO = (0, kO.n)();
+      if (0 === OO.size && (0 === hO || VO >= hO)) return hO = 0, void(VO = 0);
+      const yO = function(OO) {
         let {
-          minute: QY,
-          hubMs: bY,
-          hiddenMs: lY,
-          counts: HY
-        } = YY;
-        const vY = [`boards v1 min=${QY} hubS=${Math.round(bY/1e3)} hidS=${Math.round(lY/1e3)}`];
-        for (const BY of qY) {
-          const YY = HY.get(BY);
-          if (void 0 === YY || 0 === YY.rasters) continue;
-          const QY = (YY.pixels / 1e6).toFixed(1);
-          vY.push(`${BY}=${YY.rasters}/${YY.first}/${YY.same}/${YY.top}/${YY.around}/${YY.opts}/${QY}/${Math.round(YY.ms)}`)
+          minute: yO,
+          hubMs: EO,
+          hiddenMs: kO,
+          counts: LO
+        } = OO;
+        const zO = [`boards v1 min=${yO} hubS=${Math.round(EO/1e3)} hidS=${Math.round(kO/1e3)}`];
+        for (const dO of nO) {
+          const OO = LO.get(dO);
+          if (void 0 === OO || 0 === OO.rasters) continue;
+          const yO = (OO.pixels / 1e6).toFixed(1);
+          zO.push(`${dO}=${OO.rasters}/${OO.first}/${OO.same}/${OO.top}/${OO.around}/${OO.opts}/${yO}/${Math.round(OO.ms)}`)
         }
-        return 1 === vY.length && vY.push("none"), vY.join(" ")
+        return 1 === zO.length && zO.push("none"), zO.join(" ")
       }({
-        minute: pY,
-        hubMs: ZY,
-        hiddenMs: fY,
-        counts: YY
+        minute: QO,
+        hubMs: hO,
+        hiddenMs: VO,
+        counts: OO
       });
-      pY++, ZY = 0, fY = 0, (0, BY.r)() ? (yY.push(QY), yY.length >= vY && eY()) : (0, BY.j)("boards", QY)
+      QO++, hO = 0, VO = 0, (0, dO.p)() ? (HO.push(yO), HO.length >= zO && UO()) : (0, dO.j)("boards", yO)
     }
 
-    function eY() {
-      for (const YY of yY.splice(0))(0, BY.j)("boards", YY)
+    function UO() {
+      for (const OO of HO.splice(0))(0, dO.j)("boards", OO)
     }
   },
-  7366: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => FY,
-      g: () => oY,
-      i: () => fY,
-      l: () => pY,
-      o: () => ZY
+  7154: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => wO,
+      i: () => gO,
+      m: () => VO,
+      n: () => QO,
+      q: () => hO
     });
-    var lY = bY(3848),
-      HY = bY(446);
-    const vY = 1024,
-      qY = 1536,
-      BY = 2 * lY.l + 1,
-      VY = new Intl.NumberFormat("en", {
+    var kO = EO(3784),
+      LO = EO(404);
+    const zO = 1024,
+      nO = 1536,
+      dO = 2 * kO.j + 1,
+      BO = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      yY = 1.5;
+      HO = 1.5;
 
-    function pY(YY, QY, bY) {
-      if ("string" !== typeof YY) return QY;
+    function QO(OO, yO, EO) {
+      if ("string" !== typeof OO) return yO;
       try {
-        const bY = JSON.parse(YY);
-        return bY && "object" === typeof bY ? bY : QY
-      } catch (lY) {
-        return void 0 !== bY && console.error(`Couldn't parse ${bY}`, lY), QY
+        const EO = JSON.parse(OO);
+        return EO && "object" === typeof EO ? EO : yO
+      } catch (kO) {
+        return void 0 !== EO && console.error(`Couldn't parse ${EO}`, kO), yO
       }
     }
 
-    function ZY(YY) {
-      return pY(YY, null, "a leaderboard's rows")
+    function hO(OO) {
+      return QO(OO, null, "a leaderboard's rows")
     }
 
-    function fY(YY, QY) {
-      var bY, lY;
-      return null !== QY && void 0 !== QY ? QY : {
-        status: null !== (bY = YY.status) && void 0 !== bY ? bY : "loading",
-        entries: null !== (lY = YY.entries) && void 0 !== lY ? lY : []
+    function VO(OO, yO) {
+      var EO, kO;
+      return null !== yO && void 0 !== yO ? yO : {
+        status: null !== (EO = OO.status) && void 0 !== EO ? EO : "loading",
+        entries: null !== (kO = OO.entries) && void 0 !== kO ? kO : []
       }
     }
 
-    function CY(YY, QY) {
-      return "number" === typeof YY && Number.isFinite(YY) && YY > 0 ? YY : QY
+    function tO(OO, yO) {
+      return "number" === typeof OO && Number.isFinite(OO) && OO > 0 ? OO : yO
     }
 
-    function oY(YY, QY) {
-      const bY = CY(YY.size, 1);
-      let lY = CY(YY.width, CY(2.5 * bY, 2.5)),
-        HY = CY(YY.height, CY(3.75 * bY, 3.75));
-      Number.isFinite(vY * HY / lY) && Number.isFinite(qY * lY / HY) || (lY = 2.5, HY = 3.75);
-      const BY = HY / lY,
-        VY = Math.max(1, Math.min(vY, QY / BY));
+    function gO(OO, yO) {
+      const EO = tO(OO.size, 1);
+      let kO = tO(OO.width, tO(2.5 * EO, 2.5)),
+        LO = tO(OO.height, tO(3.75 * EO, 3.75));
+      Number.isFinite(zO * LO / kO) && Number.isFinite(nO * kO / LO) || (kO = 2.5, LO = 3.75);
+      const dO = LO / kO,
+        BO = Math.max(1, Math.min(zO, yO / dO));
       return {
-        width: lY,
-        height: HY,
-        layoutWidth: Math.max(vY, qY / BY),
-        layoutHeight: Math.max(qY, vY * BY),
-        pixelWidth: Math.round(VY),
-        pixelHeight: Math.round(Math.max(1, Math.min(QY, VY * BY)))
+        width: kO,
+        height: LO,
+        layoutWidth: Math.max(zO, nO / dO),
+        layoutHeight: Math.max(nO, zO * dO),
+        pixelWidth: Math.round(BO),
+        pixelHeight: Math.round(Math.max(1, Math.min(yO, BO * dO)))
       }
     }
 
-    function FY(YY, QY, bY, qY, pY, ZY) {
-      YY.setTransform(1, 0, 0, 1, 0, 0), YY.fillStyle = HY.C.defaultNameTagBackground, YY.fillRect(0, 0, QY, bY), YY.scale(QY / qY.layoutWidth, bY / qY.layoutHeight), YY.translate((qY.layoutWidth - vY) / 2, 0),
-        function(YY, QY, bY, vY) {
-          var qY, pY, ZY, fY;
+    function wO(OO, yO, EO, nO, QO, hO) {
+      OO.setTransform(1, 0, 0, 1, 0, 0), OO.fillStyle = LO.v.defaultNameTagBackground, OO.fillRect(0, 0, yO, EO), OO.scale(yO / nO.layoutWidth, EO / nO.layoutHeight), OO.translate((nO.layoutWidth - zO) / 2, 0),
+        function(OO, yO, EO, zO) {
+          var nO, QO, hO, VO;
           const {
-            top: CY,
-            around: oY,
-            showPlayerText: FY,
-            localPlayerDbId: eY
-          } = bY, {
-            whiteUiText: DY,
-            grayUiText: GY,
-            yellowUiText: AY
-          } = HY.C;
-          YY.textBaseline = "middle";
-          const LY = function(QY, bY, lY, HY, vY, qY) {
-              let BY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              YY.font = `bold ${HY}px 'Jetbrains Mono', monospace`, YY.fillStyle = vY, YY.textAlign = BY;
-              let VY = QY.replace(/[\r\n\t]/g, " ");
-              if (YY.measureText(VY).width > qY) {
-                for (; VY.length > 0 && YY.measureText(`${VY}\u2026`).width > qY;) VY = VY.slice(0, -1);
-                VY += "\u2026"
+            top: tO,
+            around: gO,
+            showPlayerText: wO,
+            localPlayerDbId: UO
+          } = EO, {
+            whiteUiText: RO,
+            grayUiText: KO,
+            yellowUiText: cO
+          } = LO.v;
+          OO.textBaseline = "middle";
+          const FO = function(yO, EO, kO, LO, zO, nO) {
+              let dO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              OO.font = `bold ${LO}px 'Jetbrains Mono', monospace`, OO.fillStyle = zO, OO.textAlign = dO;
+              let BO = yO.replace(/[\r\n\t]/g, " ");
+              if (OO.measureText(BO).width > nO) {
+                for (; BO.length > 0 && OO.measureText(`${BO}\u2026`).width > nO;) BO = BO.slice(0, -1);
+                BO += "\u2026"
               }
-              YY.fillText(VY, bY, lY)
+              OO.fillText(BO, EO, kO)
             },
-            mY = QY => {
-              YY.fillStyle = DY, YY.globalAlpha = .15, YY.fillRect(24, QY, 976, 2), YY.globalAlpha = 1
+            fO = yO => {
+              OO.fillStyle = RO, OO.globalAlpha = .15, OO.fillRect(24, yO, 976, 2), OO.globalAlpha = 1
             },
-            PY = null === eY ? null : (0, HY.tc)(eY),
-            rY = YY => null !== PY && YY.playerHash === PY,
-            jY = xY(CY.entries, lY.m),
-            cY = "ready" === CY.status && jY.length > 0,
-            hY = null === oY ? [] : xY(oY.entries, BY),
-            wY = jY.some(rY),
-            dY = null === oY ? null : function(YY) {
-              const QY = YY;
-              if (!QY || !Number.isFinite(QY.rank) || !Number.isFinite(QY.tied) || !Number.isFinite(QY.total)) return null;
-              return QY
-            }(oY.standing),
-            gY = hY.find(rY),
-            zY = jY.find(rY),
-            iY = null === dY || void 0 === gY ? null : {
-              value: gY.value,
-              rank: dY.rank
+            GO = null === UO ? null : (0, LO.$b)(UO),
+            ZO = OO => null !== GO && OO.playerHash === GO,
+            vO = bO(tO.entries, kO.l),
+            JO = "ready" === tO.status && vO.length > 0,
+            pO = null === gO ? [] : bO(gO.entries, dO),
+            mO = vO.some(ZO),
+            jO = null === gO ? null : function(OO) {
+              const yO = OO;
+              if (!yO || !Number.isFinite(yO.rank) || !Number.isFinite(yO.tied) || !Number.isFinite(yO.total)) return null;
+              return yO
+            }(gO.standing),
+            sO = pO.find(ZO),
+            oO = vO.find(ZO),
+            iO = null === jO || void 0 === sO ? null : {
+              value: sO.value,
+              rank: jO.rank
             },
-            uY = KY(jY, void 0 === zY || zY.value === (null === iY || void 0 === iY ? void 0 : iY.value) ? iY : null),
-            OY = KY(hY, iY),
-            WY = (YY, QY) => {
-              const bY = YY.findIndex(rY);
-              return bY >= 0 ? QY[bY] : null
+            lO = DO(vO, void 0 === oO || oO.value === (null === iO || void 0 === iO ? void 0 : iO.value) ? iO : null),
+            TO = DO(pO, iO),
+            uO = (OO, yO) => {
+              const EO = OO.findIndex(ZO);
+              return EO >= 0 ? yO[EO] : null
             },
-            tY = null !== (qY = null !== (pY = null === dY || void 0 === dY ? void 0 : dY.rank) && void 0 !== pY ? pY : WY(hY, OY)) && void 0 !== qY ? qY : WY(jY, uY);
-          YY.font = "bold 34px 'Jetbrains Mono', monospace";
-          const EY = [...cY ? uY : [], ...wY ? [] : OY],
-            UY = Math.min(280, Math.max(0, ...EY.map((QY => YY.measureText(VY.format(QY)).width)))),
-            NY = UY <= 80,
-            IY = NY ? 80 : 32 + UY,
-            sY = NY ? 148 : IY + 28,
-            nY = 660 - sY;
-          LY(`TOP ${lY.m}  /  ALL TIME`, 24, 52, 28, GY, 976), LY(FY ? String(null !== (ZY = QY.title) && void 0 !== ZY ? ZY : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, DY, 976), LY("RANK", 32, 174, 28, GY, sY - 40), LY("PLAYER", sY, 174, 28, GY, nY), LY(FY ? String(null !== (fY = QY.scoreLabel) && void 0 !== fY ? fY : "Score").slice(0, 24) : "Score", 992, 174, 28, GY, 304, "right"), mY(202);
-          const MY = (vY - 232) / (lY.m + yY + BY),
-            aY = 208 + lY.m * MY,
-            XY = aY + yY * MY,
-            TY = (QY, bY, lY, HY) => {
-              const vY = rY(QY);
-              YY.fillStyle = vY ? AY : DY, YY.globalAlpha = vY ? .15 : HY ? .035 : 0, YY.fillRect(24, lY - MY / 2 + 1, 976, MY - 2), YY.globalAlpha = 1;
-              const qY = vY ? AY : DY;
-              LY(VY.format(bY), IY, lY, 34, qY, NY ? 80 : UY, NY ? "center" : "right"), LY(FY ? String(QY.name).slice(0, 64) : "Player", sY, lY, 34, qY, nY);
-              const BY = VY.format(QY.value);
-              LY(YY.measureText(BY).width > 304 ? QY.value.toExponential(6) : BY, 992, lY, 34, qY, 304, "right")
+            qO = null !== (nO = null !== (QO = null === jO || void 0 === jO ? void 0 : jO.rank) && void 0 !== QO ? QO : uO(pO, TO)) && void 0 !== nO ? nO : uO(vO, lO);
+          OO.font = "bold 34px 'Jetbrains Mono', monospace";
+          const xO = [...JO ? lO : [], ...mO ? [] : TO],
+            NO = Math.min(280, Math.max(0, ...xO.map((yO => OO.measureText(BO.format(yO)).width)))),
+            IO = NO <= 80,
+            YO = IO ? 80 : 32 + NO,
+            XO = IO ? 148 : YO + 28,
+            aO = 660 - XO;
+          FO(`TOP ${kO.l}  /  ALL TIME`, 24, 52, 28, KO, 976), FO(wO ? String(null !== (hO = yO.title) && void 0 !== hO ? hO : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, RO, 976), FO("RANK", 32, 174, 28, KO, XO - 40), FO("PLAYER", XO, 174, 28, KO, aO), FO(wO ? String(null !== (VO = yO.scoreLabel) && void 0 !== VO ? VO : "Score").slice(0, 24) : "Score", 992, 174, 28, KO, 304, "right"), fO(202);
+          const CO = (zO - 232) / (kO.l + HO + dO),
+            PO = 208 + kO.l * CO,
+            rO = PO + HO * CO,
+            WO = (yO, EO, kO, LO) => {
+              const zO = ZO(yO);
+              OO.fillStyle = zO ? cO : RO, OO.globalAlpha = zO ? .15 : LO ? .035 : 0, OO.fillRect(24, kO - CO / 2 + 1, 976, CO - 2), OO.globalAlpha = 1;
+              const nO = zO ? cO : RO;
+              FO(BO.format(EO), YO, kO, 34, nO, IO ? 80 : NO, IO ? "center" : "right"), FO(wO ? String(yO.name).slice(0, 64) : "Player", XO, kO, 34, nO, aO);
+              const dO = BO.format(yO.value);
+              FO(OO.measureText(dO).width > 304 ? yO.value.toExponential(6) : dO, 992, kO, 34, nO, 304, "right")
             };
-          if (cY)
-            for (const [lY, HY] of jY.entries()) TY(HY, uY[lY], 208 + (lY + .5) * MY, lY % 2 === 0);
+          if (JO)
+            for (const [kO, LO] of vO.entries()) WO(LO, lO[kO], 208 + (kO + .5) * CO, kO % 2 === 0);
           else {
-            const YY = "error" === CY.status,
-              QY = YY ? "Couldn't load leaderboard" : "ready" === CY.status ? "No scores yet" : "Loading leaderboard\u2026",
-              bY = YY ? "Trying again shortly" : "ready" === CY.status ? "Be the first on the board!" : "Fetching the top players",
-              lY = (208 + aY) / 2;
-            LY(QY, 512, lY - 28, 40, YY ? HY.C.redUiText : DY, 960, "center"), LY(bY, 512, lY + 27, 30, GY, 960, "center")
+            const OO = "error" === tO.status,
+              yO = OO ? "Couldn't load leaderboard" : "ready" === tO.status ? "No scores yet" : "Loading leaderboard\u2026",
+              EO = OO ? "Trying again shortly" : "ready" === tO.status ? "Be the first on the board!" : "Fetching the top players",
+              kO = (208 + PO) / 2;
+            FO(yO, 512, kO - 28, 40, OO ? LO.v.redUiText : RO, 960, "center"), FO(EO, 512, kO + 27, 30, KO, 960, "center")
           }
-          const RY = aY + yY * MY / 2;
-          if (null === tY) mY(RY);
+          const AO = PO + HO * CO / 2;
+          if (null === qO) fO(AO);
           else {
-            const QY = null === dY ? 0 : dY.tied - 1,
-              bY = `YOUR RANK #${VY.format(tY)}${null===dY?"":` of ${VY.format(dY.total)}`}`;
-            YY.font = "bold 36px 'Jetbrains Mono', monospace";
-            const lY = Math.max(20, Math.min(36, Math.floor(34560 / YY.measureText(bY).width)));
-            LY(bY, 512, RY - (QY > 0 ? 15 : 0), lY, AY, 960, "center"), QY > 0 && LY(`Tied with ${VY.format(QY)} other${1===QY?"":"s"}`, 512, RY + 24, 24, GY, 960, "center")
+            const yO = null === jO ? 0 : jO.tied - 1,
+              EO = `YOUR RANK #${BO.format(qO)}${null===jO?"":` of ${BO.format(jO.total)}`}`;
+            OO.font = "bold 36px 'Jetbrains Mono', monospace";
+            const kO = Math.max(20, Math.min(36, Math.floor(34560 / OO.measureText(EO).width)));
+            FO(EO, 512, AO - (yO > 0 ? 15 : 0), kO, cO, 960, "center"), yO > 0 && FO(`Tied with ${BO.format(yO)} other${1===yO?"":"s"}`, 512, AO + 24, 24, KO, 960, "center")
           }
-          if (null === oY) return;
-          const SY = XY + BY * MY / 2;
-          if (wY) LY(`You're in the top ${lY.m}!`, 512, SY, 40, AY, 960, "center");
-          else if (0 === hY.length) LY("You're not on this board yet", 512, SY, 34, GY, 960, "center");
+          if (null === gO) return;
+          const eO = rO + dO * CO / 2;
+          if (mO) FO(`You're in the top ${kO.l}!`, 512, eO, 40, cO, 960, "center");
+          else if (0 === pO.length) FO("You're not on this board yet", 512, eO, 34, KO, 960, "center");
           else
-            for (const [lY, HY] of hY.entries()) TY(HY, OY[lY], XY + (lY + .5) * MY, lY % 2 === 0)
-        }(YY, pY, ZY, qY.layoutHeight)
+            for (const [kO, LO] of pO.entries()) WO(LO, TO[kO], rO + (kO + .5) * CO, kO % 2 === 0)
+        }(OO, QO, hO, nO.layoutHeight)
     }
 
-    function xY(YY, QY) {
-      return Array.isArray(YY) ? YY.slice(0, QY).filter((YY => YY && Number.isFinite(YY.rank) && Number.isFinite(YY.value))) : []
+    function bO(OO, yO) {
+      return Array.isArray(OO) ? OO.slice(0, yO).filter((OO => OO && Number.isFinite(OO.rank) && Number.isFinite(OO.value))) : []
     }
 
-    function KY(YY, QY) {
-      const bY = [];
-      let lY = !1;
-      return YY.forEach(((HY, vY) => {
-        if (null !== QY && HY.value === QY.value) return void bY.push(QY.rank);
-        const qY = vY > 0 && HY.value === YY[vY - 1].value;
-        qY || (lY = 0 === vY && 1 !== HY.rank), bY.push(qY && !lY ? bY[vY - 1] : HY.rank)
-      })), bY
+    function DO(OO, yO) {
+      const EO = [];
+      let kO = !1;
+      return OO.forEach(((LO, zO) => {
+        if (null !== yO && LO.value === yO.value) return void EO.push(yO.rank);
+        const nO = zO > 0 && LO.value === OO[zO - 1].value;
+        nO || (kO = 0 === zO && 1 !== LO.rank), EO.push(nO && !kO ? EO[zO - 1] : LO.rank)
+      })), EO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

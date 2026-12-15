@@ -1,42 +1,42 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  43074: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => tb
+  42721: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => qE
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY);
-    const qY = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
-      BY = 3e3;
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO);
+    const nO = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
+      dO = 3e3;
 
-    function VY(YY) {
-      return YY.down && YY.inPlay && !YY.bound
+    function BO(OO) {
+      return OO.down && OO.inPlay && !OO.bound
     }
 
-    function yY(YY, QY) {
-      let bY = 0,
-        lY = YY.length;
-      for (; bY < lY;) {
-        const HY = bY + lY >> 1;
-        YY[HY].atMs <= QY ? bY = HY + 1 : lY = HY
+    function HO(OO, yO) {
+      let EO = 0,
+        kO = OO.length;
+      for (; EO < kO;) {
+        const LO = EO + kO >> 1;
+        OO[LO].atMs <= yO ? EO = LO + 1 : kO = LO
       }
-      return bY - 1
+      return EO - 1
     }
 
-    function pY(YY) {
+    function QO(OO) {
       let {
-        code: QY,
-        unbound: bY
-      } = YY;
-      return `${QY}:${bY}`
+        code: yO,
+        unbound: EO
+      } = OO;
+      return `${yO}:${EO}`
     }
 
-    function ZY(YY, QY) {
-      return QY[1] - YY[1] || (YY[0] < QY[0] ? -1 : 1)
+    function hO(OO, yO) {
+      return yO[1] - OO[1] || (OO[0] < yO[0] ? -1 : 1)
     }
-    const fY = {
+    const VO = {
       Mouse1: "Left click",
       Mouse2: "Middle click",
       Mouse3: "Right click",
@@ -71,370 +71,370 @@ export const modules = {
       Unidentified: "Another key"
     };
 
-    function CY(YY) {
-      var QY;
-      const bY = fY[YY];
-      if (void 0 !== bY) return bY;
-      const lY = null !== (QY = /^(?:Key|Digit)(.)$/.exec(YY)) && void 0 !== QY ? QY : /^Numpad(.+)$/.exec(YY);
-      return null !== lY ? YY.startsWith("Numpad") ? `Num ${lY[1]}` : lY[1] : YY
+    function tO(OO) {
+      var yO;
+      const EO = VO[OO];
+      if (void 0 !== EO) return EO;
+      const kO = null !== (yO = /^(?:Key|Digit)(.)$/.exec(OO)) && void 0 !== yO ? yO : /^Numpad(.+)$/.exec(OO);
+      return null !== kO ? OO.startsWith("Numpad") ? `Num ${kO[1]}` : kO[1] : OO
     }
-    const oY = 250,
-      FY = 60;
-    var xY = bY(1418);
-    const KY = 6;
+    const gO = 250,
+      wO = 60;
+    var bO = EO(1265);
+    const DO = 6;
 
-    function eY(YY) {
-      const QY = Math.max(0, Math.floor(YY / 1e3)),
-        bY = Math.floor(QY / 3600),
-        lY = Math.floor(QY % 3600 / 60),
-        HY = String(QY % 60).padStart(2, "0");
-      return bY > 0 ? `${bY}:${String(lY).padStart(2,"0")}:${HY}` : `${lY}:${HY}`
-    }
-
-    function DY(YY, QY) {
-      return getComputedStyle(YY).getPropertyValue(QY).trim()
+    function UO(OO) {
+      const yO = Math.max(0, Math.floor(OO / 1e3)),
+        EO = Math.floor(yO / 3600),
+        kO = Math.floor(yO % 3600 / 60),
+        LO = String(yO % 60).padStart(2, "0");
+      return EO > 0 ? `${EO}:${String(kO).padStart(2,"0")}:${LO}` : `${kO}:${LO}`
     }
 
-    function GY(YY, QY) {
-      switch (YY.kind) {
+    function RO(OO, yO) {
+      return getComputedStyle(OO).getPropertyValue(yO).trim()
+    }
+
+    function KO(OO, yO) {
+      switch (OO.kind) {
         case "note":
-          return YY.label;
+          return OO.label;
         case "hidden":
-          return QY.tabHidden;
+          return yO.tabHidden;
         default:
-          return QY[YY.kind]
+          return yO[OO.kind]
       }
     }
 
-    function AY(YY) {
+    function cO(OO) {
       let {
-        draw: QY,
-        className: bY
-      } = YY;
-      const HY = (0, lY.useRef)(null);
-      return (0, lY.useEffect)((() => {
-        const YY = HY.current,
-          bY = YY.getContext("2d");
-        if (null === QY || null === bY) return;
+        draw: yO,
+        className: EO
+      } = OO;
+      const LO = (0, kO.useRef)(null);
+      return (0, kO.useEffect)((() => {
+        const OO = LO.current,
+          EO = OO.getContext("2d");
+        if (null === yO || null === EO) return;
         const {
-          clientWidth: lY,
-          clientHeight: vY
-        } = YY, qY = window.devicePixelRatio;
-        YY.width = Math.round(lY * qY), YY.height = Math.round(vY * qY), bY.setTransform(qY, 0, 0, qY, 0, 0), QY(bY, lY, vY, YY)
-      }), [QY]), (0, xY.jsx)("canvas", {
-        ref: HY,
-        className: bY
+          clientWidth: kO,
+          clientHeight: zO
+        } = OO, nO = window.devicePixelRatio;
+        OO.width = Math.round(kO * nO), OO.height = Math.round(zO * nO), EO.setTransform(nO, 0, 0, nO, 0, 0), yO(EO, kO, zO, OO)
+      }), [yO]), (0, bO.jsx)("canvas", {
+        ref: LO,
+        className: EO
       })
     }
 
-    function LY(YY) {
+    function FO(OO) {
       let {
-        controller: QY,
-        frames: bY,
-        input: HY,
-        markers: vY,
-        inactiveRanges: qY,
-        videoGaps: yY,
-        labels: pY
-      } = YY;
+        controller: yO,
+        frames: EO,
+        input: LO,
+        markers: zO,
+        inactiveRanges: nO,
+        videoGaps: HO,
+        labels: QO
+      } = OO;
       const {
-        timeline: fY
-      } = QY, LY = (0, lY.useRef)(null), [mY, PY] = (0, lY.useState)(0), [rY, jY] = (0, lY.useState)(null), cY = (0, lY.useRef)(null), hY = Math.max(1, fY.durationMs);
-      ! function(YY, QY, bY) {
-        (0, lY.useEffect)((() => {
-          let lY = 0,
-            HY = NaN;
-          const vY = () => {
-            var qY;
-            lY = requestAnimationFrame(vY);
-            const BY = (null !== (qY = QY.current) && void 0 !== qY ? qY : YY.getPositionMs()) / Math.max(1, YY.timeline.durationMs) * 100;
-            BY !== HY && (HY = BY, bY.current.style.setProperty("--brv-position", `${BY}%`))
+        timeline: VO
+      } = yO, FO = (0, kO.useRef)(null), [fO, GO] = (0, kO.useState)(0), [ZO, vO] = (0, kO.useState)(null), JO = (0, kO.useRef)(null), pO = Math.max(1, VO.durationMs);
+      ! function(OO, yO, EO) {
+        (0, kO.useEffect)((() => {
+          let kO = 0,
+            LO = NaN;
+          const zO = () => {
+            var nO;
+            kO = requestAnimationFrame(zO);
+            const dO = (null !== (nO = yO.current) && void 0 !== nO ? nO : OO.getPositionMs()) / Math.max(1, OO.timeline.durationMs) * 100;
+            dO !== LO && (LO = dO, EO.current.style.setProperty("--brv-position", `${dO}%`))
           };
-          return vY(), () => {
-            cancelAnimationFrame(lY)
+          return zO(), () => {
+            cancelAnimationFrame(kO)
           }
-        }), [YY])
-      }(QY, cY, LY), (0, lY.useEffect)((() => {
-        const YY = LY.current,
-          QY = new ResizeObserver((() => {
-            PY(YY.clientWidth)
+        }), [OO])
+      }(yO, JO, FO), (0, kO.useEffect)((() => {
+        const OO = FO.current,
+          yO = new ResizeObserver((() => {
+            GO(OO.clientWidth)
           }));
-        return QY.observe(YY), () => {
-          QY.disconnect()
+        return yO.observe(OO), () => {
+          yO.disconnect()
         }
       }), []);
-      const wY = (0, lY.useMemo)((() => 0 === mY ? null : function(YY, QY, bY) {
-          const lY = Math.max(1, Math.min(bY, Math.floor(QY.durationMs / oY))),
-            HY = QY.durationMs / lY,
-            vY = new Array(lY).fill(0);
-          for (const qY of YY) QY.contains(qY.atMs) && vY[Math.min(lY - 1, Math.floor(QY.toPosition(qY.atMs) / HY))]++;
+      const mO = (0, kO.useMemo)((() => 0 === fO ? null : function(OO, yO, EO) {
+          const kO = Math.max(1, Math.min(EO, Math.floor(yO.durationMs / gO))),
+            LO = yO.durationMs / kO,
+            zO = new Array(kO).fill(0);
+          for (const nO of OO) yO.contains(nO.atMs) && zO[Math.min(kO - 1, Math.floor(yO.toPosition(nO.atMs) / LO))]++;
           return {
-            bucketMs: HY,
-            fps: vY.map((YY => 0 === YY ? null : 1e3 * YY / HY))
+            bucketMs: LO,
+            fps: zO.map((OO => 0 === OO ? null : 1e3 * OO / LO))
           }
-        }(bY, fY, Math.round(mY))), [bY, fY, mY]),
-        dY = QY.lowFps,
-        gY = (0, lY.useMemo)((() => null === wY ? null : (YY, QY, bY, lY) => {
-          ! function(YY, QY, bY, lY, HY, vY) {
-            YY.clearRect(0, 0, bY, lY);
-            const qY = bY / QY.fps.length;
-            QY.fps.forEach(((QY, bY) => {
-              if (null === QY) return;
-              const BY = Math.max(1, Math.min(QY, FY) / FY * lY);
-              YY.fillStyle = QY < HY ? vY.lowFps : vY.fps, YY.fillRect(bY * qY, lY - BY, Math.max(1, qY), BY)
+        }(EO, VO, Math.round(fO))), [EO, VO, fO]),
+        jO = yO.lowFps,
+        sO = (0, kO.useMemo)((() => null === mO ? null : (OO, yO, EO, kO) => {
+          ! function(OO, yO, EO, kO, LO, zO) {
+            OO.clearRect(0, 0, EO, kO);
+            const nO = EO / yO.fps.length;
+            yO.fps.forEach(((yO, EO) => {
+              if (null === yO) return;
+              const dO = Math.max(1, Math.min(yO, wO) / wO * kO);
+              OO.fillStyle = yO < LO ? zO.lowFps : zO.fps, OO.fillRect(EO * nO, kO - dO, Math.max(1, nO), dO)
             }))
-          }(YY, wY, QY, bY, dY, {
-            fps: DY(lY, "--brv-fps"),
-            lowFps: DY(lY, "--brv-low-fps")
+          }(OO, mO, yO, EO, jO, {
+            fps: RO(kO, "--brv-fps"),
+            lowFps: RO(kO, "--brv-low-fps")
           })
-        }), [wY, dY]),
-        zY = (0, lY.useMemo)((() => {
-          if (0 === mY || !HY.inputRecorded) return null;
-          const YY = function(YY, QY, bY) {
-            const lY = Math.max(1, QY.durationMs) / bY,
-              HY = new Array(bY).fill(0),
-              vY = new Array(bY).fill(0);
-            for (const qY of YY) {
-              if (!qY.down || !QY.contains(qY.atMs)) continue;
-              const YY = Math.min(bY - 1, Math.floor(QY.toPosition(qY.atMs) / lY));
-              HY[YY]++, VY(qY) && vY[YY]++
+        }), [mO, jO]),
+        oO = (0, kO.useMemo)((() => {
+          if (0 === fO || !LO.inputRecorded) return null;
+          const OO = function(OO, yO, EO) {
+            const kO = Math.max(1, yO.durationMs) / EO,
+              LO = new Array(EO).fill(0),
+              zO = new Array(EO).fill(0);
+            for (const nO of OO) {
+              if (!nO.down || !yO.contains(nO.atMs)) continue;
+              const OO = Math.min(EO - 1, Math.floor(yO.toPosition(nO.atMs) / kO));
+              LO[OO]++, BO(nO) && zO[OO]++
             }
             return {
-              presses: HY,
-              unbound: vY
+              presses: LO,
+              unbound: zO
             }
-          }(HY.keys, fY, Math.max(1, Math.round(mY)));
-          return (QY, bY, lY, HY) => {
-            ! function(YY, QY, bY, lY, HY) {
-              YY.clearRect(0, 0, bY, lY);
-              const vY = bY / QY.presses.length;
-              QY.presses.forEach(((bY, qY) => {
-                if (0 === bY) return;
-                const BY = QY.unbound[qY] > 0;
-                YY.globalAlpha = BY ? 1 : Math.min(1, .35 + .15 * bY), YY.fillStyle = BY ? HY.unbound : HY.presses, YY.fillRect(qY * vY, 0, Math.max(BY ? 2 : 1, vY), lY)
-              })), YY.globalAlpha = 1
-            }(QY, YY, bY, lY, {
-              presses: DY(HY, "--brv-key-press"),
-              unbound: DY(HY, "--brv-key-unbound")
+          }(LO.keys, VO, Math.max(1, Math.round(fO)));
+          return (yO, EO, kO, LO) => {
+            ! function(OO, yO, EO, kO, LO) {
+              OO.clearRect(0, 0, EO, kO);
+              const zO = EO / yO.presses.length;
+              yO.presses.forEach(((EO, nO) => {
+                if (0 === EO) return;
+                const dO = yO.unbound[nO] > 0;
+                OO.globalAlpha = dO ? 1 : Math.min(1, .35 + .15 * EO), OO.fillStyle = dO ? LO.unbound : LO.presses, OO.fillRect(nO * zO, 0, Math.max(dO ? 2 : 1, zO), kO)
+              })), OO.globalAlpha = 1
+            }(yO, OO, EO, kO, {
+              presses: RO(LO, "--brv-key-press"),
+              unbound: RO(LO, "--brv-key-unbound")
             })
           }
-        }), [HY, fY, mY]),
-        iY = (0, lY.useMemo)((() => function(YY) {
-          const QY = [];
-          for (const lY of YY) {
-            var bY;
-            if (!VY(lY)) continue;
-            let YY = QY.at(-1);
-            (void 0 === YY || lY.atMs - YY.endMs > BY) && (YY = {
-              startMs: lY.atMs,
-              endMs: lY.atMs,
+        }), [LO, VO, fO]),
+        iO = (0, kO.useMemo)((() => function(OO) {
+          const yO = [];
+          for (const kO of OO) {
+            var EO;
+            if (!BO(kO)) continue;
+            let OO = yO.at(-1);
+            (void 0 === OO || kO.atMs - OO.endMs > dO) && (OO = {
+              startMs: kO.atMs,
+              endMs: kO.atMs,
               counts: new Map
-            }, QY.push(YY)), YY.endMs = lY.atMs, YY.counts.set(lY.code, (null !== (bY = YY.counts.get(lY.code)) && void 0 !== bY ? bY : 0) + 1)
+            }, yO.push(OO)), OO.endMs = kO.atMs, OO.counts.set(kO.code, (null !== (EO = OO.counts.get(kO.code)) && void 0 !== EO ? EO : 0) + 1)
           }
-          return QY.map((YY => {
+          return yO.map((OO => {
             let {
-              startMs: QY,
-              endMs: bY,
-              counts: lY
-            } = YY;
+              startMs: yO,
+              endMs: EO,
+              counts: kO
+            } = OO;
             return {
-              startMs: QY,
-              endMs: bY,
-              keys: [...lY].sort(ZY)
+              startMs: yO,
+              endMs: EO,
+              keys: [...kO].sort(hO)
             }
           }))
-        }(HY.keys.filter((YY => fY.contains(YY.atMs))))), [HY.keys, fY]),
-        uY = YY => fY.toPosition(YY) / hY * 100,
-        OY = YY => uY(YY) / 100 * mY,
-        WY = YY => {
-          const QY = LY.current.getBoundingClientRect();
+        }(LO.keys.filter((OO => VO.contains(OO.atMs))))), [LO.keys, VO]),
+        lO = OO => VO.toPosition(OO) / pO * 100,
+        TO = OO => lO(OO) / 100 * fO,
+        uO = OO => {
+          const yO = FO.current.getBoundingClientRect();
           return {
-            px: YY - QY.left,
-            positionMs: Math.max(0, Math.min(QY.width, YY - QY.left)) / QY.width * hY
+            px: OO - yO.left,
+            positionMs: Math.max(0, Math.min(yO.width, OO - yO.left)) / yO.width * pO
           }
         },
-        tY = null === rY || 0 === mY ? null : {
-          px: rY,
-          positionMs: Math.max(0, Math.min(mY, rY)) / mY * hY
+        qO = null === ZO || 0 === fO ? null : {
+          px: ZO,
+          positionMs: Math.max(0, Math.min(fO, ZO)) / fO * pO
         },
-        EY = null === tY || null === wY ? null : function(YY, QY) {
-          const bY = Math.max(0, Math.min(YY.fps.length - 1, Math.floor(QY / YY.bucketMs))),
-            lY = YY.fps[bY];
-          return null === lY ? null : Math.round(lY)
-        }(wY, tY.positionMs),
-        UY = null !== tY && yY.some((YY => tY.px >= OY(YY.startMs) && tY.px < OY(YY.endMs))),
-        NY = null === tY ? void 0 : vY.find((YY => {
-          var QY;
-          return tY.px >= OY(YY.atMs) - KY && tY.px <= OY(null !== (QY = YY.endMs) && void 0 !== QY ? QY : YY.atMs) + KY
+        xO = null === qO || null === mO ? null : function(OO, yO) {
+          const EO = Math.max(0, Math.min(OO.fps.length - 1, Math.floor(yO / OO.bucketMs))),
+            kO = OO.fps[EO];
+          return null === kO ? null : Math.round(kO)
+        }(mO, qO.positionMs),
+        NO = null !== qO && HO.some((OO => qO.px >= TO(OO.startMs) && qO.px < TO(OO.endMs))),
+        IO = null === qO ? void 0 : zO.find((OO => {
+          var yO;
+          return qO.px >= TO(OO.atMs) - DO && qO.px <= TO(null !== (yO = OO.endMs) && void 0 !== yO ? yO : OO.atMs) + DO
         })),
-        IY = null === tY ? void 0 : iY.find((YY => tY.px >= OY(YY.startMs) - KY && tY.px <= OY(YY.endMs) + KY));
-      return (0, xY.jsxs)("div", {
-        ref: LY,
-        className: HY.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
-        onPointerDown: YY => {
-          YY.currentTarget.setPointerCapture(YY.pointerId);
-          const QY = WY(YY.clientX);
-          jY(QY.px), cY.current = QY.positionMs
+        YO = null === qO ? void 0 : iO.find((OO => qO.px >= TO(OO.startMs) - DO && qO.px <= TO(OO.endMs) + DO));
+      return (0, bO.jsxs)("div", {
+        ref: FO,
+        className: LO.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
+        onPointerDown: OO => {
+          OO.currentTarget.setPointerCapture(OO.pointerId);
+          const yO = uO(OO.clientX);
+          vO(yO.px), JO.current = yO.positionMs
         },
-        onPointerMove: YY => {
-          const QY = WY(YY.clientX);
-          jY(QY.px), null !== cY.current && (cY.current = QY.positionMs)
+        onPointerMove: OO => {
+          const yO = uO(OO.clientX);
+          vO(yO.px), null !== JO.current && (JO.current = yO.positionMs)
         },
-        onPointerUp: YY => {
-          null !== cY.current && (QY.seekToPosition(WY(YY.clientX).positionMs), cY.current = null)
+        onPointerUp: OO => {
+          null !== JO.current && (yO.seekToPosition(uO(OO.clientX).positionMs), JO.current = null)
         },
         onPointerCancel: () => {
-          cY.current = null, jY(null)
+          JO.current = null, vO(null)
         },
         onPointerLeave: () => {
-          jY(null)
+          vO(null)
         },
-        children: [(0, xY.jsxs)("div", {
+        children: [(0, bO.jsxs)("div", {
           className: "brv-seekbar-track",
-          children: [(0, xY.jsx)(AY, {
-            draw: gY,
+          children: [(0, bO.jsx)(cO, {
+            draw: sO,
             className: "brv-seekbar-canvas"
-          }), qY.map((YY => {
-            const QY = uY(YY.startMs);
-            return (0, xY.jsx)("div", {
+          }), nO.map((OO => {
+            const yO = lO(OO.startMs);
+            return (0, bO.jsx)("div", {
               className: "brv-seekbar-inactive",
               style: {
-                left: `${QY}%`,
-                width: uY(YY.endMs) - QY + "%"
+                left: `${yO}%`,
+                width: lO(OO.endMs) - yO + "%"
               }
-            }, YY.startMs)
-          })), yY.map((YY => {
-            const QY = uY(YY.startMs);
-            return (0, xY.jsx)("div", {
+            }, OO.startMs)
+          })), HO.map((OO => {
+            const yO = lO(OO.startMs);
+            return (0, bO.jsx)("div", {
               className: "brv-seekbar-video-gap",
               style: {
-                left: `${QY}%`,
-                width: uY(YY.endMs) - QY + "%"
+                left: `${yO}%`,
+                width: lO(OO.endMs) - yO + "%"
               }
-            }, YY.startMs)
-          })), (0, xY.jsx)("div", {
+            }, OO.startMs)
+          })), (0, bO.jsx)("div", {
             className: "brv-seekbar-progress"
-          }), null !== tY && (0, xY.jsx)("div", {
+          }), null !== qO && (0, bO.jsx)("div", {
             className: "brv-seekbar-hover",
             style: {
-              left: tY.px
+              left: qO.px
             }
           })]
-        }), HY.inputRecorded && (0, xY.jsx)(AY, {
-          draw: zY,
+        }), LO.inputRecorded && (0, bO.jsx)(cO, {
+          draw: oO,
           className: "brv-seekbar-input"
-        }), (0, xY.jsx)("div", {
+        }), (0, bO.jsx)("div", {
           className: "brv-seekbar-markers",
-          children: vY.map(((YY, QY) => {
-            var bY;
-            const lY = uY(YY.atMs),
-              HY = void 0 !== YY.endMs;
-            return (0, xY.jsx)("div", {
-              className: `brv-marker brv-marker-${YY.kind}${HY?" brv-marker-range":""}`,
+          children: zO.map(((OO, yO) => {
+            var EO;
+            const kO = lO(OO.atMs),
+              LO = void 0 !== OO.endMs;
+            return (0, bO.jsx)("div", {
+              className: `brv-marker brv-marker-${OO.kind}${LO?" brv-marker-range":""}`,
               style: {
-                left: `${lY}%`,
-                width: HY ? uY(null !== (bY = YY.endMs) && void 0 !== bY ? bY : YY.atMs) - lY + "%" : void 0
+                left: `${kO}%`,
+                width: LO ? lO(null !== (EO = OO.endMs) && void 0 !== EO ? EO : OO.atMs) - kO + "%" : void 0
               }
-            }, QY)
+            }, yO)
           }))
-        }), (0, xY.jsx)("div", {
+        }), (0, bO.jsx)("div", {
           className: "brv-seekbar-playhead"
-        }), null !== tY && (0, xY.jsxs)("div", {
+        }), null !== qO && (0, bO.jsxs)("div", {
           className: "brv-tooltip",
           style: {
-            left: tY.px
+            left: qO.px
           },
-          children: [eY(tY.positionMs), null !== EY && ` \xb7 ${pY.fps(EY)}`, void 0 !== NY && ` \xb7 ${GY(NY,pY)}`, UY && ` \xb7 ${pY.videoGap}`, void 0 !== IY && ` \xb7 ${pY.unboundKeys((sY=IY.keys,sY.map((YY=>{let[QY,bY]=YY;return bY>1?`${CY(QY)} \xd7${bY}`:CY(QY)})).join(", ")))}`]
+          children: [UO(qO.positionMs), null !== xO && ` \xb7 ${QO.fps(xO)}`, void 0 !== IO && ` \xb7 ${KO(IO,QO)}`, NO && ` \xb7 ${QO.videoGap}`, void 0 !== YO && ` \xb7 ${QO.unboundKeys((XO=YO.keys,XO.map((OO=>{let[yO,EO]=OO;return EO>1?`${tO(yO)} \xd7${EO}`:tO(yO)})).join(", ")))}`]
         })]
       });
-      var sY
+      var XO
     }
-    var mY = bY(6963),
-      PY = bY(1517),
-      rY = bY(6724),
-      jY = bY(1914),
-      cY = bY(1900),
-      hY = bY(1813),
-      wY = bY(9293),
-      dY = bY(7704),
-      gY = bY(7695);
-    const zY = [.5, 1, 2, 4, 8, 16];
-    var iY = bY(43082);
+    var fO = EO(6760),
+      GO = EO(1358),
+      ZO = EO(6539),
+      vO = EO(1772),
+      JO = EO(1768),
+      pO = EO(1674),
+      mO = EO(9e3),
+      jO = EO(7526),
+      sO = EO(7524);
+    const oO = [.5, 1, 2, 4, 8, 16];
+    var iO = EO(42729);
 
-    function uY(YY) {
-      const QY = YY.filter((YY => YY.endMs > YY.startMs)).sort(((YY, QY) => YY.startMs - QY.startMs)),
-        bY = [];
-      for (const lY of QY) {
-        const YY = bY.at(-1);
-        void 0 !== YY && lY.startMs <= YY.endMs ? YY.endMs = Math.max(YY.endMs, lY.endMs) : bY.push({
-          ...lY
+    function lO(OO) {
+      const yO = OO.filter((OO => OO.endMs > OO.startMs)).sort(((OO, yO) => OO.startMs - yO.startMs)),
+        EO = [];
+      for (const kO of yO) {
+        const OO = EO.at(-1);
+        void 0 !== OO && kO.startMs <= OO.endMs ? OO.endMs = Math.max(OO.endMs, kO.endMs) : EO.push({
+          ...kO
         })
       }
-      return bY
+      return EO
     }
-    class OY {
-      constructor(YY) {
-        this.TZ = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.TZ = uY(YY), this.positionStarts = [];
-        let QY = 0;
-        for (const bY of this.TZ) this.positionStarts.push(QY), QY += bY.endMs - bY.startMs;
-        this.durationMs = QY
+    class TO {
+      constructor(OO) {
+        this.zV = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.zV = lO(OO), this.positionStarts = [];
+        let yO = 0;
+        for (const EO of this.zV) this.positionStarts.push(yO), yO += EO.endMs - EO.startMs;
+        this.durationMs = yO
       }
       get startMs() {
-        var YY, QY;
-        return null !== (YY = null === (QY = this.TZ[0]) || void 0 === QY ? void 0 : QY.startMs) && void 0 !== YY ? YY : 0
+        var OO, yO;
+        return null !== (OO = null === (yO = this.zV[0]) || void 0 === yO ? void 0 : yO.startMs) && void 0 !== OO ? OO : 0
       }
       get endMs() {
-        var YY, QY;
-        return null !== (YY = null === (QY = this.TZ.at(-1)) || void 0 === QY ? void 0 : QY.endMs) && void 0 !== YY ? YY : 0
+        var OO, yO;
+        return null !== (OO = null === (yO = this.zV.at(-1)) || void 0 === yO ? void 0 : yO.endMs) && void 0 !== OO ? OO : 0
       }
-      toPosition(YY) {
-        for (let QY = 0; QY < this.TZ.length; QY++) {
-          const bY = this.TZ[QY];
-          if (YY < bY.endMs) return this.positionStarts[QY] + Math.max(0, YY - bY.startMs)
+      toPosition(OO) {
+        for (let yO = 0; yO < this.zV.length; yO++) {
+          const EO = this.zV[yO];
+          if (OO < EO.endMs) return this.positionStarts[yO] + Math.max(0, OO - EO.startMs)
         }
         return this.durationMs
       }
-      toTime(YY) {
-        const QY = Math.max(0, Math.min(this.durationMs, YY));
-        for (let bY = this.TZ.length - 1; bY >= 0; bY--)
-          if (QY >= this.positionStarts[bY]) return this.TZ[bY].startMs + (QY - this.positionStarts[bY]);
+      toTime(OO) {
+        const yO = Math.max(0, Math.min(this.durationMs, OO));
+        for (let EO = this.zV.length - 1; EO >= 0; EO--)
+          if (yO >= this.positionStarts[EO]) return this.zV[EO].startMs + (yO - this.positionStarts[EO]);
         return this.startMs
       }
-      contains(YY) {
-        return this.TZ.some((QY => YY >= QY.startMs && YY < QY.endMs))
+      contains(OO) {
+        return this.zV.some((yO => OO >= yO.startMs && OO < yO.endMs))
       }
-      nextPlayableTime(YY) {
-        for (const QY of this.TZ) {
-          if (YY < QY.startMs) return QY.startMs;
-          if (YY < QY.endMs) return YY
+      nextPlayableTime(OO) {
+        for (const yO of this.zV) {
+          if (OO < yO.startMs) return yO.startMs;
+          if (OO < yO.endMs) return OO
         }
         return null
       }
     }
 
-    function WY(YY) {
-      return [...YY].sort(((YY, QY) => YY.startMs - QY.startMs))
+    function uO(OO) {
+      return [...OO].sort(((OO, yO) => OO.startMs - yO.startMs))
     }
 
-    function tY(YY, QY) {
-      let bY = 1 / 0,
-        lY = -1 / 0;
-      const HY = YY => {
-        bY = Math.min(bY, YY), lY = Math.max(lY, YY)
+    function qO(OO, yO) {
+      let EO = 1 / 0,
+        kO = -1 / 0;
+      const LO = OO => {
+        EO = Math.min(EO, OO), kO = Math.max(kO, OO)
       };
-      for (const vY of [...YY.videoSegments, ...YY.telemetryChunks]) HY(vY.startMs), HY(vY.endMs);
-      for (const vY of YY.domEvents) HY(QY.toEpoch(vY.timestamp));
-      return bY < lY ? {
-        startMs: bY,
-        endMs: lY
+      for (const zO of [...OO.videoSegments, ...OO.telemetryChunks]) LO(zO.startMs), LO(zO.endMs);
+      for (const zO of OO.domEvents) LO(yO.toEpoch(zO.timestamp));
+      return EO < kO ? {
+        startMs: EO,
+        endMs: kO
       } : {
         startMs: 0,
         endMs: 0
       }
     }
-    class EY {
-      constructor(YY, QY) {
-        this.wallNowMs = QY, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = YY, this.anchorWallMs = QY()
+    class xO {
+      constructor(OO, yO) {
+        this.wallNowMs = yO, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = OO, this.anchorWallMs = yO()
       }
       get playing() {
         return this.playingState
@@ -445,8 +445,8 @@ export const modules = {
       timeMs() {
         return this.timeAtWall(this.wallNowMs())
       }
-      timeAtWall(YY) {
-        return this.playingState ? this.anchorTimeMs + (YY - this.anchorWallMs) * this.speedState : this.anchorTimeMs
+      timeAtWall(OO) {
+        return this.playingState ? this.anchorTimeMs + (OO - this.anchorWallMs) * this.speedState : this.anchorTimeMs
       }
       play() {
         this.reanchor(), this.playingState = !0
@@ -454,180 +454,180 @@ export const modules = {
       pause() {
         this.reanchor(), this.playingState = !1
       }
-      seek(YY) {
-        this.anchorTimeMs = YY, this.anchorWallMs = this.wallNowMs()
+      seek(OO) {
+        this.anchorTimeMs = OO, this.anchorWallMs = this.wallNowMs()
       }
-      setSpeed(YY) {
-        this.reanchor(), this.speedState = YY
+      setSpeed(OO) {
+        this.reanchor(), this.speedState = OO
       }
       reanchor() {
-        const YY = this.wallNowMs();
-        this.anchorTimeMs = this.timeAtWall(YY), this.anchorWallMs = YY
+        const OO = this.wallNowMs();
+        this.anchorTimeMs = this.timeAtWall(OO), this.anchorWallMs = OO
       }
     }
-    const UY = "bloxd-clock";
-    class NY {
-      constructor(YY) {
+    const NO = "bloxd-clock";
+    class IO {
+      constructor(OO) {
         this.samples = void 0, this.samples = [];
-        for (const bY of YY) {
-          var QY;
-          const YY = bY.data;
-          bY.type === iY.b.Custom && (null === YY || void 0 === YY ? void 0 : YY.tag) === UY && "number" === typeof(null === (QY = YY.payload) || void 0 === QY ? void 0 : QY.epochMs) && this.samples.push({
-            domMs: bY.timestamp,
-            offsetMs: YY.payload.epochMs - bY.timestamp
+        for (const EO of OO) {
+          var yO;
+          const OO = EO.data;
+          EO.type === iO.c.Custom && (null === OO || void 0 === OO ? void 0 : OO.tag) === NO && "number" === typeof(null === (yO = OO.payload) || void 0 === yO ? void 0 : yO.epochMs) && this.samples.push({
+            domMs: EO.timestamp,
+            offsetMs: OO.payload.epochMs - EO.timestamp
           })
         }
-        this.samples.sort(((YY, QY) => YY.domMs - QY.domMs))
+        this.samples.sort(((OO, yO) => OO.domMs - yO.domMs))
       }
-      toEpoch(YY) {
-        return YY + this.offsetAtDom(YY)
+      toEpoch(OO) {
+        return OO + this.offsetAtDom(OO)
       }
-      toDom(YY) {
-        return YY - this.offsetAtDom(YY)
+      toDom(OO) {
+        return OO - this.offsetAtDom(OO)
       }
-      offsetAtDom(YY) {
-        var QY, bY;
-        let lY = 0,
-          HY = this.samples.length - 1;
-        for (; lY < HY;) {
-          const QY = Math.ceil((lY + HY) / 2);
-          this.samples[QY].domMs <= YY ? lY = QY : HY = QY - 1
+      offsetAtDom(OO) {
+        var yO, EO;
+        let kO = 0,
+          LO = this.samples.length - 1;
+        for (; kO < LO;) {
+          const yO = Math.ceil((kO + LO) / 2);
+          this.samples[yO].domMs <= OO ? kO = yO : LO = yO - 1
         }
-        return null !== (QY = null === (bY = this.samples[lY]) || void 0 === bY ? void 0 : bY.offsetMs) && void 0 !== QY ? QY : 0
+        return null !== (yO = null === (EO = this.samples[kO]) || void 0 === EO ? void 0 : EO.offsetMs) && void 0 !== yO ? yO : 0
       }
     }
-    const IY = new Set([iY.f.MouseMove, iY.f.MouseInteraction, iY.f.Scroll, iY.f.Input, iY.f.TouchMove, iY.f.Drag]),
-      sY = "bloxd-active",
-      nY = "player_death",
-      MY = "error",
-      aY = {
+    const YO = new Set([iO.d.MouseMove, iO.d.MouseInteraction, iO.d.Scroll, iO.d.Input, iO.d.TouchMove, iO.d.Drag]),
+      XO = "bloxd-active",
+      aO = "player_death",
+      CO = "error",
+      PO = {
         $exception: "error",
-        [MY]: "error",
+        [CO]: "error",
         death: "death",
-        [nY]: "death"
+        [aO]: "death"
       };
 
-    function XY(YY, QY, bY) {
-      return function(YY, QY) {
-        const bY = [];
-        for (const lY of YY) {
-          let YY = lY.startMs;
-          for (const HY of QY) HY.endMs <= YY || HY.startMs >= lY.endMs || (HY.startMs > YY && bY.push({
-            startMs: YY,
-            endMs: HY.startMs
-          }), YY = Math.max(YY, HY.endMs));
-          YY < lY.endMs && bY.push({
-            startMs: YY,
-            endMs: lY.endMs
+    function rO(OO, yO, EO) {
+      return function(OO, yO) {
+        const EO = [];
+        for (const kO of OO) {
+          let OO = kO.startMs;
+          for (const LO of yO) LO.endMs <= OO || LO.startMs >= kO.endMs || (LO.startMs > OO && EO.push({
+            startMs: OO,
+            endMs: LO.startMs
+          }), OO = Math.max(OO, LO.endMs));
+          OO < kO.endMs && EO.push({
+            startMs: OO,
+            endMs: kO.endMs
           })
         }
-        return bY
-      }(function(YY) {
-        const QY = [];
-        for (const bY of YY) {
-          const YY = QY.at(-1);
-          void 0 !== YY && bY.atMs - YY.endMs <= 5e3 ? YY.endMs = bY.atMs : QY.push({
-            startMs: bY.atMs,
-            endMs: bY.atMs
+        return EO
+      }(function(OO) {
+        const yO = [];
+        for (const EO of OO) {
+          const OO = yO.at(-1);
+          void 0 !== OO && EO.atMs - OO.endMs <= 5e3 ? OO.endMs = EO.atMs : yO.push({
+            startMs: EO.atMs,
+            endMs: EO.atMs
           })
         }
-        return QY
-      }(YY), uY([...QY, ...bY])).filter((YY => YY.endMs - YY.startMs >= 1e3))
+        return yO
+      }(OO), lO([...yO, ...EO])).filter((OO => OO.endMs - OO.startMs >= 1e3))
     }
 
-    function TY(YY) {
-      var QY, bY, lY;
-      return YY.type === iY.b.IncrementalSnapshot ? IY.has(null !== (bY = null === (lY = YY.data) || void 0 === lY ? void 0 : lY.source) && void 0 !== bY ? bY : -1) : YY.type === iY.b.Custom && (null === (QY = YY.data) || void 0 === QY ? void 0 : QY.tag) === sY
+    function WO(OO) {
+      var yO, EO, kO;
+      return OO.type === iO.c.IncrementalSnapshot ? YO.has(null !== (EO = null === (kO = OO.data) || void 0 === kO ? void 0 : kO.source) && void 0 !== EO ? EO : -1) : OO.type === iO.c.Custom && (null === (yO = OO.data) || void 0 === yO ? void 0 : yO.tag) === XO
     }
-    const RY = {
-        [iY.g.MouseDown]: "mouse",
-        [iY.g.TouchStart]: "touch"
+    const AO = {
+        [iO.e.MouseDown]: "mouse",
+        [iO.e.TouchStart]: "touch"
       },
-      SY = {
-        [iY.g.MouseUp]: "mouse",
-        [iY.g.TouchEnd]: "touch",
-        [iY.g.TouchCancel]: "touch"
+      eO = {
+        [iO.e.MouseUp]: "mouse",
+        [iO.e.TouchEnd]: "touch",
+        [iO.e.TouchCancel]: "touch"
       };
 
-    function JY(YY) {
-      var QY, bY;
-      const lY = YY.data;
-      if (YY.type !== iY.b.IncrementalSnapshot || (null === lY || void 0 === lY ? void 0 : lY.source) !== iY.f.MouseInteraction) return null;
-      const HY = RY[null !== (QY = lY.type) && void 0 !== QY ? QY : -1],
-        vY = null !== HY && void 0 !== HY ? HY : SY[null !== (bY = lY.type) && void 0 !== bY ? bY : -1];
-      return void 0 === vY ? null : {
-        kind: 1 === lY.pointerType ? "touch" : vY,
-        change: void 0 === HY ? -1 : 1
+    function SO(OO) {
+      var yO, EO;
+      const kO = OO.data;
+      if (OO.type !== iO.c.IncrementalSnapshot || (null === kO || void 0 === kO ? void 0 : kO.source) !== iO.d.MouseInteraction) return null;
+      const LO = AO[null !== (yO = kO.type) && void 0 !== yO ? yO : -1],
+        zO = null !== LO && void 0 !== LO ? LO : eO[null !== (EO = kO.type) && void 0 !== EO ? EO : -1];
+      return void 0 === zO ? null : {
+        kind: 1 === kO.pointerType ? "touch" : zO,
+        change: void 0 === LO ? -1 : 1
       }
     }
 
-    function kY(YY) {
-      var QY;
-      return YY.type === iY.b.IncrementalSnapshot && (null === (QY = YY.data) || void 0 === QY ? void 0 : QY.source) === iY.f.Scroll
+    function MO(OO) {
+      var yO;
+      return OO.type === iO.c.IncrementalSnapshot && (null === (yO = OO.data) || void 0 === yO ? void 0 : yO.source) === iO.d.Scroll
     }
 
-    function YQ(YY, QY, bY) {
-      const lY = [],
-        HY = {},
-        vY = (YY, QY) => {
-          const bY = HY[YY];
-          void 0 !== bY && (lY.push({
-            startMs: bY.sinceMs,
-            endMs: Math.min(QY, bY.sinceMs + 6e4)
-          }), delete HY[YY])
+    function Oy(OO, yO, EO) {
+      const kO = [],
+        LO = {},
+        zO = (OO, yO) => {
+          const EO = LO[OO];
+          void 0 !== EO && (kO.push({
+            startMs: EO.sinceMs,
+            endMs: Math.min(yO, EO.sinceMs + 6e4)
+          }), delete LO[OO])
         };
-      let qY = 0;
-      const BY = YY => {
-        for (; qY < bY.length && bY[qY].startMs <= YY; qY++) vY("mouse", bY[qY].startMs), vY("touch", bY[qY].startMs)
+      let nO = 0;
+      const dO = OO => {
+        for (; nO < EO.length && EO[nO].startMs <= OO; nO++) zO("mouse", EO[nO].startMs), zO("touch", EO[nO].startMs)
       };
-      for (const VY of YY) {
-        const YY = QY.toEpoch(VY.timestamp);
-        BY(YY);
-        for (const QY of ["mouse", "touch"]) void 0 !== HY[QY] && YY - HY[QY].sinceMs > 6e4 && vY(QY, YY);
-        if (kY(VY)) vY("touch", YY);
+      for (const BO of OO) {
+        const OO = yO.toEpoch(BO.timestamp);
+        dO(OO);
+        for (const yO of ["mouse", "touch"]) void 0 !== LO[yO] && OO - LO[yO].sinceMs > 6e4 && zO(yO, OO);
+        if (MO(BO)) zO("touch", OO);
         else {
-          const QY = JY(VY),
-            bY = null === QY ? void 0 : HY[QY.kind];
-          1 === (null === QY || void 0 === QY ? void 0 : QY.change) && void 0 === bY ? HY[QY.kind] = {
+          const yO = SO(BO),
+            EO = null === yO ? void 0 : LO[yO.kind];
+          1 === (null === yO || void 0 === yO ? void 0 : yO.change) && void 0 === EO ? LO[yO.kind] = {
             count: 1,
-            sinceMs: YY
-          } : null !== QY && void 0 !== bY && (bY.count += QY.change, 0 === bY.count && vY(QY.kind, YY))
+            sinceMs: OO
+          } : null !== yO && void 0 !== EO && (EO.count += yO.change, 0 === EO.count && zO(yO.kind, OO))
         }
-        TY(VY) && lY.push({
-          startMs: YY,
-          endMs: YY
+        WO(BO) && kO.push({
+          startMs: OO,
+          endMs: OO
         })
       }
-      return BY(1 / 0), vY("mouse", 1 / 0), vY("touch", 1 / 0), lY.sort(((YY, QY) => YY.startMs - QY.startMs))
+      return dO(1 / 0), zO("mouse", 1 / 0), zO("touch", 1 / 0), kO.sort(((OO, yO) => OO.startMs - yO.startMs))
     }
 
-    function QQ(YY, QY) {
-      const bY = [];
-      for (const qY of YY)
-        if (qY.type === iY.b.Custom) {
-          var lY;
-          const YY = null === (lY = qY.data) || void 0 === lY ? void 0 : lY.tag,
-            HY = void 0 === YY ? void 0 : aY[YY];
-          void 0 !== HY && bY.push({
-            kind: HY,
-            atMs: QY.toEpoch(qY.timestamp)
+    function yy(OO, yO) {
+      const EO = [];
+      for (const nO of OO)
+        if (nO.type === iO.c.Custom) {
+          var kO;
+          const OO = null === (kO = nO.data) || void 0 === kO ? void 0 : kO.tag,
+            LO = void 0 === OO ? void 0 : PO[OO];
+          void 0 !== LO && EO.push({
+            kind: LO,
+            atMs: yO.toEpoch(nO.timestamp)
           })
-        } else if (qY.type === iY.b.Plugin) {
-        var HY, vY;
-        const YY = qY.data;
-        "rrweb/console@1" !== (null === YY || void 0 === YY ? void 0 : YY.plugin) || "error" !== (null === (HY = YY.payload) || void 0 === HY ? void 0 : HY.level) && "assert" !== (null === (vY = YY.payload) || void 0 === vY ? void 0 : vY.level) || bY.push({
+        } else if (nO.type === iO.c.Plugin) {
+        var LO, zO;
+        const OO = nO.data;
+        "rrweb/console@1" !== (null === OO || void 0 === OO ? void 0 : OO.plugin) || "error" !== (null === (LO = OO.payload) || void 0 === LO ? void 0 : LO.level) && "assert" !== (null === (zO = OO.payload) || void 0 === zO ? void 0 : zO.level) || EO.push({
           kind: "error",
-          atMs: QY.toEpoch(qY.timestamp)
+          atMs: yO.toEpoch(nO.timestamp)
         })
       }
-      return bY
+      return EO
     }
-    const bQ = 3e6;
-    class lQ {
-      constructor(YY, QY) {
-        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bQ;
-        this.fetchUrls = YY, this.onUrls = QY, this.wallNowMs = bY, this.refreshableAfterMs = lY, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = bY()
+    const Ey = 3e6;
+    class ky {
+      constructor(OO, yO) {
+        let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ey;
+        this.fetchUrls = OO, this.onUrls = yO, this.wallNowMs = EO, this.refreshableAfterMs = kO, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = EO()
       }
       get refreshing() {
         return this.inFlight
@@ -635,91 +635,91 @@ export const modules = {
       request() {
         if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
         if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
-        const YY = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
-        YY > 0 ? this.timer = setTimeout((() => {
+        const OO = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
+        OO > 0 ? this.timer = setTimeout((() => {
           this.timer = null, this.request()
-        }), YY) : this.start(this.fetchUrls)
+        }), OO) : this.start(this.fetchUrls)
       }
       destroy() {
         this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
       }
-      start(YY) {
+      start(OO) {
         this.inFlight = !0;
-        const QY = this.wallNowMs();
-        this.lastRefreshWallMs = QY;
-        let bY = !1;
-        YY().then((YY => {
-          this.destroyed || (this.urlsFetchedAtWallMs = QY, this.onUrls(YY))
-        })).catch((YY => {
-          console.error("Failed to refresh the replay's URLs.", YY), bY = !0
+        const yO = this.wallNowMs();
+        this.lastRefreshWallMs = yO;
+        let EO = !1;
+        OO().then((OO => {
+          this.destroyed || (this.urlsFetchedAtWallMs = yO, this.onUrls(OO))
+        })).catch((OO => {
+          console.error("Failed to refresh the replay's URLs.", OO), EO = !0
         })).finally((() => {
-          this.inFlight = !1, bY && this.request()
+          this.inFlight = !1, EO && this.request()
         }))
       }
     }
-    class HQ {
-      constructor(YY, QY) {
-        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bQ;
-        this.source = YY, this.description = QY, this.wallNowMs = bY, this.refreshableAfterMs = lY, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
+    class Ly {
+      constructor(OO, yO) {
+        let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ey;
+        this.source = OO, this.description = yO, this.wallNowMs = EO, this.refreshableAfterMs = kO, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
       }
-      reset(YY) {
+      reset(OO) {
         this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
-        const QY = this.wallNowMs();
-        for (const bY of YY) this.entries.set(bY.sequence, {
-          urls: bY,
-          fetchedAtWallMs: QY
+        const yO = this.wallNowMs();
+        for (const EO of OO) this.entries.set(EO.sequence, {
+          urls: EO,
+          fetchedAtWallMs: yO
         })
       }
-      get(YY) {
-        const QY = this.getFresh(YY);
-        return null !== QY ? QY : null === this.source || this.unavailable.has(YY) || this.failedFetches > 0 ? "failed" : "pending"
+      get(OO) {
+        const yO = this.getFresh(OO);
+        return null !== yO ? yO : null === this.source || this.unavailable.has(OO) || this.failedFetches > 0 ? "failed" : "pending"
       }
-      needs(YY) {
-        return null === this.getFresh(YY) && !this.unavailable.has(YY)
+      needs(OO) {
+        return null === this.getFresh(OO) && !this.unavailable.has(OO)
       }
-      request(YY) {
+      request(OO) {
         if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
-        const QY = YY.filter((YY => this.needs(YY)));
-        QY.length > 0 && this.fetch(this.source, QY.slice(0, this.source.maxSequences))
+        const yO = OO.filter((OO => this.needs(OO)));
+        yO.length > 0 && this.fetch(this.source, yO.slice(0, this.source.maxSequences))
       }
       destroy() {
         this.destroyed = !0
       }
-      getFresh(YY) {
-        const QY = this.entries.get(YY);
-        return void 0 === QY ? null : null === this.source || this.wallNowMs() - QY.fetchedAtWallMs < this.refreshableAfterMs ? QY.urls : null
+      getFresh(OO) {
+        const yO = this.entries.get(OO);
+        return void 0 === yO ? null : null === this.source || this.wallNowMs() - yO.fetchedAtWallMs < this.refreshableAfterMs ? yO.urls : null
       }
-      fetch(YY, QY) {
+      fetch(OO, yO) {
         this.inFlight = !0;
-        const bY = this.wallNowMs();
-        YY.load(QY).then((YY => {
+        const EO = this.wallNowMs();
+        OO.load(yO).then((OO => {
           if (this.destroyed) return;
           this.failedFetches = 0;
-          const lY = new Set;
-          for (const QY of YY) this.entries.set(QY.sequence, {
-            urls: QY,
-            fetchedAtWallMs: bY
-          }), lY.add(QY.sequence);
-          for (const bY of QY) lY.has(bY) || (console.warn(`Replay sequence ${bY} has no ${this.description}.`), this.unavailable.add(bY))
-        })).catch((YY => {
-          console.error(`Failed to fetch the replay's ${this.description}.`, YY), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
+          const kO = new Set;
+          for (const yO of OO) this.entries.set(yO.sequence, {
+            urls: yO,
+            fetchedAtWallMs: EO
+          }), kO.add(yO.sequence);
+          for (const EO of yO) kO.has(EO) || (console.warn(`Replay sequence ${EO} has no ${this.description}.`), this.unavailable.add(EO))
+        })).catch((OO => {
+          console.error(`Failed to fetch the replay's ${this.description}.`, OO), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
         })).finally((() => {
           this.inFlight = !1
         }))
       }
     }
-    class vQ {
-      constructor(YY, QY, bY, lY) {
-        let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
-          qY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : bQ;
-        this.load = QY, this.onLoaded = bY, this.onFailed = lY, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = qQ([]), this.hidden = [], this.destroyed = !1, this.chunks = [...YY].sort(((YY, QY) => YY.startMs - QY.startMs)).map((YY => ({
-          chunk: YY,
+    class zy {
+      constructor(OO, yO, EO, kO) {
+        let LO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          zO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
+          nO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Ey;
+        this.load = yO, this.onLoaded = EO, this.onFailed = kO, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = ny([]), this.hidden = [], this.destroyed = !1, this.chunks = [...OO].sort(((OO, yO) => OO.startMs - yO.startMs)).map((OO => ({
+          chunk: OO,
           status: "idle",
           attempts: 0,
           telemetry: null
-        }))), this.urls = new HQ(HY, "telemetry URLs", vY, qY), this.urls.reset(yQ(YY))
+        }))), this.urls = new Ly(LO, "telemetry URLs", zO, nO), this.urls.reset(Hy(OO))
       }
       get telemetry() {
         return this.merged
@@ -728,149 +728,149 @@ export const modules = {
         return this.hidden
       }
       get loadedCount() {
-        return this.chunks.filter((YY => "loaded" === YY.status)).length
+        return this.chunks.filter((OO => "loaded" === OO.status)).length
       }
-      update(YY, QY, bY) {
+      update(OO, yO, EO) {
         if (null === this.load || this.destroyed) return;
-        const lY = QY.toPosition(YY),
-          HY = QY.toTime(lY - 1e4),
-          vY = QY.toTime(lY + 6e4 * Math.max(1, bY)),
-          qY = QY.toTime(lY + 12e4 * Math.max(1, bY)),
-          BY = this.chunks.filter((YY => "idle" === YY.status && YY.chunk.endMs >= HY && YY.chunk.startMs <= qY)).sort(((QY, bY) => pQ(YY, QY.chunk) - pQ(YY, bY.chunk)));
-        this.urls.request(BY.flatMap((YY => {
-          var QY;
+        const kO = yO.toPosition(OO),
+          LO = yO.toTime(kO - 1e4),
+          zO = yO.toTime(kO + 6e4 * Math.max(1, EO)),
+          nO = yO.toTime(kO + 12e4 * Math.max(1, EO)),
+          dO = this.chunks.filter((OO => "idle" === OO.status && OO.chunk.endMs >= LO && OO.chunk.startMs <= nO)).sort(((yO, EO) => Qy(OO, yO.chunk) - Qy(OO, EO.chunk)));
+        this.urls.request(dO.flatMap((OO => {
+          var yO;
           let {
-            chunk: bY
-          } = YY;
-          return null !== (QY = bY.sequence) && void 0 !== QY ? QY : []
+            chunk: EO
+          } = OO;
+          return null !== (yO = EO.sequence) && void 0 !== yO ? yO : []
         })));
-        for (const VY of BY) {
+        for (const BO of dO) {
           if (this.loading >= 3) return;
-          const YY = VY.chunk.startMs <= vY ? this.getUrl(VY.chunk) : null;
-          null !== YY && this.startLoad(VY, YY, this.load)
+          const OO = BO.chunk.startMs <= zO ? this.getUrl(BO.chunk) : null;
+          null !== OO && this.startLoad(BO, OO, this.load)
         }
       }
-      replaceUrls(YY) {
-        this.urls.reset(yQ(YY));
-        for (const QY of this.chunks) {
-          const bY = YY.find((YY => YY.startMs === QY.chunk.startMs && YY.endMs === QY.chunk.endMs));
-          void 0 !== bY && (QY.chunk = bY, "failed" === QY.status && (QY.status = "idle"))
+      replaceUrls(OO) {
+        this.urls.reset(Hy(OO));
+        for (const yO of this.chunks) {
+          const EO = OO.find((OO => OO.startMs === yO.chunk.startMs && OO.endMs === yO.chunk.endMs));
+          void 0 !== EO && (yO.chunk = EO, "failed" === yO.status && (yO.status = "idle"))
         }
       }
       destroy() {
         this.destroyed = !0, this.urls.destroy()
       }
-      getUrl(YY) {
-        var QY;
-        if (void 0 === YY.sequence) return null !== (QY = YY.url) && void 0 !== QY ? QY : null;
-        const bY = this.urls.get(YY.sequence);
-        return "string" === typeof bY ? null : bY.url
+      getUrl(OO) {
+        var yO;
+        if (void 0 === OO.sequence) return null !== (yO = OO.url) && void 0 !== yO ? yO : null;
+        const EO = this.urls.get(OO.sequence);
+        return "string" === typeof EO ? null : EO.url
       }
-      startLoad(YY, QY, bY) {
-        YY.status = "loading", YY.attempts++, this.loading++, bY(QY).then((QY => {
-          this.destroyed || (YY.status = "loaded", YY.telemetry = QY, this.merge(), this.onLoaded())
-        })).catch((QY => {
-          this.destroyed || (console.error(`Failed to load replay telemetry for ${YY.chunk.startMs}-${YY.chunk.endMs}.`, QY), YY.status = YY.attempts < 2 ? "idle" : "failed", this.onFailed())
+      startLoad(OO, yO, EO) {
+        OO.status = "loading", OO.attempts++, this.loading++, EO(yO).then((yO => {
+          this.destroyed || (OO.status = "loaded", OO.telemetry = yO, this.merge(), this.onLoaded())
+        })).catch((yO => {
+          this.destroyed || (console.error(`Failed to load replay telemetry for ${OO.chunk.startMs}-${OO.chunk.endMs}.`, yO), OO.status = OO.attempts < 2 ? "idle" : "failed", this.onFailed())
         })).finally((() => {
           this.loading--
         }))
       }
       merge() {
-        const YY = function(YY) {
-          const QY = [];
-          let bY = !1;
-          for (const lY of YY) {
-            const YY = QY.at(-1);
-            if (null === lY.telemetry) {
-              bY = !1;
+        const OO = function(OO) {
+          const yO = [];
+          let EO = !1;
+          for (const kO of OO) {
+            const OO = yO.at(-1);
+            if (null === kO.telemetry) {
+              EO = !1;
               continue
             }
-            const HY = BQ(lY.telemetry, lY.chunk);
-            void 0 !== YY && bY && lY.chunk.startMs <= YY.endMs + 1e3 ? (YY.telemetry.push(HY), YY.endMs = lY.chunk.endMs) : (QY.push({
-              telemetry: [HY],
-              endMs: lY.chunk.endMs
-            }), bY = !0)
+            const LO = dy(kO.telemetry, kO.chunk);
+            void 0 !== OO && EO && kO.chunk.startMs <= OO.endMs + 1e3 ? (OO.telemetry.push(LO), OO.endMs = kO.chunk.endMs) : (yO.push({
+              telemetry: [LO],
+              endMs: kO.chunk.endMs
+            }), EO = !0)
           }
-          return QY.map((YY => ({
-            telemetry: VQ(qQ(YY.telemetry), YY.endMs),
-            endMs: YY.endMs
+          return yO.map((OO => ({
+            telemetry: By(ny(OO.telemetry), OO.endMs),
+            endMs: OO.endMs
           })))
         }(this.chunks);
-        this.merged = qQ(YY.map((YY => YY.telemetry))), this.hidden = YY.flatMap((YY => function(YY, QY) {
-          const bY = [];
-          let lY = null;
+        this.merged = ny(OO.map((OO => OO.telemetry))), this.hidden = OO.flatMap((OO => function(OO, yO) {
+          const EO = [];
+          let kO = null;
           for (const {
-              atMs: HY,
-              event: vY
+              atMs: LO,
+              event: zO
             }
-            of YY.events) "hidden" === vY && null === lY ? lY = HY : "visible" === vY && null !== lY && (bY.push({
-            startMs: lY,
-            endMs: HY
-          }), lY = null);
-          return null !== lY && bY.push({
-            startMs: lY,
-            endMs: QY
-          }), uY(bY)
-        }(YY.telemetry, YY.endMs)))
+            of OO.events) "hidden" === zO && null === kO ? kO = LO : "visible" === zO && null !== kO && (EO.push({
+            startMs: kO,
+            endMs: LO
+          }), kO = null);
+          return null !== kO && EO.push({
+            startMs: kO,
+            endMs: yO
+          }), lO(EO)
+        }(OO.telemetry, OO.endMs)))
       }
     }
 
-    function qQ(YY) {
+    function ny(OO) {
       return {
-        inputRecorded: YY.some((YY => YY.keys.length > 0)),
-        frames: YY.flatMap((YY => YY.frames)),
-        states: YY.flatMap((YY => YY.states)),
-        events: YY.flatMap((YY => YY.events)),
-        actions: YY.flatMap((YY => YY.actions)),
-        keys: YY.flatMap((YY => YY.keys))
+        inputRecorded: OO.some((OO => OO.keys.length > 0)),
+        frames: OO.flatMap((OO => OO.frames)),
+        states: OO.flatMap((OO => OO.states)),
+        events: OO.flatMap((OO => OO.events)),
+        actions: OO.flatMap((OO => OO.actions)),
+        keys: OO.flatMap((OO => OO.keys))
       }
     }
 
-    function BQ(YY, QY) {
+    function dy(OO, yO) {
       const {
-        actions: bY
-      } = YY;
-      return !YY.inputRecorded || bY.length > 0 && bY[0].atMs <= QY.startMs + 1 ? YY : {
-        ...YY,
+        actions: EO
+      } = OO;
+      return !OO.inputRecorded || EO.length > 0 && EO[0].atMs <= yO.startMs + 1 ? OO : {
+        ...OO,
         actions: [{
-          atMs: QY.startMs,
+          atMs: yO.startMs,
           bits: 0
-        }, ...bY]
+        }, ...EO]
       }
     }
 
-    function VQ(YY, QY) {
-      const bY = YY.actions.at(-1);
-      return void 0 === bY || 0 === bY.bits ? YY : {
-        ...YY,
-        actions: [...YY.actions, {
-          atMs: QY,
+    function By(OO, yO) {
+      const EO = OO.actions.at(-1);
+      return void 0 === EO || 0 === EO.bits ? OO : {
+        ...OO,
+        actions: [...OO.actions, {
+          atMs: yO,
           bits: 0
         }]
       }
     }
 
-    function yQ(YY) {
-      return YY.flatMap((YY => {
+    function Hy(OO) {
+      return OO.flatMap((OO => {
         let {
-          sequence: QY,
-          url: bY
-        } = YY;
-        return void 0 === QY || void 0 === bY ? [] : [{
-          sequence: QY,
-          url: bY
+          sequence: yO,
+          url: EO
+        } = OO;
+        return void 0 === yO || void 0 === EO ? [] : [{
+          sequence: yO,
+          url: EO
         }]
       }))
     }
 
-    function pQ(YY, QY) {
-      return YY < QY.startMs ? QY.startMs - YY : YY > QY.endMs ? 2 * (YY - QY.endMs) : 0
+    function Qy(OO, yO) {
+      return OO < yO.startMs ? yO.startMs - OO : OO > yO.endMs ? 2 * (OO - yO.endMs) : 0
     }
-    class ZQ {
-      constructor(YY, QY, bY, lY) {
-        this.data = YY, this.domClock = QY, this.timeline = bY, this.options = lY, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new vQ(YY.telemetryChunks, lY.loadTelemetryChunk, (() => {
+    class hy {
+      constructor(OO, yO, EO, kO) {
+        this.data = OO, this.domClock = yO, this.timeline = EO, this.options = kO, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new zy(OO.telemetryChunks, kO.loadTelemetryChunk, (() => {
           this.rebuild()
-        }), lY.onTelemetryFailed, lY.telemetryUrls), this.rebuild()
+        }), kO.onTelemetryFailed, kO.telemetryUrls), this.rebuild()
       }
       get markers() {
         return this.markerList
@@ -890,263 +890,263 @@ export const modules = {
       get telemetryChunksLoaded() {
         return this.telemetry.loadedCount
       }
-      update(YY, QY) {
-        this.telemetry.update(YY, this.timeline, QY)
+      update(OO, yO) {
+        this.telemetry.update(OO, this.timeline, yO)
       }
-      replaceTelemetryUrls(YY) {
-        this.telemetry.replaceUrls(YY)
+      replaceTelemetryUrls(OO) {
+        this.telemetry.replaceUrls(OO)
       }
       destroy() {
         this.telemetry.destroy()
       }
-      isHiddenAt(YY) {
-        return this.telemetry.hiddenRanges.some(fQ(YY))
+      isHiddenAt(OO) {
+        return this.telemetry.hiddenRanges.some(Vy(OO))
       }
-      isVideoGapAt(YY) {
-        return this.videoGapRanges.some(fQ(YY))
+      isVideoGapAt(OO) {
+        return this.videoGapRanges.some(Vy(OO))
       }
       rebuild() {
-        const YY = this.telemetry.telemetry,
-          QY = this.telemetry.hiddenRanges;
-        var bY, lY;
-        this.videoGapRanges = XY(YY.frames, this.data.videoSegments, QY), null !== this.activity && (bY = this.activity.hidden, lY = QY, bY.length === lY.length && bY.every(((YY, QY) => YY.startMs === lY[QY].startMs && YY.endMs === lY[QY].endMs))) || (this.activity = {
-          hidden: QY,
-          TZ: YQ(this.data.domEvents, this.domClock, QY)
-        }), this.inactiveRangeList = function(YY, QY, bY, lY) {
-          const HY = [...QY];
-          if (YY.length > 0) {
-            let QY = bY.startMs;
-            for (const vY of [...YY, {
-                startMs: bY.endMs,
-                endMs: bY.endMs
+        const OO = this.telemetry.telemetry,
+          yO = this.telemetry.hiddenRanges;
+        var EO, kO;
+        this.videoGapRanges = rO(OO.frames, this.data.videoSegments, yO), null !== this.activity && (EO = this.activity.hidden, kO = yO, EO.length === kO.length && EO.every(((OO, yO) => OO.startMs === kO[yO].startMs && OO.endMs === kO[yO].endMs))) || (this.activity = {
+          hidden: yO,
+          zV: Oy(this.data.domEvents, this.domClock, yO)
+        }), this.inactiveRangeList = function(OO, yO, EO, kO) {
+          const LO = [...yO];
+          if (OO.length > 0) {
+            let yO = EO.startMs;
+            for (const zO of [...OO, {
+                startMs: EO.endMs,
+                endMs: EO.endMs
               }]) {
-              const YY = vY.startMs - 1e3;
-              YY - QY >= lY && HY.push({
-                startMs: QY,
-                endMs: YY
-              }), QY = Math.max(QY, vY.endMs)
+              const OO = zO.startMs - 1e3;
+              OO - yO >= kO && LO.push({
+                startMs: yO,
+                endMs: OO
+              }), yO = Math.max(yO, zO.endMs)
             }
           }
-          return uY(HY).filter((YY => YY.endMs - YY.startMs >= lY))
-        }(this.activity.TZ, QY, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(YY) {
+          return lO(LO).filter((OO => OO.endMs - OO.startMs >= kO))
+        }(this.activity.zV, yO, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(OO) {
           const {
-            timeline: QY
-          } = YY;
-          return [...QQ(YY.domEvents, YY.domClock), ...YY.telemetry.events.filter((YY => {
+            timeline: yO
+          } = OO;
+          return [...yy(OO.domEvents, OO.domClock), ...OO.telemetry.events.filter((OO => {
             let {
-              event: QY
-            } = YY;
-            return "contextLost" === QY
-          })).map((YY => {
+              event: yO
+            } = OO;
+            return "contextLost" === yO
+          })).map((OO => {
             let {
-              atMs: QY
-            } = YY;
+              atMs: yO
+            } = OO;
             return {
               kind: "graphicsCrash",
-              atMs: QY
+              atMs: yO
             }
-          })), ...YY.hidden.map((YY => ({
+          })), ...OO.hidden.map((OO => ({
             kind: "hidden",
-            atMs: YY.startMs,
-            endMs: YY.endMs
-          }))), ...YY.extraMarkers].filter((YY => YY.atMs >= QY.startMs && YY.atMs <= QY.endMs && (QY.contains(YY.atMs) || QY.contains(YY.atMs - 1)))).sort(((YY, QY) => YY.atMs - QY.atMs))
+            atMs: OO.startMs,
+            endMs: OO.endMs
+          }))), ...OO.extraMarkers].filter((OO => OO.atMs >= yO.startMs && OO.atMs <= yO.endMs && (yO.contains(OO.atMs) || yO.contains(OO.atMs - 1)))).sort(((OO, yO) => OO.atMs - yO.atMs))
         }({
           domEvents: this.data.domEvents,
           domClock: this.domClock,
-          telemetry: YY,
+          telemetry: OO,
           extraMarkers: this.data.markers,
-          hidden: QY,
+          hidden: yO,
           timeline: this.timeline
         })
       }
     }
 
-    function fQ(YY) {
-      return QY => YY >= QY.startMs && YY < QY.endMs
+    function Vy(OO) {
+      return yO => OO >= yO.startMs && OO < yO.endMs
     }
-    class CQ {
+    class ty {
       constructor() {
         this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
-          handler: (YY, QY, bY) => {
+          handler: (OO, yO, EO) => {
             let {
-              replayer: lY
-            } = bY;
-            this.record(YY), QY && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
-              this.settleQueued = !1, this.settle(lY)
+              replayer: kO
+            } = EO;
+            this.record(OO), yO && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
+              this.settleQueued = !1, this.settle(kO)
             })))
           }
         }
       }
-      settle(YY) {
-        const QY = YY.iframe.contentDocument;
-        if (null === QY || void 0 === QY || !QY.documentElement.classList.contains("rrweb-paused")) return;
-        const bY = YY.getMetaData().startTime + YY.getCurrentTime();
-        ! function(YY, QY, bY, lY) {
-          for (const HY of YY) {
-            const YY = HY.effect,
-              vY = bY.get(QY.getId(YY.target)),
-              qY = void 0 === vY ? 1 / 0 : lY - vY,
-              BY = Math.min(Math.max(qY, Number(HY.currentTime)), Number(YY.getComputedTiming().endTime));
-            Number.isFinite(BY) && (HY.currentTime = BY)
+      settle(OO) {
+        const yO = OO.iframe.contentDocument;
+        if (null === yO || void 0 === yO || !yO.documentElement.classList.contains("rrweb-paused")) return;
+        const EO = OO.getMetaData().startTime + OO.getCurrentTime();
+        ! function(OO, yO, EO, kO) {
+          for (const LO of OO) {
+            const OO = LO.effect,
+              zO = EO.get(yO.getId(OO.target)),
+              nO = void 0 === zO ? 1 / 0 : kO - zO,
+              dO = Math.min(Math.max(nO, Number(LO.currentTime)), Number(OO.getComputedTiming().endTime));
+            Number.isFinite(dO) && (LO.currentTime = dO)
           }
-        }(QY.getAnimations(), YY.getMirror(), this.addedAt, bY)
+        }(yO.getAnimations(), OO.getMirror(), this.addedAt, EO)
       }
-      record(YY) {
-        if (YY.type === iY.b.FullSnapshot) this.addedAt.clear();
-        else if (YY.type === iY.b.IncrementalSnapshot && YY.data.source === iY.f.Mutation) {
+      record(OO) {
+        if (OO.type === iO.c.FullSnapshot) this.addedAt.clear();
+        else if (OO.type === iO.c.IncrementalSnapshot && OO.data.source === iO.d.Mutation) {
           for (const {
-              id: QY
+              id: yO
             }
-            of YY.data.removes) this.addedAt.delete(QY);
+            of OO.data.removes) this.addedAt.delete(yO);
           for (const {
-              node: QY
+              node: yO
             }
-            of YY.data.adds) this.addedAt.set(QY.id, YY.timestamp)
+            of OO.data.adds) this.addedAt.set(yO.id, OO.timestamp)
         }
       }
     }
-    const oQ = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
-      FQ = new Set(["srcset", "imagesrcset"]),
-      xQ = new Set(["to", "from", "by", "values"]),
-      KQ = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
-      eQ = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
-      DQ = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
-      GQ = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
-      AQ = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
-      LQ = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
-      mQ = /^data:image\/(?!svg)/i,
-      PQ = "about:invalid";
+    const gy = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
+      wy = new Set(["srcset", "imagesrcset"]),
+      by = new Set(["to", "from", "by", "values"]),
+      Dy = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
+      Uy = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
+      Ry = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
+      Ky = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
+      cy = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
+      Fy = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
+      fy = /^data:image\/(?!svg)/i,
+      Gy = "about:invalid";
 
-    function rQ(YY, QY) {
+    function Zy(OO, yO) {
       let {
-        hosts: bY
-      } = QY, lY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const HY = YY.trim();
-      if (/[\\\u0000-\u001f]/.test(HY)) return !1;
-      if (!LQ.test(HY)) return !0;
-      let vY;
+        hosts: EO
+      } = yO, kO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const LO = OO.trim();
+      if (/[\\\u0000-\u001f]/.test(LO)) return !1;
+      if (!Fy.test(LO)) return !0;
+      let zO;
       try {
-        vY = new URL(HY.startsWith("//") ? `https:${HY}` : HY)
+        zO = new URL(LO.startsWith("//") ? `https:${LO}` : LO)
       } catch {
         return !1
       }
-      return "data:" === vY.protocol ? lY ? "text/css" !== HY.slice(5).split(/[,;]/)[0].trim().toLowerCase() : mQ.test(HY) : "blob:" === vY.protocol || ("http:" === vY.protocol || "https:" === vY.protocol) && bY.some((YY => vY.hostname === YY || vY.hostname.endsWith(`.${YY}`)))
+      return "data:" === zO.protocol ? kO ? "text/css" !== LO.slice(5).split(/[,;]/)[0].trim().toLowerCase() : fy.test(LO) : "blob:" === zO.protocol || ("http:" === zO.protocol || "https:" === zO.protocol) && EO.some((OO => zO.hostname === OO || zO.hostname.endsWith(`.${OO}`)))
     }
 
-    function jQ(YY, QY) {
-      return YY.replace(eQ, (function(YY) {
-        for (var bY = arguments.length, lY = new Array(bY > 1 ? bY - 1 : 0), HY = 1; HY < bY; HY++) lY[HY - 1] = arguments[HY];
-        if (rQ(lY.slice(0, 7).find((YY => "string" === typeof YY)), QY, !0)) return YY;
-        const vY = YY.slice(0, 4).toLowerCase();
-        return "url(" === vY ? `url("${PQ}")` : "@imp" === vY ? `@import "${PQ}"` : `"${PQ}"`
+    function vy(OO, yO) {
+      return OO.replace(Uy, (function(OO) {
+        for (var EO = arguments.length, kO = new Array(EO > 1 ? EO - 1 : 0), LO = 1; LO < EO; LO++) kO[LO - 1] = arguments[LO];
+        if (Zy(kO.slice(0, 7).find((OO => "string" === typeof OO)), yO, !0)) return OO;
+        const zO = OO.slice(0, 4).toLowerCase();
+        return "url(" === zO ? `url("${Gy}")` : "@imp" === zO ? `@import "${Gy}"` : `"${Gy}"`
       }))
     }
 
-    function cQ(YY) {
-      return AQ.test(YY.replace(eQ, '""'))
+    function Jy(OO) {
+      return cy.test(OO.replace(Uy, '""'))
     }
 
-    function hQ(YY) {
-      let QY = "between";
-      for (let bY = 0; bY < YY.length; bY++) {
-        const lY = YY[bY];
-        if ("/" === lY && "*" === YY[bY + 1]) {
-          if (bY = YY.indexOf("*/", bY + 2), -1 === bY) return "open";
-          bY++, QY = "between"
-        } else if ('"' === lY || "'" === lY) {
-          for (bY++; bY < YY.length && YY[bY] !== lY && !/[\n\r\f]/.test(YY[bY]); bY++) "\\" === YY[bY] && bY++;
-          if (bY >= YY.length) return "open";
-          QY = "token"
-        } else "\\" === lY ? (bY++, QY = "token") : ";" === lY || "{" === lY || "}" === lY ? QY = "between" : /\s/.test(lY) || (QY = "token")
+    function py(OO) {
+      let yO = "between";
+      for (let EO = 0; EO < OO.length; EO++) {
+        const kO = OO[EO];
+        if ("/" === kO && "*" === OO[EO + 1]) {
+          if (EO = OO.indexOf("*/", EO + 2), -1 === EO) return "open";
+          EO++, yO = "between"
+        } else if ('"' === kO || "'" === kO) {
+          for (EO++; EO < OO.length && OO[EO] !== kO && !/[\n\r\f]/.test(OO[EO]); EO++) "\\" === OO[EO] && EO++;
+          if (EO >= OO.length) return "open";
+          yO = "token"
+        } else "\\" === kO ? (EO++, yO = "token") : ";" === kO || "{" === kO || "}" === kO ? yO = "between" : /\s/.test(kO) || (yO = "token")
       }
-      return QY
+      return yO
     }
 
-    function wQ(YY, QY) {
-      const bY = jQ(YY, QY);
-      if (cQ(bY) || "open" === hQ(bY)) return "";
-      if (!bY.includes("\\")) return bY;
-      const lY = function(YY) {
-        return YY.replace(GQ, ((YY, QY, bY) => void 0 !== QY ? String.fromCodePoint(Math.min(parseInt(QY, 16), 1114111)) : null !== bY && void 0 !== bY ? bY : ""))
-      }(bY);
-      return jQ(lY, QY) !== lY || cQ(lY) ? "" : bY
+    function my(OO, yO) {
+      const EO = vy(OO, yO);
+      if (Jy(EO) || "open" === py(EO)) return "";
+      if (!EO.includes("\\")) return EO;
+      const kO = function(OO) {
+        return OO.replace(Ky, ((OO, yO, EO) => void 0 !== yO ? String.fromCodePoint(Math.min(parseInt(yO, 16), 1114111)) : null !== EO && void 0 !== EO ? EO : ""))
+      }(EO);
+      return vy(kO, yO) !== kO || Jy(kO) ? "" : EO
     }
 
-    function dQ(YY, QY) {
-      const bY = DQ.test(YY) ? wQ(YY, QY) : YY;
-      return bY.split("/* rr_split */").every((YY => "between" === hQ(YY))) ? bY : ""
+    function jy(OO, yO) {
+      const EO = Ry.test(OO) ? my(OO, yO) : OO;
+      return EO.split("/* rr_split */").every((OO => "between" === py(OO))) ? EO : ""
     }
 
-    function gQ(YY, QY, bY) {
-      if ("string" === typeof QY) {
-        const lY = YY.toLowerCase();
-        if (KQ.has(lY)) return null;
-        if (FQ.has(lY)) return function(YY, QY) {
-          return YY.split(",").every((YY => {
-            const bY = YY.trim().split(/\s+/)[0];
-            return void 0 === bY || "" === bY || rQ(bY, QY)
+    function sy(OO, yO, EO) {
+      if ("string" === typeof yO) {
+        const kO = OO.toLowerCase();
+        if (Dy.has(kO)) return null;
+        if (wy.has(kO)) return function(OO, yO) {
+          return OO.split(",").every((OO => {
+            const EO = OO.trim().split(/\s+/)[0];
+            return void 0 === EO || "" === EO || Zy(EO, yO)
           }))
-        }(QY, bY) ? QY : null;
-        if (xQ.has(lY)) {
-          return QY.split(";").every((YY => rQ(YY, bY))) ? gQ("", QY, bY) : null
+        }(yO, EO) ? yO : null;
+        if (by.has(kO)) {
+          return yO.split(";").every((OO => Zy(OO, EO))) ? sy("", yO, EO) : null
         }
-        return oQ.has(lY) ? rQ(QY, bY) ? QY : null : "_csstext" === lY ? dQ(QY, bY) : DQ.test(QY) ? wQ(QY, bY) : QY
+        return gy.has(kO) ? Zy(yO, EO) ? yO : null : "_csstext" === kO ? jy(yO, EO) : Ry.test(yO) ? my(yO, EO) : yO
       }
-      if (Array.isArray(QY)) return QY.map((YY => gQ("", YY, bY)));
-      if (null !== QY && "object" === typeof QY) {
-        const lY = "style" === YY.toLowerCase(),
-          HY = {};
-        for (const [YY, qY] of Object.entries(QY)) HY[YY] = gQ(lY ? "" : YY, qY, bY);
+      if (Array.isArray(yO)) return yO.map((OO => sy("", OO, EO)));
+      if (null !== yO && "object" === typeof yO) {
+        const kO = "style" === OO.toLowerCase(),
+          LO = {};
+        for (const [OO, nO] of Object.entries(yO)) LO[OO] = sy(kO ? "" : OO, nO, EO);
         const {
-          id: vY
-        } = HY;
-        if ("number" === typeof vY && bY.styleTextIds.has(vY))
-          for (const YY of ["textContent", "value"]) {
-            const QY = HY[YY];
-            "string" === typeof QY && (HY[YY] = dQ(QY, bY))
+          id: zO
+        } = LO;
+        if ("number" === typeof zO && EO.styleTextIds.has(zO))
+          for (const OO of ["textContent", "value"]) {
+            const yO = LO[OO];
+            "string" === typeof yO && (LO[OO] = jy(yO, EO))
           }
-        return HY
+        return LO
       }
-      return QY
+      return yO
     }
 
-    function zQ(YY, QY) {
-      const bY = (YY, lY) => {
-        if (null === YY || "object" !== typeof YY) return;
-        const HY = YY;
-        if (QY(HY, lY), Array.isArray(HY.childNodes))
-          for (const QY of HY.childNodes) bY(QY, HY.id)
+    function oy(OO, yO) {
+      const EO = (OO, kO) => {
+        if (null === OO || "object" !== typeof OO) return;
+        const LO = OO;
+        if (yO(LO, kO), Array.isArray(LO.childNodes))
+          for (const yO of LO.childNodes) EO(yO, LO.id)
       };
-      for (const lY of YY) {
-        const YY = lY.data;
-        if (lY.type === iY.b.FullSnapshot) bY(null === YY || void 0 === YY ? void 0 : YY.node, null);
-        else if (lY.type === iY.b.IncrementalSnapshot && Array.isArray(null === YY || void 0 === YY ? void 0 : YY.adds))
-          for (const QY of YY.adds) bY(null === QY || void 0 === QY ? void 0 : QY.node, null === QY || void 0 === QY ? void 0 : QY.parentId)
+      for (const kO of OO) {
+        const OO = kO.data;
+        if (kO.type === iO.c.FullSnapshot) EO(null === OO || void 0 === OO ? void 0 : OO.node, null);
+        else if (kO.type === iO.c.IncrementalSnapshot && Array.isArray(null === OO || void 0 === OO ? void 0 : OO.adds))
+          for (const yO of OO.adds) EO(null === yO || void 0 === yO ? void 0 : yO.node, null === yO || void 0 === yO ? void 0 : yO.parentId)
       }
     }
 
-    function iQ(YY) {
-      const QY = new Set,
-        bY = [];
-      zQ(YY, ((YY, lY) => {
+    function iy(OO) {
+      const yO = new Set,
+        EO = [];
+      oy(OO, ((OO, kO) => {
         let {
-          id: HY,
-          tagName: vY
-        } = YY;
-        "number" === typeof HY && ("string" === typeof vY && "style" === vY.toLowerCase() && QY.add(HY), bY.push({
-          id: HY,
-          parentId: lY
+          id: LO,
+          tagName: zO
+        } = OO;
+        "number" === typeof LO && ("string" === typeof zO && "style" === zO.toLowerCase() && yO.add(LO), EO.push({
+          id: LO,
+          parentId: kO
         }))
       }));
-      const lY = new Set;
+      const kO = new Set;
       for (const {
-          id: HY,
-          parentId: vY
+          id: LO,
+          parentId: zO
         }
-        of bY) "number" === typeof vY && QY.has(vY) && lY.add(HY);
-      return lY
+        of EO) "number" === typeof zO && yO.has(zO) && kO.add(LO);
+      return kO
     }
-    const uQ = {
+    const ly = {
         coarse: {
           pointer: "coarse",
           "any-pointer": "coarse",
@@ -1160,133 +1160,133 @@ export const modules = {
           "any-hover": "hover"
         }
       },
-      OQ = {
+      Ty = {
         pointer: ["none", "coarse", "fine"],
         "any-pointer": ["none", "coarse", "fine"],
         hover: ["none", "hover"],
         "any-hover": ["none", "hover"]
       },
-      WQ = "(min-width: 0px)",
-      tQ = "(not (min-width: 0px))",
-      EQ = /@media\b[^{;]*/gi,
-      UQ = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
-      NQ = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
-      IQ = new Set(["_cssText", "rule", "replace", "replaceSync"]);
+      uy = "(min-width: 0px)",
+      qy = "(not (min-width: 0px))",
+      xy = /@media\b[^{;]*/gi,
+      Ny = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
+      Iy = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
+      Yy = new Set(["_cssText", "rule", "replace", "replaceSync"]);
 
-    function sQ(YY) {
-      const QY = YY.attributes,
-        bY = null === QY || void 0 === QY ? void 0 : QY.rel,
-        lY = null === QY || void 0 === QY ? void 0 : QY.href;
-      return "link" === YY.tagName && "string" === typeof bY && bY.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof lY ? lY : null
+    function Xy(OO) {
+      const yO = OO.attributes,
+        EO = null === yO || void 0 === yO ? void 0 : yO.rel,
+        kO = null === yO || void 0 === yO ? void 0 : yO.href;
+      return "link" === OO.tagName && "string" === typeof EO && EO.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof kO ? kO : null
     }
 
-    function nQ(YY) {
-      const QY = new Map;
-      zQ(YY, (YY => {
-        const bY = sQ(YY);
-        null !== bY && QY.set(YY.id, bY)
+    function ay(OO) {
+      const yO = new Map;
+      oy(OO, (OO => {
+        const EO = Xy(OO);
+        null !== EO && yO.set(OO.id, EO)
       }));
-      const bY = new Map;
-      for (const HY of YY) {
-        const YY = HY.data;
-        if (HY.type === iY.b.IncrementalSnapshot && (null === YY || void 0 === YY ? void 0 : YY.source) === iY.f.Mutation)
-          for (const HY of null !== (lY = YY.attributes) && void 0 !== lY ? lY : []) {
-            var lY;
-            const YY = HY.attributes._cssText,
-              vY = QY.get(HY.id);
-            "string" !== typeof YY || void 0 === vY || bY.has(vY) || bY.set(vY, YY)
+      const EO = new Map;
+      for (const LO of OO) {
+        const OO = LO.data;
+        if (LO.type === iO.c.IncrementalSnapshot && (null === OO || void 0 === OO ? void 0 : OO.source) === iO.d.Mutation)
+          for (const LO of null !== (kO = OO.attributes) && void 0 !== kO ? kO : []) {
+            var kO;
+            const OO = LO.attributes._cssText,
+              zO = yO.get(LO.id);
+            "string" !== typeof OO || void 0 === zO || EO.has(zO) || EO.set(zO, OO)
           }
       }
-      return bY
+      return EO
     }
 
-    function MQ(YY, QY, bY) {
-      var lY;
-      if ("string" === typeof YY) {
-        if (!QY) return YY;
-        const lY = function(YY) {
-          return YY.replace(NQ, "$1-webkit-mask-clip: $3; $2")
-        }(YY);
-        return null === bY.pointer ? lY : function(YY, QY) {
-          return YY.replace(EQ, (YY => YY.replace(UQ, ((YY, bY, lY) => {
-            const HY = bY.toLowerCase(),
-              vY = uQ[QY][HY];
-            if (void 0 === lY) return "none" === vY ? tQ : WQ;
-            const qY = lY.toLowerCase();
-            return OQ[HY].includes(qY) ? qY === vY ? WQ : tQ : YY
+    function Cy(OO, yO, EO) {
+      var kO;
+      if ("string" === typeof OO) {
+        if (!yO) return OO;
+        const kO = function(OO) {
+          return OO.replace(Iy, "$1-webkit-mask-clip: $3; $2")
+        }(OO);
+        return null === EO.pointer ? kO : function(OO, yO) {
+          return OO.replace(xy, (OO => OO.replace(Ny, ((OO, EO, kO) => {
+            const LO = EO.toLowerCase(),
+              zO = ly[yO][LO];
+            if (void 0 === kO) return "none" === zO ? qy : uy;
+            const nO = kO.toLowerCase();
+            return Ty[LO].includes(nO) ? nO === zO ? uy : qy : OO
           }))))
-        }(lY, bY.pointer)
+        }(kO, EO.pointer)
       }
-      if (Array.isArray(YY)) {
-        let QY = !1;
-        const lY = YY.map((YY => {
-          const lY = MQ(YY, !1, bY);
-          return QY ||= lY !== YY, lY
+      if (Array.isArray(OO)) {
+        let yO = !1;
+        const kO = OO.map((OO => {
+          const kO = Cy(OO, !1, EO);
+          return yO ||= kO !== OO, kO
         }));
-        return QY ? lY : YY
+        return yO ? kO : OO
       }
-      if (null === YY || "object" !== typeof YY) return YY;
-      const HY = function(YY, QY) {
-          const bY = YY.attributes,
-            lY = sQ(YY),
-            HY = null !== lY && void 0 === (null === bY || void 0 === bY ? void 0 : bY._cssText) ? QY.sheets.get(lY) : void 0;
-          return void 0 === HY ? YY : {
-            ...YY,
+      if (null === OO || "object" !== typeof OO) return OO;
+      const LO = function(OO, yO) {
+          const EO = OO.attributes,
+            kO = Xy(OO),
+            LO = null !== kO && void 0 === (null === EO || void 0 === EO ? void 0 : EO._cssText) ? yO.sheets.get(kO) : void 0;
+          return void 0 === LO ? OO : {
+            ...OO,
             attributes: {
-              ...bY,
-              _cssText: HY
+              ...EO,
+              _cssText: LO
             }
           }
-        }(YY, bY),
+        }(OO, EO),
         {
-          id: vY
-        } = HY,
-        qY = "number" === typeof vY && bY.styleTextIds.has(vY);
-      let BY = null;
-      for (const [VY, yY] of Object.entries(HY)) {
-        const YY = MQ(yY, IQ.has(VY) || qY && ("textContent" === VY || "value" === VY), bY);
-        YY !== yY && (BY ??= {
-          ...HY
-        }, BY[VY] = YY)
+          id: zO
+        } = LO,
+        nO = "number" === typeof zO && EO.styleTextIds.has(zO);
+      let dO = null;
+      for (const [BO, HO] of Object.entries(LO)) {
+        const OO = Cy(HO, Yy.has(BO) || nO && ("textContent" === BO || "value" === BO), EO);
+        OO !== HO && (dO ??= {
+          ...LO
+        }, dO[BO] = OO)
       }
-      return null !== (lY = BY) && void 0 !== lY ? lY : HY
+      return null !== (kO = dO) && void 0 !== kO ? kO : LO
     }
-    const aQ = "brv-styles",
-      XQ = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
-      TQ = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${XQ.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
-    class RQ {
-      static create(YY, QY, bY, lY, HY, vY, qY, BY) {
-        if (!QY.some((YY => YY.type === iY.b.FullSnapshot))) return null;
-        const VY = function(YY, QY) {
-          const bY = {
-            sheets: nQ(YY),
-            styleTextIds: iQ(YY),
-            pointer: QY
+    const Py = "brv-styles",
+      ry = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
+      Wy = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${ry.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
+    class Ay {
+      static create(OO, yO, EO, kO, LO, zO, nO, dO) {
+        if (!yO.some((OO => OO.type === iO.c.FullSnapshot))) return null;
+        const BO = function(OO, yO) {
+          const EO = {
+            sheets: ay(OO),
+            styleTextIds: iy(OO),
+            pointer: yO
           };
-          return YY.map((YY => {
-            if (YY.type !== iY.b.FullSnapshot && YY.type !== iY.b.IncrementalSnapshot) return YY;
-            const QY = MQ(YY.data, !1, bY);
-            return QY === YY.data ? YY : {
-              ...YY,
-              data: QY
+          return OO.map((OO => {
+            if (OO.type !== iO.c.FullSnapshot && OO.type !== iO.c.IncrementalSnapshot) return OO;
+            const yO = Cy(OO.data, !1, EO);
+            return yO === OO.data ? OO : {
+              ...OO,
+              data: yO
             }
           }))
-        }(function(YY, QY) {
-          const bY = {
-            hosts: QY,
-            styleTextIds: iQ(YY)
+        }(function(OO, yO) {
+          const EO = {
+            hosts: yO,
+            styleTextIds: iy(OO)
           };
-          return YY.map((YY => YY.type === iY.b.Meta ? YY : {
-            ...YY,
-            data: gQ("data", YY.data, bY)
+          return OO.map((OO => OO.type === iO.c.Meta ? OO : {
+            ...OO,
+            data: sy("data", OO.data, EO)
           }))
-        }(QY, vY), bY);
-        return new RQ(YY, VY, lY, HY, qY, BY)
+        }(yO, zO), EO);
+        return new Ay(OO, BO, kO, LO, nO, dO)
       }
-      constructor(YY, QY, bY, lY, HY, vY) {
-        var qY, BY, VY, yY;
-        this.domClock = bY, this.canvasSelectors = lY, this.videoLayer = HY, this.replayer = void 0, this.pausedAnimations = new CQ, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (qY = null === (BY = QY[0]) || void 0 === BY ? void 0 : BY.timestamp) && void 0 !== qY ? qY : 0, this.lastDomMs = null !== (VY = null === (yY = QY.at(-1)) || void 0 === yY ? void 0 : yY.timestamp) && void 0 !== VY ? VY : 0, this.replayer = new iY.i(QY, {
-          root: YY,
+      constructor(OO, yO, EO, kO, LO, zO) {
+        var nO, dO, BO, HO;
+        this.domClock = EO, this.canvasSelectors = kO, this.videoLayer = LO, this.replayer = void 0, this.pausedAnimations = new ty, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (nO = null === (dO = yO[0]) || void 0 === dO ? void 0 : dO.timestamp) && void 0 !== nO ? nO : 0, this.lastDomMs = null !== (BO = null === (HO = yO.at(-1)) || void 0 === HO ? void 0 : HO.timestamp) && void 0 !== BO ? BO : 0, this.replayer = new iO.h(yO, {
+          root: OO,
           speed: 1,
           skipInactive: !1,
           mouseTail: !1,
@@ -1294,30 +1294,30 @@ export const modules = {
           triggerFocus: !1,
           pauseAnimation: !0,
           plugins: [this.pausedAnimations.plugin],
-          insertStyleRules: XQ
-        }), this.replayer.on("resize", (YY => {
+          insertStyleRules: ry
+        }), this.replayer.on("resize", (OO => {
           const {
-            width: QY,
-            height: bY
-          } = YY;
-          vY({
-            width: QY,
-            height: bY
+            width: yO,
+            height: EO
+          } = OO;
+          zO({
+            width: yO,
+            height: EO
           })
         })), this.replayer.on("fullsnapshot-rebuilded", (() => {
           this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
         }))
       }
-      sync(YY, QY) {
-        const bY = this.domOffsetAt(YY);
-        QY ? this.replayer.play(bY) : this.replayer.pause(bY), this.lastDomCheckMs = performance.now()
+      sync(OO, yO) {
+        const EO = this.domOffsetAt(OO);
+        yO ? this.replayer.play(EO) : this.replayer.pause(EO), this.lastDomCheckMs = performance.now()
       }
-      update(YY, QY, bY) {
-        bY - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = bY, this.placeVideoOverCanvas()), QY && bY - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = bY, this.checkDrift(YY))
+      update(OO, yO, EO) {
+        EO - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = EO, this.placeVideoOverCanvas()), yO && EO - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = EO, this.checkDrift(OO))
       }
-      setSpeed(YY) {
+      setSpeed(OO) {
         this.replayer.setConfig({
-          speed: YY
+          speed: OO
         })
       }
       invalidateCanvasRect() {
@@ -1326,283 +1326,283 @@ export const modules = {
       destroy() {
         this.replayer.destroy()
       }
-      domOffsetAt(YY) {
-        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(YY)) - this.firstDomMs)
+      domOffsetAt(OO) {
+        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(OO)) - this.firstDomMs)
       }
-      checkDrift(YY) {
-        const QY = this.domOffsetAt(YY);
-        QY >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - QY) > 400 && this.replayer.play(QY)
+      checkDrift(OO) {
+        const yO = this.domOffsetAt(OO);
+        yO >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - yO) > 400 && this.replayer.play(yO)
       }
       placeVideoOverCanvas() {
-        const YY = this.replayer.iframe.contentDocument,
-          QY = null === YY ? null : function(YY, QY) {
-            for (const bY of QY) {
-              const QY = YY.querySelector(bY);
-              if (null !== QY) return QY
+        const OO = this.replayer.iframe.contentDocument,
+          yO = null === OO ? null : function(OO, yO) {
+            for (const EO of yO) {
+              const yO = OO.querySelector(EO);
+              if (null !== yO) return yO
             }
             return null
-          }(YY, this.canvasSelectors),
-          bY = this.videoLayer.element;
-        null !== QY ? (bY.previousSibling !== QY && QY.after(bY), bY.style.display = "", bY.style.left = `${QY.offsetLeft}px`, bY.style.top = `${QY.offsetTop}px`, bY.style.width = `${QY.offsetWidth}px`, bY.style.height = `${QY.offsetHeight}px`) : bY.style.display = "none"
+          }(OO, this.canvasSelectors),
+          EO = this.videoLayer.element;
+        null !== yO ? (EO.previousSibling !== yO && yO.after(EO), EO.style.display = "", EO.style.left = `${yO.offsetLeft}px`, EO.style.top = `${yO.offsetTop}px`, EO.style.width = `${yO.offsetWidth}px`, EO.style.height = `${yO.offsetHeight}px`) : EO.style.display = "none"
       }
     }
-    const SQ = {
+    const ey = {
       width: 1280,
       height: 720
     };
-    class JQ {
-      constructor(YY, QY) {
-        this.root = YY, this.onViewportChanged = QY, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", YY.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
+    class Sy {
+      constructor(OO, yO) {
+        this.root = OO, this.onViewportChanged = yO, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", OO.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
           this.fit()
-        })), this.resizeObserver.observe(YY)
+        })), this.resizeObserver.observe(OO)
       }
-      setViewport(YY) {
-        var QY;
-        null === YY || YY.width <= 0 || YY.height <= 0 || YY.width === (null === (QY = this.viewport) || void 0 === QY ? void 0 : QY.width) && YY.height === this.viewport.height || (this.viewport = YY, this.element.style.width = `${YY.width}px`, this.element.style.height = `${YY.height}px`, this.onViewportChanged(), this.fit())
+      setViewport(OO) {
+        var yO;
+        null === OO || OO.width <= 0 || OO.height <= 0 || OO.width === (null === (yO = this.viewport) || void 0 === yO ? void 0 : yO.width) && OO.height === this.viewport.height || (this.viewport = OO, this.element.style.width = `${OO.width}px`, this.element.style.height = `${OO.height}px`, this.onViewportChanged(), this.fit())
       }
       destroy() {
         this.resizeObserver.disconnect(), this.element.remove()
       }
       fit() {
-        var YY;
-        const QY = null !== (YY = this.viewport) && void 0 !== YY ? YY : SQ,
-          bY = this.root.getBoundingClientRect(),
-          lY = Math.min(bY.width / QY.width, bY.height / QY.height),
-          HY = (bY.width - QY.width * lY) / 2,
-          vY = (bY.height - QY.height * lY) / 2;
-        this.element.style.transform = `translate(${HY}px, ${vY}px) scale(${lY})`
+        var OO;
+        const yO = null !== (OO = this.viewport) && void 0 !== OO ? OO : ey,
+          EO = this.root.getBoundingClientRect(),
+          kO = Math.min(EO.width / yO.width, EO.height / yO.height),
+          LO = (EO.width - yO.width * kO) / 2,
+          zO = (EO.height - yO.height * kO) / 2;
+        this.element.style.transform = `translate(${LO}px, ${zO}px) scale(${kO})`
       }
     }
-    class kQ {
-      constructor(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bQ;
-        this.urls = void 0, this.urls = new HQ(YY, "video URLs", QY, bY)
+    class My {
+      constructor(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ey;
+        this.urls = void 0, this.urls = new Ly(OO, "video URLs", yO, EO)
       }
-      reset(YY) {
-        this.urls.reset(YY.flatMap((YY => {
-          var QY;
-          return null !== (QY = function(YY) {
-            return "url" in YY ? null === YY.url ? null : {
-              sequence: YY.sequence,
-              url: YY.url
-            } : void 0 === YY.partUrls ? null : {
-              sequence: YY.sequence,
-              partUrls: YY.partUrls
+      reset(OO) {
+        this.urls.reset(OO.flatMap((OO => {
+          var yO;
+          return null !== (yO = function(OO) {
+            return "url" in OO ? null === OO.url ? null : {
+              sequence: OO.sequence,
+              url: OO.url
+            } : void 0 === OO.partUrls ? null : {
+              sequence: OO.sequence,
+              partUrls: OO.partUrls
             }
-          }(YY)) && void 0 !== QY ? QY : []
+          }(OO)) && void 0 !== yO ? yO : []
         })))
       }
-      get(YY) {
-        return this.urls.get(YY)
+      get(OO) {
+        return this.urls.get(OO)
       }
-      update(YY, QY, bY) {
-        this.urls.request(function(YY, QY, bY, lY) {
-          return YY.filter((YY => YY.endMs > QY && YY.startMs < QY + bY && lY(YY.sequence))).map((YY => YY.sequence))
-        }(YY, QY, 12e4 * Math.max(1, bY), (YY => this.urls.needs(YY))))
+      update(OO, yO, EO) {
+        this.urls.request(function(OO, yO, EO, kO) {
+          return OO.filter((OO => OO.endMs > yO && OO.startMs < yO + EO && kO(OO.sequence))).map((OO => OO.sequence))
+        }(OO, yO, 12e4 * Math.max(1, EO), (OO => this.urls.needs(OO))))
       }
       destroy() {
         this.urls.destroy()
       }
     }
-    async function Yb(YY, QY, bY) {
-      const lY = [];
-      let HY = YY.length,
-        vY = 0;
+    async function OE(OO, yO, EO) {
+      const kO = [];
+      let LO = OO.length,
+        zO = 0;
       return await Promise.all(Array.from({
-        length: Math.min(3, YY.length)
+        length: Math.min(3, OO.length)
       }, (() => (async () => {
-        for (; vY < HY;) {
-          const BY = vY++;
+        for (; zO < LO;) {
+          const dO = zO++;
           try {
-            lY[BY] = await QY(YY[BY], bY)
-          } catch (qY) {
-            if (bY.aborted) throw qY;
-            console.warn(`Replay video part ${BY} failed to load; playing the parts before it.`, qY), HY = Math.min(HY, BY)
+            kO[dO] = await yO(OO[dO], EO)
+          } catch (nO) {
+            if (EO.aborted) throw nO;
+            console.warn(`Replay video part ${dO} failed to load; playing the parts before it.`, nO), LO = Math.min(LO, dO)
           }
         }
-      })()))), lY.slice(0, HY)
+      })()))), kO.slice(0, LO)
     }
 
-    function Qb(YY) {
-      const QY = [];
-      let bY = 0;
-      for (const pY of YY) QY.push(bY), bY += pY.byteLength;
-      let lY = 0;
-      const HY = bY => {
-          for (; QY[lY] > bY;) lY--;
-          for (; lY + 1 < QY.length && QY[lY + 1] <= bY;) lY++;
-          return YY[lY][bY - QY[lY]]
+    function yE(OO) {
+      const yO = [];
+      let EO = 0;
+      for (const QO of OO) yO.push(EO), EO += QO.byteLength;
+      let kO = 0;
+      const LO = EO => {
+          for (; yO[kO] > EO;) kO--;
+          for (; kO + 1 < yO.length && yO[kO + 1] <= EO;) kO++;
+          return OO[kO][EO - yO[kO]]
         },
-        vY = YY => HY(YY) * 2 ** 24 + 65536 * HY(YY + 1) + 256 * HY(YY + 2) + HY(YY + 3);
-      let qY = 0,
-        BY = !1,
-        VY = !1,
-        yY = 0;
-      for (; qY + 8 <= bY;) {
-        const YY = String.fromCharCode(HY(qY + 4), HY(qY + 5), HY(qY + 6), HY(qY + 7));
-        let QY = vY(qY);
-        if (1 === QY) {
-          if (qY + 16 > bY) break;
-          QY = vY(qY + 8) * 2 ** 32 + vY(qY + 12)
-        } else 0 === QY && (QY = bY - qY);
-        if (QY < 8 || qY + QY > bY) break;
-        qY += QY, "moov" === YY ? BY = !0 : "moof" === YY ? VY = !0 : "mdat" === YY && VY ? (VY = !1, yY = qY) : !VY && yY > 0 && (yY = qY)
+        zO = OO => LO(OO) * 2 ** 24 + 65536 * LO(OO + 1) + 256 * LO(OO + 2) + LO(OO + 3);
+      let nO = 0,
+        dO = !1,
+        BO = !1,
+        HO = 0;
+      for (; nO + 8 <= EO;) {
+        const OO = String.fromCharCode(LO(nO + 4), LO(nO + 5), LO(nO + 6), LO(nO + 7));
+        let yO = zO(nO);
+        if (1 === yO) {
+          if (nO + 16 > EO) break;
+          yO = zO(nO + 8) * 2 ** 32 + zO(nO + 12)
+        } else 0 === yO && (yO = EO - nO);
+        if (yO < 8 || nO + yO > EO) break;
+        nO += yO, "moov" === OO ? dO = !0 : "moof" === OO ? BO = !0 : "mdat" === OO && BO ? (BO = !1, HO = nO) : !BO && HO > 0 && (HO = nO)
       }
-      return BY && yY > 0 ? yY : null
+      return dO && HO > 0 ? HO : null
     }
-    async function bb(YY, QY) {
-      const bY = await fetch(YY, {
-        signal: QY
+    async function EE(OO, yO) {
+      const EO = await fetch(OO, {
+        signal: yO
       });
-      if (!bY.ok) throw new Error(`HTTP ${bY.status}`);
-      return bY.arrayBuffer()
+      if (!EO.ok) throw new Error(`HTTP ${EO.status}`);
+      return EO.arrayBuffer()
     }
-    class lb {
+    class kE {
       constructor() {
-        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bb,
-          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        this.fetchPart = YY, this.capacity = QY, this.blobs = new Map
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EE,
+          yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        this.fetchPart = OO, this.capacity = yO, this.blobs = new Map
       }
-      get(YY, QY) {
-        const bY = Hb(YY, QY),
-          lY = this.blobs.get(bY);
-        return void 0 === lY ? null : (this.remember(bY, lY), lY)
+      get(OO, yO) {
+        const EO = LE(OO, yO),
+          kO = this.blobs.get(EO);
+        return void 0 === kO ? null : (this.remember(EO, kO), kO)
       }
-      async load(YY, QY, bY) {
-        const lY = await Yb(QY, this.fetchPart, bY),
-          HY = function(YY) {
-            const QY = YY.map((YY => new Uint8Array(YY))),
-              bY = Qb(QY);
-            return null === bY ? null : new Blob(function(YY, QY) {
-              const bY = [];
-              let lY = QY;
-              for (const HY of YY) {
-                if (lY <= 0) break;
-                bY.push(HY.byteLength <= lY ? HY : HY.subarray(0, lY)), lY -= HY.byteLength
+      async load(OO, yO, EO) {
+        const kO = await OE(yO, this.fetchPart, EO),
+          LO = function(OO) {
+            const yO = OO.map((OO => new Uint8Array(OO))),
+              EO = yE(yO);
+            return null === EO ? null : new Blob(function(OO, yO) {
+              const EO = [];
+              let kO = yO;
+              for (const LO of OO) {
+                if (kO <= 0) break;
+                EO.push(LO.byteLength <= kO ? LO : LO.subarray(0, kO)), kO -= LO.byteLength
               }
-              return bY
-            }(QY, bY), {
+              return EO
+            }(yO, EO), {
               type: "video/mp4"
             })
-          }(lY);
-        return null !== HY && lY.length === QY.length && this.remember(Hb(YY, QY.length), HY), HY
+          }(kO);
+        return null !== LO && kO.length === yO.length && this.remember(LE(OO, yO.length), LO), LO
       }
-      remember(YY, QY) {
-        this.blobs.delete(YY), this.blobs.set(YY, QY), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
+      remember(OO, yO) {
+        this.blobs.delete(OO), this.blobs.set(OO, yO), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
       }
     }
 
-    function Hb(YY, QY) {
-      return `${YY}/${QY}`
+    function LE(OO, yO) {
+      return `${OO}/${yO}`
     }
 
-    function vb(YY) {
-      const QY = function(YY) {
-        return YY.map(((QY, bY) => {
-          const lY = YY[bY + 1];
-          return void 0 === lY ? QY.endMs : Math.min(QY.endMs, lY.startMs)
+    function zE(OO) {
+      const yO = function(OO) {
+        return OO.map(((yO, EO) => {
+          const kO = OO[EO + 1];
+          return void 0 === kO ? yO.endMs : Math.min(yO.endMs, kO.startMs)
         }))
-      }(YY);
-      return YY.map(((YY, bY) => ({
-        ...YY,
-        endMs: QY[bY]
-      }))).filter((YY => YY.endMs > YY.startMs))
+      }(OO);
+      return OO.map(((OO, EO) => ({
+        ...OO,
+        endMs: yO[EO]
+      }))).filter((OO => OO.endMs > OO.startMs))
     }
 
-    function qb(YY, QY) {
-      let bY = 0,
-        lY = YY.length - 1;
-      for (; bY <= lY;) {
-        const HY = bY + lY >> 1,
-          vY = YY[HY];
-        if (QY < vY.startMs) lY = HY - 1;
+    function nE(OO, yO) {
+      let EO = 0,
+        kO = OO.length - 1;
+      for (; EO <= kO;) {
+        const LO = EO + kO >> 1,
+          zO = OO[LO];
+        if (yO < zO.startMs) kO = LO - 1;
         else {
-          if (!(QY >= vY.endMs)) return vY;
-          bY = HY + 1
+          if (!(yO >= zO.endMs)) return zO;
+          EO = LO + 1
         }
       }
       return null
     }
 
-    function Bb(YY, QY) {
-      return (QY - YY.startMs) / 1e3
+    function dE(OO, yO) {
+      return (yO - OO.startMs) / 1e3
     }
 
-    function Vb(YY) {
-      return Math.max(.4, .1 * YY)
+    function BE(OO) {
+      return Math.max(.4, .1 * OO)
     }
 
-    function yb(YY) {
-      return Math.max(.0625, Math.min(16, YY))
+    function HE(OO) {
+      return Math.max(.0625, Math.min(16, OO))
     }
-    class pb {
-      constructor(YY, QY, bY, lY, HY, vY, qY) {
-        this.still = QY, this.clock = bY, this.frameDurationS = lY, this.wallNowMs = HY, this.onLoadFailed = qY, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
+    class QE {
+      constructor(OO, yO, EO, kO, LO, zO, nO) {
+        this.still = yO, this.clock = EO, this.frameDurationS = kO, this.wallNowMs = LO, this.onLoadFailed = nO, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
           frames: 0,
           sumAbsDriftMs: 0,
           maxAbsDriftMs: 0,
           withinOneFrame: 0,
           seeks: 0
-        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new lb, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = vb(YY), this.segmentUrls = new kQ(vY), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
+        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new kE, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = zE(OO), this.segmentUrls = new My(zO), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
           console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
         })), this.element.appendChild(this.stillImage)
       }
       get visible() {
         return null !== this.shown || this.stillShown
       }
-      getVideoSizeAt(YY) {
-        var QY, bY;
-        const lY = null !== (QY = null !== (bY = qb(this.segments, YY)) && void 0 !== bY ? bY : this.segments.find((QY => QY.startMs > YY))) && void 0 !== QY ? QY : this.segments.at(-1);
-        return void 0 === lY ? null : {
-          width: lY.width,
-          height: lY.height
+      getVideoSizeAt(OO) {
+        var yO, EO;
+        const kO = null !== (yO = null !== (EO = nE(this.segments, OO)) && void 0 !== EO ? EO : this.segments.find((yO => yO.startMs > OO))) && void 0 !== yO ? yO : this.segments.at(-1);
+        return void 0 === kO ? null : {
+          width: kO.width,
+          height: kO.height
         }
       }
-      failedAt(YY) {
-        const QY = qb(this.segments, YY);
-        return null !== QY && this.failed.has(QY.sequence)
+      failedAt(OO) {
+        const yO = nE(this.segments, OO);
+        return null !== yO && this.failed.has(yO.sequence)
       }
-      replaceSegments(YY, QY) {
-        for (const bY of this.slots.values()) this.release(bY);
-        this.slots.clear(), this.failed.clear(), this.segments = vb(YY), this.segmentUrls.reset(this.segments), this.still = QY
+      replaceSegments(OO, yO) {
+        for (const EO of this.slots.values()) this.release(EO);
+        this.slots.clear(), this.failed.clear(), this.segments = zE(OO), this.segmentUrls.reset(this.segments), this.still = yO
       }
-      update(YY) {
-        var QY, bY;
-        this.segmentUrls.update(this.segments, YY, this.clock.speed);
-        const lY = qb(this.segments, YY),
-          HY = function(YY, QY) {
-            const bY = YY.find((YY => YY.startMs > QY));
-            return void 0 === bY ? null : bY.startMs - QY <= ("parts" in bY ? 15e3 : 8e3) ? bY : null
-          }(this.segments, YY);
-        this.evictExcept([lY, HY, null !== (QY = null === (bY = this.shown) || void 0 === bY ? void 0 : bY.segment) && void 0 !== QY ? QY : null]), null !== HY && this.getSlot(HY), this.showStill(null === lY ? function(YY, QY, bY) {
-          if (null === QY) return null;
-          const lY = YY.at(-1);
-          return void 0 === lY ? bY >= QY.atMs - 1e4 ? QY : null : bY >= lY.endMs && Math.abs(QY.atMs - lY.endMs) <= 1e4 ? QY : null
-        }(this.segments, this.still, YY) : null);
-        const vY = null === lY ? null : this.getSlot(lY);
-        if (null !== vY) {
-          this.sync(vY, Bb(vY.segment, YY)), vY.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !vY.video.seeking && this.show(vY);
-          for (const YY of this.slots.values()) YY === vY || YY.video.paused || YY.video.pause()
+      update(OO) {
+        var yO, EO;
+        this.segmentUrls.update(this.segments, OO, this.clock.speed);
+        const kO = nE(this.segments, OO),
+          LO = function(OO, yO) {
+            const EO = OO.find((OO => OO.startMs > yO));
+            return void 0 === EO ? null : EO.startMs - yO <= ("parts" in EO ? 15e3 : 8e3) ? EO : null
+          }(this.segments, OO);
+        this.evictExcept([kO, LO, null !== (yO = null === (EO = this.shown) || void 0 === EO ? void 0 : EO.segment) && void 0 !== yO ? yO : null]), null !== LO && this.getSlot(LO), this.showStill(null === kO ? function(OO, yO, EO) {
+          if (null === yO) return null;
+          const kO = OO.at(-1);
+          return void 0 === kO ? EO >= yO.atMs - 1e4 ? yO : null : EO >= kO.endMs && Math.abs(yO.atMs - kO.endMs) <= 1e4 ? yO : null
+        }(this.segments, this.still, OO) : null);
+        const zO = null === kO ? null : this.getSlot(kO);
+        if (null !== zO) {
+          this.sync(zO, dE(zO.segment, OO)), zO.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !zO.video.seeking && this.show(zO);
+          for (const OO of this.slots.values()) OO === zO || OO.video.paused || OO.video.pause()
         } else {
-          null === lY && this.show(null);
-          for (const YY of this.slots.values()) YY.video.pause()
+          null === kO && this.show(null);
+          for (const OO of this.slots.values()) OO.video.pause()
         }
       }
       getSyncStats() {
         const {
-          frames: YY,
-          sumAbsDriftMs: QY,
-          maxAbsDriftMs: bY,
-          withinOneFrame: lY,
-          seeks: HY
+          frames: OO,
+          sumAbsDriftMs: yO,
+          maxAbsDriftMs: EO,
+          withinOneFrame: kO,
+          seeks: LO
         } = this.stats;
         return {
-          frames: YY,
-          meanAbsDriftMs: 0 === YY ? 0 : QY / YY,
-          maxAbsDriftMs: bY,
-          withinOneFrame: 0 === YY ? 1 : lY / YY,
-          seeks: HY
+          frames: OO,
+          meanAbsDriftMs: 0 === OO ? 0 : yO / OO,
+          maxAbsDriftMs: EO,
+          withinOneFrame: 0 === OO ? 1 : kO / OO,
+          seeks: LO
         }
       }
       resetSyncStats() {
@@ -1618,181 +1618,181 @@ export const modules = {
         this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
       }
       destroy() {
-        for (const YY of this.slots.values()) this.release(YY);
+        for (const OO of this.slots.values()) this.release(OO);
         this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
       }
-      sync(YY, QY) {
+      sync(OO, yO) {
         const {
-          video: bY
-        } = YY;
-        if (bY.seeking) return;
+          video: EO
+        } = OO;
+        if (EO.seeking) return;
         const {
-          playing: lY,
-          speed: HY
-        } = this.clock, vY = lY && HY < 16, qY = function(YY) {
+          playing: kO,
+          speed: LO
+        } = this.clock, zO = kO && LO < 16, nO = function(OO) {
           let {
-            targetS: QY,
-            currentS: bY,
-            playing: lY,
-            speed: HY,
-            frameDurationS: vY
-          } = YY;
-          const qY = bY - QY;
-          if (!lY) return Math.abs(qY) > vY / 2 ? {
+            targetS: yO,
+            currentS: EO,
+            playing: kO,
+            speed: LO,
+            frameDurationS: zO
+          } = OO;
+          const nO = EO - yO;
+          if (!kO) return Math.abs(nO) > zO / 2 ? {
             kind: "seek",
-            mediaTimeS: QY
+            mediaTimeS: yO
           } : {
             kind: "none"
           };
-          if (Math.abs(qY) > Vb(HY)) return {
+          if (Math.abs(nO) > BE(LO)) return {
             kind: "seek",
-            mediaTimeS: QY
+            mediaTimeS: yO
           };
-          if (Math.abs(qY) < vY / 4) return {
+          if (Math.abs(nO) < zO / 4) return {
             kind: "rate",
-            playbackRate: yb(HY)
+            playbackRate: HE(LO)
           };
-          const BY = HY - qY / .5;
+          const dO = LO - nO / .5;
           return {
             kind: "rate",
-            playbackRate: yb(Math.max(.5 * HY, Math.min(1.5 * HY, BY)))
+            playbackRate: HE(Math.max(.5 * LO, Math.min(1.5 * LO, dO)))
           }
         }({
-          targetS: QY,
-          currentS: bY.currentTime,
-          playing: vY,
-          speed: HY,
+          targetS: yO,
+          currentS: EO.currentTime,
+          playing: zO,
+          speed: LO,
           frameDurationS: this.frameDurationS
         });
-        if ("seek" === qY.kind) {
-          const QY = this.seekLatencyS * HY,
-            BY = lY ? vY ? Math.min(QY, Vb(HY) / 2) : QY : 0;
-          YY.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, vY && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), bY.currentTime = Math.max(0, qY.mediaTimeS + BY)
-        } else "rate" === qY.kind && Math.abs(bY.playbackRate - qY.playbackRate) > .001 && (bY.playbackRate = qY.playbackRate);
-        vY && bY.paused && bY.currentTime < bY.duration ? (bY.playbackRate = yb(HY), bY.play().catch((YY => {
-          console.warn("Replay video refused to play.", YY)
-        }))) : vY || bY.paused || bY.pause()
+        if ("seek" === nO.kind) {
+          const yO = this.seekLatencyS * LO,
+            dO = kO ? zO ? Math.min(yO, BE(LO) / 2) : yO : 0;
+          OO.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, zO && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), EO.currentTime = Math.max(0, nO.mediaTimeS + dO)
+        } else "rate" === nO.kind && Math.abs(EO.playbackRate - nO.playbackRate) > .001 && (EO.playbackRate = nO.playbackRate);
+        zO && EO.paused && EO.currentTime < EO.duration ? (EO.playbackRate = HE(LO), EO.play().catch((OO => {
+          console.warn("Replay video refused to play.", OO)
+        }))) : zO || EO.paused || EO.pause()
       }
-      getSlot(YY) {
-        const QY = this.slots.get(YY.sequence);
-        if (void 0 !== QY) return QY;
-        const bY = "parts" in YY ? this.blobs.get(YY.sequence, YY.parts) : null,
-          lY = null === bY ? this.segmentUrls.get(YY.sequence) : null;
-        if ("pending" === lY) return null;
-        if ("failed" === lY) return this.failed.has(YY.sequence) || (console.error(`Replay video segment ${YY.sequence} has no URLs to load.`), this.markFailed(YY)), null;
-        const HY = document.createElement("video");
-        HY.className = "brv-video", HY.muted = !0, HY.playsInline = !0, HY.preload = "auto", HY.disablePictureInPicture = !0;
-        const vY = {
-          segment: YY,
-          video: HY,
+      getSlot(OO) {
+        const yO = this.slots.get(OO.sequence);
+        if (void 0 !== yO) return yO;
+        const EO = "parts" in OO ? this.blobs.get(OO.sequence, OO.parts) : null,
+          kO = null === EO ? this.segmentUrls.get(OO.sequence) : null;
+        if ("pending" === kO) return null;
+        if ("failed" === kO) return this.failed.has(OO.sequence) || (console.error(`Replay video segment ${OO.sequence} has no URLs to load.`), this.markFailed(OO)), null;
+        const LO = document.createElement("video");
+        LO.className = "brv-video", LO.muted = !0, LO.playsInline = !0, LO.preload = "auto", LO.disablePictureInPicture = !0;
+        const zO = {
+          segment: OO,
+          video: LO,
           seekStartedWallMs: null,
           objectUrl: null,
           abort: new AbortController
         };
-        return null !== bY ? this.playBlob(vY, bY) : null !== lY && ("url" in lY ? HY.src = lY.url : this.loadParts(vY, lY.partUrls)), HY.addEventListener("seeked", (() => {
-          if (null !== vY.seekStartedWallMs) {
-            const YY = (this.wallNowMs() - vY.seekStartedWallMs) / 1e3;
-            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, YY), vY.seekStartedWallMs = null
+        return null !== EO ? this.playBlob(zO, EO) : null !== kO && ("url" in kO ? LO.src = kO.url : this.loadParts(zO, kO.partUrls)), LO.addEventListener("seeked", (() => {
+          if (null !== zO.seekStartedWallMs) {
+            const OO = (this.wallNowMs() - zO.seekStartedWallMs) / 1e3;
+            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, OO), zO.seekStartedWallMs = null
           }
-        })), HY.addEventListener("loadeddata", (() => {
-          this.slots.get(YY.sequence) === vY && this.failed.delete(YY.sequence)
-        })), HY.addEventListener("error", (() => {
-          this.slots.get(YY.sequence) === vY && (console.error(`Replay video segment ${YY.sequence} failed to load.`, HY.error), this.markFailed(YY))
-        })), this.watchFrames(vY), this.element.appendChild(HY), this.slots.set(YY.sequence, vY), vY
+        })), LO.addEventListener("loadeddata", (() => {
+          this.slots.get(OO.sequence) === zO && this.failed.delete(OO.sequence)
+        })), LO.addEventListener("error", (() => {
+          this.slots.get(OO.sequence) === zO && (console.error(`Replay video segment ${OO.sequence} failed to load.`, LO.error), this.markFailed(OO))
+        })), this.watchFrames(zO), this.element.appendChild(LO), this.slots.set(OO.sequence, zO), zO
       }
-      loadParts(YY, QY) {
-        this.blobs.load(YY.segment.sequence, QY, YY.abort.signal).then((QY => {
-          if (this.slots.get(YY.segment.sequence) === YY) return null === QY ? (console.error(`Replay video segment ${YY.segment.sequence} has no playable parts.`), void this.markFailed(YY.segment)) : void this.playBlob(YY, QY)
-        }), (QY => {
-          this.slots.get(YY.segment.sequence) === YY && (console.error(`Replay video segment ${YY.segment.sequence} failed to load.`, QY), this.markFailed(YY.segment))
+      loadParts(OO, yO) {
+        this.blobs.load(OO.segment.sequence, yO, OO.abort.signal).then((yO => {
+          if (this.slots.get(OO.segment.sequence) === OO) return null === yO ? (console.error(`Replay video segment ${OO.segment.sequence} has no playable parts.`), void this.markFailed(OO.segment)) : void this.playBlob(OO, yO)
+        }), (yO => {
+          this.slots.get(OO.segment.sequence) === OO && (console.error(`Replay video segment ${OO.segment.sequence} failed to load.`, yO), this.markFailed(OO.segment))
         }))
       }
-      playBlob(YY, QY) {
-        YY.objectUrl = URL.createObjectURL(QY), YY.video.src = YY.objectUrl
+      playBlob(OO, yO) {
+        OO.objectUrl = URL.createObjectURL(yO), OO.video.src = OO.objectUrl
       }
-      markFailed(YY) {
-        this.failed.add(YY.sequence), this.onLoadFailed()
+      markFailed(OO) {
+        this.failed.add(OO.sequence), this.onLoadFailed()
       }
-      showStill(YY) {
-        const QY = null !== YY && YY.url !== this.failedStillUrl ? YY : null;
-        null !== QY && this.stillImage.getAttribute("src") !== QY.url && (this.stillImage.src = QY.url);
-        const bY = null !== QY && this.stillImage.complete && this.stillImage.naturalWidth > 0;
-        bY !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", bY), this.stillShown = bY)
+      showStill(OO) {
+        const yO = null !== OO && OO.url !== this.failedStillUrl ? OO : null;
+        null !== yO && this.stillImage.getAttribute("src") !== yO.url && (this.stillImage.src = yO.url);
+        const EO = null !== yO && this.stillImage.complete && this.stillImage.naturalWidth > 0;
+        EO !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", EO), this.stillShown = EO)
       }
-      show(YY) {
-        var QY;
-        this.shown !== YY && (null === (QY = this.shown) || void 0 === QY || QY.video.classList.remove("brv-video-shown"), null === YY || void 0 === YY || YY.video.classList.add("brv-video-shown"), this.shown = YY)
+      show(OO) {
+        var yO;
+        this.shown !== OO && (null === (yO = this.shown) || void 0 === yO || yO.video.classList.remove("brv-video-shown"), null === OO || void 0 === OO || OO.video.classList.add("brv-video-shown"), this.shown = OO)
       }
-      evictExcept(YY) {
-        for (const [QY, bY] of this.slots) YY.includes(bY.segment) || (this.release(bY), this.slots.delete(QY))
+      evictExcept(OO) {
+        for (const [yO, EO] of this.slots) OO.includes(EO.segment) || (this.release(EO), this.slots.delete(yO))
       }
-      release(YY) {
-        this.shown === YY && (this.shown = null), YY.abort.abort(), YY.video.pause(), YY.video.removeAttribute("src"), YY.video.load(), YY.video.remove(), null !== YY.objectUrl && URL.revokeObjectURL(YY.objectUrl)
+      release(OO) {
+        this.shown === OO && (this.shown = null), OO.abort.abort(), OO.video.pause(), OO.video.removeAttribute("src"), OO.video.load(), OO.video.remove(), null !== OO.objectUrl && URL.revokeObjectURL(OO.objectUrl)
       }
-      watchFrames(YY) {
+      watchFrames(OO) {
         const {
-          video: QY
-        } = YY;
-        if ("function" !== typeof QY.requestVideoFrameCallback) return;
-        const bY = (lY, HY) => {
-          if (!this.slots.has(YY.segment.sequence)) return;
-          const vY = QY.ownerDocument.defaultView,
-            qY = null === vY ? 0 : vY.performance.timeOrigin - performance.timeOrigin,
-            BY = Bb(YY.segment, this.clock.timeAtWall(HY.expectedDisplayTime + qY)),
-            VY = this.lastPresented,
-            yY = this.wallNowMs() - this.lastSeekWallMs > 1e3;
-          if (null !== VY && VY.slot === YY && yY && this.clock.playing && HY.mediaTime > VY.mediaTimeS) {
-            const YY = Math.abs(function(YY, QY, bY) {
-              return bY < YY ? 1e3 * (bY - YY) : 1e3 * Math.max(0, bY - QY)
-            }(VY.mediaTimeS, HY.mediaTime, VY.clockMediaTimeS));
-            this.stats.frames++, this.stats.sumAbsDriftMs += YY, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, YY), YY <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
+          video: yO
+        } = OO;
+        if ("function" !== typeof yO.requestVideoFrameCallback) return;
+        const EO = (kO, LO) => {
+          if (!this.slots.has(OO.segment.sequence)) return;
+          const zO = yO.ownerDocument.defaultView,
+            nO = null === zO ? 0 : zO.performance.timeOrigin - performance.timeOrigin,
+            dO = dE(OO.segment, this.clock.timeAtWall(LO.expectedDisplayTime + nO)),
+            BO = this.lastPresented,
+            HO = this.wallNowMs() - this.lastSeekWallMs > 1e3;
+          if (null !== BO && BO.slot === OO && HO && this.clock.playing && LO.mediaTime > BO.mediaTimeS) {
+            const OO = Math.abs(function(OO, yO, EO) {
+              return EO < OO ? 1e3 * (EO - OO) : 1e3 * Math.max(0, EO - yO)
+            }(BO.mediaTimeS, LO.mediaTime, BO.clockMediaTimeS));
+            this.stats.frames++, this.stats.sumAbsDriftMs += OO, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, OO), OO <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
           }
           this.lastPresented = {
-            slot: YY,
-            mediaTimeS: HY.mediaTime,
-            clockMediaTimeS: BY
-          }, QY.requestVideoFrameCallback(bY)
+            slot: OO,
+            mediaTimeS: LO.mediaTime,
+            clockMediaTimeS: dO
+          }, yO.requestVideoFrameCallback(EO)
         };
-        QY.requestVideoFrameCallback(bY)
+        yO.requestVideoFrameCallback(EO)
       }
     }
-    const Zb = 1 / 30,
-      fb = ["#noa-canvas", "#noa-container"];
-    class Cb {
-      constructor(YY, QY) {
-        var bY, lY, HY, vY, qY, BY, VY, yY;
-        let pY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.AZ = () => {
-          this.frame = requestAnimationFrame(this.AZ);
-          const YY = performance.now();
+    const hE = 1 / 30,
+      VE = ["#noa-canvas", "#noa-container"];
+    class tE {
+      constructor(OO, yO) {
+        var EO, kO, LO, zO, nO, dO, BO, HO;
+        let QO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.xh = () => {
+          this.frame = requestAnimationFrame(this.xh);
+          const OO = performance.now();
           this.applySkips();
-          const QY = this.clock.timeMs();
-          this.annotations.update(QY, this.clock.speed), this.videoLayer.update(QY), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(QY)) : this.domLayer.update(QY, this.clock.playing, YY);
-          const bY = this.getState();
-          (null === this.lastState || function(YY, QY) {
-            return Object.keys(YY).some((bY => "positionMs" === bY ? Math.floor(YY.positionMs / 1e3) !== Math.floor(QY.positionMs / 1e3) : YY[bY] !== QY[bY]))
-          }(bY, this.lastState)) && this.emitState(bY)
+          const yO = this.clock.timeMs();
+          this.annotations.update(yO, this.clock.speed), this.videoLayer.update(yO), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(yO)) : this.domLayer.update(yO, this.clock.playing, OO);
+          const EO = this.getState();
+          (null === this.lastState || function(OO, yO) {
+            return Object.keys(OO).some((EO => "positionMs" === EO ? Math.floor(OO.positionMs / 1e3) !== Math.floor(yO.positionMs / 1e3) : OO[EO] !== yO[EO]))
+          }(EO, this.lastState)) && this.emitState(EO)
         };
-        const ZY = () => performance.now();
-        this.lowFps = null !== (bY = pY.lowFps) && void 0 !== bY ? bY : 25;
-        const fY = new NY(QY.domEvents);
-        this.timeline = new OY(QY.windows.length > 0 ? QY.windows : [tY(QY, fY)]), this.chapters = [...QY.chapters].sort(((YY, QY) => YY.startMs - QY.startMs)), this.annotations = new ZQ(QY, fY, this.timeline, {
-          inactivityThresholdMs: null !== (lY = pY.inactivityThresholdMs) && void 0 !== lY ? lY : 1e4,
-          loadTelemetryChunk: null !== (HY = pY.loadTelemetryChunk) && void 0 !== HY ? HY : null,
-          telemetryUrls: null !== (vY = pY.telemetryUrls) && void 0 !== vY ? vY : null,
+        const hO = () => performance.now();
+        this.lowFps = null !== (EO = QO.lowFps) && void 0 !== EO ? EO : 25;
+        const VO = new IO(yO.domEvents);
+        this.timeline = new TO(yO.windows.length > 0 ? yO.windows : [qO(yO, VO)]), this.chapters = [...yO.chapters].sort(((OO, yO) => OO.startMs - yO.startMs)), this.annotations = new hy(yO, VO, this.timeline, {
+          inactivityThresholdMs: null !== (kO = QO.inactivityThresholdMs) && void 0 !== kO ? kO : 1e4,
+          loadTelemetryChunk: null !== (LO = QO.loadTelemetryChunk) && void 0 !== LO ? LO : null,
+          telemetryUrls: null !== (zO = QO.telemetryUrls) && void 0 !== zO ? zO : null,
           onTelemetryFailed: () => {
             this.urlRefresher.request()
           }
-        }), this.urlRefresher = new lQ(null !== (qY = pY.refreshUrls) && void 0 !== qY ? qY : null, (YY => {
-          this.videoLayer.replaceSegments(WY(YY.videoSegments), YY.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(YY.telemetryChunks)
-        })), this.clock = new EY(this.timeline.startMs, ZY), this.stage = new JQ(YY, (() => {
-          var YY;
-          null === (YY = this.domLayer) || void 0 === YY || YY.invalidateCanvasRect()
-        })), this.videoLayer = new pb(WY(QY.videoSegments), QY.still, this.clock, Zb, ZY, null !== (BY = pY.segmentUrls) && void 0 !== BY ? BY : null, (() => {
+        }), this.urlRefresher = new ky(null !== (nO = QO.refreshUrls) && void 0 !== nO ? nO : null, (OO => {
+          this.videoLayer.replaceSegments(uO(OO.videoSegments), OO.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(OO.telemetryChunks)
+        })), this.clock = new xO(this.timeline.startMs, hO), this.stage = new Sy(OO, (() => {
+          var OO;
+          null === (OO = this.domLayer) || void 0 === OO || OO.invalidateCanvasRect()
+        })), this.videoLayer = new QE(uO(yO.videoSegments), yO.still, this.clock, hE, hO, null !== (dO = QO.segmentUrls) && void 0 !== dO ? dO : null, (() => {
           this.urlRefresher.request()
-        })), this.domLayer = RQ.create(this.stage.element, QY.domEvents, QY.recordedPointer, fY, null !== (VY = pY.canvasSelectors) && void 0 !== VY ? VY : fb, null !== (yY = pY.resourceHosts) && void 0 !== yY ? yY : [], this.videoLayer, (YY => {
-          this.stage.setViewport(YY)
-        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.AZ()
+        })), this.domLayer = Ay.create(this.stage.element, yO.domEvents, yO.recordedPointer, VO, null !== (BO = QO.canvasSelectors) && void 0 !== BO ? BO : VE, null !== (HO = QO.resourceHosts) && void 0 !== HO ? HO : [], this.videoLayer, (OO => {
+          this.stage.setViewport(OO)
+        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.xh()
       }
       get markers() {
         return this.annotations.markers
@@ -1809,21 +1809,21 @@ export const modules = {
       get input() {
         return this.annotations.input
       }
-      subscribe(YY) {
-        return this.listeners.add(YY), YY(this.getState()), () => {
-          this.listeners.delete(YY)
+      subscribe(OO) {
+        return this.listeners.add(OO), OO(this.getState()), () => {
+          this.listeners.delete(OO)
         }
       }
       getState() {
-        const YY = this.clock.timeMs();
+        const OO = this.clock.timeMs();
         return {
-          positionMs: this.timeline.toPosition(YY),
+          positionMs: this.timeline.toPosition(OO),
           durationMs: this.timeline.durationMs,
           playing: this.clock.playing,
           speed: this.clock.speed,
           skipInactive: this.skipInactive,
           ended: this.ended,
-          notice: this.getNotice(YY),
+          notice: this.getNotice(OO),
           telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
         }
       }
@@ -1845,74 +1845,74 @@ export const modules = {
       togglePlay() {
         this.clock.playing ? this.pause() : this.play()
       }
-      seekToPosition(YY) {
-        this.seekToTime(this.timeline.toTime(YY))
+      seekToPosition(OO) {
+        this.seekToTime(this.timeline.toTime(OO))
       }
-      seekBy(YY) {
-        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + YY)
+      seekBy(OO) {
+        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + OO)
       }
-      stepFrame(YY) {
-        this.clock.pause(), this.seekBy(YY * Zb * 1e3)
+      stepFrame(OO) {
+        this.clock.pause(), this.seekBy(OO * hE * 1e3)
       }
-      setSpeed(YY) {
-        var QY;
-        this.clock.setSpeed(YY), null === (QY = this.domLayer) || void 0 === QY || QY.setSpeed(YY), this.emit()
+      setSpeed(OO) {
+        var yO;
+        this.clock.setSpeed(OO), null === (yO = this.domLayer) || void 0 === yO || yO.setSpeed(OO), this.emit()
       }
-      setSkipInactive(YY) {
-        this.skipInactive = YY, this.emit()
+      setSkipInactive(OO) {
+        this.skipInactive = OO, this.emit()
       }
-      goToChapter(YY) {
-        const QY = this.clock.timeMs(),
-          bY = 1 === YY ? this.chapters.find((YY => YY.startMs > QY + 500)) : this.chapters.findLast((YY => YY.startMs < QY - 2e3));
-        void 0 !== bY && this.seekToTime(bY.startMs)
+      goToChapter(OO) {
+        const yO = this.clock.timeMs(),
+          EO = 1 === OO ? this.chapters.find((OO => OO.startMs > yO + 500)) : this.chapters.findLast((OO => OO.startMs < yO - 2e3));
+        void 0 !== EO && this.seekToTime(EO.startMs)
       }
       destroy() {
-        var YY;
-        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (YY = this.domLayer) || void 0 === YY || YY.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
+        var OO;
+        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (OO = this.domLayer) || void 0 === OO || OO.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
       }
-      getNotice(YY) {
-        return this.annotations.isHiddenAt(YY) ? "tabHidden" : this.videoLayer.failedAt(YY) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(YY) ? "videoGap" : null : "nothingToShow"
+      getNotice(OO) {
+        return this.annotations.isHiddenAt(OO) ? "tabHidden" : this.videoLayer.failedAt(OO) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(OO) ? "videoGap" : null : "nothingToShow"
       }
       applySkips() {
-        var YY;
+        var OO;
         if (!this.clock.playing) return;
-        const QY = this.clock.timeMs(),
-          bY = this.timeline.nextPlayableTime(QY);
-        if (null === bY) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
-        const lY = this.skipInactive ? this.annotations.inactiveRanges.find((YY => bY >= YY.startMs && bY < YY.endMs - 500)) : void 0,
-          HY = null !== (YY = null === lY || void 0 === lY ? void 0 : lY.endMs) && void 0 !== YY ? YY : bY;
-        HY !== QY && this.seekToTime(HY)
+        const yO = this.clock.timeMs(),
+          EO = this.timeline.nextPlayableTime(yO);
+        if (null === EO) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
+        const kO = this.skipInactive ? this.annotations.inactiveRanges.find((OO => EO >= OO.startMs && EO < OO.endMs - 500)) : void 0,
+          LO = null !== (OO = null === kO || void 0 === kO ? void 0 : kO.endMs) && void 0 !== OO ? OO : EO;
+        LO !== yO && this.seekToTime(LO)
       }
-      seekToTime(YY) {
-        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, YY))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
+      seekToTime(OO) {
+        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, OO))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
       }
       syncDom() {
-        var YY;
-        null === (YY = this.domLayer) || void 0 === YY || YY.sync(this.clock.timeMs(), this.clock.playing)
+        var OO;
+        null === (OO = this.domLayer) || void 0 === OO || OO.sync(this.clock.timeMs(), this.clock.playing)
       }
       emit() {
         this.emitState(this.getState())
       }
-      emitState(YY) {
-        this.lastState = YY;
-        for (const QY of this.listeners) QY(YY)
+      emitState(OO) {
+        this.lastState = OO;
+        for (const yO of this.listeners) yO(OO)
       }
     }
-    const ob = 2500,
-      Fb = 5;
+    const gE = 2500,
+      wE = 5;
 
-    function xb(YY) {
+    function bE(OO) {
       let {
-        label: QY,
-        held: bY,
-        wide: lY = !1
-      } = YY;
-      return (0, xY.jsx)("span", {
-        className: `brv-key${bY?" brv-key-held":""}${lY?" brv-key-wide":""}`,
-        children: QY
+        label: yO,
+        held: EO,
+        wide: kO = !1
+      } = OO;
+      return (0, bO.jsx)("span", {
+        className: `brv-key${EO?" brv-key-held":""}${kO?" brv-key-wide":""}`,
+        children: yO
       })
     }
-    const Kb = [{
+    const DE = [{
       action: "primary",
       className: "brv-mouse-left"
     }, {
@@ -1923,136 +1923,136 @@ export const modules = {
       className: "brv-mouse-right"
     }];
 
-    function eb(YY) {
-      const [QY, bY] = (0, lY.useState)({
+    function UE(OO) {
+      const [yO, EO] = (0, kO.useState)({
         bits: 0,
         presses: []
       });
-      return (0, lY.useEffect)((() => {
-        let QY = 0,
-          lY = "";
-        const HY = () => {
-          QY = requestAnimationFrame(HY);
-          const vY = YY.timeline.toTime(YY.getPositionMs()),
+      return (0, kO.useEffect)((() => {
+        let yO = 0,
+          kO = "";
+        const LO = () => {
+          yO = requestAnimationFrame(LO);
+          const zO = OO.timeline.toTime(OO.getPositionMs()),
             {
-              actions: qY,
-              keys: BY
-            } = YY.input,
-            fY = function(YY, QY) {
-              const bY = yY(YY, QY);
-              return bY < 0 ? 0 : YY[bY].bits
-            }(qY, vY),
-            CY = function(YY, QY, bY, lY) {
-              const HY = Math.floor(QY / bY) * bY,
-                vY = new Map;
-              for (let qY = yY(YY, HY + bY); qY >= 0 && YY[qY].atMs >= HY; qY--) {
-                const QY = YY[qY];
-                if (!QY.down || !QY.inPlay || QY.atMs === HY + bY) continue;
-                const lY = {
-                    code: QY.code,
-                    unbound: VY(QY)
+              actions: nO,
+              keys: dO
+            } = OO.input,
+            VO = function(OO, yO) {
+              const EO = HO(OO, yO);
+              return EO < 0 ? 0 : OO[EO].bits
+            }(nO, zO),
+            tO = function(OO, yO, EO, kO) {
+              const LO = Math.floor(yO / EO) * EO,
+                zO = new Map;
+              for (let nO = HO(OO, LO + EO); nO >= 0 && OO[nO].atMs >= LO; nO--) {
+                const yO = OO[nO];
+                if (!yO.down || !yO.inPlay || yO.atMs === LO + EO) continue;
+                const kO = {
+                    code: yO.code,
+                    unbound: BO(yO)
                   },
-                  BY = pY(lY),
-                  yY = vY.get(BY);
-                void 0 === yY ? vY.set(BY, {
-                  key: lY,
+                  dO = QO(kO),
+                  HO = zO.get(dO);
+                void 0 === HO ? zO.set(dO, {
+                  key: kO,
                   presses: 1
-                }) : yY.presses++
+                }) : HO.presses++
               }
-              return [...vY].sort(((YY, QY) => ZY([YY[0], YY[1].presses], [QY[0], QY[1].presses]))).slice(0, lY).map((YY => {
+              return [...zO].sort(((OO, yO) => hO([OO[0], OO[1].presses], [yO[0], yO[1].presses]))).slice(0, kO).map((OO => {
                 let [, {
-                  key: QY
-                }] = YY;
-                return QY
+                  key: yO
+                }] = OO;
+                return yO
               }))
-            }(BY, vY, ob, Fb),
-            oY = `${fY};${CY.map((YY=>pY(YY))).join(",")}`;
-          oY !== lY && (lY = oY, bY({
-            bits: fY,
-            presses: CY
+            }(dO, zO, gE, wE),
+            gO = `${VO};${tO.map((OO=>QO(OO))).join(",")}`;
+          gO !== kO && (kO = gO, EO({
+            bits: VO,
+            presses: tO
           }))
         };
-        return HY(), () => {
-          cancelAnimationFrame(QY)
+        return LO(), () => {
+          cancelAnimationFrame(yO)
         }
-      }), [YY]), QY
+      }), [OO]), yO
     }
 
-    function Db(YY) {
+    function RE(OO) {
       let {
-        controller: QY,
-        labels: bY
-      } = YY;
+        controller: yO,
+        labels: EO
+      } = OO;
       const {
-        bits: lY,
-        presses: HY
-      } = eb(QY), vY = YY => function(YY, QY) {
-        return 0 !== (YY & 1 << qY.indexOf(QY))
-      }(lY, YY);
-      return (0, xY.jsxs)("div", {
+        bits: kO,
+        presses: LO
+      } = UE(yO), zO = OO => function(OO, yO) {
+        return 0 !== (OO & 1 << nO.indexOf(yO))
+      }(kO, OO);
+      return (0, bO.jsxs)("div", {
         className: "brv-input",
         "aria-hidden": !0,
-        children: [(0, xY.jsx)("div", {
+        children: [(0, bO.jsx)("div", {
           className: "brv-input-slot",
-          children: HY.map((YY => {
-            const QY = CY(YY.code);
-            return (0, xY.jsx)("span", {
-              className: YY.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
-              children: YY.unbound ? bY.unboundKey(QY) : QY
-            }, pY(YY))
+          children: LO.map((OO => {
+            const yO = tO(OO.code);
+            return (0, bO.jsx)("span", {
+              className: OO.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
+              children: OO.unbound ? EO.unboundKey(yO) : yO
+            }, QO(OO))
           }))
-        }), (0, xY.jsxs)("div", {
+        }), (0, bO.jsxs)("div", {
           className: "brv-input-devices",
-          children: [(0, xY.jsxs)("div", {
+          children: [(0, bO.jsxs)("div", {
             className: "brv-keys",
-            children: [(0, xY.jsx)("div", {
+            children: [(0, bO.jsx)("div", {
               className: "brv-keys-row",
-              children: (0, xY.jsx)(xb, {
+              children: (0, bO.jsx)(bE, {
                 label: "W",
-                held: vY("forward")
+                held: zO("forward")
               })
-            }), (0, xY.jsxs)("div", {
+            }), (0, bO.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, xY.jsx)(xb, {
+              children: [(0, bO.jsx)(bE, {
                 label: "A",
-                held: vY("left")
-              }), (0, xY.jsx)(xb, {
+                held: zO("left")
+              }), (0, bO.jsx)(bE, {
                 label: "S",
-                held: vY("backward")
-              }), (0, xY.jsx)(xb, {
+                held: zO("backward")
+              }), (0, bO.jsx)(bE, {
                 label: "D",
-                held: vY("right")
+                held: zO("right")
               })]
-            }), (0, xY.jsxs)("div", {
+            }), (0, bO.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, xY.jsx)(xb, {
+              children: [(0, bO.jsx)(bE, {
                 label: "Shift",
-                held: vY("sprint")
-              }), (0, xY.jsx)(xb, {
+                held: zO("sprint")
+              }), (0, bO.jsx)(bE, {
                 label: "Ctrl",
-                held: vY("crouch")
-              }), (0, xY.jsx)(xb, {
+                held: zO("crouch")
+              }), (0, bO.jsx)(bE, {
                 label: "Space",
-                held: vY("jump"),
+                held: zO("jump"),
                 wide: !0
               })]
             })]
-          }), (0, xY.jsx)("div", {
+          }), (0, bO.jsx)("div", {
             className: "brv-mouse",
-            children: Kb.map((YY => {
+            children: DE.map((OO => {
               let {
-                action: QY,
-                className: bY
-              } = YY;
-              return (0, xY.jsx)("span", {
-                className: `${bY}${vY(QY)?" brv-key-held":""}`
-              }, QY)
+                action: yO,
+                className: EO
+              } = OO;
+              return (0, bO.jsx)("span", {
+                className: `${EO}${zO(yO)?" brv-key-held":""}`
+              }, yO)
             }))
           })]
         })]
       })
     }
-    const Gb = {
+    const KE = {
       play: "Play (space)",
       pause: "Pause (space)",
       speed: "Playback speed",
@@ -2065,113 +2065,113 @@ export const modules = {
       error: "Error",
       graphicsCrash: "The game's graphics crashed",
       death: "Died",
-      fps: YY => `${YY} FPS`,
+      fps: OO => `${OO} FPS`,
       keys: "Keys",
-      unboundKey: YY => `${YY} does nothing here`,
-      unboundKeys: YY => `${YY} did nothing`
+      unboundKey: OO => `${OO} does nothing here`,
+      unboundKeys: OO => `${OO} did nothing`
     };
 
-    function Ab(YY) {
+    function cE(OO) {
       let {
-        path: QY
-      } = YY;
-      return (0, xY.jsx)("svg", {
+        path: yO
+      } = OO;
+      return (0, bO.jsx)("svg", {
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, xY.jsx)("path", {
-          d: QY
+        children: (0, bO.jsx)("path", {
+          d: yO
         })
       })
     }
-    const Lb = {
+    const FE = {
       play: "M7 4v16l13-8z",
       pause: "M6 4h4v16H6zm8 0h4v16h-4z",
       fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
     };
 
-    function mb(YY) {
+    function fE(OO) {
       let {
-        label: QY,
-        onClick: bY,
-        children: lY
-      } = YY;
-      return (0, xY.jsx)("button", {
+        label: yO,
+        onClick: EO,
+        children: kO
+      } = OO;
+      return (0, bO.jsx)("button", {
         type: "button",
         className: "brv-button",
-        title: QY,
-        "aria-label": QY,
-        onClick: bY,
-        children: lY
+        title: yO,
+        "aria-label": yO,
+        onClick: EO,
+        children: kO
       })
     }
 
-    function Pb(YY) {
+    function GE(OO) {
       if (!document.fullscreenEnabled) return;
-      (document.fullscreenElement === YY ? document.exitFullscreen() : YY.requestFullscreen()).catch((YY => {
-        console.warn("Couldn't toggle fullscreen.", YY)
+      (document.fullscreenElement === OO ? document.exitFullscreen() : OO.requestFullscreen()).catch((OO => {
+        console.warn("Couldn't toggle fullscreen.", OO)
       }))
     }
 
-    function rb(YY) {
+    function ZE(OO) {
       let {
-        data: QY,
-        className: bY,
-        autoPlay: HY = !1,
-        options: vY,
-        labels: qY = Gb,
-        onController: BY
-      } = YY;
-      const VY = (0, lY.useRef)(null),
-        yY = (0, lY.useRef)(null),
-        pY = (0, lY.useRef)(vY);
-      pY.current = vY;
-      const ZY = (0, lY.useRef)(HY);
-      ZY.current = HY;
-      const fY = (0, lY.useRef)(BY);
-      fY.current = BY;
-      const [CY, oY] = (0, lY.useState)(null), [FY, KY] = (0, lY.useState)(null), [DY, GY] = (0, lY.useState)(!0), AY = () => {
-        GY((YY => !YY))
+        data: yO,
+        className: EO,
+        autoPlay: LO = !1,
+        options: zO,
+        labels: nO = KE,
+        onController: dO
+      } = OO;
+      const BO = (0, kO.useRef)(null),
+        HO = (0, kO.useRef)(null),
+        QO = (0, kO.useRef)(zO);
+      QO.current = zO;
+      const hO = (0, kO.useRef)(LO);
+      hO.current = LO;
+      const VO = (0, kO.useRef)(dO);
+      VO.current = dO;
+      const [tO, gO] = (0, kO.useState)(null), [wO, DO] = (0, kO.useState)(null), [RO, KO] = (0, kO.useState)(!0), cO = () => {
+        KO((OO => !OO))
       };
-      (0, lY.useEffect)((() => {
-        var YY;
-        ! function(YY) {
-          if (null !== YY.getElementById(aQ)) return;
-          const QY = YY.createElement("style");
-          QY.id = aQ, QY.textContent = TQ, YY.head.appendChild(QY)
+      (0, kO.useEffect)((() => {
+        var OO;
+        ! function(OO) {
+          if (null !== OO.getElementById(Py)) return;
+          const yO = OO.createElement("style");
+          yO.id = Py, yO.textContent = Wy, OO.head.appendChild(yO)
         }(document);
-        const bY = new Cb(VY.current, QY, pY.current),
-          lY = bY.subscribe(KY);
-        return oY(bY), null === (YY = fY.current) || void 0 === YY || YY.call(fY, bY), ZY.current && bY.play(), yY.current.focus({
+        const EO = new tE(BO.current, yO, QO.current),
+          kO = EO.subscribe(DO);
+        return gO(EO), null === (OO = VO.current) || void 0 === OO || OO.call(VO, EO), hO.current && EO.play(), HO.current.focus({
           preventScroll: !0
         }), () => {
-          var YY;
-          lY(), bY.destroy(), null === (YY = fY.current) || void 0 === YY || YY.call(fY, null)
+          var OO;
+          kO(), EO.destroy(), null === (OO = VO.current) || void 0 === OO || OO.call(VO, null)
         }
-      }), [QY]);
-      const mY = null !== CY && CY.input.inputRecorded,
-        PY = null === CY || null === FY ? void 0 : CY.chapters.findLast((YY => CY.timeline.toPosition(YY.startMs) <= FY.positionMs));
-      return (0, xY.jsxs)("div", {
-        ref: yY,
-        className: void 0 === bY ? "brv-player" : `brv-player ${bY}`,
+      }), [yO]);
+      const fO = null !== tO && tO.input.inputRecorded,
+        GO = null === tO || null === wO ? void 0 : tO.chapters.findLast((OO => tO.timeline.toPosition(OO.startMs) <= wO.positionMs));
+      return (0, bO.jsxs)("div", {
+        ref: HO,
+        className: void 0 === EO ? "brv-player" : `brv-player ${EO}`,
         tabIndex: 0,
-        onKeyDown: YY => {
-          if (YY.target instanceof HTMLSelectElement) return;
-          if (" " === YY.key && YY.target !== YY.currentTarget && YY.target instanceof HTMLButtonElement) return;
-          const QY = function(YY) {
+        onKeyDown: OO => {
+          if (OO.target instanceof HTMLSelectElement) return;
+          if (" " === OO.key && OO.target !== OO.currentTarget && OO.target instanceof HTMLButtonElement) return;
+          const yO = function(OO) {
             let {
-              key: QY,
-              shiftKey: bY,
-              ctrlKey: lY,
-              metaKey: HY,
-              altKey: vY
-            } = YY;
-            if (lY || HY || vY) return null;
-            const qY = Number(QY) - 1;
-            if (/^[1-9]$/.test(QY) && qY < zY.length) return {
+              key: yO,
+              shiftKey: EO,
+              ctrlKey: kO,
+              metaKey: LO,
+              altKey: zO
+            } = OO;
+            if (kO || LO || zO) return null;
+            const nO = Number(yO) - 1;
+            if (/^[1-9]$/.test(yO) && nO < oO.length) return {
               type: "setSpeed",
-              speed: zY[qY]
+              speed: oO[nO]
             };
-            switch (QY.toLowerCase()) {
+            switch (yO.toLowerCase()) {
               case " ":
               case "k":
                 return {
@@ -2179,11 +2179,11 @@ export const modules = {
                 };
               case "arrowleft":
                 return {
-                  type: "seekBy", deltaMs: bY ? -1e3 : -5e3
+                  type: "seekBy", deltaMs: EO ? -1e3 : -5e3
                 };
               case "arrowright":
                 return {
-                  type: "seekBy", deltaMs: bY ? 1e3 : 5e3
+                  type: "seekBy", deltaMs: EO ? 1e3 : 5e3
                 };
               case "j":
                 return {
@@ -2203,7 +2203,7 @@ export const modules = {
                 };
               case "n":
                 return {
-                  type: "chapter", direction: bY ? -1 : 1
+                  type: "chapter", direction: EO ? -1 : 1
                 };
               case "s":
                 return {
@@ -2220,266 +2220,266 @@ export const modules = {
               default:
                 return null
             }
-          }(YY);
-          null !== QY && null !== CY && null !== FY && (YY.preventDefault(), function(YY, QY, bY, lY) {
-            switch (QY.type) {
+          }(OO);
+          null !== yO && null !== tO && null !== wO && (OO.preventDefault(), function(OO, yO, EO, kO) {
+            switch (yO.type) {
               case "togglePlay":
-                YY.togglePlay();
+                OO.togglePlay();
                 break;
               case "seekBy":
-                YY.seekBy(QY.deltaMs);
+                OO.seekBy(yO.deltaMs);
                 break;
               case "stepFrame":
-                YY.stepFrame(QY.direction);
+                OO.stepFrame(yO.direction);
                 break;
               case "setSpeed":
-                YY.setSpeed(QY.speed);
+                OO.setSpeed(yO.speed);
                 break;
               case "chapter":
-                YY.goToChapter(QY.direction);
+                OO.goToChapter(yO.direction);
                 break;
               case "toggleSkipInactive":
-                YY.setSkipInactive(!bY.skipInactive);
+                OO.setSkipInactive(!EO.skipInactive);
                 break;
               case "toggleFullscreen":
-                Pb(lY.root);
+                GE(kO.root);
                 break;
               case "toggleKeys":
-                lY.toggleKeys()
+                kO.toggleKeys()
             }
-          }(CY, QY, FY, {
-            root: YY.currentTarget,
-            toggleKeys: AY
+          }(tO, yO, wO, {
+            root: OO.currentTarget,
+            toggleKeys: cO
           }))
         },
-        children: [(0, xY.jsxs)("div", {
-          ref: VY,
+        children: [(0, bO.jsxs)("div", {
+          ref: BO,
           className: "brv-viewport",
           onClick: () => {
-            null === CY || void 0 === CY || CY.togglePlay()
+            null === tO || void 0 === tO || tO.togglePlay()
           },
-          children: [null !== FY && null !== FY.notice && (0, xY.jsx)("div", {
+          children: [null !== wO && null !== wO.notice && (0, bO.jsx)("div", {
             className: "brv-overlay",
-            children: qY[FY.notice]
-          }), null !== CY && DY && mY && (0, xY.jsx)(Db, {
-            controller: CY,
-            labels: qY
+            children: nO[wO.notice]
+          }), null !== tO && RO && fO && (0, bO.jsx)(RE, {
+            controller: tO,
+            labels: nO
           })]
-        }), null !== CY && null !== FY && (0, xY.jsxs)(xY.Fragment, {
-          children: [(0, xY.jsx)(LY, {
-            controller: CY,
-            frames: CY.frames,
-            input: CY.input,
-            markers: CY.markers,
-            inactiveRanges: CY.inactiveRanges,
-            videoGaps: CY.videoGaps,
-            labels: qY
-          }), CY.chapters.length > 1 && (0, xY.jsx)("div", {
+        }), null !== tO && null !== wO && (0, bO.jsxs)(bO.Fragment, {
+          children: [(0, bO.jsx)(FO, {
+            controller: tO,
+            frames: tO.frames,
+            input: tO.input,
+            markers: tO.markers,
+            inactiveRanges: tO.inactiveRanges,
+            videoGaps: tO.videoGaps,
+            labels: nO
+          }), tO.chapters.length > 1 && (0, bO.jsx)("div", {
             className: "brv-chapters",
-            children: CY.chapters.map((YY => (0, xY.jsxs)("button", {
+            children: tO.chapters.map((OO => (0, bO.jsxs)("button", {
               type: "button",
-              className: YY === PY ? "brv-chapter brv-chapter-current" : "brv-chapter",
+              className: OO === GO ? "brv-chapter brv-chapter-current" : "brv-chapter",
               onClick: () => {
-                CY.seekToPosition(CY.timeline.toPosition(YY.startMs))
+                tO.seekToPosition(tO.timeline.toPosition(OO.startMs))
               },
-              children: [YY.label, " \xb7 ", eY(YY.endMs - YY.startMs)]
-            }, YY.startMs)))
-          }), (0, xY.jsxs)("div", {
+              children: [OO.label, " \xb7 ", UO(OO.endMs - OO.startMs)]
+            }, OO.startMs)))
+          }), (0, bO.jsxs)("div", {
             className: "brv-controls",
-            children: [(0, xY.jsx)(mb, {
-              label: FY.playing ? qY.pause : qY.play,
+            children: [(0, bO.jsx)(fE, {
+              label: wO.playing ? nO.pause : nO.play,
               onClick: () => {
-                CY.togglePlay()
+                tO.togglePlay()
               },
-              children: (0, xY.jsx)(Ab, {
-                path: FY.playing ? Lb.pause : Lb.play
+              children: (0, bO.jsx)(cE, {
+                path: wO.playing ? FE.pause : FE.play
               })
-            }), (0, xY.jsxs)("span", {
+            }), (0, bO.jsxs)("span", {
               className: "brv-time",
-              children: [eY(FY.positionMs), " / ", eY(FY.durationMs)]
-            }), (0, xY.jsx)("select", {
+              children: [UO(wO.positionMs), " / ", UO(wO.durationMs)]
+            }), (0, bO.jsx)("select", {
               className: "brv-speed",
-              value: FY.speed,
-              title: `${qY.speed} (1-${zY.length})`,
-              "aria-label": qY.speed,
-              onChange: YY => {
-                CY.setSpeed(Number(YY.target.value))
+              value: wO.speed,
+              title: `${nO.speed} (1-${oO.length})`,
+              "aria-label": nO.speed,
+              onChange: OO => {
+                tO.setSpeed(Number(OO.target.value))
               },
-              children: zY.map((YY => (0, xY.jsxs)("option", {
-                value: YY,
-                children: [YY, "x"]
-              }, YY)))
-            }), (0, xY.jsxs)("button", {
+              children: oO.map((OO => (0, bO.jsxs)("option", {
+                value: OO,
+                children: [OO, "x"]
+              }, OO)))
+            }), (0, bO.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": FY.skipInactive,
-              title: `${qY.skipInactive} (S)`,
+              "aria-checked": wO.skipInactive,
+              title: `${nO.skipInactive} (S)`,
               onClick: () => {
-                CY.setSkipInactive(!FY.skipInactive)
+                tO.setSkipInactive(!wO.skipInactive)
               },
-              children: [(0, xY.jsx)("span", {
+              children: [(0, bO.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), qY.skipInactive]
-            }), mY && (0, xY.jsxs)("button", {
+              }), nO.skipInactive]
+            }), fO && (0, bO.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": DY,
-              title: `${qY.keys} (I)`,
-              onClick: AY,
-              children: [(0, xY.jsx)("span", {
+              "aria-checked": RO,
+              title: `${nO.keys} (I)`,
+              onClick: cO,
+              children: [(0, bO.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), qY.keys]
-            }), document.fullscreenEnabled && (0, xY.jsx)(mb, {
-              label: qY.fullscreen,
+              }), nO.keys]
+            }), document.fullscreenEnabled && (0, bO.jsx)(fE, {
+              label: nO.fullscreen,
               onClick: () => {
-                Pb(yY.current)
+                GE(HO.current)
               },
-              children: (0, xY.jsx)(Ab, {
-                path: Lb.fullscreen
+              children: (0, bO.jsx)(cE, {
+                path: FE.fullscreen
               })
             })]
           })]
         })]
       })
     }
-    var jb = bY(7692);
-    const cb = ["bloxd.io", window.location.hostname];
+    var vE = EO(7518);
+    const JE = ["bloxd.io", window.location.hostname];
 
-    function hb(YY) {
+    function pE(OO) {
       let {
-        gameAnalyticsId: QY,
-        recordingId: bY,
-        userContext: HY,
-        autoPlay: vY
-      } = YY;
+        gameAnalyticsId: yO,
+        recordingId: EO,
+        userContext: LO,
+        autoPlay: zO
+      } = OO;
       const {
-        t: qY
-      } = (0, PY.B)(), [BY, VY] = (0, lY.useState)({
+        t: nO
+      } = (0, GO.B)(), [dO, BO] = (0, kO.useState)({
         status: "loading"
-      }), [yY, pY] = (0, lY.useState)(0), ZY = (0, lY.useMemo)((() => function(YY) {
+      }), [HO, QO] = (0, kO.useState)(0), hO = (0, kO.useMemo)((() => function(OO) {
         return {
-          play: YY("studio:replayPlay"),
-          pause: YY("studio:replayPause"),
-          speed: YY("studio:replaySpeed"),
-          skipInactive: YY("studio:replaySkipIdle"),
-          fullscreen: YY("studio:replayFullscreen"),
-          tabHidden: YY("studio:replayTabHidden"),
-          videoFailed: YY("studio:replayVideoFailed"),
-          nothingToShow: YY("studio:replayNothingToShow"),
-          videoGap: YY("studio:replayVideoGap"),
-          error: YY("general:error"),
-          graphicsCrash: YY("studio:replayMarkerGraphicsCrash"),
-          death: YY("studio:replayMarkerDeath"),
-          fps: QY => YY("studio:replayFps", {
-            fps: QY
+          play: OO("studio:replayPlay"),
+          pause: OO("studio:replayPause"),
+          speed: OO("studio:replaySpeed"),
+          skipInactive: OO("studio:replaySkipIdle"),
+          fullscreen: OO("studio:replayFullscreen"),
+          tabHidden: OO("studio:replayTabHidden"),
+          videoFailed: OO("studio:replayVideoFailed"),
+          nothingToShow: OO("studio:replayNothingToShow"),
+          videoGap: OO("studio:replayVideoGap"),
+          error: OO("general:error"),
+          graphicsCrash: OO("studio:replayMarkerGraphicsCrash"),
+          death: OO("studio:replayMarkerDeath"),
+          fps: yO => OO("studio:replayFps", {
+            fps: yO
           }),
-          keys: YY("studio:replayKeys"),
-          unboundKey: QY => YY("studio:replayUnboundKey", {
-            key: QY
+          keys: OO("studio:replayKeys"),
+          unboundKey: yO => OO("studio:replayUnboundKey", {
+            key: yO
           }),
-          unboundKeys: QY => YY("studio:replayUnboundKeys", {
-            keys: QY
+          unboundKeys: yO => OO("studio:replayUnboundKeys", {
+            keys: yO
           })
         }
-      }(qY)), [qY]), fY = (0, lY.useMemo)((() => ({
-        resourceHosts: cb,
-        loadTelemetryChunk: wY.v,
-        refreshUrls: async () => (0, wY.r)(await jb.d.getReplay(HY, QY, bY)),
+      }(nO)), [nO]), VO = (0, kO.useMemo)((() => ({
+        resourceHosts: JE,
+        loadTelemetryChunk: mO.D,
+        refreshUrls: async () => (0, mO.s)(await vE.d.getReplay(LO, yO, EO)),
         segmentUrls: {
-          load: async YY => (await jb.d.getReplaySegmentUrls(HY, QY, bY, YY, [])).videoSegments,
-          maxSequences: gY.e
+          load: async OO => (await vE.d.getReplaySegmentUrls(LO, yO, EO, OO, [])).videoSegments,
+          maxSequences: sO.c
         },
         telemetryUrls: {
-          load: async YY => (await jb.d.getReplaySegmentUrls(HY, QY, bY, [], YY)).telemetrySegments,
-          maxSequences: gY.k
+          load: async OO => (await vE.d.getReplaySegmentUrls(LO, yO, EO, [], OO)).telemetrySegments,
+          maxSequences: sO.i
         }
-      })), [QY, bY]);
-      return (0, lY.useEffect)((() => {
-        let YY = !1;
-        return VY({
+      })), [yO, EO]);
+      return (0, kO.useEffect)((() => {
+        let OO = !1;
+        return BO({
           status: "loading"
-        }), (0, wY.y)({
-          getReplay: () => jb.d.getReplay(HY, QY, bY),
-          loadDomEvents: wY.u,
+        }), (0, mO.E)({
+          getReplay: () => vE.d.getReplay(LO, yO, EO),
+          loadDomEvents: mO.z,
           onPreparing: () => {
-            VY({
+            BO({
               status: "preparing"
             })
           },
-          wait: YY => new Promise((QY => {
-            setTimeout(QY, YY)
+          wait: OO => new Promise((yO => {
+            setTimeout(yO, OO)
           })),
-          isCancelled: () => YY
-        }).then((QY => {
-          if (!YY && null !== QY) {
-            const YY = (0, wY.t)(QY.replay, QY.domEvents, (YY => qY("studio:replayVisit", {
-              number: YY
+          isCancelled: () => OO
+        }).then((yO => {
+          if (!OO && null !== yO) {
+            const OO = (0, mO.w)(yO.replay, yO.domEvents, (OO => nO("studio:replayVisit", {
+              number: OO
             })));
-            VY({
+            BO({
               status: "loaded",
-              value: YY
+              value: OO
             })
           }
-        })).catch((QY => {
-          console.error("Failed to load studio replay", QY), YY || VY({
+        })).catch((yO => {
+          console.error("Failed to load studio replay", yO), OO || BO({
             status: "error",
-            message: (0, wY.n)(QY, qY("studio:replayLoadFailed"))
+            message: (0, mO.k)(yO, nO("studio:replayLoadFailed"))
           })
         })), () => {
-          YY = !0
+          OO = !0
         }
-      }), [QY, bY, yY]), "loading" === BY.status ? (0, xY.jsx)("div", {
+      }), [yO, EO, HO]), "loading" === dO.status ? (0, bO.jsx)("div", {
         className: "StudioReplaysMessage",
-        children: (0, xY.jsx)(jY.d, {})
-      }) : "preparing" === BY.status ? (0, xY.jsxs)("div", {
+        children: (0, bO.jsx)(vO.d, {})
+      }) : "preparing" === dO.status ? (0, bO.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [(0, xY.jsx)(jY.d, {}), qY("studio:replayPreparing")]
-      }) : "error" === BY.status ? (0, xY.jsxs)("div", {
+        children: [(0, bO.jsx)(vO.d, {}), nO("studio:replayPreparing")]
+      }) : "error" === dO.status ? (0, bO.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [BY.message, (0, xY.jsx)(cY.Y, {
+        children: [dO.message, (0, bO.jsx)(JO.X, {
           onClick: () => {
-            pY((YY => YY + 1))
+            QO((OO => OO + 1))
           },
-          children: qY("general:tryAgain")
+          children: nO("general:tryAgain")
         })]
-      }) : (0, xY.jsx)(rb, {
+      }) : (0, bO.jsx)(ZE, {
         className: "StudioReplayPlayer",
-        data: BY.value,
-        labels: ZY,
-        options: fY,
-        autoPlay: vY || yY > 0
+        data: dO.value,
+        labels: hO,
+        options: VO,
+        autoPlay: zO || HO > 0
       })
     }
 
-    function wb(YY) {
+    function mE(OO) {
       let {
-        onPlay: QY
-      } = YY;
+        onPlay: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, PY.B)();
-      return (0, xY.jsx)("button", {
+        t: EO
+      } = (0, GO.B)();
+      return (0, bO.jsx)("button", {
         type: "button",
         className: "StudioReplayPlaceholder",
-        "aria-label": bY("general:play"),
-        onClick: QY,
-        children: (0, xY.jsx)("span", {
+        "aria-label": EO("general:play"),
+        onClick: yO,
+        children: (0, bO.jsx)("span", {
           className: "StudioReplayPlaceholderPlay",
-          children: (0, xY.jsx)(hY.e, {
+          children: (0, bO.jsx)(pO.c, {
             name: "play"
           })
         })
       })
     }
-    var db = bY(1587);
-    const gb = wY.N.replay,
-      zb = wY.N.filters,
-      ib = wY.N.endedAt,
-      ub = {
+    var jE = EO(1431);
+    const sE = mO.Q.replay,
+      oE = mO.Q.filters,
+      iE = mO.Q.endedAt,
+      lE = {
         newPlayers: "studio:replaysFilterNewPlayers",
         quickQuits: "studio:replaysFilterQuickQuits",
         neverMoved: "studio:replaysFilterNeverMoved",
@@ -2490,7 +2490,7 @@ export const modules = {
         chromebooks: "studio:replaysFilterChromebooks",
         errors: "studio:replaysFilterErrors"
       },
-      Ob = {
+      TE = {
         mobile: "studio:replayTagMobile",
         tablet: "studio:replayTagTablet",
         chromebook: "studio:replayTagChromebook",
@@ -2503,206 +2503,206 @@ export const modules = {
         error: "studio:replayTagError"
       };
 
-    function Wb(YY) {
+    function uE(OO) {
       let {
-        item: QY,
-        selected: bY,
-        onSelect: lY
-      } = YY;
+        item: yO,
+        selected: EO,
+        onSelect: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, PY.B)(), qY = (0, wY.q)(QY);
-      return (0, xY.jsxs)("button", {
+        t: LO
+      } = (0, GO.B)(), nO = (0, mO.o)(yO);
+      return (0, bO.jsxs)("button", {
         type: "button",
-        className: vY()("StudioReplayListItem", {
-          StudioReplayListItemSelected: bY
+        className: zO()("StudioReplayListItem", {
+          StudioReplayListItemSelected: EO
         }),
-        onClick: lY,
-        children: [(0, xY.jsxs)("div", {
+        onClick: kO,
+        children: [(0, bO.jsxs)("div", {
           className: "StudioReplayListItemTop",
-          children: [(0, xY.jsx)("span", {
-            children: (0, wY.m)(QY.startedAtMs)
-          }), (0, xY.jsx)("span", {
+          children: [(0, bO.jsx)("span", {
+            children: (0, mO.j)(yO.startedAtMs)
+          }), (0, bO.jsx)("span", {
             className: "StudioReplayListItemDuration",
-            children: eY(QY.inGameDurationMs)
+            children: UO(yO.inGameDurationMs)
           })]
-        }), qY.length > 0 && (0, xY.jsx)("div", {
+        }), nO.length > 0 && (0, bO.jsx)("div", {
           className: "StudioReplayListItemTags",
-          children: qY.map((YY => (0, xY.jsx)("span", {
-            className: vY()("StudioReplayTag", `StudioReplayTag-${YY}`),
-            children: HY(Ob[YY])
-          }, YY)))
+          children: nO.map((OO => (0, bO.jsx)("span", {
+            className: zO()("StudioReplayTag", `StudioReplayTag-${OO}`),
+            children: LO(TE[OO])
+          }, OO)))
         })]
       })
     }
 
-    function tb(YY) {
+    function qE(OO) {
       let {
-        gameAnalyticsId: QY,
-        userContext: bY,
-        availability: lY
-      } = YY;
+        gameAnalyticsId: yO,
+        userContext: EO,
+        availability: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, PY.B)();
-      return "on" === lY ? (0, xY.jsx)(Eb, {
-        gameAnalyticsId: QY,
-        userContext: bY
-      }) : "failed" === lY ? (0, xY.jsxs)("div", {
+        t: LO
+      } = (0, GO.B)();
+      return "on" === kO ? (0, bO.jsx)(xE, {
+        gameAnalyticsId: yO,
+        userContext: EO
+      }) : "failed" === kO ? (0, bO.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, xY.jsx)(hY.e, {
+        children: [(0, bO.jsx)(pO.c, {
           name: "face-dizzy"
-        }), HY("studio:replaysStartFailed"), (0, xY.jsx)(cY.Y, {
+        }), LO("studio:replaysStartFailed"), (0, bO.jsx)(JO.X, {
           onClick: () => {
-            mY.d.startNow()
+            fO.c.startNow()
           },
-          children: HY("general:tryAgain")
+          children: LO("general:tryAgain")
         })]
-      }) : (0, xY.jsx)("div", {
+      }) : (0, bO.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, xY.jsx)(jY.d, {})
+        children: (0, bO.jsx)(vO.d, {})
       })
     }
 
-    function Eb(YY) {
-      var QY, bY;
+    function xE(OO) {
+      var yO, EO;
       let {
-        gameAnalyticsId: HY,
-        userContext: qY
-      } = YY;
+        gameAnalyticsId: LO,
+        userContext: nO
+      } = OO;
       const {
-        t: BY
-      } = (0, PY.B)(), VY = function(YY, QY) {
+        t: dO
+      } = (0, GO.B)(), BO = function(OO, yO) {
         const {
-          t: bY
-        } = (0, PY.B)(), [HY, vY] = (0, lY.useState)({
+          t: EO
+        } = (0, GO.B)(), [LO, zO] = (0, kO.useState)({
           status: "loading"
         });
-        return (0, lY.useEffect)((() => {
-          let lY = !1;
-          return vY({
+        return (0, kO.useEffect)((() => {
+          let kO = !1;
+          return zO({
             status: "loading"
-          }), jb.d.listReplays(QY, YY).then((YY => {
-            lY || vY({
+          }), vE.d.listReplays(yO, OO).then((OO => {
+            kO || zO({
               status: "loaded",
-              value: YY
+              value: OO
             })
-          })).catch((YY => {
-            console.error("Failed to list studio replays", YY), lY || vY({
+          })).catch((OO => {
+            console.error("Failed to list studio replays", OO), kO || zO({
               status: "error",
-              message: (0, wY.n)(YY, bY("studio:replaysLoadFailed"))
+              message: (0, mO.k)(OO, EO("studio:replaysLoadFailed"))
             })
           })), () => {
-            lY = !0
+            kO = !0
           }
-        }), [YY]), HY
-      }(HY, qY), [yY, pY] = (0, rY.n)(), ZY = (0, wY.I)(yY.get(zb)), fY = (0, wY.E)(yY.get(ib)), CY = yY.get(gb), oY = "loaded" === VY.status ? (0, wY.e)(VY.value.recordings, ZY, fY) : [], FY = "loaded" === VY.status ? (0, wY.Q)(VY.value.recordings, oY, CY) : [], KY = null !== (QY = null !== CY && void 0 !== CY ? CY : null === (bY = FY[0]) || void 0 === bY ? void 0 : bY.recordingId) && void 0 !== QY ? QY : null, [eY, DY] = (0, lY.useState)(CY), [GY, AY] = (0, lY.useState)(!1), LY = (0, lY.useRef)(null), mY = (0, lY.useRef)(null !== CY), gY = (0, lY.useRef)(null);
+        }), [OO]), LO
+      }(LO, nO), [HO, QO] = (0, ZO.n)(), hO = (0, mO.M)(HO.get(oE)), VO = (0, mO.I)(HO.get(iE)), tO = HO.get(sE), gO = "loaded" === BO.status ? (0, mO.b)(BO.value.recordings, hO, VO) : [], wO = "loaded" === BO.status ? (0, mO.T)(BO.value.recordings, gO, tO) : [], DO = null !== (yO = null !== tO && void 0 !== tO ? tO : null === (EO = wO[0]) || void 0 === EO ? void 0 : EO.recordingId) && void 0 !== yO ? yO : null, [UO, RO] = (0, kO.useState)(tO), [KO, cO] = (0, kO.useState)(!1), FO = (0, kO.useRef)(null), fO = (0, kO.useRef)(null !== tO), sO = (0, kO.useRef)(null);
 
-      function zY(YY) {
-        YY === eY && YY === KY || (gY.current = null, mY.current = !0, AY(!0), DY(YY), pY((QY => {
-          (0, rY.i)(QY, gb, YY)
+      function oO(OO) {
+        OO === UO && OO === DO || (sO.current = null, fO.current = !0, cO(!0), RO(OO), QO((yO => {
+          (0, ZO.h)(yO, sE, OO)
         }), {
           push: !0
         }))
       }
 
-      function iY(YY) {
-        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        KY !== eY && (gY.current = KY), pY((bY => {
-          (0, rY.i)(bY, gb, KY), (0, rY.i)(bY, zb, (0, wY.j)(YY)), QY && (0, rY.i)(bY, ib, null)
+      function iO(OO) {
+        let yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        DO !== UO && (sO.current = DO), QO((EO => {
+          (0, ZO.h)(EO, sE, DO), (0, ZO.h)(EO, oE, (0, mO.f)(OO)), yO && (0, ZO.h)(EO, iE, null)
         }))
       }
-      if ((0, lY.useEffect)((() => {
-          null !== CY && CY !== gY.current && DY(CY)
-        }), [CY]), (0, lY.useEffect)((() => {
-          mY.current && null !== LY.current && (mY.current = !1, LY.current.scrollIntoView({
+      if ((0, kO.useEffect)((() => {
+          null !== tO && tO !== sO.current && RO(tO)
+        }), [tO]), (0, kO.useEffect)((() => {
+          fO.current && null !== FO.current && (fO.current = !1, FO.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           }))
-        }), [eY, VY.status]), "loading" === VY.status) return (0, xY.jsx)("div", {
+        }), [UO, BO.status]), "loading" === BO.status) return (0, bO.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, xY.jsx)(jY.d, {})
+        children: (0, bO.jsx)(vO.d, {})
       });
-      if ("error" === VY.status) return (0, xY.jsxs)("div", {
+      if ("error" === BO.status) return (0, bO.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, xY.jsx)(hY.e, {
+        children: [(0, bO.jsx)(pO.c, {
           name: "face-dizzy"
-        }), VY.message]
+        }), BO.message]
       });
       const {
-        recordings: uY,
-        dailyQuota: OY
-      } = VY.value;
-      if (0 === uY.length) return (0, xY.jsxs)("div", {
+        recordings: lO,
+        dailyQuota: TO
+      } = BO.value;
+      if (0 === lO.length) return (0, bO.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, xY.jsx)(hY.e, {
+        children: [(0, bO.jsx)(pO.c, {
           name: "video"
-        }), BY(0 === OY ? "studio:replaysOff" : "studio:replaysEmpty")]
+        }), dO(0 === TO ? "studio:replaysOff" : "studio:replaysEmpty")]
       });
-      const WY = wY.L.filter((YY => uY.some((QY => (0, wY.A)(QY, YY))))),
-        tY = KY !== eY;
-      return (0, xY.jsxs)("div", {
+      const uO = mO.O.filter((OO => lO.some((yO => (0, mO.H)(yO, OO))))),
+        qO = DO !== UO;
+      return (0, bO.jsxs)("div", {
         className: "StudioReplaysTab",
-        children: [(0, xY.jsxs)("div", {
+        children: [(0, bO.jsxs)("div", {
           className: "StudioReplaysToolbar",
-          children: [null !== fY && (0, xY.jsxs)(cY.Y, {
+          children: [null !== VO && (0, bO.jsxs)(JO.X, {
             active: !0,
             onClick: () => {
-              iY(ZY, !0)
+              iO(hO, !0)
             },
-            children: [BY("studio:replaysFilterEndedAt", {
-              minutes: (0, dY.B)(fY.minute, fY.orLonger ? fY.minute : 1 / 0)
-            }), (0, xY.jsx)(hY.e, {
+            children: [dO("studio:replaysFilterEndedAt", {
+              minutes: (0, jO.A)(VO.minute, VO.orLonger ? VO.minute : 1 / 0)
+            }), (0, bO.jsx)(pO.c, {
               name: "xmark"
             })]
-          }), WY.map((YY => (0, xY.jsx)(cY.Y, {
-            active: ZY.includes(YY),
+          }), uO.map((OO => (0, bO.jsx)(JO.X, {
+            active: hO.includes(OO),
             onClick: () => {
-              ! function(YY) {
-                iY(ZY.includes(YY) ? ZY.filter((QY => QY !== YY)) : [...ZY, YY])
-              }(YY)
+              ! function(OO) {
+                iO(hO.includes(OO) ? hO.filter((yO => yO !== OO)) : [...hO, OO])
+              }(OO)
             },
-            children: BY(ub[YY])
-          }, YY))), OY > 0 && (0, xY.jsx)("span", {
+            children: dO(lE[OO])
+          }, OO))), TO > 0 && (0, bO.jsx)("span", {
             className: "StudioReplaysQuota",
-            children: BY("studio:replaysQuota", {
-              count: OY
+            children: dO("studio:replaysQuota", {
+              count: TO
             })
           })]
-        }), (0, xY.jsxs)("div", {
+        }), (0, bO.jsxs)("div", {
           className: "StudioReplaysBody",
-          children: [(0, xY.jsxs)("div", {
+          children: [(0, bO.jsxs)("div", {
             className: "StudioReplaysList",
-            children: [0 === oY.length && (0, xY.jsxs)("div", {
+            children: [0 === gO.length && (0, bO.jsxs)("div", {
               className: "StudioReplaysListEmpty",
-              children: [BY("studio:replaysNoMatch"), (0, xY.jsx)(cY.Y, {
+              children: [dO("studio:replaysNoMatch"), (0, bO.jsx)(JO.X, {
                 onClick: () => {
-                  iY([], !0)
+                  iO([], !0)
                 },
-                children: BY("studio:replaysClearFilters")
+                children: dO("studio:replaysClearFilters")
               })]
-            }), FY.map((YY => (0, xY.jsx)(Wb, {
-              item: YY,
-              selected: YY.recordingId === KY,
+            }), wO.map((OO => (0, bO.jsx)(uE, {
+              item: OO,
+              selected: OO.recordingId === DO,
               onSelect: () => {
-                zY(YY.recordingId)
+                oO(OO.recordingId)
               }
-            }, YY.recordingId)))]
-          }), null !== KY && (0, xY.jsxs)(db.c, {
+            }, OO.recordingId)))]
+          }), null !== DO && (0, bO.jsxs)(jE.b, {
             level: 2,
             surface: "page",
-            ref: LY,
-            className: vY()("StudioReplayViewer", {
-              StudioReplayViewerWaiting: tY
+            ref: FO,
+            className: zO()("StudioReplayViewer", {
+              StudioReplayViewerWaiting: qO
             }),
-            children: [!tY && (0, xY.jsx)(hb, {
-              gameAnalyticsId: HY,
-              recordingId: KY,
-              userContext: qY,
-              autoPlay: GY
-            }, KY), tY && (0, xY.jsx)(wb, {
+            children: [!qO && (0, bO.jsx)(pE, {
+              gameAnalyticsId: LO,
+              recordingId: DO,
+              userContext: nO,
+              autoPlay: KO
+            }, DO), qO && (0, bO.jsx)(mE, {
               onPlay: () => {
-                zY(KY)
+                oO(DO)
               }
             })]
           })]
@@ -2712,4 +2712,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

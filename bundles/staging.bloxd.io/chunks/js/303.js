@@ -1,92 +1,92 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  41272: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => pY,
-      c: () => fY,
-      f: () => ZY
+  40950: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => QO,
+      f: () => VO,
+      i: () => hO
     });
-    var lY = bY(4343);
+    var kO = EO(4230);
 
-    function HY(YY) {
-      return Number.isInteger(YY) && YY > 0 && YY <= lY.t
+    function LO(OO) {
+      return Number.isInteger(OO) && OO > 0 && OO <= kO.o
     }
 
-    function vY(YY, QY, bY, vY) {
-      const VY = (0, lY.mb)(QY);
-      return void 0 === QY.reward || vY && HY(QY.reward) || VY.push(`reward must be an integer 1-${lY.t}, in a set with a reward`), (0, lY.gb)(YY) || VY.push(`id must match ${lY.h} and not be a prototype key`), QY.progress && (Object.hasOwn(bY, QY.progress.counter) || VY.push(`progress counter "${QY.progress.counter}" is not declared`), (0, lY.ib)(QY.progress.target, lY.C) || VY.push(`progress target must be an integer ${lY.C}-${lY.r}`)), void 0 === QY.xp || Number.isInteger(QY.xp) && QY.xp > 0 && QY.xp <= lY.w || VY.push(`xp must be an integer 1-${lY.w}`), void 0 === QY.category || lY.c.includes(QY.category) || VY.push(`category must be one of ${lY.c.join(", ")}`), void 0 !== QY.addedAt && Number.isNaN(Date.parse(QY.addedAt)) && VY.push("addedAt must be an ISO date"), BY(QY.retiresAt) || VY.push(qY), VY.map((QY => `${YY}: ${QY}`))
+    function zO(OO, yO, EO, zO) {
+      const BO = (0, kO.ob)(yO);
+      return void 0 === yO.reward || zO && LO(yO.reward) || BO.push(`reward must be an integer 1-${kO.o}, in a set with a reward`), (0, kO.lb)(OO) || BO.push(`id must match ${kO.f} and not be a prototype key`), yO.progress && (Object.hasOwn(EO, yO.progress.counter) || BO.push(`progress counter "${yO.progress.counter}" is not declared`), (0, kO.nb)(yO.progress.target, kO.G) || BO.push(`progress target must be an integer ${kO.G}-${kO.n}`)), void 0 === yO.xp || Number.isInteger(yO.xp) && yO.xp > 0 && yO.xp <= kO.w || BO.push(`xp must be an integer 1-${kO.w}`), void 0 === yO.category || kO.c.includes(yO.category) || BO.push(`category must be one of ${kO.c.join(", ")}`), void 0 !== yO.addedAt && Number.isNaN(Date.parse(yO.addedAt)) && BO.push("addedAt must be an ISO date"), dO(yO.retiresAt) || BO.push(nO), BO.map((yO => `${OO}: ${yO}`))
     }
-    const qY = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const nO = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function BY(YY) {
-      return void 0 === YY || /(Z|[+-]\d\d:\d\d)$/.test(YY) && !Number.isNaN(Date.parse(YY))
+    function dO(OO) {
+      return void 0 === OO || /(Z|[+-]\d\d:\d\d)$/.test(OO) && !Number.isNaN(Date.parse(OO))
     }
 
-    function VY(YY, QY) {
-      return void 0 === QY || void 0 !== YY.retiresAt && Date.parse(YY.retiresAt) <= Date.parse(QY) ? YY : {
-        ...YY,
-        retiresAt: QY
+    function BO(OO, yO) {
+      return void 0 === yO || void 0 !== OO.retiresAt && Date.parse(OO.retiresAt) <= Date.parse(yO) ? OO : {
+        ...OO,
+        retiresAt: yO
       }
     }
-    const yY = function(YY) {
-        var QY, bY, yY, pY, ZY;
-        const fY = null !== (QY = YY.counters) && void 0 !== QY ? QY : {},
-          CY = function(YY) {
-            const QY = [],
-              bY = YY.scope === lY.bb;
-            (0, lY.gb)(YY.scope) || QY.push(`scope must match ${lY.h} and not be a prototype key`), bY !== (YY.games === lY.z) ? QY.push(`games is "${lY.z}" exactly for the ${lY.bb} set`) : 0 === YY.games.length && QY.push("games must list at least one analytics id"), Number.isNaN(Date.parse(YY.launchedAt)) && QY.push("launchedAt must be an ISO date"), BY(YY.retiresAt) || QY.push(qY), void 0 === YY.killsPerVictim || Number.isInteger(YY.killsPerVictim) && YY.killsPerVictim > 0 || QY.push("killsPerVictim must be a positive integer");
+    const HO = function(OO) {
+        var yO, EO, HO, QO, hO;
+        const VO = null !== (yO = OO.counters) && void 0 !== yO ? yO : {},
+          tO = function(OO) {
+            const yO = [],
+              EO = OO.scope === kO.ib;
+            (0, kO.lb)(OO.scope) || yO.push(`scope must match ${kO.f} and not be a prototype key`), EO !== (OO.games === kO.A) ? yO.push(`games is "${kO.A}" exactly for the ${kO.ib} set`) : 0 === OO.games.length && yO.push("games must list at least one analytics id"), Number.isNaN(Date.parse(OO.launchedAt)) && yO.push("launchedAt must be an ISO date"), dO(OO.retiresAt) || yO.push(nO), void 0 === OO.killsPerVictim || Number.isInteger(OO.killsPerVictim) && OO.killsPerVictim > 0 || yO.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: HY = null
-            } = YY;
-            null === HY || Number.isInteger(HY) && HY > 0 || QY.push("seedVersion must be a positive integer");
-            for (const vY in YY.counters) {
-              (0, lY.gb)(vY) || QY.push(`counter ${vY} must match ${lY.h} and not be a prototype key`);
+              seedVersion: LO = null
+            } = OO;
+            null === LO || Number.isInteger(LO) && LO > 0 || yO.push("seedVersion must be a positive integer");
+            for (const zO in OO.counters) {
+              (0, kO.lb)(zO) || yO.push(`counter ${zO} must match ${kO.f} and not be a prototype key`);
               const {
-                kind: HY = "sum",
-                mirrorsStat: qY,
-                mirrorsMatch: BY,
-                maxPerMinute: VY,
-                counts: yY,
-                skipsCreative: pY,
-                showsMaxPerMinute: ZY
-              } = YY.counters[vY];
-              pY && !bY && QY.push(`counter ${vY}: only the ${lY.bb} set's counters skip creative (achievementsPlugin)`), "derived" !== HY || bY && lY.B.includes(vY) || QY.push(`counter ${vY}: only the ${lY.bb} set has derived counters, named ${lY.B.join(", ")}`), void 0 === qY || !bY && "derived" !== HY && 0 !== qY.length || QY.push(`counter ${vY}: only a game set's stored counters mirror a stat`), void 0 === BY || !bY && "sum" === HY && "won" === BY === ("matchResults" === yY) || QY.push(`counter ${vY}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === VY ? bY && "sum" === HY : "sum" !== HY || !(Number.isInteger(VY) && VY > 0)) && QY.push(`counter ${vY}: the ${lY.bb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), ZY && void 0 === VY && QY.push(`counter ${vY}: only a counter with a maxPerMinute shows it`), void 0 !== yY && "sum" !== HY && QY.push(`counter ${vY}: only a "sum" counter counts events`)
+                kind: LO = "sum",
+                mirrorsStat: nO,
+                mirrorsMatch: dO,
+                maxPerMinute: BO,
+                counts: HO,
+                skipsCreative: QO,
+                showsMaxPerMinute: hO
+              } = OO.counters[zO];
+              QO && !EO && yO.push(`counter ${zO}: only the ${kO.ib} set's counters skip creative (achievementsPlugin)`), "derived" !== LO || EO && kO.D.includes(zO) || yO.push(`counter ${zO}: only the ${kO.ib} set has derived counters, named ${kO.D.join(", ")}`), void 0 === nO || !EO && "derived" !== LO && 0 !== nO.length || yO.push(`counter ${zO}: only a game set's stored counters mirror a stat`), void 0 === dO || !EO && "sum" === LO && "won" === dO === ("matchResults" === HO) || yO.push(`counter ${zO}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === BO ? EO && "sum" === LO : "sum" !== LO || !(Number.isInteger(BO) && BO > 0)) && yO.push(`counter ${zO}: the ${kO.ib} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), hO && void 0 === BO && yO.push(`counter ${zO}: only a counter with a maxPerMinute shows it`), void 0 !== HO && "sum" !== LO && yO.push(`counter ${zO}: only a "sum" counter counts events`)
             }
-            return QY
-          }(YY),
-          oY = null !== (bY = YY.reward) && void 0 !== bY ? bY : null,
-          FY = oY && function(YY, QY) {
-            return !QY && lY.u.includes(YY.currency) && lY.g.every((QY => {
-              var bY;
-              return HY(null === (bY = YY.byDifficulty) || void 0 === bY ? void 0 : bY[QY])
+            return yO
+          }(OO),
+          gO = null !== (EO = OO.reward) && void 0 !== EO ? EO : null,
+          wO = gO && function(OO, yO) {
+            return !yO && kO.s.includes(OO.currency) && kO.e.every((yO => {
+              var EO;
+              return LO(null === (EO = OO.byDifficulty) || void 0 === EO ? void 0 : EO[yO])
             }))
-          }(oY, YY.scope === lY.bb) ? oY : null;
-        null !== oY && null === FY && CY.push(`reward: only a game set pays one, in a known currency, an integer 1-${lY.t} for each difficulty`);
-        const xY = BY(YY.retiresAt) ? YY.retiresAt : void 0,
-          KY = {};
-        for (const lY in YY.achievements) {
-          const QY = vY(lY, YY.achievements[lY], fY, null !== oY);
-          0 === QY.length && (KY[lY] = VY(YY.achievements[lY], xY)), CY.push(...QY)
+          }(gO, OO.scope === kO.ib) ? gO : null;
+        null !== gO && null === wO && tO.push(`reward: only a game set pays one, in a known currency, an integer 1-${kO.o} for each difficulty`);
+        const bO = dO(OO.retiresAt) ? OO.retiresAt : void 0,
+          DO = {};
+        for (const kO in OO.achievements) {
+          const yO = zO(kO, OO.achievements[kO], VO, null !== gO);
+          0 === yO.length && (DO[kO] = BO(OO.achievements[kO], bO)), tO.push(...yO)
         }
-        if (CY.length > 0) {
-          const QY = `Invalid achievement set "${YY.scope}":\n${CY.join("\n")}`;
-          0, console.error(QY)
+        if (tO.length > 0) {
+          const yO = `Invalid achievement set "${OO.scope}":\n${tO.join("\n")}`;
+          0, console.error(yO)
         }
         return {
-          scope: YY.scope,
-          games: YY.games,
-          earnIn: null !== (yY = YY.earnIn) && void 0 !== yY ? yY : "publicLobbies",
-          seedVersion: null !== (pY = YY.seedVersion) && void 0 !== pY ? pY : null,
-          killsPerVictim: null !== (ZY = YY.killsPerVictim) && void 0 !== ZY ? ZY : 3,
-          reward: FY,
-          launchedAt: YY.launchedAt,
-          counters: fY,
-          achievements: KY
+          scope: OO.scope,
+          games: OO.games,
+          earnIn: null !== (HO = OO.earnIn) && void 0 !== HO ? HO : "publicLobbies",
+          seedVersion: null !== (QO = OO.seedVersion) && void 0 !== QO ? QO : null,
+          killsPerVictim: null !== (hO = OO.killsPerVictim) && void 0 !== hO ? hO : 3,
+          reward: wO,
+          launchedAt: OO.launchedAt,
+          counters: VO,
+          achievements: DO
         }
       }({
-        scope: lY.bb,
-        games: lY.z,
+        scope: kO.ib,
+        games: kO.A,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,62 +683,62 @@ export const modules = {
           }
         }
       }),
-      pY = [{
-        set: yY
+      QO = [{
+        set: HO
       }],
-      ZY = pY.map((YY => {
+      hO = QO.map((OO => {
         let {
-          set: QY
-        } = YY;
-        return QY.scope
+          set: yO
+        } = OO;
+        return yO.scope
       }));
 
-    function fY(YY, QY) {
-      var bY;
-      let lY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const HY = null === (bY = pY.find((QY => QY.set.scope === YY))) || void 0 === bY ? void 0 : bY.set;
-      return void 0 !== HY && Object.hasOwn("achievement" === lY ? HY.achievements : HY.counters, QY)
+    function VO(OO, yO) {
+      var EO;
+      let kO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const LO = null === (EO = QO.find((yO => yO.set.scope === OO))) || void 0 === EO ? void 0 : EO.set;
+      return void 0 !== LO && Object.hasOwn("achievement" === kO ? LO.achievements : LO.counters, yO)
     }
   },
-  41301: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => HY,
-      e: () => oY,
-      f: () => ZY
+  40977: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => LO,
+      f: () => gO,
+      j: () => hO
     });
-    var lY = bY(38588);
-    const HY = !1,
-      vY = 12e3,
-      qY = 101,
-      BY = lY.b,
-      VY = (() => {
-        const YY = (vY / 1e3) ** (1 / (qY - 2)),
-          QY = 1e3 / BY,
-          bY = [0, 0];
-        for (let lY = 2; lY <= qY; lY++) bY.push(bY[lY - 1] + Math.round(QY * YY ** (lY - 2)) * BY);
-        return bY
+    var kO = EO(38300);
+    const LO = !1,
+      zO = 12e3,
+      nO = 101,
+      dO = kO.d,
+      BO = (() => {
+        const OO = (zO / 1e3) ** (1 / (nO - 2)),
+          yO = 1e3 / dO,
+          EO = [0, 0];
+        for (let kO = 2; kO <= nO; kO++) EO.push(EO[kO - 1] + Math.round(yO * OO ** (kO - 2)) * dO);
+        return EO
       })();
 
-    function yY(YY) {
-      return YY < qY ? VY[YY + 1] - VY[YY] : vY
+    function HO(OO) {
+      return OO < nO ? BO[OO + 1] - BO[OO] : zO
     }
 
-    function pY(YY) {
-      return YY <= qY ? VY[Math.max(YY, 1)] : VY[qY] + (YY - qY) * vY
+    function QO(OO) {
+      return OO <= nO ? BO[Math.max(OO, 1)] : BO[nO] + (OO - nO) * zO
     }
 
-    function ZY(YY) {
-      let QY;
-      if (YY >= VY[qY]) QY = qY + Math.floor((YY - VY[qY]) / vY);
+    function hO(OO) {
+      let yO;
+      if (OO >= BO[nO]) yO = nO + Math.floor((OO - BO[nO]) / zO);
       else
-        for (QY = 1; VY[QY + 1] <= YY;) QY++;
+        for (yO = 1; BO[yO + 1] <= OO;) yO++;
       return {
-        level: QY,
-        xpIntoLevel: YY - pY(QY),
-        xpForNextLevel: yY(QY)
+        level: yO,
+        xpIntoLevel: OO - QO(yO),
+        xpForNextLevel: HO(yO)
       }
     }
-    const fY = [
+    const VO = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -748,7 +748,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      CY = {
+      tO = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -759,126 +759,126 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function oY(YY) {
-      return CY[function(YY) {
-        var QY;
-        return (null !== (QY = fY.findLast((QY => {
-          let [, bY] = QY;
-          return YY >= bY
-        }))) && void 0 !== QY ? QY : fY[0])[0]
-      }(YY)]
+    function gO(OO) {
+      return tO[function(OO) {
+        var yO;
+        return (null !== (yO = VO.findLast((yO => {
+          let [, EO] = yO;
+          return OO >= EO
+        }))) && void 0 !== yO ? yO : VO[0])[0]
+      }(OO)]
     }
   },
-  41285: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => VY,
-      f: () => BY,
-      i: () => fY,
-      j: () => yY,
-      m: () => CY
+  40964: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => BO,
+      d: () => dO,
+      e: () => VO,
+      g: () => HO,
+      h: () => tO
     });
-    var lY = bY(139),
-      HY = bY(4334),
-      vY = bY(4343),
-      qY = bY(4326);
-    const BY = 3,
-      VY = 64,
-      yY = 20,
-      pY = 64,
-      ZY = 1;
+    var kO = EO(118),
+      LO = EO(4226),
+      zO = EO(4230),
+      nO = EO(4221);
+    const dO = 3,
+      BO = 64,
+      HO = 20,
+      QO = 64,
+      hO = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function fY() {
+    function VO() {
       return {
-        unlocks: (0, lY.h)(),
-        claims: (0, lY.h)(),
-        counters: (0, lY.h)(),
+        unlocks: (0, kO.k)(),
+        claims: (0, kO.k)(),
+        counters: (0, kO.k)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, lY.h)(),
-        companions: (0, lY.h)(),
+        seeds: (0, kO.k)(),
+        companions: (0, kO.k)(),
         announcedOutOfGame: [],
-        schema: ZY,
-        unknownFields: (0, lY.h)()
+        schema: hO,
+        unknownFields: (0, kO.k)()
       }
     }
 
-    function CY(YY) {
-      const QY = new Set(YY.filter((YY => {
-          var QY;
-          return "string" === typeof YY && (null === (QY = (0, HY.l)(YY)) || void 0 === QY ? void 0 : QY.scope) === vY.bb
+    function tO(OO) {
+      const yO = new Set(OO.filter((OO => {
+          var yO;
+          return "string" === typeof OO && (null === (yO = (0, LO.e)(OO)) || void 0 === yO ? void 0 : yO.scope) === zO.ib
         }))),
-        bY = qY.f.filter((YY => QY.has(YY)));
-      return [...new Set([...bY, ...QY])].slice(0, pY)
+        EO = nO.g.filter((OO => yO.has(OO)));
+      return [...new Set([...EO, ...yO])].slice(0, QO)
     }
   },
-  41265: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => qY,
-      f: () => BY
+  40942: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => nO,
+      f: () => dO
     });
-    var lY = bY(4334),
-      HY = bY(4343),
-      vY = bY(41272);
-    class qY {
-      constructor(YY) {
-        this.sets = YY, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const QY = YY.filter((YY => YY.games === HY.z));
-        if (1 !== QY.length) throw new Error(`Expected one global achievement set, got ${QY.length}`);
-        this.globalSet = QY[0];
-        for (const bY of YY) this.add(bY);
-        for (const bY of this.setsByGame.values()) bY.sort(((YY, QY) => YY.games.length - QY.games.length))
+    var kO = EO(4226),
+      LO = EO(4230),
+      zO = EO(40950);
+    class nO {
+      constructor(OO) {
+        this.sets = OO, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const yO = OO.filter((OO => OO.games === LO.A));
+        if (1 !== yO.length) throw new Error(`Expected one global achievement set, got ${yO.length}`);
+        this.globalSet = yO[0];
+        for (const EO of OO) this.add(EO);
+        for (const EO of this.setsByGame.values()) EO.sort(((OO, yO) => OO.games.length - yO.games.length))
       }
-      add(YY) {
-        if (this.setByScope.has(YY.scope) || (0, lY.i)(YY.scope)) throw new Error(`Achievement set scope ${YY.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(YY.scope, YY), YY.games !== HY.z)
-          for (const bY of YY.games) {
-            var QY;
-            const lY = null !== (QY = this.setsByGame.get(bY)) && void 0 !== QY ? QY : [];
-            lY.push(YY), this.setsByGame.set(bY, lY)
+      add(OO) {
+        if (this.setByScope.has(OO.scope) || (0, kO.d)(OO.scope)) throw new Error(`Achievement set scope ${OO.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(OO.scope, OO), OO.games !== LO.A)
+          for (const EO of OO.games) {
+            var yO;
+            const kO = null !== (yO = this.setsByGame.get(EO)) && void 0 !== yO ? yO : [];
+            kO.push(OO), this.setsByGame.set(EO, kO)
           }
       }
-      getAchievementSet(YY) {
-        var QY;
-        return null !== (QY = this.setByScope.get(YY)) && void 0 !== QY ? QY : null
+      getAchievementSet(OO) {
+        var yO;
+        return null !== (yO = this.setByScope.get(OO)) && void 0 !== yO ? yO : null
       }
-      getAchievementSetsForGame(YY) {
-        var QY;
-        return null !== (QY = this.setsByGame.get(YY)) && void 0 !== QY ? QY : []
+      getAchievementSetsForGame(OO) {
+        var yO;
+        return null !== (yO = this.setsByGame.get(OO)) && void 0 !== yO ? yO : []
       }
-      getModeKey(YY) {
-        var QY, bY;
-        return null !== (QY = null === (bY = this.getAchievementSetsForGame(YY)[0]) || void 0 === bY ? void 0 : bY.scope) && void 0 !== QY ? QY : YY
+      getModeKey(OO) {
+        var yO, EO;
+        return null !== (yO = null === (EO = this.getAchievementSetsForGame(OO)[0]) || void 0 === EO ? void 0 : EO.scope) && void 0 !== yO ? yO : OO
       }
-      getDefinition(YY) {
-        const QY = (0, lY.l)(YY),
-          bY = QY && this.getAchievementSet(QY.scope);
-        return bY && Object.hasOwn(bY.achievements, QY.name) ? bY.achievements[QY.name] : null
+      getDefinition(OO) {
+        const yO = (0, kO.e)(OO),
+          EO = yO && this.getAchievementSet(yO.scope);
+        return EO && Object.hasOwn(EO.achievements, yO.name) ? EO.achievements[yO.name] : null
       }
-      getReward(YY) {
-        const QY = (0, lY.l)(YY),
-          bY = QY && this.getAchievementSet(QY.scope);
-        return bY ? (0, HY.R)(bY, QY.name) : null
+      getReward(OO) {
+        const yO = (0, kO.e)(OO),
+          EO = yO && this.getAchievementSet(yO.scope);
+        return EO ? (0, LO.X)(EO, yO.name) : null
       }
-      isClaimableIn(YY, QY) {
-        var bY;
-        if (null === this.getReward(YY)) return !0;
-        const HY = null === (bY = (0, lY.l)(YY)) || void 0 === bY ? void 0 : bY.scope;
-        return void 0 !== HY && QY.includes(HY)
+      isClaimableIn(OO, yO) {
+        var EO;
+        if (null === this.getReward(OO)) return !0;
+        const LO = null === (EO = (0, kO.e)(OO)) || void 0 === EO ? void 0 : EO.scope;
+        return void 0 !== LO && yO.includes(LO)
       }
-      getKnownKeys(YY) {
-        return YY.filter((YY => null !== this.getDefinition(YY)))
+      getKnownKeys(OO) {
+        return OO.filter((OO => null !== this.getDefinition(OO)))
       }
     }
-    const BY = new qY(vY.b.map((YY => {
+    const dO = new nO(zO.e.map((OO => {
       let {
-        set: QY
-      } = YY;
-      return QY
-    })).sort(((YY, QY) => Number(QY.games === HY.z) - Number(YY.games === HY.z) || (YY.scope < QY.scope ? -1 : YY.scope > QY.scope ? 1 : 0))))
+        set: yO
+      } = OO;
+      return yO
+    })).sort(((OO, yO) => Number(yO.games === LO.A) - Number(OO.games === LO.A) || (OO.scope < yO.scope ? -1 : OO.scope > yO.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

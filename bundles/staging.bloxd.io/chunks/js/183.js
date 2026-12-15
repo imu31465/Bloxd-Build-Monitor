@@ -1,187 +1,187 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  9471: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      forgetOwnShaderPack: () => AY,
-      forgetShaderPackActiveHint: () => uY,
-      isOtherApiVersion: () => dY,
-      isShaderPackActive: () => hY,
-      loadOwnShaderPack: () => GY,
-      pageShaderPackValidationVersion: () => gY,
-      reconcileStoredShaderPackHint: () => iY,
-      removeShaderPack: () => jY,
-      removeShaderPackIf: () => cY,
-      replaceShaderPack: () => mY,
-      restoreOwnShaderPack: () => DY,
-      saveShaderPack: () => KY,
-      saveShaderPackIfNone: () => LY,
-      shaderPackNeedsCheck: () => zY,
-      storedPackOutcome: () => wY,
-      storedShaderPackFiles: () => oY,
-      switchShaderPack: () => eY,
-      toStoredShaderPack: () => CY
+  9204: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      forgetOwnShaderPack: () => cO,
+      forgetShaderPackActiveHint: () => lO,
+      isOtherApiVersion: () => jO,
+      isShaderPackActive: () => pO,
+      loadOwnShaderPack: () => KO,
+      pageShaderPackValidationVersion: () => sO,
+      reconcileStoredShaderPackHint: () => iO,
+      removeShaderPack: () => vO,
+      removeShaderPackIf: () => JO,
+      replaceShaderPack: () => fO,
+      restoreOwnShaderPack: () => RO,
+      saveShaderPack: () => DO,
+      saveShaderPackIfNone: () => FO,
+      shaderPackNeedsCheck: () => oO,
+      storedPackOutcome: () => mO,
+      storedShaderPackFiles: () => gO,
+      switchShaderPack: () => UO,
+      toStoredShaderPack: () => tO
     });
-    var lY = bY(5525),
-      HY = bY(5517),
-      vY = bY(29),
-      qY = bY(5481),
-      BY = bY(1124),
-      VY = bY(5542),
-      yY = bY(5536),
-      pY = bY(5552);
-    const ZY = "shaderPackOwn";
-    let fY = null;
+    var kO = EO(5400),
+      LO = EO(5394),
+      zO = EO(32),
+      nO = EO(5354),
+      dO = EO(1001),
+      BO = EO(5416),
+      HO = EO(5411),
+      QO = EO(5425);
+    const hO = "shaderPackOwn";
+    let VO = null;
 
-    function CY(YY, QY, bY) {
+    function tO(OO, yO, EO) {
       return {
-        manifest: YY.manifest,
-        files: (0, lY.v)(YY.files),
-        validation: QY,
-        ...bY && {
-          listing: bY
+        manifest: OO.manifest,
+        files: (0, kO.q)(OO.files),
+        validation: yO,
+        ...EO && {
+          listing: EO
         }
       }
     }
 
-    function oY(YY) {
-      return Object.keys(YY.files).map((QY => ({
-        path: QY,
-        source: YY.files[QY]
+    function gO(OO) {
+      return Object.keys(OO.files).map((yO => ({
+        path: yO,
+        source: OO.files[yO]
       })))
     }
-    let FY = Promise.resolve();
+    let wO = Promise.resolve();
 
-    function xY(YY) {
-      const QY = FY.then(YY);
-      return FY = QY.catch((() => {})), QY
+    function bO(OO) {
+      const yO = wO.then(OO);
+      return wO = yO.catch((() => {})), yO
     }
 
-    function KY(YY, QY) {
-      return xY((async () => {
-        const bY = await PY(YY, QY);
-        return bY && void 0 === YY.preset && await vY.h.removeItem(ZY), bY
+    function DO(OO, yO) {
+      return bO((async () => {
+        const EO = await GO(OO, yO);
+        return EO && void 0 === OO.preset && await zO.g.removeItem(hO), EO
       }))
     }
 
-    function eY(YY, QY) {
-      return xY((async () => {
-        const bY = await (0, yY.g)(!0);
-        return !(null !== bY && void 0 === bY.preset && !await vY.h.setItem(ZY, bY)) && (null === YY ? (await rY(), !0) : PY(YY, QY))
+    function UO(OO, yO) {
+      return bO((async () => {
+        const EO = await (0, HO.h)(!0);
+        return !(null !== EO && void 0 === EO.preset && !await zO.g.setItem(hO, EO)) && (null === OO ? (await ZO(), !0) : GO(OO, yO))
       }))
     }
 
-    function DY(YY) {
-      return xY((async () => {
-        var QY;
-        const bY = null !== (QY = await vY.h.getItem(ZY)) && void 0 !== QY ? QY : null;
-        return null !== bY && await PY(bY, YY) ? (await vY.h.removeItem(ZY), bY) : null
+    function RO(OO) {
+      return bO((async () => {
+        var yO;
+        const EO = null !== (yO = await zO.g.getItem(hO)) && void 0 !== yO ? yO : null;
+        return null !== EO && await GO(EO, OO) ? (await zO.g.removeItem(hO), EO) : null
       }))
     }
-    async function GY() {
-      var YY;
-      return null !== (YY = await vY.h.getItem(ZY)) && void 0 !== YY ? YY : null
+    async function KO() {
+      var OO;
+      return null !== (OO = await zO.g.getItem(hO)) && void 0 !== OO ? OO : null
     }
 
-    function AY() {
-      return xY((async () => {
-        await vY.h.removeItem(ZY)
-      }))
-    }
-
-    function LY(YY, QY) {
-      return xY((async () => null === await (0, yY.g)(!0) && PY(YY, QY)))
-    }
-
-    function mY(YY, QY, bY) {
-      return xY((async () => JSON.stringify(await (0, yY.g)()) === JSON.stringify(YY) && (null === QY ? (await rY(), !0) : PY(QY, bY))))
-    }
-    async function PY(YY, QY) {
-      const bY = await vY.h.setItem(yY.c, YY);
-      return bY && OY(YY, QY), bY
-    }
-    async function rY() {
-      await vY.h.removeItem(yY.c), (0, BY.k)(null)
-    }
-
-    function jY() {
-      return xY(rY)
-    }
-
-    function cY(YY) {
-      return xY((async () => {
-        const QY = await (0, yY.g)(!0);
-        return !(null === QY || !YY(QY)) && (await rY(), !0)
+    function cO() {
+      return bO((async () => {
+        await zO.g.removeItem(hO)
       }))
     }
 
-    function hY(YY, QY) {
-      return "active" === wY(YY, QY).kind
+    function FO(OO, yO) {
+      return bO((async () => null === await (0, HO.h)(!0) && GO(OO, yO)))
     }
 
-    function wY(YY, QY) {
-      var bY;
-      if (null === YY) return {
+    function fO(OO, yO, EO) {
+      return bO((async () => JSON.stringify(await (0, HO.h)()) === JSON.stringify(OO) && (null === yO ? (await ZO(), !0) : GO(yO, EO))))
+    }
+    async function GO(OO, yO) {
+      const EO = await zO.g.setItem(HO.d, OO);
+      return EO && TO(OO, yO), EO
+    }
+    async function ZO() {
+      await zO.g.removeItem(HO.d), (0, dO.g)(null)
+    }
+
+    function vO() {
+      return bO(ZO)
+    }
+
+    function JO(OO) {
+      return bO((async () => {
+        const yO = await (0, HO.h)(!0);
+        return !(null === yO || !OO(yO)) && (await ZO(), !0)
+      }))
+    }
+
+    function pO(OO, yO) {
+      return "active" === mO(OO, yO).kind
+    }
+
+    function mO(OO, yO) {
+      var EO;
+      if (null === OO) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, qY.f)(YY)) return {
+      if ((0, nO.c)(OO)) return {
         kind: "active"
       };
-      if (dY(YY)) return {
+      if (jO(OO)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (bY = YY.validation) || void 0 === bY ? void 0 : bY.ok) && (YY.validation.failedInGame || !YY.validation.fromRecheck)) return {
+      if (!1 === (null === (EO = OO.validation) || void 0 === EO ? void 0 : EO.ok) && (OO.validation.failedInGame || !OO.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === QY) return {
+      if (null === yO) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const lY = zY(YY, QY);
-      return !lY && YY.validation.ok ? {
+      const kO = oO(OO, yO);
+      return !kO && OO.validation.ok ? {
         kind: "active"
-      } : void 0 !== YY.preset ? {
+      } : void 0 !== OO.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: lY ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: kO ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function dY(YY) {
-      return !(0, HY.h)(YY.manifest.apiVersion)
+    function jO(OO) {
+      return !(0, LO.i)(OO.manifest.apiVersion)
     }
 
-    function gY(YY) {
-      return fY ??= YY.BX((0, pY.shaderPackTextures)()), fY
+    function sO(OO) {
+      return VO ??= OO.zN((0, QO.shaderPackTextures)()), VO
     }
 
-    function zY(YY, QY) {
-      var bY;
-      return (null === (bY = YY.validation) || void 0 === bY ? void 0 : bY.headerVersion) !== gY(QY)
+    function oO(OO, yO) {
+      var EO;
+      return (null === (EO = OO.validation) || void 0 === EO ? void 0 : EO.headerVersion) !== sO(yO)
     }
 
-    function iY(YY) {
-      return xY((async () => {
-        const QY = await (0, yY.g)(!0);
-        (null !== YY || null !== QY && null !== (0, qY.h)(QY)) && OY(QY, YY)
+    function iO(OO) {
+      return bO((async () => {
+        const yO = await (0, HO.h)(!0);
+        (null !== OO || null !== yO && null !== (0, nO.e)(yO)) && TO(yO, OO)
       }))
     }
 
-    function uY() {
-      return xY((async () => {
-        (0, BY.k)(null)
+    function lO() {
+      return bO((async () => {
+        (0, dO.g)(null)
       }))
     }
 
-    function OY(YY, QY) {
-      null !== YY && hY(YY, QY) && !(0, VY.shaderPackPresetTestStopsForcing)(YY) ? (0, BY.k)(null !== (0, qY.h)(YY) ? "builtIn" : "active") : (0, BY.k)(null)
+    function TO(OO, yO) {
+      null !== OO && pO(OO, yO) && !(0, BO.shaderPackPresetTestStopsForcing)(OO) ? (0, dO.g)(null !== (0, nO.e)(OO) ? "builtIn" : "active") : (0, dO.g)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

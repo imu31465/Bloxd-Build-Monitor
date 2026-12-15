@@ -1,624 +1,624 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  12039: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY
+  11792: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO
     });
-    var lY = bY(16),
-      HY = bY(1517),
-      vY = bY(9493),
-      qY = bY(1418);
+    var kO = EO(21),
+      LO = EO(1358),
+      zO = EO(9224),
+      nO = EO(1265);
 
-    function BY(YY) {
+    function dO(OO) {
       let {
-        note: QY
-      } = YY;
+        note: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, HY.B)(), {
-        clientEscMenuOptions: BY
-      } = (0, lY.o)(["clientEscMenuOptions"]);
-      return (0, qY.jsx)(vY.c, {
-        label: bY("touchSettings:actionButtons"),
-        checked: BY.touchActionButtons,
-        onClick: YY => {
-          lY.d.setClientEscMenuOptions({
-            touchActionButtons: YY
+        t: EO
+      } = (0, LO.B)(), {
+        clientEscMenuOptions: dO
+      } = (0, kO.r)(["clientEscMenuOptions"]);
+      return (0, nO.jsx)(zO.d, {
+        label: EO("touchSettings:actionButtons"),
+        checked: dO.touchActionButtons,
+        onClick: OO => {
+          kO.e.setClientEscMenuOptions({
+            touchActionButtons: OO
           })
         },
-        circleInfoText: bY("touchSettings:actionButtonsInfo"),
-        note: QY
+        circleInfoText: EO("touchSettings:actionButtonsInfo"),
+        note: yO
       })
     }
   },
-  12027: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => dY,
-      g: () => wY
+  11775: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => jO,
+      f: () => mO
     });
-    bY(12031);
-    var lY = bY(1517),
-      HY = bY(64),
-      vY = bY(2520),
-      qY = bY(2525),
-      BY = bY(1391),
-      VY = bY.n(BY),
-      yY = bY(1587),
-      pY = bY(1900),
-      ZY = bY(16),
-      fY = bY(105),
-      CY = bY(781),
-      oY = bY(9493),
-      FY = bY(4158),
-      xY = bY(978),
-      KY = bY(2528),
-      eY = bY(2532),
-      DY = bY(12034),
-      GY = bY(12039),
-      AY = bY(12042),
-      LY = bY(12047),
-      mY = bY(12054),
-      PY = bY(12065),
-      rY = bY(1418);
+    EO(11779);
+    var kO = EO(1358),
+      LO = EO(58),
+      zO = EO(2407),
+      nO = EO(2411),
+      dO = EO(1230),
+      BO = EO.n(dO),
+      HO = EO(1431),
+      QO = EO(1768),
+      hO = EO(21),
+      VO = EO(92),
+      tO = EO(718),
+      gO = EO(9224),
+      wO = EO(4082),
+      bO = EO(860),
+      DO = EO(2417),
+      UO = EO(2423),
+      RO = EO(11784),
+      KO = EO(11792),
+      cO = EO(11797),
+      FO = EO(11804),
+      fO = EO(11818),
+      GO = EO(11833),
+      ZO = EO(1265);
 
-    function jY() {
-      return (0, rY.jsxs)(rY.Fragment, {
-        children: [(0, rY.jsx)(PY.c, {}), (0, rY.jsxs)("div", {
+    function vO() {
+      return (0, ZO.jsxs)(ZO.Fragment, {
+        children: [(0, ZO.jsx)(GO.d, {}), (0, ZO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, rY.jsx)(LY.e, {}), (0, rY.jsx)(AY.e, {}), (0, rY.jsx)(GY.c, {}), (0, rY.jsx)(mY.b, {})]
+          children: [(0, ZO.jsx)(FO.c, {}), (0, ZO.jsx)(cO.c, {}), (0, ZO.jsx)(KO.c, {}), (0, ZO.jsx)(fO.c, {})]
         })]
       })
     }
-    var cY = bY(12153),
-      hY = bY(6496);
+    var JO = EO(11898),
+      pO = EO(6311);
 
-    function wY() {
+    function mO() {
       const {
-        t: YY
-      } = (0, lY.B)(), {
-        isTouchScreen: QY,
-        clientEscMenuOptions: bY,
-        gameState: qY
-      } = (0, ZY.o)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), BY = (0, FY.k)("ezBridging"), VY = (0, FY.k)("ezTowering"), yY = "inGame" !== qY || !0 === BY, KY = (0, xY.f)(), eY = null !== KY && ("inGame" !== qY || !0 === VY), [, GY] = (0, HY.useReducer)((YY => YY + 1), 0), AY = (0, DY.g)(), [LY, mY] = (0, HY.useState)(hY.g);
-      return (0, rY.jsxs)("div", {
+        t: OO
+      } = (0, kO.B)(), {
+        isTouchScreen: yO,
+        clientEscMenuOptions: EO,
+        gameState: nO
+      } = (0, hO.r)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), dO = (0, wO.k)("ezBridging"), BO = (0, wO.k)("ezTowering"), HO = "inGame" !== nO || !0 === dO, DO = (0, bO.g)(), UO = null !== DO && ("inGame" !== nO || !0 === BO), [, KO] = (0, LO.useReducer)((OO => OO + 1), 0), cO = (0, RO.c)(), [FO, fO] = (0, LO.useState)(pO.d);
+      return (0, ZO.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [AY && (0, rY.jsxs)("div", {
+        children: [cO && (0, ZO.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, rY.jsx)("div", {
-            children: YY("controller:settingsControlsNote")
-          }), (0, rY.jsx)(pY.Y, {
+          children: [(0, ZO.jsx)("div", {
+            children: OO("controller:settingsControlsNote")
+          }), (0, ZO.jsx)(QO.X, {
             onClick: () => {
-              ZY.d.set({
+              hO.e.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: YY("controller:settingsOpenController")
+            children: OO("controller:settingsOpenController")
           })]
-        }), (0, fY.isTouchscreen)() && !(0, fY.isMobile)() && (0, rY.jsx)(oY.c, {
-          label: YY("settingsMenu:useTouchControls"),
-          checked: LY,
-          onClick: YY => {
-            (0, hY.d)(YY), mY(YY)
+        }), (0, VO.isTouchscreen)() && !(0, VO.isMobile)() && (0, ZO.jsx)(gO.d, {
+          label: OO("settingsMenu:useTouchControls"),
+          checked: FO,
+          onClick: OO => {
+            (0, pO.b)(OO), fO(OO)
           }
-        }), QY && (0, rY.jsx)(jY, {}), "mouseOnly" !== (0, CY.c)() && (0, rY.jsx)(oY.k, {
-          name: YY("settingsMenu:touchscreenSensitivity"),
+        }), yO && (0, ZO.jsx)(vO, {}), "mouseOnly" !== (0, tO.d)() && (0, ZO.jsx)(gO.i, {
+          name: OO("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: bY.touchscreenSensitivity,
-          onChange: YY => {
-            ZY.d.setClientEscMenuOptions({
-              touchscreenSensitivity: YY
+          initValue: EO.touchscreenSensitivity,
+          onChange: OO => {
+            hO.e.setClientEscMenuOptions({
+              touchscreenSensitivity: OO
             })
           }
-        }), !(0, fY.isMobile)() && (0, rY.jsx)(oY.k, {
-          name: YY("settingsMenu:mouseSensitivity"),
+        }), !(0, VO.isMobile)() && (0, ZO.jsx)(gO.i, {
+          name: OO("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: bY.mouseSensitivity,
-          onChange: YY => {
-            ZY.d.setClientEscMenuOptions({
-              mouseSensitivity: YY
+          initValue: EO.mouseSensitivity,
+          onChange: OO => {
+            hO.e.setClientEscMenuOptions({
+              mouseSensitivity: OO
             })
           }
-        }), (0, rY.jsxs)("div", {
+        }), (0, ZO.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [yY && (0, rY.jsx)(oY.c, {
-            label: YY("settingsMenu:ezBridging"),
-            checked: bY.ezBridging,
-            onClick: YY => {
-              ZY.d.setClientEscMenuOptions({
-                ezBridging: YY
+          children: [HO && (0, ZO.jsx)(gO.d, {
+            label: OO("settingsMenu:ezBridging"),
+            checked: EO.ezBridging,
+            onClick: OO => {
+              hO.e.setClientEscMenuOptions({
+                ezBridging: OO
               })
             },
-            circleInfoText: YY("settingsMenu:ezBridgingInfo")
-          }), eY && (0, rY.jsx)(oY.c, {
-            label: YY("settingsMenu:ezTowering"),
-            checked: bY.ezTowering,
-            onClick: YY => {
-              ZY.d.setClientEscMenuOptions({
-                ezTowering: YY
+            circleInfoText: OO("settingsMenu:ezBridgingInfo")
+          }), UO && (0, ZO.jsx)(gO.d, {
+            label: OO("settingsMenu:ezTowering"),
+            checked: EO.ezTowering,
+            onClick: OO => {
+              hO.e.setClientEscMenuOptions({
+                ezTowering: OO
               })
             },
-            circleInfoText: YY("jump" === KY ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-          }), (0, rY.jsx)(oY.c, {
-            label: YY("settingsMenu:disableBunnyHopping"),
-            checked: bY.disableBunnyHopping,
-            onClick: YY => {
-              ZY.d.setClientEscMenuOptions({
-                disableBunnyHopping: YY
+            circleInfoText: OO("jump" === DO ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+          }), (0, ZO.jsx)(gO.d, {
+            label: OO("settingsMenu:disableBunnyHopping"),
+            checked: EO.disableBunnyHopping,
+            onClick: OO => {
+              hO.e.setClientEscMenuOptions({
+                disableBunnyHopping: OO
               })
             }
-          }), (0, rY.jsx)(oY.c, {
-            label: YY("settingsMenu:crouchToggle"),
-            checked: bY.crouchIsToggle,
-            onClick: YY => {
-              ZY.d.setClientEscMenuOptions({
-                crouchIsToggle: YY
+          }), (0, ZO.jsx)(gO.d, {
+            label: OO("settingsMenu:crouchToggle"),
+            checked: EO.crouchIsToggle,
+            onClick: OO => {
+              hO.e.setClientEscMenuOptions({
+                crouchIsToggle: OO
               })
             },
-            circleInfoText: YY("settingsMenu:crouchToggleInfo")
-          }), (0, rY.jsx)(oY.c, {
-            label: YY("settingsMenu:hideUiToggle"),
-            checked: bY.hideUiIsToggle,
-            onClick: YY => {
-              ZY.d.setClientEscMenuOptions({
-                hideUiIsToggle: YY
+            circleInfoText: OO("settingsMenu:crouchToggleInfo")
+          }), (0, ZO.jsx)(gO.d, {
+            label: OO("settingsMenu:hideUiToggle"),
+            checked: EO.hideUiIsToggle,
+            onClick: OO => {
+              hO.e.setClientEscMenuOptions({
+                hideUiIsToggle: OO
               })
             },
-            circleInfoText: YY("settingsMenu:hideUiToggleInfo")
+            circleInfoText: OO("settingsMenu:hideUiToggleInfo")
           })]
-        }), (QY || AY) && (0, rY.jsx)(cY.e, {}), !(0, fY.isMobile)() && (0, rY.jsxs)("div", {
+        }), (yO || cO) && (0, ZO.jsx)(JO.e, {}), !(0, VO.isMobile)() && (0, ZO.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, rY.jsx)("div", {
+          children: [(0, ZO.jsx)("div", {
             className: "SliderText",
-            children: YY("settingsMenu:keyBindings")
-          }), vY.g.map((QY => (0, rY.jsx)(dY, {
-            title: YY(QY.name.translationKey, QY.name.params),
-            defaultOpen: vY.h.has(QY.id),
-            children: QY.actions.map((YY => (0, rY.jsx)(gY, {
-              noaAction: YY,
-              forceUpdate: GY,
-              clashesWith: QY.clashesWith,
-              showPadGlyph: AY
-            }, YY)))
-          }, QY.name.translationKey))), (0, rY.jsx)(pY.R, {
+            children: OO("settingsMenu:keyBindings")
+          }), zO.f.map((yO => (0, ZO.jsx)(jO, {
+            title: OO(yO.name.translationKey, yO.name.params),
+            defaultOpen: zO.h.has(yO.id),
+            children: yO.actions.map((OO => (0, ZO.jsx)(sO, {
+              noaAction: OO,
+              forceUpdate: KO,
+              clashesWith: yO.clashesWith,
+              showPadGlyph: cO
+            }, OO)))
+          }, yO.name.translationKey))), (0, ZO.jsx)(QO.N, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, vY.G)(), GY()
+              (0, zO.F)(), KO()
             },
-            children: YY("controls:resetBindings")
+            children: OO("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function dY(YY) {
+    function jO(OO) {
       let {
-        title: QY,
-        defaultOpen: bY,
-        children: lY
-      } = YY;
-      const [vY, qY] = (0, HY.useState)(bY);
-      return (0, rY.jsxs)("div", {
-        className: VY()("ControlsSection", {
-          Collapsed: !vY
+        title: yO,
+        defaultOpen: EO,
+        children: kO
+      } = OO;
+      const [zO, nO] = (0, LO.useState)(EO);
+      return (0, ZO.jsxs)("div", {
+        className: BO()("ControlsSection", {
+          Collapsed: !zO
         }),
-        children: [(0, rY.jsxs)("div", {
+        children: [(0, ZO.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            qY(!vY)
+            nO(!zO)
           },
-          children: [(0, rY.jsx)("div", {
+          children: [(0, ZO.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: QY
-          }), (0, rY.jsx)("div", {
+            children: yO
+          }), (0, ZO.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), vY && (0, rY.jsx)("div", {
+        }), zO && (0, ZO.jsx)("div", {
           className: "ControlsSectionRows",
-          children: lY
+          children: kO
         })]
       })
     }
 
-    function gY(YY) {
+    function sO(OO) {
       let {
-        noaAction: QY,
-        forceUpdate: bY,
-        clashesWith: BY,
-        showPadGlyph: ZY
-      } = YY;
+        noaAction: yO,
+        forceUpdate: EO,
+        clashesWith: dO,
+        showPadGlyph: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, lY.B)(), CY = (0, eY.e)(QY), [oY, FY] = (0, HY.useState)(!1), [xY, DY] = (0, HY.useState)("controls:clickToEnterNewBinding"), [GY, AY] = (0, HY.useState)(null), [LY, mY] = (0, HY.useState)(null), PY = (0, HY.useRef)(null);
-      (0, HY.useEffect)((() => {
-        oY && PY.current && PY.current.focus()
-      }), [oY]);
-      const jY = vY.v[QY].filter((YY => qY.j[YY]));
-      let cY = null;
-      const hY = [],
-        wY = BY.flatMap((YY => {
-          var QY, bY;
-          return null !== (QY = null === (bY = vY.g.find((QY => QY.id === YY))) || void 0 === bY ? void 0 : bY.actions) && void 0 !== QY ? QY : []
+        t: VO
+      } = (0, kO.B)(), tO = (0, UO.e)(yO), [gO, wO] = (0, LO.useState)(!1), [bO, RO] = (0, LO.useState)("controls:clickToEnterNewBinding"), [KO, cO] = (0, LO.useState)(null), [FO, fO] = (0, LO.useState)(null), GO = (0, LO.useRef)(null);
+      (0, LO.useEffect)((() => {
+        gO && GO.current && GO.current.focus()
+      }), [gO]);
+      const vO = zO.w[yO].filter((OO => nO.i[OO]));
+      let JO = null;
+      const pO = [],
+        mO = dO.flatMap((OO => {
+          var yO, EO;
+          return null !== (yO = null === (EO = zO.f.find((yO => yO.id === OO))) || void 0 === EO ? void 0 : EO.actions) && void 0 !== yO ? yO : []
         }));
-      for (const lY of wY) {
-        if (lY === QY) continue;
-        const YY = vY.v[lY];
-        for (const QY of YY) jY.includes(QY) && hY.push(fY(vY.x[lY].translationKey, vY.x[lY].params))
+      for (const kO of mO) {
+        if (kO === yO) continue;
+        const OO = zO.w[kO];
+        for (const yO of OO) vO.includes(yO) && pO.push(VO(zO.x[kO].translationKey, zO.x[kO].params))
       }
-      hY.length > 0 && (cY = fY("controls:sharedBindingsWarning") + " ", cY += hY.join(", "));
-      const dY = () => {
-          FY(!1), AY(null), DY("controls:clickToEnterNewBinding"), mY(null)
+      pO.length > 0 && (JO = VO("controls:sharedBindingsWarning") + " ", JO += pO.join(", "));
+      const jO = () => {
+          wO(!1), cO(null), RO("controls:clickToEnterNewBinding"), fO(null)
         },
-        gY = () => "BindingInput_" + QY;
-      return (0, rY.jsxs)(yY.c, {
+        sO = () => "BindingInput_" + yO;
+      return (0, ZO.jsxs)(HO.b, {
         level: 3,
         surface: "panel",
-        className: VY()("ControlRow", {
-          WarningBorder: null !== cY
+        className: BO()("ControlRow", {
+          WarningBorder: null !== JO
         }),
-        children: [(0, rY.jsxs)("div", {
+        children: [(0, ZO.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, rY.jsxs)("div", {
+          children: [(0, ZO.jsxs)("div", {
             className: "ControlName",
-            children: [fY(vY.x[QY].translationKey, vY.x[QY].params), ZY && CY && (0, rY.jsx)(KY.b, {
-              glyph: CY,
+            children: [VO(zO.x[yO].translationKey, zO.x[yO].params), hO && tO && (0, ZO.jsx)(DO.b, {
+              glyph: tO,
               className: "ControlPadGlyph"
             })]
-          }), (0, rY.jsxs)("div", {
+          }), (0, ZO.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, rY.jsxs)("div", {
+            children: [(0, ZO.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [jY.map((YY => (0, rY.jsxs)("div", {
+              children: [vO.map((OO => (0, ZO.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, rY.jsx)("div", {
-                  children: (0, vY.l)(YY)
-                }), (0, rY.jsx)("div", {
+                children: [(0, ZO.jsx)("div", {
+                  children: (0, zO.n)(OO)
+                }), (0, ZO.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const lY = (0, vY.B)(QY, YY);
-                    lY.isError() ? mY(lY.asError().message) : mY(null), bY()
+                    const kO = (0, zO.B)(yO, OO);
+                    kO.isError() ? fO(kO.asError().message) : fO(null), EO()
                   },
                   children: "\xd7"
                 })]
-              }, YY))), !oY && (0, rY.jsx)("div", {
+              }, OO))), !gO && (0, ZO.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  FY(!0), mY(null)
+                  wO(!0), fO(null)
                 },
-                children: (0, rY.jsx)("div", {
+                children: (0, ZO.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), oY && (0, rY.jsxs)("div", {
+            }), gO && (0, ZO.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, rY.jsxs)("div", {
+              children: [(0, ZO.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, rY.jsx)("div", {
+                children: [(0, ZO.jsx)("div", {
                   className: "InputOverlay",
-                  children: GY ? (0, vY.l)(GY) : (0, rY.jsx)("div", {
+                  children: KO ? (0, zO.n)(KO) : (0, ZO.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: fY(xY)
+                    children: VO(bO)
                   })
-                }), (0, rY.jsx)("input", {
-                  ref: PY,
-                  id: gY(),
+                }), (0, ZO.jsx)("input", {
+                  ref: GO,
+                  id: sO(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: YY => {
-                    if ("Escape" === YY.code) return dY(), YY.preventDefault(), void YY.stopPropagation();
-                    const QY = YY.code;
-                    qY.e.includes(QY) ? (mY(null), AY(QY)) : (mY("controls:keyIsReserved"), AY(null)), YY.preventDefault(), YY.stopPropagation()
+                  onKeyDown: OO => {
+                    if ("Escape" === OO.code) return jO(), OO.preventDefault(), void OO.stopPropagation();
+                    const yO = OO.code;
+                    nO.d.includes(yO) ? (fO(null), cO(yO)) : (fO("controls:keyIsReserved"), cO(null)), OO.preventDefault(), OO.stopPropagation()
                   },
-                  onMouseDown: YY => {
-                    const QY = "Mouse" + (YY.button + 1);
-                    document.activeElement && document.activeElement.id === gY() ? qY.e.includes(QY) ? (mY(null), AY(QY)) : (mY("controls:keyIsReserved"), AY(null)) : DY("controls:enterNewBinding"), YY.stopPropagation()
+                  onMouseDown: OO => {
+                    const yO = "Mouse" + (OO.button + 1);
+                    document.activeElement && document.activeElement.id === sO() ? nO.d.includes(yO) ? (fO(null), cO(yO)) : (fO("controls:keyIsReserved"), cO(null)) : RO("controls:enterNewBinding"), OO.stopPropagation()
                   },
                   onBlur: () => {
-                    DY("controls:clickToEnterNewBinding")
+                    RO("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, rY.jsx)(pY.e, {
-                onPointerDown: YY => {
-                  YY.preventDefault()
+              }), (0, ZO.jsx)(QO.d, {
+                onPointerDown: OO => {
+                  OO.preventDefault()
                 },
                 onClick: () => {
-                  (0, vY.d)(QY, GY), bY(), dY()
+                  (0, zO.e)(yO, KO), EO(), jO()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === GY,
-                children: fY("general:add")
-              }), (0, rY.jsx)("div", {
+                disabled: null === KO,
+                children: VO("general:add")
+              }), (0, ZO.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  dY()
+                  jO()
                 },
                 children: "\xd7"
               })]
-            }), LY && (0, rY.jsx)("div", {
+            }), FO && (0, ZO.jsx)("div", {
               className: "ControlBindingError",
-              children: fY(LY)
+              children: VO(FO)
             })]
           })]
-        }), cY && (0, rY.jsx)("div", {
+        }), JO && (0, ZO.jsx)("div", {
           className: "ControlRowWarning",
-          children: cY
+          children: JO
         })]
       })
     }
   },
-  12074: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => qY
+  11841: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => nO
     });
-    var lY = bY(64),
-      HY = bY(1813),
-      vY = bY(1418);
-    const qY = (0, lY.forwardRef)((function(YY, QY) {
+    var kO = EO(58),
+      LO = EO(1674),
+      zO = EO(1265);
+    const nO = (0, kO.forwardRef)((function(OO, yO) {
       let {
-        icon: bY,
-        title: lY,
-        sub: qY,
-        expanded: BY,
-        onClick: VY
-      } = YY;
-      return (0, vY.jsxs)("button", {
-        ref: QY,
+        icon: EO,
+        title: kO,
+        sub: nO,
+        expanded: dO,
+        onClick: BO
+      } = OO;
+      return (0, zO.jsxs)("button", {
+        ref: yO,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": BY,
-        onClick: VY,
-        children: [(0, vY.jsx)(HY.e, {
-          name: bY,
+        "aria-expanded": dO,
+        onClick: BO,
+        children: [(0, zO.jsx)(LO.c, {
+          name: EO,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, vY.jsxs)("span", {
+        }), (0, zO.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, vY.jsx)("span", {
+          children: [(0, zO.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: lY
-          }), (0, vY.jsx)("span", {
+            children: kO
+          }), (0, zO.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: qY
+            children: nO
           })]
-        }), (0, vY.jsx)("span", {
+        }), (0, zO.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  12042: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => yY
+  11797: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => HO
     });
-    var lY = bY(438),
-      HY = bY(16),
-      vY = bY(1517),
-      qY = bY(9493),
-      BY = bY(1418);
-    const VY = {
+    var kO = EO(399),
+      LO = EO(21),
+      zO = EO(1358),
+      nO = EO(9224),
+      dO = EO(1265);
+    const BO = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
 
-    function yY() {
+    function HO() {
       const {
-        t: YY
-      } = (0, vY.B)(), {
-        joystickMode: QY,
-        touchSpeedCurve: bY,
-        autorun: yY,
-        jumpLock: pY,
-        touchEdgeGuard: ZY
-      } = (0, HY.o)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, BY.jsxs)(BY.Fragment, {
-        children: [(0, BY.jsx)(qY.g, {
-          label: YY("settingsMenu:joystick"),
-          options: lY.Ib.map((QY => ({
-            value: QY,
-            label: YY(VY[QY])
+        t: OO
+      } = (0, zO.B)(), {
+        joystickMode: yO,
+        touchSpeedCurve: EO,
+        autorun: HO,
+        jumpLock: QO,
+        touchEdgeGuard: hO
+      } = (0, LO.r)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, dO.jsxs)(dO.Fragment, {
+        children: [(0, dO.jsx)(nO.e, {
+          label: OO("settingsMenu:joystick"),
+          options: kO.pb.map((yO => ({
+            value: yO,
+            label: OO(BO[yO])
           }))),
-          value: QY,
-          onChange: YY => {
-            HY.d.setClientEscMenuOptions({
-              joystickMode: YY
+          value: yO,
+          onChange: OO => {
+            LO.e.setClientEscMenuOptions({
+              joystickMode: OO
             })
           },
-          circleInfoText: YY("settingsMenu:joystickInfo")
-        }), (0, BY.jsx)(qY.c, {
-          label: YY("settingsMenu:preciseWalking"),
-          checked: bY,
-          onClick: YY => {
-            HY.d.setClientEscMenuOptions({
-              touchSpeedCurve: YY
+          circleInfoText: OO("settingsMenu:joystickInfo")
+        }), (0, dO.jsx)(nO.d, {
+          label: OO("settingsMenu:preciseWalking"),
+          checked: EO,
+          onClick: OO => {
+            LO.e.setClientEscMenuOptions({
+              touchSpeedCurve: OO
             })
           },
-          circleInfoText: YY("settingsMenu:preciseWalkingInfo")
-        }), (0, BY.jsx)(qY.c, {
-          label: YY("settingsMenu:autoRun"),
-          checked: yY,
-          onClick: YY => {
-            HY.d.setClientEscMenuOptions({
-              autorun: YY
+          circleInfoText: OO("settingsMenu:preciseWalkingInfo")
+        }), (0, dO.jsx)(nO.d, {
+          label: OO("settingsMenu:autoRun"),
+          checked: HO,
+          onClick: OO => {
+            LO.e.setClientEscMenuOptions({
+              autorun: OO
             })
           },
-          circleInfoText: YY("settingsMenu:autoRunInfo")
-        }), (0, BY.jsx)(qY.c, {
-          label: YY("settingsMenu:jumpLock"),
-          checked: pY,
-          onClick: YY => {
-            HY.d.setClientEscMenuOptions({
-              jumpLock: YY
+          circleInfoText: OO("settingsMenu:autoRunInfo")
+        }), (0, dO.jsx)(nO.d, {
+          label: OO("settingsMenu:jumpLock"),
+          checked: QO,
+          onClick: OO => {
+            LO.e.setClientEscMenuOptions({
+              jumpLock: OO
             })
           },
-          circleInfoText: YY("settingsMenu:jumpLockInfo")
-        }), (0, BY.jsx)(qY.c, {
-          label: YY("touchSettings:stopAtEdges"),
-          checked: ZY,
-          onClick: YY => {
-            HY.d.setClientEscMenuOptions({
-              touchEdgeGuard: YY
+          circleInfoText: OO("settingsMenu:jumpLockInfo")
+        }), (0, dO.jsx)(nO.d, {
+          label: OO("touchSettings:stopAtEdges"),
+          checked: hO,
+          onClick: OO => {
+            LO.e.setClientEscMenuOptions({
+              touchEdgeGuard: OO
             })
           },
-          circleInfoText: YY("touchSettings:stopAtEdgesInfo")
+          circleInfoText: OO("touchSettings:stopAtEdgesInfo")
         })]
       })
     }
   },
-  12153: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => oY
+  11898: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => gO
     });
-    var lY = bY(446),
-      HY = bY(64),
-      vY = bY(11905),
-      qY = bY(11903),
-      BY = bY(1517),
-      VY = bY(1813),
-      yY = bY(1587),
-      pY = bY(1900),
-      ZY = bY(2213),
-      fY = bY(12027),
-      CY = bY(1418);
+    var kO = EO(404),
+      LO = EO(58),
+      zO = EO(11669),
+      nO = EO(11660),
+      dO = EO(1358),
+      BO = EO(1674),
+      HO = EO(1431),
+      QO = EO(1768),
+      hO = EO(2086),
+      VO = EO(11775),
+      tO = EO(1265);
 
-    function oY() {
+    function gO() {
       const {
-        t: YY
-      } = (0, BY.B)(), QY = (0, vY.j)(), bY = qY.e.filter((YY => void 0 !== QY[YY])).length;
-      return (0, CY.jsx)("div", {
+        t: OO
+      } = (0, dO.B)(), yO = (0, zO.q)(), EO = nO.c.filter((OO => void 0 !== yO[OO])).length;
+      return (0, tO.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, CY.jsxs)(fY.d, {
-          title: YY("quickChat:settingsTitle"),
+        children: (0, tO.jsxs)(VO.d, {
+          title: OO("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [qY.e.map(((YY, bY) => (0, CY.jsx)(FY, {
-            phraseKey: YY,
-            number: bY + 1,
-            custom: QY[YY]
-          }, YY))), bY > 1 && (0, CY.jsx)(pY.R, {
+          children: [nO.c.map(((OO, EO) => (0, tO.jsx)(wO, {
+            phraseKey: OO,
+            number: EO + 1,
+            custom: yO[OO]
+          }, OO))), EO > 1 && (0, tO.jsx)(QO.N, {
             className: "QuickChatPhrasesResetAll",
-            onClick: vY.f,
-            children: YY("quickChat:resetAll")
+            onClick: zO.h,
+            children: OO("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        phraseKey: QY,
-        number: bY,
-        custom: qY
-      } = YY;
+        phraseKey: yO,
+        number: EO,
+        custom: nO
+      } = OO;
       const {
-        t: fY
-      } = (0, BY.B)(), oY = fY(QY), FY = null !== qY && void 0 !== qY ? qY : oY, xY = (0, HY.useRef)(null);
-      return (0, HY.useEffect)((() => {
-        const YY = xY.current;
+        t: VO
+      } = (0, dO.B)(), gO = VO(yO), wO = null !== nO && void 0 !== nO ? nO : gO, bO = (0, LO.useRef)(null);
+      return (0, LO.useEffect)((() => {
+        const OO = bO.current;
         return () => {
-          var bY;
-          YY && (null !== (bY = (0, vY.c)()[QY]) && void 0 !== bY ? bY : oY) === FY && (0, vY.i)(QY, YY.value, oY)
+          var EO;
+          OO && (null !== (EO = (0, zO.e)()[yO]) && void 0 !== EO ? EO : gO) === wO && (0, zO.p)(yO, OO.value, gO)
         }
-      }), [QY, oY, FY]), (0, CY.jsxs)(yY.c, {
+      }), [yO, gO, wO]), (0, tO.jsxs)(HO.b, {
         level: 3,
         surface: "panel",
         className: "ControlRow QuickChatPhraseRow",
-        children: [(0, CY.jsx)(ZY.b, {
-          domRef: xY,
+        children: [(0, tO.jsx)(hO.d, {
+          domRef: bO,
           className: "QuickChatPhraseInput",
-          defaultValue: FY,
-          maxLength: lY._c,
-          ariaLabel: fY("quickChat:phraseNumber", {
-            number: bY
+          defaultValue: wO,
+          maxLength: kO.Dc,
+          ariaLabel: VO("quickChat:phraseNumber", {
+            number: EO
           }),
           onEnter: () => {
-            var YY;
-            null === (YY = xY.current) || void 0 === YY || YY.blur()
+            var OO;
+            null === (OO = bO.current) || void 0 === OO || OO.blur()
           },
           onBlur: () => {
-            var YY;
-            const bY = xY.current;
-            bY && ((0, vY.i)(QY, bY.value, oY), bY.value = null !== (YY = (0, vY.c)()[QY]) && void 0 !== YY ? YY : oY)
+            var OO;
+            const EO = bO.current;
+            EO && ((0, zO.p)(yO, EO.value, gO), EO.value = null !== (OO = (0, zO.e)()[yO]) && void 0 !== OO ? OO : gO)
           }
-        }, FY), (0, CY.jsx)(pY.Y, {
+        }, wO), (0, tO.jsx)(QO.X, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === qY,
-          ariaLabel: fY("quickChat:resetPhrase", {
-            number: bY
+          disabled: void 0 === nO,
+          ariaLabel: VO("quickChat:resetPhrase", {
+            number: EO
           }),
           onClick: () => {
-            (0, vY.g)(QY)
+            (0, zO.l)(yO)
           },
-          children: (0, CY.jsx)(VY.e, {
+          children: (0, tO.jsx)(BO.c, {
             name: "rotate-left"
           })
         })]
       })
     }
   },
-  12147: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => qY
+  11893: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => nO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1265);
 
-    function qY(YY) {
+    function nO(OO) {
       let {
-        label: QY,
-        value: bY,
-        swatches: lY,
-        customLabel: qY,
-        onChange: BY
-      } = YY;
-      const VY = !lY.some((YY => YY.colour === bY));
-      return (0, vY.jsxs)("div", {
+        label: yO,
+        value: EO,
+        swatches: kO,
+        customLabel: nO,
+        onChange: dO
+      } = OO;
+      const BO = !kO.some((OO => OO.colour === EO));
+      return (0, zO.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, vY.jsx)("div", {
+        children: [(0, zO.jsx)("div", {
           className: "SliderText",
-          children: QY
-        }), (0, vY.jsxs)("div", {
+          children: yO
+        }), (0, zO.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": QY,
-          children: [lY.map((YY => (0, vY.jsx)("button", {
+          "aria-label": yO,
+          children: [kO.map((OO => (0, zO.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": YY.colour === bY,
-            "aria-label": YY.label,
+            "aria-checked": OO.colour === EO,
+            "aria-label": OO.label,
             "data-pad-focusable": !0,
-            className: HY()("SettingsSwatch", {
-              Selected: YY.colour === bY
+            className: LO()("SettingsSwatch", {
+              Selected: OO.colour === EO
             }),
             style: {
-              background: YY.colour
+              background: OO.colour
             },
             onClick: () => {
-              BY(YY.colour)
+              dO(OO.colour)
             }
-          }, YY.colour))), (0, vY.jsx)("label", {
-            className: HY()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: VY
+          }, OO.colour))), (0, zO.jsx)("label", {
+            className: LO()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: BO
             }),
-            style: VY ? {
-              background: bY
+            style: BO ? {
+              background: EO
             } : void 0,
-            title: qY,
+            title: nO,
             "data-pad-focusable": !0,
-            children: (0, vY.jsx)("input", {
+            children: (0, zO.jsx)("input", {
               type: "color",
-              "aria-label": qY,
-              value: bY,
-              onChange: YY => {
-                BY(YY.target.value)
+              "aria-label": nO,
+              value: EO,
+              onChange: OO => {
+                dO(OO.target.value)
               }
             })
           })]
@@ -626,278 +626,278 @@ export const modules = {
       })
     }
   },
-  9493: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => FY,
-      g: () => AY,
-      k: () => xY,
-      o: () => GY
+  9224: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => wO,
+      e: () => cO,
+      i: () => bO,
+      l: () => KO
     });
-    var lY = bY(64),
-      HY = bY(9498),
-      vY = bY(6488),
-      qY = bY(1792),
-      BY = bY(4846),
-      VY = bY(1391),
-      yY = bY.n(VY),
-      pY = bY(1776),
-      ZY = bY(2297),
-      fY = bY(9484),
-      CY = bY(9520),
-      oY = bY(1418);
+    var kO = EO(58),
+      LO = EO(9227),
+      zO = EO(6302),
+      nO = EO(1643),
+      dO = EO(4740),
+      BO = EO(1230),
+      HO = EO.n(BO),
+      QO = EO(1631),
+      hO = EO(2158),
+      VO = EO(9217),
+      tO = EO(9256),
+      gO = EO(1265);
 
-    function FY(YY) {
+    function wO(OO) {
       let {
-        label: QY,
-        onClick: bY,
-        checked: lY,
-        circleInfoText: HY,
-        className: BY,
-        disabled: VY,
-        note: pY
-      } = YY;
-      return (0, oY.jsxs)("div", {
-        "aria-disabled": VY || void 0,
+        label: yO,
+        onClick: EO,
+        checked: kO,
+        circleInfoText: LO,
+        className: dO,
+        disabled: BO,
+        note: QO
+      } = OO;
+      return (0, gO.jsxs)("div", {
+        "aria-disabled": BO || void 0,
         "data-pad-focusable": !0,
-        className: yY()("SettingBox CheckboxContainer", {
-          [BY]: BY,
-          SettingBoxDisabled: VY
+        className: HO()("SettingBox CheckboxContainer", {
+          [dO]: dO,
+          SettingBoxDisabled: BO
         }),
         onClick: () => {
-          VY || bY(!lY)
+          BO || EO(!kO)
         },
-        children: [(0, oY.jsxs)("div", {
+        children: [(0, gO.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, oY.jsx)("label", {
+          children: [(0, gO.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, oY.jsx)(vY.c, {
+            children: (0, gO.jsx)(zO.d, {
               className: "SettingsCheckbox",
-              checked: lY,
-              disabled: VY,
+              checked: kO,
+              disabled: BO,
               onChange: () => {}
             })
-          }), (0, oY.jsxs)("div", {
+          }), (0, gO.jsxs)("div", {
             className: "CheckboxText",
-            children: [QY, HY && (0, oY.jsx)("span", {
-              onClick: YY => YY.stopPropagation(),
-              children: (0, oY.jsx)(qY.d, {
+            children: [yO, LO && (0, gO.jsx)("span", {
+              onClick: OO => OO.stopPropagation(),
+              children: (0, gO.jsx)(nO.e, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: HY
+                hoverInfo: LO
               })
             })]
           })]
-        }), pY && (0, oY.jsx)("div", {
+        }), QO && (0, gO.jsx)("div", {
           className: "SettingNote",
-          children: pY
+          children: QO
         })]
       })
     }
 
-    function xY(YY) {
+    function bO(OO) {
       let {
-        name: QY,
-        onChange: bY,
-        min: HY,
-        max: vY,
-        step: BY,
-        initValue: VY,
-        circleInfoText: pY,
-        format: ZY,
-        formatLabel: fY = ZY,
-        className: CY,
-        padStep: FY,
-        disabled: xY = !1,
-        selectableMax: KY,
-        cappedNote: eY,
-        cappedNoteOnPush: GY = !1,
-        note: AY,
-        onChangeComplete: LY,
-        labelAction: mY
-      } = YY;
-      const [PY, rY] = (0, lY.useState)(VY), jY = (0, lY.useRef)(VY), [cY, hY] = (0, lY.useState)(!1);
-      (0, lY.useEffect)((() => {
-        VY !== jY.current && hY(!1), jY.current = VY, rY(VY)
-      }), [VY]), (0, lY.useEffect)((() => {
-        hY(!1)
-      }), [KY]);
-      const wY = void 0 !== KY && KY < vY,
-        dY = wY ? {
-          "--slider-selectable": (KY - HY) / (vY - HY)
+        name: yO,
+        onChange: EO,
+        min: LO,
+        max: zO,
+        step: dO,
+        initValue: BO,
+        circleInfoText: QO,
+        format: hO,
+        formatLabel: VO = hO,
+        className: tO,
+        padStep: wO,
+        disabled: bO = !1,
+        selectableMax: DO,
+        cappedNote: UO,
+        cappedNoteOnPush: KO = !1,
+        note: cO,
+        onChangeComplete: FO,
+        labelAction: fO
+      } = OO;
+      const [GO, ZO] = (0, kO.useState)(BO), vO = (0, kO.useRef)(BO), [JO, pO] = (0, kO.useState)(!1);
+      (0, kO.useEffect)((() => {
+        BO !== vO.current && pO(!1), vO.current = BO, ZO(BO)
+      }), [BO]), (0, kO.useEffect)((() => {
+        pO(!1)
+      }), [DO]);
+      const mO = void 0 !== DO && DO < zO,
+        jO = mO ? {
+          "--slider-selectable": (DO - LO) / (zO - LO)
         } : void 0,
-        gY = wY && eY && (!GY || cY) ? eY : AY,
-        zY = (0, oY.jsxs)("div", {
+        sO = mO && UO && (!KO || JO) ? UO : cO,
+        oO = (0, gO.jsxs)("div", {
           className: "SliderText",
-          children: [`${QY}: ${fY?fY(PY):PY}`, pY && (0, oY.jsx)(qY.d, {
+          children: [`${yO}: ${VO?VO(GO):GO}`, QO && (0, gO.jsx)(nO.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: pY
+            hoverInfo: QO
           })]
         });
-      return (0, oY.jsxs)("div", {
-        className: yY()("SettingBox SettingsSliderDiv", {
-          [CY]: CY,
-          SettingBoxDisabled: xY,
-          SliderCapped: wY
+      return (0, gO.jsxs)("div", {
+        className: HO()("SettingBox SettingsSliderDiv", {
+          [tO]: tO,
+          SettingBoxDisabled: bO,
+          SliderCapped: mO
         }),
-        style: dY,
-        children: [void 0 === mY && zY, void 0 !== mY && (0, oY.jsxs)("div", {
+        style: jO,
+        children: [void 0 === fO && oO, void 0 !== fO && (0, gO.jsxs)("div", {
           className: "SliderHeader",
-          children: [zY, mY]
-        }), (0, oY.jsx)("div", {
+          children: [oO, fO]
+        }), (0, gO.jsx)("div", {
           className: "SliderDiv",
-          children: (0, oY.jsx)(DY, {
-            value: PY,
-            min: HY,
-            max: vY,
-            step: BY,
-            onChange: YY => {
-              if (wY && YY > KY && hY(!0), wY && YY >= KY && PY === KY) return;
-              const QY = wY ? Math.min(YY, KY) : YY;
-              wY && QY < KY && hY(!1), jY.current = QY, rY(QY), bY(QY)
+          children: (0, gO.jsx)(RO, {
+            value: GO,
+            min: LO,
+            max: zO,
+            step: dO,
+            onChange: OO => {
+              if (mO && OO > DO && pO(!0), mO && OO >= DO && GO === DO) return;
+              const yO = mO ? Math.min(OO, DO) : OO;
+              mO && yO < DO && pO(!1), vO.current = yO, ZO(yO), EO(yO)
             },
-            onChangeComplete: LY && (() => {
-              LY(jY.current)
+            onChangeComplete: FO && (() => {
+              FO(vO.current)
             }),
-            format: ZY,
-            padStep: FY,
-            disabled: xY
+            format: hO,
+            padStep: wO,
+            disabled: bO
           })
-        }), gY && (0, oY.jsx)("div", {
+        }), sO && (0, gO.jsx)("div", {
           className: "SettingNote",
-          children: gY
+          children: sO
         })]
       })
     }
-    const KY = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const DO = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function eY(YY) {
-      var QY;
-      return (null !== (QY = String(YY).split(".")[1]) && void 0 !== QY ? QY : "").length
+    function UO(OO) {
+      var yO;
+      return (null !== (yO = String(OO).split(".")[1]) && void 0 !== yO ? yO : "").length
     }
 
-    function DY(YY) {
+    function RO(OO) {
       let {
-        value: QY,
-        min: bY,
-        max: vY,
-        step: qY,
-        onChange: BY,
-        orientation: VY,
-        reverse: yY,
-        setIsChanging: pY,
-        tooltip: ZY,
-        labels: FY,
-        handleLabel: xY,
-        format: DY,
-        onChangeStart: GY,
-        onChangeComplete: AY,
-        padStep: LY,
-        disabled: mY = !1
-      } = YY;
-      const PY = (0, lY.useRef)(null),
-        rY = (0, lY.useRef)(null);
-      (0, lY.useLayoutEffect)((() => {
-        var YY, QY, bY;
-        const lY = null !== (YY = null === (QY = PY.current) || void 0 === QY ? void 0 : QY.querySelector(".rangeslider")) && void 0 !== YY ? YY : null;
-        null === lY || void 0 === lY || lY.setAttribute("data-pad-slider", ""), null === lY || void 0 === lY || lY.setAttribute("data-pad-focusable", ""), null === lY || void 0 === lY || null === (bY = lY.querySelector(".rangeslider__handle")) || void 0 === bY || bY.setAttribute("data-pad-slider-handle", ""), rY.current = lY
-      }), []), (0, lY.useLayoutEffect)((() => {
-        var YY, QY;
-        mY ? null === (YY = rY.current) || void 0 === YY || YY.setAttribute("aria-disabled", "true") : null === (QY = rY.current) || void 0 === QY || QY.removeAttribute("aria-disabled")
-      }), [mY]);
-      const jY = Math.max(eY(qY), eY(bY)),
-        cY = YY => {
-          if (YY >= vY) return vY;
-          if (YY <= bY) return bY;
-          const QY = Number((Math.round((YY - bY) / qY) * qY + bY).toFixed(jY));
-          return Math.min(vY, Math.max(bY, QY))
+        value: yO,
+        min: EO,
+        max: zO,
+        step: nO,
+        onChange: dO,
+        orientation: BO,
+        reverse: HO,
+        setIsChanging: QO,
+        tooltip: hO,
+        labels: wO,
+        handleLabel: bO,
+        format: RO,
+        onChangeStart: KO,
+        onChangeComplete: cO,
+        padStep: FO,
+        disabled: fO = !1
+      } = OO;
+      const GO = (0, kO.useRef)(null),
+        ZO = (0, kO.useRef)(null);
+      (0, kO.useLayoutEffect)((() => {
+        var OO, yO, EO;
+        const kO = null !== (OO = null === (yO = GO.current) || void 0 === yO ? void 0 : yO.querySelector(".rangeslider")) && void 0 !== OO ? OO : null;
+        null === kO || void 0 === kO || kO.setAttribute("data-pad-slider", ""), null === kO || void 0 === kO || kO.setAttribute("data-pad-focusable", ""), null === kO || void 0 === kO || null === (EO = kO.querySelector(".rangeslider__handle")) || void 0 === EO || EO.setAttribute("data-pad-slider-handle", ""), ZO.current = kO
+      }), []), (0, kO.useLayoutEffect)((() => {
+        var OO, yO;
+        fO ? null === (OO = ZO.current) || void 0 === OO || OO.setAttribute("aria-disabled", "true") : null === (yO = ZO.current) || void 0 === yO || yO.removeAttribute("aria-disabled")
+      }), [fO]);
+      const vO = Math.max(UO(nO), UO(EO)),
+        JO = OO => {
+          if (OO >= zO) return zO;
+          if (OO <= EO) return EO;
+          const yO = Number((Math.round((OO - EO) / nO) * nO + EO).toFixed(vO));
+          return Math.min(zO, Math.max(EO, yO))
         },
-        hY = (0, lY.useRef)(AY);
-      hY.current = AY, (0, lY.useEffect)((() => {
-        const YY = PY.current;
-        if (!YY) return;
-        const QY = YY => {
-          var QY;
-          KY.has(YY.key) && (null === (QY = hY.current) || void 0 === QY || QY.call(hY))
+        pO = (0, kO.useRef)(cO);
+      pO.current = cO, (0, kO.useEffect)((() => {
+        const OO = GO.current;
+        if (!OO) return;
+        const yO = OO => {
+          var yO;
+          DO.has(OO.key) && (null === (yO = pO.current) || void 0 === yO || yO.call(pO))
         };
-        return YY.addEventListener("keyup", QY), () => {
-          YY.removeEventListener("keyup", QY)
+        return OO.addEventListener("keyup", yO), () => {
+          OO.removeEventListener("keyup", yO)
         }
       }), []);
-      const wY = (0, lY.useRef)(null),
-        dY = (0, lY.useRef)((() => {}));
-      dY.current = () => {
-        null === pY || void 0 === pY || pY(!1), null === AY || void 0 === AY || AY()
-      }, (0, lY.useLayoutEffect)((() => {
-        const YY = wY.current,
-          QY = PY.current;
-        let bY = !1;
-        const lY = () => {
-            YY.state.active && YY.handleEnd()
+      const mO = (0, kO.useRef)(null),
+        jO = (0, kO.useRef)((() => {}));
+      jO.current = () => {
+        null === QO || void 0 === QO || QO(!1), null === cO || void 0 === cO || cO()
+      }, (0, kO.useLayoutEffect)((() => {
+        const OO = mO.current,
+          yO = GO.current;
+        let EO = !1;
+        const kO = () => {
+            OO.state.active && OO.handleEnd()
           },
-          HY = YY => {
-            bY = Array.from(YY.touches).some((YY => YY.target instanceof Node && QY.contains(YY.target))), "touchcancel" !== YY.type || bY || lY()
+          LO = OO => {
+            EO = Array.from(OO.touches).some((OO => OO.target instanceof Node && yO.contains(OO.target))), "touchcancel" !== OO.type || EO || kO()
           },
-          vY = () => {
-            bY || document.hasFocus() || lY()
+          zO = () => {
+            EO || document.hasFocus() || kO()
           },
-          qY = YY => {
-            bY || YY.buttons !== 1 << [0, 2, 1][YY.button] || lY()
+          nO = OO => {
+            EO || OO.buttons !== 1 << [0, 2, 1][OO.button] || kO()
           };
-        return QY.addEventListener("touchstart", HY, !0), QY.addEventListener("touchend", HY, !0), QY.addEventListener("touchcancel", HY, !0), window.addEventListener("blur", vY), document.addEventListener("mousedown", qY, !0), () => {
-          QY.removeEventListener("touchstart", HY, !0), QY.removeEventListener("touchend", HY, !0), QY.removeEventListener("touchcancel", HY, !0), window.removeEventListener("blur", vY), document.removeEventListener("mousedown", qY, !0), document.removeEventListener("mousemove", YY.handleDrag), document.removeEventListener("mouseup", YY.handleEnd), YY.state.active && dY.current()
+        return yO.addEventListener("touchstart", LO, !0), yO.addEventListener("touchend", LO, !0), yO.addEventListener("touchcancel", LO, !0), window.addEventListener("blur", zO), document.addEventListener("mousedown", nO, !0), () => {
+          yO.removeEventListener("touchstart", LO, !0), yO.removeEventListener("touchend", LO, !0), yO.removeEventListener("touchcancel", LO, !0), window.removeEventListener("blur", zO), document.removeEventListener("mousedown", nO, !0), document.removeEventListener("mousemove", OO.handleDrag), document.removeEventListener("mouseup", OO.handleEnd), OO.state.active && jO.current()
         }
       }), []);
-      const gY = (0, lY.useRef)(!1);
-      return (0, fY.g)(rY, {
-        adjust: YY => {
-          if (mY) return;
-          const lY = null !== LY && void 0 !== LY ? LY : Math.max(qY, Math.round((vY - bY) / 20 / qY) * qY),
-            HY = cY(QY + YY * lY * (yY ? -1 : 1));
-          HY !== QY && (null === GY || void 0 === GY || GY(), BY(HY), null === AY || void 0 === AY || AY())
+      const sO = (0, kO.useRef)(!1);
+      return (0, VO.c)(ZO, {
+        adjust: OO => {
+          if (fO) return;
+          const kO = null !== FO && void 0 !== FO ? FO : Math.max(nO, Math.round((zO - EO) / 20 / nO) * nO),
+            LO = JO(yO + OO * kO * (HO ? -1 : 1));
+          LO !== yO && (null === KO || void 0 === KO || KO(), dO(LO), null === cO || void 0 === cO || cO())
         },
-        setFraction: YY => {
-          if (mY) return;
-          const lY = cY(bY + (yY ? 1 - YY : YY) * (vY - bY));
-          lY !== QY && (gY.current || (gY.current = !0, null === GY || void 0 === GY || GY()), BY(lY))
+        setFraction: OO => {
+          if (fO) return;
+          const kO = JO(EO + (HO ? 1 - OO : OO) * (zO - EO));
+          kO !== yO && (sO.current || (sO.current = !0, null === KO || void 0 === KO || KO()), dO(kO))
         },
         endDrag: () => {
-          gY.current && (gY.current = !1, null === AY || void 0 === AY || AY())
+          sO.current && (sO.current = !1, null === cO || void 0 === cO || cO())
         }
-      }), (0, oY.jsx)("div", {
-        ref: PY,
+      }), (0, gO.jsx)("div", {
+        ref: GO,
         style: {
           display: "contents"
         },
-        ...CY.c,
-        children: (0, oY.jsx)(HY.c, {
-          ref: wY,
-          value: QY,
-          min: bY,
-          max: vY,
-          step: qY,
-          onChange: (YY, QY) => {
-            if ("keydown" !== QY.type) {
-              if ("mousemove" === QY.type && 0 === QY.buttons) return void wY.current.handleEnd();
-              if (wY.current.state.limit <= 0) return
+        ...tO.d,
+        children: (0, gO.jsx)(LO.d, {
+          ref: mO,
+          value: yO,
+          min: EO,
+          max: zO,
+          step: nO,
+          onChange: (OO, yO) => {
+            if ("keydown" !== yO.type) {
+              if ("mousemove" === yO.type && 0 === yO.buttons) return void mO.current.handleEnd();
+              if (mO.current.state.limit <= 0) return
             }
-            BY(cY(YY))
+            dO(JO(OO))
           },
-          orientation: VY,
-          reverse: yY,
-          tooltip: ZY,
-          labels: FY,
-          handleLabel: xY,
-          format: DY,
+          orientation: BO,
+          reverse: HO,
+          tooltip: hO,
+          labels: wO,
+          handleLabel: bO,
+          format: RO,
           onChangeStart: () => {
-            null === GY || void 0 === GY || GY(), null === pY || void 0 === pY || pY(!0)
+            null === KO || void 0 === KO || KO(), null === QO || void 0 === QO || QO(!0)
           },
           onChangeComplete: () => {
-            dY.current()
+            jO.current()
           }
         })
       })
     }
-    async function GY() {
-      const YY = pY.NotificationProvider.showPromptPopup({
+    async function KO() {
+      const OO = QO.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -905,377 +905,377 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await YY.getResult() && (0, ZY.reloadBloxd)()
+      !0 === await OO.getResult() && (0, hO.reloadBloxd)()
     }
 
-    function AY(YY) {
+    function cO(OO) {
       let {
-        label: QY,
-        options: bY,
-        value: lY,
-        onChange: HY,
-        circleInfoText: vY
-      } = YY;
-      return (0, oY.jsxs)("div", {
+        label: yO,
+        options: EO,
+        value: kO,
+        onChange: LO,
+        circleInfoText: zO
+      } = OO;
+      return (0, gO.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, oY.jsxs)("div", {
+        children: [(0, gO.jsxs)("div", {
           className: "SliderText",
-          children: [QY, vY && (0, oY.jsx)(qY.d, {
+          children: [yO, zO && (0, gO.jsx)(nO.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: vY
+            hoverInfo: zO
           })]
-        }), (0, oY.jsx)(BY.e, {
-          ariaLabel: QY,
-          options: bY,
-          value: lY,
-          onChange: HY
+        }), (0, gO.jsx)(dO.c, {
+          ariaLabel: yO,
+          options: EO,
+          value: kO,
+          onChange: LO
         })]
       })
     }
   },
-  12047: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => fY
+  11804: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => VO
     });
-    var lY = bY(1932),
-      HY = bY(16),
-      vY = bY(1517),
-      qY = bY(12052),
-      BY = bY(4217),
-      VY = bY(4287),
-      yY = bY(4158),
-      pY = bY(9493),
-      ZY = bY(1418);
+    var kO = EO(1787),
+      LO = EO(21),
+      zO = EO(1358),
+      nO = EO(11812),
+      dO = EO(4134),
+      BO = EO(4182),
+      HO = EO(4082),
+      QO = EO(9224),
+      hO = EO(1265);
 
-    function fY() {
+    function VO() {
       const {
-        t: YY
-      } = (0, vY.B)(), {
-        gameState: QY
-      } = (0, HY.o)(["gameState"]), bY = (0, qY.j)((0, yY.k)("runningSpeed"), (0, yY.k)("walkingSpeed")), fY = !(0, BY.o)((0, VY.g)().hudElements, "sprint");
-      return "inGame" !== QY || bY ? (0, ZY.jsx)(pY.c, {
-        label: YY("touchSettings:sprintKey"),
-        checked: fY,
-        onClick: YY => {
-          (0, BY.N)("sprint", !YY), (0, lY.reportAnalyticsClick)({
+        t: OO
+      } = (0, zO.B)(), {
+        gameState: yO
+      } = (0, LO.r)(["gameState"]), EO = (0, nO.l)((0, HO.k)("runningSpeed"), (0, HO.k)("walkingSpeed")), VO = !(0, dO.u)((0, BO.f)().hudElements, "sprint");
+      return "inGame" !== yO || EO ? (0, hO.jsx)(QO.d, {
+        label: OO("touchSettings:sprintKey"),
+        checked: VO,
+        onClick: OO => {
+          (0, dO.S)("sprint", !OO), (0, kO.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: YY ? "show" : "hide"
+            value: OO ? "show" : "hide"
           })
         },
-        circleInfoText: YY("touchSettings:sprintKeyInfo")
+        circleInfoText: OO("touchSettings:sprintKeyInfo")
       }) : null
     }
   },
-  12054: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => VY
+  11818: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => BO
     });
-    var lY = bY(16),
-      HY = bY(12062),
-      vY = bY(1517),
-      qY = bY(9493),
-      BY = bY(1418);
+    var kO = EO(21),
+      LO = EO(11824),
+      zO = EO(1358),
+      nO = EO(9224),
+      dO = EO(1265);
 
-    function VY() {
+    function BO() {
       const {
-        t: YY
-      } = (0, vY.B)(), {
-        clientEscMenuOptions: QY
-      } = (0, lY.o)(["clientEscMenuOptions"]);
-      return (0, HY.e)() ? (0, BY.jsx)(qY.c, {
-        label: YY("settingsMenu:vibration"),
-        checked: QY.vibration,
-        onClick: YY => {
-          lY.d.setClientEscMenuOptions({
-            vibration: YY
+        t: OO
+      } = (0, zO.B)(), {
+        clientEscMenuOptions: yO
+      } = (0, kO.r)(["clientEscMenuOptions"]);
+      return (0, LO.c)() ? (0, dO.jsx)(nO.d, {
+        label: OO("settingsMenu:vibration"),
+        checked: yO.vibration,
+        onClick: OO => {
+          kO.e.setClientEscMenuOptions({
+            vibration: OO
           })
         },
-        circleInfoText: YY("settingsMenu:vibrationInfo")
+        circleInfoText: OO("settingsMenu:vibrationInfo")
       }) : null
     }
   },
-  12065: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => Ib,
-      c: () => nb
+  11833: (OO, yO, EO) => {
+    EO.d(yO, {
+      f: () => YE,
+      d: () => aE
     });
-    var lY = bY(64),
-      HY = bY(1932),
-      vY = bY(16),
-      qY = bY(1517),
-      BY = bY(1776),
-      VY = bY(9493),
-      yY = bY(12074),
-      pY = bY(1900),
-      ZY = bY(1391),
-      fY = bY.n(ZY),
-      CY = bY(1853),
-      oY = bY(1813),
-      FY = bY(12080),
-      xY = bY(4217),
-      KY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1787),
+      zO = EO(21),
+      nO = EO(1358),
+      dO = EO(1631),
+      BO = EO(9224),
+      HO = EO(11841),
+      QO = EO(1768),
+      hO = EO(1230),
+      VO = EO.n(hO),
+      tO = EO(1710),
+      gO = EO(1674),
+      wO = EO(11849),
+      bO = EO(4134),
+      DO = EO(1265);
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        className: QY,
-        keepPlace: bY
-      } = YY;
-      return bY ? (0, KY.jsx)("div", {
-        className: fY()(QY, "Placeholder")
+        className: yO,
+        keepPlace: EO
+      } = OO;
+      return EO ? (0, DO.jsx)("div", {
+        className: VO()(yO, "Placeholder")
       }) : null
     }
 
-    function DY(YY) {
+    function RO(OO) {
       let {
-        id: QY,
-        elements: bY,
-        actionButtons: lY,
-        keyNames: HY,
-        className: vY,
-        keepPlace: BY,
-        onHidden: VY
-      } = YY;
+        id: yO,
+        elements: EO,
+        actionButtons: kO,
+        keyNames: LO,
+        className: zO,
+        keepPlace: dO,
+        onHidden: BO
+      } = OO;
       const {
-        t: yY
-      } = (0, qY.B)();
-      if (!FY.i[QY].hide) return (0, KY.jsx)(eY, {
-        className: vY,
-        keepPlace: BY
+        t: HO
+      } = (0, nO.B)();
+      if (!wO.h[yO].hide) return (0, DO.jsx)(UO, {
+        className: zO,
+        keepPlace: dO
       });
-      const ZY = (0, xY.o)(bY, QY);
-      return (0, KY.jsx)(pY.Y, {
-        className: vY,
-        ariaLabel: yY(ZY ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, FY.x)(QY, lY, yY, HY)
+      const hO = (0, bO.u)(EO, yO);
+      return (0, DO.jsx)(QO.X, {
+        className: zO,
+        ariaLabel: HO(hO ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, wO.r)(yO, kO, HO, LO)
         }),
-        pressed: !ZY,
+        pressed: !hO,
         onClick: () => {
-          VY(QY, !ZY)
+          BO(yO, !hO)
         },
-        children: (0, KY.jsx)(oY.e, {
-          name: ZY ? "eye-slash" : "eye"
+        children: (0, DO.jsx)(gO.c, {
+          name: hO ? "eye-slash" : "eye"
         })
       })
     }
 
-    function GY(YY) {
+    function KO(OO) {
       let {
-        id: QY,
-        elements: bY,
-        actionButtons: lY,
-        keyNames: HY,
-        className: vY,
-        keepPlace: BY,
-        onlyWhenMoved: VY,
-        locked: yY,
-        onReset: ZY
-      } = YY;
+        id: yO,
+        elements: EO,
+        actionButtons: kO,
+        keyNames: LO,
+        className: zO,
+        keepPlace: dO,
+        onlyWhenMoved: BO,
+        locked: HO,
+        onReset: hO
+      } = OO;
       const {
-        t: fY
-      } = (0, qY.B)(), CY = (0, xY.D)(bY[QY]);
-      return VY && CY ? (0, KY.jsx)(eY, {
-        className: vY,
-        keepPlace: BY
-      }) : (0, KY.jsx)(pY.Y, {
-        className: vY,
-        disabled: CY || yY,
-        ariaLabel: fY("hudLayout:resetElement", {
-          name: (0, FY.x)(QY, lY, fY, HY)
+        t: VO
+      } = (0, nO.B)(), tO = (0, bO.I)(EO[yO]);
+      return BO && tO ? (0, DO.jsx)(UO, {
+        className: zO,
+        keepPlace: dO
+      }) : (0, DO.jsx)(QO.X, {
+        className: zO,
+        disabled: tO || HO,
+        ariaLabel: VO("hudLayout:resetElement", {
+          name: (0, wO.r)(yO, kO, VO, LO)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: QY
+          value: yO
         },
-        onClick: YY => {
-          VY && PY(YY.currentTarget), ZY(QY)
+        onClick: OO => {
+          BO && GO(OO.currentTarget), hO(yO)
         },
-        children: (0, KY.jsx)(oY.e, {
+        children: (0, DO.jsx)(gO.c, {
           name: "rotate-left"
         })
       })
     }
 
-    function AY(YY) {
+    function cO(OO) {
       let {
-        id: QY,
-        actionButtons: bY,
-        keyNames: lY,
-        className: HY,
-        keepPlace: vY,
-        locked: BY,
-        lockable: VY,
-        onLocked: yY
-      } = YY;
+        id: yO,
+        actionButtons: EO,
+        keyNames: kO,
+        className: LO,
+        keepPlace: zO,
+        locked: dO,
+        lockable: BO,
+        onLocked: HO
+      } = OO;
       const {
-        t: ZY
-      } = (0, qY.B)();
-      return VY || BY ? (0, KY.jsx)(pY.Y, {
-        className: HY,
-        ariaLabel: ZY(BY ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, FY.x)(QY, bY, ZY, lY)
+        t: hO
+      } = (0, nO.B)();
+      return BO || dO ? (0, DO.jsx)(QO.X, {
+        className: LO,
+        ariaLabel: hO(dO ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, wO.r)(yO, EO, hO, kO)
         }),
-        pressed: BY,
-        active: BY,
+        pressed: dO,
+        active: dO,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${BY?"unlock":"lock"}:${QY}`
+          value: `${dO?"unlock":"lock"}:${yO}`
         },
         onClick: () => {
-          yY(QY, !BY)
+          HO(yO, !dO)
         },
-        children: (0, KY.jsx)(oY.e, {
-          name: BY ? "lock" : "lock-open"
+        children: (0, DO.jsx)(gO.c, {
+          name: dO ? "lock" : "lock-open"
         })
-      }) : (0, KY.jsx)(eY, {
-        className: HY,
-        keepPlace: vY
+      }) : (0, DO.jsx)(UO, {
+        className: LO,
+        keepPlace: zO
       })
     }
 
-    function LY(YY) {
+    function FO(OO) {
       let {
-        className: QY,
-        open: bY,
-        name: lY,
-        onToggle: HY
-      } = YY;
+        className: yO,
+        open: EO,
+        name: kO,
+        onToggle: LO
+      } = OO;
       const {
-        t: vY
-      } = (0, qY.B)();
-      return (0, KY.jsx)(pY.Y, {
-        className: QY,
-        ariaLabel: vY(bY ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: lY
+        t: zO
+      } = (0, nO.B)();
+      return (0, DO.jsx)(QO.X, {
+        className: yO,
+        ariaLabel: zO(EO ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: kO
         }),
-        pressed: bY,
+        pressed: EO,
         analyticsClick: {
           id: "hud_layout.children",
-          value: bY ? "close" : "open"
+          value: EO ? "close" : "open"
         },
         onClick: () => {
-          HY(!bY)
+          LO(!EO)
         },
-        children: (0, KY.jsx)(oY.e, {
-          name: bY ? "angle-up" : "angle-down"
+        children: (0, DO.jsx)(gO.c, {
+          name: EO ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function mY(YY, QY) {
-      var bY;
-      YY.contains(document.activeElement) && QY.focus({
+    function fO(OO, yO) {
+      var EO;
+      OO.contains(document.activeElement) && yO.focus({
         preventScroll: !0
-      }), null === (bY = (0, CY.e)()) || void 0 === bY || bY.handOverPadFocus(YY, QY)
+      }), null === (EO = (0, tO.h)()) || void 0 === EO || EO.handOverPadFocus(OO, yO)
     }
 
-    function PY(YY) {
-      const QY = YY.closest("[data-hud-row]"),
-        bY = null === QY || void 0 === QY ? void 0 : QY.querySelector(".HudElementRowName");
-      return !(!QY || !bY) && (mY(QY, bY), !0)
+    function GO(OO) {
+      const yO = OO.closest("[data-hud-row]"),
+        EO = null === yO || void 0 === yO ? void 0 : yO.querySelector(".HudElementRowName");
+      return !(!yO || !EO) && (fO(yO, EO), !0)
     }
-    const rY = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+    const ZO = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
 
-    function jY(YY, QY) {
-      return "joystick" === YY && !QY
+    function vO(OO, yO) {
+      return "joystick" === OO && !yO
     }
 
-    function cY() {
+    function JO() {
       const {
-        t: YY
-      } = (0, qY.B)();
-      return (0, KY.jsx)(pY.Y, {
+        t: OO
+      } = (0, nO.B)();
+      return (0, DO.jsx)(QO.X, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: YY => {
-          const QY = YY.currentTarget;
-          if (!PY(QY)) {
-            const YY = function(YY) {
-              var QY, bY;
-              const lY = [YY.previousElementSibling, YY.nextElementSibling].find((YY => YY instanceof HTMLElement && YY.matches(rY)));
-              return null !== (QY = null !== lY && void 0 !== lY ? lY : null === (bY = YY.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === bY ? void 0 : bY.querySelector(`:is(${rY}):not(.HudFixJoystickButton)`)) && void 0 !== QY ? QY : null
-            }(QY);
-            YY && mY(QY, YY)
+        onClick: OO => {
+          const yO = OO.currentTarget;
+          if (!GO(yO)) {
+            const OO = function(OO) {
+              var yO, EO;
+              const kO = [OO.previousElementSibling, OO.nextElementSibling].find((OO => OO instanceof HTMLElement && OO.matches(ZO)));
+              return null !== (yO = null !== kO && void 0 !== kO ? kO : null === (EO = OO.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === EO ? void 0 : EO.querySelector(`:is(${ZO}):not(.HudFixJoystickButton)`)) && void 0 !== yO ? yO : null
+            }(yO);
+            OO && fO(yO, OO)
           }
-          vY.d.setClientEscMenuOptions({
+          zO.e.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: YY("hudLayout:fixJoystick")
+        children: OO("hudLayout:fixJoystick")
       })
     }
-    var hY = bY(84),
-      wY = bY(1598),
-      dY = bY(1587),
-      gY = bY(4809),
-      zY = bY(4158),
-      iY = bY(5439),
-      uY = bY(12088),
-      OY = bY(12097),
-      WY = bY(4283),
-      tY = bY(4293),
-      EY = bY(5796),
-      UY = bY(105),
-      NY = bY(446),
-      IY = bY(12100);
-    const sY = YY => ({
-      [FY.f]: YY
+    var pO = EO(74),
+      mO = EO(1443),
+      jO = EO(1431),
+      sO = EO(4692),
+      oO = EO(4082),
+      iO = EO(5309),
+      lO = EO(11854),
+      TO = EO(11860),
+      uO = EO(4180),
+      qO = EO(4185),
+      xO = EO(5689),
+      NO = EO(92),
+      IO = EO(404),
+      YO = EO(11864);
+    const XO = OO => ({
+      [wO.f]: OO
     });
 
-    function nY(YY) {
+    function aO(OO) {
       let {
-        id: QY,
-        slot: bY,
-        icon: HY,
-        label: vY,
-        hidden: qY,
-        className: BY,
-        face: VY
-      } = YY;
-      const yY = (0, lY.useRef)(null);
-      return (0, lY.useLayoutEffect)((() => {
-        VY && yY.current && (0, IY.j)(yY.current, VY)
-      }), [VY]), (0, KY.jsxs)("div", {
-        className: fY()("TouchKeyHit", `TouchSlot${bY}`, BY, {
-          HudPreviewGhost: qY.has(QY)
+        id: yO,
+        slot: EO,
+        icon: LO,
+        label: zO,
+        hidden: nO,
+        className: dO,
+        face: BO
+      } = OO;
+      const HO = (0, kO.useRef)(null);
+      return (0, kO.useLayoutEffect)((() => {
+        BO && HO.current && (0, YO.o)(HO.current, BO)
+      }), [BO]), (0, DO.jsxs)("div", {
+        className: VO()("TouchKeyHit", `TouchSlot${EO}`, dO, {
+          HudPreviewGhost: nO.has(yO)
         }),
-        ...sY(QY),
-        children: [VY && (0, KY.jsx)("div", {
-          ref: yY,
-          className: fY()("TouchKey", {
-            Labelled: VY.classList.contains("Labelled")
+        ...XO(yO),
+        children: [BO && (0, DO.jsx)("div", {
+          ref: HO,
+          className: VO()("TouchKey", {
+            Labelled: BO.classList.contains("Labelled")
           })
-        }), !VY && (0, KY.jsxs)("div", {
-          className: fY()("TouchKey", {
-            Labelled: void 0 !== vY
+        }), !BO && (0, DO.jsxs)("div", {
+          className: VO()("TouchKey", {
+            Labelled: void 0 !== zO
           }),
-          children: [HY && (0, KY.jsx)(oY.e, {
-            name: HY
-          }), void 0 !== vY && (0, KY.jsx)("span", {
+          children: [LO && (0, DO.jsx)(gO.c, {
+            name: LO
+          }), void 0 !== zO && (0, DO.jsx)("span", {
             className: "TouchKeyLabel",
-            children: vY
+            children: zO
           })]
         })]
       })
     }
 
-    function MY(YY) {
+    function CO(OO) {
       let {
-        item: QY,
-        selected: bY
-      } = YY;
-      const HY = (0, lY.useRef)(null);
-      return (0, lY.useLayoutEffect)((() => {
-        HY.current && (0, IY.j)(HY.current, QY)
-      }), [QY]), (0, KY.jsx)("div", {
-        ref: HY,
-        className: fY()("InvenItem", {
-          Selected: bY
+        item: yO,
+        selected: EO
+      } = OO;
+      const LO = (0, kO.useRef)(null);
+      return (0, kO.useLayoutEffect)((() => {
+        LO.current && (0, YO.o)(LO.current, yO)
+      }), [yO]), (0, DO.jsx)("div", {
+        ref: LO,
+        className: VO()("InvenItem", {
+          Selected: EO
         })
       })
     }
-    const aY = {
+    const PO = {
       emotes: "face-smile",
       perspective: "video",
       scoreboard: "list",
@@ -1285,169 +1285,169 @@ export const modules = {
       settings: "gear"
     };
 
-    function XY(YY) {
+    function rO(OO) {
       let {
-        id: QY,
-        hidden: bY,
-        parked: lY,
-        unslotted: HY
-      } = YY;
-      return (0, KY.jsx)("div", {
-        className: fY()("TopRightIcon", tY.q[QY], {
-          HudPreviewGhost: bY.has(QY),
-          [WY.c]: void 0 !== lY,
-          [WY.e]: HY
+        id: yO,
+        hidden: EO,
+        parked: kO,
+        unslotted: LO
+      } = OO;
+      return (0, DO.jsx)("div", {
+        className: VO()("TopRightIcon", qO.i[yO], {
+          HudPreviewGhost: EO.has(yO),
+          [uO.c]: void 0 !== kO,
+          [uO.d]: LO
         }),
-        style: void 0 === lY ? void 0 : {
-          "--parked": lY
+        style: void 0 === kO ? void 0 : {
+          "--parked": kO
         },
-        children: (0, KY.jsx)("div", {
+        children: (0, DO.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...sY(QY),
-          children: (0, KY.jsx)("div", {
+          ...XO(yO),
+          children: (0, DO.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, KY.jsx)(oY.e, {
-              name: aY[QY]
+            children: (0, DO.jsx)(gO.c, {
+              name: PO[yO]
             })
           })
         })
       })
     }
 
-    function TY(YY) {
+    function WO(OO) {
       let {
-        portraitPhone: QY,
-        hidden: bY,
-        moved: lY
-      } = YY;
-      const HY = [...xY.B].reverse(),
-        vY = HY.filter((YY => bY.has(YY) && !lY.has(YY)));
-      return (0, KY.jsx)("div", {
-        className: fY()("TopRightIcons TouchInGame", {
-          Column: QY
+        portraitPhone: yO,
+        hidden: EO,
+        moved: kO
+      } = OO;
+      const LO = [...bO.E].reverse(),
+        zO = LO.filter((OO => EO.has(OO) && !kO.has(OO)));
+      return (0, DO.jsx)("div", {
+        className: VO()("TopRightIcons TouchInGame", {
+          Column: yO
         }),
-        children: HY.map((YY => {
-          const QY = vY.indexOf(YY);
-          return (0, KY.jsx)(XY, {
-            id: YY,
-            hidden: bY,
-            parked: QY < 0 ? void 0 : QY,
-            unslotted: bY.has(YY) && lY.has(YY)
-          }, YY)
+        children: LO.map((OO => {
+          const yO = zO.indexOf(OO);
+          return (0, DO.jsx)(rO, {
+            id: OO,
+            hidden: EO,
+            parked: yO < 0 ? void 0 : yO,
+            unslotted: EO.has(OO) && kO.has(OO)
+          }, OO)
         }))
       })
     }
 
-    function RY(YY) {
+    function AO(OO) {
       let {
-        portraitPhone: QY,
-        row: bY,
-        hidden: HY,
-        moved: vY
-      } = YY;
+        portraitPhone: yO,
+        row: EO,
+        hidden: LO,
+        moved: zO
+      } = OO;
       const {
-        rowIcons: qY,
-        pinnedIcons: BY,
-        trayState: VY
-      } = bY, yY = QY ? (0, WY.B)(qY) : [], pY = qY.filter((YY => "settings" === YY)), ZY = qY.filter((YY => "settings" !== YY && !yY.includes(YY))).reverse(), CY = yY.length > 0 && "gone" === VY, FY = [...pY, ...CY ? ["tray"] : [], ...ZY].filter((YY => "tray" === YY || HY.has(YY) && !vY.has(YY))), xY = YY => {
-        const QY = FY.indexOf(YY);
-        return QY < 0 ? void 0 : QY
-      }, eY = (YY, QY) => (0, KY.jsx)(XY, {
-        id: YY,
-        hidden: HY,
-        parked: QY ? xY(YY) : void 0,
-        unslotted: QY && HY.has(YY) && vY.has(YY)
-      }, YY), DY = xY("tray");
-      return (0, KY.jsxs)("div", {
-        className: fY()("TopRightIcons TouchInGame LegacyTouchRow", {
-          Column: QY
+        rowIcons: nO,
+        pinnedIcons: dO,
+        trayState: BO
+      } = EO, HO = yO ? (0, uO.E)(nO) : [], QO = nO.filter((OO => "settings" === OO)), hO = nO.filter((OO => "settings" !== OO && !HO.includes(OO))).reverse(), tO = HO.length > 0 && "gone" === BO, wO = [...QO, ...tO ? ["tray"] : [], ...hO].filter((OO => "tray" === OO || LO.has(OO) && !zO.has(OO))), bO = OO => {
+        const yO = wO.indexOf(OO);
+        return yO < 0 ? void 0 : yO
+      }, UO = (OO, yO) => (0, DO.jsx)(rO, {
+        id: OO,
+        hidden: LO,
+        parked: yO ? bO(OO) : void 0,
+        unslotted: yO && LO.has(OO) && zO.has(OO)
+      }, OO), RO = bO("tray");
+      return (0, DO.jsxs)("div", {
+        className: VO()("TopRightIcons TouchInGame LegacyTouchRow", {
+          Column: yO
         }),
-        children: [pY.map((YY => eY(YY, !0))), yY.length > 0 && (0, KY.jsxs)("div", {
-          className: fY()("TopRightIcon TopRightTrayToggle Open", {
-            [WY.c]: CY
+        children: [QO.map((OO => UO(OO, !0))), HO.length > 0 && (0, DO.jsxs)("div", {
+          className: VO()("TopRightIcon TopRightTrayToggle Open", {
+            [uO.c]: tO
           }),
-          style: void 0 === DY ? void 0 : {
-            "--parked": DY
+          style: void 0 === RO ? void 0 : {
+            "--parked": RO
           },
-          children: [(0, KY.jsx)("div", {
-            className: fY()("UiItemIcon SmallTextBold", {
-              HudPreviewGhost: "filled" !== VY
+          children: [(0, DO.jsx)("div", {
+            className: VO()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== BO
             }),
-            children: (0, KY.jsx)("div", {
+            children: (0, DO.jsx)("div", {
               className: "ScaleOnHover",
-              children: (0, KY.jsx)(oY.e, {
+              children: (0, DO.jsx)(gO.c, {
                 name: "ellipsis"
               })
             })
-          }), (0, KY.jsx)("div", {
+          }), (0, DO.jsx)("div", {
             className: "TopRightTray",
-            children: yY.map((YY => eY(YY, !1)))
+            children: HO.map((OO => UO(OO, !1)))
           })]
-        }), ZY.map((YY => (0, KY.jsxs)(lY.Fragment, {
-          children: ["perspective" === YY && null !== BY.rightOfCamera && (0, KY.jsx)(SY, {
-            icon: BY.rightOfCamera
-          }), eY(YY, !0)]
-        }, YY))), null !== BY.leftEnd && (0, KY.jsx)(SY, {
-          icon: BY.leftEnd
+        }), hO.map((OO => (0, DO.jsxs)(kO.Fragment, {
+          children: ["perspective" === OO && null !== dO.rightOfCamera && (0, DO.jsx)(eO, {
+            icon: dO.rightOfCamera
+          }), UO(OO, !0)]
+        }, OO))), null !== dO.leftEnd && (0, DO.jsx)(eO, {
+          icon: dO.leftEnd
         })]
       })
     }
 
-    function SY(YY) {
+    function eO(OO) {
       let {
-        icon: QY
-      } = YY;
-      return (0, KY.jsx)("div", {
+        icon: yO
+      } = OO;
+      return (0, DO.jsx)("div", {
         className: "TopRightIcon",
-        children: (0, KY.jsx)("div", {
+        children: (0, DO.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, KY.jsx)("div", {
+          children: (0, DO.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, KY.jsx)(oY.e, {
-              name: QY
+            children: (0, DO.jsx)(gO.c, {
+              name: yO
             })
           })
         })
       })
     }
 
-    function JY() {
-      return (0, KY.jsx)("div", {
+    function SO() {
+      return (0, DO.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, KY.jsx)("div", {
+        children: (0, DO.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, KY.jsx)("div", {
+          children: (0, DO.jsx)("div", {
             className: "SocialBar",
-            children: (0, KY.jsx)("div", {
+            children: (0, DO.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, KY.jsx)("div", {
+              children: (0, DO.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, KY.jsxs)("div", {
+                children: (0, DO.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, KY.jsxs)("div", {
+                  children: [(0, DO.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, KY.jsx)("div", {
+                    children: [(0, DO.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, KY.jsx)("div", {
+                    }), (0, DO.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, KY.jsx)(oY.e, {
+                      children: (0, DO.jsx)(gO.c, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, KY.jsx)("div", {
+                  }), (0, DO.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, KY.jsx)("div", {
+                    children: (0, DO.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, KY.jsxs)("div", {
+                  }), (0, DO.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, KY.jsx)("div", {
+                    children: [(0, DO.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, KY.jsx)("div", {
+                    }), (0, DO.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, KY.jsx)(oY.e, {
+                      children: (0, DO.jsx)(gO.c, {
                         name: "user"
                       })
                     })]
@@ -1459,7 +1459,7 @@ export const modules = {
         })
       })
     }
-    const kY = [{
+    const MO = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -1476,66 +1476,66 @@ export const modules = {
       leftMs: null
     }];
 
-    function YQ(YY) {
+    function Oy(OO) {
       let {
-        ghost: QY
-      } = YY;
+        ghost: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)();
-      return (0, KY.jsx)("div", {
-        className: fY()("EffectInfosWrapper", {
-          HudPreviewGhost: QY
+        t: EO
+      } = (0, nO.B)();
+      return (0, DO.jsx)("div", {
+        className: VO()("EffectInfosWrapper", {
+          HudPreviewGhost: yO
         }),
-        ...sY("effects"),
-        children: kY.map((YY => {
+        ...XO("effects"),
+        children: MO.map((OO => {
           let {
-            icon: QY,
-            labelKey: lY,
-            level: HY,
-            leftMs: vY
-          } = YY;
-          return (0, KY.jsxs)("div", {
+            icon: yO,
+            labelKey: kO,
+            level: LO,
+            leftMs: zO
+          } = OO;
+          return (0, DO.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, KY.jsx)("span", {
+            children: [(0, DO.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, KY.jsx)(oY.e, {
-                name: QY
+              children: (0, DO.jsx)(gO.c, {
+                name: yO
               })
-            }), (0, KY.jsxs)("div", {
-              className: fY()("EffectInfoRightSide", {
-                Untimed: null === vY
+            }), (0, DO.jsxs)("div", {
+              className: VO()("EffectInfoRightSide", {
+                Untimed: null === zO
               }),
-              children: [(0, KY.jsxs)("div", {
+              children: [(0, DO.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, KY.jsx)("div", {
+                children: [(0, DO.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: bY(lY)
-                }), HY > 1 && (0, KY.jsx)("div", {
+                  children: EO(kO)
+                }), LO > 1 && (0, DO.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, NY.M)(HY)
+                  children: (0, IO.F)(LO)
                 })]
-              }), null !== vY && (0, KY.jsx)("div", {
+              }), null !== zO && (0, DO.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, NY.eb)(vY)
+                children: (0, IO.X)(zO)
               })]
             })]
-          }, lY)
+          }, kO)
         }))
       })
     }
 
-    function QQ(YY, QY) {
-      return YY && {
-        ...YY,
-        trayState: (0, WY.C)(QY, (0, WY.B)(YY.rowIcons)).state
+    function yy(OO, yO) {
+      return OO && {
+        ...OO,
+        trayState: (0, uO.H)(yO, (0, uO.E)(OO.rowIcons)).state
       }
     }
-    const bQ = {
+    const Ey = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      lQ = {
+      ky = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -1545,8 +1545,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      HQ = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      vQ = {
+      Ly = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      zy = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -1554,83 +1554,83 @@ export const modules = {
         5: "cookie"
       };
 
-    function qQ(YY) {
+    function ny(OO) {
       let {
-        presence: QY,
-        portraitPhone: bY,
-        hidden: lY,
-        actionButtons: HY,
-        joystickFixed: vY,
-        keysAbove: BY,
-        auraBar: VY,
-        moved: yY,
-        legacyRow: pY
-      } = YY;
+        presence: yO,
+        portraitPhone: EO,
+        hidden: kO,
+        actionButtons: LO,
+        joystickFixed: zO,
+        keysAbove: dO,
+        auraBar: BO,
+        moved: HO,
+        legacyRow: QO
+      } = OO;
       const {
-        t: ZY
-      } = (0, qY.B)(), {
-        faces: CY,
-        items: xY
-      } = QY, eY = YY => ({
-        HudPreviewGhost: (0, FY.G)(YY).some((YY => lY.has(YY)))
+        t: hO
+      } = (0, nO.B)(), {
+        faces: tO,
+        items: bO
+      } = yO, UO = OO => ({
+        HudPreviewGhost: (0, wO.A)(OO).some((OO => kO.has(OO)))
       });
-      return (0, KY.jsxs)("div", {
+      return (0, DO.jsxs)("div", {
         className: "InGameUi HudPreviewInGameUi",
-        children: [(0, KY.jsx)("div", {
+        children: [(0, DO.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: (0, KY.jsxs)("div", {
+          children: (0, DO.jsxs)("div", {
             className: "InGameHeader",
-            children: [(0, KY.jsx)("div", {
+            children: [(0, DO.jsx)("div", {
               className: "InGameHeaderLogo",
               children: "bloxd.io"
-            }), (0, KY.jsx)("div", {
+            }), (0, DO.jsx)("div", {
               className: "InGameHeaderSpacer"
-            }), (0, KY.jsx)("div", {
+            }), (0, DO.jsx)("div", {
               className: "InGameHeaderGameName",
-              children: ZY("hudLayout:previewGameName")
+              children: hO("hudLayout:previewGameName")
             })]
           })
-        }), (0, KY.jsx)("div", {
+        }), (0, DO.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, KY.jsx)("div", {
+          children: (0, DO.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, KY.jsxs)("div", {
+            children: (0, DO.jsxs)("div", {
               className: "Chat",
-              children: [(0, KY.jsx)("div", {
+              children: [(0, DO.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [ZY("hudLayout:previewChatLine"), ZY("hudLayout:previewChatJoined", {
+                children: [hO("hudLayout:previewChatLine"), hO("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), ZY("hudLayout:previewChatJoined", {
+                }), hO("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((YY => (0, KY.jsx)("div", {
+                })].map((OO => (0, DO.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, KY.jsx)("div", {
+                  children: (0, DO.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, KY.jsx)("div", {
+                    children: (0, DO.jsx)("div", {
                       className: "IndividualText",
-                      children: YY
+                      children: OO
                     })
                   })
-                }, YY)))
-              }), (0, KY.jsxs)("div", {
+                }, OO)))
+              }), (0, DO.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, KY.jsx)("button", {
+                children: [(0, DO.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: fY()("ChatIconWrapper SmallTextLight", eY("chat")),
-                  ...sY("chat"),
-                  children: (0, KY.jsx)(oY.e, {
+                  className: VO()("ChatIconWrapper SmallTextLight", UO("chat")),
+                  ...XO("chat"),
+                  children: (0, DO.jsx)(gO.c, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, KY.jsx)("div", {
+                }), (0, DO.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, KY.jsx)("button", {
+                  children: (0, DO.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: fY()("QuickChatIconWrapper SmallTextLight", eY("quickChat")),
-                    ...sY("quickChat"),
-                    children: (0, KY.jsx)(oY.e, {
+                    className: VO()("QuickChatIconWrapper SmallTextLight", UO("quickChat")),
+                    ...XO("quickChat"),
+                    children: (0, DO.jsx)(gO.c, {
                       name: "comment-smile",
                       className: "QuickChatIcon"
                     })
@@ -1639,267 +1639,267 @@ export const modules = {
               })]
             })
           })
-        }), (0, KY.jsx)("div", {
+        }), (0, DO.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, KY.jsxs)("div", {
+          children: (0, DO.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, KY.jsx)("div", {
+            children: [(0, DO.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, KY.jsxs)("div", {
+              children: (0, DO.jsxs)("div", {
                 className: "TopRightIconsContainer",
-                ...sY("menu"),
-                children: [null === pY && (0, KY.jsx)(TY, {
-                  portraitPhone: bY,
-                  hidden: lY,
-                  moved: yY
-                }), null !== pY && (0, KY.jsx)(RY, {
-                  portraitPhone: bY,
-                  row: pY,
-                  hidden: lY,
-                  moved: yY
+                ...XO("menu"),
+                children: [null === QO && (0, DO.jsx)(WO, {
+                  portraitPhone: EO,
+                  hidden: kO,
+                  moved: HO
+                }), null !== QO && (0, DO.jsx)(AO, {
+                  portraitPhone: EO,
+                  row: QO,
+                  hidden: kO,
+                  moved: HO
                 })]
               })
-            }), UY.featureFlags.useSocialFeatures && (0, KY.jsx)("div", {
+            }), NO.featureFlags.useSocialFeatures && (0, DO.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, KY.jsx)(JY, {})
+              children: (0, DO.jsx)(SO, {})
             })]
           })
-        }), (0, KY.jsx)("div", {
+        }), (0, DO.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, KY.jsx)("div", {
+        }), (0, DO.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, KY.jsxs)("div", {
+          children: (0, DO.jsxs)("div", {
             className: "TouchInteractKey",
-            ...sY("interact"),
-            children: [(0, KY.jsx)("div", {
+            ...XO("interact"),
+            children: [(0, DO.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, KY.jsx)(oY.e, {
+              children: (0, DO.jsx)(gO.c, {
                 name: "hand-back-point-up"
               })
-            }), (0, KY.jsx)("div", {
-              children: ZY("hudLayout:previewInteract")
+            }), (0, DO.jsx)("div", {
+              children: hO("hudLayout:previewInteract")
             })]
           })
-        }), (0, KY.jsx)("div", {
+        }), (0, DO.jsx)("div", {
           className: "BottomCentre",
-          children: (0, KY.jsxs)("div", {
+          children: (0, DO.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, KY.jsx)("div", {
+            children: [(0, DO.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, KY.jsx)(YQ, {
-                ghost: lY.has("effects")
+              children: (0, DO.jsx)(Oy, {
+                ghost: kO.has("effects")
               })
-            }), (0, KY.jsxs)("div", {
+            }), (0, DO.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, KY.jsx)("div", {
+              children: [(0, DO.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...sY("hotbar"),
-                children: (0, KY.jsx)("div", {
+                ...XO("hotbar"),
+                children: (0, DO.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, KY.jsxs)("div", {
+                  children: (0, DO.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, KY.jsx)("div", {
+                    children: [(0, DO.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, KY.jsxs)("div", {
+                    }), (0, DO.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, KY.jsx)(oY.e, {
+                      children: [(0, DO.jsx)(gO.c, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), VY && (0, KY.jsxs)("div", {
+              }), BO && (0, DO.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, KY.jsxs)("div", {
+                children: [(0, DO.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, KY.jsx)("img", {
+                  children: [(0, DO.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, EY.f)("glint"),
+                    src: (0, xO.d)("glint"),
                     alt: ""
-                  }), (0, KY.jsx)("div", {
+                  }), (0, DO.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, KY.jsx)(dY.c, {
+                }), (0, DO.jsx)(jO.b, {
                   level: 2,
                   surface: "page",
                   className: "AuraBar",
-                  children: (0, KY.jsx)("div", {
+                  children: (0, DO.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, KY.jsx)("div", {
+              }), (0, DO.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, KY.jsx)("div", {
-                  className: fY()("HotBarContainer Touch", {
-                    KeysAbove: BY
+                children: (0, DO.jsx)("div", {
+                  className: VO()("HotBarContainer Touch", {
+                    KeysAbove: dO
                   }),
-                  children: (0, KY.jsxs)("div", {
+                  children: (0, DO.jsxs)("div", {
                     className: "HotBar",
-                    ...sY("hotbar"),
-                    children: [(0, KY.jsxs)("div", {
-                      className: fY()("TouchInventoryKeys", {
-                        NoAuraBar: !VY
+                    ...XO("hotbar"),
+                    children: [(0, DO.jsxs)("div", {
+                      className: VO()("TouchInventoryKeys", {
+                        NoAuraBar: !BO
                       }),
-                      children: [(0, KY.jsx)("div", {
-                        className: fY()("TouchInventoryKey ShopKey", eY("shop"), {
-                          Hidden: !QY.shop
+                      children: [(0, DO.jsx)("div", {
+                        className: VO()("TouchInventoryKey ShopKey", UO("shop"), {
+                          Hidden: !yO.shop
                         }),
-                        ...sY("shop"),
-                        children: (0, KY.jsx)("div", {
+                        ...XO("shop"),
+                        children: (0, DO.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, KY.jsx)("div", {
+                          children: (0, DO.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, KY.jsx)(oY.e, {
+                            children: (0, DO.jsx)(gO.c, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, KY.jsx)("div", {
-                        className: fY()("TouchInventoryKey BagKey", eY("bag"), {
-                          Hidden: !QY.bag
+                      }), (0, DO.jsx)("div", {
+                        className: VO()("TouchInventoryKey BagKey", UO("bag"), {
+                          Hidden: !yO.bag
                         }),
-                        ...sY("bag"),
-                        children: (0, KY.jsx)("div", {
+                        ...XO("bag"),
+                        children: (0, DO.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, KY.jsx)("div", {
+                          children: (0, DO.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, KY.jsx)(oY.e, {
+                            children: (0, DO.jsx)(gO.c, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, KY.jsxs)("div", {
+                    }), (0, DO.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== xY && xY.map(((YY, QY) => (0, KY.jsx)(MY, {
-                        item: YY,
-                        selected: YY.classList.contains("Selected")
-                      }, QY))), null === xY && HQ.map((YY => {
-                        const QY = vQ[YY];
-                        return (0, KY.jsx)("div", {
-                          className: fY()("InvenItem", {
-                            Selected: 0 === YY
+                      children: [null !== bO && bO.map(((OO, yO) => (0, DO.jsx)(CO, {
+                        item: OO,
+                        selected: OO.classList.contains("Selected")
+                      }, yO))), null === bO && Ly.map((OO => {
+                        const yO = zy[OO];
+                        return (0, DO.jsx)("div", {
+                          className: VO()("InvenItem", {
+                            Selected: 0 === OO
                           }),
-                          children: QY && (0, KY.jsx)("div", {
+                          children: yO && (0, DO.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, KY.jsx)(oY.e, {
-                              name: QY
+                            children: (0, DO.jsx)(gO.c, {
+                              name: yO
                             })
                           })
-                        }, YY)
+                        }, OO)
                       }))]
                     })]
                   })
                 })
               })]
-            }), (0, KY.jsx)("div", {
+            }), (0, DO.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, KY.jsxs)("div", {
+              children: (0, DO.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== CY && IY.h.map((YY => {
-                  const QY = CY[YY];
-                  return !QY && "U" === YY && HY && CY.A ? (0, KY.jsx)(nY, {
+                children: [null !== tO && YO.k.map((OO => {
+                  const yO = tO[OO];
+                  return !yO && "U" === OO && LO && tO.A ? (0, DO.jsx)(aO, {
                     id: "use",
-                    slot: YY,
+                    slot: OO,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: lY
-                  }, YY) : QY && (0, KY.jsx)(nY, {
-                    id: IY.e[YY],
-                    slot: YY,
-                    face: QY,
-                    className: bQ[YY],
-                    hidden: lY
-                  }, YY)
-                })), (0, IY.n)(QY, HY).map((YY => (0, KY.jsx)(nY, {
-                  id: IY.e[YY],
-                  slot: YY,
-                  icon: lQ[YY].icon,
-                  label: ZY(lQ[YY].labelKey),
+                    hidden: kO
+                  }, OO) : yO && (0, DO.jsx)(aO, {
+                    id: YO.g[OO],
+                    slot: OO,
+                    face: yO,
+                    className: Ey[OO],
+                    hidden: kO
+                  }, OO)
+                })), (0, YO.t)(yO, LO).map((OO => (0, DO.jsx)(aO, {
+                  id: YO.g[OO],
+                  slot: OO,
+                  icon: ky[OO].icon,
+                  label: hO(ky[OO].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: lY
-                }, YY))), null === CY && (0, KY.jsxs)(KY.Fragment, {
-                  children: [(0, KY.jsx)(nY, {
+                  hidden: kO
+                }, OO))), null === tO && (0, DO.jsxs)(DO.Fragment, {
+                  children: [(0, DO.jsx)(aO, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: lY
-                  }), (0, KY.jsx)(nY, {
+                    hidden: kO
+                  }), (0, DO.jsx)(aO, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: lY
-                  }), HY && (0, KY.jsxs)(KY.Fragment, {
-                    children: [(0, KY.jsx)(nY, {
+                    hidden: kO
+                  }), LO && (0, DO.jsxs)(DO.Fragment, {
+                    children: [(0, DO.jsx)(aO, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: lY
-                    }), (0, KY.jsx)(nY, {
+                      hidden: kO
+                    }), (0, DO.jsx)(aO, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: lY
+                      hidden: kO
                     })]
-                  }), (0, IY.i)(HY).map((YY => (0, KY.jsx)(nY, {
-                    id: IY.e[YY],
-                    slot: YY,
-                    icon: lQ[YY].icon,
-                    label: ZY(lQ[YY].labelKey),
-                    hidden: lY
-                  }, YY))), (0, KY.jsx)(nY, {
+                  }), (0, YO.l)(LO).map((OO => (0, DO.jsx)(aO, {
+                    id: YO.g[OO],
+                    slot: OO,
+                    icon: ky[OO].icon,
+                    label: hO(ky[OO].labelKey),
+                    hidden: kO
+                  }, OO))), (0, DO.jsx)(aO, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: lY
-                  }), (0, KY.jsx)(nY, {
+                    hidden: kO
+                  }), (0, DO.jsx)(aO, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: lY
-                  }), (0, KY.jsx)(nY, {
+                    hidden: kO
+                  }), (0, DO.jsx)(aO, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: lY
+                    hidden: kO
                   })]
                 })]
               })
             })]
           })
-        }), (0, KY.jsxs)("div", {
+        }), (0, DO.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, KY.jsx)("div", {
+          children: [(0, DO.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, KY.jsxs)("div", {
-              className: fY()("Joystick Resting HudPreviewJoystick", {
-                Floating: !vY
+            children: (0, DO.jsxs)("div", {
+              className: VO()("Joystick Resting HudPreviewJoystick", {
+                Floating: !zO
               }),
-              ...sY("joystick"),
-              children: [(0, KY.jsx)("div", {
+              ...XO("joystick"),
+              children: [(0, DO.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, KY.jsx)("div", {
+              }), (0, DO.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), QY.sprint && (0, KY.jsx)("div", {
-            className: fY()("TouchSprintHit", eY("sprint"), {
-              AtHome: !vY
+          }), yO.sprint && (0, DO.jsx)("div", {
+            className: VO()("TouchSprintHit", UO("sprint"), {
+              AtHome: !zO
             }),
-            ...sY("sprint"),
-            children: (0, KY.jsx)("div", {
+            ...XO("sprint"),
+            children: (0, DO.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, KY.jsx)(oY.e, {
+              children: (0, DO.jsx)(gO.c, {
                 name: "person-running"
               })
             })
@@ -1908,1217 +1908,1217 @@ export const modules = {
       })
     }
 
-    function BQ() {
-      const [YY, QY] = (0, lY.useState)({}), bY = (0, lY.useCallback)((YY => {
-        QY((QY => [...new Set([...Object.keys(QY), ...Object.keys(YY)])].every((bY => QY[bY] === YY[bY])) ? QY : YY))
+    function dy() {
+      const [OO, yO] = (0, kO.useState)({}), EO = (0, kO.useCallback)((OO => {
+        yO((yO => [...new Set([...Object.keys(yO), ...Object.keys(OO)])].every((EO => yO[EO] === OO[EO])) ? yO : OO))
       }), []);
-      return [YY, bY]
+      return [OO, EO]
     }
-    const VQ = .05,
-      yQ = 2 * VQ;
+    const By = .05,
+      Hy = 2 * By;
 
-    function pQ(YY) {
-      var QY;
+    function Qy(OO) {
+      var yO;
       let {
-        selected: bY,
-        layout: lY,
-        actionButtons: HY,
-        keyNames: vY,
-        overlaps: BY,
-        scaleCaps: VY,
-        joystickFixed: yY,
-        onScale: ZY,
-        onHidden: CY,
-        onReset: eY,
-        locked: LY,
-        lockable: mY,
-        onLocked: PY,
-        extra: rY
-      } = YY;
+        selected: EO,
+        layout: kO,
+        actionButtons: LO,
+        keyNames: zO,
+        overlaps: dO,
+        scaleCaps: BO,
+        joystickFixed: HO,
+        onScale: hO,
+        onHidden: tO,
+        onReset: UO,
+        locked: FO,
+        lockable: fO,
+        onLocked: GO,
+        extra: ZO
+      } = OO;
       const {
-        t: hY
-      } = (0, qY.B)(), wY = bY ? FY.i[bY] : null, dY = null !== bY && LY.has(bY), gY = bY ? (0, xY.z)(lY.hudElements, bY)[2] : 1, zY = null !== (QY = bY && VY[bY]) && void 0 !== QY ? QY : xY.f, iY = YY => {
-        bY && ZY(bY, Math.min(zY, Math.round(100 * (gY + YY * yQ)) / 100))
+        t: pO
+      } = (0, nO.B)(), mO = EO ? wO.h[EO] : null, jO = null !== EO && FO.has(EO), sO = EO ? (0, bO.A)(kO.hudElements, EO)[2] : 1, oO = null !== (yO = EO && BO[EO]) && void 0 !== yO ? yO : bO.j, iO = OO => {
+        EO && hO(EO, Math.min(oO, Math.round(100 * (sO + OO * Hy)) / 100))
       };
-      return (0, KY.jsxs)(KY.Fragment, {
-        children: [(0, KY.jsxs)("div", {
-          className: fY()("HudQuickName SmallTextBold", {
-            Overlap: BY.length > 0
+      return (0, DO.jsxs)(DO.Fragment, {
+        children: [(0, DO.jsxs)("div", {
+          className: VO()("HudQuickName SmallTextBold", {
+            Overlap: dO.length > 0
           }),
-          children: [BY.length > 0 && (0, KY.jsx)(oY.e, {
+          children: [dO.length > 0 && (0, DO.jsx)(gO.c, {
             name: "triangle-exclamation"
-          }), wY ? (0, FY.x)(wY.id, HY, hY, vY) : hY("hudLayout:fullScreenHint"), BY.length > 0 && (0, KY.jsx)("span", {
+          }), mO ? (0, wO.r)(mO.id, LO, pO, zO) : pO("hudLayout:fullScreenHint"), dO.length > 0 && (0, DO.jsx)("span", {
             className: "HudQuickOverlap",
-            children: hY("hudLayout:overlapsShort", {
-              names: (0, FY.v)(BY, HY, hY, vY)
+            children: pO("hudLayout:overlapsShort", {
+              names: (0, wO.q)(dO, LO, pO, zO)
             })
           })]
-        }), wY && (0, KY.jsxs)("div", {
+        }), mO && (0, DO.jsxs)("div", {
           className: "HudQuickSize",
-          children: [(0, KY.jsx)(pY.Y, {
-            disabled: dY || gY <= xY.g,
-            ariaLabel: hY("hudLayout:smaller"),
+          children: [(0, DO.jsx)(QO.X, {
+            disabled: jO || sO <= bO.n,
+            ariaLabel: pO("hudLayout:smaller"),
             onClick: () => {
-              iY(-1)
+              iO(-1)
             },
-            children: (0, KY.jsx)(oY.e, {
+            children: (0, DO.jsx)(gO.c, {
               name: "minus"
             })
-          }), (0, KY.jsx)("span", {
+          }), (0, DO.jsx)("span", {
             className: "HudQuickSizeValue",
-            children: `${Math.round(100*gY)}%`
-          }), (0, KY.jsx)(pY.Y, {
-            disabled: dY || gY >= zY,
-            ariaLabel: hY("hudLayout:larger"),
+            children: `${Math.round(100*sO)}%`
+          }), (0, DO.jsx)(QO.X, {
+            disabled: jO || sO >= oO,
+            ariaLabel: pO("hudLayout:larger"),
             onClick: () => {
-              iY(1)
+              iO(1)
             },
-            children: (0, KY.jsx)(oY.e, {
+            children: (0, DO.jsx)(gO.c, {
               name: "plus"
             })
           })]
-        }), (wY || rY) && (0, KY.jsxs)("div", {
+        }), (mO || ZO) && (0, DO.jsxs)("div", {
           className: "HudQuickActions",
-          children: [wY && (0, KY.jsxs)(KY.Fragment, {
-            children: [(0, KY.jsx)(AY, {
-              id: wY.id,
-              actionButtons: HY,
-              keyNames: vY,
-              locked: dY,
-              lockable: mY(wY.id),
-              onLocked: PY
-            }), (0, KY.jsx)(DY, {
-              id: wY.id,
-              elements: lY.hudElements,
-              actionButtons: HY,
-              keyNames: vY,
-              onHidden: CY
-            }), (0, KY.jsx)(GY, {
-              id: wY.id,
-              elements: lY.hudElements,
-              actionButtons: HY,
-              keyNames: vY,
-              locked: dY,
-              onReset: eY
-            }), jY(wY.id, yY) && (0, KY.jsx)(cY, {})]
-          }), rY]
+          children: [mO && (0, DO.jsxs)(DO.Fragment, {
+            children: [(0, DO.jsx)(cO, {
+              id: mO.id,
+              actionButtons: LO,
+              keyNames: zO,
+              locked: jO,
+              lockable: fO(mO.id),
+              onLocked: GO
+            }), (0, DO.jsx)(RO, {
+              id: mO.id,
+              elements: kO.hudElements,
+              actionButtons: LO,
+              keyNames: zO,
+              onHidden: tO
+            }), (0, DO.jsx)(KO, {
+              id: mO.id,
+              elements: kO.hudElements,
+              actionButtons: LO,
+              keyNames: zO,
+              locked: jO,
+              onReset: UO
+            }), vO(mO.id, HO) && (0, DO.jsx)(JO, {})]
+          }), ZO]
         })]
       })
     }
-    var ZQ = bY(1436),
-      fQ = bY(6587),
-      CQ = bY(6592);
-    const oQ = "HudPreviewDoc",
-      FQ = {
+    var hy = EO(1280),
+      Vy = EO(6403),
+      ty = EO(6409);
+    const gy = "HudPreviewDoc",
+      wy = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      xQ = new Set([oQ, ...Object.values(FQ), ...Object.values(CQ.d)]),
-      KQ = new Set(xY.u.map(tY.I)),
-      eQ = new Set(tY.j),
-      DQ = 'style, link[rel="stylesheet"]';
+      by = new Set([gy, ...Object.values(wy), ...Object.values(ty.c)]),
+      Dy = new Set(bO.w.map(qO.E)),
+      Uy = new Set(qO.e),
+      Ry = 'style, link[rel="stylesheet"]';
 
-    function GQ(YY, QY, bY, lY) {
-      const HY = new Map,
-        vY = new Set,
-        qY = new URL(YY.baseURI).origin,
-        BY = QY => {
-          var bY;
-          if ("LINK" !== QY.nodeName) return !0;
-          const lY = null === (bY = QY.getAttribute("href")) || void 0 === bY ? void 0 : bY.trim();
-          if (!lY) return !1;
+    function Ky(OO, yO, EO, kO) {
+      const LO = new Map,
+        zO = new Set,
+        nO = new URL(OO.baseURI).origin,
+        dO = yO => {
+          var EO;
+          if ("LINK" !== yO.nodeName) return !0;
+          const kO = null === (EO = yO.getAttribute("href")) || void 0 === EO ? void 0 : EO.trim();
+          if (!kO) return !1;
           try {
-            return new URL(lY, YY.baseURI).origin === qY
+            return new URL(kO, OO.baseURI).origin === nO
           } catch {
             return !1
           }
         };
-      let VY = null;
-      const yY = () => {
-          VY !== (0 === vY.size) && (VY = 0 === vY.size, null === lY || void 0 === lY || lY(VY))
+      let BO = null;
+      const HO = () => {
+          BO !== (0 === zO.size) && (BO = 0 === zO.size, null === kO || void 0 === kO || kO(BO))
         },
-        pY = YY => {
-          const QY = YY.cloneNode(!0);
-          if ("LINK" === QY.tagName) {
-            vY.add(QY);
-            const YY = () => {
-              vY.delete(QY), yY()
+        QO = OO => {
+          const yO = OO.cloneNode(!0);
+          if ("LINK" === yO.tagName) {
+            zO.add(yO);
+            const OO = () => {
+              zO.delete(yO), HO()
             };
-            QY.addEventListener("load", YY), QY.addEventListener("error", YY), bY && QY.addEventListener("load", bY)
+            yO.addEventListener("load", OO), yO.addEventListener("error", OO), EO && yO.addEventListener("load", EO)
           }
-          return QY
+          return yO
         },
-        ZY = () => {
-          const lY = function(YY) {
-              const QY = [...YY.body.children].filter((YY => YY.matches(DQ)));
-              return [...YY.head.querySelectorAll(DQ), ...QY]
-            }(YY).filter(BY),
-            qY = new Set(lY);
-          for (const [YY, QY] of HY) qY.has(YY) || (QY.remove(), HY.delete(YY), vY.delete(QY));
-          let VY = null;
-          for (let YY = lY.length - 1; YY >= 0; YY--) {
-            const vY = lY[YY];
-            let qY = HY.get(vY);
-            qY ? "STYLE" === vY.tagName && qY.textContent !== vY.textContent && (qY.textContent = vY.textContent, null === bY || void 0 === bY || bY()) : (qY = pY(vY), HY.set(vY, qY), QY.head.insertBefore(qY, VY)), VY = qY
+        hO = () => {
+          const kO = function(OO) {
+              const yO = [...OO.body.children].filter((OO => OO.matches(Ry)));
+              return [...OO.head.querySelectorAll(Ry), ...yO]
+            }(OO).filter(dO),
+            nO = new Set(kO);
+          for (const [OO, yO] of LO) nO.has(OO) || (yO.remove(), LO.delete(OO), zO.delete(yO));
+          let BO = null;
+          for (let OO = kO.length - 1; OO >= 0; OO--) {
+            const zO = kO[OO];
+            let nO = LO.get(zO);
+            nO ? "STYLE" === zO.tagName && nO.textContent !== zO.textContent && (nO.textContent = zO.textContent, null === EO || void 0 === EO || EO()) : (nO = QO(zO), LO.set(zO, nO), yO.head.insertBefore(nO, BO)), BO = nO
           }
-          yY()
+          HO()
         };
-      ZY();
-      const fY = new MutationObserver(ZY);
-      return fY.observe(YY.head, {
+      hO();
+      const VO = new MutationObserver(hO);
+      return VO.observe(OO.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), fY.observe(YY.body, {
+      }), VO.observe(OO.body, {
         childList: !0
       }), () => {
-        fY.disconnect()
+        VO.disconnect()
       }
     }
 
-    function AQ(YY, QY, bY) {
+    function cy(OO, yO, EO) {
       let {
-        keysAbove: lY
-      } = bY;
-      const HY = [...YY.documentElement.classList].filter((YY => !xQ.has(YY) && !eQ.has(YY))),
-        vY = [...QY.documentElement.classList].filter((YY => eQ.has(YY))),
-        qY = [oQ, FQ.hotbar, FQ.hasShop, FQ.hasBag, ...Object.values(CQ.d)];
-      lY && qY.push(FQ.keysAbove), QY.documentElement.className = [...HY, ...qY, ...vY].join(" ")
+        keysAbove: kO
+      } = EO;
+      const LO = [...OO.documentElement.classList].filter((OO => !by.has(OO) && !Uy.has(OO))),
+        zO = [...yO.documentElement.classList].filter((OO => Uy.has(OO))),
+        nO = [gy, wy.hotbar, wy.hasShop, wy.hasBag, ...Object.values(ty.c)];
+      kO && nO.push(wy.keysAbove), yO.documentElement.className = [...LO, ...nO, ...zO].join(" ")
     }
-    const LQ = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
-      mQ = ["--in-game-zoom", "--ui-size"];
+    const Fy = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
+      fy = ["--in-game-zoom", "--ui-size"];
 
-    function PQ(YY, QY, bY, lY, HY) {
-      const vY = (0, xY.v)(bY, lY, "joystick"),
-        qY = (0, tY.K)((0, tY.U)(bY, lY, HY), lY),
-        BY = qY.classes.filter((YY => !KQ.has(YY))),
-        VY = QY.documentElement,
-        yY = bY.hudLayouts[lY].hudSafe,
-        pY = (0, tY.N)(yY, window.innerWidth, window.innerHeight, rQ(), yY ? (0, tY.X)(QY) : 0);
-      (0, tY.cb)({
-        ...qY,
-        classes: BY
+    function Gy(OO, yO, EO, kO, LO) {
+      const zO = (0, bO.y)(EO, kO, "joystick"),
+        nO = (0, qO.G)((0, qO.Q)(EO, kO, LO), kO),
+        dO = nO.classes.filter((OO => !Dy.has(OO))),
+        BO = yO.documentElement,
+        HO = EO.hudLayouts[kO].hudSafe,
+        QO = (0, qO.J)(HO, window.innerWidth, window.innerHeight, Zy(), HO ? (0, qO.S)(yO) : 0);
+      (0, qO.Y)({
+        ...nO,
+        classes: dO
       }, {
-        vars: VY,
-        safe: VY,
-        classes: VY
-      }), VY.style.setProperty("--preview-joystick-shift-left", `${pY[3]}px`), VY.style.setProperty("--preview-joystick-shift-bottom", `${pY[2]}px`), VY.style.setProperty("--preview-joystick-scale", String(vY[2])), (0, fQ.f)(VY, QY, bY, lY);
-      for (const ZY of LQ) VY.style.setProperty(ZY, YY.documentElement.style.getPropertyValue(ZY) || "0px");
-      for (const ZY of mQ) VY.style.setProperty(ZY, YY.documentElement.style.getPropertyValue(ZY))
+        vars: BO,
+        safe: BO,
+        classes: BO
+      }), BO.style.setProperty("--preview-joystick-shift-left", `${QO[3]}px`), BO.style.setProperty("--preview-joystick-shift-bottom", `${QO[2]}px`), BO.style.setProperty("--preview-joystick-scale", String(zO[2])), (0, Vy.h)(BO, yO, EO, kO);
+      for (const hO of Fy) BO.style.setProperty(hO, OO.documentElement.style.getPropertyValue(hO) || "0px");
+      for (const hO of fy) BO.style.setProperty(hO, OO.documentElement.style.getPropertyValue(hO))
     }
 
-    function rQ() {
-      return (0, tY.R)(vY.d.get("notchSize"), window.innerWidth, window.innerHeight)
+    function Zy() {
+      return (0, qO.O)(zO.e.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function jQ(YY) {
-      return (0, tY.z)(rQ(), (0, tY.X)(YY))
+    function vy(OO) {
+      return (0, qO.t)(Zy(), (0, qO.S)(OO))
     }
 
-    function cQ(YY, QY, bY) {
-      const lY = YY.documentElement.style,
-        HY = (0, tY.P)(QY),
-        vY = lY.getPropertyValue(HY);
+    function Jy(OO, yO, EO) {
+      const kO = OO.documentElement.style,
+        LO = (0, qO.M)(yO),
+        zO = kO.getPropertyValue(LO);
       try {
-        return bY((YY => {
-          lY.setProperty(HY, String(YY))
+        return EO((OO => {
+          kO.setProperty(LO, String(OO))
         }))
       } finally {
-        "" === vY ? lY.removeProperty(HY) : lY.setProperty(HY, vY)
+        "" === zO ? kO.removeProperty(LO) : kO.setProperty(LO, zO)
       }
     }
 
-    function hQ(YY, QY) {
-      const [bY, lY] = cQ(YY, "hotbar", (QY => {
-        const bY = bY => {
-          var lY, HY;
-          return QY((0, tY.F)(bY, (0, tY.$)())), null !== (lY = null === (HY = YY.querySelector(".HotBarGameItemsContainer")) || void 0 === HY ? void 0 : HY.getBoundingClientRect().width) && void 0 !== lY ? lY : 0
+    function py(OO, yO) {
+      const [EO, kO] = Jy(OO, "hotbar", (yO => {
+        const EO = EO => {
+          var kO, LO;
+          return yO((0, qO.B)(EO, (0, qO.U)())), null !== (kO = null === (LO = OO.querySelector(".HotBarGameItemsContainer")) || void 0 === LO ? void 0 : LO.getBoundingClientRect().width) && void 0 !== kO ? kO : 0
         };
-        return [bY(1), bY(xY.f)]
+        return [EO(1), EO(bO.j)]
       }));
-      return bY <= 0 ? xY.f : Math.min(xY.f, Math.max(1, Math.floor(lY / bY / QY + 1e-6) * QY))
+      return EO <= 0 ? bO.j : Math.min(bO.j, Math.max(1, Math.floor(kO / EO / yO + 1e-6) * yO))
     }
-    const wQ = 3,
-      dQ = .5,
-      gQ = YY => YY.right - YY.left;
-    const zQ = (YY, QY) => Math.abs((0, uY.e)(YY).x - (0, uY.e)(QY).x) + Math.abs((0, uY.e)(YY).y - (0, uY.e)(QY).y) + Math.abs(gQ(YY) - gQ(QY));
+    const my = 3,
+      jy = .5,
+      sy = OO => OO.right - OO.left;
+    const oy = (OO, yO) => Math.abs((0, lO.e)(OO).x - (0, lO.e)(yO).x) + Math.abs((0, lO.e)(OO).y - (0, lO.e)(yO).y) + Math.abs(sy(OO) - sy(yO));
 
-    function iQ(YY, QY, bY, lY, HY) {
+    function iy(OO, yO, EO, kO, LO) {
       let {
-        canKeep: vY = () => !0,
-        passes: qY = wQ,
-        before: BY
+        canKeep: zO = () => !0,
+        passes: nO = my,
+        before: dO
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const VY = QY.hudLayouts[bY].hudLocked.filter(vY);
-      if (0 === VY.length) return QY;
-      const yY = [...FY.c].filter((lY => !VY.includes(lY) && (0, xY.v)(YY, bY, lY).join() === (0, xY.v)(QY, bY, lY).join())),
-        pY = YY => {
-          const QY = (0, uY.F)(yY.flatMap((QY => YY[QY] ? [YY[QY]] : [])));
+      const BO = yO.hudLayouts[EO].hudLocked.filter(zO);
+      if (0 === BO.length) return yO;
+      const HO = [...wO.c].filter((kO => !BO.includes(kO) && (0, bO.y)(OO, EO, kO).join() === (0, bO.y)(yO, EO, kO).join())),
+        QO = OO => {
+          const yO = (0, lO.T)(HO.flatMap((yO => OO[yO] ? [OO[yO]] : [])));
           return {
-            ...YY,
-            cluster: null !== QY && void 0 !== QY ? QY : void 0
+            ...OO,
+            cluster: null !== yO && void 0 !== yO ? yO : void 0
           }
         };
-      let ZY = null;
-      const fY = YY => {
-          ZY = YY;
-          const QY = HY(YY);
-          return QY && {
-            ...QY,
-            boxes: pY(QY.boxes)
+      let hO = null;
+      const VO = OO => {
+          hO = OO;
+          const yO = LO(OO);
+          return yO && {
+            ...yO,
+            boxes: QO(yO.boxes)
           }
         },
-        CY = BY ? {
-          ...BY,
-          boxes: pY(BY.boxes)
-        } : fY(YY),
-        oY = CY && fY(QY);
-      if (!CY || !oY) return QY;
-      const KY = CY.boxes;
-      let eY = oY.boxes;
-      const DY = CY.keysAbove !== oY.keysAbove,
-        GY = DY || Boolean(CY.shopAlone) !== Boolean(oY.shopAlone),
-        AY = new Set(VY.filter((YY => !(0, FY.B)(YY) || !("bag" === YY ? DY : GY))));
-      let LY = QY;
-      for (let FY = 0; FY < qY && AY.size > 0; FY++) {
-        var mY, PY;
-        const YY = new Map;
-        for (const QY of AY) {
-          const HY = KY[QY],
-            vY = eY[QY],
-            qY = HY && vY ? uQ((0, xY.v)(LY, bY, QY), HY, vY, lY) : null;
-          qY ? YY.set(QY, qY) : AY.delete(QY)
+        tO = dO ? {
+          ...dO,
+          boxes: QO(dO.boxes)
+        } : VO(OO),
+        gO = tO && VO(yO);
+      if (!tO || !gO) return yO;
+      const DO = tO.boxes;
+      let UO = gO.boxes;
+      const RO = tO.keysAbove !== gO.keysAbove,
+        KO = RO || Boolean(tO.shopAlone) !== Boolean(gO.shopAlone),
+        cO = new Set(BO.filter((OO => !(0, wO.v)(OO) || !("bag" === OO ? RO : KO))));
+      let FO = yO;
+      for (let wO = 0; wO < nO && cO.size > 0; wO++) {
+        var fO, GO;
+        const OO = new Map;
+        for (const yO of cO) {
+          const LO = DO[yO],
+            zO = UO[yO],
+            nO = LO && zO ? ly((0, bO.y)(FO, EO, yO), LO, zO, kO) : null;
+          nO ? OO.set(yO, nO) : cO.delete(yO)
         }
-        if (0 === YY.size) break;
-        let HY = LY;
-        for (const [QY, lY] of YY) HY = (0, xY.bb)(HY, bY, QY, lY);
-        const vY = null === (mY = fY(HY)) || void 0 === mY ? void 0 : mY.boxes;
-        if (!vY) return QY;
-        let qY = LY;
-        for (const [QY, lY] of YY) {
-          const YY = vY[QY];
-          YY && zQ(KY[QY], YY) < zQ(KY[QY], eY[QY]) - dQ ? qY = (0, xY.bb)(qY, bY, QY, lY) : AY.delete(QY)
+        if (0 === OO.size) break;
+        let LO = FO;
+        for (const [yO, kO] of OO) LO = (0, bO.fb)(LO, EO, yO, kO);
+        const zO = null === (fO = VO(LO)) || void 0 === fO ? void 0 : fO.boxes;
+        if (!zO) return yO;
+        let nO = FO;
+        for (const [yO, kO] of OO) {
+          const OO = zO[yO];
+          OO && oy(DO[yO], OO) < oy(DO[yO], UO[yO]) - jy ? nO = (0, bO.fb)(nO, EO, yO, kO) : cO.delete(yO)
         }
-        if (qY === LY) break;
-        const BY = [...YY.keys()].every((YY => AY.has(YY)));
-        LY = BY ? HY : qY;
-        const VY = BY ? vY : null === (PY = fY(LY)) || void 0 === PY ? void 0 : PY.boxes;
-        if (!VY) return QY;
-        eY = VY
+        if (nO === FO) break;
+        const dO = [...OO.keys()].every((OO => cO.has(OO)));
+        FO = dO ? LO : nO;
+        const BO = dO ? zO : null === (GO = VO(FO)) || void 0 === GO ? void 0 : GO.boxes;
+        if (!BO) return yO;
+        UO = BO
       }
-      return ZY !== LY && HY(LY), LY
+      return hO !== FO && LO(FO), FO
     }
 
-    function uQ(YY, QY, bY, lY) {
-      let [HY, vY, qY] = YY;
-      const BY = {};
-      gQ(bY) > 0 && Math.abs(gQ(QY) - gQ(bY)) > dQ && (BY.scale = Math.max(xY.g, Math.min(xY.f, qY * gQ(QY) / gQ(bY))));
-      const VY = (0, uY.e)(QY).x - (0, uY.e)(bY).x,
-        yY = (0, uY.e)(QY).y - (0, uY.e)(bY).y;
-      return (Math.abs(VY) > dQ || Math.abs(yY) > dQ) && (BY.dx = HY + VY / lY.width, BY.dy = vY + yY / lY.height), void 0 === BY.scale && void 0 === BY.dx ? null : BY
+    function ly(OO, yO, EO, kO) {
+      let [LO, zO, nO] = OO;
+      const dO = {};
+      sy(EO) > 0 && Math.abs(sy(yO) - sy(EO)) > jy && (dO.scale = Math.max(bO.n, Math.min(bO.j, nO * sy(yO) / sy(EO))));
+      const BO = (0, lO.e)(yO).x - (0, lO.e)(EO).x,
+        HO = (0, lO.e)(yO).y - (0, lO.e)(EO).y;
+      return (Math.abs(BO) > jy || Math.abs(HO) > jy) && (dO.dx = LO + BO / kO.width, dO.dy = zO + HO / kO.height), void 0 === dO.scale && void 0 === dO.dx ? null : dO
     }
-    const OQ = 40,
-      WQ = 5,
-      tQ = 6,
-      EQ = OQ / 2,
-      UQ = 8;
-    let NQ = 0;
+    const Ty = 40,
+      uy = 5,
+      qy = 6,
+      xy = Ty / 2,
+      Ny = 8;
+    let Iy = 0;
 
-    function IQ() {
-      return NQ > 0
+    function Yy() {
+      return Iy > 0
     }
-    const sQ = YY => 0 === YY.dx && 0 === YY.dy,
-      nQ = .001,
-      MQ = YY => Math.abs(YY.dx) >= 5e-4 || Math.abs(YY.dy) >= 5e-4 ? YY : {
-        dx: YY.dx,
-        dy: YY.dy < 0 ? -.001 : nQ
+    const Xy = OO => 0 === OO.dx && 0 === OO.dy,
+      ay = .001,
+      Cy = OO => Math.abs(OO.dx) >= 5e-4 || Math.abs(OO.dy) >= 5e-4 ? OO : {
+        dx: OO.dx,
+        dy: OO.dy < 0 ? -.001 : ay
       };
 
-    function aQ(YY) {
+    function Py(OO) {
       let {
-        preview: QY,
-        stageRef: bY,
-        ringRef: HY,
-        centreLineRef: vY,
-        snapCentre: qY,
-        ready: BY,
-        measure: VY,
-        k: yY,
-        viewport: pY,
-        boxes: ZY,
-        pieces: fY,
-        selected: CY,
-        insets: oY,
-        layout: KY,
-        canMove: eY,
-        onSelect: DY,
-        onMove: GY
-      } = YY;
-      const AY = (0, lY.useRef)(null),
-        LY = (0, lY.useCallback)((() => null !== AY.current), []),
-        mY = (YY, QY) => {
-          if (!QY) return null;
-          const bY = (0, uY.e)(YY.origin),
-            lY = (0, uY.e)(QY),
-            HY = (YY.to.dx - YY.from.dx) * pY.width,
-            vY = (YY.to.dy - YY.from.dy) * pY.height,
-            qY = QY.right - QY.left,
-            BY = QY.bottom - QY.top;
+        preview: yO,
+        stageRef: EO,
+        ringRef: LO,
+        centreLineRef: zO,
+        snapCentre: nO,
+        ready: dO,
+        measure: BO,
+        k: HO,
+        viewport: QO,
+        boxes: hO,
+        pieces: VO,
+        selected: tO,
+        insets: gO,
+        layout: DO,
+        canMove: UO,
+        onSelect: RO,
+        onMove: KO
+      } = OO;
+      const cO = (0, kO.useRef)(null),
+        FO = (0, kO.useCallback)((() => null !== cO.current), []),
+        fO = (OO, yO) => {
+          if (!yO) return null;
+          const EO = (0, lO.e)(OO.origin),
+            kO = (0, lO.e)(yO),
+            LO = (OO.to.dx - OO.from.dx) * QO.width,
+            zO = (OO.to.dy - OO.from.dy) * QO.height,
+            nO = yO.right - yO.left,
+            dO = yO.bottom - yO.top;
           return {
             skew: {
-              x: lY.x - bY.x - HY,
-              y: lY.y - bY.y - vY
+              x: kO.x - EO.x - LO,
+              y: kO.y - EO.y - zO
             },
             box: {
-              left: bY.x - qY / 2,
-              top: bY.y - BY / 2,
-              right: bY.x + qY / 2,
-              bottom: bY.y + BY / 2
+              left: EO.x - nO / 2,
+              top: EO.y - dO / 2,
+              right: EO.x + nO / 2,
+              bottom: EO.y + dO / 2
             }
           }
         },
-        PY = (YY, bY) => {
-          var lY;
-          const qY = AY.current;
-          if (!qY || qY.pointerId !== YY.pointerId) return;
-          AY.current = null, null === (lY = vY.current) || void 0 === lY || lY.classList.remove("Shown", "Snapped");
-          const BY = HY.current;
-          if (BY && null !== qY.ringStyle && BY.setAttribute("style", qY.ringStyle), bY && qY.moved) {
-            const YY = sQ(qY.to) ? null : VY(qY.id),
-              QY = YY ? (0, uY.E)(YY, (0, uY.B)(pY.width, pY.height, oY)) : {
+        GO = (OO, EO) => {
+          var kO;
+          const nO = cO.current;
+          if (!nO || nO.pointerId !== OO.pointerId) return;
+          cO.current = null, null === (kO = zO.current) || void 0 === kO || kO.classList.remove("Shown", "Snapped");
+          const dO = LO.current;
+          if (dO && null !== nO.ringStyle && dO.setAttribute("style", nO.ringStyle), EO && nO.moved) {
+            const OO = Xy(nO.to) ? null : BO(nO.id),
+              yO = OO ? (0, lO.Q)(OO, (0, lO.P)(QO.width, QO.height, gO)) : {
                 x: 0,
                 y: 0
               },
-              bY = {
-                dx: qY.to.dx + QY.x / pY.width,
-                dy: qY.to.dy + QY.y / pY.height
+              EO = {
+                dx: nO.to.dx + yO.x / QO.width,
+                dy: nO.to.dy + yO.y / QO.height
               },
-              lY = sQ(qY.to) ? bY : MQ(bY);
-            GY(qY.id, lY.dx, lY.dy)
-          } else QY(qY.id, null), bY && qY.tapPick && DY(qY.tapPick)
+              kO = Xy(nO.to) ? EO : Cy(EO);
+            KO(nO.id, kO.dx, kO.dy)
+          } else yO(nO.id, null), EO && nO.tapPick && RO(nO.tapPick)
         };
       return {
-        busy: LY,
+        busy: FO,
         handlers: {
-          onPointerDown: YY => {
-            var QY;
-            if (!BY || AY.current || !YY.target.closest(".HudPreviewHandle")) return;
-            const lY = bY.current.getBoundingClientRect(),
-              HY = {
-                x: (YY.clientX - lY.left) / yY,
-                y: (YY.clientY - lY.top) / yY
+          onPointerDown: OO => {
+            var yO;
+            if (!dO || cO.current || !OO.target.closest(".HudPreviewHandle")) return;
+            const kO = EO.current.getBoundingClientRect(),
+              LO = {
+                x: (OO.clientX - kO.left) / HO,
+                y: (OO.clientY - kO.top) / HO
               },
-              vY = (0, uY.w)(HY, fY, OQ / yY),
-              qY = null !== CY ? FY.q.get(CY) : void 0,
-              VY = void 0 !== qY && null !== (0, uY.w)(HY, fY.filter((YY => {
+              zO = (0, lO.J)(LO, VO, Ty / HO),
+              nO = null !== tO ? wO.o.get(tO) : void 0,
+              BO = void 0 !== nO && null !== (0, lO.J)(LO, VO.filter((OO => {
                 let {
-                  id: QY
-                } = YY;
-                return qY.has(QY)
-              })), OQ / yY),
-              pY = "menu" === CY && void 0 !== ZY.menu && (0, uY.g)(ZY.menu, HY) && ("menu" === vY || null !== vY && (0, WY.u)(vY, KY.hudElements[vY])),
-              oY = VY ? CY : pY ? "menu" : null,
-              xY = null !== oY,
-              GY = null !== oY && void 0 !== oY ? oY : vY;
-            if (!GY) return;
-            if (function(YY) {
-                NQ++;
-                const QY = bY => {
-                  bY.pointerId === YY && (NQ = Math.max(0, NQ - 1), window.removeEventListener("pointerup", QY, !0), window.removeEventListener("pointercancel", QY, !0))
+                  id: yO
+                } = OO;
+                return nO.has(yO)
+              })), Ty / HO),
+              QO = "menu" === tO && void 0 !== hO.menu && (0, lO.i)(hO.menu, LO) && ("menu" === zO || null !== zO && (0, uO.y)(zO, DO.hudElements[zO])),
+              gO = BO ? tO : QO ? "menu" : null,
+              bO = null !== gO,
+              KO = null !== gO && void 0 !== gO ? gO : zO;
+            if (!KO) return;
+            if (function(OO) {
+                Iy++;
+                const yO = EO => {
+                  EO.pointerId === OO && (Iy = Math.max(0, Iy - 1), window.removeEventListener("pointerup", yO, !0), window.removeEventListener("pointercancel", yO, !0))
                 };
-                window.addEventListener("pointerup", QY, !0), window.addEventListener("pointercancel", QY, !0)
-              }(YY.pointerId), !eY(GY)) return void DY(xY && vY ? vY : GY);
-            DY(GY);
-            const [LY, mY] = null !== (QY = KY.hudElements[GY]) && void 0 !== QY ? QY : [0, 0], PY = {
-              dx: LY,
-              dy: mY
-            }, rY = {
+                window.addEventListener("pointerup", yO, !0), window.addEventListener("pointercancel", yO, !0)
+              }(OO.pointerId), !UO(KO)) return void RO(bO && zO ? zO : KO);
+            RO(KO);
+            const [FO, fO] = null !== (yO = DO.hudElements[KO]) && void 0 !== yO ? yO : [0, 0], GO = {
+              dx: FO,
+              dy: fO
+            }, ZO = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: ZY[GY]
+              box: hO[KO]
             };
-            AY.current = {
-              id: GY,
-              pointerId: YY.pointerId,
-              startX: YY.clientX,
-              startY: YY.clientY,
-              origin: ZY[GY],
-              from: PY,
-              to: PY,
+            cO.current = {
+              id: KO,
+              pointerId: OO.pointerId,
+              startX: OO.clientX,
+              startY: OO.clientY,
+              origin: hO[KO],
+              from: GO,
+              to: GO,
               moved: !1,
-              home: sQ(PY) ? {
-                centre: (0, uY.e)(ZY[GY]),
-                anchor: rY
+              home: Xy(GO) ? {
+                centre: (0, lO.e)(hO[KO]),
+                anchor: ZO
               } : null,
-              away: sQ(PY) ? null : rY,
-              anchor: rY,
+              away: Xy(GO) ? null : ZO,
+              anchor: ZO,
               ringStyle: null,
-              tapPick: xY ? vY : null
-            }, YY.currentTarget.setPointerCapture(YY.pointerId)
+              tapPick: bO ? zO : null
+            }, OO.currentTarget.setPointerCapture(OO.pointerId)
           },
-          onPointerMove: YY => {
-            const bY = AY.current;
-            if (!bY || bY.pointerId !== YY.pointerId) return;
-            const lY = YY.clientX - bY.startX,
-              BY = YY.clientY - bY.startY;
-            if (!bY.moved && Math.hypot(lY, BY) < WQ) return;
-            const ZY = !bY.moved;
-            var fY, CY;
-            (bY.moved = !0, ZY) && (bY.ringStyle = null !== (fY = null === (CY = HY.current) || void 0 === CY ? void 0 : CY.getAttribute("style")) && void 0 !== fY ? fY : null);
-            const FY = (0, uY.B)(pY.width, pY.height, oY);
-            if (!bY.home) {
-              var KY;
-              bY.to = {
+          onPointerMove: OO => {
+            const EO = cO.current;
+            if (!EO || EO.pointerId !== OO.pointerId) return;
+            const kO = OO.clientX - EO.startX,
+              dO = OO.clientY - EO.startY;
+            if (!EO.moved && Math.hypot(kO, dO) < uy) return;
+            const hO = !EO.moved;
+            var VO, tO;
+            (EO.moved = !0, hO) && (EO.ringStyle = null !== (VO = null === (tO = LO.current) || void 0 === tO ? void 0 : tO.getAttribute("style")) && void 0 !== VO ? VO : null);
+            const wO = (0, lO.P)(QO.width, QO.height, gO);
+            if (!EO.home) {
+              var DO;
+              EO.to = {
                 dx: 0,
                 dy: 0
-              }, QY(bY.id, bY.to);
-              const YY = VY(bY.id),
-                lY = null !== (KY = mY(bY, YY)) && void 0 !== KY ? KY : {
+              }, yO(EO.id, EO.to);
+              const OO = BO(EO.id),
+                kO = null !== (DO = fO(EO, OO)) && void 0 !== DO ? DO : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: bY.origin
+                  box: EO.origin
                 },
-                HY = (0, uY.e)(bY.origin);
-              bY.home = {
-                centre: YY ? (0, uY.e)(YY) : {
-                  x: HY.x - bY.from.dx * pY.width,
-                  y: HY.y - bY.from.dy * pY.height
+                LO = (0, lO.e)(EO.origin);
+              EO.home = {
+                centre: OO ? (0, lO.e)(OO) : {
+                  x: LO.x - EO.from.dx * QO.width,
+                  y: LO.y - EO.from.dy * QO.height
                 },
-                anchor: lY
+                anchor: kO
               }
             }
-            const eY = bY.home;
-            let DY = !1;
-            const GY = YY => {
-                DY = !1;
-                let HY = (0, uY.r)(YY.box, lY / yY, BY / yY, FY);
-                const vY = pY.width / 2;
-                if (qY && Math.abs((0, uY.e)(bY.origin).x + HY.x - vY) <= UQ / yY) {
-                  const QY = vY - (0, uY.e)(bY.origin).x,
-                    lY = (0, uY.r)(YY.box, QY, HY.y, FY);
-                  DY = Math.abs(lY.x - QY) < .01, DY && (HY = lY)
+            const UO = EO.home;
+            let RO = !1;
+            const KO = OO => {
+                RO = !1;
+                let LO = (0, lO.w)(OO.box, kO / HO, dO / HO, wO);
+                const zO = QO.width / 2;
+                if (nO && Math.abs((0, lO.e)(EO.origin).x + LO.x - zO) <= Ny / HO) {
+                  const yO = zO - (0, lO.e)(EO.origin).x,
+                    kO = (0, lO.w)(OO.box, yO, LO.y, wO);
+                  RO = Math.abs(kO.x - yO) < .01, RO && (LO = kO)
                 }
-                const VY = (0, uY.v)(bY.from, HY.x - YY.skew.x, HY.y - YY.skew.y, pY.width, pY.height);
-                bY.to = MQ(VY), bY.anchor = YY, QY(bY.id, bY.to)
+                const BO = (0, lO.F)(EO.from, LO.x - OO.skew.x, LO.y - OO.skew.y, QO.width, QO.height);
+                EO.to = Cy(BO), EO.anchor = OO, yO(EO.id, EO.to)
               },
-              LY = (0, uY.r)(eY.anchor.box, lY / yY, BY / yY, FY),
-              PY = vY.current,
-              rY = (0, uY.e)(bY.origin),
-              jY = ((0, xY.J)(bY.id) ? EQ : tQ) / yY;
-            if (Math.abs(rY.x + LY.x - eY.centre.x) <= jY && Math.abs(rY.y + LY.y - eY.centre.y) <= jY) bY.to = {
+              FO = (0, lO.w)(UO.anchor.box, kO / HO, dO / HO, wO),
+              GO = zO.current,
+              ZO = (0, lO.e)(EO.origin),
+              vO = ((0, bO.M)(EO.id) ? xy : qy) / HO;
+            if (Math.abs(ZO.x + FO.x - UO.centre.x) <= vO && Math.abs(ZO.y + FO.y - UO.centre.y) <= vO) EO.to = {
               dx: 0,
               dy: 0
-            }, bY.anchor = eY.anchor, DY = qY && Math.abs(eY.centre.x - pY.width / 2) < 1, QY(bY.id, bY.to);
-            else if (bY.away) GY(bY.away);
+            }, EO.anchor = UO.anchor, RO = nO && Math.abs(UO.centre.x - QO.width / 2) < 1, yO(EO.id, EO.to);
+            else if (EO.away) KO(EO.away);
             else {
-              var cY;
-              GY(eY.anchor), bY.away = null !== (cY = mY(bY, VY(bY.id))) && void 0 !== cY ? cY : eY.anchor, GY(bY.away)
+              var JO;
+              KO(UO.anchor), EO.away = null !== (JO = fO(EO, BO(EO.id))) && void 0 !== JO ? JO : UO.anchor, KO(EO.away)
             }
-            null === PY || void 0 === PY || PY.classList.add("Shown"), null === PY || void 0 === PY || PY.classList.toggle("Snapped", DY), (YY => {
-              const QY = HY.current;
-              if (QY) {
+            null === GO || void 0 === GO || GO.classList.add("Shown"), null === GO || void 0 === GO || GO.classList.toggle("Snapped", RO), (OO => {
+              const yO = LO.current;
+              if (yO) {
                 const {
-                  skew: bY,
-                  box: lY
-                } = YY.anchor;
-                QY.style.left = lY.left * yY + "px", QY.style.top = lY.top * yY + "px", QY.style.width = (lY.right - lY.left) * yY + "px", QY.style.height = (lY.bottom - lY.top) * yY + "px", QY.style.translate = `${((YY.to.dx-YY.from.dx)*pY.width+bY.x)*yY}px ${((YY.to.dy-YY.from.dy)*pY.height+bY.y)*yY}px`
+                  skew: EO,
+                  box: kO
+                } = OO.anchor;
+                yO.style.left = kO.left * HO + "px", yO.style.top = kO.top * HO + "px", yO.style.width = (kO.right - kO.left) * HO + "px", yO.style.height = (kO.bottom - kO.top) * HO + "px", yO.style.translate = `${((OO.to.dx-OO.from.dx)*QO.width+EO.x)*HO}px ${((OO.to.dy-OO.from.dy)*QO.height+EO.y)*HO}px`
               }
-            })(bY)
+            })(EO)
           },
-          onPointerUp: YY => {
-            PY(YY, !0)
+          onPointerUp: OO => {
+            GO(OO, !0)
           },
-          onPointerCancel: YY => {
-            PY(YY, !1)
+          onPointerCancel: OO => {
+            GO(OO, !1)
           }
         }
       }
     }
-    var XQ = bY(9520),
-      TQ = bY(12106),
-      RQ = bY(12134),
-      SQ = bY(12138);
-    const JQ = "<!DOCTYPE html><html><head></head><body></body></html>";
+    var ry = EO(9256),
+      Wy = EO(11866),
+      Ay = EO(11884),
+      ey = EO(11886);
+    const Sy = "<!DOCTYPE html><html><head></head><body></body></html>";
 
-    function kQ(YY, QY) {
-      return Object.keys(YY).filter((YY => YY !== QY)).map((QY => YY[QY]))
+    function My(OO, yO) {
+      return Object.keys(OO).filter((OO => OO !== yO)).map((yO => OO[yO]))
     }
 
-    function Yb(YY) {
-      return YY.map((YY => {
+    function OE(OO) {
+      return OO.map((OO => {
         let {
-          id: QY,
-          box: bY
-        } = YY;
-        return `${QY}:${bY.left},${bY.top},${bY.right},${bY.bottom}`
+          id: yO,
+          box: EO
+        } = OO;
+        return `${yO}:${EO.left},${EO.top},${EO.right},${EO.bottom}`
       })).join(";")
     }
 
-    function Qb(YY) {
-      const QY = [],
-        bY = QY => (0, xY.J)(QY) && !YY.documentElement.classList.contains((0, tY.M)(QY));
-      for (const BY of YY.querySelectorAll(`[${FY.f}]`)) {
-        if (BY.matches(".TouchInventoryKey.Hidden")) continue;
-        const YY = bY(BY.getAttribute(FY.f)) ? BY.querySelector(".ScaleOnHover") : null,
-          lY = (null !== YY && void 0 !== YY ? YY : BY).getBoundingClientRect();
-        (lY.width > 0 || lY.height > 0) && QY.push({
-          id: BY.getAttribute(FY.f),
-          box: (0, uY.j)(lY)
+    function yE(OO) {
+      const yO = [],
+        EO = yO => (0, bO.M)(yO) && !OO.documentElement.classList.contains((0, qO.H)(yO));
+      for (const dO of OO.querySelectorAll(`[${wO.f}]`)) {
+        if (dO.matches(".TouchInventoryKey.Hidden")) continue;
+        const OO = EO(dO.getAttribute(wO.f)) ? dO.querySelector(".ScaleOnHover") : null,
+          kO = (null !== OO && void 0 !== OO ? OO : dO).getBoundingClientRect();
+        (kO.width > 0 || kO.height > 0) && yO.push({
+          id: dO.getAttribute(wO.f),
+          box: (0, lO.m)(kO)
         })
       }
-      const lY = YY => (0, uY.F)(QY.filter((QY => {
+      const kO = OO => (0, lO.T)(yO.filter((yO => {
           let {
-            id: bY
-          } = QY;
-          return YY(bY)
-        })).map((YY => {
+            id: EO
+          } = yO;
+          return OO(EO)
+        })).map((OO => {
           let {
-            box: QY
-          } = YY;
-          return QY
+            box: yO
+          } = OO;
+          return yO
         }))),
-        HY = {};
-      for (const BY of new Set(QY.map((YY => YY.id)))) HY[BY] = lY((YY => YY === BY));
-      for (const [BY, VY] of FY.q) {
-        const YY = lY((YY => VY.has(YY)));
-        YY && (HY[BY] = YY)
+        LO = {};
+      for (const dO of new Set(yO.map((OO => OO.id)))) LO[dO] = kO((OO => OO === dO));
+      for (const [dO, BO] of wO.o) {
+        const OO = kO((OO => BO.has(OO)));
+        OO && (LO[dO] = OO)
       }
-      const vY = YY.querySelector(".TouchInventoryKeys"),
-        qY = vY ? (0, uY.j)(vY.getBoundingClientRect()) : null;
+      const zO = OO.querySelector(".TouchInventoryKeys"),
+        nO = zO ? (0, lO.m)(zO.getBoundingClientRect()) : null;
       return {
-        boxes: HY,
-        pieces: QY,
-        pairHome: qY
+        boxes: LO,
+        pieces: yO,
+        pairHome: nO
       }
     }
 
-    function bb(YY, QY, bY) {
-      const lY = QY.right - QY.left,
-        HY = QY.bottom - QY.top;
-      return cQ(YY, "cluster", (QY => {
-        const vY = bY => {
-            QY(bY);
-            const lY = [...YY.querySelectorAll(`[${FY.f}]:not(.HudPreviewGhost)`)].filter((YY => FY.c.has(YY.getAttribute(FY.f)))).map((YY => (0, uY.j)(YY.getBoundingClientRect()))),
-              HY = (0, uY.F)(lY);
-            return HY ? {
-              w: HY.right - HY.left,
-              h: HY.bottom - HY.top
+    function EE(OO, yO, EO) {
+      const kO = yO.right - yO.left,
+        LO = yO.bottom - yO.top;
+      return Jy(OO, "cluster", (yO => {
+        const zO = EO => {
+            yO(EO);
+            const kO = [...OO.querySelectorAll(`[${wO.f}]:not(.HudPreviewGhost)`)].filter((OO => wO.c.has(OO.getAttribute(wO.f)))).map((OO => (0, lO.m)(OO.getBoundingClientRect()))),
+              LO = (0, lO.T)(kO);
+            return LO ? {
+              w: LO.right - LO.left,
+              h: LO.bottom - LO.top
             } : null
           },
-          qY = YY => !YY || YY.w <= lY && YY.h <= HY,
-          BY = vY(1),
-          VY = vY(xY.f);
-        if (!BY || qY(VY)) return xY.f;
-        const yY = (YY, QY, bY) => QY > YY ? 1 + (bY - YY) * (xY.f - 1) / (QY - YY) : xY.f;
-        let pY = Math.floor(Math.min(xY.f, yY(BY.w, VY.w, lY), yY(BY.h, VY.h, HY)) / bY + 1e-6) * bY;
-        for (; pY > 1 && !qY(vY(pY));) pY = Math.round(100 * (pY - bY)) / 100;
-        return Math.max(1, pY)
+          nO = OO => !OO || OO.w <= kO && OO.h <= LO,
+          dO = zO(1),
+          BO = zO(bO.j);
+        if (!dO || nO(BO)) return bO.j;
+        const HO = (OO, yO, EO) => yO > OO ? 1 + (EO - OO) * (bO.j - 1) / (yO - OO) : bO.j;
+        let QO = Math.floor(Math.min(bO.j, HO(dO.w, BO.w, kO), HO(dO.h, BO.h, LO)) / EO + 1e-6) * EO;
+        for (; QO > 1 && !nO(zO(QO));) QO = Math.round(100 * (QO - EO)) / 100;
+        return Math.max(1, QO)
       }))
     }
 
-    function lb(YY) {
-      AQ(document, YY, {
+    function kE(OO) {
+      cy(document, OO, {
         keysAbove: !1
       });
-      const QY = parseFloat(getComputedStyle(YY.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
-        bY = Number.isFinite(QY) && QY < 0;
-      return AQ(document, YY, {
-        keysAbove: bY
-      }), (0, RQ.d)(YY, {
+      const yO = parseFloat(getComputedStyle(OO.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        EO = Number.isFinite(yO) && yO < 0;
+      return cy(document, OO, {
+        keysAbove: EO
+      }), (0, Ay.b)(OO, {
         inGame: !1
-      }), bY
+      }), EO
     }
 
-    function Hb(YY) {
-      const QY = YY.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== QY && "1" === getComputedStyle(QY).getPropertyValue("--touch-shop-above").trim()
+    function LE(OO) {
+      const yO = OO.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== yO && "1" === getComputedStyle(yO).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function vb(YY, QY) {
+    function zE(OO, yO) {
       let {
-        layout: bY,
-        orientation: HY,
-        viewport: vY,
-        replicaKey: qY,
-        joystickFixed: BY,
-        busy: VY
-      } = QY;
-      const [yY, pY] = (0, lY.useState)(null), [ZY, fY] = (0, lY.useState)({
+        layout: EO,
+        orientation: LO,
+        viewport: zO,
+        replicaKey: nO,
+        joystickFixed: dO,
+        busy: BO
+      } = yO;
+      const [HO, QO] = (0, kO.useState)(null), [hO, VO] = (0, kO.useState)({
         boxes: {},
         pieces: []
-      }), [CY, oY] = (0, lY.useState)({
+      }), [tO, gO] = (0, kO.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [xY, KY] = (0, lY.useState)(!1), [eY, DY] = (0, lY.useState)(!1), [GY, AY] = (0, lY.useState)(!1), LY = (0, lY.useCallback)((YY => {
-        DY(YY), YY && AY(!0)
-      }), []), mY = bY.hudLayouts[HY].hudSafe;
-      (0, lY.useLayoutEffect)((() => function(YY, QY) {
-        const bY = YY.contentDocument;
+      }), [bO, DO] = (0, kO.useState)(!1), [UO, RO] = (0, kO.useState)(!1), [KO, cO] = (0, kO.useState)(!1), FO = (0, kO.useCallback)((OO => {
+        RO(OO), OO && cO(!0)
+      }), []), fO = EO.hudLayouts[LO].hudSafe;
+      (0, kO.useLayoutEffect)((() => function(OO, yO) {
+        const EO = OO.contentDocument;
         try {
-          bY.open(), bY.write(JQ), bY.close()
+          EO.open(), EO.write(Sy), EO.close()
         } catch {
-          const bY = () => {
-            const lY = YY.contentDocument;
-            "about:srcdoc" === (null === lY || void 0 === lY ? void 0 : lY.URL) && "complete" === lY.readyState && (YY.removeEventListener("load", bY), QY(lY))
+          const EO = () => {
+            const kO = OO.contentDocument;
+            "about:srcdoc" === (null === kO || void 0 === kO ? void 0 : kO.URL) && "complete" === kO.readyState && (OO.removeEventListener("load", EO), yO(kO))
           };
-          return YY.addEventListener("load", bY), YY.srcdoc = JQ, () => {
-            YY.removeEventListener("load", bY)
+          return OO.addEventListener("load", EO), OO.srcdoc = Sy, () => {
+            OO.removeEventListener("load", EO)
           }
         }
-        return QY(bY), () => {}
-      }(YY.current, pY)), [YY]);
-      const PY = (0, lY.useCallback)((() => {
-          yY && ((0, WY.v)(yY), fY(Qb(yY)), oY(function(YY, QY) {
-            const bY = jQ(YY),
-              [lY, HY, vY, qY] = QY ? (0, tY.D)(QY, window.innerWidth, window.innerHeight, bY) : bY;
+        return yO(EO), () => {}
+      }(OO.current, QO)), [OO]);
+      const GO = (0, kO.useCallback)((() => {
+          HO && ((0, uO.C)(HO), VO(yE(HO)), gO(function(OO, yO) {
+            const EO = vy(OO),
+              [kO, LO, zO, nO] = yO ? (0, qO.x)(yO, window.innerWidth, window.innerHeight, EO) : EO;
             return {
-              top: lY,
-              right: HY,
-              bottom: vY,
-              left: qY
+              top: kO,
+              right: LO,
+              bottom: zO,
+              left: nO
             }
-          }(yY, mY)))
-        }), [yY, mY]),
-        rY = (0, lY.useCallback)((() => {
-          yY && KY(lb(yY))
-        }), [yY]),
-        jY = (0, lY.useRef)((() => {}));
-      return jY.current = () => {
-        rY(), VY() || PY()
-      }, (0, lY.useLayoutEffect)((() => {
-        if (yY) return GQ(document, yY, (() => {
-          jY.current()
-        }), LY)
-      }), [yY, LY]), (0, lY.useLayoutEffect)(rY, [rY, vY]), (0, lY.useLayoutEffect)((() => {
-        yY && (AQ(document, yY, {
-          keysAbove: xY
-        }), PQ(document, yY, bY, HY, BY), rY(), PY())
-      }), [yY, bY, HY, xY, qY, BY, vY, PY, rY]), (0, lY.useEffect)((() => {
-        var YY;
-        if (!yY) return;
-        const QY = new ResizeObserver((() => {
-          VY() || PY()
+          }(HO, fO)))
+        }), [HO, fO]),
+        ZO = (0, kO.useCallback)((() => {
+          HO && DO(kE(HO))
+        }), [HO]),
+        vO = (0, kO.useRef)((() => {}));
+      return vO.current = () => {
+        ZO(), BO() || GO()
+      }, (0, kO.useLayoutEffect)((() => {
+        if (HO) return Ky(document, HO, (() => {
+          vO.current()
+        }), FO)
+      }), [HO, FO]), (0, kO.useLayoutEffect)(ZO, [ZO, zO]), (0, kO.useLayoutEffect)((() => {
+        HO && (cy(document, HO, {
+          keysAbove: bO
+        }), Gy(document, HO, EO, LO, dO), ZO(), GO())
+      }), [HO, EO, LO, bO, nO, dO, zO, GO, ZO]), (0, kO.useEffect)((() => {
+        var OO;
+        if (!HO) return;
+        const yO = new ResizeObserver((() => {
+          BO() || GO()
         }));
-        for (const bY of yY.querySelectorAll(`[${FY.f}]`)) QY.observe(bY);
-        return null === (YY = yY.fonts) || void 0 === YY || YY.ready.then(PY), () => {
-          QY.disconnect()
+        for (const EO of HO.querySelectorAll(`[${wO.f}]`)) yO.observe(EO);
+        return null === (OO = HO.fonts) || void 0 === OO || OO.ready.then(GO), () => {
+          yO.disconnect()
         }
-      }), [yY, PY, VY, qY]), {
-        doc: yY,
-        boxes: ZY.boxes,
-        pieces: ZY.pieces,
-        insets: CY,
-        keysAbove: xY,
-        ready: eY,
-        settled: GY
+      }), [HO, GO, BO, nO]), {
+        doc: HO,
+        boxes: hO.boxes,
+        pieces: hO.pieces,
+        insets: tO,
+        keysAbove: bO,
+        ready: UO,
+        settled: KO
       }
     }
-    const qb = 250,
-      Bb = 18,
-      Vb = 7.5,
-      yb = 14,
-      pb = ["Above", "Below", "Left", "Right"];
+    const nE = 250,
+      dE = 18,
+      BE = 7.5,
+      HE = 14,
+      QE = ["Above", "Below", "Left", "Right"];
 
-    function Zb(YY, QY, bY, lY, HY) {
-      const vY = bY[YY],
-        qY = (vY.left + vY.right) / 2,
-        BY = (vY.top + vY.bottom) / 2,
-        VY = (QY.length * Vb + yb) / lY,
-        yY = Bb / lY,
-        pY = {
+    function hE(OO, yO, EO, kO, LO) {
+      const zO = EO[OO],
+        nO = (zO.left + zO.right) / 2,
+        dO = (zO.top + zO.bottom) / 2,
+        BO = (yO.length * BE + HE) / kO,
+        HO = dE / kO,
+        QO = {
           Above: {
-            left: qY - VY / 2,
-            top: vY.top - yY,
-            right: qY + VY / 2,
-            bottom: vY.top
+            left: nO - BO / 2,
+            top: zO.top - HO,
+            right: nO + BO / 2,
+            bottom: zO.top
           },
           Below: {
-            left: qY - VY / 2,
-            top: vY.bottom,
-            right: qY + VY / 2,
-            bottom: vY.bottom + yY
+            left: nO - BO / 2,
+            top: zO.bottom,
+            right: nO + BO / 2,
+            bottom: zO.bottom + HO
           },
           Left: {
-            left: vY.left - VY,
-            top: BY - yY / 2,
-            right: vY.left,
-            bottom: BY + yY / 2
+            left: zO.left - BO,
+            top: dO - HO / 2,
+            right: zO.left,
+            bottom: dO + HO / 2
           },
           Right: {
-            left: vY.right,
-            top: BY - yY / 2,
-            right: vY.right + VY,
-            bottom: BY + yY / 2
+            left: zO.right,
+            top: dO - HO / 2,
+            right: zO.right + BO,
+            bottom: dO + HO / 2
           }
         },
-        ZY = kQ(bY, YY),
-        fY = {
+        hO = My(EO, OO),
+        VO = {
           left: 0,
           top: 0,
-          right: HY.width,
-          bottom: HY.height
+          right: LO.width,
+          bottom: LO.height
         };
-      return pb[(0, uY.t)(pb.map((YY => pY[YY])), ZY, {
-        bounds: fY
+      return QE[(0, lO.D)(QE.map((OO => QO[OO])), hO, {
+        bounds: VO
       })]
     }
 
-    function fb() {
-      const [YY, QY] = (0, gY.c)();
-      return (0, lY.useMemo)((() => ({
-        width: YY,
-        height: QY
-      })), [YY, QY])
+    function VE() {
+      const [OO, yO] = (0, sO.c)();
+      return (0, kO.useMemo)((() => ({
+        width: OO,
+        height: yO
+      })), [OO, yO])
     }
 
-    function Cb(YY) {
-      var QY;
+    function tE(OO) {
+      var yO;
       const {
-        layout: bY,
-        orientation: HY,
-        selected: vY,
-        onSelect: BY,
-        onMove: VY,
-        canMove: yY,
-        actionButtons: pY,
-        joystickFixed: ZY,
-        presence: CY,
-        keyNames: eY,
-        maxHeight: DY,
-        fill: GY = !1,
-        apiRef: AY
-      } = YY, {
-        t: LY
-      } = (0, qY.B)(), mY = fb(), PY = (null !== (QY = (0, zY.f)("maxAuraLevel")) && void 0 !== QY ? QY : 0) > 0, rY = bY.hudLayouts[HY], jY = (0, lY.useRef)(null), cY = (0, lY.useRef)(null), wY = (0, lY.useRef)(null), dY = (0, lY.useRef)(null), gY = (0, lY.useRef)(null), EY = (0, lY.useRef)(null), UY = (0, iY.b)(jY).width, NY = GY ? 1 : UY > 0 ? (0, uY.A)(UY, mY.width, mY.height, DY) : 0, IY = (0, lY.useRef)((() => !1)), sY = (0, lY.useCallback)((() => IY.current()), []), nY = `${pY}:${ZY}:${PY}`, {
-        doc: MY,
-        boxes: aY,
-        pieces: XY,
-        insets: TY,
-        keysAbove: RY,
-        ready: SY,
-        settled: JY
-      } = vb(wY, {
-        layout: bY,
-        orientation: HY,
-        viewport: mY,
-        replicaKey: nY,
-        joystickFixed: ZY,
-        busy: sY
-      }), kY = (0, lY.useCallback)((function(YY) {
-        MY && function(YY, QY, bY, lY, HY) {
-          PQ(document, YY, QY, bY, lY), "shop" === HY ? lb(YY) : ("bag" !== HY && "inventory" !== HY && "hotbar" !== HY || (0, TQ.f)(YY), (0, SQ.d)(YY))
-        }(MY, YY, HY, ZY, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-      }), [MY, HY, ZY]), YQ = (0, lY.useCallback)((YY => {
-        if (!MY || !JY) return null;
-        kY(YY);
-        const QY = lb(MY),
-          bY = function(YY, QY) {
+        layout: EO,
+        orientation: LO,
+        selected: zO,
+        onSelect: dO,
+        onMove: BO,
+        canMove: HO,
+        actionButtons: QO,
+        joystickFixed: hO,
+        presence: tO,
+        keyNames: UO,
+        maxHeight: RO,
+        fill: KO = !1,
+        apiRef: cO
+      } = OO, {
+        t: FO
+      } = (0, nO.B)(), fO = VE(), GO = (null !== (yO = (0, oO.g)("maxAuraLevel")) && void 0 !== yO ? yO : 0) > 0, ZO = EO.hudLayouts[LO], vO = (0, kO.useRef)(null), JO = (0, kO.useRef)(null), mO = (0, kO.useRef)(null), jO = (0, kO.useRef)(null), sO = (0, kO.useRef)(null), xO = (0, kO.useRef)(null), NO = (0, iO.b)(vO).width, IO = KO ? 1 : NO > 0 ? (0, lO.M)(NO, fO.width, fO.height, RO) : 0, YO = (0, kO.useRef)((() => !1)), XO = (0, kO.useCallback)((() => YO.current()), []), aO = `${QO}:${hO}:${GO}`, {
+        doc: CO,
+        boxes: PO,
+        pieces: rO,
+        insets: WO,
+        keysAbove: AO,
+        ready: eO,
+        settled: SO
+      } = zE(mO, {
+        layout: EO,
+        orientation: LO,
+        viewport: fO,
+        replicaKey: aO,
+        joystickFixed: hO,
+        busy: XO
+      }), MO = (0, kO.useCallback)((function(OO) {
+        CO && function(OO, yO, EO, kO, LO) {
+          Gy(document, OO, yO, EO, kO), "shop" === LO ? kE(OO) : ("bag" !== LO && "inventory" !== LO && "hotbar" !== LO || (0, Wy.e)(OO), (0, ey.d)(OO))
+        }(CO, OO, LO, hO, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+      }), [CO, LO, hO]), Oy = (0, kO.useCallback)((OO => {
+        if (!CO || !SO) return null;
+        MO(OO);
+        const yO = kE(CO),
+          EO = function(OO, yO) {
             let {
-              boxes: bY,
-              pieces: lY,
-              pairHome: HY
-            } = YY;
-            const vY = lY.find((YY => FY.o.has(YY.id)));
-            if (!vY || !HY) return bY;
-            const qY = (0, uY.e)(HY),
-              BY = QY(vY.id),
-              VY = gQ(vY.box) / BY / 2,
-              yY = (vY.box.bottom - vY.box.top) / BY / 2;
+              boxes: EO,
+              pieces: kO,
+              pairHome: LO
+            } = OO;
+            const zO = kO.find((OO => wO.m.has(OO.id)));
+            if (!zO || !LO) return EO;
+            const nO = (0, lO.e)(LO),
+              dO = yO(zO.id),
+              BO = sy(zO.box) / dO / 2,
+              HO = (zO.box.bottom - zO.box.top) / dO / 2;
             return {
-              ...bY,
+              ...EO,
               inventory: {
-                left: qY.x - VY,
-                top: qY.y - yY,
-                right: qY.x + VY,
-                bottom: qY.y + yY
+                left: nO.x - BO,
+                top: nO.y - HO,
+                right: nO.x + BO,
+                bottom: nO.y + HO
               }
             }
-          }(Qb(MY), (QY => (0, xY.v)(YY, HY, QY)[2]));
+          }(yE(CO), (yO => (0, bO.y)(OO, LO, yO)[2]));
         return {
-          boxes: bY,
-          keysAbove: QY,
-          shopAlone: Hb(MY)
+          boxes: EO,
+          keysAbove: yO,
+          shopAlone: LE(CO)
         }
-      }), [MY, JY, kY, HY]), bQ = (0, lY.useRef)(null), lQ = (0, lY.useRef)(null), HQ = (0, lY.useRef)(bY);
-      HQ.current = bY;
-      const vQ = (0, lY.useCallback)((() => {
-        null !== bQ.current && (cancelAnimationFrame(bQ.current), bQ.current = null)
+      }), [CO, SO, MO, LO]), Ey = (0, kO.useRef)(null), ky = (0, kO.useRef)(null), Ly = (0, kO.useRef)(EO);
+      Ly.current = EO;
+      const zy = (0, kO.useCallback)((() => {
+        null !== Ey.current && (cancelAnimationFrame(Ey.current), Ey.current = null)
       }), []);
-      (0, lY.useEffect)((() => vQ), [bY, vQ]);
-      const BQ = (0, lY.useRef)(-1 / 0),
+      (0, kO.useEffect)((() => zy), [EO, zy]);
+      const dy = (0, kO.useRef)(-1 / 0),
         {
-          lockable: yQ
-        } = YY,
-        pQ = (0, lY.useCallback)((function(YY) {
-          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (kY(YY, QY), BQ.current = performance.now(), !JY || 0 === bY.hudLayouts[HY].hudLocked.length) return;
-          const lY = bY;
-          vQ(), bQ.current = requestAnimationFrame((() => {
-            var bY;
-            if (bQ.current = null, HQ.current !== lY) return;
-            const vY = (null === (bY = lQ.current) || void 0 === bY ? void 0 : bY.from) === lY ? lQ.current.measured : YQ(lY);
-            vY && (lQ.current = {
-              from: lY,
-              measured: vY
-            }), kY(vY ? iQ(lY, YY, HY, mY, YQ, {
-              canKeep: yQ,
+          lockable: Hy
+        } = OO,
+        Qy = (0, kO.useCallback)((function(OO) {
+          let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (MO(OO, yO), dy.current = performance.now(), !SO || 0 === EO.hudLayouts[LO].hudLocked.length) return;
+          const kO = EO;
+          zy(), Ey.current = requestAnimationFrame((() => {
+            var EO;
+            if (Ey.current = null, Ly.current !== kO) return;
+            const zO = (null === (EO = ky.current) || void 0 === EO ? void 0 : EO.from) === kO ? ky.current.measured : Oy(kO);
+            zO && (ky.current = {
+              from: kO,
+              measured: zO
+            }), MO(zO ? iy(kO, OO, LO, fO, Oy, {
+              canKeep: Hy,
               passes: 1,
-              before: vY
-            }) : YY, QY)
+              before: zO
+            }) : OO, yO)
           }))
-        }), [kY, JY, bY, HY, mY, YQ, yQ, vQ]),
-        fQ = aQ({
-          preview: (YY, QY) => {
-            QY ? pQ((0, xY.bb)(bY, HY, YY, QY), YY) : (vQ(), kY(bY, YY))
+        }), [MO, SO, EO, LO, fO, Oy, Hy, zy]),
+        Vy = Py({
+          preview: (OO, yO) => {
+            yO ? Qy((0, bO.fb)(EO, LO, OO, yO), OO) : (zy(), MO(EO, OO))
           },
-          stageRef: cY,
-          ringRef: dY,
-          centreLineRef: gY,
-          snapCentre: bY.hudSnapCentre,
-          ready: JY,
-          measure: YY => {
-            const QY = MY && SY ? Qb(MY).boxes[YY] : void 0;
-            return QY && (0, uY.m)(QY, mY.width, mY.height) ? QY : null
+          stageRef: JO,
+          ringRef: jO,
+          centreLineRef: sO,
+          snapCentre: EO.hudSnapCentre,
+          ready: SO,
+          measure: OO => {
+            const yO = CO && eO ? yE(CO).boxes[OO] : void 0;
+            return yO && (0, lO.p)(yO, fO.width, fO.height) ? yO : null
           },
-          k: NY,
-          viewport: mY,
-          boxes: aY,
-          pieces: XY,
-          selected: vY,
-          insets: TY,
-          layout: rY,
-          canMove: yY,
-          onSelect: BY,
-          onMove: (YY, QY, bY) => {
-            vQ(), VY(YY, QY, bY)
+          k: IO,
+          viewport: fO,
+          boxes: PO,
+          pieces: rO,
+          selected: zO,
+          insets: WO,
+          layout: ZO,
+          canMove: HO,
+          onSelect: dO,
+          onMove: (OO, yO, EO) => {
+            zy(), BO(OO, yO, EO)
           }
         });
-      (0, lY.useLayoutEffect)((() => {
-        IY.current = fQ.busy
-      }), [fQ.busy]);
-      const CQ = (0, lY.useRef)([]),
-        oQ = (0, lY.useRef)(rY.hudElements);
-      (0, lY.useEffect)((() => {
-        for (const HY of Object.keys(rY.hudElements)) {
-          var YY, QY, bY, lY;
-          (null !== (YY = null === (QY = rY.hudElements[HY]) || void 0 === QY ? void 0 : QY[2]) && void 0 !== YY ? YY : 1) > (null !== (bY = null === (lY = oQ.current[HY]) || void 0 === lY ? void 0 : lY[2]) && void 0 !== bY ? bY : 1) && yY(HY) && !(0, WY.u)(HY, rY.hudElements[HY]) && CQ.current.push(...(0, FY.F)(HY, RY, yY))
+      (0, kO.useLayoutEffect)((() => {
+        YO.current = Vy.busy
+      }), [Vy.busy]);
+      const ty = (0, kO.useRef)([]),
+        gy = (0, kO.useRef)(ZO.hudElements);
+      (0, kO.useEffect)((() => {
+        for (const LO of Object.keys(ZO.hudElements)) {
+          var OO, yO, EO, kO;
+          (null !== (OO = null === (yO = ZO.hudElements[LO]) || void 0 === yO ? void 0 : yO[2]) && void 0 !== OO ? OO : 1) > (null !== (EO = null === (kO = gy.current[LO]) || void 0 === kO ? void 0 : kO[2]) && void 0 !== EO ? EO : 1) && HO(LO) && !(0, uO.y)(LO, ZO.hudElements[LO]) && ty.current.push(...(0, wO.y)(LO, AO, HO))
         }
-        oQ.current = rY.hudElements
-      }), [rY.hudElements, yY, RY]), (0, lY.useEffect)((() => {
-        if (!SY) return;
-        const YY = (0, uY.B)(mY.width, mY.height, TY);
-        for (const bY of (0, FY.E)(CQ.current.splice(0), aY, YY, yY)) {
-          const lY = aY[bY];
-          if (!lY || fQ.busy() || !(0, uY.m)(lY, mY.width, mY.height)) continue;
-          const HY = (0, uY.E)(lY, YY);
-          if (0 !== HY.x || 0 !== HY.y) {
-            var QY;
-            const [YY, lY] = null !== (QY = rY.hudElements[bY]) && void 0 !== QY ? QY : [0, 0];
-            VY(bY, YY + HY.x / mY.width, lY + HY.y / mY.height)
+        gy.current = ZO.hudElements
+      }), [ZO.hudElements, HO, AO]), (0, kO.useEffect)((() => {
+        if (!eO) return;
+        const OO = (0, lO.P)(fO.width, fO.height, WO);
+        for (const EO of (0, wO.w)(ty.current.splice(0), PO, OO, HO)) {
+          const kO = PO[EO];
+          if (!kO || Vy.busy() || !(0, lO.p)(kO, fO.width, fO.height)) continue;
+          const LO = (0, lO.Q)(kO, OO);
+          if (0 !== LO.x || 0 !== LO.y) {
+            var yO;
+            const [OO, kO] = null !== (yO = ZO.hudElements[EO]) && void 0 !== yO ? yO : [0, 0];
+            BO(EO, OO + LO.x / fO.width, kO + LO.y / fO.height)
           }
         }
-      }), [aY, SY]), (0, lY.useImperativeHandle)(AY, (() => ({
-        setScale: (YY, QY) => {
-          pQ((0, xY.bb)(bY, HY, YY, {
-            scale: QY
+      }), [PO, eO]), (0, kO.useImperativeHandle)(cO, (() => ({
+        setScale: (OO, yO) => {
+          Qy((0, bO.fb)(EO, LO, OO, {
+            scale: yO
           }))
         },
-        setKeyStyle: YY => {
-          kY({
-            ...bY,
-            ...YY
+        setKeyStyle: OO => {
+          MO({
+            ...EO,
+            ...OO
           })
         },
-        keepLocks: (YY, QY) => (vQ(), iQ(YY, QY, HY, mY, YQ, {
-          canKeep: yQ
+        keepLocks: (OO, yO) => (zy(), iy(OO, yO, LO, fO, Oy, {
+          canKeep: Hy
         })),
-        setSafe: YY => {
-          const QY = (0, tY.D)(YY, mY.width, mY.height, jQ(null !== MY && void 0 !== MY ? MY : document));
-          pQ((0, xY.gb)(bY, HY, YY)), EY.current && (EY.current.style.inset = QY.map((YY => YY * NY + "px")).join(" "))
+        setSafe: OO => {
+          const yO = (0, qO.x)(OO, fO.width, fO.height, vy(null !== CO && void 0 !== CO ? CO : document));
+          Qy((0, bO.kb)(EO, LO, OO)), xO.current && (xO.current.style.inset = yO.map((OO => OO * IO + "px")).join(" "))
         }
-      })), [kY, pQ, YQ, vQ, yQ, MY, bY, HY, mY, NY]);
-      const FQ = (0, xY.k)(rY.hudElements),
-        xQ = vY ? aY[vY] : void 0,
-        KQ = vY ? (0, FY.x)(vY, pY, LY, eY) : "",
-        eQ = (0, ZQ.p)(mY.width, mY.height),
-        DQ = vY ? (0, OY.f)(vY, XY, rY, null !== CY.legacyRow && eQ) : [],
-        GQ = new Set((0, WY.r)(rY.hudElements)),
-        AQ = DQ.join(),
-        LQ = (0, lY.useRef)(YY.onReady);
-      LQ.current = YY.onReady, (0, lY.useEffect)((() => {
-        var YY;
-        null === (YY = LQ.current) || void 0 === YY || YY.call(LQ, JY)
-      }), [JY]);
-      const mQ = (0, lY.useRef)(YY.onMeasured);
-      (0, lY.useLayoutEffect)((() => {
-        mQ.current = YY.onMeasured
+      })), [MO, Qy, Oy, zy, Hy, CO, EO, LO, fO, IO]);
+      const wy = (0, bO.t)(ZO.hudElements),
+        by = zO ? PO[zO] : void 0,
+        Dy = zO ? (0, wO.r)(zO, QO, FO, UO) : "",
+        Uy = (0, hy.j)(fO.width, fO.height),
+        Ry = zO ? (0, TO.d)(zO, rO, ZO, null !== tO.legacyRow && Uy) : [],
+        Ky = new Set((0, uO.q)(ZO.hudElements)),
+        cy = Ry.join(),
+        Fy = (0, kO.useRef)(OO.onReady);
+      Fy.current = OO.onReady, (0, kO.useEffect)((() => {
+        var OO;
+        null === (OO = Fy.current) || void 0 === OO || OO.call(Fy, SO)
+      }), [SO]);
+      const fy = (0, kO.useRef)(OO.onMeasured);
+      (0, kO.useLayoutEffect)((() => {
+        fy.current = OO.onMeasured
       }));
-      const rQ = (0, lY.useRef)({
+      const Zy = (0, kO.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        cQ = [Yb(XY), mY.width, mY.height, TY.top, TY.right, TY.bottom, TY.left, SY, nY].join("|");
-      (0, lY.useEffect)((() => {
-        const YY = AQ ? AQ.split(",") : [],
-          QY = () => {
-            var QY;
-            null === (QY = mQ.current) || void 0 === QY || QY.call(mQ, aY, YY, rQ.current.caps)
+        Jy = [OE(rO), fO.width, fO.height, WO.top, WO.right, WO.bottom, WO.left, eO, aO].join("|");
+      (0, kO.useEffect)((() => {
+        const OO = cy ? cy.split(",") : [],
+          yO = () => {
+            var yO;
+            null === (yO = fy.current) || void 0 === yO || yO.call(fy, PO, OO, Zy.current.caps)
           };
-        let bY;
-        const lY = () => {
-          const YY = HQ.current;
-          if (!MY || YY === rQ.current.layout && cQ === rQ.current.input) return !1;
-          const HY = BQ.current + qb - performance.now();
-          return YY === rQ.current.layout && (HY > 0 || sY()) ? (bY = setTimeout((() => {
-            lY() && QY()
-          }), Math.max(HY, qb / 4)), !1) : (rQ.current = {
-            layout: YY,
-            input: cQ,
+        let EO;
+        const kO = () => {
+          const OO = Ly.current;
+          if (!CO || OO === Zy.current.layout && Jy === Zy.current.input) return !1;
+          const LO = dy.current + nE - performance.now();
+          return OO === Zy.current.layout && (LO > 0 || XO()) ? (EO = setTimeout((() => {
+            kO() && yO()
+          }), Math.max(LO, nE / 4)), !1) : (Zy.current = {
+            layout: OO,
+            input: Jy,
             caps: {
-              hotbar: hQ(MY, VQ),
-              cluster: bb(MY, (0, uY.B)(mY.width, mY.height, TY), VQ)
+              hotbar: py(CO, By),
+              cluster: EE(CO, (0, lO.P)(fO.width, fO.height, WO), By)
             }
           }, !0)
         };
-        return lY(), QY(), () => {
-          clearTimeout(bY)
+        return kO(), yO(), () => {
+          clearTimeout(EO)
         }
-      }), [aY, AQ, MY, mY, TY, cQ, sY]);
-      const wQ = YY => ({
-        left: YY.left * NY,
-        top: YY.top * NY,
-        width: (YY.right - YY.left) * NY,
-        height: (YY.bottom - YY.top) * NY
+      }), [PO, cy, CO, fO, WO, Jy, XO]);
+      const my = OO => ({
+        left: OO.left * IO,
+        top: OO.top * IO,
+        width: (OO.right - OO.left) * IO,
+        height: (OO.bottom - OO.top) * IO
       });
-      return (0, KY.jsx)("div", {
-        ref: jY,
-        className: fY()("HudPreviewBox", {
-          Fill: GY
+      return (0, DO.jsx)("div", {
+        ref: vO,
+        className: VO()("HudPreviewBox", {
+          Fill: KO
         }),
         style: {
-          height: mY.height * NY
+          height: fO.height * IO
         },
-        children: (0, KY.jsxs)("div", {
-          ref: cY,
+        children: (0, DO.jsxs)("div", {
+          ref: JO,
           className: "HudPreviewStage",
           style: {
-            width: mY.width * NY,
-            height: mY.height * NY
+            width: fO.width * IO,
+            height: fO.height * IO
           },
-          children: [(0, KY.jsx)("iframe", {
-            ref: wY,
+          children: [(0, DO.jsx)("iframe", {
+            ref: mO,
             className: "HudPreviewFrame",
-            title: LY("hudLayout:preview"),
+            title: FO("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: mY.width,
-              height: mY.height,
-              transform: `scale(${NY})`
+              width: fO.width,
+              height: fO.height,
+              transform: `scale(${IO})`
             }
-          }), MY && (0, hY.createPortal)((0, KY.jsx)(qQ, {
-            presence: CY,
-            portraitPhone: eQ,
-            hidden: FQ,
-            actionButtons: pY,
-            joystickFixed: ZY,
-            keysAbove: RY,
-            auraBar: PY,
-            legacyRow: QQ(CY.legacyRow, rY),
-            moved: GQ
-          }), MY.body), (0, KY.jsxs)("div", {
+          }), CO && (0, pO.createPortal)((0, DO.jsx)(ny, {
+            presence: tO,
+            portraitPhone: Uy,
+            hidden: wy,
+            actionButtons: QO,
+            joystickFixed: hO,
+            keysAbove: AO,
+            auraBar: GO,
+            legacyRow: yy(tO.legacyRow, ZO),
+            moved: Ky
+          }), CO.body), (0, DO.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...fQ.handlers,
-            ...XQ.c,
-            children: [(0, KY.jsx)("div", {
-              ref: EY,
+            ...Vy.handlers,
+            ...ry.d,
+            children: [(0, DO.jsx)("div", {
+              ref: xO,
               className: "HudPreviewSafeZone",
               style: {
-                top: TY.top * NY,
-                right: TY.right * NY,
-                bottom: TY.bottom * NY,
-                left: TY.left * NY
+                top: WO.top * IO,
+                right: WO.right * IO,
+                bottom: WO.bottom * IO,
+                left: WO.left * IO
               }
-            }), XY.map(((YY, QY) => {
+            }), rO.map(((OO, yO) => {
               let {
-                id: bY,
-                box: lY
-              } = YY;
-              return (0, KY.jsx)("div", {
+                id: EO,
+                box: kO
+              } = OO;
+              return (0, DO.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: wQ((0, uY.s)(lY, OQ / NY))
-              }, `${bY}:${QY}`)
-            })), rY.hudLocked.map((YY => {
-              const QY = aY[YY];
-              return QY && (0, KY.jsx)("span", {
+                style: my((0, lO.A)(kO, Ty / IO))
+              }, `${EO}:${yO}`)
+            })), ZO.hudLocked.map((OO => {
+              const yO = PO[OO];
+              return yO && (0, DO.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: QY.right * NY,
-                  top: QY.top * NY
+                  left: yO.right * IO,
+                  top: yO.top * IO
                 },
-                children: (0, KY.jsx)(oY.e, {
+                children: (0, DO.jsx)(gO.c, {
                   name: "lock"
                 })
-              }, YY)
-            })), (0, KY.jsx)("div", {
-              ref: gY,
+              }, OO)
+            })), (0, DO.jsx)("div", {
+              ref: sO,
               className: "HudPreviewCentreLine",
               style: {
-                left: mY.width / 2 * NY
+                left: fO.width / 2 * IO
               }
-            }), vY && xQ && (0, KY.jsx)("div", {
-              ref: dY,
-              className: fY()("HudPreviewRing", {
-                Fixed: !yY(vY),
-                Overlap: DQ.length > 0
+            }), zO && by && (0, DO.jsx)("div", {
+              ref: jO,
+              className: VO()("HudPreviewRing", {
+                Fixed: !HO(zO),
+                Overlap: Ry.length > 0
               }),
-              style: wQ(xQ),
-              children: (0, KY.jsx)("span", {
-                className: fY()("HudPreviewRingLabel", Zb(vY, KQ, aY, NY, mY)),
-                children: KQ
+              style: my(by),
+              children: (0, DO.jsx)("span", {
+                className: VO()("HudPreviewRingLabel", hE(zO, Dy, PO, IO, fO)),
+                children: Dy
               })
             })]
           })]
         })
       })
     }
-    var ob = bY(5443);
-    const Fb = 6;
-    const xb = "hudFullScreen";
+    var gE = EO(5315);
+    const wE = 6;
+    const bE = "hudFullScreen";
 
-    function Kb(YY) {
+    function DE(OO) {
       let {
-        onScale: QY,
-        onHidden: bY,
-        onReset: HY,
-        locked: vY,
-        lockable: BY,
-        onLocked: VY,
-        onClose: yY,
-        ...ZY
-      } = YY;
+        onScale: yO,
+        onHidden: EO,
+        onReset: LO,
+        locked: zO,
+        lockable: dO,
+        onLocked: BO,
+        onClose: HO,
+        ...hO
+      } = OO;
       const {
-        t: fY
-      } = (0, qY.B)(), CY = (0, lY.useRef)(null);
-      (0, wY.s)("popup", CY, yY),
-      function(YY) {
-        const QY = (0, lY.useRef)(YY);
-        QY.current = YY, (0, lY.useEffect)((() => {
+        t: VO
+      } = (0, nO.B)(), tO = (0, kO.useRef)(null);
+      (0, mO.s)("popup", tO, HO),
+      function(OO) {
+        const yO = (0, kO.useRef)(OO);
+        yO.current = OO, (0, kO.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [xb]: !0
+            [bE]: !0
           }, "");
-          let YY = !1;
-          const bY = () => {
-            YY = !0, QY.current()
+          let OO = !1;
+          const EO = () => {
+            OO = !0, yO.current()
           };
-          return window.addEventListener("popstate", bY), () => {
-            var QY;
-            window.removeEventListener("popstate", bY), !YY && null !== (QY = window.history.state) && void 0 !== QY && QY[xb] && window.history.back()
+          return window.addEventListener("popstate", EO), () => {
+            var yO;
+            window.removeEventListener("popstate", EO), !OO && null !== (yO = window.history.state) && void 0 !== yO && yO[bE] && window.history.back()
           }
         }), [])
-      }(yY), (0, lY.useEffect)((() => {
-        function YY(YY) {
-          "Escape" === YY.key && (YY.stopPropagation(), yY())
+      }(HO), (0, kO.useEffect)((() => {
+        function OO(OO) {
+          "Escape" === OO.key && (OO.stopPropagation(), HO())
         }
-        return window.addEventListener("keydown", YY, !0), () => {
-          window.removeEventListener("keydown", YY, !0)
+        return window.addEventListener("keydown", OO, !0), () => {
+          window.removeEventListener("keydown", OO, !0)
         }
-      }), [yY]);
+      }), [HO]);
       const {
-        selected: oY
-      } = ZY, FY = (0, lY.useRef)(null), xY = (0, lY.useRef)(null), [eY, DY] = (0, lY.useState)(!1);
-      (0, ob.c)(xY, !eY);
-      const [GY, AY] = (0, lY.useState)(null), [LY, mY] = (0, lY.useState)([]), [PY, rY] = BQ(), jY = (0, lY.useRef)(ZY.selected);
-      jY.current = ZY.selected;
-      const cY = (0, lY.useRef)({}),
-        gY = (0, lY.useCallback)((() => {
-          const YY = FY.current;
-          YY && AY(function(YY, QY, bY) {
-            var lY;
+        selected: gO
+      } = hO, wO = (0, kO.useRef)(null), bO = (0, kO.useRef)(null), [UO, RO] = (0, kO.useState)(!1);
+      (0, gE.d)(bO, !UO);
+      const [KO, cO] = (0, kO.useState)(null), [FO, fO] = (0, kO.useState)([]), [GO, ZO] = dy(), vO = (0, kO.useRef)(hO.selected);
+      vO.current = hO.selected;
+      const JO = (0, kO.useRef)({}),
+        sO = (0, kO.useCallback)((() => {
+          const OO = wO.current;
+          OO && cO(function(OO, yO, EO) {
+            var kO;
             const {
-              innerWidth: HY,
-              innerHeight: vY
-            } = window, qY = YY.offsetWidth, BY = YY.offsetHeight, VY = Math.max(rQ()[0], Fb), yY = [];
-            for (const fY of [VY, .2 * vY, .5 * vY - BY / 2, .33 * vY])
-              for (const YY of [.5, .3, .7]) yY.push({
-                left: Math.max(0, Math.min(HY - qY - Fb, Math.max(Fb, HY * YY - qY / 2))),
-                top: fY
+              innerWidth: LO,
+              innerHeight: zO
+            } = window, nO = OO.offsetWidth, dO = OO.offsetHeight, BO = Math.max(Zy()[0], wE), HO = [];
+            for (const VO of [BO, .2 * zO, .5 * zO - dO / 2, .33 * zO])
+              for (const OO of [.5, .3, .7]) HO.push({
+                left: Math.max(0, Math.min(LO - nO - wE, Math.max(wE, LO * OO - nO / 2))),
+                top: VO
               });
-            const pY = yY.map((YY => ({
-                left: YY.left - Fb,
-                top: YY.top - Fb,
-                right: YY.left + qY + Fb,
-                bottom: YY.top + BY + Fb
+            const QO = HO.map((OO => ({
+                left: OO.left - wE,
+                top: OO.top - wE,
+                right: OO.left + nO + wE,
+                bottom: OO.top + dO + wE
               }))),
-              ZY = kQ(QY, bY);
-            return yY[(0, uY.t)(pY, ZY, {
-              avoid: bY && null !== (lY = QY[bY]) && void 0 !== lY ? lY : null
+              hO = My(yO, EO);
+            return HO[(0, lO.D)(QO, hO, {
+              avoid: EO && null !== (kO = yO[EO]) && void 0 !== kO ? kO : null
             })]
-          }(YY, cY.current, jY.current))
+          }(OO, JO.current, vO.current))
         }), []),
-        zY = (0, lY.useCallback)(((YY, QY, bY) => {
-          mY(QY), rY(bY), cY.current = YY, gY()
-        }), [gY, rY]);
-      return (0, lY.useLayoutEffect)(gY, [ZY.selected, gY]), (0, hY.createPortal)((0, KY.jsxs)("div", {
-        ref: CY,
+        oO = (0, kO.useCallback)(((OO, yO, EO) => {
+          fO(yO), ZO(EO), JO.current = OO, sO()
+        }), [sO, ZO]);
+      return (0, kO.useLayoutEffect)(sO, [hO.selected, sO]), (0, pO.createPortal)((0, DO.jsxs)("div", {
+        ref: tO,
         className: "HudFullScreenEditor",
-        children: [(0, KY.jsx)(Cb, {
-          ...ZY,
+        children: [(0, DO.jsx)(tE, {
+          ...hO,
           maxHeight: window.innerHeight,
           fill: !0,
-          onMeasured: zY,
-          onReady: DY,
-          lockable: BY
-        }), (0, KY.jsxs)(dY.c, {
+          onMeasured: oO,
+          onReady: RO,
+          lockable: dO
+        }), (0, DO.jsxs)(jO.b, {
           level: 2,
           surface: "hud",
-          ref: FY,
+          ref: wO,
           className: "HudFullScreenToolbar",
-          style: null === GY ? void 0 : {
-            left: GY.left,
-            top: GY.top,
+          style: null === KO ? void 0 : {
+            left: KO.left,
+            top: KO.top,
             transform: "none"
           },
-          children: [(0, KY.jsx)("div", {
-            ref: xY,
+          children: [(0, DO.jsx)("div", {
+            ref: bO,
             className: "HudFullScreenControls",
-            children: (0, KY.jsx)(pQ, {
-              selected: oY,
-              layout: ZY.layout.hudLayouts[ZY.orientation],
-              actionButtons: ZY.actionButtons,
-              keyNames: ZY.keyNames,
-              overlaps: LY,
-              scaleCaps: PY,
-              onScale: QY,
-              onHidden: bY,
-              onReset: HY,
-              locked: vY,
-              lockable: BY,
-              onLocked: VY,
-              joystickFixed: ZY.joystickFixed
+            children: (0, DO.jsx)(Qy, {
+              selected: gO,
+              layout: hO.layout.hudLayouts[hO.orientation],
+              actionButtons: hO.actionButtons,
+              keyNames: hO.keyNames,
+              overlaps: FO,
+              scaleCaps: GO,
+              onScale: yO,
+              onHidden: EO,
+              onReset: LO,
+              locked: zO,
+              lockable: dO,
+              onLocked: BO,
+              joystickFixed: hO.joystickFixed
             })
-          }), (0, KY.jsx)(pY.e, {
+          }), (0, DO.jsx)(QO.d, {
             className: "HudFullScreenDone",
-            onClick: yY,
+            onClick: HO,
             padDefaultFocus: !0,
-            children: fY("hudLayout:done")
+            children: VO("hudLayout:done")
           })]
         })]
       }), document.body)
     }
-    var eb = bY(12147);
-    const Db = [{
-        colour: bY(4225).d,
+    var UE = EO(11893);
+    const RE = [{
+        colour: EO(4139).c,
         name: "default"
       }, {
         colour: "#e34f4f",
@@ -3142,347 +3142,347 @@ export const modules = {
         colour: "#0f0f0f",
         name: "black"
       }],
-      Gb = 250;
+      KE = 250;
 
-    function Ab(YY) {
+    function cE(OO) {
       let {
-        colour: QY,
-        previewApi: bY
-      } = YY;
+        colour: yO,
+        previewApi: EO
+      } = OO;
       const {
-        t: vY
-      } = (0, qY.B)(), [BY, VY] = (0, lY.useState)(null), yY = (0, lY.useRef)(null), pY = (0, lY.useRef)(), ZY = (0, lY.useRef)(!1), fY = (0, lY.useCallback)((() => {
-        clearTimeout(pY.current), null !== yY.current && ((0, xY.R)(yY.current), yY.current = null)
+        t: zO
+      } = (0, nO.B)(), [dO, BO] = (0, kO.useState)(null), HO = (0, kO.useRef)(null), QO = (0, kO.useRef)(), hO = (0, kO.useRef)(!1), VO = (0, kO.useCallback)((() => {
+        clearTimeout(QO.current), null !== HO.current && ((0, bO.U)(HO.current), HO.current = null)
       }), []);
-      return (0, lY.useEffect)((() => fY), [fY]), (0, KY.jsx)(eb.e, {
-        label: vY("hudLayout:keyColour"),
-        value: null !== BY && void 0 !== BY ? BY : QY,
-        swatches: Db.map((YY => ({
-          colour: YY.colour,
-          label: vY(`hudLayout:keyColour_${YY.name}`)
+      return (0, kO.useEffect)((() => VO), [VO]), (0, DO.jsx)(UE.b, {
+        label: zO("hudLayout:keyColour"),
+        value: null !== dO && void 0 !== dO ? dO : yO,
+        swatches: RE.map((OO => ({
+          colour: OO.colour,
+          label: zO(`hudLayout:keyColour_${OO.name}`)
         }))),
-        customLabel: vY("hudLayout:keyColourCustom"),
-        onChange: YY => {
-          var QY;
-          yY.current = YY, VY(YY), null === (QY = bY.current) || void 0 === QY || QY.setKeyStyle({
-            hudKeyColour: YY
-          }), clearTimeout(pY.current), pY.current = setTimeout((() => {
-            fY(), VY(null)
-          }), Gb), ZY.current || (ZY.current = !0, (0, HY.reportAnalyticsClick)({
+        customLabel: zO("hudLayout:keyColourCustom"),
+        onChange: OO => {
+          var yO;
+          HO.current = OO, BO(OO), null === (yO = EO.current) || void 0 === yO || yO.setKeyStyle({
+            hudKeyColour: OO
+          }), clearTimeout(QO.current), QO.current = setTimeout((() => {
+            VO(), BO(null)
+          }), KE), hO.current || (hO.current = !0, (0, LO.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const Lb = bY(1400).b ? ".SettingsMenu" : ".SettingsMenuRight",
-      mb = 150,
-      Pb = 1500;
-    const rb = YY => `${Math.round(100*YY)}%`;
+    const FE = EO(1238).b ? ".SettingsMenu" : ".SettingsMenuRight",
+      fE = 150,
+      GE = 1500;
+    const ZE = OO => `${Math.round(100*OO)}%`;
 
-    function jb(YY) {
+    function vE(OO) {
       let {
-        info: QY,
-        tuple: bY,
-        props: lY
-      } = YY;
+        info: yO,
+        tuple: EO,
+        props: kO
+      } = OO;
       const {
-        t: HY
-      } = (0, qY.B)();
-      return (0, KY.jsx)(VY.k, {
-        name: HY("hudLayout:size"),
-        min: xY.g,
-        max: xY.f,
-        step: VQ,
-        initValue: bY[2],
-        disabled: lY.locked.has(QY.id),
-        selectableMax: lY.scaleCaps[QY.id],
-        cappedNote: HY("hudLayout:sizeCapped"),
-        format: rb,
-        onChange: YY => {
-          lY.onScalePreview(QY.id, YY)
+        t: LO
+      } = (0, nO.B)();
+      return (0, DO.jsx)(BO.i, {
+        name: LO("hudLayout:size"),
+        min: bO.n,
+        max: bO.j,
+        step: By,
+        initValue: EO[2],
+        disabled: kO.locked.has(yO.id),
+        selectableMax: kO.scaleCaps[yO.id],
+        cappedNote: LO("hudLayout:sizeCapped"),
+        format: ZE,
+        onChange: OO => {
+          kO.onScalePreview(yO.id, OO)
         },
-        onChangeComplete: YY => {
-          lY.onScale(QY.id, YY)
+        onChangeComplete: OO => {
+          kO.onScale(yO.id, OO)
         }
       })
     }
 
-    function cb(YY) {
+    function JE(OO) {
       const {
-        t: QY
-      } = (0, qY.B)(), {
-        present: bY,
-        elements: HY,
-        selected: vY,
-        onSelect: BY,
-        onHidden: VY,
-        onReset: yY,
-        note: pY,
-        actionButtons: ZY,
-        keyNames: CY,
-        sizeBesidePreview: oY,
-        locked: eY,
-        lockable: mY,
-        onLocked: PY
-      } = YY, {
-        rowIconsOpen: rY,
-        onRowIconsOpen: jY
-      } = YY, cY = (0, lY.useRef)(null), hY = null !== vY && (rY || !(0, xY.J)(vY));
-      return (0, lY.useEffect)((() => {
-        var YY;
-        const QY = vY ? null === (YY = cY.current) || void 0 === YY ? void 0 : YY.querySelector(`[data-hud-row="${vY}"]`) : null;
-        if (!QY) return;
-        const bY = QY.closest(Lb),
-          lY = performance.now();
-        let HY = null;
-        const qY = () => {
-            clearInterval(VY), null === bY || void 0 === bY || bY.removeEventListener("scroll", BY)
+        t: yO
+      } = (0, nO.B)(), {
+        present: EO,
+        elements: LO,
+        selected: zO,
+        onSelect: dO,
+        onHidden: BO,
+        onReset: HO,
+        note: QO,
+        actionButtons: hO,
+        keyNames: tO,
+        sizeBesidePreview: gO,
+        locked: UO,
+        lockable: fO,
+        onLocked: GO
+      } = OO, {
+        rowIconsOpen: ZO,
+        onRowIconsOpen: vO
+      } = OO, JO = (0, kO.useRef)(null), pO = null !== zO && (ZO || !(0, bO.M)(zO));
+      return (0, kO.useEffect)((() => {
+        var OO;
+        const yO = zO ? null === (OO = JO.current) || void 0 === OO ? void 0 : OO.querySelector(`[data-hud-row="${zO}"]`) : null;
+        if (!yO) return;
+        const EO = yO.closest(FE),
+          kO = performance.now();
+        let LO = null;
+        const nO = () => {
+            clearInterval(BO), null === EO || void 0 === EO || EO.removeEventListener("scroll", dO)
           },
-          BY = () => {
-            IQ() || qY()
+          dO = () => {
+            Yy() || nO()
           },
-          VY = setInterval((() => {
-            const YY = performance.now();
-            YY - lY > Pb ? qY() : IQ() ? HY = null : null === HY ? HY = YY : YY - HY >= mb && (qY(), function(YY) {
-              var QY;
-              const bY = YY.closest(Lb),
-                lY = null === (QY = YY.closest(".HudLayoutSettings")) || void 0 === QY ? void 0 : QY.querySelector(".HudLayoutPreviewBox");
-              if (!bY || !lY) return;
-              const HY = lY.getBoundingClientRect().bottom + 8,
-                vY = bY.getBoundingClientRect().bottom - 8,
-                qY = YY.getBoundingClientRect();
-              qY.top < HY ? bY.scrollBy({
-                top: qY.top - HY,
+          BO = setInterval((() => {
+            const OO = performance.now();
+            OO - kO > GE ? nO() : Yy() ? LO = null : null === LO ? LO = OO : OO - LO >= fE && (nO(), function(OO) {
+              var yO;
+              const EO = OO.closest(FE),
+                kO = null === (yO = OO.closest(".HudLayoutSettings")) || void 0 === yO ? void 0 : yO.querySelector(".HudLayoutPreviewBox");
+              if (!EO || !kO) return;
+              const LO = kO.getBoundingClientRect().bottom + 8,
+                zO = EO.getBoundingClientRect().bottom - 8,
+                nO = OO.getBoundingClientRect();
+              nO.top < LO ? EO.scrollBy({
+                top: nO.top - LO,
                 behavior: "smooth"
-              }) : qY.bottom > vY && bY.scrollBy({
-                top: Math.min(qY.bottom - vY, qY.top - HY),
+              }) : nO.bottom > zO && EO.scrollBy({
+                top: Math.min(nO.bottom - zO, nO.top - LO),
                 behavior: "smooth"
               })
-            }(QY))
+            }(yO))
           }), 50);
-        return null === bY || void 0 === bY || bY.addEventListener("scroll", BY, {
+        return null === EO || void 0 === EO || EO.addEventListener("scroll", dO, {
           passive: !0
-        }), qY
-      }), [vY, hY]), (0, KY.jsx)("div", {
-        ref: cY,
+        }), nO
+      }), [zO, pO]), (0, DO.jsx)("div", {
+        ref: JO,
         className: "SettingBoxGroup HudElementList",
-        children: FY.l.filter((YY => bY.has(YY.id) && (rY || !(0, xY.J)(YY.id)))).map((bY => {
-          const lY = (0, xY.z)(HY, bY.id),
-            qY = (0, xY.o)(HY, bY.id),
-            cY = bY.id === vY,
-            hY = !oY,
-            wY = pY(bY.id, cY);
-          return (0, KY.jsxs)("div", {
-            "data-hud-row": bY.id,
-            className: fY()("SettingBox HudElementRow", {
-              Open: cY,
-              Hidden: qY,
-              Child: void 0 !== bY.parent,
-              Grandchild: (0, FY.r)(bY.id).length > 1
+        children: wO.l.filter((OO => EO.has(OO.id) && (ZO || !(0, bO.M)(OO.id)))).map((EO => {
+          const kO = (0, bO.A)(LO, EO.id),
+            nO = (0, bO.u)(LO, EO.id),
+            JO = EO.id === zO,
+            pO = !gO,
+            mO = QO(EO.id, JO);
+          return (0, DO.jsxs)("div", {
+            "data-hud-row": EO.id,
+            className: VO()("SettingBox HudElementRow", {
+              Open: JO,
+              Hidden: nO,
+              Child: void 0 !== EO.parent,
+              Grandchild: (0, wO.p)(EO.id).length > 1
             }),
-            children: [(0, KY.jsxs)("div", {
+            children: [(0, DO.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, KY.jsx)("button", {
+              children: [(0, DO.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": hY ? cY : void 0,
+                "aria-expanded": pO ? JO : void 0,
                 onClick: () => {
-                  BY(bY.id)
+                  dO(EO.id)
                 },
-                children: (0, KY.jsxs)("span", {
+                children: (0, DO.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, FY.x)(bY.id, ZY, QY, CY), 1 !== lY[2] && !(cY && hY) && (0, KY.jsxs)(KY.Fragment, {
-                    children: [" ", (0, KY.jsx)("span", {
+                  children: [(0, wO.r)(EO.id, hO, yO, tO), 1 !== kO[2] && !(JO && pO) && (0, DO.jsxs)(DO.Fragment, {
+                    children: [" ", (0, DO.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: rb(lY[2])
+                      children: ZE(kO[2])
                     })]
-                  }), hY && (0, KY.jsxs)(KY.Fragment, {
-                    children: [" ", (0, KY.jsx)("span", {
+                  }), pO && (0, DO.jsxs)(DO.Fragment, {
+                    children: [" ", (0, DO.jsx)("span", {
                       className: "HudElementRowChevron",
                       children: "\u25be"
                     })]
                   })]
                 })
-              }), (0, KY.jsx)(AY, {
+              }), (0, DO.jsx)(cO, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: bY.id,
-                actionButtons: ZY,
-                keyNames: CY,
-                locked: eY.has(bY.id),
-                lockable: mY(bY.id),
-                onLocked: PY
-              }), "menu" === bY.id && (0, KY.jsx)(LY, {
+                id: EO.id,
+                actionButtons: hO,
+                keyNames: tO,
+                locked: UO.has(EO.id),
+                lockable: fO(EO.id),
+                onLocked: GO
+              }), "menu" === EO.id && (0, DO.jsx)(FO, {
                 className: "HudElementRowIcon",
-                open: rY,
-                name: (0, FY.x)(bY.id, ZY, QY, CY),
-                onToggle: jY
-              }), "menu" !== bY.id && (0, KY.jsx)(DY, {
+                open: ZO,
+                name: (0, wO.r)(EO.id, hO, yO, tO),
+                onToggle: vO
+              }), "menu" !== EO.id && (0, DO.jsx)(RO, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: bY.id,
-                elements: HY,
-                actionButtons: ZY,
-                keyNames: CY,
-                onHidden: VY
-              }), (0, KY.jsx)(GY, {
+                id: EO.id,
+                elements: LO,
+                actionButtons: hO,
+                keyNames: tO,
+                onHidden: BO
+              }), (0, DO.jsx)(KO, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: eY.has(bY.id),
-                id: bY.id,
-                elements: HY,
-                actionButtons: ZY,
-                keyNames: CY,
-                onReset: yY
+                locked: UO.has(EO.id),
+                id: EO.id,
+                elements: LO,
+                actionButtons: hO,
+                keyNames: tO,
+                onReset: HO
               })]
-            }), cY && hY && (0, KY.jsx)(jb, {
-              info: bY,
-              tuple: lY,
-              props: YY
-            }), wY && (0, KY.jsx)("div", {
+            }), JO && pO && (0, DO.jsx)(vE, {
+              info: EO,
+              tuple: kO,
+              props: OO
+            }), mO && (0, DO.jsx)("div", {
               className: "HudElementNote",
-              children: wY
+              children: mO
             })]
-          }, bY.id)
+          }, EO.id)
         }))
       })
     }
-    const hb = 130,
-      wb = 190,
-      db = 12;
+    const pE = 130,
+      mE = 190,
+      jE = 12;
 
-    function gb(YY) {
+    function sE(OO) {
       let {
-        preview: QY,
-        quick: bY,
-        onFullScreen: HY,
-        resting: vY,
-        onSidePanel: BY
-      } = YY;
+        preview: yO,
+        quick: EO,
+        onFullScreen: LO,
+        resting: zO,
+        onSidePanel: dO
+      } = OO;
       const {
-        t: VY
-      } = (0, qY.B)(), yY = fb(), ZY = (0, lY.useRef)(null), {
-        width: fY
-      } = (0, iY.b)(ZY), CY = Math.floor(yY.width * Math.min(1, QY.maxHeight / yY.height)), FY = fY - CY - db, xY = FY >= hb, eY = fY > 0;
-      (0, lY.useEffect)((() => {
-        eY && BY(xY)
-      }), [eY, xY, BY]);
-      const DY = (0, uY.A)(xY ? CY : fY, yY.width, yY.height, QY.maxHeight),
-        GY = vY ? (0, KY.jsx)("div", {
+        t: BO
+      } = (0, nO.B)(), HO = VE(), hO = (0, kO.useRef)(null), {
+        width: VO
+      } = (0, iO.b)(hO), tO = Math.floor(HO.width * Math.min(1, yO.maxHeight / HO.height)), wO = VO - tO - jE, bO = wO >= pE, UO = VO > 0;
+      (0, kO.useEffect)((() => {
+        UO && dO(bO)
+      }), [UO, bO, dO]);
+      const RO = (0, lO.M)(bO ? tO : VO, HO.width, HO.height, yO.maxHeight),
+        KO = zO ? (0, DO.jsx)("div", {
           className: "HudPreviewResting",
           style: {
-            height: yY.height * DY
+            height: HO.height * RO
           }
-        }) : (0, KY.jsx)(Cb, {
-          ...QY
+        }) : (0, DO.jsx)(tE, {
+          ...yO
         }),
-        AY = YY => (0, KY.jsxs)(pY.Y, {
+        cO = OO => (0, DO.jsxs)(QO.X, {
           className: "HudLayoutFullScreenButton",
-          ariaLabel: VY("hudLayout:fullScreen"),
+          ariaLabel: BO("hudLayout:fullScreen"),
           analyticsClick: {
             id: "hud_layout.full_screen"
           },
-          onClick: HY,
-          children: [(0, KY.jsx)(oY.e, {
+          onClick: LO,
+          children: [(0, DO.jsx)(gO.c, {
             name: "expand"
-          }), YY && (0, KY.jsx)("span", {
-            children: VY("hudLayout:fullScreen")
+          }), OO && (0, DO.jsx)("span", {
+            children: BO("hudLayout:fullScreen")
           })]
         });
-      return (0, KY.jsxs)("div", {
-        ref: ZY,
+      return (0, DO.jsxs)("div", {
+        ref: hO,
         className: "SettingBox HudLayoutPreviewBox",
-        children: [fY > 0 && xY && (0, KY.jsxs)("div", {
+        children: [VO > 0 && bO && (0, DO.jsxs)("div", {
           className: "HudLayoutPreviewRow",
-          children: [(0, KY.jsx)("div", {
+          children: [(0, DO.jsx)("div", {
             style: {
-              width: CY
+              width: tO
             },
-            children: GY
-          }), (0, KY.jsx)("div", {
+            children: KO
+          }), (0, DO.jsx)("div", {
             className: "HudLayoutSidePanel",
-            children: (0, KY.jsx)(pQ, {
-              selected: QY.selected,
-              ...bY,
-              joystickFixed: QY.joystickFixed,
-              extra: AY(!QY.selected || FY >= wb + 88)
+            children: (0, DO.jsx)(Qy, {
+              selected: yO.selected,
+              ...EO,
+              joystickFixed: yO.joystickFixed,
+              extra: cO(!yO.selected || wO >= mE + 88)
             })
           })]
-        }), fY > 0 && !xY && (0, KY.jsxs)(KY.Fragment, {
-          children: [GY, (0, KY.jsx)("div", {
+        }), VO > 0 && !bO && (0, DO.jsxs)(DO.Fragment, {
+          children: [KO, (0, DO.jsx)("div", {
             className: "HudLayoutCornerButton",
-            children: AY(!1)
+            children: cO(!1)
           })]
         })]
       })
     }
-    var zb = bY(4287),
-      ib = bY(6583);
-    const ub = 2,
-      Ob = YY => {
-        const QY = tY.t * ("sides" === YY ? window.innerWidth : window.innerHeight);
-        return Math.min(64, Math.floor(QY / ub) * ub)
+    var oE = EO(4182),
+      iE = EO(6398);
+    const lE = 2,
+      TE = OO => {
+        const yO = qO.l * ("sides" === OO ? window.innerWidth : window.innerHeight);
+        return Math.min(64, Math.floor(yO / lE) * lE)
       };
 
-    function Wb(YY, QY, bY) {
-      const [lY, HY, vY, qY] = YY;
-      return "sides" === QY ? [lY, bY, vY, bY] : [bY, HY, bY, qY]
+    function uE(OO, yO, EO) {
+      const [kO, LO, zO, nO] = OO;
+      return "sides" === yO ? [kO, EO, zO, EO] : [EO, LO, EO, nO]
     }
-    const tb = [null, null, null, null],
-      Eb = YY => `${YY}px`;
+    const qE = [null, null, null, null],
+      xE = OO => `${OO}px`;
 
-    function Ub(YY) {
+    function NE(OO) {
       let {
-        safe: QY,
-        onPreview: bY,
-        onCommit: vY
-      } = YY;
+        safe: yO,
+        onPreview: EO,
+        onCommit: zO
+      } = OO;
       const {
-        t: BY
-      } = (0, qY.B)(), yY = (0, tY.D)(null !== QY && void 0 !== QY ? QY : tb, window.innerWidth, window.innerHeight, jQ(document).map(Math.round)), ZY = (0, lY.useRef)(null !== QY && void 0 !== QY ? QY : tb);
-      ZY.current = null !== QY && void 0 !== QY ? QY : tb;
-      const fY = YY => {
-        const QY = Math.min(Ob(YY), "sides" === YY ? Math.max(yY[1], yY[3]) : Math.max(yY[0], yY[2]));
-        return (0, KY.jsx)(VY.k, {
-          name: BY("sides" === YY ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: dO
+      } = (0, nO.B)(), HO = (0, qO.x)(null !== yO && void 0 !== yO ? yO : qE, window.innerWidth, window.innerHeight, vy(document).map(Math.round)), hO = (0, kO.useRef)(null !== yO && void 0 !== yO ? yO : qE);
+      hO.current = null !== yO && void 0 !== yO ? yO : qE;
+      const VO = OO => {
+        const yO = Math.min(TE(OO), "sides" === OO ? Math.max(HO[1], HO[3]) : Math.max(HO[0], HO[2]));
+        return (0, DO.jsx)(BO.i, {
+          name: dO("sides" === OO ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: Ob(YY),
-          step: ub,
-          initValue: QY,
-          format: Eb,
-          onChange: QY => {
-            bY(Wb(ZY.current, YY, QY))
+          max: TE(OO),
+          step: lE,
+          initValue: yO,
+          format: xE,
+          onChange: yO => {
+            EO(uE(hO.current, OO, yO))
           },
-          onChangeComplete: lY => {
-            if (lY === QY) return void bY(ZY.current);
-            const qY = Wb(ZY.current, YY, lY);
-            ZY.current = qY, vY(qY), (0, HY.reportAnalyticsClick)({
+          onChangeComplete: kO => {
+            if (kO === yO) return void EO(hO.current);
+            const nO = uE(hO.current, OO, kO);
+            hO.current = nO, zO(nO), (0, LO.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: YY
+              value: OO
             })
           }
         })
       };
-      return (0, KY.jsxs)("div", {
+      return (0, DO.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, KY.jsxs)("div", {
+        children: [(0, DO.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, KY.jsx)("div", {
-            children: BY("hudLayout:safeZone")
-          }), (0, KY.jsx)(pY.Y, {
-            active: null === QY,
-            pressed: null === QY,
+          children: [(0, DO.jsx)("div", {
+            children: dO("hudLayout:safeZone")
+          }), (0, DO.jsx)(QO.X, {
+            active: null === yO,
+            pressed: null === yO,
             onClick: () => {
-              vY(null)
+              zO(null)
             },
-            children: BY("hudLayout:safeZoneAuto")
+            children: dO("hudLayout:safeZoneAuto")
           })]
-        }), fY("sides"), fY("ends")]
+        }), VO("sides"), VO("ends")]
       })
     }
-    const Nb = {
+    const IE = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -3492,647 +3492,647 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function Ib() {
+    function YE() {
       let {
-        legacyRow: YY = null
+        legacyRow: OO = null
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       const {
-        t: QY
-      } = (0, qY.B)(), bY = (0, xY.ab)(), {
-        clientEscMenuOptions: yY
-      } = (0, vY.o)(["clientEscMenuOptions"]), ZY = (0, zb.k)(), fY = bY.hudLayouts[ZY], [CY, oY] = (0, lY.useState)(null), {
-        rowIconsOpen: eY,
-        onRowIconsOpen: DY,
-        select: GY
-      } = function(YY, QY) {
-        const [bY, HY] = (0, lY.useState)((() => xY.B.some((QY => void 0 !== YY.hudElements[QY] || YY.hudLocked.includes(QY))))), vY = (0, lY.useCallback)((YY => {
-          QY(YY), (0, xY.J)(YY) && HY(!0)
-        }), [QY]);
+        t: yO
+      } = (0, nO.B)(), EO = (0, bO.db)(), {
+        clientEscMenuOptions: HO
+      } = (0, zO.r)(["clientEscMenuOptions"]), hO = (0, oE.i)(), VO = EO.hudLayouts[hO], [tO, gO] = (0, kO.useState)(null), {
+        rowIconsOpen: UO,
+        onRowIconsOpen: RO,
+        select: KO
+      } = function(OO, yO) {
+        const [EO, LO] = (0, kO.useState)((() => bO.E.some((yO => void 0 !== OO.hudElements[yO] || OO.hudLocked.includes(yO))))), zO = (0, kO.useCallback)((OO => {
+          yO(OO), (0, bO.M)(OO) && LO(!0)
+        }), [yO]);
         return {
-          rowIconsOpen: bY,
-          onRowIconsOpen: HY,
-          select: vY
+          rowIconsOpen: EO,
+          onRowIconsOpen: LO,
+          select: zO
         }
-      }(fY, oY), [AY, LY] = (0, lY.useState)([]), [mY, PY] = (0, lY.useState)(null), [rY, hY] = BQ(), wY = (0, lY.useCallback)(((YY, QY, bY) => {
-        LY(QY), hY(bY);
-        const lY = Object.keys(YY);
-        PY((YY => (null === YY || void 0 === YY ? void 0 : YY.size) === lY.length && lY.every((QY => YY.has(QY))) ? YY : new Set(lY)))
-      }), [hY]), {
-        gameState: dY
-      } = (0, vY.o)(["gameState"]), [gY] = (0, lY.useState)((() => "inGame" === dY ? (0, IY.r)(document, YY) : IY.b)), zY = (0, lY.useRef)(null), iY = (0, lY.useRef)(null), uY = function(YY) {
-        const [QY, bY] = (0, lY.useState)((() => .4 * window.innerHeight));
-        return (0, lY.useLayoutEffect)((() => {
-          var QY;
-          const lY = null === (QY = YY.current) || void 0 === QY ? void 0 : QY.closest(Lb);
-          if (!lY) return;
-          const HY = () => {
-            const YY = lY.clientHeight < sb ? .4 : .5;
-            bY(Math.max(80, lY.clientHeight * YY - 24))
+      }(VO, gO), [cO, FO] = (0, kO.useState)([]), [fO, GO] = (0, kO.useState)(null), [ZO, pO] = dy(), mO = (0, kO.useCallback)(((OO, yO, EO) => {
+        FO(yO), pO(EO);
+        const kO = Object.keys(OO);
+        GO((OO => (null === OO || void 0 === OO ? void 0 : OO.size) === kO.length && kO.every((yO => OO.has(yO))) ? OO : new Set(kO)))
+      }), [pO]), {
+        gameState: jO
+      } = (0, zO.r)(["gameState"]), [sO] = (0, kO.useState)((() => "inGame" === jO ? (0, YO.A)(document, OO) : YO.c)), oO = (0, kO.useRef)(null), iO = (0, kO.useRef)(null), lO = function(OO) {
+        const [yO, EO] = (0, kO.useState)((() => .4 * window.innerHeight));
+        return (0, kO.useLayoutEffect)((() => {
+          var yO;
+          const kO = null === (yO = OO.current) || void 0 === yO ? void 0 : yO.closest(FE);
+          if (!kO) return;
+          const LO = () => {
+            const OO = kO.clientHeight < XE ? .4 : .5;
+            EO(Math.max(80, kO.clientHeight * OO - 24))
           };
-          HY();
-          const vY = new ResizeObserver(HY);
-          return vY.observe(lY), () => {
-            vY.disconnect()
+          LO();
+          const zO = new ResizeObserver(LO);
+          return zO.observe(kO), () => {
+            zO.disconnect()
           }
-        }), [YY]), QY
-      }(iY), OY = (0, ib.q)(yY.joystickMode), tY = yY.touchActionButtons, EY = (0, lY.useMemo)((() => (0, IY.o)(gY, tY)), [gY, tY]), UY = (0, lY.useMemo)((() => new Set((0, IY.n)(gY, tY).map((YY => IY.e[YY])))), [gY, tY]);
-      (0, lY.useEffect)((() => {
-        (0, HY.reportAnalyticsClick)({
+        }), [OO]), yO
+      }(iO), TO = (0, iE.q)(HO.joystickMode), qO = HO.touchActionButtons, xO = (0, kO.useMemo)((() => (0, YO.x)(sO, qO)), [sO, qO]), NO = (0, kO.useMemo)((() => new Set((0, YO.t)(sO, qO).map((OO => YO.g[OO])))), [sO, qO]);
+      (0, kO.useEffect)((() => {
+        (0, LO.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const [NY, sY] = (0, lY.useState)(!1), [nY, MY] = (0, lY.useState)(!1), aY = (0, lY.useRef)(null);
-      (0, ob.c)(aY, !nY);
-      const [XY, TY] = (0, lY.useState)(!1), RY = (0, lY.useCallback)((() => {
-        TY(!1)
-      }), []), SY = (0, lY.useMemo)((() => new Set(fY.hudLocked)), [fY.hudLocked]), JY = YY => {
-        var QY, bY;
-        const lY = (0, xY.i)(),
-          HY = YY(lY);
-        (0, xY.X)(null !== (QY = null === (bY = zY.current) || void 0 === bY ? void 0 : bY.keepLocks(lY, HY)) && void 0 !== QY ? QY : HY)
-      }, kY = (YY, QY) => {
-        JY((bY => (0, xY.bb)(bY, ZY, YY, QY)))
-      }, YQ = (YY, QY, bY) => {
-        kY(YY, {
-          dx: QY,
-          dy: bY
-        }), (0, HY.reportAnalyticsClick)({
+      const [IO, XO] = (0, kO.useState)(!1), [aO, CO] = (0, kO.useState)(!1), PO = (0, kO.useRef)(null);
+      (0, gE.d)(PO, !aO);
+      const [rO, WO] = (0, kO.useState)(!1), AO = (0, kO.useCallback)((() => {
+        WO(!1)
+      }), []), eO = (0, kO.useMemo)((() => new Set(VO.hudLocked)), [VO.hudLocked]), SO = OO => {
+        var yO, EO;
+        const kO = (0, bO.q)(),
+          LO = OO(kO);
+        (0, bO.Y)(null !== (yO = null === (EO = oO.current) || void 0 === EO ? void 0 : EO.keepLocks(kO, LO)) && void 0 !== yO ? yO : LO)
+      }, MO = (OO, yO) => {
+        SO((EO => (0, bO.fb)(EO, hO, OO, yO)))
+      }, Oy = (OO, yO, EO) => {
+        MO(OO, {
+          dx: yO,
+          dy: EO
+        }), (0, LO.reportAnalyticsClick)({
           id: "hud_layout.edit",
-          value: `move:${YY}`
+          value: `move:${OO}`
         })
-      }, QQ = (YY, QY) => {
-        JY((bY => (0, xY.eb)(bY, ZY, YY, QY)))
-      }, bQ = YY => ("joystick" !== YY || OY) && !(0, WY.u)(YY, fY.hudElements[YY]), lQ = YY => ("joystick" !== YY || OY) && !SY.has(YY), HQ = new Set(FY.l.map((YY => YY.id)).filter((YY => {
-        const QY = null !== gY.legacyRow && (0, xY.J)(YY) && !gY.legacyRow.rowIcons.includes(YY) || xY.r[YY].hiddenByDefault && !(0, IY.m)(gY, YY);
-        return null === mY || mY.has(YY) || (0, xY.o)(fY.hudElements, YY) && !QY
-      }))), vQ = {
-        present: HQ,
-        actionButtons: tY,
-        keyNames: EY,
-        scaleCaps: rY,
-        sizeBesidePreview: NY,
-        elements: fY.hudElements,
-        selected: CY,
-        onSelect: GY,
-        rowIconsOpen: eY,
-        onRowIconsOpen: DY,
-        onScalePreview: (YY, QY) => {
-          var bY;
-          null === (bY = zY.current) || void 0 === bY || bY.setScale(YY, QY)
+      }, yy = (OO, yO) => {
+        SO((EO => (0, bO.ib)(EO, hO, OO, yO)))
+      }, Ey = OO => ("joystick" !== OO || TO) && !(0, uO.y)(OO, VO.hudElements[OO]), ky = OO => ("joystick" !== OO || TO) && !eO.has(OO), Ly = new Set(wO.l.map((OO => OO.id)).filter((OO => {
+        const yO = null !== sO.legacyRow && (0, bO.M)(OO) && !sO.legacyRow.rowIcons.includes(OO) || bO.v[OO].hiddenByDefault && !(0, YO.s)(sO, OO);
+        return null === fO || fO.has(OO) || (0, bO.u)(VO.hudElements, OO) && !yO
+      }))), zy = {
+        present: Ly,
+        actionButtons: qO,
+        keyNames: xO,
+        scaleCaps: ZO,
+        sizeBesidePreview: IO,
+        elements: VO.hudElements,
+        selected: tO,
+        onSelect: KO,
+        rowIconsOpen: UO,
+        onRowIconsOpen: RO,
+        onScalePreview: (OO, yO) => {
+          var EO;
+          null === (EO = oO.current) || void 0 === EO || EO.setScale(OO, yO)
         },
-        onScale: (YY, QY) => {
-          kY(YY, {
-            scale: QY
-          }), (0, HY.reportAnalyticsClick)({
+        onScale: (OO, yO) => {
+          MO(OO, {
+            scale: yO
+          }), (0, LO.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `size:${YY}`
+            value: `size:${OO}`
           })
         },
-        onHidden: (YY, QY) => {
-          kY(YY, {
-            hidden: QY
-          }), (0, HY.reportAnalyticsClick)({
+        onHidden: (OO, yO) => {
+          MO(OO, {
+            hidden: yO
+          }), (0, LO.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `${QY?"hide":"show"}:${YY}`
+            value: `${yO?"hide":"show"}:${OO}`
           })
         },
-        onReset: YY => {
-          kY(YY, xY.b)
+        onReset: OO => {
+          MO(OO, bO.e)
         },
-        locked: SY,
-        lockable: bQ,
-        onLocked: QQ,
-        note: (YY, bY) => {
-          const lY = bY && AY.length > 0 ? QY("hudLayout:overlapsNote", {
-            names: (0, FY.v)(AY, tY, QY, EY)
+        locked: eO,
+        lockable: Ey,
+        onLocked: yy,
+        note: (OO, EO) => {
+          const kO = EO && cO.length > 0 ? yO("hudLayout:overlapsNote", {
+            names: (0, wO.q)(cO, qO, yO, xO)
           }) : null;
-          if (bY && jY(YY, OY)) return (0, KY.jsxs)(KY.Fragment, {
-            children: [lY && (0, KY.jsx)("span", {
-              children: lY
-            }), (0, KY.jsx)("span", {
-              children: QY("hudLayout:floatingJoystickNote")
-            }), !NY && (0, KY.jsx)(cY, {})]
+          if (EO && vO(OO, TO)) return (0, DO.jsxs)(DO.Fragment, {
+            children: [kO && (0, DO.jsx)("span", {
+              children: kO
+            }), (0, DO.jsx)("span", {
+              children: yO("hudLayout:floatingJoystickNote")
+            }), !IO && (0, DO.jsx)(JO, {})]
           });
-          if (lY) return lY;
-          const HY = bY && SY.has(YY) ? QY("hudLayout:lockedNote") : null,
-            vY = bY && UY.has(YY) ? QY("hudLayout:contextSlotNote") : null;
-          if (HY || vY) return (0, KY.jsxs)(KY.Fragment, {
-            children: [HY && (0, KY.jsx)("span", {
-              children: HY
-            }), vY && (0, KY.jsx)("span", {
-              children: vY
+          if (kO) return kO;
+          const LO = EO && eO.has(OO) ? yO("hudLayout:lockedNote") : null,
+            zO = EO && NO.has(OO) ? yO("hudLayout:contextSlotNote") : null;
+          if (LO || zO) return (0, DO.jsxs)(DO.Fragment, {
+            children: [LO && (0, DO.jsx)("span", {
+              children: LO
+            }), zO && (0, DO.jsx)("span", {
+              children: zO
             })]
           });
-          if (bY && (0, WY.u)(YY, fY.hudElements[YY]) && lQ(YY)) return QY("hudLayout:rowIconNote");
-          const qY = Nb[YY];
-          return bY && qY ? QY(qY) : (0, FY.B)(YY) && (0, xY.o)(fY.hudElements, YY) ? QY("hudLayout:inventoryHiddenNote", {
-            name: (0, FY.x)(YY, tY, QY, EY)
+          if (EO && (0, uO.y)(OO, VO.hudElements[OO]) && ky(OO)) return yO("hudLayout:rowIconNote");
+          const nO = IE[OO];
+          return EO && nO ? yO(nO) : (0, wO.v)(OO) && (0, bO.u)(VO.hudElements, OO) ? yO("hudLayout:inventoryHiddenNote", {
+            name: (0, wO.r)(OO, qO, yO, xO)
           }) : null
         }
       };
-      return (0, KY.jsxs)("div", {
-        ref: iY,
+      return (0, DO.jsxs)("div", {
+        ref: iO,
         className: "HudLayoutSettings",
-        children: [(0, KY.jsxs)("div", {
-          ref: aY,
+        children: [(0, DO.jsxs)("div", {
+          ref: PO,
           className: "HudLayoutBody",
-          children: [(0, KY.jsx)("div", {
+          children: [(0, DO.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: QY("landscape" === ZY ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, KY.jsx)(gb, {
+            children: yO("landscape" === hO ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, DO.jsx)(sE, {
             preview: {
-              layout: bY,
-              orientation: ZY,
-              selected: CY,
-              onSelect: GY,
-              onMove: YQ,
-              canMove: lQ,
-              actionButtons: tY,
-              joystickFixed: OY,
-              presence: gY,
-              keyNames: EY,
-              maxHeight: uY,
-              apiRef: zY,
-              onMeasured: wY,
-              onReady: MY,
-              lockable: bQ
+              layout: EO,
+              orientation: hO,
+              selected: tO,
+              onSelect: KO,
+              onMove: Oy,
+              canMove: ky,
+              actionButtons: qO,
+              joystickFixed: TO,
+              presence: sO,
+              keyNames: xO,
+              maxHeight: lO,
+              apiRef: oO,
+              onMeasured: mO,
+              onReady: CO,
+              lockable: Ey
             },
             quick: {
-              layout: fY,
-              actionButtons: tY,
-              keyNames: EY,
-              scaleCaps: rY,
-              overlaps: AY,
-              onScale: vQ.onScale,
-              onHidden: vQ.onHidden,
-              onReset: vQ.onReset,
-              locked: SY,
-              lockable: bQ,
-              onLocked: QQ
+              layout: VO,
+              actionButtons: qO,
+              keyNames: xO,
+              scaleCaps: ZO,
+              overlaps: cO,
+              onScale: zy.onScale,
+              onHidden: zy.onHidden,
+              onReset: zy.onReset,
+              locked: eO,
+              lockable: Ey,
+              onLocked: yy
             },
             onFullScreen: () => {
-              TY(!0)
+              WO(!0)
             },
-            resting: XY,
-            onSidePanel: sY
-          }), XY && (0, KY.jsx)(Kb, {
-            layout: bY,
-            orientation: ZY,
-            selected: CY,
-            onSelect: GY,
-            onMove: YQ,
-            canMove: lQ,
-            actionButtons: tY,
-            joystickFixed: OY,
-            presence: gY,
-            keyNames: EY,
-            onScale: vQ.onScale,
-            onHidden: vQ.onHidden,
-            onReset: vQ.onReset,
-            locked: SY,
-            lockable: bQ,
-            onLocked: QQ,
-            apiRef: zY,
-            onClose: RY
-          }), (0, KY.jsx)(Ub, {
-            safe: fY.hudSafe,
-            onCommit: YY => {
-              JY((QY => (0, xY.gb)(QY, ZY, YY)))
+            resting: rO,
+            onSidePanel: XO
+          }), rO && (0, DO.jsx)(DE, {
+            layout: EO,
+            orientation: hO,
+            selected: tO,
+            onSelect: KO,
+            onMove: Oy,
+            canMove: ky,
+            actionButtons: qO,
+            joystickFixed: TO,
+            presence: sO,
+            keyNames: xO,
+            onScale: zy.onScale,
+            onHidden: zy.onHidden,
+            onReset: zy.onReset,
+            locked: eO,
+            lockable: Ey,
+            onLocked: yy,
+            apiRef: oO,
+            onClose: AO
+          }), (0, DO.jsx)(NE, {
+            safe: VO.hudSafe,
+            onCommit: OO => {
+              SO((yO => (0, bO.kb)(yO, hO, OO)))
             },
-            onPreview: YY => {
-              var QY;
-              null === (QY = zY.current) || void 0 === QY || QY.setSafe(YY)
+            onPreview: OO => {
+              var yO;
+              null === (yO = oO.current) || void 0 === yO || yO.setSafe(OO)
             }
-          }), (0, KY.jsx)(VY.c, {
-            label: QY("hudLayout:snapCentre"),
-            checked: bY.hudSnapCentre,
-            onClick: YY => {
-              (0, xY.V)(YY)
+          }), (0, DO.jsx)(BO.d, {
+            label: yO("hudLayout:snapCentre"),
+            checked: EO.hudSnapCentre,
+            onClick: OO => {
+              (0, bO.X)(OO)
             },
-            circleInfoText: QY("hudLayout:snapCentreInfo")
-          }), (0, KY.jsx)(cb, {
-            ...vQ
-          }), (0, KY.jsx)(VY.g, {
-            label: QY("hudLayout:shape"),
-            options: xY.C.map((YY => ({
-              value: YY,
-              label: QY(`hudLayout:shape_${YY}`)
+            circleInfoText: yO("hudLayout:snapCentreInfo")
+          }), (0, DO.jsx)(JE, {
+            ...zy
+          }), (0, DO.jsx)(BO.e, {
+            label: yO("hudLayout:shape"),
+            options: bO.F.map((OO => ({
+              value: OO,
+              label: yO(`hudLayout:shape_${OO}`)
             }))),
-            value: bY.hudShape,
-            onChange: YY => {
-              JY((QY => ({
-                ...QY,
-                hudShape: YY
-              }))), (0, HY.reportAnalyticsClick)({
+            value: EO.hudShape,
+            onChange: OO => {
+              SO((yO => ({
+                ...yO,
+                hudShape: OO
+              }))), (0, LO.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: YY
+                value: OO
               })
             }
-          }), (0, KY.jsx)(VY.k, {
-            name: QY("hudLayout:opacity"),
-            min: xY.d,
+          }), (0, DO.jsx)(BO.i, {
+            name: yO("hudLayout:opacity"),
+            min: bO.f,
             max: 1,
             step: .05,
-            initValue: bY.hudKeyOpacity,
-            format: YY => `${Math.round(100*YY)}%`,
-            circleInfoText: QY("hudLayout:opacityInfo"),
-            onChange: YY => {
-              var QY;
-              null === (QY = zY.current) || void 0 === QY || QY.setKeyStyle({
-                hudKeyOpacity: YY
+            initValue: EO.hudKeyOpacity,
+            format: OO => `${Math.round(100*OO)}%`,
+            circleInfoText: yO("hudLayout:opacityInfo"),
+            onChange: OO => {
+              var yO;
+              null === (yO = oO.current) || void 0 === yO || yO.setKeyStyle({
+                hudKeyOpacity: OO
               })
             },
-            onChangeComplete: YY => {
-              (0, xY.T)(YY), (0, HY.reportAnalyticsClick)({
+            onChangeComplete: OO => {
+              (0, bO.W)(OO), (0, LO.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, KY.jsx)(Ab, {
-            colour: bY.hudKeyColour,
-            previewApi: zY
+          }), (0, DO.jsx)(cE, {
+            colour: EO.hudKeyColour,
+            previewApi: oO
           })]
-        }), (0, KY.jsx)(pY.R, {
+        }), (0, DO.jsx)(QO.N, {
           className: "HudLayoutResetAll",
           analyticsClick: {
             id: "hud_layout.reset_all"
           },
           onClick: () => {
             !async function() {
-              const YY = BY.NotificationProvider.showPromptPopup({
+              const OO = dO.NotificationProvider.showPromptPopup({
                 title: "hudLayout:resetAllTitle",
                 subtitle: "hudLayout:resetAllSubtitle",
                 confirmText: "hudLayout:resetAllConfirm",
                 cancelText: "general:cancel",
                 destructive: !0
               });
-              !0 === await YY.getResult() && (0, xY.K)()
+              !0 === await OO.getResult() && (0, bO.Q)()
             }()
           },
-          children: QY("hudLayout:resetAll")
+          children: yO("hudLayout:resetAll")
         })]
       })
     }
-    const sb = 350;
+    const XE = 350;
 
-    function nb(YY) {
+    function aE(OO) {
       let {
-        Editor: QY = Ib
-      } = YY;
+        Editor: yO = YE
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)(), [HY, vY] = (0, lY.useState)(!1), BY = (0, lY.useRef)(null);
-      return (0, lY.useEffect)((() => {
-        var YY;
-        HY && (null === (YY = BY.current) || void 0 === YY || YY.scrollIntoView({
+        t: EO
+      } = (0, nO.B)(), [LO, zO] = (0, kO.useState)(!1), dO = (0, kO.useRef)(null);
+      return (0, kO.useEffect)((() => {
+        var OO;
+        LO && (null === (OO = dO.current) || void 0 === OO || OO.scrollIntoView({
           block: "start",
           behavior: "smooth"
         }))
-      }), [HY]), (0, KY.jsxs)("div", {
+      }), [LO]), (0, DO.jsxs)("div", {
         className: "HudLayoutSection",
-        children: [(0, KY.jsx)(yY.b, {
-          ref: BY,
+        children: [(0, DO.jsx)(HO.e, {
+          ref: dO,
           icon: "arrows-up-down-left-right",
-          title: bY("hudLayout:title"),
-          sub: bY("hudLayout:entrySub"),
-          expanded: HY,
+          title: EO("hudLayout:title"),
+          sub: EO("hudLayout:entrySub"),
+          expanded: LO,
           onClick: () => {
-            vY(!HY)
+            zO(!LO)
           }
-        }), HY && (0, KY.jsx)(QY, {})]
+        }), LO && (0, DO.jsx)(yO, {})]
       })
     }
   },
-  11811: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => KY,
-      g: () => xY,
-      i: () => pY,
-      k: () => eY,
-      o: () => DY,
-      s: () => fY
+  11540: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => DO,
+      i: () => bO,
+      m: () => QO,
+      o: () => UO,
+      p: () => RO,
+      s: () => VO
     });
-    var lY = bY(2193),
-      HY = bY(2305);
-    const vY = YY => YY >= 56320 && YY <= 57343,
-      qY = YY => YY >= 55296 && YY <= 56319,
-      BY = (YY, QY) => QY >= 2 && vY(YY.charCodeAt(QY - 1)) && qY(YY.charCodeAt(QY - 2)) ? QY - 2 : Math.max(0, QY - 1),
-      VY = (YY, QY) => {
-        let bY;
-        var lY, HY;
-        return bY = YY.start !== YY.end ? QY < 0 ? YY.start : YY.end : QY < 0 ? BY(YY.value, YY.start) : (lY = YY.value, (HY = YY.start) + 1 < lY.length && qY(lY.charCodeAt(HY)) && vY(lY.charCodeAt(HY + 1)) ? HY + 2 : Math.min(lY.length, HY + 1)), {
-          value: YY.value,
-          start: bY,
-          end: bY
+    var kO = EO(2070),
+      LO = EO(2167);
+    const zO = OO => OO >= 56320 && OO <= 57343,
+      nO = OO => OO >= 55296 && OO <= 56319,
+      dO = (OO, yO) => yO >= 2 && zO(OO.charCodeAt(yO - 1)) && nO(OO.charCodeAt(yO - 2)) ? yO - 2 : Math.max(0, yO - 1),
+      BO = (OO, yO) => {
+        let EO;
+        var kO, LO;
+        return EO = OO.start !== OO.end ? yO < 0 ? OO.start : OO.end : yO < 0 ? dO(OO.value, OO.start) : (kO = OO.value, (LO = OO.start) + 1 < kO.length && nO(kO.charCodeAt(LO)) && zO(kO.charCodeAt(LO + 1)) ? LO + 2 : Math.min(kO.length, LO + 1)), {
+          value: OO.value,
+          start: EO,
+          end: EO
         }
       },
-      yY = ["text", "search", "url", "email", "tel", "password", "number"],
-      pY = YY => !(!(0, HY.i)(YY) || YY.isContentEditable || YY.hasAttribute("data-pad-no-osk")) && (YY instanceof HTMLTextAreaElement || YY instanceof HTMLInputElement && yY.includes(YY.type)),
-      ZY = YY => null !== YY.selectionStart,
-      fY = YY => {
-        var QY, bY;
+      HO = ["text", "search", "url", "email", "tel", "password", "number"],
+      QO = OO => !(!(0, LO.f)(OO) || OO.isContentEditable || OO.hasAttribute("data-pad-no-osk")) && (OO instanceof HTMLTextAreaElement || OO instanceof HTMLInputElement && HO.includes(OO.type)),
+      hO = OO => null !== OO.selectionStart,
+      VO = OO => {
+        var yO, EO;
         const {
-          value: lY
-        } = YY;
+          value: kO
+        } = OO;
         return {
-          value: lY,
-          start: null !== (QY = YY.selectionStart) && void 0 !== QY ? QY : lY.length,
-          end: null !== (bY = YY.selectionEnd) && void 0 !== bY ? bY : lY.length
+          value: kO,
+          start: null !== (yO = OO.selectionStart) && void 0 !== yO ? yO : kO.length,
+          end: null !== (EO = OO.selectionEnd) && void 0 !== EO ? EO : kO.length
         }
       },
-      CY = (YY, QY, bY) => {
-        if (YY.readOnly) return;
-        const HY = YY instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(HY, "value").set.call(YY, QY.value), ZY(YY) && YY.setSelectionRange(QY.start, QY.end), (0, lY.c)(YY, new InputEvent("input", {
+      tO = (OO, yO, EO) => {
+        if (OO.readOnly) return;
+        const LO = OO instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(LO, "value").set.call(OO, yO.value), hO(OO) && OO.setSelectionRange(yO.start, yO.end), (0, kO.e)(OO, new InputEvent("input", {
           bubbles: !0,
-          inputType: bY
+          inputType: EO
         }))
       };
-    let oY = !1;
-    const FY = (YY, QY) => !!document.execCommand(YY, !1, QY) || (oY || (oY = !0, console.warn(`execCommand("${YY}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      xY = (YY, QY) => {
-        FY("insertText", QY) || CY(YY, function(YY, QY) {
-          let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const lY = YY.value.slice(0, YY.start),
-            HY = YY.value.slice(YY.end);
-          let vY = bY < 0 ? QY.length : Math.max(0, bY - lY.length - HY.length);
-          vY > 0 && vY < QY.length && qY(QY.charCodeAt(vY - 1)) && vY--;
-          const BY = QY.slice(0, vY),
-            VY = lY.length + BY.length;
+    let gO = !1;
+    const wO = (OO, yO) => !!document.execCommand(OO, !1, yO) || (gO || (gO = !0, console.warn(`execCommand("${OO}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      bO = (OO, yO) => {
+        wO("insertText", yO) || tO(OO, function(OO, yO) {
+          let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const kO = OO.value.slice(0, OO.start),
+            LO = OO.value.slice(OO.end);
+          let zO = EO < 0 ? yO.length : Math.max(0, EO - kO.length - LO.length);
+          zO > 0 && zO < yO.length && nO(yO.charCodeAt(zO - 1)) && zO--;
+          const dO = yO.slice(0, zO),
+            BO = kO.length + dO.length;
           return {
-            value: lY + BY + HY,
-            start: VY,
-            end: VY
+            value: kO + dO + LO,
+            start: BO,
+            end: BO
           }
-        }(fY(YY), QY, YY.maxLength), "insertText")
+        }(VO(OO), yO, OO.maxLength), "insertText")
       },
-      KY = YY => {
-        FY("delete") || CY(YY, (YY => {
-          const QY = YY.start === YY.end ? BY(YY.value, YY.start) : YY.start;
+      DO = OO => {
+        wO("delete") || tO(OO, (OO => {
+          const yO = OO.start === OO.end ? dO(OO.value, OO.start) : OO.start;
           return {
-            value: YY.value.slice(0, QY) + YY.value.slice(YY.end),
-            start: QY,
-            end: QY
+            value: OO.value.slice(0, yO) + OO.value.slice(OO.end),
+            start: yO,
+            end: yO
           }
-        })(fY(YY)), "deleteContentBackward")
+        })(VO(OO)), "deleteContentBackward")
       },
-      eY = (YY, QY) => {
-        if (!ZY(YY)) return;
-        const bY = VY(fY(YY), QY);
-        YY.setSelectionRange(bY.start, bY.end)
+      UO = (OO, yO) => {
+        if (!hO(OO)) return;
+        const EO = BO(VO(OO), yO);
+        OO.setSelectionRange(EO.start, EO.end)
       },
-      DY = YY => {
-        ZY(YY) && 0 === YY.selectionStart && 0 === YY.selectionEnd && YY.setSelectionRange(YY.value.length, YY.value.length)
+      RO = OO => {
+        hO(OO) && 0 === OO.selectionStart && 0 === OO.selectionEnd && OO.setSelectionRange(OO.value.length, OO.value.length)
       }
   },
-  12001: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => VY
+  11756: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => BO
     });
-    var lY = bY(16),
-      HY = bY(2875),
-      vY = bY(1776),
-      qY = bY(1843),
-      BY = bY(6356);
-    const VY = async () => {
-      if ((0, qY.k)()) {
-        if (!0 !== await vY.NotificationProvider.showPromptPopup({
+    var kO = EO(21),
+      LO = EO(2772),
+      zO = EO(1631),
+      nO = EO(1693),
+      dO = EO(6191);
+    const BO = async () => {
+      if ((0, nO.k)()) {
+        if (!0 !== await zO.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== lY.d.get("gameState")) return
+          }).getResult() || "inGame" !== kO.e.get("gameState")) return
       }
-      const YY = await (0, BY.d)();
-      "stay" !== YY && "inGame" === lY.d.get("gameState") && ("save" === YY && (0, BY.j)(), (0, HY.f)())
+      const OO = await (0, dO.e)();
+      "stay" !== OO && "inGame" === kO.e.get("gameState") && ("save" === OO && (0, dO.m)(), (0, LO.c)())
     }
   },
-  12006: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => VY,
-      e: () => vY,
-      i: () => qY,
-      j: () => HY,
-      l: () => BY
+  11763: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => BO,
+      e: () => zO,
+      g: () => nO,
+      j: () => LO,
+      n: () => dO
     });
-    var lY = bY(2575);
-    const HY = "controllerPadShopOpen",
-      vY = YY => lY.r.includes(YY),
-      qY = YY => Object.values(YY).some((YY => !1 !== YY.canBuy && !YY.isRewardedAd)),
-      BY = (YY, QY, bY) => {
-        var lY, HY, qY, BY;
-        const VY = YY.filter((YY => !vY(YY))),
-          yY = null !== QY && YY.includes(QY) ? QY : null;
-        return null !== yY && !vY(yY) && bY(yY) ? yY : null !== (lY = null !== (HY = null !== (qY = null !== (BY = VY.find(bY)) && void 0 !== BY ? BY : VY[0]) && void 0 !== qY ? qY : yY) && void 0 !== HY ? HY : YY[0]) && void 0 !== lY ? lY : null
+    var kO = EO(2470);
+    const LO = "controllerPadShopOpen",
+      zO = OO => kO.p.includes(OO),
+      nO = OO => Object.values(OO).some((OO => !1 !== OO.canBuy && !OO.isRewardedAd)),
+      dO = (OO, yO, EO) => {
+        var kO, LO, nO, dO;
+        const BO = OO.filter((OO => !zO(OO))),
+          HO = null !== yO && OO.includes(yO) ? yO : null;
+        return null !== HO && !zO(HO) && EO(HO) ? HO : null !== (kO = null !== (LO = null !== (nO = null !== (dO = BO.find(EO)) && void 0 !== dO ? dO : BO[0]) && void 0 !== nO ? nO : HO) && void 0 !== LO ? LO : OO[0]) && void 0 !== kO ? kO : null
       },
-      VY = YY => YY.userInput || YY.isRewardedAd || "boolean" === typeof YY.isSelected ? null : JSON.stringify([YY.image, YY.cost, YY.currency, YY.amount, YY.customTitle, YY.buyButtonText, YY.description, YY.canBuy])
+      BO = OO => OO.userInput || OO.isRewardedAd || "boolean" === typeof OO.isSelected ? null : JSON.stringify([OO.image, OO.cost, OO.currency, OO.amount, OO.customTitle, OO.buyButtonText, OO.description, OO.canBuy])
   },
-  12034: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => yY,
-      g: () => pY
+  11784: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => HO,
+      c: () => QO
     });
-    var lY = bY(64),
-      HY = bY(1897),
-      vY = bY(2540),
-      qY = bY(1853),
-      BY = bY(1874),
-      VY = bY(1418);
-    const yY = () => {
-        const YY = (0, qY.o)();
-        if ((0, lY.useEffect)((() => {
-            (0, qY.j)()
-          }), []), !YY) return null;
+    var kO = EO(58),
+      LO = EO(1759),
+      zO = EO(2428),
+      nO = EO(1710),
+      dO = EO(1741),
+      BO = EO(1265);
+    const HO = () => {
+        const OO = (0, nO.t)();
+        if ((0, kO.useEffect)((() => {
+            (0, nO.l)()
+          }), []), !OO) return null;
         const {
-          ControllerCategory: QY
-        } = YY;
-        return (0, VY.jsx)(BY.e, {
-          children: (0, VY.jsx)(QY, {})
+          ControllerCategory: yO
+        } = OO;
+        return (0, BO.jsx)(dO.b, {
+          children: (0, BO.jsx)(yO, {})
         })
       },
-      pY = () => {
-        var YY;
-        const QY = (0, qY.o)(),
-          [, bY] = (0, lY.useReducer)((YY => YY + 1), 0);
-        return (0, HY.e)(vY.d, bY), null !== (YY = null === QY || void 0 === QY ? void 0 : QY.hasActivePad()) && void 0 !== YY && YY
+      QO = () => {
+        var OO;
+        const yO = (0, nO.t)(),
+          [, EO] = (0, kO.useReducer)((OO => OO + 1), 0);
+        return (0, LO.g)(zO.c, EO), null !== (OO = null === yO || void 0 === yO ? void 0 : yO.hasActivePad()) && void 0 !== OO && OO
       }
   },
-  11803: (YY, QY, bY) => {
-    bY.d(QY, {
-      A: () => CY,
-      C: () => PY,
-      G: () => yY,
-      J: () => jY,
-      N: () => LY,
-      Q: () => mY,
-      T: () => xY,
-      V: () => VY,
-      Y: () => pY,
-      e: () => KY,
-      i: () => rY,
-      k: () => AY,
-      m: () => GY,
-      p: () => oY,
-      t: () => FY,
-      w: () => fY
+  11534: (OO, yO, EO) => {
+    EO.d(yO, {
+      B: () => vO,
+      E: () => FO,
+      H: () => fO,
+      K: () => bO,
+      L: () => BO,
+      M: () => QO,
+      b: () => DO,
+      d: () => ZO,
+      f: () => cO,
+      j: () => KO,
+      n: () => gO,
+      q: () => wO,
+      s: () => VO,
+      u: () => tO,
+      x: () => GO,
+      z: () => HO
     });
-    var lY = bY(18),
-      HY = bY(2193),
-      vY = bY(11806),
-      qY = bY(11811),
-      BY = bY(3017);
-    const VY = YY => (0, qY.i)(YY),
-      yY = YY => {
-        const QY = YY.getBoundingClientRect();
+    var kO = EO(24),
+      LO = EO(2070),
+      zO = EO(11537),
+      nO = EO(11540),
+      dO = EO(2937);
+    const BO = OO => (0, nO.m)(OO),
+      HO = OO => {
+        const yO = OO.getBoundingClientRect();
         return {
-          x: QY.left + QY.width / 2,
-          y: QY.top + QY.height / 2
+          x: yO.left + yO.width / 2,
+          y: yO.top + yO.height / 2
         }
       },
-      pY = (YY, QY, bY) => ({
+      QO = (OO, yO, EO) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: YY.x,
-        clientY: YY.y,
-        screenX: YY.x,
-        screenY: YY.y,
-        button: QY,
-        buttons: bY,
+        clientX: OO.x,
+        clientY: OO.y,
+        screenX: OO.x,
+        screenY: OO.y,
+        button: yO,
+        buttons: EO,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      ZY = (YY, QY) => {
-        (0, HY.c)(YY, QY)
+      hO = (OO, yO) => {
+        (0, LO.e)(OO, yO)
       },
-      fY = function(YY, QY) {
-        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const lY = 0 === bY ? 1 : 2;
-        ZY(YY, new PointerEvent("pointerdown", pY(QY, bY, lY))), ZY(YY, new MouseEvent("mousedown", pY(QY, bY, lY)))
+      VO = function(OO, yO) {
+        let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const kO = 0 === EO ? 1 : 2;
+        hO(OO, new PointerEvent("pointerdown", QO(yO, EO, kO))), hO(OO, new MouseEvent("mousedown", QO(yO, EO, kO)))
       },
-      CY = function(YY, QY) {
-        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        ZY(YY, new PointerEvent("pointerup", pY(QY, bY, 0))), ZY(YY, new MouseEvent("mouseup", pY(QY, bY, 0)))
+      tO = function(OO, yO) {
+        let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        hO(OO, new PointerEvent("pointerup", QO(yO, EO, 0))), hO(OO, new MouseEvent("mouseup", QO(yO, EO, 0)))
       },
-      oY = function(YY, QY) {
-        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        fY(YY, QY, bY), CY(YY, QY, bY), ZY(YY, 0 === bY ? new MouseEvent("click", pY(QY, 0, 0)) : new MouseEvent("contextmenu", pY(QY, 2, 0)))
+      gO = function(OO, yO) {
+        let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        VO(OO, yO, EO), tO(OO, yO, EO), hO(OO, 0 === EO ? new MouseEvent("click", QO(yO, 0, 0)) : new MouseEvent("contextmenu", QO(yO, 2, 0)))
       },
-      FY = function(YY, QY, bY) {
+      wO = function(OO, yO, EO) {
         let {
-          leaveBelow: lY = null,
-          enterBelow: HY = null
+          leaveBelow: kO = null,
+          enterBelow: LO = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (YY !== QY) {
-          if (null !== YY && void 0 !== YY && YY.isConnected) {
-            const HY = {
-              ...pY(bY, 0, 0),
-              relatedTarget: QY
+        if (OO !== yO) {
+          if (null !== OO && void 0 !== OO && OO.isConnected) {
+            const LO = {
+              ...QO(EO, 0, 0),
+              relatedTarget: yO
             };
-            ZY(YY, new PointerEvent("pointerout", HY)), ZY(YY, new MouseEvent("mouseout", HY));
-            const vY = YY => !!QY && YY.contains(QY) || !!lY && YY.contains(lY);
-            for (let QY = YY; QY && !vY(QY); QY = QY.parentElement) ZY(QY, new PointerEvent("pointerleave", {
-              ...HY,
+            hO(OO, new PointerEvent("pointerout", LO)), hO(OO, new MouseEvent("mouseout", LO));
+            const zO = OO => !!yO && OO.contains(yO) || !!kO && OO.contains(kO);
+            for (let yO = OO; yO && !zO(yO); yO = yO.parentElement) hO(yO, new PointerEvent("pointerleave", {
+              ...LO,
               bubbles: !1
-            })), ZY(QY, new MouseEvent("mouseleave", {
-              ...HY,
+            })), hO(yO, new MouseEvent("mouseleave", {
+              ...LO,
               bubbles: !1
             }))
           }
-          if (QY) {
-            const lY = {
-              ...pY(bY, 0, 0),
-              relatedTarget: YY
+          if (yO) {
+            const kO = {
+              ...QO(EO, 0, 0),
+              relatedTarget: OO
             };
-            ZY(QY, new PointerEvent("pointerover", lY)), ZY(QY, new MouseEvent("mouseover", lY));
-            const vY = [],
-              qY = QY => !(null === YY || void 0 === YY || !YY.isConnected) && QY.contains(YY) || !!HY && QY.contains(HY);
-            for (let YY = QY; YY && !qY(YY); YY = YY.parentElement) vY.push(YY);
-            for (const YY of vY.reverse()) ZY(YY, new PointerEvent("pointerenter", {
-              ...lY,
+            hO(yO, new PointerEvent("pointerover", kO)), hO(yO, new MouseEvent("mouseover", kO));
+            const zO = [],
+              nO = yO => !(null === OO || void 0 === OO || !OO.isConnected) && yO.contains(OO) || !!LO && yO.contains(LO);
+            for (let OO = yO; OO && !nO(OO); OO = OO.parentElement) zO.push(OO);
+            for (const OO of zO.reverse()) hO(OO, new PointerEvent("pointerenter", {
+              ...kO,
               bubbles: !1
-            })), ZY(YY, new MouseEvent("mouseenter", {
-              ...lY,
+            })), hO(OO, new MouseEvent("mouseenter", {
+              ...kO,
               bubbles: !1
             }));
-            ZY(QY, new PointerEvent("pointermove", pY(bY, 0, 0))), ZY(QY, new MouseEvent("mousemove", pY(bY, 0, 0)))
+            hO(yO, new PointerEvent("pointermove", QO(EO, 0, 0))), hO(yO, new MouseEvent("mousemove", QO(EO, 0, 0)))
           }
-        } else QY && (ZY(QY, new PointerEvent("pointermove", pY(bY, 0, 0))), ZY(QY, new MouseEvent("mousemove", pY(bY, 0, 0))))
+        } else yO && (hO(yO, new PointerEvent("pointermove", QO(EO, 0, 0))), hO(yO, new MouseEvent("mousemove", QO(EO, 0, 0))))
       },
-      xY = YY => {
-        lY.n.Rp(vY.f, YY)
+      bO = OO => {
+        kO.l.Bh(zO.f, OO)
       },
-      KY = YY => {
-        if (VY(YY)) return void xY(YY);
-        const QY = YY.hasAttribute("data-pad-focusable") ? YY.querySelector("a[href]") : null,
-          bY = null !== QY && void 0 !== QY ? QY : YY;
-        oY(bY, yY(bY))
+      DO = OO => {
+        if (BO(OO)) return void bO(OO);
+        const yO = OO.hasAttribute("data-pad-focusable") ? OO.querySelector("a[href]") : null,
+          EO = null !== yO && void 0 !== yO ? yO : OO;
+        gO(EO, HO(EO))
       },
-      eY = ".Dropdown-root.is-open",
-      DY = YY => {
-        const QY = YY.querySelector(".Dropdown-control");
-        return KY(QY), QY
+      UO = ".Dropdown-root.is-open",
+      RO = OO => {
+        const yO = OO.querySelector(".Dropdown-control");
+        return DO(yO), yO
       },
-      GY = YY => {
-        var QY;
-        const bY = null !== (QY = YY.closest(eY)) && void 0 !== QY ? QY : YY.querySelector(eY);
-        return bY ? DY(bY) : null
+      KO = OO => {
+        var yO;
+        const EO = null !== (yO = OO.closest(UO)) && void 0 !== yO ? yO : OO.querySelector(UO);
+        return EO ? RO(EO) : null
       },
-      AY = YY => {
-        for (const QY of document.querySelectorAll(eY)) QY.contains(YY) || DY(QY)
+      cO = OO => {
+        for (const yO of document.querySelectorAll(UO)) yO.contains(OO) || RO(yO)
       },
-      LY = YY => null !== YY.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      mY = YY => {
-        const QY = YY ? document.elementFromPoint(YY.x, YY.y) : null;
-        return !(null === QY || void 0 === QY || !QY.closest("[data-pad-repeat]"))
+      FO = OO => null !== OO.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      fO = OO => {
+        const yO = OO ? document.elementFromPoint(OO.x, OO.y) : null;
+        return !(null === yO || void 0 === yO || !yO.closest("[data-pad-repeat]"))
       },
-      PY = YY => {
-        var QY;
-        return null !== (QY = [...YY.querySelectorAll("[data-pad-back]")].find(BY.j)) && void 0 !== QY ? QY : null
+      GO = OO => {
+        var yO;
+        return null !== (yO = [...OO.querySelectorAll("[data-pad-back]")].find(dO.t)) && void 0 !== yO ? yO : null
       },
-      rY = YY => {
-        const QY = PY(YY);
-        return !!QY && (KY(QY), !0)
+      ZO = OO => {
+        const yO = GO(OO);
+        return !!yO && (DO(yO), !0)
       },
-      jY = YY => {
-        var QY, bY, lY, HY;
-        return null !== (QY = null !== (bY = null !== (lY = YY.getAttribute("data-pad-key")) && void 0 !== lY ? lY : YY.getAttribute("href")) && void 0 !== bY ? bY : null === (HY = YY.querySelector("a[href]")) || void 0 === HY ? void 0 : HY.getAttribute("href")) && void 0 !== QY ? QY : null
+      vO = OO => {
+        var yO, EO, kO, LO;
+        return null !== (yO = null !== (EO = null !== (kO = OO.getAttribute("data-pad-key")) && void 0 !== kO ? kO : OO.getAttribute("href")) && void 0 !== EO ? EO : null === (LO = OO.querySelector("a[href]")) || void 0 === LO ? void 0 : LO.getAttribute("href")) && void 0 !== yO ? yO : null
       }
   },
-  9484: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => vY,
-      g: () => qY
+  9217: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => zO,
+      c: () => nO
     });
-    var lY = bY(64);
-    const HY = new WeakMap,
-      vY = YY => {
-        var QY;
-        const bY = YY.closest("[data-pad-slider]");
-        return bY && null !== (QY = HY.get(bY)) && void 0 !== QY ? QY : null
+    var kO = EO(58);
+    const LO = new WeakMap,
+      zO = OO => {
+        var yO;
+        const EO = OO.closest("[data-pad-slider]");
+        return EO && null !== (yO = LO.get(EO)) && void 0 !== yO ? yO : null
       },
-      qY = (YY, QY) => {
-        const bY = (0, lY.useRef)(QY);
-        bY.current = QY, (0, lY.useEffect)((() => {
-          if (YY.current) return ((YY, QY) => (HY.set(YY, QY), () => {
-            HY.get(YY) === QY && HY.delete(YY)
-          }))(YY.current, {
-            adjust: YY => {
-              bY.current.adjust(YY)
+      nO = (OO, yO) => {
+        const EO = (0, kO.useRef)(yO);
+        EO.current = yO, (0, kO.useEffect)((() => {
+          if (OO.current) return ((OO, yO) => (LO.set(OO, yO), () => {
+            LO.get(OO) === yO && LO.delete(OO)
+          }))(OO.current, {
+            adjust: OO => {
+              EO.current.adjust(OO)
             },
-            setFraction: YY => {
-              bY.current.setFraction(YY)
+            setFraction: OO => {
+              EO.current.setFraction(OO)
             },
             endDrag: () => {
-              bY.current.endDrag()
+              EO.current.endDrag()
             }
           })
-        }), [YY])
+        }), [OO])
       }
   },
-  12031: () => {}
+  11779: () => {}
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

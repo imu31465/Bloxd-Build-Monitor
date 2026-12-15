@@ -1,335 +1,335 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  54748: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      CharacterPreview: () => KY
+  54379: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      CharacterPreview: () => DO
     });
-    var lY = bY(64),
-      HY = bY(5439),
-      vY = bY(769),
-      qY = bY(4447),
-      BY = bY(38525),
-      VY = bY(38514),
-      yY = bY(5386),
-      pY = bY(4630),
-      ZY = bY(1644),
-      fY = bY(1418);
+    var kO = EO(58),
+      LO = EO(5309),
+      zO = EO(709),
+      nO = EO(4308),
+      dO = EO(38235),
+      BO = EO(38226),
+      HO = EO(5274),
+      QO = EO(4524),
+      hO = EO(1484),
+      VO = EO(1265);
 
-    function CY(YY, QY, bY) {
+    function tO(OO, yO, EO) {
       let {
-        framing: lY,
-        owner: HY
-      } = bY;
+        framing: kO,
+        owner: LO
+      } = EO;
       try {
-        (0, ZY.logClientErrorFromEveryPage)(QY, {
+        (0, hO.logClientErrorFromEveryPage)(yO, {
           site: "characterPreview",
-          step: YY,
-          framing: lY,
-          owner: HY,
-          client: VY.f.client()
+          step: OO,
+          framing: kO,
+          owner: LO,
+          client: BO.h.client()
         })
-      } catch (vY) {
-        console.warn("Failed to log the character preview's failure", vY)
+      } catch (zO) {
+        console.warn("Failed to log the character preview's failure", zO)
       }
     }
-    let oY = null;
-    const FY = [],
-      xY = .6 * Math.PI,
-      KY = (0, lY.memo)((0, lY.forwardRef)((function(YY, QY) {
+    let gO = null;
+    const wO = [],
+      bO = .6 * Math.PI,
+      DO = (0, kO.memo)((0, kO.forwardRef)((function(OO, yO) {
         let {
-          onReady: bY,
-          onDrawn: ZY,
-          onSetupFailed: KY,
-          owner: eY = "other",
-          framing: DY = "player",
-          forcedCosmetics: GY,
-          BB: AY,
-          emotePlaySeq: LY,
-          turntableFromYaw: mY = null,
-          nametag: PY,
-          zoom: rY,
-          still: jY = !1
-        } = YY;
-        const cY = (0, lY.useRef)(null),
+          onReady: EO,
+          onDrawn: hO,
+          onSetupFailed: DO,
+          owner: UO = "other",
+          framing: RO = "player",
+          forcedCosmetics: KO,
+          Fd: cO,
+          emotePlaySeq: FO,
+          turntableFromYaw: fO = null,
+          nametag: GO,
+          zoom: ZO,
+          still: vO = !1
+        } = OO;
+        const JO = (0, kO.useRef)(null),
           {
-            width: hY,
-            height: wY
-          } = (0, HY.b)(cY),
-          dY = (0, lY.useRef)({
-            width: hY,
-            height: wY
+            width: pO,
+            height: mO
+          } = (0, LO.b)(JO),
+          jO = (0, kO.useRef)({
+            width: pO,
+            height: mO
           });
-        dY.current = {
-          width: hY,
-          height: wY
+        jO.current = {
+          width: pO,
+          height: mO
         };
-        const gY = (0, lY.useRef)(null),
-          zY = (0, lY.useRef)({}),
-          iY = (0, lY.useRef)({}),
-          [uY, OY] = (0, lY.useState)(!1),
-          WY = (0, lY.useRef)(bY);
-        WY.current = bY;
-        const tY = (0, lY.useRef)(ZY);
-        tY.current = ZY;
-        const EY = (0, lY.useRef)(KY);
-        EY.current = KY;
-        const UY = (0, lY.useRef)(null),
-          NY = (0, lY.useRef)(!1),
-          IY = (0, lY.useRef)(PY);
-        IY.current = PY;
-        const sY = (0, lY.useRef)(rY);
-        sY.current = rY;
-        const nY = (0, lY.useRef)(rY),
-          MY = (0, lY.useRef)(0),
-          aY = (0, lY.useRef)(!1),
-          XY = (0, lY.useRef)({
-            framing: DY,
-            owner: eY
+        const sO = (0, kO.useRef)(null),
+          oO = (0, kO.useRef)({}),
+          iO = (0, kO.useRef)({}),
+          [lO, TO] = (0, kO.useState)(!1),
+          uO = (0, kO.useRef)(EO);
+        uO.current = EO;
+        const qO = (0, kO.useRef)(hO);
+        qO.current = hO;
+        const xO = (0, kO.useRef)(DO);
+        xO.current = DO;
+        const NO = (0, kO.useRef)(null),
+          IO = (0, kO.useRef)(!1),
+          YO = (0, kO.useRef)(GO);
+        YO.current = GO;
+        const XO = (0, kO.useRef)(ZO);
+        XO.current = ZO;
+        const aO = (0, kO.useRef)(ZO),
+          CO = (0, kO.useRef)(0),
+          PO = (0, kO.useRef)(!1),
+          rO = (0, kO.useRef)({
+            framing: RO,
+            owner: UO
           }),
-          TY = (0, lY.useCallback)((() => {
-            const YY = gY.current;
-            if (!YY || !tY.current || NY.current || !aY.current) return;
-            const QY = {};
-            UY.current = QY, queueMicrotask((() => {
-              if (UY.current !== QY) return;
-              const bY = Promise.all(vY.q.map((QY => YY.untilDrawn(QY)))).then((() => !0), (QY => (console.error("Failed to draw the character preview", QY), gY.current === YY && YY.isReady() && CY("draw", QY, XY.current), !1))),
-                lY = new Promise((YY => {
+          WO = (0, kO.useCallback)((() => {
+            const OO = sO.current;
+            if (!OO || !qO.current || IO.current || !PO.current) return;
+            const yO = {};
+            NO.current = yO, queueMicrotask((() => {
+              if (NO.current !== yO) return;
+              const EO = Promise.all(zO.q.map((yO => OO.untilDrawn(yO)))).then((() => !0), (yO => (console.error("Failed to draw the character preview", yO), sO.current === OO && OO.isReady() && tO("draw", yO, rO.current), !1))),
+                kO = new Promise((OO => {
                   setTimeout((() => {
-                    YY(!1)
+                    OO(!1)
                   }), 1e4)
                 }));
-              Promise.race([bY, lY]).then((bY => {
-                const lY = tY.current;
-                gY.current === YY && UY.current === QY && !NY.current && lY && (NY.current = !0, lY(bY))
+              Promise.race([EO, kO]).then((EO => {
+                const kO = qO.current;
+                sO.current === OO && NO.current === yO && !IO.current && kO && (IO.current = !0, kO(EO))
               }))
             }))
           }), []);
-        return (0, lY.useImperativeHandle)(QY, (() => {
-          const YY = (YY, QY) => {
-            var bY;
-            (zY.current[YY] = QY, null !== GY && void 0 !== GY && GY[YY]) || (null === (bY = gY.current) || void 0 === bY || bY.setCosmetic(YY, QY), TY())
+        return (0, kO.useImperativeHandle)(yO, (() => {
+          const OO = (OO, yO) => {
+            var EO;
+            (oO.current[OO] = yO, null !== KO && void 0 !== KO && KO[OO]) || (null === (EO = sO.current) || void 0 === EO || EO.setCosmetic(OO, yO), WO())
           };
           return {
-            updateCosmetic: YY,
-            setAllCosmetics(QY) {
-              for (const lY of vY.q) {
-                var bY;
-                YY(lY, null !== (bY = QY[lY]) && void 0 !== bY ? bY : (0, qY.e)(lY))
+            updateCosmetic: OO,
+            setAllCosmetics(yO) {
+              for (const kO of zO.q) {
+                var EO;
+                OO(kO, null !== (EO = yO[kO]) && void 0 !== EO ? EO : (0, nO.e)(kO))
               }
             },
             isReady() {
-              var YY, QY;
-              return null !== (YY = null === (QY = gY.current) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
+              var OO, yO;
+              return null !== (OO = null === (yO = sO.current) || void 0 === yO ? void 0 : yO.isReady()) && void 0 !== OO && OO
             },
             resetCamera() {
-              var YY;
-              null === (YY = gY.current) || void 0 === YY || YY.resetCamera()
+              var OO;
+              null === (OO = sO.current) || void 0 === OO || OO.resetCamera()
             },
-            setOrbit(YY) {
-              var QY;
-              null === (QY = gY.current) || void 0 === QY || QY.setOrbit(YY)
+            setOrbit(OO) {
+              var yO;
+              null === (yO = sO.current) || void 0 === yO || yO.setOrbit(OO)
             },
-            turnCamera(YY) {
-              var QY;
-              const bY = BY.b[DY];
-              null === (QY = gY.current) || void 0 === QY || QY.setOrbit({
-                ...bY,
-                yaw: bY.yaw + YY
+            turnCamera(OO) {
+              var yO;
+              const EO = dO.d[RO];
+              null === (yO = sO.current) || void 0 === yO || yO.setOrbit({
+                ...EO,
+                yaw: EO.yaw + OO
               })
             },
-            async ensureReadyForCapture(YY) {
-              var QY;
-              await (null === (QY = gY.current) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
+            async ensureReadyForCapture(OO) {
+              var yO;
+              await (null === (yO = sO.current) || void 0 === yO ? void 0 : yO.untilDrawn(OO))
             },
             getDevTools() {
-              var YY;
-              return null !== (YY = gY.current) && void 0 !== YY && YY.isReady() ? gY.current.dev : null
+              var OO;
+              return null !== (OO = sO.current) && void 0 !== OO && OO.isReady() ? sO.current.dev : null
             },
             hideNametag() {
-              var YY;
-              return MY.current++, null === (YY = gY.current) || void 0 === YY || YY.setNametag(null), () => {
-                var YY, QY;
-                (MY.current--, 0 === MY.current) && (null === (YY = gY.current) || void 0 === YY || YY.setNametag(null !== (QY = IY.current) && void 0 !== QY ? QY : null))
+              var OO;
+              return CO.current++, null === (OO = sO.current) || void 0 === OO || OO.setNametag(null), () => {
+                var OO, yO;
+                (CO.current--, 0 === CO.current) && (null === (OO = sO.current) || void 0 === OO || OO.setNametag(null !== (yO = YO.current) && void 0 !== yO ? yO : null))
               }
             }
           }
-        }), [GY, DY, TY]), (0, lY.useEffect)((() => {
-          const YY = yY.d.register(eY);
-          let QY = !0;
-          const bY = YY => {
-            const bY = gY.current,
-              lY = VY.f.openCharacter(cY.current, DY);
-            if (gY.current = lY, oY = lY, bY) {
-              bY.close();
+        }), [KO, RO, WO]), (0, kO.useEffect)((() => {
+          const OO = HO.b.register(UO);
+          let yO = !0;
+          const EO = OO => {
+            const EO = sO.current,
+              kO = BO.h.openCharacter(JO.current, RO);
+            if (sO.current = kO, gO = kO, EO) {
+              EO.close();
               const {
-                width: YY,
-                height: QY
-              } = dY.current;
-              YY > 0 && QY > 0 && lY.resize(YY, QY)
+                width: OO,
+                height: yO
+              } = jO.current;
+              OO > 0 && yO > 0 && kO.resize(OO, yO)
             }
-            iY.current = {}, OY(!1), lY.ready.then((() => {
-              if (QY && gY.current === lY)
-                if (OY(!0), nY.current = sY.current, YY && lY.resetCamera(), void 0 !== sY.current && lY.setZoom(sY.current), YY)
-                  for (const YY of vY.q) {
-                    var bY;
-                    lY.setCosmetic(YY, null !== (bY = zY.current[YY]) && void 0 !== bY ? bY : (0, qY.e)(YY))
-                  } else WY.current()
-            })).catch((YY => {
-              var bY;
-              (console.error("Failed to set up the character preview", YY), QY && gY.current === lY) && (CY("setup", YY, XY.current), null === (bY = EY.current) || void 0 === bY || bY.call(EY))
+            iO.current = {}, TO(!1), kO.ready.then((() => {
+              if (yO && sO.current === kO)
+                if (TO(!0), aO.current = XO.current, OO && kO.resetCamera(), void 0 !== XO.current && kO.setZoom(XO.current), OO)
+                  for (const OO of zO.q) {
+                    var EO;
+                    kO.setCosmetic(OO, null !== (EO = oO.current[OO]) && void 0 !== EO ? EO : (0, nO.e)(OO))
+                  } else uO.current()
+            })).catch((OO => {
+              var EO;
+              (console.error("Failed to set up the character preview", OO), yO && sO.current === kO) && (tO("setup", OO, rO.current), null === (EO = xO.current) || void 0 === EO || EO.call(xO))
             }))
           };
-          bY(!1);
-          const lY = {
+          EO(!1);
+          const kO = {
             reopen: () => {
-              bY(!0)
+              EO(!0)
             }
           };
-          return FY.push(lY), () => {
-            QY = !1, YY();
-            const bY = gY.current;
-            oY === bY && (bY.resetCamera(), oY = null), bY.close(), gY.current = null;
-            const HY = FY.indexOf(lY);
-            if (FY.splice(HY, 1), HY === FY.length && HY > 0) {
-              const YY = FY[HY - 1];
+          return wO.push(kO), () => {
+            yO = !1, OO();
+            const EO = sO.current;
+            gO === EO && (EO.resetCamera(), gO = null), EO.close(), sO.current = null;
+            const LO = wO.indexOf(kO);
+            if (wO.splice(LO, 1), LO === wO.length && LO > 0) {
+              const OO = wO[LO - 1];
               queueMicrotask((() => {
-                FY.at(-1) === YY && null === oY && VY.f.sharesCharacter() && YY.reopen()
+                wO.at(-1) === OO && null === gO && BO.h.sharesCharacter() && OO.reopen()
               }))
             }
           }
-        }), []), (0, lY.useEffect)((() => {
-          gY.current.setStill(jY)
-        }), [jY]), (0, lY.useEffect)((() => {
-          hY <= 0 || wY <= 0 || gY.current.resize(hY, wY)
-        }), [hY, wY]), (0, lY.useEffect)((() => {
-          const YY = VY.f.sharesCharacter() && oY !== gY.current;
-          if (!uY || nY.current === rY || YY) return;
-          nY.current = rY;
-          const QY = gY.current;
-          void 0 === rY ? (QY.resetCamera(), QY.setOrbit(BY.b[DY])) : QY.setZoom(rY)
-        }), [rY, uY, DY]), (0, lY.useEffect)((() => {
-          if (!uY) return;
-          const YY = iY.current;
-          for (const QY of vY.q) {
-            const bY = null === GY || void 0 === GY ? void 0 : GY[QY],
-              lY = YY[QY];
-            bY && bY !== lY ? gY.current.setCosmetic(QY, bY) : !bY && lY && zY.current[QY] && gY.current.setCosmetic(QY, zY.current[QY])
+        }), []), (0, kO.useEffect)((() => {
+          sO.current.setStill(vO)
+        }), [vO]), (0, kO.useEffect)((() => {
+          pO <= 0 || mO <= 0 || sO.current.resize(pO, mO)
+        }), [pO, mO]), (0, kO.useEffect)((() => {
+          const OO = BO.h.sharesCharacter() && gO !== sO.current;
+          if (!lO || aO.current === ZO || OO) return;
+          aO.current = ZO;
+          const yO = sO.current;
+          void 0 === ZO ? (yO.resetCamera(), yO.setOrbit(dO.d[RO])) : yO.setZoom(ZO)
+        }), [ZO, lO, RO]), (0, kO.useEffect)((() => {
+          if (!lO) return;
+          const OO = iO.current;
+          for (const yO of zO.q) {
+            const EO = null === KO || void 0 === KO ? void 0 : KO[yO],
+              kO = OO[yO];
+            EO && EO !== kO ? sO.current.setCosmetic(yO, EO) : !EO && kO && oO.current[yO] && sO.current.setCosmetic(yO, oO.current[yO])
           }
-          iY.current = {
-            ...GY
-          }, aY.current = !0, TY()
-        }), [GY, uY, TY]), (0, lY.useEffect)((() => {
-          uY && gY.current.playEmote(null !== AY && void 0 !== AY ? AY : null)
-        }), [AY, LY, uY]), (0, lY.useEffect)((() => {
-          uY && 0 === MY.current && gY.current.setNametag(null !== PY && void 0 !== PY ? PY : null)
-        }), [PY, uY]), (0, lY.useEffect)((() => {
-          if (!uY || null === mY) return;
-          const YY = gY.current,
+          iO.current = {
+            ...KO
+          }, PO.current = !0, WO()
+        }), [KO, lO, WO]), (0, kO.useEffect)((() => {
+          lO && sO.current.playEmote(null !== cO && void 0 !== cO ? cO : null)
+        }), [cO, FO, lO]), (0, kO.useEffect)((() => {
+          lO && 0 === CO.current && sO.current.setNametag(null !== GO && void 0 !== GO ? GO : null)
+        }), [GO, lO]), (0, kO.useEffect)((() => {
+          if (!lO || null === fO) return;
+          const OO = sO.current,
             {
-              pitch: QY,
-              radius: bY
-            } = BY.b[DY];
-          if ((0, pY.e)()) return YY.setOrbit({
-            yaw: mY + xY,
-            pitch: QY,
-            radius: bY
+              pitch: yO,
+              radius: EO
+            } = dO.d[RO];
+          if ((0, QO.b)()) return OO.setOrbit({
+            yaw: fO + bO,
+            pitch: yO,
+            radius: EO
           }), () => {
-            oY === YY && YY.resetCamera()
+            gO === OO && OO.resetCamera()
           };
-          const lY = performance.now();
-          let HY = 0;
-          const vY = qY => {
-            gY.current === YY && (YY.setOrbit({
-              yaw: mY + (qY - lY) / 6e3 * 2 * Math.PI,
-              pitch: QY,
-              radius: bY
-            }), HY = requestAnimationFrame(vY))
+          const kO = performance.now();
+          let LO = 0;
+          const zO = nO => {
+            sO.current === OO && (OO.setOrbit({
+              yaw: fO + (nO - kO) / 6e3 * 2 * Math.PI,
+              pitch: yO,
+              radius: EO
+            }), LO = requestAnimationFrame(zO))
           };
-          return HY = requestAnimationFrame(vY), () => {
-            cancelAnimationFrame(HY), oY === YY && YY.resetCamera()
+          return LO = requestAnimationFrame(zO), () => {
+            cancelAnimationFrame(LO), gO === OO && OO.resetCamera()
           }
-        }), [uY, mY]), (0, fY.jsx)("div", {
+        }), [lO, fO]), (0, VO.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: cY
+          ref: JO
         })
       })))
   },
-  38525: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY
+  38235: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO
     });
-    const lY = {
+    const kO = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      HY = {
-        ...lY,
+      LO = {
+        ...kO,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      vY = {
-        player: lY,
-        store: HY,
+      zO = {
+        player: kO,
+        store: LO,
         showcase: {
-          ...HY,
+          ...LO,
           target: [0, 1.9, 0]
         }
       }
   },
-  38520: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY,
-      f: () => yY
+  38230: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO,
+      g: () => HO
     });
-    var lY = bY(2004),
-      HY = bY(38525);
+    var kO = EO(1877),
+      LO = EO(38235);
 
-    function vY(YY) {
-      var QY;
+    function zO(OO) {
+      var yO;
       return {
-        ...HY.b.store,
-        yaw: HY.b.store.yaw + (null !== (QY = lY.e[YY].previewYaw) && void 0 !== QY ? QY : 0)
+        ...LO.d.store,
+        yaw: LO.d.store.yaw + (null !== (yO = kO.b[OO].previewYaw) && void 0 !== yO ? yO : 0)
       }
     }
 
-    function qY(YY, QY) {
-      YY instanceof Promise ? YY.then(QY).catch((YY => {
-        console.error("Couldn't open the preview", YY)
-      })) : QY(YY)
+    function nO(OO, yO) {
+      OO instanceof Promise ? OO.then(yO).catch((OO => {
+        console.error("Couldn't open the preview", OO)
+      })) : yO(OO)
     }
-    class BY {
-      constructor(YY) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, qY(YY, (YY => {
-          this.closed ? YY.close() : (this.opened = YY, null !== this.size && YY.resize(this.size.width, this.size.height), null !== this.view && YY.show(this.view))
+    class dO {
+      constructor(OO) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, nO(OO, (OO => {
+          this.closed ? OO.close() : (this.opened = OO, null !== this.size && OO.resize(this.size.width, this.size.height), null !== this.view && OO.show(this.view))
         }))
       }
-      show(YY) {
-        var QY;
-        this.view = YY, null === (QY = this.opened) || void 0 === QY || QY.show(YY)
+      show(OO) {
+        var yO;
+        this.view = OO, null === (yO = this.opened) || void 0 === yO || yO.show(OO)
       }
-      resize(YY, QY) {
-        var bY;
+      resize(OO, yO) {
+        var EO;
         this.size = {
-          width: YY,
-          height: QY
-        }, null === (bY = this.opened) || void 0 === bY || bY.resize(YY, QY)
+          width: OO,
+          height: yO
+        }, null === (EO = this.opened) || void 0 === EO || EO.resize(OO, yO)
       }
       close() {
-        var YY;
-        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
+        var OO;
+        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
       }
     }
-    class VY {
-      constructor(YY) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(YY).then((YY => YY.ready)), qY(YY, (YY => {
-          if (this.closed) YY.close();
+    class BO {
+      constructor(OO) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(OO).then((OO => OO.ready)), nO(OO, (OO => {
+          if (this.closed) OO.close();
           else {
-            this.opened = YY, null !== this.size && YY.resize(...this.size);
-            for (const [QY, bY] of this.cosmetics) YY.setCosmetic(QY, bY);
-            null !== this.armour && YY.setArmour(this.armour), this.still && YY.setStill(!0), this.parked && YY.setParked(!0)
+            this.opened = OO, null !== this.size && OO.resize(...this.size);
+            for (const [yO, EO] of this.cosmetics) OO.setCosmetic(yO, EO);
+            null !== this.armour && OO.setArmour(this.armour), this.still && OO.setStill(!0), this.parked && OO.setParked(!0)
           }
         }))
       }
@@ -337,67 +337,67 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var YY, QY;
-        return null !== (YY = null === (QY = this.opened) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
+        var OO, yO;
+        return null !== (OO = null === (yO = this.opened) || void 0 === yO ? void 0 : yO.isReady()) && void 0 !== OO && OO
       }
-      setCosmetic(YY, QY) {
-        var bY;
-        this.cosmetics.set(YY, QY), null === (bY = this.opened) || void 0 === bY || bY.setCosmetic(YY, QY)
+      setCosmetic(OO, yO) {
+        var EO;
+        this.cosmetics.set(OO, yO), null === (EO = this.opened) || void 0 === EO || EO.setCosmetic(OO, yO)
       }
-      setNametag(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.setNametag(YY)
+      setNametag(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.setNametag(OO)
       }
-      playEmote(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.playEmote(YY)
+      playEmote(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.playEmote(OO)
       }
-      setArmour(YY) {
-        var QY;
-        this.armour = YY, null === (QY = this.opened) || void 0 === QY || QY.setArmour(YY)
+      setArmour(OO) {
+        var yO;
+        this.armour = OO, null === (yO = this.opened) || void 0 === yO || yO.setArmour(OO)
       }
-      setParked(YY) {
-        var QY;
-        this.parked = YY, null === (QY = this.opened) || void 0 === QY || QY.setParked(YY)
+      setParked(OO) {
+        var yO;
+        this.parked = OO, null === (yO = this.opened) || void 0 === yO || yO.setParked(OO)
       }
-      setStill(YY) {
-        var QY;
-        this.still = YY, null === (QY = this.opened) || void 0 === QY || QY.setStill(YY)
+      setStill(OO) {
+        var yO;
+        this.still = OO, null === (yO = this.opened) || void 0 === yO || yO.setStill(OO)
       }
-      setOrbit(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.setOrbit(YY)
+      setOrbit(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.setOrbit(OO)
       }
       resetCamera() {
-        var YY;
-        null === (YY = this.opened) || void 0 === YY || YY.resetCamera()
+        var OO;
+        null === (OO = this.opened) || void 0 === OO || OO.resetCamera()
       }
-      setZoom(YY) {
-        var QY;
-        null === (QY = this.opened) || void 0 === QY || QY.setZoom(YY)
+      setZoom(OO) {
+        var yO;
+        null === (yO = this.opened) || void 0 === yO || yO.setZoom(OO)
       }
-      async untilDrawn(YY) {
-        var QY;
-        await this.ready, await (null === (QY = this.opened) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
+      async untilDrawn(OO) {
+        var yO;
+        await this.ready, await (null === (yO = this.opened) || void 0 === yO ? void 0 : yO.untilDrawn(OO))
       }
       resize() {
-        for (var YY, QY = arguments.length, bY = new Array(QY), lY = 0; lY < QY; lY++) bY[lY] = arguments[lY];
-        this.size = bY, null === (YY = this.opened) || void 0 === YY || YY.resize(...bY)
+        for (var OO, yO = arguments.length, EO = new Array(yO), kO = 0; kO < yO; kO++) EO[kO] = arguments[kO];
+        this.size = EO, null === (OO = this.opened) || void 0 === OO || OO.resize(...EO)
       }
       close() {
-        var YY;
-        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
+        var OO;
+        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
       }
     }
-    const yY = new class {
+    const HO = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(YY) {
-        this.host = YY
+      setHost(OO) {
+        this.host = OO
       }
-      setDefaultHost(YY) {
-        this.makeDefault = YY
+      setDefaultHost(OO) {
+        this.makeDefault = OO
       }
       current() {
         if (null === this.host) {
@@ -406,14 +406,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(YY) {
-        return new BY(this.current().openMob(YY))
+      openMob(OO) {
+        return new dO(this.current().openMob(OO))
       }
-      openPet(YY) {
-        return new BY(this.current().openPet(YY))
+      openPet(OO) {
+        return new dO(this.current().openPet(OO))
       }
-      openMobLineup(YY) {
-        return new BY(this.current().openMobLineup(YY))
+      openMobLineup(OO) {
+        return new dO(this.current().openMobLineup(OO))
       }
       client() {
         return this.current().client
@@ -421,51 +421,51 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(YY, QY) {
-        return new VY(this.current().openCharacter(YY, QY))
+      openCharacter(OO, yO) {
+        return new BO(this.current().openCharacter(OO, yO))
       }
     }
   },
-  38514: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => lY.b,
-      d: () => qY,
-      f: () => lY.f
+  38226: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => kO.d,
+      f: () => nO,
+      h: () => kO.g
     });
-    var lY = bY(38520);
-    class HY {
-      constructor(YY) {
-        this.load = YY, this.loaded = null, this.loading = null
+    var kO = EO(38230);
+    class LO {
+      constructor(OO) {
+        this.load = OO, this.loaded = null, this.loading = null
       }
-      run(YY) {
-        return null !== this.loaded ? YY(this.loaded) : (this.loading ??= this.load().then((YY => (this.loaded = YY, YY)), (YY => {
-          throw this.loading = null, YY
-        })), this.loading.then(YY))
+      run(OO) {
+        return null !== this.loaded ? OO(this.loaded) : (this.loading ??= this.load().then((OO => (this.loaded = OO, OO)), (OO => {
+          throw this.loading = null, OO
+        })), this.loading.then(OO))
       }
     }
-    class vY {
+    class zO {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(130), bY.e(308), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(298)]).then((() => bY(43803))))), this.characterScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(199), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(273), bY.e(130), bY.e(308), bY.e(125), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(206)]).then((() => bY(44786)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new LO((() => Promise.all([EO.e(132), EO.e(97), EO.e(98), EO.e(101), EO.e(100), EO.e(102), EO.e(99), EO.e(344), EO.e(320), EO.e(319), EO.e(104), EO.e(241), EO.e(130), EO.e(308), EO.e(247), EO.e(155), EO.e(208), EO.e(103), EO.e(343), EO.e(121), EO.e(298)]).then((() => EO(43487))))), this.characterScene = new LO((() => Promise.all([EO.e(132), EO.e(97), EO.e(98), EO.e(101), EO.e(100), EO.e(102), EO.e(99), EO.e(199), EO.e(344), EO.e(320), EO.e(319), EO.e(104), EO.e(241), EO.e(273), EO.e(130), EO.e(308), EO.e(125), EO.e(247), EO.e(155), EO.e(208), EO.e(103), EO.e(343), EO.e(121), EO.e(206)]).then((() => EO(44444)))))
       }
-      openMob(YY) {
-        return this.mobScene.run((QY => QY.openMobPreview(YY)))
+      openMob(OO) {
+        return this.mobScene.run((yO => yO.openMobPreview(OO)))
       }
-      openPet(YY) {
-        return this.mobScene.run((QY => QY.openPetPreview(YY)))
+      openPet(OO) {
+        return this.mobScene.run((yO => yO.openPetPreview(OO)))
       }
-      openMobLineup(YY) {
-        return this.mobScene.run((QY => QY.openMobLineupPreview(YY)))
+      openMobLineup(OO) {
+        return this.mobScene.run((yO => yO.openMobLineupPreview(OO)))
       }
-      openCharacter(YY, QY) {
-        return this.characterScene.run((bY => bY.openCharacterPreview(YY, QY)))
+      openCharacter(OO, yO) {
+        return this.characterScene.run((EO => EO.openCharacterPreview(OO, yO)))
       }
     }
 
-    function qY(YY) {
-      return lY.f.openMobLineup(YY)
+    function nO(OO) {
+      return kO.g.openMobLineup(OO)
     }
-    lY.f.setDefaultHost((() => new vY))
+    kO.g.setDefaultHost((() => new zO))
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

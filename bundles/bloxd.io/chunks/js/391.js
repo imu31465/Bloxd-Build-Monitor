@@ -1,69 +1,69 @@
 export const id = 391;
 export const ids = [391];
 export const modules = {
-  65560: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      installImageBitmapTextureLoader: () => yY
+  65111: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      installImageBitmapTextureLoader: () => HO
     });
-    var lY = bY(42470),
-      HY = bY(42665);
-    (0, HY.n)();
-    var vY = bY(5849);
+    var kO = EO(42102),
+      LO = EO(42300);
+    (0, LO.u)();
+    var zO = EO(5745);
 
-    function qY(YY, QY) {
-      if ("string" === typeof YY) {
-        const bY = (0, vY.m)(YY);
-        return bY ? new Blob([(0, vY.c)(bY.base64)], {
-          type: bY.mimeType || QY
+    function nO(OO, yO) {
+      if ("string" === typeof OO) {
+        const EO = (0, zO.l)(OO);
+        return EO ? new Blob([(0, zO.e)(EO.base64)], {
+          type: EO.mimeType || yO
         }) : null
       }
-      return YY instanceof Blob ? YY : new Blob([YY], {
-        type: QY
+      return OO instanceof Blob ? OO : new Blob([OO], {
+        type: yO
       })
     }
-    const BY = function(YY, QY, bY, lY) {
-      let vY, BY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        VY = arguments.length > 5 ? arguments[5] : void 0,
-        yY = arguments.length > 6 ? arguments[6] : void 0;
+    const dO = function(OO, yO, EO, kO) {
+      let zO, dO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        BO = arguments.length > 5 ? arguments[5] : void 0,
+        HO = arguments.length > 6 ? arguments[6] : void 0;
       try {
-        vY = qY(YY, BY)
+        zO = nO(OO, dO)
       } catch {
-        vY = null
+        zO = null
       }
-      return vY ? (createImageBitmap(vY, {
+      return zO ? (createImageBitmap(zO, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none",
-        ...VY
-      }).then((YY => {
-        QY(YY)
+        ...BO
+      }).then((OO => {
+        yO(OO)
       }), (() => {
-        (0, HY.i)(YY, QY, bY, lY, BY, VY, yY)
-      })), null) : (0, HY.i)(YY, QY, bY, lY, BY, VY, yY)
+        (0, LO.r)(OO, yO, EO, kO, dO, BO, HO)
+      })), null) : (0, LO.r)(OO, yO, EO, kO, dO, BO, HO)
     };
-    let VY = "idle";
+    let BO = "idle";
 
-    function yY() {
-      "idle" === VY && "function" === typeof createImageBitmap && (VY = "pending", async function() {
-        const YY = document.createElement("canvas");
-        YY.width = 1, YY.height = 2;
-        const QY = YY.getContext("2d");
-        if (!QY) throw new Error("2d context unavailable");
-        QY.fillStyle = "#f00", QY.fillRect(0, 0, 1, 1), QY.fillStyle = "#0f0", QY.fillRect(0, 1, 1, 1);
-        const bY = qY(YY.toDataURL(), "");
-        if (!bY) throw new Error("toDataURL did not produce a base64 data URL");
-        const lY = await createImageBitmap(bY, {
+    function HO() {
+      "idle" === BO && "function" === typeof createImageBitmap && (BO = "pending", async function() {
+        const OO = document.createElement("canvas");
+        OO.width = 1, OO.height = 2;
+        const yO = OO.getContext("2d");
+        if (!yO) throw new Error("2d context unavailable");
+        yO.fillStyle = "#f00", yO.fillRect(0, 0, 1, 1), yO.fillStyle = "#0f0", yO.fillRect(0, 1, 1, 1);
+        const EO = nO(OO.toDataURL(), "");
+        if (!EO) throw new Error("toDataURL did not produce a base64 data URL");
+        const kO = await createImageBitmap(EO, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
           imageOrientation: "flipY"
         });
-        QY.drawImage(lY, 0, 0);
-        const HY = QY.getImageData(0, 0, 1, 1).data;
-        return HY[1] > HY[0]
-      }().catch((() => (VY = "idle", !1))).then((YY => {
-        "pending" === VY && (VY = "concluded"), YY && (lY.b.loadImage = BY)
+        yO.drawImage(kO, 0, 0);
+        const LO = yO.getImageData(0, 0, 1, 1).data;
+        return LO[1] > LO[0]
+      }().catch((() => (BO = "idle", !1))).then((OO => {
+        "pending" === BO && (BO = "concluded"), OO && (kO.d.loadImage = dO)
       })))
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

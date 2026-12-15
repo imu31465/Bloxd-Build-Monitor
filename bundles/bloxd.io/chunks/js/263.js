@@ -1,16 +1,16 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  37924: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      RENDERER_STORAGE_KEY: () => VY,
-      checkShaderPackPreset: () => oY,
-      parseHarnessParams: () => pY,
-      parseShaderPack: () => xY,
-      sceneWithWorldParams: () => DY
+  37603: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      RENDERER_STORAGE_KEY: () => BO,
+      checkShaderPackPreset: () => gO,
+      parseHarnessParams: () => QO,
+      parseShaderPack: () => bO,
+      sceneWithWorldParams: () => RO
     });
-    const lY = 72e4,
-      HY = {
+    const kO = 72e4,
+      LO = {
         dawn: 675,
         sunrise: 697.5,
         day: 0,
@@ -23,177 +23,177 @@ export const modules = {
         midnight: 555
       };
 
-    function vY(YY) {
-      if (null === YY) return null;
-      const QY = YY.trim().toLowerCase();
-      if (Object.hasOwn(HY, QY)) return HY[QY];
-      const bY = Number(QY);
-      if ("" === QY || !Number.isFinite(bY)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(HY).join(", ")}, got "${YY}"`);
-      const vY = lY / 1e3;
-      return (bY % vY + vY) % vY
+    function zO(OO) {
+      if (null === OO) return null;
+      const yO = OO.trim().toLowerCase();
+      if (Object.hasOwn(LO, yO)) return LO[yO];
+      const EO = Number(yO);
+      if ("" === yO || !Number.isFinite(EO)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(LO).join(", ")}, got "${OO}"`);
+      const zO = kO / 1e3;
+      return (EO % zO + zO) % zO
     }
 
-    function qY(YY) {
-      const QY = YY.get("skyTimePerFrame");
-      if (null === QY) return null;
-      const bY = Number(QY);
-      if ("" === QY || !Number.isFinite(bY) || bY <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${QY}"`);
-      if (!YY.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
-      if (YY.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
-      return bY
+    function nO(OO) {
+      const yO = OO.get("skyTimePerFrame");
+      if (null === yO) return null;
+      const EO = Number(yO);
+      if ("" === yO || !Number.isFinite(EO) || EO <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${yO}"`);
+      if (!OO.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (OO.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return EO
     }
-    var BY = bY(5479);
-    const VY = "bloxdRenderer";
+    var dO = EO(5346);
+    const BO = "bloxdRenderer";
 
-    function yY(YY) {
-      return "babylon" !== YY
+    function HO(OO) {
+      return "babylon" !== OO
     }
 
-    function pY(YY) {
-      var QY, bY, lY, HY, BY, pY;
-      const oY = new URLSearchParams(YY);
-      if (oY.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
-      const FY = oY.get("renderer"),
-        KY = null !== FY && void 0 !== FY ? FY : "babylon";
-      if ("babylon" !== KY && "lite" !== KY) throw new Error(`Unknown renderer "${KY}" - use babylon or lite`);
-      const eY = null !== (QY = oY.get("backend")) && void 0 !== QY ? QY : yY(KY) ? "webgpu" : "webgl";
-      if ("webgl" !== eY && "webgpu" !== eY) throw new Error(`Unknown backend "${eY}" - use webgl or webgpu`);
-      if (yY(KY) && "webgpu" !== eY) throw new Error(`renderer=${KY} is WebGPU only: drop backend=${eY} or use backend=webgpu`);
-      if ("babylon" === KY && "webgl" !== eY) throw new Error(`Babylon draws only on WebGL: drop backend=${eY}, or use renderer=lite for WebGPU`);
-      const DY = {};
-      for (const [vY, qY] of oY)
-        if (vY.startsWith("ls.")) {
-          if (vY.slice(3) === VY) throw new Error(`ls.${VY} is not allowed: use renderer=babylon|lite`);
+    function QO(OO) {
+      var yO, EO, kO, LO, dO, QO;
+      const gO = new URLSearchParams(OO);
+      if (gO.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const wO = gO.get("renderer"),
+        DO = null !== wO && void 0 !== wO ? wO : "babylon";
+      if ("babylon" !== DO && "lite" !== DO) throw new Error(`Unknown renderer "${DO}" - use babylon or lite`);
+      const UO = null !== (yO = gO.get("backend")) && void 0 !== yO ? yO : HO(DO) ? "webgpu" : "webgl";
+      if ("webgl" !== UO && "webgpu" !== UO) throw new Error(`Unknown backend "${UO}" - use webgl or webgpu`);
+      if (HO(DO) && "webgpu" !== UO) throw new Error(`renderer=${DO} is WebGPU only: drop backend=${UO} or use backend=webgpu`);
+      if ("babylon" === DO && "webgl" !== UO) throw new Error(`Babylon draws only on WebGL: drop backend=${UO}, or use renderer=lite for WebGPU`);
+      const RO = {};
+      for (const [zO, nO] of gO)
+        if (zO.startsWith("ls.")) {
+          if (zO.slice(3) === BO) throw new Error(`ls.${BO} is not allowed: use renderer=babylon|lite`);
           try {
-            DY[vY.slice(3)] = JSON.parse(qY)
+            RO[zO.slice(3)] = JSON.parse(nO)
           } catch {
-            DY[vY.slice(3)] = qY
+            RO[zO.slice(3)] = nO
           }
         } return {
-        KB: null !== (bY = oY.get("KB")) && void 0 !== bY ? bY : "smoke",
-        backend: eY,
-        renderer: KY,
-        width: GY(oY.get("w")),
-        height: GY(oY.get("h")),
-        FX: mY(oY.get("aa")),
-        freeRun: null !== (lY = mY(oY.get("freeRun"))) && void 0 !== lY && lY,
-        rigOverlay: null !== (HY = mY(oY.get("rigOverlay"))) && void 0 !== HY && HY,
-        meshWorkers: null !== (BY = GY(oY.get("meshWorkers"))) && void 0 !== BY ? BY : 1,
-        worldSeed: oY.get("worldSeed"),
-        worldCenter: AY(oY.get("worldCenter")),
-        worldDistance: LY(oY.get("worldDistance")),
-        storageOverrides: DY,
-        Cf: xY(oY),
-        packSeconds: fY(oY, "packSeconds", KY),
-        packSecondsPerFrame: CY(oY, KY),
-        sunDegreesPerFrame: ZY(oY.get("sunDegreesPerFrame")),
-        skyTime: vY(oY.get("skyTime")),
-        skyTimePerFrame: qY(oY),
-        skyCellsBench: null !== (pY = mY(oY.get("skyCellsBench"))) && void 0 !== pY && pY
+        TO: null !== (EO = gO.get("TO")) && void 0 !== EO ? EO : "smoke",
+        backend: UO,
+        renderer: DO,
+        width: KO(gO.get("w")),
+        height: KO(gO.get("h")),
+        dN: fO(gO.get("aa")),
+        freeRun: null !== (kO = fO(gO.get("freeRun"))) && void 0 !== kO && kO,
+        rigOverlay: null !== (LO = fO(gO.get("rigOverlay"))) && void 0 !== LO && LO,
+        meshWorkers: null !== (dO = KO(gO.get("meshWorkers"))) && void 0 !== dO ? dO : 1,
+        worldSeed: gO.get("worldSeed"),
+        worldCenter: cO(gO.get("worldCenter")),
+        worldDistance: FO(gO.get("worldDistance")),
+        storageOverrides: RO,
+        fV: bO(gO),
+        packSeconds: VO(gO, "packSeconds", DO),
+        packSecondsPerFrame: tO(gO, DO),
+        sunDegreesPerFrame: hO(gO.get("sunDegreesPerFrame")),
+        skyTime: zO(gO.get("skyTime")),
+        skyTimePerFrame: nO(gO),
+        skyCellsBench: null !== (QO = fO(gO.get("skyCellsBench"))) && void 0 !== QO && QO
       }
     }
 
-    function ZY(YY) {
-      if (null === YY) return null;
-      const QY = Number(YY);
-      if ("" === YY || !Number.isFinite(QY) || QY <= 0 || QY > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${YY}"`);
-      return QY
+    function hO(OO) {
+      if (null === OO) return null;
+      const yO = Number(OO);
+      if ("" === OO || !Number.isFinite(yO) || yO <= 0 || yO > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${OO}"`);
+      return yO
     }
 
-    function fY(YY, QY, bY) {
-      const lY = YY.get(QY);
-      if (null === lY) return null;
-      if ("lite" !== bY) throw new Error(`${QY}= needs renderer=lite: shader packs run on Lite only`);
-      const HY = Number(lY);
-      if ("" === lY || !Number.isFinite(HY) || HY < 0) throw new Error(`Expected ${QY}= in seconds, 0 or more, got "${lY}"`);
-      return HY
+    function VO(OO, yO, EO) {
+      const kO = OO.get(yO);
+      if (null === kO) return null;
+      if ("lite" !== EO) throw new Error(`${yO}= needs renderer=lite: shader packs run on Lite only`);
+      const LO = Number(kO);
+      if ("" === kO || !Number.isFinite(LO) || LO < 0) throw new Error(`Expected ${yO}= in seconds, 0 or more, got "${kO}"`);
+      return LO
     }
 
-    function CY(YY, QY) {
-      const bY = fY(YY, "packSecondsPerFrame", QY);
-      if (null !== bY && !YY.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
-      return bY
+    function tO(OO, yO) {
+      const EO = VO(OO, "packSecondsPerFrame", yO);
+      if (null !== EO && !OO.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return EO
     }
 
-    function oY(YY) {
-      if (!YY.has("shaderPackPreset")) return;
-      if (null === (0, BY.i)(YY)) throw new Error(`Unknown shaderPackPreset "${YY.get("shaderPackPreset")}" - use ${BY.e.join(", ")}`);
-      const QY = FY(YY);
-      if (YY.has("shaderPackUrl") || void 0 !== QY) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === QY ? "shaderPackUrl=" : `variants=${QY.trim()}`))
+    function gO(OO) {
+      if (!OO.has("shaderPackPreset")) return;
+      if (null === (0, dO.k)(OO)) throw new Error(`Unknown shaderPackPreset "${OO.get("shaderPackPreset")}" - use ${dO.c.join(", ")}`);
+      const yO = wO(OO);
+      if (OO.has("shaderPackUrl") || void 0 !== yO) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === yO ? "shaderPackUrl=" : `variants=${yO.trim()}`))
     }
 
-    function FY(YY) {
-      var QY;
-      return (null !== (QY = YY.get("variants")) && void 0 !== QY ? QY : "").split(",").find((YY => YY.trim().startsWith("liteShaderPack")))
+    function wO(OO) {
+      var yO;
+      return (null !== (yO = OO.get("variants")) && void 0 !== yO ? yO : "").split(",").find((OO => OO.trim().startsWith("liteShaderPack")))
     }
 
-    function xY(YY) {
-      var QY;
-      const bY = YY.get("shaderPackUrl"),
-        lY = null !== (QY = YY.get("shaderPackMode")) && void 0 !== QY ? QY : "strict";
-      if (null === bY) {
-        if (YY.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function bO(OO) {
+      var yO;
+      const EO = OO.get("shaderPackUrl"),
+        kO = null !== (yO = OO.get("shaderPackMode")) && void 0 !== yO ? yO : "strict";
+      if (null === EO) {
+        if (OO.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== YY.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(YY) {
-          return "strict" === YY || "allow" === YY
-        }(lY)) throw new Error(`Unknown shaderPackMode "${lY}" - use strict or allow`);
-      const HY = FY(YY);
-      if (void 0 !== HY) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${HY.trim()}`);
+      if ("lite" !== OO.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(OO) {
+          return "strict" === OO || "allow" === OO
+        }(kO)) throw new Error(`Unknown shaderPackMode "${kO}" - use strict or allow`);
+      const LO = wO(OO);
+      if (void 0 !== LO) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${LO.trim()}`);
       return {
-        url: bY,
-        mode: lY
+        url: EO,
+        mode: kO
       }
     }
-    const KY = [2, 10],
-      eY = [2, 3];
+    const DO = [2, 10],
+      UO = [2, 3];
 
-    function DY(YY, QY) {
-      var bY, lY, HY, vY;
-      const qY = QY.worldDistance;
-      if (null !== qY) {
-        if ("worldgen" !== YY.rZ.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${YY.name}'s world is ${YY.rZ.type}`);
-        const [QY, bY] = qY, [lY, HY] = KY, [vY, BY] = eY;
-        if (QY < lY || QY > HY || bY < vY || bY > BY) throw new Error(`worldDistance=${QY},${bY} is outside the client's clamp (horizontal ${lY}-${HY}, vertical ${vY}-${BY})`)
+    function RO(OO, yO) {
+      var EO, kO, LO, zO;
+      const nO = yO.worldDistance;
+      if (null !== nO) {
+        if ("worldgen" !== OO.Xh.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${OO.name}'s world is ${OO.Xh.type}`);
+        const [yO, EO] = nO, [kO, LO] = DO, [zO, dO] = UO;
+        if (yO < kO || yO > LO || EO < zO || EO > dO) throw new Error(`worldDistance=${yO},${EO} is outside the client's clamp (horizontal ${kO}-${LO}, vertical ${zO}-${dO})`)
       }
-      return "worldgen" !== YY.rZ.type || null === QY.worldSeed && null === QY.worldCenter && null === qY ? YY : {
-        ...YY,
-        rZ: {
-          ...YY.rZ,
-          seed: null !== (bY = QY.worldSeed) && void 0 !== bY ? bY : YY.rZ.seed,
-          center: null !== (lY = QY.worldCenter) && void 0 !== lY ? lY : YY.rZ.center,
-          horizontalDistance: null !== (HY = null === qY || void 0 === qY ? void 0 : qY[0]) && void 0 !== HY ? HY : YY.rZ.horizontalDistance,
-          verticalDistance: null !== (vY = null === qY || void 0 === qY ? void 0 : qY[1]) && void 0 !== vY ? vY : YY.rZ.verticalDistance
+      return "worldgen" !== OO.Xh.type || null === yO.worldSeed && null === yO.worldCenter && null === nO ? OO : {
+        ...OO,
+        Xh: {
+          ...OO.Xh,
+          seed: null !== (EO = yO.worldSeed) && void 0 !== EO ? EO : OO.Xh.seed,
+          center: null !== (kO = yO.worldCenter) && void 0 !== kO ? kO : OO.Xh.center,
+          horizontalDistance: null !== (LO = null === nO || void 0 === nO ? void 0 : nO[0]) && void 0 !== LO ? LO : OO.Xh.horizontalDistance,
+          verticalDistance: null !== (zO = null === nO || void 0 === nO ? void 0 : nO[1]) && void 0 !== zO ? zO : OO.Xh.verticalDistance
         }
       }
     }
 
-    function GY(YY) {
-      if (null === YY) return null;
-      const QY = Number(YY);
-      if (!Number.isInteger(QY) || QY <= 0) throw new Error(`Expected a positive integer, got "${YY}"`);
-      return QY
+    function KO(OO) {
+      if (null === OO) return null;
+      const yO = Number(OO);
+      if (!Number.isInteger(yO) || yO <= 0) throw new Error(`Expected a positive integer, got "${OO}"`);
+      return yO
     }
 
-    function AY(YY) {
-      if (null === YY) return null;
-      const QY = YY.split(",").map(Number);
-      if (3 !== QY.length || QY.some((YY => !Number.isFinite(YY)))) throw new Error(`Expected x,y,z, got "${YY}"`);
-      return [QY[0], QY[1], QY[2]]
+    function cO(OO) {
+      if (null === OO) return null;
+      const yO = OO.split(",").map(Number);
+      if (3 !== yO.length || yO.some((OO => !Number.isFinite(OO)))) throw new Error(`Expected x,y,z, got "${OO}"`);
+      return [yO[0], yO[1], yO[2]]
     }
 
-    function LY(YY) {
-      if (null === YY) return null;
-      const QY = YY.split(",").map(Number);
-      if (2 !== QY.length || QY.some((YY => !Number.isInteger(YY) || YY <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${YY}"`);
-      return [QY[0], QY[1]]
+    function FO(OO) {
+      if (null === OO) return null;
+      const yO = OO.split(",").map(Number);
+      if (2 !== yO.length || yO.some((OO => !Number.isInteger(OO) || OO <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${OO}"`);
+      return [yO[0], yO[1]]
     }
 
-    function mY(YY) {
-      return null === YY || "" === YY ? null : "0" !== YY && "false" !== YY
+    function fO(OO) {
+      return null === OO || "" === OO ? null : "0" !== OO && "false" !== OO
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

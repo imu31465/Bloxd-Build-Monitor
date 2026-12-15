@@ -1,54 +1,54 @@
 export const id = 208;
 export const ids = [208];
 export const modules = {
-  38244: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => vY,
-      e: () => HY
+  37946: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => zO,
+      g: () => LO
     });
-    var lY = bY(16);
+    var kO = EO(21);
 
-    function HY(YY, QY) {
-      return YY && !QY
+    function LO(OO, yO) {
+      return OO && !yO
     }
 
-    function vY() {
-      return HY(lY.d.get("isTouchScreen"), lY.d.get("clientEscMenuOptions").touchActionButtons)
+    function zO() {
+      return LO(kO.e.get("isTouchScreen"), kO.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  12052: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => HY,
-      h: () => qY,
-      i: () => BY,
-      j: () => VY
+  11812: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => LO,
+      g: () => nO,
+      k: () => dO,
+      l: () => BO
     });
-    var lY = bY(18);
-    const HY = "touchSprintChanged";
-    let vY = !0;
+    var kO = EO(24);
+    const LO = "touchSprintChanged";
+    let zO = !0;
 
-    function qY() {
-      return vY
+    function nO() {
+      return zO
     }
 
-    function BY(YY) {
-      YY !== vY && (vY = YY, lY.n.Rp(HY, YY))
+    function dO(OO) {
+      OO !== zO && (zO = OO, kO.l.Bh(LO, OO))
     }
 
-    function VY(YY, QY) {
-      return null !== YY && null !== QY && YY > QY
+    function BO(OO, yO) {
+      return null !== OO && null !== yO && OO > yO
     }
   },
-  44354: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => fY,
-      e: () => BY
+  44031: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => VO,
+      f: () => dO
     });
-    var lY = bY(12570),
-      HY = bY(12541),
-      vY = bY(446),
-      qY = bY(12619);
-    const BY = {
+    var kO = EO(12319),
+      LO = EO(12305),
+      zO = EO(404),
+      nO = EO(12363);
+    const dO = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -2987,52 +2987,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...VY("White"),
-      ...VY("Orange"),
-      ...VY("Magenta"),
-      ...VY("Light Blue"),
-      ...VY("Yellow"),
-      ...VY("Lime"),
-      ...VY("Pink"),
-      ...VY("Gray"),
-      ...VY("Light Gray"),
-      ...VY("Cyan"),
-      ...VY("Purple"),
-      ...VY("Blue"),
-      ...VY("Brown"),
-      ...VY("Green"),
-      ...VY("Red"),
-      ...VY("Black"),
-      ...VY("Draugr"),
-      ...VY("Skull"),
-      ...VY("Rainbow"),
-      ...yY("Sheep"),
-      ...yY("Cow"),
-      ...yY("Pig"),
-      ...yY("Horse"),
-      ...yY("Camel"),
-      ...yY("Wolf"),
-      ...yY("Deer"),
-      ...yY("Wildcat"),
-      ...pY("Radar"),
-      ...pY("Inactive Radar"),
-      ...pY("Active Radar"),
-      ...ZY("Magenta"),
-      ...ZY("Light Gray"),
-      ...ZY("Red"),
-      ...ZY("White"),
-      ...ZY("Orange"),
-      ...ZY("Light Blue"),
-      ...ZY("Yellow"),
-      ...ZY("Lime"),
-      ...ZY("Pink"),
-      ...ZY("Gray"),
-      ...ZY("Cyan"),
-      ...ZY("Purple"),
-      ...ZY("Blue"),
-      ...ZY("Brown"),
-      ...ZY("Green"),
-      ...ZY("Black"),
+      ...BO("White"),
+      ...BO("Orange"),
+      ...BO("Magenta"),
+      ...BO("Light Blue"),
+      ...BO("Yellow"),
+      ...BO("Lime"),
+      ...BO("Pink"),
+      ...BO("Gray"),
+      ...BO("Light Gray"),
+      ...BO("Cyan"),
+      ...BO("Purple"),
+      ...BO("Blue"),
+      ...BO("Brown"),
+      ...BO("Green"),
+      ...BO("Red"),
+      ...BO("Black"),
+      ...BO("Draugr"),
+      ...BO("Skull"),
+      ...BO("Rainbow"),
+      ...HO("Sheep"),
+      ...HO("Cow"),
+      ...HO("Pig"),
+      ...HO("Horse"),
+      ...HO("Camel"),
+      ...HO("Wolf"),
+      ...HO("Deer"),
+      ...HO("Wildcat"),
+      ...QO("Radar"),
+      ...QO("Inactive Radar"),
+      ...QO("Active Radar"),
+      ...hO("Magenta"),
+      ...hO("Light Gray"),
+      ...hO("Red"),
+      ...hO("White"),
+      ...hO("Orange"),
+      ...hO("Light Blue"),
+      ...hO("Yellow"),
+      ...hO("Lime"),
+      ...hO("Pink"),
+      ...hO("Gray"),
+      ...hO("Cyan"),
+      ...hO("Purple"),
+      ...hO("Blue"),
+      ...hO("Brown"),
+      ...hO("Green"),
+      ...hO("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3146,11 +3146,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const YY = "Lunite Auto Miner";
+        const OO = "Lunite Auto Miner";
         return {
-          [YY]: {
+          [OO]: {
             positions: [{
-              block: YY,
+              block: OO,
               x: 0,
               y: 0,
               z: 0
@@ -3176,9 +3176,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${YY}|meta|rot2`]: {
+          [`${OO}|meta|rot2`]: {
             positions: [{
-              block: `${YY}|meta|rot2`,
+              block: `${OO}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3204,9 +3204,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${YY}|meta|rot3`]: {
+          [`${OO}|meta|rot3`]: {
             positions: [{
-              block: `${YY}|meta|rot3`,
+              block: `${OO}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3232,9 +3232,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${YY}|meta|rot4`]: {
+          [`${OO}|meta|rot4`]: {
             positions: [{
-              block: `${YY}|meta|rot4`,
+              block: `${OO}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3263,74 +3263,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const YY = {
-            1: YY => ({
+        const OO = {
+            1: OO => ({
               x: 0,
-              z: YY
+              z: OO
             }),
-            2: YY => ({
-              x: YY,
+            2: OO => ({
+              x: OO,
               z: 0
             }),
-            3: YY => ({
+            3: OO => ({
               x: 0,
-              z: -YY
+              z: -OO
             }),
-            4: YY => ({
-              x: -YY,
+            4: OO => ({
+              x: -OO,
               z: 0
             })
           },
-          QY = {};
-        for (let bY = 1; bY <= 4; bY++) {
-          const HY = 1 === bY ? "" : `|meta|rot${bY}`;
-          QY[`${lY.c[0].block}${HY}`] = {
-            positions: lY.c.map((QY => {
+          yO = {};
+        for (let EO = 1; EO <= 4; EO++) {
+          const LO = 1 === EO ? "" : `|meta|rot${EO}`;
+          yO[`${kO.e[0].block}${LO}`] = {
+            positions: kO.e.map((yO => {
               let {
-                block: lY,
-                y: vY,
-                z: qY
-              } = QY;
+                block: kO,
+                y: zO,
+                z: nO
+              } = yO;
               return {
-                block: `${lY}${HY}`,
-                y: vY,
-                ...YY[bY](qY)
+                block: `${kO}${LO}`,
+                y: zO,
+                ...OO[EO](nO)
               }
             }))
           }
         }
-        return QY
+        return yO
       }(),
       ... function() {
-        const YY = {};
-        for (let QY = 1; QY <= lY.j; QY++) {
-          const bY = (0, lY.jc)(QY),
-            HY = lY.m[QY - 1],
-            vY = [{
-              block: bY,
+        const OO = {};
+        for (let yO = 1; yO <= kO.p; yO++) {
+          const EO = (0, kO.ic)(yO),
+            LO = kO.r[yO - 1],
+            zO = [{
+              block: EO,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const YY of lY.g)
-            for (let QY = 1; QY <= HY; QY++) {
-              if ("southwest" === YY && 1 === QY) continue;
+          for (const OO of kO.j)
+            for (let yO = 1; yO <= LO; yO++) {
+              if ("southwest" === OO && 1 === yO) continue;
               const {
-                x: bY,
-                z: HY
-              } = lY.h[YY];
-              vY.push({
-                block: (0, lY.gc)(YY, QY),
-                x: bY,
-                y: QY - 1,
-                z: HY
+                x: EO,
+                z: LO
+              } = kO.n[OO];
+              zO.push({
+                block: (0, kO.gc)(OO, yO),
+                x: EO,
+                y: yO - 1,
+                z: LO
               })
             }
-          YY[bY] = {
-            positions: vY
+          OO[EO] = {
+            positions: zO
           }
         }
-        return YY
+        return OO
       }(),
       "Solar Panel": {
         positions: [{
@@ -3425,24 +3425,24 @@ export const modules = {
         }]
       },
       ... function() {
-        const YY = {};
-        for (const QY in HY.f) {
+        const OO = {};
+        for (const yO in LO.h) {
           const {
-            model: bY,
-            meta: lY
-          } = HY.f[QY];
-          if ("door" === bY && !QY.includes("|") && !QY.startsWith("_") && QY === lY.rootName)
-            for (let HY = 1; HY <= 4; HY++)
-              for (const bY of [!1, !0]) {
-                const lY = (0, qY.k)(QY, HY, bY);
-                YY[lY] = {
+            model: EO,
+            meta: kO
+          } = LO.h[yO];
+          if ("door" === EO && !yO.includes("|") && !yO.startsWith("_") && yO === kO.rootName)
+            for (let LO = 1; LO <= 4; LO++)
+              for (const EO of [!1, !0]) {
+                const kO = (0, nO.g)(yO, LO, EO);
+                OO[kO] = {
                   positions: [{
-                    block: lY,
+                    block: kO,
                     x: 0,
                     y: 0,
                     z: 0
                   }, {
-                    block: (0, qY.k)(`_${QY} Top`, HY, bY),
+                    block: (0, nO.g)(`_${yO} Top`, LO, EO),
                     x: 0,
                     y: 1,
                     z: 0
@@ -3450,7 +3450,7 @@ export const modules = {
                 }
               }
         }
-        return YY
+        return OO
       }(),
       "Homestead Core": {
         positions: [{
@@ -3472,159 +3472,159 @@ export const modules = {
       }
     };
 
-    function VY(YY) {
+    function BO(OO) {
       return {
-        [`${YY} Banner`]: {
+        [`${OO} Banner`]: {
           positions: [{
-            block: `${YY} Banner`,
+            block: `${OO} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot1|bot`,
+            block: `_${OO} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot2|bot`]: {
+        [`${OO} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot2|bot`,
+            block: `${OO} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot2|bot`,
+            block: `_${OO} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot3|bot`]: {
+        [`${OO} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot3|bot`,
+            block: `${OO} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot3|bot`,
+            block: `_${OO} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot4|bot`]: {
+        [`${OO} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot4|bot`,
+            block: `${OO} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot4|bot`,
+            block: `_${OO} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot1|side`]: {
+        [`${OO} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot1|side`,
+            block: `${OO} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot1|side`,
+            block: `_${OO} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot2|side`]: {
+        [`${OO} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot2|side`,
+            block: `${OO} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot2|side`,
+            block: `_${OO} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot3|side`]: {
+        [`${OO} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot3|side`,
+            block: `${OO} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot3|side`,
+            block: `_${OO} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot4|side`]: {
+        [`${OO} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot4|side`,
+            block: `${OO} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot4|side`,
+            block: `_${OO} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot1|top`]: {
+        [`${OO} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot1|top`,
+            block: `${OO} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag`,
+            block: `_${OO} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot2|top`]: {
+        [`${OO} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot2|top`,
+            block: `${OO} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot2|top`,
+            block: `_${OO} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot3|top`]: {
+        [`${OO} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot3|top`,
+            block: `${OO} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot3|top`,
+            block: `_${OO} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${YY} Banner|meta|rot4|top`]: {
+        [`${OO} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${YY} Banner|meta|rot4|top`,
+            block: `${OO} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${YY} Banner Flag|meta|rot4|top`,
+            block: `_${OO} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3633,96 +3633,96 @@ export const modules = {
       }
     }
 
-    function yY(YY) {
-      const QY = (0, vY.$b)(YY);
+    function HO(OO) {
+      const yO = (0, zO.Jb)(OO);
       return {
-        [QY]: {
+        [yO]: {
           positions: [{
-            block: QY,
+            block: yO,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${QY} Top Left`,
+            block: `_${yO} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${QY} Top Right`,
+            block: `_${yO} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${QY} Bottom Right`,
+            block: `_${yO} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${QY}|meta|rot2`]: {
+        [`${yO}|meta|rot2`]: {
           positions: [{
-            block: `${QY}|meta|rot2`,
+            block: `${yO}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${QY} Top Left|meta|rot2`,
+            block: `_${yO} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${QY} Top Right|meta|rot2`,
+            block: `_${yO} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${QY} Bottom Right|meta|rot2`,
+            block: `_${yO} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${QY}|meta|rot3`]: {
+        [`${yO}|meta|rot3`]: {
           positions: [{
-            block: `${QY}|meta|rot3`,
+            block: `${yO}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${QY} Top Left|meta|rot3`,
+            block: `_${yO} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${QY} Top Right|meta|rot3`,
+            block: `_${yO} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${QY} Bottom Right|meta|rot3`,
+            block: `_${yO} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${QY}|meta|rot4`]: {
+        [`${yO}|meta|rot4`]: {
           positions: [{
-            block: `${QY}|meta|rot4`,
+            block: `${yO}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${QY} Top Left|meta|rot4`,
+            block: `_${yO} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${QY} Top Right|meta|rot4`,
+            block: `_${yO} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${QY} Bottom Right|meta|rot4`,
+            block: `_${yO} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3731,77 +3731,77 @@ export const modules = {
       }
     }
 
-    function pY(YY) {
-      const QY = `_${YY} Back`,
-        bY = `_${YY} Dish`;
+    function QO(OO) {
+      const yO = `_${OO} Back`,
+        EO = `_${OO} Dish`;
       return {
-        [YY]: {
+        [OO]: {
           positions: [{
-            block: YY,
+            block: OO,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: QY,
+            block: yO,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: bY,
+            block: EO,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${YY}|meta|rot2`]: {
+        [`${OO}|meta|rot2`]: {
           positions: [{
-            block: `${YY}|meta|rot2`,
+            block: `${OO}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${QY}|meta|rot2`,
+            block: `${yO}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${bY}|meta|rot2`,
+            block: `${EO}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${YY}|meta|rot3`]: {
+        [`${OO}|meta|rot3`]: {
           positions: [{
-            block: `${YY}|meta|rot3`,
+            block: `${OO}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${QY}|meta|rot3`,
+            block: `${yO}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${bY}|meta|rot3`,
+            block: `${EO}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${YY}|meta|rot4`]: {
+        [`${OO}|meta|rot4`]: {
           positions: [{
-            block: `${YY}|meta|rot4`,
+            block: `${OO}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${QY}|meta|rot4`,
+            block: `${yO}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${bY}|meta|rot4`,
+            block: `${EO}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3810,22 +3810,22 @@ export const modules = {
       }
     }
 
-    function ZY(YY) {
-      const QY = `Small ${YY} Pod`;
+    function hO(OO) {
+      const yO = `Small ${OO} Pod`;
       return {
-        [QY]: {
+        [yO]: {
           positions: [{
-            block: QY,
+            block: yO,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${YY} Pod Mid`,
+            block: `_Small ${OO} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${YY} Pod Top`,
+            block: `_Small ${OO} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3833,257 +3833,257 @@ export const modules = {
         }
       }
     }
-    for (const CY in BY) {
-      for (const YY of BY[CY].positions)
-        if (YY.id = HY.f[YY.block].id, CY === YY.block && (0 !== YY.x || 0 !== YY.y || 0 !== YY.z)) throw new Error(`Multiblock "${CY}" has main block "${YY.block}" at non-origin position (${YY.x}, ${YY.y}, ${YY.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      BY[HY.f[CY].id] = BY[CY]
+    for (const tO in dO) {
+      for (const OO of dO[tO].positions)
+        if (OO.id = LO.h[OO.block].id, tO === OO.block && (0 !== OO.x || 0 !== OO.y || 0 !== OO.z)) throw new Error(`Multiblock "${tO}" has main block "${OO.block}" at non-origin position (${OO.x}, ${OO.y}, ${OO.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      dO[LO.h[tO].id] = dO[tO]
     }
-    const fY = {};
-    for (const CY in BY)
+    const VO = {};
+    for (const tO in dO)
       for (const {
-          block: YY,
-          x: QY,
-          y: bY,
-          z: lY
+          block: OO,
+          x: yO,
+          y: EO,
+          z: kO
         }
-        of BY[CY].positions) {
-        const vY = {
-          mainMultiblock: CY,
-          compX: QY,
-          compY: bY,
-          compZ: lY
+        of dO[tO].positions) {
+        const zO = {
+          mainMultiblock: tO,
+          compX: yO,
+          compY: EO,
+          compZ: kO
         };
-        fY[YY] = vY, fY[HY.f[YY].id] = vY
+        VO[OO] = zO, VO[LO.h[OO].id] = zO
       }
   },
-  44512: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => VY,
-      g: () => BY
+  44172: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => BO,
+      d: () => dO
     });
-    var lY = bY(12541),
-      HY = bY(12602),
-      vY = bY(12609);
-    const qY = HY.r.map((YY => {
+    var kO = EO(12305),
+      LO = EO(12343),
+      zO = EO(12351);
+    const nO = LO.q.map((OO => {
       let {
-        dx: QY,
-        dz: bY
-      } = YY;
-      return [QY, 0, bY]
+        dx: yO,
+        dz: EO
+      } = OO;
+      return [yO, 0, EO]
     }));
 
-    function BY(YY) {
-      const QY = lY.f[YY];
-      return !!QY && YY !== lY.b && !QY.model && !QY.aZ && !1 !== QY.solid && !QY.TF
+    function dO(OO) {
+      const yO = kO.h[OO];
+      return !!yO && OO !== kO.c && !yO.model && !yO.kV && !1 !== yO.solid && !yO.Mw
     }
-    class VY {
-      constructor(YY) {
-        this.model = YY, this.reshapeOffsets = [...qY, [0, -1, 0]]
+    class BO {
+      constructor(OO) {
+        this.model = OO, this.reshapeOffsets = [...nO, [0, -1, 0]]
       }
-      handles(YY) {
-        const QY = lY.f[YY];
-        return (null === QY || void 0 === QY ? void 0 : QY.model) === this.model && void 0 !== QY.attachedTop
+      handles(OO) {
+        const yO = kO.h[OO];
+        return (null === yO || void 0 === yO ? void 0 : yO.model) === this.model && void 0 !== yO.attachedTop
       }
-      affects(YY) {
-        return this.handles(YY) || BY(YY) || (0, vY.s)(lY.f[YY])
+      affects(OO) {
+        return this.handles(OO) || dO(OO) || (0, zO.x)(kO.h[OO])
       }
-      shape(YY, QY, bY, qY, VY) {
-        let yY = this.handles(YY(QY, bY + 1, qY)) ? HY.l : 0;
-        return HY.r.forEach(((VY, pY) => {
+      shape(OO, yO, EO, nO, BO) {
+        let HO = this.handles(OO(yO, EO + 1, nO)) ? LO.k : 0;
+        return LO.q.forEach(((BO, QO) => {
           let {
-            dx: ZY,
-            dz: fY
-          } = VY;
-          const CY = YY(QY + ZY, bY, qY + fY);
-          (this.handles(CY) || BY(CY) || function(YY, QY) {
-            const bY = lY.f[YY];
-            return (0, vY.s)(bY) && (0, vY.m)(bY.meta.rot) === (0 !== HY.r[QY].dx)
-          }(CY, pY)) && (yY |= 1 << pY)
-        })), (0, lY.h)((0, HY.p)(lY.f[VY].meta.rootName, yY))
+            dx: hO,
+            dz: VO
+          } = BO;
+          const tO = OO(yO + hO, EO, nO + VO);
+          (this.handles(tO) || dO(tO) || function(OO, yO) {
+            const EO = kO.h[OO];
+            return (0, zO.x)(EO) && (0, zO.r)(EO.meta.rot) === (0 !== LO.q[yO].dx)
+          }(tO, QO)) && (HO |= 1 << QO)
+        })), (0, kO.j)((0, LO.l)(kO.h[BO].meta.rootName, HO))
       }
     }
   },
-  44491: (YY, QY, bY) => {
-    function lY(YY, QY) {
-      var bY;
-      QY || (QY = {});
-      const lY = null !== (bY = QY.customAttributes) && void 0 !== bY ? bY : {};
-      var HY, vY, qY;
-      "Gun" === (null === YY || void 0 === YY ? void 0 : YY.type) && (lY.shotsLeft = null !== (HY = null !== (vY = lY.shotsLeft) && void 0 !== vY ? vY : null === (qY = lY.gunStats) || void 0 === qY ? void 0 : qY.clipSize) && void 0 !== HY ? HY : YY.clipSize);
-      if (lY.enchantmentTier && (lY.enchantmentTier = lY.enchantmentTier.toString()), lY.enchantments)
-        for (const ZY in lY.enchantments) {
-          const YY = lY.enchantments[ZY];
-          if ("number" !== typeof YY) {
-            const QY = parseInt(YY);
-            isNaN(QY) || QY < 0 ? lY.enchantments[ZY] = void 0 : lY.enchantments[ZY] = QY > 1e9 ? 1e9 : QY
+  44149: (OO, yO, EO) => {
+    function kO(OO, yO) {
+      var EO;
+      yO || (yO = {});
+      const kO = null !== (EO = yO.customAttributes) && void 0 !== EO ? EO : {};
+      var LO, zO, nO;
+      "Gun" === (null === OO || void 0 === OO ? void 0 : OO.type) && (kO.shotsLeft = null !== (LO = null !== (zO = kO.shotsLeft) && void 0 !== zO ? zO : null === (nO = kO.gunStats) || void 0 === nO ? void 0 : nO.clipSize) && void 0 !== LO ? LO : OO.clipSize);
+      if (kO.enchantmentTier && (kO.enchantmentTier = kO.enchantmentTier.toString()), kO.enchantments)
+        for (const hO in kO.enchantments) {
+          const OO = kO.enchantments[hO];
+          if ("number" !== typeof OO) {
+            const yO = parseInt(OO);
+            isNaN(yO) || yO < 0 ? kO.enchantments[hO] = void 0 : kO.enchantments[hO] = yO > 1e9 ? 1e9 : yO
           }
         }
-      if (lY.enchantmentData)
-        for (const ZY in lY.enchantmentData) {
-          const YY = lY.enchantmentData[ZY];
-          if (!YY) continue;
-          if ("object" !== typeof YY) {
-            lY.enchantmentData[ZY] = void 0;
+      if (kO.enchantmentData)
+        for (const hO in kO.enchantmentData) {
+          const OO = kO.enchantmentData[hO];
+          if (!OO) continue;
+          if ("object" !== typeof OO) {
+            kO.enchantmentData[hO] = void 0;
             continue
           }
-          const QY = YY.icon,
-            bY = YY.description;
-          var BY, VY, yY, pY;
-          if ("string" !== typeof QY) lY.enchantmentData[ZY].icon = null !== (BY = null === QY || void 0 === QY || null === (VY = QY.toString) || void 0 === VY ? void 0 : VY.call(QY)) && void 0 !== BY ? BY : void 0;
-          if ("string" !== typeof bY) lY.enchantmentData[ZY].description = null !== (yY = null === bY || void 0 === bY || null === (pY = bY.toString) || void 0 === pY ? void 0 : pY.call(bY)) && void 0 !== yY ? yY : void 0
+          const yO = OO.icon,
+            EO = OO.description;
+          var dO, BO, HO, QO;
+          if ("string" !== typeof yO) kO.enchantmentData[hO].icon = null !== (dO = null === yO || void 0 === yO || null === (BO = yO.toString) || void 0 === BO ? void 0 : BO.call(yO)) && void 0 !== dO ? dO : void 0;
+          if ("string" !== typeof EO) kO.enchantmentData[hO].description = null !== (HO = null === EO || void 0 === EO || null === (QO = EO.toString) || void 0 === QO ? void 0 : QO.call(EO)) && void 0 !== HO ? HO : void 0
         }
-      return QY.customAttributes = lY, QY
+      return yO.customAttributes = kO, yO
     }
-    bY.d(QY, {
-      c: () => lY
+    EO.d(yO, {
+      e: () => kO
     })
   },
-  44509: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => LY,
-      i: () => VY,
-      j: () => mY
+  44168: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => FO,
+      h: () => BO,
+      k: () => fO
     });
-    var lY = bY(12541),
-      HY = bY(12582),
-      vY = bY(44512);
-    const qY = (0, lY.h)("Noticeboard"),
-      BY = (0, lY.h)("Standing Noticeboard|meta|rot4|lrud");
+    var kO = EO(12305),
+      LO = EO(12325),
+      zO = EO(44172);
+    const nO = (0, kO.j)("Noticeboard"),
+      dO = (0, kO.j)("Standing Noticeboard|meta|rot4|lrud");
 
-    function VY(YY) {
-      return qY <= YY && YY <= BY
+    function BO(OO) {
+      return nO <= OO && OO <= dO
     }
-    const yY = new Uint8Array(BY - qY + 1);
-    for (let PY = qY; PY <= BY; PY++) yY[PY - qY] = (0, HY.q)(lY.f[PY].meta.metaStr);
-    const pY = 64,
-      ZY = pY * pY,
-      [fY, CY, oY, FY] = [0, 1, 2, 3];
+    const HO = new Uint8Array(dO - nO + 1);
+    for (let GO = nO; GO <= dO; GO++) HO[GO - nO] = (0, LO.u)(kO.h[GO].meta.metaStr);
+    const QO = 64,
+      hO = QO * QO,
+      [VO, tO, gO, wO] = [0, 1, 2, 3];
 
-    function xY(YY) {
-      var QY, bY;
-      return "string" === typeof(null === YY || void 0 === YY || null === (QY = YY.persisted) || void 0 === QY || null === (bY = QY.shared) || void 0 === bY ? void 0 : bY.text)
-    }
-
-    function KY(YY, QY) {
-      let [bY, , lY] = QY;
-      const [vY, , qY] = HY.w[YY][CY];
-      return bY * vY + lY * qY
+    function bO(OO) {
+      var yO, EO;
+      return "string" === typeof(null === OO || void 0 === OO || null === (yO = OO.persisted) || void 0 === yO || null === (EO = yO.shared) || void 0 === EO ? void 0 : EO.text)
     }
 
-    function eY(YY, QY, bY) {
-      return bY[1] - QY[1] || KY(YY, QY) - KY(YY, bY)
+    function DO(OO, yO) {
+      let [EO, , kO] = yO;
+      const [zO, , nO] = LO.B[OO][tO];
+      return EO * zO + kO * nO
     }
 
-    function DY(YY, QY, bY, vY, BY) {
-      var VY;
-      let pY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : YY(QY[0], QY[1], QY[2]);
-      if (!(yY[pY - qY] & 1 << bY)) return null;
-      const [ZY, fY, CY] = HY.w[BY][bY], oY = [QY[0] + ZY, QY[1] + fY, QY[2] + CY], FY = YY(oY[0], oY[1], oY[2]), xY = null === (VY = lY.f[FY]) || void 0 === VY ? void 0 : VY.meta;
-      return (null === xY || void 0 === xY ? void 0 : xY.rootId) === vY && xY.rot === BY && yY[FY - qY] & 1 << (1 ^ bY) ? oY : null
+    function UO(OO, yO, EO) {
+      return EO[1] - yO[1] || DO(OO, yO) - DO(OO, EO)
     }
 
-    function GY(YY, QY, bY, vY) {
-      const qY = YY(QY, bY, vY);
-      if (!VY(qY)) return null;
+    function RO(OO, yO, EO, zO, dO) {
+      var BO;
+      let QO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : OO(yO[0], yO[1], yO[2]);
+      if (!(HO[QO - nO] & 1 << EO)) return null;
+      const [hO, VO, tO] = LO.B[dO][EO], gO = [yO[0] + hO, yO[1] + VO, yO[2] + tO], wO = OO(gO[0], gO[1], gO[2]), bO = null === (BO = kO.h[wO]) || void 0 === BO ? void 0 : BO.meta;
+      return (null === bO || void 0 === bO ? void 0 : bO.rootId) === zO && bO.rot === dO && HO[wO - nO] & 1 << (1 ^ EO) ? gO : null
+    }
+
+    function KO(OO, yO, EO, zO) {
+      const nO = OO(yO, EO, zO);
+      if (!BO(nO)) return null;
       const {
-        rootId: BY,
-        rot: yY
-      } = lY.f[qY].meta, ZY = (QY, bY) => {
-        let lY = QY,
-          HY = 1;
-        for (let vY = DY(YY, lY, bY, BY, yY); vY && HY < pY; vY = DY(YY, lY, bY, BY, yY)) lY = vY, HY++;
+        rootId: dO,
+        rot: HO
+      } = kO.h[nO].meta, hO = (yO, EO) => {
+        let kO = yO,
+          LO = 1;
+        for (let zO = RO(OO, kO, EO, dO, HO); zO && LO < QO; zO = RO(OO, kO, EO, dO, HO)) kO = zO, LO++;
         return {
-          end: lY,
-          cells: HY
+          end: kO,
+          cells: LO
         }
-      }, xY = ZY(ZY([QY, bY, vY], fY).end, oY).end, KY = ZY(xY, CY).cells, [eY, , GY] = HY.w[yY][CY];
-      let AY = 1;
-      YY: for (; AY < pY; AY++)
-        for (let QY = 0; QY < KY; QY++)
-          if (!DY(YY, [xY[0] + eY * QY, xY[1] - AY + 1, xY[2] + GY * QY], FY, BY, yY)) break YY;
+      }, bO = hO(hO([yO, EO, zO], VO).end, gO).end, DO = hO(bO, tO).cells, [UO, , KO] = LO.B[HO][tO];
+      let cO = 1;
+      OO: for (; cO < QO; cO++)
+        for (let yO = 0; yO < DO; yO++)
+          if (!RO(OO, [bO[0] + UO * yO, bO[1] - cO + 1, bO[2] + KO * yO], wO, dO, HO)) break OO;
       return {
-        anchor: xY,
-        rootId: BY,
-        rot: yY,
-        width: KY,
-        height: AY
+        anchor: bO,
+        rootId: dO,
+        rot: HO,
+        width: DO,
+        height: cO
       }
     }
 
-    function AY(YY, QY) {
-      for (const bY of function(YY) {
+    function cO(OO, yO) {
+      for (const EO of function(OO) {
           let {
-            anchor: QY,
-            rot: bY,
-            width: lY,
-            height: vY
-          } = YY;
-          const [qY, , BY] = HY.w[bY][CY], VY = [];
-          for (let HY = 0; HY < vY; HY++)
-            for (let YY = 0; YY < lY; YY++) VY.push([QY[0] + qY * YY, QY[1] - HY, QY[2] + BY * YY]);
-          return VY
-        }(YY))
-        if (xY(QY(bY[0], bY[1], bY[2]))) return bY;
+            anchor: yO,
+            rot: EO,
+            width: kO,
+            height: zO
+          } = OO;
+          const [nO, , dO] = LO.B[EO][tO], BO = [];
+          for (let LO = 0; LO < zO; LO++)
+            for (let OO = 0; OO < kO; OO++) BO.push([yO[0] + nO * OO, yO[1] - LO, yO[2] + dO * OO]);
+          return BO
+        }(OO))
+        if (bO(yO(EO[0], EO[1], EO[2]))) return EO;
       return null
     }
 
-    function LY(YY, QY, bY, HY, vY) {
-      const qY = YY(bY, HY, vY);
-      if (!VY(qY)) return null;
+    function FO(OO, yO, EO, LO, zO) {
+      const nO = OO(EO, LO, zO);
+      if (!BO(nO)) return null;
       const {
-        rootId: BY,
-        rot: yY
-      } = lY.f[qY].meta, pY = [
-        [bY, HY, vY]
-      ], fY = new Set([pY[0].join()]);
-      let CY = pY[0],
-        oY = null;
-      for (let lY = 0; lY < pY.length; lY++) {
-        const bY = pY[lY];
-        if (eY(yY, bY, CY) < 0 && (CY = bY), xY(QY(bY[0], bY[1], bY[2]))) {
-          const QY = GY(YY, bY[0], bY[1], bY[2]);
-          (!oY || eY(yY, QY.anchor, oY.anchor) < 0) && (oY = QY)
+        rootId: dO,
+        rot: HO
+      } = kO.h[nO].meta, QO = [
+        [EO, LO, zO]
+      ], VO = new Set([QO[0].join()]);
+      let tO = QO[0],
+        gO = null;
+      for (let kO = 0; kO < QO.length; kO++) {
+        const EO = QO[kO];
+        if (UO(HO, EO, tO) < 0 && (tO = EO), bO(yO(EO[0], EO[1], EO[2]))) {
+          const yO = KO(OO, EO[0], EO[1], EO[2]);
+          (!gO || UO(HO, yO.anchor, gO.anchor) < 0) && (gO = yO)
         }
-        for (let QY = 0; QY < 4 && pY.length < ZY; QY++) {
-          const lY = DY(YY, bY, QY, BY, yY);
-          lY && !fY.has(lY.join()) && (fY.add(lY.join()), pY.push(lY))
+        for (let yO = 0; yO < 4 && QO.length < hO; yO++) {
+          const kO = RO(OO, EO, yO, dO, HO);
+          kO && !VO.has(kO.join()) && (VO.add(kO.join()), QO.push(kO))
         }
       }
-      return oY ??= GY(YY, CY[0], CY[1], CY[2]), {
-        cells: pY,
-        topLeft: CY,
-        rect: oY,
-        textCell: AY(oY, QY)
+      return gO ??= KO(OO, tO[0], tO[1], tO[2]), {
+        cells: QO,
+        topLeft: tO,
+        rect: gO,
+        textCell: cO(gO, yO)
       }
     }
 
-    function mY(YY, QY, bY, qY, BY) {
-      if (null !== bY && VY(bY)) {
+    function fO(OO, yO, EO, nO, dO) {
+      if (null !== EO && BO(EO)) {
         const {
-          rootName: YY,
-          rot: QY
-        } = lY.f[bY].meta;
-        if (HY.w[QY].some((YY => {
-            let [QY, bY, lY] = YY;
-            return QY === qY[0] && bY === qY[1] && lY === qY[2]
+          rootName: OO,
+          rot: yO
+        } = kO.h[EO].meta;
+        if (LO.B[yO].some((OO => {
+            let [yO, EO, kO] = OO;
+            return yO === nO[0] && EO === nO[1] && kO === nO[2]
           }))) return {
-          root: YY,
-          rot: QY
+          root: OO,
+          rot: yO
         }
       }
-      const [yY, pY] = HY.n[BY], ZY = YY(QY[0] - yY, QY[1], QY[2] - pY);
+      const [HO, QO] = LO.o[dO], hO = OO(yO[0] - HO, yO[1], yO[2] - QO);
       return {
-        root: (0, vY.g)(ZY) ? HY.C : HY.z,
-        rot: BY
+        root: (0, zO.d)(hO) ? LO.F : LO.D,
+        rot: dO
       }
     }
   },
-  44506: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY
+  44161: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => kO
     });
-    const lY = {
-      kB: 1,
+    const kO = {
+      wB: 1,
       fluidDrag: -1,
       fluidDragHorizontal: -1,
       fluidDragVertical: -1,
@@ -4122,20 +4122,20 @@ export const modules = {
       airborneFallSpeedLimit: null
     }
   },
-  44500: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => NY,
-      h: () => tY,
-      k: () => iY,
-      n: () => XY,
-      q: () => WY
+  44158: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => IO,
+      f: () => qO,
+      h: () => iO,
+      k: () => rO,
+      n: () => uO
     });
-    var lY = bY(9232),
-      HY = bY(12541),
-      vY = bY(44506),
-      qY = bY(446);
-    const BY = {
-        kB: .25,
+    var kO = EO(8955),
+      LO = EO(12305),
+      zO = EO(44161),
+      nO = EO(404);
+    const dO = {
+        wB: .25,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4145,7 +4145,7 @@ export const modules = {
         canRun: !1,
         jumpMultiplier: 0,
         canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(qY.xc.map((YY => [YY, !0]))),
+        canAutoStepByBlock: Object.fromEntries(nO.fc.map((OO => [OO, !0]))),
         pose: "sitting",
         effect: {
           name: "Boating",
@@ -4154,21 +4154,21 @@ export const modules = {
         speedMultiplier: .25,
         fluidSpeedMultiplier: 40,
         airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(qY.xc.map((YY => [YY, 40]))),
+        speedMultiplierByBlock: Object.fromEntries(nO.fc.map((OO => [OO, 40]))),
         movementForceMultiplier: .03,
         maxPushDistance: 7.3,
         standingFriction: .4,
         disableFootstepSounds: !0
       },
-      VY = {
-        [lY.i.WOOD]: {},
-        [lY.i.OBSIDIAN]: {
+      BO = {
+        [kO.f.WOOD]: {},
+        [kO.f.OBSIDIAN]: {
           effect: {
             name: "Boating",
             icon: "Obsidian Boating"
           }
         },
-        [lY.i.SPEED]: {
+        [kO.f.SPEED]: {
           fluidSpeedMultiplier: 60,
           airSpeedMultiplier: 56,
           movementForceMultiplier: .07,
@@ -4187,14 +4187,14 @@ export const modules = {
           }
         }
       },
-      yY = {
+      HO = {
         turnRate: 3,
         corneringSpeedDamping: .25,
         gripStrength: 10,
         gripInFluid: !1
       },
-      pY = {
-        kB: 2.5,
+      QO = {
+        wB: 2.5,
         fluidDrag: 1,
         fluidDragHorizontal: 1,
         fluidDragVertical: 0,
@@ -4217,15 +4217,15 @@ export const modules = {
         standingFriction: 2,
         disableFootstepSounds: !0,
         horizontalBounciness: .6,
-        steering: yY
+        steering: HO
       },
-      ZY = {
-        ...yY,
+      hO = {
+        ...HO,
         gripStrength: 5,
         turnRate: 2.2
       },
-      fY = {
-        kB: 3,
+      VO = {
+        wB: 3,
         gravityMultiplier: 4,
         jumpMultiplier: 3,
         speedMultiplier: 10,
@@ -4237,7 +4237,7 @@ export const modules = {
         },
         horizontalBounciness: .3,
         verticalBounciness: .4,
-        steering: ZY,
+        steering: hO,
         minVerticalSpeedToBounce: 2,
         verticalImpactCameraShake: {
           minSpeed: 4,
@@ -4247,27 +4247,27 @@ export const modules = {
         }
       };
 
-    function CY(YY, QY) {
+    function tO(OO, yO) {
       return {
-        ...fY,
-        speedMultiplier: QY,
+        ...VO,
+        speedMultiplier: yO,
         fluidSpeedMultiplier: .02,
         effect: {
           name: "Driving",
-          icon: YY
+          icon: OO
         },
         horizontalBounciness: 0,
         steering: {
-          ...ZY,
+          ...hO,
           turnRate: 1.65
         }
       }
     }
-    const oY = {
-      [lY.k.KART]: {},
-      [lY.k.OFF_ROADER]: fY,
-      [lY.k.CAR]: {
-        kB: 2.75,
+    const gO = {
+      [kO.h.KART]: {},
+      [kO.h.OFF_ROADER]: VO,
+      [kO.h.CAR]: {
+        wB: 2.75,
         gravityMultiplier: 3.5,
         jumpMultiplier: 2.625,
         speedMultiplier: 11,
@@ -4279,7 +4279,7 @@ export const modules = {
         },
         horizontalBounciness: .45,
         steering: {
-          ...yY,
+          ...HO,
           gripStrength: 7.5,
           turnRate: 2.6
         },
@@ -4290,14 +4290,14 @@ export const modules = {
           maxIntensity: .25,
           durationMs: 250
         },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((YY => [YY, .6])))
+        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((OO => [OO, .6])))
       },
-      [lY.k.GOLD_MINING_DRILL]: CY("Gold Mining Drill", 5),
-      [lY.k.IRON_MINING_DRILL]: CY("Iron Mining Drill", 4),
-      [lY.k.DIAMOND_MINING_DRILL]: CY("Diamond Mining Drill", 6),
-      [lY.k.MOONSTONE_MINING_DRILL]: CY("Moonstone Mining Drill", 7),
-      [lY.k.ARMORED_CAR]: {
-        kB: 4.5,
+      [kO.h.GOLD_MINING_DRILL]: tO("Gold Mining Drill", 5),
+      [kO.h.IRON_MINING_DRILL]: tO("Iron Mining Drill", 4),
+      [kO.h.DIAMOND_MINING_DRILL]: tO("Diamond Mining Drill", 6),
+      [kO.h.MOONSTONE_MINING_DRILL]: tO("Moonstone Mining Drill", 7),
+      [kO.h.ARMORED_CAR]: {
+        wB: 4.5,
         gravityMultiplier: 4,
         jumpMultiplier: 2.5,
         speedMultiplier: 9,
@@ -4311,7 +4311,7 @@ export const modules = {
         horizontalBounciness: .15,
         verticalBounciness: .15,
         steering: {
-          ...yY,
+          ...HO,
           gripStrength: 6,
           turnRate: 1.6,
           corneringSpeedDamping: .35
@@ -4326,10 +4326,10 @@ export const modules = {
       }
     };
 
-    function FY(YY) {
+    function wO(OO) {
       return {
         model: "cameraDirection",
-        maxSpeed: YY,
+        maxSpeed: OO,
         minSpeed: .5,
         pitchAcceleration: .0125,
         friction: 0,
@@ -4338,7 +4338,7 @@ export const modules = {
         excessVelocityBleedPerTick: .5
       }
     }
-    const xY = {
+    const bO = {
         gravityMultiplier: 0,
         width: .5,
         height: 1.4,
@@ -4350,30 +4350,30 @@ export const modules = {
           icon: "Gliding"
         },
         airborneMode: {
-          activeMovementType: lY.q.GLIDING,
+          activeMovementType: kO.o.GLIDING,
           durationMs: null,
           exitsVehicleOnEnd: !1
         },
-        airborneMovement: FY(13)
+        airborneMovement: wO(13)
       },
-      KY = {
-        [lY.n.WOOD]: {},
-        [lY.n.IRON]: {
-          airborneMovement: FY(17)
+      DO = {
+        [kO.l.WOOD]: {},
+        [kO.l.IRON]: {
+          airborneMovement: wO(17)
         },
-        [lY.n.GOLD]: {
-          airborneMovement: FY(21)
+        [kO.l.GOLD]: {
+          airborneMovement: wO(21)
         },
-        [lY.n.DIAMOND]: {
-          airborneMovement: FY(25)
+        [kO.l.DIAMOND]: {
+          airborneMovement: wO(25)
         }
       },
-      eY = {
+      UO = {
         gravityMultiplier: 0,
         upwardImpulseOnUse: 20,
-        ...GY("Red"),
+        ...KO("Red"),
         airborneMode: {
-          activeMovementType: lY.q.FLOATING,
+          activeMovementType: kO.o.FLOATING,
           durationMs: 16e3,
           exitsVehicleOnEnd: !0
         },
@@ -4386,149 +4386,149 @@ export const modules = {
           compensateGravity: !0
         }
       },
-      DY = {
-        [lY.e.YELLOW]: GY("Yellow"),
-        [lY.e.WHITE]: GY("White"),
-        [lY.e.RED]: GY("Red"),
-        [lY.e.PURPLE]: GY("Purple"),
-        [lY.e.PINK]: GY("Pink"),
-        [lY.e.ORANGE]: GY("Orange"),
-        [lY.e.MAGENTA]: GY("Magenta"),
-        [lY.e.LIME]: GY("Lime"),
-        [lY.e.LIGHT_GRAY]: GY("Light Gray"),
-        [lY.e.LIGHT_BLUE]: GY("Light Blue"),
-        [lY.e.GREEN]: GY("Green"),
-        [lY.e.GRAY]: GY("Gray"),
-        [lY.e.CYAN]: GY("Cyan"),
-        [lY.e.BROWN]: GY("Brown"),
-        [lY.e.BLUE]: GY("Blue"),
-        [lY.e.BLACK]: GY("Black")
+      RO = {
+        [kO.e.YELLOW]: KO("Yellow"),
+        [kO.e.WHITE]: KO("White"),
+        [kO.e.RED]: KO("Red"),
+        [kO.e.PURPLE]: KO("Purple"),
+        [kO.e.PINK]: KO("Pink"),
+        [kO.e.ORANGE]: KO("Orange"),
+        [kO.e.MAGENTA]: KO("Magenta"),
+        [kO.e.LIME]: KO("Lime"),
+        [kO.e.LIGHT_GRAY]: KO("Light Gray"),
+        [kO.e.LIGHT_BLUE]: KO("Light Blue"),
+        [kO.e.GREEN]: KO("Green"),
+        [kO.e.GRAY]: KO("Gray"),
+        [kO.e.CYAN]: KO("Cyan"),
+        [kO.e.BROWN]: KO("Brown"),
+        [kO.e.BLUE]: KO("Blue"),
+        [kO.e.BLACK]: KO("Black")
       };
 
-    function GY(YY) {
+    function KO(OO) {
       return {
         effect: {
           name: "Floating",
-          icon: `${YY} Balloon`,
+          icon: `${OO} Balloon`,
           duration: 16e3
         }
       }
     }
-    const AY = {
-      [lY.v.ROTATION_1]: {
+    const cO = {
+      [kO.u.ROTATION_1]: {
         fixedHeading: 0
       },
-      [lY.v.ROTATION_2]: {
+      [kO.u.ROTATION_2]: {
         fixedHeading: Math.PI / 2
       },
-      [lY.v.ROTATION_3]: {
+      [kO.u.ROTATION_3]: {
         fixedHeading: Math.PI
       },
-      [lY.v.ROTATION_4]: {
+      [kO.u.ROTATION_4]: {
         fixedHeading: -Math.PI / 2
       }
     };
-    var LY = function(YY) {
-      return YY[YY.Unset = 0] = "Unset", YY[YY.Off = 1] = "Off", YY[YY.On = 2] = "On", YY
-    }(LY || {});
-    class mY {
-      constructor(YY, QY) {
+    var FO = function(OO) {
+      return OO[OO.Unset = 0] = "Unset", OO[OO.Off = 1] = "Off", OO[OO.On = 2] = "On", OO
+    }(FO || {});
+    class fO {
+      constructor(OO, yO) {
         this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...vY.d,
-          ...YY
+          ...zO.d,
+          ...OO
         };
-        const bY = {};
-        for (const vY in QY) {
-          const YY = Number(vY);
-          bY[YY] = {
+        const EO = {};
+        for (const zO in yO) {
+          const OO = Number(zO);
+          EO[OO] = {
             ...this.baseSettings,
-            ...QY[YY]
+            ...yO[OO]
           }
         }
         this.tierSettings = {
-          ...bY
+          ...EO
         };
-        const lY = {},
-          HY = {};
-        for (const vY in this.baseSettings) {
-          const YY = this.baseSettings[vY];
-          if ("number" !== typeof YY) continue;
-          let QY = YY,
-            bY = YY;
-          for (const lY in this.tierSettings) {
-            const YY = this.tierSettings[lY][vY];
-            "number" === typeof YY && (YY > bY && (bY = YY), YY < QY && (QY = YY))
+        const kO = {},
+          LO = {};
+        for (const zO in this.baseSettings) {
+          const OO = this.baseSettings[zO];
+          if ("number" !== typeof OO) continue;
+          let yO = OO,
+            EO = OO;
+          for (const kO in this.tierSettings) {
+            const OO = this.tierSettings[kO][zO];
+            "number" === typeof OO && (OO > EO && (EO = OO), OO < yO && (yO = OO))
           }
-          lY[vY] = QY, HY[vY] = bY
+          kO[zO] = yO, LO[zO] = EO
         }
         this.minSettings = {
-          ...lY
+          ...kO
         }, this.maxSettings = {
-          ...HY
+          ...LO
         };
-        const qY = this.buildTierLookups((YY => YY.speedMultiplierByBlock), PY),
-          BY = this.buildTierLookups((YY => YY.canAutoStepByBlock), rY);
+        const nO = this.buildTierLookups((OO => OO.speedMultiplierByBlock), GO),
+          dO = this.buildTierLookups((OO => OO.canAutoStepByBlock), ZO);
         this.baseBlockLookups = {
-          speedMultiplier: qY.base,
-          canAutoStep: BY.base
+          speedMultiplier: nO.base,
+          canAutoStep: dO.base
         };
-        const VY = {};
-        for (const vY in this.tierSettings) {
-          const YY = Number(vY);
-          VY[YY] = {
-            speedMultiplier: qY.tiers[YY],
-            canAutoStep: BY.tiers[YY]
+        const BO = {};
+        for (const zO in this.tierSettings) {
+          const OO = Number(zO);
+          BO[OO] = {
+            speedMultiplier: nO.tiers[OO],
+            canAutoStep: dO.tiers[OO]
           }
         }
-        this.tierBlockLookups = VY
+        this.tierBlockLookups = BO
       }
-      getAllSettingsForTier(YY) {
-        return null === YY ? this.baseSettings : this.tierSettings[YY]
+      getAllSettingsForTier(OO) {
+        return null === OO ? this.baseSettings : this.tierSettings[OO]
       }
-      getBlockLookupsForTier(YY) {
-        return null === YY ? this.baseBlockLookups : this.tierBlockLookups[YY]
+      getBlockLookupsForTier(OO) {
+        return null === OO ? this.baseBlockLookups : this.tierBlockLookups[OO]
       }
-      getMinSetting(YY) {
-        return this.minSettings[YY]
+      getMinSetting(OO) {
+        return this.minSettings[OO]
       }
-      getMaxSetting(YY) {
-        return this.maxSettings[YY]
+      getMaxSetting(OO) {
+        return this.maxSettings[OO]
       }
-      buildTierLookups(YY, QY) {
-        const bY = YY(this.baseSettings),
-          lY = QY(bY),
-          HY = {};
-        for (const vY in this.tierSettings) {
-          const qY = Number(vY),
-            BY = YY(this.tierSettings[qY]);
-          HY[qY] = BY === bY ? lY : QY(BY)
+      buildTierLookups(OO, yO) {
+        const EO = OO(this.baseSettings),
+          kO = yO(EO),
+          LO = {};
+        for (const zO in this.tierSettings) {
+          const nO = Number(zO),
+            dO = OO(this.tierSettings[nO]);
+          LO[nO] = dO === EO ? kO : yO(dO)
         }
         return {
-          base: lY,
-          tiers: HY
+          base: kO,
+          tiers: LO
         }
       }
     }
 
-    function PY(YY) {
-      return (0, qY.Dc)(YY) ? null : (0, qY.X)(HY.k, (QY => {
-        var bY;
-        return null !== (bY = YY[(0, HY.e)(QY)]) && void 0 !== bY ? bY : 1
+    function GO(OO) {
+      return (0, nO.jc)(OO) ? null : (0, nO.R)(LO.n, (yO => {
+        var EO;
+        return null !== (EO = OO[(0, LO.g)(yO)]) && void 0 !== EO ? EO : 1
       }), Float64Array)
     }
 
-    function rY(YY) {
-      return (0, qY.Dc)(YY) ? null : (0, qY.X)(HY.k, (QY => {
-        const bY = YY[(0, HY.e)(QY)];
-        return void 0 === bY ? LY.Unset : bY ? LY.On : LY.Off
+    function ZO(OO) {
+      return (0, nO.jc)(OO) ? null : (0, nO.R)(LO.n, (yO => {
+        const EO = OO[(0, LO.g)(yO)];
+        return void 0 === EO ? FO.Unset : EO ? FO.On : FO.Off
       }), Uint8Array)
     }
-    const jY = {
-      [lY.r.DEFAULT]: new mY(vY.d, {}),
-      [lY.r.BOAT]: new mY(BY, VY),
-      [lY.r.GLIDER]: new mY(xY, KY),
-      [lY.r.BALLOON]: new mY(eY, DY),
-      [lY.r.SLEEPING]: new mY({
+    const vO = {
+      [kO.s.DEFAULT]: new fO(zO.d, {}),
+      [kO.s.BOAT]: new fO(dO, BO),
+      [kO.s.GLIDER]: new fO(bO, DO),
+      [kO.s.BALLOON]: new fO(UO, RO),
+      [kO.s.SLEEPING]: new fO({
         canRun: !1,
         jumpMultiplier: 0,
         speedMultiplier: 0,
@@ -4539,9 +4539,9 @@ export const modules = {
         },
         movementForceMultiplier: 0,
         disableBaseMovement: !0
-      }, AY),
-      [lY.r.RIDING_MOB]: new mY({
-        kB: 1,
+      }, cO),
+      [kO.s.RIDING_MOB]: new fO({
+        wB: 1,
         fluidDrag: 4,
         gravityMultiplier: 6,
         canRun: !0,
@@ -4556,9 +4556,9 @@ export const modules = {
         speedMultiplier: 2.25,
         movementForceMultiplier: .9
       }, {}),
-      [lY.r.CAR]: new mY(pY, oY),
-      [lY.r.HOVERCRAFT]: new mY({
-        kB: .5,
+      [kO.s.CAR]: new fO(QO, gO),
+      [kO.s.HOVERCRAFT]: new fO({
+        wB: .5,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4581,19 +4581,19 @@ export const modules = {
         disableFootstepSounds: !0
       }, {})
     };
-    const cY = (0, HY.h)("Water"),
-      hY = (0, HY.h)("Lava"),
-      wY = (0, HY.h)("Air"),
-      dY = {
+    const JO = (0, LO.j)("Water"),
+      pO = (0, LO.j)("Lava"),
+      mO = (0, LO.j)("Air"),
+      jO = {
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.KART
+          type: kO.s.CAR,
+          tier: kO.h.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      gY = {
+      sO = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4603,12 +4603,12 @@ export const modules = {
         }]
       };
 
-    function zY(YY, QY, bY) {
+    function oO(OO, yO, EO) {
       return {
-        meshItemName: `INTERNAL_MESH_${YY}`,
+        meshItemName: `INTERNAL_MESH_${OO}`,
         physicsState: {
-          type: lY.r.CAR,
-          tier: QY
+          type: kO.s.CAR,
+          tier: yO
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4620,47 +4620,47 @@ export const modules = {
         settings: {
           effect: {
             name: "Driving",
-            icon: YY
+            icon: OO
           },
-          ...bY
+          ...EO
         }
       }
     }
-    const iY = {
+    const iO = {
       Boat: {
         meshItemName: "INTERNAL_MESH_Boat",
         physicsState: {
-          type: lY.r.BOAT,
-          tier: lY.i.WOOD
+          type: kO.s.BOAT,
+          tier: kO.f.WOOD
         },
-        validBlockIds: [cY, hY],
+        validBlockIds: [JO, pO],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       "Obsidian Boat": {
         meshItemName: "INTERNAL_MESH_Obsidian Boat",
         physicsState: {
-          type: lY.r.BOAT,
-          tier: lY.i.OBSIDIAN
+          type: kO.s.BOAT,
+          tier: kO.f.OBSIDIAN
         },
-        validBlockIds: [cY, hY],
+        validBlockIds: [JO, pO],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       Speedboat: {
         meshItemName: "INTERNAL_MESH_Speedboat",
         physicsState: {
-          type: lY.r.BOAT,
-          tier: lY.i.SPEED
+          type: kO.s.BOAT,
+          tier: kO.f.SPEED
         },
-        validBlockIds: [cY],
+        validBlockIds: [JO],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       Hovercraft: {
         meshItemName: "INTERNAL_MESH_Hovercraft",
         physicsState: {
-          type: lY.r.HOVERCRAFT,
+          type: kO.s.HOVERCRAFT,
           tier: null
         },
         validBlockIds: "solidBlocksOrFluid",
@@ -4668,74 +4668,74 @@ export const modules = {
         placeSound: null
       },
       "Yellow Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Yellow Kart"
       },
       "White Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_White Kart"
       },
       "Red Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Red Kart"
       },
       "Purple Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Purple Kart"
       },
       "Pink Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Pink Kart"
       },
       "Orange Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Orange Kart"
       },
       "Magenta Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Magenta Kart"
       },
       "Lime Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Lime Kart"
       },
       "Light Gray Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Light Gray Kart"
       },
       "Light Blue Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Light Blue Kart"
       },
       "Green Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Green Kart"
       },
       "Gray Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Gray Kart"
       },
       "Cyan Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Cyan Kart"
       },
       "Brown Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Brown Kart"
       },
       "Blue Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Blue Kart"
       },
       "Black Kart": {
-        ...dY,
+        ...jO,
         meshItemName: "INTERNAL_MESH_Black Kart"
       },
       "Off Roader": {
         meshItemName: "INTERNAL_MESH_Off Roader",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.OFF_ROADER
+          type: kO.s.CAR,
+          tier: kO.h.OFF_ROADER
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4749,42 +4749,42 @@ export const modules = {
         }]
       },
       "Gold Mining Drill": {
-        ...gY,
+        ...sO,
         meshItemName: "INTERNAL_MESH_Gold Mining Drill",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.GOLD_MINING_DRILL
+          type: kO.s.CAR,
+          tier: kO.h.GOLD_MINING_DRILL
         }
       },
       "Iron Mining Drill": {
-        ...gY,
+        ...sO,
         meshItemName: "INTERNAL_MESH_Iron Mining Drill",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.IRON_MINING_DRILL
+          type: kO.s.CAR,
+          tier: kO.h.IRON_MINING_DRILL
         }
       },
       "Diamond Mining Drill": {
-        ...gY,
+        ...sO,
         meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.DIAMOND_MINING_DRILL
+          type: kO.s.CAR,
+          tier: kO.h.DIAMOND_MINING_DRILL
         }
       },
       "Moonstone Mining Drill": {
-        ...gY,
+        ...sO,
         meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.MOONSTONE_MINING_DRILL
+          type: kO.s.CAR,
+          tier: kO.h.MOONSTONE_MINING_DRILL
         }
       },
       "Armored Car": {
         meshItemName: "INTERNAL_MESH_Armored Car",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.ARMORED_CAR
+          type: kO.s.CAR,
+          tier: kO.h.ARMORED_CAR
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4800,27 +4800,27 @@ export const modules = {
       "Light Blue Car": {
         meshItemName: "INTERNAL_MESH_Car",
         physicsState: {
-          type: lY.r.CAR,
-          tier: lY.k.CAR
+          type: kO.s.CAR,
+          tier: kO.h.CAR
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      "City Mini": zY("City Mini", lY.k.CAR),
-      "Muscle Car": zY("Muscle Car", lY.k.CAR),
-      "Police Car": zY("Police Car", lY.k.CAR),
-      "F1 Racer": zY("F1 Racer", lY.k.KART),
-      Truck: zY("Truck", lY.k.ARMORED_CAR),
-      "Monster Truck": zY("Monster Truck", lY.k.OFF_ROADER),
+      "City Mini": oO("City Mini", kO.h.CAR),
+      "Muscle Car": oO("Muscle Car", kO.h.CAR),
+      "Police Car": oO("Police Car", kO.h.CAR),
+      "F1 Racer": oO("F1 Racer", kO.h.KART),
+      Truck: oO("Truck", kO.h.ARMORED_CAR),
+      "Monster Truck": oO("Monster Truck", kO.h.OFF_ROADER),
       "Amphibious Buggy": {
-        ...zY("Amphibious Buggy", lY.k.OFF_ROADER, {
-          kB: .5,
+        ...oO("Amphibious Buggy", kO.h.OFF_ROADER, {
+          wB: .5,
           fluidDragVertical: 2,
           fluidDragHorizontal: .5,
           fluidSpeedMultiplier: .6,
           steering: {
-            ...(uY = lY.r.CAR, OY = lY.k.OFF_ROADER, jY[uY].getAllSettingsForTier(OY)).steering,
+            ...(lO = kO.s.CAR, TO = kO.h.OFF_ROADER, vO[lO].getAllSettingsForTier(TO)).steering,
             gripInFluid: !0
           }
         }),
@@ -4830,218 +4830,218 @@ export const modules = {
           height: 1.2
         }
       },
-      Motorcycle: zY("Motorcycle", lY.k.KART)
+      Motorcycle: oO("Motorcycle", kO.h.KART)
     };
-    var uY, OY;
-    const WY = Object.values(iY).map((YY => YY.meshItemName));
+    var lO, TO;
+    const uO = Object.values(iO).map((OO => OO.meshItemName));
 
-    function tY(YY, QY) {
-      const bY = YY.validBlockIds;
-      if (Array.isArray(bY)) return bY.includes(QY);
-      if (QY === wY) return !1;
-      if ("solidBlocks" === bY) return !0 !== HY.f[QY].aZ;
-      if ("solidBlocksOrFluid" === bY) return !0;
-      throw new Error(`Unsupported validBlockIds for ${QY}: ${JSON.stringify(bY)}`)
+    function qO(OO, yO) {
+      const EO = OO.validBlockIds;
+      if (Array.isArray(EO)) return EO.includes(yO);
+      if (yO === mO) return !1;
+      if ("solidBlocks" === EO) return !0 !== LO.h[yO].kV;
+      if ("solidBlocksOrFluid" === EO) return !0;
+      throw new Error(`Unsupported validBlockIds for ${yO}: ${JSON.stringify(EO)}`)
     }
-    const EY = {
+    const xO = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      UY = {
+      NO = {
         "Yellow Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.YELLOW
+            type: kO.s.BALLOON,
+            tier: kO.e.YELLOW
           }
         },
         "White Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.WHITE
+            type: kO.s.BALLOON,
+            tier: kO.e.WHITE
           }
         },
         "Red Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.RED
+            type: kO.s.BALLOON,
+            tier: kO.e.RED
           }
         },
         "Purple Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.PURPLE
+            type: kO.s.BALLOON,
+            tier: kO.e.PURPLE
           }
         },
         "Pink Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.PINK
+            type: kO.s.BALLOON,
+            tier: kO.e.PINK
           }
         },
         "Orange Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.ORANGE
+            type: kO.s.BALLOON,
+            tier: kO.e.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.MAGENTA
+            type: kO.s.BALLOON,
+            tier: kO.e.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.LIME
+            type: kO.s.BALLOON,
+            tier: kO.e.LIME
           }
         },
         "Light Gray Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.LIGHT_GRAY
+            type: kO.s.BALLOON,
+            tier: kO.e.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.LIGHT_BLUE
+            type: kO.s.BALLOON,
+            tier: kO.e.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.GREEN
+            type: kO.s.BALLOON,
+            tier: kO.e.GREEN
           }
         },
         "Gray Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.GRAY
+            type: kO.s.BALLOON,
+            tier: kO.e.GRAY
           }
         },
         "Cyan Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.CYAN
+            type: kO.s.BALLOON,
+            tier: kO.e.CYAN
           }
         },
         "Brown Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.BROWN
+            type: kO.s.BALLOON,
+            tier: kO.e.BROWN
           }
         },
         "Blue Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.BLUE
+            type: kO.s.BALLOON,
+            tier: kO.e.BLUE
           }
         },
         "Black Balloon": {
-          ...EY,
+          ...xO,
           physicsState: {
-            type: lY.r.BALLOON,
-            tier: lY.e.BLACK
+            type: kO.s.BALLOON,
+            tier: kO.e.BLACK
           }
         }
       };
 
-    function NY(YY) {
-      var QY;
-      return null === YY || void 0 === YY ? null : null !== (QY = UY[YY]) && void 0 !== QY ? QY : null
+    function IO(OO) {
+      var yO;
+      return null === OO || void 0 === OO ? null : null !== (yO = NO[OO]) && void 0 !== yO ? yO : null
     }
-    const IY = {
+    const YO = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      sY = {
+      XO = {
         "Wood Hang Glider": {
-          ...IY,
+          ...YO,
           physicsState: {
-            type: lY.r.GLIDER,
-            tier: lY.n.WOOD
+            type: kO.s.GLIDER,
+            tier: kO.l.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...IY,
+          ...YO,
           physicsState: {
-            type: lY.r.GLIDER,
-            tier: lY.n.IRON
+            type: kO.s.GLIDER,
+            tier: kO.l.IRON
           }
         },
         "Gold Hang Glider": {
-          ...IY,
+          ...YO,
           physicsState: {
-            type: lY.r.GLIDER,
-            tier: lY.n.GOLD
+            type: kO.s.GLIDER,
+            tier: kO.l.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...IY,
+          ...YO,
           physicsState: {
-            type: lY.r.GLIDER,
-            tier: lY.n.DIAMOND
+            type: kO.s.GLIDER,
+            tier: kO.l.DIAMOND
           }
         }
       };
-    const nY = new Set(Object.values(UY).map((YY => YY.physicsState.type))),
-      MY = new Set(Object.values(sY).map((YY => YY.physicsState.type)));
+    const aO = new Set(Object.values(NO).map((OO => OO.physicsState.type))),
+      CO = new Set(Object.values(XO).map((OO => OO.physicsState.type)));
 
-    function aY(YY) {
-      return YY === lY.r.DEFAULT || function(YY) {
-        return nY.has(YY) || MY.has(YY)
-      }(YY)
+    function PO(OO) {
+      return OO === kO.s.DEFAULT || function(OO) {
+        return aO.has(OO) || CO.has(OO)
+      }(OO)
     }
 
-    function XY(YY) {
-      return !aY(YY) && YY !== lY.r.SLEEPING
+    function rO(OO) {
+      return !PO(OO) && OO !== kO.s.SLEEPING
     }
   },
-  44516: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => vY,
-      d: () => qY,
-      h: () => HY,
-      l: () => BY
+  44180: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO,
+      e: () => nO,
+      f: () => LO,
+      i: () => dO
     });
-    var lY = bY(449);
-    const HY = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...bY(731).t.map((YY => `${YY} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...lY.k, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      vY = ["Obby RPG"];
+    var kO = EO(410);
+    const LO = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...EO(690).u.map((OO => `${OO} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...kO.g, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      zO = ["Obby RPG"];
 
-    function qY(YY) {
-      const QY = YY.indexOf("|");
-      return -1 === QY ? {
-        item: YY,
+    function nO(OO) {
+      const yO = OO.indexOf("|");
+      return -1 === yO ? {
+        item: OO,
         clientPredictedThrower: null
       } : {
-        item: YY.slice(0, QY),
-        clientPredictedThrower: YY.slice(QY + 1)
+        item: OO.slice(0, yO),
+        clientPredictedThrower: OO.slice(yO + 1)
       }
     }
-    const BY = [...HY, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const dO = [...LO, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

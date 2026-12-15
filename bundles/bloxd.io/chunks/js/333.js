@@ -1,206 +1,206 @@
 export const id = 333;
 export const ids = [333];
 export const modules = {
-  43525: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      AchievementsMenuBody: () => jY,
-      AchievementsTabLabel: () => GY,
-      AchievementsTabShown: () => PY,
-      default: () => LY
+  43232: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      AchievementsMenuBody: () => vO,
+      AchievementsTabLabel: () => KO,
+      AchievementsTabShown: () => GO,
+      default: () => FO
     });
-    bY(41250);
-    var lY = bY(64),
-      HY = bY(438),
-      vY = bY(1393),
-      qY = bY(1517),
-      BY = bY(1932),
-      VY = bY(43530),
-      yY = bY(43572),
-      pY = bY(43575),
-      ZY = bY(43595),
-      fY = bY(43671),
-      CY = bY(43607),
-      oY = bY(43680),
-      FY = bY(41292),
-      xY = bY(43685),
-      KY = bY(38038),
-      eY = bY(1418);
-    const DY = 9;
+    EO(40928);
+    var kO = EO(58),
+      LO = EO(399),
+      zO = EO(1235),
+      nO = EO(1358),
+      dO = EO(1787),
+      BO = EO(43237),
+      HO = EO(43279),
+      QO = EO(43282),
+      hO = EO(43298),
+      VO = EO(43362),
+      tO = EO(43312),
+      gO = EO(43368),
+      wO = EO(40967),
+      bO = EO(43380),
+      DO = EO(37715),
+      UO = EO(1265);
+    const RO = 9;
 
-    function GY(YY) {
-      var QY, bY;
+    function KO(OO) {
+      var yO, EO;
       let {
-        labelled: lY
-      } = YY;
+        labelled: kO
+      } = OO;
       const {
-        t: HY,
-        selectedLanguage: vY
-      } = (0, qY.B)(), {
-        claimable: BY
-      } = (0, yY.g)(), VY = (0, yY.j)(), pY = (0, FY.h)(VY ? null : oY.c), ZY = (0, oY.f)("loaded" === pY.status ? pY.response : null, null), fY = VY ? BY.length : null !== (QY = null === (bY = ZY.snapshot) || void 0 === bY ? void 0 : bY.claimable.length) && void 0 !== QY ? QY : 0, CY = vY.code;
-      return (0, eY.jsxs)(eY.Fragment, {
-        children: [(0, eY.jsx)("span", {
-          className: lY ? "PauseMenuIconName" : "VisuallyHidden",
-          children: HY("achievements:tab")
-        }), fY > 0 && (0, eY.jsx)("span", {
+        t: LO,
+        selectedLanguage: zO
+      } = (0, nO.B)(), {
+        claimable: dO
+      } = (0, HO.f)(), BO = (0, HO.i)(), QO = (0, wO.f)(BO ? null : gO.d), hO = (0, gO.g)("loaded" === QO.status ? QO.response : null, null), VO = BO ? dO.length : null !== (yO = null === (EO = hO.snapshot) || void 0 === EO ? void 0 : EO.claimable.length) && void 0 !== yO ? yO : 0, tO = zO.code;
+      return (0, UO.jsxs)(UO.Fragment, {
+        children: [(0, UO.jsx)("span", {
+          className: kO ? "PauseMenuIconName" : "VisuallyHidden",
+          children: LO("achievements:tab")
+        }), VO > 0 && (0, UO.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": HY("achievements:toClaim", {
-            count: fY.toLocaleString(CY)
+          "aria-label": LO("achievements:toClaim", {
+            count: VO.toLocaleString(tO)
           }),
-          children: fY > DY ? `${DY.toLocaleString(CY)}+` : fY.toLocaleString(CY)
+          children: VO > RO ? `${RO.toLocaleString(tO)}+` : VO.toLocaleString(tO)
         })]
       })
     }
-    const AY = {
-      claim: async YY => {
-        if (!VY.achievementClientState.claim(YY)) throw new Error("The claim request wasn't sent");
-        (0, FY.g)()
+    const cO = {
+      claim: async OO => {
+        if (!BO.achievementClientState.claim(OO)) throw new Error("The claim request wasn't sent");
+        (0, wO.d)()
       },
       claimAll: async () => {
-        if (!VY.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, FY.g)()
+        if (!BO.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, wO.d)()
       }
     };
 
-    function LY() {
-      const YY = (0, yY.g)(),
-        QY = !0 === YY.hidden;
-      (0, lY.useEffect)((() => {
-        QY && vY.c.openPage(HY.n.SETTINGS)
-      }), [QY]);
-      const bY = (0, yY.j)(),
-        qY = (0, CY.h)(),
-        [VY] = (0, lY.useState)(xY.d);
-      (0, lY.useEffect)((() => {
-        (0, BY.reportAnalyticsClick)({
+    function FO() {
+      const OO = (0, HO.f)(),
+        yO = !0 === OO.hidden;
+      (0, kO.useEffect)((() => {
+        yO && zO.c.openPage(LO.m.SETTINGS)
+      }), [yO]);
+      const EO = (0, HO.i)(),
+        nO = (0, tO.f)(),
+        [BO] = (0, kO.useState)(bO.f);
+      (0, kO.useEffect)((() => {
+        (0, dO.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, xY.c)()
+        }), (0, bO.d)()
       }), []);
-      const pY = (0, FY.h)(bY ? null : oY.c),
-        ZY = (0, oY.f)("loaded" === pY.status ? pY.response : null, oY.b);
-      return bY || null !== ZY.snapshot ? (0, eY.jsx)(jY, {
-        snapshot: bY ? YY : ZY.snapshot,
-        canChange: bY,
-        saveShowcase: bY ? rY : ZY.saveShowcase,
-        claims: bY ? AY : ZY.claims,
-        friends: qY,
-        openOnKey: VY
-      }) : (0, eY.jsx)(mY, {
-        failed: "loading" !== pY.status
+      const QO = (0, wO.f)(EO ? null : gO.d),
+        hO = (0, gO.g)("loaded" === QO.status ? QO.response : null, gO.b);
+      return EO || null !== hO.snapshot ? (0, UO.jsx)(vO, {
+        snapshot: EO ? OO : hO.snapshot,
+        canChange: EO,
+        saveShowcase: EO ? ZO : hO.saveShowcase,
+        claims: EO ? cO : hO.claims,
+        friends: nO,
+        openOnKey: BO
+      }) : (0, UO.jsx)(fO, {
+        failed: "loading" !== QO.status
       })
     }
 
-    function mY(YY) {
+    function fO(OO) {
       let {
-        failed: QY
-      } = YY;
+        failed: yO
+      } = OO;
       const {
-        t: bY
-      } = (0, qY.B)();
-      return (0, eY.jsx)(KY.b, {
+        t: EO
+      } = (0, nO.B)();
+      return (0, UO.jsx)(DO.c, {
         className: "AchievementsMenu",
-        children: (0, eY.jsx)("div", {
+        children: (0, UO.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, eY.jsx)("div", {
+          children: (0, UO.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: QY && (0, eY.jsx)("span", {
+            children: yO && (0, UO.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: bY("achievements:loadFailed")
+              children: EO("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function PY(YY) {
+    function GO(OO) {
       let {
-        children: QY
-      } = YY;
+        children: yO
+      } = OO;
       const {
-        hidden: bY
-      } = (0, yY.g)();
-      return !0 === bY ? null : (0, eY.jsx)(eY.Fragment, {
-        children: QY
+        hidden: EO
+      } = (0, HO.f)();
+      return !0 === EO ? null : (0, UO.jsx)(UO.Fragment, {
+        children: yO
       })
     }
-    async function rY(YY) {
-      if (!VY.achievementClientState.setShowcase(YY)) throw new Error("The showcase request wasn't sent")
+    async function ZO(OO) {
+      if (!BO.achievementClientState.setShowcase(OO)) throw new Error("The showcase request wasn't sent")
     }
 
-    function jY(YY) {
+    function vO(OO) {
       let {
-        snapshot: QY,
-        canChange: bY,
-        saveShowcase: lY = (bY ? rY : null),
-        claims: HY = (bY ? AY : null),
-        friends: vY,
-        openOnKey: BY = null,
-        tabsInMenuBar: VY = !0
-      } = YY;
+        snapshot: yO,
+        canChange: EO,
+        saveShowcase: kO = (EO ? ZO : null),
+        claims: LO = (EO ? cO : null),
+        friends: zO,
+        openOnKey: dO = null,
+        tabsInMenuBar: BO = !0
+      } = OO;
       const {
-        t: CY
-      } = (0, qY.B)(), oY = {
-        claims: HY,
-        saveShowcase: lY,
-        rarities: (0, yY.d)(),
-        friends: vY
+        t: tO
+      } = (0, nO.B)(), gO = {
+        claims: LO,
+        saveShowcase: kO,
+        rarities: (0, HO.b)(),
+        friends: zO
       };
-      return (0, eY.jsx)(KY.b, {
+      return (0, UO.jsx)(DO.c, {
         className: "AchievementsMenu",
-        children: (0, eY.jsxs)("div", {
+        children: (0, UO.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, eY.jsxs)("div", {
+          children: [(0, UO.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, eY.jsx)(fY.d, {
-              level: QY.level,
+            children: [(0, UO.jsx)(VO.d, {
+              level: yO.level,
               wide: !0
-            }), HY && (0, eY.jsx)(ZY.d, {
-              snapshot: QY,
-              claims: HY,
+            }), LO && (0, UO.jsx)(hO.d, {
+              snapshot: yO,
+              claims: LO,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !QY.hasRecord && (0, eY.jsx)("span", {
+            }), !yO.hasRecord && (0, UO.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: CY("achievements:noRecordYet")
-            }), !bY && 0 === QY.claimable.length && QY.unclaimed.length > 0 && (0, eY.jsx)("span", {
+              children: tO("achievements:noRecordYet")
+            }), !EO && 0 === yO.claimable.length && yO.unclaimed.length > 0 && (0, UO.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: CY("achievements:readOnly")
+              children: tO("achievements:readOnly")
             })]
-          }), (0, eY.jsx)(pY.d, {
-            snapshot: QY,
-            context: oY,
-            openOnKey: BY,
-            tabsInMenuBar: VY
+          }), (0, UO.jsx)(QO.b, {
+            snapshot: yO,
+            context: gO,
+            openOnKey: dO,
+            tabsInMenuBar: BO
           })]
         })
       })
     }
   },
-  43685: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => BY,
-      d: () => qY,
-      e: () => vY
+  43380: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => dO,
+      f: () => nO,
+      i: () => zO
     });
-    const lY = 5e3;
-    let HY = null;
+    const kO = 5e3;
+    let LO = null;
 
-    function vY(YY) {
-      HY = {
-        key: YY,
+    function zO(OO) {
+      LO = {
+        key: OO,
         atMs: performance.now()
       }
     }
 
-    function qY() {
-      return HY && performance.now() - HY.atMs < lY ? HY.key : null
+    function nO() {
+      return LO && performance.now() - LO.atMs < kO ? LO.key : null
     }
 
-    function BY() {
-      HY = null
+    function dO() {
+      LO = null
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,114 +1,114 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  43435: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => qY,
-      d: () => vY
+  43121: (OO, yO, EO) => {
+    EO.d(yO, {
+      d: () => nO,
+      e: () => zO
     });
-    var lY = bY(2900),
-      HY = bY(753);
+    var kO = EO(2799),
+      LO = EO(699);
 
-    function vY(YY, QY) {
-      return null !== YY.gameSource && (0, lY.m)(QY, YY.gameSource)
+    function zO(OO, yO) {
+      return null !== OO.gameSource && (0, kO.j)(yO, OO.gameSource)
     }
 
-    function qY(YY, QY) {
-      if (null === YY.gameSource || "" === YY.gameSource || null === QY) return !0;
-      const bY = (0, HY.m)(QY) ? (0, HY.x)(QY) : null;
-      return null !== bY && vY(YY, bY)
+    function nO(OO, yO) {
+      if (null === OO.gameSource || "" === OO.gameSource || null === yO) return !0;
+      const EO = (0, LO.k)(yO) ? (0, LO.r)(yO) : null;
+      return null !== EO && zO(OO, EO)
     }
   },
-  43377: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => BY
+  43069: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO
     });
-    var lY = bY(722),
-      HY = bY(43383),
-      vY = bY(41200);
-    async function qY(YY) {
-      const QY = await (0, HY.e)({
-        Helmet: bY(43392),
-        Chestplate: bY(43394),
-        Gauntlets: bY(43399),
-        Leggings: bY(43404),
-        Boots: bY(43413)
-      } [lY.b[YY]]);
+    var kO = EO(687),
+      LO = EO(43073),
+      zO = EO(40871);
+    async function nO(OO) {
+      const yO = await (0, LO.e)({
+        Helmet: EO(43075),
+        Chestplate: EO(43083),
+        Gauntlets: EO(43088),
+        Leggings: EO(43092),
+        Boots: EO(43098)
+      } [kO.c[OO]]);
       try {
-        return (0, vY.o)(QY)
+        return (0, zO.o)(yO)
       } finally {
-        QY.close()
+        yO.close()
       }
     }
-    const BY = new class {
+    const dO = new class {
       constructor() {
-        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY,
-          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HY.l;
-        this.decode = YY, this.register = QY, this.decoded = new Map
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nO,
+          yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LO.l;
+        this.decode = OO, this.register = yO, this.decoded = new Map
       }
       warm() {
-        for (let YY = 0; YY < lY.b.length; YY++) this.part(YY).catch((QY => {
-          console.warn(`The grayscale armour ${lY.b[YY]} image didn't decode ahead of use`, QY)
+        for (let OO = 0; OO < kO.c.length; OO++) this.part(OO).catch((yO => {
+          console.warn(`The grayscale armour ${kO.c[OO]} image didn't decode ahead of use`, yO)
         }))
       }
-      async load(YY, QY) {
+      async load(OO, yO) {
         const {
-          width: bY,
-          height: vY,
-          pixels: qY
-        } = await this.part(YY), BY = new ImageData(function(YY, QY) {
-          const bY = new Uint8ClampedArray(YY.length);
-          for (let lY = 0; lY < YY.length; lY += 4) bY[lY] = Math.round(YY[lY] * QY[0] / 255), bY[lY + 1] = Math.round(YY[lY + 1] * QY[1] / 255), bY[lY + 2] = Math.round(YY[lY + 2] * QY[2] / 255), bY[lY + 3] = YY[lY + 3];
-          return bY
-        }(qY, function(YY) {
-          return [YY >>> 16 & 255, YY >>> 8 & 255, 255 & YY]
-        }(QY)), bY, vY);
-        let VY;
+          width: EO,
+          height: zO,
+          pixels: nO
+        } = await this.part(OO), dO = new ImageData(function(OO, yO) {
+          const EO = new Uint8ClampedArray(OO.length);
+          for (let kO = 0; kO < OO.length; kO += 4) EO[kO] = Math.round(OO[kO] * yO[0] / 255), EO[kO + 1] = Math.round(OO[kO + 1] * yO[1] / 255), EO[kO + 2] = Math.round(OO[kO + 2] * yO[2] / 255), EO[kO + 3] = OO[kO + 3];
+          return EO
+        }(nO, function(OO) {
+          return [OO >>> 16 & 255, OO >>> 8 & 255, 255 & OO]
+        }(yO)), EO, zO);
+        let BO;
         try {
-          VY = await createImageBitmap(BY, {
+          BO = await createImageBitmap(dO, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (yY) {
-          throw new HY.b("decode", `grayscale armour ${lY.b[YY]}`, {
-            cause: yY
+        } catch (HO) {
+          throw new LO.c("decode", `grayscale armour ${kO.c[OO]}`, {
+            cause: HO
           })
         }
         return {
-          id: this.register(VY),
-          width: bY,
-          height: vY
+          id: this.register(BO),
+          width: EO,
+          height: zO
         }
       }
-      part(YY) {
-        const QY = this.decoded.get(YY);
-        if (void 0 !== QY) return QY;
-        const bY = this.decode(YY).catch((QY => {
-          throw this.decoded.delete(YY), QY instanceof HY.b ? QY : new HY.b("decode", `grayscale armour ${lY.b[YY]}`, {
-            cause: QY
+      part(OO) {
+        const yO = this.decoded.get(OO);
+        if (void 0 !== yO) return yO;
+        const EO = this.decode(OO).catch((yO => {
+          throw this.decoded.delete(OO), yO instanceof LO.c ? yO : new LO.c("decode", `grayscale armour ${kO.c[OO]}`, {
+            cause: yO
           })
         }));
-        return this.decoded.set(YY, bY), bY
+        return this.decoded.set(OO, EO), EO
       }
     }
   },
-  43372: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY,
-      h: () => KY,
-      i: () => ZY,
-      j: () => fY,
-      n: () => xY
+  43063: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => dO,
+      d: () => DO,
+      e: () => hO,
+      h: () => VO,
+      l: () => bO
     });
-    var lY = bY(41190),
-      HY = bY(41185),
-      vY = bY(43377),
-      qY = bY(43383);
-    const BY = 396,
-      VY = 1,
-      yY = 2,
-      pY = 3,
-      ZY = {
+    var kO = EO(40858),
+      LO = EO(40850),
+      zO = EO(43069),
+      nO = EO(43073);
+    const dO = 396,
+      BO = 1,
+      HO = 2,
+      QO = 3,
+      hO = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -119,42 +119,42 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      fY = {
+      VO = {
         File: 0,
         Item: 1
       },
-      CY = 0,
-      oY = 1,
-      FY = 2;
+      tO = 0,
+      gO = 1,
+      wO = 2;
 
-    function xY(YY) {
-      const QY = (0, lY.n)();
-      QY.catch((() => {}));
-      let HY = null;
+    function bO(OO) {
+      const yO = (0, kO.k)();
+      yO.catch((() => {}));
+      let LO = null;
       return {
-        glbUrl: YY,
-        lifeformAtlasUrl: async YY => (await QY).lifeformAtlasUrl(YY),
-        armourAtlasUrl: async () => (await bY.e(10).then((() => bY(38768)))).armourAtlasUrl,
-        capeUrl: async YY => (await QY).capeUrl(YY),
-        attachmentImageUrl: async YY => (await QY).attachmentImageUrl(YY),
-        blockImageUrl: async YY => (await QY).blockImageUrl(YY),
-        groupAtlasUrl: async YY => (await QY).groupAtlasUrl(YY),
-        particleTextureUrl: async YY => (await QY).particleTextureUrl(YY),
-        particleItemUrl: async YY => (HY ??= bY.e(50).then((() => bY(55833))).catch((YY => {
-          throw HY = null, YY
-        })), (await HY).particleItemUrl(YY))
+        glbUrl: OO,
+        lifeformAtlasUrl: async OO => (await yO).lifeformAtlasUrl(OO),
+        armourAtlasUrl: async () => (await EO.e(10).then((() => EO(38471)))).armourAtlasUrl,
+        capeUrl: async OO => (await yO).capeUrl(OO),
+        attachmentImageUrl: async OO => (await yO).attachmentImageUrl(OO),
+        blockImageUrl: async OO => (await yO).blockImageUrl(OO),
+        groupAtlasUrl: async OO => (await yO).groupAtlasUrl(OO),
+        particleTextureUrl: async OO => (await yO).particleTextureUrl(OO),
+        particleItemUrl: async OO => (LO ??= EO.e(50).then((() => EO(55511))).catch((OO => {
+          throw LO = null, OO
+        })), (await LO).particleItemUrl(OO))
       }
     }
-    class KY {
-      constructor(YY, QY) {
-        var bY, BY, VY, yY, pY;
-        let ZY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = YY, this.onFailure = QY, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Sf = !1;
-        const fY = null !== (bY = ZY.pace) && void 0 !== bY ? bY : HY.d,
-          CY = null !== (BY = ZY.load) && void 0 !== BY ? BY : (YY, QY, bY) => (0, qY.g)(this, YY, ZY.fetchImage, QY, bY);
-        this.load = (YY, QY, bY) => fY((() => CY(YY, QY, bY))), this.release = null !== (VY = ZY.release) && void 0 !== VY ? VY : YY => {
-          (0, qY.q)(this, YY)
-        }, this.fetchFile = null !== (yY = ZY.fetchFile) && void 0 !== yY ? yY : YY => (0, lY.h)(YY), this.greyscaleArmour = null !== (pY = ZY.greyscaleArmour) && void 0 !== pY ? pY : vY.b
+    class DO {
+      constructor(OO, yO) {
+        var EO, dO, BO, HO, QO;
+        let hO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = OO, this.onFailure = yO, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.zt = !1;
+        const VO = null !== (EO = hO.pace) && void 0 !== EO ? EO : LO.h,
+          tO = null !== (dO = hO.load) && void 0 !== dO ? dO : (OO, yO, EO) => (0, nO.h)(this, OO, hO.fetchImage, yO, EO);
+        this.load = (OO, yO, EO) => VO((() => tO(OO, yO, EO))), this.release = null !== (BO = hO.release) && void 0 !== BO ? BO : OO => {
+          (0, nO.p)(this, OO)
+        }, this.fetchFile = null !== (HO = hO.fetchFile) && void 0 !== HO ? HO : OO => (0, kO.f)(OO), this.greyscaleArmour = null !== (QO = hO.greyscaleArmour) && void 0 !== QO ? QO : zO.c
       }
       get waiting() {
         return this.ready.length
@@ -162,795 +162,795 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(YY, QY) {
-        this.glbWrittenImages.set(YY, PY(QY))
+      glbWritten(OO, yO) {
+        this.glbWrittenImages.set(OO, GO(yO))
       }
-      glbTaken(YY, QY) {
-        const bY = this.glbWrittenImages.get(YY);
-        this.glbWrittenImages.delete(YY), QY && this.setGlbImages(YY, void 0 !== bY && bY.length > 0 ? bY : void 0)
+      glbTaken(OO, yO) {
+        const EO = this.glbWrittenImages.get(OO);
+        this.glbWrittenImages.delete(OO), yO && this.setGlbImages(OO, void 0 !== EO && EO.length > 0 ? EO : void 0)
       }
-      setGlbImages(YY, QY) {
-        var bY;
-        this.glbTakenCount.set(YY, (null !== (bY = this.glbTakenCount.get(YY)) && void 0 !== bY ? bY : 0) + 1), void 0 === QY ? this.glbImages.delete(YY) : this.glbImages.set(YY, QY);
-        const lY = [];
+      setGlbImages(OO, yO) {
+        var EO;
+        this.glbTakenCount.set(OO, (null !== (EO = this.glbTakenCount.get(OO)) && void 0 !== EO ? EO : 0) + 1), void 0 === yO ? this.glbImages.delete(OO) : this.glbImages.set(OO, yO);
+        const kO = [];
         for (const {
-            key: HY
+            key: LO
           }
-          of this.loading.values()) HY.kind === ZY.Glb && HY.word === YY && lY.push(HY);
-        for (let HY = this.ready.length - 1; HY >= 0; HY--) {
+          of this.loading.values()) LO.kind === hO.Glb && LO.word === OO && kO.push(LO);
+        for (let LO = this.ready.length - 1; LO >= 0; LO--) {
           const {
-            key: QY,
-            id: bY
-          } = this.ready[HY];
-          QY.kind === ZY.Glb && QY.word === YY && (this.ready.splice(HY, 1), null !== bY && (this.answered.delete(bY), this.release(bY)), lY.push(QY))
+            key: yO,
+            id: EO
+          } = this.ready[LO];
+          yO.kind === hO.Glb && yO.word === OO && (this.ready.splice(LO, 1), null !== EO && (this.answered.delete(EO), this.release(EO)), kO.push(yO))
         }
-        this.loadAgain(lY)
+        this.loadAgain(kO)
       }
-      onEvent(YY) {
-        if (this.Sf) return;
-        const QY = new DataView(YY.buffer, YY.byteOffset, YY.byteLength);
-        for (let bY = 0; bY + 8 <= YY.byteLength; bY += 8) {
-          const YY = QY.getUint8(bY),
-            lY = QY.getUint32(bY + 4, !0);
-          if (YY === pY) {
-            this.answered.delete(lY), this.release(lY);
+      onEvent(OO) {
+        if (this.zt) return;
+        const yO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
+        for (let EO = 0; EO + 8 <= OO.byteLength; EO += 8) {
+          const OO = yO.getUint8(EO),
+            kO = yO.getUint32(EO + 4, !0);
+          if (OO === QO) {
+            this.answered.delete(kO), this.release(kO);
             continue
           }
-          const HY = {
-            kind: QY.getUint8(bY + 1),
-            index: QY.getUint8(bY + 2),
-            word: lY
+          const LO = {
+            kind: yO.getUint8(EO + 1),
+            index: yO.getUint8(EO + 2),
+            word: kO
           };
-          YY === VY ? this.want(HY) : YY === yY && this.loading.delete(eY(HY))
+          OO === BO ? this.want(LO) : OO === HO && this.loading.delete(UO(LO))
         }
       }
-      reload(YY, QY) {
-        const bY = bY => YY.includes(bY.kind) && (void 0 === QY || QY(bY)),
-          lY = new Map;
-        for (const HY of this.answered.values()) bY(HY) && lY.set(eY(HY), HY);
-        for (const [HY, {
-            key: vY
-          }] of this.loading) bY(vY) && lY.set(HY, vY);
-        this.loadAgain(lY.values())
+      reload(OO, yO) {
+        const EO = EO => OO.includes(EO.kind) && (void 0 === yO || yO(EO)),
+          kO = new Map;
+        for (const LO of this.answered.values()) EO(LO) && kO.set(UO(LO), LO);
+        for (const [LO, {
+            key: zO
+          }] of this.loading) EO(zO) && kO.set(LO, zO);
+        this.loadAgain(kO.values())
       }
-      loadAgain(YY) {
-        for (const QY of YY) this.loading.delete(eY(QY)), this.want(QY)
+      loadAgain(OO) {
+        for (const yO of OO) this.loading.delete(UO(yO)), this.want(yO)
       }
-      drain(YY) {
-        if (null !== YY)
+      drain(OO) {
+        if (null !== OO)
           for (; this.ready.length > 0;) {
-            if (!YY(BY, 0, this.ready[0].record)) return;
+            if (!OO(dO, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.Sf = !0, this.loading.clear(), this.ready.length = 0;
-        for (const YY of this.answered.keys()) this.release(YY);
+        this.zt = !0, this.loading.clear(), this.ready.length = 0;
+        for (const OO of this.answered.keys()) this.release(OO);
         this.answered.clear()
       }
-      want(YY) {
-        const QY = eY(YY);
-        if (this.loading.has(QY)) return;
-        const bY = {
-          key: YY
+      want(OO) {
+        const yO = UO(OO);
+        if (this.loading.has(yO)) return;
+        const EO = {
+          key: OO
         };
-        this.loading.set(QY, bY), this.loadKey(YY).then((lY => {
-          this.Sf || this.loading.get(QY) !== bY ? this.release(lY.id) : (this.loading.delete(QY), this.answered.set(lY.id, YY), this.ready.push({
-            record: GY(YY, CY, lY),
-            key: YY,
-            id: lY.id
+        this.loading.set(yO, EO), this.loadKey(OO).then((kO => {
+          this.zt || this.loading.get(yO) !== EO ? this.release(kO.id) : (this.loading.delete(yO), this.answered.set(kO.id, OO), this.ready.push({
+            record: KO(OO, tO, kO),
+            key: OO,
+            id: kO.id
           }))
-        }), (lY => {
-          if (this.Sf || this.loading.get(QY) !== bY) return;
-          this.loading.delete(QY), this.onFailure({
-            key: YY,
-            error: lY
+        }), (kO => {
+          if (this.zt || this.loading.get(yO) !== EO) return;
+          this.loading.delete(yO), this.onFailure({
+            key: OO,
+            error: kO
           });
-          const HY = lY instanceof qY.b && "decode" === lY.stage ? oY : FY;
+          const LO = kO instanceof nO.c && "decode" === kO.stage ? gO : wO;
           this.ready.push({
-            record: GY(YY, HY, null),
-            key: YY,
+            record: KO(OO, LO, null),
+            key: OO,
             id: null
           })
         }))
       }
-      async loadKey(YY) {
-        switch (YY.kind) {
-          case ZY.Glb:
-            return this.load(await this.glbImage(YY), "none");
-          case ZY.LifeformAtlas:
-            return this.load(DY(await this.sources.lifeformAtlasUrl(YY.word), YY), "none", !0);
-          case ZY.ArmourAtlas:
-            return this.load(DY(await this.sources.armourAtlasUrl(), YY), "none");
-          case ZY.Cape:
-            return this.load(DY(await this.sources.capeUrl(YY.word), YY), "none");
-          case ZY.AttachmentImage:
-            return this.load(DY(await this.sources.attachmentImageUrl(YY.word), YY), "none");
-          case ZY.GroupAtlas:
-            return this.load(DY(await this.sources.groupAtlasUrl(YY.word), YY), "none");
-          case ZY.BlockImage:
-            return this.load(DY(await this.sources.blockImageUrl(YY.word), YY), "none");
-          case ZY.Particle: {
-            const QY = await (YY.index === fY.Item ? this.sources.particleItemUrl(YY.word) : this.sources.particleTextureUrl(YY.word));
-            return this.load(DY(QY, YY), "flipY")
+      async loadKey(OO) {
+        switch (OO.kind) {
+          case hO.Glb:
+            return this.load(await this.glbImage(OO), "none");
+          case hO.LifeformAtlas:
+            return this.load(RO(await this.sources.lifeformAtlasUrl(OO.word), OO), "none", !0);
+          case hO.ArmourAtlas:
+            return this.load(RO(await this.sources.armourAtlasUrl(), OO), "none");
+          case hO.Cape:
+            return this.load(RO(await this.sources.capeUrl(OO.word), OO), "none");
+          case hO.AttachmentImage:
+            return this.load(RO(await this.sources.attachmentImageUrl(OO.word), OO), "none");
+          case hO.GroupAtlas:
+            return this.load(RO(await this.sources.groupAtlasUrl(OO.word), OO), "none");
+          case hO.BlockImage:
+            return this.load(RO(await this.sources.blockImageUrl(OO.word), OO), "none");
+          case hO.Particle: {
+            const yO = await (OO.index === VO.Item ? this.sources.particleItemUrl(OO.word) : this.sources.particleTextureUrl(OO.word));
+            return this.load(RO(yO, OO), "flipY")
           }
-          case ZY.GreyscaleArmour:
-            return this.greyscaleArmour.load(YY.index, YY.word);
+          case hO.GreyscaleArmour:
+            return this.greyscaleArmour.load(OO.index, OO.word);
           default:
-            throw new qY.b("fetch", `image kind ${YY.kind}`, {
+            throw new nO.c("fetch", `image kind ${OO.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(YY) {
-        var QY;
-        let bY = this.glbImages.get(YY.word);
-        if (void 0 === bY) {
-          const QY = this.glbTakenCount.get(YY.word),
-            lY = DY(await this.sources.glbUrl(YY.word), YY);
+      async glbImage(OO) {
+        var yO;
+        let EO = this.glbImages.get(OO.word);
+        if (void 0 === EO) {
+          const yO = this.glbTakenCount.get(OO.word),
+            kO = RO(await this.sources.glbUrl(OO.word), OO);
           try {
-            bY = PY(await this.fetchFile(lY))
-          } catch (HY) {
-            throw new qY.b("fetch", lY, {
-              cause: HY
+            EO = GO(await this.fetchFile(kO))
+          } catch (LO) {
+            throw new nO.c("fetch", kO, {
+              cause: LO
             })
           }
-          this.glbTakenCount.get(YY.word) === QY && this.glbImages.set(YY.word, bY)
+          this.glbTakenCount.get(OO.word) === yO && this.glbImages.set(OO.word, EO)
         }
-        const lY = null === (QY = bY) || void 0 === QY ? void 0 : QY[YY.index];
-        if (!lY) throw new qY.b("decode", `image ${YY.index} of file ${2147483647&YY.word}`, {
+        const kO = null === (yO = EO) || void 0 === yO ? void 0 : yO[OO.index];
+        if (!kO) throw new nO.c("decode", `image ${OO.index} of file ${2147483647&OO.word}`, {
           cause: null
         });
-        return lY
+        return kO
       }
     }
 
-    function eY(YY) {
+    function UO(OO) {
       let {
-        kind: QY,
-        index: bY,
-        word: lY
-      } = YY;
-      return `${QY}:${bY}:${lY}`
+        kind: yO,
+        index: EO,
+        word: kO
+      } = OO;
+      return `${yO}:${EO}:${kO}`
     }
 
-    function DY(YY, QY) {
-      if (null === YY) throw new qY.b("fetch", `no URL for image ${eY(QY)}`, {
+    function RO(OO, yO) {
+      if (null === OO) throw new nO.c("fetch", `no URL for image ${UO(yO)}`, {
         cause: null
       });
-      return YY
+      return OO
     }
 
-    function GY(YY, QY, bY) {
-      var lY, HY, vY;
-      const qY = new Uint8Array(16),
-        BY = new DataView(qY.buffer);
-      return BY.setUint8(0, YY.kind), BY.setUint8(1, YY.index), BY.setUint8(2, QY), BY.setUint32(4, YY.word, !0), BY.setUint32(8, null !== (lY = null === bY || void 0 === bY ? void 0 : bY.id) && void 0 !== lY ? lY : 0, !0), BY.setUint16(12, Math.min(null !== (HY = null === bY || void 0 === bY ? void 0 : bY.width) && void 0 !== HY ? HY : 0, 65535), !0), BY.setUint16(14, Math.min(null !== (vY = null === bY || void 0 === bY ? void 0 : bY.height) && void 0 !== vY ? vY : 0, 65535), !0), qY
+    function KO(OO, yO, EO) {
+      var kO, LO, zO;
+      const nO = new Uint8Array(16),
+        dO = new DataView(nO.buffer);
+      return dO.setUint8(0, OO.kind), dO.setUint8(1, OO.index), dO.setUint8(2, yO), dO.setUint32(4, OO.word, !0), dO.setUint32(8, null !== (kO = null === EO || void 0 === EO ? void 0 : EO.id) && void 0 !== kO ? kO : 0, !0), dO.setUint16(12, Math.min(null !== (LO = null === EO || void 0 === EO ? void 0 : EO.width) && void 0 !== LO ? LO : 0, 65535), !0), dO.setUint16(14, Math.min(null !== (zO = null === EO || void 0 === EO ? void 0 : EO.height) && void 0 !== zO ? zO : 0, 65535), !0), nO
     }
-    const AY = 1179937895,
-      LY = 1313821514,
-      mY = 5130562;
+    const cO = 1179937895,
+      FO = 1313821514,
+      fO = 5130562;
 
-    function PY(YY) {
-      var QY;
-      const bY = new DataView(YY.buffer, YY.byteOffset, YY.byteLength);
-      if (YY.byteLength < 20 || bY.getUint32(0, !0) !== AY || bY.getUint32(16, !0) !== LY) return [];
-      let lY, HY = 20 + bY.getUint32(12, !0);
+    function GO(OO) {
+      var yO;
+      const EO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
+      if (OO.byteLength < 20 || EO.getUint32(0, !0) !== cO || EO.getUint32(16, !0) !== FO) return [];
+      let kO, LO = 20 + EO.getUint32(12, !0);
       try {
-        lY = JSON.parse((new TextDecoder).decode(YY.subarray(20, HY)))
+        kO = JSON.parse((new TextDecoder).decode(OO.subarray(20, LO)))
       } catch {
         return []
       }
-      for (; HY + 8 <= YY.byteLength && bY.getUint32(HY + 4, !0) !== mY;) HY += 8 + bY.getUint32(HY, !0);
-      const vY = null !== (QY = lY.images) && void 0 !== QY ? QY : [];
-      if (0 === vY.length || HY + 8 > YY.byteLength) return vY.map((() => null));
-      const qY = YY.subarray(HY + 8, Math.min(YY.byteLength, HY + 8 + bY.getUint32(HY, !0)));
-      return vY.map((YY => {
-        var QY, bY, HY;
-        const vY = void 0 === YY.bufferView || null === (QY = lY.bufferViews) || void 0 === QY ? void 0 : QY[YY.bufferView];
-        if (!vY || 0 !== (null !== (bY = vY.buffer) && void 0 !== bY ? bY : 0) || void 0 === vY.byteLength) return null;
-        const BY = null !== (HY = vY.byteOffset) && void 0 !== HY ? HY : 0,
-          VY = BY + vY.byteLength;
-        return VY <= qY.byteLength ? qY.slice(BY, VY) : null
+      for (; LO + 8 <= OO.byteLength && EO.getUint32(LO + 4, !0) !== fO;) LO += 8 + EO.getUint32(LO, !0);
+      const zO = null !== (yO = kO.images) && void 0 !== yO ? yO : [];
+      if (0 === zO.length || LO + 8 > OO.byteLength) return zO.map((() => null));
+      const nO = OO.subarray(LO + 8, Math.min(OO.byteLength, LO + 8 + EO.getUint32(LO, !0)));
+      return zO.map((OO => {
+        var yO, EO, LO;
+        const zO = void 0 === OO.bufferView || null === (yO = kO.bufferViews) || void 0 === yO ? void 0 : yO[OO.bufferView];
+        if (!zO || 0 !== (null !== (EO = zO.buffer) && void 0 !== EO ? EO : 0) || void 0 === zO.byteLength) return null;
+        const dO = null !== (LO = zO.byteOffset) && void 0 !== LO ? LO : 0,
+          BO = dO + zO.byteLength;
+        return BO <= nO.byteLength ? nO.slice(dO, BO) : null
       }))
     }
   },
-  43421: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => pY,
-      d: () => vY,
-      f: () => ZY,
-      i: () => qY
+  43105: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => QO,
+      h: () => zO,
+      l: () => hO,
+      n: () => nO
     });
-    var lY = bY(43372),
-      HY = bY(41190);
-    const vY = new class {
+    var kO = EO(43063),
+      LO = EO(40858);
+    const zO = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(YY) {
+      setPageFiles(OO) {
         this.change((() => {
-          this.page = YY
+          this.page = OO
         }))
       }
-      setSessionFiles(YY) {
-        const QY = void 0 !== this.session && void 0 === YY;
+      setSessionFiles(OO) {
+        const yO = void 0 !== this.session && void 0 === OO;
         if (this.change((() => {
-            this.session = YY
-          })), QY)
-          for (const bY of [...this.pageListeners]) bY()
+            this.session = OO
+          })), yO)
+          for (const EO of [...this.pageListeners]) EO()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(YY) {
-        return this.pageListeners.add(YY), () => {
-          this.pageListeners.delete(YY)
+      onPageShown(OO) {
+        return this.pageListeners.add(OO), () => {
+          this.pageListeners.delete(OO)
         }
       }
-      setFollower(YY) {
-        this.follower = YY, this.startFollower()
+      setFollower(OO) {
+        this.follower = OO, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const YY of [...this.wantedListeners]) YY();
+        for (const OO of [...this.wantedListeners]) OO();
         this.startFollower()
       }
-      onWanted(YY) {
-        return this.wantedListeners.add(YY), () => {
-          this.wantedListeners.delete(YY)
+      onWanted(OO) {
+        return this.wantedListeners.add(OO), () => {
+          this.wantedListeners.delete(OO)
         }
       }
-      onChange(YY) {
-        return this.listeners.add(YY), () => {
-          this.listeners.delete(YY)
+      onChange(OO) {
+        return this.listeners.add(OO), () => {
+          this.listeners.delete(OO)
         }
       }
       startFollower() {
-        const YY = this.follower;
-        this.isWanted && null !== YY && (this.follower = null, YY((() => {
-          this.follower = YY
+        const OO = this.follower;
+        this.isWanted && null !== OO && (this.follower = null, OO((() => {
+          this.follower = OO
         })))
       }
-      change(YY) {
-        const QY = this.current;
-        if (YY(), this.current !== QY)
-          for (const bY of this.listeners) bY()
+      change(OO) {
+        const yO = this.current;
+        if (OO(), this.current !== yO)
+          for (const EO of this.listeners) EO()
       }
     };
 
-    function qY(YY, QY) {
+    function nO(OO, yO) {
       return {
-        ...YY,
+        ...OO,
         armourAtlasUrl: () => {
-          var bY, lY;
-          return null !== (bY = null === (lY = QY()) || void 0 === lY ? void 0 : lY.armourAtlasUrl()) && void 0 !== bY ? bY : YY.armourAtlasUrl()
+          var EO, kO;
+          return null !== (EO = null === (kO = yO()) || void 0 === kO ? void 0 : kO.armourAtlasUrl()) && void 0 !== EO ? EO : OO.armourAtlasUrl()
         },
-        lifeformAtlasUrl: bY => VY(QY(), (YY => YY.LIFEFORM_ATLAS_PATHS[bY]), (() => YY.lifeformAtlasUrl(bY))),
-        groupAtlasUrl: bY => VY(QY(), (YY => YY.GROUP_ATLAS_PATHS[bY]), (() => YY.groupAtlasUrl(bY))),
-        particleItemUrl: lY => yY(QY(), (async () => {
-          const YY = await bY.e(50).then((() => bY(55833))).catch((() => null));
-          return (null === YY || void 0 === YY ? void 0 : YY.particleItemSprite(lY)) || null
-        }), (() => YY.particleItemUrl(lY))),
-        blockImageUrl: bY => yY(QY(), (async () => {
-          var YY, QY;
-          return null !== (YY = null === (QY = await BY()) || void 0 === QY ? void 0 : QY.blockImageName(bY)) && void 0 !== YY ? YY : null
-        }), (() => YY.blockImageUrl(bY)))
+        lifeformAtlasUrl: EO => BO(yO(), (OO => OO.LIFEFORM_ATLAS_PATHS[EO]), (() => OO.lifeformAtlasUrl(EO))),
+        groupAtlasUrl: EO => BO(yO(), (OO => OO.GROUP_ATLAS_PATHS[EO]), (() => OO.groupAtlasUrl(EO))),
+        particleItemUrl: kO => HO(yO(), (async () => {
+          const OO = await EO.e(50).then((() => EO(55511))).catch((() => null));
+          return (null === OO || void 0 === OO ? void 0 : OO.particleItemSprite(kO)) || null
+        }), (() => OO.particleItemUrl(kO))),
+        blockImageUrl: EO => HO(yO(), (async () => {
+          var OO, yO;
+          return null !== (OO = null === (yO = await dO()) || void 0 === yO ? void 0 : yO.blockImageName(EO)) && void 0 !== OO ? OO : null
+        }), (() => OO.blockImageUrl(EO)))
       }
     }
 
-    function BY() {
-      return (0, HY.n)().catch((() => null))
+    function dO() {
+      return (0, LO.k)().catch((() => null))
     }
 
-    function VY(YY, QY, bY) {
-      return yY(YY, (async () => {
-        var YY;
-        const bY = await BY(),
-          lY = null === bY ? null : QY(bY),
-          HY = null !== (YY = null === lY || void 0 === lY ? void 0 : lY.slice(lY.lastIndexOf("/") + 1)) && void 0 !== YY ? YY : null;
-        return "Player_Atlas" === HY ? null : HY
-      }), bY)
+    function BO(OO, yO, EO) {
+      return HO(OO, (async () => {
+        var OO;
+        const EO = await dO(),
+          kO = null === EO ? null : yO(EO),
+          LO = null !== (OO = null === kO || void 0 === kO ? void 0 : kO.slice(kO.lastIndexOf("/") + 1)) && void 0 !== OO ? OO : null;
+        return "Player_Atlas" === LO ? null : LO
+      }), EO)
     }
-    async function yY(YY, QY, bY) {
-      if (null !== YY) {
-        const bY = await QY(),
-          lY = null === bY ? null : YY.textureUrl(bY);
-        if (null !== lY) return lY
+    async function HO(OO, yO, EO) {
+      if (null !== OO) {
+        const EO = await yO(),
+          kO = null === EO ? null : OO.textureUrl(EO);
+        if (null !== kO) return kO
       }
-      return bY()
+      return EO()
     }
-    const pY = 0;
+    const QO = 0;
 
-    function ZY(YY) {
-      const QY = [lY.i.ArmourAtlas, lY.i.LifeformAtlas, lY.i.GroupAtlas, lY.i.BlockImage, lY.i.Particle];
-      YY.reload(QY, (YY => {
-        switch (YY.kind) {
-          case lY.i.Particle:
-            return YY.index === lY.j.Item;
-          case lY.i.LifeformAtlas:
-            return YY.word !== pY;
+    function hO(OO) {
+      const yO = [kO.e.ArmourAtlas, kO.e.LifeformAtlas, kO.e.GroupAtlas, kO.e.BlockImage, kO.e.Particle];
+      OO.reload(yO, (OO => {
+        switch (OO.kind) {
+          case kO.e.Particle:
+            return OO.index === kO.h.Item;
+          case kO.e.LifeformAtlas:
+            return OO.word !== QO;
           default:
             return !0
         }
       }))
     }
   },
-  43290: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => lY,
-      e: () => BY,
-      i: () => HY,
-      j: () => vY
+  42988: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => kO,
+      d: () => dO,
+      e: () => LO,
+      g: () => zO
     });
-    const lY = 1e3;
+    const kO = 1e3;
 
-    function HY() {
-      VY((() => {
+    function LO() {
+      BO((() => {
         window.location.reload()
       }))
     }
 
-    function vY() {
+    function zO() {
       return new Promise((() => {}))
     }
 
-    function qY(YY) {
-      VY((() => {
-        window.location.replace(YY(window.location.href))
+    function nO(OO) {
+      BO((() => {
+        window.location.replace(OO(window.location.href))
       }))
     }
 
-    function BY(YY) {
-      Promise.resolve().then((() => bY(118))).then((QY => {
+    function dO(OO) {
+      Promise.resolve().then((() => EO(104))).then((yO => {
         let {
-          currentUrl: bY
-        } = QY;
-        qY((() => bY.mergeSearchParamsInto(YY)))
+          currentUrl: EO
+        } = yO;
+        nO((() => EO.mergeSearchParamsInto(OO)))
       }), (() => {
-        qY((() => YY))
+        nO((() => OO))
       }))
     }
 
-    function VY(YY) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => bY(2297))).then((QY => {
+    function BO(OO) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => EO(2158))).then((yO => {
         let {
-          prepareForUnloadWithoutConfirmation: bY
-        } = QY;
+          prepareForUnloadWithoutConfirmation: EO
+        } = yO;
         try {
-          bY()
-        } catch (lY) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", lY), window.onbeforeunload = null
+          EO()
+        } catch (kO) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", kO), window.onbeforeunload = null
         }
-        YY()
+        OO()
       }), (() => {
-        window.onbeforeunload = null, YY()
-      })) : YY()
+        window.onbeforeunload = null, OO()
+      })) : OO()
     }
   },
-  40842: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => DY,
-      f: () => fY,
-      h: () => xY,
-      j: () => oY,
-      l: () => CY,
-      p: () => GY,
-      r: () => KY,
-      v: () => eY,
-      z: () => FY
+  40471: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => RO,
+      d: () => VO,
+      g: () => bO,
+      j: () => gO,
+      n: () => tO,
+      o: () => KO,
+      s: () => DO,
+      t: () => UO,
+      x: () => wO
     });
-    var lY = bY(6861);
-    const HY = 30,
-      vY = 4;
-    let qY = 0,
-      BY = [],
-      VY = !1,
-      yY = !1,
-      pY = Number.NEGATIVE_INFINITY,
-      ZY = [];
+    var kO = EO(6672);
+    const LO = 30,
+      zO = 4;
+    let nO = 0,
+      dO = [],
+      BO = !1,
+      HO = !1,
+      QO = Number.NEGATIVE_INFINITY,
+      hO = [];
 
-    function fY() {
-      0 === qY && (VY = !1, yY = !1), qY++;
-      let YY = !1;
+    function VO() {
+      0 === nO && (BO = !1, HO = !1), nO++;
+      let OO = !1;
       return () => {
-        YY || (YY = !0, qY--)
+        OO || (OO = !0, nO--)
       }
     }
 
-    function CY() {
-      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HY;
-      qY + BY.length === 0 && (VY = !1);
-      const QY = {
-        fps: YY
+    function tO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : LO;
+      nO + dO.length === 0 && (BO = !1);
+      const yO = {
+        fps: OO
       };
-      return BY.push(QY), () => {
-        const YY = BY.indexOf(QY);
-        YY >= 0 && BY.splice(YY, 1)
+      return dO.push(yO), () => {
+        const OO = dO.indexOf(yO);
+        OO >= 0 && dO.splice(OO, 1)
       }
     }
 
-    function oY(YY) {
-      YY && (yY = !0)
+    function gO(OO) {
+      OO && (HO = !0)
     }
 
-    function FY() {
-      return yY
+    function wO() {
+      return HO
     }
 
-    function xY(YY) {
-      VY = YY
+    function bO(OO) {
+      BO = OO
     }
 
-    function KY() {
-      return qY > 0
+    function DO() {
+      return nO > 0
     }
 
-    function eY(YY) {
-      return (0, lY.e)(YY), !(qY + BY.length > 0 && (VY || YY - pY < 1e3 / Math.min(qY > 0 ? HY : 1 / 0, ...BY.map((YY => YY.fps))) - vY)) && (pY = YY, !0)
+    function UO(OO) {
+      return (0, kO.b)(OO), !(nO + dO.length > 0 && (BO || OO - QO < 1e3 / Math.min(nO > 0 ? LO : 1 / 0, ...dO.map((OO => OO.fps))) - zO)) && (QO = OO, !0)
     }
 
-    function DY(YY) {
-      return ZY.push(YY), () => {
-        ZY = ZY.filter((QY => QY !== YY))
+    function RO(OO) {
+      return hO.push(OO), () => {
+        hO = hO.filter((yO => yO !== OO))
       }
     }
 
-    function GY() {
-      if (0 === ZY.length) return;
-      const YY = ZY;
-      ZY = [];
-      for (const bY of YY) try {
-        bY()
-      } catch (QY) {
-        console.warn("[bloxd-previews] an after-draw callback threw", QY)
+    function KO() {
+      if (0 === hO.length) return;
+      const OO = hO;
+      hO = [];
+      for (const EO of OO) try {
+        EO()
+      } catch (yO) {
+        console.warn("[bloxd-previews] an after-draw callback threw", yO)
       }
     }
   },
-  43302: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => LY,
-      g: () => fY,
-      j: () => DY,
-      l: () => AY,
-      p: () => GY,
-      s: () => mY
+  43003: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => FO,
+      f: () => VO,
+      h: () => RO,
+      i: () => cO,
+      k: () => KO,
+      m: () => fO
     });
-    var lY = bY(878),
-      HY = bY(16),
-      vY = bY(18),
-      qY = bY(5615),
-      BY = bY(1636),
-      VY = bY(38210),
-      yY = bY(997),
-      pY = bY(105),
-      ZY = bY(869);
+    var kO = EO(791),
+      LO = EO(21),
+      zO = EO(24),
+      nO = EO(5498),
+      dO = EO(1478),
+      BO = EO(37905),
+      HO = EO(877),
+      QO = EO(92),
+      hO = EO(784);
 
-    function fY() {
-      var YY;
-      const QY = (0, qY.z)(),
-        bY = function(YY, QY) {
+    function VO() {
+      var OO;
+      const yO = (0, nO.D)(),
+        EO = function(OO, yO) {
           return {
-            sampleCount: YY.antiAliasing ? 4 : 1,
-            n: (0, qY.q)(YY.pixelScale, QY),
-            pixelated: (0, qY.o)(YY.pixelSmoothing)
+            sampleCount: OO.antiAliasing ? 4 : 1,
+            n: (0, nO.r)(OO.pixelScale, yO),
+            pixelated: (0, nO.o)(OO.pixelSmoothing)
           }
-        }(HY.d.get("clientEscMenuOptions"), QY);
-      return bY.sampleCount > 1 && (0, VY.b)() && (bY.sampleCount = 1), bY.n = null !== (YY = (0, VY.s)()) && void 0 !== YY ? YY : bY.n, lY.k.includes((0, pY.getSoftwareRenderer)()) && (bY.sampleCount = 1, bY.n = Math.max(bY.n, (0, qY.q)(ZY.o.pixelScale, QY))), bY
+        }(LO.e.get("clientEscMenuOptions"), yO);
+      return EO.sampleCount > 1 && (0, BO.b)() && (EO.sampleCount = 1), EO.n = null !== (OO = (0, BO.n)()) && void 0 !== OO ? OO : EO.n, kO.k.includes((0, QO.getSoftwareRenderer)()) && (EO.sampleCount = 1, EO.n = Math.max(EO.n, (0, nO.r)(hO.t.pixelScale, yO))), EO
     }
-    let CY = null,
-      oY = null;
-    const FY = new Set;
-    let xY = null;
+    let tO = null,
+      gO = null;
+    const wO = new Set;
+    let bO = null;
 
-    function KY() {
-      for (const YY of FY) YY()
+    function DO() {
+      for (const OO of wO) OO()
     }
 
-    function eY() {
-      if (null === CY) {
-        const YY = document.createElement("div");
-        YY.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", YY.setAttribute("aria-hidden", "true"), document.body.append(YY), oY = YY, CY = new qY.b(YY, KY)
+    function UO() {
+      if (null === tO) {
+        const OO = document.createElement("div");
+        OO.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", OO.setAttribute("aria-hidden", "true"), document.body.append(OO), gO = OO, tO = new nO.e(OO, DO)
       }
-      return CY
+      return tO
     }
 
-    function DY(YY) {
-      const QY = (0, qY.k)(),
-        [bY, lY] = eY().size(QY);
-      return (0, qY.h)(bY, lY, QY, YY.n)
+    function RO(OO) {
+      const yO = (0, nO.j)(),
+        [EO, kO] = UO().size(yO);
+      return (0, nO.h)(EO, kO, yO, OO.n)
     }
 
-    function GY(YY) {
-      var QY, bY, lY, HY;
-      const vY = (0, qY.k)(),
-        [VY, yY] = eY().size(vY);
-      if (VY <= 0 || yY <= 0) return null;
-      const pY = (0, qY.h)(VY, yY, vY, fY().n);
-      return (0, qY.d)(YY, pY), YY.style.left = `${null!==(QY=null===(bY=xY)||void 0===bY?void 0:bY.rect.left)&&void 0!==QY?QY:0}px`, YY.style.top = `${null!==(lY=null===(HY=xY)||void 0===HY?void 0:HY.rect.top)&&void 0!==lY?lY:0}px`, (0, BY.jb)(YY.style, xY), pY
+    function KO(OO) {
+      var yO, EO, kO, LO;
+      const zO = (0, nO.j)(),
+        [BO, HO] = UO().size(zO);
+      if (BO <= 0 || HO <= 0) return null;
+      const QO = (0, nO.h)(BO, HO, zO, VO().n);
+      return (0, nO.f)(OO, QO), OO.style.left = `${null!==(yO=null===(EO=bO)||void 0===EO?void 0:EO.rect.left)&&void 0!==yO?yO:0}px`, OO.style.top = `${null!==(kO=null===(LO=bO)||void 0===LO?void 0:LO.rect.top)&&void 0!==kO?kO:0}px`, (0, dO.ab)(OO.style, bO), QO
     }
 
-    function AY(YY) {
-      xY = YY, eY(), (0, BY.ab)(oY.style, YY, ""), KY()
+    function cO(OO) {
+      bO = OO, UO(), (0, dO.U)(gO.style, OO, ""), DO()
     }
 
-    function LY(YY, QY) {
-      YY.style.imageRendering = (0, qY.C)(QY.pixelated)
+    function FO(OO, yO) {
+      OO.style.imageRendering = (0, nO.G)(yO.pixelated)
     }
 
-    function mY(YY, QY) {
-      const bY = (0, vY.p)("appManagerUpdated|clientEscMenuOptions", (() => {
-          LY(YY, fY()), QY()
+    function fO(OO, yO) {
+      const EO = (0, zO.n)("appManagerUpdated|clientEscMenuOptions", (() => {
+          FO(OO, VO()), yO()
         })),
-        lY = (0, VY.A)(QY),
-        HY = (0, yY.q)(QY);
-      return eY(), FY.add(QY), () => {
-        bY(), lY(), HY(), FY.delete(QY)
+        kO = (0, BO.E)(yO),
+        LO = (0, HO.q)(yO);
+      return UO(), wO.add(yO), () => {
+        EO(), kO(), LO(), wO.delete(yO)
       }
     }
   },
-  43428: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => vY
+  43113: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => zO
     });
-    var lY = bY(43435),
-      HY = bY(43421);
-    const vY = new class {
-      constructor(YY) {
-        this.pack = YY, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, YY.onWanted((() => {
+    var kO = EO(43121),
+      LO = EO(43105);
+    const zO = new class {
+      constructor(OO) {
+        this.pack = OO, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, OO.onWanted((() => {
           this.release()
         }))
       }
-      setGame(YY) {
-        if (void 0 === YY && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(OO) {
+        if (void 0 === OO && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const QY = this.inGame();
-        if (this.game = YY, this.update(), this.inGame() !== QY)
-          for (const bY of this.gameListeners) bY()
+        const yO = this.inGame();
+        if (this.game = OO, this.update(), this.inGame() !== yO)
+          for (const EO of this.gameListeners) EO()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(YY) {
-        return this.gameListeners.add(YY), () => {
-          this.gameListeners.delete(YY)
+      onGameChange(OO) {
+        return this.gameListeners.add(OO), () => {
+          this.gameListeners.delete(OO)
         }
       }
-      unwantedLeave(YY) {
-        YY && void 0 !== this.game ? this.hold = {
+      unwantedLeave(OO) {
+        OO && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(YY) {
-        null !== YY && YY === this.hold && this.release()
+      releaseHold(OO) {
+        null !== OO && OO === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const YY = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, YY && this.setGame(void 0)
+        const OO = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, OO && this.setGame(void 0)
       }
-      setSettled(YY) {
-        this.settle = YY, this.update()
+      setSettled(OO) {
+        this.settle = OO, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, lY.c)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, kO.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(HY.d)
+    }(LO.h)
   },
-  43383: (YY, QY, bY) => {
-    bY.d(QY, {
-      b: () => yY,
-      c: () => LY,
-      e: () => pY,
-      g: () => wY,
-      k: () => CY,
-      l: () => hY,
-      n: () => cY,
-      q: () => gY,
-      s: () => zY,
-      u: () => jY
+  43073: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => HO,
+      d: () => FO,
+      e: () => QO,
+      h: () => mO,
+      j: () => tO,
+      l: () => pO,
+      o: () => JO,
+      p: () => sO,
+      r: () => oO,
+      v: () => vO
     });
-    var lY = bY(3230),
-      HY = bY(5570);
-    const vY = 8388608,
-      qY = 65536;
-    const BY = 1e3,
-      VY = 3e4;
-    class yY extends Error {
-      constructor(YY, QY, bY) {
-        super(`${"fetch"===YY?"fetching":"decoding"} ${QY} failed`, bY), this.stage = YY, this.source = QY, this.name = "ShellImageError"
+    var kO = EO(3174),
+      LO = EO(5445);
+    const zO = 8388608,
+      nO = 65536;
+    const dO = 1e3,
+      BO = 3e4;
+    class HO extends Error {
+      constructor(OO, yO, EO) {
+        super(`${"fetch"===OO?"fetching":"decoding"} ${yO} failed`, EO), this.stage = OO, this.source = yO, this.name = "ShellImageError"
       }
     }
-    async function pY(YY) {
-      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lY.E,
-        bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return oY(await ZY(YY, QY), "string" === typeof YY ? YY : null, bY)
+    async function QO(OO) {
+      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kO.z,
+        EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return gO(await hO(OO, yO), "string" === typeof OO ? OO : null, EO)
     }
-    async function ZY(YY, QY) {
-      if ("string" !== typeof YY) return YY;
+    async function hO(OO, yO) {
+      if ("string" !== typeof OO) return OO;
       try {
-        return await QY(YY)
-      } catch (bY) {
-        throw new yY("fetch", YY, {
-          cause: bY
+        return await yO(OO)
+      } catch (EO) {
+        throw new HO("fetch", OO, {
+          cause: EO
         })
       }
     }
-    let fY = null;
+    let VO = null;
 
-    function CY(YY) {
-      fY = YY
+    function tO(OO) {
+      VO = OO
     }
-    async function oY(YY, QY, bY) {
-      const lY = fY,
-        HY = null === lY ? 0 : performance.now();
-      let vY, qY = 0;
+    async function gO(OO, yO, EO) {
+      const kO = VO,
+        LO = null === kO ? 0 : performance.now();
+      let zO, nO = 0;
       try {
-        const QY = new Blob([YY.slice()], {
+        const yO = new Blob([OO.slice()], {
             type: "image/png"
           }),
-          HY = createImageBitmap(QY, {
+          LO = createImageBitmap(yO, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: bY
+            imageOrientation: EO
           });
-        qY = null === lY ? 0 : performance.now(), vY = await HY
-      } catch (BY) {
-        throw new yY("decode", null !== QY && void 0 !== QY ? QY : `${YY.byteLength} bytes`, {
-          cause: BY
+        nO = null === kO ? 0 : performance.now(), zO = await LO
+      } catch (dO) {
+        throw new HO("decode", null !== yO && void 0 !== yO ? yO : `${OO.byteLength} bytes`, {
+          cause: dO
         })
       }
-      if (null !== lY) try {
-        lY({
-          url: QY,
-          bytes: YY.byteLength,
-          width: vY.width,
-          height: vY.height,
-          startMs: HY,
-          returnedMs: qY,
+      if (null !== kO) try {
+        kO({
+          url: yO,
+          bytes: OO.byteLength,
+          width: zO.width,
+          height: zO.height,
+          startMs: LO,
+          returnedMs: nO,
           resolvedMs: performance.now()
         })
-      } catch (VY) {
-        console.warn("an image decode listener threw", VY)
+      } catch (BO) {
+        console.warn("an image decode listener threw", BO)
       }
-      return vY
+      return zO
     }
-    let FY = null;
-    const xY = new Map;
-    let KY = 1;
-    const eY = new Map,
-      DY = new Map,
-      GY = new Map;
-    let AY = null;
+    let wO = null;
+    const bO = new Map;
+    let DO = 1;
+    const UO = new Map,
+      RO = new Map,
+      KO = new Map;
+    let cO = null;
 
-    function LY(YY) {
-      var QY;
-      if (FY = YY, null !== YY) {
-        null === (QY = YY.bYY) || void 0 === QY || QY.call(YY, rY);
-        for (const [QY, bY] of xY) mY(YY, QY, bY);
-        xY.clear()
+    function FO(OO) {
+      var yO;
+      if (wO = OO, null !== OO) {
+        null === (yO = OO.J9) || void 0 === yO || yO.call(OO, ZO);
+        for (const [yO, EO] of bO) fO(OO, yO, EO);
+        bO.clear()
       }
     }
 
-    function mY(YY, QY, bY) {
-      eY.has(QY) && void 0 !== YY.vYY ? YY.vYY(QY, bY) : YY.lYY(QY, bY)
+    function fO(OO, yO, EO) {
+      UO.has(yO) && void 0 !== OO.K4 ? OO.K4(yO, EO) : OO.i9(yO, EO)
     }
 
-    function PY(YY, QY) {
-      FY ? mY(FY, YY, QY) : xY.set(YY, QY)
+    function GO(OO, yO) {
+      wO ? fO(wO, OO, yO) : bO.set(OO, yO)
     }
 
-    function rY(YY) {
-      const QY = eY.get(YY);
-      void 0 === QY || QY.decoding || (QY.decoding = !0, oY(QY.bytes, QY.url, QY.orientation).then((bY => {
-        QY.decoding = !1, eY.get(YY) === QY ? (QY.failures = 0, PY(YY, bY)) : bY.close()
-      }), (bY => {
-        QY.decoding = !1, QY.failures++, 1 === QY.failures && console.warn(`shellImages: decoding image ${YY} again failed; trying again until it decodes`, bY), setTimeout((() => {
-          rY(YY)
-        }), Math.min(BY * 2 ** (QY.failures - 1), VY))
+    function ZO(OO) {
+      const yO = UO.get(OO);
+      void 0 === yO || yO.decoding || (yO.decoding = !0, gO(yO.bytes, yO.url, yO.orientation).then((EO => {
+        yO.decoding = !1, UO.get(OO) === yO ? (yO.failures = 0, GO(OO, EO)) : EO.close()
+      }), (EO => {
+        yO.decoding = !1, yO.failures++, 1 === yO.failures && console.warn(`shellImages: decoding image ${OO} again failed; trying again until it decodes`, EO), setTimeout((() => {
+          ZO(OO)
+        }), Math.min(dO * 2 ** (yO.failures - 1), BO))
       })))
     }
 
-    function jY() {
-      var YY;
-      return "function" === typeof(null === (YY = FY) || void 0 === YY ? void 0 : YY.bbY)
+    function vO() {
+      var OO;
+      return "function" === typeof(null === (OO = wO) || void 0 === OO ? void 0 : OO.ayO)
     }
 
-    function cY(YY, QY, bY) {
-      const lY = FY;
-      if (void 0 === (null === lY || void 0 === lY ? void 0 : lY.bbY)) return null;
-      const HY = KY++;
-      return lY.bbY(HY, QY, bY, YY), HY
+    function JO(OO, yO, EO) {
+      const kO = wO;
+      if (void 0 === (null === kO || void 0 === kO ? void 0 : kO.ayO)) return null;
+      const LO = DO++;
+      return kO.ayO(LO, yO, EO, OO), LO
     }
 
-    function hY(YY) {
-      const QY = KY++;
-      return PY(QY, YY), QY
+    function pO(OO) {
+      const yO = DO++;
+      return GO(yO, OO), yO
     }
-    async function wY(YY, QY) {
-      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lY.E,
-        HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        vY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (vY && "string" === typeof QY && function() {
-          if (null === AY) {
+    async function mO(OO, yO) {
+      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kO.z,
+        LO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        zO = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (zO && "string" === typeof yO && function() {
+          if (null === cO) {
             if ("undefined" === typeof window) return !1;
-            let YY = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === YY) try {
-              YY = window.localStorage.getItem("labAtlasReuse")
+            let OO = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === OO) try {
+              OO = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            AY = "off" !== YY
+            cO = "off" !== OO
           }
-          return AY
+          return cO
         }()) {
-        const lY = function(YY, QY, bY, lY) {
-          const HY = `${bY} ${YY}`,
-            vY = DY.get(HY);
-          if (void 0 === vY) {
-            const vY = {
-              key: HY,
-              holders: new Set([lY]),
-              loaded: dY(YY, QY, bY, !0)
+        const kO = function(OO, yO, EO, kO) {
+          const LO = `${EO} ${OO}`,
+            zO = RO.get(LO);
+          if (void 0 === zO) {
+            const zO = {
+              key: LO,
+              holders: new Set([kO]),
+              loaded: jO(OO, yO, EO, !0)
             };
-            return DY.set(HY, vY), vY.loaded.then((YY => {
-              GY.set(YY.id, vY)
+            return RO.set(LO, zO), zO.loaded.then((OO => {
+              KO.set(OO.id, zO)
             }), (() => {
-              DY.get(HY) === vY && DY.delete(HY)
-            })), vY.loaded
+              RO.get(LO) === zO && RO.delete(LO)
+            })), zO.loaded
           }
-          if (vY.holders.has(lY)) return null;
-          return vY.holders.add(lY), vY.loaded.catch((() => dY(YY, QY, bY, !0)))
-        }(QY, bY, HY, YY);
-        if (null !== lY) return lY
+          if (zO.holders.has(kO)) return null;
+          return zO.holders.add(kO), zO.loaded.catch((() => jO(OO, yO, EO, !0)))
+        }(yO, EO, LO, OO);
+        if (null !== kO) return kO
       }
-      return dY(QY, bY, HY, vY)
+      return jO(yO, EO, LO, zO)
     }
-    async function dY(YY, QY, bY, lY) {
-      const BY = "string" === typeof YY ? YY : null,
-        VY = await ZY(YY, QY),
-        yY = await oY(VY, BY, bY),
+    async function jO(OO, yO, EO, kO) {
+      const dO = "string" === typeof OO ? OO : null,
+        BO = await hO(OO, yO),
+        HO = await gO(BO, dO, EO),
         {
-          width: pY,
-          height: fY
-        } = yY,
-        CY = KY++;
-      return lY && pY * fY * 4 >= ((0, HY.g)() ? qY : vY) && eY.set(CY, {
-        bytes: VY.slice(),
-        url: BY,
-        orientation: bY,
+          width: QO,
+          height: VO
+        } = HO,
+        tO = DO++;
+      return kO && QO * VO * 4 >= ((0, LO.h)() ? nO : zO) && UO.set(tO, {
+        bytes: BO.slice(),
+        url: dO,
+        orientation: EO,
         decoding: !1,
         failures: 0
-      }), PY(CY, yY), {
-        id: CY,
-        width: pY,
-        height: fY
+      }), GO(tO, HO), {
+        id: tO,
+        width: QO,
+        height: VO
       }
     }
 
-    function gY(YY, QY) {
-      const bY = GY.get(QY);
-      void 0 !== bY && (!bY.holders.delete(YY) || bY.holders.size > 0) || iY(QY)
+    function sO(OO, yO) {
+      const EO = KO.get(yO);
+      void 0 !== EO && (!EO.holders.delete(OO) || EO.holders.size > 0) || iO(yO)
     }
 
-    function zY(YY) {
-      const QY = GY.get(YY);
-      void 0 !== QY && QY.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${YY} is shared: releaseHeldImage releases it once its last holder does`) : iY(YY)
+    function oO(OO) {
+      const yO = KO.get(OO);
+      void 0 !== yO && yO.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${OO} is shared: releaseHeldImage releases it once its last holder does`) : iO(OO)
     }
 
-    function iY(YY) {
-      var QY;
-      const bY = GY.get(YY);
-      void 0 !== bY && (GY.delete(YY), DY.get(bY.key) === bY && DY.delete(bY.key)), eY.delete(YY);
-      const lY = xY.get(YY);
-      if (lY) return lY.close(), void xY.delete(YY);
-      null === (QY = FY) || void 0 === QY || QY.qYY(YY)
+    function iO(OO) {
+      var yO;
+      const EO = KO.get(OO);
+      void 0 !== EO && (KO.delete(OO), RO.get(EO.key) === EO && RO.delete(EO.key)), UO.delete(OO);
+      const kO = bO.get(OO);
+      if (kO) return kO.close(), void bO.delete(OO);
+      null === (yO = wO) || void 0 === yO || yO.o4(OO)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

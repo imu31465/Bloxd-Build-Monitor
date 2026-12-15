@@ -1,24 +1,24 @@
 export const id = 248;
 export const ids = [248];
 export const modules = {
-  37929: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      FORMER_BLOCK_IMAGE_NAMES: () => lY,
-      textureAnimationData: () => HY.p,
-      textureNameToIndex: () => HY.q
+  37610: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      FORMER_BLOCK_IMAGE_NAMES: () => kO,
+      textureAnimationData: () => LO.u,
+      textureNameToIndex: () => LO.y
     });
-    const lY = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((YY => [YY, `${YY}_block`])));
-    var HY = bY(12541)
+    const kO = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((OO => [OO, `${OO}_block`])));
+    var LO = EO(12305)
   },
-  12684: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => HY,
-      e: () => vY
+  12428: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => LO,
+      h: () => zO
     });
-    var lY = bY(12597);
-    const HY = "Air",
-      vY = Object.freeze(new lY.g(HY, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var kO = EO(12338);
+    const LO = "Air",
+      zO = Object.freeze(new kO.h(LO, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

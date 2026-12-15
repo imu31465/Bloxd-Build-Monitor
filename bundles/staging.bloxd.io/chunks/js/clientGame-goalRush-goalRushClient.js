@@ -1,73 +1,73 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  65984: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => HY
+  65559: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => LO
     });
-    const lY = .4,
-      HY = function(YY, QY, bY, HY) {
-        let vY, {
-            localPlayerId: qY
-          } = HY,
-          BY = !1,
-          VY = null,
-          yY = null,
-          pY = null,
-          ZY = 1,
-          fY = null,
-          CY = 0,
-          oY = 0;
+    const kO = .4,
+      LO = function(OO, yO, EO, LO) {
+        let zO, {
+            localPlayerId: nO
+          } = LO,
+          dO = !1,
+          BO = null,
+          HO = null,
+          QO = null,
+          hO = 1,
+          VO = null,
+          tO = 0,
+          gO = 0;
 
-        function FY() {
-          if (fY) {
-            const YY = fY;
-            YY.fade(YY.getVolume(), 0, 500), setTimeout((() => {
-              YY.stop()
-            }), 500), fY = null
+        function wO() {
+          if (VO) {
+            const OO = VO;
+            OO.fade(OO.getVolume(), 0, 500), setTimeout((() => {
+              OO.stop()
+            }), 500), VO = null
           }
-          oY = 0
+          gO = 0
         }
 
-        function xY(YY) {
-          var QY;
-          if (!VY || BY || null === yY) return void(fY && FY());
-          const bY = Date.now();
-          if (!fY || bY - CY > 54e3) {
-            if (fY) {
-              const YY = fY;
-              YY.fade(YY.getVolume(), 0, 2e3), setTimeout((() => {
-                YY.stop()
+        function bO(OO) {
+          var yO;
+          if (!BO || dO || null === HO) return void(VO && wO());
+          const EO = Date.now();
+          if (!VO || EO - tO > 54e3) {
+            if (VO) {
+              const OO = VO;
+              OO.fade(OO.getVolume(), 0, 2e3), setTimeout((() => {
+                OO.stop()
               }), 2e3)
             }
-            fY = vY.playSound(qY, "crowdAmbience", lY, 1), CY = bY, oY = lY
+            VO = zO.playSound(nO, "crowdAmbience", kO, 1), tO = EO, gO = kO
           }
-          const HY = function() {
-              if (null === yY || null === pY || !VY) return 0;
-              const YY = vY.getPositionView(VY);
-              if (!YY) return 0;
-              const QY = Math.abs(YY[2] - yY),
-                bY = Math.abs(YY[2] - pY),
-                lY = Math.min(QY, bY);
-              return Math.max(0, 1 - lY / ZY)
+          const LO = function() {
+              if (null === HO || null === QO || !BO) return 0;
+              const OO = zO.getPositionView(BO);
+              if (!OO) return 0;
+              const yO = Math.abs(OO[2] - HO),
+                EO = Math.abs(OO[2] - QO),
+                kO = Math.min(yO, EO);
+              return Math.max(0, 1 - kO / hO)
             }(),
-            xY = YY / 1e3;
-          oY += (lY + .6 * HY - oY) * Math.min(1, 2 * xY), null === (QY = fY) || void 0 === QY || QY.setRelativeVolume(oY)
+            bO = OO / 1e3;
+          gO += (kO + .6 * LO - gO) * Math.min(1, 2 * bO), null === (yO = VO) || void 0 === yO || yO.setRelativeVolume(gO)
         }
         return {
-          onCreate: YY => {
-            vY = YY
+          onCreate: OO => {
+            zO = OO
           },
-          onReceivedMessageFromServer: (YY, QY) => {
-            var bY;
-            "ballState" === YY ? (VY = null !== (bY = QY.eId) && void 0 !== bY ? bY : null, VY || FY()) : "frozen" === YY ? BY = QY.frozen : "pitchInfo" === YY && (yY = QY.goalZRed, pY = QY.goalZBlue, ZY = Math.abs(pY - yY) / 2)
+          onReceivedMessageFromServer: (OO, yO) => {
+            var EO;
+            "ballState" === OO ? (BO = null !== (EO = yO.eId) && void 0 !== EO ? EO : null, BO || wO()) : "frozen" === OO ? dO = yO.frozen : "pitchInfo" === OO && (HO = yO.goalZRed, QO = yO.goalZBlue, hO = Math.abs(QO - HO) / 2)
           },
-          AZ: YY => {
-            xY(YY)
+          xh: OO => {
+            bO(OO)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

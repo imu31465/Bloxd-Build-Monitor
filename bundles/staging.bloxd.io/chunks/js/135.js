@@ -1,79 +1,79 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  7568: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => fY
+  7374: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => VO
     });
-    var lY = bY(1391),
-      HY = bY.n(lY),
-      vY = bY(1813),
-      qY = bY(1914),
-      BY = bY(4969),
-      VY = bY(802),
-      yY = bY(4918),
-      pY = bY(6216),
-      ZY = bY(1418);
+    var kO = EO(1230),
+      LO = EO.n(kO),
+      zO = EO(1674),
+      nO = EO(1772),
+      dO = EO(4856),
+      BO = EO(741),
+      HO = EO(4804),
+      QO = EO(6079),
+      hO = EO(1265);
 
-    function fY(YY) {
+    function VO(OO) {
       let {
-        game: QY
-      } = YY;
-      const bY = (0, VY.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        lY = (0, yY.f)(QY, bY),
-        fY = (0, BY.e)(lY),
-        CY = void 0 !== fY.blurhash;
-      return (0, ZY.jsxs)("div", {
+        game: yO
+      } = OO;
+      const EO = (0, BO.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kO = (0, HO.g)(yO, EO),
+        VO = (0, dO.f)(kO),
+        tO = void 0 !== VO.blurhash;
+      return (0, hO.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [fY.isLoading && !CY && (0, ZY.jsx)(qY.d, {
+        children: [VO.isLoading && !tO && (0, hO.jsx)(nO.d, {
           loaderType: "Secondary"
-        }), !fY.failed && (null !== fY.src || CY) && (0, ZY.jsx)("div", {
-          className: HY()("SchematicImage", pY.j, {
-            SchematicImageFadeIn: fY.fadeIn && !CY
+        }), !VO.failed && (null !== VO.src || tO) && (0, hO.jsx)("div", {
+          className: LO()("SchematicImage", QO.h, {
+            SchematicImageFadeIn: VO.fadeIn && !tO
           }),
-          style: (0, pY.h)(fY),
-          children: (0, ZY.jsx)(pY.d, {
-            image: fY
+          style: (0, QO.e)(VO),
+          children: (0, hO.jsx)(QO.b, {
+            image: VO
           })
-        }), fY.failed && (0, ZY.jsx)("div", {
+        }), VO.failed && (0, hO.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ZY.jsx)(vY.e, {
+          children: (0, hO.jsx)(zO.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  9309: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      default: () => tY
+  9029: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      default: () => qO
     });
-    bY(7566);
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(438),
-      BY = bY(1354),
-      VY = bY(425),
-      yY = bY(1345),
-      pY = bY(1517),
-      ZY = bY(1956),
-      fY = bY(6240),
-      CY = bY(1440),
-      oY = bY(7568),
-      FY = bY(4734),
-      xY = bY(1900),
-      KY = bY(6733),
-      eY = bY(7577),
-      DY = bY(1914),
-      GY = bY(1968),
-      AY = bY(6724),
-      LY = bY(4363),
-      mY = bY(7581),
-      PY = bY(9171),
-      rY = bY(1991),
-      jY = bY(1418);
-    const cY = [{
+    EO(7369);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(399),
+      dO = EO(1213),
+      BO = EO(393),
+      HO = EO(1210),
+      QO = EO(1358),
+      hO = EO(1812),
+      VO = EO(6103),
+      tO = EO(1284),
+      gO = EO(7374),
+      wO = EO(4626),
+      bO = EO(1768),
+      DO = EO(6544),
+      UO = EO(7380),
+      RO = EO(1772),
+      KO = EO(1829),
+      cO = EO(6539),
+      FO = EO(4248),
+      fO = EO(7385),
+      GO = EO(8903),
+      ZO = EO(1850),
+      vO = EO(1265);
+    const JO = [{
         scope: "customGames",
         title: "studio:leaderboardCustomGames"
       }, {
@@ -83,407 +83,407 @@ export const modules = {
         scope: "dormantGames",
         title: "studio:leaderboardDormantGames"
       }],
-      hY = 25,
-      wY = "scope",
-      dY = "category",
-      gY = "customGames";
-    const zY = 7,
-      iY = {
+      pO = 25,
+      mO = "scope",
+      jO = "category",
+      sO = "customGames";
+    const oO = 7,
+      iO = {
         playsPerDay: null,
         avgPlaytimeMinutes: null,
         retention: null
       };
 
-    function uY(YY) {
+    function lO(OO) {
       let {
-        position: QY
-      } = YY;
-      const bY = PY.d[QY];
-      return (0, jY.jsxs)("td", {
-        className: vY()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== bY,
-          [`StudioLeaderboardTopPosition${QY}`]: void 0 !== bY
+        position: yO
+      } = OO;
+      const EO = GO.b[yO];
+      return (0, vO.jsxs)("td", {
+        className: zO()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== EO,
+          [`StudioLeaderboardTopPosition${yO}`]: void 0 !== EO
         }),
-        children: [void 0 !== bY && (0, jY.jsx)("img", {
+        children: [void 0 !== EO && (0, vO.jsx)("img", {
           className: "StudioLeaderboardPositionItem",
-          src: bY,
+          src: EO,
           alt: ""
-        }), QY]
+        }), yO]
       })
     }
 
-    function OY(YY) {
+    function TO(OO) {
       let {
-        discoverability: QY
-      } = YY;
+        discoverability: yO
+      } = OO;
       const {
-        playsPerDay: bY,
-        avgPlaytimeMinutes: HY,
-        retention: vY
-      } = null === QY ? iY : (0, fY.k)(QY);
-      return (0, jY.jsxs)(lY.Fragment, {
-        children: [(0, jY.jsx)("td", {
-          children: null !== bY ? (0, fY.c)(bY) : "-"
-        }), (0, jY.jsx)("td", {
-          children: null !== HY ? (0, fY.e)(HY) : "-"
-        }), (0, jY.jsx)("td", {
-          children: null !== vY ? (0, fY.h)(vY) : "-"
+        playsPerDay: EO,
+        avgPlaytimeMinutes: LO,
+        retention: zO
+      } = null === yO ? iO : (0, VO.i)(yO);
+      return (0, vO.jsxs)(kO.Fragment, {
+        children: [(0, vO.jsx)("td", {
+          children: null !== EO ? (0, VO.d)(EO) : "-"
+        }), (0, vO.jsx)("td", {
+          children: null !== LO ? (0, VO.e)(LO) : "-"
+        }), (0, vO.jsx)("td", {
+          children: null !== zO ? (0, VO.h)(zO) : "-"
         })]
       })
     }
 
-    function WY(YY) {
+    function uO(OO) {
       let {
-        discoverability: QY
-      } = YY;
-      return (0, jY.jsx)("td", {
+        discoverability: yO
+      } = OO;
+      return (0, vO.jsx)("td", {
         className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === QY || void 0 === QY ? void 0 : QY.engagementScore) ? (0, VY.J)(Math.round(QY.engagementScore)) : "-"
+        children: void 0 !== (null === yO || void 0 === yO ? void 0 : yO.engagementScore) ? (0, BO.K)(Math.round(yO.engagementScore)) : "-"
       })
     }
 
-    function tY() {
-      var YY, QY;
+    function qO() {
+      var OO, yO;
       const {
-        t: bY
-      } = (0, pY.B)(), HY = (0, GY.useNavigatePreserveSearch)(), {
-        userContext: vY,
-        isUserContextUpdating: PY
-      } = (0, CY.c)(), iY = (0, LY.j)(), [tY, EY] = (0, AY.n)(), UY = (NY = tY.get(wY), cY.some((YY => YY.scope === NY)) ? NY : gY);
-      var NY;
-      const IY = function(YY) {
-          return qY.bb.includes(YY) ? YY : null
-        }(tY.get(dY)),
-        sY = (0, AY.e)(tY.get(AY.d)),
-        [nY, MY] = (0, lY.useState)(null),
-        [aY, XY] = (0, lY.useState)(!1);
+        t: EO
+      } = (0, QO.B)(), LO = (0, KO.useNavigatePreserveSearch)(), {
+        userContext: zO,
+        isUserContextUpdating: GO
+      } = (0, tO.d)(), iO = (0, FO.o)(), [qO, xO] = (0, cO.n)(), NO = (IO = qO.get(mO), JO.some((OO => OO.scope === IO)) ? IO : sO);
+      var IO;
+      const YO = function(OO) {
+          return nO.U.includes(OO) ? OO : null
+        }(qO.get(jO)),
+        XO = (0, cO.g)(qO.get(cO.e)),
+        [aO, CO] = (0, kO.useState)(null),
+        [PO, rO] = (0, kO.useState)(!1);
 
-      function TY(YY) {
-        EY((QY => {
-          (0, AY.i)(QY, wY, YY.scope === gY ? null : YY.scope), (0, AY.i)(QY, dY, YY.category), (0, AY.l)(QY, YY.page)
+      function WO(OO) {
+        xO((yO => {
+          (0, cO.h)(yO, mO, OO.scope === sO ? null : OO.scope), (0, cO.h)(yO, jO, OO.category), (0, cO.k)(yO, OO.page)
         }))
       }
-      const RY = !PY && vY.playerHasRank("developer"),
-        SY = RY && "allGames" === UY,
-        JY = RY && "dormantGames" === UY;
-      (0, lY.useEffect)((() => {
-        if (PY) return;
-        let YY = !1;
-        return MY(null), XY(!1), ZY.c.getPublishedGamePreviews(vY, {
+      const AO = !GO && zO.playerHasRank("developer"),
+        eO = AO && "allGames" === NO,
+        SO = AO && "dormantGames" === NO;
+      (0, kO.useEffect)((() => {
+        if (GO) return;
+        let OO = !1;
+        return CO(null), rO(!1), hO.d.getPublishedGamePreviews(zO, {
           searchQuery: null,
-          pageNumber: sY,
-          pageSize: hY,
+          pageNumber: XO,
+          pageSize: pO,
           onlyFavouriteGames: !1,
           onlyOwnedGames: !1,
           onlyApprovedGames: !1,
           schematicIdsToExclude: [],
-          gameCategories: null !== IY ? [IY] : [],
+          gameCategories: null !== YO ? [YO] : [],
           upAndComing: !1,
-          dormantGames: JY,
+          dormantGames: SO,
           sortByEngagementScore: !0,
-          firstPartyGameNames: SY ? yY.b : void 0,
+          firstPartyGameNames: eO ? HO.c : void 0,
           includeOwners: !0
-        }).then((QY => {
-          YY || MY(QY)
-        })).catch((QY => {
-          console.error("Failed to load the studio leaderboard", QY), YY || XY(!0)
+        }).then((yO => {
+          OO || CO(yO)
+        })).catch((yO => {
+          console.error("Failed to load the studio leaderboard", yO), OO || rO(!0)
         })), () => {
-          YY = !0
+          OO = !0
         }
-      }), [PY, SY, JY, IY, sY, vY]);
-      const kY = null !== (YY = null === nY || void 0 === nY ? void 0 : nY.results) && void 0 !== YY ? YY : null,
-        YQ = function(YY, QY, bY) {
-          const [HY, vY] = (0, lY.useState)({}), qY = bY ? (null !== YY && void 0 !== YY ? YY : []).flatMap((YY => "firstPartyGame" === YY.type ? [(0, BY.i)(YY.gameNameWithVariation, !0)] : [])).join(",") : "", VY = (0, lY.useMemo)((() => "" === qY ? [] : qY.split(",")), [qY]);
-          return (0, lY.useEffect)((() => {
-            if (0 === VY.length) return void vY({});
-            let YY = !1;
-            return ZY.c.getGamesByAnalyticsIds(QY, VY).then((QY => {
-              YY || vY(QY)
-            })).catch((YY => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", YY)
+      }), [GO, eO, SO, YO, XO, zO]);
+      const MO = null !== (OO = null === aO || void 0 === aO ? void 0 : aO.results) && void 0 !== OO ? OO : null,
+        Oy = function(OO, yO, EO) {
+          const [LO, zO] = (0, kO.useState)({}), nO = EO ? (null !== OO && void 0 !== OO ? OO : []).flatMap((OO => "firstPartyGame" === OO.type ? [(0, dO.f)(OO.gameNameWithVariation, !0)] : [])).join(",") : "", BO = (0, kO.useMemo)((() => "" === nO ? [] : nO.split(",")), [nO]);
+          return (0, kO.useEffect)((() => {
+            if (0 === BO.length) return void zO({});
+            let OO = !1;
+            return hO.d.getGamesByAnalyticsIds(yO, BO).then((yO => {
+              OO || zO(yO)
+            })).catch((OO => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", OO)
             })), () => {
-              YY = !0
+              OO = !0
             }
-          }), [VY, QY]), HY
-        }(kY, vY, RY),
-        QQ = null !== kY ? function(YY, QY, bY, lY, HY) {
-          return YY.map(((YY, vY) => {
-            var qY;
-            const VY = lY + vY + 1;
-            if ("customGame" === YY.type) {
-              const QY = YY.preview;
+          }), [BO, yO]), LO
+        }(MO, zO, AO),
+        yy = null !== MO ? function(OO, yO, EO, kO, LO) {
+          return OO.map(((OO, zO) => {
+            var nO;
+            const BO = kO + zO + 1;
+            if ("customGame" === OO.type) {
+              const yO = OO.preview;
               return {
-                key: QY.schematicId,
-                position: VY,
-                thumbnail: (0, jY.jsx)(oY.c, {
-                  game: QY
+                key: yO.schematicId,
+                position: BO,
+                thumbnail: (0, vO.jsx)(gO.b, {
+                  game: yO
                 }),
-                name: QY.name,
-                owner: YY.owner,
-                category: QY.gameCategory,
-                ccu: QY.ccu,
-                favourites: QY.favourites,
-                discoverability: (0, fY.l)(QY) ? QY : null,
-                url: (0, rY.u)((0, BY.e)(QY.schematicId))
+                name: yO.name,
+                owner: OO.owner,
+                category: yO.gameCategory,
+                ccu: yO.ccu,
+                favourites: yO.favourites,
+                discoverability: (0, VO.j)(yO) ? yO : null,
+                url: (0, ZO.r)((0, dO.d)(yO.schematicId))
               }
             }
-            const yY = YY.gameNameWithVariation,
-              pY = (0, BY.i)(yY, !0);
+            const HO = OO.gameNameWithVariation,
+              QO = (0, dO.f)(HO, !0);
             return {
-              key: yY,
-              position: VY,
-              thumbnail: (0, jY.jsx)(mY.c, {
-                game: yY
+              key: HO,
+              position: BO,
+              thumbnail: (0, vO.jsx)(fO.e, {
+                game: HO
               }),
-              name: (0, rY.q)(yY, HY),
+              name: (0, ZO.n)(HO, LO),
               owner: null,
-              category: (0, rY.i)(yY),
-              ccu: (0, LY.b)(yY, QY),
+              category: (0, ZO.e)(HO),
+              ccu: (0, FO.c)(HO, yO),
               favourites: null,
-              discoverability: null !== (qY = bY[pY]) && void 0 !== qY ? qY : null,
-              url: (0, rY.u)(pY)
+              discoverability: null !== (nO = EO[QO]) && void 0 !== nO ? nO : null,
+              url: (0, ZO.r)(QO)
             }
           }))
-        }(kY, iY, YQ, (sY - 1) * hY, bY) : [],
-        bQ = !aY && null === nY,
-        lQ = !bQ && !aY && 0 === QQ.length,
-        HQ = null !== (QY = null === nY || void 0 === nY ? void 0 : nY.totalPages) && void 0 !== QY ? QY : 1;
-      return (0, jY.jsxs)("div", {
+        }(MO, iO, Oy, (XO - 1) * pO, EO) : [],
+        Ey = !PO && null === aO,
+        ky = !Ey && !PO && 0 === yy.length,
+        Ly = null !== (yO = null === aO || void 0 === aO ? void 0 : aO.totalPages) && void 0 !== yO ? yO : 1;
+      return (0, vO.jsxs)("div", {
         className: "StudioPage StudioLeaderboard",
-        children: [(0, jY.jsx)("div", {
+        children: [(0, vO.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, jY.jsx)("h1", {
+          children: (0, vO.jsx)("h1", {
             className: "StudioPageTitle",
-            children: bY("studio:leaderboard")
+            children: EO("studio:leaderboard")
           })
-        }), (0, jY.jsxs)("div", {
+        }), (0, vO.jsxs)("div", {
           className: "StudioLeaderboardBanner",
-          children: [!JY && (0, jY.jsx)("div", {
-            children: bY("studio:leaderboardBanner")
-          }), JY && (0, jY.jsx)("div", {
-            children: bY("studio:leaderboardDormantBanner")
-          }), (0, jY.jsx)("div", {
-            children: bY("studio:leaderboardMetricsBanner", {
-              days: zY
+          children: [!SO && (0, vO.jsx)("div", {
+            children: EO("studio:leaderboardBanner")
+          }), SO && (0, vO.jsx)("div", {
+            children: EO("studio:leaderboardDormantBanner")
+          }), (0, vO.jsx)("div", {
+            children: EO("studio:leaderboardMetricsBanner", {
+              days: oO
             })
           })]
-        }), RY && (0, jY.jsx)("div", {
+        }), AO && (0, vO.jsx)("div", {
           className: "StudioLeaderboardScopes",
-          children: cY.map((YY => (0, jY.jsx)(xY.Y, {
-            active: UY === YY.scope,
+          children: JO.map((OO => (0, vO.jsx)(bO.X, {
+            active: NO === OO.scope,
             onClick: () => {
-              TY({
-                scope: YY.scope,
-                category: IY,
+              WO({
+                scope: OO.scope,
+                category: YO,
                 page: 1
               })
             },
-            children: bY(YY.title)
-          }, YY.scope)))
-        }), (0, jY.jsxs)("div", {
+            children: EO(OO.title)
+          }, OO.scope)))
+        }), (0, vO.jsxs)("div", {
           className: "StudioLeaderboardCategories",
-          children: [(0, jY.jsx)(xY.Y, {
-            active: null === IY,
+          children: [(0, vO.jsx)(bO.X, {
+            active: null === YO,
             onClick: () => {
-              TY({
-                scope: UY,
+              WO({
+                scope: NO,
                 category: null,
                 page: 1
               })
             },
-            children: bY("studio:leaderboardAllCategories")
-          }), qY.bb.map((YY => (0, jY.jsx)(xY.Y, {
-            active: IY === YY,
+            children: EO("studio:leaderboardAllCategories")
+          }), nO.U.map((OO => (0, vO.jsx)(bO.X, {
+            active: YO === OO,
             onClick: () => {
-              TY({
-                scope: UY,
-                category: YY,
+              WO({
+                scope: NO,
+                category: OO,
                 page: 1
               })
             },
-            children: (0, qY.ob)(YY)
-          }, YY)))]
-        }), bQ && (0, jY.jsx)("div", {
+            children: (0, nO.cb)(OO)
+          }, OO)))]
+        }), Ey && (0, vO.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, jY.jsx)(DY.d, {})
-        }), aY && (0, jY.jsx)("div", {
+          children: (0, vO.jsx)(RO.d, {})
+        }), PO && (0, vO.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: bY("studio:failedToLoadLeaderboard")
-        }), lQ && (0, jY.jsx)("div", {
+          children: EO("studio:failedToLoadLeaderboard")
+        }), ky && (0, vO.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: bY("studio:leaderboardEmpty")
-        }), !bQ && !aY && !lQ && (0, jY.jsx)("div", {
+          children: EO("studio:leaderboardEmpty")
+        }), !Ey && !PO && !ky && (0, vO.jsx)("div", {
           className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, jY.jsx)(eY.e, {
+          children: (0, vO.jsx)(UO.c, {
             className: "StudioTable",
             columns: [{
               key: "position",
               header: "#"
             }, {
               key: "game",
-              header: bY("general:game")
+              header: EO("general:game")
             }, {
               key: "owner",
-              header: bY("general:owner")
-            }, ...null === IY ? [{
+              header: EO("general:owner")
+            }, ...null === YO ? [{
               key: "category",
-              header: bY("general:category")
-            }] : [], ...RY ? [{
+              header: EO("general:category")
+            }] : [], ...AO ? [{
               key: "engagementScore",
               header: "engagementScore"
             }] : [], {
               key: "playsPerDay",
-              header: bY("studio:leaderboardPlaysPerDay")
+              header: EO("studio:leaderboardPlaysPerDay")
             }, {
               key: "sessionLength",
-              header: bY("studio:leaderboardSessionLength")
+              header: EO("studio:leaderboardSessionLength")
             }, {
               key: "retention",
-              header: bY("studio:leaderboardSessionsPerPlayer")
-            }, ...JY ? [] : [{
+              header: EO("studio:leaderboardSessionsPerPlayer")
+            }, ...SO ? [] : [{
               key: "ccu",
-              header: bY("studio:metricCcu")
+              header: EO("studio:metricCcu")
             }], {
               key: "favourites",
-              header: bY("general:favourites")
+              header: EO("general:favourites")
             }],
-            rows: QQ,
-            getRowKey: YY => YY.key,
-            renderRow: YY => (0, jY.jsxs)("tr", {
+            rows: yy,
+            getRowKey: OO => OO.key,
+            renderRow: OO => (0, vO.jsxs)("tr", {
               onClick: () => {
-                HY(YY.url)
+                LO(OO.url)
               },
-              children: [(0, jY.jsx)(uY, {
-                position: YY.position
-              }), (0, jY.jsx)("td", {
-                children: (0, jY.jsx)(mY.e, {
-                  thumbnail: YY.thumbnail,
-                  name: YY.name
+              children: [(0, vO.jsx)(lO, {
+                position: OO.position
+              }), (0, vO.jsx)("td", {
+                children: (0, vO.jsx)(fO.i, {
+                  thumbnail: OO.thumbnail,
+                  name: OO.name
                 })
-              }), (0, jY.jsxs)("td", {
+              }), (0, vO.jsxs)("td", {
                 className: "StudioLeaderboardOwner",
-                children: [null === YY.owner && "-", null !== YY.owner && (0, jY.jsx)(FY.f, {
-                  playerSocialPreview: YY.owner,
+                children: [null === OO.owner && "-", null !== OO.owner && (0, vO.jsx)(wO.d, {
+                  playerSocialPreview: OO.owner,
                   showLocation: !1,
                   opensProfileCard: !1
                 })]
-              }), null === IY && (0, jY.jsx)("td", {
-                children: (0, qY.ob)(YY.category)
-              }), RY && (0, jY.jsx)(WY, {
-                discoverability: YY.discoverability
-              }), (0, jY.jsx)(OY, {
-                discoverability: YY.discoverability
-              }), !JY && (0, jY.jsx)("td", {
-                children: null !== YY.ccu ? (0, VY.J)(YY.ccu) : "-"
-              }), (0, jY.jsx)("td", {
-                children: null !== YY.favourites ? (0, VY.J)(YY.favourites) : "-"
+              }), null === YO && (0, vO.jsx)("td", {
+                children: (0, nO.cb)(OO.category)
+              }), AO && (0, vO.jsx)(uO, {
+                discoverability: OO.discoverability
+              }), (0, vO.jsx)(TO, {
+                discoverability: OO.discoverability
+              }), !SO && (0, vO.jsx)("td", {
+                children: null !== OO.ccu ? (0, BO.K)(OO.ccu) : "-"
+              }), (0, vO.jsx)("td", {
+                children: null !== OO.favourites ? (0, BO.K)(OO.favourites) : "-"
               })]
             })
           })
-        }), !aY && (0, jY.jsx)(KY.c, {
+        }), !PO && (0, vO.jsx)(DO.e, {
           className: "AnimFadeIn",
-          page: sY,
-          totalPages: HQ,
-          onSetPage: YY => {
-            TY({
-              scope: UY,
-              category: IY,
-              page: YY
+          page: XO,
+          totalPages: Ly,
+          onSetPage: OO => {
+            WO({
+              scope: NO,
+              category: YO,
+              page: OO
             })
           }
         })]
       })
     }
   },
-  7581: (YY, QY, bY) => {
-    bY.d(QY, {
-      c: () => qY,
-      e: () => vY
+  7385: (OO, yO, EO) => {
+    EO.d(yO, {
+      e: () => nO,
+      i: () => zO
     });
-    var lY = bY(1991),
-      HY = bY(1418);
+    var kO = EO(1850),
+      LO = EO(1265);
 
-    function vY(YY) {
+    function zO(OO) {
       let {
-        thumbnail: QY,
-        name: bY
-      } = YY;
-      return (0, HY.jsxs)("div", {
+        thumbnail: yO,
+        name: EO
+      } = OO;
+      return (0, LO.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, HY.jsx)("div", {
+        children: [(0, LO.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: QY
-        }), (0, HY.jsx)("span", {
+          children: yO
+        }), (0, LO.jsx)("span", {
           className: "StudioTableGameName",
-          children: bY
+          children: EO
         })]
       })
     }
 
-    function qY(YY) {
+    function nO(OO) {
       let {
-        game: QY
-      } = YY;
-      return (0, HY.jsx)("img", {
+        game: yO
+      } = OO;
+      return (0, LO.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, lY.p)(QY),
+        src: (0, kO.k)(yO),
         alt: ""
       })
     }
   },
-  9171: (YY, QY, bY) => {
-    bY.d(QY, {
-      d: () => lY
+  8903: (OO, yO, EO) => {
+    EO.d(yO, {
+      b: () => kO
     });
-    const lY = {
-      1: bY(9177),
-      2: bY(9183),
-      3: bY(9192)
+    const kO = {
+      1: EO(8906),
+      2: EO(8912),
+      3: EO(8918)
     }
   },
-  7577: (YY, QY, bY) => {
-    bY.d(QY, {
-      e: () => BY
+  7380: (OO, yO, EO) => {
+    EO.d(yO, {
+      c: () => dO
     });
-    var lY = bY(64),
-      HY = bY(1391),
-      vY = bY.n(HY),
-      qY = bY(1418);
+    var kO = EO(58),
+      LO = EO(1230),
+      zO = EO.n(LO),
+      nO = EO(1265);
 
-    function BY(YY) {
+    function dO(OO) {
       let {
-        columns: QY,
-        rows: bY,
-        getRowKey: HY,
-        renderRow: BY,
-        className: VY
-      } = YY;
-      return (0, qY.jsxs)("table", {
-        className: vY()("Table", VY),
-        children: [(0, qY.jsx)("thead", {
-          children: (0, qY.jsx)("tr", {
-            children: QY.map((YY => (0, qY.jsx)("th", {
-              children: YY.header
-            }, YY.key)))
+        columns: yO,
+        rows: EO,
+        getRowKey: LO,
+        renderRow: dO,
+        className: BO
+      } = OO;
+      return (0, nO.jsxs)("table", {
+        className: zO()("Table", BO),
+        children: [(0, nO.jsx)("thead", {
+          children: (0, nO.jsx)("tr", {
+            children: yO.map((OO => (0, nO.jsx)("th", {
+              children: OO.header
+            }, OO.key)))
           })
-        }), (0, qY.jsx)("tbody", {
-          children: bY.map(((YY, QY) => (0, qY.jsx)(lY.Fragment, {
-            children: BY(YY, QY)
-          }, HY(YY))))
+        }), (0, nO.jsx)("tbody", {
+          children: EO.map(((OO, yO) => (0, nO.jsx)(kO.Fragment, {
+            children: dO(OO, yO)
+          }, LO(OO))))
         })]
       })
     }
   },
-  7566: () => {},
-  9177: YY => {
-    YY.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  7369: () => {},
+  8906: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  9183: YY => {
-    YY.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  8912: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  9192: YY => {
-    YY.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  8918: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

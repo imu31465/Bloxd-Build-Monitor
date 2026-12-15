@@ -1,291 +1,291 @@
 export const id = 260;
 export const ids = [260];
 export const modules = {
-  37905: function(YY) {
-    var QY;
-    "undefined" !== typeof self && self, QY = function() {
-      return function(YY) {
-        var QY = {};
+  37581: function(OO) {
+    var yO;
+    "undefined" !== typeof self && self, yO = function() {
+      return function(OO) {
+        var yO = {};
 
-        function bY(lY) {
-          if (QY[lY]) return QY[lY].exports;
-          var HY = QY[lY] = {
-            i: lY,
+        function EO(kO) {
+          if (yO[kO]) return yO[kO].exports;
+          var LO = yO[kO] = {
+            i: kO,
             l: !1,
             exports: {}
           };
-          return YY[lY].call(HY.exports, HY, HY.exports, bY), HY.l = !0, HY.exports
+          return OO[kO].call(LO.exports, LO, LO.exports, EO), LO.l = !0, LO.exports
         }
-        return bY.m = YY, bY.c = QY, bY.d = function(YY, QY, lY) {
-          bY.o(YY, QY) || Object.defineProperty(YY, QY, {
+        return EO.m = OO, EO.c = yO, EO.d = function(OO, yO, kO) {
+          EO.o(OO, yO) || Object.defineProperty(OO, yO, {
             configurable: !1,
             enumerable: !0,
-            get: lY
+            get: kO
           })
-        }, bY.n = function(YY) {
-          var QY = YY && YY.__esModule ? function() {
-            return YY.default
+        }, EO.n = function(OO) {
+          var yO = OO && OO.__esModule ? function() {
+            return OO.default
           } : function() {
-            return YY
+            return OO
           };
-          return bY.d(QY, "a", QY), QY
-        }, bY.o = function(YY, QY) {
-          return Object.prototype.hasOwnProperty.call(YY, QY)
-        }, bY.p = "", bY(bY.s = 3)
-      }([function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+          return EO.d(yO, "a", yO), yO
+        }, EO.o = function(OO, yO) {
+          return Object.prototype.hasOwnProperty.call(OO, yO)
+        }, EO.p = "", EO(EO.s = 3)
+      }([function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = function() {
-          function YY(YY, QY) {
-            this.width = QY, this.height = YY.length / QY, this.data = YY
+        var kO = function() {
+          function OO(OO, yO) {
+            this.width = yO, this.height = OO.length / yO, this.data = OO
           }
-          return YY.createEmpty = function(QY, bY) {
-            return new YY(new Uint8ClampedArray(QY * bY), QY)
-          }, YY.prototype.get = function(YY, QY) {
-            return !(YY < 0 || YY >= this.width || QY < 0 || QY >= this.height) && !!this.data[QY * this.width + YY]
-          }, YY.prototype.set = function(YY, QY, bY) {
-            this.data[QY * this.width + YY] = bY ? 1 : 0
-          }, YY.prototype.setRegion = function(YY, QY, bY, lY, HY) {
-            for (var vY = QY; vY < QY + lY; vY++)
-              for (var qY = YY; qY < YY + bY; qY++) this.set(qY, vY, !!HY)
-          }, YY
+          return OO.createEmpty = function(yO, EO) {
+            return new OO(new Uint8ClampedArray(yO * EO), yO)
+          }, OO.prototype.get = function(OO, yO) {
+            return !(OO < 0 || OO >= this.width || yO < 0 || yO >= this.height) && !!this.data[yO * this.width + OO]
+          }, OO.prototype.set = function(OO, yO, EO) {
+            this.data[yO * this.width + OO] = EO ? 1 : 0
+          }, OO.prototype.setRegion = function(OO, yO, EO, kO, LO) {
+            for (var zO = yO; zO < yO + kO; zO++)
+              for (var nO = OO; nO < OO + EO; nO++) this.set(nO, zO, !!LO)
+          }, OO
         }();
-        QY.BitMatrix = lY
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+        yO.BitMatrix = kO
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(2);
-        QY.addOrSubtractGF = function(YY, QY) {
-          return YY ^ QY
+        var kO = EO(2);
+        yO.addOrSubtractGF = function(OO, yO) {
+          return OO ^ yO
         };
-        var HY = function() {
-          function YY(YY, QY, bY) {
-            this.primitive = YY, this.size = QY, this.generatorBase = bY, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var HY = 1, vY = 0; vY < this.size; vY++) this.expTable[vY] = HY, (HY *= 2) >= this.size && (HY = (HY ^ this.primitive) & this.size - 1);
-            for (vY = 0; vY < this.size - 1; vY++) this.logTable[this.expTable[vY]] = vY;
-            this.zero = new lY.default(this, Uint8ClampedArray.from([0])), this.one = new lY.default(this, Uint8ClampedArray.from([1]))
+        var LO = function() {
+          function OO(OO, yO, EO) {
+            this.primitive = OO, this.size = yO, this.generatorBase = EO, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var LO = 1, zO = 0; zO < this.size; zO++) this.expTable[zO] = LO, (LO *= 2) >= this.size && (LO = (LO ^ this.primitive) & this.size - 1);
+            for (zO = 0; zO < this.size - 1; zO++) this.logTable[this.expTable[zO]] = zO;
+            this.zero = new kO.default(this, Uint8ClampedArray.from([0])), this.one = new kO.default(this, Uint8ClampedArray.from([1]))
           }
-          return YY.prototype.multiply = function(YY, QY) {
-            return 0 === YY || 0 === QY ? 0 : this.expTable[(this.logTable[YY] + this.logTable[QY]) % (this.size - 1)]
-          }, YY.prototype.inverse = function(YY) {
-            if (0 === YY) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[YY] - 1]
-          }, YY.prototype.buildMonomial = function(YY, QY) {
-            if (YY < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === QY) return this.zero;
-            var bY = new Uint8ClampedArray(YY + 1);
-            return bY[0] = QY, new lY.default(this, bY)
-          }, YY.prototype.log = function(YY) {
-            if (0 === YY) throw new Error("Can't take log(0)");
-            return this.logTable[YY]
-          }, YY.prototype.exp = function(YY) {
-            return this.expTable[YY]
-          }, YY
+          return OO.prototype.multiply = function(OO, yO) {
+            return 0 === OO || 0 === yO ? 0 : this.expTable[(this.logTable[OO] + this.logTable[yO]) % (this.size - 1)]
+          }, OO.prototype.inverse = function(OO) {
+            if (0 === OO) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[OO] - 1]
+          }, OO.prototype.buildMonomial = function(OO, yO) {
+            if (OO < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === yO) return this.zero;
+            var EO = new Uint8ClampedArray(OO + 1);
+            return EO[0] = yO, new kO.default(this, EO)
+          }, OO.prototype.log = function(OO) {
+            if (0 === OO) throw new Error("Can't take log(0)");
+            return this.logTable[OO]
+          }, OO.prototype.exp = function(OO) {
+            return this.expTable[OO]
+          }, OO
         }();
-        QY.default = HY
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+        yO.default = LO
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(1),
-          HY = function() {
-            function YY(YY, QY) {
-              if (0 === QY.length) throw new Error("No coefficients.");
-              this.field = YY;
-              var bY = QY.length;
-              if (bY > 1 && 0 === QY[0]) {
-                for (var lY = 1; lY < bY && 0 === QY[lY];) lY++;
-                if (lY === bY) this.coefficients = YY.zero.coefficients;
+        var kO = EO(1),
+          LO = function() {
+            function OO(OO, yO) {
+              if (0 === yO.length) throw new Error("No coefficients.");
+              this.field = OO;
+              var EO = yO.length;
+              if (EO > 1 && 0 === yO[0]) {
+                for (var kO = 1; kO < EO && 0 === yO[kO];) kO++;
+                if (kO === EO) this.coefficients = OO.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(bY - lY);
-                  for (var HY = 0; HY < this.coefficients.length; HY++) this.coefficients[HY] = QY[lY + HY]
+                  this.coefficients = new Uint8ClampedArray(EO - kO);
+                  for (var LO = 0; LO < this.coefficients.length; LO++) this.coefficients[LO] = yO[kO + LO]
                 }
-              } else this.coefficients = QY
+              } else this.coefficients = yO
             }
-            return YY.prototype.degree = function() {
+            return OO.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, YY.prototype.isZero = function() {
+            }, OO.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, YY.prototype.getCoefficient = function(YY) {
-              return this.coefficients[this.coefficients.length - 1 - YY]
-            }, YY.prototype.addOrSubtract = function(QY) {
-              var bY;
-              if (this.isZero()) return QY;
-              if (QY.isZero()) return this;
-              var HY = this.coefficients,
-                vY = QY.coefficients;
-              HY.length > vY.length && (HY = (bY = [vY, HY])[0], vY = bY[1]);
-              for (var qY = new Uint8ClampedArray(vY.length), BY = vY.length - HY.length, VY = 0; VY < BY; VY++) qY[VY] = vY[VY];
-              for (VY = BY; VY < vY.length; VY++) qY[VY] = lY.addOrSubtractGF(HY[VY - BY], vY[VY]);
-              return new YY(this.field, qY)
-            }, YY.prototype.multiply = function(QY) {
-              if (0 === QY) return this.field.zero;
-              if (1 === QY) return this;
-              for (var bY = this.coefficients.length, lY = new Uint8ClampedArray(bY), HY = 0; HY < bY; HY++) lY[HY] = this.field.multiply(this.coefficients[HY], QY);
-              return new YY(this.field, lY)
-            }, YY.prototype.multiplyPoly = function(QY) {
-              if (this.isZero() || QY.isZero()) return this.field.zero;
-              for (var bY = this.coefficients, HY = bY.length, vY = QY.coefficients, qY = vY.length, BY = new Uint8ClampedArray(HY + qY - 1), VY = 0; VY < HY; VY++)
-                for (var yY = bY[VY], pY = 0; pY < qY; pY++) BY[VY + pY] = lY.addOrSubtractGF(BY[VY + pY], this.field.multiply(yY, vY[pY]));
-              return new YY(this.field, BY)
-            }, YY.prototype.multiplyByMonomial = function(QY, bY) {
-              if (QY < 0) throw new Error("Invalid degree less than 0");
-              if (0 === bY) return this.field.zero;
-              for (var lY = this.coefficients.length, HY = new Uint8ClampedArray(lY + QY), vY = 0; vY < lY; vY++) HY[vY] = this.field.multiply(this.coefficients[vY], bY);
-              return new YY(this.field, HY)
-            }, YY.prototype.evaluateAt = function(YY) {
-              var QY = 0;
-              if (0 === YY) return this.getCoefficient(0);
-              var bY = this.coefficients.length;
-              if (1 === YY) return this.coefficients.forEach((function(YY) {
-                QY = lY.addOrSubtractGF(QY, YY)
-              })), QY;
-              QY = this.coefficients[0];
-              for (var HY = 1; HY < bY; HY++) QY = lY.addOrSubtractGF(this.field.multiply(YY, QY), this.coefficients[HY]);
-              return QY
-            }, YY
+            }, OO.prototype.getCoefficient = function(OO) {
+              return this.coefficients[this.coefficients.length - 1 - OO]
+            }, OO.prototype.addOrSubtract = function(yO) {
+              var EO;
+              if (this.isZero()) return yO;
+              if (yO.isZero()) return this;
+              var LO = this.coefficients,
+                zO = yO.coefficients;
+              LO.length > zO.length && (LO = (EO = [zO, LO])[0], zO = EO[1]);
+              for (var nO = new Uint8ClampedArray(zO.length), dO = zO.length - LO.length, BO = 0; BO < dO; BO++) nO[BO] = zO[BO];
+              for (BO = dO; BO < zO.length; BO++) nO[BO] = kO.addOrSubtractGF(LO[BO - dO], zO[BO]);
+              return new OO(this.field, nO)
+            }, OO.prototype.multiply = function(yO) {
+              if (0 === yO) return this.field.zero;
+              if (1 === yO) return this;
+              for (var EO = this.coefficients.length, kO = new Uint8ClampedArray(EO), LO = 0; LO < EO; LO++) kO[LO] = this.field.multiply(this.coefficients[LO], yO);
+              return new OO(this.field, kO)
+            }, OO.prototype.multiplyPoly = function(yO) {
+              if (this.isZero() || yO.isZero()) return this.field.zero;
+              for (var EO = this.coefficients, LO = EO.length, zO = yO.coefficients, nO = zO.length, dO = new Uint8ClampedArray(LO + nO - 1), BO = 0; BO < LO; BO++)
+                for (var HO = EO[BO], QO = 0; QO < nO; QO++) dO[BO + QO] = kO.addOrSubtractGF(dO[BO + QO], this.field.multiply(HO, zO[QO]));
+              return new OO(this.field, dO)
+            }, OO.prototype.multiplyByMonomial = function(yO, EO) {
+              if (yO < 0) throw new Error("Invalid degree less than 0");
+              if (0 === EO) return this.field.zero;
+              for (var kO = this.coefficients.length, LO = new Uint8ClampedArray(kO + yO), zO = 0; zO < kO; zO++) LO[zO] = this.field.multiply(this.coefficients[zO], EO);
+              return new OO(this.field, LO)
+            }, OO.prototype.evaluateAt = function(OO) {
+              var yO = 0;
+              if (0 === OO) return this.getCoefficient(0);
+              var EO = this.coefficients.length;
+              if (1 === OO) return this.coefficients.forEach((function(OO) {
+                yO = kO.addOrSubtractGF(yO, OO)
+              })), yO;
+              yO = this.coefficients[0];
+              for (var LO = 1; LO < EO; LO++) yO = kO.addOrSubtractGF(this.field.multiply(OO, yO), this.coefficients[LO]);
+              return yO
+            }, OO
           }();
-        QY.default = HY
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+        yO.default = LO
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(4),
-          HY = bY(5),
-          vY = bY(11),
-          qY = bY(12);
+        var kO = EO(4),
+          LO = EO(5),
+          zO = EO(11),
+          nO = EO(12);
 
-        function BY(YY) {
-          var QY = qY.locate(YY);
-          if (!QY) return null;
-          for (var bY = 0, lY = QY; bY < lY.length; bY++) {
-            var BY = lY[bY],
-              VY = vY.extract(YY, BY),
-              yY = HY.decode(VY.matrix);
-            if (yY) return {
-              binaryData: yY.bytes,
-              data: yY.text,
-              chunks: yY.chunks,
-              version: yY.version,
+        function dO(OO) {
+          var yO = nO.locate(OO);
+          if (!yO) return null;
+          for (var EO = 0, kO = yO; EO < kO.length; EO++) {
+            var dO = kO[EO],
+              BO = zO.extract(OO, dO),
+              HO = LO.decode(BO.matrix);
+            if (HO) return {
+              binaryData: HO.bytes,
+              data: HO.text,
+              chunks: HO.chunks,
+              version: HO.version,
               location: {
-                topRightCorner: VY.mappingFunction(BY.dimension, 0),
-                topLeftCorner: VY.mappingFunction(0, 0),
-                bottomRightCorner: VY.mappingFunction(BY.dimension, BY.dimension),
-                bottomLeftCorner: VY.mappingFunction(0, BY.dimension),
-                topRightFinderPattern: BY.topRight,
-                topLeftFinderPattern: BY.topLeft,
-                bottomLeftFinderPattern: BY.bottomLeft,
-                bottomRightAlignmentPattern: BY.alignmentPattern
+                topRightCorner: BO.mappingFunction(dO.dimension, 0),
+                topLeftCorner: BO.mappingFunction(0, 0),
+                bottomRightCorner: BO.mappingFunction(dO.dimension, dO.dimension),
+                bottomLeftCorner: BO.mappingFunction(0, dO.dimension),
+                topRightFinderPattern: dO.topRight,
+                topLeftFinderPattern: dO.topLeft,
+                bottomLeftFinderPattern: dO.bottomLeft,
+                bottomRightAlignmentPattern: dO.alignmentPattern
               }
             }
           }
           return null
         }
-        var VY = {
+        var BO = {
           inversionAttempts: "attemptBoth"
         };
 
-        function yY(YY, QY, bY, HY) {
-          void 0 === HY && (HY = {});
-          var vY = VY;
-          Object.keys(vY || {}).forEach((function(YY) {
-            vY[YY] = HY[YY] || vY[YY]
+        function HO(OO, yO, EO, LO) {
+          void 0 === LO && (LO = {});
+          var zO = BO;
+          Object.keys(zO || {}).forEach((function(OO) {
+            zO[OO] = LO[OO] || zO[OO]
           }));
-          var qY = "attemptBoth" === vY.inversionAttempts || "invertFirst" === vY.inversionAttempts,
-            yY = "onlyInvert" === vY.inversionAttempts || "invertFirst" === vY.inversionAttempts,
-            pY = lY.binarize(YY, QY, bY, qY),
-            ZY = pY.binarized,
-            fY = pY.inverted,
-            CY = BY(yY ? fY : ZY);
-          return CY || "attemptBoth" !== vY.inversionAttempts && "invertFirst" !== vY.inversionAttempts || (CY = BY(yY ? ZY : fY)), CY
+          var nO = "attemptBoth" === zO.inversionAttempts || "invertFirst" === zO.inversionAttempts,
+            HO = "onlyInvert" === zO.inversionAttempts || "invertFirst" === zO.inversionAttempts,
+            QO = kO.binarize(OO, yO, EO, nO),
+            hO = QO.binarized,
+            VO = QO.inverted,
+            tO = dO(HO ? VO : hO);
+          return tO || "attemptBoth" !== zO.inversionAttempts && "invertFirst" !== zO.inversionAttempts || (tO = dO(HO ? hO : VO)), tO
         }
-        yY.default = yY, QY.default = yY
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+        HO.default = HO, yO.default = HO
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(0);
+        var kO = EO(0);
 
-        function HY(YY, QY, bY) {
-          return YY < QY ? QY : YY > bY ? bY : YY
+        function LO(OO, yO, EO) {
+          return OO < yO ? yO : OO > EO ? EO : OO
         }
-        var vY = function() {
-          function YY(YY, QY) {
-            this.width = YY, this.data = new Uint8ClampedArray(YY * QY)
+        var zO = function() {
+          function OO(OO, yO) {
+            this.width = OO, this.data = new Uint8ClampedArray(OO * yO)
           }
-          return YY.prototype.get = function(YY, QY) {
-            return this.data[QY * this.width + YY]
-          }, YY.prototype.set = function(YY, QY, bY) {
-            this.data[QY * this.width + YY] = bY
-          }, YY
+          return OO.prototype.get = function(OO, yO) {
+            return this.data[yO * this.width + OO]
+          }, OO.prototype.set = function(OO, yO, EO) {
+            this.data[yO * this.width + OO] = EO
+          }, OO
         }();
-        QY.binarize = function(YY, QY, bY, qY) {
-          if (YY.length !== QY * bY * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var BY = new vY(QY, bY), VY = 0; VY < QY; VY++)
-            for (var yY = 0; yY < bY; yY++) {
-              var pY = YY[4 * (yY * QY + VY) + 0],
-                ZY = YY[4 * (yY * QY + VY) + 1],
-                fY = YY[4 * (yY * QY + VY) + 2];
-              BY.set(VY, yY, .2126 * pY + .7152 * ZY + .0722 * fY)
+        yO.binarize = function(OO, yO, EO, nO) {
+          if (OO.length !== yO * EO * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var dO = new zO(yO, EO), BO = 0; BO < yO; BO++)
+            for (var HO = 0; HO < EO; HO++) {
+              var QO = OO[4 * (HO * yO + BO) + 0],
+                hO = OO[4 * (HO * yO + BO) + 1],
+                VO = OO[4 * (HO * yO + BO) + 2];
+              dO.set(BO, HO, .2126 * QO + .7152 * hO + .0722 * VO)
             }
-          for (var CY = Math.ceil(QY / 8), oY = Math.ceil(bY / 8), FY = new vY(CY, oY), xY = 0; xY < oY; xY++)
-            for (var KY = 0; KY < CY; KY++) {
-              var eY = 0,
-                DY = 1 / 0,
-                GY = 0;
-              for (yY = 0; yY < 8; yY++)
-                for (VY = 0; VY < 8; VY++) {
-                  var AY = BY.get(8 * KY + VY, 8 * xY + yY);
-                  eY += AY, DY = Math.min(DY, AY), GY = Math.max(GY, AY)
+          for (var tO = Math.ceil(yO / 8), gO = Math.ceil(EO / 8), wO = new zO(tO, gO), bO = 0; bO < gO; bO++)
+            for (var DO = 0; DO < tO; DO++) {
+              var UO = 0,
+                RO = 1 / 0,
+                KO = 0;
+              for (HO = 0; HO < 8; HO++)
+                for (BO = 0; BO < 8; BO++) {
+                  var cO = dO.get(8 * DO + BO, 8 * bO + HO);
+                  UO += cO, RO = Math.min(RO, cO), KO = Math.max(KO, cO)
                 }
-              var LY = eY / Math.pow(8, 2);
-              if (GY - DY <= 24 && (LY = DY / 2, xY > 0 && KY > 0)) {
-                var mY = (FY.get(KY, xY - 1) + 2 * FY.get(KY - 1, xY) + FY.get(KY - 1, xY - 1)) / 4;
-                DY < mY && (LY = mY)
+              var FO = UO / Math.pow(8, 2);
+              if (KO - RO <= 24 && (FO = RO / 2, bO > 0 && DO > 0)) {
+                var fO = (wO.get(DO, bO - 1) + 2 * wO.get(DO - 1, bO) + wO.get(DO - 1, bO - 1)) / 4;
+                RO < fO && (FO = fO)
               }
-              FY.set(KY, xY, LY)
+              wO.set(DO, bO, FO)
             }
-          var PY = lY.BitMatrix.createEmpty(QY, bY),
-            rY = null;
-          for (qY && (rY = lY.BitMatrix.createEmpty(QY, bY)), xY = 0; xY < oY; xY++)
-            for (KY = 0; KY < CY; KY++) {
-              for (var jY = HY(KY, 2, CY - 3), cY = HY(xY, 2, oY - 3), hY = (eY = 0, -2); hY <= 2; hY++)
-                for (var wY = -2; wY <= 2; wY++) eY += FY.get(jY + hY, cY + wY);
-              var dY = eY / 25;
-              for (hY = 0; hY < 8; hY++)
-                for (wY = 0; wY < 8; wY++) {
-                  VY = 8 * KY + hY, yY = 8 * xY + wY;
-                  var gY = BY.get(VY, yY);
-                  PY.set(VY, yY, gY <= dY), qY && rY.set(VY, yY, !(gY <= dY))
+          var GO = kO.BitMatrix.createEmpty(yO, EO),
+            ZO = null;
+          for (nO && (ZO = kO.BitMatrix.createEmpty(yO, EO)), bO = 0; bO < gO; bO++)
+            for (DO = 0; DO < tO; DO++) {
+              for (var vO = LO(DO, 2, tO - 3), JO = LO(bO, 2, gO - 3), pO = (UO = 0, -2); pO <= 2; pO++)
+                for (var mO = -2; mO <= 2; mO++) UO += wO.get(vO + pO, JO + mO);
+              var jO = UO / 25;
+              for (pO = 0; pO < 8; pO++)
+                for (mO = 0; mO < 8; mO++) {
+                  BO = 8 * DO + pO, HO = 8 * bO + mO;
+                  var sO = dO.get(BO, HO);
+                  GO.set(BO, HO, sO <= jO), nO && ZO.set(BO, HO, !(sO <= jO))
                 }
             }
-          return qY ? {
-            binarized: PY,
-            inverted: rY
+          return nO ? {
+            binarized: GO,
+            inverted: ZO
           } : {
-            binarized: PY
+            binarized: GO
           }
         }
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(0),
-          HY = bY(6),
-          vY = bY(9),
-          qY = bY(10);
+        var kO = EO(0),
+          LO = EO(6),
+          zO = EO(9),
+          nO = EO(10);
 
-        function BY(YY, QY) {
-          for (var bY = YY ^ QY, lY = 0; bY;) lY++, bY &= bY - 1;
-          return lY
+        function dO(OO, yO) {
+          for (var EO = OO ^ yO, kO = 0; EO;) kO++, EO &= EO - 1;
+          return kO
         }
 
-        function VY(YY, QY) {
-          return QY << 1 | YY
+        function BO(OO, yO) {
+          return yO << 1 | OO
         }
-        var yY = [{
+        var HO = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          pY = [function(YY) {
-            return (YY.y + YY.x) % 2 === 0
-          }, function(YY) {
-            return YY.y % 2 === 0
-          }, function(YY) {
-            return YY.x % 3 === 0
-          }, function(YY) {
-            return (YY.y + YY.x) % 3 === 0
-          }, function(YY) {
-            return (Math.floor(YY.y / 2) + Math.floor(YY.x / 3)) % 2 === 0
-          }, function(YY) {
-            return YY.x * YY.y % 2 + YY.x * YY.y % 3 === 0
-          }, function(YY) {
-            return (YY.y * YY.x % 2 + YY.y * YY.x % 3) % 2 === 0
-          }, function(YY) {
-            return ((YY.y + YY.x) % 2 + YY.y * YY.x % 3) % 2 === 0
+          QO = [function(OO) {
+            return (OO.y + OO.x) % 2 === 0
+          }, function(OO) {
+            return OO.y % 2 === 0
+          }, function(OO) {
+            return OO.x % 3 === 0
+          }, function(OO) {
+            return (OO.y + OO.x) % 3 === 0
+          }, function(OO) {
+            return (Math.floor(OO.y / 2) + Math.floor(OO.x / 3)) % 2 === 0
+          }, function(OO) {
+            return OO.x * OO.y % 2 + OO.x * OO.y % 3 === 0
+          }, function(OO) {
+            return (OO.y * OO.x % 2 + OO.y * OO.x % 3) % 2 === 0
+          }, function(OO) {
+            return ((OO.y + OO.x) % 2 + OO.y * OO.x % 3) % 2 === 0
           }];
 
-        function ZY(YY, QY, bY) {
-          for (var HY = pY[bY.dataMask], vY = YY.height, qY = function(YY) {
-              var QY = 17 + 4 * YY.versionNumber,
-                bY = lY.BitMatrix.createEmpty(QY, QY);
-              bY.setRegion(0, 0, 9, 9, !0), bY.setRegion(QY - 8, 0, 8, 9, !0), bY.setRegion(0, QY - 8, 9, 8, !0);
-              for (var HY = 0, vY = YY.alignmentPatternCenters; HY < vY.length; HY++)
-                for (var qY = vY[HY], BY = 0, VY = YY.alignmentPatternCenters; BY < VY.length; BY++) {
-                  var yY = VY[BY];
-                  6 === qY && 6 === yY || 6 === qY && yY === QY - 7 || qY === QY - 7 && 6 === yY || bY.setRegion(qY - 2, yY - 2, 5, 5, !0)
+        function hO(OO, yO, EO) {
+          for (var LO = QO[EO.dataMask], zO = OO.height, nO = function(OO) {
+              var yO = 17 + 4 * OO.versionNumber,
+                EO = kO.BitMatrix.createEmpty(yO, yO);
+              EO.setRegion(0, 0, 9, 9, !0), EO.setRegion(yO - 8, 0, 8, 9, !0), EO.setRegion(0, yO - 8, 9, 8, !0);
+              for (var LO = 0, zO = OO.alignmentPatternCenters; LO < zO.length; LO++)
+                for (var nO = zO[LO], dO = 0, BO = OO.alignmentPatternCenters; dO < BO.length; dO++) {
+                  var HO = BO[dO];
+                  6 === nO && 6 === HO || 6 === nO && HO === yO - 7 || nO === yO - 7 && 6 === HO || EO.setRegion(nO - 2, HO - 2, 5, 5, !0)
                 }
-              return bY.setRegion(6, 9, 1, QY - 17, !0), bY.setRegion(9, 6, QY - 17, 1, !0), YY.versionNumber > 6 && (bY.setRegion(QY - 11, 0, 3, 6, !0), bY.setRegion(0, QY - 11, 6, 3, !0)), bY
-            }(QY), BY = [], yY = 0, ZY = 0, fY = !0, CY = vY - 1; CY > 0; CY -= 2) {
-            6 === CY && CY--;
-            for (var oY = 0; oY < vY; oY++)
-              for (var FY = fY ? vY - 1 - oY : oY, xY = 0; xY < 2; xY++) {
-                var KY = CY - xY;
-                if (!qY.get(KY, FY)) {
-                  ZY++;
-                  var eY = YY.get(KY, FY);
-                  HY({
-                    y: FY,
-                    x: KY
-                  }) && (eY = !eY), yY = VY(eY, yY), 8 === ZY && (BY.push(yY), ZY = 0, yY = 0)
+              return EO.setRegion(6, 9, 1, yO - 17, !0), EO.setRegion(9, 6, yO - 17, 1, !0), OO.versionNumber > 6 && (EO.setRegion(yO - 11, 0, 3, 6, !0), EO.setRegion(0, yO - 11, 6, 3, !0)), EO
+            }(yO), dO = [], HO = 0, hO = 0, VO = !0, tO = zO - 1; tO > 0; tO -= 2) {
+            6 === tO && tO--;
+            for (var gO = 0; gO < zO; gO++)
+              for (var wO = VO ? zO - 1 - gO : gO, bO = 0; bO < 2; bO++) {
+                var DO = tO - bO;
+                if (!nO.get(DO, wO)) {
+                  hO++;
+                  var UO = OO.get(DO, wO);
+                  LO({
+                    y: wO,
+                    x: DO
+                  }) && (UO = !UO), HO = BO(UO, HO), 8 === hO && (dO.push(HO), hO = 0, HO = 0)
                 }
               }
-            fY = !fY
+            VO = !VO
           }
-          return BY
+          return dO
         }
 
-        function fY(YY) {
-          var QY = function(YY) {
-            var QY = YY.height,
-              bY = Math.floor((QY - 17) / 4);
-            if (bY <= 6) return qY.VERSIONS[bY - 1];
-            for (var lY = 0, HY = 5; HY >= 0; HY--)
-              for (var vY = QY - 9; vY >= QY - 11; vY--) lY = VY(YY.get(vY, HY), lY);
-            var yY = 0;
-            for (vY = 5; vY >= 0; vY--)
-              for (HY = QY - 9; HY >= QY - 11; HY--) yY = VY(YY.get(vY, HY), yY);
-            for (var pY, ZY = 1 / 0, fY = 0, CY = qY.VERSIONS; fY < CY.length; fY++) {
-              var oY = CY[fY];
-              if (oY.infoBits === lY || oY.infoBits === yY) return oY;
-              var FY = BY(lY, oY.infoBits);
-              FY < ZY && (pY = oY, ZY = FY), (FY = BY(yY, oY.infoBits)) < ZY && (pY = oY, ZY = FY)
+        function VO(OO) {
+          var yO = function(OO) {
+            var yO = OO.height,
+              EO = Math.floor((yO - 17) / 4);
+            if (EO <= 6) return nO.VERSIONS[EO - 1];
+            for (var kO = 0, LO = 5; LO >= 0; LO--)
+              for (var zO = yO - 9; zO >= yO - 11; zO--) kO = BO(OO.get(zO, LO), kO);
+            var HO = 0;
+            for (zO = 5; zO >= 0; zO--)
+              for (LO = yO - 9; LO >= yO - 11; LO--) HO = BO(OO.get(zO, LO), HO);
+            for (var QO, hO = 1 / 0, VO = 0, tO = nO.VERSIONS; VO < tO.length; VO++) {
+              var gO = tO[VO];
+              if (gO.infoBits === kO || gO.infoBits === HO) return gO;
+              var wO = dO(kO, gO.infoBits);
+              wO < hO && (QO = gO, hO = wO), (wO = dO(HO, gO.infoBits)) < hO && (QO = gO, hO = wO)
             }
-            return ZY <= 3 ? pY : void 0
-          }(YY);
-          if (!QY) return null;
-          var bY = function(YY) {
-            for (var QY = 0, bY = 0; bY <= 8; bY++) 6 !== bY && (QY = VY(YY.get(bY, 8), QY));
-            for (var lY = 7; lY >= 0; lY--) 6 !== lY && (QY = VY(YY.get(8, lY), QY));
-            var HY = YY.height,
-              vY = 0;
-            for (lY = HY - 1; lY >= HY - 7; lY--) vY = VY(YY.get(8, lY), vY);
-            for (bY = HY - 8; bY < HY; bY++) vY = VY(YY.get(bY, 8), vY);
-            for (var qY = 1 / 0, pY = null, ZY = 0, fY = yY; ZY < fY.length; ZY++) {
-              var CY = fY[ZY],
-                oY = CY.bits,
-                FY = CY.formatInfo;
-              if (oY === QY || oY === vY) return FY;
-              var xY = BY(QY, oY);
-              xY < qY && (pY = FY, qY = xY), QY !== vY && (xY = BY(vY, oY)) < qY && (pY = FY, qY = xY)
+            return hO <= 3 ? QO : void 0
+          }(OO);
+          if (!yO) return null;
+          var EO = function(OO) {
+            for (var yO = 0, EO = 0; EO <= 8; EO++) 6 !== EO && (yO = BO(OO.get(EO, 8), yO));
+            for (var kO = 7; kO >= 0; kO--) 6 !== kO && (yO = BO(OO.get(8, kO), yO));
+            var LO = OO.height,
+              zO = 0;
+            for (kO = LO - 1; kO >= LO - 7; kO--) zO = BO(OO.get(8, kO), zO);
+            for (EO = LO - 8; EO < LO; EO++) zO = BO(OO.get(EO, 8), zO);
+            for (var nO = 1 / 0, QO = null, hO = 0, VO = HO; hO < VO.length; hO++) {
+              var tO = VO[hO],
+                gO = tO.bits,
+                wO = tO.formatInfo;
+              if (gO === yO || gO === zO) return wO;
+              var bO = dO(yO, gO);
+              bO < nO && (QO = wO, nO = bO), yO !== zO && (bO = dO(zO, gO)) < nO && (QO = wO, nO = bO)
             }
-            return qY <= 3 ? pY : null
-          }(YY);
-          if (!bY) return null;
-          var lY = function(YY, QY, bY) {
-            var lY = QY.errorCorrectionLevels[bY],
-              HY = [],
-              vY = 0;
-            if (lY.ecBlocks.forEach((function(YY) {
-                for (var QY = 0; QY < YY.numBlocks; QY++) HY.push({
-                  numDataCodewords: YY.dataCodewordsPerBlock,
+            return nO <= 3 ? QO : null
+          }(OO);
+          if (!EO) return null;
+          var kO = function(OO, yO, EO) {
+            var kO = yO.errorCorrectionLevels[EO],
+              LO = [],
+              zO = 0;
+            if (kO.ecBlocks.forEach((function(OO) {
+                for (var yO = 0; yO < OO.numBlocks; yO++) LO.push({
+                  numDataCodewords: OO.dataCodewordsPerBlock,
                   codewords: []
-                }), vY += YY.dataCodewordsPerBlock + lY.ecCodewordsPerBlock
-              })), YY.length < vY) return null;
-            YY = YY.slice(0, vY);
-            for (var qY = lY.ecBlocks[0].dataCodewordsPerBlock, BY = 0; BY < qY; BY++)
-              for (var VY = 0, yY = HY; VY < yY.length; VY++) yY[VY].codewords.push(YY.shift());
-            if (lY.ecBlocks.length > 1) {
-              var pY = lY.ecBlocks[0].numBlocks,
-                ZY = lY.ecBlocks[1].numBlocks;
-              for (BY = 0; BY < ZY; BY++) HY[pY + BY].codewords.push(YY.shift())
+                }), zO += OO.dataCodewordsPerBlock + kO.ecCodewordsPerBlock
+              })), OO.length < zO) return null;
+            OO = OO.slice(0, zO);
+            for (var nO = kO.ecBlocks[0].dataCodewordsPerBlock, dO = 0; dO < nO; dO++)
+              for (var BO = 0, HO = LO; BO < HO.length; BO++) HO[BO].codewords.push(OO.shift());
+            if (kO.ecBlocks.length > 1) {
+              var QO = kO.ecBlocks[0].numBlocks,
+                hO = kO.ecBlocks[1].numBlocks;
+              for (dO = 0; dO < hO; dO++) LO[QO + dO].codewords.push(OO.shift())
             }
-            for (; YY.length > 0;)
-              for (var fY = 0, CY = HY; fY < CY.length; fY++) CY[fY].codewords.push(YY.shift());
-            return HY
-          }(ZY(YY, QY, bY), QY, bY.errorCorrectionLevel);
-          if (!lY) return null;
-          for (var pY = lY.reduce((function(YY, QY) {
-              return YY + QY.numDataCodewords
-            }), 0), fY = new Uint8ClampedArray(pY), CY = 0, oY = 0, FY = lY; oY < FY.length; oY++) {
-            var xY = FY[oY],
-              KY = vY.decode(xY.codewords, xY.codewords.length - xY.numDataCodewords);
-            if (!KY) return null;
-            for (var eY = 0; eY < xY.numDataCodewords; eY++) fY[CY++] = KY[eY]
+            for (; OO.length > 0;)
+              for (var VO = 0, tO = LO; VO < tO.length; VO++) tO[VO].codewords.push(OO.shift());
+            return LO
+          }(hO(OO, yO, EO), yO, EO.errorCorrectionLevel);
+          if (!kO) return null;
+          for (var QO = kO.reduce((function(OO, yO) {
+              return OO + yO.numDataCodewords
+            }), 0), VO = new Uint8ClampedArray(QO), tO = 0, gO = 0, wO = kO; gO < wO.length; gO++) {
+            var bO = wO[gO],
+              DO = zO.decode(bO.codewords, bO.codewords.length - bO.numDataCodewords);
+            if (!DO) return null;
+            for (var UO = 0; UO < bO.numDataCodewords; UO++) VO[tO++] = DO[UO]
           }
           try {
-            return HY.decode(fY, QY.versionNumber)
-          } catch (DY) {
+            return LO.decode(VO, yO.versionNumber)
+          } catch (RO) {
             return null
           }
         }
-        QY.decode = function(YY) {
-          if (null == YY) return null;
-          var QY = fY(YY);
-          if (QY) return QY;
-          for (var bY = 0; bY < YY.width; bY++)
-            for (var lY = bY + 1; lY < YY.height; lY++) YY.get(bY, lY) !== YY.get(lY, bY) && (YY.set(bY, lY, !YY.get(bY, lY)), YY.set(lY, bY, !YY.get(lY, bY)));
-          return fY(YY)
+        yO.decode = function(OO) {
+          if (null == OO) return null;
+          var yO = VO(OO);
+          if (yO) return yO;
+          for (var EO = 0; EO < OO.width; EO++)
+            for (var kO = EO + 1; kO < OO.height; kO++) OO.get(EO, kO) !== OO.get(kO, EO) && (OO.set(EO, kO, !OO.get(EO, kO)), OO.set(kO, EO, !OO.get(kO, EO)));
+          return VO(OO)
         }
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY, HY, vY = bY(7),
-          qY = bY(8);
+        var kO, LO, zO = EO(7),
+          nO = EO(8);
 
-        function BY(YY, QY) {
-          for (var bY = [], lY = "", HY = [10, 12, 14][QY], vY = YY.readBits(HY); vY >= 3;) {
-            if ((yY = YY.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var qY = Math.floor(yY / 100),
-              BY = Math.floor(yY / 10) % 10,
-              VY = yY % 10;
-            bY.push(48 + qY, 48 + BY, 48 + VY), lY += qY.toString() + BY.toString() + VY.toString(), vY -= 3
+        function dO(OO, yO) {
+          for (var EO = [], kO = "", LO = [10, 12, 14][yO], zO = OO.readBits(LO); zO >= 3;) {
+            if ((HO = OO.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var nO = Math.floor(HO / 100),
+              dO = Math.floor(HO / 10) % 10,
+              BO = HO % 10;
+            EO.push(48 + nO, 48 + dO, 48 + BO), kO += nO.toString() + dO.toString() + BO.toString(), zO -= 3
           }
-          if (2 === vY) {
-            if ((yY = YY.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            qY = Math.floor(yY / 10), BY = yY % 10, bY.push(48 + qY, 48 + BY), lY += qY.toString() + BY.toString()
-          } else if (1 === vY) {
-            var yY;
-            if ((yY = YY.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            bY.push(48 + yY), lY += yY.toString()
+          if (2 === zO) {
+            if ((HO = OO.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            nO = Math.floor(HO / 10), dO = HO % 10, EO.push(48 + nO, 48 + dO), kO += nO.toString() + dO.toString()
+          } else if (1 === zO) {
+            var HO;
+            if ((HO = OO.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            EO.push(48 + HO), kO += HO.toString()
           }
           return {
-            bytes: bY,
-            text: lY
+            bytes: EO,
+            text: kO
           }
-        }! function(YY) {
-          YY.Numeric = "numeric", YY.Alphanumeric = "alphanumeric", YY.Byte = "byte", YY.Kanji = "kanji", YY.ECI = "eci"
-        }(lY = QY.Mode || (QY.Mode = {})),
-        function(YY) {
-          YY[YY.Terminator = 0] = "Terminator", YY[YY.Numeric = 1] = "Numeric", YY[YY.Alphanumeric = 2] = "Alphanumeric", YY[YY.Byte = 4] = "Byte", YY[YY.Kanji = 8] = "Kanji", YY[YY.ECI = 7] = "ECI"
-        }(HY || (HY = {}));
-        var VY = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(OO) {
+          OO.Numeric = "numeric", OO.Alphanumeric = "alphanumeric", OO.Byte = "byte", OO.Kanji = "kanji", OO.ECI = "eci"
+        }(kO = yO.Mode || (yO.Mode = {})),
+        function(OO) {
+          OO[OO.Terminator = 0] = "Terminator", OO[OO.Numeric = 1] = "Numeric", OO[OO.Alphanumeric = 2] = "Alphanumeric", OO[OO.Byte = 4] = "Byte", OO[OO.Kanji = 8] = "Kanji", OO[OO.ECI = 7] = "ECI"
+        }(LO || (LO = {}));
+        var BO = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function yY(YY, QY) {
-          for (var bY = [], lY = "", HY = [9, 11, 13][QY], vY = YY.readBits(HY); vY >= 2;) {
-            var qY = YY.readBits(11),
-              BY = Math.floor(qY / 45),
-              yY = qY % 45;
-            bY.push(VY[BY].charCodeAt(0), VY[yY].charCodeAt(0)), lY += VY[BY] + VY[yY], vY -= 2
+        function HO(OO, yO) {
+          for (var EO = [], kO = "", LO = [9, 11, 13][yO], zO = OO.readBits(LO); zO >= 2;) {
+            var nO = OO.readBits(11),
+              dO = Math.floor(nO / 45),
+              HO = nO % 45;
+            EO.push(BO[dO].charCodeAt(0), BO[HO].charCodeAt(0)), kO += BO[dO] + BO[HO], zO -= 2
           }
-          return 1 === vY && (BY = YY.readBits(6), bY.push(VY[BY].charCodeAt(0)), lY += VY[BY]), {
-            bytes: bY,
-            text: lY
+          return 1 === zO && (dO = OO.readBits(6), EO.push(BO[dO].charCodeAt(0)), kO += BO[dO]), {
+            bytes: EO,
+            text: kO
           }
         }
 
-        function pY(YY, QY) {
-          for (var bY = [], lY = "", HY = [8, 16, 16][QY], vY = YY.readBits(HY), qY = 0; qY < vY; qY++) {
-            var BY = YY.readBits(8);
-            bY.push(BY)
+        function QO(OO, yO) {
+          for (var EO = [], kO = "", LO = [8, 16, 16][yO], zO = OO.readBits(LO), nO = 0; nO < zO; nO++) {
+            var dO = OO.readBits(8);
+            EO.push(dO)
           }
           try {
-            lY += decodeURIComponent(bY.map((function(YY) {
-              return "%" + ("0" + YY.toString(16)).substr(-2)
+            kO += decodeURIComponent(EO.map((function(OO) {
+              return "%" + ("0" + OO.toString(16)).substr(-2)
             })).join(""))
-          } catch (VY) {}
+          } catch (BO) {}
           return {
-            bytes: bY,
-            text: lY
+            bytes: EO,
+            text: kO
           }
         }
 
-        function ZY(YY, QY) {
-          for (var bY = [], lY = "", HY = [8, 10, 12][QY], vY = YY.readBits(HY), BY = 0; BY < vY; BY++) {
-            var VY = YY.readBits(13),
-              yY = Math.floor(VY / 192) << 8 | VY % 192;
-            yY += yY < 7936 ? 33088 : 49472, bY.push(yY >> 8, 255 & yY), lY += String.fromCharCode(qY.shiftJISTable[yY])
+        function hO(OO, yO) {
+          for (var EO = [], kO = "", LO = [8, 10, 12][yO], zO = OO.readBits(LO), dO = 0; dO < zO; dO++) {
+            var BO = OO.readBits(13),
+              HO = Math.floor(BO / 192) << 8 | BO % 192;
+            HO += HO < 7936 ? 33088 : 49472, EO.push(HO >> 8, 255 & HO), kO += String.fromCharCode(nO.shiftJISTable[HO])
           }
           return {
-            bytes: bY,
-            text: lY
+            bytes: EO,
+            text: kO
           }
         }
-        QY.decode = function(YY, QY) {
-          for (var bY, qY, VY, fY, CY = new vY.BitStream(YY), oY = QY <= 9 ? 0 : QY <= 26 ? 1 : 2, FY = {
+        yO.decode = function(OO, yO) {
+          for (var EO, nO, BO, VO, tO = new zO.BitStream(OO), gO = yO <= 9 ? 0 : yO <= 26 ? 1 : 2, wO = {
               text: "",
               bytes: [],
               chunks: [],
-              version: QY
-            }; CY.available() >= 4;) {
-            var xY = CY.readBits(4);
-            if (xY === HY.Terminator) return FY;
-            if (xY === HY.ECI) 0 === CY.readBits(1) ? FY.chunks.push({
-              type: lY.ECI,
-              assignmentNumber: CY.readBits(7)
-            }) : 0 === CY.readBits(1) ? FY.chunks.push({
-              type: lY.ECI,
-              assignmentNumber: CY.readBits(14)
-            }) : 0 === CY.readBits(1) ? FY.chunks.push({
-              type: lY.ECI,
-              assignmentNumber: CY.readBits(21)
-            }) : FY.chunks.push({
-              type: lY.ECI,
+              version: yO
+            }; tO.available() >= 4;) {
+            var bO = tO.readBits(4);
+            if (bO === LO.Terminator) return wO;
+            if (bO === LO.ECI) 0 === tO.readBits(1) ? wO.chunks.push({
+              type: kO.ECI,
+              assignmentNumber: tO.readBits(7)
+            }) : 0 === tO.readBits(1) ? wO.chunks.push({
+              type: kO.ECI,
+              assignmentNumber: tO.readBits(14)
+            }) : 0 === tO.readBits(1) ? wO.chunks.push({
+              type: kO.ECI,
+              assignmentNumber: tO.readBits(21)
+            }) : wO.chunks.push({
+              type: kO.ECI,
               assignmentNumber: -1
             });
-            else if (xY === HY.Numeric) {
-              var KY = BY(CY, oY);
-              FY.text += KY.text, (bY = FY.bytes).push.apply(bY, KY.bytes), FY.chunks.push({
-                type: lY.Numeric,
-                text: KY.text
+            else if (bO === LO.Numeric) {
+              var DO = dO(tO, gO);
+              wO.text += DO.text, (EO = wO.bytes).push.apply(EO, DO.bytes), wO.chunks.push({
+                type: kO.Numeric,
+                text: DO.text
               })
-            } else if (xY === HY.Alphanumeric) {
-              var eY = yY(CY, oY);
-              FY.text += eY.text, (qY = FY.bytes).push.apply(qY, eY.bytes), FY.chunks.push({
-                type: lY.Alphanumeric,
-                text: eY.text
+            } else if (bO === LO.Alphanumeric) {
+              var UO = HO(tO, gO);
+              wO.text += UO.text, (nO = wO.bytes).push.apply(nO, UO.bytes), wO.chunks.push({
+                type: kO.Alphanumeric,
+                text: UO.text
               })
-            } else if (xY === HY.Byte) {
-              var DY = pY(CY, oY);
-              FY.text += DY.text, (VY = FY.bytes).push.apply(VY, DY.bytes), FY.chunks.push({
-                type: lY.Byte,
-                bytes: DY.bytes,
-                text: DY.text
+            } else if (bO === LO.Byte) {
+              var RO = QO(tO, gO);
+              wO.text += RO.text, (BO = wO.bytes).push.apply(BO, RO.bytes), wO.chunks.push({
+                type: kO.Byte,
+                bytes: RO.bytes,
+                text: RO.text
               })
-            } else if (xY === HY.Kanji) {
-              var GY = ZY(CY, oY);
-              FY.text += GY.text, (fY = FY.bytes).push.apply(fY, GY.bytes), FY.chunks.push({
-                type: lY.Kanji,
-                bytes: GY.bytes,
-                text: GY.text
+            } else if (bO === LO.Kanji) {
+              var KO = hO(tO, gO);
+              wO.text += KO.text, (VO = wO.bytes).push.apply(VO, KO.bytes), wO.chunks.push({
+                type: kO.Kanji,
+                bytes: KO.bytes,
+                text: KO.text
               })
             }
           }
-          if (0 === CY.available() || 0 === CY.readBits(CY.available())) return FY
+          if (0 === tO.available() || 0 === tO.readBits(tO.available())) return wO
         }
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = function() {
-          function YY(YY) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = YY
+        var kO = function() {
+          function OO(OO) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = OO
           }
-          return YY.prototype.readBits = function(YY) {
-            if (YY < 1 || YY > 32 || YY > this.available()) throw new Error("Cannot read " + YY.toString() + " bits");
-            var QY = 0;
+          return OO.prototype.readBits = function(OO) {
+            if (OO < 1 || OO > 32 || OO > this.available()) throw new Error("Cannot read " + OO.toString() + " bits");
+            var yO = 0;
             if (this.bitOffset > 0) {
-              var bY = 8 - this.bitOffset,
-                lY = YY < bY ? YY : bY,
-                HY = 255 >> 8 - lY << (vY = bY - lY);
-              QY = (this.bytes[this.byteOffset] & HY) >> vY, YY -= lY, this.bitOffset += lY, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var EO = 8 - this.bitOffset,
+                kO = OO < EO ? OO : EO,
+                LO = 255 >> 8 - kO << (zO = EO - kO);
+              yO = (this.bytes[this.byteOffset] & LO) >> zO, OO -= kO, this.bitOffset += kO, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (YY > 0) {
-              for (; YY >= 8;) QY = QY << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, YY -= 8;
-              var vY;
-              if (YY > 0) HY = 255 >> (vY = 8 - YY) << vY, QY = QY << YY | (this.bytes[this.byteOffset] & HY) >> vY, this.bitOffset += YY
+            if (OO > 0) {
+              for (; OO >= 8;) yO = yO << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, OO -= 8;
+              var zO;
+              if (OO > 0) LO = 255 >> (zO = 8 - OO) << zO, yO = yO << OO | (this.bytes[this.byteOffset] & LO) >> zO, this.bitOffset += OO
             }
-            return QY
-          }, YY.prototype.available = function() {
+            return yO
+          }, OO.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, YY
+          }, OO
         }();
-        QY.BitStream = lY
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+        yO.BitStream = kO
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
-        }), QY.shiftJISTable = {
+        }), yO.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(1),
-          HY = bY(2);
-        QY.decode = function(YY, QY) {
-          var bY = new Uint8ClampedArray(YY.length);
-          bY.set(YY);
-          for (var vY = new lY.default(285, 256, 0), qY = new HY.default(vY, bY), BY = new Uint8ClampedArray(QY), VY = !1, yY = 0; yY < QY; yY++) {
-            var pY = qY.evaluateAt(vY.exp(yY + vY.generatorBase));
-            BY[BY.length - 1 - yY] = pY, 0 !== pY && (VY = !0)
+        var kO = EO(1),
+          LO = EO(2);
+        yO.decode = function(OO, yO) {
+          var EO = new Uint8ClampedArray(OO.length);
+          EO.set(OO);
+          for (var zO = new kO.default(285, 256, 0), nO = new LO.default(zO, EO), dO = new Uint8ClampedArray(yO), BO = !1, HO = 0; HO < yO; HO++) {
+            var QO = nO.evaluateAt(zO.exp(HO + zO.generatorBase));
+            dO[dO.length - 1 - HO] = QO, 0 !== QO && (BO = !0)
           }
-          if (!VY) return bY;
-          var ZY = new HY.default(vY, BY),
-            fY = function(YY, QY, bY, lY) {
-              var HY;
-              QY.degree() < bY.degree() && (QY = (HY = [bY, QY])[0], bY = HY[1]);
-              for (var vY = QY, qY = bY, BY = YY.zero, VY = YY.one; qY.degree() >= lY / 2;) {
-                var yY = vY,
-                  pY = BY;
-                if (BY = VY, (vY = qY).isZero()) return null;
-                qY = yY;
-                for (var ZY = YY.zero, fY = vY.getCoefficient(vY.degree()), CY = YY.inverse(fY); qY.degree() >= vY.degree() && !qY.isZero();) {
-                  var oY = qY.degree() - vY.degree(),
-                    FY = YY.multiply(qY.getCoefficient(qY.degree()), CY);
-                  ZY = ZY.addOrSubtract(YY.buildMonomial(oY, FY)), qY = qY.addOrSubtract(vY.multiplyByMonomial(oY, FY))
+          if (!BO) return EO;
+          var hO = new LO.default(zO, dO),
+            VO = function(OO, yO, EO, kO) {
+              var LO;
+              yO.degree() < EO.degree() && (yO = (LO = [EO, yO])[0], EO = LO[1]);
+              for (var zO = yO, nO = EO, dO = OO.zero, BO = OO.one; nO.degree() >= kO / 2;) {
+                var HO = zO,
+                  QO = dO;
+                if (dO = BO, (zO = nO).isZero()) return null;
+                nO = HO;
+                for (var hO = OO.zero, VO = zO.getCoefficient(zO.degree()), tO = OO.inverse(VO); nO.degree() >= zO.degree() && !nO.isZero();) {
+                  var gO = nO.degree() - zO.degree(),
+                    wO = OO.multiply(nO.getCoefficient(nO.degree()), tO);
+                  hO = hO.addOrSubtract(OO.buildMonomial(gO, wO)), nO = nO.addOrSubtract(zO.multiplyByMonomial(gO, wO))
                 }
-                if (VY = ZY.multiplyPoly(BY).addOrSubtract(pY), qY.degree() >= vY.degree()) return null
+                if (BO = hO.multiplyPoly(dO).addOrSubtract(QO), nO.degree() >= zO.degree()) return null
               }
-              var xY = VY.getCoefficient(0);
-              if (0 === xY) return null;
-              var KY = YY.inverse(xY);
-              return [VY.multiply(KY), qY.multiply(KY)]
-            }(vY, vY.buildMonomial(QY, 1), ZY, QY);
-          if (null === fY) return null;
-          var CY = function(YY, QY) {
-            var bY = QY.degree();
-            if (1 === bY) return [QY.getCoefficient(1)];
-            for (var lY = new Array(bY), HY = 0, vY = 1; vY < YY.size && HY < bY; vY++) 0 === QY.evaluateAt(vY) && (lY[HY] = YY.inverse(vY), HY++);
-            return HY !== bY ? null : lY
-          }(vY, fY[0]);
-          if (null == CY) return null;
-          for (var oY = function(YY, QY, bY) {
-              for (var HY = bY.length, vY = new Array(HY), qY = 0; qY < HY; qY++) {
-                for (var BY = YY.inverse(bY[qY]), VY = 1, yY = 0; yY < HY; yY++) qY !== yY && (VY = YY.multiply(VY, lY.addOrSubtractGF(1, YY.multiply(bY[yY], BY))));
-                vY[qY] = YY.multiply(QY.evaluateAt(BY), YY.inverse(VY)), 0 !== YY.generatorBase && (vY[qY] = YY.multiply(vY[qY], BY))
+              var bO = BO.getCoefficient(0);
+              if (0 === bO) return null;
+              var DO = OO.inverse(bO);
+              return [BO.multiply(DO), nO.multiply(DO)]
+            }(zO, zO.buildMonomial(yO, 1), hO, yO);
+          if (null === VO) return null;
+          var tO = function(OO, yO) {
+            var EO = yO.degree();
+            if (1 === EO) return [yO.getCoefficient(1)];
+            for (var kO = new Array(EO), LO = 0, zO = 1; zO < OO.size && LO < EO; zO++) 0 === yO.evaluateAt(zO) && (kO[LO] = OO.inverse(zO), LO++);
+            return LO !== EO ? null : kO
+          }(zO, VO[0]);
+          if (null == tO) return null;
+          for (var gO = function(OO, yO, EO) {
+              for (var LO = EO.length, zO = new Array(LO), nO = 0; nO < LO; nO++) {
+                for (var dO = OO.inverse(EO[nO]), BO = 1, HO = 0; HO < LO; HO++) nO !== HO && (BO = OO.multiply(BO, kO.addOrSubtractGF(1, OO.multiply(EO[HO], dO))));
+                zO[nO] = OO.multiply(yO.evaluateAt(dO), OO.inverse(BO)), 0 !== OO.generatorBase && (zO[nO] = OO.multiply(zO[nO], dO))
               }
-              return vY
-            }(vY, fY[1], CY), FY = 0; FY < CY.length; FY++) {
-            var xY = bY.length - 1 - vY.log(CY[FY]);
-            if (xY < 0) return null;
-            bY[xY] = lY.addOrSubtractGF(bY[xY], oY[FY])
+              return zO
+            }(zO, VO[1], tO), wO = 0; wO < tO.length; wO++) {
+            var bO = EO.length - 1 - zO.log(tO[wO]);
+            if (bO < 0) return null;
+            EO[bO] = kO.addOrSubtractGF(EO[bO], gO[wO])
           }
-          return bY
+          return EO
         }
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
-        }), QY.VERSIONS = [{
+        }), yO.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = bY(0);
+        var kO = EO(0);
 
-        function HY(YY, QY, bY, lY) {
-          var HY = YY.x - QY.x + bY.x - lY.x,
-            vY = YY.y - QY.y + bY.y - lY.y;
-          if (0 === HY && 0 === vY) return {
-            a11: QY.x - YY.x,
-            a12: QY.y - YY.y,
+        function LO(OO, yO, EO, kO) {
+          var LO = OO.x - yO.x + EO.x - kO.x,
+            zO = OO.y - yO.y + EO.y - kO.y;
+          if (0 === LO && 0 === zO) return {
+            a11: yO.x - OO.x,
+            a12: yO.y - OO.y,
             a13: 0,
-            a21: bY.x - QY.x,
-            a22: bY.y - QY.y,
+            a21: EO.x - yO.x,
+            a22: EO.y - yO.y,
             a23: 0,
-            a31: YY.x,
-            a32: YY.y,
+            a31: OO.x,
+            a32: OO.y,
             a33: 1
           };
-          var qY = QY.x - bY.x,
-            BY = lY.x - bY.x,
-            VY = QY.y - bY.y,
-            yY = lY.y - bY.y,
-            pY = qY * yY - BY * VY,
-            ZY = (HY * yY - BY * vY) / pY,
-            fY = (qY * vY - HY * VY) / pY;
+          var nO = yO.x - EO.x,
+            dO = kO.x - EO.x,
+            BO = yO.y - EO.y,
+            HO = kO.y - EO.y,
+            QO = nO * HO - dO * BO,
+            hO = (LO * HO - dO * zO) / QO,
+            VO = (nO * zO - LO * BO) / QO;
           return {
-            a11: QY.x - YY.x + ZY * QY.x,
-            a12: QY.y - YY.y + ZY * QY.y,
-            a13: ZY,
-            a21: lY.x - YY.x + fY * lY.x,
-            a22: lY.y - YY.y + fY * lY.y,
-            a23: fY,
-            a31: YY.x,
-            a32: YY.y,
+            a11: yO.x - OO.x + hO * yO.x,
+            a12: yO.y - OO.y + hO * yO.y,
+            a13: hO,
+            a21: kO.x - OO.x + VO * kO.x,
+            a22: kO.y - OO.y + VO * kO.y,
+            a23: VO,
+            a31: OO.x,
+            a32: OO.y,
             a33: 1
           }
         }
-        QY.extract = function(YY, QY) {
-          for (var bY, vY, qY = function(YY, QY, bY, lY) {
-              var vY = HY(YY, QY, bY, lY);
+        yO.extract = function(OO, yO) {
+          for (var EO, zO, nO = function(OO, yO, EO, kO) {
+              var zO = LO(OO, yO, EO, kO);
               return {
-                a11: vY.a22 * vY.a33 - vY.a23 * vY.a32,
-                a12: vY.a13 * vY.a32 - vY.a12 * vY.a33,
-                a13: vY.a12 * vY.a23 - vY.a13 * vY.a22,
-                a21: vY.a23 * vY.a31 - vY.a21 * vY.a33,
-                a22: vY.a11 * vY.a33 - vY.a13 * vY.a31,
-                a23: vY.a13 * vY.a21 - vY.a11 * vY.a23,
-                a31: vY.a21 * vY.a32 - vY.a22 * vY.a31,
-                a32: vY.a12 * vY.a31 - vY.a11 * vY.a32,
-                a33: vY.a11 * vY.a22 - vY.a12 * vY.a21
+                a11: zO.a22 * zO.a33 - zO.a23 * zO.a32,
+                a12: zO.a13 * zO.a32 - zO.a12 * zO.a33,
+                a13: zO.a12 * zO.a23 - zO.a13 * zO.a22,
+                a21: zO.a23 * zO.a31 - zO.a21 * zO.a33,
+                a22: zO.a11 * zO.a33 - zO.a13 * zO.a31,
+                a23: zO.a13 * zO.a21 - zO.a11 * zO.a23,
+                a31: zO.a21 * zO.a32 - zO.a22 * zO.a31,
+                a32: zO.a12 * zO.a31 - zO.a11 * zO.a32,
+                a33: zO.a11 * zO.a22 - zO.a12 * zO.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: QY.dimension - 3.5,
+              x: yO.dimension - 3.5,
               y: 3.5
             }, {
-              x: QY.dimension - 6.5,
-              y: QY.dimension - 6.5
+              x: yO.dimension - 6.5,
+              y: yO.dimension - 6.5
             }, {
               x: 3.5,
-              y: QY.dimension - 3.5
-            }), BY = HY(QY.topLeft, QY.topRight, QY.alignmentPattern, QY.bottomLeft), VY = (vY = qY, {
-              a11: (bY = BY).a11 * vY.a11 + bY.a21 * vY.a12 + bY.a31 * vY.a13,
-              a12: bY.a12 * vY.a11 + bY.a22 * vY.a12 + bY.a32 * vY.a13,
-              a13: bY.a13 * vY.a11 + bY.a23 * vY.a12 + bY.a33 * vY.a13,
-              a21: bY.a11 * vY.a21 + bY.a21 * vY.a22 + bY.a31 * vY.a23,
-              a22: bY.a12 * vY.a21 + bY.a22 * vY.a22 + bY.a32 * vY.a23,
-              a23: bY.a13 * vY.a21 + bY.a23 * vY.a22 + bY.a33 * vY.a23,
-              a31: bY.a11 * vY.a31 + bY.a21 * vY.a32 + bY.a31 * vY.a33,
-              a32: bY.a12 * vY.a31 + bY.a22 * vY.a32 + bY.a32 * vY.a33,
-              a33: bY.a13 * vY.a31 + bY.a23 * vY.a32 + bY.a33 * vY.a33
-            }), yY = lY.BitMatrix.createEmpty(QY.dimension, QY.dimension), pY = function(YY, QY) {
-              var bY = VY.a13 * YY + VY.a23 * QY + VY.a33;
+              y: yO.dimension - 3.5
+            }), dO = LO(yO.topLeft, yO.topRight, yO.alignmentPattern, yO.bottomLeft), BO = (zO = nO, {
+              a11: (EO = dO).a11 * zO.a11 + EO.a21 * zO.a12 + EO.a31 * zO.a13,
+              a12: EO.a12 * zO.a11 + EO.a22 * zO.a12 + EO.a32 * zO.a13,
+              a13: EO.a13 * zO.a11 + EO.a23 * zO.a12 + EO.a33 * zO.a13,
+              a21: EO.a11 * zO.a21 + EO.a21 * zO.a22 + EO.a31 * zO.a23,
+              a22: EO.a12 * zO.a21 + EO.a22 * zO.a22 + EO.a32 * zO.a23,
+              a23: EO.a13 * zO.a21 + EO.a23 * zO.a22 + EO.a33 * zO.a23,
+              a31: EO.a11 * zO.a31 + EO.a21 * zO.a32 + EO.a31 * zO.a33,
+              a32: EO.a12 * zO.a31 + EO.a22 * zO.a32 + EO.a32 * zO.a33,
+              a33: EO.a13 * zO.a31 + EO.a23 * zO.a32 + EO.a33 * zO.a33
+            }), HO = kO.BitMatrix.createEmpty(yO.dimension, yO.dimension), QO = function(OO, yO) {
+              var EO = BO.a13 * OO + BO.a23 * yO + BO.a33;
               return {
-                x: (VY.a11 * YY + VY.a21 * QY + VY.a31) / bY,
-                y: (VY.a12 * YY + VY.a22 * QY + VY.a32) / bY
+                x: (BO.a11 * OO + BO.a21 * yO + BO.a31) / EO,
+                y: (BO.a12 * OO + BO.a22 * yO + BO.a32) / EO
               }
-            }, ZY = 0; ZY < QY.dimension; ZY++)
-            for (var fY = 0; fY < QY.dimension; fY++) {
-              var CY = pY(fY + .5, ZY + .5);
-              yY.set(fY, ZY, YY.get(Math.floor(CY.x), Math.floor(CY.y)))
+            }, hO = 0; hO < yO.dimension; hO++)
+            for (var VO = 0; VO < yO.dimension; VO++) {
+              var tO = QO(VO + .5, hO + .5);
+              HO.set(VO, hO, OO.get(Math.floor(tO.x), Math.floor(tO.y)))
             }
           return {
-            matrix: yY,
-            mappingFunction: pY
+            matrix: HO,
+            mappingFunction: QO
           }
         }
-      }, function(YY, QY, bY) {
-        Object.defineProperty(QY, "__esModule", {
+      }, function(OO, yO, EO) {
+        Object.defineProperty(yO, "__esModule", {
           value: !0
         });
-        var lY = function(YY, QY) {
-          return Math.sqrt(Math.pow(QY.x - YY.x, 2) + Math.pow(QY.y - YY.y, 2))
+        var kO = function(OO, yO) {
+          return Math.sqrt(Math.pow(yO.x - OO.x, 2) + Math.pow(yO.y - OO.y, 2))
         };
 
-        function HY(YY) {
-          return YY.reduce((function(YY, QY) {
-            return YY + QY
+        function LO(OO) {
+          return OO.reduce((function(OO, yO) {
+            return OO + yO
           }))
         }
 
-        function vY(YY, QY, bY, HY) {
-          var vY, qY, BY, VY, yY = [{
-              x: Math.floor(YY.x),
-              y: Math.floor(YY.y)
+        function zO(OO, yO, EO, LO) {
+          var zO, nO, dO, BO, HO = [{
+              x: Math.floor(OO.x),
+              y: Math.floor(OO.y)
             }],
-            pY = Math.abs(QY.y - YY.y) > Math.abs(QY.x - YY.x);
-          pY ? (vY = Math.floor(YY.y), qY = Math.floor(YY.x), BY = Math.floor(QY.y), VY = Math.floor(QY.x)) : (vY = Math.floor(YY.x), qY = Math.floor(YY.y), BY = Math.floor(QY.x), VY = Math.floor(QY.y));
-          for (var ZY = Math.abs(BY - vY), fY = Math.abs(VY - qY), CY = Math.floor(-ZY / 2), oY = vY < BY ? 1 : -1, FY = qY < VY ? 1 : -1, xY = !0, KY = vY, eY = qY; KY !== BY + oY; KY += oY) {
-            var DY = pY ? eY : KY,
-              GY = pY ? KY : eY;
-            if (bY.get(DY, GY) !== xY && (xY = !xY, yY.push({
-                x: DY,
-                y: GY
-              }), yY.length === HY + 1)) break;
-            if ((CY += fY) > 0) {
-              if (eY === VY) break;
-              eY += FY, CY -= ZY
+            QO = Math.abs(yO.y - OO.y) > Math.abs(yO.x - OO.x);
+          QO ? (zO = Math.floor(OO.y), nO = Math.floor(OO.x), dO = Math.floor(yO.y), BO = Math.floor(yO.x)) : (zO = Math.floor(OO.x), nO = Math.floor(OO.y), dO = Math.floor(yO.x), BO = Math.floor(yO.y));
+          for (var hO = Math.abs(dO - zO), VO = Math.abs(BO - nO), tO = Math.floor(-hO / 2), gO = zO < dO ? 1 : -1, wO = nO < BO ? 1 : -1, bO = !0, DO = zO, UO = nO; DO !== dO + gO; DO += gO) {
+            var RO = QO ? UO : DO,
+              KO = QO ? DO : UO;
+            if (EO.get(RO, KO) !== bO && (bO = !bO, HO.push({
+                x: RO,
+                y: KO
+              }), HO.length === LO + 1)) break;
+            if ((tO += VO) > 0) {
+              if (UO === BO) break;
+              UO += wO, tO -= hO
             }
           }
-          for (var AY = [], LY = 0; LY < HY; LY++) yY[LY] && yY[LY + 1] ? AY.push(lY(yY[LY], yY[LY + 1])) : AY.push(0);
-          return AY
+          for (var cO = [], FO = 0; FO < LO; FO++) HO[FO] && HO[FO + 1] ? cO.push(kO(HO[FO], HO[FO + 1])) : cO.push(0);
+          return cO
         }
 
-        function qY(YY, QY, bY, lY) {
-          var HY, qY = QY.y - YY.y,
-            BY = QY.x - YY.x,
-            VY = vY(YY, QY, bY, Math.ceil(lY / 2)),
-            yY = vY(YY, {
-              x: YY.x - BY,
-              y: YY.y - qY
-            }, bY, Math.ceil(lY / 2)),
-            pY = VY.shift() + yY.shift() - 1;
-          return (HY = yY.concat(pY)).concat.apply(HY, VY)
+        function nO(OO, yO, EO, kO) {
+          var LO, nO = yO.y - OO.y,
+            dO = yO.x - OO.x,
+            BO = zO(OO, yO, EO, Math.ceil(kO / 2)),
+            HO = zO(OO, {
+              x: OO.x - dO,
+              y: OO.y - nO
+            }, EO, Math.ceil(kO / 2)),
+            QO = BO.shift() + HO.shift() - 1;
+          return (LO = HO.concat(QO)).concat.apply(LO, BO)
         }
 
-        function BY(YY, QY) {
-          var bY = HY(YY) / HY(QY),
-            lY = 0;
-          return QY.forEach((function(QY, HY) {
-            lY += Math.pow(YY[HY] - QY * bY, 2)
+        function dO(OO, yO) {
+          var EO = LO(OO) / LO(yO),
+            kO = 0;
+          return yO.forEach((function(yO, LO) {
+            kO += Math.pow(OO[LO] - yO * EO, 2)
           })), {
-            averageSize: bY,
-            error: lY
+            averageSize: EO,
+            error: kO
           }
         }
 
-        function VY(YY, QY, bY) {
+        function BO(OO, yO, EO) {
           try {
-            var lY = qY(YY, {
+            var kO = nO(OO, {
                 x: -1,
-                y: YY.y
-              }, bY, QY.length),
-              HY = qY(YY, {
-                x: YY.x,
+                y: OO.y
+              }, EO, yO.length),
+              LO = nO(OO, {
+                x: OO.x,
                 y: -1
-              }, bY, QY.length),
-              vY = qY(YY, {
-                x: Math.max(0, YY.x - YY.y) - 1,
-                y: Math.max(0, YY.y - YY.x) - 1
-              }, bY, QY.length),
-              VY = qY(YY, {
-                x: Math.min(bY.width, YY.x + YY.y) + 1,
-                y: Math.min(bY.height, YY.y + YY.x) + 1
-              }, bY, QY.length),
-              yY = BY(lY, QY),
-              pY = BY(HY, QY),
-              ZY = BY(vY, QY),
-              fY = BY(VY, QY),
-              CY = Math.sqrt(yY.error * yY.error + pY.error * pY.error + ZY.error * ZY.error + fY.error * fY.error),
-              oY = (yY.averageSize + pY.averageSize + ZY.averageSize + fY.averageSize) / 4;
-            return CY + (Math.pow(yY.averageSize - oY, 2) + Math.pow(pY.averageSize - oY, 2) + Math.pow(ZY.averageSize - oY, 2) + Math.pow(fY.averageSize - oY, 2)) / oY
-          } catch (FY) {
+              }, EO, yO.length),
+              zO = nO(OO, {
+                x: Math.max(0, OO.x - OO.y) - 1,
+                y: Math.max(0, OO.y - OO.x) - 1
+              }, EO, yO.length),
+              BO = nO(OO, {
+                x: Math.min(EO.width, OO.x + OO.y) + 1,
+                y: Math.min(EO.height, OO.y + OO.x) + 1
+              }, EO, yO.length),
+              HO = dO(kO, yO),
+              QO = dO(LO, yO),
+              hO = dO(zO, yO),
+              VO = dO(BO, yO),
+              tO = Math.sqrt(HO.error * HO.error + QO.error * QO.error + hO.error * hO.error + VO.error * VO.error),
+              gO = (HO.averageSize + QO.averageSize + hO.averageSize + VO.averageSize) / 4;
+            return tO + (Math.pow(HO.averageSize - gO, 2) + Math.pow(QO.averageSize - gO, 2) + Math.pow(hO.averageSize - gO, 2) + Math.pow(VO.averageSize - gO, 2)) / gO
+          } catch (wO) {
             return 1 / 0
           }
         }
 
-        function yY(YY, QY) {
-          for (var bY = Math.round(QY.x); YY.get(bY, Math.round(QY.y));) bY--;
-          for (var lY = Math.round(QY.x); YY.get(lY, Math.round(QY.y));) lY++;
-          for (var HY = (bY + lY) / 2, vY = Math.round(QY.y); YY.get(Math.round(HY), vY);) vY--;
-          for (var qY = Math.round(QY.y); YY.get(Math.round(HY), qY);) qY++;
+        function HO(OO, yO) {
+          for (var EO = Math.round(yO.x); OO.get(EO, Math.round(yO.y));) EO--;
+          for (var kO = Math.round(yO.x); OO.get(kO, Math.round(yO.y));) kO++;
+          for (var LO = (EO + kO) / 2, zO = Math.round(yO.y); OO.get(Math.round(LO), zO);) zO--;
+          for (var nO = Math.round(yO.y); OO.get(Math.round(LO), nO);) nO++;
           return {
-            x: HY,
-            y: (vY + qY) / 2
+            x: LO,
+            y: (zO + nO) / 2
           }
         }
 
-        function pY(YY, QY, bY, vY, BY) {
-          var yY, pY, ZY;
+        function QO(OO, yO, EO, zO, dO) {
+          var HO, QO, hO;
           try {
-            yY = function(YY, QY, bY, vY) {
-              var BY = (HY(qY(YY, bY, vY, 5)) / 7 + HY(qY(YY, QY, vY, 5)) / 7 + HY(qY(bY, YY, vY, 5)) / 7 + HY(qY(QY, YY, vY, 5)) / 7) / 4;
-              if (BY < 1) throw new Error("Invalid module size");
-              var VY = Math.round(lY(YY, QY) / BY),
-                yY = Math.round(lY(YY, bY) / BY),
-                pY = Math.floor((VY + yY) / 2) + 7;
-              switch (pY % 4) {
+            HO = function(OO, yO, EO, zO) {
+              var dO = (LO(nO(OO, EO, zO, 5)) / 7 + LO(nO(OO, yO, zO, 5)) / 7 + LO(nO(EO, OO, zO, 5)) / 7 + LO(nO(yO, OO, zO, 5)) / 7) / 4;
+              if (dO < 1) throw new Error("Invalid module size");
+              var BO = Math.round(kO(OO, yO) / dO),
+                HO = Math.round(kO(OO, EO) / dO),
+                QO = Math.floor((BO + HO) / 2) + 7;
+              switch (QO % 4) {
                 case 0:
-                  pY++;
+                  QO++;
                   break;
                 case 2:
-                  pY--
+                  QO--
               }
               return {
-                dimension: pY,
-                moduleSize: BY
+                dimension: QO,
+                moduleSize: dO
               }
-            }(vY, bY, BY, YY), pY = yY.dimension, ZY = yY.moduleSize
-          } catch (eY) {
+            }(zO, EO, dO, OO), QO = HO.dimension, hO = HO.moduleSize
+          } catch (UO) {
             return null
           }
-          var fY = bY.x - vY.x + BY.x,
-            CY = bY.y - vY.y + BY.y,
-            oY = (lY(vY, BY) + lY(vY, bY)) / 2 / ZY,
-            FY = 1 - 3 / oY,
-            xY = {
-              x: vY.x + FY * (fY - vY.x),
-              y: vY.y + FY * (CY - vY.y)
+          var VO = EO.x - zO.x + dO.x,
+            tO = EO.y - zO.y + dO.y,
+            gO = (kO(zO, dO) + kO(zO, EO)) / 2 / hO,
+            wO = 1 - 3 / gO,
+            bO = {
+              x: zO.x + wO * (VO - zO.x),
+              y: zO.y + wO * (tO - zO.y)
             },
-            KY = QY.map((function(QY) {
-              var bY = (QY.top.startX + QY.top.endX + QY.bottom.startX + QY.bottom.endX) / 4,
-                vY = (QY.top.y + QY.bottom.y + 1) / 2;
-              if (YY.get(Math.floor(bY), Math.floor(vY))) {
-                var qY = [QY.top.endX - QY.top.startX, QY.bottom.endX - QY.bottom.startX, QY.bottom.y - QY.top.y + 1];
-                return HY(qY), {
-                  x: bY,
-                  y: vY,
-                  score: VY({
-                    x: Math.floor(bY),
-                    y: Math.floor(vY)
-                  }, [1, 1, 1], YY) + lY({
-                    x: bY,
-                    y: vY
-                  }, xY)
+            DO = yO.map((function(yO) {
+              var EO = (yO.top.startX + yO.top.endX + yO.bottom.startX + yO.bottom.endX) / 4,
+                zO = (yO.top.y + yO.bottom.y + 1) / 2;
+              if (OO.get(Math.floor(EO), Math.floor(zO))) {
+                var nO = [yO.top.endX - yO.top.startX, yO.bottom.endX - yO.bottom.startX, yO.bottom.y - yO.top.y + 1];
+                return LO(nO), {
+                  x: EO,
+                  y: zO,
+                  score: BO({
+                    x: Math.floor(EO),
+                    y: Math.floor(zO)
+                  }, [1, 1, 1], OO) + kO({
+                    x: EO,
+                    y: zO
+                  }, bO)
                 }
               }
-            })).filter((function(YY) {
-              return !!YY
-            })).sort((function(YY, QY) {
-              return YY.score - QY.score
+            })).filter((function(OO) {
+              return !!OO
+            })).sort((function(OO, yO) {
+              return OO.score - yO.score
             }));
           return {
-            alignmentPattern: oY >= 15 && KY.length ? KY[0] : xY,
-            dimension: pY
+            alignmentPattern: gO >= 15 && DO.length ? DO[0] : bO,
+            dimension: QO
           }
         }
-        QY.locate = function(YY) {
-          for (var QY = [], bY = [], vY = [], qY = [], BY = function(lY) {
-              for (var BY = 0, VY = !1, yY = [0, 0, 0, 0, 0], pY = function(QY) {
-                  var vY = YY.get(QY, lY);
-                  if (vY === VY) BY++;
+        yO.locate = function(OO) {
+          for (var yO = [], EO = [], zO = [], nO = [], dO = function(kO) {
+              for (var dO = 0, BO = !1, HO = [0, 0, 0, 0, 0], QO = function(yO) {
+                  var zO = OO.get(yO, kO);
+                  if (zO === BO) dO++;
                   else {
-                    yY = [yY[1], yY[2], yY[3], yY[4], BY], BY = 1, VY = vY;
-                    var pY = HY(yY) / 7,
-                      ZY = Math.abs(yY[0] - pY) < pY && Math.abs(yY[1] - pY) < pY && Math.abs(yY[2] - 3 * pY) < 3 * pY && Math.abs(yY[3] - pY) < pY && Math.abs(yY[4] - pY) < pY && !vY,
-                      fY = HY(yY.slice(-3)) / 3,
-                      CY = Math.abs(yY[2] - fY) < fY && Math.abs(yY[3] - fY) < fY && Math.abs(yY[4] - fY) < fY && vY;
-                    if (ZY) {
-                      var oY = QY - yY[3] - yY[4],
-                        FY = oY - yY[2],
-                        xY = {
-                          startX: FY,
-                          endX: oY,
-                          y: lY
+                    HO = [HO[1], HO[2], HO[3], HO[4], dO], dO = 1, BO = zO;
+                    var QO = LO(HO) / 7,
+                      hO = Math.abs(HO[0] - QO) < QO && Math.abs(HO[1] - QO) < QO && Math.abs(HO[2] - 3 * QO) < 3 * QO && Math.abs(HO[3] - QO) < QO && Math.abs(HO[4] - QO) < QO && !zO,
+                      VO = LO(HO.slice(-3)) / 3,
+                      tO = Math.abs(HO[2] - VO) < VO && Math.abs(HO[3] - VO) < VO && Math.abs(HO[4] - VO) < VO && zO;
+                    if (hO) {
+                      var gO = yO - HO[3] - HO[4],
+                        wO = gO - HO[2],
+                        bO = {
+                          startX: wO,
+                          endX: gO,
+                          y: kO
                         };
-                      (KY = bY.filter((function(YY) {
-                        return FY >= YY.bottom.startX && FY <= YY.bottom.endX || oY >= YY.bottom.startX && FY <= YY.bottom.endX || FY <= YY.bottom.startX && oY >= YY.bottom.endX && yY[2] / (YY.bottom.endX - YY.bottom.startX) < 1.5 && yY[2] / (YY.bottom.endX - YY.bottom.startX) > .5
-                      }))).length > 0 ? KY[0].bottom = xY : bY.push({
-                        top: xY,
-                        bottom: xY
+                      (DO = EO.filter((function(OO) {
+                        return wO >= OO.bottom.startX && wO <= OO.bottom.endX || gO >= OO.bottom.startX && wO <= OO.bottom.endX || wO <= OO.bottom.startX && gO >= OO.bottom.endX && HO[2] / (OO.bottom.endX - OO.bottom.startX) < 1.5 && HO[2] / (OO.bottom.endX - OO.bottom.startX) > .5
+                      }))).length > 0 ? DO[0].bottom = bO : EO.push({
+                        top: bO,
+                        bottom: bO
                       })
                     }
-                    if (CY) {
-                      var KY, eY = QY - yY[4],
-                        DY = eY - yY[3];
-                      xY = {
-                        startX: DY,
-                        y: lY,
-                        endX: eY
-                      }, (KY = qY.filter((function(YY) {
-                        return DY >= YY.bottom.startX && DY <= YY.bottom.endX || eY >= YY.bottom.startX && DY <= YY.bottom.endX || DY <= YY.bottom.startX && eY >= YY.bottom.endX && yY[2] / (YY.bottom.endX - YY.bottom.startX) < 1.5 && yY[2] / (YY.bottom.endX - YY.bottom.startX) > .5
-                      }))).length > 0 ? KY[0].bottom = xY : qY.push({
-                        top: xY,
-                        bottom: xY
+                    if (tO) {
+                      var DO, UO = yO - HO[4],
+                        RO = UO - HO[3];
+                      bO = {
+                        startX: RO,
+                        y: kO,
+                        endX: UO
+                      }, (DO = nO.filter((function(OO) {
+                        return RO >= OO.bottom.startX && RO <= OO.bottom.endX || UO >= OO.bottom.startX && RO <= OO.bottom.endX || RO <= OO.bottom.startX && UO >= OO.bottom.endX && HO[2] / (OO.bottom.endX - OO.bottom.startX) < 1.5 && HO[2] / (OO.bottom.endX - OO.bottom.startX) > .5
+                      }))).length > 0 ? DO[0].bottom = bO : nO.push({
+                        top: bO,
+                        bottom: bO
                       })
                     }
                   }
-                }, ZY = -1; ZY <= YY.width; ZY++) pY(ZY);
-              QY.push.apply(QY, bY.filter((function(YY) {
-                return YY.bottom.y !== lY && YY.bottom.y - YY.top.y >= 2
-              }))), bY = bY.filter((function(YY) {
-                return YY.bottom.y === lY
-              })), vY.push.apply(vY, qY.filter((function(YY) {
-                return YY.bottom.y !== lY
-              }))), qY = qY.filter((function(YY) {
-                return YY.bottom.y === lY
+                }, hO = -1; hO <= OO.width; hO++) QO(hO);
+              yO.push.apply(yO, EO.filter((function(OO) {
+                return OO.bottom.y !== kO && OO.bottom.y - OO.top.y >= 2
+              }))), EO = EO.filter((function(OO) {
+                return OO.bottom.y === kO
+              })), zO.push.apply(zO, nO.filter((function(OO) {
+                return OO.bottom.y !== kO
+              }))), nO = nO.filter((function(OO) {
+                return OO.bottom.y === kO
               }))
-            }, ZY = 0; ZY <= YY.height; ZY++) BY(ZY);
-          QY.push.apply(QY, bY.filter((function(YY) {
-            return YY.bottom.y - YY.top.y >= 2
-          }))), vY.push.apply(vY, qY);
-          var fY = QY.filter((function(YY) {
-            return YY.bottom.y - YY.top.y >= 2
-          })).map((function(QY) {
-            var bY = (QY.top.startX + QY.top.endX + QY.bottom.startX + QY.bottom.endX) / 4,
-              lY = (QY.top.y + QY.bottom.y + 1) / 2;
-            if (YY.get(Math.round(bY), Math.round(lY))) {
-              var vY = [QY.top.endX - QY.top.startX, QY.bottom.endX - QY.bottom.startX, QY.bottom.y - QY.top.y + 1],
-                qY = HY(vY) / vY.length;
+            }, hO = 0; hO <= OO.height; hO++) dO(hO);
+          yO.push.apply(yO, EO.filter((function(OO) {
+            return OO.bottom.y - OO.top.y >= 2
+          }))), zO.push.apply(zO, nO);
+          var VO = yO.filter((function(OO) {
+            return OO.bottom.y - OO.top.y >= 2
+          })).map((function(yO) {
+            var EO = (yO.top.startX + yO.top.endX + yO.bottom.startX + yO.bottom.endX) / 4,
+              kO = (yO.top.y + yO.bottom.y + 1) / 2;
+            if (OO.get(Math.round(EO), Math.round(kO))) {
+              var zO = [yO.top.endX - yO.top.startX, yO.bottom.endX - yO.bottom.startX, yO.bottom.y - yO.top.y + 1],
+                nO = LO(zO) / zO.length;
               return {
-                score: VY({
-                  x: Math.round(bY),
-                  y: Math.round(lY)
-                }, [1, 1, 3, 1, 1], YY),
-                x: bY,
-                y: lY,
-                size: qY
+                score: BO({
+                  x: Math.round(EO),
+                  y: Math.round(kO)
+                }, [1, 1, 3, 1, 1], OO),
+                x: EO,
+                y: kO,
+                size: nO
               }
             }
-          })).filter((function(YY) {
-            return !!YY
-          })).sort((function(YY, QY) {
-            return YY.score - QY.score
-          })).map((function(YY, QY, bY) {
-            if (QY > 4) return null;
-            var lY = bY.filter((function(YY, bY) {
-              return QY !== bY
-            })).map((function(QY) {
+          })).filter((function(OO) {
+            return !!OO
+          })).sort((function(OO, yO) {
+            return OO.score - yO.score
+          })).map((function(OO, yO, EO) {
+            if (yO > 4) return null;
+            var kO = EO.filter((function(OO, EO) {
+              return yO !== EO
+            })).map((function(yO) {
               return {
-                x: QY.x,
-                y: QY.y,
-                score: QY.score + Math.pow(QY.size - YY.size, 2) / YY.size,
-                size: QY.size
+                x: yO.x,
+                y: yO.y,
+                score: yO.score + Math.pow(yO.size - OO.size, 2) / OO.size,
+                size: yO.size
               }
-            })).sort((function(YY, QY) {
-              return YY.score - QY.score
+            })).sort((function(OO, yO) {
+              return OO.score - yO.score
             }));
-            if (lY.length < 2) return null;
-            var HY = YY.score + lY[0].score + lY[1].score;
+            if (kO.length < 2) return null;
+            var LO = OO.score + kO[0].score + kO[1].score;
             return {
-              points: [YY].concat(lY.slice(0, 2)),
-              score: HY
+              points: [OO].concat(kO.slice(0, 2)),
+              score: LO
             }
-          })).filter((function(YY) {
-            return !!YY
-          })).sort((function(YY, QY) {
-            return YY.score - QY.score
+          })).filter((function(OO) {
+            return !!OO
+          })).sort((function(OO, yO) {
+            return OO.score - yO.score
           }));
-          if (0 === fY.length) return null;
-          var CY = function(YY, QY, bY) {
-              var HY, vY, qY, BY, VY, yY, pY, ZY = lY(YY, QY),
-                fY = lY(QY, bY),
-                CY = lY(YY, bY);
-              return fY >= ZY && fY >= CY ? (VY = (HY = [QY, YY, bY])[0], yY = HY[1], pY = HY[2]) : CY >= fY && CY >= ZY ? (VY = (vY = [YY, QY, bY])[0], yY = vY[1], pY = vY[2]) : (VY = (qY = [YY, bY, QY])[0], yY = qY[1], pY = qY[2]), (pY.x - yY.x) * (VY.y - yY.y) - (pY.y - yY.y) * (VY.x - yY.x) < 0 && (VY = (BY = [pY, VY])[0], pY = BY[1]), {
-                bottomLeft: VY,
-                topLeft: yY,
-                topRight: pY
+          if (0 === VO.length) return null;
+          var tO = function(OO, yO, EO) {
+              var LO, zO, nO, dO, BO, HO, QO, hO = kO(OO, yO),
+                VO = kO(yO, EO),
+                tO = kO(OO, EO);
+              return VO >= hO && VO >= tO ? (BO = (LO = [yO, OO, EO])[0], HO = LO[1], QO = LO[2]) : tO >= VO && tO >= hO ? (BO = (zO = [OO, yO, EO])[0], HO = zO[1], QO = zO[2]) : (BO = (nO = [OO, EO, yO])[0], HO = nO[1], QO = nO[2]), (QO.x - HO.x) * (BO.y - HO.y) - (QO.y - HO.y) * (BO.x - HO.x) < 0 && (BO = (dO = [QO, BO])[0], QO = dO[1]), {
+                bottomLeft: BO,
+                topLeft: HO,
+                topRight: QO
               }
-            }(fY[0].points[0], fY[0].points[1], fY[0].points[2]),
-            oY = CY.topRight,
-            FY = CY.topLeft,
-            xY = CY.bottomLeft,
-            KY = pY(YY, vY, oY, FY, xY),
-            eY = [];
-          KY && eY.push({
+            }(VO[0].points[0], VO[0].points[1], VO[0].points[2]),
+            gO = tO.topRight,
+            wO = tO.topLeft,
+            bO = tO.bottomLeft,
+            DO = QO(OO, zO, gO, wO, bO),
+            UO = [];
+          DO && UO.push({
             alignmentPattern: {
-              x: KY.alignmentPattern.x,
-              y: KY.alignmentPattern.y
+              x: DO.alignmentPattern.x,
+              y: DO.alignmentPattern.y
             },
             bottomLeft: {
-              x: xY.x,
-              y: xY.y
+              x: bO.x,
+              y: bO.y
             },
-            dimension: KY.dimension,
+            dimension: DO.dimension,
             topLeft: {
-              x: FY.x,
-              y: FY.y
+              x: wO.x,
+              y: wO.y
             },
             topRight: {
-              x: oY.x,
-              y: oY.y
+              x: gO.x,
+              y: gO.y
             }
           });
-          var DY = yY(YY, oY),
-            GY = yY(YY, FY),
-            AY = yY(YY, xY),
-            LY = pY(YY, vY, DY, GY, AY);
-          return LY && eY.push({
+          var RO = HO(OO, gO),
+            KO = HO(OO, wO),
+            cO = HO(OO, bO),
+            FO = QO(OO, zO, RO, KO, cO);
+          return FO && UO.push({
             alignmentPattern: {
-              x: LY.alignmentPattern.x,
-              y: LY.alignmentPattern.y
+              x: FO.alignmentPattern.x,
+              y: FO.alignmentPattern.y
             },
             bottomLeft: {
-              x: AY.x,
-              y: AY.y
+              x: cO.x,
+              y: cO.y
             },
             topLeft: {
-              x: GY.x,
-              y: GY.y
+              x: KO.x,
+              y: KO.y
             },
             topRight: {
-              x: DY.x,
-              y: DY.y
+              x: RO.x,
+              y: RO.y
             },
-            dimension: LY.dimension
-          }), 0 === eY.length ? null : eY
+            dimension: FO.dimension
+          }), 0 === UO.length ? null : UO
         }
       }]).default
-    }, YY.exports = QY()
+    }, OO.exports = yO()
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);

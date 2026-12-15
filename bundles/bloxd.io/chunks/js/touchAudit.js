@@ -1,13 +1,13 @@
 export const id = 78;
 export const ids = [78];
 export const modules = {
-  7337: (YY, QY, bY) => {
-    bY.r(QY), bY.d(QY, {
-      startTouchAudit: () => PY
+  7123: (OO, yO, EO) => {
+    EO.r(yO), EO.d(yO, {
+      startTouchAudit: () => GO
     });
-    var lY = bY(16),
-      HY = bY(1626);
-    const vY = {
+    var kO = EO(21),
+      LO = EO(1468);
+    const zO = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -15,290 +15,290 @@ export const modules = {
       reachPx: 360
     };
 
-    function qY(YY, QY) {
+    function nO(OO, yO) {
       return {
-        x: Math.round(.3 * YY),
-        y: Math.round(.2 * QY),
-        w: Math.round(.4 * YY),
-        h: Math.round(.55 * QY)
+        x: Math.round(.3 * OO),
+        y: Math.round(.2 * yO),
+        w: Math.round(.4 * OO),
+        h: Math.round(.55 * yO)
       }
     }
 
-    function BY(YY, QY) {
-      const bY = Math.max(YY.x - (QY.x + QY.w), QY.x - (YY.x + YY.w), 0),
-        lY = Math.max(YY.y - (QY.y + QY.h), QY.y - (YY.y + YY.h), 0);
-      return Math.hypot(bY, lY)
+    function dO(OO, yO) {
+      const EO = Math.max(OO.x - (yO.x + yO.w), yO.x - (OO.x + OO.w), 0),
+        kO = Math.max(OO.y - (yO.y + yO.h), yO.y - (OO.y + OO.h), 0);
+      return Math.hypot(EO, kO)
     }
 
-    function VY(YY, QY) {
-      const bY = Math.min(YY.x + YY.w, QY.x + QY.w) - Math.max(YY.x, QY.x),
-        lY = Math.min(YY.y + YY.h, QY.y + QY.h) - Math.max(YY.y, QY.y);
-      return bY > 0 && lY > 0 ? bY * lY : 0
+    function BO(OO, yO) {
+      const EO = Math.min(OO.x + OO.w, yO.x + yO.w) - Math.max(OO.x, yO.x),
+        kO = Math.min(OO.y + OO.h, yO.y + yO.h) - Math.max(OO.y, yO.y);
+      return EO > 0 && kO > 0 ? EO * kO : 0
     }
 
-    function yY(YY, QY) {
-      let bY = "ok";
-      for (const lY of QY)
-        if (lY.id === YY) {
-          if ("error" === lY.severity) return "error";
-          bY = "warn"
-        } return bY
+    function HO(OO, yO) {
+      let EO = "ok";
+      for (const kO of yO)
+        if (kO.id === OO) {
+          if ("error" === kO.severity) return "error";
+          EO = "warn"
+        } return EO
     }
-    var pY = bY(2688);
-    const ZY = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      fY = ".TouchKeyHit.CanvasZone",
-      CY = ".JumpKey, .CrouchKey, .TouchActionKey",
-      oY = "touchAuditLayer",
-      FY = `#${oY}, .HudPreviewInGameUi`;
+    var QO = EO(2586);
+    const hO = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      VO = ".TouchKeyHit.CanvasZone",
+      tO = ".JumpKey, .CrouchKey, .TouchActionKey",
+      gO = "touchAuditLayer",
+      wO = `#${gO}, .HudPreviewInGameUi`;
 
-    function xY(YY) {
-      var QY, bY;
-      const lY = [...YY.classList].slice(0, 2).map((YY => `.${YY}`)).join(""),
-        HY = (null !== (QY = null !== (bY = YY.getAttribute("aria-label")) && void 0 !== bY ? bY : YY.textContent) && void 0 !== QY ? QY : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${YY.tagName.toLowerCase()}${lY}${HY?` "${HY}"`:""}`
+    function bO(OO) {
+      var yO, EO;
+      const kO = [...OO.classList].slice(0, 2).map((OO => `.${OO}`)).join(""),
+        LO = (null !== (yO = null !== (EO = OO.getAttribute("aria-label")) && void 0 !== EO ? EO : OO.textContent) && void 0 !== yO ? yO : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${OO.tagName.toLowerCase()}${kO}${LO?` "${LO}"`:""}`
     }
 
-    function KY(YY) {
-      const QY = Math.round(YY.left),
-        bY = Math.round(YY.top);
+    function DO(OO) {
+      const yO = Math.round(OO.left),
+        EO = Math.round(OO.top);
       return {
-        x: QY,
-        y: bY,
-        w: Math.round(YY.right) - QY,
-        h: Math.round(YY.bottom) - bY
+        x: yO,
+        y: EO,
+        w: Math.round(OO.right) - yO,
+        h: Math.round(OO.bottom) - EO
       }
     }
 
-    function eY(YY, QY, bY) {
-      if (!(0, pY.e)(YY)) return null;
-      const lY = YY.getBoundingClientRect(),
-        HY = lY.right <= 0 || lY.bottom <= 0 || lY.left >= QY || lY.top >= bY;
-      return lY.width < 1 || lY.height < 1 || HY ? null : function(YY, QY) {
-        const bY = {
-          left: QY.left,
-          top: QY.top,
-          right: QY.right,
-          bottom: QY.bottom
+    function UO(OO, yO, EO) {
+      if (!(0, QO.e)(OO)) return null;
+      const kO = OO.getBoundingClientRect(),
+        LO = kO.right <= 0 || kO.bottom <= 0 || kO.left >= yO || kO.top >= EO;
+      return kO.width < 1 || kO.height < 1 || LO ? null : function(OO, yO) {
+        const EO = {
+          left: yO.left,
+          top: yO.top,
+          right: yO.right,
+          bottom: yO.bottom
         };
-        for (let lY = YY.parentElement; lY && lY !== document.body; lY = lY.parentElement) {
-          const YY = getComputedStyle(lY);
-          if ("visible" === YY.overflowX && "visible" === YY.overflowY) continue;
-          const HY = lY.getBoundingClientRect();
-          if ("auto" !== YY.overflowX && "scroll" !== YY.overflowX && "auto" !== YY.overflowY && "scroll" !== YY.overflowY) {
-            if (bY.left = Math.max(bY.left, HY.left), bY.top = Math.max(bY.top, HY.top), bY.right = Math.min(bY.right, HY.right), bY.bottom = Math.min(bY.bottom, HY.bottom), bY.right - bY.left < 1 || bY.bottom - bY.top < 1) return null
-          } else if (QY.left < HY.left - 1 || QY.top < HY.top - 1 || QY.right > HY.right + 1 || QY.bottom > HY.bottom + 1) return null
+        for (let kO = OO.parentElement; kO && kO !== document.body; kO = kO.parentElement) {
+          const OO = getComputedStyle(kO);
+          if ("visible" === OO.overflowX && "visible" === OO.overflowY) continue;
+          const LO = kO.getBoundingClientRect();
+          if ("auto" !== OO.overflowX && "scroll" !== OO.overflowX && "auto" !== OO.overflowY && "scroll" !== OO.overflowY) {
+            if (EO.left = Math.max(EO.left, LO.left), EO.top = Math.max(EO.top, LO.top), EO.right = Math.min(EO.right, LO.right), EO.bottom = Math.min(EO.bottom, LO.bottom), EO.right - EO.left < 1 || EO.bottom - EO.top < 1) return null
+          } else if (yO.left < LO.left - 1 || yO.top < LO.top - 1 || yO.right > LO.right + 1 || yO.bottom > LO.bottom + 1) return null
         }
-        return bY
-      }(YY, lY)
+        return EO
+      }(OO, kO)
     }
 
-    function DY(YY, QY, bY) {
-      return document.elementFromPoint(Math.min(QY - 1, Math.max(0, YY.x + YY.w / 2)), Math.min(bY - 1, Math.max(0, YY.y + YY.h / 2)))
+    function RO(OO, yO, EO) {
+      return document.elementFromPoint(Math.min(yO - 1, Math.max(0, OO.x + OO.w / 2)), Math.min(EO - 1, Math.max(0, OO.y + OO.h / 2)))
     }
 
-    function GY(YY, QY, bY, lY) {
-      for (let HY = YY; HY && !HY.contains(QY); HY = HY.parentElement) {
-        if ("none" === getComputedStyle(HY).pointerEvents) continue;
-        const YY = HY.getBoundingClientRect();
-        if (YY.width * YY.height > bY * lY * .5) return !0
+    function KO(OO, yO, EO, kO) {
+      for (let LO = OO; LO && !LO.contains(yO); LO = LO.parentElement) {
+        if ("none" === getComputedStyle(LO).pointerEvents) continue;
+        const OO = LO.getBoundingClientRect();
+        if (OO.width * OO.height > EO * kO * .5) return !0
       }
       return !1
     }
 
-    function AY(YY) {
-      const QY = document.createRange(),
-        bY = [];
-      for (const HY of YY.childNodes) {
-        var lY;
-        if (HY.nodeType === Node.TEXT_NODE && null !== (lY = HY.textContent) && void 0 !== lY && lY.trim()) {
-          QY.selectNodeContents(HY);
-          for (const YY of QY.getClientRects()) YY.width >= 1 && YY.height >= 1 && bY.push(KY(YY))
+    function cO(OO) {
+      const yO = document.createRange(),
+        EO = [];
+      for (const LO of OO.childNodes) {
+        var kO;
+        if (LO.nodeType === Node.TEXT_NODE && null !== (kO = LO.textContent) && void 0 !== kO && kO.trim()) {
+          yO.selectNodeContents(LO);
+          for (const OO of yO.getClientRects()) OO.width >= 1 && OO.height >= 1 && EO.push(DO(OO))
         }
       }
-      return bY
+      return EO
     }
-    var LY = bY(1688);
-    const mY = {
+    var FO = EO(1527);
+    const fO = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function PY() {
-      const YY = document.createElement("div");
-      YY.id = oY, YY.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const QY = document.createElement("div"),
-        bY = document.createElement("pre");
-      bY.id = "touchAuditReport", bY.style.cssText = "position:fixed;left:-10000px;top:0", YY.append(QY, bY), document.body.append(YY);
-      let pY = "";
-      (0, LY.i)("touch", (() => bY.textContent));
-      const PY = () => {
-        const YY = !(0, HY.x)(),
-          oY = function(YY) {
-            const QY = window.innerWidth,
-              bY = window.innerHeight,
-              lY = new Set(document.querySelectorAll(ZY)),
-              HY = [],
-              vY = [];
-            for (const ZY of document.body.querySelectorAll("*")) {
-              if (ZY.closest(FY)) continue;
-              if ([...ZY.childNodes].some((YY => {
-                  var QY;
-                  return YY.nodeType === Node.TEXT_NODE && (null === (QY = YY.textContent) || void 0 === QY ? void 0 : QY.trim())
-                })) && !ZY.closest("input, textarea, select") && vY.push(ZY), ZY.matches(fY)) {
-                HY.push(ZY);
+    function GO() {
+      const OO = document.createElement("div");
+      OO.id = gO, OO.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const yO = document.createElement("div"),
+        EO = document.createElement("pre");
+      EO.id = "touchAuditReport", EO.style.cssText = "position:fixed;left:-10000px;top:0", OO.append(yO, EO), document.body.append(OO);
+      let QO = "";
+      (0, FO.g)("touch", (() => EO.textContent));
+      const GO = () => {
+        const OO = !(0, LO.F)(),
+          gO = function(OO) {
+            const yO = window.innerWidth,
+              EO = window.innerHeight,
+              kO = new Set(document.querySelectorAll(hO)),
+              LO = [],
+              zO = [];
+            for (const hO of document.body.querySelectorAll("*")) {
+              if (hO.closest(wO)) continue;
+              if ([...hO.childNodes].some((OO => {
+                  var yO;
+                  return OO.nodeType === Node.TEXT_NODE && (null === (yO = OO.textContent) || void 0 === yO ? void 0 : yO.trim())
+                })) && !hO.closest("input, textarea, select") && zO.push(hO), hO.matches(VO)) {
+                LO.push(hO);
                 continue
               }
-              const YY = getComputedStyle(ZY);
-              if ("none" === YY.pointerEvents) continue;
-              const QY = "pointer" === YY.cursor && (null === ZY.parentElement || "pointer" !== getComputedStyle(ZY.parentElement).cursor);
-              (lY.has(ZY) || QY) && HY.push(ZY)
+              const OO = getComputedStyle(hO);
+              if ("none" === OO.pointerEvents) continue;
+              const yO = "pointer" === OO.cursor && (null === hO.parentElement || "pointer" !== getComputedStyle(hO.parentElement).cursor);
+              (kO.has(hO) || yO) && LO.push(hO)
             }
-            const qY = [],
-              BY = [],
-              VY = new Map,
-              yY = new Map;
-            for (const ZY of HY) {
-              const lY = eY(ZY, QY, bY);
-              if (!lY) continue;
-              const vY = KY(lY),
-                pY = DY(vY, QY, bY);
-              let oY = null;
-              const FY = ZY.matches(fY) && pY instanceof HTMLCanvasElement;
-              if (pY && !ZY.contains(pY) && !FY) {
-                const lY = HY.find((YY => YY !== ZY && YY.contains(pY) && !YY.contains(ZY)));
-                if (YY && !lY || GY(pY, ZY, QY, bY)) {
-                  BY.push(`${xY(ZY)} under ${xY(pY)}`);
+            const nO = [],
+              dO = [],
+              BO = new Map,
+              HO = new Map;
+            for (const hO of LO) {
+              const kO = UO(hO, yO, EO);
+              if (!kO) continue;
+              const zO = DO(kO),
+                QO = RO(zO, yO, EO);
+              let gO = null;
+              const wO = hO.matches(VO) && QO instanceof HTMLCanvasElement;
+              if (QO && !hO.contains(QO) && !wO) {
+                const kO = LO.find((OO => OO !== hO && OO.contains(QO) && !OO.contains(hO)));
+                if (OO && !kO || KO(QO, hO, yO, EO)) {
+                  dO.push(`${bO(hO)} under ${bO(QO)}`);
                   continue
                 }
-                oY = xY(null !== lY && void 0 !== lY ? lY : pY)
+                gO = bO(null !== kO && void 0 !== kO ? kO : QO)
               }
-              let AY = yY.get(ZY.parentElement);
-              void 0 === AY && (AY = yY.size, yY.set(ZY.parentElement, AY)), VY.set(ZY, qY.length), qY.push({
-                id: qY.length,
-                label: xY(ZY),
-                ...vY,
-                frequent: ZY.matches(CY),
-                parent: AY,
+              let cO = HO.get(hO.parentElement);
+              void 0 === cO && (cO = HO.size, HO.set(hO.parentElement, cO)), BO.set(hO, nO.length), nO.push({
+                id: nO.length,
+                label: bO(hO),
+                ...zO,
+                frequent: hO.matches(tO),
+                parent: cO,
                 ancestors: [],
-                coveredBy: oY
+                coveredBy: gO
               })
             }
-            for (const [ZY, fY] of VY)
-              for (let YY = ZY.parentElement; YY; YY = YY.parentElement) {
-                const QY = VY.get(YY);
-                void 0 !== QY && qY[fY].ancestors.push(QY)
+            for (const [hO, VO] of BO)
+              for (let OO = hO.parentElement; OO; OO = OO.parentElement) {
+                const yO = BO.get(OO);
+                void 0 !== yO && nO[VO].ancestors.push(yO)
               }
-            const pY = [];
-            for (const ZY of vY) {
-              if (!eY(ZY, QY, bY)) continue;
-              const YY = AY(ZY);
-              if (0 === YY.length) continue;
-              const lY = DY(YY[0], QY, bY);
-              if (lY && !ZY.contains(lY) && !(lY instanceof HTMLCanvasElement) && GY(lY, ZY, QY, bY)) continue;
-              const HY = [];
-              for (let QY = ZY; QY; QY = QY.parentElement) {
-                const YY = VY.get(QY);
-                void 0 !== YY && HY.push(YY)
+            const QO = [];
+            for (const hO of zO) {
+              if (!UO(hO, yO, EO)) continue;
+              const OO = cO(hO);
+              if (0 === OO.length) continue;
+              const kO = RO(OO[0], yO, EO);
+              if (kO && !hO.contains(kO) && !(kO instanceof HTMLCanvasElement) && KO(kO, hO, yO, EO)) continue;
+              const LO = [];
+              for (let yO = hO; yO; yO = yO.parentElement) {
+                const OO = BO.get(yO);
+                void 0 !== OO && LO.push(OO)
               }
-              const vY = "currentCSSZoom" in ZY ? ZY.currentCSSZoom : 1,
-                qY = Math.round(parseFloat(getComputedStyle(ZY).fontSize) * vY * 10) / 10;
-              pY.push({
-                label: xY(ZY),
-                size: qY,
-                lines: YY,
-                within: HY
+              const zO = "currentCSSZoom" in hO ? hO.currentCSSZoom : 1,
+                nO = Math.round(parseFloat(getComputedStyle(hO).fontSize) * zO * 10) / 10;
+              QO.push({
+                label: bO(hO),
+                size: nO,
+                lines: OO,
+                within: LO
               })
             }
             return {
-              vw: QY,
-              vh: bY,
-              targets: qY,
-              texts: pY,
-              underOverlay: BY
+              vw: yO,
+              vh: EO,
+              targets: nO,
+              texts: QO,
+              underOverlay: dO
             }
-          }(YY),
+          }(OO),
           {
-            vw: PY,
-            vh: rY,
-            targets: jY
-          } = oY,
-          cY = "inGame" === lY.d.get("gameState") && !YY && PY > rY,
-          hY = function(YY, QY) {
+            vw: GO,
+            vh: ZO,
+            targets: vO
+          } = gO,
+          JO = "inGame" === kO.e.get("gameState") && !OO && GO > ZO,
+          pO = function(OO, yO) {
             let {
-              vw: bY,
-              vh: lY,
-              targets: HY,
-              texts: yY
-            } = YY;
-            const pY = [],
-              ZY = (YY, QY, bY, lY) => {
-                pY.push({
-                  rule: YY,
-                  severity: QY,
-                  label: bY.label,
-                  id: bY.id,
-                  detail: lY
+              vw: EO,
+              vh: kO,
+              targets: LO,
+              texts: HO
+            } = OO;
+            const QO = [],
+              hO = (OO, yO, EO, kO) => {
+                QO.push({
+                  rule: OO,
+                  severity: yO,
+                  label: EO.label,
+                  id: EO.id,
+                  detail: kO
                 })
               },
-              fY = qY(bY, lY);
-            for (const qY of HY) {
-              const YY = Math.min(qY.w, qY.h);
-              if ((qY.x < -1 || qY.y < -1 || qY.x + qY.w > bY + 1 || qY.y + qY.h > lY + 1) && ZY("off-screen", "error", qY, `${qY.w}\xd7${qY.h} at ${qY.x},${qY.y} runs off the ${bY}\xd7${lY} screen`), null !== qY.coveredBy && ZY("covered", "error", qY, `a tap on its centre lands on ${qY.coveredBy}`), YY < vY.minTarget ? ZY("too-small", qY.ancestors.length > 0 ? "warn" : "error", qY, `${qY.w}\xd7${qY.h}, under ${vY.minTarget} px`) : qY.frequent && YY < vY.minFrequent && ZY("small-frequent", "warn", qY, `pressed constantly but ${qY.w}\xd7${qY.h}, under ${vY.minFrequent} px`), QY && qY.frequent) {
-                const YY = qY.x + qY.w / 2,
-                  QY = qY.y + qY.h / 2,
-                  HY = Math.min(Math.hypot(YY, lY - QY), Math.hypot(bY - YY, lY - QY));
-                HY > vY.reachPx && ZY("out-of-reach", "warn", qY, `centre ${Math.round(HY)} px from the nearer thumb, beyond ${vY.reachPx} px`)
+              VO = nO(EO, kO);
+            for (const nO of LO) {
+              const OO = Math.min(nO.w, nO.h);
+              if ((nO.x < -1 || nO.y < -1 || nO.x + nO.w > EO + 1 || nO.y + nO.h > kO + 1) && hO("off-screen", "error", nO, `${nO.w}\xd7${nO.h} at ${nO.x},${nO.y} runs off the ${EO}\xd7${kO} screen`), null !== nO.coveredBy && hO("covered", "error", nO, `a tap on its centre lands on ${nO.coveredBy}`), OO < zO.minTarget ? hO("too-small", nO.ancestors.length > 0 ? "warn" : "error", nO, `${nO.w}\xd7${nO.h}, under ${zO.minTarget} px`) : nO.frequent && OO < zO.minFrequent && hO("small-frequent", "warn", nO, `pressed constantly but ${nO.w}\xd7${nO.h}, under ${zO.minFrequent} px`), yO && nO.frequent) {
+                const OO = nO.x + nO.w / 2,
+                  yO = nO.y + nO.h / 2,
+                  LO = Math.min(Math.hypot(OO, kO - yO), Math.hypot(EO - OO, kO - yO));
+                LO > zO.reachPx && hO("out-of-reach", "warn", nO, `centre ${Math.round(LO)} px from the nearer thumb, beyond ${zO.reachPx} px`)
               }
-              QY && VY(qY, fY) > 0 && ZY("in-play-area", "warn", qY, "in the middle of the screen, where players look and tap to play")
+              yO && BO(nO, VO) > 0 && hO("in-play-area", "warn", nO, "in the middle of the screen, where players look and tap to play")
             }
-            for (let qY = 0; qY < HY.length; qY++)
-              for (let YY = qY + 1; YY < HY.length; YY++) {
-                const QY = HY[qY],
-                  bY = HY[YY];
-                if (QY.ancestors.includes(bY.id) || bY.ancestors.includes(QY.id)) continue;
-                const lY = Math.round(BY(QY, bY)),
-                  yY = QY.parent === bY.parent && (0 === lY || QY.w === bY.w && QY.h === bY.h);
-                VY(QY, bY) > 1 ? (ZY("overlap", "error", QY, `overlaps ${bY.label}: a tap there is ambiguous`), ZY("overlap", "error", bY, `overlaps ${QY.label}: a tap there is ambiguous`)) : !yY && lY < vY.minGap && (ZY("crowded", "warn", QY, `${lY} px from ${bY.label}, under ${vY.minGap} px`), ZY("crowded", "warn", bY, `${lY} px from ${QY.label}, under ${vY.minGap} px`))
+            for (let nO = 0; nO < LO.length; nO++)
+              for (let OO = nO + 1; OO < LO.length; OO++) {
+                const yO = LO[nO],
+                  EO = LO[OO];
+                if (yO.ancestors.includes(EO.id) || EO.ancestors.includes(yO.id)) continue;
+                const kO = Math.round(dO(yO, EO)),
+                  HO = yO.parent === EO.parent && (0 === kO || yO.w === EO.w && yO.h === EO.h);
+                BO(yO, EO) > 1 ? (hO("overlap", "error", yO, `overlaps ${EO.label}: a tap there is ambiguous`), hO("overlap", "error", EO, `overlaps ${yO.label}: a tap there is ambiguous`)) : !HO && kO < zO.minGap && (hO("crowded", "warn", yO, `${kO} px from ${EO.label}, under ${zO.minGap} px`), hO("crowded", "warn", EO, `${kO} px from ${yO.label}, under ${zO.minGap} px`))
               }
-            for (const qY of yY) {
-              qY.size < vY.minText && pY.push({
+            for (const nO of HO) {
+              nO.size < zO.minText && QO.push({
                 rule: "small-text",
                 severity: "warn",
-                label: qY.label,
+                label: nO.label,
                 id: null,
-                detail: `${qY.size} px text, under ${vY.minText} px`
+                detail: `${nO.size} px text, under ${zO.minText} px`
               });
-              for (const YY of HY) {
-                const QY = qY.lines.some((QY => VY(QY, YY) > 1));
-                !qY.within.includes(YY.id) && QY && ZY("text-over-target", "warn", YY, `${qY.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const OO of LO) {
+                const yO = nO.lines.some((yO => BO(yO, OO) > 1));
+                !nO.within.includes(OO.id) && yO && hO("text-over-target", "warn", OO, `${nO.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return pY
-          }(oY, cY);
-        let wY = `<svg width="${PY}" height="${rY}" style="position:absolute;inset:0">`;
-        if (cY) {
-          for (const QY of [0, PY]) wY += `<circle cx="${QY}" cy="${rY}" r="${vY.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const YY = qY(PY, rY);
-          wY += `<rect x="${YY.x}" y="${YY.y}" width="${YY.w}" height="${YY.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return QO
+          }(gO, JO);
+        let mO = `<svg width="${GO}" height="${ZO}" style="position:absolute;inset:0">`;
+        if (JO) {
+          for (const yO of [0, GO]) mO += `<circle cx="${yO}" cy="${ZO}" r="${zO.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const OO = nO(GO, ZO);
+          mO += `<rect x="${OO.x}" y="${OO.y}" width="${OO.w}" height="${OO.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        QY.innerHTML = `${wY}</svg>`;
-        for (const bY of jY) {
-          const YY = mY[yY(bY.id, hY)],
-            lY = document.createElement("div");
-          lY.style.cssText = `position:absolute;left:${bY.x}px;top:${bY.y}px;width:${bY.w}px;height:${bY.h}px;box-sizing:border-box;border:2px solid ${YY}`;
-          const HY = document.createElement("span");
-          HY.textContent = `${bY.w}\xd7${bY.h}`, HY.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${YY};color:#000`, lY.append(HY), QY.append(lY)
+        yO.innerHTML = `${mO}</svg>`;
+        for (const EO of vO) {
+          const OO = fO[HO(EO.id, pO)],
+            kO = document.createElement("div");
+          kO.style.cssText = `position:absolute;left:${EO.x}px;top:${EO.y}px;width:${EO.w}px;height:${EO.h}px;box-sizing:border-box;border:2px solid ${OO}`;
+          const LO = document.createElement("span");
+          LO.textContent = `${EO.w}\xd7${EO.h}`, LO.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${OO};color:#000`, kO.append(LO), yO.append(kO)
         }
-        const dY = hY.filter((YY => "error" === YY.severity)),
-          gY = hY.filter((YY => "warn" === YY.severity)),
-          zY = jY.map((YY => Math.min(YY.w, YY.h))),
-          iY = `touch audit ${PY}\xd7${rY}${cY?", game HUD":""}: ${jY.length} targets${zY.length>0?`, smallest ${Math.min(...zY)} px`:""}, ${dY.length} errors, ${gY.length} warnings`;
-        bY.textContent = [iY, ...[...dY, ...gY].map((YY => `${YY.severity} ${YY.rule}: ${YY.label}: ${YY.detail}`)), ...oY.underOverlay.map((YY => `left out: ${YY}`)), "targets:", ...jY.map((YY => `${YY.label} ${YY.w}\xd7${YY.h} at ${YY.x},${YY.y}${YY.frequent?" (frequent)":""}`))].join("\n"), iY !== pY && (pY = iY, (0, LY.j)("touch", iY))
+        const jO = pO.filter((OO => "error" === OO.severity)),
+          sO = pO.filter((OO => "warn" === OO.severity)),
+          oO = vO.map((OO => Math.min(OO.w, OO.h))),
+          iO = `touch audit ${GO}\xd7${ZO}${JO?", game HUD":""}: ${vO.length} targets${oO.length>0?`, smallest ${Math.min(...oO)} px`:""}, ${jO.length} errors, ${sO.length} warnings`;
+        EO.textContent = [iO, ...[...jO, ...sO].map((OO => `${OO.severity} ${OO.rule}: ${OO.label}: ${OO.detail}`)), ...gO.underOverlay.map((OO => `left out: ${OO}`)), "targets:", ...vO.map((OO => `${OO.label} ${OO.w}\xd7${OO.h} at ${OO.x},${OO.y}${OO.frequent?" (frequent)":""}`))].join("\n"), iO !== QO && (QO = iO, (0, FO.j)("touch", iO))
       };
-      PY(), setInterval(PY, 2e3)
+      GO(), setInterval(GO, 2e3)
     }
   }
 };
 Object.freeze(modules);
-for (const YY in modules) Object.freeze(modules[YY]);
+for (const OO in modules) Object.freeze(modules[OO]);
