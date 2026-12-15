@@ -1,147 +1,147 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  41491: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ip,
-      f: () => rp,
-      h: () => jp,
-      k: () => Vp,
-      m: () => bp,
-      n: () => dp,
-      q: () => Up
+  42121: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => rD,
+      c: () => BD,
+      g: () => eD,
+      k: () => SD,
+      o: () => tD,
+      r: () => LD,
+      s: () => GD
     });
-    var Zp = gp(38201),
-      Tp = gp(4273),
-      zp = gp(4281),
-      Op = gp(11654),
-      Dp = gp(1946),
-      ap = gp(41109),
-      Bp = gp(64),
-      Ip = gp(79),
-      lp = gp(1620);
+    var kD = FD(38704),
+      sD = FD(4181),
+      UD = FD(4184),
+      xD = FD(11924),
+      dD = FD(1855),
+      uD = FD(41707),
+      pD = FD(66),
+      zD = FD(84),
+      jD = FD(1349);
 
-    function bp() {
-      var pp;
-      return (0, Dp.h)(Tp.c, (0, Tp.C)()), (0, lp.jsx)(lp.Fragment, {
-        children: null === (pp = (0, Tp.C)()) || void 0 === pp ? void 0 : pp.content
+    function tD() {
+      var DD;
+      return (0, dD.i)(sD.e, (0, sD.y)()), (0, jD.jsx)(jD.Fragment, {
+        children: null === (DD = (0, sD.y)()) || void 0 === DD ? void 0 : DD.content
       })
     }
 
-    function jp(pp) {
-      var op;
+    function eD(DD) {
+      var JD;
       let {
-        show: gp
-      } = pp;
-      (0, Dp.h)(Tp.c, (0, Tp.C)());
-      const ap = null === (op = (0, Tp.C)()) || void 0 === op ? void 0 : op.menu;
-      return (0, Bp.useEffect)((() => {
-        var pp;
-        gp || (null === ap || void 0 === ap || null === (pp = ap.onClose) || void 0 === pp || pp.call(ap), (0, zp.p)())
-      }), [gp, ap]), (0, Bp.useEffect)((() => gp ? (0, Op.d)(zp.y, zp.g) : void 0), [gp]), (0, lp.jsx)(Zp.e, {
-        showing: gp,
+        show: FD
+      } = DD;
+      (0, dD.i)(sD.e, (0, sD.y)());
+      const uD = null === (JD = (0, sD.y)()) || void 0 === JD ? void 0 : JD.menu;
+      return (0, pD.useEffect)((() => {
+        var DD;
+        FD || (null === uD || void 0 === uD || null === (DD = uD.onClose) || void 0 === DD || DD.call(uD), (0, UD.q)())
+      }), [FD, uD]), (0, pD.useEffect)((() => FD ? (0, xD.h)(UD.x, UD.e) : void 0), [FD]), (0, jD.jsx)(kD.d, {
+        showing: FD,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ap || void 0 === ap ? void 0 : ap.content
+        children: null === uD || void 0 === uD ? void 0 : uD.content
       })
     }
-    const qp = new Map;
+    const yD = new Map;
 
-    function Cp(pp) {
-      let op = qp.get(pp);
-      return op || (op = new ap.d, qp.set(pp, op)), op
+    function hD(DD) {
+      let JD = yD.get(DD);
+      return JD || (JD = new uD.c, yD.set(DD, JD)), JD
     }
 
-    function ip(pp) {
+    function rD(DD) {
       let {
-        placement: op = "bottom"
-      } = pp;
-      const gp = (0, Bp.useRef)(null);
-      return (0, Bp.useLayoutEffect)((() => Cp(op).claim(gp.current)), [op]), (0, lp.jsx)("div", {
-        ref: gp,
-        id: `clientGameHud-${op}`,
+        placement: JD = "bottom"
+      } = DD;
+      const FD = (0, pD.useRef)(null);
+      return (0, pD.useLayoutEffect)((() => hD(JD).claim(FD.current)), [JD]), (0, jD.jsx)("div", {
+        ref: FD,
+        id: `clientGameHud-${JD}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Up(pp) {
-      return (0, ap.e)(Cp(pp))
+    function GD(DD) {
+      return (0, uD.e)(hD(DD))
     }
 
-    function rp(pp) {
+    function BD(DD) {
       let {
-        children: op,
-        placement: gp = "bottom"
-      } = pp;
-      const Zp = Up(gp);
-      return Zp ? (0, Ip.createPortal)(op, Zp) : null
+        children: JD,
+        placement: FD = "bottom"
+      } = DD;
+      const kD = GD(FD);
+      return kD ? (0, zD.createPortal)(JD, kD) : null
     }
-    const dp = new ap.d;
+    const LD = new uD.c;
 
-    function Vp() {
-      const pp = (0, ap.e)(dp);
-      return (0, lp.jsx)("div", {
+    function SD() {
+      const DD = (0, uD.e)(LD);
+      return (0, jD.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === pp ? void 0 : {
-          "--top-hud-floor": `${pp}px`
+        style: null === DD ? void 0 : {
+          "--top-hud-floor": `${DD}px`
         },
-        children: (0, lp.jsx)(ip, {
+        children: (0, jD.jsx)(rD, {
           placement: "topCentre"
         })
       })
     }
   },
-  41516: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      e: () => Tp,
-      i: () => zp
+  42142: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => xD,
+      e: () => sD,
+      f: () => UD
     });
-    var Zp = gp(64);
+    var kD = FD(66);
 
-    function Tp(pp) {
-      return Dp(pp, ap)
+    function sD(DD) {
+      return dD(DD, uD)
     }
 
-    function zp(pp) {
-      return Dp(pp, Bp)
+    function UD(DD) {
+      return dD(DD, pD)
     }
 
-    function Op(pp) {
-      return `${Math.floor(pp/60)}:${String(pp%60).padStart(2,"0")}`
+    function xD(DD) {
+      return `${Math.floor(DD/60)}:${String(DD%60).padStart(2,"0")}`
     }
 
-    function Dp(pp, op) {
-      const [, gp] = (0, Zp.useState)(null);
-      return (0, Zp.useEffect)((() => {
-        if (0 === pp) return;
-        const Zp = window.setInterval((() => {
-          const Zp = op(pp);
-          gp((op => (null === op || void 0 === op ? void 0 : op.endsAt) === pp && op.value === Zp ? op : {
-            endsAt: pp,
-            value: Zp
+    function dD(DD, JD) {
+      const [, FD] = (0, kD.useState)(null);
+      return (0, kD.useEffect)((() => {
+        if (0 === DD) return;
+        const kD = window.setInterval((() => {
+          const kD = JD(DD);
+          FD((JD => (null === JD || void 0 === JD ? void 0 : JD.endsAt) === DD && JD.value === kD ? JD : {
+            endsAt: DD,
+            value: kD
           }))
         }), 250);
         return () => {
-          window.clearInterval(Zp)
+          window.clearInterval(kD)
         }
-      }), [pp, op]), op(pp)
+      }), [DD, JD]), JD(DD)
     }
 
-    function ap(pp) {
-      return (pp - performance.now()) / 1e3
+    function uD(DD) {
+      return (DD - performance.now()) / 1e3
     }
 
-    function Bp(pp) {
-      return Math.max(0, Math.ceil(ap(pp)))
+    function pD(DD) {
+      return Math.max(0, Math.ceil(uD(DD)))
     }
   },
-  41550: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
+  42170: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => sD
     });
-    const Zp = [{
+    const kD = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -158,152 +158,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function Tp(pp, op, gp) {
-      const Tp = Math.abs(pp - op),
-        zp = Date.now() - gp;
-      for (const Op of Zp)
-        if (pp < Op.maxDist) return Tp >= Op.hardUpdateDist || zp > Op.timeBetweenSoftChecks && Tp >= Op.softUpdateDist;
+    function sD(DD, JD, FD) {
+      const sD = Math.abs(DD - JD),
+        UD = Date.now() - FD;
+      for (const xD of kD)
+        if (DD < xD.maxDist) return sD >= xD.hardUpdateDist || UD > xD.timeBetweenSoftChecks && sD >= xD.softUpdateDist;
       return !1
     }
   },
-  11654: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      d: () => Tp
+  11924: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD,
+      h: () => sD
     });
-    let Zp = null;
-    const Tp = function(pp) {
-        const op = {
-          cycle: pp,
+    let kD = null;
+    const sD = function(DD) {
+        const JD = {
+          cycle: DD,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zp = op, () => {
-          Zp === op && (Zp = null)
+        return kD = JD, () => {
+          kD === JD && (kD = null)
         }
       },
-      zp = () => {
-        var pp;
-        return null !== (pp = Zp) && void 0 !== pp && pp.canCycle() ? Zp.cycle : null
+      UD = () => {
+        var DD;
+        return null !== (DD = kD) && void 0 !== DD && DD.canCycle() ? kD.cycle : null
       }
   },
-  65671: (pp, op, gp) => {
-    function Zp(pp, op, gp) {
-      var Zp;
+  66683: (DD, JD, FD) => {
+    function kD(DD, JD, FD) {
+      var kD;
       const {
-        width: Tp,
-        height: zp
-      } = gp, Op = null !== (Zp = pp.text) && void 0 !== Zp ? Zp : pp, Dp = (Op.x / 100 - .5) * Tp, ap = (Op.y / 100 - .5) * zp, Bp = Tp / 2 - op.x;
-      if (null !== pp.text && Math.abs(Dp) <= Bp && ap >= op.top - zp / 2 && ap <= zp / 2 - op.bottom) return {
-        x: Op.x,
-        y: Op.y
+        width: sD,
+        height: UD
+      } = FD, xD = null !== (kD = DD.text) && void 0 !== kD ? kD : DD, dD = (xD.x / 100 - .5) * sD, uD = (xD.y / 100 - .5) * UD, pD = sD / 2 - JD.x;
+      if (null !== DD.text && Math.abs(dD) <= pD && uD >= JD.top - UD / 2 && uD <= UD / 2 - JD.bottom) return {
+        x: xD.x,
+        y: xD.y
       };
-      const Ip = Math.min(0 === Dp ? 1 / 0 : Bp / Math.abs(Dp), ap > 0 ? (zp / 2 - op.bottom) / ap : ap < 0 ? (op.top - zp / 2) / ap : 1 / 0);
-      return !Number.isFinite(Ip) || Ip < 0 ? {
+      const zD = Math.min(0 === dD ? 1 / 0 : pD / Math.abs(dD), uD > 0 ? (UD / 2 - JD.bottom) / uD : uD < 0 ? (JD.top - UD / 2) / uD : 1 / 0);
+      return !Number.isFinite(zD) || zD < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + Dp * Ip / Tp * 100,
-        y: 50 + ap * Ip / zp * 100
+        x: 50 + dD * zD / sD * 100,
+        y: 50 + uD * zD / UD * 100
       }
     }
-    gp.d(op, {
-      b: () => Zp
+    FD.d(JD, {
+      e: () => kD
     })
   },
-  65367: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp
+  66339: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => sD
     });
-    const Zp = 1e3;
+    const kD = 1e3;
 
-    function Tp(pp, op) {
-      const gp = performance.now() + pp;
-      return 0 !== op && Math.abs(gp - op) < Zp ? op : gp
+    function sD(DD, JD) {
+      const FD = performance.now() + DD;
+      return 0 !== JD && Math.abs(FD - JD) < kD ? JD : FD
     }
   },
-  65666: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap
+  66678: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => uD
     });
-    var Zp = gp(41550),
-      Tp = gp(1521),
-      zp = gp(1574),
-      Op = gp(65455),
-      Dp = gp(65671);
-    class ap {
-      constructor(pp, op) {
-        var gp;
-        this.classes = pp, this.distanceKey = op, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var kD = FD(42170),
+      sD = FD(1447),
+      UD = FD(1495),
+      xD = FD(66439),
+      dD = FD(66683);
+    class uD {
+      constructor(DD, JD) {
+        var FD;
+        this.classes = DD, this.distanceKey = JD, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.Eb = !1, this.rV = () => {
+        }, this.render = null, this.ue = !1, this.WG = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.rV), null === (gp = window.visualViewport) || void 0 === gp || gp.addEventListener("resize", this.rV)
+        }, window.addEventListener("resize", this.WG), null === (FD = window.visualViewport) || void 0 === FD || FD.addEventListener("resize", this.WG)
       }
-      bindMarker(pp) {
-        const op = this.refs.get(pp);
-        if (op) return op;
-        const gp = op => {
-          var Zp;
-          null === (Zp = this.markers.get(pp)) || void 0 === Zp || Zp.stopObserving(), this.markers.delete(pp), op && !this.Eb ? (this.markers.set(pp, this.mount(op)), this.refs.set(pp, gp)) : this.refs.delete(pp)
+      bindMarker(DD) {
+        const JD = this.refs.get(DD);
+        if (JD) return JD;
+        const FD = JD => {
+          var kD;
+          null === (kD = this.markers.get(DD)) || void 0 === kD || kD.stopObserving(), this.markers.delete(DD), JD && !this.ue ? (this.markers.set(DD, this.mount(JD)), this.refs.set(DD, FD)) : this.refs.delete(DD)
         };
-        return this.refs.set(pp, gp), gp
+        return this.refs.set(DD, FD), FD
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(pp) {
-        this.render = pp
+      setRender(DD) {
+        this.render = DD
       }
-      update(pp, op, gp, Zp, Tp) {
-        const zp = this.markers.get(pp);
-        zp && (zp.target ??= [0, 0, 0], zp.target[0] = op, zp.target[1] = gp, zp.target[2] = Zp, this.place(zp), this.qp(zp, Tp && Math.hypot(op - Tp[0], gp - Tp[1], Zp - Tp[2])))
+      update(DD, JD, FD, kD, sD) {
+        const UD = this.markers.get(DD);
+        UD && (UD.target ??= [0, 0, 0], UD.target[0] = JD, UD.target[1] = FD, UD.target[2] = kD, this.place(UD), this.ZD(UD, sD && Math.hypot(JD - sD[0], FD - sD[1], kD - sD[2])))
       }
-      toggleClass(pp, op, gp) {
-        var Zp;
-        null === (Zp = this.markers.get(pp)) || void 0 === Zp || Zp.root.classList.toggle(op, gp)
+      toggleClass(DD, JD, FD) {
+        var kD;
+        null === (kD = this.markers.get(DD)) || void 0 === kD || kD.root.classList.toggle(JD, FD)
       }
       dispose() {
-        var pp;
-        this.Eb = !0, window.removeEventListener("resize", this.rV), null === (pp = window.visualViewport) || void 0 === pp || pp.removeEventListener("resize", this.rV);
-        for (const op of this.markers.values()) op.stopObserving();
+        var DD;
+        this.ue = !0, window.removeEventListener("resize", this.WG), null === (DD = window.visualViewport) || void 0 === DD || DD.removeEventListener("resize", this.WG);
+        for (const JD of this.markers.values()) JD.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(pp) {
+      place(DD) {
         const {
-          render: op,
-          viewport: gp
+          render: JD,
+          viewport: FD
         } = this;
-        if (!op || !pp.target) return;
-        const Zp = (50 - op.screenBandPct.y) / 100 * gp.height,
-          Tp = {
-            x: pp.halfSize.width + 8,
-            top: pp.halfSize.height + 8,
-            bottom: pp.halfSize.height + pp.labelsBelow + Zp
+        if (!JD || !DD.target) return;
+        const kD = (50 - JD.screenBandPct.y) / 100 * FD.height,
+          sD = {
+            x: DD.halfSize.width + 8,
+            top: DD.halfSize.height + 8,
+            bottom: DD.halfSize.height + DD.labelsBelow + kD
           },
-          zp = op.projectWorldPosToViewport(pp.target),
-          ap = null !== zp && void 0 !== zp ? zp : op.projectWorldPosToScreenPos(pp.target),
-          Bp = (0, Dp.b)({
-            x: ap.x,
-            y: ap.y,
-            text: zp
-          }, Tp, gp);
-        (0, Op.c)(pp.root, Math.round(100 * Bp.x) / 100, Math.round(100 * Bp.y) / 100)
+          UD = JD.projectWorldPosToViewport(DD.target),
+          uD = null !== UD && void 0 !== UD ? UD : JD.projectWorldPosToScreenPos(DD.target),
+          pD = (0, dD.e)({
+            x: uD.x,
+            y: uD.y,
+            text: UD
+          }, sD, FD);
+        (0, xD.c)(DD.root, Math.round(100 * pD.x) / 100, Math.round(100 * pD.y) / 100)
       }
-      qp(pp, op) {
-        if (null === op) return void(null !== pp.metres && (pp.metres = null, pp.distance.textContent = ""));
-        const gp = Date.now();
-        (null === pp.metres || (0, Zp.b)(op, pp.metres, pp.metresShownAt)) && (pp.metres = Math.round(op), pp.metresShownAt = gp, pp.distance.textContent = (0, Tp.y)(zp.f.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(pp.metres)
+      ZD(DD, JD) {
+        if (null === JD) return void(null !== DD.metres && (DD.metres = null, DD.distance.textContent = ""));
+        const FD = Date.now();
+        (null === DD.metres || (0, kD.d)(JD, DD.metres, DD.metresShownAt)) && (DD.metres = Math.round(JD), DD.metresShownAt = FD, DD.distance.textContent = (0, sD.B)(UD.g.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(DD.metres)
         }))
       }
-      mount(pp) {
-        const op = {
-            root: pp,
-            distance: pp.querySelector(`.${this.classes.distance}`),
+      mount(DD) {
+        const JD = {
+            root: DD,
+            distance: DD.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -314,36 +314,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          gp = pp.querySelector(`.${this.classes.labels}`),
-          Zp = new ResizeObserver((() => {
-            op.halfSize = {
-              width: Math.max(pp.offsetWidth, gp.offsetWidth) / 2,
-              height: pp.offsetHeight / 2
-            }, op.labelsBelow = gp.offsetTop + gp.offsetHeight - pp.offsetHeight, this.place(op)
+          FD = DD.querySelector(`.${this.classes.labels}`),
+          kD = new ResizeObserver((() => {
+            JD.halfSize = {
+              width: Math.max(DD.offsetWidth, FD.offsetWidth) / 2,
+              height: DD.offsetHeight / 2
+            }, JD.labelsBelow = FD.offsetTop + FD.offsetHeight - DD.offsetHeight, this.place(JD)
           }));
-        return Zp.observe(pp, {
+        return kD.observe(DD, {
           box: "border-box"
-        }), Zp.observe(gp, {
+        }), kD.observe(FD, {
           box: "border-box"
-        }), op.stopObserving = () => {
-          Zp.disconnect()
-        }, op
+        }), JD.stopObserving = () => {
+          kD.disconnect()
+        }, JD
       }
     }
   },
-  65651: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Io
+  66662: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => pJ
     });
-    const Zp = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var Tp = gp(64),
-      zp = gp(4273),
-      Op = gp(65659),
-      Dp = gp(42061),
-      ap = gp(41531),
-      Bp = gp(2348),
-      Ip = gp(20);
-    const lp = {
+    const kD = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var sD = FD(66),
+      UD = FD(4181),
+      xD = FD(66664),
+      dD = FD(42738),
+      uD = FD(42157),
+      pD = FD(2481),
+      zD = FD(22);
+    const jD = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -369,187 +369,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const bp = 32;
+    const tD = 32;
 
-    function jp(pp, op, gp, Zp) {
+    function eD(DD, JD, FD, kD) {
       return {
         tag: "line",
         attrs: {
-          x1: pp,
-          y1: op,
-          x2: gp,
-          y2: Zp,
+          x1: DD,
+          y1: JD,
+          x2: FD,
+          y2: kD,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function qp(pp) {
+    function yD(DD) {
       return {
         tag: "circle",
         attrs: {
-          cx: bp,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bp,
-          r: pp,
+          cx: tD,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tD,
+          r: DD,
           class: "Fill"
         }
       }
     }
 
-    function Cp(pp, op) {
+    function hD(DD, JD) {
       return {
         tag: "path",
         attrs: {
-          d: pp,
-          "stroke-width": op
+          d: DD,
+          "stroke-width": JD
         }
       }
     }
 
-    function ip(pp, op, gp) {
+    function rD(DD, JD, FD) {
       return {
         tag: "circle",
         attrs: {
-          cx: bp,
-          cy: bp,
-          r: pp,
-          "stroke-width": op,
-          class: gp
+          cx: tD,
+          cy: tD,
+          r: DD,
+          "stroke-width": JD,
+          class: FD
         }
       }
     }
 
-    function Up(pp, op, gp) {
+    function GD(DD, JD, FD) {
       return {
         tag: "text",
         attrs: {
-          x: pp,
-          y: op,
+          x: DD,
+          y: JD,
           class: "Fill Label"
         },
-        text: gp
+        text: FD
       }
     }
-    const rp = {
-      pistol: pp => [jp(bp, bp - pp - 5, bp, bp - pp), jp(bp - pp - 5, bp, bp - pp, bp), jp(bp + pp, bp, bp + pp + 5, bp), qp(1.4)],
-      rifle: pp => [jp(bp, bp - pp - 8, bp, bp - pp), jp(bp, bp + pp, bp, bp + pp + 8), jp(bp - pp - 8, bp, bp - pp, bp), jp(bp + pp, bp, bp + pp + 8, bp), qp(1)],
-      smg: pp => {
-        const op = Math.PI / 2,
-          gp = [];
-        for (let Op = 0; Op < 4; Op++) gp.push((Tp = Op * op + .35, zp = (Op + 1) * op - .35, Cp(`M${bp+(Zp=6+pp)*Math.cos(Tp)} ${bp+Zp*Math.sin(Tp)} A${Zp} ${Zp} 0 0 1 ${bp+Zp*Math.cos(zp)} ${bp+Zp*Math.sin(zp)}`, 2)));
-        var Zp, Tp, zp;
-        return [...gp, qp(1.4)]
+    const BD = {
+      pistol: DD => [eD(tD, tD - DD - 5, tD, tD - DD), eD(tD - DD - 5, tD, tD - DD, tD), eD(tD + DD, tD, tD + DD + 5, tD), yD(1.4)],
+      rifle: DD => [eD(tD, tD - DD - 8, tD, tD - DD), eD(tD, tD + DD, tD, tD + DD + 8), eD(tD - DD - 8, tD, tD - DD, tD), eD(tD + DD, tD, tD + DD + 8, tD), yD(1)],
+      smg: DD => {
+        const JD = Math.PI / 2,
+          FD = [];
+        for (let xD = 0; xD < 4; xD++) FD.push((sD = xD * JD + .35, UD = (xD + 1) * JD - .35, hD(`M${tD+(kD=6+DD)*Math.cos(sD)} ${tD+kD*Math.sin(sD)} A${kD} ${kD} 0 0 1 ${tD+kD*Math.cos(UD)} ${tD+kD*Math.sin(UD)}`, 2)));
+        var kD, sD, UD;
+        return [...FD, yD(1.4)]
       },
-      shotgun: pp => [ip(pp, 3, "Ring Outline"), ip(pp, 1.5, "Ring")],
-      marksman: pp => [Cp(`M${26-pp/2} ${39+pp/2} L32 33 L${38+pp/2} ${39+pp/2}`, 2), jp(14 - pp, bp, 24 - pp, bp, 1.5), jp(40 + pp, bp, 50 + pp, bp, 1.5), jp(14 - pp, 30, 14 - pp, 34, 1.5), jp(50 + pp, 30, 50 + pp, 34, 1.5)],
-      machineGun: pp => {
-        const op = 10 + pp,
-          gp = [];
-        for (const [Zp, Tp] of [
+      shotgun: DD => [rD(DD, 3, "Ring Outline"), rD(DD, 1.5, "Ring")],
+      marksman: DD => [hD(`M${26-DD/2} ${39+DD/2} L32 33 L${38+DD/2} ${39+DD/2}`, 2), eD(14 - DD, tD, 24 - DD, tD, 1.5), eD(40 + DD, tD, 50 + DD, tD, 1.5), eD(14 - DD, 30, 14 - DD, 34, 1.5), eD(50 + DD, 30, 50 + DD, 34, 1.5)],
+      machineGun: DD => {
+        const JD = 10 + DD,
+          FD = [];
+        for (const [kD, sD] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) gp.push(Cp(`M${bp+Zp*op} ${bp+Tp*(op-5)} L${bp+Zp*op} ${bp+Tp*op} L${bp+Zp*(op-5)} ${bp+Tp*op}`, 2));
-        return [...gp, jp(bp, 28, bp, 36, 1.5), jp(28, bp, 36, bp, 1.5)]
+          ]) FD.push(hD(`M${tD+kD*JD} ${tD+sD*(JD-5)} L${tD+kD*JD} ${tD+sD*JD} L${tD+kD*(JD-5)} ${tD+sD*JD}`, 2));
+        return [...FD, eD(tD, 28, tD, 36, 1.5), eD(28, tD, 36, tD, 1.5)]
       },
-      launcher: () => [jp(14, 30, 50, 30, 1.5), jp(bp, 24, bp, 52, 1.5), jp(28, 38, 36, 38, 1.5), jp(29, 44, 35, 44, 1.5), jp(30, 50, 34, 50, 1.5), Up(38, 40, "100"), Up(37, 46, "200"), qp(1.4, 30)],
-      melee: () => [Cp("M32 26 L38 32 L32 38 L26 32 Z", 1.5), qp(1.2)],
-      throwable: () => [qp(1.6)]
+      launcher: () => [eD(14, 30, 50, 30, 1.5), eD(tD, 24, tD, 52, 1.5), eD(28, 38, 36, 38, 1.5), eD(29, 44, 35, 44, 1.5), eD(30, 50, 34, 50, 1.5), GD(38, 40, "100"), GD(37, 46, "200"), yD(1.4, 30)],
+      melee: () => [hD("M32 26 L38 32 L32 38 L26 32 Z", 1.5), yD(1.2)],
+      throwable: () => [yD(1.6)]
     };
 
-    function dp(pp) {
+    function LD(DD) {
       let {
-        tag: op,
-        attrs: gp,
-        text: Zp
-      } = pp, Tp = `<${op}`;
-      for (const [zp, Op] of Object.entries(gp)) Tp += ` ${zp}="${Op}"`;
-      return void 0 === Zp ? `${Tp}/>` : `${Tp}>${Zp}</${op}>`
+        tag: JD,
+        attrs: FD,
+        text: kD
+      } = DD, sD = `<${JD}`;
+      for (const [UD, xD] of Object.entries(FD)) sD += ` ${UD}="${xD}"`;
+      return void 0 === kD ? `${sD}/>` : `${sD}>${kD}</${JD}>`
     }
-    class Vp {
-      constructor(pp, op) {
-        this.api = pp, this.localPlayerId = op, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = pp => {
-          this.element = pp, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, pp && !this.enabled && (pp.style.display = "none")
+    class SD {
+      constructor(DD, JD) {
+        this.api = DD, this.localPlayerId = JD, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = DD => {
+          this.element = DD, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, DD && !this.enabled && (DD.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, Bp.getRemInPx)()))
-        }, this.tokens = [Ip.e.subscribe("aimingOverlay", (pp => {
-          this.sniperOverlay = "sniper" === pp
-        })), Ip.e.subscribe("mouseState", (pp => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, pD.getRemInPx)()))
+        }, this.tokens = [zD.h.subscribe("aimingOverlay", (DD => {
+          this.sniperOverlay = "sniper" === DD
+        })), zD.h.subscribe("mouseState", (DD => {
           let {
-            isDown: op
-          } = pp;
-          this.mouseDown = op
+            isDown: JD
+          } = DD;
+          this.mouseDown = JD
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      dF(pp) {
-        pp !== this.enabled && (this.enabled = pp, this.drawnVisible = null, pp || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      pI(DD) {
+        DD !== this.enabled && (this.enabled = DD, this.drawnVisible = null, DD || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(pp, op) {
-        var gp, Zp;
+      frame(DD, JD) {
+        var FD, kD;
         if (!this.enabled) return;
         const {
-          api: Tp
-        } = this, zp = Tp.isAlive(this.localPlayerId) && null !== (gp = null === (Zp = Tp.xG(this.localPlayerId)) || void 0 === Zp ? void 0 : Zp.name) && void 0 !== gp ? gp : null, Op = (Dp = zp) && lp[Dp] || null;
-        var Dp;
-        if (this.setOwnsCrosshair(null !== Op), !this.element) return;
-        const ap = Tp.getHeldGunInaccuracy(),
-          Bp = null !== ap,
-          Ip = null !== Op && !this.sniperOverlay && Tp.isCrosshairShown();
-        if (Ip !== this.drawnVisible && (this.drawnVisible = Ip, this.element.style.display = Ip ? "block" : "none"), !Ip) return;
-        const bp = Bp ? function(pp) {
-            return "launcher" === pp || "melee" === pp || "throwable" === pp ? "none" : "shotgun" === pp ? "cone" : "offset"
-          }(Op) : "none",
-          jp = null !== ap && void 0 !== ap ? ap : 0;
-        "cone" === bp ? this.drawCone(Op, this.coneRadiusVh(jp, op) * this.gapPerVh, pp) : (this.coneDrawn = !1, this.draw(Op, "none" === bp ? 2 : this.offsetGap(jp)));
-        const qp = !Bp && this.mouseDown;
-        qp !== this.drawnPressed && (this.drawnPressed = qp, this.element.classList.toggle("Pressed", qp))
+          api: sD
+        } = this, UD = sD.isAlive(this.localPlayerId) && null !== (FD = null === (kD = sD.dN(this.localPlayerId)) || void 0 === kD ? void 0 : kD.name) && void 0 !== FD ? FD : null, xD = (dD = UD) && jD[dD] || null;
+        var dD;
+        if (this.setOwnsCrosshair(null !== xD), !this.element) return;
+        const uD = sD.getHeldGunInaccuracy(),
+          pD = null !== uD,
+          zD = null !== xD && !this.sniperOverlay && sD.isCrosshairShown();
+        if (zD !== this.drawnVisible && (this.drawnVisible = zD, this.element.style.display = zD ? "block" : "none"), !zD) return;
+        const tD = pD ? function(DD) {
+            return "launcher" === DD || "melee" === DD || "throwable" === DD ? "none" : "shotgun" === DD ? "cone" : "offset"
+          }(xD) : "none",
+          eD = null !== uD && void 0 !== uD ? uD : 0;
+        "cone" === tD ? this.drawCone(xD, this.coneRadiusVh(eD, JD) * this.gapPerVh, DD) : (this.coneDrawn = !1, this.draw(xD, "none" === tD ? 2 : this.offsetGap(eD)));
+        const yD = !pD && this.mouseDown;
+        yD !== this.drawnPressed && (this.drawnPressed = yD, this.element.classList.toggle("Pressed", yD))
       }
       dispose() {
-        for (const pp of this.tokens) Ip.e.unsubscribe(pp);
+        for (const DD of this.tokens) zD.h.unsubscribe(DD);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(pp, op) {
-        var gp, Zp;
-        pp !== this.drawnFamily ? (this.drawnFamily = pp, this.drawnGap = op, this.element.innerHTML = function(pp, op) {
-          return `<svg viewBox="0 0 64 64">${rp[pp](op).map(dp).join("")}</svg>`
-        }(pp, op), this.shapes = Array.from(null !== (gp = null === (Zp = this.element.firstElementChild) || void 0 === Zp ? void 0 : Zp.children) && void 0 !== gp ? gp : [])) : op !== this.drawnGap && (this.drawnGap = op, function(pp, op, gp) {
-          const Zp = rp[op](gp);
-          for (let Tp = 0; Tp < Zp.length; Tp++)
-            for (const [op, gp] of Object.entries(Zp[Tp].attrs)) {
-              const Zp = String(gp);
-              pp[Tp].getAttribute(op) !== Zp && pp[Tp].setAttribute(op, Zp)
+      draw(DD, JD) {
+        var FD, kD;
+        DD !== this.drawnFamily ? (this.drawnFamily = DD, this.drawnGap = JD, this.element.innerHTML = function(DD, JD) {
+          return `<svg viewBox="0 0 64 64">${BD[DD](JD).map(LD).join("")}</svg>`
+        }(DD, JD), this.shapes = Array.from(null !== (FD = null === (kD = this.element.firstElementChild) || void 0 === kD ? void 0 : kD.children) && void 0 !== FD ? FD : [])) : JD !== this.drawnGap && (this.drawnGap = JD, function(DD, JD, FD) {
+          const kD = BD[JD](FD);
+          for (let sD = 0; sD < kD.length; sD++)
+            for (const [JD, FD] of Object.entries(kD[sD].attrs)) {
+              const kD = String(FD);
+              DD[sD].getAttribute(JD) !== kD && DD[sD].setAttribute(JD, kD)
             }
-        }(this.shapes, pp, op))
+        }(this.shapes, DD, JD))
       }
-      drawCone(pp, op, gp) {
-        pp === this.drawnFamily && this.coneDrawn ? this.shownRadius += (op - this.shownRadius) * (1 - Math.exp(-gp / 80)) : this.shownRadius = op, this.coneDrawn = !0, this.draw(pp, Math.round(4 * this.shownRadius) / 4)
+      drawCone(DD, JD, FD) {
+        DD === this.drawnFamily && this.coneDrawn ? this.shownRadius += (JD - this.shownRadius) * (1 - Math.exp(-FD / 80)) : this.shownRadius = JD, this.coneDrawn = !0, this.draw(DD, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(pp, op) {
-        if (!(op > 0)) return 1;
-        const gp = pp * Dp.e / 2;
-        return Math.max(50 * Math.tan(gp) / op, 1)
+      coneRadiusVh(DD, JD) {
+        if (!(JD > 0)) return 1;
+        const FD = DD * dD.h / 2;
+        return Math.max(50 * Math.tan(FD) / JD, 1)
       }
-      offsetGap(pp) {
-        const op = 2 + ((0, ap.h)(pp) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * op) / 2)
+      offsetGap(DD) {
+        const JD = 2 + ((0, uD.f)(DD) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * JD) / 2)
       }
-      setOwnsCrosshair(pp) {
-        pp !== this.ownsCrosshair && (this.ownsCrosshair = pp, document.body.classList.toggle("FrontlineCustomCrosshair", pp))
+      setOwnsCrosshair(DD) {
+        DD !== this.ownsCrosshair && (this.ownsCrosshair = DD, document.body.classList.toggle("FrontlineCustomCrosshair", DD))
       }
     }
-    var vp = gp(1396),
-      Sp = gp.n(vp),
-      Rp = gp(41491),
-      Fp = gp(38592),
-      Ap = gp(1521),
-      yp = gp(1946),
-      sp = gp(41516),
-      Jp = gp(65661),
-      Lp = gp(65367);
-    const kp = "frontlineHudChanged",
-      Mp = "frontlineScoreboardChanged";
-    class np {
+    var fD = FD(1319),
+      nD = FD.n(fD),
+      qD = FD(42121),
+      ID = FD(39071),
+      cD = FD(1447),
+      CD = FD(1855),
+      ZD = FD(42142),
+      VD = FD(66672),
+      bD = FD(66339);
+    const TD = "frontlineHudChanged",
+      iD = "frontlineScoreboardChanged";
+    class mD {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -562,85 +562,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      yl(pp) {
-        this.wire = pp, Ip.e.Zl(kp, pp, !0)
+      mj(DD) {
+        this.wire = DD, zD.h.zj(TD, DD, !0)
       }
-      receiveScoreboard(pp) {
-        const op = "scoreboard" === pp[0] ? (0, Lp.c)(pp[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(DD) {
+        const JD = "scoreboard" === DD[0] ? (0, bD.c)(DD[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: pp,
-          endsAt: op
-        }, Ip.e.Zl(Mp, this.scoreboard, !0)
+          wire: DD,
+          endsAt: JD
+        }, zD.h.zj(iD, this.scoreboard, !0)
       }
     }
-    var Xp = gp(1620);
-    const mp = {
+    var KD = FD(1349);
+    const ED = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function Wp(pp) {
+    function YD(DD) {
       let {
-        className: op,
-        point: gp
-      } = pp;
-      const [Zp, Tp, zp, Op, Dp, ap] = gp;
-      return (0, Xp.jsxs)("div", {
-        className: Sp()(op, `Owner-${Tp||"None"}`, `Leader-${Op||"None"}`, {
-          Contested: Dp,
-          Here: ap
+        className: JD,
+        point: FD
+      } = DD;
+      const [kD, sD, UD, xD, dD, uD] = FD;
+      return (0, KD.jsxs)("div", {
+        className: nD()(JD, `Owner-${sD||"None"}`, `Leader-${xD||"None"}`, {
+          Contested: dD,
+          Here: uD
         }),
-        children: [(0, Xp.jsx)("span", {
+        children: [(0, KD.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: Zp
-        }), (0, Xp.jsx)("i", {
+          children: kD
+        }), (0, KD.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${zp}%`
+            width: `${UD}%`
           }
         })]
       })
     }
-    const cp = (0, Tp.memo)((function(pp) {
+    const MD = (0, sD.memo)((function(DD) {
         let {
-          points: op,
-          markers: gp
-        } = pp;
+          points: JD,
+          markers: FD
+        } = DD;
         const {
-          t: Zp
-        } = (0, Ap.D)();
-        return op ? (0, Xp.jsx)("div", {
+          t: kD
+        } = (0, cD.I)();
+        return JD ? (0, KD.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: op.map((pp => {
-            const [op, , , , , , , Tp] = pp;
-            return (0, Xp.jsxs)("div", {
-              ref: gp.points.bindMarker(op),
+          children: JD.map((DD => {
+            const [JD, , , , , , , sD] = DD;
+            return (0, KD.jsxs)("div", {
+              ref: FD.points.bindMarker(JD),
               className: "FrontlinePointMarker",
-              children: [(0, Xp.jsx)(Wp, {
+              children: [(0, KD.jsx)(YD, {
                 className: "FrontlinePointMarkerTile",
-                point: pp
-              }), (0, Xp.jsxs)("div", {
+                point: DD
+              }), (0, KD.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [Tp && (0, Xp.jsx)("span", {
-                  className: Sp()("FrontlinePointMarkerHomeTurf", `Team-${Tp}`),
-                  children: Zp("frontlineHud:homeTurf", {
-                    team: Zp(mp[Tp])
+                children: [sD && (0, KD.jsx)("span", {
+                  className: nD()("FrontlinePointMarkerHomeTurf", `Team-${sD}`),
+                  children: kD("frontlineHud:homeTurf", {
+                    team: kD(ED[sD])
                   })
-                }), (0, Xp.jsx)("span", {
+                }), (0, KD.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, op)
+            }, JD)
           }))
         }) : null
       })),
-      Gp = {
+      ND = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      wp = {
+      aD = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -648,252 +648,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function Pp(pp) {
+    function RD(DD) {
       let {
-        hud: op,
-        crosshair: gp,
-        damage: Zp,
-        markers: Tp
-      } = pp;
-      const zp = (0, yp.h)(kp, op.getWire()),
-        Op = (0, yp.h)(Mp, op.getScoreboard());
-      return (0, Xp.jsxs)(Xp.Fragment, {
-        children: [(0, Xp.jsx)(Jp.c, {
-          controller: Zp
-        }), (0, Xp.jsx)(cp, {
-          points: "scoreboard" === Op.wire[0] ? Op.wire[6] : null,
-          markers: Tp
-        }), (0, Xp.jsx)(Yp, {
-          view: Op
-        }), (0, Xp.jsx)("div", {
+        hud: JD,
+        crosshair: FD,
+        damage: kD,
+        markers: sD
+      } = DD;
+      const UD = (0, CD.i)(TD, JD.getWire()),
+        xD = (0, CD.i)(iD, JD.getScoreboard());
+      return (0, KD.jsxs)(KD.Fragment, {
+        children: [(0, KD.jsx)(VD.e, {
+          controller: kD
+        }), (0, KD.jsx)(MD, {
+          points: "scoreboard" === xD.wire[0] ? xD.wire[6] : null,
+          markers: sD
+        }), (0, KD.jsx)(oD, {
+          view: xD
+        }), (0, KD.jsx)("div", {
           className: "FrontlineReticle",
-          ref: gp.bindElement
-        }), (0, Xp.jsx)(Rp.f, {
-          children: (0, Xp.jsx)(Hp, {
-            wire: zp
+          ref: FD.bindElement
+        }), (0, KD.jsx)(qD.c, {
+          children: (0, KD.jsx)(HD, {
+            wire: UD
           })
         })]
       })
     }
-    const Hp = (0, Tp.memo)((function(pp) {
+    const HD = (0, sD.memo)((function(DD) {
         let {
-          wire: op
-        } = pp;
+          wire: JD
+        } = DD;
         const {
-          t: gp
-        } = (0, Ap.D)();
-        if ("capture" === op[0]) {
-          const [, pp, Zp, Tp, zp, Op, Dp] = op, ap = Math.round(Tp / 100 * 24);
-          return (0, Xp.jsxs)("div", {
-            className: Sp()("FrontlinePlate", `Status-${Zp}`, `Leader-${zp||"None"}`),
-            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsxs)("div", {
+          t: FD
+        } = (0, cD.I)();
+        if ("capture" === JD[0]) {
+          const [, DD, kD, sD, UD, xD, dD] = JD, uD = Math.round(sD / 100 * 24);
+          return (0, KD.jsxs)("div", {
+            className: nD()("FrontlinePlate", `Status-${kD}`, `Leader-${UD||"None"}`),
+            children: [(0, KD.jsx)(lD, {}), (0, KD.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, Xp.jsx)("span", {
+              children: [(0, KD.jsx)("span", {
                 className: "FrontlineObjective",
-                children: pp
-              }), (0, Xp.jsxs)("div", {
+                children: DD
+              }), (0, KD.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, Xp.jsx)("div", {
+                children: [(0, KD.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: gp("frontlineHud:objective", {
-                    point: pp,
-                    friendly: Op,
-                    enemy: Dp
+                  children: FD("frontlineHud:objective", {
+                    point: DD,
+                    friendly: xD,
+                    enemy: dD
                   })
-                }), (0, Xp.jsx)("div", {
+                }), (0, KD.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: gp(Gp[Zp])
+                  children: FD(ND[kD])
                 })]
-              }), (0, Xp.jsxs)("span", {
+              }), (0, KD.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(Tp).padStart(3, "0"), (0, Xp.jsx)("small", {
+                children: [String(sD).padStart(3, "0"), (0, KD.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, Xp.jsx)(Qp, {
+            }), (0, KD.jsx)(vD, {
               segments: 24,
-              lit: ap
+              lit: uD
             })]
           })
         }
-        if ("alert" === op[0]) {
-          const [, pp, Zp, Tp] = op;
-          return (0, Xp.jsxs)("div", {
-            className: Sp()("FrontlinePlate", "FrontlineAlert", `Tone-${Tp}`),
-            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsx)("div", {
+        if ("alert" === JD[0]) {
+          const [, DD, kD, sD] = JD;
+          return (0, KD.jsxs)("div", {
+            className: nD()("FrontlinePlate", "FrontlineAlert", `Tone-${sD}`),
+            children: [(0, KD.jsx)(lD, {}), (0, KD.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: gp(wp[pp])
-            }), (0, Xp.jsx)("div", {
+              children: FD(aD[DD])
+            }), (0, KD.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: Zp
+              children: kD
             })]
           })
         }
         return null
       })),
-      Yp = (0, Tp.memo)((function(pp) {
+      oD = (0, sD.memo)((function(DD) {
         let {
-          view: op
-        } = pp;
+          view: JD
+        } = DD;
         const {
-          t: gp
-        } = (0, Ap.D)(), Zp = (0, Tp.useRef)(null), zp = function(pp, op) {
-          const [gp, Zp] = (0, Tp.useState)(!1);
-          return (0, Tp.useLayoutEffect)((() => {
-            const op = pp.current;
-            if (!op) return;
-            const gp = document.querySelector(`.${Fp.o}`),
-              Tp = document.querySelector(`.${Fp.q}`),
-              zp = () => {
-                var pp;
-                const zp = op.querySelector(".FrontlineTeamTrack"),
-                  Op = (0, Bp.getRemInPx)(),
-                  Dp = op.getBoundingClientRect().width - 2 * (null !== (pp = null === zp || void 0 === zp ? void 0 : zp.getBoundingClientRect().width) && void 0 !== pp ? pp : 0),
-                  ap = window.innerWidth / 2,
-                  Ip = gp ? gp.getBoundingClientRect().right : 0,
-                  lp = Tp ? Tp.getBoundingClientRect().left : window.innerWidth,
-                  bp = Math.min(ap - Ip, lp - ap) - Fp.n - Dp / 2,
-                  jp = bp < 6 * Op,
-                  qp = jp ? (window.innerWidth - Dp) / 2 - Fp.n : bp;
-                op.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(qp,14*Op)))}px`), Zp(jp)
+          t: FD
+        } = (0, cD.I)(), kD = (0, sD.useRef)(null), UD = function(DD, JD) {
+          const [FD, kD] = (0, sD.useState)(!1);
+          return (0, sD.useLayoutEffect)((() => {
+            const JD = DD.current;
+            if (!JD) return;
+            const FD = document.querySelector(`.${ID.n}`),
+              sD = document.querySelector(`.${ID.q}`),
+              UD = () => {
+                var DD;
+                const UD = JD.querySelector(".FrontlineTeamTrack"),
+                  xD = (0, pD.getRemInPx)(),
+                  dD = JD.getBoundingClientRect().width - 2 * (null !== (DD = null === UD || void 0 === UD ? void 0 : UD.getBoundingClientRect().width) && void 0 !== DD ? DD : 0),
+                  uD = window.innerWidth / 2,
+                  zD = FD ? FD.getBoundingClientRect().right : 0,
+                  jD = sD ? sD.getBoundingClientRect().left : window.innerWidth,
+                  tD = Math.min(uD - zD, jD - uD) - ID.k - dD / 2,
+                  eD = tD < 6 * xD,
+                  yD = eD ? (window.innerWidth - dD) / 2 - ID.k : tD;
+                JD.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(yD,14*xD)))}px`), kD(eD)
               };
-            zp();
-            const Op = new ResizeObserver(zp);
-            for (const pp of [op, gp, Tp]) pp && Op.observe(pp);
-            return window.addEventListener("resize", zp), () => {
-              Op.disconnect(), window.removeEventListener("resize", zp)
+            UD();
+            const xD = new ResizeObserver(UD);
+            for (const DD of [JD, FD, sD]) DD && xD.observe(DD);
+            return window.addEventListener("resize", UD), () => {
+              xD.disconnect(), window.removeEventListener("resize", UD)
             }
-          }), [pp, op]), gp
-        }(Zp, "scoreboard" === op.wire[0]);
-        if ("scoreboard" !== op.wire[0]) return null;
-        const [, Op, Dp, ap, Ip, , lp] = op.wire, bp = "Red" === Op ? "Blue" : "Red";
-        return (0, Xp.jsxs)("div", {
-          className: Sp()("FrontlineScoreboardContainer", {
-            Below: zp
+          }), [DD, JD]), FD
+        }(kD, "scoreboard" === JD.wire[0]);
+        if ("scoreboard" !== JD.wire[0]) return null;
+        const [, xD, dD, uD, zD, , jD] = JD.wire, tD = "Red" === xD ? "Blue" : "Red";
+        return (0, KD.jsxs)("div", {
+          className: nD()("FrontlineScoreboardContainer", {
+            Below: UD
           }),
-          children: [(0, Xp.jsxs)("div", {
-            ref: Zp,
+          children: [(0, KD.jsxs)("div", {
+            ref: kD,
             className: "FrontlineScoreboard",
-            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsx)(xp, {
-              team: Op,
-              tickets: Dp,
-              goal: Ip,
+            children: [(0, KD.jsx)(lD, {}), (0, KD.jsx)(gD, {
+              team: xD,
+              tickets: dD,
+              goal: zD,
               side: "Friendly"
-            }), (0, Xp.jsx)("div", {
+            }), (0, KD.jsx)("div", {
               className: "FrontlinePoints",
-              children: lp.map((pp => (0, Xp.jsx)(Wp, {
+              children: jD.map((DD => (0, KD.jsx)(YD, {
                 className: "FrontlinePoint",
-                point: pp
-              }, pp[0])))
-            }), (0, Xp.jsx)(xp, {
-              team: bp,
-              tickets: ap,
-              goal: Ip,
+                point: DD
+              }, DD[0])))
+            }), (0, KD.jsx)(gD, {
+              team: tD,
+              tickets: uD,
+              goal: zD,
               side: "Enemy"
             })]
-          }), (0, Xp.jsxs)("div", {
+          }), (0, KD.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, Xp.jsx)(Ep, {
-              endsAt: op.endsAt
-            }), (0, Xp.jsx)("div", {
+            children: [(0, KD.jsx)(PD, {
+              endsAt: JD.endsAt
+            }), (0, KD.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: gp("frontlineHud:ticketGoal", {
-                goal: Ip
+              children: FD("frontlineHud:ticketGoal", {
+                goal: zD
               })
             })]
           })]
         })
       }));
 
-    function xp(pp) {
+    function gD(DD) {
       let {
-        team: op,
-        tickets: gp,
-        goal: Zp,
-        side: Tp
-      } = pp;
+        team: JD,
+        tickets: FD,
+        goal: kD,
+        side: sD
+      } = DD;
       const {
-        t: zp
-      } = (0, Ap.D)(), Op = String(gp).padStart(3, "0"), Dp = Op.search(/[1-9]/), ap = -1 === Dp ? Op : Op.slice(0, Dp), Bp = Math.min(20, Math.floor(gp / Zp * 20));
-      return (0, Xp.jsxs)("div", {
-        className: Sp()("FrontlineTeamScore", Tp, `Team-${op}`),
-        children: [(0, Xp.jsxs)("div", {
+        t: UD
+      } = (0, cD.I)(), xD = String(FD).padStart(3, "0"), dD = xD.search(/[1-9]/), uD = -1 === dD ? xD : xD.slice(0, dD), pD = Math.min(20, Math.floor(FD / kD * 20));
+      return (0, KD.jsxs)("div", {
+        className: nD()("FrontlineTeamScore", sD, `Team-${JD}`),
+        children: [(0, KD.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, Xp.jsx)("span", {
+          children: [(0, KD.jsx)("span", {
             className: "Lead",
-            children: ap
-          }), -1 !== Dp && Op.slice(Dp)]
-        }), (0, Xp.jsxs)("div", {
+            children: uD
+          }), -1 !== dD && xD.slice(dD)]
+        }), (0, KD.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, Xp.jsx)("div", {
+          children: [(0, KD.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: zp(mp[op])
-          }), (0, Xp.jsx)(Qp, {
+            children: UD(ED[JD])
+          }), (0, KD.jsx)(vD, {
             segments: 20,
-            lit: Bp
+            lit: pD
           })]
         })]
       })
     }
 
-    function Qp(pp) {
+    function vD(DD) {
       let {
-        segments: op,
-        lit: gp
-      } = pp;
-      return (0, Xp.jsx)("div", {
+        segments: JD,
+        lit: FD
+      } = DD;
+      return (0, KD.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: op
-        }, ((pp, op) => (0, Xp.jsx)("i", {
-          className: Sp()({
-            Lit: op < gp
+          length: JD
+        }, ((DD, JD) => (0, KD.jsx)("i", {
+          className: nD()({
+            Lit: JD < FD
           })
-        }, op)))
+        }, JD)))
       })
     }
 
-    function Ep(pp) {
+    function PD(DD) {
       let {
-        endsAt: op
-      } = pp;
-      const gp = (0, sp.i)(op);
-      return (0, Xp.jsx)("div", {
-        className: Sp()("FrontlineClock", {
-          Urgent: gp <= 60
+        endsAt: JD
+      } = DD;
+      const FD = (0, ZD.f)(JD);
+      return (0, KD.jsx)("div", {
+        className: nD()("FrontlineClock", {
+          Urgent: FD <= 60
         }),
-        children: (0, sp.d)(gp)
+        children: (0, ZD.b)(FD)
       })
     }
 
-    function hp() {
-      return (0, Xp.jsxs)(Xp.Fragment, {
-        children: [(0, Xp.jsx)("i", {
+    function lD() {
+      return (0, KD.jsxs)(KD.Fragment, {
+        children: [(0, KD.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, Xp.jsx)("i", {
+        }), (0, KD.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var tp = gp(65666);
-    class ep {
-      constructor(pp) {
-        this.hud = pp, this.points = new tp.b({
+    var OD = FD(66678);
+    class QD {
+      constructor(DD) {
+        this.hud = DD, this.points = new OD.b({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(pp, op) {
-        this.points.setRender(pp);
-        const gp = this.hud.getScoreboard().wire;
-        if ("scoreboard" === gp[0] && this.points.hasMarkers())
-          for (const [Zp, , , , , , Tp] of gp[6]) Tp && this.points.update(Zp, Tp[0], Tp[1] + 2.5, Tp[2], op)
+      frame(DD, JD) {
+        this.points.setRender(DD);
+        const FD = this.hud.getScoreboard().wire;
+        if ("scoreboard" === FD[0] && this.points.hasMarkers())
+          for (const [kD, , , , , , sD] of FD[6]) sD && this.points.update(kD, sD[0], sD[1] + 2.5, sD[2], JD)
       }
     }
-    var fp = gp(9044),
-      Kp = gp(4773);
-    const Np = "frontlineRoundEndChanged";
-    class po {
+    var XD = FD(9208),
+      wD = FD(4693);
+    const WD = "frontlineRoundEndChanged";
+    class AD {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -904,286 +904,286 @@ export const modules = {
       getView() {
         return this.view
       }
-      yl(pp) {
-        const op = "roundEnd" === pp[0] ? performance.now() + pp[5] : 0;
+      mj(DD) {
+        const JD = "roundEnd" === DD[0] ? performance.now() + DD[5] : 0;
         this.view = {
-          wire: pp,
+          wire: DD,
           key: this.view.key + 1,
-          endsAt: op
-        }, Ip.e.Zl(Np, this.view, !0)
+          endsAt: JD
+        }, zD.h.zj(WD, this.view, !0)
       }
     }
-    var oo = gp(4015);
-    const go = (0, Tp.lazy)((() => (0, Kp.d)(Promise.all([gp.e(308), gp.e(275)]).then((() => gp(67830))), (pp => pp.FrontlineMvpLineup)))),
-      Zo = [4800, 4e3, 3200],
-      To = [1, 0, 2],
-      zo = {
+    var DJ = FD(3917);
+    const JJ = (0, sD.lazy)((() => (0, wD.b)(Promise.all([FD.e(319), FD.e(290)]).then((() => FD(68869))), (DD => DD.FrontlineMvpLineup)))),
+      FJ = [4800, 4e3, 3200],
+      kJ = [1, 0, 2],
+      sJ = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      Oo = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      UJ = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function Do(pp) {
+    function xJ(DD) {
       let {
-        controller: op
-      } = pp;
-      const gp = (0, yp.h)(Np, op.getView()),
-        Zp = (0, sp.e)(gp.endsAt);
-      return "roundEnd" !== gp.wire[0] || 1e3 * Zp < -2e3 ? null : (0, Xp.jsx)(ao, {
-        wire: gp.wire,
-        secondsLeft: Math.max(0, Math.ceil(Zp))
-      }, gp.key)
+        controller: JD
+      } = DD;
+      const FD = (0, CD.i)(WD, JD.getView()),
+        kD = (0, ZD.e)(FD.endsAt);
+      return "roundEnd" !== FD.wire[0] || 1e3 * kD < -2e3 ? null : (0, KD.jsx)(dJ, {
+        wire: FD.wire,
+        secondsLeft: Math.max(0, Math.ceil(kD))
+      }, FD.key)
     }
-    const ao = (0, Tp.memo)((function(pp) {
+    const dJ = (0, sD.memo)((function(DD) {
       let {
-        wire: op,
-        secondsLeft: gp
-      } = pp;
+        wire: JD,
+        secondsLeft: FD
+      } = DD;
       const {
-        t: zp
-      } = (0, Ap.D)();
-      (0, Tp.useEffect)((() => (0, oo.f)()), []);
-      const [, Op, Dp, ap, Bp, , Ip, lp] = op, bp = (0, Tp.useMemo)((() => To.filter((pp => pp < lp.length))), [lp]), jp = (0, Tp.useMemo)((() => bp.map((pp => {
-        const [, , , , , op, gp] = lp[pp];
+        t: UD
+      } = (0, cD.I)();
+      (0, sD.useEffect)((() => (0, DJ.e)()), []);
+      const [, xD, dD, uD, pD, , zD, jD] = JD, tD = (0, sD.useMemo)((() => kJ.filter((DD => DD < jD.length))), [jD]), eD = (0, sD.useMemo)((() => tD.map((DD => {
+        const [, , , , , JD, FD] = jD[DD];
         return {
-          cosmetics: Zp.map(((pp, gp) => [pp, op[gp]])),
-          size: 0 === pp ? 1.15 : .85,
+          cosmetics: kD.map(((DD, FD) => [DD, JD[FD]])),
+          size: 0 === DD ? 1.15 : .85,
           heldGun: {
-            name: gp,
-            aimed: 0 === pp
+            name: FD,
+            aimed: 0 === DD
           },
-          showAfterMs: Zo[pp]
+          showAfterMs: FJ[DD]
         }
-      }))), [lp, bp]);
-      return (0, Xp.jsxs)("div", {
-        className: Sp()("FrontlineRoundEnd", `Result-${Op}`),
+      }))), [jD, tD]);
+      return (0, KD.jsxs)("div", {
+        className: nD()("FrontlineRoundEnd", `Result-${xD}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, Xp.jsx)("div", {
+        children: [(0, KD.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, Xp.jsxs)("div", {
+        }), (0, KD.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, Xp.jsxs)("div", {
+          children: [(0, KD.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, Xp.jsx)("i", {
+            children: [(0, KD.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, Xp.jsx)("i", {
+            }), (0, KD.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (qp = zp(zo[Op]), /\p{Script=Arabic}/u.test(qp) ? [qp] : (0, fp.d)(qp)).map(((pp, op) => (0, Xp.jsx)("span", {
+            }), (yD = UD(sJ[xD]), /\p{Script=Arabic}/u.test(yD) ? [yD] : (0, XD.b)(yD)).map(((DD, JD) => (0, KD.jsx)("span", {
               style: {
-                "--letter": op
+                "--letter": JD
               },
-              children: pp
-            }, op)))]
-          }), (0, Xp.jsxs)("div", {
+              children: DD
+            }, JD)))]
+          }), (0, KD.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [Dp && "victory" === Op && (0, Xp.jsx)("span", {
+            children: [dD && "victory" === xD && (0, KD.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: zp("frontlineRoundEnd:comeback")
-            }), (0, Xp.jsxs)("span", {
+              children: UD("frontlineRoundEnd:comeback")
+            }), (0, KD.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, Xp.jsx)("b", {
+              children: [(0, KD.jsx)("b", {
                 className: "Friendly",
-                children: ap
-              }), " \u2013 ", (0, Xp.jsx)("b", {
+                children: uD
+              }), " \u2013 ", (0, KD.jsx)("b", {
                 className: "Enemy",
-                children: Bp
+                children: pD
               })]
             })]
           })]
-        }), bp.length > 0 && (0, Xp.jsxs)("div", {
+        }), tD.length > 0 && (0, KD.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": bp.length
+            "--columns": tD.length
           },
-          children: [(0, Xp.jsx)(Tp.Suspense, {
+          children: [(0, KD.jsx)(sD.Suspense, {
             fallback: null,
-            children: (0, Xp.jsx)(go, {
+            children: (0, KD.jsx)(JJ, {
               className: "FrontlineRoundEndLineup",
-              players: jp
+              players: eD
             })
-          }), bp.map((pp => (0, Xp.jsx)(Bo, {
-            mvp: lp[pp],
-            place: pp
-          }, pp)))]
-        }), (0, Xp.jsx)("div", {
+          }), tD.map((DD => (0, KD.jsx)(uJ, {
+            mvp: jD[DD],
+            place: DD
+          }, DD)))]
+        }), (0, KD.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: zp("frontlineRoundEnd:nextFront", {
-            map: Ip,
-            seconds: String(gp)
+          children: UD("frontlineRoundEnd:nextFront", {
+            map: zD,
+            seconds: String(FD)
           })
         })]
       });
-      var qp
+      var yD
     }));
 
-    function Bo(pp) {
+    function uJ(DD) {
       let {
-        mvp: op,
-        place: gp
-      } = pp;
+        mvp: JD,
+        place: FD
+      } = DD;
       const {
-        t: Zp
-      } = (0, Ap.D)(), [Tp, zp, Op, Dp, ap] = op, [Bp, Ip] = Zp(function(pp, op) {
-        return 1 === op && "damage" !== pp ? `frontlineRoundEnd:${pp}One` : `frontlineRoundEnd:${pp}`
-      }(Op, Dp), {
+        t: kD
+      } = (0, cD.I)(), [sD, UD, xD, dD, uD] = JD, [pD, zD] = kD(function(DD, JD) {
+        return 1 === JD && "damage" !== DD ? `frontlineRoundEnd:${DD}One` : `frontlineRoundEnd:${DD}`
+      }(xD, dD), {
         name: "\0",
-        count: Dp.toLocaleString()
+        count: dD.toLocaleString()
       }).split("\0");
-      return (0, Xp.jsxs)("div", {
-        className: Sp()("FrontlineMvpCard", `Place-${gp+1}`, `Team-${zp}`),
+      return (0, KD.jsxs)("div", {
+        className: nD()("FrontlineMvpCard", `Place-${FD+1}`, `Team-${UD}`),
         style: {
-          "--revealMs": `${Zo[gp]}ms`
+          "--revealMs": `${FJ[FD]}ms`
         },
-        children: [(0, Xp.jsx)("i", {
+        children: [(0, KD.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, Xp.jsx)("i", {
+        }), (0, KD.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, Xp.jsx)("div", {
+        }), (0, KD.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: Zp(Oo[gp])
-        }), (0, Xp.jsxs)("div", {
+          children: kD(UJ[FD])
+        }), (0, KD.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [Bp, (0, Xp.jsx)("span", {
+          children: [pD, (0, KD.jsx)("span", {
             className: "FrontlineMvpName",
-            children: Tp
-          }), Ip]
-        }), (0, Xp.jsx)("div", {
+            children: sD
+          }), zD]
+        }), (0, KD.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: ap
+          children: uD
         })]
       })
     }
-    const Io = function(pp, op, gp, Zp) {
+    const pJ = function(DD, JD, FD, kD) {
       let {
-        localPlayerId: Dp
-      } = Zp;
-      const ap = new np,
-        Bp = new po;
-      let Ip = null,
-        lp = null,
-        bp = null,
-        jp = null,
-        qp = null,
-        Cp = [!1, !1];
-      const ip = () => {
-        var pp, op;
-        const [gp, Zp] = Cp;
-        null === (pp = lp) || void 0 === pp || pp.dF(!gp), null === (op = bp) || void 0 === op || op.dF(!Zp)
+        localPlayerId: dD
+      } = kD;
+      const uD = new mD,
+        pD = new AD;
+      let zD = null,
+        jD = null,
+        tD = null,
+        eD = null,
+        yD = null,
+        hD = [!1, !1];
+      const rD = () => {
+        var DD, JD;
+        const [FD, kD] = hD;
+        null === (DD = jD) || void 0 === DD || DD.pI(!FD), null === (JD = tD) || void 0 === JD || JD.pI(!kD)
       };
       return {
-        onCreate: pp => {
-          Ip = pp, lp = new Vp(pp, Dp), bp = new Op.c(pp, Dp), jp = new ep(ap), ip(), qp = (0, zp.Q)((0, Tp.createElement)(Tp.Fragment, null, (0, Tp.createElement)(Pp, {
-            hud: ap,
-            crosshair: lp,
-            damage: bp,
-            markers: jp
-          }), (0, Tp.createElement)(Do, {
-            controller: Bp
+        onCreate: DD => {
+          zD = DD, jD = new SD(DD, dD), tD = new xD.d(DD, dD), eD = new QD(uD), rD(), yD = (0, UD.M)((0, sD.createElement)(sD.Fragment, null, (0, sD.createElement)(RD, {
+            hud: uD,
+            crosshair: jD,
+            damage: tD,
+            markers: eD
+          }), (0, sD.createElement)(xJ, {
+            controller: pD
           })))
         },
         onClose: () => {
-          var pp, op, gp, Zp;
-          null === (pp = qp) || void 0 === pp || pp(), null === (op = lp) || void 0 === op || op.dispose(), lp = null, null === (gp = bp) || void 0 === gp || gp.dispose(), bp = null, null === (Zp = jp) || void 0 === Zp || Zp.points.dispose(), jp = null, Ip = null
+          var DD, JD, FD, kD;
+          null === (DD = yD) || void 0 === DD || DD(), null === (JD = jD) || void 0 === JD || JD.dispose(), jD = null, null === (FD = tD) || void 0 === FD || FD.dispose(), tD = null, null === (kD = eD) || void 0 === kD || kD.points.dispose(), eD = null, zD = null
         },
-        onAfterRender: (pp, op) => {
-          var gp, Zp, Tp, zp, Op;
-          null === (gp = lp) || void 0 === gp || gp.frame(pp, op.tanHalfFovY), null === (Zp = bp) || void 0 === Zp || Zp.frame(op.cameraHeading), null === (Tp = jp) || void 0 === Tp || Tp.frame(op, null !== (zp = null === (Op = Ip) || void 0 === Op ? void 0 : Op.getPositionView(Dp)) && void 0 !== zp ? zp : null)
+        onAfterRender: (DD, JD) => {
+          var FD, kD, sD, UD, xD;
+          null === (FD = jD) || void 0 === FD || FD.frame(DD, JD.tanHalfFovY), null === (kD = tD) || void 0 === kD || kD.frame(JD.cameraHeading), null === (sD = eD) || void 0 === sD || sD.frame(JD, null !== (UD = null === (xD = zD) || void 0 === xD ? void 0 : xD.getPositionView(dD)) && void 0 !== UD ? UD : null)
         },
-        onReceivedMessageFromServer: (pp, op) => {
-          "frontlineHud" === pp ? ap.yl(op) : "frontlineScoreboard" === pp ? ap.receiveScoreboard(op) : "frontlineRoundEnd" === pp ? Bp.yl(op) : "frontlinePrefs" === pp && (Cp = op, ip())
+        onReceivedMessageFromServer: (DD, JD) => {
+          "frontlineHud" === DD ? uD.mj(JD) : "frontlineScoreboard" === DD ? uD.receiveScoreboard(JD) : "frontlineRoundEnd" === DD ? pD.mj(JD) : "frontlinePrefs" === DD && (hD = JD, rD())
         }
       }
     }
   },
-  41109: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => zp
+  41707: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => sD,
+      e: () => UD
     });
-    var Zp = gp(64);
-    class Tp {
+    var kD = FD(66);
+    class sD {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(pp) {
-        if (pp !== this.value) {
-          this.value = pp;
-          for (const pp of this.listeners) pp()
+      set(DD) {
+        if (DD !== this.value) {
+          this.value = DD;
+          for (const DD of this.listeners) DD()
         }
       }
-      claim(pp) {
-        return this.set(pp), () => {
-          this.value === pp && this.set(null)
+      claim(DD) {
+        return this.set(DD), () => {
+          this.value === DD && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
+      subscribe(DD) {
+        return this.listeners.add(DD), () => {
+          this.listeners.delete(DD)
         }
       }
     }
 
-    function zp(pp) {
-      const [op, gp] = (0, Zp.useState)((() => pp.get()));
-      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
-        gp(pp.get())
-      })))), [pp]), op
+    function UD(DD) {
+      const [JD, FD] = (0, kD.useState)((() => DD.get()));
+      return (0, kD.useEffect)((() => (FD(DD.get()), DD.subscribe((() => {
+        FD(DD.get())
+      })))), [DD]), JD
     }
   },
-  9044: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp
+  9208: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => sD
     });
-    const Zp = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const kD = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function Tp(pp) {
-      return null === Zp ? Array.from(pp) : Array.from(Zp.segment(pp), (pp => {
+    function sD(DD) {
+      return null === kD ? Array.from(DD) : Array.from(kD.segment(DD), (DD => {
         let {
-          segment: op
-        } = pp;
-        return op
+          segment: JD
+        } = DD;
+        return JD
       }))
     }
   },
-  65455: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      d: () => zp
+  66439: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD,
+      g: () => UD
     });
-    const Zp = new WeakMap;
+    const kD = new WeakMap;
 
-    function Tp(pp) {
-      let op = Zp.get(pp);
-      return op || (op = {
-        hidden: pp.hidden,
+    function sD(DD) {
+      let JD = kD.get(DD);
+      return JD || (JD = {
+        hidden: DD.hidden,
         x: NaN,
         y: NaN
-      }, Zp.set(pp, op)), op
+      }, kD.set(DD, JD)), JD
     }
 
-    function zp(pp, op) {
-      const gp = Tp(pp);
-      gp.hidden !== op && (gp.hidden = op, pp.hidden = op)
+    function UD(DD, JD) {
+      const FD = sD(DD);
+      FD.hidden !== JD && (FD.hidden = JD, DD.hidden = JD)
     }
 
-    function Op(pp, op, gp) {
-      const Zp = Tp(pp);
-      Zp.x === op && Zp.y === gp || (Zp.x = op, Zp.y = gp, pp.style.translate = `${op}vw ${gp}vh`)
+    function xD(DD, JD, FD) {
+      const kD = sD(DD);
+      kD.x === JD && kD.y === FD || (kD.x = JD, kD.y = FD, DD.style.translate = `${JD}vw ${FD}vh`)
     }
   },
-  42087: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Zp
+  42765: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => kD
     });
-    const Zp = {
+    const kD = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1345,4 +1345,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,549 +1,595 @@
 export const id = 209;
-export const ids = [209, 279];
+export const ids = [209];
 export const modules = {
-  41048: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ip,
-      f: () => jp,
-      j: () => Cp
+  42121: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => rD,
+      c: () => BD,
+      g: () => eD,
+      k: () => SD,
+      o: () => tD,
+      r: () => LD,
+      s: () => GD
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(4400),
-      Op = gp(41060),
-      Dp = gp(41080),
-      ap = gp(1521),
-      Bp = gp(41056),
-      Ip = gp(41077),
-      lp = gp(1620);
+    var kD = FD(38704),
+      sD = FD(4181),
+      UD = FD(4184),
+      xD = FD(11924),
+      dD = FD(1855),
+      uD = FD(41707),
+      pD = FD(66),
+      zD = FD(84),
+      jD = FD(1349);
 
-    function bp(pp) {
-      let {
-        achievementKey: op,
-        unlockedAt: gp
-      } = pp;
-      const {
-        t: Zp,
-        selectedLanguage: Tp
-      } = (0, ap.D)(), Dp = (0, zp.o)(op), bp = Op.f.getDefinition(op);
-      if (!Dp || !bp) return null;
-      const jp = null === gp ? bp.title : `${bp.title}\n${Zp("achievements:unlockedOn",{date:(0,Ip.d)(Tp.code,gp)})}`;
-      return (0, lp.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: jp,
-        children: (0, lp.jsx)(Bp.b, {
-          scope: Dp.scope,
-          id: Dp.name,
-          locked: !1
-        })
+    function tD() {
+      var DD;
+      return (0, dD.i)(sD.e, (0, sD.y)()), (0, jD.jsx)(jD.Fragment, {
+        children: null === (DD = (0, sD.y)()) || void 0 === DD ? void 0 : DD.content
       })
     }
 
-    function jp(pp) {
-      var op;
+    function eD(DD) {
+      var JD;
       let {
-        unlock: gp,
-        onPick: Zp
-      } = pp;
-      const {
-        t: Tp
-      } = (0, ap.D)(), zp = null === gp.achKey ? null : Op.f.getDefinition(gp.achKey);
-      if (null !== gp.achKey && !zp) return null;
-      const Dp = null !== gp.achKey ? (0, lp.jsx)(bp, {
-        achievementKey: gp.achKey,
-        unlockedAt: gp.achUnlockedAt
-      }) : (0, lp.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: Tp("achievements:secretTitle"),
-        children: (0, lp.jsx)(qp, {
-          scope: gp.achScope
-        })
-      });
-      return Zp ? (0, lp.jsx)("button", {
-        type: "button",
-        className: "RecentAchievementButton",
-        "aria-label": null !== (op = null === zp || void 0 === zp ? void 0 : zp.title) && void 0 !== op ? op : Tp("achievements:secretTitle"),
-        onClick: Zp,
-        children: Dp
-      }) : Dp
-    }
-
-    function qp(pp) {
-      let {
-        scope: op
-      } = pp;
-      return (0, lp.jsx)(Bp.b, {
-        scope: op,
-        id: "",
-        locked: !1,
-        hidden: !0
+        show: FD
+      } = DD;
+      (0, dD.i)(sD.e, (0, sD.y)());
+      const uD = null === (JD = (0, sD.y)()) || void 0 === JD ? void 0 : JD.menu;
+      return (0, pD.useEffect)((() => {
+        var DD;
+        FD || (null === uD || void 0 === uD || null === (DD = uD.onClose) || void 0 === DD || DD.call(uD), (0, UD.q)())
+      }), [FD, uD]), (0, pD.useEffect)((() => FD ? (0, xD.h)(UD.x, UD.e) : void 0), [FD]), (0, jD.jsx)(kD.d, {
+        showing: FD,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === uD || void 0 === uD ? void 0 : uD.content
       })
     }
+    const yD = new Map;
 
-    function Cp(pp) {
-      return Op.f.getKnownKeys(pp)
+    function hD(DD) {
+      let JD = yD.get(DD);
+      return JD || (JD = new uD.c, yD.set(DD, JD)), JD
     }
 
-    function ip(pp) {
+    function rD(DD) {
       let {
-        showcase: op,
-        compact: gp = !1,
-        showsEmptySlots: Zp = !1,
-        onPick: zp
-      } = pp;
-      const ap = Cp(op);
-      return (0, lp.jsx)("div", {
-        className: Tp()("AchievementShowcaseBanner", {
-          Compact: gp
-        }),
-        children: Array.from({
-          length: Zp ? Dp.h : ap.length
-        }, ((pp, op) => {
-          const Zp = op < ap.length ? ap[op] : null,
-            Dp = null === Zp ? null : Op.f.getDefinition(Zp),
-            Bp = (0, lp.jsxs)(lp.Fragment, {
-              children: [null !== Zp && (0, lp.jsx)(bp, {
-                achievementKey: Zp,
-                unlockedAt: null
-              }), !gp && Dp && (0, lp.jsx)("span", {
-                className: "AchievementShowcaseSlotTitle",
-                children: Dp.title
-              })]
-            });
-          return zp && null !== Zp && Dp ? (0, lp.jsx)("button", {
-            type: "button",
-            className: "AchievementShowcaseSlot Pickable",
-            "aria-label": Dp.title,
-            onClick: () => {
-              zp(Zp)
-            },
-            children: Bp
-          }, Zp) : (0, lp.jsx)("div", {
-            className: Tp()("AchievementShowcaseSlot", {
-              Empty: null === Dp
-            }),
-            children: Bp
-          }, null !== Zp && void 0 !== Zp ? Zp : `empty${op}`)
-        }))
-      })
-    }
-  },
-  54548: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap
-    });
-    var Zp = gp(1521),
-      Tp = gp(1954),
-      zp = gp(43348),
-      Op = gp(41077),
-      Dp = gp(1620);
-
-    function ap(pp) {
-      let {
-        claim: op,
-        onClaim: gp
-      } = pp;
-      const {
-        t: ap,
-        selectedLanguage: Bp
-      } = (0, Zp.D)(), Ip = Bp.code, lp = (0, zp.h)(op.keys.join()), bp = op.keys.length, jp = bp > 0, qp = (0, Op.L)(ap, Ip, op.xp);
-      let Cp = null;
-      if (op.inGames > 0) {
-        const pp = {
-          count: op.inGames.toLocaleString(Ip)
-        };
-        Cp = null === op.inGameScope ? ap(jp ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", pp) : ap(jp ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...pp,
-          game: (0, Op.v)(ap, op.inGameScope)
-        })
-      }
-      return (0, Dp.jsxs)("div", {
-        className: "PlayerProfileAchievementsClaim",
-        children: [bp > 0 && (0, Dp.jsx)(Tp.m, {
-          className: "PlayerProfileAchievementsClaimButton",
-          disabled: lp.claiming,
-          onClick: () => {
-            lp.send((() => gp(op.keys)))
-          },
-          children: [1 === bp ? ap("achievements:profileClaimOne") : ap("achievements:profileClaimMany", {
-            count: bp.toLocaleString(Ip)
-          }), ...null === qp ? [] : [qp]].join(" \xb7 ")
-        }), lp.failed && (0, Dp.jsx)("span", {
-          className: "PlayerProfileAchievementsNote",
-          children: ap("achievements:claimFailed")
-        }), null !== Cp && (0, Dp.jsx)("span", {
-          className: "PlayerProfileAchievementsNote",
-          children: Cp
-        })]
-      })
-    }
-  },
-  41094: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => bp,
-      f: () => ap,
-      j: () => lp,
-      k: () => Bp,
-      n: () => Op,
-      o: () => Dp
-    });
-    var Zp = gp(41060),
-      Tp = gp(4406),
-      zp = gp(4400);
-
-    function Op(pp) {
-      return pp.achRecent.length > 0 || pp.achSets.some((pp => pp.achUnlocked > 0))
-    }
-
-    function Dp(pp, op) {
-      var gp;
-      return op || (null !== (gp = pp.achXp) && void 0 !== gp ? gp : 0) > 0 || Op(pp)
-    }
-
-    function ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zp.f;
-      const gp = [],
-        Op = [];
-      let Dp = 0;
-      for (const Zp of pp) {
-        const pp = op.getDefinition(Zp);
-        pp && (op.isClaimableIn(Zp, []) ? (gp.push(Zp), Dp += (0, Tp.fb)(pp)) : Op.push((0, zp.o)(Zp).scope))
-      }
-      if (0 === gp.length && 0 === Op.length) return null;
-      const ap = new Set(Op);
-      return {
-        keys: gp,
-        xp: Dp,
-        inGames: Op.length,
-        inGameScope: 1 === ap.size ? [...ap][0] : null
-      }
-    }
-
-    function Bp(pp) {
-      return pp.achSets.filter((pp => pp.achScope !== Tp.kb && pp.achUnlocked > 0)).sort(((pp, op) => op.achUnlocked - pp.achUnlocked || op.achUnlocked / op.achTotal - pp.achUnlocked / pp.achTotal))
-    }
-    const Ip = 4;
-
-    function lp(pp) {
-      return pp > Ip + 1 ? Ip : pp
-    }
-
-    function bp(pp) {
-      return pp.achRecent.filter((op => null === op.achKey || !pp.achShowcase.includes(op.achKey)))
-    }
-  },
-  54550: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      LegacyPlayerProfileAchievements: () => Rp,
-      default: () => Sp
-    });
-    gp(54530), gp(41039);
-    var Zp = gp(64),
-      Tp = gp(41099),
-      zp = gp(1521),
-      Op = gp(43423),
-      Dp = gp(43435),
-      ap = gp(43430),
-      Bp = (gp(54539), gp(1840)),
-      Ip = gp(43322),
-      lp = gp(44590),
-      bp = gp(1655),
-      jp = gp(41085),
-      qp = gp(1620);
-
-    function Cp(pp) {
-      let {
-        player: op,
-        own: gp,
-        openOnKey: Zp
-      } = pp;
-      const Tp = (0, jp.i)({
-        ...(0, jp.b)(op),
-        achAll: !0
-      });
-      return (0, qp.jsx)(ip, {
-        name: op.name,
-        state: Tp,
-        own: gp,
-        openOnKey: Zp
-      })
-    }
-
-    function ip(pp) {
-      let {
-        name: op,
-        state: gp,
-        own: Zp = null,
-        openOnKey: Tp = null
-      } = pp;
-      const {
-        t: Dp
-      } = (0, zp.D)(), Bp = (0, Ip.e)(), jp = "loaded" === gp.status ? gp.response : null, Cp = (0, ap.g)(jp, Zp), {
-        snapshot: ip
-      } = Cp, Up = {
-        claims: Cp.claims,
-        saveShowcase: Cp.saveShowcase,
-        rarities: Bp,
-        friends: null
-      };
-      return (0, qp.jsxs)("div", {
-        className: "PlayerAchievementsCabinet",
-        children: [(0, qp.jsx)(bp.b, {
-          children: Dp("achievements:playerAchievements", {
-            name: op
-          })
-        }), ip && (0, qp.jsx)("div", {
-          className: "PlayerAchievementsCabinetLevel",
-          children: (0, qp.jsx)(Op.e, {
-            level: ip.level
-          })
-        }), "loading" === gp.status && (0, qp.jsx)("div", {
-          className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === gp.status || jp && !ip) && (0, qp.jsx)("div", {
-          className: "PlayerAchievementsCabinetNote",
-          children: Dp("achievements:loadFailed")
-        }), ip && (0, qp.jsx)(lp.e, {
-          snapshot: ip,
-          context: Up,
-          openOnKey: Tp
-        })]
-      })
-    }
-    var Up = gp(43388),
-      rp = gp(41048),
-      dp = gp(41077),
-      Vp = gp(41094),
-      vp = gp(54548);
-
-    function Sp(pp) {
-      let {
-        player: op,
-        isOwnProfile: gp
-      } = pp;
-      const Zp = (0, jp.i)((0, jp.b)(op));
-      return (0, qp.jsx)(Rp, {
-        state: Zp,
-        isOwnProfile: gp,
-        onClaim: Dp.c,
-        onSeeAll: pp => {
-          ! function(pp, op) {
-            let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-            Bp.NotificationProvider.showCustomPopup({
-              body: (0, qp.jsx)(Cp, {
-                player: pp,
-                own: op,
-                openOnKey: gp
-              }),
-              middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
-            })
-          }(op, gp ? ap.c : null, pp)
+        placement: JD = "bottom"
+      } = DD;
+      const FD = (0, pD.useRef)(null);
+      return (0, pD.useLayoutEffect)((() => hD(JD).claim(FD.current)), [JD]), (0, jD.jsx)("div", {
+        ref: FD,
+        id: `clientGameHud-${JD}`,
+        style: {
+          display: "contents"
         }
       })
     }
 
-    function Rp(pp) {
-      var op;
-      let {
-        state: gp,
-        isOwnProfile: Zp,
-        onClaim: Tp,
-        onSeeAll: Op
-      } = pp;
-      const {
-        t: Dp
-      } = (0, zp.D)(), ap = "loaded" === gp.status ? gp.response.achView : void 0;
-      if (null === ap || ap && !(0, Vp.o)(ap, Zp)) return null;
-      const Bp = "loaded" === gp.status && Zp ? gp.response.achOwnClaimable : null;
-      return (0, qp.jsxs)("section", {
-        className: "PlayerProfileAchievements",
-        children: [(0, qp.jsx)("h2", {
-          className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: Dp("achievements:tab")
-        }), "loading" === gp.status && (0, qp.jsx)("div", {
-          className: "PlayerProfileAchievementsLoading"
-        }), "failed" === gp.status && (0, qp.jsx)("div", {
-          className: "PlayerProfileAchievementsNote",
-          children: Dp("achievements:loadFailed")
-        }), ap && ((null !== (op = ap.achXp) && void 0 !== op ? op : 0) > 0 || (0, Vp.n)(ap) ? (0, qp.jsx)(Fp, {
-          view: ap,
-          isOwnProfile: Zp,
-          claim: Bp && (0, Vp.f)(Bp),
-          onClaim: Tp,
-          onSeeAll: Op
-        }) : (0, qp.jsx)("div", {
-          className: "PlayerProfileAchievementsNote",
-          children: Dp("achievements:noRecordYet")
-        }))]
-      })
+    function GD(DD) {
+      return (0, uD.e)(hD(DD))
     }
 
-    function Fp(pp) {
-      var op;
+    function BD(DD) {
       let {
-        view: gp,
-        isOwnProfile: Dp,
-        claim: ap,
-        onClaim: Bp,
-        onSeeAll: Ip
-      } = pp;
-      const {
-        t: lp,
-        selectedLanguage: bp
-      } = (0, zp.D)(), [jp, Cp] = (0, Zp.useState)(!1), ip = (0, rp.j)(gp.achShowcase), Sp = (0, Vp.k)(gp), Rp = (0, Vp.j)(Sp.length), Fp = (0, Vp.c)(gp);
-      return (0, qp.jsxs)("div", {
-        className: "PlayerProfileAchievementsBody",
-        children: [Tp.c && (0, qp.jsx)(Op.e, {
-          level: (0, Tp.g)(null !== (op = gp.achXp) && void 0 !== op ? op : 0),
-          totalXp: Dp ? gp.achXp : void 0
-        }), ap && (0, qp.jsx)(vp.b, {
-          claim: ap,
-          onClaim: Bp
-        }), (ip.length > 0 || Dp) && (0, qp.jsxs)("div", {
-          className: "PlayerProfileAchievementsPennant",
-          children: [(0, qp.jsx)(rp.d, {
-            showcase: ip,
-            showsEmptySlots: Dp,
-            onPick: Ip
-          }), Dp && 0 === ip.length && (0, qp.jsx)("div", {
-            className: "PlayerProfileAchievementsNote",
-            children: lp("achievements:showcaseHint")
-          })]
-        }), Sp.length > 0 && (0, qp.jsx)("div", {
-          className: "PlayerProfileAchievementsSets",
-          children: (jp ? Sp : Sp.slice(0, Rp)).map((pp => (0, qp.jsxs)("div", {
-            className: "PlayerProfileAchievementsSet",
-            children: [(0, qp.jsx)("span", {
-              className: "PlayerProfileAchievementsSetName",
-              children: (0, dp.v)(lp, pp.achScope)
-            }), (0, qp.jsx)(Up.c, {
-              value: pp.achUnlocked,
-              target: pp.achTotal,
-              compact: !0
-            })]
-          }, pp.achScope)))
-        }), Rp < Sp.length && (0, qp.jsx)("button", {
-          type: "button",
-          className: "PlayerProfileAchievementsMore",
-          "aria-expanded": jp,
-          onClick: () => {
-            Cp(!jp)
-          },
-          children: jp ? lp("achievements:showLess") : lp("achievements:moreGames", {
-            count: (Sp.length - Rp).toLocaleString(bp.code)
-          })
-        }), Fp.length > 0 && (0, qp.jsxs)("div", {
-          className: "PlayerProfileAchievementsRecent",
-          children: [(0, qp.jsx)("span", {
-            className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: lp("achievements:latest")
-          }), Fp.map(((pp, op) => {
-            var gp;
-            return (0, qp.jsx)(rp.f, {
-              unlock: pp,
-              onPick: () => {
-                Ip(pp.achKey)
-              }
-            }, null !== (gp = pp.achKey) && void 0 !== gp ? gp : `secret${op}`)
-          }))]
-        }), (0, qp.jsx)("button", {
-          type: "button",
-          className: "PlayerProfileAchievementsSeeAll",
-          onClick: () => {
-            Ip(null)
-          },
-          children: lp("achievements:seeAll")
-        })]
+        children: JD,
+        placement: FD = "bottom"
+      } = DD;
+      const kD = GD(FD);
+      return kD ? (0, zD.createPortal)(JD, kD) : null
+    }
+    const LD = new uD.c;
+
+    function SD() {
+      const DD = (0, uD.e)(LD);
+      return (0, jD.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === DD ? void 0 : {
+          "--top-hud-floor": `${DD}px`
+        },
+        children: (0, jD.jsx)(rD, {
+          placement: "topCentre"
+        })
       })
     }
   },
-  11882: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      c: () => ap
+  38704: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD
     });
-    var Zp = gp(18),
-      Tp = gp(1817),
-      zp = gp(106);
-    const Op = {
-      blockMined: {
-        pattern: [18],
-        priority: 1,
-        minGapMs: 120
-      },
-      hitLanded: {
-        pattern: [20],
-        priority: 2,
-        minGapMs: 80
-      },
-      damageTaken: {
-        pattern: [45],
-        priority: 3,
-        minGapMs: 250
-      },
-      fishBite: {
-        pattern: null,
-        priority: 3,
-        minGapMs: 0
-      },
-      death: {
-        pattern: [60, 70, 120],
-        priority: 4,
-        minGapMs: 0
-      },
-      lockReady: {
-        pattern: [8],
-        priority: 2,
-        minGapMs: 0
-      },
-      lockLocked: {
-        pattern: [15, 50, 15],
-        priority: 2,
-        minGapMs: 0
-      },
-      autorunLedgeStop: {
-        pattern: [40],
-        priority: 3,
-        minGapMs: 0
-      },
-      badgePickedUp: {
-        pattern: [10],
-        priority: 1,
-        minGapMs: 0
-      }
+    var kD = FD(6745),
+      sD = FD(6733);
+
+    function UD(DD) {
+      let {
+        children: JD,
+        showing: FD,
+        globallyUniqueKey: UD,
+        alwaysMountChildren: xD = !1,
+        doGameplayStartStopOnShow: dD = !0,
+        keepsMovement: uD = !1
+      } = DD;
+      return (0, sD.b)(!0, FD, UD, uD), (0, kD.b)(dD, FD), FD || xD ? JD : null
+    }
+  },
+  39071: (DD, JD, FD) => {
+    FD.d(JD, {
+      C: () => fD,
+      F: () => tD,
+      G: () => cD,
+      d: () => BD,
+      e: () => GD,
+      f: () => hD,
+      h: () => rD,
+      k: () => uD,
+      n: () => pD,
+      q: () => zD,
+      t: () => jD,
+      x: () => LD,
+      z: () => SD
+    });
+    var kD = FD(66),
+      sD = FD(4812),
+      UD = FD(4261),
+      xD = FD(22),
+      dD = FD(6432);
+    const uD = 8,
+      pD = "InGameHeaderContainer",
+      zD = "TopRightElements",
+      jD = "TopRightAlerts";
+
+    function tD(DD) {
+      const [JD] = (0, sD.b)(), [FD, UD] = (0, kD.useState)(!1);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const JD = document.querySelector(`.${pD}`),
+          FD = document.querySelector(`.${zD}`),
+          kD = () => {
+            const kD = DD.getBoundingClientRect(),
+              sD = JD ? JD.getBoundingClientRect().right : 0,
+              xD = FD ? FD.getBoundingClientRect().left : window.innerWidth,
+              dD = kD.left < sD + uD,
+              pD = kD.right > xD - uD;
+            UD(dD || pD)
+          };
+        kD();
+        const sD = new ResizeObserver(kD);
+        return sD.observe(DD), JD && sD.observe(JD), FD && sD.observe(FD), () => {
+          sD.disconnect()
+        }
+      }), [DD, JD]), FD
+    }
+    const eD = `.InGameUi .${pD}`,
+      yD = [eD, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      hD = `.InGameUi .${zD}`,
+      rD = `${hD} .${dD.d}`,
+      GD = "cornerPushed",
+      BD = 1e3;
+
+    function LD(DD, JD, FD) {
+      for (const kD of FD) JD.includes(kD) || DD.observe(kD);
+      for (const kD of JD) FD.includes(kD) || DD.unobserve(kD);
+      return FD
+    }
+
+    function SD(DD, JD) {
+      return nD(DD).some((DD => qD(DD, JD)))
+    }
+
+    function fD(DD, JD) {
+      return nD(DD).some((DD => {
+        var FD;
+        return DD.getBoundingClientRect().bottom > JD.top && 0 !== (null === (FD = DD.closest(`.${dD.i}-exit`)) || void 0 === FD ? void 0 : FD.getBoundingClientRect().height) && qD(DD, JD)
+      }))
+    }
+
+    function nD(DD) {
+      return Array.from(DD.querySelectorAll(`:scope > .${dD.i} .NotificationToast`))
+    }
+
+    function qD(DD, JD) {
+      const FD = DD.getBoundingClientRect(),
+        kD = new DOMMatrixReadOnly(getComputedStyle(DD).transform).m41;
+      return FD.width > 0 && JD.left < FD.right - kD + uD && JD.right > FD.left - kD - uD
+    }
+    const ID = {
+      top: null,
+      bottom: null,
+      belowToasts: null
     };
 
-    function Dp() {
-      return (0, zp.isMobile)() && "function" === typeof navigator.vibrate
+    function cD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD,
+        FD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        sD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dD, pD] = (0, kD.useState)(ID), zD = (0, kD.useRef)(null);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const kD = new ResizeObserver((() => {
+          nD()
+        }));
+        kD.observe(DD), JD && JD !== DD && kD.observe(JD);
+        let dD = [],
+          tD = null;
+
+        function GD(DD, JD, FD) {
+          pD((kD => kD.top === DD && kD.bottom === JD && kD.belowToasts === FD ? kD : {
+            top: DD,
+            bottom: JD,
+            belowToasts: FD
+          }))
+        }
+
+        function fD(DD) {
+          var FD, kD;
+          const sD = null !== (FD = null === JD || void 0 === JD || null === (kD = JD.offsetParent) || void 0 === kD ? void 0 : kD.getBoundingClientRect().top) && void 0 !== FD ? FD : 0;
+          return Math.ceil(DD + uD / 2) - Math.round(sD)
+        }
+
+        function nD() {
+          var JD;
+          const UD = DD.getBoundingClientRect(),
+            xD = Math.ceil(UD.bottom),
+            pD = function() {
+              var DD, JD;
+              const FD = yD.map((DD => document.querySelector(DD))).filter((DD => null !== DD));
+              tD = sD ? document.querySelector(rD) : null;
+              const UD = null === (DD = tD) || void 0 === DD ? void 0 : DD.closest(hD),
+                xD = null === (JD = tD) || void 0 === JD ? void 0 : JD.closest(`.${jD}`);
+              return dD = LD(kD, dD, tD && UD && xD ? [...FD, tD, UD, xD] : FD), FD
+            }(),
+            zD = function(DD) {
+              if (!tD) return null;
+              const JD = tD.getBoundingClientRect();
+              return JD.height <= 0 ? null : SD(tD, DD) ? fD(JD.bottom) : null
+            }(UD),
+            BD = pD.filter((DD => {
+              const JD = DD.getBoundingClientRect();
+              return JD.width > 0 && JD.height > 0 && UD.left < JD.right + uD && UD.right > JD.left - uD
+            }));
+          if (0 === BD.length && !FD) return void GD(null, xD, zD);
+          const nD = pD.find((DD => DD.matches(eD)));
+          GD(fD(Math.max(null !== (JD = null === nD || void 0 === nD ? void 0 : nD.getBoundingClientRect().bottom) && void 0 !== JD ? JD : 0, ...BD.map((DD => DD.getBoundingClientRect().bottom)))), xD, zD)
+        }
+        zD.current = nD;
+        const qD = setInterval(nD, BD);
+        nD(), window.addEventListener("resize", nD);
+        const ID = (0, xD.j)(UD.e, nD);
+        return () => {
+          zD.current = null, kD.disconnect(), clearInterval(qD), window.removeEventListener("resize", nD), ID()
+        }
+      }), [DD, JD, FD, sD]), (0, kD.useLayoutEffect)((() => {
+        var DD;
+        null === (DD = zD.current) || void 0 === DD || DD.call(zD)
+      }), [dD.top, dD.belowToasts]), dD
     }
-    const ap = new class {
-      constructor(pp) {
-        this.deps = pp, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
-      }
-      play(pp, op) {
-        var gp;
-        if (!this.deps.enabled()) return;
-        const Zp = Op[pp],
-          Tp = null !== op && void 0 !== op ? op : Zp.pattern;
-        if (null === Tp) return void console.warn("No vibration pattern for", pp);
-        const zp = this.deps.now();
-        zp - this.lastAnyAt < 40 && Zp.priority < this.playingPriority || zp - (null !== (gp = this.lastAt.get(pp)) && void 0 !== gp ? gp : -1 / 0) < Zp.minGapMs || zp < this.playingUntil && Zp.priority < this.playingPriority || (this.lastAt.set(pp, zp), this.lastAnyAt = zp, this.playingUntil = zp + Tp.reduce(((pp, op) => pp + op), 0), this.playingPriority = Zp.priority, this.deps.vibrate(Tp))
-      }
-    }({
-      vibrate: pp => {
-        navigator.vibrate([...pp])
-      },
-      now: () => performance.now(),
-      enabled: () => Dp() && Zp.b.get("isTouchScreen") && Zp.b.get("clientEscMenuOptions").vibration && !(0, Tp.f)()
-    })
   },
-  38460: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp
+  42142: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => xD,
+      e: () => sD,
+      f: () => UD
     });
-    const Zp = 10
+    var kD = FD(66);
+
+    function sD(DD) {
+      return dD(DD, uD)
+    }
+
+    function UD(DD) {
+      return dD(DD, pD)
+    }
+
+    function xD(DD) {
+      return `${Math.floor(DD/60)}:${String(DD%60).padStart(2,"0")}`
+    }
+
+    function dD(DD, JD) {
+      const [, FD] = (0, kD.useState)(null);
+      return (0, kD.useEffect)((() => {
+        if (0 === DD) return;
+        const kD = window.setInterval((() => {
+          const kD = JD(DD);
+          FD((JD => (null === JD || void 0 === JD ? void 0 : JD.endsAt) === DD && JD.value === kD ? JD : {
+            endsAt: DD,
+            value: kD
+          }))
+        }), 250);
+        return () => {
+          window.clearInterval(kD)
+        }
+      }), [DD, JD]), JD(DD)
+    }
+
+    function uD(DD) {
+      return (DD - performance.now()) / 1e3
+    }
+
+    function pD(DD) {
+      return Math.max(0, Math.ceil(uD(DD)))
+    }
   },
-  54539: () => {},
-  54530: () => {}
+  11924: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD,
+      h: () => sD
+    });
+    let kD = null;
+    const sD = function(DD) {
+        const JD = {
+          cycle: DD,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return kD = JD, () => {
+          kD === JD && (kD = null)
+        }
+      },
+      UD = () => {
+        var DD;
+        return null !== (DD = kD) && void 0 !== DD && DD.canCycle() ? kD.cycle : null
+      }
+  },
+  66278: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => kD,
+      g: () => UD
+    });
+    const kD = 1 / .6,
+      sD = {
+        kind: "smokePuff"
+      };
+    class UD {
+      constructor(DD, JD, FD) {
+        this.style = DD, this.capacity = JD, this.half = FD, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+      }
+      emit(DD, JD, FD) {
+        var kD;
+        let sD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (FD === this.lastFrame) return !1;
+        if (this.lastFrame = FD, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const UD = null !== (kD = this.particles) && void 0 !== kD ? kD : this.make(DD, JD, FD);
+        return UD && (UD.moveTo(JD, this.half), UD.emit(sD)), !0
+      }
+      make(DD, JD, FD) {
+        if (FD - this.failedFrame < this.retryFrames && FD >= this.failedFrame) return null;
+        const UD = DD.createParticles(function(DD, JD) {
+          var FD;
+          const [
+            [UD, xD, dD],
+            [uD, pD, zD]
+          ] = DD.colours, [jD, tD] = "number" === typeof DD.alpha ? [DD.alpha, DD.alpha] : DD.alpha, eD = {
+            minColor: [UD, xD, dD, jD],
+            maxColor: [uD, pD, zD, tD]
+          }, yD = [{
+            timeFraction: 0,
+            ...eD
+          }];
+          return DD.hold && yD.push({
+            timeFraction: DD.hold,
+            ...eD
+          }), yD.push({
+            timeFraction: 1,
+            minColor: [UD, xD, dD, 0],
+            maxColor: [uD, pD, zD, 0]
+          }), {
+            texture: null !== (FD = DD.texture) && void 0 !== FD ? FD : DD.soft ? sD : "square_particle",
+            capacity: JD,
+            minLifeTime: DD.life[0] / kD,
+            maxLifeTime: DD.life[1] / kD,
+            minEmitPower: DD.power[0] * kD,
+            maxEmitPower: DD.power[1] * kD,
+            minSize: DD.size[0],
+            maxSize: DD.size[1],
+            emitRate: 0,
+            gravity: [0, DD.lift * kD * kD, 0],
+            dir1: [-DD.spread, 1, -DD.spread],
+            dir2: [DD.spread, 1, DD.spread],
+            colorGradients: yD,
+            blendMode: DD.blendMode
+          }
+        }(this.style, this.capacity), {
+          pos: JD,
+          half: this.half
+        });
+        return UD.isLive() ? (this.retryFrames = 0, this.particles = UD, UD) : (UD.dispose(), this.failedFrame = FD, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+      }
+      hide() {
+        this.hidden = !0, this.dispose()
+      }
+      dispose() {
+        var DD;
+        null === (DD = this.particles) || void 0 === DD || DD.stop(), this.particles = null, this.retryFrames = 0
+      }
+    }
+  },
+  66785: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => sD
+    });
+    var kD = FD(105);
+    class sD {
+      constructor(DD, JD) {
+        this.api = DD, this.style = JD, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, kD.isMobile)() ? JD.touch : JD.desktop;
+        const {
+          half: FD,
+          low: sD,
+          high: UD
+        } = JD.box;
+        this.boxHalfExtents = [FD, (UD - sD) / 2, FD]
+      }
+      onAfterRender(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const FD = performance.now(),
+          kD = 0 === this.lastMs ? 0 : Math.min(FD - this.lastMs, 250) / 1e3;
+        this.lastMs = FD;
+        const {
+          half: sD,
+          low: UD,
+          high: xD
+        } = this.style.box, dD = Math.hypot(DD[0] - this.last[0], DD[1] - this.last[1], DD[2] - this.last[2]) > sD;
+        if (this.last[0] = DD[0], this.last[1] = DD[1], this.last[2] = DD[2], dD && this.dispose(), (dD || FD >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = FD + 250, this.roofed = this.hasRoof(DD)), !this.api.particlesEnabled()) return void this.dispose();
+        const uD = this.tier.perS * JD;
+        if (this.roofed || uD <= 0) return void(this.budget = 0);
+        const pD = this.at;
+        let zD;
+        pD[0] = DD[0], pD[1] = DD[1] + (UD + xD) / 2, pD[2] = DD[2], this.system ? (this.budget = Math.min(this.budget + uD * kD, uD / 4), zD = Math.floor(this.budget), this.budget -= zD) : (this.system = this.api.createParticles({
+          ...this.style.particles,
+          capacity: this.tier.capacity,
+          emitRate: 0
+        }, {
+          pos: pD,
+          half: this.boxHalfExtents
+        }), zD = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), zD > 0 && (this.system.moveTo(pD, this.boxHalfExtents), this.system.emit(zD))
+      }
+      isRoofed() {
+        return this.roofed
+      }
+      dispose() {
+        var DD;
+        null === (DD = this.system) || void 0 === DD || DD.dispose(), this.system = null
+      }
+      hasRoof(DD) {
+        let [JD, FD, kD] = DD;
+        const sD = Math.floor(JD),
+          UD = Math.floor(kD);
+        let xD = 0;
+        for (let dD = Math.floor(FD) + 1; dD <= Math.floor(FD) + this.style.box.high; dD++)
+          if (xD = this.api.isSolidToPlayerBlockId(this.api.getBlockId(sD, dD, UD)) ? xD + 1 : 0, xD >= this.style.roofThickness) return !0;
+        return !1
+      }
+    }
+  },
+  66792: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => jD,
+      g: () => uD
+    });
+    var kD = FD(3853),
+      sD = FD(66278);
+
+    function UD(DD, JD, FD, kD) {
+      let [sD, UD, xD] = DD;
+      return [{
+        timeFraction: 0,
+        minColor: [sD, UD, xD, 0]
+      }, {
+        timeFraction: FD,
+        minColor: [sD, UD, xD, JD]
+      }, {
+        timeFraction: kD,
+        minColor: [sD, UD, xD, JD]
+      }, {
+        timeFraction: 1,
+        minColor: [sD, UD, xD, 0]
+      }]
+    }
+    const xD = [8, 12],
+      dD = .3,
+      uD = {
+        box: {
+          half: 20,
+          low: -2,
+          high: 16
+        },
+        desktop: {
+          capacity: 900,
+          perS: 80
+        },
+        touch: {
+          capacity: 360,
+          perS: 34
+        },
+        particles: {
+          texture: {
+            kind: "smokePuff"
+          },
+          minLifeTime: xD[0] / sD.c,
+          maxLifeTime: xD[1] / sD.c,
+          minEmitPower: 1.1 * sD.c * .8,
+          maxEmitPower: 1.1 * sD.c * 1.2,
+          minSize: .05,
+          maxSize: .13,
+          gravity: [0, 0, 0],
+          dir1: [-.3, -1, -.3],
+          dir2: [dD, -1, dD],
+          colorGradients: UD([245, 250, 255], .9, .12, .85),
+          blendMode: kD.e.Standard
+        },
+        prefill: !0,
+        roofThickness: 4
+      },
+      pD = [.9, 1.2],
+      zD = [.04, .1],
+      jD = {
+        box: {
+          half: 16,
+          low: -2,
+          high: 14
+        },
+        desktop: {
+          capacity: 1200,
+          perS: 900
+        },
+        touch: {
+          capacity: 480,
+          perS: 360
+        },
+        particles: {
+          texture: "square_particle",
+          minLifeTime: pD[0] / sD.c,
+          maxLifeTime: pD[1] / sD.c,
+          minEmitPower: 14 * sD.c * .9,
+          maxEmitPower: 14 * sD.c * 1.1,
+          minSize: .04,
+          maxSize: .07,
+          gravity: [0, 0, 0],
+          dir1: [zD[0], -1, zD[0]],
+          dir2: [zD[1], -1, zD[1]],
+          colorGradients: UD([190, 210, 235], .6, .08, .9),
+          blendMode: kD.e.Standard
+        },
+        prefill: !1,
+        roofThickness: 1
+      }
+  },
+  41707: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => sD,
+      e: () => UD
+    });
+    var kD = FD(66);
+    class sD {
+      constructor() {
+        this.value = null, this.listeners = new Set
+      }
+      set(DD) {
+        if (DD !== this.value) {
+          this.value = DD;
+          for (const DD of this.listeners) DD()
+        }
+      }
+      claim(DD) {
+        return this.set(DD), () => {
+          this.value === DD && this.set(null)
+        }
+      }
+      get() {
+        return this.value
+      }
+      subscribe(DD) {
+        return this.listeners.add(DD), () => {
+          this.listeners.delete(DD)
+        }
+      }
+    }
+
+    function UD(DD) {
+      const [JD, FD] = (0, kD.useState)((() => DD.get()));
+      return (0, kD.useEffect)((() => (FD(DD.get()), DD.subscribe((() => {
+        FD(DD.get())
+      })))), [DD]), JD
+    }
+  }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

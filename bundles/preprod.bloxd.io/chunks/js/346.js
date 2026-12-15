@@ -1,209 +1,279 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  44598: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      LegacyShaderPackCategory: () => Lp
+  44158: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => tD,
+      h: () => uD,
+      l: () => zD
     });
-    var Zp = gp(64),
-      Tp = gp(1954),
-      zp = gp(1521),
-      Op = gp(106),
-      Dp = gp(9287),
-      ap = gp(1064),
-      Bp = gp(5604),
-      Ip = gp(9314),
-      lp = gp(9303),
-      bp = gp(5617),
-      jp = gp(9309),
-      qp = gp(5626),
-      Cp = gp(9224),
-      ip = gp(9338),
-      Up = gp(43462),
-      rp = gp(9278),
-      dp = gp(43477),
-      Vp = gp(43469),
-      vp = gp(43481),
-      Sp = gp(1981),
-      Rp = gp(1144),
-      Fp = gp(43483),
-      Ap = gp(38069),
-      yp = gp(1620);
-    const sp = {
-      none: "settings.shader_pack_preset.none",
-      low: "settings.shader_pack_preset.low",
-      high: "settings.shader_pack_preset.high",
-      ultra: "settings.shader_pack_preset.ultra",
-      custom: "settings.shader_pack_preset.custom"
+    var kD = FD(2719),
+      sD = FD(1573),
+      UD = FD(43852),
+      xD = FD(43855),
+      dD = FD(43873);
+    const uD = new class {
+      constructor() {
+        this.members = new Map
+      }
+      apply(DD) {
+        const JD = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const kD of DD.kF) {
+          let DD = this.members.get(kD.sF);
+          if (DD || (DD = {
+              name: null,
+              settings: {}
+            }, this.members.set(kD.sF, DD), JD.added.push(kD.sF)), null !== kD.UF && (DD.name = kD.UF), null !== kD.xF || kD.dF.length > 0) {
+            const FD = null === kD.xF ? {} : JSON.parse(kD.xF);
+            Object.assign(DD.settings, FD);
+            for (const JD of kD.dF) delete DD.settings[JD], FD[JD] = void 0;
+            JD.settingChanges.push({
+              playerId: kD.sF,
+              settings: FD
+            })
+          }
+        }
+        for (const kD of DD.uF) {
+          const DD = this.members.get(kD);
+          var FD;
+          if (DD) this.members.delete(kD), JD.removed.push({
+            playerId: kD,
+            name: null !== (FD = DD.name) && void 0 !== FD ? FD : void 0
+          })
+        }
+        return JD
+      }
+      has(DD) {
+        return this.members.has(DD)
+      }
+      ids() {
+        return [...this.members.keys()]
+      }
+      getName(DD) {
+        var JD, FD;
+        return null !== (JD = null === (FD = this.members.get(DD)) || void 0 === FD ? void 0 : FD.name) && void 0 !== JD ? JD : void 0
+      }
+      getSettings(DD) {
+        var JD;
+        return null === (JD = this.members.get(DD)) || void 0 === JD ? void 0 : JD.settings
+      }
+      getSetting(DD, JD) {
+        var FD;
+        return null === (FD = this.members.get(DD)) || void 0 === FD ? void 0 : FD.settings[JD]
+      }
+      clear() {
+        this.members.clear()
+      }
     };
+    let pD = {};
 
-    function Jp(pp) {
-      return null !== pp && void 0 === pp.preset ? pp : null
+    function zD(DD) {
+      return pD[DD]
+    }
+    const jD = new sD.c;
+
+    function tD(DD) {
+      return jD.add(DD)
     }
 
-    function Lp(pp) {
-      var op;
-      let {
-        setApplySettingsCallback: gp
-      } = pp;
-      const {
-        t: Lp
-      } = (0, zp.D)(), kp = (0, dp.c)(), [Mp, np] = (0, Zp.useState)(null), [Xp, mp] = (0, Zp.useState)(null), [Wp, cp] = (0, Zp.useState)(null), [Gp, wp] = (0, Zp.useState)(null), [Pp] = (0, Zp.useState)(ap.m), [Hp, Yp] = (0, Zp.useState)(!1), [xp, Qp] = (0, Zp.useState)(!0), [Ep, hp] = (0, Zp.useState)(!1), tp = (0, Rp.c)(), [ep, fp] = (0, Zp.useState)(null), {
-        loading: Kp,
-        error: Np,
-        setError: po,
-        onFiles: oo
-      } = (0, rp.f)((async pp => {
-        const op = await (0, Dp.loadPageShaderPackCompiler)();
-        if (!op) return void po(Lp("shaderPack:compilerUnavailable"));
-        cp(op);
-        const gp = (0, Ip.toStoredShaderPack)(pp, await (0, lp.f)(op, pp.files));
-        (0, qp.noteShaderPackChosen)(), await (0, Ip.saveShaderPack)(gp, op) ? (mp(null), np(gp), go(Mp, gp, op)) : po(Lp("shaderPack:saveFailed"))
-      }));
-
-      function go(pp, op, Zp) {
-        (0, Vp.h)(pp, op, (0, Bp.e)(), Zp) && ((0, Bp.g)(), gp((() => ip.m)))
-      }
-      async function Zo(pp, op) {
-        Qp(!0), fp(pp), po(null), (0, qp.noteShaderPackChosen)();
-        try {
-          await op()
-        } catch (gp) {
-          console.error("Failed to change the shader pack", gp), po(Lp("shaderPack:unexpectedError"))
-        } finally {
-          Qp(!1), fp(null)
+    function eD(DD) {
+      jD.callEach(DD, "a roster listener")
+    }(0, dD.l)(UD.bb, (DD => {
+      const JD = (0, xD.d)(UD.bb, DD);
+      if (void 0 === JD) return;
+      const FD = JD.kF.some((DD => {
+          let {
+            sF: JD,
+            UF: FD
+          } = DD;
+          return null !== FD && uD.has(JD) && uD.getName(JD) !== FD
+        })),
+        {
+          added: sD,
+          removed: dD,
+          settingChanges: pD
+        } = uD.apply(JD),
+        zD = new Set;
+      for (const kD of pD)
+        for (const DD in kD.settings) zD.add(DD);
+      const jD = FD || sD.length > 0 || dD.length > 0;
+      (jD || zD.has("hideNameSeed")) && function() {
+        const DD = new Map;
+        for (const JD of uD.ids()) {
+          const FD = uD.getName(JD),
+            kD = uD.getSetting(JD, "hideNameSeed");
+          void 0 !== FD && void 0 !== kD && null !== kD && DD.set(FD, kD)
         }
-      }(0, Zp.useEffect)((() => {
-        let pp = !1;
-        return async function() {
-          const op = (0, Op.hasUsableWebGpuAdapter)(),
-            [gp, Zp] = await Promise.all([(0, bp.c)(), (0, Ip.loadOwnShaderPack)()]);
-          if (pp) return;
-          np(gp), mp(Zp), hp(!0), Qp(!1);
-          const Tp = null !== gp ? (0, Dp.loadPageShaderPackCompiler)() : null,
-            zp = await op;
-          if (pp) return;
-          wp(zp), zp || (0, Ap.d)().then((op => {
-            pp || Yp(op)
-          }));
-          const ap = await Tp;
-          if (pp) return;
-          if (cp(ap), null === gp || null === ap) return;
-          const Bp = await (0, jp.withCurrentPreset)(gp, ap),
-            qp = zp && !(0, Rp.c)() && (0, Ip.shaderPackNeedsCheck)(Bp, ap) ? await (0, lp.e)(Bp, ap) : Bp;
-          pp || qp === gp || np((pp => pp === gp ? qp : pp))
-        }().catch((op => {
-          console.error("Failed to load the stored shader pack", op), pp || po(Lp("shaderPack:unexpectedError"))
-        })).finally((() => {
-          pp || (Qp(!1), hp(!1))
-        })), () => {
-          pp = !0
-        }
-      }), []);
-      const To = null !== ep && void 0 !== ep ? ep : xp ? null : (0, Vp.j)(Mp),
-        zo = Jp(Mp),
-        Oo = null !== zo && void 0 !== zo ? zo : Xp,
-        Do = {
-          checking: Ep,
-          webGpuUsable: Gp,
-          changePending: (0, Bp.e)(),
-          compiler: Wp,
-          t: Lp
-        };
-      return (0, yp.jsxs)("div", {
-        className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, yp.jsx)("div", {
-          className: "ShaderPackIntro",
-          children: Lp("shaderPack:intro")
-        }), (0, yp.jsx)(Up.d, {
-          value: To,
-          onChange: function(pp) {
-            const op = (0, Vp.j)(Mp);
-            pp !== op && ("custom" === pp && null === Xp || (0, Sp.reportAnalyticsClick)({
-              id: sp[pp],
-              value: op
-            }), "custom" !== pp ? function(pp) {
-              Zo(pp, (async () => {
-                let op = Wp,
-                  gp = null;
-                if ("none" !== pp) {
-                  if (op = await (0, Dp.loadPageShaderPackCompiler)(), !op) return void po(Lp("shaderPack:compilerUnavailable"));
-                  cp(op);
-                  const Zp = await (0, jp.loadShaderPackPreset)(pp);
-                  gp = (0, jp.toStoredPreset)(Zp, await (0, lp.f)(op, Zp.files, pp), pp)
-                }
-                if (!await (0, Ip.switchShaderPack)(gp, op)) return void po(Lp("shaderPack:saveFailed"));
-                "low" === pp && (0, qp.noteLowPresetChosen)();
-                const Zp = Jp(Mp);
-                null !== Zp && mp(Zp), np(gp), go(tp ? null : Mp, gp, op)
-              }))
-            }(pp) : null !== Xp ? Zo("custom", (async () => {
-              const pp = null !== Wp && void 0 !== Wp ? Wp : await (0, Dp.loadPageShaderPackCompiler)();
-              cp(pp);
-              const op = await (0, Ip.restoreOwnShaderPack)(pp);
-              if (null !== op) {
-                if (mp(null), np(op), go(Mp, op, pp), Gp && null !== pp && (0, Ip.shaderPackNeedsCheck)(op, pp)) {
-                  hp(!0);
-                  try {
-                    const gp = await (0, lp.e)(op, pp);
-                    np((pp => pp === op ? gp : pp))
-                  } finally {
-                    hp(!1)
-                  }
-                }
-              } else po(Lp("shaderPack:saveFailed"))
-            })) : kp(Cp.Q))
-          },
-          busy: xp || Kp,
-          presetsDisabled: Ep || !0 !== Gp,
-          onlyNone: tp,
-          ownPackName: null !== (op = null === Oo || void 0 === Oo ? void 0 : Oo.manifest.name) && void 0 !== op ? op : null,
-          t: Lp
-        }), tp ? (0, yp.jsx)("div", {
-          className: "SettingsBoxWarning",
-          children: Lp(null !== Mp ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === Gp && (0, yp.jsx)("div", {
-          className: "SettingsBoxWarning",
-          children: Lp(Pp ? "shaderPack:needsWebGpuDisabledUntilRestart" : Hp ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== Np && (0, yp.jsxs)("div", {
-          className: "ShaderPackCategoryError",
-          children: [Lp("general:error"), ": ", Np]
-        }), (0, jp.isShaderPackPreset)(To) && !tp && (0, yp.jsx)("div", {
-          className: "SettingBox ShaderPackSummary",
-          children: (null === Mp || void 0 === Mp ? void 0 : Mp.preset) === To && null === ep ? (0, yp.jsx)(vp.b, {
-            stored: Mp,
-            ...Do
-          }) : (0, yp.jsx)("div", {
-            className: "ShaderPackStatus",
-            children: Lp("shaderPack:statusChecking")
-          })
-        }), (0, yp.jsx)(dp.b, {
-          to: Cp.Q,
-          className: "ShaderPackBrowseLink",
-          children: (0, yp.jsx)(Tp.m, {
-            className: "ShaderPackBrowseButton",
-            children: Lp("shaderPackListing:browse")
-          })
-        }), Oo && (0, yp.jsx)(Fp.b, {
-          pack: Oo,
-          keptAside: null === zo,
-          removeDisabled: xp || Kp,
-          BX: function() {
-            return Zo(null, (async () => {
-              if (null === Jp(Mp)) return await (0, Ip.forgetOwnShaderPack)(), void mp(null);
-              await (0, Ip.removeShaderPack)(), np(null), go(tp ? null : Mp, null, Wp)
-            }))
-          },
-          paused: tp,
-          ...Do
-        }), (0, yp.jsx)(rp.d, {
-          busy: xp || Kp || Ep,
-          disabled: xp || Kp || Ep || !0 !== Gp || tp,
-          onFiles: oo
-        })]
+        kD.b.replaceAll(DD)
+      }(), eD({
+        kind: "roster",
+        members: jD,
+        settings: zD
       })
+    })), (0, dD.l)(UD.Q, (DD => {
+      const JD = (0, xD.d)(UD.Q, DD);
+      if (void 0 !== JD) {
+        for (const {
+            GD: DD,
+            BD: FD,
+            LD: kD
+          }
+          of JD) pD[DD] = {
+          ...pD[DD],
+          [FD]: kD
+        };
+        eD({
+          kind: "cosmetics",
+          updates: JD
+        })
+      }
+    })), (0, dD.f)((() => {
+      uD.clear(), pD = {}, kD.b.clear(), eD({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, dD.i)((() => {
+      uD.clear(), eD({
+        kind: "reset",
+        resume: !0
+      })
+    }))
+  },
+  56485: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      packetTapSource: () => tD
+    });
+    var kD = FD(2742),
+      sD = FD(43822),
+      UD = FD(7532),
+      xD = FD(44158),
+      dD = FD(41551),
+      uD = FD(18),
+      pD = (FD(1725), FD(42108), FD(7543));
+
+    function zD(DD) {
+      const JD = DD.host(),
+        FD = [],
+        kD = [NaN, NaN, NaN];
+      let UD = Number.MAX_SAFE_INTEGER,
+        xD = !1;
+      if (null !== JD && void 0 !== JD && JD.isCoreRunning)
+        if (JD.api.readPosition(JD.api.localId, kD)) {
+          xD = JD.chunks.isLoaded(kD[0], kD[1], kD[2]);
+          const DD = JD.api.apiView;
+          UD = Math.max(Math.abs(sD.y.localVel(DD, 0, 0)), Math.abs(sD.y.localVel(DD, 0, 1)), Math.abs(sD.y.localVel(DD, 0, 2))), xD || FD.push("the player's chunk isn't stored")
+        } else FD.push("the local player hasn't spawned");
+      else FD.push("no game session");
+      const dD = DD.header();
+      let zD = !0;
+      if (DD.rendererBound()) {
+        var jD, tD;
+        const DD = null !== (jD = null === dD || void 0 === dD ? void 0 : dD.firstView) && void 0 !== jD ? jD : pD.fb.NotYet,
+          JD = null !== (tD = null === dD || void 0 === dD ? void 0 : dD.renderPending) && void 0 !== tD ? tD : 0;
+        DD === pD.fb.NotYet && (zD = !1, FD.push("the first view hasn't drawn")), 0 !== JD && (zD = !1, FD.push(`${JD} renderer jobs pending`))
+      }
+      const eD = xD ? 0 : 1;
+      return {
+        gameState: uD.e.get("gameState"),
+        playerChunkReady: xD,
+        pendingChunks: eD,
+        pendingByQueue: {
+          playerChunk: eD
+        },
+        sceneReady: zD,
+        notReady: FD,
+        playerPosition: kD,
+        playerSpeed: UD
+      }
+    }
+    const jD = [
+      [0, 0, 0],
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 1, 0],
+      [0, -1, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function tD(DD) {
+      const JD = () => {
+          const DD = (0, dD.h)();
+          return null !== DD && void 0 !== DD && DD.isCoreRunning ? DD : null
+        },
+        FD = [0, 0, 0];
+      return {
+        loadState: () => {
+          const FD = zD({
+              host: dD.h,
+              ...DD
+            }),
+            kD = JD(),
+            [UD, xD, uD] = FD.playerPosition;
+          let pD = 0;
+          if (kD && Number.isFinite(UD) && Number.isFinite(xD) && Number.isFinite(uD))
+            for (const [DD, JD, dD] of jD) kD.chunks.isLoaded(UD + DD * sD.L, xD + JD * sD.L, uD + dD * sD.L) || pD++;
+          else pD = 1;
+          return {
+            ...FD,
+            pendingChunks: pD,
+            pendingByQueue: {
+              ...FD.pendingByQueue,
+              toRequest: pD,
+              pending: 0
+            }
+          }
+        },
+        ticksRun: () => {
+          var JD, FD;
+          return null !== (JD = null === (FD = DD.header()) || void 0 === FD ? void 0 : FD.tickIndex) && void 0 !== JD ? JD : null
+        },
+        pose: () => {
+          const DD = JD();
+          if (null === DD || void 0 === DD || !DD.api.readPosition(DD.api.localId, FD)) return null;
+          const kD = DD.api.apiView;
+          return {
+            p: [FD[0], FD[1], FD[2]],
+            h: sD.y.heading(kD, 0),
+            pi: sD.y.pitch(kD, 0)
+          }
+        },
+        eye: () => {
+          const DD = JD();
+          if (!DD) return null;
+          const FD = DD.api.apiView;
+          return [sD.y.KJD(FD, 0, 0), sD.y.KJD(FD, 0, 1), sD.y.KJD(FD, 0, 2)]
+        },
+        look: DD => {
+          const FD = JD();
+          return !!FD && (FD.clientApi.turnCamera([DD[0], DD[1], DD[2]], 0), !0)
+        },
+        move: DD => {
+          var FD;
+          const kD = JD();
+          return null !== (FD = null === kD || void 0 === kD ? void 0 : kD.padMove(DD.x, DD.y, DD.speed, DD.headingOffset, DD.padBits, 0)) && void 0 !== FD && FD
+        },
+        blockAt: (DD, FD, kD) => {
+          const sD = JD();
+          return sD ? sD.chunks.az(DD, FD, kD) : null
+        },
+        roomPlayers: () => xD.h.ids().length,
+        otherPlayerNames: () => {
+          var DD;
+          const FD = null === (DD = JD()) || void 0 === DD ? void 0 : DD.api.localId;
+          return xD.h.ids().filter((DD => +DD !== FD)).map((DD => xD.h.getName(DD))).filter((DD => !!DD))
+        },
+        clientOption: DD => kD.e.values[DD],
+        onTicks: DD => (0, UD.y)((JD => {
+          JD > 0 && DD()
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

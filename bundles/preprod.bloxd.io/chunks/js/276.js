@@ -1,335 +1,199 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  67839: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      MobPreview: () => lp
+  38128: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      RENDERER_STORAGE_KEY: () => uD,
+      checkShaderPackPreset: () => yD,
+      parseHarnessParams: () => zD,
+      parseShaderPack: () => rD,
+      sceneWithWorldParams: () => LD
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(41209),
-      Dp = gp(38382),
-      ap = gp(41184),
-      Bp = gp(1620);
+    const kD = 72e4,
+      sD = {
+        dawn: 675,
+        sunrise: 697.5,
+        day: 0,
+        midday: 195,
+        afternoon: 195,
+        evening: 390,
+        sunset: 412.5,
+        dusk: 390,
+        night: 435,
+        midnight: 555
+      };
 
-    function Ip(pp) {
-      return Dp.j.openMob(pp)
-    }
-    const lp = (0, Zp.memo)((function(pp) {
-      let {
-        mobType: op,
-        variation: gp = null,
-        animation: Tp = ap.i,
-        className: Dp
-      } = pp;
-      const lp = (0, Zp.useRef)(null),
-        bp = (0, Zp.useMemo)((() => ({
-          mobType: op,
-          variation: gp,
-          animation: Tp
-        })), [op, gp, Tp]);
-      return (0, Op.e)(lp, Ip, bp), (0, Bp.jsx)("div", {
-        className: zp()("MobPreview", Dp),
-        ref: lp
-      })
-    }))
-  },
-  41209: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp
-    });
-    var Zp = gp(64),
-      Tp = gp(5545);
-
-    function zp(pp, op, gp) {
-      const zp = (0, Zp.useRef)(null),
-        {
-          width: Op,
-          height: Dp
-        } = (0, Tp.c)(pp);
-      (0, Zp.useEffect)((() => {
-        const gp = op(pp.current);
-        return zp.current = gp, () => {
-          gp.close(), zp.current = null
-        }
-      }), [pp, op]), (0, Zp.useEffect)((() => {
-        Op <= 0 || Dp <= 0 || zp.current.resize(Op, Dp)
-      }), [Op, Dp]), (0, Zp.useEffect)((() => {
-        zp.current.show(gp)
-      }), [gp])
-    }
-  },
-  41184: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => bp,
-      e: () => lp,
-      i: () => ap
-    });
-    var Zp = gp(41198),
-      Tp = gp(41189);
-
-    function zp(pp, op) {
-      let [gp, Zp, Tp] = pp;
-      return [0, .5, 1].map((pp => ({
-        timeFraction: pp,
-        rotation: {
-          oO: "catmull-rom-spline",
-          point: [gp, Zp, Tp + (.5 === pp ? op : 0)]
-        }
-      })))
+    function UD(DD) {
+      if (null === DD) return null;
+      const JD = DD.trim().toLowerCase();
+      if (Object.hasOwn(sD, JD)) return sD[JD];
+      const FD = Number(JD);
+      if ("" === JD || !Number.isFinite(FD)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(sD).join(", ")}, got "${DD}"`);
+      const UD = kD / 1e3;
+      return (FD % UD + UD) % UD
     }
 
-    function Op(pp, op, gp) {
-      return {
-        ez: 3200,
-        loop: !0,
-        Kz: {
-          Root: {
-            timeline: [0, .5, 1].map((pp => ({
-              timeFraction: pp,
-              position: {
-                oO: "catmull-rom-spline",
-                point: [0, .5 === pp ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((pp => ({
-              timeFraction: pp,
-              rotation: {
-                oO: "catmull-rom-spline",
-                point: [0, .25 === pp ? .12 : .75 === pp ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: zp(pp, gp)
-          },
-          ArmRightMesh: {
-            timeline: zp(op, -gp)
+    function xD(DD) {
+      const JD = DD.get("skyTimePerFrame");
+      if (null === JD) return null;
+      const FD = Number(JD);
+      if ("" === JD || !Number.isFinite(FD) || FD <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${JD}"`);
+      if (!DD.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (DD.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return FD
+    }
+    var dD = FD(5555);
+    const uD = "bloxdRenderer";
+
+    function pD(DD) {
+      return "babylon" !== DD
+    }
+
+    function zD(DD) {
+      var JD, FD, kD, sD, dD, zD;
+      const yD = new URLSearchParams(DD);
+      if (yD.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const hD = yD.get("renderer"),
+        GD = null !== hD && void 0 !== hD ? hD : "babylon";
+      if ("babylon" !== GD && "lite" !== GD) throw new Error(`Unknown renderer "${GD}" - use babylon or lite`);
+      const BD = null !== (JD = yD.get("backend")) && void 0 !== JD ? JD : pD(GD) ? "webgpu" : "webgl";
+      if ("webgl" !== BD && "webgpu" !== BD) throw new Error(`Unknown backend "${BD}" - use webgl or webgpu`);
+      if (pD(GD) && "webgpu" !== BD) throw new Error(`renderer=${GD} is WebGPU only: drop backend=${BD} or use backend=webgpu`);
+      if ("babylon" === GD && "webgl" !== BD) throw new Error(`Babylon draws only on WebGL: drop backend=${BD}, or use renderer=lite for WebGPU`);
+      const LD = {};
+      for (const [UD, xD] of yD)
+        if (UD.startsWith("ls.")) {
+          if (UD.slice(3) === uD) throw new Error(`ls.${uD} is not allowed: use renderer=babylon|lite`);
+          try {
+            LD[UD.slice(3)] = JSON.parse(xD)
+          } catch {
+            LD[UD.slice(3)] = xD
           }
-        }
+        } return {
+        OF: null !== (FD = yD.get("OF")) && void 0 !== FD ? FD : "smoke",
+        backend: BD,
+        renderer: GD,
+        width: SD(yD.get("w")),
+        height: SD(yD.get("h")),
+        EY: qD(yD.get("aa")),
+        freeRun: null !== (kD = qD(yD.get("freeRun"))) && void 0 !== kD && kD,
+        rigOverlay: null !== (sD = qD(yD.get("rigOverlay"))) && void 0 !== sD && sD,
+        meshWorkers: null !== (dD = SD(yD.get("meshWorkers"))) && void 0 !== dD ? dD : 1,
+        worldSeed: yD.get("worldSeed"),
+        worldCenter: fD(yD.get("worldCenter")),
+        worldDistance: nD(yD.get("worldDistance")),
+        storageOverrides: LD,
+        Ct: rD(yD),
+        packSeconds: tD(yD, "packSeconds", GD),
+        packSecondsPerFrame: eD(yD, GD),
+        sunDegreesPerFrame: jD(yD.get("sunDegreesPerFrame")),
+        skyTime: UD(yD.get("skyTime")),
+        skyTimePerFrame: xD(yD),
+        skyCellsBench: null !== (zD = qD(yD.get("skyCellsBench"))) && void 0 !== zD && zD
       }
     }
-    const Dp = Op([0, 0, 0], [0, 0, 0], .07),
-      ap = (0, Tp.d)((0, Zp.h)(Dp), "mobIdle"),
-      Bp = Op([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Ip = Op([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      lp = (0, Tp.d)((0, Zp.h)(Bp), "gunReady"),
-      bp = (0, Tp.d)((0, Zp.h)(Ip), "gunAimed")
-  },
-  38399: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
-    });
-    const Zp = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      Tp = {
-        ...Zp,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      zp = {
-        player: Zp,
-        store: Tp,
-        showcase: {
-          ...Tp,
-          target: [0, 1.9, 0]
-        }
-      }
-  },
-  38390: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      f: () => Bp
-    });
-    var Zp = gp(2073),
-      Tp = gp(38399);
 
-    function zp(pp) {
-      var op;
+    function jD(DD) {
+      if (null === DD) return null;
+      const JD = Number(DD);
+      if ("" === DD || !Number.isFinite(JD) || JD <= 0 || JD > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${DD}"`);
+      return JD
+    }
+
+    function tD(DD, JD, FD) {
+      const kD = DD.get(JD);
+      if (null === kD) return null;
+      if ("lite" !== FD) throw new Error(`${JD}= needs renderer=lite: shader packs run on Lite only`);
+      const sD = Number(kD);
+      if ("" === kD || !Number.isFinite(sD) || sD < 0) throw new Error(`Expected ${JD}= in seconds, 0 or more, got "${kD}"`);
+      return sD
+    }
+
+    function eD(DD, JD) {
+      const FD = tD(DD, "packSecondsPerFrame", JD);
+      if (null !== FD && !DD.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return FD
+    }
+
+    function yD(DD) {
+      if (!DD.has("shaderPackPreset")) return;
+      if (null === (0, dD.g)(DD)) throw new Error(`Unknown shaderPackPreset "${DD.get("shaderPackPreset")}" - use ${dD.b.join(", ")}`);
+      const JD = hD(DD);
+      if (DD.has("shaderPackUrl") || void 0 !== JD) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === JD ? "shaderPackUrl=" : `variants=${JD.trim()}`))
+    }
+
+    function hD(DD) {
+      var JD;
+      return (null !== (JD = DD.get("variants")) && void 0 !== JD ? JD : "").split(",").find((DD => DD.trim().startsWith("liteShaderPack")))
+    }
+
+    function rD(DD) {
+      var JD;
+      const FD = DD.get("shaderPackUrl"),
+        kD = null !== (JD = DD.get("shaderPackMode")) && void 0 !== JD ? JD : "strict";
+      if (null === FD) {
+        if (DD.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+        return null
+      }
+      if ("lite" !== DD.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(DD) {
+          return "strict" === DD || "allow" === DD
+        }(kD)) throw new Error(`Unknown shaderPackMode "${kD}" - use strict or allow`);
+      const sD = hD(DD);
+      if (void 0 !== sD) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${sD.trim()}`);
       return {
-        ...Tp.c.store,
-        yaw: Tp.c.store.yaw + (null !== (op = Zp.d[pp].previewYaw) && void 0 !== op ? op : 0)
+        url: FD,
+        mode: kD
       }
     }
+    const GD = [2, 10],
+      BD = [2, 3];
 
-    function Op(pp, op) {
-      pp instanceof Promise ? pp.then(op).catch((pp => {
-        console.error("Couldn't open the preview", pp)
-      })) : op(pp)
-    }
-    class Dp {
-      constructor(pp) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Op(pp, (pp => {
-          this.closed ? pp.close() : (this.opened = pp, null !== this.size && pp.resize(this.size.width, this.size.height), null !== this.view && pp.show(this.view))
-        }))
+    function LD(DD, JD) {
+      var FD, kD, sD, UD;
+      const xD = JD.worldDistance;
+      if (null !== xD) {
+        if ("worldgen" !== DD.Rj.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${DD.name}'s world is ${DD.Rj.type}`);
+        const [JD, FD] = xD, [kD, sD] = GD, [UD, dD] = BD;
+        if (JD < kD || JD > sD || FD < UD || FD > dD) throw new Error(`worldDistance=${JD},${FD} is outside the client's clamp (horizontal ${kD}-${sD}, vertical ${UD}-${dD})`)
       }
-      show(pp) {
-        var op;
-        this.view = pp, null === (op = this.opened) || void 0 === op || op.show(pp)
-      }
-      resize(pp, op) {
-        var gp;
-        this.size = {
-          width: pp,
-          height: op
-        }, null === (gp = this.opened) || void 0 === gp || gp.resize(pp, op)
-      }
-      close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
-      }
-    }
-    class ap {
-      constructor(pp) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(pp).then((pp => pp.ready)), Op(pp, (pp => {
-          if (this.closed) pp.close();
-          else {
-            this.opened = pp, null !== this.size && pp.resize(...this.size);
-            for (const [op, gp] of this.cosmetics) pp.setCosmetic(op, gp);
-            null !== this.armour && pp.setArmour(this.armour), this.still && pp.setStill(!0), this.parked && pp.setParked(!0)
-          }
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var pp, op;
-        return null !== (pp = null === (op = this.opened) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
-      }
-      setCosmetic(pp, op) {
-        var gp;
-        this.cosmetics.set(pp, op), null === (gp = this.opened) || void 0 === gp || gp.setCosmetic(pp, op)
-      }
-      setNametag(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setNametag(pp)
-      }
-      playEmote(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.playEmote(pp)
-      }
-      setArmour(pp) {
-        var op;
-        this.armour = pp, null === (op = this.opened) || void 0 === op || op.setArmour(pp)
-      }
-      setParked(pp) {
-        var op;
-        this.parked = pp, null === (op = this.opened) || void 0 === op || op.setParked(pp)
-      }
-      setStill(pp) {
-        var op;
-        this.still = pp, null === (op = this.opened) || void 0 === op || op.setStill(pp)
-      }
-      setOrbit(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setOrbit(pp)
-      }
-      resetCamera() {
-        var pp;
-        null === (pp = this.opened) || void 0 === pp || pp.resetCamera()
-      }
-      setZoom(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setZoom(pp)
-      }
-      async untilDrawn(pp) {
-        var op;
-        await this.ready, await (null === (op = this.opened) || void 0 === op ? void 0 : op.untilDrawn(pp))
-      }
-      resize() {
-        for (var pp, op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
-        this.size = gp, null === (pp = this.opened) || void 0 === pp || pp.resize(...gp)
-      }
-      close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
-      }
-    }
-    const Bp = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(pp) {
-        this.host = pp
-      }
-      setDefaultHost(pp) {
-        this.makeDefault = pp
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
+      return "worldgen" !== DD.Rj.type || null === JD.worldSeed && null === JD.worldCenter && null === xD ? DD : {
+        ...DD,
+        Rj: {
+          ...DD.Rj,
+          seed: null !== (FD = JD.worldSeed) && void 0 !== FD ? FD : DD.Rj.seed,
+          center: null !== (kD = JD.worldCenter) && void 0 !== kD ? kD : DD.Rj.center,
+          horizontalDistance: null !== (sD = null === xD || void 0 === xD ? void 0 : xD[0]) && void 0 !== sD ? sD : DD.Rj.horizontalDistance,
+          verticalDistance: null !== (UD = null === xD || void 0 === xD ? void 0 : xD[1]) && void 0 !== UD ? UD : DD.Rj.verticalDistance
         }
-        return this.host
-      }
-      openMob(pp) {
-        return new Dp(this.current().openMob(pp))
-      }
-      openPet(pp) {
-        return new Dp(this.current().openPet(pp))
-      }
-      openMobLineup(pp) {
-        return new Dp(this.current().openMobLineup(pp))
-      }
-      client() {
-        return this.current().client
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(pp, op) {
-        return new ap(this.current().openCharacter(pp, op))
-      }
-    }
-  },
-  38382: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp.d,
-      f: () => Op,
-      j: () => Zp.f
-    });
-    var Zp = gp(38390);
-    class Tp {
-      constructor(pp) {
-        this.load = pp, this.loaded = null, this.loading = null
-      }
-      run(pp) {
-        return null !== this.loaded ? pp(this.loaded) : (this.loading ??= this.load().then((pp => (this.loaded = pp, pp)), (pp => {
-          throw this.loading = null, pp
-        })), this.loading.then(pp))
-      }
-    }
-    class zp {
-      constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(130), gp.e(308), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(298)]).then((() => gp(43549))))), this.characterScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(199), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(308), gp.e(125), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(206)]).then((() => gp(44543)))))
-      }
-      openMob(pp) {
-        return this.mobScene.run((op => op.openMobPreview(pp)))
-      }
-      openPet(pp) {
-        return this.mobScene.run((op => op.openPetPreview(pp)))
-      }
-      openMobLineup(pp) {
-        return this.mobScene.run((op => op.openMobLineupPreview(pp)))
-      }
-      openCharacter(pp, op) {
-        return this.characterScene.run((gp => gp.openCharacterPreview(pp, op)))
       }
     }
 
-    function Op(pp) {
-      return Zp.f.openMobLineup(pp)
+    function SD(DD) {
+      if (null === DD) return null;
+      const JD = Number(DD);
+      if (!Number.isInteger(JD) || JD <= 0) throw new Error(`Expected a positive integer, got "${DD}"`);
+      return JD
     }
-    Zp.f.setDefaultHost((() => new zp))
+
+    function fD(DD) {
+      if (null === DD) return null;
+      const JD = DD.split(",").map(Number);
+      if (3 !== JD.length || JD.some((DD => !Number.isFinite(DD)))) throw new Error(`Expected x,y,z, got "${DD}"`);
+      return [JD[0], JD[1], JD[2]]
+    }
+
+    function nD(DD) {
+      if (null === DD) return null;
+      const JD = DD.split(",").map(Number);
+      if (2 !== JD.length || JD.some((DD => !Number.isInteger(DD) || DD <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${DD}"`);
+      return [JD[0], JD[1]]
+    }
+
+    function qD(DD) {
+      return null === DD || "" === DD ? null : "0" !== DD && "false" !== DD
+    }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

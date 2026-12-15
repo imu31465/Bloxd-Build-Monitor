@@ -1,61 +1,61 @@
-export const id = 73;
-export const ids = [73];
+export const id = 76;
+export const ids = [76];
 export const modules = {
-  55573: (pp, op, gp) => {
-    gp.d(op, {
-      SpawnDebug: () => Dp
+  56472: (DD, JD, FD) => {
+    FD.d(JD, {
+      SpawnDebug: () => dD
     });
-    var Zp = gp(1735);
-    const Tp = 6e4;
+    var kD = FD(1633);
+    const sD = 6e4;
 
-    function zp(pp) {
-      return `${pp[0].toFixed(1)}, ${pp[1].toFixed(1)}, ${pp[2].toFixed(1)}`
+    function UD(DD) {
+      return `${DD[0].toFixed(1)}, ${DD[1].toFixed(1)}, ${DD[2].toFixed(1)}`
     }
 
-    function Op(pp) {
-      return pp ? "stored" : "NOT stored"
+    function xD(DD) {
+      return DD ? "stored" : "NOT stored"
     }
-    class Dp {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-        this.source = pp, this.now = op, this.position = [NaN, NaN, NaN], this.timer = null, this.joinedMs = 0, this.spawnMs = -1
+    class dD {
+      constructor(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
+        this.source = DD, this.now = JD, this.position = [NaN, NaN, NaN], this.timer = null, this.joinedMs = 0, this.spawnMs = -1
       }
       joined() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.now();
-        this.stop(), this.joinedMs = pp, this.spawnMs = -1, this.timer = setInterval((() => {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.now();
+        this.stop(), this.joinedMs = DD, this.spawnMs = -1, this.timer = setInterval((() => {
           this.poll()
         }), 250)
       }
       left() {
-        null !== this.timer && this.spawnMs >= 0 && (0, Zp.l)("spawn", `left ${Math.round(this.now()-this.spawnMs)} ms after spawn, before the chunks were stored`), this.stop()
+        null !== this.timer && this.spawnMs >= 0 && (0, kD.h)("spawn", `left ${Math.round(this.now()-this.spawnMs)} ms after spawn, before the chunks were stored`), this.stop()
       }
       stop() {
         null !== this.timer && (clearInterval(this.timer), this.timer = null)
       }
-      chunks(pp) {
-        return [this.source.chunkLoaded(pp[0], pp[1], pp[2]), this.source.chunkLoaded(pp[0], pp[1] - 1, pp[2])]
+      chunks(DD) {
+        return [this.source.chunkLoaded(DD[0], DD[1], DD[2]), this.source.chunkLoaded(DD[0], DD[1] - 1, DD[2])]
       }
       poll() {
-        const pp = this.now(),
-          op = this.position,
-          gp = this.source.position(op) && Number.isFinite(op[0]) && Number.isFinite(op[1]) && Number.isFinite(op[2]);
+        const DD = this.now(),
+          JD = this.position,
+          FD = this.source.position(JD) && Number.isFinite(JD[0]) && Number.isFinite(JD[1]) && Number.isFinite(JD[2]);
         if (this.spawnMs < 0) {
-          if (gp) {
-            this.spawnMs = pp;
-            const [gp, Tp] = this.chunks(op);
-            (0, Zp.l)("spawn", `spawn at ${zp(op)}, ${Math.round(pp-this.joinedMs)} ms after join: chunk ${Op(gp)}, chunk under ${Op(Tp)}`), gp && Tp && this.stop()
-          } else pp - this.joinedMs >= Tp && ((0, Zp.l)("spawn", "no spawn position 60 s after join"), this.stop());
+          if (FD) {
+            this.spawnMs = DD;
+            const [FD, sD] = this.chunks(JD);
+            (0, kD.h)("spawn", `spawn at ${UD(JD)}, ${Math.round(DD-this.joinedMs)} ms after join: chunk ${xD(FD)}, chunk under ${xD(sD)}`), FD && sD && this.stop()
+          } else DD - this.joinedMs >= sD && ((0, kD.h)("spawn", "no spawn position 60 s after join"), this.stop());
           return
         }
-        const [Dp, ap] = gp ? this.chunks(op) : [!1, !1];
-        if (Dp && ap)(0, Zp.l)("spawn", `chunk and chunk under stored ${Math.round(pp-this.spawnMs)} ms after spawn, at ${zp(op)}`), this.stop();
-        else if (pp - this.spawnMs >= Tp) {
-          const pp = gp ? `at ${zp(op)}: chunk ${Op(Dp)}, chunk under ${Op(ap)}` : "position unknown";
-          (0, Zp.l)("spawn", `chunks still not both stored 60 s after spawn, ${pp}`), this.stop()
+        const [dD, uD] = FD ? this.chunks(JD) : [!1, !1];
+        if (dD && uD)(0, kD.h)("spawn", `chunk and chunk under stored ${Math.round(DD-this.spawnMs)} ms after spawn, at ${UD(JD)}`), this.stop();
+        else if (DD - this.spawnMs >= sD) {
+          const DD = FD ? `at ${UD(JD)}: chunk ${xD(dD)}, chunk under ${xD(uD)}` : "position unknown";
+          (0, kD.h)("spawn", `chunks still not both stored 60 s after spawn, ${DD}`), this.stop()
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var pp = __webpack_require__.u,
-        op = __webpack_require__.e,
-        gp = {},
-        Zp = {};
-      __webpack_require__.u = function(op) {
-        return pp(op) + (gp.hasOwnProperty(op) ? "?" + gp[op] : "")
-      }, __webpack_require__.e = function(Tp) {
-        return op(Tp).catch((function(op) {
-          var zp = Zp.hasOwnProperty(Tp) ? Zp[Tp] : 4;
-          if (zp < 1) {
-            var Op = pp(Tp);
-            if (op.message = "Loading chunk " + Tp + " failed after 4 retries.\n(" + Op + ")", op.request = Op, gp[Tp] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Zp[Tp]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === op.code) {
-              var Dp = __webpack_require__.miniCssF(Tp);
-              op.message = op.message.replace("Loading chunk", "Loading CSS chunk").replace(Op, Dp), op.request = Dp, "function" === typeof reportError ? reportError(op) : console.error(op);
-              var ap = [];
-              return __webpack_require__.f.j(Tp, ap), Promise.all(ap)
+      var DD = __webpack_require__.u,
+        JD = __webpack_require__.e,
+        FD = {},
+        kD = {};
+      __webpack_require__.u = function(JD) {
+        return DD(JD) + (FD.hasOwnProperty(JD) ? "?" + FD[JD] : "")
+      }, __webpack_require__.e = function(sD) {
+        return JD(sD).catch((function(JD) {
+          var UD = kD.hasOwnProperty(sD) ? kD[sD] : 4;
+          if (UD < 1) {
+            var xD = DD(sD);
+            if (JD.message = "Loading chunk " + sD + " failed after 4 retries.\n(" + xD + ")", JD.request = xD, FD[sD] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete kD[sD]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === JD.code) {
+              var dD = __webpack_require__.miniCssF(sD);
+              JD.message = JD.message.replace("Loading chunk", "Loading CSS chunk").replace(xD, dD), JD.request = dD, "function" === typeof reportError ? reportError(JD) : console.error(JD);
+              var uD = [];
+              return __webpack_require__.f.j(sD, uD), Promise.all(uD)
             }
-            throw op
+            throw JD
           }
-          return new Promise((function(pp) {
-            var op = 4 - zp + 1;
+          return new Promise((function(DD) {
+            var JD = 4 - UD + 1;
             setTimeout((function() {
-              var op = "cache-bust=" + Date.now();
-              gp[Tp] = op, Zp[Tp] = zp - 1, pp(__webpack_require__.e(Tp))
-            }), function(pp) {
-              return 500 * Math.pow(2, pp)
-            }(op))
+              var JD = "cache-bust=" + Date.now();
+              FD[sD] = JD, kD[sD] = UD - 1, DD(__webpack_require__.e(sD))
+            }), function(DD) {
+              return 500 * Math.pow(2, DD)
+            }(JD))
           }))
         }))
       }
     }
   })();
-  const pp = Math.SQRT1_2,
-    op = Math.SQRT1_2 / 2,
-    gp = Math.sqrt(3) / 2,
-    Zp = 2 * pp,
-    Tp = 2 * op + gp;
+  const DD = Math.SQRT1_2,
+    JD = Math.SQRT1_2 / 2,
+    FD = Math.sqrt(3) / 2,
+    kD = 2 * DD,
+    sD = 2 * JD + FD;
 
-  function zp(op, gp) {
-    const Zp = gp > 0 ? gp + 1 : 0,
-      zp = .6 * op - gp / pp;
-    return Math.max(0, Math.min(zp, (op - 2 * Zp) / Tp))
+  function UD(JD, FD) {
+    const kD = FD > 0 ? FD + 1 : 0,
+      UD = .6 * JD - FD / DD;
+    return Math.max(0, Math.min(UD, (JD - 2 * kD) / sD))
   }
-  const Op = [15, 15, 15],
-    Dp = {
+  const xD = [15, 15, 15],
+    dD = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function ap(pp, op, gp, Op) {
+  function uD(DD, JD, FD, xD) {
     const {
-      vertices: Dp,
-      uvs: ap,
-      indices: Bp,
-      shades: Ip
-    } = pp, bp = function(pp, op) {
-      const gp = zp(pp, op),
-        Op = Zp * gp,
-        Dp = Tp * gp;
+      vertices: dD,
+      uvs: uD,
+      indices: pD,
+      shades: zD
+    } = DD, tD = function(DD, JD) {
+      const FD = UD(DD, JD),
+        xD = kD * FD,
+        dD = sD * FD;
       return {
-        left: (pp - Op) / 2,
-        top: (pp - Dp) / 2,
-        width: Op,
-        height: Dp
+        left: (DD - xD) / 2,
+        top: (DD - dD) / 2,
+        width: xD,
+        height: dD
       }
-    }(gp, Op), jp = new Float32Array(Dp.length);
-    for (let Zp = 0; Zp < Dp.length; Zp += 3) jp[Zp] = bp.left + Dp[Zp] * bp.width, jp[Zp + 1] = bp.top + Dp[Zp + 1] * bp.height, jp[Zp + 2] = Dp[Zp + 2];
-    const qp = new Float32Array(gp * gp).fill(-1 / 0),
-      Cp = new Uint8ClampedArray(gp * gp * 4),
-      ip = 255 * pp.alphaCutoff;
-    for (let Zp = 0; Zp < Bp.length; Zp += 3) {
-      const [pp, Tp, zp] = [Bp[Zp], Bp[Zp + 1], Bp[Zp + 2]], [Op, Dp, lp] = [3 * pp, 3 * Tp, 3 * zp], [bp, Up, rp, dp, Vp, vp] = [jp[Op], jp[Op + 1], jp[Dp], jp[Dp + 1], jp[lp], jp[lp + 1]], Sp = (rp - bp) * (vp - Up) - (Vp - bp) * (dp - Up);
-      if (Math.abs(Sp) < 1e-9) continue;
-      const Rp = Ip[Zp / 3],
-        [Fp, Ap, yp, sp, Jp, Lp] = [ap[2 * pp], ap[2 * pp + 1], ap[2 * Tp], ap[2 * Tp + 1], ap[2 * zp], ap[2 * zp + 1]],
-        kp = Math.max(0, Math.floor(Math.min(bp, rp, Vp))),
-        Mp = Math.min(gp - 1, Math.ceil(Math.max(bp, rp, Vp))),
-        np = Math.max(0, Math.floor(Math.min(Up, dp, vp))),
-        Xp = Math.min(gp - 1, Math.ceil(Math.max(Up, dp, vp)));
-      for (let Zp = np; Zp <= Xp; Zp++)
-        for (let pp = kp; pp <= Mp; pp++) {
-          const [Tp, zp] = [pp + .5, Zp + .5], ap = ((Tp - bp) * (vp - Up) - (Vp - bp) * (zp - Up)) / Sp, Bp = ((rp - bp) * (zp - Up) - (Tp - bp) * (dp - Up)) / Sp, Ip = 1 - ap - Bp;
-          if (Ip < 0 || ap < 0 || Bp < 0) continue;
-          const kp = Ip * jp[Op + 2] + ap * jp[Dp + 2] + Bp * jp[lp + 2],
-            Mp = Zp * gp + pp;
-          if (kp <= qp[Mp]) continue;
-          const np = Math.max(0, Math.min(op.width - 1, Math.floor((Ip * Fp + ap * yp + Bp * Jp) * op.width))),
-            Xp = 4 * (Math.max(0, Math.min(op.height - 1, Math.floor((Ip * Ap + ap * sp + Bp * Lp) * op.height))) * op.width + np);
-          op.pixels[Xp + 3] < ip || (qp[Mp] = kp, Cp[4 * Mp] = op.pixels[Xp] * Rp, Cp[4 * Mp + 1] = op.pixels[Xp + 1] * Rp, Cp[4 * Mp + 2] = op.pixels[Xp + 2] * Rp, Cp[4 * Mp + 3] = 255)
+    }(FD, xD), eD = new Float32Array(dD.length);
+    for (let kD = 0; kD < dD.length; kD += 3) eD[kD] = tD.left + dD[kD] * tD.width, eD[kD + 1] = tD.top + dD[kD + 1] * tD.height, eD[kD + 2] = dD[kD + 2];
+    const yD = new Float32Array(FD * FD).fill(-1 / 0),
+      hD = new Uint8ClampedArray(FD * FD * 4),
+      rD = 255 * DD.alphaCutoff;
+    for (let kD = 0; kD < pD.length; kD += 3) {
+      const [DD, sD, UD] = [pD[kD], pD[kD + 1], pD[kD + 2]], [xD, dD, jD] = [3 * DD, 3 * sD, 3 * UD], [tD, GD, BD, LD, SD, fD] = [eD[xD], eD[xD + 1], eD[dD], eD[dD + 1], eD[jD], eD[jD + 1]], nD = (BD - tD) * (fD - GD) - (SD - tD) * (LD - GD);
+      if (Math.abs(nD) < 1e-9) continue;
+      const qD = zD[kD / 3],
+        [ID, cD, CD, ZD, VD, bD] = [uD[2 * DD], uD[2 * DD + 1], uD[2 * sD], uD[2 * sD + 1], uD[2 * UD], uD[2 * UD + 1]],
+        TD = Math.max(0, Math.floor(Math.min(tD, BD, SD))),
+        iD = Math.min(FD - 1, Math.ceil(Math.max(tD, BD, SD))),
+        mD = Math.max(0, Math.floor(Math.min(GD, LD, fD))),
+        KD = Math.min(FD - 1, Math.ceil(Math.max(GD, LD, fD)));
+      for (let kD = mD; kD <= KD; kD++)
+        for (let DD = TD; DD <= iD; DD++) {
+          const [sD, UD] = [DD + .5, kD + .5], uD = ((sD - tD) * (fD - GD) - (SD - tD) * (UD - GD)) / nD, pD = ((BD - tD) * (UD - GD) - (sD - tD) * (LD - GD)) / nD, zD = 1 - uD - pD;
+          if (zD < 0 || uD < 0 || pD < 0) continue;
+          const TD = zD * eD[xD + 2] + uD * eD[dD + 2] + pD * eD[jD + 2],
+            iD = kD * FD + DD;
+          if (TD <= yD[iD]) continue;
+          const mD = Math.max(0, Math.min(JD.width - 1, Math.floor((zD * ID + uD * CD + pD * VD) * JD.width))),
+            KD = 4 * (Math.max(0, Math.min(JD.height - 1, Math.floor((zD * cD + uD * ZD + pD * bD) * JD.height))) * JD.width + mD);
+          JD.pixels[KD + 3] < rD || (yD[iD] = TD, hD[4 * iD] = JD.pixels[KD] * qD, hD[4 * iD + 1] = JD.pixels[KD + 1] * qD, hD[4 * iD + 2] = JD.pixels[KD + 2] * qD, hD[4 * iD + 3] = 255)
         }
     }
-    return lp(Cp, gp, Op), Cp
+    return jD(hD, FD, xD), hD
   }
-  let Bp = NaN,
-    Ip = new Int32Array(0);
+  let pD = NaN,
+    zD = new Int32Array(0);
 
-  function lp(pp, op, gp) {
-    let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : op => 0 !== pp[4 * op + 3];
-    const Tp = new Uint8Array(op * op);
-    for (let Op = 0; Op < op * op; Op++) Tp[Op] = Zp(Op) ? 1 : 0;
-    const zp = (pp, gp) => pp >= 0 && gp >= 0 && pp < op && gp < op && 0 === Tp[gp * op + pp],
-      Dp = new Float32Array(op * op).fill(1 / 0),
-      ap = function(pp) {
-        if (pp !== Bp) {
-          const op = Math.ceil(pp + 1),
-            gp = [];
-          for (let Zp = -op; Zp <= op; Zp++)
-            for (let Tp = -op; Tp <= op; Tp++) {
-              const op = Tp * Tp + Zp * Zp;
-              op > 0 && op < (pp + 1) ** 2 && gp.push(Tp, Zp, op)
+  function jD(DD, JD, FD) {
+    let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JD => 0 !== DD[4 * JD + 3];
+    const sD = new Uint8Array(JD * JD);
+    for (let xD = 0; xD < JD * JD; xD++) sD[xD] = kD(xD) ? 1 : 0;
+    const UD = (DD, FD) => DD >= 0 && FD >= 0 && DD < JD && FD < JD && 0 === sD[FD * JD + DD],
+      dD = new Float32Array(JD * JD).fill(1 / 0),
+      uD = function(DD) {
+        if (DD !== pD) {
+          const JD = Math.ceil(DD + 1),
+            FD = [];
+          for (let kD = -JD; kD <= JD; kD++)
+            for (let sD = -JD; sD <= JD; sD++) {
+              const JD = sD * sD + kD * kD;
+              JD > 0 && JD < (DD + 1) ** 2 && FD.push(sD, kD, JD)
             }
-          Bp = pp, Ip = Int32Array.from(gp)
+          pD = DD, zD = Int32Array.from(FD)
         }
-        return Ip
-      }(gp);
-    for (let Op = 0; Op < op; Op++)
-      for (let pp = 0; pp < op; pp++) {
-        if (1 === Tp[Op * op + pp] && (zp(pp - 1, Op) || zp(pp + 1, Op) || zp(pp, Op - 1) || zp(pp, Op + 1)))
-          for (let gp = 0; gp < ap.length; gp += 3) {
-            const Zp = pp + ap[gp],
-              Tp = Op + ap[gp + 1];
-            if (Zp >= 0 && Tp >= 0 && Zp < op && Tp < op) {
-              const pp = Tp * op + Zp;
-              Dp[pp] = Math.min(Dp[pp], ap[gp + 2])
+        return zD
+      }(FD);
+    for (let xD = 0; xD < JD; xD++)
+      for (let DD = 0; DD < JD; DD++) {
+        if (1 === sD[xD * JD + DD] && (UD(DD - 1, xD) || UD(DD + 1, xD) || UD(DD, xD - 1) || UD(DD, xD + 1)))
+          for (let FD = 0; FD < uD.length; FD += 3) {
+            const kD = DD + uD[FD],
+              sD = xD + uD[FD + 1];
+            if (kD >= 0 && sD >= 0 && kD < JD && sD < JD) {
+              const DD = sD * JD + kD;
+              dD[DD] = Math.min(dD[DD], uD[FD + 2])
             }
           }
       }
-    for (let Bp = 0; Bp < op * op; Bp++) 1 !== Tp[Bp] && Dp[Bp] !== 1 / 0 && (pp.set(Op, 4 * Bp), pp[4 * Bp + 3] = Math.round(255 * Math.min(1, gp + 1 - Math.sqrt(Dp[Bp]))))
+    for (let pD = 0; pD < JD * JD; pD++) 1 !== sD[pD] && dD[pD] !== 1 / 0 && (DD.set(xD, 4 * pD), DD[4 * pD + 3] = Math.round(255 * Math.min(1, FD + 1 - Math.sqrt(dD[pD]))))
   }
-  const bp = {
+  const tD = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    jp = {
+    eD = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    qp = {
+    yD = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const Cp = 1e-6;
+  const hD = 1e-6;
 
-  function ip(pp, op, gp, Zp) {
+  function rD(DD, JD, FD, kD) {
     let {
-      origin: Tp,
-      across: zp,
-      down: Op,
-      texture: Dp,
-      rect: [ap, Bp, Ip, lp],
-      shade: bp
-    } = Zp;
-    const jp = zp.x * Op.y - zp.y * Op.x;
-    if (Math.abs(jp) < 1e-9) return;
-    const qp = [Tp.x, Tp.x + zp.x, Tp.x + Op.x, Tp.x + zp.x + Op.x],
-      ip = [Tp.y, Tp.y + zp.y, Tp.y + Op.y, Tp.y + zp.y + Op.y],
-      Up = Math.max(0, Math.floor(Math.min(...qp))),
-      rp = Math.min(gp - 1, Math.ceil(Math.max(...qp))),
-      dp = Math.max(0, Math.floor(Math.min(...ip))),
-      Vp = Math.min(gp - 1, Math.ceil(Math.max(...ip)));
-    for (let vp = dp; vp <= Vp; vp++)
-      for (let Zp = Up; Zp <= rp; Zp++) {
-        const qp = Zp + .5 - Tp.x,
-          ip = vp + .5 - Tp.y,
-          Up = (qp * Op.y - ip * Op.x) / jp,
-          rp = (zp.x * ip - zp.y * qp) / jp;
-        if (Up < -Cp || Up > 1 + Cp || rp < -Cp || rp > 1 + Cp) continue;
-        const dp = vp * gp + Zp;
-        op[dp] = 1;
-        const Vp = ap + Math.min(Math.max(Up, 0), 1) * (Ip - ap),
-          Sp = Bp + Math.min(Math.max(rp, 0), 1) * (lp - Bp),
-          Rp = Math.min(Dp.width - 1, Math.floor(Vp * Dp.width)),
-          Fp = 4 * (Math.min(Dp.height - 1, Math.floor(Sp * Dp.height)) * Dp.width + Rp),
-          Ap = Dp.pixels[Fp + 3] / 255;
-        if (0 === Ap) continue;
-        const yp = 4 * dp,
-          sp = pp[yp + 3] / 255 * (1 - Ap),
-          Jp = Ap + sp;
-        for (let op = 0; op < 3; op++) pp[yp + op] = (Dp.pixels[Fp + op] * bp * Ap + pp[yp + op] * sp) / Jp;
-        pp[yp + 3] = 255 * Jp
+      origin: sD,
+      across: UD,
+      down: xD,
+      texture: dD,
+      rect: [uD, pD, zD, jD],
+      shade: tD
+    } = kD;
+    const eD = UD.x * xD.y - UD.y * xD.x;
+    if (Math.abs(eD) < 1e-9) return;
+    const yD = [sD.x, sD.x + UD.x, sD.x + xD.x, sD.x + UD.x + xD.x],
+      rD = [sD.y, sD.y + UD.y, sD.y + xD.y, sD.y + UD.y + xD.y],
+      GD = Math.max(0, Math.floor(Math.min(...yD))),
+      BD = Math.min(FD - 1, Math.ceil(Math.max(...yD))),
+      LD = Math.max(0, Math.floor(Math.min(...rD))),
+      SD = Math.min(FD - 1, Math.ceil(Math.max(...rD)));
+    for (let fD = LD; fD <= SD; fD++)
+      for (let kD = GD; kD <= BD; kD++) {
+        const yD = kD + .5 - sD.x,
+          rD = fD + .5 - sD.y,
+          GD = (yD * xD.y - rD * xD.x) / eD,
+          BD = (UD.x * rD - UD.y * yD) / eD;
+        if (GD < -hD || GD > 1 + hD || BD < -hD || BD > 1 + hD) continue;
+        const LD = fD * FD + kD;
+        JD[LD] = 1;
+        const SD = uD + Math.min(Math.max(GD, 0), 1) * (zD - uD),
+          nD = pD + Math.min(Math.max(BD, 0), 1) * (jD - pD),
+          qD = Math.min(dD.width - 1, Math.floor(SD * dD.width)),
+          ID = 4 * (Math.min(dD.height - 1, Math.floor(nD * dD.height)) * dD.width + qD),
+          cD = dD.pixels[ID + 3] / 255;
+        if (0 === cD) continue;
+        const CD = 4 * LD,
+          ZD = DD[CD + 3] / 255 * (1 - cD),
+          VD = cD + ZD;
+        for (let JD = 0; JD < 3; JD++) DD[CD + JD] = (dD.pixels[ID + JD] * tD * cD + DD[CD + JD] * ZD) / VD;
+        DD[CD + 3] = 255 * VD
       }
   }
 
-  function Up(pp, op, gp) {
-    const Zp = pp.get(op);
-    if (void 0 === Zp) throw new Error(`no ${gp} was sent for ${op.slice(0,100)}`);
-    return Zp
+  function GD(DD, JD, FD) {
+    const kD = DD.get(JD);
+    if (void 0 === kD) throw new Error(`no ${FD} was sent for ${JD.slice(0,100)}`);
+    return kD
   }
-  const rp = {
-      pixelsOf(pp) {
-        const op = new OffscreenCanvas(pp.width, pp.height),
-          gp = op.getContext("2d");
-        if (!gp) throw new Error("no 2D context");
-        return gp.drawImage(pp, 0, 0), pp.close(), {
-          width: op.width,
-          height: op.height,
-          pixels: gp.getImageData(0, 0, op.width, op.height).data
+  const BD = {
+      pixelsOf(DD) {
+        const JD = new OffscreenCanvas(DD.width, DD.height),
+          FD = JD.getContext("2d");
+        if (!FD) throw new Error("no 2D context");
+        return FD.drawImage(DD, 0, 0), DD.close(), {
+          width: JD.width,
+          height: JD.height,
+          pixels: FD.getImageData(0, 0, JD.width, JD.height).data
         }
       },
-      async encode(pp, op) {
-        const gp = new OffscreenCanvas(op, op),
-          Zp = gp.getContext("2d");
-        if (!Zp) throw new Error("no 2D context");
-        Zp.putImageData(new ImageData(pp, op, op), 0, 0);
-        const Tp = await gp.convertToBlob();
-        return new Promise(((pp, op) => {
-          const gp = new FileReader;
-          gp.onload = () => {
-            pp(gp.result)
-          }, gp.onerror = () => {
-            var pp;
-            op(null !== (pp = gp.error) && void 0 !== pp ? pp : new Error("the icon did not encode"))
-          }, gp.readAsDataURL(Tp)
+      async encode(DD, JD) {
+        const FD = new OffscreenCanvas(JD, JD),
+          kD = FD.getContext("2d");
+        if (!kD) throw new Error("no 2D context");
+        kD.putImageData(new ImageData(DD, JD, JD), 0, 0);
+        const sD = await FD.convertToBlob();
+        return new Promise(((DD, JD) => {
+          const FD = new FileReader;
+          FD.onload = () => {
+            DD(FD.result)
+          }, FD.onerror = () => {
+            var DD;
+            JD(null !== (DD = FD.error) && void 0 !== DD ? DD : new Error("the icon did not encode"))
+          }, FD.readAsDataURL(sD)
         }))
       }
     },
-    dp = globalThis.WorkerGlobalScope;
-  void 0 !== dp && globalThis instanceof dp && function(Zp, Tp) {
-    const Op = new Map,
-      Bp = new Map,
-      Ip = (pp, op, gp) => {
+    LD = globalThis.WorkerGlobalScope;
+  void 0 !== LD && globalThis instanceof LD && function(kD, sD) {
+    const xD = new Map,
+      pD = new Map,
+      zD = (DD, JD, FD) => {
         (async () => {
           try {
-            Zp.postMessage({
+            kD.postMessage({
               type: "drawn",
-              id: pp,
-              url: await Tp.encode(gp(), op)
+              id: DD,
+              url: await sD.encode(FD(), JD)
             })
-          } catch (zp) {
-            Zp.postMessage({
+          } catch (UD) {
+            kD.postMessage({
               type: "failed",
-              message: String(zp)
+              message: String(UD)
             })
           }
         })()
       };
-    Zp.onmessage = Zp => {
+    kD.onmessage = kD => {
       let {
-        data: Cp
-      } = Zp;
-      if ("texture" === Cp.type) Op.set(Cp.url, Tp.pixelsOf(Cp.bitmap));
-      else if ("model" === Cp.type) Bp.set(Cp.name, {
-        geometry: Cp.geometry,
-        texture: Tp.pixelsOf(Cp.bitmap)
+        data: hD
+      } = kD;
+      if ("texture" === hD.type) xD.set(hD.url, sD.pixelsOf(hD.bitmap));
+      else if ("model" === hD.type) pD.set(hD.name, {
+        geometry: hD.geometry,
+        texture: sD.pixelsOf(hD.bitmap)
       });
-      else if ("draw" === Cp.type) {
+      else if ("draw" === hD.type) {
         const {
-          id: Zp,
-          top: Tp,
-          left: ap,
-          right: Bp,
-          itemType: rp,
-          size: dp,
-          outlineWidth: Vp
-        } = Cp;
-        Ip(Zp, dp, (() => function(Zp, Tp, Op, ap) {
-          const Bp = zp(Op, ap),
-            Ip = Bp * pp,
-            bp = Bp * op,
-            jp = Bp * gp,
-            qp = Math.max(...Tp.boxes.map((pp => pp[4]))),
-            Cp = Op / 2,
-            Up = bp + (Op - bp - bp - qp * jp) / 2,
-            rp = (pp, op, gp) => ({
-              x: Cp + (pp - gp) * Ip,
-              y: Up - bp + (pp + gp) * bp + (qp - op) * jp
+          id: kD,
+          top: sD,
+          left: uD,
+          right: pD,
+          itemType: BD,
+          size: LD,
+          outlineWidth: SD
+        } = hD;
+        zD(kD, LD, (() => function(kD, sD, xD, uD) {
+          const pD = UD(xD, uD),
+            zD = pD * DD,
+            tD = pD * JD,
+            eD = pD * FD,
+            yD = Math.max(...sD.boxes.map((DD => DD[4]))),
+            hD = xD / 2,
+            GD = tD + (xD - tD - tD - yD * eD) / 2,
+            BD = (DD, JD, FD) => ({
+              x: hD + (DD - FD) * zD,
+              y: GD - tD + (DD + FD) * tD + (yD - JD) * eD
             }),
-            dp = (pp, op, gp, Zp, zp, Op) => ({
-              origin: pp,
+            LD = (DD, JD, FD, kD, UD, xD) => ({
+              origin: DD,
               across: {
-                x: op.x - pp.x,
-                y: op.y - pp.y
+                x: JD.x - DD.x,
+                y: JD.y - DD.y
               },
               down: {
-                x: gp.x - pp.x,
-                y: gp.y - pp.y
+                x: FD.x - DD.x,
+                y: FD.y - DD.y
               },
-              texture: Zp,
-              rect: Tp.cropFaces ? zp : [0, 0, 1, 1],
-              shade: Op
+              texture: kD,
+              rect: sD.cropFaces ? UD : [0, 0, 1, 1],
+              shade: xD
             }),
-            Vp = new Uint8ClampedArray(Op * Op * 4),
-            vp = new Uint8Array(Op * Op),
-            Sp = Dp;
-          for (const [pp, op, gp, zp, Dp, lp] of Tp.boxes) {
-            const Tp = dp(rp(zp, Dp, lp), rp(zp, Dp, gp), rp(zp, op, lp), Zp.right, [1 - lp, 1 - Dp, 1 - gp, 1 - op], Sp.right),
-              ap = dp(rp(pp, Dp, lp), rp(zp, Dp, lp), rp(pp, op, lp), Zp.left, [pp, 1 - Dp, zp, 1 - op], Sp.left),
-              Bp = dp(rp(pp, Dp, gp), rp(zp, Dp, gp), rp(pp, Dp, lp), Zp.top, [pp, gp, zp, lp], Sp.top);
-            for (const pp of [Tp, ap, Bp]) ip(Vp, vp, Op, pp)
+            SD = new Uint8ClampedArray(xD * xD * 4),
+            fD = new Uint8Array(xD * xD),
+            nD = dD;
+          for (const [DD, JD, FD, UD, dD, jD] of sD.boxes) {
+            const sD = LD(BD(UD, dD, jD), BD(UD, dD, FD), BD(UD, JD, jD), kD.right, [1 - jD, 1 - dD, 1 - FD, 1 - JD], nD.right),
+              uD = LD(BD(DD, dD, jD), BD(UD, dD, jD), BD(DD, JD, jD), kD.left, [DD, 1 - dD, UD, 1 - JD], nD.left),
+              pD = LD(BD(DD, dD, FD), BD(UD, dD, FD), BD(DD, dD, jD), kD.top, [DD, FD, UD, jD], nD.top);
+            for (const DD of [sD, uD, pD]) rD(SD, fD, xD, DD)
           }
-          return lp(Vp, Op, ap, (pp => 1 === vp[pp])), Vp
+          return jD(SD, xD, uD, (DD => 1 === fD[DD])), SD
         }({
-          top: Up(Op, Tp, "texture"),
-          left: Up(Op, ap, "texture"),
-          right: Up(Op, Bp, "texture")
-        }, function(pp) {
-          return "SlabBlock" === pp ? jp : "StairsBlock" === pp ? qp : bp
-        }(rp), dp, Vp)))
+          top: GD(xD, sD, "texture"),
+          left: GD(xD, uD, "texture"),
+          right: GD(xD, pD, "texture")
+        }, function(DD) {
+          return "SlabBlock" === DD ? eD : "StairsBlock" === DD ? yD : tD
+        }(BD), LD, SD)))
       } else {
         const {
-          id: pp,
-          name: op,
-          size: gp,
-          outlineWidth: Zp
-        } = Cp;
-        Ip(pp, gp, (() => {
+          id: DD,
+          name: JD,
+          size: FD,
+          outlineWidth: kD
+        } = hD;
+        zD(DD, FD, (() => {
           const {
-            geometry: pp,
-            texture: Tp
-          } = Up(Bp, op, "model");
-          return ap(pp, Tp, gp, Zp)
+            geometry: DD,
+            texture: sD
+          } = GD(pD, JD, "model");
+          return uD(DD, sD, FD, kD)
         }))
       }
-    }, Zp.postMessage({
+    }, kD.postMessage({
       type: "started"
     })
-  }(globalThis, rp)
+  }(globalThis, BD)
 })();

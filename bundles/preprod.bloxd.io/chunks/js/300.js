@@ -1,872 +1,400 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  42956: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Zp,
-      d: () => Tp
+  39102: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => iD,
+      h: () => TD,
+      i: () => bD
     });
-    const Zp = "The world isn't loaded, so no blocks can be seen.",
-      Tp = "The world isn't loaded, so nothing in it can be seen."
-  },
-  42897: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Cp,
-      e: () => dp,
-      g: () => rp,
-      j: () => ip
-    });
-    var Zp = gp(20),
-      Tp = gp(42906),
-      zp = gp(40925),
-      Op = gp(42912),
-      Dp = gp(42892),
-      ap = gp(42921),
-      Bp = gp(42936);
-
-    function Ip(pp) {
-      var op, gp;
-      const Zp = (0, zp.h)();
-      return Zp ? null === (op = (0, Tp.b)(Zp.api, pp[0], pp[1], pp[2])) || void 0 === op || null === (gp = op.persisted) || void 0 === gp ? void 0 : gp.shared : void 0
-    }
-
-    function lp(pp) {
-      return `${pp[0]},${pp[1]},${pp[2]}`
-    }
-    const bp = new Map;
-    let jp = null,
-      qp = 0;
-
-    function Cp() {
-      return qp
-    }
-
-    function ip(pp) {
-      const op = null !== jp && jp.key === lp(pp.pos) ? jp.type : null;
-      if (null === op) return pp;
-      let gp = null;
-      if ("Iron" === op) {
-        const {
-          cachedPasskey: op,
-          ...Zp
-        } = Up(pp.pos);
-        gp = {
-          Ga: null !== op && void 0 !== op ? op : [0, 0, 0, 0],
-          ...Zp
-        }
-      }
-      return {
-        ...pp,
-        type: op,
-        ironChest: gp
-      }
-    }
-
-    function Up(pp) {
-      const op = Ip(pp),
-        gp = null === op || void 0 === op ? void 0 : op.ownerDbId,
-        Zp = function(pp) {
-          var op;
-          let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ip(pp);
-          const Zp = lp(pp),
-            Tp = bp.get(Zp);
-          return Tp ? Tp.lastOpened < (null !== (op = null === gp || void 0 === gp ? void 0 : gp.passkeyLastUpdated) && void 0 !== op ? op : 0) ? (bp.delete(Zp), null) : [...Tp.Ga] : null
-        }(pp, op);
-      return void 0 === gp ? {
-        cachedPasskey: Zp
-      } : {
-        ownerDbId: gp,
-        cachedPasskey: Zp
-      }
-    }(0, Bp.l)(Op.d, (pp => {
-      const op = (0, ap.f)(Op.d, pp);
-      if (!(0, ap.e)(op) || op.yg) return;
-      if (qp++, !op.vg || null === op.Fg) return void(jp = null);
-      const gp = lp(op.Fg);
-      jp = {
-        key: gp,
-        type: op.Rg
-      }, null !== op.Ag && bp.set(gp, {
-        Ga: [...op.Ag],
-        lastOpened: Date.now()
-      })
-    })), (0, Bp.f)((() => {
-      bp.clear(), jp = null, qp++
-    })), (0, Bp.h)((() => {
-      Zp.e.Zl("gameConnectionResumed"), null !== jp && (jp = null, qp++, Zp.e.Zl("chestToggleFromServer", !1, !0))
-    }));
-    const rp = {
-        boardEditRequested: {
-          watch: pp => (0, Zp.f)("EditBoard", (op => {
-            let {
-              pos: gp
-            } = op;
-            if (null === gp) return void pp(null);
-            const Zp = (0, zp.h)(),
-              Tp = (0, zp.t)();
-            Zp && Tp && pp(Tp.readBoardToEdit(Zp.api, Zp.chunks, gp))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: pp => (0, Zp.f)("OpenIronChest", (op => {
-            let {
-              pos: gp
-            } = op;
-            pp(function(pp) {
-              return {
-                pos: pp,
-                ...Up(pp)
-              }
-            }(gp))
-          }))
-        }
+    var kD = FD(39107);
+    const sD = {
+        fileBytes: 4194304,
+        vertices: 65535,
+        indices: 196608,
+        accessorElements: 196608,
+        primitives: 64,
+        nodes: 128,
+        meshes: 64,
+        materials: 8,
+        images: 8,
+        imageSide: 1024
       },
-      dp = {
-        writeOnBoard(pp) {
-          var op;
-          let {
-            pos: gp,
-            text: Zp,
-            nD: Tp,
-            textSize: Op
-          } = pp;
-          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateBoard, (0, Dp.$)({
-            kD: gp,
-            MD: Zp,
-            nD: Tp,
-            XD: Op
-          }))
+      UD = {
+        items: 1024,
+        perFile: 1024,
+        surfaces: 256,
+        few: 64,
+        bounds: 16,
+        attributeMembers: 32
+      },
+      xD = 1048576,
+      dD = "is not a binary glTF 2.0 file",
+      uD = "loads data from outside the file",
+      pD = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      zD = {
+        POSITION: "VEC3",
+        NORMAL: "VEC3",
+        TEXCOORD_0: "VEC2",
+        COLOR_0: "VEC4"
+      },
+      jD = {
+        type: "VEC2",
+        componentTypes: [5126, 5121, 5123]
+      },
+      tD = {
+        TANGENT: {
+          type: "VEC4",
+          componentTypes: [5126]
         },
-        writeBook(pp) {
-          var op;
-          let {
-            pages: gp,
-            title: Zp,
-            published: Tp
-          } = pp;
-          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateBook, (0, Dp.ab)({
-            oB: gp,
-            gB: Zp,
-            ZB: Tp
-          }))
-        },
-        writeNameTag(pp) {
-          var op;
-          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateNameTag, pp)
-        },
-        setCustomLobbyBlock(pp) {
-          let {
-            pos: op,
-            blockName: gp
-          } = pp;
-          const Zp = (0, zp.t)(),
-            Tp = (0, zp.h)();
-          Zp && Tp && Tp.send(Dp.c.SetCustomLobbyBlock, (0, Dp.M)({
-            SO: Zp.blockIdOf(gp),
-            vO: op
-          }))
-        }
-      }
-  },
-  42942: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => lp,
-      f: () => Op,
-      j: () => Ip
-    });
-    var Zp = gp(42882),
-      Tp = gp(7407),
-      zp = gp(40925);
+        TEXCOORD_1: jD,
+        TEXCOORD_2: jD,
+        TEXCOORD_3: jD,
+        TEXCOORD_4: jD,
+        TEXCOORD_5: jD
+      },
+      eD = new Set(kD.i.map((DD => {
+        let [JD] = DD;
+        return JD
+      }))),
+      yD = {
+        1: "line",
+        2: "line loop",
+        3: "line strip",
+        5: "triangle strip",
+        6: "triangle fan"
+      },
+      hD = 5126;
 
-    function Op() {
-      var pp;
-      const op = null === (pp = (0, zp.h)()) || void 0 === pp ? void 0 : pp.api.localId;
-      return void 0 === op || op === Zp.Sc ? null : String(op)
-    }
-    const Dp = new Set;
-    let ap = null;
-
-    function Bp() {
-      const pp = (0, zp.h)();
-      if (null === pp) return;
-      let op = null;
-      for (const Zp of Dp) try {
-        Zp.follow(pp)
-      } catch (gp) {
-        op ??= {
-          error: gp
-        }
-      }
-      if (null !== op) throw op.error
+    function rD(DD) {
+      return DD.toLocaleString("en-US")
     }
 
-    function Ip(pp) {
-      let op = null,
-        gp = null,
-        Zp = !1;
-      const Op = {
-        follow(Tp) {
-          if (Zp || Tp === op) return;
-          const zp = gp;
-          if (op = Tp, gp = null, null === zp || void 0 === zp || zp(), Zp) return;
-          const Op = pp(Tp);
-          Zp ? Op() : gp = Op
-        }
+    function GD(DD, JD, FD) {
+      return DD > JD ? `has ${rD(DD)} ${FD} (the limit is ${rD(JD)})` : null
+    }
+
+    function BD(DD, JD) {
+      return Number.isInteger(DD) && DD >= 0 && DD < (null !== JD && void 0 !== JD ? JD : 0)
+    }
+
+    function LD(DD) {
+      return Number.isInteger(DD) && DD >= 0
+    }
+
+    function SD(DD, JD) {
+      return void 0 !== DD && (!Array.isArray(DD) || DD.length > JD)
+    }
+
+    function fD(DD, JD) {
+      return "object" === typeof DD && null !== DD && Object.keys(DD).length > JD
+    }
+
+    function nD(DD) {
+      var JD;
+      return `${DD.normalized?"normalized ":""}${null!==(JD=kD.e[DD.componentType])&&void 0!==JD?JD:DD.componentType} ${DD.type}`
+    }
+
+    function qD(DD) {
+      const JD = JD => {
+        var FD;
+        return null !== (FD = DD[JD]) && void 0 !== FD ? FD : -1
       };
-      Dp.add(Op), ap ??= (0, Tp.v)(Bp);
-      const Ip = () => {
-          var pp;
-          (Zp = !0, Dp.delete(Op), 0 === Dp.size) && (null === (pp = ap) || void 0 === pp || pp(), ap = null);
-          const Tp = gp;
-          op = null, gp = null, null === Tp || void 0 === Tp || Tp()
-        },
-        lp = (0, zp.h)();
-      if (null !== lp) try {
-        Op.follow(lp)
-      } catch (bp) {
-        throw Ip(), bp
-      }
-      return Ip
+      return 255 === JD(0) && 216 === JD(1) ? "JPEG" : 82 === JD(0) && 73 === JD(1) && 87 === JD(8) && 69 === JD(9) ? "WebP" : 171 === JD(0) && 75 === JD(1) && 84 === JD(2) && 88 === JD(3) ? "KTX2" : "non-PNG"
     }
 
-    function lp(pp, op, gp) {
-      return {
-        current: () => {
-          const gp = (0, zp.h)();
-          return null === gp ? op : pp(gp)()
-        },
-        watch: op => Ip((Zp => {
-          const Tp = pp(Zp);
-          let zp = Tp();
-          return op(zp), gp((() => {
-            const pp = Tp();
-            pp !== zp && (zp = pp, op(pp))
-          }))
-        }))
-      }
-    }
-  },
-  42940: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp
-    });
-    var Zp = gp(40925),
-      Tp = gp(42942),
-      zp = gp(42950);
-
-    function Op() {
-      var pp, op;
-      return null !== (pp = null === (op = (0, Zp.h)()) || void 0 === op ? void 0 : op.itemBridgeSources) && void 0 !== pp ? pp : zp.e
+    function ID(DD) {
+      return DD.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((JD, FD) => DD[FD] === JD)) && 73 === DD[12] && 72 === DD[13] && 68 === DD[14] && 82 === DD[15]
     }
 
-    function Dp(pp) {
-      return {
-        current: () => Op().states[pp].current(),
-        watch: op => (0, Tp.j)((gp => {
-          const Zp = gp.itemBridgeSources.states[pp];
-          return op(Zp.current()), Zp.watch(op)
-        }))
-      }
+    function cD(DD) {
+      return /^[aeiou]/i.test(DD) ? `an ${DD}` : `a ${DD}`
     }
 
-    function ap(pp) {
-      return {
-        watch: op => (0, Tp.j)((gp => gp.itemBridgeSources.events[pp].watch(op)))
-      }
-    }
-    const Bp = {
-      states: {
-        inventory: Dp("inventory"),
-        hotbar: Dp("hotbar"),
-        crafting: Dp("crafting"),
-        heldItemAim: Dp("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: ap("hotbarSlotRequested"),
-        hotbarScrolled: ap("hotbarScrolled"),
-        numberKeyPressed: ap("numberKeyPressed"),
-        inventoryDropRequested: ap("inventoryDropRequested"),
-        chestToggled: ap("chestToggled"),
-        chestRefreshed: ap("chestRefreshed"),
-        inventorySynced: ap("inventorySynced"),
-        enchantingTableOpened: ap("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: pp => Op().commands.selectHotbarSlot(pp),
-        removeInventoryItem: pp => Op().commands.removeInventoryItem(pp),
-        swapInventorySlots: pp => Op().commands.swapInventorySlots(pp),
-        moveInventoryItem: pp => Op().commands.moveInventoryItem(pp),
-        quickMoveInventoryItem: pp => Op().commands.quickMoveInventoryItem(pp),
-        closeChest: pp => Op().commands.closeChest(pp),
-        focusCrafting: pp => Op().commands.focusCrafting(pp),
-        craftRecipe: pp => Op().commands.craftRecipe(pp),
-        salvageItem: pp => Op().commands.salvageItem(pp),
-        enchantItem: pp => Op().commands.enchantItem(pp)
-      },
-      queries: {
-        enchantingOffer: pp => Op().queries.enchantingOffer(pp)
-      }
-    }
-  },
-  42950: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap
-    });
-    var Zp = gp(42956),
-      Tp = gp(41605);
-
-    function zp(pp) {
-      return {
-        current: () => pp,
-        watch: () => () => {}
-      }
+    function CD(DD) {
+      const JD = DD.byteStride;
+      return void 0 === JD || Number.isInteger(JD) && JD >= 4 && JD <= 252 && JD % 4 === 0
     }
 
-    function Op() {}
-    const Dp = Object.freeze([0, 0, 0]),
-      ap = {
-        states: {
-          health: zp({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: zp({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: zp({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: zp({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: zp({}),
-          creativeVisibility: zp({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: zp(null),
-          heldItemAim: zp({
-            gun: !1,
-            aimable: !1,
-            chargeName: null,
-            dashName: null
-          }),
-          crouching: zp(!1),
-          gliderBoostFuel: zp(0),
-          flight: zp({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: zp({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: zp({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: zp({}),
-          fullInventory: zp(!1),
-          crosshairTarget: zp({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: zp(!0),
-          freeCamera: zp({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: zp(null),
-          replayEdits: zp(null),
-          replayRecorder: zp(Tp.c),
-          replayVideoExporting: zp(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: Op,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: Op,
-          setInventoryOpen: Op,
-          changeIronChestPasskey: Op,
-          dragReplayCamera: Op,
-          applyTemporaryThirdPerson: Op,
-          holdEmoteWheel: Op,
-          recordFlyingMiddleText: Op,
-          focusCrafting: Op,
-          craftRecipe: () => ({
-            xD: 0,
-            kO: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: Op,
-          setShopOpen: Op,
-          buyShopItem: Op,
-          saveBedwarsQuickBuy: Op,
-          lobbyManage: Op,
-          sendChatMessage: () => !1,
-          ignorePlayer: Op,
-          reportPlayer: Op,
-          reportWorldCodeChat: Op,
-          requestDiscordReportKey: Op,
-          reportLobbyOrGame: Op,
-          playEmote: Op,
-          updateMyCosmetic: Op,
-          writeOnBoard: Op,
-          writeBook: Op,
-          writeNameTag: Op,
-          setCustomLobbyBlock: Op,
-          openIronChest: Op,
-          sendCodeCollab: Op,
-          clickCodeBlock: Op,
-          bindCustomButtonKeys: Op,
-          pressCustomButton: Op,
-          moveReplayFreecam: Op,
-          holdReplayFreecamVertical: Op,
-          respawn: Op,
-          wakeUp: Op,
-          requestLeaderboard: Op,
-          completeTask: Op,
-          setServerCookie: Op,
-          achievementRequest: Op,
-          answerUiRequest: Op,
-          chooseRewardedAd: Op,
-          setCameraZoom: Op,
-          setFreeCameraMovesFly: Op,
-          setBlockHighlight: Op,
-          setCrosshairInteractPrompt: Op,
-          setLookSensitivity: Op,
-          replayAction: Op,
-          setReplayPlaying: Op,
-          seekReplay: Op,
-          setReplayCameraMode: Op,
-          syncReplayCameraMode: Op,
-          setReplayCameraKeyframe: Op,
-          moveReplayCameraKeyframe: Op,
-          deleteReplayCameraKeyframes: Op,
-          setReplayPlaybackMark: Op,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Op,
-          exportReplayVideo: Op,
-          toggleRecording: Op,
-          saveClip: Op,
-          setRecorderPrefs: Op,
-          setReplayViewerOpen: Op
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => Zp.b,
-          worldCodeAiGameState: () => Zp.d
-        },
-        lookups: {
-          localPos: () => Dp,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  42887: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ap,
-      e: () => Fp,
-      f: () => yp,
-      i: () => Rp,
-      j: () => vp
-    });
-    var Zp = gp(42964),
-      Tp = gp(421),
-      zp = gp(2637),
-      Op = gp(2652),
-      Dp = gp(6047),
-      ap = gp(41613),
-      Bp = gp(1817),
-      Ip = gp(40925),
-      lp = gp(7443),
-      bp = gp(4213),
-      jp = gp(42892),
-      qp = gp(42897),
-      Cp = gp(42940);
-    let ip = null;
-
-    function Up(pp) {
-      const op = new Map,
-        gp = gp => {
-          if ("string" !== typeof gp) return;
-          let Zp = op.get(gp);
-          return void 0 === Zp && (Zp = pp(gp), void 0 !== Zp && op.set(gp, Zp)), Zp
-        };
-      return new Proxy({}, {
-        get: (pp, op) => gp(op),
-        has: (pp, op) => void 0 !== gp(op)
-      })
+    function ZD(DD, JD, FD) {
+      var kD, sD;
+      const UD = null === (kD = DD.bufferViews) || void 0 === kD ? void 0 : kD[FD];
+      if (!UD || !JD || 0 !== UD.buffer) return null;
+      const xD = null !== (sD = UD.byteOffset) && void 0 !== sD ? sD : 0;
+      return !LD(xD) || !LD(UD.byteLength) || xD + UD.byteLength > JD.byteLength ? null : JD.subarray(xD, xD + UD.byteLength)
     }
 
-    function rp(pp) {
-      const op = (0, Dp.d)(pp);
-      return void 0 !== op && (0, Dp.f)(op) === pp
+    function VD(DD, JD) {
+      var FD, sD, UD;
+      const xD = kD.q[JD.type],
+        dD = kD.c[JD.componentType];
+      if (!xD || !dD || !Number.isInteger(JD.count) || JD.count < 0) return !1;
+      if (void 0 === JD.bufferView) return !0;
+      const uD = null === (FD = DD.bufferViews) || void 0 === FD ? void 0 : FD[JD.bufferView],
+        pD = null !== (sD = JD.byteOffset) && void 0 !== sD ? sD : 0;
+      if (!uD || !LD(pD) || pD % dD !== 0) return !1;
+      const zD = xD * dD,
+        jD = null !== (UD = uD.byteStride) && void 0 !== UD ? UD : zD;
+      if (jD < zD) return !1;
+      return (0 === JD.count ? 0 : pD + jD * (JD.count - 1) + zD) <= uD.byteLength
     }
 
-    function dp(pp) {
-      var op;
-      const gp = null === (op = (0, Ip.h)()) || void 0 === op ? void 0 : op.tables;
-      if (void 0 === gp || !rp(pp)) return;
-      const Zp = {
-          displayName: gp.getDisplayName(pp)
-        },
-        Tp = gp.getItemStat(pp, "description");
-      void 0 !== Tp && null !== Tp && (Zp.description = Tp);
-      const {
-        rootName: zp
-      } = gp.getMetaInfo(pp);
-      zp !== pp && (Zp.rootName = zp);
-      const Op = gp.getItemStat(pp, "armourReduction");
-      return void 0 !== Op && null !== Op && (Zp.armourReduction = Op), Zp
-    }(0, Ip.v)((pp => {
-      ip = pp
-    }));
-    const Vp = (0, Op.f)("DisplayName", "Description");
-
-    function vp() {
-      return Boolean(zp.d.get("useInventory") && zp.d.get("useFullInventory"))
-    }
-    let Sp = null;
-    const Rp = {
-        inventory: function() {
-          const pp = Cp.d.states.inventory;
-          let op = null;
-          const gp = pp => {
-            var gp;
-            return null === pp.chest ? pp : ((null === (gp = op) || void 0 === gp ? void 0 : gp.from) === pp && op.chestVersion === (0, qp.b)() || (op = {
-              from: pp,
-              chestVersion: (0, qp.b)(),
-              view: {
-                ...pp,
-                chest: (0, qp.j)(pp.chest)
-              }
-            }), op.view)
-          };
-          return {
-            current: () => gp(pp.current()),
-            watch: op => pp.watch((pp => {
-              op(gp(pp))
-            }))
-          }
-        }(),
-        crafting: Cp.d.states.crafting,
-        stationItems: {
-          current() {
-            var pp;
-            return (null === (pp = Sp) || void 0 === pp ? void 0 : pp.namesVersion) !== (0, Dp.i)() && (Sp = {
-              namesVersion: (0, Dp.i)(),
-              items: {
-                enchantable: Up((pp => {
-                  const op = (0, Dp.d)(pp);
-                  return void 0 !== op && null !== ip && ip.enchantmentPerksOf(op).length > 0 || void 0
-                })),
-                salvageable: Up((pp => !(!rp(pp) || null === (0, ap.e)(pp)) || void 0))
-              }
-            }), Sp.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let pp = null;
-          const op = () => {
-            var op;
-            return (null === (op = pp) || void 0 === op ? void 0 : op.namesVersion) !== (0, Dp.i)() && (pp = {
-              namesVersion: (0, Dp.i)(),
-              infos: Up(dp)
-            }), pp.infos
-          };
-          return {
-            current: op,
-            watch: gp => (0, Op.t)((Zp => {
-              Zp.some(Vp) && (pp = null, gp(op()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, Op.n)((function() {
-          const pp = {};
-          for (const Tp of null !== (op = null === (gp = ip) || void 0 === gp ? void 0 : gp.creativeItemIds()) && void 0 !== op ? op : []) {
-            var op, gp, Op, ap;
-            const Bp = (0, Dp.f)(Tp);
-            if (void 0 === Bp) continue;
-            const Ip = null !== (Op = zp.d.get((0, Zp.e)(Bp, "showInCreativeInven"))) && void 0 !== Op ? Op : null === (ap = ip) || void 0 === ap ? void 0 : ap.showInCreativeInvenOf(Tp);
-            "boolean" === typeof Ip && (pp[Bp] = Ip)
-          }
-          return {
-            publicLobby: (0, Tp.y)((0, Bp.b)().lobbyName),
-            shownInGame: pp
-          }
-        }), ["connectedGameChanged"], (0, Op.f)("ShowInCreativeInven")),
-        fullInventory: (0, Op.n)(vp, [], (0, Op.j)("useInventory", "useFullInventory"))
-      },
-      Fp = {
-        inventoryDropRequested: Cp.d.events.inventoryDropRequested,
-        chestToggled: Cp.d.events.chestToggled,
-        chestRefreshed: Cp.d.events.chestRefreshed,
-        inventorySynced: Cp.d.events.inventorySynced,
-        enchantingTableOpened: Cp.d.events.enchantingTableOpened
-      },
-      Ap = {
-        removeInventoryItem: Cp.d.commands.removeInventoryItem,
-        swapInventorySlots: Cp.d.commands.swapInventorySlots,
-        moveInventoryItem: Cp.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: Cp.d.commands.quickMoveInventoryItem,
-        closeChest: Cp.d.commands.closeChest,
-        setInventoryOpen(pp) {
-          (0, lp.k)(bp.q.InventoryOpen, pp ? bp.q.InventoryOpen : 0)
-        },
-        focusCrafting: Cp.d.commands.focusCrafting,
-        craftRecipe: Cp.d.commands.craftRecipe,
-        salvageItem: Cp.d.commands.salvageItem,
-        enchantItem: Cp.d.commands.enchantItem,
-        changeIronChestPasskey(pp) {
-          var op;
-          let {
-            pos: gp,
-            Ga: Zp
-          } = pp;
-          null === (op = (0, Ip.h)()) || void 0 === op || op.send(jp.c.ChangeIronChestPasskey, (0, jp.i)({
-            Fg: gp,
-            Ga: Zp
-          }))
-        },
-        openIronChest(pp) {
-          var op;
-          let {
-            pos: gp,
-            Ga: Zp
-          } = pp;
-          null === (op = (0, Ip.h)()) || void 0 === op || op.send(jp.c.OpenIronChest, (0, jp.E)({
-            Fg: gp,
-            Ga: Zp
-          }))
-        }
-      },
-      yp = {
-        enchantingOffer: Cp.d.queries.enchantingOffer
-      }
-  },
-  40894: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      g: () => Ip,
-      i: () => Op,
-      k: () => Tp,
-      n: () => Dp,
-      q: () => Bp
-    });
-    class Zp extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
+    function bD(DD) {
+      return DD > sD.fileBytes ? `is ${(DD/xD).toFixed(1)} MiB (the limit is ${sD.fileBytes/xD} MiB)` : null
     }
 
-    function Tp(pp) {
-      return pp instanceof RangeError && /call stack/i.test(pp.message) || pp instanceof Error && "InternalError" === pp.name && /recursion/i.test(pp.message)
-    }
-    const zp = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function Op(pp) {
-      var op;
-      return pp instanceof WebAssembly.RuntimeError || pp instanceof Zp || Tp(pp) && zp.test(null !== (op = pp.stack) && void 0 !== op ? op : "")
-    }
-
-    function Dp(pp, op) {
-      if (Op(pp)) throw pp;
-      console.error(op, pp)
-    }
-
-    function ap(pp, op, gp, Tp, zp) {
-      if (op % Tp !== 0 || op + gp > pp.byteLength) throw new Zp(`${zp}: ${gp} bytes at ${op}, ${Tp}-aligned, outside ${pp.byteLength} bytes of memory`)
-    }
-
-    function Bp(pp, op, gp, Zp, Tp) {
-      return 0 === gp ? null : (ap(op, gp, Zp * pp.BYTES_PER_ELEMENT, pp.BYTES_PER_ELEMENT, Tp), new pp(op, gp, Zp))
-    }
-
-    function Ip(pp, op, gp, Zp, Tp) {
-      return 0 === op ? null : (ap(pp, op, gp, Zp, Tp), new DataView(pp, op, gp))
-    }
-  },
-  40925: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Zp,
-      d: () => Up,
-      h: () => Cp,
-      l: () => ip,
-      p: () => bp,
-      s: () => jp,
-      t: () => Ip,
-      v: () => lp,
-      z: () => qp
-    });
-    class Zp extends Error {
-      constructor(pp) {
-        super(`the join's code did not load: ${pp instanceof Error?pp.message:String(pp)}`, {
-          cause: pp
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === pp || void 0 === pp ? void 0 : pp.request
-      }
-    }
-    let Tp = null,
-      zp = null,
-      Op = null;
-    const Dp = [];
-    let ap = null;
-
-    function Bp(pp, op) {
+    function TD(DD, JD) {
       try {
-        pp(op)
-      } catch (gp) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", gp)
+        return function(DD, JD) {
+          var FD, xD, jD, rD, LD, bD, TD, iD, mD, KD, ED, YD, MD, ND, aD, RD, HD;
+          const oD = Array.isArray(DD.extensionsUsed) && DD.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(DD, JD) {
+              var FD, kD;
+              const {
+                items: sD,
+                perFile: xD,
+                surfaces: dD,
+                few: uD,
+                bounds: pD,
+                attributeMembers: zD
+              } = UD;
+              if (SD(DD.extensionsRequired, uD) || SD(DD.animations, 1 / 0) || SD(DD.skins, 1 / 0)) return !0;
+              if (null !== (FD = DD.animations) && void 0 !== FD && FD.length || null !== (kD = DD.skins) && void 0 !== kD && kD.length) return !1;
+              if ([
+                  [DD.buffers, uD],
+                  [DD.scenes, uD],
+                  [DD.bufferViews, sD],
+                  [DD.accessors, sD],
+                  [DD.nodes, sD],
+                  [DD.meshes, sD],
+                  [DD.materials, dD],
+                  [DD.textures, dD],
+                  [DD.samplers, dD],
+                  [DD.images, dD]
+                ].some((DD => {
+                  let [JD, FD] = DD;
+                  return SD(JD, FD)
+                }))) return !0;
+              for (const UD of null !== (jD = DD.accessors) && void 0 !== jD ? jD : []) {
+                var jD, tD, eD;
+                if (Number.isInteger(UD.count) && (!Number.isSafeInteger(UD.count) || Object.is(UD.count, -0)) || SD(null !== (tD = UD.min) && void 0 !== tD ? tD : void 0, pD) || SD(null !== (eD = UD.max) && void 0 !== eD ? eD : void 0, pD)) return !0
+              }
+              for (const UD of null !== (yD = DD.scenes) && void 0 !== yD ? yD : []) {
+                var yD;
+                if (SD(UD.nodes, sD)) return !0
+              }
+              let hD = 0;
+              for (const UD of null !== (rD = DD.nodes) && void 0 !== rD ? rD : []) {
+                var rD, GD, BD;
+                if (SD(UD.children, xD)) return !0;
+                hD += null !== (GD = null === (BD = UD.children) || void 0 === BD ? void 0 : BD.length) && void 0 !== GD ? GD : 0
+              }
+              if (hD > xD) return !0;
+              let LD = 0;
+              for (const UD of null !== (nD = DD.meshes) && void 0 !== nD ? nD : []) {
+                var nD;
+                if (!Array.isArray(UD.primitives)) return !0;
+                if (LD += UD.primitives.length, LD > xD) return !0;
+                for (const DD of UD.primitives) {
+                  var qD;
+                  const FD = JD ? null === (qD = DD.extensions) || void 0 === qD ? void 0 : qD.KHR_draco_mesh_compression : void 0;
+                  if (fD(DD.attributes, zD) || fD(null === FD || void 0 === FD ? void 0 : FD.attributes, zD)) return !0
+                }
+              }
+              return !1
+            }(DD, oD)) return dD;
+          const gD = null === (FD = DD.asset) || void 0 === FD ? void 0 : FD.version;
+          if ("string" !== typeof gD || !/^2\.\d+/.test(gD)) return `uses glTF version ${null!==gD&&void 0!==gD?gD:"(none)"}`;
+          const vD = null === (xD = DD.asset) || void 0 === xD ? void 0 : xD.minVersion;
+          if (void 0 !== vD && "2.0" !== vD) return `uses glTF version ${vD}`;
+          for (const kD of null !== (PD = DD.extensionsRequired) && void 0 !== PD ? PD : []) {
+            var PD;
+            if (!pD.has(kD)) return `requires the glTF extension ${kD}`
+          }
+          if (null !== (jD = DD.animations) && void 0 !== jD && jD.length) return "has animations";
+          if (null !== (rD = DD.skins) && void 0 !== rD && rD.length) return "uses skins";
+          const lD = null !== (LD = DD.buffers) && void 0 !== LD ? LD : [];
+          for (const [kD, sD] of lD.entries()) {
+            if (void 0 !== sD.uri) return uD;
+            if (kD > 0 || !JD) return dD
+          }
+          for (const [kD, sD] of(null !== (OD = DD.bufferViews) && void 0 !== OD ? OD : []).entries()) {
+            var OD;
+            if (!ZD(DD, JD, kD) || !CD(sD)) return dD
+          }
+          const QD = null !== (bD = DD.accessors) && void 0 !== bD ? bD : [];
+          for (const kD of QD) {
+            if (void 0 !== kD.sparse) return "uses sparse accessors";
+            const JD = Number.isInteger(kD.count) ? GD(kD.count, sD.accessorElements, "elements in an accessor") : null;
+            if (JD) return JD;
+            if (!VD(DD, kD)) return dD
+          }
+          const XD = null !== (TD = DD.scenes) && void 0 !== TD ? TD : [];
+          if (1 !== XD.length) return `has ${XD.length} scenes`;
+          const wD = (0, kD.w)(DD);
+          if (void 0 !== wD && 0 !== wD) return dD;
+          const WD = null !== (iD = DD.nodes) && void 0 !== iD ? iD : [],
+            AD = null !== (mD = DD.meshes) && void 0 !== mD ? mD : [],
+            DJ = null !== (KD = DD.materials) && void 0 !== KD ? KD : [],
+            JJ = null !== (ED = DD.textures) && void 0 !== ED ? ED : [],
+            FJ = null !== (YD = DD.images) && void 0 !== YD ? YD : [],
+            kJ = null !== (MD = null !== (ND = null !== (aD = GD(WD.length, sD.nodes, "nodes")) && void 0 !== aD ? aD : GD(AD.length, sD.meshes, "meshes")) && void 0 !== ND ? ND : GD(DJ.length, sD.materials, "materials")) && void 0 !== MD ? MD : GD(FJ.length, sD.images, "images");
+          if (kJ) return kJ;
+          const sJ = new Set;
+          for (const kD of WD)
+            for (const DD of null !== (UJ = kD.children) && void 0 !== UJ ? UJ : []) {
+              var UJ;
+              if (!BD(DD, WD.length) || sJ.has(DD)) return dD;
+              sJ.add(DD)
+            }
+          const xJ = new Set,
+            dJ = DD => {
+              var JD;
+              return !xJ.has(DD) && (xJ.add(DD), (null !== (JD = WD[DD].children) && void 0 !== JD ? JD : []).every(dJ))
+            };
+          for (const kD of null !== (uJ = XD[0].nodes) && void 0 !== uJ ? uJ : []) {
+            var uJ;
+            if (!BD(kD, WD.length) || sJ.has(kD) || !dJ(kD)) return dD
+          }
+          for (const kD of WD) {
+            if (void 0 !== kD.matrix) return "uses node matrices";
+            if (void 0 !== kD.skin) return "uses skins";
+            if (void 0 !== kD.weights) return "uses morph targets";
+            if (void 0 !== kD.mesh && !BD(kD.mesh, AD.length)) return dD;
+            const DD = [
+              [kD.translation, 3],
+              [kD.rotation, 4],
+              [kD.scale, 3]
+            ];
+            for (const [JD, FD] of DD)
+              if (void 0 !== JD && (!Array.isArray(JD) || JD.length !== FD || !JD.every((DD => Number.isFinite(DD))))) return dD
+          }
+          let pJ = -1,
+            zJ = 0,
+            jJ = 0,
+            tJ = null;
+          for (const sD of AD) {
+            if (void 0 !== sD.weights) return "uses morph targets";
+            if (0 === sD.primitives.length) return dD;
+            for (const FD of sD.primitives) {
+              var eJ, yJ;
+              const sD = null !== (eJ = FD.mode) && void 0 !== eJ ? eJ : 4;
+              var hJ;
+              if (4 !== sD && 0 !== sD) return `uses ${null!==(hJ=yD[sD])&&void 0!==hJ?hJ:`mode ${sD}`} primitives`;
+              if (void 0 !== FD.targets) return "uses morph targets";
+              if (void 0 !== FD.material && !BD(FD.material, DJ.length)) return dD;
+              const UD = oD ? null === (yJ = FD.extensions) || void 0 === yJ ? void 0 : yJ.KHR_draco_mesh_compression : void 0;
+              if (UD) {
+                if (4 !== sD) return "uses Draco-compressed points";
+                if (!ZD(DD, JD, UD.bufferView) || "object" !== typeof UD.attributes) return dD
+              }
+              const xD = FD.attributes;
+              if ("object" !== typeof xD || null === xD) return dD;
+              if (void 0 === xD.POSITION) return "has a primitive with no positions";
+              if (!BD(xD.POSITION, QD.length)) return dD;
+              const uD = QD[xD.POSITION].count;
+              for (const [DD, JD] of Object.entries(xD)) {
+                if (!BD(JD, QD.length)) return dD;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(DD)) return "uses skins";
+                const FD = QD[JD],
+                  kD = zD[DD];
+                if (kD && (FD.componentType !== hD || FD.normalized || FD.type !== kD)) return `stores ${DD} as ${nD(FD)}`;
+                const sD = tD[DD];
+                if (sD && (FD.type !== sD.type || !sD.componentTypes.includes(FD.componentType) || FD.componentType === hD === !!FD.normalized)) return `stores ${DD} as ${nD(FD)}`;
+                if (eD.has(DD) && FD.count !== uD) return "has vertex attributes of different lengths"
+              }
+              if (UD) {
+                if (void 0 === FD.indices) return dD;
+                for (const JD in UD.attributes)
+                  if (eD.has(JD) && void 0 === xD[JD]) return dD;
+                if (void 0 === UD.attributes.POSITION) return dD;
+                const DD = BD(FD.indices, QD.length) ? QD[FD.indices].count : -1;
+                if (0 === DD) return dD;
+                if (-1 === pJ) pJ = UD.bufferView, zJ = uD, jJ = DD;
+                else {
+                  tJ ??= new Map([
+                    [pJ, [zJ, jJ]]
+                  ]);
+                  const JD = tJ.get(UD.bufferView);
+                  if (JD && (JD[0] !== uD || JD[1] !== DD)) return dD;
+                  tJ.set(UD.bufferView, null !== JD && void 0 !== JD ? JD : [uD, DD])
+                }
+              }
+              let pD = uD;
+              if (void 0 !== FD.indices) {
+                if (!BD(FD.indices, QD.length)) return dD;
+                const DD = QD[FD.indices];
+                if ("SCALAR" !== DD.type) return dD;
+                if (5121 === DD.componentType) return "uses 8-bit indices";
+                var rJ;
+                if (5123 !== DD.componentType && 5125 !== DD.componentType) return `stores indices as ${null!==(rJ=kD.e[DD.componentType])&&void 0!==rJ?rJ:DD.componentType}`;
+                if (!UD && void 0 === DD.bufferView) return dD;
+                pD = DD.count
+              }
+              if (4 === sD && pD % 3 !== 0) return dD
+            }
+          }
+          let GJ = 0,
+            BJ = 0,
+            LJ = 0;
+          for (let kD = 0; kD < WD.length; kD++) {
+            const DD = WD[kD].mesh;
+            if (void 0 !== DD && xJ.has(kD))
+              for (const JD of AD[DD].primitives) LJ++, GJ += QD[JD.attributes.POSITION].count, void 0 !== JD.indices && (BJ += QD[JD.indices].count)
+          }
+          const SJ = null !== (RD = null !== (HD = GD(GJ, sD.vertices, "vertices")) && void 0 !== HD ? HD : GD(BJ, sD.indices, "indices")) && void 0 !== RD ? RD : GD(LJ, sD.primitives, "primitives");
+          if (SJ) return SJ;
+          for (const kD of DJ) {
+            var fJ, nJ;
+            if (void 0 !== kD.emissiveTexture) return "uses an emissive texture";
+            const JD = null !== (fJ = kD.alphaMode) && void 0 !== fJ ? fJ : "OPAQUE";
+            if ("OPAQUE" !== JD && "MASK" !== JD && "BLEND" !== JD) return dD;
+            const FD = null === (nJ = kD.pbrMetallicRoughness) || void 0 === nJ ? void 0 : nJ.baseColorTexture;
+            if (FD) {
+              var qJ, IJ, cJ, CJ, ZJ;
+              const JD = null !== (qJ = DD.extensionsUsed) && void 0 !== qJ && qJ.includes("KHR_texture_transform") ? null === (IJ = FD.extensions) || void 0 === IJ ? void 0 : IJ.KHR_texture_transform : void 0;
+              if (0 !== (null !== (cJ = FD.texCoord) && void 0 !== cJ ? cJ : 0) || 0 !== (null !== (CJ = null === JD || void 0 === JD ? void 0 : JD.texCoord) && void 0 !== CJ ? CJ : 0)) return "uses a second UV set";
+              const kD = JJ[FD.index];
+              if (!kD || !BD(kD.source, FJ.length) || void 0 !== kD.sampler && !BD(kD.sampler, null === (ZJ = DD.samplers) || void 0 === ZJ ? void 0 : ZJ.length)) return dD
+            }
+          }
+          for (const kD of FJ) {
+            if (void 0 !== kD.uri) return uD;
+            if (void 0 === kD.bufferView) return dD;
+            const FD = ZD(DD, JD, kD.bufferView);
+            if (!FD) return dD;
+            if ("image/png" !== kD.mimeType) {
+              var VJ, bJ, TJ;
+              return `has ${cD(null!==(VJ=null!==(bJ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(TJ=kD.mimeType)&&void 0!==TJ?TJ:""])&&void 0!==bJ?bJ:kD.mimeType)&&void 0!==VJ?VJ:"untyped")} image`
+            }
+            if (!ID(FD)) return `has ${cD(qD(FD))} image`;
+            const UD = new DataView(FD.buffer, FD.byteOffset, FD.byteLength),
+              xD = UD.getUint32(16),
+              pD = UD.getUint32(20);
+            if (xD > sD.imageSide || pD > sD.imageSide) return `has a ${xD} \xd7 ${pD} image (the limit is ${sD.imageSide})`
+          }
+          return null
+        }(DD, JD)
+      } catch {
+        return dD
       }
     }
 
-    function Ip() {
-      return ap
-    }
-
-    function lp(pp) {
-      null === ap ? Dp.push(pp) : Bp(pp, ap)
-    }
-
-    function bp(pp) {
-      return Tp ??= Promise.all([gp.e(132), gp.e(97), gp.e(199), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(292), gp.e(125), gp.e(329), gp.e(270), gp.e(330), gp.e(118), gp.e(107), gp.e(56), gp.e(122), gp.e(208), gp.e(311), gp.e(154), gp.e(331), gp.e(79)]).then((() => gp(45335))).then((op => {
-        op.loadAudio(pp), ap = op;
-        for (const pp of Dp.splice(0)) Bp(pp, op);
-        return op
-      })).catch((pp => {
-        throw Tp = null, pp
-      })), Tp
-    }
-    async function jp(pp, op) {
+    function iD(DD) {
+      const JD = bD(DD.byteLength);
+      if (JD) return JD;
       try {
-        const gp = await bp(pp);
-        await gp.loadClientGame(op)
-      } catch (gp) {
-        throw new Zp(gp)
+        const {
+          json: JD,
+          bin: FD
+        } = (0, kD.y)(DD);
+        return TD(JD, FD)
+      } catch (FD) {
+        if (FD instanceof kD.n) return FD.reason;
+        throw FD
       }
-    }
-
-    function qp(pp, op) {
-      zp = {
-        running: pp,
-        shell: op
-      }
-    }
-
-    function Cp() {
-      return Op
-    }
-    async function ip(pp) {
-      const op = zp;
-      if ((null === op || void 0 === op ? void 0 : op.running) !== pp) throw new Error("the core's session has ended");
-      const gp = await bp(op.shell.audio).catch((pp => {
-        throw new Zp(pp)
-      }));
-      if (null !== Op) return Op;
-      if (zp !== op || pp.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Op = gp.startGameHost(pp, op.shell), null === Op) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Op
-    }
-
-    function Up() {
-      null !== Op && (null !== ap ? ap.endGameHost(Op) : Op.closeGame()), Op = null, zp = null
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

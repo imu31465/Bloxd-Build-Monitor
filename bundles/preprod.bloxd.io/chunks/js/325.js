@@ -1,1237 +1,983 @@
-/*! For license information please see wzxp2c.325.c388e5f9.chunk.js.LICENSE.txt */
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  42847: (pp, op, gp) => {
-    gp.d(op, {
-      B: () => Ip,
-      E: () => bp,
-      G: () => Pp,
-      K: () => qp,
-      M: () => ip,
-      O: () => Ap,
-      S: () => rp,
-      V: () => dp,
-      Z: () => Cp,
-      ab: () => Up,
-      b: () => jp,
-      cb: () => Lp,
-      e: () => Rp,
-      eb: () => Jp,
-      h: () => Sp,
-      ib: () => Vp,
-      j: () => vp,
-      n: () => Dp,
-      r: () => Op,
-      s: () => wp,
-      t: () => Mp,
-      v: () => yp,
-      w: () => kp,
-      x: () => lp
+  43093: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => pJ
     });
-    const Zp = function(pp) {
-        const op = [];
-        let gp = 0;
-        for (let Zp = 0; Zp < pp.length; Zp++) {
-          let Tp = pp.charCodeAt(Zp);
-          Tp < 128 ? op[gp++] = Tp : Tp < 2048 ? (op[gp++] = Tp >> 6 | 192, op[gp++] = 63 & Tp | 128) : 55296 === (64512 & Tp) && Zp + 1 < pp.length && 56320 === (64512 & pp.charCodeAt(Zp + 1)) ? (Tp = 65536 + ((1023 & Tp) << 10) + (1023 & pp.charCodeAt(++Zp)), op[gp++] = Tp >> 18 | 240, op[gp++] = Tp >> 12 & 63 | 128, op[gp++] = Tp >> 6 & 63 | 128, op[gp++] = 63 & Tp | 128) : (op[gp++] = Tp >> 12 | 224, op[gp++] = Tp >> 6 & 63 | 128, op[gp++] = 63 & Tp | 128)
-        }
-        return op
-      },
-      Tp = {
-        byteToCharMap_: null,
-        charToByteMap_: null,
-        byteToCharMapWebSafe_: null,
-        charToByteMapWebSafe_: null,
-        ENCODED_VALS_BASE: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
-        get ENCODED_VALS() {
-          return this.ENCODED_VALS_BASE + "+/="
-        },
-        get ENCODED_VALS_WEBSAFE() {
-          return this.ENCODED_VALS_BASE + "-_."
-        },
-        HAS_NATIVE_SUPPORT: "function" === typeof atob,
-        encodeByteArray(pp, op) {
-          if (!Array.isArray(pp)) throw Error("encodeByteArray takes an array as a parameter");
-          this.init_();
-          const gp = op ? this.byteToCharMapWebSafe_ : this.byteToCharMap_,
-            Zp = [];
-          for (let Tp = 0; Tp < pp.length; Tp += 3) {
-            const op = pp[Tp],
-              zp = Tp + 1 < pp.length,
-              Op = zp ? pp[Tp + 1] : 0,
-              Dp = Tp + 2 < pp.length,
-              ap = Dp ? pp[Tp + 2] : 0,
-              Bp = op >> 2,
-              Ip = (3 & op) << 4 | Op >> 4;
-            let lp = (15 & Op) << 2 | ap >> 6,
-              bp = 63 & ap;
-            Dp || (bp = 64, zp || (lp = 64)), Zp.push(gp[Bp], gp[Ip], gp[lp], gp[bp])
-          }
-          return Zp.join("")
-        },
-        encodeString(pp, op) {
-          return this.HAS_NATIVE_SUPPORT && !op ? btoa(pp) : this.encodeByteArray(Zp(pp), op)
-        },
-        decodeString(pp, op) {
-          return this.HAS_NATIVE_SUPPORT && !op ? atob(pp) : function(pp) {
-            const op = [];
-            let gp = 0,
-              Zp = 0;
-            for (; gp < pp.length;) {
-              const Tp = pp[gp++];
-              if (Tp < 128) op[Zp++] = String.fromCharCode(Tp);
-              else if (Tp > 191 && Tp < 224) {
-                const zp = pp[gp++];
-                op[Zp++] = String.fromCharCode((31 & Tp) << 6 | 63 & zp)
-              } else if (Tp > 239 && Tp < 365) {
-                const zp = ((7 & Tp) << 18 | (63 & pp[gp++]) << 12 | (63 & pp[gp++]) << 6 | 63 & pp[gp++]) - 65536;
-                op[Zp++] = String.fromCharCode(55296 + (zp >> 10)), op[Zp++] = String.fromCharCode(56320 + (1023 & zp))
-              } else {
-                const zp = pp[gp++],
-                  Op = pp[gp++];
-                op[Zp++] = String.fromCharCode((15 & Tp) << 12 | (63 & zp) << 6 | 63 & Op)
-              }
-            }
-            return op.join("")
-          }(this.decodeStringToByteArray(pp, op))
-        },
-        decodeStringToByteArray(pp, op) {
-          this.init_();
-          const gp = op ? this.charToByteMapWebSafe_ : this.charToByteMap_,
-            Zp = [];
-          for (let Tp = 0; Tp < pp.length;) {
-            const op = gp[pp.charAt(Tp++)],
-              Op = Tp < pp.length ? gp[pp.charAt(Tp)] : 0;
-            ++Tp;
-            const Dp = Tp < pp.length ? gp[pp.charAt(Tp)] : 64;
-            ++Tp;
-            const ap = Tp < pp.length ? gp[pp.charAt(Tp)] : 64;
-            if (++Tp, null == op || null == Op || null == Dp || null == ap) throw new zp;
-            const Bp = op << 2 | Op >> 4;
-            if (Zp.push(Bp), 64 !== Dp) {
-              const pp = Op << 4 & 240 | Dp >> 2;
-              if (Zp.push(pp), 64 !== ap) {
-                const pp = Dp << 6 & 192 | ap;
-                Zp.push(pp)
-              }
-            }
-          }
-          return Zp
-        },
-        init_() {
-          if (!this.byteToCharMap_) {
-            this.byteToCharMap_ = {}, this.charToByteMap_ = {}, this.byteToCharMapWebSafe_ = {}, this.charToByteMapWebSafe_ = {};
-            for (let pp = 0; pp < this.ENCODED_VALS.length; pp++) this.byteToCharMap_[pp] = this.ENCODED_VALS.charAt(pp), this.charToByteMap_[this.byteToCharMap_[pp]] = pp, this.byteToCharMapWebSafe_[pp] = this.ENCODED_VALS_WEBSAFE.charAt(pp), this.charToByteMapWebSafe_[this.byteToCharMapWebSafe_[pp]] = pp, pp >= this.ENCODED_VALS_BASE.length && (this.charToByteMap_[this.ENCODED_VALS_WEBSAFE.charAt(pp)] = pp, this.charToByteMapWebSafe_[this.ENCODED_VALS.charAt(pp)] = pp)
-          }
-        }
-      };
-    class zp extends Error {
-      constructor() {
-        super(...arguments), this.name = "DecodeBase64StringError"
+    FD(9234);
+    var kD = FD(66),
+      sD = FD(43101),
+      UD = FD(43382),
+      xD = FD(43510),
+      dD = FD(43555),
+      uD = FD(43565),
+      pD = FD(43680),
+      zD = FD(43682),
+      jD = FD(43276),
+      tD = FD(43340),
+      eD = FD(43691),
+      yD = FD(43704),
+      hD = FD(43721);
+
+    function rD(DD) {
+      let JD = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const FD = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        kD = [],
+        sD = DD.width || DD.size || 1,
+        UD = DD.height || DD.size || 1,
+        xD = DD.depth || DD.size || 1,
+        dD = DD.wrap || !1;
+      let uD = void 0 === DD.topBaseAt ? 1 : DD.topBaseAt,
+        pD = void 0 === DD.bottomBaseAt ? 0 : DD.bottomBaseAt;
+      uD = (uD + 4) % 4, pD = (pD + 4) % 4;
+      let zD = [2, 0, 3, 1][uD],
+        eD = [2, 0, 1, 3][pD],
+        rD = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (dD) {
+        JD = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], rD = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let DD = [
+            [1, 1, 1],
+            [-1, 1, 1],
+            [-1, 1, -1],
+            [1, 1, -1]
+          ],
+          FD = [
+            [-1, -1, 1],
+            [1, -1, 1],
+            [1, -1, -1],
+            [-1, -1, -1]
+          ];
+        const kD = [17, 18, 19, 16],
+          sD = [22, 23, 20, 21];
+        for (; zD > 0;) DD.unshift(DD.pop()), kD.unshift(kD.pop()), zD--;
+        for (; eD > 0;) FD.unshift(FD.pop()), sD.unshift(sD.pop()), eD--;
+        DD = DD.flat(), FD = FD.flat(), rD = rD.concat(DD).concat(FD), JD.push(kD[0], kD[2], kD[3], kD[0], kD[1], kD[2]), JD.push(sD[0], sD[2], sD[3], sD[0], sD[1], sD[2])
       }
-    }
-    const Op = function(pp) {
-        return function(pp) {
-          const op = Zp(pp);
-          return Tp.encodeByteArray(op, !0)
-        }(pp).replace(/\./g, "")
-      },
-      Dp = function(pp) {
-        try {
-          return Tp.decodeString(pp, !0)
-        } catch (op) {
-          console.error("base64Decode failed: ", op)
-        }
-        return null
-      };
-    const ap = () => function() {
-        if ("undefined" !== typeof self) return self;
-        if ("undefined" !== typeof window) return window;
-        if ("undefined" !== typeof gp.g) return gp.g;
-        throw new Error("Unable to locate global object.")
-      }().__FIREBASE_DEFAULTS__,
-      Bp = () => {
-        try {
-          return ap() || (() => {
-            if ("undefined" === typeof process) return
-          })() || (() => {
-            if ("undefined" === typeof document) return;
-            let pp;
-            try {
-              pp = document.cookie.match(/__FIREBASE_DEFAULTS__=([^;]+)/)
-            } catch (gp) {
-              return
-            }
-            const op = pp && Dp(pp[1]);
-            return op && JSON.parse(op)
-          })()
-        } catch (pp) {
-          return void console.info(`Unable to get __FIREBASE_DEFAULTS__ due to: ${pp}`)
-        }
-      },
-      Ip = pp => {
-        var op, gp;
-        return null === (gp = null === (op = Bp()) || void 0 === op ? void 0 : op.emulatorHosts) || void 0 === gp ? void 0 : gp[pp]
-      },
-      lp = () => {
-        var pp;
-        return null === (pp = Bp()) || void 0 === pp ? void 0 : pp.config
-      },
-      bp = pp => {
-        var op;
-        return null === (op = Bp()) || void 0 === op ? void 0 : op[`_${pp}`]
-      };
-    class jp {
-      constructor() {
-        this.reject = () => {}, this.resolve = () => {}, this.promise = new Promise(((pp, op) => {
-          this.resolve = pp, this.reject = op
-        }))
+      const GD = [sD / 2, UD / 2, xD / 2],
+        BD = rD.reduce(((DD, JD, FD) => DD.concat(JD * GD[FD % 3])), []),
+        LD = 0 === DD.sideOrientation ? 0 : DD.sideOrientation || yD.c.DEFAULTSIDE,
+        SD = DD.faceUV || new Array(6),
+        fD = DD.faceColors,
+        nD = [];
+      for (let yD = 0; yD < 6; yD++) void 0 === SD[yD] && (SD[yD] = new jD.m(0, 0, 1, 1)), fD && void 0 === fD[yD] && (fD[yD] = new tD.h(1, 1, 1, 1));
+      for (let jD = 0; jD < 6; jD++)
+        if (kD.push(SD[jD].z, hD.c ? 1 - SD[jD].w : SD[jD].w), kD.push(SD[jD].x, hD.c ? 1 - SD[jD].w : SD[jD].w), kD.push(SD[jD].x, hD.c ? 1 - SD[jD].y : SD[jD].y), kD.push(SD[jD].z, hD.c ? 1 - SD[jD].y : SD[jD].y), fD)
+          for (let DD = 0; DD < 4; DD++) nD.push(fD[jD].r, fD[jD].g, fD[jD].b, fD[jD].a);
+      yD.c._ComputeSides(LD, BD, JD, FD, kD, DD.frontUVs, DD.backUVs);
+      const qD = new yD.c;
+      if (qD.indices = JD, qD.positions = BD, qD.normals = FD, qD.uvs = kD, fD) {
+        const DD = LD === yD.c.DOUBLESIDE ? nD.concat(nD) : nD;
+        qD.colors = DD
       }
-      wrapCallback(pp) {
-        return (op, gp) => {
-          op ? this.reject(op) : this.resolve(gp), "function" === typeof pp && (this.promise.catch((() => {})), 1 === pp.length ? pp(op) : pp(op, gp))
-        }
-      }
+      return qD
     }
 
-    function qp() {
-      return "undefined" !== typeof navigator && "string" === typeof navigator.userAgent ? navigator.userAgent : ""
+    function GD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kD = new eD.b(DD, FD);
+      JD.sideOrientation = eD.b._GetDefaultSideOrientation(JD.sideOrientation), kD._originalBuilderSideOrientation = JD.sideOrientation;
+      return rD(JD).applyToMesh(kD, JD.updatable), kD
     }
-
-    function Cp() {
-      return "undefined" !== typeof window && !!(window.cordova || window.phonegap || window.PhoneGap) && /ios|iphone|ipod|ipad|android|blackberry|iemobile/i.test(qp())
-    }
-
-    function ip() {
-      const pp = "object" === typeof chrome ? chrome.runtime : "object" === typeof browser ? browser.runtime : void 0;
-      return "object" === typeof pp && void 0 !== pp.id
-    }
-
-    function Up() {
-      return "object" === typeof navigator && "ReactNative" === navigator.product
-    }
-
-    function rp() {
-      const pp = qp();
-      return pp.indexOf("MSIE ") >= 0 || pp.indexOf("Trident/") >= 0
-    }
-
-    function dp() {
-      try {
-        return "object" === typeof indexedDB
-      } catch (pp) {
-        return !1
-      }
-    }
-
-    function Vp() {
-      return new Promise(((pp, op) => {
-        try {
-          let gp = !0;
-          const Zp = "validate-browser-context-for-indexeddb-analytics-module",
-            Tp = self.indexedDB.open(Zp);
-          Tp.onsuccess = () => {
-            Tp.result.close(), gp || self.indexedDB.deleteDatabase(Zp), pp(!0)
-          }, Tp.onupgradeneeded = () => {
-            gp = !1
-          }, Tp.onerror = () => {
-            var pp;
-            op((null === (pp = Tp.error) || void 0 === pp ? void 0 : pp.message) || "")
-          }
-        } catch (gp) {
-          op(gp)
-        }
-      }))
-    }
-
-    function vp() {
-      return !("undefined" === typeof navigator || !navigator.cookieEnabled)
-    }
-    class Sp extends Error {
-      constructor(pp, op, gp) {
-        super(op), this.code = pp, this.customData = gp, this.name = "FirebaseError", Object.setPrototypeOf(this, Sp.prototype), Error.captureStackTrace && Error.captureStackTrace(this, Rp.prototype.create)
-      }
-    }
-    class Rp {
-      constructor(pp, op, gp) {
-        this.service = pp, this.serviceName = op, this.errors = gp
-      }
-      create(pp) {
-        const op = (arguments.length <= 1 ? void 0 : arguments[1]) || {},
-          gp = `${this.service}/${pp}`,
-          Zp = this.errors[pp],
-          Tp = Zp ? function(pp, op) {
-            return pp.replace(Fp, ((pp, gp) => {
-              const Zp = op[gp];
-              return null != Zp ? String(Zp) : `<${gp}?>`
-            }))
-          }(Zp, op) : "Error",
-          zp = `${this.serviceName}: ${Tp} (${gp}).`;
-        return new Sp(gp, zp, op)
-      }
-    }
-    const Fp = /\{\$([^}]+)}/g;
-
-    function Ap(pp) {
-      for (const op in pp)
-        if (Object.prototype.hasOwnProperty.call(pp, op)) return !1;
-      return !0
-    }
-
-    function yp(pp, op) {
-      if (pp === op) return !0;
-      const gp = Object.keys(pp),
-        Zp = Object.keys(op);
-      for (const Tp of gp) {
-        if (!Zp.includes(Tp)) return !1;
-        const gp = pp[Tp],
-          zp = op[Tp];
-        if (sp(gp) && sp(zp)) {
-          if (!yp(gp, zp)) return !1
-        } else if (gp !== zp) return !1
-      }
-      for (const Tp of Zp)
-        if (!gp.includes(Tp)) return !1;
-      return !0
-    }
-
-    function sp(pp) {
-      return null !== pp && "object" === typeof pp
-    }
-
-    function Jp(pp) {
-      const op = [];
-      for (const [gp, Zp] of Object.entries(pp)) Array.isArray(Zp) ? Zp.forEach((pp => {
-        op.push(encodeURIComponent(gp) + "=" + encodeURIComponent(pp))
-      })) : op.push(encodeURIComponent(gp) + "=" + encodeURIComponent(Zp));
-      return op.length ? "&" + op.join("&") : ""
-    }
-
-    function Lp(pp) {
-      const op = {};
-      return pp.replace(/^\?/, "").split("&").forEach((pp => {
-        if (pp) {
-          const [gp, Zp] = pp.split("=");
-          op[decodeURIComponent(gp)] = decodeURIComponent(Zp)
-        }
-      })), op
-    }
-
-    function kp(pp) {
-      const op = pp.indexOf("?");
-      if (!op) return "";
-      const gp = pp.indexOf("#", op);
-      return pp.substring(op, gp > 0 ? gp : void 0)
-    }
-
-    function Mp(pp, op) {
-      const gp = new np(pp, op);
-      return gp.subscribe.bind(gp)
-    }
-    class np {
-      constructor(pp, op) {
-        this.observers = [], this.unsubscribes = [], this.observerCount = 0, this.task = Promise.resolve(), this.finalized = !1, this.onNoObservers = op, this.task.then((() => {
-          pp(this)
-        })).catch((pp => {
-          this.error(pp)
-        }))
-      }
-      next(pp) {
-        this.forEachObserver((op => {
-          op.next(pp)
-        }))
-      }
-      error(pp) {
-        this.forEachObserver((op => {
-          op.error(pp)
-        })), this.close(pp)
-      }
-      complete() {
-        this.forEachObserver((pp => {
-          pp.complete()
-        })), this.close()
-      }
-      subscribe(pp, op, gp) {
-        let Zp;
-        if (void 0 === pp && void 0 === op && void 0 === gp) throw new Error("Missing Observer.");
-        Zp = function(pp, op) {
-          if ("object" !== typeof pp || null === pp) return !1;
-          for (const gp of op)
-            if (gp in pp && "function" === typeof pp[gp]) return !0;
-          return !1
-        }(pp, ["next", "error", "complete"]) ? pp : {
-          next: pp,
-          error: op,
-          complete: gp
-        }, void 0 === Zp.next && (Zp.next = Xp), void 0 === Zp.error && (Zp.error = Xp), void 0 === Zp.complete && (Zp.complete = Xp);
-        const Tp = this.unsubscribeOne.bind(this, this.observers.length);
-        return this.finalized && this.task.then((() => {
-          try {
-            this.finalError ? Zp.error(this.finalError) : Zp.complete()
-          } catch (pp) {}
-        })), this.observers.push(Zp), Tp
-      }
-      unsubscribeOne(pp) {
-        void 0 !== this.observers && void 0 !== this.observers[pp] && (delete this.observers[pp], this.observerCount -= 1, 0 === this.observerCount && void 0 !== this.onNoObservers && this.onNoObservers(this))
-      }
-      forEachObserver(pp) {
-        if (!this.finalized)
-          for (let op = 0; op < this.observers.length; op++) this.sendOne(op, pp)
-      }
-      sendOne(pp, op) {
-        this.task.then((() => {
-          if (void 0 !== this.observers && void 0 !== this.observers[pp]) try {
-            op(this.observers[pp])
-          } catch (gp) {
-            "undefined" !== typeof console && console.error && console.error(gp)
-          }
-        }))
-      }
-      close(pp) {
-        this.finalized || (this.finalized = !0, void 0 !== pp && (this.finalError = pp), this.task.then((() => {
-          this.observers = void 0, this.onNoObservers = void 0
-        })))
-      }
-    }
-
-    function Xp() {}
-    const mp = 1e3,
-      Wp = 2,
-      cp = 144e5,
-      Gp = .5;
-
-    function wp(pp) {
-      let op = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Wp;
-      const gp = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mp) * Math.pow(op, pp),
-        Zp = Math.round(Gp * gp * (Math.random() - .5) * 2);
-      return Math.min(cp, gp + Zp)
-    }
-
-    function Pp(pp) {
-      return pp && pp._delegate ? pp._delegate : pp
-    }
-  },
-  42838: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp.h,
-      h: () => jo,
-      l: () => Np,
-      o: () => Zo,
-      q: () => To,
-      r: () => oo,
-      t: () => ao,
-      w: () => go,
-      y: () => Oo,
-      B: () => zo,
-      D: () => Do,
-      E: () => Uo,
-      K: () => Co,
-      H: () => io,
-      M: () => qo,
-      O: () => Vo,
-      R: () => ro,
-      V: () => vo
+    let BD = !1;
+    BD || (BD = !0, yD.c.CreateBox = rD, eD.b.CreateBox = function(DD, JD) {
+      return GD(DD, {
+        size: JD,
+        sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
+        updatable: arguments.length > 3 ? arguments[3] : void 0
+      }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     });
-    var Zp = gp(42845),
-      Tp = gp(42851),
-      zp = gp(42847);
-    let Op, Dp;
-    const ap = new WeakMap,
-      Bp = new WeakMap,
-      Ip = new WeakMap,
-      lp = new WeakMap,
-      bp = new WeakMap;
-    let jp = {
-      get(pp, op, gp) {
-        if (pp instanceof IDBTransaction) {
-          if ("done" === op) return Bp.get(pp);
-          if ("objectStoreNames" === op) return pp.objectStoreNames || Ip.get(pp);
-          if ("store" === op) return gp.objectStoreNames[1] ? void 0 : gp.objectStore(gp.objectStoreNames[0])
-        }
-        return ip(pp[op])
-      },
-      set: (pp, op, gp) => (pp[op] = gp, !0),
-      has: (pp, op) => pp instanceof IDBTransaction && ("done" === op || "store" === op) || op in pp
-    };
+    var LD = FD(43737),
+      SD = FD(43442),
+      fD = FD(43127);
 
-    function qp(pp) {
-      return pp !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (Dp || (Dp = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(pp) ? function() {
-        for (var op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
-        return pp.apply(Up(this), gp), ip(ap.get(this))
-      } : function() {
-        for (var op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
-        return ip(pp.apply(Up(this), gp))
-      } : function(op) {
-        for (var gp = arguments.length, Zp = new Array(gp > 1 ? gp - 1 : 0), Tp = 1; Tp < gp; Tp++) Zp[Tp - 1] = arguments[Tp];
-        const zp = pp.call(Up(this), op, ...Zp);
-        return Ip.set(zp, op.sort ? op.sort() : [op]), ip(zp)
-      }
-    }
-
-    function Cp(pp) {
-      return "function" === typeof pp ? qp(pp) : (pp instanceof IDBTransaction && function(pp) {
-        if (Bp.has(pp)) return;
-        const op = new Promise(((op, gp) => {
-          const Zp = () => {
-              pp.removeEventListener("complete", Tp), pp.removeEventListener("error", zp), pp.removeEventListener("abort", zp)
-            },
-            Tp = () => {
-              op(), Zp()
-            },
-            zp = () => {
-              gp(pp.error || new DOMException("AbortError", "AbortError")), Zp()
-            };
-          pp.addEventListener("complete", Tp), pp.addEventListener("error", zp), pp.addEventListener("abort", zp)
-        }));
-        Bp.set(pp, op)
-      }(pp), op = pp, (Op || (Op = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((pp => op instanceof pp)) ? new Proxy(pp, jp) : pp);
-      var op
-    }
-
-    function ip(pp) {
-      if (pp instanceof IDBRequest) return function(pp) {
-        const op = new Promise(((op, gp) => {
-          const Zp = () => {
-              pp.removeEventListener("success", Tp), pp.removeEventListener("error", zp)
-            },
-            Tp = () => {
-              op(ip(pp.result)), Zp()
-            },
-            zp = () => {
-              gp(pp.error), Zp()
-            };
-          pp.addEventListener("success", Tp), pp.addEventListener("error", zp)
-        }));
-        return op.then((op => {
-          op instanceof IDBCursor && ap.set(op, pp)
-        })).catch((() => {})), bp.set(op, pp), op
-      }(pp);
-      if (lp.has(pp)) return lp.get(pp);
-      const op = Cp(pp);
-      return op !== pp && (lp.set(pp, op), bp.set(op, pp)), op
-    }
-    const Up = pp => bp.get(pp);
-    const rp = ["get", "getKey", "getAll", "getAllKeys", "count"],
-      dp = ["put", "add", "delete", "clear"],
-      Vp = new Map;
-
-    function vp(pp, op) {
-      if (!(pp instanceof IDBDatabase) || op in pp || "string" !== typeof op) return;
-      if (Vp.get(op)) return Vp.get(op);
-      const gp = op.replace(/FromIndex$/, ""),
-        Zp = op !== gp,
-        Tp = dp.includes(gp);
-      if (!(gp in (Zp ? IDBIndex : IDBObjectStore).prototype) || !Tp && !rp.includes(gp)) return;
-      const zp = async function(pp) {
-        const op = this.transaction(pp, Tp ? "readwrite" : "readonly");
-        let zp = op.store;
-        for (var Op = arguments.length, Dp = new Array(Op > 1 ? Op - 1 : 0), ap = 1; ap < Op; ap++) Dp[ap - 1] = arguments[ap];
-        return Zp && (zp = zp.index(Dp.shift())), (await Promise.all([zp[gp](...Dp), Tp && op.done]))[0]
-      };
-      return Vp.set(op, zp), zp
-    }
-    jp = (pp => ({
-      ...pp,
-      get: (op, gp, Zp) => vp(op, gp) || pp.get(op, gp, Zp),
-      has: (op, gp) => !!vp(op, gp) || pp.has(op, gp)
-    }))(jp);
-    class Sp {
-      constructor(pp) {
-        this.container = pp
-      }
-      getPlatformInfoString() {
-        return this.container.getProviders().map((pp => {
-          if (function(pp) {
-              const op = pp.getComponent();
-              return "VERSION" === (null === op || void 0 === op ? void 0 : op.type)
-            }(pp)) {
-            const op = pp.getImmediate();
-            return `${op.library}/${op.version}`
+    function nD(DD) {
+      const JD = [],
+        FD = [],
+        kD = DD.lines,
+        sD = DD.colors,
+        UD = [];
+      let xD = 0;
+      for (let uD = 0; uD < kD.length; uD++) {
+        const DD = kD[uD];
+        for (let kD = 0; kD < DD.length; kD++) {
+          const {
+            x: dD,
+            y: pD,
+            z: zD
+          } = DD[kD];
+          if (FD.push(dD, pD, zD), sD) {
+            const DD = sD[uD],
+              {
+                r: JD,
+                g: FD,
+                b: xD,
+                a: dD
+              } = DD[kD];
+            UD.push(JD, FD, xD, dD)
           }
-          return null
-        })).filter((pp => pp)).join(" ")
-      }
-    }
-    const Rp = "@firebase/app",
-      Fp = "0.9.13",
-      Ap = new Tp.e("@firebase/app"),
-      yp = "@firebase/app-compat",
-      sp = "@firebase/analytics-compat",
-      Jp = "@firebase/analytics",
-      Lp = "@firebase/app-check-compat",
-      kp = "@firebase/app-check",
-      Mp = "@firebase/auth",
-      np = "@firebase/auth-compat",
-      Xp = "@firebase/database",
-      mp = "@firebase/database-compat",
-      Wp = "@firebase/functions",
-      cp = "@firebase/functions-compat",
-      Gp = "@firebase/installations",
-      wp = "@firebase/installations-compat",
-      Pp = "@firebase/messaging",
-      Hp = "@firebase/messaging-compat",
-      Yp = "@firebase/performance",
-      xp = "@firebase/performance-compat",
-      Qp = "@firebase/remote-config",
-      Ep = "@firebase/remote-config-compat",
-      hp = "@firebase/storage",
-      tp = "@firebase/storage-compat",
-      ep = "@firebase/firestore",
-      fp = "@firebase/firestore-compat",
-      Kp = "firebase",
-      Np = "[DEFAULT]",
-      po = {
-        [Rp]: "fire-core",
-        [yp]: "fire-core-compat",
-        [Jp]: "fire-analytics",
-        [sp]: "fire-analytics-compat",
-        [kp]: "fire-app-check",
-        [Lp]: "fire-app-check-compat",
-        [Mp]: "fire-auth",
-        [np]: "fire-auth-compat",
-        [Xp]: "fire-rtdb",
-        [mp]: "fire-rtdb-compat",
-        [Wp]: "fire-fn",
-        [cp]: "fire-fn-compat",
-        [Gp]: "fire-iid",
-        [wp]: "fire-iid-compat",
-        [Pp]: "fire-fcm",
-        [Hp]: "fire-fcm-compat",
-        [Yp]: "fire-perf",
-        [xp]: "fire-perf-compat",
-        [Qp]: "fire-rc",
-        [Ep]: "fire-rc-compat",
-        [hp]: "fire-gcs",
-        [tp]: "fire-gcs-compat",
-        [ep]: "fire-fst",
-        [fp]: "fire-fst-compat",
-        "fire-js": "fire-js",
-        [Kp]: "fire-js-all"
-      },
-      oo = new Map,
-      go = new Map;
-
-    function Zo(pp, op) {
-      try {
-        pp.container.YK(op)
-      } catch (gp) {
-        Ap.debug(`Component ${op.name} failed to register with FirebaseApp ${pp.name}`, gp)
-      }
-    }
-
-    function To(pp, op) {
-      pp.container.addOrOverwriteComponent(op)
-    }
-
-    function zo(pp) {
-      const op = pp.name;
-      if (go.has(op)) return Ap.debug(`There were multiple attempts to register component ${op}.`), !1;
-      go.set(op, pp);
-      for (const gp of oo.values()) Zo(gp, pp);
-      return !0
-    }
-
-    function Oo(pp, op) {
-      const gp = pp.container.getProvider("heartbeat").getImmediate({
-        optional: !0
-      });
-      return gp && gp.triggerHeartbeat(), pp.container.getProvider(op)
-    }
-
-    function Do(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Np;
-      Oo(pp, op).clearInstance(gp)
-    }
-
-    function ao() {
-      go.clear()
-    }
-    const Bo = {
-        "no-app": "No Firebase App '{$appName}' has been created - call initializeApp() first",
-        "bad-app-name": "Illegal App name: '{$appName}",
-        "duplicate-app": "Firebase App named '{$appName}' already exists with different options or config",
-        "app-deleted": "Firebase App named '{$appName}' already deleted",
-        "no-options": "Need to provide options, when not being deployed to hosting via source.",
-        "invalid-app-argument": "firebase.{$appName}() takes either no argument or a Firebase App instance.",
-        "invalid-log-argument": "First argument to `onLog` must be null or a function.",
-        "idb-open": "Error thrown when opening IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-get": "Error thrown when reading from IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-set": "Error thrown when writing to IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-delete": "Error thrown when deleting from IndexedDB. Original error: {$originalErrorMessage}."
-      },
-      Io = new zp.e("app", "Firebase", Bo);
-    class bo {
-      constructor(pp, op, gp) {
-        this._isDeleted = !1, this._options = Object.assign({}, pp), this._config = Object.assign({}, op), this._name = op.name, this._automaticDataCollectionEnabled = op.automaticDataCollectionEnabled, this._container = gp, this.container.YK(new Zp.g("app", (() => this), "PUBLIC"))
-      }
-      get automaticDataCollectionEnabled() {
-        return this.checkDestroyed(), this._automaticDataCollectionEnabled
-      }
-      set automaticDataCollectionEnabled(pp) {
-        this.checkDestroyed(), this._automaticDataCollectionEnabled = pp
-      }
-      get name() {
-        return this.checkDestroyed(), this._name
-      }
-      get options() {
-        return this.checkDestroyed(), this._options
-      }
-      get config() {
-        return this.checkDestroyed(), this._config
-      }
-      get container() {
-        return this._container
-      }
-      get isDeleted() {
-        return this._isDeleted
-      }
-      set isDeleted(pp) {
-        this._isDeleted = pp
-      }
-      checkDestroyed() {
-        if (this.isDeleted) throw Io.create("app-deleted", {
-          appName: this._name
-        })
-      }
-    }
-    const jo = "9.23.0";
-
-    function qo(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        gp = pp;
-      if ("object" !== typeof op) {
-        op = {
-          name: op
+          kD > 0 && (JD.push(xD - 1), JD.push(xD)), xD++
         }
       }
-      const Tp = Object.assign({
-          name: Np,
-          automaticDataCollectionEnabled: !1
-        }, op),
-        Op = Tp.name;
-      if ("string" !== typeof Op || !Op) throw Io.create("bad-app-name", {
-        appName: String(Op)
-      });
-      if (gp || (gp = (0, zp.x)()), !gp) throw Io.create("no-options");
-      const Dp = oo.get(Op);
-      if (Dp) {
-        if ((0, zp.v)(gp, Dp.options) && (0, zp.v)(Tp, Dp.config)) return Dp;
-        throw Io.create("duplicate-app", {
-          appName: Op
-        })
+      const dD = new yD.c;
+      return dD.indices = JD, dD.positions = FD, sD && (dD.colors = UD), dD
+    }
+
+    function qD(DD) {
+      const JD = DD.dashSize || 3,
+        FD = DD.gapSize || 1,
+        kD = DD.dashNb || 200,
+        sD = DD.points,
+        UD = [],
+        xD = [],
+        dD = jD.l.Zero();
+      let uD, pD, zD, tD = 0,
+        eD = 0;
+      for (zD = 0; zD < sD.length - 1; zD++) sD[zD + 1].subtractToRef(sD[zD], dD), tD += dD.length();
+      const hD = tD / kD,
+        rD = JD * hD / (JD + FD);
+      for (zD = 0; zD < sD.length - 1; zD++) {
+        sD[zD + 1].subtractToRef(sD[zD], dD), uD = Math.floor(dD.length() / hD), dD.normalize();
+        for (let DD = 0; DD < uD; DD++) pD = hD * DD, UD.push(sD[zD].x + pD * dD.x, sD[zD].y + pD * dD.y, sD[zD].z + pD * dD.z), UD.push(sD[zD].x + (pD + rD) * dD.x, sD[zD].y + (pD + rD) * dD.y, sD[zD].z + (pD + rD) * dD.z), xD.push(eD, eD + 1), eD += 2
       }
-      const ap = new Zp.d(Op);
-      for (const Zp of go.values()) ap.YK(Zp);
-      const Bp = new bo(gp, Tp, ap);
-      return oo.set(Op, Bp), Bp
+      const GD = new yD.c;
+      return GD.positions = UD, GD.indices = xD, GD
     }
 
-    function Co() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Np;
-      const op = oo.get(pp);
-      if (!op && pp === Np && (0, zp.x)()) return qo();
-      if (!op) throw Io.create("no-app", {
-        appName: pp
-      });
-      return op
-    }
-
-    function io() {
-      return Array.from(oo.values())
-    }
-    async function Uo(pp) {
-      const op = pp.name;
-      oo.has(op) && (oo.delete(op), await Promise.all(pp.container.getProviders().map((pp => pp.delete()))), pp.isDeleted = !0)
-    }
-
-    function ro(pp, op, gp) {
-      var Tp;
-      let zp = null !== (Tp = po[pp]) && void 0 !== Tp ? Tp : pp;
-      gp && (zp += `-${gp}`);
-      const Op = zp.match(/\s|\//),
-        Dp = op.match(/\s|\//);
-      if (Op || Dp) {
-        const pp = [`Unable to register library "${zp}" with version "${op}":`];
-        return Op && pp.push(`library name "${zp}" contains illegal characters (whitespace or "/")`), Op && Dp && pp.push("and"), Dp && pp.push(`version name "${op}" contains illegal characters (whitespace or "/")`), void Ap.warn(pp.join(" "))
-      }
-      zo(new Zp.g(`${zp}-version`, (() => ({
-        library: zp,
-        version: op
-      })), "VERSION"))
-    }
-
-    function Vo(pp, op) {
-      if (null !== pp && "function" !== typeof pp) throw Io.create("invalid-log-argument");
-      (0, Tp.l)(pp, op)
-    }
-
-    function vo(pp) {
-      (0, Tp.h)(pp)
-    }
-    const So = "firebase-heartbeat-store";
-    let Ro = null;
-
-    function Fo() {
-      return Ro || (Ro = function(pp, op) {
-        let {
-          blocked: gp,
-          upgrade: Zp,
-          blocking: Tp,
-          terminated: zp
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Op = indexedDB.open(pp, op),
-          Dp = ip(Op);
-        return Zp && Op.addEventListener("upgradeneeded", (pp => {
-          Zp(ip(Op.result), pp.oldVersion, pp.newVersion, ip(Op.transaction), pp)
-        })), gp && Op.addEventListener("blocked", (pp => gp(pp.oldVersion, pp.newVersion, pp))), Dp.then((pp => {
-          zp && pp.addEventListener("close", (() => zp())), Tp && pp.addEventListener("versionchange", (pp => Tp(pp.oldVersion, pp.newVersion, pp)))
-        })).catch((() => {})), Dp
-      }("firebase-heartbeat-database", 1, {
-        upgrade: (pp, op) => {
-          if (0 === op) pp.createObjectStore(So)
+    function ID(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kD = JD.instance,
+        sD = JD.lines,
+        UD = JD.colors;
+      if (kD) {
+        const DD = kD.getVerticesData(SD.k.PositionKind);
+        let JD, FD;
+        UD && (JD = kD.getVerticesData(SD.k.ColorKind));
+        let xD = 0,
+          dD = 0;
+        for (let kD = 0; kD < sD.length; kD++) {
+          const uD = sD[kD];
+          for (let sD = 0; sD < uD.length; sD++) DD[xD] = uD[sD].x, DD[xD + 1] = uD[sD].y, DD[xD + 2] = uD[sD].z, UD && JD && (FD = UD[kD], JD[dD] = FD[sD].r, JD[dD + 1] = FD[sD].g, JD[dD + 2] = FD[sD].b, JD[dD + 3] = FD[sD].a, dD += 4), xD += 3
         }
-      }).catch((pp => {
-        throw Io.create("idb-open", {
-          originalErrorMessage: pp.message
-        })
-      }))), Ro
-    }
-    async function Ao(pp, op) {
-      try {
-        const gp = (await Fo()).transaction(So, "readwrite"),
-          Zp = gp.objectStore(So);
-        await Zp.put(op, yo(pp)), await gp.done
-      } catch (gp) {
-        if (gp instanceof zp.h) Ap.warn(gp.message);
-        else {
-          const pp = Io.create("idb-set", {
-            originalErrorMessage: null === gp || void 0 === gp ? void 0 : gp.message
-          });
-          Ap.warn(pp.message)
-        }
+        return kD.updateVerticesData(SD.k.PositionKind, DD, !1, !1), UD && JD && kD.updateVerticesData(SD.k.ColorKind, JD, !1, !1), kD.refreshBoundingInfo(), kD
       }
+      const xD = !!UD,
+        dD = new LD.d(DD, FD, null, void 0, void 0, xD, JD.useVertexAlpha, JD.material);
+      return nD(JD).applyToMesh(dD, JD.updatable), dD
     }
 
-    function yo(pp) {
-      return `${pp.name}!${pp.options.appId}`
-    }
-    class so {
-      constructor(pp) {
-        this.container = pp, this._heartbeatsCache = null;
-        const op = this.container.getProvider("app").getImmediate();
-        this.NZp = new Lo(op), this._heartbeatsCachePromise = this.NZp.read().then((pp => (this._heartbeatsCache = pp, pp)))
-      }
-      async triggerHeartbeat() {
-        const pp = this.container.getProvider("platform-logger").getImmediate().getPlatformInfoString(),
-          op = Jo();
-        if (null === this._heartbeatsCache && (this._heartbeatsCache = await this._heartbeatsCachePromise), this._heartbeatsCache.lastSentHeartbeatDate !== op && !this._heartbeatsCache.heartbeats.some((pp => pp.date === op))) return this._heartbeatsCache.heartbeats.push({
-          date: op,
-          agent: pp
-        }), this._heartbeatsCache.heartbeats = this._heartbeatsCache.heartbeats.filter((pp => {
-          const op = new Date(pp.date).valueOf();
-          return Date.now() - op <= 2592e6
-        })), this.NZp.overwrite(this._heartbeatsCache)
-      }
-      async getHeartbeatsHeader() {
-        if (null === this._heartbeatsCache && await this._heartbeatsCachePromise, null === this._heartbeatsCache || 0 === this._heartbeatsCache.heartbeats.length) return "";
-        const pp = Jo(),
-          {
-            heartbeatsToSend: op,
-            unsentEntries: gp
-          } = function(pp) {
-            let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1024;
-            const gp = [];
-            let Zp = pp.slice();
-            for (const Tp of pp) {
-              const pp = gp.find((pp => pp.agent === Tp.agent));
-              if (pp) {
-                if (pp.dates.push(Tp.date), ko(gp) > op) {
-                  pp.dates.pop();
-                  break
-                }
-              } else if (gp.push({
-                  agent: Tp.agent,
-                  dates: [Tp.date]
-                }), ko(gp) > op) {
-                gp.pop();
-                break
-              }
-              Zp = Zp.slice(1)
-            }
-            return {
-              heartbeatsToSend: gp,
-              unsentEntries: Zp
-            }
-          }(this._heartbeatsCache.heartbeats),
-          Zp = (0, zp.r)(JSON.stringify({
-            version: 2,
-            heartbeats: op
-          }));
-        return this._heartbeatsCache.lastSentHeartbeatDate = pp, gp.length > 0 ? (this._heartbeatsCache.heartbeats = gp, await this.NZp.overwrite(this._heartbeatsCache)) : (this._heartbeatsCache.heartbeats = [], this.NZp.overwrite(this._heartbeatsCache)), Zp
-      }
+    function cD(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kD = JD.colors ? [JD.colors] : null;
+      return ID(DD, {
+        lines: [JD.points],
+        updatable: JD.updatable,
+        instance: JD.instance,
+        colors: kD,
+        useVertexAlpha: JD.useVertexAlpha,
+        material: JD.material
+      }, FD)
     }
 
-    function Jo() {
-      return (new Date).toISOString().substring(0, 10)
+    function CD(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kD = JD.points,
+        sD = JD.instance,
+        UD = JD.gapSize || 1,
+        xD = JD.dashSize || 3;
+      if (sD) {
+        const DD = DD => {
+          const JD = jD.l.Zero(),
+            FD = DD.length / 6;
+          let UD, xD, dD, uD, pD = 0,
+            zD = 0;
+          for (dD = 0; dD < kD.length - 1; dD++) kD[dD + 1].subtractToRef(kD[dD], JD), pD += JD.length();
+          const tD = pD / FD,
+            eD = sD._creationDataStorage.dashSize,
+            yD = eD * tD / (eD + sD._creationDataStorage.gapSize);
+          for (dD = 0; dD < kD.length - 1; dD++)
+            for (kD[dD + 1].subtractToRef(kD[dD], JD), UD = Math.floor(JD.length() / tD), JD.normalize(), uD = 0; uD < UD && zD < DD.length;) xD = tD * uD, DD[zD] = kD[dD].x + xD * JD.x, DD[zD + 1] = kD[dD].y + xD * JD.y, DD[zD + 2] = kD[dD].z + xD * JD.z, DD[zD + 3] = kD[dD].x + (xD + yD) * JD.x, DD[zD + 4] = kD[dD].y + (xD + yD) * JD.y, DD[zD + 5] = kD[dD].z + (xD + yD) * JD.z, zD += 6, uD++;
+          for (; zD < DD.length;) DD[zD] = kD[dD].x, DD[zD + 1] = kD[dD].y, DD[zD + 2] = kD[dD].z, zD += 3
+        };
+        return (JD.dashNb || JD.dashSize || JD.gapSize || JD.useVertexAlpha || JD.material) && fD.b.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), sD.updateMeshPositions(DD, !1), sD
+      }
+      const dD = new LD.d(DD, FD, null, void 0, void 0, void 0, JD.useVertexAlpha, JD.material);
+      return qD(JD).applyToMesh(dD, JD.updatable), dD._creationDataStorage = new eD.h, dD._creationDataStorage.dashSize = xD, dD._creationDataStorage.gapSize = UD, dD
     }
-    class Lo {
-      constructor(pp) {
-        this.app = pp, this._canUseIndexedDBPromise = this.runIndexedDBEnvironmentCheck()
-      }
-      async runIndexedDBEnvironmentCheck() {
-        return !!(0, zp.V)() && (0, zp.ib)().then((() => !0)).catch((() => !1))
-      }
-      async read() {
-        if (await this._canUseIndexedDBPromise) {
-          return await async function(pp) {
-            try {
-              const op = await Fo();
-              return await op.transaction(So).objectStore(So).get(yo(pp))
-            } catch (op) {
-              if (op instanceof zp.h) Ap.warn(op.message);
-              else {
-                const pp = Io.create("idb-get", {
-                  originalErrorMessage: null === op || void 0 === op ? void 0 : op.message
-                });
-                Ap.warn(pp.message)
-              }
-            }
-          }(this.app) || {
-            heartbeats: []
-          }
-        }
-        return {
-          heartbeats: []
-        }
-      }
-      async overwrite(pp) {
-        var op;
-        if (await this._canUseIndexedDBPromise) {
-          const gp = await this.read();
-          return Ao(this.app, {
-            lastSentHeartbeatDate: null !== (op = pp.lastSentHeartbeatDate) && void 0 !== op ? op : gp.lastSentHeartbeatDate,
-            heartbeats: pp.heartbeats
-          })
-        }
-      }
-      async add(pp) {
-        var op;
-        if (await this._canUseIndexedDBPromise) {
-          const gp = await this.read();
-          return Ao(this.app, {
-            lastSentHeartbeatDate: null !== (op = pp.lastSentHeartbeatDate) && void 0 !== op ? op : gp.lastSentHeartbeatDate,
-            heartbeats: [...gp.heartbeats, ...pp.heartbeats]
-          })
-        }
-      }
-    }
-
-    function ko(pp) {
-      return (0, zp.r)(JSON.stringify({
-        version: 2,
-        heartbeats: pp
-      })).length
-    }
-    var Mo;
-    Mo = "", zo(new Zp.g("platform-logger", (pp => new Sp(pp)), "PRIVATE")), zo(new Zp.g("heartbeat", (pp => new so(pp)), "PRIVATE")), ro(Rp, Fp, Mo), ro(Rp, Fp, "esm2017"), ro("fire-js", "")
-  },
-  42845: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      g: () => Tp
+    let ZD = !1;
+    ZD || (ZD = !0, yD.c.CreateLineSystem = nD, yD.c.CreateDashedLines = qD, eD.b.CreateLines = function(DD, JD) {
+      return cD(DD, {
+        points: JD,
+        updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+        instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
+      }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }, eD.b.CreateDashedLines = function(DD, JD, FD, kD, sD) {
+      return CD(DD, {
+        points: JD,
+        dashSize: FD,
+        gapSize: kD,
+        dashNb: sD,
+        updatable: arguments.length > 6 ? arguments[6] : void 0,
+        instance: arguments.length > 7 ? arguments[7] : void 0
+      }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     });
-    var Zp = gp(42847);
-    class Tp {
-      constructor(pp, op, gp) {
-        this.name = pp, this.instanceFactory = op, this.type = gp, this.multipleInstances = !1, this.serviceProps = {}, this.instantiationMode = "LAZY", this.onInstanceCreated = null
-      }
-      setInstantiationMode(pp) {
-        return this.instantiationMode = pp, this
-      }
-      setMultipleInstances(pp) {
-        return this.multipleInstances = pp, this
-      }
-      setServiceProps(pp) {
-        return this.serviceProps = pp, this
-      }
-      setInstanceCreatedCallback(pp) {
-        return this.onInstanceCreated = pp, this
-      }
-    }
-    const zp = "[DEFAULT]";
-    class Op {
-      constructor(pp, op) {
-        this.name = pp, this.container = op, this.component = null, this.instances = new Map, this.instancesDeferred = new Map, this.instancesOptions = new Map, this.onInitCallbacks = new Map
-      }
-      get(pp) {
-        const op = this.normalizeInstanceIdentifier(pp);
-        if (!this.instancesDeferred.has(op)) {
-          const pp = new Zp.b;
-          if (this.instancesDeferred.set(op, pp), this.isInitialized(op) || this.shouldAutoInitialize()) try {
-            const gp = this.getOrInitializeService({
-              instanceIdentifier: op
-            });
-            gp && pp.resolve(gp)
-          } catch (gp) {}
-        }
-        return this.instancesDeferred.get(op).promise
-      }
-      getImmediate(pp) {
-        var op;
-        const gp = this.normalizeInstanceIdentifier(null === pp || void 0 === pp ? void 0 : pp.identifier),
-          Zp = null !== (op = null === pp || void 0 === pp ? void 0 : pp.optional) && void 0 !== op && op;
-        if (!this.isInitialized(gp) && !this.shouldAutoInitialize()) {
-          if (Zp) return null;
-          throw Error(`Service ${this.name} is not available`)
-        }
-        try {
-          return this.getOrInitializeService({
-            instanceIdentifier: gp
-          })
-        } catch (Tp) {
-          if (Zp) return null;
-          throw Tp
-        }
-      }
-      getComponent() {
-        return this.component
-      }
-      setComponent(pp) {
-        if (pp.name !== this.name) throw Error(`Mismatching Component ${pp.name} for Provider ${this.name}.`);
-        if (this.component) throw Error(`Component for ${this.name} has already been provided`);
-        if (this.component = pp, this.shouldAutoInitialize()) {
-          if (function(pp) {
-              return "EAGER" === pp.instantiationMode
-            }(pp)) try {
-            this.getOrInitializeService({
-              instanceIdentifier: zp
-            })
-          } catch (op) {}
-          for (const [pp, gp] of this.instancesDeferred.entries()) {
-            const Zp = this.normalizeInstanceIdentifier(pp);
-            try {
-              const pp = this.getOrInitializeService({
-                instanceIdentifier: Zp
-              });
-              gp.resolve(pp)
-            } catch (op) {}
+    FD(43745);
+    var VD = FD(409),
+      bD = FD(870),
+      TD = FD(1447),
+      iD = FD(18),
+      mD = FD(5516),
+      KD = FD(1862),
+      ED = FD(1788),
+      YD = FD(9225),
+      MD = FD(9242),
+      ND = FD(43754),
+      aD = FD(42161),
+      RD = FD(1349);
+    const HD = 1.2,
+      oD = .2,
+      gD = new Set(["Escape", "KeyG"]),
+      vD = {
+        ArrowLeft: -1,
+        ArrowRight: 1
+      },
+      PD = "ArrowUp",
+      lD = new Set([...Object.keys(vD), PD, "ArrowDown"]),
+      OD = 32,
+      QD = 1,
+      XD = 10,
+      wD = "F4",
+      WD = "Period",
+      AD = Math.PI / 2 - .001,
+      DJ = Math.PI / 6,
+      JJ = Math.PI / 6,
+      FJ = 1.08,
+      kJ = [{
+        name: "X",
+        direction: [1, 0, 0],
+        colour: "#e5534b"
+      }, {
+        name: "Y",
+        direction: [0, 1, 0],
+        colour: "#57ab5a"
+      }, {
+        name: "Z",
+        direction: [0, 0, 1],
+        colour: "#539bf5"
+      }],
+      sJ = 24,
+      UJ = 7,
+      xJ = 4,
+      dJ = .01,
+      uJ = 4;
+
+    function pJ(DD) {
+      let {
+        heatmap: JD,
+        scale: FD,
+        fullyOpaqueFrom: jD,
+        bounds: tD,
+        fitBounds: eD,
+        schematic: yD,
+        controls: hD,
+        onStepTime: rD,
+        onShowAllTime: BD,
+        onTogglePlaying: LD,
+        getReadout: SD = null
+      } = DD;
+      const {
+        t: fD
+      } = (0, TD.I)(), {
+        clientEscMenuOptions: nD
+      } = (0, iD.p)(["clientEscMenuOptions"]), qD = (0, kD.useRef)(null), cD = (0, kD.useRef)(null), CD = (0, kD.useRef)(null), ZD = (0, mD.e)(qD), [QD, DJ] = (0, kD.useState)(!1), [JJ, FJ] = (0, kD.useState)(!1), [kJ, sJ] = (0, kD.useState)(!0), UJ = (0, kD.useRef)(!1), [xJ, uJ] = (0, kD.useState)(!1), pJ = JJ || !kJ && xJ, [SJ, qJ] = (0, kD.useState)(!1), [IJ, cJ] = (0, kD.useState)(!0), [CJ, ZJ] = (0, kD.useState)(null), VJ = tD.min, [bJ, TJ] = (0, kD.useState)(VJ);
+      bJ[0] === VJ[0] && bJ[1] === VJ[1] && bJ[2] === VJ[2] || (TJ(VJ), null !== CJ && ZJ({
+        ...CJ,
+        position: fJ(CJ.position, fJ(bJ, nJ(VJ, -1)))
+      }));
+      const iJ = (0, kD.useMemo)((() => function(DD) {
+          return [DD.max[0] - DD.min[0] + 1, DD.max[1] - DD.min[1] + 1, DD.max[2] - DD.min[2] + 1]
+        }(tD)), [tD]),
+        mJ = (0, kD.useMemo)((() => function(DD, JD) {
+          const FD = [],
+            kD = [];
+          for (const [sD, UD] of Object.entries(DD.frequencies)) {
+            const DD = Number(sD);
+            for (const [sD, xD] of Object.entries(UD)) {
+              const UD = Number(sD);
+              for (const [sD, dD] of Object.entries(xD)) dD <= 0 || (FD.push(DD - JD[0], UD - JD[1], Number(sD) - JD[2]), kD.push(dD))
+            }
           }
-        }
-      }
-      clearInstance() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : zp;
-        this.instancesDeferred.delete(pp), this.instancesOptions.delete(pp), this.instances.delete(pp)
-      }
-      async delete() {
-        const pp = Array.from(this.instances.values());
-        await Promise.all([...pp.filter((pp => "INTERNAL" in pp)).map((pp => pp.INTERNAL.delete())), ...pp.filter((pp => "_delete" in pp)).map((pp => pp._delete()))])
-      }
-      isComponentSet() {
-        return null != this.component
-      }
-      isInitialized() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : zp;
-        return this.instances.has(pp)
-      }
-      getOptions() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : zp;
-        return this.instancesOptions.get(pp) || {}
-      }
-      initialize() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const {
-          options: op = {}
-        } = pp, gp = this.normalizeInstanceIdentifier(pp.instanceIdentifier);
-        if (this.isInitialized(gp)) throw Error(`${this.name}(${gp}) has already been initialized`);
-        if (!this.isComponentSet()) throw Error(`Component ${this.name} has not been registered yet`);
-        const Zp = this.getOrInitializeService({
-          instanceIdentifier: gp,
-          options: op
+          return {
+            positions: Int32Array.from(FD),
+            values: Float64Array.from(kD),
+            count: kD.length
+          }
+        }(JD, VJ)), [JD, VJ]),
+        KJ = HD * nD.cameraFOV / 100,
+        EJ = ZD.height > 0 ? ZD.width / ZD.height : 1,
+        YJ = (0, kD.useMemo)((() => function(DD, JD) {
+          return {
+            min: [DD.min[0] - JD[0], DD.min[1] - JD[1], DD.min[2] - JD[2]],
+            max: [DD.max[0] - JD[0] + 1, DD.max[1] - JD[1] + 1, DD.max[2] - JD[2] + 1]
+          }
+        }(eD, VJ)), [eD, VJ]),
+        MJ = GJ(YJ, EJ, KJ),
+        NJ = null !== CJ && void 0 !== CJ ? CJ : MJ,
+        aJ = (0, kD.useRef)({
+          fittedView: MJ,
+          fieldOfView: KJ,
+          mouseSensitivity: nD.mouseSensitivity,
+          canLock: kJ
         });
-        for (const [Tp, zp] of this.instancesDeferred.entries()) {
-          gp === this.normalizeInstanceIdentifier(Tp) && zp.resolve(Zp)
+      aJ.current = {
+        fittedView: MJ,
+        fieldOfView: KJ,
+        mouseSensitivity: nD.mouseSensitivity,
+        canLock: kJ
+      };
+      const RJ = (0, kD.useMemo)((() => {
+          if (!pJ) return null;
+          const DD = (DD, FD, kD) => {
+              var sD, UD, xD;
+              return null !== (sD = null === (UD = JD.frequencies[DD + VJ[0]]) || void 0 === UD || null === (xD = UD[FD + VJ[1]]) || void 0 === xD ? void 0 : xD[kD + VJ[2]]) && void 0 !== sD ? sD : 0
+            },
+            kD = function(DD, JD, FD, kD) {
+              let sD = 0,
+                UD = 1 / 0;
+              for (const jD of [0, 1, 2]) {
+                if (0 === JD[jD]) {
+                  if (DD[jD] < 0 || DD[jD] > FD[jD]) return null;
+                  continue
+                }
+                const kD = (0 - DD[jD]) / JD[jD],
+                  xD = (FD[jD] - DD[jD]) / JD[jD];
+                sD = Math.max(sD, Math.min(kD, xD)), UD = Math.min(UD, Math.max(kD, xD))
+              }
+              if (sD > UD) return null;
+              const xD = [0, 1, 2].map((kD => Math.min(FD[kD] - 1, Math.max(0, Math.floor(DD[kD] + JD[kD] * sD))))),
+                dD = [0, 1, 2].map((DD => Math.sign(JD[DD]))),
+                uD = [0, 1, 2].map((FD => {
+                  if (0 === dD[FD]) return 1 / 0;
+                  return ((dD[FD] > 0 ? xD[FD] + 1 : xD[FD]) - DD[FD]) / JD[FD]
+                })),
+                pD = [0, 1, 2].map((DD => 0 === dD[DD] ? 1 / 0 : Math.abs(1 / JD[DD])));
+              let zD = null;
+              for (;;) {
+                const DD = kD(xD[0], xD[1], xD[2]);
+                if (DD >= 1) return xD;
+                DD > 0 && (zD = [xD[0], xD[1], xD[2]]);
+                const JD = uD[0] < uD[1] ? uD[0] < uD[2] ? 0 : 2 : uD[1] < uD[2] ? 1 : 2;
+                if (uD[JD] > UD) return zD;
+                if (xD[JD] += dD[JD], uD[JD] += pD[JD], xD[JD] < 0 || xD[JD] >= FD[JD]) return zD
+              }
+            }(NJ.position, hJ(NJ), iJ, ((JD, kD, sD) => (0, YD.w)(DD(JD, kD, sD), FD, jD)));
+          return null === kD ? null : {
+            x: kD[0] + VJ[0],
+            y: kD[1] + VJ[1],
+            z: kD[2] + VJ[2],
+            value: DD(kD[0], kD[1], kD[2])
+          }
+        }), [pJ, JD, VJ, NJ, iJ, FD, jD]),
+        {
+          keyHandlers: HJ
+        } = (0, MD.d)({
+          isEnabled: pJ,
+          claimedKeyCodes: lD,
+          gy: DD => {
+            ZJ((JD => function(DD, JD) {
+              const FD = [Math.sin(DD.heading), 0, Math.cos(DD.heading)],
+                kD = fJ(fJ(nJ(FD, JD.forward), nJ(rJ(DD.heading), JD.right)), [0, JD.up, 0]);
+              return {
+                ...DD,
+                position: fJ(DD.position, kD)
+              }
+            }(null !== JD && void 0 !== JD ? JD : aJ.current.fittedView, DD)))
+          },
+          onZoomChange: qJ
+        });
+      (0, kD.useEffect)((() => {
+        const DD = cD.current;
+        if (!DD) return;
+        let JD;
+        try {
+          JD = function(DD, JD) {
+            const FD = new sD.d(DD, !0, {
+                stencil: !1
+              }, !0),
+              kD = new UD.d(FD),
+              [jD, tD, eD] = YD.K;
+            kD.clearColor = new pD.f(jD / 255, tD / 255, eD / 255, 1);
+            const yD = new xD.e("Heatmap3DCamera", zD.g.Zero(), kD);
+            yD.fov = JD, yD.minZ = .05;
+            const hD = new dD.b("Heatmap3DLight", new zD.g(.4, 1, -.6), kD);
+            hD.diffuse = pD.d.White(), hD.groundColor = pD.d.Black(), hD.specular = pD.d.Black();
+            const rD = new uD.c("Heatmap3DCellMaterial", kD);
+            rD.diffuseColor = new pD.d(.4, .4, .4), rD.emissiveColor = new pD.d(.62, .62, .62), rD.specularColor = pD.d.Black();
+            const BD = GD("Heatmap3DCells", {
+              size: 1
+            }, kD);
+            BD.material = rD, BD.pM = !1, BD.rM = !0, BD.isVisible = !1;
+            const LD = GD("Heatmap3DTranslucentCells", {
+              size: 1
+            }, kD);
+            LD.material = rD, LD.hasVertexAlpha = !0, LD.pM = !1, LD.rM = !0, LD.isVisible = !1;
+            const SD = new uD.c("Heatmap3DSchematicMaterial", kD);
+            SD.diffuseColor = new pD.d(.6, .6, .6), SD.emissiveColor = new pD.d(.4, .4, .4), SD.specularColor = pD.d.Black();
+            const fD = GD("Heatmap3DSchematicBlocks", {
+              size: 1
+            }, kD);
+            fD.material = SD, fD.pM = !1, fD.rM = !0, fD.isVisible = !1;
+            const nD = ID("Heatmap3DTarget", {
+              lines: yJ([-.52, -.52, -.52], [.52, .52, .52])
+            }, kD);
+            return nD.color = new pD.d(.06, .14, .23), nD.renderingGroupId = 1, nD.pM = !1, nD.isVisible = !1, {
+              engine: FD,
+              OF: kD,
+              camera: yD,
+              cells: BD,
+              translucentCells: LD,
+              translucent: {
+                Se: new Float32Array(0),
+                colours: new Float32Array(0),
+                count: 0
+              },
+              translucentSortedFrom: null,
+              schematicBlocks: fD,
+              targetOutline: nD,
+              chunkGrid: null,
+              chunkGridCentre: null,
+              chunkGridOrigin: null,
+              targetFieldOfView: JD,
+              needsRender: !0
+            }
+          }(DD, aJ.current.fieldOfView)
+        } catch (FD) {
+          return console.error("Failed to start the 3D heatmap", FD), void DJ(!0)
         }
-        return Zp
-      }
-      nl(pp, op) {
-        var gp;
-        const Zp = this.normalizeInstanceIdentifier(op),
-          Tp = null !== (gp = this.onInitCallbacks.get(Zp)) && void 0 !== gp ? gp : new Set;
-        Tp.add(pp), this.onInitCallbacks.set(Zp, Tp);
-        const zp = this.instances.get(Zp);
-        return zp && pp(zp, Zp), () => {
-          Tp.delete(pp)
+        return CD.current = JD, JD.engine.runRenderLoop((() => {
+          const DD = JD.camera;
+          DD.fov !== JD.targetFieldOfView && (DD.fov += (JD.targetFieldOfView - DD.fov) * (DD.fov > JD.targetFieldOfView ? .3 : .2), Math.abs(JD.targetFieldOfView - DD.fov) < 5e-4 && (DD.fov = JD.targetFieldOfView), JD.needsRender = !0), JD.needsRender && (JD.OF.render(), JD.needsRender = !JD.OF.isReady() || !JD.engine.areAllEffectsReady())
+        })), () => {
+          CD.current = null, JD.engine.dispose()
         }
+      }), []), (0, kD.useEffect)((() => {
+        const DD = cD.current;
+        if (!DD) return;
+        const JD = () => {
+            UJ.current = !1, FJ(document.pointerLockElement === DD)
+          },
+          FD = () => {
+            UJ.current && (UJ.current = !1, sJ(!1))
+          },
+          kD = JD => {
+            const FD = !aJ.current.canLock && document.activeElement === DD && 0 !== (1 & JD.buttons);
+            if (document.pointerLockElement !== DD && !FD) return;
+            const kD = aJ.current.mouseSensitivity * aD.e;
+            ZJ((DD => function(DD, JD, FD) {
+              const kD = 2 * Math.PI;
+              return {
+                ...DD,
+                heading: ((DD.heading + JD) % kD + kD) % kD,
+                pitch: Math.max(-AD, Math.min(AD, DD.pitch + FD))
+              }
+            }(null !== DD && void 0 !== DD ? DD : aJ.current.fittedView, JD.movementX * kD, JD.movementY * kD)))
+          };
+        return document.addEventListener("pointerlockchange", JD), document.addEventListener("pointerlockerror", FD), document.addEventListener("pointermove", kD), () => {
+          document.removeEventListener("pointerlockchange", JD), document.removeEventListener("pointerlockerror", FD), document.removeEventListener("pointermove", kD), document.pointerLockElement === DD && (0, ND.c)()
+        }
+      }), []), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && 0 !== ZD.width && 0 !== ZD.height && (DD.engine.resize(), DD.needsRender = !0)
+      }), [ZD.width, ZD.height]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && (DD.targetFieldOfView = KJ * (SJ ? oD : 1))
+      }), [KJ, SJ]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && function(DD, JD, FD, kD) {
+          const sD = [],
+            UD = [],
+            xD = [],
+            dD = [];
+          for (let uD = 0; uD < JD.count; uD++) {
+            const DD = JD.values[uD],
+              pD = (0, YD.w)(DD, FD, kD);
+            if (pD <= 0) continue;
+            const [zD, jD, tD] = (0, YD.n)((0, YD.E)(DD, FD)), eD = pD >= 1;
+            (eD ? sD : xD).push(JD.positions[3 * uD] + .5, JD.positions[3 * uD + 1] + .5, JD.positions[3 * uD + 2] + .5), (eD ? UD : dD).push(zD / 255, jD / 255, tD / 255, pD)
+          }
+          tJ(DD.cells, Float32Array.from(sD), Float32Array.from(UD), UD.length / 4), DD.translucent = {
+            Se: Float32Array.from(xD),
+            colours: Float32Array.from(dD),
+            count: dD.length / 4
+          }, DD.translucentSortedFrom = null, eJ(DD), DD.needsRender = !0
+        }(DD, mJ, FD, jD)
+      }), [mJ, FD, jD]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && function(DD, JD) {
+          DD.chunkGridOrigin = JD, DD.chunkGridCentre = null, jJ(DD)
+        }(DD, tD.min)
+      }), [tD]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && function(DD, JD, FD) {
+          const kD = [],
+            sD = [];
+          if (null !== JD) {
+            const {
+              positions: DD,
+              colours: UD,
+              count: xD
+            } = JD.surface;
+            for (let JD = 0; JD < xD; JD++) {
+              const xD = [DD[3 * JD], DD[3 * JD + 1], DD[3 * JD + 2]];
+              [0, 1, 2].every((DD => xD[DD] >= FD.min[DD] - OD && xD[DD] <= FD.max[DD] + OD)) && (kD.push(xD[0] - FD.min[0] + .5, xD[1] - FD.min[1] + .5, xD[2] - FD.min[2] + .5), sD.push(UD[3 * JD] / 255, UD[3 * JD + 1] / 255, UD[3 * JD + 2] / 255, 1))
+            }
+          }
+          tJ(DD.schematicBlocks, Float32Array.from(kD), Float32Array.from(sD), sD.length / 4), DD.needsRender = !0
+        }(DD, yD, tD)
+      }), [yD, tD]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && null !== DD.chunkGrid && (DD.chunkGrid.isVisible = IJ, DD.needsRender = !0)
+      }), [IJ, tD]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && function(DD, JD, FD) {
+          const {
+            camera: kD
+          } = DD;
+          kD.position.set(JD.position[0], JD.position[1], JD.position[2]), kD.rotation.set(JD.pitch, JD.heading, 0);
+          const sD = (XD + 1) * bD.g.cj * Math.sqrt(3);
+          kD.maxZ = Math.max(sD, Math.hypot(...fJ(JD.position, nJ(LJ({
+            min: [0, 0, 0],
+            max: FD
+          }), -1))) + 2 * Math.hypot(...FD)), jJ(DD), eJ(DD), DD.needsRender = !0
+        }(DD, NJ, iJ)
+      }), [NJ, iJ]), (0, kD.useEffect)((() => {
+        const DD = CD.current;
+        null !== DD && (DD.targetOutline.isVisible = null !== RJ, null !== RJ && DD.targetOutline.position.set(RJ.x - VJ[0] + .5, RJ.y - VJ[1] + .5, RJ.z - VJ[2] + .5), DD.needsRender = !0)
+      }), [RJ, VJ]);
+      return (0, RD.jsxs)("div", {
+        className: "StudioHeatmapMap StudioHeatmap3D",
+        ref: qD,
+        children: [(0, RD.jsx)("canvas", {
+          className: "StudioHeatmapMapCanvas",
+          ref: cD,
+          style: {
+            width: `${ZD.width}px`,
+            height: `${ZD.height}px`
+          },
+          tabIndex: 0,
+          "aria-label": fD("3D heatmap"),
+          onClick: () => {
+            const DD = cD.current;
+            if (null === DD) return;
+            if (DD.focus({
+                preventScroll: !0
+              }), JJ || !kJ) return;
+            const JD = DD.requestPointerLock();
+            JD instanceof Promise ? JD.catch((DD => {
+              DD instanceof DOMException && ("WrongDocumentError" === DD.name || "NotSupportedError" === DD.name) && sJ(!1)
+            })) : UJ.current = !0
+          },
+          ...HJ,
+          onKeyDown: DD => {
+            if (pJ && gD.has(DD.code)) return DD.preventDefault(), void(() => {
+              const DD = cD.current;
+              null !== DD && document.pointerLockElement === DD ? (0, ND.c)() : null === DD || void 0 === DD || DD.blur()
+            })();
+            const JD = vD[DD.code];
+            return pJ && void 0 !== JD ? (DD.preventDefault(), void rD(JD)) : pJ && (0, MD.c)("replayPlayPause", DD.code) && !(0, MD.c)("Zoom", DD.code) ? (DD.preventDefault(), void(DD.repeat || LD())) : pJ && DD.code === PD ? (DD.preventDefault(), void BD()) : pJ && DD.code === WD ? (DD.preventDefault(), void ZJ(null)) : pJ && DD.code === wD ? (DD.preventDefault(), void cJ((DD => !DD))) : void HJ.onKeyDown(DD)
+          },
+          onFocus: () => {
+            uJ(!0)
+          },
+          onBlur: () => {
+            uJ(!1), HJ.onBlur()
+          }
+        }), QD && (0, RD.jsx)("div", {
+          className: "StudioHeatmap3DUnavailable SmallTextLight",
+          children: fD("3D view isn't available in this browser.")
+        }), pJ && (0, RD.jsx)("div", {
+          className: "StudioHeatmap3DCrosshair"
+        }), (0, RD.jsx)("div", {
+          className: "StudioHeatmap3DCoordinates SmallTextLight",
+          children: NJ.position.map(((DD, JD) => (DD + VJ[JD]).toFixed(2))).join(" ")
+        }), IJ && (0, RD.jsx)(zJ, {
+          heading: NJ.heading,
+          pitch: NJ.pitch,
+          onViewFrom: DD => {
+            const JD = nJ(DD, -1),
+              FD = 0 === JD[1] ? {
+                heading: Math.atan2(JD[0], JD[2]),
+                pitch: 0
+              } : {
+                heading: NJ.heading,
+                pitch: JD[1] < 0 ? AD : -AD
+              };
+            ZJ(GJ(YJ, EJ, KJ, FD))
+          },
+          onTurn: (DD, JD) => {
+            ZJ((FD => function(DD, JD, FD, kD) {
+              return BJ(DD, JD, {
+                heading: DD.heading + FD * dJ,
+                pitch: Math.max(-AD, Math.min(AD, DD.pitch + kD * dJ))
+              })
+            }(null !== FD && void 0 !== FD ? FD : aJ.current.fittedView, LJ(YJ), DD, JD)))
+          },
+          onFlip: () => {
+            ZJ((DD => function(DD, JD) {
+              return BJ(DD, JD, {
+                heading: DD.heading + Math.PI,
+                pitch: -DD.pitch
+              })
+            }(null !== DD && void 0 !== DD ? DD : aJ.current.fittedView, LJ(YJ))))
+          }
+        }), null !== RJ && (0, RD.jsx)("div", {
+          className: "StudioHeatmapMapReadout SmallTextLight",
+          children: null === SD ? fD("studio:heatmapBlockReadout", {
+            x: RJ.x,
+            y: RJ.y,
+            z: RJ.z,
+            count: (0, VD.N)(RJ.value)
+          }) : SD(RJ.x, RJ.y, RJ.z, RJ.value)
+        }), (0, RD.jsxs)("div", {
+          className: "StudioHeatmapMapControls",
+          children: [hD, (0, RD.jsx)(KD.X, {
+            active: null === CJ,
+            onClick: () => {
+              ZJ(null)
+            },
+            children: (0, RD.jsx)(ED.e, {
+              name: "eye"
+            })
+          })]
+        })]
+      })
+    }
+
+    function zJ(DD) {
+      let {
+        heading: JD,
+        pitch: FD,
+        onViewFrom: sD,
+        onTurn: UD,
+        onFlip: xD
+      } = DD;
+      const {
+        t: dD
+      } = (0, TD.I)(), uD = (0, kD.useRef)(null), pD = hJ({
+        heading: JD,
+        pitch: FD
+      }), zD = rJ(JD), jD = IJ(pD, zD), tD = sJ + UJ + 2, eD = kJ.flatMap((DD => [1, -1].map((JD => {
+        const FD = nJ(DD.direction, JD);
+        return {
+          ...DD,
+          sign: JD,
+          direction: FD,
+          endX: tD + qJ(FD, zD) * sJ,
+          endY: tD - qJ(FD, jD) * sJ,
+          depth: qJ(FD, pD)
+        }
+      })))).sort(((DD, JD) => JD.depth - DD.depth));
+      return (0, RD.jsxs)("svg", {
+        className: "StudioHeatmap3DGizmo",
+        width: 2 * tD,
+        height: 2 * tD,
+        "aria-hidden": !0,
+        onPointerDown: DD => {
+          var JD, FD;
+          DD.currentTarget.setPointerCapture(DD.pointerId);
+          const kD = DD.target,
+            sD = kD.getAttribute("data-end");
+          uD.current = {
+            pointerId: DD.pointerId,
+            x: DD.clientX,
+            y: DD.clientY,
+            travel: 0,
+            side: null === sD ? null : null !== (JD = null === (FD = eD[Number(sD)]) || void 0 === FD ? void 0 : FD.direction) && void 0 !== JD ? JD : null,
+            isOnMiddle: kD.hasAttribute("data-middle")
+          }
+        },
+        onPointerMove: DD => {
+          const JD = uD.current;
+          if (null === JD || JD.pointerId !== DD.pointerId) return;
+          const FD = DD.clientX - JD.x,
+            kD = DD.clientY - JD.y;
+          JD.x = DD.clientX, JD.y = DD.clientY, JD.travel += Math.abs(FD) + Math.abs(kD), JD.travel >= uJ && UD(FD, kD)
+        },
+        onPointerUp: DD => {
+          const JD = uD.current;
+          uD.current = null, null === JD || JD.pointerId !== DD.pointerId || JD.travel >= uJ || (null !== JD.side ? sD(JD.side) : JD.isOnMiddle && xD())
+        },
+        onPointerCancel: () => {
+          uD.current = null
+        },
+        children: [eD.map(((DD, JD) => {
+          const FD = DD.sign > 0;
+          return (0, RD.jsxs)("g", {
+            children: [(0, RD.jsx)("line", {
+              x1: tD,
+              y1: tD,
+              x2: DD.endX,
+              y2: DD.endY,
+              stroke: DD.colour,
+              strokeOpacity: FD ? 1 : .5,
+              strokeWidth: 2,
+              strokeLinecap: "round"
+            }), (0, RD.jsx)("circle", {
+              className: "StudioHeatmap3DGizmoEnd",
+              "data-end": JD,
+              cx: DD.endX,
+              cy: DD.endY,
+              r: FD ? UJ : UJ - 1,
+              fill: DD.colour,
+              fillOpacity: FD ? 1 : .3,
+              stroke: DD.colour,
+              strokeWidth: FD ? 0 : 1.5,
+              children: (0, RD.jsx)("title", {
+                children: `${dD("View from")} ${FD?"+":"\u2212"}${DD.name}`
+              })
+            }), FD && (0, RD.jsx)("text", {
+              pointerEvents: "none",
+              x: DD.endX,
+              y: DD.endY,
+              fill: "#151515",
+              fontSize: 9,
+              fontWeight: "bold",
+              textAnchor: "middle",
+              dominantBaseline: "central",
+              children: DD.name
+            })]
+          }, `${FD?"+":"-"}${DD.name}`)
+        })), (0, RD.jsx)("circle", {
+          className: "StudioHeatmap3DGizmoEnd",
+          "data-middle": !0,
+          cx: tD,
+          cy: tD,
+          r: xJ,
+          fill: "#d0d0d0",
+          fillOpacity: .85,
+          children: (0, RD.jsx)("title", {
+            children: dD("View from the opposite side")
+          })
+        })]
+      })
+    }
+
+    function jJ(DD) {
+      var JD, FD, kD;
+      const {
+        chunkGridOrigin: sD,
+        camera: UD
+      } = DD;
+      if (null === sD) return;
+      const xD = [UD.position.x, UD.position.y, UD.position.z],
+        dD = [0, 2].map((DD => Math.floor((xD[DD] + sD[DD]) / bD.g.cj))),
+        uD = DD.chunkGridCentre;
+      if (null !== uD && uD.every(((DD, JD) => DD === dD[JD]))) return;
+      const jD = null === (JD = null === (FD = DD.chunkGrid) || void 0 === FD ? void 0 : FD.isVisible) || void 0 === JD || JD;
+      null === (kD = DD.chunkGrid) || void 0 === kD || kD.dispose();
+      const [tD, eD] = [0, 2].map(((DD, JD) => {
+        const FD = [];
+        for (let kD = dD[JD] - XD; kD <= dD[JD] + XD + 1; kD++) FD.push(kD * bD.g.cj - sD[DD]);
+        return FD
+      })), yD = -sD[1], hD = [];
+      for (const pD of eD) hD.push([new zD.g(tD[0], yD, pD), new zD.g(tD[tD.length - 1], yD, pD)]);
+      for (const pD of tD) hD.push([new zD.g(pD, yD, eD[0]), new zD.g(pD, yD, eD[eD.length - 1])]);
+      const rD = ID("Heatmap3DChunkGrid", {
+        lines: hD
+      }, DD.OF);
+      rD.color = new pD.d(.45, .6, .78), rD.pM = !1, rD.isVisible = jD, DD.chunkGrid = rD, DD.chunkGridCentre = dD, DD.needsRender = !0
+    }
+
+    function tJ(DD, JD, FD, kD) {
+      DD.YM("matrix", function(DD, JD) {
+        const FD = new Float32Array(16 * JD);
+        for (let kD = 0; kD < JD; kD++) {
+          const JD = 16 * kD;
+          FD[JD] = 1, FD[JD + 5] = 1, FD[JD + 10] = 1, FD[JD + 12] = DD[3 * kD], FD[JD + 13] = DD[3 * kD + 1], FD[JD + 14] = DD[3 * kD + 2], FD[JD + 15] = 1
+        }
+        return FD
+      }(JD, kD), 16, !0), DD.YM("color", FD, 4, !0), DD.isVisible = kD > 0
+    }
+
+    function eJ(DD) {
+      const {
+        camera: JD,
+        translucent: FD
+      } = DD, kD = [JD.position.x, JD.position.y, JD.position.z], sD = DD.translucentSortedFrom;
+      if (null !== sD && Math.hypot(kD[0] - sD[0], kD[1] - sD[1], kD[2] - sD[2]) < QD) return;
+      DD.translucentSortedFrom = kD;
+      const UD = new Float64Array(FD.count),
+        xD = new Uint32Array(FD.count);
+      for (let pD = 0; pD < FD.count; pD++) {
+        const DD = FD.Se[3 * pD] - kD[0],
+          JD = FD.Se[3 * pD + 1] - kD[1],
+          sD = FD.Se[3 * pD + 2] - kD[2];
+        UD[pD] = DD * DD + JD * JD + sD * sD, xD[pD] = pD
       }
-      invokeOnInitCallbacks(pp, op) {
-        const gp = this.onInitCallbacks.get(op);
-        if (gp)
-          for (const Tp of gp) try {
-            Tp(pp, op)
-          } catch (Zp) {}
-      }
-      getOrInitializeService(pp) {
-        let {
-          instanceIdentifier: op,
-          options: gp = {}
-        } = pp, Zp = this.instances.get(op);
-        if (!Zp && this.component && (Zp = this.component.instanceFactory(this.container, {
-            instanceIdentifier: (Tp = op, Tp === zp ? void 0 : Tp),
-            options: gp
-          }), this.instances.set(op, Zp), this.instancesOptions.set(op, gp), this.invokeOnInitCallbacks(Zp, op), this.component.onInstanceCreated)) try {
-          this.component.onInstanceCreated(this.container, op, Zp)
-        } catch (Op) {}
-        var Tp;
-        return Zp || null
-      }
-      normalizeInstanceIdentifier() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : zp;
-        return this.component ? this.component.multipleInstances ? pp : zp : pp
-      }
-      shouldAutoInitialize() {
-        return !!this.component && "EXPLICIT" !== this.component.instantiationMode
+      xD.sort(((DD, JD) => UD[JD] - UD[DD]));
+      const dD = new Float32Array(3 * FD.count),
+        uD = new Float32Array(4 * FD.count);
+      xD.forEach(((DD, JD) => {
+        dD.set(FD.Se.subarray(3 * DD, 3 * DD + 3), 3 * JD), uD.set(FD.colours.subarray(4 * DD, 4 * DD + 4), 4 * JD)
+      })), tJ(DD.translucentCells, dD, uD, FD.count), DD.needsRender = !0
+    }
+
+    function yJ(DD, JD) {
+      const FD = (FD, kD, sD) => new zD.g(0 === FD ? DD[0] : JD[0], 0 === kD ? DD[1] : JD[1], 0 === sD ? DD[2] : JD[2]),
+        kD = [];
+      for (const sD of [0, 1])
+        for (const DD of [0, 1]) kD.push([FD(0, sD, DD), FD(1, sD, DD)], [FD(sD, 0, DD), FD(sD, 1, DD)], [FD(sD, DD, 0), FD(sD, DD, 1)]);
+      return kD
+    }
+
+    function hJ(DD) {
+      return [Math.sin(DD.heading) * Math.cos(DD.pitch), -Math.sin(DD.pitch), Math.cos(DD.heading) * Math.cos(DD.pitch)]
+    }
+
+    function rJ(DD) {
+      return [Math.cos(DD), 0, -Math.sin(DD)]
+    }
+
+    function GJ(DD, JD, FD) {
+      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: DJ,
+        pitch: JJ
+      };
+      const sD = [DD.max[0] - DD.min[0], DD.max[1] - DD.min[1], DD.max[2] - DD.min[2]],
+        UD = hJ(kD),
+        xD = rJ(kD.heading),
+        dD = IJ(UD, xD),
+        uD = Math.tan(FD / 2),
+        pD = uD * JD;
+      let zD = 1;
+      for (const jD of [-sD[0] / 2, sD[0] / 2])
+        for (const DD of [-sD[1] / 2, sD[1] / 2])
+          for (const JD of [-sD[2] / 2, sD[2] / 2]) {
+            const FD = [jD, DD, JD],
+              kD = qJ(FD, UD);
+            zD = Math.max(zD, Math.abs(qJ(FD, xD)) / pD - kD, Math.abs(qJ(FD, dD)) / uD - kD)
+          }
+      return {
+        position: fJ([DD.min[0] + sD[0] / 2, DD.min[1] + sD[1] / 2, DD.min[2] + sD[2] / 2], nJ(UD, -zD * FJ)),
+        heading: kD.heading,
+        pitch: kD.pitch
       }
     }
-    class Dp {
-      constructor(pp) {
-        this.name = pp, this.providers = new Map
+
+    function BJ(DD, JD, FD) {
+      const kD = SJ(DD),
+        sD = SJ(FD),
+        UD = fJ(DD.position, nJ(JD, -1)),
+        xD = [0, 1, 2].reduce(((DD, JD) => fJ(DD, nJ(sD[JD], qJ(UD, kD[JD])))), [0, 0, 0]);
+      return {
+        position: fJ(JD, xD),
+        heading: FD.heading,
+        pitch: FD.pitch
       }
-      YK(pp) {
-        const op = this.getProvider(pp.name);
-        if (op.isComponentSet()) throw new Error(`Component ${pp.name} has already been registered with ${this.name}`);
-        op.setComponent(pp)
-      }
-      addOrOverwriteComponent(pp) {
-        this.getProvider(pp.name).isComponentSet() && this.providers.delete(pp.name), this.YK(pp)
-      }
-      getProvider(pp) {
-        if (this.providers.has(pp)) return this.providers.get(pp);
-        const op = new Op(pp, this);
-        return this.providers.set(pp, op), op
-      }
-      getProviders() {
-        return Array.from(this.providers.values())
-      }
+    }
+
+    function LJ(DD) {
+      return nJ(fJ(DD.min, DD.max), .5)
+    }
+
+    function SJ(DD) {
+      const JD = hJ(DD),
+        FD = rJ(DD.heading);
+      return [JD, FD, IJ(JD, FD)]
+    }
+
+    function fJ(DD, JD) {
+      return [DD[0] + JD[0], DD[1] + JD[1], DD[2] + JD[2]]
+    }
+
+    function nJ(DD, JD) {
+      return [DD[0] * JD, DD[1] * JD, DD[2] * JD]
+    }
+
+    function qJ(DD, JD) {
+      return DD[0] * JD[0] + DD[1] * JD[1] + DD[2] * JD[2]
+    }
+
+    function IJ(DD, JD) {
+      return [DD[1] * JD[2] - DD[2] * JD[1], DD[2] * JD[0] - DD[0] * JD[2], DD[0] * JD[1] - DD[1] * JD[0]]
     }
   },
-  42851: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      e: () => Bp,
-      h: () => Ip,
-      l: () => lp
+  42161: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => kD,
+      e: () => sD,
+      i: () => tD,
+      j: () => jD,
+      l: () => dD,
+      o: () => yD,
+      p: () => hD,
+      q: () => pD,
+      t: () => uD,
+      u: () => zD
     });
-    const Zp = [];
-    var Tp;
-    ! function(pp) {
-      pp[pp.DEBUG = 0] = "DEBUG", pp[pp.VERBOSE = 1] = "VERBOSE", pp[pp.INFO = 2] = "INFO", pp[pp.WARN = 3] = "WARN", pp[pp.ERROR = 4] = "ERROR", pp[pp.SILENT = 5] = "SILENT"
-    }(Tp || (Tp = {}));
-    const zp = {
-        debug: Tp.DEBUG,
-        verbose: Tp.VERBOSE,
-        info: Tp.INFO,
-        warn: Tp.WARN,
-        error: Tp.ERROR,
-        silent: Tp.SILENT
-      },
-      Op = Tp.INFO,
-      Dp = {
-        [Tp.DEBUG]: "log",
-        [Tp.VERBOSE]: "log",
-        [Tp.INFO]: "info",
-        [Tp.WARN]: "warn",
-        [Tp.ERROR]: "error"
-      },
-      ap = function(pp, op) {
-        if (op < pp.logLevel) return;
-        const gp = (new Date).toISOString(),
-          Zp = Dp[op];
-        if (!Zp) throw new Error(`Attempted to log a message with an invalid logType (value: ${op})`);
-        for (var Tp = arguments.length, zp = new Array(Tp > 2 ? Tp - 2 : 0), Op = 2; Op < Tp; Op++) zp[Op - 2] = arguments[Op];
-        console[Zp](`[${gp}]  ${pp.name}:`, ...zp)
-      };
-    class Bp {
-      constructor(pp) {
-        this.name = pp, this._logLevel = Op, this._logHandler = ap, this._userLogHandler = null, Zp.push(this)
-      }
-      get logLevel() {
-        return this._logLevel
-      }
-      set logLevel(pp) {
-        if (!(pp in Tp)) throw new TypeError(`Invalid value "${pp}" assigned to \`logLevel\``);
-        this._logLevel = pp
-      }
-      setLogLevel(pp) {
-        this._logLevel = "string" === typeof pp ? zp[pp] : pp
-      }
-      get logHandler() {
-        return this._logHandler
-      }
-      set logHandler(pp) {
-        if ("function" !== typeof pp) throw new TypeError("Value assigned to `logHandler` must be a function");
-        this._logHandler = pp
-      }
-      get userLogHandler() {
-        return this._userLogHandler
-      }
-      set userLogHandler(pp) {
-        this._userLogHandler = pp
-      }
-      debug() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        this._userLogHandler && this._userLogHandler(this, Tp.DEBUG, ...op), this._logHandler(this, Tp.DEBUG, ...op)
-      }
-      log() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        this._userLogHandler && this._userLogHandler(this, Tp.VERBOSE, ...op), this._logHandler(this, Tp.VERBOSE, ...op)
-      }
-      info() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        this._userLogHandler && this._userLogHandler(this, Tp.INFO, ...op), this._logHandler(this, Tp.INFO, ...op)
-      }
-      warn() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        this._userLogHandler && this._userLogHandler(this, Tp.WARN, ...op), this._logHandler(this, Tp.WARN, ...op)
-      }
-      error() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        this._userLogHandler && this._userLogHandler(this, Tp.ERROR, ...op), this._logHandler(this, Tp.ERROR, ...op)
-      }
+    const kD = Math.PI / 2 - .001,
+      sD = .0066 * Math.PI / 180,
+      UD = 2 * Math.PI,
+      xD = 1e-9;
+
+    function dD(DD, JD) {
+      JD.heading = DD.heading, JD.pitch = DD.pitch
     }
 
-    function Ip(pp) {
-      Zp.forEach((op => {
-        op.setLogLevel(pp)
-      }))
+    function uD(DD, JD) {
+      const FD = JD - DD;
+      return FD - UD * Math.floor((FD + Math.PI) / UD)
     }
 
-    function lp(pp, op) {
-      for (const gp of Zp) {
-        let Zp = null;
-        op && op.level && (Zp = zp[op.level]), gp.userLogHandler = null === pp ? null : function(op, gp) {
-          for (var zp = arguments.length, Op = new Array(zp > 2 ? zp - 2 : 0), Dp = 2; Dp < zp; Dp++) Op[Dp - 2] = arguments[Dp];
-          const ap = Op.map((pp => {
-            if (null == pp) return null;
-            if ("string" === typeof pp) return pp;
-            if ("number" === typeof pp || "boolean" === typeof pp) return pp.toString();
-            if (pp instanceof Error) return pp.message;
-            try {
-              return JSON.stringify(pp)
-            } catch (op) {
-              return null
-            }
-          })).filter((pp => pp)).join(" ");
-          gp >= (null !== Zp && void 0 !== Zp ? Zp : op.logLevel) && pp({
-            level: Tp[gp].toLowerCase(),
-            message: ap,
-            args: Op,
-            type: op.name
-          })
-        }
-      }
+    function pD(DD) {
+      if (!Number.isFinite(DD)) return DD;
+      const JD = DD - UD * Math.floor(DD / UD);
+      return JD < UD ? JD : 0
+    }
+
+    function zD(DD, JD) {
+      return DD + uD(DD, JD)
+    }
+
+    function jD(DD) {
+      return Math.max(-kD, Math.min(kD, DD))
+    }
+
+    function tD(DD, JD, FD) {
+      const kD = Math.cos(JD);
+      return FD[0] = kD * Math.sin(DD), FD[1] = -Math.sin(JD), FD[2] = kD * Math.cos(DD), FD
+    }
+
+    function eD(DD, JD, FD, kD) {
+      const sD = Math.sqrt(DD * DD + FD * FD);
+      return sD < xD && Math.abs(JD) < xD || (sD >= xD && (kD.heading = Math.atan2(DD, FD)), kD.pitch = jD(Math.atan2(-JD, sD) + 0)), kD
+    }
+
+    function yD(DD, JD) {
+      return eD(DD[0], DD[1], DD[2], JD)
+    }
+
+    function hD(DD, JD, FD) {
+      return eD(JD[0] - DD[0], JD[1] - DD[1], JD[2] - DD[2], FD)
+    }
+  },
+  43754: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD
+    });
+    var kD = FD(4121),
+      sD = FD(4129);
+
+    function UD() {
+      document.pointerLockElement && document.exitPointerLock()
+    }
+
+    function xD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : UD;
+      (0, sD.s)(kD.j.PointerLock, kD.l.Releasing, 0, 0, 0), DD()
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

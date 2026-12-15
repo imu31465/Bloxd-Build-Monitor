@@ -1,825 +1,908 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  41894: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp
+  44567: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => UD,
+      f: () => xD,
+      j: () => sD
     });
-    var Zp = gp(6937);
-    const Tp = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var kD = FD(41696);
 
-    function zp(pp) {
-      return new Promise(((op, gp) => {
-        pp.onsuccess = () => {
-          op(pp.result)
-        }, pp.onerror = () => {
-          gp(pp.error)
-        }
-      }))
-    }
-
-    function Op(pp) {
-      return new Promise(((op, gp) => {
-        pp.oncomplete = () => {
-          op()
-        }, pp.onerror = () => {
-          gp(pp.error)
-        }, pp.onabort = () => {
-          var op;
-          gp(null !== (op = pp.error) && void 0 !== op ? op : new Error("IndexedDB transaction aborted"))
-        }
-      }))
-    }
-
-    function Dp(pp) {
-      return IDBKeyRange.bound([pp], [pp, []])
-    }
-
-    function ap(pp, op) {
-      return IDBKeyRange.bound([pp, op], [pp, op, []])
-    }
-    class Bp {
-      constructor() {
-        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
+    function sD(DD) {
+      const JD = new Map;
+      for (const kD of DD) {
+        var FD;
+        if (kD) JD.set(kD.currency, (null !== (FD = JD.get(kD.currency)) && void 0 !== FD ? FD : 0) + kD.amount)
       }
-      get working() {
-        return !this.failed
-      }
-      static get supported() {
-        try {
-          return "undefined" !== typeof indexedDB
-        } catch {
-          return !1
-        }
-      }
-      putRecording(pp) {
-        this.write(["recordings"], (op => {
-          op.objectStore("recordings").put(pp)
-        }))
-      }
-      putVideoSequence(pp, op, gp) {
-        this.write(["recordings", "videoSequences"], (Zp => {
-          Zp.objectStore("recordings").put(pp), Zp.objectStore("videoSequences").put({
-            recordingId: pp.recordingId,
-            segmentId: op,
-            sequence: gp
-          })
-        }))
-      }
-      appendVideo(pp, op) {
-        this.write(["videoHeaders", "videoChunks"], (gp => {
-          gp.objectStore("videoHeaders").put(pp);
-          const Zp = gp.objectStore("videoChunks");
-          for (const pp of op) Zp.put(pp)
-        }))
-      }
-      putVideoProgress(pp, op) {
-        this.write(["videoProgress", "videoChunks"], (gp => {
-          if (gp.objectStore("videoProgress").put(pp), op > 0) {
-            const {
-              recordingId: Zp,
-              segmentId: Tp
-            } = pp;
-            gp.objectStore("videoChunks").delete(IDBKeyRange.bound([Zp, Tp, 0], [Zp, Tp, op], !1, !0))
-          }
-        }))
-      }
-      removeVideoChunks(pp, op) {
-        this.write(["videoChunks"], (gp => {
-          gp.objectStore("videoChunks").delete(ap(pp, op))
-        }))
-      }
-      removeVideo(pp, op) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (gp => {
-          gp.objectStore("videoHeaders").delete([pp, op]), gp.objectStore("videoChunks").delete(ap(pp, op)), gp.objectStore("videoSequences").delete([pp, op]), gp.objectStore("videoProgress").delete([pp, op])
-        }))
-      }
-      putTelemetry(pp) {
-        this.write(["telemetry"], (op => {
-          op.objectStore("telemetry").put(pp)
-        }))
-      }
-      removeTelemetry(pp, op) {
-        this.write(["telemetry"], (gp => {
-          gp.objectStore("telemetry").delete([pp, op])
-        }))
-      }
-      putDom(pp) {
-        this.write(["dom"], (op => {
-          op.objectStore("dom").put(pp)
-        }))
-      }
-      queueDom(pp, op, gp) {
-        this.write(["recordings", "dom", "domTail"], (Zp => {
-          Zp.objectStore("recordings").put(pp), Zp.objectStore("dom").put(op), Zp.objectStore("domTail").delete(ap(op.recordingId, gp))
-        }), (Zp => {
-          console.warn(`Session replay couldn't journal page recording chunk ${op.sequence}; a closing tab may lose it.`, Zp), this.write(["recordings", "domTail"], (Zp => {
-            Zp.objectStore("recordings").put(pp), Zp.objectStore("domTail").delete(ap(op.recordingId, gp))
-          }))
-        }))
-      }
-      putDomTail(pp) {
-        this.tailRecordings.add(pp.recordingId), this.write(["domTail"], (op => {
-          op.objectStore("domTail").put(pp)
-        }))
-      }
-      removeDomTail(pp, op) {
-        this.write(["domTail"], (gp => {
-          gp.objectStore("domTail").delete(ap(pp, op))
-        }))
-      }
-      removeDom(pp, op) {
-        this.write(["dom"], (gp => {
-          gp.objectStore("dom").delete([pp, op])
-        }))
-      }
-      putTimeline(pp) {
-        this.write(["timeline"], (op => {
-          op.objectStore("timeline").put(pp)
-        }))
-      }
-      removeTimeline(pp, op) {
-        0 !== op.length && this.write(["timeline"], (gp => {
-          const Zp = gp.objectStore("timeline");
-          for (const Tp of op) Zp.delete([pp, Tp])
-        }))
-      }
-      async listRecordings() {
-        const pp = await this.open();
-        return await zp(pp.transaction("recordings", "readonly").objectStore("recordings").getAll())
-      }
-      async read(pp) {
-        const op = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          gp = Dp(pp.recordingId),
-          Zp = pp => zp(op.objectStore(pp).getAll(gp)),
-          [Tp, Op, ap, Bp, Ip, lp, bp, jp] = await Promise.all([Zp("videoHeaders"), Zp("videoChunks"), Zp("videoSequences"), Zp("videoProgress"), Zp("telemetry"), Zp("dom"), Zp("domTail"), Zp("timeline")]);
+      return [...JD].map((DD => {
+        let [JD, FD] = DD;
         return {
-          recording: pp,
-          telemetry: Ip,
-          dom: lp,
-          domTails: bp,
-          timeline: jp,
-          video: Tp.map((pp => {
-            var op, gp, Zp;
-            return {
-              header: pp,
-              sequence: null !== (op = null === (gp = ap.find((op => op.segmentId === pp.segmentId))) || void 0 === gp ? void 0 : gp.sequence) && void 0 !== op ? op : null,
-              progress: null !== (Zp = Bp.find((op => op.segmentId === pp.segmentId))) && void 0 !== Zp ? Zp : null,
-              chunks: Op.filter((op => op.segmentId === pp.segmentId))
-            }
-          }))
+          currency: JD,
+          amount: FD
         }
-      }
-      async deleteRecording(pp) {
-        const op = (await this.open()).transaction([...Tp], "readwrite");
-        op.objectStore("recordings").delete(pp);
-        for (const gp of Tp.slice(1)) op.objectStore(gp).delete(Dp(pp));
-        await Op(op)
-      }
-      async forgetSent(pp, op) {
-        const gp = (await this.open()).transaction([...Tp], "readwrite"),
-          {
-            recordingId: Zp
-          } = pp;
-        gp.objectStore("recordings").put(pp);
-        for (const Tp of op.videoSegmentIds) gp.objectStore("videoHeaders").delete([Zp, Tp]), gp.objectStore("videoChunks").delete(ap(Zp, Tp)), gp.objectStore("videoSequences").delete([Zp, Tp]), gp.objectStore("videoProgress").delete([Zp, Tp]);
-        for (const Tp of op.telemetrySequences) gp.objectStore("telemetry").delete([Zp, Tp]);
-        for (const Tp of op.domSequences) gp.objectStore("dom").delete([Zp, Tp]);
-        for (const Tp of op.domTailChunks) gp.objectStore("domTail").delete(ap(Zp, Tp));
-        for (const Tp of op.timelineUuids) gp.objectStore("timeline").delete([Zp, Tp]);
-        await Op(gp)
-      }
-      write(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pp => {
-          this.fail(pp)
-        };
-        if (this.failed) return;
-        const Zp = Zp => {
-          try {
-            var Tp;
-            const zp = Zp.transaction(pp, "readwrite");
-            op(zp), null === (Tp = zp.commit) || void 0 === Tp || Tp.call(zp), Op(zp).catch(gp)
-          } catch (zp) {
-            gp(zp)
+      }))
+    }
+
+    function UD(DD) {
+      let JD = 0;
+      for (const FD of DD.achClaims) JD += FD.achXp;
+      return {
+        keys: DD.achClaims.map((DD => {
+          let {
+            achKey: JD
+          } = DD;
+          return JD
+        })),
+        xp: JD,
+        rewards: sD(DD.achClaims.map((DD => {
+          let {
+            achReward: JD
+          } = DD;
+          return JD && {
+            currency: JD.achCurrency,
+            amount: JD.achAmount
           }
-        };
-        null === this.db ? this.open().then(Zp, (pp => {
-          this.fail(pp)
-        })) : Zp(this.db)
+        }))),
+        newLevel: kD.c ? DD.achNewLevel : null
       }
-      fail(pp) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", pp), this.dropTails())
-      }
-      dropTails() {
-        if (null === this.db || 0 === this.tailRecordings.size) return;
-        const pp = pp => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", pp)
-        };
-        try {
-          const op = this.db.transaction(["domTail"], "readwrite");
-          for (const pp of this.tailRecordings) op.objectStore("domTail").delete(Dp(pp));
-          Op(op).catch(pp)
-        } catch (op) {
-          pp(op)
-        }
-      }
-      open() {
-        return this.opening ??= new Promise(((pp, op) => {
-          const gp = indexedDB.open(Zp.g, 5);
-          gp.onupgradeneeded = pp => {
-            const op = gp.result;
-            pp.oldVersion < 1 && (op.createObjectStore("recordings", {
-              keyPath: "recordingId"
-            }), op.createObjectStore("videoHeaders", {
-              keyPath: ["recordingId", "segmentId"]
-            }), op.createObjectStore("videoChunks", {
-              keyPath: ["recordingId", "segmentId", "index"]
-            }), op.createObjectStore("videoSequences", {
-              keyPath: ["recordingId", "segmentId"]
-            }), op.createObjectStore("telemetry", {
-              keyPath: ["recordingId", "sequence"]
-            })), pp.oldVersion < 2 && op.createObjectStore("videoProgress", {
-              keyPath: ["recordingId", "segmentId"]
-            }), pp.oldVersion < 3 && op.createObjectStore("dom", {
-              keyPath: ["recordingId", "sequence"]
-            }), pp.oldVersion < 4 && op.createObjectStore("domTail", {
-              keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), op.createObjectStore("timeline", {
-              keyPath: ["recordingId", "uuid"]
-            })
-          };
-          let Tp = !1;
-          gp.onblocked = () => {
-            Tp = !0, op(new Error("An older tab holds the upload journal at an earlier version"))
-          }, gp.onsuccess = () => {
-            Tp ? gp.result.close() : (this.db = gp.result, this.db.onversionchange = () => {
-              var pp;
-              this.dropTails(), null === (pp = this.db) || void 0 === pp || pp.close(), this.db = null, this.opening = null
-            }, pp(gp.result))
-          }, gp.onerror = () => {
-            op(gp.error)
-          }
-        })), this.opening
+    }
+
+    function xD(DD, JD) {
+      const FD = [DD.newLevel, JD.newLevel].filter((DD => null !== DD));
+      return {
+        keys: [...DD.keys, ...JD.keys],
+        xp: DD.xp + JD.xp,
+        rewards: sD([...DD.rewards, ...JD.rewards]),
+        newLevel: 0 === FD.length ? null : Math.max(...FD)
       }
     }
   },
-  41859: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      f: () => zp,
-      i: () => Dp
+  44573: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => yD
     });
-    var Zp = gp(41849);
-    const Tp = new TextEncoder;
-
-    function zp(pp, op) {
-      return new Blob([Tp.encode(`${JSON.stringify(pp)}\n`), op], {
-        type: "text/plain"
-      })
-    }
-    class Op {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = pp, this.relay = op, this.nowMs = gp, this.refused = !1, this.skipUntilMs = 0
+    var kD = FD(4316),
+      sD = FD(4323),
+      UD = FD(12639),
+      xD = FD(41676),
+      dD = FD(44582),
+      uD = FD(38950),
+      pD = FD(41696),
+      zD = FD(44594),
+      jD = FD(4307);
+    class tD {
+      constructor(DD, JD) {
+        let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dD.d)(JD, "all");
+        this.record = DD, this.Sj = JD, this.isScopeUnlockable = FD, this.releaseNow = kD
       }
-      async send(pp, op, gp, Tp, Op) {
-        if (this.goesDirect(op, gp)) return null;
-        const Dp = zp({
-            token: this.token,
-            contentType: gp,
-            target: pp
-          }, op),
-          ap = {
-            method: "POST",
-            headers: {
-              "Content-Type": "text/plain"
-            },
-            body: Dp,
-            signal: Tp
-          };
-        let Bp;
-        try {
-          const pp = op.byteLength <= Zp.b ? await Zp.f.fetch(this.relay.url, ap, Dp.size, gp) : await fetch(this.relay.url, ap);
-          if (!pp.ok) throw new Error(`HTTP ${pp.status}`);
-          if (Bp = await pp.json(), "refused" !== Bp.outcome && ("forwarded" !== Bp.outcome || !Number.isInteger(Bp.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(Bp)}`)
-        } catch (Ip) {
-          if (!0 === (null === Op || void 0 === Op ? void 0 : Op.aborted)) throw Ip;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Ip), this.skipUntilMs = this.nowMs() + 12e4, null
-        }
-        return "refused" === Bp.outcome ? (console.info(`Session replay's part joiner refused to relay (${Bp.reason}); uploading straight to storage.`), this.refused = !0, null) : Bp.status
+      get release() {
+        return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      beacon(pp, op, gp, Zp) {
-        if (this.goesDirect(op, gp)) return null;
-        const Tp = zp({
-          token: this.token,
-          contentType: gp,
-          target: pp
-        }, op);
-        return Zp.sendUploadBeacon(this.relay.url, Tp, Tp.size)
+      isUnlocked(DD) {
+        return Object.hasOwn(this.record.unlocks, DD)
       }
-      goesDirect(pp, op) {
-        return this.refused || this.nowMs() < this.skipUntilMs || pp.byteLength > this.relay.maxBytes || "video/mp4" === op
+      isClaimed(DD) {
+        return Object.hasOwn(this.record.claims, DD)
       }
-    }
-
-    function Dp(pp) {
-      return void 0 === (null === pp || void 0 === pp ? void 0 : pp.relay) ? null : new Op(pp.token, pp.relay)
-    }
-    class ap {
-      constructor() {
-        this.relays = new Map
+      isClaimable(DD) {
+        return this.isUnlocked(DD) && !this.isClaimed(DD) && null !== this.Sj.getDefinition(DD) && this.release.isKeyShown(DD)
       }
-      for (pp) {
-        let op = this.relays.get(pp.recordingId);
-        return void 0 === op && (op = Dp(pp.partJoiner), this.relays.set(pp.recordingId, op)), op
+      getClaimableKeys() {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((JD => {
+          var FD;
+          return this.isClaimable(JD) && (null === DD || (null === (FD = (0, kD.j)(JD)) || void 0 === FD ? void 0 : FD.scope) === DD)
+        })).sort(((DD, JD) => this.record.unlocks[DD] - this.record.unlocks[JD]))
       }
-    }
-  },
-  41867: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => qp,
-      i: () => jp,
-      j: () => ap
-    });
-    var Zp = gp(41849),
-      Tp = gp(1549),
-      zp = gp(41861);
-    const Op = 1024;
-
-    function Dp(pp) {
-      return 6e4 + Math.ceil(pp / 16384 * 1e3)
-    }
-
-    function ap(pp, op, gp) {
-      const Tp = new FormData;
-      let zp = op.byteLength + Op;
-      for (const [Op, Dp] of Object.entries(pp.fields)) Tp.append(Op, Dp), zp += (0, Zp.g)(Op) + (0, Zp.g)(Dp);
-      return Tp.append("file", new Blob([op], {
-        type: gp
-      })), {
-        form: Tp,
-        byteLength: zp
+      getCounter(DD, JD) {
+        var FD;
+        return DD === sD.W && sD.A.includes(JD) ? this.getDerivedCounters()[JD] : null !== (FD = this.record.counters[(0, kD.f)(DD, JD)]) && void 0 !== FD ? FD : 0
       }
-    }
-
-    function Bp(pp, op, gp) {
-      return new zp.d(`Segment ${pp} failed with ${op}${null===gp?"":` (${gp})`}`, op, gp)
-    }
-
-    function Ip(pp) {
-      if (pp < 200 || pp > 299) throw Bp("POST", pp, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-    }
-
-    function lp(pp, op) {
-      if ((pp < 200 || pp > 299) && (!op || 412 !== pp)) throw Bp("PUT", pp, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }
-    async function bp(pp) {
-      var op, gp;
-      if (pp.ok) return null;
-      let Zp;
-      try {
-        Zp = await pp.text()
-      } catch (Tp) {
-        return console.warn("Session replay couldn't read storage's error answer", Tp), null
-      }
-      return null !== (op = null === (gp = /<Code>([^<]+)<\/Code>/.exec(Zp)) || void 0 === gp ? void 0 : gp[1]) && void 0 !== op ? op : null
-    }
-    class jp {
-      constructor(pp) {
-        var op;
-        let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = pp, this.deadline = void 0, this.relay = void 0, this.deadline = gp.deadline, this.relay = null !== (op = gp.relay) && void 0 !== op ? op : null
-      }
-      requestPutUrl(pp) {
-        return this.presign(pp)
-      }
-      requestPostTargets(pp) {
-        return this.presign(pp)
-      }
-      async presign(pp) {
-        const op = await fetch(this.segmentUploadUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(pp),
-          signal: this.signal(6e4)
-        });
-        if (!op.ok) throw new zp.d(`Segment presign failed with ${op.status}`, op.status);
-        return await op.json()
-      }
-      async put(pp, op, gp, Tp) {
-        const zp = await this.sendThroughRelay({
-          method: "PUT",
-          url: pp,
-          ifNoneMatch: Tp
-        }, op, gp);
-        if (null !== zp) return void lp(zp, Tp);
-        const Op = {
-            method: "PUT",
-            headers: {
-              "Content-Type": gp,
-              ...Tp ? {
-                "If-None-Match": "*"
-              } : {}
-            },
-            body: op,
-            signal: this.signal(Dp(op.byteLength))
-          },
-          ap = op.byteLength <= Zp.b ? await Zp.f.fetch(pp, Op, op.byteLength, gp) : await fetch(pp, Op);
-        lp(ap.status, Tp, await bp(ap))
-      }
-      async post(pp, op, gp) {
-        const Tp = await this.sendThroughRelay({
-          method: "POST",
-          url: pp.url,
-          fields: pp.fields
-        }, op, gp);
-        if (null !== Tp) return void Ip(Tp);
+      getDerivedCounters() {
         const {
-          form: zp,
-          byteLength: Op
-        } = ap(pp, op, gp), Bp = {
-          method: "POST",
-          body: zp,
-          signal: this.signal(Dp(Op))
-        }, lp = Op <= Zp.b ? await Zp.f.fetch(pp.url, Bp, Op, gp) : await fetch(pp.url, Bp);
-        Ip(lp.status, await bp(lp))
-      }
-      async sendThroughRelay(pp, op, gp) {
-        return null === this.relay ? null : await this.relay.send(pp, op, gp, this.signal(Dp(op.byteLength)), this.deadline)
-      }
-      signal(pp) {
-        const op = (0, Tp.u)(pp);
-        return void 0 === this.deadline ? op : (0, Tp.o)([this.deadline, op])
-      }
-    }
-    class qp {
-      async requestPutUrl(pp) {
+          shown: DD
+        } = this.release;
+        let JD = 0;
+        for (const kD in this.record.unlocks) !kD.startsWith(`${sD.W}/`) && DD.getDefinition(kD) && JD++;
+        const FD = DD.sets.filter((JD => JD !== DD.globalSet && this.isSetMastered(JD))).length;
         return {
-          uploadUrl: "",
-          ifNoneMatch: !1
+          modes_played: this.record.modesPlayed.length,
+          achievements_unlocked: JD,
+          achievement_xp: this.getAchievementXp(),
+          games_mastered: FD
         }
       }
-      async requestPostTargets(pp) {
-        return {
-          targets: Array.from({
-            length: pp.parts.count
-          }, (() => ({
-            url: "",
-            fields: {}
-          }))),
-          expiresInSecs: 900
+      getShownDerivedCounters() {
+        const DD = this.getDerivedCounters(),
+          JD = {};
+        for (const FD of sD.A) {
+          const UD = (0, kD.f)(sD.W, FD);
+          this.release.isCounterShown(UD) && (JD[UD] = DD[FD])
         }
+        return JD
       }
-      put() {
-        return Promise.resolve()
+      getAchievementXp() {
+        let DD = 0;
+        for (const JD in this.record.claims) {
+          const FD = this.Sj.getDefinition(JD);
+          FD && this.isUnlocked(JD) && (DD += (0, sD.Q)(FD))
+        }
+        return DD
       }
-      post() {
-        return Promise.resolve()
+      getPlayXp() {
+        var DD;
+        return Math.floor(null !== (DD = this.record.counters[kD.b]) && void 0 !== DD ? DD : 0) * uD.e
       }
-    }
-  },
-  41820: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
-    });
-    var Zp = gp(40553),
-      Tp = gp.n(Zp);
-
-    function zp() {
-      return Tp()('(()=>{var pp={14:(pp,op,gp)=>{function Zp(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function Tp(pp){return pp instanceof Uint8Array&&(!Zp()||!Buffer.isBuffer(pp))}function zp(pp){return pp instanceof ArrayBuffer}function Op(pp){return!!Zp()&&Buffer.isBuffer(pp)}var Dp=gp(21).c,ap=gp(26).e,Bp="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";op.d=function(pp){if(!Tp(pp)&&!zp(pp)&&!Op(pp))throw new TypeError(Bp);var op=!1,gp=!1;Tp(pp)?op=!0:zp(pp)&&(gp=!0,pp=new Uint8Array(pp));var Zp,Dp,Ip,lp=new ap(pp),bp=lp.maxCompressedLength();if(op?(Zp=new Uint8Array(bp),Ip=lp.compressToBuffer(Zp)):gp?(Zp=new ArrayBuffer(bp),Dp=new Uint8Array(Zp),Ip=lp.compressToBuffer(Dp)):(Zp=Buffer.alloc(bp),Ip=lp.compressToBuffer(Zp)),!Zp.slice){var jp=new Uint8Array(Array.prototype.slice.call(Zp,0,Ip));if(op)return jp;if(gp)return jp.buffer;throw new Error("Not implemented")}return Zp.slice(0,Ip)}},26:(pp,op)=>{var gp=new Array(15);function Zp(pp,op){return 506832829*pp>>>op}function Tp(pp,op){return pp[op]+(pp[op+1]<<8)+(pp[op+2]<<16)+(pp[op+3]<<24)}function zp(pp,op,gp){return pp[op]===pp[gp]&&pp[op+1]===pp[gp+1]&&pp[op+2]===pp[gp+2]&&pp[op+3]===pp[gp+3]}function Op(pp,op,gp,Zp,Tp){return gp<=60?(Zp[Tp]=gp-1<<2,Tp+=1):gp<256?(Zp[Tp]=240,Zp[Tp+1]=gp-1,Tp+=2):(Zp[Tp]=244,Zp[Tp+1]=gp-1&255,Zp[Tp+2]=gp-1>>>8,Tp+=3),function(pp,op,gp,Zp,Tp){var zp;for(zp=0;zp<Tp;zp++)gp[Zp+zp]=pp[op+zp]}(pp,op,Zp,Tp,gp),Tp+gp}function Dp(pp,op,gp,Zp){return Zp<12&&gp<2048?(pp[op]=1+(Zp-4<<2)+(gp>>>8<<5),pp[op+1]=255&gp,op+2):(pp[op]=2+(Zp-1<<2),pp[op+1]=255&gp,pp[op+2]=gp>>>8,op+3)}function ap(pp,op,gp,Zp){for(;Zp>=68;)op=Dp(pp,op,gp,64),Zp-=64;return Zp>64&&(op=Dp(pp,op,gp,60),Zp-=60),Dp(pp,op,gp,Zp)}function Bp(pp,op,Dp,Bp,Ip){for(var lp=1;1<<lp<=Dp&&lp<=14;)lp+=1;var bp=32-(lp-=1);"undefined"===typeof gp[lp]&&(gp[lp]=new Uint16Array(1<<lp));var jp,qp=gp[lp];for(jp=0;jp<qp.length;jp++)qp[jp]=0;var Cp,ip,Up,rp,dp,Vp,vp,Sp,Rp,Fp,Ap=op+Dp,yp=op,sp=op,Jp=!0;if(Dp>=15)for(Cp=Ap-15,Up=Zp(Tp(pp,op+=1),bp);Jp;){Vp=32,rp=op;do{if(ip=Up,vp=Vp>>>5,Vp+=1,rp=(op=rp)+vp,op>Cp){Jp=!1;break}Up=Zp(Tp(pp,rp),bp),dp=yp+qp[ip],qp[ip]=op-yp}while(!zp(pp,op,dp));if(!Jp)break;Ip=Op(pp,sp,op-sp,Bp,Ip);do{for(Sp=op,Rp=4;op+Rp<Ap&&pp[op+Rp]===pp[dp+Rp];)Rp+=1;if(op+=Rp,Ip=ap(Bp,Ip,Sp-dp,Rp),sp=op,op>=Cp){Jp=!1;break}qp[Zp(Tp(pp,op-1),bp)]=op-1-yp,dp=yp+qp[Fp=Zp(Tp(pp,op),bp)],qp[Fp]=op-yp}while(zp(pp,op,dp));if(!Jp)break;Up=Zp(Tp(pp,op+=1),bp)}return sp<Ap&&(Ip=Op(pp,sp,Ap-sp,Bp,Ip)),Ip}function Ip(pp){this.array=pp}Ip.prototype.maxCompressedLength=function(){var pp=this.array.length;return 32+pp+Math.floor(pp/6)},Ip.prototype.compressToBuffer=function(pp){var op,gp=this.array,Zp=gp.length,Tp=0,zp=0;for(zp=function(pp,op,gp){do{op[gp]=127&pp,(pp>>>=7)>0&&(op[gp]+=128),gp+=1}while(pp>0);return gp}(Zp,pp,zp);Tp<Zp;)zp=Bp(gp,Tp,op=Math.min(Zp-Tp,65536),pp,zp),Tp+=op;return zp},op.e=Ip},21:(pp,op)=>{var gp=[0,255,65535,16777215,4294967295];function Zp(pp,op,gp,Zp,Tp){var zp;for(zp=0;zp<Tp;zp++)gp[Zp+zp]=pp[op+zp]}function Tp(pp,op,gp,Zp){var Tp;for(Tp=0;Tp<Zp;Tp++)pp[op+Tp]=pp[op-gp+Tp]}function zp(pp){this.array=pp,this.pos=0}zp.prototype.readUncompressedLength=function(){for(var pp,op,gp=0,Zp=0;Zp<32&&this.pos<this.array.length;){if(pp=this.array[this.pos],this.pos+=1,(op=127&pp)<<Zp>>>Zp!==op)return-1;if(gp|=op<<Zp,pp<128)return gp;Zp+=7}return-1},zp.prototype.uncompressToBuffer=function(pp){for(var op,zp,Op,Dp,ap=this.array,Bp=ap.length,Ip=this.pos,lp=0;Ip<ap.length;)if(op=ap[Ip],Ip+=1,0===(3&op)){if((zp=1+(op>>>2))>60){if(Ip+3>=Bp)return!1;Op=zp-60,zp=1+((zp=ap[Ip]+(ap[Ip+1]<<8)+(ap[Ip+2]<<16)+(ap[Ip+3]<<24))&gp[Op]),Ip+=Op}if(Ip+zp>Bp)return!1;Zp(ap,Ip,pp,lp,zp),Ip+=zp,lp+=zp}else{switch(3&op){case 1:zp=4+(op>>>2&7),Dp=ap[Ip]+(op>>>5<<8),Ip+=1;break;case 2:if(Ip+1>=Bp)return!1;zp=1+(op>>>2),Dp=ap[Ip]+(ap[Ip+1]<<8),Ip+=2;break;case 3:if(Ip+3>=Bp)return!1;zp=1+(op>>>2),Dp=ap[Ip]+(ap[Ip+1]<<8)+(ap[Ip+2]<<16)+(ap[Ip+3]<<24),Ip+=4}if(0===Dp||Dp>lp)return!1;Tp(pp,lp,Dp,zp),lp+=zp}return!0},op.c=zp}},op={};var gp=function gp(Zp){var Tp=op[Zp];if(void 0!==Tp)return Tp.exports;var zp=op[Zp]={exports:{}};return pp[Zp](zp,zp.exports,gp),zp.exports}(14);function Zp(pp){const op=(new TextEncoder).encode(pp);return{bytes:(0,gp.d)(op),inflatedBytes:op.byteLength}}const Tp=self;self.onmessage=pp=>{const{id:op,text:gp}=pp.data,zp={id:op,...Zp(gp)};Tp.postMessage(zp,[zp.bytes.buffer])}})();', "Worker", void 0, gp.p + "replayDomChunk.worker.6981fd91.worker.js")
-    }
-    class Op {
-      constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = pp, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+      getXp() {
+        return this.getPlayXp() + this.getAchievementXp()
       }
-      pack(pp) {
-        return new Promise(((op, gp) => {
-          var Zp;
-          const Tp = null !== (Zp = this.worker) && void 0 !== Zp ? Zp : this.start();
-          if (null === Tp) return void gp(this.failure);
-          const zp = this.nextId++;
-          this.waiting.set(zp, {
-            resolve: op,
-            reject: gp
-          });
-          const Op = {
-            id: zp,
-            text: pp
-          };
-          Tp.postMessage(Op), this.watchdog ??= this.startWatchdog()
+      getLevel() {
+        return (0, pD.j)(this.getXp())
+      }
+      isSetMastered(DD) {
+        const JD = (0, sD.S)(DD);
+        return (0, sD.S)(DD, Number.POSITIVE_INFINITY).length > 0 && JD.length > 0 && JD.every((JD => this.isUnlocked((0, kD.f)(DD.scope, JD))))
+      }
+      applyIncrement(DD, JD, FD, kD) {
+        const sD = this.addToSum(DD, JD, FD);
+        return sD ? this.unlockReachedTargets(sD, JD, kD) : []
+      }
+      unlockCounterTargets(DD, JD, FD) {
+        const kD = this.getStoredCounterSet(DD, JD, "sum");
+        return kD ? this.unlockReachedTargets(kD, JD, FD) : []
+      }
+      applyMax(DD, JD, FD, kD) {
+        return this.raiseCounter(this.getStoredCounterSet(DD, JD, "max"), DD, JD, FD, kD)
+      }
+      seedCounter(DD, JD, FD, kD) {
+        var sD;
+        return this.raiseCounter(null !== (sD = this.getStoredCounterSet(DD, JD, "sum")) && void 0 !== sD ? sD : this.getStoredCounterSet(DD, JD, "max"), DD, JD, FD, kD)
+      }
+      raiseCounter(DD, JD, FD, sD, UD) {
+        var xD;
+        if (!DD || !(Number.isSafeInteger(sD) && sD >= 0)) return console.warn(`Ignored achievement counter ${JD}/${FD} raised to ${sD}`), [];
+        const dD = (0, kD.f)(JD, FD);
+        return sD <= (null !== (xD = this.record.counters[dD]) && void 0 !== xD ? xD : 0) ? [] : (this.record.counters[dD] = sD, this.unlockReachedTargets(DD, FD, UD))
+      }
+      unlock(DD, JD, FD) {
+        return this.unlockWithoutMeta(DD, JD, FD) ? [(0, kD.f)(DD, JD), ...this.evaluateDerivedUnlocks(FD)] : []
+      }
+      unlockWithoutMeta(DD, JD, FD) {
+        const UD = (0, kD.f)(DD, JD),
+          xD = this.Sj.getDefinition(UD);
+        return !xD || xD.progress || (0, sD.Z)(xD, 1e3 * FD) ? (console.warn(`Ignored direct unlock of achievement ${UD}`), !1) : !(this.isUnlocked(UD) || !this.isScopeUnlockable(DD)) && (this.record.unlocks[UD] = FD, !0)
+      }
+      takeUnannouncedOutOfGame() {
+        const {
+          announcedOutOfGame: DD
+        } = this.record, JD = jD.g.filter((JD => this.isUnlocked(JD) && !DD.includes(JD)));
+        return this.record.announcedOutOfGame = (0, xD.o)([...DD, ...JD]), JD
+      }
+      markModePlayed(DD, JD) {
+        const FD = this.Sj.getModeKey(DD);
+        return !this.record.modesPlayed.includes(FD) && this.record.modesPlayed.length < xD.d && this.record.modesPlayed.push(FD), this.evaluateDerivedUnlocks(JD)
+      }
+      evaluateDerivedUnlocks(DD) {
+        const JD = this.release.shown.globalSet,
+          FD = [];
+        let kD;
+        do {
+          kD = FD.length;
+          const UD = this.getDerivedCounters();
+          for (const kD of sD.A) Object.hasOwn(JD.counters, kD) && FD.push(...this.unlockTargetsAt(JD, kD, UD[kD], DD))
+        } while (FD.length > kD);
+        return FD
+      }
+      getUnlockSteps(DD) {
+        return DD.map((DD => {
+          const JD = this.Sj.getDefinition(DD);
+          return {
+            key: DD,
+            unlockedAt: this.record.unlocks[DD],
+            xp: JD ? (0, sD.Q)(JD) : 0
+          }
         }))
       }
-      forgetWaiting() {
-        this.waiting.clear(), this.stopWatchdog()
+      claimWithoutMeta(DD, JD) {
+        const FD = (0, kD.j)(DD);
+        return !!(FD && this.isClaimable(DD) && this.isScopeUnlockable(FD.scope)) && (this.record.claims[DD] = JD, !0)
       }
-      close() {
-        this.fail(new Error("page recording packer closed"))
+      getClaimSteps(DD) {
+        const JD = DD.map((DD => {
+          const JD = this.Sj.getDefinition(DD);
+          return JD ? (0, sD.Q)(JD) : 0
+        }));
+        let FD = this.getXp();
+        for (const sD of JD) FD -= sD;
+        let kD = (0, pD.j)(FD).level;
+        return DD.map(((DD, sD) => {
+          FD += JD[sD];
+          const UD = (0, pD.j)(FD).level,
+            xD = {
+              key: DD,
+              xp: JD[sD],
+              newLevel: UD > kD ? UD : null
+            };
+          return kD = UD, xD
+        }))
       }
-      start() {
-        if (null !== this.failure) return null;
-        try {
-          this.worker = new zp
-        } catch (pp) {
-          return this.broke(`didn't start: ${String(pp)}`), null
+      setShowcase(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const FD = DD.length <= xD.h && new Set(DD).size === DD.length && DD.every((DD => this.isUnlocked(DD) && null !== this.Sj.getDefinition(DD) && this.release.isKeyShown(DD)));
+        return FD && (this.record.showcase = [...DD], this.record.showcaseChosenAt = Math.max(JD, this.record.showcaseChosenAt + 1)), FD
+      }
+      unlockStoredTargets(DD, JD) {
+        const FD = this.Sj.getAchievementSet(DD);
+        return FD ? Object.keys(FD.counters).flatMap((DD => "derived" === (0, sD.E)(FD, DD) ? [] : this.unlockReachedTargets(FD, DD, JD))) : []
+      }
+      getStoredCounterSet(DD, JD, FD) {
+        const kD = this.Sj.getAchievementSet(DD);
+        return kD && Object.hasOwn(kD.counters, JD) && (0, sD.E)(kD, JD) === FD ? kD : null
+      }
+      addToSum(DD, JD, FD) {
+        var sD;
+        const UD = this.getStoredCounterSet(DD, JD, "sum");
+        if (!UD || !(Number.isSafeInteger(FD) && FD > 0)) return console.warn(`Ignored achievement increment of ${DD}/${JD} by ${FD}`), null;
+        const xD = (0, kD.f)(DD, JD);
+        return this.record.counters[xD] = (null !== (sD = this.record.counters[xD]) && void 0 !== sD ? sD : 0) + FD, UD
+      }
+      unlockReachedTargets(DD, JD, FD) {
+        const sD = this.unlockTargetsAt(DD, JD, this.record.counters[(0, kD.f)(DD.scope, JD)], FD);
+        return sD.length > 0 ? [...sD, ...this.evaluateDerivedUnlocks(FD)] : []
+      }
+      unlockTargetsAt(DD, JD, FD, UD) {
+        const xD = [];
+        if (!this.isScopeUnlockable(DD.scope)) return xD;
+        for (const dD of (0, sD.J)(DD, JD)) {
+          const JD = (0, kD.f)(DD.scope, dD),
+            uD = DD.achievements[dD];
+          !(0, sD.Z)(uD, 1e3 * UD) && !this.isUnlocked(JD) && FD >= uD.progress.target && (this.record.unlocks[JD] = UD, this.record.showcase = (0, zD.b)(this.Sj, JD, this.record.showcase), xD.push(JD))
         }
-        return this.worker.onmessage = pp => {
-          const {
-            id: op,
-            bytes: gp,
-            inflatedBytes: Zp
-          } = pp.data, Tp = this.waiting.get(op);
-          this.waiting.delete(op), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === Tp || void 0 === Tp || Tp.resolve({
-            bytes: gp,
-            inflatedBytes: Zp
-          })
-        }, this.worker.onerror = pp => {
-          this.broke(pp.message || "it didn't load")
-        }, this.worker.onmessageerror = () => {
-          this.broke("a reply couldn't be read")
-        }, this.worker
-      }
-      startWatchdog() {
-        const pp = performance.now();
-        return setTimeout((() => {
-          if (!this.rearmed && performance.now() - pp > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
-          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
-        }), this.quietMs)
-      }
-      stopWatchdog() {
-        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
-      }
-      broke(pp) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${pp}`), this.fail(new Error(`page recording worker failed: ${pp}`))
-      }
-      fail(pp) {
-        var op;
-        this.failure ??= pp, this.stopWatchdog(), null === (op = this.worker) || void 0 === op || op.terminate(), this.worker = null;
-        for (const {
-            reject: gp
-          }
-          of this.waiting.values()) gp(pp);
-        this.waiting.clear()
+        return xD
       }
     }
-  },
-  41799: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
-    });
-    var Zp = gp(41808);
+    const eD = (0, kD.f)(sD.W, "modes_played");
 
-    function Tp(pp) {
-      const op = (new TextEncoder).encode(pp);
-      return {
-        bytes: (0, Zp.b)(op),
-        inflatedBytes: op.byteLength
-      }
-    }
-  },
-  41825: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp
-    });
-    const Zp = 20;
-    let Tp = Date.now() - performance.now();
-
-    function zp() {
-      const pp = performance.now(),
-        op = Date.now();
-      return Math.abs(op - (pp + Tp)) > Zp && (Tp = op - pp), pp + Tp
-    }
-  },
-  41833: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op
-    });
-    var Zp = gp(41837),
-      Tp = gp(41845),
-      zp = gp(1531);
-
-    function Op() {
-      return {
-        segmentUploadUrl: `${zp.clientSideServerUrls.indexUrl}${Zp.m}`,
-        manifestUrl: `${zp.clientSideServerUrls.indexUrl}${Zp.i}`,
-        timeline: {
-          url: `${zp.clientSideServerUrls.indexUrl}${Tp.q}`,
-          maxEvents: Tp.g,
-          maxBodyBytes: Tp.c
-        }
-      }
-    }
-  },
-  41849: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp,
-      f: () => Op,
-      g: () => zp
-    });
-    var Zp = gp(2225);
-    const Tp = 32768;
-
-    function zp(pp) {
-      return (new TextEncoder).encode(pp).byteLength
-    }
-    const Op = new class {
-      constructor() {
-        this.inFlightBytes = 0, this.inFlightLabels = new Map
-      }
-      async fetch(pp, op, gp, Tp, zp) {
-        if (this.inFlightBytes + gp > 49152) return await fetch(pp, op);
-        this.inFlightBytes += gp, this.countLabel(Tp, 1), null === zp || void 0 === zp || zp(!0);
-        const Op = () => {
-          this.inFlightBytes -= gp, this.countLabel(Tp, -1)
-        };
-        let Dp;
-        try {
-          Dp = await fetch(pp, {
-            ...op,
-            keepalive: !0
-          })
-        } catch (Bp) {
-          var ap;
-          if (Op(), null !== (ap = op.signal) && void 0 !== ap && ap.aborted || (0, Zp.b)()) throw Bp;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", Bp), null === zp || void 0 === zp || zp(!1), await fetch(pp, op)
-        }
-        return Op(), Dp
-      }
-      isInFlight(pp) {
-        var op;
-        return (null !== (op = this.inFlightLabels.get(pp)) && void 0 !== op ? op : 0) > 0
-      }
-      sendBeacon(pp, op) {
-        const gp = zp(op);
-        return !(this.inFlightBytes + gp > 57344) && this.beaconSent(navigator.sendBeacon(pp, new Blob([op], {
-          type: "text/plain"
-        })), gp)
-      }
-      sendUploadBeacon(pp, op, gp) {
-        return !(this.inFlightBytes + gp > 40960) && this.beaconSent(navigator.sendBeacon(pp, op), gp)
-      }
-      countLabel(pp, op) {
-        var gp;
-        void 0 !== pp && this.inFlightLabels.set(pp, (null !== (gp = this.inFlightLabels.get(pp)) && void 0 !== gp ? gp : 0) + op)
-      }
-      beaconSent(pp, op) {
-        return pp && (this.inFlightBytes += op, setTimeout((() => {
-          this.inFlightBytes -= op
-        }), 1e4)), pp
-      }
-    }
-  },
-  41851: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op
-    });
-    var Zp = gp(41849),
-      Tp = gp(1549);
-    const zp = 6e4;
-    async function Op(pp, op) {
-      const gp = JSON.stringify(op);
-      try {
-        const op = await Zp.f.fetch(pp, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain"
+    function yD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UD.f;
+      const FD = {
+          ...(0, xD.i)(),
+          unlocks: {
+            ...DD.unlocks
           },
-          body: gp,
-          signal: (0, Tp.u)(zp)
-        }, (0, Zp.g)(gp));
-        return await async function(pp) {
-          if (!pp.ok) return 413 === pp.status ? "refused" : "retryLater";
-          const op = await pp.json();
-          return "rejected" in op ? (console.warn(`Session replay manifest refused: ${op.reason}`), op.retryable ? "retryLater" : "refused") : "uploaded"
-        }(op)
-      } catch (Op) {
-        return console.warn("Session replay manifest upload failed.", Op), "retryLater"
+          claims: {
+            ...DD.claims
+          },
+          counters: {
+            ...DD.counters
+          }
+        },
+        kD = (0, dD.d)(JD, DD.releasedScopes),
+        sD = new tD(FD, JD, void 0, kD),
+        uD = {
+          ...DD.counters
+        };
+      for (const [UD, xD] of Object.entries(sD.getShownDerivedCounters())) UD !== eD && (uD[UD] = xD);
+      const pD = sD.getClaimableKeys();
+      return {
+        hasRecord: DD.hasRecord,
+        releasedScopes: DD.releasedScopes,
+        shown: kD.shown,
+        scopes: [...DD.scopes],
+        rewardScopes: [...DD.rewardScopes],
+        unlocks: DD.unlocks,
+        claims: DD.claims,
+        counters: uD,
+        xp: sD.getXp(),
+        level: sD.getLevel(),
+        unclaimed: pD,
+        claimable: pD.filter((FD => JD.isClaimableIn(FD, DD.rewardScopes))),
+        showcase: kD.shown.getKnownKeys(DD.showcase),
+        creatorGames: DD.creatorGames,
+        creatorSet: DD.creatorSet,
+        companions: DD.companions,
+        ...!0 === DD.hidden && {
+          hidden: !0
+        }
       }
     }
   },
-  41854: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      c: () => ap
+  44559: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      AchievementClientState: () => GD,
+      achievementClientState: () => SD
     });
-    var Zp = gp(41849);
-    const Tp = 16384,
-      zp = 100,
-      Op = (0, Zp.g)(',"domSegments":[]');
-
-    function Dp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Tp;
-      const {
-        domSegments: Dp,
-        ...ap
-      } = pp.manifest, Bp = () => ({
-        ...pp,
-        manifest: {
-          ...ap,
-          videoSegments: [],
-          telemetrySegments: [],
-          games: []
-        },
-        creatorGrants: []
-      }), Ip = (0, Zp.g)(JSON.stringify(Bp())), lp = [];
-      let bp = {
-          request: Bp(),
-          items: []
-        },
-        jp = Ip;
-      const qp = (pp, op) => {
-          var gp;
-          return "domSegments" === op ? null !== (gp = pp.manifest.domSegments) && void 0 !== gp ? gp : [] : "creatorGrants" === op ? pp.creatorGrants : pp.manifest[op]
-        },
-        Cp = (pp, op, gp) => gp + (pp.length > 0 ? 1 : "domSegments" === op.list ? Op : 0);
-      for (const Tp of op) {
-        const pp = (0, Zp.g)(JSON.stringify(Tp.value));
-        let op = qp(bp.request, Tp.list);
-        bp.items.length > 0 && (jp + Cp(op, Tp, pp) > gp || op.length >= zp) && (lp.push(bp), bp = {
-          request: Bp(),
-          items: []
-        }, jp = Ip, op = qp(bp.request, Tp.list)), jp += Cp(op, Tp, pp), "domSegments" === Tp.list && (bp.request.manifest.domSegments = op), op.push(Tp.value), bp.items.push(Tp)
+    var kD = FD(132),
+      sD = FD(22),
+      UD = FD(12639),
+      xD = FD(42271),
+      dD = FD(41676),
+      uD = FD(4316),
+      pD = FD(44594),
+      zD = FD(44587),
+      jD = FD(44567),
+      tD = FD(44573),
+      eD = FD(2711),
+      yD = FD(1725),
+      hD = FD(1739);
+    class rD {
+      constructor() {
+        this.listeners = new Set, this.held = []
       }
-      return lp.push(bp), lp
+      subscribe(DD) {
+        return this.listeners.add(DD), this.held.length > 0 && queueMicrotask((() => {
+          const DD = this.held;
+          this.held = [];
+          for (const JD of DD) this.tell(JD)
+        })), () => {
+          this.listeners.delete(DD)
+        }
+      }
+      emit(DD) {
+        0 === this.listeners.size ? this.held.push(DD) : this.tell(DD)
+      }
+      dropHeld() {
+        this.held = []
+      }
+      tell(DD) {
+        for (const JD of this.listeners) JD(DD)
+      }
+    }
+    class GD {
+      constructor(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UD.f;
+        this.sender = DD, this.Sj = JD, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new rD, this.backfills = new rD, this.claimed = new rD, this.announced = new Set, this.snapshot = this.buildSnapshot(BD())
+      }
+      getSnapshot() {
+        return this.snapshot
+      }
+      subscribe(DD) {
+        return this.listeners.add(DD), () => {
+          this.listeners.delete(DD)
+        }
+      }
+      onUnlock(DD) {
+        return this.unlocks.subscribe(DD)
+      }
+      onBackfill(DD) {
+        return this.backfills.subscribe(DD)
+      }
+      onClaimed(DD) {
+        return this.claimed.subscribe(DD)
+      }
+      setRequestSender(DD) {
+        const JD = this.sender;
+        return this.sender = DD, JD
+      }
+      applyServerMessage(DD) {
+        const JD = (0, xD.h)(DD);
+        JD && this.apply(JD)
+      }
+      setShowcase(DD) {
+        return DD.length <= dD.h && new Set(DD).size === DD.length && DD.every((DD => Object.hasOwn(this.snapshot.unlocks, DD) && null !== this.snapshot.shown.getDefinition(DD))) && this.sendShown({
+          achKind: "setShowcase",
+          achKeys: [...DD]
+        }, {
+          ...this.snapshot,
+          showcase: [...DD]
+        })
+      }
+      claim(DD) {
+        const JD = [...new Set(DD)].filter((DD => this.snapshot.claimable.includes(DD)));
+        let FD = !1;
+        for (let kD = 0; kD < JD.length; kD += xD.b) {
+          const DD = JD.slice(kD, kD + xD.b);
+          if (!this.sendShown({
+              achKind: "claim",
+              achKeys: DD
+            }, this.withClaimed(DD))) break;
+          FD = !0
+        }
+        return FD
+      }
+      claimAll(DD) {
+        const JD = this.snapshot.claimable.filter((JD => {
+          var FD;
+          return null === DD || (null === (FD = (0, uD.j)(JD)) || void 0 === FD ? void 0 : FD.scope) === DD
+        }));
+        return JD.length > 0 && this.sendShown({
+          achKind: "claimAll",
+          achScope: DD
+        }, this.withClaimed(JD))
+      }
+      sendShown(DD, JD) {
+        const FD = this.snapshot;
+        return this.snapshot = JD, this.notify(), !!this.sender.send(DD) || (this.snapshot === JD && (this.snapshot = FD, this.notify()), !1)
+      }
+      apply(DD) {
+        switch (DD.achKind) {
+          case "snapshot":
+            return void this.applySnapshot(DD);
+          case "unlock":
+            return void this.applyUnlock(DD);
+          case "claimed": {
+            const JD = (0, jD.e)(DD);
+            return this.markClaimed(JD.keys), this.claimed.emit(JD), void sD.h.zj("achievementsClaimed")
+          }
+          case "progress":
+            return this.snapshot = this.buildSnapshot({
+              ...this.snapshot,
+              hasRecord: !0,
+              counters: {
+                ...this.snapshot.counters,
+                ...DD.achCounters
+              }
+            }), void this.notify();
+          case "seeded":
+            for (const JD of DD.achKeys) this.announced.add(JD);
+            return void this.backfills.emit({
+              scope: DD.achScope,
+              keys: DD.achKeys
+            });
+          case "levelUp":
+            return;
+          case "ui":
+            return void this.applyShown(DD.achShown)
+        }
+      }
+      applyShown(DD) {
+        const JD = !DD;
+        if (JD !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), JD)
+            for (const DD of [this.unlocks, this.backfills, this.claimed]) DD.dropHeld();
+          this.snapshot = this.buildSnapshot({
+            ...BD(),
+            ...JD ? {
+              hidden: !0
+            } : {}
+          }), this.notify()
+        }
+      }
+      applySnapshot(DD) {
+        var JD;
+        const FD = DD.achCreatorSet;
+        for (const kD of this.announced) Object.hasOwn(DD.achUnlocks, kD) || this.announced.delete(kD);
+        this.snapshot = this.buildSnapshot({
+          hasRecord: !0,
+          releasedScopes: null !== (JD = DD.achReleasedScopes) && void 0 !== JD ? JD : [],
+          scopes: DD.achScopes,
+          rewardScopes: DD.achRewardScopes,
+          unlocks: LD(DD.achUnlocks),
+          claims: LD(DD.achClaims),
+          counters: LD(DD.achCounters),
+          companions: LD(DD.achCompanions),
+          showcase: DD.achShowcase,
+          creatorGames: DD.achCreatorGames.map((DD => {
+            let {
+              achScope: JD,
+              achGameName: FD,
+              achPlayedAt: kD
+            } = DD;
+            return {
+              scope: JD,
+              name: FD,
+              playedAt: kD
+            }
+          })),
+          creatorSet: FD && {
+            game: {
+              scope: FD.achScope,
+              name: FD.achGameName
+            },
+            achievements: FD.achAchievements.map((DD => {
+              let {
+                achId: JD,
+                achTitle: FD,
+                achDescription: kD,
+                achTarget: sD
+              } = DD;
+              return {
+                id: JD,
+                title: FD,
+                description: kD,
+                ...null === sD ? {} : {
+                  target: sD
+                }
+              }
+            }))
+          }
+        }), this.notify()
+      }
+      applyUnlock(DD) {
+        const {
+          achKey: JD
+        } = DD;
+        if (this.announced.has(JD)) return;
+        this.announced.add(JD);
+        const FD = {
+            ...this.snapshot.unlocks,
+            [JD]: DD.achUnlockedAt
+          },
+          kD = (0, pD.b)(this.Sj, JD, this.snapshot.showcase),
+          sD = this.withCreatorGameFirst(JD, DD.achUnlockedAt),
+          UD = DD.achWith,
+          xD = null === UD ? this.snapshot.companions : {
+            ...this.snapshot.companions,
+            [JD]: UD
+          };
+        this.snapshot = this.buildSnapshot({
+          ...this.snapshot,
+          hasRecord: !0,
+          unlocks: FD,
+          showcase: kD,
+          creatorGames: sD,
+          companions: xD
+        }), this.notify(), this.unlocks.emit({
+          key: JD,
+          unlockedAt: DD.achUnlockedAt,
+          companion: UD
+        })
+      }
+      markClaimed(DD) {
+        const JD = this.withClaimed(DD);
+        JD !== this.snapshot && (this.snapshot = JD, this.notify())
+      }
+      withClaimed(DD) {
+        const JD = DD.filter((DD => !Object.hasOwn(this.snapshot.claims, DD)));
+        if (0 === JD.length) return this.snapshot;
+        const FD = Math.floor(Date.now() / 1e3),
+          kD = LD(this.snapshot.claims);
+        for (const sD of JD) kD[sD] = FD;
+        return this.buildSnapshot({
+          ...this.snapshot,
+          claims: kD
+        })
+      }
+      withCreatorGameFirst(DD, JD) {
+        var FD;
+        const {
+          creatorGames: kD,
+          creatorSet: sD
+        } = this.snapshot, UD = null === (FD = (0, uD.j)(DD)) || void 0 === FD ? void 0 : FD.scope;
+        if (!sD || UD !== sD.game.scope) return kD;
+        const xD = kD.filter((DD => DD.scope !== UD));
+        return [{
+          scope: UD,
+          name: sD.game.name,
+          playedAt: JD
+        }, ...xD].slice(0, dD.m)
+      }
+      buildSnapshot(DD) {
+        return (0, tD.c)(DD, this.Sj)
+      }
+      notify() {
+        for (const DD of this.listeners) DD()
+      }
     }
 
-    function ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp;
-      return Dp(pp, function(pp) {
-        var op;
-        return [...pp.creatorGrants.map((pp => ({
-          list: "creatorGrants",
-          value: pp
-        }))), ...pp.manifest.games.map((pp => ({
-          list: "games",
-          value: pp
-        }))), ...pp.manifest.videoSegments.map((pp => ({
-          list: "videoSegments",
-          value: pp
-        }))), ...pp.manifest.telemetrySegments.map((pp => ({
-          list: "telemetrySegments",
-          value: pp
-        }))), ...(null !== (op = pp.manifest.domSegments) && void 0 !== op ? op : []).map((pp => ({
-          list: "domSegments",
-          value: pp
-        })))]
-      }(pp), op).map((pp => {
-        let {
-          request: op
-        } = pp;
-        return op
+    function BD() {
+      return {
+        hasRecord: !1,
+        releasedScopes: zD.e.releasedSets,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: (0, kD.e)(),
+        claims: (0, kD.e)(),
+        counters: (0, kD.e)(),
+        showcase: [],
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, kD.e)()
+      }
+    }
+
+    function LD(DD) {
+      const JD = (0, kD.e)();
+      for (const FD in DD) JD[FD] = DD[FD];
+      return JD
+    }
+    const SD = new GD(new class {
+      constructor() {
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, hD.e.subscribe("connectedGameChanged", (() => {
+          (0, yD.d)().websocketUrl !== this.queuedFor && this.dropQueued()
+        }))
+      }
+      send(DD) {
+        if (null === (0, yD.d)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, yD.d)().websocketUrl), this.queued.push(DD);
+        try {
+          this.flush()
+        } catch (JD) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", JD), !1
+        }
+        return !0
+      }
+      dropQueued() {
+        this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
+      }
+      flush() {
+        const DD = Date.now();
+        for (; this.sentAtMs.length > 0 && DD - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
+          const JD = this.queued.shift();
+          eD.gameBridge.send("achievementRequest", JD), this.sentAtMs.push(DD)
+        }
+        this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
+          this.timer = null;
+          try {
+            this.flush()
+          } catch (DD) {
+            this.dropQueued(), console.warn("Dropped achievement requests", DD)
+          }
+        }), this.sentAtMs[0] + 1e4 - DD))
+      }
+    })
+  },
+  44587: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => zD,
+      h: () => uD,
+      k: () => pD
+    });
+    var kD = FD(12642),
+      sD = FD(4325),
+      UD = FD(4316),
+      xD = FD(4323);
+
+    function dD(DD) {
+      return (0, sD.e)() || kD.i.includes(DD)
+    }
+
+    function uD(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, sD.e)() || (0, kD.e)(DD, JD, FD)
+    }
+
+    function pD(DD, JD) {
+      return JD === xD.W || (0, UD.g)(JD) || ("all" === DD || DD.includes(JD)) && dD(JD)
+    }
+    const zD = {
+      writes: !0,
+      ui: !0,
+      disabledScopes: [],
+      releasedSets: (0, sD.e)() ? "all" : [],
+      reason: "",
+      by: "",
+      changedAtMs: 0
+    };
+    new Set(Object.keys(zD)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+  },
+  41696: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => sD,
+      f: () => yD,
+      j: () => jD
+    });
+    var kD = FD(38950);
+    const sD = !1,
+      UD = 12e3,
+      xD = 101,
+      dD = kD.e,
+      uD = (() => {
+        const DD = (UD / 1e3) ** (1 / (xD - 2)),
+          JD = 1e3 / dD,
+          FD = [0, 0];
+        for (let kD = 2; kD <= xD; kD++) FD.push(FD[kD - 1] + Math.round(JD * DD ** (kD - 2)) * dD);
+        return FD
+      })();
+
+    function pD(DD) {
+      return DD < xD ? uD[DD + 1] - uD[DD] : UD
+    }
+
+    function zD(DD) {
+      return DD <= xD ? uD[Math.max(DD, 1)] : uD[xD] + (DD - xD) * UD
+    }
+
+    function jD(DD) {
+      let JD;
+      if (DD >= uD[xD]) JD = xD + Math.floor((DD - uD[xD]) / UD);
+      else
+        for (JD = 1; uD[JD + 1] <= DD;) JD++;
+      return {
+        level: JD,
+        xpIntoLevel: DD - zD(JD),
+        xpForNextLevel: pD(JD)
+      }
+    }
+    const tD = [
+        ["plain", 1],
+        ["bronze", 10],
+        ["silver", 20],
+        ["gold", 30],
+        ["diamond", 40],
+        ["emerald", 60],
+        ["amethyst", 80],
+        ["ruby", 100]
+      ],
+      eD = {
+        plain: "#959eab",
+        bronze: "#e3965a",
+        silver: "#aac6ea",
+        gold: "#f5d142",
+        diamond: "#66e6f5",
+        emerald: "#5fe08a",
+        amethyst: "#c79bff",
+        ruby: "#ff6b81"
+      };
+
+    function yD(DD) {
+      return eD[function(DD) {
+        var JD;
+        return (null !== (JD = tD.findLast((JD => {
+          let [, FD] = JD;
+          return DD >= FD
+        }))) && void 0 !== JD ? JD : tD[0])[0]
+      }(DD)]
+    }
+  },
+  41676: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => uD,
+      h: () => dD,
+      i: () => tD,
+      m: () => pD,
+      o: () => eD
+    });
+    var kD = FD(132),
+      sD = FD(4316),
+      UD = FD(4323),
+      xD = FD(4307);
+    const dD = 3,
+      uD = 64,
+      pD = 20,
+      zD = 64,
+      jD = 1;
+    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
+
+    function tD() {
+      return {
+        unlocks: (0, kD.e)(),
+        claims: (0, kD.e)(),
+        counters: (0, kD.e)(),
+        modesPlayed: [],
+        showcase: [],
+        showcaseChosenAt: 0,
+        creatorGames: [],
+        seeds: (0, kD.e)(),
+        companions: (0, kD.e)(),
+        announcedOutOfGame: [],
+        schema: jD,
+        unknownFields: (0, kD.e)()
+      }
+    }
+
+    function eD(DD) {
+      const JD = new Set(DD.filter((DD => {
+          var JD;
+          return "string" === typeof DD && (null === (JD = (0, sD.j)(DD)) || void 0 === JD ? void 0 : JD.scope) === UD.W
+        }))),
+        FD = xD.g.filter((DD => JD.has(DD)));
+      return [...new Set([...FD, ...JD])].slice(0, zD)
+    }
+  },
+  44582: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => hD
+    });
+    var kD = FD(132),
+      sD = FD(44587),
+      UD = FD(4316),
+      xD = FD(12639),
+      dD = FD(4323);
+
+    function uD(DD) {
+      return (0, dD.S)(DD, Number.POSITIVE_INFINITY)
+    }
+
+    function pD(DD) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uD(DD)).reduce(((JD, FD) => JD + (0, dD.Q)(DD.achievements[FD])), 0)
+    }
+
+    function zD(DD, JD, FD) {
+      return uD(DD).filter((kD => {
+        const sD = DD.achievements[kD].progress;
+        return (null === sD || void 0 === sD ? void 0 : sD.counter) === JD && sD.target > FD
       }))
     }
-  },
-  41861: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp
-    });
-    class Zp extends Error {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(pp), this.status = op, this.storageCode = gp
-      }
-    }
-  },
-  41845: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      g: () => zp,
-      k: () => Op,
-      m: () => Dp,
-      q: () => Zp
-    });
-    const Zp = "/index/replay/timeline",
-      Tp = 102400,
-      zp = 100,
-      Op = 64,
-      Dp = 32768
-  },
-  41837: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      f: () => ap,
-      i: () => Tp,
-      k: () => zp,
-      m: () => Zp,
-      p: () => Op
-    });
-    const Zp = "/index/replay/segment-upload-url",
-      Tp = "/index/replay/manifest";
-    const zp = 65536;
 
-    function Op(pp) {
-      return {
-        count: Math.ceil(pp.segmentDurationMs / pp.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * pp.bitrate / 8 * (pp.partDurationMs / 1e3)) + 32768
+    function jD(DD) {
+      const JD = JD => (0, sD.h)(DD.scope, JD),
+        FD = JD => (0, sD.h)(DD.scope, JD, "counter");
+      return Object.keys(DD.achievements).every(JD) && Object.keys(DD.counters).every(FD) ? DD : {
+        ...DD,
+        achievements: (0, kD.h)(DD.achievements, JD),
+        counters: (0, kD.h)(DD.counters, FD)
       }
     }
-    const Dp = 24576,
-      ap = (Math.ceil(Dp / 3), 432e5)
+    class tD {
+      constructor(DD, JD) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = DD => (0, UD.g)(DD) || null !== this.shown.getAchievementSet(DD), this.isKeyShown = DD => {
+          var JD;
+          const FD = null === (JD = (0, UD.j)(DD)) || void 0 === JD ? void 0 : JD.scope;
+          return void 0 !== FD && ((0, UD.g)(FD) || null !== this.shown.getDefinition(DD))
+        }, this.isCounterShown = DD => {
+          const JD = (0, UD.j)(DD);
+          if (!JD) return !1;
+          if ((0, UD.g)(JD.scope)) return !0;
+          const FD = this.shown.getAchievementSet(JD.scope);
+          return null !== FD && Object.hasOwn(FD.counters, JD.name)
+        };
+        const FD = DD.sets.filter((FD => FD !== DD.globalSet && (0, sD.k)(JD, FD.scope))).map(jD),
+          kD = function(DD, JD) {
+            const FD = JD.reduce(((DD, JD) => DD + uD(JD).length), 0),
+              kD = JD.filter((DD => uD(DD).length > 0)).length,
+              sD = [...zD(DD, "achievements_unlocked", FD), ...zD(DD, "games_mastered", kD)],
+              UD = uD(DD).flatMap((JD => {
+                const FD = DD.achievements[JD].progress;
+                return "achievement_xp" === (null === FD || void 0 === FD ? void 0 : FD.counter) ? [{
+                  id: JD,
+                  target: FD.target
+                }] : []
+              })).sort(((DD, JD) => DD.target - JD.target)),
+              xD = uD(DD).filter((DD => !sD.includes(DD) && !UD.some((JD => JD.id === DD))));
+            let jD = pD(DD, xD) + JD.reduce(((DD, JD) => DD + pD(JD)), 0),
+              tD = 0;
+            for (; tD < UD.length && UD[tD].target <= jD;) jD += (0, dD.Q)(DD.achievements[UD[tD].id]), tD++;
+            if (sD.push(...UD.slice(tD).map((DD => DD.id))), 0 === sD.length) return DD;
+            const eD = {
+              ...DD.achievements
+            };
+            for (const dD of sD) delete eD[dD];
+            return {
+              ...DD,
+              achievements: eD
+            }
+          }(jD(DD.globalSet), FD),
+          tD = [kD, ...FD],
+          eD = tD.length === DD.sets.length && tD.every((JD => DD.sets.includes(JD)));
+        this.shown = eD ? DD : new xD.b(tD), this.scopes = tD.map((DD => {
+          let {
+            scope: JD
+          } = DD;
+          return JD
+        }))
+      }
+    }
+    const eD = new WeakMap,
+      yD = 16;
+
+    function hD(DD, JD) {
+      const FD = "all" === JD ? "*" : [...JD].sort().join(",");
+      let kD = eD.get(DD);
+      kD || (kD = new Map, eD.set(DD, kD));
+      let sD = kD.get(FD);
+      return sD || (kD.size >= yD && kD.clear(), sD = new tD(DD, JD), kD.set(FD, sD)), sD
+    }
+  },
+  44594: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => dD
+    });
+    var kD = FD(4316),
+      sD = FD(4323);
+
+    function UD(DD, JD) {
+      var FD, UD;
+      const xD = (0, kD.j)(JD),
+        dD = xD && DD.getAchievementSet(xD.scope),
+        uD = null === (FD = DD.getDefinition(JD)) || void 0 === FD || null === (UD = FD.progress) || void 0 === UD ? void 0 : UD.counter;
+      return dD && void 0 !== uD ? (0, sD.O)(dD, uD).map((DD => (0, kD.f)(dD.scope, DD))) : []
+    }
+
+    function xD(DD, JD, FD) {
+      const kD = DD.indexOf(JD);
+      return kD >= 0 && kD < DD.indexOf(FD) ? FD : JD
+    }
+
+    function dD(DD, JD, FD) {
+      const kD = UD(DD, JD),
+        sD = FD.map((DD => xD(kD, DD, JD)));
+      return [...new Set(sD)]
+    }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

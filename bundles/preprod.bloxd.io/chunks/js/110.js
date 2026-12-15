@@ -1,1728 +1,891 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  7346: pp => {
-    function op(pp) {
-      return pp instanceof Map ? pp.clear = pp.delete = pp.set = function() {
-        throw new Error("map is read-only")
-      } : pp instanceof Set && (pp.add = pp.clear = pp.delete = function() {
-        throw new Error("set is read-only")
-      }), Object.freeze(pp), Object.getOwnPropertyNames(pp).forEach((gp => {
-        const Zp = pp[gp],
-          Tp = typeof Zp;
-        "object" !== Tp && "function" !== Tp || Object.isFrozen(Zp) || op(Zp)
-      })), pp
-    }
-    class gp {
-      constructor(pp) {
-        void 0 === pp.data && (pp.data = {}), this.data = pp.data, this.isMatchIgnored = !1
-      }
-      ignoreMatch() {
-        this.isMatchIgnored = !0
-      }
-    }
-
-    function Zp(pp) {
-      return pp.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
-    }
-
-    function Tp(pp) {
-      const op = Object.create(null);
-      for (const zp in pp) op[zp] = pp[zp];
-      for (var gp = arguments.length, Zp = new Array(gp > 1 ? gp - 1 : 0), Tp = 1; Tp < gp; Tp++) Zp[Tp - 1] = arguments[Tp];
-      return Zp.forEach((function(pp) {
-        for (const gp in pp) op[gp] = pp[gp]
-      })), op
-    }
-    const zp = pp => !!pp.scope;
-    class Op {
-      constructor(pp, op) {
-        this.buffer = "", this.classPrefix = op.classPrefix, pp.walk(this)
-      }
-      addText(pp) {
-        this.buffer += Zp(pp)
-      }
-      openNode(pp) {
-        if (!zp(pp)) return;
-        const op = ((pp, op) => {
-          let {
-            prefix: gp
-          } = op;
-          if (pp.startsWith("language:")) return pp.replace("language:", "language-");
-          if (pp.includes(".")) {
-            const op = pp.split(".");
-            return [`${gp}${op.shift()}`, ...op.map(((pp, op) => `${pp}${"_".repeat(op+1)}`))].join(" ")
-          }
-          return `${gp}${pp}`
-        })(pp.scope, {
-          prefix: this.classPrefix
-        });
-        this.span(op)
-      }
-      closeNode(pp) {
-        zp(pp) && (this.buffer += "</span>")
-      }
-      value() {
-        return this.buffer
-      }
-      span(pp) {
-        this.buffer += `<span class="${pp}">`
-      }
-    }
-    const Dp = function() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const op = {
-        children: []
-      };
-      return Object.assign(op, pp), op
-    };
-    class ap {
-      constructor() {
-        this.bS = Dp(), this.stack = [this.bS]
-      }
-      get top() {
-        return this.stack[this.stack.length - 1]
-      }
-      get root() {
-        return this.bS
-      }
-      add(pp) {
-        this.top.children.push(pp)
-      }
-      openNode(pp) {
-        const op = Dp({
-          scope: pp
-        });
-        this.add(op), this.stack.push(op)
-      }
-      closeNode() {
-        if (this.stack.length > 1) return this.stack.pop()
-      }
-      closeAllNodes() {
-        for (; this.closeNode(););
-      }
-      toJSON() {
-        return JSON.stringify(this.bS, null, 4)
-      }
-      walk(pp) {
-        return this.constructor._walk(pp, this.bS)
-      }
-      static _walk(pp, op) {
-        return "string" === typeof op ? pp.addText(op) : op.children && (pp.openNode(op), op.children.forEach((op => this._walk(pp, op))), pp.closeNode(op)), pp
-      }
-      static _collapse(pp) {
-        "string" !== typeof pp && pp.children && (pp.children.every((pp => "string" === typeof pp)) ? pp.children = [pp.children.join("")] : pp.children.forEach((pp => {
-          ap._collapse(pp)
-        })))
-      }
-    }
-    class Bp extends ap {
-      constructor(pp) {
-        super(), this.options = pp
-      }
-      addText(pp) {
-        "" !== pp && this.add(pp)
-      }
-      startScope(pp) {
-        this.openNode(pp)
-      }
-      endScope() {
-        this.closeNode()
-      }
-      __addSublanguage(pp, op) {
-        const gp = pp.root;
-        op && (gp.scope = `language:${op}`), this.add(gp)
-      }
-      toHTML() {
-        return new Op(this, this.options).value()
-      }
-      finalize() {
-        return this.closeAllNodes(), !0
-      }
-    }
-
-    function Ip(pp) {
-      return pp ? "string" === typeof pp ? pp : pp.source : null
-    }
-
-    function lp(pp) {
-      return qp("(?=", pp, ")")
-    }
-
-    function bp(pp) {
-      return qp("(?:", pp, ")*")
-    }
-
-    function jp(pp) {
-      return qp("(?:", pp, ")?")
-    }
-
-    function qp() {
-      for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-      return op.map((pp => Ip(pp))).join("")
-    }
-
-    function Cp() {
-      for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-      const Zp = function(pp) {
-        const op = pp[pp.length - 1];
-        return "object" === typeof op && op.constructor === Object ? (pp.splice(pp.length - 1, 1), op) : {}
-      }(op);
-      return "(" + (Zp.capture ? "" : "?:") + op.map((pp => Ip(pp))).join("|") + ")"
-    }
-
-    function ip(pp) {
-      return new RegExp(pp.toString() + "|").exec("").length - 1
-    }
-    const Up = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
-
-    function rp(pp, op) {
-      let {
-        joinWith: gp
-      } = op, Zp = 0;
-      return pp.map((pp => {
-        Zp += 1;
-        const op = Zp;
-        let gp = Ip(pp),
-          Tp = "";
-        for (; gp.length > 0;) {
-          const pp = Up.exec(gp);
-          if (!pp) {
-            Tp += gp;
-            break
-          }
-          Tp += gp.substring(0, pp.index), gp = gp.substring(pp.index + pp[0].length), "\\" === pp[0][0] && pp[1] ? Tp += "\\" + String(Number(pp[1]) + op) : (Tp += pp[0], "(" === pp[0] && Zp++)
-        }
-        return Tp
-      })).map((pp => `(${pp})`)).join(gp)
-    }
-    const dp = "[a-zA-Z]\\w*",
-      Vp = "[a-zA-Z_]\\w*",
-      vp = "\\b\\d+(\\.\\d+)?",
-      Sp = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      Rp = "\\b(0b[01]+)",
-      Fp = {
-        vl: "\\\\[\\s\\S]",
-        relevance: 0
-      },
-      Ap = {
-        scope: "string",
-        vl: "'",
-        end: "'",
-        illegal: "\\n",
-        contains: [Fp]
-      },
-      yp = {
-        scope: "string",
-        vl: '"',
-        end: '"',
-        illegal: "\\n",
-        contains: [Fp]
-      },
-      sp = function(pp, op) {
-        const gp = Tp({
-          scope: "comment",
-          vl: pp,
-          end: op,
-          contains: []
-        }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        gp.contains.push({
-          scope: "doctag",
-          vl: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
-          end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
-          excludeBegin: !0,
-          relevance: 0
-        });
-        const Zp = Cp("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return gp.contains.push({
-          vl: qp(/[ ]+/, "(", Zp, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), gp
-      },
-      Jp = sp("//", "$"),
-      Lp = sp("/\\*", "\\*/"),
-      kp = sp("#", "$"),
-      Mp = {
-        scope: "number",
-        vl: vp,
-        relevance: 0
-      },
-      np = {
-        scope: "number",
-        vl: Sp,
-        relevance: 0
-      },
-      Xp = {
-        scope: "number",
-        vl: Rp,
-        relevance: 0
-      },
-      mp = {
-        scope: "regexp",
-        vl: /\/(?=[^/\n]*\/)/,
-        end: /\/[gimuy]*/,
-        contains: [Fp, {
-          vl: /\[/,
-          end: /\]/,
-          relevance: 0,
-          contains: [Fp]
-        }]
-      },
-      Wp = {
-        scope: "title",
-        vl: dp,
-        relevance: 0
-      },
-      cp = {
-        scope: "title",
-        vl: Vp,
-        relevance: 0
-      },
-      Gp = {
-        vl: "\\.\\s*" + Vp,
-        relevance: 0
-      };
-    var wp = Object.freeze({
-      __proto__: null,
-      APOS_STRING_MODE: Ap,
-      BACKSLASH_ESCAPE: Fp,
-      BINARY_NUMBER_MODE: Xp,
-      BINARY_NUMBER_RE: Rp,
-      COMMENT: sp,
-      C_BLOCK_COMMENT_MODE: Lp,
-      C_LINE_COMMENT_MODE: Jp,
-      C_NUMBER_MODE: np,
-      C_NUMBER_RE: Sp,
-      END_SAME_AS_BEGIN: function(pp) {
-        return Object.assign(pp, {
-          "on:begin": (pp, op) => {
-            op.data._beginMatch = pp[1]
-          },
-          "on:end": (pp, op) => {
-            op.data._beginMatch !== pp[1] && op.ignoreMatch()
-          }
-        })
-      },
-      HASH_COMMENT_MODE: kp,
-      IDENT_RE: dp,
-      MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: Gp,
-      NUMBER_MODE: Mp,
-      NUMBER_RE: vp,
-      PHRASAL_WORDS_MODE: {
-        vl: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
-      },
-      QUOTE_STRING_MODE: yp,
-      REGEXP_MODE: mp,
-      RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
-      SHEBANG: function() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const op = /^#![ ]*\//;
-        return pp.binary && (pp.vl = qp(op, /.*\b/, pp.binary, /\b.*/)), Tp({
-          scope: "meta",
-          vl: op,
-          end: /$/,
-          relevance: 0,
-          "on:begin": (pp, op) => {
-            0 !== pp.index && op.ignoreMatch()
-          }
-        }, pp)
-      },
-      TITLE_MODE: Wp,
-      UNDERSCORE_IDENT_RE: Vp,
-      UNDERSCORE_TITLE_MODE: cp
+  7420: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => dD,
+      d: () => uD,
+      h: () => tD,
+      i: () => xD,
+      l: () => eD,
+      n: () => yD
     });
+    var kD = FD(1725),
+      sD = FD(7423);
+    const UD = "skyblock_hub";
 
-    function Pp(pp, op) {
-      "." === pp.input[pp.index - 1] && op.ignoreMatch()
+    function xD() {
+      var DD;
+      const JD = (0, kD.d)();
+      return JD.gameNameWithVariation !== UD || null === JD.websocketUrl ? null : `${JD.websocketUrl} ${null!==(DD=JD.lobbyName)&&void 0!==DD?DD:""}`
+    }
+    const dD = new Map([
+        ["richest", "rich"],
+        ["skill_level_v2_foraging", "forag"],
+        ["skill_level_v2_combat", "combat"],
+        ["skill_level_v2_mining", "mining"],
+        ["skill_level_v2_farming", "farm"],
+        ["skill_level_v2_fishing", "fish"]
+      ]),
+      uD = "other",
+      pD = new Map;
+    let zD = null,
+      jD = new Map;
+
+    function tD() {
+      pD.clear(), zD = null
     }
 
-    function Hp(pp, op) {
-      void 0 !== pp.className && (pp.scope = pp.className, delete pp.className)
+    function eD(DD, JD, FD, kD) {
+      var UD, tD;
+      const eD = xD();
+      if (null === eD) return;
+      eD !== zD && (pD.clear(), zD = eD);
+      const yD = (0, sD.n)(DD, {}),
+        hD = "string" === typeof yD.opts ? yD.opts : null,
+        rD = "string" === typeof yD.top ? yD.top : null,
+        GD = JSON.stringify(null !== (UD = yD.around) && void 0 !== UD ? UD : null),
+        BD = function(DD) {
+          var JD;
+          const FD = null === (JD = (0, sD.n)(DD, null)) || void 0 === JD ? void 0 : JD.leaderboard;
+          return "string" === typeof FD ? FD : ""
+        }(hD),
+        LD = null !== (tD = dD.get(BD)) && void 0 !== tD ? tD : uD;
+      let SD = jD.get(LD);
+      void 0 === SD && (SD = {
+        rasters: 0,
+        first: 0,
+        same: 0,
+        top: 0,
+        around: 0,
+        opts: 0,
+        pixels: 0,
+        ms: 0
+      }, jD.set(LD, SD)), SD.rasters++, SD.pixels += JD * FD, SD.ms += kD;
+      const fD = pD.get(BD);
+      void 0 === fD ? SD.first++ : fD.text === DD ? SD.same++ : fD.top !== rD ? SD.top++ : fD.around !== GD ? SD.around++ : SD.opts++, pD.set(BD, {
+        text: DD,
+        top: rD,
+        around: GD
+      })
     }
 
-    function Yp(pp, op) {
-      op && pp.beginKeywords && (pp.vl = "\\b(" + pp.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", pp.__beforeBegin = Pp, pp.keywords = pp.keywords || pp.beginKeywords, delete pp.beginKeywords, void 0 === pp.relevance && (pp.relevance = 0))
+    function yD() {
+      const DD = jD;
+      return jD = new Map, DD
     }
+  },
+  7423: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => hD,
+      g: () => yD,
+      j: () => tD,
+      n: () => zD,
+      r: () => jD
+    });
+    var kD = FD(3853),
+      sD = FD(424);
+    const UD = 1024,
+      xD = 1536,
+      dD = 2 * kD.j + 1,
+      uD = new Intl.NumberFormat("en", {
+        maximumSignificantDigits: 15
+      }),
+      pD = 1.5;
 
-    function xp(pp, op) {
-      Array.isArray(pp.illegal) && (pp.illegal = Cp(...pp.illegal))
-    }
-
-    function Qp(pp, op) {
-      if (pp.match) {
-        if (pp.vl || pp.end) throw new Error("begin & end are not supported with match");
-        pp.vl = pp.match, delete pp.match
+    function zD(DD, JD, FD) {
+      if ("string" !== typeof DD) return JD;
+      try {
+        const FD = JSON.parse(DD);
+        return FD && "object" === typeof FD ? FD : JD
+      } catch (kD) {
+        return void 0 !== FD && console.error(`Couldn't parse ${FD}`, kD), JD
       }
     }
 
-    function Ep(pp, op) {
-      void 0 === pp.relevance && (pp.relevance = 1)
+    function jD(DD) {
+      return zD(DD, null, "a leaderboard's rows")
     }
-    const hp = (pp, op) => {
-        if (!pp.beforeMatch) return;
-        if (pp.starts) throw new Error("beforeMatch cannot be used with starts");
-        const gp = Object.assign({}, pp);
-        Object.keys(pp).forEach((op => {
-          delete pp[op]
-        })), pp.keywords = gp.keywords, pp.vl = qp(gp.beforeMatch, lp(gp.vl)), pp.starts = {
-          relevance: 0,
-          contains: [Object.assign(gp, {
-            endsParent: !0
-          })]
-        }, pp.relevance = 0, delete gp.beforeMatch
-      },
-      tp = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function ep(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const Zp = Object.create(null);
-      return "string" === typeof pp ? Tp(gp, pp.split(" ")) : Array.isArray(pp) ? Tp(gp, pp) : Object.keys(pp).forEach((function(gp) {
-        Object.assign(Zp, ep(pp[gp], op, gp))
-      })), Zp;
-
-      function Tp(pp, gp) {
-        op && (gp = gp.map((pp => pp.toLowerCase()))), gp.forEach((function(op) {
-          const gp = op.split("|");
-          Zp[gp[0]] = [pp, fp(gp[0], gp[1])]
-        }))
+    function tD(DD, JD) {
+      var FD, kD;
+      return null !== JD && void 0 !== JD ? JD : {
+        status: null !== (FD = DD.status) && void 0 !== FD ? FD : "loading",
+        entries: null !== (kD = DD.entries) && void 0 !== kD ? kD : []
       }
     }
 
-    function fp(pp, op) {
-      return op ? Number(op) : function(pp) {
-        return tp.includes(pp.toLowerCase())
-      }(pp) ? 0 : 1
-    }
-    const Kp = {},
-      Np = pp => {
-        console.error(pp)
-      },
-      po = function(pp) {
-        for (var op = arguments.length, gp = new Array(op > 1 ? op - 1 : 0), Zp = 1; Zp < op; Zp++) gp[Zp - 1] = arguments[Zp];
-        console.log(`WARN: ${pp}`, ...gp)
-      },
-      oo = (pp, op) => {
-        Kp[`${pp}/${op}`] || (console.log(`Deprecated as of ${pp}. ${op}`), Kp[`${pp}/${op}`] = !0)
-      },
-      go = new Error;
-
-    function Zo(pp, op, gp) {
-      let {
-        key: Zp
-      } = gp, Tp = 0;
-      const zp = pp[Zp],
-        Op = {},
-        Dp = {};
-      for (let ap = 1; ap <= op.length; ap++) Dp[ap + Tp] = zp[ap], Op[ap + Tp] = !0, Tp += ip(op[ap - 1]);
-      pp[Zp] = Dp, pp[Zp]._emit = Op, pp[Zp]._multi = !0
+    function eD(DD, JD) {
+      return "number" === typeof DD && Number.isFinite(DD) && DD > 0 ? DD : JD
     }
 
-    function To(pp) {
-      ! function(pp) {
-        pp.scope && "object" === typeof pp.scope && null !== pp.scope && (pp.beginScope = pp.scope, delete pp.scope)
-      }(pp), "string" === typeof pp.beginScope && (pp.beginScope = {
-          _wrap: pp.beginScope
-        }), "string" === typeof pp.endScope && (pp.endScope = {
-          _wrap: pp.endScope
-        }),
-        function(pp) {
-          if (Array.isArray(pp.vl)) {
-            if (pp.skip || pp.excludeBegin || pp.returnBegin) throw Np("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), go;
-            if ("object" !== typeof pp.beginScope || null === pp.beginScope) throw Np("beginScope must be object"), go;
-            Zo(pp, pp.vl, {
-              key: "beginScope"
-            }), pp.vl = rp(pp.vl, {
-              joinWith: ""
-            })
+    function yD(DD, JD) {
+      const FD = eD(DD.size, 1);
+      let kD = eD(DD.width, eD(2.5 * FD, 2.5)),
+        sD = eD(DD.height, eD(3.75 * FD, 3.75));
+      Number.isFinite(UD * sD / kD) && Number.isFinite(xD * kD / sD) || (kD = 2.5, sD = 3.75);
+      const dD = sD / kD,
+        uD = Math.max(1, Math.min(UD, JD / dD));
+      return {
+        width: kD,
+        height: sD,
+        layoutWidth: Math.max(UD, xD / dD),
+        layoutHeight: Math.max(xD, UD * dD),
+        pixelWidth: Math.round(uD),
+        pixelHeight: Math.round(Math.max(1, Math.min(JD, uD * dD)))
+      }
+    }
+
+    function hD(DD, JD, FD, xD, zD, jD) {
+      DD.setTransform(1, 0, 0, 1, 0, 0), DD.fillStyle = sD.F.defaultNameTagBackground, DD.fillRect(0, 0, JD, FD), DD.scale(JD / xD.layoutWidth, FD / xD.layoutHeight), DD.translate((xD.layoutWidth - UD) / 2, 0),
+        function(DD, JD, FD, UD) {
+          var xD, zD, jD, tD;
+          const {
+            top: eD,
+            around: yD,
+            showPlayerText: hD,
+            localPlayerDbId: BD
+          } = FD, {
+            whiteUiText: LD,
+            grayUiText: SD,
+            yellowUiText: fD
+          } = sD.F;
+          DD.textBaseline = "middle";
+          const nD = function(JD, FD, kD, sD, UD, xD) {
+              let dD = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              DD.font = `bold ${sD}px 'Jetbrains Mono', monospace`, DD.fillStyle = UD, DD.textAlign = dD;
+              let uD = JD.replace(/[\r\n\t]/g, " ");
+              if (DD.measureText(uD).width > xD) {
+                for (; uD.length > 0 && DD.measureText(`${uD}\u2026`).width > xD;) uD = uD.slice(0, -1);
+                uD += "\u2026"
+              }
+              DD.fillText(uD, FD, kD)
+            },
+            qD = JD => {
+              DD.fillStyle = LD, DD.globalAlpha = .15, DD.fillRect(24, JD, 976, 2), DD.globalAlpha = 1
+            },
+            ID = null === BD ? null : (0, sD.Dc)(BD),
+            cD = DD => null !== ID && DD.playerHash === ID,
+            CD = rD(eD.entries, kD.k),
+            ZD = "ready" === eD.status && CD.length > 0,
+            VD = null === yD ? [] : rD(yD.entries, dD),
+            bD = CD.some(cD),
+            TD = null === yD ? null : function(DD) {
+              const JD = DD;
+              if (!JD || !Number.isFinite(JD.rank) || !Number.isFinite(JD.tied) || !Number.isFinite(JD.total)) return null;
+              return JD
+            }(yD.standing),
+            iD = VD.find(cD),
+            mD = CD.find(cD),
+            KD = null === TD || void 0 === iD ? null : {
+              value: iD.value,
+              rank: TD.rank
+            },
+            ED = GD(CD, void 0 === mD || mD.value === (null === KD || void 0 === KD ? void 0 : KD.value) ? KD : null),
+            YD = GD(VD, KD),
+            MD = (DD, JD) => {
+              const FD = DD.findIndex(cD);
+              return FD >= 0 ? JD[FD] : null
+            },
+            ND = null !== (xD = null !== (zD = null === TD || void 0 === TD ? void 0 : TD.rank) && void 0 !== zD ? zD : MD(VD, YD)) && void 0 !== xD ? xD : MD(CD, ED);
+          DD.font = "bold 34px 'Jetbrains Mono', monospace";
+          const aD = [...ZD ? ED : [], ...bD ? [] : YD],
+            RD = Math.min(280, Math.max(0, ...aD.map((JD => DD.measureText(uD.format(JD)).width)))),
+            HD = RD <= 80,
+            oD = HD ? 80 : 32 + RD,
+            gD = HD ? 148 : oD + 28,
+            vD = 660 - gD;
+          nD(`TOP ${kD.k}  /  ALL TIME`, 24, 52, 28, SD, 976), nD(hD ? String(null !== (jD = JD.title) && void 0 !== jD ? jD : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, LD, 976), nD("RANK", 32, 174, 28, SD, gD - 40), nD("PLAYER", gD, 174, 28, SD, vD), nD(hD ? String(null !== (tD = JD.scoreLabel) && void 0 !== tD ? tD : "Score").slice(0, 24) : "Score", 992, 174, 28, SD, 304, "right"), qD(202);
+          const PD = (UD - 232) / (kD.k + pD + dD),
+            lD = 208 + kD.k * PD,
+            OD = lD + pD * PD,
+            QD = (JD, FD, kD, sD) => {
+              const UD = cD(JD);
+              DD.fillStyle = UD ? fD : LD, DD.globalAlpha = UD ? .15 : sD ? .035 : 0, DD.fillRect(24, kD - PD / 2 + 1, 976, PD - 2), DD.globalAlpha = 1;
+              const xD = UD ? fD : LD;
+              nD(uD.format(FD), oD, kD, 34, xD, HD ? 80 : RD, HD ? "center" : "right"), nD(hD ? String(JD.name).slice(0, 64) : "Player", gD, kD, 34, xD, vD);
+              const dD = uD.format(JD.value);
+              nD(DD.measureText(dD).width > 304 ? JD.value.toExponential(6) : dD, 992, kD, 34, xD, 304, "right")
+            };
+          if (ZD)
+            for (const [kD, sD] of CD.entries()) QD(sD, ED[kD], 208 + (kD + .5) * PD, kD % 2 === 0);
+          else {
+            const DD = "error" === eD.status,
+              JD = DD ? "Couldn't load leaderboard" : "ready" === eD.status ? "No scores yet" : "Loading leaderboard\u2026",
+              FD = DD ? "Trying again shortly" : "ready" === eD.status ? "Be the first on the board!" : "Fetching the top players",
+              kD = (208 + lD) / 2;
+            nD(JD, 512, kD - 28, 40, DD ? sD.F.redUiText : LD, 960, "center"), nD(FD, 512, kD + 27, 30, SD, 960, "center")
           }
-        }(pp),
-        function(pp) {
-          if (Array.isArray(pp.end)) {
-            if (pp.skip || pp.excludeEnd || pp.returnEnd) throw Np("skip, excludeEnd, returnEnd not compatible with endScope: {}"), go;
-            if ("object" !== typeof pp.endScope || null === pp.endScope) throw Np("endScope must be object"), go;
-            Zo(pp, pp.end, {
-              key: "endScope"
-            }), pp.end = rp(pp.end, {
-              joinWith: ""
-            })
+          const XD = lD + pD * PD / 2;
+          if (null === ND) qD(XD);
+          else {
+            const JD = null === TD ? 0 : TD.tied - 1,
+              FD = `YOUR RANK #${uD.format(ND)}${null===TD?"":` of ${uD.format(TD.total)}`}`;
+            DD.font = "bold 36px 'Jetbrains Mono', monospace";
+            const kD = Math.max(20, Math.min(36, Math.floor(34560 / DD.measureText(FD).width)));
+            nD(FD, 512, XD - (JD > 0 ? 15 : 0), kD, fD, 960, "center"), JD > 0 && nD(`Tied with ${uD.format(JD)} other${1===JD?"":"s"}`, 512, XD + 24, 24, SD, 960, "center")
           }
-        }(pp)
+          if (null === yD) return;
+          const wD = OD + dD * PD / 2;
+          if (bD) nD(`You're in the top ${kD.k}!`, 512, wD, 40, fD, 960, "center");
+          else if (0 === VD.length) nD("You're not on this board yet", 512, wD, 34, SD, 960, "center");
+          else
+            for (const [kD, sD] of VD.entries()) QD(sD, YD[kD], OD + (kD + .5) * PD, kD % 2 === 0)
+        }(DD, zD, jD, xD.layoutHeight)
     }
 
-    function zo(pp) {
-      function op(op, gp) {
-        return new RegExp(Ip(op), "m" + (pp.case_insensitive ? "i" : "") + (pp.unicodeRegex ? "u" : "") + (gp ? "g" : ""))
-      }
-      class gp {
-        constructor() {
-          this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
-        }
-        addRule(pp, op) {
-          op.position = this.position++, this.matchIndexes[this.matchAt] = op, this.regexes.push([op, pp]), this.matchAt += ip(pp) + 1
-        }
-        compile() {
-          0 === this.regexes.length && (this.exec = () => null);
-          const pp = this.regexes.map((pp => pp[1]));
-          this.matcherRe = op(rp(pp, {
-            joinWith: "|"
-          }), !0), this.lastIndex = 0
-        }
-        exec(pp) {
-          this.matcherRe.lastIndex = this.lastIndex;
-          const op = this.matcherRe.exec(pp);
-          if (!op) return null;
-          const gp = op.findIndex(((pp, op) => op > 0 && void 0 !== pp)),
-            Zp = this.matchIndexes[gp];
-          return op.splice(0, gp), Object.assign(op, Zp)
-        }
-      }
-      class Zp {
-        constructor() {
-          this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
-        }
-        getMatcher(pp) {
-          if (this.multiRegexes[pp]) return this.multiRegexes[pp];
-          const op = new gp;
-          return this.rules.slice(pp).forEach((pp => {
-            let [gp, Zp] = pp;
-            return op.addRule(gp, Zp)
-          })), op.compile(), this.multiRegexes[pp] = op, op
-        }
-        resumingScanAtSamePosition() {
-          return 0 !== this.regexIndex
-        }
-        considerAll() {
-          this.regexIndex = 0
-        }
-        addRule(pp, op) {
-          this.rules.push([pp, op]), "vl" === op.type && this.count++
-        }
-        exec(pp) {
-          const op = this.getMatcher(this.regexIndex);
-          op.lastIndex = this.lastIndex;
-          let gp = op.exec(pp);
-          if (this.resumingScanAtSamePosition())
-            if (gp && gp.index === this.lastIndex);
-            else {
-              const op = this.getMatcher(0);
-              op.lastIndex = this.lastIndex + 1, gp = op.exec(pp)
-            } return gp && (this.regexIndex += gp.position + 1, this.regexIndex === this.count && this.considerAll()), gp
-        }
-      }
-      if (pp.compilerExtensions || (pp.compilerExtensions = []), pp.contains && pp.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return pp.classNameAliases = Tp(pp.classNameAliases || {}),
-        function gp(zp, Op) {
-          const Dp = zp;
-          if (zp.isCompiled) return Dp;
-          [Hp, Qp, To, hp].forEach((pp => pp(zp, Op))), pp.compilerExtensions.forEach((pp => pp(zp, Op))), zp.__beforeBegin = null, [Yp, xp, Ep].forEach((pp => pp(zp, Op))), zp.isCompiled = !0;
-          let ap = null;
-          return "object" === typeof zp.keywords && zp.keywords.$pattern && (zp.keywords = Object.assign({}, zp.keywords), ap = zp.keywords.$pattern, delete zp.keywords.$pattern), ap = ap || /\w+/, zp.keywords && (zp.keywords = ep(zp.keywords, pp.case_insensitive)), Dp.keywordPatternRe = op(ap, !0), Op && (zp.vl || (zp.vl = /\B|\b/), Dp.beginRe = op(Dp.vl), zp.end || zp.endsWithParent || (zp.end = /\B|\b/), zp.end && (Dp.endRe = op(Dp.end)), Dp.terminatorEnd = Ip(Dp.end) || "", zp.endsWithParent && Op.terminatorEnd && (Dp.terminatorEnd += (zp.end ? "|" : "") + Op.terminatorEnd)), zp.illegal && (Dp.illegalRe = op(zp.illegal)), zp.contains || (zp.contains = []), zp.contains = [].concat(...zp.contains.map((function(pp) {
-            return function(pp) {
-              pp.variants && !pp.cachedVariants && (pp.cachedVariants = pp.variants.map((function(op) {
-                return Tp(pp, {
-                  variants: null
-                }, op)
-              })));
-              if (pp.cachedVariants) return pp.cachedVariants;
-              if (Oo(pp)) return Tp(pp, {
-                starts: pp.starts ? Tp(pp.starts) : null
-              });
-              if (Object.isFrozen(pp)) return Tp(pp);
-              return pp
-            }("self" === pp ? zp : pp)
-          }))), zp.contains.forEach((function(pp) {
-            gp(pp, Dp)
-          })), zp.starts && gp(zp.starts, Op), Dp.matcher = function(pp) {
-            const op = new Zp;
-            return pp.contains.forEach((pp => op.addRule(pp.vl, {
-              rule: pp,
-              type: "vl"
-            }))), pp.terminatorEnd && op.addRule(pp.terminatorEnd, {
-              type: "end"
-            }), pp.illegal && op.addRule(pp.illegal, {
-              type: "illegal"
-            }), op
-          }(Dp), Dp
-        }(pp)
+    function rD(DD, JD) {
+      return Array.isArray(DD) ? DD.slice(0, JD).filter((DD => DD && Number.isFinite(DD.rank) && Number.isFinite(DD.value))) : []
     }
 
-    function Oo(pp) {
-      return !!pp && (pp.endsWithParent || Oo(pp.starts))
+    function GD(DD, JD) {
+      const FD = [];
+      let kD = !1;
+      return DD.forEach(((sD, UD) => {
+        if (null !== JD && sD.value === JD.value) return void FD.push(JD.rank);
+        const xD = UD > 0 && sD.value === DD[UD - 1].value;
+        xD || (kD = 0 === UD && 1 !== sD.rank), FD.push(xD && !kD ? FD[UD - 1] : sD.rank)
+      })), FD
     }
-    class Do extends Error {
-      constructor(pp, op) {
-        super(pp), this.name = "HTMLInjectionError", this.html = op
+  },
+  41229: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => kD
+    });
+    const kD = {
+      Nametag: 1,
+      MultilineText: 2,
+      Board: 3,
+      Leaderboard: 4
+    }
+  },
+  41231: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => XD,
+      f: () => ND,
+      i: () => HD
+    });
+    var kD = FD(41328),
+      sD = FD(7420),
+      UD = FD(1633),
+      xD = FD(41240);
+    const dD = 32;
+
+    function uD(DD) {
+      return Array.from(DD).length
+    }
+
+    function pD(DD) {
+      const JD = [""];
+      let FD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        kD = "";
+      const sD = () => {
+        JD.push(""), FD = 0, kD = ""
+      };
+      for (const UD of DD.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(UD)) sD();
+        else if (/^\s+$/.test(UD)) kD += UD;
+      else if (UD.length > 0) {
+        const DD = Array.from(UD);
+        FD > 0 && FD + kD.length + DD.length > dD && sD(), JD[JD.length - 1] += kD, FD += kD.length, kD = "";
+        for (const kD of DD) FD >= dD && sD(), JD[JD.length - 1] += kD, FD++
       }
+      return JD[JD.length - 1] += kD, JD
     }
-    const ao = Zp,
-      Bo = Tp,
-      Io = Symbol("nomatch"),
-      bo = function(pp) {
-        const Zp = Object.create(null),
-          Tp = Object.create(null),
-          zp = [];
-        let Op = !0;
-        const Dp = "Could not find the language '{}', did you forget to load/include a language module?",
-          ap = {
-            disableAutodetect: !0,
-            name: "Plain text",
-            contains: []
-          };
-        let Ip = {
-          ignoreUnescapedHTML: !1,
-          throwUnescapedHTML: !1,
-          noHighlightRe: /^(no-?highlight)$/i,
-          languageDetectRe: /\blang(?:uage)?-([\w-]+)\b/i,
-          classPrefix: "hljs-",
-          cssSelector: "pre code",
-          languages: null,
-          __emitter: Bp
-        };
+    var zD = FD(41248);
 
-        function ip(pp) {
-          return Ip.noHighlightRe.test(pp)
-        }
-
-        function Up(pp, op, gp) {
-          let Zp = "",
-            Tp = "";
-          "object" === typeof op ? (Zp = pp, gp = op.ignoreIllegals, Tp = op.language) : (oo("10.7.0", "highlight(lang, code, ...args) has been deprecated."), oo("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), Tp = pp, Zp = op), void 0 === gp && (gp = !0);
-          const zp = {
-            code: Zp,
-            language: Tp
-          };
-          yp("before:highlight", zp);
-          const Op = zp.result ? zp.result : rp(zp.language, zp.code, gp);
-          return Op.code = zp.code, yp("after:highlight", Op), Op
-        }
-
-        function rp(pp, op, Tp, zp) {
-          const ap = Object.create(null);
-
-          function Bp() {
-            if (!yp.keywords) return void Jp.addText(Lp);
-            let pp = 0;
-            yp.keywordPatternRe.lastIndex = 0;
-            let op = yp.keywordPatternRe.exec(Lp),
-              gp = "";
-            for (; op;) {
-              gp += Lp.substring(pp, op.index);
-              const Tp = Sp.case_insensitive ? op[0].toLowerCase() : op[0],
-                zp = (Zp = Tp, yp.keywords[Zp]);
-              if (zp) {
-                const [pp, Zp] = zp;
-                if (Jp.addText(gp), gp = "", ap[Tp] = (ap[Tp] || 0) + 1, ap[Tp] <= 7 && (kp += Zp), pp.startsWith("_")) gp += op[0];
-                else {
-                  const gp = Sp.classNameAliases[pp] || pp;
-                  bp(op[0], gp)
+    function jD(DD, JD, FD) {
+      const kD = "object" === typeof DD && null !== DD ? DD : {},
+        sD = function(DD, JD, FD) {
+          if (!Array.isArray(DD) || 0 === DD.length) return [];
+          const kD = [{
+            width: 0,
+            height: 0,
+            y: 0,
+            items: []
+          }];
+          for (const UD of (0, zD.i)(DD, zD.d.DEFAULT_FONT_SIZE, FD)) {
+            if ("text" !== UD.kind) {
+              kD[kD.length - 1].items.push({
+                content: UD,
+                chars: 1,
+                size: {
+                  x: 0,
+                  width: 0
                 }
-              } else gp += op[0];
-              pp = yp.keywordPatternRe.lastIndex, op = yp.keywordPatternRe.exec(Lp)
+              });
+              continue
             }
-            var Zp;
-            gp += Lp.substring(pp), Jp.addText(gp)
-          }
-
-          function lp() {
-            null != yp.subLanguage ? function() {
-              if ("" === Lp) return;
-              let pp = null;
-              if ("string" === typeof yp.subLanguage) {
-                if (!Zp[yp.subLanguage]) return void Jp.addText(Lp);
-                pp = rp(yp.subLanguage, Lp, !0, sp[yp.subLanguage]), sp[yp.subLanguage] = pp._top
-              } else pp = dp(Lp, yp.subLanguage.length ? yp.subLanguage : null);
-              yp.relevance > 0 && (kp += pp.relevance), Jp.__addSublanguage(pp._emitter, pp.language)
-            }() : Bp(), Lp = ""
-          }
-
-          function bp(pp, op) {
-            "" !== pp && (Jp.startScope(op), Jp.addText(pp), Jp.endScope())
-          }
-
-          function jp(pp, op) {
-            let gp = 1;
-            const Zp = op.length - 1;
-            for (; gp <= Zp;) {
-              if (!pp._emit[gp]) {
-                gp++;
-                continue
-              }
-              const Zp = Sp.classNameAliases[pp[gp]] || pp[gp],
-                Tp = op[gp];
-              Zp ? bp(Tp, Zp) : (Lp = Tp, Bp(), Lp = ""), gp++
-            }
-          }
-
-          function qp(pp, op) {
-            return pp.scope && "string" === typeof pp.scope && Jp.openNode(Sp.classNameAliases[pp.scope] || pp.scope), pp.beginScope && (pp.beginScope._wrap ? (bp(Lp, Sp.classNameAliases[pp.beginScope._wrap] || pp.beginScope._wrap), Lp = "") : pp.beginScope._multi && (jp(pp.beginScope, op), Lp = "")), yp = Object.create(pp, {
-              parent: {
-                value: yp
-              }
-            }), yp
-          }
-
-          function Cp(pp, op, Zp) {
-            let Tp = function(pp, op) {
-              const gp = pp && pp.exec(op);
-              return gp && 0 === gp.index
-            }(pp.endRe, Zp);
-            if (Tp) {
-              if (pp["on:end"]) {
-                const Zp = new gp(pp);
-                pp["on:end"](op, Zp), Zp.isMatchIgnored && (Tp = !1)
-              }
-              if (Tp) {
-                for (; pp.endsParent && pp.parent;) pp = pp.parent;
-                return pp
-              }
-            }
-            if (pp.endsWithParent) return Cp(pp.parent, op, Zp)
-          }
-
-          function ip(pp) {
-            return 0 === yp.matcher.regexIndex ? (Lp += pp[0], 1) : (Xp = !0, 0)
-          }
-
-          function Up(pp) {
-            const gp = pp[0],
-              Zp = op.substring(pp.index),
-              Tp = Cp(yp, pp, Zp);
-            if (!Tp) return Io;
-            const zp = yp;
-            yp.endScope && yp.endScope._wrap ? (lp(), bp(gp, yp.endScope._wrap)) : yp.endScope && yp.endScope._multi ? (lp(), jp(yp.endScope, pp)) : zp.skip ? Lp += gp : (zp.returnEnd || zp.excludeEnd || (Lp += gp), lp(), zp.excludeEnd && (Lp = gp));
-            do {
-              yp.scope && Jp.closeNode(), yp.skip || yp.subLanguage || (kp += yp.relevance), yp = yp.parent
-            } while (yp !== Tp.parent);
-            return Tp.starts && qp(Tp.starts, pp), zp.returnEnd ? 0 : gp.length
-          }
-          let Vp = {};
-
-          function vp(Zp, zp) {
-            const Dp = zp && zp[0];
-            if (Lp += Zp, null == Dp) return lp(), 0;
-            if ("vl" === Vp.type && "end" === zp.type && Vp.index === zp.index && "" === Dp) {
-              if (Lp += op.slice(zp.index, zp.index + 1), !Op) {
-                const op = new Error(`0 width match regex (${pp})`);
-                throw op.languageName = pp, op.badRule = Vp.rule, op
-              }
-              return 1
-            }
-            if (Vp = zp, "vl" === zp.type) return function(pp) {
-              const op = pp[0],
-                Zp = pp.rule,
-                Tp = new gp(Zp),
-                zp = [Zp.__beforeBegin, Zp["on:begin"]];
-              for (const gp of zp)
-                if (gp && (gp(pp, Tp), Tp.isMatchIgnored)) return ip(op);
-              return Zp.skip ? Lp += op : (Zp.excludeBegin && (Lp += op), lp(), Zp.returnBegin || Zp.excludeBegin || (Lp = op)), qp(Zp, pp), Zp.returnBegin ? 0 : op.length
-            }(zp);
-            if ("illegal" === zp.type && !Tp) {
-              const pp = new Error('Illegal lexeme "' + Dp + '" for mode "' + (yp.scope || "<unnamed>") + '"');
-              throw pp.mode = yp, pp
-            }
-            if ("end" === zp.type) {
-              const pp = Up(zp);
-              if (pp !== Io) return pp
-            }
-            if ("illegal" === zp.type && "" === Dp) return Lp += "\n", 1;
-            if (np > 1e5 && np > 3 * zp.index) {
-              throw new Error("potential infinite loop, way more iterations than matches")
-            }
-            return Lp += Dp, Dp.length
-          }
-          const Sp = Rp(pp);
-          if (!Sp) throw Np(Dp.replace("{}", pp)), new Error('Unknown language: "' + pp + '"');
-          const Fp = zo(Sp);
-          let Ap = "",
-            yp = zp || Fp;
-          const sp = {},
-            Jp = new Ip.__emitter(Ip);
-          ! function() {
-            const pp = [];
-            for (let op = yp; op !== Sp; op = op.parent) op.scope && pp.unshift(op.scope);
-            pp.forEach((pp => Jp.openNode(pp)))
-          }();
-          let Lp = "",
-            kp = 0,
-            Mp = 0,
-            np = 0,
-            Xp = !1;
-          try {
-            if (Sp.__emitTokens) Sp.__emitTokens(op, Jp);
-            else {
-              for (yp.matcher.considerAll();;) {
-                np++, Xp ? Xp = !1 : yp.matcher.considerAll(), yp.matcher.lastIndex = Mp;
-                const pp = yp.matcher.exec(op);
-                if (!pp) break;
-                const gp = vp(op.substring(Mp, pp.index), pp);
-                Mp = pp.index + gp
-              }
-              vp(op.substring(Mp))
-            }
-            return Jp.finalize(), Ap = Jp.toHTML(), {
-              language: pp,
-              value: Ap,
-              relevance: kp,
-              illegal: !1,
-              _emitter: Jp,
-              _top: yp
-            }
-          } catch (mp) {
-            if (mp.message && mp.message.includes("Illegal")) return {
-              language: pp,
-              value: ao(op),
-              illegal: !0,
-              relevance: 0,
-              _illegalBy: {
-                message: mp.message,
-                index: Mp,
-                context: op.slice(Mp - 100, Mp + 100),
-                mode: mp.mode,
-                resultSoFar: Ap
-              },
-              _emitter: Jp
-            };
-            if (Op) return {
-              language: pp,
-              value: ao(op),
-              illegal: !1,
-              relevance: 0,
-              errorRaised: mp,
-              _emitter: Jp,
-              _top: yp
-            };
-            throw mp
-          }
-        }
-
-        function dp(pp, op) {
-          op = op || Ip.languages || Object.keys(Zp);
-          const gp = function(pp) {
-              const op = {
-                value: ao(pp),
-                illegal: !1,
-                relevance: 0,
-                _top: ap,
-                _emitter: new Ip.__emitter(Ip)
-              };
-              return op._emitter.addText(pp), op
-            }(pp),
-            Tp = op.filter(Rp).filter(Ap).map((op => rp(op, pp, !1)));
-          Tp.unshift(gp);
-          const zp = Tp.sort(((pp, op) => {
-              if (pp.relevance !== op.relevance) return op.relevance - pp.relevance;
-              if (pp.language && op.language) {
-                if (Rp(pp.language).supersetOf === op.language) return 1;
-                if (Rp(op.language).supersetOf === pp.language) return -1
-              }
-              return 0
-            })),
-            [Op, Dp] = zp,
-            Bp = Op;
-          return Bp.secondBest = Dp, Bp
-        }
-
-        function Vp(pp) {
-          let op = null;
-          const gp = function(pp) {
-            let op = pp.className + " ";
-            op += pp.parentNode ? pp.parentNode.className : "";
-            const gp = Ip.languageDetectRe.exec(op);
-            if (gp) {
-              const op = Rp(gp[1]);
-              return op || (po(Dp.replace("{}", gp[1])), po("Falling back to no-highlight mode for this block.", pp)), op ? gp[1] : "no-highlight"
-            }
-            return op.split(/\s+/).find((pp => ip(pp) || Rp(pp)))
-          }(pp);
-          if (ip(gp)) return;
-          if (yp("before:highlightElement", {
-              el: pp,
-              language: gp
-            }), pp.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", pp);
-          if (pp.children.length > 0 && (Ip.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(pp)), Ip.throwUnescapedHTML)) {
-            throw new Do("One of your code blocks includes unescaped HTML.", pp.innerHTML)
-          }
-          op = pp;
-          const Zp = op.textContent,
-            zp = gp ? Up(Zp, {
-              language: gp,
-              ignoreIllegals: !0
-            }) : dp(Zp);
-          pp.innerHTML = zp.value, pp.dataset.highlighted = "yes",
-            function(pp, op, gp) {
-              const Zp = op && Tp[op] || gp;
-              pp.classList.add("hljs"), pp.classList.add(`language-${Zp}`)
-            }(pp, gp, zp.language), pp.result = {
-              language: zp.language,
-              re: zp.relevance,
-              relevance: zp.relevance
-            }, zp.secondBest && (pp.secondBest = {
-              language: zp.secondBest.language,
-              relevance: zp.secondBest.relevance
-            }), yp("after:highlightElement", {
-              el: pp,
-              result: zp,
-              text: Zp
-            })
-        }
-        let vp = !1;
-
-        function Sp() {
-          if ("loading" === document.readyState) return vp || window.addEventListener("DOMContentLoaded", (function() {
-            Sp()
-          }), !1), void(vp = !0);
-          document.querySelectorAll(Ip.cssSelector).forEach(Vp)
-        }
-
-        function Rp(pp) {
-          return pp = (pp || "").toLowerCase(), Zp[pp] || Zp[Tp[pp]]
-        }
-
-        function Fp(pp, op) {
-          let {
-            languageName: gp
-          } = op;
-          "string" === typeof pp && (pp = [pp]), pp.forEach((pp => {
-            Tp[pp.toLowerCase()] = gp
-          }))
-        }
-
-        function Ap(pp) {
-          const op = Rp(pp);
-          return op && !op.disableAutodetect
-        }
-
-        function yp(pp, op) {
-          const gp = pp;
-          zp.forEach((function(pp) {
-            pp[gp] && pp[gp](op)
-          }))
-        }
-        Object.assign(pp, {
-          highlight: Up,
-          highlightAuto: dp,
-          highlightAll: Sp,
-          highlightElement: Vp,
-          highlightBlock: function(pp) {
-            return oo("10.7.0", "highlightBlock will be removed entirely in v12.0"), oo("10.7.0", "Please use highlightElement now."), Vp(pp)
-          },
-          configure: function(pp) {
-            Ip = Bo(Ip, pp)
-          },
-          initHighlighting: () => {
-            Sp(), oo("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
-          },
-          initHighlightingOnLoad: function() {
-            Sp(), oo("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
-          },
-          registerLanguage: function(op, gp) {
-            let Tp = null;
-            try {
-              Tp = gp(pp)
-            } catch (zp) {
-              if (Np("Language definition for '{}' could not be registered.".replace("{}", op)), !Op) throw zp;
-              Np(zp), Tp = ap
-            }
-            Tp.name || (Tp.name = op), Zp[op] = Tp, Tp.rawDefinition = gp.bind(null, pp), Tp.aliases && Fp(Tp.aliases, {
-              languageName: op
-            })
-          },
-          unregisterLanguage: function(pp) {
-            delete Zp[pp];
-            for (const op of Object.keys(Tp)) Tp[op] === pp && delete Tp[op]
-          },
-          listLanguages: function() {
-            return Object.keys(Zp)
-          },
-          getLanguage: Rp,
-          registerAliases: Fp,
-          autoDetection: Ap,
-          inherit: Bo,
-          addPlugin: function(pp) {
-            ! function(pp) {
-              pp["before:highlightBlock"] && !pp["before:highlightElement"] && (pp["before:highlightElement"] = op => {
-                pp["before:highlightBlock"](Object.assign({
-                  block: op.el
-                }, op))
-              }), pp["after:highlightBlock"] && !pp["after:highlightElement"] && (pp["after:highlightElement"] = op => {
-                pp["after:highlightBlock"](Object.assign({
-                  block: op.el
-                }, op))
+            if (0 === UD.text.length) continue;
+            const DD = kD[kD.length - 1].items.reduce(((DD, JD) => DD + ("text" === JD.content.kind ? uD(JD.content.text) : JD.chars)), 0);
+            pD(UD.text, DD).forEach(((DD, JD) => {
+              JD > 0 && kD.push({
+                width: 0,
+                height: 0,
+                y: 0,
+                items: []
+              }), DD.length > 0 && kD[kD.length - 1].items.push({
+                content: {
+                  ...UD,
+                  text: DD
+                },
+                chars: DD.length,
+                size: {
+                  x: 0,
+                  width: 0
+                }
               })
-            }(pp), zp.push(pp)
-          },
-          removePlugin: function(pp) {
-            const op = zp.indexOf(pp); - 1 !== op && zp.splice(op, 1)
+            }))
           }
-        }), pp.debugMode = function() {
-          Op = !1
-        }, pp.safeMode = function() {
-          Op = !0
-        }, pp.versionString = "11.11.1", pp.regex = {
-          concat: qp,
-          lookahead: lp,
-          either: Cp,
-          optional: jp,
-          anyNumberOfTimes: bp
-        };
-        for (const gp in wp) "object" === typeof wp[gp] && op(wp[gp]);
-        return Object.assign(pp, wp), pp
+          let sD = zD.d.VERTICAL_PADDING / 2;
+          for (const UD of kD) {
+            if (0 === UD.items.length) continue;
+            const {
+              width: DD,
+              height: kD,
+              sizes: xD
+            } = (0, zD.f)(UD.items.map((DD => DD.content)), JD, FD);
+            UD.items.forEach(((DD, JD) => {
+              DD.size = xD[JD]
+            })), UD.width = DD, UD.height = kD, UD.y = sD, sD += kD + zD.d.LINE_SPACING
+          }
+          return kD
+        }(kD.content, JD, FD);
+      let UD = 0,
+        xD = zD.d.VERTICAL_PADDING,
+        dD = 0;
+      for (const uD of sD) {
+        UD = Math.max(UD, uD.width + 2 * zD.d.HORIZONTAL_PADDING), xD += uD.height + zD.d.LINE_SPACING;
+        for (const DD of uD.items) dD += DD.chars
+      }
+      const jD = "string" === typeof kD.backgroundColor ? kD.backgroundColor : "#22283b";
+      return {
+        width: UD,
+        height: xD,
+        chars: dD,
+        draw: (DD, JD) => {
+          const kD = [];
+          if (DD.fillStyle = jD, DD.fillRect(0, 0, UD, xD), null === JD)
+            for (const UD of sD) UD.items.length > 0 && (0, zD.n)(UD.items.map((DD => DD.content)), 0, UD.y, UD.height, DD, FD, kD);
+          else {
+            let UD = 0;
+            for (const xD of sD)
+              for (const sD of xD.items) {
+                if (UD >= JD) break;
+                const dD = "text" === sD.content.kind ? {
+                  ...sD.content,
+                  text: sD.content.text.substring(0, JD - UD)
+                } : sD.content;
+                (0, zD.m)(dD, sD.size.x, xD.y, xD.height, DD, FD, kD, sD.size.width), UD += sD.chars
+              }
+          }(0, zD.j)(kD, DD)
+        }
+      }
+    }
+    var tD = FD(41260),
+      eD = FD(409);
+
+    function yD(DD) {
+      const JD = /(\d*\.?\d+)px/.exec(DD);
+      return JD ? Number(JD[1]) : null
+    }
+
+    function hD(DD) {
+      return DD.split(/[\s,]+/).pop()
+    }
+    let rD = !1;
+    const GD = {
+        debug: !1,
+        align: "center",
+        vAlign: "middle",
+        fontSize: 14,
+        fontWeight: "",
+        fontStyle: "",
+        fontVariant: "",
+        font: "Arial",
+        lineHeight: null,
+        justify: !1,
+        drawText: function(DD, JD, kD, sD, UD, xD) {
+          if (UD <= 0 || xD <= 0 || this.fontSize <= 0) return {
+            height: 0
+          };
+          const {
+            fontStyle: dD,
+            fontVariant: uD,
+            fontWeight: pD,
+            fontSize: zD,
+            font: jD
+          } = this, tD = [dD, uD, pD, `${zD}px`, jD].filter(Boolean).join(" "), eD = [
+            [pD, `${zD}px`, hD(jD)].filter(Boolean).join(" "), `${zD}px sans-serif`
+          ], GD = DD.font, BD = function(DD, JD, FD) {
+            for (const kD of JD) {
+              DD.font = kD;
+              const JD = yD(DD.font),
+                sD = hD(kD);
+              if (null !== JD && Math.abs(JD - FD) <= .5 && DD.font.toLowerCase().includes(sD.toLowerCase())) return kD
+            }
+            return null
+          }(DD, [tD, ...eD], zD);
+          BD !== tD && function(DD, JD, kD) {
+            rD || (rD = !0, Promise.resolve().then((() => FD(1585))).then((FD => {
+              let {
+                zB: sD
+              } = FD;
+              sD(new Error("A canvas didn't take canvasTxt's font"), {
+                font: DD,
+                ej: JD,
+                drawnWith: null !== kD && void 0 !== kD ? kD : "the kept font, scaled"
+              })
+            })).catch((() => {})))
+          }(tD, GD, BD);
+          const LD = yD(DD.font);
+          if (null === BD && null !== LD && LD > 0) {
+            const FD = zD / LD;
+            DD.save();
+            try {
+              return DD.scale(FD, FD), {
+                height: this.drawLines(DD, JD, kD / FD, sD / FD, UD / FD, xD / FD, LD).height * FD
+              }
+            } finally {
+              DD.restore()
+            }
+          }
+          return this.drawLines(DD, JD, kD, sD, UD, xD, zD)
+        },
+        drawLines: function(DD, JD, FD, kD, sD, UD, xD) {
+          const dD = FD + sD,
+            uD = kD + UD;
+          let pD, zD = kD + UD / 2 + xD / 2;
+          "right" === this.align ? (pD = dD, DD.textAlign = "right") : "left" === this.align ? (pD = FD, DD.textAlign = "left") : (pD = FD + sD / 2, DD.textAlign = "center");
+          for (const eD of JD) {
+            DD.measureText(eD).width >= sD && (JD = JD.replace(eD, ""))
+          }
+          JD = (0, eD.R)(JD);
+          const jD = [],
+            tD = JD.split("\n"),
+            yD = this.justify ? DD.measureText("\u200a").width : 0;
+          tD.forEach((JD => {
+            let FD = DD.measureText(JD).width;
+            if (FD <= sD) jD.push(JD);
+            else {
+              let kD = JD;
+              const UD = sD;
+              let xD, dD, uD;
+              for (FD = DD.measureText(kD).width; FD > UD;) {
+                for (xD = 0, dD = 0, uD = ""; dD < UD;) xD++, uD = kD.substr(0, xD), dD = DD.measureText(uD).width;
+                xD--, uD = uD.substr(0, xD);
+                const JD = xD;
+                if (" " !== kD.substr(xD, 1)) {
+                  for (;
+                    " " !== kD.substr(xD, 1) && 0 !== xD;) xD--;
+                  0 === xD && (xD = JD), uD = kD.substr(0, xD)
+                }
+                uD = this.justify ? this.justifyLine(DD, uD, yD, "\u200a", sD) : uD, kD = kD.substr(xD), FD = DD.measureText(kD).width, jD.push(uD)
+              }
+              FD > 0 && jD.push(kD)
+            }
+          }));
+          const hD = this.lineHeight ? this.lineHeight : this.getTextHeight(DD, JD),
+            rD = hD * (jD.length - 1),
+            GD = rD / 2;
+          let BD = kD;
+          "top" === this.vAlign ? zD = kD + xD : "bottom" === this.vAlign ? (zD = uD - rD, BD = uD) : (BD = kD + UD / 2, zD -= GD), jD.forEach((JD => {
+            JD = JD.trim(), DD.fillText(JD, pD, zD), zD += hD
+          })), this.debug && (DD.lineWidth = 3, DD.strokeStyle = "#00909e", DD.strokeRect(FD, kD, sD, UD), DD.lineWidth = 2, DD.strokeStyle = "#f6d743", DD.beginPath(), DD.moveTo(pD, kD), DD.lineTo(pD, uD), DD.stroke(), DD.strokeStyle = "#ff6363", DD.beginPath(), DD.moveTo(FD, BD), DD.lineTo(dD, BD), DD.stroke());
+          return {
+            height: rD + hD
+          }
+        },
+        getTextHeight: function(DD, JD) {
+          const FD = DD.textBaseline;
+          DD.textBaseline = "bottom";
+          const {
+            actualBoundingBoxAscent: kD
+          } = DD.measureText(JD);
+          return DD.textBaseline = FD, kD
+        },
+        justifyLine: function(DD, JD, FD, kD, sD) {
+          const UD = JD.trim(),
+            xD = DD.measureText(UD).width,
+            dD = UD.split(/\s+/).length - 1,
+            uD = Math.floor((sD - xD) / FD);
+          if (dD <= 0 || uD <= 0) return UD;
+          const pD = Math.floor(uD / dD);
+          let zD = uD - dD * pD,
+            jD = [];
+          for (let tD = 0; tD < pD; tD++) jD.push(kD);
+          jD = jD.join("");
+          return UD.replace(/\s+/g, (DD => {
+            const JD = zD > 0 ? jD + kD : jD;
+            return zD--, DD + JD
+          }))
+        }
       },
-      jo = bo({});
-    jo.newInstance = () => bo({}), pp.exports = jo, jo.HighlightJS = jo, jo.default = jo
-  },
-  7337: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp
-    });
-    const Zp = gp(7346)
-  },
-  7354: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => lp
-    });
-    const Zp = "[A-Za-z$_][0-9A-Za-z$_]*",
-      Tp = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      zp = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Op = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      Dp = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      ap = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      Bp = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Ip = [].concat(ap, Op, Dp);
-
-    function lp(pp) {
-      const op = pp.regex,
-        gp = Zp,
-        lp = "<>",
-        bp = "</>",
-        jp = {
-          vl: /<[A-Za-z0-9\\._:-]+/,
-          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (pp, op) => {
-            const gp = pp[0].length + pp.index,
-              Zp = pp.input[gp];
-            if ("<" === Zp || "," === Zp) return void op.ignoreMatch();
-            let Tp;
-            ">" === Zp && (((pp, op) => {
-              let {
-                after: gp
-              } = op;
-              const Zp = "</" + pp[0].slice(1);
-              return -1 !== pp.input.indexOf(Zp, gp)
-            })(pp, {
-              after: gp
-            }) || op.ignoreMatch());
-            const zp = pp.input.substring(gp);
-            ((Tp = zp.match(/^\s*=/)) || (Tp = zp.match(/^\s+extends\s+/)) && 0 === Tp.index) && op.ignoreMatch()
-          }
-        },
-        qp = {
-          $pattern: Zp,
-          keyword: Tp,
-          literal: zp,
-          built_in: Ip,
-          "variable.language": Bp
-        },
-        Cp = "[0-9](_?[0-9])*",
-        ip = `\\.(${Cp})`,
-        Up = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        rp = {
-          className: "number",
-          variants: [{
-            vl: `(\\b(${Up})((${ip})|\\.)?|(${ip}))[eE][+-]?(${Cp})\\b`
-          }, {
-            vl: `\\b(${Up})\\b((${ip})\\b|\\.)?|(${ip})\\b`
-          }, {
-            vl: "\\b(0|[1-9](_?[0-9])*)n\\b"
-          }, {
-            vl: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
-          }, {
-            vl: "\\b0[bB][0-1](_?[0-1])*n?\\b"
-          }, {
-            vl: "\\b0[oO][0-7](_?[0-7])*n?\\b"
-          }, {
-            vl: "\\b0[0-7]+n?\\b"
-          }],
-          relevance: 0
-        },
-        dp = {
-          className: "subst",
-          vl: "\\$\\{",
-          end: "\\}",
-          keywords: qp,
-          contains: []
-        },
-        Vp = {
-          vl: ".?html`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
-            subLanguage: "xml"
-          }
-        },
-        vp = {
-          vl: ".?css`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
-            subLanguage: "css"
-          }
-        },
-        Sp = {
-          vl: ".?gql`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
-            subLanguage: "graphql"
-          }
-        },
-        Rp = {
-          className: "string",
-          vl: "`",
-          end: "`",
-          contains: [pp.BACKSLASH_ESCAPE, dp]
-        },
-        Fp = {
-          className: "comment",
-          variants: [pp.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
-            relevance: 0,
-            contains: [{
-              vl: "(?=@[A-Za-z]+)",
-              relevance: 0,
-              contains: [{
-                className: "doctag",
-                vl: "@[A-Za-z]+"
-              }, {
-                className: "type",
-                vl: "\\{",
-                end: "\\}",
-                excludeEnd: !0,
-                excludeBegin: !0,
-                relevance: 0
-              }, {
-                className: "variable",
-                vl: gp + "(?=\\s*(-)|$)",
-                endsParent: !0,
-                relevance: 0
-              }, {
-                vl: /(?=[^\n])\s/,
-                relevance: 0
-              }]
-            }]
-          }), pp.C_BLOCK_COMMENT_MODE, pp.C_LINE_COMMENT_MODE]
-        },
-        Ap = [pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, {
-          match: /\$\d+/
-        }, rp];
-      dp.contains = Ap.concat({
-        vl: /\{/,
-        end: /\}/,
-        keywords: qp,
-        contains: ["self"].concat(Ap)
-      });
-      const yp = [].concat(Fp, dp.contains),
-        sp = yp.concat([{
-          vl: /(\s*)\(/,
-          end: /\)/,
-          keywords: qp,
-          contains: ["self"].concat(yp)
-        }]),
-        Jp = {
-          className: "params",
-          vl: /(\s*)\(/,
-          end: /\)/,
-          excludeBegin: !0,
-          excludeEnd: !0,
-          keywords: qp,
-          contains: sp
-        },
-        Lp = {
-          variants: [{
-            match: [/class/, /\s+/, gp, /\s+/, /extends/, /\s+/, op.concat(gp, "(", op.concat(/\./, gp), ")*")],
-            scope: {
-              1: "keyword",
-              3: "title.class",
-              5: "keyword",
-              7: "title.class.inherited"
-            }
-          }, {
-            match: [/class/, /\s+/, gp],
-            scope: {
-              1: "keyword",
-              3: "title.class"
-            }
-          }]
-        },
-        kp = {
-          relevance: 0,
-          match: op.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
-          className: "title.class",
-          keywords: {
-            _: [...Op, ...Dp]
-          }
-        },
-        Mp = {
-          variants: [{
-            match: [/function/, /\s+/, gp, /(?=\s*\()/]
-          }, {
-            match: [/function/, /\s*(?=\()/]
-          }],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          label: "func.def",
-          contains: [Jp],
-          illegal: /%/
-        };
-      const np = {
-        match: op.concat(/\b/, (Xp = [...ap, "super", "import"].map((pp => `${pp}\\s*\\(`)), op.concat("(?!", Xp.join("|"), ")")), gp, op.lookahead(/\s*\(/)),
-        className: "title.function",
-        relevance: 0
+      BD = 256,
+      LD = 1024,
+      SD = {
+        width: 1,
+        height: 7 / 8
       };
-      var Xp;
-      const mp = {
-          vl: op.concat(/\./, op.lookahead(op.concat(gp, /(?![0-9A-Za-z$_(])/))),
-          end: gp,
-          excludeBegin: !0,
-          keywords: "prototype",
-          className: "property",
-          relevance: 0
-        },
-        Wp = {
-          match: [/get|set/, /\s+/, gp, /(?=\()/],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [{
-            vl: /\(\)/
-          }, Jp]
-        },
-        cp = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + pp.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        Gp = {
-          match: [/const|var|let/, /\s+/, gp, /\s*/, /=\s*/, /(async\s*)?/, op.lookahead(cp)],
-          keywords: "async",
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [Jp]
-        };
-      return {
-        name: "JavaScript",
-        aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: qp,
-        exports: {
-          PARAMS_CONTAINS: sp,
-          CLASS_REFERENCE: kp
-        },
-        illegal: /#(?![$_A-z])/,
-        contains: [pp.SHEBANG({
-          label: "shebang",
-          binary: "node",
-          relevance: 5
-        }), {
-          label: "use_strict",
-          className: "meta",
-          relevance: 10,
-          vl: /^\s*['"]use (strict|asm)['"]/
-        }, pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, Fp, {
-          match: /\$\d+/
-        }, rp, kp, {
-          scope: "attr",
-          match: gp + op.lookahead(":"),
-          relevance: 0
-        }, Gp, {
-          vl: "(" + pp.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
-          keywords: "return throw case",
-          relevance: 0,
-          contains: [Fp, pp.REGEXP_MODE, {
-            className: "function",
-            vl: cp,
-            returnBegin: !0,
-            end: "\\s*=>",
-            contains: [{
-              className: "params",
-              variants: [{
-                vl: pp.UNDERSCORE_IDENT_RE,
-                relevance: 0
-              }, {
-                className: null,
-                vl: /\(\s*\)/,
-                skip: !0
-              }, {
-                vl: /(\s*)\(/,
-                end: /\)/,
-                excludeBegin: !0,
-                excludeEnd: !0,
-                keywords: qp,
-                contains: sp
-              }]
-            }]
-          }, {
-            vl: /,/,
-            relevance: 0
-          }, {
-            match: /\s+/,
-            relevance: 0
-          }, {
-            variants: [{
-              vl: lp,
-              end: bp
-            }, {
-              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
-            }, {
-              vl: jp.vl,
-              "on:begin": jp.isTrulyOpeningTag,
-              end: jp.end
-            }],
-            subLanguage: "xml",
-            contains: [{
-              vl: jp.vl,
-              end: jp.end,
-              skip: !0,
-              contains: ["self"]
-            }]
-          }]
-        }, Mp, {
-          beginKeywords: "while if switch catch for"
-        }, {
-          vl: "\\b(?!function)" + pp.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
-          returnBegin: !0,
-          label: "func.def",
-          contains: [Jp, pp.inherit(pp.TITLE_MODE, {
-            vl: gp,
-            className: "title.function"
-          })]
-        }, {
-          match: /\.\.\./,
-          relevance: 0
-        }, mp, {
-          match: "\\$" + gp,
-          relevance: 0
-        }, {
-          match: [/\bconstructor(?=\s*\()/],
-          className: {
-            1: "title.function"
-          },
-          contains: [Jp]
-        }, np, {
-          relevance: 0,
-          match: /\b[A-Z][A-Z_0-9]+\b/,
-          className: "variable.constant"
-        }, Lp, Wp, {
-          match: /\$[(.]/
-        }]
-      }
-    }
-  },
-  7360: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp
-    });
-    const Zp = "[A-Za-z$_][0-9A-Za-z$_]*",
-      Tp = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      zp = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Op = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      Dp = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      ap = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      Bp = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Ip = [].concat(ap, Op, Dp);
+    var fD = FD(7423);
+    const nD = {
+      leaderboard: ""
+    };
+    var qD = FD(41337),
+      ID = FD(41229);
+    const cD = 2048,
+      CD = 256,
+      ZD = 10,
+      VD = 4,
+      bD = 65536,
+      TD = new TextDecoder;
+    let iD = qD.s,
+      mD = -1;
+    const KD = new Map,
+      ED = new Map;
+    let YD = 0;
+    const MD = new TextEncoder;
 
-    function lp(pp) {
-      const op = pp.regex,
-        gp = Zp,
-        lp = "<>",
-        bp = "</>",
-        jp = {
-          vl: /<[A-Za-z0-9\\._:-]+/,
-          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (pp, op) => {
-            const gp = pp[0].length + pp.index,
-              Zp = pp.input[gp];
-            if ("<" === Zp || "," === Zp) return void op.ignoreMatch();
-            let Tp;
-            ">" === Zp && (((pp, op) => {
-              let {
-                after: gp
-              } = op;
-              const Zp = "</" + pp[0].slice(1);
-              return -1 !== pp.input.indexOf(Zp, gp)
-            })(pp, {
-              after: gp
-            }) || op.ignoreMatch());
-            const zp = pp.input.substring(gp);
-            ((Tp = zp.match(/^\s*=/)) || (Tp = zp.match(/^\s+extends\s+/)) && 0 === Tp.index) && op.ignoreMatch()
-          }
-        },
-        qp = {
-          $pattern: Zp,
-          keyword: Tp,
-          literal: zp,
-          built_in: Ip,
-          "variable.language": Bp
-        },
-        Cp = "[0-9](_?[0-9])*",
-        ip = `\\.(${Cp})`,
-        Up = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        rp = {
-          className: "number",
-          variants: [{
-            vl: `(\\b(${Up})((${ip})|\\.)?|(${ip}))[eE][+-]?(${Cp})\\b`
-          }, {
-            vl: `\\b(${Up})\\b((${ip})\\b|\\.)?|(${ip})\\b`
-          }, {
-            vl: "\\b(0|[1-9](_?[0-9])*)n\\b"
-          }, {
-            vl: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
-          }, {
-            vl: "\\b0[bB][0-1](_?[0-1])*n?\\b"
-          }, {
-            vl: "\\b0[oO][0-7](_?[0-7])*n?\\b"
-          }, {
-            vl: "\\b0[0-7]+n?\\b"
-          }],
-          relevance: 0
-        },
-        dp = {
-          className: "subst",
-          vl: "\\$\\{",
-          end: "\\}",
-          keywords: qp,
-          contains: []
-        },
-        Vp = {
-          vl: ".?html`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
-            subLanguage: "xml"
-          }
-        },
-        vp = {
-          vl: ".?css`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
-            subLanguage: "css"
-          }
-        },
-        Sp = {
-          vl: ".?gql`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
-            subLanguage: "graphql"
-          }
-        },
-        Rp = {
-          className: "string",
-          vl: "`",
-          end: "`",
-          contains: [pp.BACKSLASH_ESCAPE, dp]
-        },
-        Fp = {
-          className: "comment",
-          variants: [pp.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
-            relevance: 0,
-            contains: [{
-              vl: "(?=@[A-Za-z]+)",
-              relevance: 0,
-              contains: [{
-                className: "doctag",
-                vl: "@[A-Za-z]+"
-              }, {
-                className: "type",
-                vl: "\\{",
-                end: "\\}",
-                excludeEnd: !0,
-                excludeBegin: !0,
-                relevance: 0
-              }, {
-                className: "variable",
-                vl: gp + "(?=\\s*(-)|$)",
-                endsParent: !0,
-                relevance: 0
-              }, {
-                vl: /(?=[^\n])\s/,
-                relevance: 0
-              }]
-            }]
-          }), pp.C_BLOCK_COMMENT_MODE, pp.C_LINE_COMMENT_MODE]
-        },
-        Ap = [pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, {
-          match: /\$\d+/
-        }, rp];
-      dp.contains = Ap.concat({
-        vl: /\{/,
-        end: /\}/,
-        keywords: qp,
-        contains: ["self"].concat(Ap)
-      });
-      const yp = [].concat(Fp, dp.contains),
-        sp = yp.concat([{
-          vl: /(\s*)\(/,
-          end: /\)/,
-          keywords: qp,
-          contains: ["self"].concat(yp)
-        }]),
-        Jp = {
-          className: "params",
-          vl: /(\s*)\(/,
-          end: /\)/,
-          excludeBegin: !0,
-          excludeEnd: !0,
-          keywords: qp,
-          contains: sp
-        },
-        Lp = {
-          variants: [{
-            match: [/class/, /\s+/, gp, /\s+/, /extends/, /\s+/, op.concat(gp, "(", op.concat(/\./, gp), ")*")],
-            scope: {
-              1: "keyword",
-              3: "title.class",
-              5: "keyword",
-              7: "title.class.inherited"
-            }
-          }, {
-            match: [/class/, /\s+/, gp],
-            scope: {
-              1: "keyword",
-              3: "title.class"
-            }
-          }]
-        },
-        kp = {
-          relevance: 0,
-          match: op.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
-          className: "title.class",
-          keywords: {
-            _: [...Op, ...Dp]
-          }
-        },
-        Mp = {
-          variants: [{
-            match: [/function/, /\s+/, gp, /(?=\s*\()/]
-          }, {
-            match: [/function/, /\s*(?=\()/]
-          }],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          label: "func.def",
-          contains: [Jp],
-          illegal: /%/
-        };
-      const np = {
-        match: op.concat(/\b/, (Xp = [...ap, "super", "import"].map((pp => `${pp}\\s*\\(`)), op.concat("(?!", Xp.join("|"), ")")), gp, op.lookahead(/\s*\(/)),
-        className: "title.function",
-        relevance: 0
-      };
-      var Xp;
-      const mp = {
-          vl: op.concat(/\./, op.lookahead(op.concat(gp, /(?![0-9A-Za-z$_(])/))),
-          end: gp,
-          excludeBegin: !0,
-          keywords: "prototype",
-          className: "property",
-          relevance: 0
-        },
-        Wp = {
-          match: [/get|set/, /\s+/, gp, /(?=\()/],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [{
-            vl: /\(\)/
-          }, Jp]
-        },
-        cp = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + pp.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        Gp = {
-          match: [/const|var|let/, /\s+/, gp, /\s*/, /=\s*/, /(async\s*)?/, op.lookahead(cp)],
-          keywords: "async",
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [Jp]
-        };
-      return {
-        name: "JavaScript",
-        aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: qp,
-        exports: {
-          PARAMS_CONTAINS: sp,
-          CLASS_REFERENCE: kp
-        },
-        illegal: /#(?![$_A-z])/,
-        contains: [pp.SHEBANG({
-          label: "shebang",
-          binary: "node",
-          relevance: 5
-        }), {
-          label: "use_strict",
-          className: "meta",
-          relevance: 10,
-          vl: /^\s*['"]use (strict|asm)['"]/
-        }, pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, Fp, {
-          match: /\$\d+/
-        }, rp, kp, {
-          scope: "attr",
-          match: gp + op.lookahead(":"),
-          relevance: 0
-        }, Gp, {
-          vl: "(" + pp.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
-          keywords: "return throw case",
-          relevance: 0,
-          contains: [Fp, pp.REGEXP_MODE, {
-            className: "function",
-            vl: cp,
-            returnBegin: !0,
-            end: "\\s*=>",
-            contains: [{
-              className: "params",
-              variants: [{
-                vl: pp.UNDERSCORE_IDENT_RE,
-                relevance: 0
-              }, {
-                className: null,
-                vl: /\(\s*\)/,
-                skip: !0
-              }, {
-                vl: /(\s*)\(/,
-                end: /\)/,
-                excludeBegin: !0,
-                excludeEnd: !0,
-                keywords: qp,
-                contains: sp
-              }]
-            }]
-          }, {
-            vl: /,/,
-            relevance: 0
-          }, {
-            match: /\s+/,
-            relevance: 0
-          }, {
-            variants: [{
-              vl: lp,
-              end: bp
-            }, {
-              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
-            }, {
-              vl: jp.vl,
-              "on:begin": jp.isTrulyOpeningTag,
-              end: jp.end
-            }],
-            subLanguage: "xml",
-            contains: [{
-              vl: jp.vl,
-              end: jp.end,
-              skip: !0,
-              contains: ["self"]
-            }]
-          }]
-        }, Mp, {
-          beginKeywords: "while if switch catch for"
-        }, {
-          vl: "\\b(?!function)" + pp.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
-          returnBegin: !0,
-          label: "func.def",
-          contains: [Jp, pp.inherit(pp.TITLE_MODE, {
-            vl: gp,
-            className: "title.function"
-          })]
-        }, {
-          match: /\.\.\./,
-          relevance: 0
-        }, mp, {
-          match: "\\$" + gp,
-          relevance: 0
-        }, {
-          match: [/\bconstructor(?=\s*\()/],
-          className: {
-            1: "title.function"
-          },
-          contains: [Jp]
-        }, np, {
-          relevance: 0,
-          match: /\b[A-Z][A-Z_0-9]+\b/,
-          className: "variable.constant"
-        }, Lp, Wp, {
-          match: /\$[(.]/
-        }]
-      }
+    function ND(DD, JD) {
+      const FD = MD.encode(JSON.stringify(JD)),
+        kD = new Uint8Array(FD.length + 1);
+      return kD[0] = DD, kD.set(FD, 1), kD
     }
+    const aD = {
+        name: "Ag",
+        info: null,
+        colour: "default",
+        ranks: [],
+        effects: [],
+        health: .5,
+        Dp: null,
+        hideNameSeed: null
+      },
+      RD = [ND(ID.b.Nametag, aD), ND(ID.b.Nametag, {
+        ...aD,
+        info: {
+          content: [{
+            str: "Ag"
+          }],
+          subtitle: ["Ag"]
+        }
+      }), ND(ID.b.MultilineText, {
+        box: {
+          content: ["Ag"]
+        },
+        shown: null
+      }), ...kD.b.map(((DD, JD) => ND(ID.b.Board, {
+        shared: {
+          text: "Ag",
+          textSize: JD
+        },
+        w: 0,
+        h: 0
+      })))];
 
-    function bp(pp) {
-      const op = pp.regex,
-        gp = lp(pp),
-        Op = Zp,
-        Dp = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        ap = {
-          vl: [/namespace/, /\s+/, pp.IDENT_RE],
-          beginScope: {
-            1: "keyword",
-            3: "title.class"
-          }
-        },
-        bp = {
-          beginKeywords: "interface",
-          end: /\{/,
-          excludeEnd: !0,
-          keywords: {
-            keyword: "interface extends",
-            built_in: Dp
-          },
-          contains: [gp.exports.CLASS_REFERENCE]
-        },
-        jp = {
-          $pattern: Zp,
-          keyword: Tp.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: zp,
-          built_in: Ip.concat(Dp),
-          "variable.language": Bp
-        },
-        qp = {
-          className: "meta",
-          vl: "@" + Op
-        },
-        Cp = (pp, op, gp) => {
-          const Zp = pp.contains.findIndex((pp => pp.label === op));
-          if (-1 === Zp) throw new Error("can not find mode to replace");
-          pp.contains.splice(Zp, 1, gp)
-        };
-      Object.assign(gp.keywords, jp), gp.exports.PARAMS_CONTAINS.push(qp);
-      const ip = gp.contains.find((pp => "attr" === pp.scope)),
-        Up = Object.assign({}, ip, {
-          match: op.concat(Op, op.lookahead(/\s*\?:/))
+    function HD(DD) {
+      qD.k.load().then((() => {
+        if (DD()) return;
+        const JD = "undefined" === typeof document ? (0, xD.f)(1, 1, {
+          willReadFrequently: !0
+        }) : document.createElement("canvas").getContext("2d", {
+          willReadFrequently: !0
         });
-      gp.exports.PARAMS_CONTAINS.push([gp.exports.CLASS_REFERENCE, ip, Up]), gp.contains = gp.contains.concat([qp, ap, bp, Up]), Cp(gp, "shebang", pp.SHEBANG()), Cp(gp, "use_strict", {
-        className: "meta",
-        relevance: 10,
-        vl: /^\s*['"]use strict['"]/
-      });
-      return gp.contains.find((pp => "func.def" === pp.label)).relevance = 0, Object.assign(gp, {
-        name: "TypeScript",
-        aliases: ["ts", "tsx", "mts", "cts"]
-      }), gp
+        var FD;
+        JD && (FD = JD.canvas, RD.map((DD => XD(DD, FD))))
+      }))
+    }
+    let oD = qD.v;
+
+    function gD() {
+      KD.clear(), ED.clear()
+    }
+
+    function vD(DD, JD) {
+      const FD = DD.get(JD);
+      return void 0 !== FD && (DD.delete(JD), DD.set(JD, FD)), FD
+    }
+
+    function PD(DD, JD, FD) {
+      DD.set(JD, FD), DD.size > CD && DD.delete(DD.keys().next().value)
+    }
+
+    function lD(DD, JD, FD) {
+      if (DD === ID.b.Nametag) {
+        let DD = vD(KD, JD);
+        return void 0 === DD && (DD = (0, tD.c)(JSON.parse(JD), FD, iD), PD(KD, JD, DD)), DD
+      }
+      if (DD === ID.b.MultilineText) {
+        var sD;
+        const DD = JSON.parse(JD),
+          kD = JSON.stringify(null !== (sD = DD.box) && void 0 !== sD ? sD : null),
+          UD = "number" === typeof DD.shown ? DD.shown : null;
+        let xD = vD(ED, kD);
+        void 0 === xD && (xD = jD(DD.box, FD, iD), PD(ED, kD, xD));
+        const dD = null === UD ? null : Math.min(Math.max(0, Math.floor(UD)), xD.chars),
+          uD = xD;
+        return {
+          width: uD.width,
+          height: uD.height,
+          draw: DD => {
+            uD.draw(DD, dD)
+          }
+        }
+      }
+      if (DD === ID.b.Board) return function(DD, JD) {
+        var FD;
+        if (!JD.canSeePlayerWrittenText) return null;
+        const {
+          shared: sD,
+          w: UD = 0,
+          h: xD = 0
+        } = DD, dD = !UD;
+        let uD;
+        if (dD) {
+          var pD, zD;
+          uD = null !== (pD = null === sD || void 0 === sD || null === (zD = sD.text) || void 0 === zD ? void 0 : zD.toString()) && void 0 !== pD ? pD : ""
+        } else {
+          if ("string" !== typeof(null === sD || void 0 === sD ? void 0 : sD.text)) return null;
+          uD = sD.text
+        }
+        if ("" === uD.trim()) return null;
+        const jD = null !== (FD = null === sD || void 0 === sD ? void 0 : sD.textSize) && void 0 !== FD ? FD : 0,
+          tD = kD.b[jD].ingameFontSize;
+        let eD = SD,
+          yD = BD;
+        dD || (uD = (0, kD.r)(uD, jD, UD, xD), eD = (0, kD.z)(UD, xD), yD = Math.min(BD, LD / Math.max(eD.width, eD.height)));
+        const hD = Math.round(yD * eD.width),
+          rD = Math.round(yD * eD.height),
+          fD = yD / BD;
+        return {
+          width: hD,
+          height: rD,
+          draw: DD => {
+            GD.fontSize = tD * fD, GD.fontWeight = "bold", GD.font = "'Jetbrains Mono', monospace", GD.drawText(DD, uD, 0, (-10 - 7 * jD) * fD, hD, rD)
+          }
+        }
+      }(JSON.parse(JD), iD);
+      if (DD === ID.b.Leaderboard) return function(DD, JD, FD) {
+        var kD;
+        const sD = (0, fD.n)(DD.opts, nD),
+          UD = (0, fD.g)(sD, FD),
+          xD = {
+            top: (0, fD.j)(sD, (0, fD.r)(DD.top)),
+            around: null !== (kD = DD.around) && void 0 !== kD ? kD : null,
+            showPlayerText: JD.canSeePlayerWrittenText,
+            localPlayerDbId: JD.localPlayerDbId
+          };
+        return {
+          width: UD.pixelWidth,
+          height: UD.pixelHeight,
+          draw: DD => {
+            const {
+              a: JD,
+              d: FD
+            } = DD.getTransform();
+            (0, fD.e)(DD, Math.round(UD.pixelWidth * JD), Math.round(UD.pixelHeight * FD), UD, sD, xD)
+          }
+        }
+      }(JSON.parse(JD), iD, cD);
+      throw new Error(`unknown text plane kind ${DD}`)
+    }
+
+    function OD(DD, JD) {
+      YD < ZD && (YD++, console.warn(`[bloxd-wasm-client] ${DD}`, JD))
+    }
+    const QD = 2 ** Math.floor(Math.log2(cD));
+
+    function XD(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      try {
+        if (DD.length < 2) return [0, 0];
+        const uD = (0, xD.c)(JD);
+        if (!uD) return [0, 0];
+        const pD = oD();
+        pD !== mD && (mD = pD, gD());
+        const [zD] = DD, jD = TD.decode(DD.subarray(1));
+        zD !== ID.b.Board && zD !== ID.b.Leaderboard || (iD.boardDrawn(jD, zD === ID.b.Leaderboard), iD.canSeePlayerWrittenText && iD.glyphsShown(jD));
+        const tD = zD === ID.b.Leaderboard && (0, UD.n)("boards") ? performance.now() : null;
+        let eD;
+        uD.save();
+        try {
+          eD = lD(zD, jD, uD)
+        } finally {
+          uD.restore()
+        }
+        if (null === eD || !(eD.width > 0 && eD.height > 0)) return [0, 0];
+        const yD = Math.min(1, cD / eD.width, cD / eD.height),
+          hD = DD => kD ? function(DD) {
+            const JD = 2 ** Math.ceil(Math.log2(DD));
+            return Math.min(QD, JD - DD > DD - JD / 2 ? JD / 2 : JD)
+          }(DD) : Math.min(cD, Math.ceil(DD * yD)),
+          [rD, GD] = [hD(eD.width), hD(eD.height)];
+        ! function(DD, JD, FD, kD, sD) {
+          const UD = Math.max(DD.width, FD),
+            xD = Math.max(DD.height, kD),
+            dD = sD || UD * xD > Math.max(VD * FD * kD, bD),
+            [uD, pD] = dD ? [FD, kD] : [UD, xD];
+          uD === DD.width && pD === DD.height ? JD.clearRect(0, 0, uD, pD) : (DD.width = uD, DD.height = pD)
+        }(JD, uD, rD, GD, FD), uD.save();
+        try {
+          const [DD, JD] = kD ? [rD / eD.width, GD / eD.height] : [yD, yD];
+          1 === DD && 1 === JD || uD.scale(DD, JD), eD.draw(uD)
+        } finally {
+          uD.restore()
+        }
+        if (null !== tD) try {
+          (0, sD.l)(jD, rD, GD, performance.now() - tD)
+        } catch (dD) {
+          OD("could not count a leaderboard raster", dD)
+        }
+        return [rD, GD]
+      } catch (dD) {
+        OD("could not raster a text plane", dD);
+        try {
+          JD.width = 1
+        } catch {}
+        return [0, 0]
+      }
+    }
+  },
+  41328: (DD, JD, FD) => {
+    FD.d(JD, {
+      B: () => jD,
+      F: () => LD,
+      J: () => GD,
+      L: () => BD,
+      P: () => fD,
+      b: () => sD,
+      e: () => yD,
+      g: () => xD,
+      k: () => hD,
+      o: () => SD,
+      r: () => tD,
+      v: () => nD,
+      w: () => UD,
+      z: () => zD
+    });
+    var kD = FD(2673);
+    const sD = [{
+      numLines: 7,
+      charsPerLine: 16,
+      uiFontSize: 3.3,
+      ingameFontSize: 25
+    }, {
+      numLines: 5,
+      charsPerLine: 11,
+      uiFontSize: 4.6,
+      ingameFontSize: 36
+    }, {
+      numLines: 3,
+      charsPerLine: 7,
+      uiFontSize: 7.5,
+      ingameFontSize: 58
+    }];
+
+    function UD(DD) {
+      return (0, kD.r)(DD.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    }
+
+    function xD(DD, JD) {
+      const {
+        numLines: FD,
+        charsPerLine: kD
+      } = sD[JD];
+      return qD(DD, FD, kD, !1)
+    }
+    const dD = 7 / 8,
+      uD = .25,
+      pD = 8;
+
+    function zD(DD, JD) {
+      return {
+        width: Math.min(DD, pD) - 2 * uD,
+        height: Math.min(JD, pD) - 2 * uD
+      }
+    }
+
+    function jD(DD, JD, FD) {
+      const kD = zD(DD, JD),
+        {
+          numLines: UD,
+          charsPerLine: xD
+        } = sD[FD];
+      return {
+        numLines: Math.max(1, Math.floor(UD / dD * kD.height)),
+        charsPerLine: Math.max(1, Math.floor(xD * kD.width))
+      }
+    }
+
+    function tD(DD, JD, FD, kD) {
+      const {
+        numLines: sD,
+        charsPerLine: UD
+      } = jD(FD, kD, JD);
+      return qD(DD, sD, UD, !1)
+    }
+    const eD = Math.max(...sD.map(((DD, JD) => {
+        const {
+          numLines: FD,
+          charsPerLine: kD
+        } = jD(pD, pD, JD);
+        return FD * (3 * kD + 1)
+      }))),
+      yD = (Math.max(17e3, eD + 1e3), 32e3);
+
+    function hD(DD) {
+      return DD.slice(0, yD)
+    }
+    const rD = 512e3,
+      GD = 64,
+      BD = rD;
+
+    function LD(DD) {
+      const JD = Math.max(0, BD - DD);
+      return Math.min(rD, JD)
+    }
+
+    function SD(DD, JD) {
+      return DD.slice(0, LD(JD))
+    }
+    const fD = {
+      book: {
+        numLines: 13,
+        charsPerLine: 19,
+        uiFontSize: 1.95
+      },
+      wp: {
+        numLines: 1,
+        charsPerLine: 19,
+        uiFontSize: 1.95
+      },
+      nameTag: {
+        numLines: 1,
+        charsPerLine: 13,
+        uiFontSize: 4.6
+      }
+    };
+
+    function nD(DD, JD) {
+      const {
+        numLines: FD,
+        charsPerLine: kD
+      } = fD[JD];
+      return qD(DD, FD, kD, !1)
+    }
+
+    function qD(DD, JD, FD, kD, sD) {
+      (sD || kD) && (DD = DD.slice(0, null !== sD && void 0 !== sD ? sD : JD * FD));
+      const UD = DD.split("\n");
+      if (UD.length > JD && UD.splice(JD, UD.length - JD), !kD)
+        for (let xD = 0; xD < UD.length; xD++) {
+          const DD = UD[xD];
+          DD.length > FD && (UD[xD] = DD.substring(0, FD), UD.length < JD && UD.splice(xD + 1, 0, DD.substring(FD)))
+        }
+      return UD.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

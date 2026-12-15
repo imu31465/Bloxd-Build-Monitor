@@ -1,382 +1,470 @@
 export const id = 249;
 export const ids = [249];
 export const modules = {
-  42114: (pp, op, gp) => {
-    var Zp = gp(42116);
-
-    function Tp(pp) {
-      for (var op, gp, Tp = 0, zp = pp.length, Op = 0; Op < pp.length;) {
-        for (op = pp[Op], gp = 0; Op < zp && pp[Op] === op;) ++Op, ++gp;
-        Tp += Zp.log2(gp) / 7 | 0, Tp += Zp.log2(op >>> 0) / 7 | 0, Tp += 2
-      }
-      return Tp
-    }
-    op.size = Tp, op.encode = function(pp, op) {
-      op || (op = new Uint8Array(Tp(pp)));
-      for (var gp, Zp, zp = 0, Op = op.length, Dp = 0; Dp < pp.length;) {
-        for (gp = pp[Dp], Zp = 0; Dp < pp.length && pp[Dp] === gp;) ++Dp, ++Zp;
-        for (; zp < Op && Zp >= 128;) op[zp++] = 128 + (127 & Zp), Zp >>>= 7;
-        if (zp >= Op) throw new Error("RLE buffer overflow");
-        for (op[zp++] = Zp, gp >>>= 0; zp < Op && gp >= 128;) op[zp++] = 128 + (127 & gp), gp >>>= 7;
-        if (zp >= Op) throw new Error("RLE buffer overflow");
-        op[zp++] = gp
-      }
-      return op
-    }, op.decode = function(pp, op) {
-      for (var gp, Zp, Tp, zp, Op = op.length, Dp = pp.length, ap = 0, Bp = 0; Bp < Dp;) {
-        for (gp = 0, Zp = 0; Bp < Dp && pp[Bp] >= 128;) gp += (127 & pp[Bp++]) << Zp, Zp += 7;
-        if (gp += pp[Bp++] << Zp, Bp >= Dp) throw new Error("RLE buffer underrun");
-        if (ap + gp > Op) throw new Error("Chunk buffer overflow");
-        for (Tp = 0, Zp = 0; Bp < Dp && pp[Bp] >= 128;) Tp += (127 & pp[Bp++]) << Zp, Zp += 7;
-        if (Bp >= Dp) throw new Error("RLE buffer underrun");
-        for (Tp += pp[Bp++] << Zp, zp = 0; zp < gp; ++zp) op[ap++] = Tp
-      }
-      return op
-    }
-  },
-  42116: (pp, op) => {
-    function gp(pp) {
-      var op = 32;
-      return (pp &= -pp) && op--, 65535 & pp && (op -= 16), 16711935 & pp && (op -= 8), 252645135 & pp && (op -= 4), 858993459 & pp && (op -= 2), 1431655765 & pp && (op -= 1), op
-    }
-    op.INT_BITS = 32, op.INT_MAX = 2147483647, op.INT_MIN = -1 << 31, op.sign = function(pp) {
-      return (pp > 0) - (pp < 0)
-    }, op.abs = function(pp) {
-      var op = pp >> 31;
-      return (pp ^ op) - op
-    }, op.min = function(pp, op) {
-      return op ^ (pp ^ op) & -(pp < op)
-    }, op.max = function(pp, op) {
-      return pp ^ (pp ^ op) & -(pp < op)
-    }, op.isPow2 = function(pp) {
-      return !(pp & pp - 1) && !!pp
-    }, op.log2 = function(pp) {
-      var op, gp;
-      return op = (pp > 65535) << 4, op |= gp = ((pp >>>= op) > 255) << 3, op |= gp = ((pp >>>= gp) > 15) << 2, (op |= gp = ((pp >>>= gp) > 3) << 1) | (pp >>>= gp) >> 1
-    }, op.log10 = function(pp) {
-      return pp >= 1e9 ? 9 : pp >= 1e8 ? 8 : pp >= 1e7 ? 7 : pp >= 1e6 ? 6 : pp >= 1e5 ? 5 : pp >= 1e4 ? 4 : pp >= 1e3 ? 3 : pp >= 100 ? 2 : pp >= 10 ? 1 : 0
-    }, op.popCount = function(pp) {
-      return 16843009 * ((pp = (858993459 & (pp -= pp >>> 1 & 1431655765)) + (pp >>> 2 & 858993459)) + (pp >>> 4) & 252645135) >>> 24
-    }, op.countTrailingZeros = gp, op.nextPow2 = function(pp) {
-      return pp += 0 === pp, --pp, pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) + 1
-    }, op.prevPow2 = function(pp) {
-      return pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) - (pp >>> 1)
-    }, op.parity = function(pp) {
-      return pp ^= pp >>> 16, pp ^= pp >>> 8, pp ^= pp >>> 4, 27030 >>> (pp &= 15) & 1
-    };
-    var Zp = new Array(256);
-    ! function(pp) {
-      for (var op = 0; op < 256; ++op) {
-        var gp = op,
-          Zp = op,
-          Tp = 7;
-        for (gp >>>= 1; gp; gp >>>= 1) Zp <<= 1, Zp |= 1 & gp, --Tp;
-        pp[op] = Zp << Tp & 255
-      }
-    }(Zp), op.reverse = function(pp) {
-      return Zp[255 & pp] << 24 | Zp[pp >>> 8 & 255] << 16 | Zp[pp >>> 16 & 255] << 8 | Zp[pp >>> 24 & 255]
-    }, op.interleave2 = function(pp, op) {
-      return (pp = 1431655765 & ((pp = 858993459 & ((pp = 252645135 & ((pp = 16711935 & ((pp &= 65535) | pp << 8)) | pp << 4)) | pp << 2)) | pp << 1)) | (op = 1431655765 & ((op = 858993459 & ((op = 252645135 & ((op = 16711935 & ((op &= 65535) | op << 8)) | op << 4)) | op << 2)) | op << 1)) << 1
-    }, op.deinterleave2 = function(pp, op) {
-      return (pp = 65535 & ((pp = 16711935 & ((pp = 252645135 & ((pp = 858993459 & ((pp = pp >>> op & 1431655765) | pp >>> 1)) | pp >>> 2)) | pp >>> 4)) | pp >>> 16)) << 16 >> 16
-    }, op.interleave3 = function(pp, op, gp) {
-      return pp = 1227133513 & ((pp = 3272356035 & ((pp = 251719695 & ((pp = 4278190335 & ((pp &= 1023) | pp << 16)) | pp << 8)) | pp << 4)) | pp << 2), (pp |= (op = 1227133513 & ((op = 3272356035 & ((op = 251719695 & ((op = 4278190335 & ((op &= 1023) | op << 16)) | op << 8)) | op << 4)) | op << 2)) << 1) | (gp = 1227133513 & ((gp = 3272356035 & ((gp = 251719695 & ((gp = 4278190335 & ((gp &= 1023) | gp << 16)) | gp << 8)) | gp << 4)) | gp << 2)) << 2
-    }, op.deinterleave3 = function(pp, op) {
-      return (pp = 1023 & ((pp = 4278190335 & ((pp = 251719695 & ((pp = 3272356035 & ((pp = pp >>> op & 1227133513) | pp >>> 2)) | pp >>> 4)) | pp >>> 8)) | pp >>> 16)) << 22 >> 22
-    }, op.nextCombination = function(pp) {
-      var op = pp | pp - 1;
-      return op + 1 | (~op & -~op) - 1 >>> gp(pp) + 1
-    }
-  },
-  42110: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      emptyColumnHeight: () => dp,
-      loadHeatmapSchematic: () => Vp,
-      readSchematicBlocks: () => vp
+  12636: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => SD,
+      h: () => hD
     });
-    var Zp = gp(3417),
-      Tp = gp.n(Zp),
-      zp = gp(3384),
-      Op = gp(42114),
-      Dp = gp(937),
-      ap = gp(12357),
-      Bp = gp(42119);
-    const Ip = [{
-        name: "x",
-        type: "int"
-      }, {
-        name: "y",
-        type: "int"
-      }, {
-        name: "z",
-        type: "int"
-      }],
-      lp = [{
-        name: "name",
-        type: "string"
-      }, {
-        name: "startOffset",
-        type: {
-          type: "record",
-          fields: Ip
-        }
-      }, {
-        name: "dimensions",
-        type: {
-          type: "record",
-          fields: Ip
-        }
-      }, {
-        name: "chunkData",
-        type: {
-          type: "array",
-          items: {
-            type: "record",
-            fields: [...Ip, {
-              name: "rle",
-              type: "bytes"
-            }]
-          }
-        }
-      }],
-      bp = Tp().Type.forSchema({
-        type: "record",
-        fields: lp
-      }),
-      jp = Tp().Type.forSchema({
-        type: "record",
-        fields: [...lp, {
-          name: "blockData",
-          type: {
-            type: "array",
-            items: {
-              type: "record",
-              fields: [...Ip, {
-                name: "data",
-                type: "bytes"
-              }]
-            }
-          }
-        }, {
-          name: "pasteOffset",
-          type: {
-            type: "record",
-            fields: Ip
-          }
-        }]
-      }),
-      qp = 2,
-      Cp = 6,
-      ip = 16,
-      Up = 4096,
-      rp = Dp.e.dl,
-      dp = -2147483648;
-    async function Vp(pp) {
-      const op = await (0, Bp.e)(),
-        gp = await vp(new Uint8Array(await pp.arrayBuffer()), (pp => op.get(pp)));
-      return {
-        surface: gp.surface,
-        topDown: Rp(gp.columnTops)
-      }
+    var kD = FD(66),
+      sD = FD(1319),
+      UD = FD.n(sD),
+      xD = FD(12639),
+      dD = FD(4316),
+      uD = FD(4323);
+    const pD = new Map([
+      [uD.W, () => FD.e(348).then((() => FD(44235))).then((DD => DD.default))]
+    ]);
+    async function zD(DD) {
+      const JD = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pD).get(DD);
+      return JD ? JD().catch((JD => (console.error(`Failed to load achievement art for ${DD}`, JD), null))) : null
     }
-    async function vp(pp, op) {
-      var gp;
-      if (pp.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const Zp = new DataView(pp.buffer, pp.byteOffset, pp.byteLength).getUint32(0, !0);
-      if (Zp > Cp) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const Tp = (Zp >= qp ? jp : bp).decode(zp.Tl.from(pp.subarray(4)), 0).value;
-      if (!Tp) throw new Error("The file isn't a schematic.");
-      if (0 === Tp.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const Dp = null !== (gp = Tp.pasteOffset) && void 0 !== gp ? gp : {
-          x: 0,
-          y: 0,
-          z: 0
-        },
-        ap = [Dp.x, Dp.y, Dp.z].map((pp => Math.floor(pp / rp))),
-        Bp = Tp.chunkData.map((pp => ({
-          x: pp.x + ap[0],
-          y: pp.y + ap[1],
-          z: pp.z + ap[2],
-          rle: pp.rle
-        }))),
-        Ip = new Map;
-      for (const [zp, bp] of Bp.entries()) {
-        const pp = new Uint16Array(rp ** 3);
-        Op.decode(bp.rle, pp), Ip.set(`${bp.x},${bp.y},${bp.z}`, pp), zp % ip === ip - 1 && await Fp()
-      }
-      const lp = (pp, op, gp) => pp * rp * rp + op * rp + gp,
-        Up = (pp, op, gp) => {
-          var Zp, Tp;
-          const zp = Math.floor(pp / rp),
-            Op = Math.floor(op / rp),
-            Dp = Math.floor(gp / rp);
-          return null !== (Zp = null === (Tp = Ip.get(`${zp},${Op},${Dp}`)) || void 0 === Tp ? void 0 : Tp[lp(pp - zp * rp, op - Op * rp, gp - Dp * rp)]) && void 0 !== Zp ? Zp : 0
-        },
-        Vp = new Map,
-        vp = [],
-        Rp = [];
-      for (const [zp, Op] of Bp.entries()) {
-        const pp = Ip.get(`${Op.x},${Op.y},${Op.z}`),
-          gp = [Op.x * rp, Op.y * rp, Op.z * rp],
-          Zp = (op, Zp, Tp) => op < 0 || Zp < 0 || Tp < 0 || op >= rp || Zp >= rp || Tp >= rp ? Up(gp[0] + op, gp[1] + Zp, gp[2] + Tp) : pp[lp(op, Zp, Tp)],
-          Tp = `${Op.x},${Op.z}`;
-        let Dp = Vp.get(Tp);
-        void 0 === Dp && (Dp = {
-          chunkX: Op.x,
-          chunkZ: Op.z,
-          heights: new Int32Array(rp * rp).fill(dp),
-          colours: new Uint8Array(rp * rp * 3)
-        }, Vp.set(Tp, Dp));
-        for (let zp = 0; zp < rp; zp++)
-          for (let Tp = 0; Tp < rp; Tp++)
-            for (let Op = 0; Op < rp; Op++) {
-              const ap = pp[lp(zp, Tp, Op)];
-              if (0 === ap) continue;
-              const Bp = gp[0] + zp,
-                Ip = gp[1] + Tp,
-                bp = gp[2] + Op,
-                jp = op(ap);
-              if (null === jp) continue;
-              const qp = Op * rp + zp;
-              Ip > Dp.heights[qp] && (Dp.heights[qp] = Ip, Dp.colours.set(jp, 3 * qp));
-              !Sp(ap) && (Sp(Zp(zp + 1, Tp, Op)) || Sp(Zp(zp - 1, Tp, Op)) || Sp(Zp(zp, Tp + 1, Op)) || Sp(Zp(zp, Tp - 1, Op)) || Sp(Zp(zp, Tp, Op + 1)) || Sp(Zp(zp, Tp, Op - 1))) && (vp.push(Bp, Ip, bp), Rp.push(jp[0], jp[1], jp[2]))
-            }
-        zp % ip === ip - 1 && await Fp()
-      }
-      if (0 === vp.length) throw new Error("The schematic has no blocks in it.");
-      return {
-        name: Tp.name,
-        surface: {
-          positions: Int32Array.from(vp),
-          colours: Uint8Array.from(Rp),
-          count: vp.length / 3
-        },
-        columnTops: [...Vp.values()]
-      }
-    }
+    var jD = FD(1788),
+      tD = FD(2374),
+      eD = FD(1349);
+    const yD = new Map;
 
-    function Sp(pp) {
-      if (0 === pp) return !0;
-      const op = ap.k[pp];
-      return void 0 === op || op.El || op.transTex || !1 === op.solid
-    }
-
-    function Rp(pp) {
-      let op = 1 / 0,
-        gp = -1 / 0,
-        Zp = 1 / 0,
-        Tp = -1 / 0;
-      for (const {
-          chunkX: qp,
-          chunkZ: Cp,
-          heights: ip
+    function hD(DD) {
+      return zD(DD).then((JD => {
+        if (null !== JD) {
+          yD.set(DD, JD);
+          for (const DD of Object.values(JD))(0, tD.f)(DD)
         }
-        of pp) ip.forEach(((pp, zp) => {
-        if (pp === dp) return;
-        const Op = qp * rp + zp % rp,
-          Dp = Cp * rp + Math.floor(zp / rp);
-        op = Math.min(op, Op), gp = Math.max(gp, Op), Zp = Math.min(Zp, Dp), Tp = Math.max(Tp, Dp)
-      }));
-      const zp = gp - op + 1,
-        Op = Tp - Zp + 1,
-        Dp = Math.max(1, Math.ceil(zp / Up), Math.ceil(Op / Up)),
-        ap = Math.ceil(zp / Dp),
-        Bp = Math.ceil(Op / Dp),
-        Ip = document.createElement("canvas");
-      Ip.width = ap, Ip.height = Bp;
-      const lp = Ip.getContext("2d");
-      if (!lp) throw new Error("Couldn't draw the schematic from above.");
-      const bp = lp.createImageData(ap, Bp),
-        jp = new Int32Array(ap * Bp).fill(dp);
-      for (const {
-          chunkX: qp,
-          chunkZ: Cp,
-          heights: ip,
-          colours: Up
-        }
-        of pp) ip.forEach(((pp, op) => {
-        const Tp = qp * rp + op % rp,
-          zp = Cp * rp + Math.floor(op / rp),
-          Op = Math.floor((zp - Zp) / Dp) * ap + Math.floor((gp - Tp) / Dp);
-        pp === dp || pp <= jp[Op] || (jp[Op] = pp, bp.data.set(Up.subarray(3 * op, 3 * op + 3), 4 * Op), bp.data[4 * Op + 3] = 255)
-      }));
-      return lp.putImageData(bp, 0, 0), {
-        maxX: gp,
-        minZ: Zp,
-        width: ap * Dp,
-        depth: Bp * Dp,
-        canvas: Ip
-      }
-    }
-
-    function Fp() {
-      return new Promise((pp => {
-        setTimeout(pp, 0)
       }))
     }
+
+    function rD(DD) {
+      var JD;
+      const [FD, sD] = (0, kD.useState)(null);
+      return (0, kD.useEffect)((() => {
+        if (null === DD || yD.has(DD) || ! function(DD) {
+            return pD.has(DD)
+          }(DD)) return;
+        let JD = !0;
+        return zD(DD).then((FD => {
+          null !== FD && (yD.set(DD, FD), JD && sD({
+            scope: DD,
+            art: FD
+          }))
+        })), () => {
+          JD = !1
+        }
+      }), [DD]), null === DD ? null : (null === FD || void 0 === FD ? void 0 : FD.scope) === DD ? FD.art : null !== (JD = yD.get(DD)) && void 0 !== JD ? JD : null
+    }
+    const GD = 128;
+    let BD = 0;
+
+    function LD(DD) {
+      let {
+        src: JD,
+        silhouette: FD
+      } = DD;
+      const [sD] = (0, kD.useState)((() => BD++)), [UD, xD] = (0, kD.useState)(!1);
+      if (UD) return null;
+      const dD = `AchievementArtOutline${sD}${FD?"Silhouette":""}`;
+      return (0, eD.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, eD.jsxs)("filter", {
+          id: dD,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, eD.jsx)("feComponentTransfer", {
+            in: FD ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, eD.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
+            })
+          }), (0, eD.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), FD ? (0, eD.jsxs)(eD.Fragment, {
+            children: [(0, eD.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, eD.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, eD.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, eD.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, eD.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, dD), (0, eD.jsx)("image", {
+          href: JD,
+          width: GD,
+          height: GD,
+          filter: `url(#${dD})`,
+          onError: () => {
+            xD(!0)
+          }
+        })]
+      })
+    }
+    const SD = (0, kD.memo)((function(DD) {
+      let {
+        scope: JD,
+        id: FD,
+        locked: kD,
+        hidden: sD = !1,
+        lockBadge: uD = !0,
+        className: pD
+      } = DD;
+      const zD = rD(sD ? null : JD),
+        tD = zD && Object.hasOwn(zD, FD) ? zD[FD] : null,
+        yD = sD ? null : function(DD, JD) {
+          var FD, kD;
+          return null !== (FD = null === (kD = xD.f.getDefinition((0, dD.f)(DD, JD))) || void 0 === kD ? void 0 : kD.category) && void 0 !== FD ? FD : null
+        }(JD, FD);
+      return (0, eD.jsxs)("span", {
+        className: UD()("AchievementIcon", yD && `AchievementTile-${yD}`, pD, {
+          AchievementIconLocked: kD
+        }),
+        "aria-hidden": "true",
+        children: [(0, eD.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [sD && (0, eD.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== tD && (0, eD.jsx)(LD, {
+            src: tD,
+            silhouette: kD
+          }, tD)]
+        }), kD && uD && (0, eD.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, eD.jsx)(jD.e, {
+            name: "lock"
+          })
+        })]
+      })
+    }))
   },
-  42119: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  41669: (DD, JD, FD) => {
+    FD.d(JD, {
+      A: () => nD,
+      E: () => hD,
+      I: () => pD,
+      M: () => tD,
+      Q: () => eD,
+      S: () => jD,
+      W: () => ID,
+      c: () => SD,
+      f: () => fD,
+      g: () => uD,
+      k: () => GD,
+      l: () => yD,
+      n: () => qD,
+      q: () => BD,
+      t: () => LD,
+      u: () => xD,
+      x: () => rD
     });
-    var Zp = gp(42122);
-    async function Tp() {
+    var kD = FD(4323),
+      sD = FD(4316),
+      UD = FD(4941);
+
+    function xD(DD, JD) {
+      return DD(`achievements:set_${JD}`)
+    }
+    const dD = {
+      anyLobby: "achievements:countsInAnyLobby",
+      publicLobbies: "achievements:countsInPublicLobbies",
+      publicGames: "achievements:countsInPublicGames",
+      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
+      publicGameVisits: "achievements:countsInPublicGameVisits",
+      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
+      everywhere: "achievements:countsEverywhere"
+    };
+
+    function uD(DD, JD, FD) {
+      let sD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const UD = DD(dD[JD], {
+        game: xD(DD, FD),
+        minutes: kD.o
+      });
+      return null === sD ? UD : DD("achievements:countsInWithMaxPerMinute", {
+        where: UD,
+        max: sD
+      })
+    }
+
+    function pD(DD, JD, FD, UD) {
+      const dD = UD.filter((DD => {
+        var JD;
+        return (null === (JD = (0, sD.j)(DD)) || void 0 === JD ? void 0 : JD.scope) === FD
+      })).length;
+      if (FD === kD.W) return 1 === dD ? DD("achievements:toastBackfillAccountOne") : DD("achievements:toastBackfillAccountMany", {
+        count: dD.toLocaleString(JD)
+      });
+      const uD = xD(DD, FD);
+      return 1 === dD ? DD("achievements:toastBackfillOne", {
+        game: uD
+      }) : DD("achievements:toastBackfillMany", {
+        count: dD.toLocaleString(JD),
+        game: uD
+      })
+    }
+
+    function zD(DD, JD, FD) {
+      const kD = FD.amount.toLocaleString(JD);
+      return 1 === FD.amount ? DD(`achievements:reward_${FD.currency}_one`, {
+        count: kD
+      }) : DD(`achievements:reward_${FD.currency}_many`, {
+        count: kD
+      })
+    }
+
+    function jD(DD, JD, FD) {
+      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return FD <= 0 || null === (0, UD.c)(kD) ? null : DD("achievements:seasonPassXp", {
+        xp: FD.toLocaleString(JD)
+      })
+    }
+
+    function tD(DD, JD, FD, kD) {
+      const sD = jD(DD, JD, FD),
+        UD = null === sD ? [] : [sD];
+      for (const xD of kD) UD.push(zD(DD, JD, xD));
+      return UD
+    }
+
+    function eD(DD, JD, FD, kD, sD) {
+      const UD = tD(DD, JD, FD, kD);
+      if (0 === UD.length) return null;
+      const dD = 1 === UD.length ? UD[0] : DD("achievements:claimAnd", {
+        first: UD.slice(0, -1).join(", "),
+        last: UD.at(-1)
+      });
+      return null === sD ? dD : DD("achievements:toastClaimIn", {
+        what: dD,
+        game: xD(DD, sD)
+      })
+    }
+
+    function yD(DD, JD) {
+      return DD(`achievements:difficulty_${JD}`)
+    }
+
+    function hD(DD, JD) {
+      return JD.hidden ? DD("achievements:secretTitle") : JD.definition.title
+    }
+
+    function rD(DD, JD) {
+      return DD("achievements:tier", {
+        tier: `${JD.index}/${JD.count}`
+      })
+    }
+
+    function GD(DD, JD) {
+      return JD.hidden ? JD.definition.hint ? DD("achievements:secretHint", {
+        hint: JD.definition.hint
+      }) : "" : JD.definition.description
+    }
+
+    function BD(DD, JD) {
+      return null !== JD.unlockedAt || JD.hidden || null === JD.progressLimit ? null : DD(`achievements:progressLimit_${JD.progressLimit}`)
+    }
+
+    function LD(DD, JD, FD) {
+      const kD = DD(`achievements:rarity_${FD.tier}`);
+      if (FD.percent > 0 && FD.percent < .1) return DD("achievements:rarityUnderTenth", {
+        tier: kD
+      });
+      const sD = FD.percent < 1 ? 1 : 0;
+      return DD("achievements:rarityLine", {
+        tier: kD,
+        percent: (Math.floor(FD.percent * 10 ** sD) / 10 ** sD).toLocaleString(JD, {
+          maximumFractionDigits: sD
+        })
+      })
+    }
+
+    function SD(DD, JD) {
+      return new Date(1e3 * JD).toLocaleDateString(DD, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function fD(DD, JD) {
+      return new Date(JD).toLocaleDateString(DD, {
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+      })
+    }
+
+    function nD(DD, JD, FD) {
+      return DD(`achievements:timeLeft_${FD.unit}`, {
+        count: FD.count.toLocaleString(JD)
+      })
+    }
+
+    function qD(DD, JD, FD) {
+      return DD("achievements:endsIn", {
+        time: nD(DD, JD, FD)
+      })
+    }
+
+    function ID(DD, JD, FD) {
+      return DD("achievements:levelProgress", {
+        value: FD.xpIntoLevel.toLocaleString(JD),
+        target: FD.xpForNextLevel.toLocaleString(JD),
+        next: (FD.level + 1).toLocaleString(JD)
+      })
+    }
+  },
+  41656: (DD, JD, FD) => {
+    const kD = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, FD(1447).e)(kD)
+  },
+  41681: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => fD,
+      h: () => hD,
+      i: () => nD
+    });
+    var kD = FD(66),
+      sD = FD(2149),
+      UD = FD.n(sD),
+      xD = FD(708),
+      dD = FD(723),
+      uD = FD(2522),
+      pD = FD(1927),
+      zD = FD(2165),
+      jD = FD(2160),
+      tD = FD(1385);
+    const eD = new(UD())({
+        ttl: 6e4,
+        max: 100
+      }),
+      yD = new Set;
+
+    function hD() {
+      eD.clear();
+      for (const DD of yD) DD()
+    }
+
+    function rD(DD) {
+      var JD, FD, kD;
+      return `${null!==(JD=DD.playerUrlId)&&void 0!==JD?JD:""}|${null!==(FD=DD.playerLowerCaseName)&&void 0!==FD?FD:""}|${null!==(kD=DD.achScope)&&void 0!==kD?kD:""}|${!0===DD.achAll}`
+    }
+    const GD = new Set([420, 435]),
+      BD = new WeakSet;
+    const LD = 1500;
+
+    function SD(DD, JD) {
+      const FD = rD(JD),
+        kD = eD.get(FD);
+      if ((null === kD || void 0 === kD ? void 0 : kD.userContext) === DD) return kD.response;
+      const sD = async function(DD, JD) {
+        try {
+          return await DD()
+        } catch (kD) {
+          var FD;
+          if (!(kD instanceof xD.c) || 429 !== kD.httpCode) throw kD;
+          if (await (0, dD.I)((0, zD.e)(Math.max(LD, null !== (FD = kD.retryAfterMs) && void 0 !== FD ? FD : 0))), !JD()) throw BD.add(kD), kD;
+          return DD()
+        }
+      }((() => pD.b.makeSocialApiRequest("/social/get-player-achievements", DD, JD)), (() => {
+        var DD;
+        return (null === (DD = eD.get(FD)) || void 0 === DD ? void 0 : DD.response) === sD
+      })).then((DD => function(DD) {
+        var JD, FD;
+        return null === DD.achView ? DD : {
+          ...DD,
+          achReleasedScopes: null !== (JD = DD.achReleasedScopes) && void 0 !== JD ? JD : [],
+          achOwnAll: null !== (FD = DD.achOwnAll) && void 0 !== FD ? FD : null
+        }
+      }(DD)));
+      return eD.set(FD, {
+        userContext: DD,
+        response: sD
+      }), sD.catch((DD => {
+        var JD;
+        ! function(DD) {
+          DD instanceof xD.c && GD.has(DD.httpCode) || DD instanceof Error && BD.has(DD) || (0, uD.reportClientError)("uncaught", DD, `achievements_${(0,jD.j)(DD)}`)
+        }(DD), (null === (JD = eD.get(FD)) || void 0 === JD ? void 0 : JD.response) === sD && eD.delete(FD)
+      })), sD
+    }
+
+    function fD(DD) {
+      return DD.urlId ? {
+        playerUrlId: DD.urlId
+      } : {
+        playerLowerCaseName: DD.name.toLowerCase()
+      }
+    }
+
+    function nD(DD) {
       const {
-        averageColors: pp
-      } = await gp.e(10).then((() => gp(38640)));
-      return new Zp.c(pp)
+        userContext: JD,
+        isUserContextUpdating: FD
+      } = (0, tD.b)(), sD = null === DD || void 0 === DD ? void 0 : DD.playerUrlId, UD = null === DD || void 0 === DD ? void 0 : DD.playerLowerCaseName, xD = null === DD || void 0 === DD ? void 0 : DD.achScope, dD = null === DD || void 0 === DD ? void 0 : DD.achAll, uD = DD && rD(DD), [pD, zD] = (0, kD.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [jD, eD] = (0, kD.useState)(0);
+      return (0, kD.useEffect)((() => {
+        const DD = () => {
+          eD((DD => DD + 1))
+        };
+        return yD.add(DD), () => {
+          yD.delete(DD)
+        }
+      }), []), (0, kD.useEffect)((() => {
+        if (null === uD || FD) return;
+        let DD = !0;
+        return zD((DD => DD.key === uD && DD.userContext === JD && "loaded" === DD.state.status ? DD : {
+          key: uD,
+          userContext: JD,
+          state: {
+            status: "loading"
+          }
+        })), SD(JD, {
+          playerUrlId: sD,
+          playerLowerCaseName: UD,
+          achScope: xD,
+          achAll: dD
+        }).then((FD => {
+          DD && zD({
+            key: uD,
+            userContext: JD,
+            state: {
+              status: "loaded",
+              response: FD
+            }
+          })
+        })).catch((FD => {
+          console.error("Failed to load player achievements", FD), DD && zD({
+            key: uD,
+            userContext: JD,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          DD = !1
+        }
+      }), [uD, FD, JD, jD]), pD.key === uD ? pD.state : {
+        status: "loading"
+      }
     }
-  },
-  42122: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      e: () => Op
-    });
-    var Zp = gp(12357);
-    const Tp = {
-        Water: [63, 118, 228],
-        Lava: [232, 110, 30]
-      },
-      zp = [150, 150, 150],
-      Op = -2147483648;
-    class Dp {
-      constructor(pp) {
-        this.averages = pp, this.byId = new Map
-      }
-      get(pp) {
-        var op, gp, Op, Dp, ap;
-        const Bp = this.byId.get(pp);
-        if (void 0 !== Bp) return Bp;
-        const Ip = null !== (op = null === (gp = Zp.k[pp]) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : "",
-          lp = Ip.split("|")[0],
-          bp = null !== (Op = this.averages[Ip]) && void 0 !== Op ? Op : this.averages[lp],
-          jp = null !== (Dp = null !== (ap = null === bp || void 0 === bp ? void 0 : bp[0]) && void 0 !== ap ? ap : Tp[lp]) && void 0 !== Dp ? Dp : 0 === (null === bp || void 0 === bp ? void 0 : bp.length) ? null : zp;
-        return this.byId.set(pp, jp), jp
-      }
-      getDrawnIds() {
-        const pp = new Uint8Array(65536);
-        for (let op = 1; op < 65536; op++) void 0 !== Zp.k[op] && null !== this.get(op) && (pp[op] = 1);
-        return pp
-      }
-      drawPixel(pp, op, gp, Zp, Tp, zp) {
-        const Dp = function(pp, op, gp) {
-            const Zp = pp - op + (pp - gp);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * Zp))
-          }(Zp, Tp === Op ? Zp : Tp, zp === Op ? Zp : zp),
-          ap = this.get(gp);
-        pp[op] = ap[0] * Dp, pp[op + 1] = ap[1] * Dp, pp[op + 2] = ap[2] * Dp, pp[op + 3] = 255
-      }
-    }
-  },
-  12488: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      g: () => zp
-    });
-    var Zp = gp(12404);
-    const Tp = "Air",
-      zp = Object.freeze(new Zp.g(Tp, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

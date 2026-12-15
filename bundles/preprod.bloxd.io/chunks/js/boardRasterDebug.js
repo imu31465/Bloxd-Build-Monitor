@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  7306: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      c: () => ap,
-      g: () => bp,
-      h: () => Op,
-      l: () => jp,
-      p: () => qp
+  7420: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => dD,
+      d: () => uD,
+      h: () => tD,
+      i: () => xD,
+      l: () => eD,
+      n: () => yD
     });
-    var Zp = gp(1817),
-      Tp = gp(7312);
-    const zp = "skyblock_hub";
+    var kD = FD(1725),
+      sD = FD(7423);
+    const UD = "skyblock_hub";
 
-    function Op() {
-      var pp;
-      const op = (0, Zp.b)();
-      return op.gameNameWithVariation !== zp || null === op.websocketUrl ? null : `${op.websocketUrl} ${null!==(pp=op.lobbyName)&&void 0!==pp?pp:""}`
+    function xD() {
+      var DD;
+      const JD = (0, kD.d)();
+      return JD.gameNameWithVariation !== UD || null === JD.websocketUrl ? null : `${JD.websocketUrl} ${null!==(DD=JD.lobbyName)&&void 0!==DD?DD:""}`
     }
-    const Dp = new Map([
+    const dD = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      ap = "other",
-      Bp = new Map;
-    let Ip = null,
-      lp = new Map;
+      uD = "other",
+      pD = new Map;
+    let zD = null,
+      jD = new Map;
 
-    function bp() {
-      Bp.clear(), Ip = null
+    function tD() {
+      pD.clear(), zD = null
     }
 
-    function jp(pp, op, gp, Zp) {
-      var zp, bp;
-      const jp = Op();
-      if (null === jp) return;
-      jp !== Ip && (Bp.clear(), Ip = jp);
-      const qp = (0, Tp.k)(pp, {}),
-        Cp = "string" === typeof qp.opts ? qp.opts : null,
-        ip = "string" === typeof qp.top ? qp.top : null,
-        Up = JSON.stringify(null !== (zp = qp.around) && void 0 !== zp ? zp : null),
-        rp = function(pp) {
-          var op;
-          const gp = null === (op = (0, Tp.k)(pp, null)) || void 0 === op ? void 0 : op.leaderboard;
-          return "string" === typeof gp ? gp : ""
-        }(Cp),
-        dp = null !== (bp = Dp.get(rp)) && void 0 !== bp ? bp : ap;
-      let Vp = lp.get(dp);
-      void 0 === Vp && (Vp = {
+    function eD(DD, JD, FD, kD) {
+      var UD, tD;
+      const eD = xD();
+      if (null === eD) return;
+      eD !== zD && (pD.clear(), zD = eD);
+      const yD = (0, sD.n)(DD, {}),
+        hD = "string" === typeof yD.opts ? yD.opts : null,
+        rD = "string" === typeof yD.top ? yD.top : null,
+        GD = JSON.stringify(null !== (UD = yD.around) && void 0 !== UD ? UD : null),
+        BD = function(DD) {
+          var JD;
+          const FD = null === (JD = (0, sD.n)(DD, null)) || void 0 === JD ? void 0 : JD.leaderboard;
+          return "string" === typeof FD ? FD : ""
+        }(hD),
+        LD = null !== (tD = dD.get(BD)) && void 0 !== tD ? tD : uD;
+      let SD = jD.get(LD);
+      void 0 === SD && (SD = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, lp.set(dp, Vp)), Vp.rasters++, Vp.pixels += op * gp, Vp.ms += Zp;
-      const vp = Bp.get(rp);
-      void 0 === vp ? Vp.first++ : vp.text === pp ? Vp.same++ : vp.top !== ip ? Vp.top++ : vp.around !== Up ? Vp.around++ : Vp.opts++, Bp.set(rp, {
-        text: pp,
-        top: ip,
-        around: Up
+      }, jD.set(LD, SD)), SD.rasters++, SD.pixels += JD * FD, SD.ms += kD;
+      const fD = pD.get(BD);
+      void 0 === fD ? SD.first++ : fD.text === DD ? SD.same++ : fD.top !== rD ? SD.top++ : fD.around !== GD ? SD.around++ : SD.opts++, pD.set(BD, {
+        text: DD,
+        top: rD,
+        around: GD
       })
     }
 
-    function qp() {
-      const pp = lp;
-      return lp = new Map, pp
+    function yD() {
+      const DD = jD;
+      return jD = new Map, DD
     }
   },
-  7301: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      startBoardRasterDebug: () => Cp
+  7411: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      startBoardRasterDebug: () => hD
     });
-    var Zp = gp(7306);
-    const Tp = 6e4,
-      zp = 5,
-      Op = [...Zp.b.values(), Zp.c];
-    var Dp = gp(1735);
-    const ap = 1e3,
-      Bp = [];
-    let Ip = 0,
-      lp = 0,
-      bp = 0,
-      jp = 0,
-      qp = !1;
+    var kD = FD(7420);
+    const sD = 6e4,
+      UD = 5,
+      xD = [...kD.b.values(), kD.d];
+    var dD = FD(1633);
+    const uD = 1e3,
+      pD = [];
+    let zD = 0,
+      jD = 0,
+      tD = 0,
+      eD = 0,
+      yD = !1;
 
-    function Cp() {
-      (0, Dp.p)() && (0, Dp.u)((() => {
-        Up(), rp()
-      })), jp = Date.now(), document.addEventListener("visibilitychange", (() => {
-        qp ||= document.hidden
-      })), setInterval(ip, ap)
+    function hD() {
+      (0, dD.q)() && (0, dD.v)((() => {
+        GD(), BD()
+      })), eD = Date.now(), document.addEventListener("visibilitychange", (() => {
+        yD ||= document.hidden
+      })), setInterval(rD, uD)
     }
 
-    function ip() {
-      const pp = Date.now(),
-        op = Math.max(0, pp - jp);
-      jp = pp;
-      const gp = qp || document.hidden;
-      if (qp = document.hidden, null === (0, Zp.h)()) return Up(), void(0, Zp.g)();
-      lp += op, gp && (bp += op), lp >= Tp && Up()
+    function rD() {
+      const DD = Date.now(),
+        JD = Math.max(0, DD - eD);
+      eD = DD;
+      const FD = yD || document.hidden;
+      if (yD = document.hidden, null === (0, kD.i)()) return GD(), void(0, kD.h)();
+      jD += JD, FD && (tD += JD), jD >= sD && GD()
     }
 
-    function Up() {
-      const pp = (0, Zp.p)();
-      if (0 === pp.size && (0 === lp || bp >= lp)) return lp = 0, void(bp = 0);
-      const op = function(pp) {
+    function GD() {
+      const DD = (0, kD.n)();
+      if (0 === DD.size && (0 === jD || tD >= jD)) return jD = 0, void(tD = 0);
+      const JD = function(DD) {
         let {
-          minute: op,
-          hubMs: gp,
-          hiddenMs: Zp,
-          counts: Tp
-        } = pp;
-        const zp = [`boards v1 min=${op} hubS=${Math.round(gp/1e3)} hidS=${Math.round(Zp/1e3)}`];
-        for (const Dp of Op) {
-          const pp = Tp.get(Dp);
-          if (void 0 === pp || 0 === pp.rasters) continue;
-          const op = (pp.pixels / 1e6).toFixed(1);
-          zp.push(`${Dp}=${pp.rasters}/${pp.first}/${pp.same}/${pp.top}/${pp.around}/${pp.opts}/${op}/${Math.round(pp.ms)}`)
+          minute: JD,
+          hubMs: FD,
+          hiddenMs: kD,
+          counts: sD
+        } = DD;
+        const UD = [`boards v1 min=${JD} hubS=${Math.round(FD/1e3)} hidS=${Math.round(kD/1e3)}`];
+        for (const dD of xD) {
+          const DD = sD.get(dD);
+          if (void 0 === DD || 0 === DD.rasters) continue;
+          const JD = (DD.pixels / 1e6).toFixed(1);
+          UD.push(`${dD}=${DD.rasters}/${DD.first}/${DD.same}/${DD.top}/${DD.around}/${DD.opts}/${JD}/${Math.round(DD.ms)}`)
         }
-        return 1 === zp.length && zp.push("none"), zp.join(" ")
+        return 1 === UD.length && UD.push("none"), UD.join(" ")
       }({
-        minute: Ip,
-        hubMs: lp,
-        hiddenMs: bp,
-        counts: pp
+        minute: zD,
+        hubMs: jD,
+        hiddenMs: tD,
+        counts: DD
       });
-      Ip++, lp = 0, bp = 0, (0, Dp.p)() ? (Bp.push(op), Bp.length >= zp && rp()) : (0, Dp.l)("boards", op)
+      zD++, jD = 0, tD = 0, (0, dD.q)() ? (pD.push(JD), pD.length >= UD && BD()) : (0, dD.h)("boards", JD)
     }
 
-    function rp() {
-      for (const pp of Bp.splice(0))(0, Dp.l)("boards", pp)
+    function BD() {
+      for (const DD of pD.splice(0))(0, dD.h)("boards", DD)
     }
   },
-  7312: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Cp,
-      e: () => qp,
-      i: () => bp,
-      k: () => Ip,
-      m: () => lp
+  7423: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => hD,
+      g: () => yD,
+      j: () => tD,
+      n: () => zD,
+      r: () => jD
     });
-    var Zp = gp(3944),
-      Tp = gp(441);
-    const zp = 1024,
-      Op = 1536,
-      Dp = 2 * Zp.j + 1,
-      ap = new Intl.NumberFormat("en", {
+    var kD = FD(3853),
+      sD = FD(424);
+    const UD = 1024,
+      xD = 1536,
+      dD = 2 * kD.j + 1,
+      uD = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Bp = 1.5;
+      pD = 1.5;
 
-    function Ip(pp, op, gp) {
-      if ("string" !== typeof pp) return op;
+    function zD(DD, JD, FD) {
+      if ("string" !== typeof DD) return JD;
       try {
-        const gp = JSON.parse(pp);
-        return gp && "object" === typeof gp ? gp : op
-      } catch (Zp) {
-        return void 0 !== gp && console.error(`Couldn't parse ${gp}`, Zp), op
+        const FD = JSON.parse(DD);
+        return FD && "object" === typeof FD ? FD : JD
+      } catch (kD) {
+        return void 0 !== FD && console.error(`Couldn't parse ${FD}`, kD), JD
       }
     }
 
-    function lp(pp) {
-      return Ip(pp, null, "a leaderboard's rows")
+    function jD(DD) {
+      return zD(DD, null, "a leaderboard's rows")
     }
 
-    function bp(pp, op) {
-      var gp, Zp;
-      return null !== op && void 0 !== op ? op : {
-        status: null !== (gp = pp.status) && void 0 !== gp ? gp : "loading",
-        entries: null !== (Zp = pp.entries) && void 0 !== Zp ? Zp : []
+    function tD(DD, JD) {
+      var FD, kD;
+      return null !== JD && void 0 !== JD ? JD : {
+        status: null !== (FD = DD.status) && void 0 !== FD ? FD : "loading",
+        entries: null !== (kD = DD.entries) && void 0 !== kD ? kD : []
       }
     }
 
-    function jp(pp, op) {
-      return "number" === typeof pp && Number.isFinite(pp) && pp > 0 ? pp : op
+    function eD(DD, JD) {
+      return "number" === typeof DD && Number.isFinite(DD) && DD > 0 ? DD : JD
     }
 
-    function qp(pp, op) {
-      const gp = jp(pp.size, 1);
-      let Zp = jp(pp.width, jp(2.5 * gp, 2.5)),
-        Tp = jp(pp.height, jp(3.75 * gp, 3.75));
-      Number.isFinite(zp * Tp / Zp) && Number.isFinite(Op * Zp / Tp) || (Zp = 2.5, Tp = 3.75);
-      const Dp = Tp / Zp,
-        ap = Math.max(1, Math.min(zp, op / Dp));
+    function yD(DD, JD) {
+      const FD = eD(DD.size, 1);
+      let kD = eD(DD.width, eD(2.5 * FD, 2.5)),
+        sD = eD(DD.height, eD(3.75 * FD, 3.75));
+      Number.isFinite(UD * sD / kD) && Number.isFinite(xD * kD / sD) || (kD = 2.5, sD = 3.75);
+      const dD = sD / kD,
+        uD = Math.max(1, Math.min(UD, JD / dD));
       return {
-        width: Zp,
-        height: Tp,
-        layoutWidth: Math.max(zp, Op / Dp),
-        layoutHeight: Math.max(Op, zp * Dp),
-        pixelWidth: Math.round(ap),
-        pixelHeight: Math.round(Math.max(1, Math.min(op, ap * Dp)))
+        width: kD,
+        height: sD,
+        layoutWidth: Math.max(UD, xD / dD),
+        layoutHeight: Math.max(xD, UD * dD),
+        pixelWidth: Math.round(uD),
+        pixelHeight: Math.round(Math.max(1, Math.min(JD, uD * dD)))
       }
     }
 
-    function Cp(pp, op, gp, Op, Ip, lp) {
-      pp.setTransform(1, 0, 0, 1, 0, 0), pp.fillStyle = Tp.E.defaultNameTagBackground, pp.fillRect(0, 0, op, gp), pp.scale(op / Op.layoutWidth, gp / Op.layoutHeight), pp.translate((Op.layoutWidth - zp) / 2, 0),
-        function(pp, op, gp, zp) {
-          var Op, Ip, lp, bp;
+    function hD(DD, JD, FD, xD, zD, jD) {
+      DD.setTransform(1, 0, 0, 1, 0, 0), DD.fillStyle = sD.F.defaultNameTagBackground, DD.fillRect(0, 0, JD, FD), DD.scale(JD / xD.layoutWidth, FD / xD.layoutHeight), DD.translate((xD.layoutWidth - UD) / 2, 0),
+        function(DD, JD, FD, UD) {
+          var xD, zD, jD, tD;
           const {
-            top: jp,
-            around: qp,
-            showPlayerText: Cp,
-            localPlayerDbId: rp
-          } = gp, {
-            whiteUiText: dp,
-            grayUiText: Vp,
-            yellowUiText: vp
-          } = Tp.E;
-          pp.textBaseline = "middle";
-          const Sp = function(op, gp, Zp, Tp, zp, Op) {
-              let Dp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              pp.font = `bold ${Tp}px 'Jetbrains Mono', monospace`, pp.fillStyle = zp, pp.textAlign = Dp;
-              let ap = op.replace(/[\r\n\t]/g, " ");
-              if (pp.measureText(ap).width > Op) {
-                for (; ap.length > 0 && pp.measureText(`${ap}\u2026`).width > Op;) ap = ap.slice(0, -1);
-                ap += "\u2026"
+            top: eD,
+            around: yD,
+            showPlayerText: hD,
+            localPlayerDbId: BD
+          } = FD, {
+            whiteUiText: LD,
+            grayUiText: SD,
+            yellowUiText: fD
+          } = sD.F;
+          DD.textBaseline = "middle";
+          const nD = function(JD, FD, kD, sD, UD, xD) {
+              let dD = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              DD.font = `bold ${sD}px 'Jetbrains Mono', monospace`, DD.fillStyle = UD, DD.textAlign = dD;
+              let uD = JD.replace(/[\r\n\t]/g, " ");
+              if (DD.measureText(uD).width > xD) {
+                for (; uD.length > 0 && DD.measureText(`${uD}\u2026`).width > xD;) uD = uD.slice(0, -1);
+                uD += "\u2026"
               }
-              pp.fillText(ap, gp, Zp)
+              DD.fillText(uD, FD, kD)
             },
-            Rp = op => {
-              pp.fillStyle = dp, pp.globalAlpha = .15, pp.fillRect(24, op, 976, 2), pp.globalAlpha = 1
+            qD = JD => {
+              DD.fillStyle = LD, DD.globalAlpha = .15, DD.fillRect(24, JD, 976, 2), DD.globalAlpha = 1
             },
-            Fp = null === rp ? null : (0, Tp.sc)(rp),
-            Ap = pp => null !== Fp && pp.playerHash === Fp,
-            yp = ip(jp.entries, Zp.m),
-            sp = "ready" === jp.status && yp.length > 0,
-            Jp = null === qp ? [] : ip(qp.entries, Dp),
-            Lp = yp.some(Ap),
-            kp = null === qp ? null : function(pp) {
-              const op = pp;
-              if (!op || !Number.isFinite(op.rank) || !Number.isFinite(op.tied) || !Number.isFinite(op.total)) return null;
-              return op
-            }(qp.standing),
-            Mp = Jp.find(Ap),
-            np = yp.find(Ap),
-            Xp = null === kp || void 0 === Mp ? null : {
-              value: Mp.value,
-              rank: kp.rank
+            ID = null === BD ? null : (0, sD.Dc)(BD),
+            cD = DD => null !== ID && DD.playerHash === ID,
+            CD = rD(eD.entries, kD.k),
+            ZD = "ready" === eD.status && CD.length > 0,
+            VD = null === yD ? [] : rD(yD.entries, dD),
+            bD = CD.some(cD),
+            TD = null === yD ? null : function(DD) {
+              const JD = DD;
+              if (!JD || !Number.isFinite(JD.rank) || !Number.isFinite(JD.tied) || !Number.isFinite(JD.total)) return null;
+              return JD
+            }(yD.standing),
+            iD = VD.find(cD),
+            mD = CD.find(cD),
+            KD = null === TD || void 0 === iD ? null : {
+              value: iD.value,
+              rank: TD.rank
             },
-            mp = Up(yp, void 0 === np || np.value === (null === Xp || void 0 === Xp ? void 0 : Xp.value) ? Xp : null),
-            Wp = Up(Jp, Xp),
-            cp = (pp, op) => {
-              const gp = pp.findIndex(Ap);
-              return gp >= 0 ? op[gp] : null
+            ED = GD(CD, void 0 === mD || mD.value === (null === KD || void 0 === KD ? void 0 : KD.value) ? KD : null),
+            YD = GD(VD, KD),
+            MD = (DD, JD) => {
+              const FD = DD.findIndex(cD);
+              return FD >= 0 ? JD[FD] : null
             },
-            Gp = null !== (Op = null !== (Ip = null === kp || void 0 === kp ? void 0 : kp.rank) && void 0 !== Ip ? Ip : cp(Jp, Wp)) && void 0 !== Op ? Op : cp(yp, mp);
-          pp.font = "bold 34px 'Jetbrains Mono', monospace";
-          const wp = [...sp ? mp : [], ...Lp ? [] : Wp],
-            Pp = Math.min(280, Math.max(0, ...wp.map((op => pp.measureText(ap.format(op)).width)))),
-            Hp = Pp <= 80,
-            Yp = Hp ? 80 : 32 + Pp,
-            xp = Hp ? 148 : Yp + 28,
-            Qp = 660 - xp;
-          Sp(`TOP ${Zp.m}  /  ALL TIME`, 24, 52, 28, Vp, 976), Sp(Cp ? String(null !== (lp = op.title) && void 0 !== lp ? lp : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, dp, 976), Sp("RANK", 32, 174, 28, Vp, xp - 40), Sp("PLAYER", xp, 174, 28, Vp, Qp), Sp(Cp ? String(null !== (bp = op.scoreLabel) && void 0 !== bp ? bp : "Score").slice(0, 24) : "Score", 992, 174, 28, Vp, 304, "right"), Rp(202);
-          const Ep = (zp - 232) / (Zp.m + Bp + Dp),
-            hp = 208 + Zp.m * Ep,
-            tp = hp + Bp * Ep,
-            ep = (op, gp, Zp, Tp) => {
-              const zp = Ap(op);
-              pp.fillStyle = zp ? vp : dp, pp.globalAlpha = zp ? .15 : Tp ? .035 : 0, pp.fillRect(24, Zp - Ep / 2 + 1, 976, Ep - 2), pp.globalAlpha = 1;
-              const Op = zp ? vp : dp;
-              Sp(ap.format(gp), Yp, Zp, 34, Op, Hp ? 80 : Pp, Hp ? "center" : "right"), Sp(Cp ? String(op.name).slice(0, 64) : "Player", xp, Zp, 34, Op, Qp);
-              const Dp = ap.format(op.value);
-              Sp(pp.measureText(Dp).width > 304 ? op.value.toExponential(6) : Dp, 992, Zp, 34, Op, 304, "right")
+            ND = null !== (xD = null !== (zD = null === TD || void 0 === TD ? void 0 : TD.rank) && void 0 !== zD ? zD : MD(VD, YD)) && void 0 !== xD ? xD : MD(CD, ED);
+          DD.font = "bold 34px 'Jetbrains Mono', monospace";
+          const aD = [...ZD ? ED : [], ...bD ? [] : YD],
+            RD = Math.min(280, Math.max(0, ...aD.map((JD => DD.measureText(uD.format(JD)).width)))),
+            HD = RD <= 80,
+            oD = HD ? 80 : 32 + RD,
+            gD = HD ? 148 : oD + 28,
+            vD = 660 - gD;
+          nD(`TOP ${kD.k}  /  ALL TIME`, 24, 52, 28, SD, 976), nD(hD ? String(null !== (jD = JD.title) && void 0 !== jD ? jD : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, LD, 976), nD("RANK", 32, 174, 28, SD, gD - 40), nD("PLAYER", gD, 174, 28, SD, vD), nD(hD ? String(null !== (tD = JD.scoreLabel) && void 0 !== tD ? tD : "Score").slice(0, 24) : "Score", 992, 174, 28, SD, 304, "right"), qD(202);
+          const PD = (UD - 232) / (kD.k + pD + dD),
+            lD = 208 + kD.k * PD,
+            OD = lD + pD * PD,
+            QD = (JD, FD, kD, sD) => {
+              const UD = cD(JD);
+              DD.fillStyle = UD ? fD : LD, DD.globalAlpha = UD ? .15 : sD ? .035 : 0, DD.fillRect(24, kD - PD / 2 + 1, 976, PD - 2), DD.globalAlpha = 1;
+              const xD = UD ? fD : LD;
+              nD(uD.format(FD), oD, kD, 34, xD, HD ? 80 : RD, HD ? "center" : "right"), nD(hD ? String(JD.name).slice(0, 64) : "Player", gD, kD, 34, xD, vD);
+              const dD = uD.format(JD.value);
+              nD(DD.measureText(dD).width > 304 ? JD.value.toExponential(6) : dD, 992, kD, 34, xD, 304, "right")
             };
-          if (sp)
-            for (const [Zp, Tp] of yp.entries()) ep(Tp, mp[Zp], 208 + (Zp + .5) * Ep, Zp % 2 === 0);
+          if (ZD)
+            for (const [kD, sD] of CD.entries()) QD(sD, ED[kD], 208 + (kD + .5) * PD, kD % 2 === 0);
           else {
-            const pp = "error" === jp.status,
-              op = pp ? "Couldn't load leaderboard" : "ready" === jp.status ? "No scores yet" : "Loading leaderboard\u2026",
-              gp = pp ? "Trying again shortly" : "ready" === jp.status ? "Be the first on the board!" : "Fetching the top players",
-              Zp = (208 + hp) / 2;
-            Sp(op, 512, Zp - 28, 40, pp ? Tp.E.redUiText : dp, 960, "center"), Sp(gp, 512, Zp + 27, 30, Vp, 960, "center")
+            const DD = "error" === eD.status,
+              JD = DD ? "Couldn't load leaderboard" : "ready" === eD.status ? "No scores yet" : "Loading leaderboard\u2026",
+              FD = DD ? "Trying again shortly" : "ready" === eD.status ? "Be the first on the board!" : "Fetching the top players",
+              kD = (208 + lD) / 2;
+            nD(JD, 512, kD - 28, 40, DD ? sD.F.redUiText : LD, 960, "center"), nD(FD, 512, kD + 27, 30, SD, 960, "center")
           }
-          const fp = hp + Bp * Ep / 2;
-          if (null === Gp) Rp(fp);
+          const XD = lD + pD * PD / 2;
+          if (null === ND) qD(XD);
           else {
-            const op = null === kp ? 0 : kp.tied - 1,
-              gp = `YOUR RANK #${ap.format(Gp)}${null===kp?"":` of ${ap.format(kp.total)}`}`;
-            pp.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Zp = Math.max(20, Math.min(36, Math.floor(34560 / pp.measureText(gp).width)));
-            Sp(gp, 512, fp - (op > 0 ? 15 : 0), Zp, vp, 960, "center"), op > 0 && Sp(`Tied with ${ap.format(op)} other${1===op?"":"s"}`, 512, fp + 24, 24, Vp, 960, "center")
+            const JD = null === TD ? 0 : TD.tied - 1,
+              FD = `YOUR RANK #${uD.format(ND)}${null===TD?"":` of ${uD.format(TD.total)}`}`;
+            DD.font = "bold 36px 'Jetbrains Mono', monospace";
+            const kD = Math.max(20, Math.min(36, Math.floor(34560 / DD.measureText(FD).width)));
+            nD(FD, 512, XD - (JD > 0 ? 15 : 0), kD, fD, 960, "center"), JD > 0 && nD(`Tied with ${uD.format(JD)} other${1===JD?"":"s"}`, 512, XD + 24, 24, SD, 960, "center")
           }
-          if (null === qp) return;
-          const Kp = tp + Dp * Ep / 2;
-          if (Lp) Sp(`You're in the top ${Zp.m}!`, 512, Kp, 40, vp, 960, "center");
-          else if (0 === Jp.length) Sp("You're not on this board yet", 512, Kp, 34, Vp, 960, "center");
+          if (null === yD) return;
+          const wD = OD + dD * PD / 2;
+          if (bD) nD(`You're in the top ${kD.k}!`, 512, wD, 40, fD, 960, "center");
+          else if (0 === VD.length) nD("You're not on this board yet", 512, wD, 34, SD, 960, "center");
           else
-            for (const [Zp, Tp] of Jp.entries()) ep(Tp, Wp[Zp], tp + (Zp + .5) * Ep, Zp % 2 === 0)
-        }(pp, Ip, lp, Op.layoutHeight)
+            for (const [kD, sD] of VD.entries()) QD(sD, YD[kD], OD + (kD + .5) * PD, kD % 2 === 0)
+        }(DD, zD, jD, xD.layoutHeight)
     }
 
-    function ip(pp, op) {
-      return Array.isArray(pp) ? pp.slice(0, op).filter((pp => pp && Number.isFinite(pp.rank) && Number.isFinite(pp.value))) : []
+    function rD(DD, JD) {
+      return Array.isArray(DD) ? DD.slice(0, JD).filter((DD => DD && Number.isFinite(DD.rank) && Number.isFinite(DD.value))) : []
     }
 
-    function Up(pp, op) {
-      const gp = [];
-      let Zp = !1;
-      return pp.forEach(((Tp, zp) => {
-        if (null !== op && Tp.value === op.value) return void gp.push(op.rank);
-        const Op = zp > 0 && Tp.value === pp[zp - 1].value;
-        Op || (Zp = 0 === zp && 1 !== Tp.rank), gp.push(Op && !Zp ? gp[zp - 1] : Tp.rank)
-      })), gp
+    function GD(DD, JD) {
+      const FD = [];
+      let kD = !1;
+      return DD.forEach(((sD, UD) => {
+        if (null !== JD && sD.value === JD.value) return void FD.push(JD.rank);
+        const xD = UD > 0 && sD.value === DD[UD - 1].value;
+        xD || (kD = 0 === UD && 1 !== sD.rank), FD.push(xD && !kD ? FD[UD - 1] : sD.rank)
+      })), FD
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

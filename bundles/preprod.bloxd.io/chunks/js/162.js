@@ -1,1429 +1,1193 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  9174: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      d: () => ap
-    });
-    var Zp = gp(4861),
-      Tp = gp(4031),
-      zp = gp(5030),
-      Op = gp(1620);
+    9281: (DD, JD, FD) => {
+      FD.d(JD, {
+        A: () => hD,
+        D: () => TD,
+        c: () => ED,
+        f: () => pD,
+        j: () => tD,
+        l: () => CD,
+        m: () => RD,
+        p: () => GD,
+        t: () => jD,
+        x: () => uD
+      });
+      var kD = FD(9217),
+        sD = FD(9289);
+      const UD = {
+          sendMessage: 1,
+          broadcastMessage: 0,
+          sendFlyingMiddleMessage: 1,
+          sendTopRightHelper: 2
+        },
+        xD = new Set(["giveItem", "applyEffect"]);
 
-    function Dp(pp) {
-      let {
-        item: op
-      } = pp;
-      if ("giftVoucher" === op.kind) {
-        const pp = (0, Zp.e)(op.pack);
-        return null === pp ? null : (0, Op.jsx)("img", {
-          className: "MetaInventoryItemArtPicture",
-          src: pp,
-          alt: "",
-          draggable: !1
-        })
+      function dD(DD) {
+        return DD.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
-      const gp = function(pp) {
-        switch (pp.kind) {
-          case "xpBoost":
-            return {
-              kind: "xpBoost", multiplier: pp.multiplier
+
+      function uD(DD, JD) {
+        const FD = [];
+        let kD = 0,
+          sD = null,
+          UD = JD;
+        for (let xD = JD; xD < DD.length; xD++) {
+          const JD = DD[xD];
+          if (null !== sD) "\\" === JD ? xD++ : JD === sD && (sD = null);
+          else if ('"' === JD || "'" === JD || "`" === JD) sD = JD;
+          else if ("([{".includes(JD)) kD++;
+          else if (")]}".includes(JD)) {
+            if (0 === kD) return FD.push(DD.slice(UD, xD).trim()), FD;
+            kD--
+          } else "," === JD && 0 === kD && (FD.push(DD.slice(UD, xD).trim()), UD = xD + 1)
+        }
+        return null
+      }
+
+      function pD(DD, JD) {
+        var FD, kD, sD, UD;
+        const xD = null !== (FD = null !== (kD = null === (sD = /^\[\s*(.*?)\s*\]$/.exec(null !== DD && void 0 !== DD ? DD : "")) || void 0 === sD ? void 0 : sD[1]) && void 0 !== kD ? kD : DD) && void 0 !== FD ? FD : "",
+          dD = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(xD);
+        return null !== dD ? dD[2] : null !== (UD = JD.get(xD)) && void 0 !== UD ? UD : null
+      }
+
+      function zD(DD) {
+        const JD = /\bapi\.\w+\s*\(/.exec(DD);
+        return null === JD ? null : uD(DD, JD.index + JD[0].length)
+      }
+
+      function jD(DD, JD, FD, kD) {
+        var sD, UD;
+        const xD = null === (sD = zD(JD)) || void 0 === sD ? void 0 : sD[0];
+        if (void 0 === DD || void 0 === xD) return !1;
+        if (DD.replace(/\s+/g, "") === xD.replace(/\s+/g, "")) return !0;
+        const dD = null === (UD = kD.callbacks.find((DD => {
+            let {
+              name: JD
+            } = DD;
+            return JD === FD
+          }))) || void 0 === UD ? void 0 : UD.params,
+          uD = (null !== dD && void 0 !== dD ? dD : []).filter((DD => null !== DD && /player|id$|^p$/i.test(DD)));
+        return void 0 !== dD && 1 === uD.length
+      }
+
+      function tD(DD, JD, FD) {
+        let zD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === DD || null === JD || null === FD || void 0 === FD || DD.length > kD.u || /\breplace\b/i.test(JD)) return null;
+        const tD = new Set(FD.callbacks.map((DD => {
+            let {
+              name: JD
+            } = DD;
+            return JD
+          }))),
+          eD = [...JD.matchAll(sD.g)].map((DD => {
+            let [JD] = DD;
+            return JD
+          })).filter((DD => tD.has(DD)));
+        if (1 !== new Set(eD).size) return null;
+        const yD = eD[0],
+          hD = HD(FD.constants);
+        for (const kD of DD.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var rD;
+          const JD = kD[1],
+            tD = uD(DD, kD.index + kD[0].length);
+          if (null === tD) continue;
+          const eD = Object.hasOwn(UD, JD) ? UD[JD] : void 0;
+          if (void 0 !== eD) {
+            var GD;
+            const DD = pD(tD[eD], hD),
+              kD = null === DD ? void 0 : (null !== (GD = FD.messages) && void 0 !== GD ? GD : []).find((FD => {
+                var kD;
+                const UD = void 0 === FD.line || null === (kD = /\bapi\.(\w+)/.exec(FD.line)) || void 0 === kD ? void 0 : kD[1];
+                return (0, sD.k)(FD.where) === yD && !FD.text.includes("\u2026") && dD(FD.text) === dD(DD) && (void 0 === UD || UD === JD)
+              }));
+            var BD;
+            if (void 0 !== kD) return {
+              where: kD.where,
+              line: null !== (BD = kD.line) && void 0 !== BD ? BD : null,
+              text: kD.text
             };
-          case "gameGold":
-            return {
-              kind: "gameCurrency", currency: pp.currency, amount: pp.amount
-            };
-          default:
-            return null
+            continue
+          }
+          if (!xD.has(JD)) continue;
+          const fD = tD.flatMap((DD => {
+              const JD = pD(DD, hD);
+              return null === JD ? [] : [JD]
+            })),
+            nD = 0 === fD.length ? void 0 : (null !== (rD = FD.calls) && void 0 !== rD ? rD : []).find((DD => DD.name === JD && (0, sD.k)(DD.where) === yD && DD.strings.join("\n") === fD.join("\n") && (void 0 === DD.line || jD(tD[0], DD.line, yD, FD)) && (zD || void 0 === DD.line || SD(tD, DD.line, hD, !0))));
+          var LD;
+          if (void 0 !== nD) return {
+            where: nD.where,
+            line: null !== (LD = nD.line) && void 0 !== LD ? LD : null,
+            text: nD.strings.join(", ")
+          }
         }
-      }(op);
-      return null === gp ? null : (0, Op.jsx)(zp.c, {
-        reward: gp
-      })
-    }
+        return null
+      }
+      const eD = /^\s*api\.\w+\s*\(/,
+        yD = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-    function ap(pp, op) {
-      switch (pp.kind) {
-        case "giftVoucher":
-          return {
-            title: (0, Tp.k)(pp.pack), detail: op("metaInventory:voucherDetail")
-          };
-        case "xpBoost":
-          return {
-            title: op("metaInventory:xpBoostTitle", {
-              multiplier: pp.multiplier
-            }), detail: op("metaInventory:xpBoostDetail", {
-              minutes: pp.minutes
-            })
-          };
-        case "gameGold":
-          return {
-            title: op(`metaInventory:goldTitle_${pp.currency}`, {
-              amount: pp.amount
-            }), detail: op(`metaInventory:goldArrives_${pp.currency}`)
-          }
-      }
-    }
-  },
-  9190: (pp, op, gp) => {
-    function Zp(pp) {
-      switch (pp.kind) {
-        case "giftVoucher":
-          return `voucher:${pp.pack}`;
-        case "xpBoost":
-          return `boost:${pp.multiplier}:${pp.minutes}`;
-        case "gameGold":
-          return `gold:${pp.currency}:${pp.amount}`
-      }
-    }
-
-    function Tp(pp) {
-      const op = new Map;
-      for (const Tp of pp) {
-        var gp;
-        const pp = Zp(Tp);
-        op.set(pp, [...null !== (gp = op.get(pp)) && void 0 !== gp ? gp : [], Tp])
-      }
-      return [...op.entries()].map((pp => {
-        let [op, gp] = pp;
-        return {
-          key: op,
-          items: [...gp].sort(((pp, op) => {
-            var gp, Zp;
-            return (null !== (gp = pp.expiresAt) && void 0 !== gp ? gp : 1 / 0) - (null !== (Zp = op.expiresAt) && void 0 !== Zp ? Zp : 1 / 0) || pp.createdAt - op.createdAt
-          }))
+      function hD(DD, JD, FD) {
+        if (null === DD || DD.length > kD.u) return null;
+        const sD = DD.split("\n"),
+          UD = [],
+          xD = [];
+        let dD = "";
+        for (const kD of sD) {
+          const DD = rD(kD) && !BD(dD) ? tD(kD, JD, FD) : null;
+          null !== DD && LD(kD, DD, FD) ? UD.push({
+            line: kD.trim(),
+            done: DD
+          }) : xD.push(kD), "" === kD.trim() || /^\s*\/\//.test(kD) || (dD = kD)
         }
-      }))
-    }
-    gp.d(op, {
-      c: () => Tp
-    })
-  },
-  41107: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Go
-    });
-    var Zp = gp(64),
-      Tp = gp(2030),
-      zp = gp(441),
-      Op = gp(804),
-      Dp = gp(2126),
-      ap = gp(1597),
-      Bp = gp(2056),
-      Ip = gp(2011),
-      lp = gp(5352);
-    const bp = {
-      retries: 2,
-      minTimeout: 2e3
-    };
-    var jp = gp(1432),
-      qp = gp(2123),
-      Cp = gp(1437),
-      ip = gp(2552),
-      Up = gp(1521),
-      rp = gp(421),
-      dp = gp(4415),
-      Vp = gp(6261),
-      vp = gp(1962),
-      Sp = gp(1954),
-      Rp = gp(2023),
-      Fp = gp(4764),
-      Ap = gp(4796),
-      yp = gp(9170),
-      sp = gp(4036),
-      Jp = gp(1396),
-      Lp = gp.n(Jp),
-      kp = gp(1875),
-      Mp = gp(1607),
-      np = gp(1620);
-
-    function Xp(pp) {
-      let {
-        icon: op,
-        label: gp,
-        value: Zp,
-        tone: Tp
-      } = pp;
-      return (0, np.jsxs)(Mp.b, {
-        level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${Tp}`,
-        children: [(0, np.jsx)(kp.e, {
-          name: op,
-          className: "PlayerProfileStatIcon"
-        }), (0, np.jsxs)("div", {
-          className: "PlayerProfileStatText",
-          children: [(0, np.jsx)("div", {
-            className: "PlayerProfileStatLabel SmallTextLight",
-            children: gp
-          }), (0, np.jsx)("div", {
-            className: "PlayerProfileStatValue",
-            children: Zp
-          })]
-        })]
-      })
-    }
-    var mp = gp(37959),
-      Wp = gp(6605);
-    var cp = gp(5319),
-      Gp = gp(1847),
-      wp = gp(6675),
-      Pp = gp(6682),
-      Hp = gp(6671);
-
-    function Yp(pp, op, gp) {
-      const Zp = [];
-      for (let Tp = gp - (0, Wp.s)(gp); Tp + Wp.c > op; Tp -= Wp.c) {
-        const zp = [];
-        for (let Zp = Tp; Zp < Tp + Wp.c; Zp++) zp.push(Zp < op || Zp > gp ? null : {
-          day: Zp,
-          played: pp.has(Zp)
-        });
-        Zp.push({
-          start: Tp,
-          days: zp
-        })
+        const uD = xD.join("\n").trim(),
+          pD = uD.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          zD = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(pD);
+        return 0 !== UD.length && zD ? {
+          code: uD,
+          leftOut: UD
+        } : null
       }
-      return Zp
-    }
-    const xp = {
-      anyone: "homePage:profileVisibilityAnyone",
-      friends: "homePage:profileVisibilityFriends",
-      self: "homePage:profileVisibilitySelf"
-    };
 
-    function Qp(pp) {
-      return pp instanceof HTMLElement && void 0 !== pp.dataset.day ? {
-        element: pp,
-        day: Number(pp.dataset.day)
-      } : null
-    }
-    const Ep = (0, Zp.memo)((function(pp) {
-        var op, gp, Tp, Op;
-        let {
-          playDays: Dp,
-          hidden: ap,
-          extraPlayedDay: Bp,
-          visibility: Ip,
-          onVisibilityChange: lp,
-          userContext: bp,
-          ownStreak: jp,
-          streakSaveWaitMs: qp,
-          lastInGameDays: Cp,
-          onStreakSaved: ip
-        } = pp;
-        const {
-          t: rp,
-          selectedLanguage: dp
-        } = (0, Up.D)(), [Vp, vp] = (0, Zp.useState)("last12Months"), [Sp, Rp] = (0, Zp.useState)(null), [Fp, Ap] = (0, Zp.useState)(null), {
-          played: yp,
-          lastDay: sp
-        } = (0, Zp.useMemo)((() => {
-          const pp = new Set((0, Wp.p)(Dp));
-          return null !== Bp && pp.add(Bp), {
-            played: pp,
-            lastDay: Math.max((0, Wp.o)(), ...pp)
+      function rD(DD) {
+        const JD = eD.exec(DD);
+        if (null === JD) return !1;
+        const FD = GD(DD, JD[0].length);
+        return null !== FD && /^\s*;?\s*(?:\/\/.*)?$/.test(DD.slice(FD + 1))
+      }
+
+      function GD(DD, JD) {
+        let FD = 0,
+          kD = null;
+        for (let sD = JD; sD < DD.length; sD++) {
+          const JD = DD[sD];
+          if (null !== kD) "\\" === JD ? sD++ : JD === kD && (kD = null);
+          else if ('"' === JD || "'" === JD || "`" === JD) kD = JD;
+          else if ("([{".includes(JD)) FD++;
+          else if (")]}".includes(JD)) {
+            if (0 === FD) return sD;
+            FD--
           }
-        }), [Dp, Bp]), Jp = (0, Zp.useMemo)((() => new Set(null === jp || void 0 === jp ? void 0 : jp.savedPlayDays)), [null === jp || void 0 === jp ? void 0 : jp.savedPlayDays]), kp = (0, Zp.useMemo)((() => new Set(null === jp || void 0 === jp ? void 0 : jp.frozenPlayDays)), [null === jp || void 0 === jp ? void 0 : jp.frozenPlayDays]), Xp = null !== (op = null === jp || void 0 === jp ? void 0 : jp.streakSavePrice) && void 0 !== op ? op : null, mp = null !== (gp = null === jp || void 0 === jp ? void 0 : jp.streakFreezePrice) && void 0 !== gp ? gp : null, Ep = null !== Xp, hp = (0, Zp.useMemo)((() => {
-          if (!Ep) return null;
-          const pp = function(pp, op) {
-            let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let Zp = op - 1; Zp >= op - gp; Zp--)
-              if (!pp.has(Zp)) return pp.has(Zp - 1) ? Zp : null;
-            return null
-          }(new Set((0, Wp.p)(Dp)), sp);
-          return null !== pp && null !== Cp && pp >= Cp.first && pp <= Cp.last ? null : pp
-        }), [Ep, Dp, sp, Cp]), tp = null !== hp || null !== mp, [ep, fp] = (0, Zp.useState)(0), Kp = (0, Zp.useMemo)((() => {
-          var pp;
-          const op = null === Cp ? null : null !== (pp = Cp.endedAt) && void 0 !== pp ? pp : Date.now(),
-            gp = Math.max(Date.now() + qp, null === op ? 0 : op + 3e5);
-          return gp > Date.now() ? gp : null
-        }), [qp, Cp, Dp, ep]);
-        (0, Zp.useEffect)((() => {
-          if (null === Kp || !tp) return;
-          const pp = setTimeout((() => {
-            ip().finally((() => {
-              fp((pp => pp + 1))
-            }))
-          }), Kp - Date.now());
-          return () => {
-            clearTimeout(pp)
-          }
-        }), [Kp, tp, ip]);
-        const Np = (0, Zp.useCallback)(((pp, op) => {
-            Ap(null === pp ? null : {
-              refusal: pp,
-              day: op
-            })
-          }), []),
-          [po, oo] = (0, Zp.useState)(null),
-          go = null === Fp || null === hp || Fp.day !== hp && "dayChanged" !== Fp.refusal || "inGame" === Fp.refusal && null === Kp ? null : Fp.refusal,
-          Zo = (0, Wp.u)(sp),
-          {
-            weeks: To,
-            daysPlayed: zo,
-            streak: Oo
-          } = (0, Zp.useMemo)((() => {
-            const {
-              first: pp,
-              last: op
-            } = (0, Wp.k)(Vp, sp);
-            let gp = 0;
-            for (const Zp of yp) Zp >= pp && Zp <= op && !kp.has(Zp) && gp++;
-            return {
-              weeks: Yp(yp, pp, op),
-              daysPlayed: gp,
-              streak: (0, Wp.h)(yp, sp)
+        }
+        return null
+      }
+
+      function BD(DD) {
+        const JD = DD.replace(/\/\/.*$/, "").trim();
+        return yD.test(JD) && !/[{;]$/.test(JD)
+      }
+
+      function LD(DD, JD, FD) {
+        var kD, sD;
+        if (!xD.has(null !== (kD = YD(DD)) && void 0 !== kD ? kD : "") || null === JD.line) return !0;
+        const UD = zD(DD),
+          dD = HD(null !== (sD = null === FD || void 0 === FD ? void 0 : FD.constants) && void 0 !== sD ? sD : []);
+        return null !== UD && SD(UD, JD.line, dD)
+      }
+
+      function SD(DD, JD, FD) {
+        var kD, sD;
+        let UD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const xD = zD(JD);
+        if (null === xD) return !1;
+        const dD = null !== (kD = fD[null !== (sD = YD(JD)) && void 0 !== sD ? sD : ""]) && void 0 !== kD ? kD : [],
+          uD = DD => {
+            var JD;
+            return null !== (JD = pD(DD, FD)) && void 0 !== JD ? JD : DD.replace(/\s+/g, "").replace(/'/g, '"')
+          };
+        for (let zD = 1; zD < Math.max(DD.length, xD.length); zD++) {
+          var jD, tD;
+          const JD = null !== (jD = DD[zD]) && void 0 !== jD ? jD : dD[zD],
+            kD = null !== (tD = xD[zD]) && void 0 !== tD ? tD : dD[zD];
+          if (void 0 === JD || void 0 === kD) return !1;
+          if ((!UD || null === pD(JD, FD)) && uD(JD) !== uD(kD)) return !1
+        }
+        return !0
+      }
+      const fD = {
+          giveItem: [void 0, void 0, "1"]
+        },
+        nD = {
+          giveItem: 1,
+          applyEffect: 1
+        },
+        qD = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        ID = /`([^`\n]+)`/g,
+        cD = 1e3;
+
+      function CD(DD, JD) {
+        if (null === JD || void 0 === JD || DD.length > cD || !DD.includes("api.")) return null;
+        const FD = new Set([...DD.matchAll(sD.g)].map((DD => {
+          let [JD] = DD;
+          return JD
+        })));
+        if (FD.size > 1 || 0 === FD.size && !qD.test(DD)) return null;
+        const kD = 1 === FD.size ? [...FD][0] : "onPlayerJoin",
+          UD = HD(JD.constants);
+        for (const [, zD] of DD.matchAll(ID))
+          for (const DD of zD.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var xD;
+            const FD = DD[1],
+              jD = Object.hasOwn(nD, FD) ? nD[FD] : void 0,
+              tD = void 0 === jD ? null : uD(zD, DD.index + DD[0].length),
+              eD = null === tD || void 0 === jD ? null : pD(tD[jD], UD);
+            if (null === eD) continue;
+            const yD = (null !== (xD = JD.calls) && void 0 !== xD ? xD : []).find((DD => {
+              var JD;
+              return DD.name === FD && (0, sD.k)(DD.where) === kD && (null === (JD = DD.strings[0]) || void 0 === JD ? void 0 : JD.trim().toLowerCase()) === eD.trim().toLowerCase()
+            }));
+            var dD;
+            if (void 0 !== yD) return {
+              where: yD.where,
+              line: null !== (dD = yD.line) && void 0 !== dD ? dD : null,
+              text: yD.strings[0]
             }
-          }), [yp, sp, Vp, kp]),
-          Do = (0, Zp.useMemo)((() => {
-            const pp = [{
-              value: "last12Months",
-              label: rp("homePage:profileDaysPlayedLast12Months")
-            }];
-            for (let op = Zo; op >= Wp.e; op--) pp.push({
-              value: String(op),
-              label: String(op)
-            });
-            return pp
-          }), [Zo, rp]),
-          ao = (0, Zp.useMemo)((() => new Intl.DateTimeFormat(dp.code, {
-            month: "short",
-            timeZone: "UTC"
-          })), [dp.code]),
-          Bo = (0, Zp.useMemo)((() => Wp.x.map((pp => ({
-            value: pp,
-            label: rp(xp[pp])
-          })))), [rp]),
-          Io = (0, Zp.useCallback)((pp => {
-            if ("mouse" !== pp.pointerType) return;
-            const op = Qp(pp.target),
-              gp = pp.target === pp.currentTarget || pp.target instanceof HTMLElement && pp.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === op && gp || Rp(op)
-          }), []),
-          bo = (0, Zp.useCallback)((pp => {
-            "mouse" === pp.pointerType && Rp(null)
-          }), []),
-          jo = (0, Zp.useCallback)((pp => {
-            Rp(Qp(pp.target))
-          }), []),
-          qo = (0, Zp.useCallback)((() => {
-            Rp(null)
-          }), []);
-        return (0, np.jsxs)(Mp.b, {
-          level: 3,
-          className: "PlayerProfilePlayGraph",
-          children: [ap && (0, np.jsxs)(np.Fragment, {
-            children: [(0, np.jsx)("div", {
-              className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: rp("homePage:profileDaysPlayed")
-            }), (0, np.jsx)("div", {
-              className: "PlayerProfilePlayGraphHidden",
-              children: rp("homePage:profileDaysPlayedHidden")
-            })]
-          }), !ap && (0, np.jsxs)(np.Fragment, {
-            children: [(0, np.jsxs)("div", {
-              className: "PlayerProfilePlayGraphHeader",
-              children: [(0, np.jsx)("div", {
-                className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === zo ? rp("homePage:profileDaysPlayedCountOne") : rp("homePage:profileDaysPlayedCount", {
-                  count: zo.toLocaleString(dp.code)
-                })
-              }), Oo > 0 && (0, np.jsx)("div", {
-                className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: rp("homePage:profileDaysPlayedStreak", {
-                  count: Oo.toLocaleString(dp.code)
-                })
-              }), (null !== Xp || null !== mp) && (0, np.jsxs)("div", {
-                className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== hp && null !== Xp && (0, np.jsx)(Pp.d, {
-                  day: hp,
-                  today: sp,
-                  played: yp,
-                  price: Xp,
-                  disabled: null !== Kp,
-                  userContext: bp,
-                  onSaved: ip,
-                  onError: Np
-                }), null !== mp && (0, np.jsx)(Hp.e, {
-                  held: null !== (Tp = null === jp || void 0 === jp ? void 0 : jp.streakFreezes) && void 0 !== Tp ? Tp : 0,
-                  price: mp,
-                  disabled: null !== Kp,
-                  userContext: bp,
-                  onBought: ip,
-                  onError: oo
-                })]
-              }), (0, np.jsxs)("div", {
-                className: "PlayerProfilePlayGraphControls",
-                children: [(0, np.jsx)(cp.d, {
-                  options: Do,
-                  value: null !== (Op = Do.find((pp => pp.value === String(Vp)))) && void 0 !== Op ? Op : Do[0],
-                  onChange: pp => {
-                    Rp(null), vp("last12Months" === pp.value ? "last12Months" : Number(pp.value))
-                  },
-                  compact: !0,
-                  keyboard: !0
-                }), null !== Ip && (0, np.jsx)(cp.d, {
-                  options: Bo,
-                  value: Ip,
-                  label: rp("homePage:profileVisibility"),
-                  onChange: pp => {
-                    pp.value !== Ip && lp(pp.value)
-                  },
-                  compact: !0,
-                  keyboard: !0
-                })]
-              })]
-            }), (0, np.jsx)("div", {
-              className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: Io,
-              onPointerLeave: bo,
-              onClick: jo,
-              children: To.map((pp => {
-                let {
-                  start: op,
-                  days: gp
-                } = pp;
-                const Zp = function(pp) {
-                  for (const op of pp)
-                    if (null !== op && 1 === new Date(op.day * zp.l).getUTCDate()) return op.day;
-                  return null
-                }(gp);
-                return (0, np.jsxs)("div", {
-                  className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, np.jsx)("div", {
-                    className: "PlayerProfilePlayGraphMonth",
-                    children: null === Zp ? null : ao.format(Zp * zp.l)
-                  }), gp.map(((pp, op) => (0, np.jsx)("div", {
-                    className: Lp()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === pp || void 0 === pp ? void 0 : pp.played,
-                      PlayerProfilePlayGraphSaved: null !== pp && Jp.has(pp.day),
-                      PlayerProfilePlayGraphFrozen: null !== pp && kp.has(pp.day),
-                      PlayerProfilePlayGraphOutside: null === pp,
-                      PlayerProfilePlayGraphShown: null !== pp && pp.day === (null === Sp || void 0 === Sp ? void 0 : Sp.day)
-                    }),
-                    "data-day": null === pp ? void 0 : pp.day
-                  }, op)))]
-                }, op)
-              }))
-            }), null !== Sp && (0, np.jsx)(Gp.g, {
-              reference: Sp.element,
-              placement: "top",
-              className: "",
-              onPressOutside: qo,
-              children: kp.has(Sp.day) ? rp("streakSave:frozenDay", {
-                day: (0, wp.b)(dp.code, Sp.day)
-              }) : Jp.has(Sp.day) ? rp("streakSave:savedDay", {
-                day: (0, wp.b)(dp.code, Sp.day)
-              }) : (0, wp.b)(dp.code, Sp.day)
-            }), null !== go && (0, np.jsx)(Pp.f, {
-              refusal: go
-            }), null === go && null !== po && (0, np.jsx)(Pp.f, {
-              refusal: po
-            }), null === go && null === po && tp && null !== Kp && (0, np.jsx)(Pp.g, {})]
-          })]
-        })
-      })),
-      hp = {
-        teamRaceChampion: {
-          nameKey: "homePage:profileTagTeamRaceChampion",
-          descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
-          grantedBy: "event",
-          rarity: "legendary",
-          maxHolders: 10
-        },
-        teamRaceTop10: {
-          nameKey: "homePage:profileTagTeamRaceTop10",
-          descriptionKey: "homePage:profileTagTeamRaceTop10Description",
-          grantedBy: "event",
-          rarity: "epic",
-          maxHolders: 10
-        },
-        topGifter: {
-          nameKey: "homePage:profileTagTopGifter",
-          descriptionKey: "homePage:profileTagTopGifterDescription",
-          grantedBy: "event",
-          rarity: "legendary",
-          maxHolders: 10
-        },
-        featuredCreator: {
-          nameKey: "homePage:profileTagFeaturedCreator",
-          descriptionKey: "homePage:profileTagFeaturedCreatorDescription",
-          grantedBy: "staff",
-          rarity: "rare"
-        },
-        valuableBugReport: {
-          nameKey: "homePage:profileTagValuableBugReport",
-          descriptionKey: "homePage:profileTagValuableBugReportDescription",
-          grantedBy: "staff",
-          rarity: "epic",
-          onePerAccount: !0
-        }
-      },
-      tp = (Object.keys(hp), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
-
-    function ep(pp) {
-      if ("string" !== typeof pp) return null;
-      const op = pp.indexOf(":"),
-        gp = pp.slice(0, op),
-        Zp = pp.slice(op + 1);
-      return op <= 0 || ! function(pp) {
-        return "string" === typeof pp && Object.prototype.hasOwnProperty.call(hp, pp)
-      }(gp) || ! function(pp) {
-        return "string" === typeof pp && tp.test(pp)
-      }(Zp) ? null : {
-        family: gp,
-        month: Zp
+          }
+        return null
       }
-    }
+      const ZD = 4,
+        VD = 2,
+        bD = 50;
 
-    function fp(pp) {
-      return null !== ep(pp)
-    }
-
-    function Kp(pp) {
-      return hp[ep(pp).family]
-    }
-
-    function Np(pp) {
-      const [op, gp] = pp.split("-").map(Number);
-      return Date.UTC(op, gp - 1, 1)
-    }
-    var po = gp(1840),
-      oo = gp(4838);
-    const go = {
-      rare: "PlayerProfileTagRare",
-      epic: "PlayerProfileTagEpic",
-      legendary: "PlayerProfileTagLegendary"
-    };
-
-    function Zo() {
-      const {
-        t: pp,
-        selectedLanguage: op
-      } = (0, Up.D)(), gp = (0, Zp.useMemo)((() => new Intl.DateTimeFormat(op.code, {
-        month: "short",
-        year: "numeric",
-        timeZone: "UTC"
-      })), [op.code]);
-      return op => {
-        const {
-          month: Zp
-        } = ep(op);
-        return pp(Kp(op).nameKey, {
-          month: gp.format(Np(Zp))
-        })
+      function TD(DD) {
+        var JD, FD;
+        if (null === DD || void 0 === DD) return null;
+        const kD = (null !== (JD = DD.calls) && void 0 !== JD ? JD : []).flatMap((DD => {
+            let {
+              name: JD,
+              strings: FD,
+              where: kD
+            } = DD;
+            return "onPlayerJoin" !== (0, sD.k)(kD) || void 0 === FD[0] ? [] : "giveItem" === JD ? [FD[0]] : "applyEffect" === JD ? [`the ${FD[0]} effect`] : []
+          })),
+          UD = (null !== (FD = DD.messages) && void 0 !== FD ? FD : []).filter((DD => {
+            let {
+              where: JD
+            } = DD;
+            return "onPlayerJoin" === (0, sD.k)(JD)
+          })).slice(0, VD).map((DD => {
+            let {
+              text: JD
+            } = DD;
+            return JSON.stringify(JD.length > bD ? `${JD.slice(0,bD-1).trimEnd()}\u2026` : JD)
+          })),
+          xD = [...new Set(kD)].slice(0, ZD),
+          dD = [...0 === xD.length ? [] : [`gives ${iD(xD)}`], ...0 === UD.length ? [] : [`says ${iD(UD)}`]];
+        return 0 === dD.length ? null : dD.join(", and ")
       }
-    }
 
-    function To(pp) {
-      var op;
-      let {
-        profileTags: gp
-      } = pp;
-      const {
-        t: Zp
-      } = (0, Up.D)(), Tp = Zo(), zp = null !== (op = null === gp || void 0 === gp ? void 0 : gp.tags.filter(fp)) && void 0 !== op ? op : [];
-      return gp && 0 !== zp.length ? (0, np.jsxs)("div", {
-        className: "PlayerProfileTags",
-        children: [(0, np.jsx)("div", {
-          className: "PlayerProfileTagsTitle SmallTextBold",
-          children: Zp("homePage:profileTagsTitle")
-        }), (0, np.jsx)("div", {
-          className: "PlayerProfileTagsList",
-          children: zp.map((pp => {
-            const op = Tp(pp);
-            return (0, np.jsx)("button", {
-              type: "button",
-              className: Lp()("PlayerProfileTag", go[Kp(pp).rarity]),
-              onClick: () => {
-                var op;
-                po.NotificationProvider.showCustomPopup({
-                  body: (0, np.jsx)(Oo, {
-                    tag: pp,
-                    holders: gp.holders[pp],
-                    detail: null === (op = gp.details) || void 0 === op ? void 0 : op[pp]
-                  }),
-                  middleScreenPopupClassName: "PlayerProfileTagPopup"
-                })
-              },
-              children: op
-            }, pp)
-          }))
-        })]
-      }) : null
-    }
-    const zo = {
-      sun: {
-        team: "homePage:profileTagDetailTeamSun",
-        won: "homePage:profileTagDetailTeamSunWon",
-        lost: "homePage:profileTagDetailTeamSunLost"
-      },
-      moon: {
-        team: "homePage:profileTagDetailTeamMoon",
-        won: "homePage:profileTagDetailTeamMoonWon",
-        lost: "homePage:profileTagDetailTeamMoonLost"
+      function iD(DD) {
+        var JD;
+        return DD.length <= 1 ? null !== (JD = DD[0]) && void 0 !== JD ? JD : "" : `${DD.slice(0,-1).join(", ")} and ${DD[DD.length-1]}`
       }
-    };
+      const mD = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-    function Oo(pp) {
-      let {
-        tag: op,
-        holders: gp,
-        detail: Zp
-      } = pp;
-      const {
-        t: Tp
-      } = (0, Up.D)(), zp = Zo(), {
-        rarity: Op,
-        descriptionKey: Dp
-      } = Kp(op), ap = function(pp) {
-        const {
-          t: op
-        } = (0, Up.D)();
-        if (!pp) return null;
-        const gp = [];
-        void 0 !== pp.place && gp.push(op("homePage:profileTagDetailPlace", {
-          place: pp.place
-        }));
-        const Zp = void 0 !== pp.team ? zo[pp.team] : void 0;
-        return Zp && (gp.push(op(Zp.team)), void 0 !== pp.teamWon && gp.push(op(pp.teamWon ? Zp.won : Zp.lost))), gp.length > 0 ? gp.join(" \xb7 ") : null
-      }(Zp);
-      let Bp = null;
-      return 1 === gp ? Bp = Tp("homePage:profileTagOnlyHolder") : void 0 !== gp && (Bp = Tp("homePage:profileTagHolders", {
-        count: gp
-      })), (0, np.jsxs)("div", {
-        className: Lp()("PlayerProfileTagDetail", go[Op]),
-        children: [(0, np.jsx)(oo.c, {
-          tier: Op,
-          className: "PlayerProfileTagDetailRarity"
-        }), (0, np.jsx)("div", {
-          className: "PlayerProfileTagDetailName",
-          children: zp(op)
-        }), (0, np.jsx)("div", {
-          className: "PlayerProfileTagDetailDescription",
-          children: Tp(Dp)
-        }), null !== ap && (0, np.jsx)("div", {
-          className: "PlayerProfileTagDetailHolder",
-          children: ap
-        }), null !== Bp && (0, np.jsx)("div", {
-          className: "PlayerProfileTagDetailHolders",
-          children: Bp
-        })]
-      })
-    }
-    const Do = ["playDays", "timePlayed", "matchesPlayed"],
-      ao = Wp.x;
-    var Bo = gp(41109),
-      Io = gp(4904),
-      bo = gp(1655);
-    const jo = {
-      playDays: "homePage:profileDaysPlayed",
-      timePlayed: "homePage:profileTimePlayed",
-      matchesPlayed: "homePage:profileMatchesPlayed"
-    };
+      function KD(DD) {
+        return new Set(DD.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((DD => "" === DD || mD.has(DD) ? [] : /^(?:minutes?|mins?)$/.test(DD) ? ["min"] : /^(?:seconds?|secs?)$/.test(DD) ? ["sec"] : [DD.length > 3 && DD.endsWith("s") && !DD.endsWith("ss") ? DD.slice(0, -1) : DD])))
+      }
 
-    function qo(pp) {
-      let {
-        privacy: op,
-        setVisibility: gp
-      } = pp;
-      const {
-        t: Tp
-      } = (0, Up.D)(), zp = (0, Bo.e)(op), Op = (0, Zp.useMemo)((() => ao.map((pp => ({
-        value: pp,
-        label: Tp(xp[pp])
-      })))), [Tp]);
-      return (0, np.jsxs)("div", {
-        className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, np.jsx)(bo.b, {
-          children: Tp("homePage:profilePrivacy")
-        }), (0, np.jsx)("div", {
-          className: "PlayerProfilePrivacySections",
-          children: Do.map((pp => {
-            var op;
-            return (0, np.jsxs)("div", {
-              className: "PlayerProfilePrivacySection",
-              children: [(0, np.jsx)("div", {
-                className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-                children: Tp(jo[pp])
-              }), (0, np.jsx)(Io.d, {
-                options: Op,
-                value: null !== (op = null === zp || void 0 === zp ? void 0 : zp[pp]) && void 0 !== op ? op : null,
-                onChange: op => {
-                  gp(pp, op)
-                },
-                ariaLabel: Tp(jo[pp])
-              })]
-            }, pp)
-          }))
-        })]
-      })
-    }
+      function ED(DD, JD) {
+        let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const kD = KD(DD),
+          sD = KD(JD);
+        return kD.size >= 2 && kD.size >= FD * sD.size && [...kD].every((DD => sD.has(DD)))
+      }
 
-    function Co(pp) {
-      let {
-        privacy: op,
-        setVisibility: gp
-      } = pp;
-      const {
-        t: Tp
-      } = (0, Up.D)(), zp = (0, Zp.useMemo)((() => new Bo.d), []);
-      (0, Zp.useEffect)((() => {
-        zp.set(op)
-      }), [zp, op]);
-      const Op = (0, Zp.useRef)(gp);
-      Op.current = gp;
-      const Dp = (0, Zp.useRef)(null);
-      return (0, Zp.useEffect)((() => () => {
-        var pp;
-        null === (pp = Dp.current) || void 0 === pp || pp.tearDownNotification()
-      }), []), (0, np.jsxs)(Mp.b, {
-        as: "button",
-        level: 3,
-        surface: "control",
-        type: "button",
-        className: "PlayerProfilePrivacyRow",
-        onClick: () => {
-          var pp;
-          null === (pp = Dp.current) || void 0 === pp || pp.tearDownNotification(), Dp.current = po.NotificationProvider.showCustomPopup({
-            body: (0, np.jsx)(qo, {
-              privacy: zp,
-              setVisibility: (pp, op) => {
-                Op.current(pp, op)
-              }
-            })
+      function YD(DD) {
+        var JD, FD;
+        return void 0 === DD ? null : null !== (JD = null === (FD = /\bapi\.(\w+)/.exec(DD)) || void 0 === FD ? void 0 : FD[1]) && void 0 !== JD ? JD : null
+      }
+      const MD = .7,
+        ND = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        aD = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function RD(DD, JD, FD, xD, zD) {
+        var jD, eD;
+        if (null === DD || null === JD || null === zD || void 0 === zD || DD.length > kD.u) return null;
+        const yD = (null !== (jD = zD.messages) && void 0 !== jD ? jD : []).filter((DD => !DD.text.includes("\u2026"))),
+          hD = HD(zD.constants),
+          rD = [];
+        for (const kD of DD.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const JD = kD[1],
+            FD = Object.hasOwn(UD, JD) ? UD[JD] : void 0,
+            sD = void 0 === FD ? null : uD(DD, kD.index + kD[0].length),
+            xD = null === sD || void 0 === FD ? null : pD(sD[FD], hD);
+          null !== xD && rD.push({
+            name: JD,
+            text: xD
           })
-        },
-        children: [(0, np.jsx)("span", {
-          className: "PlayerProfilePrivacyRowIcon",
-          children: (0, np.jsx)(kp.e, {
-            name: "lock"
-          })
-        }), (0, np.jsxs)("span", {
-          className: "PlayerProfilePrivacyRowText",
-          children: [(0, np.jsx)("span", {
-            className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: Tp("homePage:profilePrivacy")
-          }), (0, np.jsx)("span", {
-            className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: Tp("homePage:profilePrivacyRowSubtitle")
-          })]
-        }), (0, np.jsx)(kp.e, {
-          name: "caret-right",
-          className: "PlayerProfilePrivacyRowArrow"
-        })]
-      })
-    }
-    gp(9166);
-    var io = gp(6398),
-      Uo = gp(9174),
-      ro = gp(9190),
-      Vo = gp(7213),
-      vo = gp(5173);
-    const So = 6;
-
-    function Ro() {
-      const {
-        t: pp
-      } = (0, Up.D)(), {
-        userContext: op
-      } = (0, Cp.d)(), gp = (0, vo.F)(op);
-      if (null === gp || 0 === gp.items.length) return null;
-      const Zp = (0, ro.c)(gp.items),
-        Tp = function(pp) {
-          return pp.items.filter((pp => pp.isNew)).length
-        }(gp) > 0;
-      return (0, np.jsxs)("section", {
-        className: "MetaInventoryProfileRow",
-        children: [(0, np.jsxs)("h2", {
-          className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, np.jsx)(io.e, {}), pp("metaInventory:title")]
-        }), (0, np.jsxs)(Rp.LinkPreserveSearch, {
-          className: "MetaInventoryProfileRowLink",
-          to: Vo.b,
-          "data-meta-inventory-row": !0,
-          showPress: !0,
-          children: [(0, np.jsx)("span", {
-            className: "MetaInventoryProfileRowItems",
-            children: Zp.slice(0, So).map((pp => (0, np.jsxs)("span", {
-              className: "MetaInventoryItemArt",
-              children: [(0, np.jsx)(Uo.c, {
-                item: pp.items[0]
-              }), pp.items.length > 1 && (0, np.jsxs)("span", {
-                className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", pp.items.length]
-              })]
-            }, pp.key)))
-          }), (0, np.jsxs)("span", {
-            className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [Tp && (0, np.jsx)("span", {
-              className: "MetaInventoryProfileRowNew",
-              children: pp("metaInventory:new")
-            }), pp("metaInventory:seeAll"), (0, np.jsx)(kp.e, {
-              name: "arrow-right"
-            })]
-          })]
-        })]
-      })
-    }
-
-    function Fo(pp, op, gp, Tp) {
-      const [zp, Op] = (0, Zp.useState)(null), [Dp, ap] = (0, Zp.useState)(op);
-      Dp !== op && (ap(op), Op(null));
-      const Bp = (0, Zp.useRef)({}),
-        lp = (0, Zp.useRef)(0),
-        bp = (0, Zp.useRef)(null),
-        jp = (0, Zp.useRef)({}),
-        qp = (0, Zp.useRef)(!0);
-      (0, Zp.useEffect)((() => (qp.current = !0, () => {
-        qp.current = !1
-      })), []);
-      const Cp = (0, Zp.useCallback)(((pp, op, gp) => {
-          Op((Zp => {
-            const Tp = (null === Zp || void 0 === Zp ? void 0 : Zp.userContext) === pp ? Zp.bySection : {};
-            return {
-              userContext: pp,
-              bySection: {
-                ...Tp,
-                [op]: gp
-              }
-            }
-          }))
-        }), []),
-        ip = (0, Zp.useCallback)(((op, gp) => {
-          var Zp;
-          const zp = ++lp.current;
-          Bp.current[op] = zp, Cp(pp, op, gp);
-          const Op = () => Bp.current[op] === zp;
-          jp.current[op] = (null !== (Zp = jp.current[op]) && void 0 !== Zp ? Zp : Promise.resolve()).then((() => Ip.d.setProfileVisibility(pp, op, gp))).then((() => {
-            var Zp;
-            const zp = (null === (Zp = bp.current) || void 0 === Zp ? void 0 : Zp.userContext) === pp ? bp.current.bySection : {};
-            bp.current = {
-              userContext: pp,
-              bySection: {
-                ...zp,
-                [op]: gp
-              }
-            }, Op() && Tp()
-          }), (gp => {
-            if (console.error("Failed to set profile visibility", op, gp), Op()) {
-              var Zp;
-              if (qp.current) Cp(pp, op, (() => {
-                var gp;
-                return (null === (gp = bp.current) || void 0 === gp ? void 0 : gp.userContext) === pp ? bp.current.bySection[op] : void 0
-              })()), po.NotificationProvider.showAlertPopup({
-                title: null !== (Zp = null === gp || void 0 === gp ? void 0 : gp.errorMessageForUser) && void 0 !== Zp ? Zp : "general:error",
-                confirmText: "general:ok"
-              });
-              Tp().then((gp => {
-                gp && qp.current && Op() && Cp(pp, op, void 0)
-              }))
-            }
-          }))
-        }), [pp, Tp, Cp]);
-      return {
-        privacy: (0, Zp.useMemo)((() => {
-          if (null === gp) return null;
-          const op = {
-              ...gp
-            },
-            Zp = (null === zp || void 0 === zp ? void 0 : zp.userContext) === pp ? zp.bySection : {};
-          for (const [pp, gp] of Object.entries(Zp)) void 0 !== gp && (op[pp] = gp);
-          return op
-        }), [gp, zp, pp]),
-        setVisibility: ip
-      }
-    }
-    var Ao = gp(6600),
-      yo = gp(1401),
-      so = gp(2611),
-      Jo = gp(4981),
-      Lo = gp(2662),
-      ko = gp(6336),
-      Mo = gp(106),
-      no = gp(6689),
-      Xo = gp(1407);
-    const mo = [yp],
-      Wo = (0, dp.c)() ? (0, Zp.lazy)((() => Xo.c ? Promise.all([gp.e(303), gp.e(334), gp.e(302), gp.e(314), gp.e(337), gp.e(335), gp.e(186)]).then((() => gp(54522))) : Promise.all([gp.e(303), gp.e(334), gp.e(302), gp.e(314), gp.e(337), gp.e(345), gp.e(209)]).then((() => gp(54550))))) : null;
-
-    function co(pp) {
-      var op;
-      let {
-        profile: gp
-      } = pp;
-      const {
-        t: Zp,
-        selectedLanguage: Tp
-      } = (0, Up.D)();
-      let Op = Zp("homePage:profileUnknown");
-      if (gp.lastOnline) {
-        const pp = (0, Up.o)(Tp.code, "homePage:profileTimeAgo");
-        Op = Zp("homePage:profileTimeAgo", {
-          time: (0, zp.bb)(pp, gp.lastOnline, Date.now())
-        })
-      }
-      let Dp = Zp("homePage:profileUnknown");
-      gp.accountCreatedAt && (Dp = new Date(gp.accountCreatedAt).toLocaleDateString(void 0, {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      }));
-      const ap = null !== (op = gp.matchesPlayed) && void 0 !== op ? op : 0;
-      return (0, np.jsxs)("div", {
-        className: "PlayerProfileStats",
-        children: [!0 !== gp.timePlayedHidden && (0, np.jsx)(Xp, {
-          tone: "indigo",
-          icon: "hourglass",
-          label: Zp("homePage:profileTimePlayed"),
-          value: (0, Jo.c)(gp.totalPlayMinutes)
-        }), (0, np.jsx)(Xp, {
-          tone: "teal",
-          icon: "wifi",
-          label: Zp("homePage:profileLastOnline"),
-          value: Op
-        }), (0, np.jsx)(Xp, {
-          tone: "pink",
-          icon: "calendar",
-          label: Zp("homePage:profileJoined"),
-          value: Dp
-        }), ap > 0 && (0, np.jsx)(Xp, {
-          tone: "orange",
-          icon: "swords",
-          label: Zp("homePage:profileMatchesPlayed"),
-          value: ap.toLocaleString()
-        })]
-      })
-    }
-
-    function Go() {
-      var pp, op, gp, dp;
-      const {
-        t: yp
-      } = (0, Up.D)(), Jp = (0, Rp.useNavigatePreserveSearch)(), Mp = (0, jp.i)(), {
-        playerName: Xp,
-        playerUrlName: Wp
-      } = (0, Tp.x)(), cp = (0, Tp.r)(), Gp = (0, Op.f)(cp.pathname), wp = Gp && ("urlId" in Gp ? `urlId:${Gp.urlId}` : `name:${Gp.lowerCaseName}`), Pp = (0, Zp.useRef)(wp);
-      Pp.current = wp;
-      const {
-        userContext: Yp,
-        isUserContextUpdating: xp
-      } = (0, Cp.d)(), Qp = (0, Zp.useRef)(null), hp = (0, Zp.useRef)(null), tp = (0, Zp.useRef)(null), ep = (0, Zp.useRef)(!1), fp = (0, Zp.useRef)(null), Kp = (0, Zp.useRef)((0, zp.ec)(mo)), [Np, po] = (0, Zp.useState)((() => {
-        const pp = Gp && Ap.b.peek(Yp, Gp);
-        return pp ? {
-          status: "loaded",
-          profile: pp,
-          playerKey: wp
-        } : {
-          status: "loading"
         }
-      })), [oo, go] = (0, Zp.useState)(0);
-      (0, Zp.useEffect)(Fp.d, []), (0, Zp.useEffect)((() => {
-        so.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), yo.b.close({
-          gameState: "landingPage"
-        })
-      }), [cp.key]);
-      const Zo = () => {
-        const pp = (0, Rp.getPreviousLocation)();
-        null === pp || pp.startsWith("/play") ? (0, Rp.navigateToHomePage)() : Jp(-1)
-      };
-      (0, no.e)(Zo), (0, Zp.useEffect)((() => {
-        var pp;
-        if (xp) return;
-        if (!Gp) return void po({
-          status: "notFound",
-          playerKey: wp
-        });
-        const op = "urlId" in Gp && (null === (pp = hp.current) || void 0 === pp ? void 0 : pp.urlId) === Gp.urlId && tp.current === Yp;
-        if (op && ep.current) return;
-        const gp = op ? null : Ap.b.peek(Yp, Gp);
-        let Zp = !1;
-        const Tp = pp => "loaded" === pp.status && (pp.playerKey === wp || "urlId" in Gp && pp.profile.urlId === Gp.urlId);
-        return gp ? (tp.current = Yp, ep.current = !1, po({
-          status: "loaded",
-          profile: gp,
-          playerKey: wp
-        }), Ap.b.invalidate(Gp)) : po((pp => Tp(pp) ? pp : {
-          status: "loading"
-        })), async function(pp, op) {
-          if ("lowerCaseName" in op && op.lowerCaseName.length > ap.i) return {
-            status: "notFound"
-          };
-          try {
-            return {
-              status: "loaded",
-              profile: await Ip.d.getPlayerProfile(pp, op, bp)
-            }
-          } catch (gp) {
-            return (0, lp.d)(gp) ? {
-              status: "notFound"
-            } : (console.error("Failed to load user profile", gp), {
-              status: "failed"
-            })
-          }
-        }(Yp, Gp).then((pp => {
-          Zp || ("loaded" === pp.status && (tp.current = Yp, ep.current = !0), po((op => "failed" === pp.status && Tp(op) ? op : {
-            ...pp,
-            playerKey: wp
-          })))
-        })), () => {
-          Zp = !0
+        if (/\breplace\b/i.test(JD)) {
+          var GD, BD, LD;
+          const DD = null === (GD = /`([^`\n]+)`/.exec(JD)) || void 0 === GD || null === (BD = GD[1]) || void 0 === BD ? void 0 : BD.replace(/\s+/g, " ").trim(),
+            FD = void 0 === DD ? void 0 : yD.find((JD => void 0 !== JD.line && JD.line.replace(/\s+/g, " ").trim() === DD));
+          return void 0 !== FD && 1 === rD.length && YD(FD.line) === rD[0].name && ED(rD[0].text, FD.text, MD) && dD(rD[0].text) !== dD(FD.text) ? {
+            kind: "sameWords",
+            where: FD.where,
+            line: null !== (LD = FD.line) && void 0 !== LD ? LD : null,
+            text: FD.text
+          } : null
         }
-      }), [xp, wp, Yp, oo]);
-      const zo = "loading" === Np.status || Np.playerKey === wp || "loaded" === Np.status && !!Gp && "urlId" in Gp && Np.profile.urlId === Gp.urlId ? Np : {
-          status: "loading"
-        },
-        Oo = "loaded" === zo.status ? zo.profile : null,
-        Do = "loading" === zo.status ? null : function(pp) {
-          if ("loaded" === pp.status) {
-            const {
-              profile: op
-            } = pp;
-            return (0, Bp.U)({
-              urlId: op.urlId,
-              name: op.player.name,
-              ranks: op.player.ranks,
-              socialLinks: op.socialLinks
-            })
+        const SD = new Set(zD.callbacks.map((DD => {
+            let {
+              name: JD
+            } = DD;
+            return JD
+          }))),
+          fD = new Set([...JD.matchAll(sD.g)].map((DD => {
+            let [JD] = DD;
+            return JD
+          })).filter((DD => SD.has(DD))));
+        if (1 !== fD.size) return null;
+        const nD = [...fD][0],
+          qD = yD.filter((DD => (0, sD.k)(DD.where) === nD));
+        for (const {
+            name: kD,
+            text: sD
           }
-          return "notFound" === pp.status ? (0, Bp.db)() : null
-        }(zo),
-        ao = null !== Oo && void 0 !== Oo && Oo.urlId ? (0, Op.i)({
-          urlId: Oo.urlId,
-          name: Oo.player.name
-        }) : null;
-      (0, qp.f)(ao);
-      const Bo = null !== Oo && void 0 !== Oo && Oo.player.cosmetics.profileEffect ? sp.d[Oo.player.cosmetics.profileEffect] : void 0,
-        Io = null !== Oo && !xp && Yp.getPlayerName().toLowerCase() === Oo.player.name.toLowerCase(),
-        bo = (0, Lo.c)(null === Oo || void 0 === Oo ? void 0 : Oo.player.name),
-        jo = Io && Yp.playerHasRank("youtuber");
-      hp.current = Oo;
-      const qo = (0, Zp.useCallback)((() => {
-          if (!Gp) return Promise.resolve(!1);
-          Ap.b.invalidate(Gp);
-          const pp = Ap.b.get(Yp, Gp).then((op => {
-            const gp = fp.current;
-            return gp && gp !== pp ? gp : Pp.current === wp && (ep.current = !0, po({
-              status: "loaded",
-              profile: op,
-              playerKey: wp
-            }), !0)
-          })).catch((op => {
-            console.error("Failed to refresh user profile", op);
-            const gp = fp.current;
-            return !(!gp || gp === pp) && gp
-          }));
-          return fp.current = pp, pp
-        }), [wp, Yp]),
-        io = (0, Zp.useMemo)((() => function(pp) {
-          return null !== pp && void 0 !== pp && pp.privacy ? pp.privacy : void 0 === (null === pp || void 0 === pp ? void 0 : pp.playDaysVisibility) ? null : {
-            playDays: pp.playDaysVisibility
+          of rD) {
+          const DD = qD.find((DD => YD(DD.line) === kD && ED(sD, DD.text) && dD(sD) !== dD(DD.text)));
+          var ID;
+          if (void 0 !== DD) return {
+            kind: "sameWords",
+            where: DD.where,
+            line: null !== (ID = DD.line) && void 0 !== ID ? ID : null,
+            text: DD.text
           }
-        }(Oo)), [Oo]),
-        {
-          privacy: Uo,
-          setVisibility: ro
-        } = Fo(Yp, null !== (pp = null === Oo || void 0 === Oo ? void 0 : Oo.player.name) && void 0 !== pp ? pp : null, io, qo),
-        Vo = (0, Zp.useCallback)((pp => {
-          ro("playDays", pp)
-        }), [ro]);
-      (0, Hp.k)(Io ? Oo : null, Yp, qo);
-      const vo = (0, Zp.useCallback)((() => {
-        var pp;
-        const op = hp.current;
-        return !(!op || null === (pp = Qp.current) || void 0 === pp || !pp.isReady()) && (Qp.current.setAllCosmetics(op.player.cosmetics), !0)
-      }), []);
-      return (0, Zp.useEffect)((() => {
-        if (!Oo) return;
-        let pp, op = !1;
-        const gp = () => {
-          op || vo() || (pp = setTimeout(gp, 100))
+        }
+        const cD = qD.find((DD => void 0 !== DD.line && /\bapi\.sendMessage\b/.test(DD.line))),
+          CD = ND.test(`${null!==FD&&void 0!==FD?FD:""}\n${xD}`);
+        var ZD;
+        if ("onPlayerJoin" === nD && void 0 !== cD && CD && rD.some((DD => {
+            let {
+              name: JD
+            } = DD;
+            return "sendMessage" === JD
+          }))) return {
+          kind: "secondMessage",
+          where: cD.where,
+          line: null !== (ZD = cD.line) && void 0 !== ZD ? ZD : null,
+          text: cD.text
         };
-        return gp(), () => {
-          op = !0, clearTimeout(pp)
-        }
-      }), [Oo, vo]), (0, np.jsxs)("div", {
-        className: Lp()("PlayerProfile", {
-          PlayerProfilePortrait: Mp
-        }),
-        children: [Do && (0, np.jsx)(Dp.c, {
-          meta: Do
-        }), (0, np.jsxs)("div", {
-          className: "PlayerProfileBackgroundContainer",
-          children: [Bo && (0, np.jsx)(Bo, {}), !Bo && (0, np.jsx)("div", {
-            className: "PlayerProfileBackground",
-            style: {
-              backgroundImage: `url(${Kp.current})`
-            }
-          })]
-        }), (0, np.jsxs)("div", {
-          className: "PlayerProfileHeader",
-          children: [(0, np.jsx)(Sp.b, {
-            onClick: Zo,
-            children: yp("general:back")
-          }), Oo && !xp && !Io && Mo.featureFlags.useSocialFeatures && (0, np.jsx)("div", {
-            className: "PlayerProfileExclusionActions",
-            children: (0, np.jsx)(ko.c, {
-              playerName: Oo.player.name,
-              className: "SmallTextLight"
-            })
-          })]
-        }), "loading" === zo.status && (0, np.jsx)("div", {
-          className: "PlayerProfileCentredMessage",
-          children: (0, np.jsx)(vp.d, {})
-        }), ("notFound" === zo.status || "failed" === zo.status) && (0, np.jsxs)("div", {
-          className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, np.jsx)(kp.e, {
-            name: "face-dizzy"
-          }), (0, np.jsx)("div", {
-            className: "PlayerProfileErrorText",
-            children: "notFound" === zo.status ? yp("socialBar:playerNotFound", {
-              playerName: null !== Wp && void 0 !== Wp ? Wp : Xp
-            }) : yp("playerProfile:loadFailed")
-          }), "failed" === zo.status && (0, np.jsx)(Sp.d, {
-            onClick: () => {
-              go((pp => pp + 1))
-            },
-            children: yp("general:tryAgain")
-          })]
-        }), Oo && (0, np.jsxs)("div", {
-          className: Lp()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== Wo
-          }),
-          children: [(0, np.jsxs)("div", {
-            className: "PlayerProfileLeft",
-            children: [(0, np.jsx)("div", {
-              className: "PlayerProfileName FullyFancyText",
-              children: (0, np.jsx)(ip.d, {
-                text: (0, rp.m)(Oo.player.ranks, Oo.player.name, Oo.player.nameColour),
-                friendBadgeFor: bo ? Oo.player.name : void 0
-              })
-            }), (0, np.jsx)("div", {
-              className: Lp()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (op = Oo.player.cosmetics.back) && void 0 !== op ? op : "back_none")
-              }),
-              children: (0, np.jsx)(Zp.Suspense, {
-                fallback: (0, np.jsx)("div", {
-                  className: "PlayerProfileModelLoading",
-                  children: (0, np.jsx)(vp.d, {})
-                }),
-                children: (0, np.jsx)(Fp.b, {
-                  ref: Qp,
-                  onReady: () => {
-                    vo()
-                  }
-                })
-              })
-            })]
-          }), (0, np.jsxs)("div", {
-            className: "PlayerProfileRight",
-            children: [(0, np.jsx)(co, {
-              profile: Oo
-            }), (0, np.jsx)(To, {
-              profileTags: Oo.profileTags
-            }), Io && (0, np.jsx)(Ro, {}), void 0 !== Oo.playDays && (0, np.jsx)(Ep, {
-              playDays: Oo.playDays,
-              hidden: !0 === Oo.playDaysHidden,
-              extraPlayedDay: Io && void 0 !== Oo.playDaysVisibility ? (0, Ao.h)(Oo.player.name) : null,
-              visibility: null !== (gp = null === Uo || void 0 === Uo ? void 0 : Uo.playDays) && void 0 !== gp ? gp : null,
-              onVisibilityChange: Vo,
-              userContext: Yp,
-              ownStreak: Io ? Oo : null,
-              streakSaveWaitMs: Io && null !== (dp = Oo.streakSaveWaitMs) && void 0 !== dp ? dp : 0,
-              lastInGameDays: Io ? (0, Ao.d)(Oo.player.name) : null,
-              onStreakSaved: qo
-            }, Oo.player.name), Wo && (0, np.jsx)(Zp.Suspense, {
-              fallback: null,
-              children: (0, np.jsx)(Wo, {
-                player: Oo.player,
-                isOwnProfile: Io
-              })
-            }), (Oo.socialLinks.length > 0 || jo) && (0, np.jsx)(mp.e, {
-              socialLinks: Oo.socialLinks,
-              editable: jo,
-              userContext: Yp,
-              onLinksUpdated: qo
-            }), (0, np.jsxs)("div", {
-              className: "PlayerProfileGames",
-              children: [(0, np.jsx)("div", {
-                className: "PlayerProfileGamesTitle SmallTextBold",
-                children: yp("homePage:profileReleasedGames")
-              }), 0 === Oo.releasedGames.length && (0, np.jsx)("div", {
-                className: "PlayerProfileNoGames",
-                children: yp("homePage:profileNoReleasedGames")
-              }), Oo.releasedGames.length > 0 && (0, np.jsx)("div", {
-                className: "PlayerProfileGamesGrid",
-                children: Oo.releasedGames.map((pp => (0, np.jsx)(Vp.e, {
-                  source: {
-                    type: "preview",
-                    preview: pp
-                  },
-                  gameWidth: "100%",
-                  useLongRatio: !0,
-                  hideFavourites: !0,
-                  entrySource: "other"
-                }, pp.schematicId)))
-              })]
-            }), Io && void 0 !== Oo.privacy && null !== Uo && (0, np.jsx)(Co, {
-              privacy: Uo,
-              setVisibility: ro
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  37959: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Up
-    });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(6760),
-      Op = gp(1521),
-      Dp = gp(1875),
-      ap = gp(1954),
-      Bp = gp(2011),
-      Ip = gp(1840),
-      lp = gp(4374),
-      bp = gp(1607),
-      jp = gp(1620);
-    const qp = {
-      youtube: {
-        icon: "youtube",
-        color: "#FF0033",
-        name: "YouTube"
-      },
-      tiktok: {
-        icon: "tiktok",
-        color: "#0F0F0F",
-        name: "TikTok"
-      },
-      instagram: {
-        icon: "instagram",
-        color: "#E1306C",
-        name: "Instagram"
-      },
-      twitter: {
-        icon: "x-twitter",
-        color: "#0F0F0F",
-        name: "X"
-      },
-      twitch: {
-        icon: "twitch",
-        color: "#9146FF",
-        name: "Twitch"
+        const VD = (null !== (eD = zD.calls) && void 0 !== eD ? eD : []).filter((DD => "giveItem" === DD.name && (0, sD.k)(DD.where) === nD && void 0 !== DD.strings[0]));
+        return aD.test(null !== FD && void 0 !== FD ? FD : "") && DD.split("\n").some((DD => /\bapi\.giveItem\s*\(/.test(DD) && null !== tD(DD, JD, zD, !0))) && VD.length > 0 ? {
+          kind: "gives",
+          where: nD,
+          items: [...new Set(VD.map((DD => DD.strings[0])))]
+        } : null
       }
-    };
 
-    function Cp(pp) {
-      let {
-        platform: op
-      } = pp;
-      const gp = "youtube" === op;
-      return (0, jp.jsxs)("span", {
-        className: Tp()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: gp
-        }),
-        children: [gp && (0, jp.jsx)(lp.b, {
-          variant: "white"
-        }), !gp && (0, jp.jsx)(Dp.e, {
-          name: qp[op].icon,
-          kit: "brands"
-        })]
-      })
-    }
+      function HD(DD) {
+        return new Map(DD.flatMap((DD => {
+          var JD;
+          let {
+            name: FD,
+            value: kD
+          } = DD;
+          const sD = null === (JD = /^(["'`])(.*)\1$/.exec(kD)) || void 0 === JD ? void 0 : JD[2];
+          return void 0 === sD ? [] : [
+            [FD, sD]
+          ]
+        })))
+      }
+    },
+    9289: (DD, JD, FD) => {
+      FD.d(JD, {
+        e: () => sD,
+        g: () => kD,
+        k: () => UD,
+        o: () => xD,
+        r: () => dD
+      });
+      const kD = /\b(?:on[A-Z]\w*|tick)\b/g,
+        sD = /tick|loop|update/i;
 
-    function ip(pp) {
-      let {
-        platform: op,
-        link: gp,
-        editable: Zp,
-        userContext: Tp,
-        onLinksUpdated: lp
-      } = pp;
-      const {
-        t: ip
-      } = (0, Op.D)(), Up = qp[op];
-      if (!gp && !Zp) return null;
+      function UD(DD) {
+        return DD.split(" > ")[0].trim()
+      }
 
-      function rp() {
-        var pp;
-        if (!Tp || !lp) return;
-        Ip.NotificationProvider.showInputPopup({
-          title: "homePage:profileSocialLinkEditTitle",
-          textOpts: {
-            title: {
-              platform: Up.name
-            }
-          },
-          prefixText: zp.n[op],
-          placeholderText: "playBloxd",
-          initialValue: null !== (pp = null === gp || void 0 === gp ? void 0 : gp.handle) && void 0 !== pp ? pp : "",
-          maxLength: 30,
-          submitText: "general:save",
-          secondaryButtonText: gp ? "general:remove" : void 0
-        }).getResult().then((async pp => {
-          if ("notificationTornDown" !== pp && null !== pp) try {
-            "submit" === pp.type ? await Bp.d.setSocialLink(Tp, op, pp.value) : await Bp.d.clearSocialLink(Tp, op), lp()
-          } catch (gp) {
-            console.error("Failed to update social link", gp), Ip.NotificationProvider.showAlertPopup({
-              title: gp.errorMessageForUser,
-              confirmText: "general:ok"
-            })
+      function xD(DD) {
+        return DD.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((DD => DD.split(">").map((DD => DD.trim()))))
+      }
+
+      function dD(DD) {
+        var JD;
+        const FD = DD.trim(),
+          kD = null === (JD = /^\((.*)\)$/.exec(FD)) || void 0 === JD ? void 0 : JD[1];
+        if (void 0 === kD) return FD;
+        let sD = 0;
+        for (const UD of kD)
+          if (sD += "(" === UD ? 1 : ")" === UD ? -1 : 0, sD < 0) return FD;
+        return kD.trim()
+      }
+    },
+    9274: (DD, JD, FD) => {
+      FD.d(JD, {
+        c: () => cD,
+        f: () => CD
+      });
+      var kD = FD(9217),
+        sD = FD(7627);
+      const UD = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        xD = /(<=|>=|<|>)\s*$/,
+        dD = /^\s*(<=|>=|<|>)(?![<>=])/,
+        uD = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        pD = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        zD = 50,
+        jD = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+
+      function tD(DD) {
+        return UD.test(DD.split(".").pop())
+      }
+
+      function eD(DD, JD, FD) {
+        let kD = 0,
+          sD = JD;
+        for (; sD >= 0 && sD < DD.length; sD += FD) {
+          const JD = DD[sD],
+            UD = 1 === FD ? ")]}" : "([{";
+          if ((1 === FD ? "([{" : ")]}").includes(JD)) kD++;
+          else if (UD.includes(JD)) {
+            if (0 === kD) break;
+            kD--
+          } else if (0 === kD) {
+            const kD = 1 === FD ? DD.slice(sD, sD + 2) : DD.slice(sD - 1, sD + 1),
+              UD = ">" === JD && "=" === DD[sD - 1];
+            if ("&&" === kD || "||" === kD || "?:,;".includes(JD) || "=" === JD && "<=" !== kD && ">=" !== kD || UD) break;
+            if ("!" === JD && -1 === FD && "=" !== DD[sD + 1]) return null
           }
-        }))
+        }
+        const UD = (1 === FD ? DD.slice(JD, sD) : DD.slice(sD + 1, JD + 1)).trim();
+        return "" === UD || UD.includes("\u2026") || 0 !== kD ? null : UD
       }
-      if (gp) {
-        const pp = `@${gp.handle}`;
-        return (0, jp.jsxs)(bp.b, {
-          as: "a",
-          level: 3,
-          interactive: !0,
-          className: "PlayerProfileSocialLink",
-          style: {
-            "--boxBackground": Up.color
+      const yD = {
+          bigger: "bigger = lasts longer",
+          smaller: "smaller = ends sooner"
+        },
+        hD = {
+          bigger: "bigger = waits longer",
+          smaller: "smaller = waits less"
+        },
+        rD = {
+          bigger: "bigger = happens more often",
+          smaller: "smaller = happens less often"
+        },
+        GD = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+
+      function BD(DD) {
+        return DD.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      }
+
+      function LD(DD) {
+        const JD = BD(DD);
+        return /^(?:cost|price)$/.test(JD.at(-1)) ? {
+          bigger: "bigger = costs more",
+          smaller: "smaller = costs less"
+        } : /^(?:need|needed|required)$/.test(JD[0]) || /^(?:needed|required)$/.test(JD.at(-1)) ? {
+          bigger: "bigger = players need more",
+          smaller: "smaller = players need less"
+        } : null
+      }
+      const SD = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const fD = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        nD = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+
+      function qD(DD, JD, FD) {
+        let kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          sD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          UD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          xD = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (JD.length > zD) return null;
+        if (kD) return {
+          hint: `a bigger ${DD} makes \`${JD}\` true later, so it lasts longer`,
+          ...yD
+        };
+        const dD = `a bigger ${DD} makes \`${JD}\` true ${FD?"more":"less"} often`,
+          uD = function(DD, JD, FD, kD) {
+            var sD, UD;
+            if (null === JD || ! function(DD) {
+                const JD = BD(DD);
+                return JD.includes("void") || JD.includes("height") || "y" === JD.at(-1) && JD.some((DD => nD.test(DD)))
+              }(DD) || !fD.test(JD)) return null;
+            const [xD, dD] = kD ? ["sooner", "later"] : ["later", "sooner"], uD = null !== FD && /^-?\d+(?:\.\d+)?$/.test(FD.trim()) ? Number(FD) : null, pD = null !== (sD = null === FD || void 0 === FD || null === (UD = FD.trim().split(".")[1]) || void 0 === UD ? void 0 : UD.length) && void 0 !== sD ? sD : 0, zD = DD => Number(((null !== uD && void 0 !== uD ? uD : 0) + DD).toFixed(pD)), jD = null === uD ? "" : ` (${zD(3)} ${xD} than ${uD}, ${zD(-3)} ${dD})`;
+            return {
+              bigger: `higher = players are caught ${xD}`,
+              smaller: `lower = players are caught ${dD}`,
+              example: jD
+            }
+          }(DD, sD, UD, FD !== xD);
+        var pD;
+        return null === uD ? FD && null !== sD && GD.test(sD) ? {
+          hint: dD,
+          ...rD
+        } : {
+          hint: dD,
+          ...null !== (pD = LD(DD)) && void 0 !== pD ? pD : {
+            bigger: null,
+            smaller: null
+          }
+        } : {
+          hint: `${dD}: ${uD.bigger}${uD.example}`,
+          bigger: uD.bigger,
+          smaller: uD.smaller
+        }
+      }
+
+      function ID(DD, JD) {
+        const FD = (0, kD.h)(DD);
+        if (function(DD, JD) {
+            const FD = new RegExp(`^\\s*${(0,kD.h)(DD)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...JD.matchAll(/\bsetTimeout\s*\(/g)].some((DD => {
+              const kD = function(DD, JD) {
+                let FD = 0,
+                  kD = null,
+                  sD = -1;
+                for (let UD = JD; UD < DD.length; UD++) {
+                  const JD = DD[UD];
+                  if (null !== kD) "\\" === JD ? UD++ : JD === kD && (kD = null);
+                  else if ('"' === JD || "'" === JD || "`" === JD) kD = JD;
+                  else if ("([{".includes(JD)) FD++;
+                  else if (")]}".includes(JD)) {
+                    if (0 === FD) return -1 === sD ? null : DD.slice(sD + 1, UD);
+                    FD--
+                  } else "," === JD && 0 === FD && (sD = UD)
+                }
+                return null
+              }(JD, DD.index + DD[0].length);
+              return null !== kD && FD.test(kD)
+            }))
+          }(DD, JD)) return {
+          hint: `a bigger ${DD} makes the wait before it runs longer`,
+          ...hD
+        };
+        const sD = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${FD}(?![\\w$])(?!\\s*[/-])`);
+        return tD(DD) && sD.test(JD) ? {
+          hint: `a bigger ${DD} makes it last longer`,
+          ...yD
+        } : null
+      }
+
+      function cD(DD, JD) {
+        var FD;
+        return null !== (FD = function(DD, JD, FD) {
+          const UD = `${(0,kD.h)(DD)}(?![\\w$])`,
+            zD = DD => (0, sD.g)(DD, new RegExp(UD), sD.q).length > 0;
+          for (const kD of (0, sD.g)(JD, new RegExp(UD, "g"), sD.q)) {
+            const UD = JD.slice(0, kD.index),
+              yD = JD.slice(kD.index + DD.length),
+              hD = (0, sD.g)(UD, xD, (0, sD.n)("<>=!"))[0];
+            if (void 0 !== hD && uD.test(yD)) {
+              const kD = hD[1],
+                sD = eD(JD, UD.length - hD[0].length - 1, -1);
+              if (null !== sD && !zD(sD)) {
+                const JD = kD.startsWith(">") && tD(DD) && jD.test(sD);
+                return qD(DD, `${sD} ${kD} ${DD}`, kD.startsWith("<"), JD, sD, FD, SD.test(yD))
+              }
+            }
+            const rD = dD.exec(yD);
+            if (null !== rD && pD.test(UD)) {
+              const sD = rD[1],
+                UD = eD(JD, kD.index + DD.length + rD[0].length, 1);
+              if (null !== UD && !zD(UD)) return qD(DD, `${DD} ${sD} ${UD}`, sD.startsWith(">"), !1, UD, FD, SD.test(yD))
+            }
+          }
+          return null
+        }(DD, JD, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== FD ? FD : ID(DD, JD)
+      }
+
+      function CD(DD, JD) {
+        var FD, kD;
+        return null !== (FD = null === (kD = cD(DD, JD, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === kD ? void 0 : kD.hint) && void 0 !== FD ? FD : null
+      }
+    },
+    9265: (DD, JD, FD) => {
+        FD.d(JD, {
+          B: () => ED,
+          D: () => hD,
+          F: () => rD,
+          G: () => gD,
+          H: () => BD,
+          e: () => yD,
+          i: () => zD,
+          j: () => HD,
+          k: () => MD,
+          o: () => uD,
+          p: () => bD,
+          q: () => iD,
+          t: () => nD,
+          x: () => wD
+        });
+        var kD = FD(9274),
+          sD = FD(9281),
+          UD = FD(9296);
+        const xD = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          dD = /[\u0000-\u001f\u007f-\u009f]/g;
+
+        function uD(DD, JD) {
+          const FD = DD.replace(xD, "").replace(dD, " ").replace(/\s+/g, " ").trim();
+          return FD.length > JD ? `${pD(FD,JD-1).trimEnd()}\u2026` : FD
+        }
+
+        function pD(DD, JD) {
+          const FD = DD.charCodeAt(JD - 1);
+          return DD.slice(0, FD >= 55296 && FD <= 56319 ? JD - 1 : JD)
+        }
+
+        function zD(DD, JD) {
+          return DD.length <= JD ? DD : `${pD(DD,Math.max(0,JD-1))}\u2026`
+        }
+        const jD = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          tD = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          eD = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+
+        function yD(DD) {
+          var JD, FD, kD, sD;
+          const UD = uD(DD, 1 / 0);
+          if ("" === UD) return "empty";
+          const xD = null !== (JD = null === (FD = UD.match(jD)) || void 0 === FD ? void 0 : FD.length) && void 0 !== JD ? JD : 0,
+            dD = null !== (kD = null === (sD = UD.match(eD)) || void 0 === sD ? void 0 : sD.length) && void 0 !== kD ? kD : 0;
+          return xD > 0 && (tD.test(UD) ? xD >= dD : xD >= 2 && xD > dD) ? "updateNotes" : "description"
+        }
+
+        function hD(DD) {
+          return `game-text-${DD}`
+        }
+
+        function rD() {
+          return Array.from({
+            length: 6
+          }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
+        }
+        const GD = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+
+        function BD(DD, JD) {
+          let FD = JD;
+          for (let kD = ""; FD !== kD;) kD = FD, FD = FD.replace(GD, "");
+          return `<${DD}>\n${FD}\n</${DD}>`
+        }
+        const LD = {
+            sources: .08,
+            events: .38,
+            codeOnlyEvents: .08,
+            callbacks: .15,
+            playerText: .17,
+            constants: .1,
+            notes: .04
           },
-          href: gp.profileUrl,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: [(0, jp.jsxs)("div", {
-            className: "PlayerProfileSocialLinkMain",
-            children: [(0, jp.jsx)(Cp, {
-              platform: op
-            }), (0, jp.jsx)("span", {
-              className: "PlayerProfileSocialLinkText",
-              children: (0, jp.jsx)("span", {
-                className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: pp
-              })
-            })]
-          }), Zp && (0, jp.jsx)(bp.b, {
-            as: "button",
-            level: 3,
-            type: "button",
-            className: "PlayerProfileSocialLinkEditButton",
-            ...(0, ap.fb)({
-              stopPropagation: !0
-            }),
-            onClick: pp => {
-              pp.stopPropagation(), pp.preventDefault(), rp()
-            },
-            children: (0, jp.jsx)(Dp.e, {
-              name: "pen-to-square"
-            })
-          }), !Zp && (0, jp.jsx)("span", {
-            className: "PlayerProfileSocialLinkArrow",
-            children: (0, jp.jsx)(Dp.e, {
-              name: "arrow-up-right-from-square"
-            })
-          })]
-        })
-      }
-      return (0, jp.jsxs)(bp.b, {
-        as: "button",
-        level: 3,
-        interactive: !0,
-        type: "button",
-        className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
-        style: {
-          "--boxBackground": Up.color
-        },
-        ...(0, ap.fb)(),
-        onClick: () => {
-          rp()
-        },
-        children: [(0, jp.jsx)(Cp, {
-          platform: op
-        }), (0, jp.jsxs)("span", {
-          className: "PlayerProfileSocialLinkText",
-          children: [(0, jp.jsx)("span", {
-            className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Up.name
-          }), (0, jp.jsx)("span", {
-            className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: ip("homePage:profileSocialLinkAdd")
-          })]
-        }), (0, jp.jsx)(bp.b, {
-          as: "span",
-          level: 3,
-          className: "PlayerProfileSocialLinkEditButton",
-          children: (0, jp.jsx)(Dp.e, {
-            name: "pen-to-square"
-          })
-        })]
-      })
-    }
+          SD = .15,
+          fD = 100,
+          nD = "Messages my game sends";
 
-    function Up(pp) {
-      let {
-        socialLinks: op,
-        editable: gp = !1,
-        userContext: Zp,
-        onLinksUpdated: Tp
-      } = pp;
-      if (!gp && 0 === op.length) return null;
-      const Op = new Map(op.map((pp => [pp.platform, pp]))),
-        Dp = gp ? zp.k : op.map((pp => pp.platform));
-      return (0, jp.jsx)("div", {
-        className: "PlayerProfileSocialLinks",
-        children: (0, jp.jsx)("div", {
-          className: "PlayerProfileSocialLinksList",
-          children: Dp.map((pp => (0, jp.jsx)(ip, {
-            platform: pp,
-            link: Op.get(pp),
-            editable: gp,
-            userContext: Zp,
-            onLinksUpdated: Tp
-          }, pp)))
-        })
-      })
-    }
-  },
-  41109: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => zp
-    });
-    var Zp = gp(64);
-    class Tp {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(pp) {
-        if (pp !== this.value) {
-          this.value = pp;
-          for (const pp of this.listeners) pp()
-        }
-      }
-      claim(pp) {
-        return this.set(pp), () => {
-          this.value === pp && this.set(null)
-        }
-      }
-      get() {
-        return this.value
-      }
-      subscribe(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
-        }
-      }
-    }
+        function qD(DD) {
+          return DD.map((DD => {
+                let {
+                  text: JD,
+                  where: FD,
+                  line: kD
+                } = DD;
+                return void 0 === kD ? `- ${FD}: ${JSON.stringify(zD(JD,fD))}` : `- ${FD}, current line ${sD=kD,sD.includes("`")?`\`\` ${sD} \`\``: `\`${sD}\``
+              }
+              `;var sD}))}const ID=/[<>*/%+]|-\s*[\w(]|[!=]==?/,cD=.2;function CD(DD){return DD>=1e3?Math.round(DD/100)/10+"k":String(DD)}function ZD(DD,JD){return DD.length>JD?`
+              $ {
+                pD(DD, JD - 2)
+              }
+              \u2026.
+              `:DD}function VD(DD,JD,FD){const kD=[];let sD=0;for(const[UD,xD]of DD.entries()){const dD=DD.length-UD-1,uD=dD>0?FD(dD).length+1:0;if(sD+xD.length+1+uD>JD){const sD=DD.length-UD;return 0===kD.length&&FD(sD).length>JD?[]:[...kD,FD(sD)]}kD.push(xD),sD+=xD.length+1}return kD}const bD=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),TD=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],iD=Object.fromEntries(TD.map((DD=>{let{callback:JD,params:FD}=DD;return[JD,FD]}))),mD=2;function KD(DD,JD){const FD=[];for(const kD of(null!==JD&&void 0!==JD?JD:[]).slice(0,mD)){if(null===kD)break;FD.push(kD)}return 0===FD.length?DD:`
+              $ {
+                DD
+              }($ {
+                FD.join(", ")
+              })`}function ED(DD,JD){let FD=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const kD=new Map(DD.callbacks.map((DD=>{let{name:JD,params:FD}=DD;return[JD,FD]}))),sD=[...JD,...kD.keys()].join(" "),UD=TD.filter((DD=>{let{callback:JD,pattern:UD,isOnlyDefined:xD}=DD;return(!FD||"tick"!==JD)&&(kD.has(JD)||!0!==xD&&(void 0===UD||UD.test(sD)))})),xD=MD(DD),dD=UD.map((DD=>{let{callback:JD,action:FD,params:sD}=DD;const UD=kD.has(JD),dD=kD.get(JD),uD=KD(JD,UD?dD:sD),pD=UD&&0===(null===dD||void 0===dD?void 0:dD.length)&&sD.length>0?`, add its parameter$ {
+                1 === sD.length ? "" : "s"
+              }
+              $ {
+                sD.join(", ")
+              }
+              `:"";return`
+              $ {
+                uD
+              }($ {
+                  FD
+                }
+                $ {
+                  UD || xD ? "" : ", not in my code yet"
+                }
+                $ {
+                  pD
+                })`})),uD=FD?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+              Code goes in the callback
+              for what it does, naming its parameters as here: $ {
+                dD.join(", ")
+              }.$ {
+                uD
+              }
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const YD=/past \d+k characters|don'
+              t parse / ;
 
-    function zp(pp) {
-      const [op, gp] = (0, Zp.useState)((() => pp.get()));
-      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
-        gp(pp.get())
-      })))), [pp]), op
-    }
-  },
-  9166: () => {},
-  9170: pp => {
-    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
-  }
-};
-Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+              function MD(DD) {
+                return DD.omitted.some((DD => YD.test(DD)))
+              }
+              const ND = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), aD = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, RD = /snapshot|balance|heartbeat|periodic|autosave/i;
+
+              function HD(DD, JD, FD) {
+                var kD;
+                const sD = (null !== (kD = null === FD || void 0 === FD ? void 0 : FD.events) && void 0 !== kD ? kD : []).filter((JD => JD.isLiteralType && JD.eventType.toLowerCase() === DD.toLowerCase()));
+                return sD.length > 0 && sD.every((DD => {
+                  let {
+                    where: JD,
+                    guard: FD
+                  } = DD;
+                  const kD = JD.split(" > ")[0];
+                  return ND.has(kD) || "tick" === JD && (null === FD || aD.test(FD))
+                })) ? "timed" : RD.test(DD) || RD.test(JD) ? "named" : null
+              }
+
+              function oD(DD) {
+                return `fires when: ${DD.where}${null===DD.guard?"":` if ${DD.guard}`}`
+              }
+
+              function gD(DD, JD, FD) {
+                var sD;
+                let xD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JD.length;
+                const dD = DD => Math.floor(FD * LD[DD]),
+                  uD = [],
+                  pD = DD.sources.map((DD => `${DD.name} (${CD(DD.chars)} characters)`)),
+                  jD = `Code: ${CD(DD.totalChars)} characters, ${DD.codeBlockCount} code block${1===DD.codeBlockCount?"":"s"}, ${DD.style}. Largest: ${pD.join(", ")}.`;
+                uD.push(ZD(jD, dD("sources")));
+                const tD = new Map;
+                for (const kD of DD.events) {
+                  var eD;
+                  const DD = kD.isLiteralType ? kD.eventType : `(${kD.eventType})`;
+                  tD.set(DD, [...null !== (eD = tD.get(DD)) && void 0 !== eD ? eD : [], kD])
+                }
+                const yD = new Map([...tD].map((DD => {
+                    let [JD, FD] = DD;
+                    return [JD.toLowerCase(), {
+                      eventType: JD,
+                      events: FD
+                    }]
+                  }))),
+                  hD = new Set;
+                let rD = !1;
+                const GD = DD => {
+                    const JD = tD.has(DD) ? {
+                      eventType: DD,
+                      events: tD.get(DD)
+                    } : yD.get(DD.toLowerCase());
+                    return void 0 === JD ? rD = !0 : hD.add(JD.eventType), JD
+                  },
+                  BD = JD.slice(0, xD).map((DD => {
+                    let {
+                      eventType: JD
+                    } = DD;
+                    const FD = GD(JD);
+                    return void 0 === FD ? `- ${JD}: not in the current code` : `- ${JD}: ${function(DD){const JD=DD.map(oD),FD=[...new Set(DD.flatMap((DD=>null===DD.numberExpression?[]:[DD.numberExpression])))],kD=[...new Set(DD.flatMap((DD=>null===DD.valueExpression?[]:[DD.valueExpression])))];return[...JD,...kD.length>0?[`value = ${kD.join(" or ")}`]:[],...FD.length>0?[`number = ${FD.join(" or ")}`]:[],...DD.some((DD=>!DD.hasPosition))?[]:["with a position"]].join("; ")}(FD.events)}`
+                  }));
+                for (const {
+                    eventType: kD
+                  }
+                  of JD.slice(xD)) GD(kD);
+                BD.length > 0 && uD.push("Events in my data, and where my code sends them:", ...VD(BD, dD("events"), (DD => `- and ${DD} more`)));
+                const TD = [...tD.keys()].filter((DD => !hD.has(DD) && (!rD || tD.get(DD).some((DD => DD.isLiteralType)))));
+                if (TD.length > 0) {
+                  const DD = `Events my code already sends that my data doesn't show yet, so they are built already: ${TD.join(", ")}.`;
+                  uD.push(ZD(DD, dD("codeOnlyEvents")))
+                }
+                if (DD.analyticsHelpers.length > 0 && uD.push(`My code sends events through its own function${1===DD.analyticsHelpers.length?"":"s"} ${DD.analyticsHelpers.join(", ")}.`), uD.push(DD.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), DD.callbacks.length > 0) {
+                  const JD = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${DD.callbacks.map((DD=>{const JD=[bD.get(DD.name),DD.chars>0?`${CD(DD.chars)} characters`:void 0].filter((DD=>void 0!==DD)),FD=KD(DD.name,DD.params);return JD.length>0?`${FD} (${JD.join(", ")})`:FD})).join(", ")}.`;
+                  uD.push(ZD(JD, dD("callbacks")))
+                } else uD.push("My code defines no game callbacks.");
+                const iD = null !== (sD = DD.messages) && void 0 !== sD ? sD : [];
+                let mD = dD("playerText");
+                if (iD.length > 0) {
+                  const DD = [`${nD} players, with where and its current line if known:`, ...VD(qD(iD), Math.floor(FD * SD), (DD => `- and ${DD} more`))];
+                  uD.push(...DD), mD -= DD.join("\n").length + 1
+                }
+                const ED = iD.map((DD => {
+                    let {
+                      text: JD
+                    } = DD;
+                    return JD.toLowerCase()
+                  })),
+                  YD = DD.playerText.filter((DD => {
+                    const JD = DD.toLowerCase().trim();
+                    return !ED.some((DD => DD.includes(JD)))
+                  })).map((DD => `- ${JSON.stringify(zD(DD,fD))}`)),
+                  MD = iD.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                YD.length > 0 && mD > MD.length && uD.push(MD, ...VD(YD, mD, (DD => `- and ${DD} more`)));
+                const ND = 0 === DD.omitted.length ? null : ZD(`Left out of this summary of my code: ${DD.omitted.join("; ")}.`, dD("notes")),
+                  aD = FD - uD.join("\n").length - 1 - (null === ND ? 0 : ND.length + 1);
+                return uD.push(... function(DD, JD) {
+                  let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JD;
+                  const sD = DD.map((DD => {
+                      let {
+                        name: JD,
+                        value: FD,
+                        declaredWith: kD
+                      } = DD;
+                      const sD = (0, UD.e)(JD);
+                      return null !== sD ? `${sD.object} { ${sD.key}: ${FD} }` : `${void 0===kD?"":`${kD} `}${JD} = ${FD}`
+                    })),
+                    xD = DD.map((DD => void 0 === DD.usedIn ? null : (0, kD.f)(DD.name, DD.usedIn, DD.value))),
+                    dD = JD => null !== xD[JD] ? 2 : Number(ID.test(DD[JD].usedIn)),
+                    uD = DD.map(((DD, JD) => ({
+                      index: JD,
+                      usedIn: DD.usedIn
+                    }))).filter((DD => {
+                      let {
+                        usedIn: JD
+                      } = DD;
+                      return void 0 !== JD
+                    })).sort(((DD, JD) => dD(DD.index) - dD(JD.index) || JD.index - DD.index)),
+                    pD = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let kD = 0; kD < uD.length; kD++) {
+                    const FD = new Set(uD.slice(0, kD).map((DD => {
+                        let {
+                          index: JD
+                        } = DD;
+                        return JD
+                      }))),
+                      UD = DD.map(((DD, JD) => {
+                        if (void 0 === DD.usedIn || FD.has(JD)) return `- ${sD[JD]}`;
+                        const kD = xD[JD];
+                        return null === kD ? `- ${sD[JD]}, used in: ${DD.usedIn}` : `- ${sD[JD]}, used in: ${DD.usedIn.replace(/;$/,"")}. So ${kD}`
+                      }));
+                    if ([pD, ...UD].join("\n").length <= JD) return [pD, ...UD]
+                  }
+                  const zD = VD(sD, Math.min(JD, FD) - 40, (DD => `and ${DD} more`));
+                  return 0 === zD.length ? [] : [`Constants my code is tuned by: ${PD(zD).join("; ")}.`]
+                }(DD.constants, Math.max(dD("constants"), Math.min(aD, Math.floor(FD * cD))), dD("constants"))), null !== ND && uD.push(ND), uD
+              }
+              const vD = /^(.+?) \{ (.*) \}$/;
+
+              function PD(DD) {
+                const JD = [];
+                let FD = null;
+                for (const sD of DD) {
+                  var kD;
+                  const DD = vD.exec(sD);
+                  null === DD || (null === (kD = FD) || void 0 === kD ? void 0 : kD.object) !== DD[1] ? (FD = null === DD ? null : {
+                    object: DD[1],
+                    properties: [DD[2]]
+                  }, JD.push(sD)) : (FD.properties.push(DD[2]), JD[JD.length - 1] = `${FD.object} { ${FD.properties.join(", ")} }`)
+                }
+                return JD
+              }
+              const lD = 8, OD = 4, QD = 4, XD = 60;
+
+              function wD(DD, JD) {
+                var FD, kD, UD;
+                const xD = [],
+                  dD = JD.slice(0, lD).map((DD => {
+                    let {
+                      eventType: JD,
+                      values: FD
+                    } = DD;
+                    const kD = (null !== FD && void 0 !== FD ? FD : []).filter((DD => "" !== DD)),
+                      sD = kD.slice(0, OD).join(", ");
+                    return 0 === kD.length ? JD : `${JD} (${sD}${kD.length>OD?", \u2026":""})`
+                  })),
+                  uD = new Set(JD.map((DD => {
+                    let {
+                      eventType: JD
+                    } = DD;
+                    return JD.toLowerCase()
+                  }))),
+                  pD = (null !== (FD = null === DD || void 0 === DD ? void 0 : DD.events) && void 0 !== FD ? FD : []).filter((DD => DD.isLiteralType && !uD.has(DD.eventType.toLowerCase()))).map((DD => DD.eventType)),
+                  jD = [...dD, ...new Set(pD)].slice(0, lD + 2);
+                jD.length > 0 && xD.push(`- Logs these custom events: ${jD.join(", ")}.`);
+                const tD = (0, sD.D)(DD);
+                if (null !== tD && xD.push(`- When a player joins (onPlayerJoin), my code already ${tD}.`), null !== DD && 0 === (null !== (kD = null === (UD = DD.messages) || void 0 === UD ? void 0 : UD.length) && void 0 !== kD ? kD : 0)) {
+                  const JD = DD.playerText.slice(0, QD).map((DD => JSON.stringify(zD(DD, XD))));
+                  JD.length > 0 && xD.push(`- Already shows players messages like ${JD.join(", ")}: an idea can change one, rather than add it again.`)
+                }
+                return xD
+              }
+            }, 9296: (DD, JD, FD) => {
+              FD.d(JD, {
+                b: () => uD,
+                c: () => nD,
+                d: () => rD,
+                e: () => dD,
+                g: () => sD,
+                j: () => xD,
+                l: () => eD,
+                m: () => zD,
+                n: () => tD,
+                o: () => pD
+              });
+              const kD = [{
+                  call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
+                  does: "chat to one player"
+                }, {
+                  call: 'api.broadcastMessage("Text", { color: "gold" })',
+                  does: "chat to all"
+                }, {
+                  call: 'api.sendFlyingMiddleMessage(playerId, ["Text"], 100)',
+                  does: "big text on screen"
+                }, {
+                  call: 'api.giveItem(playerId, "Item Name", 1)',
+                  does: "an item my code or data names, by its Bloxd name"
+                }, {
+                  call: "api.setPosition(playerId, x, y, z)",
+                  does: "teleport"
+                }, {
+                  call: 'api.applyEffect(playerId, "Speed", 10000, { inbuiltLevel: 1 })',
+                  does: '10 s of "Speed", "Jump Boost" or "Health Regen"'
+                }, {
+                  call: "api.setHealth(playerId, 100)",
+                  does: "health"
+                }, {
+                  call: 'api.setClientOption(playerId, "speedMultiplier", 1.5)',
+                  does: "walk speed"
+                }, {
+                  call: "api.getPlayerIds()",
+                  does: "all players, for tick"
+                }],
+                sD = new Set(kD.map((DD => {
+                  let {
+                    call: JD
+                  } = DD;
+                  return /^api\.(\w+)/.exec(JD)[1]
+                }))),
+                UD = "Game API calls";
+
+              function xD() {
+                return [`${UD}, the only ones your code may use (playerId: the player, as my callback names it):`, ...kD.map((DD => {
+                  let {
+                    call: JD,
+                    does: FD
+                  } = DD;
+                  return `- \`${JD}\`: ${FD}`
+                }))]
+              }
+
+              function dD(DD) {
+                const JD = DD.lastIndexOf(".");
+                return -1 === JD ? null : {
+                  object: DD.slice(0, JD),
+                  key: DD.slice(JD + 1)
+                }
+              }
+
+              function uD(DD) {
+                const JD = new Map;
+                for (const {
+                    name: UD
+                  }
+                  of DD) {
+                  var FD, kD, sD;
+                  const DD = null !== (FD = null === (kD = dD(UD)) || void 0 === kD ? void 0 : kD.key) && void 0 !== FD ? FD : UD;
+                  JD.set(DD, (null !== (sD = JD.get(DD)) && void 0 !== sD ? sD : 0) + 1)
+                }
+                return JD
+              }
+
+              function pD(DD, JD) {
+                var FD;
+                const kD = null === (FD = dD(DD)) || void 0 === FD ? void 0 : FD.key;
+                return void 0 !== kD && 1 === JD.get(kD) ? kD : null
+              }
+
+              function zD(DD) {
+                const JD = DD.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(JD) ? Number(JD.replace(/_/g, "")) : null
+              }
+
+              function jD(DD) {
+                const {
+                  name: JD,
+                  value: FD,
+                  declaredWith: kD,
+                  isOwnLine: sD
+                } = DD;
+                if (void 0 === kD || !0 !== sD || FD.includes("\u2026") || /^["'`]/.test(FD)) return null;
+                const UD = dD(JD);
+                return null === UD ? `${kD} ${JD} = ${FD}` : `${UD.key}: ${FD},`
+              }
+
+              function tD(DD) {
+                return null === DD || void 0 === DD ? null : new Map(DD.constants.flatMap((DD => {
+                  const JD = jD(DD);
+                  return null === JD ? [] : [
+                    [DD.name, JD]
+                  ]
+                })))
+              }
+
+              function eD(DD) {
+                const JD = jD(DD);
+                if (null === JD) return null;
+                const FD = dD(DD.name);
+                return `current line \`${JD}\`${null===FD?"":` inside \`${FD.object}\``}`
+              }
+              const yD = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                hD = 200;
+
+              function rD(DD) {
+                const JD = DD.length > hD ? null : yD.exec(DD.trim());
+                return null === JD ? null : {
+                  path: JD[2],
+                  value: JD[3].trim()
+                }
+              }
+              const GD = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                BD = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                LD = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                SD = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                fD = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+
+              function nD(DD, JD, FD, kD) {
+                var sD, UD, xD;
+                let uD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const pD = DD.split("\n").filter((DD => "" !== DD.trim())),
+                  zD = 1 === pD.length ? pD[0].trim() : "",
+                  jD = zD.length > hD ? null : yD.exec(zD);
+                if (null === jD) return {
+                  code: DD,
+                  where: JD
+                };
+                const [, tD, eD, rD] = jD, nD = dD(eD), ID = null !== (sD = null === nD || void 0 === nD ? void 0 : nD.key) && void 0 !== sD ? sD : eD, cD = `${ID}: ${rD.trim()},`, CD = null === JD || null === (UD = LD.exec(JD)) || void 0 === UD ? void 0 : UD[1];
+                if (null !== nD && void 0 !== CD && !qD(CD, nD.object)) return {
+                  code: DD,
+                  where: JD
+                };
+                if (null !== JD && (null === (xD = GD.exec(JD)) || void 0 === xD ? void 0 : xD[1]) === ID) return {
+                  code: cD,
+                  where: JD
+                };
+                const ZD = null === JD ? null : BD.exec(JD);
+                if (null === nD && void 0 === tD && (null === ZD || void 0 === ZD ? void 0 : ZD[2]) === eD) return {
+                  code: `${ZD[1]} ${eD} = ${rD.trim()}`,
+                  where: JD
+                };
+                if (null === nD || !0 !== (null === FD || void 0 === FD ? void 0 : FD.has(eD))) return {
+                  code: DD,
+                  where: JD
+                };
+                if (!(null === JD || /\breplace the line\b/i.test(JD) || [...JD.matchAll(fD)].some((DD => {
+                    let [JD] = DD;
+                    return qD(JD, nD.object)
+                  })))) return {
+                  code: DD,
+                  where: JD
+                };
+                const VD = null === uD || void 0 === uD ? void 0 : uD.get(eD),
+                  bD = null === JD ? null : SD.exec(JD),
+                  TD = void 0 !== VD && VD.startsWith(`${ID}:`) ? VD : null !== bD && bD[1] === eD ? `${ID}: ${bD[2].trim()},` : null;
+                return null !== TD ? {
+                  code: cD,
+                  where: `${kD("Replace the line")} \`${TD}\` ${kD("inside")} \`${nD.object}\``
+                } : {
+                  code: cD,
+                  where: void 0 === CD ? `${kD("Replace the line starting")} \`${ID}:\` ${kD("inside")} \`${nD.object}\`` : JD
+                }
+              }
+
+              function qD(DD, JD) {
+                return DD === JD || JD.startsWith(`${DD}.`)
+              }
+            }, 9217: (DD, JD, FD) => {
+              FD.d(JD, {
+                A: () => nD,
+                C: () => rD,
+                F: () => LD,
+                J: () => fD,
+                N: () => BD,
+                O: () => jD,
+                R: () => pD,
+                S: () => eD,
+                e: () => yD,
+                g: () => dD,
+                h: () => xD,
+                j: () => hD,
+                m: () => tD,
+                p: () => zD,
+                t: () => UD,
+                u: () => sD,
+                y: () => SD
+              });
+              var kD = FD(7627);
+              const sD = 2e3,
+                UD = 2e4;
+
+              function xD(DD) {
+                return DD.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              }
+
+              function dD(DD) {
+                return DD.replace(/\$/g, "\\$")
+              }
+              const uD = /[.!?](?=\s|\*|_|$)|\n|$/g;
+
+              function pD(DD, JD) {
+                uD.lastIndex = JD;
+                const FD = uD.exec(DD);
+                return FD.index + FD[0].length
+              }
+
+              function zD(DD) {
+                return (0, kD.z)(DD, /\s+/g, (0, kD.w)(".!?")).flatMap((DD => DD.split("\n")))
+              }
+
+              function jD(DD, JD) {
+                let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JD;
+                const kD = [...DD.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((DD => DD.index)),
+                  sD = kD.filter((DD => DD < JD)),
+                  UD = kD.find((DD => DD >= FD));
+                return [0 === sD.length ? 0 : sD.at(-1) + 1, void 0 === UD ? DD.length : UD + 1]
+              }
+
+              function tD(DD, JD) {
+                const FD = DD.charCodeAt(JD - 1);
+                return DD.slice(0, JD > 0 && JD < DD.length && FD >= 55296 && FD <= 56319 ? JD - 1 : JD)
+              }
+
+              function eD(DD, JD) {
+                return `${JD}${DD.replace(/\\/g,"\\\\").split(JD).join(`\\${JD}`)}${JD}`
+              }
+
+              function yD(DD) {
+                return DD.charAt(0).toUpperCase() + DD.slice(1)
+              }
+
+              function hD(DD) {
+                return Math.round(DD).toLocaleString("en-US")
+              }
+
+              function rD(DD) {
+                return DD.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((DD => "" !== DD))
+              }
+              const GD = 3;
+
+              function BD(DD, JD) {
+                return rD(DD).filter((DD => DD.length >= GD && !/\d/.test(DD))).map((DD => `${DD} ${JD}`))
+              }
+
+              function LD(DD) {
+                return DD.split(/[\s:_]+/).filter((DD => "" !== DD)).map(xD).join("[`:_\\s]+")
+              }
+
+              function SD(DD) {
+                return rD(DD.split(".").pop())
+              }
+
+              function fD(DD) {
+                return DD.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function nD(DD) {
+                let JD = null;
+                return () => {
+                  const FD = JD ??= DD();
+                  return FD.catch((() => {
+                    JD === FD && (JD = null)
+                  })), FD
+                }
+              }
+            }
+          };
+          Object.freeze(modules);
+          for (const DD in modules) Object.freeze(modules[DD]);

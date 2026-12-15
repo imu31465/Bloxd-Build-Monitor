@@ -1,999 +1,360 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  43269: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      g: () => Op
+  44802: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      openMobLineupPreview: () => vD,
+      openMobPreview: () => gD,
+      openPetPreview: () => PD
     });
-    var Zp = gp(2623);
-    let Tp = !1;
+    var kD = FD(43101),
+      sD = FD(43382),
+      UD = FD(44809),
+      xD = FD(43680),
+      dD = FD(43682),
+      uD = FD(43555),
+      pD = FD(44820),
+      zD = FD(45655),
+      jD = FD(45660),
+      tD = FD(41799),
+      eD = FD(44823),
+      yD = FD(44841),
+      hD = FD(44855),
+      rD = FD(44858),
+      GD = FD(44978),
+      BD = FD(44868),
+      LD = FD(3278),
+      SD = FD(45667),
+      fD = FD(2428);
+    const nD = new Map;
 
-    function zp() {
-      Tp = !0
-    }
-
-    function Op() {
-      Tp && (Tp = !1, (0, Zp.d)())
-    }
-  },
-  41261: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp,
-      h: () => Op,
-      l: () => Dp
-    });
-    let Zp = !1;
-    const Tp = [];
-
-    function zp() {
-      return Zp
-    }
-
-    function Op(pp) {
-      if (Zp === pp) return !1;
-      Zp = pp;
-      for (const op of Tp) op();
-      return !0
-    }
-
-    function Dp(pp) {
-      Tp.push(pp)
-    }
-  },
-  43068: (pp, op, gp) => {
-    gp.d(op, {
-      A: () => cp,
-      C: () => kp,
-      D: () => Wp,
-      G: () => Lp,
-      H: () => Qp,
-      K: () => xp,
-      L: () => np,
-      c: () => Ep,
-      f: () => wp,
-      i: () => sp,
-      m: () => hp,
-      p: () => Jp,
-      q: () => yp,
-      s: () => Gp,
-      t: () => Mp,
-      u: () => mp,
-      v: () => Xp,
-      w: () => fp
-    });
-    var Zp = gp(1894),
-      Tp = gp(20),
-      zp = gp(1662),
-      Op = gp(4213),
-      Dp = gp(7443),
-      ap = gp(7407),
-      Bp = gp(6202);
-    let Ip, lp = !1,
-      bp = !1,
-      jp = !1,
-      qp = !1;
-    const Cp = 1300,
-      ip = 3e3;
-    let Up = 0,
-      rp = !1,
-      dp = !1,
-      Vp = 0;
-    const vp = 2;
-    let Sp = !1,
-      Rp = !1;
-    const Fp = new Set,
-      Ap = new Set;
-
-    function yp() {
-      return lp
-    }
-
-    function sp() {
-      return dp
-    }
-
-    function Jp() {
-      return Rp
-    }
-
-    function Lp() {
-      return (0, zp.B)() && !Rp
-    }
-
-    function kp(pp) {
-      let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (pp !== Rp) {
-        Rp = pp;
-        for (const pp of [...Ap]) pp(Rp);
-        op && xp()
-      }
-    }
-
-    function Mp(pp) {
-      return Ap.add(pp), () => {
-        Ap.delete(pp)
-      }
-    }
-
-    function np() {
-      (0, Dp.k)(Op.q.Menu, (0, zp.B)() ? 0 : Op.q.Menu)
-    }
-
-    function Xp() {
-      dp = !1, Vp = 0, np(), xp()
-    }
-
-    function mp(pp) {
-      return Fp.add(pp), () => {
-        Fp.delete(pp)
-      }
-    }
-
-    function Wp(pp) {
-      bp = !1, pp !== lp && (lp = pp, qp = !1, clearTimeout(Ip), jp = !lp && Sp, lp ? (rp = !1, dp = !1, Vp = 0) : Lp() && !Sp && (dp = !0), Sp = !1, lp && !Lp() && ep(), Kp(), jp && xp())
-    }
-
-    function cp(pp) {
-      pp !== rp && (rp = pp, pp || xp())
-    }
-
-    function Gp() {
-      bp = !1, qp || !0 !== (0, Bp.k)() || (qp = !0, clearTimeout(Ip), Ip = setTimeout(Pp, Cp))
-    }
-
-    function wp() {
-      return (!bp || performance.now() - Up > ip) && (bp = (0, ap.L)().lockPointer(), Up = performance.now()), bp
-    }
-
-    function Pp() {
-      Hp() && Yp() && wp()
-    }
-
-    function Hp() {
-      return Lp() && !lp && !rp && !(0, Zp.j)()
-    }
-
-    function Yp() {
-      return jp && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, Bp.d)()
-    }
-
-    function xp() {
-      Lp() ? Hp() && !dp && Yp() && wp() : lp && !Sp && ep()
-    }
-
-    function Qp() {
-      dp ? (0, Bp.h)() ? tp() : Vp = vp : xp()
-    }
-
-    function Ep() {
-      Vp > 0 && 0 === --Vp && tp()
-    }
-
-    function hp() {
-      Vp = 0
-    }
-
-    function tp() {
-      Hp() && !0 === (0, Bp.k)() && wp()
-    }
-
-    function ep() {
-      Sp = !0, (0, ap.L)().unlockPointer()
-    }
-
-    function fp() {
-      bp = !1, jp = !1, qp = !1, clearTimeout(Ip), rp = !1, dp = !1, Vp = 0, Sp = !1;
-      const pp = lp;
-      lp = !1, pp && Kp()
-    }
-
-    function Kp() {
-      for (const pp of [...Fp]) pp(lp);
-      Tp.e.Zl("pointerLockUpdate", lp)
-    }
-  },
-  41886: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => bp,
-      d: () => Dp,
-      e: () => lp,
-      h: () => Bp,
-      j: () => Op,
-      k: () => Ip,
-      o: () => ap
-    });
-    let Zp = null,
-      Tp = null,
-      zp = null;
-
-    function Op(pp) {
-      Zp = pp
-    }
-
-    function Dp() {
-      return Zp
-    }
-
-    function ap(pp) {
-      Tp = pp
-    }
-
-    function Bp() {
-      return Tp
-    }
-
-    function Ip(pp) {
-      zp = pp
-    }
-
-    function lp() {
-      return zp
-    }
-
-    function bp() {
-      var pp, op;
-      return !0 === (null === (pp = Tp) || void 0 === pp || null === (op = pp.currentViewer) || void 0 === op ? void 0 : op.inPlayback)
-    }
-  },
-  43258: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      g: () => zp,
-      i: () => Dp
-    });
-    var Zp = gp(42882),
-      Tp = gp(40925);
-    new Set(Object.keys({
-      glCalls: !0,
-      glDraws: !0,
-      glBufferBinds: !0,
-      glRangeBinds: !0,
-      glAttributes: !0,
-      glUniforms: !0,
-      glBufferWrites: !0,
-      glBufferBytes: !0,
-      glTextureUploads: !0,
-      glTextureBytes: !0,
-      glPrograms: !0,
-      glTextureBinds: !0
-    }));
-
-    function zp(pp) {
-      if (pp.queries.drawCensus() < Zp.xb.BYTES) return null;
-      const op = pp.memoryData(pp.scratch(), Zp.xb.BYTES, 4, "the draw census");
-      return null === op ? null : {
-        terrainOpaque: Zp.xb.terrainOpaque(op, 0),
-        terrainTransparent: Zp.xb.terrainTransparent(op, 0),
-        terrainPack: Zp.xb.terrainPack(op, 0),
-        earthSky: Zp.xb.earthSky(op, 0),
-        skyMeshes: Zp.xb.skyMeshes(op, 0),
-        regular: Zp.xb.regular(op, 0),
-        thin: Zp.xb.thin(op, 0),
-        line: Zp.xb.line(op, 0),
-        text: Zp.xb.text(op, 0),
-        particles: Zp.xb.particles(op, 0),
-        terrainParts: Zp.xb.terrainParts(op, 0),
-        terrainCompiling: Zp.xb.terrainCompiling(op, 0),
-        ringCopiesMax: Zp.xb.ringCopiesMax(op, 0),
-        ringBusyWrites: Zp.xb.ringBusyWrites(op, 0),
-        glCalls: Zp.xb.glCalls(op, 0),
-        glDraws: Zp.xb.glDraws(op, 0),
-        glBufferBinds: Zp.xb.glBufferBinds(op, 0),
-        glRangeBinds: Zp.xb.glRangeBinds(op, 0),
-        glAttributes: Zp.xb.glAttributes(op, 0),
-        glUniforms: Zp.xb.glUniforms(op, 0),
-        glBufferWrites: Zp.xb.glBufferWrites(op, 0),
-        glBufferBytes: Zp.xb.glBufferBytes(op, 0),
-        glTextureUploads: Zp.xb.glTextureUploads(op, 0),
-        glTextureBytes: Zp.xb.glTextureBytes(op, 0),
-        glPrograms: Zp.xb.glPrograms(op, 0),
-        glTextureBinds: Zp.xb.glTextureBinds(op, 0)
-      }
-    }
-
-    function Op(pp) {
-      const {
-        terrainOpaque: op,
-        terrainTransparent: gp,
-        earthSky: Zp,
-        skyMeshes: Tp,
-        regular: zp,
-        thin: Op,
-        line: Dp,
-        text: ap,
-        particles: Bp
-      } = pp;
-      return op + gp + Zp + Tp + zp + Op + Dp + ap + Bp
-    }
-
-    function Dp() {
-      const pp = (0, Tp.h)();
-      return !0 === (null === pp || void 0 === pp ? void 0 : pp.isCoreRunning) ? function(pp) {
-        const op = zp(pp);
-        if (null === op) return [];
+    function qD(DD, JD) {
+      const FD = function(DD) {
+        return DD.flatMap((DD => {
+          var JD;
+          let [FD, kD] = DD;
+          const sD = void 0 === kD || null === (JD = (0, fD.m)(FD, kD)) || void 0 === JD ? void 0 : JD.attachments;
+          return null !== sD && void 0 !== sD ? sD : []
+        }))
+      }(JD).map((JD => function(DD, JD) {
         const {
-          terrainOpaque: gp,
-          terrainTransparent: Zp,
-          terrainPack: Tp,
-          earthSky: Dp,
-          skyMeshes: ap,
-          regular: Bp,
-          thin: Ip,
-          line: lp,
-          text: bp,
-          particles: jp
-        } = op;
-        return [{
-          label: "Drawn",
-          value: `${Op(op)}`
-        }, {
-          label: "Terrain",
-          value: `${gp} opaque / ${Zp} transparent (${Tp} shader pack)`
-        }, {
-          label: "Meshes / Thin bases",
-          value: `${Bp} / ${Ip}`
-        }, {
-          label: "Text / Lines",
-          value: `${bp} / ${lp}`
-        }, {
-          label: "Sky / Particles",
-          value: `${Dp+ap} / ${jp}`
-        }]
-      }(pp.api) : []
+          modelGlb: FD,
+          texture: kD
+        } = JD, sD = (0, GD.f)(JD), UD = `${(0,BD.k)(FD,kD)}|${sD.keepTransforms}`;
+        let xD = nD.get(UD);
+        return xD || (xD = (0, SD.c)(DD, FD, kD, sD).then(SD.d, (DD => {
+          throw nD.delete(UD), DD
+        })), nD.set(UD, xD)), xD
+      }(DD, JD).then((DD => ({
+        attachment: JD,
+        nodes: DD
+      })), (DD => (console.error(`Mob preview: could not load ${JD.modelGlb}`, DD), null)))));
+      return Promise.all(FD).then((DD => DD.filter((DD => null !== DD))))
     }
-  },
-  43225: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Cp,
-      e: () => jp,
-      g: () => qp
-    });
-    var Zp = gp(2627),
-      Tp = gp(11669),
-      zp = gp(1670),
-      Op = gp(40925),
-      Dp = gp(42912),
-      ap = gp(42921),
-      Bp = gp(42936);
-    const Ip = new zp.b;
-    let lp = !1;
+    var ID = FD(6920),
+      cD = FD(45273),
+      CD = FD(45232),
+      ZD = FD(45279),
+      VD = FD(45215);
+    FD(45672), FD(43745), FD(45679);
+    const bD = Math.PI - Math.PI / 16,
+      TD = 6,
+      iD = Math.PI / 4;
+    let mD = null;
+    const KD = {},
+      ED = new Map;
 
-    function bp(pp) {
-      const op = (0, Op.h)();
-      return null !== op && +pp === op.api.localId
+    function YD() {
+      if (null !== mD) return mD;
+      const DD = document.createElement("canvas");
+      DD.classList.add("MobPreviewCanvas");
+      const JD = new kD.d(DD, !0, {
+        preserveDrawingBuffer: !0
+      });
+      JD.YH = (0, LD.e)().Kj.engine.YH;
+      const FD = new sD.d(JD);
+      FD.clearColor = new xD.f(0, 0, 0, 0), FD.ambientColor = new xD.d(1, 1, 1);
+      const pD = new UD.d("Qt", Math.PI / 2, Math.PI / 2, 1, dD.g.Zero(), FD),
+        zD = new uD.b("light", new dD.g(-.1, 1, -.3), FD);
+      return zD.diffuse = new xD.d(1, 1, 1), zD.specular = new xD.d(1, 1, 1), zD.groundColor = new xD.d(.5, .5, .5), FD.onBeforeCameraRenderObservable.add((() => {
+        const DD = (0, LD.e)();
+        DD.Ej && DD.Kj.iH.flushWithoutCulling()
+      })), mD = {
+        engine: JD,
+        OF: FD,
+        canvas: DD,
+        camera: pD
+      }, mD
     }
 
-    function jp() {
-      lp || (lp = !0, (0, Bp.l)(Dp.o, (pp => {
-        var op, gp;
-        const Zp = (0, ap.f)(Dp.o, pp);
-        if (!(0, ap.e)(Zp)) return;
-        const zp = Zp;
-        (0, Tp.d)(zp.Iz, bp) && qp(zp.lz, {
-          icon: zp.Xz,
-          level: zp.Wz,
-          displayName: null !== (op = zp.bz) && void 0 !== op ? op : null,
-          durationMs: null !== (gp = zp.mz) && void 0 !== gp ? gp : null
-        })
-      })), (0, Bp.l)(Dp.M, (pp => {
-        const op = (0, ap.f)(Dp.M, pp);
-        if (!(0, ap.e)(op)) return;
-        const gp = op;
-        (0, Tp.d)(gp.Iz, bp) && Zp.d.remove(gp.lz)
-      })), (0, Bp.f)((() => {
-        Zp.d.clear()
-      })), (0, Tp.j)((() => {
-        Zp.d.clear()
-      })))
+    function MD(DD) {
+      return KD[DD] ??= (0, rD.n)(DD, YD().OF, !0).catch((JD => {
+        throw delete KD[DD], JD
+      })), KD[DD]
     }
 
-    function qp(pp, op) {
-      Zp.d.update(pp, op), Ip.forEach((op => {
-        op(pp)
-      }))
-    }
-    const Cp = {
-      localEffectUpdated: {
-        watch: pp => Ip.add(pp)
-      }
-    }
-  },
-  43236: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip
-    });
-    var Zp = gp(7419),
-      Tp = gp(7417),
-      zp = gp(42929),
-      Op = gp(42936);
-    const Dp = new Set(Zp.Q),
-      ap = Zp.Q.map((pp => (new TextEncoder).encode(pp))),
-      Bp = new Map;
-
-    function Ip(pp, op) {
-      var gp;
-      return null === (gp = Bp.get(pp)) || void 0 === gp ? void 0 : gp[op]
-    }(0, Op.l)(Zp.yc.NewOtherEntitySettings, (pp => {
-      pp.payloadKind === Tp.Cc.Msgpack && ap.some((op => function(pp, op) {
-        const gp = op[0];
-        for (let Zp = pp.indexOf(gp); - 1 !== Zp && Zp + op.length <= pp.length; Zp = pp.indexOf(gp, Zp + 1)) {
-          let gp = 1;
-          for (; gp < op.length && pp[Zp + gp] === op[gp];) gp++;
-          if (gp === op.length) return !0
-        }
-        return !1
-      }(pp.payload, op))) && function(pp) {
-        if (null === pp || "object" !== typeof pp || null === pp.settings || "object" !== typeof pp.settings) return;
-        const op = String(pp.eId),
-          gp = pp.settings;
-        let Zp = Bp.get(op);
-        for (const Tp in gp) {
-          if (!Dp.has(Tp)) continue;
-          const pp = gp[Tp];
-          null === pp || void 0 === pp ? Zp && delete Zp[Tp] : (Zp ??= {}, Zp[Tp] = pp)
-        }
-        Zp && Bp.set(op, Zp)
-      }((0, zp.e)(pp.payload))
-    })), (0, Op.f)((() => {
-      Bp.clear()
-    }))
-  },
-  43219: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => bp,
-      h: () => ap,
-      k: () => Ip
-    });
-    var Zp = gp(2616),
-      Tp = gp(1670),
-      zp = gp(42912),
-      Op = gp(42921),
-      Dp = gp(42936);
-    const ap = new class {
-      constructor() {
-        this.members = new Map
-      }
-      apply(pp) {
-        const op = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const Zp of pp.Vp) {
-          let pp = this.members.get(Zp.vp);
-          if (pp || (pp = {
-              name: null,
-              settings: {}
-            }, this.members.set(Zp.vp, pp), op.added.push(Zp.vp)), null !== Zp.Sp && (pp.name = Zp.Sp), null !== Zp.Rp || Zp.Fp.length > 0) {
-            const gp = null === Zp.Rp ? {} : JSON.parse(Zp.Rp);
-            Object.assign(pp.settings, gp);
-            for (const op of Zp.Fp) delete pp.settings[op], gp[op] = void 0;
-            op.settingChanges.push({
-              playerId: Zp.vp,
-              settings: gp
-            })
-          }
-        }
-        for (const Zp of pp.Ap) {
-          const pp = this.members.get(Zp);
-          var gp;
-          if (pp) this.members.delete(Zp), op.removed.push({
-            playerId: Zp,
-            name: null !== (gp = pp.name) && void 0 !== gp ? gp : void 0
-          })
-        }
-        return op
-      }
-      has(pp) {
-        return this.members.has(pp)
-      }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(pp) {
-        var op, gp;
-        return null !== (op = null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : void 0
-      }
-      getSettings(pp) {
-        var op;
-        return null === (op = this.members.get(pp)) || void 0 === op ? void 0 : op.settings
-      }
-      getSetting(pp, op) {
-        var gp;
-        return null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.settings[op]
-      }
-      clear() {
-        this.members.clear()
-      }
-    };
-    let Bp = {};
-
-    function Ip(pp) {
-      return Bp[pp]
-    }
-    const lp = new Tp.b;
-
-    function bp(pp) {
-      return lp.add(pp)
+    function ND(DD) {
+      let JD = ED.get(DD);
+      return JD || (JD = ZD.t[DD].loadModel(YD().OF, !1).then((DD => (DD.pI(!1), DD)), (JD => {
+        throw ED.delete(DD), JD
+      })), ED.set(DD, JD)), JD
     }
 
-    function jp(pp) {
-      lp.callEach(pp, "a roster listener")
-    }(0, Dp.l)(zp.V, (pp => {
-      const op = (0, Op.f)(zp.V, pp);
-      if (void 0 === op) return;
-      const gp = op.Vp.some((pp => {
-          let {
-            vp: op,
-            Sp: gp
-          } = pp;
-          return null !== gp && ap.has(op) && ap.getName(op) !== gp
-        })),
-        {
-          added: Tp,
-          removed: Dp,
-          settingChanges: Bp
-        } = ap.apply(op),
-        Ip = new Set;
-      for (const Zp of Bp)
-        for (const pp in Zp.settings) Ip.add(pp);
-      const lp = gp || Tp.length > 0 || Dp.length > 0;
-      (lp || Ip.has("hideNameSeed")) && function() {
-        const pp = new Map;
-        for (const op of ap.ids()) {
-          const gp = ap.getName(op),
-            Zp = ap.getSetting(op, "hideNameSeed");
-          void 0 !== gp && void 0 !== Zp && null !== Zp && pp.set(gp, Zp)
-        }
-        Zp.b.replaceAll(pp)
-      }(), jp({
-        kind: "roster",
-        members: lp,
-        settings: Ip
-      })
-    })), (0, Dp.l)(zp.L, (pp => {
-      const op = (0, Op.f)(zp.L, pp);
-      if (void 0 !== op) {
-        for (const {
-            lZ: pp,
-            bZ: gp,
-            jZ: Zp
-          }
-          of op) Bp[pp] = {
-          ...Bp[pp],
-          [gp]: Zp
-        };
-        jp({
-          kind: "cosmetics",
-          updates: op
-        })
-      }
-    })), (0, Dp.f)((() => {
-      ap.clear(), Bp = {}, Zp.b.clear(), jp({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, Dp.h)((() => {
-      ap.clear(), jp({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  43245: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => sp,
-      e: () => ip,
-      g: () => Mp,
-      k: () => np
-    });
-    var Zp = gp(1597),
-      Tp = gp(767),
-      zp = gp(106),
-      Op = gp(7419),
-      Dp = gp(42882),
-      ap = gp(42906),
-      Bp = gp(40925),
-      Ip = gp(43236),
-      lp = gp(43219),
-      bp = gp(42921),
-      jp = gp(42936);
-
-    function qp(pp) {
+    function aD(DD) {
+      var JD, FD, kD;
       let {
-        deadEId: op,
-        killerEId: gp,
-        killerLifeformType: Zp,
-        withItem: Tp,
-        killstreak: zp
-      } = pp;
-      return {
-        killer: Vp({
-          eId: gp,
-          lifeformType: Zp
-        }),
-        victim: Vp({
-          eId: op
-        }),
-        withItem: Tp,
-        killstreak: zp
-      }
-    }
-
-    function Cp(pp) {
-      let {
-        killer: op,
-        victim: gp,
-        withItem: Zp
-      } = pp;
-      return {
-        killer: Vp(op),
-        victim: Vp(gp),
-        withItem: Zp,
-        killstreak: 0
-      }
-    }
-
-    function ip(pp) {
-      Fp && yp((() => "killed" === pp.kind ? qp(pp.body) : Cp(pp.body)))
-    }
-    const Up = "#2727f1",
-      rp = "#912c2c";
-
-    function dp(pp, op) {
-      var gp;
-      return lp.h.has(pp) ? null === (gp = lp.h.getSettings(pp)) || void 0 === gp ? void 0 : gp[op] : (0, Ip.b)(pp, op)
-    }
-
-    function Vp(pp) {
-      var op, gp, Op, Dp, Ip;
-      let {
-        eId: bp,
-        name: jp,
-        colour: qp,
-        lifeformType: Cp
-      } = pp;
-      if (void 0 === bp || null === bp || "" === bp) {
-        const pp = jp || null;
-        return {
-          id: null,
-          shownName: pp,
-          lifeformType: null === pp && null !== Cp && void 0 !== Cp ? Cp : null,
-          colour: qp || null,
-          local: !1,
-          realName: null
-        }
-      }
-      const ip = String(bp),
-        Vp = null === (op = (0, Bp.h)()) || void 0 === op ? void 0 : op.api,
-        vp = void 0 !== Vp && String(Vp.localId) === ip,
-        Sp = null !== (gp = lp.h.getName(ip)) && void 0 !== gp ? gp : null,
-        Rp = null !== (Op = dp(ip, "hideNameSeed")) && void 0 !== Op ? Op : null;
-      let Fp = null === Sp ? null : (0, Zp.d)(Sp, !zp.featureFlags.canSeeRealPlayerNames, Rp) || null,
-        Ap = null;
-      if (null === Fp && void 0 !== Vp) {
-        const pp = Vp.getEntityType(ip);
-        "Player" !== pp && (Fp = (0, ap.f)(Vp, +ip) || null), Ap = Tp.i.includes(pp) ? pp : null
-      }
-      return {
-        id: ip,
-        shownName: Fp,
-        lifeformType: null === Fp && null !== (Dp = null !== (Ip = Ap) && void 0 !== Ip ? Ip : Cp) && void 0 !== Dp ? Dp : null,
-        colour: qp || dp(ip, "killfeedColour") || (vp ? Up : rp),
-        local: vp,
-        realName: Sp
-      }
-    }
-    const vp = 32;
-    let Sp = [],
-      Rp = null,
-      Fp = !1,
-      Ap = !1;
-
-    function yp(pp) {
-      null === Rp ? (Sp.length === vp && Sp.shift(), Sp.push(pp)) : Rp(pp())
-    }
-
-    function sp() {
-      Ap || (Ap = !0, (0, jp.l)(Op.yc.PlayerKilled, (pp => {
-        const op = (0, bp.i)(pp);
-        (0, bp.e)(op) && yp((() => qp(op)))
-      })), (0, jp.l)(Op.yc.CustomKillfeed, (pp => {
-        const op = (0, bp.i)(pp);
-        (0, bp.e)(op) && (0, bp.e)(op.killer) && (0, bp.e)(op.victim) && yp((() => Cp(op)))
-      })), (0, jp.f)((() => {
-        Sp = []
-      })))
-    }
-    const Jp = Object.freeze([0, 0, 0]),
-      Lp = [0, 0, 0],
-      kp = [0, 0, 0],
-      Mp = {
-        kill: {
-          watch(pp) {
-            if (Fp = !0, 0 === Sp.length) return Rp = pp, () => {
-              Fp = !1, Rp = null
-            };
-            const op = setTimeout((() => {
-              const op = Sp;
-              Sp = [], Rp = pp;
-              for (const Zp of op) try {
-                pp(Zp())
-              } catch (gp) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", gp)
+        mobType: sD,
+        variation: UD,
+        animation: xD
+      } = DD, uD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, GD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, fD = arguments.length > 3 ? arguments[3] : void 0;
+      const nD = null !== (JD = null === uD || void 0 === uD ? void 0 : uD.size) && void 0 !== JD ? JD : 1,
+        TD = null !== (FD = null === uD || void 0 === uD ? void 0 : uD.cosmetics) && void 0 !== FD ? FD : [],
+        iD = null !== (kD = null === uD || void 0 === uD ? void 0 : uD.ZC) && void 0 !== kD ? kD : null;
+      let mD = !1,
+        KD = null,
+        ED = null;
+      const {
+        engine: aD,
+        OF: RD
+      } = YD(), HD = RD.onBeforeRenderObservable.add((() => {
+        var DD;
+        null === (DD = ED) || void 0 === DD || DD.render(aD.getDeltaTime())
+      })), oD = null === iD ? null : ND(iD).catch((DD => (console.error(`Mob preview: could not load ${iD}`, DD), null)));
+      return Promise.all([MD(sD), oD, qD(YD().OF, TD)]).then((DD => {
+        var JD, FD, kD, qD;
+        let [MD, ND, aD] = DD;
+        if (mD) return;
+        const RD = (0, LD.e)().Kj.iH,
+          {
+            hitBoxDimensions: HD
+          } = (0, zD.b)(sD),
+          oD = ID.d / Math.max(HD.height, HD.width);
+        if (KD = (0, rD.h)(sD, oD * nD, !0, !0), RD.setPosition(KD, GD, -HD.height * oD / 2 + (null !== (JD = null === uD || void 0 === uD ? void 0 : uD.lift) && void 0 !== JD ? JD : 0) * ID.h, 0), RD.setRotationEulerY(KD, bD), MD.meshApi instanceof CD.b && TD.length > 0) {
+          for (const [DD, JD] of TD) MD.meshApi.updatePlayerCosmetic(null, KD, DD, JD, !0);
+          ! function(DD, JD) {
+            const FD = (0, LD.e)().Kj.iH;
+            for (const {
+                attachment: UD,
+                nodes: xD
               }
-            }), 0);
-            return () => {
-              clearTimeout(op), Fp = !1, Rp = null
+              of DD) {
+              const DD = xD.get(UD.modelNode);
+              if (!DD) {
+                console.error(`Mob preview: attachment node ${UD.modelNode} not found in ${UD.modelGlb}`);
+                continue
+              }
+              let dD = null;
+              try {
+                dD = (0, BD.c)(DD, `${DD.name}Worn`), (0, SD.l)(dD, UD, FD, JD)
+              } catch (sD) {
+                var kD;
+                console.error(`Mob preview: could not wear ${UD.modelNode} of ${UD.modelGlb}`, sD), null === (kD = dD) || void 0 === kD || kD.dispose()
+              }
             }
+          }(aD, KD)
+        } else MD.meshApi.updateVariation(KD, sD, null !== UD && void 0 !== UD ? UD : "default");
+        null !== iD && null !== ND && function(DD, JD, FD, kD) {
+          var sD;
+          const UD = ZD.t[DD],
+            xD = (0, yD.i)();
+          (0, yD.g)(UD, null === (sD = (0, cD.d)(FD).meshMetadata.heldItemPositionParams) || void 0 === sD ? void 0 : sD.itemOffset, xD);
+          const uD = VD.e * xD.ij.y,
+            zD = xD.usesQuaternion ? xD.quaternion : dD.e.FromEulerVector(xD.rotation),
+            jD = new pD.e(`${JD.name}Hand`, YD().OF);
+          jD.position.lH((0, hD.d)(xD.position, zD, uD, UD.heldModelOffsetY())), jD.rotationQuaternion = zD, jD.ij.set(xD.ij.x, uD, xD.ij.z), JD.clone(`${JD.name}Held`, jD).pI(!0);
+          const tD = (0, LD.e)().Kj.iH;
+          tD.attachTransformNode(jD, kD, tD.getNamedNode(kD, "ArmRightMesh"))
+        }(iD, ND, sD, KD), RD.set(KD, "aOpacity", 1);
+        const gD = null !== (FD = (0, cD.d)(sD).meshMetadata.lifeformTypeForModelOverride) && void 0 !== FD ? FD : sD;
+        ED = new eD.e, ED.thinInstMgr = RD, ED.ZH = KD, ED.WH = RD.vY(KD, 0), ED.modelLifeformType = gD, ED.nodeNameAliases = null !== (kD = null === (qD = (0, jD.c)(gD)) || void 0 === qD ? void 0 : qD.nodeNameAliases) && void 0 !== kD ? kD : null, ED.startAnimation(xD, tD.f.Movement), null === fD || void 0 === fD || fD()
+      })).catch((DD => {
+        console.error(`Mob preview: could not load ${sD}`, DD)
+      })), () => {
+        mD = !0, RD.onBeforeRenderObservable.remove(HD), null !== KD && (0, LD.e)().Kj.iH.delete(KD)
+      }
+    }
+
+    function RD(DD) {
+      let {
+        mobType: JD,
+        variation: FD,
+        metaInfo: kD,
+        tamed: sD
+      } = DD, UD = !1, xD = null, dD = 0;
+      const uD = (0, LD.e)(),
+        pD = uD.Kj.iH,
+        zD = DD => {
+          dD += iD * (DD / 1e3) % (2 * Math.PI), pD.setRotationEulerY(xD, dD)
+        };
+      return MD(JD).then((DD => {
+        if (UD) return;
+        xD = (0, rD.h)(JD, TD, !0, !0), pD.setPosition(xD, 0, -TD, 0), DD.meshApi.updateVariation(xD, JD, FD);
+        const dD = {
+          wool: "Sheared" !== kD,
+          saddle: "Saddled" === kD,
+          antlers: "Antlers" === kD,
+          collar: sD
+        };
+        for (const [JD, FD] of Object.entries(dD)) pD.hasGroup(xD, JD) && DD.meshApi.setMeshGroupVisibility(xD, JD, FD);
+        pD.set(xD, "aOpacity", 1), uD.on("renderTickBegin", zD)
+      })).catch((DD => {
+        console.error(`Pet preview: could not load ${JD}`, DD)
+      })), () => {
+        UD = !0, uD.off("renderTickBegin", zD), null !== xD && pD.delete(xD)
+      }
+    }
+    class HD {
+      constructor(DD, JD) {
+        let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = JD, this.remove = null;
+        const {
+          engine: kD,
+          OF: sD,
+          canvas: UD,
+          camera: xD
+        } = YD();
+        DD.appendChild(UD), xD.fov = FD, xD.radius = ID.h / (2 * Math.tan(FD / 2)), kD.resize(), kD.runRenderLoop((() => {
+          sD.render()
+        }))
+      }
+      show(DD) {
+        var JD;
+        null === (JD = this.remove) || void 0 === JD || JD.call(this), this.remove = this.place(DD)
+      }
+      resize(DD, JD) {
+        const {
+          engine: FD,
+          canvas: kD
+        } = YD();
+        kD.width = DD, kD.height = JD, FD.resize()
+      }
+      close() {
+        var DD;
+        YD().engine.stopRenderLoop(), null === (DD = this.remove) || void 0 === DD || DD.call(this), this.remove = null
+      }
+    }
+    class oD {
+      constructor(DD) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new HD(DD, (() => () => {}), .3)
+      }
+      show(DD) {
+        DD.figures !== this.view.figures && this.preload(DD.figures), this.view = DD, this.place()
+      }
+      resize(DD, JD) {
+        this.preview.resize(DD, JD), this.aspect = DD / JD, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const DD of this.placed) null === DD || void 0 === DD || DD.remove();
+        this.placed = [], this.drawnView = null
+      }
+      preload(DD) {
+        const JD = () => {};
+        MD("NPC").catch(JD);
+        for (const {
+            ZC: FD,
+            cosmetics: kD
           }
-        }
+          of DD) null !== FD && ND(FD).catch(JD), qD(YD().OF, kD).catch(JD)
+      }
+      place() {
+        const {
+          figures: DD,
+          shown: JD
+        } = this.view, FD = DD.map(((FD, kD) => {
+          var sD;
+          const UD = null !== (sD = this.placed[kD]) && void 0 !== sD ? sD : null;
+          if (!JD[kD]) return null === UD || void 0 === UD || UD.remove(), null;
+          const xD = (dD = (kD + .5) / DD.length, uD = this.aspect, (.5 - dD) * ID.h * uD);
+          var dD, uD;
+          if (null !== UD && UD.figure === FD && UD.x === xD) return UD;
+          null === UD || void 0 === UD || UD.remove();
+          const pD = {
+            figure: FD,
+            x: xD,
+            placed: !1,
+            remove: () => {}
+          };
+          return pD.remove = function(DD, JD, FD) {
+            return aD({
+              mobType: "NPC",
+              variation: null,
+              animation: DD.animation
+            }, DD, JD, FD)
+          }(FD, xD, (() => {
+            pD.placed = !0, this.checkDrawn()
+          })), pD
+        }));
+        for (const kD of this.placed.slice(DD.length)) null === kD || void 0 === kD || kD.remove();
+        this.placed = FD, this.checkDrawn()
+      }
+      checkDrawn() {
+        const {
+          view: DD
+        } = this;
+        this.placed.every(((JD, FD) => !DD.shown[FD] || !0 === (null === JD || void 0 === JD ? void 0 : JD.placed))) && this.drawnView !== DD && (this.drawnView = DD, YD().OF.onAfterRenderObservable.addOnce((() => {
+          var JD;
+          this.view === DD && this.drawnView === DD && (null === (JD = DD.onDrawn) || void 0 === JD || JD.call(DD))
+        })))
+      }
+    }
+
+    function gD(DD) {
+      return new HD(DD, aD)
+    }
+
+    function vD(DD) {
+      return new oD(DD)
+    }
+
+    function PD(DD) {
+      return new HD(DD, RD)
+    }
+  },
+  41385: (DD, JD, FD) => {
+    function kD(DD) {
+      let JD = UD[DD];
+      const FD = DD.split(" ");
+      if (FD.splice(FD.length - 2, 2), FD.length > 0) {
+        const DD = FD.join(" "),
+          kD = sD[DD];
+        kD && (JD = kD)
+      }
+      return JD
+    }
+    FD.d(JD, {
+      e: () => UD,
+      h: () => kD
+    });
+    const sD = {
+        Black: [29, 29, 33],
+        Red: [176, 46, 38],
+        Green: [94, 124, 22],
+        Brown: [131, 84, 50],
+        Blue: [60, 68, 170],
+        Purple: [137, 50, 184],
+        Cyan: [22, 156, 156],
+        "Light Gray": [157, 157, 151],
+        Gray: [71, 79, 82],
+        Pink: [243, 139, 170],
+        Lime: [128, 199, 31],
+        Yellow: [254, 216, 61],
+        "Light Blue": [58, 179, 218],
+        Magenta: [199, 78, 189],
+        Orange: [249, 128, 29],
+        White: [249, 255, 254]
       },
-      np = {
-        localPos() {
-          const pp = (0, Bp.h)();
-          if (null === pp) return Jp;
-          const op = pp.api.apiView;
-          for (let gp = 0; gp < 3; gp++) Lp[gp] = Dp.u.localPos(op, 0, gp);
-          return Lp
-        },
-        targetedBlockPos() {
-          const pp = (0, Bp.h)();
-          if (null === pp || Dp.u.targetBlockId(pp.api.apiView, 0) === Dp.Tc) return null;
-          for (let op = 0; op < 3; op++) kp[op] = Dp.u.targetBlock(pp.api.apiView, 0, op);
-          return kp
-        }
+      UD = {
+        "Wood Helmet": [163, 120, 69],
+        "Wood Chestplate": [163, 120, 69],
+        "Wood Leggings": [163, 120, 69],
+        "Wood Boots": [163, 120, 69],
+        "Wood Gauntlets": [163, 120, 69]
       }
-  },
-  42906: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Bp,
-      e: () => ap,
-      f: () => Dp
-    });
-    var Zp = gp(1597),
-      Tp = gp(42882);
-    const zp = new TextDecoder,
-      Op = new TextEncoder;
-
-    function Dp(pp, op) {
-      const gp = pp.queries.entityName(op);
-      if (gp === Tp.Ec) return;
-      const Op = pp.memoryData(pp.scratch(), 4 + gp, 4, "entity_name's answer");
-      if (!Op) return;
-      const Dp = Op.getUint32(0, !0),
-        ap = zp.decode(new Uint8Array(Op.buffer, Op.byteOffset + 4, gp));
-      return (0, Zp.d)(ap, !1, Dp === Tp.Id ? null : Dp)
-    }
-
-    function ap(pp, op, gp) {
-      const Zp = Op.encode(gp);
-      if (Zp.length > Tp.yb) return !1;
-      const zp = pp.memoryView(Uint8Array, pp.scratch(), Zp.length, "has_effect's name");
-      return !!zp && (zp.set(Zp), 1 === pp.queries.hasEffect(op, Zp.length))
-    }
-
-    function Bp(pp, op, gp, Zp) {
-      const Op = pp.queries.blockData(op, gp, Zp);
-      if (Op === Tp.Ec) return;
-      const Dp = pp.memoryView(Uint8Array, pp.scratch(), Op, "block_data's answer");
-      return Dp ? JSON.parse(zp.decode(Dp)) : void 0
-    }
-  },
-  42892: (pp, op, gp) => {
-    gp.d(op, {
-      $: () => rp,
-      B: () => Rp,
-      E: () => Lp,
-      G: () => Vp,
-      K: () => vp,
-      M: () => ip,
-      O: () => yp,
-      R: () => Mp,
-      U: () => qp,
-      X: () => Wp,
-      ab: () => Up,
-      c: () => Tp,
-      db: () => dp,
-      e: () => Xp,
-      f: () => np,
-      hb: () => Sp,
-      i: () => kp,
-      l: () => jp,
-      n: () => Cp,
-      p: () => Jp,
-      r: () => Fp,
-      s: () => mp,
-      w: () => sp,
-      y: () => Ap
-    });
-    var Zp = gp(3905);
-    const Tp = {
-      Chat: 49,
-      UiRequestResponded: 91,
-      CodeCollab: 89,
-      SetCustomLobbyBlock: 60,
-      UpdateBook: 56,
-      UpdateBoard: 33,
-      UpdateMyCosmetic: 45,
-      PlayEmote: 90,
-      ReqDiscordReportKey: 9,
-      UserReport: 11,
-      LobbyReport: 12,
-      CustomGameReport: 13,
-      IgnoreUser: 34,
-      ShopMenuChanged: 26,
-      GeneralCookieSet: 72,
-      CompleteTask: 69,
-      OpenIronChest: 80,
-      ChangeIronChestPasskey: 81,
-      StopSleeping: 78,
-      AnalyticsUpdate: 3,
-      AchievementRequest: 97,
-      GameCodeMessage: 98,
-      UiRequestResp: 15,
-      QteResponse: 16,
-      ItemBought: 25,
-      LeaderboardRequest: 40,
-      UpdateNameTag: 53,
-      LobbyManage: 96
-    };
-
-    function zp(pp, op) {
-      return !ArrayBuffer.isView(pp) || pp instanceof DataView ? Array.isArray(pp) ? pp.map((pp => op(pp))) : pp : Array.from(pp, (pp => op(pp)))
-    }
-
-    function Op(pp) {
-      if ("string" !== typeof pp) return pp;
-      for (let op = 0; op < pp.length; op++) {
-        const gp = pp.charCodeAt(op);
-        if (gp >= 55296 && gp <= 57343) return ap.decode(Dp.encode(pp))
-      }
-      return pp
-    }
-    const Dp = new TextEncoder,
-      ap = new TextDecoder;
-
-    function Bp(pp) {
-      return pp
-    }
-    let Ip;
-
-    function lp(pp) {
-      return null === pp || "object" !== typeof pp ? pp : [Op(pp.policy), Op(pp.fD)]
-    }
-
-    function bp(pp) {
-      return null === pp || "object" !== typeof pp ? pp : [zp(pp.Fg, Bp), zp(pp.Ga, Bp)]
-    }
-
-    function jp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.dD), Op(op.VD)];
-      var op
-    }
-
-    function qp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [op.id, op.ta];
-      var op
-    }
-
-    function Cp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [op.dz, Op(op.Vz), op.vz, Op(op.Fz), op.Jz, op.Lz, op.IO, Op(op.lO), Op(op.bO)];
-      var op
-    }
-
-    function ip(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [zp(op.vO, Bp), op.SO];
-      var op
-    }
-
-    function Up(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [zp(op.oB, (pp => Op(pp))), Op(op.gB), op.ZB];
-      var op
-    }
-
-    function rp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [zp(op.kD, Bp), Op(op.MD), Op(op.nD), op.XD];
-      var op
-    }
-
-    function dp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.bZ), Op(op.jZ)];
-      var op
-    }
-
-    function Vp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.vD)];
-      var op
-    }
-
-    function vp(pp) {
-      return Op(pp)
-    }
-
-    function Sp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.tD), Op(op.eD), Op(op.policy), Op(op.fD), zp(op.KD, (pp => Op(pp)))];
-      var op
-    }
-
-    function Rp(pp) {
-      return lp(pp)
-    }
-
-    function Fp(pp) {
-      return lp(pp)
-    }
-
-    function Ap(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.zD)];
-      var op
-    }
-
-    function yp(pp) {
-      return pp
-    }
-
-    function sp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.RO), Op(op.FO)];
-      var op
-    }
-
-    function Jp(pp) {
-      return Op(pp)
-    }
-
-    function Lp(pp) {
-      return bp(pp)
-    }
-
-    function kp(pp) {
-      return bp(pp)
-    }
-
-    function Mp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.OD)];
-      var op
-    }
-
-    function np(pp) {
-      return (Ip ??= (0, Zp.d)().map((pp => pp.name)), Ip).map((op => {
-        return "string" === typeof(gp = pp[op]) ? Op(gp) : zp(gp, Bp);
-        var gp
-      }))
-    }
-
-    function Xp(pp) {
-      return Op(pp)
-    }
-
-    function mp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [Op(op.Ea), Op(op.ha)];
-      var op
-    }
-
-    function Wp(pp) {
-      return null === (op = pp) || "object" !== typeof op ? op : [op.oa, op.ga, op.Ta];
-      var op
-    }
-  },
-  42964: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      e: () => Dp
-    });
-    var Zp = gp(441),
-      Tp = gp(12454);
-    const zp = new Set(Tp.o),
-      Op = new Map;
-
-    function Dp(pp, op) {
-      let gp = Op.get(op);
-      void 0 === gp && (gp = new Map, Op.set(op, gp));
-      let Tp = gp.get(pp);
-      return void 0 === Tp && (Tp = `${pp}${(0,Zp.z)(op)}`, gp.set(pp, Tp)), Tp
-    }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

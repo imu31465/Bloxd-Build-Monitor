@@ -1,56 +1,56 @@
 export const id = 39;
 export const ids = [39];
 export const modules = {
-  9383: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      clientHintsRead: () => lp,
-      debugDeviceLines: () => jp
+  9600: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      clientHintsRead: () => jD,
+      debugDeviceLines: () => eD
     });
-    var Zp = gp(2453),
-      Tp = gp(106),
-      zp = gp(848),
-      Op = gp(843),
-      Dp = gp(9388),
-      ap = gp(1129),
-      Bp = gp(9394);
-    let Ip = "pending";
-    const lp = (0, Dp.e)().then((pp => {
-      Ip = pp
+    var kD = FD(2578),
+      sD = FD(105),
+      UD = FD(791),
+      xD = FD(786),
+      dD = FD(9608),
+      uD = FD(1048),
+      pD = FD(9612);
+    let zD = "pending";
+    const jD = (0, dD.e)().then((DD => {
+      zD = DD
     }));
 
-    function bp() {
-      const pp = (0, Op.A)(),
-        op = null !== pp && void 0 !== pp ? pp : (0, Op.n)(),
-        gp = (0, Op.m)();
-      return [op ? `webgl ${op.vendor} / ${op.renderer} (${pp?"the renderer's context":"a probe"})` : "webgl ?", gp ? `webgpu adapter ${gp.vendor||"?"}/${gp.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function tD() {
+      const DD = (0, xD.B)(),
+        JD = null !== DD && void 0 !== DD ? DD : (0, xD.q)(),
+        FD = (0, xD.m)();
+      return [JD ? `webgl ${JD.vendor} / ${JD.renderer} (${DD?"the renderer's context":"a probe"})` : "webgl ?", FD ? `webgpu adapter ${FD.vendor||"?"}/${FD.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function jp() {
-      var pp, op, gp, Op, Dp, lp;
-      const jp = (0, Tp.getUserAgentDetails)(),
-        qp = (0, Tp.getOperatingSystem)(),
-        Cp = (0, Bp.g)({
-          os: qp,
+    function eD() {
+      var DD, JD, FD, xD, dD, jD;
+      const eD = (0, sD.getUserAgentDetails)(),
+        yD = (0, sD.getOperatingSystem)(),
+        hD = (0, pD.j)({
+          os: yD,
           userAgent: navigator.userAgent,
-          agent: jp,
-          appIosVersion: ap.m,
-          hintsPlatformVersion: "string" === typeof Ip ? void 0 : Ip.platformVersion
+          agent: eD,
+          appIosVersion: uD.i,
+          hintsPlatformVersion: "string" === typeof zD ? void 0 : zD.platformVersion
         }),
-        ip = (0, Zp.n)(navigator.platform, navigator.maxTouchPoints, zp.siteUsed, (0, Tp.getWebGpuSupported)());
-      return [`os ${qp} ${Cp}; user agent's ${null!==(pp=jp.os.name)&&void 0!==pp?pp:"?"} ${null!==(op=jp.os.version)&&void 0!==op?op:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,Tp.getPlatformType)()}`, `browser ${null!==(gp=jp.browser.name)&&void 0!==gp?gp:"?"} ${null!==(Op=jp.browser.version)&&void 0!==Op?Op:"?"}, engine ${null!==(Dp=jp.engine.name)&&void 0!==Dp?Dp:"?"} ${null!==(lp=jp.engine.version)&&void 0!==lp?lp:"?"}`, `client hints ${"string"===typeof Ip?Ip:(0,Bp.f)(Ip)}`, `gpu ${bp()}`, `client ${Zp.l.client} (${Zp.l.reason})`, `surface site ${zp.siteUsed}, subsite ${zp.subsiteUsed}${zp.isIframed?", iframed":""}, device surface ${null!==ip&&void 0!==ip?ip:"none"}`]
+        rD = (0, kD.v)(navigator.platform, navigator.maxTouchPoints, UD.siteUsed, (0, sD.getWebGpuSupported)());
+      return [`os ${yD} ${hD}; user agent's ${null!==(DD=eD.os.name)&&void 0!==DD?DD:"?"} ${null!==(JD=eD.os.version)&&void 0!==JD?JD:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,sD.getPlatformType)()}`, `browser ${null!==(FD=eD.browser.name)&&void 0!==FD?FD:"?"} ${null!==(xD=eD.browser.version)&&void 0!==xD?xD:"?"}, engine ${null!==(dD=eD.engine.name)&&void 0!==dD?dD:"?"} ${null!==(jD=eD.engine.version)&&void 0!==jD?jD:"?"}`, `client hints ${"string"===typeof zD?zD:(0,pD.h)(zD)}`, `gpu ${tD()}`, `client ${kD.r.client} (${kD.r.reason})`, `surface site ${UD.siteUsed}, subsite ${UD.subsiteUsed}${UD.isIframed?", iframed":""}, device surface ${null!==rD&&void 0!==rD?rD:"none"}`]
     }
   },
-  9394: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ip,
-      f: () => lp,
-      g: () => Dp,
-      j: () => Op,
-      m: () => ap
+  9612: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => zD,
+      h: () => jD,
+      j: () => dD,
+      k: () => xD,
+      o: () => uD
     });
-    var Zp = gp(1119);
-    const Tp = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      zp = {
+    var kD = FD(1037);
+    const sD = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      UD = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -59,115 +59,115 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function Op(pp) {
-      if ("ios" === pp.os) return function(pp) {
-        if (null !== pp.appIosVersion) return {
-          version: pp.appIosVersion,
+    function xD(DD) {
+      if ("ios" === DD.os) return function(DD) {
+        if (null !== DD.appIosVersion) return {
+          version: DD.appIosVersion,
           source: "ios_app"
         };
-        const op = (0, Zp.h)(pp.userAgent);
-        if (null !== op) return {
-          version: op,
+        const JD = (0, kD.f)(DD.userAgent);
+        if (null !== JD) return {
+          version: JD,
           source: "in_app_browser"
         };
         const {
-          browser: gp,
-          os: Tp
-        } = pp.agent;
-        if ("Safari" === gp.name && gp.version) return {
-          version: gp.version,
+          browser: FD,
+          os: sD
+        } = DD.agent;
+        if ("Safari" === FD.name && FD.version) return {
+          version: FD.version,
           source: "safari"
         };
-        const zp = Tp.version;
-        if ("iOS" !== Tp.name || !zp) return {
+        const UD = sD.version;
+        if ("iOS" !== sD.name || !UD) return {
           source: "none",
           why: "a desktop user agent"
         };
-        const [Op, Dp = 0] = zp.split(".").map(Number);
-        return Op < 18 || 18 === Op && Dp < 6 ? {
-          version: zp,
+        const [xD, dD = 0] = UD.split(".").map(Number);
+        return xD < 18 || 18 === xD && dD < 6 ? {
+          version: UD,
           source: "user_agent"
         } : {
           source: "none",
-          why: `the user agent says ${zp}, frozen from iOS 26`
+          why: `the user agent says ${UD}, frozen from iOS 26`
         }
-      }(pp);
-      const op = pp.hintsPlatformVersion;
-      if (op) return {
-        version: op,
+      }(DD);
+      const JD = DD.hintsPlatformVersion;
+      if (JD) return {
+        version: JD,
         source: "client_hints"
       };
-      const gp = pp.agent.os.version;
-      return gp ? {
-        version: gp,
-        source: Tp.has(gp) ? "frozen_user_agent" : "user_agent"
+      const FD = DD.agent.os.version;
+      return FD ? {
+        version: FD,
+        source: sD.has(FD) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function Dp(pp) {
-      const op = Op(pp);
-      if ("none" === op.source) return op.why ? `? (${op.why})` : "?";
-      const gp = "client_hints" === op.source && "windows" === pp.os ? `${ap(op.version)}, ` : "";
-      return `${op.version} (${gp}${zp[op.source]})`
+    function dD(DD) {
+      const JD = xD(DD);
+      if ("none" === JD.source) return JD.why ? `? (${JD.why})` : "?";
+      const FD = "client_hints" === JD.source && "windows" === DD.os ? `${uD(JD.version)}, ` : "";
+      return `${JD.version} (${FD}${UD[JD.source]})`
     }
 
-    function ap(pp) {
-      const op = parseInt(pp, 10);
-      return op >= 13 ? "Windows 11" : op >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function uD(DD) {
+      const JD = parseInt(DD, 10);
+      return JD >= 13 ? "Windows 11" : JD >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function Bp(pp) {
-      var op;
-      return (null !== (op = pp.fullVersionList) && void 0 !== op ? op : []).filter((pp => {
+    function pD(DD) {
+      var JD;
+      return (null !== (JD = DD.fullVersionList) && void 0 !== JD ? JD : []).filter((DD => {
         let {
-          brand: op
-        } = pp;
-        return !/not.a.brand/i.test(op)
+          brand: JD
+        } = DD;
+        return !/not.a.brand/i.test(JD)
       }))
     }
 
-    function Ip(pp) {
-      var op;
-      const gp = Bp(pp),
-        Zp = null !== (op = gp.find((pp => {
+    function zD(DD) {
+      var JD;
+      const FD = pD(DD),
+        kD = null !== (JD = FD.find((DD => {
           let {
-            brand: op
-          } = pp;
-          return "Chromium" !== op
-        }))) && void 0 !== op ? op : gp[0];
-      return null !== Zp && void 0 !== Zp ? Zp : null
+            brand: JD
+          } = DD;
+          return "Chromium" !== JD
+        }))) && void 0 !== JD ? JD : FD[0];
+      return null !== kD && void 0 !== kD ? kD : null
     }
 
-    function lp(pp) {
-      const op = Bp(pp).map((pp => {
+    function jD(DD) {
+      const JD = pD(DD).map((DD => {
         let {
-          brand: op,
-          version: gp
-        } = pp;
-        return `${op} ${gp}`
+          brand: JD,
+          version: FD
+        } = DD;
+        return `${JD} ${FD}`
       }));
-      return `${pp.platform} ${pp.platformVersion||"?"}, ${op.join(", ")||"?"}, ${pp.architecture||"?"} ${pp.bitness||"?"}-bit, model ${pp.model||"?"}, mobile ${pp.mobile}`
+      return `${DD.platform} ${DD.platformVersion||"?"}, ${JD.join(", ")||"?"}, ${DD.architecture||"?"} ${DD.bitness||"?"}-bit, model ${DD.model||"?"}, mobile ${DD.mobile}`
     }
   },
-  9388: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  9608: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => sD
     });
-    let Zp = null;
+    let kD = null;
 
-    function Tp() {
-      return Zp ??= (async () => {
+    function sD() {
+      return kD ??= (async () => {
         try {
-          const pp = navigator.userAgentData;
-          return void 0 === pp ? "none (the browser has none)" : await pp.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (pp) {
-          return `failed (${String(pp)})`
+          const DD = navigator.userAgentData;
+          return void 0 === DD ? "none (the browser has none)" : await DD.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (DD) {
+          return `failed (${String(DD)})`
         }
-      })(), Zp
+      })(), kD
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

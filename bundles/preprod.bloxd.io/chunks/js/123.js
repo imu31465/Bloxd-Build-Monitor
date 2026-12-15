@@ -1,280 +1,602 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  43039: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      e: () => Op
+  7546: (DD, JD, FD) => {
+    FD.d(JD, {
+      $: () => jD,
+      $b: () => bD,
+      A: () => cD,
+      Bb: () => OD,
+      D: () => ID,
+      E: () => xD,
+      F: () => dD,
+      Fb: () => PD,
+      Ib: () => oD,
+      J: () => kD,
+      Kb: () => MD,
+      M: () => UD,
+      Mb: () => RD,
+      Q: () => nD,
+      Qb: () => ND,
+      Sb: () => GD,
+      U: () => DJ,
+      Wb: () => BD,
+      Y: () => tD,
+      Yb: () => TD,
+      Z: () => eD,
+      bb: () => zD,
+      bc: () => aD,
+      cc: () => lD,
+      e: () => SD,
+      eb: () => uD,
+      ec: () => HD,
+      gb: () => qD,
+      h: () => LD,
+      hb: () => pD,
+      hc: () => gD,
+      i: () => WD,
+      ib: () => rD,
+      k: () => fD,
+      kb: () => hD,
+      kc: () => vD,
+      lc: () => ZD,
+      n: () => wD,
+      nc: () => VD,
+      ob: () => iD,
+      oc: () => QD,
+      q: () => yD,
+      qc: () => sD,
+      rb: () => KD,
+      tb: () => ED,
+      tc: () => AD,
+      u: () => CD,
+      xb: () => mD,
+      y: () => XD,
+      zb: () => YD
     });
-    var Zp = gp(20);
-    let Tp = !1;
-
-    function zp() {
-      return Tp
-    }
-
-    function Op(pp) {
-      Tp !== pp && (Tp = pp, Zp.e.Zl("replayViewer|videoExportChanged"))
-    }
-  },
-  38568: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      d: () => zp,
-      f: () => Tp
-    });
-    let Zp = "/";
-
-    function Tp(pp) {
-      Zp = pp
-    }
-
-    function zp() {
-      return Zp
-    }
-    let Op = !1;
-    async function Dp(pp, op) {
-      if (!Op) {
-        Op = !0;
-        try {
-          const [{
-            reloadBloxd: Zp
-          }, {
-            NotificationProvider: Tp
-          }] = await Promise.all([Promise.resolve().then((() => gp(2348))), Promise.resolve().then((() => gp(1840)))]);
-          if (!pp || !0 === await Tp.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              destructive: !0,
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Zp(op)
-        } catch (Zp) {
-          console.error("Leaving the replay failed", Zp)
-        }
-        Op = !1
-      }
-    }
-  },
-  41241: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      e: () => Ip,
-      f: () => jp,
-      h: () => lp
-    });
-    var Zp = gp(441),
-      Tp = gp(1184),
-      zp = gp(1274),
-      Op = gp(33);
-    const Dp = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
+    const kD = 32,
+      sD = 33.333333333333336,
+      UD = {
+        AbiVersion: 0,
+        Status: 1,
+        LastError: 2,
+        ErrorCount: 3,
+        FrameIndex: 4,
+        TicksRun: 5,
+        TicksDropped: 6,
+        Alpha: 7,
+        NetOutPtr: 8,
+        NetOutLen: 9,
+        WorkerOutPtr: 10,
+        WorkerOutLen: 11,
+        EventsPtr: 12,
+        EventsLen: 13,
+        ScenePtr: 14,
+        SceneLen: 15,
+        TickIndex: 16,
+        LastErrorDetail: 17,
+        RenderPending: 18,
+        GpuSampled: 19,
+        GpuTimed: 20,
+        GpuFrameUs: 21,
+        TickUs: 22,
+        RenderUs: 23,
+        FirstView: 24,
+        ChunksCancelled: 25,
+        PingSent: 26,
+        NetInKept: 27,
+        FrameDraw: 28,
+        Pacing: 29,
+        PacingLagUs: 30,
+        LoadSteps: 31
       },
-      ap = "playSessionGameNameWithVariation",
-      Bp = "wasMatchmakePlayer";
-
-    function Ip() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      (0, zp.h)(pp, Dp)
-    }
-
-    function lp() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).setItem(Bp, !0)
-    }
-
-    function bp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      return (0, zp.b)(pp, Dp)
-    }
-
-    function jp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op.n;
-      const gp = (0, zp.b)(op, Dp),
-        Ip = function(pp) {
-          const op = pp.getItem(ap);
-          return "string" !== typeof op ? null : op
-        }(op),
-        lp = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).getItem(Bp)
-        }(op);
-      let bp;
-      return bp = null !== gp && null !== Ip && (0, zp.e)(op, Dp) && function(pp, op, gp) {
-          const Tp = (0, Zp.Ob)(pp),
-            zp = (0, Zp.Ob)(op),
-            Op = (0, Zp.Lb)(pp),
-            Dp = (0, Zp.Lb)(op);
-          return !(Tp !== zp || !gp) || Tp === zp && Op === Dp
-        }(Ip, pp, lp) ? gp : (0, Tp.g)(), (0, zp.l)(op, Dp, bp), op.setItem(ap, pp),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).removeItem(Bp)
-        }(op), bp
-    }
-  },
-  43089: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp,
-      f: () => Dp,
-      j: () => Ip,
-      n: () => Op,
-      o: () => ap,
-      s: () => lp
-    });
-    var Zp = gp(5657);
-    let Tp = null,
-      zp = null;
-
-    function Op(pp, op) {
-      return Tp = pp, zp = null, ap(op), () => {
-        Tp === pp && (Tp = null, zp = null)
-      }
-    }
-
-    function Dp() {
-      return null === zp ? null : {
-        ...zp
-      }
-    }
-
-    function ap(pp) {
-      var op;
-      null !== (op = Tp) && void 0 !== op && op(pp) && (zp = {
-        ...pp
-      })
-    }
-    const Bp = 1;
-
-    function Ip() {
-      return function(pp, op) {
-        return null === pp ? op : null === op ? pp : Math.min(pp, op)
-      }("undefined" === typeof location ? null : function(pp) {
-        const op = new URLSearchParams(pp).get("renderDistanceMax");
-        if (null === op || !/^\d{1,2}$/.test(op)) return null;
-        const gp = Number(op);
-        return gp >= 1 && gp <= 64 ? gp : null
-      }(location.search), (0, Zp.l)() ? Bp : null)
-    }
-
-    function lp(pp, op) {
-      return null === op ? pp : {
-        horizontal: Math.min(pp.horizontal, op),
-        vertical: pp.vertical
-      }
-    }
-
-    function bp(pp, op) {
-      return null === op ? pp : lp(null !== pp && void 0 !== pp ? pp : {
-        horizontal: 1 / 0,
-        vertical: 1 / 0
-      }, op)
-    }
-  },
-  7427: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap,
-      e: () => zp,
-      f: () => Dp
-    });
-    var Zp = gp(4213),
-      Tp = gp(7435);
-
-    function zp(pp) {
-      let {
-        action: op,
-        flags: gp
-      } = pp;
-      return "mid-fire" === op && 0 !== (gp & Zp.c.AltLeftClick)
-    }
-    const Op = new Set;
-
-    function Dp(pp) {
-      return Op.add(pp), () => {
-        Op.delete(pp)
-      }
-    }
-
-    function ap(pp) {
-      const op = Tp.c[255 & pp];
-      if (void 0 === op) return;
-      const gp = pp >>> 8 & 255,
-        zp = {
-          action: op,
-          down: 0 !== (gp & Zp.c.Down),
-          flags: gp,
-          press: pp >>> 16
-        };
-      for (const Zp of Op) Zp(zp)
-    }
-  },
-  43107: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      f: () => zp
-    });
-    let Zp = null;
-
-    function Tp(pp, op) {
-      Zp = {
-        conn: pp,
-        reason: op
-      }
-    }
-
-    function zp(pp) {
-      var op;
-      const gp = (null === (op = Zp) || void 0 === op ? void 0 : op.conn) === pp ? Zp.reason : null;
-      return Zp = null, gp
-    }
-  },
-  40731: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Ip,
-      e: () => ap,
-      f: () => Dp,
-      h: () => Bp
-    });
-    var Zp = gp(2623);
-    let Tp = null,
-      zp = 0;
-    const Op = new Set;
-
-    function Dp() {
-      return Tp
-    }
-
-    function ap() {
-      return zp
-    }
-
-    function Bp(pp) {
-      Tp = pp, zp++, (0, Zp.d)();
-      for (const op of Op) op()
-    }
-
-    function Ip(pp) {
-      Op.add(pp)
-    }
-  },
-  43190: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      e: () => Tp
-    });
-    let Zp = {
-      fire: () => {},
-      close: () => {}
-    };
-
-    function Tp(pp) {
-      Zp = pp
-    }
-
-    function zp() {
-      return Zp
-    }
+      xD = {
+        NotYet: 0,
+        Drawn: 1,
+        Backstop: 2,
+        HeldBackstop: 3
+      },
+      dD = {
+        NotDrawn: 0,
+        Drawn: 1,
+        Paced: 2
+      },
+      uD = {
+        Refused: 0,
+        Drawn: 1,
+        Paced: 2,
+        NotDrawn: 3
+      },
+      pD = {
+        AheadMask: 15,
+        Defaulted: 128,
+        LagsShift: 8,
+        CountMask: 4095
+      },
+      zD = {
+        TerrainDrawn: 1,
+        ChunkRequested: 2,
+        ChunkStored: 4,
+        MeshLanded: 8,
+        PlayerChunk: 16,
+        WorldgenQueued: 128,
+        WorldgenGenerated: 256
+      },
+      jD = {
+        PlayerBound: 32,
+        JoinPreload: 64
+      },
+      tD = 14,
+      eD = {
+        ChunksReceived: 0,
+        ChunksStored: 1,
+        JobsSent: 2,
+        JobsDone: 3,
+        JobsInFlight: 4,
+        WorkersLive: 5,
+        WorkersRetired: 6,
+        ViewQueuedPrograms: 7,
+        FirstViewLinkMs: 8,
+        FirstViewTerrainMs: 9,
+        FirstViewHeldMs: 10,
+        FirstViewOtherMs: 11,
+        FirstViewGaps: 12,
+        FirstViewGapMs: 13
+      },
+      yD = {
+        Look: 0,
+        Remesh: 1,
+        CameraSet: 2
+      },
+      hD = 8,
+      rD = 1,
+      GD = {
+        Edit: 0,
+        Sent: 1,
+        Done: 2,
+        Failed: 3,
+        Shown: 4,
+        Replaced: 5,
+        Emptied: 6,
+        Stale: 7,
+        Audit: 8
+      },
+      BD = {
+        Empty: 1,
+        OldGeneration: 2,
+        Waiting: 4,
+        KeptLast: 8
+      },
+      LD = 6,
+      SD = 1,
+      fD = {
+        SetCamDir: 0,
+        Forced: 1,
+        ScriptedTake: 2,
+        ScriptedPose: 3,
+        ScriptedRelease: 4
+      },
+      nD = {
+        KeyDown: 1,
+        KeyUp: 2,
+        MouseMove: 3,
+        MouseDown: 4,
+        MouseUp: 5,
+        Wheel: 6,
+        TouchStart: 7,
+        TouchMove: 8,
+        TouchEnd: 9,
+        TouchCancel: 10,
+        PointerLock: 11,
+        Resize: 12,
+        Focus: 13,
+        Blur: 14,
+        UiPrefs: 15,
+        Binding: 16,
+        UiCapture: 17,
+        Sensitivity: 18,
+        Joystick: 19,
+        TouchButton: 20,
+        TouchZone: 21,
+        Options: 22,
+        AntiCheat: 23,
+        PadAction: 24,
+        PadLook: 25,
+        EnvPrefs: 32
+      },
+      qD = {
+        Frame: 1,
+        Open: 2,
+        Close: 3
+      },
+      ID = {
+        RawMessage: 1,
+        CoreErrors: 2,
+        LocalHurt: 16,
+        AttackHit: 17,
+        HealthChanged: 18,
+        LocalPlayerBound: 19,
+        ConnectionState: 20,
+        ReconnectGrace: 5,
+        GameCalls: 96,
+        JoinPreloadEnded: 6,
+        LocalTeleported: 21,
+        PhysicsType: 22,
+        VehicleEffect: 23,
+        InputAction: 24,
+        ZoomChanged: 25,
+        ZoomDisabled: 26,
+        SendRefused: 27,
+        KeepAliveDue: 28,
+        GameCamera: 29,
+        BhopDisabled: 30,
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        EnvLighting: 54,
+        SkyImages: 64,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62,
+        Images: 128,
+        ModelRequests: 129,
+        ModelTaken: 130,
+        RenderReload: 3,
+        TerrainTexturesWanted: 4
+      },
+      cD = {
+        EntityInfo: 1,
+        EntityTable: 2,
+        CoreErrors: 4,
+        Other: 8,
+        NetSession: 16,
+        ItemsUi: 32,
+        PlayerHud: 64,
+        GameCalls: 128
+      },
+      CD = 4,
+      ZD = 4,
+      VD = 65535,
+      bD = {
+        Open: 1,
+        TooLarge: 2,
+        NothingStaged: 3,
+        NotPlayback: 4,
+        NotOpen: 5,
+        BadValue: 6,
+        Crop: 7,
+        NotLive: 8,
+        ModuleLoad: 9,
+        ModuleTrap: 10,
+        Port: 11
+      },
+      TD = {
+        Busy: 0,
+        Range: 1,
+        OtherBody: 2,
+        TooLarge: 3,
+        Corrupt: 4,
+        Ended: 5
+      },
+      iD = 88,
+      mD = 0,
+      KD = 24,
+      ED = 48,
+      YD = 80,
+      MD = {
+        FilePartDone: 526,
+        FileDone: 527,
+        Control: 528,
+        Prefs: 529,
+        Option: 530,
+        FlyingText: 531,
+        PlayerKilled: 532,
+        Killfeed: 533,
+        Session: 534
+      },
+      ND = {
+        ToggleRecording: 0,
+        SaveClip: 1,
+        ViewerOpened: 2,
+        ViewerClosed: 3
+      },
+      aD = {
+        Clip: 0,
+        Recording: 1,
+        Edited: 2
+      },
+      RD = {
+        RecordingStarted: 0,
+        RecordingStopped: 1,
+        RecordingDiscarded: 2,
+        ClipSaved: 3,
+        ClipEmpty: 4,
+        ClippingNotOn: 5,
+        Disallowed: 6,
+        ClippingOn: 7,
+        ClippingOff: 8,
+        LimitReached: 9,
+        ClipSettingsChanged: 10,
+        SaveBusy: 11,
+        CloseViewerFirst: 12,
+        FileDiscarded: 13,
+        SaveFailed: 14,
+        RecordingTurnedOff: 15
+      },
+      HD = {
+        Cleared: 0,
+        Text: 1,
+        Int: 2,
+        Double: 3
+      },
+      oD = 65535,
+      gD = {
+        FlyingText: 1,
+        PlayerKilled: 2,
+        Killfeed: 3
+      },
+      vD = {
+        None: 0,
+        Paused: 1,
+        Playing: 2,
+        Cropping: 3,
+        Loading: 4
+      },
+      PD = 2,
+      lD = {
+        UiText: 0,
+        Environment: 6,
+        Hud: 12,
+        Count: 19
+      },
+      OD = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      QD = {
+        SkyTable: 600,
+        SkyImagesReady: 601,
+        SkyTableHeaderBytes: 8,
+        SkyTableEntryBytes: 92,
+        SkyImagesReadyBytes: 32,
+        KindNone: 0,
+        KindCustom: 1,
+        KindEarth: 2,
+        AddedId: 65534,
+        MaxAdded: 32,
+        CubeFaces: 6,
+        Failed: 0
+      },
+      XD = {
+        Bytes: 88,
+        Inclination: 0,
+        Turbidity: 1,
+        Luminance: 2,
+        Rayleigh: 3,
+        MieCoefficient: 4,
+        MieDirectionalG: 5,
+        Distance: 6,
+        Azimuth: 7,
+        Params: 8,
+        SunPosition: 256,
+        CameraOffsetX: 512,
+        CameraOffsetY: 1024,
+        CameraOffsetZ: 2048,
+        Up: 4096,
+        VertexTint: 8192,
+        UseSunPosition: 16384,
+        Dithering: 32768,
+        InfiniteDistance: 65536,
+        SunPositionAt: 32,
+        CameraOffsetAt: 44,
+        UpAt: 56,
+        VertexTintAt: 68,
+        PresentAt: 80,
+        FlagsAt: 84
+      },
+      wD = {
+        None: 0,
+        InputOverCapacity: 1,
+        InputTruncated: 2,
+        InputUnknownKind: 3,
+        InputNonFinite: 4,
+        NetOverCapacity: 16,
+        NetTruncated: 17,
+        NetOversize: 18,
+        NetBadKind: 19,
+        NetConnUnknown: 20,
+        NetConnBackwards: 21,
+        WorkerOverCapacity: 32,
+        WorkerTruncated: 33,
+        WorkerUnknownKind: 34,
+        TimeNonFinite: 48,
+        TimeBackwards: 49,
+        GameCallThrew: 50,
+        ResumeUnconsumed: 51,
+        CallLogMismatch: 52,
+        TerrainTextureRefused: 53,
+        TerrainTextureMissing: 54,
+        ShaderPackRefused: 55,
+        ReserveTooLarge: 64,
+        ReserveFailed: 65,
+        GrowFailed: 66,
+        EventOversize: 80,
+        OutputFull: 81,
+        StateCorrupt: 128,
+        OriginRefused: 129,
+        CoreBusy: 138,
+        WorldWorldgenRefused: 88,
+        WorldWorldgenResultMalformed: 89,
+        WorldBlockDataInvalid: 90,
+        WorldNetDecode: 96,
+        WorldChunkId: 97,
+        WorldChunkVoxels: 98,
+        WorldChunkLight: 99,
+        WorldSendFailed: 100,
+        WorldEditInvalid: 101,
+        WorldPlayerInvalid: 102,
+        WorldNoVoxels: 103,
+        WorldStoreCorrupt: 224,
+        WorldWorldgenTrapped: 226,
+        WorldRegistryInvalid: 227,
+        WorldStreamStartInvalid: 228,
+        PresentationRigRefused: 160,
+        PresentationSceneRefused: 161,
+        PresentationModelMissing: 162,
+        PresentationAnimDecode: 163,
+        PresentationSettingDecode: 164,
+        PresentationParticleDecode: 165,
+        PresentationNodeUnknown: 166,
+        PresentationStateFull: 167,
+        PresentationBindingUnfit: 168,
+        PresentationClipUnplayable: 169,
+        PresentationObjectOpsDropped: 170,
+        PresentationImageFailed: 171,
+        PresentationDracoFailure: 144,
+        NetNotGameRoom: 184,
+        NetEnvelope: 185,
+        NetMessageDecode: 186,
+        NetNoHandshake: 187,
+        NetRejoin: 188,
+        NetHandshake: 189,
+        NetSchemaDesync: 136,
+        ReplicationUnknownType: 192,
+        ReplicationBadId: 193,
+        ReplicationFull: 194,
+        ReplicationNamesFull: 195,
+        ReplicationRosterFull: 196,
+        ReplicationEffectsFull: 197,
+        ReplicationNoDecoder: 198,
+        ReplicationResetFailed: 137,
+        OptionsMalformed: 56,
+        OptionsRecordBad: 57,
+        ItemsDeadlinesFull: 73,
+        ItemsThrowablesFull: 75,
+        ItemsSendLatchFull: 76,
+        ItemsBadSlotJson: 77,
+        ItemsUnknownItem: 78,
+        ItemsMessageDecode: 79,
+        ItemsRecipeBad: 82,
+        ItemsSendFailed: 83,
+        ItemsMarkerLost: 84,
+        ItemsCallStackFull: 85,
+        ItemsUiDropsFull: 272,
+        ItemsReplayRefused: 273,
+        ApiCmdUnknownKind: 67,
+        ApiCmdBadLength: 68,
+        ApiCmdTruncated: 69,
+        ApiQueryBadArgs: 70,
+        ApiScratchTooLarge: 71,
+        AudioUnknownSound: 86,
+        JobsRefused: 104,
+        JobsResultMalformed: 105,
+        JobsUnknownJob: 106,
+        JobsWorkerIndexInvalid: 107,
+        JobsWorkerOutFull: 108,
+        JobsTablesRefused: 109,
+        JobsVisInputRefused: 110,
+        JobsKeyInvalid: 111,
+        JobsTrapped: 288,
+        JobsTrapGaveUp: 289,
+        JobsTablesRetired: 290,
+        JobsHeapGaveUp: 291,
+        JobsTablesTrapped: 232,
+        JobsWorkerTablesRefused: 233,
+        EffectsUnknownPreset: 256,
+        EffectsParticleCmdBad: 257,
+        EffectsParticleKeysFull: 258,
+        EffectsUnknownAnchor: 259,
+        EffectsGrowingFull: 260,
+        EffectsMessageDecode: 261,
+        EnvUnknownSky: 264,
+        EnvSkyTableBad: 265,
+        EnvSkyRowsRefused: 266,
+        EnvSkyReleasesLost: 267,
+        EnvOverlayRowsRefused: 268,
+        SendsSendRefused: 58,
+        SendsSendMalformed: 59,
+        SendsSendQueueFull: 60,
+        SendsAntiCheatRecordBad: 61,
+        SendsSendFailed: 62,
+        RenderDeviceLost: 176,
+        RenderSceneRowNotDrawn: 177,
+        RenderChunkMeshNotDrawn: 178,
+        RenderShaderPackNotRun: 179,
+        RenderInternal: 180,
+        RenderCaveCullingOff: 181,
+        RenderGlErrorAfterRestore: 182,
+        RenderSerialLinks: 183,
+        RenderOutOfMemory: 200,
+        RenderValidation: 201,
+        RenderSurfaceUnusable: 202,
+        RenderPipelineFailed: 203,
+        RenderStateCorrupt: 204,
+        RenderDeviceUnrecoverable: 205,
+        PlayerMessageDecode: 112,
+        PlayerMovementFailed: 113,
+        PlayerPhysicsFailed: 114,
+        PlayerConfirmQueueFull: 115,
+        PlayerSendFailed: 116,
+        PlayerBadPhysicsState: 117,
+        PlayerBadOverride: 118,
+        PlayerNonFinitePosition: 119,
+        PlayerEventsFull: 120,
+        PlayerMultiplierSetDropped: 121,
+        CameraNonFinite: 126,
+        CameraCmdBad: 127,
+        CameraScriptedPoseRefused: 296,
+        InputBadKey: 122,
+        InputBadAction: 123,
+        InputBadTouch: 124,
+        InputEdgesFull: 125,
+        ReplayDrops: 87,
+        ReplayRecorderDrops: 304
+      },
+      WD = 8,
+      AD = {
+        GameCodeMessage: 4,
+        NewOtherEntitySettings: 23,
+        NewClientOptions: 37,
+        Chat: 64,
+        ChatRemoved: 108,
+        UiRequestPopup: 8,
+        TaskProgress: 9,
+        CustomKillfeed: 15,
+        TopRightHelper: 24,
+        NewUiRequest: 51,
+        PlayerKilled: 61,
+        OverShopInfo: 43,
+        ShowShopTutorial: 76,
+        SetCookie: 0,
+        LeaveValues: 85,
+        CustomAnalyticsEvent: 31,
+        ProgressionEvent: 19,
+        ResourceEvent: 22,
+        LeaderboardResponse: 30,
+        ResumeComplete: 105,
+        ProgressBarUpdate: 33,
+        RemoveMiddleScreenBar: 90,
+        WorldVariation: 5,
+        EditItemCraftingRecipes: 78
+      },
+      DJ = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

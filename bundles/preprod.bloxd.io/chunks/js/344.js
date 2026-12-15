@@ -1,544 +1,1127 @@
 export const id = 344;
 export const ids = [344];
 export const modules = {
-  44493: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => vp,
-      d: () => dp
+  43855: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => uD,
+      d: () => dD,
+      e: () => xD
     });
-    var Zp = gp(42356),
-      Tp = gp(42358),
-      zp = gp(42143),
-      Op = gp(42311),
-      Dp = gp(42350),
-      ap = gp(42347),
-      Bp = gp(42190),
-      Ip = gp(42197),
-      lp = gp(42442),
-      bp = gp(42544),
-      jp = gp(42413);
+    var kD = FD(43861),
+      sD = FD(7543),
+      UD = FD(43868);
 
-    function qp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const Zp = op.width,
-        Tp = op.height;
-      if (pp instanceof Float32Array) {
-        let op = pp.byteLength / pp.BYTES_PER_ELEMENT;
-        const gp = new Uint8Array(op);
-        for (; --op >= 0;) {
-          let Zp = pp[op];
-          Zp < 0 ? Zp = 0 : Zp > 1 && (Zp = 1), gp[op] = 255 * Zp
+    function xD(DD) {
+      return DD.payloadKind === sD.xc.Msgpack ? (0, kD.e)(DD.payload) : void 0
+    }
+
+    function dD(DD, JD) {
+      if (JD.payloadKind === sD.xc.Bytes || JD.payloadKind === sD.xc.MsgpackBin) return (0, UD.c)(DD, JD.payload)
+    }
+
+    function uD(DD) {
+      return null !== DD && "object" === typeof DD
+    }
+  },
+  43873: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => jD,
+      f: () => tD,
+      i: () => eD,
+      l: () => zD,
+      p: () => rD
+    });
+    var kD = FD(7543),
+      sD = FD(41507);
+    const UD = new Map,
+      xD = new Set,
+      dD = new Set;
+    let uD = 0,
+      pD = 0;
+
+    function zD(DD, JD) {
+      let FD = UD.get(DD);
+      return FD || (FD = new Set, UD.set(DD, FD)), FD.add(JD), () => {
+        FD.delete(JD)
+      }
+    }
+
+    function jD() {
+      return 0 !== uD
+    }
+
+    function tD(DD) {
+      return xD.add(DD), () => {
+        xD.delete(DD)
+      }
+    }
+
+    function eD(DD) {
+      return dD.add(DD), () => {
+        dD.delete(DD)
+      }
+    }
+    const yD = "A raw message listener threw";
+
+    function hD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xD;
+      for (const kD of JD) try {
+        kD()
+      } catch (FD) {
+        DD ? (0, sD.n)(FD, yD) : console.error(yD, FD)
+      }
+    }
+    const rD = {
+      fire: function(DD) {
+        if ("connection" === DD.type) {
+          const JD = DD.phase === kD.F.Activated && DD.conn !== uD && DD.conn > pD,
+            FD = (DD.phase === kD.F.Left || DD.phase === kD.F.Closed) && DD.conn === uD;
+          return void(JD || FD ? (uD = JD ? DD.conn : 0, hD(!0)) : DD.phase === kD.F.Resumed && 0 !== uD && DD.conn > pD && (uD = DD.conn, hD(!0, dD)))
         }
-        pp = gp
+        const JD = UD.get(DD.au);
+        if (JD && DD.conn === uD && 0 !== uD)
+          for (const kD of JD) try {
+            kD(DD)
+          } catch (FD) {
+            (0, sD.n)(FD, yD)
+          }
+      },
+      close: function(DD) {
+        pD = Math.max(pD, DD, uD), 0 !== uD && (uD = 0, hD(!1))
       }
-      const zp = document.createElement("canvas");
-      zp.width = Zp, zp.height = Tp;
-      const Op = zp.getContext("2d");
-      if (!Op) return null;
-      const Dp = Op.createImageData(Zp, Tp);
-      if (Dp.data.set(pp), Op.putImageData(Dp, 0, 0), gp) {
-        const pp = document.createElement("canvas");
-        pp.width = Zp, pp.height = Tp;
-        const op = pp.getContext("2d");
-        return op ? (op.translate(0, Tp), op.scale(1, -1), op.drawImage(zp, 0, 0), pp.toDataURL("image/png")) : null
+    }
+  },
+  43861: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => sD,
+      f: () => zD
+    });
+    const kD = new TextDecoder;
+
+    function sD(DD) {
+      const JD = new UD(DD),
+        FD = JD.value();
+      if (JD.at !== DD.length) throw new Error(`msgpack: ${DD.length-JD.at} bytes after the value`);
+      return FD
+    }
+    class UD {
+      constructor(DD) {
+        this.bytes = DD, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(DD.buffer, DD.byteOffset, DD.byteLength)
       }
-      return zp.toDataURL("image/png")
+      value() {
+        const DD = this.u8();
+        if (DD <= 127) return DD;
+        if (DD >= 224) return DD - 256;
+        if (DD >= 128 && DD <= 143) return this.map(15 & DD);
+        if (DD >= 144 && DD <= 159) return this.array(15 & DD);
+        if (DD >= 160 && DD <= 191) return this.str(31 & DD);
+        switch (DD) {
+          case 192:
+            return null;
+          case 194:
+            return !1;
+          case 195:
+            return !0;
+          case 196:
+            return this.bin(this.u8());
+          case 197:
+            return this.bin(this.u16());
+          case 198:
+            return this.bin(this.u32());
+          case 199:
+            return this.ext(this.u8());
+          case 200:
+            return this.ext(this.u16());
+          case 201:
+            return this.ext(this.u32());
+          case 202:
+            return this.view.getFloat32(this.take(4), !1);
+          case 203:
+            return this.view.getFloat64(this.take(8), !1);
+          case 204:
+            return this.u8();
+          case 205:
+            return this.u16();
+          case 206:
+            return this.u32();
+          case 207:
+            return this.int64(!1);
+          case 208:
+            return this.view.getInt8(this.take(1));
+          case 209:
+            return this.view.getInt16(this.take(2), !1);
+          case 210:
+            return this.view.getInt32(this.take(4), !1);
+          case 211:
+            return this.int64(!0);
+          case 212:
+            return this.ext(1);
+          case 213:
+            return this.ext(2);
+          case 214:
+            return this.ext(4);
+          case 215:
+            return this.ext(8);
+          case 216:
+            return this.ext(16);
+          case 217:
+            return this.str(this.u8());
+          case 218:
+            return this.str(this.u16());
+          case 219:
+            return this.str(this.u32());
+          case 220:
+            return this.array(this.u16());
+          case 221:
+            return this.array(this.u32());
+          case 222:
+            return this.map(this.u16());
+          case 223:
+            return this.map(this.u32());
+          default:
+            throw new Error(`msgpack: unknown byte 0x${DD.toString(16)} at ${this.at-1}`)
+        }
+      }
+      take(DD) {
+        const JD = this.at;
+        if (JD + DD > this.bytes.length) throw new Error(`msgpack: ${DD} bytes past the end at ${JD}`);
+        return this.at = JD + DD, JD
+      }
+      u8() {
+        return this.view.getUint8(this.take(1))
+      }
+      u16() {
+        return this.view.getUint16(this.take(2), !1)
+      }
+      u32() {
+        return this.view.getUint32(this.take(4), !1)
+      }
+      int64(DD) {
+        const JD = this.take(8);
+        return DD ? this.view.getBigInt64(JD, !1) : this.view.getBigUint64(JD, !1)
+      }
+      str(DD) {
+        const JD = this.take(DD),
+          FD = this.bytes;
+        if (DD < 16) {
+          let sD = "";
+          for (let UD = JD; UD < JD + DD; UD++) {
+            const xD = FD[UD];
+            if (xD >= 128) return kD.decode(FD.subarray(JD, JD + DD));
+            sD += String.fromCharCode(xD)
+          }
+          return sD
+        }
+        return kD.decode(FD.subarray(JD, JD + DD))
+      }
+      bin(DD) {
+        const JD = this.take(DD);
+        return this.bytes.subarray(JD, JD + DD)
+      }
+      enter() {
+        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
+      }
+      array(DD) {
+        this.enter();
+        const JD = [];
+        for (let FD = 0; FD < DD; FD++) JD.push(this.value());
+        return this.depth--, JD
+      }
+      map(DD) {
+        this.enter();
+        const JD = {};
+        for (let FD = 0; FD < DD; FD++) {
+          const DD = this.value(),
+            FD = this.value();
+          JD["__proto__" === DD ? "__proto_" : String(DD)] = FD
+        }
+        return this.depth--, JD
+      }
+      ext(DD) {
+        const JD = this.view.getInt8(this.take(1)),
+          FD = this.take(DD);
+        if (0 !== JD) {
+          if (-1 === JD) {
+            if (1 === DD) return new Date(NaN);
+            if (4 === DD) return new Date(1e3 * this.view.getUint32(FD, !1));
+            if (8 === DD) {
+              const DD = this.view.getUint32(FD, !1),
+                JD = DD >>> 2,
+                kD = 4294967296 * (3 & DD) + this.view.getUint32(FD + 4, !1);
+              return new Date(1e3 * kD + JD / 1e6)
+            }
+            if (12 === DD) {
+              const DD = this.view.getUint32(FD, !1),
+                JD = 4294967296 * this.view.getInt32(FD + 4, !1) + this.view.getUint32(FD + 8, !1);
+              return new Date(1e3 * JD + DD / 1e6)
+            }
+          }
+          throw new Error(`msgpack: ext type ${JD} of ${DD} bytes`)
+        }
+      }
+    }
+    const xD = new TextEncoder,
+      dD = -(2n ** 63n),
+      uD = 2n ** 63n - 1n,
+      pD = 2n ** 64n - 1n;
+
+    function zD(DD) {
+      const JD = new jD;
+      return JD.value(DD, 0), JD.bytes()
+    }
+    class jD {
+      constructor() {
+        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
+      }
+      bytes() {
+        return this.buf.subarray(0, this.at)
+      }
+      value(DD, JD) {
+        if (JD > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof DD) {
+          case "undefined":
+            return this.u8(212), this.u8(0), void this.u8(0);
+          case "boolean":
+            return void this.u8(DD ? 195 : 194);
+          case "number":
+            return void this.number(DD);
+          case "bigint":
+            return void this.bigint(DD);
+          case "string":
+            return void this.string(DD);
+          case "object":
+            if (null === DD) this.u8(192);
+            else if (DD instanceof Uint8Array) this.head(DD.length, 196, -1, 197, 198), this.room(DD.length), this.buf.set(DD, this.at), this.at += DD.length;
+            else if (Array.isArray(DD)) {
+              this.head(DD.length, 220, 144, 220, 221);
+              for (const FD of DD) this.value(FD, JD + 1)
+            } else {
+              var FD, kD;
+              if (Object.getPrototypeOf(DD) !== Object.prototype && null !== Object.getPrototypeOf(DD)) throw new Error(`msgpack: can't encode a ${null!==(FD=null===(kD=DD.constructor)||void 0===kD?void 0:kD.name)&&void 0!==FD?FD:"object"}`);
+              {
+                const FD = Object.keys(DD);
+                this.head(FD.length, 222, 128, 222, 223);
+                for (const kD of FD) this.string(kD), this.value(DD[kD], JD + 1)
+              }
+            }
+            return;
+          default:
+            throw new Error("msgpack: can't encode a " + typeof DD)
+        }
+      }
+      number(DD) {
+        Number.isInteger(DD) && DD >= -2147483648 && DD <= 4294967295 ? DD >= 0 ? DD < 128 ? this.u8(DD) : DD < 256 ? (this.u8(204), this.u8(DD)) : DD < 65536 ? (this.u8(205), this.u16(DD)) : (this.u8(206), this.u32(DD)) : DD >= -32 ? this.u8(DD + 256) : DD >= -128 ? (this.u8(208), this.u8(DD + 256)) : DD >= -32768 ? (this.u8(209), this.u16(DD + 65536)) : (this.u8(210), this.u32(DD >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, DD, !1), this.at += 8)
+      }
+      bigint(DD) {
+        const JD = DD >= dD && DD <= uD;
+        if (!JD && (DD < 0n || DD > pD)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(JD ? 211 : 207), this.room(8), JD ? this.view.setBigInt64(this.at, DD, !1) : this.view.setBigUint64(this.at, DD, !1), this.at += 8
+      }
+      string(DD) {
+        const JD = xD.encode(DD);
+        this.head(JD.length, 217, 160, 218, 219), this.room(JD.length), this.buf.set(JD, this.at), this.at += JD.length
+      }
+      head(DD, JD, FD, kD, sD) {
+        FD >= 0 && DD < (160 === FD ? 32 : 16) ? this.u8(FD | DD) : JD !== kD && DD < 256 ? (this.u8(JD), this.u8(DD)) : DD < 65536 ? (this.u8(kD), this.u16(DD)) : (this.u8(sD), this.u32(DD))
+      }
+      room(DD) {
+        if (this.at + DD <= this.buf.length) return;
+        let JD = 2 * this.buf.length;
+        for (; JD < this.at + DD;) JD *= 2;
+        const FD = new Uint8Array(JD);
+        FD.set(this.buf.subarray(0, this.at)), this.buf = FD, this.view = new DataView(FD.buffer)
+      }
+      u8(DD) {
+        this.room(1), this.buf[this.at++] = DD
+      }
+      u16(DD) {
+        this.room(2), this.view.setUint16(this.at, DD, !1), this.at += 2
+      }
+      u32(DD) {
+        this.room(4), this.view.setUint32(this.at, DD, !1), this.at += 4
+      }
+    }
+  },
+  43868: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD
+    });
+    var kD = FD(43852);
+    const sD = new TextDecoder("utf-8", {
+      ignoreBOM: !0
+    });
+    class UD {
+      constructor(DD) {
+        this.buf = DD, this.at = 0, this.view = null
+      }
+      bool() {
+        return 0 !== this.u8()
+      }
+      long() {
+        let DD = this.u8(),
+          JD = 127 & DD,
+          FD = 128;
+        for (; 128 & DD;) {
+          if (FD > 2 ** 63) throw new RangeError("avro: varint too long");
+          DD = this.u8(), JD += (127 & DD) * FD, FD *= 128
+        }
+        return JD % 2 === 1 ? -(JD + 1) / 2 : JD / 2
+      }
+      float() {
+        const DD = this.take(4);
+        return this.floats().getFloat32(DD, !0)
+      }
+      double() {
+        const DD = this.take(8);
+        return this.floats().getFloat64(DD, !0)
+      }
+      str() {
+        const DD = this.size(),
+          JD = this.take(DD),
+          FD = JD + DD;
+        if (DD <= 32) {
+          let DD = "";
+          for (let kD = JD; kD < FD; kD++) {
+            const UD = this.buf[kD];
+            if (UD >= 128) return sD.decode(this.buf.subarray(JD, FD));
+            DD += String.fromCharCode(UD)
+          }
+          return DD
+        }
+        return sD.decode(this.buf.subarray(JD, FD))
+      }
+      bytes() {
+        return this.fixed(this.size())
+      }
+      fixed(DD) {
+        const JD = this.take(DD);
+        return this.buf.slice(JD, JD + DD)
+      }
+      index(DD) {
+        const JD = this.long();
+        if (!(JD >= 0 && JD < DD)) throw new RangeError(`avro: index ${JD} of ${DD}`);
+        return JD
+      }
+      rj(DD) {
+        const JD = [];
+        for (let FD = this.long(); 0 !== FD; FD = this.long()) {
+          FD = this.block(FD);
+          for (let kD = 0; kD < FD; kD++) JD.push(DD(this))
+        }
+        return JD
+      }
+      map(DD) {
+        const JD = {};
+        for (let FD = this.long(); 0 !== FD; FD = this.long()) {
+          FD = this.block(FD);
+          for (let kD = 0; kD < FD; kD++) {
+            JD[this.str()] = DD(this)
+          }
+        }
+        return JD
+      }
+      end() {
+        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
+      }
+      block(DD) {
+        let JD = DD;
+        if (JD < 0 && (JD = -JD, this.long()), JD > this.buf.length - this.at) throw new RangeError(`avro: block of ${JD} items in ${this.buf.length-this.at} bytes`);
+        return JD
+      }
+      floats() {
+        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
+      }
+      size() {
+        const DD = this.long();
+        if (DD < 0) throw new RangeError(`avro: length ${DD}`);
+        return DD
+      }
+      u8() {
+        const DD = this.buf[this.at];
+        if (void 0 === DD) throw new RangeError("avro: truncated");
+        return this.at++, DD
+      }
+      take(DD) {
+        const JD = this.at;
+        if (DD > this.buf.length - JD) throw new RangeError("avro: truncated");
+        return this.at = JD + DD, JD
+      }
     }
 
-    function Cp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Zp = pp.getInternalTexture();
-      if (!Zp) return null;
-      const Tp = pp._readPixelsSync(op, gp);
-      return Tp ? qp(Tp, pp.getSize(), Zp.invertY) : null
+    function xD(DD, JD) {
+      const FD = new UD(JD),
+        sD = (0, kD.ob)(DD, FD);
+      return FD.end(), sD
     }
-    async function ip(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Zp = pp.getInternalTexture();
-      if (!Zp) return null;
-      const Tp = await pp.readPixels(op, gp);
-      return Tp ? qp(Tp, pp.getSize(), Zp.invertY) : null
-    }
-    var Up = gp(42784),
-      rp = gp(42378);
-    let dp = (() => {
-        var pp;
-        let op, gp, qp, dp, Vp, vp, Sp, Rp, Fp, Ap, yp, sp, Jp, Lp = Dp.c,
-          kp = [],
-          Mp = [],
-          np = [],
-          Xp = [],
-          mp = [],
-          Wp = [],
-          cp = [],
-          Gp = [],
-          wp = [],
-          Pp = [],
-          Hp = [],
-          Yp = [],
-          xp = [],
-          Qp = [],
-          Ep = [],
-          hp = [],
-          tp = [],
-          ep = [],
-          fp = [],
-          Kp = [],
-          Np = [],
-          po = [],
-          oo = [],
-          go = [],
-          Zo = [];
-        return pp = class extends Lp {
-          static _CreateVideoTexture(op, gp, Zp) {
-            arguments.length > 5 && void 0 !== arguments[5] || pp.TRILINEAR_SAMPLINGMODE;
-            throw (0, Bp.h)("VideoTexture")
-          }
-          get noMipmap() {
-            return this._noMipmap
-          }
-          get mimeType() {
-            return this._mimeType
-          }
-          set isBlocking(pp) {
-            this._isBlocking = pp
-          }
-          get isBlocking() {
-            return this._isBlocking
-          }
-          get invertY() {
-            return this._invertY
-          }
-          constructor(op, gp, Tp, Op) {
-            let Dp, ap = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pp.TRILINEAR_SAMPLINGMODE,
-              Bp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              lp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              bp = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              jp = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              qp = arguments.length > 9 ? arguments[9] : void 0,
-              Cp = arguments.length > 10 ? arguments[10] : void 0,
-              ip = arguments.length > 11 ? arguments[11] : void 0,
-              rp = arguments.length > 12 ? arguments[12] : void 0,
-              dp = arguments.length > 13 ? arguments[13] : void 0;
-            super(gp), this.url = ((0, Zp.n)(this, kp), (0, Zp.n)(this, Mp, null)), this.uOffset = ((0, Zp.n)(this, np), (0, Zp.n)(this, Xp, 0)), this.vOffset = ((0, Zp.n)(this, mp), (0, Zp.n)(this, Wp, 0)), this.uScale = ((0, Zp.n)(this, cp), (0, Zp.n)(this, Gp, 1)), this.vScale = ((0, Zp.n)(this, wp), (0, Zp.n)(this, Pp, 1)), this.uAng = ((0, Zp.n)(this, Hp), (0, Zp.n)(this, Yp, 0)), this.vAng = ((0, Zp.n)(this, xp), (0, Zp.n)(this, Qp, 0)), this.wAng = ((0, Zp.n)(this, Ep), (0, Zp.n)(this, hp, 0)), this.uRotationCenter = ((0, Zp.n)(this, tp), (0, Zp.n)(this, ep, .5)), this.vRotationCenter = ((0, Zp.n)(this, fp), (0, Zp.n)(this, Kp, .5)), this.wRotationCenter = ((0, Zp.n)(this, Np), (0, Zp.n)(this, po, .5)), this.homogeneousRotationInUVTransform = ((0, Zp.n)(this, oo), (0, Zp.n)(this, go, !1)), this.inspectableCustomProperties = ((0, Zp.n)(this, Zo), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new zp.d, this._isBlocking = !0, this.name = op || "", this.url = op;
-            let Vp = !1,
-              vp = null,
-              Sp = !0;
-            "object" === typeof Tp && null !== Tp ? (Dp = Tp.noMipmap ?? !1, Op = Tp.invertY ?? !Up.b, ap = Tp.samplingMode ?? pp.TRILINEAR_SAMPLINGMODE, Bp = Tp.onLoad ?? null, lp = Tp.onError ?? null, bp = Tp.buffer ?? null, jp = Tp.deleteBuffer ?? !1, qp = Tp.format, Cp = Tp.mimeType, ip = Tp.loaderOptions, rp = Tp.creationFlags, Vp = Tp.useSRGBBuffer ?? !1, vp = Tp.internalTexture ?? null, Sp = Tp.gammaSpace ?? Sp, dp = Tp.forcedExtension ?? dp) : Dp = !!Tp, this._gammaSpace = Sp, this._noMipmap = Dp, this._invertY = void 0 === Op ? !Up.b : Op, this._initialSamplingMode = ap, this._buffer = bp, this._deleteBuffer = jp, this._mimeType = Cp, this._loaderOptions = ip, this._creationFlags = rp, this._useSRGBBuffer = Vp, this._forcedExtension = dp, void 0 !== qp && (this._format = qp);
-            const Rp = this.rK(),
-              Fp = this._getEngine();
-            if (!Fp) return;
-            Fp.onBeforeTextureInitObservable.notifyObservers(this);
-            const Ap = () => {
-                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), Bp && Bp(), !this.isBlocking && Rp && Rp.resetCachedMaterial()
-              },
-              yp = (op, gp) => {
-                this._loadingError = !0, this._errorObject = {
-                  message: op,
-                  exception: gp
-                }, lp && lp(op, gp), pp.OnTextureLoadErrorObservable.notifyObservers(this)
-              };
-            if (!this.url && !vp) return this._delayedOnLoad = Ap, void(this._delayedOnError = yp);
-            if (this._texture = vp ?? this._getFromCache(this.url, Dp, ap, this._invertY, Vp, this.isCube), this._texture)
-              if (this._texture.isReady) Ip.d.SetImmediate((() => Ap()));
-              else {
-                const pp = this._texture.onLoadedObservable.add(Ap);
-                this._texture.onErrorObservable.add((op => {
-                  yp(op.message, op.exception), this._texture?.onLoadedObservable.remove(pp)
-                }))
-              }
-            else if (Rp && Rp.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = Ap, this._delayedOnError = yp;
-            else {
-              try {
-                this._texture = Fp.createTexture(this.url, Dp, this._invertY, Rp, ap, Ap, yp, this._buffer, void 0, this._format, this._forcedExtension, Cp, ip, rp, Vp)
-              } catch (sp) {
-                throw yp("error loading", sp), sp
-              }
-              jp && (this._buffer = null)
-            }
-          }
-          updateURL(pp) {
-            let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              gp = arguments.length > 2 ? arguments[2] : void 0,
-              Zp = arguments.length > 3 ? arguments[3] : void 0;
-            this.url && (this.releaseInternalTexture(), this.rK().markAllMaterialsAsDirty(1, (pp => pp.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = pp), this.url = pp, this._buffer = op, this._forcedExtension = Zp, this.delayLoadState = 4;
-            const Tp = this._delayedOnLoad;
-            this._delayedOnLoad = () => {
-              Tp ? Tp() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), gp && gp()
-            }, this.delayLoad()
-          }
-          delayLoad() {
-            if (4 !== this.delayLoadState) return;
-            const pp = this.rK();
-            if (!pp) return;
-            let op = this.url;
-            !op && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (op = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(op, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? Ip.d.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = pp.kU().createTexture(op, this._noMipmap, this._invertY, pp, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
-          }
-          _prepareRowForTextureGeneration(pp, op, gp, Zp) {
-            pp *= this._cachedUScale, op *= this._cachedVScale, pp -= this.uRotationCenter * this._cachedUScale, op -= this.vRotationCenter * this._cachedVScale, gp -= this.wRotationCenter, Op.r.TransformCoordinatesFromFloatsToRef(pp, op, gp, this._rowGenerationMatrix, Zp), Zp.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, Zp.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, Zp.z += this.wRotationCenter
-          }
-          getTextureMatrix() {
-            let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * pp === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
-            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * pp, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = Op.c.Zero(), this._rowGenerationMatrix = new Op.c, this._t0 = Op.r.Zero(), this._t1 = Op.r.Zero(), this._t2 = Op.r.Zero()), Op.c.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (Op.c.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, Op.l.Matrix[0]), Op.c.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, Op.l.Matrix[1]), Op.c.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, Op.l.Matrix[2]), Op.c.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, Op.l.Matrix[3]), Op.l.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Op.l.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Op.l.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Op.l.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.Ngp(this._t0), this._t2.Ngp(this._t0), Op.c.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
-            const op = this.rK();
-            if (!op) return this._cachedTextureMatrix;
-            const gp = this._cachedIdentity3x2;
-            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && gp !== this._cachedIdentity3x2 && op.markAllMaterialsAsDirty(1, (pp => pp.hasTexture(this))), this._cachedTextureMatrix
-          }
-          getReflectionTextureMatrix() {
-            const op = this.rK();
-            if (!op) return this._cachedReflectionTextureMatrix;
-            if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
-              if (this.coordinatesMode !== pp.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
-              if (this._cachedReflectionProjectionMatrixId === op.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
-            }
-            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = Op.c.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = Op.c.Zero());
-            const gp = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
-            switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
-              case pp.PLANAR_MODE:
-                Op.c.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
-                break;
-              case pp.PROJECTION_MODE: {
-                Op.c.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
-                const pp = op.getProjectionMatrix();
-                this._cachedReflectionProjectionMatrixId = pp.updateFlag, pp.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
-                break
-              }
-              default:
-                Op.c.IdentityToRef(this._cachedReflectionTextureMatrix)
-            }
-            return gp && op.markAllMaterialsAsDirty(1, (pp => pp.hasTexture(this))), this._cachedReflectionTextureMatrix
-          }
-          clone() {
-            const op = {
-              noMipmap: this._noMipmap,
-              invertY: this._invertY,
-              samplingMode: this.samplingMode,
-              onLoad: void 0,
-              onError: void 0,
-              buffer: this._texture ? this._texture._buffer : void 0,
-              deleteBuffer: this._deleteBuffer,
-              format: this.textureFormat,
-              mimeType: this.mimeType,
-              loaderOptions: this._loaderOptions,
-              creationFlags: this._creationFlags,
-              useSRGBBuffer: this._useSRGBBuffer
-            };
-            return rp.d.Clone((() => new pp(this._texture ? this._texture.url : null, this.rK(), op)), this)
-          }
-          serialize() {
-            const op = this.name;
-            pp.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
-            const gp = super.serialize(pp._SerializeInternalTextureUniqueId);
-            if (!gp) return null;
-            if (pp.SerializeBuffers || pp.ForceSerializeBuffers)
-              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) gp.base64String = this._buffer, gp.name = gp.name.replace("data:", "");
-              else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
-              const pp = this.mimeType || "image/png";
-              gp.base64String = `data:${pp};base64,${(0,jp.h)(this._buffer)}`
-            } else(pp.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (gp.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? Cp(this) : ip(this));
-            return gp.invertY = this._invertY, gp.samplingMode = this.samplingMode, gp._creationFlags = this._creationFlags, gp._useSRGBBuffer = this._useSRGBBuffer, pp._SerializeInternalTextureUniqueId && (gp.internalTextureUniqueId = this._texture?.uniqueId), gp.internalTextureLabel = this._texture?.label, gp.noMipmap = this._noMipmap, this.name = op, gp
-          }
-          getClassName() {
-            return "Texture"
-          }
-          dispose() {
-            super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
-          }
-          static Parse(op, gp, Zp) {
-            if (op.customType) {
-              const pp = lp.b.Instantiate(op.customType).Parse(op, gp, Zp);
-              return op.samplingMode && pp.updateSamplingMode && pp._samplingMode && pp._samplingMode !== op.samplingMode && pp.updateSamplingMode(op.samplingMode), pp
-            }
-            if (op.isCube && !op.isRenderTarget) return pp._CubeTextureParser(op, gp, Zp);
-            const Tp = void 0 !== op.internalTextureUniqueId;
-            if (!op.name && !op.isRenderTarget && !Tp) return null;
-            let zp;
-            if (Tp) {
-              const pp = gp.kU().getLoadedTexturesCache();
-              for (const gp of pp)
-                if (gp.uniqueId === op.internalTextureUniqueId) {
-                  zp = gp;
-                  break
-                }
-            }
-            const Op = pp => {
-              if (pp && pp._texture && (pp._texture._cachedWrapU = null, pp._texture._cachedWrapV = null, pp._texture._cachedWrapR = null), op.samplingMode) {
-                const gp = op.samplingMode;
-                pp && pp.samplingMode !== gp && pp.updateSamplingMode(gp)
-              }
-              if (pp && op.animations)
-                for (let gp = 0; gp < op.animations.length; gp++) {
-                  const Zp = op.animations[gp],
-                    Tp = (0, ap.e)("BABYLON.Animation");
-                  Tp && pp.animations.push(Tp.Parse(Zp))
-                }
-              pp && pp._texture && (Tp && !zp && pp._texture._setUniqueId(op.internalTextureUniqueId), pp._texture.label = op.internalTextureLabel)
-            };
-            return rp.d.Parse((() => {
-              let Tp = !0;
-              if (op.noMipmap && (Tp = !1), op.mirrorPlane) {
-                const Zp = pp._CreateMirror(op.name, op.renderTargetSize, gp, Tp);
-                return Zp._waitingRenderList = op.renderList, Zp.mirrorPlane = bp.b.FromArray(op.mirrorPlane), Op(Zp), Zp
-              }
-              if (op.isRenderTarget && !op.base64String) {
-                let Zp = null;
-                if (op.isCube) {
-                  if (gp.reflectionProbes)
-                    for (let pp = 0; pp < gp.reflectionProbes.length; pp++) {
-                      const Zp = gp.reflectionProbes[pp];
-                      if (Zp.name === op.name) return Zp.cubeTexture
-                    }
-                } else Zp = pp._CreateRenderTargetTexture(op.name, op.renderTargetSize, gp, Tp, op._creationFlags ?? 0), Zp._waitingRenderList = op.renderList;
-                return Op(Zp), Zp
-              }
-              if (op.isVideo) {
-                const zp = pp._CreateVideoTexture(Zp + (op.url || op.name), Zp + (op.src || op.url), gp, Tp, op.invertY, op.samplingMode, op.settings || {});
-                return Op(zp), zp
-              } {
-                let Dp;
-                if ("string" === typeof op.base64String && op.base64String && !zp) {
-                  const Zp = {
-                      buffer: op.base64String,
-                      noMipmap: !Tp,
-                      invertY: op.invertY,
-                      samplingMode: op.samplingMode,
-                      useSRGBBuffer: op._useSRGBBuffer ?? !1,
-                      creationFlags: op._creationFlags ?? 0,
-                      onLoad: () => {
-                        Op(Dp)
-                      }
-                    },
-                    zp = op.base64String,
-                    ap = zp.startsWith("data:") ? zp.substring(5) : zp;
-                  Dp = pp.CreateFromBase64String("", ap, gp, Zp), Dp.name = op.name
-                } else {
-                  let ap;
-                  ap = op.name && (op.name.indexOf("://") > 0 || op.name.startsWith("data:")) ? op.name : Zp + op.name, op.url && (op.url.startsWith("data:") || pp.UseSerializedUrlIfAny) && (ap = op.url);
-                  const Bp = {
-                    noMipmap: !Tp,
-                    invertY: op.invertY,
-                    samplingMode: op.samplingMode,
-                    useSRGBBuffer: op._useSRGBBuffer ?? !1,
-                    creationFlags: op._creationFlags ?? 0,
-                    onLoad: () => {
-                      Op(Dp)
-                    },
-                    internalTexture: zp
-                  };
-                  Dp = new pp(ap, gp, Bp)
-                }
-                return Dp
-              }
-            }), op, gp)
-          }
-          static CreateFromBase64String(op, gp, Zp, Tp, zp) {
-            let Op = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : pp.TRILINEAR_SAMPLINGMODE;
-            return new pp("data:" + gp, Zp, Tp, zp, Op, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, op, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
-          }
-          static LoadFromDataString(op, gp, Zp) {
-            let Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              zp = arguments.length > 4 ? arguments[4] : void 0,
-              Op = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-              Dp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : pp.TRILINEAR_SAMPLINGMODE,
-              ap = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              Bp = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-              Ip = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
-              lp = arguments.length > 10 ? arguments[10] : void 0,
-              bp = arguments.length > 11 ? arguments[11] : void 0;
-            return "data:" !== op.substring(0, 5) && (op = "data:" + op), new pp(op, Zp, zp, Op, Dp, ap, Bp, gp, Tp, Ip, void 0, void 0, lp, bp)
-          }
-        }, (() => {
-          const zp = "function" === typeof Symbol && Symbol.metadata ? Object.create(Lp[Symbol.metadata] ?? null) : void 0;
-          op = [(0, Tp.J)()], gp = [(0, Tp.J)()], qp = [(0, Tp.J)()], dp = [(0, Tp.J)()], Vp = [(0, Tp.J)()], vp = [(0, Tp.J)()], Sp = [(0, Tp.J)()], Rp = [(0, Tp.J)()], Fp = [(0, Tp.J)()], Ap = [(0, Tp.J)()], yp = [(0, Tp.J)()], sp = [(0, Tp.J)()], Jp = [(0, Tp.J)()], (0, Zp.j)(pp, null, Jp, {
-            kind: "getter",
-            name: "isBlocking",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "isBlocking" in pp,
-              get: pp => pp.isBlocking
-            },
-            metadata: zp
-          }, null, kp), (0, Zp.j)(null, null, op, {
-            kind: "field",
-            name: "url",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "url" in pp,
-              get: pp => pp.url,
-              set: (pp, op) => {
-                pp.url = op
-              }
-            },
-            metadata: zp
-          }, Mp, np), (0, Zp.j)(null, null, gp, {
-            kind: "field",
-            name: "uOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "uOffset" in pp,
-              get: pp => pp.uOffset,
-              set: (pp, op) => {
-                pp.uOffset = op
-              }
-            },
-            metadata: zp
-          }, Xp, mp), (0, Zp.j)(null, null, qp, {
-            kind: "field",
-            name: "vOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "vOffset" in pp,
-              get: pp => pp.vOffset,
-              set: (pp, op) => {
-                pp.vOffset = op
-              }
-            },
-            metadata: zp
-          }, Wp, cp), (0, Zp.j)(null, null, dp, {
-            kind: "field",
-            name: "uScale",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "uScale" in pp,
-              get: pp => pp.uScale,
-              set: (pp, op) => {
-                pp.uScale = op
-              }
-            },
-            metadata: zp
-          }, Gp, wp), (0, Zp.j)(null, null, Vp, {
-            kind: "field",
-            name: "vScale",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "vScale" in pp,
-              get: pp => pp.vScale,
-              set: (pp, op) => {
-                pp.vScale = op
-              }
-            },
-            metadata: zp
-          }, Pp, Hp), (0, Zp.j)(null, null, vp, {
-            kind: "field",
-            name: "uAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "uAng" in pp,
-              get: pp => pp.uAng,
-              set: (pp, op) => {
-                pp.uAng = op
-              }
-            },
-            metadata: zp
-          }, Yp, xp), (0, Zp.j)(null, null, Sp, {
-            kind: "field",
-            name: "vAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "vAng" in pp,
-              get: pp => pp.vAng,
-              set: (pp, op) => {
-                pp.vAng = op
-              }
-            },
-            metadata: zp
-          }, Qp, Ep), (0, Zp.j)(null, null, Rp, {
-            kind: "field",
-            name: "wAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "wAng" in pp,
-              get: pp => pp.wAng,
-              set: (pp, op) => {
-                pp.wAng = op
-              }
-            },
-            metadata: zp
-          }, hp, tp), (0, Zp.j)(null, null, Fp, {
-            kind: "field",
-            name: "uRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "uRotationCenter" in pp,
-              get: pp => pp.uRotationCenter,
-              set: (pp, op) => {
-                pp.uRotationCenter = op
-              }
-            },
-            metadata: zp
-          }, ep, fp), (0, Zp.j)(null, null, Ap, {
-            kind: "field",
-            name: "vRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "vRotationCenter" in pp,
-              get: pp => pp.vRotationCenter,
-              set: (pp, op) => {
-                pp.vRotationCenter = op
-              }
-            },
-            metadata: zp
-          }, Kp, Np), (0, Zp.j)(null, null, yp, {
-            kind: "field",
-            name: "wRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "wRotationCenter" in pp,
-              get: pp => pp.wRotationCenter,
-              set: (pp, op) => {
-                pp.wRotationCenter = op
-              }
-            },
-            metadata: zp
-          }, po, oo), (0, Zp.j)(null, null, sp, {
-            kind: "field",
-            name: "homogeneousRotationInUVTransform",
-            static: !1,
-            private: !1,
-            access: {
-              has: pp => "homogeneousRotationInUVTransform" in pp,
-              get: pp => pp.homogeneousRotationInUVTransform,
-              set: (pp, op) => {
-                pp.homogeneousRotationInUVTransform = op
-              }
-            },
-            metadata: zp
-          }, go, Zo), zp && Object.defineProperty(pp, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: zp
-          })
-        })(), pp.SerializeBuffers = !0, pp.ForceSerializeBuffers = !1, pp.OnTextureLoadErrorObservable = new zp.d, pp._SerializeInternalTextureUniqueId = !1, pp._CubeTextureParser = (pp, op, gp) => {
-          throw (0, Bp.h)("CubeTexture")
-        }, pp._CreateMirror = (pp, op, gp, Zp) => {
-          throw (0, Bp.h)("MirrorTexture")
-        }, pp._CreateRenderTargetTexture = (pp, op, gp, Zp, Tp) => {
-          throw (0, Bp.h)("RenderTargetTexture")
-        }, pp.NEAREST_SAMPLINGMODE = 1, pp.NEAREST_NEAREST_MIPLINEAR = 8, pp.BILINEAR_SAMPLINGMODE = 2, pp.LINEAR_LINEAR_MIPNEAREST = 11, pp.TRILINEAR_SAMPLINGMODE = 3, pp.LINEAR_LINEAR_MIPLINEAR = 3, pp.NEAREST_NEAREST_MIPNEAREST = 4, pp.NEAREST_LINEAR_MIPNEAREST = 5, pp.NEAREST_LINEAR_MIPLINEAR = 6, pp.NEAREST_LINEAR = 7, pp.NEAREST_NEAREST = 1, pp.LINEAR_NEAREST_MIPNEAREST = 9, pp.LINEAR_NEAREST_MIPLINEAR = 10, pp.LINEAR_LINEAR = 2, pp.LINEAR_NEAREST = 12, pp.EXPLICIT_MODE = 0, pp.SPHERICAL_MODE = 1, pp.PLANAR_MODE = 2, pp.CUBIC_MODE = 3, pp.PROJECTION_MODE = 4, pp.SKYBOX_MODE = 5, pp.INVCUBIC_MODE = 6, pp.EQUIRECTANGULAR_MODE = 7, pp.FIXED_EQUIRECTANGULAR_MODE = 8, pp.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, pp.CLAMP_ADDRESSMODE = 0, pp.WRAP_ADDRESSMODE = 1, pp.MIRROR_ADDRESSMODE = 2, pp.UseSerializedUrlIfAny = !1, pp
-      })(),
-      Vp = !1;
+  },
+  43852: (DD, JD, FD) => {
+    FD.d(JD, {
+      D: () => xD,
+      G: () => ZD,
+      I: () => sD,
+      K: () => dD,
+      O: () => eD,
+      Q: () => cD,
+      R: () => ID,
+      V: () => nD,
+      Z: () => zD,
+      ab: () => jD,
+      bb: () => CD,
+      e: () => fD,
+      f: () => rD,
+      fb: () => yD,
+      h: () => GD,
+      ib: () => LD,
+      j: () => BD,
+      jb: () => hD,
+      k: () => qD,
+      kb: () => uD,
+      m: () => kD,
+      ob: () => VD,
+      p: () => UD,
+      t: () => SD,
+      x: () => tD,
+      z: () => pD
+    });
+    const kD = 2,
+      sD = 12,
+      UD = 27,
+      xD = 40,
+      dD = 52,
+      uD = 59,
+      pD = 63,
+      zD = 83,
+      jD = 84,
+      tD = 89,
+      eD = 91,
+      yD = 93,
+      hD = 94,
+      rD = 95,
+      GD = 97,
+      BD = 101,
+      LD = 102,
+      SD = 73,
+      fD = 16,
+      nD = 86,
+      qD = 60,
+      ID = 17,
+      cD = 56,
+      CD = 100,
+      ZD = 81;
 
-    function vp() {
-      Vp || (Vp = !0, (0, ap.g)("BABYLON.Texture", dp), rp.d._TextureParser = dp.Parse)
+    function VD(DD, JD) {
+      switch (DD) {
+        case kD:
+          return function(DD) {
+            return {
+              Pk: QD(DD),
+              lk: DD.float(),
+              Ok: DD.long()
+            }
+          }(JD);
+        case sD:
+          return function(DD) {
+            return {
+              qF: KD(DD),
+              IF: KD(DD)
+            }
+          }(JD);
+        case UD:
+          return function(DD) {
+            return {
+              pF: DD.bool(),
+              zF: KD(DD)
+            }
+          }(JD);
+        case xD:
+          return JD.str();
+        case dD:
+          return function(DD) {
+            return {
+              id: DD.long(),
+              dU: xJ(DD)
+            }
+          }(JD);
+        case uD:
+          return function(DD) {
+            return {
+              QJ: KD(DD),
+              XJ: uJ(DD)
+            }
+          }(JD);
+        case pD:
+          return JD.str();
+        case zD:
+        case jD:
+          return JD.long();
+        case tD:
+          return function(DD) {
+            return {
+              Fx: DD.long(),
+              kx: DD.bool(),
+              Ux: DD.float()
+            }
+          }(JD);
+        case eD:
+          return JD.long();
+        case yD:
+          return function(DD) {
+            return {
+              cF: DD.bool(),
+              CF: jJ(DD)
+            }
+          }(JD);
+        case hD:
+          return function(DD) {
+            return {
+              id: DD.str(),
+              position: zJ(DD),
+              nD: tJ(DD),
+              style: RD(DD),
+              ZD: DD.bool()
+            }
+          }(JD);
+        case rD:
+          return function(DD) {
+            return {
+              id: KD(DD)
+            }
+          }(JD);
+        case GD:
+          return function(DD) {
+            return {
+              Ps: DD.long(),
+              ls: DD.str(),
+              Os: sJ(DD),
+              Qs: sJ(DD),
+              Xs: KD(DD),
+              ws: KD(DD),
+              Ws: KD(DD),
+              DU: KD(DD),
+              JU: KD(DD),
+              FU: sJ(DD),
+              kU: sJ(DD),
+              sU: KD(DD),
+              UU: KD(DD),
+              xU: KD(DD)
+            }
+          }(JD);
+        case BD:
+          return JD.str();
+        case LD:
+          return JD.long();
+        case SD:
+          return function(DD) {
+            return {
+              sD: DD.long(),
+              UD: DD.str(),
+              xD: DD.float()
+            }
+          }(JD);
+        case fD:
+          return function(DD) {
+            return {
+              Ts: DD.bool(),
+              Ks: KD(DD),
+              Es: DD.str(),
+              Ys: yJ(DD),
+              Ms: yJ(DD),
+              Ns: DD.bool(),
+              Rs: DD.long(),
+              Hs: hJ(DD)
+            }
+          }(JD);
+        case nD:
+          return function(DD) {
+            return {
+              rF: KD(DD)
+            }
+          }(JD);
+        case qD:
+          return function(DD) {
+            return {
+              kk: DD.str(),
+              sk: DD.str(),
+              Uk: rJ(DD),
+              xk: DD.str(),
+              dk: WD(DD),
+              uk: DD.float()
+            }
+          }(JD);
+        case ID:
+          return function(DD) {
+            return {
+              kk: DD.str(),
+              sk: DD.str(),
+              Uk: rJ(DD)
+            }
+          }(JD);
+        case cD:
+          return function(DD) {
+            return DD.rj(GJ)
+          }(JD);
+        case CD:
+          return function(DD) {
+            return {
+              kF: LJ(DD),
+              uF: gD(DD)
+            }
+          }(JD);
+        case ZD:
+          return function(DD) {
+            return {
+              ED: DD.bool(),
+              YD: KD(DD),
+              MD: fJ(DD),
+              aD: MJ(DD),
+              cJ: DD.bool()
+            }
+          }(JD);
+        default:
+          throw new Error(`no reader for to-client message ${DD}`)
+      }
+    }
+
+    function bD(DD) {
+      return {
+        entityName: DD.str()
+      }
+    }
+
+    function TD(DD) {
+      const JD = DD.index(4);
+      return 0 === JD ? DD.str() : 1 === JD ? DD.long() : 2 === JD ? DD.bool() : bD(DD)
+    }
+
+    function iD(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return DD.map(TD)
+      }(DD)
+    }
+
+    function mD(DD) {
+      return {
+        translationKey: DD.str(),
+        params: iD(DD)
+      }
+    }
+
+    function KD(DD) {
+      return 0 === DD.index(2) ? null : DD.str()
+    }
+
+    function ED(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          color: KD(DD),
+          colour: KD(DD),
+          fontSize: KD(DD)
+        }
+      }(DD)
+    }
+
+    function YD(DD) {
+      return {
+        icon: DD.str(),
+        style: ED(DD)
+      }
+    }
+
+    function MD(DD) {
+      const JD = DD.index(3);
+      return 0 === JD ? {
+        string: DD.str()
+      } : 1 === JD ? {
+        styledEntityName: bD(DD)
+      } : {
+        styledTranslatedText: mD(DD)
+      }
+    }
+
+    function ND(DD) {
+      const JD = DD.index(3);
+      return 0 === JD ? null : 1 === JD ? DD.str() : DD.long()
+    }
+
+    function aD(DD) {
+      return 0 === DD.index(2) ? null : DD.float()
+    }
+
+    function RD(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          color: KD(DD),
+          colour: KD(DD),
+          fontWeight: ND(DD),
+          fontStyle: KD(DD),
+          fontSize: KD(DD),
+          opacity: aD(DD)
+        }
+      }(DD)
+    }
+
+    function HD(DD) {
+      return {
+        str: MD(DD),
+        style: RD(DD),
+        clickableUrl: KD(DD)
+      }
+    }
+
+    function oD(DD) {
+      return DD.str()
+    }
+
+    function gD(DD) {
+      return DD.rj(oD)
+    }
+
+    function vD(DD) {
+      return 0 === DD.index(2) ? null : gD(DD)
+    }
+
+    function PD(DD) {
+      return {
+        type: DD.str(),
+        progress: DD.float(),
+        width: KD(DD),
+        height: KD(DD),
+        colours: vD(DD),
+        backgroundColour: KD(DD)
+      }
+    }
+
+    function lD(DD) {
+      return {
+        type: DD.str(),
+        action: DD.str(),
+        style: RD(DD)
+      }
+    }
+
+    function OD(DD) {
+      const JD = DD.index(7);
+      return 0 === JD ? {
+        string: DD.str()
+      } : 1 === JD ? {
+        entityName: bD(DD)
+      } : 2 === JD ? {
+        translatedText: mD(DD)
+      } : 3 === JD ? {
+        styledIcon: YD(DD)
+      } : 4 === JD ? {
+        qD: HD(DD)
+      } : 5 === JD ? {
+        styledProgressBar: PD(DD)
+      } : {
+        styledKeyBinding: lD(DD)
+      }
+    }
+
+    function QD(DD) {
+      return DD.rj(OD)
+    }
+    const XD = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+
+    function wD(DD) {
+      return XD[DD.index(5)]
+    }
+
+    function WD(DD) {
+      return 0 === DD.index(2) ? null : DD.double()
+    }
+
+    function AD(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          jU: WD(DD),
+          tU: DD.double(),
+          eU: DD.double(),
+          yU: DD.bool(),
+          description: QD(DD),
+          hU: DD.str(),
+          scale: WD(DD),
+          rotation: WD(DD)
+        }
+      }(DD)
+    }
+
+    function DJ(DD) {
+      return 0 === DD.index(2) ? null : DD.bool()
+    }
+
+    function JJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          GU: DD.double(),
+          icon: DD.str(),
+          label: QD(DD),
+          BU: DD.bool(),
+          scale: WD(DD),
+          rotation: WD(DD),
+          LU: DJ(DD)
+        }
+      }(DD)
+    }
+
+    function FJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          jU: WD(DD),
+          fU: DD.double(),
+          nU: DD.double(),
+          qU: DD.double(),
+          gravity: DD.double(),
+          IU: DD.double(),
+          cU: DD.double(),
+          CU: DD.double(),
+          yU: DD.bool(),
+          description: QD(DD),
+          icon: KD(DD)
+        }
+      }(DD)
+    }
+
+    function kJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          speed: DD.double(),
+          VU: DD.double(),
+          label: QD(DD),
+          icon: KD(DD),
+          scale: WD(DD),
+          rotation: WD(DD)
+        }
+      }(DD)
+    }
+
+    function sJ(DD) {
+      return 0 === DD.index(2) ? null : DD.long()
+    }
+
+    function UJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          TU: DD.long(),
+          iU: DD.double(),
+          mU: DD.double(),
+          KU: sJ(DD),
+          label: QD(DD),
+          icon: KD(DD)
+        }
+      }(DD)
+    }
+
+    function xJ(DD) {
+      return {
+        type: wD(DD),
+        progressBar: AD(DD),
+        timedClick: JJ(DD),
+        gravityBar: FJ(DD),
+        precisionBar: kJ(DD),
+        rhythmClick: UJ(DD)
+      }
+    }
+    const dJ = ["playerGone", "rateLimited"];
+
+    function uJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return dJ[DD.index(2)]
+      }(DD)
+    }
+
+    function pJ(DD) {
+      return DD.float()
+    }
+
+    function zJ(DD) {
+      return DD.rj(pJ)
+    }
+
+    function jJ(DD) {
+      return 0 === DD.index(2) ? null : zJ(DD)
+    }
+
+    function tJ(DD) {
+      return 0 === DD.index(2) ? null : QD(DD)
+    }
+
+    function eJ(DD) {
+      return DD.long()
+    }
+
+    function yJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return DD.rj(eJ)
+      }(DD)
+    }
+
+    function hJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          gs: DD.str(),
+          vs: DD.long()
+        }
+      }(DD)
+    }
+
+    function rJ(DD) {
+      const JD = DD.index(3);
+      return 0 === JD ? null : 1 === JD ? DD.str() : mD(DD)
+    }
+
+    function GJ(DD) {
+      return {
+        GD: DD.str(),
+        BD: DD.str(),
+        LD: DD.str()
+      }
+    }
+
+    function BJ(DD) {
+      return {
+        sF: DD.str(),
+        UF: KD(DD),
+        xF: KD(DD),
+        dF: gD(DD)
+      }
+    }
+
+    function LJ(DD) {
+      return DD.rj(BJ)
+    }
+
+    function SJ(DD) {
+      return {
+        ND: DD.str(),
+        x: DD.long(),
+        y: DD.long(),
+        z: DD.long()
+      }
+    }
+
+    function fJ(DD) {
+      return DD.rj(SJ)
+    }
+
+    function nJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          dJ: DD.float(),
+          uJ: DD.long(),
+          pJ: DD.long()
+        }
+      }(DD)
+    }
+
+    function qJ(DD) {
+      return {
+        blockName: DD.str(),
+        AD: DD.bool(),
+        DJ: DD.bool(),
+        JJ: DD.bool(),
+        FJ: DD.float(),
+        kJ: DD.float(),
+        sJ: DD.long(),
+        UJ: nJ(DD)
+      }
+    }
+
+    function IJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return DD.rj(qJ)
+      }(DD)
+    }
+
+    function cJ(DD) {
+      return {
+        XD: DD.str(),
+        wD: IJ(DD)
+      }
+    }
+
+    function CJ(DD) {
+      return {
+        blockName: DD.str(),
+        frequency: DD.float()
+      }
+    }
+
+    function ZJ(DD) {
+      return DD.rj(CJ)
+    }
+
+    function VJ(DD) {
+      return {
+        tJ: DD.str(),
+        eJ: DD.str(),
+        frequency: DD.float(),
+        yJ: ZJ(DD)
+      }
+    }
+
+    function bJ(DD) {
+      return DD.rj(VJ)
+    }
+
+    function TJ(DD) {
+      return {
+        blockName: DD.str(),
+        radius: DD.long(),
+        BJ: DD.long(),
+        gD: DD.long(),
+        vD: DD.long(),
+        LJ: DD.float()
+      }
+    }
+
+    function iJ(DD) {
+      return DD.rj(TJ)
+    }
+
+    function mJ(DD) {
+      return {
+        gD: DD.long(),
+        vD: DD.long(),
+        PD: DD.long(),
+        lD: DD.bool(),
+        OD: cJ(DD),
+        zJ: bJ(DD),
+        rJ: iJ(DD)
+      }
+    }
+
+    function KJ(DD) {
+      return DD.rj(mJ)
+    }
+
+    function EJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          name: DD.str(),
+          qJ: KD(DD)
+        }
+      }(DD)
+    }
+
+    function YJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          terrain: EJ(DD),
+          IJ: iJ(DD)
+        }
+      }(DD)
+    }
+
+    function MJ(DD) {
+      return 0 === DD.index(2) ? null : function(DD) {
+        return {
+          layers: KJ(DD),
+          SJ: YJ(DD)
+        }
+      }(DD)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,73 +1,73 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  65679: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Tp
+  66687: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => sD
     });
-    const Zp = .4,
-      Tp = function(pp, op, gp, Tp) {
-        let zp, {
-            localPlayerId: Op
-          } = Tp,
-          Dp = !1,
-          ap = null,
-          Bp = null,
-          Ip = null,
-          lp = 1,
-          bp = null,
-          jp = 0,
-          qp = 0;
+    const kD = .4,
+      sD = function(DD, JD, FD, sD) {
+        let UD, {
+            localPlayerId: xD
+          } = sD,
+          dD = !1,
+          uD = null,
+          pD = null,
+          zD = null,
+          jD = 1,
+          tD = null,
+          eD = 0,
+          yD = 0;
 
-        function Cp() {
-          if (bp) {
-            const pp = bp;
-            pp.fade(pp.getVolume(), 0, 500), setTimeout((() => {
-              pp.stop()
-            }), 500), bp = null
+        function hD() {
+          if (tD) {
+            const DD = tD;
+            DD.fade(DD.getVolume(), 0, 500), setTimeout((() => {
+              DD.stop()
+            }), 500), tD = null
           }
-          qp = 0
+          yD = 0
         }
 
-        function ip(pp) {
-          var op;
-          if (!ap || Dp || null === Bp) return void(bp && Cp());
-          const gp = Date.now();
-          if (!bp || gp - jp > 54e3) {
-            if (bp) {
-              const pp = bp;
-              pp.fade(pp.getVolume(), 0, 2e3), setTimeout((() => {
-                pp.stop()
+        function rD(DD) {
+          var JD;
+          if (!uD || dD || null === pD) return void(tD && hD());
+          const FD = Date.now();
+          if (!tD || FD - eD > 54e3) {
+            if (tD) {
+              const DD = tD;
+              DD.fade(DD.getVolume(), 0, 2e3), setTimeout((() => {
+                DD.stop()
               }), 2e3)
             }
-            bp = zp.playSound(Op, "crowdAmbience", Zp, 1), jp = gp, qp = Zp
+            tD = UD.playSound(xD, "crowdAmbience", kD, 1), eD = FD, yD = kD
           }
-          const Tp = function() {
-              if (null === Bp || null === Ip || !ap) return 0;
-              const pp = zp.getPositionView(ap);
-              if (!pp) return 0;
-              const op = Math.abs(pp[2] - Bp),
-                gp = Math.abs(pp[2] - Ip),
-                Zp = Math.min(op, gp);
-              return Math.max(0, 1 - Zp / lp)
+          const sD = function() {
+              if (null === pD || null === zD || !uD) return 0;
+              const DD = UD.getPositionView(uD);
+              if (!DD) return 0;
+              const JD = Math.abs(DD[2] - pD),
+                FD = Math.abs(DD[2] - zD),
+                kD = Math.min(JD, FD);
+              return Math.max(0, 1 - kD / jD)
             }(),
-            ip = pp / 1e3;
-          qp += (Zp + .6 * Tp - qp) * Math.min(1, 2 * ip), null === (op = bp) || void 0 === op || op.setRelativeVolume(qp)
+            rD = DD / 1e3;
+          yD += (kD + .6 * sD - yD) * Math.min(1, 2 * rD), null === (JD = tD) || void 0 === JD || JD.setRelativeVolume(yD)
         }
         return {
-          onCreate: pp => {
-            zp = pp
+          onCreate: DD => {
+            UD = DD
           },
-          onReceivedMessageFromServer: (pp, op) => {
-            var gp;
-            "ballState" === pp ? (ap = null !== (gp = op.eId) && void 0 !== gp ? gp : null, ap || Cp()) : "frozen" === pp ? Dp = op.frozen : "pitchInfo" === pp && (Bp = op.goalZRed, Ip = op.goalZBlue, lp = Math.abs(Ip - Bp) / 2)
+          onReceivedMessageFromServer: (DD, JD) => {
+            var FD;
+            "ballState" === DD ? (uD = null !== (FD = JD.eId) && void 0 !== FD ? FD : null, uD || hD()) : "frozen" === DD ? dD = JD.frozen : "pitchInfo" === DD && (pD = JD.goalZRed, zD = JD.goalZBlue, jD = Math.abs(zD - pD) / 2)
           },
-          Ll: pp => {
-            ip(pp)
+          Yj: DD => {
+            rD(DD)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

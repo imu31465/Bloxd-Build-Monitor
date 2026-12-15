@@ -1,171 +1,223 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  54594: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      PostMatchWinners: () => jp
+  41224: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      rasterNametag: () => xD
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(38382),
-      Dp = gp(41184),
-      ap = gp(41209),
-      Bp = gp(2670),
-      Ip = gp(41499),
-      lp = gp(41504),
-      bp = gp(1620);
-    const jp = (0, Zp.memo)((function(pp) {
-      var op, gp;
-      let {
-        view: Tp
-      } = pp;
-      const jp = (0, Bp.i)("players"),
-        qp = (0, Zp.useRef)(null),
-        Cp = Tp.winners.slice(0, (0, Ip.o)(Tp)),
-        ip = Tp.winners.length - Cp.length,
-        Up = (0, Zp.useMemo)((() => Cp.map((pp => ({
-          cosmetics: (0, Ip.e)(pp, jp.byId),
-          size: 1.15,
-          Fy: null,
-          animation: Dp.i
-        })))), [Tp.bl]),
-        rp = (0, Zp.useMemo)((() => ({
-          figures: Up,
-          shown: Up.map((() => !0))
-        })), [Up]);
-      return (0, ap.e)(qp, Op.f, rp), (0, bp.jsxs)("div", {
-        className: "PostMatchWinners",
-        style: {
-          "--figures": Cp.length,
-          "--teamColour": null !== (op = null === (gp = Cp[0]) || void 0 === gp ? void 0 : gp.colour) && void 0 !== op ? op : void 0
+    var kD = FD(41229),
+      sD = FD(41231),
+      UD = FD(41337);
+    async function xD(DD) {
+      var JD;
+      await UD.k.load();
+      const FD = {
+          name: DD.name,
+          info: null,
+          colour: null !== (JD = DD.nameColour) && void 0 !== JD ? JD : "default",
+          ranks: DD.ranks,
+          effects: [],
+          health: null,
+          Dp: null,
+          hideNameSeed: null,
+          player: !DD.isYou && void 0 === DD.relation
         },
-        children: [(0, bp.jsx)("div", {
-          className: "PostMatchWinnersStage",
-          children: (0, bp.jsx)("div", {
-            className: "PostMatchWinnersFigures MobPreview",
-            ref: qp
-          })
-        }), (0, bp.jsx)("div", {
-          className: "PostMatchWinnersNames",
-          children: Cp.map((pp => (0, bp.jsxs)("div", {
-            className: zp()("PostMatchWinnersName", {
-              IsLocal: pp.isLocal
-            }),
-            children: [(0, bp.jsx)("span", {
-              className: "PostMatchWinnersNameText SmallTextBold",
-              children: pp.name
-            }), (0, bp.jsx)(lp.b, {
-              row: pp
-            })]
-          }, pp.index)))
-        }), ip > 0 && (0, bp.jsxs)("div", {
-          className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", ip]
-        })]
-      })
-    }))
-  },
-  41209: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp
-    });
-    var Zp = gp(64),
-      Tp = gp(5545);
-
-    function zp(pp, op, gp) {
-      const zp = (0, Zp.useRef)(null),
-        {
-          width: Op,
-          height: Dp
-        } = (0, Tp.c)(pp);
-      (0, Zp.useEffect)((() => {
-        const gp = op(pp.current);
-        return zp.current = gp, () => {
-          gp.close(), zp.current = null
-        }
-      }), [pp, op]), (0, Zp.useEffect)((() => {
-        Op <= 0 || Dp <= 0 || zp.current.resize(Op, Dp)
-      }), [Op, Dp]), (0, Zp.useEffect)((() => {
-        zp.current.show(gp)
-      }), [gp])
+        xD = document.createElement("canvas");
+      xD.getContext("2d", {
+        willReadFrequently: !0
+      });
+      const [dD, uD] = (0, sD.c)((0, sD.f)(kD.b.Nametag, FD), xD, !0);
+      return 0 === dD || 0 === uD ? null : {
+        src: xD.toDataURL("image/png"),
+        width: dD,
+        height: uD
+      }
     }
   },
-  41184: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => bp,
-      e: () => lp,
-      i: () => ap
+  41188: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      capturePreviewPicture: () => cD,
+      holdPreviewsLow: () => UD.g,
+      openLiveFigure: () => ID,
+      pageRenderBackend: () => SD.G,
+      rasterNametag: () => LD.rasterNametag,
+      yoursOnly: () => fD
     });
-    var Zp = gp(41198),
-      Tp = gp(41189);
+    var kD = FD(4706),
+      sD = FD(38865),
+      UD = FD(41196),
+      xD = FD(41205),
+      dD = FD(5459),
+      uD = FD(6220);
+    var pD = FD(41208),
+      zD = FD(41215);
+    const jD = 16,
+      tD = 40;
+    let eD = null;
 
-    function zp(pp, op) {
-      let [gp, Zp, Tp] = pp;
-      return [0, .5, 1].map((pp => ({
-        timeFraction: pp,
-        rotation: {
-          oO: "catmull-rom-spline",
-          point: [gp, Zp, Tp + (.5 === pp ? op : 0)]
-        }
-      })))
+    function yD(DD, JD) {
+      let {
+        canvas: FD,
+        x: kD,
+        width: sD
+      } = DD;
+      if (0 === sD || 0 === FD.height) return null;
+      if (eD ??= document.createElement("canvas").getContext("2d", {
+          willReadFrequently: !0
+        }), null === eD) return null;
+      const UD = eD.canvas;
+      UD.height = Math.min(FD.height, JD), UD.width = Math.max(1, Math.round(sD * UD.height / FD.height));
+      const xD = eD;
+      return xD.imageSmoothingQuality = "high", xD.drawImage(FD, kD, 0, sD, FD.height, 0, 0, UD.width, UD.height), {
+        cols: UD.width,
+        rows: UD.height,
+        pixels: xD.getImageData(0, 0, UD.width, UD.height).data
+      }
     }
+    var hD = FD(757),
+      rD = FD(4429);
+    const GD = 30,
+      BD = 1e4;
+    var LD = FD(41224),
+      SD = FD(41394);
+    const fD = !1,
+      nD = {
+        minGapMs: 250,
+        now: () => performance.now(),
+        skip: UD.B
+      },
+      qD = xD.d * uD.e / uD.d;
 
-    function Op(pp, op, gp) {
-      return {
-        ez: 3200,
-        loop: !0,
-        Kz: {
-          Root: {
-            timeline: [0, .5, 1].map((pp => ({
-              timeFraction: pp,
-              position: {
-                oO: "catmull-rom-spline",
-                point: [0, .5 === pp ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((pp => ({
-              timeFraction: pp,
-              rotation: {
-                oO: "catmull-rom-spline",
-                point: [0, .25 === pp ? .12 : .75 === pp ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: zp(pp, gp)
-          },
-          ArmRightMesh: {
-            timeline: zp(op, -gp)
-          }
+    function ID(DD, JD, FD, uD) {
+      const eD = sD.j.openCharacter(DD, "player");
+      let LD = !1,
+        SD = !1,
+        fD = null,
+        ID = {
+          alpha: kD.c.player.yaw,
+          beta: kD.c.player.pitch
+        };
+      let cD = null,
+        CD = null;
+      const ZD = async () => {
+        const DD = eD.dev.canvas(),
+          JD = await (kD = () => DD.isConnected && function(DD) {
+            const JD = yD((0, pD.e)(DD), jD);
+            return null !== JD && (0, zD.b)(JD.pixels)
+          }(DD), sD = UD.d, xD = () => !LD && eD.isReady(), dD = nD, new Promise((DD => {
+            let JD = Number.NEGATIVE_INFINITY;
+            const FD = () => {
+              sD((() => {
+                try {
+                  if (!xD()) return void DD(!1);
+                  if (dD.skip()) return void DD(!0);
+                  const sD = dD.now();
+                  if (sD - JD >= dD.minGapMs && (JD = sD, kD())) return void DD(!0);
+                  FD()
+                } catch (sD) {
+                  console.warn("[loading-character] couldn't read a figure's frame", sD), DD(!1)
+                }
+              }))
+            };
+            FD()
+          })));
+        var kD, sD, xD, dD;
+        return !JD || LD || SD || (SD = !0, FD(!0)), JD
+      };
+      return eD.ready.then((() => !LD && function(DD, JD, FD) {
+        for (const xD of hD.s) {
+          var kD;
+          DD.setCosmetic(xD, null !== (kD = JD.cosmetics[xD]) && void 0 !== kD ? kD : (0, rD.b)(xD))
+        }
+        const sD = Promise.all(hD.s.map((JD => DD.untilDrawn(JD)))).then((() => !0)),
+          UD = new Promise((DD => {
+            setTimeout((() => {
+              FD((() => {
+                DD(!1)
+              }))
+            }), BD)
+          }));
+        return Promise.race([sD, UD])
+      }(eD, JD, UD.d))).then((async DD => {
+        if (!LD && eD.isReady() && await ZD() && DD) return (0, pD.h)(eD.dev.canvas(), (() => !LD && eD.isReady()), uD, GD)
+      })).catch((DD => {
+        console.warn("[loading-character] a figure couldn't draw", DD)
+      })), {
+        resize: (DD, JD) => {
+          const kD = (0, xD.h)(DD, JD, window.devicePixelRatio, void 0, qD),
+            sD = null !== fD && (fD[0] !== kD[0] || fD[1] !== kD[1]);
+          fD = kD, eD.resize(DD, JD, qD), sD && SD && (SD = !1, FD(!1), ZD())
+        },
+        turn: (DD, JD) => {
+          !LD && eD.isReady() && ((DD, JD) => {
+            ID = (0, dD.h)(ID, DD, JD), eD.setOrbit({
+              yaw: ID.alpha,
+              pitch: ID.beta
+            })
+          })(DD, JD)
+        },
+        readHitMask: () => {
+          var DD;
+          null === (DD = CD) || void 0 === DD || DD();
+          const JD = DD => {
+            CD = (0, UD.d)((() => {
+              CD = null;
+              const FD = eD.dev.canvas(),
+                kD = !LD && eD.isReady() && FD.isConnected ? function(DD) {
+                  const JD = yD({
+                    canvas: DD,
+                    x: 0,
+                    width: DD.width
+                  }, tD);
+                  if (null === JD || !(0, zD.b)(JD.pixels)) return null;
+                  const FD = new Uint8Array(JD.cols * JD.rows);
+                  for (let kD = 0; kD < FD.length; kD++) FD[kD] = 0 !== JD.pixels[4 * kD + 3] ? 1 : 0;
+                  return {
+                    cols: JD.cols,
+                    rows: JD.rows,
+                    drawn: FD
+                  }
+                }(FD) : null;
+              null !== kD ? cD = kD : DD > 1 && !LD && JD(DD - 1)
+            }))
+          };
+          JD(GD)
+        },
+        hitMask: () => cD,
+        close: () => {
+          var DD;
+          LD = !0, null === (DD = CD) || void 0 === DD || DD(), eD.close()
         }
       }
     }
-    const Dp = Op([0, 0, 0], [0, 0, 0], .07),
-      ap = (0, Tp.d)((0, Zp.h)(Dp), "mobIdle"),
-      Bp = Op([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Ip = Op([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      lp = (0, Tp.d)((0, Zp.h)(Bp), "gunReady"),
-      bp = (0, Tp.d)((0, Zp.h)(Ip), "gunAimed")
-  },
-  41189: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      h: () => zp
-    });
-    const Zp = new WeakMap;
 
-    function Tp(pp, op) {
-      return Zp.set(pp, op), pp
+    function cD(DD, JD) {
+      return new Promise((FD => {
+        const kD = sD => {
+          (0, UD.d)((() => {
+            if (!JD()) return void FD(null);
+            const UD = DD.isConnected ? (0, pD.j)((0, pD.e)(DD)) : null;
+            null !== UD || sD <= 1 || !DD.isConnected ? FD(UD) : kD(sD - 1)
+          }))
+        };
+        kD(GD)
+      }))
     }
+  },
+  41205: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => kD,
+      h: () => UD
+    });
+    const kD = 4e5,
+      sD = 2;
 
-    function zp(pp) {
-      var op;
-      return null !== (op = Zp.get(pp)) && void 0 !== op ? op : null
+    function UD(DD, JD, FD) {
+      let [UD, xD] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [DD, JD], dD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kD, uD = Math.min(Number.isFinite(FD) && FD > 0 ? FD : 1, sD);
+      const pD = Math.max(0, UD, DD) * Math.max(0, xD, JD) * uD * uD;
+      return pD > dD && (uD *= Math.sqrt(dD / pD)), [Math.max(1, Math.floor(Math.max(0, DD) * uD)), Math.max(1, Math.floor(Math.max(0, JD) * uD))]
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

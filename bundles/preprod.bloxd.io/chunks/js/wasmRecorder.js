@@ -1,413 +1,413 @@
-export const id = 89;
-export const ids = [89];
+export const id = 92;
+export const ids = [92];
 export const modules = {
-  65306: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/bloxd_wasm_recorder_bg.06a880d7d5e5afc68a22.wasm"
+  66294: (DD, JD, FD) => {
+    DD.exports = FD.p + "static/media/bloxd_wasm_recorder_bg.29985b301a7f293c59e2.wasm"
   },
-  65303: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      BloxdRecorderWasmError: () => cp,
-      RECORDER_MODULE_ID: () => Wp,
-      loadRecorderModule: () => Pp,
-      markRecorderTrapped: () => Yp,
-      prefetchRecorderModule: () => Hp,
-      recorderMemoryBytes: () => Qp,
-      unloadRecorderModule: () => xp
+  66288: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      BloxdRecorderWasmError: () => MD,
+      RECORDER_MODULE_ID: () => YD,
+      loadRecorderModule: () => RD,
+      markRecorderTrapped: () => oD,
+      prefetchRecorderModule: () => HD,
+      recorderMemoryBytes: () => vD,
+      unloadRecorderModule: () => gD
     });
-    var Zp = {};
-    gp.r(Zp), gp.d(Zp, {
-      Wop: () => Tp,
-      qb: () => np,
-      To: () => zp,
-      default: () => Mp,
-      initSync: () => kp,
-      Do: () => Op,
-      Dpp: () => Dp,
-      Jop: () => ap
+    var kD = {};
+    FD.r(kD), FD.d(kD, {
+      OJD: () => sD,
+      Zt: () => mD,
+      ID: () => UD,
+      default: () => iD,
+      initSync: () => TD,
+      HD: () => xD,
+      ZDD: () => dD,
+      oJD: () => uD
     });
-    class Tp {
+    class sD {
       __destroy_into_raw() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        const pp = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, jp.unregister(this), pp
+        this.__wbg_generation !== zD && tD("OJD");
+        const DD = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, eD.unregister(this), DD
       }
       free() {
-        if (this.__wbg_generation !== Ip) return void(this.__wbg_ptr = 0);
-        const pp = this.__destroy_into_raw();
-        sp.JjZf(pp, 0)
+        if (this.__wbg_generation !== zD) return void(this.__wbg_ptr = 0);
+        const DD = this.__destroy_into_raw();
+        ZD.oB7N(DD, 0)
       }
       busy() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return 0 !== sp.mhui(this.__wbg_ptr)
+        this.__wbg_generation !== zD && tD("OJD");
+        return 0 !== ZD.xIft(this.__wbg_ptr)
       }
-      command(pp, op) {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return 0 !== sp.Cn1b(this.__wbg_ptr, pp, op)
+      command(DD, JD) {
+        this.__wbg_generation !== zD && tD("OJD");
+        return 0 !== ZD.EsPN(this.__wbg_ptr, DD, JD)
       }
-      Lop(pp) {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.Zgsn(this.__wbg_ptr, pp) >>> 0
+      gJD(DD) {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.Ys53(this.__wbg_ptr, DD) >>> 0
       }
-      sop() {
-        this.__wbg_generation !== Ip && bp("Wop"), sp.l4db(this.__wbg_ptr)
+      HJD() {
+        this.__wbg_generation !== zD && tD("OJD"), ZD.OhvF(this.__wbg_ptr)
       }
-      yop() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.f880(this.__wbg_ptr) >>> 0
+      RJD() {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.fwej(this.__wbg_ptr) >>> 0
       }
-      Aop() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.M4HZ(this.__wbg_ptr)
+      aJD() {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.owJc(this.__wbg_ptr)
       }
-      Mop() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.OxMj(this.__wbg_ptr) >>> 0
+      PJD() {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.JzZY(this.__wbg_ptr) >>> 0
       }
-      Xop() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.AeD0(this.__wbg_ptr) >>> 0
+      lJD() {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.noF8(this.__wbg_ptr) >>> 0
       }
-      feed(pp) {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.FTv3(this.__wbg_ptr, pp) >>> 0
+      feed(DD) {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.hqjd(this.__wbg_ptr, DD) >>> 0
       }
       constructor() {
-        const pp = sp.EEjG();
-        return this.__wbg_ptr = pp, this.__wbg_generation = Ip, jp.register(this, this.__wbg_ptr, this), this
+        const DD = ZD.G0a5();
+        return this.__wbg_ptr = DD, this.__wbg_generation = zD, eD.register(this, this.__wbg_ptr, this), this
       }
-      kop() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.QpI1(this.__wbg_ptr) >>> 0
+      vJD() {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.TrBr(this.__wbg_ptr) >>> 0
       }
-      RZp() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.M0sP(this.__wbg_ptr) >>> 0
+      ikD() {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.aWyY(this.__wbg_ptr) >>> 0
       }
-      Fop(pp, op, gp) {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return 0 !== sp.K1ww(this.__wbg_ptr, pp, op, gp)
+      NJD(DD, JD, FD) {
+        this.__wbg_generation !== zD && tD("OJD");
+        return 0 !== ZD.vCk6(this.__wbg_ptr, DD, JD, FD)
       }
-      stage(pp) {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.tIlW(this.__wbg_ptr, pp) >>> 0
+      stage(DD) {
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.o6L6(this.__wbg_ptr, DD) >>> 0
       }
       step() {
-        this.__wbg_generation !== Ip && bp("Wop");
-        return sp.SmHc(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== zD && tD("OJD");
+        return ZD.p9NU(this.__wbg_ptr) >>> 0
       }
     }
 
-    function zp(pp, op) {
-      const gp = function(pp, op, gp) {
-          if (void 0 === gp) {
-            const gp = Fp.encode(pp),
-              Zp = op(gp.length, 1) >>> 0;
-            return Up().subarray(Zp, Zp + gp.length).set(gp), Jp = gp.length, Zp
+    function UD(DD, JD) {
+      const FD = function(DD, JD, FD) {
+          if (void 0 === FD) {
+            const FD = ID.encode(DD),
+              kD = JD(FD.length, 1) >>> 0;
+            return GD().subarray(kD, kD + FD.length).set(FD), VD = FD.length, kD
           }
-          let Zp = pp.length,
-            Tp = op(Zp, 1) >>> 0;
-          const zp = Up();
-          let Op = 0;
-          for (; Op < Zp; Op++) {
-            const op = pp.charCodeAt(Op);
-            if (op > 127) break;
-            zp[Tp + Op] = op
+          let kD = DD.length,
+            sD = JD(kD, 1) >>> 0;
+          const UD = GD();
+          let xD = 0;
+          for (; xD < kD; xD++) {
+            const JD = DD.charCodeAt(xD);
+            if (JD > 127) break;
+            UD[sD + xD] = JD
           }
-          if (Op !== Zp) {
-            0 !== Op && (pp = pp.slice(Op)), Tp = gp(Tp, Zp, Zp = Op + 3 * pp.length, 1) >>> 0;
-            const op = Up().subarray(Tp + Op, Tp + Zp);
-            Op += Fp.encodeInto(pp, op).written, Tp = gp(Tp, Zp, Op, 1) >>> 0
+          if (xD !== kD) {
+            0 !== xD && (DD = DD.slice(xD)), sD = FD(sD, kD, kD = xD + 3 * DD.length, 1) >>> 0;
+            const JD = GD().subarray(sD + xD, sD + kD);
+            xD += ID.encodeInto(DD, JD).written, sD = FD(sD, kD, xD, 1) >>> 0
           }
-          return Jp = Op, Tp
-        }(pp, sp.g8wb, sp.NZLi),
-        Zp = Jp,
-        Tp = sp.Sp59(gp, Zp, op);
-      if (Tp[1]) throw Vp(Tp[0])
+          return VD = xD, sD
+        }(DD, ZD.FRFG, ZD.WcBr),
+        kD = VD,
+        sD = ZD.BBFs(FD, kD, JD);
+      if (sD[1]) throw SD(sD[0])
     }
 
-    function Op() {
-      sp.U9BT()
+    function xD() {
+      ZD.QyT6()
     }
 
-    function Dp() {
-      return sp.GhGe() >>> 0
+    function dD() {
+      return ZD.xrgO() >>> 0
     }
 
-    function ap() {
-      return Vp(sp.i6qR())
+    function uD() {
+      return SD(ZD.QDBO())
     }
 
-    function Bp() {
+    function pD() {
       return {
         __proto__: null,
-        LuVD: {
+        jx9M: {
           __proto__: null,
-          ype9: function(pp, op) {
-            return qp(Error(Cp(pp, op)))
+          FM4c: function(DD, JD) {
+            return yD(Error(hD(DD, JD)))
           },
-          R2jT: function() {
-            return qp(sp.memory)
+          j32G: function() {
+            return yD(ZD.memory)
           },
-          ofNF: function(pp, op) {
-            throw new Error(Cp(pp, op))
+          BkcI: function(DD, JD) {
+            throw new Error(hD(DD, JD))
           },
-          D4fG: function(pp, op) {
-            console.error(Cp(pp, op))
+          XdTz: function(DD, JD) {
+            console.error(hD(DD, JD))
           },
-          wVaf: function() {
+          yfCS: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (Tp.prototype[Symbol.dispose] = Tp.prototype.free);
-    let Ip = 0;
+    Symbol.dispose && (sD.prototype[Symbol.dispose] = sD.prototype.free);
+    let zD = 0;
 
-    function lp(pp) {
+    function jD(DD) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const op = Ip;
-      return new FinalizationRegistry((gp => {
-        op === Ip && void 0 !== sp && pp(gp)
+      const JD = zD;
+      return new FinalizationRegistry((FD => {
+        JD === zD && void 0 !== ZD && DD(FD)
       }))
     }
 
-    function bp(pp) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${pp} was used after its instance was recycled (__wbg_reset)`)
+    function tD(DD) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${DD} was used after its instance was recycled (__wbg_reset)`)
     }
-    let jp = lp((pp => sp.JjZf(pp, 1)));
+    let eD = jD((DD => ZD.oB7N(DD, 1)));
 
-    function qp(pp) {
-      dp === rp.length && rp.push(rp.length + 1);
-      const op = dp;
-      return dp = rp[op], rp[op] = pp, op
+    function yD(DD) {
+      LD === BD.length && BD.push(BD.length + 1);
+      const JD = LD;
+      return LD = BD[JD], BD[JD] = DD, JD
     }
 
-    function Cp(pp, op) {
-      return function(pp, op) {
-        Rp += op, Rp >= Sp && (vp = new TextDecoder("utf-8", {
+    function hD(DD, JD) {
+      return function(DD, JD) {
+        qD += JD, qD >= nD && (fD = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), vp.decode(), Rp = op);
-        return vp.decode(Up().subarray(pp, pp + op))
-      }(pp >>> 0, op)
+        }), fD.decode(), qD = JD);
+        return fD.decode(GD().subarray(DD, DD + JD))
+      }(DD >>> 0, JD)
     }
-    let ip = null;
+    let rD = null;
 
-    function Up() {
-      return null !== ip && 0 !== ip.byteLength || (ip = new Uint8Array(sp.memory.buffer)), ip
+    function GD() {
+      return null !== rD && 0 !== rD.byteLength || (rD = new Uint8Array(ZD.memory.buffer)), rD
     }
-    let rp = new Array(1024).fill(void 0);
-    rp.push(void 0, null, !0, !1);
-    let dp = rp.length;
+    let BD = new Array(1024).fill(void 0);
+    BD.push(void 0, null, !0, !1);
+    let LD = BD.length;
 
-    function Vp(pp) {
-      const op = function(pp) {
-        return rp[pp]
-      }(pp);
-      return function(pp) {
-        pp < 1028 || (rp[pp] = dp, dp = pp)
-      }(pp), op
+    function SD(DD) {
+      const JD = function(DD) {
+        return BD[DD]
+      }(DD);
+      return function(DD) {
+        DD < 1028 || (BD[DD] = LD, LD = DD)
+      }(DD), JD
     }
-    let vp = new TextDecoder("utf-8", {
+    let fD = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    vp.decode();
-    const Sp = 2146435072;
-    let Rp = 0;
-    const Fp = new TextEncoder;
-    "encodeInto" in Fp || (Fp.encodeInto = function(pp, op) {
-      const gp = Fp.encode(pp);
-      return op.set(gp), {
-        read: pp.length,
-        written: gp.length
+    fD.decode();
+    const nD = 2146435072;
+    let qD = 0;
+    const ID = new TextEncoder;
+    "encodeInto" in ID || (ID.encodeInto = function(DD, JD) {
+      const FD = ID.encode(DD);
+      return JD.set(FD), {
+        read: DD.length,
+        written: FD.length
       }
     });
-    let Ap, yp, sp, Jp = 0;
+    let cD, CD, ZD, VD = 0;
 
-    function Lp(pp, op) {
-      return yp = pp, sp = pp.exports, Ap = op, ip = null, sp.Y5IL(), sp
+    function bD(DD, JD) {
+      return CD = DD, ZD = DD.exports, cD = JD, rD = null, ZD.WlLx(), ZD
     }
 
-    function kp(pp) {
-      if (void 0 !== sp) return sp;
-      void 0 !== pp && (Object.getPrototypeOf(pp) === Object.prototype ? ({
-        module: pp
-      } = pp) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const op = Bp();
-      pp instanceof WebAssembly.Module || (pp = new WebAssembly.Module(pp));
-      return Lp(new WebAssembly.Instance(pp, op), pp)
+    function TD(DD) {
+      if (void 0 !== ZD) return ZD;
+      void 0 !== DD && (Object.getPrototypeOf(DD) === Object.prototype ? ({
+        module: DD
+      } = DD) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const JD = pD();
+      DD instanceof WebAssembly.Module || (DD = new WebAssembly.Module(DD));
+      return bD(new WebAssembly.Instance(DD, JD), DD)
     }
-    async function Mp(pp) {
-      if (void 0 !== sp) return sp;
-      void 0 !== pp && (Object.getPrototypeOf(pp) === Object.prototype ? ({
-        module_or_path: pp
-      } = pp) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const op = Bp();
-      ("string" === typeof pp || "function" === typeof Request && pp instanceof Request || "function" === typeof URL && pp instanceof URL) && (pp = fetch(pp));
+    async function iD(DD) {
+      if (void 0 !== ZD) return ZD;
+      void 0 !== DD && (Object.getPrototypeOf(DD) === Object.prototype ? ({
+        module_or_path: DD
+      } = DD) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const JD = pD();
+      ("string" === typeof DD || "function" === typeof Request && DD instanceof Request || "function" === typeof URL && DD instanceof URL) && (DD = fetch(DD));
       const {
-        instance: gp,
-        module: Zp
-      } = await async function(pp, op) {
-        if ("function" === typeof Response && pp instanceof Response) {
-          if (!pp.ok) throw new Error(`failed to fetch Wasm: ${pp.status} ${pp.statusText} fetching '${pp.url}'`);
+        instance: FD,
+        module: kD
+      } = await async function(DD, JD) {
+        if ("function" === typeof Response && DD instanceof Response) {
+          if (!DD.ok) throw new Error(`failed to fetch Wasm: ${DD.status} ${DD.statusText} fetching '${DD.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(pp, op)
-          } catch (gp) {
-            if (! function(pp) {
-                switch (pp) {
+            return await WebAssembly.instantiateStreaming(DD, JD)
+          } catch (FD) {
+            if (! function(DD) {
+                switch (DD) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(pp.type) || "application/wasm" === pp.headers.get("Content-Type")) throw gp;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", gp)
+              }(DD.type) || "application/wasm" === DD.headers.get("Content-Type")) throw FD;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", FD)
           }
-          const Zp = await pp.arrayBuffer();
-          return await WebAssembly.instantiate(Zp, op)
+          const kD = await DD.arrayBuffer();
+          return await WebAssembly.instantiate(kD, JD)
         } {
-          const gp = await WebAssembly.instantiate(pp, op);
-          return gp instanceof WebAssembly.Instance ? {
-            instance: gp,
-            module: pp
-          } : gp
+          const FD = await WebAssembly.instantiate(DD, JD);
+          return FD instanceof WebAssembly.Instance ? {
+            instance: FD,
+            module: DD
+          } : FD
         }
-      }(await pp, op);
-      return Lp(gp, Zp)
+      }(await DD, JD);
+      return bD(FD, kD)
     }
 
-    function np() {
-      sp = void 0, yp = void 0, ip = null, rp = new Array(1024).fill(void 0), rp.push(void 0, null, !0, !1), dp = rp.length, Ip++, jp = lp((pp => sp.JjZf(pp, 1)))
+    function mD() {
+      ZD = void 0, CD = void 0, rD = null, BD = new Array(1024).fill(void 0), BD.push(void 0, null, !0, !1), LD = BD.length, zD++, eD = jD((DD => ZD.oB7N(DD, 1)))
     }
-    var Xp = gp(3341),
-      mp = gp(9293);
-    const Wp = 2;
-    class cp extends Error {
+    var KD = FD(3297),
+      ED = FD(9484);
+    const YD = 2;
+    class MD extends Error {
       stage;
-      constructor(pp, op) {
-        super((0, Xp.w)(pp, op), {
-          cause: op
-        }), this.name = "BloxdRecorderWasmError", this.stage = pp
+      constructor(DD, JD) {
+        super((0, KD.t)(DD, JD), {
+          cause: JD
+        }), this.name = "BloxdRecorderWasmError", this.stage = DD
       }
     }
-    let Gp = null;
-    const wp = function(pp) {
-      let op = null,
-        gp = null,
-        Zp = null,
-        Tp = null;
-      const zp = async () => {
-        let gp = null;
+    let ND = null;
+    const aD = function(DD) {
+      let JD = null,
+        FD = null,
+        kD = null,
+        sD = null;
+      const UD = async () => {
+        let FD = null;
         try {
-          return gp = op ??= (0, Xp.A)(pp.url(), (0, mp.b)(pp.name, "optional")), await gp
-        } catch (Zp) {
-          throw op === gp && (op = null), pp.error((0, Xp.G)(Zp), Zp)
+          return FD = JD ??= (0, KD.v)(DD.url(), (0, ED.c)(DD.name, "optional")), await FD
+        } catch (kD) {
+          throw JD === FD && (JD = null), DD.error((0, KD.C)(kD), kD)
         }
       };
       return {
         load: () => {
-          if (Tp) return Promise.reject(Tp);
-          if (gp) return gp;
-          const op = (async () => {
-            const op = await zp();
+          if (sD) return Promise.reject(sD);
+          if (FD) return FD;
+          const JD = (async () => {
+            const JD = await UD();
             try {
-              await pp.init(op)
-            } catch (gp) {
-              throw pp.error("instantiate", gp)
+              await DD.init(JD)
+            } catch (FD) {
+              throw DD.error("instantiate", FD)
             }
-            return pp.bindings
+            return DD.bindings
           })();
-          gp = op, Zp = op;
-          const Op = () => {
-            Zp === op && (Zp = null)
+          FD = JD, kD = JD;
+          const xD = () => {
+            kD === JD && (kD = null)
           };
-          return op.then(Op, (() => {
-            Op(), gp === op && (gp = null)
-          })), op
+          return JD.then(xD, (() => {
+            xD(), FD === JD && (FD = null)
+          })), JD
         },
         prefetch: async () => {
-          Tp || gp || await zp()
+          sD || FD || await UD()
         },
-        markTrapped: op => (Tp ??= pp.error("call", op), Tp),
+        markTrapped: JD => (sD ??= DD.error("call", JD), sD),
         unload: () => {
-          Tp || !pp.reset || Zp || (pp.reset(), gp = null)
+          sD || !DD.reset || kD || (DD.reset(), FD = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new gp.U(gp(65306)),
-      init: async pp => {
-        await Mp({
-          module_or_path: pp
-        }), Gp = ap()
+      url: () => new FD.U(FD(66294)),
+      init: async DD => {
+        await iD({
+          module_or_path: DD
+        }), ND = uD()
       },
-      bindings: Zp,
-      error: (pp, op) => new cp(pp, op),
+      bindings: kD,
+      error: (DD, JD) => new MD(DD, JD),
       reset: () => {
-        np(), Gp = null
+        mD(), ND = null
       }
     });
 
-    function Pp() {
-      return wp.load()
+    function RD() {
+      return aD.load()
     }
 
-    function Hp() {
-      return wp.prefetch()
+    function HD() {
+      return aD.prefetch()
     }
 
-    function Yp(pp) {
-      return wp.markTrapped(pp)
+    function oD(DD) {
+      return aD.markTrapped(DD)
     }
 
-    function xp() {
-      wp.unload()
+    function gD() {
+      aD.unload()
     }
 
-    function Qp() {
-      return Gp?.buffer.byteLength ?? 0
+    function vD() {
+      return ND?.buffer.byteLength ?? 0
     }
   },
-  9293: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
+  9484: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD
     });
-    var Zp = gp(3341);
-    const Tp = {
-      bloxd_wasm: () => "55fdb021467d36a07712fe136c0c80dd0450a34a7ddfbc2abb48f78265fb37f5",
-      bloxd_wasm_client: () => "8b297022599d52e29b8a0d0980090f094ec2b07948c0bc5fdf5a21e1d25d6d3f",
-      bloxd_wasm_workers: () => "c770fd42c79efd6c4991b154ecafdf0518e2b3d77e6a84784d0b0d9820e5495d",
-      bloxd_wasm_models: () => "bdffb2cbeabc3ab55c8806f78f63bd530efe0a0e94623504f59264f7709959f5",
-      bloxd_wasm_webgpu: () => "de6d6369c90d8911c865893bc37a0280d65b1999a747bd9f334eec26275447ed",
-      bloxd_wasm_webgl: () => "982aa9c3cfbd6ed204b778535cbf7a698dfa5a72cd138f4f6082a9ec21672dc2",
-      bloxd_wasm_webgl1: () => "4615864545992fbf9bfaa5170ecb052cb228af9577d0c8e233dfa3d6a8ad4355",
-      bloxd_wasm_replay: () => "ccf207f8bf8ca12e5243cdec6b380199b3904725f065ef2e84bebcb11c1d97b0",
-      bloxd_wasm_recorder: () => "b770fe20fb1b1280c1317ce4816e5b769992031aeb79ec90f9af6d4b883cf9d4",
-      bloxd_wasm_anim: () => "4939c3a337ccc020cdf13410737fe79f04ccd8b257bee4916a4f5997c01599bb",
-      bloxd_wasm_textures: () => "cf1858202e8af4636fc6726370d503264042a1758c31a35f28da180be60b8ea6",
-      bloxd_wasm_shader_pack: () => "9bc3d7b9a6a557d2fc0a5196a839697ff6e186b74e20ed04c7ad59eeae0d9070"
+    var kD = FD(3297);
+    const sD = {
+      bloxd_wasm: () => "6256d55c279961d58dba74f0b325e636d586c3325f23eb6077bc32b8fbdb25db",
+      bloxd_wasm_client: () => "1ce5822f2aca3f25f57df9456f15527596774ef786b0dca6143f840ab4557002",
+      bloxd_wasm_workers: () => "59f4f914ac9b81934e8e472cbc20a57457ee12ec8104aaff53855b8bc9a96df2",
+      bloxd_wasm_models: () => "59746aa40359cea33783217b83cd7bc25d9217a0935b9e417be037dda947196e",
+      bloxd_wasm_webgpu: () => "60768b75b0fcfc3ec806c2983080f70e5abed296c6dede7ec4ba69285552eb97",
+      bloxd_wasm_webgl: () => "c3a6f0b9a1f5820a70998d050bac7baa00ed60e223cd881e044868a6f2346803",
+      bloxd_wasm_webgl1: () => "45b7c654747c6d4b336c54bafc422efaddcf32ca40599b9aeb6cf3178516aa28",
+      bloxd_wasm_replay: () => "a40837462e34d08a9f0d144f78d34a769d8c47ee8d238f96bcbda74e9e92652e",
+      bloxd_wasm_recorder: () => "a1d1ccf0f229ba28dd99873d60757c722cdeecd393d7e270ac46257def05a048",
+      bloxd_wasm_anim: () => "667cc7d43000d99190898a3040d777e92126e26f0772a962997dac8357e8ba33",
+      bloxd_wasm_textures: () => "7e79a38e1c1e0b747c6d30a15252988c6304c95caae6323d9e905694e7610123",
+      bloxd_wasm_shader_pack: () => "761f0c090609ced0ea44a7b149bae02e943c4cfab2caf5d6522b26299eca5472"
     };
-    var zp = gp(7247);
+    var UD = FD(7353);
 
-    function Op(pp, op) {
-      const gp = Object.prototype.hasOwnProperty.call(Tp, pp) ? Tp[pp]() : void 0;
-      if (void 0 !== gp) return {
-        sha256: gp,
+    function xD(DD, JD) {
+      const FD = Object.prototype.hasOwnProperty.call(sD, DD) ? sD[DD]() : void 0;
+      if (void 0 !== FD) return {
+        sha256: FD,
         onMismatch: () => {
-          (0, zp.q)(pp, op)
+          (0, UD.n)(DD, JD)
         },
         onReloaded: () => {
-          (0, zp.q)(pp, "reload")
+          (0, UD.n)(DD, "reload")
         }
       };
-      throw new Zp.g(`${pp} has no release digest, so this build refuses it`)
+      throw new kD.f(`${DD} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

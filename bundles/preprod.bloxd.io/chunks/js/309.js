@@ -1,84 +1,54 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  41219: (pp, op, gp) => {
-    gp.d(op, {
-      settleGuestBackupConflict: () => jp
+  41224: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      rasterNametag: () => xD
     });
-    var Zp = gp(1235),
-      Tp = gp(2527),
-      zp = gp(1682),
-      Op = gp(2474),
-      Dp = gp(18),
-      ap = gp(2924),
-      Bp = gp(1531),
-      Ip = gp(1178),
-      lp = gp(1446),
-      bp = gp(2948);
-    async function jp() {
-      try {
-        await Op.e;
-        const op = await lp.userContextManager.getCurrentUserContext(),
-          gp = Ip.e.heldConflict();
-        if (null === gp) return;
-        if (!qp(op, gp)) return void Cp("held", gp);
-        let Zp;
-        try {
-          Zp = await (0, lp.postJsonWithMetricsCookiesAndJsonResponse)(`${Bp.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
-            token: gp.backup.token,
-            unread: gp.unread
-          }, {
-            retries: 2
-          }, op.getMetricsCookies())
-        } catch (pp) {
-          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", pp), void Cp("held", gp)
-        }
-        await async function(pp, op) {
-          if ("reason" in op) {
-            var gp;
-            return "hasProgress" === op.reason && (null === (gp = Ip.e.heldConflict()) || void 0 === gp ? void 0 : gp.pageAccountId) !== pp.pageAccountId ? void Cp("held", pp) : (await Ip.e.settle(), void Cp("hasProgress" === op.reason ? "Ol" : op.reason, pp))
-          }
-          if (!qp(await lp.userContextManager.getCurrentUserContext(), pp)) return void Cp("held", pp);
-          const {
-            backup: Zp
-          } = pp;
-          Cp("yielded", pp);
-          const {
-            gameAccountReleased: Tp
-          } = op, zp = await (0, bp.i)(Zp, {
-            leftKeepsGameAccount: !Tp,
-            gameAccountReleased: Tp
-          });
-          if (zp !== Zp.accountId) return void console.error(`The app's guest backup gave the device ${Zp.accountId}, but it signed in as ${zp}`);
-          (0, ap.e)(await lp.userContextManager.getCurrentUserContext(), "welcomeBack")
-        }(gp, Zp)
-      } catch (pp) {
-        console.error("Failed to settle the app's guest backup's conflict:", pp)
+    var kD = FD(41229),
+      sD = FD(41231),
+      UD = FD(41337);
+    async function xD(DD) {
+      var JD;
+      await UD.k.load();
+      const FD = {
+          name: DD.name,
+          info: null,
+          colour: null !== (JD = DD.nameColour) && void 0 !== JD ? JD : "default",
+          ranks: DD.ranks,
+          effects: [],
+          health: null,
+          Dp: null,
+          hideNameSeed: null,
+          player: !DD.isYou && void 0 === DD.relation
+        },
+        xD = document.createElement("canvas");
+      xD.getContext("2d", {
+        willReadFrequently: !0
+      });
+      const [dD, uD] = (0, sD.c)((0, sD.f)(kD.b.Nametag, FD), xD, !0);
+      return 0 === dD || 0 === uD ? null : {
+        src: xD.toDataURL("image/png"),
+        width: dD,
+        height: uD
       }
     }
-
-    function qp(pp, op) {
-      let {
-        whamm: gp,
-        type: zp
-      } = pp;
-      return gp === op.pageAccountId && null !== zp && (zp === Zp.d.ANONYMOUS || (0, Tp.b)(zp)) && !(0, Dp.f)(Dp.b.get("gameState"))
+  },
+  41240: (DD, JD, FD) => {
+    function kD(DD, JD, FD) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(DD, JD).getContext("2d", FD);
+      const kD = document.createElement("canvas");
+      return kD.width = DD, kD.height = JD, kD.getContext("2d", FD)
     }
 
-    function Cp(pp, op) {
-      let {
-        unread: gp,
-        pageAccountId: Zp,
-        backup: Tp
-      } = op;
-      (0, zp.logClientLineFromEveryPage)("guest_backup_conflict", {
-        outcome: pp,
-        unread: gp ? "1" : "0",
-        page: Zp,
-        backup: Tp.accountId
-      })
+    function sD(DD, JD) {
+      return DD.getContext("2d", JD)
     }
+    FD.d(JD, {
+      c: () => sD,
+      f: () => kD
+    })
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

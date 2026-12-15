@@ -1,1062 +1,486 @@
+/*! For license information please see f5x29.157.e354c895.chunk.js.LICENSE.txt */
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  9408: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      f: () => Dp
-    });
-    var Zp = gp(106);
-    const Tp = "AW-16469618203",
-      zp = !(0, Zp.isMobileApp)();
-
-    function Op() {
-      zp && window.gtag("config", Tp)
-    }
-
-    function Dp() {
-      zp && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Tp}/ipUBCJKWoJUZEJvcqa09`
-      }) : console.error("window.gtag not defined"))
-    }
+  41276: (DD, JD) => {
+    var FD = "anchor",
+      kD = [9875],
+      sD = "f13d",
+      UD = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    JD.e = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [576, 512, kD, sD, UD]
+    }, JD.h = JD.e
   },
-  41261: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp,
-      h: () => Op,
-      l: () => Dp
+  9838: (DD, JD) => {
+    Object.defineProperty(JD, "__esModule", {
+      value: !0
     });
-    let Zp = !1;
-    const Tp = [];
-
-    function zp() {
-      return Zp
-    }
-
-    function Op(pp) {
-      if (Zp === pp) return !1;
-      Zp = pp;
-      for (const op of Tp) op();
-      return !0
-    }
-
-    function Dp(pp) {
-      Tp.push(pp)
-    }
+    var FD = "bolt",
+      kD = [9889, "zap"],
+      sD = "f0e7",
+      UD = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    JD.definition = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [448, 512, kD, sD, UD]
+    }, JD.faBolt = JD.definition, JD.prefix = "fas", JD.iconName = FD, JD.width = 448, JD.height = 512, JD.ligatures = kD, JD.unicode = sD, JD.svgPathData = UD, JD.aliases = kD
   },
-  41244: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      h: () => Op,
-      i: () => ap
-    });
-    var Zp = gp(41246);
-    let Tp = 0;
-    const zp = new Set;
-
-    function Op(pp) {
-      Tp++;
-      const op = (0, Zp.f)(),
-        gp = () => {
-          if (op(), Tp--, 0 === Tp)
-            for (const pp of [...zp]) pp()
-        };
-      return pp.then(gp, gp), pp
-    }
-
-    function Dp() {
-      return Tp > 0
-    }
-
-    function ap(pp) {
-      return new Promise((op => {
-        let gp = !1;
-        const Zp = () => {
-            gp || (gp = !0, clearTimeout(Op), zp.delete(Zp), setTimeout(op, 0))
-          },
-          Op = setTimeout(Zp, pp);
-        0 !== Tp ? zp.add(Zp) : Zp()
-      }))
-    }
+  9929: (DD, JD) => {
+    var FD = "circle",
+      kD = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      sD = "f111",
+      UD = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    JD.b = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.f = JD.b
   },
-  41227: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op,
-      i: () => zp
-    });
-    const Zp = 2;
-
-    function Tp(pp) {
-      var op;
-      return !0 !== (null === pp || void 0 === pp ? void 0 : pp.saveData) && !/2g$/.test(null !== (op = null === pp || void 0 === pp ? void 0 : pp.effectiveType) && void 0 !== op ? op : "")
-    }
-
-    function zp() {
-      return Tp(navigator.connection)
-    }
-
-    function Op(pp) {
-      return function(pp, op, gp) {
-        return void 0 !== pp && Tp(pp) && "cellular" !== pp.type && (gp || void 0 !== op && op > 0 && op <= Zp)
-      }(navigator.connection, navigator.hardwareConcurrency, pp)
-    }
+  41285: (DD, JD) => {
+    var FD = "cloud",
+      kD = [9729],
+      sD = "f0c2",
+      UD = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    JD.d = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [576, 512, kD, sD, UD]
+    }, JD.h = JD.d
   },
-  41224: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      loadCharacterCustomisationUI: () => co,
-      loadCharacterPreview: () => Go,
-      loadGameAheadOfCode: () => Wo,
-      matchmakeAndPlay: () => uo,
-      matchmakeForAhead: () => Oo,
-      setUpGame: () => wo
+  41287: (DD, JD) => {
+    var FD = "club",
+      kD = [9827],
+      sD = "f327",
+      UD = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    JD.e = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.i = JD.e
+  },
+  41293: (DD, JD) => {
+    var FD = "diamond",
+      kD = [9830],
+      sD = "f219",
+      UD = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    JD.d = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.e = JD.d
+  },
+  10280: (DD, JD) => {
+    var FD = "flag",
+      kD = [127988, 61725],
+      sD = "f024",
+      UD = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    JD.b = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [448, 512, kD, sD, UD]
+    }, JD.c = JD.b
+  },
+  10415: (DD, JD) => {
+    var FD = "heart",
+      kD = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      sD = "f004",
+      UD = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    JD.e = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.g = JD.e
+  },
+  41299: (DD, JD) => {
+    var FD = "hexagon",
+      kD = [11043],
+      sD = "f312",
+      UD = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    JD.c = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [576, 512, kD, sD, UD]
+    }, JD.d = JD.c
+  },
+  10605: (DD, JD) => {
+    var FD = "moon",
+      kD = [127769, 9214],
+      sD = "f186",
+      UD = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    JD.e = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.f = JD.e
+  },
+  9711: (DD, JD) => {
+    Object.defineProperty(JD, "__esModule", {
+      value: !0
     });
-    var Zp = gp(1571),
-      Tp = gp(762),
-      zp = gp(18),
-      Op = gp(6898),
-      Dp = gp(41227),
-      ap = gp(1050),
-      Bp = gp(6298),
-      Ip = gp(5604),
-      lp = gp(5614),
-      bp = gp(5574),
-      jp = gp(5626);
-    var qp = gp(106),
-      Cp = gp(33),
-      ip = gp(5617);
-    const Up = "shaderPackListingCheckedAt",
-      rp = 36e5;
-    var dp = gp(776),
-      Vp = gp(430),
-      vp = gp(9096),
-      Sp = gp(421),
-      Rp = gp(41252),
-      Fp = gp(20),
-      Ap = gp(1549),
-      yp = gp(2425),
-      sp = gp(2233),
-      Jp = gp(2470),
-      Lp = gp(5843),
-      kp = gp(1803),
-      Mp = gp(1817),
-      np = gp(2011),
-      Xp = gp(1531),
-      mp = gp(41232),
-      Wp = gp(9088),
-      cp = gp(2318),
-      Gp = gp(9408),
-      wp = gp(6240),
-      Pp = gp(12016),
-      Hp = gp(41244),
-      Yp = gp(12023),
-      xp = gp(937),
-      Qp = gp(1036),
-      Ep = gp(12007),
-      hp = gp(1780),
-      tp = gp(2389);
-    const ep = {
-        timeout: {
-          ok: "retry_ok:timeout",
-          failed: "retry_failed:timeout",
-          unreadable: "retry_skipped_flag_unreadable:timeout"
-        },
-        network: {
-          ok: "retry_ok:network",
-          failed: "retry_failed:network",
-          unreadable: "retry_skipped_flag_unreadable:network"
-        },
-        matchmake: {
-          ok: "retry_ok:matchmake",
-          failed: "retry_failed:matchmake",
-          unreadable: "retry_skipped_flag_unreadable:matchmake"
-        },
-        place_gone: {
-          ok: "retry_ok:place_gone",
-          failed: "retry_failed:place_gone",
-          unreadable: "retry_skipped_flag_unreadable:place_gone"
-        }
-      },
-      fp = new Set([...Wp.c, "seat_timeout"]);
-
-    function Kp(pp, op) {
-      if (!pp.isError() || op.direct || op.review) return null;
-      const {
-        code: gp,
-        debugResult: Zp
-      } = pp.asError(), {
-        Qo: zp,
-        gameRefused: Op,
-        rematch: Dp,
-        gameServerUnreachable: ap,
-        joinFailure: Bp,
-        error: Ip
-      } = Zp;
-      return !0 === zp || !0 === Op || !0 === Dp ? null : gp === Tp.o.REQUEST_TO_MATCHMAKING ? (0, tp.f)(Ip) && !op.updateRejoin && !0 !== Zp.serverWaitEnded ? "matchmake" : null : gp !== Tp.o.CONNECT_TO_GAME_SERVER || void 0 === Bp ? null : "refused" === Bp.at ? Bp.code === xp.d.lobbyIsFull.code && op.quickPlay ? "place_gone" : null : void 0 !== ap && fp.has(Bp.at) ? "timedOut" === ap ? "timeout" : "network" : null
+    var FD = "plus",
+      kD = [10133, 61543, "add"],
+      sD = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    JD.definition = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [448, 512, kD, "2b", sD]
+    }, JD.faPlus = JD.definition, JD.prefix = "fas", JD.iconName = FD, JD.width = 448, JD.height = 512, JD.ligatures = kD, JD.unicode = "2b", JD.svgPathData = sD, JD.aliases = kD
+  },
+  10872: (DD, JD) => {
+    var FD = "snowflake",
+      kD = [10052, 10054],
+      sD = "f2dc",
+      UD = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    JD.c = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.e = JD.c
+  },
+  41306: (DD, JD) => {
+    var FD = "spade",
+      kD = [9824],
+      sD = "f2f4",
+      UD = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    JD.c = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.f = JD.c
+  },
+  41312: (DD, JD) => {
+    var FD = "square",
+      kD = [9632, 9723, 9724, 61590],
+      sD = "f0c8",
+      UD = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    JD.b = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [448, 512, kD, sD, UD]
+    }, JD.d = JD.b
+  },
+  10898: (DD, JD) => {
+    var FD = "star",
+      kD = [11088, 61446],
+      sD = "f005",
+      UD = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    JD.c = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [576, 512, kD, sD, UD]
+    }, JD.d = JD.c
+  },
+  41316: (DD, JD) => {
+    var FD = [9728],
+      kD = "f185",
+      sD = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    JD.e = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, FD, kD, sD]
+    }, JD.g = JD.e
+  },
+  41321: (DD, JD) => {
+    var FD = "triangle",
+      kD = [9650],
+      sD = "f2ec",
+      UD = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    JD.e = {
+      prefix: "fas",
+      iconName: FD,
+      icon: [512, 512, kD, sD, UD]
+    }, JD.f = JD.e
+  },
+  41918: (DD, JD) => {
+    function FD(DD) {
+      if (DD && "object" === typeof DD) {
+        var JD = DD.which || DD.keyCode || DD.charCode;
+        JD && (DD = JD)
+      }
+      if ("number" === typeof DD) return xD[DD];
+      var FD, UD = String(DD);
+      return (FD = kD[UD.toLowerCase()]) ? FD : (FD = sD[UD.toLowerCase()]) || (1 === UD.length ? UD.charCodeAt(0) : void 0)
     }
-    const Np = {
-      readFlag: () => (0, hp.i)(Qp.b, {
-        timeoutMs: 2e3,
-        maxAgeMs: 3e4
-      }),
-      pageHidden: () => "hidden" === document.visibilityState,
-      route: Wp.f,
-      reportFailure: Ep.f,
-      reportOutcome: yp.t,
-      now: () => performance.now()
+    FD.isEventKey = function(DD, JD) {
+      if (DD && "object" === typeof DD) {
+        var FD = DD.which || DD.keyCode || DD.charCode;
+        if (null === FD || void 0 === FD) return !1;
+        if ("string" === typeof JD) {
+          var UD;
+          if (UD = kD[JD.toLowerCase()]) return UD === FD;
+          if (UD = sD[JD.toLowerCase()]) return UD === FD
+        } else if ("number" === typeof JD) return JD === FD;
+        return !1
+      }
     };
-    async function po(pp, op, gp) {
-      var Zp;
-      let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Np;
-      const zp = await pp(!1),
-        Op = Kp(zp, op);
-      if (null === Op || !0 === (null === (Zp = op.matchmadeAgain) || void 0 === Zp ? void 0 : Zp.call(op))) return zp;
-      Tp.reportFailure(zp);
-      const Dp = Tp.now();
-      if (!await async function(pp, op, gp, Zp) {
-          const {
-            route: Tp
-          } = gp;
-          if (op.aborted || gp.pageHidden() || Tp.holdsAlias() || Tp.aliasFailurePending() || !Tp.hasAutoRetry()) return !1;
-          let zp = await gp.readFlag();
-          if (!1 === zp || op.aborted) return !1;
-          if (!await Tp.waitToRetry(op) || gp.pageHidden()) return !1;
-          if (null === zp) {
-            if (zp = await gp.readFlag(), op.aborted) return !1;
-            null === zp && gp.reportOutcome(ep[pp].unreadable, gp.now() - Zp)
-          }
-          return !0 === zp && !gp.pageHidden() && Tp.takeAutoRetry()
-        }(Op, gp, Tp, Dp)) return zp;
-      console.log(`Joining again after a ${Op} failure`);
-      const ap = await pp(!0);
-      return gp.aborted ? ap.isError() ? zp : ap : ap.isError() && !(0, Ep.c)(ap.asError().debugResult) ? ap : (Tp.reportOutcome(ap.isError() ? ep[Op].failed : ep[Op].ok, Tp.now() - Dp), ap.isError() && function(pp, op) {
-        return null !== Kp(pp, {
-          ...op,
-          updateRejoin: !1
-        }) || !0 === pp.asError().debugResult.rematch
-      }(ap, op) ? zp : ap)
-    }
+    var kD = (JD = DD.exports = FD).code = JD.codes = {
+        backspace: 8,
+        tab: 9,
+        enter: 13,
+        shift: 16,
+        ctrl: 17,
+        alt: 18,
+        "pause/break": 19,
+        "caps lock": 20,
+        esc: 27,
+        space: 32,
+        "page up": 33,
+        "page down": 34,
+        end: 35,
+        home: 36,
+        left: 37,
+        up: 38,
+        right: 39,
+        down: 40,
+        insert: 45,
+        delete: 46,
+        command: 91,
+        "left command": 91,
+        "right command": 93,
+        "numpad *": 106,
+        "numpad +": 107,
+        "numpad -": 109,
+        "numpad .": 110,
+        "numpad /": 111,
+        "num lock": 144,
+        "scroll lock": 145,
+        "my computer": 182,
+        "my calculator": 183,
+        ";": 186,
+        "=": 187,
+        ",": 188,
+        "-": 189,
+        ".": 190,
+        "/": 191,
+        "`": 192,
+        "[": 219,
+        "\\": 220,
+        "]": 221,
+        "'": 222
+      },
+      sD = JD.aliases = {
+        windows: 91,
+        "\u21e7": 16,
+        "\u2325": 18,
+        "\u2303": 17,
+        "\u2318": 91,
+        ctl: 17,
+        control: 17,
+        option: 18,
+        pause: 19,
+        break: 19,
+        caps: 20,
+        return: 13,
+        escape: 27,
+        spc: 32,
+        spacebar: 32,
+        pgup: 33,
+        pgdn: 34,
+        ins: 45,
+        del: 46,
+        cmd: 91
+      };
+    for (UD = 97; UD < 123; UD++) kD[String.fromCharCode(UD)] = UD - 32;
+    for (var UD = 48; UD < 58; UD++) kD[UD - 48] = UD;
+    for (UD = 1; UD < 13; UD++) kD["f" + UD] = UD + 111;
+    for (UD = 0; UD < 10; UD++) kD["numpad " + UD] = UD + 96;
+    var xD = JD.names = JD.title = {};
+    for (UD in kD) xD[kD[UD]] = UD;
+    for (var dD in sD) kD[dD] = sD[dD]
+  },
+  7736: (DD, JD, FD) => {
+    var kD = FD(7739);
 
-    function oo(pp) {
-      null !== pp && Wp.f.afterAliasJoinLeft(performance.now() - pp)
-    }
+    function sD() {}
 
-    function go() {
-      return Zp.b.errorWithCode("Left the game while it loaded", Tp.o.REQUEST_TO_MATCHMAKING, {
-        severity: "low",
-        Qo: !0
-      })
-    }
+    function UD() {}
+    UD.resetWarningCache = sD, DD.exports = function() {
+      function DD(DD, JD, FD, sD, UD, xD) {
+        if (xD !== kD) {
+          var dD = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw dD.name = "Invariant Violation", dD
+        }
+      }
 
-    function Zo(pp, op, gp, Zp, Tp) {
-      const zp = To(pp);
-      !(0, dp.G)(zp) && (0, wp.g)() && np.d.getLobbyKnownPlayers(gp, op, zp).then((pp => {
-        !0 !== (null === Zp || void 0 === Zp ? void 0 : Zp.aborted) && (0, wp.j)(pp.knownPlayers, Tp)
-      })).catch((pp => {
-        console.warn("Couldn't read the lobby's friends and network players", pp), !0 !== (null === Zp || void 0 === Zp ? void 0 : Zp.aborted) && (0, wp.j)([], Tp)
-      }))
+      function JD() {
+        return DD
+      }
+      DD.isRequired = DD;
+      var FD = {
+        array: DD,
+        bigint: DD,
+        bool: DD,
+        func: DD,
+        number: DD,
+        object: DD,
+        string: DD,
+        symbol: DD,
+        any: DD,
+        arrayOf: JD,
+        element: DD,
+        elementType: DD,
+        instanceOf: JD,
+        node: DD,
+        objectOf: JD,
+        oneOf: JD,
+        oneOfType: JD,
+        shape: JD,
+        exact: JD,
+        checkPropTypes: UD,
+        resetWarningCache: sD
+      };
+      return FD.PropTypes = FD, FD
     }
-
-    function To(pp) {
-      return pp instanceof Vp.h ? pp.getLobbyName() : pp
-    }
-    setTimeout((() => {
-      window.initialD ? Date.now = window.initialD : console.error("window.initialD not defined")
-    }), 3e3);
-    const zo = 1e4;
-
-    function Oo(pp, op, gp, zp) {
-      let Op = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        Dp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Op,
-        ap = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-        Bp = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      (0, sp.k)();
-      const Ip = performance.now();
-      return (0, Hp.h)(async function(pp, op, gp, zp) {
-        let Op = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Dp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          ap = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          Bp = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-        if (!(0, dp.G)(pp) && !(pp instanceof Vp.h) && pp.length > Sp.E) return console.error("Invalid lobby ID:", pp), Zp.b.errorWithCode("This lobby link's name is too long. Ask for a new link.", Tp.o.REQUEST_TO_MATCHMAKING, {
-          severity: "low"
-        });
-        let Ip = (0, wp.d)(Op);
-        const lp = () => {
-          (0, wp.f)(Ip) && (0, wp.d)(Dp)
-        };
-        ap && Zo(pp, op, gp, zp, Ip);
-        return await np.d.matchmakePlayer(gp, pp, op, (0, mp.b)(), Bp, (0, Mp.j)()).then((Tp => {
-          if (!1 === Tp.succeeded) return lp(), (0, Yp.e)(Tp.failReason, Tp.retryAfterMs);
-          const {
-            gameServerHost: Op,
-            lobbyName: Dp,
-            gameNameWithVariation: Bp
-          } = Tp, bp = To(pp);
-          if (void 0 !== Tp.knownPlayers || (0, dp.G)(bp)) {
-            var jp;
-            (0, wp.j)(null !== (jp = Tp.knownPlayers) && void 0 !== jp ? jp : [], Ip)
-          } else {
-            ((0, Sp.db)(bp) !== (0, Sp.db)(Dp) || !(0, Sp.u)(Dp) && (0, Rp.e)(Bp) !== (0, Rp.e)(op)) && !0 !== (null === zp || void 0 === zp ? void 0 : zp.aborted) && (0, wp.f)(Ip) ? (Ip = (0, wp.d)(), Zo(Dp, Bp, gp, zp, Ip)) : !ap && !0 !== (null === zp || void 0 === zp ? void 0 : zp.aborted) && (0, wp.f)(Ip) && Zo(pp, op, gp, zp, Ip)
-          }
-          const qp = Do(Wp.f.hostFor(Op));
-          return qp.isError() ? (lp(), qp.asError().forward()) : Zp.b.value({
-            endpoint: qp.getValue(),
-            gameNameWithVariation: Bp,
-            lobbyName: Dp
-          })
-        })).catch((pp => (console.error("Bad response from the matchmaking server:", pp), lp(), (0, Yp.f)(pp))))
-      }(pp, op, gp, zp, Dp, Op, ap, Bp).then((pp => ({
-        result: pp,
-        at: performance.now(),
-        askedAt: Ip
-      }))))
-    }
-
-    function Do(pp) {
-      const op = Xp.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(pp);
-      return op.isError() ? Zp.b.errorWithCode(op.asError().message, Tp.o.CONNECT_TO_GAME_SERVER, {
-        severity: "medium"
-      }) : Zp.b.value(op.getValue())
-    }
-    window.leaveGame = () => {
-      (0, Mp.m)("/")
+  },
+  7727: (DD, JD, FD) => {
+    DD.exports = FD(7736)()
+  },
+  7739: DD => {
+    DD.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  42176: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD
+    });
+    var kD = FD(66);
+    const sD = kD.useLayoutEffect;
+    const UD = function(DD) {
+      var JD = (0, kD.useRef)(DD);
+      return sD((function() {
+        JD.current = DD
+      })), JD
     };
-    var ao = gp(2637),
-      Bo = gp(432),
-      Io = gp(41261),
-      bo = gp(2353),
-      jo = gp(2147),
-      qo = gp(2573);
-
-    function Co() {
-      return !1 !== ao.d.get("canCustomiseChar")
-    }
-    let io = !1;
-    var Uo = gp(6900),
-      ro = gp(1574),
-      Vo = gp(961),
-      vo = gp(41265),
-      So = gp(1730),
-      Ro = gp(11992);
-    let Fo = !1;
-
-    function Ao() {
-      return {
-        joinStarted: Op.d,
-        language: ro.f.get().getCurrentLanguageCode()
-      }
-    }
-
-    function yo() {
-      return new Promise((pp => {
-        (0, Uo.r)(pp)
-      }))
-    }
-
-    function so() {
-      (0, Op.d)() || (0, Ro.loadWasmPlayAhead)().catch((pp => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", pp)
-      }))
-    }
-
-    function Jo(pp) {
-      Fo || (0, vo.c)({
-        step: "skip",
-        reason: pp
-      })
-    }
-
-    function Lo() {
-      (0, Op.d)() ? Jo("join_first"): (0, Ro.importClientLoad)().then((async pp => {
-        if ((0, Op.d)()) return void Jo("join_first");
-        Fo = !0, (0, So.r)("prefetch");
-        const op = pp.startLoadAheadOfJoin(Ao());
-        (0, Vo.d)((() => {
-          (0, Op.d)() || pp.probeWebgl2AheadOfJoin()
-        })), await op, (0, Vo.d)(so)
-      }), (pp => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", pp), Jo("chunk_failed")
-      }))
-    }
-    var ko = gp(6194),
-      Mo = gp(1314),
-      no = gp(1446);
-
-    function Xo() {
-      no.userContextManager.getCurrentUserContext().then((pp => {
-        pp.markTrafficCodeWanted()
-      }), (() => {}))
-    }
-    let mo = null;
-
-    function Wo(pp, op) {
-      (mo ??= (0, hp.i)(Qp.q).then((pp => !0 === pp), (() => !1)), mo).then((async gp => {
-        if (!gp || !op()) return;
-        const Zp = await (0, Ro.loadWasmPlay)();
-        op() && Zp.loadGameAheadOfCode(pp, op)
-      })).catch((() => {}))
-    }
-
-    function co() {
-      return Promise.all([gp.e(277), gp.e(284)]).then((() => gp(54565)))
-    }
-
-    function Go() {
-      return gp.e(277).then((() => gp(54572)))
-    }
-    async function wo() {
-      return await async function() {
-        if ((0, Uo.f)()) {
-          if ((0, Dp.i)()) try {
-            await (0, Uo.n)("wasm loads ahead");
-            const pp = await (0, Ro.importClientLoad)();
-            Fo = !0, await Promise.race([pp.startLoadAheadOfJoin(Ao()), yo()]), await (0, Uo.n)("wasm previews");
-            const {
-              pagePreviews: op
-            } = await Promise.all([gp.e(199), gp.e(104), gp.e(119), gp.e(273), gp.e(292), gp.e(179), gp.e(125), gp.e(270), gp.e(271), gp.e(107), gp.e(56), gp.e(178), gp.e(295), gp.e(82)]).then((() => gp(54578)));
-            op().prefetch((0, Uo.f)() ? Uo.n : void 0)
-          } catch (pp) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", pp)
-          }
-          await yo()
-        }
-      }(), (0, Ro.loadWasmPreviews)()
-    }
-    io || (io = !0, document.addEventListener("keydown", (pp => {
-      ! function(pp, op) {
-        var gp, Zp, Tp;
-        if (!zp.b.get("isKeydownEnabled") || pp.repeat || (0, bo.b)(pp)) return;
-        if ("Escape" !== pp.key && (0, bo.d)(pp.target)) return;
-        const Op = pp.code;
-        "Escape" === pp.key ? (0, jo.k)(pp) : null !== (gp = qo.x.OpenSettings) && void 0 !== gp && gp.includes(Op) ? (0, jo.Q)(pp, Bo.t.SETTINGS) : null !== (Zp = qo.x.OpenCharacterCustomization) && void 0 !== Zp && Zp.includes(Op) ? (0, Io.e)() || (0, jo.Q)(pp, Bo.t.CUSTOMISATION, op()) : null !== (Tp = qo.x.ShowDebugOverlay) && void 0 !== Tp && Tp.includes(Op) && zp.b.set({
-          showDebugOverlay: !zp.b.get("showDebugOverlay")
-        })
-      }(pp, Co)
-    }))), (0, Dp.i)() ? (0, So.f)((() => {
-      (0, Bp.g)(Lo)
-    })) : Jo("save_data");
-    const Po = zp.b.get("router");
-    null === Po ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function pp(op) {
-        if ((0, Mo.f)(op.state.location.pathname)) return Xo(), void(0, Ro.loadWasmPlay)().catch((() => {}));
-        const gp = op.subscribe((Zp => {
-          (0, Mo.f)(Zp.location.pathname) && (gp(), Xo(), (0, ko.f)().then((() => {
-            pp(op)
-          })))
-        }))
-      }(Po),
-      function() {
-        const {
-          canUseShaderPacks: pp
-        } = qp.featureFlags.settings;
-        var op, Zp;
-        (0, lp.j)(pp) && !(0, lp.h)(pp) && (op = Cp.j.getItem(Up), Zp = Date.now(), "number" !== typeof op || Zp < op || Zp - op >= rp) && (0, Bp.g)((() => {
-          (async function() {
-            if ("landingPage" !== zp.b.get("gameState")) return;
-            const pp = await (0, ip.c)();
-            if (void 0 === (null === pp || void 0 === pp ? void 0 : pp.listing)) return;
-            Cp.j.setItem(Up, Date.now());
-            const {
-              followListingUpdates: op
-            } = await Promise.all([gp.e(104), gp.e(176), gp.e(175), gp.e(173)]).then((() => gp(54575)));
-            await op(pp, pp.listing) || Cp.j.removeItem(Up)
-          })().catch((pp => {
-            console.error("Failed to check the shader pack listing for an update", pp)
-          }))
-        }))
-      }(), bp.shaderPackPage.prefetchHint() && (0, Dp.i)() && (0, Bp.g)((() => {
-        (0, Op.d)() || (0, Ip.e)() || (0, jp.shaderPackPresetTestUndecided)() || (0, jp.shaderPackPresetTestLeftHere)() || (0, ap.e)() || ((0, lp.b)(!0), bp.shaderPackPage.loadAhead().finally((() => {
-          (0, lp.b)(!1)
-        })))
-      }));
-    const Ho = function(pp) {
-      const op = function(pp) {
-        return async function(op, gp, zp, Op, Dp, ap, Bp) {
-          let {
-            retrying: Ip,
-            state: lp
-          } = op;
-          const bp = Ip ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
-          let jp, qp = performance.now();
-          ap.addEventListener("abort", (() => {
-            (0, wp.d)()
-          }), {
-            once: !0
-          });
-          const {
-            serverWait: Cp
-          } = lp, ip = function() {
-            let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            return Oo(gp, zp, Dp, ap, pp, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
-          };
-          if ((0, dp.G)(Op)) {
-            if (ap.aborted) return go();
-            const pp = gp instanceof Vp.h || Ip ? null : (0, Pp.j)((0, Pp.f)(gp, zp));
-            let op = await (null !== pp && void 0 !== pp ? pp : ip(!1, Ip)),
-              Zp = null === pp ? op : null;
-            if (null !== pp && performance.now() - op.at > zo && !ap.aborted) {
-              const pp = await ip(!0);
-              Zp = pp, pp.result.isError() && !op.result.isError() || (op = pp)
-            }
-            const Tp = await (0, Yp.k)(op, (pp => ip(!1, !1, !0, pp)), Cp);
-            if (null === Tp) return go();
-            Tp !== op && (Zp = Tp), null !== Zp && (null === bp || void 0 === bp || bp.markAnswer("own", Zp)), op = Tp;
-            const Op = op.result;
-            if (qp = op.at, ap.aborted || Lp.g.matchmakingEnded(Op.isError() ? null : op.at), Op.isError()) {
-              const pp = Op.asError();
-              return console.log("Join room did not succeed, reason:", pp.message), pp.forward()
-            }
-            jp = Op.getValue(), Wp.f.afterMatchmade(jp.endpoint)
-          } else {
-            Lp.g.skipPlayWait(), Zo(gp, zp, Dp, ap, (0, wp.d)());
-            const pp = Do(Op.replace("https://", "").replace("http://", ""));
-            if (pp.isError()) return pp.asError().forward();
-            jp = {
-              endpoint: pp.getValue(),
-              gameNameWithVariation: zp,
-              lobbyName: gp instanceof Vp.h ? gp.getLobbyName() : gp
-            }
-          }
-          if (ap.aborted) return go();
-          console.log(`Connecting to ${jp.gameNameWithVariation} in lobby ${jp.lobbyName} on game server ${jp.endpoint}`), Fp.e.Zl("matchmakeAndPlayStepCompleted", {
-            step: Tp.o.REQUEST_TO_MATCHMAKING,
-            totalSubSteps: 1
-          }), (0, yp.m)((0, dp.G)(Op) ? bp : null), lp.loadStartMarked || (Jp.d.markGameLoadStart((0, cp.f)()), lp.loadStartMarked = !0), (0, Mp.o)({
-            websocketUrl: jp.endpoint,
-            gameNameWithVariation: jp.gameNameWithVariation,
-            lobbyName: jp.lobbyName
-          }), Fp.e.Zl("loadingScreenState", "loadingPage:loadingGame");
-          const Up = async () => {
-            const pp = await async function(pp, op, gp) {
-              const Zp = await (0, Yp.k)(await pp(!1, !1), (op => pp(!0, op)), gp);
-              if (null === Zp) return go();
-              const Tp = Zp.result;
-              if (!Tp.isError() && !op.aborted) {
-                const {
-                  endpoint: pp,
-                  gameNameWithVariation: op,
-                  lobbyName: gp
-                } = Tp.getValue();
-                (0, Mp.o)({
-                  websocketUrl: pp,
-                  gameNameWithVariation: op,
-                  lobbyName: gp
-                })
-              }
-              return Tp
-            }(((pp, op) => ip(!1, !0, pp, op)), ap, Cp);
-            return pp.isError() || (jp = pp.getValue(), qp = performance.now()), pp
-          }, rp = !(0, dp.G)(Op), Sp = op => pp({
-            place: jp,
-            userContext: Dp,
-            direct: rp,
-            matchedAt: qp,
-            rematch: Up
-          }, op), Rp = () => (0, vp.j)(new URL(jp.endpoint).hostname), sp = Rp() ? performance.now() : null, np = rp ? {
-            result: await Sp(ap),
-            blockedAt: null,
-            failureChecked: !1
-          } : await async function(pp, op, gp) {
-            const Zp = new Ap.b(gp),
-              Tp = new AbortController;
-            let zp = null,
-              Op = !1,
-              Dp = null;
-            const ap = Wp.f.checkStalledJoin(pp, Tp.signal, (() => Op)).then((pp => {
-              Dp = pp, "blocked" === pp && (zp = performance.now(), Zp.controller.abort())
-            }));
-            try {
-              const pp = await op(Zp.signal);
-              return Op = pp.isError() && void 0 !== pp.asError().debugResult.gameServerUnreachable, Tp.abort(), Op && await ap, {
-                result: pp,
-                blockedAt: zp,
-                failureChecked: "reported" === Dp
-              }
-            } finally {
-              Tp.abort(), Zp.unfollow()
-            }
-          }(jp.endpoint, Sp, ap);
-          let Xp = null !== sp && void 0 !== sp ? sp : np.blockedAt,
-            mp = np.result;
-          const Hp = () => null === Xp ? null : performance.now() - Xp,
-            xp = mp.isError() && !0 === mp.asError().debugResult.rematch,
-            Qp = xp && !Ip;
-          let Ep = null;
-          if (!mp.isError() || rp || ap.aborted || xp || null !== np.blockedAt || np.failureChecked || (Ep = await Wp.f.afterJoinFailed(jp.endpoint, mp.asError().debugResult, Hp())), mp.isError() && !rp && ("reroute" === Ep || !ap.aborted && (Qp || null !== np.blockedAt))) {
-            if (xp || (Xp ??= performance.now(), Fp.e.Zl("gameServerRouteSwitched")), ap.aborted) return oo(Xp), go();
-            console.log("Matchmaking again"), lp.matchmadeAgain = !0;
-            const pp = await Up();
-            if (pp.isError()) return pp.asError().forward();
-            if (ap.aborted) return oo(Xp), go();
-            mp = await Sp(ap), Ep = null, !mp.isError() || ap.aborted || xp && !Rp() || (Ep = await Wp.f.afterJoinFailed(jp.endpoint, mp.asError().debugResult, Hp()))
-          }
-          if (mp.isError() && "retry" === Ep && !ap.aborted && Wp.f.takeAutoRetry()) {
-            if (!await Wp.f.waitToRetry(ap)) return go();
-            console.log("Joining through Cloudflare again"), lp.matchmadeAgain = !0;
-            const pp = await Up();
-            if (ap.aborted) return go();
-            if (pp.isError()) return Wp.f.afterAutoRetryFailed(null), mp.asError().forward();
-            if (mp = await Sp(ap), mp.isError() && !ap.aborted) {
-              const pp = mp.asError().debugResult;
-              await Wp.f.afterJoinFailed(jp.endpoint, pp, null), Wp.f.afterAutoRetryFailed(pp)
-            } else if (!mp.isError()) {
-              var hp;
-              Wp.f.afterAutoRetryJoined(null !== (hp = Hp()) && void 0 !== hp ? hp : 0)
-            }
-          }
-          return mp.isError() ? (!0 === mp.asError().debugResult.Qo && ap.aborted && oo(Xp), mp.asError().forward()) : (Wp.f.afterJoined(jp.endpoint), Fp.e.Zl("joinedGame", {
-            gameNameWithVariation: jp.gameNameWithVariation,
-            lobbyName: jp.lobbyName
-          }), (0, kp.Z)(), (0, Gp.f)(), Zp.b.value({
-            gameNameWithVariation: jp.gameNameWithVariation,
-            lobbyName: jp.lobbyName
-          }))
-        }
-      }(pp);
-      return function() {
-        for (var pp = arguments.length, gp = new Array(pp), Zp = 0; Zp < pp; Zp++) gp[Zp] = arguments[Zp];
-        const [Tp, , zp, , Op, Dp] = gp, ap = {
-          loadStartMarked: !1,
-          matchmadeAgain: !1,
-          serverWait: new Yp.d(Op, (pp => {
-            Fp.e.Zl("waitingForServer", pp)
-          }))
+    var xD = function(DD) {
+      var JD = UD(DD);
+      (0, kD.useEffect)((function() {
+        var DD = function(DD) {
+          var FD;
+          if (null != JD.current && (FD = JD.current(DD)), DD.defaultPrevented && (DD.returnValue = ""), "string" === typeof FD) return DD.returnValue = FD, FD
         };
-        return po((pp => op({
-          retrying: pp,
-          state: ap
-        }, ...gp)), {
-          direct: !(0, dp.G)(zp),
-          quickPlay: (0, dp.G)(Tp),
-          updateRejoin: Dp,
-          review: (0, Mp.j)(),
-          matchmadeAgain: () => ap.matchmadeAgain
-        }, Op)
-      }
-    }((async function(pp, op) {
-      let {
-        place: gp,
-        userContext: zp,
-        direct: Op,
-        matchedAt: Dp,
-        rematch: ap
-      } = pp;
-      const Bp = Op ? 1 / 0 : Dp;
-      let Ip;
-      try {
-        Ip = await (0, Ro.loadWasmPlay)()
-      } catch (lp) {
-        return console.error("The wasm client did not load:", lp), (0, Mp.o)({
-          websocketUrl: null
-        }), Zp.b.errorWithCode(String(lp), Tp.o.CONNECT_TO_GAME_SERVER, {
-          error: lp,
-          severity: op.aborted ? "low" : "medium",
-          Qo: op.aborted
-        })
-      }
-      return Ip.playWasmGame({
-        userContext: zp,
-        place: gp,
-        matchedAt: Bp,
-        rematch: ap
-      }, op)
-    }));
-
-    function uo() {
-      return (0, Ro.loadWasmPlay)().catch((() => {})), Ho(...arguments)
-    }
-  },
-  9088: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Ip,
-      f: () => jp
-    });
-    var Zp = gp(9096),
-      Tp = gp(33),
-      zp = gp(848),
-      Op = gp(1549),
-      Dp = gp(2478),
-      ap = gp(9091),
-      Bp = gp(2425);
-    const Ip = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      lp = "gameServerRoute";
-    async function bp(pp) {
-      if (!pp.ok) {
-        const op = await pp.text().catch((() => ""));
-        return 403 === pp.status && op === Zp.c ? "ipv6Refused" : "other"
-      }
-      const op = await pp.json().catch((() => null));
-      return "object" === typeof op && null !== op && Number.isFinite(op.version) ? "ours" : "other"
-    }
-    const jp = new class {
-      constructor(pp) {
-        this.deps = pp, this.autoRetriesLeft = 1, this.aliasFailedAt = null
-      }
-      hostFor(pp) {
-        return (0, Zp.m)(pp) && this.holdsAlias() ? (0, Zp.e)(pp) : pp
-      }
-      async afterJoinFailed(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        if (!this.deps.enabled) return null;
-        const Tp = new URL(pp).hostname;
-        return (0, Zp.j)(Tp) ? await this.afterAliasJoinFailed(Tp, op, gp) : void 0 !== op.gameServerUnreachable && this.checksJoinsTo(Tp) && this.settle(await this.check(Tp)) ? "reroute" : null
-      }
-      holdsAlias() {
-        return this.deps.enabled && "cloudflare" === this.heldRoute()
-      }
-      aliasFailurePending() {
-        return null !== this.aliasFailedAt
-      }
-      hasAutoRetry() {
-        return this.autoRetriesLeft > 0
-      }
-      takeAutoRetry() {
-        return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
-      }
-      async waitToRetry(pp) {
-        const op = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(op, pp).then((() => !0), (() => !1))
-      }
-      afterAutoRetryJoined(pp) {
-        this.deps.enabled && this.deps.bl("game_server_route", "cf_retry_joined", pp)
-      }
-      afterAutoRetryFailed(pp) {
-        if (!this.deps.enabled) return;
-        if (null === pp) return void this.deps.bl("game_server_route", "cf_retry_failed:matchmake", 0);
-        const {
-          joinFailure: op
-        } = pp;
-        void 0 === op ? this.deps.bl("game_server_route", "cf_retry_failed:other", 0) : "refused" === op.at ? this.deps.bl("game_server_route", "cf_retry_failed:refused", op.code) : this.deps.bl("game_server_route", `cf_retry_failed:${op.at}`, op.code)
-      }
-      afterMatchmade(pp) {
-        if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const op = (0, Zp.j)(new URL(pp).hostname);
-        this.deps.bl("game_server_route", op ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
-      }
-      async checkStalledJoin(pp, op, gp) {
-        const Zp = new URL(pp).hostname;
-        if (!this.deps.enabled || !this.checksJoinsTo(Zp) || !await this.deps.seatLegs.whenSlow(op)) return null;
-        const Tp = this.deps.seatLegs.answered,
-          zp = await this.check(Zp);
-        return gp() ? this.settle(zp) ? "blocked" : "reported" : "blocked" !== zp.outcome || op.aborted || this.deps.seatLegs.answered !== Tp ? null : (this.settle(zp), "blocked")
-      }
-      afterAliasJoinLeft(pp) {
-        this.deps.enabled && this.deps.bl("game_server_route", "cf_join_left", pp)
-      }
-      afterJoined(pp) {
-        if (!this.deps.enabled) return;
-        this.aliasFailedAt = null;
-        const op = new URL(pp).hostname,
-          gp = (0, Zp.j)(op);
-        if (gp) this.deps.bl("game_server_route", "cf_join", 0);
-        else if (!(0, Zp.m)(op) || this.deps.random() >= .01) return;
-        const Tp = gp ? (0, Zp.f)(op) : op;
-        this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(Tp, "direct", "direct_failed"), await this.reportRtt((0, Zp.e)(Tp), "cf", "cf_failed")
-        }))
-      }
-      async afterAliasJoinFailed(pp, op, gp) {
-        var Zp;
-        let {
-          gameServerUnreachable: Tp,
-          joinFailure: zp
-        } = op;
-        return void 0 === zp ? null : "refused" === zp.at ? (this.deps.bl("game_server_route", "cf_join_refused", zp.code), null) : (this.deps.bl("game_server_route", `cf_join_failed:${zp.at}`, zp.code), null !== gp && this.deps.bl("game_server_route", "cf_failed_since_route", gp), this.aliasFailedAt = this.deps.now(), void 0 === Tp ? null : "cloudflare" === (null === (Zp = this.stored()) || void 0 === Zp ? void 0 : Zp.route) && "ours" === (await this.probeHost(pp)).answer ? "cloudflare" === this.heldRoute() && Ip.has(zp.at) ? "retry" : null : (this.store({
-          route: "direct",
-          until: this.deps.now() + 36e5
-        }), null))
-      }
-      checksJoinsTo(pp) {
-        return (0, Zp.m)(pp) && "direct" !== this.heldRoute()
-      }
-      settle(pp) {
-        let {
-          outcome: op,
-          cfMs: gp
-        } = pp;
-        return this.deps.bl("game_server_route", op, gp), "blocked" === op && (this.store({
-          route: "cloudflare",
-          until: this.deps.now() + 1728e5
-        }), !0)
-      }
-      async check(pp) {
-        const op = this.probeHost((0, Zp.e)(pp));
-        if ("none" !== (await this.probeHost(pp)).answer) return {
-          outcome: "direct_reachable",
-          cfMs: 0
-        };
-        const {
-          answer: gp,
-          ms: Tp
-        } = await op;
-        return "ours" !== gp && "ipv6Refused" !== gp ? {
-          outcome: "cf_unreachable",
-          cfMs: 0
-        } : "none" !== (await this.probeHost(pp)).answer ? {
-          outcome: "direct_reachable",
-          cfMs: Tp
-        } : {
-          outcome: "ipv6Refused" === gp ? "blocked_ipv6" : "blocked",
-          cfMs: Tp
-        }
-      }
-      async reportRtt(pp, op, gp) {
-        const Zp = "ours" === (await this.probeHost(pp)).answer ? await this.probeHost(pp) : null;
-        "ours" === (null === Zp || void 0 === Zp ? void 0 : Zp.answer) ? this.deps.bl("game_server_rtt", op, Zp.ms): this.deps.bl("game_server_rtt", gp, 0)
-      }
-      probeHost(pp) {
-        return this.deps.probe(`https://${pp}/version`, 8e3)
-      }
-      stored() {
-        return function(pp) {
-          if ("object" !== typeof pp || null === pp) return null;
-          const {
-            route: op,
-            until: gp
-          } = pp;
-          return "cloudflare" !== op && "direct" !== op || "number" !== typeof gp ? null : {
-            route: op,
-            until: gp
+        return window.addEventListener("beforeunload", DD),
+          function() {
+            window.removeEventListener("beforeunload", DD)
           }
-        }(this.deps.storage.getItem(lp))
-      }
-      heldRoute() {
-        const pp = this.stored();
-        return null !== pp && pp.until > this.deps.now() ? pp.route : null
-      }
-      store(pp) {
-        this.deps.storage.setItem(lp, pp)
-      }
-    }({
-      storage: Tp.j,
-      probe: async function(pp, op) {
-        const gp = performance.now(),
-          Zp = await (0, Op.p)(pp, {
-            cache: "no-store"
-          }, op, (async pp => {
-            const op = Math.round(performance.now() - gp);
-            return {
-              answer: await bp(pp),
-              ms: op
-            }
-          }));
-        return null !== Zp && void 0 !== Zp ? Zp : {
-          answer: "none",
-          ms: 0
-        }
-      },
-      bl: Bp.F,
-      enabled: !(0, zp.isDiscordClient)(),
-      now: Date.now,
-      random: Math.random,
-      delay: pp => new Promise((op => {
-        setTimeout(op, pp)
-      })),
-      sleep: Dp.d,
-      seatLegs: ap.h
-    })
-  },
-  41241: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      e: () => Ip,
-      f: () => jp,
-      h: () => lp
-    });
-    var Zp = gp(441),
-      Tp = gp(1184),
-      zp = gp(1274),
-      Op = gp(33);
-    const Dp = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      ap = "playSessionGameNameWithVariation",
-      Bp = "wasMatchmakePlayer";
-
-    function Ip() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      (0, zp.h)(pp, Dp)
-    }
-
-    function lp() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).setItem(Bp, !0)
-    }
-
-    function bp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      return (0, zp.b)(pp, Dp)
-    }
-
-    function jp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op.n;
-      const gp = (0, zp.b)(op, Dp),
-        Ip = function(pp) {
-          const op = pp.getItem(ap);
-          return "string" !== typeof op ? null : op
-        }(op),
-        lp = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).getItem(Bp)
-        }(op);
-      let bp;
-      return bp = null !== gp && null !== Ip && (0, zp.e)(op, Dp) && function(pp, op, gp) {
-          const Tp = (0, Zp.Ob)(pp),
-            zp = (0, Zp.Ob)(op),
-            Op = (0, Zp.Lb)(pp),
-            Dp = (0, Zp.Lb)(op);
-          return !(Tp !== zp || !gp) || Tp === zp && Op === Dp
-        }(Ip, pp, lp) ? gp : (0, Tp.g)(), (0, zp.l)(op, Dp, bp), op.setItem(ap, pp),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).removeItem(Bp)
-        }(op), bp
+      }), [])
     }
   },
-  41232: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Fp,
-      f: () => Ap
-    });
-    var Zp = gp(792),
-      Tp = gp(133),
-      zp = gp(1077),
-      Op = gp(784),
-      Dp = gp(3917),
-      ap = gp(441),
-      Bp = gp(798),
-      Ip = gp(2453),
-      lp = gp(1689),
-      bp = gp(6639),
-      jp = gp(106),
-      qp = gp(848),
-      Cp = gp(2348),
-      ip = gp(828),
-      Up = gp(41241),
-      rp = gp(33),
-      dp = gp(1265),
-      Vp = gp(2160),
-      vp = gp(1086),
-      Sp = gp(40831),
-      Rp = gp(1817);
-
-    function Fp() {
-      var pp, op;
-      return [...null !== (pp = navigator.languages) && void 0 !== pp ? pp : [null !== (op = navigator.language) && void 0 !== op ? op : "none"], "En-GB"]
-    }
-
-    function Ap(pp, op, gp, Ap, yp) {
-      const sp = (0, Zp.l)(op) ? (0, Zp.t)(op) : null,
-        Jp = pp.isLoggedIn() && void 0 !== (0, Tp.b)(zp.n, qp.siteUsed) ? (0, vp.h)() : null,
-        {
-          review: Lp
-        } = (0, Rp.b)(),
-        kp = {
-          cookies: (0, Cp.getAllCookiesForGameNameWithVariation)(op),
-          isMobile: (0, jp.isMobile)(),
-          isUsingCustomGameTexturePack: null !== sp && yp(sp),
-          generalCookies: {
-            joinDiscord: !!rp.j.getItem("DiscordPressed"),
-            newGo: bp.d,
-            ...(0, Vp.f)(pp.getMetricsCookies()),
-            trafficCode: Ap,
-            compliance: jp.compliance
-          },
-          browserInfo: {
-            ua: window.navigator.userAgent,
-            name: (0, jp.getBrowserName)(),
-            version: (0, jp.getBrowserVersion)(),
-            platform: navigator.platform,
-            platformType: (0, jp.getPlatformType)(),
-            deviceType: (0, ip.e)()
-          },
-          isLoggedIn: pp.isLoggedIn(),
-          lobbyName: gp,
-          languages: Fp(),
-          version: Op.e,
-          siteUsed: qp.siteUsed,
-          subsiteUsed: qp.subsiteUsed,
-          playSessionId: (0, Up.f)(op),
-          visitSessionId: (0, dp.getVisitSessionId)(),
-          clientReason: Ip.l.reason,
-          budgetBasis: (0, Sp.j)(),
-          utcOffsetMinutes: (0, Dp.h)(),
-          ...null !== lp.m && {
-            diagClaim: lp.m.claimId
-          },
-          ...null !== Jp && {
-            webGpuLoss: Jp
-          },
-          ...null !== Lp && {
-            review: Lp
-          }
-        };
-      return null !== sp && (0, ap.Kc)(sp) ? (kp.lobbyName = (0, Zp.h)(sp, (0, Zp.s)(op), gp), {
-        roomName: `classic_${Bp.c}`,
-        joinOptions: kp
-      }) : {
-        roomName: op,
-        joinOptions: kp
-      }
-    }
-  },
-  41265: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp
-    });
-    var Zp = gp(1682);
-
-    function Tp(pp) {
-      const op = Math.round(performance.now());
-      if ("finish" === pp.step) {
-        const {
-          tookMs: gp,
-          ...Tp
-        } = pp;
-        (0, Zp.logClientMeasurement)("wasm_load_ahead", {
-          ms: op,
-          took: Math.round(gp)
-        }, Tp)
-      } else(0, Zp.logClientMeasurement)("wasm_load_ahead", {
-        ms: op
-      }, pp)
-    }
-  },
-  9096: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ap,
-      e: () => Tp,
-      f: () => zp,
-      j: () => Op,
-      m: () => Dp
-    });
-    const Zp = "cf-";
-
-    function Tp(pp) {
-      return `${Zp}${pp}`
-    }
-
-    function zp(pp) {
-      return pp.slice(Zp.length)
-    }
-
-    function Op(pp) {
-      return pp.startsWith(Tp("game-server-"))
-    }
-
-    function Dp(pp) {
-      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(pp)
-    }
-    const ap = "ipv6_unsupported"
-  },
-  41252: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
-    });
-    var Zp = gp(129);
-
-    function Tp(pp) {
-      var op, gp;
-      return null !== (op = null === (gp = (0, Zp.o)(pp)) || void 0 === gp ? void 0 : gp.defaultListedVariation) && void 0 !== op ? op : pp
-    }
+  42104: DD => {
+    var JD, FD = "undefined" !== typeof window ? window.navigator.userAgent : "",
+      kD = /OS X/.test(FD),
+      sD = /Opera/.test(FD),
+      UD = !/like Gecko/.test(FD) && !sD,
+      xD = DD.exports = {
+        0: kD ? "<menu>" : "<UNK>",
+        1: "<mouse 1>",
+        2: "<mouse 2>",
+        3: "<break>",
+        4: "<mouse 3>",
+        5: "<mouse 4>",
+        6: "<mouse 5>",
+        8: "<backspace>",
+        9: "<tab>",
+        12: "<clear>",
+        13: "<enter>",
+        16: "<shift>",
+        17: "<control>",
+        18: "<alt>",
+        19: "<pause>",
+        20: "<caps-lock>",
+        21: "<ime-hangul>",
+        23: "<ime-junja>",
+        24: "<ime-final>",
+        25: "<ime-kanji>",
+        27: "<escape>",
+        28: "<ime-convert>",
+        29: "<ime-nonconvert>",
+        30: "<ime-accept>",
+        31: "<ime-mode-change>",
+        32: "<space>",
+        33: "<page-up>",
+        34: "<page-down>",
+        35: "<end>",
+        36: "<home>",
+        37: "<left>",
+        38: "<up>",
+        39: "<right>",
+        40: "<down>",
+        41: "<select>",
+        42: "<print>",
+        43: "<execute>",
+        44: "<snapshot>",
+        45: "<insert>",
+        46: "<delete>",
+        47: "<help>",
+        91: "<meta>",
+        92: "<meta>",
+        93: kD ? "<meta>" : "<menu>",
+        95: "<sleep>",
+        106: "<num-*>",
+        107: "<num-+>",
+        108: "<num-enter>",
+        109: "<num--\x3e",
+        110: "<num-.>",
+        111: "<num-/>",
+        144: "<num-lock>",
+        145: "<scroll-lock>",
+        160: "<shift-left>",
+        161: "<shift-right>",
+        162: "<control-left>",
+        163: "<control-right>",
+        164: "<alt-left>",
+        165: "<alt-right>",
+        166: "<browser-back>",
+        167: "<browser-forward>",
+        168: "<browser-refresh>",
+        169: "<browser-stop>",
+        170: "<browser-search>",
+        171: "<browser-favorites>",
+        172: "<browser-home>",
+        173: kD && UD ? "-" : "<volume-mute>",
+        174: "<volume-down>",
+        175: "<volume-up>",
+        176: "<next-track>",
+        177: "<prev-track>",
+        178: "<stop>",
+        179: "<play-pause>",
+        180: "<launch-mail>",
+        181: "<launch-media-select>",
+        182: "<launch-app 1>",
+        183: "<launch-app 2>",
+        186: ";",
+        187: "=",
+        188: ",",
+        189: "-",
+        190: ".",
+        191: "/",
+        192: "`",
+        219: "[",
+        220: "\\",
+        221: "]",
+        222: "'",
+        223: "<meta>",
+        224: "<meta>",
+        226: "<alt-gr>",
+        229: "<ime-process>",
+        231: sD ? "`" : "<unicode>",
+        246: "<attention>",
+        247: "<crsel>",
+        248: "<exsel>",
+        249: "<erase-eof>",
+        250: "<play>",
+        251: "<zoom>",
+        252: "<no-name>",
+        253: "<pa-1>",
+        254: "<clear>"
+      };
+    for (JD = 58; JD < 65; ++JD) xD[JD] = String.fromCharCode(JD);
+    for (JD = 48; JD < 58; ++JD) xD[JD] = JD - 48 + "";
+    for (JD = 65; JD < 91; ++JD) xD[JD] = String.fromCharCode(JD);
+    for (JD = 96; JD < 106; ++JD) xD[JD] = "<num-" + (JD - 96) + ">";
+    for (JD = 112; JD < 136; ++JD) xD[JD] = "F" + (JD - 111)
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,197 +1,776 @@
 export const id = 381;
 export const ids = [381];
 export const modules = {
-  55507: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
+  56067: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      ReadExrDataAsync: () => jJ,
+      _ExrTextureLoader: () => zJ
     });
-    var Zp = gp(42170);
-    const Tp = "clipPlaneFragment",
-      zp = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fragmentInputs.fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fragmentInputs.fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fragmentInputs.fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fragmentInputs.fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fragmentInputs.fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fragmentInputs.fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+    var kD = FD(43127),
+      sD = FD(43292),
+      UD = FD(43370);
+    const xD = 4,
+      dD = 4,
+      uD = 1,
+      pD = 2,
+      zD = 8,
+      jD = 65536,
+      tD = jD >> 3,
+      eD = 14,
+      yD = 65537,
+      hD = 1 << eD,
+      rD = hD - 1,
+      GD = 59,
+      BD = 63,
+      LD = 2 + BD - GD;
+    var SD, fD;
+
+    function nD(DD, JD) {
+      const FD = new Uint8Array(DD);
+      let kD = 0;
+      for (; 0 != FD[JD.value + kD];) kD += 1;
+      const sD = (new TextDecoder).decode(FD.slice(JD.value, JD.value + kD));
+      return JD.value = JD.value + kD + 1, sD
     }
-  },
-  55503: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "clipPlaneFragmentDeclaration",
-      zp = "#ifdef CLIPPLANE\nvarying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nvarying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nvarying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nvarying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nvarying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nvarying fClipDistance6: f32;\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function qD(DD, JD) {
+      const FD = DD.getInt32(JD.value, !0);
+      return JD.value += xD, FD
     }
-  },
-  55512: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "fogFragment",
-      zp = "#ifdef FOG\nvar fog: f32=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor= vec4f(mix(uniforms.vFogColor,color.rgb,fog),color.a);\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function ID(DD, JD) {
+      const FD = DD.getUint32(JD.value, !0);
+      return JD.value += xD, FD
     }
-  },
-  55505: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "fogFragmentDeclaration",
-      zp = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\nconst E=2.71828;uniform vFogInfos: vec4f;uniform vFogColor: vec3f;varying vFogDistance: vec3f;fn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;var fogStart: f32=uniforms.vFogInfos.y;var fogEnd: f32=uniforms.vFogInfos.z;var fogDensity: f32=uniforms.vFogInfos.w;var fogDistance: f32=length(fragmentInputs.vFogDistance);if (FOGMODE_LINEAR==uniforms.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function cD(DD, JD) {
+      const FD = DD.getUint8(JD.value);
+      return JD.value += uD, FD
     }
-  },
-  55401: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "helperFunctions",
-      zp = "const PI: f32=3.1415926535897932384626433832795;const TWO_PI: f32=6.283185307179586;const HALF_PI: f32=1.5707963267948966;const RECIPROCAL_PI: f32=0.3183098861837907;const RECIPROCAL_PI2: f32=0.15915494309189535;const RECIPROCAL_PI4: f32=0.07957747154594767;const HALF_MIN: f32=5.96046448e-08; \nconst LinearEncodePowerApprox: f32=2.2;const GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;const LuminanceEncodeApprox: vec3f=vec3f(0.2126,0.7152,0.0722);const Epsilon:f32=0.0000001;fn square(x: f32)->f32 {return x*x;}\nfn saturate(x: f32)->f32 {return clamp(x,0.0,1.0);}\nfn saturateVec3(x: vec3f)->vec3f {return clamp(x,vec3f(),vec3f(1.0));}\nfn saturateEps(x: f32)->f32 {return clamp(x,Epsilon,1.0);}\nfn maxEps(x: f32)->f32 {return max(x,Epsilon);}\nfn maxEpsVec3(x: vec3f)->vec3f {return max(x,vec3f(Epsilon));}\nfn absEps(x: f32)->f32 {return abs(x)+Epsilon;}\nfn transposeMat3(inMatrix: mat3x3f)->mat3x3f {let i0: vec3f=inMatrix[0];let i1: vec3f=inMatrix[1];let i2: vec3f=inMatrix[2];let outMatrix:mat3x3f=mat3x3f(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\n#if USE_EXACT_SRGB_CONVERSIONS\nfn toLinearSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=0.0773993808*color;let remainingSection: vec3f=pow(0.947867299*(color+vec3f(0.055)),vec3f(2.4));return select(remainingSection,nearZeroSection,color<=vec3f(0.04045));}\nfn toGammaSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=12.92*color;let remainingSection: vec3f=1.055*pow(color,vec3f(0.41666))-vec3f(0.055);return select(remainingSection,nearZeroSection,color<=vec3f(0.0031308));}\n#endif\nfn toLinearSpace(color: f32)->f32\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nvar nearZeroSection=0.0773993808*color;var remainingSection=pow(0.947867299*(color+0.055),2.4);return select(remainingSection,nearZeroSection,color<=0.04045);\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nfn toLinearSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3f(LinearEncodePowerApprox));\n#endif\n}\nfn toLinearSpaceVec4(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4f(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4f(pow(color.rgb,vec3f(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpace(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4<f32>(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4<f32>(pow(color.rgb,vec3f(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3f(GammaEncodePowerApprox));\n#endif\n}\nfn squareVec3(value: vec3f)->vec3f\n{return value*value;}\nfn pow5(value: f32)->f32 {let sq: f32=value*value;return sq*sq*value;}\nfn double_refract(I: vec3f,N: vec3f,eta: f32)->vec3f {let Tfront: vec3f=refract(I,N,1.0/eta);let Nback: vec3f=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfn getLuminanceUnclamped(color: vec3f)->f32\n{return dot(color,LuminanceEncodeApprox);}\nfn getLuminance(color: vec3f)->f32\n{return saturate(getLuminanceUnclamped(color));}\nfn getRand(seed: vec2<f32>)->f32 {return fract(sin(dot(seed.xy ,vec2<f32>(12.9898,78.233)))*43758.5453);}\nfn dither(seed: vec2<f32>,varianceAmount: f32)->f32 {let rand: f32=getRand(seed);let normVariance: f32=varianceAmount/255.0;let dither: f32=mix(-normVariance,normVariance,rand);return dither;}\nconst rgbdMaxRange: f32=255.0;fn toRGBD(color: vec3f)->vec4<f32> {let maxRGB: f32=max(max(color.r,max(color.g,color.b)),Epsilon);var D: f32 =max(rgbdMaxRange/maxRGB,1.);D =clamp(floor(D)/255.0,0.,1.);var rgb: vec3f =color.rgb*D;rgb=toGammaSpaceVec3(rgb);return vec4<f32>(saturateVec3(rgb),D);}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}\nfn parallaxCorrectNormal(vertexPos: vec3f,origVec: vec3f,cubeSize: vec3f,cubePos: vec3f)->vec3f {let invOrigVec: vec3f=vec3f(1.)/origVec;let halfSize: vec3f=cubeSize*0.5;let intersecAtMaxPlane: vec3f=(cubePos+halfSize-vertexPos)*invOrigVec;let intersecAtMinPlane: vec3f=(cubePos-halfSize-vertexPos)*invOrigVec;let largestIntersec: vec3f=max(intersecAtMaxPlane,intersecAtMinPlane);let distance: f32=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);let intersectPositionWS: vec3f=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nfn equirectangularToCubemapDirection(uv : vec2f)->vec3f {var longitude : f32=uv.x*TWO_PI-PI;var latitude : f32=HALF_PI-uv.y*PI;var direction : vec3f;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfn sqrtClamped(value: f32)->f32 {return sqrt(max(value,0.));}\nfn avg(value: vec3f)->f32 {return dot(value,vec3f(0.333333333));}\nfn singleScatterToMultiScatterAlbedo(rho_ss: vec3f)->vec3f {let s: vec3f=sqrt(max(vec3f(1.0)-rho_ss,vec3f(0.0)));return (vec3f(1.0)-s)*(vec3f(1.0)-vec3f(0.139)*s)/(vec3f(1.0)+vec3f(1.17)*s);}\nfn multiScatterToSingleScatterAlbedo(rho_ms: vec3f)->vec3f {let s: vec3f=4.09712f+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return 1.0f-s*s;}\nfn multiScatterToSingleScatterAlbedoWithAniso(rho_ms: vec3f,aniso: f32)->vec3f {let s: vec3f=4.09712+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return (vec3f(1.0f)-s*s)/maxEpsVec3(vec3f(1.0f)-vec3f(aniso)*s*s);}\nfn min3(v: vec3f)->f32 {return min(v.x,min(v.y,v.z));}\nfn max3(v: vec3f)->f32 {return max(v.x,max(v.y,v.z));}\nfn uint2float(i: u32)->f32 {return bitcast<f32>(0x3F800000u | (i>>9u))-1.0;}\nfn plasticSequence(rstate: u32)->vec2f {return vec2f(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function CD(DD, JD) {
+      const FD = DD.getUint16(JD.value, !0);
+      return JD.value += pD, FD
     }
-  },
-  55492: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "imageProcessingDeclaration",
-      zp = "#ifdef EXPOSURE\nuniform exposureLinear: f32;\n#endif\n#ifdef CONTRAST\nuniform contrast: f32;\n#endif\n#ifdef WHITEBALANCE\nuniform whiteBalanceMatrix: mat3x3f;\n#endif\n#if defined(VIGNETTE) || defined(DITHER)\nuniform vInverseScreenSize: vec2f;\n#endif\n#ifdef VIGNETTE\nuniform vignetteSettings1: vec4f;uniform vignetteSettings2: vec4f;\n#endif\n#ifdef COLORCURVES\nuniform vCameraColorCurveNegative: vec4f;uniform vCameraColorCurveNeutral: vec4f;uniform vCameraColorCurvePositive: vec4f;\n#endif\n#ifdef COLORGRADING\n#ifdef COLORGRADING3D\nvar txColorTransformSampler: sampler;var txColorTransform: texture_3d<f32>;\n#else\nvar txColorTransformSampler: sampler;var txColorTransform: texture_2d<f32>;\n#endif\nuniform colorTransformSettings: vec4f;\n#endif\n#ifdef DITHER\nuniform ditherIntensity: f32;\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function ZD(DD, JD) {
+      const FD = DD[JD.value];
+      return JD.value += uD, FD
     }
-  },
-  55494: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "imageProcessingFunctions",
-      zp = "#if TONEMAPPING==3\nconst PBRNeutralStartCompression: f32=0.8-0.04;const PBRNeutralDesaturation: f32=0.15;fn PBRNeutralToneMapping( color: vec3f )->vec3f {var x: f32=min(color.r,min(color.g,color.b));var offset: f32=select(0.04,x-6.25*x*x,x<0.08);var result=color;result-=offset;var peak: f32=max(result.r,max(result.g,result.b));if (peak<PBRNeutralStartCompression) {return result;}\nvar d: f32=1.-PBRNeutralStartCompression;var newPeak: f32=1.-d*d/(peak+d-PBRNeutralStartCompression);result*=newPeak/peak;var g: f32=1.-1./(PBRNeutralDesaturation*(peak-newPeak)+1.);return mix(result,newPeak* vec3f(1,1,1),g);}\n#endif\n#if TONEMAPPING==2\nconst ACESInputMat: mat3x3f= mat3x3f(\nvec3f(0.59719,0.07600,0.02840),\nvec3f(0.35458,0.90834,0.13383),\nvec3f(0.04823,0.01566,0.83777)\n);const ACESOutputMat: mat3x3f= mat3x3f(\nvec3f( 1.60475,-0.10208,-0.00327),\nvec3f(-0.53108, 1.10813,-0.07276),\nvec3f(-0.07367,-0.00605, 1.07602)\n);fn RRTAndODTFit(v: vec3f)->vec3f\n{var a: vec3f=v*(v+0.0245786)-0.000090537;var b: vec3f=v*(0.983729*v+0.4329510)+0.238081;return a/b;}\nfn ACESFitted(color: vec3f)->vec3f\n{var output=ACESInputMat*color;output=RRTAndODTFit(output);output=ACESOutputMat*output;output=saturateVec3(output);return output;}\n#endif\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_DEFINITIONS\nfn applyImageProcessing(result: vec4f)->vec4f {\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_UPDATERESULT_ATSTART\nvar rgb=result.rgb;;\n#ifdef WHITEBALANCE\nrgb=uniforms.whiteBalanceMatrix*rgb;rgb=max(rgb,vec3f(0.0));\n#endif\n#ifdef EXPOSURE\nrgb*=uniforms.exposureLinear;\n#endif\n#ifdef VIGNETTE\nvar viewportXY: vec2f=fragmentInputs.position.xy*uniforms.vInverseScreenSize;viewportXY=viewportXY*2.0-1.0;var vignetteXY1: vec3f= vec3f(viewportXY*uniforms.vignetteSettings1.xy+uniforms.vignetteSettings1.zw,1.0);var vignetteTerm: f32=dot(vignetteXY1,vignetteXY1);var vignette: f32=pow(vignetteTerm,uniforms.vignetteSettings2.w);var vignetteColor: vec3f=uniforms.vignetteSettings2.rgb;\n#ifdef VIGNETTEBLENDMODEMULTIPLY\nvar vignetteColorMultiplier: vec3f=mix(vignetteColor, vec3f(1,1,1),vignette);rgb*=vignetteColorMultiplier;\n#endif\n#ifdef VIGNETTEBLENDMODEOPAQUE\nrgb=mix(vignetteColor,rgb,vignette);\n#endif\n#endif\n#if TONEMAPPING==3\nrgb=PBRNeutralToneMapping(rgb);\n#elif TONEMAPPING==2\nrgb=ACESFitted(rgb);\n#elif TONEMAPPING==1\nconst tonemappingCalibration: f32=1.590579;rgb=1.0-exp2(-tonemappingCalibration*rgb);\n#endif\nrgb=toGammaSpaceVec3(rgb);rgb=saturateVec3(rgb);\n#ifdef CONTRAST\nvar resultHighContrast: vec3f=rgb*rgb*(3.0-2.0*rgb);if (uniforms.contrast<1.0) {rgb=mix( vec3f(0.5,0.5,0.5),rgb,uniforms.contrast);} else {rgb=mix(rgb,resultHighContrast,uniforms.contrast-1.0);}\nrgb=max(rgb,vec3f(0.));\n#endif\n#ifdef COLORGRADING\nvar colorTransformInput: vec3f=rgb*uniforms.colorTransformSettings.xxx+uniforms.colorTransformSettings.yyy;\n#ifdef COLORGRADING3D\nvar colorTransformOutput: vec3f=textureSample(txColorTransform,txColorTransformSampler,colorTransformInput).rgb;\n#else\nvar colorTransformOutput: vec3f=textureSample(txColorTransform,txColorTransformSampler,colorTransformInput,uniforms.colorTransformSettings.yz).rgb;\n#endif\nrgb=mix(rgb,colorTransformOutput,uniforms.colorTransformSettings.www);\n#endif\n#ifdef COLORCURVES\nvar luma: f32=getLuminance(rgb);var curveMix: vec2f=clamp( vec2f(luma*3.0-1.5,luma*-3.0+1.5), vec2f(0.0), vec2f(1.0));var colorCurve: vec4f=uniforms.vCameraColorCurveNeutral+curveMix.x*uniforms.vCameraColorCurvePositive-curveMix.y*uniforms.vCameraColorCurveNegative;rgb*=colorCurve.rgb;rgb=mix( vec3f(luma),rgb,colorCurve.a);\n#endif\n#ifdef DITHER\nvar rand: f32=getRand(fragmentInputs.position.xy*uniforms.vInverseScreenSize);var dither: f32=mix(-uniforms.ditherIntensity,uniforms.ditherIntensity,rand);rgb=saturateVec3(rgb+ vec3f(dither));\n#endif\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_UPDATERESULT_ATEND\nreturn vec4f(rgb,result.a);}";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function VD(DD, JD) {
+      let FD;
+      return FD = "getBigInt64" in DataView.prototype ? Number(DD.getBigInt64(JD.value, !0)) : DD.getUint32(JD.value + 4, !0) + Number(DD.getUint32(JD.value, !0) << 32), JD.value += zD, FD
     }
-  },
-  55436: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "logDepthDeclaration",
-      zp = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function bD(DD, JD) {
+      const FD = DD.getFloat32(JD.value, !0);
+      return JD.value += dD, FD
     }
-  },
-  55509: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "logDepthFragment",
-      zp = "#ifdef LOGARITHMICDEPTH\nfragmentOutputs.fragDepth=log2(fragmentInputs.vFragmentDepth)*uniforms.logarithmicDepthConstant*0.5;\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function TD(DD, JD) {
+      return (0, UD.c)(CD(DD, JD))
     }
-  },
-  55520: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "meshBlendTagFragmentOutput",
-      zp = "#if SCENE_MRT_COUNT>{X}\n#if defined(PREPASS_MESH_BLEND_TAG) && PREPASS_MESH_BLEND_TAG_INDEX=={X}\nfragmentOutputs.fragData{X}=meshBlendTagOutput;\n#else\nfragmentOutputs.fragData{X}=fragData[{X}];\n#endif\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function iD(DD, JD) {
+      return (0, UD.g)((0, sD.c)(bD(DD, JD), -UD.d, UD.d))
     }
-  },
-  55477: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op
-    });
-    var Zp = gp(42170);
-    const Tp = "objectIdFunctions",
-      zp = "fn encodeObjectId(objectId: f32)->vec4f {\n#ifdef PREPASS_OBJECT_ID_R8\nreturn vec4f(objectId/255.0,0.0,0.0,1.0);\n#else\nlet id=i32(objectId);let encodedId=vec3f(\nf32((id>>16) & 0xFF),\nf32((id>>8) & 0xFF),\nf32(id & 0xFF)\n)/255.0;return vec4f(encodedId,select(0.0,1.0,id>0));\n#endif\n}\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function mD(DD, JD, FD, kD) {
+      switch (FD) {
+        case "string":
+        case "stringvector":
+        case "iccProfile":
+          return function(DD, JD, FD) {
+            const kD = (new TextDecoder).decode(new Uint8Array(DD).slice(JD.value, JD.value + FD));
+            return JD.value = JD.value + FD, kD
+          }(DD.buffer, JD, kD);
+        case "chlist":
+          return function(DD, JD, FD) {
+            const kD = JD.value,
+              sD = [];
+            for (; JD.value < kD + FD - 1;) {
+              const FD = nD(DD.buffer, JD),
+                kD = qD(DD, JD),
+                UD = cD(DD, JD);
+              JD.value += 3;
+              const xD = qD(DD, JD),
+                dD = qD(DD, JD);
+              sD.push({
+                name: FD,
+                pixelType: kD,
+                pLinear: UD,
+                xSampling: xD,
+                ySampling: dD
+              })
+            }
+            return JD.value += 1, sD
+          }(DD, JD, kD);
+        case "chromaticities":
+          return function(DD, JD) {
+            return {
+              redX: bD(DD, JD),
+              redY: bD(DD, JD),
+              greenX: bD(DD, JD),
+              greenY: bD(DD, JD),
+              blueX: bD(DD, JD),
+              blueY: bD(DD, JD),
+              whiteX: bD(DD, JD),
+              whiteY: bD(DD, JD)
+            }
+          }(DD, JD);
+        case "compression":
+          return function(DD, JD) {
+            return cD(DD, JD)
+          }(DD, JD);
+        case "box2i":
+          return function(DD, JD) {
+            return {
+              xMin: qD(DD, JD),
+              yMin: qD(DD, JD),
+              xMax: qD(DD, JD),
+              yMax: qD(DD, JD)
+            }
+          }(DD, JD);
+        case "lineOrder":
+          return function(DD, JD) {
+            const FD = cD(DD, JD);
+            return fD[FD]
+          }(DD, JD);
+        case "float":
+          return bD(DD, JD);
+        case "v2f":
+          return function(DD, JD) {
+            return [bD(DD, JD), bD(DD, JD)]
+          }(DD, JD);
+        case "v3f":
+          return function(DD, JD) {
+            return [bD(DD, JD), bD(DD, JD), bD(DD, JD)]
+          }(DD, JD);
+        case "int":
+          return qD(DD, JD);
+        case "rational":
+          return function(DD, JD) {
+            return [qD(DD, JD), ID(DD, JD)]
+          }(DD, JD);
+        case "timecode":
+          return function(DD, JD) {
+            return [ID(DD, JD), ID(DD, JD)]
+          }(DD, JD);
+        case "preview":
+          return JD.value += kD, "skipped";
+        default:
+          return void(JD.value += kD)
+      }
     }
-  },
-  55486: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op
-    });
-    var Zp = gp(42170);
-    gp(55477);
-    const Tp = "prePassDeclaration",
-      zp = "#ifdef PREPASS\n#ifndef PREPASS_CUSTOM_VARYINGS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition : vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(PREPASS_VELOCITY_ZERO)\nvarying vCurrentPosition: vec4f;varying vPreviousPosition: vec4f;\n#endif\n#endif\n#ifdef PREPASS_OBJECT_ID\nuniform objectId: f32;\n#include<objectIdFunctions>\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nuniform meshBlendTag: i32;\n#endif\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[Tp] || (Zp.d.IncludesShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+
+    function KD(DD) {
+      for (let JD = 1; JD < DD.length; JD++) {
+        const FD = DD[JD - 1] + DD[JD] - 128;
+        DD[JD] = FD
+      }
     }
-  },
-  67790: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      particlesPixelShaderWGSL: () => Sp
-    });
-    var Zp = gp(42170),
-      Tp = gp(55477),
-      zp = gp(55486),
-      Op = gp(55503),
-      Dp = gp(55492),
-      ap = gp(55436),
-      Bp = gp(55401),
-      Ip = gp(55494),
-      lp = gp(55505),
-      bp = gp(55507),
-      jp = gp(55509),
-      qp = gp(55512),
-      Cp = gp(55520);
-    const ip = "geometryRenderingFragment",
-      Up = "#ifdef PREPASS\n#if SCENE_MRT_COUNT>0\nlet geometryCoverage=select(0.0,1.0,geometryColor.a>0.4);var fragData: array<vec4f,SCENE_MRT_COUNT>;\n#ifdef PREPASS_COLOR\nfragData[PREPASS_COLOR_INDEX]=geometryColor;\n#endif\n#ifdef PREPASS_POSITION\nfragData[PREPASS_POSITION_INDEX]=vec4f(geometryPositionW,geometryCoverage);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nfragData[PREPASS_LOCAL_POSITION_INDEX]=vec4f(geometryPositionL,geometryCoverage);\n#endif\n#ifdef PREPASS_DEPTH\nfragData[PREPASS_DEPTH_INDEX]=vec4f(geometryViewDepth,0.0,0.0,geometryCoverage);\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nfragData[PREPASS_NORMALIZED_VIEW_DEPTH_INDEX]=vec4f(geometryNormalizedViewDepth,0.0,0.0,geometryCoverage);\n#endif\n#ifdef PREPASS_SCREENSPACE_DEPTH\nfragData[PREPASS_SCREENSPACE_DEPTH_INDEX]=vec4f(fragmentInputs.position.z,0.0,0.0,geometryCoverage);\n#endif\n#ifdef PREPASS_NORMAL\nfragData[PREPASS_NORMAL_INDEX]=vec4f(geometryNormalV,geometryCoverage);\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nfragData[PREPASS_WORLD_NORMAL_INDEX]=vec4f(geometryNormalW*0.5+0.5,geometryCoverage);\n#endif\n#ifdef PREPASS_ALBEDO\nfragData[PREPASS_ALBEDO_INDEX]=vec4f(geometryAlbedo,geometryCoverage);\n#endif\n#ifdef PREPASS_ALBEDO_SQRT\nfragData[PREPASS_ALBEDO_SQRT_INDEX]=vec4f(sqrt(max(geometryAlbedo,vec3f(0.0))),geometryCoverage);\n#endif\n#ifdef PREPASS_REFLECTIVITY\nfragData[PREPASS_REFLECTIVITY_INDEX]=vec4f(0.0,0.0,0.0,geometryCoverage);\n#endif\n#ifdef PREPASS_IRRADIANCE\nfragData[PREPASS_IRRADIANCE_INDEX]=vec4f(0.0,0.0,0.0,geometryCoverage);\n#endif\n#ifdef PREPASS_IRRADIANCE_LEGACY\nfragData[PREPASS_IRRADIANCE_LEGACY_INDEX]=vec4f(0.0);\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\n#ifdef PREPASS_VELOCITY_ZERO\nlet geometryMotion=vec2f(0.0);\n#else\nlet geometryMotion=0.5*(geometryCurrentPosition.xy/geometryCurrentPosition.w-geometryPreviousPosition.xy/geometryPreviousPosition.w);\n#endif\n#ifdef PREPASS_VELOCITY\nfragData[PREPASS_VELOCITY_INDEX]=vec4f(pow(abs(geometryMotion),vec2f(1.0/3.0))*sign(geometryMotion)*0.5+0.5,0.0,geometryCoverage);\n#endif\n#ifdef PREPASS_VELOCITY_LINEAR\nfragData[PREPASS_VELOCITY_LINEAR_INDEX]=vec4f(-geometryMotion,0.0,geometryCoverage);\n#endif\n#endif\n#ifdef PREPASS_OBJECT_ID\nfragData[PREPASS_OBJECT_ID_INDEX]=encodeObjectId(uniforms.objectId)*geometryCoverage;\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nvar meshBlendTagOutput: vec4<u32>=vec4u(0u);if (geometryCoverage>0.0) {meshBlendTagOutput=vec4u(u32(uniforms.meshBlendTag),0u,0u,0u);}\n#endif\n#include<meshBlendTagFragmentOutput>[0..8]\n#endif\n#endif\n";
-    Zp.d.IncludesShadersStoreWGSL[ip] || (Zp.d.IncludesShadersStoreWGSL[ip] = Up);
-    const rp = {
-        name: ip,
-        shader: Up
-      },
-      dp = "particlesPixelShader",
-      Vp = "varying vUV: vec2f;varying vColor: vec4f;uniform textureMask: vec4f;var diffuseSamplerSampler: sampler;var diffuseSampler: texture_2d<f32>;\n#ifdef PREPASS\nuniform geometryZeroAlphaDiscard: f32;\n#ifdef PREPASS_POSITION\nvarying vGeometryPositionW: vec3f;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vGeometryNormalW: vec3f;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vGeometryNormalV: vec3f;\n#endif\n#endif\n#define PREPASS_VELOCITY_ZERO\n#include<prePassDeclaration>[SCENE_MRT_COUNT]\n#include<clipPlaneFragmentDeclaration>\n#include<imageProcessingDeclaration>\n#include<logDepthDeclaration>\n#include<helperFunctions>\n#include<imageProcessingFunctions>\n#ifdef RAMPGRADIENT\nvarying remapRanges: vec4f;var rampSamplerSampler: sampler;var rampSampler: texture_2d<f32>;\n#endif\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\nvar textureColor: vec4f=textureSample(diffuseSampler,diffuseSamplerSampler,input.vUV);var baseColor: vec4f=(textureColor*uniforms.textureMask+( vec4f(1.,1.,1.,1.)-uniforms.textureMask))*input.vColor;\n#ifdef PREPASS\nlet geometryAlbedo: vec3f=toLinearSpaceVec3(baseColor.rgb);\n#endif\n#ifdef RAMPGRADIENT\nvar alpha: f32=baseColor.a;var remappedColorIndex: f32=clamp((alpha-input.remapRanges.x)/input.remapRanges.y,0.0,1.0);var rampColor: vec4f=textureSample(rampSampler,rampSamplerSampler,vec2f(1.0-remappedColorIndex,0.));baseColor=vec4f(baseColor.rgb*rampColor.rgb,baseColor.a);var finalAlpha: f32=baseColor.a;baseColor.a=clamp((alpha*rampColor.a-input.remapRanges.z)/input.remapRanges.w,0.0,1.0);\n#endif\n#ifdef BLENDMULTIPLYMODE\nvar sourceAlpha: f32=input.vColor.a*textureColor.a;baseColor=vec4f(baseColor.rgb*sourceAlpha+ vec3f(1.0)*(1.0-sourceAlpha),baseColor.a);\n#endif\n#include<logDepthFragment>\n#include<fogFragment>(color,baseColor)\n#ifdef IMAGEPROCESSINGPOSTPROCESS\nbaseColor=vec4f(toLinearSpaceVec3(baseColor.rgb),baseColor.a);\n#else\n#ifdef IMAGEPROCESSING\nbaseColor=vec4f(toLinearSpaceVec3(baseColor.rgb),baseColor.a);baseColor=applyImageProcessing(baseColor);\n#endif\n#endif\n#ifdef PREPASS\nlet geometryColor: vec4f=baseColor;if (geometryColor.a<=0.0 && uniforms.geometryZeroAlphaDiscard>0.0) {discard;}\n#ifdef PREPASS_POSITION\nlet geometryPositionW: vec3f=input.vGeometryPositionW;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nlet geometryPositionL: vec3f=input.vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nlet geometryViewDepth: f32=input.vViewPos.z;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nlet geometryNormalizedViewDepth: f32=input.vNormViewDepth;\n#endif\n#ifdef PREPASS_NORMAL\nlet geometryNormalV: vec3f=normalize(input.vGeometryNormalV);\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nlet geometryNormalW: vec3f=normalize(input.vGeometryNormalW);\n#endif\n#include<geometryRenderingFragment>\n#else\nfragmentOutputs.color=baseColor;\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
-    Zp.d.ShadersStoreWGSL[dp] || (Zp.d.ShadersStoreWGSL[dp] = Vp);
-    const vp = [Tp.d, zp.c, Op.b, Dp.e, ap.d, Bp.d, Ip.c, lp.c, bp.b, jp.d, qp.b, Cp.e, rp];
-    for (const Rp of vp) Zp.d.IncludesShadersStoreWGSL[Rp.name] || (Zp.d.IncludesShadersStoreWGSL[Rp.name] = Rp.shader);
-    const Sp = {
-      name: dp,
-      shader: Vp
+
+    function ED(DD, JD) {
+      let FD = 0,
+        kD = Math.floor((DD.length + 1) / 2),
+        sD = 0;
+      const UD = DD.length - 1;
+      for (; !(sD > UD) && (JD[sD++] = DD[FD++], !(sD > UD));) JD[sD++] = DD[kD++]
+    }! function(DD) {
+      DD[DD.NO_COMPRESSION = 0] = "NO_COMPRESSION", DD[DD.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", DD[DD.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", DD[DD.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", DD[DD.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", DD[DD.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(SD || (SD = {})),
+    function(DD) {
+      DD[DD.INCREASING_Y = 0] = "INCREASING_Y", DD[DD.DECREASING_Y = 1] = "DECREASING_Y"
+    }(fD || (fD = {}));
+    const YD = 20000630;
+
+    function MD(DD, JD) {
+      if (DD.getUint32(0, !0) != YD) throw new Error("Incorrect OpenEXR format");
+      const FD = DD.getUint8(4),
+        sD = DD.getUint8(5),
+        UD = {
+          singleTile: !!(2 & sD),
+          longName: !!(4 & sD),
+          deepFormat: !!(8 & sD),
+          multiPart: !!(16 & sD)
+        };
+      JD.value = 8;
+      const xD = {};
+      let dD = !0;
+      for (; dD;) {
+        const FD = nD(DD.buffer, JD);
+        if (FD) {
+          const sD = nD(DD.buffer, JD),
+            UD = mD(DD, JD, sD, ID(DD, JD));
+          void 0 === UD ? kD.b.Warn(`Unknown header attribute type ${sD}'.`) : xD[FD] = UD
+        } else dD = !1
+      }
+      if (0 != (-5 & sD)) throw new Error("Unsupported file format");
+      return {
+        version: FD,
+        spec: UD,
+        ...xD
+      }
+    }
+    const ND = 32768,
+      aD = 65535;
+
+    function RD(DD, JD, FD, kD, sD) {
+      for (; FD < DD;) JD = JD << 8 | ZD(kD, sD), FD += 8;
+      return {
+        l: JD >> (FD -= DD) & (1 << DD) - 1,
+        c: JD,
+        lc: FD
+      }
+    }
+
+    function HD(DD, JD, FD, kD) {
+      return {
+        c: DD = DD << 8 | ZD(FD, kD),
+        lc: JD += 8
+      }
+    }
+
+    function oD(DD, JD, FD, kD, sD, UD, xD, dD, uD) {
+      if (DD == JD) {
+        if (kD < 8) {
+          const DD = HD(FD, kD, sD, UD);
+          FD = DD.c, kD = DD.lc
+        }
+        let DD = FD >> (kD -= 8);
+        if (DD = new Uint8Array([DD])[0], dD.value + DD > uD) return null;
+        const JD = xD[dD.value - 1];
+        for (; DD-- > 0;) xD[dD.value++] = JD
+      } else {
+        if (!(dD.value < uD)) return null;
+        xD[dD.value++] = DD
+      }
+      return {
+        c: FD,
+        lc: kD
+      }
+    }
+    const gD = new Array(59);
+
+    function vD(DD, JD, FD, kD, sD, UD) {
+      const xD = JD;
+      let dD = 0,
+        uD = 0;
+      for (; kD <= sD; kD++) {
+        if (xD.value - JD.value > FD) return;
+        let pD = RD(6, dD, uD, DD, xD);
+        const zD = pD.l;
+        if (dD = pD.c, uD = pD.lc, UD[kD] = zD, zD == BD) {
+          if (xD.value - JD.value > FD) throw new Error("Error in HufUnpackEncTable");
+          pD = RD(8, dD, uD, DD, xD);
+          let zD = pD.l + LD;
+          if (dD = pD.c, uD = pD.lc, kD + zD > sD + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; zD--;) UD[kD++] = 0;
+          kD--
+        } else if (zD >= GD) {
+          let DD = zD - GD + 2;
+          if (kD + DD > sD + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; DD--;) UD[kD++] = 0;
+          kD--
+        }
+      }! function(DD) {
+        for (let FD = 0; FD <= 58; ++FD) gD[FD] = 0;
+        for (let FD = 0; FD < yD; ++FD) gD[DD[FD]] += 1;
+        let JD = 0;
+        for (let FD = 58; FD > 0; --FD) {
+          const DD = JD + gD[FD] >> 1;
+          gD[FD] = JD, JD = DD
+        }
+        for (let FD = 0; FD < yD; ++FD) {
+          const JD = DD[FD];
+          JD > 0 && (DD[FD] = JD | gD[JD]++ << 6)
+        }
+      }(UD)
+    }
+
+    function PD(DD) {
+      return 63 & DD
+    }
+
+    function lD(DD) {
+      return DD >> 6
+    }
+
+    function OD(DD, JD, FD, kD, sD, UD) {
+      const xD = FD.value,
+        dD = ID(JD, FD),
+        uD = ID(JD, FD);
+      FD.value += 4;
+      const pD = ID(JD, FD);
+      if (FD.value += 4, dD < 0 || dD >= yD || uD < 0 || uD >= yD) throw new Error("Wrong HUF_ENCSIZE");
+      const zD = new Array(yD),
+        jD = new Array(hD);
+      ! function(DD) {
+        for (let JD = 0; JD < hD; JD++) DD[JD] = {}, DD[JD].len = 0, DD[JD].lit = 0, DD[JD].p = null
+      }(jD);
+      if (vD(DD, FD, kD - (FD.value - xD), dD, uD, zD), pD > 8 * (kD - (FD.value - xD))) throw new Error("Wrong hufUncompress");
+      ! function(DD, JD, FD, kD) {
+        for (; JD <= FD; JD++) {
+          const FD = lD(DD[JD]),
+            sD = PD(DD[JD]);
+          if (FD >> sD) throw new Error("Invalid table entry");
+          if (sD > eD) {
+            const DD = kD[FD >> sD - eD];
+            if (DD.len) throw new Error("Invalid table entry");
+            if (DD.lit++, DD.p) {
+              const JD = DD.p;
+              DD.p = new Array(DD.lit);
+              for (let FD = 0; FD < DD.lit - 1; ++FD) DD.p[FD] = JD[FD]
+            } else DD.p = new Array(1);
+            DD.p[DD.lit - 1] = JD
+          } else if (sD) {
+            let DD = 0;
+            for (let UD = 1 << eD - sD; UD > 0; UD--) {
+              const UD = kD[(FD << eD - sD) + DD];
+              if (UD.len || UD.p) throw new Error("Invalid table entry");
+              UD.len = sD, UD.lit = JD, DD++
+            }
+          }
+        }
+      }(zD, dD, uD, jD),
+      function(DD, JD, FD, kD, sD, UD, xD, dD, uD) {
+        let pD = 0,
+          zD = 0;
+        const jD = xD,
+          tD = Math.trunc(kD.value + (sD + 7) / 8);
+        for (; kD.value < tD;) {
+          let sD = HD(pD, zD, FD, kD);
+          for (pD = sD.c, zD = sD.lc; zD >= eD;) {
+            const xD = JD[pD >> zD - eD & rD];
+            if (xD.len) {
+              zD -= xD.len;
+              const DD = oD(xD.lit, UD, pD, zD, FD, kD, dD, uD, jD);
+              DD && (pD = DD.c, zD = DD.lc)
+            } else {
+              if (!xD.p) throw new Error("hufDecode issues");
+              let JD;
+              for (JD = 0; JD < xD.lit; JD++) {
+                const eD = PD(DD[xD.p[JD]]);
+                for (; zD < eD && kD.value < tD;) sD = HD(pD, zD, FD, kD), pD = sD.c, zD = sD.lc;
+                if (zD >= eD && lD(DD[xD.p[JD]]) == (pD >> zD - eD & (1 << eD) - 1)) {
+                  zD -= eD;
+                  const DD = oD(xD.p[JD], UD, pD, zD, FD, kD, dD, uD, jD);
+                  DD && (pD = DD.c, zD = DD.lc);
+                  break
+                }
+              }
+              if (JD == xD.lit) throw new Error("HufDecode issues")
+            }
+          }
+        }
+        const yD = 8 - sD & 7;
+        for (pD >>= yD, zD -= yD; zD > 0;) {
+          const DD = JD[pD << eD - zD & rD];
+          if (!DD.len) throw new Error("HufDecode issues");
+          {
+            zD -= DD.len;
+            const JD = oD(DD.lit, UD, pD, zD, FD, kD, dD, uD, jD);
+            JD && (pD = JD.c, zD = JD.lc)
+          }
+        }
+      }(zD, jD, DD, FD, pD, uD, UD, sD, {
+        value: 0
+      })
+    }
+
+    function QD(DD) {
+      return 65535 & DD
+    }
+
+    function XD(DD) {
+      const JD = QD(DD);
+      return JD > 32767 ? JD - 65536 : JD
+    }
+
+    function wD(DD, JD) {
+      const FD = XD(DD),
+        kD = XD(JD),
+        sD = FD + (1 & kD) + (kD >> 1);
+      return {
+        a: sD,
+        b: sD - kD
+      }
+    }
+
+    function WD(DD, JD) {
+      const FD = QD(DD),
+        kD = QD(JD),
+        sD = FD - (kD >> 1) & aD;
+      return {
+        a: kD + sD - ND & aD,
+        b: sD
+      }
+    }
+
+    function AD(DD, JD, FD, kD, sD, UD, xD) {
+      const dD = xD < 16384,
+        uD = FD > sD ? sD : FD;
+      let pD, zD, jD = 1;
+      for (; jD <= uD;) jD <<= 1;
+      for (jD >>= 1, pD = jD, jD >>= 1; jD >= 1;) {
+        zD = 0;
+        const xD = zD + UD * (sD - pD),
+          uD = UD * jD,
+          tD = UD * pD,
+          eD = kD * jD,
+          yD = kD * pD;
+        let hD, rD, GD, BD;
+        for (; zD <= xD; zD += tD) {
+          let sD = zD;
+          const UD = zD + kD * (FD - pD);
+          for (; sD <= UD; sD += yD) {
+            const FD = sD + eD,
+              kD = sD + uD,
+              UD = kD + eD;
+            if (dD) {
+              let xD = wD(DD[sD + JD], DD[kD + JD]);
+              hD = xD.a, GD = xD.b, xD = wD(DD[FD + JD], DD[UD + JD]), rD = xD.a, BD = xD.b, xD = wD(hD, rD), DD[sD + JD] = xD.a, DD[FD + JD] = xD.b, xD = wD(GD, BD), DD[kD + JD] = xD.a, DD[UD + JD] = xD.b
+            } else {
+              let xD = WD(DD[sD + JD], DD[kD + JD]);
+              hD = xD.a, GD = xD.b, xD = WD(DD[FD + JD], DD[UD + JD]), rD = xD.a, BD = xD.b, xD = WD(hD, rD), DD[sD + JD] = xD.a, DD[FD + JD] = xD.b, xD = WD(GD, BD), DD[kD + JD] = xD.a, DD[UD + JD] = xD.b
+            }
+          }
+          if (FD & jD) {
+            const FD = sD + uD;
+            let kD;
+            kD = dD ? wD(DD[sD + JD], DD[FD + JD]) : WD(DD[sD + JD], DD[FD + JD]), hD = kD.a, DD[FD + JD] = kD.b, DD[sD + JD] = hD
+          }
+        }
+        if (sD & jD) {
+          let sD = zD;
+          const UD = zD + kD * (FD - pD);
+          for (; sD <= UD; sD += yD) {
+            const FD = sD + eD;
+            let kD;
+            kD = dD ? wD(DD[sD + JD], DD[FD + JD]) : WD(DD[sD + JD], DD[FD + JD]), hD = kD.a, DD[FD + JD] = kD.b, DD[sD + JD] = hD
+          }
+        }
+        pD = jD, jD >>= 1
+      }
+      return zD
+    }
+
+    function DJ(DD) {
+      return new DataView(DD.array.buffer, DD.offset.value, DD.size)
+    }
+
+    function JJ(DD) {
+      const JD = DD.viewer.buffer.slice(DD.offset.value, DD.offset.value + DD.size),
+        FD = new Uint8Array(function(DD) {
+          let JD = DD.byteLength;
+          const FD = [];
+          let kD = 0;
+          const sD = new DataView(DD);
+          for (; JD > 0;) {
+            const DD = sD.getInt8(kD++);
+            if (DD < 0) {
+              const UD = -DD;
+              JD -= UD + 1;
+              for (let DD = 0; DD < UD; DD++) FD.push(sD.getUint8(kD++))
+            } else {
+              const UD = DD;
+              JD -= 2;
+              const xD = sD.getUint8(kD++);
+              for (let DD = 0; DD < UD + 1; DD++) FD.push(xD)
+            }
+          }
+          return FD
+        }(JD)),
+        kD = new Uint8Array(FD.length);
+      return KD(FD), ED(FD, kD), new DataView(kD.buffer)
+    }
+
+    function FJ(DD) {
+      const JD = DD.array.slice(DD.offset.value, DD.offset.value + DD.size),
+        FD = fflate.unzlibSync(JD),
+        kD = new Uint8Array(FD.length);
+      return KD(FD), ED(FD, kD), new DataView(kD.buffer)
+    }
+
+    function kJ(DD) {
+      const JD = DD.array.slice(DD.offset.value, DD.offset.value + DD.size),
+        FD = fflate.unzlibSync(JD),
+        kD = DD.lines * DD.channels * DD.width,
+        sD = 1 == DD.type ? new Uint16Array(kD) : new Uint32Array(kD);
+      let UD = 0,
+        xD = 0;
+      const dD = new Array(4);
+      for (let uD = 0; uD < DD.lines; uD++)
+        for (let JD = 0; JD < DD.channels; JD++) {
+          let JD = 0;
+          switch (DD.type) {
+            case 1:
+              dD[0] = UD, dD[1] = dD[0] + DD.width, UD = dD[1] + DD.width;
+              for (let kD = 0; kD < DD.width; ++kD) {
+                JD += FD[dD[0]++] << 8 | FD[dD[1]++], sD[xD] = JD, xD++
+              }
+              break;
+            case 2:
+              dD[0] = UD, dD[1] = dD[0] + DD.width, dD[2] = dD[1] + DD.width, UD = dD[2] + DD.width;
+              for (let kD = 0; kD < DD.width; ++kD) {
+                JD += FD[dD[0]++] << 24 | FD[dD[1]++] << 16 | FD[dD[2]++] << 8, sD[xD] = JD, xD++
+              }
+          }
+        }
+      return new DataView(sD.buffer)
+    }
+
+    function sJ(DD) {
+      const JD = DD.viewer,
+        FD = {
+          value: DD.offset.value
+        },
+        kD = new Uint16Array(DD.width * DD.scanlineBlockSize * (DD.channels * DD.type)),
+        sD = new Uint8Array(tD);
+      let UD = 0;
+      const xD = new Array(DD.channels);
+      for (let pD = 0; pD < DD.channels; pD++) xD[pD] = {}, xD[pD].start = UD, xD[pD].end = xD[pD].start, xD[pD].nx = DD.width, xD[pD].ny = DD.lines, xD[pD].size = DD.type, UD += xD[pD].nx * xD[pD].ny * xD[pD].size;
+      const dD = CD(JD, FD),
+        uD = CD(JD, FD);
+      if (uD >= tD) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (dD <= uD)
+        for (let pD = 0; pD < uD - dD + 1; pD++) sD[pD + dD] = cD(JD, FD);
+      const zD = new Uint16Array(jD),
+        eD = function(DD, JD) {
+          let FD = 0;
+          for (let sD = 0; sD < jD; ++sD)(0 == sD || DD[sD >> 3] & 1 << (7 & sD)) && (JD[FD++] = sD);
+          const kD = FD - 1;
+          for (; FD < jD;) JD[FD++] = 0;
+          return kD
+        }(sD, zD),
+        yD = ID(JD, FD);
+      OD(DD.array, JD, FD, yD, kD, UD);
+      for (let pD = 0; pD < DD.channels; ++pD) {
+        const DD = xD[pD];
+        for (let JD = 0; JD < xD[pD].size; ++JD) AD(kD, DD.start + JD, DD.nx, DD.size, DD.ny, DD.nx * DD.size, eD)
+      }! function(DD, JD, FD) {
+        for (let kD = 0; kD < FD; ++kD) JD[kD] = DD[JD[kD]]
+      }(zD, kD, UD);
+      let hD = 0;
+      const rD = new Uint8Array(kD.buffer.byteLength);
+      for (let jD = 0; jD < DD.lines; jD++)
+        for (let JD = 0; JD < DD.channels; JD++) {
+          const DD = xD[JD],
+            FD = DD.nx * DD.size,
+            sD = new Uint8Array(kD.buffer, DD.end * pD, FD * pD);
+          rD.set(sD, hD), hD += FD * pD, DD.end += FD
+        }
+      return new DataView(rD.buffer)
+    }
+    var UJ, xJ = FD(43397);
+    ! function(DD) {
+      DD[DD.Float = 0] = "Float", DD[DD.HalfFloat = 1] = "HalfFloat"
+    }(UJ || (UJ = {}));
+    class dJ {}
+    async function uJ(DD, JD, FD, kD) {
+      const sD = {
+        size: 0,
+        viewer: JD,
+        array: new Uint8Array(JD.buffer),
+        offset: FD,
+        width: DD.dataWindow.xMax - DD.dataWindow.xMin + 1,
+        height: DD.dataWindow.yMax - DD.dataWindow.yMin + 1,
+        channels: DD.channels.length,
+        channelLineOffsets: {},
+        scanOrder: () => 0,
+        bytesPerLine: 0,
+        outLineWidth: 0,
+        lines: 0,
+        scanlineBlockSize: 0,
+        inputSize: null,
+        type: 0,
+        uncompress: null,
+        getter: () => 0,
+        format: 5,
+        outputChannels: 0,
+        decodeChannels: {},
+        blockCount: null,
+        byteArray: null,
+        linearSpace: !1,
+        textureType: 0
+      };
+      switch (DD.compression) {
+        case SD.NO_COMPRESSION:
+          sD.lines = 1, sD.uncompress = DJ;
+          break;
+        case SD.RLE_COMPRESSION:
+          sD.lines = 1, sD.uncompress = JJ;
+          break;
+        case SD.ZIPS_COMPRESSION:
+          sD.lines = 1, sD.uncompress = FJ, await xJ.g.LoadScriptAsync(dJ.FFLATEUrl);
+          break;
+        case SD.ZIP_COMPRESSION:
+          sD.lines = 16, sD.uncompress = FJ, await xJ.g.LoadScriptAsync(dJ.FFLATEUrl);
+          break;
+        case SD.PIZ_COMPRESSION:
+          sD.lines = 32, sD.uncompress = sJ;
+          break;
+        case SD.PXR24_COMPRESSION:
+          sD.lines = 16, sD.uncompress = kJ, await xJ.g.LoadScriptAsync(dJ.FFLATEUrl);
+          break;
+        default:
+          throw new Error(SD[DD.compression] + " is unsupported")
+      }
+      sD.scanlineBlockSize = sD.lines;
+      const UD = {};
+      for (const dD of DD.channels) switch (dD.name) {
+        case "R":
+        case "G":
+        case "B":
+        case "A":
+        case "Y":
+          UD[dD.name] = !0, sD.type = dD.pixelType
+      }
+      let xD = !1;
+      if (UD.R && UD.G && UD.B && UD.A) sD.outputChannels = 4, sD.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (UD.R && UD.G && UD.B) xD = !0, sD.outputChannels = 4, sD.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (UD.R && UD.G) sD.outputChannels = 2, sD.decodeChannels = {
+        R: 0,
+        G: 1
+      };
+      else if (UD.R) sD.outputChannels = 1, sD.decodeChannels = {
+        R: 0
+      };
+      else {
+        if (!UD.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        sD.outputChannels = 1, sD.decodeChannels = {
+          Y: 0
+        }
+      }
+      if (1 === sD.type) switch (kD) {
+        case UJ.Float:
+          sD.getter = TD, sD.inputSize = pD;
+          break;
+        case UJ.HalfFloat:
+          sD.getter = CD, sD.inputSize = pD
+      } else {
+        if (2 !== sD.type) throw new Error("Unsupported pixelType " + sD.type + " for " + DD.compression);
+        switch (kD) {
+          case UJ.Float:
+            sD.getter = bD, sD.inputSize = dD;
+            break;
+          case UJ.HalfFloat:
+            sD.getter = iD, sD.inputSize = dD
+        }
+      }
+      sD.blockCount = sD.height / sD.scanlineBlockSize;
+      for (let dD = 0; dD < sD.blockCount; dD++) VD(JD, FD);
+      const uD = sD.width * sD.height * sD.outputChannels;
+      switch (kD) {
+        case UJ.Float:
+          sD.byteArray = new Float32Array(uD), sD.textureType = 1, xD && sD.byteArray.fill(1, 0, uD);
+          break;
+        case UJ.HalfFloat:
+          sD.byteArray = new Uint16Array(uD), sD.textureType = 2, xD && sD.byteArray.fill(15360, 0, uD);
+          break;
+        default:
+          throw new Error("Unsupported type: " + kD)
+      }
+      let zD = 0;
+      for (const dD of DD.channels) void 0 !== sD.decodeChannels[dD.name] && (sD.channelLineOffsets[dD.name] = zD * sD.width), zD += 2 * dD.pixelType;
+      return sD.bytesPerLine = sD.width * zD, sD.outLineWidth = sD.width * sD.outputChannels, "INCREASING_Y" === DD.lineOrder ? sD.scanOrder = DD => DD : sD.scanOrder = DD => sD.height - 1 - DD, 4 == sD.outputChannels ? (sD.format = 5, sD.linearSpace = !0) : (sD.format = 6, sD.linearSpace = !1), sD
+    }
+
+    function pJ(DD, JD, FD, kD) {
+      const sD = {
+        value: 0
+      };
+      for (let UD = 0; UD < DD.height / DD.scanlineBlockSize; UD++) {
+        const xD = qD(FD, kD) - JD.dataWindow.yMin;
+        DD.size = ID(FD, kD), DD.lines = xD + DD.scanlineBlockSize > DD.height ? DD.height - xD : DD.scanlineBlockSize;
+        const dD = DD.size < DD.lines * DD.bytesPerLine && DD.uncompress ? DD.uncompress(DD) : DJ(DD);
+        kD.value += DD.size;
+        for (let FD = 0; FD < DD.scanlineBlockSize; FD++) {
+          const kD = UD * DD.scanlineBlockSize,
+            xD = FD + DD.scanOrder(kD);
+          if (xD >= DD.height) continue;
+          const uD = FD * DD.bytesPerLine,
+            pD = (DD.height - 1 - xD) * DD.outLineWidth;
+          for (let FD = 0; FD < DD.channels; FD++) {
+            const kD = JD.channels[FD].name,
+              UD = DD.channelLineOffsets[kD],
+              xD = DD.decodeChannels[kD];
+            if (void 0 !== xD) {
+              sD.value = uD + UD;
+              for (let JD = 0; JD < DD.width; JD++) {
+                const FD = pD + JD * DD.outputChannels + xD;
+                DD.byteArray && (DD.byteArray[FD] = DD.getter(dD, sD))
+              }
+            }
+          }
+        }
+      }
+    }
+    dJ.DefaultOutputType = UJ.HalfFloat, dJ.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class zJ {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(DD, JD, FD, kD, sD) {
+        throw ".exr not supported in Cube."
+      }
+      loadData(DD, JD, FD) {
+        const sD = new DataView(DD.buffer),
+          UD = {
+            value: 0
+          },
+          xD = MD(sD, UD);
+        uJ(xD, sD, UD, dJ.DefaultOutputType).then((DD => {
+          pJ(DD, xD, sD, UD);
+          const kD = xD.dataWindow.xMax - xD.dataWindow.xMin + 1,
+            dD = xD.dataWindow.yMax - xD.dataWindow.yMin + 1;
+          FD(kD, dD, JD.generateMipMaps, !1, (() => {
+            const FD = JD.vG();
+            JD.format = xD.format, JD.type = DD.textureType, JD.invertY = !1, JD._gammaSpace = !xD.linearSpace, DD.byteArray && FD._uploadDataToTextureDirectly(JD, DD.byteArray, 0, 0, void 0, !0)
+          }))
+        })).catch((DD => {
+          kD.b.Error("Failed to load EXR texture: ", DD)
+        }))
+      }
+    }
+    async function jJ(DD) {
+      const JD = new DataView(DD),
+        FD = {
+          value: 0
+        },
+        sD = MD(JD, FD);
+      try {
+        const DD = await uJ(sD, JD, FD, UJ.Float);
+        return pJ(DD, sD, JD, FD), DD.byteArray ? {
+          width: sD.dataWindow.xMax - sD.dataWindow.xMin + 1,
+          height: sD.dataWindow.yMax - sD.dataWindow.yMin + 1,
+          data: new Float32Array(DD.byteArray)
+        } : (kD.b.Error("Failed to decode EXR data: No byte array available."), {
+          width: 0,
+          height: 0,
+          data: null
+        })
+      } catch (UD) {
+        kD.b.Error("Failed to load EXR data: ", UD)
+      }
+      return {
+        width: 0,
+        height: 0,
+        data: null
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

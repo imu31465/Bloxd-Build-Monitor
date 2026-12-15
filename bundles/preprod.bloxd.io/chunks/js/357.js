@@ -1,427 +1,722 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  54764: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Sp
+  45589: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => jD,
+      f: () => kD,
+      g: () => pD,
+      j: () => sD,
+      n: () => xD,
+      r: () => dD,
+      s: () => uD
     });
-    var Zp = gp(64),
-      Tp = gp(7369),
-      zp = gp(2279),
-      Op = gp(1396),
-      Dp = gp.n(Op),
-      ap = gp(1954),
-      Bp = gp(1521),
-      Ip = gp(7337),
-      lp = gp(7354),
-      bp = gp(7360),
-      jp = gp(1620);
+    const kD = 1.001,
+      sD = .501,
+      UD = .025,
+      xD = .75,
+      dD = .375,
+      uD = 1 - (1 - xD) / (1 - dD);
+    const pD = .08,
+      zD = 4;
 
-    function qp(pp) {
-      return pp.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    function jD() {
+      const DD = sD,
+        JD = UD,
+        FD = DD - JD / 2,
+        kD = (2 * DD - 2 * JD) / (2 * zD - 1),
+        xD = [];
+      for (const sD of [-FD, FD])
+        for (const UD of [-FD, FD])
+          for (let FD = 0; FD < zD; FD++) {
+            const dD = -DD + JD + kD * (2 * FD + .5);
+            xD.push([kD, JD, JD, dD, sD, UD]), xD.push([JD, kD, JD, sD, dD, UD]), xD.push([JD, JD, kD, sD, UD, dD])
+          }
+      for (const sD of [-FD, FD])
+        for (const DD of [-FD, FD])
+          for (const kD of [-FD, FD]) xD.push([JD, JD, JD, sD, DD, kD]);
+      return xD
     }
-    Ip.d.registerLanguage("javascript", lp.e), Ip.d.registerLanguage("typescript", bp.b);
+  },
+  45631: (DD, JD, FD) => {
+    FD.d(JD, {
+      B: () => qD,
+      F: () => fD,
+      H: () => SD,
+      I: () => tD,
+      L: () => hD,
+      O: () => GD,
+      R: () => sD,
+      b: () => zD,
+      f: () => uD,
+      j: () => LD,
+      m: () => pD,
+      q: () => dD,
+      r: () => xD,
+      u: () => UD,
+      w: () => eD,
+      z: () => nD
+    });
+    var kD = FD(12762);
 
-    function Cp(pp, op) {
-      const gp = qp(pp).replace(/"/g, "&quot;");
-      return `<button type="button" class="DocsCopyButton ${op}" title="${gp}" aria-label="${gp}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    function sD(DD) {
+      return Math.floor(DD).toLocaleString("en-US")
     }
+    const UD = 2e3,
+      xD = .005,
+      dD = .001,
+      uD = 2,
+      pD = "Fluid Tank",
+      zD = "Coolant Mixer",
+      jD = 144;
 
-    function ip(pp, op) {
-      const gp = [],
-        Zp = pp.toLowerCase(),
-        Tp = op.toLowerCase();
-      let zp = 0;
-      for (; zp < pp.length;) {
-        const Op = Zp.indexOf(Tp, zp);
-        if (-1 === Op) {
-          gp.push(pp.slice(zp));
-          break
-        }
-        Op > zp && gp.push(pp.slice(zp, Op)), gp.push((0, jp.jsx)("mark", {
-          className: "DocsHighlight",
-          children: pp.slice(Op, Op + op.length)
-        }, Op)), zp = Op + op.length
+    function tD(DD) {
+      const JD = DD.split("|")[0];
+      return (0, kD.i)(JD) ? JD === kD.b ? "cryo" : "water" : null
+    }
+    const eD = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 1, 0],
+        [0, -1, 0],
+        [0, 0, 1],
+        [0, 0, -1]
+      ],
+      yD = 63;
+
+    function hD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const FD = JD ? function(DD, JD, FD) {
+        const kD = eD.findIndex((kD => {
+          let [sD, UD, xD] = kD;
+          return sD === DD && UD === JD && xD === FD
+        }));
+        return kD < 0 ? 0 : 1 << kD
+      }(JD[0], JD[1], JD[2]) : 0;
+      return "maker" === DD ? {
+        kind: DD,
+        faces: FD
+      } : "user" === DD ? {
+        kind: DD,
+        faces: yD & ~FD
+      } : {
+        kind: DD,
+        faces: yD
       }
-      return gp
     }
-    var Up = gp(1875),
-      rp = gp(1847),
-      dp = gp(37784),
-      Vp = gp(37793);
-    const vp = {
-        clientOptions: {
-          tabStep: "docsClientOptionsTab",
-          tabText: "codeEditor:tutorialClientOptionsTab",
-          pageStep: "docsClientOptions",
-          pageText: "codeEditor:tutorialClientOptions"
+
+    function rD(DD) {
+      return "pipe" === DD || "tank" === DD || "maker" === DD
+    }
+
+    function GD(DD, JD, FD) {
+      return 0 !== (DD.faces & 1 << FD) && 0 !== (JD.faces & 1 << (1 ^ FD)) && (rD(DD.kind) || rD(JD.kind))
+    }
+    const BD = (DD, JD, FD, kD) => ({
+        input: DD,
+        inputAmount: kD,
+        output: JD,
+        outputAmount: FD
+      }),
+      LD = {
+        Condenser: {
+          kind: "Condenser",
+          opMs: 2e3,
+          inputSlot: null,
+          fuelSlot: null,
+          outputSlots: [],
+          recipes: [],
+          powerPerOp: 60,
+          fluidMade: 12,
+          couplable: !0,
+          couplerSlot: 0
         },
-        apiReference: {
-          tabStep: "docsApiReferenceTab",
-          tabText: "codeEditor:tutorialApiReferenceTab",
-          pageStep: "docsApiReference",
-          pageText: "codeEditor:tutorialApiReference"
+        Centrifuge: {
+          kind: "Centrifuge",
+          opMs: 12e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [1, 2, 3],
+          recipes: [BD("Uranium Grit", "Uranium Pellet", 1, 12), BD("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          powerPerOp: 600,
+          waterPerOp: 24
         },
-        callbacks: {
-          tabStep: "docsCallbacksTab",
-          tabText: "codeEditor:tutorialCallbacksTab",
-          pageStep: "docsCallbacks",
-          pageText: "codeEditor:tutorialCallbacks"
+        Synthesizer: {
+          kind: "Synthesizer",
+          opMs: 6e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [1, 2, 3],
+          recipes: [],
+          powerPerOp: 120,
+          waterPerOp: 12,
+          synth: !0
+        },
+        "Coolant Mixer": {
+          kind: "Coolant Mixer",
+          opMs: 12e3,
+          inputSlot: 0,
+          fuelSlot: null,
+          outputSlots: [],
+          recipes: [BD("Biomass", "", 0, 1)],
+          powerPerOp: 720,
+          waterPerOp: 144,
+          cryoMade: jD,
+          couplable: !0,
+          couplerSlot: 1
         }
-      },
-      Sp = (0, Zp.memo)((function(pp) {
-        var op, gp, Op, lp, bp, Sp, Rp;
+      };
+
+    function SD(DD, JD) {
+      return 1e3 * (null !== JD && void 0 !== JD ? JD : 0) / DD.opMs
+    }
+
+    function fD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const FD = SD(LD["Coolant Mixer"], jD) * JD;
+      return DD <= 0 ? 0 : Math.ceil(DD / FD - 1e-9)
+    }
+    const nD = "baf2Water",
+      qD = "baf2WaterRequest"
+  },
+  45618: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => ND,
+      c: () => aD
+    });
+    var kD = FD(12684),
+      sD = FD(12723);
+    const UD = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1],
+      [0, 1, 0],
+      [0, -1, 0]
+    ];
+    var xD = FD(12730),
+      dD = FD(45434),
+      uD = FD(12728);
+    const pD = {
+      1: [0, -1],
+      2: [-1, 0],
+      3: [0, 1],
+      4: [1, 0]
+    };
+
+    function zD(DD) {
+      let [JD, FD] = DD;
+      return [-FD, JD]
+    }
+
+    function jD(DD, JD) {
+      return DD[0] === JD[0] && DD[1] === JD[1]
+    }
+
+    function tD(DD, JD) {
+      return DD[0] * JD[0] + DD[1] * JD[1] === 0
+    }
+    const eD = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+    var yD = FD(12753);
+
+    function hD(DD, JD, FD, kD, sD) {
+      return JD < yD.m || JD >= yD.m + yD.n || Math.floor(DD / yD.s) === Math.floor(kD / yD.s) && Math.floor(FD / yD.s) === Math.floor(sD / yD.s)
+    }
+    const rD = "Splitter",
+      GD = "Sorting Gate",
+      BD = new Set(yD.I),
+      LD = new Set([...yD.I, "Belt Loader", "Fast Loader", GD]),
+      SD = new Set(yD.o),
+      fD = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 0, 1],
+        [0, 0, -1],
+        [0, 1, 0],
+        [0, -1, 0]
+      ];
+
+    function nD(DD) {
+      var JD, FD;
+      return null !== (JD = null === (FD = kD.h[DD]) || void 0 === FD ? void 0 : FD.meta.rootName) && void 0 !== JD ? JD : ""
+    }
+
+    function qD(DD) {
+      return nD(DD) === yD.f && (0, yD.P)(kD.h[DD].name)
+    }
+    var ID = FD(12726),
+      cD = FD(12736);
+    const CD = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function ZD(DD) {
+      var JD, FD;
+      const sD = null === (JD = kD.h[DD]) || void 0 === JD ? void 0 : JD.meta;
+      return (null === sD || void 0 === sD ? void 0 : sD.rootName) !== cD.m ? null : {
+        rot: null !== (FD = sD.rot) && void 0 !== FD ? FD : 1,
+        half: (0, cD.d)(sD.rootName, sD.metaStr)
+      }
+    }
+
+    function VD(DD, JD, FD, kD) {
+      return ZD(DD(JD, FD, kD))
+    }
+
+    function bD(DD, JD) {
+      return null !== JD ? (0, cD.c)(cD.m, DD, JD) : 1 === DD ? cD.m : `${cD.m}|meta|rot${DD}`
+    }
+
+    function TD(DD, JD, FD, kD, sD) {
+      let {
+        rot: UD,
+        half: xD
+      } = sD;
+      const [dD, uD] = (0, cD.j)(UD, xD), pD = VD(DD, JD + dD, FD, kD + uD);
+      return null !== pD && pD.rot === UD && pD.half === cD.n[xD]
+    }
+    var iD = FD(12793);
+    var mD = FD(45623),
+      KD = FD(12740);
+
+    function ED(DD) {
+      const JD = kD.h[DD];
+      if (void 0 === JD || 0 === DD) return null;
+      const {
+        rootName: FD,
+        rot: sD,
+        open: UD,
+        metaStr: xD
+      } = JD.meta;
+      return "door" !== kD.h[FD].model || FD.startsWith("_") || null === sD || null === UD ? null : {
+        root: FD,
+        rot: sD,
+        open: UD,
+        hingeRight: (0, KD.e)(xD)
+      }
+    }
+
+    function YD(DD) {
+      let {
+        root: JD,
+        rot: FD,
+        open: sD,
+        hingeRight: UD
+      } = DD;
+      return UD ? (0, kD.i)((0, KD.f)(JD, FD, sD)) : 1 !== FD || sD ? (0, kD.i)(`${JD}|meta|rot${FD}|${sD?"open":"closed"}`) : (0, kD.i)(JD)
+    }
+    const MD = [new class {
+      constructor() {
+        this.reshapeOffsets = eD
+      }
+      handles(DD) {
+        var JD;
+        return "Stairs" === (null === (JD = kD.h[DD]) || void 0 === JD ? void 0 : JD.model)
+      }
+      affects(DD) {
+        return this.handles(DD)
+      }
+      shape(DD, JD, FD, sD, UD) {
+        const xD = this.stairsOf(UD),
+          dD = this.cornerAt(DD, JD, FD, sD, xD),
+          pD = xD.half === uD.c.top ? "top" : "bot";
+        return (0, kD.i)(`${kD.h[UD].meta.rootName}|meta|rot${xD.rot}|${pD}${null===dD?"":`|${dD}`}`)
+      }
+      stairsOf(DD) {
+        const {
+          rot: JD,
+          halfblockPlacement: FD
+        } = kD.h[DD].meta;
+        return {
+          rot: JD,
+          half: FD
+        }
+      }
+      stairsAt(DD, JD, FD, kD) {
+        const sD = DD(JD, FD, kD);
+        return this.handles(sD) ? this.stairsOf(sD) : null
+      }
+      cornerAt(DD, JD, FD, kD, sD) {
         let {
-          popOutDocs: Fp,
-          hideDocs: Ap,
-          tutorialEnabled: yp
-        } = pp;
-        const [sp, Jp] = (0, Zp.useState)(Tp.b[0].id), Lp = (0, Zp.useRef)(null), kp = (0, Zp.useRef)(null), [Mp, np] = (0, Zp.useState)(""), [Xp, mp] = (0, Zp.useState)(0), [Wp, cp] = (0, Zp.useState)(null), [Gp, wp] = (0, Zp.useState)(!1), [Pp, Hp] = (0, Zp.useState)(160), Yp = (0, Zp.useRef)(!1), xp = (0, Zp.useRef)(null), Qp = (0, dp.i)("docsOverview"), [Ep, hp] = (0, Zp.useState)(0), tp = Object.values(vp).some((pp => (null === pp || void 0 === pp ? void 0 : pp.tabStep) === Qp));
-        (0, Zp.useEffect)((() => {
-          tp && Mp.length > 0 && (np(""), hp((pp => pp + 1)))
-        }), [tp, Mp]);
-        const ep = Mp.length > 0,
-          fp = (0, Zp.useMemo)((() => function(pp) {
-            if (!pp) return [];
-            const op = pp.toLowerCase(),
-              gp = [];
-            for (const Zp of Tp.b) {
-              const pp = Zp.content.toLowerCase();
-              let Tp = 0,
-                zp = -1,
-                Op = 0,
-                Dp = pp.indexOf(op, Op);
-              for (; - 1 !== Dp;) - 1 === zp && (zp = Dp), Tp++, Op = Dp + op.length, Dp = pp.indexOf(op, Op);
-              if (0 === Tp) continue;
-              const ap = Math.max(0, zp - 40),
-                Bp = Math.min(Zp.content.length, zp + op.length + 40),
-                Ip = (ap > 0 ? "..." : "") + Zp.content.slice(ap, Bp).replace(/\n/g, " ") + (Bp < Zp.content.length ? "..." : "");
-              gp.push({
-                doc: Zp,
-                matchCount: Tp,
-                snippet: Ip
-              })
-            }
-            return gp.sort(((pp, op) => op.matchCount - pp.matchCount)), gp
-          }(Mp)), [Mp]),
-          Kp = ep ? null !== (op = null !== (gp = null === (Op = fp.find((pp => pp.doc.id === sp))) || void 0 === Op ? void 0 : Op.doc) && void 0 !== gp ? gp : null === (lp = fp[0]) || void 0 === lp ? void 0 : lp.doc) && void 0 !== op ? op : null : null !== (bp = Tp.b.find((pp => pp.id === sp))) && void 0 !== bp ? bp : Tp.b[0],
-          {
-            t: Np
-          } = (0, Bp.D)(),
-          po = Np("codeEditor:copySnippet"),
-          oo = (0, Zp.useMemo)((() => Kp ? function(pp, op, gp, Zp) {
-            let Tp = op;
-            Tp = Tp.replace(/\r\n/g, "\n");
-            const zp = [];
-            Tp = Tp.replace(/```(\w*)\n([\s\S]*?)```/g, ((pp, op, Zp) => {
-              const Tp = zp.length;
-              let Op = qp(Zp);
-              try {
-                Op = Ip.d.highlight(Zp.trimEnd(), {
-                  language: op
-                }).value
-              } catch (Dp) {
-                console.warn("Could not highlight documentation code block", Dp)
-              }
-              return zp.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${op}"><code>${Op}</code></pre>${Cp(gp,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${Tp}\0`
-            })), Tp = Tp.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((op, Zp, Tp) => {
-              const Op = zp.length,
-                Dp = 2 === Zp.length ? Tp.replace(/^ (.*) $/, "$1") : Tp;
-              let ap = qp(Dp);
-              try {
-                "apiReference" !== pp && "callbacks" !== pp || (ap = Ip.d.highlight(Dp.trimEnd().replaceAll("\\|", "|"), {
-                  language: "typescript"
-                }).value)
-              } catch (Bp) {
-                console.warn("Could not highlight documentation snippet", Bp)
-              }
-              return zp.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${ap}</code>${Cp(gp,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${Op}\0`
-            })), Tp = qp(Tp), Tp = Tp.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), Tp = Tp.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), Tp = Tp.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), Tp = Tp.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), Tp = Tp.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), Tp = Tp.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((pp, op, gp) => gp.startsWith("#") ? `<a class="DocsAnchor" data-id="${gp}">${op}</a>` : `<a href="${gp}" target="_blank" rel="noopener noreferrer">${op}</a>`)), Tp = Tp.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((pp, op, gp, Zp) => `<table class="DocsTable"><thead><tr>${op.split("|").slice(1,-1).map((pp=>`<th>${pp.trim()}</th>`)).join("")}</tr></thead><tbody>${Zp.trim().split("\n").map((pp=>`<tr>${pp.split("|").slice(1,-1).map((pp=>`<td>${pp.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), Tp = Tp.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((pp, op) => function(pp, op) {
-              const gp = "*" === op,
-                Zp = [];
-              for (const Dp of pp.split("\n")) {
-                const pp = Dp.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
-                pp && Zp.push({
-                  indent: pp[1].replace(/\t/g, "  ").length,
-                  content: pp[2]
-                })
-              }
-              let Tp = "";
-              const zp = [],
-                Op = gp ? "ol" : "ul";
-              for (const {
-                  indent: Dp,
-                  content: ap
-                }
-                of Zp) {
-                for (; zp.length > 0 && Dp < zp[zp.length - 1];) Tp += `</${Op}></li>`, zp.pop();
-                (0 === zp.length || Dp > zp[zp.length - 1]) && (zp.length > 0 && (Tp = Tp.replace(/<\/li>$/, "")), Tp += `<${Op} class="DocsList">`, zp.push(Dp)), Tp += `<li class="DocsListItem">${ap}</li>`
-              }
-              for (; zp.length > 0;) Tp += `</${Op}>`, zp.pop(), zp.length > 0 && (Tp += "</li>");
-              return Tp
-            }(pp, op))), Tp = Tp.replace(/\n{2,}/g, "\n<br/>\n");
-            for (let Op = 0; Op < zp.length; Op++) Tp = Tp.replace(`\0PLACEHOLDER_${Op}\0`, zp[Op]);
-            if (Zp) {
-              const pp = qp(Zp).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-                op = new RegExp(pp, "gi");
-              Tp = Tp.replace(/([^<>]+)(?=<|$)/g, (pp => pp.replace(op, (pp => `<mark class="DocsHighlight">${pp}</mark>`))))
-            }
-            return Tp
-          }(Kp.id, Kp.content, po, ep ? Mp : void 0) : ""), [Kp, po, ep, Mp]);
-        (0, Zp.useEffect)((() => {
-          const pp = kp.current;
-          if (!pp) return;
-          const op = pp => {
-            var op, gp, Zp, Tp, zp;
-            const Op = null === (op = (gp = pp.target).closest) || void 0 === op ? void 0 : op.call(gp, ".DocsCopyButton");
-            if (!Op) return;
-            pp.preventDefault(), pp.stopPropagation();
-            const Dp = null !== (Zp = null === (Tp = Op.parentElement) || void 0 === Tp || null === (zp = Tp.querySelector("code")) || void 0 === zp ? void 0 : zp.textContent) && void 0 !== Zp ? Zp : "";
-            navigator.clipboard.writeText(Dp.trimEnd()).then((() => {
-              Op.classList.add("Copied"), setTimeout((() => {
-                Op.classList.remove("Copied")
-              }), 1500)
-            })).catch((pp => {
-              console.warn("Could not copy documentation code", pp)
+          rot: UD,
+          half: xD
+        } = sD;
+        const dD = pD[UD],
+          uD = sD => {
+            let [dD, uD] = sD;
+            const pD = this.stairsAt(DD, JD + dD, FD, kD + uD);
+            return null !== pD && pD.rot === UD && pD.half === xD
+          },
+          eD = this.stairsAt(DD, JD + dD[0], FD, kD + dD[1]);
+        if (null !== eD && eD.half === xD) {
+          const DD = pD[eD.rot];
+          if (tD(dD, DD) && !uD([-DD[0], -DD[1]])) return jD(DD, zD(dD)) ? "outerLeft" : "outerRight"
+        }
+        const yD = this.stairsAt(DD, JD - dD[0], FD, kD - dD[1]);
+        if (null !== yD && yD.half === xD) {
+          const DD = pD[yD.rot];
+          if (tD(dD, DD) && !uD(DD)) return jD(DD, zD(dD)) ? "innerLeft" : "innerRight"
+        }
+        return null
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = UD, this.rootIds = new Set(sD.i.map((DD => (0, kD.i)(DD))))
+      }
+      handles(DD) {
+        var JD;
+        const FD = null === (JD = kD.h[DD]) || void 0 === JD ? void 0 : JD.meta;
+        return void 0 !== FD && this.rootIds.has(FD.rootId)
+      }
+      affects(DD) {
+        return this.handles(DD)
+      }
+      placedBy(DD) {
+        return kD.h[DD].meta.rootName === sD.o ? null : sD.o
+      }
+      shape(DD, JD, FD, UD, xD) {
+        const {
+          rootId: dD,
+          rootName: uD,
+          rot: pD
+        } = kD.h[xD].meta;
+        let zD = 0;
+        return sD.u[pD].forEach(((sD, xD) => {
+          var uD;
+          let [jD, tD, eD] = sD;
+          const yD = null === (uD = kD.h[DD(JD + jD, FD + tD, UD + eD)]) || void 0 === uD ? void 0 : uD.meta;
+          (null === yD || void 0 === yD ? void 0 : yD.rootId) === dD && yD.rot === pD && (zD |= 1 << xD)
+        })), (0, kD.i)((0, sD.e)(uD, pD, zD))
+      }
+    }, ...xD.c.map((DD => new dD.b(DD))), new class {
+      constructor() {
+        this.reshapeOffsets = fD
+      }
+      handles(DD) {
+        const JD = nD(DD);
+        return BD.has(JD) || JD === yD.f
+      }
+      affects(DD) {
+        const JD = nD(DD);
+        return LD.has(JD) || SD.has(JD) || JD === rD || JD === yD.f || void 0 !== yD.d[JD]
+      }
+      shape(DD, JD, FD, sD, UD, xD) {
+        const {
+          rootName: dD,
+          rot: uD
+        } = kD.h[UD].meta;
+        return dD === yD.f ? xD ? UD : function(DD, JD, FD, sD, UD) {
+          const [xD, dD] = yD.e[UD - 1];
+          for (let uD = 1; uD <= yD.E; uD++) {
+            const [pD, zD] = [JD - xD * uD, sD - dD * uD], jD = DD(pD, FD, zD);
+            if (nD(jD) === yD.f && kD.h[jD].meta.rot === UD && hD(JD, FD, sD, pD, zD)) return (0, kD.i)((0, yD.V)(UD, !qD(jD)))
+          }
+          return (0, kD.i)((0, yD.V)(UD, !1))
+        }(DD, JD, FD, sD, uD) : (0, kD.i)((0, yD.J)(dD, uD, function(DD, JD, FD, sD, UD) {
+          const [xD, dD] = yD.e[UD - 1], uD = (UD, xD) => function(DD, JD, FD) {
+            var sD;
+            const UD = null === (sD = kD.h[DD]) || void 0 === sD ? void 0 : sD.meta;
+            if (!UD) return !1;
+            const xD = UD.rootName,
+              dD = LD.has(xD) || qD(DD);
+            if (!dD && !SD.has(xD) && xD !== rD) return !1;
+            const [uD, pD] = yD.e[UD.rot - 1];
+            if (dD && uD === -JD && pD === -FD) return !0;
+            if (SD.has(xD)) return uD === JD && pD === FD;
+            const zD = kD.h[DD].name;
+            return (xD === rD ? (0, yD.T)(zD, uD, pD) : xD === GD ? [(0, yD.K)(zD, uD, pD)] : []).some((DD => {
+              let [kD, sD] = DD;
+              return kD === -JD && sD === -FD
             }))
-          };
-          return pp.addEventListener("click", op, !0), () => {
-            pp.removeEventListener("click", op, !0)
-          }
-        }), []);
-        const [go, Zo] = (0, Zp.useState)(0);
-        (0, Zp.useEffect)((() => {
-          if (!ep || !kp.current) return void Zo(0);
-          const pp = kp.current.querySelectorAll(".DocsHighlight").length;
-          Zo(pp)
-        }), [ep, oo]), (0, Zp.useEffect)((() => {
-          if (null === Wp || !kp.current) return;
-          cp(null);
-          const pp = kp.current.querySelectorAll(".DocsHighlight");
-          if (0 === pp.length) return;
-          const op = Math.min(Wp, pp.length - 1);
-          mp(op), pp.forEach((pp => {
-            pp.classList.remove("DocsHighlightActive")
-          })), pp[op].classList.add("DocsHighlightActive"), pp[op].scrollIntoView({
-            block: "center",
-            behavior: "smooth"
-          })
-        }), [Wp, oo]);
-        const To = (0, Zp.useCallback)((pp => {
-            if (!kp.current) return;
-            const op = kp.current.querySelectorAll(".DocsHighlight");
-            if (0 === op.length) return;
-            const gp = (Xp + pp + op.length) % op.length;
-            mp(gp), cp(gp)
-          }), [Xp]),
-          zo = (0, Zp.useCallback)((pp => {
-            var op;
-            const gp = null === (op = vp[pp]) || void 0 === op ? void 0 : op.tabStep;
-            gp && gp === Qp && (0, Vp.e)(gp), pp !== sp ? (wp(!0), Jp(pp), mp(0), kp.current && (kp.current.scrollTop = 0), ep && cp(0)) : wp(!Gp)
-          }), [ep, sp, Gp, Qp]),
-          Oo = (0, Zp.useCallback)((pp => {
-            var op;
-            const gp = Array.from((null === (op = kp.current) || void 0 === op ? void 0 : op.querySelectorAll(".DocsH2, .DocsH3")) || []).find((op => {
-              var gp;
-              return null === (gp = op.textContent) || void 0 === gp ? void 0 : gp.includes(pp)
-            }));
-            gp && gp.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }), [kp]),
-          Do = (0, Zp.useCallback)((pp => {
-            var op, gp;
-            const Zp = null !== (op = null === (gp = Lp.current) || void 0 === gp ? void 0 : gp.clientWidth) && void 0 !== op ? op : window.innerWidth,
-              Tp = Math.max(120, Zp - 200);
-            return Math.min(Math.max(pp, 120), Tp)
-          }), []),
-          ao = (0, Zp.useCallback)((() => {
-            var pp;
-            Yp.current && (Yp.current = !1, null === (pp = Lp.current) || void 0 === pp || pp.classList.remove("DocsSidebarResizing"))
-          }), []),
-          Bo = (0, Zp.useCallback)((pp => {
-            var op;
-            pp.preventDefault(), Yp.current = !0, null === (op = Lp.current) || void 0 === op || op.classList.add("DocsSidebarResizing")
-          }), []);
-        (0, Zp.useEffect)((() => {
-          const pp = Lp.current,
-            op = pp => {
-              if (!Yp.current || !Lp.current) return;
-              const op = Lp.current.getBoundingClientRect().left;
-              Hp(Do(pp.clientX - op))
-            };
-          return window.addEventListener("mousemove", op), window.addEventListener("mouseup", ao), () => {
-            window.removeEventListener("mousemove", op), window.removeEventListener("mouseup", ao), null === pp || void 0 === pp || pp.classList.remove("DocsSidebarResizing")
-          }
-        }), [Do, ao]);
-        const Io = (0, Zp.useCallback)((pp => {
-          if (pp) {
-            const [op, gp] = pp.slice(1).split("-");
-            gp && (xp.current = {
-              docId: op,
-              subsection: gp
-            }), op && zo(op)
-          }
-        }), [zo]);
-        (0, Zp.useEffect)((() => {
-          const pp = xp.current;
-          pp && sp === pp.docId && (setTimeout((() => {
-            Oo(pp.subsection)
-          }), 0), xp.current = null)
-        })), (0, Zp.useEffect)((() => {
-          if (!kp.current) return;
-          kp.current.querySelectorAll("a.DocsAnchor").forEach((pp => {
-            pp.addEventListener("click", (op => {
-              op.preventDefault(), Io(pp.dataset.id)
-            }))
-          }))
-        }), [sp, Io]);
-        const bo = Object.values(vp).find((pp => (null === pp || void 0 === pp ? void 0 : pp.pageStep) === Qp));
-        return (0, jp.jsx)(dp.h, {
-          tutorial: "docsOverview",
-          step: null !== (Sp = null === bo || void 0 === bo ? void 0 : bo.pageStep) && void 0 !== Sp ? Sp : "docsPanel",
-          text: Np(null !== (Rp = null === bo || void 0 === bo ? void 0 : bo.pageText) && void 0 !== Rp ? Rp : "codeEditor:tutorialDocsPanel"),
-          enabled: yp,
-          placement: "left",
-          onPrevious: bo ? void 0 : Ap,
-          children: (0, jp.jsxs)("div", {
-            className: "DocsPanel",
-            ref: Lp,
-            children: [(0, jp.jsx)("div", {
-              className: "DocsPanelHeader",
-              "data-panel-drag": !0,
-              children: (0, jp.jsx)("span", {
-                className: "DocsPanelTitle",
-                children: Np("general:docs")
-              })
-            }), (0, jp.jsxs)("div", {
-              className: "DocsPanelBody",
-              children: [(0, jp.jsxs)("div", {
-                className: "DocsSidebar",
-                style: {
-                  width: Pp,
-                  minWidth: Pp,
-                  maxWidth: Pp
-                },
-                children: [(0, jp.jsx)(zp.b, {
-                  className: "DocsSearch",
-                  placeholderText: "\ud83d\udd0e Search docs...",
-                  onValueChange: pp => {
-                    np(pp), mp(0), cp(0)
-                  }
-                }, Ep), (0, jp.jsx)("div", {
-                  className: "DocsNavList",
-                  children: ep ? fp.map((pp => (0, jp.jsxs)("div", {
-                    className: Dp()("DocsNavItem", "SearchResult", {
-                      Active: pp.doc.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id)
-                    }),
-                    "data-pad-focusable": !0,
-                    onClick: () => {
-                      zo(pp.doc.id)
-                    },
-                    children: [(0, jp.jsxs)("div", {
-                      className: "SearchResultTitle",
-                      children: [pp.doc.title, (0, jp.jsx)("span", {
-                        className: "SearchResultCount",
-                        children: pp.matchCount
-                      })]
-                    }), (0, jp.jsx)("div", {
-                      className: "SearchResultSnippet",
-                      children: ip(pp.snippet, Mp)
-                    })]
-                  }, pp.doc.id))) : Tp.b.map((pp => {
-                    const op = (0, jp.jsxs)("div", {
-                        className: Dp()("DocsNavItem", {
-                          Active: pp.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id)
-                        }),
-                        "data-pad-focusable": !0,
-                        onClick: () => {
-                          zo(pp.id)
-                        },
-                        children: [(0, jp.jsx)("span", {
-                          className: "DocsNavItemTitle",
-                          children: pp.title
-                        }), pp.subsections && pp.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id) && Gp && (0, jp.jsx)("span", {
-                          className: "DocsNavItemSubsectionArrow",
-                          children: (0, jp.jsx)(Up.e, {
-                            name: "angle-down"
-                          })
-                        }), pp.subsections && (pp.id !== (null === Kp || void 0 === Kp ? void 0 : Kp.id) || !Gp) && (0, jp.jsx)("span", {
-                          className: "DocsNavItemSubsectionArrow",
-                          children: (0, jp.jsx)(Up.e, {
-                            name: "angle-up"
-                          })
-                        })]
-                      }),
-                      gp = vp[pp.id];
-                    return (0, jp.jsxs)(Zp.Fragment, {
-                      children: [gp && (0, jp.jsx)(dp.h, {
-                        tutorial: "docsOverview",
-                        step: gp.tabStep,
-                        text: Np(gp.tabText),
-                        enabled: yp,
-                        placement: "left",
-                        waitForClick: !0,
-                        children: op
-                      }), !gp && op, Gp && pp.subsections && pp.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id) && pp.subsections.map((pp => (0, jp.jsx)("div", {
-                        className: "DocsNavItem DocsSubsection",
-                        "data-pad-focusable": !0,
-                        onClick: () => {
-                          Oo(pp)
-                        },
-                        children: pp
-                      }, pp)))]
-                    }, pp.id)
-                  }))
-                }), (0, jp.jsx)("div", {
-                  className: "DocsSidebarButtonContainer",
-                  children: (0, jp.jsx)(rp.d, {
-                    tooltipInner: Np("codeEditor:popOutDocsTooltip"),
-                    placement: "top",
-                    children: (0, jp.jsx)(ap.d, {
-                      className: "DocsSidebarButton",
-                      onClick: Fp,
-                      children: Np("codeEditor:popOutDocs")
-                    })
-                  })
-                })]
-              }), (0, jp.jsx)("div", {
-                className: "DocsSidebarResizeHandle",
-                onMouseDown: Bo
-              }), (0, jp.jsxs)("div", {
-                className: "DocsContentWrapper",
-                children: [ep && go > 0 && (0, jp.jsxs)("div", {
-                  className: "DocsMatchNav",
-                  children: [(0, jp.jsxs)("span", {
-                    className: "DocsMatchNavLabel",
-                    children: [Xp + 1, " / ", go]
-                  }), (0, jp.jsx)("button", {
-                    className: "DocsMatchNavButton",
-                    onClick: () => {
-                      To(-1)
-                    },
-                    children: "\u25b2"
-                  }), (0, jp.jsx)("button", {
-                    className: "DocsMatchNavButton",
-                    onClick: () => {
-                      To(1)
-                    },
-                    children: "\u25bc"
-                  })]
-                }), (0, jp.jsx)("div", {
-                  className: "DocsContent",
-                  ref: kp,
-                  dangerouslySetInnerHTML: {
-                    __html: oo
-                  }
-                })]
-              })]
-            })]
-          })
+          }(DD(JD + UD, FD, sD + xD), UD, xD), pD = DD(JD - xD, FD, sD - dD), zD = nD(pD) === rD && kD.h[pD].meta.rot === UD, jD = 1 === yD.d[nD(DD(JD, FD - 1, sD))] || -1 === yD.d[nD(DD(JD, FD + 1, sD))];
+          if (jD || zD || uD(-xD, -dD)) return null;
+          const tD = uD(-dD, xD),
+            eD = uD(dD, -xD);
+          if (tD === eD) return null;
+          return tD ? "turnLeft" : "turnRight"
+        }(DD, JD, FD, sD, uD)))
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = CD, this.rootId = (0, kD.i)(cD.m)
+      }
+      handles(DD) {
+        var JD;
+        return (null === (JD = kD.h[DD]) || void 0 === JD ? void 0 : JD.meta.rootId) === this.rootId
+      }
+      affects(DD) {
+        return this.handles(DD)
+      }
+      shape(DD, JD, FD, sD, UD, xD, dD) {
+        const uD = ZD(UD);
+        return xD ? (0, kD.i)(bD(uD.rot, this.reshapedHalf(DD, JD, FD, sD, uD))) : (0, kD.i)(bD(uD.rot, dD ? null : this.placedHalf(DD, JD, FD, sD, uD.rot)))
+      }
+      placedHalf(DD, JD, FD, kD, sD) {
+        const [UD, xD] = ID.c[sD];
+        for (const [dD, uD] of [
+            ["right", 1],
+            ["left", -1]
+          ]) {
+          const pD = JD + uD * UD,
+            zD = kD + uD * xD,
+            jD = VD(DD, pD, FD, zD);
+          if (null !== jD && jD.rot === sD && (null === jD.half || !TD(DD, pD, FD, zD, jD))) return dD
+        }
+        return null
+      }
+      reshapedHalf(DD, JD, FD, kD, sD) {
+        if (null !== sD.half && TD(DD, JD, FD, kD, sD)) return sD.half;
+        for (const UD of ["right", "left"]) {
+          const [xD, dD] = (0, cD.j)(sD.rot, UD), uD = VD(DD, JD + xD, FD, kD + dD);
+          if (null !== uD && uD.rot === sD.rot && uD.half === cD.n[UD]) return UD
+        }
+        return null
+      }
+    }, new class {
+      constructor() {
+        this.reshapeOffsets = []
+      }
+      handles(DD) {
+        var JD;
+        const FD = null === (JD = kD.h[DD]) || void 0 === JD ? void 0 : JD.meta;
+        return void 0 !== FD && (0, iD.f)(FD.rootName, kD.h)
+      }
+      affects() {
+        return !1
+      }
+      shape(DD, JD, FD, sD, UD, xD, dD) {
+        if (xD) return UD;
+        const {
+          rootId: uD,
+          rootName: pD
+        } = kD.h[UD].meta;
+        return dD ? (0, kD.i)((0, iD.i)(pD)) : uD
+      }
+    }, new mD.b, new class {
+      constructor() {
+        this.reshapeOffsets = []
+      }
+      handles(DD) {
+        return null !== ED(DD)
+      }
+      affects() {
+        return !1
+      }
+      shape(DD, JD, FD, kD, sD, UD, xD) {
+        const dD = ED(sD);
+        if (UD || null === dD) return sD;
+        const [uD, pD] = ID.c[dD.rot], zD = ED(DD(JD + uD, FD, kD + pD)), jD = !xD && null !== zD && zD.root === dD.root && zD.rot === dD.rot && !zD.hingeRight;
+        return YD({
+          ...dD,
+          hingeRight: jD
         })
+      }
+    }];
+
+    function ND(DD, JD, FD, kD, sD) {
+      let UD = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        xD = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const dD of MD)
+        if (dD.handles(sD)) return dD.shape(DD, JD, FD, kD, sD, UD, xD);
+      return sD
+    }
+
+    function aD(DD) {
+      for (const kD of MD) {
+        var JD, FD;
+        if (kD.handles(DD)) return null !== (JD = null === (FD = kD.placedBy) || void 0 === FD ? void 0 : FD.call(kD, DD)) && void 0 !== JD ? JD : null
+      }
+      return null
+    }
+  },
+  45623: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => cD,
+      c: () => SD,
+      e: () => LD
+    });
+    var kD = FD(12684),
+      sD = FD(12711),
+      UD = FD(12762),
+      xD = FD(45631),
+      dD = FD(12753);
+    const uD = (0, xD.L)("pipe"),
+      pD = (0, xD.L)("tank"),
+      zD = (0, xD.L)("port"),
+      jD = "Reactor Port";
+
+    function tD(DD, JD, FD) {
+      const kD = new Set([UD.d, UD.b, jD, ...JD, ...FD, ...DD ? [xD.m] : []]);
+      return {
+        makers: new Set(JD),
+        roots: kD
+      }
+    }
+    const eD = {
+        water: tD(!0, ["Condenser"], ["Centrifuge", "Synthesizer", xD.b]),
+        cryo: tD(!1, [xD.b], [])
+      },
+      yD = new Set([...eD.water.roots, ...eD.cryo.roots]),
+      hD = {
+        nx: [-1, 0, 0],
+        ny: [0, -1, 0],
+        nz: [0, 0, -1],
+        px: [1, 0, 0],
+        py: [0, 1, 0],
+        pz: [0, 0, 1]
+      },
+      rD = sD.g.map((DD => hD[DD])),
+      GD = rD.map((DD => {
+        let [JD, FD, kD] = DD;
+        return xD.w.findIndex((DD => {
+          let [sD, UD, xD] = DD;
+          return sD === JD && UD === FD && xD === kD
+        }))
+      }));
+
+    function BD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const FD = kD.h[DD],
+        sD = null === FD || void 0 === FD ? void 0 : FD.meta.rootName,
+        tD = eD[JD];
+      if (!sD || !tD.roots.has(sD)) return null;
+      if ((0, UD.i)(sD)) return (0, xD.I)(FD.name) === JD ? uD : null;
+      if (sD === xD.m) return pD;
+      if (sD === jD) return FD.name.endsWith("|Water") ? zD : null;
+      const [yD, hD] = dD.e[(FD.meta.rot || 1) - 1];
+      return (0, xD.L)(tD.makers.has(sD) ? "maker" : "user", [-yD, 0, -hD])
+    }
+
+    function LD(DD, JD, FD, sD) {
+      let UD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+      const {
+        makers: dD
+      } = eD[UD];
+      return rD.some(((pD, zD) => {
+        var jD, tD;
+        let [eD, yD, hD] = pD;
+        const rD = DD(JD + eD, FD + yD, sD + hD),
+          LD = BD(rD, UD);
+        return null !== LD && dD.has(null !== (jD = null === (tD = kD.h[rD]) || void 0 === tD ? void 0 : tD.meta.rootName) && void 0 !== jD ? jD : "") && !(0, xD.O)(uD, LD, GD[zD])
       }))
+    }
+
+    function SD(DD) {
+      const JD = kD.h[DD];
+      return JD ? (0, xD.I)(JD.name) : null
+    }
+    let fD = null;
+
+    function nD(DD) {
+      if (!fD) {
+        fD = new Map;
+        for (const DD of ["water", "cryo"])
+          for (let JD = 0; JD < 64; JD++)
+            for (const FD of [!1, !0]) fD.set((0, UD.l)(DD, JD, FD), {
+              st: DD,
+              mask: JD,
+              full: FD
+            })
+      }
+      return fD.get(DD)
+    }
+    const qD = new Map(Array.from({
+      length: UD.h + 1
+    }, ((DD, JD) => [(0, UD.n)(JD), JD])));
+
+    function ID(DD, JD, FD, sD, UD, xD) {
+      return rD.some(((dD, uD) => {
+        var pD, zD, jD;
+        let [tD, eD, yD] = dD;
+        if (0 === (xD >> uD & 1)) return !1;
+        const hD = null !== (pD = null === (zD = kD.h[DD(JD + tD, FD + eD, sD + yD)]) || void 0 === zD ? void 0 : zD.name) && void 0 !== pD ? pD : "",
+          rD = nD(hD);
+        return rD ? rD.st === UD && rD.full : (null !== (jD = function(DD) {
+          var JD;
+          return null !== (JD = qD.get(DD)) && void 0 !== JD ? JD : null
+        }(hD)) && void 0 !== jD ? jD : 0) > 0
+      }))
+    }
+    class cD {
+      constructor() {
+        this.reshapeOffsets = rD
+      }
+      handles(DD) {
+        return null !== SD(DD)
+      }
+      affects(DD) {
+        var JD, FD;
+        return yD.has(null !== (JD = null === (FD = kD.h[DD]) || void 0 === FD ? void 0 : FD.meta.rootName) && void 0 !== JD ? JD : "")
+      }
+      placedBy(DD) {
+        var JD;
+        return (null === (JD = kD.h[DD]) || void 0 === JD ? void 0 : JD.meta.rootName) === UD.b ? UD.d : null
+      }
+      shape(DD, JD, FD, sD, dD, pD) {
+        var zD, jD, tD;
+        const eD = null !== (zD = null === (jD = kD.h[dD]) || void 0 === jD ? void 0 : jD.name) && void 0 !== zD ? zD : "",
+          yD = pD || eD !== UD.d ? null !== (tD = (0, xD.I)(eD)) && void 0 !== tD ? tD : "water" : function(DD, JD, FD, kD) {
+            return rD.some(((sD, UD) => {
+              let [dD, pD, zD] = sD;
+              const jD = BD(DD(JD + dD, FD + pD, kD + zD), "cryo");
+              return null !== jD && "port" !== jD.kind && (0, xD.O)(uD, jD, GD[UD])
+            })) ? "cryo" : "water"
+          }(DD, JD, FD, sD),
+          hD = function(DD, JD, FD, kD) {
+            let sD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              UD = 0;
+            return rD.forEach(((dD, pD) => {
+              let [zD, jD, tD] = dD;
+              const eD = BD(DD(JD + zD, FD + jD, kD + tD), sD);
+              eD && (0, xD.O)(uD, eD, GD[pD]) && (UD |= 1 << pD)
+            })), UD
+          }(DD, JD, FD, sD, yD),
+          LD = pD ? function(DD) {
+            var JD;
+            return !0 === (null === (JD = nD(DD)) || void 0 === JD ? void 0 : JD.full)
+          }(eD) : ID(DD, JD, FD, sD, yD, hD);
+        return (0, kD.i)((0, UD.l)(yD, hD, LD))
+      }
+    }
+  },
+  45371: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => kD,
+      g: () => UD
+    });
+    const kD = ["Chest", "Loot Chest", "Moonstone Chest"],
+      sD = [{
+        name: "Workbench",
+        exactMatch: !0
+      }, {
+        name: "Furnace",
+        exactMatch: !0
+      }, {
+        name: "Artisan Bench",
+        exactMatch: !0
+      }, {
+        name: "Potion Table",
+        exactMatch: !0
+      }, {
+        name: "Salvaging Table",
+        exactMatch: !0
+      }, {
+        name: "Enchanting Table",
+        exactMatch: !1
+      }];
+
+    function UD(DD) {
+      return sD.find((JD => JD.exactMatch ? DD === JD.name : DD.includes(JD.name)))
+    }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

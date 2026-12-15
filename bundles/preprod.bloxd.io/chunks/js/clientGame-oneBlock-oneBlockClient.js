@@ -1,377 +1,377 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  38592: (pp, op, gp) => {
-    gp.d(op, {
-      D: () => vp,
-      G: () => bp,
-      I: () => Ap,
-      d: () => rp,
-      e: () => Up,
-      i: () => Cp,
-      j: () => ip,
-      n: () => ap,
-      o: () => Bp,
-      q: () => Ip,
-      u: () => lp,
-      y: () => dp,
-      z: () => Vp
+  39071: (DD, JD, FD) => {
+    FD.d(JD, {
+      C: () => fD,
+      F: () => tD,
+      G: () => cD,
+      d: () => BD,
+      e: () => GD,
+      f: () => hD,
+      h: () => rD,
+      k: () => uD,
+      n: () => pD,
+      q: () => zD,
+      t: () => jD,
+      x: () => LD,
+      z: () => SD
     });
-    var Zp = gp(64),
-      Tp = gp(4870),
-      zp = gp(4344),
-      Op = gp(20),
-      Dp = gp(6386);
-    const ap = 8,
-      Bp = "InGameHeaderContainer",
-      Ip = "TopRightElements",
-      lp = "TopRightAlerts";
+    var kD = FD(66),
+      sD = FD(4812),
+      UD = FD(4261),
+      xD = FD(22),
+      dD = FD(6432);
+    const uD = 8,
+      pD = "InGameHeaderContainer",
+      zD = "TopRightElements",
+      jD = "TopRightAlerts";
 
-    function bp(pp) {
-      const [op] = (0, Tp.c)(), [gp, zp] = (0, Zp.useState)(!1);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const op = document.querySelector(`.${Bp}`),
-          gp = document.querySelector(`.${Ip}`),
-          Zp = () => {
-            const Zp = pp.getBoundingClientRect(),
-              Tp = op ? op.getBoundingClientRect().right : 0,
-              Op = gp ? gp.getBoundingClientRect().left : window.innerWidth,
-              Dp = Zp.left < Tp + ap,
-              Bp = Zp.right > Op - ap;
-            zp(Dp || Bp)
+    function tD(DD) {
+      const [JD] = (0, sD.b)(), [FD, UD] = (0, kD.useState)(!1);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const JD = document.querySelector(`.${pD}`),
+          FD = document.querySelector(`.${zD}`),
+          kD = () => {
+            const kD = DD.getBoundingClientRect(),
+              sD = JD ? JD.getBoundingClientRect().right : 0,
+              xD = FD ? FD.getBoundingClientRect().left : window.innerWidth,
+              dD = kD.left < sD + uD,
+              pD = kD.right > xD - uD;
+            UD(dD || pD)
           };
-        Zp();
-        const Tp = new ResizeObserver(Zp);
-        return Tp.observe(pp), op && Tp.observe(op), gp && Tp.observe(gp), () => {
-          Tp.disconnect()
+        kD();
+        const sD = new ResizeObserver(kD);
+        return sD.observe(DD), JD && sD.observe(JD), FD && sD.observe(FD), () => {
+          sD.disconnect()
         }
-      }), [pp, op]), gp
+      }), [DD, JD]), FD
     }
-    const jp = `.InGameUi .${Bp}`,
-      qp = [jp, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Cp = `.InGameUi .${Ip}`,
-      ip = `${Cp} .${Dp.b}`,
-      Up = "cornerPushed",
-      rp = 1e3;
+    const eD = `.InGameUi .${pD}`,
+      yD = [eD, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      hD = `.InGameUi .${zD}`,
+      rD = `${hD} .${dD.d}`,
+      GD = "cornerPushed",
+      BD = 1e3;
 
-    function dp(pp, op, gp) {
-      for (const Zp of gp) op.includes(Zp) || pp.observe(Zp);
-      for (const Zp of op) gp.includes(Zp) || pp.unobserve(Zp);
-      return gp
-    }
-
-    function Vp(pp, op) {
-      return Sp(pp).some((pp => Rp(pp, op)))
+    function LD(DD, JD, FD) {
+      for (const kD of FD) JD.includes(kD) || DD.observe(kD);
+      for (const kD of JD) FD.includes(kD) || DD.unobserve(kD);
+      return FD
     }
 
-    function vp(pp, op) {
-      return Sp(pp).some((pp => {
-        var gp;
-        return pp.getBoundingClientRect().bottom > op.top && 0 !== (null === (gp = pp.closest(`.${Dp.g}-exit`)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().height) && Rp(pp, op)
+    function SD(DD, JD) {
+      return nD(DD).some((DD => qD(DD, JD)))
+    }
+
+    function fD(DD, JD) {
+      return nD(DD).some((DD => {
+        var FD;
+        return DD.getBoundingClientRect().bottom > JD.top && 0 !== (null === (FD = DD.closest(`.${dD.i}-exit`)) || void 0 === FD ? void 0 : FD.getBoundingClientRect().height) && qD(DD, JD)
       }))
     }
 
-    function Sp(pp) {
-      return Array.from(pp.querySelectorAll(`:scope > .${Dp.g} .NotificationToast`))
+    function nD(DD) {
+      return Array.from(DD.querySelectorAll(`:scope > .${dD.i} .NotificationToast`))
     }
 
-    function Rp(pp, op) {
-      const gp = pp.getBoundingClientRect(),
-        Zp = new DOMMatrixReadOnly(getComputedStyle(pp).transform).m41;
-      return gp.width > 0 && op.left < gp.right - Zp + ap && op.right > gp.left - Zp - ap
+    function qD(DD, JD) {
+      const FD = DD.getBoundingClientRect(),
+        kD = new DOMMatrixReadOnly(getComputedStyle(DD).transform).m41;
+      return FD.width > 0 && JD.left < FD.right - kD + uD && JD.right > FD.left - kD - uD
     }
-    const Fp = {
+    const ID = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function Ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp,
-        gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Dp, Bp] = (0, Zp.useState)(Fp), Ip = (0, Zp.useRef)(null);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const Zp = new ResizeObserver((() => {
-          Sp()
+    function cD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD,
+        FD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        sD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dD, pD] = (0, kD.useState)(ID), zD = (0, kD.useRef)(null);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const kD = new ResizeObserver((() => {
+          nD()
         }));
-        Zp.observe(pp), op && op !== pp && Zp.observe(op);
-        let Dp = [],
-          bp = null;
+        kD.observe(DD), JD && JD !== DD && kD.observe(JD);
+        let dD = [],
+          tD = null;
 
-        function Up(pp, op, gp) {
-          Bp((Zp => Zp.top === pp && Zp.bottom === op && Zp.belowToasts === gp ? Zp : {
-            top: pp,
-            bottom: op,
-            belowToasts: gp
+        function GD(DD, JD, FD) {
+          pD((kD => kD.top === DD && kD.bottom === JD && kD.belowToasts === FD ? kD : {
+            top: DD,
+            bottom: JD,
+            belowToasts: FD
           }))
         }
 
-        function vp(pp) {
-          var gp, Zp;
-          const Tp = null !== (gp = null === op || void 0 === op || null === (Zp = op.offsetParent) || void 0 === Zp ? void 0 : Zp.getBoundingClientRect().top) && void 0 !== gp ? gp : 0;
-          return Math.ceil(pp + ap / 2) - Math.round(Tp)
+        function fD(DD) {
+          var FD, kD;
+          const sD = null !== (FD = null === JD || void 0 === JD || null === (kD = JD.offsetParent) || void 0 === kD ? void 0 : kD.getBoundingClientRect().top) && void 0 !== FD ? FD : 0;
+          return Math.ceil(DD + uD / 2) - Math.round(sD)
         }
 
-        function Sp() {
-          var op;
-          const zp = pp.getBoundingClientRect(),
-            Op = Math.ceil(zp.bottom),
-            Bp = function() {
-              var pp, op;
-              const gp = qp.map((pp => document.querySelector(pp))).filter((pp => null !== pp));
-              bp = Tp ? document.querySelector(ip) : null;
-              const zp = null === (pp = bp) || void 0 === pp ? void 0 : pp.closest(Cp),
-                Op = null === (op = bp) || void 0 === op ? void 0 : op.closest(`.${lp}`);
-              return Dp = dp(Zp, Dp, bp && zp && Op ? [...gp, bp, zp, Op] : gp), gp
+        function nD() {
+          var JD;
+          const UD = DD.getBoundingClientRect(),
+            xD = Math.ceil(UD.bottom),
+            pD = function() {
+              var DD, JD;
+              const FD = yD.map((DD => document.querySelector(DD))).filter((DD => null !== DD));
+              tD = sD ? document.querySelector(rD) : null;
+              const UD = null === (DD = tD) || void 0 === DD ? void 0 : DD.closest(hD),
+                xD = null === (JD = tD) || void 0 === JD ? void 0 : JD.closest(`.${jD}`);
+              return dD = LD(kD, dD, tD && UD && xD ? [...FD, tD, UD, xD] : FD), FD
             }(),
-            Ip = function(pp) {
-              if (!bp) return null;
-              const op = bp.getBoundingClientRect();
-              return op.height <= 0 ? null : Vp(bp, pp) ? vp(op.bottom) : null
-            }(zp),
-            rp = Bp.filter((pp => {
-              const op = pp.getBoundingClientRect();
-              return op.width > 0 && op.height > 0 && zp.left < op.right + ap && zp.right > op.left - ap
+            zD = function(DD) {
+              if (!tD) return null;
+              const JD = tD.getBoundingClientRect();
+              return JD.height <= 0 ? null : SD(tD, DD) ? fD(JD.bottom) : null
+            }(UD),
+            BD = pD.filter((DD => {
+              const JD = DD.getBoundingClientRect();
+              return JD.width > 0 && JD.height > 0 && UD.left < JD.right + uD && UD.right > JD.left - uD
             }));
-          if (0 === rp.length && !gp) return void Up(null, Op, Ip);
-          const Sp = Bp.find((pp => pp.matches(jp)));
-          Up(vp(Math.max(null !== (op = null === Sp || void 0 === Sp ? void 0 : Sp.getBoundingClientRect().bottom) && void 0 !== op ? op : 0, ...rp.map((pp => pp.getBoundingClientRect().bottom)))), Op, Ip)
+          if (0 === BD.length && !FD) return void GD(null, xD, zD);
+          const nD = pD.find((DD => DD.matches(eD)));
+          GD(fD(Math.max(null !== (JD = null === nD || void 0 === nD ? void 0 : nD.getBoundingClientRect().bottom) && void 0 !== JD ? JD : 0, ...BD.map((DD => DD.getBoundingClientRect().bottom)))), xD, zD)
         }
-        Ip.current = Sp;
-        const Rp = setInterval(Sp, rp);
-        Sp(), window.addEventListener("resize", Sp);
-        const Fp = (0, Op.f)(zp.f, Sp);
+        zD.current = nD;
+        const qD = setInterval(nD, BD);
+        nD(), window.addEventListener("resize", nD);
+        const ID = (0, xD.j)(UD.e, nD);
         return () => {
-          Ip.current = null, Zp.disconnect(), clearInterval(Rp), window.removeEventListener("resize", Sp), Fp()
+          zD.current = null, kD.disconnect(), clearInterval(qD), window.removeEventListener("resize", nD), ID()
         }
-      }), [pp, op, gp, Tp]), (0, Zp.useLayoutEffect)((() => {
-        var pp;
-        null === (pp = Ip.current) || void 0 === pp || pp.call(Ip)
-      }), [Dp.top, Dp.belowToasts]), Dp
+      }), [DD, JD, FD, sD]), (0, kD.useLayoutEffect)((() => {
+        var DD;
+        null === (DD = zD.current) || void 0 === DD || DD.call(zD)
+      }), [dD.top, dD.belowToasts]), dD
     }
   },
-  65295: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ap,
-      f: () => Op,
-      j: () => Dp,
-      m: () => Bp,
-      n: () => lp,
-      o: () => bp,
-      r: () => Ip
+  66286: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => uD,
+      h: () => xD,
+      k: () => dD,
+      o: () => pD,
+      r: () => jD,
+      s: () => tD,
+      w: () => zD
     });
-    const Zp = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Tp = [0, 1, 2, 0, 2, 3],
-      zp = [4, 5];
+    const kD = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      sD = [0, 1, 2, 0, 2, 3],
+      UD = [4, 5];
 
-    function Op(pp, op, gp, Zp, Tp) {
-      for (let Op = 0; Op < 6; Op++) zp.includes(Op) === Tp && jp(pp, op, gp, Zp, Op)
+    function xD(DD, JD, FD, kD, sD) {
+      for (let xD = 0; xD < 6; xD++) UD.includes(xD) === sD && eD(DD, JD, FD, kD, xD)
     }
 
-    function Dp(pp, op, gp, Zp) {
-      for (let Tp = 0; Tp < 6; Tp++) jp(pp, op, gp, Zp, Tp)
+    function dD(DD, JD, FD, kD) {
+      for (let sD = 0; sD < 6; sD++) eD(DD, JD, FD, kD, sD)
     }
 
-    function ap(pp, op, gp, Zp, Tp) {
-      for (let zp = 0; zp < 3; zp++) {
-        const [Op, ap] = [(zp + 1) % 3, (zp + 2) % 3];
-        for (const Bp of [-1, 1])
-          for (const Ip of [-1, 1]) {
-            const lp = [gp[0], gp[1], gp[2]];
-            lp[Op] += Bp * Zp[Op] / 2, lp[ap] += Ip * Zp[ap] / 2;
-            const bp = [Tp, Tp, Tp];
-            bp[zp] = Zp[zp] + Tp, Dp(pp, op, lp, bp)
+    function uD(DD, JD, FD, kD, sD) {
+      for (let UD = 0; UD < 3; UD++) {
+        const [xD, uD] = [(UD + 1) % 3, (UD + 2) % 3];
+        for (const pD of [-1, 1])
+          for (const zD of [-1, 1]) {
+            const jD = [FD[0], FD[1], FD[2]];
+            jD[xD] += pD * kD[xD] / 2, jD[uD] += zD * kD[uD] / 2;
+            const tD = [sD, sD, sD];
+            tD[UD] = kD[UD] + sD, dD(DD, JD, jD, tD)
           }
       }
     }
 
-    function Bp(pp, op, gp, zp, Op) {
-      for (let Dp = 0; Dp < 6; Dp++)
-        for (const ap of [0, 1]) {
-          const [Bp, Ip, lp] = [ap + 2, ap + 1, (ap + 3) % 4], bp = pp.length / 3;
-          for (const [op, Tp] of [
-              [ap, Ip],
-              [Bp, Ip],
-              [Bp, lp],
-              [ap, lp]
+    function pD(DD, JD, FD, UD, xD) {
+      for (let dD = 0; dD < 6; dD++)
+        for (const uD of [0, 1]) {
+          const [pD, zD, jD] = [uD + 2, uD + 1, (uD + 3) % 4], tD = DD.length / 3;
+          for (const [JD, sD] of [
+              [uD, zD],
+              [pD, zD],
+              [pD, jD],
+              [uD, jD]
             ])
-            for (let ap = 0; ap < 3; ap++) {
-              const Bp = Zp[3 * (4 * Dp + op) + ap],
-                Ip = Zp[3 * (4 * Dp + Tp) + ap];
-              pp.push((Bp + (Ip - Bp) * Op) * zp / 2 + gp[ap])
+            for (let uD = 0; uD < 3; uD++) {
+              const pD = kD[3 * (4 * dD + JD) + uD],
+                zD = kD[3 * (4 * dD + sD) + uD];
+              DD.push((pD + (zD - pD) * xD) * UD / 2 + FD[uD])
             }
-          for (const pp of Tp) op.push(bp + pp)
+          for (const DD of sD) JD.push(tD + DD)
         }
     }
 
-    function Ip(pp, op, gp) {
-      const Zp = [op[0] - pp[0], op[1] - pp[1], op[2] - pp[2]],
-        Tp = [(pp[0] + op[0]) / 2, (pp[1] + op[1]) / 2, (pp[2] + op[2]) / 2],
-        zp = [];
-      for (let Op = 0; Op < 3; Op++) {
-        const Dp = (Op + 1) % 3,
-          ap = (Op + 2) % 3;
-        for (const Bp of [pp[Dp], op[Dp]])
-          for (const Ip of [pp[ap], op[ap]]) {
-            const pp = [0, 0, 0],
-              op = [gp, gp, gp];
-            pp[Op] = Tp[Op], op[Op] = Zp[Op] + gp, pp[Dp] = Bp, pp[ap] = Ip, zp.push([pp, op])
+    function zD(DD, JD, FD) {
+      const kD = [JD[0] - DD[0], JD[1] - DD[1], JD[2] - DD[2]],
+        sD = [(DD[0] + JD[0]) / 2, (DD[1] + JD[1]) / 2, (DD[2] + JD[2]) / 2],
+        UD = [];
+      for (let xD = 0; xD < 3; xD++) {
+        const dD = (xD + 1) % 3,
+          uD = (xD + 2) % 3;
+        for (const pD of [DD[dD], JD[dD]])
+          for (const zD of [DD[uD], JD[uD]]) {
+            const DD = [0, 0, 0],
+              JD = [FD, FD, FD];
+            DD[xD] = sD[xD], JD[xD] = kD[xD] + FD, DD[dD] = pD, DD[uD] = zD, UD.push([DD, JD])
           }
       }
-      return zp
+      return UD
     }
 
-    function lp(pp, op, gp) {
-      const Zp = op[0][0],
-        Tp = [],
-        zp = [];
-      for (const [Op, ap] of op) Dp(Tp, zp, [Op[0] - Zp[0], Op[1] - Zp[1], Op[2] - Zp[2]], ap);
-      return pp.createGameMesh({
-        positions: Tp,
-        indices: zp
-      }, gp, Zp)
+    function jD(DD, JD, FD) {
+      const kD = JD[0][0],
+        sD = [],
+        UD = [];
+      for (const [xD, uD] of JD) dD(sD, UD, [xD[0] - kD[0], xD[1] - kD[1], xD[2] - kD[2]], uD);
+      return DD.createGameMesh({
+        positions: sD,
+        indices: UD
+      }, FD, kD)
     }
 
-    function bp(pp, op, gp, Zp) {
-      const Tp = [],
-        zp = [];
-      for (const [Op, ap, Bp, Ip, lp, bp] of op) Dp(Tp, zp, [Ip + .5, lp + .5, bp + .5], [Op, ap, Bp]);
-      return pp.createGameMesh({
-        positions: Tp,
-        indices: zp
-      }, gp, Zp)
+    function tD(DD, JD, FD, kD) {
+      const sD = [],
+        UD = [];
+      for (const [xD, uD, pD, zD, jD, tD] of JD) dD(sD, UD, [zD + .5, jD + .5, tD + .5], [xD, uD, pD]);
+      return DD.createGameMesh({
+        positions: sD,
+        indices: UD
+      }, FD, kD)
     }
 
-    function jp(pp, op, gp, zp, Op) {
-      let [Dp, ap, Bp] = gp, [Ip, lp, bp] = zp;
-      const jp = pp.length / 3;
-      for (let Tp = 4 * Op; Tp < 4 * Op + 4; Tp++) pp.push(Zp[3 * Tp] * Ip / 2 + Dp, Zp[3 * Tp + 1] * lp / 2 + ap, Zp[3 * Tp + 2] * bp / 2 + Bp);
-      for (const Zp of Tp) op.push(jp + Zp)
+    function eD(DD, JD, FD, UD, xD) {
+      let [dD, uD, pD] = FD, [zD, jD, tD] = UD;
+      const eD = DD.length / 3;
+      for (let sD = 4 * xD; sD < 4 * xD + 4; sD++) DD.push(kD[3 * sD] * zD / 2 + dD, kD[3 * sD + 1] * jD / 2 + uD, kD[3 * sD + 2] * tD / 2 + pD);
+      for (const kD of sD) JD.push(eD + kD)
     }
   },
-  65799: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => mp
+  66822: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => ED
     });
-    var Zp = gp(64),
-      Tp = gp(4273),
-      zp = gp(65803);
-    const Op = [1, .62, .05],
-      Dp = [.35, .45, .55, .65, .55, .45].map((pp => ({
+    var kD = FD(66),
+      sD = FD(4181),
+      UD = FD(66824);
+    const xD = [1, .62, .05],
+      dD = [.35, .45, .55, .65, .55, .45].map((DD => ({
         size: .85,
-        alpha: pp,
+        alpha: DD,
         crossed: !1
       })));
-    class ap {
-      constructor(pp) {
-        this.api = pp, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new zp.j(pp)
+    class uD {
+      constructor(DD) {
+        this.api = DD, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new UD.k(DD)
       }
-      yl(pp) {
-        this.cells = pp, this.shown = "", 0 === pp.length && this.meshes.dispose()
+      mj(DD) {
+        this.cells = DD, this.shown = "", 0 === DD.length && this.meshes.dispose()
       }
-      afterRender(pp) {
+      afterRender(DD) {
         if (0 === this.cells.length) return;
-        this.pulseMs += pp;
-        const op = Dp[Math.floor(this.pulseMs / 160) % Dp.length],
-          gp = new zp.i,
-          Zp = [];
-        for (let zp = 0; zp < this.cells.length; zp += 3) {
-          const [pp, Tp, Dp] = [this.cells[zp], this.cells[zp + 1], this.cells[zp + 2]];
-          this.api.isBlockInLoadedChunk(pp, Tp, Dp) && 0 === this.api.getBlockId(pp, Tp, Dp) && (gp.add(pp, Tp, Dp, Op, op), Zp.push(pp, Tp, Dp))
+        this.pulseMs += DD;
+        const JD = dD[Math.floor(this.pulseMs / 160) % dD.length],
+          FD = new UD.i,
+          kD = [];
+        for (let UD = 0; UD < this.cells.length; UD += 3) {
+          const [DD, sD, dD] = [this.cells[UD], this.cells[UD + 1], this.cells[UD + 2]];
+          this.api.isBlockInLoadedChunk(DD, sD, dD) && 0 === this.api.getBlockId(DD, sD, dD) && (FD.add(DD, sD, dD, xD, JD), kD.push(DD, sD, dD))
         }
-        const Tp = `${Dp.indexOf(op)}|${Zp.join(",")}`;
-        Tp !== this.shown && (this.shown = Tp, this.meshes.show(gp.toArray()))
+        const sD = `${dD.indexOf(JD)}|${kD.join(",")}`;
+        sD !== this.shown && (this.shown = sD, this.meshes.show(FD.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var Bp = gp(20),
-      Ip = gp(65455);
-    const lp = "obQuestCardChanged",
-      bp = "obBlockPop",
-      jp = "obPhaseParty";
-    class qp {
-      constructor(pp) {
-        this.getOneBlockPos = pp, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var pD = FD(22),
+      zD = FD(66439);
+    const jD = "obQuestCardChanged",
+      tD = "obBlockPop",
+      eD = "obPhaseParty";
+    class yD {
+      constructor(DD) {
+        this.getOneBlockPos = DD, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(pp) {
-        null === this.holdTimeout ? (this.card = pp, Bp.e.Zl(lp, pp, !0), "task" === pp[0] && pp[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(DD) {
+        null === this.holdTimeout ? (this.card = DD, pD.h.zj(jD, DD, !0), "task" === DD[0] && DD[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const pp = this.pending;
-          this.pending = null, null !== pp && this.receiveCard(pp)
-        }), 1e3))) : this.pending = pp
+          const DD = this.pending;
+          this.pending = null, null !== DD && this.receiveCard(DD)
+        }), 1e3))) : this.pending = DD
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(pp) {
-        Bp.e.Zl(bp, pp, !0)
+      receivePop(DD) {
+        pD.h.zj(tD, DD, !0)
       }
-      receiveParty(pp) {
-        Bp.e.Zl(jp, pp, !0)
+      receiveParty(DD) {
+        pD.h.zj(eD, DD, !0)
       }
-      setPointer(pp) {
-        this.pointer = pp
+      setPointer(DD) {
+        this.pointer = DD
       }
-      afterRender(pp) {
-        const op = this.pointer;
-        if (null === op) return;
-        const gp = this.getOneBlockPos(),
-          Zp = null === gp ? null : pp.projectWorldPosToViewport([gp[0] + .5, gp[1] + 1.9, gp[2] + .5]),
-          Tp = null !== Zp && Zp.x >= 0 && Zp.x <= 100 && Zp.y >= 0 && Zp.y <= 100;
-        (0, Ip.d)(op, !Tp), Tp && (0, Ip.c)(op, Math.round(100 * Zp.x) / 100, Math.round(100 * Zp.y) / 100)
+      afterRender(DD) {
+        const JD = this.pointer;
+        if (null === JD) return;
+        const FD = this.getOneBlockPos(),
+          kD = null === FD ? null : DD.projectWorldPosToViewport([FD[0] + .5, FD[1] + 1.9, FD[2] + .5]),
+          sD = null !== kD && kD.x >= 0 && kD.x <= 100 && kD.y >= 0 && kD.y <= 100;
+        (0, zD.g)(JD, !sD), sD && (0, zD.c)(JD, Math.round(100 * kD.x) / 100, Math.round(100 * kD.y) / 100)
       }
     }
-    var Cp = gp(2759),
-      ip = gp(1946),
-      Up = gp(1521),
-      rp = gp(1620);
-    let dp = 1;
+    var hD = FD(2822),
+      rD = FD(1855),
+      GD = FD(1447),
+      BD = FD(1349);
+    let LD = 1;
 
-    function Vp() {
-      const [pp, op] = (0, Zp.useState)([]), [gp, Tp] = (0, Zp.useState)(null);
-      return (0, ip.f)(bp, (() => {
-        const pp = {
-          id: dp++,
+    function SD() {
+      const [DD, JD] = (0, kD.useState)([]), [FD, sD] = (0, kD.useState)(null);
+      return (0, rD.f)(tD, (() => {
+        const DD = {
+          id: LD++,
           driftRem: 6 * (Math.random() - .5)
         };
-        op((op => [...op.slice(-4), pp])), setTimeout((() => {
-          op((op => op.filter((op => op.id !== pp.id))))
+        JD((JD => [...JD.slice(-4), DD])), setTimeout((() => {
+          JD((JD => JD.filter((JD => JD.id !== DD.id))))
         }), 900)
-      })), (0, ip.f)(jp, (pp => {
-        Tp({
-          id: dp++,
-          wire: pp
+      })), (0, rD.f)(eD, (DD => {
+        sD({
+          id: LD++,
+          wire: DD
         })
-      })), (0, rp.jsxs)(rp.Fragment, {
-        children: [(0, rp.jsx)("div", {
+      })), (0, BD.jsxs)(BD.Fragment, {
+        children: [(0, BD.jsx)("div", {
           className: "OBBlockPops",
-          children: pp.map((pp => (0, rp.jsx)("div", {
+          children: DD.map((DD => (0, BD.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${pp.driftRem}rem`
+              "--ob-pop-drift": `${DD.driftRem}rem`
             },
-            children: (0, rp.jsx)("span", {
+            children: (0, BD.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, pp.id)))
-        }), null !== gp && (0, rp.jsx)(Sp, {
-          wire: gp.wire,
+          }, DD.id)))
+        }), null !== FD && (0, BD.jsx)(nD, {
+          wire: FD.wire,
           onDone: () => {
-            Tp((pp => (null === pp || void 0 === pp ? void 0 : pp.id) === gp.id ? null : pp))
+            sD((DD => (null === DD || void 0 === DD ? void 0 : DD.id) === FD.id ? null : DD))
           }
-        }, gp.id)]
+        }, FD.id)]
       })
     }
-    const vp = {
+    const fD = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -393,74 +393,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function Sp(pp) {
+    function nD(DD) {
       let {
-        wire: op,
-        onDone: gp
-      } = pp;
+        wire: JD,
+        onDone: FD
+      } = DD;
       const {
-        t: Tp
-      } = (0, Up.D)(), [zp, Op, Dp, ap] = op, Bp = Object.hasOwn(vp, zp) ? Tp(vp[zp]) : zp, Ip = (0, Zp.useRef)(gp);
-      return Ip.current = gp, (0, Zp.useEffect)((() => {
-        const pp = setTimeout((() => {
-          Ip.current()
+        t: sD
+      } = (0, GD.I)(), [UD, xD, dD, uD] = JD, pD = Object.hasOwn(fD, UD) ? sD(fD[UD]) : UD, zD = (0, kD.useRef)(FD);
+      return zD.current = FD, (0, kD.useEffect)((() => {
+        const DD = setTimeout((() => {
+          zD.current()
         }), 5200);
         return () => {
-          clearTimeout(pp)
+          clearTimeout(DD)
         }
-      }), []), (0, rp.jsxs)("div", {
+      }), []), (0, BD.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, rp.jsx)("div", {
+        children: [(0, BD.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((pp, op) => (0, rp.jsx)("span", {
+          }, ((DD, JD) => (0, BD.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * op % 100 + "%",
-              "--ob-confetti-delay": op % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (op % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * JD % 100 + "%",
+              "--ob-confetti-delay": JD % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (JD % 2 === 0 ? 1 : -1)
             }
-          }, op)))
-        }), (0, rp.jsxs)("div", {
+          }, JD)))
+        }), (0, BD.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": Op
+            "--ob-phase-colour": xD
           },
-          children: [(0, rp.jsx)("div", {
+          children: [(0, BD.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: Tp("oneblockGame:obPartyUnlocked", {
-              phase: Bp
+            children: sD("oneblockGame:obPartyUnlocked", {
+              phase: pD
             })
-          }), Dp.length > 0 && (0, rp.jsxs)("div", {
+          }), dD.length > 0 && (0, BD.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, rp.jsx)("span", {
+            children: [(0, BD.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: Tp("oneblockGame:obPartyNewBlocks")
-            }), Dp.map((pp => (0, rp.jsx)("span", {
+              children: sD("oneblockGame:obPartyNewBlocks")
+            }), dD.map((DD => (0, BD.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, rp.jsx)(Cp.b, {
-                itemName: pp,
+              children: (0, BD.jsx)(hD.c, {
+                itemName: DD,
                 amount: 1
               })
-            }, pp)))]
-          }), ap && (0, rp.jsxs)("div", {
+            }, DD)))]
+          }), uD && (0, BD.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, rp.jsx)("span", {
+            children: [(0, BD.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, rp.jsx)(Cp.b, {
+              children: (0, BD.jsx)(hD.c, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), Tp("oneblockGame:obPartyGift")]
+            }), sD("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var Rp = gp(1396),
-      Fp = gp.n(Rp),
-      Ap = gp(38592);
-    const yp = {
+    var qD = FD(1319),
+      ID = FD.n(qD),
+      cD = FD(39071);
+    const CD = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -498,145 +498,145 @@ export const modules = {
       }
     };
 
-    function sp(pp) {
+    function ZD(DD) {
       let {
-        hud: op
-      } = pp;
-      const gp = (0, ip.h)(lp, op.getCard());
-      if ("none" === gp[0] || void 0 === yp[gp[1]]) return null;
-      const [, Zp, Tp, zp, Op, Dp, ap, Bp, Ip, bp] = gp;
-      return (0, rp.jsxs)(rp.Fragment, {
-        children: [(0, rp.jsx)(Jp, {
-          task: yp[Zp],
-          progress: Tp,
-          goal: zp,
-          completed: Op,
-          mineFirst: Dp,
-          pickBlockKey: bp,
-          plains: "reach_plains" === Zp ? null : {
-            blocksMined: ap,
-            plainsAt: Bp
+        hud: JD
+      } = DD;
+      const FD = (0, rD.i)(jD, JD.getCard());
+      if ("none" === FD[0] || void 0 === CD[FD[1]]) return null;
+      const [, kD, sD, UD, xD, dD, uD, pD, zD, tD] = FD;
+      return (0, BD.jsxs)(BD.Fragment, {
+        children: [(0, BD.jsx)(VD, {
+          task: CD[kD],
+          progress: sD,
+          goal: UD,
+          completed: xD,
+          mineFirst: dD,
+          pickBlockKey: tD,
+          plains: "reach_plains" === kD ? null : {
+            blocksMined: uD,
+            plainsAt: pD
           },
-          touch: Ip
-        }, Zp), "mine_1" === Zp && 0 === Tp && !Op && (0, rp.jsx)(kp, {
-          hud: op
+          touch: zD
+        }, kD), "mine_1" === kD && 0 === sD && !xD && (0, BD.jsx)(TD, {
+          hud: JD
         })]
       })
     }
 
-    function Jp(pp) {
+    function VD(DD) {
       let {
-        task: op,
-        progress: gp,
-        goal: Tp,
-        completed: zp,
-        mineFirst: Op,
-        pickBlockKey: Dp,
-        plains: ap,
-        touch: Bp
-      } = pp;
+        task: JD,
+        progress: FD,
+        goal: sD,
+        completed: UD,
+        mineFirst: xD,
+        pickBlockKey: dD,
+        plains: uD,
+        touch: pD
+      } = DD;
       const {
-        t: Ip
-      } = (0, Up.D)(), [lp, bp] = (0, Zp.useState)(null), jp = (0, Ap.G)(lp);
-      let qp = Ip(Bp && op.touchKey ? op.touchKey : op.key);
-      return null !== Dp ? qp = Ip("oneblockGame:obPickABlock", {
-        key: Dp
-      }) : Op > 0 && (qp = Ip("oneblockGame:obMineFirst", {
-        count: Op
-      })), (0, rp.jsx)("div", {
-        className: Fp()("OBQuestCardContainer", {
-          Below: jp
+        t: zD
+      } = (0, GD.I)(), [jD, tD] = (0, kD.useState)(null), eD = (0, cD.F)(jD);
+      let yD = zD(pD && JD.touchKey ? JD.touchKey : JD.key);
+      return null !== dD ? yD = zD("oneblockGame:obPickABlock", {
+        key: dD
+      }) : xD > 0 && (yD = zD("oneblockGame:obMineFirst", {
+        count: xD
+      })), (0, BD.jsx)("div", {
+        className: ID()("OBQuestCardContainer", {
+          Below: eD
         }),
-        children: (0, rp.jsxs)("div", {
-          ref: bp,
-          className: Fp()("OBQuestCard", {
-            Completed: zp,
-            Short: Op > 0 || null !== Dp
+        children: (0, BD.jsxs)("div", {
+          ref: tD,
+          className: ID()("OBQuestCard", {
+            Completed: UD,
+            Short: xD > 0 || null !== dD
           }),
           role: "status",
-          children: [(0, rp.jsxs)("span", {
+          children: [(0, BD.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, rp.jsx)(Cp.b, {
-              itemName: op.icon,
+            children: [(0, BD.jsx)(hD.c, {
+              itemName: JD.icon,
               amount: 1
-            }), zp && (0, rp.jsx)("span", {
+            }), UD && (0, BD.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, rp.jsxs)("div", {
+          }), (0, BD.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, rp.jsx)("div", {
+            children: [(0, BD.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: qp
-            }), Tp > 1 && (0, rp.jsx)(Lp, {
+              children: yD
+            }), sD > 1 && (0, BD.jsx)(bD, {
               className: "OBQuestCardTaskBar",
-              progress: gp,
-              goal: Tp
-            }), null !== ap && ap.blocksMined < ap.plainsAt && (0, rp.jsxs)("div", {
+              progress: FD,
+              goal: sD
+            }), null !== uD && uD.blocksMined < uD.plainsAt && (0, BD.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, rp.jsx)("span", {
+              children: [(0, BD.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: Ip("oneblockGame:obCardPlainsIn", {
-                  count: ap.plainsAt - ap.blocksMined
+                children: zD("oneblockGame:obCardPlainsIn", {
+                  count: uD.plainsAt - uD.blocksMined
                 })
-              }), (0, rp.jsx)(Lp, {
+              }), (0, BD.jsx)(bD, {
                 className: "OBQuestCardPlainsBar",
-                progress: ap.blocksMined,
-                goal: ap.plainsAt,
+                progress: uD.blocksMined,
+                goal: uD.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), zp && (0, rp.jsx)("span", {
+          }), UD && (0, BD.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function Lp(pp) {
+    function bD(DD) {
       let {
-        className: op,
-        progress: gp,
-        goal: Zp,
-        hideCount: Tp = !1
-      } = pp;
-      const zp = Math.min(gp, Zp);
-      return (0, rp.jsxs)("div", {
-        className: Fp()("OBQuestCardBar", op),
-        children: [(0, rp.jsx)("div", {
+        className: JD,
+        progress: FD,
+        goal: kD,
+        hideCount: sD = !1
+      } = DD;
+      const UD = Math.min(FD, kD);
+      return (0, BD.jsxs)("div", {
+        className: ID()("OBQuestCardBar", JD),
+        children: [(0, BD.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Zp,
-          "aria-valuenow": zp,
-          children: (0, rp.jsx)("div", {
+          "aria-valuemax": kD,
+          "aria-valuenow": UD,
+          children: (0, BD.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${Zp>0?zp/Zp:0})`
+              transform: `scaleX(${kD>0?UD/kD:0})`
             }
           })
-        }), !Tp && (0, rp.jsxs)("span", {
+        }), !sD && (0, BD.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [zp, "/", Zp]
+          children: [UD, "/", kD]
         })]
       })
     }
 
-    function kp(pp) {
+    function TD(DD) {
       let {
-        hud: op
-      } = pp;
-      return (0, rp.jsx)("div", {
-        ref: pp => {
-          op.setPointer(pp)
+        hud: JD
+      } = DD;
+      return (0, BD.jsx)("div", {
+        ref: DD => {
+          JD.setPointer(DD)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, rp.jsx)("span", {
+        children: (0, BD.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const Mp = {
+    const iD = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -645,243 +645,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const np = 6400;
+    const mD = 6400;
 
-    function Xp(pp, op) {
-      const gp = Math.ceil((pp - 3200) / np);
-      if (gp !== Math.ceil((op - 3200) / np) || gp <= 0) return null;
-      const Zp = gp * np + 6;
-      return [Zp, 10, Zp]
+    function KD(DD, JD) {
+      const FD = Math.ceil((DD - 3200) / mD);
+      if (FD !== Math.ceil((JD - 3200) / mD) || FD <= 0) return null;
+      const kD = FD * mD + 6;
+      return [kD, 10, kD]
     }
-    const mp = function(pp, op, gp, zp) {
-      let Op, {
-          localPlayerId: Dp
-        } = zp,
-        Bp = [],
-        Ip = null,
-        lp = null;
-      const bp = new qp((() => {
-        const pp = Op.getPositionView(Dp);
-        return null === pp ? null : Xp(pp[0], pp[2])
+    const ED = function(DD, JD, FD, UD) {
+      let xD, {
+          localPlayerId: dD
+        } = UD,
+        pD = [],
+        zD = null,
+        jD = null;
+      const tD = new yD((() => {
+        const DD = xD.getPositionView(dD);
+        return null === DD ? null : KD(DD[0], DD[2])
       }));
       return {
-        onCreate: pp => {
-          Op = pp, Ip = new ap(Op), lp = (0, Tp.Q)((0, Zp.createElement)(Zp.Fragment, null, (0, Zp.createElement)(sp, {
-            hud: bp
-          }), (0, Zp.createElement)(Vp)))
+        onCreate: DD => {
+          xD = DD, zD = new uD(xD), jD = (0, sD.M)((0, kD.createElement)(kD.Fragment, null, (0, kD.createElement)(ZD, {
+            hud: tD
+          }), (0, kD.createElement)(SD)))
         },
         onClose: () => {
-          var pp, op;
-          null === (pp = lp) || void 0 === pp || pp(), bp.dispose(), null === (op = Ip) || void 0 === op || op.dispose(), Ip = null
+          var DD, JD;
+          null === (DD = jD) || void 0 === DD || DD(), tD.dispose(), null === (JD = zD) || void 0 === JD || JD.dispose(), zD = null
         },
-        onReceivedMessageFromServer: (pp, op) => {
-          if ("oneBlockNextBlocks" === pp) Bp = op.blocks.map((pp => Op.blockNameToBlockId(pp)));
-          else if ("obQuestCard" === pp) bp.receiveCard(op);
-          else if ("obGhostLedge" === pp) {
-            var gp;
-            null === (gp = Ip) || void 0 === gp || gp.yl(op)
-          } else "obBlockPop" === pp ? bp.receivePop(op) : "obPhaseParty" === pp && bp.receiveParty(op)
+        onReceivedMessageFromServer: (DD, JD) => {
+          if ("oneBlockNextBlocks" === DD) pD = JD.blocks.map((DD => xD.blockNameToBlockId(DD)));
+          else if ("obQuestCard" === DD) tD.receiveCard(JD);
+          else if ("obGhostLedge" === DD) {
+            var FD;
+            null === (FD = zD) || void 0 === FD || FD.mj(JD)
+          } else "obBlockPop" === DD ? tD.receivePop(JD) : "obPhaseParty" === DD && tD.receiveParty(JD)
         },
-        onAfterRender: (pp, op) => {
-          var gp;
-          null === (gp = Ip) || void 0 === gp || gp.afterRender(pp), bp.afterRender(op)
+        onAfterRender: (DD, JD) => {
+          var FD;
+          null === (FD = zD) || void 0 === FD || FD.afterRender(DD), tD.afterRender(JD)
         },
-        Ll: () => {
-          if (0 === Bp.length) return;
-          const pp = Op.getPositionView(Dp),
-            op = Xp(pp[0], pp[2]);
-          if (!op) return;
-          const [gp, Zp, Tp] = op;
-          if (Op.isBlockInLoadedChunk(gp, Zp, Tp) && 0 === Op.getBlockId(gp, Zp, Tp)) {
-            const pp = Bp.shift();
-            Op.setBlockId(gp, Zp, Tp, pp)
+        Yj: () => {
+          if (0 === pD.length) return;
+          const DD = xD.getPositionView(dD),
+            JD = KD(DD[0], DD[2]);
+          if (!JD) return;
+          const [FD, kD, sD] = JD;
+          if (xD.isBlockInLoadedChunk(FD, kD, sD) && 0 === xD.getBlockId(FD, kD, sD)) {
+            const DD = pD.shift();
+            xD.setBlockId(FD, kD, sD, DD)
           }
         },
-        onPlayerAltAction: (pp, op, gp, Zp, Tp, zp) => {
-          ! function(pp, op, gp, Zp) {
-            if (!gp || "Mesh" !== pp.getEntityType(gp)) return !1;
-            const Tp = Mp[pp.getEntityName(gp)];
-            !!Tp && pp.openShop(op, Zp, Tp)
-          }(Op, pp, zp, !1)
+        onPlayerAltAction: (DD, JD, FD, kD, sD, UD) => {
+          ! function(DD, JD, FD, kD) {
+            if (!FD || "Mesh" !== DD.getEntityType(FD)) return !1;
+            const sD = iD[DD.getEntityName(FD)];
+            !!sD && DD.openShop(JD, kD, sD)
+          }(xD, DD, UD, !1)
         }
       }
     }
   },
-  65803: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      d: () => ap,
-      f: () => Op,
-      i: () => Bp,
-      j: () => Ip
+  66824: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => dD,
+      g: () => uD,
+      h: () => xD,
+      i: () => pD,
+      k: () => zD
     });
-    var Zp = gp(65810),
-      Tp = gp(65295);
-    const zp = .35,
-      Op = {
+    var kD = FD(66833),
+      sD = FD(66286);
+    const UD = .35,
+      xD = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      Dp = {
+      dD = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      ap = [.95, .2, .15];
-    class Bp {
+      uD = [.95, .2, .15];
+    class pD {
       constructor() {
         this.groups = []
       }
-      add(pp, op, gp, Tp, zp) {
-        let Op = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Zp.e;
-        for (const Zp of this.groups)
-          if (bp(Zp, Tp, zp)) return Zp.cells.push(pp, op, gp), void Zp.boxes.push(Op);
+      add(DD, JD, FD, sD, UD) {
+        let xD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : kD.d;
+        for (const kD of this.groups)
+          if (tD(kD, sD, UD)) return kD.cells.push(DD, JD, FD), void kD.boxes.push(xD);
         this.groups.push({
-          rgb: Tp,
-          look: zp,
-          cells: [pp, op, gp],
-          boxes: [Op]
+          rgb: sD,
+          look: UD,
+          cells: [DD, JD, FD],
+          boxes: [xD]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class Ip {
-      constructor(pp) {
-        this.api = pp, this.shown = []
+    class zD {
+      constructor(DD) {
+        this.api = DD, this.shown = []
       }
-      show(pp) {
-        const op = [];
-        for (const gp of pp) {
-          const pp = this.shown.findIndex((pp => {
+      show(DD) {
+        const JD = [];
+        for (const FD of DD) {
+          const DD = this.shown.findIndex((DD => {
             let {
-              group: op
-            } = pp;
-            return bp(op, gp.rgb, gp.look) && jp(op, gp)
-          })); - 1 === pp ? op.push(this.build(gp)) : (op.push(this.shown[pp]), this.shown.splice(pp, 1))
+              group: JD
+            } = DD;
+            return tD(JD, FD.rgb, FD.look) && eD(JD, FD)
+          })); - 1 === DD ? JD.push(this.build(FD)) : (JD.push(this.shown[DD]), this.shown.splice(DD, 1))
         }
-        this.dispose(), this.shown = op
+        this.dispose(), this.shown = JD
       }
       dispose() {
         for (const {
-            meshes: pp
+            meshes: DD
           }
           of this.shown)
-          for (const op of pp) this.api.disposeGameMesh(op);
+          for (const JD of DD) this.api.disposeGameMesh(JD);
         this.shown = []
       }
-      build(pp) {
+      build(DD) {
         const {
-          rgb: op,
-          look: gp,
-          boxes: Zp
-        } = pp, Op = [op[0] + (1 - op[0]) * zp, op[1] + (1 - op[1]) * zp, op[2] + (1 - op[2]) * zp], Dp = [this.buildMesh(pp.cells, op, gp.alpha, ((pp, op, Tp, zp) => {
-          lp(pp, op, Tp, Zp[zp], gp.size, !1)
-        })), this.buildMesh(pp.cells, Op, gp.alpha, ((pp, op, Tp, zp) => {
-          lp(pp, op, Tp, Zp[zp], gp.size, !0)
+          rgb: JD,
+          look: FD,
+          boxes: kD
+        } = DD, xD = [JD[0] + (1 - JD[0]) * UD, JD[1] + (1 - JD[1]) * UD, JD[2] + (1 - JD[2]) * UD], dD = [this.buildMesh(DD.cells, JD, FD.alpha, ((DD, JD, sD, UD) => {
+          jD(DD, JD, sD, kD[UD], FD.size, !1)
+        })), this.buildMesh(DD.cells, xD, FD.alpha, ((DD, JD, sD, UD) => {
+          jD(DD, JD, sD, kD[UD], FD.size, !0)
         }))];
-        return gp.crossed && Dp.push(this.buildMesh(pp.cells, op, .9, ((pp, op, Zp) => {
-          (0, Tp.m)(pp, op, Zp, gp.size + .01, .12)
+        return FD.crossed && dD.push(this.buildMesh(DD.cells, JD, .9, ((DD, JD, kD) => {
+          (0, sD.o)(DD, JD, kD, FD.size + .01, .12)
         }))), {
-          group: pp,
-          meshes: Dp
+          group: DD,
+          meshes: dD
         }
       }
-      buildMesh(pp, op, gp, Zp) {
-        const Tp = [pp[0], pp[1], pp[2]],
-          zp = [],
-          Op = [];
-        for (let Dp = 0; Dp < pp.length; Dp += 3) Zp(zp, Op, [pp[Dp] - Tp[0] + .5, pp[Dp + 1] - Tp[1] + .5, pp[Dp + 2] - Tp[2] + .5], Dp / 3);
+      buildMesh(DD, JD, FD, kD) {
+        const sD = [DD[0], DD[1], DD[2]],
+          UD = [],
+          xD = [];
+        for (let dD = 0; dD < DD.length; dD += 3) kD(UD, xD, [DD[dD] - sD[0] + .5, DD[dD + 1] - sD[1] + .5, DD[dD + 2] - sD[2] + .5], dD / 3);
         return this.api.createGameMesh({
-          positions: zp,
-          indices: Op
+          positions: UD,
+          indices: xD
         }, {
-          rgb: [op[0], op[1], op[2]],
-          alpha: gp
-        }, Tp)
+          rgb: [JD[0], JD[1], JD[2]],
+          alpha: FD
+        }, sD)
       }
     }
 
-    function lp(pp, op, gp, Zp, zp, Op) {
-      for (let Dp = 0; Dp < Zp.length; Dp += 6) {
-        const ap = [0, 0, 0],
-          Bp = [0, 0, 0];
-        for (let pp = 0; pp < 3; pp++) ap[pp] = gp[pp] + ((Zp[Dp + pp] + Zp[Dp + pp + 3]) / 2 - .5) * zp, Bp[pp] = (Zp[Dp + pp + 3] - Zp[Dp + pp]) * zp;
-        (0, Tp.f)(pp, op, ap, Bp, Op)
+    function jD(DD, JD, FD, kD, UD, xD) {
+      for (let dD = 0; dD < kD.length; dD += 6) {
+        const uD = [0, 0, 0],
+          pD = [0, 0, 0];
+        for (let DD = 0; DD < 3; DD++) uD[DD] = FD[DD] + ((kD[dD + DD] + kD[dD + DD + 3]) / 2 - .5) * UD, pD[DD] = (kD[dD + DD + 3] - kD[dD + DD]) * UD;
+        (0, sD.h)(DD, JD, uD, pD, xD)
       }
     }
 
-    function bp(pp, op, gp) {
-      return pp.rgb[0] === op[0] && pp.rgb[1] === op[1] && pp.rgb[2] === op[2] && pp.look === gp
+    function tD(DD, JD, FD) {
+      return DD.rgb[0] === JD[0] && DD.rgb[1] === JD[1] && DD.rgb[2] === JD[2] && DD.look === FD
     }
 
-    function jp(pp, op) {
-      if (pp.cells.length !== op.cells.length) return !1;
-      for (let gp = 0; gp < pp.cells.length; gp++)
-        if (pp.cells[gp] !== op.cells[gp]) return !1;
-      return pp.boxes.every(((pp, gp) => pp === op.boxes[gp]))
+    function eD(DD, JD) {
+      if (DD.cells.length !== JD.cells.length) return !1;
+      for (let FD = 0; FD < DD.cells.length; FD++)
+        if (DD.cells[FD] !== JD.cells[FD]) return !1;
+      return DD.boxes.every(((DD, FD) => DD === JD.boxes[FD]))
     }
   },
-  65455: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      d: () => zp
+  66439: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD,
+      g: () => UD
     });
-    const Zp = new WeakMap;
+    const kD = new WeakMap;
 
-    function Tp(pp) {
-      let op = Zp.get(pp);
-      return op || (op = {
-        hidden: pp.hidden,
+    function sD(DD) {
+      let JD = kD.get(DD);
+      return JD || (JD = {
+        hidden: DD.hidden,
         x: NaN,
         y: NaN
-      }, Zp.set(pp, op)), op
+      }, kD.set(DD, JD)), JD
     }
 
-    function zp(pp, op) {
-      const gp = Tp(pp);
-      gp.hidden !== op && (gp.hidden = op, pp.hidden = op)
+    function UD(DD, JD) {
+      const FD = sD(DD);
+      FD.hidden !== JD && (FD.hidden = JD, DD.hidden = JD)
     }
 
-    function Op(pp, op, gp) {
-      const Zp = Tp(pp);
-      Zp.x === op && Zp.y === gp || (Zp.x = op, Zp.y = gp, pp.style.translate = `${op}vw ${gp}vh`)
+    function xD(DD, JD, FD) {
+      const kD = sD(DD);
+      kD.x === JD && kD.y === FD || (kD.x = JD, kD.y = FD, DD.style.translate = `${JD}vw ${FD}vh`)
     }
   },
-  65810: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op,
-      g: () => lp
+  66833: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => xD,
+      h: () => jD
     });
-    var Zp = gp(12357),
-      Tp = gp(12386),
-      zp = gp(12404);
-    const Op = [0, 0, 0, 1, 1, 1],
-      Dp = (0, Tp.d)([
+    var kD = FD(12684),
+      sD = FD(12720),
+      UD = FD(12728);
+    const xD = [0, 0, 0, 1, 1, 1],
+      dD = (0, sD.e)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      ap = (0, Tp.d)([
+      uD = (0, sD.e)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      Bp = (0, Tp.d)([
+      pD = (0, sD.e)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      Ip = [0, 1, 2, 3].map((pp => (0, Tp.d)((0, Tp.l)([
+      zD = [0, 1, 2, 3].map((DD => (0, sD.e)((0, sD.n)([
         [3, 2, 0, 5, 7, 3]
-      ], pp))));
+      ], DD))));
 
-    function lp(pp) {
+    function jD(DD) {
       const {
-        nC: op,
-        model: gp,
-        blockModel: Tp,
-        meta: lp
-      } = Zp.k[pp];
-      return void 0 !== op ? op : "CentreCross" === gp ? Dp : null !== Tp && void 0 !== Tp && Tp.startsWith("torch") ? lp.halfblockPlacement === zp.d.side ? Ip[lp.rot - 1] : lp.halfblockPlacement === zp.d.top ? Bp : ap : Op
+        Cr: JD,
+        model: FD,
+        blockModel: sD,
+        meta: jD
+      } = kD.h[DD];
+      return void 0 !== JD ? JD : "CentreCross" === FD ? dD : null !== sD && void 0 !== sD && sD.startsWith("torch") ? jD.halfblockPlacement === UD.c.side ? zD[jD.rot - 1] : jD.halfblockPlacement === UD.c.top ? pD : uD : xD
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,771 +1,1429 @@
 export const id = 269;
-export const ids = [269];
+export const ids = [268, 269];
 export const modules = {
-  41120: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      isMoreOptionsInFooter: () => tp,
-      isOnboardingShort: () => ep,
-      showOnboardingPopup: () => fp
+  41731: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      GiftOpening: () => xJ
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(1521),
-      Dp = gp(1639),
-      ap = gp(1840),
-      Bp = gp(2893),
-      Ip = gp(1954),
-      lp = gp(1655),
-      bp = gp(1205),
-      jp = gp(6435),
-      qp = gp(2073),
-      Cp = gp(441),
-      ip = gp(2067),
-      Up = gp(3257),
-      rp = gp(1446),
-      dp = gp(38470),
-      Vp = gp(4191),
-      vp = gp(2958),
-      Sp = gp(1437),
-      Rp = gp(1875),
-      Fp = gp(1620);
-    const Ap = "OnboardingMorePanel";
+    var kD = FD(66),
+      sD = FD(1319),
+      UD = FD.n(sD),
+      xD = FD(1447),
+      dD = FD(18),
+      uD = FD(1902),
+      pD = FD(4706),
+      zD = FD(6738),
+      jD = FD(1862),
+      tD = FD(1788),
+      eD = FD(2449),
+      yD = FD(4682),
+      hD = FD(4108),
+      rD = FD(1385),
+      GD = FD(5868),
+      BD = FD(1349);
+    const LD = {
+      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
+      sweater: "\u2744"
+    };
 
-    function yp(pp) {
+    function SD(DD) {
       let {
-        open: op,
-        onToggle: gp
-      } = pp;
-      const {
-        t: Zp
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)("button", {
-        type: "button",
-        className: "OnboardingMoreOptions",
-        "aria-expanded": op,
-        "aria-controls": op ? Ap : void 0,
-        onClick: () => {
-          op || (0, jp.k)("more"), gp()
-        },
-        children: [Zp("homePage:onboardingMoreOptions"), (0, Fp.jsx)(Rp.e, {
-          name: op ? "caret-up" : "caret-down"
+        wrap: JD,
+        className: FD,
+        rootRef: kD,
+        bodyRef: sD,
+        lidRef: xD,
+        seamRef: dD
+      } = DD;
+      const uD = LD[JD];
+      return (0, BD.jsxs)("div", {
+        className: UD()("GiftBox", `GiftBoxWrap_${JD}`, FD),
+        ref: kD,
+        children: [(0, BD.jsx)("div", {
+          className: "GiftBoxPlinth"
+        }), (0, BD.jsxs)("div", {
+          className: "GiftBoxBody",
+          ref: sD,
+          children: [(0, BD.jsxs)("div", {
+            className: "GiftBoxCube",
+            children: [(0, BD.jsxs)("div", {
+              className: "GiftBoxFace GiftBoxFront",
+              children: [uD && (0, BD.jsx)("span", {
+                className: "GiftBoxPrint",
+                children: uD
+              }), "blocks" === JD && (0, BD.jsxs)("svg", {
+                className: "GiftBoxCracks",
+                viewBox: "0 0 100 80",
+                "aria-hidden": !0,
+                children: [(0, BD.jsx)("polyline", {
+                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
+                }), (0, BD.jsx)("polyline", {
+                  points: "44,18 24,26 14,44"
+                }), (0, BD.jsx)("polyline", {
+                  points: "56,30 78,36 90,58"
+                })]
+              })]
+            }), (0, BD.jsx)("div", {
+              className: "GiftBoxFace GiftBoxSide"
+            }), (0, BD.jsxs)("div", {
+              className: "GiftBoxLid",
+              ref: xD,
+              children: [(0, BD.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidFront"
+              }), (0, BD.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidSide"
+              }), (0, BD.jsx)("div", {
+                className: "GiftBoxFace GiftBoxLidTop"
+              }), (0, BD.jsxs)("div", {
+                className: "GiftBoxBow",
+                children: [(0, BD.jsx)("div", {
+                  className: "GiftBoxBowLoop GiftBoxBowLeft"
+                }), (0, BD.jsx)("div", {
+                  className: "GiftBoxBowLoop GiftBoxBowRight"
+                }), (0, BD.jsx)("div", {
+                  className: "GiftBoxBowKnot"
+                })]
+              })]
+            })]
+          }), (0, BD.jsx)("div", {
+            className: "GiftBoxSeam",
+            ref: dD
+          })]
         })]
       })
     }
-    const sp = Object.entries(qp.d).filter((pp => {
-      let [, op] = pp;
-      return "default" === op.cosmeticPack
-    }));
+    var fD = FD(6548),
+      nD = FD(4874),
+      qD = FD(3940);
 
-    function Jp(pp) {
-      return ip.d.default.colourGroups[pp].colours.map(((pp, op) => {
-        let {
-          rbg: gp,
-          order: Zp
-        } = pp;
-        return {
-          rbg: gp,
-          order: Zp,
-          index: op
+    function ID(DD, JD) {
+      const [FD] = JD.cosmeticPacks;
+      return void 0 !== FD ? (0, qD.j)(FD) : JD.superDays > 0 ? DD("paymentHistory:superRankDays", {
+        count: JD.superDays
+      }) : JD.hyperDays > 0 ? DD("paymentHistory:hyperRankDays", {
+        count: JD.hyperDays
+      }) : void 0 !== JD.seasonPassLevel ? DD("paymentHistory:seasonPassLevel", {
+        level: JD.seasonPassLevel
+      }) : DD("paymentHistory:premiumCurrency", {
+        count: JD.premiumCurrency
+      })
+    }
+
+    function cD(DD) {
+      var JD, FD;
+      const {
+        t: kD
+      } = (0, xD.I)(), sD = (0, nD.h)(null !== (JD = DD.message) && void 0 !== JD ? JD : "");
+      return null === sD ? null : kD(sD.key, {
+        name: DD.recipientName,
+        tier: null !== (FD = DD.tierLabel) && void 0 !== FD ? FD : ""
+      })
+    }
+
+    function CD(DD) {
+      let {
+        gift: JD,
+        shown: FD
+      } = DD;
+      const {
+        t: kD
+      } = (0, xD.I)(), sD = cD(JD);
+      return (0, BD.jsxs)("div", {
+        className: UD()("GiftOpeningCard", {
+          GiftOpeningCardShown: FD
+        }),
+        children: [(0, BD.jsx)("div", {
+          className: "GiftOpeningItem SmallTextBold",
+          children: ID(kD, JD.items)
+        }), null !== sD && (0, BD.jsx)("div", {
+          className: "GiftOpeningCardMessage SmallTextLight",
+          children: sD
+        }), (0, BD.jsx)("div", {
+          className: "GiftOpeningFrom SmallTextLight",
+          children: JD.senderName
+        })]
+      })
+    }
+
+    function ZD(DD) {
+      let {
+        gift: JD
+      } = DD;
+      const FD = cD(JD);
+      return null === FD ? null : (0, BD.jsx)("div", {
+        className: "GiftOpeningIntroMessage SmallTextLight",
+        children: `"${FD}"`
+      })
+    }
+
+    function VD(DD) {
+      let {
+        gift: JD,
+        preview: FD,
+        analyticsValue: kD,
+        onReplay: sD,
+        onClose: UD
+      } = DD;
+      const {
+        t: pD
+      } = (0, xD.I)(), {
+        gameState: zD
+      } = (0, dD.p)(["gameState"]), eD = !FD && JD.items.cosmeticPacks.length > 0 && !(0, dD.i)(zD);
+      return (0, BD.jsxs)("div", {
+        className: "GiftOpeningButtons",
+        children: [FD && (0, BD.jsxs)(jD.h, {
+          className: "GiftOpeningButton",
+          touchPressOn: "pointerup",
+          onClick: sD,
+          children: [(0, BD.jsx)(tD.e, {
+            name: "rotate-right"
+          }), " ", pD("giftOpening:replay")]
+        }), eD && (0, BD.jsx)(jD.h, {
+          className: "GiftOpeningButton",
+          padDefaultFocus: !0,
+          touchPressOn: "pointerup",
+          onClick: () => {
+            (0, uD.reportAnalyticsClick)({
+              id: "gift.open_customise",
+              value: kD
+            }), (0, qD.o)(), UD()
+          },
+          children: pD("general:customize")
+        }), (0, BD.jsx)(jD.h, {
+          className: "GiftOpeningButton",
+          padDefaultFocus: !eD,
+          touchPressOn: "pointerup",
+          onClick: UD,
+          children: pD(FD ? "giftOpening:back" : "giftOpening:done")
+        })]
+      })
+    }
+    var bD = FD(38034);
+    const TD = {
+        1: "harp_pling",
+        2: "exp_levelup",
+        3: "trumpetFlare"
+      },
+      iD = {
+        wobble: "chestClose",
+        pop: "chestOpen",
+        sparkle: "exp_collect"
+      },
+      mD = {
+        wobble: .55,
+        pop: .8,
+        sparkle: .4,
+        sting: .7
+      };
+
+    function KD(DD, JD) {
+      return "sting" === DD ? TD[JD] : iD[DD]
+    }
+
+    function ED(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      try {
+        bD.soundManager.play(KD(DD, JD), mD[DD]).rate(Math.pow(2, 2 * FD / 12))
+      } catch (kD) {
+        console.warn("[gift-opening] a sound failed to play", kD)
+      }
+    }
+    const YD = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class MD {
+      constructor(DD, JD) {
+        this.parts = DD, this.options = JD, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+      }
+      setPhase(DD) {
+        this.phase = DD, this.options.onPhase(DD)
+      }
+      at(DD, JD) {
+        this.timers.push(setTimeout(JD, DD))
+      }
+      animate(DD, JD, FD) {
+        this.animations.push(DD.animate(JD, {
+          fill: "forwards",
+          ...FD
+        }))
+      }
+      markOpened() {
+        this.opened || (this.opened = !0, this.options.onOpened())
+      }
+      arrive() {
+        const {
+          timeline: DD,
+          reducedMotion: JD
+        } = this.options, FD = JD ? [{
+          opacity: 0
+        }, {
+          opacity: 1
+        }] : [{
+          transform: "translateY(-140%) scale(0.9)",
+          opacity: 0,
+          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
+        }, {
+          transform: "translateY(0) scale(1.14, 0.86)",
+          opacity: 1,
+          offset: .68
+        }, {
+          transform: "scale(0.95, 1.07)",
+          offset: .84
+        }, {
+          transform: "none"
+        }];
+        this.animate(this.parts.body, FD, {
+          duration: JD ? 200 : DD.arriveMs,
+          fill: "none"
+        }), this.at(JD ? 200 : DD.arriveMs, (() => {
+          this.setPhase("wait")
+        }))
+      }
+      tap() {
+        switch (this.phase) {
+          case "wait":
+            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
+          case "charge":
+            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
+          case "reveal":
+          case "card":
+            return void this.skip()
         }
-      })).sort(((pp, op) => pp.order - op.order))
-    }
-    const Lp = Jp("eyes"),
-      kp = Jp("skin");
-
-    function Mp(pp, op) {
-      var gp;
-      if (void 0 === op || "default" !== (null === (gp = (0, Up.j)(pp, op)) || void 0 === gp ? void 0 : gp.cosmeticPack)) return null;
-      const Zp = (0, Up.g)(op);
-      return Zp && [Zp[0], Number(Zp[1])]
-    }
-
-    function np(pp, op, gp) {
-      return `${pp}_${op}_${gp}`
-    }
-
-    function Xp(pp) {
-      let {
-        label: op,
-        colours: gp,
-        picked: Zp,
-        onPick: Tp
-      } = pp;
-      const {
-        t: Dp
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)("div", {
-        className: "OnboardingColours",
-        children: [(0, Fp.jsx)("div", {
-          className: "OnboardingColoursLabel",
-          children: op
-        }), (0, Fp.jsx)("div", {
-          className: "OnboardingSwatches",
-          role: "radiogroup",
-          "aria-label": op,
-          children: gp.map(((pp, op) => {
-            let {
-              rbg: gp,
-              index: Op
-            } = pp;
-            return (0, Fp.jsx)("button", {
-              type: "button",
-              className: zp()("OnboardingSwatch", {
-                OnboardingSwatchSelected: Op === Zp
-              }),
-              style: {
-                backgroundColor: `rgb(${gp.join(",")})`
-              },
-              role: "radio",
-              "aria-checked": Op === Zp,
-              "aria-label": Dp("homePage:onboardingColour", {
-                number: op + 1
-              }),
-              onClick: () => {
-                Tp(Op)
-              }
-            }, Op)
-          }))
-        })]
-      })
-    }
-
-    function mp(pp) {
-      let {
-        moreOptions: op,
-        onToggleMoreOptions: gp,
-        moreOptionsBelowPresets: Tp
-      } = pp;
-      const {
-        t: Dp
-      } = (0, Op.D)(), {
-        userContext: ap,
-        isUserContextUpdating: Bp
-      } = (0, Sp.d)(), [, Ip] = (0, Zp.useReducer)((pp => pp + 1), 0), lp = (0, Zp.useRef)({}), bp = (0, Zp.useRef)(null), qp = (0, Zp.useRef)({}), ip = (0, vp.d)(), Up = {
-        ...ap.getPlayerCosmetics(),
-        ...bp.current
-      }, Rp = (0, Zp.useRef)(null);
-      (0, Zp.useEffect)((() => {
-        var pp;
-        op && (null === (pp = Rp.current) || void 0 === pp || pp.scrollIntoView({
-          block: "nearest"
+      }
+      openQuietly() {
+        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
+          opacity: 1
+        }, {
+          opacity: 0
+        }], {
+          duration: 300
+        }), this.animate(this.parts.character, [{
+          opacity: 0,
+          transform: "scale(0.95)"
+        }, {
+          opacity: 1,
+          transform: "none"
+        }], {
+          duration: 300
+        }), ED("sting", this.options.tier), this.at(300, (() => {
+          this.setPhase("done")
         }))
-      }), [op]);
-      const Jp = (pp, op) => {
-          (0, dp.c)(pp, Object.entries(op)), ip.current ? Ip() : pp.publishUpdateIfCurrent()
-        },
-        mp = function(pp) {
-          let {
-            isDefault: op = !1
-          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const gp = {
-            ...!Bp && ap.isLoggedIn() ? qp.current : bp.current,
-            ...pp
+      }
+      charge() {
+        const {
+          timeline: DD,
+          tier: JD,
+          fx: FD
+        } = this.options;
+        this.setPhase("charge");
+        const kD = DD.wobbles,
+          sD = DD.burstAt,
+          UD = (DD.chargeMs - 80) / kD.length,
+          xD = [{
+            transform: "none",
+            offset: 0
+          }, {
+            transform: "scale(1.06, 0.92)",
+            offset: 80 / sD
+          }];
+        kD.forEach(((DD, FD) => {
+          const kD = 80 + FD * UD;
+          xD.push({
+            transform: `rotate(${DD}deg) translateX(${.3*DD}px)`,
+            offset: (kD + .3 * UD) / sD
+          }), xD.push({
+            transform: `rotate(${-DD}deg) translateX(${.3*-DD}px)`,
+            offset: (kD + .75 * UD) / sD
+          }), this.at(kD, (() => {
+            ED("wobble", JD, FD)
+          }))
+        })), xD.push({
+          transform: "rotate(0deg)",
+          offset: DD.chargeMs / sD
+        }), xD.push({
+          transform: "scale(1.12, 0.84)",
+          offset: (DD.chargeMs + 40) / sD
+        }), xD.push({
+          transform: "scale(1.12, 0.84)",
+          offset: 1
+        }), this.animate(this.parts.body, xD, {
+          duration: sD
+        });
+        const dD = [{
+          opacity: 0,
+          transform: "translate(-50%, -50%) scale(0.6)"
+        }];
+        kD.forEach(((DD, JD) => {
+          const FD = (JD + 1) / (kD.length + .5);
+          dD.push({
+            opacity: FD,
+            transform: `translate(-50%, -50%) scale(${.7+.5*FD})`,
+            offset: (80 + (JD + 1) * UD) / sD
+          })
+        })), dD.push({
+          opacity: 1,
+          transform: "translate(-50%, -50%) scale(1.3)"
+        }), this.animate(this.parts.seam, dD, {
+          duration: sD,
+          easing: "linear"
+        });
+        const uD = this.parts.box.querySelector(".GiftBoxCracks");
+        uD && this.animate(uD, [{
+          opacity: 0
+        }, {
+          opacity: 1
+        }], {
+          duration: sD,
+          easing: "steps(3, end)"
+        });
+        const {
+          x: pD,
+          y: zD
+        } = this.boxCentre();
+        null === FD || void 0 === FD || FD.charge(pD, zD, DD.chargeMs), this.at(sD, (() => {
+          this.burst(sD)
+        }))
+      }
+      boxCentre() {
+        const DD = this.parts.box.getBoundingClientRect();
+        return {
+          x: DD.left + DD.width / 2,
+          y: DD.top + .45 * DD.height,
+          floorY: DD.bottom
+        }
+      }
+      burst(DD) {
+        const {
+          timeline: JD,
+          tier: FD,
+          fx: kD
+        } = this.options;
+        if (this.popped) return;
+        this.popped = !0, this.markOpened();
+        const sD = JD => Math.max(0, JD - DD),
+          UD = {
+            duration: 620,
+            easing: YD
           };
-          if (!Bp) return bp.current = null, qp.current = {}, void Jp(ap, gp);
-          bp.current = gp, op || (qp.current = {
-            ...qp.current,
-            ...pp
-          }), Ip(), rp.userContextManager.getCurrentUserContext().then((pp => {
-            if (bp.current !== gp) return;
-            bp.current = null;
-            const op = qp.current;
-            qp.current = {};
-            const Zp = pp.isLoggedIn() ? op : gp;
-            0 !== Object.keys(Zp).length ? Jp(pp, Zp) : ip.current && Ip()
-          })).catch((pp => {
-            console.warn("Couldn't put on the onboarding look held for the account", pp), bp.current === gp && (bp.current = null, qp.current = {}, ip.current && Ip())
-          }))
-        },
-        Wp = (0, Zp.useRef)(!1);
-      (0, Zp.useEffect)((() => {
-        Wp.current || (Wp.current = !0, !Bp && ap.isLoggedIn() || mp((0, Cp.ec)(sp)[1].cosmetics, {
-          isDefault: !0
+        this.animate(this.parts.lid, [{
+          transform: "translateY(-0.36em)"
+        }, {
+          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
+          offset: .55
+        }, {
+          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
+        }], UD);
+        for (const pD of this.parts.lid.querySelectorAll(":scope > *")) this.animate(pD, [{
+          opacity: 1
+        }, {
+          opacity: 1,
+          offset: .55
+        }, {
+          opacity: 0
+        }], UD);
+        if (this.animate(this.parts.body, [{
+            transform: "scale(1.12, 0.84)"
+          }, {
+            transform: "scale(0.94, 1.1)",
+            offset: .35
+          }, {
+            transform: "none"
+          }], {
+            duration: 260,
+            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }), this.animate(this.parts.seam, [{
+            opacity: 1,
+            transform: "translate(-50%, -50%) scale(1.3)"
+          }, {
+            opacity: 0,
+            transform: "translate(-50%, -50%) scale(3)"
+          }], {
+            duration: 380,
+            easing: YD
+          }), JD.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            opacity: 0
+          }, {
+            opacity: JD.flashAlpha,
+            offset: .2
+          }, {
+            opacity: 0
+          }], {
+            duration: 320,
+            easing: "ease-out"
+          }), this.animate(this.parts.ring, [{
+            opacity: .9,
+            transform: "translate(-50%, -50%) scale(0.2)"
+          }, {
+            opacity: 0,
+            transform: "translate(-50%, -50%) scale(3.6)"
+          }], {
+            duration: 520,
+            easing: YD
+          }), this.animate(this.parts.beam, [{
+            opacity: 0,
+            transform: "translateX(-50%) scaleY(0)"
+          }, {
+            opacity: 1,
+            transform: "translateX(-50%) scaleY(1)",
+            offset: .25
+          }, {
+            opacity: 0,
+            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
+          }], {
+            duration: 900,
+            easing: YD
+          }), JD.kickPx > 0) {
+          const DD = JD.kickPx;
+          this.animate(this.parts.shake, [{
+            transform: "none"
+          }, {
+            transform: `translate(${DD}px, ${-DD}px)`
+          }, {
+            transform: `translate(${.7*-DD}px, ${.5*DD}px)`
+          }, {
+            transform: `translate(${.4*DD}px, ${.3*DD}px)`
+          }, {
+            transform: "none"
+          }], {
+            duration: 300,
+            easing: "linear",
+            fill: "none"
+          })
+        }
+        ED("pop", FD), ED("sparkle", FD, 2);
+        const {
+          x: xD,
+          y: dD,
+          floorY: uD
+        } = this.boxCentre();
+        null === kD || void 0 === kD || kD.burst(xD, dD, JD.burstParticles, uD), this.at(sD(JD.revealAt), (() => {
+          this.reveal()
+        })), this.at(sD(JD.cardAt), (() => {
+          this.setPhase("card")
+        })), this.at(sD(JD.buttonsAt), (() => {
+          this.setPhase("done")
         }))
-      }), []), (0, Zp.useEffect)((() => () => {
-        ap.publishUpdateIfCurrent()
-      }), [ap]);
-      const cp = Mp("eyes", Up.eyes),
-        Gp = Mp("skin", Up.skin);
-      return (0, Fp.jsxs)(Fp.Fragment, {
-        children: [(0, Fp.jsx)("div", {
-          className: "OnboardingPresets",
-          children: sp.map(((pp, op) => {
-            let [gp, {
-              cosmetics: Zp
-            }] = pp;
-            const Tp = function(pp, op) {
-              return Object.entries(op).every((op => {
-                let [gp, Zp] = op;
-                return "skin" === gp || ("eyes" === gp ? (null === (Tp = Mp("eyes", pp.eyes)) || void 0 === Tp ? void 0 : Tp[0]) === (null === (zp = Mp("eyes", Zp)) || void 0 === zp ? void 0 : zp[0]) : pp[gp] === Zp);
-                var Tp, zp
-              }))
-            }(Up, Zp);
-            return (0, Fp.jsx)("button", {
-              type: "button",
-              className: zp()("OnboardingPreset", {
-                OnboardingPresetSelected: Tp
-              }),
-              "aria-label": Dp("homePage:onboardingPreset", {
-                number: op + 1
-              }),
-              "aria-pressed": Tp,
-              onClick: () => {
-                (0, jp.k)(`preset.${gp}`);
-                const {
-                  eyes: pp,
-                  skin: op
-                } = lp.current;
-                mp({
-                  ...Zp,
-                  ...void 0 !== pp && {
-                    eyes: np("eyes", Mp("eyes", Zp.eyes)[0], pp)
+      }
+      reveal() {
+        const {
+          timeline: DD,
+          tier: JD,
+          fx: FD
+        } = this.options;
+        this.setPhase("reveal"), this.animate(this.parts.character, [{
+          opacity: 0,
+          transform: "translateY(30%) scale(0.5)"
+        }, {
+          opacity: 1,
+          transform: "translateY(-4%) scale(1.08)",
+          offset: .6
+        }, {
+          opacity: 1,
+          transform: "none"
+        }], {
+          duration: 520,
+          easing: YD
+        }), this.animate(this.parts.body, [{
+          opacity: 1,
+          transform: "none"
+        }, {
+          opacity: 0,
+          transform: "translateY(25%) scale(0.85)"
+        }], {
+          duration: 420,
+          delay: 120,
+          easing: "ease-in"
+        }), ED("sting", JD), null === FD || void 0 === FD || FD.linger(this.boxCentre().x, DD.buttonsAt - DD.revealAt + 1500, DD.rain)
+      }
+      skip() {
+        var DD;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (DD = this.options.fx) || void 0 === DD || DD.clear());
+        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
+      }
+      cancelAnimations() {
+        for (const DD of this.animations) DD.cancel();
+        this.animations = []
+      }
+      clearTimers() {
+        for (const DD of this.timers) clearTimeout(DD);
+        this.timers = []
+      }
+      dispose() {
+        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+      }
+    }
+    var ND = FD(4880);
+    const aD = {
+      2: 500,
+      3: 1200
+    };
+    const RD = {
+      1: {
+        arriveMs: 450,
+        wobbles: [5, 9],
+        chargeMs: 500,
+        hitStopMs: 80,
+        revealAt: 700,
+        cardAt: 1050,
+        buttonsAt: 2400,
+        burstParticles: 50,
+        flashAlpha: .25,
+        kickPx: 0,
+        rain: !1
+      },
+      2: {
+        arriveMs: 450,
+        wobbles: [4, 7, 11],
+        chargeMs: 720,
+        hitStopMs: 100,
+        revealAt: 950,
+        cardAt: 1300,
+        buttonsAt: 3e3,
+        burstParticles: 90,
+        flashAlpha: .35,
+        kickPx: 0,
+        rain: !1
+      },
+      3: {
+        arriveMs: 450,
+        wobbles: [4, 8, 13],
+        chargeMs: 780,
+        hitStopMs: 140,
+        revealAt: 1050,
+        cardAt: 1450,
+        buttonsAt: 3400,
+        burstParticles: 140,
+        flashAlpha: .4,
+        kickPx: 4,
+        rain: !0
+      }
+    };
+
+    function HD(DD) {
+      const JD = RD[DD];
+      return {
+        ...JD,
+        burstAt: JD.chargeMs + JD.hitStopMs
+      }
+    }
+    const oD = {
+      1: "#5ab8ff",
+      2: "#b673ff",
+      3: "#ffc83d"
+    };
+
+    function gD(DD, JD, FD) {
+      const kD = document.createElement("canvas"),
+        sD = Math.ceil(DD * JD);
+      kD.width = sD, kD.height = sD;
+      const UD = kD.getContext("2d");
+      return UD && FD(UD, sD), {
+        image: kD
+      }
+    }
+
+    function vD(DD, JD) {
+      return gD(16, JD, ((JD, FD) => {
+        JD.fillStyle = DD, JD.fillRect(.3 * FD, 0, .4 * FD, FD)
+      }))
+    }
+
+    function PD(DD, JD, FD) {
+      return gD(14, FD, ((FD, kD) => {
+        FD.fillStyle = JD, FD.fillRect(0, 0, kD, kD), FD.fillStyle = DD, FD.fillRect(0, 0, kD, .35 * kD)
+      }))
+    }
+
+    function lD(DD, JD) {
+      return gD(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, JD, ((JD, FD) => {
+        const kD = FD / 2;
+        JD.fillStyle = DD, JD.beginPath();
+        for (let DD = 0; DD < 10; DD++) {
+          const FD = DD % 2 === 0 ? kD : .45 * kD,
+            sD = -Math.PI / 2 + DD * Math.PI / 5;
+          JD.lineTo(kD + Math.cos(sD) * FD, kD + Math.sin(sD) * FD)
+        }
+        JD.closePath(), JD.fill()
+      }))
+    }
+
+    function OD(DD, JD) {
+      return gD(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, JD, ((JD, FD) => {
+        const kD = JD.createRadialGradient(FD / 2, FD / 2, 0, FD / 2, FD / 2, FD / 2);
+        kD.addColorStop(0, "rgba(255,255,255,1)"), kD.addColorStop(.25, DD), kD.addColorStop(1, "rgba(0,0,0,0)"), JD.fillStyle = kD, JD.fillRect(0, 0, FD, FD)
+      }))
+    }
+    const QD = {
+      classic: DD => [vD("#e63946", DD), vD("#ffffff", DD), vD("#ffd166", DD), vD("#2a9d8f", DD), lD("#ffd166", DD, 14)],
+      blocks: DD => [PD("#6abe30", "#8a5a33", DD), PD("#8a5a33", "#6d4426", DD), PD("#9da3a6", "#7b8083", DD), PD("#7ff3f0", "#3fb7c0", DD)],
+      sweater: DD => [OD("#ffffff", DD, 18), OD("#dff3ff", DD, 12), lD("#ffffff", DD, 12)],
+      festive: DD => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((JD => function(DD, JD) {
+        return gD(26, JD, ((JD, FD) => {
+          JD.font = `${Math.round(.8*FD)}px sans-serif`, JD.textAlign = "center", JD.textBaseline = "middle", JD.fillText(DD, FD / 2, FD / 2 + .05 * FD)
+        }))
+      }(JD, DD)))
+    };
+    const XD = {
+      classic: {
+        gravity: 1e3,
+        speed: [380, 760],
+        lifeMs: [1e3, 1500],
+        drag: .35,
+        bounce: !1,
+        flutter: !0
+      },
+      blocks: {
+        gravity: 1500,
+        speed: [320, 700],
+        lifeMs: [1100, 1500],
+        drag: .6,
+        bounce: !0,
+        flutter: !1
+      },
+      sweater: {
+        gravity: 260,
+        speed: [200, 480],
+        lifeMs: [1600, 2200],
+        drag: .2,
+        bounce: !1,
+        flutter: !1
+      },
+      festive: {
+        gravity: 900,
+        speed: [360, 700],
+        lifeMs: [1100, 1500],
+        drag: .35,
+        bounce: !1,
+        flutter: !1
+      }
+    };
+
+    function wD(DD) {
+      let [JD, FD] = DD;
+      return JD + Math.random() * (FD - JD)
+    }
+
+    function WD(DD) {
+      return DD[Math.floor(Math.random() * DD.length)]
+    }
+    class AD {
+      constructor(DD, JD) {
+        var FD, kD, sD;
+        this.canvas = DD, this.options = JD, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.Yj = DD => {
+          const JD = Math.min(DD - this.lastAt, 50);
+          this.lastAt = DD, this.spawnLingering(JD), this.step(JD), this.draw();
+          const FD = DD < this.embersUntil || DD < this.rainUntil;
+          this.frame = this.particles.length > 0 || FD ? requestAnimationFrame(this.Yj) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = DD.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, JD.phone ? 1.5 : 2), this.sprites = (FD = JD.wrap, kD = oD[JD.tier], sD = this.scale, {
+          burst: QD[FD](sD),
+          spark: OD(kD, sD),
+          rain: [lD("#ffc83d", sD, 16), vD("#ffc83d", sD), vD("#fff1b8", sD)]
+        }), this.resize()
+      }
+      resize() {
+        const {
+          clientWidth: DD,
+          clientHeight: JD
+        } = this.canvas;
+        this.canvas.width = Math.round(DD * this.scale), this.canvas.height = Math.round(JD * this.scale)
+      }
+      count(DD) {
+        return Math.round(this.options.phone ? DD / 2 : DD)
+      }
+      add(DD) {
+        this.particles.push({
+          motion: "fall",
+          vx: 0,
+          vy: 0,
+          gravity: 0,
+          drag: 0,
+          rotation: Math.random() * Math.PI * 2,
+          spin: 0,
+          flutterSpeed: 0,
+          fromX: DD.x,
+          fromY: DD.y,
+          toX: DD.x,
+          toY: DD.y,
+          floorY: 1 / 0,
+          additive: !1,
+          ...DD,
+          flutter: Math.random() * Math.PI * 2,
+          ageMs: 0
+        }), this.wake()
+      }
+      charge(DD, JD, FD) {
+        for (let kD = 0; kD < this.count(18 + 8 * this.options.tier); kD++) {
+          const kD = Math.random() * Math.PI * 2,
+            sD = wD([120, 240]);
+          this.add({
+            sprite: this.sprites.spark,
+            motion: "converge",
+            x: DD,
+            y: JD,
+            fromX: DD + Math.cos(kD) * sD,
+            fromY: JD + Math.sin(kD) * sD,
+            size: wD([.5, 1]),
+            lifeMs: FD * wD([.55, 1]),
+            additive: !0
+          })
+        }
+      }
+      burst(DD, JD, FD, kD) {
+        const sD = XD[this.options.wrap];
+        for (let UD = 0; UD < this.count(FD); UD++) {
+          const FD = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            UD = wD(sD.speed);
+          this.add({
+            sprite: WD(this.sprites.burst),
+            x: DD + 30 * (Math.random() - .5),
+            y: JD,
+            vx: Math.cos(FD) * UD,
+            vy: Math.sin(FD) * UD,
+            gravity: sD.gravity,
+            drag: sD.drag,
+            spin: 14 * (Math.random() - .5),
+            flutterSpeed: sD.flutter ? wD([8, 16]) : 0,
+            size: wD([.7, 1.15]),
+            lifeMs: wD(sD.lifeMs),
+            floorY: sD.bounce ? kD : 1 / 0
+          })
+        }
+        for (let UD = 0; UD < this.count(16 + 8 * this.options.tier); UD++) {
+          const FD = Math.random() * Math.PI * 2,
+            kD = wD([300, 900]);
+          this.add({
+            sprite: this.sprites.spark,
+            x: DD,
+            y: JD,
+            vx: Math.cos(FD) * kD,
+            vy: Math.sin(FD) * kD,
+            gravity: 200,
+            drag: .05,
+            size: wD([.4, .9]),
+            lifeMs: wD([350, 700]),
+            additive: !0
+          })
+        }
+      }
+      linger(DD, JD, FD) {
+        const kD = performance.now();
+        this.embersX = DD, this.embersUntil = kD + JD, this.rainUntil = FD ? kD + Math.min(JD, 1800) : 0, this.wake()
+      }
+      spawnLingering(DD) {
+        const {
+          clientWidth: JD,
+          clientHeight: FD
+        } = this.canvas, kD = performance.now(), sD = (kD < this.embersUntil ? this.count(14) : 0) + (kD < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += sD * DD / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, kD < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: WD(this.sprites.rain),
+          x: Math.random() * JD,
+          y: -20,
+          vx: 60 * (Math.random() - .5),
+          vy: wD([160, 320]),
+          gravity: 500,
+          drag: .2,
+          spin: 8 * (Math.random() - .5),
+          flutterSpeed: wD([6, 12]),
+          size: wD([.6, 1]),
+          lifeMs: 2200
+        }) : this.add({
+          sprite: this.sprites.spark,
+          motion: "float",
+          x: this.embersX + (Math.random() - .5) * Math.min(JD, 420),
+          y: FD * wD([.55, .8]),
+          vx: 20 * (Math.random() - .5),
+          vy: -wD([30, 70]),
+          drag: .6,
+          size: wD([.3, .6]),
+          lifeMs: wD([1200, 2e3]),
+          additive: !0
+        })
+      }
+      clear() {
+        var DD;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (DD = this.context) || void 0 === DD || DD.clearRect(0, 0, this.canvas.width, this.canvas.height)
+      }
+      stop() {
+        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
+      }
+      wake() {
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.Yj), this.canvas.style.visibility = "visible")
+      }
+      step(DD) {
+        const JD = DD / 1e3;
+        let FD = 0;
+        for (const kD of this.particles)
+          if (kD.ageMs += DD, !(kD.ageMs >= kD.lifeMs)) {
+            if ("converge" === kD.motion) {
+              const DD = kD.ageMs / kD.lifeMs,
+                JD = DD * DD * DD;
+              kD.x = kD.fromX + (kD.toX - kD.fromX) * JD, kD.y = kD.fromY + (kD.toY - kD.fromY) * JD
+            } else {
+              const DD = Math.pow(1 - kD.drag, JD);
+              kD.vx *= DD, kD.vy = kD.vy * DD + kD.gravity * JD, kD.x += kD.vx * JD, kD.y += kD.vy * JD, kD.y > kD.floorY && kD.vy > 0 && (kD.y = kD.floorY, kD.vy *= -.35, kD.vx *= .6, kD.floorY = 1 / 0)
+            }
+            kD.rotation += kD.spin * JD, kD.flutter += kD.flutterSpeed * JD, this.particles[FD++] = kD
+          } this.particles.length = FD
+      }
+      draw() {
+        const DD = this.context;
+        if (DD) {
+          DD.setTransform(1, 0, 0, 1, 0, 0), DD.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const JD of this.particles) {
+            const FD = JD.ageMs / JD.lifeMs,
+              kD = "converge" === JD.motion ? .35 + .65 * FD : Math.min(1, 4 * (1 - FD)),
+              sD = JD.size,
+              UD = Math.cos(JD.rotation) * sD,
+              xD = Math.sin(JD.rotation) * sD,
+              dD = 0 === JD.flutterSpeed ? 1 : Math.cos(JD.flutter);
+            DD.globalAlpha = kD, DD.globalCompositeOperation = JD.additive ? "lighter" : "source-over", DD.setTransform(UD * dD, xD * dD, -xD, UD, JD.x * this.scale, JD.y * this.scale);
+            const {
+              image: uD
+            } = JD.sprite;
+            DD.drawImage(uD, -uD.width / 2, -uD.height / 2)
+          }
+          DD.globalAlpha = 1, DD.globalCompositeOperation = "source-over"
+        }
+      }
+    }
+    var DJ = FD(4095),
+      JJ = FD(1978),
+      FJ = FD(1984),
+      kJ = FD(2420);
+    var sJ = FD(4575);
+    const UJ = 5e3;
+
+    function xJ(DD) {
+      let {
+        request: JD
+      } = DD;
+      const {
+        t: FD
+      } = (0, xD.I)(), {
+        userContext: sD
+      } = (0, rD.b)(), {
+        gift: LD,
+        preview: nD
+      } = JD, {
+        isTouchScreen: qD
+      } = (0, dD.p)(["isTouchScreen"]), ID = function(DD) {
+        var JD;
+        const FD = ND.i.find((JD => JD.id === DD));
+        return null !== (JD = null === FD || void 0 === FD ? void 0 : FD.id) && void 0 !== JD ? JD : "classic"
+      }(LD.wrap), cD = (TD = LD.gems) >= aD[3] ? 3 : TD >= aD[2] ? 2 : 1;
+      var TD;
+      const iD = `${ID}:t${cD}`,
+        [mD] = (0, kD.useState)((() => function(DD, JD) {
+          const [FD] = DD.cosmeticPacks;
+          let kD = null;
+          if ((0, DJ.f)(DD) ? kD = "rank" : void 0 === FD && DD.premiumCurrency > 0 && (kD = "gems"), void 0 === FD) return {
+            cosmetics: JD,
+            badge: kD
+          };
+          const sD = (0, JJ.i)(FD),
+            UD = void 0 === sD ? void 0 : FJ.d[sD];
+          if (void 0 !== UD) return {
+            cosmetics: UD.cosmetics,
+            badge: kD
+          };
+          const xD = {
+              ...JD
+            },
+            dD = new Set;
+          for (const uD of (0, kJ.i)(FD)) {
+            const [DD, JD] = uD.split("|");
+            dD.has(DD) || (dD.add(DD), xD[DD] = JD)
+          }
+          return {
+            cosmetics: xD,
+            badge: kD
+          }
+        }(LD.items, {
+          ...sD.getPlayerCosmetics()
+        }))),
+        [ED, YD] = (0, kD.useState)("arrive"),
+        [RD, gD] = (0, kD.useState)(0),
+        [vD, PD] = (0, kD.useState)(!1),
+        [lD, OD] = (0, kD.useState)(!1),
+        QD = (0, kD.useRef)(null),
+        XD = (0, kD.useRef)(null),
+        wD = {
+          box: (0, kD.useRef)(null),
+          body: (0, kD.useRef)(null),
+          lid: (0, kD.useRef)(null),
+          seam: (0, kD.useRef)(null),
+          character: (0, kD.useRef)(null),
+          ring: (0, kD.useRef)(null),
+          beam: (0, kD.useRef)(null),
+          flash: (0, kD.useRef)(null),
+          shake: (0, kD.useRef)(null),
+          canvas: (0, kD.useRef)(null)
+        };
+      (0, GD.h)("paused"), (0, kD.useEffect)((() => {
+        const DD = setTimeout((() => {
+          OD(!0)
+        }), UJ);
+        return () => {
+          clearTimeout(DD)
+        }
+      }), []), (0, kD.useEffect)((() => {
+        const DD = (0, sJ.b)(),
+          FD = wD.canvas.current,
+          kD = FD && !DD ? new AD(FD, {
+            wrap: ID,
+            tier: cD,
+            phone: qD
+          }) : null,
+          sD = () => {
+            null === kD || void 0 === kD || kD.resize()
+          };
+        window.addEventListener("resize", sD),
+          function(DD) {
+            for (const JD of ["wobble", "pop", "sparkle", "sting"]) bD.soundManager.preload(KD(JD, DD))
+          }(cD), YD("arrive");
+        const UD = new MD({
+          box: wD.box.current,
+          body: wD.body.current,
+          lid: wD.lid.current,
+          seam: wD.seam.current,
+          character: wD.character.current,
+          ring: wD.ring.current,
+          beam: wD.beam.current,
+          flash: wD.flash.current,
+          shake: wD.shake.current
+        }, {
+          tier: cD,
+          timeline: HD(cD),
+          reducedMotion: DD,
+          fx: kD,
+          onPhase: YD,
+          onOpened: () => {
+            var DD;
+            nD || ((0, uD.reportAnalyticsClick)({
+              id: "gift.open_anim",
+              value: iD
+            }), null === (DD = JD.onOpened) || void 0 === DD || DD.call(JD))
+          }
+        });
+        return XD.current = UD, UD.arrive(), () => {
+          window.removeEventListener("resize", sD), UD.dispose(), kD && (! function(DD) {
+            if (DD.frameMs.length < 10) return;
+            const JD = [...DD.frameMs].sort(((DD, JD) => DD - JD)),
+              FD = {
+                frames: JD.length,
+                medianFps: Math.round(1e3 / Math.max(JD[Math.floor(JD.length / 2)], 1)),
+                p95FrameMs: Math.round(JD[Math.floor(.95 * JD.length)])
+              };
+            window.giftOpeningFrames = FD, console.info("[gift-opening] frames", FD)
+          }(kD), kD.stop())
+        }
+      }), [RD]);
+      const WD = () => {
+          (0, fD.b)(JD)
+        },
+        xJ = () => {
+          var DD;
+          nD || (0, uD.reportAnalyticsClick)({
+            id: "gift.open_skip",
+            value: `${iD}:${ED}`
+          }), null === (DD = XD.current) || void 0 === DD || DD.skip()
+        },
+        dJ = vD || lD,
+        uJ = "arrive" === ED || "wait" === ED || "charge" === ED,
+        pJ = "charge" === ED || "reveal" === ED || "card" === ED || "wait" === ED && dJ,
+        zJ = {
+          "--gift-tier": oD[cD]
+        };
+      return (0, BD.jsx)(zD.d, {
+        className: "GiftOpeningScreen",
+        close: "done" === ED ? WD : pJ ? xJ : () => {},
+        togglePointerLock: !0,
+        forcePointerUnlock: !0,
+        globallyUniqueKey: "giftOpening",
+        closeOnPressBackground: !1,
+        children: (0, BD.jsxs)("div", {
+          className: UD()("GiftOpening", `GiftOpeningTier${cD}`, `GiftOpeningPhase_${ED}`, {
+            GiftOpeningDrawn: vD
+          }),
+          style: zJ,
+          ref: wD.shake,
+          children: [(0, BD.jsx)("div", {
+            className: "GiftOpeningBackdrop"
+          }), (0, BD.jsx)("div", {
+            className: "GiftOpeningRays"
+          }), (0, BD.jsxs)("div", {
+            className: "GiftOpeningStage",
+            children: [(0, BD.jsx)("div", {
+              className: "GiftOpeningBeam",
+              ref: wD.beam
+            }), (0, BD.jsxs)("div", {
+              className: "GiftOpeningCharacter",
+              ref: wD.character,
+              children: [(0, BD.jsx)(kD.Suspense, {
+                fallback: null,
+                children: (0, BD.jsx)(yD.b, {
+                  ref: QD,
+                  framing: "store",
+                  owner: "other",
+                  turntableFromYaw: uJ ? null : pD.c.store.yaw,
+                  loadingCover: vD,
+                  onReady: () => {
+                    var DD, JD;
+                    null === (DD = QD.current) || void 0 === DD || DD.resetCamera(), null === (JD = QD.current) || void 0 === JD || JD.setAllCosmetics(mD.cosmetics)
                   },
-                  ...void 0 !== op && {
-                    skin: np("skin", "0", op)
+                  onDrawn: () => {
+                    PD(!0)
                   }
                 })
-              },
-              children: (0, Fp.jsx)("div", {
-                className: "OnboardingPresetImage",
-                style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${gp}_preview.png)`
-                }
-              })
-            }, gp)
-          }))
-        }), Tp && (0, Fp.jsx)(yp, {
-          open: op,
-          onToggle: gp
-        }), op && (0, Fp.jsxs)("div", {
-          ref: Rp,
-          id: Ap,
-          className: "OnboardingMore",
-          children: [(0, Fp.jsx)("div", {
-            className: "OnboardingMorePreview",
-            children: (0, Fp.jsx)(Vp.d, {
-              cosmetics: Up
-            })
-          }), (0, Fp.jsxs)("div", {
-            className: "OnboardingMoreColours",
-            children: [(0, Fp.jsx)(Xp, {
-              label: Dp("homePage:onboardingEyeColour"),
-              colours: Lp,
-              picked: null === cp || void 0 === cp ? void 0 : cp[1],
-              onPick: pp => {
-                var op;
-                (0, jp.k)("eyes"), lp.current.eyes = pp, mp({
-                  eyes: np("eyes", null !== (op = null === cp || void 0 === cp ? void 0 : cp[0]) && void 0 !== op ? op : "0", pp)
+              }), !uJ && !vD && (0, BD.jsx)("div", {
+                className: "GiftOpeningHead",
+                children: (0, BD.jsx)(hD.b, {
+                  cosmetics: mD.cosmetics
                 })
-              }
-            }), (0, Fp.jsx)(Xp, {
-              label: Dp("homePage:onboardingSkinColour"),
-              colours: kp,
-              picked: null === Gp || void 0 === Gp ? void 0 : Gp[1],
-              onPick: pp => {
-                (0, jp.k)("skin"), lp.current.skin = pp, mp({
-                  skin: np("skin", "0", pp)
+              }), mD.badge && (0, BD.jsx)("div", {
+                className: "GiftOpeningBadge",
+                children: "gems" === mD.badge ? (0, BD.jsx)(eD.f, {}) : (0, BD.jsx)(tD.e, {
+                  name: "bolt"
                 })
-              }
+              })]
+            }), (0, BD.jsx)(SD, {
+              wrap: ID,
+              className: UD()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === ED
+              }),
+              rootRef: wD.box,
+              bodyRef: wD.body,
+              lidRef: wD.lid,
+              seamRef: wD.seam
+            }), (0, BD.jsx)("div", {
+              className: "GiftOpeningRing",
+              ref: wD.ring
             })]
-          })]
-        })]
-      })
-    }
-    var Wp = gp(988),
-      cp = gp(106),
-      Gp = gp(2879);
-
-    function wp(pp) {
-      let {
-        disabled: op,
-        loading: gp,
-        onPress: Zp,
-        withIcon: Tp
-      } = pp;
-      const {
-        t: zp
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)(Ip.d, {
-        className: "OnboardingSignInButton",
-        disabled: op,
-        loading: gp,
-        onClick: Zp,
-        children: [Tp && (0, Fp.jsx)(Rp.e, {
-          name: "user"
-        }), zp("appPrompts:signInAction")]
-      })
-    }
-
-    function Pp(pp) {
-      const {
-        t: op
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)("div", {
-        className: "OnboardingSignIn",
-        children: [(0, Fp.jsx)(Rp.e, {
-          className: "OnboardingSignInIcon",
-          name: "user"
-        }), (0, Fp.jsxs)("div", {
-          className: "OnboardingSignInText",
-          children: [(0, Fp.jsx)("span", {
-            children: op("appPrompts:signInTitle")
-          }), (0, Fp.jsx)("span", {
-            className: "OnboardingSignInOptional",
-            children: op("appPrompts:optional")
-          })]
-        }), (0, Fp.jsx)(wp, {
-          ...pp,
-          withIcon: !1
-        })]
-      })
-    }
-    var Hp = gp(1597),
-      Yp = gp(18),
-      xp = gp(37906),
-      Qp = gp(1962),
-      Ep = gp(2279);
-
-    function hp(pp) {
-      const {
-        t: op
-      } = (0, Op.D)(), {
-        userContext: gp,
-        isUserContextUpdating: Tp
-      } = (0, Sp.d)(), zp = Tp ? null : gp.getPlayerName(), Dp = (0, Zp.useRef)(null), [ap, Bp] = (0, Zp.useState)((() => null === zp ? (0, Hp.h)() : null)), [lp, bp] = (0, Zp.useState)(null), [qp, Cp] = (0, Zp.useState)(!1), [ip, Up] = (0, Zp.useState)(!1), rp = (0, Zp.useRef)("Ol"), dp = (0, vp.d)(), Vp = (0, Zp.useRef)(null !== ap), Ap = (0, Zp.useRef)(!1), yp = (0, Zp.useRef)(null), sp = null !== ap && void 0 !== ap ? ap : zp, Jp = (0, Zp.useRef)(null), Lp = pp => {
-        Dp.current && (Dp.current.value = pp), Bp(pp)
-      }, kp = (0, Zp.useRef)(!1);
-      (0, Zp.useEffect)((() => {
-        var pp, op;
-        !ip && kp.current && (kp.current = !1, null === (pp = Dp.current) || void 0 === pp || pp.focus(), null === (op = Dp.current) || void 0 === op || op.select())
-      }), [ip]);
-      const Mp = (0, Zp.useRef)(null);
-      (0, Zp.useEffect)((() => {
-        var pp;
-        null !== lp && (null === (pp = Mp.current) || void 0 === pp || pp.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [lp]);
-      const np = (pp, op) => {
-        const gp = document.activeElement === Dp.current || kp.current;
-        Up(!0), bp(null), pp.then((pp => {
-          dp.current && (Up(!1), kp.current = gp, op(pp))
-        }))
-      };
-      (0, Zp.useEffect)((() => {
-        var pp, op;
-        Yp.b.get("isTouchScreen") || (null === (pp = Dp.current) || void 0 === pp || pp.focus(), null === (op = Dp.current) || void 0 === op || op.select())
-      }), []);
-      const Xp = () => {
-          (0, jp.m)(rp.current), pp()
-        },
-        mp = (pp, op) => {
-          var gp, Zp;
-          if (yp.current === pp) return rp.current = null !== (gp = null === (Zp = Jp.current) || void 0 === Zp ? void 0 : Zp.outcome) && void 0 !== gp ? gp : "Ol", void Xp();
-          yp.current = pp, bp(op)
-        },
-        Wp = pp => "refused" === pp.outcome ? pp.message : op((0, xp.g)(pp.failure)),
-        cp = pp => !(pp.length >= Hp.k) && (bp({
-          kind: "error",
-          message: op("homePage:changeNameMinLengthError", {
-            length: Hp.k
-          })
-        }), !0),
-        Gp = pp => {
-          var Zp, Tp, Op;
-          pp.toLowerCase() !== (null === (Zp = null !== (Tp = null === (Op = Jp.current) || void 0 === Op ? void 0 : Op.name) && void 0 !== Tp ? Tp : zp) || void 0 === Zp ? void 0 : Zp.toLowerCase()) ? cp(pp) || np((0, xp.d)(gp, pp), (gp => {
-            "taken" !== gp.outcome ? "refused" !== gp.outcome && "failed" !== gp.outcome ? gp.name !== pp ? (rp.current = "suffixed", Jp.current = {
-              name: gp.name,
-              outcome: rp.current
-            }, Lp(gp.name), bp({
-              kind: "suffixed",
-              taken: pp,
-              name: gp.name
-            })) : Xp() : mp(pp, {
-              kind: "error",
-              message: Wp(gp)
-            }) : mp(pp, {
-              kind: "error",
-              message: op("homePage:onboardingNameAllTaken")
-            })
-          })) : Xp()
-        };
-      (0, Zp.useEffect)((() => {
-        if (!ip || null !== zp || !Ap.current) return;
-        const pp = setTimeout((() => {
-          Ap.current = !1, Up(!1), mp(sp, {
-            kind: "noAccount"
-          })
-        }), 2e4);
-        return () => {
-          clearTimeout(pp)
-        }
-      }), [ip, zp]), (0, Zp.useEffect)((() => {
-        if (null === zp) return;
-        const pp = Vp.current && "Ol" === rp.current && gp.isLoggedIn();
-        Vp.current = !1, yp.current = null, "noAccount" === (null === lp || void 0 === lp ? void 0 : lp.kind) && bp(null), pp && Lp(zp), Ap.current && (Ap.current = !1, Up(!1), Gp(pp ? zp : sp))
-      }), [zp]);
-      const wp = "error" === (null === lp || void 0 === lp ? void 0 : lp.kind) ? lp.message : "noAccount" === (null === lp || void 0 === lp ? void 0 : lp.kind) ? op("homePage:onboardingNameNoAccount") : null;
-      return {
-        field: (0, Fp.jsxs)("div", {
-          className: "OnboardingNameField",
-          ref: Mp,
-          onFocus: pp => {
-            pp.target === Dp.current && Cp(!0)
-          },
-          children: [(0, Fp.jsx)("div", {
-            className: "OnboardingSubtitle",
-            children: op("general:name")
-          }), null === sp && (0, Fp.jsx)(Qp.d, {}), null !== sp && (0, Fp.jsxs)("div", {
-            className: "OnboardingNameRow",
-            children: [(0, Fp.jsx)(Ep.b, {
-              className: "OnboardingNameInput",
-              ariaLabel: op("general:name"),
-              maxLength: Hp.i,
-              defaultValue: sp,
-              domRef: Dp,
-              forcedText: ip ? sp : null,
-              onEnter: () => {
-                var pp;
-                null === (pp = Dp.current) || void 0 === pp || pp.blur()
-              },
-              onValueChange: pp => {
-                const gp = (0, Hp.m)(pp);
-                gp !== pp && Dp.current && (Dp.current.value = gp), bp(gp !== pp ? {
-                  kind: "error",
-                  message: op("homePage:nameCharacters")
-                } : null), gp !== sp && (rp.current = "changed"), Bp(gp)
-              }
-            }), (0, Fp.jsx)(Ip.d, {
-              className: "OnboardingRandomName",
-              ariaLabel: op("homePage:onboardingRandomName"),
-              disabled: ip,
-              onClick: () => {
-                (() => {
-                  if (bp(null), null === zp || gp.isLoggedIn()) return Lp((0, Hp.h)()), void(rp.current = "rolled");
-                  np((0, xp.k)(gp), (pp => {
-                    var op, Zp;
-                    if ("refused" === pp.outcome || "failed" === pp.outcome) return Lp(gp.getPlayerName()), rp.current = null !== (op = null === (Zp = Jp.current) || void 0 === Zp ? void 0 : Zp.outcome) && void 0 !== op ? op : "Ol", void bp({
-                      kind: "error",
-                      message: Wp(pp)
-                    });
-                    rp.current = "rolled", Jp.current = {
-                      name: pp.name,
-                      outcome: "rolled"
-                    }, Lp(pp.name)
-                  }))
-                })()
-              },
-              children: (0, Fp.jsx)(Rp.e, {
-                name: "dice"
+          }), (0, BD.jsx)("canvas", {
+            className: "GiftOpeningFx",
+            ref: wD.canvas
+          }), (0, BD.jsx)("div", {
+            className: "GiftOpeningFlash",
+            ref: wD.flash
+          }), uJ && (0, BD.jsxs)("div", {
+            className: "GiftOpeningTitle",
+            children: [(0, BD.jsx)("div", {
+              className: "SmallTextBold",
+              children: FD("giftOpening:sentYou", {
+                name: LD.senderName
               })
+            }), (0, BD.jsx)(ZD, {
+              gift: LD
             })]
-          }), "suffixed" === (null === lp || void 0 === lp ? void 0 : lp.kind) && (0, Fp.jsx)("div", {
-            className: "OnboardingNameNote",
-            children: op("homePage:onboardingNameSuffixed", {
-              taken: lp.taken,
-              name: lp.name
-            })
-          }), null !== wp && (0, Fp.jsx)("div", {
-            className: "OnboardingNameNote OnboardingNameError",
-            children: wp
-          })]
-        }),
-        submit: () => {
-          if (!ip && null !== sp) {
-            if (null === zp) {
-              if (cp(sp)) return;
-              return kp.current = document.activeElement === Dp.current, Ap.current = !0, Up(!0), void bp(null)
-            }
-            Gp(sp)
-          }
-        },
-        busy: ip,
-        ready: null !== sp,
-        hadFocus: qp
-      }
-    }
-
-    function tp(pp) {
-      return pp < 500
-    }
-
-    function ep(pp) {
-      return pp < 320
-    }
-
-    function fp() {
-      const pp = {
-          finished: !1,
-          signIn: !1
-        },
-        op = {
-          press: null
-        };
-      return ap.NotificationProvider.showCustomPopup({
-        body: gp => (0, Fp.jsx)(Kp, {
-          onFinish: op => {
-            pp.finished || ((0, jp.h)(), op && (0, jp.s)(), pp.finished = !0, pp.signIn = op, gp())
-          },
-          doneRef: op
-        }),
-        middleScreenPopupClassName: "OnboardingPopup",
-        disableExitButton: !0,
-        ignoreBackgroundPress: !0,
-        aboveTouchKeyboard: !0,
-        dismiss: () => {
-          var pp;
-          null === (pp = op.press) || void 0 === pp || pp.call(op)
-        },
-        onClose: () => {
-          pp.finished || (0, jp.e)(), pp.signIn && (0, Bp.f)()
-        }
-      })
-    }
-
-    function Kp(pp) {
-      let {
-        onFinish: op,
-        doneRef: gp
-      } = pp;
-      const {
-        t: Tp
-      } = (0, Op.D)(), [ap, Bp] = (0, Zp.useState)(!1), qp = (0, Zp.useRef)(!1), Cp = hp((() => {
-        op(qp.current)
-      })), ip = pp => {
-        qp.current = pp, Bp(pp), Cp.submit()
-      };
-      (0, Zp.useEffect)((() => {
-        !Cp.busy && ap && Bp(!1)
-      }), [Cp.busy, ap]);
-      const Up = Cp.busy ? ap ? "signIn" : "done" : null,
-        rp = pp => ({
-          loading: Up === pp,
-          disabled: !Cp.ready || null !== Up && Up !== pp
-        }),
-        dp = Cp.ready && !Cp.busy ? () => {
-          ip(!1)
-        } : null,
-        Vp = function() {
-          const pp = "one_screen_signin" === Wp.c.onboarding_popup_v1 && (0, cp.isMobileApp)(),
-            [op, gp] = (0, Zp.useState)(!1),
-            Tp = (0, vp.d)();
-          (0, Zp.useEffect)((() => {
-            pp && (0, Gp.g)().then((pp => {
-              Tp.current && gp(pp)
-            }))
-          }), [pp, Tp]);
-          const {
-            userContext: zp,
-            isUserContextUpdating: Op
-          } = (0, Sp.d)(), [Dp, ap] = (0, Zp.useState)(!Op);
-          (0, Zp.useEffect)((() => {
-            Op || ap(!0)
-          }), [Op]);
-          const Bp = pp && op && Dp && !zp.isLoggedIn(),
-            Ip = (0, Zp.useRef)(!1);
-          return (0, Zp.useEffect)((() => {
-            Bp && !Ip.current && (Ip.current = !0, (0, jp.r)())
-          }), [Bp]), Bp
-        }(),
-        Rp = () => {
-          ip(!0)
-        };
-      (0, Zp.useEffect)((() => (gp.press = dp, () => {
-        gp.press = null
-      })));
-      const [Ap, sp] = (0, Zp.useState)(!1), Jp = function(pp) {
-        const [op, gp] = (0, Zp.useState)(!1);
-        return (0, Zp.useLayoutEffect)((() => {
-          if (pp) return (0, Dp.b)((pp => {
-            let {
-              height: op
-            } = pp;
-            gp(ep(op))
-          }))
-        }), [pp]), pp && op
-      }(Cp.hadFocus), Lp = (0, Zp.useRef)(null);
-      (0, Zp.useLayoutEffect)((() => {
-        Jp && Lp.current && (Lp.current.scrollTop = 0)
-      }), [Jp]);
-      const kp = (0, bp.p)(((pp, op) => tp(op))) || Jp,
-        Mp = () => {
-          sp(!Ap)
-        };
-      return (0, Zp.useEffect)((() => {
-        (0, jp.n)()
-      }), []), (0, Fp.jsxs)("div", {
-        className: zp()("Onboarding", {
-          OnboardingShort: Jp
-        }),
-        children: [(0, Fp.jsx)(lp.b, {
-          children: Tp("homePage:onboardingTitle")
-        }), (0, Fp.jsxs)("div", {
-          className: "OnboardingBody",
-          ref: Lp,
-          children: [Cp.field, (0, Fp.jsx)(mp, {
-            moreOptions: Ap,
-            onToggleMoreOptions: Mp,
-            moreOptionsBelowPresets: !kp
-          })]
-        }), Vp && !kp && (0, Fp.jsx)(Pp, {
-          ...rp("signIn"),
-          onPress: Rp
-        }), (0, Fp.jsxs)("div", {
-          className: "OnboardingFooter",
-          children: [kp && (0, Fp.jsx)(yp, {
-            open: Ap,
-            onToggle: Mp
-          }), Vp && kp && (0, Fp.jsx)(wp, {
-            ...rp("signIn"),
-            onPress: Rp,
-            withIcon: !0
-          }), (0, Fp.jsx)(Ip.m, {
-            className: "OnboardingPrimaryButton",
-            padDefaultFocus: !0,
-            ...rp("done"),
+          }), "wait" === ED && dJ && (0, BD.jsx)("div", {
+            className: "GiftOpeningHint SmallTextBold",
+            children: FD("giftOpening:tapToOpen")
+          }), (0, BD.jsx)(CD, {
+            gift: LD,
+            shown: "card" === ED || "done" === ED
+          }), "done" !== ED && (0, BD.jsx)("button", {
+            type: "button",
+            className: "GiftOpeningTap",
+            "data-pad-default-focus": !0,
+            "aria-label": FD("giftOpening:tapToOpen"),
             onClick: () => {
-              ip(!1)
+              var DD;
+              ("wait" !== ED || dJ) && (null === (DD = XD.current) || void 0 === DD || DD.tap())
+            }
+          }), pJ && (0, BD.jsxs)(jD.l, {
+            className: "GiftOpeningSkip",
+            onClick: xJ,
+            children: [FD("giftOpening:skip"), " ", (0, BD.jsx)(tD.e, {
+              name: "arrow-right"
+            })]
+          }), "done" === ED && (0, BD.jsx)(VD, {
+            gift: LD,
+            preview: nD,
+            analyticsValue: iD,
+            onReplay: () => {
+              gD(RD + 1)
             },
-            children: Tp("homePage:onboardingDone")
+            onClose: WD
           })]
-        })]
+        })
       })
     }
   },
-  38470: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op
+  38043: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => sD
     });
-    var Zp = gp(2611),
-      Tp = gp(2011);
-    const zp = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
-      }
-      save(pp, op) {
-        pp !== this.userContext && this.sendHeld(), this.userContext = pp;
-        for (const [Zp, Tp] of op) this.pending.set(Zp, Tp);
-        if (null !== this.timer) return;
-        const gp = this.lastSentAt + 1100 - Date.now();
-        gp <= 0 ? this.send(pp) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), gp), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(pp) {
-        const op = Array.from(this.pending, (pp => {
-          let [op, gp] = pp;
-          return {
-            bZ: op,
-            jZ: gp
-          }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now(), Tp.d.updateCosmetics(pp, op).catch((pp => {
-          console.error("Failed to update cosmetics", pp)
+    var kD = FD(3278);
+
+    function sD(DD) {
+      return DD === (0, kD.e)().XE ? (0, kD.e)().pY : DD
+    }
+  },
+  38034: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      soundManager: () => ZD,
+      soundVolumes: () => ID
+    });
+    var kD = FD(12619),
+      sD = FD(870),
+      UD = FD(7616),
+      xD = FD(12612),
+      dD = FD(38040),
+      uD = FD(38095),
+      pD = FD(38043),
+      zD = FD(439),
+      jD = FD.n(zD),
+      tD = FD(3278),
+      eD = FD(38087),
+      yD = FD(22),
+      hD = FD(18),
+      rD = FD(38047),
+      GD = FD(38054),
+      BD = FD(38059),
+      LD = FD(38062),
+      SD = FD(38075),
+      fD = FD(38077),
+      nD = FD(38084);
+    const qD = new Set(["note"]),
+      ID = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const cD = {
+      stop: () => cD,
+      fade: () => cD,
+      rate: () => cD,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => cD,
+      setPannerAttr: () => cD,
+      setPosition: () => cD,
+      setMuffle: () => cD
+    };
+    class CD {
+      constructor(DD, JD) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new uD.f, this._volumeMultiplier.setMultiplierType("globalVolume", JD), this._howl = (0, dD.countDecodesAs)(new UD.Howl({
+          src: [...(0, kD.z)(DD).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
         }))
       }
-    };
-
-    function Op(pp, op) {
-      for (const [gp, Zp] of op) pp.setPlayerCosmetics(gp, Zp);
-      if (null === Zp.gameBridge.latest("connectedGame").websocketUrl) zp.save(pp, op);
-      else
-        for (const [gp, Tp] of op) Zp.gameBridge.send("updateMyCosmetic", {
-          bZ: gp,
-          jZ: Tp
+      play() {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JD = this._howl.play(xD.c);
+        DD && this._howl.loop(!0, JD);
+        let FD = 1;
+        (0, xD.e)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), JD);
+        const kD = {
+          stop: () => {
+            var DD;
+            return null === (DD = this.liveHowl()) || void 0 === DD || DD.stop(JD), kD
+          },
+          fade: (DD, FD, sD) => {
+            var UD;
+            return null === (UD = this.liveHowl()) || void 0 === UD || UD.fade(DD, FD, sD, JD), kD
+          },
+          rate: DD => {
+            var FD;
+            return null === (FD = this.liveHowl()) || void 0 === FD || FD.rate(DD, JD), kD
+          },
+          stopsAtOnce: () => this._howl.playing(JD) && !this._howl._playLock,
+          isAlive: () => {
+            const DD = this._howl._soundById(JD);
+            return !this._loadFailed && !!DD && !DD._ended
+          },
+          getDurationMs: () => this._howl._soundById(JD) ? 1e3 * this._howl.duration(JD) / this._howl.rate(JD) : 0,
+          getVolume: () => FD * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => FD,
+          setRelativeVolume: DD => {
+            if (DD > 1) throw new Error("Volume should be <= 1");
+            FD = hD.e.get("soundOnFromAd") ? DD : 0;
+            const sD = this.liveHowl();
+            return sD && (0, xD.e)(sD, Math.min(1, FD * this._volumeMultiplier.getTotalMultipliedVal()), JD), kD
+          },
+          setPannerAttr: DD => {
+            let {
+              coneInnerAngle: FD,
+              coneOuterAngle: sD = 360,
+              coneOuterGain: UD,
+              distanceModel: xD,
+              maxDistance: dD,
+              panningModel: uD,
+              refDistance: pD,
+              rolloffFactor: zD
+            } = DD;
+            return this._setPannerAttr({
+              id: JD,
+              coneInnerAngle: FD,
+              coneOuterAngle: sD,
+              coneOuterGain: UD,
+              distanceModel: xD,
+              maxDistance: dD,
+              panningModel: uD,
+              refDistance: pD,
+              rolloffFactor: zD
+            }), kD
+          },
+          setPosition: DD => {
+            var FD;
+            return null === (FD = this.liveHowl()) || void 0 === FD || FD.pos(DD[2], DD[1], DD[0], JD), kD
+          },
+          setMuffle: DD => {
+            const FD = this.liveHowl();
+            return FD && (0, nD.d)(FD, JD, DD), kD
+          }
+        };
+        return kD
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, xD.i)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(DD) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", DD), this._howl.volume(DD)
+      }
+      _setPannerAttr(DD) {
+        let {
+          id: JD,
+          coneInnerAngle: FD = 360,
+          coneOuterAngle: kD = 360,
+          coneOuterGain: sD = 0,
+          distanceModel: UD = "inverse",
+          maxDistance: xD = 1e3,
+          panningModel: dD = "HRTF",
+          refDistance: uD = eD.e,
+          rolloffFactor: pD = 1
+        } = DD;
+        const zD = this.liveHowl();
+        if (null === zD) return;
+        zD.pannerAttr({
+          coneOuterAngle: kD
+        }, JD);
+        const jD = {
+          coneInnerAngle: FD,
+          coneOuterAngle: kD,
+          coneOuterGain: sD,
+          distanceModel: UD,
+          maxDistance: xD,
+          panningModel: dD,
+          refDistance: uD,
+          rolloffFactor: pD
+        };
+        zD.pannerAttr(jD, JD)
+      }
+    }
+    const ZD = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new rD.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, yD.h.subscribe("appManagerUpdated|soundVolume", (DD => {
+          const JD = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const FD of JD) FD.setGlobalVolume(DD)
+        }))
+      }
+      play(DD, JD) {
+        var FD;
+        let UD, xD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (FD = (0, tD.e)()) || void 0 === FD ? void 0 : FD.pY,
+          dD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eD.c,
+          uD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : eD.e,
+          zD = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var yD;
+        (0, tD.e)() ? UD = !!Array.isArray(xD) || (0, pD.b)(xD) !== (null === (yD = (0, tD.e)()) || void 0 === yD ? void 0 : yD.pY): UD = !1;
+        const hD = (0, kD.o)(DD),
+          GD = this.loadSound(UD ? this.spatialSounds : this.stereoSounds, DD);
+        if (!UD) {
+          const DD = GD.play(zD);
+          return DD.setRelativeVolume(JD), DD
+        }
+        const BD = (0, tD.e)(),
+          LD = Array.isArray(xD) ? xD : BD.wZ.PB(xD),
+          SD = BD.wZ.PB(BD.pY);
+        if (!LD || jD().sqrDist(LD, SD) > dD * dD) return cD;
+        let nD;
+        if (!zD) {
+          if (!this.spatialVoices.admit({
+              group: qD.has(hD) ? null : (0, rD.j)(DD),
+              loudness: (0, rD.g)(JD, jD().Dp(LD, SD), uD),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var DD, JD;
+                return null !== (DD = null === (JD = nD) || void 0 === JD ? void 0 : JD.getDurationMs()) && void 0 !== DD ? DD : 0
+              },
+              isAlive: () => {
+                var DD, JD;
+                return null !== (DD = null === (JD = nD) || void 0 === JD ? void 0 : JD.isAlive()) && void 0 !== DD && DD
+              },
+              canStop: () => {
+                var DD, JD;
+                return null !== (DD = null === (JD = nD) || void 0 === JD ? void 0 : JD.stopsAtOnce()) && void 0 !== DD && DD
+              },
+              stop: () => {
+                var DD;
+                null === (DD = nD) || void 0 === DD || DD.stop()
+              }
+            })) return cD
+        }
+        return nD = GD.play(zD), nD.setRelativeVolume(JD), nD.setPannerAttr({
+          refDistance: uD
+        }), nD.setPosition([LD[0], LD[1] + sD.g.ke * sD.g.playerEyeToHeightRatio, LD[2]]), !zD && (0, fD.k)() && (0, fD.h)(hD, DD, LD[0] - SD[0], LD[2] - SD[2]), nD
+      }
+      preload(DD) {
+        const JD = (0, kD.v)(DD) ? [DD] : (0, kD.A)(DD);
+        if (0 === JD.length) throw new Error(`Invalid sound name ${DD} (no sound has it or starts with it)`);
+        for (const FD of JD) this.loadSound(this.stereoSounds, FD)
+      }
+      preloadAtIdle(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LD.d;
+        const FD = DD.filter((DD => !this.idlePreloads.has(DD)));
+        for (const sD of FD) this.idlePreloads.add(sD);
+        const kD = this.idlePreloadGeneration;
+        (0, BD.b)(FD, {
+          ...JD,
+          yD: () => kD !== this.idlePreloadGeneration,
+          fetchFile: DD => {
+            this.idlePreloads.delete(DD);
+            try {
+              return this.preload(DD), Promise.resolve()
+            } catch (JD) {
+              return Promise.reject(JD)
+            }
+          }
         })
-    }
-  },
-  37906: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => rp,
-      g: () => Bp,
-      h: () => Cp,
-      k: () => qp
-    });
-    var Zp = gp(762),
-      Tp = gp(1597),
-      zp = gp(1531),
-      Op = gp(1446),
-      Dp = gp(2339);
-    const ap = {
-      offline: "homePage:onboardingNameNoAccount",
-      outdated: "general:updatedReloading",
-      busy: "homePage:changeNameTooFast",
-      server: "homePage:changeNameFailed"
-    };
-
-    function Bp(pp) {
-      return ap[pp]
-    }
-
-    function Ip(pp) {
-      return (0, Dp.d)(pp) ? "outdated" : pp instanceof Zp.b ? 429 === pp.httpCode ? "busy" : "server" : "offline"
-    }
-
-    function lp(pp, op, gp) {
-      return (0, Op.postJsonWithMetricsCookiesAndJsonResponse)(`${zp.clientSideServerUrls.indexUrl}${op}`, gp, {
-        retries: 3
-      }, pp.getMetricsCookies()).catch((pp => (console.error("Bad response from the server when trying to change name:", op, pp), {
-        outcome: "failed",
-        failure: Ip(pp)
-      })))
-    }
-
-    function bp(pp) {
-      return "outcome" in pp && "failed" === pp.outcome
-    }
-
-    function jp(pp) {
-      return console.error("Error when trying to get with new name from DB", pp), {
-        outcome: "refused",
-        message: pp
       }
-    }
-    async function qp(pp) {
-      const op = await lp(pp, "/index/name/random", {});
-      return bp(op) ? op : "err" in op ? jp(op.err) : (pp.setPlayerName(op.name), {
-        outcome: "changed",
-        name: op.name
-      })
-    }
-    async function Cp(pp, op) {
-      const gp = await lp(pp, "/index/name/update", {
-        name: op
-      });
-      return bp(gp) ? gp : "err" in gp ? jp(gp.err) : gp.nameExists ? {
-        outcome: "taken"
-      } : (pp.setPlayerName(op), {
-        outcome: "changed",
-        name: op
-      })
-    }
-
-    function ip(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Zp = 1 === op ? 1 : 10 ** (op - 1),
-        zp = String(Zp + Math.floor(gp() * (10 ** op - Zp)));
-      return `${pp.slice(0,Tp.i-op)}${zp}`
-    }
-    const Up = [1, 2, 3, 4];
-    async function rp(pp, op) {
-      const gp = await Cp(pp, op);
-      if ("taken" !== gp.outcome) return gp;
-      for (const Zp of Up) {
-        const gp = ip(op, Zp),
-          Tp = await Cp(pp, gp);
-        if ("taken" !== Tp.outcome) return Tp
+      loadSound(DD, JD) {
+        const FD = DD[JD];
+        if (FD) return FD;
+        const sD = this.makeSound(DD, JD);
+        for (const xD of null !== (UD = (0, kD.y)(JD)) && void 0 !== UD ? UD : []) {
+          var UD;
+          DD[xD] || this.makeSound(DD, xD)
+        }
+        return sD
       }
-      return {
-        outcome: "taken"
+      makeSound(DD, JD) {
+        (0, LD.g)(JD);
+        const FD = new CD(JD, hD.e.get("soundVolume"));
+        return DD[JD] = FD, FD
+      }
+      freeSoundsAfterGame() {
+        (0, SD.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const DD of [this.stereoSounds, this.spatialSounds])
+          for (const [JD, FD] of Object.entries(DD)) !GD.c.has((0, kD.o)(JD)) && FD.loaded() && (FD.unloadOnceIdle(), delete DD[JD])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,673 +1,665 @@
 export const id = 160;
 export const ids = [160];
 export const modules = {
-  37774: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ap,
-      g: () => bp,
-      i: () => Ip,
-      k: () => Dp,
-      l: () => lp,
-      n: () => Op
+  7781: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => zD,
+      f: () => pD
     });
-    var Zp = gp(2348);
-    let Tp = !1;
-    const zp = [];
+    var kD = FD(66),
+      sD = FD(1862),
+      UD = FD(1447),
+      xD = FD(105),
+      dD = FD(5864),
+      uD = FD(1349);
 
-    function Op(pp) {
-      if (pp !== Tp) {
-        Tp = pp;
-        for (const pp of zp) pp()
-      }
-    }
-
-    function Dp(pp) {
-      zp.push(pp)
+    function pD() {
+      return !(0, xD.isMobile)()
     }
 
-    function ap() {
-      return Tp
-    }
-    const Bp = [];
-
-    function Ip() {
-      for (const pp of Bp) pp()
-    }
-
-    function lp(pp) {
-      Bp.push(pp)
-    }
-
-    function bp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return Tp || (0, Zp.isTextEntry)(pp)
-    }
-  },
-  11696: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op,
-      d: () => zp
-    });
-    var Zp = gp(2581);
-    const Tp = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      zp = pp => "string" === typeof pp.icon && "" !== pp.icon && "string" === typeof pp.keycode && Tp.test(pp.keycode),
-      Op = pp => "Space" === pp ? "_" : Zp.g[pp]
-  },
-  41261: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp,
-      h: () => Op,
-      l: () => Dp
-    });
-    let Zp = !1;
-    const Tp = [];
-
-    function zp() {
-      return Zp
-    }
-
-    function Op(pp) {
-      if (Zp === pp) return !1;
-      Zp = pp;
-      for (const op of Tp) op();
-      return !0
-    }
-
-    function Dp(pp) {
-      Tp.push(pp)
-    }
-  },
-  41898: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp
-    });
-    class Zp {
-      constructor(pp) {
-        this.events = pp, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
-      }
-      addSample(pp, op) {
-        if (null === pp) return this.recent.length = 0, void this.endEpisode(op);
-        if (this.sampleSum += pp, this.sampleCount++, this.recent.push(pp), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, pp), this.episode.sum += pp, this.episode.count++), this.recent.length < 5) return;
-        const gp = function(pp) {
-          let op = 0;
-          for (const gp of pp) op += gp;
-          return op / pp.length
-        }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? gp : Math.min(this.minWindowAvg, gp), null === this.episode && gp < 20 ? (this.episode = {
-          startedAtMs: op - 5e3,
-          minFps: Math.min(...this.recent),
-          sum: 5 * gp,
-          count: 5
-        }, this.events.onEpisodeStarted(gp)) : null !== this.episode && gp >= 25 && this.endEpisode(op)
-      }
-      endEpisode(pp) {
-        if (null === this.episode) return;
-        const {
-          startedAtMs: op,
-          minFps: gp,
-          sum: Zp,
-          count: Tp
-        } = this.episode;
-        this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: op,
-          durationMs: pp - op,
-          minFps: zp(gp),
-          avgFps: zp(Zp / Tp)
-        })
-      }
-      getTags() {
-        return null === this.minWindowAvg ? null : {
-          fps_min_bucket: Tp(this.minWindowAvg),
-          fps_avg_bucket: Tp(this.sampleSum / this.sampleCount)
-        }
-      }
-    }
-
-    function Tp(pp) {
-      return pp < 15 ? "<15" : pp < 30 ? "15-30" : pp < 50 ? "30-50" : "50+"
-    }
-
-    function zp(pp) {
-      return Math.round(10 * pp) / 10
-    }
-  },
-  41869: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
-    });
-    var Zp = gp(1722);
-
-    function Tp(pp) {
-      if ("error" === pp.type) {
-        const {
-          error: op,
-          filename: gp
-        } = pp;
-        return op instanceof Error && (gp.startsWith(window.location.origin) || gp.startsWith("wasm://"))
-      }
-      const op = pp.reason;
-      if (op instanceof Error) {
-        var gp;
-        const pp = `${op.name}: ${op.message}`;
-        return !(0, Zp.t)(null !== (gp = op.stack) && void 0 !== gp ? gp : "") && !(0, Zp.o)(pp) && !(0, Zp.s)(pp)
-      }
-      return "string" === typeof op && !(0, Zp.o)(op)
-    }
-  },
-  41871: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Mp
-    });
-    var Zp = gp(18),
-      Tp = gp(2637),
-      zp = gp(41261),
-      Op = gp(20),
-      Dp = gp(2147),
-      ap = gp(41879),
-      Bp = gp(37774),
-      Ip = gp(11696),
-      lp = gp(2255),
-      bp = gp(41344),
-      jp = gp(3329),
-      qp = gp(41886),
-      Cp = gp(2573),
-      ip = gp(33),
-      Up = gp(41825),
-      rp = gp(9145),
-      dp = gp(5524),
-      Vp = gp(55);
-    const vp = [...Object.values(Vp.h).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      Sp = {
-        forward: "forward",
-        backward: "backward",
-        left: "left",
-        right: "right",
-        jump: "jump",
-        sprint: "sprint",
-        crouch: "crouch",
-        "primary-fire": "primary",
-        "alt-fire": "secondary",
-        "mid-fire": "middle"
-      };
-    const Rp = [
-      [1, "Mouse1"],
-      [4, "Mouse2"],
-      [2, "Mouse3"],
-      [8, "Mouse4"],
-      [16, "Mouse5"]
-    ];
-    class Fp {
-      constructor(pp) {
-        this.source = pp, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(rp.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, pp.onBindingsChanged((() => {
-          this.keyTable = null
-        })), pp.onPlayStateChanged((() => {
-          this.playStateChanged()
-        }))
-      }
-      onKey(pp) {
-        return yp(this.keyListeners, pp)
-      }
-      onUnboundKey(pp) {
-        return this.onKey(((op, gp, Zp, Tp, zp, Op) => {
-          gp && Tp && !Zp && pp(op, Op)
-        }))
-      }
-      onActions(pp) {
-        return yp(this.actionsListeners, pp)
-      }
-      onPointerLock(pp) {
-        return yp(this.pointerLockListeners, pp)
-      }
-      getActionBits() {
-        return this.actionBits
-      }
-      isPointerLocked() {
-        return this.pointerLocked
-      }
-      isHeld() {
-        if (0 !== this.actionBits) return !0;
-        const pp = this.source.now();
-        for (const [op, gp] of this.pointersDown) {
-          if (pp - gp < dp.h) return !0;
-          this.pointersDown.delete(op)
-        }
-        return !1
-      }
-      listen(pp, op) {
-        this.doc = op, this.typingTarget = op.activeElement, this.typing = this.source.isTyping(op.activeElement), this.pointerLocked = null !== op.pointerLockElement;
-        const gp = {
-          capture: !0,
-          passive: !0
-        };
-        pp.addEventListener("keydown", (pp => {
-          this.updateTyping(Ap(pp)), pp.isComposing || this.typing || this.keyDown(pp.code, pp.altKey || pp.ctrlKey || pp.metaKey)
-        }), gp), pp.addEventListener("keyup", (pp => {
-          this.typing || ("MetaLeft" === pp.code || "MetaRight" === pp.code ? this.releaseAll() : this.keyUp((0, rp.d)(pp.code)))
-        }), gp);
-        const Zp = pp => {
-          if ("pointerdown" === pp.type ? this.pointersDown.set(pp.pointerId, this.source.now()) : "pointerup" === pp.type && this.pointersDown.delete(pp.pointerId), "mouse" === pp.pointerType && pp.isTrusted) {
-            const op = ("pointerdown" === pp.type || 0 !== this.gameButtons) && this.source.isOnGame(Ap(pp));
-            this.setMouseButtons(pp.buttons, pp.altKey || pp.ctrlKey || pp.metaKey, op)
+    function zD(DD) {
+      let {
+        disabled: JD,
+        openFolderPicker: FD,
+        onFiles: xD
+      } = DD;
+      const {
+        t: zD
+      } = (0, UD.I)(), jD = (0, kD.useRef)(null);
+      return (0, uD.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, uD.jsx)("input", {
+          ref: jD,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(DD) {
+            const JD = Array.from(DD.target.files);
+            DD.target.value = "", xD(JD)
           }
-        };
-        pp.addEventListener("pointerdown", Zp, gp), pp.addEventListener("pointermove", Zp, gp), pp.addEventListener("pointerup", Zp, gp), pp.addEventListener("pointercancel", (pp => {
-          this.pointersDown.delete(pp.pointerId)
-        }), gp), pp.addEventListener("focusin", (pp => {
-          this.updateTyping(Ap(pp))
-        }), gp), pp.addEventListener("focusout", (pp => {
-          this.updateTyping(pp.relatedTarget)
-        }), gp), pp.addEventListener("blur", (op => {
-          op.target === pp && this.releaseAll()
-        }), gp), op.addEventListener("visibilitychange", (() => {
-          op.hidden && this.releaseAll()
-        })), op.addEventListener("pointerlockchange", (() => {
-          const pp = null !== op.pointerLockElement;
-          if (pp !== this.pointerLocked) {
-            this.pointerLocked = pp;
-            const op = this.source.now();
-            for (const gp of this.pointerLockListeners) gp(pp, op)
-          }
-        }))
-      }
-      keyDown(pp, op) {
-        const gp = (0, rp.d)(pp);
-        if (0 === this.held[gp]) {
-          const pp = this.source.now();
-          this.press(gp, op, pp) && this.updateActionBits(pp)
-        }
-      }
-      keyUp(pp) {
-        const op = this.source.now();
-        this.release(pp, op) && this.updateActionBits(op)
-      }
-      setMouseButtons(pp, op, gp) {
-        const Zp = pp ^ this.mouseButtons;
-        if (0 === Zp) return;
-        const Tp = Zp & pp;
-        this.gameButtons = this.gameButtons & ~Tp & pp | (gp ? Tp : 0), this.mouseButtons = pp, this.mouseShortcut = op;
-        for (const [zp, Op] of Rp) 0 !== (Zp & zp) && (0 === (pp & zp) ? this.keyUp((0, rp.d)(Op)) : !this.typing && this.source.isInPlay() && this.keyDown(Op, op))
-      }
-      reconcile() {
-        const pp = this.playStateChangedAtMs,
-          op = this.typingTarget;
-        if (this.updateTyping(function(pp) {
-            return !1 === (null === pp || void 0 === pp ? void 0 : pp.isConnected)
-          }(op) && null !== this.doc ? this.doc.activeElement : op), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const gp = Math.max(pp, this.lastRecordMs);
-        for (let Zp = 0; Zp < this.held.length; Zp++) {
-          const pp = this.held[Zp] - 1;
-          pp >= 0 && 0 === (2 & pp) && (this.held[Zp] = 1 + (8 | pp))
-        }
-        for (const [Zp, Tp] of Rp) {
-          const pp = (0, rp.d)(Tp);
-          0 !== (this.gameButtons & Zp) && 0 === this.held[pp] && this.press(pp, this.mouseShortcut, gp)
-        }
-        this.updateActionBits(gp)
-      }
-      releaseAll() {
-        this.pointersDown.clear();
-        const pp = this.source.now();
-        let op = !1;
-        for (let gp = 0; this.heldCount > 0 && gp < this.held.length; gp++) op = this.release(gp, pp) || op;
-        this.mouseButtons = 0, this.gameButtons = 0, op && this.updateActionBits(pp)
-      }
-      press(pp, op, gp) {
-        const Zp = this.source.isInPlay(),
-          Tp = Zp ? this.getKeyTable() : null,
-          zp = null === Tp || op || 1 === Tp.bound[pp],
-          Op = null !== Tp && 0 !== Tp.actionBits[pp];
-        return this.held[pp] = 1 + (zp ? 1 : 0) + (Zp ? 2 : 0) + (Op ? 4 : 0), this.heldCount++, this.emit(pp, !0, zp, Zp, Op, gp), Op
-      }
-      playStateChanged() {
-        null === this.playStateChangedAtMs && setTimeout((() => {
-          this.reconcile()
-        }), 0), this.playStateChangedAtMs = this.source.now()
-      }
-      release(pp, op) {
-        const gp = this.held[pp];
-        return 0 !== gp && (this.held[pp] = 0, this.heldCount--, this.emit(pp, !1, 0 !== (gp - 1 & 1), 0 !== (gp - 1 & 2), 0 !== (gp - 1 & 4), op), 0 !== (gp - 1 & 10))
-      }
-      updateActionBits(pp) {
-        let op = 0;
-        if (this.heldCount > 0) {
-          const pp = this.getKeyTable().actionBits;
-          for (let gp = 0; gp < this.held.length; gp++) {
-            const Zp = this.held[gp];
-            0 !== Zp && 0 !== (Zp - 1 & 10) && (op |= pp[gp])
-          }
-        }
-        if (op !== this.actionBits) {
-          this.actionBits = op, this.lastRecordMs = Math.max(this.lastRecordMs, pp);
-          for (const gp of this.actionsListeners) gp(op, pp)
-        }
-      }
-      getKeyTable() {
-        return this.keyTable ??= function(pp, op) {
-          const gp = new Uint8Array(rp.c.length),
-            Zp = new Uint16Array(rp.c.length);
-          gp[0] = 1;
-          for (const Tp of vp) gp[(0, rp.d)(Tp)] = 1;
-          for (const [Tp, zp] of Object.entries(pp)) {
-            if (op.has(Tp)) continue;
-            const pp = Sp[Tp],
-              Op = void 0 === pp ? 0 : (0, rp.i)(pp);
-            for (const op of zp) {
-              const pp = (0, rp.d)(op);
-              gp[pp] = 1, 0 !== pp && (Zp[pp] |= Op)
+        }), pD() && (0, uD.jsx)(sD.h, {
+          disabled: JD,
+          onClick: FD,
+          children: zD("general:chooseFolder")
+        }), (0, uD.jsx)(sD.h, {
+          disabled: JD,
+          onClick: () => {
+            (0, dD.e)(jD.current)
+          },
+          children: zD("general:chooseZip")
+        })]
+      })
+    }
+  },
+  9466: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => dD,
+      g: () => uD
+    });
+    var kD = FD(1788),
+      sD = FD(7772),
+      UD = FD(1349);
+    const xD = {
+      strict: "shaderPack:variantStrict",
+      nonStrict: "shaderPack:variantNonStrict",
+      terrain: "shaderPack:variantTerrain",
+      liquid: "shaderPack:variantLiquid",
+      model: "shaderPack:variantModel",
+      sky: "shaderPack:variantSky"
+    };
+
+    function dD(DD) {
+      let {
+        diagnostics: JD,
+        more: FD = 0,
+        t: kD
+      } = DD;
+      return (0, UD.jsxs)("ul", {
+        className: "ShaderPackDiagnostics",
+        children: [JD.map(((DD, JD) => {
+          const FD = (0, sD.d)(DD),
+            dD = function(DD, JD) {
+              const FD = (0, sD.c)(null !== DD && void 0 !== DD ? DD : []);
+              if (0 === FD.length) return null;
+              return FD.map((DD => DD.map((DD => JD(xD[DD]))).join(", "))).join("; ")
+            }(DD.variants, kD);
+          return (0, UD.jsxs)("li", {
+            children: [FD && (0, UD.jsx)("span", {
+              className: "ShaderPackDiagnosticLocation",
+              children: FD
+            }), DD.message, dD && (0, UD.jsx)("span", {
+              className: "ShaderPackDiagnosticVariants",
+              children: kD("shaderPack:onlyIn", {
+                variants: dD
+              })
+            })]
+          }, JD)
+        })), FD > 0 && (0, UD.jsx)("li", {
+          children: kD("shaderPack:moreErrors", {
+            count: String(FD)
+          })
+        })]
+      })
+    }
+
+    function uD(DD) {
+      let {
+        className: JD,
+        label: FD,
+        diagnostics: sD,
+        t: xD
+      } = DD;
+      return 0 === sD.length ? null : (0, UD.jsxs)(UD.Fragment, {
+        children: [(0, UD.jsxs)("div", {
+          className: JD,
+          children: [(0, UD.jsx)(kD.e, {
+            name: "triangle-exclamation"
+          }), " ", xD(FD)]
+        }), (0, UD.jsx)(dD, {
+          diagnostics: sD,
+          t: xD
+        })]
+      })
+    }
+  },
+  9471: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => hD,
+      e: () => rD
+    });
+    var kD = FD(66),
+      sD = FD(1319),
+      UD = FD.n(sD),
+      xD = FD(7723),
+      dD = FD(1875),
+      uD = FD(1788),
+      pD = FD(1447),
+      zD = FD(9476),
+      jD = FD(5924),
+      tD = FD(7772),
+      eD = FD(7781),
+      yD = FD(1349);
+
+    function hD(DD) {
+      let {
+        busy: JD,
+        disabled: FD,
+        onFiles: kD,
+        footer: sD
+      } = DD;
+      const {
+        t: zD
+      } = (0, pD.I)(), {
+        getRootProps: jD,
+        getInputProps: tD,
+        isDragActive: hD,
+        open: rD
+      } = (0, xD.d)({
+        onDrop: kD,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: FD
+      });
+      return (0, yD.jsxs)("div", {
+        ...jD({
+          className: UD()("ShaderPackDropZone", {
+            ActiveDrag: hD,
+            Disabled: FD
+          })
+        }),
+        children: [(0, yD.jsx)("input", {
+          ...tD({
+            webkitdirectory: "true"
+          })
+        }), (0, yD.jsxs)("div", {
+          className: "ShaderPackDropZoneBody",
+          children: [JD && (0, yD.jsx)(dD.c, {}), !JD && (0, yD.jsxs)(yD.Fragment, {
+            children: [(0, yD.jsx)("div", {
+              className: "ShaderPackDropZoneIcon",
+              children: (0, yD.jsx)(uD.e, {
+                name: "up-from-bracket"
+              })
+            }), (0, yD.jsx)("div", {
+              className: "ShaderPackDropZoneInstructions",
+              children: zD((0, eD.f)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, yD.jsx)(eD.e, {
+              disabled: FD,
+              openFolderPicker: rD,
+              onFiles: kD
+            })]
+          })]
+        }), sD && (0, yD.jsx)("div", {
+          className: "ShaderPackDropZoneFooter",
+          onDrop: DD => {
+            DD.preventDefault()
+          },
+          children: sD
+        })]
+      })
+    }
+
+    function rD(DD) {
+      const {
+        t: JD
+      } = (0, pD.I)(), [FD, sD] = (0, kD.useState)(!1), [UD, xD] = (0, kD.useState)(null), dD = (0, kD.useRef)(!1);
+      return {
+        loading: FD,
+        error: UD,
+        setError: xD,
+        onFiles: async function(FD) {
+          if (!dD.current) {
+            dD.current = !0, sD(!0), xD(null);
+            try {
+              await DD(await (0, zD.d)(FD))
+            } catch (kD) {
+              kD instanceof jD.d ? xD((0, tD.f)(JD, kD.translationKey, kD.params)) : (console.error("Failed to load the shader pack", kD), xD(JD("shaderPack:unexpectedError")))
+            } finally {
+              dD.current = !1, sD(!1)
             }
           }
-          return {
-            bound: gp,
-            actionBits: Zp
+        }
+      }
+    }
+  },
+  7772: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => dD,
+      d: () => xD,
+      f: () => UD
+    });
+    var kD = FD(5579);
+    const sD = [DD => DD.strict ? "strict" : "nonStrict", DD => DD.program];
+
+    function UD(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kD = {};
+      for (const sD in FD) kD[sD] = `\0${sD}\0`;
+      return DD(JD, kD).replace(/\0(\w+)\0/g, ((DD, JD) => FD[JD]))
+    }
+
+    function xD(DD) {
+      return null === DD.file ? null : DD.line > 0 ? `${DD.file}:${DD.line}` : DD.file
+    }
+
+    function dD(DD) {
+      const JD = new Map(DD.map((DD => [uD(DD).join("."), DD])));
+      if (0 === JD.size) return [];
+      const FD = zD([...JD.values()]);
+      return 0 === FD[0].length ? [] : FD
+    }
+
+    function uD(DD) {
+      return sD.map((JD => JD(DD)))
+    }
+    const pD = sD.map((DD => new Set(kD.e.map(DD)).size));
+
+    function zD(DD) {
+      const JD = sD.map((JD => new Set(DD.map(JD)))),
+        FD = JD.reduce(((DD, JD) => DD * JD.size), 1),
+        kD = JD.every(((DD, JD) => 1 === DD.size || DD.size === pD[JD]));
+      if (FD === DD.length && kD) return [sD.filter(((DD, FD) => 1 === JD[FD].size)).map((JD => JD(DD[0])))];
+      let UD = null;
+      for (let xD = 0; xD < sD.length; xD++) {
+        if (1 === JD[xD].size) continue;
+        const FD = jD(DD, sD[xD]).flatMap(zD);
+        (null === UD || FD.length < UD.length) && (UD = FD)
+      }
+      return UD
+    }
+
+    function jD(DD, JD) {
+      const FD = new Map;
+      for (const sD of DD) {
+        var kD;
+        const DD = JD(sD);
+        FD.set(DD, [...null !== (kD = FD.get(DD)) && void 0 !== kD ? kD : [], sD])
+      }
+      return [...FD.values()]
+    }
+  },
+  9526: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => tD
+    });
+    var kD = FD(66),
+      sD = FD(7637),
+      UD = FD(1447),
+      xD = FD(7630),
+      dD = FD(1349);
+    const uD = "\ue000",
+      pD = "\ue001",
+      zD = new RegExp(`([${uD}${pD}])`);
+
+    function jD(DD) {
+      let {
+        href: JD,
+        text: FD
+      } = DD;
+      return (0, dD.jsx)("a", {
+        className: "ShaderPackHelpLink",
+        href: JD,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        children: FD
+      })
+    }
+
+    function tD(DD) {
+      let {
+        className: JD
+      } = DD;
+      const {
+        t: FD
+      } = (0, UD.I)(), tD = FD("shaderPackListing:bloxdhubHelp", {
+        site: uD,
+        docs: pD
+      }).split(zD);
+      return (0, dD.jsx)("p", {
+        className: JD,
+        children: tD.map(((DD, JD) => DD === uD ? (0, dD.jsx)(jD, {
+          href: sD.j,
+          text: sD.c
+        }, JD) : DD === pD ? (0, dD.jsx)(jD, {
+          href: xD.e,
+          text: FD("shaderPackListing:docsLinkText")
+        }, JD) : (0, dD.jsx)(kD.Fragment, {
+          children: DD
+        }, JD)))
+      })
+    }
+  },
+  9462: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      ShaderPackPublishForm: () => SD
+    });
+    var kD = FD(66),
+      sD = FD(7637),
+      UD = FD(378),
+      xD = FD(5586),
+      dD = FD(1788),
+      uD = FD(1862),
+      pD = FD(2204),
+      zD = FD(1385),
+      jD = FD(9466),
+      tD = FD(9471),
+      eD = FD(1927),
+      yD = FD(1447),
+      hD = FD(9478),
+      rD = FD(9502),
+      GD = FD(7630),
+      BD = FD(9526),
+      LD = FD(1349);
+
+    function SD(DD) {
+      var JD, FD, jD;
+      let {
+        existing: SD,
+        onPublished: nD
+      } = DD;
+      const {
+        t: qD
+      } = (0, yD.I)(), {
+        userContext: ID,
+        isUserContextUpdating: cD
+      } = (0, zD.b)(), [CD, ZD] = (0, kD.useState)(null), [VD, bD] = (0, kD.useState)(0), [TD, iD] = (0, kD.useState)(null !== (JD = null === SD || void 0 === SD ? void 0 : SD.name) && void 0 !== JD ? JD : ""), mD = (0, kD.useRef)(TD), KD = (0, kD.useRef)(""), ED = DD => {
+        mD.current = DD, iD(DD)
+      }, [YD, MD] = (0, kD.useState)(null !== (FD = null === SD || void 0 === SD ? void 0 : SD.description) && void 0 !== FD ? FD : ""), ND = (0, kD.useRef)(YD), aD = (0, kD.useRef)(""), RD = DD => {
+        ND.current = DD, MD(DD)
+      }, [HD, oD] = (0, kD.useState)(!1), {
+        loading: gD,
+        error: vD,
+        setError: PD,
+        onFiles: lD
+      } = (0, tD.e)((async DD => {
+        const JD = await (0, hD.loadPageShaderPackCompiler)();
+        if (!JD) return void PD(qD("shaderPack:compilerUnavailable"));
+        const FD = await (0, rD.l)(JD, DD.files);
+        if (ZD({
+            pack: DD,
+            validation: FD,
+            sourceBytes: (0, xD.E)(DD.files)
+          }), !SD) {
+          var kD;
+          if ("" !== mD.current.trim() && mD.current !== KD.current || (KD.current = (0, sD.X)(DD.manifest.name.trim(), sD.G), ED(KD.current)), "" === ND.current.trim() || ND.current === aD.current) aD.current = (0, sD.X)((null !== (kD = DD.manifest.description) && void 0 !== kD ? kD : "").trim(), sD.t), RD(aD.current);
+          bD((DD => DD + 1))
+        }
+      })), OD = !cD && !ID.isLoggedIn() && !UD.e.offlineMode, QD = TD.trim(), XD = QD.length < sD.I, wD = null !== CD && !1 !== (null === (jD = CD.validation) || void 0 === jD ? void 0 : jD.ok) && !gD && !XD && !OD && !cD;
+      return (0, LD.jsxs)("div", {
+        className: "ShaderPackPublishForm",
+        children: [(0, LD.jsx)("p", {
+          className: "ShaderPackPublishIntro",
+          children: SD ? qD("shaderPackListing:uploadIntro", {
+            minutes: String(sD.O / 6e4)
+          }) : qD("shaderPackListing:publishIntro")
+        }), (0, LD.jsx)(BD.b, {
+          className: "ShaderPackPublishIntro"
+        }), OD && (0, LD.jsx)("div", {
+          className: "ShaderPackPublishNote Warning",
+          children: qD("shaderPackListing:publishNeedsLogin")
+        }), (0, LD.jsx)(tD.c, {
+          busy: gD,
+          disabled: gD || HD,
+          onFiles: DD => {
+            ZD(null), lD(DD)
           }
-        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
-      }
-      updateTyping(pp) {
-        this.typingTarget = pp, this.setTyping(this.source.isTyping(pp))
-      }
-      setTyping(pp) {
-        pp && !this.typing ? (this.typing = !0, this.releaseAll()) : !pp && this.typing && this.playStateChanged(), this.typing = pp
-      }
-      emit(pp, op, gp, Zp, Tp, zp) {
-        const Op = rp.c[pp];
-        this.lastRecordMs = Math.max(this.lastRecordMs, zp);
-        for (const Dp of this.keyListeners) Dp(Op, op, gp, Zp, Tp, zp)
-      }
+        }), CD && (0, LD.jsxs)("div", {
+          className: "ShaderPackPublishSummary",
+          children: [(0, LD.jsx)("div", {
+            className: "ShaderPackPublishPackName",
+            children: CD.pack.manifest.name
+          }), (0, LD.jsxs)("div", {
+            className: "ShaderPackPublishPackSize",
+            children: [qD("shaderPackListing:sizeValue", {
+              kilobytes: String((0, GD.T)(CD.sourceBytes))
+            }), " \xb7", " ", qD("shaderPackListing:filesValue", {
+              files: String(CD.pack.files.length)
+            })]
+          }), (0, LD.jsx)(fD, {
+            picked: CD
+          })]
+        }), !SD && (0, LD.jsxs)(LD.Fragment, {
+          children: [(0, LD.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, LD.jsx)("span", {
+              children: qD("general:name")
+            }), (0, LD.jsx)(pD.b, {
+              className: "ShaderPackPublishInput",
+              defaultValue: TD,
+              maxLength: sD.G,
+              onValueChange: ED
+            }, VD), CD && XD && (0, LD.jsx)("span", {
+              className: "ShaderPackPublishHint",
+              children: qD("shaderPackListing:nameTooShort", {
+                min: String(sD.I)
+              })
+            })]
+          }), (0, LD.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, LD.jsx)("span", {
+              children: qD("general:description")
+            }), (0, LD.jsx)(pD.b, {
+              className: "ShaderPackPublishInput ShaderPackPublishDescription",
+              defaultValue: YD,
+              maxLength: sD.t,
+              onValueChange: RD,
+              useTextarea: !0
+            }, VD)]
+          })]
+        }), vD && (0, LD.jsx)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: vD
+        }), (0, LD.jsxs)(uD.q, {
+          className: "ShaderPackPublishButton",
+          disabled: !wD,
+          loading: HD,
+          onClick: () => {
+            !async function() {
+              var DD;
+              if (!CD) return;
+              const {
+                name: JD,
+                description: FD
+              } = null !== SD && void 0 !== SD ? SD : {
+                name: QD,
+                description: YD.trim()
+              }, kD = {
+                packId: null !== (DD = null === SD || void 0 === SD ? void 0 : SD.packId) && void 0 !== DD ? DD : null,
+                name: JD,
+                description: FD,
+                apiVersion: CD.pack.manifest.apiVersion,
+                files: (0, xD.B)(CD.pack.files),
+                keepCircleShadows: !0 === CD.pack.manifest.keepCircleShadows
+              };
+              if ((new TextEncoder).encode(JSON.stringify(kD)).byteLength > 1024 * sD.W) PD(qD("shaderPackListing:publishTooBig", {
+                kilobytes: String(sD.W)
+              }));
+              else {
+                oD(!0), PD(null);
+                try {
+                  nD(await eD.b.publishShaderPack(ID, kD))
+                } catch (UD) {
+                  console.error("Failed to publish the shader pack", UD), PD((0, GD.C)(UD, qD, "shaderPackListing:publishFailed"))
+                } finally {
+                  oD(!1)
+                }
+              }
+            }()
+          },
+          children: [(0, LD.jsx)(dD.e, {
+            name: "upload"
+          }), " ", qD(SD ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+        })]
+      })
     }
 
-    function Ap(pp) {
-      var op;
-      return null !== (op = pp.composedPath()[0]) && void 0 !== op ? op : pp.target
-    }
-
-    function yp(pp, op) {
-      return pp.push(op), () => {
-        const gp = pp.indexOf(op); - 1 !== gp && pp.splice(gp, 1)
-      }
-    }
-    const sp = "replayInput",
-      Jp = new Set([...Cp.E, ...Cp.j].filter((pp => "replayViewerOpen" !== pp && "toggleFreeCam" !== pp)));
-    let Lp = null;
-
-    function kp() {
-      var pp;
-      return (null !== (pp = Tp.d.get("customButtons")) && void 0 !== pp ? pp : []).filter(Ip.d).map((pp => pp.keycode))
-    }
-
-    function Mp() {
-      return null === Lp && "0" !== String(ip.j.getItem(sp)) && (Lp = new Fp({
-        isInPlay: () => "inGame" === Zp.b.get("gameState") && !(0, Dp.r)() && !(0, zp.e)() && ! function() {
-          var pp, op;
-          return !0 === (null === (pp = (0, jp.e)()) || void 0 === pp || null === (op = pp.client) || void 0 === op ? void 0 : op.isReplayMode()) || (0, qp.c)()
-        }(),
-        isTyping: Bp.g,
-        getBindings: () => ({
-          ...Cp.x,
-          customButtons: kp(),
-          pageKeys: (0, ap.f)()
-        }),
-        ignoredActions: Jp,
-        onBindingsChanged: pp => {
-          Op.e.subscribe("customBindingsChanged", pp), Tp.d.subscribe("customButtons", pp), Tp.d.subscribeReset(pp), (0, ap.i)(pp)
-        },
-        onPlayStateChanged: pp => {
-          (0, Bp.k)(pp), (0, zp.l)(pp), (0, Dp.F)(pp), Op.e.subscribe("appManagerUpdated|gameState", pp)
-        },
-        isOnGame: pp => pp instanceof Element && (0, lp.n)(pp) && !(0, bp.o)(pp),
-        now: Up.d
-      }), Lp.listen(window, document)), Lp
-    }
-  },
-  41344: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op,
-      g: () => Cp,
-      k: () => Tp,
-      o: () => Dp,
-      s: () => Bp,
-      t: () => bp
-    });
-    var Zp = gp(41347);
-    const Tp = "data-camera-fade",
-      zp = "data-catches-game-presses",
-      Op = "data-camera-fade-layer";
-
-    function Dp(pp) {
-      return pp instanceof Element && pp.hasAttribute(zp)
-    }
-    let ap = null;
-
-    function Bp(pp) {
-      ap = pp
-    }
-
-    function Ip() {
-      const pp = document.createElement("div"),
-        {
-          style: op
-        } = pp;
-      return op.position = "absolute", op.left = "0", op.right = "0", op.pointerEvents = "none", pp
-    }
-
-    function lp(pp) {
-      const op = Ip();
-      return op.style[pp] = "0", op.style.height = 100 * Zp.c + "%", op.style.background = "#000000", op.style.pointerEvents = "auto", bp(op), op
-    }
-
-    function bp(pp) {
-      pp.setAttribute(zp, "");
-      const op = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      pp.addEventListener("mousedown", qp), pp.addEventListener("contextmenu", jp);
-      for (const gp of op) pp.addEventListener(gp, jp);
-      return () => {
-        pp.removeAttribute(zp), pp.removeEventListener("mousedown", qp), pp.removeEventListener("contextmenu", jp);
-        for (const gp of op) pp.removeEventListener(gp, jp)
-      }
-    }
-
-    function jp(pp) {
-      pp.preventDefault(), pp.stopPropagation()
-    }
-
-    function qp(pp) {
-      jp(pp);
-      const op = document.activeElement;
-      op instanceof HTMLElement && op !== document.body && op.blur()
-    }
-    class Cp {
-      constructor(pp) {
-        this.getContainer = pp, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
-      }
-      setFade(pp, op) {
-        var gp;
-        if (!this.elements && op <= 0) return;
+    function fD(DD) {
+      var JD;
+      let {
+        picked: FD
+      } = DD;
+      const {
+        t: kD
+      } = (0, yD.I)(), {
+        validation: sD
+      } = FD;
+      if (null === sD) return (0, LD.jsx)("div", {
+        className: "ShaderPackPublishNote",
+        children: kD("shaderPackListing:publishUnchecked")
+      });
+      if (!sD.ok) {
         const {
-          fade: Zp
-        } = this.getElements(), Tp = null !== (gp = ap) && void 0 !== gp ? gp : this.getContainer();
-        Zp.parentElement !== Tp && Tp.appendChild(Zp);
-        const zp = this.markHost(op > 0 ? ap : null, op >= 1);
-        (pp !== this.colour || op !== this.alpha || zp) && (pp !== this.colour && (Zp.style.background = pp), Zp.style.opacity = String(op), Zp.style.display = op > 0 ? "" : "none", this.fadeKeeperHosts(op), this.colour = pp, this.alpha = op)
+          forWarnings: DD,
+          errors: JD,
+          warnings: FD
+        } = (0, rD.d)(sD);
+        return (0, LD.jsxs)(LD.Fragment, {
+          children: [(0, LD.jsxs)("div", {
+            className: "ShaderPackPublishNote Error",
+            children: [(0, LD.jsx)(dD.e, {
+              name: "triangle-exclamation"
+            }), " ", kD(DD ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
+          }), (0, LD.jsx)(jD.d, {
+            diagnostics: JD,
+            more: sD.moreErrors,
+            t: kD
+          }), (0, LD.jsx)(jD.g, {
+            className: "ShaderPackPublishNote Warning",
+            label: "shaderPack:notEveryBrowser",
+            diagnostics: FD,
+            t: kD
+          })]
+        })
       }
-      fadeKeeperHosts(pp) {
-        var op;
-        const gp = null === (op = this.markedHost) || void 0 === op ? void 0 : op.parentElement;
-        if (gp)
-          for (const Zp of gp.querySelectorAll("[data-camera-keeper-host]")) Zp.style.setProperty("--camera-fade-alpha", String(pp))
-      }
-      setLetterbox(pp, op) {
-        if (pp === this.letterbox) return;
-        if (!this.elements && !pp) return;
-        const {
-          top: gp,
-          bottom: Zp
-        } = this.getElements();
-        this.letterbox = pp;
-        const Tp = !op || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        gp.style.transition = Tp, Zp.style.transition = Tp, gp.style.transform = pp ? "translateY(0)" : "translateY(-100%)", Zp.style.transform = pp ? "translateY(0)" : "translateY(100%)"
-      }
-      clear() {
-        const {
-          elements: pp
-        } = this;
-        pp && (this.markHost(null, !1), pp.fade.remove(), pp.top.remove(), pp.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
-      }
-      markHost(pp, op) {
-        var gp;
-        const Zp = pp !== this.markedHost;
-        if (!Zp && op === this.markedCovered) return !1;
-        var zp, Op;
-        Zp && (null === (zp = this.markedHost) || void 0 === zp || null === (Op = zp.parentElement) || void 0 === Op || Op.removeAttribute(Tp));
-        return null === pp || void 0 === pp || null === (gp = pp.parentElement) || void 0 === gp || gp.setAttribute(Tp, op ? "covered" : ""), this.markedHost = pp, this.markedCovered = op, Zp
-      }
-      getElements() {
-        if (this.elements) return this.elements;
-        const pp = lp("top"),
-          op = lp("bottom");
-        pp.style.transform = "translateY(-100%)", op.style.transform = "translateY(100%)";
-        const gp = Ip();
-        gp.style.top = "0", gp.style.bottom = "0", gp.style.display = "none", gp.setAttribute(Op, "");
-        const Zp = this.getContainer();
-        return Zp.appendChild(pp), Zp.appendChild(op), pp.getBoundingClientRect(), this.elements = {
-          fade: gp,
-          top: pp,
-          bottom: op
-        }, this.elements
-      }
+      return (0, LD.jsxs)(LD.Fragment, {
+        children: [(0, LD.jsxs)("div", {
+          className: "ShaderPackPublishNote Ready",
+          children: [(0, LD.jsx)(dD.e, {
+            name: "circle-check"
+          }), " ", kD("shaderPackListing:publishReady")]
+        }), (0, LD.jsx)(jD.g, {
+          className: "ShaderPackPublishNote Warning",
+          label: "shaderPack:offInStrict",
+          diagnostics: sD.offInStrict,
+          t: kD
+        }), (0, LD.jsx)(jD.g, {
+          className: "ShaderPackPublishNote Warning",
+          label: "shaderPack:notEveryBrowser",
+          diagnostics: null !== (JD = sD.warnings) && void 0 !== JD ? JD : [],
+          t: kD
+        })]
+      })
     }
   },
-  41347: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp,
-      e: () => Tp
+  9502: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => zD,
+      h: () => eD,
+      l: () => jD
     });
-    const Zp = .12,
-      Tp = 1 - 2 * Zp
-  },
-  41879: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      f: () => Dp,
-      i: () => ap
-    });
-    const Zp = new Map,
-      Tp = [];
+    var kD = FD(5564),
+      sD = FD(9509),
+      UD = FD(9517),
+      xD = FD(5606),
+      dD = FD(773);
+    const uD = 100,
+      pD = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function zp() {
-      for (const pp of Tp) pp()
-    }
-
-    function Op(pp) {
-      var op;
-      return Zp.set(pp, (null !== (op = Zp.get(pp)) && void 0 !== op ? op : 0) + 1), zp(), () => {
-        const op = Zp.get(pp) - 1;
-        0 === op ? Zp.delete(pp) : Zp.set(pp, op), zp()
+    function zD(DD) {
+      var JD;
+      const FD = null !== (JD = DD.warnings) && void 0 !== JD ? JD : [],
+        kD = DD.errors.length > 0 && 0 === DD.moreErrors && DD.errors.every((DD => null !== DD.file && pD.some((JD => DD.message.includes(JD))) && FD.some((JD => JD.file === DD.file && JD.line === DD.line))));
+      return kD ? {
+        forWarnings: kD,
+        errors: FD,
+        warnings: []
+      } : {
+        forWarnings: kD,
+        errors: DD.errors,
+        warnings: FD
       }
     }
 
-    function Dp() {
-      return [...Zp.keys()]
+    function jD(DD, JD, FD) {
+      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dD.p)();
+      return tD(DD, DD.rY(JD, (0, xD.shaderPackTextures)()), FD, kD)
+    }
+    async function tD(DD, JD, FD, sD) {
+      if (JD.errors.length > 0) return yD(DD, JD.errors, JD);
+      const UD = await
+      function(DD) {
+        return (0, dD.b)(DD, "validate the shader pack")
+      }(sD);
+      if (!UD) return null;
+      if (void 0 !== FD && (0, kD.r)(FD)) return yD(DD, [], JD);
+      const xD = await async function(DD) {
+        try {
+          return await DD.requestDevice()
+        } catch (JD) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", JD), null
+        }
+      }(UD);
+      if (!xD) return null;
+      let uD = !1;
+      xD.lost.then((() => {
+        uD = !0
+      }));
+      try {
+        const FD = await Promise.all(JD.validationModules.map((JD => async function(DD, JD, FD) {
+          JD.pushErrorScope("validation");
+          const kD = JD.createShaderModule({
+              code: FD.code
+            }),
+            sD = JD.popErrorScope(),
+            {
+              messages: UD
+            } = await kD.getCompilationInfo(),
+            xD = UD.filter((DD => "error" === DD.type)).map((JD => DD.mapValidationMessage(FD, JD))),
+            dD = await sD;
+          dD && 0 === xD.length && xD.push({
+            file: null,
+            line: 0,
+            message: dD.message,
+            variants: [FD.key]
+          });
+          return xD
+        }(DD, xD, JD))));
+        return uD ? null : yD(DD, DD.fY(FD.flat()), JD)
+      } catch (pD) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", pD), null
+      } finally {
+        xD.destroy()
+      }
+    }
+    async function eD(DD, JD) {
+      var FD, kD;
+      let uD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => JD.rY((0, UD.storedShaderPackFiles)(DD), (0, xD.shaderPackTextures)());
+      if (!(0, UD.shaderPackNeedsCheck)(DD, JD) || (0, UD.isOtherApiVersion)(DD) || null !== (FD = DD.validation) && void 0 !== FD && FD.failedInGame) return DD;
+      const pD = await tD(JD, uD(), (0, sD.shippedPresetOf)(DD), (0, dD.p)());
+      if (!pD) return DD;
+      const zD = !1 === (null === (kD = DD.validation) || void 0 === kD ? void 0 : kD.ok) && !DD.validation.fromRecheck,
+        jD = {
+          ...DD,
+          validation: zD ? pD : {
+            ...pD,
+            fromRecheck: !0
+          }
+        };
+      return await (0, UD.replaceShaderPack)(DD, jD, JD) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), jD
     }
 
-    function ap(pp) {
-      Tp.push(pp)
-    }
-  },
-  41886: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => bp,
-      d: () => Dp,
-      e: () => lp,
-      h: () => Bp,
-      j: () => Op,
-      k: () => Ip,
-      o: () => ap
-    });
-    let Zp = null,
-      Tp = null,
-      zp = null;
-
-    function Op(pp) {
-      Zp = pp
-    }
-
-    function Dp() {
-      return Zp
-    }
-
-    function ap(pp) {
-      Tp = pp
-    }
-
-    function Bp() {
-      return Tp
-    }
-
-    function Ip(pp) {
-      zp = pp
-    }
-
-    function lp() {
-      return zp
-    }
-
-    function bp() {
-      var pp, op;
-      return !0 === (null === (pp = Tp) || void 0 === pp || null === (op = pp.currentViewer) || void 0 === op ? void 0 : op.inPlayback)
-    }
-  },
-  9129: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Zp,
-      f: () => zp,
-      i: () => Tp,
-      l: () => Op,
-      m: () => ap,
-      q: () => Dp
-    });
-    const Zp = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      Tp = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      zp = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      Op = 3;
-
-    function Dp(pp) {
-      return void 0 === pp ? -1 : Tp.indexOf(pp)
-    }
-
-    function ap(pp, op) {
-      return Dp(op) > Dp(pp) ? op : pp
-    }
-  },
-  9145: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp,
-      d: () => zp,
-      h: () => Dp,
-      i: () => Bp
-    });
-    const Zp = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((pp => `Key${pp}`)), ...Array.from({
-        length: 10
-      }, ((pp, op) => `Digit${op}`)), ...Array.from({
-        length: 12
-      }, ((pp, op) => `F${op+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
-        length: 10
-      }, ((pp, op) => `Numpad${op}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      Tp = new Map(Zp.map(((pp, op) => [pp, op])));
-
-    function zp(pp) {
-      var op;
-      return null !== (op = Tp.get(pp)) && void 0 !== op ? op : 0
-    }
-    const Op = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
-
-    function Dp(pp) {
-      return /^Key[A-Z]$/.test(pp) ? "letter" : /^(Digit|Numpad)\d$/.test(pp) ? "digit" : Op.has(pp) ? "symbol" : null
-    }
-    const ap = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
-
-    function Bp(pp) {
-      return 1 << ap.indexOf(pp)
+    function yD(DD, JD, FD) {
+      return {
+        headerVersion: (0, UD.pageShaderPackValidationVersion)(DD),
+        ok: 0 === JD.length,
+        errors: JD.slice(0, uD),
+        moreErrors: Math.max(0, JD.length - uD),
+        offInStrict: FD.offInStrict,
+        warnings: FD.warnings
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);

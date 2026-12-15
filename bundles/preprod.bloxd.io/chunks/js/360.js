@@ -1,433 +1,790 @@
 export const id = 360;
 export const ids = [360];
 export const modules = {
-  55154: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Bp
+  45791: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => PD
     });
-    var Zp = gp(42311),
-      Tp = gp(42337),
-      zp = gp(42304),
-      Op = gp(42319),
-      Dp = gp(42390);
-    class ap {
-      constructor(pp, op, gp, Zp) {
-        this.name = pp, this.worldAxisForNormal = op, this.worldAxisForFileX = gp, this.worldAxisForFileY = Zp
-      }
-    }
-    class Bp {
-      static _NearestPow2Floor(pp) {
-        return pp <= 1 ? 1 : 1 << Math.floor(Math.log2(pp))
-      }
-      static ConvertCubeMapTextureToSphericalPolynomial(pp) {
-        if (!pp.isCube) return null;
-        pp.rK()?.kU().flushFramebuffer();
-        const op = pp.getSize().width,
-          gp = pp._sphericalPolynomialTargetSize,
-          Zp = gp > 0 ? this._NearestPow2Floor(gp) : 0,
-          Tp = !pp.noMipmap && !0 === pp._texture?.generateMipMaps,
-          zp = Zp > 0 && Zp < op && Tp,
-          Op = zp ? Math.max(0, Math.round(Math.log2(op / Zp))) : 0,
-          Dp = zp ? Math.max(1, Math.floor(op / Math.pow(2, Op))) : op,
-          ap = pp.readPixels(0, Op, void 0, !1),
-          Bp = pp.readPixels(1, Op, void 0, !1);
-        let Ip, lp;
-        pp.isRenderTarget ? (Ip = pp.readPixels(3, Op, void 0, !1), lp = pp.readPixels(2, Op, void 0, !1)) : (Ip = pp.readPixels(2, Op, void 0, !1), lp = pp.readPixels(3, Op, void 0, !1));
-        const bp = pp.readPixels(4, Op, void 0, !1),
-          jp = pp.readPixels(5, Op, void 0, !1),
-          qp = pp.gammaSpace,
-          Cp = Zp > 0 && Zp < op && !zp;
-        return new Promise((pp => {
-          Promise.all([Bp, ap, Ip, lp, bp, jp]).then((gp => {
-            let [Tp, zp, Op, ap, Bp, Ip] = gp, lp = Dp;
-            if (Cp) {
-              const pp = 4;
-              Tp = this._DownsampleFace(Tp, op, Zp, pp), zp = this._DownsampleFace(zp, op, Zp, pp), Op = this._DownsampleFace(Op, op, Zp, pp), ap = this._DownsampleFace(ap, op, Zp, pp), Bp = this._DownsampleFace(Bp, op, Zp, pp), Ip = this._DownsampleFace(Ip, op, Zp, pp), lp = Zp
-            }
-            const bp = {
-              size: lp,
-              right: zp,
-              left: Tp,
-              up: Op,
-              down: ap,
-              front: Bp,
-              back: Ip,
-              format: 5,
-              type: Tp instanceof Float32Array ? 1 : 0,
-              gammaSpace: qp
-            };
-            pp(this.ConvertCubeMapToSphericalPolynomial(bp))
-          }))
-        }))
-      }
-      static _AreaElement(pp, op) {
-        return Math.atan2(pp * op, Math.sqrt(pp * pp + op * op + 1))
-      }
-      static _DownsampleFace(pp, op, gp, Zp) {
-        const Tp = pp instanceof Float32Array ? pp : Float32Array.from(pp),
-          zp = gp * gp * Zp,
-          Op = new Float32Array(zp),
-          Dp = op / gp,
-          ap = 1 / (Dp * Dp);
-        for (let Ip = 0; Ip < gp; Ip++) {
-          const pp = Math.floor(Ip * Dp),
-            zp = Math.floor((Ip + 1) * Dp);
-          for (let Bp = 0; Bp < gp; Bp++) {
-            const lp = Math.floor(Bp * Dp),
-              bp = Math.floor((Bp + 1) * Dp),
-              jp = (Ip * gp + Bp) * Zp;
-            for (let gp = 0; gp < Zp; gp++) {
-              let Dp = 0;
-              for (let Op = pp; Op < zp; Op++)
-                for (let pp = lp; pp < bp; pp++) Dp += Tp[(Op * op + pp) * Zp + gp];
-              Op[jp + gp] = Dp * ap
-            }
-          }
-        }
-        if (pp instanceof Float32Array) return Op;
-        const Bp = new(0, pp.constructor)(zp);
-        for (let Ip = 0; Ip < zp; Ip++) Bp[Ip] = Op[Ip] + .5 | 0;
-        return Bp
-      }
-      static ConvertCubeMapToSphericalPolynomial(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const gp = op > 0 ? this._NearestPow2Floor(op) : 0;
-        if (gp > 0 && pp.size > gp) {
-          const op = 5 === pp.format ? 4 : 3,
-            Zp = ["right", "left", "up", "down", "front", "back"],
-            Tp = {};
-          for (const zp of Zp) Tp[zp] = this._DownsampleFace(pp[zp], pp.size, gp, op);
-          pp = {
-            ...pp,
-            ...Tp,
-            size: gp
-          }
-        }
-        const Zp = new zp.e;
-        let ap = 0;
-        const Bp = 2 / pp.size,
-          Ip = Bp,
-          lp = .5 * Bp,
-          bp = lp - 1;
-        for (let zp = 0; zp < 6; zp++) {
-          const op = this._FileFaces[zp],
-            gp = pp[op.name];
-          let jp = bp;
-          const qp = 5 === pp.format ? 4 : 3;
-          for (let zp = 0; zp < pp.size; zp++) {
-            let Cp = bp;
-            for (let Ip = 0; Ip < pp.size; Ip++) {
-              const bp = op.worldAxisForFileX.scale(Cp).add(op.worldAxisForFileY.scale(jp)).add(op.worldAxisForNormal);
-              bp.normalize();
-              const ip = this._AreaElement(Cp - lp, jp - lp) - this._AreaElement(Cp - lp, jp + lp) - this._AreaElement(Cp + lp, jp - lp) + this._AreaElement(Cp + lp, jp + lp);
-              let Up = gp[zp * pp.size * qp + Ip * qp + 0],
-                rp = gp[zp * pp.size * qp + Ip * qp + 1],
-                dp = gp[zp * pp.size * qp + Ip * qp + 2];
-              isNaN(Up) && (Up = 0), isNaN(rp) && (rp = 0), isNaN(dp) && (dp = 0), 0 === pp.type && (Up /= 255, rp /= 255, dp /= 255), pp.gammaSpace && (Up = Math.pow((0, Tp.d)(Up), Op.h), rp = Math.pow((0, Tp.d)(rp), Op.h), dp = Math.pow((0, Tp.d)(dp), Op.h));
-              const Vp = this.MAX_HDRI_VALUE;
-              if (this.PRESERVE_CLAMPED_COLORS) {
-                const pp = Math.max(Up, rp, dp);
-                if (pp > Vp) {
-                  const op = Vp / pp;
-                  Up *= op, rp *= op, dp *= op
-                }
-              } else Up = (0, Tp.d)(Up, 0, Vp), rp = (0, Tp.d)(rp, 0, Vp), dp = (0, Tp.d)(dp, 0, Vp);
-              const vp = new Dp.b(Up, rp, dp);
-              Zp.addLight(bp, vp, ip), ap += ip, Cp += Bp
-            }
-            jp += Ip
-          }
-        }
-        const jp = 6 * (4 * Math.PI) / 6 / ap;
-        return Zp.scaleInPlace(jp), Zp.convertIncidentRadianceToIrradiance(), Zp.convertIrradianceToLambertianRadiance(), zp.f.FromHarmonics(Zp)
-      }
-    }
-    Bp._FileFaces = [new ap("right", new Zp.r(1, 0, 0), new Zp.r(0, 0, -1), new Zp.r(0, -1, 0)), new ap("left", new Zp.r(-1, 0, 0), new Zp.r(0, 0, 1), new Zp.r(0, -1, 0)), new ap("up", new Zp.r(0, 1, 0), new Zp.r(1, 0, 0), new Zp.r(0, 0, 1)), new ap("down", new Zp.r(0, -1, 0), new Zp.r(1, 0, 0), new Zp.r(0, 0, -1)), new ap("front", new Zp.r(0, 0, 1), new Zp.r(1, 0, 0), new Zp.r(0, -1, 0)), new ap("back", new Zp.r(0, 0, -1), new Zp.r(-1, 0, 0), new Zp.r(0, -1, 0))], Bp.MAX_HDRI_VALUE = 4096, Bp.PRESERVE_CLAMPED_COLORS = !1
-  },
-  55146: (pp, op, gp) => {
-    gp.d(op, {
-      DDSTools: () => qp
-    });
-    var Zp = gp(42337),
-      Tp = gp(42162),
-      zp = gp(55154),
-      Op = gp(42419);
-    const Dp = 131072,
-      ap = 131072;
+    var kD = FD(66),
+      sD = FD(1319),
+      UD = FD.n(sD),
+      xD = FD(41676),
+      dD = FD(1447),
+      uD = FD(1788),
+      pD = FD(6797),
+      zD = FD(44616),
+      jD = FD(424),
+      tD = FD(12636),
+      eD = FD(41669),
+      yD = FD(1349);
+    const hD = (0, kD.memo)((function(DD) {
+      let {
+        badge: JD,
+        rarities: FD,
+        picked: kD,
+        onPick: sD,
+        dragProps: xD,
+        endsIn: uD = null,
+        caption: pD = null
+      } = DD;
+      const {
+        t: jD,
+        selectedLanguage: hD
+      } = (0, dD.I)(), {
+        face: rD
+      } = JD, GD = JD.tiers.length > 1, BD = FD.get(rD.key), LD = (0, zD.l)(JD), SD = null !== LD, fD = [(0, eD.E)(jD, rD), ...BD ? [(0, eD.t)(jD, hD.code, BD)] : [], ...SD ? [jD("achievements:toClaimTag")] : [], ...uD ? [(0, eD.n)(jD, hD.code, uD)] : [], ...null !== pD ? [pD] : []].join(" \xb7 ");
+      return (0, yD.jsxs)("button", {
+        ...xD,
+        type: "button",
+        className: UD()("AchievementCabinetBadge", {
+          Picked: kD,
+          ToClaim: SD
+        }),
+        "aria-pressed": kD,
+        title: fD,
+        onClick: DD => {
+          sD(JD.key, DD.currentTarget)
+        },
+        children: [(0, yD.jsxs)("span", {
+          className: "AchievementCabinetBadgeTile",
+          children: [(0, yD.jsx)(tD.d, {
+            scope: rD.scope,
+            id: rD.id,
+            locked: null === rD.unlockedAt,
+            hidden: rD.hidden,
+            lockBadge: !1
+          }), LD && (0, yD.jsx)("span", {
+            className: UD()("AchievementCabinetBadgeClaim", {
+              Here: LD.here
+            })
+          }), uD && (0, yD.jsx)("span", {
+            className: "AchievementCabinetBadgeEndsIn",
+            children: (0, eD.A)(jD, hD.code, uD)
+          }), GD && (0, yD.jsx)("span", {
+            className: "AchievementCabinetBadgeTiers",
+            children: JD.tiers.map((DD => (0, yD.jsx)("span", {
+              className: UD()("AchievementCabinetBadgeTier", {
+                Earned: null !== DD.unlockedAt,
+                ToClaim: DD.toClaim
+              })
+            }, DD.key)))
+          })]
+        }), null !== pD && (0, yD.jsx)("span", {
+          className: "AchievementCabinetBadgeCaption",
+          children: pD
+        })]
+      })
+    }), rD);
 
-    function Bp(pp) {
-      return pp.charCodeAt(0) + (pp.charCodeAt(1) << 8) + (pp.charCodeAt(2) << 16) + (pp.charCodeAt(3) << 24)
+    function rD(DD, JD) {
+      let {
+        endsIn: FD = null,
+        ...kD
+      } = DD, {
+        endsIn: sD = null,
+        ...UD
+      } = JD;
+      return (0, jD.Ed)(kD, UD) && (0, jD.Ed)(FD, sD)
     }
-    const Ip = Bp("DXT1"),
-      lp = Bp("DXT3"),
-      bp = Bp("DXT5"),
-      jp = Bp("DX10");
-    class qp {
-      static GetDDSInfo(pp) {
-        const op = new Int32Array(pp.buffer, pp.byteOffset, 31),
-          gp = new Int32Array(pp.buffer, pp.byteOffset, 35);
-        let Zp = 1;
-        op[2] & Dp && (Zp = Math.max(1, op[7]));
-        const Tp = op[21],
-          zp = Tp === jp ? gp[32] : 0;
-        let Op = 0;
-        switch (Tp) {
-          case 113:
-            Op = 2;
-            break;
-          case 116:
-            Op = 1;
-            break;
-          case jp:
-            if (10 === zp) {
-              Op = 2;
-              break
-            }
-            if (2 === zp) {
-              Op = 1;
-              break
-            }
-        }
-        return {
-          width: op[4],
-          height: op[3],
-          mipmapCount: Zp,
-          isFourCC: 4 === (4 & op[20]),
-          isRGB: 64 === (64 & op[20]),
-          isLuminance: (op[20] & ap) === ap,
-          isCube: 512 === (512 & op[28]),
-          isCompressed: Tp === Ip || Tp === lp || Tp === bp,
-          dxgiFormat: zp,
-          textureType: Op
-        }
-      }
-      static _GetHalfFloatAsFloatRGBAArrayBuffer(pp, op, gp, Zp, Tp, zp) {
-        const Dp = new Float32Array(Zp),
-          ap = new Uint16Array(Tp, gp);
-        let Bp = 0;
-        for (let Ip = 0; Ip < op; Ip++)
-          for (let op = 0; op < pp; op++) {
-            const gp = 4 * (op + Ip * pp);
-            Dp[Bp] = (0, Op.e)(ap[gp]), Dp[Bp + 1] = (0, Op.e)(ap[gp + 1]), Dp[Bp + 2] = (0, Op.e)(ap[gp + 2]), qp.StoreLODInAlphaChannel ? Dp[Bp + 3] = zp : Dp[Bp + 3] = (0, Op.e)(ap[gp + 3]), Bp += 4
-          }
-        return Dp
-      }
-      static _GetHalfFloatRGBAArrayBuffer(pp, op, gp, Zp, Tp, zp) {
-        if (qp.StoreLODInAlphaChannel) {
-          const Dp = new Uint16Array(Zp),
-            ap = new Uint16Array(Tp, gp);
-          let Bp = 0;
-          for (let gp = 0; gp < op; gp++)
-            for (let op = 0; op < pp; op++) {
-              const Zp = 4 * (op + gp * pp);
-              Dp[Bp] = ap[Zp], Dp[Bp + 1] = ap[Zp + 1], Dp[Bp + 2] = ap[Zp + 2], Dp[Bp + 3] = (0, Op.m)(zp), Bp += 4
-            }
-          return Dp
-        }
-        return new Uint16Array(Tp, gp, Zp)
-      }
-      static _GetFloatRGBAArrayBuffer(pp, op, gp, Zp, Tp, zp) {
-        if (qp.StoreLODInAlphaChannel) {
-          const Op = new Float32Array(Zp),
-            Dp = new Float32Array(Tp, gp);
-          let ap = 0;
-          for (let gp = 0; gp < op; gp++)
-            for (let op = 0; op < pp; op++) {
-              const Zp = 4 * (op + gp * pp);
-              Op[ap] = Dp[Zp], Op[ap + 1] = Dp[Zp + 1], Op[ap + 2] = Dp[Zp + 2], Op[ap + 3] = zp, ap += 4
-            }
-          return Op
-        }
-        return new Float32Array(Tp, gp, Zp)
-      }
-      static _GetFloatAsHalfFloatRGBAArrayBuffer(pp, op, gp, Zp, Tp, zp) {
-        const Dp = new Uint16Array(Zp),
-          ap = new Float32Array(Tp, gp);
-        let Bp = 0;
-        for (let Ip = 0; Ip < op; Ip++)
-          for (let op = 0; op < pp; op++) Dp[Bp] = (0, Op.m)(ap[Bp]), Dp[Bp + 1] = (0, Op.m)(ap[Bp + 1]), Dp[Bp + 2] = (0, Op.m)(ap[Bp + 2]), qp.StoreLODInAlphaChannel ? Dp[Bp + 3] = (0, Op.m)(zp) : Dp[Bp + 3] = (0, Op.m)(ap[Bp + 3]), Bp += 4;
-        return Dp
-      }
-      static _GetFloatAsUIntRGBAArrayBuffer(pp, op, gp, Tp, zp, Op) {
-        const Dp = new Uint8Array(Tp),
-          ap = new Float32Array(zp, gp);
-        let Bp = 0;
-        for (let Ip = 0; Ip < op; Ip++)
-          for (let op = 0; op < pp; op++) {
-            const gp = 4 * (op + Ip * pp);
-            Dp[Bp] = 255 * (0, Zp.d)(ap[gp]), Dp[Bp + 1] = 255 * (0, Zp.d)(ap[gp + 1]), Dp[Bp + 2] = 255 * (0, Zp.d)(ap[gp + 2]), qp.StoreLODInAlphaChannel ? Dp[Bp + 3] = Op : Dp[Bp + 3] = 255 * (0, Zp.d)(ap[gp + 3]), Bp += 4
-          }
-        return Dp
-      }
-      static _GetHalfFloatAsUIntRGBAArrayBuffer(pp, op, gp, Tp, zp, Dp) {
-        const ap = new Uint8Array(Tp),
-          Bp = new Uint16Array(zp, gp);
-        let Ip = 0;
-        for (let lp = 0; lp < op; lp++)
-          for (let op = 0; op < pp; op++) {
-            const gp = 4 * (op + lp * pp);
-            ap[Ip] = 255 * (0, Zp.d)((0, Op.e)(Bp[gp])), ap[Ip + 1] = 255 * (0, Zp.d)((0, Op.e)(Bp[gp + 1])), ap[Ip + 2] = 255 * (0, Zp.d)((0, Op.e)(Bp[gp + 2])), qp.StoreLODInAlphaChannel ? ap[Ip + 3] = Dp : ap[Ip + 3] = 255 * (0, Zp.d)((0, Op.e)(Bp[gp + 3])), Ip += 4
-          }
-        return ap
-      }
-      static _GetRGBAArrayBuffer(pp, op, gp, Zp, Tp, zp, Op, Dp, ap) {
-        const Bp = new Uint8Array(Zp),
-          Ip = new Uint8Array(Tp, gp);
-        let lp = 0;
-        for (let bp = 0; bp < op; bp++)
-          for (let op = 0; op < pp; op++) {
-            const gp = 4 * (op + bp * pp);
-            Bp[lp] = Ip[gp + zp], Bp[lp + 1] = Ip[gp + Op], Bp[lp + 2] = Ip[gp + Dp], Bp[lp + 3] = Ip[gp + ap], lp += 4
-          }
-        return Bp
-      }
-      static _ExtractLongWordOrder(pp) {
-        return 0 === pp || 255 === pp || -16777216 === pp ? 0 : 1 + qp._ExtractLongWordOrder(pp >> 8)
-      }
-      static _GetRGBArrayBuffer(pp, op, gp, Zp, Tp, zp, Op, Dp) {
-        const ap = new Uint8Array(Zp),
-          Bp = new Uint8Array(Tp, gp);
-        let Ip = 0;
-        for (let lp = 0; lp < op; lp++)
-          for (let op = 0; op < pp; op++) {
-            const gp = 3 * (op + lp * pp);
-            ap[Ip] = Bp[gp + zp], ap[Ip + 1] = Bp[gp + Op], ap[Ip + 2] = Bp[gp + Dp], Ip += 3
-          }
-        return ap
-      }
-      static _GetLuminanceArrayBuffer(pp, op, gp, Zp, Tp) {
-        const zp = new Uint8Array(Zp),
-          Op = new Uint8Array(Tp, gp);
-        let Dp = 0;
-        for (let ap = 0; ap < op; ap++)
-          for (let op = 0; op < pp; op++) {
-            const gp = op + ap * pp;
-            zp[Dp] = Op[gp], Dp++
-          }
-        return zp
-      }
-      static UploadDDSLevels(pp, op, gp, Zp, Op, ap) {
-        let Bp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
-          Cp = arguments.length > 7 ? arguments[7] : void 0,
-          ip = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          Up = null;
-        Zp.sphericalPolynomial && (Up = []);
-        const rp = !!pp.getCaps().s3tc;
-        op.generateMipMaps = Op;
-        const dp = new Int32Array(gp.buffer, gp.byteOffset, 31);
-        let Vp, vp, Sp, Rp, Fp, Ap, yp, sp = 0,
-          Jp = 0,
-          Lp = 1;
-        if (542327876 !== dp[0]) return void Tp.c.Error("Invalid magic number in DDS header");
-        if (!Zp.isFourCC && !Zp.isRGB && !Zp.isLuminance) return void Tp.c.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
-        if (Zp.isCompressed && !rp) return void Tp.c.Error("Compressed textures are not supported on this platform.");
-        let kp = dp[22];
-        Rp = dp[1] + 4;
-        let Mp = !1;
-        if (Zp.isFourCC) switch (Vp = dp[21], Vp) {
-          case Ip:
-            Lp = 8, Jp = 33777;
-            break;
-          case lp:
-            Lp = 16, Jp = 33778;
-            break;
-          case bp:
-            Lp = 16, Jp = 33779;
-            break;
-          case 113:
-            Mp = !0, kp = 64;
-            break;
-          case 116:
-            Mp = !0, kp = 128;
-            break;
-          case jp: {
-            Rp += 20;
-            let pp = !1;
-            switch (Zp.dxgiFormat) {
-              case 10:
-                Mp = !0, kp = 64, pp = !0;
-                break;
-              case 2:
-                Mp = !0, kp = 128, pp = !0;
-                break;
-              case 88:
-                Zp.isRGB = !0, Zp.isFourCC = !1, kp = 32, pp = !0
-            }
-            if (pp) break
-          }
-          default:
-            return void Tp.c.Error(["Unsupported FourCC code:", (np = Vp, String.fromCharCode(255 & np, np >> 8 & 255, np >> 16 & 255, np >> 24 & 255))])
-        }
-        var np;
-        const Xp = qp._ExtractLongWordOrder(dp[23]),
-          mp = qp._ExtractLongWordOrder(dp[24]),
-          Wp = qp._ExtractLongWordOrder(dp[25]),
-          cp = qp._ExtractLongWordOrder(dp[26]);
-        Mp && (Jp = pp._getRGBABufferInternalSizedFormat(Zp.textureType)), Ap = 1, dp[2] & Dp && !1 !== Op && (Ap = Math.max(1, dp[7]));
-        const Gp = Cp || 0,
-          wp = pp.getCaps();
-        for (let Tp = Gp; Tp < ap; Tp++) {
-          for (vp = dp[4], Sp = dp[3], yp = 0; yp < Ap; ++yp) {
-            if (-1 === Bp || Bp === yp) {
-              const zp = -1 === Bp ? yp : 0;
-              if (!Zp.isCompressed && Zp.isFourCC) {
-                op.format = 5, sp = vp * Sp * 4;
-                let Zp = null;
-                if (pp._badOS || pp._badDesktopOS || !wp.textureHalfFloat && !wp.textureFloat) 128 === kp ? (Zp = qp._GetFloatAsUIntRGBAArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, zp), Up && 0 == zp && Up.push(qp._GetFloatRGBAArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, zp))) : 64 === kp && (Zp = qp._GetHalfFloatAsUIntRGBAArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, zp), Up && 0 == zp && Up.push(qp._GetHalfFloatAsFloatRGBAArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, zp))), op.type = 0;
-                else {
-                  const pp = wp.textureFloat && (ip && wp.textureFloatLinearFiltering || !ip),
-                    Tp = wp.textureHalfFloat && (ip && wp.textureHalfFloatLinearFiltering || !ip),
-                    Op = (128 === kp || 64 === kp && !Tp) && pp ? 1 : (64 === kp || 128 === kp && !pp) && Tp ? 2 : 0;
-                  let Dp, ap = null;
-                  if (128 === kp) switch (Op) {
-                    case 1:
-                      Dp = qp._GetFloatRGBAArrayBuffer, ap = null;
-                      break;
-                    case 2:
-                      Dp = qp._GetFloatAsHalfFloatRGBAArrayBuffer, ap = qp._GetFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      Dp = qp._GetFloatAsUIntRGBAArrayBuffer, ap = qp._GetFloatRGBAArrayBuffer
-                  } else switch (Op) {
-                    case 1:
-                      Dp = qp._GetHalfFloatAsFloatRGBAArrayBuffer, ap = null;
-                      break;
-                    case 2:
-                      Dp = qp._GetHalfFloatRGBAArrayBuffer, ap = qp._GetHalfFloatAsFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      Dp = qp._GetHalfFloatAsUIntRGBAArrayBuffer, ap = qp._GetHalfFloatAsFloatRGBAArrayBuffer
-                  }
-                  op.type = Op, Zp = Dp(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, zp), Up && 0 == zp && Up.push(ap ? ap(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, zp) : Zp)
-                }
-                Zp && pp._uploadDataToTextureDirectly(op, Zp, Tp, zp)
-              } else if (Zp.isRGB) op.type = 0, 24 === kp ? (op.format = 4, sp = vp * Sp * 3, Fp = qp._GetRGBArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, Xp, mp, Wp), pp._uploadDataToTextureDirectly(op, Fp, Tp, zp)) : (op.format = 5, sp = vp * Sp * 4, Fp = qp._GetRGBAArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer, Xp, mp, Wp, cp), pp._uploadDataToTextureDirectly(op, Fp, Tp, zp));
-              else if (Zp.isLuminance) {
-                const Zp = pp._getUnpackAlignement(),
-                  Op = vp;
-                sp = Math.floor((vp + Zp - 1) / Zp) * Zp * (Sp - 1) + Op, Fp = qp._GetLuminanceArrayBuffer(vp, Sp, gp.byteOffset + Rp, sp, gp.buffer), op.format = 1, op.type = 0, pp._uploadDataToTextureDirectly(op, Fp, Tp, zp)
-              } else sp = Math.max(4, vp) / 4 * Math.max(4, Sp) / 4 * Lp, Fp = new Uint8Array(gp.buffer, gp.byteOffset + Rp, sp), op.type = 0, pp._uploadCompressedDataToTextureDirectly(op, Jp, vp, Sp, Fp, Tp, zp)
-            }
-            Rp += kp ? vp * Sp * (kp / 8) : sp, vp *= .5, Sp *= .5, vp = Math.max(1, vp), Sp = Math.max(1, Sp)
-          }
-          if (void 0 !== Cp) break
-        }
-        Up && Up.length > 0 ? Zp.sphericalPolynomial = zp.b.ConvertCubeMapToSphericalPolynomial({
-          size: dp[4],
-          right: Up[0],
-          left: Up[1],
-          up: Up[2],
-          down: Up[3],
-          front: Up[4],
-          back: Up[5],
-          format: 5,
-          type: 1,
-          gammaSpace: !1
-        }) : Zp.sphericalPolynomial = void 0
-      }
+    var GD = FD(1862),
+      BD = FD(1761),
+      LD = FD(44632),
+      SD = FD(44634),
+      fD = FD(44637),
+      nD = FD(44647),
+      qD = FD(44652),
+      ID = FD(44657),
+      cD = FD(44665),
+      CD = FD(1530);
+
+    function ZD(DD) {
+      let {
+        badge: JD,
+        snapshot: FD,
+        context: sD,
+        shownKey: xD,
+        onShowTier: jD,
+        onClose: hD,
+        nowMs: rD
+      } = DD;
+      const {
+        t: BD,
+        selectedLanguage: qD
+      } = (0, dD.I)(), ID = (0, zD.A)(JD, xD), ZD = (0, zD.t)(JD, ID), mD = null === ID.unlockedAt, KD = (0, eD.k)(BD, ID), ED = mD ? ID : JD.next, YD = null === ED || null === ED.countsIn || ED.hidden ? null : (0, eD.g)(BD, ED.countsIn, ED.scope, ED.countsInMaxPerMinute), MD = sD.rarities.get(ID.key), ND = mD || ID.toClaim ? (0, eD.S)(BD, qD.code, ID.xp) : null, aD = (0, nD.l)(BD, qD.code, ID, rD), RD = (0, kD.useRef)(null), HD = (0, kD.useRef)(null), {
+        after: oD
+      } = (0, pD.f)(RD, "y", ID.key), gD = (0, kD.useRef)(!0);
+      return (0, kD.useEffect)((() => {
+        var DD;
+        null === xD || gD.current || (null === (DD = HD.current) || void 0 === DD || DD.focus());
+        gD.current = !1
+      }), [xD]), (0, yD.jsxs)(CD.e, {
+        level: 3,
+        size: "medium",
+        surface: "panel",
+        ref: RD,
+        className: UD()("AchievementCabinetDetail", (0, SD.h)(ID.difficulty), {
+          MoreBelow: oD
+        }),
+        children: [(0, yD.jsx)(GD.S, {
+          className: "AchievementCabinetDetailClose",
+          ariaLabel: BD("notifications:close"),
+          onClick: hD,
+          children: (0, yD.jsx)(uD.e, {
+            name: "xmark"
+          })
+        }), (0, yD.jsxs)("div", {
+          ref: HD,
+          className: "AchievementCabinetDetailHead",
+          tabIndex: -1,
+          children: [(0, yD.jsx)(tD.d, {
+            className: "AchievementCabinetDetailIcon",
+            scope: ID.scope,
+            id: ID.id,
+            locked: mD,
+            hidden: ID.hidden
+          }), (0, yD.jsxs)("div", {
+            className: "AchievementCabinetDetailHeading",
+            children: [(0, yD.jsx)("span", {
+              className: "AchievementCabinetDetailTitle",
+              children: (0, eD.E)(BD, ID)
+            }), (0, yD.jsxs)("span", {
+              className: "AchievementCabinetDetailSub",
+              children: [(0, yD.jsx)("span", {
+                children: (0, eD.u)(BD, ID.scope)
+              }), ID.tier && (0, yD.jsx)("span", {
+                children: (0, eD.x)(BD, ID.tier)
+              }), (0, yD.jsx)(SD.d, {
+                difficulty: ID.difficulty
+              }), null !== ND && (0, yD.jsx)("span", {
+                children: ND
+              }), ID.toClaim && (0, yD.jsx)("span", {
+                className: "AchievementCabinetDetailClaimTag",
+                children: BD("achievements:toClaimTag")
+              }), null !== aD && (0, yD.jsx)("span", {
+                children: aD
+              })]
+            })]
+          })]
+        }), (KD || null !== YD) && (0, yD.jsxs)("p", {
+          className: "AchievementCabinetDetailDescription",
+          children: [KD, null !== YD && (0, yD.jsx)(TD, {
+            text: YD
+          })]
+        }), (0, yD.jsx)(VD, {
+          view: ID
+        }), MD && (0, yD.jsx)(cD.b, {
+          rarity: MD
+        }), null !== ID.companion && (0, yD.jsxs)("span", {
+          className: "AchievementCabinetDetailCompanion",
+          children: [(0, yD.jsx)(uD.e, {
+            name: "user-group"
+          }), BD("achievements:earnedWith", {
+            name: ID.companion
+          })]
+        }), sD.friends && (0, yD.jsx)(fD.d, {
+          friends: sD.friends,
+          achievementKey: ID.key,
+          companion: ID.companion
+        }), (sD.claims || sD.saveShowcase) && (0, yD.jsxs)("div", {
+          className: UD()("AchievementCabinetDetailActions", {
+            Hidden: mD
+          }),
+          children: [sD.claims && (0, yD.jsx)(LD.e, {
+            badge: JD,
+            claims: sD.claims,
+            className: "AchievementCabinetDetailAction",
+            failedClassName: "AchievementCabinetDetailActionFailed"
+          }), null !== JD.face.unlockedAt && sD.saveShowcase && (0, yD.jsx)(iD, {
+            badge: JD,
+            snapshot: FD,
+            save: sD.saveShowcase
+          })]
+        }), ZD.length > 0 && (0, yD.jsx)("ol", {
+          className: "AchievementCabinetTiers",
+          children: ZD.map((DD => (0, yD.jsx)("li", {
+            children: (0, yD.jsx)(bD, {
+              view: DD,
+              next: DD === JD.next,
+              onPick: () => {
+                jD(DD.key)
+              }
+            })
+          }, DD.key)))
+        })]
+      })
     }
-    qp.StoreLODInAlphaChannel = !1
+
+    function VD(DD) {
+      let {
+        view: JD
+      } = DD;
+      const {
+        t: FD,
+        selectedLanguage: kD
+      } = (0, dD.I)();
+      return null !== JD.unlockedAt ? (0, yD.jsx)("span", {
+        className: "AchievementCabinetDetailDate",
+        children: JD.undated ? FD("achievements:earned") : FD("achievements:unlockedOn", {
+          date: (0, eD.c)(kD.code, JD.unlockedAt)
+        })
+      }) : JD.hidden ? (0, yD.jsx)("span", {
+        className: "AchievementCabinetDetailSecret",
+        children: FD("achievements:secretProgress")
+      }) : JD.progress && (0, yD.jsx)(ID.c, {
+        value: JD.progress.value,
+        target: JD.progress.target
+      })
+    }
+
+    function bD(DD) {
+      let {
+        view: JD,
+        next: FD,
+        onPick: kD
+      } = DD;
+      const {
+        t: sD,
+        selectedLanguage: xD
+      } = (0, dD.I)(), uD = null === JD.unlockedAt, pD = uD ? (0, eD.S)(sD, xD.code, JD.xp) : JD.undated ? sD("achievements:earned") : (0, eD.c)(xD.code, JD.unlockedAt);
+      return (0, yD.jsxs)("button", {
+        type: "button",
+        className: UD()("AchievementCabinetTier", (0, SD.h)(JD.difficulty), {
+          Locked: uD,
+          Next: FD
+        }),
+        onClick: kD,
+        children: [(0, yD.jsx)(tD.d, {
+          scope: JD.scope,
+          id: JD.id,
+          locked: uD,
+          hidden: JD.hidden,
+          lockBadge: !1
+        }), (0, yD.jsxs)("span", {
+          className: "AchievementCabinetTierBody",
+          children: [(0, yD.jsxs)("span", {
+            className: "AchievementCabinetTierTitle",
+            children: [(0, yD.jsx)("span", {
+              children: (0, eD.E)(sD, JD)
+            }), (0, yD.jsxs)("span", {
+              className: "AchievementCabinetTierMeta",
+              children: [(0, yD.jsx)(SD.d, {
+                difficulty: JD.difficulty
+              }), null !== pD && (0, yD.jsxs)("span", {
+                children: [pD, JD.toClaim && (0, yD.jsxs)(yD.Fragment, {
+                  children: [" \xb7 ", (0, yD.jsx)("span", {
+                    className: "AchievementCabinetTierClaim",
+                    children: sD("achievements:toClaimTag")
+                  })]
+                })]
+              })]
+            })]
+          }), (0, yD.jsx)("span", {
+            className: "AchievementCabinetTierDescription",
+            children: (0, eD.k)(sD, JD)
+          }), FD && (0, yD.jsx)(VD, {
+            view: JD
+          })]
+        })]
+      })
+    }
+
+    function TD(DD) {
+      let {
+        text: JD
+      } = DD;
+      return (0, yD.jsx)(BD.f, {
+        delayShow: 0,
+        tapToggles: !0,
+        edgeGap: 8,
+        tooltipInner: (0, yD.jsx)("div", {
+          className: "CircleInfoTooltip",
+          children: JD
+        }),
+        children: (0, yD.jsx)("button", {
+          type: "button",
+          className: "AchievementCabinetDetailCountsIn",
+          "aria-label": JD,
+          children: (0, yD.jsx)(uD.e, {
+            name: "circle-question"
+          })
+        })
+      })
+    }
+
+    function iD(DD) {
+      let {
+        badge: JD,
+        snapshot: FD,
+        save: sD
+      } = DD;
+      const {
+        t: UD
+      } = (0, dD.I)(), [pD, jD] = (0, kD.useState)(!1), tD = (0, qD.f)(), [eD, hD] = (0, kD.useState)(null), rD = DD => (0, zD.c)(JD, DD), LD = FD.showcase.some(rD), SD = !LD && FD.showcase.length >= xD.h;
+      return (0, yD.jsxs)(yD.Fragment, {
+        children: [(0, yD.jsx)(BD.f, {
+          tooltipInner: UD("achievements:showcaseFull"),
+          hideTooltip: !SD,
+          children: (0, yD.jsxs)(GD.X, {
+            className: "AchievementCabinetDetailAction",
+            active: LD,
+            disabled: SD || pD || tD,
+            onClick: () => {
+              const DD = JD.face.key;
+              jD(!0), hD(null), sD(LD ? FD.showcase.filter((DD => !rD(DD))) : [...FD.showcase, DD]).catch((JD => {
+                console.warn("Couldn't save the achievement showcase", JD), hD(DD)
+              })).finally((() => {
+                jD(!1)
+              }))
+            },
+            children: [(0, yD.jsx)(uD.e, {
+              name: "star"
+            }), UD(LD ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+          })
+        }), eD === JD.face.key && (0, yD.jsx)("span", {
+          className: "AchievementCabinetDetailActionFailed",
+          children: UD("achievements:showcaseFailed")
+        })]
+      })
+    }
+
+    function mD(DD) {
+      let {
+        groups: JD,
+        rarities: FD,
+        picked: kD,
+        onPick: sD,
+        dragProps: UD
+      } = DD;
+      const {
+        t: xD,
+        selectedLanguage: uD
+      } = (0, dD.I)();
+      return (0, yD.jsxs)("section", {
+        className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
+        children: [(0, yD.jsx)("div", {
+          className: "AchievementCabinetShelfLabel",
+          children: (0, yD.jsx)("span", {
+            children: xD("achievements:limitedTime")
+          })
+        }), JD.map((DD => {
+          var JD;
+          let {
+            set: dD,
+            badges: pD
+          } = DD;
+          return (0, yD.jsxs)("div", {
+            className: "AchievementCabinetLimitedTimeGroup",
+            children: [dD && (0, yD.jsx)("span", {
+              className: "AchievementCabinetLimitedTimeGame",
+              children: (0, eD.u)(xD, dD.scope)
+            }), (0, yD.jsx)(CD.e, {
+              level: 3,
+              surface: "panel",
+              className: "AchievementCabinetShelfItems",
+              children: pD.map((DD => {
+                const JD = (0, nD.m)(DD.face.definition);
+                return (0, yD.jsx)(hD, {
+                  badge: DD,
+                  rarities: FD,
+                  picked: DD === kD,
+                  onPick: sD,
+                  dragProps: UD(DD),
+                  caption: null === JD ? null : (0, eD.f)(uD.code, JD)
+                }, DD.key)
+              }))
+            })]
+          }, null !== (JD = null === dD || void 0 === dD ? void 0 : dD.scope) && void 0 !== JD ? JD : "")
+        }))]
+      })
+    }
+    var KD = FD(44670),
+      ED = FD(44625),
+      YD = FD(44685);
+    const MD = (0, kD.memo)((function(DD) {
+      let {
+        snapshot: JD,
+        sets: FD,
+        onPick: sD,
+        onCreatorGames: xD
+      } = DD;
+      const {
+        t: uD
+      } = (0, dD.I)(), zD = (0, YD.e)(JD), jD = (0, kD.useRef)(null), tD = `${FD.map((DD=>DD.scope)).join()}/${zD.length>0}`, {
+        before: hD,
+        after: rD
+      } = (0, pD.f)(jD, "x", tD), GD = (DD, JD) => {
+        const FD = jD.current,
+          kD = DD * FD.clientWidth * .75,
+          sD = (0, pD.c)(FD, "x", FD.scrollLeft + kD),
+          UD = DD < 0 ? FD.firstElementChild : FD.lastElementChild;
+        (DD < 0 ? !sD.before : !sD.after) && UD instanceof HTMLElement && document.activeElement === JD && JD.matches(":focus-visible") && UD.focus({
+          preventScroll: !0
+        }), FD.scrollBy({
+          left: kD,
+          behavior: "smooth"
+        })
+      };
+      return (0, yD.jsxs)("div", {
+        className: "AchievementSetPickerFrame",
+        children: [hD && (0, yD.jsx)(ND, {
+          direction: -1,
+          onClick: GD
+        }), (0, yD.jsxs)("div", {
+          ref: jD,
+          className: UD()("AchievementSetPicker", {
+            FadeBefore: hD,
+            FadeAfter: rD
+          }),
+          children: [FD.map((DD => {
+            const FD = (0, ED.x)(JD, DD);
+            return (0, yD.jsx)(aD, {
+              name: (0, eD.u)(uD, DD.scope),
+              count: uD("achievements:unlockedCount", {
+                unlocked: FD.unlocked,
+                total: FD.total
+              }),
+              toClaim: FD.toClaim,
+              mastered: FD.mastered,
+              onClick: () => {
+                sD(DD.scope)
+              }
+            }, DD.scope)
+          })), zD.length > 0 && (0, yD.jsx)(aD, {
+            name: uD("achievements:creatorGames"),
+            count: uD("achievements:creatorUnlockedCount", {
+              count: zD.reduce(((DD, JD) => DD + JD.unlocked), 0)
+            }),
+            mastered: !1,
+            onClick: xD
+          })]
+        }), rD && (0, yD.jsx)(ND, {
+          direction: 1,
+          onClick: GD
+        })]
+      })
+    }));
+
+    function ND(DD) {
+      let {
+        direction: JD,
+        onClick: FD
+      } = DD;
+      const {
+        t: kD
+      } = (0, dD.I)();
+      return (0, yD.jsx)("button", {
+        type: "button",
+        className: UD()("AchievementSetPickerArrow", JD < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": kD(JD < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        "data-pad-ignore": !0,
+        onClick: DD => {
+          FD(JD, DD.currentTarget)
+        },
+        children: (0, yD.jsx)(uD.e, {
+          name: JD < 0 ? "caret-left" : "caret-right"
+        })
+      })
+    }
+
+    function aD(DD) {
+      let {
+        name: JD,
+        count: FD,
+        toClaim: kD = 0,
+        mastered: sD,
+        onClick: xD
+      } = DD;
+      const {
+        t: uD,
+        selectedLanguage: pD
+      } = (0, dD.I)(), zD = uD("achievements:toClaim", {
+        count: kD.toLocaleString(pD.code)
+      });
+      return (0, yD.jsxs)("div", {
+        ...(0, GD.gb)({
+          focusOnClick: !1
+        }),
+        className: UD()("AchievementSetPickerChip", {
+          Mastered: sD
+        }),
+        onClick: xD,
+        children: [(0, yD.jsx)("span", {
+          className: "AchievementSetPickerName",
+          children: JD
+        }), (0, yD.jsx)("span", {
+          className: "AchievementSetPickerCount",
+          children: FD
+        }), kD > 0 && (0, yD.jsx)("span", {
+          className: "AchievementSetPickerClaim",
+          title: zD,
+          "aria-label": zD,
+          children: kD.toLocaleString(pD.code)
+        })]
+      })
+    }
+    var RD = FD(44688);
+    const HD = "(max-width: 600px)",
+      oD = .6,
+      gD = 120;
+
+    function vD(DD, JD) {
+      return JD.offsetHeight + (parseFloat(getComputedStyle(DD).rowGap) || 0)
+    }
+
+    function PD(DD) {
+      let {
+        snapshot: JD,
+        context: FD,
+        openOnKey: sD = null
+      } = DD;
+      const {
+        t: jD,
+        selectedLanguage: rD
+      } = (0, dD.I)(), [GD, BD] = (0, kD.useState)(null), LD = (0, kD.useRef)(new Map), SD = (0, kD.useRef)(null), fD = (0, kD.useRef)(null), ID = (0, kD.useRef)(null), cD = (0, kD.useRef)(null), VD = (0, kD.useRef)(null), bD = (0, nD.r)(JD.shown.sets), TD = (0, kD.useMemo)((() => (0, zD.m)(JD, bD)), [JD, bD]), iD = TD.map((DD => DD.scope)).join(), YD = void 0 === JD.otherPlayer || null !== FD.saveShowcase, ND = function(DD, JD) {
+        const [FD, sD] = (0, kD.useState)(null), UD = JD && !1 !== FD, {
+          cabinet: xD,
+          column: dD,
+          showcase: uD,
+          shelves: pD
+        } = DD;
+        (0, kD.useLayoutEffect)((() => {
+          const DD = xD.current,
+            JD = dD.current,
+            FD = uD.current;
+          if (null === DD || null === JD || null === FD) return;
+          const kD = () => {
+            const kD = window.matchMedia(HD).matches ? DD.clientHeight * oD : 0;
+            sD(JD.clientHeight - kD - vD(JD, FD) >= gD)
+          };
+          kD();
+          const UD = new ResizeObserver(kD);
+          return UD.observe(JD), UD.observe(FD), () => {
+            UD.disconnect()
+          }
+        }), [xD, dD, uD, UD]);
+        const zD = (0, kD.useRef)(null);
+        return (0, kD.useLayoutEffect)((() => {
+          if (null === FD) return;
+          const DD = zD.current;
+          if (zD.current = UD, !1 !== DD || !UD) return;
+          const JD = dD.current,
+            kD = uD.current,
+            sD = pD.current,
+            xD = null === sD || void 0 === sD ? void 0 : sD.querySelector(".AchievementCabinetBadge.Picked");
+          if (JD && kD && sD && xD) {
+            const DD = xD.getBoundingClientRect(),
+              FD = sD.getBoundingClientRect().top - DD.top;
+            FD > 0 && FD < vD(JD, kD) + DD.height && (sD.scrollTop -= FD)
+          }
+        }), [dD, uD, pD, UD, FD]), UD
+      }({
+        cabinet: VD,
+        column: ID,
+        showcase: cD,
+        shelves: fD
+      }, YD && JD.showcase.length > 0), aD = (0, kD.useMemo)((() => (0, nD.i)(JD, bD)), [JD, bD]), {
+        after: PD
+      } = (0, pD.f)(fD, "y", `${iD}|${ND}|${aD.length>0}`), {
+        saveShowcase: lD
+      } = FD, OD = (0, qD.f)(), QD = (0, RD.c)(JD.showcase, lD && !OD ? DD => {
+        lD(DD).catch((DD => {
+          console.warn("Couldn't save the achievement showcase", DD)
+        }))
+      } : null, fD), XD = (0, kD.useMemo)((() => TD.map((DD => ({
+        set: DD,
+        badges: (0, zD.x)(JD, DD, bD),
+        mastered: (0, ED.x)(JD, DD, bD).mastered,
+        retiresAtMs: (0, nD.q)(DD)
+      })))), [JD, TD, bD]), wD = (0, kD.useMemo)((() => [...XD, ...aD].flatMap((DD => DD.badges))), [XD, aD]), [WD] = (0, kD.useState)((() => null !== sD && (0, zD.j)(wD, sD) ? sD : null)), [AD, DJ] = (0, kD.useState)((() => {
+        const DD = null === WD ? null : (0, zD.j)(wD, WD);
+        return null === WD || null === DD || DD.face.key === WD ? null : {
+          badgeKey: DD.key,
+          tierKey: WD
+        }
+      })), [JJ, FJ] = (0, kD.useState)(null !== WD), [kJ, sJ] = (0, kD.useState)((() => ({
+        withRecord: JD.hasRecord,
+        key: null !== WD && void 0 !== WD ? WD : (0, zD.r)(JD, XD[0].badges)
+      })));
+      !kJ.withRecord && JD.hasRecord && sJ({
+        withRecord: !0,
+        key: null !== WD && void 0 !== WD ? WD : (0, zD.r)(JD, XD[0].badges)
+      }), (0, kD.useEffect)((() => {
+        if (null === WD) return;
+        const DD = requestAnimationFrame((() => {
+          var DD;
+          const JD = null === (DD = fD.current) || void 0 === DD ? void 0 : DD.querySelector(".AchievementCabinetBadge.Picked");
+          null === JD || void 0 === JD || JD.scrollIntoView({
+            block: window.matchMedia(HD).matches ? "start" : "nearest"
+          })
+        }));
+        return () => {
+          cancelAnimationFrame(DD)
+        }
+      }), []);
+      const UJ = null !== GD && void 0 !== GD ? GD : kJ.key,
+        xJ = null === UJ ? null : (0, zD.j)(wD, UJ),
+        dJ = (0, kD.useCallback)(((DD, JD) => {
+          BD(DD), DJ(null), FJ(!0), null !== JD && window.matchMedia(HD).matches && requestAnimationFrame((() => {
+            JD.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }))
+        }), []),
+        uJ = (0, kD.useCallback)((DD => {
+          var JD, FD, kD;
+          const sD = XD.find((JD => JD.set.scope === DD)).badges,
+            UD = null !== (JD = (0, zD.n)(sD)) && void 0 !== JD ? JD : null === (FD = sD[0]) || void 0 === FD ? void 0 : FD.key;
+          UD && (BD(UD), DJ(null)), FJ(!1), null === (kD = LD.current.get(DD)) || void 0 === kD || kD.scrollIntoView({
+            block: "start",
+            behavior: "smooth"
+          })
+        }), [XD]),
+        pJ = (0, kD.useCallback)((() => {
+          var DD;
+          FJ(!1), null === (DD = SD.current) || void 0 === DD || DD.scrollIntoView({
+            block: "start",
+            behavior: "smooth"
+          })
+        }), []),
+        zJ = YD && (0, yD.jsxs)("div", {
+          ...QD.row(),
+          ref: cD,
+          className: "AchievementCabinetShowcase",
+          children: [Array.from({
+            length: xD.h
+          }, ((DD, FD) => {
+            const kD = FD < JD.showcase.length ? (0, ED.i)(JD, JD.showcase[FD]) : null,
+              sD = QD.slot(FD, null !== kD),
+              xD = {
+                ...sD.props,
+                className: UD()("AchievementCabinetShowcaseSlot", {
+                  Dragged: sD.dragged,
+                  DropTarget: sD.target,
+                  DropOver: sD.over
+                })
+              };
+            return kD ? (0, yD.jsx)("button", {
+              ...xD,
+              type: "button",
+              onClick: DD => {
+                dJ(kD.key, ND ? null : DD.currentTarget)
+              },
+              children: (0, yD.jsx)(tD.d, {
+                scope: kD.scope,
+                id: kD.id,
+                locked: !1
+              })
+            }, FD) : (0, yD.jsx)("span", {
+              ...xD
+            }, FD)
+          })), (0, yD.jsx)("span", {
+            className: "AchievementCabinetShowcaseLabel",
+            children: jD("achievements:showcaseLabel")
+          })]
+        });
+      return (0, yD.jsxs)("div", {
+        ref: VD,
+        className: UD()("AchievementCabinetView", {
+          SheetOpen: JJ && null !== xJ
+        }),
+        children: [(0, yD.jsx)(MD, {
+          snapshot: JD,
+          sets: TD,
+          onPick: uJ,
+          onCreatorGames: pJ
+        }), (0, yD.jsxs)("div", {
+          className: "AchievementCabinetPanes",
+          children: [(0, yD.jsxs)("div", {
+            ...QD.off(),
+            ref: ID,
+            className: "AchievementCabinetShelvesColumn",
+            children: [ND && zJ, (0, yD.jsxs)("div", {
+              ref: fD,
+              className: UD()("AchievementCabinetShelves", {
+                MoreBelow: PD
+              }),
+              children: [!ND && zJ, XD.map((DD => {
+                let {
+                  set: kD,
+                  badges: sD,
+                  mastered: UD,
+                  retiresAtMs: xD
+                } = DD;
+                const dD = (0, ED.s)(JD, kD.scope),
+                  pD = null === xD || UD ? null : (0, nD.b)(xD, bD);
+                return (0, yD.jsxs)("section", {
+                  ref: DD => {
+                    DD ? LD.current.set(kD.scope, DD) : LD.current.delete(kD.scope)
+                  },
+                  className: "AchievementCabinetShelf",
+                  children: [(0, yD.jsxs)("div", {
+                    className: "AchievementCabinetShelfLabel",
+                    children: [UD && (0, yD.jsx)(uD.e, {
+                      name: "crown"
+                    }), (0, yD.jsx)("span", {
+                      children: (0, eD.u)(jD, kD.scope)
+                    }), dD > 0 && (0, yD.jsx)("span", {
+                      className: "AchievementCabinetShelfSecrets",
+                      children: 1 === dD ? jD("achievements:secretsEarnedOne") : jD("achievements:secretsEarnedMany", {
+                        count: dD.toLocaleString(rD.code)
+                      })
+                    }), pD && (0, yD.jsx)("span", {
+                      className: "AchievementCabinetShelfEndsIn",
+                      children: (0, eD.n)(jD, rD.code, pD)
+                    })]
+                  }), (0, yD.jsx)(CD.e, {
+                    level: 3,
+                    surface: "panel",
+                    className: "AchievementCabinetShelfItems",
+                    children: sD.map((DD => {
+                      const JD = (0, nD.e)(DD, bD);
+                      return (0, yD.jsx)(hD, {
+                        badge: DD,
+                        rarities: FD.rarities,
+                        picked: DD === xJ,
+                        onPick: dJ,
+                        dragProps: QD.shelfBadge(DD),
+                        endsIn: null === JD || JD === xD ? null : (0, nD.b)(JD, bD)
+                      }, DD.key)
+                    }))
+                  })]
+                }, kD.scope)
+              })), aD.length > 0 && (0, yD.jsx)(mD, {
+                groups: aD,
+                rarities: FD.rarities,
+                picked: xJ,
+                onPick: dJ,
+                dragProps: QD.shelfBadge
+              }), (0, yD.jsx)("div", {
+                ref: SD,
+                children: (0, yD.jsx)(KD.d, {
+                  snapshot: JD
+                })
+              }), (0, yD.jsx)("div", {
+                className: "AchievementCabinetSheetSpace"
+              })]
+            })]
+          }), xJ && (0, yD.jsx)(ZD, {
+            badge: xJ,
+            snapshot: JD,
+            context: FD,
+            shownKey: (null === AD || void 0 === AD ? void 0 : AD.badgeKey) === xJ.key ? AD.tierKey : null,
+            onShowTier: DD => {
+              DJ({
+                badgeKey: xJ.key,
+                tierKey: DD
+              })
+            },
+            onClose: () => {
+              FJ(!1)
+            },
+            nowMs: bD
+          }, xJ.key)]
+        })]
+      })
+    }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const DD in modules) Object.freeze(modules[DD]);
