@@ -1,105 +1,105 @@
 export const id = 376;
 export const ids = [376];
 export const modules = {
-  55152: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => nO
+  56022: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      _IESTextureLoader: () => dD
     });
-    var kO = EO(42085);
-    const LO = "clipPlaneVertex",
-      zO = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+    var kD = FD(43292);
+
+    function sD(DD) {
+      return DD.split(" ").filter((DD => "" !== DD)).map((DD => parseFloat(DD)))
     }
-  },
-  55109: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "clipPlaneVertexDeclaration",
-      zO = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+
+    function UD(DD, JD, FD) {
+      for (; FD.length !== JD;) {
+        const JD = sD(DD.lines[DD.index++]);
+        FD.push(...JD)
+      }
     }
-  },
-  55154: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "fogVertex",
-      zO = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+
+    function xD(DD, JD, FD) {
+      let sD = 0,
+        UD = 0,
+        xD = 0,
+        dD = 0,
+        uD = 0,
+        pD = 0;
+      for (let kD = 0; kD < DD.numberOfHorizontalAngles - 1; kD++)
+        if (FD < DD.horizontalAngles[kD + 1] || kD === DD.numberOfHorizontalAngles - 2) {
+          UD = kD, xD = DD.horizontalAngles[kD], dD = DD.horizontalAngles[kD + 1];
+          break
+        } for (let kD = 0; kD < DD.numberOfVerticalAngles - 1; kD++)
+        if (JD < DD.verticalAngles[kD + 1] || kD === DD.numberOfVerticalAngles - 2) {
+          sD = kD, uD = DD.verticalAngles[kD], pD = DD.verticalAngles[kD + 1];
+          break
+        } const zD = dD - xD,
+        jD = pD - uD;
+      if (0 === jD) return 0;
+      const tD = 0 === zD ? 0 : (FD - xD) / zD,
+        eD = (JD - uD) / jD,
+        yD = 0 === zD ? UD : UD + 1,
+        hD = (0, kD.l)(DD.candelaValues[UD][sD], DD.candelaValues[yD][sD], tD),
+        rD = (0, kD.l)(DD.candelaValues[UD][sD + 1], DD.candelaValues[yD][sD + 1], tD);
+      return (0, kD.l)(hD, rD, eD)
     }
-  },
-  55118: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "fogVertexDeclaration",
-      zO = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
-    }
-  },
-  55122: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "logDepthDeclaration",
-      zO = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
-    }
-  },
-  55160: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "logDepthVertex",
-      zO = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
-    }
-  },
-  67654: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      particlesVertexShader: () => tO
-    });
-    var kO = EO(42085),
-      LO = EO(55109),
-      zO = EO(55118),
-      nO = EO(55122),
-      dO = EO(55152),
-      BO = EO(55154),
-      HO = EO(55160);
-    const QO = "particlesVertexShader",
-      hO = "attribute vec3 position;attribute vec4 color;attribute float angle;attribute vec2 size;\n#ifdef ANIMATESHEET\nattribute float cellIndex;\n#endif\n#ifndef BILLBOARD\nattribute vec3 direction;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute vec3 direction;\n#endif\n#ifdef RAMPGRADIENT\nattribute vec4 remapData;\n#endif\nattribute vec2 offset;uniform mat4 view;uniform mat4 projection;uniform vec2 translationPivot;\n#ifdef PREPASS\nuniform vec2 cameraInfo;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform mat4 inverseEmitterWM;uniform vec3 geometryWorldOffset;\n#endif\n#ifdef PREPASS_POSITION\nvarying vec3 vGeometryPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vec3 vGeometryNormalW;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vec3 vGeometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform vec3 particlesInfos; \n#endif\nvarying vec2 vUV;varying vec4 vColor;\n#ifdef POSITIONW_AS_VARYING\nvarying vec3 vPositionW;\n#endif\n#ifdef RAMPGRADIENT\nvarying vec4 remapRanges;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform mat4 invView;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform vec3 eyePosition;\n#endif\nvec3 rotate(vec3 yaxis,vec3 rotatedCorner) {vec3 xaxis=normalize(cross(vec3(0.,1.0,0.),yaxis));vec3 zaxis=normalize(cross(yaxis,xaxis));vec3 row0=vec3(xaxis.x,xaxis.y,xaxis.z);vec3 row1=vec3(yaxis.x,yaxis.y,yaxis.z);vec3 row2=vec3(zaxis.x,zaxis.y,zaxis.z);mat3 rotMatrix= mat3(row0,row1,row2);vec3 alignedCorner=rotMatrix*rotatedCorner;return position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nvec3 rotateAlign(vec3 toCamera,vec3 rotatedCorner) {vec3 normalizedToCamera=normalize(toCamera);vec3 normalizedCrossDirToCamera=normalize(cross(normalize(direction),normalizedToCamera));vec3 row0=vec3(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);vec3 row2=vec3(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvec3 row1=normalize(direction);\n#else\nvec3 crossProduct=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));vec3 row1=vec3(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nmat3 rotMatrix= mat3(row0,row1,row2);vec3 alignedCorner=rotMatrix*rotatedCorner;return position+alignedCorner;}\nvec3 stretchedNormal(vec3 toCamera,vec3 stretchDirection) {vec3 normalizedToCamera=normalize(toCamera);vec3 normalizedCrossDirToCamera=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvec3 row1=normalize(stretchDirection);\n#else\nvec3 row1=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvec2 cornerPos;\n#ifndef POSITIONW_AS_VARYING\nvec3 vPositionW;\n#endif\n#ifdef PREPASS\nvec3 geometryNormalW;\n#endif\ncornerPos=(vec2(offset.x-0.5,offset.y -0.5)-translationPivot)*size;\n#ifdef BILLBOARD\nvec3 rotatedCorner;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.z=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.y=0.;rotatedCorner.xz+=translationPivot;vec3 yaxis=position-eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvec3 viewPos=(view*vec4(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.y=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.z=0.;rotatedCorner.xy+=translationPivot;vec3 toCamera=position-eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,direction);\n#endif\nvec3 viewPos=(view*vec4(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.y=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.z=0.;rotatedCorner.xy+=translationPivot;vec3 viewPos=(view*vec4(position,1.0)).xyz+rotatedCorner;vPositionW=(invView*vec4(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((invView*vec4(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nremapRanges=remapData;\n#endif\ngl_Position=projection*vec4(viewPos,1.0);\n#else\nvec3 rotatedCorner;rotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.z=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.y=0.;rotatedCorner.xz+=translationPivot;vec3 yaxis=normalize(direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\ngl_Position=projection*view*vec4(vPositionW,1.0);\n#endif\nvColor=color;\n#ifdef ANIMATESHEET\nfloat rowOffset=floor(cellIndex*particlesInfos.z);float columnOffset=cellIndex-rowOffset/particlesInfos.z;vec2 uvScale=particlesInfos.xy;vec2 uvOffset=vec2(offset.x ,1.0-offset.y);vUV=(uvOffset+vec2(columnOffset,rowOffset))*uvScale;\n#else\nvUV=offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvec4 worldPos=vec4(vPositionW,1.0);\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nvec4 geometryViewPosition=view*vec4(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvec3 geometryNormalV=normalize((view*vec4(geometryNormalW,0.0)).xyz);vec3 geometryViewDirection=projection[3][3]==0.0 ? geometryViewPosition.xyz : vec3(0.0,0.0,geometryViewPosition.z);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvec3 geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=position+(invView*vec4(rotatedCorner,0.0)).xyz;\n#endif\nvPosition=(inverseEmitterWM*vec4(geometryRenderPosition-geometryWorldOffset,1.0)).xyz;\n#else\nvPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=(geometryViewPosition.z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    kO.e.ShadersStore[QO] || (kO.e.ShadersStore[QO] = hO);
-    const VO = [LO.b, zO.c, nO.d, dO.c, BO.c, HO.e];
-    for (const gO of VO) kO.e.IncludesShadersStore[gO.name] || (kO.e.IncludesShadersStore[gO.name] = gO.shader);
-    const tO = {
-      name: QO,
-      shader: hO
+    class dD {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".ies not supported in Cube."
+      }
+      loadData(DD, JD, FD) {
+        const kD = function(DD) {
+          const JD = {
+              lines: new TextDecoder("utf-8").decode(DD).split("\n"),
+              index: 0
+            },
+            FD = {
+              version: JD.lines[0],
+              candelaValues: [],
+              horizontalAngles: [],
+              verticalAngles: [],
+              numberOfHorizontalAngles: 0,
+              numberOfVerticalAngles: 0
+            };
+          for (JD.index = 1; JD.lines.length > 0 && !JD.lines[JD.index].includes("TILT=");) JD.index++;
+          JD.lines[JD.index].includes("INCLUDE"), JD.index++;
+          const kD = sD(JD.lines[JD.index++]);
+          FD.numberOfLights = kD[0], FD.lumensPerLamp = kD[1], FD.numberOfVerticalAngles = kD[3], FD.numberOfHorizontalAngles = kD[4], FD.photometricType = kD[5], FD.unitsType = kD[6], FD.width = kD[7], FD.length = kD[8], FD.height = kD[9], JD.index++;
+          for (let sD = 0; sD < FD.numberOfHorizontalAngles; sD++) FD.candelaValues[sD] = [];
+          UD(JD, FD.numberOfVerticalAngles, FD.verticalAngles), UD(JD, FD.numberOfHorizontalAngles, FD.horizontalAngles);
+          for (let sD = 0; sD < FD.numberOfHorizontalAngles; sD++) UD(JD, FD.numberOfVerticalAngles, FD.candelaValues[sD]);
+          let dD = -1;
+          for (let sD = 0; sD < FD.numberOfHorizontalAngles; sD++)
+            for (let DD = 0; DD < FD.numberOfVerticalAngles; DD++) dD = Math.max(dD, FD.candelaValues[sD][DD]);
+          if (dD > 0)
+            for (let sD = 0; sD < FD.numberOfHorizontalAngles; sD++)
+              for (let DD = 0; DD < FD.numberOfVerticalAngles; DD++) FD.candelaValues[sD][DD] /= dD;
+          const uD = 180,
+            pD = 360,
+            zD = new Float32Array(64800),
+            jD = FD.horizontalAngles[0],
+            tD = FD.horizontalAngles[FD.numberOfHorizontalAngles - 1];
+          for (let sD = 0; sD < 64800; sD++) {
+            let DD = sD % pD;
+            const JD = Math.floor(sD / pD);
+            tD - jD !== 0 && (DD < jD || DD >= tD) && (DD %= 2 * tD, DD > tD && (DD = 2 * tD - DD)), zD[JD + DD * uD] = xD(FD, JD, DD)
+          }
+          return {
+            width: 180,
+            height: 1,
+            data: zD
+          }
+        }(new Uint8Array(DD.buffer, DD.byteOffset, DD.byteLength));
+        FD(kD.width, kD.height, !!JD.useMipMaps, !1, (() => {
+          const DD = JD.vG();
+          JD.type = 1, JD.format = 6, JD._gammaSpace = !1, DD._uploadDataToTextureDirectly(JD, kD.data)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,73 +1,73 @@
-export const id = 93;
-export const ids = [93];
+export const id = 96;
+export const ids = [96];
 export const modules = {
-  41030: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      noteJsEngine: () => xO,
-      noteJsJoin: () => YO,
-      noteWasmJoin: () => XO,
-      noteWasmPick: () => NO,
-      noteWebGpuLoss: () => aO,
-      startWebGpuLossDebug: () => qO
+  41739: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      noteJsEngine: () => aD,
+      noteJsJoin: () => oD,
+      noteWasmJoin: () => gD,
+      noteWasmPick: () => RD,
+      noteWebGpuLoss: () => vD,
+      startWebGpuLossDebug: () => ND
     });
-    var kO = EO(399),
-      LO = EO(21),
-      zO = EO(5339),
-      nO = EO(5402),
-      dO = EO(92),
-      BO = EO(104),
-      HO = EO(40661),
-      QO = EO(32),
-      hO = EO(725),
-      VO = EO(910),
-      tO = EO(922),
-      gO = EO(948),
-      wO = EO(1527),
-      bO = EO(404),
-      DO = EO(937),
-      UO = EO(37890);
-    const RO = 40,
-      KO = 160;
+    var kD = FD(414),
+      sD = FD(18),
+      UD = FD(5544),
+      xD = FD(5589),
+      dD = FD(105),
+      uD = FD(121),
+      pD = FD(41405),
+      zD = FD(27),
+      jD = FD(773),
+      tD = FD(977),
+      eD = FD(987),
+      yD = FD(1015),
+      hD = FD(1633),
+      rD = FD(424),
+      GD = FD(1001),
+      BD = FD(38542);
+    const LD = 40,
+      SD = 160;
 
-    function cO(OO, yO) {
-      return `"${(OO.length>yO?`${OO.slice(0,yO)}...`:OO).replace(/[^ -~]|["\\]/g,"?")}"`
+    function fD(DD, JD) {
+      return `"${(DD.length>JD?`${DD.slice(0,JD)}...`:DD).replace(/[^ -~]|["\\]/g,"?")}"`
     }
 
-    function FO(OO) {
-      return OO ? "yes" : "no"
+    function nD(DD) {
+      return DD ? "yes" : "no"
     }
 
-    function fO(OO) {
-      var yO;
-      const EO = OO.storedRenderer;
-      return [`loss holds ${FO(OO.lossHolds)}`, `stops packs ${FO(OO.lossStopsPack)}`, `any loss ${FO(OO.anyLoss)}`, `old intel ${FO(OO.oldIntelDriver)}`, `few wasm memories ${FO(OO.fewWasmMemories)}`, `default off for packs ${FO(OO.defaultOffForPacks)}`, `default off reason ${null!==(yO=OO.defaultOffReason)&&void 0!==yO?yO:"none"}`, `setting ${OO.setting?"on":"off"} (stored ${null===OO.settingStored?"unset":OO.settingStored?"on":"off"})`, `renderer url ${null===OO.urlRenderer?"none":cO(OO.urlRenderer,12)}, stored ${null===EO||void 0===EO?"none":cO(String(EO),12)}`].join(", ")
+    function qD(DD) {
+      var JD;
+      const FD = DD.storedRenderer;
+      return [`loss holds ${nD(DD.lossHolds)}`, `stops packs ${nD(DD.lossStopsPack)}`, `any loss ${nD(DD.anyLoss)}`, `old intel ${nD(DD.oldIntelDriver)}`, `few wasm memories ${nD(DD.fewWasmMemories)}`, `default off for packs ${nD(DD.defaultOffForPacks)}`, `default off reason ${null!==(JD=DD.defaultOffReason)&&void 0!==JD?JD:"none"}`, `setting ${DD.setting?"on":"off"} (stored ${null===DD.settingStored?"unset":DD.settingStored?"on":"off"})`, `renderer url ${null===DD.urlRenderer?"none":fD(DD.urlRenderer,12)}, stored ${null===FD||void 0===FD?"none":fD(String(FD),12)}`].join(", ")
     }
 
-    function GO(OO) {
-      if (null === OO) return "no renderer settled";
+    function ID(DD) {
+      if (null === DD) return "no renderer settled";
       const {
-        requested: yO,
-        choice: EO,
-        source: kO,
-        fallbackReason: LO
-      } = OO;
-      return `renderer requested ${yO}, runs ${EO}, from ${kO}${null===LO?"":`, fell back: ${cO(LO,80)}`}`
+        requested: JD,
+        choice: FD,
+        source: kD,
+        fallbackReason: sD
+      } = DD;
+      return `renderer requested ${JD}, runs ${FD}, from ${kD}${null===sD?"":`, fell back: ${fD(sD,80)}`}`
     }
 
-    function ZO(OO, yO) {
-      return OO ? `stopping packs: iOS, ${null!==yO&&void 0!==yO?yO:1} losses in a row within a day` : "stopping packs"
+    function cD(DD, JD) {
+      return DD ? `stopping packs: iOS, ${null!==JD&&void 0!==JD?JD:1} losses in a row within a day` : "stopping packs"
     }
 
-    function vO(OO) {
-      var yO, EO, kO;
-      return `pick (wasm): backend ${null!==(yO=OO.backend)&&void 0!==yO?yO:"none"}, webgpu fallback ${null!==(EO=OO.reason)&&void 0!==EO?EO:"none"}, from ${null!==(kO=OO.source)&&void 0!==kO?kO:"none"}, storage pull breaks ${FO(OO.storagePullBreaks)}; packs run ${FO("webgpu"===OO.backend)}, else ${OO.noWebGpu}`
+    function CD(DD) {
+      var JD, FD, kD;
+      return `pick (wasm): backend ${null!==(JD=DD.backend)&&void 0!==JD?JD:"none"}, webgpu fallback ${null!==(FD=DD.reason)&&void 0!==FD?FD:"none"}, from ${null!==(kD=DD.source)&&void 0!==kD?kD:"none"}, storage pull breaks ${nD(DD.storagePullBreaks)}; packs run ${nD("webgpu"===DD.backend)}, else ${DD.noWebGpu}`
     }
 
-    function JO(OO, yO, EO) {
-      return `pack ${null===OO?"(name not read)":cO(OO,RO)} ${yO}${null===EO?"":`, ${EO} variants`}`
+    function ZD(DD, JD, FD) {
+      return `pack ${null===DD?"(name not read)":fD(DD,LD)} ${JD}${null===FD?"":`, ${FD} variants`}`
     }
-    const pO = "shaderPack:failedWebGpuOff",
-      mO = new class {
+    const VD = "shaderPack:failedWebGpuOff",
+      bD = new class {
         constructor() {
           this.joins = 0, this.losses = 0, this.noPackSaid = !1
         }
@@ -75,183 +75,183 @@ export const modules = {
           return this.joins++, this.joins <= 5 ? "detail" : this.joins <= 30 ? "outcome" : 31 === this.joins ? "cap" : "none"
         }
         noPack() {
-          const OO = !this.noPackSaid;
-          return this.noPackSaid = !0, OO
+          const DD = !this.noPackSaid;
+          return this.noPackSaid = !0, DD
         }
         loss() {
           return this.losses++, this.losses <= 10 ? "line" : 11 === this.losses ? "cap" : "none"
         }
       };
-    let jO = null,
-      sO = null,
-      oO = 0;
+    let TD = null,
+      iD = null,
+      mD = 0;
 
-    function iO(OO) {
-      (0, wO.j)("webgpuloss", OO)
+    function KD(DD) {
+      (0, hD.h)("webgpuloss", DD)
     }
 
-    function lO() {
+    function ED() {
       return {
-        lossHolds: (0, tO.x)(),
-        lossStopsPack: (0, tO.H)(),
-        anyLoss: (0, tO.i)(),
-        oldIntelDriver: !0 === QO.i.getItem(hO.B),
-        fewWasmMemories: (0, VO.e)(),
-        defaultOffForPacks: LO.e.isWebGpuDefaultOff(),
-        defaultOffReason: LO.e.webGpuDefaultOffReason(),
-        settingStored: QO.i.getItem(kO.Wb),
-        setting: LO.e.get("clientEscMenuOptions").useWebGpu,
-        urlRenderer: BO.currentUrl.getSearchParam(HO.c),
-        storedRenderer: QO.i.getItem(HO.e)
+        lossHolds: (0, eD.H)(),
+        lossStopsPack: (0, eD.O)(),
+        anyLoss: (0, eD.l)(),
+        oldIntelDriver: !0 === zD.h.getItem(jD.D),
+        fewWasmMemories: (0, tD.b)(),
+        defaultOffForPacks: sD.e.isWebGpuDefaultOff(),
+        defaultOffReason: sD.e.webGpuDefaultOffReason(),
+        settingStored: zD.h.getItem(kD.sc),
+        setting: sD.e.get("clientEscMenuOptions").useWebGpu,
+        urlRenderer: uD.currentUrl.getSearchParam(pD.e),
+        storedRenderer: zD.h.getItem(pD.f)
       }
     }
 
-    function TO(OO) {
-      return function(OO, yO, EO) {
-        let kO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === OO || void 0 === OO) return "none";
-        if ("object" !== typeof OO) return `unreadable (${typeof OO})`;
-        const LO = OO,
-          zO = "number" === typeof LO.at ? LO.at : null,
-          nO = ["browser " + (yO ? "this one" : "another"), null === zO ? "no time" : `set ${((EO-zO)/bO.h).toFixed(1)} h ago`, `losses ${"number"===typeof LO.losses?LO.losses:"unset (1)"}${null!==zO&&EO-zO<bO.f?", the last within a day":""}`, `first page ${"hidden"===LO.firstPage||"visible"===LO.firstPage?LO.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof LO.holdStep?LO.holdStep:"unset (1)"}${kO?" (not read on iOS: a kept loss holds its whole life)":""}`];
-        if (void 0 !== LO.reason || void 0 !== LO.message) {
-          const OO = "string" === typeof LO.reason ? cO(LO.reason, DO.b) : "no reason";
-          nO.push(`cause ${OO} ${!0===LO.causeSent?"reported":"unreported"}`)
+    function YD(DD) {
+      return function(DD, JD, FD) {
+        let kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === DD || void 0 === DD) return "none";
+        if ("object" !== typeof DD) return `unreadable (${typeof DD})`;
+        const sD = DD,
+          UD = "number" === typeof sD.at ? sD.at : null,
+          xD = ["browser " + (JD ? "this one" : "another"), null === UD ? "no time" : `set ${((FD-UD)/rD.p).toFixed(1)} h ago`, `losses ${"number"===typeof sD.losses?sD.losses:"unset (1)"}${null!==UD&&FD-UD<rD.l?", the last within a day":""}`, `first page ${"hidden"===sD.firstPage||"visible"===sD.firstPage?sD.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof sD.holdStep?sD.holdStep:"unset (1)"}${kD?" (not read on iOS: a kept loss holds its whole life)":""}`];
+        if (void 0 !== sD.reason || void 0 !== sD.message) {
+          const DD = "string" === typeof sD.reason ? fD(sD.reason, GD.e) : "no reason";
+          xD.push(`cause ${DD} ${!0===sD.causeSent?"reported":"unreported"}`)
         }
-        return nO.join(", ")
-      }(OO, function(OO) {
+        return xD.join(", ")
+      }(DD, function(DD) {
         try {
-          return "object" === typeof OO && null !== OO && OO.browser === (0, tO.h)()
+          return "object" === typeof DD && null !== DD && DD.browser === (0, eD.h)()
         } catch {
           return !1
         }
-      }(OO), Date.now(), "ios" === (0, dO.getOperatingSystem)())
+      }(DD), Date.now(), "ios" === (0, dD.getOperatingSystem)())
     }
 
-    function uO() {
-      const OO = (0, tO.q)().now;
-      return "number" === typeof(null === OO || void 0 === OO ? void 0 : OO.losses) ? OO.losses : null
+    function MD() {
+      const DD = (0, eD.x)().now;
+      return "number" === typeof(null === DD || void 0 === DD ? void 0 : DD.losses) ? DD.losses : null
     }
 
-    function qO() {
+    function ND() {
       const {
-        atLoad: OO,
-        now: yO,
-        unreported: EO
-      } = (0, tO.q)(), kO = JSON.stringify(OO) === JSON.stringify(yO) ? "hh" : `now ${TO(yO)}`;
-      iO(`load (wasm, os ${(0,dO.getOperatingSystem)()}): stored loss ${TO(OO)}; ${kO}; cause kept apart ${function(OO,yO){if(null===OO||void 0===OO)return"none";const{reason:EO,at:kO}="object"===typeof OO?OO:{},LO="number"===typeof kO?`
+        atLoad: DD,
+        now: JD,
+        unreported: FD
+      } = (0, eD.x)(), kD = JSON.stringify(DD) === JSON.stringify(JD) ? "ej" : `now ${YD(JD)}`;
+      KD(`load (wasm, os ${(0,dD.getOperatingSystem)()}): stored loss ${YD(DD)}; ${kD}; cause kept apart ${function(DD,JD){if(null===DD||void 0===DD)return"none";const{reason:FD,at:kD}="object"===typeof DD?DD:{},sD="number"===typeof kD?`
         set $ {
-          ((yO - kO) / bO.h).toFixed(1)
+          ((JD - kD) / rD.p).toFixed(1)
         }
         h ago`:"no time";return`
         $ {
-          "string" === typeof EO ? cO(EO, DO.b) : "no reason"
+          "string" === typeof FD ? fD(FD, GD.e) : "no reason"
         }, $ {
-          LO
+          sD
         }
-        `}((0,gO.h)(),Date.now())}; unreported ${function(OO,yO){if(null===OO||void 0===OO||"object"!==typeof OO)return"none";const EO=OO;return yO.map((OO=>`${OO} ${"number"===typeof EO[OO]?EO[OO]:0}`)).join(", ")}(EO,tO.f)}; webgpu_loss_page ${tO.B}`), iO(`load: ${fO(lO())}; pack expected ${(0,nO.f)(dO.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
+        `}((0,yD.h)(),Date.now())}; unreported ${function(DD,JD){if(null===DD||void 0===DD||"object"!==typeof DD)return"none";const FD=DD;return JD.map((DD=>`${DD} ${"number"===typeof FD[DD]?FD[DD]:0}`)).join(", ")}(FD,eD.e)}; webgpu_loss_page ${eD.I}`), KD(`load: ${qD(ED())}; pack expected ${(0,xD.g)(dD.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
     }
 
-    function xO(OO) {
-      jO = OO, iO(function(OO, yO, EO) {
-        const kO = OO.setting ? "the setting is on" : (0, UO.d)(OO.packActive, OO.defaultOffForPacks) ? "the pack forces it" : OO.packActive ? "the pack can't force it: default off for packs" : "no active pack, setting off";
-        return `engine (js): useWebGpu ${FO(OO.useWebGpu)} (${kO}); ${GO(yO)}; webgpu fallback ${null!==EO&&void 0!==EO?EO:"unset"}`
-      }(OO, (0, zO.e)(), (0, dO.getWebGpuFallbackReason)()))
+    function aD(DD) {
+      TD = DD, KD(function(DD, JD, FD) {
+        const kD = DD.setting ? "the setting is on" : (0, BD.c)(DD.packActive, DD.defaultOffForPacks) ? "the pack forces it" : DD.packActive ? "the pack can't force it: default off for packs" : "no active pack, setting off";
+        return `engine (js): useWebGpu ${nD(DD.useWebGpu)} (${kD}); ${ID(JD)}; webgpu fallback ${null!==FD&&void 0!==FD?FD:"unset"}`
+      }(DD, (0, UD.b)(), (0, dD.getWebGpuFallbackReason)()))
     }
 
-    function NO(OO) {
-      sO = OO, iO(vO(OO))
+    function RD(DD) {
+      iD = DD, KD(CD(DD))
     }
-    async function IO(OO, yO, kO, LO) {
-      const zO = ++oO,
-        nO = await async function(OO) {
-          var yO, kO, LO, zO, nO;
+    async function HD(DD, JD, kD, sD) {
+      const UD = ++mD,
+        xD = await async function(DD) {
+          var JD, kD, sD, UD, xD;
           const [{
-            shaderPackPage: dO,
-            harnessShaderPackMode: BO
+            shaderPackPage: dD,
+            harnessShaderPackMode: uD
           }, {
-            getShaderPackPolicy: HO
+            getShaderPackPolicy: pD
           }, {
-            packRunsIn: QO,
-            pagePackRunsIn: hO
-          }] = await Promise.all([Promise.resolve().then((() => EO(5341))), EO.e(124).then((() => EO(54019))), EO.e(180).then((() => EO(54364)))]), VO = await dO.load();
-          if ("none" === VO.status) return null;
-          const tO = null !== (yO = BO()) && void 0 !== yO ? yO : HO(OO),
-            gO = "active" === VO.status ? hO(VO.pack, tO) : QO(VO.variants, tO);
+            packRunsIn: zD,
+            pagePackRunsIn: jD
+          }] = await Promise.all([Promise.resolve().then((() => FD(5551))), FD.e(322).then((() => FD(55343))), FD.e(186).then((() => FD(55375)))]), tD = await dD.load();
+          if ("none" === tD.status) return null;
+          const eD = null !== (JD = uD()) && void 0 !== JD ? JD : pD(DD),
+            yD = "active" === tD.status ? jD(tD.pack, eD) : zD(tD.variants, eD);
           return {
-            text: `${"active"===VO.status?JO(VO.pack.name,void 0===VO.pack.builtIn?"active":`active (built in: ${VO.pack.builtIn})`,null!==(kO=null===(LO=VO.pack.variants)||void 0===LO?void 0:LO.length)&&void 0!==kO?kO:null):JO(null,`blocked (${VO.messageKey})`,null!==(zO=null===(nO=VO.variants)||void 0===nO?void 0:nO.length)&&void 0!==zO?zO:null)}; game policy ${tO}, runs in it ${gO?"yes":"no"}`,
-            runs: gO
+            text: `${"active"===tD.status?ZD(tD.pack.name,void 0===tD.pack.builtIn?"active":`active (built in: ${tD.pack.builtIn})`,null!==(kD=null===(sD=tD.pack.variants)||void 0===sD?void 0:sD.length)&&void 0!==kD?kD:null):ZD(null,`blocked (${tD.messageKey})`,null!==(UD=null===(xD=tD.variants)||void 0===xD?void 0:xD.length)&&void 0!==UD?UD:null)}; game policy ${eD}, runs in it ${yD?"yes":"no"}`,
+            runs: yD
           }
-        }(OO);
-      if (null === nO) return void(mO.noPack() && iO(`join ${zO}: no shader pack on this page (further joins without one not logged)`));
-      const dO = mO.join();
-      if ("none" === dO) return;
-      if ("cap" === dO) return void iO(`join ${zO}: further joins not logged`);
-      const BO = function(OO) {
-          switch (OO.status) {
+        }(DD);
+      if (null === xD) return void(bD.noPack() && KD(`join ${UD}: no shader pack on this page (further joins without one not logged)`));
+      const dD = bD.join();
+      if ("none" === dD) return;
+      if ("cap" === dD) return void KD(`join ${UD}: further joins not logged`);
+      const uD = function(DD) {
+          switch (DD.status) {
             case "ok":
-              return void 0 === OO.couldntRun ? "joined" : `joined without the pack: ${OO.couldntRun}`;
-            case "xy":
-              return "xy";
+              return void 0 === DD.couldntRun ? "joined" : `joined without the pack: ${DD.couldntRun}`;
+            case "yD":
+              return "yD";
             case "failed":
-              return `failed: ${OO.messageKey}`
+              return `failed: ${DD.messageKey}`
           }
-        }(yO),
-        HO = ("ok" === yO.status ? yO.couldntRun : "failed" === yO.status ? yO.messageKey : void 0) === pO ? `; cause: ${LO()}` : "";
-      "outcome" !== dO ? (iO(`join ${zO}: ${nO.text}`), nO.runs && (iO(`join ${zO}: needs WebGPU; ${kO()}`), iO(`join ${zO}: ${fO(lO())}`)), iO(`join ${zO}: ${BO}${HO}`)) : iO(`join ${zO}: ${BO}${HO}`)
+        }(JD),
+        pD = ("ok" === JD.status ? JD.couldntRun : "failed" === JD.status ? JD.messageKey : void 0) === VD ? `; cause: ${sD()}` : "";
+      "outcome" !== dD ? (KD(`join ${UD}: ${xD.text}`), xD.runs && (KD(`join ${UD}: needs WebGPU; ${kD()}`), KD(`join ${UD}: ${qD(ED())}`)), KD(`join ${UD}: ${uD}${pD}`)) : KD(`join ${UD}: ${uD}${pD}`)
     }
 
-    function YO(OO, yO, EO) {
-      var kO;
-      const LO = null !== (kO = null === yO || void 0 === yO ? void 0 : yO.isRunning()) && void 0 !== kO && kO;
-      return IO(OO, EO, (() => `Lite runtime ${null===yO?"no":"yes, running "+(LO?"yes":"no")}; ${GO((0,zO.e)())}`), (() => function(OO, yO, EO, kO) {
-        if (null === OO) return "engine choice not seen";
-        if (!OO.packActive) return "no active pack when the engine was built, so nothing forced WebGPU; worded off as a loss is stored" + (yO.lossStopsPack ? "" : " (one that doesn't stop packs)");
-        if ((0, UO.d)(OO.packActive, OO.defaultOffForPacks)) return "the pack forced WebGPU, yet nothing asked for a renderer: unexpected";
-        if (!yO.lossStopsPack) return (yO.oldIntelDriver ? "old Intel driver verdict" : "few wasm memories or old Intel driver verdict, since cleared") + ", worded off as a loss is stored";
-        return `a loss ${ZO(EO,kO)}`
-      }(jO, lO(), "ios" === (0, dO.getOperatingSystem)(), uO())))
+    function oD(DD, JD, FD) {
+      var kD;
+      const sD = null !== (kD = null === JD || void 0 === JD ? void 0 : JD.isRunning()) && void 0 !== kD && kD;
+      return HD(DD, FD, (() => `Lite runtime ${null===JD?"no":"yes, running "+(sD?"yes":"no")}; ${ID((0,UD.b)())}`), (() => function(DD, JD, FD, kD) {
+        if (null === DD) return "engine choice not seen";
+        if (!DD.packActive) return "no active pack when the engine was built, so nothing forced WebGPU; worded off as a loss is stored" + (JD.lossStopsPack ? "" : " (one that doesn't stop packs)");
+        if ((0, BD.c)(DD.packActive, DD.defaultOffForPacks)) return "the pack forced WebGPU, yet nothing asked for a renderer: unexpected";
+        if (!JD.lossStopsPack) return (JD.oldIntelDriver ? "old Intel driver verdict" : "few wasm memories or old Intel driver verdict, since cleared") + ", worded off as a loss is stored";
+        return `a loss ${cD(FD,kD)}`
+      }(TD, ED(), "ios" === (0, dD.getOperatingSystem)(), MD())))
     }
 
-    function XO(OO, yO, EO) {
-      return IO(OO, null !== yO ? {
+    function gD(DD, JD, FD) {
+      return HD(DD, null !== JD ? {
         status: "failed",
-        messageKey: yO
+        messageKey: JD
       } : {
         status: "ok",
-        couldntRun: null !== EO && void 0 !== EO ? EO : void 0
-      }, (() => null === sO ? "pick not seen" : vO(sO)), (() => function(OO, yO, EO, kO) {
-        var LO, zO, nO, dO;
-        return null === OO ? "pick not seen" : "off_after_loss" === OO.reason ? `off after a loss, ${"pack"===OO.source?ZO(EO,kO):`from ${null!==(dO=OO.source)&&void 0!==dO?dO:"none"}`}` : "not_requested" === OO.reason ? `not requested, from ${null!==(nO=OO.source)&&void 0!==nO?nO:"none"} (setting ${yO.setting?"on":"off"})` : `${null!==(LO=OO.reason)&&void 0!==LO?LO:"none"}, from ${null!==(zO=OO.source)&&void 0!==zO?zO:"none"}`
-      }(sO, lO(), "ios" === (0, dO.getOperatingSystem)(), uO())))
+        couldntRun: null !== FD && void 0 !== FD ? FD : void 0
+      }, (() => null === iD ? "pick not seen" : CD(iD)), (() => function(DD, JD, FD, kD) {
+        var sD, UD, xD, dD;
+        return null === DD ? "pick not seen" : "off_after_loss" === DD.reason ? `off after a loss, ${"pack"===DD.source?cD(FD,kD):`from ${null!==(dD=DD.source)&&void 0!==dD?dD:"none"}`}` : "not_requested" === DD.reason ? `not requested, from ${null!==(xD=DD.source)&&void 0!==xD?xD:"none"} (setting ${JD.setting?"on":"off"})` : `${null!==(sD=DD.reason)&&void 0!==sD?sD:"none"}, from ${null!==(UD=DD.source)&&void 0!==UD?UD:"none"}`
+      }(iD, ED(), "ios" === (0, dD.getOperatingSystem)(), MD())))
     }
 
-    function aO(OO, yO, EO) {
-      const kO = mO.loss();
-      if ("none" === kO) return;
-      if ("cap" === kO) return void iO("further losses not logged");
-      const LO = lO();
-      iO(function(OO, yO, EO, kO) {
-        return `loss (${OO}): ${yO}${null===EO?"":` ${cO(EO,KO)}`}; ${kO}`
-      }(OO, yO, EO, `stored ${TO((0,tO.q)().now)}; holds ${LO.lossHolds?"yes":"no"}, stops packs ${LO.lossStopsPack?"yes":"no"}`))
+    function vD(DD, JD, FD) {
+      const kD = bD.loss();
+      if ("none" === kD) return;
+      if ("cap" === kD) return void KD("further losses not logged");
+      const sD = ED();
+      KD(function(DD, JD, FD, kD) {
+        return `loss (${DD}): ${JD}${null===FD?"":` ${fD(FD,SD)}`}; ${kD}`
+      }(DD, JD, FD, `stored ${YD((0,eD.x)().now)}; holds ${sD.lossHolds?"yes":"no"}, stops packs ${sD.lossStopsPack?"yes":"no"}`))
     }
   },
-  37890: (OO, yO, EO) => {
-    function kO(OO, yO) {
-      return OO && !yO
+  38542: (DD, JD, FD) => {
+    function kD(DD, JD) {
+      return DD && !JD
     }
-    EO.d(yO, {
-      d: () => kO
+    FD.d(JD, {
+      c: () => kD
     })
   },
-  40661: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => kO,
-      e: () => LO
+  41405: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => kD,
+      f: () => sD
     });
-    const kO = "renderer",
-      LO = "bloxdRenderer"
+    const kD = "renderer",
+      sD = "bloxdRenderer"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

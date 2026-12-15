@@ -1,5 +1,6 @@
 .InGameUi[data-replay-ui-active] .DamageFeedback,
-body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .DirectionalDamage {
+body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .DirectionalDamage,
+body.DamageFeedbackLowShown .InGameUi:not([data-replay-ui-active]) .LowHealthOutline {
   display: none
 }
 

@@ -1,245 +1,406 @@
 export const id = 167;
 export const ids = [167];
 export const modules = {
-  9091: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => zO
+  9311: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => xD,
+      g: () => sD,
+      k: () => UD
     });
-    var kO = EO(1358),
-      LO = EO(1265);
+    var kD = FD(1104);
+    class sD extends Error {
+      constructor(DD) {
+        super("The game server didn't answer in time"), this.leg = DD, this.name = "SeatRequestTimedOut"
+      }
+    }
+    const UD = new class {
+      constructor() {
+        this.count = 0, this.answers = 0, this.waiting = new Set
+      }
+      get answered() {
+        return this.answers
+      }
+      answer() {
+        this.answers++
+      }
+      add() {
+        this.count++;
+        for (const DD of this.waiting) DD()
+      }
+      remove() {
+        this.count--
+      }
+      whenSlow(DD) {
+        return this.count > 0 || DD.aborted ? Promise.resolve(!DD.aborted) : new Promise((JD => {
+          const FD = () => {
+            this.waiting.delete(FD), JD(!DD.aborted)
+          };
+          this.waiting.add(FD), DD.addEventListener("abort", FD, {
+            once: !0
+          })
+        }))
+      }
+    };
+    class xD {
+      constructor(DD) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new kD.b(45e3, DD), this.slow = new kD.b(8e3, (() => {
+          this.countedSlow = !0, UD.add()
+        }))
+      }
+      restart() {
+        UD.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+      }
+      stop() {
+        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
+      }
+      answered() {
+        this.stop(), UD.answer()
+      }
+      socketOpened() {
+        this.slow.stop(), this.uncountSlow(), UD.answer()
+      }
+      uncountSlow() {
+        this.countedSlow && (this.countedSlow = !1, UD.remove())
+      }
+    }
+  },
+  41153: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => kD,
+      f: () => sD,
+      i: () => UD
+    });
+    const kD = 1024,
+      sD = 1024 * kD;
 
-    function zO() {
-      const {
-        t: OO
-      } = (0, kO.B)();
-      return (0, LO.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, LO.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: OO("homePage:termsOfService")
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsx)("em", {
-            children: "Last updated: December 1, 2026"
-          })
-        }), (0, LO.jsx)("p", {
-          children: 'These Terms of Service ("Terms") govern your access to and use of the Bloxd.io website, apps and services (the "Services"). These Terms form a legally binding agreement between you and Bloxd LTD ("we," "us" or "our"). By using our Services, you agree to these Terms in full. If you do not agree, you may not access or use our Services.'
-        }), (0, LO.jsx)("h3", {
-          children: "1. General Information"
-        }), (0, LO.jsx)("p", {
-          children: "We may update these Terms at any time. When we do, we\u2019ll post the revised version on our website with the new effective date. Your continued use of Bloxd.io after the changes take effect means you accept the updated Terms. If you do not agree to the changes, you must stop using the Services."
-        }), (0, LO.jsx)("h3", {
-          children: "2. Definitions"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: '"Account" means the account you create to access the Services.'
-            }), (0, LO.jsx)("li", {
-              children: '"Company" refers to Bloxd LTD and its affiliates, subsidiaries, and associated entities.'
-            }), (0, LO.jsx)("li", {
-              children: '"Services" includes the Bloxd.io website, our iOS and Android apps, games, content, and related services provided by us.'
-            }), (0, LO.jsx)("li", {
-              children: '"User", "you", or "your" refers to anyone using the Services.'
-            }), (0, LO.jsx)("li", {
-              children: '"Content" means all text, graphics, logos, images, software, and other material found in the Services.'
-            }), (0, LO.jsx)("li", {
-              children: '"Virtual Goods" refers to virtual items available for purchase within the Services, such as game items and in-game currency.'
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "3. Age Requirements"
-        }), (0, LO.jsx)("p", {
-          children: "To use Bloxd.io, you must be at least 13 years old. If you are under 13, you need permission from a parent or guardian. By using our Services, you confirm that you meet this age or permission requirement."
-        }), (0, LO.jsx)("h3", {
-          children: "4. Account Creation and Security"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Account Information: You agree to provide accurate and complete information when creating your account. You are responsible for keeping your account information secure and confidential."
-            }), (0, LO.jsx)("li", {
-              children: "Account Security: Notify us immediately if you suspect unauthorized access to your account. We are not liable for any loss or damage arising from your failure to secure your account."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "5. User Conduct and Community Guidelines"
-        }), (0, LO.jsx)("p", {
-          children: "We are committed to creating a fun, safe, and inclusive environment for everyone. By using Bloxd.io, you agree to follow our Community Conduct Guidelines and adhere to the following rules:"
-        }), (0, LO.jsx)("h4", {
-          children: "Expected Behavior"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Show Respect: Treat others with kindness and consideration in all interactions."
-            }), (0, LO.jsx)("li", {
-              children: "Promote Positivity: Engage in activities that contribute to a positive community experience."
-            }), (0, LO.jsx)("li", {
-              children: "Play Fairly: Participate honestly and with integrity, respecting the rules and spirit of the game."
-            })]
-          })
-        }), (0, LO.jsx)("h4", {
-          children: "Prohibited Behavior"
-        }), (0, LO.jsxs)("p", {
-          children: ["To maintain a safe and welcoming environment, the following actions are strictly prohibited:", (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Harassment and Threats: Any form of bullying, stalking, or harassment, including making threats or inciting violence."
-            }), (0, LO.jsx)("li", {
-              children: "Discrimination and Hate Speech: Discriminating against or mocking others based on age, race, ethnicity, gender, sexual orientation, religion, disability, or any other protected characteristic."
-            }), (0, LO.jsx)("li", {
-              children: "Inappropriate Content and Behavior: Sharing or promoting content that is sexually explicit, violent, or otherwise inappropriate."
-            }), (0, LO.jsx)("li", {
-              children: "Impersonation: Impersonating other players, staff, or developers with the intent to deceive or harm."
-            }), (0, LO.jsx)("li", {
-              children: "Account Security and Privacy: Sharing, selling, or trading accounts, or using someone else's account without permission."
-            }), (0, LO.jsx)("li", {
-              children: "Spam and Advertising: Spamming chat, boards, or other communication channels with repetitive or irrelevant messages."
-            }), (0, LO.jsx)("li", {
-              children: "Inappropriate World Creation: Creating worlds or lobbies with inappropriate or offensive themes or content."
-            })]
-          })]
-        }), (0, LO.jsx)("h4", {
-          children: "Cheating and Unfair Play"
-        }), (0, LO.jsxs)("p", {
-          children: ["You may not make, use, share, or promote any cheats, hacks, bots, scripts, or other tools that change how the game works or give players an unfair advantage.", (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "This includes trying to bypass any form of security - including, but not limited to, protections related to client integrity or gameplay action security."
-            }), (0, LO.jsx)("li", {
-              children: "It also includes trying to reverse engineer our game's code in any way, or trying to gain unauthorised access to our systems."
-            }), (0, LO.jsx)("li", {
-              children: "If you do any of these things, we may suspend or ban your account, and we reserve the right to take civil and/or criminal legal action for your actions harming our game, our players, and our business."
-            }), (0, LO.jsx)("li", {
-              children: "If you break these rules - like hacking, cheating, or trying to mess with our game or servers - you agree to pay us \xa325,000 for each violation. This is because it's hard to measure exactly how much damage those actions cause, and this amount is a fair estimate of the harm they can do. This doesn't stop us from taking other legal steps if needed, like our right to seek injunctive relief or any other remedy available at law or in equity."
-            }), (0, LO.jsx)("li", {
-              children: "These rules apply to everyone, whether or not you have a game account, and even if you used a bot or other automated tool to do it."
-            })]
-          })]
-        }), (0, LO.jsx)("h3", {
-          children: "6. Software License and IP Restrictions"
-        }), (0, LO.jsxs)("ul", {
-          children: [(0, LO.jsx)("li", {
-            children: "License Grant: We grant you a limited, non-exclusive, non-transferable right to download and run the Bloxd game client solely to access and play our Services."
-          }), (0, LO.jsx)("li", {
-            children: "What You Can't Do: You may not copy, modify, distribute, or create derivative works of the game client, or attempt to reverse-engineer, decompile, disassemble, hack, bypass security, inject cheats, bots, scripts, or any unauthorized tools. Any such action automatically terminates your license and may lead to legal remedies. For the avoidance of doubt, any use of hacks and cheats including but not limited to killaura, fly exploits, and speed exploits automatically terminates your license and may lead to legal remedies."
-          }), (0, LO.jsx)("li", {
-            children: "Our Ownership: All intellectual property rights in the game client and Services stay with Bloxd LTD. You get no ownership or other rights here beyond this limited license."
-          })]
-        }), (0, LO.jsx)("h3", {
-          children: "7. Virtual Goods and In-Game Purchases"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsxs)("li", {
-              children: ["Purchases and refunds: Virtual Goods can be purchased within the Services. All purchases are final unless required by law. Refund requests for purchases made on Bloxd.io must be submitted through", " ", (0, LO.jsx)("a", {
-                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "Xsolla Support"
-              }), "; for purchases made in our iOS or Android app, contact the App Store or Google Play."]
-            }), (0, LO.jsxs)("li", {
-              children: ["Payment disputes: If you believe a payment was unauthorised or something went wrong with a purchase, contact", " ", (0, LO.jsx)("a", {
-                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "Xsolla Support"
-              }), " ", "first (for App Store or Google Play purchases, contact that store). Accounts involved in chargeback action through a bank will be permanently banned. This does not affect your statutory rights."]
-            }), (0, LO.jsxs)("li", {
-              children: ["Subscriptions: Subscriptions, such as Hyper Rank, renew automatically each month until you cancel; once cancelled, one stays active until the end of the month you have paid for. Cancel one bought in our iOS or Android app in your App Store or Google Play subscription settings, and one bought on Bloxd.io in your account settings there. On iOS, Apple's", " ", (0, LO.jsx)("a", {
-                href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "standard End User License Agreement"
-              }), " ", "also applies."]
-            }), (0, LO.jsx)("li", {
-              children: "License: When you purchase Virtual Goods, you receive a limited, non-transferable license to use them within the Services."
-            }), (0, LO.jsx)("li", {
-              children: "Termination: We may terminate your access to Virtual Goods if you violate these Terms or our Community Conduct Guidelines."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "8. Modifications and Updates"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Service Changes: We may update or modify the Services at any time without prior notice. We are not liable for any changes, suspensions, or discontinuations of the Services."
-            }), (0, LO.jsx)("li", {
-              children: "Terms Updates: These Terms may be updated periodically. We will notify you of significant changes, and your continued use of the Services constitutes your acceptance of the new Terms."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "9. Termination"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Termination by You: You can terminate your account at any time by contacting us."
-            }), (0, LO.jsx)("li", {
-              children: "Termination by Us: We reserve the right to terminate or suspend your account if you violate these Terms, the Community Conduct Guidelines, or engage in harmful behavior."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "10. Reporting and Consequences"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Reporting Violations: If you encounter behavior that violates these Terms or the Community Conduct Guidelines, report it using the in-game tools. Your reports help us maintain a high-quality, enjoyable experience for everyone."
-            }), (0, LO.jsx)("li", {
-              children: "Consequences for Violations: Breaking these guidelines can result in penalties ranging from temporary suspensions to permanent bans. Players who demonstrate positive behavior over time may see a reduction in penalties."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "11. Disclaimer of Warranties"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: 'As-Is Basis: The Services are provided "as is" and "as available", without any warranties, either express or implied.'
-            }), (0, LO.jsx)("li", {
-              children: "No Warranty: We do not guarantee that the Services will be uninterrupted or error-free."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "12. Limitation of Liability"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "No Liability: To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages arising from your use of the Services."
-            }), (0, LO.jsx)("li", {
-              children: "Total Liability: Our total liability to you for any claims related to the Services is limited to the amount you paid us in the past 12 months."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "13. Governing Law and Dispute Resolution"
-        }), (0, LO.jsx)("p", {
-          children: (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Governing Law: These Terms are governed by the laws of England and Wales."
-            }), (0, LO.jsx)("li", {
-              children: "Small-Claims Court Option: If you or we seek only money damages up to the small-claims track limit set by the Civil Procedure Rules (currently \xa310,000), you may choose to bring that claim in the County Court small-claims track in England and Wales. This does not cover any other kinds of relief (like injunctions), nor can you split one dispute into several small claims to get around this limit."
-            }), (0, LO.jsx)("li", {
-              children: "Dispute Resolution: Any other disputes arising from these Terms will be resolved through binding arbitration in London, United Kingdom. You waive any right to participate in a class action or jury trial."
-            }), (0, LO.jsx)("li", {
-              children: "Equitable Relief for Bloxd: Even though we agree to arbitrate all other non-small claim disputes, only Bloxd LTD (not you) may go to an English or Welsh court for urgent orders - like injunctions or specific-performance - to protect our IP, confidential data, account security, gameplay experience, or the integrity of our service. Asking a court for such relief won't count as breaking our arbitration agreement."
-            }), (0, LO.jsx)("li", {
-              children: "Identity Verification: If the arbitrator issues any award against you (including for hacks, cheats, or other breaches), you agree that upon request you will promptly provide your full legal name, current address, relevant IP logs, and a copy of a government-issued photo ID to confirm your identity and enable enforcement of the award (including collection of any monetary damages)."
-            })]
-          })
-        }), (0, LO.jsx)("h3", {
-          children: "14. Severability"
-        }), (0, LO.jsx)("p", {
-          children: "If any part of these Terms is found to be unenforceable, the remaining provisions will continue to be in full force and effect."
-        }), (0, LO.jsx)("h3", {
-          children: "15. Contact Information"
-        }), (0, LO.jsxs)("p", {
-          children: ["If you have any questions about these Terms, please contact us at:", (0, LO.jsxs)("ul", {
-            children: [(0, LO.jsx)("li", {
-              children: "Email: privacy@bloxd.io"
-            }), (0, LO.jsx)("li", {
-              children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-            })]
-          })]
-        }), (0, LO.jsx)("h3", {
-          children: "16. Entire Agreement"
-        }), (0, LO.jsx)("p", {
-          children: "These Terms, together with our Privacy Policy and Community Conduct Guidelines, constitute the entire agreement between you and Bloxd LTD regarding your use of the Services. They supersede any prior agreements or communications."
-        })]
-      })
+    function UD(DD) {
+      return (DD / sD).toFixed(1)
+    }
+  },
+  41453: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => UD,
+      e: () => uD,
+      i: () => dD,
+      l: () => xD,
+      p: () => pD,
+      r: () => zD
+    });
+    var kD = FD(870);
+    const sD = 32 * FD(41153).f,
+      UD = 6144,
+      xD = 4608,
+      dD = 512,
+      uD = function() {
+        const DD = tD(kD.g.maxChunkHorizAddDistance + 1, kD.g.maxChunkVertAddDistance + 1);
+        let JD = DD;
+        for (; jD(JD) < DD;) JD++;
+        return JD
+      }();
+
+    function pD(DD) {
+      return Math.floor(sD * DD / UD)
+    }
+
+    function zD(DD) {
+      const JD = jD(DD);
+      let FD = kD.g.maxChunkHorizAddDistance,
+        sD = kD.g.maxChunkVertAddDistance;
+      if (tD(FD + 1, sD + 1) <= JD) return null;
+      for (; tD(FD + 1, sD + 1) > JD && (FD > 0 || sD > 0);) FD > sD ? FD-- : sD--;
+      return {
+        horizontal: FD,
+        vertical: sD
+      }
+    }
+
+    function jD(DD) {
+      return DD - Math.floor(DD / 6)
+    }
+
+    function tD(DD, JD) {
+      const FD = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && JD >= 2 && DD >= 2.5,
+        kD = Math.max(DD, JD);
+      let sD = 0;
+      for (let UD = -kD; UD <= kD; UD++)
+        for (let xD = -kD; xD <= kD; xD++)
+          for (let dD = -kD; dD <= kD; dD++) eD(DD, JD, UD, FD && 1 === Math.abs(xD) ? 0 : xD, dD) && sD++;
+      return sD
+    }
+
+    function eD(DD, JD, FD, kD, sD) {
+      const UD = FD * FD + sD * sD;
+      return DD === JD ? UD + kD * kD <= DD * DD : DD > JD ? Math.abs(kD) <= JD && UD + kD * kD <= DD * DD : UD <= DD * DD && UD + kD * kD <= JD * JD
+    }
+  },
+  41463: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => cD,
+      k: () => fD,
+      m: () => BD,
+      q: () => qD,
+      w: () => tD
+    });
+    var kD = FD(41153),
+      sD = FD(41453);
+    const UD = 64 * kD.c,
+      xD = 40 * kD.f,
+      dD = 36 * kD.f,
+      uD = 20 * kD.f,
+      pD = 2 * kD.f,
+      zD = 5 * kD.f;
+
+    function jD(DD) {
+      return "footprint" !== DD && "gcPressure" !== DD
+    }
+
+    function tD(DD) {
+      return jD(DD) ? "wasm memory was refused" : "gcPressure" === DD ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    }
+    const eD = 2 * kD.f,
+      yD = 4 * kD.f,
+      hD = 35 * kD.f + eD + yD,
+      rD = 6.5 * kD.f,
+      GD = 132.5 * kD.c;
+
+    function BD(DD) {
+      const JD = rD + (0, sD.p)(DD) + DD * GD;
+      return Math.ceil((2 * hD + JD) / UD) * UD
+    }
+    BD(sD.c), kD.f, kD.f, kD.f;
+    const LD = {
+        targetBytes: xD,
+        leastBytes: uD
+      },
+      SD = {
+        targetBytes: dD,
+        leastBytes: uD
+      };
+
+    function fD(DD) {
+      return DD >= sD.c ? LD : SD
+    }
+    const nD = 2 * UD;
+
+    function qD(DD, JD, FD) {
+      return DD + JD + nD > FD
+    }
+    const ID = {
+      now: () => performance.now(),
+      requestIdle: "function" === typeof requestIdleCallback ? DD => {
+        requestIdleCallback(DD)
+      } : null
+    };
+    class cD {
+      constructor(DD, JD, FD) {
+        let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ID;
+        this.memory = DD, this.readPeakStoredChunks = JD, this.onError = FD, this.clock = kD, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+          reserves: 0,
+          allocations: 0
+        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
+      }
+      setShed(DD, JD, FD) {
+        this.shedding = {
+          shed: DD,
+          Bj: JD,
+          readDistanceInUse: FD
+        }
+      }
+      get shedCount() {
+        return this.sheds
+      }
+      shedDistanceInUse() {
+        return this.distanceInUse
+      }
+      setFootprint(DD) {
+        this.footprint = DD
+      }
+      setGcPressure(DD) {
+        this.gcPressure = {
+          highEpisode: DD,
+          shedEpisode: null,
+          nextAt: null
+        }
+      }
+      setCeiling(DD) {
+        this.ceilingBytes = DD, this.call((() => {
+          this.memory.setCeiling(DD)
+        }), void 0)
+      }
+      ceilingMayRefuse(DD, JD) {
+        var FD;
+        return qD(this.memory.memoryBytes(), DD, null !== (FD = this.ceilingBytes) && void 0 !== FD ? FD : JD)
+      }
+      reserveAtJoin(DD) {
+        let {
+          targetBytes: JD,
+          leastBytes: FD
+        } = DD;
+        const kD = this.memory.memoryBytes(),
+          sD = kD + FD,
+          UD = Math.max(JD + (this.ballastOn() ? zD : 0), sD),
+          xD = this.call((() => this.memory.reserveUpFront(UD) ? "target" : UD > sD && this.memory.reserveUpFront(sD) ? "least" : "none"), "none");
+        if (this.stopped) return !1;
+        if ("target" !== xD) {
+          const DD = "least" === xD ? `took ${sD} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${UD} bytes was refused at ${kD} bytes; ${DD}`)
+        }
+        return this.joinReserveTaken = xD, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== xD && this.shedFor("joinReserve"), "none" !== xD
+      }
+      afterFrame() {
+        if (this.stopped) return;
+        const DD = this.clock.now(),
+          JD = null !== this.stepsHeldUntil && DD >= this.stepsHeldUntil;
+        if (JD && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && DD >= this.ballastCheckAt && (this.takeBallast(DD), this.stopped)) return;
+        const FD = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          kD = JD && "now" === FD ? "none" : FD,
+          {
+            requestIdle: sD
+          } = this.clock;
+        "now" === kD || null !== this.pendingSince && DD - this.pendingSince >= 500 ? this.step() : "idle" === kD && null === this.pendingSince && (null === sD ? this.step() : (this.pendingSince = DD, sD((() => {
+          null !== this.pendingSince && this.step()
+        })))), DD - this.statsAt >= 1e3 && (this.statsAt = DD, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(DD))
+      }
+      refreshStats() {
+        this.call((() => {
+          var DD, JD;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (JD = this.shedding.readDistanceInUse()) && void 0 !== JD ? JD : this.distanceInUse);
+          null === (DD = this.footprint) || void 0 === DD || DD.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+        }), void 0)
+      }
+      stop() {
+        this.stopped = !0, this.pendingSince = null
+      }
+      noteMeshWorker(DD, JD) {
+        this.noteWorker(`Mesh${DD}`, JD)
+      }
+      meshWorkerGone(DD) {
+        this.workerGone(`Mesh${DD}`)
+      }
+      noteWorldgen(DD) {
+        this.noteWorker("Worldgen", DD)
+      }
+      worldgenGone() {
+        this.workerGone("Worldgen")
+      }
+      noteWorker(DD, JD) {
+        const FD = this.workers.get(DD);
+        null !== FD && void 0 !== FD && FD.gone && (this.replacedRefusals.reserves += FD.stats.reservesRefused, this.replacedRefusals.allocations += FD.stats.allocationsRefused), this.workers.set(DD, {
+          stats: JD,
+          gone: !1
+        })
+      }
+      workerGone(DD) {
+        const JD = this.workers.get(DD);
+        JD && (JD.gone = !0)
+      }
+      details() {
+        var DD, JD;
+        const FD = this.memory.memoryBytes(),
+          sD = {
+            wasmMemoryNow: `${(0,kD.i)(FD)} MiB`,
+            wasmMemoryMiB: String(Math.floor(FD / kD.f))
+          };
+        null !== this.joinReserveTaken && (sD.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (sD.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const UD = this.main;
+        if (UD) {
+          sD.wasmMemoryMain = CD(UD);
+          const DD = Math.max(0, UD.peakLiveBytes - this.ballastPeakBytes),
+            JD = 0 === this.peakStoredChunks ? "-" : (DD / this.peakStoredChunks / kD.c).toFixed(1);
+          sD.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${JD} KiB`
+        }
+        for (const [kD, {
+            stats: dD,
+            gone: uD
+          }] of this.workers) sD[`wasmMemory${kD}`] = CD(dD) + (uD ? " (gone)" : "");
+        const xD = null !== (DD = null === (JD = this.footprint) || void 0 === JD ? void 0 : JD.describe()) && void 0 !== DD ? DD : null;
+        return null !== xD && (sD.wasmMemoryFootprint = xD), sD
+      }
+      pageKillSnapshot() {
+        var DD, JD, FD, sD, UD;
+        let xD = (null !== (DD = null === (JD = this.main) || void 0 === JD ? void 0 : JD.reservesRefused) && void 0 !== DD ? DD : 0) + this.replacedRefusals.reserves,
+          dD = (null !== (FD = null === (sD = this.main) || void 0 === sD ? void 0 : sD.allocationsRefused) && void 0 !== FD ? FD : 0) + this.replacedRefusals.allocations;
+        for (const {
+            stats: kD
+          }
+          of this.workers.values()) xD += kD.reservesRefused, dD += kD.allocationsRefused;
+        return {
+          wasmMainMiB: Number((0, kD.i)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, kD.i)(this.workersMemoryBytes())),
+          peakStoredChunks: this.peakStoredChunks,
+          refusedReserves: xD,
+          refusedAllocations: dD,
+          sheds: this.sheds,
+          ...null === (UD = this.footprint) || void 0 === UD ? void 0 : UD.snapshot()
+        }
+      }
+      workersMemoryBytes() {
+        let DD = 0;
+        for (const {
+            stats: JD,
+            gone: FD
+          }
+          of this.workers.values()) DD += FD ? 0 : JD.memoryBytes;
+        return DD
+      }
+      checkFootprint() {
+        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
+      }
+      checkGcPressure(DD) {
+        const JD = this.gcPressure;
+        if (null === JD) return;
+        if (null !== JD.nextAt || "undefined" !== typeof document && document.hidden || (JD.nextAt = DD + 6e4), null === JD.nextAt || DD < JD.nextAt) return;
+        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
+        const FD = JD.highEpisode();
+        null !== FD && FD !== JD.shedEpisode && (JD.shedEpisode = FD, JD.nextAt = DD + 3e4, this.shedFor("gcPressure"))
+      }
+      step() {
+        this.pendingSince = null, this.call((() => this.memory.reserveAhead(pD)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+      }
+      ballastOn() {
+        return null !== this.shedding
+      }
+      takeBallast(DD) {
+        if (!this.ballastOn() || null === this.joinReserveTaken) return;
+        this.ballastCheckAt = DD + 1e3;
+        const JD = this.call((() => this.memory.takeBallast()), 0);
+        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, JD)
+      }
+      takePressure() {
+        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
+      }
+      stopSteps(DD) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${DD}: frames grow on demand from here`)
+      }
+      shedFor(DD) {
+        const {
+          shedding: JD
+        } = this;
+        if (null === JD) return;
+        this.pendingSince = null;
+        const FD = this.call((() => JD.shed(DD)), null);
+        if (this.stopped) return;
+        if (null === FD) return void(jD(DD) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = FD, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const kD = "gcPressure" === DD ? ++this.gcSheds : this.sheds - this.gcSheds;
+        JD.Bj(DD, kD, this.details())
+      }
+      call(DD, JD) {
+        if (this.stopped) return JD;
+        try {
+          return DD()
+        } catch (FD) {
+          return this.stop(), this.onError(FD), JD
+        }
+      }
+    }
+
+    function CD(DD) {
+      const JD = (DD, JD) => `${DD}/${(0,kD.i)(JD)}`;
+      return `memory ${(0,kD.i)(DD.memoryBytes)} live ${(0,kD.i)(DD.liveBytes)} peak ${(0,kD.i)(DD.peakLiveBytes)} unused ${(0,kD.i)(DD.unusedBytes)} ceiling ${(0,kD.i)(DD.ceilingBytes)} MiB; grows upFront ${JD(DD.grows.upFront,DD.grownBytes.upFront)} ahead ${JD(DD.grows.ahead,DD.grownBytes.ahead)} inFrame ${JD(DD.grows.onDemandInFrame,DD.grownBytes.onDemandInFrame)} other ${JD(DD.grows.onDemand,DD.grownBytes.onDemand)}; refused reserves ${DD.reservesRefused} allocations ${DD.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,256 +1,183 @@
 export const id = 129;
-export const ids = [127, 129];
+export const ids = [129];
 export const modules = {
-  37510: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      countDecodesAs: () => hO,
-      decodedAudio: () => VO
+  7616: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      Howl: () => sD.Howl,
+      Howler: () => sD.Howler,
+      howlerOutput: () => uD,
+      howlerResumed: () => qD,
+      musicOutput: () => SD,
+      readyAudioContext: () => cD,
+      resumeHowler: () => nD,
+      whenAudioOutput: () => rD
     });
-    var kO = EO(5601),
-      LO = EO(7338);
-    const zO = LO.Howler,
-      nO = new Map;
-    let dO = 0;
-    const BO = {
-        song: 0,
-        sound: 0
-      },
-      HO = new WeakMap,
-      QO = new WeakSet;
+    var kD, sD = FD(7620),
+      UD = FD(6184),
+      xD = FD(6942);
+    const dD = sD.Howler,
+      uD = dD;
 
-    function hO(OO, yO) {
-      return HO.set(OO, yO), OO
-    }
-
-    function VO() {
-      return {
-        bytes: dO,
-        songsDecoded: BO.song,
-        soundsDecoded: BO.sound
-      }
-    }
-
-    function tO(OO) {
-      if (QO.has(OO)) return;
-      QO.add(OO);
-      const yO = 1 === OO.decodeAudioData.length,
-        EO = OO.decodeAudioData.bind(OO);
-      OO.decodeAudioData = (OO, kO, LO) => {
-        const QO = OO => {
-          const yO = zO._howls.filter((OO => "loaded" !== OO._state));
-          try {
-            null === kO || void 0 === kO || kO(OO)
-          } finally {
-            const EO = yO.find((OO => "loaded" === OO._state));
-            void 0 !== EO && "string" === typeof EO._src && function(OO, yO, EO) {
-              var kO;
-              dO += EO - (null !== (kO = nO.get(yO)) && void 0 !== kO ? kO : 0), nO.set(yO, EO);
-              const LO = HO.get(OO);
-              void 0 !== LO && BO[LO]++
-            }(EO, EO._src, OO.length * OO.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
-          }
-          return OO
-        };
-        if (!yO) return EO(OO, QO, LO);
-        const hO = EO(OO).then(QO);
-        return hO.catch((OO => {
-          null === LO || void 0 === LO || LO(OO)
-        })), hO
-      }
-    }(0, kO.f)(VO);
-    const gO = LO.Howl.prototype,
-      wO = gO.init;
-    gO.init = function(OO) {
-      return LO.Howler.volume(), zO.ctx && tO(zO.ctx), wO.call(this, OO)
-    };
-    const bO = gO.unload;
-    gO.unload = function() {
-      const OO = this._src,
-        yO = bO.call(this);
-      if ("string" !== typeof OO) return yO;
-      const EO = nO.get(OO);
-      return void 0 !== EO && function(OO) {
-        return !zO._howls.some((yO => yO._src === OO || "string" === typeof yO._src && OO.indexOf(yO._src) >= 0))
-      }(OO) && (nO.delete(OO), dO -= EO), yO
-    }
-  },
-  7338: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      Howl: () => LO.Howl,
-      Howler: () => LO.Howler,
-      howlerOutput: () => BO,
-      howlerResumed: () => fO,
-      musicOutput: () => KO,
-      readyAudioContext: () => ZO,
-      resumeHowler: () => FO,
-      whenAudioOutput: () => bO
-    });
-    var kO, LO = EO(7344),
-      zO = EO(5947),
-      nO = EO(6713);
-    const dO = LO.Howler,
-      BO = dO;
-
-    function HO() {
-      var OO, yO;
-      if (dO.ctx || !dO.usingWebAudio || "undefined" === typeof AudioContext || !(0, nO.n)()) return;
-      const EO = navigator.audioSession;
-      let kO;
-      "auto" === (null === EO || void 0 === EO ? void 0 : EO.type) && (EO.type = "ambient");
+    function pD() {
+      var DD, JD;
+      if (dD.ctx || !dD.usingWebAudio || "undefined" === typeof AudioContext || !(0, xD.l)()) return;
+      const FD = navigator.audioSession;
+      let kD;
+      "auto" === (null === FD || void 0 === FD ? void 0 : FD.type) && (FD.type = "ambient");
       try {
-        kO = new AudioContext({
+        kD = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const LO = kO.createGain();
-      LO.gain.setValueAtTime(dO._muted ? 0 : null !== (OO = dO._volume) && void 0 !== OO ? OO : 1, kO.currentTime), LO.connect(kO.destination), dO.ctx = kO, dO.masterGain = LO, null === (yO = dO._setup) || void 0 === yO || yO.call(dO)
+      const sD = kD.createGain();
+      sD.gain.setValueAtTime(dD._muted ? 0 : null !== (DD = dD._volume) && void 0 !== DD ? DD : 1, kD.currentTime), sD.connect(kD.destination), dD.ctx = kD, dD.masterGain = sD, null === (JD = dD._setup) || void 0 === JD || JD.call(dD)
     }
-    dO._mobileUnloaded = !0;
-    const QO = dO.volume.bind(LO.Howler);
-    dO.volume = function() {
-      return HO(), QO(...arguments)
+    dD._mobileUnloaded = !0;
+    const zD = dD.volume.bind(sD.Howler);
+    dD.volume = function() {
+      return pD(), zD(...arguments)
     };
-    const hO = dO.mute.bind(LO.Howler);
-    dO.mute = OO => (HO(), hO(OO));
-    const VO = LO.Howl.prototype,
-      tO = VO.init;
-    VO.init = function(OO) {
-      return HO(), tO.call(this, OO)
+    const jD = dD.mute.bind(sD.Howler);
+    dD.mute = DD => (pD(), jD(DD));
+    const tD = sD.Howl.prototype,
+      eD = tD.init;
+    tD.init = function(DD) {
+      return pD(), eD.call(this, DD)
     };
-    let gO = [];
-    const wO = dO._setup;
+    let yD = [];
+    const hD = dD._setup;
 
-    function bO(OO) {
-      dO.ctx && dO.masterGain ? OO() : gO.push(OO)
+    function rD(DD) {
+      dD.ctx && dD.masterGain ? DD() : yD.push(DD)
     }
 
-    function DO() {
-      for (; dO._html5AudioPool.length < dO.html5PoolSize;) {
-        const OO = new Audio;
-        OO._unlocked = !0, dO._releaseHtml5Audio(OO)
+    function GD() {
+      for (; dD._html5AudioPool.length < dD.html5PoolSize;) {
+        const DD = new Audio;
+        DD._unlocked = !0, dD._releaseHtml5Audio(DD)
       }
-      for (const yO of dO._howls)
-        if (!yO._webAudio)
-          for (const EO of yO._getSoundIds()) {
-            var OO;
-            const kO = null === (OO = yO._soundById(EO)) || void 0 === OO ? void 0 : OO._node;
-            kO && !kO._unlocked && (kO._unlocked = !0, kO.load())
+      for (const JD of dD._howls)
+        if (!JD._webAudio)
+          for (const FD of JD._getSoundIds()) {
+            var DD;
+            const kD = null === (DD = JD._soundById(FD)) || void 0 === DD ? void 0 : DD._node;
+            kD && !kD._unlocked && (kD._unlocked = !0, kD.load())
           }
     }
-    dO._setup = function() {
-      if (null === wO || void 0 === wO || wO.call(this), dO.ctx && dO.masterGain && gO.length > 0) {
-        const yO = gO;
-        gO = [];
-        for (const EO of yO) try {
-          EO()
-        } catch (OO) {
-          console.error("Audio output waiter failed", OO)
+    dD._setup = function() {
+      if (null === hD || void 0 === hD || hD.call(this), dD.ctx && dD.masterGain && yD.length > 0) {
+        const JD = yD;
+        yD = [];
+        for (const FD of JD) try {
+          FD()
+        } catch (DD) {
+          console.error("Audio output waiter failed", DD)
         }
       }
-    }, (0, nO.n)() && (dO._unlockAudio = () => {
-      const OO = dO.ctx;
-      if (dO._audioUnlocked || !OO) return;
-      dO.autoUnlock = !1;
-      const yO = OO.createBuffer(1, 1, 22050);
-      dO._scratchBuffer = yO;
-      const EO = new AbortController;
-      let kO = "afterPaint";
-      const LO = () => {
-          var kO;
-          if (dO._audioUnlocked) return;
-          null === (kO = dO._autoResume) || void 0 === kO || kO.call(dO);
-          const LO = OO.createBufferSource();
-          LO.buffer = yO, LO.connect(OO.destination), LO.start(0), OO.resume().catch((() => {})), LO.onended = () => {
-            LO.disconnect(0), dO._audioUnlocked = !0, EO.abort();
-            for (const OO of dO._howls) OO._emit("unlock")
+    }, (0, xD.l)() && (dD._unlockAudio = () => {
+      const DD = dD.ctx;
+      if (dD._audioUnlocked || !DD) return;
+      dD.autoUnlock = !1;
+      const JD = DD.createBuffer(1, 1, 22050);
+      dD._scratchBuffer = JD;
+      const FD = new AbortController;
+      let kD = "afterPaint";
+      const sD = () => {
+          var kD;
+          if (dD._audioUnlocked) return;
+          null === (kD = dD._autoResume) || void 0 === kD || kD.call(dD);
+          const sD = DD.createBufferSource();
+          sD.buffer = JD, sD.connect(DD.destination), sD.start(0), DD.resume().catch((() => {})), sD.onended = () => {
+            sD.disconnect(0), dD._audioUnlocked = !0, FD.abort();
+            for (const DD of dD._howls) DD._emit("unlock")
           }
         },
-        BO = () => {
-          DO(), LO()
+        uD = () => {
+          GD(), sD()
         },
-        HO = yO => {
-          if (DO(), "inTap" === kO) {
-            if ("running" === OO.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), LO()
-          } else "afterPaint" === kO && (kO = "queued", (0, zO.b)(yO.timeStamp, (() => {
-            kO = "inTap", LO()
+        pD = JD => {
+          if (GD(), "inTap" === kD) {
+            if ("running" === DD.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sD()
+          } else "afterPaint" === kD && (kD = "queued", (0, UD.d)(JD.timeStamp, (() => {
+            kD = "inTap", sD()
           })))
         };
-      for (const zO of ["touchstart", "touchend"]) document.addEventListener(zO, BO, {
+      for (const UD of ["touchstart", "touchend"]) document.addEventListener(UD, uD, {
         capture: !0,
-        signal: EO.signal
+        signal: FD.signal
       });
-      for (const zO of nO.e) document.addEventListener(zO, HO, {
+      for (const UD of xD.b) document.addEventListener(UD, pD, {
         capture: !0,
-        signal: EO.signal
+        signal: FD.signal
       })
     });
-    let UO = 0;
-    const RO = null === (kO = dO._autoSuspend) || void 0 === kO ? void 0 : kO.bind(LO.Howler);
+    let BD = 0;
+    const LD = null === (kD = dD._autoSuspend) || void 0 === kD ? void 0 : kD.bind(sD.Howler);
 
-    function KO() {
-      ZO();
+    function SD() {
+      cD();
       const {
-        ctx: OO,
-        masterGain: yO
-      } = dO;
-      return OO && yO ? {
-        ctx: OO,
-        destination: yO,
-        holdAwake: OO => {
-          var yO, EO;
-          (UO += OO ? 1 : -1, OO) ? null === (yO = dO._autoResume) || void 0 === yO || yO.call(dO): null === (EO = dO._autoSuspend) || void 0 === EO || EO.call(dO)
+        ctx: DD,
+        masterGain: JD
+      } = dD;
+      return DD && JD ? {
+        ctx: DD,
+        destination: JD,
+        holdAwake: DD => {
+          var JD, FD;
+          (BD += DD ? 1 : -1, DD) ? null === (JD = dD._autoResume) || void 0 === JD || JD.call(dD): null === (FD = dD._autoSuspend) || void 0 === FD || FD.call(dD)
         },
         sleep: () => {
-          var yO;
-          if (UO > 0 || "suspending" === dO.state || "running" !== OO.state) return;
-          cO(), null === (yO = dO._autoSuspend) || void 0 === yO || yO.call(dO);
-          const EO = dO._suspendTimer;
-          if (null === EO || void 0 === EO) return;
-          clearTimeout(EO), dO._suspendTimer = null, dO.state = "suspending";
-          const kO = () => {
-            var OO, yO;
-            (dO.state = "suspended", dO._resumeAfterSuspend) && (delete dO._resumeAfterSuspend, null === (OO = dO._autoResume) || void 0 === OO || OO.call(dO), null === (yO = dO._autoSuspend) || void 0 === yO || yO.call(dO))
+          var JD;
+          if (BD > 0 || "suspending" === dD.state || "running" !== DD.state) return;
+          fD(), null === (JD = dD._autoSuspend) || void 0 === JD || JD.call(dD);
+          const FD = dD._suspendTimer;
+          if (null === FD || void 0 === FD) return;
+          clearTimeout(FD), dD._suspendTimer = null, dD.state = "suspending";
+          const kD = () => {
+            var DD, JD;
+            (dD.state = "suspended", dD._resumeAfterSuspend) && (delete dD._resumeAfterSuspend, null === (DD = dD._autoResume) || void 0 === DD || DD.call(dD), null === (JD = dD._autoSuspend) || void 0 === JD || JD.call(dD))
           };
-          OO.suspend().then(kO, kO)
+          DD.suspend().then(kD, kD)
         },
-        wake: FO
+        wake: nD
       } : null
     }
 
-    function cO() {
-      dO._suspendTimer && (clearTimeout(dO._suspendTimer), dO._suspendTimer = null)
+    function fD() {
+      dD._suspendTimer && (clearTimeout(dD._suspendTimer), dD._suspendTimer = null)
     }
 
-    function FO() {
-      const OO = dO.ctx;
-      if (OO && "running" !== OO.state) {
-        if ("suspending" === dO.state) return dO._resumeAfterSuspend = !0, void OO.resume().catch((() => {}));
-        cO(), OO.resume().then(GO, (() => {}))
+    function nD() {
+      const DD = dD.ctx;
+      if (DD && "running" !== DD.state) {
+        if ("suspending" === dD.state) return dD._resumeAfterSuspend = !0, void DD.resume().catch((() => {}));
+        fD(), DD.resume().then(ID, (() => {}))
       }
     }
 
-    function fO() {
-      "suspending" !== dO.state ? GO() : dO._resumeAfterSuspend = !0
+    function qD() {
+      "suspending" !== dD.state ? ID() : dD._resumeAfterSuspend = !0
     }
 
-    function GO() {
-      var OO;
-      dO.state = "running";
-      for (const yO of dO._howls) yO._emit("resume");
-      null === (OO = dO._autoSuspend) || void 0 === OO || OO.call(dO)
+    function ID() {
+      var DD;
+      dD.state = "running";
+      for (const JD of dD._howls) JD._emit("resume");
+      null === (DD = dD._autoSuspend) || void 0 === DD || DD.call(dD)
     }
 
-    function ZO() {
-      var OO;
-      (dO.volume(), dO.ctx && dO.autoUnlock) && (null === (OO = dO._unlockAudio) || void 0 === OO || OO.call(dO))
+    function cD() {
+      var DD;
+      (dD.volume(), dD.ctx && dD.autoUnlock) && (null === (DD = dD._unlockAudio) || void 0 === DD || DD.call(dD))
     }
-    RO && (dO._autoSuspend = () => UO > 0 ? LO.Howler : RO()), Promise.all([EO.e(241), EO.e(240)]).then((() => EO(12267))).catch((OO => {
-      console.error("Button click sound failed to load", OO)
+    LD && (dD._autoSuspend = () => BD > 0 ? sD.Howler : LD()), Promise.all([FD.e(247), FD.e(246)]).then((() => FD(12608))).catch((DD => {
+      console.error("Button click sound failed to load", DD)
     }))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

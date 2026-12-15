@@ -1,1429 +1,1193 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  9055: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => dO,
-      h: () => BO
-    });
-    var kO = EO(4684),
-      LO = EO(3871),
-      zO = EO(4849),
-      nO = EO(1265);
+    9281: (DD, JD, FD) => {
+      FD.d(JD, {
+        A: () => hD,
+        D: () => TD,
+        c: () => ED,
+        f: () => pD,
+        j: () => tD,
+        l: () => CD,
+        m: () => RD,
+        p: () => GD,
+        t: () => jD,
+        x: () => uD
+      });
+      var kD = FD(9217),
+        sD = FD(9289);
+      const UD = {
+          sendMessage: 1,
+          broadcastMessage: 0,
+          sendFlyingMiddleMessage: 1,
+          sendTopRightHelper: 2
+        },
+        xD = new Set(["giveItem", "applyEffect"]);
 
-    function dO(OO) {
-      let {
-        item: yO
-      } = OO;
-      if ("giftVoucher" === yO.kind) {
-        const OO = (0, kO.c)(yO.pack);
-        return null === OO ? null : (0, nO.jsx)("img", {
-          className: "MetaInventoryItemArtPicture",
-          src: OO,
-          alt: "",
-          draggable: !1
-        })
+      function dD(DD) {
+        return DD.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
-      const EO = function(OO) {
-        switch (OO.kind) {
-          case "xpBoost":
-            return {
-              kind: "xpBoost", multiplier: OO.multiplier
+
+      function uD(DD, JD) {
+        const FD = [];
+        let kD = 0,
+          sD = null,
+          UD = JD;
+        for (let xD = JD; xD < DD.length; xD++) {
+          const JD = DD[xD];
+          if (null !== sD) "\\" === JD ? xD++ : JD === sD && (sD = null);
+          else if ('"' === JD || "'" === JD || "`" === JD) sD = JD;
+          else if ("([{".includes(JD)) kD++;
+          else if (")]}".includes(JD)) {
+            if (0 === kD) return FD.push(DD.slice(UD, xD).trim()), FD;
+            kD--
+          } else "," === JD && 0 === kD && (FD.push(DD.slice(UD, xD).trim()), UD = xD + 1)
+        }
+        return null
+      }
+
+      function pD(DD, JD) {
+        var FD, kD, sD, UD;
+        const xD = null !== (FD = null !== (kD = null === (sD = /^\[\s*(.*?)\s*\]$/.exec(null !== DD && void 0 !== DD ? DD : "")) || void 0 === sD ? void 0 : sD[1]) && void 0 !== kD ? kD : DD) && void 0 !== FD ? FD : "",
+          dD = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(xD);
+        return null !== dD ? dD[2] : null !== (UD = JD.get(xD)) && void 0 !== UD ? UD : null
+      }
+
+      function zD(DD) {
+        const JD = /\bapi\.\w+\s*\(/.exec(DD);
+        return null === JD ? null : uD(DD, JD.index + JD[0].length)
+      }
+
+      function jD(DD, JD, FD, kD) {
+        var sD, UD;
+        const xD = null === (sD = zD(JD)) || void 0 === sD ? void 0 : sD[0];
+        if (void 0 === DD || void 0 === xD) return !1;
+        if (DD.replace(/\s+/g, "") === xD.replace(/\s+/g, "")) return !0;
+        const dD = null === (UD = kD.callbacks.find((DD => {
+            let {
+              name: JD
+            } = DD;
+            return JD === FD
+          }))) || void 0 === UD ? void 0 : UD.params,
+          uD = (null !== dD && void 0 !== dD ? dD : []).filter((DD => null !== DD && /player|id$|^p$/i.test(DD)));
+        return void 0 !== dD && 1 === uD.length
+      }
+
+      function tD(DD, JD, FD) {
+        let zD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === DD || null === JD || null === FD || void 0 === FD || DD.length > kD.u || /\breplace\b/i.test(JD)) return null;
+        const tD = new Set(FD.callbacks.map((DD => {
+            let {
+              name: JD
+            } = DD;
+            return JD
+          }))),
+          eD = [...JD.matchAll(sD.g)].map((DD => {
+            let [JD] = DD;
+            return JD
+          })).filter((DD => tD.has(DD)));
+        if (1 !== new Set(eD).size) return null;
+        const yD = eD[0],
+          hD = HD(FD.constants);
+        for (const kD of DD.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var rD;
+          const JD = kD[1],
+            tD = uD(DD, kD.index + kD[0].length);
+          if (null === tD) continue;
+          const eD = Object.hasOwn(UD, JD) ? UD[JD] : void 0;
+          if (void 0 !== eD) {
+            var GD;
+            const DD = pD(tD[eD], hD),
+              kD = null === DD ? void 0 : (null !== (GD = FD.messages) && void 0 !== GD ? GD : []).find((FD => {
+                var kD;
+                const UD = void 0 === FD.line || null === (kD = /\bapi\.(\w+)/.exec(FD.line)) || void 0 === kD ? void 0 : kD[1];
+                return (0, sD.k)(FD.where) === yD && !FD.text.includes("\u2026") && dD(FD.text) === dD(DD) && (void 0 === UD || UD === JD)
+              }));
+            var BD;
+            if (void 0 !== kD) return {
+              where: kD.where,
+              line: null !== (BD = kD.line) && void 0 !== BD ? BD : null,
+              text: kD.text
             };
-          case "gameGold":
-            return {
-              kind: "gameCurrency", currency: OO.currency, amount: OO.amount
-            };
-          default:
-            return null
+            continue
+          }
+          if (!xD.has(JD)) continue;
+          const fD = tD.flatMap((DD => {
+              const JD = pD(DD, hD);
+              return null === JD ? [] : [JD]
+            })),
+            nD = 0 === fD.length ? void 0 : (null !== (rD = FD.calls) && void 0 !== rD ? rD : []).find((DD => DD.name === JD && (0, sD.k)(DD.where) === yD && DD.strings.join("\n") === fD.join("\n") && (void 0 === DD.line || jD(tD[0], DD.line, yD, FD)) && (zD || void 0 === DD.line || SD(tD, DD.line, hD, !0))));
+          var LD;
+          if (void 0 !== nD) return {
+            where: nD.where,
+            line: null !== (LD = nD.line) && void 0 !== LD ? LD : null,
+            text: nD.strings.join(", ")
+          }
         }
-      }(yO);
-      return null === EO ? null : (0, nO.jsx)(zO.b, {
-        reward: EO
-      })
-    }
+        return null
+      }
+      const eD = /^\s*api\.\w+\s*\(/,
+        yD = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-    function BO(OO, yO) {
-      switch (OO.kind) {
-        case "giftVoucher":
-          return {
-            title: (0, LO.f)(OO.pack), detail: yO("metaInventory:voucherDetail")
-          };
-        case "xpBoost":
-          return {
-            title: yO("metaInventory:xpBoostTitle", {
-              multiplier: OO.multiplier
-            }), detail: yO("metaInventory:xpBoostDetail", {
-              minutes: OO.minutes
-            })
-          };
-        case "gameGold":
-          return {
-            title: yO(`metaInventory:goldTitle_${OO.currency}`, {
-              amount: OO.amount
-            }), detail: yO(`metaInventory:goldArrives_${OO.currency}`)
-          }
-      }
-    }
-  },
-  9069: (OO, yO, EO) => {
-    function kO(OO) {
-      switch (OO.kind) {
-        case "giftVoucher":
-          return `voucher:${OO.pack}`;
-        case "xpBoost":
-          return `boost:${OO.multiplier}:${OO.minutes}`;
-        case "gameGold":
-          return `gold:${OO.currency}:${OO.amount}`
-      }
-    }
-
-    function LO(OO) {
-      const yO = new Map;
-      for (const LO of OO) {
-        var EO;
-        const OO = kO(LO);
-        yO.set(OO, [...null !== (EO = yO.get(OO)) && void 0 !== EO ? EO : [], LO])
-      }
-      return [...yO.entries()].map((OO => {
-        let [yO, EO] = OO;
-        return {
-          key: yO,
-          items: [...EO].sort(((OO, yO) => {
-            var EO, kO;
-            return (null !== (EO = OO.expiresAt) && void 0 !== EO ? EO : 1 / 0) - (null !== (kO = yO.expiresAt) && void 0 !== kO ? kO : 1 / 0) || OO.createdAt - yO.createdAt
-          }))
+      function hD(DD, JD, FD) {
+        if (null === DD || DD.length > kD.u) return null;
+        const sD = DD.split("\n"),
+          UD = [],
+          xD = [];
+        let dD = "";
+        for (const kD of sD) {
+          const DD = rD(kD) && !BD(dD) ? tD(kD, JD, FD) : null;
+          null !== DD && LD(kD, DD, FD) ? UD.push({
+            line: kD.trim(),
+            done: DD
+          }) : xD.push(kD), "" === kD.trim() || /^\s*\/\//.test(kD) || (dD = kD)
         }
-      }))
-    }
-    EO.d(yO, {
-      b: () => LO
-    })
-  },
-  40983: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => ly
-    });
-    var kO = EO(58),
-      LO = EO(1836),
-      zO = EO(404),
-      nO = EO(704),
-      dO = EO(1940),
-      BO = EO(1418),
-      HO = EO(1857),
-      QO = EO(1812),
-      hO = EO(5144);
-    const VO = {
-      retries: 2,
-      minTimeout: 2e3
-    };
-    var tO = EO(1280),
-      gO = EO(1937),
-      wO = EO(1284),
-      bO = EO(2391),
-      DO = EO(1358),
-      UO = EO(393),
-      RO = EO(4234),
-      KO = EO(6040),
-      cO = EO(1772),
-      FO = EO(1768),
-      fO = EO(1829),
-      GO = EO(4606),
-      ZO = EO(4641),
-      vO = EO(9052),
-      JO = EO(3875),
-      pO = EO(1230),
-      mO = EO.n(pO),
-      jO = EO(1674),
-      sO = EO(1431),
-      oO = EO(1265);
-
-    function iO(OO) {
-      let {
-        icon: yO,
-        label: EO,
-        value: kO,
-        tone: LO
-      } = OO;
-      return (0, oO.jsxs)(sO.b, {
-        level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${LO}`,
-        children: [(0, oO.jsx)(jO.c, {
-          name: yO,
-          className: "PlayerProfileStatIcon"
-        }), (0, oO.jsxs)("div", {
-          className: "PlayerProfileStatText",
-          children: [(0, oO.jsx)("div", {
-            className: "PlayerProfileStatLabel SmallTextLight",
-            children: EO
-          }), (0, oO.jsx)("div", {
-            className: "PlayerProfileStatValue",
-            children: kO
-          })]
-        })]
-      })
-    }
-    var lO = EO(37804),
-      TO = EO(6426);
-    var uO = EO(5107),
-      qO = EO(1643),
-      xO = EO(6523),
-      NO = EO(6528),
-      IO = EO(6517);
-
-    function YO(OO, yO, EO) {
-      const kO = [];
-      for (let LO = EO - (0, TO.q)(EO); LO + TO.d > yO; LO -= TO.d) {
-        const zO = [];
-        for (let kO = LO; kO < LO + TO.d; kO++) zO.push(kO < yO || kO > EO ? null : {
-          day: kO,
-          played: OO.has(kO)
-        });
-        kO.push({
-          start: LO,
-          days: zO
-        })
+        const uD = xD.join("\n").trim(),
+          pD = uD.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          zD = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(pD);
+        return 0 !== UD.length && zD ? {
+          code: uD,
+          leftOut: UD
+        } : null
       }
-      return kO
-    }
-    const XO = {
-      anyone: "homePage:profileVisibilityAnyone",
-      friends: "homePage:profileVisibilityFriends",
-      self: "homePage:profileVisibilitySelf"
-    };
 
-    function aO(OO) {
-      return OO instanceof HTMLElement && void 0 !== OO.dataset.day ? {
-        element: OO,
-        day: Number(OO.dataset.day)
-      } : null
-    }
-    const CO = (0, kO.memo)((function(OO) {
-        var yO, EO, LO, nO;
-        let {
-          playDays: dO,
-          hidden: BO,
-          extraPlayedDay: HO,
-          visibility: QO,
-          onVisibilityChange: hO,
-          userContext: VO,
-          ownStreak: tO,
-          streakSaveWaitMs: gO,
-          lastInGameDays: wO,
-          onStreakSaved: bO
-        } = OO;
-        const {
-          t: UO,
-          selectedLanguage: RO
-        } = (0, DO.B)(), [KO, cO] = (0, kO.useState)("last12Months"), [FO, fO] = (0, kO.useState)(null), [GO, ZO] = (0, kO.useState)(null), {
-          played: vO,
-          lastDay: JO
-        } = (0, kO.useMemo)((() => {
-          const OO = new Set((0, TO.m)(dO));
-          return null !== HO && OO.add(HO), {
-            played: OO,
-            lastDay: Math.max((0, TO.i)(), ...OO)
+      function rD(DD) {
+        const JD = eD.exec(DD);
+        if (null === JD) return !1;
+        const FD = GD(DD, JD[0].length);
+        return null !== FD && /^\s*;?\s*(?:\/\/.*)?$/.test(DD.slice(FD + 1))
+      }
+
+      function GD(DD, JD) {
+        let FD = 0,
+          kD = null;
+        for (let sD = JD; sD < DD.length; sD++) {
+          const JD = DD[sD];
+          if (null !== kD) "\\" === JD ? sD++ : JD === kD && (kD = null);
+          else if ('"' === JD || "'" === JD || "`" === JD) kD = JD;
+          else if ("([{".includes(JD)) FD++;
+          else if (")]}".includes(JD)) {
+            if (0 === FD) return sD;
+            FD--
           }
-        }), [dO, HO]), pO = (0, kO.useMemo)((() => new Set(null === tO || void 0 === tO ? void 0 : tO.savedPlayDays)), [null === tO || void 0 === tO ? void 0 : tO.savedPlayDays]), jO = (0, kO.useMemo)((() => new Set(null === tO || void 0 === tO ? void 0 : tO.frozenPlayDays)), [null === tO || void 0 === tO ? void 0 : tO.frozenPlayDays]), iO = null !== (yO = null === tO || void 0 === tO ? void 0 : tO.streakSavePrice) && void 0 !== yO ? yO : null, lO = null !== (EO = null === tO || void 0 === tO ? void 0 : tO.streakFreezePrice) && void 0 !== EO ? EO : null, CO = null !== iO, PO = (0, kO.useMemo)((() => {
-          if (!CO) return null;
-          const OO = function(OO, yO) {
-            let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let kO = yO - 1; kO >= yO - EO; kO--)
-              if (!OO.has(kO)) return OO.has(kO - 1) ? kO : null;
-            return null
-          }(new Set((0, TO.m)(dO)), JO);
-          return null !== OO && null !== wO && OO >= wO.first && OO <= wO.last ? null : OO
-        }), [CO, dO, JO, wO]), rO = null !== PO || null !== lO, [WO, AO] = (0, kO.useState)(0), eO = (0, kO.useMemo)((() => {
-          var OO;
-          const yO = null === wO ? null : null !== (OO = wO.endedAt) && void 0 !== OO ? OO : Date.now(),
-            EO = Math.max(Date.now() + gO, null === yO ? 0 : yO + 3e5);
-          return EO > Date.now() ? EO : null
-        }), [gO, wO, dO, WO]);
-        (0, kO.useEffect)((() => {
-          if (null === eO || !rO) return;
-          const OO = setTimeout((() => {
-            bO().finally((() => {
-              AO((OO => OO + 1))
-            }))
-          }), eO - Date.now());
-          return () => {
-            clearTimeout(OO)
-          }
-        }), [eO, rO, bO]);
-        const SO = (0, kO.useCallback)(((OO, yO) => {
-            ZO(null === OO ? null : {
-              refusal: OO,
-              day: yO
-            })
-          }), []),
-          [MO, Oy] = (0, kO.useState)(null),
-          yy = null === GO || null === PO || GO.day !== PO && "dayChanged" !== GO.refusal || "inGame" === GO.refusal && null === eO ? null : GO.refusal,
-          Ey = (0, TO.t)(JO),
-          {
-            weeks: ky,
-            daysPlayed: Ly,
-            streak: zy
-          } = (0, kO.useMemo)((() => {
-            const {
-              first: OO,
-              last: yO
-            } = (0, TO.h)(KO, JO);
-            let EO = 0;
-            for (const kO of vO) kO >= OO && kO <= yO && !jO.has(kO) && EO++;
-            return {
-              weeks: YO(vO, OO, yO),
-              daysPlayed: EO,
-              streak: (0, TO.g)(vO, JO)
+        }
+        return null
+      }
+
+      function BD(DD) {
+        const JD = DD.replace(/\/\/.*$/, "").trim();
+        return yD.test(JD) && !/[{;]$/.test(JD)
+      }
+
+      function LD(DD, JD, FD) {
+        var kD, sD;
+        if (!xD.has(null !== (kD = YD(DD)) && void 0 !== kD ? kD : "") || null === JD.line) return !0;
+        const UD = zD(DD),
+          dD = HD(null !== (sD = null === FD || void 0 === FD ? void 0 : FD.constants) && void 0 !== sD ? sD : []);
+        return null !== UD && SD(UD, JD.line, dD)
+      }
+
+      function SD(DD, JD, FD) {
+        var kD, sD;
+        let UD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const xD = zD(JD);
+        if (null === xD) return !1;
+        const dD = null !== (kD = fD[null !== (sD = YD(JD)) && void 0 !== sD ? sD : ""]) && void 0 !== kD ? kD : [],
+          uD = DD => {
+            var JD;
+            return null !== (JD = pD(DD, FD)) && void 0 !== JD ? JD : DD.replace(/\s+/g, "").replace(/'/g, '"')
+          };
+        for (let zD = 1; zD < Math.max(DD.length, xD.length); zD++) {
+          var jD, tD;
+          const JD = null !== (jD = DD[zD]) && void 0 !== jD ? jD : dD[zD],
+            kD = null !== (tD = xD[zD]) && void 0 !== tD ? tD : dD[zD];
+          if (void 0 === JD || void 0 === kD) return !1;
+          if ((!UD || null === pD(JD, FD)) && uD(JD) !== uD(kD)) return !1
+        }
+        return !0
+      }
+      const fD = {
+          giveItem: [void 0, void 0, "1"]
+        },
+        nD = {
+          giveItem: 1,
+          applyEffect: 1
+        },
+        qD = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        ID = /`([^`\n]+)`/g,
+        cD = 1e3;
+
+      function CD(DD, JD) {
+        if (null === JD || void 0 === JD || DD.length > cD || !DD.includes("api.")) return null;
+        const FD = new Set([...DD.matchAll(sD.g)].map((DD => {
+          let [JD] = DD;
+          return JD
+        })));
+        if (FD.size > 1 || 0 === FD.size && !qD.test(DD)) return null;
+        const kD = 1 === FD.size ? [...FD][0] : "onPlayerJoin",
+          UD = HD(JD.constants);
+        for (const [, zD] of DD.matchAll(ID))
+          for (const DD of zD.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var xD;
+            const FD = DD[1],
+              jD = Object.hasOwn(nD, FD) ? nD[FD] : void 0,
+              tD = void 0 === jD ? null : uD(zD, DD.index + DD[0].length),
+              eD = null === tD || void 0 === jD ? null : pD(tD[jD], UD);
+            if (null === eD) continue;
+            const yD = (null !== (xD = JD.calls) && void 0 !== xD ? xD : []).find((DD => {
+              var JD;
+              return DD.name === FD && (0, sD.k)(DD.where) === kD && (null === (JD = DD.strings[0]) || void 0 === JD ? void 0 : JD.trim().toLowerCase()) === eD.trim().toLowerCase()
+            }));
+            var dD;
+            if (void 0 !== yD) return {
+              where: yD.where,
+              line: null !== (dD = yD.line) && void 0 !== dD ? dD : null,
+              text: yD.strings[0]
             }
-          }), [vO, JO, KO, jO]),
-          ny = (0, kO.useMemo)((() => {
-            const OO = [{
-              value: "last12Months",
-              label: UO("homePage:profileDaysPlayedLast12Months")
-            }];
-            for (let yO = Ey; yO >= TO.f; yO--) OO.push({
-              value: String(yO),
-              label: String(yO)
-            });
-            return OO
-          }), [Ey, UO]),
-          dy = (0, kO.useMemo)((() => new Intl.DateTimeFormat(RO.code, {
-            month: "short",
-            timeZone: "UTC"
-          })), [RO.code]),
-          By = (0, kO.useMemo)((() => TO.w.map((OO => ({
-            value: OO,
-            label: UO(XO[OO])
-          })))), [UO]),
-          Hy = (0, kO.useCallback)((OO => {
-            if ("mouse" !== OO.pointerType) return;
-            const yO = aO(OO.target),
-              EO = OO.target === OO.currentTarget || OO.target instanceof HTMLElement && OO.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === yO && EO || fO(yO)
-          }), []),
-          Qy = (0, kO.useCallback)((OO => {
-            "mouse" === OO.pointerType && fO(null)
-          }), []),
-          hy = (0, kO.useCallback)((OO => {
-            fO(aO(OO.target))
-          }), []),
-          Vy = (0, kO.useCallback)((() => {
-            fO(null)
-          }), []);
-        return (0, oO.jsxs)(sO.b, {
-          level: 3,
-          className: "PlayerProfilePlayGraph",
-          children: [BO && (0, oO.jsxs)(oO.Fragment, {
-            children: [(0, oO.jsx)("div", {
-              className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: UO("homePage:profileDaysPlayed")
-            }), (0, oO.jsx)("div", {
-              className: "PlayerProfilePlayGraphHidden",
-              children: UO("homePage:profileDaysPlayedHidden")
-            })]
-          }), !BO && (0, oO.jsxs)(oO.Fragment, {
-            children: [(0, oO.jsxs)("div", {
-              className: "PlayerProfilePlayGraphHeader",
-              children: [(0, oO.jsx)("div", {
-                className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === Ly ? UO("homePage:profileDaysPlayedCountOne") : UO("homePage:profileDaysPlayedCount", {
-                  count: Ly.toLocaleString(RO.code)
-                })
-              }), zy > 0 && (0, oO.jsx)("div", {
-                className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: UO("homePage:profileDaysPlayedStreak", {
-                  count: zy.toLocaleString(RO.code)
-                })
-              }), (null !== iO || null !== lO) && (0, oO.jsxs)("div", {
-                className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== PO && null !== iO && (0, oO.jsx)(NO.b, {
-                  day: PO,
-                  today: JO,
-                  played: vO,
-                  price: iO,
-                  disabled: null !== eO,
-                  userContext: VO,
-                  onSaved: bO,
-                  onError: SO
-                }), null !== lO && (0, oO.jsx)(IO.e, {
-                  held: null !== (LO = null === tO || void 0 === tO ? void 0 : tO.streakFreezes) && void 0 !== LO ? LO : 0,
-                  price: lO,
-                  disabled: null !== eO,
-                  userContext: VO,
-                  onBought: bO,
-                  onError: Oy
-                })]
-              }), (0, oO.jsxs)("div", {
-                className: "PlayerProfilePlayGraphControls",
-                children: [(0, oO.jsx)(uO.c, {
-                  options: ny,
-                  value: null !== (nO = ny.find((OO => OO.value === String(KO)))) && void 0 !== nO ? nO : ny[0],
-                  onChange: OO => {
-                    fO(null), cO("last12Months" === OO.value ? "last12Months" : Number(OO.value))
-                  },
-                  compact: !0,
-                  keyboard: !0
-                }), null !== QO && (0, oO.jsx)(uO.c, {
-                  options: By,
-                  value: QO,
-                  label: UO("homePage:profileVisibility"),
-                  onChange: OO => {
-                    OO.value !== QO && hO(OO.value)
-                  },
-                  compact: !0,
-                  keyboard: !0
-                })]
-              })]
-            }), (0, oO.jsx)("div", {
-              className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: Hy,
-              onPointerLeave: Qy,
-              onClick: hy,
-              children: ky.map((OO => {
-                let {
-                  start: yO,
-                  days: EO
-                } = OO;
-                const kO = function(OO) {
-                  for (const yO of OO)
-                    if (null !== yO && 1 === new Date(yO.day * zO.f).getUTCDate()) return yO.day;
-                  return null
-                }(EO);
-                return (0, oO.jsxs)("div", {
-                  className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, oO.jsx)("div", {
-                    className: "PlayerProfilePlayGraphMonth",
-                    children: null === kO ? null : dy.format(kO * zO.f)
-                  }), EO.map(((OO, yO) => (0, oO.jsx)("div", {
-                    className: mO()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === OO || void 0 === OO ? void 0 : OO.played,
-                      PlayerProfilePlayGraphSaved: null !== OO && pO.has(OO.day),
-                      PlayerProfilePlayGraphFrozen: null !== OO && jO.has(OO.day),
-                      PlayerProfilePlayGraphOutside: null === OO,
-                      PlayerProfilePlayGraphShown: null !== OO && OO.day === (null === FO || void 0 === FO ? void 0 : FO.day)
-                    }),
-                    "data-day": null === OO ? void 0 : OO.day
-                  }, yO)))]
-                }, yO)
-              }))
-            }), null !== FO && (0, oO.jsx)(qO.k, {
-              reference: FO.element,
-              placement: "top",
-              className: "",
-              onPressOutside: Vy,
-              children: jO.has(FO.day) ? UO("streakSave:frozenDay", {
-                day: (0, xO.b)(RO.code, FO.day)
-              }) : pO.has(FO.day) ? UO("streakSave:savedDay", {
-                day: (0, xO.b)(RO.code, FO.day)
-              }) : (0, xO.b)(RO.code, FO.day)
-            }), null !== yy && (0, oO.jsx)(NO.e, {
-              refusal: yy
-            }), null === yy && null !== MO && (0, oO.jsx)(NO.e, {
-              refusal: MO
-            }), null === yy && null === MO && rO && null !== eO && (0, oO.jsx)(NO.i, {})]
-          })]
-        })
-      })),
-      PO = {
-        teamRaceChampion: {
-          nameKey: "homePage:profileTagTeamRaceChampion",
-          descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
-          grantedBy: "event",
-          rarity: "legendary",
-          maxHolders: 10
-        },
-        teamRaceTop10: {
-          nameKey: "homePage:profileTagTeamRaceTop10",
-          descriptionKey: "homePage:profileTagTeamRaceTop10Description",
-          grantedBy: "event",
-          rarity: "epic",
-          maxHolders: 10
-        },
-        topGifter: {
-          nameKey: "homePage:profileTagTopGifter",
-          descriptionKey: "homePage:profileTagTopGifterDescription",
-          grantedBy: "event",
-          rarity: "legendary",
-          maxHolders: 10
-        },
-        featuredCreator: {
-          nameKey: "homePage:profileTagFeaturedCreator",
-          descriptionKey: "homePage:profileTagFeaturedCreatorDescription",
-          grantedBy: "staff",
-          rarity: "rare"
-        },
-        valuableBugReport: {
-          nameKey: "homePage:profileTagValuableBugReport",
-          descriptionKey: "homePage:profileTagValuableBugReportDescription",
-          grantedBy: "staff",
-          rarity: "epic",
-          onePerAccount: !0
-        }
-      },
-      rO = (Object.keys(PO), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
-
-    function WO(OO) {
-      if ("string" !== typeof OO) return null;
-      const yO = OO.indexOf(":"),
-        EO = OO.slice(0, yO),
-        kO = OO.slice(yO + 1);
-      return yO <= 0 || ! function(OO) {
-        return "string" === typeof OO && Object.prototype.hasOwnProperty.call(PO, OO)
-      }(EO) || ! function(OO) {
-        return "string" === typeof OO && rO.test(OO)
-      }(kO) ? null : {
-        family: EO,
-        month: kO
+          }
+        return null
       }
-    }
+      const ZD = 4,
+        VD = 2,
+        bD = 50;
 
-    function AO(OO) {
-      return null !== WO(OO)
-    }
-
-    function eO(OO) {
-      return PO[WO(OO).family]
-    }
-
-    function SO(OO) {
-      const [yO, EO] = OO.split("-").map(Number);
-      return Date.UTC(yO, EO - 1, 1)
-    }
-    var MO = EO(1631),
-      Oy = EO(4668);
-    const yy = {
-      rare: "PlayerProfileTagRare",
-      epic: "PlayerProfileTagEpic",
-      legendary: "PlayerProfileTagLegendary"
-    };
-
-    function Ey() {
-      const {
-        t: OO,
-        selectedLanguage: yO
-      } = (0, DO.B)(), EO = (0, kO.useMemo)((() => new Intl.DateTimeFormat(yO.code, {
-        month: "short",
-        year: "numeric",
-        timeZone: "UTC"
-      })), [yO.code]);
-      return yO => {
-        const {
-          month: kO
-        } = WO(yO);
-        return OO(eO(yO).nameKey, {
-          month: EO.format(SO(kO))
-        })
+      function TD(DD) {
+        var JD, FD;
+        if (null === DD || void 0 === DD) return null;
+        const kD = (null !== (JD = DD.calls) && void 0 !== JD ? JD : []).flatMap((DD => {
+            let {
+              name: JD,
+              strings: FD,
+              where: kD
+            } = DD;
+            return "onPlayerJoin" !== (0, sD.k)(kD) || void 0 === FD[0] ? [] : "giveItem" === JD ? [FD[0]] : "applyEffect" === JD ? [`the ${FD[0]} effect`] : []
+          })),
+          UD = (null !== (FD = DD.messages) && void 0 !== FD ? FD : []).filter((DD => {
+            let {
+              where: JD
+            } = DD;
+            return "onPlayerJoin" === (0, sD.k)(JD)
+          })).slice(0, VD).map((DD => {
+            let {
+              text: JD
+            } = DD;
+            return JSON.stringify(JD.length > bD ? `${JD.slice(0,bD-1).trimEnd()}\u2026` : JD)
+          })),
+          xD = [...new Set(kD)].slice(0, ZD),
+          dD = [...0 === xD.length ? [] : [`gives ${iD(xD)}`], ...0 === UD.length ? [] : [`says ${iD(UD)}`]];
+        return 0 === dD.length ? null : dD.join(", and ")
       }
-    }
 
-    function ky(OO) {
-      var yO;
-      let {
-        profileTags: EO
-      } = OO;
-      const {
-        t: kO
-      } = (0, DO.B)(), LO = Ey(), zO = null !== (yO = null === EO || void 0 === EO ? void 0 : EO.tags.filter(AO)) && void 0 !== yO ? yO : [];
-      return EO && 0 !== zO.length ? (0, oO.jsxs)("div", {
-        className: "PlayerProfileTags",
-        children: [(0, oO.jsx)("div", {
-          className: "PlayerProfileTagsTitle SmallTextBold",
-          children: kO("homePage:profileTagsTitle")
-        }), (0, oO.jsx)("div", {
-          className: "PlayerProfileTagsList",
-          children: zO.map((OO => {
-            const yO = LO(OO);
-            return (0, oO.jsx)("button", {
-              type: "button",
-              className: mO()("PlayerProfileTag", yy[eO(OO).rarity]),
-              onClick: () => {
-                var yO;
-                MO.NotificationProvider.showCustomPopup({
-                  body: (0, oO.jsx)(zy, {
-                    tag: OO,
-                    holders: EO.holders[OO],
-                    detail: null === (yO = EO.details) || void 0 === yO ? void 0 : yO[OO]
-                  }),
-                  middleScreenPopupClassName: "PlayerProfileTagPopup"
-                })
-              },
-              children: yO
-            }, OO)
-          }))
-        })]
-      }) : null
-    }
-    const Ly = {
-      sun: {
-        team: "homePage:profileTagDetailTeamSun",
-        won: "homePage:profileTagDetailTeamSunWon",
-        lost: "homePage:profileTagDetailTeamSunLost"
-      },
-      moon: {
-        team: "homePage:profileTagDetailTeamMoon",
-        won: "homePage:profileTagDetailTeamMoonWon",
-        lost: "homePage:profileTagDetailTeamMoonLost"
+      function iD(DD) {
+        var JD;
+        return DD.length <= 1 ? null !== (JD = DD[0]) && void 0 !== JD ? JD : "" : `${DD.slice(0,-1).join(", ")} and ${DD[DD.length-1]}`
       }
-    };
+      const mD = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-    function zy(OO) {
-      let {
-        tag: yO,
-        holders: EO,
-        detail: kO
-      } = OO;
-      const {
-        t: LO
-      } = (0, DO.B)(), zO = Ey(), {
-        rarity: nO,
-        descriptionKey: dO
-      } = eO(yO), BO = function(OO) {
-        const {
-          t: yO
-        } = (0, DO.B)();
-        if (!OO) return null;
-        const EO = [];
-        void 0 !== OO.place && EO.push(yO("homePage:profileTagDetailPlace", {
-          place: OO.place
-        }));
-        const kO = void 0 !== OO.team ? Ly[OO.team] : void 0;
-        return kO && (EO.push(yO(kO.team)), void 0 !== OO.teamWon && EO.push(yO(OO.teamWon ? kO.won : kO.lost))), EO.length > 0 ? EO.join(" \xb7 ") : null
-      }(kO);
-      let HO = null;
-      return 1 === EO ? HO = LO("homePage:profileTagOnlyHolder") : void 0 !== EO && (HO = LO("homePage:profileTagHolders", {
-        count: EO
-      })), (0, oO.jsxs)("div", {
-        className: mO()("PlayerProfileTagDetail", yy[nO]),
-        children: [(0, oO.jsx)(Oy.d, {
-          tier: nO,
-          className: "PlayerProfileTagDetailRarity"
-        }), (0, oO.jsx)("div", {
-          className: "PlayerProfileTagDetailName",
-          children: zO(yO)
-        }), (0, oO.jsx)("div", {
-          className: "PlayerProfileTagDetailDescription",
-          children: LO(dO)
-        }), null !== BO && (0, oO.jsx)("div", {
-          className: "PlayerProfileTagDetailHolder",
-          children: BO
-        }), null !== HO && (0, oO.jsx)("div", {
-          className: "PlayerProfileTagDetailHolders",
-          children: HO
-        })]
-      })
-    }
-    const ny = ["playDays", "timePlayed", "matchesPlayed"],
-      dy = TO.w;
-    var By = EO(40989),
-      Hy = EO(4740),
-      Qy = EO(1461);
-    const hy = {
-      playDays: "homePage:profileDaysPlayed",
-      timePlayed: "homePage:profileTimePlayed",
-      matchesPlayed: "homePage:profileMatchesPlayed"
-    };
+      function KD(DD) {
+        return new Set(DD.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((DD => "" === DD || mD.has(DD) ? [] : /^(?:minutes?|mins?)$/.test(DD) ? ["min"] : /^(?:seconds?|secs?)$/.test(DD) ? ["sec"] : [DD.length > 3 && DD.endsWith("s") && !DD.endsWith("ss") ? DD.slice(0, -1) : DD])))
+      }
 
-    function Vy(OO) {
-      let {
-        privacy: yO,
-        setVisibility: EO
-      } = OO;
-      const {
-        t: LO
-      } = (0, DO.B)(), zO = (0, By.f)(yO), nO = (0, kO.useMemo)((() => dy.map((OO => ({
-        value: OO,
-        label: LO(XO[OO])
-      })))), [LO]);
-      return (0, oO.jsxs)("div", {
-        className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, oO.jsx)(Qy.c, {
-          children: LO("homePage:profilePrivacy")
-        }), (0, oO.jsx)("div", {
-          className: "PlayerProfilePrivacySections",
-          children: ny.map((OO => {
-            var yO;
-            return (0, oO.jsxs)("div", {
-              className: "PlayerProfilePrivacySection",
-              children: [(0, oO.jsx)("div", {
-                className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-                children: LO(hy[OO])
-              }), (0, oO.jsx)(Hy.c, {
-                options: nO,
-                value: null !== (yO = null === zO || void 0 === zO ? void 0 : zO[OO]) && void 0 !== yO ? yO : null,
-                onChange: yO => {
-                  EO(OO, yO)
-                },
-                ariaLabel: LO(hy[OO])
-              })]
-            }, OO)
-          }))
-        })]
-      })
-    }
+      function ED(DD, JD) {
+        let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const kD = KD(DD),
+          sD = KD(JD);
+        return kD.size >= 2 && kD.size >= FD * sD.size && [...kD].every((DD => sD.has(DD)))
+      }
 
-    function ty(OO) {
-      let {
-        privacy: yO,
-        setVisibility: EO
-      } = OO;
-      const {
-        t: LO
-      } = (0, DO.B)(), zO = (0, kO.useMemo)((() => new By.c), []);
-      (0, kO.useEffect)((() => {
-        zO.set(yO)
-      }), [zO, yO]);
-      const nO = (0, kO.useRef)(EO);
-      nO.current = EO;
-      const dO = (0, kO.useRef)(null);
-      return (0, kO.useEffect)((() => () => {
-        var OO;
-        null === (OO = dO.current) || void 0 === OO || OO.tearDownNotification()
-      }), []), (0, oO.jsxs)(sO.b, {
-        as: "button",
-        level: 3,
-        surface: "control",
-        type: "button",
-        className: "PlayerProfilePrivacyRow",
-        onClick: () => {
-          var OO;
-          null === (OO = dO.current) || void 0 === OO || OO.tearDownNotification(), dO.current = MO.NotificationProvider.showCustomPopup({
-            body: (0, oO.jsx)(Vy, {
-              privacy: zO,
-              setVisibility: (OO, yO) => {
-                nO.current(OO, yO)
-              }
-            })
+      function YD(DD) {
+        var JD, FD;
+        return void 0 === DD ? null : null !== (JD = null === (FD = /\bapi\.(\w+)/.exec(DD)) || void 0 === FD ? void 0 : FD[1]) && void 0 !== JD ? JD : null
+      }
+      const MD = .7,
+        ND = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        aD = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function RD(DD, JD, FD, xD, zD) {
+        var jD, eD;
+        if (null === DD || null === JD || null === zD || void 0 === zD || DD.length > kD.u) return null;
+        const yD = (null !== (jD = zD.messages) && void 0 !== jD ? jD : []).filter((DD => !DD.text.includes("\u2026"))),
+          hD = HD(zD.constants),
+          rD = [];
+        for (const kD of DD.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const JD = kD[1],
+            FD = Object.hasOwn(UD, JD) ? UD[JD] : void 0,
+            sD = void 0 === FD ? null : uD(DD, kD.index + kD[0].length),
+            xD = null === sD || void 0 === FD ? null : pD(sD[FD], hD);
+          null !== xD && rD.push({
+            name: JD,
+            text: xD
           })
-        },
-        children: [(0, oO.jsx)("span", {
-          className: "PlayerProfilePrivacyRowIcon",
-          children: (0, oO.jsx)(jO.c, {
-            name: "lock"
-          })
-        }), (0, oO.jsxs)("span", {
-          className: "PlayerProfilePrivacyRowText",
-          children: [(0, oO.jsx)("span", {
-            className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: LO("homePage:profilePrivacy")
-          }), (0, oO.jsx)("span", {
-            className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: LO("homePage:profilePrivacyRowSubtitle")
-          })]
-        }), (0, oO.jsx)(jO.c, {
-          name: "caret-right",
-          className: "PlayerProfilePrivacyRowArrow"
-        })]
-      })
-    }
-    EO(9043);
-    var gy = EO(6180),
-      wy = EO(9055),
-      by = EO(9069),
-      Dy = EO(7055),
-      Uy = EO(4976);
-    const Ry = 6;
-
-    function Ky() {
-      const {
-        t: OO
-      } = (0, DO.B)(), {
-        userContext: yO
-      } = (0, wO.d)(), EO = (0, Uy.E)(yO);
-      if (null === EO || 0 === EO.items.length) return null;
-      const kO = (0, by.b)(EO.items),
-        LO = function(OO) {
-          return OO.items.filter((OO => OO.isNew)).length
-        }(EO) > 0;
-      return (0, oO.jsxs)("section", {
-        className: "MetaInventoryProfileRow",
-        children: [(0, oO.jsxs)("h2", {
-          className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, oO.jsx)(gy.d, {}), OO("metaInventory:title")]
-        }), (0, oO.jsxs)(fO.LinkPreserveSearch, {
-          className: "MetaInventoryProfileRowLink",
-          to: Dy.b,
-          "data-meta-inventory-row": !0,
-          showPress: !0,
-          children: [(0, oO.jsx)("span", {
-            className: "MetaInventoryProfileRowItems",
-            children: kO.slice(0, Ry).map((OO => (0, oO.jsxs)("span", {
-              className: "MetaInventoryItemArt",
-              children: [(0, oO.jsx)(wy.e, {
-                item: OO.items[0]
-              }), OO.items.length > 1 && (0, oO.jsxs)("span", {
-                className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", OO.items.length]
-              })]
-            }, OO.key)))
-          }), (0, oO.jsxs)("span", {
-            className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [LO && (0, oO.jsx)("span", {
-              className: "MetaInventoryProfileRowNew",
-              children: OO("metaInventory:new")
-            }), OO("metaInventory:seeAll"), (0, oO.jsx)(jO.c, {
-              name: "arrow-right"
-            })]
-          })]
-        })]
-      })
-    }
-
-    function cy(OO, yO, EO, LO) {
-      const [zO, nO] = (0, kO.useState)(null), [dO, BO] = (0, kO.useState)(yO);
-      dO !== yO && (BO(yO), nO(null));
-      const HO = (0, kO.useRef)({}),
-        hO = (0, kO.useRef)(0),
-        VO = (0, kO.useRef)(null),
-        tO = (0, kO.useRef)({}),
-        gO = (0, kO.useRef)(!0);
-      (0, kO.useEffect)((() => (gO.current = !0, () => {
-        gO.current = !1
-      })), []);
-      const wO = (0, kO.useCallback)(((OO, yO, EO) => {
-          nO((kO => {
-            const LO = (null === kO || void 0 === kO ? void 0 : kO.userContext) === OO ? kO.bySection : {};
-            return {
-              userContext: OO,
-              bySection: {
-                ...LO,
-                [yO]: EO
-              }
-            }
-          }))
-        }), []),
-        bO = (0, kO.useCallback)(((yO, EO) => {
-          var kO;
-          const zO = ++hO.current;
-          HO.current[yO] = zO, wO(OO, yO, EO);
-          const nO = () => HO.current[yO] === zO;
-          tO.current[yO] = (null !== (kO = tO.current[yO]) && void 0 !== kO ? kO : Promise.resolve()).then((() => QO.d.setProfileVisibility(OO, yO, EO))).then((() => {
-            var kO;
-            const zO = (null === (kO = VO.current) || void 0 === kO ? void 0 : kO.userContext) === OO ? VO.current.bySection : {};
-            VO.current = {
-              userContext: OO,
-              bySection: {
-                ...zO,
-                [yO]: EO
-              }
-            }, nO() && LO()
-          }), (EO => {
-            if (console.error("Failed to set profile visibility", yO, EO), nO()) {
-              var kO;
-              if (gO.current) wO(OO, yO, (() => {
-                var EO;
-                return (null === (EO = VO.current) || void 0 === EO ? void 0 : EO.userContext) === OO ? VO.current.bySection[yO] : void 0
-              })()), MO.NotificationProvider.showAlertPopup({
-                title: null !== (kO = null === EO || void 0 === EO ? void 0 : EO.errorMessageForUser) && void 0 !== kO ? kO : "general:error",
-                confirmText: "general:ok"
-              });
-              LO().then((EO => {
-                EO && gO.current && nO() && wO(OO, yO, void 0)
-              }))
-            }
-          }))
-        }), [OO, LO, wO]);
-      return {
-        privacy: (0, kO.useMemo)((() => {
-          if (null === EO) return null;
-          const yO = {
-              ...EO
-            },
-            kO = (null === zO || void 0 === zO ? void 0 : zO.userContext) === OO ? zO.bySection : {};
-          for (const [OO, EO] of Object.entries(kO)) void 0 !== EO && (yO[OO] = EO);
-          return yO
-        }), [EO, zO, OO]),
-        setVisibility: bO
-      }
-    }
-    var Fy = EO(6423),
-      fy = EO(1235),
-      Gy = EO(2436),
-      Zy = EO(4802),
-      vy = EO(2492),
-      Jy = EO(6127),
-      py = EO(92),
-      my = EO(6534),
-      jy = EO(1238);
-    const sy = [vO],
-      oy = (0, RO.b)() ? (0, kO.lazy)((() => jy.b ? Promise.all([EO.e(303), EO.e(334), EO.e(302), EO.e(314), EO.e(337), EO.e(335), EO.e(186)]).then((() => EO(54340))) : Promise.all([EO.e(303), EO.e(334), EO.e(302), EO.e(314), EO.e(337), EO.e(345), EO.e(209)]).then((() => EO(54360))))) : null;
-
-    function iy(OO) {
-      var yO;
-      let {
-        profile: EO
-      } = OO;
-      const {
-        t: kO,
-        selectedLanguage: LO
-      } = (0, DO.B)();
-      let nO = kO("homePage:profileUnknown");
-      if (EO.lastOnline) {
-        const OO = (0, DO.q)(LO.code, "homePage:profileTimeAgo");
-        nO = kO("homePage:profileTimeAgo", {
-          time: (0, zO.W)(OO, EO.lastOnline, Date.now())
-        })
-      }
-      let dO = kO("homePage:profileUnknown");
-      EO.accountCreatedAt && (dO = new Date(EO.accountCreatedAt).toLocaleDateString(void 0, {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      }));
-      const BO = null !== (yO = EO.matchesPlayed) && void 0 !== yO ? yO : 0;
-      return (0, oO.jsxs)("div", {
-        className: "PlayerProfileStats",
-        children: [!0 !== EO.timePlayedHidden && (0, oO.jsx)(iO, {
-          tone: "indigo",
-          icon: "hourglass",
-          label: kO("homePage:profileTimePlayed"),
-          value: (0, Zy.c)(EO.totalPlayMinutes)
-        }), (0, oO.jsx)(iO, {
-          tone: "teal",
-          icon: "wifi",
-          label: kO("homePage:profileLastOnline"),
-          value: nO
-        }), (0, oO.jsx)(iO, {
-          tone: "pink",
-          icon: "calendar",
-          label: kO("homePage:profileJoined"),
-          value: dO
-        }), BO > 0 && (0, oO.jsx)(iO, {
-          tone: "orange",
-          icon: "swords",
-          label: kO("homePage:profileMatchesPlayed"),
-          value: BO.toLocaleString()
-        })]
-      })
-    }
-
-    function ly() {
-      var OO, yO, EO, RO;
-      const {
-        t: vO
-      } = (0, DO.B)(), pO = (0, fO.useNavigatePreserveSearch)(), sO = (0, tO.m)(), {
-        playerName: iO,
-        playerUrlName: TO
-      } = (0, LO.z)(), uO = (0, LO.s)(), qO = (0, nO.e)(uO.pathname), xO = qO && ("urlId" in qO ? `urlId:${qO.urlId}` : `name:${qO.lowerCaseName}`), NO = (0, kO.useRef)(xO);
-      NO.current = xO;
-      const {
-        userContext: YO,
-        isUserContextUpdating: XO
-      } = (0, wO.d)(), aO = (0, kO.useRef)(null), PO = (0, kO.useRef)(null), rO = (0, kO.useRef)(null), WO = (0, kO.useRef)(!1), AO = (0, kO.useRef)(null), eO = (0, kO.useRef)((0, zO.Pb)(sy)), [SO, MO] = (0, kO.useState)((() => {
-        const OO = qO && ZO.b.peek(YO, qO);
-        return OO ? {
-          status: "loaded",
-          profile: OO,
-          playerKey: xO
-        } : {
-          status: "loading"
         }
-      })), [Oy, yy] = (0, kO.useState)(0);
-      (0, kO.useEffect)(GO.g, []), (0, kO.useEffect)((() => {
-        Gy.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), fy.c.close({
-          gameState: "landingPage"
-        })
-      }), [uO.key]);
-      const Ey = () => {
-        const OO = (0, fO.getPreviousLocation)();
-        null === OO || OO.startsWith("/play") ? (0, fO.navigateToHomePage)() : pO(-1)
-      };
-      (0, my.b)(Ey), (0, kO.useEffect)((() => {
-        var OO;
-        if (XO) return;
-        if (!qO) return void MO({
-          status: "notFound",
-          playerKey: xO
-        });
-        const yO = "urlId" in qO && (null === (OO = PO.current) || void 0 === OO ? void 0 : OO.urlId) === qO.urlId && rO.current === YO;
-        if (yO && WO.current) return;
-        const EO = yO ? null : ZO.b.peek(YO, qO);
-        let kO = !1;
-        const LO = OO => "loaded" === OO.status && (OO.playerKey === xO || "urlId" in qO && OO.profile.urlId === qO.urlId);
-        return EO ? (rO.current = YO, WO.current = !1, MO({
-          status: "loaded",
-          profile: EO,
-          playerKey: xO
-        }), ZO.b.invalidate(qO)) : MO((OO => LO(OO) ? OO : {
-          status: "loading"
-        })), async function(OO, yO) {
-          if ("lowerCaseName" in yO && yO.lowerCaseName.length > BO.i) return {
-            status: "notFound"
-          };
-          try {
-            return {
-              status: "loaded",
-              profile: await QO.d.getPlayerProfile(OO, yO, VO)
-            }
-          } catch (EO) {
-            return (0, hO.c)(EO) ? {
-              status: "notFound"
-            } : (console.error("Failed to load user profile", EO), {
-              status: "failed"
-            })
-          }
-        }(YO, qO).then((OO => {
-          kO || ("loaded" === OO.status && (rO.current = YO, WO.current = !0), MO((yO => "failed" === OO.status && LO(yO) ? yO : {
-            ...OO,
-            playerKey: xO
-          })))
-        })), () => {
-          kO = !0
+        if (/\breplace\b/i.test(JD)) {
+          var GD, BD, LD;
+          const DD = null === (GD = /`([^`\n]+)`/.exec(JD)) || void 0 === GD || null === (BD = GD[1]) || void 0 === BD ? void 0 : BD.replace(/\s+/g, " ").trim(),
+            FD = void 0 === DD ? void 0 : yD.find((JD => void 0 !== JD.line && JD.line.replace(/\s+/g, " ").trim() === DD));
+          return void 0 !== FD && 1 === rD.length && YD(FD.line) === rD[0].name && ED(rD[0].text, FD.text, MD) && dD(rD[0].text) !== dD(FD.text) ? {
+            kind: "sameWords",
+            where: FD.where,
+            line: null !== (LD = FD.line) && void 0 !== LD ? LD : null,
+            text: FD.text
+          } : null
         }
-      }), [XO, xO, YO, Oy]);
-      const Ly = "loading" === SO.status || SO.playerKey === xO || "loaded" === SO.status && !!qO && "urlId" in qO && SO.profile.urlId === qO.urlId ? SO : {
-          status: "loading"
-        },
-        zy = "loaded" === Ly.status ? Ly.profile : null,
-        ny = "loading" === Ly.status ? null : function(OO) {
-          if ("loaded" === OO.status) {
-            const {
-              profile: yO
-            } = OO;
-            return (0, HO.U)({
-              urlId: yO.urlId,
-              name: yO.player.name,
-              ranks: yO.player.ranks,
-              socialLinks: yO.socialLinks
-            })
+        const SD = new Set(zD.callbacks.map((DD => {
+            let {
+              name: JD
+            } = DD;
+            return JD
+          }))),
+          fD = new Set([...JD.matchAll(sD.g)].map((DD => {
+            let [JD] = DD;
+            return JD
+          })).filter((DD => SD.has(DD))));
+        if (1 !== fD.size) return null;
+        const nD = [...fD][0],
+          qD = yD.filter((DD => (0, sD.k)(DD.where) === nD));
+        for (const {
+            name: kD,
+            text: sD
           }
-          return "notFound" === OO.status ? (0, HO.$)() : null
-        }(Ly),
-        dy = null !== zy && void 0 !== zy && zy.urlId ? (0, nO.i)({
-          urlId: zy.urlId,
-          name: zy.player.name
-        }) : null;
-      (0, gO.e)(dy);
-      const By = null !== zy && void 0 !== zy && zy.player.cosmetics.profileEffect ? JO.c[zy.player.cosmetics.profileEffect] : void 0,
-        Hy = null !== zy && !XO && YO.getPlayerName().toLowerCase() === zy.player.name.toLowerCase(),
-        Qy = (0, vy.e)(null === zy || void 0 === zy ? void 0 : zy.player.name),
-        hy = Hy && YO.playerHasRank("youtuber");
-      PO.current = zy;
-      const Vy = (0, kO.useCallback)((() => {
-          if (!qO) return Promise.resolve(!1);
-          ZO.b.invalidate(qO);
-          const OO = ZO.b.get(YO, qO).then((yO => {
-            const EO = AO.current;
-            return EO && EO !== OO ? EO : NO.current === xO && (WO.current = !0, MO({
-              status: "loaded",
-              profile: yO,
-              playerKey: xO
-            }), !0)
-          })).catch((yO => {
-            console.error("Failed to refresh user profile", yO);
-            const EO = AO.current;
-            return !(!EO || EO === OO) && EO
-          }));
-          return AO.current = OO, OO
-        }), [xO, YO]),
-        gy = (0, kO.useMemo)((() => function(OO) {
-          return null !== OO && void 0 !== OO && OO.privacy ? OO.privacy : void 0 === (null === OO || void 0 === OO ? void 0 : OO.playDaysVisibility) ? null : {
-            playDays: OO.playDaysVisibility
+          of rD) {
+          const DD = qD.find((DD => YD(DD.line) === kD && ED(sD, DD.text) && dD(sD) !== dD(DD.text)));
+          var ID;
+          if (void 0 !== DD) return {
+            kind: "sameWords",
+            where: DD.where,
+            line: null !== (ID = DD.line) && void 0 !== ID ? ID : null,
+            text: DD.text
           }
-        }(zy)), [zy]),
-        {
-          privacy: wy,
-          setVisibility: by
-        } = cy(YO, null !== (OO = null === zy || void 0 === zy ? void 0 : zy.player.name) && void 0 !== OO ? OO : null, gy, Vy),
-        Dy = (0, kO.useCallback)((OO => {
-          by("playDays", OO)
-        }), [by]);
-      (0, IO.j)(Hy ? zy : null, YO, Vy);
-      const Uy = (0, kO.useCallback)((() => {
-        var OO;
-        const yO = PO.current;
-        return !(!yO || null === (OO = aO.current) || void 0 === OO || !OO.isReady()) && (aO.current.setAllCosmetics(yO.player.cosmetics), !0)
-      }), []);
-      return (0, kO.useEffect)((() => {
-        if (!zy) return;
-        let OO, yO = !1;
-        const EO = () => {
-          yO || Uy() || (OO = setTimeout(EO, 100))
+        }
+        const cD = qD.find((DD => void 0 !== DD.line && /\bapi\.sendMessage\b/.test(DD.line))),
+          CD = ND.test(`${null!==FD&&void 0!==FD?FD:""}\n${xD}`);
+        var ZD;
+        if ("onPlayerJoin" === nD && void 0 !== cD && CD && rD.some((DD => {
+            let {
+              name: JD
+            } = DD;
+            return "sendMessage" === JD
+          }))) return {
+          kind: "secondMessage",
+          where: cD.where,
+          line: null !== (ZD = cD.line) && void 0 !== ZD ? ZD : null,
+          text: cD.text
         };
-        return EO(), () => {
-          yO = !0, clearTimeout(OO)
-        }
-      }), [zy, Uy]), (0, oO.jsxs)("div", {
-        className: mO()("PlayerProfile", {
-          PlayerProfilePortrait: sO
-        }),
-        children: [ny && (0, oO.jsx)(dO.d, {
-          meta: ny
-        }), (0, oO.jsxs)("div", {
-          className: "PlayerProfileBackgroundContainer",
-          children: [By && (0, oO.jsx)(By, {}), !By && (0, oO.jsx)("div", {
-            className: "PlayerProfileBackground",
-            style: {
-              backgroundImage: `url(${eO.current})`
-            }
-          })]
-        }), (0, oO.jsxs)("div", {
-          className: "PlayerProfileHeader",
-          children: [(0, oO.jsx)(FO.c, {
-            onClick: Ey,
-            children: vO("general:back")
-          }), zy && !XO && !Hy && py.featureFlags.useSocialFeatures && (0, oO.jsx)("div", {
-            className: "PlayerProfileExclusionActions",
-            children: (0, oO.jsx)(Jy.c, {
-              playerName: zy.player.name,
-              className: "SmallTextLight"
-            })
-          })]
-        }), "loading" === Ly.status && (0, oO.jsx)("div", {
-          className: "PlayerProfileCentredMessage",
-          children: (0, oO.jsx)(cO.d, {})
-        }), ("notFound" === Ly.status || "failed" === Ly.status) && (0, oO.jsxs)("div", {
-          className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, oO.jsx)(jO.c, {
-            name: "face-dizzy"
-          }), (0, oO.jsx)("div", {
-            className: "PlayerProfileErrorText",
-            children: "notFound" === Ly.status ? vO("socialBar:playerNotFound", {
-              playerName: null !== TO && void 0 !== TO ? TO : iO
-            }) : vO("playerProfile:loadFailed")
-          }), "failed" === Ly.status && (0, oO.jsx)(FO.d, {
-            onClick: () => {
-              yy((OO => OO + 1))
-            },
-            children: vO("general:tryAgain")
-          })]
-        }), zy && (0, oO.jsxs)("div", {
-          className: mO()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== oy
-          }),
-          children: [(0, oO.jsxs)("div", {
-            className: "PlayerProfileLeft",
-            children: [(0, oO.jsx)("div", {
-              className: "PlayerProfileName FullyFancyText",
-              children: (0, oO.jsx)(bO.b, {
-                text: (0, UO.r)(zy.player.ranks, zy.player.name, zy.player.nameColour),
-                friendBadgeFor: Qy ? zy.player.name : void 0
-              })
-            }), (0, oO.jsx)("div", {
-              className: mO()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (yO = zy.player.cosmetics.back) && void 0 !== yO ? yO : "back_none")
-              }),
-              children: (0, oO.jsx)(kO.Suspense, {
-                fallback: (0, oO.jsx)("div", {
-                  className: "PlayerProfileModelLoading",
-                  children: (0, oO.jsx)(cO.d, {})
-                }),
-                children: (0, oO.jsx)(GO.b, {
-                  ref: aO,
-                  onReady: () => {
-                    Uy()
-                  }
-                })
-              })
-            })]
-          }), (0, oO.jsxs)("div", {
-            className: "PlayerProfileRight",
-            children: [(0, oO.jsx)(iy, {
-              profile: zy
-            }), (0, oO.jsx)(ky, {
-              profileTags: zy.profileTags
-            }), Hy && (0, oO.jsx)(Ky, {}), void 0 !== zy.playDays && (0, oO.jsx)(CO, {
-              playDays: zy.playDays,
-              hidden: !0 === zy.playDaysHidden,
-              extraPlayedDay: Hy && void 0 !== zy.playDaysVisibility ? (0, Fy.e)(zy.player.name) : null,
-              visibility: null !== (EO = null === wy || void 0 === wy ? void 0 : wy.playDays) && void 0 !== EO ? EO : null,
-              onVisibilityChange: Dy,
-              userContext: YO,
-              ownStreak: Hy ? zy : null,
-              streakSaveWaitMs: Hy && null !== (RO = zy.streakSaveWaitMs) && void 0 !== RO ? RO : 0,
-              lastInGameDays: Hy ? (0, Fy.d)(zy.player.name) : null,
-              onStreakSaved: Vy
-            }, zy.player.name), oy && (0, oO.jsx)(kO.Suspense, {
-              fallback: null,
-              children: (0, oO.jsx)(oy, {
-                player: zy.player,
-                isOwnProfile: Hy
-              })
-            }), (zy.socialLinks.length > 0 || hy) && (0, oO.jsx)(lO.d, {
-              socialLinks: zy.socialLinks,
-              editable: hy,
-              userContext: YO,
-              onLinksUpdated: Vy
-            }), (0, oO.jsxs)("div", {
-              className: "PlayerProfileGames",
-              children: [(0, oO.jsx)("div", {
-                className: "PlayerProfileGamesTitle SmallTextBold",
-                children: vO("homePage:profileReleasedGames")
-              }), 0 === zy.releasedGames.length && (0, oO.jsx)("div", {
-                className: "PlayerProfileNoGames",
-                children: vO("homePage:profileNoReleasedGames")
-              }), zy.releasedGames.length > 0 && (0, oO.jsx)("div", {
-                className: "PlayerProfileGamesGrid",
-                children: zy.releasedGames.map((OO => (0, oO.jsx)(KO.d, {
-                  source: {
-                    type: "preview",
-                    preview: OO
-                  },
-                  gameWidth: "100%",
-                  useLongRatio: !0,
-                  hideFavourites: !0,
-                  entrySource: "other"
-                }, OO.schematicId)))
-              })]
-            }), Hy && void 0 !== zy.privacy && null !== wy && (0, oO.jsx)(ty, {
-              privacy: wy,
-              setVisibility: by
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  37804: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => DO
-    });
-    var kO = EO(1230),
-      LO = EO.n(kO),
-      zO = EO(6601),
-      nO = EO(1358),
-      dO = EO(1674),
-      BO = EO(1768),
-      HO = EO(1812),
-      QO = EO(1631),
-      hO = EO(4206),
-      VO = EO(1431),
-      tO = EO(1265);
-    const gO = {
-      youtube: {
-        icon: "youtube",
-        color: "#FF0033",
-        name: "YouTube"
-      },
-      tiktok: {
-        icon: "tiktok",
-        color: "#0F0F0F",
-        name: "TikTok"
-      },
-      instagram: {
-        icon: "instagram",
-        color: "#E1306C",
-        name: "Instagram"
-      },
-      twitter: {
-        icon: "x-twitter",
-        color: "#0F0F0F",
-        name: "X"
-      },
-      twitch: {
-        icon: "twitch",
-        color: "#9146FF",
-        name: "Twitch"
+        const VD = (null !== (eD = zD.calls) && void 0 !== eD ? eD : []).filter((DD => "giveItem" === DD.name && (0, sD.k)(DD.where) === nD && void 0 !== DD.strings[0]));
+        return aD.test(null !== FD && void 0 !== FD ? FD : "") && DD.split("\n").some((DD => /\bapi\.giveItem\s*\(/.test(DD) && null !== tD(DD, JD, zD, !0))) && VD.length > 0 ? {
+          kind: "gives",
+          where: nD,
+          items: [...new Set(VD.map((DD => DD.strings[0])))]
+        } : null
       }
-    };
 
-    function wO(OO) {
-      let {
-        platform: yO
-      } = OO;
-      const EO = "youtube" === yO;
-      return (0, tO.jsxs)("span", {
-        className: LO()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: EO
-        }),
-        children: [EO && (0, tO.jsx)(hO.d, {
-          variant: "white"
-        }), !EO && (0, tO.jsx)(dO.c, {
-          name: gO[yO].icon,
-          kit: "brands"
-        })]
-      })
-    }
+      function HD(DD) {
+        return new Map(DD.flatMap((DD => {
+          var JD;
+          let {
+            name: FD,
+            value: kD
+          } = DD;
+          const sD = null === (JD = /^(["'`])(.*)\1$/.exec(kD)) || void 0 === JD ? void 0 : JD[2];
+          return void 0 === sD ? [] : [
+            [FD, sD]
+          ]
+        })))
+      }
+    },
+    9289: (DD, JD, FD) => {
+      FD.d(JD, {
+        e: () => sD,
+        g: () => kD,
+        k: () => UD,
+        o: () => xD,
+        r: () => dD
+      });
+      const kD = /\b(?:on[A-Z]\w*|tick)\b/g,
+        sD = /tick|loop|update/i;
 
-    function bO(OO) {
-      let {
-        platform: yO,
-        link: EO,
-        editable: kO,
-        userContext: LO,
-        onLinksUpdated: hO
-      } = OO;
-      const {
-        t: bO
-      } = (0, nO.B)(), DO = gO[yO];
-      if (!EO && !kO) return null;
+      function UD(DD) {
+        return DD.split(" > ")[0].trim()
+      }
 
-      function UO() {
-        var OO;
-        if (!LO || !hO) return;
-        QO.NotificationProvider.showInputPopup({
-          title: "homePage:profileSocialLinkEditTitle",
-          textOpts: {
-            title: {
-              platform: DO.name
-            }
-          },
-          prefixText: zO.s[yO],
-          placeholderText: "playBloxd",
-          initialValue: null !== (OO = null === EO || void 0 === EO ? void 0 : EO.handle) && void 0 !== OO ? OO : "",
-          maxLength: 30,
-          submitText: "general:save",
-          secondaryButtonText: EO ? "general:remove" : void 0
-        }).getResult().then((async OO => {
-          if ("notificationTornDown" !== OO && null !== OO) try {
-            "submit" === OO.type ? await HO.d.setSocialLink(LO, yO, OO.value) : await HO.d.clearSocialLink(LO, yO), hO()
-          } catch (EO) {
-            console.error("Failed to update social link", EO), QO.NotificationProvider.showAlertPopup({
-              title: EO.errorMessageForUser,
-              confirmText: "general:ok"
-            })
+      function xD(DD) {
+        return DD.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((DD => DD.split(">").map((DD => DD.trim()))))
+      }
+
+      function dD(DD) {
+        var JD;
+        const FD = DD.trim(),
+          kD = null === (JD = /^\((.*)\)$/.exec(FD)) || void 0 === JD ? void 0 : JD[1];
+        if (void 0 === kD) return FD;
+        let sD = 0;
+        for (const UD of kD)
+          if (sD += "(" === UD ? 1 : ")" === UD ? -1 : 0, sD < 0) return FD;
+        return kD.trim()
+      }
+    },
+    9274: (DD, JD, FD) => {
+      FD.d(JD, {
+        c: () => cD,
+        f: () => CD
+      });
+      var kD = FD(9217),
+        sD = FD(7627);
+      const UD = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        xD = /(<=|>=|<|>)\s*$/,
+        dD = /^\s*(<=|>=|<|>)(?![<>=])/,
+        uD = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        pD = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        zD = 50,
+        jD = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+
+      function tD(DD) {
+        return UD.test(DD.split(".").pop())
+      }
+
+      function eD(DD, JD, FD) {
+        let kD = 0,
+          sD = JD;
+        for (; sD >= 0 && sD < DD.length; sD += FD) {
+          const JD = DD[sD],
+            UD = 1 === FD ? ")]}" : "([{";
+          if ((1 === FD ? "([{" : ")]}").includes(JD)) kD++;
+          else if (UD.includes(JD)) {
+            if (0 === kD) break;
+            kD--
+          } else if (0 === kD) {
+            const kD = 1 === FD ? DD.slice(sD, sD + 2) : DD.slice(sD - 1, sD + 1),
+              UD = ">" === JD && "=" === DD[sD - 1];
+            if ("&&" === kD || "||" === kD || "?:,;".includes(JD) || "=" === JD && "<=" !== kD && ">=" !== kD || UD) break;
+            if ("!" === JD && -1 === FD && "=" !== DD[sD + 1]) return null
           }
-        }))
+        }
+        const UD = (1 === FD ? DD.slice(JD, sD) : DD.slice(sD + 1, JD + 1)).trim();
+        return "" === UD || UD.includes("\u2026") || 0 !== kD ? null : UD
       }
-      if (EO) {
-        const OO = `@${EO.handle}`;
-        return (0, tO.jsxs)(VO.b, {
-          as: "a",
-          level: 3,
-          interactive: !0,
-          className: "PlayerProfileSocialLink",
-          style: {
-            "--boxBackground": DO.color
+      const yD = {
+          bigger: "bigger = lasts longer",
+          smaller: "smaller = ends sooner"
+        },
+        hD = {
+          bigger: "bigger = waits longer",
+          smaller: "smaller = waits less"
+        },
+        rD = {
+          bigger: "bigger = happens more often",
+          smaller: "smaller = happens less often"
+        },
+        GD = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+
+      function BD(DD) {
+        return DD.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      }
+
+      function LD(DD) {
+        const JD = BD(DD);
+        return /^(?:cost|price)$/.test(JD.at(-1)) ? {
+          bigger: "bigger = costs more",
+          smaller: "smaller = costs less"
+        } : /^(?:need|needed|required)$/.test(JD[0]) || /^(?:needed|required)$/.test(JD.at(-1)) ? {
+          bigger: "bigger = players need more",
+          smaller: "smaller = players need less"
+        } : null
+      }
+      const SD = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const fD = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        nD = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+
+      function qD(DD, JD, FD) {
+        let kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          sD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          UD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          xD = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (JD.length > zD) return null;
+        if (kD) return {
+          hint: `a bigger ${DD} makes \`${JD}\` true later, so it lasts longer`,
+          ...yD
+        };
+        const dD = `a bigger ${DD} makes \`${JD}\` true ${FD?"more":"less"} often`,
+          uD = function(DD, JD, FD, kD) {
+            var sD, UD;
+            if (null === JD || ! function(DD) {
+                const JD = BD(DD);
+                return JD.includes("void") || JD.includes("height") || "y" === JD.at(-1) && JD.some((DD => nD.test(DD)))
+              }(DD) || !fD.test(JD)) return null;
+            const [xD, dD] = kD ? ["sooner", "later"] : ["later", "sooner"], uD = null !== FD && /^-?\d+(?:\.\d+)?$/.test(FD.trim()) ? Number(FD) : null, pD = null !== (sD = null === FD || void 0 === FD || null === (UD = FD.trim().split(".")[1]) || void 0 === UD ? void 0 : UD.length) && void 0 !== sD ? sD : 0, zD = DD => Number(((null !== uD && void 0 !== uD ? uD : 0) + DD).toFixed(pD)), jD = null === uD ? "" : ` (${zD(3)} ${xD} than ${uD}, ${zD(-3)} ${dD})`;
+            return {
+              bigger: `higher = players are caught ${xD}`,
+              smaller: `lower = players are caught ${dD}`,
+              example: jD
+            }
+          }(DD, sD, UD, FD !== xD);
+        var pD;
+        return null === uD ? FD && null !== sD && GD.test(sD) ? {
+          hint: dD,
+          ...rD
+        } : {
+          hint: dD,
+          ...null !== (pD = LD(DD)) && void 0 !== pD ? pD : {
+            bigger: null,
+            smaller: null
+          }
+        } : {
+          hint: `${dD}: ${uD.bigger}${uD.example}`,
+          bigger: uD.bigger,
+          smaller: uD.smaller
+        }
+      }
+
+      function ID(DD, JD) {
+        const FD = (0, kD.h)(DD);
+        if (function(DD, JD) {
+            const FD = new RegExp(`^\\s*${(0,kD.h)(DD)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...JD.matchAll(/\bsetTimeout\s*\(/g)].some((DD => {
+              const kD = function(DD, JD) {
+                let FD = 0,
+                  kD = null,
+                  sD = -1;
+                for (let UD = JD; UD < DD.length; UD++) {
+                  const JD = DD[UD];
+                  if (null !== kD) "\\" === JD ? UD++ : JD === kD && (kD = null);
+                  else if ('"' === JD || "'" === JD || "`" === JD) kD = JD;
+                  else if ("([{".includes(JD)) FD++;
+                  else if (")]}".includes(JD)) {
+                    if (0 === FD) return -1 === sD ? null : DD.slice(sD + 1, UD);
+                    FD--
+                  } else "," === JD && 0 === FD && (sD = UD)
+                }
+                return null
+              }(JD, DD.index + DD[0].length);
+              return null !== kD && FD.test(kD)
+            }))
+          }(DD, JD)) return {
+          hint: `a bigger ${DD} makes the wait before it runs longer`,
+          ...hD
+        };
+        const sD = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${FD}(?![\\w$])(?!\\s*[/-])`);
+        return tD(DD) && sD.test(JD) ? {
+          hint: `a bigger ${DD} makes it last longer`,
+          ...yD
+        } : null
+      }
+
+      function cD(DD, JD) {
+        var FD;
+        return null !== (FD = function(DD, JD, FD) {
+          const UD = `${(0,kD.h)(DD)}(?![\\w$])`,
+            zD = DD => (0, sD.g)(DD, new RegExp(UD), sD.q).length > 0;
+          for (const kD of (0, sD.g)(JD, new RegExp(UD, "g"), sD.q)) {
+            const UD = JD.slice(0, kD.index),
+              yD = JD.slice(kD.index + DD.length),
+              hD = (0, sD.g)(UD, xD, (0, sD.n)("<>=!"))[0];
+            if (void 0 !== hD && uD.test(yD)) {
+              const kD = hD[1],
+                sD = eD(JD, UD.length - hD[0].length - 1, -1);
+              if (null !== sD && !zD(sD)) {
+                const JD = kD.startsWith(">") && tD(DD) && jD.test(sD);
+                return qD(DD, `${sD} ${kD} ${DD}`, kD.startsWith("<"), JD, sD, FD, SD.test(yD))
+              }
+            }
+            const rD = dD.exec(yD);
+            if (null !== rD && pD.test(UD)) {
+              const sD = rD[1],
+                UD = eD(JD, kD.index + DD.length + rD[0].length, 1);
+              if (null !== UD && !zD(UD)) return qD(DD, `${DD} ${sD} ${UD}`, sD.startsWith(">"), !1, UD, FD, SD.test(yD))
+            }
+          }
+          return null
+        }(DD, JD, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== FD ? FD : ID(DD, JD)
+      }
+
+      function CD(DD, JD) {
+        var FD, kD;
+        return null !== (FD = null === (kD = cD(DD, JD, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === kD ? void 0 : kD.hint) && void 0 !== FD ? FD : null
+      }
+    },
+    9265: (DD, JD, FD) => {
+        FD.d(JD, {
+          B: () => ED,
+          D: () => hD,
+          F: () => rD,
+          G: () => gD,
+          H: () => BD,
+          e: () => yD,
+          i: () => zD,
+          j: () => HD,
+          k: () => MD,
+          o: () => uD,
+          p: () => bD,
+          q: () => iD,
+          t: () => nD,
+          x: () => wD
+        });
+        var kD = FD(9274),
+          sD = FD(9281),
+          UD = FD(9296);
+        const xD = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          dD = /[\u0000-\u001f\u007f-\u009f]/g;
+
+        function uD(DD, JD) {
+          const FD = DD.replace(xD, "").replace(dD, " ").replace(/\s+/g, " ").trim();
+          return FD.length > JD ? `${pD(FD,JD-1).trimEnd()}\u2026` : FD
+        }
+
+        function pD(DD, JD) {
+          const FD = DD.charCodeAt(JD - 1);
+          return DD.slice(0, FD >= 55296 && FD <= 56319 ? JD - 1 : JD)
+        }
+
+        function zD(DD, JD) {
+          return DD.length <= JD ? DD : `${pD(DD,Math.max(0,JD-1))}\u2026`
+        }
+        const jD = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          tD = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          eD = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+
+        function yD(DD) {
+          var JD, FD, kD, sD;
+          const UD = uD(DD, 1 / 0);
+          if ("" === UD) return "empty";
+          const xD = null !== (JD = null === (FD = UD.match(jD)) || void 0 === FD ? void 0 : FD.length) && void 0 !== JD ? JD : 0,
+            dD = null !== (kD = null === (sD = UD.match(eD)) || void 0 === sD ? void 0 : sD.length) && void 0 !== kD ? kD : 0;
+          return xD > 0 && (tD.test(UD) ? xD >= dD : xD >= 2 && xD > dD) ? "updateNotes" : "description"
+        }
+
+        function hD(DD) {
+          return `game-text-${DD}`
+        }
+
+        function rD() {
+          return Array.from({
+            length: 6
+          }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
+        }
+        const GD = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+
+        function BD(DD, JD) {
+          let FD = JD;
+          for (let kD = ""; FD !== kD;) kD = FD, FD = FD.replace(GD, "");
+          return `<${DD}>\n${FD}\n</${DD}>`
+        }
+        const LD = {
+            sources: .08,
+            events: .38,
+            codeOnlyEvents: .08,
+            callbacks: .15,
+            playerText: .17,
+            constants: .1,
+            notes: .04
           },
-          href: EO.profileUrl,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: [(0, tO.jsxs)("div", {
-            className: "PlayerProfileSocialLinkMain",
-            children: [(0, tO.jsx)(wO, {
-              platform: yO
-            }), (0, tO.jsx)("span", {
-              className: "PlayerProfileSocialLinkText",
-              children: (0, tO.jsx)("span", {
-                className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: OO
-              })
-            })]
-          }), kO && (0, tO.jsx)(VO.b, {
-            as: "button",
-            level: 3,
-            type: "button",
-            className: "PlayerProfileSocialLinkEditButton",
-            ...(0, BO.gb)({
-              stopPropagation: !0
-            }),
-            onClick: OO => {
-              OO.stopPropagation(), OO.preventDefault(), UO()
-            },
-            children: (0, tO.jsx)(dO.c, {
-              name: "pen-to-square"
-            })
-          }), !kO && (0, tO.jsx)("span", {
-            className: "PlayerProfileSocialLinkArrow",
-            children: (0, tO.jsx)(dO.c, {
-              name: "arrow-up-right-from-square"
-            })
-          })]
-        })
-      }
-      return (0, tO.jsxs)(VO.b, {
-        as: "button",
-        level: 3,
-        interactive: !0,
-        type: "button",
-        className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
-        style: {
-          "--boxBackground": DO.color
-        },
-        ...(0, BO.gb)(),
-        onClick: () => {
-          UO()
-        },
-        children: [(0, tO.jsx)(wO, {
-          platform: yO
-        }), (0, tO.jsxs)("span", {
-          className: "PlayerProfileSocialLinkText",
-          children: [(0, tO.jsx)("span", {
-            className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: DO.name
-          }), (0, tO.jsx)("span", {
-            className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: bO("homePage:profileSocialLinkAdd")
-          })]
-        }), (0, tO.jsx)(VO.b, {
-          as: "span",
-          level: 3,
-          className: "PlayerProfileSocialLinkEditButton",
-          children: (0, tO.jsx)(dO.c, {
-            name: "pen-to-square"
-          })
-        })]
-      })
-    }
+          SD = .15,
+          fD = 100,
+          nD = "Messages my game sends";
 
-    function DO(OO) {
-      let {
-        socialLinks: yO,
-        editable: EO = !1,
-        userContext: kO,
-        onLinksUpdated: LO
-      } = OO;
-      if (!EO && 0 === yO.length) return null;
-      const nO = new Map(yO.map((OO => [OO.platform, OO]))),
-        dO = EO ? zO.q : yO.map((OO => OO.platform));
-      return (0, tO.jsx)("div", {
-        className: "PlayerProfileSocialLinks",
-        children: (0, tO.jsx)("div", {
-          className: "PlayerProfileSocialLinksList",
-          children: dO.map((OO => (0, tO.jsx)(bO, {
-            platform: OO,
-            link: nO.get(OO),
-            editable: EO,
-            userContext: kO,
-            onLinksUpdated: LO
-          }, OO)))
-        })
-      })
-    }
-  },
-  40989: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => LO,
-      f: () => zO
-    });
-    var kO = EO(58);
-    class LO {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(OO) {
-        if (OO !== this.value) {
-          this.value = OO;
-          for (const OO of this.listeners) OO()
-        }
-      }
-      claim(OO) {
-        return this.set(OO), () => {
-          this.value === OO && this.set(null)
-        }
-      }
-      get() {
-        return this.value
-      }
-      subscribe(OO) {
-        return this.listeners.add(OO), () => {
-          this.listeners.delete(OO)
-        }
-      }
-    }
+        function qD(DD) {
+          return DD.map((DD => {
+                let {
+                  text: JD,
+                  where: FD,
+                  line: kD
+                } = DD;
+                return void 0 === kD ? `- ${FD}: ${JSON.stringify(zD(JD,fD))}` : `- ${FD}, current line ${sD=kD,sD.includes("`")?`\`\` ${sD} \`\``: `\`${sD}\``
+              }
+              `;var sD}))}const ID=/[<>*/%+]|-\s*[\w(]|[!=]==?/,cD=.2;function CD(DD){return DD>=1e3?Math.round(DD/100)/10+"k":String(DD)}function ZD(DD,JD){return DD.length>JD?`
+              $ {
+                pD(DD, JD - 2)
+              }
+              \u2026.
+              `:DD}function VD(DD,JD,FD){const kD=[];let sD=0;for(const[UD,xD]of DD.entries()){const dD=DD.length-UD-1,uD=dD>0?FD(dD).length+1:0;if(sD+xD.length+1+uD>JD){const sD=DD.length-UD;return 0===kD.length&&FD(sD).length>JD?[]:[...kD,FD(sD)]}kD.push(xD),sD+=xD.length+1}return kD}const bD=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),TD=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],iD=Object.fromEntries(TD.map((DD=>{let{callback:JD,params:FD}=DD;return[JD,FD]}))),mD=2;function KD(DD,JD){const FD=[];for(const kD of(null!==JD&&void 0!==JD?JD:[]).slice(0,mD)){if(null===kD)break;FD.push(kD)}return 0===FD.length?DD:`
+              $ {
+                DD
+              }($ {
+                FD.join(", ")
+              })`}function ED(DD,JD){let FD=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const kD=new Map(DD.callbacks.map((DD=>{let{name:JD,params:FD}=DD;return[JD,FD]}))),sD=[...JD,...kD.keys()].join(" "),UD=TD.filter((DD=>{let{callback:JD,pattern:UD,isOnlyDefined:xD}=DD;return(!FD||"tick"!==JD)&&(kD.has(JD)||!0!==xD&&(void 0===UD||UD.test(sD)))})),xD=MD(DD),dD=UD.map((DD=>{let{callback:JD,action:FD,params:sD}=DD;const UD=kD.has(JD),dD=kD.get(JD),uD=KD(JD,UD?dD:sD),pD=UD&&0===(null===dD||void 0===dD?void 0:dD.length)&&sD.length>0?`, add its parameter$ {
+                1 === sD.length ? "" : "s"
+              }
+              $ {
+                sD.join(", ")
+              }
+              `:"";return`
+              $ {
+                uD
+              }($ {
+                  FD
+                }
+                $ {
+                  UD || xD ? "" : ", not in my code yet"
+                }
+                $ {
+                  pD
+                })`})),uD=FD?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+              Code goes in the callback
+              for what it does, naming its parameters as here: $ {
+                dD.join(", ")
+              }.$ {
+                uD
+              }
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const YD=/past \d+k characters|don'
+              t parse / ;
 
-    function zO(OO) {
-      const [yO, EO] = (0, kO.useState)((() => OO.get()));
-      return (0, kO.useEffect)((() => (EO(OO.get()), OO.subscribe((() => {
-        EO(OO.get())
-      })))), [OO]), yO
-    }
-  },
-  9043: () => {},
-  9052: OO => {
-    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
-  }
-};
-Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+              function MD(DD) {
+                return DD.omitted.some((DD => YD.test(DD)))
+              }
+              const ND = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), aD = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, RD = /snapshot|balance|heartbeat|periodic|autosave/i;
+
+              function HD(DD, JD, FD) {
+                var kD;
+                const sD = (null !== (kD = null === FD || void 0 === FD ? void 0 : FD.events) && void 0 !== kD ? kD : []).filter((JD => JD.isLiteralType && JD.eventType.toLowerCase() === DD.toLowerCase()));
+                return sD.length > 0 && sD.every((DD => {
+                  let {
+                    where: JD,
+                    guard: FD
+                  } = DD;
+                  const kD = JD.split(" > ")[0];
+                  return ND.has(kD) || "tick" === JD && (null === FD || aD.test(FD))
+                })) ? "timed" : RD.test(DD) || RD.test(JD) ? "named" : null
+              }
+
+              function oD(DD) {
+                return `fires when: ${DD.where}${null===DD.guard?"":` if ${DD.guard}`}`
+              }
+
+              function gD(DD, JD, FD) {
+                var sD;
+                let xD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JD.length;
+                const dD = DD => Math.floor(FD * LD[DD]),
+                  uD = [],
+                  pD = DD.sources.map((DD => `${DD.name} (${CD(DD.chars)} characters)`)),
+                  jD = `Code: ${CD(DD.totalChars)} characters, ${DD.codeBlockCount} code block${1===DD.codeBlockCount?"":"s"}, ${DD.style}. Largest: ${pD.join(", ")}.`;
+                uD.push(ZD(jD, dD("sources")));
+                const tD = new Map;
+                for (const kD of DD.events) {
+                  var eD;
+                  const DD = kD.isLiteralType ? kD.eventType : `(${kD.eventType})`;
+                  tD.set(DD, [...null !== (eD = tD.get(DD)) && void 0 !== eD ? eD : [], kD])
+                }
+                const yD = new Map([...tD].map((DD => {
+                    let [JD, FD] = DD;
+                    return [JD.toLowerCase(), {
+                      eventType: JD,
+                      events: FD
+                    }]
+                  }))),
+                  hD = new Set;
+                let rD = !1;
+                const GD = DD => {
+                    const JD = tD.has(DD) ? {
+                      eventType: DD,
+                      events: tD.get(DD)
+                    } : yD.get(DD.toLowerCase());
+                    return void 0 === JD ? rD = !0 : hD.add(JD.eventType), JD
+                  },
+                  BD = JD.slice(0, xD).map((DD => {
+                    let {
+                      eventType: JD
+                    } = DD;
+                    const FD = GD(JD);
+                    return void 0 === FD ? `- ${JD}: not in the current code` : `- ${JD}: ${function(DD){const JD=DD.map(oD),FD=[...new Set(DD.flatMap((DD=>null===DD.numberExpression?[]:[DD.numberExpression])))],kD=[...new Set(DD.flatMap((DD=>null===DD.valueExpression?[]:[DD.valueExpression])))];return[...JD,...kD.length>0?[`value = ${kD.join(" or ")}`]:[],...FD.length>0?[`number = ${FD.join(" or ")}`]:[],...DD.some((DD=>!DD.hasPosition))?[]:["with a position"]].join("; ")}(FD.events)}`
+                  }));
+                for (const {
+                    eventType: kD
+                  }
+                  of JD.slice(xD)) GD(kD);
+                BD.length > 0 && uD.push("Events in my data, and where my code sends them:", ...VD(BD, dD("events"), (DD => `- and ${DD} more`)));
+                const TD = [...tD.keys()].filter((DD => !hD.has(DD) && (!rD || tD.get(DD).some((DD => DD.isLiteralType)))));
+                if (TD.length > 0) {
+                  const DD = `Events my code already sends that my data doesn't show yet, so they are built already: ${TD.join(", ")}.`;
+                  uD.push(ZD(DD, dD("codeOnlyEvents")))
+                }
+                if (DD.analyticsHelpers.length > 0 && uD.push(`My code sends events through its own function${1===DD.analyticsHelpers.length?"":"s"} ${DD.analyticsHelpers.join(", ")}.`), uD.push(DD.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), DD.callbacks.length > 0) {
+                  const JD = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${DD.callbacks.map((DD=>{const JD=[bD.get(DD.name),DD.chars>0?`${CD(DD.chars)} characters`:void 0].filter((DD=>void 0!==DD)),FD=KD(DD.name,DD.params);return JD.length>0?`${FD} (${JD.join(", ")})`:FD})).join(", ")}.`;
+                  uD.push(ZD(JD, dD("callbacks")))
+                } else uD.push("My code defines no game callbacks.");
+                const iD = null !== (sD = DD.messages) && void 0 !== sD ? sD : [];
+                let mD = dD("playerText");
+                if (iD.length > 0) {
+                  const DD = [`${nD} players, with where and its current line if known:`, ...VD(qD(iD), Math.floor(FD * SD), (DD => `- and ${DD} more`))];
+                  uD.push(...DD), mD -= DD.join("\n").length + 1
+                }
+                const ED = iD.map((DD => {
+                    let {
+                      text: JD
+                    } = DD;
+                    return JD.toLowerCase()
+                  })),
+                  YD = DD.playerText.filter((DD => {
+                    const JD = DD.toLowerCase().trim();
+                    return !ED.some((DD => DD.includes(JD)))
+                  })).map((DD => `- ${JSON.stringify(zD(DD,fD))}`)),
+                  MD = iD.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                YD.length > 0 && mD > MD.length && uD.push(MD, ...VD(YD, mD, (DD => `- and ${DD} more`)));
+                const ND = 0 === DD.omitted.length ? null : ZD(`Left out of this summary of my code: ${DD.omitted.join("; ")}.`, dD("notes")),
+                  aD = FD - uD.join("\n").length - 1 - (null === ND ? 0 : ND.length + 1);
+                return uD.push(... function(DD, JD) {
+                  let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JD;
+                  const sD = DD.map((DD => {
+                      let {
+                        name: JD,
+                        value: FD,
+                        declaredWith: kD
+                      } = DD;
+                      const sD = (0, UD.e)(JD);
+                      return null !== sD ? `${sD.object} { ${sD.key}: ${FD} }` : `${void 0===kD?"":`${kD} `}${JD} = ${FD}`
+                    })),
+                    xD = DD.map((DD => void 0 === DD.usedIn ? null : (0, kD.f)(DD.name, DD.usedIn, DD.value))),
+                    dD = JD => null !== xD[JD] ? 2 : Number(ID.test(DD[JD].usedIn)),
+                    uD = DD.map(((DD, JD) => ({
+                      index: JD,
+                      usedIn: DD.usedIn
+                    }))).filter((DD => {
+                      let {
+                        usedIn: JD
+                      } = DD;
+                      return void 0 !== JD
+                    })).sort(((DD, JD) => dD(DD.index) - dD(JD.index) || JD.index - DD.index)),
+                    pD = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let kD = 0; kD < uD.length; kD++) {
+                    const FD = new Set(uD.slice(0, kD).map((DD => {
+                        let {
+                          index: JD
+                        } = DD;
+                        return JD
+                      }))),
+                      UD = DD.map(((DD, JD) => {
+                        if (void 0 === DD.usedIn || FD.has(JD)) return `- ${sD[JD]}`;
+                        const kD = xD[JD];
+                        return null === kD ? `- ${sD[JD]}, used in: ${DD.usedIn}` : `- ${sD[JD]}, used in: ${DD.usedIn.replace(/;$/,"")}. So ${kD}`
+                      }));
+                    if ([pD, ...UD].join("\n").length <= JD) return [pD, ...UD]
+                  }
+                  const zD = VD(sD, Math.min(JD, FD) - 40, (DD => `and ${DD} more`));
+                  return 0 === zD.length ? [] : [`Constants my code is tuned by: ${PD(zD).join("; ")}.`]
+                }(DD.constants, Math.max(dD("constants"), Math.min(aD, Math.floor(FD * cD))), dD("constants"))), null !== ND && uD.push(ND), uD
+              }
+              const vD = /^(.+?) \{ (.*) \}$/;
+
+              function PD(DD) {
+                const JD = [];
+                let FD = null;
+                for (const sD of DD) {
+                  var kD;
+                  const DD = vD.exec(sD);
+                  null === DD || (null === (kD = FD) || void 0 === kD ? void 0 : kD.object) !== DD[1] ? (FD = null === DD ? null : {
+                    object: DD[1],
+                    properties: [DD[2]]
+                  }, JD.push(sD)) : (FD.properties.push(DD[2]), JD[JD.length - 1] = `${FD.object} { ${FD.properties.join(", ")} }`)
+                }
+                return JD
+              }
+              const lD = 8, OD = 4, QD = 4, XD = 60;
+
+              function wD(DD, JD) {
+                var FD, kD, UD;
+                const xD = [],
+                  dD = JD.slice(0, lD).map((DD => {
+                    let {
+                      eventType: JD,
+                      values: FD
+                    } = DD;
+                    const kD = (null !== FD && void 0 !== FD ? FD : []).filter((DD => "" !== DD)),
+                      sD = kD.slice(0, OD).join(", ");
+                    return 0 === kD.length ? JD : `${JD} (${sD}${kD.length>OD?", \u2026":""})`
+                  })),
+                  uD = new Set(JD.map((DD => {
+                    let {
+                      eventType: JD
+                    } = DD;
+                    return JD.toLowerCase()
+                  }))),
+                  pD = (null !== (FD = null === DD || void 0 === DD ? void 0 : DD.events) && void 0 !== FD ? FD : []).filter((DD => DD.isLiteralType && !uD.has(DD.eventType.toLowerCase()))).map((DD => DD.eventType)),
+                  jD = [...dD, ...new Set(pD)].slice(0, lD + 2);
+                jD.length > 0 && xD.push(`- Logs these custom events: ${jD.join(", ")}.`);
+                const tD = (0, sD.D)(DD);
+                if (null !== tD && xD.push(`- When a player joins (onPlayerJoin), my code already ${tD}.`), null !== DD && 0 === (null !== (kD = null === (UD = DD.messages) || void 0 === UD ? void 0 : UD.length) && void 0 !== kD ? kD : 0)) {
+                  const JD = DD.playerText.slice(0, QD).map((DD => JSON.stringify(zD(DD, XD))));
+                  JD.length > 0 && xD.push(`- Already shows players messages like ${JD.join(", ")}: an idea can change one, rather than add it again.`)
+                }
+                return xD
+              }
+            }, 9296: (DD, JD, FD) => {
+              FD.d(JD, {
+                b: () => uD,
+                c: () => nD,
+                d: () => rD,
+                e: () => dD,
+                g: () => sD,
+                j: () => xD,
+                l: () => eD,
+                m: () => zD,
+                n: () => tD,
+                o: () => pD
+              });
+              const kD = [{
+                  call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
+                  does: "chat to one player"
+                }, {
+                  call: 'api.broadcastMessage("Text", { color: "gold" })',
+                  does: "chat to all"
+                }, {
+                  call: 'api.sendFlyingMiddleMessage(playerId, ["Text"], 100)',
+                  does: "big text on screen"
+                }, {
+                  call: 'api.giveItem(playerId, "Item Name", 1)',
+                  does: "an item my code or data names, by its Bloxd name"
+                }, {
+                  call: "api.setPosition(playerId, x, y, z)",
+                  does: "teleport"
+                }, {
+                  call: 'api.applyEffect(playerId, "Speed", 10000, { inbuiltLevel: 1 })',
+                  does: '10 s of "Speed", "Jump Boost" or "Health Regen"'
+                }, {
+                  call: "api.setHealth(playerId, 100)",
+                  does: "health"
+                }, {
+                  call: 'api.setClientOption(playerId, "speedMultiplier", 1.5)',
+                  does: "walk speed"
+                }, {
+                  call: "api.getPlayerIds()",
+                  does: "all players, for tick"
+                }],
+                sD = new Set(kD.map((DD => {
+                  let {
+                    call: JD
+                  } = DD;
+                  return /^api\.(\w+)/.exec(JD)[1]
+                }))),
+                UD = "Game API calls";
+
+              function xD() {
+                return [`${UD}, the only ones your code may use (playerId: the player, as my callback names it):`, ...kD.map((DD => {
+                  let {
+                    call: JD,
+                    does: FD
+                  } = DD;
+                  return `- \`${JD}\`: ${FD}`
+                }))]
+              }
+
+              function dD(DD) {
+                const JD = DD.lastIndexOf(".");
+                return -1 === JD ? null : {
+                  object: DD.slice(0, JD),
+                  key: DD.slice(JD + 1)
+                }
+              }
+
+              function uD(DD) {
+                const JD = new Map;
+                for (const {
+                    name: UD
+                  }
+                  of DD) {
+                  var FD, kD, sD;
+                  const DD = null !== (FD = null === (kD = dD(UD)) || void 0 === kD ? void 0 : kD.key) && void 0 !== FD ? FD : UD;
+                  JD.set(DD, (null !== (sD = JD.get(DD)) && void 0 !== sD ? sD : 0) + 1)
+                }
+                return JD
+              }
+
+              function pD(DD, JD) {
+                var FD;
+                const kD = null === (FD = dD(DD)) || void 0 === FD ? void 0 : FD.key;
+                return void 0 !== kD && 1 === JD.get(kD) ? kD : null
+              }
+
+              function zD(DD) {
+                const JD = DD.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(JD) ? Number(JD.replace(/_/g, "")) : null
+              }
+
+              function jD(DD) {
+                const {
+                  name: JD,
+                  value: FD,
+                  declaredWith: kD,
+                  isOwnLine: sD
+                } = DD;
+                if (void 0 === kD || !0 !== sD || FD.includes("\u2026") || /^["'`]/.test(FD)) return null;
+                const UD = dD(JD);
+                return null === UD ? `${kD} ${JD} = ${FD}` : `${UD.key}: ${FD},`
+              }
+
+              function tD(DD) {
+                return null === DD || void 0 === DD ? null : new Map(DD.constants.flatMap((DD => {
+                  const JD = jD(DD);
+                  return null === JD ? [] : [
+                    [DD.name, JD]
+                  ]
+                })))
+              }
+
+              function eD(DD) {
+                const JD = jD(DD);
+                if (null === JD) return null;
+                const FD = dD(DD.name);
+                return `current line \`${JD}\`${null===FD?"":` inside \`${FD.object}\``}`
+              }
+              const yD = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                hD = 200;
+
+              function rD(DD) {
+                const JD = DD.length > hD ? null : yD.exec(DD.trim());
+                return null === JD ? null : {
+                  path: JD[2],
+                  value: JD[3].trim()
+                }
+              }
+              const GD = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                BD = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                LD = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                SD = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                fD = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+
+              function nD(DD, JD, FD, kD) {
+                var sD, UD, xD;
+                let uD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const pD = DD.split("\n").filter((DD => "" !== DD.trim())),
+                  zD = 1 === pD.length ? pD[0].trim() : "",
+                  jD = zD.length > hD ? null : yD.exec(zD);
+                if (null === jD) return {
+                  code: DD,
+                  where: JD
+                };
+                const [, tD, eD, rD] = jD, nD = dD(eD), ID = null !== (sD = null === nD || void 0 === nD ? void 0 : nD.key) && void 0 !== sD ? sD : eD, cD = `${ID}: ${rD.trim()},`, CD = null === JD || null === (UD = LD.exec(JD)) || void 0 === UD ? void 0 : UD[1];
+                if (null !== nD && void 0 !== CD && !qD(CD, nD.object)) return {
+                  code: DD,
+                  where: JD
+                };
+                if (null !== JD && (null === (xD = GD.exec(JD)) || void 0 === xD ? void 0 : xD[1]) === ID) return {
+                  code: cD,
+                  where: JD
+                };
+                const ZD = null === JD ? null : BD.exec(JD);
+                if (null === nD && void 0 === tD && (null === ZD || void 0 === ZD ? void 0 : ZD[2]) === eD) return {
+                  code: `${ZD[1]} ${eD} = ${rD.trim()}`,
+                  where: JD
+                };
+                if (null === nD || !0 !== (null === FD || void 0 === FD ? void 0 : FD.has(eD))) return {
+                  code: DD,
+                  where: JD
+                };
+                if (!(null === JD || /\breplace the line\b/i.test(JD) || [...JD.matchAll(fD)].some((DD => {
+                    let [JD] = DD;
+                    return qD(JD, nD.object)
+                  })))) return {
+                  code: DD,
+                  where: JD
+                };
+                const VD = null === uD || void 0 === uD ? void 0 : uD.get(eD),
+                  bD = null === JD ? null : SD.exec(JD),
+                  TD = void 0 !== VD && VD.startsWith(`${ID}:`) ? VD : null !== bD && bD[1] === eD ? `${ID}: ${bD[2].trim()},` : null;
+                return null !== TD ? {
+                  code: cD,
+                  where: `${kD("Replace the line")} \`${TD}\` ${kD("inside")} \`${nD.object}\``
+                } : {
+                  code: cD,
+                  where: void 0 === CD ? `${kD("Replace the line starting")} \`${ID}:\` ${kD("inside")} \`${nD.object}\`` : JD
+                }
+              }
+
+              function qD(DD, JD) {
+                return DD === JD || JD.startsWith(`${DD}.`)
+              }
+            }, 9217: (DD, JD, FD) => {
+              FD.d(JD, {
+                A: () => nD,
+                C: () => rD,
+                F: () => LD,
+                J: () => fD,
+                N: () => BD,
+                O: () => jD,
+                R: () => pD,
+                S: () => eD,
+                e: () => yD,
+                g: () => dD,
+                h: () => xD,
+                j: () => hD,
+                m: () => tD,
+                p: () => zD,
+                t: () => UD,
+                u: () => sD,
+                y: () => SD
+              });
+              var kD = FD(7627);
+              const sD = 2e3,
+                UD = 2e4;
+
+              function xD(DD) {
+                return DD.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              }
+
+              function dD(DD) {
+                return DD.replace(/\$/g, "\\$")
+              }
+              const uD = /[.!?](?=\s|\*|_|$)|\n|$/g;
+
+              function pD(DD, JD) {
+                uD.lastIndex = JD;
+                const FD = uD.exec(DD);
+                return FD.index + FD[0].length
+              }
+
+              function zD(DD) {
+                return (0, kD.z)(DD, /\s+/g, (0, kD.w)(".!?")).flatMap((DD => DD.split("\n")))
+              }
+
+              function jD(DD, JD) {
+                let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JD;
+                const kD = [...DD.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((DD => DD.index)),
+                  sD = kD.filter((DD => DD < JD)),
+                  UD = kD.find((DD => DD >= FD));
+                return [0 === sD.length ? 0 : sD.at(-1) + 1, void 0 === UD ? DD.length : UD + 1]
+              }
+
+              function tD(DD, JD) {
+                const FD = DD.charCodeAt(JD - 1);
+                return DD.slice(0, JD > 0 && JD < DD.length && FD >= 55296 && FD <= 56319 ? JD - 1 : JD)
+              }
+
+              function eD(DD, JD) {
+                return `${JD}${DD.replace(/\\/g,"\\\\").split(JD).join(`\\${JD}`)}${JD}`
+              }
+
+              function yD(DD) {
+                return DD.charAt(0).toUpperCase() + DD.slice(1)
+              }
+
+              function hD(DD) {
+                return Math.round(DD).toLocaleString("en-US")
+              }
+
+              function rD(DD) {
+                return DD.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((DD => "" !== DD))
+              }
+              const GD = 3;
+
+              function BD(DD, JD) {
+                return rD(DD).filter((DD => DD.length >= GD && !/\d/.test(DD))).map((DD => `${DD} ${JD}`))
+              }
+
+              function LD(DD) {
+                return DD.split(/[\s:_]+/).filter((DD => "" !== DD)).map(xD).join("[`:_\\s]+")
+              }
+
+              function SD(DD) {
+                return rD(DD.split(".").pop())
+              }
+
+              function fD(DD) {
+                return DD.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function nD(DD) {
+                let JD = null;
+                return () => {
+                  const FD = JD ??= DD();
+                  return FD.catch((() => {
+                    JD === FD && (JD = null)
+                  })), FD
+                }
+              }
+            }
+          };
+          Object.freeze(modules);
+          for (const DD in modules) Object.freeze(modules[DD]);

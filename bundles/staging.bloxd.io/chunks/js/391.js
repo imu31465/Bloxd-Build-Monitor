@@ -1,69 +1,77 @@
 export const id = 391;
 export const ids = [391];
 export const modules = {
-  65111: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      installImageBitmapTextureLoader: () => HO
+  56234: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => xD
     });
-    var kO = EO(42102),
-      LO = EO(42300);
-    (0, LO.u)();
-    var zO = EO(5745);
-
-    function nO(OO, yO) {
-      if ("string" === typeof OO) {
-        const EO = (0, zO.l)(OO);
-        return EO ? new Blob([(0, zO.e)(EO.base64)], {
-          type: EO.mimeType || yO
-        }) : null
-      }
-      return OO instanceof Blob ? OO : new Blob([OO], {
-        type: yO
-      })
+    var kD = FD(43135);
+    const sD = "clipPlaneFragment",
+      UD = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
+    const xD = {
+      name: sD,
+      shader: UD
     }
-    const dO = function(OO, yO, EO, kO) {
-      let zO, dO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        BO = arguments.length > 5 ? arguments[5] : void 0,
-        HO = arguments.length > 6 ? arguments[6] : void 0;
-      try {
-        zO = nO(OO, dO)
-      } catch {
-        zO = null
-      }
-      return zO ? (createImageBitmap(zO, {
-        premultiplyAlpha: "none",
-        colorSpaceConversion: "none",
-        ...BO
-      }).then((OO => {
-        yO(OO)
-      }), (() => {
-        (0, LO.r)(OO, yO, EO, kO, dO, BO, HO)
-      })), null) : (0, LO.r)(OO, yO, EO, kO, dO, BO, HO)
-    };
-    let BO = "idle";
-
-    function HO() {
-      "idle" === BO && "function" === typeof createImageBitmap && (BO = "pending", async function() {
-        const OO = document.createElement("canvas");
-        OO.width = 1, OO.height = 2;
-        const yO = OO.getContext("2d");
-        if (!yO) throw new Error("2d context unavailable");
-        yO.fillStyle = "#f00", yO.fillRect(0, 0, 1, 1), yO.fillStyle = "#0f0", yO.fillRect(0, 1, 1, 1);
-        const EO = nO(OO.toDataURL(), "");
-        if (!EO) throw new Error("toDataURL did not produce a base64 data URL");
-        const kO = await createImageBitmap(EO, {
-          premultiplyAlpha: "none",
-          colorSpaceConversion: "none",
-          imageOrientation: "flipY"
-        });
-        yO.drawImage(kO, 0, 0);
-        const LO = yO.getImageData(0, 0, 1, 1).data;
-        return LO[1] > LO[0]
-      }().catch((() => (BO = "idle", !1))).then((OO => {
-        "pending" === BO && (BO = "concluded"), OO && (kO.d.loadImage = dO)
-      })))
+  },
+  56222: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => xD
+    });
+    var kD = FD(43135);
+    const sD = "clipPlaneFragmentDeclaration",
+      UD = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
+    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
+    const xD = {
+      name: sD,
+      shader: UD
+    }
+  },
+  56249: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => xD
+    });
+    var kD = FD(43135);
+    const sD = "fogFragment",
+      UD = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
+    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
+    const xD = {
+      name: sD,
+      shader: UD
+    }
+  },
+  56226: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => xD
+    });
+    var kD = FD(43135);
+    const sD = "fogFragmentDeclaration",
+      UD = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
+    const xD = {
+      name: sD,
+      shader: UD
+    }
+  },
+  56444: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      colorPixelShader: () => jD
+    });
+    var kD = FD(43135),
+      sD = FD(56222),
+      UD = FD(56226),
+      xD = FD(56234),
+      dD = FD(56249);
+    const uD = "colorPixelShader",
+      pD = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vec4 vColor;\n#else\nuniform vec4 color;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\ngl_FragColor=vColor;\n#else\ngl_FragColor=color;\n#endif\n#include<fogFragment>(color,gl_FragColor)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    kD.b.ShadersStore[uD] || (kD.b.ShadersStore[uD] = pD);
+    const zD = [sD.b, UD.e, xD.b, dD.d];
+    for (const tD of zD) kD.b.IncludesShadersStore[tD.name] || (kD.b.IncludesShadersStore[tD.name] = tD.shader);
+    const jD = {
+      name: uD,
+      shader: pD
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

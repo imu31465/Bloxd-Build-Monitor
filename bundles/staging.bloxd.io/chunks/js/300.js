@@ -1,872 +1,400 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  42872: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => kO,
-      f: () => LO
+  39102: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => iD,
+      h: () => TD,
+      i: () => bD
     });
-    const kO = "The world isn't loaded, so no blocks can be seen.",
-      LO = "The world isn't loaded, so nothing in it can be seen."
-  },
-  42811: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => wO,
-      e: () => RO,
-      g: () => UO,
-      k: () => bO
-    });
-    var kO = EO(24),
-      LO = EO(42816),
-      zO = EO(40807),
-      nO = EO(42822),
-      dO = EO(42804),
-      BO = EO(42824),
-      HO = EO(42847);
-
-    function QO(OO) {
-      var yO, EO;
-      const kO = (0, zO.i)();
-      return kO ? null === (yO = (0, LO.c)(kO.api, OO[0], OO[1], OO[2])) || void 0 === yO || null === (EO = yO.persisted) || void 0 === EO ? void 0 : EO.shared : void 0
-    }
-
-    function hO(OO) {
-      return `${OO[0]},${OO[1]},${OO[2]}`
-    }
-    const VO = new Map;
-    let tO = null,
-      gO = 0;
-
-    function wO() {
-      return gO
-    }
-
-    function bO(OO) {
-      const yO = null !== tO && tO.key === hO(OO.pos) ? tO.type : null;
-      if (null === yO) return OO;
-      let EO = null;
-      if ("Iron" === yO) {
-        const {
-          cachedPasskey: yO,
-          ...kO
-        } = DO(OO.pos);
-        EO = {
-          NB: null !== yO && void 0 !== yO ? yO : [0, 0, 0, 0],
-          ...kO
-        }
-      }
-      return {
-        ...OO,
-        type: yO,
-        ironChest: EO
-      }
-    }
-
-    function DO(OO) {
-      const yO = QO(OO),
-        EO = null === yO || void 0 === yO ? void 0 : yO.ownerDbId,
-        kO = function(OO) {
-          var yO;
-          let EO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QO(OO);
-          const kO = hO(OO),
-            LO = VO.get(kO);
-          return LO ? LO.lastOpened < (null !== (yO = null === EO || void 0 === EO ? void 0 : EO.passkeyLastUpdated) && void 0 !== yO ? yO : 0) ? (VO.delete(kO), null) : [...LO.NB] : null
-        }(OO, yO);
-      return void 0 === EO ? {
-        cachedPasskey: kO
-      } : {
-        ownerDbId: EO,
-        cachedPasskey: kO
-      }
-    }(0, HO.j)(nO.c, (OO => {
-      const yO = (0, BO.f)(nO.c, OO);
-      if (!(0, BO.e)(yO) || yO.FE) return;
-      if (gO++, !yO.DE || null === yO.KE) return void(tO = null);
-      const EO = hO(yO.KE);
-      tO = {
-        key: EO,
-        type: yO.RE
-      }, null !== yO.cE && VO.set(EO, {
-        NB: [...yO.cE],
-        lastOpened: Date.now()
-      })
-    })), (0, HO.g)((() => {
-      VO.clear(), tO = null, gO++
-    })), (0, HO.i)((() => {
-      kO.l.Bh("gameConnectionResumed"), null !== tO && (tO = null, gO++, kO.l.Bh("chestToggleFromServer", !1, !0))
-    }));
-    const UO = {
-        boardEditRequested: {
-          watch: OO => (0, kO.n)("EditBoard", (yO => {
-            let {
-              pos: EO
-            } = yO;
-            if (null === EO) return void OO(null);
-            const kO = (0, zO.i)(),
-              LO = (0, zO.p)();
-            kO && LO && OO(LO.readBoardToEdit(kO.api, kO.chunks, EO))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: OO => (0, kO.n)("OpenIronChest", (yO => {
-            let {
-              pos: EO
-            } = yO;
-            OO(function(OO) {
-              return {
-                pos: OO,
-                ...DO(OO)
-              }
-            }(EO))
-          }))
-        }
+    var kD = FD(39107);
+    const sD = {
+        fileBytes: 4194304,
+        vertices: 65535,
+        indices: 196608,
+        accessorElements: 196608,
+        primitives: 64,
+        nodes: 128,
+        meshes: 64,
+        materials: 8,
+        images: 8,
+        imageSide: 1024
       },
-      RO = {
-        writeOnBoard(OO) {
-          var yO;
-          let {
-            pos: EO,
-            text: kO,
-            ld: LO,
-            textSize: nO
-          } = OO;
-          null === (yO = (0, zO.i)()) || void 0 === yO || yO.send(dO.e.UpdateBoard, (0, dO.eb)({
-            sd: EO,
-            od: kO,
-            ld: LO,
-            Td: nO
-          }))
+      UD = {
+        items: 1024,
+        perFile: 1024,
+        surfaces: 256,
+        few: 64,
+        bounds: 16,
+        attributeMembers: 32
+      },
+      xD = 1048576,
+      dD = "is not a binary glTF 2.0 file",
+      uD = "loads data from outside the file",
+      pD = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      zD = {
+        POSITION: "VEC3",
+        NORMAL: "VEC3",
+        TEXCOORD_0: "VEC2",
+        COLOR_0: "VEC4"
+      },
+      jD = {
+        type: "VEC2",
+        componentTypes: [5126, 5121, 5123]
+      },
+      tD = {
+        TANGENT: {
+          type: "VEC4",
+          componentTypes: [5126]
         },
-        writeBook(OO) {
-          var yO;
-          let {
-            pages: EO,
-            title: kO,
-            published: LO
-          } = OO;
-          null === (yO = (0, zO.i)()) || void 0 === yO || yO.send(dO.e.UpdateBook, (0, dO.ib)({
-            zH: EO,
-            nH: kO,
-            dH: LO
-          }))
-        },
-        writeNameTag(OO) {
-          var yO;
-          null === (yO = (0, zO.i)()) || void 0 === yO || yO.send(dO.e.UpdateNameTag, OO)
-        },
-        setCustomLobbyBlock(OO) {
-          let {
-            pos: yO,
-            blockName: EO
-          } = OO;
-          const kO = (0, zO.p)(),
-            LO = (0, zO.i)();
-          kO && LO && LO.send(dO.e.SetCustomLobbyBlock, (0, dO.O)({
-            bn: kO.blockIdOf(EO),
-            wn: yO
-          }))
-        }
-      }
-  },
-  42862: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => hO,
-      d: () => nO,
-      f: () => QO
-    });
-    var kO = EO(42791),
-      LO = EO(7253),
-      zO = EO(40807);
+        TEXCOORD_1: jD,
+        TEXCOORD_2: jD,
+        TEXCOORD_3: jD,
+        TEXCOORD_4: jD,
+        TEXCOORD_5: jD
+      },
+      eD = new Set(kD.i.map((DD => {
+        let [JD] = DD;
+        return JD
+      }))),
+      yD = {
+        1: "line",
+        2: "line loop",
+        3: "line strip",
+        5: "triangle strip",
+        6: "triangle fan"
+      },
+      hD = 5126;
 
-    function nO() {
-      var OO;
-      const yO = null === (OO = (0, zO.i)()) || void 0 === OO ? void 0 : OO.api.localId;
-      return void 0 === yO || yO === kO.Qc ? null : String(yO)
-    }
-    const dO = new Set;
-    let BO = null;
-
-    function HO() {
-      const OO = (0, zO.i)();
-      if (null === OO) return;
-      let yO = null;
-      for (const kO of dO) try {
-        kO.follow(OO)
-      } catch (EO) {
-        yO ??= {
-          error: EO
-        }
-      }
-      if (null !== yO) throw yO.error
+    function rD(DD) {
+      return DD.toLocaleString("en-US")
     }
 
-    function QO(OO) {
-      let yO = null,
-        EO = null,
-        kO = !1;
-      const nO = {
-        follow(LO) {
-          if (kO || LO === yO) return;
-          const zO = EO;
-          if (yO = LO, EO = null, null === zO || void 0 === zO || zO(), kO) return;
-          const nO = OO(LO);
-          kO ? nO() : EO = nO
-        }
+    function GD(DD, JD, FD) {
+      return DD > JD ? `has ${rD(DD)} ${FD} (the limit is ${rD(JD)})` : null
+    }
+
+    function BD(DD, JD) {
+      return Number.isInteger(DD) && DD >= 0 && DD < (null !== JD && void 0 !== JD ? JD : 0)
+    }
+
+    function LD(DD) {
+      return Number.isInteger(DD) && DD >= 0
+    }
+
+    function SD(DD, JD) {
+      return void 0 !== DD && (!Array.isArray(DD) || DD.length > JD)
+    }
+
+    function fD(DD, JD) {
+      return "object" === typeof DD && null !== DD && Object.keys(DD).length > JD
+    }
+
+    function nD(DD) {
+      var JD;
+      return `${DD.normalized?"normalized ":""}${null!==(JD=kD.e[DD.componentType])&&void 0!==JD?JD:DD.componentType} ${DD.type}`
+    }
+
+    function qD(DD) {
+      const JD = JD => {
+        var FD;
+        return null !== (FD = DD[JD]) && void 0 !== FD ? FD : -1
       };
-      dO.add(nO), BO ??= (0, LO.z)(HO);
-      const QO = () => {
-          var OO;
-          (kO = !0, dO.delete(nO), 0 === dO.size) && (null === (OO = BO) || void 0 === OO || OO(), BO = null);
-          const LO = EO;
-          yO = null, EO = null, null === LO || void 0 === LO || LO()
-        },
-        hO = (0, zO.i)();
-      if (null !== hO) try {
-        nO.follow(hO)
-      } catch (VO) {
-        throw QO(), VO
-      }
-      return QO
+      return 255 === JD(0) && 216 === JD(1) ? "JPEG" : 82 === JD(0) && 73 === JD(1) && 87 === JD(8) && 69 === JD(9) ? "WebP" : 171 === JD(0) && 75 === JD(1) && 84 === JD(2) && 88 === JD(3) ? "KTX2" : "non-PNG"
     }
 
-    function hO(OO, yO, EO) {
-      return {
-        current: () => {
-          const EO = (0, zO.i)();
-          return null === EO ? yO : OO(EO)()
-        },
-        watch: yO => QO((kO => {
-          const LO = OO(kO);
-          let zO = LO();
-          return yO(zO), EO((() => {
-            const OO = LO();
-            OO !== zO && (zO = OO, yO(OO))
-          }))
-        }))
-      }
-    }
-  },
-  42855: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => HO
-    });
-    var kO = EO(40807),
-      LO = EO(42862),
-      zO = EO(42867);
-
-    function nO() {
-      var OO, yO;
-      return null !== (OO = null === (yO = (0, kO.i)()) || void 0 === yO ? void 0 : yO.itemBridgeSources) && void 0 !== OO ? OO : zO.d
+    function ID(DD) {
+      return DD.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((JD, FD) => DD[FD] === JD)) && 73 === DD[12] && 72 === DD[13] && 68 === DD[14] && 82 === DD[15]
     }
 
-    function dO(OO) {
-      return {
-        current: () => nO().states[OO].current(),
-        watch: yO => (0, LO.f)((EO => {
-          const kO = EO.itemBridgeSources.states[OO];
-          return yO(kO.current()), kO.watch(yO)
-        }))
-      }
+    function cD(DD) {
+      return /^[aeiou]/i.test(DD) ? `an ${DD}` : `a ${DD}`
     }
 
-    function BO(OO) {
-      return {
-        watch: yO => (0, LO.f)((EO => EO.itemBridgeSources.events[OO].watch(yO)))
-      }
-    }
-    const HO = {
-      states: {
-        inventory: dO("inventory"),
-        hotbar: dO("hotbar"),
-        crafting: dO("crafting"),
-        heldItemAim: dO("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: BO("hotbarSlotRequested"),
-        hotbarScrolled: BO("hotbarScrolled"),
-        numberKeyPressed: BO("numberKeyPressed"),
-        inventoryDropRequested: BO("inventoryDropRequested"),
-        chestToggled: BO("chestToggled"),
-        chestRefreshed: BO("chestRefreshed"),
-        inventorySynced: BO("inventorySynced"),
-        enchantingTableOpened: BO("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: OO => nO().commands.selectHotbarSlot(OO),
-        removeInventoryItem: OO => nO().commands.removeInventoryItem(OO),
-        swapInventorySlots: OO => nO().commands.swapInventorySlots(OO),
-        moveInventoryItem: OO => nO().commands.moveInventoryItem(OO),
-        quickMoveInventoryItem: OO => nO().commands.quickMoveInventoryItem(OO),
-        closeChest: OO => nO().commands.closeChest(OO),
-        focusCrafting: OO => nO().commands.focusCrafting(OO),
-        craftRecipe: OO => nO().commands.craftRecipe(OO),
-        salvageItem: OO => nO().commands.salvageItem(OO),
-        enchantItem: OO => nO().commands.enchantItem(OO)
-      },
-      queries: {
-        enchantingOffer: OO => nO().queries.enchantingOffer(OO)
-      }
-    }
-  },
-  42867: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => BO
-    });
-    var kO = EO(42872),
-      LO = EO(41478);
-
-    function zO(OO) {
-      return {
-        current: () => OO,
-        watch: () => () => {}
-      }
+    function CD(DD) {
+      const JD = DD.byteStride;
+      return void 0 === JD || Number.isInteger(JD) && JD >= 4 && JD <= 252 && JD % 4 === 0
     }
 
-    function nO() {}
-    const dO = Object.freeze([0, 0, 0]),
-      BO = {
-        states: {
-          health: zO({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: zO({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: zO({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: zO({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: zO({}),
-          creativeVisibility: zO({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: zO(null),
-          heldItemAim: zO({
-            gun: !1,
-            aimable: !1,
-            chargeName: null,
-            dashName: null
-          }),
-          crouching: zO(!1),
-          gliderBoostFuel: zO(0),
-          flight: zO({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: zO({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: zO({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: zO({}),
-          fullInventory: zO(!1),
-          crosshairTarget: zO({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: zO(!0),
-          freeCamera: zO({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: zO(null),
-          replayEdits: zO(null),
-          replayRecorder: zO(LO.b),
-          replayVideoExporting: zO(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: nO,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: nO,
-          setInventoryOpen: nO,
-          changeIronChestPasskey: nO,
-          dragReplayCamera: nO,
-          applyTemporaryThirdPerson: nO,
-          holdEmoteWheel: nO,
-          recordFlyingMiddleText: nO,
-          focusCrafting: nO,
-          craftRecipe: () => ({
-            Pd: 0,
-            Gn: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: nO,
-          setShopOpen: nO,
-          buyShopItem: nO,
-          saveBedwarsQuickBuy: nO,
-          lobbyManage: nO,
-          sendChatMessage: () => !1,
-          ignorePlayer: nO,
-          reportPlayer: nO,
-          reportWorldCodeChat: nO,
-          requestDiscordReportKey: nO,
-          reportLobbyOrGame: nO,
-          playEmote: nO,
-          updateMyCosmetic: nO,
-          writeOnBoard: nO,
-          writeBook: nO,
-          writeNameTag: nO,
-          setCustomLobbyBlock: nO,
-          openIronChest: nO,
-          sendCodeCollab: nO,
-          clickCodeBlock: nO,
-          bindCustomButtonKeys: nO,
-          pressCustomButton: nO,
-          moveReplayFreecam: nO,
-          holdReplayFreecamVertical: nO,
-          respawn: nO,
-          wakeUp: nO,
-          requestLeaderboard: nO,
-          completeTask: nO,
-          setServerCookie: nO,
-          achievementRequest: nO,
-          answerUiRequest: nO,
-          chooseRewardedAd: nO,
-          setCameraZoom: nO,
-          setFreeCameraMovesFly: nO,
-          setBlockHighlight: nO,
-          setCrosshairInteractPrompt: nO,
-          setLookSensitivity: nO,
-          replayAction: nO,
-          setReplayPlaying: nO,
-          seekReplay: nO,
-          setReplayCameraMode: nO,
-          syncReplayCameraMode: nO,
-          setReplayCameraKeyframe: nO,
-          moveReplayCameraKeyframe: nO,
-          deleteReplayCameraKeyframes: nO,
-          setReplayPlaybackMark: nO,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: nO,
-          exportReplayVideo: nO,
-          toggleRecording: nO,
-          saveClip: nO,
-          setRecorderPrefs: nO,
-          setReplayViewerOpen: nO
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => kO.d,
-          worldCodeAiGameState: () => kO.f
-        },
-        lookups: {
-          localPos: () => dO,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  42795: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => ZO,
-      e: () => GO,
-      g: () => vO,
-      k: () => fO,
-      n: () => cO
-    });
-    var kO = EO(42875),
-      LO = EO(393),
-      zO = EO(2463),
-      nO = EO(2477),
-      dO = EO(5807),
-      BO = EO(41483),
-      HO = EO(1611),
-      QO = EO(40807),
-      hO = EO(7286),
-      VO = EO(4041),
-      tO = EO(42804),
-      gO = EO(42811),
-      wO = EO(42855);
-    let bO = null;
-
-    function DO(OO) {
-      const yO = new Map,
-        EO = EO => {
-          if ("string" !== typeof EO) return;
-          let kO = yO.get(EO);
-          return void 0 === kO && (kO = OO(EO), void 0 !== kO && yO.set(EO, kO)), kO
-        };
-      return new Proxy({}, {
-        get: (OO, yO) => EO(yO),
-        has: (OO, yO) => void 0 !== EO(yO)
-      })
+    function ZD(DD, JD, FD) {
+      var kD, sD;
+      const UD = null === (kD = DD.bufferViews) || void 0 === kD ? void 0 : kD[FD];
+      if (!UD || !JD || 0 !== UD.buffer) return null;
+      const xD = null !== (sD = UD.byteOffset) && void 0 !== sD ? sD : 0;
+      return !LD(xD) || !LD(UD.byteLength) || xD + UD.byteLength > JD.byteLength ? null : JD.subarray(xD, xD + UD.byteLength)
     }
 
-    function UO(OO) {
-      const yO = (0, dO.b)(OO);
-      return void 0 !== yO && (0, dO.d)(yO) === OO
+    function VD(DD, JD) {
+      var FD, sD, UD;
+      const xD = kD.q[JD.type],
+        dD = kD.c[JD.componentType];
+      if (!xD || !dD || !Number.isInteger(JD.count) || JD.count < 0) return !1;
+      if (void 0 === JD.bufferView) return !0;
+      const uD = null === (FD = DD.bufferViews) || void 0 === FD ? void 0 : FD[JD.bufferView],
+        pD = null !== (sD = JD.byteOffset) && void 0 !== sD ? sD : 0;
+      if (!uD || !LD(pD) || pD % dD !== 0) return !1;
+      const zD = xD * dD,
+        jD = null !== (UD = uD.byteStride) && void 0 !== UD ? UD : zD;
+      if (jD < zD) return !1;
+      return (0 === JD.count ? 0 : pD + jD * (JD.count - 1) + zD) <= uD.byteLength
     }
 
-    function RO(OO) {
-      var yO;
-      const EO = null === (yO = (0, QO.i)()) || void 0 === yO ? void 0 : yO.tables;
-      if (void 0 === EO || !UO(OO)) return;
-      const kO = {
-          displayName: EO.getDisplayName(OO)
-        },
-        LO = EO.getItemStat(OO, "description");
-      void 0 !== LO && null !== LO && (kO.description = LO);
-      const {
-        rootName: zO
-      } = EO.getMetaInfo(OO);
-      zO !== OO && (kO.rootName = zO);
-      const nO = EO.getItemStat(OO, "armourReduction");
-      return void 0 !== nO && null !== nO && (kO.armourReduction = nO), kO
-    }(0, QO.q)((OO => {
-      bO = OO
-    }));
-    const KO = (0, nO.h)("DisplayName", "Description");
-
-    function cO() {
-      return Boolean(zO.e.get("useInventory") && zO.e.get("useFullInventory"))
-    }
-    let FO = null;
-    const fO = {
-        inventory: function() {
-          const OO = wO.e.states.inventory;
-          let yO = null;
-          const EO = OO => {
-            var EO;
-            return null === OO.chest ? OO : ((null === (EO = yO) || void 0 === EO ? void 0 : EO.from) === OO && yO.chestVersion === (0, gO.d)() || (yO = {
-              from: OO,
-              chestVersion: (0, gO.d)(),
-              view: {
-                ...OO,
-                chest: (0, gO.k)(OO.chest)
-              }
-            }), yO.view)
-          };
-          return {
-            current: () => EO(OO.current()),
-            watch: yO => OO.watch((OO => {
-              yO(EO(OO))
-            }))
-          }
-        }(),
-        crafting: wO.e.states.crafting,
-        stationItems: {
-          current() {
-            var OO;
-            return (null === (OO = FO) || void 0 === OO ? void 0 : OO.namesVersion) !== (0, dO.e)() && (FO = {
-              namesVersion: (0, dO.e)(),
-              items: {
-                enchantable: DO((OO => {
-                  const yO = (0, dO.b)(OO);
-                  return void 0 !== yO && null !== bO && bO.enchantmentPerksOf(yO).length > 0 || void 0
-                })),
-                salvageable: DO((OO => !(!UO(OO) || null === (0, BO.d)(OO)) || void 0))
-              }
-            }), FO.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let OO = null;
-          const yO = () => {
-            var yO;
-            return (null === (yO = OO) || void 0 === yO ? void 0 : yO.namesVersion) !== (0, dO.e)() && (OO = {
-              namesVersion: (0, dO.e)(),
-              infos: DO(RO)
-            }), OO.infos
-          };
-          return {
-            current: yO,
-            watch: EO => (0, nO.q)((kO => {
-              kO.some(KO) && (OO = null, EO(yO()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, nO.o)((function() {
-          const OO = {};
-          for (const LO of null !== (yO = null === (EO = bO) || void 0 === EO ? void 0 : EO.creativeItemIds()) && void 0 !== yO ? yO : []) {
-            var yO, EO, nO, BO;
-            const HO = (0, dO.d)(LO);
-            if (void 0 === HO) continue;
-            const QO = null !== (nO = zO.e.get((0, kO.i)(HO, "showInCreativeInven"))) && void 0 !== nO ? nO : null === (BO = bO) || void 0 === BO ? void 0 : BO.showInCreativeInvenOf(LO);
-            "boolean" === typeof QO && (OO[HO] = QO)
-          }
-          return {
-            publicLobby: (0, LO.E)((0, HO.e)().lobbyName),
-            shownInGame: OO
-          }
-        }), ["connectedGameChanged"], (0, nO.h)("ShowInCreativeInven")),
-        fullInventory: (0, nO.o)(cO, [], (0, nO.k)("useInventory", "useFullInventory"))
-      },
-      GO = {
-        inventoryDropRequested: wO.e.events.inventoryDropRequested,
-        chestToggled: wO.e.events.chestToggled,
-        chestRefreshed: wO.e.events.chestRefreshed,
-        inventorySynced: wO.e.events.inventorySynced,
-        enchantingTableOpened: wO.e.events.enchantingTableOpened
-      },
-      ZO = {
-        removeInventoryItem: wO.e.commands.removeInventoryItem,
-        swapInventorySlots: wO.e.commands.swapInventorySlots,
-        moveInventoryItem: wO.e.commands.moveInventoryItem,
-        quickMoveInventoryItem: wO.e.commands.quickMoveInventoryItem,
-        closeChest: wO.e.commands.closeChest,
-        setInventoryOpen(OO) {
-          (0, hO.f)(VO.z.InventoryOpen, OO ? VO.z.InventoryOpen : 0)
-        },
-        focusCrafting: wO.e.commands.focusCrafting,
-        craftRecipe: wO.e.commands.craftRecipe,
-        salvageItem: wO.e.commands.salvageItem,
-        enchantItem: wO.e.commands.enchantItem,
-        changeIronChestPasskey(OO) {
-          var yO;
-          let {
-            pos: EO,
-            NB: kO
-          } = OO;
-          null === (yO = (0, QO.i)()) || void 0 === yO || yO.send(tO.e.ChangeIronChestPasskey, (0, tO.n)({
-            KE: EO,
-            NB: kO
-          }))
-        },
-        openIronChest(OO) {
-          var yO;
-          let {
-            pos: EO,
-            NB: kO
-          } = OO;
-          null === (yO = (0, QO.i)()) || void 0 === yO || yO.send(tO.e.OpenIronChest, (0, tO.I)({
-            KE: EO,
-            NB: kO
-          }))
-        }
-      },
-      vO = {
-        enchantingOffer: wO.e.queries.enchantingOffer
-      }
-  },
-  40767: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => kO,
-      e: () => QO,
-      h: () => nO,
-      k: () => LO,
-      m: () => dO,
-      n: () => HO
-    });
-    class kO extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
+    function bD(DD) {
+      return DD > sD.fileBytes ? `is ${(DD/xD).toFixed(1)} MiB (the limit is ${sD.fileBytes/xD} MiB)` : null
     }
 
-    function LO(OO) {
-      return OO instanceof RangeError && /call stack/i.test(OO.message) || OO instanceof Error && "InternalError" === OO.name && /recursion/i.test(OO.message)
-    }
-    const zO = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function nO(OO) {
-      var yO;
-      return OO instanceof WebAssembly.RuntimeError || OO instanceof kO || LO(OO) && zO.test(null !== (yO = OO.stack) && void 0 !== yO ? yO : "")
-    }
-
-    function dO(OO, yO) {
-      if (nO(OO)) throw OO;
-      console.error(yO, OO)
-    }
-
-    function BO(OO, yO, EO, LO, zO) {
-      if (yO % LO !== 0 || yO + EO > OO.byteLength) throw new kO(`${zO}: ${EO} bytes at ${yO}, ${LO}-aligned, outside ${OO.byteLength} bytes of memory`)
-    }
-
-    function HO(OO, yO, EO, kO, LO) {
-      return 0 === EO ? null : (BO(yO, EO, kO * OO.BYTES_PER_ELEMENT, OO.BYTES_PER_ELEMENT, LO), new OO(yO, EO, kO))
-    }
-
-    function QO(OO, yO, EO, kO, LO) {
-      return 0 === yO ? null : (BO(OO, yO, EO, kO, LO), new DataView(OO, yO, EO))
-    }
-  },
-  40807: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => kO,
-      g: () => DO,
-      i: () => wO,
-      j: () => bO,
-      k: () => VO,
-      o: () => tO,
-      p: () => QO,
-      q: () => hO,
-      s: () => gO
-    });
-    class kO extends Error {
-      constructor(OO) {
-        super(`the join's code did not load: ${OO instanceof Error?OO.message:String(OO)}`, {
-          cause: OO
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === OO || void 0 === OO ? void 0 : OO.request
-      }
-    }
-    let LO = null,
-      zO = null,
-      nO = null;
-    const dO = [];
-    let BO = null;
-
-    function HO(OO, yO) {
+    function TD(DD, JD) {
       try {
-        OO(yO)
-      } catch (EO) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", EO)
+        return function(DD, JD) {
+          var FD, xD, jD, rD, LD, bD, TD, iD, mD, KD, ED, YD, MD, ND, aD, RD, HD;
+          const oD = Array.isArray(DD.extensionsUsed) && DD.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(DD, JD) {
+              var FD, kD;
+              const {
+                items: sD,
+                perFile: xD,
+                surfaces: dD,
+                few: uD,
+                bounds: pD,
+                attributeMembers: zD
+              } = UD;
+              if (SD(DD.extensionsRequired, uD) || SD(DD.animations, 1 / 0) || SD(DD.skins, 1 / 0)) return !0;
+              if (null !== (FD = DD.animations) && void 0 !== FD && FD.length || null !== (kD = DD.skins) && void 0 !== kD && kD.length) return !1;
+              if ([
+                  [DD.buffers, uD],
+                  [DD.scenes, uD],
+                  [DD.bufferViews, sD],
+                  [DD.accessors, sD],
+                  [DD.nodes, sD],
+                  [DD.meshes, sD],
+                  [DD.materials, dD],
+                  [DD.textures, dD],
+                  [DD.samplers, dD],
+                  [DD.images, dD]
+                ].some((DD => {
+                  let [JD, FD] = DD;
+                  return SD(JD, FD)
+                }))) return !0;
+              for (const UD of null !== (jD = DD.accessors) && void 0 !== jD ? jD : []) {
+                var jD, tD, eD;
+                if (Number.isInteger(UD.count) && (!Number.isSafeInteger(UD.count) || Object.is(UD.count, -0)) || SD(null !== (tD = UD.min) && void 0 !== tD ? tD : void 0, pD) || SD(null !== (eD = UD.max) && void 0 !== eD ? eD : void 0, pD)) return !0
+              }
+              for (const UD of null !== (yD = DD.scenes) && void 0 !== yD ? yD : []) {
+                var yD;
+                if (SD(UD.nodes, sD)) return !0
+              }
+              let hD = 0;
+              for (const UD of null !== (rD = DD.nodes) && void 0 !== rD ? rD : []) {
+                var rD, GD, BD;
+                if (SD(UD.children, xD)) return !0;
+                hD += null !== (GD = null === (BD = UD.children) || void 0 === BD ? void 0 : BD.length) && void 0 !== GD ? GD : 0
+              }
+              if (hD > xD) return !0;
+              let LD = 0;
+              for (const UD of null !== (nD = DD.meshes) && void 0 !== nD ? nD : []) {
+                var nD;
+                if (!Array.isArray(UD.primitives)) return !0;
+                if (LD += UD.primitives.length, LD > xD) return !0;
+                for (const DD of UD.primitives) {
+                  var qD;
+                  const FD = JD ? null === (qD = DD.extensions) || void 0 === qD ? void 0 : qD.KHR_draco_mesh_compression : void 0;
+                  if (fD(DD.attributes, zD) || fD(null === FD || void 0 === FD ? void 0 : FD.attributes, zD)) return !0
+                }
+              }
+              return !1
+            }(DD, oD)) return dD;
+          const gD = null === (FD = DD.asset) || void 0 === FD ? void 0 : FD.version;
+          if ("string" !== typeof gD || !/^2\.\d+/.test(gD)) return `uses glTF version ${null!==gD&&void 0!==gD?gD:"(none)"}`;
+          const vD = null === (xD = DD.asset) || void 0 === xD ? void 0 : xD.minVersion;
+          if (void 0 !== vD && "2.0" !== vD) return `uses glTF version ${vD}`;
+          for (const kD of null !== (PD = DD.extensionsRequired) && void 0 !== PD ? PD : []) {
+            var PD;
+            if (!pD.has(kD)) return `requires the glTF extension ${kD}`
+          }
+          if (null !== (jD = DD.animations) && void 0 !== jD && jD.length) return "has animations";
+          if (null !== (rD = DD.skins) && void 0 !== rD && rD.length) return "uses skins";
+          const lD = null !== (LD = DD.buffers) && void 0 !== LD ? LD : [];
+          for (const [kD, sD] of lD.entries()) {
+            if (void 0 !== sD.uri) return uD;
+            if (kD > 0 || !JD) return dD
+          }
+          for (const [kD, sD] of(null !== (OD = DD.bufferViews) && void 0 !== OD ? OD : []).entries()) {
+            var OD;
+            if (!ZD(DD, JD, kD) || !CD(sD)) return dD
+          }
+          const QD = null !== (bD = DD.accessors) && void 0 !== bD ? bD : [];
+          for (const kD of QD) {
+            if (void 0 !== kD.sparse) return "uses sparse accessors";
+            const JD = Number.isInteger(kD.count) ? GD(kD.count, sD.accessorElements, "elements in an accessor") : null;
+            if (JD) return JD;
+            if (!VD(DD, kD)) return dD
+          }
+          const XD = null !== (TD = DD.scenes) && void 0 !== TD ? TD : [];
+          if (1 !== XD.length) return `has ${XD.length} scenes`;
+          const wD = (0, kD.w)(DD);
+          if (void 0 !== wD && 0 !== wD) return dD;
+          const WD = null !== (iD = DD.nodes) && void 0 !== iD ? iD : [],
+            AD = null !== (mD = DD.meshes) && void 0 !== mD ? mD : [],
+            DJ = null !== (KD = DD.materials) && void 0 !== KD ? KD : [],
+            JJ = null !== (ED = DD.textures) && void 0 !== ED ? ED : [],
+            FJ = null !== (YD = DD.images) && void 0 !== YD ? YD : [],
+            kJ = null !== (MD = null !== (ND = null !== (aD = GD(WD.length, sD.nodes, "nodes")) && void 0 !== aD ? aD : GD(AD.length, sD.meshes, "meshes")) && void 0 !== ND ? ND : GD(DJ.length, sD.materials, "materials")) && void 0 !== MD ? MD : GD(FJ.length, sD.images, "images");
+          if (kJ) return kJ;
+          const sJ = new Set;
+          for (const kD of WD)
+            for (const DD of null !== (UJ = kD.children) && void 0 !== UJ ? UJ : []) {
+              var UJ;
+              if (!BD(DD, WD.length) || sJ.has(DD)) return dD;
+              sJ.add(DD)
+            }
+          const xJ = new Set,
+            dJ = DD => {
+              var JD;
+              return !xJ.has(DD) && (xJ.add(DD), (null !== (JD = WD[DD].children) && void 0 !== JD ? JD : []).every(dJ))
+            };
+          for (const kD of null !== (uJ = XD[0].nodes) && void 0 !== uJ ? uJ : []) {
+            var uJ;
+            if (!BD(kD, WD.length) || sJ.has(kD) || !dJ(kD)) return dD
+          }
+          for (const kD of WD) {
+            if (void 0 !== kD.matrix) return "uses node matrices";
+            if (void 0 !== kD.skin) return "uses skins";
+            if (void 0 !== kD.weights) return "uses morph targets";
+            if (void 0 !== kD.mesh && !BD(kD.mesh, AD.length)) return dD;
+            const DD = [
+              [kD.translation, 3],
+              [kD.rotation, 4],
+              [kD.scale, 3]
+            ];
+            for (const [JD, FD] of DD)
+              if (void 0 !== JD && (!Array.isArray(JD) || JD.length !== FD || !JD.every((DD => Number.isFinite(DD))))) return dD
+          }
+          let pJ = -1,
+            zJ = 0,
+            jJ = 0,
+            tJ = null;
+          for (const sD of AD) {
+            if (void 0 !== sD.weights) return "uses morph targets";
+            if (0 === sD.primitives.length) return dD;
+            for (const FD of sD.primitives) {
+              var eJ, yJ;
+              const sD = null !== (eJ = FD.mode) && void 0 !== eJ ? eJ : 4;
+              var hJ;
+              if (4 !== sD && 0 !== sD) return `uses ${null!==(hJ=yD[sD])&&void 0!==hJ?hJ:`mode ${sD}`} primitives`;
+              if (void 0 !== FD.targets) return "uses morph targets";
+              if (void 0 !== FD.material && !BD(FD.material, DJ.length)) return dD;
+              const UD = oD ? null === (yJ = FD.extensions) || void 0 === yJ ? void 0 : yJ.KHR_draco_mesh_compression : void 0;
+              if (UD) {
+                if (4 !== sD) return "uses Draco-compressed points";
+                if (!ZD(DD, JD, UD.bufferView) || "object" !== typeof UD.attributes) return dD
+              }
+              const xD = FD.attributes;
+              if ("object" !== typeof xD || null === xD) return dD;
+              if (void 0 === xD.POSITION) return "has a primitive with no positions";
+              if (!BD(xD.POSITION, QD.length)) return dD;
+              const uD = QD[xD.POSITION].count;
+              for (const [DD, JD] of Object.entries(xD)) {
+                if (!BD(JD, QD.length)) return dD;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(DD)) return "uses skins";
+                const FD = QD[JD],
+                  kD = zD[DD];
+                if (kD && (FD.componentType !== hD || FD.normalized || FD.type !== kD)) return `stores ${DD} as ${nD(FD)}`;
+                const sD = tD[DD];
+                if (sD && (FD.type !== sD.type || !sD.componentTypes.includes(FD.componentType) || FD.componentType === hD === !!FD.normalized)) return `stores ${DD} as ${nD(FD)}`;
+                if (eD.has(DD) && FD.count !== uD) return "has vertex attributes of different lengths"
+              }
+              if (UD) {
+                if (void 0 === FD.indices) return dD;
+                for (const JD in UD.attributes)
+                  if (eD.has(JD) && void 0 === xD[JD]) return dD;
+                if (void 0 === UD.attributes.POSITION) return dD;
+                const DD = BD(FD.indices, QD.length) ? QD[FD.indices].count : -1;
+                if (0 === DD) return dD;
+                if (-1 === pJ) pJ = UD.bufferView, zJ = uD, jJ = DD;
+                else {
+                  tJ ??= new Map([
+                    [pJ, [zJ, jJ]]
+                  ]);
+                  const JD = tJ.get(UD.bufferView);
+                  if (JD && (JD[0] !== uD || JD[1] !== DD)) return dD;
+                  tJ.set(UD.bufferView, null !== JD && void 0 !== JD ? JD : [uD, DD])
+                }
+              }
+              let pD = uD;
+              if (void 0 !== FD.indices) {
+                if (!BD(FD.indices, QD.length)) return dD;
+                const DD = QD[FD.indices];
+                if ("SCALAR" !== DD.type) return dD;
+                if (5121 === DD.componentType) return "uses 8-bit indices";
+                var rJ;
+                if (5123 !== DD.componentType && 5125 !== DD.componentType) return `stores indices as ${null!==(rJ=kD.e[DD.componentType])&&void 0!==rJ?rJ:DD.componentType}`;
+                if (!UD && void 0 === DD.bufferView) return dD;
+                pD = DD.count
+              }
+              if (4 === sD && pD % 3 !== 0) return dD
+            }
+          }
+          let GJ = 0,
+            BJ = 0,
+            LJ = 0;
+          for (let kD = 0; kD < WD.length; kD++) {
+            const DD = WD[kD].mesh;
+            if (void 0 !== DD && xJ.has(kD))
+              for (const JD of AD[DD].primitives) LJ++, GJ += QD[JD.attributes.POSITION].count, void 0 !== JD.indices && (BJ += QD[JD.indices].count)
+          }
+          const SJ = null !== (RD = null !== (HD = GD(GJ, sD.vertices, "vertices")) && void 0 !== HD ? HD : GD(BJ, sD.indices, "indices")) && void 0 !== RD ? RD : GD(LJ, sD.primitives, "primitives");
+          if (SJ) return SJ;
+          for (const kD of DJ) {
+            var fJ, nJ;
+            if (void 0 !== kD.emissiveTexture) return "uses an emissive texture";
+            const JD = null !== (fJ = kD.alphaMode) && void 0 !== fJ ? fJ : "OPAQUE";
+            if ("OPAQUE" !== JD && "MASK" !== JD && "BLEND" !== JD) return dD;
+            const FD = null === (nJ = kD.pbrMetallicRoughness) || void 0 === nJ ? void 0 : nJ.baseColorTexture;
+            if (FD) {
+              var qJ, IJ, cJ, CJ, ZJ;
+              const JD = null !== (qJ = DD.extensionsUsed) && void 0 !== qJ && qJ.includes("KHR_texture_transform") ? null === (IJ = FD.extensions) || void 0 === IJ ? void 0 : IJ.KHR_texture_transform : void 0;
+              if (0 !== (null !== (cJ = FD.texCoord) && void 0 !== cJ ? cJ : 0) || 0 !== (null !== (CJ = null === JD || void 0 === JD ? void 0 : JD.texCoord) && void 0 !== CJ ? CJ : 0)) return "uses a second UV set";
+              const kD = JJ[FD.index];
+              if (!kD || !BD(kD.source, FJ.length) || void 0 !== kD.sampler && !BD(kD.sampler, null === (ZJ = DD.samplers) || void 0 === ZJ ? void 0 : ZJ.length)) return dD
+            }
+          }
+          for (const kD of FJ) {
+            if (void 0 !== kD.uri) return uD;
+            if (void 0 === kD.bufferView) return dD;
+            const FD = ZD(DD, JD, kD.bufferView);
+            if (!FD) return dD;
+            if ("image/png" !== kD.mimeType) {
+              var VJ, bJ, TJ;
+              return `has ${cD(null!==(VJ=null!==(bJ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(TJ=kD.mimeType)&&void 0!==TJ?TJ:""])&&void 0!==bJ?bJ:kD.mimeType)&&void 0!==VJ?VJ:"untyped")} image`
+            }
+            if (!ID(FD)) return `has ${cD(qD(FD))} image`;
+            const UD = new DataView(FD.buffer, FD.byteOffset, FD.byteLength),
+              xD = UD.getUint32(16),
+              pD = UD.getUint32(20);
+            if (xD > sD.imageSide || pD > sD.imageSide) return `has a ${xD} \xd7 ${pD} image (the limit is ${sD.imageSide})`
+          }
+          return null
+        }(DD, JD)
+      } catch {
+        return dD
       }
     }
 
-    function QO() {
-      return BO
-    }
-
-    function hO(OO) {
-      null === BO ? dO.push(OO) : HO(OO, BO)
-    }
-
-    function VO(OO) {
-      return LO ??= Promise.all([EO.e(132), EO.e(97), EO.e(199), EO.e(104), EO.e(241), EO.e(273), EO.e(130), EO.e(292), EO.e(125), EO.e(329), EO.e(270), EO.e(330), EO.e(118), EO.e(107), EO.e(56), EO.e(122), EO.e(208), EO.e(311), EO.e(154), EO.e(331), EO.e(79)]).then((() => EO(45165))).then((yO => {
-        yO.loadAudio(OO), BO = yO;
-        for (const OO of dO.splice(0)) HO(OO, yO);
-        return yO
-      })).catch((OO => {
-        throw LO = null, OO
-      })), LO
-    }
-    async function tO(OO, yO) {
+    function iD(DD) {
+      const JD = bD(DD.byteLength);
+      if (JD) return JD;
       try {
-        const EO = await VO(OO);
-        await EO.loadClientGame(yO)
-      } catch (EO) {
-        throw new kO(EO)
+        const {
+          json: JD,
+          bin: FD
+        } = (0, kD.y)(DD);
+        return TD(JD, FD)
+      } catch (FD) {
+        if (FD instanceof kD.n) return FD.reason;
+        throw FD
       }
-    }
-
-    function gO(OO, yO) {
-      zO = {
-        running: OO,
-        shell: yO
-      }
-    }
-
-    function wO() {
-      return nO
-    }
-    async function bO(OO) {
-      const yO = zO;
-      if ((null === yO || void 0 === yO ? void 0 : yO.running) !== OO) throw new Error("the core's session has ended");
-      const EO = await VO(yO.shell.audio).catch((OO => {
-        throw new kO(OO)
-      }));
-      if (null !== nO) return nO;
-      if (zO !== yO || OO.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (nO = EO.startGameHost(OO, yO.shell), null === nO) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return nO
-    }
-
-    function DO() {
-      null !== nO && (null !== BO ? BO.endGameHost(nO) : nO.closeGame()), nO = null, zO = null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

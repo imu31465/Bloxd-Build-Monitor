@@ -1,176 +1,234 @@
 export const id = 367;
 export const ids = [367];
 export const modules = {
-  55043: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      _TGATextureLoader: () => dO
+  55527: (DD, JD, FD) => {
+    function kD() {
+      return kD = Object.assign ? Object.assign.bind() : function(DD) {
+        for (var JD = 1; JD < arguments.length; JD++) {
+          var FD = arguments[JD];
+          for (var kD in FD)({}).hasOwnProperty.call(FD, kD) && (DD[kD] = FD[kD])
+        }
+        return DD
+      }, kD.apply(null, arguments)
+    }
+    FD.d(JD, {
+      b: () => tD,
+      d: () => dD
     });
-    var kO = EO(42079);
+    var sD = !1;
+    try {
+      sD = "undefined" !== typeof localStorage
+    } catch (yD) {}
+    var UD = "undefined" !== typeof process,
+      xD = sD && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || UD && {
+        NODE_ENV: "production",
+        PUBLIC_URL: "",
+        WDS_SOCKET_HOST: void 0,
+        WDS_SOCKET_PATH: void 0,
+        WDS_SOCKET_PORT: void 0,
+        FAST_REFRESH: !0,
+        REACT_APP_DEV_URLS: "false"
+      }.DEBUG ? console.log : function(DD) {
+        return ""
+      };
 
-    function LO(OO) {
-      let yO = 0;
+    function dD(DD, JD, FD, sD, UD) {
+      void 0 === sD && (sD = {});
+      var xD = kD({}, zD(FD), sD),
+        dD = function(DD, JD, FD, sD, UD) {
+          var xD = [].concat(JD),
+            dD = eD(DD, FD, sD),
+            uD = dD.compilerHost,
+            pD = dD.updateFile,
+            zD = dD.deleteFile,
+            jD = new Map,
+            tD = 0,
+            yD = kD({}, uD, {
+              getProjectVersion: function() {
+                return tD.toString()
+              },
+              getCompilationSettings: function() {
+                return FD
+              },
+              getCustomTransformers: function() {
+                return UD
+              },
+              getScriptFileNames: function() {
+                return xD.slice()
+              },
+              getScriptSnapshot: function(JD) {
+                var FD = DD.readFile(JD);
+                if (FD && "string" === typeof FD) return sD.ScriptSnapshot.fromString(FD)
+              },
+              getScriptVersion: function(DD) {
+                return jD.get(DD) || "0"
+              },
+              writeFile: DD.writeFile
+            }),
+            hD = {
+              languageServiceHost: yD,
+              updateFile: function(DD) {
+                tD++, jD.set(DD.fileName, tD.toString()), xD.includes(DD.fileName) || xD.push(DD.fileName), pD(DD)
+              },
+              deleteFile: function(DD) {
+                tD++, jD.set(DD.fileName, tD.toString());
+                var JD = xD.indexOf(DD.fileName); - 1 !== JD && xD.splice(JD, 1), zD(DD)
+              }
+            };
+          return hD
+        }(DD, JD, xD, FD, UD),
+        uD = dD.languageServiceHost,
+        pD = dD.updateFile,
+        jD = dD.deleteFile,
+        tD = FD.createLanguageService(uD),
+        yD = tD.getCompilerOptionsDiagnostics();
+      if (yD.length) {
+        var hD = eD(DD, sD, FD);
+        throw new Error(FD.formatDiagnostics(yD, hD.compilerHost))
+      }
       return {
-        id_length: OO[yO++],
-        colormap_type: OO[yO++],
-        image_type: OO[yO++],
-        colormap_index: OO[yO++] | OO[yO++] << 8,
-        colormap_length: OO[yO++] | OO[yO++] << 8,
-        colormap_size: OO[yO++],
-        origin: [OO[yO++] | OO[yO++] << 8, OO[yO++] | OO[yO++] << 8],
-        width: OO[yO++] | OO[yO++] << 8,
-        height: OO[yO++] | OO[yO++] << 8,
-        pixel_size: OO[yO++],
-        flags: OO[17]
+        name: "vfs",
+        sys: DD,
+        languageService: tD,
+        getSourceFile: function(DD) {
+          var JD;
+          return null == (JD = tD.getProgram()) ? void 0 : JD.getSourceFile(DD)
+        },
+        createFile: function(DD, JD) {
+          pD(FD.createSourceFile(DD, JD, xD.target, !1))
+        },
+        updateFile: function(DD, JD, kD) {
+          var sD = tD.getProgram().getSourceFile(DD);
+          if (!sD) throw new Error("Did not find a source file for " + DD);
+          var UD = sD.text,
+            xD = null != kD ? kD : FD.createTextSpan(0, UD.length),
+            dD = UD.slice(0, xD.start) + JD + UD.slice(xD.start + xD.length),
+            uD = FD.updateSourceFile(sD, dD, {
+              span: xD,
+              newLength: JD.length
+            });
+          pD(uD)
+        },
+        deleteFile: function(DD) {
+          var JD = tD.getProgram().getSourceFile(DD);
+          JD && jD(JD)
+        }
       }
     }
 
-    function zO(OO, yO) {
-      if (yO.length < 19) return void kO.e.Error("Unable to load TGA file - Not enough data to contain header");
-      let EO = 18;
-      const zO = LO(yO);
-      if (zO.id_length + EO > yO.length) return void kO.e.Error("Unable to load TGA file - Not enough data");
-      EO += zO.id_length;
-      let dO, BO = !1,
-        HO = !1,
-        QO = !1;
-      switch (zO.image_type) {
-        case 9:
-          BO = !0;
-        case 1:
-          HO = !0;
-          break;
-        case 10:
-          BO = !0;
-        case 2:
-          break;
-        case 11:
-          BO = !0;
-        case 3:
-          QO = !0
-      }
-      const hO = zO.pixel_size >> 3,
-        VO = zO.width * zO.height * hO;
-      let tO, gO, wO, bO, DO, UO, RO;
-      if (HO && (tO = yO.subarray(EO, EO += zO.colormap_length * (zO.colormap_size >> 3))), BO) {
-        let OO, kO, LO;
-        dO = new Uint8Array(VO);
-        let zO = 0;
-        const nO = new Uint8Array(hO);
-        for (; EO < VO && zO < VO;)
-          if (OO = yO[EO++], kO = 1 + (127 & OO), 128 & OO) {
-            for (LO = 0; LO < hO; ++LO) nO[LO] = yO[EO++];
-            for (LO = 0; LO < kO; ++LO) dO.set(nO, zO + LO * hO);
-            zO += hO * kO
-          } else {
-            for (kO *= hO, LO = 0; LO < kO; ++LO) dO[zO + LO] = yO[EO++];
-            zO += kO
-          }
-      } else dO = yO.subarray(EO, EO + (HO ? zO.width * zO.height : VO));
-      switch ((48 & zO.flags) >> 4) {
-        default:
-        case 2:
-          gO = 0, bO = 1, RO = zO.width, wO = 0, DO = 1, UO = zO.height;
-          break;
-        case 0:
-          gO = 0, bO = 1, RO = zO.width, wO = zO.height - 1, DO = -1, UO = -1;
-          break;
-        case 3:
-          gO = zO.width - 1, bO = -1, RO = -1, wO = 0, DO = 1, UO = zO.height;
-          break;
-        case 1:
-          gO = zO.width - 1, bO = -1, RO = -1, wO = zO.height - 1, DO = -1, UO = -1
-      }
-      const KO = "_getImageData" + (QO ? "Grey" : "") + zO.pixel_size + "bits",
-        cO = nO[KO](zO, tO, dO, wO, DO, UO, gO, bO, RO);
-      OO.IU()._uploadDataToTextureDirectly(OO, cO)
+    function uD(DD) {
+      throw new Error("Method '" + DD + "' is not implemented.")
     }
-    const nO = {
-      GetTGAHeader: LO,
-      UploadContent: zO,
-      _getImageData8bits: function(OO, yO, EO, kO, LO, zO, nO, dO, BO) {
-        const HO = EO,
-          QO = yO,
-          hO = OO.width,
-          VO = OO.height;
-        let tO, gO, wO, bO = 0;
-        const DO = new Uint8Array(hO * VO * 4);
-        for (wO = kO; wO !== zO; wO += LO)
-          for (gO = nO; gO !== BO; gO += dO, bO++) tO = HO[bO], DO[4 * (gO + hO * wO) + 3] = 255, DO[4 * (gO + hO * wO) + 2] = QO[3 * tO + 0], DO[4 * (gO + hO * wO) + 1] = QO[3 * tO + 1], DO[4 * (gO + hO * wO) + 0] = QO[3 * tO + 2];
-        return DO
+
+    function pD(DD, JD) {
+      return function() {
+        for (var FD = arguments.length, kD = new Array(FD), sD = 0; sD < FD; sD++) kD[sD] = arguments[sD];
+        var UD = JD.apply(void 0, kD),
+          dD = "string" === typeof UD ? UD.slice(0, 80) + "..." : UD;
+        return xD.apply(void 0, ["> " + DD].concat(kD)), xD("< " + dD), UD
+      }
+    }
+    var zD = function(DD) {
+        return kD({}, DD.getDefaultCompilerOptions(), {
+          jsx: DD.JsxEmit.React,
+          strict: !0,
+          esModuleInterop: !0,
+          module: DD.ModuleKind.ESNext,
+          suppressOutputPathCheck: !0,
+          skipLibCheck: !0,
+          skipDefaultLibCheck: !0
+        }, DD.versionMajorMinor && Number(DD.versionMajorMinor.split(".")[0]) >= 6 ? {
+          ignoreDeprecations: "6.0"
+        } : {
+          moduleResolution: DD.ModuleResolutionKind.NodeJs
+        })
       },
-      _getImageData16bits: function(OO, yO, EO, kO, LO, zO, nO, dO, BO) {
-        const HO = EO,
-          QO = OO.width,
-          hO = OO.height;
-        let VO, tO, gO, wO = 0;
-        const bO = new Uint8Array(QO * hO * 4);
-        for (gO = kO; gO !== zO; gO += LO)
-          for (tO = nO; tO !== BO; tO += dO, wO += 2) {
-            VO = HO[wO + 0] + (HO[wO + 1] << 8);
-            const OO = 255 * ((31744 & VO) >> 10) / 31 | 0,
-              yO = 255 * ((992 & VO) >> 5) / 31 | 0,
-              EO = 255 * (31 & VO) / 31 | 0;
-            bO[4 * (tO + QO * gO) + 0] = OO, bO[4 * (tO + QO * gO) + 1] = yO, bO[4 * (tO + QO * gO) + 2] = EO, bO[4 * (tO + QO * gO) + 3] = 32768 & VO ? 0 : 255
+      jD = function(DD) {
+        return DD.replace("/", "/lib.").toLowerCase()
+      };
+
+    function tD(DD) {
+      return {
+        args: [],
+        createDirectory: function() {
+          return uD("createDirectory")
+        },
+        directoryExists: pD("directoryExists", (function(JD) {
+          return Array.from(DD.keys()).some((function(DD) {
+            return DD.startsWith(JD)
+          }))
+        })),
+        exit: function() {
+          return uD("exit")
+        },
+        fileExists: pD("fileExists", (function(JD) {
+          return DD.has(JD) || DD.has(jD(JD))
+        })),
+        getCurrentDirectory: function() {
+          return "/"
+        },
+        getDirectories: function() {
+          return []
+        },
+        getExecutingFilePath: function() {
+          return uD("getExecutingFilePath")
+        },
+        readDirectory: pD("readDirectory", (function(JD) {
+          return "/" === JD ? Array.from(DD.keys()) : []
+        })),
+        readFile: pD("readFile", (function(JD) {
+          var FD;
+          return null != (FD = DD.get(JD)) ? FD : DD.get(jD(JD))
+        })),
+        resolvePath: function(DD) {
+          return DD
+        },
+        newLine: "\n",
+        useCaseSensitiveFileNames: !0,
+        write: function() {
+          return uD("write")
+        },
+        writeFile: function(JD, FD) {
+          DD.set(JD, FD)
+        },
+        deleteFile: function(JD) {
+          DD.delete(JD)
+        }
+      }
+    }
+
+    function eD(DD, JD, FD) {
+      var sD = new Map;
+      return {
+        compilerHost: kD({}, DD, {
+          getCanonicalFileName: function(DD) {
+            return DD
+          },
+          getDefaultLibFileName: function() {
+            return "/" + FD.getDefaultLibFileName(JD)
+          },
+          getNewLine: function() {
+            return DD.newLine
+          },
+          getSourceFile: function(kD, UD) {
+            var xD, dD;
+            return sD.get(kD) || (dD = FD.createSourceFile(kD, DD.readFile(kD), null != (xD = null != UD ? UD : JD.target) ? xD : zD(FD).target, !1), sD.set(dD.fileName, dD), dD)
+          },
+          useCaseSensitiveFileNames: function() {
+            return DD.useCaseSensitiveFileNames
           }
-        return bO
-      },
-      _getImageData24bits: function(OO, yO, EO, kO, LO, zO, nO, dO, BO) {
-        const HO = EO,
-          QO = OO.width,
-          hO = OO.height;
-        let VO, tO, gO = 0;
-        const wO = new Uint8Array(QO * hO * 4);
-        for (tO = kO; tO !== zO; tO += LO)
-          for (VO = nO; VO !== BO; VO += dO, gO += 3) wO[4 * (VO + QO * tO) + 3] = 255, wO[4 * (VO + QO * tO) + 2] = HO[gO + 0], wO[4 * (VO + QO * tO) + 1] = HO[gO + 1], wO[4 * (VO + QO * tO) + 0] = HO[gO + 2];
-        return wO
-      },
-      _getImageData32bits: function(OO, yO, EO, kO, LO, zO, nO, dO, BO) {
-        const HO = EO,
-          QO = OO.width,
-          hO = OO.height;
-        let VO, tO, gO = 0;
-        const wO = new Uint8Array(QO * hO * 4);
-        for (tO = kO; tO !== zO; tO += LO)
-          for (VO = nO; VO !== BO; VO += dO, gO += 4) wO[4 * (VO + QO * tO) + 2] = HO[gO + 0], wO[4 * (VO + QO * tO) + 1] = HO[gO + 1], wO[4 * (VO + QO * tO) + 0] = HO[gO + 2], wO[4 * (VO + QO * tO) + 3] = HO[gO + 3];
-        return wO
-      },
-      _getImageDataGrey8bits: function(OO, yO, EO, kO, LO, zO, nO, dO, BO) {
-        const HO = EO,
-          QO = OO.width,
-          hO = OO.height;
-        let VO, tO, gO, wO = 0;
-        const bO = new Uint8Array(QO * hO * 4);
-        for (gO = kO; gO !== zO; gO += LO)
-          for (tO = nO; tO !== BO; tO += dO, wO++) VO = HO[wO], bO[4 * (tO + QO * gO) + 0] = VO, bO[4 * (tO + QO * gO) + 1] = VO, bO[4 * (tO + QO * gO) + 2] = VO, bO[4 * (tO + QO * gO) + 3] = 255;
-        return bO
-      },
-      _getImageDataGrey16bits: function(OO, yO, EO, kO, LO, zO, nO, dO, BO) {
-        const HO = EO,
-          QO = OO.width,
-          hO = OO.height;
-        let VO, tO, gO = 0;
-        const wO = new Uint8Array(QO * hO * 4);
-        for (tO = kO; tO !== zO; tO += LO)
-          for (VO = nO; VO !== BO; VO += dO, gO += 2) wO[4 * (VO + QO * tO) + 0] = HO[gO + 0], wO[4 * (VO + QO * tO) + 1] = HO[gO + 0], wO[4 * (VO + QO * tO) + 2] = HO[gO + 0], wO[4 * (VO + QO * tO) + 3] = HO[gO + 1];
-        return wO
-      }
-    };
-    class dO {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".env not supported in Cube."
-      }
-      loadData(OO, yO, EO) {
-        const kO = new Uint8Array(OO.buffer, OO.byteOffset, OO.byteLength),
-          nO = LO(kO);
-        EO(nO.width, nO.height, yO.generateMipMaps, !1, (() => {
-          zO(yO, kO)
-        }))
+        }),
+        updateFile: function(JD) {
+          var FD = sD.has(JD.fileName);
+          return DD.writeFile(JD.fileName, JD.text), sD.set(JD.fileName, JD), FD
+        },
+        deleteFile: function(JD) {
+          var FD = sD.has(JD.fileName);
+          return sD.delete(JD.fileName), DD.deleteFile(JD.fileName), FD
+        }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

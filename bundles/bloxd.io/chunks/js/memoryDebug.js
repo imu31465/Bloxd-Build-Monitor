@@ -1,166 +1,166 @@
-export const id = 53;
-export const ids = [53];
+export const id = 56;
+export const ids = [56];
 export const modules = {
-  7159: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      startMemoryDebug: () => fO
+  7426: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      startMemoryDebug: () => qD
     });
-    var kO = EO(3171),
-      LO = EO(1527);
-    const zO = 6e4,
-      nO = 5,
-      dO = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const BO = 900,
-      HO = 30;
-    const QO = 2e3,
-      hO = 20,
-      VO = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class tO {
-      constructor(OO) {
-        this.startMs = OO, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var kD = FD(3289),
+      sD = FD(1633);
+    const UD = 6e4,
+      xD = 5,
+      dD = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const uD = 900,
+      pD = 30;
+    const zD = 2e3,
+      jD = 20,
+      tD = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class eD {
+      constructor(DD) {
+        this.startMs = DD, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(OO) {
+      sample(DD) {
         this.samples++;
-        for (const EO of VO) {
-          const kO = gO(OO[EO]);
-          var yO;
-          if (null !== kO) this.peak.set(EO, Math.max(null !== (yO = this.peak.get(EO)) && void 0 !== yO ? yO : kO, kO))
+        for (const FD of tD) {
+          const kD = yD(DD[FD]);
+          var JD;
+          if (null !== kD) this.peak.set(FD, Math.max(null !== (JD = this.peak.get(FD)) && void 0 !== JD ? JD : kD, kD))
         }
       }
-      inGame(OO, yO) {
-        this.sample(yO), null === this.inGameMs && (this.inGameMs = OO, this.inGameFootprintMiB = gO(yO.footprintMiB), this.inGameGpuMiB = gO(yO.gpuMiB))
+      inGame(DD, JD) {
+        this.sample(JD), null === this.inGameMs && (this.inGameMs = DD, this.inGameFootprintMiB = yD(JD.footprintMiB), this.inGameGpuMiB = yD(JD.gpuMiB))
       }
-      due(OO) {
-        return null !== this.inGameMs ? OO - this.inGameMs >= 6e4 ? "settled" : null : OO - this.startMs >= 3e5 ? "unplayable" : null
+      due(DD) {
+        return null !== this.inGameMs ? DD - this.inGameMs >= 6e4 ? "settled" : null : DD - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(OO, yO) {
-        const EO = [`join peak (${OO}): joinS=${wO(yO-this.startMs)}`];
-        null !== this.inGameMs && EO.push(`inGameS=${wO(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && EO.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && EO.push(`inGameGpuMiB=${this.inGameGpuMiB}`), EO.push(`samples=${this.samples}`);
-        for (const kO of VO) {
-          const OO = this.peak.get(kO);
-          void 0 !== OO && EO.push(`${kO}=${OO}`)
+      line(DD, JD) {
+        const FD = [`join peak (${DD}): joinS=${hD(JD-this.startMs)}`];
+        null !== this.inGameMs && FD.push(`inGameS=${hD(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && FD.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && FD.push(`inGameGpuMiB=${this.inGameGpuMiB}`), FD.push(`samples=${this.samples}`);
+        for (const kD of tD) {
+          const DD = this.peak.get(kD);
+          void 0 !== DD && FD.push(`${kD}=${DD}`)
         }
-        return EO.join(" ")
+        return FD.join(" ")
       }
     }
 
-    function gO(OO) {
-      return "number" === typeof OO && Number.isFinite(OO) ? OO : null
+    function yD(DD) {
+      return "number" === typeof DD && Number.isFinite(DD) ? DD : null
     }
 
-    function wO(OO) {
-      return Math.round(OO / 100) / 10
+    function hD(DD) {
+      return Math.round(DD / 100) / 10
     }
-    var bO = EO(21),
-      DO = EO(1133),
-      UO = EO(24);
-    const RO = [];
-    let KO = 0,
-      cO = null,
-      FO = 0;
+    var rD = FD(18),
+      GD = FD(1183),
+      BD = FD(22);
+    const LD = [];
+    let SD = 0,
+      fD = null,
+      nD = 0;
 
-    function fO() {
-      (0, LO.p)() && (0, LO.y)(vO), ZO(), setInterval(ZO, zO),
+    function qD() {
+      (0, sD.q)() && (0, sD.v)(CD), cD(), setInterval(cD, UD),
         function() {
-          let OO = bO.e.get("gameState");
-          (0, bO.l)(OO) && pO();
-          UO.l.subscribe("appManagerUpdated|gameState", (yO => {
-            const EO = function(OO, yO, EO, kO) {
-              return kO.loading(yO) && !kO.loading(OO) ? EO ? "restart" : "start" : EO ? kO.inGame(yO) ? "inGame" : kO.loading(yO) ? null : "end" : null
-            }(OO, yO, null !== cO, JO);
-            if (OO = yO, "restart" !== EO && "end" !== EO || mO("left"), "start" === EO || "restart" === EO) pO();
-            else if ("inGame" === EO) {
-              var kO;
-              null === (kO = cO) || void 0 === kO || kO.peak.inGame(performance.now(), GO().snapshot)
+          let DD = rD.e.get("gameState");
+          (0, rD.l)(DD) && VD();
+          BD.h.subscribe("appManagerUpdated|gameState", (JD => {
+            const FD = function(DD, JD, FD, kD) {
+              return kD.loading(JD) && !kD.loading(DD) ? FD ? "restart" : "start" : FD ? kD.inGame(JD) ? "inGame" : kD.loading(JD) ? null : "end" : null
+            }(DD, JD, null !== fD, ZD);
+            if (DD = JD, "restart" !== FD && "end" !== FD || bD("left"), "start" === FD || "restart" === FD) VD();
+            else if ("inGame" === FD) {
+              var kD;
+              null === (kD = fD) || void 0 === kD || kD.peak.inGame(performance.now(), ID().snapshot)
             }
           }))
         }()
     }
 
-    function GO() {
-      var OO;
+    function ID() {
+      var DD;
       const {
-        client: yO,
-        playedS: EO,
-        snapshot: LO
-      } = (0, DO.p)(), zO = null !== (OO = LO.wasmMainMiB) && void 0 !== OO ? OO : function() {
+        client: JD,
+        playedS: FD,
+        snapshot: sD
+      } = (0, GD.t)(), UD = null !== (DD = sD.wasmMainMiB) && void 0 !== DD ? DD : function() {
         try {
-          return (0, DO.X)((0, kO.w)().buffer.byteLength)
+          return (0, GD.W)((0, kD.r)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: yO,
-        playedS: EO,
+        client: JD,
+        playedS: FD,
         hidden: document.hidden,
         snapshot: {
-          ...LO,
-          wasmMainMiB: zO
+          ...sD,
+          wasmMainMiB: UD
         }
       }
     }
 
-    function ZO() {
-      const OO = GO(),
-        yO = function(OO) {
+    function cD() {
+      const DD = ID(),
+        JD = function(DD) {
           let {
-            client: yO,
-            playedS: EO,
-            hidden: kO,
-            snapshot: LO
-          } = OO;
-          const zO = [`client=${null!==yO&&void 0!==yO?yO:"none"}`];
-          null !== EO && zO.push(`playedS=${EO}`);
-          const nO = LO.pageAgeS;
-          "number" === typeof nO && zO.push(`pageAgeS=${nO}`), zO.push("hidden=" + (kO ? 1 : 0));
-          for (const BO of dO) {
-            const OO = LO[BO];
-            "number" === typeof OO && Number.isFinite(OO) && zO.push(`${BO}=${OO}`)
+            client: JD,
+            playedS: FD,
+            hidden: kD,
+            snapshot: sD
+          } = DD;
+          const UD = [`client=${null!==JD&&void 0!==JD?JD:"none"}`];
+          null !== FD && UD.push(`playedS=${FD}`);
+          const xD = sD.pageAgeS;
+          "number" === typeof xD && UD.push(`pageAgeS=${xD}`), UD.push("hidden=" + (kD ? 1 : 0));
+          for (const uD of dD) {
+            const DD = sD[uD];
+            "number" === typeof DD && Number.isFinite(DD) && UD.push(`${uD}=${DD}`)
           }
-          return zO.join(" ")
-        }(OO);
-      if (!(0, LO.p)()) return void(0, LO.j)("memory", yO);
-      RO.push(yO);
-      const EO = KO < HO && function(OO) {
+          return UD.join(" ")
+        }(DD);
+      if (!(0, sD.q)()) return void(0, sD.h)("memory", JD);
+      LD.push(JD);
+      const FD = SD < pD && function(DD) {
         let {
-          client: yO,
-          playedS: EO,
-          hidden: kO,
-          snapshot: LO
-        } = OO;
-        return "home" === yO && !0 === LO.afterJoin && !kO && null !== EO && EO < BO
-      }(OO);
-      EO && KO++, (EO || RO.length >= nO) && vO()
+          client: JD,
+          playedS: FD,
+          hidden: kD,
+          snapshot: sD
+        } = DD;
+        return "home" === JD && !0 === sD.afterJoin && !kD && null !== FD && FD < uD
+      }(DD);
+      FD && SD++, (FD || LD.length >= xD) && CD()
     }
 
-    function vO() {
-      for (const OO of RO.splice(0))(0, LO.j)("memory", OO)
+    function CD() {
+      for (const DD of LD.splice(0))(0, sD.h)("memory", DD)
     }
-    const JO = {
-      loading: bO.l,
-      inGame: OO => "inGame" === OO
+    const ZD = {
+      loading: rD.l,
+      inGame: DD => "inGame" === DD
     };
 
-    function pO() {
-      if (FO >= hO) return;
-      const OO = new tO(performance.now());
-      OO.sample(GO().snapshot);
-      const yO = setInterval((() => {
-        OO.sample(GO().snapshot);
-        const yO = OO.due(performance.now());
-        null !== yO && mO(yO)
-      }), QO);
-      cO = {
-        peak: OO,
-        timer: yO
+    function VD() {
+      if (nD >= jD) return;
+      const DD = new eD(performance.now());
+      DD.sample(ID().snapshot);
+      const JD = setInterval((() => {
+        DD.sample(ID().snapshot);
+        const JD = DD.due(performance.now());
+        null !== JD && bD(JD)
+      }), zD);
+      fD = {
+        peak: DD,
+        timer: JD
       }
     }
 
-    function mO(OO) {
-      null !== cO && (clearInterval(cO.timer), FO++, (0, LO.j)("memory", cO.peak.line(OO, performance.now())), cO = null)
+    function bD(DD) {
+      null !== fD && (clearInterval(fD.timer), nD++, (0, sD.h)("memory", fD.peak.line(DD, performance.now())), fD = null)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

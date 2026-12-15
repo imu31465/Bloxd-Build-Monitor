@@ -1,194 +1,194 @@
 export const id = 45;
 export const ids = [45];
 export const modules = {
-  37654: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => BO,
-      h: () => VO,
-      i: () => QO,
-      m: () => dO,
-      p: () => hO,
-      s: () => nO
+  38193: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => uD,
+      e: () => tD,
+      i: () => zD,
+      l: () => dD,
+      o: () => jD,
+      r: () => xD
     });
-    var kO = EO(2158);
-    let LO = !1;
-    const zO = [];
+    var kD = FD(2481);
+    let sD = !1;
+    const UD = [];
 
-    function nO(OO) {
-      if (OO !== LO) {
-        LO = OO;
-        for (const OO of zO) OO()
+    function xD(DD) {
+      if (DD !== sD) {
+        sD = DD;
+        for (const DD of UD) DD()
       }
     }
 
-    function dO(OO) {
-      zO.push(OO)
+    function dD(DD) {
+      UD.push(DD)
     }
 
-    function BO() {
-      return LO
+    function uD() {
+      return sD
     }
-    const HO = [];
+    const pD = [];
 
-    function QO() {
-      for (const OO of HO) OO()
-    }
-
-    function hO(OO) {
-      HO.push(OO)
+    function zD() {
+      for (const DD of pD) DD()
     }
 
-    function VO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return LO || (0, kO.isTextEntry)(OO)
+    function jD(DD) {
+      pD.push(DD)
+    }
+
+    function tD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return sD || (0, kD.isTextEntry)(DD)
     }
   },
-  11727: (OO, yO, EO) => {
-    function kO(OO, yO) {
-      return 0 === OO.length ? 0 : OO[Math.min(OO.length - 1, Math.floor(yO * OO.length))]
+  12071: (DD, JD, FD) => {
+    function kD(DD, JD) {
+      return 0 === DD.length ? 0 : DD[Math.min(DD.length - 1, Math.floor(JD * DD.length))]
     }
 
-    function LO(OO) {
-      return OO.toFixed(1)
+    function sD(DD) {
+      return DD.toFixed(1)
     }
-    EO.d(yO, {
-      d: () => LO,
-      f: () => kO
+    FD.d(JD, {
+      d: () => sD,
+      h: () => kD
     })
   },
-  37640: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      FIRST_SUMMARIES_FOR_MS: () => rO,
-      FIRST_SUMMARY_MS: () => PO,
-      FrameDebugLog: () => ky,
-      OUTLIER_BURST: () => AO,
-      OUTLIER_MS: () => WO,
-      OUTLIER_REFILL_MS: () => eO,
-      SUMMARY_MS: () => CO,
-      startFrameDebug: () => zy
+  38175: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      FIRST_SUMMARIES_FOR_MS: () => OD,
+      FIRST_SUMMARY_MS: () => lD,
+      FrameDebugLog: () => kJ,
+      OUTLIER_BURST: () => XD,
+      OUTLIER_MS: () => QD,
+      OUTLIER_REFILL_MS: () => wD,
+      SUMMARY_MS: () => PD,
+      startFrameDebug: () => UJ
     });
-    var kO = EO(7271),
-      LO = EO(7262),
-      zO = EO(11727),
-      nO = EO(1527),
-      dO = EO(7132),
-      BO = EO(1245),
-      HO = EO(1235),
-      QO = EO(1541),
-      hO = EO(24),
-      VO = EO(37645);
-    const tO = 9e4;
+    var kD = FD(7546),
+      sD = FD(7537),
+      UD = FD(12071),
+      xD = FD(1633),
+      dD = FD(7405),
+      uD = FD(1334),
+      pD = FD(1324),
+      zD = FD(1647),
+      jD = FD(22),
+      tD = FD(38179);
+    const eD = 9e4;
 
-    function gO(OO) {
+    function yD(DD) {
       requestAnimationFrame((() => {
-        setTimeout(OO, 0)
+        setTimeout(DD, 0)
       }))
     }
 
-    function wO(OO) {
-      return performance.getEntriesByName(OO, "mark").map((OO => OO.startTime))
+    function hD(DD) {
+      return performance.getEntriesByName(DD, "mark").map((DD => DD.startTime))
     }
 
-    function bO(OO) {
-      return function(OO) {
-        if (OO.length <= 70) return OO;
-        const yO = Math.floor(33.5);
-        return `${OO.slice(0,yO)}...${OO.slice(OO.length-(67-yO))}`
-      }(OO.replace(/^https?:\/\//, ""))
+    function rD(DD) {
+      return function(DD) {
+        if (DD.length <= 70) return DD;
+        const JD = Math.floor(33.5);
+        return `${DD.slice(0,JD)}...${DD.slice(DD.length-(67-JD))}`
+      }(DD.replace(/^https?:\/\//, ""))
     }
 
-    function DO(OO) {
+    function GD(DD) {
       return {
-        source: (0, QO.u)(OO.sourceURL, 1 / 0),
-        invoker: (0, QO.i)(OO.invoker, OO.invokerType, 1 / 0)
+        source: (0, zD.p)(DD.sourceURL, 1 / 0),
+        invoker: (0, zD.l)(DD.invoker, DD.invokerType, 1 / 0)
       }
     }
 
-    function UO(OO) {
+    function BD(DD) {
       const {
-        source: yO,
-        invoker: EO
-      } = DO(OO), kO = [OO.invokerType || "-"];
-      EO !== yO && kO.push(bO(EO)), kO.push(`src ${""===yO?"-":bO(yO)}`), OO.sourceCharPosition >= 0 && kO.push(`@${OO.sourceCharPosition}`);
-      const LO = (0, QO.g)(OO.sourceFunctionName).slice(0, 70);
-      return "" !== LO && kO.push(`fn ${LO}`), kO.join(" ")
+        source: JD,
+        invoker: FD
+      } = GD(DD), kD = [DD.invokerType || "-"];
+      FD !== JD && kD.push(rD(FD)), kD.push(`src ${""===JD?"-":rD(JD)}`), DD.sourceCharPosition >= 0 && kD.push(`@${DD.sourceCharPosition}`);
+      const sD = (0, zD.h)(DD.sourceFunctionName).slice(0, 70);
+      return "" !== sD && kD.push(`fn ${sD}`), kD.join(" ")
     }
 
-    function RO(OO) {
+    function LD(DD) {
       const {
-        source: yO,
-        invoker: EO
-      } = DO(OO);
-      return [OO.invokerType, EO, yO, OO.sourceFunctionName, OO.sourceCharPosition].join("\n")
+        source: JD,
+        invoker: FD
+      } = GD(DD);
+      return [DD.invokerType, FD, JD, DD.sourceFunctionName, DD.sourceCharPosition].join("\n")
     }
 
-    function KO(OO, yO) {
-      const EO = yO.startTime + yO.duration;
-      return EO > OO.joinMs && EO <= OO.untilMs && (null === OO.endedAtMs || yO.startTime <= OO.endedAtMs)
+    function SD(DD, JD) {
+      const FD = JD.startTime + JD.duration;
+      return FD > DD.joinMs && FD <= DD.untilMs && (null === DD.endedAtMs || JD.startTime <= DD.endedAtMs)
     }
-    class cO {
-      constructor(OO) {
-        var yO, EO;
-        this.deps = OO, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
-          const OO = this.window;
-          if (null === OO) return;
-          OO.endedAtMs = performance.now();
-          const yO = () => {
-            this.window === OO && this.close()
+    class fD {
+      constructor(DD) {
+        var JD, FD;
+        this.deps = DD, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
+          const DD = this.window;
+          if (null === DD) return;
+          DD.endedAtMs = performance.now();
+          const JD = () => {
+            this.window === DD && this.close()
           };
-          OO.timer = setTimeout(yO, 15e3), this.afterNextFrame(yO)
-        }, this.marks = null !== (yO = OO.marks) && void 0 !== yO ? yO : wO, this.afterNextFrame = null !== (EO = OO.afterNextFrame) && void 0 !== EO ? EO : gO
+          DD.timer = setTimeout(JD, 15e3), this.afterNextFrame(JD)
+        }, this.marks = null !== (JD = DD.marks) && void 0 !== JD ? JD : hD, this.afterNextFrame = null !== (FD = DD.afterNextFrame) && void 0 !== FD ? FD : yD
       }
-      onEntry(OO) {
-        const yO = OO.startTime + OO.duration,
-          EO = this.window,
-          kO = this.cutWindow,
-          LO = this.loggedWindow;
-        if (null !== kO && KO(kO, OO) ? this.addToWindow(kO, OO) : null !== EO && KO(EO, OO) ? this.addToWindow(EO, OO) : null !== LO && KO(LO, OO) && LO.lateFrames < 3 && (LO.lateFrames++, this.logLateFrame(LO, OO)), Math.max(OO.blockingDuration, (0, QO.q)(OO)) < 1e3) return;
-        const zO = this.marks(VO.e)[0];
-        void 0 === zO || yO <= zO || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(OO)))
+      onEntry(DD) {
+        const JD = DD.startTime + DD.duration,
+          FD = this.window,
+          kD = this.cutWindow,
+          sD = this.loggedWindow;
+        if (null !== kD && SD(kD, DD) ? this.addToWindow(kD, DD) : null !== FD && SD(FD, DD) ? this.addToWindow(FD, DD) : null !== sD && SD(sD, DD) && sD.lateFrames < 3 && (sD.lateFrames++, this.logLateFrame(sD, DD)), Math.max(DD.blockingDuration, (0, zD.o)(DD)) < 1e3) return;
+        const UD = this.marks(tD.h)[0];
+        void 0 === UD || JD <= UD || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(DD)))
       }
       get dropped() {
         return this.droppedFrames
       }
-      joined(OO) {
-        var yO;
-        const EO = null !== (yO = this.marks(VO.e).at(-1)) && void 0 !== yO ? yO : OO;
-        if (EO === this.lastOpenedJoinMs) return;
-        const kO = this.window;
-        this.open(EO, OO, !1), null !== kO && (clearTimeout(kO.timer), kO.untilMs = EO, this.cutWindow = kO, this.deps.drain(), this.cutWindow = null, this.logWindow(kO, "cut by join"))
+      joined(DD) {
+        var JD;
+        const FD = null !== (JD = this.marks(tD.h).at(-1)) && void 0 !== JD ? JD : DD;
+        if (FD === this.lastOpenedJoinMs) return;
+        const kD = this.window;
+        this.open(FD, DD, !1), null !== kD && (clearTimeout(kD.timer), kD.untilMs = FD, this.cutWindow = kD, this.deps.drain(), this.cutWindow = null, this.logWindow(kD, "cut by join"))
       }
-      playable(OO) {
-        const yO = this.window;
-        if (null === yO || null !== yO.firstView || null !== yO.endedAtMs) return;
-        const EO = this.marks(VO.c).at(-1);
-        this.setFirstView(yO, void 0 !== EO && EO > yO.joinMs ? {
-          atMs: EO,
+      playable(DD) {
+        const JD = this.window;
+        if (null === JD || null !== JD.firstView || null !== JD.endedAtMs) return;
+        const FD = this.marks(tD.d).at(-1);
+        this.setFirstView(JD, void 0 !== FD && FD > JD.joinMs ? {
+          atMs: FD,
           anchor: "mark"
         } : {
-          atMs: OO,
+          atMs: DD,
           anchor: "playable event"
-        }, OO)
+        }, DD)
       }
-      lateStart(OO) {
-        const yO = this.marks(VO.e).at(-1);
-        if (void 0 === yO || yO === this.lastOpenedJoinMs || OO - yO >= tO) return;
-        const EO = this.open(yO, OO, !0),
-          kO = this.marks(VO.c).at(-1);
-        void 0 !== kO && kO > yO && this.setFirstView(EO, {
-          atMs: kO,
+      lateStart(DD) {
+        const JD = this.marks(tD.h).at(-1);
+        if (void 0 === JD || JD === this.lastOpenedJoinMs || DD - JD >= eD) return;
+        const FD = this.open(JD, DD, !0),
+          kD = this.marks(tD.d).at(-1);
+        void 0 !== kD && kD > JD && this.setFirstView(FD, {
+          atMs: kD,
           anchor: "mark"
-        }, OO)
+        }, DD)
       }
       hide() {
-        const OO = this.window;
-        null === OO || OO.hiddenLogged || (OO.hiddenLogged = !0, this.deps.drain(), this.logWindow(OO, "so far, tab hidden"))
+        const DD = this.window;
+        null === DD || DD.hiddenLogged || (DD.hiddenLogged = !0, this.deps.drain(), this.logWindow(DD, "so far, tab hidden"))
       }
-      open(OO, yO, EO) {
-        this.lastOpenedJoinMs = OO;
-        const kO = {
-          joinMs: OO,
-          lateStart: EO,
+      open(DD, JD, FD) {
+        this.lastOpenedJoinMs = DD;
+        const kD = {
+          joinMs: DD,
+          lateStart: FD,
           firstView: null,
           frames: 0,
           durationMs: 0,
@@ -196,177 +196,177 @@ export const modules = {
           scriptMs: 0,
           keys: new Map,
           otherMs: 0,
-          timer: setTimeout(this.timedOut, Math.max(0, OO + tO - yO)),
+          timer: setTimeout(this.timedOut, Math.max(0, DD + eD - JD)),
           hiddenLogged: !1,
           endedAtMs: null,
           untilMs: 1 / 0,
           lateFrames: 0
         };
-        return this.window = kO, kO
+        return this.window = kD, kD
       }
-      setFirstView(OO, yO, EO) {
-        OO.firstView = yO, clearTimeout(OO.timer);
-        const kO = Math.min(yO.atMs + 2e4, OO.joinMs + tO);
-        OO.timer = setTimeout(this.timedOut, Math.max(0, kO - EO))
+      setFirstView(DD, JD, FD) {
+        DD.firstView = JD, clearTimeout(DD.timer);
+        const kD = Math.min(JD.atMs + 2e4, DD.joinMs + eD);
+        DD.timer = setTimeout(this.timedOut, Math.max(0, kD - FD))
       }
-      addToWindow(OO, yO) {
-        OO.frames++, OO.durationMs += yO.duration, OO.blockingMs += yO.blockingDuration, OO.scriptMs += (0, QO.q)(yO);
-        for (const EO of yO.scripts) {
-          const yO = RO(EO),
-            kO = OO.keys.get(yO);
-          void 0 !== kO ? (kO.ms += EO.duration, kO.count++) : OO.keys.size < 64 ? OO.keys.set(yO, {
-            ms: EO.duration,
+      addToWindow(DD, JD) {
+        DD.frames++, DD.durationMs += JD.duration, DD.blockingMs += JD.blockingDuration, DD.scriptMs += (0, zD.o)(JD);
+        for (const FD of JD.scripts) {
+          const JD = LD(FD),
+            kD = DD.keys.get(JD);
+          void 0 !== kD ? (kD.ms += FD.duration, kD.count++) : DD.keys.size < 64 ? DD.keys.set(JD, {
+            ms: FD.duration,
             count: 1,
-            names: UO(EO)
-          }) : OO.otherMs += EO.duration
+            names: BD(FD)
+          }) : DD.otherMs += FD.duration
         }
       }
       close() {
         this.deps.drain();
-        const OO = this.window;
-        null !== OO && (this.window = null, clearTimeout(OO.timer), this.logWindow(OO, null), this.loggedWindow = OO)
+        const DD = this.window;
+        null !== DD && (this.window = null, clearTimeout(DD.timer), this.logWindow(DD, null), this.loggedWindow = DD)
       }
-      logLateFrame(OO, yO) {
-        this.deps.log(`join late frame (window from ${Math.round(OO.joinMs)} ms): ${Math.round(yO.duration)} ms at ${Math.round(yO.startTime)} ms, blocking ${Math.round(yO.blockingDuration)}, script ${Math.round((0,QO.q)(yO))}`);
-        const EO = [...yO.scripts].sort(((OO, yO) => yO.duration - OO.duration))[0];
-        void 0 !== EO && this.deps.log(`join late s1 ${Math.round(EO.duration)} ms ${UO(EO)}`)
+      logLateFrame(DD, JD) {
+        this.deps.log(`join late frame (window from ${Math.round(DD.joinMs)} ms): ${Math.round(JD.duration)} ms at ${Math.round(JD.startTime)} ms, blocking ${Math.round(JD.blockingDuration)}, script ${Math.round((0,zD.o)(JD))}`);
+        const FD = [...JD.scripts].sort(((DD, JD) => JD.duration - DD.duration))[0];
+        void 0 !== FD && this.deps.log(`join late s1 ${Math.round(FD.duration)} ms ${BD(FD)}`)
       }
-      logWindow(OO, yO) {
-        var EO;
-        const kO = null !== (EO = OO.endedAtMs) && void 0 !== EO ? EO : performance.now(),
-          LO = [null === OO.firstView ? "no first view yet" : `first view +${((OO.firstView.atMs-OO.joinMs)/1e3).toFixed(1)} s (${OO.firstView.anchor})`, `window ${((kO-OO.joinMs)/1e3).toFixed(1)} s`, `${OO.frames} frames ${Math.round(OO.durationMs)} ms, blocking ${Math.round(OO.blockingMs)}, script ${Math.round(OO.scriptMs)}`, `keys ${OO.keys.size} (other ${Math.round(OO.otherMs)} ms)`];
-        null !== yO && LO.push(yO), this.deps.log(`join loafs${OO.lateStart?" (late start)":""}: ${LO.join(", ")}`);
-        [...OO.keys.values()].sort(((OO, yO) => yO.ms - OO.ms)).slice(0, 5).forEach(((OO, yO) => {
-          this.deps.log(`join s${yO+1} ${Math.round(OO.ms)} ms x${OO.count} ${OO.names}`)
+      logWindow(DD, JD) {
+        var FD;
+        const kD = null !== (FD = DD.endedAtMs) && void 0 !== FD ? FD : performance.now(),
+          sD = [null === DD.firstView ? "no first view yet" : `first view +${((DD.firstView.atMs-DD.joinMs)/1e3).toFixed(1)} s (${DD.firstView.anchor})`, `window ${((kD-DD.joinMs)/1e3).toFixed(1)} s`, `${DD.frames} frames ${Math.round(DD.durationMs)} ms, blocking ${Math.round(DD.blockingMs)}, script ${Math.round(DD.scriptMs)}`, `keys ${DD.keys.size} (other ${Math.round(DD.otherMs)} ms)`];
+        null !== JD && sD.push(JD), this.deps.log(`join loafs${DD.lateStart?" (late start)":""}: ${sD.join(", ")}`);
+        [...DD.keys.values()].sort(((DD, JD) => JD.ms - DD.ms)).slice(0, 5).forEach(((DD, JD) => {
+          this.deps.log(`join s${JD+1} ${Math.round(DD.ms)} ms x${DD.count} ${DD.names}`)
         }))
       }
-      logLongFrame(OO) {
-        const yO = OO.startTime + OO.duration,
-          EO = OO.renderStart > 0 ? yO - OO.renderStart : 0,
-          kO = OO.styleAndLayoutStart > 0 ? yO - OO.styleAndLayoutStart : 0;
-        this.deps.log(`loaf ${Math.round(OO.duration)} ms at ${Math.round(OO.startTime)} ms: blocking ${Math.round(OO.blockingDuration)}, script ${Math.round((0,QO.q)(OO))}, render ${Math.round(EO)}, style/layout ${Math.round(kO)}, ${OO.scripts.length} scripts, menus ${this.deps.openMenus()}`);
-        [...OO.scripts].sort(((OO, yO) => yO.duration - OO.duration)).slice(0, 3).forEach(((OO, yO) => {
-          this.deps.log(`loaf s${yO+1} ${Math.round(OO.duration)} ms forced ${Math.round(OO.forcedStyleAndLayoutDuration)} ${UO(OO)}`)
+      logLongFrame(DD) {
+        const JD = DD.startTime + DD.duration,
+          FD = DD.renderStart > 0 ? JD - DD.renderStart : 0,
+          kD = DD.styleAndLayoutStart > 0 ? JD - DD.styleAndLayoutStart : 0;
+        this.deps.log(`loaf ${Math.round(DD.duration)} ms at ${Math.round(DD.startTime)} ms: blocking ${Math.round(DD.blockingDuration)}, script ${Math.round((0,zD.o)(DD))}, render ${Math.round(FD)}, style/layout ${Math.round(kD)}, ${DD.scripts.length} scripts, menus ${this.deps.openMenus()}`);
+        [...DD.scripts].sort(((DD, JD) => JD.duration - DD.duration)).slice(0, 3).forEach(((DD, JD) => {
+          this.deps.log(`loaf s${JD+1} ${Math.round(DD.duration)} ms forced ${Math.round(DD.forcedStyleAndLayoutDuration)} ${BD(DD)}`)
         }))
       }
     }
-    var FO = EO(1546);
-    class fO {
+    var nD = FD(1654);
+    class qD {
       constructor() {
-        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = OO => {
-          var yO;
-          const EO = OO;
-          this.add(EO.startTime, EO.duration, EO.blockingDuration, (0, QO.q)(EO)), null === (yO = this.listener) || void 0 === yO || yO.call(this, EO)
-        }, this.onLongTask = OO => {
-          this.add(OO.startTime, OO.duration, 0, 0)
-        }, this.loafObserver = (0, FO.c)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, FO.c)("longtask", this.onLongTask) ? "longtask" : null
+        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = DD => {
+          var JD;
+          const FD = DD;
+          this.add(FD.startTime, FD.duration, FD.blockingDuration, (0, zD.o)(FD)), null === (JD = this.listener) || void 0 === JD || JD.call(this, FD)
+        }, this.onLongTask = DD => {
+          this.add(DD.startTime, DD.duration, 0, 0)
+        }, this.loafObserver = (0, nD.e)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, nD.e)("longtask", this.onLongTask) ? "longtask" : null
       }
-      listen(OO) {
-        this.listener = OO
+      listen(DD) {
+        this.listener = DD
       }
       drain() {
-        var OO;
-        null === (OO = this.loafObserver) || void 0 === OO || OO.takeRecords().forEach(this.onLongFrame)
+        var DD;
+        null === (DD = this.loafObserver) || void 0 === DD || DD.takeRecords().forEach(this.onLongFrame)
       }
-      add(OO, yO, EO, kO) {
-        this.entries.set([OO, yO, EO, kO], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
+      add(DD, JD, FD, kD) {
+        this.entries.set([DD, JD, FD, kD], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
       }
-      describe(OO, yO) {
+      describe(DD, JD) {
         if (null === this.kind) return "long tasks n/a";
-        let EO = 0,
-          kO = 0,
-          LO = 0,
-          zO = 0;
-        for (let dO = 0; dO < this.size; dO++) {
-          const nO = 4 * dO,
-            BO = this.entries[nO] + this.entries[nO + 1];
-          BO > OO && BO <= yO + 2 && (EO++, kO += this.entries[nO + 1], LO += this.entries[nO + 2], zO += this.entries[nO + 3])
+        let FD = 0,
+          kD = 0,
+          sD = 0,
+          UD = 0;
+        for (let dD = 0; dD < this.size; dD++) {
+          const xD = 4 * dD,
+            uD = this.entries[xD] + this.entries[xD + 1];
+          uD > DD && uD <= JD + 2 && (FD++, kD += this.entries[xD + 1], sD += this.entries[xD + 2], UD += this.entries[xD + 3])
         }
-        const nO = "loaf" === this.kind && EO > 0 ? ` (blocking ${LO.toFixed(0)}, script ${zO.toFixed(0)})` : "";
-        return `${EO} ${this.kind} ${kO.toFixed(0)} ms${nO}`
+        const xD = "loaf" === this.kind && FD > 0 ? ` (blocking ${sD.toFixed(0)}, script ${UD.toFixed(0)})` : "";
+        return `${FD} ${this.kind} ${kD.toFixed(0)} ms${xD}`
       }
     }
-    var GO = EO(37650);
-    const ZO = 1e4;
+    var ID = FD(38188);
+    const cD = 1e4;
 
-    function vO(OO) {
-      return Math.round(OO).toString()
+    function CD(DD) {
+      return Math.round(DD).toString()
     }
 
-    function JO(OO, yO) {
-      return OO < 0 ? "not yet" : OO < yO ? "before the join" : `+${((OO-yO)/1e3).toFixed(1)} s`
+    function ZD(DD, JD) {
+      return DD < 0 ? "not yet" : DD < JD ? "before the join" : `+${((DD-JD)/1e3).toFixed(1)} s`
     }
-    let pO = !1,
-      mO = null;
+    let VD = !1,
+      bD = null;
 
-    function jO(OO, yO, EO) {
-      (0, nO.j)("frame", function(OO, yO, EO, kO, LO) {
-        const zO = EO.textureMs - yO.textureMs,
-          nO = EO.rasterMs - yO.rasterMs,
-          dO = EO.encodeMs - yO.encodeMs,
-          BO = EO.modelMs - yO.modelMs,
-          HO = EO.pageDraws - yO.pageDraws,
-          QO = EO.modelPageDraws - yO.modelPageDraws;
-        return `icons ${OO} (${JO(LO,kO)}): page ${HO+QO} drawn (models ${QO}), ${vO(zO+nO+dO+BO)} ms main thread (textures ${vO(zO)}, raster ${vO(nO)}, encode ${vO(dO)}, models ${vO(BO)}), longest piece ${vO(EO.maxMs)} ms; worker ${EO.workerDraws-yO.workerDraws} drawn, asked ${JO(EO.workerAskedMs,kO)}, started ${JO(EO.workerStartedMs,kO)}`
-      }(OO, yO, (0, GO.b)(), EO, performance.now()))
+    function TD(DD, JD, FD) {
+      (0, xD.h)("frame", function(DD, JD, FD, kD, sD) {
+        const UD = FD.textureMs - JD.textureMs,
+          xD = FD.rasterMs - JD.rasterMs,
+          dD = FD.encodeMs - JD.encodeMs,
+          uD = FD.modelMs - JD.modelMs,
+          pD = FD.pageDraws - JD.pageDraws,
+          zD = FD.modelPageDraws - JD.modelPageDraws;
+        return `icons ${DD} (${ZD(sD,kD)}): page ${pD+zD} drawn (models ${zD}), ${CD(UD+xD+dD+uD)} ms main thread (textures ${CD(UD)}, raster ${CD(xD)}, encode ${CD(dD)}, models ${CD(uD)}), longest piece ${CD(FD.maxMs)} ms; worker ${FD.workerDraws-JD.workerDraws} drawn, asked ${ZD(FD.workerAskedMs,kD)}, started ${ZD(FD.workerStartedMs,kD)}`
+      }(DD, JD, (0, ID.b)(), FD, performance.now()))
     }
-    var sO = EO(11718),
-      oO = EO(37654);
-    const iO = 250,
-      lO = 40,
-      TO = 240,
-      uO = "ChatInput";
-    let qO = !1;
+    var iD = FD(12062),
+      mD = FD(38193);
+    const KD = 250,
+      ED = 40,
+      YD = 240,
+      MD = "ChatInput";
+    let ND = !1;
 
-    function xO(OO) {
-      let yO = 0;
-      return EO => {
-        yO >= OO || (yO++, (0, nO.j)("frame", `${EO}${yO===OO?" (last of these lines)":""}`))
+    function aD(DD) {
+      let JD = 0;
+      return FD => {
+        JD >= DD || (JD++, (0, xD.h)("frame", `${FD}${JD===DD?" (last of these lines)":""}`))
       }
     }
 
-    function NO() {
-      if (qO) return;
-      qO = !0;
-      const OO = xO(lO),
-        yO = xO(lO),
-        EO = xO(TO);
-      let kO = 0,
-        LO = !1,
-        nO = 0,
-        dO = 0,
-        BO = 0,
-        HO = 0,
-        QO = null;
+    function RD() {
+      if (ND) return;
+      ND = !0;
+      const DD = aD(ED),
+        JD = aD(ED),
+        FD = aD(YD);
+      let kD = 0,
+        sD = !1,
+        xD = 0,
+        dD = 0,
+        uD = 0,
+        pD = 0,
+        zD = null;
 
-      function hO() {
-        null !== QO && (clearTimeout(QO), QO = null), 0 !== BO && (EO(`chat keys ${BO} in ${(0,zO.d)(performance.now()-HO)} ms from ${(0,zO.d)(HO)} ms`), BO = 0, dO++)
+      function jD() {
+        null !== zD && (clearTimeout(zD), zD = null), 0 !== uD && (FD(`chat keys ${uD} in ${(0,UD.d)(performance.now()-pD)} ms from ${(0,UD.d)(pD)} ms`), uD = 0, dD++)
       }
 
-      function VO() {
-        let yO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        kO = performance.now(), LO = !1, nO = 0, dO = 0, OO(`chat ${yO?"already open":"opened"} at ${(0,zO.d)(kO)} ms`)
-      }(0, oO.m)((() => {
-        (0, oO.e)() ? VO(): function() {
-          hO();
-          const OO = performance.now();
-          yO(`chat closed (${LO?"sent":"not sent"}) at ${(0,zO.d)(OO)} ms: open ${(0,zO.d)(OO-kO)} ms, ${nO} keys in ${dO} batches`)
+      function tD() {
+        let JD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        kD = performance.now(), sD = !1, xD = 0, dD = 0, DD(`chat ${JD?"already open":"opened"} at ${(0,UD.d)(kD)} ms`)
+      }(0, mD.l)((() => {
+        (0, mD.c)() ? tD(): function() {
+          jD();
+          const DD = performance.now();
+          JD(`chat closed (${sD?"sent":"not sent"}) at ${(0,UD.d)(DD)} ms: open ${(0,UD.d)(DD-kD)} ms, ${xD} keys in ${dD} batches`)
         }()
-      })), (0, oO.p)((() => {
-        (0, oO.e)() && (LO = !0)
-      })), document.addEventListener("input", (OO => {
-        (0, oO.e)() && OO.target instanceof HTMLElement && OO.target.classList.contains(uO) && (nO++, 0 === BO && (HO = performance.now(), QO = setTimeout(hO, iO)), BO++)
+      })), (0, mD.o)((() => {
+        (0, mD.c)() && (sD = !0)
+      })), document.addEventListener("input", (DD => {
+        (0, mD.c)() && DD.target instanceof HTMLElement && DD.target.classList.contains(MD) && (xD++, 0 === uD && (pD = performance.now(), zD = setTimeout(jD, KD)), uD++)
       }), {
         capture: !0,
         passive: !0
-      }), (0, oO.e)() && VO(!0)
+      }), (0, mD.c)() && tD(!0)
     }
-    var IO = EO(37660);
+    var HD = FD(38198);
 
-    function YO(OO, yO) {
-      return yO < 0 || OO < yO ? OO : OO - yO
+    function oD(DD, JD) {
+      return JD < 0 || DD < JD ? DD : DD - JD
     }
-    class XO {
+    class gD {
       constructor() {
         this.source = null, this.now = {
           chunksReceived: -1,
@@ -386,15 +386,15 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = 0, this.hidden = new IO.c, this.hiddenBefore = {
+        }, this.lastMs = 0, this.hidden = new HD.d, this.hiddenBefore = {
           changes: 0,
           hiddenMs: 0
         }
       }
-      setSource(OO) {
-        this.source = OO
+      setSource(DD) {
+        this.source = DD
       }
-      start(OO) {
+      start(DD) {
         this.before = {
           chunksReceived: -1,
           chunksCancelled: -1,
@@ -404,148 +404,148 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = OO
+        }, this.lastMs = DD
       }
-      take(OO) {
-        var yO;
-        const EO = [];
-        if (!0 === (null === (yO = this.source) || void 0 === yO ? void 0 : yO.call(this, this.now)) && (kO = this.now, LO = this.before, kO.chunksReceived !== LO.chunksReceived || kO.chunksCancelled !== LO.chunksCancelled || kO.chunksStored !== LO.chunksStored || kO.jobsSent !== LO.jobsSent || kO.jobsDone !== LO.jobsDone || kO.jobsInFlight !== LO.jobsInFlight || kO.workersLive !== LO.workersLive || kO.workersRetired !== LO.workersRetired)) {
-          EO.push(function(OO, yO) {
-            const EO = [`chunks +${YO(OO.chunksReceived,yO.chunksReceived)} got`, `+${YO(OO.chunksCancelled,yO.chunksCancelled)} cancelled`];
-            OO.chunksStored >= 0 && EO.push(`${OO.chunksStored} stored`);
-            const kO = `jobs +${YO(OO.jobsSent,yO.jobsSent)} sent, +${YO(OO.jobsDone,yO.jobsDone)} done, ${OO.jobsInFlight} in flight`;
-            return `${EO.join(", ")}; ${kO}; workers ${OO.workersLive} live, ${OO.workersRetired} retired`
+      take(DD) {
+        var JD;
+        const FD = [];
+        if (!0 === (null === (JD = this.source) || void 0 === JD ? void 0 : JD.call(this, this.now)) && (kD = this.now, sD = this.before, kD.chunksReceived !== sD.chunksReceived || kD.chunksCancelled !== sD.chunksCancelled || kD.chunksStored !== sD.chunksStored || kD.jobsSent !== sD.jobsSent || kD.jobsDone !== sD.jobsDone || kD.jobsInFlight !== sD.jobsInFlight || kD.workersLive !== sD.workersLive || kD.workersRetired !== sD.workersRetired)) {
+          FD.push(function(DD, JD) {
+            const FD = [`chunks +${oD(DD.chunksReceived,JD.chunksReceived)} got`, `+${oD(DD.chunksCancelled,JD.chunksCancelled)} cancelled`];
+            DD.chunksStored >= 0 && FD.push(`${DD.chunksStored} stored`);
+            const kD = `jobs +${oD(DD.jobsSent,JD.jobsSent)} sent, +${oD(DD.jobsDone,JD.jobsDone)} done, ${DD.jobsInFlight} in flight`;
+            return `${FD.join(", ")}; ${kD}; workers ${DD.workersLive} live, ${DD.workersRetired} retired`
           }(this.now, this.before));
-          const OO = this.before;
-          this.before = this.now, this.now = OO
+          const DD = this.before;
+          this.before = this.now, this.now = DD
         }
-        var kO, LO;
-        const zO = this.hidden.totals(OO),
-          nO = zO.changes - this.hiddenBefore.changes,
-          dO = zO.hiddenMs - this.hiddenBefore.hiddenMs;
-        if ((nO > 0 || dO > 0) && (EO.push((0, IO.e)({
-            changes: nO,
-            hiddenMs: dO
-          })), this.hiddenBefore = zO), 0 === EO.length) return null;
-        const BO = `load ${Math.round((OO-this.lastMs)/1e3)}s: ${EO.join("; ")}`;
-        return this.lastMs = OO, BO
+        var kD, sD;
+        const UD = this.hidden.totals(DD),
+          xD = UD.changes - this.hiddenBefore.changes,
+          dD = UD.hiddenMs - this.hiddenBefore.hiddenMs;
+        if ((xD > 0 || dD > 0) && (FD.push((0, HD.h)({
+            changes: xD,
+            hiddenMs: dD
+          })), this.hiddenBefore = UD), 0 === FD.length) return null;
+        const uD = `load ${Math.round((DD-this.lastMs)/1e3)}s: ${FD.join("; ")}`;
+        return this.lastMs = DD, uD
       }
     }
-    class aO {
+    class vD {
       constructor() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.run = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
       drawn() {
         this.run = 0
       }
-      add(OO, yO, EO) {
-        this.count++, "paced" === OO ? this.paced++ : "skipped" === OO && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = yO, this.longestAhead = EO)
+      add(DD, JD, FD) {
+        this.count++, "paced" === DD ? this.paced++ : "skipped" === DD && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = JD, this.longestAhead = FD)
       }
       describe() {
         if (0 === this.count) return "0 undrawn";
-        const OO = this.count - this.paced - this.skipped;
-        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${OO} other, longest ${this.longest} in ${(0,zO.d)(this.longestMs)} ms at ${this.longestAhead} ahead`
+        const DD = this.count - this.paced - this.skipped;
+        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${DD} other, longest ${this.longest} in ${(0,UD.d)(this.longestMs)} ms at ${this.longestAhead} ahead`
       }
       reset() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
     }
-    const CO = 2e4,
-      PO = 5e3,
-      rO = 6e4,
-      WO = 250,
-      AO = 10,
-      eO = 6e4,
-      SO = 8192;
+    const PD = 2e4,
+      lD = 5e3,
+      OD = 6e4,
+      QD = 250,
+      XD = 10,
+      wD = 6e4,
+      WD = 8192;
 
-    function MO(OO) {
-      return OO.mainMs = 0, OO.renderMs = 0, OO.ticks = 0, OO.tickMs = 0, OO.rafs = 0, OO.pendingBefore = -1, OO.pendingMax = -1, OO.pendingAfter = -1, OO
+    function AD(DD) {
+      return DD.mainMs = 0, DD.renderMs = 0, DD.ticks = 0, DD.tickMs = 0, DD.rafs = 0, DD.pendingBefore = -1, DD.pendingMax = -1, DD.pendingAfter = -1, DD
     }
 
-    function Oy() {
-      return MO({})
+    function DJ() {
+      return AD({})
     }
-    class yy {
+    class JJ {
       constructor() {
-        this.intervals = new Float64Array(SO), this.totals = Oy(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new aO, this.shown = 0, this.dropped = 0
+        this.intervals = new Float64Array(WD), this.totals = DJ(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new vD, this.shown = 0, this.dropped = 0
       }
       reset() {
-        MO(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
+        AD(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
       }
     }
 
-    function Ey() {
-      var OO, yO;
-      const EO = HO.c.stack();
-      return [null !== (OO = null === (yO = (0, dO.d)(EO)) || void 0 === yO ? void 0 : yO.toLowerCase()) && void 0 !== OO ? OO : null, (0, BO.r)(EO)].filter((OO => null !== OO)).join("+") || "none"
+    function FJ() {
+      var DD, JD;
+      const FD = pD.d.stack();
+      return [null !== (DD = null === (JD = (0, dD.d)(FD)) || void 0 === JD ? void 0 : JD.toLowerCase()) && void 0 !== DD ? DD : null, (0, uD.v)(FD)].filter((DD => null !== DD)).join("+") || "none"
     }
-    class ky {
+    class kJ {
       constructor() {
-        this.longTasks = new fO, this.loafScripts = function(OO, yO) {
-          const EO = new cO({
-            openMenus: yO,
-            log: OO => {
-              (0, nO.j)("frame", OO)
+        this.longTasks = new qD, this.loafScripts = function(DD, JD) {
+          const FD = new fD({
+            openMenus: JD,
+            log: DD => {
+              (0, xD.h)("frame", DD)
             },
             drain: () => {
-              OO.drain()
+              DD.drain()
             }
           });
-          return "loaf" !== OO.kind || (OO.listen((OO => {
-            EO.onEntry(OO)
-          })), hO.l.subscribe("gameJoined", (() => {
-            EO.joined(performance.now())
-          })), hO.l.subscribe("gamePlayable", (() => {
-            EO.playable(performance.now())
-          })), (0, nO.y)((() => {
-            EO.hide()
-          })), EO.lateStart(performance.now())), EO
-        }(this.longTasks, Ey), this.summary = new yy, this.current = Oy(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = AO, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new XO, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
+          return "loaf" !== DD.kind || (DD.listen((DD => {
+            FD.onEntry(DD)
+          })), jD.h.subscribe("gameJoined", (() => {
+            FD.joined(performance.now())
+          })), jD.h.subscribe("gamePlayable", (() => {
+            FD.playable(performance.now())
+          })), (0, xD.v)((() => {
+            FD.hide()
+          })), FD.lateStart(performance.now())), FD
+        }(this.longTasks, FJ), this.summary = new JJ, this.current = DJ(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = XD, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new gD, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
           this.restart(), this.loadLine.hidden.changed(performance.now())
         }, this.restart = () => {
           this.lastDrawnStartMs = -1
         }, this.animationFrame = () => {
           this.current.rafs++
-        }, this.wasmFrame = (OO, yO, EO, LO, zO, nO) => {
-          this.ahead = OO.headerWord(kO.I.Pacing) & kO.gb.AheadMask, this.frame(yO, EO, LO, zO, OO.headerWord(kO.I.RenderUs) / 1e3, OO.headerWord(kO.I.TicksRun), nO, OO.headerWord(kO.I.RenderPending))
-        }, this.wasmPeekPaced = OO => {
-          const yO = performance.now();
-          this.frame(yO, yO, "paced", OO, 0, 0, 0, this.lastPending)
-        }, this.jsFrame = (OO, yO, EO) => {
-          this.frame(OO, yO, "drawn", EO, yO - OO, 0, 0, -1)
-        }, this.jsTick = OO => {
-          this.current.mainMs += OO, this.current.ticks++, this.current.tickMs += OO
+        }, this.wasmFrame = (DD, JD, FD, sD, UD, xD) => {
+          this.ahead = DD.headerWord(kD.M.Pacing) & kD.hb.AheadMask, this.frame(JD, FD, sD, UD, DD.headerWord(kD.M.RenderUs) / 1e3, DD.headerWord(kD.M.TicksRun), xD, DD.headerWord(kD.M.RenderPending))
+        }, this.wasmPeekPaced = DD => {
+          const JD = performance.now();
+          this.frame(JD, JD, "paced", DD, 0, 0, 0, this.lastPending)
+        }, this.jsFrame = (DD, JD, FD) => {
+          this.frame(DD, JD, "drawn", FD, JD - DD, 0, 0, -1)
+        }, this.jsTick = DD => {
+          this.current.mainMs += DD, this.current.ticks++, this.current.tickMs += DD
         }, this.logOutliers = () => {
           this.outlierTimer = null;
-          const OO = performance.now();
-          let yO = 0;
-          for (const EO of this.waiting) {
-            if (EO.dueMs > OO) {
-              this.waiting[yO++] = EO;
+          const DD = performance.now();
+          let JD = 0;
+          for (const FD of this.waiting) {
+            if (FD.dueMs > DD) {
+              this.waiting[JD++] = FD;
               continue
             }
-            const kO = [`long frame ${(0,zO.d)(EO.intervalMs)} ms ending at ${(0,zO.d)(EO.endMs)} ms: main ${(0,zO.d)(EO.mainMs)} (render ${(0,zO.d)(EO.renderMs)}, ${EO.ticks} ticks ${(0,zO.d)(EO.tickMs)}), outside ${(0,zO.d)(EO.intervalMs-EO.mainMs)}`, `${EO.rafs} rafs`];
-            EO.pendingBefore >= 0 && kO.push(`pending ${EO.pendingBefore} -> ${EO.pendingAfter} (max ${EO.pendingMax})`), kO.push(this.longTasks.describe(EO.endMs - EO.intervalMs, EO.endMs)), (0, nO.j)("frame", kO.join("; "))
+            const kD = [`long frame ${(0,UD.d)(FD.intervalMs)} ms ending at ${(0,UD.d)(FD.endMs)} ms: main ${(0,UD.d)(FD.mainMs)} (render ${(0,UD.d)(FD.renderMs)}, ${FD.ticks} ticks ${(0,UD.d)(FD.tickMs)}), outside ${(0,UD.d)(FD.intervalMs-FD.mainMs)}`, `${FD.rafs} rafs`];
+            FD.pendingBefore >= 0 && kD.push(`pending ${FD.pendingBefore} -> ${FD.pendingAfter} (max ${FD.pendingMax})`), kD.push(this.longTasks.describe(FD.endMs - FD.intervalMs, FD.endMs)), (0, xD.h)("frame", kD.join("; "))
           }
-          this.waiting.length = yO, yO > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - OO))
+          this.waiting.length = JD, JD > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - DD))
         }, this.flush = () => {
           this.flushTimer = null;
-          const OO = performance.now(),
-            yO = Math.round((OO - this.lastFlushMs) / 1e3);
-          this.lastFlushMs = OO, this.scheduleFlush();
-          if (this.logSummary(yO) || this.inGameSinceFlush) {
-            const yO = this.loadLine.take(OO);
-            null !== yO && (0, nO.j)("frame", yO)
+          const DD = performance.now(),
+            JD = Math.round((DD - this.lastFlushMs) / 1e3);
+          this.lastFlushMs = DD, this.scheduleFlush();
+          if (this.logSummary(JD) || this.inGameSinceFlush) {
+            const JD = this.loadLine.take(DD);
+            null !== JD && (0, xD.h)("frame", JD)
           }
           this.inGameSinceFlush = !1, this.summary.reset()
         }, document.addEventListener("visibilitychange", this.visibilityChanged)
       }
-      start(OO, yO) {
-        var EO;
-        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, nO.j)("frame", `start: ${OO} client, ${yO}, dpr ${window.devicePixelRatio}, long tasks ${null!==(EO=this.longTasks.kind)&&void 0!==EO?EO:"n/a"}; a summary each ${CO/1e3} s in game (${PO/1e3} s for the first ${rO/1e3} s), outliers over ${WO} ms`)
+      start(DD, JD) {
+        var FD;
+        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, xD.h)("frame", `start: ${DD} client, ${JD}, dpr ${window.devicePixelRatio}, long tasks ${null!==(FD=this.longTasks.kind)&&void 0!==FD?FD:"n/a"}; a summary each ${PD/1e3} s in game (${lD/1e3} s for the first ${OD/1e3} s), outliers over ${QD} ms`)
       }
-      setLoadCounts(OO) {
-        this.loadLine.setSource(OO)
+      setLoadCounts(DD) {
+        this.loadLine.setSource(DD)
       }
       joined() {
         this.startedMs = performance.now(), this.scheduleFlush()
@@ -555,328 +555,328 @@ export const modules = {
       }
       scheduleFlush() {
         null !== this.flushTimer && clearTimeout(this.flushTimer);
-        const OO = performance.now() - this.startedMs < rO;
-        this.flushTimer = setTimeout(this.flush, OO ? PO : CO)
+        const DD = performance.now() - this.startedMs < OD;
+        this.flushTimer = setTimeout(this.flush, DD ? lD : PD)
       }
-      frame(OO, yO, EO, kO, zO, nO, dO, BO) {
-        if (!kO) return this.restart(), void(this.lastPending = BO);
-        const HO = this.current;
-        (0, LO.e)(EO) ? (this.lastDrawnStartMs >= 0 && (HO.pendingAfter = this.lastPending, this.closeInterval(OO - this.lastDrawnStartMs, OO)), this.lastDrawnStartMs = OO, MO(HO).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(EO, yO - this.lastDrawnStartMs, this.ahead), HO.mainMs += yO - OO, HO.renderMs += zO, HO.ticks += nO, HO.tickMs += dO, HO.pendingMax = Math.max(HO.pendingMax, BO), this.lastPending = BO, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, BO)
+      frame(DD, JD, FD, kD, UD, xD, dD, uD) {
+        if (!kD) return this.restart(), void(this.lastPending = uD);
+        const pD = this.current;
+        (0, sD.d)(FD) ? (this.lastDrawnStartMs >= 0 && (pD.pendingAfter = this.lastPending, this.closeInterval(DD - this.lastDrawnStartMs, DD)), this.lastDrawnStartMs = DD, AD(pD).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(FD, JD - this.lastDrawnStartMs, this.ahead), pD.mainMs += JD - DD, pD.renderMs += UD, pD.ticks += xD, pD.tickMs += dD, pD.pendingMax = Math.max(pD.pendingMax, uD), this.lastPending = uD, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, uD)
       }
-      closeInterval(OO, yO) {
-        const EO = this.summary,
-          kO = this.current;
-        EO.frames < SO && (EO.intervals[EO.frames] = OO), EO.frames++, EO.maxMs = Math.max(EO.maxMs, OO), (0, sO.r)(OO);
-        const LO = EO.totals;
-        LO.mainMs += kO.mainMs, LO.renderMs += kO.renderMs, LO.ticks += kO.ticks, LO.tickMs += kO.tickMs, LO.rafs += kO.rafs, OO > 50 && EO.slow++, OO > WO && this.outlier(OO, yO)
+      closeInterval(DD, JD) {
+        const FD = this.summary,
+          kD = this.current;
+        FD.frames < WD && (FD.intervals[FD.frames] = DD), FD.frames++, FD.maxMs = Math.max(FD.maxMs, DD), (0, iD.s)(DD);
+        const sD = FD.totals;
+        sD.mainMs += kD.mainMs, sD.renderMs += kD.renderMs, sD.ticks += kD.ticks, sD.tickMs += kD.tickMs, sD.rafs += kD.rafs, DD > 50 && FD.slow++, DD > QD && this.outlier(DD, JD)
       }
-      outlier(OO, yO) {
-        const EO = Math.floor((yO - this.lastRefillMs) / eO);
-        EO > 0 && (this.tokens = Math.min(AO, this.tokens + EO), this.lastRefillMs += EO * eO), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
+      outlier(DD, JD) {
+        const FD = Math.floor((JD - this.lastRefillMs) / wD);
+        FD > 0 && (this.tokens = Math.min(XD, this.tokens + FD), this.lastRefillMs += FD * wD), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
           ...this.current,
-          endMs: yO,
-          intervalMs: OO,
+          endMs: JD,
+          intervalMs: DD,
           dueMs: performance.now() + 1e3
         }), this.outlierTimer ??= setTimeout(this.logOutliers, 1e3)) : this.summary.dropped++
       }
-      logSummary(OO) {
-        const yO = this.summary,
-          EO = yO.totals;
-        if (0 === yO.frames) return yO.undrawn.count > 0 && (0, nO.j)("frame", `${OO}s: no frames drawn, ${yO.undrawn.describe()}; pending max ${EO.pendingMax}`), yO.undrawn.count > 0;
-        const kO = yO.intervals.subarray(0, Math.min(yO.frames, SO)).sort(),
-          LO = [`${yO.frames} frames, median ${(0,zO.d)((0,zO.f)(kO,.5))} p95 ${(0,zO.d)((0,zO.f)(kO,.95))} max ${(0,zO.d)(yO.maxMs)} ms, ${yO.slow} over 50, ${yO.shown+yO.dropped} over ${WO}`, `${EO.rafs} rafs, ${yO.undrawn.describe()}`, `main ${(0,zO.d)(EO.mainMs)} ms (render ${(0,zO.d)(EO.renderMs)}, ${EO.ticks} ticks ${(0,zO.d)(EO.tickMs)})`];
-        return EO.pendingMax >= 0 && LO.push(`pending max ${EO.pendingMax}`), this.ahead >= 0 && LO.push(`${this.ahead} frames ahead`), LO.push(`outliers ${yO.shown} logged, ${yO.dropped} dropped`), this.loafScripts.dropped > 0 && LO.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, nO.j)("frame", `${OO}s: ${LO.join("; ")}`), !0
+      logSummary(DD) {
+        const JD = this.summary,
+          FD = JD.totals;
+        if (0 === JD.frames) return JD.undrawn.count > 0 && (0, xD.h)("frame", `${DD}s: no frames drawn, ${JD.undrawn.describe()}; pending max ${FD.pendingMax}`), JD.undrawn.count > 0;
+        const kD = JD.intervals.subarray(0, Math.min(JD.frames, WD)).sort(),
+          sD = [`${JD.frames} frames, median ${(0,UD.d)((0,UD.h)(kD,.5))} p95 ${(0,UD.d)((0,UD.h)(kD,.95))} max ${(0,UD.d)(JD.maxMs)} ms, ${JD.slow} over 50, ${JD.shown+JD.dropped} over ${QD}`, `${FD.rafs} rafs, ${JD.undrawn.describe()}`, `main ${(0,UD.d)(FD.mainMs)} ms (render ${(0,UD.d)(FD.renderMs)}, ${FD.ticks} ticks ${(0,UD.d)(FD.tickMs)})`];
+        return FD.pendingMax >= 0 && sD.push(`pending max ${FD.pendingMax}`), this.ahead >= 0 && sD.push(`${this.ahead} frames ahead`), sD.push(`outliers ${JD.shown} logged, ${JD.dropped} dropped`), this.loafScripts.dropped > 0 && sD.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, xD.h)("frame", `${DD}s: ${sD.join("; ")}`), !0
       }
     }
-    let Ly = null;
+    let sJ = null;
 
-    function zy(OO, yO) {
-      return Ly ??= new ky, (0, sO.D)(yO.split(",", 1)[0]), pO || (pO = !0, hO.l.subscribe("gameJoined", (() => {
-        null !== mO && (clearTimeout(mO), mO = null)
-      })), hO.l.subscribe("gamePlayable", (() => {
-        const OO = (0, GO.d)();
-        null !== OO ? (jO("at playable", OO.atJoin, OO.joinedMs), mO = setTimeout((() => {
-          mO = null, jO(ZO / 1e3 + " s after playable", OO.atJoin, OO.joinedMs)
-        }), ZO)) : (0, nO.j)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
-      }))), (0, sO.E)(), NO(), Ly.start(OO, yO), Ly
+    function UJ(DD, JD) {
+      return sJ ??= new kJ, (0, iD.G)(JD.split(",", 1)[0]), VD || (VD = !0, jD.h.subscribe("gameJoined", (() => {
+        null !== bD && (clearTimeout(bD), bD = null)
+      })), jD.h.subscribe("gamePlayable", (() => {
+        const DD = (0, ID.c)();
+        null !== DD ? (TD("at playable", DD.atJoin, DD.joinedMs), bD = setTimeout((() => {
+          bD = null, TD(cD / 1e3 + " s after playable", DD.atJoin, DD.joinedMs)
+        }), cD)) : (0, xD.h)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
+      }))), (0, iD.H)(), RD(), sJ.start(DD, JD), sJ
     }
   },
-  11718: (OO, yO, EO) => {
-    EO.d(yO, {
-      B: () => gO,
-      D: () => mO,
-      E: () => tO,
-      e: () => bO,
-      f: () => wO,
-      j: () => KO,
-      k: () => lO,
-      l: () => DO,
-      m: () => sO,
-      q: () => iO,
-      r: () => GO,
-      v: () => UO,
-      z: () => RO
+  12062: (DD, JD, FD) => {
+    FD.d(JD, {
+      D: () => yD,
+      G: () => bD,
+      H: () => eD,
+      c: () => rD,
+      e: () => hD,
+      f: () => SD,
+      j: () => ED,
+      l: () => GD,
+      m: () => iD,
+      p: () => KD,
+      s: () => ID,
+      v: () => BD,
+      z: () => LD
     });
-    var kO = EO(24),
-      LO = EO(11721),
-      zO = EO(11727),
-      nO = EO(1527);
-    const dO = 40;
-    let BO = !1,
-      HO = null,
-      QO = null,
-      hO = 0;
+    var kD = FD(22),
+      sD = FD(12067),
+      UD = FD(12071),
+      xD = FD(1633);
+    const dD = 40;
+    let uD = !1,
+      pD = null,
+      zD = null,
+      jD = 0;
 
-    function VO() {
-      let OO = 0;
-      return yO => {
-        OO >= dO || (OO++, (0, nO.j)("frame", `${yO} at ${(0,zO.d)(performance.now())} ms${OO===dO?" (last of these lines)":""}`))
+    function tD() {
+      let DD = 0;
+      return JD => {
+        DD >= dD || (DD++, (0, xD.h)("frame", `${JD} at ${(0,UD.d)(performance.now())} ms${DD===dD?" (last of these lines)":""}`))
       }
     }
 
-    function tO() {
-      if (hO = 0, BO) return;
-      BO = !0, document.hidden && (HO = performance.now()), document.addEventListener("visibilitychange", (() => {
-        document.hidden ? (HO = performance.now(), QO = null) : QO = performance.now()
+    function eD() {
+      if (jD = 0, uD) return;
+      uD = !0, document.hidden && (pD = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (pD = performance.now(), zD = null) : zD = performance.now()
       }));
-      const OO = VO();
-      kO.l.subscribe("cameraZoomSet", (yO => {
-        0 === hO && yO > 0 ? OO(`zoom left first person (to ${yO.toFixed(1)})`) : hO > 0 && 0 === yO && OO("zoom back to first person"), hO = yO
+      const DD = tD();
+      kD.h.subscribe("cameraZoomSet", (JD => {
+        0 === jD && JD > 0 ? DD(`zoom left first person (to ${JD.toFixed(1)})`) : jD > 0 && 0 === JD && DD("zoom back to first person"), jD = JD
       }));
-      const yO = VO(),
-        EO = {
+      const JD = tD(),
+        FD = {
           requestEmoteWheelHoldOpen: "held key",
           requestToggleEmoteWheel: "toggle",
           requestEmoteWheelPadOpen: "pad",
           requestEmoteRepeatLast: "pad tap, or the last emote"
         };
-      for (const [LO, zO] of Object.entries(EO)) kO.l.subscribe(LO, (() => {
-        yO(`emote wheel asked for (${zO})`)
+      for (const [sD, UD] of Object.entries(FD)) kD.h.subscribe(sD, (() => {
+        JD(`emote wheel asked for (${UD})`)
       }))
     }
 
-    function gO(OO, yO, EO) {
-      (0, nO.n)("frame") && (0, nO.j)("frame", `${OO} prewarm ${yO} after ${Math.round(EO)} ms, at ${(0,zO.d)(performance.now())} ms`)
+    function yD(DD, JD, FD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `${DD} prewarm ${JD} after ${Math.round(FD)} ms, at ${(0,UD.d)(performance.now())} ms`)
     }
 
-    function wO(OO, yO) {
-      (0, nO.n)("frame") && (0, nO.j)("frame", `chat effect prewarm scope ${OO}, worn in the room: [${yO.join(", ")}], at ${(0,zO.d)(performance.now())} ms`)
+    function hD(DD, JD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `chat effect prewarm scope ${DD}, worn in the room: [${JD.join(", ")}], at ${(0,UD.d)(performance.now())} ms`)
     }
 
-    function bO(OO, yO, EO) {
-      if ((0, nO.n)("frame")) {
-        const kO = "menu" === EO ? "for the menu's tiles" : "for a player present";
-        (0, nO.j)("frame", `chat effect prewarm drew ${OO} ${kO} after ${Math.round(yO)} ms, at ${(0,zO.d)(performance.now())} ms`)
+    function rD(DD, JD, FD) {
+      if ((0, xD.n)("frame")) {
+        const kD = "menu" === FD ? "for the menu's tiles" : "for a player present";
+        (0, xD.h)("frame", `chat effect prewarm drew ${DD} ${kD} after ${Math.round(JD)} ms, at ${(0,UD.d)(performance.now())} ms`)
       }
     }
 
-    function DO(OO, yO, EO) {
-      (0, nO.n)("frame") && (0, nO.j)("frame", `emote wheel drawn closed (opacity ${EO}) ${OO} after ${Math.round(yO)} ms, at ${(0,zO.d)(performance.now())} ms`)
+    function GD(DD, JD, FD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `emote wheel drawn closed (opacity ${FD}) ${DD} after ${Math.round(JD)} ms, at ${(0,UD.d)(performance.now())} ms`)
     }
 
-    function UO(OO, yO, EO) {
-      (0, nO.n)("frame") && (0, nO.j)("frame", `join wait prewarm ${OO} ${yO} after ${Math.round(EO)} ms, at ${(0,zO.d)(performance.now())} ms`)
+    function BD(DD, JD, FD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `join wait prewarm ${DD} ${JD} after ${Math.round(FD)} ms, at ${(0,UD.d)(performance.now())} ms`)
     }
 
-    function RO(OO) {
-      (0, nO.n)("frame") && (0, nO.j)("frame", `join wait prewarm off (${OO}), at ${(0,zO.d)(performance.now())} ms`)
+    function LD(DD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `join wait prewarm off (${DD}), at ${(0,UD.d)(performance.now())} ms`)
     }
 
-    function KO() {
-      (0, nO.n)("frame") && (0, nO.j)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,zO.d)(performance.now())} ms`)
+    function SD() {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,UD.d)(performance.now())} ms`)
     }
-    const cO = 1e3,
-      FO = 5e3,
-      fO = {
+    const fD = 1e3,
+      nD = 5e3,
+      qD = {
         watching: !1,
         longestMs: 0,
         frames: 0
       };
 
-    function GO(OO) {
-      var yO;
-      fO.watching && (fO.frames++, fO.longestMs = Math.max(fO.longestMs, OO), null !== (yO = JO) && void 0 !== yO && yO.tailOver && oO())
+    function ID(DD) {
+      var JD;
+      qD.watching && (qD.frames++, qD.longestMs = Math.max(qD.longestMs, DD), null !== (JD = ZD) && void 0 !== JD && JD.tailOver && mD())
     }
-    let ZO = "unknown",
-      vO = null,
-      JO = null,
-      pO = 0;
+    let cD = "unknown",
+      CD = null,
+      ZD = null,
+      VD = 0;
 
-    function mO(OO) {
-      ZO = OO
-    }
-
-    function jO(OO) {
-      return OO.join(",")
+    function bD(DD) {
+      cD = DD
     }
 
-    function sO(OO, yO) {
-      vO = {
+    function TD(DD) {
+      return DD.join(",")
+    }
+
+    function iD(DD, JD) {
+      CD = {
         atMs: performance.now(),
-        by: OO,
-        slots: jO(yO)
+        by: DD,
+        slots: TD(JD)
       }
     }
 
-    function oO() {
-      var OO;
-      const yO = JO;
-      if (null === yO) return;
-      JO = null, null !== yO.timer && clearTimeout(yO.timer);
+    function mD() {
+      var DD;
+      const JD = ZD;
+      if (null === JD) return;
+      ZD = null, null !== JD.timer && clearTimeout(JD.timer);
       const {
-        longestMs: EO,
-        frames: kO
-      } = fO;
-      fO.watching = !1;
-      const LO = performance.now(),
-        BO = null !== (OO = yO.closedMs) && void 0 !== OO ? OO : LO,
-        HO = `to ${Math.round(LO-BO)} ms after its close ${Math.round(BO-yO.openedMs)} ms in`,
-        QO = 0 === kO ? "no drawn frames counted" : `longest frame ${(0,zO.d)(EO)} ms of ${kO}`;
-      pO++, (0, nO.j)("frame", `${yO.text}; ${QO} ${HO}${pO===dO?" (last of these lines)":""}`)
+        longestMs: FD,
+        frames: kD
+      } = qD;
+      qD.watching = !1;
+      const sD = performance.now(),
+        uD = null !== (DD = JD.closedMs) && void 0 !== DD ? DD : sD,
+        pD = `to ${Math.round(sD-uD)} ms after its close ${Math.round(uD-JD.openedMs)} ms in`,
+        zD = 0 === kD ? "no drawn frames counted" : `longest frame ${(0,UD.d)(FD)} ms of ${kD}`;
+      VD++, (0, xD.h)("frame", `${JD.text}; ${zD} ${pD}${VD===dD?" (last of these lines)":""}`)
     }
 
-    function iO(OO, yO, EO) {
-      if (null !== JO && null === JO.closedMs) return;
-      if (oO(), !(0, nO.n)("frame") || pO >= dO) return;
-      const kO = performance.now(),
-        BO = (0, LO.e)(),
-        hO = [`emote wheel opened (${OO}) at ${(0,zO.d)(kO)} ms`];
-      null === vO ? hO.push("never drawn before", null === BO ? "no render loss" : "a render loss before") : hO.push(`last drawn ${Math.round(kO-vO.atMs)} ms before (${vO.by})`, vO.slots === jO(yO) ? "slots same" : "slots changed", null !== BO && BO >= vO.atMs ? "a render loss since" : "no render loss since"), hO.push(EO ? "face drawn afresh" : "face same", function(OO) {
-        return null === HO ? "page not hidden since the frame topic started" : null === QO ? `page hidden ${Math.round(OO-HO)} ms before, not shown since` : `page last hidden ${Math.round(OO-HO)} ms before (for ${Math.round(QO-HO)} ms)`
-      }(kO), `backend ${ZO}`), JO = {
-        openedMs: kO,
+    function KD(DD, JD, FD) {
+      if (null !== ZD && null === ZD.closedMs) return;
+      if (mD(), !(0, xD.n)("frame") || VD >= dD) return;
+      const kD = performance.now(),
+        uD = (0, sD.c)(),
+        jD = [`emote wheel opened (${DD}) at ${(0,UD.d)(kD)} ms`];
+      null === CD ? jD.push("never drawn before", null === uD ? "no render loss" : "a render loss before") : jD.push(`last drawn ${Math.round(kD-CD.atMs)} ms before (${CD.by})`, CD.slots === TD(JD) ? "slots same" : "slots changed", null !== uD && uD >= CD.atMs ? "a render loss since" : "no render loss since"), jD.push(FD ? "face drawn afresh" : "face same", function(DD) {
+        return null === pD ? "page not hidden since the frame topic started" : null === zD ? `page hidden ${Math.round(DD-pD)} ms before, not shown since` : `page last hidden ${Math.round(DD-pD)} ms before (for ${Math.round(zD-pD)} ms)`
+      }(kD), `backend ${cD}`), ZD = {
+        openedMs: kD,
         closedMs: null,
         tailOver: !1,
-        text: hO.join(", "),
+        text: jD.join(", "),
         timer: null
-      }, fO.longestMs = 0, fO.frames = 0, fO.watching = !0
+      }, qD.longestMs = 0, qD.frames = 0, qD.watching = !0
     }
 
-    function lO(OO) {
-      sO("open", OO);
-      const yO = JO;
-      null !== yO && null === yO.closedMs && (yO.closedMs = performance.now(), yO.timer = setTimeout((() => {
-        yO.tailOver = !0, yO.timer = setTimeout(oO, FO)
-      }), cO))
+    function ED(DD) {
+      iD("open", DD);
+      const JD = ZD;
+      null !== JD && null === JD.closedMs && (JD.closedMs = performance.now(), JD.timer = setTimeout((() => {
+        JD.tailOver = !0, JD.timer = setTimeout(mD, nD)
+      }), fD))
     }
   },
-  7132: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => VO,
-      d: () => HO,
-      h: () => tO
+  7405: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => tD,
+      d: () => pD,
+      h: () => eD
     });
-    var kO = EO(2167),
-      LO = EO(1245);
-    const zO = 300,
-      nO = 2e3,
-      dO = 500,
-      BO = 40;
+    var kD = FD(2484),
+      sD = FD(1334);
+    const UD = 300,
+      xD = 2e3,
+      dD = 500,
+      uD = 40;
 
-    function HO(OO) {
-      const yO = OO.findLast((OO => "dialog" !== OO.kind));
-      return void 0 === yO ? null : (0, LO.p)(yO)
+    function pD(DD) {
+      const JD = DD.findLast((DD => "dialog" !== DD.kind));
+      return void 0 === JD ? null : (0, sD.r)(JD)
     }
 
-    function QO(OO) {
-      const yO = (null !== OO && void 0 !== OO ? OO : "").trim().replace(/[\s=,:]+/g, ".").slice(0, BO);
-      return "" === yO ? "-" : yO
+    function zD(DD) {
+      const JD = (null !== DD && void 0 !== DD ? DD : "").trim().replace(/[\s=,:]+/g, ".").slice(0, uD);
+      return "" === JD ? "-" : JD
     }
 
-    function hO(OO) {
-      return OO ? "1" : "0"
+    function jD(DD) {
+      return DD ? "1" : "0"
     }
 
-    function VO(OO) {
-      const yO = new Map;
-      let EO = 0,
-        kO = OO.everythingMenu(),
-        LO = OO.inGameMenu(),
-        BO = "inventory" === LO && OO.chestOpen(),
-        HO = null,
-        VO = !1;
-      const tO = kO => {
-        OO.defer((() => {
-          (yO => {
-            if (!VO) {
-              if (EO === zO) return VO = !0, void OO.log(`menu line cap reached: ${zO} lines logged this page load`);
-              EO++, OO.log(yO)
+    function tD(DD) {
+      const JD = new Map;
+      let FD = 0,
+        kD = DD.everythingMenu(),
+        sD = DD.inGameMenu(),
+        uD = "inventory" === sD && DD.chestOpen(),
+        pD = null,
+        tD = !1;
+      const eD = kD => {
+        DD.defer((() => {
+          (JD => {
+            if (!tD) {
+              if (FD === UD) return tD = !0, void DD.log(`menu line cap reached: ${UD} lines logged this page load`);
+              FD++, DD.log(JD)
             }
-          })(`${kO} ${function(OO,yO){const EO=[...OO].filter((OO=>{let[,EO]=OO;return yO-EO<=nO})).sort(((OO,yO)=>yO[1]-OO[1])).map((OO=>{let[EO,kO]=OO;return`
+          })(`${kD} ${function(DD,JD){const FD=[...DD].filter((DD=>{let[,FD]=DD;return JD-FD<=xD})).sort(((DD,JD)=>JD[1]-DD[1])).map((DD=>{let[FD,kD]=DD;return`
             $ {
-              EO
+              FD
             }: $ {
-              Math.max(0, Math.round(yO - kO))
+              Math.max(0, Math.round(JD - kD))
             }
-            `}));return EO.length>0?`
+            `}));return FD.length>0?`
             recent = $ {
-              EO.join(",")
+              FD.join(",")
             }
-            `:"via=programmatic"}(yO,OO.now())} ${(()=>{const yO=OO.page();return`locked=${hO(yO.locked)} hidden=${hO(yO.hidden)} focus=${hO(yO.focused)}`})()}`)
+            `:"via=programmatic"}(JD,DD.now())} ${(()=>{const JD=DD.page();return`locked=${jD(JD.locked)} hidden=${jD(JD.hidden)} focus=${jD(JD.focused)}`})()}`)
         }))
       };
       return {
-        signal: EO => {
-          yO.set(EO, OO.now())
+        signal: FD => {
+          JD.set(FD, DD.now())
         },
-        everythingMenuChanged: OO => {
-          const yO = kO;
-          kO = OO, null === yO && null !== OO ? tO(`menu open name=${QO(OO)}`) : null !== yO && null === OO && tO(`menu close name=${QO(yO)}`)
+        everythingMenuChanged: DD => {
+          const JD = kD;
+          kD = DD, null === JD && null !== DD ? eD(`menu open name=${zD(DD)}`) : null !== JD && null === DD && eD(`menu close name=${zD(JD)}`)
         },
-        inGameMenuChanged: yO => {
-          const EO = LO;
-          if (LO = yO, "inventory" === yO) return void(BO = OO.chestOpen() || null !== HO && OO.now() - HO <= dO);
-          const kO = "inventory" === EO && (BO || OO.chestOpen());
-          BO = !1, kO && tO(`chest close to=${QO(yO)} menu=${QO(OO.everythingMenu())} alive=${hO(OO.alive())}`)
+        inGameMenuChanged: JD => {
+          const FD = sD;
+          if (sD = JD, "inventory" === JD) return void(uD = DD.chestOpen() || null !== pD && DD.now() - pD <= dD);
+          const kD = "inventory" === FD && (uD || DD.chestOpen());
+          uD = !1, kD && eD(`chest close to=${zD(JD)} menu=${zD(DD.everythingMenu())} alive=${jD(DD.alive())}`)
         },
-        chestToggled: EO => {
-          if (!EO) return void yO.set("serverClose", OO.now());
-          HO = OO.now();
-          tO(`chest open again=${hO("inventory"===LO)}`)
+        chestToggled: FD => {
+          if (!FD) return void JD.set("serverClose", DD.now());
+          pD = DD.now();
+          eD(`chest open again=${jD("inventory"===sD)}`)
         }
       }
     }
 
-    function tO(OO) {
-      return "Escape" === OO.key ? "escape" : (0, kO.f)(OO.target) ? null : "Tab" === OO.key ? "tab" : "key"
+    function eD(DD) {
+      return "Escape" === DD.key ? "escape" : (0, kD.g)(DD.target) ? null : "Tab" === DD.key ? "tab" : "key"
     }
   },
-  37660: (OO, yO, EO) => {
-    function kO(OO) {
-      return `hidden ${OO.changes} changes, ${Math.round(OO.hiddenMs)} ms`
+  38198: (DD, JD, FD) => {
+    function kD(DD) {
+      return `hidden ${DD.changes} changes, ${Math.round(DD.hiddenMs)} ms`
     }
-    EO.d(yO, {
-      c: () => LO,
-      e: () => kO
+    FD.d(JD, {
+      d: () => sD,
+      h: () => kD
     });
-    class LO {
+    class sD {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(OO) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = OO : this.hiddenSinceMs >= 0 && (this.hiddenMs += OO - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(DD) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = DD : this.hiddenSinceMs >= 0 && (this.hiddenMs += DD - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(OO) {
+      totals(DD) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? OO - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? DD - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  37650: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => gO,
-      d: () => tO,
-      g: () => QO,
-      i: () => hO,
-      k: () => BO,
-      o: () => HO,
-      r: () => dO
+  38188: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => yD,
+      c: () => eD,
+      g: () => zD,
+      j: () => jD,
+      n: () => uD,
+      p: () => pD,
+      s: () => dD
     });
-    var kO = EO(1527),
-      LO = EO(24);
-    const zO = {
+    var kD = FD(1633),
+      sD = FD(22);
+    const UD = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -889,77 +889,77 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function nO() {
-      return (0, kO.n)("frame")
+    function xD() {
+      return (0, kD.n)("frame")
     }
 
-    function dO(OO, yO) {
-      if (!nO()) return yO();
-      const EO = performance.now();
+    function dD(DD, JD) {
+      if (!xD()) return JD();
+      const FD = performance.now();
       try {
-        return yO()
+        return JD()
       } finally {
-        const yO = performance.now() - EO;
-        zO[OO] += yO, zO.maxMs = Math.max(zO.maxMs, yO)
+        const JD = performance.now() - FD;
+        UD[DD] += JD, UD.maxMs = Math.max(UD.maxMs, JD)
       }
     }
 
-    function BO(OO) {
-      nO() && (OO ? zO.modelPageDraws++ : zO.pageDraws++)
+    function uD(DD) {
+      xD() && (DD ? UD.modelPageDraws++ : UD.pageDraws++)
     }
 
-    function HO() {
-      nO() && zO.workerDraws++
+    function pD() {
+      xD() && UD.workerDraws++
     }
 
-    function QO() {
-      nO() && zO.workerAskedMs < 0 && (zO.workerAskedMs = performance.now())
+    function zD() {
+      xD() && UD.workerAskedMs < 0 && (UD.workerAskedMs = performance.now())
     }
 
-    function hO() {
-      nO() && zO.workerStartedMs < 0 && (zO.workerStartedMs = performance.now())
+    function jD() {
+      xD() && UD.workerStartedMs < 0 && (UD.workerStartedMs = performance.now())
     }
-    let VO = null;
+    let tD = null;
 
-    function tO() {
-      return VO
+    function eD() {
+      return tD
     }
 
-    function gO() {
+    function yD() {
       return {
-        ...zO
+        ...UD
       }
     }
-    LO.l.subscribe("gameJoined", (() => {
-      nO() && (zO.maxMs = 0, VO = {
-        atJoin: gO(),
+    sD.h.subscribe("gameJoined", (() => {
+      xD() && (UD.maxMs = 0, tD = {
+        atJoin: yD(),
         joinedMs: performance.now()
       })
     }))
   },
-  11721: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => zO,
-      h: () => LO
+  12067: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => UD,
+      e: () => sD
     });
-    let kO = null;
+    let kD = null;
 
-    function LO() {
-      kO = performance.now()
+    function sD() {
+      kD = performance.now()
     }
 
-    function zO() {
-      return kO
+    function UD() {
+      return kD
     }
   },
-  37645: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => LO,
-      e: () => kO
+  38179: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => sD,
+      h: () => kD
     });
-    const kO = "bloxd-wasm-joined",
-      LO = "bloxd-wasm-first-view"
+    const kD = "bloxd-wasm-joined",
+      sD = "bloxd-wasm-first-view"
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

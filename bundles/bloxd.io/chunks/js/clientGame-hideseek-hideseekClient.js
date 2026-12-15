@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  65657: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => kO
+  66800: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => kD
     });
-    const kO = () => ({
+    const kD = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,35 +1,35 @@
 export const id = 15;
 export const ids = [15, 16];
 export const modules = {
-  65326: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => nO
+  66447: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD
     });
-    var kO = EO(45168);
-    const LO = [0, 0, 0];
-    class zO {
-      constructor(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LO;
-        this.pool = OO, this.origin = yO, this.count = 0, this.free = []
+    var kD = FD(46516);
+    const sD = [0, 0, 0];
+    class UD {
+      constructor(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sD;
+        this.pool = DD, this.origin = JD, this.count = 0, this.free = []
       }
       take() {
-        var OO;
-        const yO = null !== (OO = this.free.pop()) && void 0 !== OO ? OO : this.count++;
-        return yO >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, yO + 1)), this.hide(yO), yO
+        var DD;
+        const JD = null !== (DD = this.free.pop()) && void 0 !== DD ? DD : this.count++;
+        return JD >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, JD + 1)), this.hide(JD), JD
       }
-      release(OO) {
-        this.hide(OO), this.free.push(OO)
+      release(DD) {
+        this.hide(DD), this.free.push(DD)
       }
-      write(OO, yO, EO, LO) {
+      write(DD, JD, FD, sD) {
         const {
-          records: zO
+          records: UD
         } = this.pool, {
-          origin: nO
-        } = this, dO = OO * kO.b;
-        zO[dO] = yO - nO[0], zO[dO + 1] = EO - nO[1], zO[dO + 2] = LO - nO[2], zO[dO + kO.e] = 0, this.pool.markDirty(OO)
+          origin: xD
+        } = this, dD = DD * kD.b;
+        UD[dD] = JD - xD[0], UD[dD + 1] = FD - xD[1], UD[dD + 2] = sD - xD[2], UD[dD + kD.e] = 0, this.pool.markDirty(DD)
       }
-      hide(OO) {
-        this.pool.records[OO * kO.b + kO.e] = 1, this.pool.markDirty(OO)
+      hide(DD) {
+        this.pool.records[DD * kD.b + kD.e] = 1, this.pool.markDirty(DD)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class nO {
-      constructor(OO, yO, EO) {
-        this.api = OO, this.model = yO, this.initialCapacity = EO, this.kinds = new Map, this.origin = [0, 0, 0]
+    class xD {
+      constructor(DD, JD, FD) {
+        this.api = DD, this.model = JD, this.initialCapacity = FD, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(OO) {
-        let yO = this.kinds.get(OO);
-        if (void 0 === yO) {
-          const EO = this.api.createInstancePool({
+      kindOf(DD) {
+        let JD = this.kinds.get(DD);
+        if (void 0 === JD) {
+          const FD = this.api.createInstancePool({
             ...this.model,
-            item: OO
+            item: DD
           }, this.initialCapacity);
-          null === EO || void 0 === EO || EO.setOrigin(this.origin[0], this.origin[1], this.origin[2]), yO = EO && new zO(EO, this.origin), this.kinds.set(OO, yO)
+          null === FD || void 0 === FD || FD.setOrigin(this.origin[0], this.origin[1], this.origin[2]), JD = FD && new UD(FD, this.origin), this.kinds.set(DD, JD)
         }
-        return yO
+        return JD
       }
-      follow(OO) {
+      follow(DD) {
         const {
-          origin: yO
+          origin: JD
         } = this;
-        if (Math.abs(OO[0] - yO[0]) <= 512 && Math.abs(OO[1] - yO[1]) <= 512 && Math.abs(OO[2] - yO[2]) <= 512) return !1;
-        yO[0] = Math.floor(OO[0]), yO[1] = Math.floor(OO[1]), yO[2] = Math.floor(OO[2]);
-        for (const EO of this.kinds.values()) null === EO || void 0 === EO || EO.pool.setOrigin(yO[0], yO[1], yO[2]);
+        if (Math.abs(DD[0] - JD[0]) <= 512 && Math.abs(DD[1] - JD[1]) <= 512 && Math.abs(DD[2] - JD[2]) <= 512) return !1;
+        JD[0] = Math.floor(DD[0]), JD[1] = Math.floor(DD[1]), JD[2] = Math.floor(DD[2]);
+        for (const FD of this.kinds.values()) null === FD || void 0 === FD || FD.pool.setOrigin(JD[0], JD[1], JD[2]);
         return !0
       }
       commit() {
-        for (const OO of this.kinds.values()) null === OO || void 0 === OO || OO.commit()
+        for (const DD of this.kinds.values()) null === DD || void 0 === DD || DD.commit()
       }
       dispose() {
-        for (const OO of this.kinds.values()) null === OO || void 0 === OO || OO.dispose();
+        for (const DD of this.kinds.values()) null === DD || void 0 === DD || DD.dispose();
         this.kinds.clear()
       }
     }
   },
-  65343: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => VO
+  66462: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => tD
     });
-    const kO = "Pipe",
-      LO = "Extractor Pipe",
-      zO = (new Set([kO, LO]), new Set([kO, LO, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var nO = EO(65326);
-    class dO {
-      constructor(OO) {
-        this.api = OO, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new nO.b(OO, {
+    const kD = "Pipe",
+      sD = "Extractor Pipe",
+      UD = (new Set([kD, sD]), new Set([kD, sD, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var xD = FD(66447);
+    class dD {
+      constructor(DD) {
+        this.api = DD, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new xD.c(DD, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(OO) {
-        if (OO.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${OO.id} with < 2 waypoints`);
-        const yO = this.kinds.kindOf(OO.itemName);
-        if (!yO) return void(this.unshown.has(OO.itemName) || (this.unshown.add(OO.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${OO.itemName}"`)));
-        this.remove(OO.id);
-        const EO = function(OO) {
-          return (OO.waypoints.length - 1) / 2 * 1e3
-        }(OO);
-        if (Date.now() - OO.startTimeMs > EO + 2e3) return;
-        const kO = yO.take();
-        this.items.set(OO.id, {
-          kind: yO,
-          slot: kO,
-          waypoints: OO.waypoints,
-          startTimeMs: OO.startTimeMs,
-          durationMs: EO
+      onSpawn(DD) {
+        if (DD.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${DD.id} with < 2 waypoints`);
+        const JD = this.kinds.kindOf(DD.itemName);
+        if (!JD) return void(this.unshown.has(DD.itemName) || (this.unshown.add(DD.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${DD.itemName}"`)));
+        this.remove(DD.id);
+        const FD = function(DD) {
+          return (DD.waypoints.length - 1) / 2 * 1e3
+        }(DD);
+        if (Date.now() - DD.startTimeMs > FD + 2e3) return;
+        const kD = JD.take();
+        this.items.set(DD.id, {
+          kind: JD,
+          slot: kD,
+          waypoints: DD.waypoints,
+          startTimeMs: DD.startTimeMs,
+          durationMs: FD
         })
       }
-      onEnd(OO) {
-        this.remove(OO.id)
+      onEnd(DD) {
+        this.remove(DD.id)
       }
-      pR() {
+      nB() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const OO = Date.now();
+        const DD = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [yO, EO] of this.items) OO - EO.startTimeMs > EO.durationMs + 2e3 ? this.remove(yO) : this.write(EO, OO);
+        for (const [JD, FD] of this.items) DD - FD.startTimeMs > FD.durationMs + 2e3 ? this.remove(JD) : this.write(FD, DD);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(OO) {
-        const yO = this.items.get(OO);
-        yO && (yO.kind.release(yO.slot), this.items.delete(OO))
+      remove(DD) {
+        const JD = this.items.get(DD);
+        JD && (JD.kind.release(JD.slot), this.items.delete(DD))
       }
-      write(OO, yO) {
-        const EO = OO.waypoints.length - 1;
-        let kO = (yO - OO.startTimeMs) / OO.durationMs;
-        kO < 0 ? kO = 0 : kO > 1 && (kO = 1);
-        const LO = kO * EO;
-        let zO = Math.floor(LO);
-        zO >= EO && (zO = EO - 1);
-        const nO = LO - zO,
-          [dO, BO, HO] = OO.waypoints[zO],
-          [QO, hO, VO] = OO.waypoints[zO + 1];
-        OO.kind.write(OO.slot, dO + (QO - dO) * nO + .5, BO + (hO - BO) * nO + .5, HO + (VO - HO) * nO + .5)
+      write(DD, JD) {
+        const FD = DD.waypoints.length - 1;
+        let kD = (JD - DD.startTimeMs) / DD.durationMs;
+        kD < 0 ? kD = 0 : kD > 1 && (kD = 1);
+        const sD = kD * FD;
+        let UD = Math.floor(sD);
+        UD >= FD && (UD = FD - 1);
+        const xD = sD - UD,
+          [dD, uD, pD] = DD.waypoints[UD],
+          [zD, jD, tD] = DD.waypoints[UD + 1];
+        DD.kind.write(DD.slot, dD + (zD - dD) * xD + .5, uD + (jD - uD) * xD + .5, pD + (tD - pD) * xD + .5)
       }
     }
-    const BO = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      HO = new Set(BO);
-    class QO {
+    const uD = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      pD = new Set(uD);
+    class zD {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(OO) {
-        this.api = OO, this.pipeVisualizer = new dO(OO)
+      onCreate(DD) {
+        this.api = DD, this.pipeVisualizer = new dD(DD)
       }
       onClose() {
-        var OO;
-        null === (OO = this.pipeVisualizer) || void 0 === OO || OO.dispose(), this.pipeVisualizer = null
+        var DD;
+        null === (DD = this.pipeVisualizer) || void 0 === DD || DD.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(OO, yO) {
+      onReceivedMessageFromServer(DD, JD) {
         const {
-          pipeVisualizer: EO
+          pipeVisualizer: FD
         } = this;
-        if (EO)
-          if ("pipeItemSpawnBatch" === OO)
-            for (const kO of yO.items) EO.onSpawn(kO);
-          else if ("pipeItemEndBatch" === OO)
-          for (const kO of yO.items) EO.onEnd(kO)
+        if (FD)
+          if ("pipeItemSpawnBatch" === DD)
+            for (const kD of JD.items) FD.onSpawn(kD);
+          else if ("pipeItemEndBatch" === DD)
+          for (const kD of JD.items) FD.onEnd(kD)
       }
-      pR() {
-        var OO;
-        null === (OO = this.pipeVisualizer) || void 0 === OO || OO.pR()
+      nB() {
+        var DD;
+        null === (DD = this.pipeVisualizer) || void 0 === DD || DD.nB()
       }
-      onPlayerAttemptAltAction(OO, yO, EO, kO, LO, nO) {
-        var dO;
-        if (!HO.has(this.api.getMetaInfo(LO).rootName)) return;
-        const BO = null === (dO = this.api.fY(OO)) || void 0 === dO ? void 0 : dO.name;
-        return void 0 !== BO && zO.has(BO) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(DD, JD, FD, kD, sD, xD) {
+        var dD;
+        if (!pD.has(this.api.getMetaInfo(sD).rootName)) return;
+        const uD = null === (dD = this.api.dN(DD)) || void 0 === dD ? void 0 : dD.name;
+        return void 0 !== uD && UD.has(uD) ? "preventAction" : void 0
       }
     }
-    var hO = EO(65348);
-    const VO = function(OO, yO, EO) {
-      if ("smp2" === EO) return (0, hO.makeSmp2ClientGame)();
-      if ("survivalFactory" !== EO && "survivalFactoryPersistent" !== EO) {
+    var jD = FD(66470);
+    const tD = function(DD, JD, FD) {
+      if ("smp2" === FD) return (0, jD.makeSmp2ClientGame)();
+      if ("survivalFactory" !== FD && "survivalFactoryPersistent" !== FD) {
         return {}
       }
-      const kO = new QO;
+      const kD = new zD;
       return {
-        onCreate: OO => {
-          kO.onCreate(OO)
+        onCreate: DD => {
+          kD.onCreate(DD)
         },
         onClose: () => {
-          kO.onClose()
+          kD.onClose()
         },
-        onReceivedMessageFromServer: (OO, yO) => {
-          kO.onReceivedMessageFromServer(OO, yO)
+        onReceivedMessageFromServer: (DD, JD) => {
+          kD.onReceivedMessageFromServer(DD, JD)
         },
-        xh: () => {
-          kO.pR()
+        Yj: () => {
+          kD.nB()
         },
-        altVetoBlocks: BO,
-        onPlayerAttemptAltAction: (OO, yO, EO, LO, zO, nO) => kO.onPlayerAttemptAltAction(OO, yO, EO, LO, zO, nO)
+        altVetoBlocks: uD,
+        onPlayerAttemptAltAction: (DD, JD, FD, sD, UD, xD) => kD.onPlayerAttemptAltAction(DD, JD, FD, sD, UD, xD)
       }
     }
   },
-  65355: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => zO,
-      c: () => nO,
-      e: () => dO
+  66478: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => UD,
+      f: () => xD,
+      g: () => dD
     });
-    var kO = EO(65358),
-      LO = EO(24);
-    const zO = "smp2OnboardingView",
-      nO = 5e3;
-    class dO {
+    var kD = FD(66481),
+      sD = FD(22);
+    const UD = "smp2OnboardingView",
+      xD = 5e3;
+    class dD {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(OO) {
-        let [yO, EO, LO] = OO;
-        const zO = kO.g[yO];
-        if (void 0 === zO) return;
+      receivePath(DD) {
+        let [JD, FD, sD] = DD;
+        const UD = kD.d[JD];
+        if (void 0 === UD) return;
         const {
-          title: nO,
-          steps: dO
-        } = kO.c[zO];
-        this.Bh({
+          title: xD,
+          steps: dD
+        } = kD.c[UD];
+        this.zj({
           ...this.view,
-          path: EO < dO.length ? {
-            title: nO,
-            steps: dO,
-            step: EO,
-            progress: LO
+          path: FD < dD.length ? {
+            title: xD,
+            steps: dD,
+            step: FD,
+            progress: sD
           } : null
         })
       }
-      receiveReward(OO) {
-        let [yO, EO] = OO;
-        const LO = kO.h[yO];
-        if (void 0 !== LO && !this.seenRewardIds.has(EO)) {
-          var zO;
-          if (this.seenRewardIds.add(EO), this.queued.push({
-              ...LO,
-              id: EO
-            }), null === this.view.reward) this.Bh({
+      receiveReward(DD) {
+        let [JD, FD] = DD;
+        const sD = kD.g[JD];
+        if (void 0 !== sD && !this.seenRewardIds.has(FD)) {
+          var UD;
+          if (this.seenRewardIds.add(FD), this.queued.push({
+              ...sD,
+              id: FD
+            }), null === this.view.reward) this.zj({
             ...this.view,
-            reward: null !== (zO = this.queued.shift()) && void 0 !== zO ? zO : null
+            reward: null !== (UD = this.queued.shift()) && void 0 !== UD ? UD : null
           });
           this.runTimers()
         }
       }
-      setShowing(OO) {
-        this.showing = OO, this.runTimers()
+      setShowing(DD) {
+        this.showing = DD, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var OO;
-          this.rewardTimer = null, this.Bh({
+          var DD;
+          this.rewardTimer = null, this.zj({
             ...this.view,
-            reward: null !== (OO = this.queued.shift()) && void 0 !== OO ? OO : null
+            reward: null !== (DD = this.queued.shift()) && void 0 !== DD ? DD : null
           }), this.runTimers()
-        }), nO)) : this.clearTimers()
+        }), xD)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      Bh(OO) {
-        this.view = OO, LO.l.Bh(zO, OO)
+      zj(DD) {
+        this.view = DD, sD.h.zj(UD, DD)
       }
     }
   },
-  65348: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      makeSmp2ClientGame: () => hO
+  66470: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      makeSmp2ClientGame: () => jD
     });
-    var kO = EO(58);
-    const LO = "smp2FirstSpawn",
-      zO = "smp2Path",
-      nO = "smp2Reward";
-    var dO = EO(2061),
-      BO = EO(4618),
-      HO = EO(4114),
-      QO = EO(65355);
+    var kD = FD(66);
+    const sD = "smp2FirstSpawn",
+      UD = "smp2Path",
+      xD = "smp2Reward";
+    var dD = FD(2188),
+      uD = FD(4693),
+      pD = FD(4181),
+      zD = FD(66478);
 
-    function hO() {
-      let OO = !1,
-        yO = !1,
-        hO = "loading",
-        VO = !1;
-      const tO = () => {
-          !OO || yO || VO || "loading" === hO || (yO = !0, (0, dO.g)({
+    function jD() {
+      let DD = !1,
+        JD = !1,
+        jD = "loading",
+        tD = !1;
+      const eD = () => {
+          !DD || JD || tD || "loading" === jD || (JD = !0, (0, dD.h)({
             id: "smp2.first_spawn",
-            value: hO
+            value: jD
           }))
         },
-        gO = new QO.e;
-      let wO = null;
+        yD = new zD.g;
+      let hD = null;
       return {
         onCreate: () => {
-          EO.e(204).then((() => EO(67689))).then((OO => {
+          FD.e(211).then((() => FD(68860))).then((DD => {
             let {
-              Smp2OnboardingUi: yO
-            } = OO;
-            VO || (wO = (0, HO.S)((0, kO.createElement)(yO, {
-              store: gO
-            })), hO = "cards")
-          })).catch((OO => {
-            VO || (hO = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, BO.g)(OO) ? " (chunk load failed)" : ""), OO))
-          })).finally(tO)
+              Smp2OnboardingUi: JD
+            } = DD;
+            tD || (hD = (0, pD.M)((0, kD.createElement)(JD, {
+              store: yD
+            })), jD = "cards")
+          })).catch((DD => {
+            tD || (jD = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, uD.d)(DD) ? " (chunk load failed)" : ""), DD))
+          })).finally(eD)
         },
         onClose: () => {
-          var OO;
-          "loading" === hO && (hO = "no_cards"), tO(), VO = !0, null === (OO = wO) || void 0 === OO || OO(), gO.dispose()
+          var DD;
+          "loading" === jD && (jD = "no_cards"), eD(), tD = !0, null === (DD = hD) || void 0 === DD || DD(), yD.dispose()
         },
-        onReceivedMessageFromServer: (yO, EO) => {
-          yO === LO ? (OO = !0, tO()) : yO === zO ? gO.receivePath(EO) : yO === nO && gO.receiveReward(EO)
+        onReceivedMessageFromServer: (JD, FD) => {
+          JD === sD ? (DD = !0, eD()) : JD === UD ? yD.receivePath(FD) : JD === xD && yD.receiveReward(FD)
         }
       }
     }
   },
-  65358: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => zO,
-      g: () => kO,
-      h: () => dO,
-      k: () => nO
+  66481: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => UD,
+      d: () => kD,
+      g: () => dD,
+      h: () => xD
     });
-    const kO = ["starter_path", "portal_first"],
-      LO = "Iron Pickaxe",
-      zO = {
+    const kD = ["starter_path", "portal_first"],
+      sD = "Iron Pickaxe",
+      UD = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function nO(OO) {
-      return "logs" === OO.goal ? OO.amount : 1
+    function xD(DD) {
+      return "logs" === DD.goal ? DD.amount : 1
     }
-    const dO = [{
+    const dD = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${LO} is waiting for you`,
-      icon: LO
+      text: `A free ${sD} is waiting for you`,
+      icon: sD
     }, {
       title: "Welcome back!",
-      text: `Here's your ${LO}`,
-      icon: LO
+      text: `Here's your ${sD}`,
+      icon: sD
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    kO.flatMap((OO => [...zO[OO].steps.map((yO => `${OO}:${yO.key}`)), `${OO}:done`]))
+    kD.flatMap((DD => [...UD[DD].steps.map((JD => `${DD}:${JD.key}`)), `${DD}:done`]))
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,13 +1,13 @@
-export const id = 78;
-export const ids = [78];
+export const id = 81;
+export const ids = [81];
 export const modules = {
-  7123: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      startTouchAudit: () => GO
+  7395: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      startTouchAudit: () => ID
     });
-    var kO = EO(21),
-      LO = EO(1468);
-    const zO = {
+    var kD = FD(18),
+      sD = FD(1564);
+    const UD = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -15,290 +15,290 @@ export const modules = {
       reachPx: 360
     };
 
-    function nO(OO, yO) {
+    function xD(DD, JD) {
       return {
-        x: Math.round(.3 * OO),
-        y: Math.round(.2 * yO),
-        w: Math.round(.4 * OO),
-        h: Math.round(.55 * yO)
+        x: Math.round(.3 * DD),
+        y: Math.round(.2 * JD),
+        w: Math.round(.4 * DD),
+        h: Math.round(.55 * JD)
       }
     }
 
-    function dO(OO, yO) {
-      const EO = Math.max(OO.x - (yO.x + yO.w), yO.x - (OO.x + OO.w), 0),
-        kO = Math.max(OO.y - (yO.y + yO.h), yO.y - (OO.y + OO.h), 0);
-      return Math.hypot(EO, kO)
+    function dD(DD, JD) {
+      const FD = Math.max(DD.x - (JD.x + JD.w), JD.x - (DD.x + DD.w), 0),
+        kD = Math.max(DD.y - (JD.y + JD.h), JD.y - (DD.y + DD.h), 0);
+      return Math.hypot(FD, kD)
     }
 
-    function BO(OO, yO) {
-      const EO = Math.min(OO.x + OO.w, yO.x + yO.w) - Math.max(OO.x, yO.x),
-        kO = Math.min(OO.y + OO.h, yO.y + yO.h) - Math.max(OO.y, yO.y);
-      return EO > 0 && kO > 0 ? EO * kO : 0
+    function uD(DD, JD) {
+      const FD = Math.min(DD.x + DD.w, JD.x + JD.w) - Math.max(DD.x, JD.x),
+        kD = Math.min(DD.y + DD.h, JD.y + JD.h) - Math.max(DD.y, JD.y);
+      return FD > 0 && kD > 0 ? FD * kD : 0
     }
 
-    function HO(OO, yO) {
-      let EO = "ok";
-      for (const kO of yO)
-        if (kO.id === OO) {
-          if ("error" === kO.severity) return "error";
-          EO = "warn"
-        } return EO
+    function pD(DD, JD) {
+      let FD = "ok";
+      for (const kD of JD)
+        if (kD.id === DD) {
+          if ("error" === kD.severity) return "error";
+          FD = "warn"
+        } return FD
     }
-    var QO = EO(2586);
-    const hO = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      VO = ".TouchKeyHit.CanvasZone",
-      tO = ".JumpKey, .CrouchKey, .TouchActionKey",
-      gO = "touchAuditLayer",
-      wO = `#${gO}, .HudPreviewInGameUi`;
+    var zD = FD(2836);
+    const jD = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      tD = ".TouchKeyHit.CanvasZone",
+      eD = ".JumpKey, .CrouchKey, .TouchActionKey",
+      yD = "touchAuditLayer",
+      hD = `#${yD}, .HudPreviewInGameUi`;
 
-    function bO(OO) {
-      var yO, EO;
-      const kO = [...OO.classList].slice(0, 2).map((OO => `.${OO}`)).join(""),
-        LO = (null !== (yO = null !== (EO = OO.getAttribute("aria-label")) && void 0 !== EO ? EO : OO.textContent) && void 0 !== yO ? yO : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${OO.tagName.toLowerCase()}${kO}${LO?` "${LO}"`:""}`
+    function rD(DD) {
+      var JD, FD;
+      const kD = [...DD.classList].slice(0, 2).map((DD => `.${DD}`)).join(""),
+        sD = (null !== (JD = null !== (FD = DD.getAttribute("aria-label")) && void 0 !== FD ? FD : DD.textContent) && void 0 !== JD ? JD : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${DD.tagName.toLowerCase()}${kD}${sD?` "${sD}"`:""}`
     }
 
-    function DO(OO) {
-      const yO = Math.round(OO.left),
-        EO = Math.round(OO.top);
+    function GD(DD) {
+      const JD = Math.round(DD.left),
+        FD = Math.round(DD.top);
       return {
-        x: yO,
-        y: EO,
-        w: Math.round(OO.right) - yO,
-        h: Math.round(OO.bottom) - EO
+        x: JD,
+        y: FD,
+        w: Math.round(DD.right) - JD,
+        h: Math.round(DD.bottom) - FD
       }
     }
 
-    function UO(OO, yO, EO) {
-      if (!(0, QO.e)(OO)) return null;
-      const kO = OO.getBoundingClientRect(),
-        LO = kO.right <= 0 || kO.bottom <= 0 || kO.left >= yO || kO.top >= EO;
-      return kO.width < 1 || kO.height < 1 || LO ? null : function(OO, yO) {
-        const EO = {
-          left: yO.left,
-          top: yO.top,
-          right: yO.right,
-          bottom: yO.bottom
+    function BD(DD, JD, FD) {
+      if (!(0, zD.d)(DD)) return null;
+      const kD = DD.getBoundingClientRect(),
+        sD = kD.right <= 0 || kD.bottom <= 0 || kD.left >= JD || kD.top >= FD;
+      return kD.width < 1 || kD.height < 1 || sD ? null : function(DD, JD) {
+        const FD = {
+          left: JD.left,
+          top: JD.top,
+          right: JD.right,
+          bottom: JD.bottom
         };
-        for (let kO = OO.parentElement; kO && kO !== document.body; kO = kO.parentElement) {
-          const OO = getComputedStyle(kO);
-          if ("visible" === OO.overflowX && "visible" === OO.overflowY) continue;
-          const LO = kO.getBoundingClientRect();
-          if ("auto" !== OO.overflowX && "scroll" !== OO.overflowX && "auto" !== OO.overflowY && "scroll" !== OO.overflowY) {
-            if (EO.left = Math.max(EO.left, LO.left), EO.top = Math.max(EO.top, LO.top), EO.right = Math.min(EO.right, LO.right), EO.bottom = Math.min(EO.bottom, LO.bottom), EO.right - EO.left < 1 || EO.bottom - EO.top < 1) return null
-          } else if (yO.left < LO.left - 1 || yO.top < LO.top - 1 || yO.right > LO.right + 1 || yO.bottom > LO.bottom + 1) return null
+        for (let kD = DD.parentElement; kD && kD !== document.body; kD = kD.parentElement) {
+          const DD = getComputedStyle(kD);
+          if ("visible" === DD.overflowX && "visible" === DD.overflowY) continue;
+          const sD = kD.getBoundingClientRect();
+          if ("auto" !== DD.overflowX && "scroll" !== DD.overflowX && "auto" !== DD.overflowY && "scroll" !== DD.overflowY) {
+            if (FD.left = Math.max(FD.left, sD.left), FD.top = Math.max(FD.top, sD.top), FD.right = Math.min(FD.right, sD.right), FD.bottom = Math.min(FD.bottom, sD.bottom), FD.right - FD.left < 1 || FD.bottom - FD.top < 1) return null
+          } else if (JD.left < sD.left - 1 || JD.top < sD.top - 1 || JD.right > sD.right + 1 || JD.bottom > sD.bottom + 1) return null
         }
-        return EO
-      }(OO, kO)
+        return FD
+      }(DD, kD)
     }
 
-    function RO(OO, yO, EO) {
-      return document.elementFromPoint(Math.min(yO - 1, Math.max(0, OO.x + OO.w / 2)), Math.min(EO - 1, Math.max(0, OO.y + OO.h / 2)))
+    function LD(DD, JD, FD) {
+      return document.elementFromPoint(Math.min(JD - 1, Math.max(0, DD.x + DD.w / 2)), Math.min(FD - 1, Math.max(0, DD.y + DD.h / 2)))
     }
 
-    function KO(OO, yO, EO, kO) {
-      for (let LO = OO; LO && !LO.contains(yO); LO = LO.parentElement) {
-        if ("none" === getComputedStyle(LO).pointerEvents) continue;
-        const OO = LO.getBoundingClientRect();
-        if (OO.width * OO.height > EO * kO * .5) return !0
+    function SD(DD, JD, FD, kD) {
+      for (let sD = DD; sD && !sD.contains(JD); sD = sD.parentElement) {
+        if ("none" === getComputedStyle(sD).pointerEvents) continue;
+        const DD = sD.getBoundingClientRect();
+        if (DD.width * DD.height > FD * kD * .5) return !0
       }
       return !1
     }
 
-    function cO(OO) {
-      const yO = document.createRange(),
-        EO = [];
-      for (const LO of OO.childNodes) {
-        var kO;
-        if (LO.nodeType === Node.TEXT_NODE && null !== (kO = LO.textContent) && void 0 !== kO && kO.trim()) {
-          yO.selectNodeContents(LO);
-          for (const OO of yO.getClientRects()) OO.width >= 1 && OO.height >= 1 && EO.push(DO(OO))
+    function fD(DD) {
+      const JD = document.createRange(),
+        FD = [];
+      for (const sD of DD.childNodes) {
+        var kD;
+        if (sD.nodeType === Node.TEXT_NODE && null !== (kD = sD.textContent) && void 0 !== kD && kD.trim()) {
+          JD.selectNodeContents(sD);
+          for (const DD of JD.getClientRects()) DD.width >= 1 && DD.height >= 1 && FD.push(GD(DD))
         }
       }
-      return EO
+      return FD
     }
-    var FO = EO(1527);
-    const fO = {
+    var nD = FD(1633);
+    const qD = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function GO() {
-      const OO = document.createElement("div");
-      OO.id = gO, OO.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const yO = document.createElement("div"),
-        EO = document.createElement("pre");
-      EO.id = "touchAuditReport", EO.style.cssText = "position:fixed;left:-10000px;top:0", OO.append(yO, EO), document.body.append(OO);
-      let QO = "";
-      (0, FO.g)("touch", (() => EO.textContent));
-      const GO = () => {
-        const OO = !(0, LO.F)(),
-          gO = function(OO) {
-            const yO = window.innerWidth,
-              EO = window.innerHeight,
-              kO = new Set(document.querySelectorAll(hO)),
-              LO = [],
-              zO = [];
-            for (const hO of document.body.querySelectorAll("*")) {
-              if (hO.closest(wO)) continue;
-              if ([...hO.childNodes].some((OO => {
-                  var yO;
-                  return OO.nodeType === Node.TEXT_NODE && (null === (yO = OO.textContent) || void 0 === yO ? void 0 : yO.trim())
-                })) && !hO.closest("input, textarea, select") && zO.push(hO), hO.matches(VO)) {
-                LO.push(hO);
+    function ID() {
+      const DD = document.createElement("div");
+      DD.id = yD, DD.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const JD = document.createElement("div"),
+        FD = document.createElement("pre");
+      FD.id = "touchAuditReport", FD.style.cssText = "position:fixed;left:-10000px;top:0", DD.append(JD, FD), document.body.append(DD);
+      let zD = "";
+      (0, nD.e)("touch", (() => FD.textContent));
+      const ID = () => {
+        const DD = !(0, sD.B)(),
+          yD = function(DD) {
+            const JD = window.innerWidth,
+              FD = window.innerHeight,
+              kD = new Set(document.querySelectorAll(jD)),
+              sD = [],
+              UD = [];
+            for (const jD of document.body.querySelectorAll("*")) {
+              if (jD.closest(hD)) continue;
+              if ([...jD.childNodes].some((DD => {
+                  var JD;
+                  return DD.nodeType === Node.TEXT_NODE && (null === (JD = DD.textContent) || void 0 === JD ? void 0 : JD.trim())
+                })) && !jD.closest("input, textarea, select") && UD.push(jD), jD.matches(tD)) {
+                sD.push(jD);
                 continue
               }
-              const OO = getComputedStyle(hO);
-              if ("none" === OO.pointerEvents) continue;
-              const yO = "pointer" === OO.cursor && (null === hO.parentElement || "pointer" !== getComputedStyle(hO.parentElement).cursor);
-              (kO.has(hO) || yO) && LO.push(hO)
+              const DD = getComputedStyle(jD);
+              if ("none" === DD.pointerEvents) continue;
+              const JD = "pointer" === DD.cursor && (null === jD.parentElement || "pointer" !== getComputedStyle(jD.parentElement).cursor);
+              (kD.has(jD) || JD) && sD.push(jD)
             }
-            const nO = [],
-              dO = [],
-              BO = new Map,
-              HO = new Map;
-            for (const hO of LO) {
-              const kO = UO(hO, yO, EO);
-              if (!kO) continue;
-              const zO = DO(kO),
-                QO = RO(zO, yO, EO);
-              let gO = null;
-              const wO = hO.matches(VO) && QO instanceof HTMLCanvasElement;
-              if (QO && !hO.contains(QO) && !wO) {
-                const kO = LO.find((OO => OO !== hO && OO.contains(QO) && !OO.contains(hO)));
-                if (OO && !kO || KO(QO, hO, yO, EO)) {
-                  dO.push(`${bO(hO)} under ${bO(QO)}`);
+            const xD = [],
+              dD = [],
+              uD = new Map,
+              pD = new Map;
+            for (const jD of sD) {
+              const kD = BD(jD, JD, FD);
+              if (!kD) continue;
+              const UD = GD(kD),
+                zD = LD(UD, JD, FD);
+              let yD = null;
+              const hD = jD.matches(tD) && zD instanceof HTMLCanvasElement;
+              if (zD && !jD.contains(zD) && !hD) {
+                const kD = sD.find((DD => DD !== jD && DD.contains(zD) && !DD.contains(jD)));
+                if (DD && !kD || SD(zD, jD, JD, FD)) {
+                  dD.push(`${rD(jD)} under ${rD(zD)}`);
                   continue
                 }
-                gO = bO(null !== kO && void 0 !== kO ? kO : QO)
+                yD = rD(null !== kD && void 0 !== kD ? kD : zD)
               }
-              let cO = HO.get(hO.parentElement);
-              void 0 === cO && (cO = HO.size, HO.set(hO.parentElement, cO)), BO.set(hO, nO.length), nO.push({
-                id: nO.length,
-                label: bO(hO),
-                ...zO,
-                frequent: hO.matches(tO),
-                parent: cO,
+              let fD = pD.get(jD.parentElement);
+              void 0 === fD && (fD = pD.size, pD.set(jD.parentElement, fD)), uD.set(jD, xD.length), xD.push({
+                id: xD.length,
+                label: rD(jD),
+                ...UD,
+                frequent: jD.matches(eD),
+                parent: fD,
                 ancestors: [],
-                coveredBy: gO
+                coveredBy: yD
               })
             }
-            for (const [hO, VO] of BO)
-              for (let OO = hO.parentElement; OO; OO = OO.parentElement) {
-                const yO = BO.get(OO);
-                void 0 !== yO && nO[VO].ancestors.push(yO)
+            for (const [jD, tD] of uD)
+              for (let DD = jD.parentElement; DD; DD = DD.parentElement) {
+                const JD = uD.get(DD);
+                void 0 !== JD && xD[tD].ancestors.push(JD)
               }
-            const QO = [];
-            for (const hO of zO) {
-              if (!UO(hO, yO, EO)) continue;
-              const OO = cO(hO);
-              if (0 === OO.length) continue;
-              const kO = RO(OO[0], yO, EO);
-              if (kO && !hO.contains(kO) && !(kO instanceof HTMLCanvasElement) && KO(kO, hO, yO, EO)) continue;
-              const LO = [];
-              for (let yO = hO; yO; yO = yO.parentElement) {
-                const OO = BO.get(yO);
-                void 0 !== OO && LO.push(OO)
+            const zD = [];
+            for (const jD of UD) {
+              if (!BD(jD, JD, FD)) continue;
+              const DD = fD(jD);
+              if (0 === DD.length) continue;
+              const kD = LD(DD[0], JD, FD);
+              if (kD && !jD.contains(kD) && !(kD instanceof HTMLCanvasElement) && SD(kD, jD, JD, FD)) continue;
+              const sD = [];
+              for (let JD = jD; JD; JD = JD.parentElement) {
+                const DD = uD.get(JD);
+                void 0 !== DD && sD.push(DD)
               }
-              const zO = "currentCSSZoom" in hO ? hO.currentCSSZoom : 1,
-                nO = Math.round(parseFloat(getComputedStyle(hO).fontSize) * zO * 10) / 10;
-              QO.push({
-                label: bO(hO),
-                size: nO,
-                lines: OO,
-                within: LO
+              const UD = "currentCSSZoom" in jD ? jD.currentCSSZoom : 1,
+                xD = Math.round(parseFloat(getComputedStyle(jD).fontSize) * UD * 10) / 10;
+              zD.push({
+                label: rD(jD),
+                size: xD,
+                lines: DD,
+                within: sD
               })
             }
             return {
-              vw: yO,
-              vh: EO,
-              targets: nO,
-              texts: QO,
-              underOverlay: dO
+              vw: JD,
+              vh: FD,
+              targets: xD,
+              texts: zD,
+              underOverlay: dD
             }
-          }(OO),
+          }(DD),
           {
-            vw: GO,
-            vh: ZO,
-            targets: vO
-          } = gO,
-          JO = "inGame" === kO.e.get("gameState") && !OO && GO > ZO,
-          pO = function(OO, yO) {
+            vw: ID,
+            vh: cD,
+            targets: CD
+          } = yD,
+          ZD = "inGame" === kD.e.get("gameState") && !DD && ID > cD,
+          VD = function(DD, JD) {
             let {
-              vw: EO,
-              vh: kO,
-              targets: LO,
-              texts: HO
-            } = OO;
-            const QO = [],
-              hO = (OO, yO, EO, kO) => {
-                QO.push({
-                  rule: OO,
-                  severity: yO,
-                  label: EO.label,
-                  id: EO.id,
-                  detail: kO
+              vw: FD,
+              vh: kD,
+              targets: sD,
+              texts: pD
+            } = DD;
+            const zD = [],
+              jD = (DD, JD, FD, kD) => {
+                zD.push({
+                  rule: DD,
+                  severity: JD,
+                  label: FD.label,
+                  id: FD.id,
+                  detail: kD
                 })
               },
-              VO = nO(EO, kO);
-            for (const nO of LO) {
-              const OO = Math.min(nO.w, nO.h);
-              if ((nO.x < -1 || nO.y < -1 || nO.x + nO.w > EO + 1 || nO.y + nO.h > kO + 1) && hO("off-screen", "error", nO, `${nO.w}\xd7${nO.h} at ${nO.x},${nO.y} runs off the ${EO}\xd7${kO} screen`), null !== nO.coveredBy && hO("covered", "error", nO, `a tap on its centre lands on ${nO.coveredBy}`), OO < zO.minTarget ? hO("too-small", nO.ancestors.length > 0 ? "warn" : "error", nO, `${nO.w}\xd7${nO.h}, under ${zO.minTarget} px`) : nO.frequent && OO < zO.minFrequent && hO("small-frequent", "warn", nO, `pressed constantly but ${nO.w}\xd7${nO.h}, under ${zO.minFrequent} px`), yO && nO.frequent) {
-                const OO = nO.x + nO.w / 2,
-                  yO = nO.y + nO.h / 2,
-                  LO = Math.min(Math.hypot(OO, kO - yO), Math.hypot(EO - OO, kO - yO));
-                LO > zO.reachPx && hO("out-of-reach", "warn", nO, `centre ${Math.round(LO)} px from the nearer thumb, beyond ${zO.reachPx} px`)
+              tD = xD(FD, kD);
+            for (const xD of sD) {
+              const DD = Math.min(xD.w, xD.h);
+              if ((xD.x < -1 || xD.y < -1 || xD.x + xD.w > FD + 1 || xD.y + xD.h > kD + 1) && jD("off-screen", "error", xD, `${xD.w}\xd7${xD.h} at ${xD.x},${xD.y} runs off the ${FD}\xd7${kD} screen`), null !== xD.coveredBy && jD("covered", "error", xD, `a tap on its centre lands on ${xD.coveredBy}`), DD < UD.minTarget ? jD("too-small", xD.ancestors.length > 0 ? "warn" : "error", xD, `${xD.w}\xd7${xD.h}, under ${UD.minTarget} px`) : xD.frequent && DD < UD.minFrequent && jD("small-frequent", "warn", xD, `pressed constantly but ${xD.w}\xd7${xD.h}, under ${UD.minFrequent} px`), JD && xD.frequent) {
+                const DD = xD.x + xD.w / 2,
+                  JD = xD.y + xD.h / 2,
+                  sD = Math.min(Math.hypot(DD, kD - JD), Math.hypot(FD - DD, kD - JD));
+                sD > UD.reachPx && jD("out-of-reach", "warn", xD, `centre ${Math.round(sD)} px from the nearer thumb, beyond ${UD.reachPx} px`)
               }
-              yO && BO(nO, VO) > 0 && hO("in-play-area", "warn", nO, "in the middle of the screen, where players look and tap to play")
+              JD && uD(xD, tD) > 0 && jD("in-play-area", "warn", xD, "in the middle of the screen, where players look and tap to play")
             }
-            for (let nO = 0; nO < LO.length; nO++)
-              for (let OO = nO + 1; OO < LO.length; OO++) {
-                const yO = LO[nO],
-                  EO = LO[OO];
-                if (yO.ancestors.includes(EO.id) || EO.ancestors.includes(yO.id)) continue;
-                const kO = Math.round(dO(yO, EO)),
-                  HO = yO.parent === EO.parent && (0 === kO || yO.w === EO.w && yO.h === EO.h);
-                BO(yO, EO) > 1 ? (hO("overlap", "error", yO, `overlaps ${EO.label}: a tap there is ambiguous`), hO("overlap", "error", EO, `overlaps ${yO.label}: a tap there is ambiguous`)) : !HO && kO < zO.minGap && (hO("crowded", "warn", yO, `${kO} px from ${EO.label}, under ${zO.minGap} px`), hO("crowded", "warn", EO, `${kO} px from ${yO.label}, under ${zO.minGap} px`))
+            for (let xD = 0; xD < sD.length; xD++)
+              for (let DD = xD + 1; DD < sD.length; DD++) {
+                const JD = sD[xD],
+                  FD = sD[DD];
+                if (JD.ancestors.includes(FD.id) || FD.ancestors.includes(JD.id)) continue;
+                const kD = Math.round(dD(JD, FD)),
+                  pD = JD.parent === FD.parent && (0 === kD || JD.w === FD.w && JD.h === FD.h);
+                uD(JD, FD) > 1 ? (jD("overlap", "error", JD, `overlaps ${FD.label}: a tap there is ambiguous`), jD("overlap", "error", FD, `overlaps ${JD.label}: a tap there is ambiguous`)) : !pD && kD < UD.minGap && (jD("crowded", "warn", JD, `${kD} px from ${FD.label}, under ${UD.minGap} px`), jD("crowded", "warn", FD, `${kD} px from ${JD.label}, under ${UD.minGap} px`))
               }
-            for (const nO of HO) {
-              nO.size < zO.minText && QO.push({
+            for (const xD of pD) {
+              xD.size < UD.minText && zD.push({
                 rule: "small-text",
                 severity: "warn",
-                label: nO.label,
+                label: xD.label,
                 id: null,
-                detail: `${nO.size} px text, under ${zO.minText} px`
+                detail: `${xD.size} px text, under ${UD.minText} px`
               });
-              for (const OO of LO) {
-                const yO = nO.lines.some((yO => BO(yO, OO) > 1));
-                !nO.within.includes(OO.id) && yO && hO("text-over-target", "warn", OO, `${nO.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const DD of sD) {
+                const JD = xD.lines.some((JD => uD(JD, DD) > 1));
+                !xD.within.includes(DD.id) && JD && jD("text-over-target", "warn", DD, `${xD.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return QO
-          }(gO, JO);
-        let mO = `<svg width="${GO}" height="${ZO}" style="position:absolute;inset:0">`;
-        if (JO) {
-          for (const yO of [0, GO]) mO += `<circle cx="${yO}" cy="${ZO}" r="${zO.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const OO = nO(GO, ZO);
-          mO += `<rect x="${OO.x}" y="${OO.y}" width="${OO.w}" height="${OO.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return zD
+          }(yD, ZD);
+        let bD = `<svg width="${ID}" height="${cD}" style="position:absolute;inset:0">`;
+        if (ZD) {
+          for (const JD of [0, ID]) bD += `<circle cx="${JD}" cy="${cD}" r="${UD.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const DD = xD(ID, cD);
+          bD += `<rect x="${DD.x}" y="${DD.y}" width="${DD.w}" height="${DD.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        yO.innerHTML = `${mO}</svg>`;
-        for (const EO of vO) {
-          const OO = fO[HO(EO.id, pO)],
-            kO = document.createElement("div");
-          kO.style.cssText = `position:absolute;left:${EO.x}px;top:${EO.y}px;width:${EO.w}px;height:${EO.h}px;box-sizing:border-box;border:2px solid ${OO}`;
-          const LO = document.createElement("span");
-          LO.textContent = `${EO.w}\xd7${EO.h}`, LO.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${OO};color:#000`, kO.append(LO), yO.append(kO)
+        JD.innerHTML = `${bD}</svg>`;
+        for (const FD of CD) {
+          const DD = qD[pD(FD.id, VD)],
+            kD = document.createElement("div");
+          kD.style.cssText = `position:absolute;left:${FD.x}px;top:${FD.y}px;width:${FD.w}px;height:${FD.h}px;box-sizing:border-box;border:2px solid ${DD}`;
+          const sD = document.createElement("span");
+          sD.textContent = `${FD.w}\xd7${FD.h}`, sD.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${DD};color:#000`, kD.append(sD), JD.append(kD)
         }
-        const jO = pO.filter((OO => "error" === OO.severity)),
-          sO = pO.filter((OO => "warn" === OO.severity)),
-          oO = vO.map((OO => Math.min(OO.w, OO.h))),
-          iO = `touch audit ${GO}\xd7${ZO}${JO?", game HUD":""}: ${vO.length} targets${oO.length>0?`, smallest ${Math.min(...oO)} px`:""}, ${jO.length} errors, ${sO.length} warnings`;
-        EO.textContent = [iO, ...[...jO, ...sO].map((OO => `${OO.severity} ${OO.rule}: ${OO.label}: ${OO.detail}`)), ...gO.underOverlay.map((OO => `left out: ${OO}`)), "targets:", ...vO.map((OO => `${OO.label} ${OO.w}\xd7${OO.h} at ${OO.x},${OO.y}${OO.frequent?" (frequent)":""}`))].join("\n"), iO !== QO && (QO = iO, (0, FO.j)("touch", iO))
+        const TD = VD.filter((DD => "error" === DD.severity)),
+          iD = VD.filter((DD => "warn" === DD.severity)),
+          mD = CD.map((DD => Math.min(DD.w, DD.h))),
+          KD = `touch audit ${ID}\xd7${cD}${ZD?", game HUD":""}: ${CD.length} targets${mD.length>0?`, smallest ${Math.min(...mD)} px`:""}, ${TD.length} errors, ${iD.length} warnings`;
+        FD.textContent = [KD, ...[...TD, ...iD].map((DD => `${DD.severity} ${DD.rule}: ${DD.label}: ${DD.detail}`)), ...yD.underOverlay.map((DD => `left out: ${DD}`)), "targets:", ...CD.map((DD => `${DD.label} ${DD.w}\xd7${DD.h} at ${DD.x},${DD.y}${DD.frequent?" (frequent)":""}`))].join("\n"), KD !== zD && (zD = KD, (0, nD.h)("touch", KD))
       };
-      GO(), setInterval(GO, 2e3)
+      ID(), setInterval(ID, 2e3)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

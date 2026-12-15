@@ -1,1127 +1,875 @@
 export const id = 284;
 export const ids = [284];
 export const modules = {
-  54370: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      CharacterCustomisationUI: () => Uy
+  38553: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => zJ,
+      e: () => mJ,
+      g: () => XJ,
+      k: () => QJ,
+      l: () => WJ,
+      m: () => ZJ,
+      p: () => TJ,
+      q: () => iJ,
+      t: () => EJ,
+      x: () => wJ,
+      B: () => KJ
     });
-    var kO = EO(58),
-      LO = EO(3806),
-      zO = EO(6024),
-      nO = EO(5996),
-      dO = EO(1284),
-      BO = EO(1286),
-      HO = EO(1230),
-      QO = EO.n(HO),
-      hO = EO(709),
-      VO = EO(681),
-      tO = EO(672),
-      gO = EO(399),
-      wO = EO(1358),
-      bO = EO(3080),
-      DO = EO(1877),
-      UO = EO(4308),
-      RO = EO(6697),
-      KO = EO(4661),
-      cO = EO(2498),
-      FO = EO(1768),
-      fO = EO(3990),
-      GO = EO(21),
-      ZO = EO(54379),
-      vO = EO(1868),
-      JO = EO(3074),
-      pO = EO(4621),
-      mO = EO(2998),
-      jO = EO(1674);
-    EO(38235), EO(38226), EO(4665);
-    Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    EO(4861);
-    var sO = EO(2531),
-      oO = EO(4687),
-      iO = EO(4028),
-      lO = EO(4376),
-      TO = EO(1812),
-      uO = EO(1986);
-    class qO {
+    var kD = FD(905),
+      sD = FD(18),
+      UD = FD(105),
+      xD = FD(2088),
+      dD = FD(6695),
+      uD = FD(5689),
+      pD = FD(5692),
+      zD = FD(5823),
+      jD = FD(5819),
+      tD = FD(27);
+    const {
+      windows: eD,
+      target: yD,
+      stepDown: hD,
+      stepUp: rD,
+      noGain: GD,
+      probe: BD
+    } = pD.b, LD = 1e3 / 60 * 1.08, SD = 1e3 / 55, fD = 1e3 / 45, nD = 1e3 / 30 * .92, qD = 1e3 / 30 * 1.08;
+    class ID {
       constructor() {
-        this.slots = new Map, this.before = new Map, this.accountId = null
+        this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
       }
-      moveTo(OO) {
-        null !== OO && OO !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = OO)
+      frame(DD, JD) {
+        const FD = DD - this.lastMs;
+        this.lastMs = DD;
+        const kD = function(DD) {
+          if (DD <= 0 || DD > 100) return -1;
+          if (DD <= LD) return 0;
+          if (DD >= SD && DD <= fD) return 1;
+          return DD >= nD && DD <= qD ? 2 : -1
+        }(FD);
+        0 === kD && 2 === this.runBand && JD && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), kD !== this.runBand && (this.runBand = kD, this.runLength = 0), kD < 0 || ++this.runLength < 3 || (0 === kD ? this.votes60++ : 1 === kD ? (this.votesMid++, this.sumMidMs += FD) : (this.votes30++, JD && this.steadyVotes30++))
       }
-      isFor(OO) {
-        return null === this.accountId || this.accountId === OO
-      }
-      overlay(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return OO.map(((OO, EO) => {
-          var kO, LO;
-          return null !== (kO = null !== (LO = this.slots.get(EO)) && void 0 !== LO ? LO : yO.get(EO)) && void 0 !== kO ? kO : OO
-        }))
-      }
-    }
-    class xO extends lO.c {
-      constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new qO;
-        super("saved outfits", (async yO => {
-          const EO = OO.isFor(yO.whamm),
-            kO = new Map(OO.slots),
-            LO = await TO.d.getSavedOutfits(yO);
-          return EO ? OO.overlay(LO, kO) : LO
-        })), this.unsaved = OO, this.started = !1, this.sending = !1
-      }
-      ensureLoaded() {
-        if (this.started) {
-          if (!this.getState().failed) return
-        } else this.started = !0, this.watchAccount();
-        this.refresh()
-      }
-      save(OO, yO) {
-        var EO, kO;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(OO)) || this.unsaved.before.set(OO, null !== (EO = null === (kO = this.getState().data) || void 0 === kO ? void 0 : kO[OO]) && void 0 !== EO ? EO : {});
-        this.unsaved.slots.set(OO, yO), this.update((EO => EO.map(((EO, kO) => kO === OO ? yO : EO)))), this.sending || this.sendUnsaved()
-      }
-      clear(OO) {
-        this.save(OO, {})
-      }
-      async sendUnsaved() {
-        this.sending = !0;
-        let OO = !1;
-        for (; this.unsaved.slots.size > 0;) {
-          const EO = new Map(this.unsaved.slots);
-          let kO = this.getState().accountId;
-          try {
-            const OO = await BO.userContextManager.getCurrentUserContext();
-            if (kO = OO.whamm, this.unsaved.moveTo(OO.whamm), 0 === this.unsaved.slots.size) {
-              this.refresh();
-              break
-            }
-            const {
-              accountId: yO,
-              data: LO
-            } = this.getState();
-            let zO = LO;
-            yO === OO.whamm && null !== zO || (zO = this.unsaved.overlay(await TO.d.getSavedOutfits(OO)), this.refresh()), await TO.d.setSavedOutfits(OO, zO), this.unsaved.isFor(OO.whamm) && zO.forEach(((OO, yO) => {
-              const kO = this.unsaved.slots.get(yO);
-              void 0 === kO || kO === EO.get(yO) ? this.unsaved.before.delete(yO) : this.unsaved.before.set(yO, OO)
-            }))
-          } catch (yO) {
-            if (console.error("Failed to save outfits", yO), this.getState().accountId === kO && [...this.unsaved.slots].every((OO => {
-                let [yO, kO] = OO;
-                return EO.get(yO) === kO
-              }))) {
-              const yO = [...EO.values()].every(RO.k);
-              uO.k.showMessage({
-                translationKey: yO ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
-              });
-              const kO = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((OO => OO.map(((OO, yO) => {
-                var EO;
-                return null !== (EO = kO.get(yO)) && void 0 !== EO ? EO : OO
-              })))), OO = !0
-            }
-          }
-          for (const [OO, yO] of EO) this.unsaved.slots.get(OO) === yO && this.unsaved.slots.delete(OO)
-        }
-        this.sending = !1, OO && this.refresh()
+      hz() {
+        return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
       }
     }
-    const NO = new xO;
-    var IO = EO(1631),
-      YO = EO(1265);
 
-    function XO(OO) {
-      let {
-        wornOutfit: yO,
-        onApply: EO
-      } = OO;
+    function cD(DD, JD, FD) {
       const {
-        t: LO
-      } = (0, wO.B)(), {
-        accountId: zO,
-        data: nO
-      } = (0, lO.g)(NO, !1), {
-        userContext: BO
-      } = (0, dO.d)();
-
-      function HO(OO) {
-        var EO;
-        (0, RO.d)(null !== (EO = NO.getState().data) && void 0 !== EO ? EO : [], yO, OO) ? uO.k.showMessage({
-          translationKey: "homePage:outfitAlreadySaved"
-        }): NO.save(OO, yO)
-      }
-      return (0, kO.useEffect)((() => {
-        NO.ensureLoaded()
-      }), []), null === nO || zO !== BO.whamm ? null : (0, YO.jsxs)("div", {
-        className: "CharCustomisationGroup SavedOutfits",
-        children: [(0, YO.jsx)("div", {
-          className: "CharCustomisationGroupLabel",
-          children: LO("homePage:myOutfits")
-        }), (0, YO.jsx)("div", {
-          className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: nO.map(((OO, kO) => {
-            const nO = (0, RO.k)(OO);
-            return (0, YO.jsxs)("div", {
-              className: QO()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !nO
-              }),
-              children: [(0, YO.jsxs)("div", {
-                ...(0, FO.gb)(),
-                role: nO ? "button" : "link",
-                "data-pad-focusable": !0,
-                className: QO()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: nO,
-                  CharacterPresetCardActive: !nO && (0, RO.g)(OO, yO)
-                }),
-                onClick: () => {
-                  nO ? HO(kO) : EO(OO)
-                },
-                children: [nO && (0, YO.jsxs)(YO.Fragment, {
-                  children: [(0, YO.jsx)(jO.c, {
-                    name: "plus"
-                  }), LO("homePage:saveOutfit")]
-                }), !nO && (0, YO.jsxs)(YO.Fragment, {
-                  children: [(0, YO.jsx)("div", {
-                    className: "SavedOutfitCardPicture",
-                    children: (0, YO.jsx)(iO.d, {
-                      cosmetics: OO
-                    })
-                  }), (0, YO.jsx)(FO.X, {
-                    padSecondaryLabelKey: "homePage:saveOutfit",
-                    stopPropagation: !0,
-                    onClick: () => {
-                      (0, RO.g)(yO, OO) || HO(kO)
-                    },
-                    children: LO("general:save")
-                  })]
-                })]
-              }), !nO && (0, YO.jsx)("button", {
-                type: "button",
-                className: "SavedOutfitDeleteButton",
-                "data-pad-destructive": !0,
-                "aria-label": LO("general:delete"),
-                title: LO("general:delete"),
-                onClick: () => {
-                  !async function(OO, yO) {
-                    const EO = await IO.NotificationProvider.showPromptPopup({
-                        title: "homePage:deleteOutfitConfirm",
-                        confirmText: "general:delete",
-                        cancelText: "general:cancel",
-                        destructive: !0
-                      }).getResult(),
-                      {
-                        accountId: kO,
-                        data: LO
-                      } = NO.getState();
-                    !0 === EO && kO === zO && null !== LO && (0, RO.h)(LO[OO], yO) && NO.clear(OO)
-                  }(kO, OO)
-                },
-                children: (0, YO.jsx)(jO.c, {
-                  name: "trash-can"
-                })
-              })]
-            }, kO)
-          }))
-        })]
-      })
+        fast: kD,
+        masked: sD,
+        longFrame: UD,
+        paced: xD
+      } = DD;
+      return !UD && (kD && !xD || JD) ? sD && !FD ? "hold" : "rise" : sD ? DD.dropping ? "break" : "hold" : (UD ? kD || JD : kD && !FD) ? "hold" : "break"
     }
-    var aO = EO(404),
-      CO = EO(1637),
-      PO = EO(2992);
-
-    function rO() {
-      (0, PO.r)({
-        mode: "self",
-        source: "characterCustomisation",
-        openItem: "superRank"
-      })
-    }
-
-    function WO(OO) {
-      let {
-        nk: yO,
-        dk: EO,
-        missingRanks: kO,
-        playerRanks: LO,
-        canBuy: zO,
-        closePopup: nO
-      } = OO;
-      const {
-        t: dO
-      } = (0, wO.B)(), BO = (0, fO.s)(Date.now()), HO = tO.q.find((OO => LO.includes(OO.rank))), QO = dO((void 0 === HO ? BO : (0, fO.o)(HO.id)).nameKey), {
-        title: hO,
-        subtitle: gO,
-        textOpts: bO,
-        soldRankUnlocks: DO
-      } = function(OO, yO, EO, kO) {
-        const LO = OO.find((OO => !(0, tO.j)(tO.q, OO)));
-        if (void 0 === LO) return {
-          title: EO.unlockWithKey,
-          soldRankUnlocks: !0
-        };
-        if ("youtuber" === LO) return {
-          title: "homePage:youtuberCape",
-          subtitle: "homePage:youtuberCapeHow",
-          textOpts: {
-            subtitle: {
-              tierRank: kO
-            }
-          },
-          soldRankUnlocks: !1
-        };
-        const zO = {
-          rank: VO.k[LO].chatTag[0].str
-        };
-        return {
-          title: "homePage:creatorCape",
-          subtitle: yO.some(VO.q) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
-          textOpts: {
-            title: zO,
-            subtitle: {
-              ...zO,
-              tierRank: kO
-            }
-          },
-          soldRankUnlocks: !1
-        }
-      }(kO, LO, BO, QO), UO = zO && DO;
-      return (0, YO.jsx)(CO.g, {
-        className: "RankLockedCosmeticPopup",
-        title: hO,
-        subtitle: gO,
-        textOpts: bO,
-        confirm: UO ? {
-          text: "general:getItNow",
-          onClick: () => {
-            nO(), rO()
-          }
-        } : {
-          text: "general:ok",
-          onClick: nO
-        },
-        cancel: UO ? {
-          text: "general:cancel",
-          onClick: nO
-        } : void 0,
-        children: (0, YO.jsx)("div", {
-          className: "RankLockedCosmeticPicture",
-          children: (0, YO.jsx)(oO.d, {
-            nk: yO,
-            dk: EO
-          })
-        })
-      })
-    }
-    var AO = EO(38308),
-      eO = EO(4288);
-
-    function SO(OO, yO) {
-      const EO = (0, bO.j)(OO, yO);
-      return void 0 === (null === EO || void 0 === EO ? void 0 : EO.colourGroup) ? null : `${EO.cosmeticPack}_${OO}_${EO.colourGroup}`
-    }
-
-    function MO(OO, yO) {
-      const EO = new Set,
-        kO = new Set,
-        LO = new Set;
-      for (const zO of Object.keys(bO.e[OO])) {
-        const nO = SO(OO, zO);
-        null !== nO && ((0, eO.w)(OO, zO, yO) ? (kO.add(nO), (0, eO.C)((0, bO.j)(OO, zO).cosmeticPack, yO) || LO.add(nO)) : EO.add(nO))
-      }
-      for (const zO of EO) kO.has(zO) && LO.add(zO);
-      return LO
-    }
-
-    function Oy(OO, yO, EO) {
-      var kO;
-      const LO = (0, bO.j)(OO, yO);
-      if (void 0 === (null === LO || void 0 === LO ? void 0 : LO.colourGroup)) return null;
-      const zO = null === (kO = vO.b[LO.cosmeticPack].colourGroups) || void 0 === kO ? void 0 : kO[LO.colourGroup];
-      return !0 !== (null === zO || void 0 === zO ? void 0 : zO.showSwatchSelector) || EO.has(SO(OO, yO)) ? null : zO
-    }
-
-    function yy(OO, yO, EO, kO) {
-      return !(0, eO.w)(OO, yO, EO) || kO && null !== (0, eO.p)(OO, yO, EO)
-    }
-
-    function Ey(OO, yO, EO, kO) {
-      const LO = MO(OO, yO),
-        zO = [],
-        nO = Object.keys(bO.e[OO]).sort(((yO, EO) => {
-          var kO, LO, zO, nO;
-          return (null !== (kO = null === (LO = (0, bO.j)(OO, yO)) || void 0 === LO ? void 0 : LO.clientIdx) && void 0 !== kO ? kO : 0) - (null !== (zO = null === (nO = (0, bO.j)(OO, EO)) || void 0 === nO ? void 0 : nO.clientIdx) && void 0 !== zO ? zO : 0)
-        }));
-      for (const BO of nO) {
-        var dO;
-        if (!yy(OO, BO, yO, EO)) continue;
-        const nO = Oy(OO, BO, LO),
-          HO = (0, bO.h)(BO);
-        if (null === nO || !HO) {
-          zO.push({
-            dk: BO,
-            hasColours: !1
-          });
-          continue
-        }
-        const QO = (0, vO.h)(nO.colours),
-          hO = null !== (dO = kO[SO(OO, BO)]) && void 0 !== dO ? dO : QO;
-        (null === (0, bO.j)(OO, `${OO}_${HO[0]}_${hO}`) ? QO : hO).toString() === HO[1].toString() && zO.push({
-          dk: BO,
-          hasColours: !0
-        })
-      }
-      return zO
-    }
-    const ky = CSS.supports("content-visibility", "auto");
-
-    function Ly(OO, yO, EO) {
-      const LO = (0, kO.useRef)(null),
-        zO = (0, kO.useRef)(new Map),
-        nO = (0, kO.useRef)(null),
-        dO = (0, kO.useRef)(null),
-        [BO, HO] = (0, kO.useState)(new Set);
-
-      function QO() {
-        null !== dO.current && (cancelAnimationFrame(dO.current), dO.current = null)
-      }
-
-      function hO(OO, yO, EO) {
-        if (0 === EO) return void(dO.current = null);
-        const kO = LO.current,
-          zO = kO.scrollTop;
-        kO.scrollTop += OO.getBoundingClientRect().top - kO.getBoundingClientRect().top;
-        const nO = kO.scrollTop === zO ? yO + 1 : 0;
-        dO.current = nO > 2 ? null : requestAnimationFrame((() => {
-          hO(OO, nO, EO - 1)
-        }))
-      }
-      return (0, kO.useEffect)((() => {
-        if (ky) return;
-        const OO = new Map;
-        for (const [EO, kO] of zO.current) OO.set(kO, EO);
-        const yO = new IntersectionObserver((yO => {
-          const EO = yO.filter((OO => OO.isIntersecting));
-          EO.length > 0 && HO((yO => {
-            const kO = new Set(yO);
-            for (const LO of EO) kO.add(OO.get(LO.target));
-            return kO
-          }))
-        }), {
-          root: LO.current,
-          rootMargin: "100% 0px"
-        });
-        for (const EO of OO.keys()) yO.observe(EO);
-        return () => {
-          yO.disconnect()
-        }
-      }), [OO]), (0, kO.useLayoutEffect)((() => {
-        var kO;
-        const LO = 0 === yO.seq ? OO[0] : OO.includes(yO.tab) ? yO.tab : null !== (kO = nO.current) && void 0 !== kO ? kO : OO[0];
-        nO.current = LO, EO(LO);
-        const dO = zO.current.get(yO.tab);
-        return 0 !== yO.seq && dO && hO(dO, 0, 30), QO
-      }), [yO]), {
-        listRef: LO,
-        listProps: {
-          onScroll: function() {
-            if (null !== dO.current) return;
-            const yO = LO.current,
-              kO = yO.getBoundingClientRect().top,
-              BO = yO.scrollTop + yO.clientHeight >= yO.scrollHeight - 2;
-            let HO = OO[0];
-            for (const EO of OO) {
-              const OO = zO.current.get(EO);
-              OO && (BO || OO.getBoundingClientRect().top <= kO + 48) && (HO = EO)
-            }
-            HO !== nO.current && (nO.current = HO, EO(HO))
-          },
-          onWheel: QO,
-          onTouchStart: QO,
-          onPointerDown: QO,
-          onKeyDown: QO
-        },
-        isSectionDrawn: OO => ky || BO.has(OO),
-        sectionRef: OO => yO => {
-          yO ? zO.current.set(OO, yO) : zO.current.delete(OO)
-        }
-      }
-    }
-    var zy = EO(3088),
-      ny = EO(4684),
-      dy = EO(1643);
-
-    function By(OO) {
-      let {
-        emotes: yO,
-        equippedEmoteIds: EO,
-        ownedPacks: kO,
-        onUpdateLoadout: LO,
-        onEmoteSelected: zO,
-        onEquipPreviewSkin: nO
-      } = OO;
-      const {
-        t: dO
-      } = (0, wO.B)(), BO = new Set(EO), HO = EO.length >= hO.k;
-      return (0, YO.jsxs)(YO.Fragment, {
-        children: [!1, (0, YO.jsxs)("div", {
-          className: "EmoteLoadoutSummary",
-          children: [(0, YO.jsx)("span", {
-            className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: dO("emotes:equippedCount", {
-              count: EO.length,
-              max: hO.k
-            })
-          }), (0, YO.jsx)("span", {
-            className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: dO("emotes:loadoutHint")
-          })]
-        }), (0, YO.jsx)("div", {
-          className: "CharCustomisationSectionItems",
-          children: yO.map((OO => {
-            var yO, nO;
-            let {
-              dk: hO
-            } = OO;
-            const VO = hO,
-              tO = EO.indexOf(VO),
-              gO = -1 !== tO,
-              wO = (0, eO.w)("emote", VO, kO),
-              bO = wO || !gO && HO;
-            return (0, YO.jsxs)("div", {
-              className: QO()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                SelectedCharCustomPartWrapper: gO
-              }),
-              onClick: () => {
-                zO(VO)
-              },
-              children: [(0, YO.jsxs)("div", {
-                className: "CharCustomPart EmoteCustomPart",
-                children: [(0, YO.jsx)("div", {
-                  className: "EmoteCustomPartIcon",
-                  style: {
-                    backgroundImage: `url(${(0,ny.f)("emote",VO)})`
-                  },
-                  "aria-hidden": !0
-                }), (0, YO.jsx)("span", {
-                  className: "EmoteCustomPartLabel SmallTextBold",
-                  children: null !== (yO = null === (nO = (0, zy.i)(VO)) || void 0 === nO ? void 0 : nO.displayName) && void 0 !== yO ? yO : VO
-                })]
-              }), (0, YO.jsxs)("div", {
-                className: "EmoteCustomPartToggleContainer",
-                children: [gO && (0, YO.jsx)("span", {
-                  className: "EmoteCustomPartSlotBadge",
-                  children: tO + 1
-                }), wO && (0, YO.jsx)(jO.c, {
-                  name: "lock",
-                  className: "LockedCosmeticIcon"
-                }), (0, YO.jsx)(dy.g, {
-                  tooltipInner: (0, YO.jsx)(YO.Fragment, {
-                    children: dO(gO ? "general:remove" : "general:add")
-                  }),
-                  delayShow: 0,
-                  delayHide: 0,
-                  children: (0, YO.jsx)("div", {
-                    className: QO()("EmoteCustomPartToggle", {
-                      EmoteCustomPartToggleDisabled: bO,
-                      EmoteCustomPartToggleEquipped: gO
-                    }),
-                    onClick: OO => {
-                      OO.stopPropagation(), bO || function(OO) {
-                        BO.has(OO) ? LO(EO.filter((yO => yO !== OO))) : HO || LO([...EO, OO])
-                      }(VO)
-                    },
-                    children: (0, YO.jsx)(jO.c, {
-                      name: gO ? "minus" : "plus",
-                      "aria-hidden": !0
-                    })
-                  })
-                })]
-              })]
-            }, VO)
-          }))
-        })]
-      })
-    }
-    var Hy = EO(1431);
-
-    function Qy(OO) {
-      var yO;
-      let {
-        nk: EO,
-        dk: kO,
-        colourGroup: LO,
-        onPickColour: zO
-      } = OO;
-      const nO = null === (yO = (0, bO.h)(kO)) || void 0 === yO ? void 0 : yO[1].toString(),
-        dO = LO.colours.map(((OO, yO) => ({
-          colour: OO,
-          index: yO
-        }))).sort(((OO, yO) => OO.colour.order - yO.colour.order));
-      return (0, YO.jsxs)(Hy.b, {
-        level: 3,
-        size: "medium",
-        surface: "panel",
-        className: "CharCustomisationPiecePanel",
-        children: [(0, YO.jsx)(jO.c, {
-          className: "CharCustomisationPiecePanelIcon",
-          name: gO.C[EO]
-        }), (0, YO.jsx)("div", {
-          className: "CharCustomisationPiecePanelColours",
-          children: dO.map((OO => {
-            let {
-              colour: yO,
-              index: EO
-            } = OO;
-            return (0, YO.jsx)("button", {
-              type: "button",
-              "data-pad-focusable": !0,
-              "aria-label": `${EO+1}`,
-              className: QO()("CosmeticColorOption", {
-                CosmeticColorOptionSelected: nO === EO.toString()
-              }),
-              style: {
-                backgroundColor: `rgb(${yO.rbg.join(",")})`
-              },
-              onClick: () => {
-                zO(EO)
-              }
-            }, yO.rbg.join())
-          }))
-        })]
-      })
-    }
-    var hy = EO(4579),
-      Vy = EO(3871);
-    const ty = {
-      skin: "homePage:getTriedOnSkin",
-      hat: "homePage:getTriedOnHat",
-      head: "homePage:getTriedOnHead",
-      eyebrows: "homePage:getTriedOnEyebrows",
-      eyes: "homePage:getTriedOnEyes",
-      back: "homePage:getTriedOnBack",
-      body: "homePage:getTriedOnBody",
-      legs: "homePage:getTriedOnLegs",
-      shoes: "homePage:getTriedOnShoes",
-      cape: "homePage:getTriedOnCape",
-      nameColour: "homePage:getTriedOnNameColour",
-      profileEffect: "homePage:getTriedOnProfileEffect",
-      emote: "homePage:getTriedOnEmote",
-      pet: "homePage:getTriedOnPet",
-      aura: "homePage:getTriedOnAura",
-      hands: "homePage:getTriedOnHands",
-      walk: "homePage:getTriedOnWalk"
-    };
-
-    function gy(OO) {
-      let {
-        get: {
-          kind: yO,
-          pack: EO
-        }
-      } = OO;
-      const {
-        t: kO
-      } = (0, wO.B)();
-      return (0, YO.jsxs)(FO.L, {
-        className: "CharCustomisationGet",
-        onClick: () => {
-          (0, hy.d)(EO, "triedOnGet")
-        },
-        children: [(0, YO.jsx)(jO.c, {
-          name: "store"
-        }), "characters" === yO ? kO("homePage:getPack", {
-          name: (0, Vy.f)(EO)
-        }) : kO(ty[yO])]
-      })
-    }
-    var wy = EO(4296);
-
-    function by(OO) {
-      let {
-        locked: yO,
-        children: EO
-      } = OO;
-      return yO ? (0, YO.jsx)(Dy, {
-        children: EO
-      }) : EO
-    }
-
-    function Dy(OO) {
-      var yO;
-      let {
-        children: EO
-      } = OO;
-      const {
-        t: kO
-      } = (0, wO.B)(), {
-        userContext: LO
-      } = (0, dO.d)(), zO = null !== (yO = LO.dailyDrop) && void 0 !== yO && yO.hidden ? kO("dailyDrop:lockedFromHidden") : kO("dailyDrop:lockedFrom");
-      return (0, YO.jsx)(dy.g, {
-        tooltipInner: (0, YO.jsx)(YO.Fragment, {
-          children: zO
-        }),
-        children: EO
-      })
-    }
-    const Uy = (0, kO.memo)((function(OO) {
-      var yO, EO;
-      let {
-        sections: HO,
-        jump: lO,
-        onSectionShown: TO
-      } = OO;
-      const {
-        t: uO
-      } = (0, wO.B)(), {
-        userContext: qO,
-        isUserContextUpdating: xO
-      } = (0, dO.d)(), NO = (0, LO.d)(), {
-        gameState: CO
-      } = (0, GO.r)(["gameState"]), [PO, yy] = (0, kO.useState)({}), ky = (0, kO.useRef)(PO);
-      ky.current = PO;
-      const [zy, ny] = (0, kO.useState)({}), [dy, Hy] = (0, kO.useState)(null), {
-        previewEmote: hy,
-        triggerEmote: Vy
-      } = (0, KO.h)(), ty = (0, kO.useRef)(hO.q.reduce(((OO, yO) => (OO[yO] = (0, UO.e)(yO), OO)), {})), Dy = (0, kO.useRef)(!1), Uy = (0, kO.useRef)(null), {
-        listRef: Ry,
-        listProps: Ky,
-        isSectionDrawn: cy,
-        sectionRef: Fy
-      } = Ly(HO, lO, TO), [fy, Gy] = (0, kO.useState)(!1), Zy = (0, kO.useRef)(hy);
-      Zy.current = hy;
-      const vy = (0, kO.useRef)(null),
-        Jy = (0, kO.useRef)(null);
-
-      function py() {
-        null !== vy.current && (clearTimeout(vy.current), vy.current = null);
-        const OO = Jy.current;
-        null !== OO && (Jy.current = null, (0, AO.b)(qO, [
-          ["emote", OO]
-        ]))
-      }
-
-      function my(OO, yO, EO) {
-        var kO;
-        ty.current = {
-          ...ty.current,
-          [OO]: yO
-        }, NO(), EO && (0, AO.b)(qO, [
-          [OO, yO]
-        ]);
-        const LO = (0, bO.h)(yO),
-          zO = SO(OO, yO);
-        LO && null !== zO && ny((OO => ({
-          ...OO,
-          [zO]: parseInt(LO[1])
-        }))), null !== (kO = Uy.current) && void 0 !== kO && kO.isReady() && Uy.current.updateCosmetic(OO, yO)
-      }
-
-      function jy(OO) {
-        yy((yO => {
-          const EO = {
-            ...yO
-          };
-          return delete EO[OO], EO
-        }))
-      }
-
-      function sy(OO) {
-        Object.keys(PO).length > 0 && yy({});
-        const yO = (0, eO.o)(OO, ty.current, oy, ly);
-        for (const [EO, kO] of yO) my(EO, kO, !1);
-        yO.length > 0 && (0, AO.b)(qO, yO)
-      }(0, cO.c)("cosmeticsUpdated", (OO => {
-        let yO = !1;
-        for (const {
-            local: EO,
-            nk: kO,
-            dk: LO
-          }
-          of OO) {
-          if (!EO) return;
-          yO = !0, Dy.current || my(kO, LO, !1), NO()
-        }
-        yO && (Dy.current = !0)
-      })), (0, kO.useEffect)((() => {
-        if (!xO) {
-          for (const [OO, yO] of Object.entries(qO.getPlayerCosmetics())) my(OO, yO, !1);
-          NO()
-        }
-      }), [xO]), (0, kO.useEffect)((() => () => {
-        py()
-      }), []);
-      const oy = qO.getOwnedCosmeticPacks(),
-        iy = (0, wy.d)(qO.dailyDrop, oy),
-        ly = (OO, yO) => (0, wy.h)(iy, OO, yO),
-        Ty = (0, sO.usePurchasesAllowed)(),
-        uy = (0, kO.useMemo)((() => {
-          const OO = new Map;
-          for (const yO of HO) "characters" !== yO && OO.set(yO, Ey(yO, oy, Ty, zy));
-          return OO
-        }), [HO, oy, Ty, zy]),
-        qy = qO.getPlayerRanks(),
-        xy = qO === BO.NULL_USER_CONTEXT ? "" : qO.getPlayerName(),
-        Ny = null !== (yO = null !== (EO = PO.nameColour) && void 0 !== EO ? EO : qO.getPlayerCosmetics().nameColour) && void 0 !== yO ? yO : VO.e,
-        Iy = (0, kO.useMemo)((() => ({
-          name: xy,
-          ranks: qy,
-          nameColour: Ny
-        })), [xy, qy, Ny]),
-        Yy = Object.entries(DO.b).filter((OO => {
-          let [yO, EO] = OO;
-          const kO = vO.b[EO.cosmeticPack],
-            LO = (0, JO.y)(EO.cosmetics, oy) || (0, eO.G)(EO.cosmetics, oy),
-            zO = void 0 !== (0, eO.f)(yO);
-          return !!(kO.clientSelectable || zO || LO) && !((kO.purchasable || zO) && !LO && !Ty)
-        })),
-        Xy = "piece" === (null === dy || void 0 === dy ? void 0 : dy.kind) ? dy : null,
-        ay = null !== Xy && PO[Xy.nk] === Xy.dk,
-        Cy = null !== Xy && !ay && ty.current[Xy.nk] === Xy.dk,
-        Py = null === Xy ? null : function(OO, yO, EO) {
-          return Oy(OO, yO, MO(OO, EO))
-        }(Xy.nk, Xy.dk, oy),
-        ry = (ay || Cy) && null !== Py ? Xy : null,
-        Wy = Ty && null !== dy ? (0, eO.j)(dy, oy) : null;
-
-      function Ay(OO, yO) {
+    const CD = eD.windowMs,
+      ZD = eD.settleMs,
+      VD = eD.graceMs,
+      bD = eD.minIntervals,
+      TD = 1e3 * bD / CD,
+      iD = Math.floor(1e4 / CD),
+      mD = GD.backoffMs,
+      KD = GD.maxMs;
+    class ED {
+      constructor(DD, JD) {
         let {
-          nk: EO,
-          dk: kO
-        } = OO;
-        const LO = `${EO}_${(0,bO.h)(kO)[0]}_${yO}`;
-        ny((OO => ({
-          ...OO,
-          [SO(EO, kO)]: yO
-        }))), Hy({
-          kind: "piece",
-          nk: EO,
-          dk: LO
-        }), ((OO, yO) => (0, eO.w)(OO, yO, oy) || ly(OO, yO))(EO, LO) ? yy((OO => ({
-          ...OO,
-          [EO]: LO
-        }))) : (PO[EO] && jy(EO), my(EO, LO, !0))
+          lowest: FD,
+          startStep: kD = 0,
+          noGain: sD = null,
+          storesNoGain: UD = !0,
+          upWait: xD = null,
+          probeShare: dD = 0,
+          fpsCap: uD = null
+        } = JD;
+        this.hooks = DD, this.step = void 0, this.lowest = void 0, this.phase = {
+          kind: "watch"
+        }, this.noGain = void 0, this.storesNoGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(BD.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new ID, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.maxFps = void 0, this.lastTargetFps = void 0, this.maxFps = Math.min(yD.maxFps, null !== uD && void 0 !== uD ? uD : yD.maxFps), this.lastTargetFps = this.maxFps, this.lowest = FD, this.probeShare = dD, this.step = Math.min(kD, FD), this.storesNoGain = UD, this.noGain = UD ? sD : null, this.climbing = this.step > 0;
+        const pD = FD + 1;
+        this.downUntilMs = new Array(pD).fill(0), this.downBackoffMs = new Array(pD).fill(0), this.noGainFps = new Array(pD).fill(0), this.noGainFps[0] = null === this.noGain ? 0 : this.noGain.fps, this.keptFps = new Array(pD).fill(0), this.lenientUpFps = new Array(pD).fill(0), this.lenientUpAtMs = new Array(pD).fill(0), this.upFailures = new Array(pD).fill(0), this.upUntilMs = new Array(pD).fill(0), this.probeFailures = new Array(pD).fill(0), this.probeUntilMs = new Array(pD).fill(0), null !== xD && xD.step >= 0 && xD.step < pD && (this.upUntilMs[xD.step] = xD.untilMs)
       }
-
-      function ey(OO, yO) {
-        let EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const kO = yO === ty.current[OO],
-          LO = PO[OO] === yO,
-          zO = (0, eO.w)(OO, yO, oy),
-          nO = !zO && (0, wy.h)(iy, OO, yO),
-          dO = zO || nO,
-          BO = dO || kO ? [] : function(OO, yO, EO) {
-            if ("cape" === OO) {
-              const {
-                needsSuperRankPerks: OO,
-                rank: kO
-              } = VO.i[yO];
-              return [...OO && !(0, tO.d)(EO) ? [tO.u.rank] : [], ...void 0 === kO || EO.includes(kO) ? [] : [kO]]
-            }
-            return "nameColour" !== OO || (0, aO.Xc)(EO, yO) ? [] : [tO.u.rank]
-          }(OO, yO, qy),
-          HO = 0 === BO.length;
-        return (0, YO.jsx)(by, {
-          locked: nO,
-          children: (0, YO.jsxs)("div", {
-            "data-pad-focusable": !0,
-            className: QO()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: kO && !LO,
-              TryingOnCharCustomPartWrapper: LO,
-              DisabledCharCustomPartWrapper: !HO,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === OO
-            }),
-            onClick: () => {
-              if (!HO) return EO = {
-                nk: OO,
-                dk: yO,
-                missingRanks: BO,
-                playerRanks: qy,
-                canBuy: Ty
-              }, void IO.NotificationProvider.showCustomPopup({
-                body: OO => (0, YO.jsx)(WO, {
-                  ...EO,
-                  closePopup: OO
-                }),
-                disableExitButton: !0
-              });
-              var EO;
-              if (Hy({
-                  kind: "piece",
-                  nk: OO,
-                  dk: yO
-                }), dO) yy((EO => {
-                if (EO[OO] === yO) {
-                  const yO = {
-                    ...EO
-                  };
-                  return delete yO[OO], yO
-                }
-                return {
-                  ...EO,
-                  [OO]: yO
-                }
-              }));
-              else {
-                var kO;
-                if (PO[OO] && jy(OO), yO === ty.current[OO]) return;
-                (fy || null !== (kO = Uy.current) && void 0 !== kO && kO.isReady()) && my(OO, yO, !0)
-              }
-            },
-            children: ["profileEffect" === OO && (0, YO.jsx)(pO.c, {
-              profileEffect: yO,
-              name: qO.getPlayerName(),
-              cosmetics: qO.getPlayerCosmetics()
-            }), "profileEffect" !== OO && (0, YO.jsx)(oO.d, {
-              nk: OO,
-              dk: yO
-            }), dO && (0, YO.jsx)(jO.c, {
-              name: "lock",
-              className: "LockedCosmeticIcon"
-            }), EO && (0, YO.jsx)(jO.c, {
-              name: "palette",
-              className: "CharCustomPartColoursIcon"
-            })]
-          })
-        }, yO)
+      currentStep() {
+        return this.step
       }
-
-      function Sy() {
-        return (0, YO.jsxs)(YO.Fragment, {
-          children: [!1, (0, YO.jsx)(XO, {
-            wornOutfit: (0, RO.n)(ty.current),
-            onApply: OO => {
-              sy(OO)
-            }
-          }), (0, YO.jsx)("div", {
-            className: "CharacterPresetsGrid",
-            children: Yy.map((OO => {
-              let [yO, EO] = OO;
-              const {
-                cosmetics: kO
-              } = EO, LO = (0, DO.e)(EO), zO = (0, eO.z)(kO, oy), nO = !zO && function(OO, yO) {
-                return Object.entries(yO).some((yO => {
-                  let [EO, kO] = yO;
-                  return (0, wy.h)(OO, EO, kO)
-                }))
-              }(iy, kO), dO = zO || nO, BO = (0, RO.g)(LO, PO), HO = !BO && (0, RO.g)(kO, ty.current);
-              return (0, YO.jsx)(by, {
-                locked: nO,
-                children: (0, YO.jsxs)("div", {
-                  "data-pad-focusable": !0,
-                  className: QO()("CharacterPresetCard", {
-                    CharacterPresetCardActive: HO,
-                    CharacterPresetCardTryingOn: BO
-                  }),
-                  onClick: () => {
-                    Hy({
-                      kind: "characters",
-                      setName: yO
-                    }), dO && !(0, eO.G)(kO, oy) ? function(OO) {
-                      (0, RO.g)(OO, PO) ? yy({}): yy({
-                        ...OO
-                      })
-                    }(LO) : sy(LO)
-                  },
-                  children: [(0, YO.jsx)("div", {
-                    className: "CharacterPresetCardPreview",
-                    style: {
-                      backgroundImage: `url(${(0,mO.j)(yO)})`
-                    }
-                  }), dO && (0, YO.jsx)(jO.c, {
-                    name: "lock",
-                    className: "LockedCosmeticIcon"
-                  })]
-                })
-              }, yO)
-            }))
-          }), Yy.map((OO => {
-            let [yO, {
-              cosmetics: EO
-            }] = OO;
-            return (0, eO.G)(EO, oy) && (0, YO.jsx)("div", {
-              className: "CharCustomisationSectionItems",
-              children: (0, eO.d)(EO).map((OO => {
-                let [yO, EO] = OO;
-                return ey(yO, EO)
-              }))
-            }, yO)
-          }))]
-        })
+      lastTarget() {
+        return this.lastTargetFps
       }
-
-      function My(OO) {
-        return (0, YO.jsxs)(YO.Fragment, {
-          children: [("cape" === OO || "nameColour" === OO) && !(0, tO.d)(qy) && (0, YO.jsxs)("div", {
-            className: "CharCustomisationBodyHeader",
-            children: [(0, YO.jsx)(fO.h, {}), uO((0, fO.s)(Date.now()).unlockWithKey), Ty && (0, YO.jsx)(FO.j, {
-              onClick: () => {
-                rO()
-              },
-              children: uO("general:getItNow")
-            })]
-          }), "characters" === OO && Sy(), "emote" === OO && (0, YO.jsx)(By, {
-            emotes: uy.get("emote"),
-            equippedEmoteIds: (0, eO.t)(ty.current.emote, oy, ly),
-            ownedPacks: oy,
-            onUpdateLoadout: OO => {
-              const yO = (0, UO.l)(OO);
-              var EO;
-              ty.current = {
-                ...ty.current,
-                emote: yO
-              }, qO.setPlayerCosmetics("emote", yO), NO(), EO = yO, Jy.current = EO, null !== vy.current && clearTimeout(vy.current), vy.current = setTimeout(py, 350)
-            },
-            onEmoteSelected: OO => {
-              Vy(OO), Hy({
-                kind: "piece",
-                nk: "emote",
-                dk: OO
-              })
-            },
-            onEquipPreviewSkin: () => {
-              ! function(OO, yO) {
-                for (const EO of hO.q)(0, DO.f)(EO) && OO(EO, "skin" === EO ? "skin_preview" : `${EO}_none`, !1);
-                yO()
-              }(my, NO)
-            }
-          }), "characters" !== OO && "emote" !== OO && (yO = OO, (0, YO.jsxs)(YO.Fragment, {
-            children: [!1, (0, YO.jsx)("div", {
-              className: QO()("CharCustomisationSectionItems", {
-                CharCustomisationSectionItemsWide: "profileEffect" === yO
-              }),
-              children: uy.get(yO).map((OO => {
-                let {
-                  dk: EO,
-                  hasColours: kO
-                } = OO;
-                return ey(yO, EO, kO)
-              }))
-            })]
-          }))]
+      frame(DD, JD, FD) {
+        let kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (this.refresh.frame(DD, FD && !kD), !FD) return void this.leave(DD);
+        const sD = DD - this.lastFrameMs,
+          UD = this.resizeStall(DD);
+        if (sD > 2e3 && !UD && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = DD, this.quietUntilMs = Math.max(this.quietUntilMs, DD + VD), this.graceUntilMs = DD + VD, this.windowStartMs = -1, void(this.slowStartMs = -1);
+        sD > 500 && (this.hitch(DD), UD && (this.slowStartMs = -1)), this.lastFrameMs = DD, DD >= this.quietUntilMs && this.countWindow(DD, JD, kD) || JD && DD >= this.graceUntilMs && this.countSlow(DD, kD)
+      }
+      countWindow(DD, JD, FD) {
+        if (this.windowStartMs < 0) return !!JD && (this.windowStartMs = DD, this.lastDrawnMs = DD, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = FD, !1);
+        if (this.windowMasked ||= FD, !JD) return this.windowHeld++, !1;
+        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, DD - this.lastDrawnMs), this.lastDrawnMs = DD;
+        const kD = DD - this.windowStartMs;
+        if (kD < CD) return !1;
+        const sD = this.windowIntervals,
+          UD = 1e3 * sD / kD,
+          xD = this.windowHeld,
+          dD = this.windowMaxIntervalMs,
+          uD = this.windowMasked;
+        if (this.windowStartMs = -1, sD < bD) return !1;
+        this.slowStartMs = -1;
+        const pD = this.targetFps();
+        return this.decide(UD, 1, {
+          fast: UD >= pD * yD.cleanShare,
+          dropping: UD < pD * yD.dropShare,
+          masked: uD,
+          longFrame: dD > yD.cleanMaxIntervalMs,
+          paced: xD > yD.maxHeldFrames && UD < .999 * pD
+        }, DD), !0
+      }
+      targetFps() {
+        return this.lastTargetFps = Math.min(this.maxFps, this.refresh.hz()), this.lastTargetFps
+      }
+      countSlow(DD, JD) {
+        if (this.slowStartMs < 0) return this.slowStartMs = DD, this.slowIntervals = 0, void(this.slowMasked = JD);
+        this.slowMasked ||= JD, this.slowIntervals++;
+        const FD = DD - this.slowStartMs;
+        if (FD < 1e4) return;
+        const kD = 1e3 * this.slowIntervals / FD,
+          sD = this.slowMasked;
+        this.slowStartMs = -1, this.countSlow(DD, JD), kD < TD && (this.windowStartMs = -1, this.decide(kD, iD, {
+          fast: !1,
+          dropping: !0,
+          masked: sD,
+          longFrame: !1,
+          paced: !1
+        }, DD))
+      }
+      resizeStall(DD) {
+        return this.lastFrameMs - this.resizedMs <= ZD && DD - this.lastFrameMs <= 15e3
+      }
+      paused(DD) {
+        this.refresh.frame(DD, !1), DD - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, DD + VD), this.graceUntilMs = DD + VD), this.lastFrameMs = DD, this.slowStartMs = -1, this.hitch(DD)
+      }
+      resized(DD) {
+        this.resizedMs = DD, this.hitch(DD)
+      }
+      hidden() {
+        this.leave(this.lastFrameMs)
+      }
+      leave(DD) {
+        this.wasMeasuring && (this.wasMeasuring = !1, this.left(DD))
+      }
+      hitch(DD) {
+        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, DD + ZD)
+      }
+      left(DD) {
+        this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun();
+        const JD = this.phase;
+        "watch" !== JD.kind && (this.phase = {
+          kind: "watch"
+        }, "down" === JD.kind && (this.downUntilMs[JD.from] = DD + mD, this.noGainFps[JD.from] = 0, 0 === JD.from && null !== this.noGain && (this.noGain = {
+          ...this.noGain,
+          untilMs: Math.min(this.noGain.untilMs, DD + mD)
+        })), this.setStep(JD.from, 0, DD, "left"), "up" === JD.kind && (this.climbed = JD.fromClimbed))
+      }
+      decide(DD, JD, FD, kD) {
+        const {
+          dropping: sD,
+          masked: UD
+        } = FD;
+        128 === this.windows.length && this.windows.shift(), this.windows.push({
+          atMs: kD,
+          step: this.step,
+          fps: Math.round(10 * DD) / 10,
+          windows: JD,
+          masked: UD,
+          dropping: sD
         });
-        var yO
-      }
-      return (0, YO.jsx)("div", {
-        className: "CharCustomisationBody",
-        children: (0, YO.jsxs)("div", {
-          className: "CharCustomisationBodyInner",
-          children: [(0, YO.jsx)("div", {
-            ref: Ry,
-            className: "CharCustomisPartSelectorWrapper",
-            ...Ky,
-            children: HO.map((OO => (0, YO.jsxs)("section", {
-              ref: Fy(OO),
-              className: QO()("CharCustomisationSection", {
-                CharCustomisationSectionPending: !cy(OO)
-              }),
-              children: [(0, YO.jsxs)("h3", {
-                className: "CharCustomisationSectionHeading SmallTextBold",
-                children: [(0, YO.jsx)(jO.c, {
-                  name: gO.C[OO]
-                }), uO(gO.F[OO])]
-              }), cy(OO) && My(OO)]
-            }, OO)))
-          }), (0, YO.jsxs)("div", {
-            className: "CharCustomisationPreviewColumn",
-            children: [fy && (0, YO.jsx)("div", {
-              className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, YO.jsx)(iO.d, {
-                cosmetics: {
-                  ...ty.current,
-                  ...PO
-                }
-              })
-            }), !fy && (0, YO.jsx)(ZO.CharacterPreview, {
-              ref: Uy,
-              forcedCosmetics: PO,
-              Fd: hy.id,
-              emotePlaySeq: hy.seq,
-              nametag: Iy,
-              onReady: () => {
-                for (const OO of hO.q) my(OO, ty.current[OO], !1)
-              },
-              onDrawn: OO => {
-                var yO, EO;
-                const kO = null === (yO = Uy.current) || void 0 === yO || null === (EO = yO.getDevTools()) || void 0 === EO ? void 0 : EO.canvas(),
-                  LO = (OO, yO) => 0 === Object.keys(ky.current).length && JSON.stringify(qO.getPlayerCosmetics()) === OO && Zy.current.seq === yO.seq && null === Zy.current.id,
-                  dO = JSON.stringify(qO.getPlayerCosmetics()),
-                  BO = Zy.current;
-                if (!zO.k || !OO || void 0 === kO || !LO(dO, BO)) return;
-                const HO = (0, nO.c)(qO),
-                  QO = Uy.current.hideNametag();
-                (0, nO.b)(kO, HO, (() => LO(dO, BO))).catch((OO => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", OO)
-                })).finally(QO)
-              },
-              onSetupFailed: () => {
-                Gy(!0)
-              }
-            }), null !== ry && (0, YO.jsx)(Qy, {
-              nk: ry.nk,
-              dk: ry.dk,
-              colourGroup: Py,
-              onPickColour: OO => {
-                Ay(ry, OO)
-              }
-            }), null !== Wy && (0, YO.jsx)("div", {
-              className: "CharCustomisationPreviewActions",
-              children: (0, YO.jsx)(gy, {
-                get: Wy
-              })
-            })]
-          })]
-        })
-      })
-    }))
-  },
-  38308: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => nO
-    });
-    var kO = EO(2436),
-      LO = EO(1812);
-    const zO = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
-      }
-      save(OO, yO) {
-        OO !== this.userContext && this.sendHeld(), this.userContext = OO;
-        for (const [kO, LO] of yO) this.pending.set(kO, LO);
-        if (null !== this.timer) return;
-        const EO = this.lastSentAt + 1100 - Date.now();
-        EO <= 0 ? this.send(OO) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), EO), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(OO) {
-        const yO = Array.from(this.pending, (OO => {
-          let [yO, EO] = OO;
-          return {
-            nk: yO,
-            dk: EO
+        const xD = this.phase;
+        switch (xD.kind) {
+          case "watch": {
+            UD || 1 !== JD || (this.baseFps[this.baseNext] = DD, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
+            const xD = !sD && this.keptAfterDip(this.step) && DD >= this.keptFps[this.step] * rD.recoverGain;
+            return void this.watch(DD, JD, cD(FD, xD, !1), sD, UD, kD)
           }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now(), LO.d.updateCosmetics(OO, yO).catch((OO => {
-          console.error("Failed to update cosmetics", OO)
-        }))
+          case "down": {
+            if (xD.judged += JD, xD.fpsSum += DD * JD, xD.minFps = Math.min(xD.minFps, DD), UD || (xD.clean += JD, xD.cleanFpsSum += DD * JD, xD.cleanMinFps = Math.min(xD.cleanMinFps, DD)), xD.judged < hD.judgeWindows) return;
+            const FD = xD.clean > 0 ? xD.cleanFpsSum / xD.clean : xD.fpsSum / xD.judged;
+            if (FD >= xD.fromFps * hD.keepGain) {
+              const DD = xD.clean > 0 ? xD.cleanMinFps : xD.minFps;
+              this.keepDown(xD.from, xD.fromFps, FD, Math.min(DD, xD.fromFps * hD.keepGain), kD)
+            } else this.noGainFrom(xD, FD, kD);
+            return
+          }
+          case "up": {
+            const JD = this.keptAfterDip(xD.from),
+              dD = cD(FD, JD && !sD, !0);
+            if ("hold" === dD && (xD.maskedHolds += UD ? 1 : 0, ++xD.holds <= rD.trialHoldWindows)) return;
+            if ("rise" !== dD) return UD || "hold" === dD && xD.maskedHolds > 0 ? this.spoilTrial(xD, DD, kD) : this.failTrialOf(xD, DD, kD), void(this.climbed = xD.fromClimbed);
+            if (xD.fpsSum += DD, UD || (xD.cleanJudged++, xD.cleanFpsSum += DD), ++xD.judged >= rD.trialWindows) {
+              const FD = xD.cleanJudged > 0,
+                sD = FD ? xD.cleanFpsSum / xD.cleanJudged : xD.fpsSum / xD.judged;
+              if (JD && !this.probeBarMet(sD, xD.baseFps)) return FD ? this.failTrialOf(xD, DD, kD) : this.spoilTrial(xD, DD, kD), void(this.climbed = xD.fromClimbed);
+              this.watchAt(this.step), this.climbed = {
+                from: xD.from,
+                heldWindows: 0,
+                below: xD.fromClimbed
+              }, this.lenientUpFps[this.step] = JD ? xD.fpsSum / xD.judged : 0, this.lenientUpAtMs[this.step] = kD, this.record(kD, DD, "up_kept")
+            }
+            return
+          }
+        }
+      }
+      watch(DD, JD, FD, kD, sD, UD) {
+        const xD = this.climbed;
+        null !== xD && !kD && !sD && ++xD.heldWindows >= rD.heldWindows && (this.climbed = null, this.record(UD, DD, "held"), this.hooks.held(this.step)), kD ? (this.dropRun += JD, this.dropRunFpsSum += DD * JD, this.dropRunMasked ||= sD, sD || (this.dropRunClean += JD, this.dropRunCleanFpsSum += DD * JD)) : this.resetDropRun(), "hold" !== FD && (this.cleanRun = "rise" === FD ? this.cleanRun + 1 : 0), kD ? this.probeQuiet = 0 : sD || this.probeQuiet++;
+        const dD = null !== this.climbed ? rD : hD;
+        if (this.dropRun >= (this.dropRunMasked ? dD.maskedWindows : dD.dropWindows)) {
+          const JD = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
+            FD = this.dropRunClean >= hD.dropWindows && JD < this.noGainFps[this.step] * GD.heavierShare;
+          this.resetDropRun();
+          const kD = this.climbed;
+          return void(null !== kD ? (this.failUp(this.step, kD.from, DD, UD), this.climbed = kD.below) : this.step < this.lowest && (FD || this.waitOver(UD)) && (this.climbing = !1, this.phase = {
+            kind: "down",
+            from: this.step,
+            fromFps: JD,
+            early: !this.waitOver(UD),
+            judged: 0,
+            fpsSum: 0,
+            minFps: 1 / 0,
+            clean: 0,
+            cleanFpsSum: 0,
+            cleanMinFps: 1 / 0
+          }, this.setStep(this.step + 1, JD, UD, "down")))
+        }
+        const uD = this.step - 1;
+        uD < 0 || UD < this.upUntilMs[uD] || (this.cleanRun >= (this.climbing ? rD.climbWindows : rD.cleanWindows) ? this.tryUp(DD, UD, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= BD.windows && this.baseCount > 0 && UD >= this.probeUntilMs[uD] && this.tryUp(DD, UD, "probe"))
+      }
+      tryUp(DD, JD, FD) {
+        const kD = this.probeShare > 0 ? this.baseMedian() : 0;
+        this.phase = {
+          kind: "up",
+          from: this.step,
+          judged: 0,
+          fpsSum: 0,
+          holds: 0,
+          maskedHolds: 0,
+          fromClimbed: this.climbed,
+          baseFps: kD,
+          probe: "probe" === FD,
+          cleanJudged: 0,
+          cleanFpsSum: 0
+        }, this.setStep(this.step - 1, DD, JD, FD)
+      }
+      probeBarMet(DD, JD) {
+        return 0 === this.probeShare || 0 === JD || DD >= Math.min(JD, this.lastTargetFps) * this.probeShare
+      }
+      baseMedian() {
+        const DD = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((DD, JD) => DD - JD)),
+          JD = DD.length >> 1;
+        return 0 === DD.length ? 0 : DD.length % 2 === 1 ? DD[JD] : (DD[JD - 1] + DD[JD]) / 2
+      }
+      waitOver(DD) {
+        return !(0 === this.step && null !== this.noGain && DD < this.noGain.untilMs) && DD >= this.downUntilMs[this.step]
+      }
+      keptAfterDip(DD) {
+        return this.keptFps[DD] > 0
+      }
+      keepDown(DD, JD, FD, kD, sD) {
+        this.watchAt(this.step), this.keptFps[this.step] = kD;
+        const UD = this.lenientUpFps[DD];
+        UD > 0 && sD - this.lenientUpAtMs[DD] < rD.lenientFailMs && JD * rD.recoverGain >= UD && this.failTrial(DD, sD), this.downBackoffMs[DD] = 0, this.noGainFps[DD] = 0, this.record(sD, FD, "down_kept"), 0 === DD && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.ej(this.step)
+      }
+      noGainFrom(DD, JD, FD) {
+        var kD, sD;
+        let {
+          from: UD,
+          fromFps: xD,
+          early: dD
+        } = DD;
+        const uD = 0 === UD && this.storesNoGain,
+          pD = uD ? null !== (kD = null === (sD = this.noGain) || void 0 === sD ? void 0 : sD.backoffMs) && void 0 !== kD ? kD : 0 : this.downBackoffMs[UD],
+          zD = 0 === pD ? mD : dD ? pD : Math.min(2 * pD, KD),
+          jD = Math.max(xD, JD);
+        this.downBackoffMs[UD] = zD, this.downUntilMs[UD] = FD + zD, this.noGainFps[UD] = jD, uD && (this.noGain = {
+          untilMs: FD + zD,
+          backoffMs: zD,
+          fps: jD
+        }, this.hooks.noGain(this.noGain)), this.watchAt(UD), this.setStep(UD, JD, FD, "no_gain")
+      }
+      spoilTrial(DD, JD, FD) {
+        DD.probe && (this.probeUntilMs[this.step] = FD + rD.failWaitsMs[0]), this.watchAt(DD.from), this.setStep(DD.from, JD, FD, "spoiled")
+      }
+      failTrialOf(DD, JD, FD) {
+        if (!DD.probe) return void this.failUp(this.step, DD.from, JD, FD);
+        const kD = rD.failWaitsMs;
+        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = FD + kD[Math.min(++this.probeFailures[this.step], kD.length) - 1], this.watchAt(DD.from), this.setStep(DD.from, JD, FD, "up_failed")
+      }
+      failUp(DD, JD, FD, kD) {
+        this.failTrial(DD, kD), this.watchAt(JD), this.setStep(JD, FD, kD, "up_failed")
+      }
+      failTrial(DD, JD) {
+        this.climbing = !1, this.lenientUpFps[DD] = 0;
+        const FD = rD.failWaitsMs;
+        this.upUntilMs[DD] = JD + FD[Math.min(++this.upFailures[DD], FD.length) - 1], this.hooks.upFailed(DD)
+      }
+      watchAt(DD) {
+        this.phase = {
+          kind: "watch"
+        }, this.climbed = DD === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
+      }
+      resetDropRun() {
+        this.dropRun = 0, this.dropRunFpsSum = 0, this.dropRunMasked = !1, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0
+      }
+      setStep(DD, JD, FD, kD) {
+        const sD = DD !== this.step;
+        sD && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = DD, this.record(FD, JD, kD), sD && (this.slowStartMs = -1, this.resized(FD), this.hooks.changed(DD, this.log[this.log.length - 1]))
+      }
+      record(DD, JD, FD) {
+        64 === this.log.length && this.log.shift(), this.log.push({
+          atMs: DD,
+          step: this.step,
+          fps: Math.round(10 * JD) / 10,
+          targetFps: Math.round(10 * this.lastTargetFps) / 10,
+          why: FD
+        })
+      }
+    }
+    var YD = FD(944),
+      MD = FD(828);
+    const ND = ["target", "chosen", "stopped"];
+    const aD = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+
+    function RD(DD) {
+      var JD;
+      const FD = Math.floor(DD + 1e-6),
+        kD = null !== (JD = aD[FD]) && void 0 !== JD ? JD : "many";
+      return DD - FD < .001 ? kD : `${kD} plus`
+    }
+
+    function HD(DD) {
+      let {
+        fps: JD,
+        targetFps: FD
+      } = DD;
+      if (null === JD || null === FD || FD <= 0) return "fps unread";
+      const {
+        cleanShare: kD,
+        dropShare: sD
+      } = pD.b.target;
+      return JD >= FD * kD ? "fps at target" : JD < FD * sD ? "fps dropping" : "fps near target"
+    }
+
+    function oD(DD) {
+      let {
+        dpr: JD,
+        displayScale: FD
+      } = DD;
+      return null === FD ? "display scale none" : Math.abs(JD - FD) < .001 ? "display scale same" : "display scale zoomed"
+    }
+
+    function gD() {
+      var DD, JD;
+      if ("undefined" === typeof document) return !1;
+      const FD = document;
+      return null !== (null !== (DD = null !== (JD = FD.fullscreenElement) && void 0 !== JD ? JD : FD.webkitFullscreenElement) && void 0 !== DD ? DD : null) || "function" === typeof window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches
+    }
+    const vD = new class {
+      constructor() {
+        this.sent = new Set, this.governorSent = 0
+      }
+      take(DD) {
+        const JD = !ND.includes(DD);
+        return !(this.sent.has(DD) || JD && this.governorSent >= 3) && (this.sent.add(DD), JD && this.governorSent++, !0)
       }
     };
+    var PD = FD(38557),
+      lD = FD(3132),
+      OD = FD(5873),
+      QD = FD(6674);
+    const XD = "autoGraphics",
+      wD = "autoGraphicsProbe",
+      WD = 6048e5,
+      AD = "startScale";
 
-    function nO(OO, yO) {
-      for (const [EO, kO] of yO) OO.setPlayerCosmetics(EO, kO);
-      if (null === kO.gameBridge.latest("connectedGame").websocketUrl) zO.save(OO, yO);
-      else
-        for (const [EO, LO] of yO) kO.gameBridge.send("updateMyCosmetic", {
-          nk: EO,
-          dk: LO
-        })
+    function DJ() {
+      return (0, uD.F)(sD.e.get("clientEscMenuOptions").pixelScale) * (0, uD.C)()
+    }
+
+    function JJ() {
+      const DD = DJ(),
+        JD = (0, uD.m)(DD);
+      return (0, jD.c)() ? function(DD, JD) {
+        const FD = BJ(DD, JD) + 1;
+        return DD.slice(FD < DD.length ? FD : 0)
+      }(JD, DD) : null === (0, jD.g)() ? JD : JD.slice(BJ(JD, DD))
+    }
+    let FJ = null;
+
+    function kJ() {
+      if (null === FJ) {
+        const DD = new URLSearchParams(window.location.search).get("stepProbe"),
+          {
+            keepShare: JD,
+            weakKeepShare: FD
+          } = pD.b.probe;
+        if (null === DD) FJ = {
+          share: (0, zD.g)() ? FD : 0,
+          byUrl: !1
+        };
+        else {
+          const kD = Number(DD),
+            sD = 1 === kD ? (0, lD.h)() ? FD : JD : kD > .5 && kD < 1 ? kD : 0;
+          0 !== kD && 0 === sD && console.warn(`?stepProbe=${DD} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), FJ = {
+            share: sD,
+            byUrl: sD > 0
+          }
+        }
+      }
+      return FJ
+    }
+
+    function sJ() {
+      return kJ().share
+    }
+
+    function UJ() {
+      return kJ().byUrl ? wD : XD
+    }
+
+    function xJ() {
+      const DD = tD.h.getItem(UJ());
+      return "object" !== typeof DD || null === DD || "string" !== typeof DD.gpu ? null : DD
+    }
+
+    function dJ(DD) {
+      return {
+        untilEpochMs: Date.now() + (DD.untilMs - performance.now()),
+        backoffMs: DD.backoffMs,
+        fps: DD.fps
+      }
+    }
+
+    function uJ(DD) {
+      return void 0 === DD || "number" !== typeof DD.fps ? null : {
+        untilMs: performance.now() + (DD.untilEpochMs - Date.now()),
+        backoffMs: DD.backoffMs,
+        fps: DD.fps
+      }
+    }
+    let pJ = null;
+
+    function zJ() {
+      if (null === pJ) {
+        const DD = new URLSearchParams(window.location.search).get("msaa");
+        pJ = sD.e.get("clientEscMenuOptions").antiAliasing && ("0" === DD || "1" !== DD && !(0, dD.e)("antiAliasing") && (0, lD.h)())
+      }
+      return pJ
+    }
+
+    function jJ(DD) {
+      const JD = "number" === typeof DD ? Date.now() - DD : -1;
+      return JD >= 0 && JD < WD
+    }
+    let tJ = null;
+
+    function eJ() {
+      return tJ ??= (0, UD.getDeviceDefaultPixelScale)(), yJ(tJ)
+    }
+
+    function yJ(DD) {
+      const JD = sD.e.get("clientEscMenuOptions");
+      return JD.pixelSmoothing && !(0, dD.e)("pixelScale") && JD.pixelScale === DD
+    }
+    let hJ = null,
+      rJ = 0;
+
+    function GJ() {
+      if (null === hJ || rJ !== DJ()) {
+        var DD;
+        rJ = DJ();
+        const JD = Number(null !== (DD = new URLSearchParams(window.location.search).get(AD)) && void 0 !== DD ? DD : ""),
+          FD = JJ();
+        if (JD > 0 && JD <= 1) hJ = (0, uD.z)(FD, FD[0] / JD);
+        else {
+          const DD = xJ(),
+            JD = BJ(FD, DJ()),
+            kD = !(0, lD.q)() && jJ(null === DD || void 0 === DD ? void 0 : DD.heldAt) && (null === DD || void 0 === DD ? void 0 : DD.heldTarget) === DJ() ? null === DD || void 0 === DD ? void 0 : DD.heldN : void 0;
+          hJ = "number" === typeof kD ? Math.min(JD, (0, uD.z)(FD, kD)) : JD
+        }
+      }
+      return hJ
+    }
+
+    function BJ(DD, JD) {
+      return (0, uD.z)(DD, (0, uD.A)(JD))
+    }
+
+    function LJ(DD, JD, FD) {
+      const kD = DD.length - 1,
+        sD = BJ(DD, JD);
+      if (!(0, UD.isMobile)()) {
+        const JD = DD[sD] * pD.b.pixels.desktopCeilingRatio - 1e-9;
+        let UD = sD;
+        for (; UD < kD && DD[UD + 1] < JD;) UD++;
+        return Math.max(FD, UD)
+      }
+      return sJ() > 0 && ((0, lD.h)() || (0, zD.g)()) ? kD : Math.min(kD, Math.max(FD, sD + pD.b.pixels.mobileRungsBelowStart))
+    }
+
+    function SJ(DD, JD) {
+      var FD;
+      const kD = JD.indexOf(null !== (FD = DD.failedUpN) && void 0 !== FD ? FD : -1);
+      return kD >= 0 && jJ(DD.failedUpAt) ? {
+        step: kD,
+        untilMs: performance.now() + pD.b.stepUp.failWaitsMs[0]
+      } : null
+    }
+    let fJ = null,
+      nJ = !1,
+      qJ = "";
+    const IJ = new Set;
+
+    function cJ() {
+      for (const DD of IJ) DD()
+    }
+
+    function CJ() {
+      return nJ ? null : (aJ(), null === fJ ? (null !== tJ || null !== (0, UD.peekGpuVendor)() ? eJ() : yJ(1)) ? GJ() : null : eJ() ? fJ.currentStep() : null)
+    }
+
+    function ZJ() {
+      const DD = CJ();
+      if (null === DD) return null;
+      const JD = JJ(),
+        FD = JD[Math.min(DD, JD.length - 1)];
+      return FD === VJ() ? null : FD
+    }
+
+    function VJ() {
+      return (0, uD.s)(sD.e.get("clientEscMenuOptions").pixelScale, (0, uD.C)())
+    }
+
+    function bJ() {
+      if (!(0, jD.c)()) return VJ();
+      const DD = JJ();
+      return DD[BJ(DD, DJ())]
+    }
+
+    function TJ() {
+      const DD = null === fJ ? null : ZJ();
+      return null !== DD && DD !== bJ()
+    }
+
+    function iJ() {
+      const DD = null === fJ ? null : ZJ();
+      return null !== DD && DD > bJ()
+    }
+
+    function mJ() {
+      cJ(), oJ("chosen", HJ())
+    }
+
+    function KJ(DD) {
+      return IJ.add(DD), () => {
+        IJ.delete(DD)
+      }
+    }
+
+    function EJ(DD, JD, FD) {
+      var sD;
+      if (null !== fJ || nJ || (0, lD.q)()) return;
+      const UD = (0, PD.e)(DD, JD, FD);
+      null !== UD && ((0, lD.u)(UD.vendor), "" !== UD.renderer && (0, kD.y)(UD.vendor, UD.renderer)), qJ = `${DD}:${(null===UD||void 0===UD?void 0:UD.renderer)||(null===UD||void 0===UD?void 0:UD.vendor)||""}`, (null === (sD = xJ()) || void 0 === sD ? void 0 : sD.gpu) !== qJ && (tD.h.setItem(UJ(), {
+        gpu: qJ
+      }), hJ = null), NJ(), RJ.start(), document.addEventListener("visibilitychange", (() => {
+        if (document.hidden) try {
+          var DD;
+          null === (DD = fJ) || void 0 === DD || DD.hidden()
+        } catch (JD) {
+          wJ(), console.error("The quality steps stopped", JD)
+        }
+      }))
+    }
+    let YJ = 0,
+      MJ = !0;
+
+    function NJ() {
+      var DD;
+      const JD = null !== (DD = xJ()) && void 0 !== DD ? DD : {
+          gpu: qJ
+        },
+        FD = JJ();
+      YJ = DJ();
+      const kD = GJ();
+      MJ = FD[0] === (0, uD.m)(YJ)[0] && null === (0, jD.g)(), fJ = new ED({
+          changed: (DD, JD) => {
+            cJ(), oJ(JD.why, {
+              fps: "left" === JD.why ? null : JD.fps,
+              targetFps: JD.targetFps
+            })
+          },
+          ej: () => {
+            gJ({
+              heldN: void 0
+            })
+          },
+          held: DD => {
+            var JD;
+            const FD = JJ()[DD],
+              kD = {
+                heldN: FD,
+                heldAt: Date.now(),
+                heldTarget: DJ()
+              };
+            (null === (JD = xJ()) || void 0 === JD ? void 0 : JD.failedUpN) === FD && (kD.failedUpN = void 0), gJ(kD)
+          },
+          upFailed: DD => {
+            gJ({
+              failedUpN: JJ()[DD],
+              failedUpAt: Date.now()
+            })
+          },
+          noGain: DD => {
+            gJ({
+              noGain: null === DD ? void 0 : dJ(DD)
+            })
+          }
+        }, {
+          lowest: LJ(FD, YJ, kD),
+          startStep: kD,
+          noGain: MJ ? uJ(JD.noGain) : null,
+          storesNoGain: MJ,
+          upWait: SJ(JD, FD),
+          probeShare: sJ(),
+          fpsCap: (0, jD.g)()
+        }),
+        function(DD) {
+          const JD = {
+            get step() {
+              return DD.currentStep()
+            },
+            get n() {
+              var DD;
+              return null !== (DD = ZJ()) && void 0 !== DD ? DD : VJ()
+            },
+            get scale() {
+              var DD;
+              return (0, uD.m)(DJ())[0] / (null !== (DD = ZJ()) && void 0 !== DD ? DD : VJ())
+            },
+            get msaaOff() {
+              return zJ()
+            },
+            get probeShare() {
+              return sJ()
+            },
+            log: DD.log,
+            windows: DD.windows
+          };
+          Object.defineProperty(window, "__qualitySteps", {
+            value: JD,
+            configurable: !0
+          })
+        }(fJ), cJ()
+    }
+
+    function aJ() {
+      if (null !== fJ && DJ() !== YJ) {
+        const DD = HJ();
+        hJ = null, NJ(), oJ("target", DD)
+      }
+    }
+    const RJ = new class {
+      constructor(DD, JD) {
+        this.send = DD, this.read = JD, this.last = null
+      }
+      start() {
+        this.guarded((() => {
+          this.last = this.read()
+        }))
+      }
+      lastAuto() {
+        return null === this.last ? null : this.last.auto
+      }
+      note(DD, JD) {
+        const FD = this.last;
+        null !== FD && this.guarded((() => {
+          const kD = this.read();
+          if (kD.n !== FD.n || kD.target !== FD.target) {
+            const sD = "target" === DD && kD.pixelScale !== FD.pixelScale ? "chosen" : DD;
+            this.send({
+              fromN: FD.n,
+              toN: kD.n,
+              fromTarget: FD.target,
+              toTarget: kD.target,
+              pixelScale: kD.pixelScale,
+              why: sD,
+              ...JD
+            })
+          }
+          this.last = kD
+        }))
+      }
+      guarded(DD) {
+        try {
+          DD()
+        } catch (JD) {
+          console.warn("[bloxd-wasm-client] the CORE-pixelNChange line failed", JD)
+        }
+      }
+    }((function(DD) {
+      try {
+        if (!vD.take(DD.why)) return;
+        const JD = function(DD) {
+            var JD;
+            return {
+              ...DD,
+              dpr: (0, uD.l)(),
+              displayScale: null !== (JD = (0, YD.d)()) && void 0 !== JD ? JD : null,
+              fullscreen: gD(),
+              iframe: (0, MD.e)(),
+              pageMs: performance.now()
+            }
+          }(DD),
+          kD = function(DD) {
+            const {
+              fromN: JD,
+              toN: FD,
+              why: kD,
+              fullscreen: sD,
+              iframe: UD
+            } = DD;
+            return [`pixel n ${RD(JD)} to ${RD(FD)}`, kD, HD(DD), oD(DD), "fullscreen " + (sD ? "yes" : "no"), "iframe " + (UD ? "yes" : "no")].join(", ")
+          }(JD),
+          sD = function(DD) {
+            return {
+              why: DD.why,
+              fps: null === DD.fps ? "unread" : "read",
+              displayScale: null === DD.displayScale ? "none" : "measured",
+              fullscreen: String(DD.fullscreen),
+              iframe: String(DD.iframe)
+            }
+          }(JD),
+          UD = function(DD) {
+            const JD = {
+              fromN: DD.fromN,
+              toN: DD.toN,
+              fromTarget: DD.fromTarget,
+              toTarget: DD.toTarget,
+              pixelScale: DD.pixelScale,
+              dpr: DD.dpr,
+              pageMinutes: Math.round(DD.pageMs / 6e4 * 100) / 100
+            };
+            return null !== DD.fps && (JD.fps = DD.fps), null !== DD.targetFps && (JD.targetFps = DD.targetFps), null !== DD.displayScale && (JD.displayScale = DD.displayScale), JD
+          }(JD);
+        Promise.all([FD.e(107), FD.e(122), FD.e(305), FD.e(167), FD.e(185)]).then((() => FD(41482))).then((DD => {
+          let {
+            reportPixelNChange: FD
+          } = DD;
+          FD(JD.why, kD, sD, UD)
+        })).catch((DD => {
+          console.warn("[bloxd-wasm-client] CORE-pixelNChange not sent", DD)
+        }))
+      } catch (JD) {
+        console.warn("[bloxd-wasm-client] CORE-pixelNChange not built", JD)
+      }
+    }), (() => {
+      var DD;
+      const JD = (0, uD.F)(sD.e.get("clientEscMenuOptions").pixelScale);
+      return {
+        n: null !== (DD = ZJ()) && void 0 !== DD ? DD : VJ(),
+        target: DJ(),
+        pixelScale: JD,
+        auto: eJ()
+      }
+    }));
+
+    function HJ() {
+      var DD, JD, FD, kD, sD;
+      return {
+        fps: null !== (DD = null === (JD = fJ) || void 0 === JD || null === (FD = JD.windows.at(-1)) || void 0 === FD ? void 0 : FD.fps) && void 0 !== DD ? DD : null,
+        targetFps: null !== (kD = null === (sD = fJ) || void 0 === sD ? void 0 : sD.lastTarget()) && void 0 !== kD ? kD : null
+      }
+    }
+
+    function oJ(DD, JD) {
+      null !== fJ && DJ() !== YJ || RJ.note(DD, JD)
+    }
+
+    function gJ(DD) {
+      tD.h.setItem(UJ(), {
+        ...xJ(),
+        ...DD,
+        gpu: qJ
+      })
+    }
+    let vJ = 0,
+      PJ = 0,
+      lJ = 0,
+      OJ = !1;
+
+    function QJ() {
+      vJ++
+    }
+
+    function XJ(DD, JD, FD) {
+      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (aJ(), null === fJ) return;
+      DD - lJ >= 1e3 && (OJ = vJ - PJ > pD.b.sceneChange.meshesPerSecond, PJ = vJ, lJ = DD);
+      const sD = eJ(),
+        UD = RJ.lastAuto();
+      null !== UD && sD !== UD && oJ("chosen", HJ()), QD.e.isHeld() || OD.c.isHeld() ? fJ.paused(DD) : fJ.frame(DD, JD, FD && !document.hidden && sD, OJ || kD > 0 || (0, xD.t)())
+    }
+
+    function wJ() {
+      if (nJ) return;
+      nJ = !0;
+      const DD = HJ();
+      null !== fJ && (fJ = null, MJ && gJ({
+        noGain: void 0
+      }));
+      try {
+        cJ()
+      } catch (JD) {
+        console.error("The quality steps' resize to the player's n failed", JD)
+      }
+      oJ("stopped", DD)
+    }
+
+    function WJ() {
+      var DD;
+      null === (DD = fJ) || void 0 === DD || DD.resized(performance.now())
+    }
+  },
+  38557: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => UD
+    });
+    var kD = FD(105),
+      sD = FD(786);
+
+    function UD(DD, JD, FD) {
+      if ("webgpu" === DD) return FD ? ((0, kD.seedGpuVendor)(FD), {
+        vendor: FD,
+        renderer: ""
+      }) : null;
+      try {
+        const FD = function(DD, JD) {
+          if ("transferControlToOffscreen" in JD) return "webgl" === DD ? JD.getContext("webgl2") : JD.getContext("webgl");
+          return JD.getContext("webgl2")
+        }(DD, JD);
+        "webgl" === DD && FD && (0, sD.F)(FD);
+        const UD = null === FD || void 0 === FD ? void 0 : FD.getExtension("WEBGL_debug_renderer_info");
+        if (FD && UD) {
+          const DD = String(FD.getParameter(UD.UNMASKED_VENDOR_WEBGL)),
+            JD = String(FD.getParameter(UD.UNMASKED_RENDERER_WEBGL));
+          return (0, kD.seedGpuVendor)(DD), (0, sD.M)(DD, JD), {
+            vendor: DD,
+            renderer: JD
+          }
+        }
+        FD && (0, sD.M)(String(FD.getParameter(FD.VENDOR)), String(FD.getParameter(FD.RENDERER)))
+      } catch {}
+      return null
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

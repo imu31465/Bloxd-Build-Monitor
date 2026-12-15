@@ -1,30 +1,30 @@
-export const id = 76;
-export const ids = [76];
+export const id = 79;
+export const ids = [79];
 export const modules = {
-  55484: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      startPageTexturePackFeed: () => nO
+  56516: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      startPageTexturePackFeed: () => xD
     });
-    var kO = EO(1363),
-      LO = EO(32),
-      zO = EO(55471);
+    var kD = FD(1455),
+      sD = FD(27),
+      UD = FD(56506);
 
-    function nO(OO, yO) {
-      const EO = new zO.d({
-        store: LO.g,
-        warn: OO,
-        oneShot: yO,
-        fetchLatest: async OO => {
-          const yO = await fetch(`${kO.clientSideServerUrls.texturePackUrl}/${OO}.json`, {
+    function xD(DD, JD) {
+      const FD = new UD.d({
+        store: sD.d,
+        warn: DD,
+        oneShot: JD,
+        fetchLatest: async DD => {
+          const JD = await fetch(`${kD.clientSideServerUrls.texturePackUrl}/${DD}.json`, {
             cache: "reload"
           });
-          if (!yO.ok) throw new Error(`fetching texture pack ${OO} answered HTTP ${yO.status}`);
-          return await yO.json()
+          if (!JD.ok) throw new Error(`fetching texture pack ${DD} answered HTTP ${JD.status}`);
+          return await JD.json()
         }
       });
-      return (0, zO.e)(EO), EO
+      return (0, UD.e)(FD), FD
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

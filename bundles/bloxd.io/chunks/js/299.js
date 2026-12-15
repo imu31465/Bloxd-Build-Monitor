@@ -1,301 +1,312 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  40693: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => mO,
-      c: () => rO,
-      g: () => PO,
-      h: () => CO,
-      l: () => qO,
-      n: () => aO,
-      r: () => YO
+  39107: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => hD,
+      e: () => yD,
+      i: () => GD,
+      k: () => xD,
+      m: () => dD,
+      n: () => UD,
+      q: () => rD,
+      s: () => tD,
+      u: () => eD,
+      w: () => uD,
+      y: () => jD
     });
-    var kO = EO(809),
-      LO = EO(92),
-      zO = EO(741),
-      nO = EO(874),
-      dO = EO(5557),
-      BO = EO(6356),
-      HO = EO(1133),
-      QO = EO(1497),
-      hO = EO(6359),
-      VO = EO(2908),
-      tO = EO(6368),
-      gO = EO(40699),
-      wO = EO(40708),
-      bO = EO(40714);
-    const DO = 1048576,
-      UO = 1024 * DO,
-      RO = 400 * DO,
-      KO = 147456,
-      cO = .5,
-      FO = 2048,
-      fO = 1.5 * UO,
-      GO = 768 * DO,
-      ZO = 560 * DO;
+    const kD = 1179937895,
+      sD = 1313821514;
+    class UD extends Error {
+      constructor(DD) {
+        super(`GLB refused: it ${DD}`), this.reason = DD, this.name = "GlbRefused"
+      }
+    }
+    class xD extends Error {
+      constructor(DD) {
+        super(DD), this.name = "GlbError"
+      }
+    }
+    class dD extends xD {
+      constructor(DD, JD, FD) {
+        super(`fetching ${DD} failed: ${0===JD?FD:`${JD} ${FD}`}`), this.status = JD
+      }
+    }
 
-    function vO(OO, yO) {
-      const {
-        os: EO,
-        deviceMemory: kO
-      } = OO;
-      if (OO.oldIosLowMem) return {
-        footprintBytes: ZO,
-        basis: "ios-old",
-        namesLimit: !0
-      };
-      if ("ios" === EO) switch ((0, nO.f)(OO)) {
-        case "ipad_m":
-          return {
-            footprintBytes: pO(gO.c, yO), basis: "ipad-m", namesLimit: !1
-          };
-        case "ipad":
-          return {
-            footprintBytes: GO, basis: "ipad", namesLimit: !0
-          };
-        case "iphone_6gb":
-          return {
-            footprintBytes: fO, basis: "iphone-6gb", namesLimit: !0
-          };
-        case "iphone":
-          return {
-            footprintBytes: GO, basis: "iphone", namesLimit: !0
+    function uD(DD) {
+      return Reflect.get(DD, "scene")
+    }
+    const pD = 5130562,
+      zD = "is not a binary glTF 2.0 file";
+
+    function jD(DD) {
+      var JD;
+      const FD = DD instanceof Uint8Array ? DD : new Uint8Array(DD),
+        xD = function(DD) {
+          const JD = new DataView(DD.buffer, DD.byteOffset, DD.byteLength);
+          if (DD.byteLength < 20 || JD.getUint32(0, !0) !== kD || 2 !== JD.getUint32(4, !0)) return null;
+          const FD = Math.min(JD.getUint32(8, !0), DD.byteLength),
+            UD = JD.getUint32(12, !0);
+          if (JD.getUint32(16, !0) !== sD || 20 + UD > FD) return null;
+          let xD;
+          try {
+            xD = JSON.parse((new TextDecoder).decode(DD.subarray(20, 20 + UD)))
+          } catch {
+            return null
           }
+          return "object" === typeof xD && null !== xD ? {
+            json: xD,
+            jsonEnd: 20 + UD,
+            length: FD
+          } : null
+        }(FD);
+      if (null === xD) throw new UD(zD);
+      const dD = xD.json,
+        {
+          jsonEnd: uD,
+          length: jD
+        } = xD,
+        tD = new DataView(FD.buffer, FD.byteOffset, FD.byteLength);
+      let eD = -1,
+        yD = 0;
+      for (let kD = uD; kD < jD;) {
+        if (kD + 8 > jD) throw new UD(zD);
+        const DD = tD.getUint32(kD, !0),
+          JD = tD.getUint32(kD + 4, !0);
+        if (kD + 8 + DD > jD || JD === sD || JD === pD && -1 !== eD) throw new UD(zD);
+        JD === pD && (eD = kD + 8, yD = DD), kD += 8 + DD
       }
-      return "number" === typeof kO && Number.isFinite(kO) && kO > 0 ? {
-        footprintBytes: kO * UO * cO,
-        basis: `memory-${kO}`,
-        namesLimit: !0
-      } : "android" === EO ? {
-        footprintBytes: GO,
-        basis: "android",
-        namesLimit: !0
-      } : {
-        footprintBytes: pO(gO.i, yO),
-        basis: "unreported",
-        namesLimit: !1
+      let hD = null;
+      const rD = null === (JD = dD.buffers) || void 0 === JD ? void 0 : JD[0];
+      if (-1 !== eD && rD && void 0 === rD.uri) {
+        if (!(rD.byteLength >= 0) || rD.byteLength > yD) throw new UD(zD);
+        hD = new Uint8Array(FD.buffer, FD.byteOffset + eD, rD.byteLength)
       }
-    }
-
-    function JO(OO) {
-      var yO;
-      return RO + (0, wO.j)(null !== (yO = OO.jsFloor) && void 0 !== yO ? yO : null) - wO.f
-    }
-
-    function pO(OO) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RO) + OO * KO
-    }
-
-    function mO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TO(),
-        yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zO.siteUsed;
-      if ("android" !== OO.os || "mobileAndroid" === yO) return !0;
-      const {
-        footprintBytes: EO,
-        basis: kO
-      } = vO(OO, JO(OO));
-      return "android" === kO || EO > 2 * UO
-    }
-
-    function jO(OO, yO) {
-      const EO = Math.min(OO, pO(gO.c, yO));
-      return yO + Math.max(0, EO - yO) / 2
-    }
-
-    function sO(OO, yO, EO) {
-      var LO, zO, nO, BO, HO;
-      let QO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const VO = JO(OO);
-      let {
-        footprintBytes: wO,
-        basis: bO,
-        namesLimit: DO
-      } = vO(OO, VO);
-      EO && (wO = jO(wO, VO), bO += "+killed", DO = !0), null !== yO && pO(yO, VO) < wO && (wO = pO(yO, VO), bO += "+learned", DO = !0), bO += (0, tO.F)(null !== (LO = OO.x32) && void 0 !== LO ? LO : null) + (0, hO.j)(null !== (zO = OO.lowRam) && void 0 !== zO ? zO : null) + (0, dO.g)(null !== (nO = OO.jsFloor) && void 0 !== nO ? nO : null), "fix" === OO.x32 && pO(FO, VO) < wO && (wO = pO(FO, VO), DO = !0), QO && (wO = jO(wO, VO), bO += "+refused", DO = !0);
-      const UO = function(OO) {
-          let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RO;
-          const EO = Math.floor((OO - yO) / KO);
-          return Math.min(gO.c, Math.max(gO.g, EO))
-        }(wO, VO),
-        cO = DO && UO < gO.c ? Math.min(UO, gO.e) : UO,
-        fO = (0, gO.p)(cO);
       return {
-        footprintBytes: wO,
-        shedFootprintBytes: DO ? Math.max(wO, pO(cO, VO)) : null,
-        chunkCap: cO,
-        maxHorizDistance: null !== (BO = null === fO || void 0 === fO ? void 0 : fO.horizontal) && void 0 !== BO ? BO : kO.i.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (HO = null === fO || void 0 === fO ? void 0 : fO.vertical) && void 0 !== HO ? HO : kO.i.maxChunkVertAddDistance,
-        basis: bO
-      }
-    }
-    let oO = null,
-      iO = null,
-      lO = null;
-
-    function TO() {
-      var OO, yO, EO;
-      return oO ??= {
-        os: (0, LO.getOperatingSystem)(),
-        deviceMemory: navigator.deviceMemory,
-        ...(0, nO.h)(),
-        oldIosLowMem: (0, VO.h)()
-      }, {
-        ...oO,
-        x32: null !== (OO = (0, tO.D)()) && void 0 !== OO ? OO : void 0,
-        lowRam: null !== (yO = (0, hO.f)()) && void 0 !== yO ? yO : void 0,
-        jsFloor: null !== (EO = (0, dO.d)()) && void 0 !== EO ? EO : void 0
+        json: dD,
+        bin: hD,
+        fileBytes: FD.byteLength
       }
     }
 
-    function uO() {
-      return sO(TO(), (0, BO.g)(), (0, HO.R)("wasm").length > 0, YO())
+    function tD(DD) {
+      const JD = DD.slice(DD.indexOf(",") + 1),
+        FD = Uint8Array.fromBase64;
+      if (FD) return FD(JD).buffer;
+      const kD = atob(JD),
+        sD = new Uint8Array(kD.length);
+      for (let UD = 0; UD < kD.length; UD++) sD[UD] = kD.charCodeAt(UD);
+      return sD.buffer
     }
-
-    function qO() {
-      return lO ??= (0, bO.h)(sO(TO(), null, !1, YO()).chunkCap), lO
-    }
-    const xO = "wasmMemoryRecord",
-      NO = {
-        halvedAt: null,
-        reloadSpent: !1
-      };
-
-    function IO() {
-      let OO = null;
+    async function eD(DD) {
+      if (DD.startsWith("data:")) return tD(DD);
+      const JD = await fetch(DD);
+      if (!JD.ok) throw new dD(DD, JD.status, JD.statusText);
       try {
-        var yO;
-        OO = JSON.parse(null !== (yO = (0, QO.k)((0, QO.q)(), xO)) && void 0 !== yO ? yO : "null")
-      } catch {
-        return NO
-      }
-      if ("object" !== typeof OO || null === OO) return NO;
-      const {
-        halvedAt: EO,
-        reloadSpent: kO
-      } = OO;
-      return {
-        halvedAt: "number" === typeof EO && Number.isFinite(EO) ? EO : null,
-        reloadSpent: !0 === kO
+        return await JD.arrayBuffer()
+      } catch (FD) {
+        if (FD instanceof TypeError) throw new dD(DD, 0, `its download was cut off: ${FD.message}`);
+        throw FD
       }
     }
-
-    function YO() {
-      return null !== IO().halvedAt
-    }
-
-    function XO(OO) {
-      const yO = (0, QO.q)(),
-        EO = JSON.stringify(OO);
-      try {
-        null === yO || void 0 === yO || yO.setItem(xO, EO)
-      } catch {
-        return !1
-      }
-      return (0, QO.k)(yO, xO) === EO
-    }
-
-    function aO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        yO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const EO = IO();
-      return null === EO.halvedAt ? XO({
-        halvedAt: OO,
-        reloadSpent: yO
-      }) ? (lO = null, iO = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : EO.reloadSpent ? "spent" : XO({
-        ...EO,
-        reloadSpent: !0
-      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
-    }
-
-    function CO() {
-      return iO ??= uO(), iO
-    }
-
-    function PO() {
-      var OO;
-      return (null !== (OO = iO) && void 0 !== OO ? OO : uO()).basis
-    }
-
-    function rO(OO, yO) {
-      return OO.setChunkCap(yO.chunkCap)
-    }
+    const yD = {
+        5120: "i8",
+        5121: "u8",
+        5122: "i16",
+        5123: "u16",
+        5125: "u32",
+        5126: "f32"
+      },
+      hD = {
+        5120: 1,
+        5121: 1,
+        5122: 2,
+        5123: 2,
+        5125: 4,
+        5126: 4
+      },
+      rD = {
+        SCALAR: 1,
+        VEC2: 2,
+        VEC3: 3,
+        VEC4: 4,
+        MAT2: 4,
+        MAT3: 9,
+        MAT4: 16
+      },
+      GD = [
+        ["POSITION", "position"],
+        ["NORMAL", "normal"],
+        ["TANGENT", "tangent"],
+        ["TEXCOORD_0", "uv"],
+        ["TEXCOORD_1", "uv2"],
+        ["TEXCOORD_2", "uv3"],
+        ["TEXCOORD_3", "uv4"],
+        ["TEXCOORD_4", "uv5"],
+        ["TEXCOORD_5", "uv6"],
+        ["COLOR_0", "color"]
+      ]
   },
-  40708: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => hO,
-      f: () => nO,
-      j: () => QO,
-      k: () => HO
+  39096: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      packDisplayName: () => hD,
+      packModelMessage: () => rD,
+      packModelSummary: () => BD,
+      refusedPackModels: () => GD
     });
-    var kO = EO(40436);
-    const LO = 216 * kO.i,
-      zO = 92 * kO.e,
-      nO = 64 * kO.i,
-      dO = 136 * kO.i,
-      BO = 16 * kO.i;
+    var kD = FD(39102),
+      sD = FD(39107);
+    const UD = "DRACO",
+      xD = 0,
+      dD = 1,
+      uD = 0,
+      pD = 1,
+      zD = 32768;
 
-    function HO() {
-      var OO, yO;
-      return null !== (OO = null === (yO = performance.memory) || void 0 === yO ? void 0 : yO.gR) && void 0 !== OO ? OO : null
-    }
-
-    function QO(OO) {
-      return "floor" === OO ? dO : nO
-    }
-    class hO {
-      constructor(OO, yO) {
-        this.budgetBytes = OO, this.reads = yO, this.estimate = null, this.shedAt = null
-      }
-      read(OO) {
-        var yO;
-        const EO = this.reads.storedChunks(),
-          kO = this.reads.gpuBytes(),
-          nO = Math.max(null !== (yO = this.reads.jsHeapBytes()) && void 0 !== yO ? yO : 0, this.reads.jsHeapFloorBytes),
-          dO = LO + OO + nO + kO + EO * zO;
-        this.estimate = {
-          wasmBytes: OO,
-          jsHeapBytes: nO,
-          gpuBytes: kO,
-          storedChunks: EO,
-          totalBytes: dO
+    function jD(DD) {
+      const JD = new DataView(DD.buffer, DD.byteOffset, DD.byteLength);
+      let FD = 0;
+      const kD = () => {
+          if (FD >= DD.byteLength) throw new RangeError("past the stream");
+          return DD[FD++]
+        },
+        sD = () => {
+          if (FD + 4 > DD.byteLength) throw new RangeError("past the stream");
+          const kD = JD.getUint32(FD, !0);
+          return FD += 4, kD
+        },
+        jD = () => {
+          let DD = 0;
+          for (let JD = 0; JD < 35; JD += 7) {
+            const FD = kD();
+            if (DD += (127 & FD) * 2 ** JD, 0 === (128 & FD)) return DD
+          }
+          throw new RangeError("varint too long")
+        };
+      try {
+        for (let DD = 0; DD < UD.length; DD++)
+          if (kD() !== UD.charCodeAt(DD)) return null;
+        const JD = kD(),
+          tD = kD(),
+          eD = kD(),
+          yD = kD(),
+          hD = kD() | kD() << 8;
+        if (2 !== JD) return null;
+        0 !== (hD & zD) && function(DD, JD, FD) {
+          const kD = () => {
+              JD(FD())
+            },
+            sD = () => {
+              let FD = 1,
+                sD = !0;
+              for (; FD > 0;) {
+                FD--, sD || kD(), sD = !1;
+                const UD = DD();
+                for (let FD = 0; FD < UD; FD++) kD(), JD(DD());
+                FD += DD()
+              }
+            },
+            UD = DD();
+          for (let xD = 0; xD < UD; xD++) DD(), sD();
+          sD()
+        }(jD, (JD => {
+          if (FD + JD > DD.byteLength) throw new RangeError("past the stream");
+          FD += JD
+        }), kD);
+        const rD = tD < 2 ? sD : jD;
+        if (eD === xD) return {
+          faces: 0,
+          vertices: sD(),
+          minor: tD
+        };
+        if (eD !== dD) return null;
+        if (yD === uD) {
+          return {
+            faces: rD(),
+            vertices: rD(),
+            minor: tD
+          }
         }
-      }
-      last() {
-        return this.estimate
-      }
-      takeShed() {
-        const {
-          estimate: OO,
-          budgetBytes: yO,
-          shedAt: EO
-        } = this;
-        return !(null === OO || null === yO || OO.totalBytes < yO || null !== EO && OO.totalBytes < EO + BO) && (this.shedAt = OO.totalBytes, !0)
-      }
-      describe() {
-        const {
-          estimate: OO,
-          budgetBytes: yO
-        } = this;
-        return null === OO ? null : `estimate ${(0,kO.m)(OO.totalBytes)} MiB of budget ${null===yO?"none":(0,kO.m)(yO)}: wasm ${(0,kO.m)(OO.wasmBytes)} js ${(0,kO.m)(OO.jsHeapBytes)} gpu ${(0,kO.m)(OO.gpuBytes)} chunks ${OO.storedChunks}`
-      }
-      snapshot() {
-        const {
-          estimate: OO,
-          budgetBytes: yO
-        } = this;
+        if (yD !== pD) return null;
+        kD(), tD < 2 && jD();
+        const GD = jD();
         return {
-          ...null === OO ? {} : {
-            footprintMiB: Number((0, kO.m)(OO.totalBytes)),
-            footprintJsMiB: Number((0, kO.m)(OO.jsHeapBytes)),
-            gpuMiB: Number((0, kO.m)(OO.gpuBytes)),
-            storedChunks: OO.storedChunks
-          },
-          footprintBudgetMiB: null === yO ? -1 : Number((0, kO.m)(yO))
+          faces: jD(),
+          vertices: GD,
+          minor: tD
+        }
+      } catch {
+        return null
+      }
+    }
+
+    function tD(DD, JD, FD) {
+      var kD, sD;
+      if (null === (kD = null === (sD = DD.extensionsUsed) || void 0 === sD ? void 0 : sD.includes("KHR_draco_mesh_compression")) || void 0 === kD || !kD) return null;
+      for (const hD of null !== (UD = DD.meshes) && void 0 !== UD ? UD : []) {
+        var UD;
+        for (const kD of hD.primitives) {
+          var xD, dD, uD, pD, zD, tD;
+          const sD = null === (xD = kD.extensions) || void 0 === xD ? void 0 : xD.KHR_draco_mesh_compression;
+          if ("object" !== typeof sD || null === sD) continue;
+          const UD = null === (dD = DD.bufferViews) || void 0 === dD ? void 0 : dD[sD.bufferView];
+          if (null === JD || void 0 === UD) return eD;
+          const hD = null !== (uD = UD.byteOffset) && void 0 !== uD ? uD : 0,
+            rD = jD(JD.subarray(hD, hD + UD.byteLength));
+          if (null === rD && !FD) continue;
+          const GD = null !== (pD = DD.accessors) && void 0 !== pD ? pD : [],
+            BD = null === (zD = GD[kD.attributes.POSITION]) || void 0 === zD ? void 0 : zD.count,
+            LD = void 0 === kD.indices ? 0 : null === (tD = GD[kD.indices]) || void 0 === tD ? void 0 : tD.count;
+          if (null === rD || void 0 === BD || void 0 === LD || 3 * rD.faces !== LD || rD.vertices > BD) return eD;
+          if (FD && rD.minor < 2) return yD
         }
       }
+      return null
+    }
+    const eD = "has a Draco stream whose counts don't match its accessors",
+      yD = "has a Draco stream too old to decode: export it again";
+
+    function hD(DD) {
+      var JD;
+      return null !== (JD = DD.name) && void 0 !== JD ? JD : DD.fromFolderName || DD.id
+    }
+
+    function rD(DD, JD, FD) {
+      return `Texture pack "${DD}": model "${JD}" was not loaded because it ${FD}. The default model is used instead.`
+    }
+
+    function GD(DD, JD, FD) {
+      let {
+        strictDraco: UD = !1
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const xD = {};
+      for (const [dD, uD] of Object.entries(JD)) {
+        let JD;
+        if (uD.startsWith("data:")) try {
+          const DD = new Uint8Array((0, sD.s)(uD));
+          if (JD = (0, kD.e)(DD), null === JD) {
+            const {
+              json: FD,
+              bin: kD
+            } = (0, sD.y)(DD);
+            JD = tD(FD, kD, UD)
+          }
+        } catch {
+          JD = "is not a binary glTF 2.0 file"
+        } else JD = "loads data from outside the file";
+        JD && (xD[dD] = JD, FD && console.warn(rD(DD, dD, JD)))
+      }
+      return xD
+    }
+
+    function BD(DD, JD) {
+      const FD = Object.keys(JD);
+      if (0 === FD.length) return null;
+      if (1 === FD.length) return rD(DD, FD[0], JD[FD[0]]);
+      const kD = FD.map((DD => `"${DD}" ${JD[DD]}`)).join("; ");
+      return `Texture pack "${DD}": ${FD.length} models were not loaded (${kD}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

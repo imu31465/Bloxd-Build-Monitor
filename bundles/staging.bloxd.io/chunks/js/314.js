@@ -1,702 +1,524 @@
 export const id = 314;
 export const ids = [314];
 export const modules = {
-  43301: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => BO,
-      i: () => dO
+  41648: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => ZD
     });
-    var kO = EO(4230),
-      LO = EO(1358),
-      zO = EO(40957),
-      nO = EO(1265);
+    var kD = FD(1319),
+      sD = FD.n(kD),
+      UD = FD(66),
+      xD = FD(1952),
+      dD = FD(1311),
+      uD = FD(128),
+      pD = FD(1447),
+      zD = FD(2736),
+      jD = FD(6352),
+      tD = FD(1942),
+      eD = FD(6334),
+      yD = FD(1788),
+      hD = FD(6275),
+      rD = FD(1349);
+    const GD = 2;
 
-    function dO(OO) {
-      return `AchievementDifficulty-${OO}`
-    }
-
-    function BO(OO) {
-      let {
-        difficulty: yO,
-        labelShown: EO = !0
-      } = OO;
-      const {
-        t: BO
-      } = (0, LO.B)(), HO = kO.e.indexOf(yO) + 1;
-      return (0, nO.jsxs)("span", {
-        className: `AchievementDifficultyPips ${dO(yO)}`,
-        children: [(0, nO.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: kO.e.map(((OO, yO) => (0, nO.jsx)("span", {
-            className: yO < HO ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, OO)))
-        }), (0, nO.jsx)("span", {
-          className: EO ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, zO.o)(BO, yO)
-        })]
-      })
-    }
-  },
-  43330: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => dO
-    });
-    var kO = EO(1230),
-      LO = EO.n(kO),
-      zO = EO(1358),
-      nO = EO(1265);
-
-    function dO(OO) {
-      let {
-        value: yO,
-        target: EO,
-        compact: kO = !1
-      } = OO;
-      const {
-        t: dO,
-        selectedLanguage: BO
-      } = (0, zO.B)(), HO = dO("achievements:progress", {
-        value: yO.toLocaleString(BO.code),
-        target: EO.toLocaleString(BO.code)
-      });
-      return (0, nO.jsxs)("div", {
-        className: LO()("AchievementProgress", {
-          Compact: kO
-        }),
-        children: [(0, nO.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": EO,
-          "aria-valuenow": yO,
-          "aria-valuetext": HO,
-          children: (0, nO.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*yO/EO)}%`
-            }
-          })
-        }), (0, nO.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: HO
-        })]
-      })
-    }
-  },
-  43339: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => HO
-    });
-    var kO = EO(1230),
-      LO = EO.n(kO),
-      zO = EO(1358),
-      nO = EO(1674),
-      dO = EO(40957),
-      BO = EO(1265);
-
-    function HO(OO) {
-      let {
-        rarity: yO,
-        className: EO
-      } = OO;
-      const {
-        t: kO,
-        selectedLanguage: HO
-      } = (0, zO.B)();
-      return (0, BO.jsxs)("span", {
-        className: LO()("AchievementRarityLabel", `AchievementRarity-${yO.tier}`, EO),
-        children: [(0, BO.jsx)(nO.c, {
-          name: "gem"
-        }), (0, dO.v)(kO, HO.code, yO)]
-      })
-    }
-  },
-  43289: (OO, yO, EO) => {
-    EO.d(yO, {
-      D: () => QO,
-      e: () => tO,
-      f: () => hO,
-      g: () => bO,
-      h: () => dO,
-      l: () => VO,
-      m: () => DO,
-      o: () => UO,
-      r: () => wO,
-      v: () => HO,
-      z: () => gO
-    });
-    var kO = EO(4230),
-      LO = EO(43243),
-      zO = EO(43291);
-
-    function nO(OO) {
-      var yO, EO;
-      const kO = OO.filter((OO => null !== OO.unlockedAt)),
-        LO = null !== (yO = kO.at(-1)) && void 0 !== yO ? yO : OO[0],
-        zO = null !== (EO = OO.slice(null === LO.unlockedAt ? 0 : OO.indexOf(LO) + 1).find((OO => null === OO.unlockedAt))) && void 0 !== EO ? EO : null,
-        nO = kO.filter((OO => OO.toClaim));
-      return {
-        key: OO[0].key,
-        tiers: OO,
-        face: LO,
-        next: zO,
-        toClaim: nO
-      }
-    }
-
-    function dO(OO) {
-      if (0 === OO.toClaim.length) return null;
-      const yO = OO.toClaim.filter((OO => OO.claimableHere)),
-        EO = yO.length > 0 ? yO : OO.toClaim;
-      let kO = 0;
-      for (const LO of EO) kO += LO.xp;
-      return {
-        keys: yO.map((OO => OO.key)),
-        xp: kO,
-        rewards: (0, LO.i)(EO.map((OO => OO.reward))),
-        here: yO.length > 0
-      }
-    }
-
-    function BO(OO) {
-      let yO = null;
-      for (const EO of OO.toClaim) EO.claimableHere && (null === yO || EO.unlockedAt > yO) && (yO = EO.unlockedAt);
-      return yO
-    }
-
-    function HO(OO, yO) {
-      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return hO((0, zO.o)(OO, yO, EO).filter((OO => !(0, kO.jb)(OO.definition, EO))), (0, kO.bb)(yO))
-    }
-
-    function QO(OO, yO) {
-      return (0, kO.gb)(OO, yO).length > 0
-    }
-
-    function hO(OO, yO) {
-      const EO = new Map(OO.map((OO => [OO.id, OO]))),
-        kO = new Map;
-      for (const zO of yO) {
-        const OO = zO.ids.flatMap((OO => {
-          var yO;
-          return null !== (yO = EO.get(OO)) && void 0 !== yO ? yO : []
-        }));
-        for (const yO of zO.ids) kO.set(yO, OO)
-      }
-      const LO = [];
-      for (const zO of OO) {
-        const OO = kO.get(zO.id);
-        OO ? OO[0] === zO && LO.push(nO(OO)) : LO.push(nO([zO]))
-      }
-      return LO
-    }
-
-    function VO(OO) {
-      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const EO = OO.scopes.filter((OO => OO !== kO.ib)),
-        LO = OO => {
-          if (OO.scope === kO.ib) return EO.length;
-          const yO = EO.indexOf(OO.scope);
-          return -1 === yO ? EO.length + 1 : yO
-        };
-      return OO.shown.sets.filter((OO => QO(OO, yO))).sort(((OO, yO) => LO(OO) - LO(yO)))
-    }
-
-    function tO(OO, yO) {
-      return OO.tiers.some((OO => OO.key === yO))
-    }
-
-    function gO(OO, yO) {
-      var EO;
-      return null !== (EO = OO.tiers.find((OO => OO.key === yO))) && void 0 !== EO ? EO : OO.face
-    }
-
-    function wO(OO, yO) {
-      return OO.tiers.filter((OO => OO !== yO))
-    }
-
-    function bO(OO, yO) {
-      var EO;
-      return null !== (EO = OO.find((OO => tO(OO, yO)))) && void 0 !== EO ? EO : null
-    }
-
-    function DO(OO) {
-      var yO, EO;
-      let kO = null;
-      for (const nO of OO) {
-        var LO;
-        const {
-          next: OO
-        } = nO;
-        if (!OO || !(0, zO.t)(OO)) continue;
-        const yO = null === (LO = kO) || void 0 === LO ? void 0 : LO.next;
-        (!yO || (0, zO.e)(OO, yO) < 0) && (kO = nO)
-      }
-      return null !== (yO = null === (EO = kO) || void 0 === EO ? void 0 : EO.key) && void 0 !== yO ? yO : null
-    }
-
-    function UO(OO, yO) {
-      var EO, kO, LO, nO, dO;
-      let HO = null;
-      for (const zO of yO) {
-        const OO = BO(zO);
-        null !== OO && (null === HO || OO > HO.at) && (HO = {
-          key: zO.key,
-          at: OO
-        })
-      }
-      if (HO) return HO.key;
-      const QO = null === (EO = yO[0]) || void 0 === EO ? void 0 : EO.face.scope,
-        hO = void 0 !== QO && OO.scopes.includes(QO) ? DO(yO) : null;
-      if (null !== hO) return hO;
-      const VO = null !== (kO = null !== (LO = null !== (nO = yO.find((OO => {
-        let {
-          next: yO
-        } = OO;
-        return null !== yO && (0, zO.t)(yO)
-      }))) && void 0 !== nO ? nO : yO.find((OO => {
-        let {
-          next: yO
-        } = OO;
-        return null !== yO && !yO.hidden
-      }))) && void 0 !== LO ? LO : yO.find((OO => {
-        let {
-          next: yO
-        } = OO;
-        return null !== yO
-      }))) && void 0 !== kO ? kO : yO[0];
-      return null !== (dO = null === VO || void 0 === VO ? void 0 : VO.key) && void 0 !== dO ? dO : null
-    }
-  },
-  43279: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => hO,
-      f: () => HO,
-      i: () => tO
-    });
-    var kO = EO(58),
-      LO = EO(43237);
-
-    function zO(OO) {
-      let {
-        achRarities: yO
-      } = OO;
-      return new Map(Object.entries(yO).map((OO => {
-        let [yO, {
-          achPercent: EO,
-          achTier: kO
-        }] = OO;
-        return [yO, {
-          percent: EO,
-          tier: kO
-        }]
-      })))
-    }
-    var nO = EO(1812),
-      dO = EO(1286),
-      BO = EO(21);
-
-    function HO() {
-      const [OO, yO] = (0, kO.useState)((() => LO.achievementClientState.getSnapshot()));
-      return (0, kO.useEffect)((() => (yO(LO.achievementClientState.getSnapshot()), LO.achievementClientState.subscribe((() => {
-        yO(LO.achievementClientState.getSnapshot())
-      })))), []), OO
-    }
-    const QO = new class {
-      constructor(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = OO, this.now = yO, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(OO) {
-        return this.listeners.add(OO), () => {
-          this.listeners.delete(OO)
-        }
-      }
-      load() {
-        const OO = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && OO - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = OO, this.fetchRarities().then((OO => {
-          this.mocked || this.set(zO(OO))
-        }), (OO => {
-          console.error("Failed to load achievement rarities", OO)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(OO) {
-        this.mocked = !0, this.set(zO(OO))
-      }
-      set(OO) {
-        this.rarities = OO;
-        for (const yO of this.listeners) yO()
-      }
-    }((async () => nO.d.makeSocialApiRequest("/social/get-achievement-rarity", await dO.userContextManager.getCurrentUserContext())));
-
-    function hO() {
-      const [OO, yO] = (0, kO.useState)((() => QO.get()));
-      return (0, kO.useEffect)((() => (QO.load(), yO(QO.get()), QO.subscribe((() => {
-        yO(QO.get())
-      })))), []), OO
-    }
-    const VO = (0, kO.createContext)(null);
-
-    function tO() {
-      const OO = (0, kO.useContext)(VO),
-        {
-          gameState: yO
-        } = (0, BO.r)(["gameState"]),
-        {
-          hasRecord: EO
-        } = HO();
-      return null !== OO && void 0 !== OO ? OO : "inGame" === yO && EO
-    }
-  },
-  43321: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => hO,
-      f: () => wO,
-      i: () => KO,
-      m: () => UO,
-      n: () => DO,
-      o: () => bO,
-      q: () => cO
-    });
-    var kO = EO(58),
-      LO = EO(4230),
-      zO = EO(43289),
-      nO = EO(40957),
-      dO = EO(43291);
-    const BO = 6e4,
-      HO = 60 * BO,
-      QO = 24 * HO;
-
-    function hO(OO, yO) {
-      const EO = OO - yO;
-      return EO <= 0 ? null : EO >= QO ? {
-        unit: "days",
-        count: Math.floor(EO / QO)
-      } : EO >= HO ? {
-        unit: "hours",
-        count: Math.floor(EO / HO)
+    function BD(DD) {
+      return "firstPartyGame" === DD.type ? {
+        type: "game",
+        gameNameWithVariation: DD.gameNameWithVariation
       } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(EO / BO))
+        type: "preview",
+        preview: DD.preview
       }
     }
 
-    function VO(OO) {
+    function LD(DD) {
       let {
-        retiresAt: yO
-      } = OO;
-      return void 0 === yO ? null : Date.parse(yO)
+        game: JD,
+        showPlaceholder: FD
+      } = DD;
+      return null !== JD ? (0, rD.jsx)(hD.h, {
+        source: BD(JD),
+        gameWidth: "100%",
+        useLongRatio: !0,
+        entrySource: "customGamePlace"
+      }) : FD ? (0, rD.jsx)(hD.e, {
+        gameWidth: "100%",
+        useLongRatio: !0
+      }) : null
     }
 
-    function tO(OO) {
-      return OO.hidesCountdown ? null : VO(OO)
-    }
-
-    function gO(OO, yO) {
-      return (0, LO.jb)(OO, yO) ? null : tO(OO)
-    }
-
-    function wO(OO, yO) {
-      let EO = null;
-      for (const kO of OO.tiers) {
-        const OO = null === kO.unlockedAt ? gO(kO.definition, yO) : null;
-        null !== OO && (null === EO || OO < EO) && (EO = OO)
-      }
-      return EO
-    }
-
-    function bO(OO) {
-      const yO = Object.values(OO.achievements).map((OO => {
-        var yO;
-        return null !== (yO = tO(OO)) && void 0 !== yO ? yO : Number.NaN
-      }));
-      return yO.length > 0 && !Number.isNaN(yO[0]) && yO.every((OO => OO === yO[0])) ? yO[0] : null
-    }
-
-    function DO(OO) {
-      if (void 0 === OO.retiresAt) return null;
-      const yO = void 0 === OO.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(OO.addedAt);
-      return Math.max(yO, Date.parse(OO.retiresAt) - QO)
-    }
-
-    function UO(OO, yO, EO, kO) {
+    function SD(DD) {
+      var JD;
       let {
-        definition: zO,
-        unlockedAt: dO
-      } = EO;
-      const BO = null === dO ? gO(zO, kO) : null,
-        HO = null === BO ? null : hO(BO, kO);
-      if (null !== HO) return (0, nO.p)(OO, yO, HO);
-      if (!(0, LO.jb)(zO, kO)) return null;
-      const QO = DO(zO);
-      return null === QO ? OO("achievements:limitedTime") : OO("achievements:limitedTimeOn", {
-        date: (0, nO.e)(yO, QO)
+        category: FD,
+        title: kD,
+        tintColour: sD,
+        layout: UD,
+        gameCount: xD,
+        games: dD,
+        landscape: uD = !1
+      } = DD;
+      const pD = null !== (JD = null === dD || void 0 === dD ? void 0 : dD.slice(0, xD)) && void 0 !== JD ? JD : [],
+        zD = {
+          "--custom-game-place-tint": sD
+        },
+        jD = UD.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        eD = UD.bigTiles ? 1 : GD;
+      return (0, rD.jsxs)("div", {
+        className: "CustomGamePlacePanel AnimFadeIn",
+        style: zD,
+        children: [(0, rD.jsx)("h2", {
+          className: "CustomGamePlacePanelHeading",
+          children: (0, rD.jsxs)(tD.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(FD)}`,
+            className: "CustomGamePlacePanelTitle SmallTextBold",
+            children: [(0, rD.jsx)("span", {
+              children: kD
+            }), (0, rD.jsx)(yD.e, {
+              name: "arrow-up"
+            })]
+          })
+        }), (0, rD.jsx)("div", {
+          className: "CustomGamePlacePanelGames",
+          style: {
+            gridTemplateColumns: `repeat(${uD?UD.columnCount:eD}, ${uD?jD:"minmax(0, 1fr)"})`,
+            rowGap: uD && UD.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+          },
+          children: Array.from({
+            length: xD
+          }, ((DD, JD) => {
+            var FD;
+            return (0, rD.jsx)(LD, {
+              game: null !== (FD = pD[JD]) && void 0 !== FD ? FD : null,
+              showPlaceholder: !dD
+            }, JD)
+          }))
+        })]
+      })
+    }
+    const fD = {
+      parkourPlace: DD => (0, rD.jsxs)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
+        children: [(0, rD.jsxs)("div", {
+          className: "CustomGamePlaceUpper",
+          children: [(0, rD.jsxs)("div", {
+            className: "CustomGamePlaceMain",
+            children: [(0, rD.jsxs)("div", {
+              className: "CustomGamePlaceRow",
+              children: [DD(0), DD(2)]
+            }), DD(1)]
+          }), DD(4)]
+        }), (0, rD.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [DD(3), DD(5)]
+        })]
+      }),
+      holidayPlace: DD => (0, rD.jsx)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
+        children: (0, rD.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [DD(0), DD(1)]
+        })
+      })
+    };
+
+    function nD(DD) {
+      let {
+        place: JD,
+        categories: FD
+      } = DD;
+      return fD[JD]((DD => {
+        const JD = FD[DD];
+        return (0, rD.jsx)(SD, {
+          ...JD,
+          landscape: !0
+        }, JD.id)
+      }))
+    }
+    const qD = {
+      parkourPlace: [{
+        columnCount: 2
+      }, {
+        columnCount: 6
+      }, {
+        columnCount: 4
+      }, {
+        columnCount: 3
+      }, {
+        columnCount: 1
+      }, {
+        columnCount: 4
+      }],
+      holidayPlace: [{
+        columnCount: 1,
+        bigTiles: !0
+      }, {
+        columnCount: 5
+      }]
+    };
+    var ID = FD(1377),
+      cD = FD(41642);
+    const CD = !1;
+
+    function ZD() {
+      var DD;
+      const {
+        t: JD
+      } = (0, pD.I)(), FD = (0, xD.u)(), kD = (0, ID.m)(), yD = (0, eD.d)({
+        refresh: !0
+      }), hD = function(DD) {
+        const [JD, FD] = (0, UD.useState)((() => Date.now())), kD = (0, dD.x)(DD) ? (0, dD.l)(DD, JD) : null;
+        return (0, UD.useEffect)((() => {
+          if (null === kD) return;
+          const DD = setTimeout((() => {
+            FD(Date.now())
+          }), Math.min(kD, zD.c));
+          return () => {
+            clearTimeout(DD)
+          }
+        }), [kD]), CD && (0, dD.x)(DD) ? (0, dD.u)(DD, JD) : null
+      }(FD.customGamePlace), GD = FD.customGamePlace;
+      if (!(0, dD.x)(GD)) return (0, rD.jsx)(tD.NavigatePreserveSearch, {
+        to: "/"
+      });
+      const BD = uD.b[GD],
+        LD = dD.d[GD],
+        fD = null !== (DD = null === yD || void 0 === yD ? void 0 : yD[GD]) && void 0 !== DD ? DD : null,
+        ZD = qD[GD],
+        VD = LD.map(((DD, FD) => {
+          var kD;
+          return {
+            id: DD.id,
+            category: DD.category,
+            title: JD(DD.displayTranslationKey),
+            tintColour: DD.tintColour,
+            layout: ZD[FD],
+            gameCount: DD.maxGames,
+            games: null !== (kD = null === fD || void 0 === fD ? void 0 : fD[DD.id]) && void 0 !== kD ? kD : null
+          }
+        }));
+      return (0, rD.jsxs)("div", {
+        className: sD()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === GD
+        }),
+        children: [(0, rD.jsx)("div", {
+          className: "BackgroundImage",
+          style: {
+            backgroundImage: `url(/textures/games/${GD}/${BD.largePicture}.png)`
+          }
+        }), (0, rD.jsx)("h1", {
+          className: "VisuallyHidden",
+          children: JD(BD.title)
+        }), (0, rD.jsx)("div", {
+          className: "CustomGamePlaceHeaderContainer",
+          children: (0, rD.jsx)(jD.d, {
+            onClick: () => (0, tD.navigatePreserveSearch)("/"),
+            children: JD("homePage:backToGames")
+          })
+        }), !kD && (0, rD.jsx)(nD, {
+          place: GD,
+          categories: VD
+        }), kD && (0, rD.jsx)("div", {
+          className: sD()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: VD.map((DD => (0, rD.jsx)(SD, {
+            ...DD
+          }, DD.id)))
+        }), null !== hD && (0, rD.jsx)(cD.e, {
+          eventName: hD,
+          inPlace: !0
+        })]
+      })
+    }
+  },
+  41642: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => SD
+    });
+    var kD = FD(1530),
+      sD = FD(1313),
+      UD = FD(1319),
+      xD = FD.n(UD),
+      dD = FD(66),
+      uD = FD(1927),
+      pD = FD(4801),
+      zD = FD(1447),
+      jD = FD(3945),
+      tD = FD(1875),
+      eD = FD(4724),
+      yD = FD(4467),
+      hD = FD(4850),
+      rD = FD(1385),
+      GD = FD(1349);
+    const BD = 15e3,
+      LD = 2500;
+
+    function SD(DD) {
+      var JD;
+      let {
+        eventName: FD,
+        inPlace: UD = !1,
+        children: SD
+      } = DD;
+      const {
+        t: nD
+      } = (0, zD.I)(), qD = sD.c[FD], [ID, cD] = (0, dD.useState)((() => Date.now() >= qD.endsAt.getTime())), [CD, ZD] = (0, dD.useState)("overall"), VD = function(DD, JD) {
+        const {
+          userContext: FD,
+          isUserContextUpdating: kD
+        } = (0, rD.b)(), sD = `${DD}:${JD}`, [UD, xD] = (0, dD.useState)({
+          requestKey: sD,
+          leaderboard: {
+            status: "loading"
+          }
+        });
+        return (0, dD.useEffect)((() => {
+          if (kD) return;
+          let UD, dD = !1;
+          const pD = async () => {
+            if ("visible" === document.visibilityState) try {
+              const kD = await uD.b.getGameEventLeaderboard(FD, {
+                event: DD,
+                scope: JD
+              });
+              dD || xD({
+                requestKey: sD,
+                leaderboard: {
+                  status: "loaded",
+                  leaderboard: kD
+                }
+              })
+            } catch {
+              dD || xD((DD => DD.requestKey === sD && "loaded" === DD.leaderboard.status ? DD : {
+                requestKey: sD,
+                leaderboard: {
+                  status: "unavailable"
+                }
+              }))
+            }
+            dD || (UD = setTimeout(pD, BD))
+          };
+          return pD(), () => {
+            dD = !0, clearTimeout(UD)
+          }
+        }), [DD, JD, sD, FD, kD]), UD.requestKey === sD ? UD.leaderboard : {
+          status: "loading"
+        }
+      }(FD, CD), bD = function(DD) {
+        const JD = (0, dD.useRef)(null),
+          FD = (0, dD.useRef)(0),
+          kD = (0, dD.useRef)(),
+          [sD, UD] = (0, dD.useState)({});
+        return (0, dD.useEffect)((() => {
+          const sD = null === DD || void 0 === DD ? void 0 : DD.entries;
+          if (!sD) return;
+          const xD = new Map(sD.map((DD => [DD.player.name, DD.value]))),
+            dD = JD.current;
+          if (JD.current = xD, null === dD) return;
+          const uD = {};
+          for (const [DD, JD] of xD) {
+            const kD = dD.get(DD);
+            void 0 !== kD && JD > kD && (uD[DD] = {
+              amount: JD - kD,
+              key: FD.current++
+            })
+          }
+          0 !== Object.keys(uD).length && (UD(uD), clearTimeout(kD.current), kD.current = setTimeout((() => {
+            UD({})
+          }), LD))
+        }), [DD]), (0, dD.useEffect)((() => () => {
+          clearTimeout(kD.current)
+        }), []), sD
+      }("loaded" === VD.status ? VD.leaderboard : null), TD = function(DD) {
+        const [JD, FD] = (0, dD.useState)(null), kD = "loaded" === DD.status ? DD.leaderboard.goalProgress : void 0;
+        return (0, dD.useEffect)((() => {
+          kD && FD(kD)
+        }), [kD]), JD
+      }(VD), iD = jD.h[`profileEffect_${qD.prizePack}`], mD = iD ? null : (0, pD.e)(qD.prizePack);
+      if (ID) return null;
+      const KD = "loaded" === VD.status ? VD.leaderboard : null,
+        ED = null !== (JD = null === KD || void 0 === KD ? void 0 : KD.entries) && void 0 !== JD ? JD : null,
+        YD = null !== KD && void 0 !== KD && KD.own && null !== ED && !ED.some((DD => DD.isOwn)) ? KD.own : null;
+      return (0, GD.jsx)("section", {
+        className: xD()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: UD
+        }),
+        children: (0, GD.jsxs)(kD.e, {
+          level: 3,
+          size: "medium",
+          className: "GameEventPanelCard",
+          children: [(0, GD.jsxs)("div", {
+            className: "GameEventPanelInfo",
+            children: [(0, GD.jsxs)("div", {
+              className: "GameEventPanelStatus",
+              children: [(0, GD.jsxs)("span", {
+                className: "GameEventPanelLive",
+                children: [(0, GD.jsx)("span", {
+                  className: "GameEventPanelLiveDot"
+                }), nD("gameEvents:live")]
+              }), (0, GD.jsxs)("span", {
+                className: "GameEventPanelEndsIn",
+                children: [nD("gameEvents:endsIn"), (0, GD.jsx)(yD.d, {
+                  toTime: qD.endsAt,
+                  onReachEndOfCountdown: () => {
+                    cD(!0)
+                  }
+                })]
+              })]
+            }), (0, GD.jsx)("h2", {
+              className: "GameEventPanelTitle",
+              children: nD(qD.titleKey)
+            }), qD.descriptionKey && (0, GD.jsx)("p", {
+              className: "GameEventPanelDescription",
+              children: nD(qD.descriptionKey)
+            }), (0, GD.jsxs)("div", {
+              className: "GameEventPanelPrize",
+              children: [(0, GD.jsxs)("div", {
+                className: "GameEventPanelPrizeSummary",
+                children: [(iD || mD) && (0, GD.jsxs)("div", {
+                  className: "GameEventPanelPrizePreview",
+                  children: [iD && (0, GD.jsx)(iD, {}), mD && (0, GD.jsx)("img", {
+                    className: "GameEventPanelPrizeImage",
+                    src: mD,
+                    alt: ""
+                  })]
+                }), (0, GD.jsxs)("div", {
+                  className: "GameEventPanelPrizeText",
+                  children: [(0, GD.jsx)("div", {
+                    className: "GameEventPanelPrizeLabel",
+                    children: nD("gameEvents:prize")
+                  }), (0, GD.jsx)("div", {
+                    className: "GameEventPanelPrizeName",
+                    children: nD(qD.prizeNameKey)
+                  })]
+                })]
+              }), (0, GD.jsx)(fD, {
+                event: qD,
+                progress: TD
+              })]
+            })]
+          }), (0, GD.jsxs)("div", {
+            className: "GameEventPanelLeaderboard",
+            children: [(0, GD.jsxs)("div", {
+              className: "GameEventPanelLeaderboardHeader",
+              children: [(0, GD.jsx)("h3", {
+                className: "GameEventPanelLeaderboardTitle",
+                children: nD(qD.leaderboard.titleKey)
+              }), (0, GD.jsx)(hD.c, {
+                ariaLabel: nD("gameEvents:leaderboardScope"),
+                options: sD.b.map((DD => ({
+                  value: DD,
+                  label: nD(`gameEvents:${DD}Scope`)
+                }))),
+                value: CD,
+                onChange: ZD
+              })]
+            }), "loading" === VD.status && (0, GD.jsx)("div", {
+              className: "GameEventPanelLeaderboardLoader AnimFadeIn",
+              children: (0, GD.jsx)(tD.c, {})
+            }), ("unavailable" === VD.status || "loaded" === VD.status && null === ED) && (0, GD.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: nD("gameEvents:leaderboardUnavailable")
+            }), null !== ED && 0 === ED.length && (0, GD.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: nD("friends" === CD ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== ED && ED.length > 0 && (0, GD.jsx)("ol", {
+              className: "GameEventPanelRows",
+              children: ED.map((DD => {
+                const JD = bD[DD.player.name];
+                return (0, GD.jsxs)("li", {
+                  className: xD()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: DD.isOwn,
+                    GameEventPanelRowTop: DD.rank <= 3
+                  }),
+                  children: [(0, GD.jsxs)("span", {
+                    className: "GameEventPanelRank",
+                    children: ["#", DD.rank]
+                  }), (0, GD.jsx)("div", {
+                    className: "GameEventPanelPlayer",
+                    children: (0, GD.jsx)(eD.d, {
+                      playerSocialPreview: {
+                        ...DD.player,
+                        location: {
+                          status: "offline"
+                        }
+                      },
+                      showLocation: !1
+                    })
+                  }), void 0 !== JD && (0, GD.jsxs)("span", {
+                    className: "GameEventPanelGain",
+                    children: ["+", JD.amount.toLocaleString()]
+                  }, JD.key), (0, GD.jsx)("span", {
+                    className: "GameEventPanelScore",
+                    children: DD.value.toLocaleString()
+                  })]
+                }, DD.player.name)
+              }))
+            }), YD && (0, GD.jsxs)("div", {
+              className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
+              children: [(0, GD.jsxs)("span", {
+                className: "GameEventPanelRank",
+                children: ["#", YD.rank.toLocaleString()]
+              }), (0, GD.jsx)("span", {
+                className: "GameEventPanelPlayer",
+                children: nD("gameEvents:yourPlace")
+              }), (0, GD.jsx)("span", {
+                className: "GameEventPanelScore",
+                children: YD.value.toLocaleString()
+              })]
+            })]
+          }), SD]
+        })
       })
     }
 
-    function RO(OO, yO, EO) {
-      const kO = Object.keys(yO.achievements).filter((OO => (0, LO.jb)(yO.achievements[OO], EO))).map((EO => (0, dO.l)(OO, yO, EO))).filter((OO => null !== OO.unlockedAt)),
-        nO = Object.keys(yO.counters).map((OO => ({
-          counter: OO,
-          ids: (0, LO.P)(yO, OO)
-        })));
-      return (0, zO.f)(kO, nO)
+    function fD(DD) {
+      let {
+        event: JD,
+        progress: FD
+      } = DD;
+      const {
+        t: kD
+      } = (0, zD.I)(), sD = null !== FD && JD.prizeGoals.some(((DD, JD) => FD[JD] >= DD.target));
+      let UD = 1 === JD.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return sD && (UD = "gameEvents:prizeEarned"), (0, GD.jsxs)("div", {
+        className: "GameEventPanelGoals",
+        children: [(0, GD.jsx)("div", {
+          className: "GameEventPanelGoalsHeading",
+          children: kD(UD)
+        }), (0, GD.jsx)("div", {
+          className: "GameEventPanelGoalRow",
+          children: JD.prizeGoals.map(((DD, JD) => {
+            const sD = null === FD ? null : Math.min(FD[JD], DD.target);
+            return (0, GD.jsxs)(dD.Fragment, {
+              children: [JD > 0 && (0, GD.jsx)("div", {
+                className: "GameEventPanelGoalsOr",
+                children: kD("gameEvents:goalsOr")
+              }), (0, GD.jsxs)("div", {
+                className: xD()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: sD === DD.target
+                }),
+                children: [(0, GD.jsx)("span", {
+                  className: "GameEventPanelGoalLabel",
+                  children: kD(DD.labelKey)
+                }), (0, GD.jsxs)("div", {
+                  className: "GameEventPanelGoalBar",
+                  children: [(0, GD.jsx)("div", {
+                    className: "GameEventPanelGoalBarFill",
+                    style: {
+                      width: (null !== sD && void 0 !== sD ? sD : 0) / DD.target * 100 + "%"
+                    }
+                  }), null !== sD && (0, GD.jsxs)("span", {
+                    className: "GameEventPanelGoalCount",
+                    children: [sD.toLocaleString(), " / ", DD.target.toLocaleString()]
+                  })]
+                })]
+              })]
+            }, DD.board)
+          }))
+        })]
+      })
     }
-
-    function KO(OO, yO) {
-      const EO = [],
-        kO = [];
-      for (const LO of OO.shown.sets) {
-        const nO = RO(OO, LO, yO);
-        0 !== nO.length && ((0, zO.D)(LO, yO) ? EO.push(...nO) : kO.push({
-          set: LO,
-          badges: nO
-        }))
-      }
-      return EO.length > 0 ? [{
-        set: null,
-        badges: EO
-      }, ...kO] : kO
-    }
-
-    function cO(OO) {
-      const [yO, EO] = (0, kO.useState)(Date.now);
-      let zO = Number.POSITIVE_INFINITY;
-      for (const kO of OO)
-        for (const OO of Object.values(kO.achievements)) {
-          const EO = (0, LO.jb)(OO, yO) ? null : VO(OO);
-          zO = Math.min(zO, null !== EO && void 0 !== EO ? EO : Number.POSITIVE_INFINITY)
-        }
-      return (0, kO.useEffect)((() => {
-        if (zO === Number.POSITIVE_INFINITY) return;
-        const OO = setTimeout((() => {
-          EO(Date.now())
-        }), Math.min(BO, zO - yO));
-        return () => {
-          clearTimeout(OO)
-        }
-      }), [yO, zO]), yO
-    }
-  },
-  43291: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => gO,
-      e: () => fO,
-      h: () => DO,
-      l: () => tO,
-      n: () => bO,
-      o: () => RO,
-      q: () => wO,
-      t: () => FO,
-      w: () => KO,
-      y: () => ZO
-    });
-    var kO = EO(118),
-      LO = EO(4230),
-      zO = EO(4226),
-      nO = EO(40942),
-      dO = EO(43252),
-      BO = EO(40977),
-      HO = EO(4213);
-    const QO = new Map;
-
-    function hO(OO) {
-      let yO = QO.get(OO);
-      if (!yO) {
-        yO = new Map;
-        for (const EO of (0, LO.bb)(OO)) EO.ids.forEach(((OO, kO) => {
-          yO.set(OO, {
-            index: kO + 1,
-            count: EO.ids.length
-          })
-        }));
-        QO.set(OO, yO)
-      }
-      return yO
-    }
-
-    function VO(OO, yO) {
-      var EO;
-      const kO = null === (EO = yO.progress) || void 0 === EO ? void 0 : EO.counter;
-      return OO.scope === LO.ib && void 0 !== kO && LO.D.includes(kO)
-    }
-
-    function tO(OO, yO, EO) {
-      var dO, BO, HO, QO;
-      const tO = yO.achievements[EO],
-        gO = (0, zO.c)(yO.scope, EO),
-        wO = Object.hasOwn(OO.unlocks, gO) ? OO.unlocks[gO] : null,
-        bO = null !== wO && !Object.hasOwn(OO.claims, gO),
-        DO = null !== (dO = null === (BO = tO.progress) || void 0 === BO ? void 0 : BO.target) && void 0 !== dO ? dO : 0,
-        UO = tO.progress && (0, zO.c)(yO.scope, tO.progress.counter),
-        RO = UO && Object.hasOwn(OO.counters, UO) ? OO.counters[UO] : 0,
-        KO = void 0 !== OO.otherPlayer,
-        cO = !KO && null === wO && void 0 !== tO.progress && DO > 1;
-      return {
-        key: gO,
-        scope: yO.scope,
-        id: EO,
-        definition: tO,
-        difficulty: (0, LO.N)(tO),
-        xp: (0, LO.eb)(tO),
-        unlockedAt: wO,
-        undated: KO && null !== wO,
-        toClaim: bO,
-        claimableHere: bO && nO.f.isClaimableIn(gO, OO.rewardScopes),
-        reward: nO.f.getReward(gO),
-        progress: cO ? {
-          value: Math.min(RO, DO),
-          target: DO
-        } : null,
-        tier: null !== (HO = hO(yO).get(EO)) && void 0 !== HO ? HO : null,
-        hidden: null === wO && !0 === tO.secret,
-        meta: VO(yO, tO),
-        progressLimit: (0, LO.R)(yO, tO),
-        companion: null === wO ? null : null !== (QO = (0, kO.e)(OO.companions, gO)) && void 0 !== QO ? QO : null,
-        countsIn: (0, LO.J)(yO, EO),
-        countsInMaxPerMinute: (0, LO.V)(yO, tO)
-      }
-    }
-
-    function gO(OO, yO, EO) {
-      var LO, zO;
-      const HO = (0, kO.k)();
-      for (const kO of yO.achUnlocked) HO[kO] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: EO,
-        shown: (0, dO.c)(nO.f, EO).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: HO,
-        claims: HO,
-        counters: (0, kO.k)(),
-        xp: null !== (LO = OO.achXp) && void 0 !== LO ? LO : 0,
-        level: (0, BO.j)(null !== (zO = OO.achXp) && void 0 !== zO ? zO : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: OO.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, kO.k)(),
-        otherPlayer: {
-          secrets: yO.achSecrets
-        }
-      }
-    }
-
-    function wO(OO, yO) {
-      var EO, LO, zO;
-      return null !== (EO = (0, kO.e)(null !== (LO = null === (zO = OO.otherPlayer) || void 0 === zO ? void 0 : zO.secrets) && void 0 !== LO ? LO : {}, yO)) && void 0 !== EO ? EO : 0
-    }
-
-    function bO(OO) {
-      const yO = new Map;
-      for (const {
-          definition: kO
-        }
-        of OO) {
-        var EO;
-        if (kO.hint) yO.set(kO.hint, (null !== (EO = yO.get(kO.hint)) && void 0 !== EO ? EO : 0) + 1)
-      }
-      return [...yO]
-    }
-
-    function DO(OO, yO) {
-      const EO = (0, zO.e)(yO),
-        kO = EO && OO.shown.getAchievementSet(EO.scope);
-      return kO && Object.hasOwn(kO.achievements, EO.name) ? tO(OO, kO, EO.name) : null
-    }
-
-    function UO(OO, yO) {
-      return (0, HO.g)(yO) || Object.hasOwn(OO.unlocks, yO)
-    }
-
-    function RO(OO, yO) {
-      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(yO.achievements).map((EO => tO(OO, yO, EO))).filter((yO => UO(OO, yO.key) && (!(0, LO.jb)(yO.definition, EO) || null !== yO.unlockedAt)))
-    }
-
-    function KO(OO, yO) {
-      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        kO = 0,
-        nO = 0,
-        dO = 0;
-      const BO = [];
-      for (const HO of (0, LO.gb)(yO, EO)) {
-        const EO = (0, zO.c)(yO.scope, HO);
-        if (!UO(OO, EO)) continue;
-        BO.push(HO);
-        const QO = (0, LO.eb)(yO.achievements[HO]);
-        dO += QO, Object.hasOwn(OO.unlocks, EO) && (kO++, nO += Object.hasOwn(OO.claims, EO) ? QO : 0)
-      }
-      return kO = Math.min(BO.length, kO + wO(OO, yO.scope)), {
-        scope: yO.scope,
-        unlocked: kO,
-        total: BO.length,
-        toClaim: OO.unclaimed.filter((OO => {
-          const EO = (0, zO.e)(OO);
-          return (null === EO || void 0 === EO ? void 0 : EO.scope) === yO.scope && BO.includes(EO.name)
-        })).length,
-        earnedXp: nO,
-        totalXp: dO,
-        fraction: 0 === BO.length ? 0 : kO / BO.length,
-        mastered: BO.length > 0 && kO === BO.length
-      }
-    }
-
-    function cO(OO) {
-      return null === OO.progress ? 0 : OO.progress.value / OO.progress.target
-    }
-
-    function FO(OO) {
-      return null === OO.unlockedAt && !OO.hidden && !(0, LO.jb)(OO.definition) && null !== OO.progress && OO.progress.value > 0
-    }
-
-    function fO(OO, yO) {
-      return cO(yO) - cO(OO) || OO.xp - yO.xp
-    }
-    const GO = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
-
-    function ZO(OO) {
-      let yO = OO,
-        EO = "";
-      for (const [kO, LO] of GO)
-        for (; yO >= kO;) EO += LO, yO -= kO;
-      return EO
-    }
-  },
-  41531: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => LO,
-      c: () => kO,
-      g: () => dO
-    });
-    const kO = "Plugin|Achievements",
-      LO = 8,
-      zO = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function nO(OO) {
-      return "object" === typeof OO && null !== OO && !Array.isArray(OO)
-    }
-
-    function dO(OO) {
-      return nO(OO) && zO.includes(OO.achKind) ? OO : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  43346: () => {}
+  }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

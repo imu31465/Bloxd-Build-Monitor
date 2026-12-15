@@ -1,22 +1,22 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  65288: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => kO
+  66419: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => kD
     });
-    const kO = function(OO, yO, EO) {
-      let kO;
+    const kD = function(DD, JD, FD) {
+      let kD;
       return {
-        onCreate: OO => {
-          kO = OO
+        onCreate: DD => {
+          kD = DD
         },
-        onPlayerAltAction: (OO, yO, EO, LO, zO, nO) => {
-          nO && "Mesh" === kO.getEntityType(nO) && ("Permanent Upgrades" === kO.getEntityName(nO) ? kO.openShop(OO, !1, "Upgrades") : "Items" === kO.getEntityName(nO) ? kO.openShop(OO, !1, "Items") : "Prestige" === kO.getEntityName(nO) && kO.openShop(OO, !1, "Prestige"))
+        onPlayerAltAction: (DD, JD, FD, sD, UD, xD) => {
+          xD && "Mesh" === kD.getEntityType(xD) && ("Permanent Upgrades" === kD.getEntityName(xD) ? kD.openShop(DD, !1, "Upgrades") : "Items" === kD.getEntityName(xD) ? kD.openShop(DD, !1, "Items") : "Prestige" === kD.getEntityName(xD) && kD.openShop(DD, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

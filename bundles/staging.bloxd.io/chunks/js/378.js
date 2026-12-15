@@ -1,77 +1,176 @@
 export const id = 378;
 export const ids = [378];
 export const modules = {
-  55208: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => nO
+  56056: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      _HDRTextureLoader: () => zD
     });
-    var kO = EO(42085);
-    const LO = "clipPlaneFragment",
-      zO = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+    var kD = FD(43276);
+    class sD {
+      static ConvertPanoramaToCubemap(DD, JD, FD, kD) {
+        let sD, UD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          xD = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!DD) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (DD.length != JD * FD * 3) {
+          if (DD.length != JD * FD * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          sD = 4
+        } else sD = 3;
+        return {
+          front: this.CreateCubemapTexture(kD, this.FACE_FRONT, DD, JD, FD, UD, xD, sD),
+          back: this.CreateCubemapTexture(kD, this.FACE_BACK, DD, JD, FD, UD, xD, sD),
+          left: this.CreateCubemapTexture(kD, this.FACE_LEFT, DD, JD, FD, UD, xD, sD),
+          right: this.CreateCubemapTexture(kD, this.FACE_RIGHT, DD, JD, FD, UD, xD, sD),
+          up: this.CreateCubemapTexture(kD, this.FACE_UP, DD, JD, FD, UD, xD, sD),
+          down: this.CreateCubemapTexture(kD, this.FACE_DOWN, DD, JD, FD, UD, xD, sD),
+          size: kD,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(DD, JD, FD, kD, sD, UD, xD, dD) {
+        const uD = new ArrayBuffer(DD * DD * 4 * 3),
+          pD = new Float32Array(uD),
+          zD = UD ? Math.max(1, Math.round(kD / 4 / DD)) : 1,
+          jD = 1 / zD,
+          tD = jD * jD,
+          eD = JD[1].subtract(JD[0]).scale(jD / DD),
+          yD = JD[3].subtract(JD[2]).scale(jD / DD),
+          hD = 1 / DD;
+        let rD = 0;
+        for (let GD = 0; GD < DD; GD++)
+          for (let UD = 0; UD < zD; UD++) {
+            let UD = JD[0],
+              uD = JD[2];
+            for (let JD = 0; JD < DD; JD++)
+              for (let jD = 0; jD < zD; jD++) {
+                const zD = uD.subtract(UD).scale(rD).add(UD);
+                zD.normalize();
+                const jD = this.CalcProjectionSpherical(zD, FD, kD, sD, dD, xD);
+                pD[GD * DD * 3 + 3 * JD + 0] += jD.r * tD, pD[GD * DD * 3 + 3 * JD + 1] += jD.g * tD, pD[GD * DD * 3 + 3 * JD + 2] += jD.b * tD, UD = UD.add(eD), uD = uD.add(yD)
+              }
+            rD += hD * jD
+          }
+        return pD
+      }
+      static CalcProjectionSpherical(DD, JD, FD, kD, sD, UD) {
+        let xD = Math.atan2(DD.z, DD.x);
+        const dD = Math.acos(DD.y);
+        for (; xD < -Math.PI;) xD += 2 * Math.PI;
+        for (; xD > Math.PI;) xD -= 2 * Math.PI;
+        let uD = xD / Math.PI;
+        const pD = dD / Math.PI;
+        uD = .5 * uD + .5;
+        let zD = Math.round(uD * FD);
+        zD < 0 ? zD = 0 : zD >= FD && (zD = FD - 1);
+        let jD = Math.round(pD * kD);
+        jD < 0 ? jD = 0 : jD >= kD && (jD = kD - 1);
+        const tD = UD ? kD - jD - 1 : jD;
+        return {
+          r: JD[tD * FD * sD + zD * sD + 0],
+          g: JD[tD * FD * sD + zD * sD + 1],
+          b: JD[tD * FD * sD + zD * sD + 2]
+        }
+      }
     }
-  },
-  55197: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "clipPlaneFragmentDeclaration",
-      zO = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+
+    function UD(DD, JD, FD, kD, sD, UD) {
+      sD > 0 ? (sD = function(DD, JD) {
+        return JD > 1023 ? DD * Math.pow(2, 1023) * Math.pow(2, JD - 1023) : JD < -1074 ? DD * Math.pow(2, -1074) * Math.pow(2, JD + 1074) : DD * Math.pow(2, JD)
+      }(1, sD - 136), DD[UD + 0] = JD * sD, DD[UD + 1] = FD * sD, DD[UD + 2] = kD * sD) : (DD[UD + 0] = 0, DD[UD + 1] = 0, DD[UD + 2] = 0)
     }
-  },
-  55221: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "fogFragment",
-      zO = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+
+    function xD(DD, JD) {
+      let FD, kD = "";
+      for (let sD = JD; sD < DD.length - JD && (FD = String.fromCharCode(DD[sD]), "\n" != FD); sD++) kD += FD;
+      return kD
     }
-  },
-  55199: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => nO
-    });
-    var kO = EO(42085);
-    const LO = "fogFragmentDeclaration",
-      zO = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    kO.e.IncludesShadersStore[LO] || (kO.e.IncludesShadersStore[LO] = zO);
-    const nO = {
-      name: LO,
-      shader: zO
+
+    function dD(DD) {
+      let JD = xD(DD, 0);
+      if ("#" != JD[0] || "?" != JD[1]) throw "Bad HDR Format.";
+      let FD = !1,
+        kD = !1,
+        sD = 0;
+      do {
+        sD += JD.length + 1, JD = xD(DD, sD), "FORMAT=32-bit_rle_rgbe" == JD ? kD = !0 : 0 == JD.length && (FD = !0)
+      } while (!FD);
+      if (!kD) throw "HDR Bad header format, unsupported FORMAT";
+      sD += JD.length + 1, JD = xD(DD, sD);
+      const UD = /^-Y (.*) \+X (.*)$/g.exec(JD);
+      if (!UD || UD.length < 3) throw "HDR Bad header format, no size";
+      const dD = parseInt(UD[2]),
+        uD = parseInt(UD[1]);
+      if (dD < 8 || dD > 32767) throw "HDR Bad header format, unsupported size";
+      return sD += JD.length + 1, {
+        height: uD,
+        width: dD,
+        dataPosition: sD
+      }
     }
-  },
-  55408: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      colorPixelShader: () => hO
-    });
-    var kO = EO(42085),
-      LO = EO(55197),
-      zO = EO(55199),
-      nO = EO(55208),
-      dO = EO(55221);
-    const BO = "colorPixelShader",
-      HO = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vec4 vColor;\n#else\nuniform vec4 color;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\ngl_FragColor=vColor;\n#else\ngl_FragColor=color;\n#endif\n#include<fogFragment>(color,gl_FragColor)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
-    kO.e.ShadersStore[BO] || (kO.e.ShadersStore[BO] = HO);
-    const QO = [LO.e, zO.c, nO.d, dO.d];
-    for (const VO of QO) kO.e.IncludesShadersStore[VO.name] || (kO.e.IncludesShadersStore[VO.name] = VO.shader);
-    const hO = {
-      name: BO,
-      shader: HO
+
+    function uD(DD, JD) {
+      return function(DD, JD) {
+        let FD = JD.height;
+        const kD = JD.width;
+        let sD, xD, dD, uD, zD, jD, tD, eD, yD = JD.dataPosition;
+        const hD = new ArrayBuffer(4 * kD),
+          rD = new Uint8Array(hD),
+          GD = new ArrayBuffer(JD.width * JD.height * 4 * 3),
+          BD = new Float32Array(GD);
+        for (; FD > 0;) {
+          if (sD = DD[yD++], xD = DD[yD++], dD = DD[yD++], uD = DD[yD++], 2 != sD || 2 != xD || 128 & dD || JD.width < 8 || JD.width > 32767) return pD(DD, JD);
+          if ((dD << 8 | uD) != kD) throw "HDR Bad header format, wrong scan line width";
+          for (jD = 0, eD = 0; eD < 4; eD++)
+            for (tD = (eD + 1) * kD; jD < tD;)
+              if (sD = DD[yD++], xD = DD[yD++], sD > 128) {
+                if (zD = sD - 128, 0 == zD || zD > tD - jD) throw "HDR Bad Format, bad scanline data (run)";
+                for (; zD-- > 0;) rD[jD++] = xD
+              } else {
+                if (zD = sD, 0 == zD || zD > tD - jD) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (rD[jD++] = xD, --zD > 0)
+                  for (let JD = 0; JD < zD; JD++) rD[jD++] = DD[yD++]
+              } for (eD = 0; eD < kD; eD++) sD = rD[eD], xD = rD[eD + kD], dD = rD[eD + 2 * kD], uD = rD[eD + 3 * kD], UD(BD, sD, xD, dD, uD, (JD.height - FD) * kD * 3 + 3 * eD);
+          FD--
+        }
+        return BD
+      }(DD, JD)
+    }
+
+    function pD(DD, JD) {
+      let FD = JD.height;
+      const kD = JD.width;
+      let sD, xD, dD, uD, pD, zD = JD.dataPosition;
+      const jD = new ArrayBuffer(JD.width * JD.height * 4 * 3),
+        tD = new Float32Array(jD);
+      for (; FD > 0;) {
+        for (pD = 0; pD < JD.width; pD++) sD = DD[zD++], xD = DD[zD++], dD = DD[zD++], uD = DD[zD++], UD(tD, sD, xD, dD, uD, (JD.height - FD) * kD * 3 + 3 * pD);
+        FD--
+      }
+      return tD
+    }
+    sD.FACE_LEFT = [new kD.l(-1, -1, -1), new kD.l(1, -1, -1), new kD.l(-1, 1, -1), new kD.l(1, 1, -1)], sD.FACE_RIGHT = [new kD.l(1, -1, 1), new kD.l(-1, -1, 1), new kD.l(1, 1, 1), new kD.l(-1, 1, 1)], sD.FACE_FRONT = [new kD.l(1, -1, -1), new kD.l(1, -1, 1), new kD.l(1, 1, -1), new kD.l(1, 1, 1)], sD.FACE_BACK = [new kD.l(-1, -1, 1), new kD.l(-1, -1, -1), new kD.l(-1, 1, 1), new kD.l(-1, 1, -1)], sD.FACE_DOWN = [new kD.l(1, 1, -1), new kD.l(1, 1, 1), new kD.l(-1, 1, -1), new kD.l(-1, 1, 1)], sD.FACE_UP = [new kD.l(-1, -1, -1), new kD.l(-1, -1, 1), new kD.l(1, -1, -1), new kD.l(1, -1, 1)];
+    class zD {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".hdr not supported in Cube."
+      }
+      loadData(DD, JD, FD) {
+        const kD = new Uint8Array(DD.buffer, DD.byteOffset, DD.byteLength),
+          sD = dD(kD),
+          UD = uD(kD, sD),
+          xD = sD.width * sD.height,
+          pD = new Float32Array(4 * xD);
+        for (let dD = 0; dD < xD; dD += 1) pD[4 * dD] = UD[3 * dD], pD[4 * dD + 1] = UD[3 * dD + 1], pD[4 * dD + 2] = UD[3 * dD + 2], pD[4 * dD + 3] = 1;
+        FD(sD.width, sD.height, JD.generateMipMaps, !1, (() => {
+          const DD = JD.vG();
+          JD.type = 1, JD.format = 5, JD._gammaSpace = !1, DD._uploadDataToTextureDirectly(JD, pD)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

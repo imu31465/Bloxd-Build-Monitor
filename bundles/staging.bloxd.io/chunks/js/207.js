@@ -1,1882 +1,1284 @@
 export const id = 207;
 export const ids = [207];
 export const modules = {
-  41431: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => nO
+  12018: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => GD,
+      f: () => hD,
+      g: () => rD,
+      i: () => yD,
+      k: () => eD,
+      o: () => tD
     });
-    var kO = EO(11602),
-      LO = EO(2498),
-      zO = EO(1759);
+    FD(66);
+    var kD = FD(1319),
+      sD = FD.n(kD),
+      UD = FD(757),
+      xD = FD(2432),
+      dD = FD(1447),
+      uD = FD(4801),
+      pD = FD(12024),
+      zD = FD(1349);
 
-    function nO(OO) {
-      (0, LO.c)("shotDamageToShow", OO);
-      const yO = (0, kO.g)(OO);
-      (0, zO.g)("yourAttackHit", yO), (0, zO.g)("localGunHitmarker", OO), (0, zO.g)("damagedByOtherPlayer", yO)
+    function jD(DD) {
+      return (0, pD.v)(DD, UD.n, pD.f, pD.i, pD.l)
     }
-  },
-  41371: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => BO
-    });
-    var kO = EO(109),
-      LO = EO(21),
-      zO = EO(2498),
-      nO = EO(1603),
-      dO = EO(1829);
 
-    function BO() {
-      const OO = (0, dO.useNavigatePreserveSearch)(),
-        {
-          gameNameWithVariation: yO,
-          review: EO
-        } = (0, zO.k)("connectedGame");
-      return () => {
-        EO ? (0, dO.navigateToHomePage)() : (0, nO.hb)((() => {
-          (0, LO.n)("inGameReplay"), OO((0, kO.b)(yO))
-        }), "video_start")
+    function tD(DD) {
+      const JD = [];
+      for (let kD = 0; kD < UD.n; kD++) {
+        var FD;
+        JD.push(null !== (FD = DD[kD]) && void 0 !== FD ? FD : null)
       }
-    }
-  },
-  43530: (OO, yO, EO) => {
-    function kO(OO) {
-      return "CubeBlock" === OO || "SlabBlock" === OO || "StairsBlock" === OO
+      return JD
     }
 
-    function LO(OO) {
-      return kO(OO) || "TwoDBlock" === OO
-    }
-    EO.d(yO, {
-      c: () => kO,
-      e: () => LO
-    })
-  },
-  11756: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => BO
-    });
-    var kO = EO(21),
-      LO = EO(2772),
-      zO = EO(1631),
-      nO = EO(1693),
-      dO = EO(6191);
-    const BO = async () => {
-      if ((0, nO.k)()) {
-        if (!0 !== await zO.NotificationProvider.showPromptPopup({
-            title: "controller:menusLeaveGameTitle",
-            confirmText: "controller:menusLeaveGameLeave",
-            cancelText: "controller:menusLeaveGameStay",
-            destructive: !0
-          }).getResult() || "inGame" !== kO.e.get("gameState")) return
-      }
-      const OO = await (0, dO.e)();
-      "stay" !== OO && "inGame" === kO.e.get("gameState") && ("save" === OO && (0, dO.m)(), (0, LO.c)())
-    }
-  },
-  65188: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => OE
-    });
-    var kO = EO(58);
-    const LO = "bedwarsLobby";
-    var zO = EO(4114),
-      nO = EO(65196),
-      dO = EO(1230),
-      BO = EO.n(dO),
-      HO = EO(399),
-      QO = EO(393),
-      hO = EO(681),
-      VO = EO(1235),
-      tO = EO(11756),
-      gO = EO(2498),
-      wO = EO(1674),
-      bO = EO(2391),
-      DO = EO(1768),
-      UO = EO(1358),
-      RO = EO(65209),
-      KO = EO(65211),
-      cO = EO(2574),
-      FO = EO(41397),
-      fO = EO(65219),
-      GO = EO(38137),
-      ZO = EO(1265);
-    const vO = "bedwarsOverlays:",
-      JO = {
-        void: `${vO}diedVoid`,
-        fall: `${vO}diedFall`,
-        mob: `${vO}diedMob`,
-        other: "respawnPage:youDied"
-      };
-
-    function pO(OO, yO) {
-      return OO(JO["player" === yO ? "other" : yO])
+    function eD(DD) {
+      return DD.findIndex((DD => null !== DD))
     }
 
-    function mO(OO, yO) {
-      const [, EO, kO, LO, zO] = yO;
-      return "spectated" === EO ? "" === LO ? OO(`${vO}matchOver`) : OO(`${vO}teamWins`, {
-        team: (0, GO.n)(OO, LO)
-      }) : "win" === EO ? OO(`${vO}victory`) : 0 === kO || zO.length <= 2 ? OO(`${vO}defeat`) : OO(`${vO}placeTitle`, {
-        place: String(kO)
-      })
-    }
-
-    function jO(OO) {
-      var yO;
-      const EO = null === (yO = (0, fO.h)(OO, "hud").wire) || void 0 === yO ? void 0 : yO[0],
-        {
-          wire: kO,
-          lobbyAt: LO
-        } = (0, fO.h)(OO, "roundEnd"),
-        zO = (0, FO.j)(LO) > 0;
-      return "ended" === EO && "roundEnd" === kO[0] && "spectated" !== kO[1] && zO ? kO : null
-    }
-
-    function sO(OO) {
+    function yD(DD) {
       let {
-        result: yO
-      } = OO;
-      const {
-        t: EO
-      } = (0, UO.B)(), kO = yO[3];
-      return (0, ZO.jsxs)("div", {
-        className: BO()("BedwarsResultHeading", {
-          Won: "win" === yO[1]
-        }),
-        children: [(0, ZO.jsx)("div", {
-          className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: mO(EO, yO)
-        }), "" !== kO && (0, ZO.jsx)("div", {
-          className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, GO.p)(kO),
-          children: EO(`${vO}teamWins`, {
-            team: (0, GO.n)(EO, kO)
-          })
-        })]
+        closed: JD,
+        closedDrawing: FD,
+        closedHighlight: kD,
+        pad: UD = !1
+      } = DD;
+      return sD()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+        EmoteWheelOverlayPad: UD,
+        EmoteWheelOverlayClosed: JD,
+        EmoteWheelOverlayClosedDrawing: JD && FD,
+        EmoteWheelOverlayClosedHighlight: JD && kD
       })
     }
 
-    function oO(OO) {
-      let {
-        team: yO,
-        gone: EO = !1
-      } = OO;
-      return (0, ZO.jsx)("span", {
-        className: BO()("BedwarsBedIcon", {
-          Gone: EO
-        }),
-        children: (0, ZO.jsx)(cO.c, {
-          itemName: (0, GO.h)(yO),
-          amount: 0
-        })
-      })
-    }
-
-    function iO(OO) {
-      var yO;
-      let {
-        store: EO,
-        titleKey: kO
-      } = OO;
-      const {
-        t: LO
-      } = (0, UO.B)(), nO = (0, fO.h)(EO, "leaderboard"), dO = (0, fO.h)(EO, "spectators"), QO = (0, KO.m)(), [, hO = "", gO = "", bO = "", , cO = []] = null !== (yO = (0, fO.h)(EO, "hud").wire) && void 0 !== yO ? yO : [], FO = cO.filter((OO => OO[3] > 0)), JO = (0, GO.I)(FO, bO);
-      return (0, ZO.jsx)(RO.j, {
-        titleId: "bedwarsBoardTitle",
-        title: LO(`${vO}${kO}`),
-        className: BO()("BedwarsBoard", {
-          BedwarsBoardCols3: TO(cO.length)
-        }),
-        leading: (0, ZO.jsxs)(DO.N, {
-          className: "BedwarsBoardLeave",
-          onClick: () => {
-            (0, tO.e)()
-          },
-          children: [(0, ZO.jsx)(wO.c, {
-            name: "arrow-left"
-          }), " ", LO(`${vO}leave`)]
-        }),
-        meta: (0, ZO.jsxs)(ZO.Fragment, {
-          children: [hO && (0, ZO.jsx)("span", {
-            children: hO
-          }), gO && (0, ZO.jsx)("span", {
-            className: "BedwarsBoardMutation",
-            children: gO
-          })]
-        }),
-        footer: (0, ZO.jsxs)(ZO.Fragment, {
-          children: [(0, ZO.jsx)("span", {
-            className: "BedwarsBoardWatching",
-            children: dO.length > 0 && (0, ZO.jsxs)(ZO.Fragment, {
-              children: [(0, ZO.jsx)(wO.c, {
-                name: "eye"
-              }), " ", LO(`${vO}watching`, {
-                count: dO.length
-              }), " ", (0, ZO.jsx)("span", {
-                className: "BedwarsBoardWatchingNames",
-                children: dO.map(QO).join(", ")
-              })]
-            })
-          }), (0, ZO.jsx)(DO.d, {
-            onClick: () => {
-              (0, zO.k)(), VO.c.openPage(HO.m.LOBBY_LEADERBOARD)
-            },
-            children: LO(`${vO}lobbyAndPlayers`)
-          })]
-        }),
-        children: JO.map((OO => (0, ZO.jsx)(lO, {
-          team: OO,
-          mine: OO[0] === bO,
-          rows: nO.filter((yO => yO[2] === OO[0]))
-        }, OO[0])))
-      })
-    }
-
-    function lO(OO) {
-      let {
-        team: [yO, EO, kO, , LO],
-        mine: zO,
-        rows: nO
-      } = OO;
-      const {
-        t: dO
-      } = (0, UO.B)(), HO = (0, KO.m)(), QO = (0, KO.j)(), hO = (0, gO.k)("lobbyLeaderboardRows"), VO = (0, gO.k)("players"), tO = [{
-        key: "name",
-        header: (0, ZO.jsxs)("span", {
-          className: "MatchBoardTeam",
-          children: [(0, ZO.jsxs)("span", {
-            className: "BedwarsBoardTeamName",
-            children: [(0, ZO.jsx)(oO, {
-              team: yO,
-              gone: "gone" === EO
-            }), (0, GO.n)(dO, yO), zO && (0, ZO.jsxs)("span", {
-              className: "MatchBoardYou",
-              children: [" \xb7 ", dO(`${vO}you`)]
-            })]
-          }), (0, ZO.jsxs)("span", {
-            className: "BedwarsBoardBed",
-            children: ["gone" !== EO && (0, ZO.jsxs)(ZO.Fragment, {
-              children: [(0, ZO.jsx)(wO.c, {
-                name: "check"
-              }), " ", dO(`${vO}bed`)]
-            }), "gone" === EO && !LO && dO(`${vO}alive`, {
-              players: String(kO)
-            }), "gone" === EO && LO && dO(`${vO}out`)]
-          })]
-        })
-      }, {
-        key: "kills",
-        header: (0, ZO.jsx)("abbr", {
-          title: dO(`${vO}kills`),
-          children: dO(`${vO}killsShort`)
-        })
-      }, {
-        key: "finalKills",
-        header: (0, ZO.jsx)("abbr", {
-          title: dO(`${vO}finalKills`),
-          children: dO(`${vO}finalKillsShort`)
-        })
-      }, {
-        key: "beds",
-        header: (0, ZO.jsx)("abbr", {
-          title: dO(`${vO}bedsBroken`),
-          children: dO(`${vO}bedsShort`)
-        })
-      }];
-      return (0, ZO.jsx)(RO.f, {
-        card: !0,
-        className: BO()("BedwarsBoardCard", {
-          Mine: zO
-        }),
-        columns: tO,
-        teamStyle: (0, GO.p)(yO),
-        rows: nO,
-        getRowKey: OO => OO[0],
-        renderRow: OO => {
-          let [yO, EO, , kO, LO, zO, nO] = OO;
-          return (0, ZO.jsx)(RO.c, {
-            playerId: yO,
-            name: uO(VO.byId[yO], HO(EO)),
-            mine: yO === QO,
-            dead: "alive" !== nO,
-            note: qO(hO[yO]),
-            values: [kO, LO, zO]
-          })
-        }
-      })
-    }
-
-    function TO(OO) {
-      return 3 === OO || 5 === OO || 6 === OO
-    }
-
-    function uO(OO, yO) {
-      var EO;
-      if ((null === OO || void 0 === OO ? void 0 : OO.name) !== yO) return yO;
-      const kO = null === (EO = OO.cosmetics) || void 0 === EO ? void 0 : EO.nameColour;
-      return (0, ZO.jsx)(bO.b, {
-        text: (0, QO.r)(OO.ranks, yO, kO === hO.e ? void 0 : kO)
-      })
-    }
-
-    function qO(OO) {
-      var yO, EO;
-      const kO = null === OO || void 0 === OO || null === (yO = OO.values) || void 0 === yO ? void 0 : yO.rank,
-        LO = null === OO || void 0 === OO || null === (EO = OO.values) || void 0 === EO ? void 0 : EO.mmrDisplay;
-      return void 0 === kO || void 0 === LO ? null : (0, ZO.jsxs)(ZO.Fragment, {
-        children: [(0, ZO.jsx)(bO.b, {
-          text: kO
-        }), " \xb7 ", (0, ZO.jsx)(bO.b, {
-          text: LO
-        })]
-      })
-    }
-    var xO = EO(65224);
-    const NO = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
-
-    function IO(OO) {
-      return `bedwars:${OO}`
-    }
-    class YO extends fO.d {
-      constructor() {
-        super(IO, {
-          hud: {
-            wire: null,
-            scheduleAt: [],
-            shrinkAt: 0,
-            matchEventAt: 0
-          },
-          lobby: {
-            wire: ["none"],
-            startsAt: 0
-          },
-          roundEnd: {
-            wire: ["none"],
-            lobbyAt: 0
-          },
-          leaderboard: [],
-          spectators: [],
-          finalKills: [],
-          bedDestroyed: null,
-          teamEliminated: null,
-          eliminations: [],
-          upgrade: null,
-          alarm: null,
-          death: null
-        })
-      }
-      Th(OO, yO) {
-        switch (OO) {
-          case "bedwarsHud":
-            return this.receiveHud(yO), !0;
-          case LO: {
-            const OO = yO;
-            return this.set("lobby", {
-              wire: OO,
-              startsAt: "lobby" === OO[0] ? (0, xO.d)(OO[2], this.get("lobby").startsAt) : 0
-            }), !0
-          }
-          case "bedwarsRoundEnd": {
-            const OO = yO;
-            return this.set("roundEnd", {
-              wire: OO,
-              lobbyAt: "roundEnd" === OO[0] ? performance.now() + OO[9] : 0
-            }), !0
-          }
-          case "bedwarsLeaderboard": {
-            const [OO, EO] = yO;
-            return this.set("leaderboard", OO), this.set("spectators", EO), !0
-          }
-          case "bedwarsEvent":
-            return this.receiveEvent(yO), !0;
-          default:
-            return !1
-        }
-      }
-      receiveHud(OO) {
-        var yO, EO;
-        const kO = this.get("hud"),
-          LO = (null === (yO = kO.wire) || void 0 === yO ? void 0 : yO[0]) === OO[0];
-        if (kO.wire && !LO && "lobby" === OO[0]) {
-          for (const OO of NO) this.set(OO, null);
-          this.set("eliminations", [])
-        }
-        const zO = new Map(LO && kO.wire ? kO.wire[6].map(((OO, yO) => {
-            let [EO] = OO;
-            return [EO, kO.scheduleAt[yO]]
-          })) : []),
-          [nO, dO] = OO[7],
-          BO = OO[8],
-          HO = LO ? null === (EO = kO.wire) || void 0 === EO ? void 0 : EO[8] : null,
-          QO = null !== BO && (null === HO || void 0 === HO ? void 0 : HO[0]) === BO[0] && HO[1] === BO[1];
-        this.set("hud", {
-          wire: OO,
-          scheduleAt: OO[6].map((OO => {
-            var yO;
-            let [EO, kO] = OO;
-            return (0, xO.d)(kO, null !== (yO = zO.get(EO)) && void 0 !== yO ? yO : 0)
-          })),
-          shrinkAt: "scheduled" === nO ? (0, xO.d)(dO, kO.shrinkAt) : 0,
-          matchEventAt: null === BO ? 0 : (0, xO.d)(BO[2], QO ? kO.matchEventAt : 0)
-        })
-      }
-      receiveEvent(OO) {
-        switch (OO[0]) {
-          case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(OO)]);
-            break;
-          case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(OO));
-            break;
-          case "teamEliminated": {
-            const yO = this.entry(OO);
-            this.set("teamEliminated", yO), this.set("eliminations", [...this.get("eliminations"), yO]);
-            break
-          }
-          case "upgrade":
-            this.set("upgrade", this.entry(OO));
-            break;
-          case "alarm":
-            this.set("alarm", this.entry(OO));
-            break;
-          case "death":
-            this.set("death", this.entry(OO))
-        }
-      }
-    }
-    var XO = EO(65227),
-      aO = EO(65234),
-      CO = EO(65242);
-
-    function PO(OO) {
-      let {
-        store: yO,
-        votes: EO,
-        mode: kO
-      } = OO;
-      const LO = (0, fO.h)(yO, "lobby");
-      if ("lobby" !== LO.wire[0]) return null;
-      const zO = LO.wire;
-      return (0, ZO.jsx)(XO.b, {
-        status: (0, ZO.jsx)(rO, {
-          wire: zO,
-          startsAt: LO.startsAt
-        }),
-        cards: zO[7].length > 0 && (0, ZO.jsx)(CO.e, {
-          maps: zO[7],
-          myVoteWeight: zO[8],
-          mapAdd: zO[9],
-          votes: EO,
-          imageDir: kO.mapImageDir,
-          className: "BedwarsVoteStrip",
-          mutationLabel: OO => "" === OO ? null : OO
-        })
-      })
-    }
-    const rO = (0, kO.memo)((function(OO) {
-      let {
-        wire: yO,
-        startsAt: EO
-      } = OO;
-      const [, kO, , LO, zO, nO, dO] = yO, {
-        t: BO
-      } = (0, UO.B)();
-      return (0, ZO.jsxs)(aO.j, {
-        waiting: "waiting" === kO,
-        startsAt: EO,
-        children: [nO.length > 0 && (0, ZO.jsxs)("span", {
-          className: "BedwarsLobbyTeams",
-          children: [(0, ZO.jsx)("span", {
-            className: "BedwarsLobbyPads",
-            children: nO.map((OO => {
-              let [yO, EO, kO] = OO;
-              return (0, ZO.jsx)(aO.d, {
-                className: "BedwarsLobbyPad",
-                label: dO === yO ? (0, GO.n)(BO, yO) : void 0,
-                title: (0, GO.n)(BO, yO),
-                count: EO,
-                cap: kO,
-                mine: dO === yO,
-                style: (0, GO.p)(yO)
-              }, yO)
-            }))
-          }), (0, ZO.jsx)(aO.l, {
-            onPad: "" !== dO
-          })]
-        }), 0 === nO.length && (0, ZO.jsx)(aO.h, {
-          count: LO,
-          max: zO
-        })]
-      })
-    }));
-    var WO = EO(1759),
-      AO = EO(41170),
-      eO = EO(21),
-      SO = EO(2563),
-      MO = EO(1431),
-      Oy = EO(38415),
-      yy = EO(1280),
-      Ey = EO(1077),
-      ky = EO(65247),
-      Ly = EO(65249);
-    const zy = {
-      offsetVar: "--clientGameToastsOffset",
-      gapRem: .6,
-      find: OO => {
-        const yO = document.querySelector(Oy.k);
-        return yO && (0, Oy.z)(yO, OO) ? yO : null
-      },
-      watch: Oy.k
-    };
-    var ny = EO(65251);
-
-    function dy(OO) {
-      let {
-        moments: yO
-      } = OO;
-      const {
-        t: EO
-      } = (0, UO.B)(), {
-        isTouchScreen: kO
-      } = (0, eO.r)(["isTouchScreen"]), {
-        bedLost: LO,
-        stamp: zO
-      } = yO;
-      return (0, ZO.jsxs)(ZO.Fragment, {
-        children: [null !== LO && (0, ZO.jsx)("div", {
-          className: "BedwarsBedLostEdge"
-        }, LO), null !== zO && (0, ZO.jsx)(ny.e, {
-          place: kO ? "BelowCrosshair" : "OverHotbar",
-          children: (0, ZO.jsxs)("div", {
-            className: "BedwarsFinalKillStamp",
-            children: [(0, ZO.jsxs)("b", {
-              className: "SmallTextBold",
-              children: [(0, ZO.jsx)(wO.c, {
-                name: "skull"
-              }), EO(`${GO.g}finalKill`)]
-            }), (0, ZO.jsx)("span", {
-              className: "SmallTextBold",
-              children: zO.victimName
-            })]
-          }, zO.id)
-        })]
-      })
-    }
-
-    function By(OO) {
-      let {
-        myTeam: yO
-      } = OO;
-      const {
-        t: EO
-      } = (0, UO.B)();
-      return (0, ZO.jsxs)("div", {
-        className: "BedwarsBedLostBanner",
-        children: [(0, ZO.jsxs)("div", {
-          className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, ZO.jsx)("span", {
-            className: "BedwarsBedLostItem",
-            children: (0, ZO.jsx)(cO.c, {
-              itemName: (0, GO.h)(yO),
-              amount: 0
-            })
-          }), EO(`${GO.g}yourBedDestroyed`)]
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsBedLostSub SmallTextBold",
-          children: EO(`${GO.g}noMoreRespawns`)
-        })]
-      })
-    }
-
-    function Hy(OO) {
-      let {
-        hud: yO,
-        wire: EO,
-        moments: LO,
-        matchEvents: zO,
-        onToastsUnder: nO
-      } = OO;
-      const [dO, HO] = (0, kO.useState)(null), [QO, hO] = (0, kO.useState)(null), {
-        top: VO
-      } = (0, Oy.F)(QO, dO), {
-        isTouchScreen: tO
-      } = (0, eO.r)(["isTouchScreen"]), gO = (0, Ey.p)(yy.j) && tO;
-      (0, ky.c)(QO, VO),
-      function(OO, yO, EO) {
-        (0, Ly.e)(OO, yO, zy, EO && (OO => {
-          EO(null !== OO && (0, Oy.A)(OO.part, OO.rect))
-        }))
-      }(QO, VO, nO);
-      const [, , , wO, , bO, DO, UO, RO] = EO, KO = null !== LO.toast && (0, ZO.jsx)(wy, {
-        toast: LO.toast
-      }, `toast-${LO.toast.id}`), cO = "scheduled" === UO[0] && (0 === DO.length || yO.shrinkAt < yO.scheduleAt[0]);
-      return (0, ZO.jsxs)("div", {
-        ref: HO,
-        className: "BedwarsTopHud",
-        style: null === VO ? void 0 : {
-          top: VO
-        },
-        children: [(0, ZO.jsxs)("div", {
-          ref: hO,
-          className: "BedwarsTopStatus",
-          children: [(0, ZO.jsx)("div", {
-            className: "BedwarsTeamStrip",
-            children: (0, GO.I)(bO, wO).map((OO => (0, ZO.jsx)(Qy, {
-              team: OO,
-              mine: OO[0] === wO,
-              flashing: LO.flashes.has(OO[0])
-            }, OO[0])))
-          }), (0, ZO.jsxs)("div", {
-            className: BO()("BedwarsPhaseRow", {
-              Events: zO
-            }),
-            children: [DO.length > 0 && !cO && (0, ZO.jsx)(hy, {
-              phase: DO[0][0],
-              endsAt: yO.scheduleAt[0]
-            }), "collapsing" === UO[0] && (0, ZO.jsx)(ty, {
-              endsAt: 0
-            }), cO && (0, ZO.jsx)(ty, {
-              endsAt: yO.shrinkAt
-            }), null !== RO && (0, ZO.jsx)(Vy, {
-              matchEvent: RO,
-              endsAt: yO.matchEventAt
-            })]
-          }), gO && (0, ZO.jsxs)("div", {
-            className: "BedwarsToastSlot",
-            children: [(0, ZO.jsx)(wy, {
-              toast: gy,
-              sizer: !0
-            }), KO]
-          })]
-        }), null !== LO.bedLost && (0, ZO.jsx)(By, {
-          myTeam: wO
-        }, `bed-${LO.bedLost}`), !gO && KO]
-      })
-    }
-
-    function Qy(OO) {
-      let {
-        team: yO,
-        mine: EO,
-        flashing: kO
-      } = OO;
-      const {
-        t: LO
-      } = (0, UO.B)(), {
-        isTouchScreen: zO
-      } = (0, eO.r)(["isTouchScreen"]), [nO, dO, HO, QO, hO] = yO, VO = "gone" !== dO;
-      return (0, ZO.jsxs)("div", {
-        className: BO()("BedwarsTeamChip", {
-          Mine: EO,
-          Out: hO,
-          NoBed: !VO && !hO,
-          Flash: kO
-        }),
-        style: (0, GO.p)(nO),
-        children: [hO && (0, ZO.jsx)(wO.c, {
-          name: "xmark",
-          className: "BedwarsTeamChipX"
-        }), !hO && VO && (0, ZO.jsx)("span", {
-          className: "BedwarsTeamChipBed",
-          children: (0, ZO.jsx)(cO.c, {
-            itemName: (0, GO.h)(nO),
-            amount: 0
-          })
-        }), !hO && !VO && (0, ZO.jsx)("span", {
-          className: "BedwarsTeamChipCount",
-          children: HO
-        }), !hO && QO > 1 && (0, ZO.jsx)("span", {
-          className: "BedwarsTeamChipPips",
-          children: Array.from({
-            length: QO
-          }, ((OO, yO) => (0, ZO.jsx)("i", {
-            className: BO()({
-              On: yO < HO
-            })
-          }, yO)))
-        }), EO && !zO && (0, ZO.jsx)("span", {
-          className: "BedwarsYouTag",
-          children: LO(`${GO.g}you`)
-        })]
-      })
-    }
-
-    function hy(OO) {
-      let {
-        phase: yO,
-        endsAt: EO
-      } = OO;
-      const {
-        t: kO
-      } = (0, UO.B)(), LO = (0, FO.j)(EO), zO = (0, GO.D)(yO);
-      return (0, ZO.jsxs)(MO.b, {
-        level: 3,
-        surface: "hud",
-        className: BO()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === yO,
-          Pulse: LO <= 10
-        }),
-        children: [null !== zO && (0, ZO.jsx)("span", {
-          className: "BedwarsPhaseItem",
-          children: (0, ZO.jsx)(cO.c, {
-            itemName: zO,
-            amount: 0
-          })
-        }), null === zO && (0, ZO.jsx)(wO.c, {
-          name: (0, GO.A)(yO),
-          className: "BedwarsPhaseIcon"
-        }), (0, ZO.jsx)("span", {
-          children: (0, GO.j)(kO, yO)
-        }), (0, ZO.jsx)("b", {
-          children: (0, FO.e)(LO)
-        })]
-      })
-    }
-
-    function Vy(OO) {
-      let {
-        matchEvent: yO,
-        endsAt: EO
-      } = OO;
-      const {
-        t: kO
-      } = (0, UO.B)(), LO = (0, FO.j)(EO), [zO, nO, , dO, HO] = yO, QO = kO(`${GO.g}matchEvent_${zO}`), hO = "running" === nO;
-      return (0, ZO.jsxs)(MO.b, {
-        level: 3,
-        surface: "hud",
-        className: BO()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
-          Pulse: !hO && LO <= 10
-        }),
-        style: {
-          "--event": HO
-        },
-        children: [(0, ZO.jsx)("span", {
-          className: "BedwarsEventIcon",
-          children: (0, ZO.jsx)(SO.b, {
-            icon: dO,
-            style: {
-              color: HO,
-              fontSize: "1em"
-            }
-          })
-        }), !hO && (0, ZO.jsx)("span", {
-          children: kO(`${GO.g}matchEventIn`, {
-            name: QO
-          })
-        }), hO && (0, ZO.jsxs)(ZO.Fragment, {
-          children: [(0, ZO.jsx)("span", {
-            className: "BedwarsEventName",
-            children: QO
-          }), (0, ZO.jsx)(wO.c, {
-            name: "shield-halved",
-            className: "BedwarsEventSafeIcon"
-          }), (0, ZO.jsx)("span", {
-            className: "BedwarsEventSafe",
-            children: kO(`${GO.g}bedsSafe`)
-          })]
-        }), (0, ZO.jsx)("b", {
-          children: (0, FO.e)(LO)
-        })]
-      })
-    }
-
-    function ty(OO) {
-      let {
-        endsAt: yO
-      } = OO;
-      const {
-        t: EO
-      } = (0, UO.B)(), kO = (0, FO.j)(yO);
-      return (0, ZO.jsxs)(MO.b, {
-        level: 3,
-        surface: "hud",
-        className: BO()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== yO && kO <= 10
-        }),
-        children: [(0, ZO.jsx)(wO.c, {
-          name: "triangle-exclamation",
-          className: "BedwarsPhaseIcon"
-        }), (0, ZO.jsx)("span", {
-          children: EO(0 === yO ? `${GO.g}arenaCollapsing` : `${GO.g}arenaCollapse`)
-        }), 0 !== yO && (0, ZO.jsx)("b", {
-          children: (0, FO.e)(kO)
-        })]
-      })
-    }
-    const gy = {
-      id: 0,
-      at: 0,
-      accent: {
-        tone: "Red"
-      },
-      iconItem: (0, GO.h)("Red"),
-      title: "\xa0",
-      sub: ""
-    };
-
-    function wy(OO) {
-      let {
-        toast: yO,
-        sizer: EO = !1
-      } = OO;
-      const {
-        accent: kO,
-        iconItem: LO,
-        icon: zO = "arrow-up",
-        title: nO,
-        sub: dO
-      } = yO, HO = "team" in kO ? kO.team : null;
-      return (0, ZO.jsxs)("div", {
-        className: BO()("BedwarsToast SmallTextBold", "tone" in kO ? kO.tone : "Team", {
-          BedwarsToastSizer: EO
-        }),
-        style: null === HO ? void 0 : (0, GO.p)(HO),
-        "aria-hidden": EO || void 0,
-        children: [null !== LO && (0, ZO.jsx)("span", {
-          className: "BedwarsToastItem",
-          children: (0, ZO.jsx)(cO.c, {
-            itemName: LO,
-            amount: 0
-          })
-        }), null === LO && (0, ZO.jsx)(wO.c, {
-          name: zO,
-          className: "BedwarsToastIcon"
-        }), (0, ZO.jsx)("span", {
-          className: "BedwarsToastTitle",
-          children: nO
-        }), "" !== dO && (0, ZO.jsx)("span", {
-          className: "BedwarsToastSub",
-          children: dO
-        })]
-      })
-    }
-    var by = EO(1245),
-      Dy = EO(4082),
-      Uy = EO(41363),
-      Ry = EO(65259);
-    const Ky = "BedwarsWalletAboveBars";
-    let cy = 1;
-
-    function Fy() {
-      const OO = (0, Dy.k)("currencyAmounts");
-      return OO ? (0, ZO.jsx)(Uy.d, {
-        placement: "statBars",
-        children: (0, ZO.jsx)(fy, {
-          currencies: OO
-        })
-      }) : null
-    }
-
-    function fy(OO) {
-      let {
-        currencies: yO
-      } = OO;
-      const [EO, LO] = (0, kO.useState)(null), [zO, nO] = (0, kO.useState)(null), dO = function(OO, yO) {
-        const [EO, LO] = (0, kO.useState)(!1);
-        return (0, kO.useLayoutEffect)((() => {
-          const EO = null === OO || void 0 === OO ? void 0 : OO.closest(".BottomScreenStatBarList");
-          if (!OO || !yO || !EO) return;
-          const kO = () => {
-            const kO = EO.getBoundingClientRect(),
-              zO = EO.querySelector(".BottomScreenStatBarWrapper"),
-              nO = kO.left + yO.getBoundingClientRect().width,
-              dO = zO ? zO.getBoundingClientRect().left - 8 : kO.right;
-            LO(dO - nO < OO.scrollWidth)
-          };
-          kO();
-          const zO = new ResizeObserver(kO);
-          zO.observe(EO), zO.observe(OO), zO.observe(yO);
-          const nO = new MutationObserver(kO);
-          return nO.observe(EO, {
-            childList: !0
-          }), () => {
-            zO.disconnect(), nO.disconnect()
-          }
-        }), [OO, yO]), (0, kO.useEffect)((() => (document.body.classList.toggle(Ky, EO), () => {
-          document.body.classList.remove(Ky)
-        })), [EO]), EO
-      }(EO, zO), QO = function(OO) {
-        const yO = (0, gO.h)("inventory", GO.v),
-          EO = (0, kO.useRef)(!1);
-        null === yO ? EO.current = !1 : !EO.current && (0, GO.w)(OO, yO) && (EO.current = !0);
-        const LO = EO.current ? yO : null;
-        return (0, kO.useMemo)((() => (0, GO.M)(OO, LO)), [OO, LO])
-      }(yO), hO = function(OO) {
-        var yO, EO;
-        const LO = (0, by.l)((0, VO.h)(), HO.m.SHOP),
-          [zO, nO] = (0, kO.useState)([]),
-          dO = (0, kO.useRef)({}),
-          BO = (0, kO.useRef)({}),
-          QO = (0, kO.useRef)(0);
-        (0, kO.useEffect)((() => {
-          let yO = !1;
-          for (const kO of GO.c) {
-            const zO = OO[kO],
-              nO = dO.current[kO];
-            var EO;
-            if (dO.current[kO] = zO, void 0 !== nO && zO > nO && !LO) BO.current[kO] = (null !== (EO = BO.current[kO]) && void 0 !== EO ? EO : 0) + zO - nO, yO = !0
-          }
-          yO && (window.clearTimeout(QO.current), QO.current = window.setTimeout((() => {
-            const OO = performance.now(),
-              yO = GO.c.flatMap((yO => {
-                var EO;
-                const kO = null !== (EO = BO.current[yO]) && void 0 !== EO ? EO : 0;
-                return kO > 0 ? [{
-                  id: cy++,
-                  currency: yO,
-                  amount: kO,
-                  until: OO + 1200
-                }] : []
-              }));
-            BO.current = {}, nO((EO => [...EO.filter((yO => {
-              let {
-                until: EO
-              } = yO;
-              return EO > OO
-            })), ...yO]))
-          }), 600))
-        }), [OO, LO]), (0, kO.useEffect)((() => () => {
-          window.clearTimeout(QO.current)
-        }), []);
-        const hO = performance.now(),
-          tO = zO.filter((OO => {
-            let {
-              until: yO
-            } = OO;
-            return yO > hO
-          }));
-        return (0, Ry.c)(null !== (yO = null === (EO = tO[0]) || void 0 === EO ? void 0 : EO.until) && void 0 !== yO ? yO : 0), tO
-      }((0, kO.useMemo)((() => (0, GO.M)(yO, null)), [yO]));
-      return (0, ZO.jsxs)(ZO.Fragment, {
-        children: [(0, ZO.jsx)("span", {
-          ref: nO,
-          className: "BedwarsWalletReach"
-        }), (0, ZO.jsx)("div", {
-          ref: LO,
-          className: BO()("BedwarsWallet", {
-            AboveBars: dO
-          }),
-          children: GO.c.map((OO => {
-            const yO = QO[OO];
-            return (0, ZO.jsxs)(MO.b, {
-              level: 3,
-              surface: "hud",
-              className: BO()("BedwarsWalletChip", {
-                Zero: 0 === yO
-              }),
-              children: [(0, ZO.jsx)("span", {
-                className: "BedwarsWalletIcon",
-                children: (0, ZO.jsx)(cO.c, {
-                  itemName: OO,
-                  amount: 0
-                })
-              }), (0, ZO.jsx)("span", {
-                className: "BedwarsWalletAmount SmallTextBold",
-                children: yO
-              }), hO.filter((yO => yO.currency === OO)).map((OO => (0, ZO.jsx)("span", {
-                className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${OO.amount}`
-              }, OO.id)))]
-            }, OO)
-          }))
-        })]
-      })
-    }
-    var Gy = EO(41431),
-      Zy = EO(65264);
-    const vy = {
-      shown: null,
-      waiting: []
-    };
-
-    function Jy(OO) {
-      if (OO.length <= 4) return OO;
-      const yO = OO.reduce(((OO, yO) => yO.at < OO.at ? yO : OO));
-      return OO.filter((OO => OO !== yO))
-    }
-    let py = 1;
-
-    function my(OO, yO) {
-      var EO, LO;
-      const {
-        t: zO
-      } = (0, UO.B)(), nO = (0, KO.m)(), dO = (0, KO.j)(), [BO, HO] = (0, kO.useState)(vy), QO = (0, kO.useRef)(0), hO = (0, kO.useRef)(0);
-      (0, kO.useEffect)((() => {
-        if (yO) return () => {
-          hO.current = performance.now()
-        }
-      }), [yO]);
-      const [, VO] = (0, kO.useReducer)((OO => OO + 1), 0), [tO, wO] = (0, kO.useState)(new Map), [bO, DO] = (0, kO.useState)(null), [RO, cO] = (0, kO.useState)(null), FO = (0, kO.useRef)(null);
-      FO.current ??= jy(OO.get("hud"));
-      const fO = OO => {
-        const yO = performance.now();
-        HO((EO => function(OO, yO) {
-          return {
-            ...OO,
-            waiting: Jy([...OO.waiting, yO])
-          }
-        }(EO, {
-          ...OO,
-          id: py++,
-          at: yO
-        })))
-      };
-      (0, Gy.d)((() => {
-        const OO = performance.now(),
-          yO = QO.current <= OO;
-        QO.current = OO + 4e3, yO && VO()
-      }));
-      const ZO = OO => {
-          wO((yO => new Map(yO).set(OO, performance.now() + 1600)))
-        },
-        JO = (0, kO.useRef)(null);
-      (0, gO.c)("localPlayerAliveSet", (yO => {
-        var EO;
-        if (!yO) return void(JO.current ??= performance.now());
-        const kO = OO.get("death"),
-          LO = JO.current;
-        if (JO.current = null, null === LO || !kO || !(0, Zy.b)(kO.at, LO)) return;
-        const [, dO, BO, hO, VO, tO, , , gO] = kO.wire;
-        if (gO || "match" !== (null === (EO = OO.get("hud").wire) || void 0 === EO ? void 0 : EO[0])) return;
-        const wO = "player" === dO && "" !== BO,
-          bO = {
-            id: py++,
-            at: performance.now(),
-            accent: wO ? {
-              team: VO
-            } : {
-              tone: "Red"
-            },
-            iconItem: wO && "" !== tO ? tO : null,
-            icon: "skull",
-            title: wO ? zO("respawnPage:killedBy", {
-              name: nO(hO)
-            }) : pO(zO, dO),
-            sub: wO ? tO : "" === hO ? "" : zO(`${vO}lastHitBy`, {
-              name: nO(hO)
-            })
-          };
-        QO.current = 0, HO((OO => function(OO, yO) {
-          return {
-            shown: {
-              toast: yO,
-              until: yO.at + 3e3
-            },
-            waiting: OO.waiting
-          }
-        }(OO, bO)))
-      })), (0, WO.g)(IO("bedDestroyed"), (OO => {
-        if (!OO) return;
-        const [, yO, EO, , kO, , LO] = OO.wire;
-        LO ? DO({
-          until: performance.now() + 2500,
-          value: OO.seq
-        }) : (ZO(yO), "phase" !== EO && fO({
-          accent: {
-            team: yO
-          },
-          iconItem: (0, GO.h)(yO),
-          title: zO(`${GO.g}bedDestroyed`, {
-            team: (0, GO.n)(zO, yO)
-          }),
-          sub: "" === kO ? "" : zO(`${GO.g}byPlayer`, {
-            name: nO(kO)
-          })
-        }))
-      })), (0, WO.g)(IO("teamEliminated"), (yO => {
-        var EO;
-        const kO = null === (EO = OO.get("hud").wire) || void 0 === EO ? void 0 : EO[3];
-        if (!yO || yO.wire[1] === kO) return;
-        const LO = yO.wire[1];
-        ZO(LO), fO({
-          accent: {
-            team: LO
-          },
-          iconItem: (0, GO.h)(LO),
-          title: zO(`${GO.g}teamEliminated`, {
-            team: (0, GO.n)(zO, LO)
-          }),
-          sub: ""
-        })
-      })), (0, WO.g)(IO("finalKills"), (OO => {
-        const yO = OO.at(-1);
-        yO && yO.wire[1] === dO && cO({
-          until: performance.now() + 1800,
-          value: {
-            id: yO.seq,
-            victimName: nO(yO.wire[5])
-          }
-        })
-      })), (0, WO.g)(IO("upgrade"), (OO => {
-        if (!OO) return;
-        const [, yO, EO, kO, LO] = OO.wire;
-        if (yO === dO) return;
-        const BO = (0, GO.t)(zO, kO, LO);
-        fO({
-          accent: {
-            tone: "Cyan"
-          },
-          iconItem: null,
-          title: "" === yO ? zO(`${GO.g}upgradeFree`, {
-            upgrade: BO
-          }) : zO(`${GO.g}upgradeBought`, {
-            name: nO(EO),
-            upgrade: BO
-          }),
-          sub: ""
-        })
-      })), (0, WO.g)(IO("hud"), (OO => {
-        var yO;
-        const EO = jy(OO),
-          kO = performance.now();
-        if ("match" === (null === (yO = OO.wire) || void 0 === yO ? void 0 : yO[0]))
-          for (const [nO, dO] of null !== (LO = FO.current) && void 0 !== LO ? LO : []) {
-            var LO;
-            !EO.has(nO) && dO <= kO + 2e3 && fO({
-              accent: {
-                tone: "bedsGone" === nO ? "Red" : "Cyan"
-              },
-              iconItem: (0, GO.D)(nO),
-              title: (0, GO.j)(zO, nO),
-              sub: zO(`${GO.g}phaseReached_${nO}`)
-            })
-          }
-        FO.current = EO
-      }));
-      const mO = performance.now(),
-        jO = QO.current > mO,
-        sO = jO || yO,
-        {
-          shown: oO
-        } = BO,
-        iO = null !== oO && oO.until > mO;
-      (0, kO.useEffect)((() => {
-        const OO = performance.now();
-        HO((EO => function(OO, yO, EO) {
-          const {
-            shown: kO,
-            waiting: LO
-          } = OO, zO = null !== kO && kO.until > yO;
-          if (EO > yO) return zO ? {
-            shown: null,
-            waiting: Jy([kO.toast, ...LO])
-          } : OO;
-          if (zO) return OO;
-          const nO = LO.filter((OO => {
-            let {
-              at: kO
-            } = OO;
-            return yO - Math.max(kO, EO) < 15e3
-          }));
-          if (0 === nO.length) return null === kO && 0 === LO.length ? OO : vy;
-          const [dO, ...BO] = nO;
-          return {
-            shown: {
-              toast: dO,
-              until: yO + (BO.length > 0 ? 2e3 : 3e3)
-            },
-            waiting: BO
-          }
-        }(EO, OO, yO ? 1 / 0 : Math.max(QO.current, hO.current))))
-      }), [BO, iO, jO, yO]);
-      const lO = new Map([...tO].filter((OO => {
-          let [, yO] = OO;
-          return yO > mO
-        }))),
-        TO = [iO ? oO.until : 0, ...lO.values(), null !== (EO = null === bO || void 0 === bO ? void 0 : bO.until) && void 0 !== EO ? EO : 0, null !== (LO = null === RO || void 0 === RO ? void 0 : RO.until) && void 0 !== LO ? LO : 0, jO && BO.waiting.length > 0 ? QO.current : 0].filter((OO => OO > mO));
-      return (0, Ry.c)(TO.length > 0 ? Math.min(...TO) : 0), {
-        toast: iO && !sO ? oO.toast : null,
-        flashes: lO,
-        bedLost: bO && bO.until > mO ? bO.value : null,
-        stamp: RO && RO.until > mO ? RO.value : null
-      }
-    }
-
-    function jy(OO) {
-      var yO, EO;
-      return new Map((null !== (yO = null === (EO = OO.wire) || void 0 === EO ? void 0 : EO[6]) && void 0 !== yO ? yO : []).map(((yO, EO) => {
-        let [kO] = yO;
-        return [kO, OO.scheduleAt[EO]]
-      })))
-    }
-
-    function sy(OO) {
-      let {
-        store: yO,
-        mode: EO
-      } = OO;
-      const LO = (0, fO.h)(yO, "hud"),
-        zO = (0, KO.l)(),
-        [nO, dO] = (0, kO.useState)(!1),
-        BO = my(yO, nO),
-        {
-          t: HO
-        } = (0, UO.B)();
-      ! function(OO, yO) {
-        (0, kO.useEffect)((() => (0, AO.s)({
-          mark: (EO, kO) => function(OO, yO, EO, kO) {
-            const LO = null === yO.victim.id ? (0, GO.H)(yO.withItem) : null;
-            if (null !== LO) return {
-              tag: null,
-              className: "BedwarsBedRow",
-              victimName: kO(`${GO.g}bedRow`, {
-                team: (0, GO.n)(kO, LO)
-              })
-            };
-            const zO = yO.killer.id !== yO.victim.id && OO.get("leaderboard").some((OO => {
-              let [EO] = OO;
-              return EO === yO.killer.id
-            }));
-            return OO.get("finalKills").some((OO => {
-              let {
-                at: kO,
-                wire: LO
-              } = OO;
-              return LO[4] === yO.victim.id && (!zO || LO[1] === yO.killer.id) && Math.abs(kO - EO) < 1e3
-            })) ? {
-              tag: kO(`${GO.g}finalTag`),
-              className: null,
-              victimName: null
-            } : null
-          }(OO, EO, kO, yO)
-        })), [OO, yO]), (0, WO.g)(IO("finalKills"), AO.p)
-      }(yO, HO);
-      const QO = LO.wire;
-      if (!QO || "match" !== QO[0] || zO) return null;
-      const hO = QO[4];
-      return (0, ZO.jsxs)("div", {
-        className: "BedwarsHud",
-        children: [(0, ZO.jsx)(Hy, {
-          hud: LO,
-          wire: QO,
-          moments: BO,
-          matchEvents: EO.matchEvents,
-          onToastsUnder: dO
-        }), !hO && (0, ZO.jsxs)(ZO.Fragment, {
-          children: [EO.wallet && (0, ZO.jsx)(Fy, {}), (0, ZO.jsx)(dy, {
-            moments: BO
-          })]
-        })]
-      })
-    }
-    var oy = EO(65273),
-      iy = EO(38411),
-      ly = EO(65280);
-
-    function Ty(OO) {
-      var yO;
-      let {
-        store: EO,
-        state: kO,
-        noTierLossKey: LO
-      } = OO;
-      const {
-        t: zO
-      } = (0, UO.B)(), nO = (0, KO.m)(), dO = (0, Zy.d)((0, fO.h)(EO, "death"), kO.alive), HO = (0, fO.h)(EO, "hud").wire, QO = jO(EO);
-      (0, iy.f)(kO.showing);
-      const [, hO = "other", VO = "", tO = "", gO = "", wO = "", bO = []] = null !== dO && void 0 !== dO ? dO : [], DO = "player" === hO && "" !== VO, RO = null === HO || void 0 === HO || null === (yO = HO[5].find((OO => {
-        let [yO] = OO;
-        return yO === HO[3]
-      }))) || void 0 === yO ? void 0 : yO[1], FO = DO && (0, ZO.jsxs)(ZO.Fragment, {
-        children: [wO && (0, ZO.jsxs)(ZO.Fragment, {
-          children: [(0, ZO.jsx)("span", {
-            className: "BedwarsDeathItem",
-            children: (0, ZO.jsx)(cO.c, {
-              itemName: wO,
-              amount: 0
-            })
-          }), (0, ZO.jsx)("span", {
-            children: wO
-          }), (0, ZO.jsx)("span", {
-            children: "\xb7"
-          })]
-        }), (0, ZO.jsx)(oO, {
-          team: gO
-        }), (0, ZO.jsx)("span", {
-          children: (0, GO.n)(zO, gO)
-        })]
-      }), JO = !DO && "" !== tO && zO(`${vO}lastHitBy`, {
-        name: nO(tO)
-      });
-      return (0, ZO.jsxs)("div", {
-        className: "BedwarsDeathCard MatchDeathCard",
-        style: DO ? (0, GO.p)(gO) : void 0,
-        children: [QO && (0, ZO.jsx)(MO.b, {
-          level: 2,
-          surface: "panel",
-          className: "BedwarsDeathResult",
-          children: (0, ZO.jsx)(sO, {
-            result: QO
-          })
-        }), (0, ZO.jsx)(ly.c, {
-          killerId: DO ? VO : null,
-          eyebrow: DO && zO(`${vO}killedBy`),
-          title: DO ? nO(tO) : pO(zO, hO),
-          detail: FO || JO,
-          state: kO
-        }), (0, ZO.jsxs)("div", {
-          className: "BedwarsDeathLife",
-          children: [HO && RO && (0, ZO.jsxs)(MO.b, {
-            as: "span",
-            level: 2,
-            surface: "card",
-            className: BO()("BedwarsDeathChip SmallTextBold", "gone" === RO ? "Bad" : "Good"),
-            children: [(0, ZO.jsx)(oO, {
-              team: HO[3],
-              gone: "gone" === RO
-            }), zO("gone" === RO ? `${vO}bedGoneLastLife` : `${vO}bedSafe`)]
-          }), dO && bO.map((OO => (0, ZO.jsx)(uy, {
-            loss: OO
-          }, OO[0]))), dO && 0 === bO.length && (0, ZO.jsx)(MO.b, {
-            as: "span",
-            level: 2,
-            surface: "card",
-            className: "BedwarsDeathChip SmallTextBold Dim",
-            children: zO(`${vO}${LO}`)
-          })]
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsDeathStatus FullyFancyText",
-          children: kO.status
-        })]
-      })
-    }
-
-    function uy(OO) {
-      let {
-        loss: [yO, EO, kO]
-      } = OO;
-      const {
-        t: LO
-      } = (0, UO.B)();
-      return (0, ZO.jsxs)(MO.b, {
-        as: "span",
-        level: 2,
-        surface: "card",
-        className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== kO && (0, ZO.jsx)("span", {
-          className: "BedwarsDeathItem",
-          children: (0, ZO.jsx)(cO.c, {
-            itemName: `${kO} ${yO}`,
-            amount: 0
-          })
-        }), LO(`${vO}tool_${yO}`), ": ", (0, ZO.jsx)("s", {
-          children: EO
-        }), "" !== kO && ` \u2192 ${kO}`]
-      })
-    }
-
-    function qy(OO) {
-      var yO;
-      let {
-        store: EO,
-        actions: LO,
-        showing: zO
-      } = OO;
-      const {
-        t: nO
-      } = (0, UO.B)(), dO = (0, fO.h)(EO, "hud").wire, BO = (0, fO.h)(EO, "eliminations"), HO = (0, fO.h)(EO, "leaderboard"), QO = jO(EO), hO = (0, KO.j)(), [VO, tO] = (0, kO.useState)(null);
-      (0, kO.useLayoutEffect)((() => {
-        const OO = null === VO || void 0 === VO ? void 0 : VO.parentElement;
-        if (!VO || !OO) return;
-        const yO = () => {
-          OO.style.setProperty("--bwCardWidth", `${VO.offsetWidth+1}px`);
-          const yO = [...OO.querySelectorAll(".RespawnActionLabel")].some((OO => OO.offsetHeight > 1.6 * parseFloat(getComputedStyle(OO).fontSize)));
-          OO.classList.toggle("BedwarsEliminatedWrapped", yO)
-        };
-        yO();
-        const EO = new ResizeObserver(yO);
-        EO.observe(VO), EO.observe(OO);
-        const kO = OO.querySelector(".BedwarsEliminatedActions");
-        return kO && EO.observe(kO), () => {
-          EO.disconnect()
-        }
-      }), [VO]);
-      const gO = null !== dO && (null !== QO || "match" === dO[0] && dO[4]) && "" !== dO[3];
-      if ((0, iy.f)(zO && gO), !dO || !gO) return (0, ZO.jsx)(ZO.Fragment, {
-        children: LO
-      });
-      const bO = dO[3],
-        DO = null === (yO = BO.find((OO => OO.wire[1] === bO))) || void 0 === yO ? void 0 : yO.wire,
-        RO = HO.find((OO => OO[0] === hO));
-      return (0, ZO.jsxs)("div", {
-        className: "BedwarsEliminated",
-        children: [(0, ZO.jsxs)(MO.b, {
-          level: 2,
-          surface: "panel",
-          ref: tO,
-          className: "BedwarsEliminatedCard",
-          children: [QO && (0, ZO.jsx)(sO, {
-            result: QO
-          }), !QO && (0, ZO.jsxs)(ZO.Fragment, {
-            children: [(0, ZO.jsxs)("div", {
-              className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, ZO.jsx)(wO.c, {
-                name: "skull"
-              }), nO(`${vO}eliminated`)]
-            }), (0, ZO.jsxs)("div", {
-              className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [DO && (0, ZO.jsxs)(ZO.Fragment, {
-                children: ["#", DO[2], " ", (0, ZO.jsx)("span", {
-                  children: nO(`${vO}ofTeams`, {
-                    teams: String(DO[3])
-                  })
-                })]
-              }), !DO && (0, ZO.jsx)("span", {
-                children: nO(`${vO}teamPlaysOn`)
-              })]
-            })]
-          }), RO && (0, ZO.jsxs)("div", {
-            className: "BedwarsEliminatedStats",
-            children: [(0, ZO.jsx)(KO.h, {
-              surface: "card",
-              value: String(RO[4]),
-              label: nO(`${vO}finalKills`)
-            }), (0, ZO.jsx)(KO.h, {
-              surface: "card",
-              value: String(RO[5]),
-              label: nO(`${vO}bedsBroken`)
-            }), (0, ZO.jsx)(KO.h, {
-              surface: "card",
-              value: String(RO[3]),
-              label: nO(`${vO}kills`)
-            })]
-          })]
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsEliminatedActions",
-          children: LO
-        })]
-      })
-    }
-    var xy = EO(2772),
-      Ny = EO(38374),
-      Iy = EO(6175),
-      Yy = EO(41371),
-      Xy = EO(38069),
-      ay = EO(6501),
-      Cy = EO(65284);
-
-    function Py(OO) {
-      var yO;
-      let {
-        store: EO
-      } = OO;
-      const LO = (0, fO.h)(EO, "roundEnd"),
-        [zO, , , nO = ""] = null !== (yO = (0, fO.h)(EO, "hud").wire) && void 0 !== yO ? yO : [],
-        dO = (0, gO.k)("localPlayerAlive"),
-        BO = (0, FO.j)(LO.lobbyAt),
-        HO = (0, KO.l)(),
-        [QO, hO] = (0, kO.useState)(0),
-        {
-          isUiHidden: VO
-        } = (0, eO.r)(["isUiHidden"]),
-        tO = !1 === (0, Iy.j)(),
-        wO = "roundEnd" === LO.wire[0] && "ended" === zO && dO && BO > 0 && !HO && QO !== LO.lobbyAt && !VO && tO;
-      return (0, iy.m)(wO), (0, ZO.jsx)(Xy.c, {
-        showing: wO,
-        globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === LO.wire[0] && (0, ZO.jsx)(ry, {
-          wire: LO.wire,
-          myTeam: nO,
-          secondsLeft: BO,
-          close: () => {
-            hO(LO.lobbyAt)
-          }
-        })
-      })
-    }
-
-    function ry(OO) {
-      let {
-        wire: yO,
-        myTeam: EO,
-        secondsLeft: LO,
-        close: zO
-      } = OO;
-      const {
-        t: nO
-      } = (0, UO.B)(), dO = (0, Yy.c)(), HO = (0, Ny.l)(), [QO] = (0, kO.useState)((() => performance.now())), hO = (0, iy.k)(QO), [, VO, , tO, gO, bO, RO, cO, FO, fO] = yO;
-      return (0, ZO.jsx)(ay.e, {
-        close: zO,
-        togglePointerLock: !1,
-        closeOnPressBackground: !1,
-        className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, ZO.jsxs)("section", {
-          className: BO()("BedwarsResults", "win" === VO ? "Won" : "Lost"),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, ZO.jsxs)("header", {
-            id: "bedwarsResultsTitle",
-            className: "BedwarsResultsTop",
-            children: [(0, ZO.jsx)(KO.g, {
-              children: mO(nO, yO)
-            }), "spectated" !== VO && "" !== tO && (0, ZO.jsx)("div", {
-              className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, GO.p)(tO),
-              children: nO(`${vO}teamWins`, {
-                team: (0, GO.n)(nO, tO)
-              })
-            })]
-          }), (0, ZO.jsxs)("div", {
-            className: "BedwarsResultsMid",
-            children: [bO && (0, ZO.jsx)(Wy, {
-              mvp: bO
-            }), "spectated" !== VO && (0, ZO.jsxs)("div", {
-              className: "BedwarsResultsYou",
-              children: [(0, ZO.jsx)(KO.h, {
-                surface: "hud",
-                value: String(cO),
-                label: nO(`${vO}finalKills`)
-              }), (0, ZO.jsx)(KO.h, {
-                surface: "hud",
-                value: String(FO),
-                label: nO(`${vO}bedsBroken`)
-              }), (0, ZO.jsx)(KO.h, {
-                surface: "hud",
-                value: String(RO),
-                label: nO(`${vO}kills`)
-              })]
-            }), gO.length > 0 && (0, ZO.jsx)("ol", {
-              className: "BedwarsResultsPlaces",
-              children: gO.map((OO => (0, ZO.jsx)(Ay, {
-                entry: OO,
-                mine: OO[0] === EO && "spectated" !== VO
-              }, OO[0])))
-            })]
-          }), (0, ZO.jsxs)("div", {
-            className: "BedwarsResultsActions",
-            children: [(0, ZO.jsxs)(DO.N, {
-              onClick: xy.c,
-              disabled: !hO,
-              touchPressOn: "pointerup",
-              children: [(0, ZO.jsx)(wO.c, {
-                name: "door-open"
-              }), " ", nO(`${vO}leave`)]
-            }), (0, ZO.jsx)(DO.d, {
-              onClick: zO,
-              disabled: !hO,
-              touchPressOn: "pointerup",
-              children: nO("sessionBasedGame:stayInLobby")
-            }), (0, ZO.jsxs)(DO.j, {
-              className: "BedwarsResultsPlayAgain",
-              onClick: dO,
-              disabled: !hO,
-              padDefaultFocus: !0,
-              touchPressOn: "pointerup",
-              children: [(0, ZO.jsx)(Cy.e, {
-                secondsLeft: LO,
-                totalSeconds: Math.round(fO / 1e3),
-                done: !1
-              }), nO("respawnPage:playAgain")]
-            })]
-          }), null !== HO && (0, ZO.jsx)(Ny.i, {
-            offer: HO
-          })]
-        })
-      })
-    }
-
-    function Wy(OO) {
-      let {
-        mvp: [yO, EO, kO, , , LO, zO]
-      } = OO;
-      const {
-        t: nO
-      } = (0, UO.B)(), dO = (0, KO.m)();
-      return (0, ZO.jsxs)(MO.b, {
-        level: 3,
-        surface: "panel",
-        className: "BedwarsResultsMvp",
-        style: (0, GO.p)(kO),
-        children: [(0, ZO.jsx)("span", {
-          className: "BedwarsResultsCrown",
-          children: (0, ZO.jsx)(wO.c, {
-            name: "crown"
-          })
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsResultsMvpHead",
-          children: (0, ZO.jsx)(KO.c, {
-            playerId: yO
-          })
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: nO(`${vO}mvp`)
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsResultsMvpName SmallTextBold",
-          children: dO(EO)
-        }), (0, ZO.jsx)("div", {
-          className: "BedwarsResultsMvpStats SmallTextBold",
-          children: nO(`${vO}mvpStats`, {
-            finalKills: String(LO),
-            beds: String(zO)
-          })
-        })]
-      })
-    }
-
-    function Ay(OO) {
-      let {
-        entry: [yO, EO],
-        mine: kO
-      } = OO;
-      const {
-        t: LO
-      } = (0, UO.B)();
-      return (0, ZO.jsxs)("li", {
-        className: BO()("BedwarsResultsPlace SmallTextBold", {
-          Mine: kO
-        }),
-        style: (0, GO.p)(yO),
-        children: [(0, ZO.jsxs)("span", {
-          className: "BedwarsResultsPlaceNumber",
-          children: ["#", EO]
-        }), (0, ZO.jsx)(oO, {
-          team: yO
-        }), (0, ZO.jsx)("span", {
-          className: "BedwarsResultsPlaceTeam",
-          children: (0, GO.n)(LO, yO)
-        })]
-      })
-    }
-
-    function ey(OO) {
-      var yO, EO;
-      let {
-        store: LO,
-        mode: nO
-      } = OO;
-      const dO = "lobby" !== (null !== (yO = null === (EO = (0, fO.h)(LO, "hud").wire) || void 0 === EO ? void 0 : EO[0]) && void 0 !== yO ? yO : "lobby");
-      return (0, oy.d)(dO), (0, kO.useEffect)((() => {
-        const OO = (0, zO.O)((OO => (0, ZO.jsx)(Ty, {
-            store: LO,
-            state: OO,
-            noTierLossKey: nO.noTierLossKey
-          })), {
-            closesOnRespawn: !0
-          }),
-          yO = (0, zO.G)(((OO, yO) => (0, ZO.jsx)(qy, {
-            store: LO,
-            actions: OO,
-            showing: yO
-          })));
-        return () => {
-          OO(), yO()
-        }
-      }), [LO, nO.noTierLossKey]), (0, ZO.jsx)(Py, {
-        store: LO
-      })
-    }
-
-    function Sy(OO) {
-      return (0, ZO.jsxs)(ZO.Fragment, {
-        children: [(0, ZO.jsx)(sy, {
-          ...OO
-        }), (0, ZO.jsx)(ey, {
-          ...OO
-        }), (0, ZO.jsx)(PO, {
-          ...OO
-        })]
-      })
-    }
-    const My = "BedwarsUi";
-    class OE {
-      constructor(OO) {
-        this.mode = OO, this.store = new YO, this.votes = null, this.unregisterUi = null
-      }
-      open(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        document.body.classList.add(My);
-        const EO = (0, nO.g)(OO);
-        this.votes = EO, this.unregisterUi = (0, zO.S)((0, kO.createElement)(kO.Fragment, null, (0, kO.createElement)(Sy, {
-          store: this.store,
-          votes: EO,
-          mode: this.mode
-        }), yO), {
-          content: (0, kO.createElement)(iO, {
-            store: this.store,
-            titleKey: this.mode.boardTitleKey
-          })
-        })
-      }
-      close() {
-        var OO, yO;
-        document.body.classList.remove(My), null === (OO = this.unregisterUi) || void 0 === OO || OO.call(this), this.unregisterUi = null, null === (yO = this.votes) || void 0 === yO || yO.dispose(), this.votes = null
-      }
-      Th(OO, yO) {
-        if (this.store.Th(OO, yO) && OO === LO) {
-          var EO;
-          const OO = this.store.get("lobby").wire;
-          null === (EO = this.votes) || void 0 === EO || EO.onCards("lobby" === OO[0] ? OO[7] : [])
-        }
-      }
-    }
-  },
-  38137: (OO, yO, EO) => {
-    EO.d(yO, {
-      A: () => tO,
-      D: () => VO,
-      H: () => BO,
-      I: () => QO,
-      M: () => UO,
-      c: () => zO,
-      g: () => LO,
-      h: () => dO,
-      j: () => hO,
-      n: () => HO,
-      p: () => nO,
-      t: () => wO,
-      v: () => bO,
-      w: () => RO
-    });
-    var kO = EO(404);
-    const LO = "bedwarsHud:",
-      zO = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
-
-    function nO(OO) {
-      if ("" !== OO) return {
-        "--team": (0, kO.L)(OO),
-        "--teamText": (0, kO.P)(OO)
-      }
-    }
-
-    function dO(OO) {
-      return `${(0,kO.J)(OO)} Bed`
-    }
-
-    function BO(OO) {
-      const yO = /^_?(\w+) Bed$/.exec(OO);
-      return yO ? (0, kO.D)(yO[1]) : null
-    }
-
-    function HO(OO, yO) {
-      return OO(`${LO}team_${yO}`)
-    }
-
-    function QO(OO, yO) {
-      return [...OO.filter((OO => {
-        let [EO] = OO;
-        return EO === yO
-      })), ...OO.filter((OO => {
-        let [EO] = OO;
-        return EO !== yO
-      }))]
-    }
-
-    function hO(OO, yO) {
-      return OO(`${LO}phase_${yO}`)
-    }
-
-    function VO(OO) {
-      switch (OO) {
-        case "moonstone2":
-        case "moonstone3":
-          return "Moonstone";
-        case "diamond2":
-        case "diamond3":
-          return "Diamond";
-        case "centreGensRare":
-          return "Rare Lucky Block";
-        case "outerGensSuper":
-          return "Super Lucky Block";
-        case "bedsGone":
-          return "Red Bed";
-        case "unfortifyBeds":
-        case "slowerRespawns":
-          return null
-      }
-    }
-
-    function tO(OO) {
-      return "slowerRespawns" === OO ? "hourglass" : "shield-halved"
-    }
-    const gO = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
-
-    function wO(OO, yO, EO) {
-      return gO.has(yO) ? OO(`${LO}upgrade_${yO}`, {
-        level: (0, kO.F)(EO)
-      }) : OO("alarm" === yO && EO >= 2 ? `${LO}upgrade_recallAlarm` : `${LO}upgrade_${yO}`)
-    }
-
-    function bO(OO) {
-      return OO.chest ? null : zO.map((yO => {
-        let EO = 0;
-        for (const LO of OO.player) {
-          var kO;
-          if ((null === LO || void 0 === LO ? void 0 : LO.name) === yO) EO += null !== (kO = LO.amount) && void 0 !== kO ? kO : 1
-        }
-        return EO
-      })).join(",")
-    }
-
-    function DO(OO) {
-      return OO.split(",").map(Number)
-    }
-
-    function UO(OO, yO) {
-      const EO = null === yO ? void 0 : DO(yO);
-      return Object.fromEntries(zO.map(((yO, kO) => {
-        var LO;
-        const zO = OO[yO],
-          nO = null !== (LO = null === zO || void 0 === zO ? void 0 : zO.amount) && void 0 !== LO ? LO : 0,
-          dO = null === zO || void 0 === zO ? void 0 : zO.inventoryAmount;
-        return [yO, EO && void 0 !== dO ? Math.max(0, nO + EO[kO] - dO) : nO]
-      })))
-    }
-
-    function RO(OO, yO) {
-      const EO = DO(yO);
-      return zO.every(((yO, kO) => {
-        var LO;
-        return (null === (LO = OO[yO]) || void 0 === LO ? void 0 : LO.inventoryAmount) === EO[kO]
+    function hD(DD) {
+      return DD.flatMap((DD => {
+        const JD = null !== DD ? (0, uD.g)("emote", DD) : null;
+        return null !== JD ? [JD] : []
       }))
     }
-  },
-  65185: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => dO
-    });
-    var kO = EO(404),
-      LO = EO(41634),
-      zO = EO(43530);
-    const nO = ["Leaf Bed", "_Leaf Bed Head", ...kO.vc.flatMap((OO => [`${OO} Bed`, `_${OO} Bed Head`, `${OO} Strongbed`, `_${OO} Strongbed Head`]))];
 
-    function dO() {
-      let OO;
-      return {
-        onCreate(yO) {
-          OO = yO
+    function rD(DD, JD, FD) {
+      const kD = null !== JD ? DD[JD] : null;
+      return null !== kD ? (0, xD.k)(kD).displayName : FD("emotes:pickEmote")
+    }
+
+    function GD(DD) {
+      let {
+        slots: JD,
+        highlightedSlotIdx: FD,
+        centreLabel: kD,
+        onSelect: tD
+      } = DD;
+      const {
+        t: eD
+      } = (0, dD.I)();
+      return (0, zD.jsxs)("div", {
+        className: "EmoteWheel",
+        style: {
+          width: 2 * pD.r + "rem",
+          height: 2 * pD.r + "rem"
         },
-        altVetoBlocks: nO,
-        onPlayerAttemptAltAction(yO, EO, kO, nO, dO, BO) {
-          var HO;
-          if ((0, LO.d)(OO.getMetaInfo(dO).rootName) && !OO.isEntityInteractable(BO) && (0, zO.e)(null === (HO = OO.fY(yO)) || void 0 === HO ? void 0 : HO.typeObj.type)) return "preventAction"
+        children: [(0, zD.jsxs)("svg", {
+          className: "EmoteWheelSvg",
+          viewBox: `0 0 ${pD.o} ${pD.o}`,
+          children: [JD.map(((DD, JD) => (0, zD.jsx)("path", {
+            d: jD(JD),
+            className: sD()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: JD === FD,
+              EmoteWheelWedgeDisabled: null === DD
+            }),
+            onClick: JD => {
+              JD.stopPropagation(), null !== DD && (null === tD || void 0 === tD || tD(DD))
+            },
+            "aria-label": null !== DD ? (0, xD.k)(DD).displayName : eD("emotes:emptySlot")
+          }, JD))), (0, zD.jsx)("circle", {
+            className: "EmoteWheelOuterRing",
+            cx: pD.f,
+            cy: pD.f,
+            r: pD.l
+          }), (0, zD.jsx)("circle", {
+            className: "EmoteWheelInnerRing",
+            cx: pD.f,
+            cy: pD.f,
+            r: pD.i
+          }), null !== FD && (0, zD.jsx)("path", {
+            className: "EmoteWheelWedgeOutline",
+            d: jD(FD)
+          })]
+        }), JD.map(((DD, JD) => {
+          const kD = (0, pD.B)(JD, UD.n),
+            xD = pD.e * Math.cos(kD),
+            dD = pD.e * Math.sin(kD);
+          return (0, zD.jsx)("div", {
+            className: sD()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: JD === FD,
+              EmoteWheelSlotIconDisabled: null === DD
+            }),
+            style: {
+              left: `calc(50% + ${xD}rem)`,
+              top: `calc(50% + ${dD}rem)`,
+              backgroundImage: null !== DD ? `url(${(0,uD.g)("emote",DD)})` : void 0
+            },
+            "aria-hidden": !0
+          }, JD)
+        })), (0, zD.jsx)("div", {
+          className: "EmoteWheelHint SmallTextBold",
+          children: kD
+        })]
+      })
+    }
+  },
+  12013: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => bD,
+      d: () => CD,
+      g: () => ZD
+    });
+    var kD = FD(66),
+      sD = FD(6733),
+      UD = FD(1385),
+      xD = FD(1855),
+      dD = FD(22),
+      uD = FD(6167),
+      pD = FD(2432),
+      zD = FD(757),
+      jD = FD(2711),
+      tD = FD(2772),
+      eD = FD(1447),
+      yD = FD(18),
+      hD = FD(2088),
+      rD = FD(12018),
+      GD = FD(12028),
+      BD = FD(12024),
+      LD = FD(12036),
+      SD = FD(11916),
+      fD = FD(12038),
+      nD = FD(4401),
+      qD = FD(12045),
+      ID = (FD(12079), FD(1349));
+    let cD = null;
+
+    function CD() {
+      return null !== cD
+    }
+
+    function ZD() {
+      return "pad" === cD
+    }
+
+    function VD() {
+      return "inGame" === yD.e.get("gameState") && !(0, hD.t)()
+    }
+    const bD = (0, kD.memo)((function() {
+      const {
+        t: DD
+      } = (0, eD.I)(), {
+        userContext: JD
+      } = (0, UD.b)(), [FD, yD] = (0, kD.useState)(null), [ZD, bD] = (0, kD.useState)(null), TD = (0, kD.useRef)(null), iD = (0, kD.useCallback)((DD => {
+        TD.current = DD, bD(DD)
+      }), []), mD = (0, kD.useRef)(0), KD = (0, kD.useRef)(null), ED = (0, kD.useRef)({
+        x: 0,
+        y: 0
+      }), YD = (0, kD.useRef)(null), [MD, ND] = (0, kD.useState)(0), aD = (0, kD.useMemo)((() => {
+        const DD = (0, nD.x)(JD);
+        return (0, rD.o)(DD)
+      }), [JD, MD, JD.getOwnedCosmeticPacks(), JD.dailyDrop]), {
+        keptInPlace: RD,
+        closedDrawing: HD,
+        closedHighlightSlotIdx: oD,
+        faceKey: gD,
+        noteOpen: vD,
+        noteClose: PD
+      } = (0, qD.f)(aD, CD);
+      (0, tD.e)("cosmeticsUpdated", (DD => {
+        DD.some((DD => DD.local && "emote" === DD.BD)) && ND((DD => DD + 1))
+      }));
+      const lD = (0, kD.useRef)(!1),
+        OD = (0, kD.useCallback)((function(DD) {
+          let JD = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === DD && (0, LD.f)(), lD.current = JD, vD(DD), ED.current = {
+            x: 0,
+            y: 0
+          }, iD(null), yD(DD)
+        }), [iD, vD]),
+        QD = (0, kD.useCallback)((() => {
+          PD(), yD(null), iD(null), ED.current = {
+            x: 0,
+            y: 0
+          }
+        }), [iD, PD]),
+        XD = (0, kD.useCallback)((DD => {
+          if (Date.now() < mD.current) return;
+          const JD = (0, pD.k)(DD),
+            FD = !!JD.holdUntilMove,
+            kD = FD ? 600 : Math.ceil(1e3 * JD.animation.animation_length / pD.e) + 200;
+          mD.current = Date.now() + kD, KD.current = DD, jD.gameBridge.send("playEmote", DD), jD.gameBridge.send("applyTemporaryThirdPerson", FD ? {} : {
+            durationMs: kD
+          })
+        }), []);
+      (0, xD.f)("requestToggleEmoteWheel", (() => {
+        null === FD ? VD() && OD("click") : QD()
+      })), (0, xD.f)("requestEmoteWheelHoldOpen", (() => {
+        null === FD && VD() && OD((0, GD.d)() ? "hold" : "click")
+      })), (0, xD.f)("requestEmoteWheelPadOpen", (DD => {
+        null !== FD || !VD() || (0, SD.c)() || (0, fD.o)() || OD("pad", DD)
+      })), (0, xD.f)("requestEmoteRepeatLast", (() => {
+        if (null !== FD || !VD() || (0, SD.c)() || (0, fD.o)()) return;
+        const DD = KD.current;
+        null !== DD && aD.includes(DD) ? XD(DD) : OD("pad", !0)
+      }));
+      const wD = () => {
+        const DD = TD.current,
+          JD = null !== DD ? aD[DD] : null;
+        null !== JD && "pad" === FD && Date.now() < mD.current || (QD(), null !== JD && XD(JD))
+      };
+      (0, xD.f)("emoteWheelPadAim", (DD => {
+        if ("pad" !== FD) return;
+        const JD = (0, BD.E)(DD, zD.n, TD.current);
+        iD(null !== JD && null !== aD[JD] ? JD : null)
+      })), (0, xD.f)("requestEmoteWheelPadCommit", (DD => {
+        "pad" !== FD || DD && lD.current || wD()
+      })), (0, xD.f)("appManagerUpdated|activeInputDevice", (DD => {
+        null !== FD && "pad" === FD !== ("gamepad" === DD) && QD()
+      })), (0, kD.useLayoutEffect)((() => (cD = FD, (0, uD.u)("emoteWheel", "pad" === FD), dD.h.zj(uD.n), () => {
+        cD = null, (0, uD.u)("emoteWheel", !1), dD.h.zj(uD.n)
+      })), [FD]), (0, xD.f)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === FD && wD()
+      })), (0, xD.f)("requestEmoteWheelClose", (() => {
+        null !== FD && QD()
+      })), (0, xD.f)("appManagerUpdated|gameState", (DD => {
+        "inGame" !== DD && QD()
+      })), (0, xD.f)("appManagerUpdated|menuStack", (() => {
+        (0, hD.t)() && QD()
+      })), (0, xD.f)("pointerLockUpdate", (DD => {
+        DD || "hold" !== FD || QD()
+      })), (0, kD.useEffect)((() => {
+        if (null === FD) return;
+        const DD = DD => {
+          "Escape" === DD.key && (DD.stopImmediatePropagation(), DD.preventDefault(), QD())
+        };
+        return document.addEventListener("keydown", DD, !0), () => {
+          document.removeEventListener("keydown", DD, !0)
+        }
+      }), [FD, QD]), (0, sD.b)(!0, "click" === FD, "EmoteWheelOverlay"), (0, kD.useEffect)((() => {
+        if ("hold" === FD) return jD.gameBridge.send("holdEmoteWheel", !0), () => {
+          jD.gameBridge.send("holdEmoteWheel", !1)
+        }
+      }), [FD]), (0, kD.useEffect)((() => {
+        if ("hold" !== FD) return;
+        const DD = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          JD = BD.r * DD,
+          kD = BD.p * DD,
+          sD = DD => {
+            let FD = ED.current.x + DD.movementX,
+              sD = ED.current.y + DD.movementY;
+            const UD = Math.hypot(FD, sD);
+            if (UD > JD) {
+              const DD = JD / UD;
+              FD *= DD, sD *= DD
+            }
+            ED.current = {
+              x: FD,
+              y: sD
+            }, iD(function(DD, JD, FD, kD) {
+              if (Math.hypot(DD, JD) < FD) return null;
+              const sD = (0, BD.z)(DD, JD, zD.n);
+              return null === kD[sD] ? null : sD
+            }(FD, sD, kD, aD))
+          };
+        return document.addEventListener("mousemove", sD), () => {
+          document.removeEventListener("mousemove", sD)
+        }
+      }), [FD, aD, iD]);
+      const WD = null === FD,
+        AD = !WD || RD;
+      if ((0, kD.useLayoutEffect)((() => {
+          var DD;
+          null === (DD = YD.current) || void 0 === DD || DD.toggleAttribute("inert", WD)
+        }), [WD, AD]), !AD) return null;
+      const DJ = WD ? oD : "hold" === FD || "pad" === FD ? ZD : null,
+        JJ = (0, rD.g)(aD, WD ? oD : ZD, DD);
+      return (0, ID.jsx)("div", {
+        ref: YD,
+        className: (0, rD.i)({
+          closed: WD,
+          closedDrawing: HD,
+          closedHighlight: null !== oD,
+          pad: "pad" === FD
+        }),
+        "aria-hidden": !!WD || void 0,
+        onMouseDown: WD ? void 0 : DD => {
+          DD.target === DD.currentTarget && QD()
+        },
+        children: (0, ID.jsx)(rD.b, {
+          slots: aD,
+          highlightedSlotIdx: DJ,
+          centreLabel: JJ,
+          onSelect: WD ? void 0 : DD => {
+            QD(), XD(DD)
+          }
+        }, gD)
+      })
+    }))
+  },
+  11966: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => xD,
+      d: () => UD
+    });
+    var kD = FD(2688);
+    const sD = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      UD = DD => "string" === typeof DD.icon && "" !== DD.icon && "string" === typeof DD.keycode && sD.test(DD.keycode),
+      xD = DD => "Space" === DD ? "_" : kD.i[DD]
+  },
+  12028: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => sD
+    });
+    var kD = FD(18);
+
+    function sD() {
+      return !kD.e.get("isTouchScreen") && null !== document.pointerLockElement
+    }
+  },
+  12054: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => jD,
+      e: () => hD,
+      h: () => yD,
+      l: () => LD,
+      n: () => rD,
+      r: () => BD,
+      u: () => GD
+    });
+    var kD = FD(66),
+      sD = FD(4157),
+      UD = FD(22),
+      xD = FD(18),
+      dD = FD(12062),
+      uD = FD(12050),
+      pD = FD(892),
+      zD = FD(4764);
+    const jD = 2e3,
+      tD = 2,
+      eD = 8;
+
+    function yD(DD, JD) {
+      let {
+        lowPriority: FD = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kD = DD.map((DD => {
+        const JD = new Image;
+        return FD && (JD.fetchPriority = "low"), JD.src = DD, JD.decode().catch((() => {}))
+      }));
+      return new Promise((DD => {
+        const FD = setTimeout((() => {
+          DD("timed out")
+        }), JD);
+        Promise.all(kD).then((() => {
+          clearTimeout(FD), DD("decoded")
+        }))
+      }))
+    }
+
+    function hD(DD) {
+      let JD = 0,
+        FD = 0;
+      const kD = () => {
+        JD++, JD > tD ? DD() : FD = requestAnimationFrame(kD)
+      };
+      return FD = requestAnimationFrame(kD), () => {
+        cancelAnimationFrame(FD)
+      }
+    }
+
+    function rD(DD) {
+      let JD = () => {};
+      const FD = () => {
+        JD = (0, pD.d)((JD => {
+          JD.timeRemaining() < eD ? FD() : DD()
+        }))
+      };
+      return FD(), () => {
+        JD()
+      }
+    }
+
+    function GD(DD, JD) {
+      let FD = () => {},
+        kD = null;
+      const sD = () => {
+        FD = DD((() => {
+          const DD = (0, zD.c)();
+          null !== DD ? (kD = DD, JD(DD)) : FD = (0, zD.m)(sD)
+        }))
+      };
+      return sD(), () => {
+        var DD;
+        FD(), null === (DD = kD) || void 0 === DD || DD()
+      }
+    }
+
+    function BD(DD, JD) {
+      return GD((JD => function(DD, JD) {
+        let FD, kD = !1,
+          sD = () => {};
+        const UD = () => {
+          if (kD) return;
+          const xD = DD.pollMsUntilIdle();
+          xD > 0 ? FD = setTimeout(UD, xD) : sD = (0, pD.d)((FD => {
+            kD || (FD.timeRemaining() < eD || DD.pollMsUntilIdle() > 0 ? UD() : JD())
+          }))
+        };
+        return UD(), () => {
+          kD = !0, clearTimeout(FD), sD()
+        }
+      }(DD, JD)), JD)
+    }
+
+    function LD(DD, JD) {
+      let {
+        drawsOnShow: FD = !1,
+        keepsWatching: pD = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const zD = FD || pD,
+        jD = (0, sD.o)(),
+        [tD, eD] = (0, kD.useState)((() => jD.shown || !zD && xD.e.get("isAppSkipped"))),
+        [yD, rD] = (0, kD.useState)(!1);
+      return (0, kD.useEffect)((() => {
+        if (tD) return;
+        let FD, kD = !1,
+          sD = () => {},
+          yD = performance.now(),
+          GD = () => {},
+          LD = !zD,
+          SD = null,
+          fD = null,
+          nD = !1,
+          qD = null,
+          ID = () => {};
+        const cD = () => {
+            var DD;
+            ID(), null === (DD = qD) || void 0 === DD || DD.stop(), qD = null
+          },
+          CD = JD => {
+            kD || (kD = !0, cD(), eD(!0), (0, dD.D)(DD, JD, performance.now() - yD))
+          },
+          ZD = zD ? () => {} : jD.whenShown((() => {
+            CD("cut short as the in-game UI showed")
+          })),
+          VD = UD.h.subscribe("appManagerUpdated|isAppSkipped", (JD => {
+            if (JD && LD && pD && null !== fD) FD = fD, LD = !1, nD = !0, sD(), sD = () => {}, cD(), ID = () => {}, rD(!0), SD = FD, (0, dD.D)(DD, "paused by a full-screen prompt", performance.now() - yD);
+            else if (JD && LD) CD("cut short by a full-screen prompt");
+            else if (!JD && null !== SD) {
+              const DD = SD;
+              SD = null, DD()
+            }
+            var FD
+          }));
+        return LD && xD.e.get("isAppSkipped") && CD("cut short by a full-screen prompt"), kD || JD({
+          over: () => kD,
+          paused: () => nD,
+          afterFrames: DD => {
+            nD || (sD = hD((() => {
+              kD || nD || DD()
+            })))
+          },
+          whenShown: DD => {
+            const JD = () => {
+              kD || (LD = !0, nD ? (nD = !1, DD(), rD(!1)) : (yD = performance.now(), DD()))
+            };
+            pD && (fD = JD), GD = jD.whenShown((() => {
+              xD.e.get("isAppSkipped") ? SD = JD : JD()
+            }))
+          },
+          whenIdle: DD => {
+            nD || (ID = BD(qD ??= (0, uD.e)(), (JD => {
+              kD || nD ? JD() : DD(JD)
+            })))
+          },
+          after: (DD, JD) => {
+            FD = setTimeout((() => {
+              kD || JD()
+            }), DD)
+          },
+          finish: CD
+        }), () => {
+          kD = !0, clearTimeout(FD), sD(), cD(), ZD(), GD(), UD.h.unsubscribe(VD)
+        }
+      }), []), !tD && !yD
+    }
+  },
+  12024: (DD, JD, FD) => {
+    FD.d(JD, {
+      B: () => zD,
+      D: () => tD,
+      E: () => eD,
+      e: () => UD,
+      f: () => dD,
+      i: () => pD,
+      l: () => uD,
+      o: () => xD,
+      p: () => sD,
+      r: () => kD,
+      v: () => yD,
+      z: () => jD
+    });
+    const kD = 14,
+      sD = 6,
+      UD = (kD + sD) / 2,
+      xD = 200,
+      dD = xD / 2,
+      uD = xD / 2 - 1,
+      pD = sD / kD * (xD / 2),
+      zD = (DD, JD) => -Math.PI / 2 + 2 * DD * Math.PI / JD,
+      jD = (DD, JD, FD) => {
+        const kD = 2 * Math.PI / FD;
+        return (Math.round((Math.atan2(JD, DD) + Math.PI / 2) / kD) % FD + FD) % FD
+      },
+      tD = .5,
+      eD = (DD, JD, FD) => Math.hypot(DD.x, DD.y) < tD ? FD : jD(DD.x, DD.y, JD),
+      yD = (DD, JD, FD, kD, sD) => {
+        const UD = Math.PI / JD,
+          xD = zD(DD, JD),
+          dD = xD - UD,
+          uD = xD + UD,
+          pD = (DD, JD) => `${FD+DD*Math.cos(JD)} ${FD+DD*Math.sin(JD)}`;
+        return [`M ${pD(kD,dD)}`, `L ${pD(sD,dD)}`, `A ${sD} ${sD} 0 0 1 ${pD(sD,uD)}`, `L ${pD(kD,uD)}`, `A ${kD} ${kD} 0 0 0 ${pD(kD,dD)}`, "Z"].join(" ")
+      }
+  },
+  12045: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => jD,
+      c: () => eD,
+      f: () => yD
+    });
+    var kD = FD(66),
+      sD = FD(18),
+      UD = FD(12050),
+      xD = FD(12054),
+      dD = FD(4764),
+      uD = FD(12018),
+      pD = FD(12062),
+      zD = FD(1633);
+    const jD = 150,
+      tD = 1e3;
+
+    function eD() {
+      const DD = (0, zD.j)("wheelClosedDraw");
+      return "zero" === DD || "off" === DD ? DD : "nearZero"
+    }
+
+    function yD(DD, JD) {
+      const [FD, zD] = (0, kD.useState)(!1), [yD, hD] = (0, kD.useState)(!1), [rD, GD] = (0, kD.useState)(null), [BD, LD] = (0, kD.useState)(0), SD = (0, kD.useRef)(null), fD = (0, kD.useRef)(DD);
+      fD.current = DD;
+      const nD = (0, kD.useRef)(JD);
+      nD.current = JD;
+      const qD = (0, kD.useRef)(!1),
+        ID = (0, kD.useCallback)((() => {
+          qD.current && (qD.current = !1, (0, pD.j)(fD.current))
+        }), []);
+      (0, kD.useEffect)((() => ID), [ID]);
+      const cD = (0, kD.useCallback)((DD => {
+        const JD = SD.current;
+        qD.current = !0, (0, pD.p)(DD, fD.current, null !== JD), null !== JD && (JD(), LD((DD => DD + 1))), zD(!0)
+      }), []);
+      return (0, kD.useEffect)((() => {
+        const DD = eD();
+        if ("off" === DD) return void(0, pD.f)();
+        const JD = "nearZero" === DD,
+          FD = JD ? "closed draw" : "closed raster at opacity 0",
+          kD = (0, UD.e)(),
+          yD = performance.now();
+        let rD, BD = !1,
+          LD = () => {},
+          qD = () => {};
+        const ID = () => {
+            LD(), qD(), clearTimeout(rD)
+          },
+          cD = DD => {
+            BD = !0, kD.stop(), (0, pD.l)(DD, performance.now() - yD, JD ? .004 : 0)
+          },
+          CD = DD => {
+            LD = (0, xD.r)(kD, (JD => {
+              if (nD.current() || sD.e.get("isAppSkipped")) return JD(), void(rD = setTimeout((() => {
+                CD(DD)
+              }), tD));
+              DD(JD)
+            }))
+          },
+          ZD = () => {
+            CD((DD => {
+              if ((0, dD.i)("emote wheel highlight")) return DD(), void cD("its highlight drawn in the join's waits");
+              const kD = (0, uD.k)(fD.current);
+              if (kD < 0) return DD(), void cD("with no emote to highlight");
+              const sD = () => {
+                SD.current = null, GD(null), hD(!1)
+              };
+              SD.current = () => {
+                ID(), sD(), ZD()
+              }, hD(JD), GD(kD);
+              const UD = (0, dD.k)("emote wheel highlight");
+              qD = (0, xD.e)((() => {
+                rD = setTimeout((() => {
+                  sD(), (0, pD.m)(FD, fD.current), JD && UD(), DD(), cD("with its highlight")
+                }), jD)
+              }))
+            }))
+          };
+        return CD((DD => {
+          zD(!0), hD(JD);
+          const kD = (0, dD.k)("emote wheel closed");
+          qD = (0, xD.e)((() => {
+            hD(!1), (0, pD.m)(FD, fD.current), JD && kD(), DD(), (0, dD.i)("emote wheel highlight") ? cD("its highlight drawn in the join's waits") : (0, xD.h)((0, uD.f)(fD.current), xD.d).then((() => {
+              BD || ZD()
+            }))
+          }))
+        })), () => {
+          BD = !0, ID(), kD.stop(), SD.current = null
+        }
+      }), []), {
+        keptInPlace: FD,
+        closedDrawing: yD,
+        closedHighlightSlotIdx: rD,
+        faceKey: BD,
+        noteOpen: cD,
+        noteClose: ID
+      }
+    }
+  },
+  12094: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD
+    });
+    var kD = FD(66),
+      sD = FD(11990),
+      UD = FD(4150);
+
+    function xD() {
+      const DD = (0, UD.n)("shopInfo"),
+        [, JD] = (0, kD.useState)((() => (0, sD.e)(DD)));
+      return (0, UD.j)("shopInfo", (DD => {
+        JD((0, sD.e)(DD))
+      })), !(0, sD.e)(DD)
+    }
+  },
+  11961: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => UD,
+      c: () => xD,
+      e: () => dD,
+      i: () => sD
+    });
+    var kD = FD(11966);
+    const sD = DD => {
+        const JD = [];
+        DD.holdingGun && JD.push({
+          kind: "reload"
+        }), DD.touchscreenActionButton && JD.push({
+          kind: "touchButton",
+          label: DD.touchscreenActionButton
+        });
+        for (const UD of null !== (FD = null === (sD = DD.customButtons) || void 0 === sD ? void 0 : sD.filter(kD.d)) && void 0 !== FD ? FD : []) {
+          var FD, sD;
+          JD.push({
+            kind: "customButton",
+            id: UD.id,
+            icon: UD.icon,
+            description: UD.description
+          })
+        }
+        return JD
+      },
+      UD = DD => DD.length >= 2,
+      xD = DD => "specialAction" !== DD.kind,
+      dD = (DD, JD) => {
+        if (null === DD || null === JD) return DD === JD;
+        if (DD.kind !== JD.kind) return !1;
+        switch (DD.kind) {
+          case "reload":
+            return !0;
+          case "specialAction":
+            return DD.action === JD.action;
+          case "customButton":
+            return DD.id === JD.id && DD.icon === JD.icon;
+          case "touchButton":
+            return DD.label === JD.label
+        }
+      }
+  },
+  11955: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => zD,
+      d: () => eD,
+      g: () => jD,
+      h: () => yD
+    });
+    var kD = FD(66),
+      sD = FD(22),
+      UD = FD(1855),
+      xD = FD(11961),
+      dD = FD(11969);
+    let uD = null;
+    const pD = () => uD,
+      zD = DD => {
+        (0, xD.e)(uD, DD) || (uD = DD, sD.h.zj(dD.f, uD))
+      },
+      jD = () => {
+        const [DD, JD] = (0, kD.useState)(pD);
+        return (0, UD.f)(dD.f, JD), DD
+      };
+    let tD = !1;
+    const eD = DD => {
+        DD !== tD && (tD = DD, sD.h.zj(dD.i, DD))
+      },
+      yD = () => {
+        const [DD, JD] = (0, kD.useState)(tD);
+        return (0, UD.f)(dD.i, JD), DD
+      }
+  },
+  11969: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => UD,
+      f: () => kD,
+      i: () => sD,
+      l: () => dD,
+      p: () => uD,
+      s: () => pD,
+      u: () => xD
+    });
+    const kD = "controllerActionHintChanged",
+      sD = "controllerActionWheelHintChanged",
+      UD = "controllerOpenChat",
+      xD = "controllerSneakToggledChanged",
+      dD = "controllerAttackLatchedChanged",
+      uD = "controllerDropStackHoldChanged",
+      pD = "controllerPickBlockHintChanged"
+  },
+  11879: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => xD,
+      f: () => UD,
+      h: () => uD,
+      k: () => dD
+    });
+    var kD = FD(1855),
+      sD = FD(1825);
+    const UD = "controllerInventoryCursorChanged",
+      xD = {
+        showing: !1,
+        kind: null,
+        holding: !1,
+        slotHasItem: !1,
+        pressHints: null,
+        hasCategories: !1,
+        hasList: !1,
+        openButtonCloses: !1,
+        steppingSlots: !1,
+        quickMoveToHotbar: !1,
+        dropStackHold: null,
+        hotbarPicking: !1
+      },
+      dD = () => {
+        var DD, JD;
+        return (0, kD.i)(UD, null !== (DD = null === (JD = (0, sD.g)()) || void 0 === JD ? void 0 : JD.getInventoryCursorState()) && void 0 !== DD ? DD : xD)
+      },
+      uD = () => {
+        var DD, JD;
+        return null !== (DD = null === (JD = (0, sD.g)()) || void 0 === JD ? void 0 : JD.isPadSteppingSlots()) && void 0 !== DD && DD
+      }
+  },
+  11870: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => tD,
+      e: () => dD,
+      g: () => uD,
+      k: () => xD,
+      o: () => UD,
+      s: () => zD,
+      t: () => jD
+    });
+    let kD = null;
+    const sD = new Set,
+      UD = DD => (kD = DD, () => {
+        if (kD === DD) {
+          kD = null;
+          for (const DD of sD) DD()
+        }
+      }),
+      xD = DD => (sD.add(DD), () => {
+        sD.delete(DD)
+      }),
+      dD = () => kD,
+      uD = () => null !== kD;
+    let pD = null;
+    const zD = DD => {
+        pD = DD
+      },
+      jD = () => {
+        const DD = pD;
+        return pD = null, DD
+      },
+      tD = (DD, JD) => {
+        var FD, kD;
+        return null !== (FD = null !== (kD = DD.find((DD => DD.element === JD))) && void 0 !== kD ? kD : DD.find((DD => DD.element.contains(JD)))) && void 0 !== FD ? FD : null
+      }
+  },
+  11887: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD,
+      f: () => xD
+    });
+    var kD = FD(66);
+    const sD = new WeakMap,
+      UD = DD => {
+        var JD, FD;
+        return null !== (JD = null === (FD = sD.get(DD)) || void 0 === FD ? void 0 : FD.current) && void 0 !== JD ? JD : null
+      },
+      xD = (DD, JD) => {
+        const FD = (0, kD.useRef)(JD);
+        FD.current = JD;
+        const UD = (0, kD.useRef)(null);
+        (0, kD.useEffect)((() => {
+          const JD = DD.current,
+            kD = UD.current;
+          JD !== kD && (kD && sD.get(kD) === FD && sD.delete(kD), UD.current = JD, JD && sD.set(JD, FD))
+        })), (0, kD.useEffect)((() => () => {
+          const DD = UD.current;
+          DD && sD.get(DD) === FD && sD.delete(DD), UD.current = null
+        }), [])
+      }
+  },
+  12082: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => xD,
+      i: () => uD,
+      l: () => dD
+    });
+    FD(22);
+    var kD = FD(2705),
+      sD = FD(1825),
+      UD = FD(1812);
+    const xD = DD => {
+        var JD, FD;
+        return (0, UD.j)() && null !== (JD = null === (FD = (0, sD.g)()) || void 0 === FD ? void 0 : FD.getGlyphForNoaAction(DD)) && void 0 !== JD ? JD : null
+      },
+      dD = "controllerGlyph:",
+      uD = DD => DD.startsWith(dD);
+    UD.d, kD.e, kD.d
+  },
+  11342: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => xD,
+      f: () => uD,
+      g: () => UD
+    });
+    const kD = (DD, JD) => {
+        var FD, kD;
+        return null !== (FD = DD && (null === (kD = Object.getOwnPropertyDescriptor(DD, JD)) || void 0 === kD ? void 0 : kD.get)) && void 0 !== FD ? FD : null
+      },
+      sD = DD => {
+        const JD = DD.vendorName;
+        return "string" === typeof JD ? JD : void 0
+      },
+      UD = DD => {
+        const JD = DD;
+        return {
+          index: JD.index,
+          id: JD.id,
+          connected: JD.connected,
+          mapping: JD.mapping,
+          buttons: Array.from(JD.buttons, (DD => ({
+            pressed: DD.pressed,
+            value: DD.value
+          }))),
+          axes: Array.from(JD.axes),
+          vendorName: sD(DD)
+        }
+      },
+      xD = ((DD, JD) => {
+        const FD = kD(DD, "index"),
+          UD = kD(DD, "id"),
+          xD = kD(DD, "connected"),
+          dD = kD(DD, "mapping"),
+          uD = kD(DD, "buttons"),
+          pD = kD(DD, "axes"),
+          zD = kD(JD, "pressed"),
+          jD = kD(JD, "value");
+        return FD && UD && xD && dD && uD && pD && zD && jD ? DD => {
+          const JD = uD.call(DD),
+            kD = pD.call(DD),
+            tD = {
+              index: Number(FD.call(DD)),
+              id: String(UD.call(DD)),
+              connected: !0 === xD.call(DD),
+              mapping: String(dD.call(DD)),
+              buttons: [],
+              axes: [],
+              vendorName: sD(DD)
+            };
+          for (let FD = 0; FD < JD.length; FD++) tD.buttons.push({
+            pressed: !0 === zD.call(JD[FD]),
+            value: Number(jD.call(JD[FD]))
+          });
+          for (let FD = 0; FD < kD.length; FD++) tD.axes.push(Number(kD[FD]));
+          return tD
+        } : null
+      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
+      dD = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      uD = () => dD ? dD.call(navigator) : []
+  },
+  11348: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => sD
+    });
+    const kD = DD => ({
+        pressed: DD,
+        value: DD ? 1 : 0
+      }),
+      sD = DD => {
+        const JD = JD => {
+            var FD;
+            return null !== (FD = DD.buttons[JD]) && void 0 !== FD ? FD : kD(!1)
+          },
+          FD = JD => {
+            var FD;
+            return null !== (FD = DD.axes[JD]) && void 0 !== FD ? FD : 0
+          },
+          sD = DD.axes.length > 9,
+          UD = sD ? (DD => {
+            const JD = 0 !== DD;
+            return {
+              up: JD && (DD >= -1 && DD < -.7 || DD >= .95 && DD <= 1),
+              right: JD && DD >= -.75 && DD < -.1,
+              down: JD && DD >= -.2 && DD < .45,
+              left: JD && DD >= .4 && DD <= 1
+            }
+          })(FD(9)) : {
+            up: FD(5) < -.5,
+            down: FD(5) > .5,
+            left: FD(4) < -.5,
+            right: FD(4) > .5
+          };
+        return {
+          ...DD,
+          mapping: "standard",
+          buttons: [JD(1), JD(2), JD(0), JD(3), JD(4), JD(5), JD(6), JD(7), JD(8), JD(9), JD(10), JD(11), kD(UD.up), kD(UD.down), kD(UD.left), kD(UD.right), JD(12)],
+          axes: [FD(0), FD(1), FD(2), FD(sD ? 5 : 3)]
+        }
+      }
+  },
+  11924: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD,
+      h: () => sD
+    });
+    let kD = null;
+    const sD = function(DD) {
+        const JD = {
+          cycle: DD,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return kD = JD, () => {
+          kD === JD && (kD = null)
+        }
+      },
+      UD = () => {
+        var DD;
+        return null !== (DD = kD) && void 0 !== DD && DD.canCycle() ? kD.cycle : null
+      }
+  },
+  12038: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => sD,
+      h: () => xD,
+      j: () => UD,
+      l: () => kD,
+      n: () => dD,
+      o: () => pD,
+      r: () => zD
+    });
+    const kD = "controllerActionWheelOpen",
+      sD = "controllerActionWheelAim",
+      UD = "controllerActionWheelCommit",
+      xD = "controllerActionWheelClose",
+      dD = "controllerActionWheelPick";
+    let uD = !1;
+    const pD = () => uD,
+      zD = DD => {
+        uD = DD
+      }
+  },
+  12036: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => UD,
+      f: () => sD
+    });
+    let kD = 0;
+    const sD = () => {
+        kD++
+      },
+      UD = () => kD
+  },
+  11916: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => uD,
+      e: () => sD,
+      f: () => xD,
+      j: () => UD,
+      m: () => kD,
+      n: () => pD
+    });
+    const kD = "controllerQuickChatWheelOpen",
+      sD = "controllerQuickChatWheelAim",
+      UD = "controllerQuickChatWheelCommit",
+      xD = "controllerQuickChatWheelClose";
+    let dD = !1;
+    const uD = () => dD,
+      pD = DD => {
+        dD = DD
+      }
+  },
+  12062: (DD, JD, FD) => {
+    FD.d(JD, {
+      D: () => yD,
+      G: () => bD,
+      H: () => eD,
+      c: () => rD,
+      e: () => hD,
+      f: () => SD,
+      j: () => ED,
+      l: () => GD,
+      m: () => iD,
+      p: () => KD,
+      s: () => ID,
+      v: () => BD,
+      z: () => LD
+    });
+    var kD = FD(22),
+      sD = FD(12067),
+      UD = FD(12071),
+      xD = FD(1633);
+    const dD = 40;
+    let uD = !1,
+      pD = null,
+      zD = null,
+      jD = 0;
+
+    function tD() {
+      let DD = 0;
+      return JD => {
+        DD >= dD || (DD++, (0, xD.h)("frame", `${JD} at ${(0,UD.d)(performance.now())} ms${DD===dD?" (last of these lines)":""}`))
+      }
+    }
+
+    function eD() {
+      if (jD = 0, uD) return;
+      uD = !0, document.hidden && (pD = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (pD = performance.now(), zD = null) : zD = performance.now()
+      }));
+      const DD = tD();
+      kD.h.subscribe("cameraZoomSet", (JD => {
+        0 === jD && JD > 0 ? DD(`zoom left first person (to ${JD.toFixed(1)})`) : jD > 0 && 0 === JD && DD("zoom back to first person"), jD = JD
+      }));
+      const JD = tD(),
+        FD = {
+          requestEmoteWheelHoldOpen: "held key",
+          requestToggleEmoteWheel: "toggle",
+          requestEmoteWheelPadOpen: "pad",
+          requestEmoteRepeatLast: "pad tap, or the last emote"
+        };
+      for (const [sD, UD] of Object.entries(FD)) kD.h.subscribe(sD, (() => {
+        JD(`emote wheel asked for (${UD})`)
+      }))
+    }
+
+    function yD(DD, JD, FD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `${DD} prewarm ${JD} after ${Math.round(FD)} ms, at ${(0,UD.d)(performance.now())} ms`)
+    }
+
+    function hD(DD, JD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `chat effect prewarm scope ${DD}, worn in the room: [${JD.join(", ")}], at ${(0,UD.d)(performance.now())} ms`)
+    }
+
+    function rD(DD, JD, FD) {
+      if ((0, xD.n)("frame")) {
+        const kD = "menu" === FD ? "for the menu's tiles" : "for a player present";
+        (0, xD.h)("frame", `chat effect prewarm drew ${DD} ${kD} after ${Math.round(JD)} ms, at ${(0,UD.d)(performance.now())} ms`)
+      }
+    }
+
+    function GD(DD, JD, FD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `emote wheel drawn closed (opacity ${FD}) ${DD} after ${Math.round(JD)} ms, at ${(0,UD.d)(performance.now())} ms`)
+    }
+
+    function BD(DD, JD, FD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `join wait prewarm ${DD} ${JD} after ${Math.round(FD)} ms, at ${(0,UD.d)(performance.now())} ms`)
+    }
+
+    function LD(DD) {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `join wait prewarm off (${DD}), at ${(0,UD.d)(performance.now())} ms`)
+    }
+
+    function SD() {
+      (0, xD.n)("frame") && (0, xD.h)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,UD.d)(performance.now())} ms`)
+    }
+    const fD = 1e3,
+      nD = 5e3,
+      qD = {
+        watching: !1,
+        longestMs: 0,
+        frames: 0
+      };
+
+    function ID(DD) {
+      var JD;
+      qD.watching && (qD.frames++, qD.longestMs = Math.max(qD.longestMs, DD), null !== (JD = ZD) && void 0 !== JD && JD.tailOver && mD())
+    }
+    let cD = "unknown",
+      CD = null,
+      ZD = null,
+      VD = 0;
+
+    function bD(DD) {
+      cD = DD
+    }
+
+    function TD(DD) {
+      return DD.join(",")
+    }
+
+    function iD(DD, JD) {
+      CD = {
+        atMs: performance.now(),
+        by: DD,
+        slots: TD(JD)
+      }
+    }
+
+    function mD() {
+      var DD;
+      const JD = ZD;
+      if (null === JD) return;
+      ZD = null, null !== JD.timer && clearTimeout(JD.timer);
+      const {
+        longestMs: FD,
+        frames: kD
+      } = qD;
+      qD.watching = !1;
+      const sD = performance.now(),
+        uD = null !== (DD = JD.closedMs) && void 0 !== DD ? DD : sD,
+        pD = `to ${Math.round(sD-uD)} ms after its close ${Math.round(uD-JD.openedMs)} ms in`,
+        zD = 0 === kD ? "no drawn frames counted" : `longest frame ${(0,UD.d)(FD)} ms of ${kD}`;
+      VD++, (0, xD.h)("frame", `${JD.text}; ${zD} ${pD}${VD===dD?" (last of these lines)":""}`)
+    }
+
+    function KD(DD, JD, FD) {
+      if (null !== ZD && null === ZD.closedMs) return;
+      if (mD(), !(0, xD.n)("frame") || VD >= dD) return;
+      const kD = performance.now(),
+        uD = (0, sD.c)(),
+        jD = [`emote wheel opened (${DD}) at ${(0,UD.d)(kD)} ms`];
+      null === CD ? jD.push("never drawn before", null === uD ? "no render loss" : "a render loss before") : jD.push(`last drawn ${Math.round(kD-CD.atMs)} ms before (${CD.by})`, CD.slots === TD(JD) ? "slots same" : "slots changed", null !== uD && uD >= CD.atMs ? "a render loss since" : "no render loss since"), jD.push(FD ? "face drawn afresh" : "face same", function(DD) {
+        return null === pD ? "page not hidden since the frame topic started" : null === zD ? `page hidden ${Math.round(DD-pD)} ms before, not shown since` : `page last hidden ${Math.round(DD-pD)} ms before (for ${Math.round(zD-pD)} ms)`
+      }(kD), `backend ${cD}`), ZD = {
+        openedMs: kD,
+        closedMs: null,
+        tailOver: !1,
+        text: jD.join(", "),
+        timer: null
+      }, qD.longestMs = 0, qD.frames = 0, qD.watching = !0
+    }
+
+    function ED(DD) {
+      iD("open", DD);
+      const JD = ZD;
+      null !== JD && null === JD.closedMs && (JD.closedMs = performance.now(), JD.timer = setTimeout((() => {
+        JD.tailOver = !0, JD.timer = setTimeout(mD, nD)
+      }), fD))
+    }
+  },
+  12050: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => tD
+    });
+    var kD = FD(1564),
+      sD = FD(2484),
+      UD = FD(11342),
+      xD = FD(1837),
+      dD = FD(11348);
+    const uD = 2e3,
+      pD = 300,
+      zD = .25,
+      jD = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
+
+    function tD() {
+      let DD = performance.now();
+      const JD = new Set,
+        FD = new Set,
+        tD = kD => {
+          DD = performance.now(), kD instanceof KeyboardEvent ? "keyup" === kD.type ? ("Meta" === kD.key && JD.clear(), JD.delete(kD.code)) : kD.metaKey || JD.add(kD.code) : "pointerdown" === kD.type ? FD.add(kD.pointerId) : "pointerup" !== kD.type && "pointercancel" !== kD.type || FD.delete(kD.pointerId)
+        },
+        eD = () => {
+          JD.clear(), FD.clear()
+        };
+      for (const kD of jD) window.addEventListener(kD, tD, {
+        capture: !0,
+        passive: !0
+      });
+      return window.addEventListener("blur", eD), {
+        pollMsUntilIdle: () => {
+          const jD = performance.now();
+          return (JD.size > 0 || FD.size > 0 || "visible" !== document.visibilityState || (0, sD.g)(document.activeElement) || function() {
+            let DD = [];
+            try {
+              DD = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+            } catch {
+              return !1
+            }
+            for (const JD of DD) {
+              if (!JD) continue;
+              const DD = (0, UD.g)(JD),
+                FD = (0, xD.i)(DD) ? (0, dD.c)(DD) : DD,
+                kD = "standard" === FD.mapping ? FD.axes.slice(0, 4) : [];
+              if (FD.buttons.some((DD => DD.pressed)) || kD.some((DD => Math.abs(DD) > zD))) return !0
+            }
+            return !1
+          }()) && (DD = jD), Math.max(0, DD + ((0, kD.l)() ? pD : uD) - jD)
+        },
+        stop: () => {
+          for (const DD of jD) window.removeEventListener(DD, tD, {
+            capture: !0
+          });
+          window.removeEventListener("blur", eD)
         }
       }
     }
   },
-  41634: (OO, yO, EO) => {
-    function kO(OO) {
-      return OO.includes("Leaf Bed")
-    }
+  11990: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => xD
+    });
+    var kD = FD(11994),
+      sD = FD(723),
+      UD = FD(791);
 
-    function LO(OO) {
-      return / Bed(?: Head)?(?:\||$)/.test(OO) && !kO(OO)
+    function xD(DD) {
+      var JD, FD;
+      if ((0, sD.B)(DD)) return !0;
+      const xD = null !== (JD = null === (FD = UD.siteUsedData[UD.siteUsed]) || void 0 === FD ? void 0 : FD.adConfig.showRewardedAds) && void 0 !== JD && JD;
+      for (const sD in DD) {
+        const JD = DD[sD];
+        if (null !== JD && void 0 !== JD && JD.items)
+          for (const DD in JD.items)
+            if ((0, kD.n)(JD.items[DD], xD)) return !1
+      }
+      return !0
     }
-
-    function zO(OO) {
-      return OO.includes(" Strongbed")
-    }
-
-    function nO(OO) {
-      return kO(OO) || LO(OO) || zO(OO)
-    }
-    EO.d(yO, {
-      d: () => nO,
-      e: () => kO,
-      f: () => zO,
-      g: () => LO
-    })
-  }
+  },
+  12079: () => {}
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

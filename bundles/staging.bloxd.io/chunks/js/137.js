@@ -1,1146 +1,926 @@
 export const id = 137;
 export const ids = [137];
 export const modules = {
-  7446: (OO, yO, EO) => {
-    var kO = EO(7449);
-
-    function LO() {}
-
-    function zO() {}
-    zO.resetWarningCache = LO, OO.exports = function() {
-      function OO(OO, yO, EO, LO, zO, nO) {
-        if (nO !== kO) {
-          var dO = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw dO.name = "Invariant Violation", dO
-        }
-      }
-
-      function yO() {
-        return OO
-      }
-      OO.isRequired = OO;
-      var EO = {
-        array: OO,
-        bigint: OO,
-        bool: OO,
-        func: OO,
-        number: OO,
-        object: OO,
-        string: OO,
-        symbol: OO,
-        any: OO,
-        arrayOf: yO,
-        element: OO,
-        elementType: OO,
-        instanceOf: yO,
-        node: OO,
-        objectOf: yO,
-        oneOf: yO,
-        oneOfType: yO,
-        shape: yO,
-        exact: yO,
-        checkPropTypes: zO,
-        resetWarningCache: LO
-      };
-      return EO.PropTypes = EO, EO
-    }
-  },
-  7444: (OO, yO, EO) => {
-    OO.exports = EO(7446)()
-  },
-  7449: OO => {
-    OO.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  37479: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => VO,
-      f: () => gO
+  44740: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => pD
     });
-    var kO = EO(58),
-      LO = EO(1631),
-      zO = EO(1358),
-      nO = EO(1772),
-      dO = EO(6040),
-      BO = EO(7395),
-      HO = EO(1431),
-      QO = EO(1461),
-      hO = EO(1265);
+    var kD = FD(9509),
+      sD = FD(4850),
+      UD = FD(7772),
+      xD = FD(44746),
+      dD = FD(1349);
+    const uD = {
+      none: {
+        title: "shaderPack:choiceNone",
+        subtitle: "shaderPack:noneSubtitle"
+      },
+      low: {
+        title: "shaderPack:choiceLow",
+        subtitle: "shaderPack:lowSubtitle"
+      },
+      high: {
+        title: "shaderPack:choiceHigh",
+        subtitle: "shaderPack:highSubtitle"
+      },
+      ultra: {
+        title: "shaderPack:choiceUltra",
+        subtitle: "shaderPack:ultraSubtitle"
+      },
+      custom: {
+        title: "shaderPack:choiceCustom",
+        subtitle: "shaderPack:customSubtitle"
+      }
+    };
 
-    function VO(OO) {
+    function pD(DD) {
       let {
-        loading: yO,
-        schematics: EO,
-        onSchematicPicked: kO,
-        selectedSchematicIdList: LO = [],
-        disableAutoExport: BO
-      } = OO;
-      const {
-        t: HO
-      } = (0, zO.B)();
-      return (0, hO.jsxs)("div", {
-        className: "SchematicList",
-        children: [yO && (0, hO.jsx)(nO.d, {}), !yO && 0 === EO.length && (0, hO.jsx)("div", {
-          className: "NoSchematicsText",
-          children: HO("worldBuilder:noSavedSchematic")
-        }), !yO && EO.map((OO => (0, hO.jsx)(dO.d, {
-          source: {
-            type: "schematic",
-            schematic: OO
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            kO(OO)
-          },
-          isSelected: LO.includes(OO.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: OO.isAutoExported && BO,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, OO.schematicId)))]
+        value: JD,
+        onChange: FD,
+        busy: pD,
+        presetsDisabled: zD,
+        onlyNone: jD,
+        ownPackName: tD,
+        t: eD
+      } = DD;
+      const yD = xD.c.map((DD => {
+        const JD = uD[DD];
+        return {
+          value: DD,
+          label: (0, dD.jsxs)(dD.Fragment, {
+            children: [(0, dD.jsx)("span", {
+              className: "ShaderPackChoiceTitle",
+              children: eD(JD.title)
+            }), (0, dD.jsx)("span", {
+              className: "ShaderPackChoiceSubtitle",
+              children: "custom" === DD && null !== tD ? (0, UD.f)(eD, "shaderPack:customSubtitlePack", {
+                name: tD
+              }) : eD(JD.subtitle)
+            })]
+          }),
+          disabled: pD || jD && "none" !== DD || (0, kD.isShaderPackPreset)(DD) && zD
+        }
+      }));
+      return (0, dD.jsx)(sD.c, {
+        className: "ShaderPackChoices",
+        options: yD,
+        value: JD,
+        onChange: FD,
+        ariaLabel: eD("settingsMenu:shaderPack")
       })
     }
+  },
+  9466: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => dD,
+      g: () => uD
+    });
+    var kD = FD(1788),
+      sD = FD(7772),
+      UD = FD(1349);
+    const xD = {
+      strict: "shaderPack:variantStrict",
+      nonStrict: "shaderPack:variantNonStrict",
+      terrain: "shaderPack:variantTerrain",
+      liquid: "shaderPack:variantLiquid",
+      model: "shaderPack:variantModel",
+      sky: "shaderPack:variantSky"
+    };
 
-    function tO(OO) {
+    function dD(DD) {
       let {
-        ownedSchematics: yO,
-        currentWorldSchematicId: EO,
-        onClose: LO
-      } = OO;
-      const {
-        t: nO
-      } = (0, zO.B)(), [dO, tO] = (0, kO.useState)(null);
-      return (0, hO.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === dO && (0, hO.jsxs)(hO.Fragment, {
-          children: [(0, hO.jsx)(QO.c, {
-            role: "heading",
-            "aria-level": 1,
-            children: nO("worldBuilder:schematicList")
-          }), (0, hO.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, hO.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: nO("worldBuilder:clickSchematicForOptions")
-            }), (0, hO.jsx)(HO.b, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, hO.jsx)(VO, {
-                loading: !1,
-                schematics: yO,
-                onSchematicPicked: OO => {
-                  tO(OO)
-                },
-                disableAutoExport: !1
+        diagnostics: JD,
+        more: FD = 0,
+        t: kD
+      } = DD;
+      return (0, UD.jsxs)("ul", {
+        className: "ShaderPackDiagnostics",
+        children: [JD.map(((DD, JD) => {
+          const FD = (0, sD.d)(DD),
+            dD = function(DD, JD) {
+              const FD = (0, sD.c)(null !== DD && void 0 !== DD ? DD : []);
+              if (0 === FD.length) return null;
+              return FD.map((DD => DD.map((DD => JD(xD[DD]))).join(", "))).join("; ")
+            }(DD.variants, kD);
+          return (0, UD.jsxs)("li", {
+            children: [FD && (0, UD.jsx)("span", {
+              className: "ShaderPackDiagnosticLocation",
+              children: FD
+            }), DD.message, dD && (0, UD.jsx)("span", {
+              className: "ShaderPackDiagnosticVariants",
+              children: kD("shaderPack:onlyIn", {
+                variants: dD
               })
             })]
-          })]
-        }), null !== dO && (0, hO.jsx)(BO.i, {
-          schematic: dO,
-          inSourceWorld: dO.schematicId === EO,
-          onSchematicUpdate: OO => {
-            tO(OO)
-          },
-          onClose: () => {
-            tO(null), LO()
-          }
-        })]
-      })
-    }
-
-    function gO(OO) {
-      let {
-        ownedSchematics: yO,
-        currentWorldSchematicId: EO,
-        onClose: kO
-      } = OO;
-      LO.NotificationProvider.showCustomPopup({
-        body: OO => (0, hO.jsx)(tO, {
-          ownedSchematics: yO,
-          currentWorldSchematicId: EO,
-          onClose: OO
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: kO,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  7374: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => VO
-    });
-    var kO = EO(1230),
-      LO = EO.n(kO),
-      zO = EO(1674),
-      nO = EO(1772),
-      dO = EO(4856),
-      BO = EO(741),
-      HO = EO(4804),
-      QO = EO(6079),
-      hO = EO(1265);
-
-    function VO(OO) {
-      let {
-        game: yO
-      } = OO;
-      const EO = (0, BO.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        kO = (0, HO.g)(yO, EO),
-        VO = (0, dO.f)(kO),
-        tO = void 0 !== VO.blurhash;
-      return (0, hO.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [VO.isLoading && !tO && (0, hO.jsx)(nO.d, {
-          loaderType: "Secondary"
-        }), !VO.failed && (null !== VO.src || tO) && (0, hO.jsx)("div", {
-          className: LO()("SchematicImage", QO.h, {
-            SchematicImageFadeIn: VO.fadeIn && !tO
-          }),
-          style: (0, QO.e)(VO),
-          children: (0, hO.jsx)(QO.b, {
-            image: VO
-          })
-        }), VO.failed && (0, hO.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, hO.jsx)(zO.c, {
-            name: "face-dizzy"
+          }, JD)
+        })), FD > 0 && (0, UD.jsx)("li", {
+          children: kD("shaderPack:moreErrors", {
+            count: String(FD)
           })
         })]
       })
     }
-  },
-  7479: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => bO
-    });
-    var kO = EO(58),
-      LO = EO(1230),
-      zO = EO.n(LO),
-      nO = EO(7438),
-      dO = EO(1772),
-      BO = EO(1358),
-      HO = EO(5698),
-      QO = EO(5813),
-      hO = EO(1674),
-      VO = EO(5700),
-      tO = EO(7483),
-      gO = EO(7491),
-      wO = EO(1265);
 
-    function bO(OO) {
+    function uD(DD) {
       let {
-        folderName: yO,
-        onTexturePackUpdated: LO,
-        disabled: bO = !1,
-        maxFileSizeMb: DO,
-        packOwner: UO
-      } = OO;
+        className: JD,
+        label: FD,
+        diagnostics: sD,
+        t: xD
+      } = DD;
+      return 0 === sD.length ? null : (0, UD.jsxs)(UD.Fragment, {
+        children: [(0, UD.jsxs)("div", {
+          className: JD,
+          children: [(0, UD.jsx)(kD.e, {
+            name: "triangle-exclamation"
+          }), " ", xD(FD)]
+        }), (0, UD.jsx)(dD, {
+          diagnostics: sD,
+          t: xD
+        })]
+      })
+    }
+  },
+  9471: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => hD,
+      e: () => rD
+    });
+    var kD = FD(66),
+      sD = FD(1319),
+      UD = FD.n(sD),
+      xD = FD(7723),
+      dD = FD(1875),
+      uD = FD(1788),
+      pD = FD(1447),
+      zD = FD(9476),
+      jD = FD(5924),
+      tD = FD(7772),
+      eD = FD(7781),
+      yD = FD(1349);
+
+    function hD(DD) {
+      let {
+        busy: JD,
+        disabled: FD,
+        onFiles: kD,
+        footer: sD
+      } = DD;
       const {
-        t: RO
-      } = (0, BO.B)(), [KO, cO] = (0, kO.useState)(!1), [FO, fO] = (0, kO.useState)(null), [GO, ZO] = (0, kO.useState)(null), vO = (0, kO.useRef)(null);
-      async function JO(OO) {
-        cO(!0);
-        try {
-          const yO = await (0, HO.m)(OO);
-          if ("customGame" === UO && (0, QO.f)(yO)) return void fO(RO(QO.b));
-          if (void 0 !== DO) {
-            const OO = JSON.stringify(yO).length / 1048576;
-            if (OO > DO) return void fO(RO("customTexturePack:packTooBig", {
-              size: OO.toFixed(1),
-              max: DO
-            }))
-          }
-          fO(null), ZO(null), LO(yO), vO.current = yO,
-            function(OO, yO) {
-              const kO = OO.modelOverrides;
-              kO && Promise.all([EO.e(287), EO.e(286)]).then((() => EO(38447))).then((EO => {
-                let {
-                  packDisplayName: LO,
-                  refusedPackModels: zO,
-                  packModelSummary: nO
-                } = EO;
-                const dO = LO(OO.metaData);
-                yO(nO(dO, zO(dO, kO, !1)))
-              })).catch((OO => {
-                console.error("Checking the texture pack's models failed:", OO)
-              }))
-            }(yO, (OO => {
-              vO.current === yO && ZO(OO)
-            }))
-        } catch (yO) {
-          if (yO instanceof VO.d) {
-            const OO = "customTexturePack:invalidPack" !== yO.translationKey || (0, gO.c)() ? yO.translationKey : "customTexturePack:invalidPackZip";
-            fO((0, tO.i)(RO, OO, yO.params))
-          } else console.error("Couldn't read the texture pack", yO), fO(RO("customTexturePack:errorTitle"))
-        } finally {
-          cO(!1)
-        }
-      }
-      const {
-        getRootProps: pO,
-        getInputProps: mO,
-        isDragActive: jO,
-        open: sO
-      } = (0, nO.b)({
-        onDrop: JO,
+        t: zD
+      } = (0, pD.I)(), {
+        getRootProps: jD,
+        getInputProps: tD,
+        isDragActive: hD,
+        open: rD
+      } = (0, xD.d)({
+        onDrop: kD,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: bO
+        disabled: FD
       });
-      return (0, wO.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, wO.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [RO("settingsMenu:customTextureWarning"), ".", (0, wO.jsx)("br", {}), RO("settingsMenu:viewDocumentation"), ":", " ", (0, wO.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), FO && (0, wO.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [RO("general:error"), ": ", FO]
-        }), GO && (0, wO.jsx)("div", {
-          className: "CustomTextureError",
-          children: GO
-        }), (0, wO.jsxs)("div", {
-          ...pO({
-            className: zO()("CustomTextureFolderUpload", {
-              ActiveDrag: jO,
-              Disabled: bO
-            })
-          }),
-          children: [(0, wO.jsx)("input", {
-            ...mO({
-              webkitdirectory: "true"
-            })
-          }), KO && (0, wO.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, wO.jsx)(dO.d, {})
-          }), !KO && !jO && yO && (0, wO.jsxs)(wO.Fragment, {
-            children: [(0, wO.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, wO.jsx)(hO.c, {
-                name: "folder-image"
-              })
-            }), (0, wO.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: yO
-            })]
-          }), !KO && (jO || !yO) && (0, wO.jsxs)(wO.Fragment, {
-            children: [(0, wO.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, wO.jsx)(hO.c, {
+      return (0, yD.jsxs)("div", {
+        ...jD({
+          className: UD()("ShaderPackDropZone", {
+            ActiveDrag: hD,
+            Disabled: FD
+          })
+        }),
+        children: [(0, yD.jsx)("input", {
+          ...tD({
+            webkitdirectory: "true"
+          })
+        }), (0, yD.jsxs)("div", {
+          className: "ShaderPackDropZoneBody",
+          children: [JD && (0, yD.jsx)(dD.c, {}), !JD && (0, yD.jsxs)(yD.Fragment, {
+            children: [(0, yD.jsx)("div", {
+              className: "ShaderPackDropZoneIcon",
+              children: (0, yD.jsx)(uD.e, {
                 name: "up-from-bracket"
               })
-            }), (0, wO.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: RO((0, gO.c)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            }), (0, yD.jsx)("div", {
+              className: "ShaderPackDropZoneInstructions",
+              children: zD((0, eD.f)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, yD.jsx)(eD.e, {
+              disabled: FD,
+              openFolderPicker: rD,
+              onFiles: kD
             })]
-          }), !KO && (0, wO.jsx)(gO.b, {
-            disabled: bO,
-            openFolderPicker: sO,
-            onFiles: OO => {
-              JO(OO)
-            }
           })]
-        })]
-      })
-    }
-  },
-  7491: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => QO,
-      c: () => HO
-    });
-    var kO = EO(58),
-      LO = EO(1768),
-      zO = EO(1358),
-      nO = EO(92),
-      dO = EO(5651),
-      BO = EO(1265);
-
-    function HO() {
-      return !(0, nO.isMobile)()
-    }
-
-    function QO(OO) {
-      let {
-        disabled: yO,
-        openFolderPicker: EO,
-        onFiles: nO
-      } = OO;
-      const {
-        t: QO
-      } = (0, zO.B)(), hO = (0, kO.useRef)(null);
-      return (0, BO.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, BO.jsx)("input", {
-          ref: hO,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(OO) {
-            const yO = Array.from(OO.target.files);
-            OO.target.value = "", nO(yO)
-          }
-        }), HO() && (0, BO.jsx)(LO.d, {
-          disabled: yO,
-          onClick: EO,
-          children: QO("general:chooseFolder")
-        }), (0, BO.jsx)(LO.d, {
-          disabled: yO,
-          onClick: () => {
-            (0, dO.f)(hO.current)
+        }), sD && (0, yD.jsx)("div", {
+          className: "ShaderPackDropZoneFooter",
+          onDrop: DD => {
+            DD.preventDefault()
           },
-          children: QO("general:chooseZip")
+          children: sD
         })]
       })
     }
-  },
-  7470: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => wO,
-      f: () => bO
-    });
-    var kO = EO(5698),
-      LO = EO(2799),
-      zO = EO(58),
-      nO = EO(1230),
-      dO = EO.n(nO),
-      BO = EO(1431),
-      HO = EO(1772),
-      QO = EO(5689),
-      hO = EO(1631),
-      VO = EO(7479),
-      tO = EO(7499),
-      gO = EO(1265);
 
-    function wO() {
-      var OO;
-      const [, yO] = (0, zO.useReducer)((OO => OO + 1), 0);
-
-      function EO(OO) {
-        QO.c.setFromJson(OO, "player");
-        const EO = QO.c.saveTexturePack(),
-          kO = QO.c.toJson();
-        EO.then((OO => {
-          OO && (0, tO.d)(kO)
-        })), yO()
-      }
-      async function nO(OO) {
-        if (QO.c.getId() !== OO.metaData.id) {
-          if (QO.c.getId() === LO.n.CUSTOM && QO.c.getFromFolderName()) {
-            const OO = hO.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              destructive: !0,
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await OO.getResult()) return
+    function rD(DD) {
+      const {
+        t: JD
+      } = (0, pD.I)(), [FD, sD] = (0, kD.useState)(!1), [UD, xD] = (0, kD.useState)(null), dD = (0, kD.useRef)(!1);
+      return {
+        loading: FD,
+        error: UD,
+        setError: xD,
+        onFiles: async function(FD) {
+          if (!dD.current) {
+            dD.current = !0, sD(!0), xD(null);
+            try {
+              await DD(await (0, zD.d)(FD))
+            } catch (kD) {
+              kD instanceof jD.d ? xD((0, tD.f)(JD, kD.translationKey, kD.params)) : (console.error("Failed to load the shader pack", kD), xD(JD("shaderPack:unexpectedError")))
+            } finally {
+              dD.current = !1, sD(!1)
+            }
           }
-          EO(OO)
         }
       }
-      const dO = kO.e,
-        BO = [dO, ...Object.values(LO.n).filter((OO => OO !== dO))];
-      return (0, gO.jsx)(gO.Fragment, {
-        children: (0, gO.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, gO.jsx)("div", {
-            className: "TexturePackList",
-            children: BO.map((OO => (0, gO.jsx)(bO, {
-              id: OO,
-              isSelected: OO === QO.c.getId(),
-              setSelected: nO
-            }, OO)))
-          }), QO.c.getId() === LO.n.CUSTOM && (0, gO.jsx)(VO.e, {
-            folderName: null !== (OO = QO.c.getFromFolderName()) && void 0 !== OO ? OO : null,
-            onTexturePackUpdated: function(OO) {
-              EO(OO)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
+    }
+  },
+  44748: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => GD,
+      e: () => BD
+    });
+    var kD = FD(66),
+      sD = FD(1952),
+      UD = FD(1942),
+      xD = FD(18),
+      dD = FD(2711),
+      uD = FD(2088),
+      pD = FD(121),
+      zD = FD(105),
+      jD = FD(39045),
+      tD = FD(7630),
+      eD = FD(1349);
+
+    function yD() {
+      const {
+        gameState: DD
+      } = (0, xD.p)(["gameState"]);
+      return "landingPage" === DD || "studio" === DD ? "inPlace" : zD.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
     }
 
-    function bO(OO) {
+    function hD() {
+      const {
+        pathname: DD,
+        search: JD
+      } = (0, sD.p)();
+      return function() {
+        let FD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${DD}${JD}`;
+        (0, tD.J)(FD), (0, uD.i)()
+      }
+    }
+
+    function rD(DD) {
+      const JD = hD(),
+        FD = (0, UD.useNavigatePreserveSearch)(),
+        sD = (0, kD.useRef)(!1);
+      return kD => {
+        if ("newTab" !== DD) return "inPlace" === DD ? (JD(), void FD(kD)) : void(sD.current || (sD.current = !0, async function() {
+          const DD = "shaderPackListing:leaveGameToBrowse";
+          return dD.gameBridge.latest("connectedGame").replay ? (0, jD.d)(DD) : (0, jD.f)(DD)
+        }().then((DD => {
+          DD && (JD("/"), FD(kD))
+        })).finally((() => {
+          sD.current = !1
+        }))));
+        window.open(pD.currentUrl.mergeSearchParamsInto(kD), "_blank", "noopener")
+      }
+    }
+
+    function GD(DD) {
       let {
-        id: yO,
-        isSelected: EO,
-        setSelected: nO,
-        disabled: QO = !1
-      } = OO;
-      const [hO, VO] = (0, zO.useState)(!0), [tO, wO] = (0, zO.useState)(""), [bO, DO] = (0, zO.useState)(""), [UO, RO] = (0, zO.useState)(""), KO = (0, zO.useRef)({});
-      return (0, zO.useEffect)((() => {
-        (0, kO.l)(yO).then((OO => {
-          var yO;
-          OO && (KO.current = OO, VO(!1), wO(KO.current.metaData.name), DO(KO.current.metaData.author), RO(null !== (yO = KO.current.metaData.previewImage) && void 0 !== yO ? yO : ""))
-        })).catch((OO => {
-          console.warn(`Failed to fetch texture pack ${yO}`, OO)
-        }))
-      }), [yO]), (0, gO.jsxs)(BO.b, {
-        level: 3,
+        to: JD,
+        className: FD,
+        children: kD
+      } = DD;
+      const sD = yD(),
+        xD = hD(),
+        dD = rD(sD);
+      return "leaveGame" === sD ? (0, eD.jsx)("a", {
+        className: FD,
+        role: "link",
+        tabIndex: 0,
         "data-pad-focusable": !0,
-        "aria-disabled": QO || void 0,
-        className: dO()("TexturePack", {
-          Selected: EO,
-          Custom: yO === LO.n.CUSTOM,
-          Disabled: QO
-        }),
         onClick: () => {
-          hO || QO || nO(KO.current)
+          dD(JD)
         },
-        children: [(0, gO.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: UO ? `url(${UO})` : void 0
-          }
-        }), hO && (0, gO.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, gO.jsx)(HO.d, {})
-        }), !hO && tO && (0, gO.jsx)("div", {
-          className: "TexturePackName",
-          children: tO
-        }), !hO && bO && (0, gO.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: bO
+        onKeyDown: DD => {
+          "Enter" === DD.key && DD.target === DD.currentTarget && (DD.preventDefault(), dD(JD))
+        },
+        children: kD
+      }) : (0, eD.jsx)(UD.LinkPreserveSearch, {
+        to: JD,
+        className: FD,
+        target: "newTab" === sD ? "_blank" : void 0,
+        onClick: () => {
+          "inPlace" === sD && xD()
+        },
+        children: kD
+      })
+    }
+
+    function BD() {
+      return rD(yD())
+    }
+  },
+  44752: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => jD
+    });
+    var kD = FD(1319),
+      sD = FD.n(kD),
+      UD = FD(1862),
+      xD = FD(7630),
+      dD = FD(7772),
+      uD = FD(44748),
+      pD = FD(44750),
+      zD = FD(1349);
+
+    function jD(DD) {
+      let {
+        pack: JD,
+        keptAside: FD,
+        removeDisabled: kD,
+        YK: jD,
+        paused: tD,
+        t: eD,
+        ...yD
+      } = DD;
+      const {
+        name: hD,
+        author: rD,
+        description: GD
+      } = JD.manifest;
+      return (0, zD.jsxs)("div", {
+        className: sD()("SettingBox ShaderPackSummary", {
+          KeptAside: FD
+        }),
+        children: [(0, zD.jsxs)("div", {
+          className: "ShaderPackSummaryHeader",
+          children: [(0, zD.jsxs)("div", {
+            children: [(0, zD.jsx)("div", {
+              className: "ShaderPackName",
+              children: hD
+            }), rD && (0, zD.jsx)("div", {
+              className: "ShaderPackAuthor",
+              children: (0, dD.f)(eD, "shaderPack:byAuthor", {
+                author: rD
+              })
+            }), GD && (0, zD.jsx)("div", {
+              className: "ShaderPackDescription",
+              children: GD
+            }), JD.listing && (0, zD.jsx)("div", {
+              className: "ShaderPackAuthor",
+              children: (0, zD.jsx)(uD.c, {
+                to: (0, xD.eb)(JD.listing.packId),
+                className: "ShaderPackListingLink",
+                children: eD("shaderPackListing:openPackPage")
+              })
+            })]
+          }), (0, zD.jsx)(UD.T, {
+            disabled: kD,
+            onClick: jD,
+            children: eD("shaderPack:removePack")
+          })]
+        }), !FD && !tD && (0, zD.jsx)(pD.c, {
+          stored: JD,
+          t: eD,
+          ...yD
         })]
       })
     }
   },
-  7483: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => dO,
-      f: () => nO,
-      i: () => zO
+  44750: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => hD
     });
-    var kO = EO(5394);
-    const LO = [OO => OO.strict ? "strict" : "nonStrict", OO => OO.program];
-
-    function zO(OO, yO) {
-      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const kO = {};
-      for (const LO in EO) kO[LO] = `\0${LO}\0`;
-      return OO(yO, kO).replace(/\0(\w+)\0/g, ((OO, yO) => EO[yO]))
-    }
-
-    function nO(OO) {
-      return null === OO.file ? null : OO.line > 0 ? `${OO.file}:${OO.line}` : OO.file
-    }
-
-    function dO(OO) {
-      const yO = new Map(OO.map((OO => [BO(OO).join("."), OO])));
-      if (0 === yO.size) return [];
-      const EO = QO([...yO.values()]);
-      return 0 === EO[0].length ? [] : EO
-    }
-
-    function BO(OO) {
-      return LO.map((yO => yO(OO)))
-    }
-    const HO = LO.map((OO => new Set(kO.f.map(OO)).size));
-
-    function QO(OO) {
-      const yO = LO.map((yO => new Set(OO.map(yO)))),
-        EO = yO.reduce(((OO, yO) => OO * yO.size), 1),
-        kO = yO.every(((OO, yO) => 1 === OO.size || OO.size === HO[yO]));
-      if (EO === OO.length && kO) return [LO.filter(((OO, EO) => 1 === yO[EO].size)).map((yO => yO(OO[0])))];
-      let zO = null;
-      for (let nO = 0; nO < LO.length; nO++) {
-        if (1 === yO[nO].size) continue;
-        const EO = hO(OO, LO[nO]).flatMap(QO);
-        (null === zO || EO.length < zO.length) && (zO = EO)
-      }
-      return zO
-    }
-
-    function hO(OO, yO) {
-      const EO = new Map;
-      for (const LO of OO) {
-        var kO;
-        const OO = yO(LO);
-        EO.set(OO, [...null !== (kO = EO.get(OO)) && void 0 !== kO ? kO : [], LO])
-      }
-      return [...EO.values()]
-    }
-  },
-  54813: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      runClientGameMessage: () => xO
-    });
-    var kO = EO(3217),
-      LO = EO(699),
-      zO = EO(3244),
-      nO = EO(1611),
-      dO = EO(37479),
-      BO = EO(7438),
-      HO = EO(1230),
-      QO = EO.n(HO),
-      hO = EO(58),
-      VO = EO(1631),
-      tO = EO(1768),
-      gO = EO(404),
-      wO = EO(1358),
-      bO = EO(1674),
-      DO = EO(1431),
-      UO = EO(1461),
-      RO = EO(1265);
-
-    function KO(OO) {
-      let {
-        onFilePicked: yO
-      } = OO;
-      const {
-        t: EO
-      } = (0, wO.B)(), [kO, LO] = (0, hO.useState)(null), {
-        getRootProps: zO,
-        getInputProps: nO,
-        isDragActive: dO
-      } = (0, BO.b)({
-        onDrop: OO => {
-          OO.length > 0 && LO(OO[0])
-        },
-        useFsAccessApi: !1
-      }), HO = kO && kO.size > 1024 * gO.Gc;
-      return (0, RO.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, RO.jsxs)("div", {
-          ...zO({
-            className: QO()("SchematicUpload", {
-              ActiveDrag: dO
-            })
-          }),
-          children: [(0, RO.jsx)("input", {
-            ...nO({
-              accept: ".bloxdschem"
-            })
-          }), !dO && kO ? (0, RO.jsxs)(RO.Fragment, {
-            children: [(0, RO.jsx)("div", {
-              className: QO()("SchematicUploadIcon", "Active", {
-                TooBig: HO
-              }),
-              children: (0, RO.jsx)(bO.c, {
-                name: "file-lines"
-              })
-            }), (0, RO.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: kO.name
-            })]
-          }) : (0, RO.jsxs)(RO.Fragment, {
-            children: [(0, RO.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, RO.jsx)(bO.c, {
-                name: "up-from-bracket"
-              })
-            }), (0, RO.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: EO("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, RO.jsx)(tO.j, {
-          disabled: HO || !kO,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !HO && kO && yO(kO)
-          },
-          children: HO ? EO("worldBuilder:fileTooBig", {
-            maxSizeKb: gO.Gc
-          }) : EO("worldBuilder:upload")
-        })]
-      })
-    }
-
-    function cO(OO) {
-      let {
-        ownedSchematics: yO,
-        onClose: EO,
-        onChosenPreset: kO,
-        onChosenFile: LO
-      } = OO;
-      const {
-        t: zO
-      } = (0, wO.B)();
-      return (0, RO.jsxs)(RO.Fragment, {
-        children: [(0, RO.jsx)(UO.c, {
-          role: "heading",
-          "aria-level": 1,
-          children: zO("worldBuilder:loadSchematic")
-        }), (0, RO.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: [(0, RO.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: zO("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, RO.jsx)(DO.b, {
-            level: 2,
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, RO.jsx)(dO.c, {
-              schematics: yO,
-              onSchematicPicked: OO => {
-                kO(OO.schematicId), EO()
-              },
-              loading: !1,
-              disableAutoExport: !0
-            })
-          }), (0, RO.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: zO("worldBuilder:uploadNewSchematic")
-          }), (0, RO.jsx)(KO, {
-            onFilePicked: async OO => {
-              try {
-                await LO(OO)
-              } catch (yO) {
-                console.warn("Schematic upload failed", yO)
-              } finally {
-                EO()
-              }
-            }
-          })]
-        })]
-      })
-    }
-    var FO = EO(7395),
-      fO = EO(2086),
-      GO = EO(6302),
-      ZO = EO(393);
-
-    function vO(OO) {
-      var yO;
-      let {
-        ownedSchematics: EO,
-        onClose: kO,
-        onChosenEdit: LO,
-        onChosenNew: zO,
-        onChosenDownload: nO
-      } = OO;
-      const {
-        t: BO
-      } = (0, wO.B)(), [HO, QO] = (0, hO.useState)("choose"), [VO, gO] = (0, hO.useState)(null), [bO, KO] = (0, hO.useState)(null);
-      return (0, RO.jsxs)(RO.Fragment, {
-        children: [(0, RO.jsx)(UO.c, {
-          role: "heading",
-          "aria-level": 1,
-          children: BO("worldBuilder:saveSchematic")
-        }), (0, RO.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: ["choose" === HO && (0, RO.jsxs)(RO.Fragment, {
-            children: [(0, RO.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: BO("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, RO.jsx)(DO.b, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, RO.jsx)(dO.c, {
-                schematics: EO,
-                onSchematicPicked: OO => {
-                  gO(OO.schematicId), KO("existing"), QO("save")
-                },
-                loading: !1,
-                disableAutoExport: !1
-              })
-            }), (0, RO.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: BO("general:otherOptions")
-            }), (0, RO.jsxs)("div", {
-              className: "OtherOptions",
-              children: [(0, RO.jsx)(tO.j, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  KO("new"), QO("save")
-                },
-                children: BO("worldBuilder:saveAsNewSchematic")
-              }), (0, RO.jsx)(tO.d, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  KO("file"), QO("save")
-                },
-                children: BO("worldBuilder:downloadSchematic")
-              })]
-            })]
-          }), "choose" !== HO && (0, RO.jsx)(JO, {
-            type: bO,
-            ownedSchematics: EO,
-            onSubmit: (OO, yO, EO) => {
-              "file" === bO ? nO(yO, OO) : "new" === bO ? zO(yO, EO, OO) : LO(VO, yO, EO, OO), kO()
-            },
-            onBack: () => {
-              QO("choose")
-            },
-            prepopName: "existing" === bO ? null === (yO = EO.find((OO => OO.schematicId === VO))) || void 0 === yO ? void 0 : yO.name : null
-          })]
-        })]
-      })
-    }
-
-    function JO(OO) {
-      let {
-        type: yO,
-        prepopName: EO,
-        ownedSchematics: kO,
-        onSubmit: LO,
-        onBack: zO
-      } = OO;
-      const {
-        t: nO
-      } = (0, wO.B)(), [dO, BO] = (0, hO.useState)(""), [HO, VO] = (0, hO.useState)(""), [gO, bO] = (0, hO.useState)(null), [DO, UO] = (0, hO.useState)(!0), KO = OO => {
-        var LO;
-        OO = null !== (LO = OO) && void 0 !== LO ? LO : dO;
-        const zO = (0, ZO.nb)(OO, "new" === yO || "existing" === yO && OO !== EO);
-        return zO ? (bO(nO(zO.translationKey, zO.params)), !1) : "new" === yO && kO.find((yO => yO.name === OO)) ? (bO(nO("worldBuilder:schematicAlreadyExists")), !1) : (bO(null), !0)
+    FD(66);
+    var kD = FD(1319),
+      sD = FD.n(kD),
+      UD = FD(5579),
+      xD = FD(1788),
+      dD = FD(5555),
+      uD = FD(9502),
+      pD = FD(9466),
+      zD = FD(44746),
+      jD = FD(1349);
+    const tD = {
+        ready: "shaderPack:statusReady",
+        readyAfterReload: "shaderPack:statusReadyAfterReload",
+        noWebGpu: "shaderPack:statusNoWebGpu",
+        offNoWebGpu: "shaderPack:statusOffNoWebGpu",
+        failed: "shaderPack:statusFailed",
+        failedRecheck: "shaderPack:statusFailedRecheck",
+        wrongApiVersion: "shaderPack:statusWrongApiVersion",
+        checking: "shaderPack:statusChecking",
+        unchecked: "shaderPack:statusUnchecked",
+        noCompiler: "shaderPack:statusNoCompiler"
+      },
+      eD = {
+        failed: "shaderPack:statusFailedPreset",
+        failedRecheck: "shaderPack:statusFailedRecheckPreset",
+        unchecked: "shaderPack:statusUncheckedPreset",
+        noWebGpu: "shaderPack:statusOffNoWebGpu"
       };
-      return (0, RO.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, RO.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: nO("general:name")
-        }), (0, RO.jsx)(fO.d, {
-          className: QO()("SaveSchematicName", {
-            Error: gO
+
+    function yD(DD, JD, FD) {
+      const kD = void 0 !== JD.preset ? eD[DD] : void 0;
+      return void 0 !== kD ? kD : "failed" === DD && FD ? "shaderPack:notThisBrowser" : "failedRecheck" === DD && JD.listing ? "shaderPack:statusFailedRecheckListed" : tD[DD]
+    }
+
+    function hD(DD) {
+      var JD, FD;
+      let {
+        stored: kD,
+        checking: tD,
+        webGpuUsable: eD,
+        changePending: hD,
+        compiler: rD,
+        t: GD
+      } = DD;
+      const BD = (0, zD.h)(kD, tD, eD, hD, rD),
+        LD = "failed" === BD || "failedRecheck" === BD,
+        SD = LD || "wrongApiVersion" === BD || "noCompiler" === BD,
+        fD = "ready" === BD || "readyAfterReload" === BD,
+        nD = fD ? kD.validation.offInStrict : [],
+        qD = LD ? (0, uD.d)(kD.validation) : null,
+        ID = null !== (JD = null === qD || void 0 === qD ? void 0 : qD.warnings) && void 0 !== JD ? JD : fD && null !== (FD = kD.validation.warnings) && void 0 !== FD ? FD : [];
+      return (0, jD.jsxs)(jD.Fragment, {
+        children: [(0, jD.jsxs)("div", {
+          className: sD()("ShaderPackStatus", {
+            Ready: "ready" === BD,
+            Failed: SD
           }),
-          forcedText: EO,
-          onValueChange: OO => {
-            BO(OO), KO(OO)
-          },
-          placeholderText: nO("worldBuilder:schematicNamePlaceholder"),
-          maxLength: ZO.eb
-        }), (0, RO.jsx)("h2", {
-          className: QO()("SaveSchematicError", {
-            Hidden: !gO
-          }),
-          children: gO
-        }), (0, RO.jsx)("h2", {
-          className: QO()("SchematicPopupSubtitle", {
-            Hidden: "file" === yO
-          }),
-          children: nO("general:description")
-        }), (0, RO.jsx)(fO.d, {
-          className: QO()("SaveSchematicDescription", {
-            Hidden: "file" === yO
-          }),
-          onValueChange: VO,
-          placeholderText: nO("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: ZO.db,
-          useTextarea: !0
-        }), (0, RO.jsxs)("div", {
-          className: QO()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === yO
-          }),
-          children: [(0, RO.jsx)(GO.d, {
-            checked: DO,
-            onChange: OO => {
-              UO(OO.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, RO.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: nO("existing" === yO ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+          children: ["ready" === BD && (0, jD.jsx)(xD.e, {
+            name: "circle-check"
+          }), SD && (0, jD.jsx)(xD.e, {
+            name: "triangle-exclamation"
+          }), "harnessBuild" === BD ? (0, dD.f)() : GD(yD(BD, kD, !0 === (null === qD || void 0 === qD ? void 0 : qD.forWarnings)), {
+            packVersion: String(kD.manifest.apiVersion),
+            version: String(UD.b)
           })]
-        }), "existing" === yO && (0, RO.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: nO("worldBuilder:lobbyCodeWarning")
-        }), (0, RO.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, RO.jsx)(tO.j, {
-            className: "SaveSchematicButton",
-            onClick: () => {
-              KO() && LO(DO, dO, HO)
-            },
-            children: nO("file" === yO ? "general:download" : "general:save")
-          }), (0, RO.jsx)(tO.N, {
-            className: "SaveSchematicButton",
-            onClick: zO,
-            children: nO("general:cancel")
-          })]
+        }), qD && (0, jD.jsx)(pD.d, {
+          diagnostics: qD.errors,
+          more: kD.validation.moreErrors,
+          t: GD
+        }), (0, jD.jsx)(pD.g, {
+          className: "ShaderPackStatus OffInStrict",
+          label: "shaderPack:offInStrict",
+          diagnostics: nD,
+          t: GD
+        }), (0, jD.jsx)(pD.g, {
+          className: "ShaderPackStatus NotEveryBrowser",
+          label: "shaderPack:notEveryBrowser",
+          diagnostics: ID,
+          t: GD
         })]
       })
     }
-    var pO = EO(1812),
-      mO = EO(1400),
-      jO = EO(1286);
-    async function sO(OO) {
-      var yO;
-      let EO;
-      try {
-        const yO = await jO.userContextManager.getCurrentUserContext();
-        EO = await pO.d.makeSocialApiRequest("/social/get-custom-game-live-counts", yO, {
-          schematicId: OO
-        })
-      } catch (zO) {
-        return console.warn("Couldn't count a custom game's players before saving over it", zO), !0
-      }
-      if (!((null === (yO = EO) || void 0 === yO ? void 0 : yO.players) >= 1)) return !0;
-      const kO = function(OO) {
-          let {
-            lobbies: yO,
-            players: EO
-          } = OO;
-          return yO > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : EO > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(EO),
-        LO = (0, wO.q)(mO.d.get().getCurrentLanguageCode(), kO);
-      return !0 === await VO.NotificationProvider.showPromptPopup({
-        icon: "rocket-launch",
-        title: kO,
-        textOpts: {
-          title: {
-            lobbies: EO.lobbies.toLocaleString(LO),
-            players: EO.players.toLocaleString(LO)
-          }
-        },
-        confirmText: "general:save",
-        cancelText: "general:cancel",
-        destructive: !0,
-        unlockPointerKey: "gameUpdatePrompt",
-        middleScreenPopupContainerClassName: "GameUpdatePrompt"
-      }).getResult()
-    }
-    var oO = EO(2436),
-      iO = EO(1363),
-      lO = EO(2158),
-      TO = EO(41522);
-    let uO = null;
-
-    function qO(OO) {
-      oO.gameBridge.send("sendChatMessage", {
-        Rd: `//export ${OO}`,
-        channelName: null
-      })
-    }
-
-    function xO(OO, yO) {
-      if ("devDownloadJson" !== OO) ! function(OO, yO) {
-        const EO = iO.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, nO.e)().websocketUrl);
-        let BO = !1;
-        const HO = async (OO, yO) => {
-          if (BO) return;
-          BO = !0;
-          const {
-            gameNameWithVariation: kO,
-            lobbyName: LO
-          } = (0, nO.e)(), dO = {
-            gameNameWithVariation: kO,
-            lobbyName: LO
-          };
-          return await (0, jO.postJsonWithMetricsCookiesAndJsonResponse)(`${EO}/schematic/${OO}`, zO.r[OO].toBuffer({
-            ...dO,
-            ...yO
-          }), {
-            retries: 1
-          })
-        };
-        if ("Plugin|WorldBuilder|SaveSchematic" === OO) {
-          let OO = !1;
-          ! function(OO) {
-            let {
-              ownedSchematics: yO,
-              onChosenDownload: EO,
-              onChosenEdit: kO,
-              onChosenNew: LO,
-              onClose: zO
-            } = OO;
-            VO.NotificationProvider.showCustomPopup({
-              body: OO => (0, RO.jsx)(vO, {
-                ownedSchematics: yO,
-                onChosenDownload: EO,
-                onChosenEdit: kO,
-                onChosenNew: LO,
-                onClose: OO
-              }),
-              middleScreenPopupClassName: "SchematicPopup",
-              onClose: zO,
-              unlockPointerKey: "schematicSaverPopup"
-            })
-          }({
-            ownedSchematics: yO,
-            onChosenDownload: (OO, yO) => {
-              HO("download-schematic", {
-                name: OO,
-                includeLobbyCode: yO
-              }).then((yO => {
-                let {
-                  buffer: {
-                    data: EO
-                  }
-                } = yO;
-                const LO = kO.Hh.from(EO);
-                (0, lO.downloadBlob)(new Blob([LO], {
-                  type: "application/octet-stream"
-                }), `${OO}.bloxdschem`)
-              }))
-            },
-            onClose: () => {
-              if (OO) return;
-              HO("cancel", {})
-            },
-            onChosenEdit: (yO, EO, kO, LO) => {
-              const zO = {
-                schematicId: yO,
-                name: EO,
-                description: kO,
-                includeLobbyCode: LO
-              };
-              OO = !0, sO(yO).then((OO => {
-                if (OO) HO("save-to-profile", zO);
-                else {
-                  HO("cancel", {})
-                }
-              }))
-            },
-            onChosenNew: (OO, yO, EO) => {
-              HO("save-to-profile", {
-                schematicId: null,
-                name: OO,
-                description: yO,
-                includeLobbyCode: EO
-              })
-            }
-          })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === OO) ! function(OO) {
-          let {
-            ownedSchematics: yO,
-            onChosenFile: EO,
-            onChosenPreset: kO,
-            onClose: LO
-          } = OO;
-          VO.NotificationProvider.showCustomPopup({
-            body: OO => (0, RO.jsx)(cO, {
-              ownedSchematics: yO,
-              onChosenFile: EO,
-              onChosenPreset: kO,
-              onClose: OO
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: LO,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: yO,
-          onChosenFile: async OO => {
-            const yO = kO.Hh.from(await OO.arrayBuffer()),
-              {
-                gameNameWithVariation: LO,
-                lobbyName: dO
-              } = (0, nO.e)();
-            await (0, jO.postBinaryWithMetricsCookiesAndCustomResponse)(`${EO}/schematic/upload-schematic`, zO.r["upload-schematic"].toBuffer({
-              gameNameWithVariation: LO,
-              lobbyName: dO,
-              schematic: yO
-            }), {
-              retries: 1
-            }, jO.HttpPayloadType.json)
-          },
-          onChosenPreset: OO => {
-            HO("load-from-profile", {
-              schematicId: OO
-            })
-          },
-          onClose: () => {
-            HO("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === OO)(0, dO.f)({
-          ownedSchematics: Array.isArray(yO) ? yO : yO.schematics,
-          currentWorldSchematicId: Array.isArray(yO) ? null : yO.currentWorldSchematicId,
-          onClose: () => {
-            HO("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === OO) {
-          var QO;
-          const OO = null !== (QO = yO.schematic) && void 0 !== QO ? QO : yO;
-          (0, FO.m)({
-            schematic: OO,
-            inSourceWorld: OO.schematicId === yO.currentWorldSchematicId,
-            presetGameCategory: (0, TO.i)(),
-            onClose: () => {
-              HO("cancel", {})
-            }
-          })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === OO) {
-          var hO;
-          if (!Array.isArray(yO) || "string" !== typeof yO[0] || "string" !== typeof yO[1]) return;
-          const [OO, EO] = yO;
-          if ((null === (hO = uO) || void 0 === hO ? void 0 : hO.token) === EO) return void(null !== uO.answer && qO(uO.answer));
-          const kO = {
-            token: EO,
-            answer: null
-          };
-          uO = kO, sO(OO).then((OO => {
-            kO.answer = `${OO?LO.m:LO.l}${EO}`, qO(kO.answer)
-          }))
-        } else console.error(`Unknown plugin message type ${OO}`)
-      }(OO, yO);
-      else {
-        const OO = JSON.stringify(yO.data, null, 2);
-        (0, lO.downloadBlob)(new Blob([OO], {
-          type: "application/json"
-        }), yO.filename)
-      }
-    }
   },
-  7505: (OO, yO, EO) => {
-    function kO(OO, yO) {
-      return nO(OO, yO)
-    }
-
-    function LO(OO, yO) {
-      return nO(zO(OO), zO(yO))
-    }
-
-    function zO(OO) {
-      var yO, EO, kO, LO, zO;
-      return {
-        textureOverrides: null !== (yO = OO.textureOverrides) && void 0 !== yO ? yO : {},
-        modelOverrides: null !== (EO = OO.modelOverrides) && void 0 !== EO ? EO : {},
-        skyBoxes: null !== (kO = OO.skyBoxes) && void 0 !== kO ? kO : {},
-        customCss: null !== (LO = OO.customCss) && void 0 !== LO ? LO : {
-          fontFaces: [],
-          classStyles: {}
-        },
-        animations: null !== (zO = OO.animations) && void 0 !== zO ? zO : {}
-      }
-    }
-
-    function nO(OO, yO) {
-      if (OO === yO) return !0;
-      if ("object" !== typeof OO || "object" !== typeof yO || null === OO || null === yO || Array.isArray(OO) !== Array.isArray(yO)) return !1;
-      const EO = OO,
-        kO = yO,
-        LO = Object.keys(EO);
-      return LO.length === Object.keys(kO).length && LO.every((OO => Object.prototype.hasOwnProperty.call(kO, OO) && nO(EO[OO], kO[OO])))
-    }
-    EO.d(yO, {
-      d: () => LO,
-      f: () => kO
-    })
-  },
-  7499: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => nO,
-      g: () => dO
+  44746: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD,
+      e: () => zD,
+      g: () => dD,
+      h: () => uD
     });
-    var kO = EO(2799),
-      LO = EO(7505);
-    let zO = null;
+    var kD = FD(5555),
+      sD = FD(9509),
+      UD = FD(9517);
+    const xD = ["none", ...sD.SHADER_PACK_PRESETS, "custom"];
 
-    function nO(OO) {
-      zO = {
-        pack: OO.metaData.id === kO.b ? null : OO
+    function dD(DD) {
+      return null === DD ? "none" : (0, sD.isShaderPackPreset)(DD.preset) ? DD.preset : "custom"
+    }
+
+    function uD(DD, JD, FD, sD, xD) {
+      const dD = (0, UD.storedPackOutcome)(DD, xD);
+      return "none" === dD.kind ? "noCompiler" === dD.reason ? JD ? "checking" : "noCompiler" : "presetOff" === dD.reason ? (0, UD.shaderPackNeedsCheck)(DD, xD) ? pD(JD, FD) : "failedRecheck" : "otherApiVersion" === dD.reason ? "wrongApiVersion" : "failed" : (0, kD.j)() ? "harnessBuild" : "blocked" === dD.kind ? (0, UD.shaderPackNeedsCheck)(DD, xD) ? pD(JD, FD) : "failedRecheck" : !1 === FD ? "offNoWebGpu" : sD ? "readyAfterReload" : "ready"
+    }
+
+    function pD(DD, JD) {
+      return DD ? "checking" : !1 === JD ? "noWebGpu" : "unchecked"
+    }
+
+    function zD(DD, JD, FD, kD) {
+      return FD || jD(DD, kD) || jD(JD, kD)
+    }
+
+    function jD(DD, JD) {
+      const FD = (0, UD.storedPackOutcome)(DD, JD);
+      return "none" !== FD.kind || "noCompiler" === FD.reason || "presetOff" === FD.reason && null !== DD && null !== JD && (0, UD.shaderPackNeedsCheck)(DD, JD)
+    }
+  },
+  7630: (DD, JD, FD) => {
+    FD.d(JD, {
+      $: () => xD,
+      C: () => RD,
+      E: () => hD,
+      F: () => BD,
+      H: () => VD,
+      J: () => jD,
+      N: () => TD,
+      R: () => rD,
+      T: () => aD,
+      X: () => MD,
+      db: () => ND,
+      e: () => uD,
+      eb: () => pD,
+      hb: () => dD,
+      i: () => LD,
+      kb: () => ED,
+      m: () => CD,
+      nb: () => YD,
+      o: () => GD,
+      pb: () => SD,
+      q: () => eD,
+      sb: () => bD,
+      t: () => tD,
+      v: () => iD,
+      y: () => yD,
+      z: () => mD
+    });
+    var kD = FD(7637),
+      sD = FD(708),
+      UD = FD(6774);
+    const xD = "/shader-packs",
+      dD = `${xD}/publish`,
+      uD = "/docs/shaders";
+
+    function pD(DD) {
+      return `${xD}/${encodeURIComponent(DD)}`
+    }
+    let zD = null;
+
+    function jD(DD) {
+      zD = DD
+    }
+
+    function tD() {
+      return zD
+    }
+
+    function eD() {
+      zD = null
+    }
+
+    function yD(DD) {
+      return DD.playerHasRank("developer") || DD.playerHasRank("admin")
+    }
+    const hD = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      rD = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sky: "shaderPackListing:filterSky",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
+      };
+
+    function GD(DD, JD) {
+      return DD.withFeatures.includes(JD) ? "with" : DD.withoutFeatures.includes(JD) ? "without" : null
+    }
+
+    function BD(DD) {
+      return null === DD ? "with" : "with" === DD ? "without" : null
+    }
+
+    function LD(DD) {
+      return "with" === DD ? "only" : null === DD ? "include" : void 0
+    }
+
+    function SD(DD, JD) {
+      const FD = GD(DD, JD),
+        kD = DD => DD.filter((DD => DD !== JD));
+      return {
+        withFeatures: null === FD ? [...DD.withFeatures, JD] : kD(DD.withFeatures),
+        withoutFeatures: "with" === FD ? [...DD.withoutFeatures, JD] : kD(DD.withoutFeatures)
+      }
+    }
+    const fD = "section",
+      nD = "sort",
+      qD = "filters",
+      ID = "q",
+      cD = "banned",
+      CD = "popular",
+      ZD = "strict";
+
+    function VD(DD) {
+      var JD, FD, sD;
+      const xD = DD.get(fD),
+        dD = (null !== (JD = DD.get(qD)) && void 0 !== JD ? JD : ZD).split(","),
+        uD = DD.get(cD);
+      return {
+        section: "favourites" === xD || "mine" === xD ? xD : "explore",
+        sort: null !== (FD = kD.C.find((JD => JD === DD.get(nD)))) && void 0 !== FD ? FD : CD,
+        withFeatures: hD.filter((DD => dD.includes(DD) && !dD.includes(`-${DD}`))),
+        withoutFeatures: hD.filter((DD => dD.includes(`-${DD}`))),
+        searchQuery: (null === (sD = DD.get(ID)) || void 0 === sD ? void 0 : sD.slice(0, kD.Q)) || null,
+        pageNumber: (0, UD.g)(DD.get(UD.c)),
+        banned: "only" === uD ? "with" : "include" === uD ? null : "without"
       }
     }
 
-    function dO(OO) {
-      return !(null === zO || !(0, LO.f)(zO.pack, OO)) && (zO = null, !0)
+    function bD(DD, JD) {
+      var FD;
+      const kD = KD(JD);
+      (0, UD.j)(DD, fD, "explore" === JD.section ? null : JD.section), (0, UD.j)(DD, nD, JD.sort === CD ? null : JD.sort), (0, UD.j)(DD, qD, kD === ZD ? null : kD), (0, UD.j)(DD, ID, JD.searchQuery), (0, UD.j)(DD, cD, null !== (FD = LD(JD.banned)) && void 0 !== FD ? FD : null), (0, UD.l)(DD, JD.pageNumber)
+    }
+
+    function TD(DD) {
+      const JD = new URLSearchParams;
+      return bD(JD, {
+        section: "explore",
+        sort: CD,
+        withFeatures: "strict" === DD ? [DD] : [DD, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${xD}?${JD.toString()}`
+    }
+
+    function iD(DD) {
+      return KD(DD) === ZD
+    }
+
+    function mD(DD) {
+      return null !== DD.searchQuery || "with" === DD.banned || KD(DD) !== ZD
+    }
+
+    function KD(DD) {
+      return hD.flatMap((JD => {
+        const FD = GD(DD, JD);
+        return "with" === FD ? [JD] : "without" === FD ? [`-${JD}`] : []
+      })).join(",")
+    }
+    const ED = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      YD = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function MD(DD) {
+      return Math.round(100 * Math.max(0, 1 - 1 / DD))
+    }
+
+    function ND(DD, JD, FD, sD) {
+      const UD = [];
+      DD.isBanned && UD.push({
+        tone: "warning",
+        text: sD("shaderPackListing:ownerBanned"),
+        detail: null
+      });
+      const {
+        pending: xD
+      } = DD;
+      if (null === DD.brokenError || xD && !xD.error || UD.push({
+          tone: "warning",
+          text: sD("shaderPackListing:ownerBroken"),
+          detail: DD.brokenError
+        }), null !== xD && void 0 !== xD && xD.error) UD.push({
+        tone: "warning",
+        text: sD(JD ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, kD.m)(xD.error) ? null : xD.error
+      });
+      else if (xD) {
+        const DD = null === xD.renderNotBefore ? 0 : xD.renderNotBefore - FD,
+          kD = String(Math.ceil(DD / 6e4)),
+          dD = sD(JD ? DD > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : DD > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: kD
+          });
+        UD.push({
+          tone: "info",
+          text: dD,
+          detail: null
+        })
+      }
+      return DD.listed || UD.push({
+        tone: "info",
+        text: sD("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), UD
+    }
+
+    function aD(DD) {
+      return Math.max(1, Math.round(DD / 1024))
+    }
+
+    function RD(DD, JD, FD) {
+      return DD instanceof sD.c && DD.errorMessageForUser ? DD.errorMessageForUser : JD(FD)
+    }
+  },
+  9502: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => zD,
+      h: () => eD,
+      l: () => jD
+    });
+    var kD = FD(5564),
+      sD = FD(9509),
+      UD = FD(9517),
+      xD = FD(5606),
+      dD = FD(773);
+    const uD = 100,
+      pD = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+
+    function zD(DD) {
+      var JD;
+      const FD = null !== (JD = DD.warnings) && void 0 !== JD ? JD : [],
+        kD = DD.errors.length > 0 && 0 === DD.moreErrors && DD.errors.every((DD => null !== DD.file && pD.some((JD => DD.message.includes(JD))) && FD.some((JD => JD.file === DD.file && JD.line === DD.line))));
+      return kD ? {
+        forWarnings: kD,
+        errors: FD,
+        warnings: []
+      } : {
+        forWarnings: kD,
+        errors: DD.errors,
+        warnings: FD
+      }
+    }
+
+    function jD(DD, JD, FD) {
+      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dD.p)();
+      return tD(DD, DD.rY(JD, (0, xD.shaderPackTextures)()), FD, kD)
+    }
+    async function tD(DD, JD, FD, sD) {
+      if (JD.errors.length > 0) return yD(DD, JD.errors, JD);
+      const UD = await
+      function(DD) {
+        return (0, dD.b)(DD, "validate the shader pack")
+      }(sD);
+      if (!UD) return null;
+      if (void 0 !== FD && (0, kD.r)(FD)) return yD(DD, [], JD);
+      const xD = await async function(DD) {
+        try {
+          return await DD.requestDevice()
+        } catch (JD) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", JD), null
+        }
+      }(UD);
+      if (!xD) return null;
+      let uD = !1;
+      xD.lost.then((() => {
+        uD = !0
+      }));
+      try {
+        const FD = await Promise.all(JD.validationModules.map((JD => async function(DD, JD, FD) {
+          JD.pushErrorScope("validation");
+          const kD = JD.createShaderModule({
+              code: FD.code
+            }),
+            sD = JD.popErrorScope(),
+            {
+              messages: UD
+            } = await kD.getCompilationInfo(),
+            xD = UD.filter((DD => "error" === DD.type)).map((JD => DD.mapValidationMessage(FD, JD))),
+            dD = await sD;
+          dD && 0 === xD.length && xD.push({
+            file: null,
+            line: 0,
+            message: dD.message,
+            variants: [FD.key]
+          });
+          return xD
+        }(DD, xD, JD))));
+        return uD ? null : yD(DD, DD.fY(FD.flat()), JD)
+      } catch (pD) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", pD), null
+      } finally {
+        xD.destroy()
+      }
+    }
+    async function eD(DD, JD) {
+      var FD, kD;
+      let uD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => JD.rY((0, UD.storedShaderPackFiles)(DD), (0, xD.shaderPackTextures)());
+      if (!(0, UD.shaderPackNeedsCheck)(DD, JD) || (0, UD.isOtherApiVersion)(DD) || null !== (FD = DD.validation) && void 0 !== FD && FD.failedInGame) return DD;
+      const pD = await tD(JD, uD(), (0, sD.shippedPresetOf)(DD), (0, dD.p)());
+      if (!pD) return DD;
+      const zD = !1 === (null === (kD = DD.validation) || void 0 === kD ? void 0 : kD.ok) && !DD.validation.fromRecheck,
+        jD = {
+          ...DD,
+          validation: zD ? pD : {
+            ...pD,
+            fromRecheck: !0
+          }
+        };
+      return await (0, UD.replaceShaderPack)(DD, jD, JD) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), jD
+    }
+
+    function yD(DD, JD, FD) {
+      return {
+        headerVersion: (0, UD.pageShaderPackValidationVersion)(DD),
+        ok: 0 === JD.length,
+        errors: JD.slice(0, uD),
+        moreErrors: Math.max(0, JD.length - uD),
+        offInStrict: FD.offInStrict,
+        warnings: FD.warnings
+      }
+    }
+  },
+  7637: (DD, JD, FD) => {
+    FD.d(JD, {
+      C: () => UD,
+      G: () => dD,
+      I: () => xD,
+      M: () => kD,
+      O: () => tD,
+      Q: () => zD,
+      S: () => fD,
+      W: () => jD,
+      X: () => pD,
+      c: () => hD,
+      f: () => GD,
+      j: () => rD,
+      k: () => eD,
+      m: () => SD,
+      n: () => yD,
+      q: () => qD,
+      t: () => uD,
+      w: () => sD,
+      z: () => nD
+    });
+    const kD = ["forest", "desert", "water", "night", "cave"];
+    const sD = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      UD = ["popular", "updated", "newest"],
+      xD = 3,
+      dD = 32,
+      uD = 300;
+
+    function pD(DD, JD) {
+      return DD.slice(0, JD).replace(/[\uD800-\uDBFF]$/, "")
+    }
+    const zD = 64,
+      jD = 512,
+      tD = 18e5;
+
+    function eD(DD) {
+      const JD = DD,
+        FD = null === JD || void 0 === JD ? void 0 : JD.files;
+      return "number" === typeof(null === JD || void 0 === JD ? void 0 : JD.apiVersion) && "string" === typeof JD.name && (null === JD.author || "string" === typeof JD.author) && (void 0 === JD.keepCircleShadows || "boolean" === typeof JD.keepCircleShadows) && "object" === typeof FD && null !== FD && Object.values(FD).every((DD => "string" === typeof DD))
+    }
+
+    function yD(DD, JD) {
+      return {
+        apiVersion: JD.apiVersion,
+        name: DD.name,
+        author: DD.ownerName,
+        description: DD.description || null,
+        keepCircleShadows: !0 === JD.keepCircleShadows
+      }
+    }
+    const hD = "Bloxdhub",
+      rD = "https://bloxdhub.com/shaders";
+
+    function GD(DD) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(DD)}`
+    }
+    const BD = "Screenshot generation failed.",
+      LD = "Its screenshots couldn't be generated:";
+
+    function SD(DD) {
+      var JD;
+      return DD === BD || null !== (JD = null === DD || void 0 === DD ? void 0 : DD.startsWith(LD)) && void 0 !== JD && JD
+    }
+
+    function fD(DD, JD) {
+      return `shaderPacks/${DD}/${JD}.json`
+    }
+
+    function nD(DD, JD, FD, kD) {
+      return null === JD.renderId ? qD(DD, JD.baselineVersion, FD, kD) : `${DD}/${function(DD,JD,FD,kD){return`shaderPacks/${DD}/${JD}/${FD}-${kD}.webp`}(JD.packId,JD.renderId,FD,kD)}`
+    }
+
+    function qD(DD, JD, FD, kD) {
+      return `${DD}/${function(DD,JD,FD){return`shaderPacks/baseline/${DD}/${JD}-${FD}.webp`}(JD,FD,kD)}`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

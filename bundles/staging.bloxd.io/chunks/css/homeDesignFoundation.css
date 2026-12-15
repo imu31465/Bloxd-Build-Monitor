@@ -1,0 +1,69 @@
+html.HomeDesign.HomeDevicePhone {
+  --home-text-title: 14px;
+  --home-text-body: 14px;
+  --home-text-label: 12px;
+  --home-text-small: 11px
+}
+
+html.HomeDesign.HomeDeviceTablet {
+  --home-text-title: 16px;
+  --home-text-body: 16px;
+  --home-text-label: 14px;
+  --home-text-small: 12px
+}
+
+html.HomeDesign :where(.HomeToastZone) {
+  pointer-events: none;
+  position: relative
+}
+
+html.HomeDesign :where(.NotificationToasts.NotificationToastsZone) {
+  align-items: flex-start;
+  box-sizing: border-box;
+  flex-direction: row;
+  flex-wrap: wrap;
+  inset: 0;
+  justify-content: center;
+  overflow: hidden;
+  position: absolute;
+  z-index: 16
+}
+
+html.HomeDesign :where(.NotificationToasts.NotificationToastsZone) .NotificationToastContainer {
+  flex: 1 1 320px;
+  max-width: 480px;
+  min-width: 0
+}
+
+html.HomeDesign :where(.NotificationToasts.NotificationToastsZone) .NotificationToastContainer>.NotificationToast {
+  max-width: 100%;
+  min-width: 0;
+  width: auto
+}
+
+html.HomeDesign.HomeDesignModalOpen .NotificationToasts.NotificationToastsHome {
+  visibility: hidden
+}
+
+html.HomeDesign .NotificationToasts.NotificationToastsHome.NotificationToastsTouch .NotificationToast:not(.NotificationToastMessage) {
+  min-height: calc(44px + max(.6rem, 10px)*2 + var(--boxEdgeWidth, 0px)*2 + var(--boxStripDepth, 0px));
+  padding-bottom: max(.6rem, 10px);
+  padding-right: max(.6rem, 10px);
+  padding-top: max(.6rem, 10px)
+}
+
+html.HomeDesign .NotificationToasts.NotificationToastsHome.NotificationToastsTouch .NotificationToast:not(.NotificationToastMessage) .NotificationToastButtons {
+  gap: 10px
+}
+
+html.HomeDesign .NotificationToasts.NotificationToastsHome.NotificationToastsTouch .NotificationToast:not(.NotificationToastMessage) .NotificationToastButtons .NotificationToastButton,
+html.HomeDesign .NotificationToasts.NotificationToastsHome.NotificationToastsTouch .NotificationToast:not(.NotificationToastMessage) .NotificationToastButtons .NotificationToastClose {
+  min-height: 44px;
+  white-space: nowrap
+}
+
+html.HomeDesign .NotificationToasts.NotificationToastsHome.NotificationToastsTouch .NotificationToast:not(.NotificationToastMessage) .NotificationToastButtons .NotificationToastButton {
+  font-size: var(--home-text-label);
+  font-weight: 800;
+  line-height: 1.2
+}

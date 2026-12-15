@@ -1,2040 +1,691 @@
 export const id = 164;
-export const ids = [164, 165];
+export const ids = [164, 268];
 export const modules = {
-  9087: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => LO
+  42150: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => rD,
+      h: () => ID
     });
-    var kO = EO(1265);
-
-    function LO(OO) {
-      let {
-        href: yO,
-        children: EO
-      } = OO;
-      return (0, kO.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: yO,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [EO, " ", (0, kO.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
-    }
-  },
-  9085: (OO, yO, EO) => {
-    EO.d(yO, {
-      WorldCodeAiChatGptNotice: () => tO,
-      WorldCodeAiDeepSeekNotice: () => VO,
-      WorldCodeAiMistralNotice: () => hO,
-      b: () => nO,
-      e: () => QO,
-      h: () => HO,
-      i: () => BO,
-      m: () => dO
-    });
-    var kO = EO(1358),
-      LO = EO(9087),
-      zO = EO(1265);
-    const nO = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      dO = "https://openai.com/policies/terms-of-use/",
-      BO = "https://openai.com/policies/privacy-policy/",
-      HO = "https://openai.com/enterprise-privacy/",
-      QO = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function hO() {
+    FD(38623);
+    var kD = FD(66),
+      sD = FD(1855),
+      UD = FD(2711),
+      xD = FD(2772),
+      dD = FD(18),
+      uD = FD(4150),
+      pD = FD(42157),
+      zD = FD(42159),
+      jD = FD(38585),
+      tD = FD(38617),
+      eD = FD(38652),
+      yD = FD(38644);
+    var hD = FD(1349);
+    const rD = (0, kD.memo)((function() {
+      var DD;
       const {
-        t: OO
-      } = (0, kO.B)();
-      return (0, zO.jsxs)(zO.Fragment, {
-        children: [OO("aiHelperSafetyCheck:notice"), " ", (0, zO.jsx)(LO.e, {
-          href: HO,
-          children: OO("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, zO.jsx)(LO.e, {
-          href: QO,
-          children: OO("aiHelperSafetyCheck:privacyPolicy")
+        isTouchScreen: JD,
+        clientEscMenuOptions: FD,
+        scriptedCameraFacing: UD,
+        crosshairShownOverride: rD,
+        crosshairGameView: BD
+      } = (0, dD.p)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), LD = (0, uD.n)("gunshotOrigin"), SD = (0, kD.useRef)(null), fD = (0, kD.useRef)(!1), [nD, qD] = (0, kD.useState)(GD);
+      (0, sD.f)("cameraZoomSet", qD), (0, kD.useEffect)((() => {
+        qD(GD())
+      }), []);
+      const cD = (0, xD.l)("heldItemAim"),
+        CD = (0, eD.k)(),
+        ZD = (0, uD.n)("_spectatorHud"),
+        bD = null !== (DD = null === ZD || void 0 === ZD ? void 0 : ZD.watchingId) && void 0 !== DD ? DD : null,
+        TD = !0 === (null === ZD || void 0 === ZD ? void 0 : ZD.close),
+        iD = null === ZD || void 0 === ZD ? void 0 : ZD.viewedCrosshair,
+        mD = null === ZD || void 0 === ZD ? void 0 : ZD.holdsGun,
+        KD = (0, kD.useMemo)((() => function(DD, JD) {
+          if (null === DD || void 0 === DD || null === DD.watchingId || !DD.close) return null;
+          const FD = void 0 === DD.viewedCrosshair ? null : (0, yD.f)(DD.viewedCrosshair);
+          return {
+            settings: null !== FD && void 0 !== FD ? FD : JD,
+            gun: !0 === DD.holdsGun
+          }
+        }({
+          watchingId: bD,
+          close: TD,
+          viewedCrosshair: iD,
+          holdsGun: mD
+        }, CD)), [bD, TD, iD, mD, CD]),
+        ED = null === KD ? cD.gun : KD.gun,
+        YD = null === KD ? CD : KD.settings,
+        MD = (0, kD.useRef)(YD);
+      MD.current = YD;
+      const ND = (0, kD.useRef)(!0);
+      ND.current = null === KD;
+      const [aD, RD] = (0, kD.useState)(!1);
+      (0, kD.useEffect)((() => (0, zD.d)("crosshairAccuracy", ID)), []), (0, sD.f)("mouseState", (DD => {
+        let {
+          isDown: JD
+        } = DD;
+        const FD = JD && ND.current;
+        fD.current = FD, SD.current && (SD.current.style.transform = (0, tD.g)(FD, MD.current.growOnClick)), "shapes" === MD.current.style && RD(FD)
+      }));
+      const HD = (0, jD.d)(JD, FD.touchActionButtons),
+        oD = (0, pD.d)(BD, rD);
+      if (null !== KD) {
+        if (!1 === oD) return null
+      } else {
+        if (!(null !== oD && void 0 !== oD ? oD : (0, pD.j)(cD, nD > 1, HD, LD))) return null;
+        if ("movement" === UD || "cursor" === UD) return null
+      }
+      return (0, hD.jsxs)(hD.Fragment, {
+        children: [ED && (0, hD.jsx)(VD, {
+          custom: YD.forGuns && "shapes" === YD.style ? YD : null,
+          touch: JD,
+          watched: null !== KD
+        }), !ED && (0, hD.jsx)(tD.e, {
+          settings: YD,
+          touch: JD,
+          pressRef: SD,
+          pressed: "shapes" === YD.style ? aD : fD.current
         })]
       })
-    }
+    }));
 
-    function VO() {
-      const {
-        t: OO
-      } = (0, kO.B)();
-      return (0, zO.jsxs)(zO.Fragment, {
-        children: [OO("superBotXd:deepSeekNotice"), " ", (0, zO.jsx)(LO.e, {
-          href: nO,
-          children: OO("superBotXd:deepSeekPrivacyPolicy")
-        })]
-      })
+    function GD() {
+      return UD.gameBridge.lookup("cameraZoom", null)
     }
-
-    function tO() {
-      const {
-        t: OO
-      } = (0, kO.B)();
-      return (0, zO.jsxs)(zO.Fragment, {
-        children: [OO("aiHelperChatGpt:notice"), " ", (0, zO.jsx)(LO.e, {
-          href: dO,
-          children: OO("aiHelperChatGpt:terms")
-        }), " ", (0, zO.jsx)(LO.e, {
-          href: BO,
-          children: OO("aiHelperChatGpt:privacyPolicy")
-        })]
-      })
-    }
-  },
-  9076: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => oO
-    });
-    const kO = 36;
-    var LO = EO(58),
-      zO = EO(1358),
-      nO = EO(741),
-      dO = EO(815),
-      BO = EO(1768),
-      HO = EO(1603),
-      QO = EO(21),
-      hO = EO(2096),
-      VO = EO(5284),
-      tO = EO(5286),
-      gO = EO(5646),
-      wO = EO(1265);
-
-    function bO(OO) {
-      let {
-        allowsPersonalizedAds: yO
-      } = OO;
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h2", {
-          children: "4. Cookies and Tracking Technologies"
-        }), (0, wO.jsx)("h3", {
-          children: "4.1 What Are Cookies?"
-        }), (0, wO.jsx)("p", {
-          children: "Cookies are small data files stored on your device that help identify you when you visit a website. They allow the site to remember your preferences and provide a smoother experience."
-        }), (0, wO.jsx)("h3", {
-          children: "4.2 Types of Cookies We Use"
-        }), (0, wO.jsx)("p", {
-          children: "We use different types of cookies to enhance your experience and ensure that Bloxd.io\xa0functions properly. Here\u2019s what each type of cookie does:"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Type of Cookie"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Purpose"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Example"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Functional Cookies"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Ensure the website works properly by enabling basic functions like navigation and settings."
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Remembering your game settings, progress or language preferences."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Analytical Cookies"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Help us understand how players use the site by collecting anonymized data (e.g., pages visited)."
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Tracking the number of visitors or identifying popular game features."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Ad Cookies"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", yO ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", yO ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Notice Acceptance Cookies"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Record whether you have acknowledged or accepted notices, such as our cookie policy."
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Storing your acceptance of our cookie banner or other notifications."
-              })
-            })]
-          }), tO.c && (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Session Recording Storage (only until a recording is sent)"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Store, on your device, parts of a recording that haven\u2019t been sent to us yet, and a small helper that finishes sending them after you close the page. They hold no ID that links them to you or your device."
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Session recordings (section 2.5)."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("h3", {
-          children: "4.3 Managing Cookies"
-        }), (0, wO.jsx)("p", {
-          children: "You can control cookie settings through your browser. Below are links to guides on how to manage cookies for common browsers:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Google Chrome: Go to Settings > Privacy and Security > Clear browsing data > Cookies and other site data."
-          }), (0, wO.jsx)("li", {
-            children: "Mozilla Firefox: Go to Options > Privacy & Security > Cookies and Site Data > Clear Data."
-          }), (0, wO.jsx)("li", {
-            children: "Safari: Go to Preferences > Privacy > Manage Website Data > Remove All."
-          }), (0, wO.jsx)("li", {
-            children: "Microsoft Edge: Go to Settings > Cookies and site permissions > Manage and delete cookies and site data."
-          })]
-        })]
-      })
-    }
-
-    function DO(OO) {
-      let {
-        allowsPersonalizedAds: yO
-      } = OO;
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h2", {
-          children: "2. Information We Collect, Why We Collect It, and How It Is Used"
-        }), (0, wO.jsx)("h3", {
-          children: "2.1 Visitors"
-        }), (0, wO.jsx)("h4", {
-          children: "2.1.1 Data Collection and Usage"
-        }), (0, wO.jsxs)("p", {
-          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", tO.c && " In some places we also record some visits and, to spot shared networks, note details of each visit's internet connection (section 2.5).", " ", "The following types of information may be collected:", " "]
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "IP address, browser type, device type, screen resolution, language selection"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To ensure the website functions correctly and displays in your preferred language."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Pages visited, time spent on pages, clicks, and interactions"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To analyze how the website is used and to improve player experience."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Cookie Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Cookies that store settings, advert frequency, fraud prevention", yO ? ", and with your consent, enable personalized advertising" : ""]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", yO ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Moderation Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Anonymized IP address, Chat logs, username, reports"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To maintain a safe environment in chat rooms and enforce community guidelines."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "Visitors can also buy from the store without logging in; section 2.3.3 describes what is collected when they do."
-        }), (0, wO.jsx)("p", {
-          children: "On our mobile apps, your phone keeps your guest login in its own backup (the iPhone Keychain, or Google's Block Store on Android, end-to-end encrypted where your phone supports it), so reinstalling or moving to a new phone usually keeps your account. Deleting your account in the app removes it from that phone's backup."
-        }), (0, wO.jsxs)("p", {
-          children: ["Data Retention:\xa0Data related to visitors is retained as long as the account is active, or ", kO, " months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, wO.jsx)("h3", {
-          children: "2.2 Chat Rooms"
-        }), (0, wO.jsx)("p", {
-          children: "Bloxd.io includes online social features, such as chat rooms, where players can interact. We implement several measures to ensure chat safety:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Automated Moderation: Tools are used to automatically detect and filter inappropriate content."
-          }), (0, wO.jsx)("li", {
-            children: "Manual Moderation: Human moderators review flagged content to ensure compliance with our chat safety rules."
-          }), (0, wO.jsx)("li", {
-            children: "User Reports: players can report content they believe violates guidelines, and it will be reviewed by moderators."
-          })]
-        }), tO.c && (0, wO.jsxs)(wO.Fragment, {
-          children: [(0, wO.jsx)("p", {
-            children: "We keep chat logs for moderation because it is in our legitimate interest, and our players', to keep chat safe."
-          }), (0, wO.jsx)("p", {
-            children: "Chat you send, including private messages, may appear in other players\u2019 session recordings, watched only by Bloxd staff, sometimes with the help of AI tools, to fix problems in the game, and staff watching one may read the chat sent in its games from these logs (section 2.5). Chat logs are kept 30 days."
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "Before participating in chat rooms, players and their guardians are encouraged to review our Community Conduct."
-        }), (0, wO.jsx)("h3", {
-          children: "2.3 Registered Players and Store Purchases"
-        }), (0, wO.jsx)("h4", {
-          children: "2.3.1 Age Requirements and Parental Consent"
-        }), (0, wO.jsxs)("p", {
-          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. The same applies to store purchases, whether or not you are logged in. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, wO.jsx)("a", {
-            href: "https://families.google.com/familylink/privacy/child-policy",
-            children: "Google\u2019s Child Privacy Policy"
-          }), "."]
-        }), (0, wO.jsx)("h4", {
-          children: "2.3.2 Data Collection for Registered Players"
-        }), (0, wO.jsx)("p", {
-          children: "When creating an account, the following data is collected to provide personalized services and enhance user experience:"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Username, email address"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To create and manage user accounts."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Profile Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Optional profile details (e.g., avatar)"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To personalize the user experience."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "IP address, device type, browser type"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To improve the user experience and offer tailored features."
-              })
-            })]
-          })]
-        }), (0, wO.jsxs)("p", {
-          children: ["Data Retention: Data related to registered players is retained for as long as the account is active, ", kO, " months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, wO.jsx)("h4", {
-          children: "2.3.3 Data Collection for Store Purchases"
-        }), (0, wO.jsx)("p", {
-          children: "When making a store purchase, whether or not you are logged in, the following data is collected by us or our payment partners listed in section 3.3 to provide a compliant checkout experience and access to your purchase:"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "User ID, email address"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To attach any purchase made to your account."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Transaction ID, IP address, device type, browser type"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Combat fraud and reporting."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Pages visited, site interactions, purchase history"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: tO.c ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To improve the user experience and offer tailored features after purchase."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Payment Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Payment Information, Billing address "
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To complete and validate your purchase"
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "Our payment providers securely collect payment information and handle it according to the required security & law: Xsolla, our merchant of record, and Apple and Google, which process payments for purchases made in our iOS and Android apps. Payment information is not shared with or processed by bloxd."
-        }), (0, wO.jsx)("p", {
-          children: "When you buy without logging in, we keep a protected, one-way form of one detail, so we can help you get back into your account and its purchases if you lose access to it: on our website, the email address your receipt went to, and in our iOS app, your Apple Account's ID for our app. In our Android app we keep nothing extra, as your phone's backup of your guest login (section 2.1) can bring your account back. We delete it when you delete your account. When you ask for a sign-in code, we use the email you type only to find your account and send the code, keeping a one-way form of it briefly to limit how many codes are sent and tried."
-        }), (0, wO.jsx)("p", {
-          children: "Data Retention: Data related to purchases can be stored for up to 5 years after fulfilling the purposes for which the data were collected to combat fraud and for reporting purposes."
-        }), (0, wO.jsx)("h3", {
-          children: "2.4 When You Contact Us"
-        }), (0, wO.jsx)("p", {
-          children: "When you reach out to us, we collect information to help us respond to you effectively:"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Contact Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Your email address or phone number"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To get back to you about your questions or concerns."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Message Content"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What you say in your message"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "To understand and address your issue or feedback."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Date, time, and details of how you contacted us"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "For security and to ensure we respond appropriately."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "Data Retention:\xa0We will retain the personal data collected from your inquiries for up to\xa0three months after your query is resolved or closed. This extended period allows us to ensure that any follow-up questions can be addressed. If the inquiry is from a child under the age of 13, any data collected will be deleted as soon as possible."
-        })]
-      })
-    }
-    var UO = EO(9085);
-
-    function RO(OO) {
-      let {
-        allowsPersonalizedAds: yO
-      } = OO;
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h3", {
-          children: "3.3 Service Providers"
-        }), (0, wO.jsx)("p", {
-          children: "We work with trusted third-party service providers to help operate the website and apps and deliver services effectively. These providers only receive the data necessary to perform their functions and are required to maintain the confidentiality and security of your information. The key service providers we work with are categorized as follows:"
-        }), (0, wO.jsx)("h4", {
-          children: "Hosting and Data Storage"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "AWS Cloud"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Hosts our servers and stores backup, data securely."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Digital Ocean"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Hosts our servers and stores data securely."
-              })
-            })]
-          }), tO.c && (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Hetzner"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Session recordings and analytics data (sections 2.5 and 2.6)"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Runs, in Finland, the tool our staff use to watch session recordings and search our analytics data. It processes and plays back session recordings, which Amazon Web Services stores, and stores the tool\u2019s own staff accounts, saved charts and their results, notes and view log."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Google Firebase"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Email, User data, app usage data, device information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Provides backend services including database for registered users"
-              })
-            })]
-          })]
-        }), tO.c && (0, wO.jsxs)(wO.Fragment, {
-          children: [(0, wO.jsx)("h4", {
-            children: "Staff AI Tools"
-          }), (0, wO.jsxs)("table", {
-            children: [(0, wO.jsxs)("tr", {
-              children: [(0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "Service Provider"
-                })
-              }), (0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "What They Collect"
-                })
-              }), (0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "What They Do"
-                })
-              })]
-            }), (0, wO.jsxs)("tr", {
-              children: [(0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: (0, wO.jsx)("a", {
-                    href: "https://www.anthropic.com/legal/commercial-terms",
-                    children: "Anthropic"
-                  })
-                })
-              }), (0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "What our staff\u2019s AI tools read from session recordings (section 2.5) and shared AI Helper chats (section 2.7)"
-                })
-              }), (0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "Runs AI models our staff use to find and fix problems in the game and to improve the AI Helper."
-                })
-              })]
-            }), (0, wO.jsxs)("tr", {
-              children: [(0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: (0, wO.jsx)("a", {
-                    href: UO.h,
-                    children: "OpenAI"
-                  })
-                })
-              }), (0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "What our staff\u2019s AI tools read from session recordings (section 2.5) and shared AI Helper chats (section 2.7)"
-                })
-              }), (0, wO.jsx)("td", {
-                children: (0, wO.jsx)("p", {
-                  children: "Runs AI models our staff use to find and fix problems in the game and to improve the AI Helper."
-                })
-              })]
-            })]
-          })]
-        }), (0, wO.jsx)("h4", {
-          children: "Website Security and Performance"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://www.cloudflare.com/en-gb/privacypolicy/",
-                  children: "Cloudflare"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Provides\xa0website security, performance optimization, and protection against malicious attacks."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google reCAPTCHA"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Protection against malicious attacks."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("h4", {
-          children: "Advertising Management"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://adinplay.com/privacy-policy",
-                  children: "Adinplay"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", yO ? ", personalized with your consent" : ""]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://aditude.com/privacy",
-                  children: "Aditude"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", yO ? ", personalized with your consent" : ""]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google Ads Manager"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", yO ? ", personalized with your consent" : ""]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Manages and optimizes the display of advertisements on our website."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google AdMob"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["Device advertising identifier, IP address, app usage and ad interaction data", yO ? ", personalized with your consent" : ""]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Delivers banner, interstitial, and rewarded ads within our iOS and Android mobile apps."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("h4", {
-          children: "Analytics"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://policies.google.com/technologies/partner-sites",
-                  children: "Google Analytics"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Usage data, pages visited, interactions on the site"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://docs.bytebrew.io/BBSettings/privacypolicy",
-                  children: "ByteBrew"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Usage data, device data, interactions on the site"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("h4", {
-          children: "Content Moderation"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://www.lassomoderation.com/privacy-policy/",
-                  children: "Lasso Moderation"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Anonymized IP addresses, chat logs, usernames, reports, custom lobby metadata, custom game metadata, thumbnail uploads, AI Helper questions the safety check finds may be about self-harm"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Provides automated and manual moderation services to ensure chat safety and compliance with guidelines."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://www.purgomalum.com/",
-                  children: "PurgoMalum"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Chat logs"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Provides profanity filtering for moderating chat messages."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("h4", {
-          children: "Payment Providers"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://xsolla.com/privacypolicy",
-                  children: "Xsolla"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "User ID, Email Address, IP addresses, Purchase History, Purchase Request"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Act as our merchant of record, handling all our secure payment protection insurance and checkout experience to complete your purchase and handle payment support."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://www.apple.com/legal/privacy/",
-                  children: "Apple"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Apple Account, payment information, purchase history"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our iOS app."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Google Account, payment information, purchase history"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our Android app."
-              })
-            })]
-          })]
-        }), (0, wO.jsx)("h4", {
-          children: "Platform Integrations"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Information Processed"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: "http://www.google.com/policies/privacy",
-                  children: "YouTube API Services"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Public YouTube channel identifiers submitted by creators"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Retrieves and displays publicly available YouTube content."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-    const KO = {
-        CA: {
-          name: "Canada",
-          status: "bySubdivision"
-        },
-        US: {
-          name: "the United States",
-          status: "bySubdivision"
-        },
-        AT: {
-          name: "Austria",
-          status: "off"
-        },
-        AX: {
-          name: "\xc5land",
-          status: "off"
-        },
-        BE: {
-          name: "Belgium",
-          status: "off"
-        },
-        BG: {
-          name: "Bulgaria",
-          status: "off"
-        },
-        CY: {
-          name: "Cyprus",
-          status: "off"
-        },
-        CZ: {
-          name: "Czechia",
-          status: "off"
-        },
-        DE: {
-          name: "Germany",
-          status: "off"
-        },
-        DK: {
-          name: "Denmark",
-          status: "off"
-        },
-        EE: {
-          name: "Estonia",
-          status: "off"
-        },
-        ES: {
-          name: "Spain",
-          status: "off"
-        },
-        FI: {
-          name: "Finland",
-          status: "off"
-        },
-        FR: {
-          name: "France",
-          status: "off"
-        },
-        GB: {
-          name: "the United Kingdom",
-          status: "off"
-        },
-        GF: {
-          name: "French Guiana",
-          status: "off"
-        },
-        GG: {
-          name: "Guernsey",
-          status: "off"
-        },
-        GI: {
-          name: "Gibraltar",
-          status: "off"
-        },
-        GP: {
-          name: "Guadeloupe",
-          status: "off"
-        },
-        GR: {
-          name: "Greece",
-          status: "off"
-        },
-        HR: {
-          name: "Croatia",
-          status: "off"
-        },
-        HU: {
-          name: "Hungary",
-          status: "off"
-        },
-        IE: {
-          name: "Ireland",
-          status: "off"
-        },
-        IM: {
-          name: "the Isle of Man",
-          status: "off"
-        },
-        IS: {
-          name: "Iceland",
-          status: "off"
-        },
-        IT: {
-          name: "Italy",
-          status: "off"
-        },
-        JE: {
-          name: "Jersey",
-          status: "off"
-        },
-        LI: {
-          name: "Liechtenstein",
-          status: "off"
-        },
-        LT: {
-          name: "Lithuania",
-          status: "off"
-        },
-        LU: {
-          name: "Luxembourg",
-          status: "off"
-        },
-        LV: {
-          name: "Latvia",
-          status: "off"
-        },
-        MF: {
-          name: "Saint Martin",
-          status: "off"
-        },
-        MQ: {
-          name: "Martinique",
-          status: "off"
-        },
-        MT: {
-          name: "Malta",
-          status: "off"
-        },
-        NL: {
-          name: "the Netherlands",
-          status: "off"
-        },
-        NO: {
-          name: "Norway",
-          status: "off"
-        },
-        PL: {
-          name: "Poland",
-          status: "off"
-        },
-        PT: {
-          name: "Portugal",
-          status: "off"
-        },
-        RE: {
-          name: "R\xe9union",
-          status: "off"
-        },
-        RO: {
-          name: "Romania",
-          status: "off"
-        },
-        SE: {
-          name: "Sweden",
-          status: "off"
-        },
-        SI: {
-          name: "Slovenia",
-          status: "off"
-        },
-        SK: {
-          name: "Slovakia",
-          status: "off"
-        },
-        YT: {
-          name: "Mayotte",
-          status: "off"
-        }
+    const BD = [{
+        current: null
+      }, {
+        current: null
+      }, {
+        current: null
+      }, {
+        current: null
+      }],
+      LD = {
+        current: null
       },
-      cO = {
-        "CA-QC": {
-          name: "Quebec",
-          status: "linked"
+      SD = {
+        current: null
+      };
+    let fD = 0,
+      nD = 0,
+      qD = !1;
+
+    function ID(DD) {
+      nD = DD, BD[0].current || LD.current || SD.current ? ZD(cD()) : fD = DD
+    }
+
+    function cD() {
+      return qD ? 0 : nD
+    }
+
+    function CD(DD) {
+      return ((0, pD.f)(DD) - (0, pD.f)(0)) * window.innerHeight / 100
+    }
+
+    function ZD(DD) {
+      var JD;
+      if (null === (JD = SD.current) || void 0 === JD || JD.call(SD, CD(DD)), BD[0].current) {
+        const JD = `${(0,pD.f)(DD)}vh`;
+        BD[0].current.style.transform = `translateX(calc(0px - ${JD}))`, BD[1].current.style.transform = `translateX(calc(0px + ${JD}))`, BD[2].current.style.transform = `translateY(calc(0px - ${JD}))`, BD[3].current.style.transform = `translateY(calc(0px + ${JD}))`
+      }
+      LD.current && (LD.current.style.filter = `blur(${Math.round(DD/10)}px)`)
+    }
+
+    function VD(DD) {
+      let {
+        custom: JD,
+        touch: FD,
+        watched: UD
+      } = DD;
+      const xD = (0, sD.i)("aimingOverlay", "none"),
+        dD = "1.2vh",
+        uD = "0.3vh";
+      (0, kD.useEffect)((() => {
+        fD && !qD && ZD(fD)
+      }), []);
+      const pD = (0, kD.useRef)(null !== JD),
+        zD = (0, kD.useRef)(!1);
+      return (0, kD.useLayoutEffect)((() => {
+        var DD;
+        (qD = UD, JD) ? null === (DD = SD.current) || void 0 === DD || DD.call(SD, CD(cD())): (pD.current || UD || zD.current) && ZD(cD());
+        pD.current = null !== JD, zD.current = UD
+      }), [JD, UD]), (0, kD.useLayoutEffect)((() => () => {
+        qD = !1
+      }), []), (0, hD.jsxs)(hD.Fragment, {
+        children: ["sniper" === xD && (0, hD.jsxs)("div", {
+          ref: LD,
+          className: "GunCrosshairOverlayWrapper",
+          children: [(0, hD.jsx)("div", {
+            className: "GunCrosshairOverlay"
+          }), (0, hD.jsx)("div", {
+            className: "GunCrosshairOverlayLine1"
+          }), (0, hD.jsx)("div", {
+            className: "GunCrosshairOverlayLine2"
+          }), (0, hD.jsx)("div", {
+            className: "GunCrosshairOverlayDot"
+          })]
+        }), (0, hD.jsxs)("div", {
+          className: "GunCrosshairWrapper",
+          style: {
+            opacity: "sniper" === xD ? 0 : 1
+          },
+          children: [JD && (0, hD.jsx)(tD.e, {
+            settings: JD,
+            touch: FD,
+            spreadRef: SD
+          }), !JD && (0, hD.jsxs)(hD.Fragment, {
+            children: [(0, hD.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: dD,
+                height: uD,
+                top: "49.85vh",
+                left: "calc(50vw - 0.6vh)"
+              },
+              ref: BD[0]
+            }), (0, hD.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: dD,
+                height: uD,
+                top: "49.85vh",
+                left: "calc(50vw - 0.6vh)"
+              },
+              ref: BD[1]
+            }), (0, hD.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: uD,
+                height: dD,
+                top: "49.4vh",
+                left: "calc(50vw - 0.15vh)"
+              },
+              ref: BD[2]
+            }), (0, hD.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: uD,
+                height: dD,
+                top: "49.4vh",
+                left: "calc(50vw - 0.15vh)"
+              },
+              ref: BD[3]
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  42157: (DD, JD, FD) => {
+    function kD(DD, JD, FD, kD) {
+      return !(FD && !DD.aimable) && (!JD || DD.gun && "head" !== kD)
+    }
+
+    function sD(DD) {
+      return Math.max(.1 * DD, 1)
+    }
+
+    function UD(DD, JD) {
+      return !DD && JD
+    }
+    FD.d(JD, {
+      d: () => UD,
+      f: () => sD,
+      j: () => kD
+    })
+  },
+  42159: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => dD,
+      d: () => xD
+    });
+    let kD = null;
+    const sD = {
+        crosshairAccuracy: [],
+        turnDamageIndicators: [],
+        turnSoundCues: []
+      },
+      UD = {
+        crosshairAccuracy: DD => {
+          const JD = sD.crosshairAccuracy.at(-1);
+          JD ? JD.hook(DD) : kD = DD
         },
-        "CA-AB": {
-          name: "Alberta",
-          status: "linked"
+        turnDamageIndicators: DD => {
+          var JD;
+          null === (JD = sD.turnDamageIndicators.at(-1)) || void 0 === JD || JD.hook(DD)
         },
-        "CA-BC": {
-          name: "British Columbia",
-          status: "linked"
-        },
-        "CA-MB": {
-          name: "Manitoba",
-          status: "linked"
-        },
-        "CA-NB": {
-          name: "New Brunswick",
-          status: "linked"
-        },
-        "CA-NL": {
-          name: "Newfoundland and Labrador",
-          status: "linked"
-        },
-        "CA-NS": {
-          name: "Nova Scotia",
-          status: "linked"
-        },
-        "CA-NT": {
-          name: "the Northwest Territories",
-          status: "linked"
-        },
-        "CA-NU": {
-          name: "Nunavut",
-          status: "linked"
-        },
-        "CA-ON": {
-          name: "Ontario",
-          status: "linked"
-        },
-        "CA-PE": {
-          name: "Prince Edward Island",
-          status: "linked"
-        },
-        "CA-SK": {
-          name: "Saskatchewan",
-          status: "linked"
-        },
-        "CA-YT": {
-          name: "Yukon",
-          status: "linked"
-        },
-        "US-AK": {
-          name: "Alaska",
-          status: "linked"
-        },
-        "US-AL": {
-          name: "Alabama",
-          status: "linked"
-        },
-        "US-AR": {
-          name: "Arkansas",
-          status: "linked"
-        },
-        "US-AZ": {
-          name: "Arizona",
-          status: "linked"
-        },
-        "US-CA": {
-          name: "California",
-          status: "linked"
-        },
-        "US-CO": {
-          name: "Colorado",
-          status: "linked"
-        },
-        "US-CT": {
-          name: "Connecticut",
-          status: "linked"
-        },
-        "US-DC": {
-          name: "the District of Columbia (Washington, DC)",
-          status: "linked"
-        },
-        "US-DE": {
-          name: "Delaware",
-          status: "linked"
-        },
-        "US-FL": {
-          name: "Florida",
-          status: "linked"
-        },
-        "US-GA": {
-          name: "Georgia",
-          status: "linked"
-        },
-        "US-HI": {
-          name: "Hawaii",
-          status: "linked"
-        },
-        "US-IA": {
-          name: "Iowa",
-          status: "linked"
-        },
-        "US-ID": {
-          name: "Idaho",
-          status: "linked"
-        },
-        "US-IL": {
-          name: "Illinois",
-          status: "linked"
-        },
-        "US-IN": {
-          name: "Indiana",
-          status: "linked"
-        },
-        "US-KS": {
-          name: "Kansas",
-          status: "linked"
-        },
-        "US-KY": {
-          name: "Kentucky",
-          status: "linked"
-        },
-        "US-LA": {
-          name: "Louisiana",
-          status: "linked"
-        },
-        "US-MA": {
-          name: "Massachusetts",
-          status: "linked"
-        },
-        "US-MD": {
-          name: "Maryland",
-          status: "linked"
-        },
-        "US-ME": {
-          name: "Maine",
-          status: "linked"
-        },
-        "US-MI": {
-          name: "Michigan",
-          status: "linked"
-        },
-        "US-MN": {
-          name: "Minnesota",
-          status: "linked"
-        },
-        "US-MO": {
-          name: "Missouri",
-          status: "linked"
-        },
-        "US-MS": {
-          name: "Mississippi",
-          status: "linked"
-        },
-        "US-MT": {
-          name: "Montana",
-          status: "linked"
-        },
-        "US-NC": {
-          name: "North Carolina",
-          status: "linked"
-        },
-        "US-ND": {
-          name: "North Dakota",
-          status: "linked"
-        },
-        "US-NE": {
-          name: "Nebraska",
-          status: "linked"
-        },
-        "US-NH": {
-          name: "New Hampshire",
-          status: "linked"
-        },
-        "US-NJ": {
-          name: "New Jersey",
-          status: "linked"
-        },
-        "US-NM": {
-          name: "New Mexico",
-          status: "linked"
-        },
-        "US-NV": {
-          name: "Nevada",
-          status: "linked"
-        },
-        "US-NY": {
-          name: "New York",
-          status: "linked"
-        },
-        "US-OH": {
-          name: "Ohio",
-          status: "linked"
-        },
-        "US-OK": {
-          name: "Oklahoma",
-          status: "linked"
-        },
-        "US-OR": {
-          name: "Oregon",
-          status: "linked"
-        },
-        "US-PA": {
-          name: "Pennsylvania",
-          status: "linked"
-        },
-        "US-RI": {
-          name: "Rhode Island",
-          status: "linked"
-        },
-        "US-SC": {
-          name: "South Carolina",
-          status: "off"
-        },
-        "US-SD": {
-          name: "South Dakota",
-          status: "linked"
-        },
-        "US-TN": {
-          name: "Tennessee",
-          status: "linked"
-        },
-        "US-TX": {
-          name: "Texas",
-          status: "linked"
-        },
-        "US-UT": {
-          name: "Utah",
-          status: "linked"
-        },
-        "US-VA": {
-          name: "Virginia",
-          status: "linked"
-        },
-        "US-VT": {
-          name: "Vermont",
-          status: "linked"
-        },
-        "US-WA": {
-          name: "Washington",
-          status: "linked"
-        },
-        "US-WI": {
-          name: "Wisconsin",
-          status: "linked"
-        },
-        "US-WV": {
-          name: "West Virginia",
-          status: "linked"
-        },
-        "US-WY": {
-          name: "Wyoming",
-          status: "linked"
+        turnSoundCues: DD => {
+          var JD;
+          null === (JD = sD.turnSoundCues.at(-1)) || void 0 === JD || JD.hook(DD)
         }
       };
-    new Set;
 
-    function FO(OO, yO) {
-      return OO.replace(/^the /, "").localeCompare(yO.replace(/^the /, ""))
-    }
-    const fO = new Intl.ListFormat("en-GB", {
-      type: "conjunction"
-    });
-
-    function GO() {
-      const {
-        countries: OO,
-        subdivisions: yO
-      } = function(OO) {
-        const yO = [],
-          EO = [];
-        for (const [kO, LO] of Object.entries(KO))
-          if ("bySubdivision" === LO.status) {
-            const yO = Object.entries(cO).filter((yO => {
-              let [EO, LO] = yO;
-              return EO.startsWith(`${kO}-`) && OO(LO)
-            })).map((OO => {
-              let [, yO] = OO;
-              return yO.name
-            }));
-            yO.length > 0 && EO.push({
-              country: LO.name,
-              names: yO.sort(FO)
-            })
-          } else OO({
-            ...LO,
-            status: LO.status
-          }) && yO.push(LO.name);
-        return {
-          countries: yO.sort(FO),
-          subdivisions: EO.sort(((OO, yO) => FO(OO.country, yO.country)))
-        }
-      }((OO => {
-        let {
-          status: yO
-        } = OO;
-        return "off" === yO
-      }));
-      return (0, wO.jsxs)("ul", {
-        children: [(0, wO.jsxs)("li", {
-          children: ["Countries and territories: ", fO.format(OO), "."]
-        }), yO.map((OO => {
-          let {
-            country: yO,
-            names: EO
-          } = OO;
-          return (0, wO.jsxs)("li", {
-            children: ["In ", yO, ": ", fO.format(EO), "."]
-          }, yO)
-        }))]
-      })
-    }
-
-    function ZO() {
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h3", {
-          id: "session-recordings",
-          children: "2.5 Session Recordings"
-        }), (0, wO.jsx)("p", {
-          children: "To fix problems in the game, we pick some players at random when they join Bloxd, players of any age and guests too, and record every visit they make for the next 90 days, once they have agreed to Bloxd\u2019s privacy popup. We record on bloxd.io in a web browser and in our Android and iOS apps, never in our desktop apps or on other websites and platforms that host Bloxd, such as Discord or CrazyGames."
-        }), (0, wO.jsx)("p", {
-          children: "What we record: your screen in the game and on Bloxd\u2019s pages as you see them, including chat, usernames, other players\u2019 characters and builds; where you move, click, tap and scroll, and which keys and buttons you press; which pages, games and menus you open and what happens in them, such as dying, changing a setting or starting a purchase; how smoothly the game runs (frame rate, loading times, connection and error messages), the kind of device and browser you use, your country, and when the recording was made. Text typed into input fields, such as the chat box, is hidden, as is chat you are still typing on a controller\u2019s on-screen keyboard. Everything else on screen is recorded, including the Code Editor and the World Code you write in it, the AI Helper\u2019s answers, signs, name tags, party codes, lobby names, and text a page shows back as you type, such as search hints and previews. We never record sound, your camera or microphone, payment pages or adverts. Chat you send, including private messages, can appear in other players\u2019 recordings, and staff may also read the chat sent in a recorded game from the chat logs we keep for moderation (section 2.2)."
-        }), (0, wO.jsx)("p", {
-          children: "Each recording is linked to your player ID: your account\u2019s when you are logged in, else your guest ID, so our staff can watch a picked player\u2019s recordings together. It also keeps scrambled codes made from your internet (IP) address, never the address itself."
-        }), (0, wO.jsx)("p", {
-          children: "Why: to fix problems in the game, which is in our legitimate interest. Recording the same player for 90 days shows us bugs that only appear over time, such as lost progress, and whether our fixes work. Only Bloxd staff can watch recordings, sometimes with the help of AI tools (below), and we never use one to make decisions about anyone, such as bans. If a recording shows a bug, our staff may look at your other recordings, and may keep recording every game you play for up to 14 days to find and fix it. We use your player ID in recordings only to keep Bloxd working: to find, fix and check bugs. We never use it to contact you, to show you adverts or for anything else."
-        }), (0, wO.jsx)("p", {
-          children: "AI tools: our staff may use AI tools to view and analyse recordings, only to find and fix problems in the game, never to make decisions about individual players or to show adverts. A tool reads what it needs for the task staff give it, such as pictures or short video clips of the screen, the text on it, what was clicked or pressed and details of the recording, such as the device, country and player ID. These tools run on AI models from Anthropic and OpenAI, companies in the United States, and our staff use them only under these companies\u2019 business terms, which bar them from training their AI on what the tools read. Anthropic and OpenAI keep that data only for a limited time, as those terms set, to provide the service and check for misuse. Copies made while staff use AI tools might be kept for a limited time in those tools and by the AI provider, and might not be removed by a deletion request."
-        }), (0, wO.jsx)("p", {
-          children: "Where we never record: we only record when your IP address shows which country you\u2019re in and your device\u2019s time zone is in the same country, never when your IP address belongs to a VPN, proxy or hosting service, and never in these places:"
-        }), (0, wO.jsx)(GO, {}), (0, wO.jsx)("p", {
-          children: "Shared networks: so our staff can tell which recordings may come from a network that many people use at the same times, such as one a group or large organisation provides, we note details of the internet connection of every visit to Bloxd, on any website or app, that the IP address and time zone checks above place where we record, whether or not the visit is recorded. We keep them with the visit\u2019s other details (section 2.1): a scrambled code made from your IP address, another made from the group of nearby addresses it belongs to (never the addresses themselves), the number of the company that runs your network (your network operator), and whether that company is one we list as providing networks to groups. From these we work out, for each group of addresses, how many devices use it at once, what kinds of device and at what times of day, and tag recordings made from it with how likely it is to be a group\u2019s network. We never use this to choose who is recorded, to find out who you are or to show you adverts. Why: to understand recordings and fix problems in the game, which is in our legitimate interest. How long: we delete these details 90 days after each visit, and work out the figures for each group of addresses again every night from the last 28 days."
-        }), (0, wO.jsx)("p", {
-          children: "Where they\u2019re kept: recordings are stored with Amazon Web Services, and their events in our analytics database at DigitalOcean, both in the United States. Our staff tool at Hetzner in Finland processes them and lets staff watch them (section 2.6). Section 6 explains how we protect data stored in other countries."
-        }), (0, wO.jsx)("p", {
-          children: "How long: we delete each recording 90 days after it is made. If our staff keep a recording to fix a bug, for example one that may come back in next year\u2019s Halloween or Christmas event, we keep that copy until the bug is fixed, and never more than a year after it was made. Chat logs, which staff may see beside a recording, are kept 30 days."
-        }), (0, wO.jsxs)("p", {
-          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, wO.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username (guests have one too), and from your next visit we never record you under your player ID."]
-        }), (0, wO.jsxs)("p", {
-          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, wO.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username. To get a copy, email us from the email address linked to your account, or we\u2019ll ask you to show the account is yours another way; parents first show they are the child\u2019s parent (section 8.2). We can\u2019t confirm who a guest is, so we can\u2019t send guests copies, but we will stop recording them and delete their recordings. We reply within 30 days (section 8)."]
-        })]
-      })
-    }
-
-    function vO() {
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h3", {
-          children: "2.6 Our Staff Analytics Tool"
-        }), (0, wO.jsx)("p", {
-          children: "Bloxd staff use a tool we run ourselves, PostHog, on servers at Hetzner in Finland, to watch session recordings (section 2.5), which Amazon Web Services stores in the United States, and to search our analytics data. Through it, staff can see how players use Bloxd, store purchases (what was bought, when and for how much, but never card or bank details), and AI Helper questions and answers that players chose to share with us, which we keep for 30 days."
-        }), (0, wO.jsx)("p", {
-          children: "Only Bloxd staff can use it; section 2.5 says when they use AI tools to look at recordings. We use each kind of data only for the reasons this policy gives for collecting it: for example, shared AI Helper conversations only to improve the AI Helper. Besides parts of session recordings, the tool keeps staff accounts, saved charts and their results, notes and a log of what staff viewed, for the times in section 7."
-        })]
-      })
-    }
-
-    function JO() {
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h2", {
-          children: "8. Your Rights"
-        }), (0, wO.jsx)("h3", {
-          children: "8.1 Your Choices and Control"
-        }), (0, wO.jsx)("p", {
-          children: "As a user of Bloxd.io, you have the right to:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Access Your Data: Request a copy of the personal information we hold about you."
-          }), (0, wO.jsx)("li", {
-            children: "Correct Your Data: Ask us to correct any inaccurate or incomplete information."
-          }), (0, wO.jsx)("li", {
-            children: "Delete Your Data: Request the deletion of your personal information when it is no longer needed."
-          }), (0, wO.jsx)("li", {
-            children: "Limit Data Collection: Request that we limit the collection or use of your data."
-          }), (0, wO.jsx)("li", {
-            children: "Object to Data Processing: Object to certain types of data processing, such as for marketing purposes."
-          }), (0, wO.jsxs)("li", {
-            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", tO.c ? " 2.7" : " 2.5", "."]
-          }), tO.c && (0, wO.jsx)("li", {
-            children: "Session Recordings: you can object to being recorded, or ask to see or delete recordings of your play (section 2.5)."
-          })]
-        }), (0, wO.jsx)("h3", {
-          children: "8.2 Parental Choices and Control "
-        }), (0, wO.jsx)("p", {
-          children: "As a verified parent or guardian of a child using Bloxd.io, you have the right to:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Access Your Child\u2019s Data: Request a copy of the personal information we\u2019ve collected about your child, including details like username, email address, and chat logs."
-          }), (0, wO.jsx)("li", {
-            children: "Correct Your Child\u2019s Data: Ask us to correct any inaccurate or incomplete information about your child."
-          }), (0, wO.jsx)("li", {
-            children: "Delete Your Child\u2019s Data: Request the deletion of your child\u2019s account and all associated data. Once verified, we will delete this data promptly, typically within 30 days. This will also remove any saved progress in the game."
-          }), (0, wO.jsx)("li", {
-            children: "Limit Data Collection for Your Child: Request that we limit the collection or use of certain types of data, such as usage information, from your child."
-          })]
-        }), tO.c && (0, wO.jsx)("p", {
-          children: "For session recordings, you can also object to your child being recorded, or ask to see or delete recordings of their play; section 2.5 says which copies a deletion request might not remove."
-        }), (0, wO.jsx)("h3", {
-          children: "8.3 How to Exercise Your Rights"
-        }), (0, wO.jsx)("p", {
-          children: "To exercise any of these rights, contact us using the information provided below. We may require proof of identity before proceeding with your request. Responses will typically be provided within 30 days."
-        }), (0, wO.jsx)("h3", {
-          children: "8.4 Your California Privacy Rights"
-        }), (0, wO.jsx)("p", {
-          children: "If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act (together, the \u201cCCPA\u201d), gives you the rights below. This section supplements the rest of this Privacy Policy."
-        }), (0, wO.jsx)("p", {
-          children: "Personal Information We Collect: In the past 12 months we have collected the following categories of personal information, from you, from your device, and from the service providers listed in section 3.3, for the purposes described in sections 2 and 3:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Identifiers, such as your username, email address, user ID, IP address and device advertising identifiers."
-          }), (0, wO.jsx)("li", {
-            children: "Internet or other electronic network activity information, such as pages visited, interactions with our website and ad interactions."
-          }), (0, wO.jsx)("li", {
-            children: "Commercial information, such as your purchase history."
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "Sale and Sharing of Personal Information: Our advertising partners listed in section 3.3 may collect identifiers and internet or other electronic network activity information through cookies and similar technologies on our website to deliver and measure ads. This may be considered a \u201csale\u201d or \u201csharing\u201d of personal information under the CCPA."
-        }), (0, wO.jsx)("p", {
-          children: "Under the CCPA, you have the right to:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Know: Request the categories and specific pieces of personal information we have collected about you, and how we use and disclose it."
-          }), (0, wO.jsx)("li", {
-            children: "Delete: Request the deletion of personal information we have collected from you."
-          }), (0, wO.jsx)("li", {
-            children: "Correct: Ask us to correct inaccurate personal information we hold about you."
-          }), (0, wO.jsx)("li", {
-            children: "Opt Out of Sale or Sharing: Opt out of the sale or sharing of your personal information."
-          }), (0, wO.jsx)("li", {
-            children: "Non-Discrimination: Exercise any of these rights without being treated differently by us."
-          })]
-        }), (0, wO.jsxs)("p", {
-          children: ["To opt out of the sale or sharing of your personal information, use the \u201cDo Not Sell My Personal Information\u201d link shown to California visitors in the footer of our home page and at the top of this Privacy Policy, or email us at", " ", (0, wO.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), ". To exercise your other rights, contact us as described in section 8.3. You may also ask an authorized agent to make a request on your behalf; we may ask the agent for proof of your permission and ask you to verify your identity with us."]
-        })]
-      })
-    }
-
-    function pO(OO) {
-      let {
-        section: yO
-      } = OO;
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsxs)("h3", {
-          children: [yO, " The AI Helper in the Code Editor"]
-        }), (0, wO.jsx)("p", {
-          children: "The Code Editor\u2019s AI Helper answers questions about the code of games made in Bloxd.io. To answer, the AI is sent your question, your game\u2019s code, the recent messages in that chat, errors your game showed and the AI notes you kept. When the AI looks it up, it is also sent what is in your game: its blocks, your position, health and inventory, and the names and positions of players near you. Where this goes depends on the AI you use:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsxs)("li", {
-            children: ["Bot.xd: our game servers send them to OpenAI, a company in the United States, whose AI model answers, with a code made from your account ID that doesn\u2019t say who you are, so OpenAI can spot misuse. OpenAI doesn\u2019t train its AI on them and keeps them for up to 30 days to detect abuse, as its ", (0, wO.jsx)("a", {
-              href: UO.h,
-              children: "business privacy terms"
-            }), " say."]
-          }), (0, wO.jsx)("li", {
-            children: "Super Bot.xd: our game servers send them to DeepSeek, a company in China, or to OVHcloud when Super Bot.xd runs on its models. We ask for your consent before you first use DeepSeek."
-          }), (0, wO.jsxs)("li", {
-            children: ["ChatGPT: on our website, when Bot.xd or Super Bot.xd can\u2019t answer you (it is busy or isn\u2019t working, you have no usage left or you can\u2019t use it yet), or you turned the safety check off, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, wO.jsx)("a", {
-              href: UO.m,
-              children: "terms"
-            }), " and ", (0, wO.jsx)("a", {
-              href: UO.i,
-              children: "privacy policy"
-            }), " ", "apply. If you paste its answer back, the code it puts in your files goes with your later questions as part of your files; its words don\u2019t, except to your own keys while their safety check is off. We count how many answers are pasted."]
-          }), (0, wO.jsx)("li", {
-            children: "Your own API key: if you add a key from another AI company, your browser sends your questions straight to that company, and its terms and privacy policy apply. Your key is kept only in your browser."
-          })]
-        }), (0, wO.jsxs)("p", {
-          children: ["Safety check: Bot.xd\u2019s and Super Bot.xd\u2019s questions, the code sent with them and their answers are also sent to Mistral AI, a company in France, whose moderation model checks them for harmful content. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. We ask for your consent before the first question it would check. If you say no, or turn it off later in the Code Editor\u2019s More options, nothing is sent to Mistral AI, and Bot.xd, Super Bot.xd and your keys with their safety check on can\u2019t be used. Mistral AI checks this data for us, and may also use it to detect misuse of its service, as its ", (0, wO.jsx)("a", {
-            href: UO.e,
-            children: "privacy policy"
-          }), " says. Where we ask for your consent, that consent is our basis for sending this data; otherwise our basis is providing the AI Helper you asked to use. If the safety check finds that what you typed may be about hurting yourself, we also send it, with your account ID, to Lasso Moderation, our moderation service, so a member of our team can check that you are safe; our basis is protecting your safety."]
-        }), (0, wO.jsx)("p", {
-          children: "If you agree when asked, we keep what the AI was sent for each question, as listed above, and its answers, linked to your account or guest account, to improve the AI Helper. To do so, our staff read these chats, sometimes with the help of AI tools that run on AI models from Anthropic and OpenAI, companies in the United States, under these companies\u2019 business terms, which bar them from training their AI on what the tools read. Copies made while staff use AI tools might be kept for a limited time in those tools and by the AI provider, and might not be removed by a deletion request. To test changes to the AI Helper, staff may also send these questions again, with the code and chat before them, to OVHcloud\u2019s AI models. You can change your choice in the AI Helper\u2019s AI settings. To stop sending anything to DeepSeek or ChatGPT, stop using Super Bot.xd or ChatGPT; to Mistral AI, turn off the AI Helper safety check in More options."
-        }), (0, wO.jsx)("p", {
-          children: "Data Retention: AI Helper chats you agreed to share are deleted after 30 days, apart from copies in staff AI tools (above)."
-        }), (0, wO.jsx)("p", {
-          children: "Studio\u2019s AI overview: to write a game\u2019s overview, our game servers send OpenAI the game\u2019s analytics data, name, description, a summary of its World Code and its custom event names, with the same code made from your account ID, under the same terms as Bot.xd."
-        })]
-      })
-    }
-
-    function mO(OO) {
-      let {
-        section: yO
-      } = OO;
-      return (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, wO.jsx)("h4", {
-          children: "AI Helper"
-        }), (0, wO.jsxs)("table", {
-          children: [(0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "OVHcloud"
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", yO, " describes"]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Runs the AI models that answer some Super Bot.xd questions, and that staff use to test changes to the AI Helper."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: UO.h,
-                  children: "OpenAI"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", yO, " describes"]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Runs the AI model that answers Bot.xd and writes Studio\u2019s AI overviews."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: UO.e,
-                  children: "Mistral AI"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["AI Helper questions, game code and answers, as section ", yO, " describes"]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Runs the safety check, with your consent."
-              })
-            })]
-          }), (0, wO.jsxs)("tr", {
-            children: [(0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: (0, wO.jsx)("a", {
-                  href: UO.b,
-                  children: "DeepSeek"
-                })
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", yO, " describes"]
-              })
-            }), (0, wO.jsx)("td", {
-              children: (0, wO.jsx)("p", {
-                children: "Runs the AI model that answers Super Bot.xd questions."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-
-    function jO() {
-      const {
-        t: OO
-      } = (0, zO.B)(), yO = !(0, dO.shouldUseUkPrivacyPolicy)(), EO = tO.c ? "2.7" : "2.5";
-      return (0, wO.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, wO.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: OO("homePage:privacyPolicy")
-        }), (0, wO.jsx)("p", {
-          children: (0, wO.jsxs)("em", {
-            children: ["Last updated: ", VO.g.toLocaleDateString()]
-          })
-        }), (0, wO.jsx)("p", {
-          children: "This Privacy Policy outlines how Bloxd LTD collects, uses, and protects your information when you visit and interact with Bloxd.io. This document is intended to provide clarity on our practices and your rights concerning your data."
-        }), (0, wO.jsx)("h2", {
-          children: "1. Who We Are"
-        }), (0, wO.jsx)("p", {
-          children: "At Bloxd.io, we take your privacy\u2014and the privacy of your children\u2014very seriously. This Privacy Policy explains how we collect, use, and protect the information of both you and your child when you use our website. Our goal is to make sure you understand what information we collect, why we collect it, and how we keep it safe. We also want to ensure that you know your rights and how you can exercise them."
-        }), (0, wO.jsx)("p", {
-          children: "Whether you\u2019re a parent, guardian, or player, this document is designed to provide you with clear and straightforward information about our privacy practices. We\u2019re committed to providing a safe and enjoyable environment for our younger players while respecting the privacy and concerns of parents and guardians."
-        }), (0, wO.jsx)(DO, {
-          allowsPersonalizedAds: yO
-        }), tO.c && (0, wO.jsxs)(wO.Fragment, {
-          children: [(0, wO.jsx)(ZO, {}), (0, wO.jsx)(vO, {})]
-        }), (0, wO.jsx)(pO, {
-          section: EO
-        }), (0, wO.jsx)("h2", {
-          children: "3. Third-Party Data Use"
-        }), (0, wO.jsx)("h3", {
-          children: "3.1 Scope of This Privacy Policy"
-        }), (0, wO.jsxs)("p", {
-          children: ["This Privacy Policy applies only to the Bloxd.io game and its related services when accessed through the official Bloxd.io website or our mobile apps (such as those on iOS and Android).", " "]
-        }), (0, wO.jsx)("p", {
-          children: "If you use Bloxd.io through a third-party platform or website, this Privacy Policy does not cover those environments. We recommend checking the privacy policies of those sites or platforms and making sure you understand how your data is used before engaging with them."
-        }), (0, wO.jsx)("p", {
-          children: "We may also work with third-party services for some features in our game. These third parties have their own privacy policies, which apply in addition to ours. We encourage you to review those policies as well."
-        }), (0, wO.jsx)("h3", {
-          children: "3.2 Advertisers"
-        }), (0, wO.jsx)("p", {
-          children: "Bloxd.io displays ads from selected partners. On our website, ads are managed and delivered by our web advertising partners; within our mobile apps (available on iOS and Android), ads are delivered through Google AdMob."
-        }), yO && (0, wO.jsx)("p", {
-          children: "With your consent, we may display personalized ads tailored to your interests based on information such as your browsing history, device information, your device\u2019s advertising identifier, and your interactions with our site and apps. Where you do not provide consent, you will only be shown non-personalized ads."
-        }), !yO && (0, wO.jsx)("p", {
-          children: "These ads are non-personalized, meaning they are not based on your personal data or browsing behavior, but rather on general context. We do not collect personal data from children under 13 for advertising purposes."
-        }), (0, wO.jsx)("p", {
-          children: "Where the EU or UK General Data Protection Regulation (GDPR) applies, our website asks for your advertising and cookie choices through a consent prompt registered with the IAB Transparency and Consent Framework when you first visit. You can review, change or withdraw your consent at any time through the consent settings link shown in the footer of our home page and at the top of this Privacy Policy, or by contacting us. Withdrawing consent does not affect processing carried out before you withdrew it."
-        }), (0, wO.jsx)(RO, {
-          allowsPersonalizedAds: yO
-        }), (0, wO.jsx)(mO, {
-          section: EO
-        }), (0, wO.jsx)("h3", {
-          children: "3.4 YouTube API Services"
-        }), (0, wO.jsxs)("p", {
-          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, wO.jsx)("a", {
-            href: "https://www.youtube.com/t/terms",
-            children: "YouTube Terms of Service"
-          }), "."]
-        }), (0, wO.jsxs)("p", {
-          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, wO.jsx)("a", {
-            href: "http://www.google.com/policies/privacy",
-            children: "http://www.google.com/policies/privacy"
-          }), "."]
-        }), (0, wO.jsx)("p", {
-          children: "We only retrieve publicly available YouTube data: video titles, thumbnails, publish dates, view and live viewer counts and live status, and the channel ID for a YouTube handle a creator adds to their profile. We do not ask you to sign in with YouTube or Google for these features, and we do not access your YouTube account. Creators can remove their linked YouTube handle from their profile, or contact us to remove it, at any time; this deletes the stored channel ID straight away, and deleting an account removes it too."
-        }), (0, wO.jsx)(bO, {
-          allowsPersonalizedAds: yO
-        }), (0, wO.jsx)("h2", {
-          children: "5. Security Measures"
-        }), (0, wO.jsx)("p", {
-          children: "We take the security of your data seriously. We implement various measures to ensure your personal information is protected and manage it according to applicable data protection laws."
-        }), (0, wO.jsx)("h3", {
-          children: "5.1 Technologies and Procedures"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "We use encryption\xa0and other security technologies to safeguard your personal information during transmission and storage."
-          }), (0, wO.jsx)("li", {
-            children: "Our servers are hosted by trusted partners who apply high security standards to protect the data we store."
-          }), (0, wO.jsx)("li", {
-            children: "We regularly monitor our systems for potential vulnerabilities and use firewalls and anti-virus software to prevent unauthorized access."
-          })]
-        }), (0, wO.jsx)("h3", {
-          children: "5.2 Staff Training and Compliance"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "Our team is trained to manage your data securely and in accordance with data protection laws like GDPR\xa0and COPPA."
-          }), (0, wO.jsx)("li", {
-            children: "Internal procedures are in place to ensure that only authorized personnel can access sensitive data."
-          })]
-        }), (0, wO.jsx)("h3", {
-          children: "5.3 Data Breach Notification"
-        }), (0, wO.jsx)("p", {
-          children: "In the unlikely event of a data breach that affects your personal information:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "We will promptly notify\xa0affected users, as required by law."
-          }), (0, wO.jsx)("li", {
-            children: "The notification will include:"
-          })]
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsx)("li", {
-            children: "What data was compromised."
-          }), (0, wO.jsx)("li", {
-            children: "The steps we are taking to resolve the issue and protect your data."
-          }), (0, wO.jsx)("li", {
-            children: "Recommendations for what you can do to protect yourself (e.g., change passwords)."
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "We take all necessary steps to ensure that breaches are addressed swiftly to minimize any potential harm."
-        }), (0, wO.jsx)("h2", {
-          children: "6. International Data Transfers"
-        }), (0, wO.jsxs)("p", {
-          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", tO.c && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States. What our staff's AI tools read from recordings goes to Anthropic and OpenAI, companies in the United States (section 2.5).", " ", "The AI Helper sends data to France, China and the United States, and ChatGPT, Studio\u2019s AI overview and our staff\u2019s AI tools reading shared AI Helper chats to the United States, as section ", EO, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
-        }), (0, wO.jsx)("h2", {
-          children: "7. Data Retention"
-        }), (0, wO.jsx)("p", {
-          children: "We retain your data only for as long as necessary to fulfil the purposes outlined in this policy:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsxs)("li", {
-            children: ["Technical and Usage Data:\xa0Retained for ", kO, " months after your last visit to the site or until you request removal and the removal is verified."]
-          }), (0, wO.jsx)("li", {
-            children: "Personal Data for Registered players and players who buy without logging in:\xa0Retained for as long as the account is active. Upon request for account deletion, data will be removed promptly, typically within 30 days after the request is processed."
-          }), (0, wO.jsx)("li", {
-            children: "Contact Information:\xa0Retained for three months after the query is resolved or closed. If personal data from children is collected, it will be deleted as soon as possible."
-          }), (0, wO.jsx)("li", {
-            children: "Cookies:\xa0Cookies are retained for varying periods, depending on their purpose. Functional cookies are typically retained for as long as they are needed to operate the site, while analytical cookies may be retained for a shorter period to analyze site performance."
-          }), (0, wO.jsx)("li", {
-            children: "YouTube API Data:\xa0Public video metadata retrieved from YouTube API Services is refreshed every hour and is never kept for more than 24 hours. Creator-linked YouTube handles and channel IDs are retained while the link remains on the account and deleted as soon as it is removed."
-          }), tO.c && (0, wO.jsxs)(wO.Fragment, {
-            children: [(0, wO.jsx)("li", {
-              children: "Session Recordings:\xa0Retained for 90 days after each recording, or up to one year if kept to fix a bug (section 2.5)."
-            }), (0, wO.jsx)("li", {
-              children: "Shared Network Details:\xa0Retained for 90 days after each visit (section 2.5)."
-            }), (0, wO.jsx)("li", {
-              children: "Staff Analytics Tool:\xa0staff notes on a recording are deleted with it; the log of what staff viewed is kept for one year; saved charts are reviewed every year and deleted once unused for a year, and their results are refreshed or deleted within 7 days; staff accounts are deleted within 30 days of a staff member leaving (section 2.6). The tool\u2019s backups, which hold copies of all of these, are kept for 30 days."
-            })]
-          }), (0, wO.jsxs)("li", {
-            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", tO.c && " (section 2.7)", "."]
-          })]
-        }), (0, wO.jsx)("p", {
-          children: "If we collect personal data beyond what is outlined above, we will remove it as soon as possible once it is no longer needed."
-        }), (0, wO.jsx)(JO, {}), (0, wO.jsx)("h2", {
-          children: "9. Contact Us"
-        }), (0, wO.jsx)("p", {
-          children: "Got questions or concerns? We\u2019re here to help. Reach out to us at:"
-        }), (0, wO.jsxs)("ul", {
-          children: [(0, wO.jsxs)("li", {
-            children: ["Email: ", (0, wO.jsx)("a", {
-              href: "mailto:privacy@bloxd.io",
-              children: "privacy@bloxd.io"
-            })]
-          }), (0, wO.jsx)("li", {
-            children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-          })]
-        }), (0, wO.jsx)("h2", {
-          children: "10. Updates to This Policy"
-        }), (0, wO.jsx)("p", {
-          children: "We may update this policy occasionally to reflect changes in our practices or the law. When we do, we\u2019ll update the \u201cLast updated\u201d date at the top. Please check back occasionally to stay informed."
-        })]
-      })
-    }
-
-    function sO() {
-      const {
-        adMobPrivacyOptionsRequired: OO
-      } = (0, QO.r)(["adMobPrivacyOptionsRequired"]);
-      if (!OO) return null;
-      return (0, wO.jsx)(BO.d, {
-        className: "PrivacyChoicesButton",
-        onClick: () => {
-          (async () => {
-            try {
-              await hO.appBridge.request("ads.showPrivacyOptions", {})
-            } catch (OO) {
-              console.error("Failed to open AdMob privacy options:", OO)
-            }
-          })()
+    function xD(DD, JD) {
+      const FD = {
+          hook: JD
         },
-        children: "Manage Privacy Choices"
-      })
+        xD = sD[DD];
+      if (xD.push(FD), "crosshairAccuracy" === DD && null !== kD) {
+        const DD = kD;
+        kD = null, UD.crosshairAccuracy(DD)
+      }
+      return () => {
+        const DD = xD.indexOf(FD); - 1 !== DD && xD.splice(DD, 1)
+      }
     }
 
-    function oO() {
-      return (0, LO.useEffect)((() => {
-        const OO = window.location.hash.slice(1);
-        var yO;
-        "" !== OO && (null === (yO = document.getElementById(OO)) || void 0 === yO || yO.scrollIntoView())
-      }), []), (0, wO.jsxs)(wO.Fragment, {
-        children: [(0, nO.isDiscordClient)() && (0, wO.jsx)(wO.Fragment, {
-          children: (0, wO.jsx)(BO.d, {
-            className: "PrivacyChoicesButton",
-            onClick: () => {
-              (0, HO.o)()
-            },
-            children: "Adjust Discord Privacy Choices"
-          })
-        }), (0, wO.jsx)(sO, {}), (0, wO.jsx)(gO.e, {
-          className: "PrivacyPolicyLinks"
-        }), (0, wO.jsx)(jO, {})]
-      })
+    function dD() {
+      return UD
     }
+  },
+  12071: (DD, JD, FD) => {
+    function kD(DD, JD) {
+      return 0 === DD.length ? 0 : DD[Math.min(DD.length - 1, Math.floor(JD * DD.length))]
+    }
+
+    function sD(DD) {
+      return DD.toFixed(1)
+    }
+    FD.d(JD, {
+      d: () => sD,
+      h: () => kD
+    })
+  },
+  38043: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => sD
+    });
+    var kD = FD(3278);
+
+    function sD(DD) {
+      return DD === (0, kD.e)().XE ? (0, kD.e)().pY : DD
+    }
+  },
+  38034: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      soundManager: () => ZD,
+      soundVolumes: () => ID
+    });
+    var kD = FD(12619),
+      sD = FD(870),
+      UD = FD(7616),
+      xD = FD(12612),
+      dD = FD(38040),
+      uD = FD(38095),
+      pD = FD(38043),
+      zD = FD(439),
+      jD = FD.n(zD),
+      tD = FD(3278),
+      eD = FD(38087),
+      yD = FD(22),
+      hD = FD(18),
+      rD = FD(38047),
+      GD = FD(38054),
+      BD = FD(38059),
+      LD = FD(38062),
+      SD = FD(38075),
+      fD = FD(38077),
+      nD = FD(38084);
+    const qD = new Set(["note"]),
+      ID = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const cD = {
+      stop: () => cD,
+      fade: () => cD,
+      rate: () => cD,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => cD,
+      setPannerAttr: () => cD,
+      setPosition: () => cD,
+      setMuffle: () => cD
+    };
+    class CD {
+      constructor(DD, JD) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new uD.f, this._volumeMultiplier.setMultiplierType("globalVolume", JD), this._howl = (0, dD.countDecodesAs)(new UD.Howl({
+          src: [...(0, kD.z)(DD).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
+        }))
+      }
+      play() {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JD = this._howl.play(xD.c);
+        DD && this._howl.loop(!0, JD);
+        let FD = 1;
+        (0, xD.e)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), JD);
+        const kD = {
+          stop: () => {
+            var DD;
+            return null === (DD = this.liveHowl()) || void 0 === DD || DD.stop(JD), kD
+          },
+          fade: (DD, FD, sD) => {
+            var UD;
+            return null === (UD = this.liveHowl()) || void 0 === UD || UD.fade(DD, FD, sD, JD), kD
+          },
+          rate: DD => {
+            var FD;
+            return null === (FD = this.liveHowl()) || void 0 === FD || FD.rate(DD, JD), kD
+          },
+          stopsAtOnce: () => this._howl.playing(JD) && !this._howl._playLock,
+          isAlive: () => {
+            const DD = this._howl._soundById(JD);
+            return !this._loadFailed && !!DD && !DD._ended
+          },
+          getDurationMs: () => this._howl._soundById(JD) ? 1e3 * this._howl.duration(JD) / this._howl.rate(JD) : 0,
+          getVolume: () => FD * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => FD,
+          setRelativeVolume: DD => {
+            if (DD > 1) throw new Error("Volume should be <= 1");
+            FD = hD.e.get("soundOnFromAd") ? DD : 0;
+            const sD = this.liveHowl();
+            return sD && (0, xD.e)(sD, Math.min(1, FD * this._volumeMultiplier.getTotalMultipliedVal()), JD), kD
+          },
+          setPannerAttr: DD => {
+            let {
+              coneInnerAngle: FD,
+              coneOuterAngle: sD = 360,
+              coneOuterGain: UD,
+              distanceModel: xD,
+              maxDistance: dD,
+              panningModel: uD,
+              refDistance: pD,
+              rolloffFactor: zD
+            } = DD;
+            return this._setPannerAttr({
+              id: JD,
+              coneInnerAngle: FD,
+              coneOuterAngle: sD,
+              coneOuterGain: UD,
+              distanceModel: xD,
+              maxDistance: dD,
+              panningModel: uD,
+              refDistance: pD,
+              rolloffFactor: zD
+            }), kD
+          },
+          setPosition: DD => {
+            var FD;
+            return null === (FD = this.liveHowl()) || void 0 === FD || FD.pos(DD[2], DD[1], DD[0], JD), kD
+          },
+          setMuffle: DD => {
+            const FD = this.liveHowl();
+            return FD && (0, nD.d)(FD, JD, DD), kD
+          }
+        };
+        return kD
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, xD.i)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(DD) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", DD), this._howl.volume(DD)
+      }
+      _setPannerAttr(DD) {
+        let {
+          id: JD,
+          coneInnerAngle: FD = 360,
+          coneOuterAngle: kD = 360,
+          coneOuterGain: sD = 0,
+          distanceModel: UD = "inverse",
+          maxDistance: xD = 1e3,
+          panningModel: dD = "HRTF",
+          refDistance: uD = eD.e,
+          rolloffFactor: pD = 1
+        } = DD;
+        const zD = this.liveHowl();
+        if (null === zD) return;
+        zD.pannerAttr({
+          coneOuterAngle: kD
+        }, JD);
+        const jD = {
+          coneInnerAngle: FD,
+          coneOuterAngle: kD,
+          coneOuterGain: sD,
+          distanceModel: UD,
+          maxDistance: xD,
+          panningModel: dD,
+          refDistance: uD,
+          rolloffFactor: pD
+        };
+        zD.pannerAttr(jD, JD)
+      }
+    }
+    const ZD = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new rD.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, yD.h.subscribe("appManagerUpdated|soundVolume", (DD => {
+          const JD = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const FD of JD) FD.setGlobalVolume(DD)
+        }))
+      }
+      play(DD, JD) {
+        var FD;
+        let UD, xD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (FD = (0, tD.e)()) || void 0 === FD ? void 0 : FD.pY,
+          dD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eD.c,
+          uD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : eD.e,
+          zD = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var yD;
+        (0, tD.e)() ? UD = !!Array.isArray(xD) || (0, pD.b)(xD) !== (null === (yD = (0, tD.e)()) || void 0 === yD ? void 0 : yD.pY): UD = !1;
+        const hD = (0, kD.o)(DD),
+          GD = this.loadSound(UD ? this.spatialSounds : this.stereoSounds, DD);
+        if (!UD) {
+          const DD = GD.play(zD);
+          return DD.setRelativeVolume(JD), DD
+        }
+        const BD = (0, tD.e)(),
+          LD = Array.isArray(xD) ? xD : BD.wZ.PB(xD),
+          SD = BD.wZ.PB(BD.pY);
+        if (!LD || jD().sqrDist(LD, SD) > dD * dD) return cD;
+        let nD;
+        if (!zD) {
+          if (!this.spatialVoices.admit({
+              group: qD.has(hD) ? null : (0, rD.j)(DD),
+              loudness: (0, rD.g)(JD, jD().Dp(LD, SD), uD),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var DD, JD;
+                return null !== (DD = null === (JD = nD) || void 0 === JD ? void 0 : JD.getDurationMs()) && void 0 !== DD ? DD : 0
+              },
+              isAlive: () => {
+                var DD, JD;
+                return null !== (DD = null === (JD = nD) || void 0 === JD ? void 0 : JD.isAlive()) && void 0 !== DD && DD
+              },
+              canStop: () => {
+                var DD, JD;
+                return null !== (DD = null === (JD = nD) || void 0 === JD ? void 0 : JD.stopsAtOnce()) && void 0 !== DD && DD
+              },
+              stop: () => {
+                var DD;
+                null === (DD = nD) || void 0 === DD || DD.stop()
+              }
+            })) return cD
+        }
+        return nD = GD.play(zD), nD.setRelativeVolume(JD), nD.setPannerAttr({
+          refDistance: uD
+        }), nD.setPosition([LD[0], LD[1] + sD.g.ke * sD.g.playerEyeToHeightRatio, LD[2]]), !zD && (0, fD.k)() && (0, fD.h)(hD, DD, LD[0] - SD[0], LD[2] - SD[2]), nD
+      }
+      preload(DD) {
+        const JD = (0, kD.v)(DD) ? [DD] : (0, kD.A)(DD);
+        if (0 === JD.length) throw new Error(`Invalid sound name ${DD} (no sound has it or starts with it)`);
+        for (const FD of JD) this.loadSound(this.stereoSounds, FD)
+      }
+      preloadAtIdle(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LD.d;
+        const FD = DD.filter((DD => !this.idlePreloads.has(DD)));
+        for (const sD of FD) this.idlePreloads.add(sD);
+        const kD = this.idlePreloadGeneration;
+        (0, BD.b)(FD, {
+          ...JD,
+          yD: () => kD !== this.idlePreloadGeneration,
+          fetchFile: DD => {
+            this.idlePreloads.delete(DD);
+            try {
+              return this.preload(DD), Promise.resolve()
+            } catch (JD) {
+              return Promise.reject(JD)
+            }
+          }
+        })
+      }
+      loadSound(DD, JD) {
+        const FD = DD[JD];
+        if (FD) return FD;
+        const sD = this.makeSound(DD, JD);
+        for (const xD of null !== (UD = (0, kD.y)(JD)) && void 0 !== UD ? UD : []) {
+          var UD;
+          DD[xD] || this.makeSound(DD, xD)
+        }
+        return sD
+      }
+      makeSound(DD, JD) {
+        (0, LD.g)(JD);
+        const FD = new CD(JD, hD.e.get("soundVolume"));
+        return DD[JD] = FD, FD
+      }
+      freeSoundsAfterGame() {
+        (0, SD.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const DD of [this.stereoSounds, this.spatialSounds])
+          for (const [JD, FD] of Object.entries(DD)) !GD.c.has((0, kD.o)(JD)) && FD.loaded() && (FD.unloadOnceIdle(), delete DD[JD])
+      }
+    }
+  },
+  38807: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => UD
+    });
+    var kD = FD(132);
+    const sD = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+
+    function UD(DD) {
+      return (0, kD.b)(sD, DD)
+    }
+  },
+  42235: (DD, JD, FD) => {
+    function kD(DD, JD) {
+      var FD, kD, sD, UD, xD, dD, uD, pD;
+      return DD.name === JD.name && ((null === (FD = DD.attributes) || void 0 === FD || null === (kD = FD.customAttributes) || void 0 === kD ? void 0 : kD.stackKey) === (null === (sD = JD.attributes) || void 0 === sD || null === (UD = sD.customAttributes) || void 0 === UD ? void 0 : UD.stackKey) && (!0 !== (null === (xD = DD.attributes) || void 0 === xD || null === (dD = xD.customAttributes) || void 0 === dD ? void 0 : dD.unstackable) && !0 !== (null === (uD = JD.attributes) || void 0 === uD || null === (pD = uD.customAttributes) || void 0 === pD ? void 0 : pD.unstackable)))
+    }
+    FD.d(JD, {
+      e: () => kD
+    })
+  },
+  42404: (DD, JD, FD) => {
+    function kD(DD) {
+      return DD.includes("Leaf Bed")
+    }
+
+    function sD(DD) {
+      return / Bed(?: Head)?(?:\||$)/.test(DD) && !kD(DD)
+    }
+
+    function UD(DD) {
+      return DD.includes(" Strongbed")
+    }
+
+    function xD(DD) {
+      return kD(DD) || sD(DD) || UD(DD)
+    }
+    FD.d(JD, {
+      c: () => xD,
+      g: () => kD,
+      i: () => UD,
+      j: () => sD
+    })
+  },
+  42398: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => dD
+    });
+    var kD = FD(42404),
+      sD = FD(12684);
+    let UD = null;
+
+    function xD() {
+      if (null !== UD) return UD;
+      const DD = [],
+        JD = [],
+        FD = [],
+        xD = [];
+      for (const UD of Object.keys(sD.k))(0, kD.g)(UD) ? DD.push(UD) : (0, kD.j)(UD) && JD.push(UD), (0, kD.i)(UD) && FD.push(UD), (UD.includes(" Bed Head") || UD.includes(" Strongbed Head")) && xD.push(UD);
+      return UD = {
+        leafBeds: DD,
+        woolBeds: JD,
+        strongBeds: FD,
+        beds: [...DD, ...JD, ...FD],
+        bedHeads: xD
+      }, UD
+    }
+    const dD = {
+      get leafBeds() {
+        return xD().leafBeds
+      },
+      get woolBeds() {
+        return xD().woolBeds
+      },
+      get strongBeds() {
+        return xD().strongBeds
+      },
+      get beds() {
+        return xD().beds
+      },
+      get bedHeads() {
+        return xD().bedHeads
+      },
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  9259: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => xD,
+      i: () => sD,
+      k: () => uD,
+      o: () => UD,
+      r: () => pD,
+      s: () => kD,
+      u: () => dD
+    });
+    let kD = function(DD) {
+        return DD[DD.DEFAULT = 0] = "DEFAULT", DD[DD.BOAT = 1] = "BOAT", DD[DD.GLIDER = 2] = "GLIDER", DD[DD.BALLOON = 3] = "BALLOON", DD[DD.SLEEPING = 4] = "SLEEPING", DD[DD.RIDING_MOB = 5] = "RIDING_MOB", DD[DD.CAR = 6] = "CAR", DD[DD.HOVERCRAFT = 7] = "HOVERCRAFT", DD
+      }({}),
+      sD = function(DD) {
+        return DD[DD.WOOD = 0] = "WOOD", DD[DD.OBSIDIAN = 1] = "OBSIDIAN", DD[DD.SPEED = 2] = "SPEED", DD
+      }({}),
+      UD = function(DD) {
+        return DD[DD.WOOD = 0] = "WOOD", DD[DD.IRON = 1] = "IRON", DD[DD.GOLD = 2] = "GOLD", DD[DD.DIAMOND = 3] = "DIAMOND", DD
+      }({}),
+      xD = function(DD) {
+        return DD[DD.YELLOW = 0] = "YELLOW", DD[DD.WHITE = 1] = "WHITE", DD[DD.RED = 2] = "RED", DD[DD.PURPLE = 3] = "PURPLE", DD[DD.PINK = 4] = "PINK", DD[DD.ORANGE = 5] = "ORANGE", DD[DD.MAGENTA = 6] = "MAGENTA", DD[DD.LIME = 7] = "LIME", DD[DD.LIGHT_GRAY = 8] = "LIGHT_GRAY", DD[DD.LIGHT_BLUE = 9] = "LIGHT_BLUE", DD[DD.GREEN = 10] = "GREEN", DD[DD.GRAY = 11] = "GRAY", DD[DD.CYAN = 12] = "CYAN", DD[DD.BROWN = 13] = "BROWN", DD[DD.BLUE = 14] = "BLUE", DD[DD.BLACK = 15] = "BLACK", DD
+      }({}),
+      dD = function(DD) {
+        return DD[DD.ROTATION_1 = 0] = "ROTATION_1", DD[DD.ROTATION_2 = 1] = "ROTATION_2", DD[DD.ROTATION_3 = 2] = "ROTATION_3", DD[DD.ROTATION_4 = 3] = "ROTATION_4", DD
+      }({}),
+      uD = function(DD) {
+        return DD[DD.KART = 0] = "KART", DD[DD.OFF_ROADER = 1] = "OFF_ROADER", DD[DD.CAR = 2] = "CAR", DD[DD.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", DD[DD.ARMORED_CAR = 4] = "ARMORED_CAR", DD[DD.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", DD[DD.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", DD[DD.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", DD
+      }({});
+    kD.DEFAULT, kD.BOAT, sD.SPEED, kD.GLIDER, UD.DIAMOND, kD.BALLOON, xD.BLACK, kD.SLEEPING, dD.ROTATION_4, kD.RIDING_MOB, kD.CAR, uD.MOONSTONE_MINING_DRILL, kD.HOVERCRAFT;
+    let pD = function(DD) {
+      return DD[DD.NORMAL = 0] = "NORMAL", DD[DD.GLIDING = 1] = "GLIDING", DD[DD.FLOATING = 2] = "FLOATING", DD
+    }({})
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

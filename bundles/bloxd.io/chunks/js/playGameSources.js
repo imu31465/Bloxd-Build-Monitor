@@ -1,258 +1,258 @@
-export const id = 61;
-export const ids = [61];
+export const id = 64;
+export const ids = [64];
 export const modules = {
-  43221: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => BO,
-      g: () => zO,
-      i: () => LO
+  44213: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => uD,
+      f: () => UD,
+      j: () => sD
     });
-    const kO = 6e3;
+    const kD = 6e3;
 
-    function LO(OO, yO) {
-      return [Math.floor(OO[0] / yO) * yO, Math.floor(OO[1] / yO) * yO, Math.floor(OO[2] / yO) * yO]
+    function sD(DD, JD) {
+      return [Math.floor(DD[0] / JD) * JD, Math.floor(DD[1] / JD) * JD, Math.floor(DD[2] / JD) * JD]
     }
 
-    function zO(OO) {
-      const yO = (null !== OO && void 0 !== OO ? OO : "").match(/-?\d+(?:\.\d+)?/g);
-      return yO && yO.length >= 3 ? [Number(yO[0]), Number(yO[1]), Number(yO[2])] : null
+    function UD(DD) {
+      const JD = (null !== DD && void 0 !== DD ? DD : "").match(/-?\d+(?:\.\d+)?/g);
+      return JD && JD.length >= 3 ? [Number(JD[0]), Number(JD[1]), Number(JD[2])] : null
     }
 
-    function nO(OO, yO) {
-      return OO === yO ? String(OO) : `${OO}-${yO}`
+    function xD(DD, JD) {
+      return DD === JD ? String(DD) : `${DD}-${JD}`
     }
 
-    function dO(OO, yO, EO, kO) {
-      const LO = [];
-      let zO = new Map;
-      for (let nO = OO[2]; nO < OO[2] + yO; nO++) {
-        const dO = new Map;
-        let BO = OO[0];
-        for (; BO < OO[0] + yO;) {
-          const LO = kO(BO, EO, nO);
-          let HO = BO;
-          for (; HO + 1 < OO[0] + yO && kO(HO + 1, EO, nO) === LO;) HO++;
-          if (null !== LO) {
-            const OO = `${BO} ${HO} ${LO}`,
-              yO = zO.get(OO);
-            yO ? (yO.z1 = nO, zO.delete(OO), dO.set(OO, yO)) : dO.set(OO, {
-              x0: BO,
-              x1: HO,
-              z0: nO,
-              z1: nO,
-              name: LO
+    function dD(DD, JD, FD, kD) {
+      const sD = [];
+      let UD = new Map;
+      for (let xD = DD[2]; xD < DD[2] + JD; xD++) {
+        const dD = new Map;
+        let uD = DD[0];
+        for (; uD < DD[0] + JD;) {
+          const sD = kD(uD, FD, xD);
+          let pD = uD;
+          for (; pD + 1 < DD[0] + JD && kD(pD + 1, FD, xD) === sD;) pD++;
+          if (null !== sD) {
+            const DD = `${uD} ${pD} ${sD}`,
+              JD = UD.get(DD);
+            JD ? (JD.z1 = xD, UD.delete(DD), dD.set(DD, JD)) : dD.set(DD, {
+              x0: uD,
+              x1: pD,
+              z0: xD,
+              z1: xD,
+              name: sD
             })
           }
-          BO = HO + 1
+          uD = pD + 1
         }
-        LO.push(...zO.values()), zO = dO
+        sD.push(...UD.values()), UD = dD
       }
-      return LO.push(...zO.values()), LO.sort(((OO, yO) => OO.z0 - yO.z0 || OO.x0 - yO.x0)).map((OO => `x${nO(OO.x0,OO.x1)} z${nO(OO.z0,OO.z1)} ${OO.name}`))
+      return sD.push(...UD.values()), sD.sort(((DD, JD) => DD.z0 - JD.z0 || DD.x0 - JD.x0)).map((DD => `x${xD(DD.x0,DD.x1)} z${xD(DD.z0,DD.z1)} ${DD.name}`))
     }
 
-    function BO(OO, yO, EO, LO) {
-      let zO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kO;
-      const BO = [OO[0] + yO - 1, OO[1] + yO - 1, OO[2] + yO - 1],
-        HO = null !== LO && LO.every(((yO, EO) => Math.floor(yO) >= OO[EO] && Math.floor(yO) <= BO[EO])),
-        QO = [`The chunk from ${OO.join(" ")} to ${BO.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== LO && QO.push(`The player's feet are at ${LO.map(Math.floor).join(" ")}, ${HO?"in this chunk":"outside this chunk"}.`);
-      const hO = [];
-      for (let kO = OO[1]; kO <= BO[1]; kO++) {
-        const LO = dO(OO, yO, kO, EO).join("; "),
-          zO = hO[hO.length - 1];
-        (null === zO || void 0 === zO ? void 0 : zO.boxes) === LO ? zO.to = kO : hO.push({
-          from: kO,
-          to: kO,
-          boxes: LO
+    function uD(DD, JD, FD, sD) {
+      let UD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kD;
+      const uD = [DD[0] + JD - 1, DD[1] + JD - 1, DD[2] + JD - 1],
+        pD = null !== sD && sD.every(((JD, FD) => Math.floor(JD) >= DD[FD] && Math.floor(JD) <= uD[FD])),
+        zD = [`The chunk from ${DD.join(" ")} to ${uD.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== sD && zD.push(`The player's feet are at ${sD.map(Math.floor).join(" ")}, ${pD?"in this chunk":"outside this chunk"}.`);
+      const jD = [];
+      for (let kD = DD[1]; kD <= uD[1]; kD++) {
+        const sD = dD(DD, JD, kD, FD).join("; "),
+          UD = jD[jD.length - 1];
+        (null === UD || void 0 === UD ? void 0 : UD.boxes) === sD ? UD.to = kD : jD.push({
+          from: kD,
+          to: kD,
+          boxes: sD
         })
       }
-      const VO = hO.filter((OO => "" !== OO.boxes));
-      0 === VO.length && QO.push("It is all air.");
-      let tO = QO.join("\n").length;
-      for (const kO of VO) {
-        const OO = `y${nO(kO.from,kO.to)}: ${kO.boxes}`;
-        if (tO += OO.length + 1, tO > zO) {
-          QO.push(`Cut short: the layers from y${kO.from} up aren't shown, as there are too many blocks.`);
+      const tD = jD.filter((DD => "" !== DD.boxes));
+      0 === tD.length && zD.push("It is all air.");
+      let eD = zD.join("\n").length;
+      for (const kD of tD) {
+        const DD = `y${xD(kD.from,kD.to)}: ${kD.boxes}`;
+        if (eD += DD.length + 1, eD > UD) {
+          zD.push(`Cut short: the layers from y${kD.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        QO.push(OO)
+        zD.push(DD)
       }
-      return QO.join("\n")
+      return zD.join("\n")
     }
   },
-  11572: (OO, yO, EO) => {
-    function kO(OO) {
-      return !(!OO.lobbyLeaderboardInfo && !OO.lobbyManage)
+  11899: (DD, JD, FD) => {
+    function kD(DD) {
+      return !(!DD.lobbyLeaderboardInfo && !DD.lobbyManage)
     }
-    EO.d(yO, {
-      e: () => kO
+    FD.d(JD, {
+      e: () => kD
     })
   },
-  11683: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => LO
+  12028: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => sD
     });
-    var kO = EO(21);
+    var kD = FD(18);
 
-    function LO() {
-      return !kO.e.get("isTouchScreen") && null !== document.pointerLockElement
+    function sD() {
+      return !kD.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  43208: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => LO,
-      e: () => nO
+  44204: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => sD,
+      i: () => xD
     });
-    var kO = EO(7309);
-    const LO = "particle-",
-      zO = new Set(kO.d);
+    var kD = FD(7582);
+    const sD = "particle-",
+      UD = new Set(kD.b);
 
-    function nO(OO) {
-      return zO.has(OO)
+    function xD(DD) {
+      return UD.has(DD)
     }
   },
-  41645: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => nO,
-      g: () => zO,
-      h: () => LO
+  42415: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => xD,
+      f: () => UD,
+      h: () => sD
     });
-    const kO = [.25, .5, 1, 2, 4, 8, 16];
+    const kD = [.25, .5, 1, 2, 4, 8, 16];
 
-    function LO(OO, yO) {
-      const EO = kO;
-      let LO = EO.indexOf(OO);
-      return -1 === LO && (LO = EO.findIndex((yO => yO >= OO)), -1 === LO && (LO = EO.length - 1)), "up" === yO ? EO[Math.min(LO + 1, EO.length - 1)] : EO[Math.max(LO - 1, 0)]
+    function sD(DD, JD) {
+      const FD = kD;
+      let sD = FD.indexOf(DD);
+      return -1 === sD && (sD = FD.findIndex((JD => JD >= DD)), -1 === sD && (sD = FD.length - 1)), "up" === JD ? FD[Math.min(sD + 1, FD.length - 1)] : FD[Math.max(sD - 1, 0)]
     }
 
-    function zO(OO) {
-      return OO <= kO[0]
+    function UD(DD) {
+      return DD <= kD[0]
     }
 
-    function nO(OO) {
-      return OO >= kO[kO.length - 1]
+    function xD(DD) {
+      return DD >= kD[kD.length - 1]
     }
   },
-  11602: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => dO,
-      f: () => zO,
-      g: () => nO,
-      k: () => BO
+  11944: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => dD,
+      h: () => UD,
+      l: () => xD,
+      n: () => uD
     });
-    var kO = EO(2463);
+    var kD = FD(2742);
 
-    function LO() {
-      var OO, yO;
-      return null !== (OO = null === (yO = kO.e.get("_spectatorHud")) || void 0 === yO ? void 0 : yO.watchingId) && void 0 !== OO ? OO : null
+    function sD() {
+      var DD, JD;
+      return null !== (DD = null === (JD = kD.e.get("_spectatorHud")) || void 0 === JD ? void 0 : JD.watchingId) && void 0 !== DD ? DD : null
     }
 
-    function zO() {
-      return null !== LO()
+    function UD() {
+      return null !== sD()
     }
 
-    function nO(OO) {
+    function xD(DD) {
       return function() {
-        zO() || OO(...arguments)
+        UD() || DD(...arguments)
       }
     }
 
-    function dO(OO, yO) {
-      if (null === OO || void 0 === OO) return !1;
-      const EO = LO();
-      return null === EO ? yO(OO) : `${OO}` === `${EO}`
+    function dD(DD, JD) {
+      if (null === DD || void 0 === DD) return !1;
+      const FD = sD();
+      return null === FD ? JD(DD) : `${DD}` === `${FD}`
     }
 
-    function BO(OO) {
-      let yO = LO();
-      return kO.e.subscribe("_spectatorHud", (() => {
-        const EO = LO();
-        EO !== yO && (yO = EO, OO(EO))
+    function uD(DD) {
+      let JD = sD();
+      return kD.e.subscribe("_spectatorHud", (() => {
+        const FD = sD();
+        FD !== JD && (JD = FD, DD(FD))
       }))
     }
   },
-  40638: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => dO,
-      e: () => nO
+  41378: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => dD,
+      f: () => xD
     });
-    var kO = EO(5810);
-    let LO = null,
-      zO = null;
+    var kD = FD(6030);
+    let sD = null,
+      UD = null;
 
-    function nO() {
-      return zO ??= EO.e(293).then((() => EO(40462))).then((OO => {
+    function xD() {
+      return UD ??= FD.e(306).then((() => FD(41180))).then((DD => {
         let {
-          ITEM_SPRITES: yO,
-          ITEM_SPRITES_WITHOUT_FILE: EO,
-          ITEM_FILES_WITHOUT_SPRITE: zO
-        } = OO;
-        LO = function(OO, yO, EO) {
-          const LO = new Set,
-            zO = (0, kO.t)(yO);
-          let nO = 0;
-          for (const [kO, dO] of OO.entries()) kO === zO[nO] ? nO++ : LO.add(dO);
-          if ("" !== EO)
-            for (const dO of EO.split(kO.p)) LO.add(dO);
-          return LO
-        }(yO.split(kO.p), EO, zO)
-      }), (OO => {
-        throw zO = null, OO
-      })), zO
+          ITEM_SPRITES: JD,
+          ITEM_SPRITES_WITHOUT_FILE: FD,
+          ITEM_FILES_WITHOUT_SPRITE: UD
+        } = DD;
+        sD = function(DD, JD, FD) {
+          const sD = new Set,
+            UD = (0, kD.q)(JD);
+          let xD = 0;
+          for (const [kD, dD] of DD.entries()) kD === UD[xD] ? xD++ : sD.add(dD);
+          if ("" !== FD)
+            for (const dD of FD.split(kD.l)) sD.add(dD);
+          return sD
+        }(JD.split(kD.l), FD, UD)
+      }), (DD => {
+        throw UD = null, DD
+      })), UD
     }
 
-    function dO(OO) {
-      var yO, EO;
-      return null !== (yO = null === (EO = LO) || void 0 === EO ? void 0 : EO.has(OO)) && void 0 !== yO && yO
+    function dD(DD) {
+      var JD, FD;
+      return null !== (JD = null === (FD = sD) || void 0 === FD ? void 0 : FD.has(DD)) && void 0 !== JD && JD
     }
   },
-  7249: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => KO,
-      g: () => DO
+  7529: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => SD,
+      g: () => GD
     });
-    var kO = EO(1594),
-      LO = EO(24);
-    var zO = EO(404);
-    var nO = EO(692);
-    var dO = EO(4041),
-      BO = EO(7253),
-      HO = EO(7275),
-      QO = EO(7286);
-    class hO {
-      constructor(OO, yO, EO, kO, LO, zO) {
-        this.id = OO, this.type = yO, this.parameters = EO, this.tearDownNotification = kO, this.onDonePromise = LO, this.resolveRequest = zO
+    var kD = FD(1707),
+      sD = FD(22);
+    var UD = FD(424);
+    var xD = FD(723);
+    var dD = FD(4121),
+      uD = FD(7532),
+      pD = FD(7553),
+      zD = FD(7563);
+    class jD {
+      constructor(DD, JD, FD, kD, sD, UD) {
+        this.id = DD, this.type = JD, this.parameters = FD, this.tearDownNotification = kD, this.onDonePromise = sD, this.resolveRequest = UD
       }
     }
-    const VO = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class tO {
-      constructor(OO, yO, EO, kO, LO, zO) {
-        this.id = OO, this.type = yO, this.parameters = EO, this.resolveRequest = kO, this.onDonePromise = LO, this.tearDownNotification = zO, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const nO = DO[yO];
-        if (!nO) throw console.error(`No QTE implementation registered for type: ${yO}`), new Error(`No QTE implementation registered for type: ${yO}`);
-        this.implementation = new nO(EO, (OO => {
-          this.isCompleted = !0, this.resolveRequest(OO)
+    const tD = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class eD {
+      constructor(DD, JD, FD, kD, sD, UD) {
+        this.id = DD, this.type = JD, this.parameters = FD, this.resolveRequest = kD, this.onDonePromise = sD, this.tearDownNotification = UD, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const xD = GD[JD];
+        if (!xD) throw console.error(`No QTE implementation registered for type: ${JD}`), new Error(`No QTE implementation registered for type: ${JD}`);
+        this.implementation = new xD(FD, (DD => {
+          this.isCompleted = !0, this.resolveRequest(DD)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = LO.l.subscribe("QTEMouseState", (OO => {
+        this.mouseSub = sD.h.subscribe("QTEMouseState", (DD => {
           let {
-            isDown: yO
-          } = OO;
-          this.isCompleted || this.implementation.handleMouseInput(yO)
-        })), this.stopInputActions = (0, HO.f)((OO => {
-          this.isCompleted || !VO.has(OO.action) && !(0, HO.c)(OO) || this.implementation.handleMouseInput(OO.down)
-        })), this.tickSub = LO.l.subscribe("noaTick", (OO => {
+            isDown: JD
+          } = DD;
+          this.isCompleted || this.implementation.handleMouseInput(JD)
+        })), this.stopInputActions = (0, pD.k)((DD => {
+          this.isCompleted || !tD.has(DD.action) && !(0, pD.h)(DD) || this.implementation.handleMouseInput(DD.down)
+        })), this.tickSub = sD.h.subscribe("noaTick", (DD => {
           if (this.isCompleted) return;
-          const yO = OO / 1e3;
-          this.implementation.handleTick(yO)
-        })), this.stopShellTicks = (0, BO.C)((() => {
-          this.isCompleted || this.implementation.handleTick(dO.w / 1e3)
+          const JD = DD / 1e3;
+          this.implementation.handleTick(JD)
+        })), this.stopShellTicks = (0, uD.x)((() => {
+          this.isCompleted || this.implementation.handleTick(dD.r / 1e3)
         }))
       }
       cleanup() {
-        var OO, yO;
-        this.mouseSub && (LO.l.unsubscribe(this.mouseSub), this.mouseSub = null), null === (OO = this.stopInputActions) || void 0 === OO || OO.call(this), this.stopInputActions = null, null === (yO = this.stopShellTicks) || void 0 === yO || yO.call(this), this.stopShellTicks = null, this.tickSub && (LO.l.unsubscribe(this.tickSub), this.tickSub = null)
+        var DD, JD;
+        this.mouseSub && (sD.h.unsubscribe(this.mouseSub), this.mouseSub = null), null === (DD = this.stopInputActions) || void 0 === DD || DD.call(this), this.stopInputActions = null, null === (JD = this.stopShellTicks) || void 0 === JD || JD.call(this), this.stopShellTicks = null, this.tickSub && (sD.h.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -264,28 +264,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const gO = new kO.e,
-      wO = new Map;
-    let bO = null;
-    const DO = {
+    const yD = new kD.d,
+      hD = new Map;
+    let rD = null;
+    const GD = {
       progressBar: class {
-        constructor(OO, yO, EO) {
-          var kO, LO, zO, nO;
-          this.resolveRequest = yO, this.tearDownNotification = EO, this.progress = 0, this.TE = void 0, this.uE = void 0, this.qE = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const dO = OO;
-          this.TE = null !== (kO = dO.TE) && void 0 !== kO ? kO : .075, this.uE = null !== (LO = dO.uE) && void 0 !== LO ? LO : 1, this.progress = null !== (zO = dO.lE) && void 0 !== zO ? zO : 30, this.qE = null !== (nO = dO.qE) && void 0 !== nO && nO, this.parameters = dO
+        constructor(DD, JD, FD) {
+          var kD, sD, UD, xD;
+          this.resolveRequest = JD, this.tearDownNotification = FD, this.progress = 0, this.tU = void 0, this.eU = void 0, this.yU = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const dD = DD;
+          this.tU = null !== (kD = dD.tU) && void 0 !== kD ? kD : .075, this.eU = null !== (sD = dD.eU) && void 0 !== sD ? sD : 1, this.progress = null !== (UD = dD.jU) && void 0 !== UD ? UD : 30, this.yU = null !== (xD = dD.yU) && void 0 !== xD && xD, this.parameters = dD
         }
-        handleMouseInput(OO) {
-          OO && !this.isCompleted && (this.clickCount++, this.progress += this.uE, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(DD) {
+          DD && !this.isCompleted && (this.clickCount++, this.progress += this.eU, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.TE, this.qE && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.tU, this.yU && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(OO) {
-          this.isCompleted = !0, this.resolveRequest(OO)
+        complete(DD) {
+          this.isCompleted = !0, this.resolveRequest(DD)
         }
         getState() {
           return {
@@ -303,30 +303,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(OO, yO, EO) {
-          var kO;
-          this.resolveRequest = yO, this.tearDownNotification = EO, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = OO, this.timeWindowMs = null !== (kO = this.parameters.IE) && void 0 !== kO ? kO : 3e3, this.startTime = Date.now()
+        constructor(DD, JD, FD) {
+          var kD;
+          this.resolveRequest = JD, this.tearDownNotification = FD, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = DD, this.timeWindowMs = null !== (kD = this.parameters.GU) && void 0 !== kD ? kD : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(OO) {
-          if (!OO || this.isCompleted) return;
+        handleMouseInput(DD) {
+          if (!DD || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(OO) {
-          this.isCompleted = !0, this.resolveRequest(OO)
+        complete(DD) {
+          this.isCompleted = !0, this.resolveRequest(DD)
         }
         getState() {
-          const OO = Date.now() - this.startTime,
-            yO = Math.max(0, this.timeWindowMs - OO);
+          const DD = Date.now() - this.startTime,
+            JD = Math.max(0, this.timeWindowMs - DD);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: yO,
-              IE: this.timeWindowMs
+              timeRemaining: JD,
+              GU: this.timeWindowMs
             },
             isActive: !0
           }
@@ -336,49 +336,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(OO, yO, EO) {
-          var kO;
-          this.resolveRequest = yO, this.tearDownNotification = EO, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const LO = OO;
+        constructor(DD, JD, FD) {
+          var kD;
+          this.resolveRequest = JD, this.tearDownNotification = FD, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const sD = DD;
           this.parameters = {
-            ...LO,
-            CE: zO.c.clamp(LO.CE, .05, 1)
-          }, this.progress = null !== (kO = LO.lE) && void 0 !== kO ? kO : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...sD,
+            fU: UD.d.clamp(sD.fU, .05, 1)
+          }, this.progress = null !== (kD = sD.jU) && void 0 !== kD ? kD : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(OO) {
-          this.isMouseDown = OO
+        handleMouseInput(DD) {
+          this.isMouseDown = DD
         }
-        handleTick(OO) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(OO))
+        handleTick(DD) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(DD))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const OO = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += OO * this.parameters.PE * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const DD = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += DD * this.parameters.nU * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const OO = zO.c.clamp(1 - .7 * this.parameters.rE, 0, 1.4);
-          return Math.floor(60 * OO + 40 * Math.random())
+          const DD = UD.d.clamp(1 - .7 * this.parameters.qU, 0, 1.4);
+          return Math.floor(60 * DD + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.WE : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = zO.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const OO = this.parameters.CE / 2,
-            yO = OO,
-            EO = 1 - OO;
-          this.catchZonePosition <= yO ? (this.catchZonePosition = yO, this.catchZoneVelocity = 0) : this.catchZonePosition >= EO && (this.catchZonePosition = EO, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.IU : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = UD.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const DD = this.parameters.fU / 2,
+            JD = DD,
+            FD = 1 - DD;
+          this.catchZonePosition <= JD ? (this.catchZonePosition = JD, this.catchZoneVelocity = 0) : this.catchZonePosition >= FD && (this.catchZonePosition = FD, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const OO = this.parameters.CE / 2;
-          return this.moverPosition >= this.catchZonePosition - OO && this.moverPosition <= this.catchZonePosition + OO
+          const DD = this.parameters.fU / 2;
+          return this.moverPosition >= this.catchZonePosition - DD && this.moverPosition <= this.catchZonePosition + DD
         }
-        updateProgress(OO) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.AE * OO : this.progress -= this.parameters.eE * OO, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.qE && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(DD) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.cU * DD : this.progress -= this.parameters.CU * DD, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.yU && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(OO) {
-          this.isCompleted = !0, this.resolveRequest(OO)
+        complete(DD) {
+          this.isCompleted = !0, this.resolveRequest(DD)
         }
         getState() {
           return {
@@ -386,7 +386,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              CE: this.parameters.CE,
+              fU: this.parameters.fU,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -399,38 +399,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(OO, yO, EO) {
-          var kO, LO, nO, dO, BO;
-          this.resolveRequest = yO, this.tearDownNotification = EO, this.startTime = void 0, this.speed = void 0, this.ME = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const HO = OO;
+        constructor(DD, JD, FD) {
+          var kD, sD, xD, dD, uD;
+          this.resolveRequest = JD, this.tearDownNotification = FD, this.startTime = void 0, this.speed = void 0, this.VU = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const pD = DD;
           this.parameters = {
-            ...HO,
-            speed: null !== (kO = HO.speed) && void 0 !== kO ? kO : .5,
-            ME: zO.c.clamp(HO.ME, .05, 1),
-            label: null !== (LO = HO.label) && void 0 !== LO ? LO : [{
+            ...pD,
+            speed: null !== (kD = pD.speed) && void 0 !== kD ? kD : .5,
+            VU: UD.d.clamp(pD.VU, .05, 1),
+            label: null !== (sD = pD.label) && void 0 !== sD ? sD : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (nO = HO.icon) && void 0 !== nO ? nO : null,
-            scale: null !== (dO = HO.scale) && void 0 !== dO ? dO : 1,
-            rotation: null !== (BO = HO.rotation) && void 0 !== BO ? BO : 0
-          }, this.speed = this.parameters.speed, this.ME = this.parameters.ME, this.startTime = Date.now()
+            icon: null !== (xD = pD.icon) && void 0 !== xD ? xD : null,
+            scale: null !== (dD = pD.scale) && void 0 !== dD ? dD : 1,
+            rotation: null !== (uD = pD.rotation) && void 0 !== uD ? uD : 0
+          }, this.speed = this.parameters.speed, this.VU = this.parameters.VU, this.startTime = Date.now()
         }
-        handleMouseInput(OO) {
-          if (OO) {
+        handleMouseInput(DD) {
+          if (DD) {
             this.updateMarkerPosition();
-            const OO = Math.abs(this.markerPosition - .5) <= this.ME / 2;
-            this.complete(OO)
+            const DD = Math.abs(this.markerPosition - .5) <= this.VU / 2;
+            this.complete(DD)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const OO = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = OO <= .5 ? 2 * OO : 2 - 2 * OO
+          const DD = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = DD <= .5 ? 2 * DD : 2 - 2 * DD
         }
-        complete(OO) {
-          this.isCompleted = !0, this.resolveRequest(OO)
+        complete(DD) {
+          this.isCompleted = !0, this.resolveRequest(DD)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -447,29 +447,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(OO, yO, EO) {
-          this.resolveRequest = yO, this.tearDownNotification = EO, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = OO, this.shrinkStartTime = Date.now()
+        constructor(DD, JD, FD) {
+          this.resolveRequest = JD, this.tearDownNotification = FD, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = DD, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(OO) {
-          if (!OO || this.isCompleted) return;
-          const yO = this.getOuterCircleProgress();
-          if (yO <= this.parameters.kk && yO >= -this.parameters.kk) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.yk) return void this.complete(!0)
+        handleMouseInput(DD) {
+          if (!DD || this.isCompleted) return;
+          const JD = this.getOuterCircleProgress();
+          if (JD <= this.parameters.mU && JD >= -this.parameters.mU) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.TU) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, nO.C)(this.parameters.Lk) && this.misses > this.parameters.Lk ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, xD.B)(this.parameters.KU) && this.misses > this.parameters.KU ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.kk && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.mU && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Ek
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.iU
         }
-        complete(OO) {
-          this.isCompleted = !0, this.resolveRequest(OO)
+        complete(DD) {
+          this.isCompleted = !0, this.resolveRequest(DD)
         }
         getState() {
           return {
@@ -478,7 +478,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              yk: this.parameters.yk,
+              TU: this.parameters.TU,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -491,61 +491,61 @@ export const modules = {
       }
     };
 
-    function UO() {
-      (0, QO.f)(dO.z.Qte, bO ? dO.z.Qte : 0), bO ? LO.l.Bh("qteStateUpdated", bO.getState()) : LO.l.Bh("qteStateUpdated", {
+    function BD() {
+      (0, zD.h)(dD.w.Qte, rD ? dD.w.Qte : 0), rD ? sD.h.zj("qteStateUpdated", rD.getState()) : sD.h.zj("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class RO {
-      constructor(OO, yO) {
-        this.resultPromise = OO, this.tearDownQTE = yO
+    class LD {
+      constructor(DD, JD) {
+        this.resultPromise = DD, this.tearDownQTE = JD
       }
-      static create(OO, yO, EO) {
-        const kO = Promise.race([OO, yO]);
-        return new RO(kO, EO)
+      static create(DD, JD, FD) {
+        const kD = Promise.race([DD, JD]);
+        return new LD(kD, FD)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class KO {
-      static queueQTE(OO, yO, EO) {
-        let kO, LO;
-        const zO = new Promise((OO => {
-            kO = OO
+    class SD {
+      static queueQTE(DD, JD, FD) {
+        let kD, sD;
+        const UD = new Promise((DD => {
+            kD = DD
           })),
-          nO = new Promise((OO => {
-            LO = () => {
-              OO("qteTornDown")
+          xD = new Promise((DD => {
+            sD = () => {
+              DD("qteTornDown")
             }
           })),
-          dO = Promise.race([zO, nO]).then((() => {})),
-          BO = new hO(OO, yO, EO, LO, dO, kO);
-        return wO.set(OO, BO), gO.enqueue(BO), bO || this.processNextQTE(), RO.create(zO, nO, LO)
+          dD = Promise.race([UD, xD]).then((() => {})),
+          uD = new jD(DD, JD, FD, sD, dD, kD);
+        return hD.set(DD, uD), yD.enqueue(uD), rD || this.processNextQTE(), LD.create(UD, xD, sD)
       }
       static async processNextQTE() {
-        if (bO || gO.isEmpty()) return void(gO.isEmpty() && bO && (bO = null, UO()));
-        const OO = await gO.dequeue();
-        if (!wO.has(OO.id)) return void await this.processNextQTE();
-        wO.delete(OO.id);
-        const yO = new tO(OO.id, OO.type, OO.parameters, OO.resolveRequest, OO.onDonePromise, OO.tearDownNotification);
-        bO = yO, UO();
+        if (rD || yD.isEmpty()) return void(yD.isEmpty() && rD && (rD = null, BD()));
+        const DD = await yD.dequeue();
+        if (!hD.has(DD.id)) return void await this.processNextQTE();
+        hD.delete(DD.id);
+        const JD = new eD(DD.id, DD.type, DD.parameters, DD.resolveRequest, DD.onDonePromise, DD.tearDownNotification);
+        rD = JD, BD();
         try {
-          await yO.waitUntilDone()
-        } catch (EO) {
-          console.error("Error while waiting for QTE to resolve:", EO.stack)
+          await JD.waitUntilDone()
+        } catch (FD) {
+          console.error("Error while waiting for QTE to resolve:", FD.stack)
         }
-        bO === yO && (bO.cleanup(), bO = null, UO()), await this.processNextQTE()
+        rD === JD && (rD.cleanup(), rD = null, BD()), await this.processNextQTE()
       }
-      static cancelQTE(OO) {
-        if (bO && bO.id === OO) return bO.tearDown(), bO = null, UO(), void this.processNextQTE();
-        const yO = wO.get(OO);
-        yO && (wO.delete(OO), yO.tearDownNotification())
+      static cancelQTE(DD) {
+        if (rD && rD.id === DD) return rD.tearDown(), rD = null, BD(), void this.processNextQTE();
+        const JD = hD.get(DD);
+        JD && (hD.delete(DD), JD.tearDownNotification())
       }
       static getCurrentState() {
-        return bO ? bO.getState() : {
+        return rD ? rD.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -553,25 +553,25 @@ export const modules = {
         }
       }
       static reset() {
-        bO && (bO.tearDown(), bO = null), wO.forEach(((OO, yO) => {
-          this.cancelQTE(yO)
-        })), gO.emptyQueue(), wO.clear(), UO()
+        rD && (rD.tearDown(), rD = null), hD.forEach(((DD, JD) => {
+          this.cancelQTE(JD)
+        })), yD.emptyQueue(), hD.clear(), BD()
       }
     }
   },
-  37650: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => gO,
-      d: () => tO,
-      g: () => QO,
-      i: () => hO,
-      k: () => BO,
-      o: () => HO,
-      r: () => dO
+  38188: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => yD,
+      c: () => eD,
+      g: () => zD,
+      j: () => jD,
+      n: () => uD,
+      p: () => pD,
+      s: () => dD
     });
-    var kO = EO(1527),
-      LO = EO(24);
-    const zO = {
+    var kD = FD(1633),
+      sD = FD(22);
+    const UD = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -584,306 +584,306 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function nO() {
-      return (0, kO.n)("frame")
+    function xD() {
+      return (0, kD.n)("frame")
     }
 
-    function dO(OO, yO) {
-      if (!nO()) return yO();
-      const EO = performance.now();
+    function dD(DD, JD) {
+      if (!xD()) return JD();
+      const FD = performance.now();
       try {
-        return yO()
+        return JD()
       } finally {
-        const yO = performance.now() - EO;
-        zO[OO] += yO, zO.maxMs = Math.max(zO.maxMs, yO)
+        const JD = performance.now() - FD;
+        UD[DD] += JD, UD.maxMs = Math.max(UD.maxMs, JD)
       }
     }
 
-    function BO(OO) {
-      nO() && (OO ? zO.modelPageDraws++ : zO.pageDraws++)
+    function uD(DD) {
+      xD() && (DD ? UD.modelPageDraws++ : UD.pageDraws++)
     }
 
-    function HO() {
-      nO() && zO.workerDraws++
+    function pD() {
+      xD() && UD.workerDraws++
     }
 
-    function QO() {
-      nO() && zO.workerAskedMs < 0 && (zO.workerAskedMs = performance.now())
+    function zD() {
+      xD() && UD.workerAskedMs < 0 && (UD.workerAskedMs = performance.now())
     }
 
-    function hO() {
-      nO() && zO.workerStartedMs < 0 && (zO.workerStartedMs = performance.now())
+    function jD() {
+      xD() && UD.workerStartedMs < 0 && (UD.workerStartedMs = performance.now())
     }
-    let VO = null;
+    let tD = null;
 
-    function tO() {
-      return VO
+    function eD() {
+      return tD
     }
 
-    function gO() {
+    function yD() {
       return {
-        ...zO
+        ...UD
       }
     }
-    LO.l.subscribe("gameJoined", (() => {
-      nO() && (zO.maxMs = 0, VO = {
-        atJoin: gO(),
+    sD.h.subscribe("gameJoined", (() => {
+      xD() && (UD.maxMs = 0, tD = {
+        atJoin: yD(),
         joinedMs: performance.now()
       })
     }))
   },
-  43203: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => pO,
-      g: () => mO,
-      i: () => FO,
-      l: () => KO,
-      n: () => fO
+  44186: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => VD,
+      h: () => bD,
+      i: () => nD,
+      k: () => SD,
+      m: () => qD
     });
-    var kO = EO(860),
-      LO = EO(92);
-    const zO = new(EO(40500).b)(new URL(EO.p + EO.u(3), EO.b), {
+    var kD = FD(916),
+      sD = FD(105);
+    const UD = new(FD(41221).b)(new URL(FD.p + FD.u(3), FD.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var nO = EO(1056),
-      dO = EO(2789),
-      BO = EO(37650);
-    const HO = 1e4,
-      QO = 3e4;
-    let hO = null,
-      VO = null,
-      tO = null,
-      gO = !1,
-      wO = 0;
-    const bO = new Map;
-    let DO = null;
-    const UO = new Map,
-      RO = new Map;
+    var xD = FD(1104),
+      dD = FD(3036),
+      uD = FD(38188);
+    const pD = 1e4,
+      zD = 3e4;
+    let jD = null,
+      tD = null,
+      eD = null,
+      yD = !1,
+      hD = 0;
+    const rD = new Map;
+    let GD = null;
+    const BD = new Map,
+      LD = new Map;
 
-    function KO(OO) {
-      const yO = new Promise(((yO, EO) => {
-        const kO = new Image;
-        kO.crossOrigin = "anonymous", kO.fetchPriority = "high", kO.onload = () => {
-          yO(kO)
-        }, kO.onerror = () => {
-          EO(new Error(`A block icon's texture did not load: ${OO.slice(0,100)}`))
-        }, kO.src = OO
+    function SD(DD) {
+      const JD = new Promise(((JD, FD) => {
+        const kD = new Image;
+        kD.crossOrigin = "anonymous", kD.fetchPriority = "high", kD.onload = () => {
+          JD(kD)
+        }, kD.onerror = () => {
+          FD(new Error(`A block icon's texture did not load: ${DD.slice(0,100)}`))
+        }, kD.src = DD
       }));
-      return (0, dO.e)(yO)
+      return (0, dD.h)(JD)
     }
 
-    function cO(OO) {
-      var yO, EO;
-      gO || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${OO}`), gO = !0, null === (yO = hO) || void 0 === yO || yO.terminate(), hO = null, VO = null, UO.clear(), RO.clear();
-      for (const kO of bO.values()) kO(null);
-      bO.clear(), null === (EO = DO) || void 0 === EO || EO()
+    function fD(DD) {
+      var JD, FD;
+      yD || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${DD}`), yD = !0, null === (JD = jD) || void 0 === JD || JD.terminate(), jD = null, tD = null, BD.clear(), LD.clear();
+      for (const kD of rD.values()) kD(null);
+      rD.clear(), null === (FD = GD) || void 0 === FD || FD()
     }
 
-    function FO() {
-      return null !== VO
+    function nD() {
+      return null !== tD
     }
 
-    function fO() {
-      return (0, BO.g)(), tO ??= async function() {
+    function qD() {
+      return (0, uD.g)(), eD ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === kO.c.ios_icon_worker_v1 && (0, LO.isWebKit)()) return;
+        if ("page" === kD.e.ios_icon_worker_v1 && (0, sD.isWebKit)()) return;
         try {
-          hO = await async function() {
-            return await zO.ready(), zO.start()
+          jD = await async function() {
+            return await UD.ready(), UD.start()
           }()
-        } catch (dO) {
-          return void cO(`did not start (${String(dO)})`)
+        } catch (dD) {
+          return void fD(`did not start (${String(dD)})`)
         }
-        let OO = () => {};
-        const yO = new Promise((yO => {
-          OO = yO
+        let DD = () => {};
+        const JD = new Promise((JD => {
+          DD = JD
         }));
-        hO.onmessage = yO => {
+        jD.onmessage = JD => {
           let {
-            data: EO
-          } = yO;
-          if ("started" === EO.type) VO = hO, (0, BO.i)(), OO();
-          else if ("failed" === EO.type) cO(`failed a draw (${EO.message})`);
+            data: FD
+          } = JD;
+          if ("started" === FD.type) tD = jD, (0, uD.j)(), DD();
+          else if ("failed" === FD.type) fD(`failed a draw (${FD.message})`);
           else {
-            var kO;
-            const OO = bO.get(EO.id);
-            OO && ((0, BO.o)(), OO(EO.url), bO.delete(EO.id)), null === (kO = DO) || void 0 === kO || kO()
+            var kD;
+            const DD = rD.get(FD.id);
+            DD && ((0, uD.p)(), DD(FD.url), rD.delete(FD.id)), null === (kD = GD) || void 0 === kD || kD()
           }
-        }, hO.onerror = yO => {
-          yO.preventDefault(), cO(`stopped (${yO.message||"its script did not load or run"})`), OO()
+        }, jD.onerror = JD => {
+          JD.preventDefault(), fD(`stopped (${JD.message||"its script did not load or run"})`), DD()
         };
-        const EO = `did not start in ${QO/1e3} s`;
-        await (0, nO.l)(yO, QO, EO).catch((() => {
-          cO(EO)
+        const FD = `did not start in ${zD/1e3} s`;
+        await (0, xD.i)(JD, zD, FD).catch((() => {
+          fD(FD)
         }))
-      }(), tO
+      }(), eD
     }
 
-    function GO() {
-      if (null !== DO || 0 === bO.size) return;
-      const OO = new Promise((OO => {
-          DO = OO
+    function ID() {
+      if (null !== GD || 0 === rD.size) return;
+      const DD = new Promise((DD => {
+          GD = DD
         })),
-        yO = `did not answer in ${HO/1e3} s`;
-      (0, nO.l)(OO, HO, yO).then((() => {
-        DO = null, GO()
+        JD = `did not answer in ${pD/1e3} s`;
+      (0, xD.i)(DD, pD, JD).then((() => {
+        GD = null, ID()
       }), (() => {
-        DO = null, cO(yO)
+        GD = null, fD(JD)
       }))
     }
 
-    function ZO(OO, yO) {
-      let EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      OO.postMessage(yO, EO)
+    function cD(DD, JD) {
+      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      DD.postMessage(JD, FD)
     }
 
-    function vO(OO, yO, EO, kO) {
-      let LO = yO.get(EO);
-      return void 0 === LO && (LO = kO().then((async yO => {
+    function CD(DD, JD, FD, kD) {
+      let sD = JD.get(FD);
+      return void 0 === sD && (sD = kD().then((async JD => {
         let {
-          image: EO,
-          request: kO
-        } = yO;
+          image: FD,
+          request: kD
+        } = JD;
         try {
-          const yO = await createImageBitmap(EO);
-          ZO(OO, kO(yO), [yO])
-        } catch (LO) {
-          cO(`could not take an image (${String(LO)})`)
+          const JD = await createImageBitmap(FD);
+          cD(DD, kD(JD), [JD])
+        } catch (sD) {
+          fD(`could not take an image (${String(sD)})`)
         }
-      })), LO.catch((() => {
-        yO.get(EO) === LO && yO.delete(EO)
-      })), yO.set(EO, LO)), LO
+      })), sD.catch((() => {
+        JD.get(FD) === sD && JD.delete(FD)
+      })), JD.set(FD, sD)), sD
     }
-    async function JO(OO, yO) {
-      fO();
-      const EO = VO;
-      if (null === EO) return null;
-      if (await OO(EO), VO !== EO) return null;
-      const kO = ++wO;
-      return new Promise((OO => {
-        bO.set(kO, OO), ZO(EO, yO(kO)), GO()
+    async function ZD(DD, JD) {
+      qD();
+      const FD = tD;
+      if (null === FD) return null;
+      if (await DD(FD), tD !== FD) return null;
+      const kD = ++hD;
+      return new Promise((DD => {
+        rD.set(kD, DD), cD(FD, JD(kD)), ID()
       }))
     }
 
-    function pO(OO, yO, EO) {
-      return JO((yO => Promise.all([OO.top, OO.left, OO.right].map((OO => function(OO, yO) {
-        return vO(OO, UO, yO, (async () => ({
-          image: await KO(yO),
-          request: OO => ({
+    function VD(DD, JD, FD) {
+      return ZD((JD => Promise.all([DD.top, DD.left, DD.right].map((DD => function(DD, JD) {
+        return CD(DD, BD, JD, (async () => ({
+          image: await SD(JD),
+          request: DD => ({
             type: "texture",
-            url: yO,
-            bitmap: OO
+            url: JD,
+            bitmap: DD
           })
         })))
-      }(yO, OO))))), (kO => ({
+      }(JD, DD))))), (kD => ({
         type: "draw",
-        id: kO,
-        ...OO,
-        size: yO,
-        outlineWidth: EO
+        id: kD,
+        ...DD,
+        size: JD,
+        outlineWidth: FD
       })))
     }
 
-    function mO(OO, yO, EO, kO) {
-      return JO((EO => function(OO, yO, EO) {
-        return vO(OO, RO, yO, (async () => {
+    function bD(DD, JD, FD, kD) {
+      return ZD((FD => function(DD, JD, FD) {
+        return CD(DD, LD, JD, (async () => {
           const {
-            texture: OO,
-            ...kO
-          } = await EO();
+            texture: DD,
+            ...kD
+          } = await FD();
           return {
-            image: await KO(OO),
-            request: OO => ({
+            image: await SD(DD),
+            request: DD => ({
               type: "model",
-              name: yO,
-              bitmap: OO,
-              geometry: kO
+              name: JD,
+              bitmap: DD,
+              geometry: kD
             })
           }
         }))
-      }(EO, OO, yO)), (yO => ({
+      }(FD, DD, JD)), (JD => ({
         type: "drawModel",
-        id: yO,
-        name: OO,
-        size: EO,
-        outlineWidth: kO
+        id: JD,
+        name: DD,
+        size: FD,
+        outlineWidth: kD
       })))
     }
   },
-  43183: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => kO,
-      c: () => LO
+  44167: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => kD,
+      d: () => sD
     });
-    const kO = 100;
-    class LO {
+    const kD = 100;
+    class sD {
       constructor() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = OO
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = DD
       }
-      read(OO, yO, EO) {
-        const kO = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
-          LO = Math.max(0, this.shown - Math.max(0, OO - kO) / 1500);
-        if (yO) {
-          OO - this.lastBreakingAt > 200 && (this.breakingSince = OO), this.lastBreakingAt = OO;
-          const yO = Math.min(1, Math.max(0, EO));
-          this.shown = OO - this.breakingSince < this.settleMs ? Math.min(LO, yO) : yO
-        } else this.shown = LO;
-        return this.lastReadAt = OO, this.shown
+      read(DD, JD, FD) {
+        const kD = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
+          sD = Math.max(0, this.shown - Math.max(0, DD - kD) / 1500);
+        if (JD) {
+          DD - this.lastBreakingAt > 200 && (this.breakingSince = DD), this.lastBreakingAt = DD;
+          const JD = Math.min(1, Math.max(0, FD));
+          this.shown = DD - this.breakingSince < this.settleMs ? Math.min(sD, JD) : JD
+        } else this.shown = sD;
+        return this.lastReadAt = DD, this.shown
       }
       reset() {
         this.shown = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY
       }
     }
   },
-  11590: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => LO
+  11932: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => sD
     });
-    var kO = EO(1402);
+    var kD = FD(1501);
 
-    function LO(OO, yO) {
-      var EO, LO;
+    function sD(DD, JD) {
+      var FD, sD;
       try {
-        const EO = (0, kO.c)();
-        if ("function" === typeof EO) {
-          const kO = new EO(OO, yO);
-          if (kO.type === OO) return kO
+        const FD = (0, kD.d)();
+        if ("function" === typeof FD) {
+          const kD = new FD(DD, JD);
+          if (kD.type === DD) return kD
         }
       } catch {}
-      const zO = document.createEvent("Event");
-      return zO.initEvent(OO, null !== (EO = null === yO || void 0 === yO ? void 0 : yO.bubbles) && void 0 !== EO && EO, null !== (LO = null === yO || void 0 === yO ? void 0 : yO.cancelable) && void 0 !== LO && LO), zO
+      const UD = document.createEvent("Event");
+      return UD.initEvent(DD, null !== (FD = null === JD || void 0 === JD ? void 0 : JD.bubbles) && void 0 !== FD && FD, null !== (sD = null === JD || void 0 === JD ? void 0 : JD.cancelable) && void 0 !== sD && sD), UD
     }
   },
-  43167: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      attachPlayGameSources: () => FL,
-      playGameSources: () => cL
+  44150: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      attachPlayGameSources: () => cs,
+      playGameSources: () => Is
     });
-    var kO = EO(2436),
-      LO = EO(41804),
-      zO = EO(7253),
-      nO = EO(40807),
-      dO = EO(43130),
-      BO = EO(4087),
-      HO = EO(2463);
+    var kD = FD(2711),
+      sD = FD(42593),
+      UD = FD(7532),
+      xD = FD(41551),
+      dD = FD(44111),
+      uD = FD(4161),
+      pD = FD(2742);
 
-    function QO(OO) {
-      return (0, BO.f)(HO.e.get("_spectatorHud"), OO, HO.e.get(OO))
+    function zD(DD) {
+      return (0, uD.f)(pD.e.get("_spectatorHud"), DD, pD.e.get(DD))
     }
-    var hO = EO(24),
-      VO = EO(2477);
-    const tO = (0, VO.o)((function() {
-        var OO, yO, EO, kO;
+    var jD = FD(22),
+      tD = FD(2759);
+    const eD = (0, tD.m)((function() {
+        var DD, JD, FD, kD;
         return {
-          health: null !== (OO = QO("_health")) && void 0 !== OO ? OO : null,
-          maxHealth: null !== (yO = QO("_totalMaxHealth")) && void 0 !== yO ? yO : null,
-          shield: null !== (EO = QO("_shield")) && void 0 !== EO ? EO : null,
-          maxShield: null !== (kO = QO("maxShield")) && void 0 !== kO ? kO : null
+          health: null !== (DD = zD("_health")) && void 0 !== DD ? DD : null,
+          maxHealth: null !== (JD = zD("_totalMaxHealth")) && void 0 !== JD ? JD : null,
+          shield: null !== (FD = zD("_shield")) && void 0 !== FD ? FD : null,
+          maxShield: null !== (kD = zD("maxShield")) && void 0 !== kD ? kD : null
         }
-      }), [], (0, VO.k)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
-      gO = [{
+      }), [], (0, tD.j)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
+      yD = [{
         canFly: !1,
         flying: !1
       }, {
@@ -897,286 +897,291 @@ export const modules = {
         flying: !0
       }];
 
-    function wO(OO, yO) {
-      return gO[(OO ? 2 : 0) + (yO ? 1 : 0)]
+    function hD(DD, JD) {
+      return yD[(DD ? 2 : 0) + (JD ? 1 : 0)]
     }
-    const bO = (0, VO.o)((function() {
-      var OO;
-      return null !== (OO = QO("_aura")) && void 0 !== OO ? OO : null
-    }), [], (0, VO.k)("_aura", "_spectatorHud"));
-    const DO = (0, VO.d)("chatRemoved");
-    class UO {
+    const rD = (0, tD.m)((function() {
+      var DD;
+      return null !== (DD = zD("_aura")) && void 0 !== DD ? DD : null
+    }), [], (0, tD.j)("_aura", "_spectatorHud"));
+    const GD = (0, tD.d)("chatRemoved");
+    class BD {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const EO = this.shown;
-        return OO !== this.needed && (this.needed = OO, this.neededSince = yO, null === OO && (this.shown = null)), this.shown !== this.needed && yO - this.neededSince > 200 && (this.shown = this.needed), this.shown !== EO
+      update(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const FD = this.shown;
+        return DD !== this.needed && (this.needed = DD, this.neededSince = JD, null === DD && (this.shown = null)), this.shown !== this.needed && JD - this.neededSince > 200 && (this.shown = this.needed), this.shown !== FD
       }
     }
 
-    function RO(OO) {
+    function LD(DD) {
       return [{
-        translationKey: `touchKeys:${OO}`
+        translationKey: `touchKeys:${DD}`
       }]
     }
-    const KO = {
-      open: RO("open"),
-      close: RO("close"),
-      milk: RO("milk"),
-      shear: RO("shear"),
-      tame: RO("tame"),
-      feed: RO("feed"),
-      ride: RO("ride")
+    const SD = {
+      open: LD("open"),
+      close: LD("close"),
+      milk: LD("milk"),
+      shear: LD("shear"),
+      tame: LD("tame"),
+      feed: LD("feed"),
+      ride: LD("ride")
     };
-    var cO = EO(7271),
-      FO = EO(7266),
-      fO = EO(42833),
-      GO = EO(42862),
-      ZO = EO(43171),
-      vO = EO(42847);
-    (0, vO.j)(cO.vc.Chat, (OO => {
-      if (OO.payloadKind !== FO.sc.Msgpack) return;
-      const yO = function(OO) {
-        if (null === OO || "object" !== typeof OO || !("content" in OO)) return null;
+    var fD = FD(7546),
+      nD = FD(7543),
+      qD = FD(43861),
+      ID = FD(43880),
+      cD = FD(44158),
+      CD = FD(43873);
+    (0, CD.l)(fD.tc.Chat, (DD => {
+      if (DD.payloadKind !== nD.xc.Msgpack) return;
+      const JD = function(DD) {
+        if (null === DD || "object" !== typeof DD || !("content" in DD)) return null;
         const {
-          chatMsgId: yO,
-          worldCodeLineId: EO,
-          content: kO,
-          chatterEId: LO,
-          chatterObjectsToReplay: zO
-        } = OO;
+          chatMsgId: JD,
+          worldCodeLineId: FD,
+          content: kD,
+          chatterEId: sD,
+          chatterObjectsToReplay: UD,
+          worldCodeOutput: xD
+        } = DD;
         return {
-          serverChatMsgId: null !== yO && void 0 !== yO ? yO : void 0,
-          worldCodeLineId: null !== EO && void 0 !== EO ? EO : void 0,
-          content: kO,
-          chatterEId: void 0 === LO || null === LO ? void 0 : String(LO),
-          chatterObjectsToReplay: zO
+          serverChatMsgId: null !== JD && void 0 !== JD ? JD : void 0,
+          worldCodeLineId: null !== FD && void 0 !== FD ? FD : void 0,
+          content: kD,
+          chatterEId: void 0 === sD || null === sD ? void 0 : String(sD),
+          chatterObjectsToReplay: UD,
+          worldCodeOutput: null !== xD && void 0 !== xD ? xD : void 0
         }
-      }((0, fO.b)(OO.payload));
-      null !== yO && hO.l.Bh("chat", yO, !0)
-    })), (0, vO.j)(cO.vc.ChatRemoved, (OO => {
-      if (OO.payloadKind === FO.sc.Msgpack) {
+      }((0, qD.e)(DD.payload));
+      null !== JD && jD.h.zj("chat", JD, !0)
+    })), (0, CD.l)(fD.tc.ChatRemoved, (DD => {
+      if (DD.payloadKind === nD.xc.Msgpack) {
         const {
-          chatMsgId: yO
-        } = (0, fO.b)(OO.payload);
-        hO.l.Bh("chatRemoved", yO, !0)
+          chatMsgId: JD
+        } = (0, qD.e)(DD.payload);
+        jD.h.zj("chatRemoved", JD, !0)
       }
     }));
-    const JO = {
-      chatReceived: (pO = function(OO) {
-        var yO, EO, kO;
+    const ZD = {
+      chatReceived: (VD = function(DD) {
+        var JD, FD, kD;
         return {
-          id: OO,
-          name: null !== (yO = ZO.f.getName(OO)) && void 0 !== yO ? yO : null,
-          local: (0, GO.d)() === OO,
-          profileEffect: null !== (EO = null === (kO = (0, ZO.g)(OO)) || void 0 === kO ? void 0 : kO.profileEffect) && void 0 !== EO ? EO : null
+          id: DD,
+          name: null !== (JD = cD.h.getName(DD)) && void 0 !== JD ? JD : null,
+          local: (0, ID.g)() === DD,
+          profileEffect: null !== (FD = null === (kD = (0, cD.l)(DD)) || void 0 === kD ? void 0 : kD.profileEffect) && void 0 !== FD ? FD : null
         }
-      }, (0, VO.d)("chat", (OO => {
-        let {
-          serverChatMsgId: yO,
-          worldCodeLineId: EO,
-          content: kO,
-          chatterEId: LO,
-          chatterObjectsToReplay: zO
-        } = OO;
-        return {
-          serverChatMsgId: null !== yO && void 0 !== yO ? yO : null,
-          worldCodeLineId: null !== EO && void 0 !== EO ? EO : null,
-          content: kO,
-          author: LO ? pO(LO) : null,
-          hiddenFromReplay: !0 === zO
-        }
-      }))),
-      chatRemoved: DO
+      }, {
+        watch: DD => (0, jD.j)("chat", (JD => {
+          let {
+            serverChatMsgId: FD,
+            worldCodeLineId: kD,
+            content: sD,
+            chatterEId: UD,
+            chatterObjectsToReplay: xD,
+            worldCodeOutput: dD
+          } = JD;
+          null !== dD && void 0 !== dD && dD.consoleOnly || DD({
+            serverChatMsgId: null !== FD && void 0 !== FD ? FD : null,
+            worldCodeLineId: null !== kD && void 0 !== kD ? kD : null,
+            content: sD,
+            author: UD ? VD(UD) : null,
+            hiddenFromReplay: !0 === xD
+          })
+        }))
+      }),
+      chatRemoved: GD
     };
-    var pO;
-    const mO = {
-      sendChatMessage(OO) {
-        var yO, EO;
+    var VD;
+    const bD = {
+      sendChatMessage(DD) {
+        var JD, FD;
         let {
-          Rd: kO,
-          channelName: LO
-        } = OO;
-        return null !== (yO = null === (EO = (0, nO.i)()) || void 0 === EO ? void 0 : EO.clientApi.sendChat(kO, LO)) && void 0 !== yO && yO
+          au: kD,
+          channelName: sD
+        } = DD;
+        return null !== (JD = null === (FD = (0, xD.h)()) || void 0 === FD ? void 0 : FD.clientApi.sendChat(kD, sD)) && void 0 !== JD && JD
       }
     };
-    var jO = EO(809),
-      sO = EO(42791),
-      oO = EO(2382);
-    const iO = [0, 0, 0],
-      lO = {
-        codeBlockClickable(OO) {
-          var yO;
-          const EO = (0, nO.i)();
-          if (null === EO || void 0 === EO || !EO.isSessionLive) return !1;
-          const kO = EO.api;
-          if (0 !== (sO.r.playerFlags(kO.apiView, 0) & sO.zd.Crouching)) return !1;
-          const LO = kO.queries.directorEntity(kO.localId) >= sO.nb.BYTES ? kO.memoryData(kO.scratch(), sO.nb.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === LO) return !1;
-          for (let zO = 0; zO < 3; zO++) iO[zO] = sO.nb.feet(LO, 0, zO);
-          return iO[1] += sO.nb.eyeHeight(LO, 0),
-            function(OO, yO, EO) {
-              return (0, oO.k)(OO, yO) < EO
-            }(iO, OO, null !== (yO = HO.e.get("blockReach")) && void 0 !== yO ? yO : jO.i.Et)
+    var TD = FD(870),
+      iD = FD(43822),
+      mD = FD(2673);
+    const KD = [0, 0, 0],
+      ED = {
+        codeBlockClickable(DD) {
+          var JD;
+          const FD = (0, xD.h)();
+          if (null === FD || void 0 === FD || !FD.isSessionLive) return !1;
+          const kD = FD.api;
+          if (0 !== (iD.y.playerFlags(kD.apiView, 0) & iD.Sd.Crouching)) return !1;
+          const sD = kD.queries.directorEntity(kD.localId) >= iD.Ab.BYTES ? kD.memoryData(kD.scratch(), iD.Ab.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === sD) return !1;
+          for (let UD = 0; UD < 3; UD++) KD[UD] = iD.Ab.feet(sD, 0, UD);
+          return KD[1] += iD.Ab.eyeHeight(sD, 0),
+            function(DD, JD, FD) {
+              return (0, mD.p)(DD, JD) < FD
+            }(KD, DD, null !== (JD = pD.e.get("blockReach")) && void 0 !== JD ? JD : TD.g.Ue)
         }
       },
-      TO = {
-        clickCodeBlock(OO) {
-          var yO;
-          null === (yO = (0, nO.i)()) || void 0 === yO || yO.clickCodeBlock(OO)
+      YD = {
+        clickCodeBlock(DD) {
+          var JD;
+          null === (JD = (0, xD.h)()) || void 0 === JD || JD.clickCodeBlock(DD)
         }
       };
-    var uO = EO(42811),
-      qO = EO(43176),
-      xO = EO(699);
-    const NO = ["description", "label"];
-    var IO = EO(7249),
-      YO = EO(42822),
-      XO = EO(42804),
-      aO = EO(42824);
+    var MD = FD(43844),
+      ND = FD(44161),
+      aD = FD(734);
+    const RD = ["description", "label"];
+    var HD = FD(7529),
+      oD = FD(43852),
+      gD = FD(43835),
+      vD = FD(43855);
 
-    function CO(OO) {
-      if (null === OO) return null;
-      const yO = [];
-      for (const EO of OO) {
-        const OO = Object.keys(EO)[0];
-        if ("QO" === OO) {
+    function PD(DD) {
+      if (null === DD) return null;
+      const JD = [];
+      for (const FD of DD) {
+        const DD = Object.keys(FD)[0];
+        if ("qD" === DD) {
           const {
-            str: OO,
-            style: kO,
-            clickableUrl: LO
-          } = EO.QO, zO = Object.keys(OO)[0], nO = OO[zO];
-          "string" !== zO && "styledEntityName" !== zO && "styledTranslatedText" !== zO || yO.push({
-            str: nO,
-            style: kO,
-            clickableUrl: LO
+            str: DD,
+            style: kD,
+            clickableUrl: sD
+          } = FD.qD, UD = Object.keys(DD)[0], xD = DD[UD];
+          "string" !== UD && "styledEntityName" !== UD && "styledTranslatedText" !== UD || JD.push({
+            str: xD,
+            style: kD,
+            clickableUrl: sD
           })
-        } else yO.push(EO[OO])
+        } else JD.push(FD[DD])
       }
-      return yO
+      return JD
     }
-    const PO = {
-      screenPos(OO) {
-        var yO, EO;
-        return null !== (yO = null === (EO = (0, nO.i)()) || void 0 === EO ? void 0 : EO.renderFrame.projectWorldPosToScreenPos(OO)) && void 0 !== yO ? yO : {
+    const lD = {
+      screenPos(DD) {
+        var JD, FD;
+        return null !== (JD = null === (FD = (0, xD.h)()) || void 0 === FD ? void 0 : FD.renderFrame.projectWorldPosToScreenPos(DD)) && void 0 !== JD ? JD : {
           x: 0,
           y: 0
         }
       }
     };
-    let rO = !1;
+    let OD = !1;
 
-    function WO() {
-      rO || (rO = !0, (0, vO.j)(cO.vc.ProgressBarUpdate, (OO => {
-        const yO = (0, aO.i)(OO);
-        (0, aO.e)(yO) && hO.l.Bh("progressBarUpdate", yO, !0)
-      })), (0, vO.j)(YO.y, (OO => {
-        const yO = (0, aO.f)(YO.y, OO);
-        yO && hO.l.Bh("middleScreenBarInitiate", {
-          duration: yO.zy,
-          ny: yO.ny,
-          horizBarRemOffset: yO.By
+    function QD() {
+      OD || (OD = !0, (0, CD.l)(fD.tc.ProgressBarUpdate, (DD => {
+        const JD = (0, vD.e)(DD);
+        (0, vD.b)(JD) && jD.h.zj("progressBarUpdate", JD, !0)
+      })), (0, CD.l)(oD.x, (DD => {
+        const JD = (0, vD.d)(oD.x, DD);
+        JD && jD.h.zj("middleScreenBarInitiate", {
+          duration: JD.Fx,
+          kx: JD.kx,
+          horizBarRemOffset: JD.Ux
         }, !0)
-      })), (0, vO.j)(cO.vc.RemoveMiddleScreenBar, (() => {
-        hO.l.Bh("middleScreenBarRemove")
-      })), (0, vO.j)(YO.cb, (OO => {
-        const yO = (0, aO.f)(YO.cb, OO);
-        if (yO) {
-          var EO;
-          const OO = yO.XO ? null === (EO = (0, nO.i)()) || void 0 === EO ? void 0 : EO.renderFrame.projectDirectionToScreenPos(yO.XO) : void 0;
-          hO.l.Bh("sendHitmarker", {
-            YO: yO.YO,
-            screenPos: OO
+      })), (0, CD.l)(fD.tc.RemoveMiddleScreenBar, (() => {
+        jD.h.zj("middleScreenBarRemove")
+      })), (0, CD.l)(oD.fb, (DD => {
+        const JD = (0, vD.d)(oD.fb, DD);
+        if (JD) {
+          var FD;
+          const DD = JD.CF ? null === (FD = (0, xD.h)()) || void 0 === FD ? void 0 : FD.renderFrame.projectDirectionToScreenPos(JD.CF) : void 0;
+          jD.h.zj("sendHitmarker", {
+            cF: JD.cF,
+            screenPos: DD
           }, !0)
         }
-      })), (0, vO.j)(YO.hb, (OO => {
-        const yO = (0, aO.f)(YO.hb, OO);
-        if (yO) {
+      })), (0, CD.l)(oD.jb, (DD => {
+        const JD = (0, vD.d)(oD.jb, DD);
+        if (JD) {
           const {
-            id: OO,
-            position: EO,
-            style: kO,
-            HO: LO,
-            tO: zO
-          } = yO;
-          hO.l.Bh("setDirectionArrow", {
-            id: OO,
-            position: EO,
-            style: kO,
-            text: CO(LO),
-            tO: zO
+            id: DD,
+            position: FD,
+            style: kD,
+            nD: sD,
+            ZD: UD
+          } = JD;
+          jD.h.zj("setDirectionArrow", {
+            id: DD,
+            position: FD,
+            style: kD,
+            text: PD(sD),
+            ZD: UD
           }, !0)
         }
-      })), (0, vO.j)(YO.d, (OO => {
-        const yO = (0, aO.f)(YO.d, OO);
-        yO && hO.l.Bh("clearDirectionArrow", {
-          id: yO.id
+      })), (0, CD.l)(oD.f, (DD => {
+        const JD = (0, vD.d)(oD.f, DD);
+        JD && jD.h.zj("clearDirectionArrow", {
+          id: JD.id
         }, !0)
-      })), (0, vO.j)(YO.p, (OO => {
-        const yO = (0, aO.f)(YO.p, OO);
-        yO && hO.l.Bh("flyingMiddleMessage", {
-          content: CO(yO.mO),
-          jO: yO.jO,
-          sO: yO.sO
+      })), (0, CD.l)(oD.m, (DD => {
+        const JD = (0, vD.d)(oD.m, DD);
+        JD && jD.h.zj("flyingMiddleMessage", {
+          content: PD(JD.Pk),
+          lk: JD.lk,
+          Ok: JD.Ok
         }, !0)
-      })), (0, vO.j)(cO.vc.WorldVariation, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ("string" === typeof yO) {
-          const OO = yO === xO.f ? null : {
-            message: `Currently loaded as variation: ${yO}`,
+      })), (0, CD.l)(fD.tc.WorldVariation, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ("string" === typeof JD) {
+          const DD = JD === aD.g ? null : {
+            message: `Currently loaded as variation: ${JD}`,
             type: "Warning"
           };
-          hO.l.Bh("showPermanentBottomMessage", OO, !0)
+          jD.h.zj("showPermanentBottomMessage", DD, !0)
         }
-      })), (0, vO.j)(YO.M, (OO => {
-        const yO = (0, aO.f)(YO.M, OO);
-        yO && function(OO, yO) {
+      })), (0, CD.l)(oD.K, (DD => {
+        const JD = (0, vD.d)(oD.K, DD);
+        JD && function(DD, JD) {
           const {
-            type: EO,
-            params: kO
-          } = function(OO) {
-            const yO = OO.type;
+            type: FD,
+            params: kD
+          } = function(DD) {
+            const JD = DD.type;
             return {
-              type: yO,
-              params: OO[yO]
+              type: JD,
+              params: DD[JD]
             }
-          }(yO), LO = {
-            ...kO
+          }(JD), sD = {
+            ...kD
           };
-          for (const zO of NO) LO[zO] && (LO[zO] = CO(LO[zO]));
-          IO.c.queueQTE(OO, EO, LO).getResult().then((yO => {
-            var EO;
-            "boolean" === typeof yO && (null === (EO = (0, nO.i)()) || void 0 === EO || EO.send(XO.e.QteResponse, {
-              qteId: OO,
-              qteResponse: yO
+          for (const UD of RD) sD[UD] && (sD[UD] = PD(sD[UD]));
+          HD.c.queueQTE(DD, FD, sD).getResult().then((JD => {
+            var FD;
+            "boolean" === typeof JD && (null === (FD = (0, xD.h)()) || void 0 === FD || FD.send(gD.d.QteResponse, {
+              qteId: DD,
+              qteResponse: JD
             }))
           }))
-        }(yO.id, yO.jE)
-      })), (0, vO.j)(YO.Z, (OO => {
-        const yO = (0, aO.f)(YO.Z, OO);
-        "number" === typeof yO && IO.c.cancelQTE(yO)
-      })), (0, vO.g)((() => {
-        IO.c.reset()
-      })), (0, vO.i)((() => {
-        IO.c.reset()
-      })), (0, vO.j)(cO.vc.EditItemCraftingRecipes, (OO => {
-        const yO = (0, aO.i)(OO);
-        (0, aO.e)(yO) && hO.l.Bh("craftingRecipesEdited", {
-          itemName: yO.craftingRecipeItemName,
-          recipesForItem: yO.recipesForItem
+        }(JD.id, JD.dU)
+      })), (0, CD.l)(oD.Z, (DD => {
+        const JD = (0, vD.d)(oD.Z, DD);
+        "number" === typeof JD && HD.c.cancelQTE(JD)
+      })), (0, CD.f)((() => {
+        HD.c.reset()
+      })), (0, CD.i)((() => {
+        HD.c.reset()
+      })), (0, CD.l)(fD.tc.EditItemCraftingRecipes, (DD => {
+        const JD = (0, vD.e)(DD);
+        (0, vD.b)(JD) && jD.h.zj("craftingRecipesEdited", {
+          itemName: JD.craftingRecipeItemName,
+          recipesForItem: JD.recipesForItem
         })
-      })), (0, vO.j)(YO.Y, (OO => {
-        const yO = (0, aO.f)(YO.Y, OO);
-        yO && hO.l.Bh("craftingRecipesEdited", {
-          itemName: yO.tz,
+      })), (0, CD.l)(oD.V, (DD => {
+        const JD = (0, vD.d)(oD.V, DD);
+        JD && jD.h.zj("craftingRecipesEdited", {
+          itemName: JD.rF,
           recipesForItem: []
         })
       })))
     }
-    var AO = EO(21);
-    const eO = [{
+    var XD = FD(18);
+    const wD = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -1190,1842 +1195,1843 @@ export const modules = {
       movesFly: !0
     }];
 
-    function SO(OO) {
-      return sO.r.playerFlags(OO.api.apiView, 0)
+    function WD(DD) {
+      return iD.y.playerFlags(DD.api.apiView, 0)
     }
-    const MO = {
-        freeCamera: (0, GO.c)((OO => () => {
-          const yO = OO.isSessionLive && 0 !== (SO(OO) & sO.zd.FreeCamMoves),
-            EO = OO.freeCameraAllowed() && null === AO.e.get("scriptedCameraFacing");
-          return eO[(EO ? 2 : 0) + (yO ? 1 : 0)]
-        }), eO[0], (OO => (0, zO.z)(OO)))
+    const AD = {
+        freeCamera: (0, ID.c)((DD => () => {
+          const JD = DD.isSessionLive && 0 !== (WD(DD) & iD.Sd.FreeCamMoves),
+            FD = DD.freeCameraAllowed() && null === XD.e.get("scriptedCameraFacing");
+          return wD[(FD ? 2 : 0) + (JD ? 1 : 0)]
+        }), wD[0], (DD => (0, UD.t)(DD)))
       },
-      Oy = {
-        setFreeCameraMovesFly: OO => {
-          var yO;
-          null === (yO = (0, nO.i)()) || void 0 === yO || yO.setFreeCameraMovesFly(OO)
+      DJ = {
+        setFreeCameraMovesFly: DD => {
+          var JD;
+          null === (JD = (0, xD.h)()) || void 0 === JD || JD.setFreeCameraMovesFly(DD)
         }
       },
-      yy = {
+      JJ = {
         freeCameraPos: () => {
-          const OO = (0, nO.i)();
-          return null !== OO && void 0 !== OO && OO.isSessionLive && OO.renderFrame.hasView && 0 !== (SO(OO) & sO.zd.FreeCam) ? OO.renderFrame.cameraPosition : null
+          const DD = (0, xD.h)();
+          return null !== DD && void 0 !== DD && DD.isSessionLive && DD.renderFrame.hasView && 0 !== (WD(DD) & iD.Sd.FreeCam) ? DD.renderFrame.cameraPosition : null
         }
       };
-    var Ey = EO(2407);
-    let ky = !1,
-      Ly = !1;
+    var FJ = FD(2686);
+    let kJ = !1,
+      sJ = !1;
 
-    function zy() {
-      const OO = (0, nO.i)();
-      if (null === OO || void 0 === OO || !OO.isSessionLive) return void(ky = !1);
-      const yO = 0 !== (sO.r.playerFlags(OO.api.apiView, 0) & sO.zd.FreeCam);
-      yO !== ky && (ky = yO, function(OO) {
-        var yO, EO;
-        const kO = (0, Ey.n)(null !== (yO = null === (EO = Ey.w.toggleFreeCam) || void 0 === EO ? void 0 : EO[0]) && void 0 !== yO ? yO : null);
-        hO.l.Bh("showBottomMessage", {
-          message: `Free Camera ${OO?"Enabled":"Disabled"}${kO?` - Press ${kO} to toggle`:""}`,
+    function UJ() {
+      const DD = (0, xD.h)();
+      if (null === DD || void 0 === DD || !DD.isSessionLive) return void(kJ = !1);
+      const JD = 0 !== (iD.y.playerFlags(DD.api.apiView, 0) & iD.Sd.FreeCam);
+      JD !== kJ && (kJ = JD, function(DD) {
+        var JD, FD;
+        const kD = (0, FJ.k)(null !== (JD = null === (FD = FJ.t.toggleFreeCam) || void 0 === FD ? void 0 : FD[0]) && void 0 !== JD ? JD : null);
+        jD.h.zj("showBottomMessage", {
+          message: `Free Camera ${DD?"Enabled":"Disabled"}${kD?` - Press ${kD} to toggle`:""}`,
           timeoutLength: 2e3,
           type: "Warning"
         })
-      }(yO))
+      }(JD))
     }
-    var ny = EO(404),
-      dy = EO(41956);
-    var By = EO(43183),
-      Hy = EO(43191),
-      Qy = EO(42855);
-    const hy = {
+    var xJ = FD(424),
+      dJ = FD(42738);
+    var uJ = FD(44167),
+      pJ = FD(44175),
+      zJ = FD(43875);
+    const jJ = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let Vy = "off";
+    let tJ = "off";
 
-    function ty(OO) {
-      var yO;
-      return null === OO ? null : {
-        label: null !== (yO = (0, Hy.e)(OO, "interactionPrompt")) && void 0 !== yO ? yO : null
+    function eJ(DD) {
+      var JD;
+      return null === DD ? null : {
+        label: null !== (JD = (0, pJ.c)(DD, "interactionPrompt")) && void 0 !== JD ? JD : null
       }
     }
-    const gy = new Map([
-      [sO.lc.Open, {
-        label: KO.open
+    const yJ = new Map([
+      [iD.Fc.Open, {
+        label: SD.open
       }],
-      [sO.lc.Close, {
-        label: KO.close
+      [iD.Fc.Close, {
+        label: SD.close
       }],
-      [sO.lc.Milk, {
-        label: KO.milk
+      [iD.Fc.Milk, {
+        label: SD.milk
       }],
-      [sO.lc.Shear, {
-        label: KO.shear
+      [iD.Fc.Shear, {
+        label: SD.shear
       }],
-      [sO.lc.Tame, {
-        label: KO.tame
+      [iD.Fc.Tame, {
+        label: SD.tame
       }],
-      [sO.lc.Feed, {
-        label: KO.feed
+      [iD.Fc.Feed, {
+        label: SD.feed
       }],
-      [sO.lc.Ride, {
-        label: KO.ride
+      [iD.Fc.Ride, {
+        label: SD.ride
       }]
     ]);
-    class wy {
+    class hJ {
       constructor() {
-        this.target = hy, this.bn = sO.Sc, this.optionName = null, this.pickaxe = new UO
+        this.target = jJ, this.az = iD.sd, this.optionName = null, this.pickaxe = new BD
       }
-      read(OO) {
-        var yO;
-        const EO = sO.r.targetBlockId(OO.api.apiView, 0);
-        EO !== this.bn && (this.bn = EO, this.optionName = EO === sO.Sc ? null : `${OO.tables.getMetaInfo(EO).rootName}CrosshairText`);
-        const kO = null === this.optionName ? null : null !== (yO = OO.tables.getClientOption(this.optionName)) && void 0 !== yO ? yO : null;
-        this.pickaxe.update(function(OO, yO) {
-          var EO, kO, LO;
-          if (0 === (sO.r.playerFlags(OO.api.apiView, 0) & sO.zd.Breaking) || yO === sO.Sc || 0 === yO) return null;
+      read(DD) {
+        var JD;
+        const FD = iD.y.targetBlockId(DD.api.apiView, 0);
+        FD !== this.az && (this.az = FD, this.optionName = FD === iD.sd ? null : `${DD.tables.getMetaInfo(FD).rootName}CrosshairText`);
+        const kD = null === this.optionName ? null : null !== (JD = DD.tables.getClientOption(this.optionName)) && void 0 !== JD ? JD : null;
+        this.pickaxe.update(function(DD, JD) {
+          var FD, kD, sD;
+          if (0 === (iD.y.playerFlags(DD.api.apiView, 0) & iD.Sd.Breaking) || JD === iD.sd || 0 === JD) return null;
           const {
-            tables: zO
-          } = OO;
-          if (!0 === zO.getClientOption("creative")) return null;
-          const nO = zO.nameOfId(yO),
-            dO = null === (EO = OO.items.held()) || void 0 === EO ? void 0 : EO.name,
-            BO = null !== (kO = zO.getItemStat(nO, "harvestLevel")) && void 0 !== kO ? kO : 0;
-          return (0, ny.rc)({
-            blockHarvestType: zO.getDefaultItemStat(nO, "harvestType"),
-            blockHarvestLevel: zO.getDefaultItemStat(nO, "harvestLevel"),
-            harvestLevel: BO,
-            heldToolType: void 0 === dO ? void 0 : zO.getDefaultItemStat(dO, "harvests"),
-            heldToolLevel: void 0 === dO ? void 0 : zO.getDefaultItemStat(dO, "level")
-          }) && null !== (LO = dy.p[BO]) && void 0 !== LO ? LO : null
-        }(OO, EO)), OO.watchPromptPick(Vy);
-        const LO = "touch" === Vy ? function(OO) {
-          var yO;
-          const EO = OO.interactLabel;
-          return EO === sO.lc.Entity ? ty(OO.promptEntity) : EO === sO.lc.TameWith ? {
-            label: (kO = OO.tables.nameOfId(OO.interactIcon), [{
+            tables: UD
+          } = DD;
+          if (!0 === UD.getClientOption("creative")) return null;
+          const xD = UD.nameOfId(JD),
+            dD = null === (FD = DD.items.held()) || void 0 === FD ? void 0 : FD.name,
+            uD = null !== (kD = UD.getItemStat(xD, "harvestLevel")) && void 0 !== kD ? kD : 0;
+          return (0, xJ.Rc)({
+            blockHarvestType: UD.getDefaultItemStat(xD, "harvestType"),
+            blockHarvestLevel: UD.getDefaultItemStat(xD, "harvestLevel"),
+            harvestLevel: uD,
+            heldToolType: void 0 === dD ? void 0 : UD.getDefaultItemStat(dD, "harvests"),
+            heldToolLevel: void 0 === dD ? void 0 : UD.getDefaultItemStat(dD, "level")
+          }) && null !== (sD = dJ.n[uD]) && void 0 !== sD ? sD : null
+        }(DD, FD)), DD.watchPromptPick(tJ);
+        const sD = "touch" === tJ ? function(DD) {
+          var JD;
+          const FD = DD.interactLabel;
+          return FD === iD.Fc.Entity ? eJ(DD.promptEntity) : FD === iD.Fc.TameWith ? {
+            label: (kD = DD.tables.nameOfId(DD.interactIcon), [{
               translationKey: "touchKeys:tameWith"
             }, " ", {
-              icon: kO
+              icon: kD
             }])
-          } : null !== (yO = gy.get(EO)) && void 0 !== yO ? yO : null;
-          var kO
-        }(OO) : ty(OO.promptEntity);
-        return this.target = (0, VO.p)(this.target, {
-          interactPrompt: LO,
-          blockText: kO,
+          } : null !== (JD = yJ.get(FD)) && void 0 !== JD ? JD : null;
+          var kD
+        }(DD) : eJ(DD.promptEntity);
+        return this.target = (0, tD.p)(this.target, {
+          interactPrompt: sD,
+          blockText: kD,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let by = null;
-    const Dy = {
+    let rJ = null;
+    const GJ = {
         current: () => {
-          var OO, yO;
-          return null !== (OO = null === (yO = by) || void 0 === yO ? void 0 : yO.target) && void 0 !== OO ? OO : hy
+          var DD, JD;
+          return null !== (DD = null === (JD = rJ) || void 0 === JD ? void 0 : JD.target) && void 0 !== DD ? DD : jJ
         },
-        watch: OO => {
-          let yO = null;
-          const EO = (0, GO.f)((EO => {
-            const kO = new wy;
-            yO = kO, by = kO;
-            let LO = kO.read(EO);
-            OO(LO);
-            const nO = (0, zO.C)((() => {
-              const yO = kO.read(EO);
-              yO !== LO && (LO = yO, OO(yO))
+        watch: DD => {
+          let JD = null;
+          const FD = (0, ID.k)((FD => {
+            const kD = new hJ;
+            JD = kD, rJ = kD;
+            let sD = kD.read(FD);
+            DD(sD);
+            const xD = (0, UD.x)((() => {
+              const JD = kD.read(FD);
+              JD !== sD && (sD = JD, DD(JD))
             }));
             return () => {
-              nO(), EO.watchPromptPick("off")
+              xD(), FD.watchPromptPick("off")
             }
           }));
           return () => {
-            EO(), by === yO && (by = null)
+            FD(), rJ === JD && (rJ = null)
           }
         }
       },
-      Uy = new By.c(By.b);
-    const Ry = {
-        health: tO,
-        aura: bO,
-        hotbar: Qy.e.states.hotbar,
-        heldItemAim: Qy.e.states.heldItemAim,
-        crouching: (0, GO.c)((OO => function(OO) {
-          const yO = () => 0 !== (sO.r.playerFlags(OO.apiView, 0) & sO.zd.Crouching);
+      BJ = new uJ.d(uJ.b);
+    const LJ = {
+        health: eD,
+        aura: rD,
+        hotbar: zJ.d.states.hotbar,
+        heldItemAim: zJ.d.states.heldItemAim,
+        crouching: (0, ID.c)((DD => function(DD) {
+          const JD = () => 0 !== (iD.y.playerFlags(DD.apiView, 0) & iD.Sd.Crouching);
           return {
-            current: yO,
-            watch(OO) {
-              let EO = yO();
-              return (0, zO.z)((() => {
-                const kO = yO();
-                kO !== EO && (EO = kO, OO(kO))
+            current: JD,
+            watch(DD) {
+              let FD = JD();
+              return (0, UD.t)((() => {
+                const kD = JD();
+                kD !== FD && (FD = kD, DD(kD))
               }))
             }
           }
-        }(OO.api).current), !1, (OO => (0, zO.z)(OO))),
-        flight: (0, GO.c)((OO => () => function(OO) {
-          const yO = sO.r.playerFlags(OO.apiView, 0);
-          return wO(0 !== (yO & sO.zd.CanFly), 0 !== (yO & sO.zd.Flying))
-        }(OO.api)), wO(!1, !1), (OO => (0, zO.z)(OO))),
-        gliderBoostFuel: (0, GO.c)((OO => () => sO.r.gliderBoostFuel(OO.api.apiView, 0)), 0, (OO => (0, zO.z)(OO))),
-        crosshairTarget: Dy
+        }(DD.api).current), !1, (DD => (0, UD.t)(DD))),
+        flight: (0, ID.c)((DD => () => function(DD) {
+          const JD = iD.y.playerFlags(DD.apiView, 0);
+          return hD(0 !== (JD & iD.Sd.CanFly), 0 !== (JD & iD.Sd.Flying))
+        }(DD.api)), hD(!1, !1), (DD => (0, UD.t)(DD))),
+        gliderBoostFuel: (0, ID.c)((DD => () => iD.y.gliderBoostFuel(DD.api.apiView, 0)), 0, (DD => (0, UD.t)(DD))),
+        crosshairTarget: GJ
       },
-      Ky = {
-        hotbarSlotRequested: Qy.e.events.hotbarSlotRequested,
-        hotbarScrolled: Qy.e.events.hotbarScrolled,
-        numberKeyPressed: Qy.e.events.numberKeyPressed,
-        shotDamageToShow: (cy = OO => !0 === (0, Hy.e)(OO, "showDamageAmounts"), {
-          watch: OO => (0, hO.n)("shotPlayer", (yO => {
+      SJ = {
+        hotbarSlotRequested: zJ.d.events.hotbarSlotRequested,
+        hotbarScrolled: zJ.d.events.hotbarScrolled,
+        numberKeyPressed: zJ.d.events.numberKeyPressed,
+        shotDamageToShow: (fJ = DD => !0 === (0, pJ.c)(DD, "showDamageAmounts"), {
+          watch: DD => (0, jD.j)("shotPlayer", (JD => {
             let {
-              playerId: EO,
-              damage: kO,
-              wasCrit: LO,
-              distance: zO
-            } = yO;
-            cy(EO) && OO({
-              damage: kO,
-              wasCrit: LO,
-              distance: zO
+              playerId: FD,
+              damage: kD,
+              wasCrit: sD,
+              distance: UD
+            } = JD;
+            fJ(FD) && DD({
+              damage: kD,
+              wasCrit: sD,
+              distance: UD
             })
           }))
         })
       };
-    var cy;
-    const Fy = {
-        selectHotbarSlot: Qy.e.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: OO => {
-          Vy = OO
+    var fJ;
+    const nJ = {
+        selectHotbarSlot: zJ.d.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: DD => {
+          tJ = DD
         }
       },
-      fy = {
+      qJ = {
         momentumFrac: function() {
-          var OO, yO, EO;
-          const kO = (0, nO.i)(),
-            LO = null === kO || void 0 === kO || null === (OO = kO.items.held()) || void 0 === OO || null === (yO = OO.attributes) || void 0 === yO || null === (EO = yO.customAttributes) || void 0 === EO ? void 0 : EO.enchantments;
-          if (null === kO || null === LO || void 0 === LO || !LO.Momentum) return Uy.reset(), 0;
-          const zO = kO.api.apiView,
-            dO = 0 !== (sO.r.playerFlags(zO, 0) & sO.zd.Breaking);
-          return Uy.read(performance.now(), dO, sO.r.momentumFrac(zO, 0))
+          var DD, JD, FD;
+          const kD = (0, xD.h)(),
+            sD = null === kD || void 0 === kD || null === (DD = kD.items.held()) || void 0 === DD || null === (JD = DD.attributes) || void 0 === JD || null === (FD = JD.customAttributes) || void 0 === FD ? void 0 : FD.enchantments;
+          if (null === kD || null === sD || void 0 === sD || !sD.Momentum) return BJ.reset(), 0;
+          const UD = kD.api.apiView,
+            dD = 0 !== (iD.y.playerFlags(UD, 0) & iD.Sd.Breaking);
+          return BJ.read(performance.now(), dD, iD.y.momentumFrac(UD, 0))
         }
       };
-    var Gy = EO(42795);
-    const Zy = {
-      lobbyManage(OO) {
-        var yO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.LobbyManage, OO)
+    var IJ = FD(43830);
+    const cJ = {
+      lobbyManage(DD) {
+        var JD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.LobbyManage, DD)
       }
     };
-    var vy = EO(709),
-      Jy = EO(41137),
-      py = EO(11683),
-      my = EO(1962),
-      jy = EO(4041),
-      sy = EO(7275);
-    let oy = !1;
+    var CJ = FD(757),
+      ZJ = FD(41869),
+      VJ = FD(12028),
+      bJ = FD(2088),
+      TJ = FD(4121),
+      iJ = FD(7553);
+    let mJ = !1;
 
-    function iy(OO) {
-      oy = OO
+    function KJ(DD) {
+      mJ = DD
     }
 
-    function ly() {
-      "inGame" !== AO.e.get("gameState") || (0, my.o)() || hO.l.Bh("ctrlCrouchWithoutFullscreen")
+    function EJ() {
+      "inGame" !== XD.e.get("gameState") || (0, bJ.t)() || jD.h.zj("ctrlCrouchWithoutFullscreen")
     }
-    let Ty = !1;
-    const uy = {
+    let YJ = !1;
+    const MJ = {
         OpenEmoteWheel: () => {
-          iy(!0), Ty = !0, queueMicrotask((() => {
-            Ty && (Ty = !1, hO.l.Bh("requestEmoteWheelHoldOpen"))
+          KJ(!0), YJ = !0, queueMicrotask((() => {
+            YJ && (YJ = !1, jD.h.zj("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          hO.l.Bh("toggleFullCoordinateOverlay")
+          jD.h.zj("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, Jy.c)() || hO.l.Bh("YKeyPressed")
+          (0, ZJ.b)() || jD.h.zj("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, Jy.c)() || hO.l.Bh("XKeyPressed")
+          (0, ZJ.b)() || jD.h.zj("XKeyPressed")
         },
-        CtrlCrouch: ly,
+        CtrlCrouch: EJ,
         "primary-fire": () => {
-          hO.l.Bh("mouseState", {
-            Id: vy.c.DownFirePrimary,
+          jD.h.zj("mouseState", {
+            Lx: CJ.e.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          hO.l.Bh("mouseState", {
-            Id: vy.c.DownFireSecondary,
+          jD.h.zj("mouseState", {
+            Lx: CJ.e.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          hO.l.Bh("mouseState", {
-            Id: vy.c.TouchDownLong,
+          jD.h.zj("mouseState", {
+            Lx: CJ.e.TouchDownLong,
             isDown: !0
           })
         }
       },
-      qy = {
+      NJ = {
         OpenEmoteWheel: () => {
-          iy(!1), Ty ? (Ty = !1, (0, py.d)() || hO.l.Bh("requestEmoteWheelHoldOpen")) : hO.l.Bh("requestEmoteWheelHoldRelease")
+          KJ(!1), YJ ? (YJ = !1, (0, VJ.d)() || jD.h.zj("requestEmoteWheelHoldOpen")) : jD.h.zj("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: ly,
+        CtrlCrouch: EJ,
         "primary-fire": () => {
-          hO.l.Bh("mouseState", {
-            Id: vy.c.UpFirePrimary,
+          jD.h.zj("mouseState", {
+            Lx: CJ.e.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          hO.l.Bh("mouseState", {
-            Id: vy.c.UpFireSecondary,
+          jD.h.zj("mouseState", {
+            Lx: CJ.e.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          hO.l.Bh("mouseState", {
-            Id: vy.c.UpFirePrimary,
+          jD.h.zj("mouseState", {
+            Lx: CJ.e.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let xy = !1;
+    let aJ = !1;
 
-    function Ny() {
-      xy || (xy = !0, (0, sy.f)((OO => {
-        if ((0, LO.c)()) return;
-        const yO = (0, sy.c)(OO) ? "primary-fire" : OO.action;
-        var EO;
-        if (OO.down) {
-          if (0 === (OO.flags & jy.e.Synthetic)) {
-            var kO;
-            null === (kO = uy[yO]) || void 0 === kO || kO.call(uy)
+    function RJ() {
+      aJ || (aJ = !0, (0, iJ.k)((DD => {
+        if ((0, sD.c)()) return;
+        const JD = (0, iJ.h)(DD) ? "primary-fire" : DD.action;
+        var FD;
+        if (DD.down) {
+          if (0 === (DD.flags & TJ.b.Synthetic)) {
+            var kD;
+            null === (kD = MJ[JD]) || void 0 === kD || kD.call(MJ)
           }
-        } else null === (EO = qy[yO]) || void 0 === EO || EO.call(qy)
+        } else null === (FD = NJ[JD]) || void 0 === FD || FD.call(NJ)
       })))
     }
-    var Iy = EO(399),
-      Yy = EO(1235),
-      Xy = EO(92),
-      ay = EO(4123),
-      Cy = EO(32),
-      Py = EO(42994),
-      ry = EO(1611),
-      Wy = EO(4067);
-    let Ay = !1;
-    const ey = {
-      sendCodeCollab(OO) {
-        var yO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.CodeCollab, (0, XO.r)(OO), (0, Wy.k)(OO))
+    var HJ = FD(414),
+      oJ = FD(1324),
+      gJ = FD(105),
+      vJ = FD(4192),
+      PJ = FD(27),
+      lJ = FD(43995),
+      OJ = FD(44180),
+      QJ = FD(1725),
+      XJ = FD(4144);
+    let wJ = !1;
+    const WJ = {
+      sendCodeCollab(DD) {
+        var JD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.CodeCollab, (0, gD.l)(DD), (0, XJ.g)(DD))
       }
     };
-    var Sy = EO(11572),
-      My = EO(11590);
-    let OE = null,
-      yE = !1,
-      EE = null;
+    var AJ = FD(11899),
+      DF = FD(11932);
+    let JF = null,
+      FF = !1,
+      kF = null;
 
-    function kE() {
-      return "inGame" === AO.e.get("gameState") && !(0, Jy.c)()
+    function sF() {
+      return "inGame" === XD.e.get("gameState") && !(0, ZJ.b)()
     }
-    const LE = {
-        OpenInventory: OO => {
-          (0, my.K)(OO, "inventory", (0, Gy.n)())
+    const UF = {
+        OpenInventory: DD => {
+          (0, bJ.Q)(DD, "inventory", (0, IJ.o)())
         },
-        OpenShop: OO => {
-          OE && kE() && (0, my.Q)(OO, Iy.m.SHOP, !OE.shopIsEmpty(HO.e.get("shopInfo")))
+        OpenShop: DD => {
+          JF && sF() && (0, bJ.W)(DD, HJ.n.SHOP, !JF.shopIsEmpty(pD.e.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: OO => {
-          var yO, EO;
-          kE() && (0, my.T)(OO, (0, Sy.e)({
-            lobbyLeaderboardInfo: HO.e.get("lobbyLeaderboardInfo"),
-            lobbyManage: HO.e.get("lobbyManage")
-          }), null !== (yO = null === (EO = OE) || void 0 === EO ? void 0 : EO.getClientGameLeaderboardKey()) && void 0 !== yO ? yO : null)
+        OpenLobbyLeaderboard: DD => {
+          var JD, FD;
+          sF() && (0, bJ._)(DD, (0, AJ.e)({
+            lobbyLeaderboardInfo: pD.e.get("lobbyLeaderboardInfo"),
+            lobbyManage: pD.e.get("lobbyManage")
+          }), null !== (JD = null === (FD = JF) || void 0 === FD ? void 0 : FD.getClientGameLeaderboardKey()) && void 0 !== JD ? JD : null)
         },
-        OpenTasksAndLeaderboard: OO => {
-          var yO;
-          const EO = null === (yO = OE) || void 0 === yO ? void 0 : yO.getClientGameMapKey();
-          EO ? (0, my.X)(OO, !0, EO) : (0, my.K)(OO, "retentionFeatures", !(!HO.e.get("_tasks") && !HO.e.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: DD => {
+          var JD;
+          const FD = null === (JD = JF) || void 0 === JD ? void 0 : JD.getClientGameMapKey();
+          FD ? (0, bJ.cb)(DD, !0, FD) : (0, bJ.Q)(DD, "retentionFeatures", !(!pD.e.get("_tasks") && !pD.e.get("_availableLeaderboards")))
         },
-        OpenInviteLink: ay.f,
-        OpenCodeEditor: OO => {
-          kE() && function(OO) {
-            const yO = (0, nO.i)(),
-              EO = null !== yO && void 0 !== yO && yO.isSessionLive ? yO.api : null,
-              kO = EO ? EO.oR(EO.localId) : null;
-            (0, my.$)(OO, null !== kO && (0, Wy.h)((0, ry.e)()), (() => {
-              (0, Wy.s)(kO, "key")
+        OpenInviteLink: vJ.h,
+        OpenCodeEditor: DD => {
+          sF() && function(DD) {
+            const JD = (0, xD.h)(),
+              FD = null !== JD && void 0 !== JD && JD.isSessionLive ? JD.api : null,
+              kD = FD ? FD.PB(FD.localId) : null;
+            (0, bJ.db)(DD, null !== kD && (0, XJ.d)((0, QJ.d)()), (() => {
+              (0, XJ.l)(kD, "key")
             }))
-          }(OO)
+          }(DD)
         },
         HideUi: () => {
-          hO.l.Bh("showUi", !1)
+          jD.h.zj("showUi", !1)
         }
       },
-      zE = {
+      xF = {
         HideUi: () => {
-          hO.l.Bh("showUi", !0)
+          jD.h.zj("showUi", !0)
         }
       };
 
-    function nE() {
-      yE || (yE = !0, EO.e(205).then((() => EO(64981))).then((OO => {
-        OE = OO
-      }), (OO => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", OO)
-      })), (0, Py.r)((OO => {
-        OO || !(0, Py.f)() || (0, Xy.isMobile)() || !Cy.i.getItem("disableFullscreen") || (0, my.o)() || Yy.c.openEscMenu()
-      })), (0, sy.f)((OO => {
+    function dF() {
+      FF || (FF = !0, FD.e(212).then((() => FD(66120))).then((DD => {
+        JF = DD
+      }), (DD => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", DD)
+      })), (0, lJ.D)((DD => {
+        DD || !(0, lJ.l)() || (0, gJ.isMobile)() || !PJ.h.getItem("disableFullscreen") || (0, bJ.t)() || (oJ.d.openEscMenu(), (0, OJ.k)())
+      })), (0, iJ.k)((DD => {
         let {
-          action: yO,
-          down: EO,
-          press: kO
-        } = OO;
-        var zO, nO;
-        (0, LO.c)() || (EO ? null === (zO = LE[yO]) || void 0 === zO || zO.call(LE, function(OO) {
-          var yO;
-          if (0 === OO || (null === (yO = EE) || void 0 === yO ? void 0 : yO.press) !== OO) {
-            const yO = {
-              press: OO,
-              event: (0, My.c)("inputAction")
+          action: JD,
+          down: FD,
+          press: kD
+        } = DD;
+        var UD, xD;
+        (0, sD.c)() || (FD ? null === (UD = UF[JD]) || void 0 === UD || UD.call(UF, function(DD) {
+          var JD;
+          if (0 === DD || (null === (JD = kF) || void 0 === JD ? void 0 : JD.press) !== DD) {
+            const JD = {
+              press: DD,
+              event: (0, DF.e)("inputAction")
             };
-            EE = yO, queueMicrotask((() => {
-              EE === yO && (EE = null)
+            kF = JD, queueMicrotask((() => {
+              kF === JD && (kF = null)
             }))
           }
-          return EE.event
-        }(kO)) : null === (nO = zE[yO]) || void 0 === nO || nO.call(zE))
+          return kF.event
+        }(kD)) : null === (xD = xF[JD]) || void 0 === xD || xD.call(xF))
       })))
     }
 
-    function dE(OO) {
+    function uF(DD) {
       let {
-        taskId: yO,
-        progress: EO
-      } = OO;
-      const kO = HO.e.get("_tasks");
-      null !== kO && void 0 !== kO && kO[yO] && HO.e.apply({
+        taskId: JD,
+        progress: FD
+      } = DD;
+      const kD = pD.e.get("_tasks");
+      null !== kD && void 0 !== kD && kD[JD] && pD.e.apply({
         _tasks: {
-          ...kO,
-          [yO]: {
-            ...kO[yO],
-            progress: EO
+          ...kD,
+          [JD]: {
+            ...kD[JD],
+            progress: FD
           }
         }
       })
     }
-    hO.l.subscribe("clientTaskProgress", (OO => {
-      dE(OO)
+    jD.h.subscribe("clientTaskProgress", (DD => {
+      uF(DD)
     }));
-    var BE = EO(393),
-      HE = EO(109),
-      QE = EO(1603),
-      hE = EO(1829),
-      VE = EO(41126);
-    var tE = EO(1631),
-      gE = EO(1409);
-    const wE = new Map;
+    var pF = FD(409),
+      zF = FD(123),
+      jF = FD(1710),
+      tF = FD(1942),
+      eF = FD(41849);
+    var yF = FD(1748),
+      hF = FD(1508);
+    const rF = new Map;
 
-    function bE() {
-      hO.l.Bh("clearUiRequests");
-      for (const OO of wE.values()) OO.tearDownNotification();
-      wE.clear()
+    function GF() {
+      jD.h.zj("clearUiRequests");
+      for (const DD of rF.values()) DD.tearDownNotification();
+      rF.clear()
     }
-    const DE = {
-      completeTask(OO) {
-        var yO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.CompleteTask, (0, XO.s)(OO))
+    const BF = {
+      completeTask(DD) {
+        var JD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.CompleteTask, (0, gD.n)(DD))
       },
-      setServerCookie(OO) {
-        var yO;
+      setServerCookie(DD) {
+        var JD;
         let {
-          key: EO,
-          value: kO
-        } = OO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.GeneralCookieSet, (0, XO.A)({
-          Dn: EO,
-          Un: kO
+          key: FD,
+          value: kD
+        } = DD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.GeneralCookieSet, (0, gD.x)({
+          Yz: FD,
+          Mz: kD
         }))
       },
-      achievementRequest(OO) {
-        var yO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.AchievementRequest, (0, XO.g)(JSON.stringify(OO)))
+      achievementRequest(DD) {
+        var JD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.AchievementRequest, (0, gD.e)(JSON.stringify(DD)))
       },
-      answerUiRequest(OO) {
-        var yO;
+      answerUiRequest(DD) {
+        var JD;
         let {
-          id: EO,
-          eB: kO
-        } = OO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.UiRequestResp, (0, XO.bb)({
-          kB: EO,
-          LB: kO,
-          zB: 5
+          id: FD,
+          Ix: kD
+        } = DD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.UiRequestResp, (0, gD.U)({
+          Eu: FD,
+          Yu: kD,
+          Mu: 5
         }))
       },
-      chooseRewardedAd(OO) {
-        var yO;
+      chooseRewardedAd(DD) {
+        var JD;
         let {
-          id: EO,
-          eB: kO
-        } = OO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.UiRequestResponded, (0, XO._)({
-          id: EO,
-          eB: kO
+          id: FD,
+          Ix: kD
+        } = DD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.UiRequestResponded, (0, gD.S)({
+          id: FD,
+          Ix: kD
         }))
       },
-      requestLeaderboard(OO) {
-        var yO;
+      requestLeaderboard(DD) {
+        var JD;
         let {
-          category: EO,
-          timeframe: kO,
-          seeTop: LO
-        } = OO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.LeaderboardRequest, {
-          category: EO,
-          timeframe: kO,
-          seeTop: LO
+          category: FD,
+          timeframe: kD,
+          seeTop: sD
+        } = DD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.LeaderboardRequest, {
+          category: FD,
+          timeframe: kD,
+          seeTop: sD
         })
       }
     };
-    let UE = !1;
+    let LF = !1;
 
-    function RE() {
-      UE || (UE = !0, (0, vO.j)(YO.i, (OO => {
-        const yO = (0, aO.f)(YO.i, OO);
-        "string" === typeof yO && Promise.resolve().then((() => EO(4962))).then((OO => {
+    function SF() {
+      LF || (LF = !0, (0, CD.l)(oD.j, (DD => {
+        const JD = (0, vD.d)(oD.j, DD);
+        "string" === typeof JD && Promise.resolve().then((() => FD(5128))).then((DD => {
           let {
-            onCosmeticPackGranted: EO
-          } = OO;
-          EO(yO)
+            onCosmeticPackGranted: FD
+          } = DD;
+          FD(JD)
         }))
-      })), (0, vO.j)(YO.fb, (OO => {
-        const yO = (0, aO.f)(YO.fb, OO);
-        "number" === typeof yO && hO.l.Bh("serverUpdating", Date.now() + yO, !0)
-      })), (0, vO.j)(YO.J, (OO => {
-        const yO = (0, aO.f)(YO.J, OO);
-        if ((0, aO.e)(yO)) {
+      })), (0, CD.l)(oD.ib, (DD => {
+        const JD = (0, vD.d)(oD.ib, DD);
+        "number" === typeof JD && jD.h.zj("serverUpdating", Date.now() + JD, !0)
+      })), (0, CD.l)(oD.I, (DD => {
+        const JD = (0, vD.d)(oD.I, DD);
+        if ((0, vD.b)(JD)) {
           const {
-            zO: OO,
-            nO: EO
-          } = yO;
-          ! function(OO) {
+            qF: DD,
+            IF: FD
+          } = JD;
+          ! function(DD) {
             let {
-              zO: yO,
-              nO: EO
-            } = OO;
-            const kO = null !== yO && void 0 !== yO ? yO : (0, ry.e)().gameNameWithVariation;
-            (0, BE.B)(kO) && ((0, VE.n)(), (0, QE.hb)((() => {
-              console.log("Received matchmaking order from game server to game", yO), (0, AO.n)("inGameReplay"), (0, hE.navigatePreserveSearch)((0, HE.b)(kO, null !== EO && void 0 !== EO ? EO : void 0))
+              qF: JD,
+              IF: FD
+            } = DD;
+            const kD = null !== JD && void 0 !== JD ? JD : (0, QJ.d)().gameNameWithVariation;
+            (0, pF.D)(kD) && ((0, eF.m)(), (0, jF.ab)((() => {
+              console.log("Received matchmaking order from game server to game", JD), (0, XD.m)("inGameReplay"), (0, tF.navigatePreserveSearch)((0, zF.c)(kD, null !== FD && void 0 !== FD ? FD : void 0))
             }), "video_start"))
           }({
-            zO: "string" === typeof OO ? OO : null,
-            nO: "string" === typeof EO ? EO : null
+            qF: "string" === typeof DD ? DD : null,
+            IF: "string" === typeof FD ? FD : null
           })
         }
-      })), (0, vO.j)(cO.vc.NewUiRequest, (OO => {
-        const yO = (0, aO.i)(OO);
-        (0, aO.e)(yO) && "number" === typeof yO.id && (0, aO.e)(yO.clientParameters) && function(OO, yO) {
-          hO.l.Bh("newUiRequest", {
-            id: OO,
-            clientParameters: yO
+      })), (0, CD.l)(fD.tc.NewUiRequest, (DD => {
+        const JD = (0, vD.e)(DD);
+        (0, vD.b)(JD) && "number" === typeof JD.id && (0, vD.b)(JD.clientParameters) && function(DD, JD) {
+          jD.h.zj("newUiRequest", {
+            id: DD,
+            clientParameters: JD
           }, !0)
-        }(yO.id, yO.clientParameters)
-      })), (0, vO.j)(YO._, (OO => {
-        const yO = (0, aO.f)(YO._, OO);
-        "number" === typeof yO && function(OO) {
-          hO.l.Bh("removeUiRequest", OO, !0);
-          const yO = wE.get(OO);
-          yO && (yO.tearDownNotification(), wE.delete(OO))
-        }(yO)
-      })), (0, vO.i)(bE), (0, vO.j)(cO.vc.UiRequestPopup, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ((0, aO.e)(yO) && "number" === typeof yO.id && ("string" === typeof yO.text || (0, aO.e)(yO.text) && "string" === typeof yO.text.translationKey)) {
-          const OO = yO.id;
-          ! function(OO, yO, EO, LO) {
-            const zO = "string" === typeof yO ? {
-                translationKey: yO
-              } : yO,
-              nO = tE.NotificationProvider.showPromptPopup({
-                title: zO.translationKey,
+        }(JD.id, JD.clientParameters)
+      })), (0, CD.l)(oD.ab, (DD => {
+        const JD = (0, vD.d)(oD.ab, DD);
+        "number" === typeof JD && function(DD) {
+          jD.h.zj("removeUiRequest", DD, !0);
+          const JD = rF.get(DD);
+          JD && (JD.tearDownNotification(), rF.delete(DD))
+        }(JD)
+      })), (0, CD.i)(GF), (0, CD.l)(fD.tc.UiRequestPopup, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ((0, vD.b)(JD) && "number" === typeof JD.id && ("string" === typeof JD.text || (0, vD.b)(JD.text) && "string" === typeof JD.text.translationKey)) {
+          const DD = JD.id;
+          ! function(DD, JD, FD, sD) {
+            const UD = "string" === typeof JD ? {
+                translationKey: JD
+              } : JD,
+              xD = yF.NotificationProvider.showPromptPopup({
+                title: UD.translationKey,
                 textOpts: {
-                  title: (0, gE.i)(zO.params, kO.gameBridge.latest("hiddenPlayerNames"))
+                  title: (0, hF.h)(UD.params, kD.gameBridge.latest("hiddenPlayerNames"))
                 },
                 confirmText: "general:yes",
                 cancelText: "general:no",
-                destructive: EO,
+                destructive: FD,
                 unlockPointerKey: "uiRequestPopup"
               });
-            wE.set(OO, nO), nO.getResult().then((yO => {
-              wE.delete(OO), "notificationTornDown" !== yO && LO(yO)
+            rF.set(DD, xD), xD.getResult().then((JD => {
+              rF.delete(DD), "notificationTornDown" !== JD && sD(JD)
             }))
-          }(OO, yO.text, !0 === yO.destructive, (yO => {
-            DE.answerUiRequest({
-              id: OO,
-              eB: yO
+          }(DD, JD.text, !0 === JD.destructive, (JD => {
+            BF.answerUiRequest({
+              id: DD,
+              Ix: JD
             })
           }))
         }
-      })), (0, vO.j)(cO.vc.TopRightHelper, (OO => {
-        const yO = (0, aO.i)(OO);
-        void 0 !== yO && hO.l.Bh("TopRightHelper", yO, !0)
-      })), (0, vO.j)(cO.vc.TaskProgress, (OO => {
-        const yO = (0, aO.i)(OO);
-        (0, aO.e)(yO) && "string" === typeof yO.taskId && "number" === typeof yO.progress && dE({
-          taskId: yO.taskId,
-          progress: yO.progress
+      })), (0, CD.l)(fD.tc.TopRightHelper, (DD => {
+        const JD = (0, vD.e)(DD);
+        void 0 !== JD && jD.h.zj("TopRightHelper", JD, !0)
+      })), (0, CD.l)(fD.tc.TaskProgress, (DD => {
+        const JD = (0, vD.e)(DD);
+        (0, vD.b)(JD) && "string" === typeof JD.taskId && "number" === typeof JD.progress && uF({
+          taskId: JD.taskId,
+          progress: JD.progress
         })
       })))
     }
-    const KE = jO.i.eV / 2,
-      cE = [KE, -KE, -KE, -KE, KE, KE, -KE, KE],
-      FE = [0, 0, 0];
+    const fF = TD.g.Fe / 2,
+      nF = [fF, -fF, -fF, -fF, fF, fF, -fF, fF],
+      qF = [0, 0, 0];
 
-    function fE(OO, yO, EO) {
-      for (let kO = 0; kO < OO.length; kO += 2)
-        if (OO[kO] === yO && OO[kO + 1] === EO) return !0;
+    function IF(DD, JD, FD) {
+      for (let kD = 0; kD < DD.length; kD += 2)
+        if (DD[kD] === JD && DD[kD + 1] === FD) return !0;
       return !1
     }
-    const GE = {
+    const cF = {
       blocksStandingOn: function() {
-        const OO = (0, nO.i)();
-        if (null === OO) return [];
+        const DD = (0, xD.h)();
+        if (null === DD) return [];
         const {
-          api: yO,
-          chunks: EO,
-          tables: kO
-        } = OO;
-        if (!yO.readPosition(yO.localId, FE)) return [];
-        const [LO, zO, dO] = FE, BO = Math.ceil(zO) - 1, HO = [], QO = [];
-        for (let nO = 0; nO < cE.length; nO += 2) {
-          const OO = LO + cE[nO],
-            yO = dO + cE[nO + 1];
-          if (Number.isInteger(OO) || Number.isInteger(yO)) continue;
-          const zO = Math.floor(OO),
-            hO = Math.floor(yO);
-          if (fE(QO, zO, hO)) continue;
-          const VO = EO.bn(zO, BO, hO);
-          kO.isSolidBlockId(VO) && (QO.push(zO, hO), HO.push(kO.nameOfId(VO)))
+          api: JD,
+          chunks: FD,
+          tables: kD
+        } = DD;
+        if (!JD.readPosition(JD.localId, qF)) return [];
+        const [sD, UD, dD] = qF, uD = Math.ceil(UD) - 1, pD = [], zD = [];
+        for (let xD = 0; xD < nF.length; xD += 2) {
+          const DD = sD + nF[xD],
+            JD = dD + nF[xD + 1];
+          if (Number.isInteger(DD) || Number.isInteger(JD)) continue;
+          const UD = Math.floor(DD),
+            jD = Math.floor(JD);
+          if (IF(zD, UD, jD)) continue;
+          const tD = FD.az(UD, uD, jD);
+          kD.isSolidBlockId(tD) && (zD.push(UD, jD), pD.push(kD.nameOfId(tD)))
         }
-        return HO
+        return pD
       },
       dropAhead: function() {
-        const OO = (0, nO.i)();
-        return null !== OO && 0 !== (sO.r.playerFlags(OO.api.apiView, 0) & sO.zd.DropAhead)
+        const DD = (0, xD.h)();
+        return null !== DD && 0 !== (iD.y.playerFlags(DD.api.apiView, 0) & iD.Sd.DropAhead)
       }
     };
-    var ZE = EO(41645),
-      vE = EO(42955),
-      JE = EO(38404),
-      pE = EO(42867);
-    const mE = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      jE = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var CF = FD(42415),
+      ZF = FD(43960),
+      VF = FD(39050),
+      bF = FD(43887);
+    const TF = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      iF = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function sE() {
-      const OO = new Set;
+    function mF() {
+      const DD = new Set;
       return {
-        add: yO => (OO.add(yO), () => {
-          OO.delete(yO)
+        add: JD => (DD.add(JD), () => {
+          DD.delete(JD)
         }),
         fire() {
-          for (const yO of OO) yO()
+          for (const JD of DD) JD()
         }
       }
     }
-    const oE = Object.freeze([]);
+    const KF = Object.freeze([]);
 
-    function iE(OO, yO) {
-      let EO, {
-        rereads: kO,
-        followLocalId: LO
-      } = yO;
-      const nO = () => (EO = (0, VO.p)(EO, OO()), EO);
+    function EF(DD, JD) {
+      let FD, {
+        rereads: kD,
+        followLocalId: sD
+      } = JD;
+      const xD = () => (FD = (0, tD.p)(FD, DD()), FD);
       return {
-        current: nO,
-        watch(OO) {
-          const yO = (0, ZO.e)((yO => {
-            kO(yO) && OO(nO())
+        current: xD,
+        watch(DD) {
+          const JD = (0, cD.d)((JD => {
+            kD(JD) && DD(xD())
           }));
-          if (!LO) return yO;
-          let EO = (0, GO.d)();
-          const dO = (0, zO.C)((() => {
-            const yO = (0, GO.d)();
-            yO !== EO && (EO = yO, OO(nO()))
+          if (!sD) return JD;
+          let FD = (0, ID.g)();
+          const dD = (0, UD.x)((() => {
+            const JD = (0, ID.g)();
+            JD !== FD && (FD = JD, DD(xD()))
           }));
           return () => {
-            yO(), dO()
+            JD(), dD()
           }
         }
       }
     }
-    const lE = {
-        players: iE((function() {
-          const OO = ZO.f.ids(),
-            yO = {};
-          for (const zO of OO) {
-            var EO, kO, LO;
-            yO[zO] = {
-              name: null !== (EO = ZO.f.getName(zO)) && void 0 !== EO ? EO : null,
-              ranks: null !== (kO = ZO.f.getSetting(zO, "ranks")) && void 0 !== kO ? kO : oE,
-              cosmetics: null !== (LO = (0, ZO.g)(zO)) && void 0 !== LO ? LO : null
+    const YF = {
+        players: EF((function() {
+          const DD = cD.h.ids(),
+            JD = {};
+          for (const UD of DD) {
+            var FD, kD, sD;
+            JD[UD] = {
+              name: null !== (FD = cD.h.getName(UD)) && void 0 !== FD ? FD : null,
+              ranks: null !== (kD = cD.h.getSetting(UD, "ranks")) && void 0 !== kD ? kD : KF,
+              cosmetics: null !== (sD = (0, cD.l)(UD)) && void 0 !== sD ? sD : null
             }
           }
           return {
-            ids: OO,
-            byId: yO,
-            localId: (0, GO.d)()
+            ids: DD,
+            byId: JD,
+            localId: (0, ID.g)()
           }
         }), {
-          rereads: OO => "roster" !== OO.kind || OO.members || OO.settings.has("ranks"),
+          rereads: DD => "roster" !== DD.kind || DD.members || DD.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: iE((function() {
-          const OO = {};
-          for (const LO of ZO.f.ids()) {
-            var yO, EO, kO;
-            OO[LO] = {
-              colour: null !== (yO = ZO.f.getSetting(LO, "colorInLobbyLeaderboard")) && void 0 !== yO ? yO : null,
-              values: null !== (EO = ZO.f.getSetting(LO, "lobbyLeaderboardValues")) && void 0 !== EO ? EO : null,
-              tags: null !== (kO = ZO.f.getSetting(LO, "lobbyLeaderboardTags")) && void 0 !== kO ? kO : null
+        lobbyLeaderboardRows: EF((function() {
+          const DD = {};
+          for (const sD of cD.h.ids()) {
+            var JD, FD, kD;
+            DD[sD] = {
+              colour: null !== (JD = cD.h.getSetting(sD, "colorInLobbyLeaderboard")) && void 0 !== JD ? JD : null,
+              values: null !== (FD = cD.h.getSetting(sD, "lobbyLeaderboardValues")) && void 0 !== FD ? FD : null,
+              tags: null !== (kD = cD.h.getSetting(sD, "lobbyLeaderboardTags")) && void 0 !== kD ? kD : null
             }
           }
-          return OO
+          return DD
         }), {
-          rereads: function(OO) {
-            if ("roster" !== OO.kind) return "reset" === OO.kind;
+          rereads: function(DD) {
+            if ("roster" !== DD.kind) return "reset" === DD.kind;
             const {
-              members: yO,
-              settings: EO
-            } = OO;
-            return yO || EO.has("colorInLobbyLeaderboard") || EO.has("lobbyLeaderboardValues") || EO.has("lobbyLeaderboardTags")
+              members: JD,
+              settings: FD
+            } = DD;
+            return JD || FD.has("colorInLobbyLeaderboard") || FD.has("lobbyLeaderboardValues") || FD.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      TE = {
+      MF = {
         cosmeticsUpdated: {
-          watch: OO => (0, ZO.e)((yO => {
-            if ("cosmetics" !== yO.kind) return;
-            const EO = (0, GO.d)();
-            OO(yO.updates.map((OO => {
+          watch: DD => (0, cD.d)((JD => {
+            if ("cosmetics" !== JD.kind) return;
+            const FD = (0, ID.g)();
+            DD(JD.updates.map((DD => {
               let {
-                zk: yO,
-                nk: kO,
-                dk: LO
-              } = OO;
+                GD: JD,
+                BD: kD,
+                LD: sD
+              } = DD;
               return {
-                local: yO === EO,
-                nk: kO,
-                dk: LO
+                local: JD === FD,
+                BD: kD,
+                LD: sD
               }
             })))
           }))
         }
       };
-    var uE = EO(5509),
-      qE = EO(2158),
-      xE = EO(1136),
-      NE = EO(43049);
-    let IE = !1,
-      YE = null;
-    var XE = EO(38120);
-    const aE = {
-      setShopOpen(OO) {
-        var yO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.ShopMenuChanged, (0, XO.S)(OO))
+    var NF = FD(5698),
+      aF = FD(2481),
+      RF = FD(1186),
+      HF = FD(44046);
+    let oF = !1,
+      gF = null;
+    var vF = FD(38759);
+    const PF = {
+      setShopOpen(DD) {
+        var JD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.ShopMenuChanged, (0, gD.P)(DD))
       },
-      buyShopItem(OO) {
-        var yO;
+      buyShopItem(DD) {
+        var JD;
         let {
-          categoryKey: EO,
-          itemKey: kO,
-          userInput: LO
-        } = OO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.send(XO.e.ItemBought, {
-          categoryKey: EO,
-          itemKey: kO,
-          shopVersion: HO.e.get("_shopVersion"),
-          userInput: LO
+          categoryKey: FD,
+          itemKey: kD,
+          userInput: sD
+        } = DD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.send(gD.d.ItemBought, {
+          categoryKey: FD,
+          itemKey: kD,
+          shopVersion: pD.e.get("_shopVersion"),
+          userInput: sD
         })
       },
-      saveBedwarsQuickBuy(OO) {
-        var yO;
+      saveBedwarsQuickBuy(DD) {
+        var JD;
         let {
-          pins: EO
-        } = OO;
-        null === (yO = (0, nO.i)()) || void 0 === yO || yO.clientApi.sendMessageToServer(XE.c, {
-          bedwarsQuickBuyPins: EO
+          pins: FD
+        } = DD;
+        null === (JD = (0, xD.h)()) || void 0 === JD || JD.clientApi.sendMessageToServer(vF.c, {
+          bedwarsQuickBuyPins: FD
         })
       }
     };
-    let CE = !1;
-    var PE = EO(7286);
-    const rE = jy.z.LookFrozen | jy.z.ClicksSuppressed;
+    let lF = !1;
+    var OF = FD(7563);
+    const QF = TJ.w.LookFrozen | TJ.w.ClicksSuppressed;
 
-    function WE(OO, yO) {
-      var EO;
-      null !== (EO = (0, nO.i)()) && void 0 !== EO && EO.send(OO, yO) || console.warn(`[bloxd-wasm-client] message ${OO} not sent: no live game or the core's command ring is full`)
-    }(0, vO.j)(YO.kb, (OO => {
-      const yO = (0, aO.f)(YO.kb, OO);
-      void 0 !== yO && hO.l.Bh("setDiscordReportKey", yO)
+    function XF(DD, JD) {
+      var FD;
+      null !== (FD = (0, xD.h)()) && void 0 !== FD && FD.send(DD, JD) || console.warn(`[bloxd-wasm-client] message ${DD} not sent: no live game or the core's command ring is full`)
+    }(0, CD.l)(oD.kb, (DD => {
+      const JD = (0, vD.d)(oD.kb, DD);
+      void 0 !== JD && jD.h.zj("setDiscordReportKey", JD)
     }));
-    const AE = {
-      ignorePlayer(OO) {
-        WE(XO.e.IgnoreUser, (0, XO.E)({
-          zd: OO
+    const wF = {
+      ignorePlayer(DD) {
+        XF(gD.d.IgnoreUser, (0, gD.A)({
+          Ap: DD
         }))
       },
-      reportPlayer(OO) {
+      reportPlayer(DD) {
         let {
-          playerId: yO,
-          chatMsgId: EO,
-          contextChatMsgIds: kO,
-          policy: LO,
-          details: zO
-        } = OO;
-        WE(XO.e.UserReport, (0, XO.nb)({
-          ed: yO,
-          Sd: EO,
-          policy: LO,
-          Md: zO,
-          OB: kO
+          playerId: JD,
+          chatMsgId: FD,
+          contextChatMsgIds: kD,
+          policy: sD,
+          details: UD
+        } = DD;
+        XF(gD.d.UserReport, (0, gD.cb)({
+          oz: JD,
+          gz: FD,
+          policy: sD,
+          Vz: UD,
+          vz: kD
         }))
       },
-      reportWorldCodeChat(OO) {
+      reportWorldCodeChat(DD) {
         let {
-          chatMsgId: yO,
-          policy: EO,
-          details: kO
-        } = OO;
-        WE(XO.e.UserReport, (0, XO.nb)({
-          ed: "",
-          Sd: yO,
-          policy: EO,
-          Md: kO,
-          OB: []
+          chatMsgId: JD,
+          policy: FD,
+          details: kD
+        } = DD;
+        XF(gD.d.UserReport, (0, gD.cb)({
+          oz: "",
+          gz: JD,
+          policy: FD,
+          Vz: kD,
+          vz: []
         }))
       },
-      requestDiscordReportKey(OO) {
-        WE(XO.e.ReqDiscordReportKey, (0, XO.N)(OO))
+      requestDiscordReportKey(DD) {
+        XF(gD.d.ReqDiscordReportKey, (0, gD.K)(DD))
       },
-      reportLobbyOrGame(OO) {
+      reportLobbyOrGame(DD) {
         let {
-          target: yO,
-          policy: EO,
-          details: kO
-        } = OO;
-        "customGame" === yO ? WE(XO.e.CustomGameReport, (0, XO.w)({
-          policy: EO,
-          Md: kO
-        })) : WE(XO.e.LobbyReport, (0, XO.F)({
-          policy: EO,
-          Md: kO
+          target: JD,
+          policy: FD,
+          details: kD
+        } = DD;
+        "customGame" === JD ? XF(gD.d.CustomGameReport, (0, gD.q)({
+          policy: FD,
+          Vz: kD
+        })) : XF(gD.d.LobbyReport, (0, gD.E)({
+          policy: FD,
+          Vz: kD
         }))
       },
-      updateMyCosmetic(OO) {
-        WE(XO.e.UpdateMyCosmetic, (0, XO.jb)(OO))
+      updateMyCosmetic(DD) {
+        XF(gD.d.UpdateMyCosmetic, (0, gD.ab)(DD))
       },
-      holdEmoteWheel(OO) {
-        !OO || oy ? (0, PE.f)(rE, OO ? rE : 0) : hO.l.Bh("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(DD) {
+        !DD || mJ ? (0, OF.h)(QF, DD ? QF : 0) : jD.h.zj("requestEmoteWheelHoldRelease")
       }
     };
-    var eE = EO(43194),
-      SE = EO(12305);
-    const ME = [0, 0, 0],
-      Ok = [0, 0, 0],
-      yk = [0, 0, 0],
-      Ek = {
-        blockAtViewPoint(OO) {
+    var WF = FD(44184),
+      AF = FD(12684);
+    const Dk = [0, 0, 0],
+      Jk = [0, 0, 0],
+      Fk = [0, 0, 0],
+      kk = {
+        blockAtViewPoint(DD) {
           let {
-            x: yO,
-            y: EO
-          } = OO;
-          const kO = (0, nO.i)();
-          if (null === kO || void 0 === kO || !kO.renderFrame.hasView) return null;
+            x: JD,
+            y: FD
+          } = DD;
+          const kD = (0, xD.h)();
+          if (null === kD || void 0 === kD || !kD.renderFrame.hasView) return null;
           const {
-            renderFrame: LO,
-            clientApi: zO,
-            api: dO
-          } = kO;
-          let BO = 0;
-          return function(OO, yO, EO, kO, LO, zO) {
-            const nO = [Math.floor(yO[0]), Math.floor(yO[1]), Math.floor(yO[2])],
-              dO = [0, 0, 0],
-              BO = [1 / 0, 1 / 0, 1 / 0],
-              HO = [1 / 0, 1 / 0, 1 / 0];
-            for (let VO = 0; VO < 3; VO++) dO[VO] = Math.sign(EO[VO]), 0 !== dO[VO] && (HO[VO] = Math.abs(1 / EO[VO]), BO[VO] = (nO[VO] + (dO[VO] > 0 ? 1 : 0) - yO[VO]) / EO[VO]);
-            let QO = 0,
-              hO = Math.abs(EO[0]) > Math.abs(EO[1]) ? 0 : 1;
-            for (Math.abs(EO[2]) > Math.abs(EO[hO]) && (hO = 2); QO <= kO;) {
-              if (OO(nO[0], nO[1], nO[2])) return LO[0] = nO[0], LO[1] = nO[1], LO[2] = nO[2], zO[0] = 0, zO[1] = 0, zO[2] = 0, zO[hO] = -dO[hO], !0;
-              hO = BO[0] < BO[1] ? 0 : 1, BO[2] < BO[hO] && (hO = 2), QO = BO[hO], nO[hO] += dO[hO], BO[hO] += HO[hO]
+            renderFrame: sD,
+            clientApi: UD,
+            api: dD
+          } = kD;
+          let uD = 0;
+          return function(DD, JD, FD, kD, sD, UD) {
+            const xD = [Math.floor(JD[0]), Math.floor(JD[1]), Math.floor(JD[2])],
+              dD = [0, 0, 0],
+              uD = [1 / 0, 1 / 0, 1 / 0],
+              pD = [1 / 0, 1 / 0, 1 / 0];
+            for (let tD = 0; tD < 3; tD++) dD[tD] = Math.sign(FD[tD]), 0 !== dD[tD] && (pD[tD] = Math.abs(1 / FD[tD]), uD[tD] = (xD[tD] + (dD[tD] > 0 ? 1 : 0) - JD[tD]) / FD[tD]);
+            let zD = 0,
+              jD = Math.abs(FD[0]) > Math.abs(FD[1]) ? 0 : 1;
+            for (Math.abs(FD[2]) > Math.abs(FD[jD]) && (jD = 2); zD <= kD;) {
+              if (DD(xD[0], xD[1], xD[2])) return sD[0] = xD[0], sD[1] = xD[1], sD[2] = xD[2], UD[0] = 0, UD[1] = 0, UD[2] = 0, UD[jD] = -dD[jD], !0;
+              jD = uD[0] < uD[1] ? 0 : 1, uD[2] < uD[jD] && (jD = 2), zD = uD[jD], xD[jD] += dD[jD], uD[jD] += pD[jD]
             }
             return !1
-          }(((OO, yO, EO) => (BO = zO.getBlockId(OO, yO, EO), 0 !== BO)), LO.cameraPosition, function(OO, yO, EO, kO) {
-            const LO = 2 * yO - 1,
-              zO = 1 - 2 * EO,
-              nO = OO(0) - LO * OO(3),
-              dO = OO(4) - LO * OO(7),
-              BO = OO(8) - LO * OO(11),
-              HO = OO(1) - zO * OO(3),
-              QO = OO(5) - zO * OO(7),
-              hO = OO(9) - zO * OO(11);
-            kO[0] = dO * hO - BO * QO, kO[1] = BO * HO - nO * hO, kO[2] = nO * QO - dO * HO;
-            const VO = kO[0] * OO(3) + kO[1] * OO(7) + kO[2] * OO(11) < 0 ? -1 : 1,
-              tO = Math.hypot(kO[0], kO[1], kO[2]) * VO;
-            return kO[0] /= tO, kO[1] /= tO, kO[2] /= tO, kO
-          }((OO => sO.r.viewProj(dO.apiView, 0, OO)), yO, EO, ME), 128, Ok, yk) ? {
-            pos: [Ok[0], Ok[1], Ok[2]],
-            normal: [yk[0], yk[1], yk[2]],
-            name: (0, SE.g)(BO)
+          }(((DD, JD, FD) => (uD = UD.getBlockId(DD, JD, FD), 0 !== uD)), sD.cameraPosition, function(DD, JD, FD, kD) {
+            const sD = 2 * JD - 1,
+              UD = 1 - 2 * FD,
+              xD = DD(0) - sD * DD(3),
+              dD = DD(4) - sD * DD(7),
+              uD = DD(8) - sD * DD(11),
+              pD = DD(1) - UD * DD(3),
+              zD = DD(5) - UD * DD(7),
+              jD = DD(9) - UD * DD(11);
+            kD[0] = dD * jD - uD * zD, kD[1] = uD * pD - xD * jD, kD[2] = xD * zD - dD * pD;
+            const tD = kD[0] * DD(3) + kD[1] * DD(7) + kD[2] * DD(11) < 0 ? -1 : 1,
+              eD = Math.hypot(kD[0], kD[1], kD[2]) * tD;
+            return kD[0] /= eD, kD[1] /= eD, kD[2] /= eD, kD
+          }((DD => iD.y.viewProj(dD.apiView, 0, DD)), JD, FD, Dk), 128, Jk, Fk) ? {
+            pos: [Jk[0], Jk[1], Jk[2]],
+            normal: [Fk[0], Fk[1], Fk[2]],
+            name: (0, AF.e)(uD)
           } : null
         }
       },
-      kk = {
-        setBlockHighlight(OO) {
-          var yO;
-          null === (yO = (0, nO.i)()) || void 0 === yO || yO.setBlockHighlight(OO)
+      sk = {
+        setBlockHighlight(DD) {
+          var JD;
+          null === (JD = (0, xD.h)()) || void 0 === JD || JD.setBlockHighlight(DD)
         }
       };
-    var Lk = EO(2445),
-      zk = EO(43203),
-      nk = EO(43032),
-      dk = EO(43206),
-      Bk = EO(2582),
-      Hk = EO(834);
-    const Qk = {
+    var Uk = FD(2724),
+      xk = FD(44186),
+      dk = FD(44028),
+      uk = FD(44195),
+      pk = FD(2827),
+      zk = FD(892);
+    const jk = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 3.4,
         asked: new Set
       },
-      hk = {
+      tk = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * Qk.fallbackRem,
+        fallbackRem: .9 * jk.fallbackRem,
         asked: new Set
       },
-      Vk = 2e3,
-      tk = 4;
-    let gk = [],
-      wk = !1,
-      bk = !1,
-      Dk = !1;
-    const Uk = new Set,
-      Rk = [];
-    let Kk = 0,
-      ck = null;
+      ek = 2e3,
+      yk = 4;
+    let hk = [],
+      rk = !1,
+      Gk = !1,
+      Bk = !1;
+    const Lk = new Set,
+      Sk = [];
+    let fk = 0,
+      nk = null;
 
-    function Fk() {
-      return wk && (0, zk.i)()
+    function qk() {
+      return rk && (0, xk.i)()
     }
 
-    function fk() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kO.gameBridge.latest("inventory");
-      if (Dk && !bk) {
-        for (const EO of OO.player) {
-          var yO;
-          if (null !== EO) Gk(null !== (yO = EO.icon) && void 0 !== yO ? yO : EO.name, Qk)
+    function Ik() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kD.gameBridge.latest("inventory");
+      if (Bk && !Gk) {
+        for (const FD of DD.player) {
+          var JD;
+          if (null !== FD) ck(null !== (JD = FD.icon) && void 0 !== JD ? JD : FD.name, jk)
         }
-        for (const OO of [...sO.C, ...gk]) Gk(OO, hk);
-        vk()
+        for (const DD of [...iD.O, ...hk]) ck(DD, tk);
+        Zk()
       }
     }
 
-    function Gk(OO, yO) {
-      yO.asked.has(OO) || Uk.has(OO) || ("model" === kO.gameBridge.lookup("itemIcon", OO).kind ? (yO.asked.add(OO), Rk.push({
-        name: OO,
-        slot: yO
-      })) : Uk.add(OO))
+    function ck(DD, JD) {
+      JD.asked.has(DD) || Lk.has(DD) || ("model" === kD.gameBridge.lookup("itemIcon", DD).kind ? (JD.asked.add(DD), Sk.push({
+        name: DD,
+        slot: JD
+      })) : Lk.add(DD))
     }
 
-    function Zk(OO) {
-      gk = OO, fk()
+    function Ck(DD) {
+      hk = DD, Ik()
     }
 
-    function vk() {
-      !Dk || bk || null !== ck || 0 === Rk.length || Kk >= tk || (ck = (0, Hk.b)((() => {
-        ck = null;
-        const OO = Rk.shift();
-        void 0 !== OO && Dk && (Kk++, async function(OO, yO) {
-          var EO, LO;
-          if (await (0, zk.n)(), !Dk) return void yO.asked.delete(OO);
-          if (!(0, zk.i)()) return void(bk = !0);
-          const zO = window.devicePixelRatio,
-            nO = null !== (EO = null === (LO = document.querySelector(yO.icon)) || void 0 === LO ? void 0 : LO.getBoundingClientRect().width) && void 0 !== EO ? EO : 0,
-            dO = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            BO = Math.round((nO > 0 ? nO : yO.fallbackRem * dO) * zO);
+    function Zk() {
+      !Bk || Gk || null !== nk || 0 === Sk.length || fk >= yk || (nk = (0, zk.d)((() => {
+        nk = null;
+        const DD = Sk.shift();
+        void 0 !== DD && Bk && (fk++, async function(DD, JD) {
+          var FD, sD;
+          if (await (0, xk.m)(), !Bk) return void JD.asked.delete(DD);
+          if (!(0, xk.i)()) return void(Gk = !0);
+          const UD = window.devicePixelRatio,
+            xD = null !== (FD = null === (sD = document.querySelector(JD.icon)) || void 0 === sD ? void 0 : sD.getBoundingClientRect().width) && void 0 !== FD ? FD : 0,
+            dD = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            uD = Math.round((xD > 0 ? xD : JD.fallbackRem * dD) * UD);
           try {
-            await kO.gameBridge.query("blockIcon", {
-              name: OO,
-              size: BO,
-              lineWidth: (0, Bk.b)(zO)
-            }) || yO.asked.delete(OO)
+            await kD.gameBridge.query("blockIcon", {
+              name: DD,
+              size: uD,
+              lineWidth: (0, pk.b)(UD)
+            }) || JD.asked.delete(DD)
           } catch {
-            yO.asked.delete(OO)
+            JD.asked.delete(DD)
           }
-        }(OO.name, OO.slot).finally((() => {
-          Kk--, vk()
-        })), vk())
+        }(DD.name, DD.slot).finally((() => {
+          fk--, Zk()
+        })), Zk())
       }), {
-        timeoutMs: Vk
+        timeoutMs: ek
       }))
     }
-    var Jk = EO(40645),
-      pk = EO(43208),
-      mk = EO(43217),
-      jk = EO(5807),
-      sk = EO(5810);
-    let ik = null,
-      lk = null;
+    var Vk = FD(41385),
+      bk = FD(44204),
+      Tk = FD(44211),
+      ik = FD(6027),
+      mk = FD(6030);
+    let Kk = null,
+      Ek = null;
 
-    function Tk(OO) {
-      const yO = OO.startsWith(sk.h),
-        [EO, kO = EO, LO = EO] = (yO ? OO.slice(sk.h.length) : OO).split(sk.f);
+    function Yk(DD) {
+      const JD = DD.startsWith(mk.f),
+        [FD, kD = FD, sD = FD] = (JD ? DD.slice(mk.f.length) : DD).split(mk.e);
       return {
-        top: EO,
-        left: kO,
-        right: LO,
-        half: yO
+        top: FD,
+        left: kD,
+        right: sD,
+        half: JD
       }
     }
 
-    function uk(OO) {
-      const yO = null === ik ? void 0 : (0, jk.b)(OO),
-        EO = void 0 === yO ? 0 : ik.codes[yO];
-      return 0 === EO ? void 0 : ik.pool[EO - 1]
+    function Mk(DD) {
+      const JD = null === Kk ? void 0 : (0, ik.e)(DD),
+        FD = void 0 === JD ? 0 : Kk.codes[JD];
+      return 0 === FD ? void 0 : Kk.pool[FD - 1]
     }
-    var qk = EO(5805);
-    let xk = null,
-      Nk = null;
-    let Ik = null,
-      Yk = null;
+    var Nk = FD(6025);
+    let ak = null,
+      Rk = null;
+    let Hk = null,
+      gk = null;
 
-    function Xk(OO) {
-      var yO, EO;
-      return null !== (yO = null === (EO = Yk) || void 0 === EO ? void 0 : EO.drawnBlockModelIconUrl(OO)) && void 0 !== yO ? yO : null
+    function vk(DD) {
+      var JD, FD;
+      return null !== (JD = null === (FD = gk) || void 0 === FD ? void 0 : FD.drawnBlockModelIconUrl(DD)) && void 0 !== JD ? JD : null
     }
-    var ak = EO(40608),
-      Ck = EO(40632);
-    const Pk = "item:";
-    let rk = null,
+    var Pk = FD(41343),
+      lk = FD(41371);
+    const Ok = "item:";
+    let Qk = null,
+      Xk = null,
+      wk = null,
       Wk = null,
-      Ak = null,
-      ek = null,
-      Sk = !1,
-      Mk = !1;
+      Ak = !1,
+      Ds = !1;
 
-    function OL() {
-      return Mk || (Mk = !0, (Ik ??= EO.e(4).then((() => EO(65007))).then((OO => (Yk = OO, !0)), (OO => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", OO), !1))), Ik).then((OO => {
-        OO && (0, Lk.b)()
-      }))), Ak ??= Promise.all([(0, qk.e)(), (lk ??= EO.e(1).then((() => EO(64992))).then((OO => {
+    function Fs() {
+      return Ds || (Ds = !0, (Hk ??= FD.e(4).then((() => FD(66145))).then((DD => (gk = DD, !0)), (DD => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", DD), !1))), Hk).then((DD => {
+        DD && (0, Uk.d)()
+      }))), wk ??= Promise.all([(0, Nk.d)(), (Ek ??= FD.e(1).then((() => FD(66140))).then((DD => {
         let {
-          BLOCK_FACE_RUNS: yO,
-          BLOCK_FACES: EO,
-          MAX_FACE_ITEM_ID: kO
-        } = OO;
-        ik = {
-          codes: (0, sk.u)(yO, kO + 1),
-          pool: EO.split(sk.p).map(Tk)
+          BLOCK_FACE_RUNS: JD,
+          BLOCK_FACES: FD,
+          MAX_FACE_ITEM_ID: kD
+        } = DD;
+        Kk = {
+          codes: (0, mk.r)(JD, kD + 1),
+          pool: FD.split(mk.l).map(Yk)
         }
-      }), (OO => {
-        throw lk = null, OO
-      })), lk), (0, Ck.f)(), EO.e(273).then((() => EO(38100)))]).then((OO => {
-        let [, , yO, EO] = OO;
-        yO.followBundledTextures(), rk = yO, Wk = EO, (0, Lk.b)()
-      }), (OO => {
-        Ak = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", OO)
-      })), Ak
+      }), (DD => {
+        throw Ek = null, DD
+      })), Ek), (0, lk.g)(), FD.e(287).then((() => FD(38742)))]).then((DD => {
+        let [, , JD, FD] = DD;
+        JD.followBundledTextures(), Qk = JD, Xk = FD, (0, Uk.d)()
+      }), (DD => {
+        wk = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", DD)
+      })), wk
     }
 
-    function yL(OO) {
-      var yO, EO;
-      return null !== (yO = null === (EO = (0, ak.j)()) || void 0 === EO ? void 0 : EO.textureUrl(OO)) && void 0 !== yO ? yO : rk.itemSpriteUrl(OO)
+    function ks(DD) {
+      var JD, FD;
+      return null !== (JD = null === (FD = (0, Pk.k)()) || void 0 === FD ? void 0 : FD.textureUrl(DD)) && void 0 !== JD ? JD : Qk.itemSpriteUrl(DD)
     }
 
-    function EL(OO) {
-      var yO, EO;
-      return null !== (yO = null === (EO = (0, ak.j)()) || void 0 === EO ? void 0 : EO.textureUrl(OO)) && void 0 !== yO ? yO : rk.blockTextureUrl(OO)
+    function ss(DD) {
+      var JD, FD;
+      return null !== (JD = null === (FD = (0, Pk.k)()) || void 0 === FD ? void 0 : FD.textureUrl(DD)) && void 0 !== JD ? JD : Qk.blockTextureUrl(DD)
     }
 
-    function kL(OO) {
-      var yO;
-      return null !== (yO = (0, qk.b)(OO)) && void 0 !== yO ? yO : OO
+    function Us(DD) {
+      var JD;
+      return null !== (JD = (0, Nk.c)(DD)) && void 0 !== JD ? JD : DD
     }
 
-    function LL(OO) {
-      const yO = (0, ak.j)();
-      return null !== yO && (null !== yO.textureUrl(kL(OO)) || function(OO) {
-        var yO, EO;
-        return null !== (yO = null === (EO = Yk) || void 0 === EO ? void 0 : EO.blockModelIconModels(OO)) && void 0 !== yO ? yO : [OO]
-      }(OO).some((OO => null !== yO.modelUrl(OO))))
+    function xs(DD) {
+      const JD = (0, Pk.k)();
+      return null !== JD && (null !== JD.textureUrl(Us(DD)) || function(DD) {
+        var JD, FD;
+        return null !== (JD = null === (FD = gk) || void 0 === FD ? void 0 : FD.blockModelIconModels(DD)) && void 0 !== JD ? JD : [DD]
+      }(DD).some((DD => null !== JD.modelUrl(DD))))
     }
 
-    function zL(OO, yO) {
-      var EO, kO, LO;
-      return null !== (EO = null !== (kO = null !== (LO = EL(OO)) && void 0 !== LO ? LO : null === yO || void 0 === yO ? void 0 : yO.rotated[OO]) && void 0 !== kO ? kO : null === yO || void 0 === yO ? void 0 : yO.animated[OO]) && void 0 !== EO ? EO : rk.notFoundUrl()
+    function ds(DD, JD) {
+      var FD, kD, sD;
+      return null !== (FD = null !== (kD = null !== (sD = ss(DD)) && void 0 !== sD ? sD : null === JD || void 0 === JD ? void 0 : JD.rotated[DD]) && void 0 !== kD ? kD : null === JD || void 0 === JD ? void 0 : JD.animated[DD]) && void 0 !== FD ? FD : Qk.notFoundUrl()
     }
 
-    function nL(OO) {
-      return void 0 !== (0, jk.b)(OO) ? OO : /^[1-9][0-9]*$/.test(OO) ? (0, jk.d)(Number(OO)) : void 0
+    function us(DD) {
+      return void 0 !== (0, ik.e)(DD) ? DD : /^[1-9][0-9]*$/.test(DD) ? (0, ik.g)(Number(DD)) : void 0
     }
 
-    function dL(OO) {
-      var yO;
-      if (OO.startsWith(Pk)) {
-        var EO;
-        const yO = (0, qk.b)(OO.slice(5));
-        return null !== (EO = void 0 === yO ? null : yL(yO)) && void 0 !== EO ? EO : rk.notFoundUrl()
+    function ps(DD) {
+      var JD;
+      if (DD.startsWith(Ok)) {
+        var FD;
+        const JD = (0, Nk.c)(DD.slice(5));
+        return null !== (FD = void 0 === JD ? null : ks(JD)) && void 0 !== FD ? FD : Qk.notFoundUrl()
       }
-      return null !== (yO = rk.particleUrl(OO)) && void 0 !== yO ? yO : rk.notFoundUrl()
+      return null !== (JD = Qk.particleUrl(DD)) && void 0 !== JD ? JD : Qk.notFoundUrl()
     }
 
-    function BL(OO, yO) {
-      return "StairsBlock" === OO ? OO : yO ? "SlabBlock" : "CubeBlock"
+    function zs(DD, JD) {
+      return "StairsBlock" === DD ? DD : JD ? "SlabBlock" : "CubeBlock"
     }
-    const HL = {
-        async blockIcon(OO) {
-          var yO;
+    const ts = {
+        async blockIcon(DD) {
+          var JD;
           let {
-            name: kO,
-            size: LO,
-            lineWidth: zO
-          } = OO;
-          await OL();
-          const nO = null !== (yO = nL(kO)) && void 0 !== yO ? yO : kO,
-            dO = function(OO, yO, EO) {
-              return null !== Yk && Yk.hasBlockModelIcon(OO) ? Yk.getBlockModelIconUrl(OO, yO, EO) : null
-            }(nO, LO, zO);
-          if (null !== dO) return dO;
-          const BO = uk(nO),
-            HO = (0, jk.b)(nO),
-            QO = void 0 === HO || null === Wk ? void 0 : Wk.itemTypeNameOf(HO);
-          if (null === rk || void 0 === BO) return "";
-          const hO = [BO.top, BO.left, BO.right].some((OO => null === EL(OO))),
-            VO = hO ? await (ek ??= EO.e(10).then((() => EO(38471))).then((OO => (Sk && (Sk = !1, (0, Lk.b)()), {
-              rotated: OO.rotatedBlockTextures,
-              animated: OO.animatedBlockTextures
-            })), (OO => (ek = null, Sk = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", OO), null))), ek) : null;
-          if (hO && null === VO) return "";
-          const tO = {
-              top: zL(BO.top, VO),
-              left: zL(BO.left, VO),
-              right: zL(BO.right, VO),
-              itemType: BL(QO, BO.half)
+            name: kD,
+            size: sD,
+            lineWidth: UD
+          } = DD;
+          await Fs();
+          const xD = null !== (JD = us(kD)) && void 0 !== JD ? JD : kD,
+            dD = function(DD, JD, FD) {
+              return null !== gk && gk.hasBlockModelIcon(DD) ? gk.getBlockModelIconUrl(DD, JD, FD) : null
+            }(xD, sD, UD);
+          if (null !== dD) return dD;
+          const uD = Mk(xD),
+            pD = (0, ik.e)(xD),
+            zD = void 0 === pD || null === Xk ? void 0 : Xk.itemTypeNameOf(pD);
+          if (null === Qk || void 0 === uD) return "";
+          const jD = [uD.top, uD.left, uD.right].some((DD => null === ss(DD))),
+            tD = jD ? await (Wk ??= FD.e(10).then((() => FD(39111))).then((DD => (Ak && (Ak = !1, (0, Uk.d)()), {
+              rotated: DD.rotatedBlockTextures,
+              animated: DD.animatedBlockTextures
+            })), (DD => (Wk = null, Ak = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", DD), null))), Wk) : null;
+          if (jD && null === tD) return "";
+          const eD = {
+              top: ds(uD.top, tD),
+              left: ds(uD.left, tD),
+              right: ds(uD.right, tD),
+              itemType: zs(zD, uD.half)
             },
-            gO = (0, ak.f)(),
-            wO = 0 === gO ? nO : `${nO}#${gO}`;
-          return (await (xk ??= EO.e(2).then((() => EO(65e3))).then((OO => (Nk = OO, OO)), (OO => {
-            throw xk = null, OO
-          })), xk)).drawBlockIconUrl(wO, LO, zO, (() => tO))
+            yD = (0, Pk.g)(),
+            hD = 0 === yD ? xD : `${xD}#${yD}`;
+          return (await (ak ??= FD.e(2).then((() => FD(66143))).then((DD => (Rk = DD, DD)), (DD => {
+            throw ak = null, DD
+          })), ak)).drawBlockIconUrl(hD, sD, UD, (() => eD))
         }
       },
-      QL = {
-        itemIcon: function(OO) {
-          var yO, EO, LO, zO;
-          if (null === rk) return OL(), kO.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(OO);
-          if ((0, pk.e)(OO)) return {
+      es = {
+        itemIcon: function(DD) {
+          var JD, FD, sD, UD;
+          if (null === Qk) return Fs(), kD.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(DD);
+          if ((0, bk.i)(DD)) return {
             kind: "icon",
-            url: null !== (EO = null !== (LO = null === (zO = (0, ak.j)()) || void 0 === zO ? void 0 : zO.textureUrl(OO)) && void 0 !== LO ? LO : rk.ingameIconUrl(OO)) && void 0 !== EO ? EO : rk.notFoundUrl()
+            url: null !== (FD = null !== (sD = null === (UD = (0, Pk.k)()) || void 0 === UD ? void 0 : UD.textureUrl(DD)) && void 0 !== sD ? sD : Qk.ingameIconUrl(DD)) && void 0 !== FD ? FD : Qk.notFoundUrl()
           };
-          if (OO.startsWith(pk.c)) return {
+          if (DD.startsWith(bk.e)) return {
             kind: "icon",
-            url: dL(OO.slice(pk.c.length))
+            url: ps(DD.slice(bk.e.length))
           };
-          if (0 === (0, jk.e)()) return (0, mk.e)(), kO.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(OO);
-          const nO = null !== (yO = nL(OO)) && void 0 !== yO ? yO : OO,
-            dO = (0, jk.b)(nO),
-            BO = void 0 === dO ? void 0 : Wk.itemTypeNameOf(dO);
-          if (void 0 !== uk(nO)) return {
+          if (0 === (0, ik.j)()) return (0, Tk.e)(), kD.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(DD);
+          const xD = null !== (JD = us(DD)) && void 0 !== JD ? JD : DD,
+            dD = (0, ik.e)(xD),
+            uD = void 0 === dD ? void 0 : Xk.itemTypeNameOf(dD);
+          if (void 0 !== Mk(xD)) return {
             kind: "drawnBlock"
           };
-          const HO = function(OO) {
-            var yO;
-            return null !== (yO = yL(kL(OO))) && void 0 !== yO ? yO : rk.notFoundUrl()
-          }(nO);
-          if (function(OO) {
-              return null !== Yk && Yk.hasBlockModelIcon(OO)
-            }(nO) && !LL(nO)) return {
+          const pD = function(DD) {
+            var JD;
+            return null !== (JD = ks(Us(DD))) && void 0 !== JD ? JD : Qk.notFoundUrl()
+          }(xD);
+          if (function(DD) {
+              return null !== gk && gk.hasBlockModelIcon(DD)
+            }(xD) && !xs(xD)) return {
             kind: "model",
-            url: HO,
-            drawn: Xk(nO)
+            url: pD,
+            drawn: vk(xD)
           };
-          if ("Gun" === BO) return {
+          if ("Gun" === uD) return {
             kind: "gun",
-            url: HO
+            url: pD
           };
-          if (void 0 !== dO && "GrayscaleArmour" === Wk.itemTypeOf(dO) || Object.hasOwn(Jk.d, nO)) {
-            var QO;
-            const yO = null !== (QO = (0, Jk.h)(OO)) && void 0 !== QO ? QO : (0, Jk.h)(nO);
-            if (yO) return {
+          if (void 0 !== dD && "GrayscaleArmour" === Xk.itemTypeOf(dD) || Object.hasOwn(Vk.e, xD)) {
+            var zD;
+            const JD = null !== (zD = (0, Vk.h)(DD)) && void 0 !== zD ? zD : (0, Vk.h)(xD);
+            if (JD) return {
               kind: "item",
-              url: HO,
-              tint: yO
+              url: pD,
+              tint: JD
             }
           }
           return {
             kind: "item",
-            url: HO
+            url: pD
           }
         },
-        hasIcon: function(OO) {
-          return void 0 !== nL(OO) || (0, pk.e)(OO) || OO.startsWith(pk.c)
+        hasIcon: function(DD) {
+          return void 0 !== us(DD) || (0, bk.i)(DD) || DD.startsWith(bk.e)
         },
-        isItemName: function(OO) {
-          return void 0 !== nL(OO)
+        isItemName: function(DD) {
+          return void 0 !== us(DD)
         }
       };
 
-    function hL() {
-      (0, kO.installPageSources)({
+    function ys() {
+      (0, kD.installPageSources)({
         commands: {
-          ...kO.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: nk.o,
-          prewarmCreativeIcons: Zk
+          ...kD.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: dk.p,
+          prewarmCreativeIcons: Ck
         },
-        queries: HL,
+        queries: ts,
         lookups: {
-          ...kO.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...QL,
-          GK: nk.h,
-          drawCallStats: dk.h,
-          iconsDrawAhead: Fk
+          ...kD.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...es,
+          RL: dk.h,
+          drawCallStats: uk.i,
+          iconsDrawAhead: qk
         }
-      }), (0, Lk.b)(), OL(), (0, Xy.isWebKit)() || (0, zk.n)(), wk || (wk = !0, hO.l.subscribe("gameJoined", (() => {
-        var OO;
-        Dk = !1, null === (OO = ck) || void 0 === OO || OO(), ck = null;
+      }), (0, Uk.d)(), Fs(), (0, gJ.isWebKit)() || (0, xk.m)(), rk || (rk = !0, jD.h.subscribe("gameJoined", (() => {
+        var DD;
+        Bk = !1, null === (DD = nk) || void 0 === DD || DD(), nk = null;
         for (const {
-            name: yO,
-            slot: EO
+            name: JD,
+            slot: FD
           }
-          of Rk.splice(0)) EO.asked.delete(yO)
-      })), hO.l.subscribe("gamePlayable", (() => {
-        Dk = !0, fk()
-      })), kO.gameBridge.subscribe("inventory", fk), kO.gameBridge.subscribe("itemIconsVersion", (() => {
-        Uk.clear(), fk()
+          of Sk.splice(0)) FD.asked.delete(JD)
+      })), jD.h.subscribe("gamePlayable", (() => {
+        Bk = !0, Ik()
+      })), kD.gameBridge.subscribe("inventory", Ik), kD.gameBridge.subscribe("itemIconsVersion", (() => {
+        Lk.clear(), Ik()
       })))
     }
-    var VL = EO(687),
-      tL = EO(43221);
+    var hs = FD(715),
+      rs = FD(44213);
 
-    function gL(OO) {
-      return OO.map(Math.floor).join(" ")
+    function Gs(DD) {
+      return DD.map(Math.floor).join(" ")
     }
 
-    function wL(OO) {
-      return null === OO.amount || 1 === OO.amount ? OO.name : `${OO.amount} ${OO.name}`
+    function Bs(DD) {
+      return null === DD.amount || 1 === DD.amount ? DD.name : `${DD.amount} ${DD.name}`
     }
-    var bL = EO(42872);
+    var Ls = FD(43890);
 
-    function DL(OO) {
-      var yO, EO, kO;
-      if (!OO) return bL.f;
-      const LO = OO.playerFeet();
-      if (!LO) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function Ss(DD) {
+      var JD, FD, kD;
+      if (!DD) return Ls.f;
+      const sD = DD.playerFeet();
+      if (!sD) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: zO,
-        heldSlot: nO
-      } = OO.inventory();
-      return function(OO) {
-        const yO = [];
-        null !== OO.game && yO.push(`Game: ${OO.game}.`);
-        const EO = null === OO.health ? "" : `, health ${Math.round(OO.health)}${null===OO.maxHealth?"":` of ${Math.round(OO.maxHealth)}`}`;
-        yO.push(`The player (the creator) stands at ${gL(OO.position)}${EO}, ${OO.creative?"in":"not in"} creative mode.`);
-        const kO = OO.slots[OO.heldSlot];
-        yO.push(kO ? `Holding (slot ${OO.heldSlot}): ${wL(kO)}.` : `Holding nothing (slot ${OO.heldSlot} is empty).`);
-        const LO = OO.slots.flatMap(((OO, yO) => OO ? [`slot ${yO}: ${wL(OO)}`] : []));
-        yO.push(LO.length > 0 ? `Inventory: ${LO.join(", ")}.` : "Inventory: empty.");
-        const zO = yO => Math.hypot(yO.position[0] - OO.position[0], yO.position[1] - OO.position[1], yO.position[2] - OO.position[2]),
-          nO = [...OO.nearby].sort(((OO, yO) => zO(OO) - zO(yO)));
-        if (0 === nO.length) yO.push("No other players or mobs are near enough to see.");
+        slots: UD,
+        heldSlot: xD
+      } = DD.inventory();
+      return function(DD) {
+        const JD = [];
+        null !== DD.game && JD.push(`Game: ${DD.game}.`);
+        const FD = null === DD.health ? "" : `, health ${Math.round(DD.health)}${null===DD.maxHealth?"":` of ${Math.round(DD.maxHealth)}`}`;
+        JD.push(`The player (the creator) stands at ${Gs(DD.position)}${FD}, ${DD.creative?"in":"not in"} creative mode.`);
+        const kD = DD.slots[DD.heldSlot];
+        JD.push(kD ? `Holding (slot ${DD.heldSlot}): ${Bs(kD)}.` : `Holding nothing (slot ${DD.heldSlot} is empty).`);
+        const sD = DD.slots.flatMap(((DD, JD) => DD ? [`slot ${JD}: ${Bs(DD)}`] : []));
+        JD.push(sD.length > 0 ? `Inventory: ${sD.join(", ")}.` : "Inventory: empty.");
+        const UD = JD => Math.hypot(JD.position[0] - DD.position[0], JD.position[1] - DD.position[1], JD.position[2] - DD.position[2]),
+          xD = [...DD.nearby].sort(((DD, JD) => UD(DD) - UD(JD)));
+        if (0 === xD.length) JD.push("No other players or mobs are near enough to see.");
         else {
-          yO.push("Near them, nearest first:");
-          for (const OO of nO.slice(0, 20)) {
-            const EO = "player" === OO.kind ? `player "${OO.name||"?"}"` : OO.name && OO.name !== OO.kind ? `${OO.kind} "${OO.name}"` : OO.kind,
-              kO = Math.round(zO(OO));
-            yO.push(`- ${EO} at ${gL(OO.position)}, ${kO} block${1===kO?"":"s"} away`)
+          JD.push("Near them, nearest first:");
+          for (const DD of xD.slice(0, 20)) {
+            const FD = "player" === DD.kind ? `player "${DD.name||"?"}"` : DD.name && DD.name !== DD.kind ? `${DD.kind} "${DD.name}"` : DD.kind,
+              kD = Math.round(UD(DD));
+            JD.push(`- ${FD} at ${Gs(DD.position)}, ${kD} block${1===kD?"":"s"} away`)
           }
-          nO.length > 20 && yO.push(`- and ${nO.length-20} more further away`)
+          xD.length > 20 && JD.push(`- and ${xD.length-20} more further away`)
         }
-        return OO.droppedItems > 0 && yO.push(`${OO.droppedItems} dropped item${1===OO.droppedItems?" is":"s are"} on the ground nearby.`), yO.join("\n")
+        return DD.droppedItems > 0 && JD.push(`${DD.droppedItems} dropped item${1===DD.droppedItems?" is":"s are"} on the ground nearby.`), JD.join("\n")
       }({
-        game: null !== (yO = (0, ry.e)().gameNameWithVariation) && void 0 !== yO ? yO : null,
-        position: LO,
-        health: null !== (EO = HO.e.get("_health")) && void 0 !== EO ? EO : null,
-        maxHealth: null !== (kO = HO.e.get("_totalMaxHealth")) && void 0 !== kO ? kO : null,
-        creative: !0 === HO.e.get("creative"),
-        heldSlot: nO,
-        slots: zO,
-        nearby: OO.nearby(),
-        droppedItems: OO.droppedItems()
+        game: null !== (JD = (0, QJ.d)().gameNameWithVariation) && void 0 !== JD ? JD : null,
+        position: sD,
+        health: null !== (FD = pD.e.get("_health")) && void 0 !== FD ? FD : null,
+        maxHealth: null !== (kD = pD.e.get("_totalMaxHealth")) && void 0 !== kD ? kD : null,
+        creative: !0 === pD.e.get("creative"),
+        heldSlot: xD,
+        slots: UD,
+        nearby: DD.nearby(),
+        droppedItems: DD.droppedItems()
       })
     }
 
-    function UL(OO) {
-      if (null === OO || void 0 === OO || !OO.isCoreRunning) return null;
+    function fs(DD) {
+      if (null === DD || void 0 === DD || !DD.isCoreRunning) return null;
       const {
-        api: yO,
-        chunks: EO,
-        items: kO,
-        tables: LO
-      } = OO;
+        api: JD,
+        chunks: FD,
+        items: kD,
+        tables: sD
+      } = DD;
       return {
         playerFeet() {
-          const OO = yO.oR(yO.localId);
-          return null !== OO && void 0 !== OO && OO.every(Number.isFinite) ? OO : null
+          const DD = JD.PB(JD.localId);
+          return null !== DD && void 0 !== DD && DD.every(Number.isFinite) ? DD : null
         },
-        chunkBlocks: OO => EO.isLoaded(OO[0], OO[1], OO[2]) ? (OO, yO, kO) => EO.bn(OO, yO, kO) : null,
-        blockName: OO => LO.nameOfId(OO),
+        chunkBlocks: DD => FD.isLoaded(DD[0], DD[1], DD[2]) ? (DD, JD, kD) => FD.az(DD, JD, kD) : null,
+        blockName: DD => sD.nameOfId(DD),
         inventory: () => ({
-          slots: kO.playerItems().map((OO => OO ? {
-            name: OO.name,
-            amount: OO.amount
+          slots: kD.playerItems().map((DD => DD ? {
+            name: DD.name,
+            amount: DD.amount
           } : null)),
-          heldSlot: kO.selectedSlot
+          heldSlot: kD.selectedSlot
         }),
         nearby() {
-          const EO = [];
-          for (let LO = 0; LO < yO.idStr.length; LO++) {
-            var kO;
-            const zO = yO.idStr[LO],
-              nO = yO.serverIds[LO],
-              dO = yO.kinds[LO];
-            if (null === zO || yO.isLocal(nO) || dO >>> sO.b !== sO.o.Lifeform) continue;
-            const BO = yO.oR(nO),
-              HO = VL.j[dO & sO.d];
-            BO && void 0 !== HO && EO.push({
-              kind: "Player" === HO ? "player" : HO,
-              name: null !== (kO = OO.clientApi.getEntityName(zO)) && void 0 !== kO ? kO : null,
-              position: BO
+          const FD = [];
+          for (let sD = 0; sD < JD.idStr.length; sD++) {
+            var kD;
+            const UD = JD.idStr[sD],
+              xD = JD.serverIds[sD],
+              dD = JD.kinds[sD];
+            if (null === UD || JD.isLocal(xD) || dD >>> iD.d !== iD.u.Lifeform) continue;
+            const uD = JD.PB(xD),
+              pD = hs.f[dD & iD.g];
+            uD && void 0 !== pD && FD.push({
+              kind: "Player" === pD ? "player" : pD,
+              name: null !== (kD = DD.clientApi.getEntityName(UD)) && void 0 !== kD ? kD : null,
+              position: uD
             })
           }
-          return EO
+          return FD
         },
         droppedItems() {
-          let OO = 0;
-          for (let EO = 0; EO < yO.idStr.length; EO++) null !== yO.idStr[EO] && yO.kinds[EO] >>> sO.b === sO.o.Item && OO++;
-          return OO
+          let DD = 0;
+          for (let FD = 0; FD < JD.idStr.length; FD++) null !== JD.idStr[FD] && JD.kinds[FD] >>> iD.d === iD.u.Item && DD++;
+          return DD
         }
       }
     }
-    const RL = {
-        worldCodeAiChunk: OO => Promise.resolve(function(OO, yO) {
-          if (!OO) return bL.d;
-          const EO = OO.playerFeet();
-          if (!EO) return "The player isn't in the world yet, so no blocks can be seen.";
-          const kO = jO.i.Zh,
-            LO = (0, tL.i)(null !== yO && void 0 !== yO ? yO : EO, kO),
-            zO = OO.chunkBlocks(LO);
-          return zO ? (0, tL.e)(LO, kO, ((yO, EO, kO) => {
-            const LO = zO(yO, EO, kO);
-            return 0 === LO ? null : OO.blockName(LO).split("|")[0]
-          }), EO) : `The chunk from ${LO.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${EO.map(Math.floor).join(" ")}.`
-        }(UL((0, nO.i)()), OO)),
-        worldCodeAiGameState: () => Promise.resolve(DL(UL((0, nO.i)())))
+    const ns = {
+        worldCodeAiChunk: DD => Promise.resolve(function(DD, JD) {
+          if (!DD) return Ls.b;
+          const FD = DD.playerFeet();
+          if (!FD) return "The player isn't in the world yet, so no blocks can be seen.";
+          const kD = TD.g.cj,
+            sD = (0, rs.j)(null !== JD && void 0 !== JD ? JD : FD, kD),
+            UD = DD.chunkBlocks(sD);
+          return UD ? (0, rs.e)(sD, kD, ((JD, FD, kD) => {
+            const sD = UD(JD, FD, kD);
+            return 0 === sD ? null : DD.blockName(sD).split("|")[0]
+          }), FD) : `The chunk from ${sD.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${FD.map(Math.floor).join(" ")}.`
+        }(fs((0, xD.h)()), DD)),
+        worldCodeAiGameState: () => Promise.resolve(Ss(fs((0, xD.h)())))
       },
-      KL = function(OO) {
-        const yO = sE(),
-          kO = sE(),
-          LO = new Set,
-          zO = new Set,
-          nO = () => {
-            var yO, EO;
-            return null !== (yO = null === (EO = OO.runtime()) || void 0 === EO ? void 0 : EO.currentViewer) && void 0 !== yO ? yO : null
+      qs = function(DD) {
+        const JD = mF(),
+          kD = mF(),
+          sD = new Set,
+          UD = new Set,
+          xD = () => {
+            var JD, FD;
+            return null !== (JD = null === (FD = DD.runtime()) || void 0 === FD ? void 0 : FD.currentViewer) && void 0 !== JD ? JD : null
           };
-        let dO = null,
-          BO = null;
-        const HO = (OO, yO) => ({
-            current: OO,
-            watch(EO) {
-              let kO = OO();
-              return yO.add((() => {
-                const yO = OO();
-                yO !== kO && (kO = yO, EO(yO))
+        let dD = null,
+          uD = null;
+        const pD = (DD, JD) => ({
+            current: DD,
+            watch(FD) {
+              let kD = DD();
+              return JD.add((() => {
+                const JD = DD();
+                JD !== kD && (kD = JD, FD(JD))
               }))
             }
           }),
-          QO = OO => ({
-            watch: yO => (OO.add(yO), () => {
-              OO.delete(yO)
+          zD = DD => ({
+            watch: JD => (DD.add(JD), () => {
+              DD.delete(JD)
             })
           }),
-          tO = OO => {
-            const yO = nO(),
-              EO = null === yO || void 0 === yO ? void 0 : yO.view;
-            yO && EO && yO.seek(Math.max(0, Math.min(EO.totalTicks - 1, EO.xh + OO * FO.Ld)))
+          eD = DD => {
+            const JD = xD(),
+              FD = null === JD || void 0 === JD ? void 0 : JD.view;
+            JD && FD && JD.seek(Math.max(0, Math.min(FD.totalTicks - 1, FD.Yj + DD * nD.wd)))
           },
-          gO = {
-            replay: HO((() => {
-              var OO;
-              const yO = nO(),
-                EO = null !== (OO = null === yO || void 0 === yO ? void 0 : yO.view) && void 0 !== OO ? OO : null;
-              return null === yO || null === EO || EO.state === FO.sd.None ? (dO = null, null) : (dO = (0, VO.p)(dO, {
-                id: yO.id,
-                xh: EO.xh,
-                totalTicks: EO.totalTicks,
-                QV: FO.Ld,
-                playing: EO.state === FO.sd.Playing,
-                speed: EO.speed,
-                cameraMode: EO.cameraMode,
-                freecam: "freecam" === EO.cameraMode
-              }), dO)
-            }), yO),
-            replayEdits: HO((() => {
-              var OO;
-              const yO = nO(),
-                EO = null !== (OO = null === yO || void 0 === yO ? void 0 : yO.view) && void 0 !== OO ? OO : null;
-              return null === yO || null === EO || EO.state === FO.sd.None ? (BO = null, null) : (BO = (0, VO.p)(BO, {
-                cameraKeyframes: [...yO.keyframes],
-                playbackMark: EO.mark,
-                fileName: yO.fileName,
-                unsavedChanges: yO.unsavedChanges,
-                suggestSaveAs: yO.suggestSaveAs
-              }), BO)
-            }), yO),
-            replayRecorder: HO((() => {
-              var yO, EO;
-              return null !== (yO = null === (EO = OO.runtime()) || void 0 === EO ? void 0 : EO.recorder.current) && void 0 !== yO ? yO : pE.d.states.replayRecorder.current()
-            }), kO),
+          yD = {
+            replay: pD((() => {
+              var DD;
+              const JD = xD(),
+                FD = null !== (DD = null === JD || void 0 === JD ? void 0 : JD.view) && void 0 !== DD ? DD : null;
+              return null === JD || null === FD || FD.state === nD.md.None ? (dD = null, null) : (dD = (0, tD.p)(dD, {
+                id: JD.id,
+                Yj: FD.Yj,
+                totalTicks: FD.totalTicks,
+                tt: nD.wd,
+                playing: FD.state === nD.md.Playing,
+                speed: FD.speed,
+                cameraMode: FD.cameraMode,
+                freecam: "freecam" === FD.cameraMode
+              }), dD)
+            }), JD),
+            replayEdits: pD((() => {
+              var DD;
+              const JD = xD(),
+                FD = null !== (DD = null === JD || void 0 === JD ? void 0 : JD.view) && void 0 !== DD ? DD : null;
+              return null === JD || null === FD || FD.state === nD.md.None ? (uD = null, null) : (uD = (0, tD.p)(uD, {
+                cameraKeyframes: [...JD.keyframes],
+                playbackMark: FD.mark,
+                fileName: JD.fileName,
+                unsavedChanges: JD.unsavedChanges,
+                suggestSaveAs: JD.suggestSaveAs
+              }), uD)
+            }), JD),
+            replayRecorder: pD((() => {
+              var JD, FD;
+              return null !== (JD = null === (FD = DD.runtime()) || void 0 === FD ? void 0 : FD.recorder.current) && void 0 !== JD ? JD : bF.e.states.replayRecorder.current()
+            }), kD),
             replayVideoExporting: {
-              current: vE.b,
-              watch: OO => (0, hO.n)("replayViewer|videoExportChanged", (() => {
-                OO((0, vE.b)())
+              current: ZF.d,
+              watch: DD => (0, jD.j)("replayViewer|videoExportChanged", (() => {
+                DD((0, ZF.d)())
               }))
             }
           },
-          wO = {
-            replayUiActionRequested: QO(zO),
-            replayViewerRequested: QO(LO)
+          hD = {
+            replayUiActionRequested: zD(UD),
+            replayViewerRequested: zD(sD)
           },
-          bO = OO => {
-            for (const yO of LO) yO(OO)
+          rD = DD => {
+            for (const JD of sD) JD(DD)
           },
-          DO = () => {
-            var kO;
-            !0 === (null === (kO = nO()) || void 0 === kO ? void 0 : kO.isOpen) && Promise.all([EO.e(132), EO.e(91)]).then((() => EO(64985))).then((EO => {
+          GD = () => {
+            var kD;
+            !0 === (null === (kD = xD()) || void 0 === kD ? void 0 : kD.isOpen) && Promise.all([FD.e(134), FD.e(94)]).then((() => FD(66129))).then((FD => {
               let {
-                startWasmReplayVideoExport: kO
-              } = EO;
-              return kO({
-                viewer: nO,
+                startWasmReplayVideoExport: kD
+              } = FD;
+              return kD({
+                viewer: xD,
                 canvas: () => {
-                  var yO, EO;
-                  return null !== (yO = null === (EO = OO.canvas) || void 0 === EO ? void 0 : EO.call(OO)) && void 0 !== yO ? yO : null
+                  var JD, FD;
+                  return null !== (JD = null === (FD = DD.canvas) || void 0 === FD ? void 0 : FD.call(DD)) && void 0 !== JD ? JD : null
                 },
-                watchViewer: yO.add,
-                requestViewer: bO
+                watchViewer: JD.add,
+                requestViewer: rD
               })
-            }), (OO => {
-              console.error("Couldn't load the video export", OO), tE.NotificationProvider.showAlertPopup({
+            }), (DD => {
+              console.error("Couldn't load the video export", DD), yF.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((OO => {
-              console.error("The video export failed", OO)
+            })).catch((DD => {
+              console.error("The video export failed", DD)
             }))
           },
-          UO = {
-            replayAction(OO) {
-              if ((0, vE.b)()) return;
-              const yO = nO();
-              switch (OO) {
+          BD = {
+            replayAction(DD) {
+              if ((0, ZF.d)()) return;
+              const JD = xD();
+              switch (DD) {
                 case "replaySkipBack":
-                  tO(-1);
+                  eD(-1);
                   break;
                 case "replaySkipForward":
-                  tO(1);
+                  eD(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== yO && void 0 !== yO && yO.view && yO.setSpeed((0, ZE.h)(yO.view.speed, "replaySpeedUp" === OO ? "up" : "down"));
+                  null !== JD && void 0 !== JD && JD.view && JD.setSpeed((0, CF.h)(JD.view.speed, "replaySpeedUp" === DD ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === yO || void 0 === yO || yO.addKeyframe()
+                  null === JD || void 0 === JD || JD.addKeyframe()
               }
             },
-            setReplayPlaying(OO) {
-              var yO, EO;
-              (0, vE.b)() || (OO ? null === (yO = nO()) || void 0 === yO || yO.play() : null === (EO = nO()) || void 0 === EO || EO.pause())
+            setReplayPlaying(DD) {
+              var JD, FD;
+              (0, ZF.d)() || (DD ? null === (JD = xD()) || void 0 === JD || JD.play() : null === (FD = xD()) || void 0 === FD || FD.pause())
             },
-            seekReplay(OO) {
-              var yO;
+            seekReplay(DD) {
+              var JD;
               let {
-                xh: EO,
-                ignorePlaybackMark: kO
-              } = OO;
-              null === (yO = nO()) || void 0 === yO || yO.seek(EO, null !== kO && void 0 !== kO && kO)
+                Yj: FD,
+                ignorePlaybackMark: kD
+              } = DD;
+              null === (JD = xD()) || void 0 === JD || JD.seek(FD, null !== kD && void 0 !== kD && kD)
             },
-            setReplayCameraMode(OO) {
-              var yO;
-              null === (yO = nO()) || void 0 === yO || yO.setCameraMode(OO)
+            setReplayCameraMode(DD) {
+              var JD;
+              null === (JD = xD()) || void 0 === JD || JD.setCameraMode(DD)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(OO) {
-              var yO;
-              null === (yO = nO()) || void 0 === yO || yO.setKeyframe(OO)
+            setReplayCameraKeyframe(DD) {
+              var JD;
+              null === (JD = xD()) || void 0 === JD || JD.setKeyframe(DD)
             },
-            moveReplayCameraKeyframe(OO) {
-              var yO;
+            moveReplayCameraKeyframe(DD) {
+              var JD;
               let {
-                from: EO,
-                to: kO
-              } = OO;
-              null === (yO = nO()) || void 0 === yO || yO.moveKeyframe(EO, kO)
+                from: FD,
+                to: kD
+              } = DD;
+              null === (JD = xD()) || void 0 === JD || JD.moveKeyframe(FD, kD)
             },
-            deleteReplayCameraKeyframes(OO) {
-              var yO;
+            deleteReplayCameraKeyframes(DD) {
+              var JD;
               let {
-                start: EO,
-                end: kO
-              } = OO;
-              null === (yO = nO()) || void 0 === yO || yO.deleteKeyframes(EO, kO)
+                start: FD,
+                end: kD
+              } = DD;
+              null === (JD = xD()) || void 0 === JD || JD.deleteKeyframes(FD, kD)
             },
-            setReplayPlaybackMark(OO) {
-              var yO;
-              null === (yO = nO()) || void 0 === yO || yO.setMark(OO)
+            setReplayPlaybackMark(DD) {
+              var JD;
+              null === (JD = xD()) || void 0 === JD || JD.setMark(DD)
             },
-            cropReplay(OO) {
-              var yO, EO;
+            cropReplay(DD) {
+              var JD, FD;
               let {
-                start: kO,
-                end: LO
-              } = OO;
-              return !(0, vE.b)() && (null !== (yO = null === (EO = nO()) || void 0 === EO ? void 0 : EO.crop(kO, LO)) && void 0 !== yO && yO)
+                start: kD,
+                end: sD
+              } = DD;
+              return !(0, ZF.d)() && (null !== (JD = null === (FD = xD()) || void 0 === FD ? void 0 : FD.crop(kD, sD)) && void 0 !== JD && JD)
             },
-            holdReplayForShaderPackFailure(OO) {
-              const yO = nO();
-              yO && (yO.holdForShaderPackFailure(), function(OO) {
-                Promise.resolve().then((() => EO(5341))).then((yO => {
+            holdReplayForShaderPackFailure(DD) {
+              const JD = xD();
+              JD && (JD.holdForShaderPackFailure(), function(DD) {
+                Promise.resolve().then((() => FD(5551))).then((JD => {
                   let {
-                    shaderPackPage: EO
-                  } = yO;
-                  EO.block(OO)
-                })).catch((OO => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", OO)
+                    shaderPackPage: FD
+                  } = JD;
+                  FD.block(DD)
+                })).catch((DD => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", DD)
                 }))
-              }(OO))
+              }(DD))
             },
             exportReplayVideo() {
-              DO()
+              GD()
             },
             toggleRecording() {
-              var yO;
-              null === (yO = OO.runtime()) || void 0 === yO || yO.recorder.toggleRecording()
+              var JD;
+              null === (JD = DD.runtime()) || void 0 === JD || JD.recorder.toggleRecording()
             },
             saveClip() {
-              var yO;
-              null === (yO = OO.runtime()) || void 0 === yO || yO.recorder.saveClip()
+              var JD;
+              null === (JD = DD.runtime()) || void 0 === JD || JD.recorder.saveClip()
             },
-            setRecorderPrefs(yO) {
-              var EO;
+            setRecorderPrefs(JD) {
+              var FD;
               let {
-                clipping: kO,
-                clipSeconds: LO
-              } = yO;
-              null === (EO = OO.runtime()) || void 0 === EO || EO.recorder.setPrefs(kO, LO)
+                clipping: kD,
+                clipSeconds: sD
+              } = JD;
+              null === (FD = DD.runtime()) || void 0 === FD || FD.recorder.setPrefs(kD, sD)
             },
-            setReplayViewerOpen(yO) {
-              var EO;
-              (0, Jy.g)(yO) && (null === (EO = OO.runtime()) || void 0 === EO || EO.recorder.viewerShown(yO))
+            setReplayViewerOpen(JD) {
+              var FD;
+              (0, ZJ.e)(JD) && (null === (FD = DD.runtime()) || void 0 === FD || FD.recorder.viewerShown(JD))
             },
-            recordFlyingMiddleText(yO) {
-              var EO;
+            recordFlyingMiddleText(JD) {
+              var FD;
               let {
-                content: kO,
-                jO: LO,
-                angle: zO,
-                sO: nO
-              } = yO;
-              null === (EO = OO.runtime()) || void 0 === EO || EO.recorder.recordFlyingText(JSON.stringify(kO), LO, zO, nO)
+                content: kD,
+                lk: sD,
+                angle: UD,
+                Ok: xD
+              } = JD;
+              null === (FD = DD.runtime()) || void 0 === FD || FD.recorder.recordFlyingText(JSON.stringify(kD), sD, UD, xD)
             },
-            dragReplayCamera(yO) {
-              var EO;
+            dragReplayCamera(JD) {
+              var FD;
               let {
-                dx: kO,
-                dy: LO
-              } = yO;
-              null === (EO = OO.freecam()) || void 0 === EO || EO.drag(kO, LO)
+                dx: kD,
+                dy: sD
+              } = JD;
+              null === (FD = DD.freecam()) || void 0 === FD || FD.drag(kD, sD)
             },
-            moveReplayFreecam(yO) {
-              var EO;
-              null === (EO = OO.freecam()) || void 0 === EO || EO.move(yO)
+            moveReplayFreecam(JD) {
+              var FD;
+              null === (FD = DD.freecam()) || void 0 === FD || FD.move(JD)
             },
-            holdReplayFreecamVertical(yO) {
-              var EO;
+            holdReplayFreecamVertical(JD) {
+              var FD;
               let {
-                action: kO,
-                held: LO
-              } = yO;
-              null === (EO = OO.freecam()) || void 0 === EO || EO.holdVertical(kO, LO)
+                action: kD,
+                held: sD
+              } = JD;
+              null === (FD = DD.freecam()) || void 0 === FD || FD.holdVertical(kD, sD)
             }
           },
-          RO = OO => {
-            var yO;
-            const EO = nO(),
-              kO = null !== (yO = null === EO || void 0 === EO ? void 0 : EO.view) && void 0 !== yO ? yO : null;
-            mE.has(OO) ? (OO => {
-              for (const yO of zO) yO(OO)
-            })(OO) : jE.has(OO) ? UO.replayAction(OO) : "replayPlayPause" === OO ? EO && kO && kO.state !== FO.sd.None && UO.setReplayPlaying(kO.state !== FO.sd.Playing) : "replayChangeCameraMode" === OO ? null === EO || void 0 === EO || EO.cycleCameraMode() : "replayExit" === OO ? !0 === (null === EO || void 0 === EO ? void 0 : EO.inPlayback) && (0, ry.p)((0, JE.f)()) : "replayExportVideo" === OO && DO()
+          LD = DD => {
+            var JD;
+            const FD = xD(),
+              kD = null !== (JD = null === FD || void 0 === FD ? void 0 : FD.view) && void 0 !== JD ? JD : null;
+            TF.has(DD) ? (DD => {
+              for (const JD of UD) JD(DD)
+            })(DD) : iF.has(DD) ? BD.replayAction(DD) : "replayPlayPause" === DD ? FD && kD && kD.state !== nD.md.None && BD.setReplayPlaying(kD.state !== nD.md.Playing) : "replayChangeCameraMode" === DD ? null === FD || void 0 === FD || FD.cycleCameraMode() : "replayExit" === DD ? !0 === (null === FD || void 0 === FD ? void 0 : FD.inPlayback) && (0, QJ.n)((0, VF.e)()) : "replayExportVideo" === DD && GD()
           };
-        let KO = !1;
+        let SD = !1;
         return {
-          states: gO,
-          events: wO,
-          commands: UO,
+          states: yD,
+          events: hD,
+          commands: BD,
           lookups: {
             replayCamera() {
-              var yO, EO, kO;
-              return !0 !== (null === (yO = nO()) || void 0 === yO ? void 0 : yO.isOpen) ? null : null !== (EO = null === (kO = OO.cameraView) || void 0 === kO ? void 0 : kO.call(OO)) && void 0 !== EO ? EO : null
+              var JD, FD, kD;
+              return !0 !== (null === (JD = xD()) || void 0 === JD ? void 0 : JD.isOpen) ? null : null !== (FD = null === (kD = DD.cameraView) || void 0 === kD ? void 0 : kD.call(DD)) && void 0 !== FD ? FD : null
             },
             leaveGameReloadsPage() {
-              var OO;
-              return !0 === (null === (OO = nO()) || void 0 === OO ? void 0 : OO.inPlayback)
+              var DD;
+              return !0 === (null === (DD = xD()) || void 0 === DD ? void 0 : DD.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var OO;
-              const EO = !0 === (null === (OO = nO()) || void 0 === OO ? void 0 : OO.inPlayback);
-              EO !== KO && (KO = EO, hO.l.Bh("connectedGameChanged")), yO.fire()
+              var DD;
+              const FD = !0 === (null === (DD = xD()) || void 0 === DD ? void 0 : DD.inPlayback);
+              FD !== SD && (SD = FD, jD.h.zj("connectedGameChanged")), JD.fire()
             },
-            recorderChanged: kO.fire,
-            keyDown: OO => {
-              var yO;
-              switch (OO) {
+            recorderChanged: kD.fire,
+            keyDown: DD => {
+              var JD;
+              switch (DD) {
                 case "recordGame":
-                  return void UO.toggleRecording();
+                  return void BD.toggleRecording();
                 case "recordClip":
-                  return void((0, Jy.c)() || UO.saveClip())
-              }(0, vE.b)() || ("replayViewerOpen" !== OO ? OO.startsWith("replay") && ((0, Jy.c)() || !0 === (null === (yO = nO()) || void 0 === yO ? void 0 : yO.inPlayback)) && RO(OO) : bO("toggle"))
+                  return void((0, ZJ.b)() || BD.saveClip())
+              }(0, ZF.d)() || ("replayViewerOpen" !== DD ? DD.startsWith("replay") && ((0, ZJ.b)() || !0 === (null === (JD = xD()) || void 0 === JD ? void 0 : JD.inPlayback)) && LD(DD) : rD("toggle"))
             }
           }
         }
       }({
-        runtime: LO.h,
+        runtime: sD.k,
         cameraView: () => {
-          var OO;
-          const yO = null === (OO = (0, nO.i)()) || void 0 === OO ? void 0 : OO.renderFrame;
-          if (!yO) return null;
-          const [EO, kO, LO] = yO.cameraPosition, [zO, dO, BO] = yO.cameraDirection;
+          var DD;
+          const JD = null === (DD = (0, xD.h)()) || void 0 === DD ? void 0 : DD.renderFrame;
+          if (!JD) return null;
+          const [FD, kD, sD] = JD.cameraPosition, [UD, dD, uD] = JD.cameraDirection;
           return {
-            position: [EO, kO, LO],
-            direction: [zO, dO, BO]
+            position: [FD, kD, sD],
+            direction: [UD, dD, uD]
           }
         },
         canvas: () => {
-          var OO, yO, EO;
-          return null !== (OO = null === (yO = (EO = (0, zO.O)()).canvas) || void 0 === yO ? void 0 : yO.call(EO)) && void 0 !== OO ? OO : null
+          var DD, JD, FD;
+          return null !== (DD = null === (JD = (FD = (0, UD.I)()).canvas) || void 0 === JD ? void 0 : JD.call(FD)) && void 0 !== DD ? DD : null
         },
-        freecam: LO.g
+        freecam: sD.h
       }),
-      cL = {
+      Is = {
         states: {
-          ...Ry,
-          ...Gy.k,
-          ...KL.states,
-          ...lE,
-          ...MO
+          ...LJ,
+          ...IJ.m,
+          ...qs.states,
+          ...YF,
+          ...AD
         },
         events: {
-          ...Ky,
-          ...JO,
-          ...Gy.e,
-          ...qO.b,
-          ...eE.h,
-          ...KL.events,
-          ...TE,
-          ...uO.g
+          ...SJ,
+          ...ZD,
+          ...IJ.g,
+          ...ND.b,
+          ...WF.h,
+          ...qs.events,
+          ...MF,
+          ...MD.f
         },
         commands: {
-          ...TO,
-          ...Fy,
-          ...mO,
-          ...Gy.c,
-          ...DE,
-          ...AE,
-          ...uO.e,
-          ...ey,
-          ...KL.commands,
-          ...aE,
-          ...Oy,
-          ...kk,
-          ...Zy
+          ...YD,
+          ...nJ,
+          ...bD,
+          ...IJ.c,
+          ...BF,
+          ...wF,
+          ...MD.e,
+          ...WJ,
+          ...qs.commands,
+          ...PF,
+          ...DJ,
+          ...sk,
+          ...cJ
         },
         queries: {
-          ...Gy.g,
-          ...RL
+          ...IJ.k,
+          ...ns
         },
         lookups: {
-          ...fy,
-          ...PO,
-          ...eE.j,
-          ...KL.lookups,
-          ...lO,
-          ...GE,
-          ...Ek,
-          ...yy
+          ...qJ,
+          ...lD,
+          ...WF.i,
+          ...qs.lookups,
+          ...ED,
+          ...cF,
+          ...kk,
+          ...JJ
         }
       };
 
-    function FL() {
-      (0, dO.d)(vO.k), (0, LO.k)(KL.feed), (0, qO.c)(), RE(), CE || (CE = !0, (0, vO.j)(YO.r, (OO => {
-        const yO = (0, aO.f)(YO.r, OO);
-        (0, aO.e)(yO) && hO.l.Bh("showShopFromServer", {
-          toggle: yO.AL,
-          eL: yO.eL
+    function cs() {
+      (0, dD.h)(CD.p), (0, sD.o)(qs.feed), (0, ND.f)(), SF(), lF || (lF = !0, (0, CD.l)(oD.p, (DD => {
+        const JD = (0, vD.d)(oD.p, DD);
+        (0, vD.b)(JD) && jD.h.zj("showShopFromServer", {
+          toggle: JD.pF,
+          zF: JD.zF
         }, !0)
-      })), (0, vO.j)(cO.vc.OverShopInfo, (OO => {
-        const yO = (0, aO.i)(OO);
-        (0, aO.e)(yO) && hO.l.Bh("overShopInfo", yO.info, !0)
-      })), (0, vO.j)(cO.vc.ShowShopTutorial, (() => {
-        hO.l.Bh("showShopTutorial", null, !0)
-      }))), IE || (IE = !0, (0, vO.g)((() => {
-        var OO;
-        (0, uE.resetLeaveEvents)(), null === (OO = YE) || void 0 === OO || OO(), YE = (0, vO.e)() ? (0, xE.onVisitSessionGameServerConnected)(vO.e) : null, (0, vO.e)() || hO.l.eD()
-      })), (0, vO.j)(cO.vc.SetCookie, (OO => {
-        const yO = (0, aO.i)(OO),
-          EO = (0, ry.e)().gameNameWithVariation;
-        (0, aO.e)(yO) && "string" === typeof yO.key && null !== EO && (0, qE.setCookie)(EO, yO.key, yO.value)
-      })), (0, vO.j)(cO.vc.LeaveValues, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ((0, aO.e)(yO) && "string" === typeof yO.leaveEventType) {
+      })), (0, CD.l)(fD.tc.OverShopInfo, (DD => {
+        const JD = (0, vD.e)(DD);
+        (0, vD.b)(JD) && jD.h.zj("overShopInfo", JD.info, !0)
+      })), (0, CD.l)(fD.tc.ShowShopTutorial, (() => {
+        jD.h.zj("showShopTutorial", null, !0)
+      }))), oF || (oF = !0, (0, CD.f)((() => {
+        var DD;
+        (0, NF.resetLeaveEvents)(), null === (DD = gF) || void 0 === DD || DD(), gF = (0, CD.c)() ? (0, RF.onVisitSessionGameServerConnected)(CD.c) : null, (0, CD.c)() || jD.h.iG()
+      })), (0, CD.l)(fD.tc.SetCookie, (DD => {
+        const JD = (0, vD.e)(DD),
+          FD = (0, QJ.d)().gameNameWithVariation;
+        (0, vD.b)(JD) && "string" === typeof JD.key && null !== FD && (0, aF.setCookie)(FD, JD.key, JD.value)
+      })), (0, CD.l)(fD.tc.LeaveValues, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ((0, vD.b)(JD) && "string" === typeof JD.leaveEventType) {
           const {
-            leaveEventType: OO,
-            category: EO,
-            subCategory: kO,
-            value: LO
-          } = yO;
-          (0, uE.updateLeaveValue)({
-            leaveEventType: OO,
-            category: EO,
-            subCategory: kO,
-            value: LO
+            leaveEventType: DD,
+            category: FD,
+            subCategory: kD,
+            value: sD
+          } = JD;
+          (0, NF.updateLeaveValue)({
+            leaveEventType: DD,
+            category: FD,
+            subCategory: kD,
+            value: sD
           })
         }
-      })), (0, vO.j)(cO.vc.CustomAnalyticsEvent, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ((0, aO.e)(yO) && "string" === typeof yO.cat1) {
+      })), (0, CD.l)(fD.tc.CustomAnalyticsEvent, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ((0, vD.b)(JD) && "string" === typeof JD.cat1) {
           const {
-            cat1: OO,
-            cat2: EO,
-            cat3: kO,
-            value: LO
-          } = yO;
-          (0, uE.logCustomAnalyticsEvent)({
-            cat1: OO,
-            cat2: EO,
-            cat3: kO,
-            value: LO
+            cat1: DD,
+            cat2: FD,
+            cat3: kD,
+            value: sD
+          } = JD;
+          (0, NF.logCustomAnalyticsEvent)({
+            cat1: DD,
+            cat2: FD,
+            cat3: kD,
+            value: sD
           })
         }
-      })), (0, vO.j)(cO.vc.ProgressionEvent, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ((0, aO.e)(yO)) {
+      })), (0, CD.l)(fD.tc.ProgressionEvent, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ((0, vD.b)(JD)) {
           const {
-            type: OO,
-            location1: EO,
-            location2: kO,
-            location3: LO,
-            score: zO
-          } = yO;
-          (0, uE.logProgressionEvent)({
-            type: OO,
-            location1: EO,
-            location2: kO,
-            location3: LO,
-            score: zO
+            type: DD,
+            location1: FD,
+            location2: kD,
+            location3: sD,
+            score: UD
+          } = JD;
+          (0, NF.logProgressionEvent)({
+            type: DD,
+            location1: FD,
+            location2: kD,
+            location3: sD,
+            score: UD
           })
         }
-      })), (0, vO.j)(cO.vc.ResourceEvent, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ((0, aO.e)(yO)) {
+      })), (0, CD.l)(fD.tc.ResourceEvent, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ((0, vD.b)(JD)) {
           const {
-            type: OO,
-            resourceType: EO,
-            amount: kO,
-            category: LO,
-            itemName: zO
-          } = yO;
-          (0, uE.logResourceEvent)({
-            type: OO,
-            resourceType: EO,
-            amount: kO,
-            category: LO,
-            itemName: zO
+            type: DD,
+            resourceType: FD,
+            amount: kD,
+            category: sD,
+            itemName: UD
+          } = JD;
+          (0, NF.logResourceEvent)({
+            type: DD,
+            resourceType: FD,
+            amount: kD,
+            category: sD,
+            itemName: UD
           })
         }
-      })), (0, vO.j)(cO.vc.LeaderboardResponse, (OO => {
-        const yO = (0, aO.i)(OO);
-        if ((0, aO.e)(yO)) {
+      })), (0, CD.l)(fD.tc.LeaderboardResponse, (DD => {
+        const JD = (0, vD.e)(DD);
+        if ((0, vD.b)(JD)) {
           const {
-            category: OO,
-            timeframe: EO,
-            seeTop: kO,
-            data: LO
-          } = yO;
-          hO.l.Bh("leaderboardResponse", {
-            category: OO,
-            timeframe: EO,
-            seeTop: kO,
-            data: LO
+            category: DD,
+            timeframe: FD,
+            seeTop: kD,
+            data: sD
+          } = JD;
+          jD.h.zj("leaderboardResponse", {
+            category: DD,
+            timeframe: FD,
+            seeTop: kD,
+            data: sD
           })
         }
-      })), (0, vO.j)(YO.A, (OO => {
-        const yO = (0, aO.f)(YO.A, OO);
-        "string" === typeof yO && (0, NE.d)(OO.conn, yO)
-      })), (0, vO.j)(YO.C, (OO => {
-        const yO = (0, aO.f)(YO.C, OO);
-        "string" === typeof yO && console.error(`[logErrorToConsole]: ${yO}`)
-      }))), WO(), (0, eE.d)(), Ay || (Ay = !0, (0, vO.j)(YO.h, (OO => {
-        const yO = (0, aO.f)(YO.h, OO);
-        void 0 !== yO && (0, Wy.w)(yO)
-      }))), nE(), Ny(), Ly || (Ly = !0, (0, zO.z)(zy)), kO.gameBridge.attach(cL), hL()
+      })), (0, CD.l)(oD.z, (DD => {
+        const JD = (0, vD.d)(oD.z, DD);
+        "string" === typeof JD && (0, HF.e)(DD.conn, JD)
+      })), (0, CD.l)(oD.D, (DD => {
+        const JD = (0, vD.d)(oD.D, DD);
+        "string" === typeof JD && console.error(`[logErrorToConsole]: ${JD}`)
+      }))), QD(), (0, WF.b)(), wJ || (wJ = !0, (0, CD.l)(oD.h, (DD => {
+        const JD = (0, vD.d)(oD.h, DD);
+        void 0 !== JD && (0, XJ.o)(JD)
+      }))), dF(), RJ(), sJ || (sJ = !0, (0, UD.t)(UJ)), kD.gameBridge.attach(Is), ys()
     }
   },
-  40632: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => nO,
-      f: () => dO
+  41371: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => xD,
+      g: () => dD
     });
-    var kO = EO(40638);
-    let LO = null,
-      zO = null;
+    var kD = FD(41378);
+    let sD = null,
+      UD = null;
 
-    function nO() {
-      return LO ??= EO.e(84).then((() => EO(44507))).catch((OO => {
-        throw LO = null, OO
-      })), LO
+    function xD() {
+      return sD ??= FD.e(87).then((() => FD(45808))).catch((DD => {
+        throw sD = null, DD
+      })), sD
     }
 
-    function dO() {
-      return zO ??= Promise.all([nO(), (0, kO.e)()]).then((OO => {
-        let [yO] = OO;
-        return yO
-      }), (OO => {
-        throw zO = null, OO
-      })), zO
+    function dD() {
+      return UD ??= Promise.all([xD(), (0, kD.f)()]).then((DD => {
+        let [JD] = DD;
+        return JD
+      }), (DD => {
+        throw UD = null, DD
+      })), UD
     }
   },
-  40500: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => LO
+  41221: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => sD
     });
-    const kO = {
-      wait: function(OO) {
-        return new Promise((yO => {
-          setTimeout(yO, OO)
+    const kD = {
+      wait: function(DD) {
+        return new Promise((JD => {
+          setTimeout(JD, DD)
         }))
       },
       stallMs: 2e4
     };
-    class LO {
-      constructor(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kO;
-        this.url = OO, this.options = yO, this.timing = EO, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = OO
+    class sD {
+      constructor(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kD;
+        this.url = DD, this.options = JD, this.timing = FD, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = DD
       }
       ready() {
         if (null === this.fetched) {
-          const OO = new AbortController;
-          this.fetchAbort = OO, this.fetched = this.fetchWithRetries(OO.signal).then((yO => (this.fetchAbort === OO && (this.fetchAbort = null), yO)))
+          const DD = new AbortController;
+          this.fetchAbort = DD, this.fetched = this.fetchWithRetries(DD.signal).then((JD => (this.fetchAbort === DD && (this.fetchAbort = null), JD)))
         }
         return this.fetched
       }
@@ -3041,67 +3047,67 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(OO) {
-        for (let yO = 0;; yO++) {
-          const EO = new URL(this.url);
-          if (yO > 0 && EO.searchParams.set("cache-bust", `${Date.now()}-${yO}`), await this.fetchWhole(EO, OO)) return this.scriptUrl = EO, !0;
-          if (yO >= 3 || OO.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** yO), OO.aborted) return !1
+      async fetchWithRetries(DD) {
+        for (let JD = 0;; JD++) {
+          const FD = new URL(this.url);
+          if (JD > 0 && FD.searchParams.set("cache-bust", `${Date.now()}-${JD}`), await this.fetchWhole(FD, DD)) return this.scriptUrl = FD, !0;
+          if (JD >= 3 || DD.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** JD), DD.aborted) return !1
         }
       }
-      async fetchWhole(OO, yO) {
-        const EO = new AbortController;
-        let kO;
-        const LO = () => {
-            clearTimeout(kO), kO = setTimeout((() => {
-              EO.abort()
+      async fetchWhole(DD, JD) {
+        const FD = new AbortController;
+        let kD;
+        const sD = () => {
+            clearTimeout(kD), kD = setTimeout((() => {
+              FD.abort()
             }), this.timing.stallMs)
           },
-          zO = () => {
-            EO.abort()
+          UD = () => {
+            FD.abort()
           };
-        yO.addEventListener("abort", zO, {
+        JD.addEventListener("abort", UD, {
           once: !0
-        }), LO();
+        }), sD();
         try {
-          var nO;
-          const yO = await fetch(OO, {
-            signal: EO.signal
+          var xD;
+          const JD = await fetch(DD, {
+            signal: FD.signal
           });
-          if (!yO.ok) return !1;
-          const kO = null === (nO = yO.body) || void 0 === nO ? void 0 : nO.getReader();
-          if (!kO) return !1;
+          if (!JD.ok) return !1;
+          const kD = null === (xD = JD.body) || void 0 === xD ? void 0 : xD.getReader();
+          if (!kD) return !1;
           for (;;) {
             const {
-              done: OO
-            } = await kO.read();
-            if (OO) return !0;
-            LO()
+              done: DD
+            } = await kD.read();
+            if (DD) return !0;
+            sD()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(kO), yO.removeEventListener("abort", zO)
+          clearTimeout(kD), JD.removeEventListener("abort", UD)
         }
       }
     }
   },
-  40645: (OO, yO, EO) => {
-    function kO(OO) {
-      let yO = zO[OO];
-      const EO = OO.split(" ");
-      if (EO.splice(EO.length - 2, 2), EO.length > 0) {
-        const OO = EO.join(" "),
-          kO = LO[OO];
-        kO && (yO = kO)
+  41385: (DD, JD, FD) => {
+    function kD(DD) {
+      let JD = UD[DD];
+      const FD = DD.split(" ");
+      if (FD.splice(FD.length - 2, 2), FD.length > 0) {
+        const DD = FD.join(" "),
+          kD = sD[DD];
+        kD && (JD = kD)
       }
-      return yO
+      return JD
     }
-    EO.d(yO, {
-      d: () => zO,
-      h: () => kO
+    FD.d(JD, {
+      e: () => UD,
+      h: () => kD
     });
-    const LO = {
+    const sD = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -3119,7 +3125,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      zO = {
+      UD = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -3127,11 +3133,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41987: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => kO
+  42765: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => kD
     });
-    const kO = {
+    const kD = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -3291,20 +3297,20 @@ export const modules = {
       }
     }
   },
-  38120: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => kO,
-      e: () => LO
+  38759: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => kD,
+      g: () => sD
     });
-    const kO = "bedwarsQuickBuy",
-      LO = ["damage", "protection", "generator"]
+    const kD = "bedwarsQuickBuy",
+      sD = ["damage", "protection", "generator"]
   },
-  7309: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => kO
+  7582: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => kD
     });
-    const kO = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const kD = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

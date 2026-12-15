@@ -1,23 +1,23 @@
-export const id = 86;
-export const ids = [86];
+export const id = 89;
+export const ids = [89];
 export const modules = {
-  41700: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      InGameUi: () => LO.c,
-      JoinWaitPrewarm: () => zO.b,
-      LobbyLeaderboard: () => nO.e,
-      loadCharacterCustomisationUI: () => kO.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => kO.loadCharacterPreview,
-      loadGameAheadOfCode: () => kO.loadGameAheadOfCode,
-      matchmakeAndPlay: () => kO.matchmakeAndPlay,
-      matchmakeForAhead: () => kO.matchmakeForAhead,
-      setUpGame: () => kO.setUpGame
+  42460: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      InGameUi: () => sD.c,
+      JoinWaitPrewarm: () => UD.b,
+      LobbyLeaderboard: () => xD.b,
+      loadCharacterCustomisationUI: () => kD.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => kD.loadCharacterPreview,
+      loadGameAheadOfCode: () => kD.loadGameAheadOfCode,
+      matchmakeAndPlay: () => kD.matchmakeAndPlay,
+      matchmakeForAhead: () => kD.matchmakeForAhead,
+      setUpGame: () => kD.setUpGame
     });
-    var kO = EO(41109),
-      LO = EO(41160),
-      zO = EO(41695),
-      nO = EO(41682)
+    var kD = FD(41832),
+      sD = FD(41894),
+      UD = FD(42456),
+      xD = FD(42441)
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

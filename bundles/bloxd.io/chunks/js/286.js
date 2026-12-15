@@ -1,312 +1,460 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  38462: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => wO,
-      f: () => gO,
-      g: () => DO,
-      j: () => nO,
-      m: () => dO,
-      o: () => zO,
-      r: () => bO,
-      s: () => VO,
-      w: () => tO,
-      y: () => BO,
-      C: () => hO
+  38704: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD
     });
-    const kO = 1179937895,
-      LO = 1313821514;
-    class zO extends Error {
-      constructor(OO) {
-        super(`GLB refused: it ${OO}`), this.reason = OO, this.name = "GlbRefused"
-      }
-    }
-    class nO extends Error {
-      constructor(OO) {
-        super(OO), this.name = "GlbError"
-      }
-    }
-    class dO extends nO {
-      constructor(OO, yO, EO) {
-        super(`fetching ${OO} failed: ${0===yO?EO:`${yO} ${EO}`}`), this.status = yO
-      }
-    }
+    var kD = FD(6745),
+      sD = FD(6733);
 
-    function BO(OO) {
-      return Reflect.get(OO, "scene")
-    }
-    const HO = 5130562,
-      QO = "is not a binary glTF 2.0 file";
-
-    function hO(OO) {
-      var yO;
-      const EO = OO instanceof Uint8Array ? OO : new Uint8Array(OO),
-        nO = function(OO) {
-          const yO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-          if (OO.byteLength < 20 || yO.getUint32(0, !0) !== kO || 2 !== yO.getUint32(4, !0)) return null;
-          const EO = Math.min(yO.getUint32(8, !0), OO.byteLength),
-            zO = yO.getUint32(12, !0);
-          if (yO.getUint32(16, !0) !== LO || 20 + zO > EO) return null;
-          let nO;
-          try {
-            nO = JSON.parse((new TextDecoder).decode(OO.subarray(20, 20 + zO)))
-          } catch {
-            return null
-          }
-          return "object" === typeof nO && null !== nO ? {
-            json: nO,
-            jsonEnd: 20 + zO,
-            length: EO
-          } : null
-        }(EO);
-      if (null === nO) throw new zO(QO);
-      const dO = nO.json,
-        {
-          jsonEnd: BO,
-          length: hO
-        } = nO,
-        VO = new DataView(EO.buffer, EO.byteOffset, EO.byteLength);
-      let tO = -1,
-        gO = 0;
-      for (let kO = BO; kO < hO;) {
-        if (kO + 8 > hO) throw new zO(QO);
-        const OO = VO.getUint32(kO, !0),
-          yO = VO.getUint32(kO + 4, !0);
-        if (kO + 8 + OO > hO || yO === LO || yO === HO && -1 !== tO) throw new zO(QO);
-        yO === HO && (tO = kO + 8, gO = OO), kO += 8 + OO
-      }
-      let wO = null;
-      const bO = null === (yO = dO.buffers) || void 0 === yO ? void 0 : yO[0];
-      if (-1 !== tO && bO && void 0 === bO.uri) {
-        if (!(bO.byteLength >= 0) || bO.byteLength > gO) throw new zO(QO);
-        wO = new Uint8Array(EO.buffer, EO.byteOffset + tO, bO.byteLength)
-      }
-      return {
-        json: dO,
-        bin: wO,
-        fileBytes: EO.byteLength
-      }
-    }
-
-    function VO(OO) {
-      const yO = OO.slice(OO.indexOf(",") + 1),
-        EO = Uint8Array.fromBase64;
-      if (EO) return EO(yO).buffer;
-      const kO = atob(yO),
-        LO = new Uint8Array(kO.length);
-      for (let zO = 0; zO < kO.length; zO++) LO[zO] = kO.charCodeAt(zO);
-      return LO.buffer
-    }
-    async function tO(OO) {
-      if (OO.startsWith("data:")) return VO(OO);
-      const yO = await fetch(OO);
-      if (!yO.ok) throw new dO(OO, yO.status, yO.statusText);
-      try {
-        return await yO.arrayBuffer()
-      } catch (EO) {
-        if (EO instanceof TypeError) throw new dO(OO, 0, `its download was cut off: ${EO.message}`);
-        throw EO
-      }
-    }
-    const gO = {
-        5120: "i8",
-        5121: "u8",
-        5122: "i16",
-        5123: "u16",
-        5125: "u32",
-        5126: "f32"
-      },
-      wO = {
-        5120: 1,
-        5121: 1,
-        5122: 2,
-        5123: 2,
-        5125: 4,
-        5126: 4
-      },
-      bO = {
-        SCALAR: 1,
-        VEC2: 2,
-        VEC3: 3,
-        VEC4: 4,
-        MAT2: 4,
-        MAT3: 9,
-        MAT4: 16
-      },
-      DO = [
-        ["POSITION", "position"],
-        ["NORMAL", "normal"],
-        ["TANGENT", "tangent"],
-        ["TEXCOORD_0", "uv"],
-        ["TEXCOORD_1", "uv2"],
-        ["TEXCOORD_2", "uv3"],
-        ["TEXCOORD_3", "uv4"],
-        ["TEXCOORD_4", "uv5"],
-        ["TEXCOORD_5", "uv6"],
-        ["COLOR_0", "color"]
-      ]
-  },
-  38447: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      packDisplayName: () => wO,
-      packModelMessage: () => bO,
-      packModelSummary: () => UO,
-      refusedPackModels: () => DO
-    });
-    var kO = EO(38456),
-      LO = EO(38462);
-    const zO = "DRACO",
-      nO = 0,
-      dO = 1,
-      BO = 0,
-      HO = 1,
-      QO = 32768;
-
-    function hO(OO) {
-      const yO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
-      let EO = 0;
-      const kO = () => {
-          if (EO >= OO.byteLength) throw new RangeError("past the stream");
-          return OO[EO++]
-        },
-        LO = () => {
-          if (EO + 4 > OO.byteLength) throw new RangeError("past the stream");
-          const kO = yO.getUint32(EO, !0);
-          return EO += 4, kO
-        },
-        hO = () => {
-          let OO = 0;
-          for (let yO = 0; yO < 35; yO += 7) {
-            const EO = kO();
-            if (OO += (127 & EO) * 2 ** yO, 0 === (128 & EO)) return OO
-          }
-          throw new RangeError("varint too long")
-        };
-      try {
-        for (let OO = 0; OO < zO.length; OO++)
-          if (kO() !== zO.charCodeAt(OO)) return null;
-        const yO = kO(),
-          VO = kO(),
-          tO = kO(),
-          gO = kO(),
-          wO = kO() | kO() << 8;
-        if (2 !== yO) return null;
-        0 !== (wO & QO) && function(OO, yO, EO) {
-          const kO = () => {
-              yO(EO())
-            },
-            LO = () => {
-              let EO = 1,
-                LO = !0;
-              for (; EO > 0;) {
-                EO--, LO || kO(), LO = !1;
-                const zO = OO();
-                for (let EO = 0; EO < zO; EO++) kO(), yO(OO());
-                EO += OO()
-              }
-            },
-            zO = OO();
-          for (let nO = 0; nO < zO; nO++) OO(), LO();
-          LO()
-        }(hO, (yO => {
-          if (EO + yO > OO.byteLength) throw new RangeError("past the stream");
-          EO += yO
-        }), kO);
-        const bO = VO < 2 ? LO : hO;
-        if (tO === nO) return {
-          faces: 0,
-          vertices: LO(),
-          minor: VO
-        };
-        if (tO !== dO) return null;
-        if (gO === BO) {
-          return {
-            faces: bO(),
-            vertices: bO(),
-            minor: VO
-          }
-        }
-        if (gO !== HO) return null;
-        kO(), VO < 2 && hO();
-        const DO = hO();
-        return {
-          faces: hO(),
-          vertices: DO,
-          minor: VO
-        }
-      } catch {
-        return null
-      }
-    }
-
-    function VO(OO, yO, EO) {
-      var kO, LO;
-      if (null === (kO = null === (LO = OO.extensionsUsed) || void 0 === LO ? void 0 : LO.includes("KHR_draco_mesh_compression")) || void 0 === kO || !kO) return null;
-      for (const wO of null !== (zO = OO.meshes) && void 0 !== zO ? zO : []) {
-        var zO;
-        for (const kO of wO.primitives) {
-          var nO, dO, BO, HO, QO, VO;
-          const LO = null === (nO = kO.extensions) || void 0 === nO ? void 0 : nO.KHR_draco_mesh_compression;
-          if ("object" !== typeof LO || null === LO) continue;
-          const zO = null === (dO = OO.bufferViews) || void 0 === dO ? void 0 : dO[LO.bufferView];
-          if (null === yO || void 0 === zO) return tO;
-          const wO = null !== (BO = zO.byteOffset) && void 0 !== BO ? BO : 0,
-            bO = hO(yO.subarray(wO, wO + zO.byteLength));
-          if (null === bO && !EO) continue;
-          const DO = null !== (HO = OO.accessors) && void 0 !== HO ? HO : [],
-            UO = null === (QO = DO[kO.attributes.POSITION]) || void 0 === QO ? void 0 : QO.count,
-            RO = void 0 === kO.indices ? 0 : null === (VO = DO[kO.indices]) || void 0 === VO ? void 0 : VO.count;
-          if (null === bO || void 0 === UO || void 0 === RO || 3 * bO.faces !== RO || bO.vertices > UO) return tO;
-          if (EO && bO.minor < 2) return gO
-        }
-      }
-      return null
-    }
-    const tO = "has a Draco stream whose counts don't match its accessors",
-      gO = "has a Draco stream too old to decode: export it again";
-
-    function wO(OO) {
-      var yO;
-      return null !== (yO = OO.name) && void 0 !== yO ? yO : OO.fromFolderName || OO.id
-    }
-
-    function bO(OO, yO, EO) {
-      return `Texture pack "${OO}": model "${yO}" was not loaded because it ${EO}. The default model is used instead.`
-    }
-
-    function DO(OO, yO, EO) {
+    function UD(DD) {
       let {
-        strictDraco: zO = !1
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const nO = {};
-      for (const [dO, BO] of Object.entries(yO)) {
-        let yO;
-        if (BO.startsWith("data:")) try {
-          const OO = new Uint8Array((0, LO.s)(BO));
-          if (yO = (0, kO.e)(OO), null === yO) {
-            const {
-              json: EO,
-              bin: kO
-            } = (0, LO.C)(OO);
-            yO = VO(EO, kO, zO)
-          }
-        } catch {
-          yO = "is not a binary glTF 2.0 file"
-        } else yO = "loads data from outside the file";
-        yO && (nO[dO] = yO, EO && console.warn(bO(OO, dO, yO)))
-      }
-      return nO
+        children: JD,
+        showing: FD,
+        globallyUniqueKey: UD,
+        alwaysMountChildren: xD = !1,
+        doGameplayStartStopOnShow: dD = !0,
+        keepsMovement: uD = !1
+      } = DD;
+      return (0, sD.b)(!0, FD, UD, uD), (0, kD.b)(dD, FD), FD || xD ? JD : null
+    }
+  },
+  39071: (DD, JD, FD) => {
+    FD.d(JD, {
+      C: () => fD,
+      F: () => tD,
+      G: () => cD,
+      d: () => BD,
+      e: () => GD,
+      f: () => hD,
+      h: () => rD,
+      k: () => uD,
+      n: () => pD,
+      q: () => zD,
+      t: () => jD,
+      x: () => LD,
+      z: () => SD
+    });
+    var kD = FD(66),
+      sD = FD(4812),
+      UD = FD(4261),
+      xD = FD(22),
+      dD = FD(6432);
+    const uD = 8,
+      pD = "InGameHeaderContainer",
+      zD = "TopRightElements",
+      jD = "TopRightAlerts";
+
+    function tD(DD) {
+      const [JD] = (0, sD.b)(), [FD, UD] = (0, kD.useState)(!1);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const JD = document.querySelector(`.${pD}`),
+          FD = document.querySelector(`.${zD}`),
+          kD = () => {
+            const kD = DD.getBoundingClientRect(),
+              sD = JD ? JD.getBoundingClientRect().right : 0,
+              xD = FD ? FD.getBoundingClientRect().left : window.innerWidth,
+              dD = kD.left < sD + uD,
+              pD = kD.right > xD - uD;
+            UD(dD || pD)
+          };
+        kD();
+        const sD = new ResizeObserver(kD);
+        return sD.observe(DD), JD && sD.observe(JD), FD && sD.observe(FD), () => {
+          sD.disconnect()
+        }
+      }), [DD, JD]), FD
+    }
+    const eD = `.InGameUi .${pD}`,
+      yD = [eD, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      hD = `.InGameUi .${zD}`,
+      rD = `${hD} .${dD.d}`,
+      GD = "cornerPushed",
+      BD = 1e3;
+
+    function LD(DD, JD, FD) {
+      for (const kD of FD) JD.includes(kD) || DD.observe(kD);
+      for (const kD of JD) FD.includes(kD) || DD.unobserve(kD);
+      return FD
     }
 
-    function UO(OO, yO) {
-      const EO = Object.keys(yO);
-      if (0 === EO.length) return null;
-      if (1 === EO.length) return bO(OO, EO[0], yO[EO[0]]);
-      const kO = EO.map((OO => `"${OO}" ${yO[OO]}`)).join("; ");
-      return `Texture pack "${OO}": ${EO.length} models were not loaded (${kO}). The default models are used instead.`
+    function SD(DD, JD) {
+      return nD(DD).some((DD => qD(DD, JD)))
+    }
+
+    function fD(DD, JD) {
+      return nD(DD).some((DD => {
+        var FD;
+        return DD.getBoundingClientRect().bottom > JD.top && 0 !== (null === (FD = DD.closest(`.${dD.i}-exit`)) || void 0 === FD ? void 0 : FD.getBoundingClientRect().height) && qD(DD, JD)
+      }))
+    }
+
+    function nD(DD) {
+      return Array.from(DD.querySelectorAll(`:scope > .${dD.i} .NotificationToast`))
+    }
+
+    function qD(DD, JD) {
+      const FD = DD.getBoundingClientRect(),
+        kD = new DOMMatrixReadOnly(getComputedStyle(DD).transform).m41;
+      return FD.width > 0 && JD.left < FD.right - kD + uD && JD.right > FD.left - kD - uD
+    }
+    const ID = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function cD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD,
+        FD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        sD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dD, pD] = (0, kD.useState)(ID), zD = (0, kD.useRef)(null);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const kD = new ResizeObserver((() => {
+          nD()
+        }));
+        kD.observe(DD), JD && JD !== DD && kD.observe(JD);
+        let dD = [],
+          tD = null;
+
+        function GD(DD, JD, FD) {
+          pD((kD => kD.top === DD && kD.bottom === JD && kD.belowToasts === FD ? kD : {
+            top: DD,
+            bottom: JD,
+            belowToasts: FD
+          }))
+        }
+
+        function fD(DD) {
+          var FD, kD;
+          const sD = null !== (FD = null === JD || void 0 === JD || null === (kD = JD.offsetParent) || void 0 === kD ? void 0 : kD.getBoundingClientRect().top) && void 0 !== FD ? FD : 0;
+          return Math.ceil(DD + uD / 2) - Math.round(sD)
+        }
+
+        function nD() {
+          var JD;
+          const UD = DD.getBoundingClientRect(),
+            xD = Math.ceil(UD.bottom),
+            pD = function() {
+              var DD, JD;
+              const FD = yD.map((DD => document.querySelector(DD))).filter((DD => null !== DD));
+              tD = sD ? document.querySelector(rD) : null;
+              const UD = null === (DD = tD) || void 0 === DD ? void 0 : DD.closest(hD),
+                xD = null === (JD = tD) || void 0 === JD ? void 0 : JD.closest(`.${jD}`);
+              return dD = LD(kD, dD, tD && UD && xD ? [...FD, tD, UD, xD] : FD), FD
+            }(),
+            zD = function(DD) {
+              if (!tD) return null;
+              const JD = tD.getBoundingClientRect();
+              return JD.height <= 0 ? null : SD(tD, DD) ? fD(JD.bottom) : null
+            }(UD),
+            BD = pD.filter((DD => {
+              const JD = DD.getBoundingClientRect();
+              return JD.width > 0 && JD.height > 0 && UD.left < JD.right + uD && UD.right > JD.left - uD
+            }));
+          if (0 === BD.length && !FD) return void GD(null, xD, zD);
+          const nD = pD.find((DD => DD.matches(eD)));
+          GD(fD(Math.max(null !== (JD = null === nD || void 0 === nD ? void 0 : nD.getBoundingClientRect().bottom) && void 0 !== JD ? JD : 0, ...BD.map((DD => DD.getBoundingClientRect().bottom)))), xD, zD)
+        }
+        zD.current = nD;
+        const qD = setInterval(nD, BD);
+        nD(), window.addEventListener("resize", nD);
+        const ID = (0, xD.j)(UD.e, nD);
+        return () => {
+          zD.current = null, kD.disconnect(), clearInterval(qD), window.removeEventListener("resize", nD), ID()
+        }
+      }), [DD, JD, FD, sD]), (0, kD.useLayoutEffect)((() => {
+        var DD;
+        null === (DD = zD.current) || void 0 === DD || DD.call(zD)
+      }), [dD.top, dD.belowToasts]), dD
+    }
+  },
+  66672: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => UD
+    });
+    var kD = FD(66),
+      sD = FD(1349);
+    const UD = (0, kD.memo)((function(DD) {
+      let {
+        controller: JD
+      } = DD;
+      return (0, sD.jsxs)("div", {
+        className: "DamageFeedback",
+        ref: JD.bindElement,
+        children: [(0, sD.jsx)("div", {
+          className: "DamageFeedbackLow",
+          children: (0, sD.jsx)("div", {
+            className: "DamageFeedbackShade"
+          })
+        }), (0, sD.jsx)("div", {
+          className: "DamageFeedbackArcs"
+        })]
+      })
+    }))
+  },
+  66664: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => pD
+    });
+    var kD = FD(4161),
+      sD = FD(22);
+    const UD = "DamageFeedbackArcsShown",
+      xD = "DamageFeedbackLowShown",
+      dD = .45,
+      uD = .2;
+    class pD {
+      constructor(DD, JD) {
+        let {
+          arcs: FD = !0,
+          edgeGlow: kD = !0,
+          lowHealthShade: UD = !0,
+          enabled: xD = !0
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.api = DD, this.localPlayerId = JD, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.maxHealth = null, this.qs = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = DD => {
+          var JD, FD;
+          this.clearHits(), this.root = DD, this.lowLayer = null !== (JD = null === DD || void 0 === DD ? void 0 : DD.querySelector(".DamageFeedbackLow")) && void 0 !== JD ? JD : null, this.arcLayer = null !== (FD = null === DD || void 0 === DD ? void 0 : DD.querySelector(".DamageFeedbackArcs")) && void 0 !== FD ? FD : null, this.showRoot(), this.drawLow()
+        }, this.parts = {
+          arcs: FD,
+          edgeGlow: kD,
+          lowHealthShade: UD
+        }, this.enabled = xD, this.token = sD.h.subscribe("damagedByOtherPlayer", (DD => {
+          let {
+            direction: JD,
+            Ls: FD
+          } = DD;
+          this.onHurt(JD, FD)
+        })), this.syncHealth(), this.showBodyClasses()
+      }
+      pI(DD) {
+        DD !== this.enabled && (this.enabled = DD, this.showBodyClasses(), DD || this.clearHits(), this.showRoot())
+      }
+      frame(DD) {
+        this.syncHealth(), this.cameraHeading = DD;
+        for (const JD of this.arcs) this.drawArcAngle(JD)
+      }
+      dispose() {
+        sD.h.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(UD, xD)
+      }
+      showBodyClasses() {
+        document.body.classList.toggle(UD, this.enabled && this.parts.arcs), document.body.classList.toggle(xD, this.enabled && this.parts.lowHealthShade)
+      }
+      showRoot() {
+        this.root && (this.root.style.display = this.enabled ? "" : "none")
+      }
+      syncHealth() {
+        var DD;
+        const JD = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          FD = null !== (DD = null === JD || void 0 === JD ? void 0 : JD.watchingId) && void 0 !== DD ? DD : null;
+        FD !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.clearHits()), this.readWatching = FD);
+        const sD = (0, kD.f)(JD, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          UD = (0, kD.f)(JD, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          xD = (0, kD.f)(JD, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(sD, this.readHealth) && Object.is(UD, this.readShield) && Object.is(xD, this.readMaxHealth)) return;
+        if (this.readHealth = sD, this.readShield = UD, this.readMaxHealth = xD, null === sD || void 0 === sD || !xD) return this.lastHealthPool = null, this.maxHealth = null, this.qs = 1, this.dead = !1, void this.drawLow();
+        const dD = sD + (null !== UD && void 0 !== UD ? UD : 0);
+        if (null !== this.lastHealthPool && dD < this.lastHealthPool) {
+          const DD = performance.now(),
+            JD = (this.lastHealthPool - dD) / xD;
+          this.lastDrop = DD - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + JD,
+            at: this.lastDrop.at
+          } : {
+            frac: JD,
+            at: DD
+          }
+        }
+        this.dead = sD <= 0, this.dead && this.clearHits(), this.lastHealthPool = dD, this.maxHealth = xD, this.qs = sD > 0 ? sD / xD : 1, this.drawLow()
+      }
+      onHurt(DD, JD) {
+        if (this.syncHealth(), this.dead || !this.enabled) return;
+        const FD = Math.min(1, this.takeDamageFrac(JD) / .3);
+        null !== DD && this.parts.arcs && this.showArc(DD, FD), this.parts.edgeGlow && this.flashEdge(null === DD ? null : DD - this.cameraHeading, .4 + .6 * FD)
+      }
+      takeDamageFrac(DD) {
+        if (void 0 !== DD && this.maxHealth) return DD / this.maxHealth;
+        if (performance.now() - this.lastDrop.at >= 300) return .12;
+        const {
+          frac: JD
+        } = this.lastDrop;
+        return this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, JD
+      }
+      drawLow() {
+        if (!this.lowLayer || !this.parts.lowHealthShade) return;
+        const DD = jD((dD - this.qs) / .25),
+          JD = jD((uD - this.qs) / .15000000000000002),
+          FD = this.qs < dD;
+        this.lowLayer.classList.toggle("Active", FD), this.lowLayer.classList.toggle("Critical", this.qs < uD), this.lowLayer.style.opacity = String(FD ? .55 + .3 * DD + .15 * JD : 0)
+      }
+      showArc(DD, JD) {
+        var FD, kD;
+        if (!this.arcLayer) return;
+        let sD = this.arcs.find((JD => zD(JD.direction, DD) < .6));
+        if (!sD) {
+          const JD = document.createElement("div");
+          JD.className = "DamageFeedbackArc", JD.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(JD), sD = {
+            element: JD,
+            direction: DD,
+            drawnAngle: null,
+            fade: null,
+            pop: null
+          }, this.arcs.push(sD)
+        }
+        sD.direction = DD, this.drawArcAngle(sD);
+        const UD = sD.fade ? Number(getComputedStyle(sD.element).opacity) : 0;
+        null === (FD = sD.fade) || void 0 === FD || FD.cancel(), null === (kD = sD.pop) || void 0 === kD || kD.cancel(), sD.element.style.opacity = "1";
+        const xD = sD.element.animate([{
+          opacity: UD
+        }, {
+          opacity: 1
+        }], 144);
+        sD.fade = xD, sD.pop = sD.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * JD
+        }, {
+          scale: 1
+        }], {
+          duration: 160,
+          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
+        });
+        const dD = sD;
+        xD.onfinish = () => {
+          if (dD.fade !== xD) return;
+          const DD = dD.element.animate([{
+            opacity: 1
+          }, {
+            opacity: 0
+          }], {
+            delay: 936,
+            duration: 864,
+            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
+            fill: "forwards"
+          });
+          DD.startTime = xD.startTime, dD.fade = DD, DD.onfinish = () => {
+            dD.fade === DD && (dD.element.remove(), tD(this.arcs, dD))
+          }
+        }
+      }
+      drawArcAngle(DD) {
+        const JD = DD.direction - this.cameraHeading;
+        (null === DD.drawnAngle || Math.abs(JD - DD.drawnAngle) > .005) && (DD.drawnAngle = JD, DD.element.style.rotate = `${JD}rad`)
+      }
+      flashEdge(DD, JD) {
+        var FD, kD, sD;
+        if (!this.root) return;
+        let UD = this.flashes.find((JD => null === JD.angle || null === DD ? JD.angle === DD : zD(JD.angle, DD) < .5));
+        if (!UD) {
+          const JD = document.createElement("div");
+          JD.className = "DamageFeedbackFlash";
+          const FD = JD.appendChild(document.createElement("div"));
+          FD.className = "DamageFeedbackFlashGlow", this.root.insertBefore(JD, this.arcLayer), UD = {
+            element: JD,
+            glow: FD,
+            angle: DD,
+            level: 0,
+            animation: null
+          }, this.flashes.push(UD)
+        }
+        const xD = null === (FD = UD.animation) || void 0 === FD || null === (kD = FD.effect) || void 0 === kD ? void 0 : kD.getComputedTiming().progress,
+          dD = null === xD || void 0 === xD ? 0 : UD.level * (1 - xD);
+        UD.level = Math.min(1, Math.max(JD, dD + .6 * JD)), UD.angle = DD;
+        const {
+          x: uD,
+          y: pD,
+          rx: jD,
+          ry: eD
+        } = function(DD, JD) {
+          const FD = window.innerWidth,
+            kD = window.innerHeight;
+          if (null === DD) return {
+            x: FD / 2,
+            y: kD / 2,
+            rx: 0,
+            ry: 0
+          };
+          const sD = Math.sin(DD),
+            UD = -Math.cos(DD),
+            xD = FD / 2 / Math.max(1e-6, Math.abs(sD)),
+            dD = kD / 2 / Math.max(1e-6, Math.abs(UD)),
+            uD = Math.min(xD, dD),
+            pD = Math.round(FD / 2 + sD * uD),
+            zD = Math.round(kD / 2 + UD * uD),
+            jD = kD / 100 * (.85 + .25 * JD),
+            tD = xD <= dD,
+            eD = Math.round((tD ? 30 : 74) * jD),
+            yD = Math.round((tD ? 58 : 26) * jD);
+          return {
+            x: pD,
+            y: zD,
+            rx: eD,
+            ry: yD
+          }
+        }(DD, UD.level), {
+          style: yD
+        } = UD.glow;
+        UD.glow.classList.toggle("Everywhere", null === DD), yD.setProperty("--glowX", `${uD}px`), yD.setProperty("--glowY", `${pD}px`), yD.setProperty("--glowRx", `${jD}px`), yD.setProperty("--glowRy", `${eD}px`), UD.element.style.transformOrigin = `${uD}px ${pD}px`, null === (sD = UD.animation) || void 0 === sD || sD.cancel();
+        const hD = UD.element.animate([{
+          opacity: 0,
+          scale: .82,
+          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
+        }, {
+          opacity: UD.level,
+          scale: 1,
+          offset: .12,
+          easing: "linear"
+        }, {
+          opacity: .8 * UD.level,
+          offset: .38,
+          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
+        }, {
+          opacity: 0,
+          scale: .92
+        }], {
+          duration: 520 + 180 * UD.level
+        });
+        UD.animation = hD;
+        const rD = UD;
+        hD.onfinish = () => {
+          rD.animation === hD && (rD.element.remove(), tD(this.flashes, rD))
+        }
+      }
+      clearHits() {
+        for (const kD of this.arcs) {
+          var DD, JD;
+          null === (DD = kD.fade) || void 0 === DD || DD.cancel(), kD.fade = null, null === (JD = kD.pop) || void 0 === JD || JD.cancel(), kD.element.remove()
+        }
+        this.arcs.length = 0;
+        for (const kD of this.flashes) {
+          var FD;
+          null === (FD = kD.animation) || void 0 === FD || FD.cancel(), kD.element.remove()
+        }
+        this.flashes.length = 0
+      }
+    }
+
+    function zD(DD, JD) {
+      return Math.abs(Math.atan2(Math.sin(DD - JD), Math.cos(DD - JD)))
+    }
+
+    function jD(DD) {
+      return Math.max(0, Math.min(1, DD))
+    }
+
+    function tD(DD, JD) {
+      const FD = DD.indexOf(JD); - 1 !== FD && DD.splice(FD, 1)
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

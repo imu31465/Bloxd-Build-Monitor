@@ -1,891 +1,503 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  7146: (OO, yO, EO) => {
-    EO.d(yO, {
-      d: () => dO,
-      e: () => BO,
-      g: () => VO,
-      j: () => nO,
-      l: () => tO,
-      n: () => gO
+  7353: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => hF,
+      e: () => DF,
+      i: () => wJ,
+      l: () => mJ,
+      n: () => yF,
+      p: () => eF,
+      t: () => RJ
     });
-    var kO = EO(1611),
-      LO = EO(7154);
-    const zO = "skyblock_hub";
-
-    function nO() {
-      var OO;
-      const yO = (0, kO.e)();
-      return yO.gameNameWithVariation !== zO || null === yO.websocketUrl ? null : `${yO.websocketUrl} ${null!==(OO=yO.lobbyName)&&void 0!==OO?OO:""}`
-    }
-    const dO = new Map([
-        ["richest", "rich"],
-        ["skill_level_v2_foraging", "forag"],
-        ["skill_level_v2_combat", "combat"],
-        ["skill_level_v2_mining", "mining"],
-        ["skill_level_v2_farming", "farm"],
-        ["skill_level_v2_fishing", "fish"]
-      ]),
-      BO = "other",
-      HO = new Map;
-    let QO = null,
-      hO = new Map;
-
-    function VO() {
-      HO.clear(), QO = null
-    }
-
-    function tO(OO, yO, EO, kO) {
-      var zO, VO;
-      const tO = nO();
-      if (null === tO) return;
-      tO !== QO && (HO.clear(), QO = tO);
-      const gO = (0, LO.n)(OO, {}),
-        wO = "string" === typeof gO.opts ? gO.opts : null,
-        bO = "string" === typeof gO.top ? gO.top : null,
-        DO = JSON.stringify(null !== (zO = gO.around) && void 0 !== zO ? zO : null),
-        UO = function(OO) {
-          var yO;
-          const EO = null === (yO = (0, LO.n)(OO, null)) || void 0 === yO ? void 0 : yO.leaderboard;
-          return "string" === typeof EO ? EO : ""
-        }(wO),
-        RO = null !== (VO = dO.get(UO)) && void 0 !== VO ? VO : BO;
-      let KO = hO.get(RO);
-      void 0 === KO && (KO = {
-        rasters: 0,
-        first: 0,
-        same: 0,
-        top: 0,
-        around: 0,
-        opts: 0,
-        pixels: 0,
-        ms: 0
-      }, hO.set(RO, KO)), KO.rasters++, KO.pixels += yO * EO, KO.ms += kO;
-      const cO = HO.get(UO);
-      void 0 === cO ? KO.first++ : cO.text === OO ? KO.same++ : cO.top !== bO ? KO.top++ : cO.around !== DO ? KO.around++ : KO.opts++, HO.set(UO, {
-        text: OO,
-        top: bO,
-        around: DO
-      })
-    }
-
-    function gO() {
-      const OO = hO;
-      return hO = new Map, OO
-    }
-  },
-  7154: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => wO,
-      i: () => gO,
-      m: () => VO,
-      n: () => QO,
-      q: () => hO
-    });
-    var kO = EO(3784),
-      LO = EO(404);
-    const zO = 1024,
-      nO = 1536,
-      dO = 2 * kO.j + 1,
-      BO = new Intl.NumberFormat("en", {
-        maximumSignificantDigits: 15
-      }),
-      HO = 1.5;
-
-    function QO(OO, yO, EO) {
-      if ("string" !== typeof OO) return yO;
+    var kD = FD(3289);
+    const sD = Function.prototype.toString,
+      UD = RegExp.prototype.exec,
+      xD = Reflect.apply,
+      dD = Function.prototype.call,
+      uD = Function.prototype.apply,
+      pD = Function.prototype.bind,
+      zD = Object.defineProperty,
+      jD = Uint8Array;
+    let tD, eD;
+    try {
+      tD = globalThis.crypto, eD = void 0 === tD || null === tD ? void 0 : tD.getRandomValues
+    } catch {}
+    const yD = "bloxdBindApply";
+    let hD;
+    try {
+      const DD = dD;
+      zD(DD, yD, {
+        __proto__: null,
+        value: pD,
+        configurable: !0
+      });
       try {
-        const EO = JSON.parse(OO);
-        return EO && "object" === typeof EO ? EO : yO
-      } catch (kO) {
-        return void 0 !== EO && console.error(`Couldn't parse ${EO}`, kO), yO
+        hD = DD[yD](uD)
+      } finally {
+        delete DD[yD]
       }
-    }
+    } catch {}
+    const rD = 16,
+      GD = 256,
+      BD = 0,
+      LD = 1,
+      SD = 2,
+      fD = 3;
+    let nD, qD = BD,
+      ID = xD,
+      cD = 0;
 
-    function hO(OO) {
-      return QO(OO, null, "a leaderboard's rows")
+    function CD(DD, JD) {
+      return DD === `function ${JD}() { [native code] }` || DD === `function ${JD}() {\n    [native code]\n}`
     }
+    const ZD = 0,
+      VD = 1,
+      bD = 2;
+    let TD = ZD;
 
-    function VO(OO, yO) {
-      var EO, kO;
-      return null !== yO && void 0 !== yO ? yO : {
-        status: null !== (EO = OO.status) && void 0 !== EO ? EO : "loading",
-        entries: null !== (kO = OO.entries) && void 0 !== kO ? kO : []
-      }
-    }
-
-    function tO(OO, yO) {
-      return "number" === typeof OO && Number.isFinite(OO) && OO > 0 ? OO : yO
-    }
-
-    function gO(OO, yO) {
-      const EO = tO(OO.size, 1);
-      let kO = tO(OO.width, tO(2.5 * EO, 2.5)),
-        LO = tO(OO.height, tO(3.75 * EO, 3.75));
-      Number.isFinite(zO * LO / kO) && Number.isFinite(nO * kO / LO) || (kO = 2.5, LO = 3.75);
-      const dO = LO / kO,
-        BO = Math.max(1, Math.min(zO, yO / dO));
-      return {
-        width: kO,
-        height: LO,
-        layoutWidth: Math.max(zO, nO / dO),
-        layoutHeight: Math.max(nO, zO * dO),
-        pixelWidth: Math.round(BO),
-        pixelHeight: Math.round(Math.max(1, Math.min(yO, BO * dO)))
-      }
-    }
-
-    function wO(OO, yO, EO, nO, QO, hO) {
-      OO.setTransform(1, 0, 0, 1, 0, 0), OO.fillStyle = LO.v.defaultNameTagBackground, OO.fillRect(0, 0, yO, EO), OO.scale(yO / nO.layoutWidth, EO / nO.layoutHeight), OO.translate((nO.layoutWidth - zO) / 2, 0),
-        function(OO, yO, EO, zO) {
-          var nO, QO, hO, VO;
-          const {
-            top: tO,
-            around: gO,
-            showPlayerText: wO,
-            localPlayerDbId: UO
-          } = EO, {
-            whiteUiText: RO,
-            grayUiText: KO,
-            yellowUiText: cO
-          } = LO.v;
-          OO.textBaseline = "middle";
-          const FO = function(yO, EO, kO, LO, zO, nO) {
-              let dO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              OO.font = `bold ${LO}px 'Jetbrains Mono', monospace`, OO.fillStyle = zO, OO.textAlign = dO;
-              let BO = yO.replace(/[\r\n\t]/g, " ");
-              if (OO.measureText(BO).width > nO) {
-                for (; BO.length > 0 && OO.measureText(`${BO}\u2026`).width > nO;) BO = BO.slice(0, -1);
-                BO += "\u2026"
-              }
-              OO.fillText(BO, EO, kO)
-            },
-            fO = yO => {
-              OO.fillStyle = RO, OO.globalAlpha = .15, OO.fillRect(24, yO, 976, 2), OO.globalAlpha = 1
-            },
-            GO = null === UO ? null : (0, LO.$b)(UO),
-            ZO = OO => null !== GO && OO.playerHash === GO,
-            vO = bO(tO.entries, kO.l),
-            JO = "ready" === tO.status && vO.length > 0,
-            pO = null === gO ? [] : bO(gO.entries, dO),
-            mO = vO.some(ZO),
-            jO = null === gO ? null : function(OO) {
-              const yO = OO;
-              if (!yO || !Number.isFinite(yO.rank) || !Number.isFinite(yO.tied) || !Number.isFinite(yO.total)) return null;
-              return yO
-            }(gO.standing),
-            sO = pO.find(ZO),
-            oO = vO.find(ZO),
-            iO = null === jO || void 0 === sO ? null : {
-              value: sO.value,
-              rank: jO.rank
-            },
-            lO = DO(vO, void 0 === oO || oO.value === (null === iO || void 0 === iO ? void 0 : iO.value) ? iO : null),
-            TO = DO(pO, iO),
-            uO = (OO, yO) => {
-              const EO = OO.findIndex(ZO);
-              return EO >= 0 ? yO[EO] : null
-            },
-            qO = null !== (nO = null !== (QO = null === jO || void 0 === jO ? void 0 : jO.rank) && void 0 !== QO ? QO : uO(pO, TO)) && void 0 !== nO ? nO : uO(vO, lO);
-          OO.font = "bold 34px 'Jetbrains Mono', monospace";
-          const xO = [...JO ? lO : [], ...mO ? [] : TO],
-            NO = Math.min(280, Math.max(0, ...xO.map((yO => OO.measureText(BO.format(yO)).width)))),
-            IO = NO <= 80,
-            YO = IO ? 80 : 32 + NO,
-            XO = IO ? 148 : YO + 28,
-            aO = 660 - XO;
-          FO(`TOP ${kO.l}  /  ALL TIME`, 24, 52, 28, KO, 976), FO(wO ? String(null !== (hO = yO.title) && void 0 !== hO ? hO : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, RO, 976), FO("RANK", 32, 174, 28, KO, XO - 40), FO("PLAYER", XO, 174, 28, KO, aO), FO(wO ? String(null !== (VO = yO.scoreLabel) && void 0 !== VO ? VO : "Score").slice(0, 24) : "Score", 992, 174, 28, KO, 304, "right"), fO(202);
-          const CO = (zO - 232) / (kO.l + HO + dO),
-            PO = 208 + kO.l * CO,
-            rO = PO + HO * CO,
-            WO = (yO, EO, kO, LO) => {
-              const zO = ZO(yO);
-              OO.fillStyle = zO ? cO : RO, OO.globalAlpha = zO ? .15 : LO ? .035 : 0, OO.fillRect(24, kO - CO / 2 + 1, 976, CO - 2), OO.globalAlpha = 1;
-              const nO = zO ? cO : RO;
-              FO(BO.format(EO), YO, kO, 34, nO, IO ? 80 : NO, IO ? "center" : "right"), FO(wO ? String(yO.name).slice(0, 64) : "Player", XO, kO, 34, nO, aO);
-              const dO = BO.format(yO.value);
-              FO(OO.measureText(dO).width > 304 ? yO.value.toExponential(6) : dO, 992, kO, 34, nO, 304, "right")
+    function iD(DD, JD, FD) {
+      if (TD === bD && qD === LD && ! function() {
+          const DD = nD;
+          return cD >= GD && (ID(eD, tD, [DD]), cD = 0), DD[cD++] < 256 / rD
+        }()) return function(DD, JD, FD) {
+        return ID(DD, JD, FD ?? 0)
+      }(...arguments);
+      if (TD === ZD || qD === SD) return xD(DD, JD, FD);
+      let kD;
+      TD = ZD;
+      try {
+        qD === BD && (qD = fD, qD = function() {
+          const DD = xD(sD, xD, []);
+          if (CD(DD, "apply")) return SD;
+          if (null === xD(UD, /\(\.\.\.arguments\)/, [DD]) && null === xD(UD, /^function\s*\(\.\.\.[\w$]+\)/, [DD])) return SD;
+          if ("function" !== typeof hD || "function" !== typeof dD || "function" !== typeof uD || "function" !== typeof pD || "function" !== typeof zD || "function" !== typeof eD || "function" !== typeof jD || !CD(xD(sD, dD, []), "call") || !CD(xD(sD, uD, []), "apply") || !CD(xD(sD, pD, []), "bind") || !CD(xD(sD, zD, []), "defineProperty") || !CD(xD(sD, eD, []), "getRandomValues") || !CD(xD(sD, jD, []), "Uint8Array")) return SD;
+          const JD = hD,
+            FD = {},
+            kD = function(DD) {
+              return this === FD && DD === FD
             };
-          if (JO)
-            for (const [kO, LO] of vO.entries()) WO(LO, lO[kO], 208 + (kO + .5) * CO, kO % 2 === 0);
-          else {
-            const OO = "error" === tO.status,
-              yO = OO ? "Couldn't load leaderboard" : "ready" === tO.status ? "No scores yet" : "Loading leaderboard\u2026",
-              EO = OO ? "Trying again shortly" : "ready" === tO.status ? "Be the first on the board!" : "Fetching the top players",
-              kO = (208 + PO) / 2;
-            FO(yO, 512, kO - 28, 40, OO ? LO.v.redUiText : RO, 960, "center"), FO(EO, 512, kO + 27, 30, KO, 960, "center")
+          try {
+            if (!0 !== JD(kD, FD, [FD])) return SD;
+            const DD = new jD(GD);
+            JD(eD, tD, [DD]), nD = DD
+          } catch {
+            return SD
           }
-          const AO = PO + HO * CO / 2;
-          if (null === qO) fO(AO);
-          else {
-            const yO = null === jO ? 0 : jO.tied - 1,
-              EO = `YOUR RANK #${BO.format(qO)}${null===jO?"":` of ${BO.format(jO.total)}`}`;
-            OO.font = "bold 36px 'Jetbrains Mono', monospace";
-            const kO = Math.max(20, Math.min(36, Math.floor(34560 / OO.measureText(EO).width)));
-            FO(EO, 512, AO - (yO > 0 ? 15 : 0), kO, cO, 960, "center"), yO > 0 && FO(`Tied with ${BO.format(yO)} other${1===yO?"":"s"}`, 512, AO + 24, 24, KO, 960, "center")
-          }
-          if (null === gO) return;
-          const eO = rO + dO * CO / 2;
-          if (mO) FO(`You're in the top ${kO.l}!`, 512, eO, 40, cO, 960, "center");
-          else if (0 === pO.length) FO("You're not on this board yet", 512, eO, 34, KO, 960, "center");
-          else
-            for (const [kO, LO] of pO.entries()) WO(LO, TO[kO], rO + (kO + .5) * CO, kO % 2 === 0)
-        }(OO, QO, hO, nO.layoutHeight)
-    }
-
-    function bO(OO, yO) {
-      return Array.isArray(OO) ? OO.slice(0, yO).filter((OO => OO && Number.isFinite(OO.rank) && Number.isFinite(OO.value))) : []
-    }
-
-    function DO(OO, yO) {
-      const EO = [];
-      let kO = !1;
-      return OO.forEach(((LO, zO) => {
-        if (null !== yO && LO.value === yO.value) return void EO.push(yO.rank);
-        const nO = zO > 0 && LO.value === OO[zO - 1].value;
-        nO || (kO = 0 === zO && 1 !== LO.rank), EO.push(nO && !kO ? EO[zO - 1] : LO.rank)
-      })), EO
-    }
-  },
-  40514: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => kO
-    });
-    const kO = {
-      Nametag: 1,
-      MultilineText: 2,
-      Board: 3,
-      Leaderboard: 4
-    }
-  },
-  40519: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => AO,
-      h: () => qO,
-      k: () => IO
-    });
-    var kO = EO(40599),
-      LO = EO(7146),
-      zO = EO(1527),
-      nO = EO(40525);
-    const dO = 32;
-
-    function BO(OO) {
-      return Array.from(OO).length
-    }
-
-    function HO(OO) {
-      const yO = [""];
-      let EO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        kO = "";
-      const LO = () => {
-        yO.push(""), EO = 0, kO = ""
-      };
-      for (const zO of OO.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(zO)) LO();
-        else if (/^\s+$/.test(zO)) kO += zO;
-      else if (zO.length > 0) {
-        const OO = Array.from(zO);
-        EO > 0 && EO + kO.length + OO.length > dO && LO(), yO[yO.length - 1] += kO, EO += kO.length, kO = "";
-        for (const kO of OO) EO >= dO && LO(), yO[yO.length - 1] += kO, EO++
+          return ID = JD, LD
+        }()), kD = xD(DD, JD, FD)
+      } catch (yD) {
+        throw qD = SD, yD
       }
-      return yO[yO.length - 1] += kO, yO
+      return TD = bD, kD
     }
-    var QO = EO(40532);
+    let mD = xD;
 
-    function hO(OO, yO, EO) {
-      const kO = "object" === typeof OO && null !== OO ? OO : {},
-        LO = function(OO, yO, EO) {
-          if (!Array.isArray(OO) || 0 === OO.length) return [];
-          const kO = [{
-            width: 0,
-            height: 0,
-            y: 0,
-            items: []
-          }];
-          for (const zO of (0, QO.h)(OO, QO.d.DEFAULT_FONT_SIZE, EO)) {
-            if ("text" !== zO.kind) {
-              kO[kO.length - 1].items.push({
-                content: zO,
-                chars: 1,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              });
-              continue
-            }
-            if (0 === zO.text.length) continue;
-            const OO = kO[kO.length - 1].items.reduce(((OO, yO) => OO + ("text" === yO.content.kind ? BO(yO.content.text) : yO.chars)), 0);
-            HO(zO.text, OO).forEach(((OO, yO) => {
-              yO > 0 && kO.push({
-                width: 0,
-                height: 0,
-                y: 0,
-                items: []
-              }), OO.length > 0 && kO[kO.length - 1].items.push({
-                content: {
-                  ...zO,
-                  text: OO
-                },
-                chars: OO.length,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              })
-            }))
-          }
-          let LO = QO.d.VERTICAL_PADDING / 2;
-          for (const zO of kO) {
-            if (0 === zO.items.length) continue;
-            const {
-              width: OO,
-              height: kO,
-              sizes: nO
-            } = (0, QO.g)(zO.items.map((OO => OO.content)), yO, EO);
-            zO.items.forEach(((OO, yO) => {
-              OO.size = nO[yO]
-            })), zO.width = OO, zO.height = kO, zO.y = LO, LO += kO + QO.d.LINE_SPACING
-          }
-          return kO
-        }(kO.content, yO, EO);
-      let zO = 0,
-        nO = QO.d.VERTICAL_PADDING,
-        dO = 0;
-      for (const BO of LO) {
-        zO = Math.max(zO, BO.width + 2 * QO.d.HORIZONTAL_PADDING), nO += BO.height + QO.d.LINE_SPACING;
-        for (const OO of BO.items) dO += OO.chars
-      }
-      const hO = "string" === typeof kO.backgroundColor ? kO.backgroundColor : "#22283b";
+    function KD() {
+      return (mD === xD ? 0 : 3) + TD
+    }
+
+    function ED() {
+      const DD = KD();
+      return mD = xD, DD
+    }
+
+    function YD(DD) {
+      mD = DD >= 3 ? iD : xD, TD = DD % 3
+    }
+    const MD = Function.prototype.toString,
+      ND = Object.getOwnPropertyDescriptor,
+      aD = Object.prototype.hasOwnProperty,
+      RD = RegExp.prototype.exec,
+      HD = TextEncoder.prototype.encodeInto,
+      oD = String.prototype.startsWith,
+      gD = Number.prototype.toString,
+      vD = WeakMap.prototype.get,
+      PD = WeakMap.prototype.set,
+      lD = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      OD = new TextEncoder,
+      QD = new Uint8Array(1024),
+      XD = 9999999,
+      wD = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      WD = new WeakMap;
+
+    function AD(DD) {
+      if ("function" !== typeof DD) return "#a0.0";
+      const JD = mD(vD, WD, [DD]);
+      if (void 0 !== JD) return JD;
+      const FD = mD(MD, DD, []),
+        kD = FD.length > XD ? XD : FD.length,
+        sD = `#${function(DD,JD){const FD=mD(RD,lD,[JD]);if(null===FD)return"s";const kD=FD[1];if("ProxyObject"===kD)return"p";if(""!==kD)return mD(oD,kD,["bound "])?"b":"n";try{const JD=ND(DD,"name"),FD=void 0!==JD&&mD(aD,JD,["value"])?JD.value:void 0;return"string"===typeof FD&&mD(oD,FD,["bound "])?"b":"p"}catch{return"p"}}(DD,FD)}${kD}.${function(DD){const{written:JD}=mD(HD,OD,[DD,QD]);let FD=2166136261;for(let kD=0;kD<JD;kD++)FD=(FD^QD[kD])>>>0,FD=FD+(FD<<1)+(FD<<4)+(FD<<7)+(FD<<8)+(FD<<24)>>>0;return mD(gD,FD,[36])}(FD)}`;
+      return mD(PD, WD, [DD, sD]), sD
+    }
+    var DJ = FD(3313);
+
+    function JJ(DD, JD) {
+      return "load" === JD ? `wb:${DD}` : `wb:${DD}:${JD}`
+    }
+
+    function FJ(DD) {
+      if (DD.length < 2 || "w" !== DD[0] || "b" !== DD[1]) return null;
+      if (2 === DD.length) return "load";
+      if (3 === DD.length || ":" !== DD[2]) return null;
+      let JD = 3;
+      for (; JD < DD.length && ":" !== DD[JD];) JD++;
+      return JD === DD.length ? "load" : kJ(DD, JD + 1, "ahead") ? "ahead" : kJ(DD, JD + 1, "reload") ? "reload" : "optional"
+    }
+
+    function kJ(DD, JD, FD) {
+      if (DD.length - JD !== FD.length) return !1;
+      for (let kD = 0; kD < FD.length; kD++)
+        if (DD[JD + kD] !== FD[kD]) return !1;
+      return !0
+    }
+
+    function sJ(DD) {
+      return "load" === FJ(DD)
+    }
+    const UJ = Function.prototype.toString,
+      xJ = Object.getOwnPropertyDescriptor,
+      dJ = RegExp.prototype.exec,
+      uJ = Object.prototype.hasOwnProperty,
+      pJ = Set.prototype.has,
+      zJ = WeakMap.prototype.get,
+      jJ = WeakMap.prototype.set,
+      tJ = Reflect.get,
+      eJ = Object.getPrototypeOf,
+      yJ = Date.now,
+      hJ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function rJ(DD, JD, FD) {
       return {
-        width: zO,
-        height: nO,
-        chars: dO,
-        draw: (OO, yO) => {
-          const kO = [];
-          if (OO.fillStyle = hO, OO.fillRect(0, 0, zO, nO), null === yO)
-            for (const zO of LO) zO.items.length > 0 && (0, QO.o)(zO.items.map((OO => OO.content)), 0, zO.y, zO.height, OO, EO, kO);
-          else {
-            let zO = 0;
-            for (const nO of LO)
-              for (const LO of nO.items) {
-                if (zO >= yO) break;
-                const dO = "text" === LO.content.kind ? {
-                  ...LO.content,
-                  text: LO.content.text.substring(0, yO - zO)
-                } : LO.content;
-                (0, QO.m)(dO, LO.size.x, nO.y, nO.height, OO, EO, kO, LO.size.width), zO += LO.chars
-              }
-          }(0, QO.k)(kO, OO)
-        }
+        code: DD,
+        holder: JD,
+        key: FD,
+        ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
+        native: new RegExp(`^function (get )?${FD}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
-    var VO = EO(40540),
-      tO = EO(393);
 
-    function gO(OO) {
-      const yO = /(\d*\.?\d+)px/.exec(OO);
-      return yO ? Number(yO[1]) : null
+    function GJ() {
+      return hJ
     }
+    const BJ = hJ?.Instance.prototype,
+      LJ = hJ?.Memory.prototype;
 
-    function wO(OO) {
-      return OO.split(/[\s,]+/).pop()
+    function SJ() {
+      return LJ
     }
-    let bO = !1;
-    const DO = {
-        debug: !1,
-        align: "center",
-        vAlign: "middle",
-        fontSize: 14,
-        fontWeight: "",
-        fontStyle: "",
-        fontVariant: "",
-        font: "Arial",
-        lineHeight: null,
-        justify: !1,
-        drawText: function(OO, yO, kO, LO, zO, nO) {
-          if (zO <= 0 || nO <= 0 || this.fontSize <= 0) return {
-            height: 0
-          };
-          const {
-            fontStyle: dO,
-            fontVariant: BO,
-            fontWeight: HO,
-            fontSize: QO,
-            font: hO
-          } = this, VO = [dO, BO, HO, `${QO}px`, hO].filter(Boolean).join(" "), tO = [
-            [HO, `${QO}px`, wO(hO)].filter(Boolean).join(" "), `${QO}px sans-serif`
-          ], DO = OO.font, UO = function(OO, yO, EO) {
-            for (const kO of yO) {
-              OO.font = kO;
-              const yO = gO(OO.font),
-                LO = wO(kO);
-              if (null !== yO && Math.abs(yO - EO) <= .5 && OO.font.toLowerCase().includes(LO.toLowerCase())) return kO
-            }
-            return null
-          }(OO, [VO, ...tO], QO);
-          UO !== VO && function(OO, yO, kO) {
-            bO || (bO = !0, Promise.resolve().then((() => EO(1484))).then((EO => {
-              let {
-                bR: LO
-              } = EO;
-              LO(new Error("A canvas didn't take canvasTxt's font"), {
-                font: OO,
-                hh: yO,
-                drawnWith: null !== kO && void 0 !== kO ? kO : "the kept font, scaled"
-              })
-            })).catch((() => {})))
-          }(VO, DO, UO);
-          const RO = gO(OO.font);
-          if (null === UO && null !== RO && RO > 0) {
-            const EO = QO / RO;
-            OO.save();
-            try {
-              return OO.scale(EO, EO), {
-                height: this.drawLines(OO, yO, kO / EO, LO / EO, zO / EO, nO / EO, RO).height * EO
-              }
-            } finally {
-              OO.restore()
-            }
-          }
-          return this.drawLines(OO, yO, kO, LO, zO, nO, QO)
-        },
-        drawLines: function(OO, yO, EO, kO, LO, zO, nO) {
-          const dO = EO + LO,
-            BO = kO + zO;
-          let HO, QO = kO + zO / 2 + nO / 2;
-          "right" === this.align ? (HO = dO, OO.textAlign = "right") : "left" === this.align ? (HO = EO, OO.textAlign = "left") : (HO = EO + LO / 2, OO.textAlign = "center");
-          for (const tO of yO) {
-            OO.measureText(tO).width >= LO && (yO = yO.replace(tO, ""))
-          }
-          yO = (0, tO.N)(yO);
-          const hO = [],
-            VO = yO.split("\n"),
-            gO = this.justify ? OO.measureText("\u200a").width : 0;
-          VO.forEach((yO => {
-            let EO = OO.measureText(yO).width;
-            if (EO <= LO) hO.push(yO);
-            else {
-              let kO = yO;
-              const zO = LO;
-              let nO, dO, BO;
-              for (EO = OO.measureText(kO).width; EO > zO;) {
-                for (nO = 0, dO = 0, BO = ""; dO < zO;) nO++, BO = kO.substr(0, nO), dO = OO.measureText(BO).width;
-                nO--, BO = BO.substr(0, nO);
-                const yO = nO;
-                if (" " !== kO.substr(nO, 1)) {
-                  for (;
-                    " " !== kO.substr(nO, 1) && 0 !== nO;) nO--;
-                  0 === nO && (nO = yO), BO = kO.substr(0, nO)
-                }
-                BO = this.justify ? this.justifyLine(OO, BO, gO, "\u200a", LO) : BO, kO = kO.substr(nO), EO = OO.measureText(kO).width, hO.push(BO)
-              }
-              EO > 0 && hO.push(kO)
-            }
-          }));
-          const wO = this.lineHeight ? this.lineHeight : this.getTextHeight(OO, yO),
-            bO = wO * (hO.length - 1),
-            DO = bO / 2;
-          let UO = kO;
-          "top" === this.vAlign ? QO = kO + nO : "bottom" === this.vAlign ? (QO = BO - bO, UO = BO) : (UO = kO + zO / 2, QO -= DO), hO.forEach((yO => {
-            yO = yO.trim(), OO.fillText(yO, HO, QO), QO += wO
-          })), this.debug && (OO.lineWidth = 3, OO.strokeStyle = "#00909e", OO.strokeRect(EO, kO, LO, zO), OO.lineWidth = 2, OO.strokeStyle = "#f6d743", OO.beginPath(), OO.moveTo(HO, kO), OO.lineTo(HO, BO), OO.stroke(), OO.strokeStyle = "#ff6363", OO.beginPath(), OO.moveTo(EO, UO), OO.lineTo(dO, UO), OO.stroke());
-          return {
-            height: bO + wO
-          }
-        },
-        getTextHeight: function(OO, yO) {
-          const EO = OO.textBaseline;
-          OO.textBaseline = "bottom";
-          const {
-            actualBoundingBoxAscent: kO
-          } = OO.measureText(yO);
-          return OO.textBaseline = EO, kO
-        },
-        justifyLine: function(OO, yO, EO, kO, LO) {
-          const zO = yO.trim(),
-            nO = OO.measureText(zO).width,
-            dO = zO.split(/\s+/).length - 1,
-            BO = Math.floor((LO - nO) / EO);
-          if (dO <= 0 || BO <= 0) return zO;
-          const HO = Math.floor(BO / dO);
-          let QO = BO - dO * HO,
-            hO = [];
-          for (let VO = 0; VO < HO; VO++) hO.push(kO);
-          hO = hO.join("");
-          return zO.replace(/\s+/g, (OO => {
-            const yO = QO > 0 ? hO + kO : hO;
-            return QO--, OO + yO
-          }))
-        }
-      },
-      UO = 256,
-      RO = 1024,
-      KO = {
-        width: 1,
-        height: 7 / 8
-      };
-    var cO = EO(7154);
-    const FO = {
-      leaderboard: ""
-    };
-    var fO = EO(40606),
-      GO = EO(40514);
-    const ZO = 2048,
-      vO = 256,
-      JO = 10,
-      pO = 4,
-      mO = 65536,
-      jO = new TextDecoder;
-    let sO = fO.u,
-      oO = -1;
-    const iO = new Map,
-      lO = new Map;
-    let TO = 0;
-    const uO = new TextEncoder;
+    let fJ, nJ;
+    try {
+      const DD = globalThis.crypto,
+        JD = DD?.subtle;
+      fJ = DD ? eJ(DD) : void 0, nJ = JD ? eJ(JD) : void 0
+    } catch {}
 
-    function qO(OO, yO) {
-      const EO = uO.encode(JSON.stringify(yO)),
-        kO = new Uint8Array(EO.length + 1);
-      return kO[0] = OO, kO.set(EO, 1), kO
-    }
-    const xO = {
-        name: "Ag",
-        info: null,
-        colour: "default",
-        ranks: [],
-        effects: [],
-        health: .5,
-        qB: null,
-        hideNameSeed: null
-      },
-      NO = [qO(GO.e.Nametag, xO), qO(GO.e.Nametag, {
-        ...xO,
-        info: {
-          content: [{
-            str: "Ag"
-          }],
-          subtitle: ["Ag"]
-        }
-      }), qO(GO.e.MultilineText, {
-        box: {
-          content: ["Ag"]
-        },
-        shown: null
-      }), ...kO.e.map(((OO, yO) => qO(GO.e.Board, {
-        shared: {
-          text: "Ag",
-          textSize: yO
-        },
-        w: 0,
-        h: 0
-      })))];
-
-    function IO(OO) {
-      fO.i.load().then((() => {
-        if (OO()) return;
-        const yO = "undefined" === typeof document ? (0, nO.d)(1, 1, {
-          willReadFrequently: !0
-        }) : document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        });
-        var EO;
-        yO && (EO = yO.canvas, NO.map((OO => AO(OO, EO))))
-      }))
-    }
-    let YO = fO.y;
-
-    function XO() {
-      iO.clear(), lO.clear()
-    }
-
-    function aO(OO, yO) {
-      const EO = OO.get(yO);
-      return void 0 !== EO && (OO.delete(yO), OO.set(yO, EO)), EO
-    }
-
-    function CO(OO, yO, EO) {
-      OO.set(yO, EO), OO.size > vO && OO.delete(OO.keys().next().value)
-    }
-
-    function PO(OO, yO, EO) {
-      if (OO === GO.e.Nametag) {
-        let OO = aO(iO, yO);
-        return void 0 === OO && (OO = (0, VO.d)(JSON.parse(yO), EO, sO), CO(iO, yO, OO)), OO
+    function qJ(DD, JD) {
+      for (let FD = DD; void 0 !== FD && null !== FD; FD = eJ(FD)) {
+        const DD = xJ(FD, JD);
+        if (DD) return DD
       }
-      if (OO === GO.e.MultilineText) {
-        var LO;
-        const OO = JSON.parse(yO),
-          kO = JSON.stringify(null !== (LO = OO.box) && void 0 !== LO ? LO : null),
-          zO = "number" === typeof OO.shown ? OO.shown : null;
-        let nO = aO(lO, kO);
-        void 0 === nO && (nO = hO(OO.box, EO, sO), CO(lO, kO, nO));
-        const dO = null === zO ? null : Math.min(Math.max(0, Math.floor(zO)), nO.chars),
-          BO = nO;
-        return {
-          width: BO.width,
-          height: BO.height,
-          draw: OO => {
-            BO.draw(OO, dO)
-          }
-        }
-      }
-      if (OO === GO.e.Board) return function(OO, yO) {
-        var EO;
-        if (!yO.canSeePlayerWrittenText) return null;
-        const {
-          shared: LO,
-          w: zO = 0,
-          h: nO = 0
-        } = OO, dO = !zO;
-        let BO;
-        if (dO) {
-          var HO, QO;
-          BO = null !== (HO = null === LO || void 0 === LO || null === (QO = LO.text) || void 0 === QO ? void 0 : QO.toString()) && void 0 !== HO ? HO : ""
-        } else {
-          if ("string" !== typeof(null === LO || void 0 === LO ? void 0 : LO.text)) return null;
-          BO = LO.text
-        }
-        if ("" === BO.trim()) return null;
-        const hO = null !== (EO = null === LO || void 0 === LO ? void 0 : LO.textSize) && void 0 !== EO ? EO : 0,
-          VO = kO.e[hO].ingameFontSize;
-        let tO = KO,
-          gO = UO;
-        dO || (BO = (0, kO.q)(BO, hO, zO, nO), tO = (0, kO.B)(zO, nO), gO = Math.min(UO, RO / Math.max(tO.width, tO.height)));
-        const wO = Math.round(gO * tO.width),
-          bO = Math.round(gO * tO.height),
-          cO = gO / UO;
-        return {
-          width: wO,
-          height: bO,
-          draw: OO => {
-            DO.fontSize = VO * cO, DO.fontWeight = "bold", DO.font = "'Jetbrains Mono', monospace", DO.drawText(OO, BO, 0, (-10 - 7 * hO) * cO, wO, bO)
-          }
-        }
-      }(JSON.parse(yO), sO);
-      if (OO === GO.e.Leaderboard) return function(OO, yO, EO) {
-        var kO;
-        const LO = (0, cO.n)(OO.opts, FO),
-          zO = (0, cO.i)(LO, EO),
-          nO = {
-            top: (0, cO.m)(LO, (0, cO.q)(OO.top)),
-            around: null !== (kO = OO.around) && void 0 !== kO ? kO : null,
-            showPlayerText: yO.canSeePlayerWrittenText,
-            localPlayerDbId: yO.localPlayerDbId
-          };
-        return {
-          width: zO.pixelWidth,
-          height: zO.pixelHeight,
-          draw: OO => {
-            const {
-              a: yO,
-              d: EO
-            } = OO.getTransform();
-            (0, cO.e)(OO, Math.round(zO.pixelWidth * yO), Math.round(zO.pixelHeight * EO), zO, LO, nO)
-          }
-        }
-      }(JSON.parse(yO), sO, ZO);
-      throw new Error(`unknown text plane kind ${OO}`)
     }
+    const IJ = [rJ("in", GJ, "instantiate", {
+      tier: "weighted",
+      onNamespace: !0
+    }), rJ("is", GJ, "instantiateStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), rJ("co", GJ, "compile", {
+      tier: "weighted",
+      onNamespace: !0
+    }), rJ("cs", GJ, "compileStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), rJ("mo", GJ, "Module", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), rJ("it", GJ, "Instance", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), rJ("me", GJ, "Memory", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), rJ("ex", (function() {
+      return BJ
+    }), "exports", {
+      isGetter: !0,
+      tier: "punished"
+    }), rJ("bu", SJ, "buffer", {
+      isGetter: !0,
+      tier: "punished"
+    }), rJ("gr", SJ, "grow", {
+      tier: "punished"
+    }), rJ("rc", (function() {
+      return "undefined" === typeof Response ? void 0 : Response.prototype
+    }), "clone"), rJ("cr", (function() {
+      return globalThis
+    }), "crypto", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), rJ("su", (function() {
+      return fJ
+    }), "subtle", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), rJ("dg", (function() {
+      return nJ
+    }), "digest", {
+      tier: "punished",
+      inSecureContext: !0
+    })];
 
-    function rO(OO, yO) {
-      TO < JO && (TO++, console.warn(`[bloxd-wasm-client] ${OO}`, yO))
-    }
-    const WO = 2 ** Math.floor(Math.log2(ZO));
-
-    function AO(OO, yO) {
-      let EO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        kO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function cJ(DD) {
+      let JD;
       try {
-        if (OO.length < 2) return [0, 0];
-        const BO = (0, nO.b)(yO);
-        if (!BO) return [0, 0];
-        const HO = YO();
-        HO !== oO && (oO = HO, XO());
-        const [QO] = OO, hO = jO.decode(OO.subarray(1));
-        QO !== GO.e.Board && QO !== GO.e.Leaderboard || (sO.boardDrawn(hO, QO === GO.e.Leaderboard), sO.canSeePlayerWrittenText && sO.glyphsShown(hO));
-        const VO = QO === GO.e.Leaderboard && (0, zO.n)("boards") ? performance.now() : null;
-        let tO;
-        BO.save();
-        try {
-          tO = PO(QO, hO, BO)
-        } finally {
-          BO.restore()
-        }
-        if (null === tO || !(tO.width > 0 && tO.height > 0)) return [0, 0];
-        const gO = Math.min(1, ZO / tO.width, ZO / tO.height),
-          wO = OO => kO ? function(OO) {
-            const yO = 2 ** Math.ceil(Math.log2(OO));
-            return Math.min(WO, yO - OO > OO - yO / 2 ? yO / 2 : yO)
-          }(OO) : Math.min(ZO, Math.ceil(OO * gO)),
-          [bO, DO] = [wO(tO.width), wO(tO.height)];
-        ! function(OO, yO, EO, kO, LO) {
-          const zO = Math.max(OO.width, EO),
-            nO = Math.max(OO.height, kO),
-            dO = LO || zO * nO > Math.max(pO * EO * kO, mO),
-            [BO, HO] = dO ? [EO, kO] : [zO, nO];
-          BO === OO.width && HO === OO.height ? yO.clearRect(0, 0, BO, HO) : (OO.width = BO, OO.height = HO)
-        }(yO, BO, bO, DO, EO), BO.save();
-        try {
-          const [OO, yO] = kO ? [bO / tO.width, DO / tO.height] : [gO, gO];
-          1 === OO && 1 === yO || BO.scale(OO, yO), tO.draw(BO)
-        } finally {
-          BO.restore()
-        }
-        if (null !== VO) try {
-          (0, LO.l)(hO, bO, DO, performance.now() - VO)
-        } catch (dO) {
-          rO("could not count a leaderboard raster", dO)
-        }
-        return [bO, DO]
-      } catch (dO) {
-        rO("could not raster a text plane", dO);
-        try {
-          yO.width = 1
-        } catch {}
-        return [0, 0]
-      }
-    }
-  },
-  40599: (OO, yO, EO) => {
-    EO.d(yO, {
-      B: () => QO,
-      E: () => hO,
-      F: () => RO,
-      H: () => DO,
-      J: () => UO,
-      N: () => cO,
-      e: () => LO,
-      g: () => gO,
-      i: () => nO,
-      k: () => wO,
-      n: () => KO,
-      q: () => VO,
-      u: () => FO,
-      x: () => zO
-    });
-    var kO = EO(2382);
-    const LO = [{
-      numLines: 7,
-      charsPerLine: 16,
-      uiFontSize: 3.3,
-      ingameFontSize: 25
-    }, {
-      numLines: 5,
-      charsPerLine: 11,
-      uiFontSize: 4.6,
-      ingameFontSize: 36
-    }, {
-      numLines: 3,
-      charsPerLine: 7,
-      uiFontSize: 7.5,
-      ingameFontSize: 58
-    }];
-
-    function zO(OO) {
-      return (0, kO.o)(OO.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+        const FD = tJ(globalThis, DD);
+        JD = "function" === typeof FD ? FD.prototype : void 0
+      } catch {}
+      return () => JD
     }
 
-    function nO(OO, yO) {
-      const {
-        numLines: EO,
-        charsPerLine: kO
-      } = LO[yO];
-      return fO(OO, EO, kO, !1)
+    function CJ(DD, JD, FD) {
+      return FD.map((FD => rJ(DD, JD, FD)))
     }
-    const dO = 7 / 8,
-      BO = .25,
-      HO = 8;
+    const ZJ = rJ("rx", cJ("HTMLCanvasElement"), "getContext"),
+      VJ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      bJ = {
+        webgpu: [...CJ("gd", cJ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...CJ("gq", cJ("GPUQueue"), ["submit", "writeBuffer"]), ...CJ("ge", cJ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...CJ("gp", cJ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), ZJ],
+        webgl: [...CJ("g2", cJ("WebGL2RenderingContext"), [...VJ, "drawArraysInstanced", "drawElementsInstanced"]), ZJ],
+        webgl1: [...CJ("g1", cJ("WebGLRenderingContext"), VJ), ZJ]
+      };
+    let TJ = [];
+    const iJ = new WeakMap;
 
-    function QO(OO, yO) {
-      return {
-        width: Math.min(OO, HO) - 2 * BO,
-        height: Math.min(yO, HO) - 2 * BO
+    function mJ(DD, JD) {
+      const FD = ED();
+      try {
+        mD(jJ, iJ, [DD, JD])
+      } finally {
+        YD(FD)
       }
     }
 
-    function hO(OO, yO, EO) {
-      const kO = QO(OO, yO),
-        {
-          numLines: zO,
-          charsPerLine: nO
-        } = LO[EO];
-      return {
-        numLines: Math.max(1, Math.floor(zO / dO * kO.height)),
-        charsPerLine: Math.max(1, Math.floor(nO * kO.width))
+    function KJ(DD) {
+      try {
+        const JD = jF(DD),
+          FD = mD(zJ, iJ, [JD]);
+        return AJ(FD, DD) ? EJ(DD, !0) : `${EJ(DD,!1)}${AD(FD??JD)}`
+      } catch {
+        return `${EJ(DD,!1)}${AD(void 0)}`
       }
     }
 
-    function VO(OO, yO, EO, kO) {
-      const {
-        numLines: LO,
-        charsPerLine: zO
-      } = hO(EO, kO, yO);
-      return fO(OO, LO, zO, !1)
-    }
-    const tO = Math.max(...LO.map(((OO, yO) => {
-        const {
-          numLines: EO,
-          charsPerLine: kO
-        } = hO(HO, HO, yO);
-        return EO * (3 * kO + 1)
-      }))),
-      gO = (Math.max(17e3, tO + 1e3), 32e3);
-
-    function wO(OO) {
-      return OO.slice(0, gO)
-    }
-    const bO = 512e3,
-      DO = 64,
-      UO = bO;
-
-    function RO(OO) {
-      const yO = Math.max(0, UO - OO);
-      return Math.min(bO, yO)
+    function EJ(DD, JD) {
+      let {
+        code: FD,
+        key: kD
+      } = DD;
+      return `wh:${FD}${JD?"-dbg":""}:${kD}`
     }
 
-    function KO(OO, yO) {
-      return OO.slice(0, RO(yO))
+    function YJ(DD) {
+      return Object.values(bJ).flatMap((JD => JD.map((JD => EJ(JD, DD)))))
     }
-    const cO = {
-      book: {
-        numLines: 13,
-        charsPerLine: 19,
-        uiFontSize: 1.95
-      },
-      nH: {
-        numLines: 1,
-        charsPerLine: 19,
-        uiFontSize: 1.95
-      },
-      nameTag: {
-        numLines: 1,
-        charsPerLine: 13,
-        uiFontSize: 4.6
+    const MJ = new Set(YJ(!0)),
+      NJ = new Set([...YJ(!1), ...MJ]),
+      aJ = EJ(ZJ, !1);
+
+    function RJ(DD) {
+      TJ = bJ[DD]
+    }
+
+    function HJ(DD) {
+      return mD(pJ, NJ, [DD])
+    }
+
+    function oJ(DD) {
+      return new Set(IJ.filter((JD => JD.tier === DD)).map((DD => `wh:${DD.code}`)))
+    }
+    const gJ = oJ("punished"),
+      vJ = !1,
+      PJ = new Set(DJ.c),
+      lJ = oJ("weighted");
+
+    function OJ(DD) {
+      return mD(pJ, lJ, [DD])
+    }
+
+    function QJ(DD) {
+      return mD(pJ, PJ, [DD])
+    }
+
+    function XJ(DD) {
+      return sJ(DD) || mD(pJ, gJ, [DD])
+    }
+
+    function wJ(DD) {
+      const JD = ED();
+      try {
+        return sJ(DD) || vJ && XJ(DD)
+      } finally {
+        YD(JD)
       }
+    }
+
+    function WJ(DD, JD) {
+      let {
+        isGetter: FD
+      } = JD;
+      const kD = xJ(DD, FD ? "get" : "value");
+      return void 0 === kD ? void 0 : kD.value
+    }
+
+    function AJ(DD, JD) {
+      let {
+        isConstructor: FD,
+        native: kD
+      } = JD;
+      return "function" === typeof DD && (!(!FD && mD(uJ, DD, ["prototype"])) && null !== mD(dJ, kD, [mD(UJ, DD, [])]))
+    }
+
+    function DF(DD, JD) {
+      return AJ(DD, rJ("", (() => {}), JD, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+        isConstructor: !0
+      } : {}))
+    }
+    let JF = null,
+      FF = null;
+    const kF = {
+      __proto__: null
     };
+    let sF = 0,
+      UF = null;
+    const xF = 24,
+      dF = 2e4;
 
-    function FO(OO, yO) {
-      const {
-        numLines: EO,
-        charsPerLine: kO
-      } = cO[yO];
-      return fO(OO, EO, kO, !1)
+    function uF() {
+      try {
+        return globalThis.WebAssembly === hJ
+      } catch {
+        return !1
+      }
     }
 
-    function fO(OO, yO, EO, kO, LO) {
-      (LO || kO) && (OO = OO.slice(0, null !== LO && void 0 !== LO ? LO : yO * EO));
-      const zO = OO.split("\n");
-      if (zO.length > yO && zO.splice(yO, zO.length - yO), !kO)
-        for (let nO = 0; nO < zO.length; nO++) {
-          const OO = zO[nO];
-          OO.length > EO && (zO[nO] = OO.substring(0, EO), zO.length < yO && zO.splice(nO + 1, 0, OO.substring(EO)))
+    function pF(DD) {
+      try {
+        return function(DD) {
+          const {
+            holder: JD,
+            key: FD,
+            onNamespace: kD,
+            inSecureContext: sD
+          } = DD, UD = JD(), xD = qJ(UD, FD);
+          if (!xD) return !(sD && !0 === globalThis.isSecureContext);
+          const dD = WJ(xD, DD);
+          if (!AJ(dD, DD)) return !1;
+          if (kD) {
+            const JD = globalThis.WebAssembly;
+            if (JD !== UD && null !== JD && ("object" === typeof JD || "function" === typeof JD)) {
+              const kD = tJ(JD, FD);
+              return kD === dD || void 0 === kD || AJ(kD, DD)
+            }
+          }
+          return !0
+        }(DD)
+      } catch {
+        return !1
+      }
+    }
+
+    function zF(DD) {
+      const JD = `wh:${DD.code}`;
+      if ("punished" === DD.tier) return JD;
+      try {
+        return `${JD}${AD(jF(DD))}`
+      } catch {
+        return `${JD}${AD(void 0)}`
+      }
+    }
+
+    function jF(DD) {
+      const JD = qJ(DD.holder(), DD.key),
+        FD = void 0 === JD ? void 0 : WJ(JD, DD);
+      return DD.onNamespace && !uF() && AJ(FD, DD) ? tJ(globalThis.WebAssembly, DD.key) : FD
+    }
+
+    function tF(DD) {
+      if (XJ(DD)) return 5;
+      const JD = function(DD) {
+        const JD = mD(RD, wD, [DD]);
+        return null === JD ? DD : JD[1]
+      }(DD);
+      return OJ(JD) ? 4 : QJ(DD) ? 3 : HJ(JD) ? function(DD) {
+        return mD(pJ, MJ, [DD])
+      }(JD) ? -1 : JD === aJ ? 0 : 1 : 2
+    }
+
+    function eF() {
+      const DD = function() {
+        const DD = KD();
+        return qD === BD || qD === LD ? (mD = iD, TD = VD) : mD = xD, DD
+      }();
+      try {
+        if (null === JF || !XJ(JF)) {
+          const DD = function() {
+            if (void 0 === hJ) return null;
+            let DD = uF() ? null : "wh:wa";
+            const JD = JD => {
+              null !== JD && (null === DD || tF(JD) > tF(DD)) && (DD = JD)
+            };
+            for (let FD = 0; FD < IJ.length; FD++) {
+              const DD = IJ[FD];
+              void 0 === DD || pF(DD) || JD(zF(DD))
+            }
+            JD((0, DJ.q)());
+            for (let FD = 0; FD < TJ.length; FD++) {
+              const DD = TJ[FD];
+              void 0 === DD || pF(DD) || JD(KJ(DD))
+            }
+            return DD
+          }();
+          (null === JF || null !== DD && tF(DD) > tF(JF)) && (JF = DD)
         }
-      return zO.join("\n")
+      } finally {
+        YD(DD)
+      }
+    }
+
+    function yF(DD, JD) {
+      if ("load" === JD) return void(FF ??= JJ(DD, JD));
+      const FD = JJ(DD, JD);
+      for (let kD = 0; kD < sF; kD++)
+        if (kF[kD] === FD) return;
+      sF < xF && (kF[sF++] = FD)
+    }
+
+    function hF() {
+      let DD = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== FF) return FF;
+      if (DD && eF(), null !== JF) return JF;
+      if (void 0 === hJ) return "wn:unsupported";
+      const JD = (0, kD.q)();
+      return null === JD ? function(DD) {
+        if (0 === sF) return null;
+        if (DD || null === UF) {
+          let DD = 0;
+          try {
+            DD = (yJ() / dF | 0) % sF
+          } catch {}
+          UF = kF[DD] ?? kF[0]
+        }
+        return UF
+      }(DD) : `wn:${JD}`
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

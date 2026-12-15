@@ -1,394 +1,264 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  9305: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      BloxdDiscordActivitySdk: () => fO
+  44731: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      ShaderPackCategory: () => TD
     });
-    var kO = EO(9314),
-      LO = EO(395),
-      zO = EO(692),
-      nO = EO(2158),
-      dO = EO(1611),
-      BO = EO(21),
-      HO = EO(1365),
-      QO = EO(111),
-      hO = EO(1358),
-      VO = EO(1400),
-      tO = EO(2871);
-    const gO = {
-        Minigames: "Playing",
-        Puzzle: "Solving",
-        Escape: "Escaping",
-        Parkour: "Parkouring",
-        "Cool Parkour": "Parkouring",
-        "Two Player Parkour": "Parkouring",
-        "Clutch Parkour": "Parkouring",
-        "Challenging Parkour": "Parkouring",
-        "Progressive Parkour": "Parkouring",
-        "Themed Parkour": "Parkouring",
-        Obby: "Parkouring",
-        Tower: "Climbing",
-        Roleplay: "Roleplaying",
-        Arena: "Battling",
-        Duels: "Duelling",
-        Shooting: "Shooting",
-        Survival: "Surviving",
-        Simulator: "Grinding",
-        Tycoon: "Building",
-        Clicker: "Clicking",
-        PvE: "Battling",
-        Building: "Building",
-        Horror: "Surviving",
-        "Lucky Block": "Battling",
-        Racing: "Racing",
-        Driving: "Driving",
-        "Cool Build": "Building",
-        Holiday: "Celebrating",
-        Adventure: "Adventuring",
-        Other: "Being mischievous"
-      },
-      wO = {
-        goalRush: "Playing",
-        heroesvbrainrots: "Battling",
-        hideseek: "Playing",
-        bingo: "Playing"
-      };
-    async function bO() {
-      const OO = (0, dO.e)(),
-        {
-          verb: yO,
-          title: EO
-        } = await async function(OO) {
-          var yO;
-          const EO = "Playing";
-          if ((0, zO.C)(OO)) return {
-            verb: EO,
-            title: "Bloxd"
-          };
-          const kO = (0, QO.p)(OO);
-          var LO;
-          if (null !== kO) return {
-            verb: null !== (LO = wO[OO]) && void 0 !== LO ? LO : gO[kO.type],
-            title: await (0, hO.A)(VO.c.ENGLISH, kO.title)
-          };
-          const nO = await (0, tO.c)(OO);
-          return {
-            verb: null !== (yO = nO && gO[nO.gameCategory]) && void 0 !== yO ? yO : EO,
-            title: (null === nO || void 0 === nO ? void 0 : nO.name) || "a Custom World"
-          }
-        }(OO.requestedGameNameWithVariation);
-      if ((0, dO.j)(OO)) return {
-        primary: `${yO} in a Discord World`
-      };
-      const kO = `${yO} in ${EO}`;
-      return (0, zO.C)(OO.lobbyName) ? {
-        primary: kO
-      } : {
-        primary: kO,
-        secondary: `Lobby ${OO.lobbyName}`
-      }
+    var kD = FD(66),
+      sD = FD(1862),
+      UD = FD(1447),
+      xD = FD(105),
+      dD = FD(9478),
+      uD = FD(987),
+      pD = FD(5576),
+      zD = FD(9517),
+      jD = FD(9502),
+      tD = FD(5597),
+      eD = FD(9509),
+      yD = FD(5601),
+      hD = FD(7630),
+      rD = FD(9526),
+      GD = FD(9546),
+      BD = FD(44740),
+      LD = FD(9471),
+      SD = FD(44748),
+      fD = FD(44746),
+      nD = FD(44750),
+      qD = FD(1902),
+      ID = FD(1060),
+      cD = FD(44752),
+      CD = FD(38580),
+      ZD = FD(1349);
+    const VD = {
+      none: "settings.shader_pack_preset.none",
+      low: "settings.shader_pack_preset.low",
+      high: "settings.shader_pack_preset.high",
+      ultra: "settings.shader_pack_preset.ultra",
+      custom: "settings.shader_pack_preset.custom"
+    };
+
+    function bD(DD) {
+      return null !== DD && void 0 === DD.preset ? DD : null
     }
-    var DO = EO(225);
-    class UO {
-      constructor(OO, yO, EO) {
-        this.fetchCount = OO, this.subscribeToCount = yO, this.onChange = EO, this.count = null
+
+    function TD(DD) {
+      var JD;
+      let {
+        setApplySettingsCallback: FD
+      } = DD;
+      const {
+        t: TD
+      } = (0, UD.I)(), iD = (0, SD.e)(), [mD, KD] = (0, kD.useState)(null), [ED, YD] = (0, kD.useState)(null), [MD, ND] = (0, kD.useState)(null), [aD, RD] = (0, kD.useState)(null), [HD] = (0, kD.useState)(uD.l), [oD, gD] = (0, kD.useState)(!1), [vD, PD] = (0, kD.useState)(!0), [lD, OD] = (0, kD.useState)(!1), QD = (0, ID.e)(), [XD, wD] = (0, kD.useState)(null), {
+        loading: WD,
+        error: AD,
+        setError: DJ,
+        onFiles: JJ
+      } = (0, LD.e)((async DD => {
+        const JD = await (0, dD.loadPageShaderPackCompiler)();
+        if (!JD) return void DJ(TD("shaderPack:compilerUnavailable"));
+        ND(JD);
+        const FD = (0, zD.toStoredShaderPack)(DD, await (0, jD.l)(JD, DD.files));
+        (0, yD.noteShaderPackChosen)(), await (0, zD.saveShaderPack)(FD, JD) ? (YD(null), KD(FD), FJ(mD, FD, JD)) : DJ(TD("shaderPack:saveFailed"))
+      }));
+
+      function FJ(DD, JD, kD) {
+        (0, fD.e)(DD, JD, (0, pD.b)(), kD) && ((0, pD.c)(), FD(GD.g))
       }
-      async start() {
-        this.subscribeToCount((OO => {
-          this.set(OO)
-        })).catch((OO => {
-          console.error("Failed to follow the Discord Activity's participants:", OO)
-        }));
+      async function kJ(DD, JD) {
+        PD(!0), wD(DD), DJ(null), (0, yD.noteShaderPackChosen)();
         try {
-          const OO = await this.fetchCount();
-          null === this.count && (this.count = OO)
-        } catch (OO) {
-          console.error("Failed to get the Discord Activity's participants:", OO)
+          await JD()
+        } catch (FD) {
+          console.error("Failed to change the shader pack", FD), DJ(TD("shaderPack:unexpectedError"))
+        } finally {
+          PD(!1), wD(null)
         }
-      }
-      getCount() {
-        return this.count
-      }
-      set(OO) {
-        OO !== this.count && (this.count = OO, this.onChange())
-      }
-    }
-    var RO = EO(2323);
-    class KO {
-      constructor(OO) {
-        this.discordSdk = OO
-      }
-      async getSkus() {
-        const {
-          skus: OO
-        } = await (0, RO.e)("getSkus", this.discordSdk.commands.getSkus()), yO = VO.d.get().getCurrentLanguageCode();
-        return OO.map((OO => {
-          let {
-            id: EO,
-            price: LO
-          } = OO;
-          return {
-            id: EO,
-            displayPrice: kO.h.formatPrice(LO, yO)
-          }
-        }))
-      }
-      async getEntitlements() {
-        return (await (0, RO.e)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
-      }
-      startPurchase(OO) {
-        return (0, RO.e)("startPurchase", this.discordSdk.commands.startPurchase({
-          sku_id: OO
-        }))
-      }
-      async onEntitlementCreated(OO) {
-        const yO = yO => {
-          let {
-            entitlement: EO
-          } = yO;
-          OO(EO)
-        };
-        return await (0, RO.e)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", yO)), () => {
-          (0, RO.e)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", yO)).catch((OO => {
-            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", OO)
-          }))
-        }
-      }
-    }
-    var cO = function(OO) {
-        return OO.APPLICATION_COMMANDS = "applications.commands", OO.IDENTIFY = "identify", OO.GUILDS = "guilds", OO.READ_DM_CHANNELS = "dm_channels.read", OO.WRITE_ACTIVITIES = "rpc.activities.write", OO
-      }(cO || {}),
-      FO = function(OO) {
-        return OO[OO.PLAYING = 0] = "PLAYING", OO
-      }(FO || {});
-    class fO {
-      constructor(OO) {
-        this.discordSdk = OO, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new UO((async () => {
-          const {
-            participants: OO
-          } = await (0, RO.e)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
-          return OO.length
-        }), (OO => (0, RO.e)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (yO => {
-          let {
-            participants: EO
-          } = yO;
-          OO(EO.length)
-        })))), (() => {
-          null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
-        })), this.store = void 0, this.store = new KO(OO)
-      }
-      static async setup() {
-        console.log("Setting up Discord SDK with client id", HO.e.discordClientID);
-        const OO = new kO.b(HO.e.discordClientID, {
-          disableConsoleLogOverride: !0
-        });
-        let yO = !1;
-        setTimeout((() => {
-          yO || (console.warn("Discord SDK took too long to initialize"), (0, nO.reloadBloxd)())
-        }), 15e3), await OO.ready(), yO = !0;
-        const EO = new fO(OO);
-        return EO.isMobilePlatform() ? (EO.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          EO.applyDiscordSafeAreaNotch()
-        }))) : await EO.encourageHardwareAcceleration(), EO
-      }
-      async encourageHardwareAcceleration() {
-        try {
-          const {
-            enabled: OO
-          } = await (0, RO.e)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
-          OO || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (OO) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", OO)
-        }
-      }
-      async updateActivityDescription(OO) {
-        const yO = ++this.activityUpdateId,
-          {
-            primary: EO,
-            secondary: kO
-          } = "homePage" === OO ? {
-            primary: "Chilling in the Main Menu",
-            secondary: void 0
-          } : await bO();
-        var LO, zO;
-        yO === this.activityUpdateId && (this.presence = {
-          details: EO,
-          state: kO,
-          partyCap: (LO = "homePage" === OO, zO = (0, dO.j)((0, dO.e)()), LO || zO ? DO.b : null)
-        }, await this.sendPresence())
-      }
-      async sendPresence() {
-        if (null === this.authenticatedAccessToken || null === this.presence) return;
-        const {
-          details: OO,
-          state: yO,
-          partyCap: EO
-        } = this.presence, kO = (LO = this.participants.getCount(), zO = EO, null === LO || null === zO ? null : [Math.min(LO, zO), zO]);
-        var LO, zO;
-        await (0, RO.e)("setActivity", this.discordSdk.commands.setActivity({
-          activity: {
-            type: FO.PLAYING,
-            details: OO,
-            state: yO,
-            assets: {
-              large_image: "icon",
-              large_text: OO
-            },
-            timestamps: {
-              start: this.startTime
-            },
-            party: null === kO ? void 0 : {
-              size: kO
-            }
-          }
-        })).catch((yO => {
-          console.error(`Failed to update Discord activity rich presence with description="${OO}":`, yO)
-        }))
-      }
-      async invite(OO, yO) {
-        try {
-          return await (0, RO.e)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
-        } catch (kO) {
-          console.log("Discord's invite dialog didn't open, so sharing a link instead:", kO)
-        }
-        const {
-          success: EO
-        } = await (0, RO.e)("shareLink", this.discordSdk.commands.shareLink({
-          message: yO,
-          custom_id: null !== OO && void 0 !== OO ? OO : void 0
-        }));
-        return EO ? "share_link" : "share_link_closed"
-      }
-      getLaunchCustomId() {
-        return this.discordSdk.customId
-      }
-      getCurrentChannelType() {
-        const {
-          channelId: OO,
-          guildId: yO
-        } = this.getCurrentChannelAndGuild();
-        return null !== yO ? LO.e.GUILD : null !== OO ? LO.e.DM : null
-      }
-      getRequiredScopeForCurrentChannel() {
-        const OO = this.getCurrentChannelType(),
-          yO = [cO.APPLICATION_COMMANDS, cO.IDENTIFY, cO.GUILDS, cO.WRITE_ACTIVITIES];
-        switch (OO) {
-          case LO.e.DM:
-          case LO.e.GUILD:
-            return [...yO];
-          default:
-            throw new Error(`Unknown Discord channel type: ${OO}`)
-        }
-      }
-      getCurrentChannelAndGuild() {
-        const {
-          channelId: OO,
-          guildId: yO
-        } = this.discordSdk;
-        return {
-          channelId: null !== OO && void 0 !== OO ? OO : null,
-          guildId: null !== yO && void 0 !== yO ? yO : null
-        }
-      }
-      async askDiscordUserForAuthorization() {
-        const OO = this.getRequiredScopeForCurrentChannel(),
-          {
-            code: yO
-          } = await (0, RO.e)("authorize", this.discordSdk.commands.authorize({
-            client_id: HO.e.discordClientID,
-            response_type: "code",
-            state: "",
-            prompt: "none",
-            scope: OO
+      }(0, kD.useEffect)((() => {
+        let DD = !1;
+        return async function() {
+          const JD = (0, xD.hasUsableWebGpuAdapter)(),
+            [FD, kD] = await Promise.all([(0, tD.i)(), (0, zD.loadOwnShaderPack)()]);
+          if (DD) return;
+          KD(FD), YD(kD), OD(!0), PD(!1);
+          const sD = null !== FD ? (0, dD.loadPageShaderPackCompiler)() : null,
+            UD = await JD;
+          if (DD) return;
+          RD(UD), UD || (0, CD.i)().then((JD => {
+            DD || gD(JD)
           }));
-        return yO
-      }
-      getCachedAccessToken() {
-        return this.cachedAccessToken
-      }
-      setCachedAccessToken(OO) {
-        this.cachedAccessToken = OO
-      }
-      isAuthenticatedWith(OO) {
-        return this.authenticatedAccessToken === OO
-      }
-      registerGuild(OO, yO) {
-        this.guildNameCache[OO] = yO
-      }
-      async authenticate(OO) {
-        await (0, RO.e)("authenticate", this.discordSdk.commands.authenticate({
-          access_token: OO
-        }));
-        const yO = null === this.authenticatedAccessToken;
-        this.authenticatedAccessToken = OO, yO && this.participants.start().then((() => this.sendPresence()))
-      }
-      async getUserLocale() {
-        try {
-          const {
-            locale: OO
-          } = await (0, RO.e)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
-          return OO
-        } catch (OO) {
-          return console.error("Failed to get user locale from Discord:", OO), null
+          const uD = await sD;
+          if (DD) return;
+          if (ND(uD), null === FD || null === uD) return;
+          const pD = await (0, eD.withCurrentPreset)(FD, uD),
+            yD = UD && !(0, ID.e)() && (0, zD.shaderPackNeedsCheck)(pD, uD) ? await (0, jD.h)(pD, uD) : pD;
+          DD || yD === FD || KD((DD => DD === FD ? yD : DD))
+        }().catch((JD => {
+          console.error("Failed to load the stored shader pack", JD), DD || DJ(TD("shaderPack:unexpectedError"))
+        })).finally((() => {
+          DD || (PD(!1), OD(!1))
+        })), () => {
+          DD = !0
         }
-      }
-      async getChannelName(OO) {
-        return (0, RO.e)("getChannel", this.discordSdk.commands.getChannel({
-          channel_id: OO
-        })).then((OO => OO.name)).catch((() => "Your Current Discord Chat"))
-      }
-      async getDiscordContextFromChannelId(OO) {
-        const yO = await this.getChannelName(OO);
-        return LO.l.from({
-          type: LO.e.DM,
-          channelId: OO,
-          channelName: yO
-        })
-      }
-      getDiscordContextFromGuildId(OO) {
-        const yO = this.guildNameCache[OO];
-        return (0, zO.C)(yO) ? null : LO.h.from({
-          type: LO.e.GUILD,
-          guildId: OO,
-          guildName: yO
-        })
-      }
-      async getCurrentDiscordContext() {
-        const {
-          channelId: OO,
-          guildId: yO
-        } = this.getCurrentChannelAndGuild();
-        return null !== yO ? this.getDiscordContextFromGuildId(yO) : null !== OO ? this.getDiscordContextFromChannelId(OO) : null
-      }
-      async openExternalLink(OO) {
-        await (0, RO.e)("openExternalLink", this.discordSdk.commands.openExternalLink({
-          url: OO
-        }))
-      }
-      exit(OO) {
-        console.log("Exiting Discord Activity:", OO), this.discordSdk.close(kO.l.CLOSE_NORMAL, OO)
-      }
-      isMobilePlatform() {
-        return this.discordSdk.platform === kO.e.MOBILE
-      }
-      applyDiscordSafeAreaNotch() {
-        const OO = getComputedStyle(document.documentElement),
-          yO = (yO, EO) => {
-            const kO = parseFloat(OO.getPropertyValue(`--discord-safe-area-inset-${yO}`));
-            return isNaN(kO) || 0 === EO ? 0 : kO / EO * 100
-          };
-        BO.e.set({
-          notchSize: {
-            top: yO("top", window.innerHeight),
-            right: Math.max(yO("right", window.innerWidth), 7),
-            bottom: 0,
-            left: yO("left", window.innerWidth)
-          }
-        })
-      }
+      }), []);
+      const sJ = null !== XD && void 0 !== XD ? XD : vD ? null : (0, fD.g)(mD),
+        UJ = bD(mD),
+        xJ = null !== UJ && void 0 !== UJ ? UJ : ED,
+        dJ = {
+          checking: lD,
+          webGpuUsable: aD,
+          changePending: (0, pD.b)(),
+          compiler: MD,
+          t: TD
+        };
+      return (0, ZD.jsxs)("div", {
+        className: "ShaderPackCategory SettingsMenuRightInner",
+        children: [(0, ZD.jsx)("div", {
+          className: "ShaderPackIntro",
+          children: TD("shaderPack:intro")
+        }), (0, ZD.jsx)(BD.e, {
+          value: sJ,
+          onChange: function(DD) {
+            const JD = (0, fD.g)(mD);
+            DD !== JD && ("custom" === DD && null === ED || (0, qD.reportAnalyticsClick)({
+              id: VD[DD],
+              value: JD
+            }), "custom" !== DD ? function(DD) {
+              kJ(DD, (async () => {
+                let JD = MD,
+                  FD = null;
+                if ("none" !== DD) {
+                  if (JD = await (0, dD.loadPageShaderPackCompiler)(), !JD) return void DJ(TD("shaderPack:compilerUnavailable"));
+                  ND(JD);
+                  const kD = await (0, eD.loadShaderPackPreset)(DD);
+                  FD = (0, eD.toStoredPreset)(kD, await (0, jD.l)(JD, kD.files, DD), DD)
+                }
+                if (!await (0, zD.switchShaderPack)(FD, JD)) return void DJ(TD("shaderPack:saveFailed"));
+                "low" === DD && (0, yD.noteLowPresetChosen)();
+                const kD = bD(mD);
+                null !== kD && YD(kD), KD(FD), FJ(QD ? null : mD, FD, JD)
+              }))
+            }(DD) : null !== ED ? kJ("custom", (async () => {
+              const DD = null !== MD && void 0 !== MD ? MD : await (0, dD.loadPageShaderPackCompiler)();
+              ND(DD);
+              const JD = await (0, zD.restoreOwnShaderPack)(DD);
+              if (null !== JD) {
+                if (YD(null), KD(JD), FJ(mD, JD, DD), aD && null !== DD && (0, zD.shaderPackNeedsCheck)(JD, DD)) {
+                  OD(!0);
+                  try {
+                    const FD = await (0, jD.h)(JD, DD);
+                    KD((DD => DD === JD ? FD : DD))
+                  } finally {
+                    OD(!1)
+                  }
+                }
+              } else DJ(TD("shaderPack:saveFailed"))
+            })) : iD(hD.$))
+          },
+          busy: vD || WD,
+          presetsDisabled: lD || !0 !== aD,
+          onlyNone: QD,
+          ownPackName: null !== (JD = null === xJ || void 0 === xJ ? void 0 : xJ.manifest.name) && void 0 !== JD ? JD : null,
+          t: TD
+        }), QD ? (0, ZD.jsx)("div", {
+          className: "SettingsBoxWarning",
+          children: TD(null !== mD ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === aD && (0, ZD.jsx)("div", {
+          className: "SettingsBoxWarning",
+          children: TD(HD ? "shaderPack:needsWebGpuDisabledUntilRestart" : oD ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== AD && (0, ZD.jsxs)("div", {
+          className: "ShaderPackCategoryError",
+          children: [TD("general:error"), ": ", AD]
+        }), (0, eD.isShaderPackPreset)(sJ) && !QD && (0, ZD.jsx)("div", {
+          className: "SettingBox ShaderPackSummary",
+          children: (null === mD || void 0 === mD ? void 0 : mD.preset) === sJ && null === XD ? (0, ZD.jsx)(nD.c, {
+            stored: mD,
+            ...dJ
+          }) : (0, ZD.jsx)("div", {
+            className: "ShaderPackStatus",
+            children: TD("shaderPack:statusChecking")
+          })
+        }), (0, ZD.jsx)(SD.c, {
+          to: hD.$,
+          className: "ShaderPackBrowseLink",
+          children: (0, ZD.jsx)(sD.q, {
+            className: "ShaderPackBrowseButton",
+            children: TD("shaderPackListing:browse")
+          })
+        }), xJ && (0, ZD.jsx)(cD.c, {
+          pack: xJ,
+          keptAside: null === UJ,
+          removeDisabled: vD || WD,
+          YK: function() {
+            return kJ(null, (async () => {
+              if (null === bD(mD)) return await (0, zD.forgetOwnShaderPack)(), void YD(null);
+              await (0, zD.removeShaderPack)(), KD(null), FJ(QD ? null : mD, null, MD)
+            }))
+          },
+          paused: QD,
+          ...dJ
+        }), (0, ZD.jsx)(LD.c, {
+          busy: vD || WD || lD,
+          disabled: vD || WD || lD || !0 !== aD || QD,
+          onFiles: JJ,
+          footer: xD.featureFlags.isOwnTopLevelSite && (0, ZD.jsx)(rD.b, {
+            className: "ShaderPackCategoryHelp"
+          })
+        })]
+      })
+    }
+  },
+  9526: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => tD
+    });
+    var kD = FD(66),
+      sD = FD(7637),
+      UD = FD(1447),
+      xD = FD(7630),
+      dD = FD(1349);
+    const uD = "\ue000",
+      pD = "\ue001",
+      zD = new RegExp(`([${uD}${pD}])`);
+
+    function jD(DD) {
+      let {
+        href: JD,
+        text: FD
+      } = DD;
+      return (0, dD.jsx)("a", {
+        className: "ShaderPackHelpLink",
+        href: JD,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        children: FD
+      })
+    }
+
+    function tD(DD) {
+      let {
+        className: JD
+      } = DD;
+      const {
+        t: FD
+      } = (0, UD.I)(), tD = FD("shaderPackListing:bloxdhubHelp", {
+        site: uD,
+        docs: pD
+      }).split(zD);
+      return (0, dD.jsx)("p", {
+        className: JD,
+        children: tD.map(((DD, JD) => DD === uD ? (0, dD.jsx)(jD, {
+          href: sD.j,
+          text: sD.c
+        }, JD) : DD === pD ? (0, dD.jsx)(jD, {
+          href: xD.e,
+          text: FD("shaderPackListing:docsLinkText")
+        }, JD) : (0, dD.jsx)(kD.Fragment, {
+          children: DD
+        }, JD)))
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

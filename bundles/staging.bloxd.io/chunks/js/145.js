@@ -1,1119 +1,1058 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  7453: (OO, yO) => {
-    yO.d = function(OO, yO) {
-      if (OO && yO) {
-        var EO = Array.isArray(yO) ? yO : yO.split(","),
-          kO = OO.name || "",
-          LO = (OO.type || "").toLowerCase(),
-          zO = LO.replace(/\/.*$/, "");
-        return EO.some((function(OO) {
-          var yO = OO.trim().toLowerCase();
-          return "." === yO.charAt(0) ? kO.toLowerCase().endsWith(yO) : yO.endsWith("/*") ? zO === yO.replace(/\/.*$/, "") : LO === yO
-        }))
-      }
-      return !0
-    }
-  },
-  7438: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => ty
+  39011: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => YD,
+      c: () => MD,
+      f: () => aD,
+      h: () => ND
     });
-    var kO = EO(58),
-      LO = EO(7444),
-      zO = EO.n(LO);
+    var kD = FD(66),
+      sD = FD(414),
+      UD = FD(4150),
+      xD = FD(1530),
+      dD = FD(1862),
+      uD = FD(1788),
+      pD = FD(1447),
+      zD = FD(18),
+      jD = FD(1334),
+      tD = FD(39018),
+      eD = FD(39026),
+      yD = FD(39057);
+    const hD = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function nO(OO, yO, EO, kO) {
-      return new(EO || (EO = Promise))((function(LO, zO) {
-        function nO(OO) {
-          try {
-            BO(kO.next(OO))
-          } catch (yO) {
-            zO(yO)
-          }
-        }
-
-        function dO(OO) {
-          try {
-            BO(kO.throw(OO))
-          } catch (yO) {
-            zO(yO)
-          }
-        }
-
-        function BO(OO) {
-          var yO;
-          OO.done ? LO(OO.value) : (yO = OO.value, yO instanceof EO ? yO : new EO((function(OO) {
-            OO(yO)
-          }))).then(nO, dO)
-        }
-        BO((kO = kO.apply(OO, yO || [])).next())
-      }))
+    function rD(DD, JD) {
+      const FD = 0 === DD.kills ? null : JD(1 === DD.kills && DD.finalKill ? "postMatch:potgFinalKill" : hD[Math.min(DD.kills, hD.length - 1)]);
+      if (0 === DD.beds) return null !== FD && void 0 !== FD ? FD : "";
+      if (null === FD) return 1 === DD.beds ? JD("postMatch:potgBedBreak") : JD("postMatch:potgBedBreaks", {
+        count: String(DD.beds)
+      });
+      const kD = 1 === DD.beds ? JD("postMatch:potgBedBreakJoined") : JD("postMatch:potgBedBreaks", {
+        count: String(DD.beds)
+      });
+      return JD("postMatch:potgKillsAndBeds", {
+        kills: FD,
+        beds: kD
+      })
     }
+    var GD = FD(39064),
+      BD = FD(1855),
+      LD = FD(39071),
+      SD = FD(4261),
+      fD = FD(6432),
+      nD = FD(22);
+    const qD = "--below-hud",
+      ID = `.InGameUi .${LD.q}`,
+      cD = [`${ID} .UiRequests`, `${ID} .${fD.d}`, `body > .${fD.g}`, ".InGameUi .ChatInputWrapper"],
+      CD = [".InGameUi .Chat"],
+      ZD = "data-hidden-under-hud";
 
-    function dO(OO, yO) {
-      var EO, kO, LO, zO, nO = {
-        label: 0,
-        sent: function() {
-          if (1 & LO[0]) throw LO[1];
-          return LO[1]
-        },
-        trys: [],
-        ops: []
-      };
-      return zO = {
-        next: dO(0),
-        throw: dO(1),
-        return: dO(2)
-      }, "function" === typeof Symbol && (zO[Symbol.iterator] = function() {
-        return this
-      }), zO;
+    function VD(DD, JD) {
+      (0, kD.useLayoutEffect)((() => {
+        const FD = DD.current;
+        if (!JD || null === FD) return;
+        const kD = new ResizeObserver((() => {
+          xD()
+        }));
+        let sD = [];
 
-      function dO(dO) {
-        return function(BO) {
-          return function(dO) {
-            if (EO) throw new TypeError("Generator is already executing.");
-            for (; zO && (zO = 0, dO[0] && (nO = 0)), nO;) try {
-              if (EO = 1, kO && (LO = 2 & dO[0] ? kO.return : dO[0] ? kO.throw || ((LO = kO.return) && LO.call(kO), 0) : kO.next) && !(LO = LO.call(kO, dO[1])).done) return LO;
-              switch (kO = 0, LO && (dO = [2 & dO[0], LO.value]), dO[0]) {
-                case 0:
-                case 1:
-                  LO = dO;
-                  break;
-                case 4:
-                  return nO.label++, {
-                    value: dO[1],
-                    done: !1
-                  };
-                case 5:
-                  nO.label++, kO = dO[1], dO = [0];
-                  continue;
-                case 7:
-                  dO = nO.ops.pop(), nO.trys.pop();
-                  continue;
-                default:
-                  if (!(LO = (LO = nO.trys).length > 0 && LO[LO.length - 1]) && (6 === dO[0] || 2 === dO[0])) {
-                    nO = 0;
-                    continue
-                  }
-                  if (3 === dO[0] && (!LO || dO[1] > LO[0] && dO[1] < LO[3])) {
-                    nO.label = dO[1];
-                    break
-                  }
-                  if (6 === dO[0] && nO.label < LO[1]) {
-                    nO.label = LO[1], LO = dO;
-                    break
-                  }
-                  if (LO && nO.label < LO[2]) {
-                    nO.label = LO[2], nO.ops.push(dO);
-                    break
-                  }
-                  LO[2] && nO.ops.pop(), nO.trys.pop();
-                  continue
+        function UD(DD) {
+          return DD.map((DD => document.querySelector(DD))).filter((DD => null !== DD))
+        }
+
+        function xD() {
+          var DD;
+          const JD = function() {
+              const DD = UD(cD),
+                JD = [...DD, ...UD(CD)];
+              for (const FD of JD) sD.includes(FD) || kD.observe(FD);
+              for (const FD of sD) JD.includes(FD) || kD.unobserve(FD);
+              return sD = JD, DD
+            }(),
+            xD = FD.offsetParent;
+          if (FD.style.removeProperty(qD), FD.removeAttribute(ZD), null === xD) return;
+          const dD = FD.getBoundingClientRect(),
+            uD = xD.getBoundingClientRect(),
+            pD = function(DD, JD, FD) {
+              const kD = JD.filter((JD => JD.height > 0 && JD.left < DD.right && JD.right > DD.left));
+              let sD = DD.top,
+                UD = !1;
+              for (let xD = 0; xD <= kD.length; xD++) {
+                const JD = sD + DD.height,
+                  FD = kD.filter((DD => DD.top < JD && DD.bottom + LD.k > sD));
+                if (0 === FD.length) break;
+                sD = Math.max(...FD.map((DD => DD.bottom + LD.k))), UD = !0
               }
-              dO = yO.call(OO, nO)
-            } catch (BO) {
-              dO = [6, BO], kO = 0
-            } finally {
-              EO = LO = 0
-            }
-            if (5 & dO[0]) throw dO[1];
-            return {
-              value: dO[0] ? dO[1] : void 0,
-              done: !0
-            }
-          }([dO, BO])
+              return UD ? Math.ceil(sD - FD.top) : null
+            }(dD, JD.map((DD => DD.getBoundingClientRect())), uD);
+          if (null === pD) return;
+          FD.style.setProperty(qD, `${pD}px`);
+          const zD = null === (DD = document.querySelector(".InGameUi .JoystickBase")) || void 0 === DD ? void 0 : DD.getBoundingClientRect(),
+            jD = uD.top + pD;
+          (void 0 !== zD && zD.height > 0 && zD.left < dD.right && zD.right > dD.left && zD.top < jD + dD.height && zD.bottom > jD || pD + dD.height > .5 * uD.height + LD.k) && FD.setAttribute(ZD, "")
         }
-      }
-    }
-    Object.create;
-
-    function BO(OO, yO) {
-      var EO = "function" === typeof Symbol && OO[Symbol.iterator];
-      if (!EO) return OO;
-      var kO, LO, zO = EO.call(OO),
-        nO = [];
-      try {
-        for (;
-          (void 0 === yO || yO-- > 0) && !(kO = zO.next()).done;) nO.push(kO.value)
-      } catch (dO) {
-        LO = {
-          error: dO
+        kD.observe(FD);
+        for (const DD of document.querySelectorAll(`${ID}, ${ID} .${LD.t}`)) kD.observe(DD);
+        xD();
+        const dD = setInterval(xD, 1e3);
+        window.addEventListener("resize", xD);
+        const uD = (0, nD.j)(SD.e, xD);
+        return () => {
+          kD.disconnect(), clearInterval(dD), window.removeEventListener("resize", xD), uD(), FD.style.removeProperty(qD), FD.removeAttribute(ZD)
         }
-      } finally {
-        try {
-          kO && !kO.done && (EO = zO.return) && EO.call(zO)
-        } finally {
-          if (LO) throw LO.error
-        }
-      }
-      return nO
+      }), [DD, JD])
+    }
+    FD(2683);
+    var bD = FD(1349);
+    let TD = null;
+    const iD = new Set;
+
+    function mD(DD) {
+      TD = DD;
+      for (const JD of iD) JD()
     }
 
-    function HO(OO, yO, EO) {
-      if (EO || 2 === arguments.length)
-        for (var kO, LO = 0, zO = yO.length; LO < zO; LO++) !kO && LO in yO || (kO || (kO = Array.prototype.slice.call(yO, 0, LO)), kO[LO] = yO[LO]);
-      return OO.concat(kO || Array.prototype.slice.call(yO))
-    }
-    Object.create;
-    "function" === typeof SuppressedError && SuppressedError;
-    var QO = new Map([
-      ["aac", "audio/aac"],
-      ["abw", "application/x-abiword"],
-      ["arc", "application/x-freearc"],
-      ["avif", "image/avif"],
-      ["avi", "video/x-msvideo"],
-      ["azw", "application/vnd.amazon.ebook"],
-      ["bin", "application/octet-stream"],
-      ["bmp", "image/bmp"],
-      ["bz", "application/x-bzip"],
-      ["bz2", "application/x-bzip2"],
-      ["cda", "application/x-cdf"],
-      ["csh", "application/x-csh"],
-      ["css", "text/css"],
-      ["csv", "text/csv"],
-      ["doc", "application/msword"],
-      ["docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
-      ["eot", "application/vnd.ms-fontobject"],
-      ["epub", "application/epub+zip"],
-      ["gz", "application/gzip"],
-      ["gif", "image/gif"],
-      ["heic", "image/heic"],
-      ["heif", "image/heif"],
-      ["htm", "text/html"],
-      ["html", "text/html"],
-      ["ico", "image/vnd.microsoft.icon"],
-      ["ics", "text/calendar"],
-      ["jar", "application/java-archive"],
-      ["jpeg", "image/jpeg"],
-      ["jpg", "image/jpeg"],
-      ["js", "text/javascript"],
-      ["json", "application/json"],
-      ["jsonld", "application/ld+json"],
-      ["mid", "audio/midi"],
-      ["midi", "audio/midi"],
-      ["mjs", "text/javascript"],
-      ["mp3", "audio/mpeg"],
-      ["mp4", "video/mp4"],
-      ["mpeg", "video/mpeg"],
-      ["mpkg", "application/vnd.apple.installer+xml"],
-      ["odp", "application/vnd.oasis.opendocument.presentation"],
-      ["ods", "application/vnd.oasis.opendocument.spreadsheet"],
-      ["odt", "application/vnd.oasis.opendocument.text"],
-      ["oga", "audio/ogg"],
-      ["ogv", "video/ogg"],
-      ["ogx", "application/ogg"],
-      ["opus", "audio/opus"],
-      ["otf", "font/otf"],
-      ["png", "image/png"],
-      ["pdf", "application/pdf"],
-      ["php", "application/x-httpd-php"],
-      ["ppt", "application/vnd.ms-powerpoint"],
-      ["pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"],
-      ["rar", "application/vnd.rar"],
-      ["rtf", "application/rtf"],
-      ["sh", "application/x-sh"],
-      ["svg", "image/svg+xml"],
-      ["swf", "application/x-shockwave-flash"],
-      ["tar", "application/x-tar"],
-      ["tif", "image/tiff"],
-      ["tiff", "image/tiff"],
-      ["ts", "video/mp2t"],
-      ["ttf", "font/ttf"],
-      ["txt", "text/plain"],
-      ["vsd", "application/vnd.visio"],
-      ["wav", "audio/wav"],
-      ["weba", "audio/webm"],
-      ["webm", "video/webm"],
-      ["webp", "image/webp"],
-      ["woff", "font/woff"],
-      ["woff2", "font/woff2"],
-      ["xhtml", "application/xhtml+xml"],
-      ["xls", "application/vnd.ms-excel"],
-      ["xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
-      ["xml", "application/xml"],
-      ["xul", "application/vnd.mozilla.xul+xml"],
-      ["zip", "application/zip"],
-      ["7z", "application/x-7z-compressed"],
-      ["mkv", "video/x-matroska"],
-      ["mov", "video/quicktime"],
-      ["Rd", "application/vnd.ms-outlook"]
-    ]);
-
-    function hO(OO, yO) {
-      var EO = function(OO) {
-        var yO = OO.name;
-        if (yO && -1 !== yO.lastIndexOf(".") && !OO.type) {
-          var EO = yO.split(".").pop().toLowerCase(),
-            kO = QO.get(EO);
-          kO && Object.defineProperty(OO, "type", {
-            value: kO,
-            writable: !1,
-            configurable: !1,
-            enumerable: !0
-          })
-        }
-        return OO
-      }(OO);
-      if ("string" !== typeof EO.path) {
-        var kO = OO.webkitRelativePath;
-        Object.defineProperty(EO, "path", {
-          value: "string" === typeof yO ? yO : "string" === typeof kO && kO.length > 0 ? kO : OO.name,
-          writable: !1,
-          configurable: !1,
-          enumerable: !0
-        })
-      }
-      return EO
-    }
-    var VO = [".DS_Store", "Thumbs.db"];
-
-    function tO(OO) {
-      return "object" === typeof OO && null !== OO
-    }
-
-    function gO(OO) {
-      return UO(OO.target.files).map((function(OO) {
-        return hO(OO)
-      }))
-    }
-
-    function wO(OO) {
-      return nO(this, void 0, void 0, (function() {
-        return dO(this, (function(yO) {
-          switch (yO.label) {
-            case 0:
-              return [4, Promise.all(OO.map((function(OO) {
-                return OO.getFile()
-              })))];
-            case 1:
-              return [2, yO.sent().map((function(OO) {
-                return hO(OO)
-              }))]
-          }
-        }))
-      }))
-    }
-
-    function bO(OO, yO) {
-      return nO(this, void 0, void 0, (function() {
-        var EO;
-        return dO(this, (function(kO) {
-          switch (kO.label) {
-            case 0:
-              return OO.items ? (EO = UO(OO.items).filter((function(OO) {
-                return "file" === OO.kind
-              })), "drop" !== yO ? [2, EO] : [4, Promise.all(EO.map(RO))]) : [3, 2];
-            case 1:
-              return [2, DO(KO(kO.sent()))];
-            case 2:
-              return [2, DO(UO(OO.files).map((function(OO) {
-                return hO(OO)
-              })))]
-          }
-        }))
-      }))
-    }
-
-    function DO(OO) {
-      return OO.filter((function(OO) {
-        return -1 === VO.indexOf(OO.name)
-      }))
-    }
-
-    function UO(OO) {
-      if (null === OO) return [];
-      for (var yO = [], EO = 0; EO < OO.length; EO++) {
-        var kO = OO[EO];
-        yO.push(kO)
-      }
-      return yO
-    }
-
-    function RO(OO) {
-      if ("function" !== typeof OO.webkitGetAsEntry) return cO(OO);
-      var yO = OO.webkitGetAsEntry();
-      return yO && yO.isDirectory ? fO(yO) : cO(OO)
-    }
-
-    function KO(OO) {
-      return OO.reduce((function(OO, yO) {
-        return HO(HO([], BO(OO), !1), BO(Array.isArray(yO) ? KO(yO) : [yO]), !1)
-      }), [])
-    }
-
-    function cO(OO) {
-      var yO = OO.getAsFile();
-      if (!yO) return Promise.reject("".concat(OO, " is not a File"));
-      var EO = hO(yO);
-      return Promise.resolve(EO)
-    }
-
-    function FO(OO) {
-      return nO(this, void 0, void 0, (function() {
-        return dO(this, (function(yO) {
-          return [2, OO.isDirectory ? fO(OO) : GO(OO)]
-        }))
-      }))
-    }
-
-    function fO(OO) {
-      var yO = OO.createReader();
-      return new Promise((function(OO, EO) {
-        var kO = [];
-        ! function LO() {
-          var zO = this;
-          yO.readEntries((function(yO) {
-            return nO(zO, void 0, void 0, (function() {
-              var zO, nO, BO;
-              return dO(this, (function(dO) {
-                switch (dO.label) {
-                  case 0:
-                    if (yO.length) return [3, 5];
-                    dO.label = 1;
-                  case 1:
-                    return dO.trys.push([1, 3, , 4]), [4, Promise.all(kO)];
-                  case 2:
-                    return zO = dO.sent(), OO(zO), [3, 4];
-                  case 3:
-                    return nO = dO.sent(), EO(nO), [3, 4];
-                  case 4:
-                    return [3, 6];
-                  case 5:
-                    BO = Promise.all(yO.map(FO)), kO.push(BO), LO(), dO.label = 6;
-                  case 6:
-                    return [2]
-                }
-              }))
-            }))
-          }), (function(OO) {
-            EO(OO)
-          }))
-        }()
-      }))
-    }
-
-    function GO(OO) {
-      return nO(this, void 0, void 0, (function() {
-        return dO(this, (function(yO) {
-          return [2, new Promise((function(yO, EO) {
-            OO.file((function(EO) {
-              var kO = hO(EO, OO.fullPath);
-              yO(kO)
-            }), (function(OO) {
-              EO(OO)
-            }))
-          }))]
-        }))
-      }))
-    }
-    var ZO = EO(7453);
-
-    function vO(OO) {
-      return function(OO) {
-        if (Array.isArray(OO)) return oO(OO)
-      }(OO) || function(OO) {
-        if ("undefined" !== typeof Symbol && null != OO[Symbol.iterator] || null != OO["@@iterator"]) return Array.from(OO)
-      }(OO) || sO(OO) || function() {
-        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function JO(OO, yO) {
-      var EO = Object.keys(OO);
-      if (Object.getOwnPropertySymbols) {
-        var kO = Object.getOwnPropertySymbols(OO);
-        yO && (kO = kO.filter((function(yO) {
-          return Object.getOwnPropertyDescriptor(OO, yO).enumerable
-        }))), EO.push.apply(EO, kO)
-      }
-      return EO
-    }
-
-    function pO(OO) {
-      for (var yO = 1; yO < arguments.length; yO++) {
-        var EO = null != arguments[yO] ? arguments[yO] : {};
-        yO % 2 ? JO(Object(EO), !0).forEach((function(yO) {
-          mO(OO, yO, EO[yO])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(OO, Object.getOwnPropertyDescriptors(EO)) : JO(Object(EO)).forEach((function(yO) {
-          Object.defineProperty(OO, yO, Object.getOwnPropertyDescriptor(EO, yO))
-        }))
-      }
-      return OO
-    }
-
-    function mO(OO, yO, EO) {
-      return yO in OO ? Object.defineProperty(OO, yO, {
-        value: EO,
-        enumerable: !0,
-        configurable: !0,
-        writable: !0
-      }) : OO[yO] = EO, OO
-    }
-
-    function jO(OO, yO) {
-      return function(OO) {
-        if (Array.isArray(OO)) return OO
-      }(OO) || function(OO, yO) {
-        var EO = null == OO ? null : "undefined" !== typeof Symbol && OO[Symbol.iterator] || OO["@@iterator"];
-        if (null == EO) return;
-        var kO, LO, zO = [],
-          nO = !0,
-          dO = !1;
-        try {
-          for (EO = EO.call(OO); !(nO = (kO = EO.next()).done) && (zO.push(kO.value), !yO || zO.length !== yO); nO = !0);
-        } catch (BO) {
-          dO = !0, LO = BO
-        } finally {
-          try {
-            nO || null == EO.return || EO.return()
-          } finally {
-            if (dO) throw LO
-          }
-        }
-        return zO
-      }(OO, yO) || sO(OO, yO) || function() {
-        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function sO(OO, yO) {
-      if (OO) {
-        if ("string" === typeof OO) return oO(OO, yO);
-        var EO = Object.prototype.toString.call(OO).slice(8, -1);
-        return "Object" === EO && OO.constructor && (EO = OO.constructor.name), "Map" === EO || "Set" === EO ? Array.from(OO) : "Arguments" === EO || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(EO) ? oO(OO, yO) : void 0
-      }
-    }
-
-    function oO(OO, yO) {
-      (null == yO || yO > OO.length) && (yO = OO.length);
-      for (var EO = 0, kO = new Array(yO); EO < yO; EO++) kO[EO] = OO[EO];
-      return kO
-    }
-    var iO = "file-invalid-type",
-      lO = "file-too-large",
-      TO = "file-too-small",
-      uO = "too-many-files",
-      qO = function(OO) {
-        OO = Array.isArray(OO) && 1 === OO.length ? OO[0] : OO;
-        var yO = Array.isArray(OO) ? "one of ".concat(OO.join(", ")) : OO;
-        return {
-          code: iO,
-          message: "File type must be ".concat(yO)
-        }
-      },
-      xO = function(OO) {
-        return {
-          code: lO,
-          message: "File is larger than ".concat(OO, " ").concat(1 === OO ? "byte" : "bytes")
-        }
-      },
-      NO = function(OO) {
-        return {
-          code: TO,
-          message: "File is smaller than ".concat(OO, " ").concat(1 === OO ? "byte" : "bytes")
-        }
-      },
-      IO = {
-        code: uO,
-        message: "Too many files"
-      };
-
-    function YO(OO, yO) {
-      var EO = "application/x-moz-file" === OO.type || (0, ZO.d)(OO, yO);
-      return [EO, EO ? null : qO(yO)]
-    }
-
-    function XO(OO, yO, EO) {
-      if (aO(OO.size))
-        if (aO(yO) && aO(EO)) {
-          if (OO.size > EO) return [!1, xO(EO)];
-          if (OO.size < yO) return [!1, NO(yO)]
-        } else {
-          if (aO(yO) && OO.size < yO) return [!1, NO(yO)];
-          if (aO(EO) && OO.size > EO) return [!1, xO(EO)]
-        } return [!0, null]
-    }
-
-    function aO(OO) {
-      return void 0 !== OO && null !== OO
-    }
-
-    function CO(OO) {
-      return "function" === typeof OO.isPropagationStopped ? OO.isPropagationStopped() : "undefined" !== typeof OO.cancelBubble && OO.cancelBubble
-    }
-
-    function PO(OO) {
-      return OO.dataTransfer ? Array.prototype.some.call(OO.dataTransfer.types, (function(OO) {
-        return "Files" === OO || "application/x-moz-file" === OO
-      })) : !!OO.target && !!OO.target.files
-    }
-
-    function rO(OO) {
-      OO.preventDefault()
-    }
-
-    function WO() {
-      for (var OO = arguments.length, yO = new Array(OO), EO = 0; EO < OO; EO++) yO[EO] = arguments[EO];
-      return function(OO) {
-        for (var EO = arguments.length, kO = new Array(EO > 1 ? EO - 1 : 0), LO = 1; LO < EO; LO++) kO[LO - 1] = arguments[LO];
-        return yO.some((function(yO) {
-          return !CO(OO) && yO && yO.apply(void 0, [OO].concat(kO)), CO(OO)
-        }))
-      }
-    }
-
-    function AO(OO) {
-      return "audio/*" === OO || "video/*" === OO || "image/*" === OO || "text/*" === OO || /\w+\/[-+.\w]+/g.test(OO)
-    }
-
-    function eO(OO) {
-      return /^.*\.[\w]+$/.test(OO)
-    }
-    var SO = ["children"],
-      MO = ["open"],
-      Oy = ["refKey", "role", "onKeyDown", "onFocus", "onBlur", "onClick", "onDragEnter", "onDragOver", "onDragLeave", "onDrop"],
-      yy = ["refKey", "onChange", "onClick"];
-
-    function Ey(OO) {
-      return function(OO) {
-        if (Array.isArray(OO)) return zy(OO)
-      }(OO) || function(OO) {
-        if ("undefined" !== typeof Symbol && null != OO[Symbol.iterator] || null != OO["@@iterator"]) return Array.from(OO)
-      }(OO) || Ly(OO) || function() {
-        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function ky(OO, yO) {
-      return function(OO) {
-        if (Array.isArray(OO)) return OO
-      }(OO) || function(OO, yO) {
-        var EO = null == OO ? null : "undefined" !== typeof Symbol && OO[Symbol.iterator] || OO["@@iterator"];
-        if (null == EO) return;
-        var kO, LO, zO = [],
-          nO = !0,
-          dO = !1;
-        try {
-          for (EO = EO.call(OO); !(nO = (kO = EO.next()).done) && (zO.push(kO.value), !yO || zO.length !== yO); nO = !0);
-        } catch (BO) {
-          dO = !0, LO = BO
-        } finally {
-          try {
-            nO || null == EO.return || EO.return()
-          } finally {
-            if (dO) throw LO
-          }
-        }
-        return zO
-      }(OO, yO) || Ly(OO, yO) || function() {
-        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function Ly(OO, yO) {
-      if (OO) {
-        if ("string" === typeof OO) return zy(OO, yO);
-        var EO = Object.prototype.toString.call(OO).slice(8, -1);
-        return "Object" === EO && OO.constructor && (EO = OO.constructor.name), "Map" === EO || "Set" === EO ? Array.from(OO) : "Arguments" === EO || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(EO) ? zy(OO, yO) : void 0
-      }
-    }
-
-    function zy(OO, yO) {
-      (null == yO || yO > OO.length) && (yO = OO.length);
-      for (var EO = 0, kO = new Array(yO); EO < yO; EO++) kO[EO] = OO[EO];
-      return kO
-    }
-
-    function ny(OO, yO) {
-      var EO = Object.keys(OO);
-      if (Object.getOwnPropertySymbols) {
-        var kO = Object.getOwnPropertySymbols(OO);
-        yO && (kO = kO.filter((function(yO) {
-          return Object.getOwnPropertyDescriptor(OO, yO).enumerable
-        }))), EO.push.apply(EO, kO)
-      }
-      return EO
-    }
-
-    function dy(OO) {
-      for (var yO = 1; yO < arguments.length; yO++) {
-        var EO = null != arguments[yO] ? arguments[yO] : {};
-        yO % 2 ? ny(Object(EO), !0).forEach((function(yO) {
-          By(OO, yO, EO[yO])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(OO, Object.getOwnPropertyDescriptors(EO)) : ny(Object(EO)).forEach((function(yO) {
-          Object.defineProperty(OO, yO, Object.getOwnPropertyDescriptor(EO, yO))
-        }))
-      }
-      return OO
-    }
-
-    function By(OO, yO, EO) {
-      return yO in OO ? Object.defineProperty(OO, yO, {
-        value: EO,
-        enumerable: !0,
-        configurable: !0,
-        writable: !0
-      }) : OO[yO] = EO, OO
-    }
-
-    function Hy(OO, yO) {
-      if (null == OO) return {};
-      var EO, kO, LO = function(OO, yO) {
-        if (null == OO) return {};
-        var EO, kO, LO = {},
-          zO = Object.keys(OO);
-        for (kO = 0; kO < zO.length; kO++) EO = zO[kO], yO.indexOf(EO) >= 0 || (LO[EO] = OO[EO]);
-        return LO
-      }(OO, yO);
-      if (Object.getOwnPropertySymbols) {
-        var zO = Object.getOwnPropertySymbols(OO);
-        for (kO = 0; kO < zO.length; kO++) EO = zO[kO], yO.indexOf(EO) >= 0 || Object.prototype.propertyIsEnumerable.call(OO, EO) && (LO[EO] = OO[EO])
-      }
-      return LO
-    }
-    var Qy = (0, kO.forwardRef)((function(OO, yO) {
-      var EO = OO.children,
-        LO = ty(Hy(OO, SO)),
-        zO = LO.open,
-        nO = Hy(LO, MO);
-      return (0, kO.useImperativeHandle)(yO, (function() {
-        return {
-          open: zO
-        }
-      }), [zO]), kO.createElement(kO.Fragment, null, EO(dy(dy({}, nO), {}, {
-        open: zO
-      })))
-    }));
-    Qy.displayName = "Dropzone";
-    var hy = {
-      disabled: !1,
-      getFilesFromEvent: function(OO) {
-        return nO(this, void 0, void 0, (function() {
-          return dO(this, (function(yO) {
-            return tO(OO) && tO(OO.dataTransfer) ? [2, bO(OO.dataTransfer, OO.type)] : function(OO) {
-              return tO(OO) && tO(OO.target)
-            }(OO) ? [2, gO(OO)] : Array.isArray(OO) && OO.every((function(OO) {
-              return "getFile" in OO && "function" === typeof OO.getFile
-            })) ? [2, wO(OO)] : [2, []]
-          }))
-        }))
-      },
-      maxSize: 1 / 0,
-      minSize: 0,
-      multiple: !0,
-      maxFiles: 0,
-      preventDropOnDocument: !0,
-      noClick: !1,
-      noKeyboard: !1,
-      noDrag: !1,
-      noDragEventsBubbling: !1,
-      validator: null,
-      useFsAccessApi: !0,
-      autoFocus: !1
-    };
-    Qy.defaultProps = hy, Qy.propTypes = {
-      children: zO().func,
-      accept: zO().objectOf(zO().arrayOf(zO().string)),
-      multiple: zO().bool,
-      preventDropOnDocument: zO().bool,
-      noClick: zO().bool,
-      noKeyboard: zO().bool,
-      noDrag: zO().bool,
-      noDragEventsBubbling: zO().bool,
-      minSize: zO().number,
-      maxSize: zO().number,
-      maxFiles: zO().number,
-      disabled: zO().bool,
-      getFilesFromEvent: zO().func,
-      onFileDialogCancel: zO().func,
-      onFileDialogOpen: zO().func,
-      useFsAccessApi: zO().bool,
-      autoFocus: zO().bool,
-      onDragEnter: zO().func,
-      onDragLeave: zO().func,
-      onDragOver: zO().func,
-      onDrop: zO().func,
-      onDropAccepted: zO().func,
-      onDropRejected: zO().func,
-      onError: zO().func,
-      validator: zO().func
-    };
-    var Vy = {
-      iG: !1,
-      isFileDialogActive: !1,
-      isDragActive: !1,
-      isDragAccept: !1,
-      isDragReject: !1,
-      acceptedFiles: [],
-      fileRejections: []
-    };
-
-    function ty() {
-      var OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-        yO = dy(dy({}, hy), OO),
-        EO = yO.accept,
-        LO = yO.disabled,
-        zO = yO.getFilesFromEvent,
-        nO = yO.maxSize,
-        dO = yO.minSize,
-        BO = yO.multiple,
-        HO = yO.maxFiles,
-        QO = yO.onDragEnter,
-        hO = yO.onDragLeave,
-        VO = yO.onDragOver,
-        tO = yO.onDrop,
-        gO = yO.onDropAccepted,
-        wO = yO.onDropRejected,
-        bO = yO.onFileDialogCancel,
-        DO = yO.onFileDialogOpen,
-        UO = yO.useFsAccessApi,
-        RO = yO.autoFocus,
-        KO = yO.preventDropOnDocument,
-        cO = yO.noClick,
-        FO = yO.noKeyboard,
-        fO = yO.noDrag,
-        GO = yO.noDragEventsBubbling,
-        ZO = yO.onError,
-        JO = yO.validator,
-        sO = (0, kO.useMemo)((function() {
-          return function(OO) {
-            if (aO(OO)) return Object.entries(OO).reduce((function(OO, yO) {
-              var EO = jO(yO, 2),
-                kO = EO[0],
-                LO = EO[1];
-              return [].concat(vO(OO), [kO], vO(LO))
-            }), []).filter((function(OO) {
-              return AO(OO) || eO(OO)
-            })).join(",")
-          }(EO)
-        }), [EO]),
-        oO = (0, kO.useMemo)((function() {
-          return function(OO) {
-            return aO(OO) ? [{
-              description: "Files",
-              accept: Object.entries(OO).filter((function(OO) {
-                var yO = jO(OO, 2),
-                  EO = yO[0],
-                  kO = yO[1],
-                  LO = !0;
-                return AO(EO) || (console.warn('Skipped "'.concat(EO, '" because it is not a valid MIME type. Check https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types for a list of valid MIME types.')), LO = !1), Array.isArray(kO) && kO.every(eO) || (console.warn('Skipped "'.concat(EO, '" because an invalid file extension was provided.')), LO = !1), LO
-              })).reduce((function(OO, yO) {
-                var EO = jO(yO, 2),
-                  kO = EO[0],
-                  LO = EO[1];
-                return pO(pO({}, OO), {}, mO({}, kO, LO))
-              }), {})
-            }] : OO
-          }(EO)
-        }), [EO]),
-        iO = (0, kO.useMemo)((function() {
-          return "function" === typeof DO ? DO : wy
-        }), [DO]),
-        lO = (0, kO.useMemo)((function() {
-          return "function" === typeof bO ? bO : wy
-        }), [bO]),
-        TO = (0, kO.useRef)(null),
-        uO = (0, kO.useRef)(null),
-        qO = ky((0, kO.useReducer)(gy, Vy), 2),
-        xO = qO[0],
-        NO = qO[1],
-        SO = xO.iG,
-        MO = xO.isFileDialogActive,
-        Ly = (0, kO.useRef)("undefined" !== typeof window && window.isSecureContext && UO && "showOpenFilePicker" in window),
-        zy = function() {
-          !Ly.current && MO && setTimeout((function() {
-            uO.current && (uO.current.files.length || (NO({
-              type: "closeDialog"
-            }), lO()))
-          }), 300)
-        };
-      (0, kO.useEffect)((function() {
-        return window.addEventListener("focus", zy, !1),
-          function() {
-            window.removeEventListener("focus", zy, !1)
-          }
-      }), [uO, MO, lO, Ly]);
-      var ny = (0, kO.useRef)([]),
-        Qy = function(OO) {
-          TO.current && TO.current.contains(OO.target) || (OO.preventDefault(), ny.current = [])
-        };
-      (0, kO.useEffect)((function() {
-        return KO && (document.addEventListener("dragover", rO, !1), document.addEventListener("drop", Qy, !1)),
-          function() {
-            KO && (document.removeEventListener("dragover", rO), document.removeEventListener("drop", Qy))
-          }
-      }), [TO, KO]), (0, kO.useEffect)((function() {
-        return !LO && RO && TO.current && TO.current.focus(),
-          function() {}
-      }), [TO, RO, LO]);
-      var ty = (0, kO.useCallback)((function(OO) {
-          ZO ? ZO(OO) : console.error(OO)
-        }), [ZO]),
-        by = (0, kO.useCallback)((function(OO) {
-          OO.preventDefault(), OO.persist(), my(OO), ny.current = [].concat(Ey(ny.current), [OO.target]), PO(OO) && Promise.resolve(zO(OO)).then((function(yO) {
-            if (!CO(OO) || GO) {
-              var EO = yO.length,
-                kO = EO > 0 && function(OO) {
-                  var yO = OO.files,
-                    EO = OO.accept,
-                    kO = OO.minSize,
-                    LO = OO.maxSize,
-                    zO = OO.multiple,
-                    nO = OO.maxFiles,
-                    dO = OO.validator;
-                  return !(!zO && yO.length > 1 || zO && nO >= 1 && yO.length > nO) && yO.every((function(OO) {
-                    var yO = jO(YO(OO, EO), 1)[0],
-                      zO = jO(XO(OO, kO, LO), 1)[0],
-                      nO = dO ? dO(OO) : null;
-                    return yO && zO && !nO
-                  }))
-                }({
-                  files: yO,
-                  accept: sO,
-                  minSize: dO,
-                  maxSize: nO,
-                  multiple: BO,
-                  maxFiles: HO,
-                  validator: JO
-                });
-              NO({
-                isDragAccept: kO,
-                isDragReject: EO > 0 && !kO,
-                isDragActive: !0,
-                type: "setDraggedFiles"
-              }), QO && QO(OO)
-            }
-          })).catch((function(OO) {
-            return ty(OO)
-          }))
-        }), [zO, QO, ty, GO, sO, dO, nO, BO, HO, JO]),
-        Dy = (0, kO.useCallback)((function(OO) {
-          OO.preventDefault(), OO.persist(), my(OO);
-          var yO = PO(OO);
-          if (yO && OO.dataTransfer) try {
-            OO.dataTransfer.dropEffect = "copy"
-          } catch (EO) {}
-          return yO && VO && VO(OO), !1
-        }), [VO, GO]),
-        Uy = (0, kO.useCallback)((function(OO) {
-          OO.preventDefault(), OO.persist(), my(OO);
-          var yO = ny.current.filter((function(OO) {
-              return TO.current && TO.current.contains(OO)
-            })),
-            EO = yO.indexOf(OO.target); - 1 !== EO && yO.splice(EO, 1), ny.current = yO, yO.length > 0 || (NO({
-            type: "setDraggedFiles",
-            isDragActive: !1,
-            isDragAccept: !1,
-            isDragReject: !1
-          }), PO(OO) && hO && hO(OO))
-        }), [TO, hO, GO]),
-        Ry = (0, kO.useCallback)((function(OO, yO) {
-          var EO = [],
-            kO = [];
-          OO.forEach((function(OO) {
-            var yO = ky(YO(OO, sO), 2),
-              LO = yO[0],
-              zO = yO[1],
-              BO = ky(XO(OO, dO, nO), 2),
-              HO = BO[0],
-              QO = BO[1],
-              hO = JO ? JO(OO) : null;
-            if (LO && HO && !hO) EO.push(OO);
-            else {
-              var VO = [zO, QO];
-              hO && (VO = VO.concat(hO)), kO.push({
-                file: OO,
-                errors: VO.filter((function(OO) {
-                  return OO
-                }))
-              })
-            }
-          })), (!BO && EO.length > 1 || BO && HO >= 1 && EO.length > HO) && (EO.forEach((function(OO) {
-            kO.push({
-              file: OO,
-              errors: [IO]
-            })
-          })), EO.splice(0)), NO({
-            acceptedFiles: EO,
-            fileRejections: kO,
-            type: "setFiles"
-          }), tO && tO(EO, kO, yO), kO.length > 0 && wO && wO(kO, yO), EO.length > 0 && gO && gO(EO, yO)
-        }), [NO, BO, sO, dO, nO, HO, tO, gO, wO, JO]),
-        Ky = (0, kO.useCallback)((function(OO) {
-          OO.preventDefault(), OO.persist(), my(OO), ny.current = [], PO(OO) && Promise.resolve(zO(OO)).then((function(yO) {
-            CO(OO) && !GO || Ry(yO, OO)
-          })).catch((function(OO) {
-            return ty(OO)
-          })), NO({
-            type: "reset"
-          })
-        }), [zO, Ry, ty, GO]),
-        cy = (0, kO.useCallback)((function() {
-          if (Ly.current) {
-            NO({
-              type: "openDialog"
-            }), iO();
-            var OO = {
-              multiple: BO,
-              types: oO
+    function KD() {
+      const DD = ND(),
+        JD = function() {
+          const [DD, JD] = (0, kD.useState)(TD);
+          return (0, kD.useEffect)((() => {
+            const DD = () => {
+              JD(TD)
             };
-            window.showOpenFilePicker(OO).then((function(OO) {
-              return zO(OO)
-            })).then((function(OO) {
-              Ry(OO, null), NO({
-                type: "closeDialog"
-              })
-            })).catch((function(OO) {
-              var yO;
-              (yO = OO) instanceof DOMException && ("AbortError" === yO.name || yO.code === yO.ABORT_ERR) ? (lO(OO), NO({
-                type: "closeDialog"
-              })) : ! function(OO) {
-                return OO instanceof DOMException && ("SecurityError" === OO.name || OO.code === OO.SECURITY_ERR)
-              }(OO) ? ty(OO) : (Ly.current = !1, uO.current ? (uO.current.value = null, uO.current.click()) : ty(new Error("Cannot open the file picker because the https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API is not supported and no <input> was provided.")))
-            }))
-          } else uO.current && (NO({
-            type: "openDialog"
-          }), iO(), uO.current.value = null, uO.current.click())
-        }), [NO, iO, lO, UO, Ry, ty, oO, BO]),
-        Fy = (0, kO.useCallback)((function(OO) {
-          TO.current && TO.current.isEqualNode(OO.target) && (" " !== OO.key && "Enter" !== OO.key && 32 !== OO.keyCode && 13 !== OO.keyCode || (OO.preventDefault(), cy()))
-        }), [TO, cy]),
-        fy = (0, kO.useCallback)((function() {
-          NO({
-            type: "focus"
-          })
-        }), []),
-        Gy = (0, kO.useCallback)((function() {
-          NO({
-            type: "blur"
-          })
-        }), []),
-        Zy = (0, kO.useCallback)((function() {
-          cO || (! function() {
-            var OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.navigator.userAgent;
-            return function(OO) {
-              return -1 !== OO.indexOf("MSIE") || -1 !== OO.indexOf("Trident/")
-            }(OO) || function(OO) {
-              return -1 !== OO.indexOf("Edge/")
-            }(OO)
-          }() ? cy() : setTimeout(cy, 0))
-        }), [cO, cy]),
-        vy = function(OO) {
-          return LO ? null : OO
-        },
-        Jy = function(OO) {
-          return FO ? null : vy(OO)
-        },
-        py = function(OO) {
-          return fO ? null : vy(OO)
-        },
-        my = function(OO) {
-          GO && OO.stopPropagation()
-        },
-        jy = (0, kO.useMemo)((function() {
-          return function() {
-            var OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-              yO = OO.refKey,
-              EO = void 0 === yO ? "ref" : yO,
-              kO = OO.role,
-              zO = OO.onKeyDown,
-              nO = OO.onFocus,
-              dO = OO.onBlur,
-              BO = OO.onClick,
-              HO = OO.onDragEnter,
-              QO = OO.onDragOver,
-              hO = OO.onDragLeave,
-              VO = OO.onDrop,
-              tO = Hy(OO, Oy);
-            return dy(dy(By({
-              onKeyDown: Jy(WO(zO, Fy)),
-              onFocus: Jy(WO(nO, fy)),
-              onBlur: Jy(WO(dO, Gy)),
-              onClick: vy(WO(BO, Zy)),
-              onDragEnter: py(WO(HO, by)),
-              onDragOver: py(WO(QO, Dy)),
-              onDragLeave: py(WO(hO, Uy)),
-              onDrop: py(WO(VO, Ky)),
-              role: "string" === typeof kO && "" !== kO ? kO : "presentation"
-            }, EO, TO), LO || FO ? {} : {
-              tabIndex: 0
-            }), tO)
+            return iD.add(DD), DD(), () => {
+              iD.delete(DD)
+            }
+          }), []), DD
+        }(),
+        FD = (0, GD.i)(),
+        sD = (0, tD.b)(),
+        {
+          isUiHidden: UD
+        } = (0, zD.p)(["isUiHidden"]);
+      return null === DD || JD === DD.key || FD || sD || UD ? null : DD
+    }
+
+    function ED() {
+      const {
+        isTouchScreen: DD,
+        menuStack: JD
+      } = (0, zD.p)(["isTouchScreen", "menuStack"]);
+      return !DD && (0, jD.j)(JD) && !(0, jD.l)(JD, sD.n.SHOP) && !(0, jD.l)(JD, sD.n.WORLD_CODE)
+    }
+    const YD = (0, kD.memo)((function() {
+      const DD = KD(),
+        JD = ED(),
+        FD = null !== DD && !JD,
+        sD = (0, kD.useRef)(null);
+      return VD(sD, FD), FD ? (0, bD.jsx)("div", {
+        ref: sD,
+        className: "MatchReplayCardStandalone",
+        children: (0, bD.jsx)(aD, {
+          offer: DD,
+          escHint: !0,
+          close: () => {
+            mD(DD.key)
           }
-        }), [TO, Fy, fy, Gy, Zy, by, Dy, Uy, Ky, FO, fO, LO]),
-        sy = (0, kO.useCallback)((function(OO) {
-          OO.stopPropagation()
-        }), []),
-        oy = (0, kO.useMemo)((function() {
-          return function() {
-            var OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-              yO = OO.refKey,
-              EO = void 0 === yO ? "ref" : yO,
-              kO = OO.onChange,
-              LO = OO.onClick,
-              zO = Hy(OO, yy);
-            return dy(dy({}, By({
-              accept: sO,
-              multiple: BO,
-              type: "file",
-              style: {
-                display: "none"
-              },
-              onChange: vy(WO(kO, Ky)),
-              onClick: vy(WO(LO, sy)),
-              tabIndex: -1
-            }, EO, uO)), zO)
+        })
+      }) : null
+    }));
+
+    function MD() {
+      const DD = KD(),
+        JD = ED(),
+        {
+          crosshairGameView: FD
+        } = (0, zD.p)(["crosshairGameView"]);
+      return null === DD || !JD || FD ? null : (0, bD.jsx)("div", {
+        className: "MatchReplayMenuRow",
+        children: (0, bD.jsx)(aD, {
+          offer: DD,
+          close: () => {
+            mD(DD.key)
           }
-        }), [uO, EO, BO, Ky, LO]);
-      return dy(dy({}, xO), {}, {
-        iG: SO && !LO,
-        getRootProps: jy,
-        getInputProps: oy,
-        rootRef: TO,
-        inputRef: uO,
-        open: vy(cy)
+        })
       })
     }
 
-    function gy(OO, yO) {
-      switch (yO.type) {
-        case "focus":
-          return dy(dy({}, OO), {}, {
-            iG: !0
-          });
-        case "blur":
-          return dy(dy({}, OO), {}, {
-            iG: !1
-          });
-        case "openDialog":
-          return dy(dy({}, Vy), {}, {
-            isFileDialogActive: !0
-          });
-        case "closeDialog":
-          return dy(dy({}, OO), {}, {
-            isFileDialogActive: !1
-          });
-        case "setDraggedFiles":
-          return dy(dy({}, OO), {}, {
-            isDragActive: yO.isDragActive,
-            isDragAccept: yO.isDragAccept,
-            isDragReject: yO.isDragReject
-          });
-        case "setFiles":
-          return dy(dy({}, OO), {}, {
-            acceptedFiles: yO.acceptedFiles,
-            fileRejections: yO.fileRejections
-          });
-        case "reset":
-          return dy({}, Vy);
-        default:
-          return OO
+    function ND() {
+      const DD = (0, UD.n)("matchReplay");
+      return null !== DD && (0, eD.e)(DD.key) ? null : DD
+    }
+
+    function aD(DD) {
+      let {
+        offer: JD,
+        close: FD,
+        escHint: kD = !1
+      } = DD;
+      const {
+        t: sD
+      } = (0, pD.I)(), UD = (0, BD.i)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
+        isTouchScreen: jD
+      } = (0, zD.p)(["isTouchScreen"]);
+      return (0, bD.jsxs)(xD.e, {
+        level: 2,
+        surface: "hud",
+        className: "MatchReplayCard",
+        children: [null !== JD.play && (0, bD.jsxs)("div", {
+          className: "MatchReplayCardText",
+          children: [(0, bD.jsx)("div", {
+            className: "MatchReplayCardTitle SmallTextBold",
+            children: sD("postMatch:playOfTheGame", {
+              name: JD.play.name
+            })
+          }), (0, bD.jsx)("div", {
+            className: "MatchReplayCardPlay SmallTextLight",
+            children: rD(JD.play, sD)
+          })]
+        }), (0, bD.jsxs)(dD.l, {
+          className: "MatchReplayCardWatch",
+          onClick: () => {
+            var DD, FD;
+            (0, eD.k)(JD.key, null !== (DD = null === (FD = JD.play) || void 0 === FD ? void 0 : FD.playerEntityId) && void 0 !== DD ? DD : null).catch(yD.h)
+          },
+          analyticsClick: {
+            id: "post_match.watch_replay"
+          },
+          touchPressOn: "pointerup",
+          children: [kD && UD && !jD && (0, bD.jsx)("div", {
+            className: "KeyboardButtonRepresentation MatchReplayCardKey",
+            children: "Esc"
+          }), (0, bD.jsx)(uD.e, {
+            name: "play"
+          }), " ", null !== JD.play ? sD("postMatch:watch") : sD("postMatch:watchMatch")]
+        }), void 0 !== FD && (0, bD.jsx)(dD.m, {
+          className: "MatchReplayCardClose",
+          onClick: FD,
+          touchPressOn: "pointerup"
+        })]
+      })
+    }
+  },
+  39064: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => yD,
+      f: () => hD,
+      i: () => uD,
+      j: () => zD,
+      l: () => eD
+    });
+    var kD = FD(66),
+      sD = FD(1573),
+      UD = FD(18);
+    let xD = !1;
+    const dD = new sD.c;
+
+    function uD() {
+      const [DD, JD] = (0, kD.useState)(xD);
+      return (0, kD.useEffect)((() => (JD(xD), dD.add(JD))), []), DD
+    }
+    const pD = 800;
+
+    function zD(DD) {
+      return function(DD) {
+        const [JD, FD] = (0, kD.useState)((() => performance.now() >= DD));
+        return (0, kD.useEffect)((() => {
+          const JD = DD - performance.now();
+          if (JD <= 0) return void FD(!0);
+          const kD = window.setTimeout((() => {
+            FD(!0)
+          }), JD);
+          return () => {
+            window.clearTimeout(kD)
+          }
+        }), [DD]), JD
+      }(DD + pD)
+    }
+    let jD = 0,
+      tD = 0;
+
+    function eD(DD) {
+      (0, kD.useEffect)((() => {
+        if (DD) return rD(jD + 1, tD), () => {
+          rD(jD - 1, tD)
+        }
+      }), [DD])
+    }
+
+    function yD(DD) {
+      (0, kD.useEffect)((() => {
+        if (DD) return UD.e.set({
+          isChatFoldedByPostMatch: !0
+        }), () => {
+          UD.e.set({
+            isChatFoldedByPostMatch: !1
+          })
+        }
+      }), [DD])
+    }
+
+    function hD(DD) {
+      (0, kD.useEffect)((() => {
+        if (DD) return rD(jD, tD + 1), () => {
+          rD(jD, tD - 1)
+        }
+      }), [DD])
+    }
+
+    function rD(DD, JD) {
+      jD = DD, tD = JD, UD.e.set({
+        isUiHiddenByPostMatch: DD > 0
+      });
+      const FD = DD + JD > 0;
+      FD !== xD && (xD = FD, dD.forEach((DD => {
+        DD(FD)
+      })))
+    }
+  },
+  39040: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => sD
+    });
+    var kD = FD(39045);
+
+    function sD() {
+      return (0, kD.f)("Leave current game and play recording?")
+    }
+  },
+  39057: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => UD,
+      h: () => dD,
+      i: () => xD
+    });
+    var kD = FD(1748),
+      sD = FD(12289);
+    const UD = "Failed to load recording";
+
+    function xD(DD, JD, FD) {
+      var UD;
+      console.error(JD), kD.NotificationProvider.showAlertPopup({
+        title: DD,
+        subtitle: null !== (UD = (0, sD.m)(JD)) && void 0 !== UD ? UD : FD,
+        confirmText: "OK"
+      })
+    }
+
+    function dD(DD) {
+      xD(UD, DD, sD.e.cantOpen.text)
+    }
+  },
+  39029: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => tD,
+      e: () => jD,
+      i: () => eD
+    });
+    var kD = FD(66),
+      sD = FD(2711),
+      UD = FD(39038),
+      xD = FD(424);
+    const dD = "Someone";
+    class uD {
+      constructor(DD, JD) {
+        this.found = DD, this.scope = JD, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = DD.me, this.myTeam = null === DD.me ? void 0 : DD.teams.get(DD.me), this.subject = DD.ownRecording || "me" === JD ? DD.me : null
+      }
+      shows(DD) {
+        const {
+          me: JD,
+          myTeam: FD
+        } = this, kD = "me" === this.scope;
+        switch (DD.kind) {
+          case "kill":
+            return !kD || DD.killer === JD || DD.victim === JD;
+          case "death":
+            return !kD || DD.victim === JD;
+          case "bed":
+            return !kD || DD.breaker === JD || DD.team === FD;
+          case "feed":
+            return !kD || DD.actor === JD || DD.targetId === JD;
+          case "armour":
+            return !kD && !this.found.ownRecording || DD.player === JD;
+          case "upgrade":
+            return !kD && !this.found.ownRecording || DD.team === FD
+        }
+      }
+      marker(DD) {
+        const {
+          subject: JD
+        } = this, FD = null === JD ? void 0 : this.myTeam;
+        switch (DD.kind) {
+          case "kill": {
+            const FD = DD.streak > 0 ? ` \xb7 ${DD.streak} kill streak` : "",
+              kD = `${DD.finalKill?"Final kill: ":""}${this.name(DD.killer)} eliminated ${this.name(DD.victim,"you")}${FD}`;
+            if (DD.victim === JD) return {
+              Yj: DD.Yj,
+              icon: "skull",
+              tone: "bad",
+              label: kD
+            };
+            const sD = DD.finalKill ? "star" : DD.streak > 0 ? "fire" : "swords";
+            return {
+              Yj: DD.Yj,
+              icon: sD,
+              tone: DD.killer === JD ? "good" : "neutral",
+              label: kD
+            }
+          }
+          case "death":
+            return {
+              Yj: DD.Yj, icon: "skull", tone: DD.victim === JD ? "bad" : "neutral", label: `${this.name(DD.victim)} died`
+            };
+          case "bed": {
+            var kD;
+            const sD = null === DD.breaker ? null !== (kD = DD.breakerName) && void 0 !== kD ? kD : "Something" : this.name(DD.breaker),
+              UD = DD.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,xD.K)(DD.team)} bed`,
+              dD = DD.team === FD ? "bad" : DD.breaker === JD && null !== JD ? "good" : "neutral";
+            return {
+              Yj: DD.Yj,
+              icon: "hammer",
+              tone: dD,
+              label: `${sD} broke ${UD}`
+            }
+          }
+          case "feed": {
+            const JD = null === DD.targetId ? DD.targetName : this.name(DD.targetId, "you"),
+              FD = null === JD ? "" : ` \u2192 ${JD}`,
+              kD = "" === DD.withItem ? "" : ` (${DD.withItem})`;
+            return {
+              Yj: DD.Yj,
+              icon: "flag",
+              tone: "neutral",
+              label: `${this.name(DD.actor)}${FD}${kD}`
+            }
+          }
+          case "armour":
+            return {
+              Yj: DD.Yj, icon: "shield", tone: DD.player === JD ? "good" : "neutral", label: `${this.name(DD.player)} got ${DD.material} armour`
+            };
+          case "upgrade": {
+            const JD = DD.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,xD.K)(DD.team)} team`;
+            return {
+              Yj: DD.Yj,
+              icon: "angles-up",
+              tone: DD.team === FD ? "good" : "neutral",
+              label: `${JD} upgraded armour to ${DD.tier}`
+            }
+          }
+        }
+      }
+      name(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return DD === this.me && this.found.ownRecording ? JD : this.found.names.get(DD) || dD
+      }
+    }
+    var pD = FD(1573);
+    const zD = new class {
+      constructor(DD, JD, FD) {
+        this.scan = DD, this.replayId = JD, this.playbackMark = FD, this.listeners = new pD.c, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+      }
+      async open(DD, JD) {
+        var FD, kD;
+        const sD = ++this.opens;
+        this.opening.add(sD), this.crop = null;
+        const UD = this.startScan(DD, sD);
+        try {
+          await JD()
+        } catch (pD) {
+          var xD;
+          throw this.opening.delete(sD), null === (xD = this.scanning.get(sD)) || void 0 === xD || xD.abort(), this.showSettled(), pD
+        }
+        this.opening.delete(sD);
+        const dD = this.replayId(),
+          uD = this.playbackMark();
+        null !== dD && sD > (null !== (FD = null === (kD = this.settled) || void 0 === kD ? void 0 : kD.open) && void 0 !== FD ? FD : this.shownOpen) && (this.settled = {
+          open: sD,
+          replayId: dD,
+          scan: UD,
+          openedMark: uD
+        }), this.showSettled()
+      }
+      noteCrop(DD, JD, FD) {
+        var kD;
+        const sD = (null === (kD = this.shown) || void 0 === kD ? void 0 : kD.replayId) === DD ? this.shown : null;
+        this.crop = sD && {
+          fromId: DD,
+          scan: sD.scan,
+          crops: [...sD.crops, {
+            start: JD,
+            end: FD
+          }]
+        }, this.noteReplayId(this.replayId())
+      }
+      noteReplayId(DD) {
+        const {
+          crop: JD
+        } = this;
+        null !== JD && null !== DD && DD !== JD.fromId && (this.crop = null, this.show(DD, JD.scan, JD.crops, null))
+      }
+      momentsFor(DD) {
+        return null !== this.shown && this.shown.replayId === DD ? this.shown.moments : null
+      }
+      scopeFor(DD) {
+        return null !== this.shown && this.shown.replayId === DD ? this.shown.scan.scope : null
+      }
+      openedMarkFor(DD) {
+        return null !== this.shown && this.shown.replayId === DD ? this.shown.openedMark : null
+      }
+      chooseScope(DD, JD) {
+        var FD;
+        (null === (FD = this.shown) || void 0 === FD ? void 0 : FD.replayId) === DD && (this.shown.scan.scope = JD, this.changed())
+      }
+      subscribe(DD) {
+        return this.listeners.add(DD)
+      }
+      startScan(DD, JD) {
+        const FD = {
+            found: null,
+            scope: null
+          },
+          kD = new AbortController;
+        return this.scanning.set(JD, kD), this.scan(DD, kD.signal).then((DD => {
+          var JD;
+          FD.found = DD, (null === (JD = this.shown) || void 0 === JD ? void 0 : JD.scan) === FD && this.show(this.shown.replayId, FD, this.shown.crops, this.shown.openedMark)
+        }), (DD => {
+          console.error(DD)
+        })).finally((() => {
+          this.scanning.delete(JD)
+        })), FD
+      }
+      showSettled() {
+        const {
+          settled: DD
+        } = this;
+        if (null !== DD && ![...this.opening].some((JD => JD > DD.open)) && (this.settled = null, this.replayId() === DD.replayId)) {
+          for (const [JD, FD] of this.scanning) JD < DD.open && FD.abort();
+          this.shownOpen = DD.open, this.show(DD.replayId, DD.scan, [], DD.openedMark)
+        }
+      }
+      show(DD, JD, FD, kD) {
+        const sD = JD.found && FD.reduce(((DD, JD) => function(DD, JD, FD) {
+          const kD = DD.moments.filter((DD => DD.Yj >= JD && DD.Yj <= FD)).map((DD => ({
+            ...DD,
+            Yj: DD.Yj - JD
+          })));
+          return {
+            ...DD,
+            moments: kD
+          }
+        }(DD, JD.start, JD.end)), JD.found);
+        this.shown = {
+          replayId: DD,
+          scan: JD,
+          crops: FD,
+          moments: sD,
+          openedMark: kD
+        }, this.changed()
+      }
+      changed() {
+        this.listeners.forEach((DD => {
+          DD()
+        }))
+      }
+    }((async function(DD, JD) {
+      var kD;
+      if (DD.byteLength > (null !== (kD = (0, UD.c)().maxBytes) && void 0 !== kD ? kD : 1 / 0)) return null;
+      const sD = DD.slice(),
+        xD = await FD.e(302).then((() => FD(45781)));
+      if (JD.aborted) return null;
+      const dD = new xD.default;
+      return new Promise(((DD, FD) => {
+        JD.addEventListener("abort", (() => {
+          dD.terminate(), DD(null)
+        })), dD.onmessage = JD => {
+          dD.terminate(), DD(JD.data)
+        }, dD.onerror = DD => {
+          dD.terminate(), FD(new Error(`Reading the replay's moments failed: ${DD.message}`))
+        }, dD.postMessage(sD, [sD.buffer])
+      }))
+    }), (() => {
+      var DD, JD;
+      return null !== (DD = null === (JD = sD.gameBridge.latest("replay")) || void 0 === JD ? void 0 : JD.id) && void 0 !== DD ? DD : null
+    }), (() => {
+      var DD, JD;
+      return null !== (DD = null === (JD = sD.gameBridge.latest("replayEdits")) || void 0 === JD ? void 0 : JD.playbackMark) && void 0 !== DD ? DD : null
+    }));
+
+    function jD(DD, JD) {
+      return zD.open(DD, (() => (0, UD.c)().open(DD, JD)))
+    }
+
+    function tD(DD, JD, FD) {
+      zD.noteCrop(DD, JD, FD)
+    }
+
+    function eD(DD) {
+      const [, JD] = (0, kD.useReducer)((DD => DD + 1), 0);
+      (0, kD.useEffect)((() => (JD(), zD.subscribe(JD))), []), (0, kD.useEffect)((() => {
+        zD.noteReplayId(DD)
+      }), [DD]);
+      const FD = zD.momentsFor(DD),
+        sD = zD.openedMarkFor(DD),
+        UD = zD.scopeFor(DD),
+        xD = null === FD || null === FD.me ? "all" : null !== UD && void 0 !== UD ? UD : FD.ownRecording ? "me" : "all",
+        pD = (0, kD.useMemo)((() => null === FD ? [] : function(DD, JD) {
+          const FD = new uD(DD, null === DD.me ? "all" : JD);
+          return DD.moments.filter((DD => FD.shows(DD))).map((DD => FD.marker(DD)))
+        }(FD, xD)), [FD, xD]),
+        jD = (0, kD.useCallback)((JD => {
+          null !== DD && zD.chooseScope(DD, JD)
+        }), [DD]);
+      return (0, kD.useMemo)((() => {
+        if (null === FD || 0 === FD.moments.length) return null;
+        const DD = null === FD.me ? null : FD.ownRecording ? "Me" : FD.names.get(FD.me) || dD,
+          JD = FD.ownRecording ? null : sD;
+        return {
+          markers: pD,
+          followed: DD,
+          scope: xD,
+          onScopeChange: jD,
+          gameMark: JD
+        }
+      }), [FD, pD, jD, sD, xD])
+    }
+  },
+  39018: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => UD
+    });
+    var kD = FD(2772),
+      sD = FD(6402);
+
+    function UD() {
+      const DD = (0, sD.n)(),
+        JD = (0, kD.h)("replay", (DD => null !== DD));
+      return DD || JD
+    }
+  },
+  39026: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => yD,
+      g: () => hD,
+      k: () => rD
+    });
+    var kD = FD(2711),
+      sD = FD(2742),
+      UD = FD(12284),
+      xD = FD(12289),
+      dD = FD(6402),
+      uD = FD(39029),
+      pD = FD(39040),
+      zD = FD(39050),
+      jD = FD(2088);
+    let tD = !1;
+    const eD = new Set;
+
+    function yD(DD) {
+      return eD.has(DD)
+    }
+    async function hD(DD) {
+      await LD(await (0, UD.e)(DD))
+    }
+    async function rD(DD, JD) {
+      if (!tD && GD(DD)) {
+        tD = !0;
+        try {
+          if (!await (0, pD.d)() || !GD(DD)) return;
+          const kD = await (0, UD.e)(DD).catch((JD => {
+            var FD;
+            JD instanceof Error && JD.message === xD.e.matchNotKept.text && (eD.add(DD), (null === (FD = sD.e.values.matchReplay) || void 0 === FD ? void 0 : FD.key) === DD && sD.e.apply({
+              matchReplay: null
+            }));
+            throw JD
+          }));
+          if (!GD(DD)) return;
+          (0, jD.i)();
+          const {
+            pathname: dD,
+            search: uD
+          } = window.location;
+          dD.startsWith("/play/") && (0, zD.g)(dD + uD);
+          try {
+            await LD({
+              bytes: kD.bytes,
+              source: {
+                ...kD.source,
+                followEntityId: JD
+              }
+            })
+          } catch (FD) {
+            throw BD() && (0, zD.g)("/"), FD
+          }
+        } finally {
+          tD = !1
+        }
       }
     }
 
-    function wy() {}
+    function GD(DD) {
+      var JD;
+      return (null === (JD = sD.e.values.matchReplay) || void 0 === JD ? void 0 : JD.key) === DD && BD() && !(0, dD.f)()
+    }
+
+    function BD() {
+      const {
+        websocketUrl: DD,
+        replay: JD
+      } = kD.gameBridge.latest("connectedGame");
+      return null !== DD && !JD
+    }
+    async function LD(DD) {
+      (0, dD.j)(!0), await (0, uD.e)(DD.bytes, DD.source), kD.gameBridge.send("setReplayPlaying", !0)
+    }
+  },
+  7660: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => tD
+    });
+    var kD = FD(1319),
+      sD = FD.n(kD),
+      UD = FD(1788),
+      xD = FD(1875),
+      dD = FD(4987),
+      uD = FD(791),
+      pD = FD(4928),
+      zD = FD(6306),
+      jD = FD(1349);
+
+    function tD(DD) {
+      let {
+        game: JD
+      } = DD;
+      const FD = (0, uD.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        kD = (0, pD.f)(JD, FD),
+        tD = (0, dD.e)(kD),
+        eD = void 0 !== tD.blurhash;
+      return (0, jD.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [tD.isLoading && !eD && (0, jD.jsx)(xD.c, {
+          loaderType: "Secondary"
+        }), !tD.failed && (null !== tD.src || eD) && (0, jD.jsx)("div", {
+          className: sD()("SchematicImage", zD.i, {
+            SchematicImageFadeIn: tD.fadeIn && !eD
+          }),
+          style: (0, zD.h)(tD),
+          children: (0, jD.jsx)(zD.e, {
+            image: tD
+          })
+        }), tD.failed && (0, jD.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, jD.jsx)(UD.e, {
+            name: "face-dizzy"
+          })
+        })]
+      })
+    }
+  },
+  38704: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD
+    });
+    var kD = FD(6745),
+      sD = FD(6733);
+
+    function UD(DD) {
+      let {
+        children: JD,
+        showing: FD,
+        globallyUniqueKey: UD,
+        alwaysMountChildren: xD = !1,
+        doGameplayStartStopOnShow: dD = !0,
+        keepsMovement: uD = !1
+      } = DD;
+      return (0, sD.b)(!0, FD, UD, uD), (0, kD.b)(dD, FD), FD || xD ? JD : null
+    }
+  },
+  39071: (DD, JD, FD) => {
+    FD.d(JD, {
+      C: () => fD,
+      F: () => tD,
+      G: () => cD,
+      d: () => BD,
+      e: () => GD,
+      f: () => hD,
+      h: () => rD,
+      k: () => uD,
+      n: () => pD,
+      q: () => zD,
+      t: () => jD,
+      x: () => LD,
+      z: () => SD
+    });
+    var kD = FD(66),
+      sD = FD(4812),
+      UD = FD(4261),
+      xD = FD(22),
+      dD = FD(6432);
+    const uD = 8,
+      pD = "InGameHeaderContainer",
+      zD = "TopRightElements",
+      jD = "TopRightAlerts";
+
+    function tD(DD) {
+      const [JD] = (0, sD.b)(), [FD, UD] = (0, kD.useState)(!1);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const JD = document.querySelector(`.${pD}`),
+          FD = document.querySelector(`.${zD}`),
+          kD = () => {
+            const kD = DD.getBoundingClientRect(),
+              sD = JD ? JD.getBoundingClientRect().right : 0,
+              xD = FD ? FD.getBoundingClientRect().left : window.innerWidth,
+              dD = kD.left < sD + uD,
+              pD = kD.right > xD - uD;
+            UD(dD || pD)
+          };
+        kD();
+        const sD = new ResizeObserver(kD);
+        return sD.observe(DD), JD && sD.observe(JD), FD && sD.observe(FD), () => {
+          sD.disconnect()
+        }
+      }), [DD, JD]), FD
+    }
+    const eD = `.InGameUi .${pD}`,
+      yD = [eD, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      hD = `.InGameUi .${zD}`,
+      rD = `${hD} .${dD.d}`,
+      GD = "cornerPushed",
+      BD = 1e3;
+
+    function LD(DD, JD, FD) {
+      for (const kD of FD) JD.includes(kD) || DD.observe(kD);
+      for (const kD of JD) FD.includes(kD) || DD.unobserve(kD);
+      return FD
+    }
+
+    function SD(DD, JD) {
+      return nD(DD).some((DD => qD(DD, JD)))
+    }
+
+    function fD(DD, JD) {
+      return nD(DD).some((DD => {
+        var FD;
+        return DD.getBoundingClientRect().bottom > JD.top && 0 !== (null === (FD = DD.closest(`.${dD.i}-exit`)) || void 0 === FD ? void 0 : FD.getBoundingClientRect().height) && qD(DD, JD)
+      }))
+    }
+
+    function nD(DD) {
+      return Array.from(DD.querySelectorAll(`:scope > .${dD.i} .NotificationToast`))
+    }
+
+    function qD(DD, JD) {
+      const FD = DD.getBoundingClientRect(),
+        kD = new DOMMatrixReadOnly(getComputedStyle(DD).transform).m41;
+      return FD.width > 0 && JD.left < FD.right - kD + uD && JD.right > FD.left - kD - uD
+    }
+    const ID = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function cD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD,
+        FD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        sD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dD, pD] = (0, kD.useState)(ID), zD = (0, kD.useRef)(null);
+      return (0, kD.useLayoutEffect)((() => {
+        if (!DD) return;
+        const kD = new ResizeObserver((() => {
+          nD()
+        }));
+        kD.observe(DD), JD && JD !== DD && kD.observe(JD);
+        let dD = [],
+          tD = null;
+
+        function GD(DD, JD, FD) {
+          pD((kD => kD.top === DD && kD.bottom === JD && kD.belowToasts === FD ? kD : {
+            top: DD,
+            bottom: JD,
+            belowToasts: FD
+          }))
+        }
+
+        function fD(DD) {
+          var FD, kD;
+          const sD = null !== (FD = null === JD || void 0 === JD || null === (kD = JD.offsetParent) || void 0 === kD ? void 0 : kD.getBoundingClientRect().top) && void 0 !== FD ? FD : 0;
+          return Math.ceil(DD + uD / 2) - Math.round(sD)
+        }
+
+        function nD() {
+          var JD;
+          const UD = DD.getBoundingClientRect(),
+            xD = Math.ceil(UD.bottom),
+            pD = function() {
+              var DD, JD;
+              const FD = yD.map((DD => document.querySelector(DD))).filter((DD => null !== DD));
+              tD = sD ? document.querySelector(rD) : null;
+              const UD = null === (DD = tD) || void 0 === DD ? void 0 : DD.closest(hD),
+                xD = null === (JD = tD) || void 0 === JD ? void 0 : JD.closest(`.${jD}`);
+              return dD = LD(kD, dD, tD && UD && xD ? [...FD, tD, UD, xD] : FD), FD
+            }(),
+            zD = function(DD) {
+              if (!tD) return null;
+              const JD = tD.getBoundingClientRect();
+              return JD.height <= 0 ? null : SD(tD, DD) ? fD(JD.bottom) : null
+            }(UD),
+            BD = pD.filter((DD => {
+              const JD = DD.getBoundingClientRect();
+              return JD.width > 0 && JD.height > 0 && UD.left < JD.right + uD && UD.right > JD.left - uD
+            }));
+          if (0 === BD.length && !FD) return void GD(null, xD, zD);
+          const nD = pD.find((DD => DD.matches(eD)));
+          GD(fD(Math.max(null !== (JD = null === nD || void 0 === nD ? void 0 : nD.getBoundingClientRect().bottom) && void 0 !== JD ? JD : 0, ...BD.map((DD => DD.getBoundingClientRect().bottom)))), xD, zD)
+        }
+        zD.current = nD;
+        const qD = setInterval(nD, BD);
+        nD(), window.addEventListener("resize", nD);
+        const ID = (0, xD.j)(UD.e, nD);
+        return () => {
+          zD.current = null, kD.disconnect(), clearInterval(qD), window.removeEventListener("resize", nD), ID()
+        }
+      }), [DD, JD, FD, sD]), (0, kD.useLayoutEffect)((() => {
+        var DD;
+        null === (DD = zD.current) || void 0 === DD || DD.call(zD)
+      }), [dD.top, dD.belowToasts]), dD
+    }
+  },
+  12284: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => hD,
+      i: () => yD,
+      k: () => eD,
+      l: () => tD
+    });
+    const kD = {
+      reason: "matchNotKept"
+    };
+    const sD = "replays/m/",
+      UD = "A-Za-z0-9_",
+      xD = new RegExp(`^${sD.replace(/\//g,"\\/")}\\d{8}\\/[${UD}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var dD = FD(708),
+      uD = FD(1927),
+      pD = FD(121),
+      zD = FD(1393),
+      jD = FD(12289);
+
+    function tD() {
+      const DD = pD.currentUrl.getSearchParam(pD.MATCH_REPLAY_PARAM);
+      return null === DD ? null : (pD.currentUrl.removeSearchParam(pD.MATCH_REPLAY_PARAM), function(DD) {
+        return "string" === typeof DD && xD.test(DD)
+      }(DD) ? DD : null)
+    }
+
+    function eD() {
+      return pD.currentUrl.getSearchParam(pD.MATCH_REPLAY_PARAM)
+    }
+
+    function yD(DD) {
+      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eD();
+      if (null === JD) return DD;
+      const FD = new URL(DD, window.location.origin);
+      return FD.searchParams.set(pD.MATCH_REPLAY_PARAM, JD), FD.pathname + FD.search + FD.hash
+    }
+    async function hD(DD) {
+      (0, jD.i)(jD.e.matchDownloading);
+      try {
+        return {
+          bytes: await uD.b.getMatchReplay(await zD.userContextManager.getCurrentUserContext(), DD),
+          source: {
+            fileName: DD.slice(DD.lastIndexOf("/") + 1)
+          }
+        }
+      } catch (FD) {
+        const DD = FD instanceof dD.c && 435 === FD.httpCode && ("object" === typeof(JD = FD.responseBody) && null !== JD && JD.reason === kD.reason) ? jD.e.matchNotKept : jD.e.matchDownloadFailed;
+        throw new Error(DD.text, {
+          cause: FD
+        })
+      } finally {
+        (0, jD.g)(jD.e.matchDownloading)
+      }
+      var JD
+    }
+  },
+  12098: (DD, JD, FD) => {
+    FD.d(JD, {
+      e: () => uD
+    });
+    var kD = FD(18),
+      sD = FD(3031),
+      UD = FD(1748),
+      xD = FD(1812),
+      dD = FD(6457);
+    const uD = async () => {
+      if ((0, xD.j)()) {
+        if (!0 !== await UD.NotificationProvider.showPromptPopup({
+            title: "controller:menusLeaveGameTitle",
+            confirmText: "controller:menusLeaveGameLeave",
+            cancelText: "controller:menusLeaveGameStay",
+            destructive: !0
+          }).getResult() || "inGame" !== kD.e.get("gameState")) return
+      }
+      const DD = await (0, dD.d)();
+      "stay" !== DD && "inGame" === kD.e.get("gameState") && ("save" === DD && (0, dD.i)(), (0, sD.h)())
+    }
+  },
+  39050: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => dD,
+      e: () => UD,
+      g: () => sD
+    });
+    let kD = "/";
+
+    function sD(DD) {
+      kD = DD
+    }
+
+    function UD() {
+      return kD
+    }
+    let xD = !1;
+    async function dD(DD, JD) {
+      if (!xD) {
+        xD = !0;
+        try {
+          const [{
+            reloadBloxd: kD
+          }, {
+            NotificationProvider: sD
+          }] = await Promise.all([Promise.resolve().then((() => FD(2481))), Promise.resolve().then((() => FD(1748)))]);
+          if (!DD || !0 === await sD.showPromptPopup({
+              title: "Unsaved changes",
+              subtitle: "Exit and lose your unsaved changes?",
+              confirmText: "Exit",
+              destructive: !0,
+              cancelText: "Cancel",
+              unlockPointerKey: "replayExitUnsavedChanges"
+            }).getResult()) return void kD(JD)
+        } catch (kD) {
+          console.error("Leaving the replay failed", kD)
+        }
+        xD = !1
+      }
+    }
+  },
+  39045: (DD, JD, FD) => {
+    FD.d(JD, {
+      d: () => UD,
+      f: () => xD
+    });
+    var kD = FD(2711),
+      sD = FD(1748);
+    async function UD(DD) {
+      return !0 === await sD.NotificationProvider.showPromptPopup({
+        title: DD,
+        confirmText: "general:yes",
+        cancelText: "general:no"
+      }).getResult()
+    }
+    async function xD(DD) {
+      return null === kD.gameBridge.latest("connectedGame").websocketUrl || UD(DD)
+    }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

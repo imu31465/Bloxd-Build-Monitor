@@ -1,25 +1,25 @@
-export const id = 68;
-export const ids = [68];
+export const id = 71;
+export const ids = [71];
 export const modules = {
-  7099: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      MAX_LINES: () => dO,
-      MAX_SETTLE_MS: () => nO,
-      SETTLE_MS: () => zO,
-      ScrollDebugLog: () => KO,
-      changeText: () => bO,
-      elementText: () => UO,
-      fullStateText: () => wO,
-      startScrollDebug: () => cO,
-      touchedText: () => RO
+  7365: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      MAX_LINES: () => dD,
+      MAX_SETTLE_MS: () => xD,
+      SETTLE_MS: () => UD,
+      ScrollDebugLog: () => SD,
+      changeText: () => rD,
+      elementText: () => BD,
+      fullStateText: () => hD,
+      startScrollDebug: () => fD,
+      touchedText: () => LD
     });
-    var kO = EO(21),
-      LO = EO(1527);
-    const zO = 300,
-      nO = 2e3,
-      dO = 40,
-      BO = 2,
-      HO = {
+    var kD = FD(18),
+      sD = FD(1633);
+    const UD = 300,
+      xD = 2e3,
+      dD = 40,
+      uD = 2,
+      pD = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,142 +31,142 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      QO = Object.keys(HO),
-      hO = new Set(["scrollHeight", "innerHeight"]);
+      zD = Object.keys(pD),
+      jD = new Set(["scrollHeight", "innerHeight"]);
 
-    function VO(OO, yO) {
-      const EO = 10 ** yO;
-      return Math.round(OO * EO) / EO
+    function tD(DD, JD) {
+      const FD = 10 ** JD;
+      return Math.round(DD * FD) / FD
     }
 
-    function tO() {
-      const OO = window.visualViewport;
+    function eD() {
+      const DD = window.visualViewport;
       return {
-        vvOffsetTop: VO(OO.offsetTop, 1),
-        vvOffsetLeft: VO(OO.offsetLeft, 1),
-        vvPageTop: VO(OO.pageTop, 1),
-        vvPageLeft: VO(OO.pageLeft, 1),
-        vvHeight: VO(OO.height, 1),
-        vvScale: VO(OO.scale, 3),
-        scrollX: VO(window.scrollX, 1),
-        scrollY: VO(window.scrollY, 1),
+        vvOffsetTop: tD(DD.offsetTop, 1),
+        vvOffsetLeft: tD(DD.offsetLeft, 1),
+        vvPageTop: tD(DD.pageTop, 1),
+        vvPageLeft: tD(DD.pageLeft, 1),
+        vvHeight: tD(DD.height, 1),
+        vvScale: tD(DD.scale, 3),
+        scrollX: tD(window.scrollX, 1),
+        scrollY: tD(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function gO(OO, yO) {
-      return `${HO[OO]} ${yO}`
+    function yD(DD, JD) {
+      return `${pD[DD]} ${JD}`
     }
 
-    function wO(OO) {
-      return QO.map((yO => gO(yO, String(OO[yO])))).join(", ")
+    function hD(DD) {
+      return zD.map((JD => yD(JD, String(DD[JD])))).join(", ")
     }
 
-    function bO(OO, yO, EO, kO) {
-      return QO.flatMap((LO => {
-        const zO = OO[LO] !== yO[LO],
-          nO = EO[LO] < Math.min(OO[LO], yO[LO]) || kO[LO] > Math.max(OO[LO], yO[LO]);
-        if (!zO && !nO && !hO.has(LO)) return [];
-        return [gO(LO, `${zO?`${OO[LO]} -> ${yO[LO]}`:String(yO[LO])}${nO?` (via ${EO[LO]}..${kO[LO]})`:""}`)]
+    function rD(DD, JD, FD, kD) {
+      return zD.flatMap((sD => {
+        const UD = DD[sD] !== JD[sD],
+          xD = FD[sD] < Math.min(DD[sD], JD[sD]) || kD[sD] > Math.max(DD[sD], JD[sD]);
+        if (!UD && !xD && !jD.has(sD)) return [];
+        return [yD(sD, `${UD?`${DD[sD]} -> ${JD[sD]}`:String(JD[sD])}${xD?` (via ${FD[sD]}..${kD[sD]})`:""}`)]
       })).join(", ")
     }
 
-    function DO(OO, yO, EO) {
-      return Object.fromEntries(QO.map((kO => [kO, EO(OO[kO], yO[kO])])))
+    function GD(DD, JD, FD) {
+      return Object.fromEntries(zD.map((kD => [kD, FD(DD[kD], JD[kD])])))
     }
 
-    function UO(OO) {
-      var yO;
-      const EO = (null !== (yO = OO.getAttribute("class")) && void 0 !== yO ? yO : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${OO.tagName.toLowerCase()}${EO?`.${EO}`:""}`
+    function BD(DD) {
+      var JD;
+      const FD = (null !== (JD = DD.getAttribute("class")) && void 0 !== JD ? JD : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${DD.tagName.toLowerCase()}${FD?`.${FD}`:""}`
     }
 
-    function RO(OO, yO) {
-      const EO = [];
-      for (let kO = OO.parentElement; null !== kO && EO.length < BO; kO = kO.parentElement) {
-        const OO = yO(kO);
-        "auto" !== OO && EO.push(`${OO} on ${UO(kO)}`)
+    function LD(DD, JD) {
+      const FD = [];
+      for (let kD = DD.parentElement; null !== kD && FD.length < uD; kD = kD.parentElement) {
+        const DD = JD(kD);
+        "auto" !== DD && FD.push(`${DD} on ${BD(kD)}`)
       }
-      return `${UO(OO)} touch-action ${yO(OO)}${EO.length>0?` (${EO.join(", ")})`:""}`
+      return `${BD(DD)} touch-action ${JD(DD)}${FD.length>0?` (${FD.join(", ")})`:""}`
     }
-    class KO {
-      constructor(OO) {
-        this.deps = OO, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
-          const OO = this.deps.now(),
-            yO = OO - this.lastEventMs;
-          if (yO < zO && OO - this.burstStartMs < nO) return void(this.timer = setTimeout(this.settle, zO - yO));
+    class SD {
+      constructor(DD) {
+        this.deps = DD, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
+          const DD = this.deps.now(),
+            JD = DD - this.lastEventMs;
+          if (JD < UD && DD - this.burstStartMs < xD) return void(this.timer = setTimeout(this.settle, UD - JD));
           this.timer = null;
-          const EO = this.deps.read(),
+          const FD = this.deps.read(),
             {
-              last: kO,
-              innerScrolled: LO,
-              burstTouch: BO
+              last: kD,
+              innerScrolled: sD,
+              burstTouch: uD
             } = this,
-            HO = DO(this.low, EO, Math.min),
-            hO = DO(this.high, EO, Math.max);
-          if (this.last = EO, this.low = EO, this.high = EO, this.innerScrolled = null, tO = HO, gO = hO, QO.every((OO => tO[OO] === gO[OO])) || !this.burstInGame || !this.deps.inGame()) return;
-          var tO, gO;
-          if (this.lines === dO) return this.capped = !0, void this.deps.log(`further changes unlogged: ${dO} lines logged`);
+            pD = GD(this.low, FD, Math.min),
+            jD = GD(this.high, FD, Math.max);
+          if (this.last = FD, this.low = FD, this.high = FD, this.innerScrolled = null, eD = pD, yD = jD, zD.every((DD => eD[DD] === yD[DD])) || !this.burstInGame || !this.deps.inGame()) return;
+          var eD, yD;
+          if (this.lines === dD) return this.capped = !0, void this.deps.log(`further changes unlogged: ${dD} lines logged`);
           this.lines++;
-          const wO = null === BO ? "no touch yet" : `touch on ${BO.text}, ${Math.round(this.burstStartMs-BO.atMs)} ms before`,
-            RO = null === LO ? "" : `; inner scroll ${UO(LO)} scrollTop ${VO(LO.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(OO-this.burstStartMs)} ms; ${wO}${RO}: ${bO(kO,EO,HO,hO)}`)
-        }, this.last = OO.read(), this.low = this.last, this.high = this.last, OO.log(`start: ${wO(this.last)}`)
+          const hD = null === uD ? "no touch yet" : `touch on ${uD.text}, ${Math.round(this.burstStartMs-uD.atMs)} ms before`,
+            LD = null === sD ? "" : `; inner scroll ${BD(sD)} scrollTop ${tD(sD.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(DD-this.burstStartMs)} ms; ${hD}${LD}: ${rD(kD,FD,pD,jD)}`)
+        }, this.last = DD.read(), this.low = this.last, this.high = this.last, DD.log(`start: ${hD(this.last)}`)
       }
       moved() {
-        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const yO = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== OO && (null === yO || !OO.contains(yO.target))) return;
-        const EO = this.deps.now();
-        this.lastEventMs = EO, null === this.timer && (this.burstStartMs = EO, this.burstInGame = this.deps.inGame(), this.burstTouch = yO, this.timer = setTimeout(this.settle, zO));
-        const kO = this.deps.read();
-        this.low = DO(this.low, kO, Math.min), this.high = DO(this.high, kO, Math.max), this.innerScrolled = null !== OO && void 0 !== OO ? OO : this.innerScrolled
+        const JD = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== DD && (null === JD || !DD.contains(JD.target))) return;
+        const FD = this.deps.now();
+        this.lastEventMs = FD, null === this.timer && (this.burstStartMs = FD, this.burstInGame = this.deps.inGame(), this.burstTouch = JD, this.timer = setTimeout(this.settle, UD));
+        const kD = this.deps.read();
+        this.low = GD(this.low, kD, Math.min), this.high = GD(this.high, kD, Math.max), this.innerScrolled = null !== DD && void 0 !== DD ? DD : this.innerScrolled
       }
     }
 
-    function cO() {
-      let OO = null;
-      const yO = new KO({
-        read: tO,
-        inGame: () => "inGame" === kO.e.get("gameState"),
-        lastTouch: () => OO,
-        log: OO => {
-          (0, LO.j)("scroll", OO)
+    function fD() {
+      let DD = null;
+      const JD = new SD({
+        read: eD,
+        inGame: () => "inGame" === kD.e.get("gameState"),
+        lastTouch: () => DD,
+        log: DD => {
+          (0, sD.h)("scroll", DD)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (yO => {
-        if (yO.target instanceof Element) {
-          const EO = RO(yO.target, (OO => getComputedStyle(OO).touchAction));
-          OO = {
-            target: yO.target,
-            text: EO,
+      document.addEventListener("touchstart", (JD => {
+        if (JD.target instanceof Element) {
+          const FD = LD(JD.target, (DD => getComputedStyle(DD).touchAction));
+          DD = {
+            target: JD.target,
+            text: FD,
             atMs: performance.now()
           }
         }
       }), {
         capture: !0,
         passive: !0
-      }), document.addEventListener("scroll", (OO => {
-        yO.moved(OO.target instanceof Element ? OO.target : null)
+      }), document.addEventListener("scroll", (DD => {
+        JD.moved(DD.target instanceof Element ? DD.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const EO = () => {
-        yO.moved()
+      const FD = () => {
+        JD.moved()
       };
-      window.addEventListener("resize", EO, {
+      window.addEventListener("resize", FD, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", EO, {
+      }), window.visualViewport.addEventListener("scroll", FD, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", EO, {
+      }), window.visualViewport.addEventListener("resize", FD, {
         passive: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,406 +1,252 @@
 export const id = 158;
-export const ids = [158];
+export const ids = [158, 159];
 export const modules = {
-  8980: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => nO,
-      e: () => LO,
-      h: () => zO
+  7748: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => xD,
+      d: () => UD
     });
-    var kO = EO(1056);
-    class LO extends Error {
-      constructor(OO) {
-        super("The game server didn't answer in time"), this.leg = OO, this.name = "SeatRequestTimedOut"
+    var kD = FD(1455),
+      sD = FD(1927);
+    async function UD(DD, JD) {
+      try {
+        return await sD.b.getGame(DD, JD, !0)
+      } catch (FD) {
+        if ((0, sD.e)(FD)) throw FD;
+        return console.error("Failed to get game, asking again", FD), await sD.b.getGame(DD, JD, !0)
       }
     }
-    const zO = new class {
-      constructor() {
-        this.count = 0, this.answers = 0, this.waiting = new Set
-      }
-      get answered() {
-        return this.answers
-      }
-      answer() {
-        this.answers++
-      }
-      add() {
-        this.count++;
-        for (const OO of this.waiting) OO()
-      }
-      remove() {
-        this.count--
-      }
-      whenSlow(OO) {
-        return this.count > 0 || OO.aborted ? Promise.resolve(!OO.aborted) : new Promise((yO => {
-          const EO = () => {
-            this.waiting.delete(EO), yO(!OO.aborted)
-          };
-          this.waiting.add(EO), OO.addEventListener("abort", EO, {
-            once: !0
-          })
-        }))
-      }
-    };
-    class nO {
-      constructor(OO) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new kO.e(45e3, OO), this.slow = new kO.e(8e3, (() => {
-          this.countedSlow = !0, zO.add()
-        }))
-      }
-      restart() {
-        zO.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
-      }
-      stop() {
-        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
-      }
-      answered() {
-        this.stop(), zO.answer()
-      }
-      socketOpened() {
-        this.slow.stop(), this.uncountSlow(), zO.answer()
-      }
-      uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, zO.remove())
-      }
+    async function xD(DD) {
+      const JD = await fetch(`${kD.clientSideServerUrls.s3Url}/${DD}`, {
+        headers: {
+          Accept: "application/json"
+        }
+      });
+      if (404 === JD.status || 403 === JD.status) return null;
+      if (!JD.ok) throw new Error(`Failed to download the texture pack (${JD.status})`);
+      return await JD.json()
     }
   },
-  40436: (OO, yO, EO) => {
-    EO.d(yO, {
-      e: () => kO,
-      i: () => LO,
-      m: () => zO
+  12317: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => tD,
+      e: () => uD,
+      g: () => pD,
+      k: () => jD,
+      m: () => eD
     });
-    const kO = 1024,
-      LO = 1024 * kO;
+    var kD = FD(708),
+      sD = FD(1490),
+      UD = FD(2514);
+    const xD = 5e3;
 
-    function zO(OO) {
-      return (OO / LO).toFixed(1)
-    }
-  },
-  40699: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => zO,
-      e: () => BO,
-      g: () => dO,
-      i: () => nO,
-      m: () => HO,
-      p: () => QO
-    });
-    var kO = EO(809);
-    const LO = 32 * EO(40436).i,
-      zO = 6144,
-      nO = 4608,
-      dO = 512,
-      BO = function() {
-        const OO = VO(kO.i.maxChunkHorizAddDistance + 1, kO.i.maxChunkVertAddDistance + 1);
-        let yO = OO;
-        for (; hO(yO) < OO;) yO++;
-        return yO
-      }();
-
-    function HO(OO) {
-      return Math.floor(LO * OO / zO)
+    function dD(DD) {
+      return DD.code !== kD.g.REQUEST_TO_MATCHMAKING || !0 === DD.debugResult.yD ? null : void 0 !== DD.debugResult.error ? (0, UD.f)(DD.debugResult.error) ? "unreachable" : null : DD.message === kD.i || DD.message === kD.f ? "noServer" : null
     }
 
-    function QO(OO) {
-      const yO = hO(OO);
-      let EO = kO.i.maxChunkHorizAddDistance,
-        LO = kO.i.maxChunkVertAddDistance;
-      if (VO(EO + 1, LO + 1) <= yO) return null;
-      for (; VO(EO + 1, LO + 1) > yO && (EO > 0 || LO > 0);) EO > LO ? EO-- : LO--;
-      return {
-        horizontal: EO,
-        vertical: LO
+    function uD(DD, JD) {
+      return sD.d.errorWithCode(DD, kD.g.REQUEST_TO_MATCHMAKING, {
+        severity: "low",
+        ...void 0 !== JD && Number.isFinite(JD) ? {
+          retryAfterMs: JD
+        } : {}
+      })
+    }
+
+    function pD(DD) {
+      return sD.d.errorWithCode(String(DD), kD.g.REQUEST_TO_MATCHMAKING, {
+        error: DD,
+        severity: "medium"
+      })
+    }
+    const zD = new WeakSet;
+
+    function jD(DD) {
+      zD.add(DD)
+    }
+    class tD {
+      constructor(DD, JD) {
+        this.joinSignal = DD, this.onWaiting = JD, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, zD.has(DD) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+      }
+      async waitToAskAgain(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (this.joinSignal.aborted) return "left";
+        const FD = function(DD, JD) {
+            let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const kD = Math.min(Math.max(DD * 2 ** JD, 2e3), 15e3);
+            return Math.round(kD * (.75 + .5 * FD()))
+          }(DD, null === JD ? this.restartWaits : this.transientWaits),
+          kD = performance.now();
+        let sD;
+        return null === JD ? (this.deadline ??= kD + 18e4, sD = this.deadline) : (this.transientDeadline ??= JD + 6e4, sD = this.transientDeadline), kD + FD > sD ? "over" : (null === JD ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(DD, JD) {
+            if (JD.aborted) return Promise.resolve(!1);
+            return new Promise((FD => {
+              const kD = () => {
+                  clearTimeout(sD), FD(!1)
+                },
+                sD = setTimeout((() => {
+                  JD.removeEventListener("abort", kD), FD(!0)
+                }), DD);
+              JD.addEventListener("abort", kD, {
+                once: !0
+              })
+            }))
+          }(FD, this.joinSignal) ? "again" : "left")
+      }
+      placed() {
+        this.shownWaiting && this.onWaiting(!1)
       }
     }
-
-    function hO(OO) {
-      return OO - Math.floor(OO / 6)
-    }
-
-    function VO(OO, yO) {
-      const EO = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && yO >= 2 && OO >= 2.5,
-        kO = Math.max(OO, yO);
-      let LO = 0;
-      for (let zO = -kO; zO <= kO; zO++)
-        for (let nO = -kO; nO <= kO; nO++)
-          for (let dO = -kO; dO <= kO; dO++) tO(OO, yO, zO, EO && 1 === Math.abs(nO) ? 0 : nO, dO) && LO++;
-      return LO
-    }
-
-    function tO(OO, yO, EO, kO, LO) {
-      const zO = EO * EO + LO * LO;
-      return OO === yO ? zO + kO * kO <= OO * OO : OO > yO ? Math.abs(kO) <= yO && zO + kO * kO <= OO * OO : zO <= OO * OO && zO + kO * kO <= yO * yO
-    }
-  },
-  40714: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => ZO,
-      g: () => cO,
-      h: () => UO,
-      i: () => fO,
-      n: () => VO
-    });
-    var kO = EO(40436),
-      LO = EO(40699);
-    const zO = 64 * kO.e,
-      nO = 40 * kO.i,
-      dO = 36 * kO.i,
-      BO = 20 * kO.i,
-      HO = 2 * kO.i,
-      QO = 5 * kO.i;
-
-    function hO(OO) {
-      return "footprint" !== OO && "gcPressure" !== OO
-    }
-
-    function VO(OO) {
-      return hO(OO) ? "wasm memory was refused" : "gcPressure" === OO ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
-    }
-    const tO = 2 * kO.i,
-      gO = 4 * kO.i,
-      wO = 35 * kO.i + tO + gO,
-      bO = 6.5 * kO.i,
-      DO = 132.5 * kO.e;
-
-    function UO(OO) {
-      const yO = bO + (0, LO.m)(OO) + OO * DO;
-      return Math.ceil((2 * wO + yO) / zO) * zO
-    }
-    UO(LO.c), kO.i, kO.i, kO.i;
-    const RO = {
-        targetBytes: nO,
-        leastBytes: BO
-      },
-      KO = {
-        targetBytes: dO,
-        leastBytes: BO
-      };
-
-    function cO(OO) {
-      return OO >= LO.c ? RO : KO
-    }
-    const FO = 2 * zO;
-
-    function fO(OO, yO, EO) {
-      return OO + yO + FO > EO
-    }
-    const GO = {
-      now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? OO => {
-        requestIdleCallback(OO)
-      } : null
-    };
-    class ZO {
-      constructor(OO, yO, EO) {
-        let kO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : GO;
-        this.memory = OO, this.readPeakStoredChunks = yO, this.onError = EO, this.clock = kO, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
-          reserves: 0,
-          allocations: 0
-        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
-      }
-      setShed(OO, yO, EO) {
-        this.shedding = {
-          shed: OO,
-          Dh: yO,
-          readDistanceInUse: EO
-        }
-      }
-      get shedCount() {
-        return this.sheds
-      }
-      shedDistanceInUse() {
-        return this.distanceInUse
-      }
-      setFootprint(OO) {
-        this.footprint = OO
-      }
-      setGcPressure(OO) {
-        this.gcPressure = {
-          highEpisode: OO,
-          shedEpisode: null,
-          nextAt: null
-        }
-      }
-      setCeiling(OO) {
-        this.ceilingBytes = OO, this.call((() => {
-          this.memory.setCeiling(OO)
-        }), void 0)
-      }
-      ceilingMayRefuse(OO, yO) {
-        var EO;
-        return fO(this.memory.memoryBytes(), OO, null !== (EO = this.ceilingBytes) && void 0 !== EO ? EO : yO)
-      }
-      reserveAtJoin(OO) {
-        let {
-          targetBytes: yO,
-          leastBytes: EO
-        } = OO;
-        const kO = this.memory.memoryBytes(),
-          LO = kO + EO,
-          zO = Math.max(yO + (this.ballastOn() ? QO : 0), LO),
-          nO = this.call((() => this.memory.reserveUpFront(zO) ? "target" : zO > LO && this.memory.reserveUpFront(LO) ? "least" : "none"), "none");
-        if (this.stopped) return !1;
-        if ("target" !== nO) {
-          const OO = "least" === nO ? `took ${LO} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${zO} bytes was refused at ${kO} bytes; ${OO}`)
-        }
-        return this.joinReserveTaken = nO, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== nO && this.shedFor("joinReserve"), "none" !== nO
-      }
-      afterFrame() {
-        if (this.stopped) return;
-        const OO = this.clock.now(),
-          yO = null !== this.stepsHeldUntil && OO >= this.stepsHeldUntil;
-        if (yO && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && OO >= this.ballastCheckAt && (this.takeBallast(OO), this.stopped)) return;
-        const EO = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          kO = yO && "now" === EO ? "none" : EO,
+    async function eD(DD, JD, FD) {
+      let kD = DD,
+        UD = !1;
+      for (;;) {
+        var uD;
+        if (!kD.result.isError()) return FD.placed(), kD;
+        const DD = kD.result.asError(),
           {
-            requestIdle: LO
-          } = this.clock;
-        "now" === kO || null !== this.pendingSince && OO - this.pendingSince >= 500 ? this.step() : "idle" === kO && null === this.pendingSince && (null === LO ? this.step() : (this.pendingSince = OO, LO((() => {
-          null !== this.pendingSince && this.step()
-        })))), OO - this.statsAt >= 1e3 && (this.statsAt = OO, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(OO))
-      }
-      refreshStats() {
-        this.call((() => {
-          var OO, yO;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (yO = this.shedding.readDistanceInUse()) && void 0 !== yO ? yO : this.distanceInUse);
-          null === (OO = this.footprint) || void 0 === OO || OO.read(this.memory.memoryBytes() + this.workersMemoryBytes())
-        }), void 0)
-      }
-      stop() {
-        this.stopped = !0, this.pendingSince = null
-      }
-      noteMeshWorker(OO, yO) {
-        this.noteWorker(`Mesh${OO}`, yO)
-      }
-      meshWorkerGone(OO) {
-        this.workerGone(`Mesh${OO}`)
-      }
-      noteWorldgen(OO) {
-        this.noteWorker("Worldgen", OO)
-      }
-      worldgenGone() {
-        this.workerGone("Worldgen")
-      }
-      noteWorker(OO, yO) {
-        const EO = this.workers.get(OO);
-        null !== EO && void 0 !== EO && EO.gone && (this.replacedRefusals.reserves += EO.stats.reservesRefused, this.replacedRefusals.allocations += EO.stats.allocationsRefused), this.workers.set(OO, {
-          stats: yO,
-          gone: !1
-        })
-      }
-      workerGone(OO) {
-        const yO = this.workers.get(OO);
-        yO && (yO.gone = !0)
-      }
-      details() {
-        var OO, yO;
-        const EO = this.memory.memoryBytes(),
-          LO = {
-            wasmMemoryNow: `${(0,kO.m)(EO)} MiB`,
-            wasmMemoryMiB: String(Math.floor(EO / kO.i))
-          };
-        null !== this.joinReserveTaken && (LO.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (LO.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const zO = this.main;
-        if (zO) {
-          LO.wasmMemoryMain = vO(zO);
-          const OO = Math.max(0, zO.peakLiveBytes - this.ballastPeakBytes),
-            yO = 0 === this.peakStoredChunks ? "-" : (OO / this.peakStoredChunks / kO.e).toFixed(1);
-          LO.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${yO} KiB`
-        }
-        for (const [kO, {
-            stats: dO,
-            gone: BO
-          }] of this.workers) LO[`wasmMemory${kO}`] = vO(dO) + (BO ? " (gone)" : "");
-        const nO = null !== (OO = null === (yO = this.footprint) || void 0 === yO ? void 0 : yO.describe()) && void 0 !== OO ? OO : null;
-        return null !== nO && (LO.wasmMemoryFootprint = nO), LO
-      }
-      pageKillSnapshot() {
-        var OO, yO, EO, LO, zO;
-        let nO = (null !== (OO = null === (yO = this.main) || void 0 === yO ? void 0 : yO.reservesRefused) && void 0 !== OO ? OO : 0) + this.replacedRefusals.reserves,
-          dO = (null !== (EO = null === (LO = this.main) || void 0 === LO ? void 0 : LO.allocationsRefused) && void 0 !== EO ? EO : 0) + this.replacedRefusals.allocations;
-        for (const {
-            stats: kO
+            retryAfterMs: pD,
+            ...zD
+          } = DD.debugResult,
+          jD = void 0 === pD ? dD(DD) : null;
+        if (void 0 === pD && null === jD) return kD;
+        const tD = await FD.waitToAskAgain(null !== pD && void 0 !== pD ? pD : xD, null === jD ? null : null !== (uD = kD.askedAt) && void 0 !== uD ? uD : kD.at);
+        if ("left" === tD) return null;
+        if ("over" === tD) {
+          if (null !== jD && !UD) return kD;
+          return {
+            result: sD.d.errorWithCode(DD.message, DD.code, {
+              ...zD,
+              serverWaitEnded: !0
+            }),
+            at: kD.at,
+            askedAt: kD.askedAt
           }
-          of this.workers.values()) nO += kO.reservesRefused, dO += kO.allocationsRefused;
-        return {
-          wasmMainMiB: Number((0, kO.m)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, kO.m)(this.workersMemoryBytes())),
-          peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: nO,
-          refusedAllocations: dO,
-          sheds: this.sheds,
-          ...null === (zO = this.footprint) || void 0 === zO ? void 0 : zO.snapshot()
         }
-      }
-      workersMemoryBytes() {
-        let OO = 0;
-        for (const {
-            stats: yO,
-            gone: EO
-          }
-          of this.workers.values()) OO += EO ? 0 : yO.memoryBytes;
-        return OO
-      }
-      checkFootprint() {
-        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
-      }
-      checkGcPressure(OO) {
-        const yO = this.gcPressure;
-        if (null === yO) return;
-        if (null !== yO.nextAt || "undefined" !== typeof document && document.hidden || (yO.nextAt = OO + 6e4), null === yO.nextAt || OO < yO.nextAt) return;
-        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const EO = yO.highEpisode();
-        null !== EO && EO !== yO.shedEpisode && (yO.shedEpisode = EO, yO.nextAt = OO + 3e4, this.shedFor("gcPressure"))
-      }
-      step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(HO)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
-      }
-      ballastOn() {
-        return null !== this.shedding
-      }
-      takeBallast(OO) {
-        if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = OO + 1e3;
-        const yO = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, yO)
-      }
-      takePressure() {
-        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
-      }
-      stopSteps(OO) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${OO}: frames grow on demand from here`)
-      }
-      shedFor(OO) {
-        const {
-          shedding: yO
-        } = this;
-        if (null === yO) return;
-        this.pendingSince = null;
-        const EO = this.call((() => yO.shed(OO)), null);
-        if (this.stopped) return;
-        if (null === EO) return void(hO(OO) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = EO, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const kO = "gcPressure" === OO ? ++this.gcSheds : this.sheds - this.gcSheds;
-        yO.Dh(OO, kO, this.details())
-      }
-      call(OO, yO) {
-        if (this.stopped) return yO;
-        try {
-          return OO()
-        } catch (EO) {
-          return this.stop(), this.onError(EO), yO
-        }
+        UD ||= null !== jD, kD = await JD("unreachable" === jD)
       }
     }
+  },
+  44226: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      gamePackSource: () => sD
+    });
+    var kD = FD(7748);
 
-    function vO(OO) {
-      const yO = (OO, yO) => `${OO}/${(0,kO.m)(yO)}`;
-      return `memory ${(0,kO.m)(OO.memoryBytes)} live ${(0,kO.m)(OO.liveBytes)} peak ${(0,kO.m)(OO.peakLiveBytes)} unused ${(0,kO.m)(OO.unusedBytes)} ceiling ${(0,kO.m)(OO.ceilingBytes)} MiB; grows upFront ${yO(OO.grows.upFront,OO.grownBytes.upFront)} ahead ${yO(OO.grows.ahead,OO.grownBytes.ahead)} inFrame ${yO(OO.grows.onDemandInFrame,OO.grownBytes.onDemandInFrame)} other ${yO(OO.grows.onDemand,OO.grownBytes.onDemand)}; refused reserves ${OO.reservesRefused} allocations ${OO.allocationsRefused}`
+    function sD(DD) {
+      return {
+        packKey: async JD => (await (0, kD.d)(DD, JD)).customTexturePackKey,
+        fetchPack: kD.b
+      }
+    }
+  },
+  56451: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      fetchGuestContext: () => yD,
+      guestJoinTarget: () => fD,
+      guestJoinWithPack: () => rD,
+      guestPackForGame: () => hD,
+      invalidateGuestTrafficCode: () => SD
+    });
+    var kD = FD(1490),
+      sD = FD(1455),
+      UD = FD(1927),
+      xD = FD(105),
+      dD = FD(41842),
+      uD = FD(12317),
+      pD = FD(1393),
+      zD = FD(41482),
+      jD = FD(44226),
+      tD = FD(43975);
+
+    function eD() {
+      if (xD.featureFlags.useTurnstile) throw new zD.TurnstilePageError
+    }
+
+    function yD() {
+      return (0, pD.fetchAnonymousUserContext)(!0, {
+        canPrompt: !1
+      }).catch((DD => (console.warn("the guest context didn't load", DD), null)))
+    }
+    async function hD(DD, JD, FD, kD) {
+      try {
+        const sD = await FD;
+        if (null === sD) return void console.warn(`the texture pack step for ${DD} has no guest context: the pack in play stays`);
+        await JD.packForGame(DD, (0, jD.gamePackSource)(sD), kD)
+      } catch (sD) {
+        console.warn(`the texture pack step for ${DD} failed: the pack in play stays`, sD)
+      }
+    }
+    async function rD(DD, JD, FD, kD) {
+      eD();
+      const sD = yD();
+      return await FD(((JD, FD) => hD(DD, JD, sD, FD))), fD(DD, JD, kD(), await sD)
+    }
+    let GD = null,
+      BD = null;
+    async function LD() {
+      if ((null === GD || GD.hasExpired()) && (BD ??= (0, pD.fetchAnonymousUserContext)(!0, {
+          canPrompt: !1
+        }).then((DD => {
+          GD = DD
+        })).finally((() => {
+          BD = null
+        })), await BD), null === GD) throw new Error("no guest context to post as");
+      return GD.getMetricsCookies()
+    }
+    async function SD() {
+      var DD;
+      await (null === (DD = GD) || void 0 === DD ? void 0 : DD.invalidateTrafficCode())
+    }
+    async function fD(DD, JD, FD) {
+      let xD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      eD();
+      const zD = null !== xD && void 0 !== xD ? xD : await (0, pD.fetchAnonymousUserContext)(!0, {
+        canPrompt: !1
+      });
+      if (GD = zD, zD.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const jD = await async function(DD, JD, FD) {
+        const sD = async sD => {
+          const xD = performance.now();
+          let pD;
+          try {
+            const xD = await UD.b.matchmakePlayer(DD, JD, FD, (0, dD.c)(), sD);
+            pD = "gameServerHost" in xD ? kD.d.value(xD) : (0, uD.e)(xD.failReason)
+          } catch (jD) {
+            pD = (0, uD.g)(jD)
+          }
+          return {
+            result: pD,
+            at: performance.now(),
+            askedAt: xD
+          }
+        }, xD = new uD.c((new AbortController).signal, (() => {})), pD = await (0, uD.m)(await sD(!1), sD, xD);
+        if (!pD.result.isError()) return pD.result.getValue();
+        const zD = pD.result.asError(),
+          {
+            error: jD
+          } = zD.debugResult;
+        if (jD instanceof Error) throw jD;
+        if (void 0 !== jD) throw new Error(zD.message);
+        throw new Error(`matchmaking refused: ${zD.message}`)
+      }(zD, JD, DD), yD = performance.now(), hD = sD.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(jD.gameServerHost);
+      if (hD.isError()) throw new Error(`no socket URL for ${jD.gameServerHost}: ${hD.asError().message}`);
+      const rD = {
+        endpoint: hD.getValue(),
+        gameNameWithVariation: jD.gameNameWithVariation,
+        lobbyName: jD.lobbyName
+      };
+      return {
+        target: {
+          ...await (0, tD.g)(zD, rD, FD, !1),
+          postCookies: LD
+        },
+        matchedAt: yD,
+        freshMs: tD.d
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

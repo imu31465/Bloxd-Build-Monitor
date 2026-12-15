@@ -1,73 +1,73 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  65559: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      default: () => LO
+  66687: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      default: () => sD
     });
-    const kO = .4,
-      LO = function(OO, yO, EO, LO) {
-        let zO, {
-            localPlayerId: nO
-          } = LO,
-          dO = !1,
-          BO = null,
-          HO = null,
-          QO = null,
-          hO = 1,
-          VO = null,
-          tO = 0,
-          gO = 0;
+    const kD = .4,
+      sD = function(DD, JD, FD, sD) {
+        let UD, {
+            localPlayerId: xD
+          } = sD,
+          dD = !1,
+          uD = null,
+          pD = null,
+          zD = null,
+          jD = 1,
+          tD = null,
+          eD = 0,
+          yD = 0;
 
-        function wO() {
-          if (VO) {
-            const OO = VO;
-            OO.fade(OO.getVolume(), 0, 500), setTimeout((() => {
-              OO.stop()
-            }), 500), VO = null
+        function hD() {
+          if (tD) {
+            const DD = tD;
+            DD.fade(DD.getVolume(), 0, 500), setTimeout((() => {
+              DD.stop()
+            }), 500), tD = null
           }
-          gO = 0
+          yD = 0
         }
 
-        function bO(OO) {
-          var yO;
-          if (!BO || dO || null === HO) return void(VO && wO());
-          const EO = Date.now();
-          if (!VO || EO - tO > 54e3) {
-            if (VO) {
-              const OO = VO;
-              OO.fade(OO.getVolume(), 0, 2e3), setTimeout((() => {
-                OO.stop()
+        function rD(DD) {
+          var JD;
+          if (!uD || dD || null === pD) return void(tD && hD());
+          const FD = Date.now();
+          if (!tD || FD - eD > 54e3) {
+            if (tD) {
+              const DD = tD;
+              DD.fade(DD.getVolume(), 0, 2e3), setTimeout((() => {
+                DD.stop()
               }), 2e3)
             }
-            VO = zO.playSound(nO, "crowdAmbience", kO, 1), tO = EO, gO = kO
+            tD = UD.playSound(xD, "crowdAmbience", kD, 1), eD = FD, yD = kD
           }
-          const LO = function() {
-              if (null === HO || null === QO || !BO) return 0;
-              const OO = zO.getPositionView(BO);
-              if (!OO) return 0;
-              const yO = Math.abs(OO[2] - HO),
-                EO = Math.abs(OO[2] - QO),
-                kO = Math.min(yO, EO);
-              return Math.max(0, 1 - kO / hO)
+          const sD = function() {
+              if (null === pD || null === zD || !uD) return 0;
+              const DD = UD.getPositionView(uD);
+              if (!DD) return 0;
+              const JD = Math.abs(DD[2] - pD),
+                FD = Math.abs(DD[2] - zD),
+                kD = Math.min(JD, FD);
+              return Math.max(0, 1 - kD / jD)
             }(),
-            bO = OO / 1e3;
-          gO += (kO + .6 * LO - gO) * Math.min(1, 2 * bO), null === (yO = VO) || void 0 === yO || yO.setRelativeVolume(gO)
+            rD = DD / 1e3;
+          yD += (kD + .6 * sD - yD) * Math.min(1, 2 * rD), null === (JD = tD) || void 0 === JD || JD.setRelativeVolume(yD)
         }
         return {
-          onCreate: OO => {
-            zO = OO
+          onCreate: DD => {
+            UD = DD
           },
-          onReceivedMessageFromServer: (OO, yO) => {
-            var EO;
-            "ballState" === OO ? (BO = null !== (EO = yO.eId) && void 0 !== EO ? EO : null, BO || wO()) : "frozen" === OO ? dO = yO.frozen : "pitchInfo" === OO && (HO = yO.goalZRed, QO = yO.goalZBlue, hO = Math.abs(QO - HO) / 2)
+          onReceivedMessageFromServer: (DD, JD) => {
+            var FD;
+            "ballState" === DD ? (uD = null !== (FD = JD.eId) && void 0 !== FD ? FD : null, uD || hD()) : "frozen" === DD ? dD = JD.frozen : "pitchInfo" === DD && (pD = JD.goalZRed, zD = JD.goalZBlue, jD = Math.abs(zD - pD) / 2)
           },
-          xh: OO => {
-            bO(OO)
+          Yj: DD => {
+            rD(DD)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

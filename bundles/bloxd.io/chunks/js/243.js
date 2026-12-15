@@ -1,218 +1,37 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  12279: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      openRankBenefitPopup: () => NO
+  12463: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      pageBody: () => kD
     });
-    var kO = EO(1230),
-      LO = EO.n(kO),
-      zO = EO(58),
-      nO = EO(3998),
-      dO = EO(4449),
-      BO = EO(672),
-      HO = EO(1885),
-      QO = EO(1787),
-      hO = EO(2531),
-      VO = EO(4597),
-      tO = EO(1468),
-      gO = EO(1358),
-      wO = EO(1631),
-      bO = EO(4374),
-      DO = EO(1637),
-      UO = EO(4455),
-      RO = EO(4038),
-      KO = EO(1768),
-      cO = EO(1284),
-      FO = EO(4919),
-      fO = EO(4881),
-      GO = EO(2523),
-      ZO = EO(2593),
-      vO = EO(3811),
-      JO = EO(4592),
-      pO = EO(4594),
-      mO = EO(12286),
-      jO = EO(2463),
-      sO = EO(5228);
-    let oO = null;
-    var iO = EO(1265);
-    let lO = null;
-    const TO = 4,
-      uO = "rankBenefitBuy";
-    let qO = !1;
-
-    function xO(OO) {
-      var yO, EO;
-      let {
-        popup: kO,
-        placement: mO,
-        closePopup: jO
-      } = OO;
-      const {
-        t: sO
-      } = (0, gO.B)(), {
-        userContext: oO
-      } = (0, cO.d)(), lO = (0, GO.h)(), xO = oO.getPlayerRanks().includes(BO.g.rank), NO = (0, zO.useRef)(xO), [IO, YO] = (0, zO.useState)(hO.subscriptionsSold), XO = lO && (0, hO.subscriptionsSold)() && IO, aO = null !== (yO = kO.noteKey) && void 0 !== yO ? yO : lO ? function(OO) {
-        return "homes" !== OO.benefit ? null : "rankBenefit:homeLockedTitle" === OO.titleKey ? "rankBenefit:homeLockedHint" : OO.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(kO) : null, CO = lO && (0, HO.e)(BO.g.id, Date.now()), PO = (0, fO.i)(CO && XO), rO = function(OO, yO) {
-        return null === yO ? `rankBenefitPopup:${OO}` : `rankBenefitPopup:${OO}:${yO}`
-      }(kO.benefit, mO), WO = lO ? XO || !CO ? "cancel" : "content" : "confirm";
-
-      function AO() {
-        qO ? jO() : ((0, tO.C)(uO), jO(), async function(OO, yO) {
-          qO = !0;
-          try {
-            const EO = nO.p.id,
-              kO = await (0, UO.i)(EO, null, OO, yO);
-            if (!kO) return;
-            const LO = await bO.premiumCurrencyWalletStore.purchase(EO, null, kO, yO);
-            if (null !== LO) return LO === dO.b.rankTierNotSold && (0, JO.c)(EO), void wO.NotificationProvider.showAlertPopup({
-              title: LO,
-              confirmText: "general:ok",
-              unlockPointerKey: "rankBenefitBuyFailed"
-            });
-            (0, QO.reportAnalyticsClick)({
-              id: "store.purchase_done",
-              value: "self:superRank"
-            }), (0, pO.b)(EO)
-          } finally {
-            qO = !1, (0, tO.y)(uO)
-          }
-        }(((OO, yO) => {
-          (0, vO.p)(kO.benefit, rO), (0, VO.e)(OO, yO)
-        }), rO))
-      }
-      return (0, zO.useEffect)((() => {
-        xO && !NO.current && jO(), NO.current = xO
-      }), [xO, jO]), (0, iO.jsxs)(DO.g, {
-        className: "RankBenefitPopup",
-        title: kO.titleKey,
-        subtitle: lO ? kO.textKey : null !== (EO = kO.textKeyNoPurchase) && void 0 !== EO ? EO : kO.textKey,
-        textOpts: {
-          title: kO.params,
-          subtitle: kO.params
-        },
-        confirm: lO ? void 0 : {
-          text: "general:ok",
-          onClick: jO
-        },
-        padStartsOn: WO,
-        cancel: lO ? {
-          text: "rankBenefit:notNow",
-          onClick: jO
-        } : void 0,
-        footer: lO && (0, iO.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            jO(), (0, vO.p)(kO.benefit, rO)
-          },
-          children: sO("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, iO.jsx)(ZO.b, {
-          className: "RankBenefitPopupLogo"
-        }), kO.details && (0, iO.jsx)("ul", {
-          className: LO()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: kO.details.length > TO
-          }),
-          children: kO.details.map((OO => (0, iO.jsx)("li", {
-            children: OO
-          }, OO)))
-        }), aO && (0, iO.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: sO(aO, kO.params)
-        }), lO && (0, iO.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, iO.jsx)(FO.e, {
-            onOfferedChange: YO,
-            gold: !0,
-            source: rO,
-            inPopup: !0
-          }), PO && (0, iO.jsx)("div", {
-            className: "RankBenefitPopupOneOff",
-            children: (0, iO.jsx)(fO.e, {
-              days: nO.p.product.days,
-              price: nO.p.price,
-              onClick: AO
-            })
-          }), CO && !PO && (0, iO.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, iO.jsxs)(KO.g, {
-              padDefaultFocus: "content" === WO,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: AO,
-              children: [(0, iO.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: sO("store:buyDays", {
-                  days: nO.p.product.days
-                })
-              }), (0, iO.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, iO.jsx)(RO.b, {
-                  amount: nO.p.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function NO(OO) {
-      let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const EO = function(OO, yO, EO) {
-        return null !== yO || OO.onlyWhereSold && !EO() ? void 0 !== OO.limitLine && yO !== OO.benefit ? {
-          kind: "line",
-          line: OO.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(OO, lO, GO.d);
-      if ("open" !== EO.kind) return void("line" === EO.kind && function(OO) {
-        var yO;
-        sO.c.addMessage({
-          content: [OO]
-        });
-        const EO = null !== (yO = jO.e.get("middleTextLower")) && void 0 !== yO ? yO : "";
-        let kO = EO;
-        null !== oO && (clearTimeout(oO.timer), EO === oO.line && (kO = oO.replaced)), jO.e.apply({
-          middleTextLower: OO
-        });
-        const LO = setTimeout((() => {
-          oO = null, jO.e.get("middleTextLower") === OO && jO.e.apply({
-            middleTextLower: kO
-          })
-        }), mO.e);
-        oO = {
-          line: OO,
-          replaced: kO,
-          timer: LO
-        }
-      }(EO.line));
-      lO = OO.benefit, (0, QO.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: OO.benefit
-      });
-      wO.NotificationProvider.showCustomPopup({
-        body: EO => (0, iO.jsx)(xO, {
-          popup: OO,
-          placement: yO,
-          closePopup: EO
-        }),
-        middleScreenPopupClassName: "RankBenefitPopupPanel",
-        disableExitButton: !0,
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        lO = null
-      }))
+    const kD = {
+      whatIs: ["Something's broken loose in an abandoned research lab, and your squad has been sent in to deal with it. Bloxd Containment Breach is a co-op PvE survival horror shooter. You fight through the infested halls, contain the anomaly before the breach spreads, and then try to get out alive. Grab some friends and see if you can make it."],
+      howToPlay: ["Get your squad together in the lobby and visit the Loadout NPC. That's where you choose a primary gun, a secondary, throwables, healing items, armour and a perk. Then step onto a queue pad: Normal takes up to 6 players and Hard takes up to 4. You need at least 2 to start. Every run builds a fresh chain of lab rooms full of infected scientists and failed experiments. Sealed doors open as you push on, and an objective arrow shows you the way.", "Clear each room, open the loot chests and track down the anomaly. Each anomaly is a different boss.", "Go down and you turn into a ghost. Mobs ignore ghosts and ghosts can't shoot, but you can still help out with ghost actions like Open Path. A teammate can revive you with a splash healing potion, and you'll get your inventory back. If the whole squad ends up as ghosts, the run's over. Contain the anomaly and you earn a boss part, which you can spend along with the gold from your kills on better gear."],
+      features: ["Normal (Up to 6 Players) and Hard (Up to 4 Players) Difficulties", "A New Chain of Lab Rooms Every Run", "9 Anomaly Bosses to Find and Contain", "Encounters That Adapt as You Play", "Loadouts with Guns, Throwables, Healing, Armour and Perks", "Upgrade Your Gear with Gold and Boss Parts", "Ghost Mode and Team Revives", "Locators to Choose Which Anomaly You Face", "A Codex to Track Every Anomaly You've Met and Contained"],
+      tips: ["Stick with your squad. Being alone in the dark is how you go down", "Carry splash healing potions so you can revive teammates", "Open every loot chest you come across", "Turned into a ghost? Use Open Path to help your team", "Contain anomalies to earn boss parts for higher-tier gear", "Arm a Locator before deploying if you need parts from a particular anomaly", "Try Normal before you take on Hard"],
+      similarGames: ["ninetyNineNights", "horrorHotel", "infection", "backrooms"],
+      faq: [{
+        question: "What is Bloxd Containment Breach?",
+        answer: "A co-op PvE horror shooter. Your squad fights through an abandoned research lab to find and contain a dangerous anomaly."
+      }, {
+        question: "How many players can play Containment Breach?",
+        answer: "Up to 6 on Normal, or up to 4 on Hard."
+      }, {
+        question: "Can I play Containment Breach solo?",
+        answer: "Not on your own, sorry. A run needs at least 2 players, so bring a friend or team up with someone in the lobby."
+      }, {
+        question: "What happens when you go down in Containment Breach?",
+        answer: "You become a ghost until a teammate revives you with a splash healing potion. If everyone ends up as a ghost, the run is lost."
+      }, {
+        question: "How do I upgrade guns in Containment Breach?",
+        answer: "Go to the Loadout NPC and spend gold and boss parts there. Gold comes from kills, and your squad gets a boss part every time it contains an anomaly."
+      }, {
+        question: "Can I choose which anomaly I fight?",
+        answer: "Yes. Buy a Locator from the Locator NPC and arm it before you deploy. It shatters after one use."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

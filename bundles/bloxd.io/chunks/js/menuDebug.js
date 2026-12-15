@@ -1,155 +1,155 @@
-export const id = 54;
-export const ids = [54];
+export const id = 57;
+export const ids = [57];
 export const modules = {
-  7125: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      startMenuDebug: () => QO
+  7403: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      startMenuDebug: () => zD
     });
-    var kO = EO(24),
-      LO = EO(2436),
-      zO = EO(1527),
-      nO = EO(1245),
-      dO = EO(1235),
-      BO = EO(7132);
+    var kD = FD(22),
+      sD = FD(2711),
+      UD = FD(1633),
+      xD = FD(1334),
+      dD = FD(1324),
+      uD = FD(7405);
 
-    function HO(OO, yO) {
+    function pD(DD, JD) {
       try {
-        return OO()
+        return DD()
       } catch {
-        return yO
+        return JD
       }
     }
 
-    function QO() {
-      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const yO = OO.document,
-        EO = (0, BO.c)({
-          log: OO => {
-            (0, zO.j)("menu", OO)
+    function zD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const JD = DD.document,
+        FD = (0, uD.b)({
+          log: DD => {
+            (0, UD.h)("menu", DD)
           },
-          now: () => OO.performance.now(),
+          now: () => DD.performance.now(),
           page: () => ({
-            locked: null !== yO.pointerLockElement,
-            hidden: "hidden" === yO.visibilityState,
-            focused: yO.hasFocus()
+            locked: null !== JD.pointerLockElement,
+            hidden: "hidden" === JD.visibilityState,
+            focused: JD.hasFocus()
           }),
-          chestOpen: () => HO((() => null !== LO.gameBridge.latest("inventory").chest), !1),
-          alive: () => HO((() => LO.gameBridge.latest("localPlayerAlive")), !0),
-          everythingMenu: () => (0, BO.d)(dO.c.stack()),
-          inGameMenu: () => (0, nO.r)(dO.c.stack()),
-          defer: OO => {
-            queueMicrotask(OO)
+          chestOpen: () => pD((() => null !== sD.gameBridge.latest("inventory").chest), !1),
+          alive: () => pD((() => sD.gameBridge.latest("localPlayerAlive")), !0),
+          everythingMenu: () => (0, uD.d)(dD.d.stack()),
+          inGameMenu: () => (0, xD.v)(dD.d.stack()),
+          defer: DD => {
+            queueMicrotask(DD)
           }
         });
-      return OO.addEventListener("keydown", (OO => {
-        const yO = OO.repeat ? null : (0, BO.h)(OO);
-        null !== yO && EO.signal(yO)
+      return DD.addEventListener("keydown", (DD => {
+        const JD = DD.repeat ? null : (0, uD.h)(DD);
+        null !== JD && FD.signal(JD)
       }), {
         capture: !0,
         passive: !0
-      }), OO.addEventListener("pointerdown", (() => {
-        EO.signal(null === yO.pointerLockElement ? "click" : "playClick")
+      }), DD.addEventListener("pointerdown", (() => {
+        FD.signal(null === JD.pointerLockElement ? "click" : "playClick")
       }), {
         capture: !0,
         passive: !0
-      }), OO.addEventListener("blur", (() => {
-        EO.signal("blur")
-      })), yO.addEventListener("pointerlockchange", (() => {
-        null === yO.pointerLockElement && EO.signal("lockLost")
-      })), yO.addEventListener("fullscreenchange", (() => {
-        null === yO.fullscreenElement && EO.signal("fullscreenExit")
-      })), yO.addEventListener("visibilitychange", (() => {
-        "hidden" === yO.visibilityState && EO.signal("hidden")
-      })), kO.l.subscribe("appManagerUpdated|menuStack", (OO => {
-        EO.everythingMenuChanged((0, BO.d)(OO)), EO.inGameMenuChanged((0, nO.r)(OO))
-      })), LO.gameBridge.subscribe("chestToggled", (OO => {
-        EO.chestToggled(OO)
-      })), LO.gameBridge.subscribe("localPlayerAliveSet", (OO => {
-        OO || EO.signal("death")
-      })), EO
+      }), DD.addEventListener("blur", (() => {
+        FD.signal("blur")
+      })), JD.addEventListener("pointerlockchange", (() => {
+        null === JD.pointerLockElement && FD.signal("lockLost")
+      })), JD.addEventListener("fullscreenchange", (() => {
+        null === JD.fullscreenElement && FD.signal("fullscreenExit")
+      })), JD.addEventListener("visibilitychange", (() => {
+        "hidden" === JD.visibilityState && FD.signal("hidden")
+      })), kD.h.subscribe("appManagerUpdated|menuStack", (DD => {
+        FD.everythingMenuChanged((0, uD.d)(DD)), FD.inGameMenuChanged((0, xD.v)(DD))
+      })), sD.gameBridge.subscribe("chestToggled", (DD => {
+        FD.chestToggled(DD)
+      })), sD.gameBridge.subscribe("localPlayerAliveSet", (DD => {
+        DD || FD.signal("death")
+      })), FD
     }
   },
-  7132: (OO, yO, EO) => {
-    EO.d(yO, {
-      c: () => VO,
-      d: () => HO,
-      h: () => tO
+  7405: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => tD,
+      d: () => pD,
+      h: () => eD
     });
-    var kO = EO(2167),
-      LO = EO(1245);
-    const zO = 300,
-      nO = 2e3,
-      dO = 500,
-      BO = 40;
+    var kD = FD(2484),
+      sD = FD(1334);
+    const UD = 300,
+      xD = 2e3,
+      dD = 500,
+      uD = 40;
 
-    function HO(OO) {
-      const yO = OO.findLast((OO => "dialog" !== OO.kind));
-      return void 0 === yO ? null : (0, LO.p)(yO)
+    function pD(DD) {
+      const JD = DD.findLast((DD => "dialog" !== DD.kind));
+      return void 0 === JD ? null : (0, sD.r)(JD)
     }
 
-    function QO(OO) {
-      const yO = (null !== OO && void 0 !== OO ? OO : "").trim().replace(/[\s=,:]+/g, ".").slice(0, BO);
-      return "" === yO ? "-" : yO
+    function zD(DD) {
+      const JD = (null !== DD && void 0 !== DD ? DD : "").trim().replace(/[\s=,:]+/g, ".").slice(0, uD);
+      return "" === JD ? "-" : JD
     }
 
-    function hO(OO) {
-      return OO ? "1" : "0"
+    function jD(DD) {
+      return DD ? "1" : "0"
     }
 
-    function VO(OO) {
-      const yO = new Map;
-      let EO = 0,
-        kO = OO.everythingMenu(),
-        LO = OO.inGameMenu(),
-        BO = "inventory" === LO && OO.chestOpen(),
-        HO = null,
-        VO = !1;
-      const tO = kO => {
-        OO.defer((() => {
-          (yO => {
-            if (!VO) {
-              if (EO === zO) return VO = !0, void OO.log(`menu line cap reached: ${zO} lines logged this page load`);
-              EO++, OO.log(yO)
+    function tD(DD) {
+      const JD = new Map;
+      let FD = 0,
+        kD = DD.everythingMenu(),
+        sD = DD.inGameMenu(),
+        uD = "inventory" === sD && DD.chestOpen(),
+        pD = null,
+        tD = !1;
+      const eD = kD => {
+        DD.defer((() => {
+          (JD => {
+            if (!tD) {
+              if (FD === UD) return tD = !0, void DD.log(`menu line cap reached: ${UD} lines logged this page load`);
+              FD++, DD.log(JD)
             }
-          })(`${kO} ${function(OO,yO){const EO=[...OO].filter((OO=>{let[,EO]=OO;return yO-EO<=nO})).sort(((OO,yO)=>yO[1]-OO[1])).map((OO=>{let[EO,kO]=OO;return`
+          })(`${kD} ${function(DD,JD){const FD=[...DD].filter((DD=>{let[,FD]=DD;return JD-FD<=xD})).sort(((DD,JD)=>JD[1]-DD[1])).map((DD=>{let[FD,kD]=DD;return`
             $ {
-              EO
+              FD
             }: $ {
-              Math.max(0, Math.round(yO - kO))
+              Math.max(0, Math.round(JD - kD))
             }
-            `}));return EO.length>0?`
+            `}));return FD.length>0?`
             recent = $ {
-              EO.join(",")
+              FD.join(",")
             }
-            `:"via=programmatic"}(yO,OO.now())} ${(()=>{const yO=OO.page();return`locked=${hO(yO.locked)} hidden=${hO(yO.hidden)} focus=${hO(yO.focused)}`})()}`)
+            `:"via=programmatic"}(JD,DD.now())} ${(()=>{const JD=DD.page();return`locked=${jD(JD.locked)} hidden=${jD(JD.hidden)} focus=${jD(JD.focused)}`})()}`)
         }))
       };
       return {
-        signal: EO => {
-          yO.set(EO, OO.now())
+        signal: FD => {
+          JD.set(FD, DD.now())
         },
-        everythingMenuChanged: OO => {
-          const yO = kO;
-          kO = OO, null === yO && null !== OO ? tO(`menu open name=${QO(OO)}`) : null !== yO && null === OO && tO(`menu close name=${QO(yO)}`)
+        everythingMenuChanged: DD => {
+          const JD = kD;
+          kD = DD, null === JD && null !== DD ? eD(`menu open name=${zD(DD)}`) : null !== JD && null === DD && eD(`menu close name=${zD(JD)}`)
         },
-        inGameMenuChanged: yO => {
-          const EO = LO;
-          if (LO = yO, "inventory" === yO) return void(BO = OO.chestOpen() || null !== HO && OO.now() - HO <= dO);
-          const kO = "inventory" === EO && (BO || OO.chestOpen());
-          BO = !1, kO && tO(`chest close to=${QO(yO)} menu=${QO(OO.everythingMenu())} alive=${hO(OO.alive())}`)
+        inGameMenuChanged: JD => {
+          const FD = sD;
+          if (sD = JD, "inventory" === JD) return void(uD = DD.chestOpen() || null !== pD && DD.now() - pD <= dD);
+          const kD = "inventory" === FD && (uD || DD.chestOpen());
+          uD = !1, kD && eD(`chest close to=${zD(JD)} menu=${zD(DD.everythingMenu())} alive=${jD(DD.alive())}`)
         },
-        chestToggled: EO => {
-          if (!EO) return void yO.set("serverClose", OO.now());
-          HO = OO.now();
-          tO(`chest open again=${hO("inventory"===LO)}`)
+        chestToggled: FD => {
+          if (!FD) return void JD.set("serverClose", DD.now());
+          pD = DD.now();
+          eD(`chest open again=${jD("inventory"===sD)}`)
         }
       }
     }
 
-    function tO(OO) {
-      return "Escape" === OO.key ? "escape" : (0, kO.f)(OO.target) ? null : "Tab" === OO.key ? "tab" : "key"
+    function eD(DD) {
+      return "Escape" === DD.key ? "escape" : (0, kD.g)(DD.target) ? null : "Tab" === DD.key ? "tab" : "key"
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);

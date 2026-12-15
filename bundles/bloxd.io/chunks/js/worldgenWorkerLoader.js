@@ -1,28 +1,48 @@
-export const id = 96;
-export const ids = [96];
+export const id = 99;
+export const ids = [99];
 export const modules = {
-  40500: (OO, yO, EO) => {
-    EO.d(yO, {
-      b: () => LO
+  56528: (DD, JD, FD) => {
+    FD.d(JD, {
+      c: () => UD,
+      f: () => sD
     });
-    const kO = {
-      wait: function(OO) {
-        return new Promise((yO => {
-          setTimeout(yO, OO)
+    let kD = 0;
+
+    function sD() {
+      return kD
+    }
+
+    function UD(DD) {
+      kD++;
+      let JD = !1;
+      const FD = DD.terminate.bind(DD);
+      return DD.terminate = () => {
+        JD || (JD = !0, kD--), FD()
+      }, DD
+    }
+  },
+  41221: (DD, JD, FD) => {
+    FD.d(JD, {
+      b: () => sD
+    });
+    const kD = {
+      wait: function(DD) {
+        return new Promise((JD => {
+          setTimeout(JD, DD)
         }))
       },
       stallMs: 2e4
     };
-    class LO {
-      constructor(OO) {
-        let yO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          EO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kO;
-        this.url = OO, this.options = yO, this.timing = EO, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = OO
+    class sD {
+      constructor(DD) {
+        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kD;
+        this.url = DD, this.options = JD, this.timing = FD, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = DD
       }
       ready() {
         if (null === this.fetched) {
-          const OO = new AbortController;
-          this.fetchAbort = OO, this.fetched = this.fetchWithRetries(OO.signal).then((yO => (this.fetchAbort === OO && (this.fetchAbort = null), yO)))
+          const DD = new AbortController;
+          this.fetchAbort = DD, this.fetched = this.fetchWithRetries(DD.signal).then((JD => (this.fetchAbort === DD && (this.fetchAbort = null), JD)))
         }
         return this.fetched
       }
@@ -38,86 +58,87 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(OO) {
-        for (let yO = 0;; yO++) {
-          const EO = new URL(this.url);
-          if (yO > 0 && EO.searchParams.set("cache-bust", `${Date.now()}-${yO}`), await this.fetchWhole(EO, OO)) return this.scriptUrl = EO, !0;
-          if (yO >= 3 || OO.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** yO), OO.aborted) return !1
+      async fetchWithRetries(DD) {
+        for (let JD = 0;; JD++) {
+          const FD = new URL(this.url);
+          if (JD > 0 && FD.searchParams.set("cache-bust", `${Date.now()}-${JD}`), await this.fetchWhole(FD, DD)) return this.scriptUrl = FD, !0;
+          if (JD >= 3 || DD.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** JD), DD.aborted) return !1
         }
       }
-      async fetchWhole(OO, yO) {
-        const EO = new AbortController;
-        let kO;
-        const LO = () => {
-            clearTimeout(kO), kO = setTimeout((() => {
-              EO.abort()
+      async fetchWhole(DD, JD) {
+        const FD = new AbortController;
+        let kD;
+        const sD = () => {
+            clearTimeout(kD), kD = setTimeout((() => {
+              FD.abort()
             }), this.timing.stallMs)
           },
-          zO = () => {
-            EO.abort()
+          UD = () => {
+            FD.abort()
           };
-        yO.addEventListener("abort", zO, {
+        JD.addEventListener("abort", UD, {
           once: !0
-        }), LO();
+        }), sD();
         try {
-          var nO;
-          const yO = await fetch(OO, {
-            signal: EO.signal
+          var xD;
+          const JD = await fetch(DD, {
+            signal: FD.signal
           });
-          if (!yO.ok) return !1;
-          const kO = null === (nO = yO.body) || void 0 === nO ? void 0 : nO.getReader();
-          if (!kO) return !1;
+          if (!JD.ok) return !1;
+          const kD = null === (xD = JD.body) || void 0 === xD ? void 0 : xD.getReader();
+          if (!kD) return !1;
           for (;;) {
             const {
-              done: OO
-            } = await kO.read();
-            if (OO) return !0;
-            LO()
+              done: DD
+            } = await kD.read();
+            if (DD) return !0;
+            sD()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(kO), yO.removeEventListener("abort", zO)
+          clearTimeout(kD), JD.removeEventListener("abort", UD)
         }
       }
     }
   },
-  55489: (OO, yO, EO) => {
-    EO.r(yO), EO.d(yO, {
-      createWorldgenWorker: () => QO,
-      prefetchWorldgenWorker: () => dO,
-      stopWorldgenWorkerPrefetch: () => BO,
-      worldgenWorkerReady: () => nO,
-      worldgenWorkerScriptUrl: () => HO
+  56525: (DD, JD, FD) => {
+    FD.r(JD), FD.d(JD, {
+      createWorldgenWorker: () => jD,
+      prefetchWorldgenWorker: () => uD,
+      stopWorldgenWorkerPrefetch: () => pD,
+      worldgenWorkerReady: () => dD,
+      worldgenWorkerScriptUrl: () => zD
     });
-    const kO = new(EO(40500).b)(new URL(EO.p + EO.u(95), EO.b), {
+    var kD = FD(56528);
+    const sD = new(FD(41221).b)(new URL(FD.p + FD.u(98), FD.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let LO = !1,
-      zO = !1;
+    let UD = !1,
+      xD = !1;
 
-    function nO() {
-      return LO = !0, kO.ready()
+    function dD() {
+      return UD = !0, sD.ready()
     }
 
-    function dO() {
-      kO.ready()
+    function uD() {
+      sD.ready()
     }
 
-    function BO() {
-      LO || zO || (zO = !0, kO.cancel())
+    function pD() {
+      UD || xD || (xD = !0, sD.cancel())
     }
 
-    function HO() {
-      return kO.href
+    function zD() {
+      return sD.href
     }
 
-    function QO() {
-      return kO.start()
+    function jD() {
+      return (0, kD.c)(sD.start())
     }
   }
 };
 Object.freeze(modules);
-for (const OO in modules) Object.freeze(modules[OO]);
+for (const DD in modules) Object.freeze(modules[DD]);
