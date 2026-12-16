@@ -1,182 +1,182 @@
-export const id = 84;
-export const ids = [84];
+export const id = 86;
+export const ids = [86];
 export const modules = {
-  38066: (DD, JD, FD) => {
-    async function kD(DD) {
-      const JD = await fetch(DD, {
+  38436: (II, JI, iI) => {
+    async function pI(II) {
+      const JI = await fetch(II, {
         priority: "low"
       });
-      if (!JD.ok) throw new Error(`Fetching ${DD} failed: HTTP ${JD.status}`);
-      const FD = JD.body.getReader();
-      for (; !(await FD.read()).done;);
+      if (!JI.ok) throw new Error(`Fetching ${II} failed: HTTP ${JI.status}`);
+      const iI = JI.body.getReader();
+      for (; !(await iI.read()).done;);
     }
-    FD.d(JD, {
-      b: () => kD
+    iI.d(JI, {
+      e: () => pI
     })
   },
-  43908: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      prefetchWasmClient: () => ZD,
-      probeWebgl2AheadOfJoin: () => yD.U,
-      startJoinLoad: () => qD,
-      startLoadAheadOfJoin: () => cD
+  44265: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      prefetchWasmClient: () => FI,
+      probeWebgl2AheadOfJoin: () => PI.M,
+      startJoinLoad: () => yI,
+      startLoadAheadOfJoin: () => nI
     });
-    var kD = FD(3289),
-      sD = FD(43951),
-      UD = FD(43931),
-      xD = FD(43912),
-      dD = FD(1585),
-      uD = FD(41397),
-      pD = (FD(41510), FD(43926)),
-      zD = FD(41872),
-      jD = FD(38066),
-      tD = FD(3138),
-      eD = FD(3041),
-      yD = FD(41394),
-      hD = FD(43946),
-      rD = FD(41351);
-    const GD = "[bloxd-wasm-client]";
-    let BD = null,
-      LD = null,
-      SD = null,
-      fD = null,
-      nD = null;
+    var pI = iI(3453),
+      rI = iI(44328),
+      mI = iI(44300),
+      EI = iI(44274),
+      gI = iI(1696),
+      wI = iI(41789),
+      MI = (iI(41903), iI(44291)),
+      uI = iI(42225),
+      xI = iI(38436),
+      kI = iI(3182),
+      eI = iI(3068),
+      PI = iI(41784),
+      DI = iI(44320),
+      LI = iI(41748);
+    const XI = "[bloxd-wasm-client]";
+    let HI = null,
+      qI = null,
+      hI = null,
+      ZI = null,
+      KI = null;
 
-    function qD() {
-      return fD ??= (async () => {
+    function yI() {
+      return ZI ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const DD = await (0, yD.T)();
-        if (null === DD) return;
-        if ((0, uD.z)(DD)) return (0, yD.X)("none"), void ID("none");
-        (0, yD.X)(DD.backend);
-        const JD = await DD.load();
-        ID(JD.name);
-        const FD = "unloaded" === (0, kD.x)();
-        if (FD && (0, yD.q)(), !await (0, hD.d)(JD)) return void console.warn(`${GD} the join's early wasm load failed: the boot loads the client itself`);
-        if (!FD) return;
-        const UD = (0, sD.o)(JD.name);
-        void 0 !== UD ? (0, dD.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(UD.ms)
+        const II = await (0, PI.I)();
+        if (null === II) return;
+        if ((0, wI.s)(II)) return (0, PI.Q)("none"), void cI("none");
+        (0, PI.Q)(II.backend);
+        const JI = await II.load();
+        cI(JI.name);
+        const iI = "unloaded" === (0, pI.A)();
+        if (iI && (0, PI.o)(), !await (0, DI.b)(JI)) return void console.warn(`${XI} the join's early wasm load failed: the boot loads the client itself`);
+        if (!iI) return;
+        const mI = (0, rI.o)(JI.name);
+        void 0 !== mI ? (0, gI.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(mI.ms)
         }, {
-          path: UD.path,
-          build: JD.name
-        }) : console.warn(`${GD} the join's wasm load left no record of how it compiled ${JD.name}`)
-      })().catch((DD => {
-        console.warn(`${GD} the join's early wasm load did not start: the boot loads the client itself`, DD)
-      })), fD
+          path: mI.path,
+          build: JI.name
+        }) : console.warn(`${XI} the join's wasm load left no record of how it compiled ${JI.name}`)
+      })().catch((II => {
+        console.warn(`${XI} the join's early wasm load did not start: the boot loads the client itself`, II)
+      })), ZI
     }
 
-    function ID(DD) {
-      null !== nD && (0, dD.logClientMeasurement)("wasm_compile_ahead", {
-        hit: nD.name === DD ? 1 : 0
+    function cI(II) {
+      null !== KI && (0, gI.logClientMeasurement)("wasm_compile_ahead", {
+        hit: KI.name === II ? 1 : 0
       }, {
-        guessed: nD.name,
-        loaded: DD,
-        basis: nD.first ? "first" : "recorded"
+        guessed: KI.name,
+        loaded: II,
+        basis: KI.first ? "first" : "recorded"
       })
     }
 
-    function cD() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === SD) {
-        var JD;
-        const FD = performance.now();
-        (0, zD.c)({
+    function nI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === hI) {
+        var JI;
+        const iI = performance.now();
+        (0, uI.b)({
           step: "start"
         });
-        const kD = null !== (JD = DD.joinStarted) && void 0 !== JD ? JD : () => !1;
-        SD = Promise.all([ZD(DD), CD(kD)]).then((DD => {
-          let [JD, kD] = DD;
-          (0, zD.c)({
+        const pI = null !== (JI = II.joinStarted) && void 0 !== JI ? JI : () => !1;
+        hI = Promise.all([FI(II), CI(pI)]).then((II => {
+          let [JI, pI] = II;
+          (0, uI.b)({
             step: "finish",
-            compile: kD,
-            files: JD,
-            ahead: (0, sD.k)(),
-            tookMs: performance.now() - FD
+            compile: pI,
+            files: JI,
+            ahead: (0, rI.l)(),
+            tookMs: performance.now() - iI
           })
         }))
       }
-      return SD
+      return hI
     }
 
-    function CD(DD) {
-      return LD ??= (async () => {
+    function CI(II) {
+      return qI ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, tD.k)()) return "ios_low_memory";
-        const JD = !(0, yD.j)(),
-          FD = await (0, yD.m)();
-        return null === FD ? "no_build" : DD() ? "join_first" : "unloaded" !== (0, kD.x)() ? "load_started" : (nD = {
-          name: FD.name,
-          first: JD
-        }, await (0, sD.f)([FD, xD.g], "low"), FD.name)
-      })().catch((DD => (console.warn(`${GD} the compile ahead of the join did not start: the join loads the client itself`, DD), "failed"))), LD
+        if ((0, kI.f)()) return "ios_low_memory";
+        const JI = !(0, PI.f)(),
+          iI = await (0, PI.l)();
+        return null === iI ? "no_build" : II() ? "join_first" : "unloaded" !== (0, pI.A)() ? "load_started" : (KI = {
+          name: iI.name,
+          first: JI
+        }, await (0, rI.f)([iI, EI.h], "low"), iI.name)
+      })().catch((II => (console.warn(`${XI} the compile ahead of the join did not start: the join loads the client itself`, II), "failed"))), qI
     }
 
-    function ZD() {
+    function FI() {
       let {
-        joinStarted: DD = () => !1,
-        language: JD = ""
+        joinStarted: II = () => !1,
+        language: JI = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return BD ??= async function(DD, JD) {
-        const FD = await async function(DD) {
-          if (DD()) return "join_first";
-          let JD;
+      return HI ??= async function(II, JI) {
+        const iI = await async function(II) {
+          if (II()) return "join_first";
+          let JI;
           try {
-            var FD;
-            const DD = await fetch((0, eD.f)("static/js/f5x29.wasmJoinFiles.json"), {
-              ...eD.b,
+            var iI;
+            const II = await fetch((0, eI.e)("static/js/kqlyxh.wasmJoinFiles.json"), {
+              ...eI.b,
               priority: "low"
             });
-            if (DD.ok && /\bno-store\b/.test(null !== (FD = DD.headers.get("Cache-Control")) && void 0 !== FD ? FD : "")) return "no_store";
-            JD = await (0, eD.g)(DD)
-          } catch (sD) {
-            return console.warn(`${GD} the join's chunk list did not load: the join downloads its chunks itself`, sD), DD() ? "join_first" : "list_failed"
+            if (II.ok && /\bno-store\b/.test(null !== (iI = II.headers.get("Cache-Control")) && void 0 !== iI ? iI : "")) return "no_store";
+            JI = await (0, eI.h)(II)
+          } catch (rI) {
+            return console.warn(`${XI} the join's chunk list did not load: the join downloads its chunks itself`, rI), II() ? "join_first" : "list_failed"
           }
-          if (DD()) return "join_first";
-          const kD = document.createElement("link").relList.supports("prefetch");
-          for (const UD of JD) {
-            const DD = (0, eD.f)(UD);
-            kD ? VD(DD) : (0, jD.b)(DD).catch((JD => {
-              console.warn(`${GD} prefetching ${DD} failed`, JD)
+          if (II()) return "join_first";
+          const pI = document.createElement("link").relList.supports("prefetch");
+          for (const mI of JI) {
+            const II = (0, eI.e)(mI);
+            pI ? NI(II) : (0, xI.e)(II).catch((JI => {
+              console.warn(`${XI} prefetching ${II} failed`, JI)
             }))
           }
           return "done"
-        }(DD);
-        if ("done" !== FD && "list_failed" !== FD) return FD;
-        const kD = [(0, jD.b)((0, rD.i)())];
-        (0, rD.e)(JD) && kD.push((0, jD.b)((0, rD.m)()));
-        "undefined" !== typeof WebAssembly && ((0, pD.g)(), kD.push((0, UD.i)(xD.d)));
-        return await Promise.all(kD), FD
-      }(DD, JD).catch((DD => (console.warn(`${GD} the prefetch failed: the join downloads the client itself`, DD), "failed"))), BD
+        }(II);
+        if ("done" !== iI && "list_failed" !== iI) return iI;
+        const pI = [(0, xI.e)((0, LI.h)())];
+        (0, LI.d)(JI) && pI.push((0, xI.e)((0, LI.j)()));
+        "undefined" !== typeof WebAssembly && ((0, MI.c)(), pI.push((0, mI.j)(EI.e)));
+        return await Promise.all(pI), iI
+      }(II, JI).catch((II => (console.warn(`${XI} the prefetch failed: the join downloads the client itself`, II), "failed"))), HI
     }
 
-    function VD(DD) {
-      const JD = document.createElement("link");
-      JD.rel = "prefetch", JD.href = DD, DD.endsWith(".js") && (JD.crossOrigin = "anonymous"), document.head.appendChild(JD)
+    function NI(II) {
+      const JI = document.createElement("link");
+      JI.rel = "prefetch", JI.href = II, II.endsWith(".js") && (JI.crossOrigin = "anonymous"), document.head.appendChild(JI)
     }
   },
-  41872: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => sD
+  42225: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => rI
     });
-    var kD = FD(1585);
+    var pI = iI(1696);
 
-    function sD(DD) {
-      const JD = Math.round(performance.now());
-      if ("finish" === DD.step) {
+    function rI(II) {
+      const JI = Math.round(performance.now());
+      if ("finish" === II.step) {
         const {
-          tookMs: FD,
-          ...sD
-        } = DD;
-        (0, kD.logClientMeasurement)("wasm_load_ahead", {
-          ms: JD,
-          took: Math.round(FD)
-        }, sD)
-      } else(0, kD.logClientMeasurement)("wasm_load_ahead", {
-        ms: JD
-      }, DD)
+          tookMs: iI,
+          ...rI
+        } = II;
+        (0, pI.logClientMeasurement)("wasm_load_ahead", {
+          ms: JI,
+          took: Math.round(iI)
+        }, rI)
+      } else(0, pI.logClientMeasurement)("wasm_load_ahead", {
+        ms: JI
+      }, II)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

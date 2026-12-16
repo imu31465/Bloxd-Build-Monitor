@@ -1,126 +1,456 @@
 export const id = 385;
 export const ids = [385];
 export const modules = {
-  56234: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => xD
+  56757: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      _KTXTextureLoader: () => DI
     });
-    var kD = FD(43135);
-    const sD = "clipPlaneFragment",
-      UD = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+    var pI = iI(43461);
+    class rI {
+      constructor(II, JI) {
+        if (this.data = II, this.isInvalid = !1, !rI.IsValid(II)) return this.isInvalid = !0, void pI.e.Error("texture missing KTX identifier");
+        const iI = Uint32Array.BYTES_PER_ELEMENT,
+          mI = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * iI),
+          EI = 67305985 === mI.getUint32(0, !0);
+        return this.glType = mI.getUint32(1 * iI, EI), this.glTypeSize = mI.getUint32(2 * iI, EI), this.glFormat = mI.getUint32(3 * iI, EI), this.glInternalFormat = mI.getUint32(4 * iI, EI), this.glBaseInternalFormat = mI.getUint32(5 * iI, EI), this.pixelWidth = mI.getUint32(6 * iI, EI), this.pixelHeight = mI.getUint32(7 * iI, EI), this.pixelDepth = mI.getUint32(8 * iI, EI), this.numberOfArrayElements = mI.getUint32(9 * iI, EI), this.numberOfFaces = mI.getUint32(10 * iI, EI), this.numberOfMipmapLevels = mI.getUint32(11 * iI, EI), this.bytesOfKeyValueData = mI.getUint32(12 * iI, EI), 0 !== this.glType ? (pI.e.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (pI.e.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (pI.e.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== JI ? (pI.e.Error("number of faces expected" + JI + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = rI.COMPRESSED_2D))
+      }
+      uploadLevels(II, JI) {
+        switch (this.loadType) {
+          case rI.COMPRESSED_2D:
+            this._upload2DCompressedLevels(II, JI);
+          case rI.TEX_2D:
+          case rI.COMPRESSED_3D:
+          case rI.TEX_3D:
+        }
+      }
+      _upload2DCompressedLevels(II, JI) {
+        let iI = rI.HEADER_LEN + this.bytesOfKeyValueData,
+          pI = this.pixelWidth,
+          mI = this.pixelHeight;
+        const EI = JI ? this.numberOfMipmapLevels : 1;
+        for (let rI = 0; rI < EI; rI++) {
+          const JI = new Int32Array(this.data.buffer, this.data.byteOffset + iI, 1)[0];
+          iI += 4;
+          for (let EI = 0; EI < this.numberOfFaces; EI++) {
+            const gI = new Uint8Array(this.data.buffer, this.data.byteOffset + iI, JI);
+            II.DH()._uploadCompressedDataToTextureDirectly(II, II.format, pI, mI, gI, EI, rI), iI += JI, iI += 3 - (JI + 3) % 4
+          }
+          pI = Math.max(1, .5 * pI), mI = Math.max(1, .5 * mI)
+        }
+      }
+      static IsValid(II) {
+        if (II.byteLength >= 12) {
+          const JI = new Uint8Array(II.buffer, II.byteOffset, 12);
+          if (171 === JI[0] && 75 === JI[1] && 84 === JI[2] && 88 === JI[3] && 32 === JI[4] && 49 === JI[5] && 49 === JI[6] && 187 === JI[7] && 13 === JI[8] && 10 === JI[9] && 26 === JI[10] && 10 === JI[11]) return !0
+        }
+        return !1
+      }
     }
-  },
-  56222: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "clipPlaneFragmentDeclaration",
-      UD = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+    rI.HEADER_LEN = 64, rI.COMPRESSED_2D = 0, rI.COMPRESSED_3D = 1, rI.TEX_2D = 2, rI.TEX_3D = 3;
+    class mI {
+      constructor(II) {
+        this._pendingActions = new Array, this._workerInfos = II.map((II => ({
+          workerPromise: Promise.resolve(II),
+          idle: !0
+        })))
+      }
+      dispose() {
+        for (const II of this._workerInfos) II.workerPromise.then((II => {
+          II.terminate()
+        }));
+        this._workerInfos.length = 0, this._pendingActions.length = 0
+      }
+      push(II) {
+        this._executeOnIdleWorker(II) || this._pendingActions.push(II)
+      }
+      _executeOnIdleWorker(II) {
+        for (const JI of this._workerInfos)
+          if (JI.idle) return this._execute(JI, II), !0;
+        return !1
+      }
+      _execute(II, JI) {
+        II.idle = !1, II.workerPromise.then((iI => {
+          JI(iI, (() => {
+            const JI = this._pendingActions.shift();
+            JI ? this._execute(II, JI) : II.idle = !0
+          }))
+        }))
+      }
     }
-  },
-  56249: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "fogFragment",
-      UD = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+    class EI extends mI {
+      constructor(II, JI) {
+        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EI.DefaultOptions;
+        super([]), this._maxWorkers = II, this._createWorkerAsync = JI, this._options = iI
+      }
+      push(II) {
+        if (!this._executeOnIdleWorker(II))
+          if (this._workerInfos.length < this._maxWorkers) {
+            const JI = {
+              workerPromise: this._createWorkerAsync(),
+              idle: !1
+            };
+            this._workerInfos.push(JI), this._execute(JI, II)
+          } else this._pendingActions.push(II)
+      }
+      _execute(II, JI) {
+        II.timeoutId && (clearTimeout(II.timeoutId), delete II.timeoutId), super._execute(II, ((iI, pI) => {
+          JI(iI, (() => {
+            pI(), II.idle && (II.timeoutId = setTimeout((() => {
+              II.workerPromise.then((II => {
+                II.terminate()
+              }));
+              const JI = this._workerInfos.indexOf(II); - 1 !== JI && this._workerInfos.splice(JI, 1)
+            }), this._options.idleTimeElapsedBeforeRelease))
+          }))
+        }))
+      }
     }
-  },
-  56226: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "fogFragmentDeclaration",
-      UD = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+    EI.DefaultOptions = {
+      idleTimeElapsedBeforeRelease: 1e3
+    };
+    var gI, wI, MI, uI = iI(43740);
+
+    function xI(II, JI) {
+      const iI = JI?.jsDecoderModule || KTX2DECODER;
+      II && (II.wasmBaseUrl && (iI.Transcoder.WasmBaseUrl = II.wasmBaseUrl), II.wasmUASTCToASTC && (iI.LiteTranscoder_UASTC_ASTC.WasmModuleURL = II.wasmUASTCToASTC), II.wasmUASTCToBC7 && (iI.LiteTranscoder_UASTC_BC7.WasmModuleURL = II.wasmUASTCToBC7), II.wasmUASTCToRGBA_UNORM && (iI.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = II.wasmUASTCToRGBA_UNORM), II.wasmUASTCToRGBA_SRGB && (iI.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = II.wasmUASTCToRGBA_SRGB), II.wasmUASTCToR8_UNORM && (iI.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = II.wasmUASTCToR8_UNORM), II.wasmUASTCToRG8_UNORM && (iI.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = II.wasmUASTCToRG8_UNORM), II.jsMSCTranscoder && (iI.MSCTranscoder.JSModuleURL = II.jsMSCTranscoder), II.wasmMSCTranscoder && (iI.MSCTranscoder.WasmModuleURL = II.wasmMSCTranscoder), II.wasmZSTDDecoder && (iI.ZSTDDecoder.WasmModuleURL = II.wasmZSTDDecoder)), JI && (JI.wasmUASTCToASTC && (iI.LiteTranscoder_UASTC_ASTC.WasmBinary = JI.wasmUASTCToASTC), JI.wasmUASTCToBC7 && (iI.LiteTranscoder_UASTC_BC7.WasmBinary = JI.wasmUASTCToBC7), JI.wasmUASTCToRGBA_UNORM && (iI.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = JI.wasmUASTCToRGBA_UNORM), JI.wasmUASTCToRGBA_SRGB && (iI.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = JI.wasmUASTCToRGBA_SRGB), JI.wasmUASTCToR8_UNORM && (iI.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = JI.wasmUASTCToR8_UNORM), JI.wasmUASTCToRG8_UNORM && (iI.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = JI.wasmUASTCToRG8_UNORM), JI.jsMSCTranscoder && (iI.MSCTranscoder.JSModule = JI.jsMSCTranscoder), JI.wasmMSCTranscoder && (iI.MSCTranscoder.WasmBinary = JI.wasmMSCTranscoder), JI.wasmZSTDDecoder && (iI.ZSTDDecoder.WasmBinary = JI.wasmZSTDDecoder))
     }
-  },
-  56101: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "helperFunctions",
-      UD = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function kI(II) {
+      let JI;
+      "undefined" === typeof II && "undefined" !== typeof KTX2DECODER && (II = KTX2DECODER), onmessage = iI => {
+        if (iI.data) switch (iI.data.action) {
+          case "init": {
+            const pI = iI.data.urls;
+            pI && (pI.jsDecoderModule && "undefined" === typeof II && (importScripts(pI.jsDecoderModule), II = KTX2DECODER), xI(pI)), iI.data.wasmBinaries && xI(void 0, {
+              ...iI.data.wasmBinaries,
+              jsDecoderModule: II
+            }), JI = new II.KTX2Decoder, postMessage({
+              action: "init"
+            });
+            break
+          }
+          case "setDefaultDecoderOptions":
+            II.KTX2Decoder.DefaultDecoderOptions = iI.data.options;
+            break;
+          case "decode":
+            JI.decode(iI.data.data, iI.data.caps, iI.data.options).then((II => {
+              const JI = [];
+              for (let iI = 0; iI < II.mipmaps.length; ++iI) {
+                const pI = II.mipmaps[iI];
+                pI && pI.data && JI.push(pI.data.buffer)
+              }
+              postMessage({
+                action: "decoded",
+                success: !0,
+                decodedData: II
+              }, JI)
+            })).catch((II => {
+              postMessage({
+                action: "decoded",
+                success: !1,
+                ME: II
+              })
+            }))
+        }
+      }
+    }! function(II) {
+      II[II.ETC1S = 0] = "ETC1S", II[II.UASTC4x4 = 1] = "UASTC4x4", II[II.RGBA32 = 2] = "RGBA32"
+    }(gI || (gI = {})),
+    function(II) {
+      II[II.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", II[II.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", II[II.BC7_RGBA = 1] = "BC7_RGBA", II[II.BC3_RGBA = 2] = "BC3_RGBA", II[II.BC1_RGB = 3] = "BC1_RGB", II[II.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", II[II.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", II[II.ETC2_RGBA = 6] = "ETC2_RGBA", II[II.ETC1_RGB = 7] = "ETC1_RGB", II[II.RGBA32 = 8] = "RGBA32", II[II.R8 = 9] = "R8", II[II.RG8 = 10] = "RG8"
+    }(wI || (wI = {})),
+    function(II) {
+      II[II.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", II[II.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", II[II.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", II[II.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", II[II.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", II[II.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", II[II.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", II[II.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", II[II.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", II[II.RGBA8Format = 32856] = "RGBA8Format", II[II.R8Format = 33321] = "R8Format", II[II.RG8Format = 33323] = "RG8Format"
+    }(MI || (MI = {}));
+    class eI {
+      static GetDefaultNumWorkers() {
+        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
+      }
+      static _Initialize(II) {
+        if (eI._WorkerPoolPromise || eI._DecoderModulePromise) return;
+        const JI = {
+          wasmBaseUrl: uI.c.ScriptBaseUrl,
+          jsDecoderModule: uI.c.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: uI.c.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: uI.c.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: uI.c.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: uI.c.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: uI.c.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: uI.c.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: uI.c.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: uI.c.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: uI.c.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+        };
+        II && "function" === typeof Worker && "undefined" !== typeof URL ? eI._WorkerPoolPromise = new Promise((iI => {
+          const pI = `${xI}(${kI})()`,
+            rI = URL.createObjectURL(new Blob([pI], {
+              type: "application/javascript"
+            }));
+          iI(new EI(II, (async () => await async function(II, JI, iI) {
+            return await new Promise(((pI, rI) => {
+              const mI = JI => {
+                  II.removeEventListener("error", mI), II.removeEventListener("message", EI), rI(JI)
+                },
+                EI = JI => {
+                  "init" === JI.data.action && (II.removeEventListener("error", mI), II.removeEventListener("message", EI), pI(II))
+                };
+              II.addEventListener("error", mI), II.addEventListener("message", EI), II.postMessage({
+                action: "init",
+                urls: iI,
+                wasmBinaries: JI
+              })
+            }))
+          }(new Worker(rI), void 0, JI))))
+        })) : "undefined" === typeof eI._KTX2DecoderModule ? eI._DecoderModulePromise = uI.c.LoadBabylonScriptAsync(JI.jsDecoderModule).then((() => (eI._KTX2DecoderModule = KTX2DECODER, eI._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, eI._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, xI(JI, eI._KTX2DecoderModule), new eI._KTX2DecoderModule.KTX2Decoder))) : (eI._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, eI._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, eI._DecoderModulePromise = Promise.resolve(new eI._KTX2DecoderModule.KTX2Decoder))
+      }
+      constructor(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eI.DefaultNumWorkers;
+        this._engine = II;
+        const iI = "object" === typeof JI && JI.workerPool || eI.WorkerPool;
+        if (iI) eI._WorkerPoolPromise = Promise.resolve(iI);
+        else {
+          "object" === typeof JI ? eI._KTX2DecoderModule = JI?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (eI._KTX2DecoderModule = KTX2DECODER);
+          const II = "number" === typeof JI ? JI : JI.numWorkers ?? eI.DefaultNumWorkers;
+          eI._Initialize(II)
+        }
+      }
+      async _uploadAsync(II, JI, iI) {
+        const pI = await this._decodeAsync(II, iI);
+        this._createTexture(pI, JI, iI)
+      }
+      async _decodeAsync(II, JI) {
+        const iI = this._engine.getCaps(),
+          pI = {
+            astc: !!iI.astc,
+            bptc: !!iI.bptc,
+            s3tc: !!iI.s3tc,
+            pvrtc: !!iI.pvrtc,
+            etc2: !!iI.etc2,
+            etc1: !!iI.etc1
+          };
+        if (eI._WorkerPoolPromise) {
+          const iI = await eI._WorkerPoolPromise;
+          return await new Promise(((rI, mI) => {
+            iI.push(((iI, EI) => {
+              const gI = II => {
+                  iI.removeEventListener("error", gI), iI.removeEventListener("message", wI), mI(II), EI()
+                },
+                wI = II => {
+                  "decoded" === II.data.action && (iI.removeEventListener("error", gI), iI.removeEventListener("message", wI), II.data.success ? rI(II.data.decodedData) : mI({
+                    message: II.data.ME
+                  }), EI())
+                };
+              iI.addEventListener("error", gI), iI.addEventListener("message", wI), iI.postMessage({
+                action: "setDefaultDecoderOptions",
+                options: eI.DefaultDecoderOptions._getKTX2DecoderOptions()
+              });
+              const MI = new Uint8Array(II.byteLength);
+              MI.set(new Uint8Array(II.buffer, II.byteOffset, II.byteLength)), iI.postMessage({
+                action: "decode",
+                data: MI,
+                caps: pI,
+                options: JI
+              }, [MI.buffer])
+            }))
+          }))
+        }
+        if (eI._DecoderModulePromise) {
+          const pI = await eI._DecoderModulePromise;
+          return eI.DefaultDecoderOptions.isDirty && (eI._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = eI.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((rI, mI) => {
+            pI.decode(II, iI, JI).then((II => {
+              rI(II)
+            })).catch((II => {
+              mI({
+                message: II
+              })
+            }))
+          }))
+        }
+        throw new Error("KTX2 decoder module is not available")
+      }
+      _createTexture(II, JI, iI) {
+        if ((II.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, JI), iI && (iI.transcodedFormat = II.transcodedFormat, iI.isInGammaSpace = II.isInGammaSpace, iI.hasAlpha = II.hasAlpha, iI.transcoderName = II.transcoderName);
+        let pI = !0;
+        switch (II.transcodedFormat) {
+          case 32856:
+            JI.type = 0, JI.format = 5;
+            break;
+          case 33321:
+            JI.type = 0, JI.format = 6;
+            break;
+          case 33323:
+            JI.type = 0, JI.format = 7;
+            break;
+          default:
+            JI.format = II.transcodedFormat, pI = !1
+        }
+        if (JI._gammaSpace = II.isInGammaSpace, JI.generateMipMaps = II.mipmaps.length > 1, JI.width = II.mipmaps[0].width, JI.height = II.mipmaps[0].height, II.errors) throw new Error("KTX2 container - could not transcode the data. " + II.errors);
+        for (let rI = 0; rI < II.mipmaps.length; ++rI) {
+          const iI = II.mipmaps[rI];
+          if (!iI || !iI.data) throw new Error("KTX2 container - could not transcode one of the image");
+          pI ? (JI.width = iI.width, JI.height = iI.height, this._engine._uploadDataToTextureDirectly(JI, iI.data, 0, rI, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(JI, II.transcodedFormat, iI.width, iI.height, iI.data, 0, rI)
+        }
+        JI._extension = ".ktx2", JI.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+      }
+      static IsValid(II) {
+        if (II.byteLength >= 12) {
+          const JI = new Uint8Array(II.buffer, II.byteOffset, 12);
+          if (171 === JI[0] && 75 === JI[1] && 84 === JI[2] && 88 === JI[3] && 32 === JI[4] && 50 === JI[5] && 48 === JI[6] && 187 === JI[7] && 13 === JI[8] && 10 === JI[9] && 26 === JI[10] && 10 === JI[11]) return !0
+        }
+        return !1
+      }
     }
-  },
-  56139: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "logDepthDeclaration",
-      UD = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function PI(II) {
+      switch (II) {
+        case 35916:
+          return 33776;
+        case 35918:
+          return 33778;
+        case 35919:
+          return 33779;
+        case 37493:
+          return 37492;
+        case 37497:
+          return 37496;
+        case 37495:
+          return 37494;
+        case 37840:
+          return 37808;
+        case 37841:
+          return 37809;
+        case 37842:
+          return 37810;
+        case 37843:
+          return 37811;
+        case 37844:
+          return 37812;
+        case 37845:
+          return 37813;
+        case 37846:
+          return 37814;
+        case 37847:
+          return 37815;
+        case 37848:
+          return 37816;
+        case 37849:
+          return 37817;
+        case 37850:
+          return 37818;
+        case 37851:
+          return 37819;
+        case 37852:
+          return 37820;
+        case 37853:
+          return 37821;
+        case 36493:
+          return 36492
+      }
+      return null
     }
-  },
-  56242: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "logDepthFragment",
-      UD = "#ifdef LOGARITHMICDEPTH\ngl_FragDepthEXT=log2(vFragmentDepth)*logarithmicDepthConstant*0.5;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
-    }
-  },
-  68840: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      skyPixelShader: () => GD
-    });
-    var kD = FD(43135),
-      sD = FD(56222),
-      UD = FD(56139),
-      xD = FD(56226),
-      dD = FD(56101),
-      uD = FD(56234),
-      pD = FD(56242),
-      zD = FD(56249);
-    const jD = "imageProcessingCompatibility",
-      tD = "#ifdef IMAGEPROCESSINGPOSTPROCESS\ngl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(2.2));\n#endif\n";
-    kD.b.IncludesShadersStore[jD] || (kD.b.IncludesShadersStore[jD] = tD);
-    const eD = {
-        name: jD,
-        shader: tD
-      },
-      yD = "skyPixelShader",
-      hD = "precision highp float;varying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<clipPlaneFragmentDeclaration>\nuniform vec3 cameraPosition;uniform vec3 cameraOffset;uniform vec3 up;uniform float luminance;uniform float turbidity;uniform float rayleigh;uniform float mieCoefficient;uniform float mieDirectionalG;uniform vec3 sunPosition;uniform float cloudiness;\n#ifdef SKY_RAW_HDR_OUTPUT\nuniform float maxColorValue;\n#endif\n#ifdef LOGARITHMICDEPTH\n#extension GL_EXT_frag_depth : enable\n#endif\n#include<logDepthDeclaration>\n#include<fogFragmentDeclaration>\nconst float e=2.71828182845904523536028747135266249775724709369995957;const float pi=3.141592653589793238462643383279502884197169;const float n=1.0003;const float N=2.545E25;const float pn=0.035;const vec3 lambda=vec3(680E-9,550E-9,450E-9);const vec3 K=vec3(0.686,0.678,0.666);const float v=4.0;const float rayleighZenithLength=8.4E3;const float mieZenithLength=1.25E3;const float EE=1000.0;const float sunAngularDiameterCos=0.999956676946448443553574619906976478926848692873900859324;const float cutoffAngle=pi/1.95;const float steepness=1.5;const float CLOUD_TAU_MAX=15.0;const float CLOUD_G=0.5;const float CLOUD_G_BACK=-0.5;const float CLOUD_BACK_WEIGHT=0.2;vec3 totalRayleigh(vec3 lambda)\n{return (8.0*pow(pi,3.0)*pow(pow(n,2.0)-1.0,2.0)*(6.0+3.0*pn))/(3.0*N*pow(lambda,vec3(4.0))*(6.0-7.0*pn));}\nvec3 simplifiedRayleigh()\n{return 0.0005/vec3(94,40,18);}\nfloat rayleighPhase(float cosTheta)\n{ \nreturn (3.0/(16.0*pi))*(1.0+pow(cosTheta,2.0));}\nvec3 totalMie(vec3 lambda,vec3 K,float T)\n{float c=(0.2*T )*10E-18;return 0.434*c*pi*pow((2.0*pi)/lambda,vec3(v-2.0))*K;}\nfloat hgPhase(float cosTheta,float g)\n{return (1.0/(4.0*pi))*((1.0-pow(g,2.0))/pow(1.0-2.0*g*cosTheta+pow(g,2.0),1.5));}\nfloat cloudPhase(float cosTheta,float gForward)\n{return mix(hgPhase(cosTheta,gForward),hgPhase(cosTheta,CLOUD_G_BACK),CLOUD_BACK_WEIGHT);}\nfloat sunIntensity(float zenithAngleCos)\n{return EE*max(0.0,1.0-exp((-(cutoffAngle-acos(zenithAngleCos))/steepness)));}\nfloat A=0.15;float B=0.50;float C=0.10;float D=0.20;float EEE=0.02;float F=0.30;float W=1000.0;vec3 Uncharted2Tonemap(vec3 x)\n{return ((x*(A*x+C*B)+D*EEE)/(x*(A*x+B)+D*F))-EEE/F;}\n#if DITHER\n#include<helperFunctions>\n#endif\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n/**\n*--------------------------------------------------------------------------------------------------\n* Sky Color\n*--------------------------------------------------------------------------------------------------\n*/\nfloat sunfade=1.0-clamp(1.0-exp((sunPosition.y/450000.0)),0.0,1.0);float rayleighCoefficient=rayleigh-(1.0*(1.0-sunfade));vec3 sunDirection=normalize(sunPosition);float sunE=sunIntensity(dot(sunDirection,up));vec3 betaR=simplifiedRayleigh()*rayleighCoefficient;vec3 betaM=totalMie(lambda,K,turbidity)*mieCoefficient;float zenithAngle=acos(max(0.0,dot(up,normalize(vPositionW-cameraPosition+cameraOffset))));float sR=rayleighZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));float sM=mieZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));vec3 Fex=exp(-(betaR*sR+betaM*sM));float cosTheta=dot(normalize(vPositionW-cameraPosition),sunDirection);float rPhase=rayleighPhase(cosTheta*0.5+0.5);vec3 betaRTheta=betaR*rPhase;float mPhase=hgPhase(cosTheta,mieDirectionalG);vec3 betaMTheta=betaM*mPhase;vec3 Lin=pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*(1.0-Fex),vec3(1.5));Lin*=mix(vec3(1.0),pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*Fex,vec3(1.0/2.0)),clamp(pow(1.0-dot(up,sunDirection),5.0),0.0,1.0));vec3 direction=normalize(vPositionW-cameraPosition);float theta=acos(direction.y);float phi=atan(direction.z,direction.x);vec2 uv=vec2(phi,theta)/vec2(2.0*pi,pi)+vec2(0.5,0.0);vec3 L0=vec3(0.1)*Fex;float sundiskTerm;if (cloudiness>0.0) {float cloudTau=cloudiness*CLOUD_TAU_MAX;float cloudT=exp(-cloudTau);float cloudG=CLOUD_G*cloudT;float omegaSun=2.0*pi*(1.0-sunAngularDiameterCos);float sharpDisk=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);sundiskTerm=cloudT*sharpDisk+(1.0-cloudT)*omegaSun*cloudPhase(cosTheta,cloudG);} else {sundiskTerm=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);}\nL0+=(sunE*19000.0*Fex)*sundiskTerm;vec3 texColor=(Lin+L0);texColor*=0.04 ;texColor+=vec3(0.0,0.001,0.0025)*0.3;\n#ifdef SKY_RAW_HDR_OUTPUT\nvec3 retColor=texColor*luminance;\n#else\nvec3 whiteScale=1.0/Uncharted2Tonemap(vec3(W));float g_fMaxLuminance=1.0;float fLumScaled=0.1/luminance;float fLumCompressed=(fLumScaled*(1.0+(fLumScaled/(g_fMaxLuminance*g_fMaxLuminance))))/(1.0+fLumScaled);float ExposureBias=fLumCompressed;vec3 curr=Uncharted2Tonemap((log2(2.0/pow(luminance,4.0)))*texColor);vec3 retColor=curr*whiteScale;\n#endif\n/**\n*--------------------------------------------------------------------------------------------------\n* Sky Color\n*--------------------------------------------------------------------------------------------------\n*/\nfloat alpha=1.0;\n#ifdef VERTEXCOLOR\nretColor.rgb*=vColor.rgb;\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=vColor.a;\n#endif\n#if DITHER\nretColor.rgb+=dither(gl_FragCoord.xy,0.5);\n#endif\n#ifdef SKY_RAW_HDR_OUTPUT\nvec4 color=vec4(clamp(retColor.rgb,0.0,maxColorValue),alpha);\n#else\nvec4 color=clamp(vec4(retColor.rgb,alpha),0.0,1.0);\n#endif\n#include<logDepthFragment>\n#include<fogFragment>\ngl_FragColor=color;\n#ifndef SKY_RAW_HDR_OUTPUT\n#include<imageProcessingCompatibility>\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}\n";
-    kD.b.ShadersStore[yD] || (kD.b.ShadersStore[yD] = hD);
-    const rD = [sD.b, UD.c, xD.e, dD.d, uD.b, pD.e, zD.d, eD];
-    for (const BD of rD) kD.b.IncludesShadersStore[BD.name] || (kD.b.IncludesShadersStore[BD.name] = BD.shader);
-    const GD = {
-      name: yD,
-      shader: hD
+    eI.URLConfig = {
+      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
+      wasmUASTCToASTC: null,
+      wasmUASTCToBC7: null,
+      wasmUASTCToRGBA_UNORM: null,
+      wasmUASTCToRGBA_SRGB: null,
+      wasmUASTCToR8_UNORM: null,
+      wasmUASTCToRG8_UNORM: null,
+      jsMSCTranscoder: null,
+      wasmMSCTranscoder: null,
+      wasmZSTDDecoder: null
+    }, eI.DefaultNumWorkers = eI.GetDefaultNumWorkers(), eI.DefaultDecoderOptions = new class {
+      constructor() {
+        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+      }
+      get isDirty() {
+        return this._isDirty
+      }
+      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
+        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      }
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(II) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== II && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = II, this._isDirty = !0)
+      }
+      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
+        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      }
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(II) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== II && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = II, this._isDirty = !0)
+      }
+      get forceRGBA() {
+        return this._forceRGBA
+      }
+      set forceRGBA(II) {
+        this._forceRGBA !== II && (this._forceRGBA = II, this._isDirty = !0)
+      }
+      get forceR8() {
+        return this._forceR8
+      }
+      set forceR8(II) {
+        this._forceR8 !== II && (this._forceR8 = II, this._isDirty = !0)
+      }
+      get forceRG8() {
+        return this._forceRG8
+      }
+      set forceRG8(II) {
+        this._forceRG8 !== II && (this._forceRG8 = II, this._isDirty = !0)
+      }
+      get bypassTranscoders() {
+        return this._bypassTranscoders
+      }
+      set bypassTranscoders(II) {
+        this._bypassTranscoders !== II && (this._bypassTranscoders = II, this._isDirty = !0)
+      }
+      _getKTX2DecoderOptions() {
+        if (!this._isDirty) return this._ktx2DecoderOptions;
+        this._isDirty = !1;
+        const II = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (II.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (II.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (II.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (II.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (II.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (II.transcodeFormatDecisionTree = {
+          UASTC: {
+            transcodeFormat: [wI.BC1_RGB, wI.BC3_RGBA],
+            yes: {
+              transcodeFormat: wI.RGBA32,
+              engineFormat: 32856,
+              roundToMultiple4: !1
+            }
+          }
+        }), this._ktx2DecoderOptions = II, II
+      }
+    };
+    class DI {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(II, JI, iI, pI) {
+        if (Array.isArray(II)) return;
+        JI._invertVScale = !JI.invertY;
+        const mI = JI.DH(),
+          EI = new rI(II, 6),
+          gI = PI(EI.glInternalFormat);
+        null !== gI ? (JI.format = gI, JI._useSRGBBuffer = mI._getUseSRGBBuffer(!0, !JI.generateMipMaps), JI._gammaSpace = !0) : JI.format = EI.glInternalFormat;
+        const wI = EI.numberOfMipmapLevels > 1 && JI.generateMipMaps;
+        mI._unpackFlipY(!0), EI.uploadLevels(JI, JI.generateMipMaps), JI.width = EI.pixelWidth, JI.height = EI.pixelHeight, mI._setCubeMapTextureParams(JI, wI, EI.numberOfMipmapLevels - 1), JI.isReady = !0, JI.onLoadedObservable.notifyObservers(JI), JI.onLoadedObservable.clear(), pI && pI()
+      }
+      loadData(II, JI, iI, mI) {
+        if (rI.IsValid(II)) {
+          JI._invertVScale = !JI.invertY;
+          const pI = new rI(II, 1),
+            mI = PI(pI.glInternalFormat);
+          null !== mI ? (JI.format = mI, JI._useSRGBBuffer = JI.DH()._getUseSRGBBuffer(!0, !JI.generateMipMaps), JI._gammaSpace = !0) : JI.format = pI.glInternalFormat, iI(pI.pixelWidth, pI.pixelHeight, JI.generateMipMaps, !0, (() => {
+            pI.uploadLevels(JI, JI.generateMipMaps)
+          }), pI.isInvalid)
+        } else if (eI.IsValid(II)) {
+          new eI(JI.DH())._uploadAsync(II, JI, mI).then((() => {
+            iI(JI.width, JI.height, JI.generateMipMaps, !0, (() => {}), !1)
+          }), (II => {
+            pI.e.Warn(`Failed to load KTX2 texture data: ${II.message}`), iI(0, 0, !1, !1, (() => {}), !0)
+          }))
+        } else pI.e.Error("texture missing KTX identifier"), iI(0, 0, !1, !1, (() => {}), !0)
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

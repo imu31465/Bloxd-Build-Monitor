@@ -1,249 +1,504 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  9406: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      default: () => UD
+  9747: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      default: () => hI
     });
-    var kD = FD(1447),
-      sD = FD(1349);
+    var pI = iI(66),
+      rI = iI(2089),
+      mI = iI(805),
+      EI = iI(2679),
+      gI = iI(1429),
+      wI = iI(9727),
+      MI = iI(1566),
+      uI = iI(1908),
+      xI = iI(2021),
+      kI = iI(2083),
+      eI = iI(2008),
+      PI = iI(7113),
+      DI = iI(1481),
+      LI = iI(9754),
+      XI = iI(9765),
+      HI = iI(1453);
+    const qI = (0, pI.lazy)((() => (0, XI.e)().then((II => ({
+      default: II.FriendsFeedList
+    })))));
 
-    function UD() {
+    function hI() {
       const {
-        t: DD
-      } = (0, kD.I)();
-      return (0, sD.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, sD.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: DD("homePage:termsOfService")
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsx)("em", {
-            children: "Last updated: December 14, 2026"
+        t: II
+      } = (0, MI.D)(), JI = (0, kI.useNavigatePreserveSearch)(), iI = (0, rI.r)(), {
+        userContext: LI,
+        isUserContextUpdating: qI
+      } = (0, DI.b)(), {
+        feed: hI,
+        answer: KI,
+        refetch: yI
+      } = (0, XI.l)(LI, qI ? null : XI.i);
+      (0, pI.useEffect)((() => {
+        EI.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), gI.b.close({
+          gameState: "landingPage"
+        })
+      }), [iI.key]);
+      const cI = (0, mI.i)({
+          name: LI.getPlayerName()
+        }),
+        nI = () => {
+          const II = (0, kI.getPreviousLocation)();
+          qI ? (0, kI.navigateToHomePage)() : null === II || II.startsWith("/play") ? JI(cI) : JI(-1)
+        };
+      (0, PI.b)(nI);
+      const CI = "answered" === KI && (null === hI || 0 === hI.entries.length);
+      return (0, pI.useEffect)((() => {
+        CI && JI(cI, {
+          replace: !0
+        })
+      }), [CI, JI, cI]), (0, HI.jsxs)("div", {
+        className: "FriendsFeedPage",
+        children: [(0, HI.jsx)("div", {
+          className: "FriendsFeedPageBackground",
+          children: (0, HI.jsx)("div", {
+            className: "FriendsFeedPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${wI})`
+            }
           })
-        }), (0, sD.jsx)("p", {
-          children: 'These Terms of Service ("Terms") govern your access to and use of the Bloxd.io website, apps and services (the "Services"). These Terms form a legally binding agreement between you and Bloxd LTD ("we," "us" or "our"). By using our Services, you agree to these Terms in full. If you do not agree, you may not access or use our Services.'
-        }), (0, sD.jsx)("h3", {
-          children: "1. General Information"
-        }), (0, sD.jsx)("p", {
-          children: "We may update these Terms at any time. When we do, we\u2019ll post the revised version on our website with the new effective date. Your continued use of Bloxd.io after the changes take effect means you accept the updated Terms. If you do not agree to the changes, you must stop using the Services."
-        }), (0, sD.jsx)("h3", {
-          children: "2. Definitions"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: '"Account" means the account you create to access the Services.'
-            }), (0, sD.jsx)("li", {
-              children: '"Company" refers to Bloxd LTD and its affiliates, subsidiaries, and associated entities.'
-            }), (0, sD.jsx)("li", {
-              children: '"Services" includes the Bloxd.io website, our iOS and Android apps, games, content, and related services provided by us.'
-            }), (0, sD.jsx)("li", {
-              children: '"User", "you", or "your" refers to anyone using the Services.'
-            }), (0, sD.jsx)("li", {
-              children: '"Content" means all text, graphics, logos, images, software, and other material found in the Services.'
-            }), (0, sD.jsx)("li", {
-              children: '"Virtual Goods" refers to virtual items obtained or purchased within the Services, such as game items and in-game currency.'
-            })]
+        }), (0, HI.jsx)("div", {
+          className: "FriendsFeedPageHeader",
+          children: (0, HI.jsx)(eI.e, {
+            onClick: nI,
+            children: II("general:back")
           })
-        }), (0, sD.jsx)("h3", {
-          children: "3. Age Requirements"
-        }), (0, sD.jsx)("p", {
-          children: "To use Bloxd.io, you must be at least 13 years old. If you are under 13, you need permission from a parent or guardian. By using our Services, you confirm that you meet this age or permission requirement."
-        }), (0, sD.jsx)("h3", {
-          children: "4. Account Creation and Security"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Account Information: You agree to provide accurate and complete information when creating your account. You are responsible for keeping your account information secure and confidential."
-            }), (0, sD.jsx)("li", {
-              children: "Account Security: Notify us immediately if you suspect unauthorized access to your account. We are not liable for any loss or damage arising from your failure to secure your account."
+        }), (0, HI.jsxs)("div", {
+          className: "FriendsFeedPageBody",
+          children: [(0, HI.jsx)("h1", {
+            className: "FriendsFeedPageTitle FullyFancyText",
+            children: II("friendsFeed:title")
+          }), "failed" === KI && (0, HI.jsxs)("div", {
+            className: "FriendsFeedPageMessage",
+            children: [(0, HI.jsx)(uI.d, {
+              name: "face-dizzy"
+            }), (0, HI.jsx)("div", {
+              children: II("friendsFeed:loadFailed")
+            }), (0, HI.jsx)(eI.g, {
+              onClick: () => {
+                yI()
+              },
+              children: II("general:tryAgain")
             })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "5. User Conduct and Community Guidelines"
-        }), (0, sD.jsx)("p", {
-          children: "We are committed to creating a fun, safe, and inclusive environment for everyone. By using Bloxd.io, you agree to follow our Community Conduct Guidelines and adhere to the following rules:"
-        }), (0, sD.jsx)("h4", {
-          children: "Expected Behavior"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Show Respect: Treat others with kindness and consideration in all interactions."
-            }), (0, sD.jsx)("li", {
-              children: "Promote Positivity: Engage in activities that contribute to a positive community experience."
-            }), (0, sD.jsx)("li", {
-              children: "Play Fairly: Participate honestly and with integrity, respecting the rules and spirit of the game."
-            })]
-          })
-        }), (0, sD.jsx)("h4", {
-          children: "Prohibited Behavior"
-        }), (0, sD.jsxs)("p", {
-          children: ["To maintain a safe and welcoming environment, the following actions are strictly prohibited:", (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Harassment and Threats: Any form of bullying, stalking, or harassment, including making threats or inciting violence."
-            }), (0, sD.jsx)("li", {
-              children: "Discrimination and Hate Speech: Discriminating against or mocking others based on age, race, ethnicity, gender, sexual orientation, religion, disability, or any other protected characteristic."
-            }), (0, sD.jsx)("li", {
-              children: "Inappropriate Content and Behavior: Sharing or promoting content that is sexually explicit, violent, or otherwise inappropriate."
-            }), (0, sD.jsx)("li", {
-              children: "Impersonation: Impersonating other players, staff, or developers with the intent to deceive or harm."
-            }), (0, sD.jsx)("li", {
-              children: "Account Security and Privacy: Sharing, selling, or trading accounts, or using someone else's account without permission."
-            }), (0, sD.jsx)("li", {
-              children: "Real-Money Trading: You may not sell, buy, rent or trade your account, or any Virtual Goods, characters, SuperGems, Gold, event currency or other in-game items or progress, for real money or anything else of value outside the Services, including on third-party websites, marketplaces or other secondary markets. Offering or accepting real money, or anything else of value outside the game, from another player in return for a gift also breaks this rule. In-game items have no cash value and cannot be exchanged for money by us or anyone else, except for refunds under section 7 or where the law requires. We may remove items obtained this way and suspend or ban the accounts involved."
-            }), (0, sD.jsx)("li", {
-              children: "Spam and Advertising: Spamming chat, boards, or other communication channels with repetitive or irrelevant messages."
-            }), (0, sD.jsx)("li", {
-              children: "Inappropriate World Creation: Creating worlds or lobbies with inappropriate or offensive themes or content."
-            })]
+          }), "waiting" === KI && (0, HI.jsx)("div", {
+            className: "FriendsFeedPageMessage",
+            children: (0, HI.jsx)(xI.d, {})
+          }), hI && hI.entries.length > 0 && (0, HI.jsx)(ZI, {
+            feed: hI
           })]
-        }), (0, sD.jsx)("h4", {
-          children: "Cheating and Unfair Play"
-        }), (0, sD.jsxs)("p", {
-          children: ["You may not make, use, share, or promote any cheats, hacks, bots, scripts, or other tools that change how the game works or give players an unfair advantage.", (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "This includes trying to bypass any form of security - including, but not limited to, protections related to client integrity or gameplay action security."
-            }), (0, sD.jsx)("li", {
-              children: "It also includes trying to reverse engineer our game's code in any way, or trying to gain unauthorised access to our systems."
-            }), (0, sD.jsx)("li", {
-              children: "If you do any of these things, we may suspend or ban your account, and we reserve the right to take civil and/or criminal legal action for your actions harming our game, our players, and our business."
-            }), (0, sD.jsx)("li", {
-              children: "If you break these rules - like hacking, cheating, or trying to mess with our game or servers - you agree to pay us \xa325,000 for each violation. This is because it's hard to measure exactly how much damage those actions cause, and this amount is a fair estimate of the harm they can do. This doesn't stop us from taking other legal steps if needed, like our right to seek injunctive relief or any other remedy available at law or in equity."
-            }), (0, sD.jsx)("li", {
-              children: "These rules apply to everyone, whether or not you have a game account, and even if you used a bot or other automated tool to do it."
-            })]
-          })]
-        }), (0, sD.jsx)("h3", {
-          children: "6. Software License and IP Restrictions"
-        }), (0, sD.jsxs)("ul", {
-          children: [(0, sD.jsx)("li", {
-            children: "License Grant: We grant you a limited, non-exclusive, non-transferable right to download and run the Bloxd game client solely to access and play our Services."
-          }), (0, sD.jsx)("li", {
-            children: "What You Can't Do: You may not copy, modify, distribute, or create derivative works of the game client, or attempt to reverse-engineer, decompile, disassemble, hack, bypass security, inject cheats, bots, scripts, or any unauthorized tools. Any such action automatically terminates your license and may lead to legal remedies. For the avoidance of doubt, any use of hacks and cheats including but not limited to killaura, fly exploits, and speed exploits automatically terminates your license and may lead to legal remedies."
-          }), (0, sD.jsx)("li", {
-            children: "Our Ownership: All intellectual property rights in the game client and Services stay with Bloxd LTD. You get no ownership or other rights here beyond this limited license."
-          })]
-        }), (0, sD.jsx)("h3", {
-          children: "7. Virtual Goods and In-Game Purchases"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsxs)("li", {
-              children: ["Purchases and refunds: Virtual Goods can be purchased within the Services. All purchases are final unless required by law. Refund requests for purchases made on Bloxd.io must be submitted through", " ", (0, sD.jsx)("a", {
-                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "Xsolla Support"
-              }), "; for purchases made in our iOS or Android app, contact the App Store or Google Play."]
-            }), (0, sD.jsxs)("li", {
-              children: ["Payment disputes: If you believe a payment was unauthorised or something went wrong with a purchase, contact", " ", (0, sD.jsx)("a", {
-                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "Xsolla Support"
-              }), " ", "first (for App Store or Google Play purchases, contact that store). Accounts involved in chargeback action through a bank will be permanently banned. This does not affect your statutory rights."]
-            }), (0, sD.jsxs)("li", {
-              children: ["Subscriptions: Subscriptions, such as Hyper Rank, renew automatically each month until you cancel; once cancelled, one stays active until the end of the month you have paid for. Cancel one bought in our iOS or Android app in your App Store or Google Play subscription settings, and one bought on Bloxd.io in your account settings there. On iOS, Apple's", " ", (0, sD.jsx)("a", {
-                href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "standard End User License Agreement"
-              }), " ", "also applies."]
-            }), (0, sD.jsx)("li", {
-              children: "License: When you purchase Virtual Goods, you receive a limited, non-transferable license to use them within the Services."
-            }), (0, sD.jsx)("li", {
-              children: "No monetary value: Virtual Goods, including items received from paid random draws, have no monetary value and may not be sold or transferred outside the Services (see section 5, Real-Money Trading)."
-            }), (0, sD.jsx)("li", {
-              children: "Termination: We may terminate your access to Virtual Goods if you violate these Terms or our Community Conduct Guidelines."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "8. Modifications and Updates"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Service Changes: We may update or modify the Services at any time without prior notice. We are not liable for any changes, suspensions, or discontinuations of the Services."
-            }), (0, sD.jsx)("li", {
-              children: "Terms Updates: These Terms may be updated periodically. We will notify you of significant changes, and your continued use of the Services constitutes your acceptance of the new Terms."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "9. Termination"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Termination by You: You can terminate your account at any time by contacting us."
-            }), (0, sD.jsx)("li", {
-              children: "Termination by Us: We reserve the right to terminate or suspend your account if you violate these Terms, the Community Conduct Guidelines, or engage in harmful behavior."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "10. Reporting and Consequences"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Reporting Violations: If you encounter behavior that violates these Terms or the Community Conduct Guidelines, report it using the in-game tools. Your reports help us maintain a high-quality, enjoyable experience for everyone."
-            }), (0, sD.jsx)("li", {
-              children: "Consequences for Violations: Breaking these guidelines can result in penalties ranging from temporary suspensions to permanent bans. Players who demonstrate positive behavior over time may see a reduction in penalties."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "11. Disclaimer of Warranties"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: 'As-Is Basis: The Services are provided "as is" and "as available", without any warranties, either express or implied.'
-            }), (0, sD.jsx)("li", {
-              children: "No Warranty: We do not guarantee that the Services will be uninterrupted or error-free."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "12. Limitation of Liability"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "No Liability: To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages arising from your use of the Services."
-            }), (0, sD.jsx)("li", {
-              children: "Total Liability: Our total liability to you for any claims related to the Services is limited to the amount you paid us in the past 12 months."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "13. Governing Law and Dispute Resolution"
-        }), (0, sD.jsx)("p", {
-          children: (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Governing Law: These Terms are governed by the laws of England and Wales."
-            }), (0, sD.jsx)("li", {
-              children: "Small-Claims Court Option: If you or we seek only money damages up to the small-claims track limit set by the Civil Procedure Rules (currently \xa310,000), you may choose to bring that claim in the County Court small-claims track in England and Wales. This does not cover any other kinds of relief (like injunctions), nor can you split one dispute into several small claims to get around this limit."
-            }), (0, sD.jsx)("li", {
-              children: "Dispute Resolution: Any other disputes arising from these Terms will be resolved through binding arbitration in London, United Kingdom. You waive any right to participate in a class action or jury trial."
-            }), (0, sD.jsx)("li", {
-              children: "Equitable Relief for Bloxd: Even though we agree to arbitrate all other non-small claim disputes, only Bloxd LTD (not you) may go to an English or Welsh court for urgent orders - like injunctions or specific-performance - to protect our IP, confidential data, account security, gameplay experience, or the integrity of our service. Asking a court for such relief won't count as breaking our arbitration agreement."
-            }), (0, sD.jsx)("li", {
-              children: "Identity Verification: If the arbitrator issues any award against you (including for hacks, cheats, or other breaches), you agree that upon request you will promptly provide your full legal name, current address, relevant IP logs, and a copy of a government-issued photo ID to confirm your identity and enable enforcement of the award (including collection of any monetary damages)."
-            })]
-          })
-        }), (0, sD.jsx)("h3", {
-          children: "14. Severability"
-        }), (0, sD.jsx)("p", {
-          children: "If any part of these Terms is found to be unenforceable, the remaining provisions will continue to be in full force and effect."
-        }), (0, sD.jsx)("h3", {
-          children: "15. Contact Information"
-        }), (0, sD.jsxs)("p", {
-          children: ["If you have any questions about these Terms, please contact us at:", (0, sD.jsxs)("ul", {
-            children: [(0, sD.jsx)("li", {
-              children: "Email: privacy@bloxd.io"
-            }), (0, sD.jsx)("li", {
-              children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-            })]
-          })]
-        }), (0, sD.jsx)("h3", {
-          children: "16. Entire Agreement"
-        }), (0, sD.jsx)("p", {
-          children: "These Terms, together with our Privacy Policy and Community Conduct Guidelines, constitute the entire agreement between you and Bloxd LTD regarding your use of the Services. They supersede any prior agreements or communications."
         })]
       })
     }
+
+    function ZI(II) {
+      let {
+        feed: JI
+      } = II;
+      const iI = (0, pI.useMemo)((() => (0, LI.k)(JI.entries)), [JI]);
+      return (0, HI.jsx)(pI.Suspense, {
+        fallback: (0, HI.jsx)(xI.d, {}),
+        children: (0, HI.jsx)(qI, {
+          feed: JI,
+          entries: iI,
+          expanded: !0
+        })
+      })
+    }
+  },
+  9754: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => mI,
+      d: () => PI,
+      h: () => EI,
+      i: () => eI,
+      k: () => kI,
+      l: () => wI
+    });
+    var pI = iI(9758),
+      rI = iI(468);
+    const mI = {
+      published: "hammer",
+      achievements: "trophy",
+      played: "gamepad",
+      streakMilestone: "fire",
+      streakLost: "heart-crack"
+    };
+
+    function EI(II, JI, iI, pI) {
+      switch (JI.ffKind) {
+        case "published": {
+          const II = pI.customGamePath({
+            schematicId: JI.ffSchematicId,
+            urlId: JI.ffGameUrlId,
+            name: JI.ffGameName
+          });
+          return {
+            key: "friendsFeed:published",
+            values: {},
+            game: {
+              name: JI.ffGameName,
+              path: II
+            }
+          }
+        }
+        case "achievements": {
+          const II = JI.ffKeys.map(pI.achievementTitle).find((II => null !== II));
+          if (II) {
+            const iI = JI.ffCount - 1;
+            return iI > 0 ? {
+              key: "friendsFeed:achievementAndMore",
+              values: {
+                achievement: II,
+                count: iI
+              },
+              game: null
+            } : {
+              key: "friendsFeed:achievement",
+              values: {
+                achievement: II
+              },
+              game: null
+            }
+          }
+          return 1 === JI.ffCount ? {
+            key: "friendsFeed:achievementsOne",
+            values: {},
+            game: null
+          } : {
+            key: "friendsFeed:achievementsMany",
+            values: {
+              count: JI.ffCount
+            },
+            game: null
+          }
+        }
+        case "played": {
+          const iI = JI.ffPlayed;
+          let mI;
+          var rI;
+          if ("ffGame" in iI) mI = null !== (rI = pI.bloxdGame(iI.ffGame)) && void 0 !== rI ? rI : {
+            name: II("friendsFeed:aGame"),
+            path: null
+          };
+          else mI = null === iI.ffGameName || null === iI.ffSchematicId ? {
+            name: II("friendsFeed:aWorld"),
+            path: null
+          } : {
+            name: iI.ffGameName,
+            path: pI.customGamePath({
+              schematicId: iI.ffSchematicId,
+              urlId: iI.ffGameUrlId,
+              name: iI.ffGameName
+            })
+          };
+          return null === JI.ffMinutes ? {
+            key: "friendsFeed:played",
+            values: {},
+            game: mI
+          } : {
+            key: "friendsFeed:playedFor",
+            values: {
+              time: pI.formatMinutes(JI.ffMinutes)
+            },
+            game: mI
+          }
+        }
+        case "streakMilestone":
+          return {
+            key: "friendsFeed:streakMilestone", values: {
+              count: JI.ffDays
+            }, game: null
+          };
+        case "streakLost":
+          return {
+            key: iI ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: JI.ffDays
+            }, game: null
+          }
+      }
+    }
+    const gI = "\0";
+
+    function wI(II, JI) {
+      return II(JI.key, {
+        ...JI.values,
+        player: `${gI}player${gI}`,
+        game: `${gI}game${gI}`,
+        more: `${gI}more${gI}`
+      }).split(gI).map(((II, JI) => JI % 2 === 1 ? {
+        ffSlot: II
+      } : {
+        ffText: II
+      })).filter((II => !("ffText" in II) || "" !== II.ffText))
+    }
+
+    function MI(II) {
+      const JI = new Date(II);
+      return JI.setHours(0, 0, 0, 0), JI.getTime()
+    }
+
+    function uI(II) {
+      switch (II.ffKind) {
+        case "played": {
+          const JI = II.ffPlayed;
+          if (!("ffGame" in JI) && null === JI.ffSchematicId) return null;
+          const iI = "ffGame" in JI ? `g${JI.ffGame}` : `c${JI.ffSchematicId}`;
+          return `${II.ffPlayer}|played|${iI}|${MI(II.ffAt)}`
+        }
+        case "achievements":
+          return `${II.ffPlayer}|achievements|${MI(II.ffAt)}`;
+        default:
+          return null
+      }
+    }
+
+    function xI(II, JI) {
+      if ("played" === II.ffKind && "played" === JI.ffKind) {
+        const iI = null === II.ffMinutes || null === JI.ffMinutes ? null : II.ffMinutes + JI.ffMinutes;
+        return {
+          ...II,
+          ffAt: Math.max(II.ffAt, JI.ffAt),
+          ffMinutes: iI
+        }
+      }
+      if ("achievements" === II.ffKind && "achievements" === JI.ffKind) {
+        const iI = Array.from(new Set([...II.ffKeys, ...JI.ffKeys])).slice(0, pI.d);
+        return {
+          ...II,
+          ffAt: Math.max(II.ffAt, JI.ffAt),
+          ffKeys: iI,
+          ffCount: II.ffCount + JI.ffCount
+        }
+      }
+      return II
+    }
+
+    function kI(II) {
+      const JI = [],
+        iI = new Map;
+      for (const pI of function(II) {
+          return II.map((II => {
+            if ("streakMilestone" !== II.ffKind && "streakLost" !== II.ffKind || II.ffAt % rI.i !== rI.i - 1) return II;
+            const JI = new Date(II.ffAt),
+              iI = new Date(JI.getUTCFullYear(), JI.getUTCMonth(), JI.getUTCDate(), 12).getTime();
+            return {
+              ...II,
+              ffAt: Math.min(II.ffAt, iI)
+            }
+          })).sort(((II, JI) => JI.ffAt - II.ffAt))
+        }(II)) {
+        const II = uI(pI),
+          rI = null === II ? void 0 : iI.get(II);
+        void 0 === rI ? (null !== II && iI.set(II, JI.length), JI.push(pI)) : JI[rI] = xI(JI[rI], pI)
+      }
+      return JI
+    }
+
+    function eI(II) {
+      const JI = [];
+      for (const iI of II) {
+        const II = MI(iI.ffAt),
+          pI = JI[JI.length - 1];
+        (null === pI || void 0 === pI ? void 0 : pI.dayStart) === II ? pI.entries.push(iI) : JI.push({
+          dayStart: II,
+          entries: [iI]
+        })
+      }
+      return JI
+    }
+
+    function PI(II, JI, iI, pI) {
+      const rI = MI(pI);
+      if (iI >= rI) return II("friendsFeed:today");
+      const mI = new Date(rI);
+      return mI.setDate(mI.getDate() - 1), iI >= mI.getTime() ? II("friendsFeed:yesterday") : new Date(iI).toLocaleDateString(JI, {
+        weekday: "short",
+        month: "short",
+        day: "numeric"
+      })
+    }
+  },
+  9765: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => EI,
+      i: () => gI,
+      l: () => MI
+    });
+    var pI = iI(66),
+      rI = iI(2066),
+      mI = iI(9769);
+
+    function EI() {
+      return iI.e(178).then((() => iI(44112)))
+    }
+    const gI = "own";
+
+    function wI(II, JI, iI) {
+      return rI.e.setFriendsFeedPrivacy(II, JI, iI)
+    }
+
+    function MI(II, JI) {
+      var iI;
+      const [MI, uI] = (0, pI.useState)(null), [xI, kI] = (0, pI.useState)(null), eI = (0, pI.useRef)({
+        userContext: II,
+        target: JI
+      });
+      eI.current = {
+        userContext: II,
+        target: JI
+      };
+      const PI = (0, pI.useRef)(0),
+        DI = (0, pI.useCallback)(((II, JI) => {
+          const iI = () => eI.current.userContext === II && eI.current.target === JI;
+          if (!iI()) return Promise.resolve(!1);
+          const pI = ++PI.current;
+          return kI(null), rI.e.getFriendsFeed(II, JI === gI ? null : JI).then((rI => {
+            if (pI !== PI.current || !iI()) return !1;
+            const mI = null === rI.ffEntries ? null : {
+              entries: rI.ffEntries,
+              players: rI.ffPlayers,
+              isOwn: JI === gI,
+              viewerName: II.getPlayerName(),
+              fetchedAt: Date.now()
+            };
+            return uI({
+              userContext: II,
+              target: JI,
+              feed: mI,
+              privacy: rI.ffPrivacy
+            }), kI(null), !0
+          }), (rI => (console.error("Failed to get the friends feed", rI), pI === PI.current && iI() && kI({
+            userContext: II,
+            target: JI
+          }), !1)))
+        }), []),
+        LI = (0, pI.useCallback)((() => {
+          PI.current++
+        }), []),
+        XI = (0, pI.useCallback)((() => null === JI ? Promise.resolve(!1) : DI(II, JI)), [II, JI, DI]),
+        {
+          picks: HI,
+          setPick: qI
+        } = (0, mI.b)(II, JI, wI, XI, "Failed to set friends feed privacy");
+      (0, pI.useEffect)((() => {
+        if (null !== JI) return EI(), DI(II, JI), LI
+      }), [II, JI, DI, LI]);
+      const hI = (null === MI || void 0 === MI ? void 0 : MI.target) === JI && MI.userContext === II ? MI : null,
+        ZI = (0, pI.useMemo)((() => null !== hI && void 0 !== hI && hI.privacy ? {
+          ...hI.privacy,
+          ...HI
+        } : null), [hI, HI]);
+      let KI = "waiting";
+      return hI ? KI = "answered" : (null === xI || void 0 === xI ? void 0 : xI.target) === JI && xI.userContext === II && (KI = "failed"), {
+        feed: null !== (iI = null === hI || void 0 === hI ? void 0 : hI.feed) && void 0 !== iI ? iI : null,
+        privacy: ZI,
+        answer: KI,
+        setPrivacy: qI,
+        refetch: XI
+      }
+    }
+  },
+  9769: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => EI
+    });
+    var pI = iI(66),
+      rI = iI(1857);
+
+    function mI(II, JI, iI) {
+      const pI = {
+        ...II
+      };
+      return pI[JI] = iI, pI
+    }
+
+    function EI(II, JI, iI, EI, gI) {
+      const [wI, MI] = (0, pI.useState)(null), [uI, xI] = (0, pI.useState)(JI);
+      uI !== JI && (xI(JI), MI(null));
+      const kI = (0, pI.useRef)({}),
+        eI = (0, pI.useRef)(0),
+        PI = (0, pI.useRef)(null),
+        DI = (0, pI.useRef)({}),
+        LI = (0, pI.useRef)(!0);
+      (0, pI.useEffect)((() => (LI.current = !0, () => {
+        LI.current = !1
+      })), []);
+      const XI = (0, pI.useCallback)(((II, JI, iI) => {
+          MI((pI => {
+            const rI = (null === pI || void 0 === pI ? void 0 : pI.userContext) === II ? pI.bySection : {};
+            return {
+              userContext: II,
+              bySection: mI(rI, JI, iI)
+            }
+          }))
+        }), []),
+        HI = (0, pI.useCallback)(((JI, pI) => {
+          var wI;
+          const MI = ++eI.current;
+          kI.current[JI] = MI, XI(II, JI, pI);
+          const uI = () => kI.current[JI] === MI;
+          DI.current[JI] = (null !== (wI = DI.current[JI]) && void 0 !== wI ? wI : Promise.resolve()).then((() => iI(II, JI, pI))).then((() => {
+            var iI;
+            const rI = (null === (iI = PI.current) || void 0 === iI ? void 0 : iI.userContext) === II ? PI.current.bySection : {};
+            PI.current = {
+              userContext: II,
+              bySection: mI(rI, JI, pI)
+            }, uI() && EI(JI)
+          }), (iI => {
+            if (console.error(gI, JI, iI), uI()) {
+              if (LI.current) {
+                XI(II, JI, (() => {
+                  var iI;
+                  return (null === (iI = PI.current) || void 0 === iI ? void 0 : iI.userContext) === II ? PI.current.bySection[JI] : void 0
+                })());
+                const pI = null === iI || void 0 === iI ? void 0 : iI.errorMessageForUser;
+                rI.NotificationProvider.showAlertPopup({
+                  title: null !== pI && void 0 !== pI ? pI : "general:error",
+                  confirmText: "general:ok"
+                })
+              }
+              EI(JI).then((iI => {
+                iI && LI.current && uI() && XI(II, JI, void 0)
+              }))
+            }
+          }))
+        }), [II, iI, EI, gI, XI]);
+      return {
+        picks: (0, pI.useMemo)((() => {
+          const JI = {},
+            iI = (null === wI || void 0 === wI ? void 0 : wI.userContext) === II ? wI.bySection : {};
+          for (const II of Object.keys(iI)) {
+            const pI = iI[II];
+            void 0 !== pI && (JI[II] = pI)
+          }
+          return JI
+        }), [wI, II]),
+        setPick: HI
+      }
+    }
+  },
+  9758: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => pI,
+      h: () => rI,
+      j: () => mI
+    });
+    const pI = 3,
+      rI = ["gameAndTime", "gameOnly", "hidden"],
+      mI = ["shown", "hidden"]
+  },
+  9727: II => {
+    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

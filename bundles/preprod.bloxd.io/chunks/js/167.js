@@ -1,406 +1,691 @@
 export const id = 167;
-export const ids = [167];
+export const ids = [167, 274];
 export const modules = {
-  9311: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD,
-      g: () => sD,
-      k: () => UD
+  42489: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => LI,
+      f: () => cI
     });
-    var kD = FD(1104);
-    class sD extends Error {
-      constructor(DD) {
-        super("The game server didn't answer in time"), this.leg = DD, this.name = "SeatRequestTimedOut"
+    iI(38956);
+    var pI = iI(66),
+      rI = iI(2002),
+      mI = iI(2679),
+      EI = iI(2734),
+      gI = iI(12),
+      wI = iI(4376),
+      MI = iI(42491),
+      uI = iI(42500),
+      xI = iI(38920),
+      kI = iI(38948),
+      eI = iI(38971),
+      PI = iI(38968);
+    var DI = iI(1453);
+    const LI = (0, pI.memo)((function() {
+      var II;
+      const {
+        isTouchScreen: JI,
+        clientEscMenuOptions: iI,
+        scriptedCameraFacing: mI,
+        crosshairShownOverride: LI,
+        crosshairGameView: HI
+      } = (0, gI.o)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), qI = (0, wI.m)("gunshotOrigin"), hI = (0, pI.useRef)(null), ZI = (0, pI.useRef)(!1), [KI, yI] = (0, pI.useState)(XI);
+      (0, rI.d)("cameraZoomSet", yI), (0, pI.useEffect)((() => {
+        yI(XI())
+      }), []);
+      const nI = (0, EI.n)("heldItemAim"),
+        CI = (0, eI.j)(),
+        FI = (0, wI.m)("_spectatorHud"),
+        AI = null !== (II = null === FI || void 0 === FI ? void 0 : FI.watchingId) && void 0 !== II ? II : null,
+        VI = !0 === (null === FI || void 0 === FI ? void 0 : FI.close),
+        bI = null === FI || void 0 === FI ? void 0 : FI.viewedCrosshair,
+        WI = null === FI || void 0 === FI ? void 0 : FI.holdsGun,
+        GI = (0, pI.useMemo)((() => function(II, JI) {
+          if (null === II || void 0 === II || null === II.watchingId || !II.close) return null;
+          const iI = void 0 === II.viewedCrosshair ? null : (0, PI.g)(II.viewedCrosshair);
+          return {
+            settings: null !== iI && void 0 !== iI ? iI : JI,
+            gun: !0 === II.holdsGun
+          }
+        }({
+          watchingId: AI,
+          close: VI,
+          viewedCrosshair: bI,
+          holdsGun: WI
+        }, CI)), [AI, VI, bI, WI, CI]),
+        jI = null === GI ? nI.gun : GI.gun,
+        oI = null === GI ? CI : GI.settings,
+        fI = (0, pI.useRef)(oI);
+      fI.current = oI;
+      const sI = (0, pI.useRef)(!0);
+      sI.current = null === GI;
+      const [tI, SI] = (0, pI.useState)(!1);
+      (0, pI.useEffect)((() => (0, uI.h)("crosshairAccuracy", cI)), []), (0, rI.d)("mouseState", (II => {
+        let {
+          isDown: JI
+        } = II;
+        const iI = JI && sI.current;
+        ZI.current = iI, hI.current && (hI.current.style.transform = (0, kI.f)(iI, fI.current.growOnClick)), "shapes" === fI.current.style && SI(iI)
+      }));
+      const TI = (0, xI.g)(JI, iI.touchActionButtons),
+        dI = (0, MI.d)(HI, LI);
+      if (null !== GI) {
+        if (!1 === dI) return null
+      } else {
+        if (!(null !== dI && void 0 !== dI ? dI : (0, MI.i)(nI, KI > 1, TI, qI))) return null;
+        if ("movement" === mI || "cursor" === mI) return null
       }
-    }
-    const UD = new class {
-      constructor() {
-        this.count = 0, this.answers = 0, this.waiting = new Set
-      }
-      get answered() {
-        return this.answers
-      }
-      answer() {
-        this.answers++
-      }
-      add() {
-        this.count++;
-        for (const DD of this.waiting) DD()
-      }
-      remove() {
-        this.count--
-      }
-      whenSlow(DD) {
-        return this.count > 0 || DD.aborted ? Promise.resolve(!DD.aborted) : new Promise((JD => {
-          const FD = () => {
-            this.waiting.delete(FD), JD(!DD.aborted)
-          };
-          this.waiting.add(FD), DD.addEventListener("abort", FD, {
-            once: !0
-          })
-        }))
-      }
-    };
-    class xD {
-      constructor(DD) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new kD.b(45e3, DD), this.slow = new kD.b(8e3, (() => {
-          this.countedSlow = !0, UD.add()
-        }))
-      }
-      restart() {
-        UD.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
-      }
-      stop() {
-        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
-      }
-      answered() {
-        this.stop(), UD.answer()
-      }
-      socketOpened() {
-        this.slow.stop(), this.uncountSlow(), UD.answer()
-      }
-      uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, UD.remove())
-      }
-    }
-  },
-  41153: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => kD,
-      f: () => sD,
-      i: () => UD
-    });
-    const kD = 1024,
-      sD = 1024 * kD;
+      return (0, DI.jsxs)(DI.Fragment, {
+        children: [jI && (0, DI.jsx)(NI, {
+          custom: oI.forGuns && "shapes" === oI.style ? oI : null,
+          touch: JI,
+          watched: null !== GI
+        }), !jI && (0, DI.jsx)(kI.e, {
+          settings: oI,
+          touch: JI,
+          pressRef: hI,
+          pressed: "shapes" === oI.style ? tI : ZI.current
+        })]
+      })
+    }));
 
-    function UD(DD) {
-      return (DD / sD).toFixed(1)
+    function XI() {
+      return mI.gameBridge.lookup("cameraZoom", null)
     }
-  },
-  41453: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => UD,
-      e: () => uD,
-      i: () => dD,
-      l: () => xD,
-      p: () => pD,
-      r: () => zD
-    });
-    var kD = FD(870);
-    const sD = 32 * FD(41153).f,
-      UD = 6144,
-      xD = 4608,
-      dD = 512,
-      uD = function() {
-        const DD = tD(kD.g.maxChunkHorizAddDistance + 1, kD.g.maxChunkVertAddDistance + 1);
-        let JD = DD;
-        for (; jD(JD) < DD;) JD++;
-        return JD
-      }();
-
-    function pD(DD) {
-      return Math.floor(sD * DD / UD)
-    }
-
-    function zD(DD) {
-      const JD = jD(DD);
-      let FD = kD.g.maxChunkHorizAddDistance,
-        sD = kD.g.maxChunkVertAddDistance;
-      if (tD(FD + 1, sD + 1) <= JD) return null;
-      for (; tD(FD + 1, sD + 1) > JD && (FD > 0 || sD > 0);) FD > sD ? FD-- : sD--;
-      return {
-        horizontal: FD,
-        vertical: sD
-      }
-    }
-
-    function jD(DD) {
-      return DD - Math.floor(DD / 6)
-    }
-
-    function tD(DD, JD) {
-      const FD = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && JD >= 2 && DD >= 2.5,
-        kD = Math.max(DD, JD);
-      let sD = 0;
-      for (let UD = -kD; UD <= kD; UD++)
-        for (let xD = -kD; xD <= kD; xD++)
-          for (let dD = -kD; dD <= kD; dD++) eD(DD, JD, UD, FD && 1 === Math.abs(xD) ? 0 : xD, dD) && sD++;
-      return sD
-    }
-
-    function eD(DD, JD, FD, kD, sD) {
-      const UD = FD * FD + sD * sD;
-      return DD === JD ? UD + kD * kD <= DD * DD : DD > JD ? Math.abs(kD) <= JD && UD + kD * kD <= DD * DD : UD <= DD * DD && UD + kD * kD <= JD * JD
-    }
-  },
-  41463: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => cD,
-      k: () => fD,
-      m: () => BD,
-      q: () => qD,
-      w: () => tD
-    });
-    var kD = FD(41153),
-      sD = FD(41453);
-    const UD = 64 * kD.c,
-      xD = 40 * kD.f,
-      dD = 36 * kD.f,
-      uD = 20 * kD.f,
-      pD = 2 * kD.f,
-      zD = 5 * kD.f;
-
-    function jD(DD) {
-      return "footprint" !== DD && "gcPressure" !== DD
-    }
-
-    function tD(DD) {
-      return jD(DD) ? "wasm memory was refused" : "gcPressure" === DD ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
-    }
-    const eD = 2 * kD.f,
-      yD = 4 * kD.f,
-      hD = 35 * kD.f + eD + yD,
-      rD = 6.5 * kD.f,
-      GD = 132.5 * kD.c;
-
-    function BD(DD) {
-      const JD = rD + (0, sD.p)(DD) + DD * GD;
-      return Math.ceil((2 * hD + JD) / UD) * UD
-    }
-    BD(sD.c), kD.f, kD.f, kD.f;
-    const LD = {
-        targetBytes: xD,
-        leastBytes: uD
+    const HI = [{
+        current: null
+      }, {
+        current: null
+      }, {
+        current: null
+      }, {
+        current: null
+      }],
+      qI = {
+        current: null
       },
-      SD = {
-        targetBytes: dD,
-        leastBytes: uD
+      hI = {
+        current: null
+      };
+    let ZI = 0,
+      KI = 0,
+      yI = !1;
+
+    function cI(II) {
+      KI = II, HI[0].current || qI.current || hI.current ? FI(nI()) : ZI = II
+    }
+
+    function nI() {
+      return yI ? 0 : KI
+    }
+
+    function CI(II) {
+      return ((0, MI.g)(II) - (0, MI.g)(0)) * window.innerHeight / 100
+    }
+
+    function FI(II) {
+      var JI;
+      if (null === (JI = hI.current) || void 0 === JI || JI.call(hI, CI(II)), HI[0].current) {
+        const JI = `${(0,MI.g)(II)}vh`;
+        HI[0].current.style.transform = `translateX(calc(0px - ${JI}))`, HI[1].current.style.transform = `translateX(calc(0px + ${JI}))`, HI[2].current.style.transform = `translateY(calc(0px - ${JI}))`, HI[3].current.style.transform = `translateY(calc(0px + ${JI}))`
+      }
+      qI.current && (qI.current.style.filter = `blur(${Math.round(II/10)}px)`)
+    }
+
+    function NI(II) {
+      let {
+        custom: JI,
+        touch: iI,
+        watched: mI
+      } = II;
+      const EI = (0, rI.h)("aimingOverlay", "none"),
+        gI = "1.2vh",
+        wI = "0.3vh";
+      (0, pI.useEffect)((() => {
+        ZI && !yI && FI(ZI)
+      }), []);
+      const MI = (0, pI.useRef)(null !== JI),
+        uI = (0, pI.useRef)(!1);
+      return (0, pI.useLayoutEffect)((() => {
+        var II;
+        (yI = mI, JI) ? null === (II = hI.current) || void 0 === II || II.call(hI, CI(nI())): (MI.current || mI || uI.current) && FI(nI());
+        MI.current = null !== JI, uI.current = mI
+      }), [JI, mI]), (0, pI.useLayoutEffect)((() => () => {
+        yI = !1
+      }), []), (0, DI.jsxs)(DI.Fragment, {
+        children: ["sniper" === EI && (0, DI.jsxs)("div", {
+          ref: qI,
+          className: "GunCrosshairOverlayWrapper",
+          children: [(0, DI.jsx)("div", {
+            className: "GunCrosshairOverlay"
+          }), (0, DI.jsx)("div", {
+            className: "GunCrosshairOverlayLine1"
+          }), (0, DI.jsx)("div", {
+            className: "GunCrosshairOverlayLine2"
+          }), (0, DI.jsx)("div", {
+            className: "GunCrosshairOverlayDot"
+          })]
+        }), (0, DI.jsxs)("div", {
+          className: "GunCrosshairWrapper",
+          style: {
+            opacity: "sniper" === EI ? 0 : 1
+          },
+          children: [JI && (0, DI.jsx)(kI.e, {
+            settings: JI,
+            touch: iI,
+            spreadRef: hI
+          }), !JI && (0, DI.jsxs)(DI.Fragment, {
+            children: [(0, DI.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: gI,
+                height: wI,
+                top: "49.85vh",
+                left: "calc(50vw - 0.6vh)"
+              },
+              ref: HI[0]
+            }), (0, DI.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: gI,
+                height: wI,
+                top: "49.85vh",
+                left: "calc(50vw - 0.6vh)"
+              },
+              ref: HI[1]
+            }), (0, DI.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: wI,
+                height: gI,
+                top: "49.4vh",
+                left: "calc(50vw - 0.15vh)"
+              },
+              ref: HI[2]
+            }), (0, DI.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: wI,
+                height: gI,
+                top: "49.4vh",
+                left: "calc(50vw - 0.15vh)"
+              },
+              ref: HI[3]
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  42491: (II, JI, iI) => {
+    function pI(II, JI, iI, pI) {
+      return !(iI && !II.aimable) && (!JI || II.gun && "head" !== pI)
+    }
+
+    function rI(II) {
+      return Math.max(.1 * II, 1)
+    }
+
+    function mI(II, JI) {
+      return !II && JI
+    }
+    iI.d(JI, {
+      d: () => mI,
+      g: () => rI,
+      i: () => pI
+    })
+  },
+  42500: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => gI,
+      h: () => EI
+    });
+    let pI = null;
+    const rI = {
+        crosshairAccuracy: [],
+        turnDamageIndicators: [],
+        turnSoundCues: []
+      },
+      mI = {
+        crosshairAccuracy: II => {
+          const JI = rI.crosshairAccuracy.at(-1);
+          JI ? JI.hook(II) : pI = II
+        },
+        turnDamageIndicators: II => {
+          var JI;
+          null === (JI = rI.turnDamageIndicators.at(-1)) || void 0 === JI || JI.hook(II)
+        },
+        turnSoundCues: II => {
+          var JI;
+          null === (JI = rI.turnSoundCues.at(-1)) || void 0 === JI || JI.hook(II)
+        }
       };
 
-    function fD(DD) {
-      return DD >= sD.c ? LD : SD
+    function EI(II, JI) {
+      const iI = {
+          hook: JI
+        },
+        EI = rI[II];
+      if (EI.push(iI), "crosshairAccuracy" === II && null !== pI) {
+        const II = pI;
+        pI = null, mI.crosshairAccuracy(II)
+      }
+      return () => {
+        const II = EI.indexOf(iI); - 1 !== II && EI.splice(II, 1)
+      }
     }
-    const nD = 2 * UD;
 
-    function qD(DD, JD, FD) {
-      return DD + JD + nD > FD
+    function gI() {
+      return mI
     }
-    const ID = {
-      now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? DD => {
-        requestIdleCallback(DD)
-      } : null
+  },
+  12418: (II, JI, iI) => {
+    function pI(II, JI) {
+      return 0 === II.length ? 0 : II[Math.min(II.length - 1, Math.floor(JI * II.length))]
+    }
+
+    function rI(II) {
+      return II.toFixed(1)
+    }
+    iI.d(JI, {
+      c: () => rI,
+      f: () => pI
+    })
+  },
+  38404: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => rI
+    });
+    var pI = iI(3445);
+
+    function rI(II) {
+      return II === (0, pI.h)().pG ? (0, pI.h)().rG : II
+    }
+  },
+  38398: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      soundManager: () => FI,
+      soundVolumes: () => cI
+    });
+    var pI = iI(12961),
+      rI = iI(955),
+      mI = iI(7927),
+      EI = iI(12952),
+      gI = iI(38402),
+      wI = iI(38469),
+      MI = iI(38404),
+      uI = iI(485),
+      xI = iI.n(uI),
+      kI = iI(3445),
+      eI = iI(38461),
+      PI = iI(19),
+      DI = iI(12),
+      LI = iI(38413),
+      XI = iI(38419),
+      HI = iI(38428),
+      qI = iI(38432),
+      hI = iI(38443),
+      ZI = iI(38449),
+      KI = iI(38453);
+    const yI = new Set(["note"]),
+      cI = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const nI = {
+      stop: () => nI,
+      fade: () => nI,
+      rate: () => nI,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => nI,
+      setPannerAttr: () => nI,
+      setPosition: () => nI,
+      setMuffle: () => nI
     };
-    class cD {
-      constructor(DD, JD, FD) {
-        let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ID;
-        this.memory = DD, this.readPeakStoredChunks = JD, this.onError = FD, this.clock = kD, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
-          reserves: 0,
-          allocations: 0
-        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
+    class CI {
+      constructor(II, JI) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new wI.g, this._volumeMultiplier.setMultiplierType("globalVolume", JI), this._howl = (0, gI.countDecodesAs)(new mI.Howl({
+          src: [...(0, pI.w)(II).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
+        }))
       }
-      setShed(DD, JD, FD) {
-        this.shedding = {
-          shed: DD,
-          Bj: JD,
-          readDistanceInUse: FD
-        }
+      play() {
+        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JI = this._howl.play(EI.c);
+        II && this._howl.loop(!0, JI);
+        let iI = 1;
+        (0, EI.g)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), JI);
+        const pI = {
+          stop: () => {
+            var II;
+            return null === (II = this.liveHowl()) || void 0 === II || II.stop(JI), pI
+          },
+          fade: (II, iI, rI) => {
+            var mI;
+            return null === (mI = this.liveHowl()) || void 0 === mI || mI.fade(II, iI, rI, JI), pI
+          },
+          rate: II => {
+            var iI;
+            return null === (iI = this.liveHowl()) || void 0 === iI || iI.rate(II, JI), pI
+          },
+          stopsAtOnce: () => this._howl.playing(JI) && !this._howl._playLock,
+          isAlive: () => {
+            const II = this._howl._soundById(JI);
+            return !this._loadFailed && !!II && !II._ended
+          },
+          getDurationMs: () => this._howl._soundById(JI) ? 1e3 * this._howl.duration(JI) / this._howl.rate(JI) : 0,
+          getVolume: () => iI * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => iI,
+          setRelativeVolume: II => {
+            if (II > 1) throw new Error("Volume should be <= 1");
+            iI = DI.d.get("soundOnFromAd") ? II : 0;
+            const rI = this.liveHowl();
+            return rI && (0, EI.g)(rI, Math.min(1, iI * this._volumeMultiplier.getTotalMultipliedVal()), JI), pI
+          },
+          setPannerAttr: II => {
+            let {
+              coneInnerAngle: iI,
+              coneOuterAngle: rI = 360,
+              coneOuterGain: mI,
+              distanceModel: EI,
+              maxDistance: gI,
+              panningModel: wI,
+              refDistance: MI,
+              rolloffFactor: uI
+            } = II;
+            return this._setPannerAttr({
+              id: JI,
+              coneInnerAngle: iI,
+              coneOuterAngle: rI,
+              coneOuterGain: mI,
+              distanceModel: EI,
+              maxDistance: gI,
+              panningModel: wI,
+              refDistance: MI,
+              rolloffFactor: uI
+            }), pI
+          },
+          setPosition: II => {
+            var iI;
+            return null === (iI = this.liveHowl()) || void 0 === iI || iI.pos(II[2], II[1], II[0], JI), pI
+          },
+          setMuffle: II => {
+            const iI = this.liveHowl();
+            return iI && (0, KI.b)(iI, JI, II), pI
+          }
+        };
+        return pI
       }
-      get shedCount() {
-        return this.sheds
+      liveHowl() {
+        return this._unloaded ? null : this._howl
       }
-      shedDistanceInUse() {
-        return this.distanceInUse
+      loaded() {
+        return "loaded" === this._howl.state()
       }
-      setFootprint(DD) {
-        this.footprint = DD
+      unloadOnceIdle() {
+        (0, EI.h)(this._howl, (() => {
+          this._unloaded = !0
+        }))
       }
-      setGcPressure(DD) {
-        this.gcPressure = {
-          highEpisode: DD,
-          shedEpisode: null,
-          nextAt: null
-        }
+      setGlobalVolume(II) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", II), this._howl.volume(II)
       }
-      setCeiling(DD) {
-        this.ceilingBytes = DD, this.call((() => {
-          this.memory.setCeiling(DD)
-        }), void 0)
-      }
-      ceilingMayRefuse(DD, JD) {
-        var FD;
-        return qD(this.memory.memoryBytes(), DD, null !== (FD = this.ceilingBytes) && void 0 !== FD ? FD : JD)
-      }
-      reserveAtJoin(DD) {
+      _setPannerAttr(II) {
         let {
-          targetBytes: JD,
-          leastBytes: FD
-        } = DD;
-        const kD = this.memory.memoryBytes(),
-          sD = kD + FD,
-          UD = Math.max(JD + (this.ballastOn() ? zD : 0), sD),
-          xD = this.call((() => this.memory.reserveUpFront(UD) ? "target" : UD > sD && this.memory.reserveUpFront(sD) ? "least" : "none"), "none");
-        if (this.stopped) return !1;
-        if ("target" !== xD) {
-          const DD = "least" === xD ? `took ${sD} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${UD} bytes was refused at ${kD} bytes; ${DD}`)
+          id: JI,
+          coneInnerAngle: iI = 360,
+          coneOuterAngle: pI = 360,
+          coneOuterGain: rI = 0,
+          distanceModel: mI = "inverse",
+          maxDistance: EI = 1e3,
+          panningModel: gI = "HRTF",
+          refDistance: wI = eI.h,
+          rolloffFactor: MI = 1
+        } = II;
+        const uI = this.liveHowl();
+        if (null === uI) return;
+        uI.pannerAttr({
+          coneOuterAngle: pI
+        }, JI);
+        const xI = {
+          coneInnerAngle: iI,
+          coneOuterAngle: pI,
+          coneOuterGain: rI,
+          distanceModel: mI,
+          maxDistance: EI,
+          panningModel: gI,
+          refDistance: wI,
+          rolloffFactor: MI
+        };
+        uI.pannerAttr(xI, JI)
+      }
+    }
+    const FI = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new LI.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, PI.p.subscribe("appManagerUpdated|soundVolume", (II => {
+          const JI = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const iI of JI) iI.setGlobalVolume(II)
+        }))
+      }
+      play(II, JI) {
+        var iI;
+        let mI, EI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (iI = (0, kI.h)()) || void 0 === iI ? void 0 : iI.rG,
+          gI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eI.e,
+          wI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : eI.h,
+          uI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var PI;
+        (0, kI.h)() ? mI = !!Array.isArray(EI) || (0, MI.c)(EI) !== (null === (PI = (0, kI.h)()) || void 0 === PI ? void 0 : PI.rG): mI = !1;
+        const DI = (0, pI.l)(II),
+          XI = this.loadSound(mI ? this.spatialSounds : this.stereoSounds, II);
+        if (!mI) {
+          const II = XI.play(uI);
+          return II.setRelativeVolume(JI), II
         }
-        return this.joinReserveTaken = xD, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== xD && this.shedFor("joinReserve"), "none" !== xD
+        const HI = (0, kI.h)(),
+          qI = Array.isArray(EI) ? EI : HI.nC.wZ(EI),
+          hI = HI.nC.wZ(HI.rG);
+        if (!qI || xI().sqrDist(qI, hI) > gI * gI) return nI;
+        let KI;
+        if (!uI) {
+          if (!this.spatialVoices.admit({
+              group: yI.has(DI) ? null : (0, LI.l)(II),
+              loudness: (0, LI.h)(JI, xI().Ru(qI, hI), wI),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var II, JI;
+                return null !== (II = null === (JI = KI) || void 0 === JI ? void 0 : JI.getDurationMs()) && void 0 !== II ? II : 0
+              },
+              isAlive: () => {
+                var II, JI;
+                return null !== (II = null === (JI = KI) || void 0 === JI ? void 0 : JI.isAlive()) && void 0 !== II && II
+              },
+              canStop: () => {
+                var II, JI;
+                return null !== (II = null === (JI = KI) || void 0 === JI ? void 0 : JI.stopsAtOnce()) && void 0 !== II && II
+              },
+              stop: () => {
+                var II;
+                null === (II = KI) || void 0 === II || II.stop()
+              }
+            })) return nI
+        }
+        return KI = XI.play(uI), KI.setRelativeVolume(JI), KI.setPannerAttr({
+          refDistance: wI
+        }), KI.setPosition([qI[0], qI[1] + rI.g.ue * rI.g.playerEyeToHeightRatio, qI[2]]), !uI && (0, ZI.g)() && (0, ZI.e)(DI, II, qI[0] - hI[0], qI[2] - hI[2]), KI
       }
-      afterFrame() {
-        if (this.stopped) return;
-        const DD = this.clock.now(),
-          JD = null !== this.stepsHeldUntil && DD >= this.stepsHeldUntil;
-        if (JD && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && DD >= this.ballastCheckAt && (this.takeBallast(DD), this.stopped)) return;
-        const FD = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          kD = JD && "now" === FD ? "none" : FD,
-          {
-            requestIdle: sD
-          } = this.clock;
-        "now" === kD || null !== this.pendingSince && DD - this.pendingSince >= 500 ? this.step() : "idle" === kD && null === this.pendingSince && (null === sD ? this.step() : (this.pendingSince = DD, sD((() => {
-          null !== this.pendingSince && this.step()
-        })))), DD - this.statsAt >= 1e3 && (this.statsAt = DD, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(DD))
+      preload(II) {
+        const JI = (0, pI.q)(II) ? [II] : (0, pI.z)(II);
+        if (0 === JI.length) throw new Error(`Invalid sound name ${II} (no sound has it or starts with it)`);
+        for (const iI of JI) this.loadSound(this.stereoSounds, iI)
       }
-      refreshStats() {
-        this.call((() => {
-          var DD, JD;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (JD = this.shedding.readDistanceInUse()) && void 0 !== JD ? JD : this.distanceInUse);
-          null === (DD = this.footprint) || void 0 === DD || DD.read(this.memory.memoryBytes() + this.workersMemoryBytes())
-        }), void 0)
-      }
-      stop() {
-        this.stopped = !0, this.pendingSince = null
-      }
-      noteMeshWorker(DD, JD) {
-        this.noteWorker(`Mesh${DD}`, JD)
-      }
-      meshWorkerGone(DD) {
-        this.workerGone(`Mesh${DD}`)
-      }
-      noteWorldgen(DD) {
-        this.noteWorker("Worldgen", DD)
-      }
-      worldgenGone() {
-        this.workerGone("Worldgen")
-      }
-      noteWorker(DD, JD) {
-        const FD = this.workers.get(DD);
-        null !== FD && void 0 !== FD && FD.gone && (this.replacedRefusals.reserves += FD.stats.reservesRefused, this.replacedRefusals.allocations += FD.stats.allocationsRefused), this.workers.set(DD, {
-          stats: JD,
-          gone: !1
+      preloadAtIdle(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qI.c;
+        const iI = II.filter((II => !this.idlePreloads.has(II)));
+        for (const rI of iI) this.idlePreloads.add(rI);
+        const pI = this.idlePreloadGeneration;
+        (0, HI.e)(iI, {
+          ...JI,
+          lJ: () => pI !== this.idlePreloadGeneration,
+          fetchFile: II => {
+            this.idlePreloads.delete(II);
+            try {
+              return this.preload(II), Promise.resolve()
+            } catch (JI) {
+              return Promise.reject(JI)
+            }
+          }
         })
       }
-      workerGone(DD) {
-        const JD = this.workers.get(DD);
-        JD && (JD.gone = !0)
-      }
-      details() {
-        var DD, JD;
-        const FD = this.memory.memoryBytes(),
-          sD = {
-            wasmMemoryNow: `${(0,kD.i)(FD)} MiB`,
-            wasmMemoryMiB: String(Math.floor(FD / kD.f))
-          };
-        null !== this.joinReserveTaken && (sD.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (sD.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const UD = this.main;
-        if (UD) {
-          sD.wasmMemoryMain = CD(UD);
-          const DD = Math.max(0, UD.peakLiveBytes - this.ballastPeakBytes),
-            JD = 0 === this.peakStoredChunks ? "-" : (DD / this.peakStoredChunks / kD.c).toFixed(1);
-          sD.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${JD} KiB`
+      loadSound(II, JI) {
+        const iI = II[JI];
+        if (iI) return iI;
+        const rI = this.makeSound(II, JI);
+        for (const EI of null !== (mI = (0, pI.u)(JI)) && void 0 !== mI ? mI : []) {
+          var mI;
+          II[EI] || this.makeSound(II, EI)
         }
-        for (const [kD, {
-            stats: dD,
-            gone: uD
-          }] of this.workers) sD[`wasmMemory${kD}`] = CD(dD) + (uD ? " (gone)" : "");
-        const xD = null !== (DD = null === (JD = this.footprint) || void 0 === JD ? void 0 : JD.describe()) && void 0 !== DD ? DD : null;
-        return null !== xD && (sD.wasmMemoryFootprint = xD), sD
+        return rI
       }
-      pageKillSnapshot() {
-        var DD, JD, FD, sD, UD;
-        let xD = (null !== (DD = null === (JD = this.main) || void 0 === JD ? void 0 : JD.reservesRefused) && void 0 !== DD ? DD : 0) + this.replacedRefusals.reserves,
-          dD = (null !== (FD = null === (sD = this.main) || void 0 === sD ? void 0 : sD.allocationsRefused) && void 0 !== FD ? FD : 0) + this.replacedRefusals.allocations;
-        for (const {
-            stats: kD
-          }
-          of this.workers.values()) xD += kD.reservesRefused, dD += kD.allocationsRefused;
-        return {
-          wasmMainMiB: Number((0, kD.i)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, kD.i)(this.workersMemoryBytes())),
-          peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: xD,
-          refusedAllocations: dD,
-          sheds: this.sheds,
-          ...null === (UD = this.footprint) || void 0 === UD ? void 0 : UD.snapshot()
-        }
+      makeSound(II, JI) {
+        (0, qI.f)(JI);
+        const iI = new CI(JI, DI.d.get("soundVolume"));
+        return II[JI] = iI, iI
       }
-      workersMemoryBytes() {
-        let DD = 0;
-        for (const {
-            stats: JD,
-            gone: FD
-          }
-          of this.workers.values()) DD += FD ? 0 : JD.memoryBytes;
-        return DD
+      freeSoundsAfterGame() {
+        (0, hI.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
-      checkFootprint() {
-        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
+      freeSounds() {
+        for (const II of [this.stereoSounds, this.spatialSounds])
+          for (const [JI, iI] of Object.entries(II)) !XI.b.has((0, pI.l)(JI)) && iI.loaded() && (iI.unloadOnceIdle(), delete II[JI])
       }
-      checkGcPressure(DD) {
-        const JD = this.gcPressure;
-        if (null === JD) return;
-        if (null !== JD.nextAt || "undefined" !== typeof document && document.hidden || (JD.nextAt = DD + 6e4), null === JD.nextAt || DD < JD.nextAt) return;
-        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const FD = JD.highEpisode();
-        null !== FD && FD !== JD.shedEpisode && (JD.shedEpisode = FD, JD.nextAt = DD + 3e4, this.shedFor("gcPressure"))
-      }
-      step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(pD)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
-      }
-      ballastOn() {
-        return null !== this.shedding
-      }
-      takeBallast(DD) {
-        if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = DD + 1e3;
-        const JD = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, JD)
-      }
-      takePressure() {
-        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
-      }
-      stopSteps(DD) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${DD}: frames grow on demand from here`)
-      }
-      shedFor(DD) {
-        const {
-          shedding: JD
-        } = this;
-        if (null === JD) return;
-        this.pendingSince = null;
-        const FD = this.call((() => JD.shed(DD)), null);
-        if (this.stopped) return;
-        if (null === FD) return void(jD(DD) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = FD, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const kD = "gcPressure" === DD ? ++this.gcSheds : this.sheds - this.gcSheds;
-        JD.Bj(DD, kD, this.details())
-      }
-      call(DD, JD) {
-        if (this.stopped) return JD;
-        try {
-          return DD()
-        } catch (FD) {
-          return this.stop(), this.onError(FD), JD
-        }
-      }
+    }
+  },
+  39151: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => mI
+    });
+    var pI = iI(139);
+    const rI = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+
+    function mI(II) {
+      return (0, pI.b)(rI, II)
+    }
+  },
+  42591: (II, JI, iI) => {
+    function pI(II, JI) {
+      var iI, pI, rI, mI, EI, gI, wI, MI;
+      return II.name === JI.name && ((null === (iI = II.attributes) || void 0 === iI || null === (pI = iI.customAttributes) || void 0 === pI ? void 0 : pI.stackKey) === (null === (rI = JI.attributes) || void 0 === rI || null === (mI = rI.customAttributes) || void 0 === mI ? void 0 : mI.stackKey) && (!0 !== (null === (EI = II.attributes) || void 0 === EI || null === (gI = EI.customAttributes) || void 0 === gI ? void 0 : gI.unstackable) && !0 !== (null === (wI = JI.attributes) || void 0 === wI || null === (MI = wI.customAttributes) || void 0 === MI ? void 0 : MI.unstackable)))
+    }
+    iI.d(JI, {
+      e: () => pI
+    })
+  },
+  42755: (II, JI, iI) => {
+    function pI(II) {
+      return II.includes("Leaf Bed")
     }
 
-    function CD(DD) {
-      const JD = (DD, JD) => `${DD}/${(0,kD.i)(JD)}`;
-      return `memory ${(0,kD.i)(DD.memoryBytes)} live ${(0,kD.i)(DD.liveBytes)} peak ${(0,kD.i)(DD.peakLiveBytes)} unused ${(0,kD.i)(DD.unusedBytes)} ceiling ${(0,kD.i)(DD.ceilingBytes)} MiB; grows upFront ${JD(DD.grows.upFront,DD.grownBytes.upFront)} ahead ${JD(DD.grows.ahead,DD.grownBytes.ahead)} inFrame ${JD(DD.grows.onDemandInFrame,DD.grownBytes.onDemandInFrame)} other ${JD(DD.grows.onDemand,DD.grownBytes.onDemand)}; refused reserves ${DD.reservesRefused} allocations ${DD.allocationsRefused}`
+    function rI(II) {
+      return / Bed(?: Head)?(?:\||$)/.test(II) && !pI(II)
     }
+
+    function mI(II) {
+      return II.includes(" Strongbed")
+    }
+
+    function EI(II) {
+      return pI(II) || rI(II) || mI(II)
+    }
+    iI.d(JI, {
+      e: () => EI,
+      g: () => pI,
+      i: () => mI,
+      k: () => rI
+    })
+  },
+  42747: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => gI
+    });
+    var pI = iI(42755),
+      rI = iI(12989);
+    let mI = null;
+
+    function EI() {
+      if (null !== mI) return mI;
+      const II = [],
+        JI = [],
+        iI = [],
+        EI = [];
+      for (const mI of Object.keys(rI.i))(0, pI.g)(mI) ? II.push(mI) : (0, pI.k)(mI) && JI.push(mI), (0, pI.i)(mI) && iI.push(mI), (mI.includes(" Bed Head") || mI.includes(" Strongbed Head")) && EI.push(mI);
+      return mI = {
+        leafBeds: II,
+        woolBeds: JI,
+        strongBeds: iI,
+        beds: [...II, ...JI, ...iI],
+        bedHeads: EI
+      }, mI
+    }
+    const gI = {
+      get leafBeds() {
+        return EI().leafBeds
+      },
+      get woolBeds() {
+        return EI().woolBeds
+      },
+      get strongBeds() {
+        return EI().strongBeds
+      },
+      get beds() {
+        return EI().beds
+      },
+      get bedHeads() {
+        return EI().bedHeads
+      },
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  9606: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => EI,
+      e: () => rI,
+      f: () => wI,
+      i: () => mI,
+      k: () => MI,
+      o: () => pI,
+      s: () => gI
+    });
+    let pI = function(II) {
+        return II[II.DEFAULT = 0] = "DEFAULT", II[II.BOAT = 1] = "BOAT", II[II.GLIDER = 2] = "GLIDER", II[II.BALLOON = 3] = "BALLOON", II[II.SLEEPING = 4] = "SLEEPING", II[II.RIDING_MOB = 5] = "RIDING_MOB", II[II.CAR = 6] = "CAR", II[II.HOVERCRAFT = 7] = "HOVERCRAFT", II
+      }({}),
+      rI = function(II) {
+        return II[II.WOOD = 0] = "WOOD", II[II.OBSIDIAN = 1] = "OBSIDIAN", II[II.SPEED = 2] = "SPEED", II
+      }({}),
+      mI = function(II) {
+        return II[II.WOOD = 0] = "WOOD", II[II.IRON = 1] = "IRON", II[II.GOLD = 2] = "GOLD", II[II.DIAMOND = 3] = "DIAMOND", II
+      }({}),
+      EI = function(II) {
+        return II[II.YELLOW = 0] = "YELLOW", II[II.WHITE = 1] = "WHITE", II[II.RED = 2] = "RED", II[II.PURPLE = 3] = "PURPLE", II[II.PINK = 4] = "PINK", II[II.ORANGE = 5] = "ORANGE", II[II.MAGENTA = 6] = "MAGENTA", II[II.LIME = 7] = "LIME", II[II.LIGHT_GRAY = 8] = "LIGHT_GRAY", II[II.LIGHT_BLUE = 9] = "LIGHT_BLUE", II[II.GREEN = 10] = "GREEN", II[II.GRAY = 11] = "GRAY", II[II.CYAN = 12] = "CYAN", II[II.BROWN = 13] = "BROWN", II[II.BLUE = 14] = "BLUE", II[II.BLACK = 15] = "BLACK", II
+      }({}),
+      gI = function(II) {
+        return II[II.ROTATION_1 = 0] = "ROTATION_1", II[II.ROTATION_2 = 1] = "ROTATION_2", II[II.ROTATION_3 = 2] = "ROTATION_3", II[II.ROTATION_4 = 3] = "ROTATION_4", II
+      }({}),
+      wI = function(II) {
+        return II[II.KART = 0] = "KART", II[II.OFF_ROADER = 1] = "OFF_ROADER", II[II.CAR = 2] = "CAR", II[II.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", II[II.ARMORED_CAR = 4] = "ARMORED_CAR", II[II.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", II[II.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", II[II.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", II
+      }({});
+    pI.DEFAULT, pI.BOAT, rI.SPEED, pI.GLIDER, mI.DIAMOND, pI.BALLOON, EI.BLACK, pI.SLEEPING, gI.ROTATION_4, pI.RIDING_MOB, pI.CAR, wI.MOONSTONE_MINING_DRILL, pI.HOVERCRAFT;
+    let MI = function(II) {
+      return II[II.NORMAL = 0] = "NORMAL", II[II.GLIDING = 1] = "GLIDING", II[II.FLOATING = 2] = "FLOATING", II
+    }({})
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

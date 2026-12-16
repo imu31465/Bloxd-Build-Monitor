@@ -1,28 +1,28 @@
-export const id = 47;
-export const ids = [47];
+export const id = 49;
+export const ids = [49];
 export const modules = {
-  12627: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      applyHomeDesignFoundation: () => dD
+  38329: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      applyHomeDesignFoundation: () => gI
     });
-    var kD = FD(1331);
-    const sD = 400;
-    let UD = 0;
+    var pI = iI(1432);
+    const rI = 400;
+    let mI = 0;
 
-    function xD(DD) {
-      let JD = DD.state.location.pathname;
-      DD.subscribe((DD => {
-        DD.location.pathname !== JD && (JD = DD.location.pathname, UD = performance.now() + sD)
-      })), document.addEventListener("click", (DD => {
-        performance.now() < UD && (DD.preventDefault(), DD.stopPropagation())
+    function EI(II) {
+      let JI = II.state.location.pathname;
+      II.subscribe((II => {
+        II.location.pathname !== JI && (JI = II.location.pathname, mI = performance.now() + rI)
+      })), document.addEventListener("click", (II => {
+        performance.now() < mI && (II.preventDefault(), II.stopPropagation())
       }), !0)
     }
 
-    function dD(DD, JD, FD) {
-      const sD = document.documentElement.classList;
-      sD.add("HomeDesign", `HomeDesign-${DD}`, "phone" === JD ? "HomeDevicePhone" : "HomeDeviceTablet"), sD.toggle("HomeDesignNewMenus", kD.b), xD(FD)
+    function gI(II, JI, iI) {
+      const rI = document.documentElement.classList;
+      rI.add("HomeDesign", `HomeDesign-${II}`, "phone" === JI ? "HomeDevicePhone" : "HomeDeviceTablet"), rI.toggle("HomeDesignNewMenus", pI.b), EI(iI)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

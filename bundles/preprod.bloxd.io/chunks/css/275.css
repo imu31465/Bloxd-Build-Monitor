@@ -91,10 +91,6 @@
   width: 45%
 }
 
-.GiftOpening:not(.GiftOpeningDrawn) .GiftOpeningCharacter .CharCustomisationPreview {
-  visibility: hidden
-}
-
 .GiftOpening .GiftOpeningBadge {
   align-items: center;
   background: radial-gradient(closest-side, color-mix(in srgb, var(--gift-tier) 60%, transparent), transparent);

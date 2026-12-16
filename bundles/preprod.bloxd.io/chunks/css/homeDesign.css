@@ -1,6 +1,5 @@
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 {
-  --h37-balance-room: calc(max(7.5rem, 2.6rem + 54px) + 4px);
-  --h37-popup-balance: calc(2rem + 96px)
+  --h37-balance-room: calc(max(7.5rem, 2.6rem + 54px) + 4px)
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignBalance {
@@ -22,44 +21,15 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
   font-size: max(1.2rem, 13px)
 }
 
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignBalance:not(.HomeDesignBalanceInPopup) {
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignBalance:not(.HomeDesignBalanceInPage) {
   position: fixed;
   right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right) + var(--h22-x-box) + max(1rem, 14px));
   top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top));
   z-index: 17
 }
 
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom):not(.H31SearchOpen) .HomeDesignBalance:not(.HomeDesignBalanceInPopup) {
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom):not(.H31SearchOpen) .HomeDesignBalance:not(.HomeDesignBalanceInPage) {
   right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right))
-}
-
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper .HomeDesignBalanceInPopup {
-  background-color: transparent;
-  position: absolute;
-  right: calc(var(--oldUiFlat, .35rem) + var(--h22-x-box) + max(1rem, 14px));
-  top: var(--oldUiFlat, .35rem);
-  z-index: 10
-}
-
-@media(orientation:landscape) {
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper:has(>.HomeDesignBalanceInPopup) :is(.PopupHeader, .PromptGenericPopupTitle) {
-    padding-left: calc(var(--h22-x-box) + 8px);
-    padding-right: calc(var(--h22-x-box) + max(1rem, 14px) + var(--h37-popup-balance) + 8px)
-  }
-}
-
-@media(orientation:portrait) {
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper:has(>.HomeDesignBalanceInPopup) {
-    padding-top: calc(var(--popupPadding, 1rem) + var(--h22-x-box))
-  }
-
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper:has(>.HomeDesignBalanceInPopup) :is(.PopupHeader, .PromptGenericPopupTitle) {
-    padding-inline: 8px
-  }
-}
-
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H37PopupBalanceShown .HomeDesignBalance:not(.HomeDesignBalanceInPopup) {
-  visibility: hidden
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance {
@@ -99,6 +69,12 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
   }
 }
 
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout:has(.StudioGameList>.StudioPageHeader) .StudioLayoutRight .StudioTop .StudioNav .StudioNavTabs {
+  grid-column: 2;
+  justify-self: center;
+  margin-left: 0
+}
+
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout:has(.StudioGameList>.StudioPageHeader) .StudioGameList>.StudioPageHeader {
   height: auto;
   justify-content: center;
@@ -107,16 +83,7 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout:has(.StudioGameList>.StudioPageHeader) .StudioGameList>.StudioPageHeader .StudioPageTitle {
-  left: var(--h33-studio-side);
-  line-height: 44px;
-  position: absolute;
-  top: calc(var(--notchTop) + (var(--h22-x-row) - 44px)/2)
-}
-
-@media(max-width:760px), (orientation:portrait) {
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout:has(.StudioGameList>.StudioPageHeader) .StudioGameList>.StudioPageHeader .StudioPageTitle {
-    display: none
-  }
+  display: none
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H20AlertsPage .NotificationTray.NotificationTrayOnPage .NotificationTrayHeader {
@@ -140,7 +107,8 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage>.HomeDesignBalance.HomeDesignBalanceInPage {
   position: absolute;
   right: calc(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px) + var(--h22-x-right) + var(--h22-x-box) + max(1rem, 14px));
-  top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top))
+  top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top));
+  z-index: 17
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage .H16PartyPageBody {
@@ -180,6 +148,78 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
   padding-top: calc(var(--h22-x-top) + var(--h22-x-box))
 }
 
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 {
+  --h37-popup-max: 80vw
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) {
+  --h37-popup-max: min(80vw, 100vw - max(var(--browserNotchLeft), var(--home-design-nav-left, 0px)) - max(var(--browserNotchRight), var(--home-design-nav-right, 0px)))
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper {
+  --h37-popup-room: calc(var(--h37-popup-max) - var(--popupPadding)*2)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper .PopupHeader {
+  text-wrap: balance
+}
+
+@media(min-width:700px), (orientation:landscape) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper :is(.PopupHeader, .PromptGenericPopupTitle) {
+    box-sizing: border-box;
+    padding-inline: calc(var(--h22-x-box) + 8px)
+  }
+
+  @supports(min-width:calc-size(min-content, size)) {
+
+    html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper,
+    html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper>* {
+      min-width: calc-size(min-content, min(size, var(--h37-popup-room)))
+    }
+
+    html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper :is(.PopupHeader, .PromptGenericPopupTitle) {
+      min-width: calc-size(max-content, min(size, var(--h37-popup-max) - 2*0.35rem))
+    }
+  }
+
+  @supports not (min-width:calc-size(min-content, size)) {
+    html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper {
+      min-width: min(max(360px, 40rem), var(--h37-popup-room))
+    }
+
+    html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper>:not(.PopupHeader, .PromptGenericPopupTitle, .GenericPopupExitButton, .GenericPopupCornerButton) {
+      margin-inline: auto;
+      min-width: 100%
+    }
+
+    html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper .PromptGenericPopup.PartyInvitePopup {
+      min-width: 100%
+    }
+  }
+}
+
+@media(orientation:portrait)and (max-width:430px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper .PopupHeader {
+    font-size: 22px
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper:not(:has(>.GenericPopupExitButton)) .PopupHeader {
+    padding-inline: 8px
+  }
+}
+
+@media(orientation:portrait)and (max-width:430px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .LinksPopup {
+    width: 100vw
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .LinksPopup .LinksPopupLink .LinksPopupLinkText .LinksPopupLinkHandle {
+    white-space: normal
+  }
+}
+
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .PromptGenericPopup.PartyInvitePopup {
   min-width: min(80vw - 3rem, 34rem)
 }
@@ -194,7 +234,7 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .PromptGenericPopup.PartyInvitePopup .PartyInvitePopupBody .PartyInviteQr {
-  width: min(24rem, 80vw, 62vh)
+  width: min(24rem, 80vw, 56vh - var(--home-design-nav-bottom, 0px))
 }
 
 @media(orientation:landscape) {
@@ -220,7 +260,7 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .MiddleScreenPopupBackground .MiddleScreenPopup:not(.PartyJoinSheetPopup) {
-  max-height: 100%
+  max-height: calc(100% - var(--popupPadding)*2 - .7rem)
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .HomeSearchBackdrop {
@@ -231,6 +271,149 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .HomeSearchBackdrop .HomeSearchPanel {
   width: min(90%, 60rem)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft {
+  padding-top: var(--h22-x-top)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .CloseGameInformation {
+  align-items: center;
+  height: var(--h22-x-box)
+}
+
+@media(pointer:coarse) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout .StudioLayoutRight .StudioTop .StudioNav .BackButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDevicePhone {
+  --home-tile-gap: 10px;
+  --home-tile-target: var(--home-tile-target-phone-landscape);
+  --home-tile-height-per-width: var(--home-tile-height-per-width-phone-landscape)
+}
+
+@media(orientation:portrait) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDevicePhone {
+    --home-tile-target: var(--home-tile-target-phone-portrait);
+    --home-tile-height-per-width: var(--home-tile-height-per-width-phone-portrait)
+  }
+}
+
+@media(max-width:559.98px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDevicePhone {
+    --home-tile-target: var(--home-tile-target-phone-portrait);
+    --home-tile-height-per-width: var(--home-tile-height-per-width-phone-portrait)
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet {
+  --home-tile-gap: 12px;
+  --home-tile-target: var(--home-tile-target-tablet-landscape);
+  --home-tile-height-per-width: var(--home-tile-height-per-width-tablet-landscape)
+}
+
+@media(orientation:portrait) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet {
+    --home-tile-target: var(--home-tile-target-tablet-portrait);
+    --home-tile-height-per-width: var(--home-tile-height-per-width-tablet-portrait)
+  }
+}
+
+@media(max-width:559.98px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet {
+    --home-tile-target: var(--home-tile-target-phone-portrait);
+    --home-tile-height-per-width: var(--home-tile-height-per-width-phone-portrait)
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .CategoryGameListInner,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .CategoryGameListSubtitle {
+  max-width: none
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .CategoryGameListInner,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid {
+  gap: var(--home-tile-gap);
+  grid-template-columns: repeat(var(--home-tiles-per-row), minmax(0, 1fr))
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .CategoryGameListInner>*,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid>*,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid>* {
+  --card-height-per-width: var(--home-tile-height-per-width) !important;
+  aspect-ratio: 1/var(--home-tile-height-per-width) !important;
+  margin: 0 !important;
+  width: auto !important
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameListRow {
+  gap: var(--home-tile-gap)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameListRow>.NewPlayerGameTile>*,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameListRow>:not(.NewPlayerGameTile) {
+  --card-height-per-width: var(--home-tile-height-per-width) !important;
+  aspect-ratio: 1/var(--home-tile-height-per-width) !important;
+  flex: 0 0 auto;
+  margin: 0 !important;
+  width: var(--home-tile-width) !important
+}
+
+@media(orientation:portrait)and (max-width:599.98px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameListRow:not(.GameListRowSideways) {
+    display: grid;
+    grid-template-columns: repeat(var(--home-tiles-per-row), var(--home-tile-width))
+  }
+}
+
+@media(min-width:600px), (orientation:landscape) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .CarouselTrack {
+    gap: var(--home-tile-gap)
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .GameCardContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .GameThumbnailPlaceholderContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid .GameCardContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid .GameThumbnailPlaceholderContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid .GameCardContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid .GameThumbnailPlaceholderContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameCardContainer,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameThumbnailPlaceholderContainer {
+  padding: 0
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .GameCardContainer .AvailableGame .AvailableGameInner .AvailableGameTextWrapper .AvailableGameText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid .GameCardContainer .AvailableGame .AvailableGameInner .AvailableGameTextWrapper .AvailableGameText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid .GameCardContainer .AvailableGame .AvailableGameInner .AvailableGameTextWrapper .AvailableGameText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameCardContainer .AvailableGame .AvailableGameInner .AvailableGameTextWrapper .AvailableGameText {
+  font-size: calc(var(--home-tile-width)*var(--home-tile-height-per-width)*.11571)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .GameCardContainer .AvailableGame .AvailableGameChipList .AvailableGameCCU,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid .GameCardContainer .AvailableGame .AvailableGameChipList .AvailableGameCCU,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid .GameCardContainer .AvailableGame .AvailableGameChipList .AvailableGameCCU,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .GameCardContainer .AvailableGame .AvailableGameChipList .AvailableGameCCU {
+  font-size: calc(var(--home-tile-width)*var(--home-tile-height-per-width)*.09306)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .ThumbnailBadgeContainer .IndividualText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid .ThumbnailBadgeContainer .IndividualText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid .ThumbnailBadgeContainer .IndividualText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .ThumbnailBadgeContainer .IndividualText {
+  font-size: calc(var(--home-tile-width)*var(--home-tile-height-per-width)*.08714)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CategoryGameList .MyWorldButton .MyWorldButtonTextWrapper .MyWorldButtonText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H10Grid .MyWorldButton .MyWorldButtonTextWrapper .MyWorldButtonText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeSearchResultsGrid .MyWorldButton .MyWorldButtonTextWrapper .MyWorldButtonText,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TopCustomGameListInner .MyWorldButton .MyWorldButtonTextWrapper .MyWorldButtonText {
+  font-size: calc(var(--home-tile-width)*var(--home-tile-height-per-width)*.11571)
 }
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignAd-anchor {
@@ -245,7 +428,7 @@ html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage,
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer {
-  height: calc(100dvh - var(--home-design-nav-bottom, 0px) - var(--home-ad-anchor-clearance, 0px))
+  --home-design-menu-height: calc(100dvh - var(--home-design-nav-bottom, 0px) - var(--home-ad-anchor-clearance, 0px))
 }
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H20AlertsPage {
@@ -916,6 +1099,447 @@ html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.
   }
 }
 
+.SocialMenu {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 2rem
+}
+
+@media(max-height:500px), (max-width:700px), (orientation:portrait) {
+  .SocialMenu {
+    padding: 1rem
+  }
+}
+
+.SocialMenu {
+  align-self: center;
+  width: min(100%, 48rem)
+}
+
+@media(max-height:500px) {
+  .SocialMenu {
+    width: min(100%, 70rem)
+  }
+}
+
+.SocialMenu {
+  gap: 1rem
+}
+
+.SocialMenu .SocialMenuSide {
+  display: contents
+}
+
+@media(min-width:600px)and (orientation:landscape), (orientation:landscape)and (max-height:500px) {
+  .SocialMenu {
+    align-items: flex-start;
+    flex-direction: row
+  }
+
+  .SocialMenu .SocialMenuSide {
+    display: flex;
+    flex: 1 1;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0
+  }
+}
+
+@media(min-width:600px)and (orientation:landscape)and (min-height:501px) {
+  .SocialMenu {
+    width: min(100%, 70rem)
+  }
+}
+
+.SocialMenu .SocialMenuBox {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  padding: 1rem
+}
+
+.SocialMenu .SocialMenuBox>.SocialSectionTitle {
+  margin: 0 calc(var(--boxRimWidth) - 1rem);
+  padding: .55rem calc(1rem - var(--boxRimWidth));
+  width: auto
+}
+
+.SocialMenu .SocialMenuBox>.SocialSectionTitle:first-child {
+  margin-top: calc(var(--boxRimWidth) - 1rem)
+}
+
+.SocialMenu .SocialMenuBox>.SocialSectionTitle .SocialSectionTitleLabel .svg-inline--fa {
+  margin-right: .15em
+}
+
+.SocialMenu .SocialMenuBox .SocialMenuEmpty {
+  align-items: center;
+  background-color: #171d33;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .8rem;
+  padding: .7rem .9rem
+}
+
+.SocialMenu .SocialMenuBox .SocialMenuEmpty .svg-inline--fa {
+  color: var(--SocialSectionAccent);
+  flex: none;
+  font-size: 1.5rem
+}
+
+.SocialMenu .SocialMenuBox .SocialMenuEmpty.SocialMenuEmptyError .svg-inline--fa {
+  color: #f39898
+}
+
+.SocialMenu .SocialMenuBox .SocialMenuEmpty .SocialMenuEmptyText {
+  min-width: 0
+}
+
+.SocialMenu .SocialMenuBox .SocialMenuLoading {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  padding: 1rem
+}
+
+.SocialMenu .SocialMenuRecentPlayers .PlayerRows,
+.SocialMenu .SocialMenuRequests .PlayerRows,
+.SocialMenu .SocialMenuSameNetwork .PlayerRows {
+  max-height: 12rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-right: .4rem;
+  scrollbar-color: #3c4b68 #2e3a66;
+  scrollbar-width: thin
+}
+
+.SocialMenu .SocialMenuRecentPlayers .PlayerRows::-webkit-scrollbar,
+.SocialMenu .SocialMenuRequests .PlayerRows::-webkit-scrollbar,
+.SocialMenu .SocialMenuSameNetwork .PlayerRows::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.SocialMenu .SocialMenuRecentPlayers .PlayerRows::-webkit-scrollbar-track,
+.SocialMenu .SocialMenuRequests .PlayerRows::-webkit-scrollbar-track,
+.SocialMenu .SocialMenuSameNetwork .PlayerRows::-webkit-scrollbar-track {
+  background-color: #2e3a66
+}
+
+.SocialMenu .SocialMenuRecentPlayers .PlayerRows::-webkit-scrollbar-thumb,
+.SocialMenu .SocialMenuRequests .PlayerRows::-webkit-scrollbar-thumb,
+.SocialMenu .SocialMenuSameNetwork .PlayerRows::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.SocialMenu .SocialMenuHiddenLocationWarning {
+  align-items: stretch;
+  background-color: rgba(255, 185, 20, .4);
+  display: flex;
+  max-width: 100%
+}
+
+.SocialMenu .SocialMenuHiddenLocationWarning .SocialMenuHiddenLocationWarningIcon {
+  align-items: center;
+  background-color: rgba(255, 185, 20, .4);
+  display: flex;
+  justify-content: center;
+  padding: .5rem 1rem
+}
+
+.SocialMenu .SocialMenuHiddenLocationWarning .SocialMenuHiddenLocationWarningText {
+  min-width: 0;
+  padding: .3rem .5rem
+}
+
+.SocialMenu .SocialMenuParty {
+  --SocialSectionAccent: #9b39d5
+}
+
+.SocialMenu .SocialMenuParty>.SocialSectionTitle {
+  background-color: #3f3a78;
+  color: #cd9cea
+}
+
+.SocialMenu .SocialMenuAddFriend {
+  --SocialSectionAccent: #2e80ee
+}
+
+.SocialMenu .SocialMenuAddFriend>.SocialSectionTitle {
+  background-color: #2e457c;
+  color: #82b3f5
+}
+
+.SocialMenu .SocialMenuInvites {
+  --SocialSectionAccent: #ffb914
+}
+
+.SocialMenu .SocialMenuInvites>.SocialSectionTitle {
+  background-color: #4f4e59;
+  color: #ffd572
+}
+
+.SocialMenu .SocialMenuRequests {
+  --SocialSectionAccent: #ff922b
+}
+
+.SocialMenu .SocialMenuRequests>.SocialSectionTitle {
+  background-color: #4f485d;
+  color: #ff922b
+}
+
+.SocialMenu .SocialMenuRecentPlayers {
+  --SocialSectionAccent: #0ec28c
+}
+
+.SocialMenu .SocialMenuRecentPlayers>.SocialSectionTitle {
+  background-color: #29506c;
+  color: #3fd2f2
+}
+
+.SocialMenu .SocialMenuSameNetwork {
+  --SocialSectionAccent: #4ad98a
+}
+
+.SocialMenu .SocialMenuSameNetwork>.SocialSectionTitle {
+  background-color: #32536c;
+  color: #4ad98a
+}
+
+.SocialMenu .SocialMenuFriends {
+  --SocialSectionAccent: #f38ab6
+}
+
+.SocialMenu .SocialMenuFriends>.SocialSectionTitle {
+  background-color: #4e4773;
+  color: #f38ab6
+}
+
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview {
+  border-left: .25rem solid transparent
+}
+
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsHomeScreen {
+  background-color: #324474;
+  border-left-color: #5899f1
+}
+
+@media(hover:hover) {
+  .SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsHomeScreen:hover {
+    background-color: #364d82
+  }
+}
+
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsHomeScreen.pad-focused {
+  background-color: #364d82
+}
+
+@media(hover:none) {
+  .SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsHomeScreen:active {
+    background-color: #364d82
+  }
+}
+
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsInMatch,
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsPlaying {
+  background-color: #2c4967;
+  border-left-color: #1dd06d
+}
+
+@media(hover:hover) {
+
+  .SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsInMatch:hover,
+  .SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsPlaying:hover {
+    background-color: #2b5867
+  }
+}
+
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsInMatch.pad-focused,
+.SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsPlaying.pad-focused {
+  background-color: #2b5867
+}
+
+@media(hover:none) {
+
+  .SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsInMatch:active,
+  .SocialMenu .SocialMenuFriends .PlayerRow .ProfilePreview.IsPlaying:active {
+    background-color: #2b5867
+  }
+}
+
+.SocialMenu .SocialMenuParty:has(.PartyInformation) {
+  --boxBackground: #393a71;
+  --boxEdgeColour: #9b39d5;
+  --boxEdgeWidth: 0.2rem
+}
+
+.SocialMenu .SocialMenuInvites .SocialMenuInvite {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  min-width: 0
+}
+
+.SocialMenu .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteIcon {
+  flex: 0 0 auto;
+  font-size: 1.6rem
+}
+
+.SocialMenu .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteText {
+  flex: 1 1 auto;
+  font-size: 1.2rem;
+  min-width: 0;
+  overflow-wrap: anywhere
+}
+
+.SocialMenu .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteDecline,
+.SocialMenu .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteJoin {
+  flex: 0 0 auto;
+  font-size: 1.1rem
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody {
+  align-items: center;
+  display: flex;
+  font-size: 1.2rem;
+  position: relative
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .75);
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  text-align: center;
+  top: 0;
+  transition: opacity .2s;
+  width: 100%;
+  z-index: 3
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayEnter {
+  opacity: 0;
+  pointer-events: none
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayLoading {
+  font-size: 2rem
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlaySuccess {
+  color: #1dd06d;
+  font-size: 2rem
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends,
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  background-color: rgba(0, 0, 0, .92);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 0 .5rem
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends {
+  color: #1dd06d
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  color: #f39898
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch {
+  align-items: stretch;
+  display: flex;
+  flex-grow: 1;
+  min-width: 0
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  flex: 1 1 auto;
+  font-size: 1.2rem;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
+  background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
+  background-repeat: no-repeat;
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton):focus {
+  --inputSlabEdge: #ffb914;
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
+  border-right-width: 0
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInputButton {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  display: flex;
+  flex: 0 1 auto;
+  height: 2.4rem;
+  justify-content: center;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInputButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SocialMenu .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInputButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  overflow-x: hidden;
+  padding: 0 .8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SocialMenu .SocialMenuAddFriend .CopyFriendLink {
+  margin-top: .5rem
+}
+
+.SocialMenu.PartyHomeOldPage {
+  max-width: 560px;
+  padding: 0
+}
+
 html.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHyperUpsell {
   gap: 8px
 }
@@ -1088,9 +1712,12 @@ html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.
   }
 }
 
-html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet .TabbedMenuTabs {
-  align-self: flex-start;
-  height: calc(100% - max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px))
+html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet .TabbedMenuSide {
+  padding-bottom: max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px)
+}
+
+html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet .TabbedMenuSide .TabbedMenuTabs {
+  padding-bottom: 1rem
 }
 
 @media(orientation:landscape)and (max-height:500px) {
@@ -1369,14 +1996,13 @@ html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.
   top: 0
 }
 
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TabbedMenu:not(.TabbedMenuTabsInBar) .CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile {
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CharCustomisationViewProfile {
   min-height: 44px
 }
 
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .TabbedMenuTabsInBar .CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile {
   justify-content: center;
   left: calc(11.2rem + 1.5vmin);
-  min-height: 44px;
   padding-block: 0;
   right: 0;
   top: 8px
@@ -1444,7 +2070,14 @@ html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.
 }
 
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .MenuBarTabsDropdownMenu {
-  max-height: calc(100vh - max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) - var(--h22-x-row) - max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px) - 16px)
+  max-height: calc(var(--home-design-menu-height) - var(--menuBarBottom) - var(--notchBottom) - 16px)
+}
+
+@supports(max-height:round(down, 1px, 1px)) {
+  html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .MenuBarTabsDropdownMenu {
+    --menu-bar-tabs-whole-rows: round(down, calc(var(--home-design-menu-height) - var(--menuBarBottom) - var(--notchBottom) - 16px) - 22px, 44px);
+    max-height: calc(var(--menu-bar-tabs-whole-rows) + 22px)
+  }
 }
 
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .MenuBarTabsDropdownMenu .Dropdown-option {
@@ -2469,7 +3102,8 @@ html.HomeDesign-H16 .H16NavFrame.H1ShellBar {
 
 html.HomeDesign-H16 .H16PartyPage,
 html.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer {
-  height: calc(100dvh - var(--home-design-nav-bottom, 0px));
+  --home-design-menu-height: calc(100dvh - var(--home-design-nav-bottom, 0px));
+  height: var(--home-design-menu-height);
   left: var(--home-design-nav-left, 0);
   top: 0;
   width: calc(100vw - var(--home-design-nav-left, 0px) - var(--home-design-nav-right, 0px))

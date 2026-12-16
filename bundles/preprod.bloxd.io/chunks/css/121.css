@@ -2445,8 +2445,8 @@ select.WorldCodeAiAddKeyInput {
 .WorldCodeAiChip,
 .WorldCodeAiLinkButton,
 .WorldCodeAiSecondaryButton {
-  background-color: #2e80ee;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #5899f1, inset 0 -.21em 0 #2973d6
+  background-color: #2566be;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #2e80ee, inset 0 -.21em 0 #205aa7
 }
 
 @media(hover:hover) {
@@ -2454,14 +2454,14 @@ select.WorldCodeAiAddKeyInput {
   .WorldCodeAiChip:hover,
   .WorldCodeAiLinkButton:hover,
   .WorldCodeAiSecondaryButton:hover {
-    background-color: #5899f1
+    background-color: #2e80ee
   }
 }
 
 .WorldCodeAiChip.pad-focused,
 .WorldCodeAiLinkButton.pad-focused,
 .WorldCodeAiSecondaryButton.pad-focused {
-  background-color: #5899f1
+  background-color: #2e80ee
 }
 
 @media(hover:none) {
@@ -2469,7 +2469,7 @@ select.WorldCodeAiAddKeyInput {
   .WorldCodeAiChip:active,
   .WorldCodeAiLinkButton:active,
   .WorldCodeAiSecondaryButton:active {
-    background-color: #5899f1
+    background-color: #2e80ee
   }
 }
 
@@ -2862,23 +2862,23 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip {
-  background-color: #2e80ee;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #5899f1, inset 0 -.21em 0 #2973d6
+  background-color: #2566be;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #2e80ee, inset 0 -.21em 0 #205aa7
 }
 
 @media(hover:hover) {
   .WorldCodeAiLimit .WorldCodeAiModelChip:hover {
-    background-color: #5899f1
+    background-color: #2e80ee
   }
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip.pad-focused {
-  background-color: #5899f1
+  background-color: #2e80ee
 }
 
 @media(hover:none) {
   .WorldCodeAiLimit .WorldCodeAiModelChip:active {
-    background-color: #5899f1
+    background-color: #2e80ee
   }
 }
 
@@ -2923,7 +2923,7 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip.Open {
-  background-color: #5899f1
+  background-color: #2e80ee
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip .WorldCodeAiModelChipCaret {

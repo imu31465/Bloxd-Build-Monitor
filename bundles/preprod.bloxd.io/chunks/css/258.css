@@ -765,15 +765,6 @@
   padding: 1.1rem
 }
 
-.LegacyCharCustomisation .MenuBody .CharacterCustomisationLoading {
-  align-items: center;
-  display: flex;
-  font-size: 4rem;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
 .EverythingMenuBody>.PadLobbyShortcuts {
   padding: 1.5rem 1rem 0
 }

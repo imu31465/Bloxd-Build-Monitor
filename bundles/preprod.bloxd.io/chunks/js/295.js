@@ -1,270 +1,362 @@
 export const id = 295;
-export const ids = [293, 295];
+export const ids = [295];
 export const modules = {
-  55352: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      GameAchievementsPanel: () => TD,
-      default: () => bD
+  42162: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI
     });
-    FD(41656);
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(1299),
-      dD = FD(12639),
-      uD = FD(44587),
-      pD = FD(1447),
-      zD = FD(44573),
-      jD = FD(1530),
-      tD = FD(1862),
-      eD = FD(1788),
-      yD = FD(44600),
-      hD = FD(44657),
-      rD = (FD(44679), FD(4323)),
-      GD = FD(12636),
-      BD = FD(44634),
-      LD = FD(44647),
-      SD = FD(44665),
-      fD = FD(41669),
-      nD = FD(1349);
+    var pI = iI(66),
+      rI = iI(5779);
 
-    function qD(DD) {
-      let {
-        view: JD,
-        className: FD
-      } = DD;
-      const {
-        t: kD
-      } = (0, pD.I)(), sD = (0, fD.q)(kD, JD);
-      return null !== sD && (0, nD.jsx)("span", {
-        className: UD()("AchievementProgressNote", FD),
-        title: kD("achievements:progressLimitDetail"),
-        children: sD
-      })
-    }
-    var ID = FD(44625);
-
-    function cD(DD) {
-      let {
-        view: JD,
-        context: FD
-      } = DD;
-      const {
-        t: kD,
-        selectedLanguage: sD
-      } = (0, pD.I)(), xD = null === JD.unlockedAt, dD = (0, fD.k)(kD, JD), uD = xD || JD.toClaim ? (0, fD.S)(kD, sD.code, JD.xp) : null, zD = FD.rarities.get(JD.key), tD = (0, LD.l)(kD, sD.code, JD, Date.now()), yD = null === FD.claims && JD.scope !== rD.W ? kD("achievements:claimIn", {
-        game: (0, fD.u)(kD, JD.scope)
-      }) : kD("achievements:toClaimTag");
-      return (0, nD.jsxs)(jD.e, {
-        level: 2,
-        surface: xD ? "panel" : "card",
-        className: UD()("AchievementRow", (0, BD.h)(JD.difficulty), {
-          Locked: xD
-        }),
-        children: [(0, nD.jsx)(GD.d, {
-          className: "AchievementRowIcon",
-          scope: JD.scope,
-          id: JD.id,
-          locked: xD,
-          hidden: JD.hidden
-        }), (0, nD.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, nD.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, nD.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, fD.E)(kD, JD), JD.tier && (0, nD.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, fD.x)(kD, JD.tier),
-                children: `${(0,ID.B)(JD.tier.index)}/${(0,ID.B)(JD.tier.count)}`
-              })]
-            }), null !== uD && (0, nD.jsx)("span", {
-              className: "AchievementRowXp",
-              children: uD
-            }), (0, nD.jsx)(BD.d, {
-              difficulty: JD.difficulty
-            })]
-          }), dD && (0, nD.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: dD
-          }), (0, nD.jsx)(qD, {
-            view: JD
-          }), (0, nD.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [JD.progress && (0, nD.jsx)(hD.c, {
-              value: JD.progress.value,
-              target: JD.progress.target
-            }), !xD && (0, nD.jsx)("span", {
-              children: kD("achievements:unlockedOn", {
-                date: (0, fD.c)(sD.code, JD.unlockedAt)
-              })
-            }), JD.toClaim && (0, nD.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: yD
-            }), null !== tD && (0, nD.jsx)("span", {
-              children: tD
-            }), zD && (0, nD.jsx)(SD.b, {
-              rarity: zD
-            }), null !== JD.companion && (0, nD.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, nD.jsx)(eD.e, {
-                name: "user-group"
-              }), kD("achievements:earnedWith", {
-                name: JD.companion
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-
-    function CD(DD) {
-      let {
-        secrets: JD
-      } = DD;
-      const {
-        t: FD,
-        selectedLanguage: kD
-      } = (0, pD.I)();
-      return (0, nD.jsxs)(jD.e, {
-        level: 2,
-        surface: "panel",
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, nD.jsx)(GD.d, {
-          className: "AchievementRowIcon",
-          scope: JD[0].scope,
-          id: JD[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, nD.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, nD.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === JD.length ? FD("achievements:secretCountOne") : FD("achievements:secretCountMany", {
-              count: JD.length.toLocaleString(kD.code)
-            })
-          }), (0, ID.n)(JD).map((DD => {
-            let [JD, sD] = DD;
-            return (0, nD.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === sD ? FD("achievements:secretHint", {
-                hint: JD
-              }) : FD("achievements:secretHintShared", {
-                hint: JD,
-                count: sD.toLocaleString(kD.code)
-              })
-            }, JD)
-          }))]
-        })]
-      })
-    }
-    var ZD = FD(41681);
-    const VD = 6;
-
-    function bD(DD) {
-      var JD;
-      let {
-        gameNameWithVariation: FD,
-        inEventPanel: kD
-      } = DD;
-      const sD = function(DD) {
-          var JD;
-          return null !== (JD = dD.f.getAchievementSetsForGame((0, xD.e)(DD, !0))[0]) && void 0 !== JD ? JD : null
-        }(FD),
-        UD = (0, ZD.i)(sD && {
-          achScope: sD.scope
-        }),
-        pD = "loaded" === UD.status ? UD.response : null;
-      return sD && null !== (null === pD || void 0 === pD ? void 0 : pD.achView) && (0, uD.k)(null !== (JD = null === pD || void 0 === pD ? void 0 : pD.achReleasedScopes) && void 0 !== JD ? JD : uD.e.releasedSets, sD.scope) ? (0, nD.jsx)(TD, {
-        set: sD,
-        response: pD,
-        inEventPanel: kD
-      }) : null
-    }
-
-    function TD(DD) {
-      let {
-        set: JD,
-        response: FD,
-        inEventPanel: sD
-      } = DD;
-      const {
-        t: xD,
-        selectedLanguage: dD
-      } = (0, pD.I)(), [rD, GD] = (0, kD.useState)(!1), BD = (0, kD.useMemo)((() => function(DD) {
-        var JD, FD, kD, sD, UD, xD, dD, pD;
-        return (0, zD.c)({
-          hasRecord: null !== DD,
-          releasedScopes: null !== (JD = null === DD || void 0 === DD ? void 0 : DD.achReleasedScopes) && void 0 !== JD ? JD : uD.e.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (FD = null === DD || void 0 === DD || null === (kD = DD.achOwnSet) || void 0 === kD ? void 0 : kD.achUnlocks) && void 0 !== FD ? FD : {},
-          claims: null !== (sD = null === DD || void 0 === DD || null === (UD = DD.achOwnSet) || void 0 === UD ? void 0 : UD.achClaims) && void 0 !== sD ? sD : {},
-          counters: null !== (xD = null === DD || void 0 === DD || null === (dD = DD.achOwnSet) || void 0 === dD ? void 0 : dD.achCounters) && void 0 !== xD ? xD : {},
-          showcase: null !== (pD = null === DD || void 0 === DD ? void 0 : DD.achView.achShowcase) && void 0 !== pD ? pD : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
-        })
-      }(FD)), [FD]), LD = (0, ID.q)(BD, JD), SD = LD.filter((DD => !DD.hidden)), fD = LD.filter((DD => DD.hidden)), qD = (0, ID.x)(BD, JD), ZD = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, yD.b)(),
-        friends: null
-      }, bD = SD.length > VD || fD.length > 0;
-      return 0 === LD.length ? null : (0, nD.jsx)("section", {
-        className: UD()("GameAchievementsPanel", {
-          InEventPanel: sD
-        }),
-        children: (0, nD.jsxs)(jD.e, {
-          level: 3,
-          size: "medium",
-          surface: "panel",
-          className: "GameAchievementsPanelCard",
-          children: [(0, nD.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, nD.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, nD.jsx)(eD.e, {
-                name: "trophy"
-              }), xD("achievements:tab")]
-            }), null !== FD && qD.total > 0 && (0, nD.jsx)(hD.c, {
-              value: qD.unlocked,
-              target: qD.total,
-              compact: !0
-            }), null === FD && qD.total > 0 && (0, nD.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: xD("achievements:gameToEarn", {
-                count: qD.total.toLocaleString(dD.code)
-              })
-            })]
-          }), (0, nD.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(rD ? SD : SD.slice(0, VD)).map((DD => (0, nD.jsx)(cD, {
-              view: DD,
-              context: ZD
-            }, DD.key))), rD && fD.length > 0 && (0, nD.jsx)(CD, {
-              secrets: fD
-            })]
-          }), bD && (0, nD.jsx)(tD.X, {
-            className: "GameAchievementsPanelMore SmallTextLight",
-            onClick: () => {
-              GD(!rD)
-            },
-            children: rD ? xD("achievements:showLess") : xD("achievements:showAll", {
-              count: LD.length.toLocaleString(dD.code)
-            })
-          })]
-        })
-      })
+    function mI(II, JI, iI) {
+      const mI = (0, pI.useRef)(null),
+        {
+          width: EI,
+          height: gI
+        } = (0, rI.c)(II);
+      (0, pI.useEffect)((() => {
+        const iI = JI(II.current);
+        return mI.current = iI, () => {
+          iI.close(), mI.current = null
+        }
+      }), [II, JI]), (0, pI.useEffect)((() => {
+        EI <= 0 || gI <= 0 || mI.current.resize(EI, gI)
+      }), [EI, gI]), (0, pI.useEffect)((() => {
+        mI.current.show(iI)
+      }), [iI])
     }
   },
-  38950: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => kD
+  42143: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => kI,
+      f: () => xI,
+      j: () => wI
     });
-    const kD = 10
+    var pI = iI(42152),
+      rI = iI(42145);
+
+    function mI(II, JI) {
+      let [iI, pI, rI] = II;
+      return [0, .5, 1].map((II => ({
+        timeFraction: II,
+        rotation: {
+          ci: "catmull-rom-spline",
+          point: [iI, pI, rI + (.5 === II ? JI : 0)]
+        }
+      })))
+    }
+
+    function EI(II, JI, iI) {
+      return {
+        Hi: 3200,
+        loop: !0,
+        Zi: {
+          Root: {
+            timeline: [0, .5, 1].map((II => ({
+              timeFraction: II,
+              position: {
+                ci: "catmull-rom-spline",
+                point: [0, .5 === II ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((II => ({
+              timeFraction: II,
+              rotation: {
+                ci: "catmull-rom-spline",
+                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: mI(II, iI)
+          },
+          ArmRightMesh: {
+            timeline: mI(JI, -iI)
+          }
+        }
+      }
+    }
+    const gI = EI([0, 0, 0], [0, 0, 0], .07),
+      wI = (0, rI.b)((0, pI.h)(gI), "mobIdle"),
+      MI = EI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      uI = EI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xI = (0, rI.b)((0, pI.h)(MI), "gunReady"),
+      kI = (0, rI.b)((0, pI.h)(uI), "gunAimed")
+  },
+  42145: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => rI,
+      e: () => mI
+    });
+    const pI = new WeakMap;
+
+    function rI(II, JI) {
+      return pI.set(II, JI), II
+    }
+
+    function mI(II) {
+      var JI;
+      return null !== (JI = pI.get(II)) && void 0 !== JI ? JI : null
+    }
+  },
+  39205: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => EI,
+      f: () => uI
+    });
+    var pI = iI(2129),
+      rI = iI(4984),
+      mI = iI(5007);
+
+    function EI(II) {
+      var JI;
+      return {
+        ...rI.e.store,
+        yaw: rI.e.store.yaw + (null !== (JI = pI.d[II].previewYaw) && void 0 !== JI ? JI : 0)
+      }
+    }
+
+    function gI(II, JI) {
+      II instanceof Promise ? II.then(JI).catch((II => {
+        console.error("Couldn't open the preview", II)
+      })) : JI(II)
+    }
+    class wI {
+      constructor(II) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, gI(II, (II => {
+          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
+        }))
+      }
+      show(II) {
+        var JI;
+        this.view = II, null === (JI = this.opened) || void 0 === JI || JI.show(II)
+      }
+      resize(II, JI) {
+        var iI;
+        this.size = {
+          width: II,
+          height: JI
+        }, null === (iI = this.opened) || void 0 === iI || iI.resize(II, JI)
+      }
+      close() {
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+      }
+    }
+    class MI {
+      constructor(II) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), gI(II, (II => {
+          if (this.closed) II.close();
+          else {
+            this.opened = II, null !== this.size && II.resize(...this.size);
+            for (const [JI, iI] of this.cosmetics) II.setCosmetic(JI, iI);
+            null !== this.armour && II.setArmour(this.armour), this.still && II.setStill(!0), this.parked && II.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var II, JI;
+        return null !== (II = null === (JI = this.opened) || void 0 === JI ? void 0 : JI.isReady()) && void 0 !== II && II
+      }
+      setCosmetic(II, JI) {
+        var iI;
+        this.cosmetics.set(II, JI), null === (iI = this.opened) || void 0 === iI || iI.setCosmetic(II, JI)
+      }
+      setNametag(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.setNametag(II)
+      }
+      playEmote(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.playEmote(II)
+      }
+      setArmour(II) {
+        var JI;
+        this.armour = II, null === (JI = this.opened) || void 0 === JI || JI.setArmour(II)
+      }
+      setParked(II) {
+        var JI;
+        this.parked = II, null === (JI = this.opened) || void 0 === JI || JI.setParked(II)
+      }
+      setStill(II) {
+        var JI;
+        this.still = II, null === (JI = this.opened) || void 0 === JI || JI.setStill(II)
+      }
+      setOrbit(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.setOrbit(II)
+      }
+      resetCamera() {
+        var II;
+        null === (II = this.opened) || void 0 === II || II.resetCamera()
+      }
+      setZoom(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.setZoom(II)
+      }
+      async untilDrawn(II) {
+        var JI;
+        await this.ready, await (null === (JI = this.opened) || void 0 === JI ? void 0 : JI.untilDrawn(II))
+      }
+      drawWaitState() {
+        var II, JI, iI;
+        return null === this.opened ? {
+          opened: "false"
+        } : null !== (II = null === (JI = (iI = this.opened).drawWaitState) || void 0 === JI ? void 0 : JI.call(iI)) && void 0 !== II ? II : {}
+      }
+      cantDraw() {
+        var II, JI, iI;
+        return null !== (II = null === (JI = this.opened) || void 0 === JI || null === (iI = JI.cantDraw) || void 0 === iI ? void 0 : iI.call(JI)) && void 0 !== II && II
+      }
+      resize() {
+        for (var II, JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
+        this.size = iI, null === (II = this.opened) || void 0 === II || II.resize(...iI)
+      }
+      close() {
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+      }
+    }
+    const uI = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(II) {
+        this.host = II
+      }
+      setDefaultHost(II) {
+        this.makeDefault = II
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(II) {
+        return new wI(this.current().openMob(II))
+      }
+      openPet(II) {
+        return new wI(this.current().openPet(II))
+      }
+      openMobLineup(II) {
+        return new wI(this.current().openMobLineup(II))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(II, JI) {
+        return new MI(this.current().openCharacter(II, JI))
+      }
+    };
+    (0, mI.e)((() => uI.client()))
+  },
+  39196: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => pI.c,
+      c: () => EI,
+      g: () => pI.f
+    });
+    var pI = iI(39205);
+    class rI {
+      constructor(II) {
+        this.load = II, this.loaded = null, this.loading = null
+      }
+      run(II) {
+        return null !== this.loaded ? II(this.loaded) : (this.loading ??= this.load().then((II => (this.loaded = II, II)), (II => {
+          throw this.loading = null, II
+        })), this.loading.then(II))
+      }
+    }
+    class mI {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rI((() => Promise.all([iI.e(137), iI.e(103), iI.e(104), iI.e(107), iI.e(106), iI.e(108), iI.e(105), iI.e(365), iI.e(340), iI.e(339), iI.e(110), iI.e(253), iI.e(135), iI.e(325), iI.e(259), iI.e(167), iI.e(364), iI.e(220), iI.e(109), iI.e(363), iI.e(127), iI.e(317)]).then((() => iI(45225))))), this.characterScene = new rI((() => Promise.all([iI.e(137), iI.e(103), iI.e(104), iI.e(107), iI.e(106), iI.e(108), iI.e(105), iI.e(211), iI.e(365), iI.e(340), iI.e(339), iI.e(110), iI.e(253), iI.e(292), iI.e(135), iI.e(325), iI.e(130), iI.e(259), iI.e(167), iI.e(364), iI.e(220), iI.e(109), iI.e(363), iI.e(127), iI.e(219)]).then((() => iI(46239)))))
+      }
+      openMob(II) {
+        return this.mobScene.run((JI => JI.openMobPreview(II)))
+      }
+      openPet(II) {
+        return this.mobScene.run((JI => JI.openPetPreview(II)))
+      }
+      openMobLineup(II) {
+        return this.mobScene.run((JI => JI.openMobLineupPreview(II)))
+      }
+      openCharacter(II, JI) {
+        return this.characterScene.run((iI => iI.openCharacterPreview(II, JI)))
+      }
+    }
+
+    function EI(II) {
+      return pI.f.openMobLineup(II)
+    }
+    pI.f.setDefaultHost((() => new mI))
+  },
+  69280: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      FrontlineMvpLineup: () => uI
+    });
+    var pI = iI(66),
+      rI = iI(1427),
+      mI = iI.n(rI),
+      EI = iI(39196),
+      gI = iI(42143),
+      wI = iI(42162),
+      MI = iI(1453);
+    const uI = (0, pI.memo)((function(II) {
+      let {
+        players: JI,
+        className: iI
+      } = II;
+      const rI = (0, pI.useRef)(null),
+        uI = (0, pI.useMemo)((() => JI.map((II => {
+          let {
+            cosmetics: JI,
+            size: iI,
+            heldGun: pI
+          } = II;
+          return {
+            cosmetics: JI,
+            size: iI,
+            fn: pI.name,
+            animation: pI.aimed ? gI.e : gI.f
+          }
+        }))), [JI]),
+        xI = function(II) {
+          const [JI, iI] = (0, pI.useState)([]);
+          return (0, pI.useEffect)((() => {
+            iI(II.map((() => !1)));
+            const JI = II.map(((II, JI) => {
+              let {
+                showAfterMs: pI
+              } = II;
+              return window.setTimeout((() => {
+                iI((II => II.map(((II, iI) => II || iI === JI))))
+              }), pI)
+            }));
+            return () => {
+              for (const II of JI) window.clearTimeout(II)
+            }
+          }), [II]), JI
+        }(JI),
+        kI = (0, pI.useMemo)((() => ({
+          figures: uI,
+          shown: xI
+        })), [uI, xI]);
+      return (0, wI.d)(rI, EI.c, kI), (0, MI.jsx)("div", {
+        className: mI()("MobPreview", iI),
+        ref: rI
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

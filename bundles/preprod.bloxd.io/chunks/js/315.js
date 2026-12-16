@@ -1,430 +1,470 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  44567: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => UD,
-      f: () => xD,
-      j: () => sD
+  44976: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => gI
     });
-    var kD = FD(41696);
+    var pI = iI(38372),
+      rI = iI(2704),
+      mI = iI(5231);
+    const EI = 1e3;
 
-    function sD(DD) {
-      const JD = new Map;
-      for (const kD of DD) {
-        var FD;
-        if (kD) JD.set(kD.currency, (null !== (FD = JD.get(kD.currency)) && void 0 !== FD ? FD : 0) + kD.amount)
+    function gI(II) {
+      let JI;
+      const iI = () => {
+          clearTimeout(JI);
+          const II = (0, mI.r)(),
+            iI = (0, pI.g)(II);
+          null !== iI && (JI = setTimeout(gI, Math.min(iI - II + EI, rI.c)))
+        },
+        gI = () => {
+          II(), iI()
+        },
+        wI = (0, mI.i)(gI);
+      return iI(), () => {
+        clearTimeout(JI), wI()
       }
-      return [...JD].map((DD => {
-        let [JD, FD] = DD;
+    }
+  },
+  44968: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => mI,
+      f: () => EI,
+      i: () => rI
+    });
+    var pI = iI(41661);
+
+    function rI(II) {
+      const JI = new Map;
+      for (const pI of II) {
+        var iI;
+        if (pI) JI.set(pI.currency, (null !== (iI = JI.get(pI.currency)) && void 0 !== iI ? iI : 0) + pI.amount)
+      }
+      return [...JI].map((II => {
+        let [JI, iI] = II;
         return {
-          currency: JD,
-          amount: FD
+          currency: JI,
+          amount: iI
         }
       }))
     }
 
-    function UD(DD) {
-      let JD = 0;
-      for (const FD of DD.achClaims) JD += FD.achXp;
+    function mI(II) {
+      let JI = 0;
+      for (const iI of II.achClaims) JI += iI.achXp;
       return {
-        keys: DD.achClaims.map((DD => {
+        keys: II.achClaims.map((II => {
           let {
-            achKey: JD
-          } = DD;
-          return JD
+            achKey: JI
+          } = II;
+          return JI
         })),
-        xp: JD,
-        rewards: sD(DD.achClaims.map((DD => {
+        xp: JI,
+        rewards: rI(II.achClaims.map((II => {
           let {
-            achReward: JD
-          } = DD;
-          return JD && {
-            currency: JD.achCurrency,
-            amount: JD.achAmount
+            achReward: JI
+          } = II;
+          return JI && {
+            currency: JI.achCurrency,
+            amount: JI.achAmount
           }
         }))),
-        newLevel: kD.c ? DD.achNewLevel : null
+        newLevel: pI.b ? II.achNewLevel : null
       }
     }
 
-    function xD(DD, JD) {
-      const FD = [DD.newLevel, JD.newLevel].filter((DD => null !== DD));
+    function EI(II, JI) {
+      const iI = [II.newLevel, JI.newLevel].filter((II => null !== II));
       return {
-        keys: [...DD.keys, ...JD.keys],
-        xp: DD.xp + JD.xp,
-        rewards: sD([...DD.rewards, ...JD.rewards]),
-        newLevel: 0 === FD.length ? null : Math.max(...FD)
+        keys: [...II.keys, ...JI.keys],
+        xp: II.xp + JI.xp,
+        rewards: rI([...II.rewards, ...JI.rewards]),
+        newLevel: 0 === iI.length ? null : Math.max(...iI)
       }
     }
   },
-  44573: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => yD
+  44983: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => LI
     });
-    var kD = FD(4316),
-      sD = FD(4323),
-      UD = FD(12639),
-      xD = FD(41676),
-      dD = FD(44582),
-      uD = FD(38950),
-      pD = FD(41696),
-      zD = FD(44594),
-      jD = FD(4307);
-    class tD {
-      constructor(DD, JD) {
-        let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dD.d)(JD, "all");
-        this.record = DD, this.Sj = JD, this.isScopeUnlockable = FD, this.releaseNow = kD
+    var pI = iI(4566),
+      rI = iI(4572),
+      mI = iI(38357),
+      EI = iI(42073),
+      gI = iI(44991),
+      wI = iI(39331),
+      MI = iI(38372),
+      uI = iI(41661),
+      xI = iI(45003),
+      kI = iI(4557);
+    class eI {
+      constructor(II, JI) {
+        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, gI.e)(JI, "all");
+        this.record = II, this.Zx = JI, this.isScopeUnlockable = iI, this.releaseNow = pI
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(DD) {
-        return Object.hasOwn(this.record.unlocks, DD)
+      isUnlocked(II) {
+        return Object.hasOwn(this.record.unlocks, II)
       }
-      isClaimed(DD) {
-        return Object.hasOwn(this.record.claims, DD)
+      isClaimed(II) {
+        return Object.hasOwn(this.record.claims, II)
       }
-      isClaimable(DD) {
-        return this.isUnlocked(DD) && !this.isClaimed(DD) && null !== this.Sj.getDefinition(DD) && this.release.isKeyShown(DD)
+      isUnclaimed(II) {
+        return this.isUnlocked(II) && !this.isClaimed(II) && null !== this.Zx.getDefinition(II) && this.release.isKeyShown(II)
       }
-      getClaimableKeys() {
-        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((JD => {
-          var FD;
-          return this.isClaimable(JD) && (null === DD || (null === (FD = (0, kD.j)(JD)) || void 0 === FD ? void 0 : FD.scope) === DD)
-        })).sort(((DD, JD) => this.record.unlocks[DD] - this.record.unlocks[JD]))
+      isClaimable(II, JI) {
+        return this.isUnclaimed(II) && this.Zx.givesClaimAt(II, JI)
       }
-      getCounter(DD, JD) {
-        var FD;
-        return DD === sD.W && sD.A.includes(JD) ? this.getDerivedCounters()[JD] : null !== (FD = this.record.counters[(0, kD.f)(DD, JD)]) && void 0 !== FD ? FD : 0
+      getUnclaimedKeys() {
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((JI => {
+          var iI;
+          return this.isUnclaimed(JI) && (null === II || (null === (iI = (0, pI.j)(JI)) || void 0 === iI ? void 0 : iI.scope) === II)
+        })).sort(((II, JI) => this.record.unlocks[II] - this.record.unlocks[JI]))
+      }
+      getClaimableKeys(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        return this.getUnclaimedKeys(JI).filter((JI => this.Zx.givesClaimAt(JI, II)))
+      }
+      getCounter(II, JI) {
+        var iI;
+        return II === rI.mb && rI.C.includes(JI) ? this.getDerivedCounters()[JI] : null !== (iI = this.record.counters[(0, pI.e)(II, JI)]) && void 0 !== iI ? iI : 0
       }
       getDerivedCounters() {
         const {
-          shown: DD
+          shown: II
         } = this.release;
-        let JD = 0;
-        for (const kD in this.record.unlocks) !kD.startsWith(`${sD.W}/`) && DD.getDefinition(kD) && JD++;
-        const FD = DD.sets.filter((JD => JD !== DD.globalSet && this.isSetMastered(JD))).length;
+        let JI = 0;
+        for (const pI in this.record.unlocks) !pI.startsWith(`${rI.mb}/`) && II.getDefinition(pI) && JI++;
+        const iI = II.sets.filter((JI => JI !== II.globalSet && this.isSetMastered(JI))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: JD,
+          achievements_unlocked: JI,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: FD
+          games_mastered: iI
         }
       }
       getShownDerivedCounters() {
-        const DD = this.getDerivedCounters(),
-          JD = {};
-        for (const FD of sD.A) {
-          const UD = (0, kD.f)(sD.W, FD);
-          this.release.isCounterShown(UD) && (JD[UD] = DD[FD])
+        const II = this.getDerivedCounters(),
+          JI = {};
+        for (const iI of rI.C) {
+          const mI = (0, pI.e)(rI.mb, iI);
+          this.release.isCounterShown(mI) && (JI[mI] = II[iI])
         }
-        return JD
+        return JI
       }
       getAchievementXp() {
-        let DD = 0;
-        for (const JD in this.record.claims) {
-          const FD = this.Sj.getDefinition(JD);
-          FD && this.isUnlocked(JD) && (DD += (0, sD.Q)(FD))
+        let II = 0;
+        for (const JI in this.record.claims) {
+          const iI = this.Zx.getDefinition(JI);
+          iI && this.isUnlocked(JI) && (II += (0, rI.ib)(iI))
         }
-        return DD
+        return II
       }
       getPlayXp() {
-        var DD;
-        return Math.floor(null !== (DD = this.record.counters[kD.b]) && void 0 !== DD ? DD : 0) * uD.e
+        var II;
+        return Math.floor(null !== (II = this.record.counters[pI.c]) && void 0 !== II ? II : 0) * wI.d
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, pD.j)(this.getXp())
+        return (0, uI.g)(this.getXp())
       }
-      isSetMastered(DD) {
-        const JD = (0, sD.S)(DD);
-        return (0, sD.S)(DD, Number.POSITIVE_INFINITY).length > 0 && JD.length > 0 && JD.every((JD => this.isUnlocked((0, kD.f)(DD.scope, JD))))
+      isSetMastered(II) {
+        const JI = (0, rI.lb)(II);
+        return (0, rI.lb)(II, Number.POSITIVE_INFINITY).length > 0 && JI.length > 0 && JI.every((JI => this.isUnlocked((0, pI.e)(II.scope, JI))))
       }
-      applyIncrement(DD, JD, FD, kD) {
-        const sD = this.addToSum(DD, JD, FD);
-        return sD ? this.unlockReachedTargets(sD, JD, kD) : []
+      applyIncrement(II, JI, iI, pI) {
+        const rI = this.addToSum(II, JI, iI);
+        return rI ? this.unlockReachedTargets(rI, JI, pI) : []
       }
-      unlockCounterTargets(DD, JD, FD) {
-        const kD = this.getStoredCounterSet(DD, JD, "sum");
-        return kD ? this.unlockReachedTargets(kD, JD, FD) : []
+      unlockCounterTargets(II, JI, iI) {
+        const pI = this.getStoredCounterSet(II, JI, "sum");
+        return pI ? this.unlockReachedTargets(pI, JI, iI) : []
       }
-      applyMax(DD, JD, FD, kD) {
-        return this.raiseCounter(this.getStoredCounterSet(DD, JD, "max"), DD, JD, FD, kD)
+      applyMax(II, JI, iI, pI) {
+        return this.raiseCounter(this.getStoredCounterSet(II, JI, "max"), II, JI, iI, pI)
       }
-      seedCounter(DD, JD, FD, kD) {
-        var sD;
-        return this.raiseCounter(null !== (sD = this.getStoredCounterSet(DD, JD, "sum")) && void 0 !== sD ? sD : this.getStoredCounterSet(DD, JD, "max"), DD, JD, FD, kD)
+      seedCounter(II, JI, iI, pI) {
+        var rI;
+        return this.raiseCounter(null !== (rI = this.getStoredCounterSet(II, JI, "sum")) && void 0 !== rI ? rI : this.getStoredCounterSet(II, JI, "max"), II, JI, iI, pI)
       }
-      raiseCounter(DD, JD, FD, sD, UD) {
-        var xD;
-        if (!DD || !(Number.isSafeInteger(sD) && sD >= 0)) return console.warn(`Ignored achievement counter ${JD}/${FD} raised to ${sD}`), [];
-        const dD = (0, kD.f)(JD, FD);
-        return sD <= (null !== (xD = this.record.counters[dD]) && void 0 !== xD ? xD : 0) ? [] : (this.record.counters[dD] = sD, this.unlockReachedTargets(DD, FD, UD))
+      raiseCounter(II, JI, iI, rI, mI) {
+        var EI;
+        if (!II || !(Number.isSafeInteger(rI) && rI >= 0)) return console.warn(`Ignored achievement counter ${JI}/${iI} raised to ${rI}`), [];
+        const gI = (0, pI.e)(JI, iI);
+        return rI <= (null !== (EI = this.record.counters[gI]) && void 0 !== EI ? EI : 0) ? [] : (this.record.counters[gI] = rI, this.unlockReachedTargets(II, iI, mI))
       }
-      unlock(DD, JD, FD) {
-        return this.unlockWithoutMeta(DD, JD, FD) ? [(0, kD.f)(DD, JD), ...this.evaluateDerivedUnlocks(FD)] : []
+      unlock(II, JI, iI) {
+        return this.unlockWithoutMeta(II, JI, iI) ? [(0, pI.e)(II, JI), ...this.evaluateDerivedUnlocks(iI)] : []
       }
-      unlockWithoutMeta(DD, JD, FD) {
-        const UD = (0, kD.f)(DD, JD),
-          xD = this.Sj.getDefinition(UD);
-        return !xD || xD.progress || (0, sD.Z)(xD, 1e3 * FD) ? (console.warn(`Ignored direct unlock of achievement ${UD}`), !1) : !(this.isUnlocked(UD) || !this.isScopeUnlockable(DD)) && (this.record.unlocks[UD] = FD, !0)
+      unlockWithoutMeta(II, JI, iI) {
+        const mI = (0, pI.e)(II, JI),
+          EI = this.Zx.getDefinition(mI);
+        return !EI || EI.progress || (0, rI.nb)(EI, 1e3 * iI) ? (console.warn(`Ignored direct unlock of achievement ${mI}`), !1) : !(this.isUnlocked(mI) || !this.isScopeUnlockable(II)) && (this.record.unlocks[mI] = iI, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: DD
-        } = this.record, JD = jD.g.filter((JD => this.isUnlocked(JD) && !DD.includes(JD)));
-        return this.record.announcedOutOfGame = (0, xD.o)([...DD, ...JD]), JD
+          announcedOutOfGame: II
+        } = this.record, JI = kI.d.filter((JI => this.isUnlocked(JI) && !II.includes(JI)));
+        return this.record.announcedOutOfGame = (0, EI.k)([...II, ...JI]), JI
       }
-      markModePlayed(DD, JD) {
-        const FD = this.Sj.getModeKey(DD);
-        return !this.record.modesPlayed.includes(FD) && this.record.modesPlayed.length < xD.d && this.record.modesPlayed.push(FD), this.evaluateDerivedUnlocks(JD)
+      markModePlayed(II, JI) {
+        const iI = this.Zx.getModeKey(II);
+        return !this.record.modesPlayed.includes(iI) && this.record.modesPlayed.length < EI.c && this.record.modesPlayed.push(iI), this.evaluateDerivedUnlocks(JI)
       }
-      evaluateDerivedUnlocks(DD) {
-        const JD = this.release.shown.globalSet,
-          FD = [];
-        let kD;
+      evaluateDerivedUnlocks(II) {
+        const JI = this.release.shown.globalSet,
+          iI = [];
+        let pI;
         do {
-          kD = FD.length;
-          const UD = this.getDerivedCounters();
-          for (const kD of sD.A) Object.hasOwn(JD.counters, kD) && FD.push(...this.unlockTargetsAt(JD, kD, UD[kD], DD))
-        } while (FD.length > kD);
-        return FD
+          pI = iI.length;
+          const mI = this.getDerivedCounters();
+          for (const pI of rI.C) Object.hasOwn(JI.counters, pI) && iI.push(...this.unlockTargetsAt(JI, pI, mI[pI], II))
+        } while (iI.length > pI);
+        return iI
       }
-      getUnlockSteps(DD) {
-        return DD.map((DD => {
-          const JD = this.Sj.getDefinition(DD);
+      getUnlockSteps(II) {
+        return II.map((II => {
+          const JI = this.Zx.getDefinition(II);
           return {
-            key: DD,
-            unlockedAt: this.record.unlocks[DD],
-            xp: JD ? (0, sD.Q)(JD) : 0
+            key: II,
+            unlockedAt: this.record.unlocks[II],
+            xp: JI ? (0, rI.ib)(JI) : 0
           }
         }))
       }
-      claimWithoutMeta(DD, JD) {
-        const FD = (0, kD.j)(DD);
-        return !!(FD && this.isClaimable(DD) && this.isScopeUnlockable(FD.scope)) && (this.record.claims[DD] = JD, !0)
+      claimWithoutMeta(II, JI) {
+        const iI = (0, pI.j)(II);
+        return !!(iI && this.isClaimable(II, 1e3 * JI) && this.isScopeUnlockable(iI.scope)) && (this.record.claims[II] = JI, !0)
       }
-      getClaimSteps(DD) {
-        const JD = DD.map((DD => {
-          const JD = this.Sj.getDefinition(DD);
-          return JD ? (0, sD.Q)(JD) : 0
-        }));
-        let FD = this.getXp();
-        for (const sD of JD) FD -= sD;
-        let kD = (0, pD.j)(FD).level;
-        return DD.map(((DD, sD) => {
-          FD += JD[sD];
-          const UD = (0, pD.j)(FD).level,
-            xD = {
-              key: DD,
-              xp: JD[sD],
-              newLevel: UD > kD ? UD : null
+      getClaimSteps(II) {
+        const JI = II.map((II => this.Zx.getDefinition(II))),
+          iI = JI.map((II => II ? (0, rI.ib)(II) : 0));
+        let pI = this.getXp();
+        for (const rI of iI) pI -= rI;
+        let mI = (0, uI.g)(pI).level;
+        return II.map(((II, rI) => {
+          var EI;
+          pI += iI[rI];
+          const gI = (0, uI.g)(pI).level,
+            wI = JI[rI],
+            xI = {
+              key: II,
+              xp: wI ? (0, MI.c)(wI, 1e3 * (null !== (EI = this.record.claims[II]) && void 0 !== EI ? EI : 0)) : 0,
+              newLevel: gI > mI ? gI : null
             };
-          return kD = UD, xD
+          return mI = gI, xI
         }))
       }
-      setShowcase(DD) {
-        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const FD = DD.length <= xD.h && new Set(DD).size === DD.length && DD.every((DD => this.isUnlocked(DD) && null !== this.Sj.getDefinition(DD) && this.release.isKeyShown(DD)));
-        return FD && (this.record.showcase = [...DD], this.record.showcaseChosenAt = Math.max(JD, this.record.showcaseChosenAt + 1)), FD
+      setShowcase(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const iI = II.length <= EI.e && new Set(II).size === II.length && II.every((II => this.isUnlocked(II) && null !== this.Zx.getDefinition(II) && this.release.isKeyShown(II)));
+        return iI && (this.record.showcase = [...II], this.record.showcaseChosenAt = Math.max(JI, this.record.showcaseChosenAt + 1)), iI
       }
-      unlockStoredTargets(DD, JD) {
-        const FD = this.Sj.getAchievementSet(DD);
-        return FD ? Object.keys(FD.counters).flatMap((DD => "derived" === (0, sD.E)(FD, DD) ? [] : this.unlockReachedTargets(FD, DD, JD))) : []
+      unlockStoredTargets(II, JI) {
+        const iI = this.Zx.getAchievementSet(II);
+        return iI ? Object.keys(iI.counters).flatMap((II => "derived" === (0, rI.J)(iI, II) ? [] : this.unlockReachedTargets(iI, II, JI))) : []
       }
-      getStoredCounterSet(DD, JD, FD) {
-        const kD = this.Sj.getAchievementSet(DD);
-        return kD && Object.hasOwn(kD.counters, JD) && (0, sD.E)(kD, JD) === FD ? kD : null
+      getStoredCounterSet(II, JI, iI) {
+        const pI = this.Zx.getAchievementSet(II);
+        return pI && Object.hasOwn(pI.counters, JI) && (0, rI.J)(pI, JI) === iI ? pI : null
       }
-      addToSum(DD, JD, FD) {
-        var sD;
-        const UD = this.getStoredCounterSet(DD, JD, "sum");
-        if (!UD || !(Number.isSafeInteger(FD) && FD > 0)) return console.warn(`Ignored achievement increment of ${DD}/${JD} by ${FD}`), null;
-        const xD = (0, kD.f)(DD, JD);
-        return this.record.counters[xD] = (null !== (sD = this.record.counters[xD]) && void 0 !== sD ? sD : 0) + FD, UD
+      addToSum(II, JI, iI) {
+        var rI;
+        const mI = this.getStoredCounterSet(II, JI, "sum");
+        if (!mI || !(Number.isSafeInteger(iI) && iI > 0)) return console.warn(`Ignored achievement increment of ${II}/${JI} by ${iI}`), null;
+        const EI = (0, pI.e)(II, JI);
+        return this.record.counters[EI] = (null !== (rI = this.record.counters[EI]) && void 0 !== rI ? rI : 0) + iI, mI
       }
-      unlockReachedTargets(DD, JD, FD) {
-        const sD = this.unlockTargetsAt(DD, JD, this.record.counters[(0, kD.f)(DD.scope, JD)], FD);
-        return sD.length > 0 ? [...sD, ...this.evaluateDerivedUnlocks(FD)] : []
+      unlockReachedTargets(II, JI, iI) {
+        const rI = this.unlockTargetsAt(II, JI, this.record.counters[(0, pI.e)(II.scope, JI)], iI);
+        return rI.length > 0 ? [...rI, ...this.evaluateDerivedUnlocks(iI)] : []
       }
-      unlockTargetsAt(DD, JD, FD, UD) {
-        const xD = [];
-        if (!this.isScopeUnlockable(DD.scope)) return xD;
-        for (const dD of (0, sD.J)(DD, JD)) {
-          const JD = (0, kD.f)(DD.scope, dD),
-            uD = DD.achievements[dD];
-          !(0, sD.Z)(uD, 1e3 * UD) && !this.isUnlocked(JD) && FD >= uD.progress.target && (this.record.unlocks[JD] = UD, this.record.showcase = (0, zD.b)(this.Sj, JD, this.record.showcase), xD.push(JD))
+      unlockTargetsAt(II, JI, iI, mI) {
+        const EI = [];
+        if (!this.isScopeUnlockable(II.scope)) return EI;
+        for (const gI of (0, rI.S)(II, JI)) {
+          const JI = (0, pI.e)(II.scope, gI),
+            wI = II.achievements[gI];
+          !(0, rI.nb)(wI, 1e3 * mI) && !this.isUnlocked(JI) && iI >= wI.progress.target && (this.record.unlocks[JI] = mI, this.record.showcase = (0, xI.e)(this.Zx, JI, this.record.showcase), EI.push(JI))
         }
-        return xD
+        return EI
       }
     }
-    const eD = (0, kD.f)(sD.W, "modes_played");
+    var PI = iI(5231);
+    const DI = (0, pI.e)(rI.mb, "modes_played");
 
-    function yD(DD) {
-      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UD.f;
-      const FD = {
-          ...(0, xD.i)(),
+    function LI(II) {
+      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mI.d,
+        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, PI.r)();
+      const pI = {
+          ...(0, EI.f)(),
           unlocks: {
-            ...DD.unlocks
+            ...II.unlocks
           },
           claims: {
-            ...DD.claims
+            ...II.claims
           },
           counters: {
-            ...DD.counters
+            ...II.counters
           }
         },
-        kD = (0, dD.d)(JD, DD.releasedScopes),
-        sD = new tD(FD, JD, void 0, kD),
-        uD = {
-          ...DD.counters
+        rI = (0, gI.e)(JI, II.releasedScopes),
+        wI = new eI(pI, JI, void 0, rI),
+        MI = {
+          ...II.counters
         };
-      for (const [UD, xD] of Object.entries(sD.getShownDerivedCounters())) UD !== eD && (uD[UD] = xD);
-      const pD = sD.getClaimableKeys();
+      for (const [mI, EI] of Object.entries(wI.getShownDerivedCounters())) mI !== DI && (MI[mI] = EI);
+      const uI = wI.getClaimableKeys(iI);
       return {
-        hasRecord: DD.hasRecord,
-        releasedScopes: DD.releasedScopes,
-        shown: kD.shown,
-        scopes: [...DD.scopes],
-        rewardScopes: [...DD.rewardScopes],
-        unlocks: DD.unlocks,
-        claims: DD.claims,
-        counters: uD,
-        xp: sD.getXp(),
-        level: sD.getLevel(),
-        unclaimed: pD,
-        claimable: pD.filter((FD => JD.isClaimableIn(FD, DD.rewardScopes))),
-        showcase: kD.shown.getKnownKeys(DD.showcase),
-        creatorGames: DD.creatorGames,
-        creatorSet: DD.creatorSet,
-        companions: DD.companions,
-        ...!0 === DD.hidden && {
+        hasRecord: II.hasRecord,
+        releasedScopes: II.releasedScopes,
+        shown: rI.shown,
+        scopes: [...II.scopes],
+        rewardScopes: [...II.rewardScopes],
+        unlocks: II.unlocks,
+        claims: II.claims,
+        counters: MI,
+        xp: wI.getXp(),
+        level: wI.getLevel(),
+        unclaimed: uI,
+        claimable: uI.filter((iI => JI.isClaimableIn(iI, II.rewardScopes))),
+        showcase: rI.shown.getKnownKeys(II.showcase),
+        creatorGames: II.creatorGames,
+        creatorSet: II.creatorSet,
+        companions: II.companions,
+        ...!0 === II.hidden && {
           hidden: !0
         }
       }
     }
   },
-  44559: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      AchievementClientState: () => GD,
-      achievementClientState: () => SD
+  44965: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      AchievementClientState: () => HI,
+      achievementClientState: () => ZI
     });
-    var kD = FD(132),
-      sD = FD(22),
-      UD = FD(12639),
-      xD = FD(42271),
-      dD = FD(41676),
-      uD = FD(4316),
-      pD = FD(44594),
-      zD = FD(44587),
-      jD = FD(44567),
-      tD = FD(44573),
-      eD = FD(2711),
-      yD = FD(1725),
-      hD = FD(1739);
-    class rD {
+    var pI = iI(139),
+      rI = iI(19),
+      mI = iI(38357),
+      EI = iI(42620),
+      gI = iI(42073),
+      wI = iI(4566),
+      MI = iI(45003),
+      uI = iI(44995),
+      xI = iI(44968),
+      kI = iI(44976),
+      eI = iI(44983),
+      PI = iI(2679),
+      DI = iI(1829),
+      LI = iI(1841);
+    class XI {
       constructor() {
         this.listeners = new Set, this.held = []
       }
-      subscribe(DD) {
-        return this.listeners.add(DD), this.held.length > 0 && queueMicrotask((() => {
-          const DD = this.held;
+      subscribe(II) {
+        return this.listeners.add(II), this.held.length > 0 && queueMicrotask((() => {
+          const II = this.held;
           this.held = [];
-          for (const JD of DD) this.tell(JD)
+          for (const JI of II) this.tell(JI)
         })), () => {
-          this.listeners.delete(DD)
+          this.listeners.delete(II)
         }
       }
-      emit(DD) {
-        0 === this.listeners.size ? this.held.push(DD) : this.tell(DD)
+      emit(II) {
+        0 === this.listeners.size ? this.held.push(II) : this.tell(II)
       }
       dropHeld() {
         this.held = []
       }
-      tell(DD) {
-        for (const JD of this.listeners) JD(DD)
+      tell(II) {
+        for (const JI of this.listeners) JI(II)
       }
     }
-    class GD {
-      constructor(DD) {
-        let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UD.f;
-        this.sender = DD, this.Sj = JD, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new rD, this.backfills = new rD, this.claimed = new rD, this.announced = new Set, this.snapshot = this.buildSnapshot(BD())
+    class HI {
+      constructor(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mI.d;
+        this.sender = II, this.Zx = JI, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new XI, this.backfills = new XI, this.claimed = new XI, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(qI())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(DD) {
-        return this.listeners.add(DD), () => {
-          this.listeners.delete(DD)
+      subscribe(II) {
+        return this.listeners.add(II), this.stopWatchingClaimXp ??= (0, kI.b)((() => {
+          this.snapshot = this.buildSnapshot(this.snapshot), this.notify()
+        })), () => {
+          var JI;
+          (this.listeners.delete(II), 0 === this.listeners.size) && (null === (JI = this.stopWatchingClaimXp) || void 0 === JI || JI.call(this), this.stopWatchingClaimXp = null)
         }
       }
-      onUnlock(DD) {
-        return this.unlocks.subscribe(DD)
+      onUnlock(II) {
+        return this.unlocks.subscribe(II)
       }
-      onBackfill(DD) {
-        return this.backfills.subscribe(DD)
+      onBackfill(II) {
+        return this.backfills.subscribe(II)
       }
-      onClaimed(DD) {
-        return this.claimed.subscribe(DD)
+      onClaimed(II) {
+        return this.claimed.subscribe(II)
       }
-      setRequestSender(DD) {
-        const JD = this.sender;
-        return this.sender = DD, JD
+      setRequestSender(II) {
+        const JI = this.sender;
+        return this.sender = II, JI
       }
-      applyServerMessage(DD) {
-        const JD = (0, xD.h)(DD);
-        JD && this.apply(JD)
+      applyServerMessage(II) {
+        const JI = (0, EI.k)(II);
+        JI && this.apply(JI)
       }
-      setShowcase(DD) {
-        return DD.length <= dD.h && new Set(DD).size === DD.length && DD.every((DD => Object.hasOwn(this.snapshot.unlocks, DD) && null !== this.snapshot.shown.getDefinition(DD))) && this.sendShown({
+      setShowcase(II) {
+        return II.length <= gI.e && new Set(II).size === II.length && II.every((II => Object.hasOwn(this.snapshot.unlocks, II) && null !== this.snapshot.shown.getDefinition(II))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...DD]
+          achKeys: [...II]
         }, {
           ...this.snapshot,
-          showcase: [...DD]
+          showcase: [...II]
         })
       }
-      claim(DD) {
-        const JD = [...new Set(DD)].filter((DD => this.snapshot.claimable.includes(DD)));
-        let FD = !1;
-        for (let kD = 0; kD < JD.length; kD += xD.b) {
-          const DD = JD.slice(kD, kD + xD.b);
+      claim(II) {
+        const JI = [...new Set(II)].filter((II => this.snapshot.claimable.includes(II)));
+        let iI = !1;
+        for (let pI = 0; pI < JI.length; pI += EI.c) {
+          const II = JI.slice(pI, pI + EI.c);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: DD
-            }, this.withClaimed(DD))) break;
-          FD = !0
+              achKeys: II
+            }, this.withClaimed(II))) break;
+          iI = !0
         }
-        return FD
+        return iI
       }
-      claimAll(DD) {
-        const JD = this.snapshot.claimable.filter((JD => {
-          var FD;
-          return null === DD || (null === (FD = (0, uD.j)(JD)) || void 0 === FD ? void 0 : FD.scope) === DD
+      claimAll(II) {
+        const JI = this.snapshot.claimable.filter((JI => {
+          var iI;
+          return null === II || (null === (iI = (0, wI.j)(JI)) || void 0 === iI ? void 0 : iI.scope) === II
         }));
-        return JD.length > 0 && this.sendShown({
+        return JI.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: DD
-        }, this.withClaimed(JD))
+          achScope: II
+        }, this.withClaimed(JI))
       }
-      sendShown(DD, JD) {
-        const FD = this.snapshot;
-        return this.snapshot = JD, this.notify(), !!this.sender.send(DD) || (this.snapshot === JD && (this.snapshot = FD, this.notify()), !1)
+      sendShown(II, JI) {
+        const iI = this.snapshot;
+        return this.snapshot = JI, this.notify(), !!this.sender.send(II) || (this.snapshot === JI && (this.snapshot = iI, this.notify()), !1)
       }
-      apply(DD) {
-        switch (DD.achKind) {
+      apply(II) {
+        switch (II.achKind) {
           case "snapshot":
-            return void this.applySnapshot(DD);
+            return void this.applySnapshot(II);
           case "unlock":
-            return void this.applyUnlock(DD);
+            return void this.applyUnlock(II);
           case "claimed": {
-            const JD = (0, jD.e)(DD);
-            return this.markClaimed(JD.keys), this.claimed.emit(JD), void sD.h.zj("achievementsClaimed")
+            const JI = (0, xI.c)(II);
+            return this.markClaimed(JI.keys), this.claimed.emit(JI), void rI.p.Mx("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -432,185 +472,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...DD.achCounters
+                ...II.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const JD of DD.achKeys) this.announced.add(JD);
+            for (const JI of II.achKeys) this.announced.add(JI);
             return void this.backfills.emit({
-              scope: DD.achScope,
-              keys: DD.achKeys
+              scope: II.achScope,
+              keys: II.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(DD.achShown)
+            return void this.applyShown(II.achShown)
         }
       }
-      applyShown(DD) {
-        const JD = !DD;
-        if (JD !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), JD)
-            for (const DD of [this.unlocks, this.backfills, this.claimed]) DD.dropHeld();
+      applyShown(II) {
+        const JI = !II;
+        if (JI !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), JI)
+            for (const II of [this.unlocks, this.backfills, this.claimed]) II.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...BD(),
-            ...JD ? {
+            ...qI(),
+            ...JI ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(DD) {
-        var JD;
-        const FD = DD.achCreatorSet;
-        for (const kD of this.announced) Object.hasOwn(DD.achUnlocks, kD) || this.announced.delete(kD);
+      applySnapshot(II) {
+        var JI;
+        const iI = II.achCreatorSet;
+        for (const pI of this.announced) Object.hasOwn(II.achUnlocks, pI) || this.announced.delete(pI);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (JD = DD.achReleasedScopes) && void 0 !== JD ? JD : [],
-          scopes: DD.achScopes,
-          rewardScopes: DD.achRewardScopes,
-          unlocks: LD(DD.achUnlocks),
-          claims: LD(DD.achClaims),
-          counters: LD(DD.achCounters),
-          companions: LD(DD.achCompanions),
-          showcase: DD.achShowcase,
-          creatorGames: DD.achCreatorGames.map((DD => {
+          releasedScopes: null !== (JI = II.achReleasedScopes) && void 0 !== JI ? JI : [],
+          scopes: II.achScopes,
+          rewardScopes: II.achRewardScopes,
+          unlocks: hI(II.achUnlocks),
+          claims: hI(II.achClaims),
+          counters: hI(II.achCounters),
+          companions: hI(II.achCompanions),
+          showcase: II.achShowcase,
+          creatorGames: II.achCreatorGames.map((II => {
             let {
-              achScope: JD,
-              achGameName: FD,
-              achPlayedAt: kD
-            } = DD;
+              achScope: JI,
+              achGameName: iI,
+              achPlayedAt: pI
+            } = II;
             return {
-              scope: JD,
-              name: FD,
-              playedAt: kD
+              scope: JI,
+              name: iI,
+              playedAt: pI
             }
           })),
-          creatorSet: FD && {
+          creatorSet: iI && {
             game: {
-              scope: FD.achScope,
-              name: FD.achGameName
+              scope: iI.achScope,
+              name: iI.achGameName
             },
-            achievements: FD.achAchievements.map((DD => {
+            achievements: iI.achAchievements.map((II => {
               let {
-                achId: JD,
-                achTitle: FD,
-                achDescription: kD,
-                achTarget: sD
-              } = DD;
+                achId: JI,
+                achTitle: iI,
+                achDescription: pI,
+                achTarget: rI
+              } = II;
               return {
-                id: JD,
-                title: FD,
-                description: kD,
-                ...null === sD ? {} : {
-                  target: sD
+                id: JI,
+                title: iI,
+                description: pI,
+                ...null === rI ? {} : {
+                  target: rI
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(DD) {
+      applyUnlock(II) {
         const {
-          achKey: JD
-        } = DD;
-        if (this.announced.has(JD)) return;
-        this.announced.add(JD);
-        const FD = {
+          achKey: JI
+        } = II;
+        if (this.announced.has(JI)) return;
+        this.announced.add(JI);
+        const iI = {
             ...this.snapshot.unlocks,
-            [JD]: DD.achUnlockedAt
+            [JI]: II.achUnlockedAt
           },
-          kD = (0, pD.b)(this.Sj, JD, this.snapshot.showcase),
-          sD = this.withCreatorGameFirst(JD, DD.achUnlockedAt),
-          UD = DD.achWith,
-          xD = null === UD ? this.snapshot.companions : {
+          pI = (0, MI.e)(this.Zx, JI, this.snapshot.showcase),
+          rI = this.withCreatorGameFirst(JI, II.achUnlockedAt),
+          mI = II.achWith,
+          EI = null === mI ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [JD]: UD
+            [JI]: mI
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: FD,
-          showcase: kD,
-          creatorGames: sD,
-          companions: xD
+          unlocks: iI,
+          showcase: pI,
+          creatorGames: rI,
+          companions: EI
         }), this.notify(), this.unlocks.emit({
-          key: JD,
-          unlockedAt: DD.achUnlockedAt,
-          companion: UD
+          key: JI,
+          unlockedAt: II.achUnlockedAt,
+          companion: mI
         })
       }
-      markClaimed(DD) {
-        const JD = this.withClaimed(DD);
-        JD !== this.snapshot && (this.snapshot = JD, this.notify())
+      markClaimed(II) {
+        const JI = this.withClaimed(II);
+        JI !== this.snapshot && (this.snapshot = JI, this.notify())
       }
-      withClaimed(DD) {
-        const JD = DD.filter((DD => !Object.hasOwn(this.snapshot.claims, DD)));
-        if (0 === JD.length) return this.snapshot;
-        const FD = Math.floor(Date.now() / 1e3),
-          kD = LD(this.snapshot.claims);
-        for (const sD of JD) kD[sD] = FD;
+      withClaimed(II) {
+        const JI = II.filter((II => !Object.hasOwn(this.snapshot.claims, II)));
+        if (0 === JI.length) return this.snapshot;
+        const iI = Math.floor(Date.now() / 1e3),
+          pI = hI(this.snapshot.claims);
+        for (const rI of JI) pI[rI] = iI;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: kD
+          claims: pI
         })
       }
-      withCreatorGameFirst(DD, JD) {
-        var FD;
+      withCreatorGameFirst(II, JI) {
+        var iI;
         const {
-          creatorGames: kD,
-          creatorSet: sD
-        } = this.snapshot, UD = null === (FD = (0, uD.j)(DD)) || void 0 === FD ? void 0 : FD.scope;
-        if (!sD || UD !== sD.game.scope) return kD;
-        const xD = kD.filter((DD => DD.scope !== UD));
+          creatorGames: pI,
+          creatorSet: rI
+        } = this.snapshot, mI = null === (iI = (0, wI.j)(II)) || void 0 === iI ? void 0 : iI.scope;
+        if (!rI || mI !== rI.game.scope) return pI;
+        const EI = pI.filter((II => II.scope !== mI));
         return [{
-          scope: UD,
-          name: sD.game.name,
-          playedAt: JD
-        }, ...xD].slice(0, dD.m)
+          scope: mI,
+          name: rI.game.name,
+          playedAt: JI
+        }, ...EI].slice(0, gI.h)
       }
-      buildSnapshot(DD) {
-        return (0, tD.c)(DD, this.Sj)
+      buildSnapshot(II) {
+        return (0, eI.b)(II, this.Zx)
       }
       notify() {
-        for (const DD of this.listeners) DD()
+        for (const II of this.listeners) II()
       }
     }
 
-    function BD() {
+    function qI() {
       return {
         hasRecord: !1,
-        releasedScopes: zD.e.releasedSets,
+        releasedScopes: uI.c.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, kD.e)(),
-        claims: (0, kD.e)(),
-        counters: (0, kD.e)(),
+        unlocks: (0, pI.j)(),
+        claims: (0, pI.j)(),
+        counters: (0, pI.j)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, kD.e)()
+        companions: (0, pI.j)()
       }
     }
 
-    function LD(DD) {
-      const JD = (0, kD.e)();
-      for (const FD in DD) JD[FD] = DD[FD];
-      return JD
+    function hI(II) {
+      const JI = (0, pI.j)();
+      for (const iI in II) JI[iI] = II[iI];
+      return JI
     }
-    const SD = new GD(new class {
+    const ZI = new HI(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, hD.e.subscribe("connectedGameChanged", (() => {
-          (0, yD.d)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, LI.b.subscribe("connectedGameChanged", (() => {
+          (0, DI.c)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(DD) {
-        if (null === (0, yD.d)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, yD.d)().websocketUrl), this.queued.push(DD);
+      send(II) {
+        if (null === (0, DI.c)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, DI.c)().websocketUrl), this.queued.push(II);
         try {
           this.flush()
-        } catch (JD) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", JD), !1
+        } catch (JI) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", JI), !1
         }
         return !0
       }
@@ -618,96 +658,97 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const DD = Date.now();
-        for (; this.sentAtMs.length > 0 && DD - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const II = Date.now();
+        for (; this.sentAtMs.length > 0 && II - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const JD = this.queued.shift();
-          eD.gameBridge.send("achievementRequest", JD), this.sentAtMs.push(DD)
+          const JI = this.queued.shift();
+          PI.gameBridge.send("achievementRequest", JI), this.sentAtMs.push(II)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (DD) {
-            this.dropQueued(), console.warn("Dropped achievement requests", DD)
+          } catch (II) {
+            this.dropQueued(), console.warn("Dropped achievement requests", II)
           }
-        }), this.sentAtMs[0] + 1e4 - DD))
+        }), this.sentAtMs[0] + 1e4 - II))
       }
     })
   },
-  44587: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => zD,
-      h: () => uD,
-      k: () => pD
+  44995: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => uI,
+      g: () => wI,
+      k: () => MI
     });
-    var kD = FD(12642),
-      sD = FD(4325),
-      UD = FD(4316),
-      xD = FD(4323);
+    var pI = iI(38364),
+      rI = iI(4581),
+      mI = iI(4566),
+      EI = iI(4572);
 
-    function dD(DD) {
-      return (0, sD.e)() || kD.i.includes(DD)
+    function gI(II) {
+      return (0, rI.d)() || pI.j.includes(II)
     }
 
-    function uD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, sD.e)() || (0, kD.e)(DD, JD, FD)
+    function wI(II, JI) {
+      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, rI.d)() || (0, pI.h)(II, JI, iI)
     }
 
-    function pD(DD, JD) {
-      return JD === xD.W || (0, UD.g)(JD) || ("all" === DD || DD.includes(JD)) && dD(JD)
+    function MI(II, JI) {
+      return JI === EI.mb || (0, mI.i)(JI) || ("all" === II || II.includes(JI)) && gI(JI)
     }
-    const zD = {
+    const uI = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, sD.e)() ? "all" : [],
+      releasedSets: (0, rI.d)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(zD)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(uI)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  41696: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => sD,
-      f: () => yD,
-      j: () => jD
+  41661: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => rI,
+      c: () => DI,
+      d: () => PI,
+      g: () => xI
     });
-    var kD = FD(38950);
-    const sD = !1,
-      UD = 12e3,
-      xD = 101,
-      dD = kD.e,
-      uD = (() => {
-        const DD = (UD / 1e3) ** (1 / (xD - 2)),
-          JD = 1e3 / dD,
-          FD = [0, 0];
-        for (let kD = 2; kD <= xD; kD++) FD.push(FD[kD - 1] + Math.round(JD * DD ** (kD - 2)) * dD);
-        return FD
+    var pI = iI(39331);
+    const rI = !1,
+      mI = 12e3,
+      EI = 101,
+      gI = pI.d,
+      wI = (() => {
+        const II = (mI / 1e3) ** (1 / (EI - 2)),
+          JI = 1e3 / gI,
+          iI = [0, 0];
+        for (let pI = 2; pI <= EI; pI++) iI.push(iI[pI - 1] + Math.round(JI * II ** (pI - 2)) * gI);
+        return iI
       })();
 
-    function pD(DD) {
-      return DD < xD ? uD[DD + 1] - uD[DD] : UD
+    function MI(II) {
+      return II < EI ? wI[II + 1] - wI[II] : mI
     }
 
-    function zD(DD) {
-      return DD <= xD ? uD[Math.max(DD, 1)] : uD[xD] + (DD - xD) * UD
+    function uI(II) {
+      return II <= EI ? wI[Math.max(II, 1)] : wI[EI] + (II - EI) * mI
     }
 
-    function jD(DD) {
-      let JD;
-      if (DD >= uD[xD]) JD = xD + Math.floor((DD - uD[xD]) / UD);
+    function xI(II) {
+      let JI;
+      if (II >= wI[EI]) JI = EI + Math.floor((II - wI[EI]) / mI);
       else
-        for (JD = 1; uD[JD + 1] <= DD;) JD++;
+        for (JI = 1; wI[JI + 1] <= II;) JI++;
       return {
-        level: JD,
-        xpIntoLevel: DD - zD(JD),
-        xpForNextLevel: pD(JD)
+        level: JI,
+        xpIntoLevel: II - uI(JI),
+        xpForNextLevel: MI(JI)
       }
     }
-    const tD = [
+    const kI = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -717,7 +758,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      eD = {
+      eI = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -728,181 +769,182 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function yD(DD) {
-      return eD[function(DD) {
-        var JD;
-        return (null !== (JD = tD.findLast((JD => {
-          let [, FD] = JD;
-          return DD >= FD
-        }))) && void 0 !== JD ? JD : tD[0])[0]
-      }(DD)]
+    function PI(II) {
+      return eI[function(II) {
+        var JI;
+        return (null !== (JI = kI.findLast((JI => {
+          let [, iI] = JI;
+          return II >= iI
+        }))) && void 0 !== JI ? JI : kI[0])[0]
+      }(II)]
     }
+    const DI = "trophy"
   },
-  41676: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => uD,
-      h: () => dD,
-      i: () => tD,
-      m: () => pD,
-      o: () => eD
+  42073: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => wI,
+      e: () => gI,
+      f: () => kI,
+      h: () => MI,
+      k: () => eI
     });
-    var kD = FD(132),
-      sD = FD(4316),
-      UD = FD(4323),
-      xD = FD(4307);
-    const dD = 3,
-      uD = 64,
-      pD = 20,
-      zD = 64,
-      jD = 1;
+    var pI = iI(139),
+      rI = iI(4566),
+      mI = iI(4572),
+      EI = iI(4557);
+    const gI = 3,
+      wI = 64,
+      MI = 20,
+      uI = 64,
+      xI = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function tD() {
+    function kI() {
       return {
-        unlocks: (0, kD.e)(),
-        claims: (0, kD.e)(),
-        counters: (0, kD.e)(),
+        unlocks: (0, pI.j)(),
+        claims: (0, pI.j)(),
+        counters: (0, pI.j)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, kD.e)(),
-        companions: (0, kD.e)(),
+        seeds: (0, pI.j)(),
+        companions: (0, pI.j)(),
         announcedOutOfGame: [],
-        schema: jD,
-        unknownFields: (0, kD.e)()
+        schema: xI,
+        unknownFields: (0, pI.j)()
       }
     }
 
-    function eD(DD) {
-      const JD = new Set(DD.filter((DD => {
-          var JD;
-          return "string" === typeof DD && (null === (JD = (0, sD.j)(DD)) || void 0 === JD ? void 0 : JD.scope) === UD.W
+    function eI(II) {
+      const JI = new Set(II.filter((II => {
+          var JI;
+          return "string" === typeof II && (null === (JI = (0, rI.j)(II)) || void 0 === JI ? void 0 : JI.scope) === mI.mb
         }))),
-        FD = xD.g.filter((DD => JD.has(DD)));
-      return [...new Set([...FD, ...JD])].slice(0, zD)
+        iI = EI.d.filter((II => JI.has(II)));
+      return [...new Set([...iI, ...JI])].slice(0, uI)
     }
   },
-  44582: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => hD
+  44991: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => DI
     });
-    var kD = FD(132),
-      sD = FD(44587),
-      UD = FD(4316),
-      xD = FD(12639),
-      dD = FD(4323);
+    var pI = iI(139),
+      rI = iI(44995),
+      mI = iI(4566),
+      EI = iI(38357),
+      gI = iI(4572);
 
-    function uD(DD) {
-      return (0, dD.S)(DD, Number.POSITIVE_INFINITY)
+    function wI(II) {
+      return (0, gI.lb)(II, Number.POSITIVE_INFINITY)
     }
 
-    function pD(DD) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uD(DD)).reduce(((JD, FD) => JD + (0, dD.Q)(DD.achievements[FD])), 0)
+    function MI(II) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wI(II)).reduce(((JI, iI) => JI + (0, gI.ib)(II.achievements[iI])), 0)
     }
 
-    function zD(DD, JD, FD) {
-      return uD(DD).filter((kD => {
-        const sD = DD.achievements[kD].progress;
-        return (null === sD || void 0 === sD ? void 0 : sD.counter) === JD && sD.target > FD
+    function uI(II, JI, iI) {
+      return wI(II).filter((pI => {
+        const rI = II.achievements[pI].progress;
+        return (null === rI || void 0 === rI ? void 0 : rI.counter) === JI && rI.target > iI
       }))
     }
 
-    function jD(DD) {
-      const JD = JD => (0, sD.h)(DD.scope, JD),
-        FD = JD => (0, sD.h)(DD.scope, JD, "counter");
-      return Object.keys(DD.achievements).every(JD) && Object.keys(DD.counters).every(FD) ? DD : {
-        ...DD,
-        achievements: (0, kD.h)(DD.achievements, JD),
-        counters: (0, kD.h)(DD.counters, FD)
+    function xI(II) {
+      const JI = JI => (0, rI.g)(II.scope, JI),
+        iI = JI => (0, rI.g)(II.scope, JI, "counter");
+      return Object.keys(II.achievements).every(JI) && Object.keys(II.counters).every(iI) ? II : {
+        ...II,
+        achievements: (0, pI.n)(II.achievements, JI),
+        counters: (0, pI.n)(II.counters, iI)
       }
     }
-    class tD {
-      constructor(DD, JD) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = DD => (0, UD.g)(DD) || null !== this.shown.getAchievementSet(DD), this.isKeyShown = DD => {
-          var JD;
-          const FD = null === (JD = (0, UD.j)(DD)) || void 0 === JD ? void 0 : JD.scope;
-          return void 0 !== FD && ((0, UD.g)(FD) || null !== this.shown.getDefinition(DD))
-        }, this.isCounterShown = DD => {
-          const JD = (0, UD.j)(DD);
-          if (!JD) return !1;
-          if ((0, UD.g)(JD.scope)) return !0;
-          const FD = this.shown.getAchievementSet(JD.scope);
-          return null !== FD && Object.hasOwn(FD.counters, JD.name)
+    class kI {
+      constructor(II, JI) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = II => (0, mI.i)(II) || null !== this.shown.getAchievementSet(II), this.isKeyShown = II => {
+          var JI;
+          const iI = null === (JI = (0, mI.j)(II)) || void 0 === JI ? void 0 : JI.scope;
+          return void 0 !== iI && ((0, mI.i)(iI) || null !== this.shown.getDefinition(II))
+        }, this.isCounterShown = II => {
+          const JI = (0, mI.j)(II);
+          if (!JI) return !1;
+          if ((0, mI.i)(JI.scope)) return !0;
+          const iI = this.shown.getAchievementSet(JI.scope);
+          return null !== iI && Object.hasOwn(iI.counters, JI.name)
         };
-        const FD = DD.sets.filter((FD => FD !== DD.globalSet && (0, sD.k)(JD, FD.scope))).map(jD),
-          kD = function(DD, JD) {
-            const FD = JD.reduce(((DD, JD) => DD + uD(JD).length), 0),
-              kD = JD.filter((DD => uD(DD).length > 0)).length,
-              sD = [...zD(DD, "achievements_unlocked", FD), ...zD(DD, "games_mastered", kD)],
-              UD = uD(DD).flatMap((JD => {
-                const FD = DD.achievements[JD].progress;
-                return "achievement_xp" === (null === FD || void 0 === FD ? void 0 : FD.counter) ? [{
-                  id: JD,
-                  target: FD.target
+        const iI = II.sets.filter((iI => iI !== II.globalSet && (0, rI.k)(JI, iI.scope))).map(xI),
+          pI = function(II, JI) {
+            const iI = JI.reduce(((II, JI) => II + wI(JI).length), 0),
+              pI = JI.filter((II => wI(II).length > 0)).length,
+              rI = [...uI(II, "achievements_unlocked", iI), ...uI(II, "games_mastered", pI)],
+              mI = wI(II).flatMap((JI => {
+                const iI = II.achievements[JI].progress;
+                return "achievement_xp" === (null === iI || void 0 === iI ? void 0 : iI.counter) ? [{
+                  id: JI,
+                  target: iI.target
                 }] : []
-              })).sort(((DD, JD) => DD.target - JD.target)),
-              xD = uD(DD).filter((DD => !sD.includes(DD) && !UD.some((JD => JD.id === DD))));
-            let jD = pD(DD, xD) + JD.reduce(((DD, JD) => DD + pD(JD)), 0),
-              tD = 0;
-            for (; tD < UD.length && UD[tD].target <= jD;) jD += (0, dD.Q)(DD.achievements[UD[tD].id]), tD++;
-            if (sD.push(...UD.slice(tD).map((DD => DD.id))), 0 === sD.length) return DD;
-            const eD = {
-              ...DD.achievements
+              })).sort(((II, JI) => II.target - JI.target)),
+              EI = wI(II).filter((II => !rI.includes(II) && !mI.some((JI => JI.id === II))));
+            let xI = MI(II, EI) + JI.reduce(((II, JI) => II + MI(JI)), 0),
+              kI = 0;
+            for (; kI < mI.length && mI[kI].target <= xI;) xI += (0, gI.ib)(II.achievements[mI[kI].id]), kI++;
+            if (rI.push(...mI.slice(kI).map((II => II.id))), 0 === rI.length) return II;
+            const eI = {
+              ...II.achievements
             };
-            for (const dD of sD) delete eD[dD];
+            for (const gI of rI) delete eI[gI];
             return {
-              ...DD,
-              achievements: eD
+              ...II,
+              achievements: eI
             }
-          }(jD(DD.globalSet), FD),
-          tD = [kD, ...FD],
-          eD = tD.length === DD.sets.length && tD.every((JD => DD.sets.includes(JD)));
-        this.shown = eD ? DD : new xD.b(tD), this.scopes = tD.map((DD => {
+          }(xI(II.globalSet), iI),
+          kI = [pI, ...iI],
+          eI = kI.length === II.sets.length && kI.every((JI => II.sets.includes(JI)));
+        this.shown = eI ? II : new EI.c(kI), this.scopes = kI.map((II => {
           let {
-            scope: JD
-          } = DD;
-          return JD
+            scope: JI
+          } = II;
+          return JI
         }))
       }
     }
-    const eD = new WeakMap,
-      yD = 16;
+    const eI = new WeakMap,
+      PI = 16;
 
-    function hD(DD, JD) {
-      const FD = "all" === JD ? "*" : [...JD].sort().join(",");
-      let kD = eD.get(DD);
-      kD || (kD = new Map, eD.set(DD, kD));
-      let sD = kD.get(FD);
-      return sD || (kD.size >= yD && kD.clear(), sD = new tD(DD, JD), kD.set(FD, sD)), sD
+    function DI(II, JI) {
+      const iI = "all" === JI ? "*" : [...JI].sort().join(",");
+      let pI = eI.get(II);
+      pI || (pI = new Map, eI.set(II, pI));
+      let rI = pI.get(iI);
+      return rI || (pI.size >= PI && pI.clear(), rI = new kI(II, JI), pI.set(iI, rI)), rI
     }
   },
-  44594: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => dD
+  45003: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => gI
     });
-    var kD = FD(4316),
-      sD = FD(4323);
+    var pI = iI(4566),
+      rI = iI(4572);
 
-    function UD(DD, JD) {
-      var FD, UD;
-      const xD = (0, kD.j)(JD),
-        dD = xD && DD.getAchievementSet(xD.scope),
-        uD = null === (FD = DD.getDefinition(JD)) || void 0 === FD || null === (UD = FD.progress) || void 0 === UD ? void 0 : UD.counter;
-      return dD && void 0 !== uD ? (0, sD.O)(dD, uD).map((DD => (0, kD.f)(dD.scope, DD))) : []
+    function mI(II, JI) {
+      var iI, mI;
+      const EI = (0, pI.j)(JI),
+        gI = EI && II.getAchievementSet(EI.scope),
+        wI = null === (iI = II.getDefinition(JI)) || void 0 === iI || null === (mI = iI.progress) || void 0 === mI ? void 0 : mI.counter;
+      return gI && void 0 !== wI ? (0, rI.bb)(gI, wI).map((II => (0, pI.e)(gI.scope, II))) : []
     }
 
-    function xD(DD, JD, FD) {
-      const kD = DD.indexOf(JD);
-      return kD >= 0 && kD < DD.indexOf(FD) ? FD : JD
+    function EI(II, JI, iI) {
+      const pI = II.indexOf(JI);
+      return pI >= 0 && pI < II.indexOf(iI) ? iI : JI
     }
 
-    function dD(DD, JD, FD) {
-      const kD = UD(DD, JD),
-        sD = FD.map((DD => xD(kD, DD, JD)));
-      return [...new Set(sD)]
+    function gI(II, JI, iI) {
+      const pI = mI(II, JI),
+        rI = iI.map((II => EI(pI, II, JI)));
+      return [...new Set(rI)]
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1301,105 +1301,6 @@
   opacity: .4
 }
 
-.SeasonPassTierNode {
-  --tier-node-size: 2.75rem;
-  --tier-node-font-size: 1.25rem;
-  --tier-node-fill: #171d33;
-  align-items: center;
-  background-color: var(--tier-node-fill);
-  border: 2px solid #101010;
-  box-sizing: border-box;
-  color: #d2d2d2;
-  display: flex;
-  font-size: var(--tier-node-font-size);
-  font-weight: 900;
-  height: var(--tier-node-size);
-  justify-content: center;
-  position: relative;
-  width: var(--tier-node-size)
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall {
-  --tier-node-size: 1.6rem;
-  --tier-node-font-size: 0.7rem;
-  --tier-node-fill: #222c4d
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeReached {
-  background-color: #ffb914;
-  color: #171d33
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeLarge {
-  border: 1px solid #101010
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached {
-  box-shadow: inset 0 .2rem 0 #ffce5b, inset 0 -.25rem 0 #b3820e;
-  color: #fff;
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached .svg-inline--fa,
-.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached .svg-inline--fa path:only-of-type,
-.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeEarning {
-  border: 3px solid #ffb914;
-  color: #fff
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning {
-  background-color: transparent;
-  border: none;
-  color: #171d33;
-  font-size: 1.05rem;
-  height: 3.5rem;
-  width: 3.5rem
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRing {
-  height: 100%;
-  inset: 0;
-  position: absolute;
-  width: 100%
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingEdge {
-  fill: #101010
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingFill,
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingTrack {
-  fill: none;
-  stroke-width: 7
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingTrack {
-  stroke: var(--tier-node-fill)
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingFill {
-  stroke: #ffb914
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingCore {
-  fill: #ffb914
-}
-
-.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeNumber {
-  position: relative
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -1499,109 +1400,101 @@
   }
 }
 
-.MatchReplayCard {
+.SeasonPassTierNode {
+  --tier-node-size: 2.75rem;
+  --tier-node-font-size: 1.25rem;
+  --tier-node-fill: #171d33;
   align-items: center;
-  color: #fff;
-  display: flex;
-  gap: .75rem;
-  padding: .4rem .6rem .4rem 1rem;
-  pointer-events: auto
-}
-
-.MatchReplayCard .MatchReplayCardText {
-  display: flex;
-  flex-direction: column;
-  min-width: 0
-}
-
-.MatchReplayCard .MatchReplayCardText .MatchReplayCardTitle {
-  color: #ffce5b;
-  font-size: 1.5rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MatchReplayCard .MatchReplayCardText .MatchReplayCardPlay {
-  color: #d2d2d2;
-  font-size: 1.3rem
-}
-
-.MatchReplayCard .MatchReplayCardClose {
-  margin: -.4rem -.6rem -.4rem 0
-}
-
-.MatchReplayCard .MatchReplayCardWatch {
-  flex-shrink: 0;
-  font-size: 1.7rem
-}
-
-@media(pointer:coarse) {
-  .MatchReplayCard .MatchReplayCardWatch {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MatchReplayCard .MatchReplayCardWatch .ButtonBody {
-  padding: .5rem 1.2rem
-}
-
-.MatchReplayCard .MatchReplayCardWatch .MatchReplayCardKey {
-  font-size: 1rem;
-  margin-right: .5rem
-}
-
-.MatchReplayCardStandalone {
-  left: 50%;
-  max-width: min(100% - 2rem, 50%);
-  pointer-events: none;
-  position: absolute;
-  top: max(18%, var(--below-hud, 0px));
-  transform: translateX(-50%);
-  z-index: 8
-}
-
-.MatchReplayCardStandalone[data-hidden-under-hud] {
-  visibility: hidden
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MatchReplayCardStandalone {
-    left: 1rem;
-    max-width: none;
-    right: 1rem;
-    top: max(27%, var(--below-hud, 0px));
-    transform: none
-  }
-
-  .MatchReplayCardStandalone .MatchReplayCard {
-    flex-wrap: wrap;
-    gap: .5rem .75rem;
-    padding: .6rem .8rem
-  }
-
-  .MatchReplayCardStandalone .MatchReplayCardText {
-    flex-basis: 100%
-  }
-
-  .MatchReplayCardStandalone .MatchReplayCardWatch {
-    flex-grow: 1
-  }
-}
-
-.MatchReplayMenuRow {
-  background-color: #1d2540;
+  background-color: var(--tier-node-fill);
+  border: 2px solid #101010;
   box-sizing: border-box;
+  color: #d2d2d2;
   display: flex;
-  flex-shrink: 0;
+  font-size: var(--tier-node-font-size);
+  font-weight: 900;
+  height: var(--tier-node-size);
   justify-content: center;
-  padding: .5rem 1rem 2rem;
+  position: relative;
+  width: var(--tier-node-size)
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall {
+  --tier-node-size: 1.6rem;
+  --tier-node-font-size: 0.7rem;
+  --tier-node-fill: #222c4d
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeReached {
+  background-color: #ffb914;
+  color: #171d33
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge {
+  border: 1px solid #101010
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached {
+  box-shadow: inset 0 .2rem 0 #ffce5b, inset 0 -.25rem 0 #b3820e;
+  color: #fff;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached .svg-inline--fa,
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached .svg-inline--fa path:only-of-type,
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeEarning {
+  border: 3px solid #ffb914;
+  color: #fff
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning {
+  background-color: transparent;
+  border: none;
+  color: #171d33;
+  font-size: 1.05rem;
+  height: 3.5rem;
+  width: 3.5rem
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRing {
+  height: 100%;
+  inset: 0;
+  position: absolute;
   width: 100%
 }
 
-.MatchReplayMenuRow .MatchReplayCard {
-  box-sizing: border-box;
-  max-width: 100%
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingEdge {
+  fill: #101010
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingFill,
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingTrack {
+  fill: none;
+  stroke-width: 7
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingTrack {
+  stroke: var(--tier-node-fill)
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingFill {
+  stroke: #ffb914
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingCore {
+  fill: #ffb914
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeNumber {
+  position: relative
 }

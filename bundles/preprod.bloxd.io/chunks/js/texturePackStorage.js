@@ -1,72 +1,72 @@
-export const id = 80;
-export const ids = [80];
+export const id = 82;
+export const ids = [82];
 export const modules = {
-  39083: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      announceStoredTexturePack: () => sD.c,
-      takeOneShotTexturePack: () => kD.g
+  39491: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      announceStoredTexturePack: () => rI.b,
+      takeOneShotTexturePack: () => pI.j
     });
-    var kD = FD(39086),
-      sD = FD(39089)
+    var pI = iI(39496),
+      rI = iI(39503)
   },
-  39089: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => sD,
-      d: () => UD
+  39503: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => rI,
+      e: () => mI
     });
-    var kD = FD(6005);
+    var pI = iI(6305);
 
-    function sD() {
+    function rI() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const DD = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const II = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const JD = new BroadcastChannel(kD.g);
-        JD.postMessage({
-          stored: DD
-        }), JD.close()
+        const JI = new BroadcastChannel(pI.l);
+        JI.postMessage({
+          stored: II
+        }), JI.close()
       } catch {
         return null
       }
-      return DD
+      return II
     }
 
-    function UD(DD) {
-      const JD = "object" === typeof DD && null !== DD ? DD.stored : null;
-      return "string" === typeof JD ? JD : null
+    function mI(II) {
+      const JI = "object" === typeof II && null !== II ? II.stored : null;
+      return "string" === typeof JI ? JI : null
     }
   },
-  39086: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => xD,
-      c: () => sD,
-      g: () => UD
+  39496: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => EI,
+      g: () => rI,
+      j: () => mI
     });
-    var kD = FD(6005);
-    async function sD(DD, JD, FD) {
-      let sD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const UD = xD(await DD.getItem(kD.c, JD));
-      if (null === UD || sD()) return null;
-      const dD = await DD.getItem(kD.f, JD);
-      return sD() ? null : (await async function(DD) {
-        await Promise.all([DD.removeItem(kD.c), DD.removeItem(kD.f)])
-      }(DD).catch(FD), {
-        pack: UD,
-        source: "string" === typeof dD ? dD : null
+    var pI = iI(6305);
+    async function rI(II, JI, iI) {
+      let rI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const mI = EI(await II.getItem(pI.f, JI));
+      if (null === mI || rI()) return null;
+      const gI = await II.getItem(pI.j, JI);
+      return rI() ? null : (await async function(II) {
+        await Promise.all([II.removeItem(pI.f), II.removeItem(pI.j)])
+      }(II).catch(iI), {
+        pack: mI,
+        source: "string" === typeof gI ? gI : null
       })
     }
 
-    function UD(DD) {
-      return (0, kD.n)() ? Promise.resolve(null) : sD(DD, !1, (DD => {
-        console.error("Error removing temporary texture pack: ", DD)
-      }), kD.n)
+    function mI(II) {
+      return (0, pI.r)() ? Promise.resolve(null) : rI(II, !1, (II => {
+        console.error("Error removing temporary texture pack: ", II)
+      }), pI.r)
     }
 
-    function xD(DD) {
-      if ("object" !== typeof DD || null === DD) return null;
-      const JD = DD.metaData;
-      return "object" !== typeof JD || null === JD || "string" !== typeof JD.id ? null : DD
+    function EI(II) {
+      if ("object" !== typeof II || null === II) return null;
+      const JI = II.metaData;
+      return "object" !== typeof JI || null === JI || "string" !== typeof JI.id ? null : II
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

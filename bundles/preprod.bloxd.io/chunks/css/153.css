@@ -71,6 +71,29 @@
   }
 }
 
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile {
+  padding: .8rem .8rem .6rem
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile {
+  aspect-ratio: 1.6;
+  background: none;
+  height: auto
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile img {
+  filter: drop-shadow(0 .2rem .4rem rgba(23, 29, 51, .6));
+  height: 100%;
+  width: 100%
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
+  bottom: auto;
+  right: -.3rem;
+  top: -.3rem;
+  transform: rotate(6deg)
+}
+
 .LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardConsent {
   width: 100%
 }
@@ -169,18 +192,9 @@
   grid-template-columns: repeat(auto-fit, minmax(min(30rem, 100%), 1fr))
 }
 
-.LegalPage .GiftCardPageBody .GiftCardPageFaq {
-  margin: .8rem 0 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageFaq dt {
-  font-weight: 800
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageFaq dd {
+.LegalPage .GiftCardPageBody .GiftCardPageMissingCode {
   color: #f6f6f6;
-  font-weight: 500;
-  margin: .2rem 0 1.2rem
+  margin: .8rem 0 0
 }
 
 .LegalPage .GiftCardPageBody .GiftCardPageScam {
@@ -354,13 +368,240 @@
   }
 }
 
-.LegalPage .GiftCardRedeemPage .GiftCardRedeemPanel {
-  align-self: center;
-  box-sizing: border-box;
-  max-width: calc(100vw - 2rem);
-  max-width: 100%;
-  padding: 1.5rem;
-  width: 30rem
+.StoreSectionDivider {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-size: inherit;
+  gap: 1rem;
+  margin: .6rem 0 0
+}
+
+.StoreSectionDivider:after,
+.StoreSectionDivider:before {
+  background: linear-gradient(90deg, transparent, rgba(255, 185, 20, .65));
+  content: "";
+  flex: 1 1;
+  height: .2rem
+}
+
+.StoreSectionDivider:after {
+  background: linear-gradient(90deg, rgba(255, 185, 20, .65), transparent)
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: 1.8rem;
+  font-weight: 900;
+  gap: .8rem;
+  letter-spacing: .08em;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
+  text-transform: uppercase
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle .svg-inline--fa,
+.StoreSectionDivider .StoreSectionDividerTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle .svg-inline--fa path:only-of-type,
+.StoreSectionDivider .StoreSectionDividerTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle:after,
+.StoreSectionDivider .StoreSectionDividerTitle:before {
+  background-color: #ffb914;
+  content: "";
+  height: .6rem;
+  transform: rotate(45deg);
+  width: .6rem
+}
+
+.StoreCompact .StoreSectionDivider {
+  margin-top: .2rem
+}
+
+.StoreCompact .StoreSectionDivider .StoreSectionDividerTitle {
+  font-size: 1.4rem
+}
+
+.BloxdForm .SectionTitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  padding-bottom: .5rem;
+  text-align: left
+}
+
+.BloxdForm .SectionBody {
+  --boxEdgeColour: #2e3a66;
+  align-items: center;
+  border-width: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding: .5rem;
+  position: relative
+}
+
+.BloxdForm .SectionBody.SectionBodyHasWarning {
+  --boxEdgeColour: #ffb914;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay {
+  align-items: center;
+  background-color: transparent;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transition: background-color .2s;
+  z-index: 2
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayLoading,
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess {
+  background-color: rgba(0, 0, 0, .75);
+  pointer-events: all
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlaySuccess .svg-inline--fa {
+  color: #ffb914;
+  font-size: 3rem
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError {
+  background-color: rgba(0, 0, 0, .75);
+  pointer-events: all
+}
+
+.BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError .svg-inline--fa {
+  color: #f39898;
+  font-size: 3rem
+}
+
+.BloxdForm .SectionBodyWarning {
+  background-color: #ffb914;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  color: #000;
+  font-size: 1rem;
+  padding: .5rem 0 .5rem .5rem;
+  text-shadow: none
+}
+
+.LabeledInput {
+  align-items: stretch;
+  display: flex;
+  min-height: 3rem;
+  transition: filter .2s
+}
+
+.LabeledInput.DisabledLabelInput {
+  filter: brightness(.6);
+  pointer-events: none
+}
+
+.LabeledInput.DisabledLabelInput .rc-checkbox-disabled {
+  filter: none
+}
+
+.LabeledInput .LabeledInputTooltip {
+  font-size: 1.2rem;
+  max-width: 25rem
+}
+
+.LabeledInput .Label {
+  align-items: center;
+  border-bottom-right-radius: 0;
+  border-right: none;
+  border-top-right-radius: 0;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .4rem;
+  justify-content: center;
+  padding: .2rem .5rem
+}
+
+.LabeledInput .Label.ClickableLabel {
+  cursor: pointer;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .LabeledInput .Label.ClickableLabel:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.LabeledInput .TextInput,
+.LabeledInput input[type=number] {
+  background-color: #2e3a66;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  font-size: 1.2rem;
+  padding: .5rem;
+  text-align: left
+}
+
+.LabeledInput input[type=number] {
+  width: 7rem
+}
+
+.LabeledInput .BloxdDropdownControl {
+  align-items: center;
+  background-color: #2e3a66;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  display: flex;
+  font-size: 1.2rem;
+  height: 100%;
+  padding: 0 2rem 0 .5rem;
+  text-align: left
+}
+
+.LabeledInput .Dropdown-option {
+  font-size: 1.2rem;
+  text-align: left
+}
+
+.LabeledInput .OtherInput {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem
+}
+
+.SwitchContainer {
+  align-items: center;
+  cursor: pointer;
+  display: inline-flex
+}
+
+.SwitchContainer.SwitchContainerDisabled {
+  cursor: default;
+  pointer-events: none
 }
 
 @keyframes rainbowShimmer {
@@ -462,108 +703,35 @@
   }
 }
 
-.GiftCardRedeemStep {
-  --columnGap: 1.25rem;
-  text-wrap: balance;
-  align-items: stretch;
+.CopyTextRow {
+  align-items: center;
   display: flex;
-  flex-direction: column;
-  gap: var(--columnGap);
-  position: relative;
-  text-align: center
+  flex-direction: row;
+  max-width: 100%
 }
 
-.GiftCardRedeemStep .GiftCardRedeemText {
-  font-size: 1.25rem;
-  overflow-wrap: anywhere
+.CopyTextRow .CopyTextRowText {
+  background-color: #394980;
+  border-color: #1a2139 #6578ba #6578ba #1a2139;
+  border-style: solid;
+  border-width: .2rem;
+  font-size: 1rem;
+  margin-right: 1.5rem;
+  overflow-x: auto;
+  padding: .5rem;
+  -webkit-user-select: all;
+  user-select: all;
+  white-space: nowrap
 }
 
-.GiftCardRedeemStep .GiftCardRedeemInput {
-  font-size: 1.5rem;
-  padding: .5rem
+.CopyTextRow .CopyTextRowButton {
+  flex-shrink: 0
 }
 
 @media(pointer:coarse) {
-  .GiftCardRedeemStep .GiftCardRedeemInput {
+  .CopyTextRow .CopyTextRowButton {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
-  }
-}
-
-.GiftCardRedeemStep .GiftCardRedeemInput {
-  letter-spacing: .08em;
-  text-align: center;
-  text-transform: uppercase
-}
-
-.GiftCardRedeemStep .GiftCardRedeemCode {
-  color: #f6f6f6;
-  font-size: 1.4rem;
-  letter-spacing: .08em
-}
-
-.GiftCardRedeemStep .GiftCardRedeemError {
-  color: #f39898;
-  font-size: 1.2rem
-}
-
-.GiftCardRedeemStep .GiftCardRedeemWait {
-  color: #ffd572;
-  font-size: 1.2rem
-}
-
-.GiftCardRedeemStep .GiftCardRedeemPrimary {
-  align-self: center;
-  font-size: 1.4rem;
-  min-width: 9rem
-}
-
-@media(pointer:coarse) {
-
-  .GiftCardRedeemStep .GiftCardRedeemPrimary,
-  .GiftCardRedeemStep .TextLinkButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.GiftCardRedeemStep .GiftCardRedeemLinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem 1.5rem;
-  justify-content: center
-}
-
-.GiftCardRedeemStep .LogoLoader {
-  align-self: center
-}
-
-.GiftCardRedeemStep.GiftCardRedeemDone .GiftCardRedeemAdded {
-  align-items: center;
-  display: flex;
-  font-size: 2.8rem;
-  gap: .3rem;
-  justify-content: center
-}
-
-.GiftCardRedeemStep.GiftCardRedeemDone .GiftCardRedeemBalance {
-  align-items: center;
-  color: #f6f6f6;
-  display: flex;
-  font-size: 1.3rem;
-  gap: .5rem;
-  justify-content: center
-}
-
-.GiftCardRedeemPopup {
-  max-width: calc(100vw - 2rem);
-  width: 30rem
-}
-
-@media(pointer:coarse) {
-  .GiftCardRedeemPopup .GiftCardRedeemStep>.PopupHeader+* {
-    margin-top: 12px
   }
 }

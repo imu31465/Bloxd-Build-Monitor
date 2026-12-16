@@ -1,988 +1,1091 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  44098: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => xD,
-      e: () => UD
+  66641: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      loadGlbAsset: () => CJ,
+      loadGlbTree: () => nJ
     });
-    var kD = FD(3047),
-      sD = FD(734);
+    var pI = iI(43657),
+      rI = iI(870),
+      mI = iI(1576);
 
-    function UD(DD, JD) {
-      return null !== DD.gameSource && (0, kD.o)(JD, DD.gameSource)
+    function EI(II) {
+      return (0, rI.isThroughDiscordProxy)() ? `https://${mI.b.discordDomain}/${II.href}` : II.href
     }
+    const gI = {
+      scriptUrl: EI(new iI.U(iI(66649))),
+      wasmBinaryUrl: EI(new iI.U(iI(66656)))
+    };
+    var wI = iI(3461),
+      MI = iI(41562),
+      uI = iI.n(MI);
 
-    function xD(DD, JD) {
-      if (null === DD.gameSource || "" === DD.gameSource || null === JD) return !0;
-      const FD = (0, sD.n)(JD) ? (0, sD.y)(JD) : null;
-      return null !== FD && UD(DD, FD)
+    function xI() {
+      return uI()('(()=>{class II extends Error{}function JI(JI,iI){const pI=JI._malloc(iI);if(0===pI)throw new II(`Draco: the decoder\'s heap refused ${iI} bytes`);return pI}function iI(iI,pI,rI,mI){let EI=null,gI=null,wI=null;try{EI=new iI.Decoder,gI=new iI.DecoderBuffer,gI.Init(pI,pI.byteLength);let MI=0;const uI=EI.GetEncodedGeometryType(gI);if(uI===iI.TRIANGULAR_MESH){const JI=new iI.Mesh;wI=JI;const pI=EI.DecodeBufferToMesh(gI,JI);if(!pI.ok()||0===JI.ptr)throw new II(pI.error_msg());MI=3*JI.num_faces()}else{if(uI!==iI.POINT_CLOUD)throw new II(`Draco: Cannot decode invalid geometry type ${uI}`);{const JI=new iI.PointCloud;wI=JI;const pI=EI.DecodeBufferToPointCloud(gI,JI);if(!pI.ok()||!JI.ptr)throw new II(pI.error_msg())}}const xI=wI.num_points();if(xI!==mI.vertices||MI!==mI.indices)throw new II(`Draco: decoded ${xI} vertices and ${MI} indices, the accessors declare ${mI.vertices} and ${mI.indices}`);const kI=function(II){return{[II.DT_FLOAT32]:Float32Array,[II.DT_INT8]:Int8Array,[II.DT_INT16]:Int16Array,[II.DT_INT32]:Int32Array,[II.DT_UINT8]:Uint8Array,[II.DT_UINT16]:Uint16Array,[II.DT_UINT32]:Uint32Array}}(iI),eI=[];for(const JI of Object.keys(rI)){const iI=rI[JI],pI=mI.components[JI],gI=EI.GetAttributeByUniqueId(wI,iI);if(!gI||0===gI.ptr)throw new II(`Draco: no attribute with id ${iI} (${JI})`);const MI=gI.data_type();if(!kI[MI])throw new II(`Draco: Cannot decode invalid data type ${MI}`);if(gI.num_components()!==pI)throw new II(`Draco: ${JI} decodes to ${gI.num_components()} components, its accessor declares ${pI}`);eI.push([JI,gI,kI[MI]])}let PI=null;if(uI===iI.TRIANGULAR_MESH){const II=4*MI,pI=JI(iI,II);try{EI.GetTrianglesUInt32Array(wI,II,pI),PI=new Uint32Array(MI),PI.set(new Uint32Array(iI.HEAPF32.buffer,pI,MI))}finally{iI._free(pI)}}const DI=[];for(const[II,pI,rI]of eI){const mI=pI.num_components(),gI=xI*mI,MI=gI*rI.BYTES_PER_ELEMENT,uI=JI(iI,MI);try{EI.GetAttributeDataArrayForAllPoints(wI,pI,pI.data_type(),MI,uI),DI.push({kind:II,data:new rI(iI.HEAPF32.buffer,uI,gI).slice(),size:mI,byteOffset:pI.byte_offset(),byteStride:pI.byte_stride(),normalized:pI.normalized()})}finally{iI._free(uI)}}return{indices:PI,attributes:DI,totalVertices:xI}}finally{wI&&iI.destroy(wI),gI&&iI.destroy(gI),EI&&iI.destroy(EI)}}const pI=self;let rI=null;self.onmessage=II=>{let{data:JI}=II;if("init"===JI.id){try{importScripts(JI.url),rI=DracoDecoderModule({wasmBinary:JI.wasmBinary}),pI.postMessage({id:"initDone"})}catch(MI){pI.postMessage({id:"initError",message:MI instanceof Error?MI.message:String(MI)})}return}const{seq:mI,data:EI,attributeIds:gI,expected:wI}=JI;rI?rI.then((II=>{try{const JI=iI(II,EI,gI,wI),rI=JI.attributes.map((II=>II.data.buffer));JI.indices&&rI.push(JI.indices.buffer),pI.postMessage({id:"decoded",seq:mI,...JI},rI)}catch(MI){pI.postMessage({id:"decodeError",seq:mI,message:MI instanceof Error?MI.message:String(MI)})}}),(II=>{pI.postMessage({id:"decodeError",seq:mI,message:II instanceof Error?II.message:String(II)})})):pI.postMessage({id:"decodeError",seq:mI,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, iI.p + "dracoDecode.worker.a668e234.worker.js")
     }
-  },
-  44063: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => dD
-    });
-    var kD = FD(715),
-      sD = FD(44068),
-      UD = FD(41602);
-    async function xD(DD) {
-      const JD = await (0, sD.g)({
-        Helmet: FD(44070),
-        Chestplate: FD(44076),
-        Gauntlets: FD(44078),
-        Leggings: FD(44081),
-        Boots: FD(44087)
-      } [kD.b[DD]]);
-      try {
-        return (0, UD.p)(JD)
-      } finally {
-        JD.close()
-      }
-    }
-    const dD = new class {
-      constructor() {
-        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xD,
-          JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sD.n;
-        this.decode = DD, this.register = JD, this.decoded = new Map
-      }
-      warm() {
-        for (let DD = 0; DD < kD.b.length; DD++) this.part(DD).catch((JD => {
-          console.warn(`The grayscale armour ${kD.b[DD]} image didn't decode ahead of use`, JD)
-        }))
-      }
-      async load(DD, JD) {
-        const {
-          width: FD,
-          height: UD,
-          pixels: xD
-        } = await this.part(DD), dD = new ImageData(function(DD, JD) {
-          const FD = new Uint8ClampedArray(DD.length);
-          for (let kD = 0; kD < DD.length; kD += 4) FD[kD] = Math.round(DD[kD] * JD[0] / 255), FD[kD + 1] = Math.round(DD[kD + 1] * JD[1] / 255), FD[kD + 2] = Math.round(DD[kD + 2] * JD[2] / 255), FD[kD + 3] = DD[kD + 3];
-          return FD
-        }(xD, function(DD) {
-          return [DD >>> 16 & 255, DD >>> 8 & 255, 255 & DD]
-        }(JD)), FD, UD);
-        let uD;
-        try {
-          uD = await createImageBitmap(dD, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none"
-          })
-        } catch (pD) {
-          throw new sD.b("decode", `grayscale armour ${kD.b[DD]}`, {
-            cause: pD
-          })
-        }
-        return {
-          id: this.register(uD),
-          width: FD,
-          height: UD
-        }
-      }
-      part(DD) {
-        const JD = this.decoded.get(DD);
-        if (void 0 !== JD) return JD;
-        const FD = this.decode(DD).catch((JD => {
-          throw this.decoded.delete(DD), JD instanceof sD.b ? JD : new sD.b("decode", `grayscale armour ${kD.b[DD]}`, {
-            cause: JD
-          })
-        }));
-        return this.decoded.set(DD, FD), FD
-      }
-    }
-  },
-  44003: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD
-    });
-    var kD = FD(992),
-      sD = FD(987),
-      UD = FD(5748);
-    const xD = new class {
-      constructor(DD) {
-        this.deps = DD, this.enabled = void 0, this.restoredCount = 0
-      }
-      beforeFrame(DD, JD) {
-        this.enabled ??= this.deps.on();
-        const FD = this.enabled && this.restoredCount < 3 && this.deps.hidden(JD),
-          {
-            p_: kD
-          } = DD;
-        null === kD || void 0 === kD || kD(FD)
-      }
-      lost(DD) {
-        var JD, FD;
-        const kD = !0 === this.enabled && !0 === (null === DD || void 0 === DD || null === (JD = (FD = DD).L_) || void 0 === JD ? void 0 : JD.call(FD));
-        return kD && this.restoredCount++, kD
-      }
-      get restored() {
-        return this.restoredCount
-      }
-    }({
-      on: UD.c,
-      hidden: DD => "hidden" === (0, sD.p)((0, kD.j)(), DD)
-    })
-  },
-  44054: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => dD,
-      d: () => GD,
-      h: () => jD,
-      l: () => tD,
-      m: () => rD
-    });
-    var kD = FD(41592),
-      sD = FD(41587),
-      UD = FD(44063),
-      xD = FD(44068);
-    const dD = 396,
-      uD = 1,
-      pD = 2,
-      zD = 3,
-      jD = {
-        Glb: 1,
-        LifeformAtlas: 2,
-        ArmourAtlas: 3,
-        Cape: 4,
-        GroupAtlas: 5,
-        Particle: 6,
-        AttachmentImage: 7,
-        BlockImage: 8,
-        GreyscaleArmour: 9
-      },
-      tD = {
-        File: 0,
-        Item: 1
-      },
-      eD = 0,
-      yD = 1,
-      hD = 2;
+    var kI = iI(114),
+      eI = iI(6911),
+      PI = iI(1029);
+    const DI = 2;
+    const LI = 1e3;
+    let XI = null,
+      HI = null;
+    const qI = [],
+      hI = [];
+    let ZI = 0;
+    const KI = {
+      decodes: 0,
+      workersStarted: 0,
+      mostWorkers: 0
+    };
+    let yI = null;
 
-    function rD(DD) {
-      const JD = (0, kD.o)();
-      JD.catch((() => {}));
-      let sD = null;
-      return {
-        glbUrl: DD,
-        lifeformAtlasUrl: async DD => (await JD).lifeformAtlasUrl(DD),
-        armourAtlasUrl: async () => (await FD.e(10).then((() => FD(39111)))).armourAtlasUrl,
-        capeUrl: async DD => (await JD).capeUrl(DD),
-        attachmentImageUrl: async DD => (await JD).attachmentImageUrl(DD),
-        blockImageUrl: async DD => (await JD).blockImageUrl(DD),
-        groupAtlasUrl: async DD => (await JD).groupAtlasUrl(DD),
-        particleTextureUrl: async DD => (await JD).particleTextureUrl(DD),
-        particleItemUrl: async DD => (sD ??= FD.e(52).then((() => FD(56555))).catch((DD => {
-          throw sD = null, DD
-        })), (await sD).particleItemUrl(DD))
-      }
-    }
-    class GD {
-      constructor(DD, JD) {
-        var FD, dD, uD, pD, zD;
-        let jD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = DD, this.onFailure = JD, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.ue = !1;
-        const tD = null !== (FD = jD.pace) && void 0 !== FD ? FD : sD.f,
-          eD = null !== (dD = jD.load) && void 0 !== dD ? dD : (DD, JD, FD) => (0, xD.j)(this, DD, jD.fetchImage, JD, FD);
-        this.load = (DD, JD, FD) => tD((() => eD(DD, JD, FD))), this.release = null !== (uD = jD.release) && void 0 !== uD ? uD : DD => {
-          (0, xD.r)(this, DD)
-        }, this.fetchFile = null !== (pD = jD.fetchFile) && void 0 !== pD ? pD : DD => (0, kD.i)(DD), this.greyscaleArmour = null !== (zD = jD.greyscaleArmour) && void 0 !== zD ? zD : UD.e
-      }
-      get waiting() {
-        return this.ready.length
-      }
-      get inFlight() {
-        return this.loading.size
-      }
-      glbWritten(DD, JD) {
-        this.glbWrittenImages.set(DD, ID(JD))
-      }
-      glbTaken(DD, JD) {
-        const FD = this.glbWrittenImages.get(DD);
-        this.glbWrittenImages.delete(DD), JD && this.setGlbImages(DD, void 0 !== FD && FD.length > 0 ? FD : void 0)
-      }
-      setGlbImages(DD, JD) {
-        var FD;
-        this.glbTakenCount.set(DD, (null !== (FD = this.glbTakenCount.get(DD)) && void 0 !== FD ? FD : 0) + 1), void 0 === JD ? this.glbImages.delete(DD) : this.glbImages.set(DD, JD);
-        const kD = [];
-        for (const {
-            key: sD
-          }
-          of this.loading.values()) sD.kind === jD.Glb && sD.word === DD && kD.push(sD);
-        for (let sD = this.ready.length - 1; sD >= 0; sD--) {
-          const {
-            key: JD,
-            id: FD
-          } = this.ready[sD];
-          JD.kind === jD.Glb && JD.word === DD && (this.ready.splice(sD, 1), null !== FD && (this.answered.delete(FD), this.release(FD)), kD.push(JD))
-        }
-        this.loadAgain(kD)
-      }
-      onEvent(DD) {
-        if (this.ue) return;
-        const JD = new DataView(DD.buffer, DD.byteOffset, DD.byteLength);
-        for (let FD = 0; FD + 8 <= DD.byteLength; FD += 8) {
-          const DD = JD.getUint8(FD),
-            kD = JD.getUint32(FD + 4, !0);
-          if (DD === zD) {
-            this.answered.delete(kD), this.release(kD);
-            continue
-          }
-          const sD = {
-            kind: JD.getUint8(FD + 1),
-            index: JD.getUint8(FD + 2),
-            word: kD
+    function cI() {
+      if (!XI) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+      const {
+        scriptUrl: II,
+        wasmBinaryUrl: JI
+      } = XI;
+      return HI ??= (0, wI.z)(JI), HI.catch((() => {
+        HI = null
+      })), KI.workersStarted++, Promise.all([HI, (0, PI.i)()]).then((JI => {
+        let [iI] = JI;
+        return new Promise(((JI, pI) => {
+          const rI = new xI;
+          rI.onerror = II => {
+            rI.onmessage = null, rI.onerror = null, rI.terminate(), pI(new Error("Draco: the decode worker failed to start" + (II.message ? `: ${II.message}` : " (its script did not load)")))
+          }, rI.onmessage = II => {
+            let {
+              data: iI
+            } = II;
+            rI.onmessage = null, rI.onerror = null, "initDone" === iI.id ? JI(rI) : (rI.terminate(), pI(new Error(`Draco: ${"initError"===iI.id?iI.message:"the worker did not start"}`)))
           };
-          DD === uD ? this.want(sD) : DD === pD && this.loading.delete(BD(sD))
-        }
-      }
-      reload(DD, JD) {
-        const FD = FD => DD.includes(FD.kind) && (void 0 === JD || JD(FD)),
-          kD = new Map;
-        for (const sD of this.answered.values()) FD(sD) && kD.set(BD(sD), sD);
-        for (const [sD, {
-            key: UD
-          }] of this.loading) FD(UD) && kD.set(sD, UD);
-        this.loadAgain(kD.values())
-      }
-      loadAgain(DD) {
-        for (const JD of DD) this.loading.delete(BD(JD)), this.want(JD)
-      }
-      drain(DD) {
-        if (null !== DD)
-          for (; this.ready.length > 0;) {
-            if (!DD(dD, 0, this.ready[0].record)) return;
-            this.ready.shift()
-          }
-      }
-      dispose() {
-        this.ue = !0, this.loading.clear(), this.ready.length = 0;
-        for (const DD of this.answered.keys()) this.release(DD);
-        this.answered.clear()
-      }
-      want(DD) {
-        const JD = BD(DD);
-        if (this.loading.has(JD)) return;
-        const FD = {
-          key: DD
-        };
-        this.loading.set(JD, FD), this.loadKey(DD).then((kD => {
-          this.ue || this.loading.get(JD) !== FD ? this.release(kD.id) : (this.loading.delete(JD), this.answered.set(kD.id, DD), this.ready.push({
-            record: SD(DD, eD, kD),
-            key: DD,
-            id: kD.id
-          }))
-        }), (kD => {
-          if (this.ue || this.loading.get(JD) !== FD) return;
-          this.loading.delete(JD), this.onFailure({
-            key: DD,
-            error: kD
-          });
-          const sD = kD instanceof xD.b && "decode" === kD.stage ? yD : hD;
-          this.ready.push({
-            record: SD(DD, sD, null),
-            key: DD,
-            id: null
-          })
+          const mI = iI.slice().buffer,
+            EI = {
+              id: "init",
+              url: II,
+              wasmBinary: mI
+            };
+          rI.postMessage(EI, [mI])
         }))
-      }
-      async loadKey(DD) {
-        switch (DD.kind) {
-          case jD.Glb:
-            return this.load(await this.glbImage(DD), "none");
-          case jD.LifeformAtlas:
-            return this.load(LD(await this.sources.lifeformAtlasUrl(DD.word), DD), "none", !0);
-          case jD.ArmourAtlas:
-            return this.load(LD(await this.sources.armourAtlasUrl(), DD), "none");
-          case jD.Cape:
-            return this.load(LD(await this.sources.capeUrl(DD.word), DD), "none");
-          case jD.AttachmentImage:
-            return this.load(LD(await this.sources.attachmentImageUrl(DD.word), DD), "none");
-          case jD.GroupAtlas:
-            return this.load(LD(await this.sources.groupAtlasUrl(DD.word), DD), "none");
-          case jD.BlockImage:
-            return this.load(LD(await this.sources.blockImageUrl(DD.word), DD), "none");
-          case jD.Particle: {
-            const JD = await (DD.index === tD.Item ? this.sources.particleItemUrl(DD.word) : this.sources.particleTextureUrl(DD.word));
-            return this.load(LD(JD, DD), "flipY")
-          }
-          case jD.GreyscaleArmour:
-            return this.greyscaleArmour.load(DD.index, DD.word);
-          default:
-            throw new xD.b("fetch", `image kind ${DD.kind}`, {
-              cause: null
-            })
-        }
-      }
-      async glbImage(DD) {
-        var JD;
-        let FD = this.glbImages.get(DD.word);
-        if (void 0 === FD) {
-          const JD = this.glbTakenCount.get(DD.word),
-            kD = LD(await this.sources.glbUrl(DD.word), DD);
-          try {
-            FD = ID(await this.fetchFile(kD))
-          } catch (sD) {
-            throw new xD.b("fetch", kD, {
-              cause: sD
-            })
-          }
-          this.glbTakenCount.get(DD.word) === JD && this.glbImages.set(DD.word, FD)
-        }
-        const kD = null === (JD = FD) || void 0 === JD ? void 0 : JD[DD.index];
-        if (!kD) throw new xD.b("decode", `image ${DD.index} of file ${2147483647&DD.word}`, {
-          cause: null
-        });
-        return kD
-      }
-    }
-
-    function BD(DD) {
-      let {
-        kind: JD,
-        index: FD,
-        word: kD
-      } = DD;
-      return `${JD}:${FD}:${kD}`
-    }
-
-    function LD(DD, JD) {
-      if (null === DD) throw new xD.b("fetch", `no URL for image ${BD(JD)}`, {
-        cause: null
-      });
-      return DD
-    }
-
-    function SD(DD, JD, FD) {
-      var kD, sD, UD;
-      const xD = new Uint8Array(16),
-        dD = new DataView(xD.buffer);
-      return dD.setUint8(0, DD.kind), dD.setUint8(1, DD.index), dD.setUint8(2, JD), dD.setUint32(4, DD.word, !0), dD.setUint32(8, null !== (kD = null === FD || void 0 === FD ? void 0 : FD.id) && void 0 !== kD ? kD : 0, !0), dD.setUint16(12, Math.min(null !== (sD = null === FD || void 0 === FD ? void 0 : FD.width) && void 0 !== sD ? sD : 0, 65535), !0), dD.setUint16(14, Math.min(null !== (UD = null === FD || void 0 === FD ? void 0 : FD.height) && void 0 !== UD ? UD : 0, 65535), !0), xD
-    }
-    const fD = 1179937895,
-      nD = 1313821514,
-      qD = 5130562;
-
-    function ID(DD) {
-      var JD;
-      const FD = new DataView(DD.buffer, DD.byteOffset, DD.byteLength);
-      if (DD.byteLength < 20 || FD.getUint32(0, !0) !== fD || FD.getUint32(16, !0) !== nD) return [];
-      let kD, sD = 20 + FD.getUint32(12, !0);
-      try {
-        kD = JSON.parse((new TextDecoder).decode(DD.subarray(20, sD)))
-      } catch {
-        return []
-      }
-      for (; sD + 8 <= DD.byteLength && FD.getUint32(sD + 4, !0) !== qD;) sD += 8 + FD.getUint32(sD, !0);
-      const UD = null !== (JD = kD.images) && void 0 !== JD ? JD : [];
-      if (0 === UD.length || sD + 8 > DD.byteLength) return UD.map((() => null));
-      const xD = DD.subarray(sD + 8, Math.min(DD.byteLength, sD + 8 + FD.getUint32(sD, !0)));
-      return UD.map((DD => {
-        var JD, FD, sD;
-        const UD = void 0 === DD.bufferView || null === (JD = kD.bufferViews) || void 0 === JD ? void 0 : JD[DD.bufferView];
-        if (!UD || 0 !== (null !== (FD = UD.buffer) && void 0 !== FD ? FD : 0) || void 0 === UD.byteLength) return null;
-        const dD = null !== (sD = UD.byteOffset) && void 0 !== sD ? sD : 0,
-          uD = dD + UD.byteLength;
-        return uD <= xD.byteLength ? xD.slice(dD, uD) : null
       }))
     }
-  },
-  44091: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => zD,
-      f: () => UD,
-      h: () => jD,
-      j: () => xD
-    });
-    var kD = FD(44054),
-      sD = FD(41592);
-    const UD = new class {
-      constructor() {
-        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
-      }
-      get current() {
-        return void 0 === this.session ? this.page : this.session
-      }
-      setPageFiles(DD) {
-        this.change((() => {
-          this.page = DD
-        }))
-      }
-      setSessionFiles(DD) {
-        const JD = void 0 !== this.session && void 0 === DD;
-        if (this.change((() => {
-            this.session = DD
-          })), JD)
-          for (const FD of [...this.pageListeners]) FD()
-      }
-      showsPage() {
-        return void 0 === this.session
-      }
-      onPageShown(DD) {
-        return this.pageListeners.add(DD), () => {
-          this.pageListeners.delete(DD)
+
+    function nI(II) {
+      const JI = qI.indexOf(II); - 1 !== JI && qI.splice(JI, 1);
+      const iI = hI.shift();
+      iI && FI(iI)
+    }
+
+    function CI(II, JI) {
+      II.busy = !0, II.releaseTimer && (clearTimeout(II.releaseTimer), II.releaseTimer = null);
+      II.worker.then((iI => {
+        const pI = ZI++;
+        iI.onmessage = rI => {
+          let {
+            data: mI
+          } = rI;
+          if (("decoded" === mI.id || "decodeError" === mI.id) && mI.seq === pI) {
+            if (iI.onmessage = null, iI.onerror = null, "decoded" === mI.id) return KI.decodes++, JI.resolve({
+              indices: mI.indices,
+              attributes: mI.attributes,
+              totalVertices: mI.totalVertices
+            }), void(() => {
+              const JI = hI.shift();
+              JI ? CI(II, JI) : (II.busy = !1, II.releaseTimer = setTimeout((() => {
+                const JI = qI.indexOf(II); - 1 !== JI && qI.splice(JI, 1), II.worker.then((II => {
+                  II.terminate()
+                }))
+              }), LI))
+            })();
+            iI.terminate(), JI.reject(new Error(mI.message)), nI(II)
+          }
+        }, iI.onerror = pI => {
+          iI.onmessage = null, iI.onerror = null, iI.terminate(), JI.reject(new Error(`Draco: the decode worker failed: ${pI.message}`)), nI(II)
+        };
+        const rI = {
+          id: "decode",
+          seq: pI,
+          data: JI.data,
+          attributeIds: JI.attributeIds,
+          expected: JI.expected
+        };
+        iI.postMessage(rI, [JI.data.buffer])
+      }), (iI => {
+        JI.reject(iI instanceof Error ? iI : new Error(String(iI))), nI(II)
+      }))
+    }
+
+    function FI(II) {
+      const JI = qI.find((II => !II.busy));
+      if (JI) CI(JI, II);
+      else {
+        if (yI ??= (0, eI.e)() ? 1 : function(II, JI) {
+            const iI = II ? Math.max(1, Math.min(Math.floor(.5 * II), 4)) : 1;
+            return JI ? Math.min(iI, DI) : iI
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, kI.isMobile)()), qI.length < yI) {
+          const JI = {
+            worker: cI(),
+            busy: !0,
+            releaseTimer: null
+          };
+          return qI.push(JI), KI.mostWorkers = Math.max(KI.mostWorkers, qI.length), void CI(JI, II)
         }
+        hI.push(II)
       }
-      setFollower(DD) {
-        this.follower = DD, this.startFollower()
-      }
-      wanted() {
-        this.isWanted = !0;
-        for (const DD of [...this.wantedListeners]) DD();
-        this.startFollower()
-      }
-      onWanted(DD) {
-        return this.wantedListeners.add(DD), () => {
-          this.wantedListeners.delete(DD)
-        }
-      }
-      onChange(DD) {
-        return this.listeners.add(DD), () => {
-          this.listeners.delete(DD)
-        }
-      }
-      startFollower() {
-        const DD = this.follower;
-        this.isWanted && null !== DD && (this.follower = null, DD((() => {
-          this.follower = DD
-        })))
-      }
-      change(DD) {
-        const JD = this.current;
-        if (DD(), this.current !== JD)
-          for (const FD of this.listeners) FD()
-      }
+    }
+
+    function NI(II, JI, iI) {
+      return new Promise(((pI, rI) => {
+        FI({
+          data: new Int8Array(II.buffer, II.byteOffset, II.byteLength).slice(),
+          attributeIds: JI,
+          expected: iI,
+          resolve: pI,
+          reject: rI
+        })
+      }))
+    }
+    var AI = iI(45511),
+      VI = iI(45520),
+      bI = iI(6238),
+      WI = iI(6230);
+    const GI = {
+      index: -1,
+      magFilter: void 0,
+      minFilter: void 0,
+      wrapS: void 0,
+      wrapT: void 0
     };
 
-    function xD(DD, JD) {
-      return {
-        ...DD,
-        armourAtlasUrl: () => {
-          var FD, kD;
-          return null !== (FD = null === (kD = JD()) || void 0 === kD ? void 0 : kD.armourAtlasUrl()) && void 0 !== FD ? FD : DD.armourAtlasUrl()
-        },
-        lifeformAtlasUrl: FD => uD(JD(), (DD => DD.LIFEFORM_ATLAS_PATHS[FD]), (() => DD.lifeformAtlasUrl(FD))),
-        groupAtlasUrl: FD => uD(JD(), (DD => DD.GROUP_ATLAS_PATHS[FD]), (() => DD.groupAtlasUrl(FD))),
-        particleItemUrl: kD => pD(JD(), (async () => {
-          const DD = await FD.e(52).then((() => FD(56555))).catch((() => null));
-          return (null === DD || void 0 === DD ? void 0 : DD.particleItemSprite(kD)) || null
-        }), (() => DD.particleItemUrl(kD))),
-        blockImageUrl: FD => pD(JD(), (async () => {
-          var DD, JD;
-          return null !== (DD = null === (JD = await dD()) || void 0 === JD ? void 0 : JD.blockImageName(FD)) && void 0 !== DD ? DD : null
-        }), (() => DD.blockImageUrl(FD)))
-      }
-    }
-
-    function dD() {
-      return (0, sD.o)().catch((() => null))
-    }
-
-    function uD(DD, JD, FD) {
-      return pD(DD, (async () => {
-        var DD;
-        const FD = await dD(),
-          kD = null === FD ? null : JD(FD),
-          sD = null !== (DD = null === kD || void 0 === kD ? void 0 : kD.slice(kD.lastIndexOf("/") + 1)) && void 0 !== DD ? DD : null;
-        return "Player_Atlas" === sD ? null : sD
-      }), FD)
-    }
-    async function pD(DD, JD, FD) {
-      if (null !== DD) {
-        const FD = await JD(),
-          kD = null === FD ? null : DD.textureUrl(FD);
-        if (null !== kD) return kD
-      }
-      return FD()
-    }
-    const zD = 0;
-
-    function jD(DD) {
-      const JD = [kD.h.ArmourAtlas, kD.h.LifeformAtlas, kD.h.GroupAtlas, kD.h.BlockImage, kD.h.Particle];
-      DD.reload(JD, (DD => {
-        switch (DD.kind) {
-          case kD.h.Particle:
-            return DD.index === kD.l.Item;
-          case kD.h.LifeformAtlas:
-            return DD.word !== zD;
-          default:
-            return !0
-        }
-      }))
-    }
-  },
-  43989: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => kD,
-      e: () => dD,
-      f: () => sD,
-      h: () => UD
-    });
-    const kD = 1e3;
-
-    function sD() {
-      uD((() => {
-        window.location.reload()
-      }))
-    }
-
-    function UD() {
-      return new Promise((() => {}))
-    }
-
-    function xD(DD) {
-      uD((() => {
-        window.location.replace(DD(window.location.href))
-      }))
-    }
-
-    function dD(DD) {
-      Promise.resolve().then((() => FD(121))).then((JD => {
-        let {
-          currentUrl: FD
-        } = JD;
-        xD((() => FD.mergeSearchParamsInto(DD)))
-      }), (() => {
-        xD((() => DD))
-      }))
-    }
-
-    function uD(DD) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => FD(2481))).then((JD => {
-        let {
-          prepareForUnloadWithoutConfirmation: FD
-        } = JD;
-        try {
-          FD()
-        } catch (kD) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", kD), window.onbeforeunload = null
-        }
-        DD()
-      }), (() => {
-        window.onbeforeunload = null, DD()
-      })) : DD()
-    }
-  },
-  41196: (DD, JD, FD) => {
-    FD.d(JD, {
-      A: () => BD,
-      B: () => hD,
-      d: () => LD,
-      g: () => tD,
-      j: () => rD,
-      n: () => yD,
-      r: () => eD,
-      v: () => SD,
-      x: () => GD
-    });
-    var kD = FD(6908);
-    const sD = 30,
-      UD = 4;
-    let xD = 0,
-      dD = [],
-      uD = !1,
-      pD = !1,
-      zD = Number.NEGATIVE_INFINITY,
-      jD = [];
-
-    function tD() {
-      0 === xD && (uD = !1, pD = !1), xD++;
-      let DD = !1;
-      return () => {
-        DD || (DD = !0, xD--)
-      }
-    }
-
-    function eD() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sD;
-      xD + dD.length === 0 && (uD = !1);
-      const JD = {
-        fps: DD
-      };
-      return dD.push(JD), () => {
-        const DD = dD.indexOf(JD);
-        DD >= 0 && dD.splice(DD, 1)
-      }
-    }
-
-    function yD(DD) {
-      DD && (pD = !0)
-    }
-
-    function hD() {
-      return pD
-    }
-
-    function rD(DD) {
-      uD = DD
-    }
-
-    function GD() {
-      return xD > 0
-    }
-
-    function BD(DD) {
-      return (0, kD.d)(DD), !(xD + dD.length > 0 && (uD || DD - zD < 1e3 / Math.min(xD > 0 ? sD : 1 / 0, ...dD.map((DD => DD.fps))) - UD)) && (zD = DD, !0)
-    }
-
-    function LD(DD) {
-      return jD.push(DD), () => {
-        jD = jD.filter((JD => JD !== DD))
-      }
-    }
-
-    function SD() {
-      if (0 === jD.length) return;
-      const DD = jD;
-      jD = [];
-      for (const FD of DD) try {
-        FD()
-      } catch (JD) {
-        console.warn("[bloxd-previews] an after-draw callback threw", JD)
-      }
-    }
-  },
-  44005: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => nD,
-      h: () => tD,
-      i: () => LD,
-      l: () => fD,
-      n: () => SD,
-      q: () => qD
-    });
-    var kD = FD(850),
-      sD = FD(18),
-      UD = FD(22),
-      xD = FD(5689),
-      dD = FD(1578),
-      uD = FD(38553),
-      pD = FD(944),
-      zD = FD(105),
-      jD = FD(848);
-
-    function tD() {
-      var DD;
-      const JD = (0, xD.C)(),
-        FD = function(DD, JD) {
+    function jI(II) {
+      const JI = (0, WI.i)(II.byteLength);
+      if (JI) throw new bI.t(JI);
+      const {
+        json: iI,
+        bin: pI
+      } = (0, bI.H)(II), rI = (0, WI.e)(iI, pI);
+      if (rI) throw new bI.t(rI);
+      try {
+        return function(II, JI) {
+          var iI, pI, rI, mI, EI, gI, wI, MI, uI, xI, kI, eI, PI, DI, LI;
+          const XI = new Map,
+            HI = iI => {
+              let pI = XI.get(iI);
+              if (!pI) {
+                var rI;
+                const mI = II.bufferViews[iI],
+                  EI = null !== (rI = mI.byteOffset) && void 0 !== rI ? rI : 0;
+                pI = {
+                  index: iI,
+                  bytes: JI.subarray(EI, EI + mI.byteLength),
+                  byteStride: mI.byteStride
+                }, XI.set(iI, pI)
+              }
+              return pI
+            },
+            qI = new Map,
+            hI = JI => {
+              let iI = qI.get(JI);
+              if (!iI) {
+                var pI;
+                const rI = II.accessors[JI];
+                iI = {
+                  index: JI,
+                  count: rI.count,
+                  type: rI.type,
+                  numComponents: bI.v[rI.type],
+                  componentType: rI.componentType,
+                  normalized: null !== (pI = rI.normalized) && void 0 !== pI && pI,
+                  byteOffset: rI.byteOffset,
+                  bufferView: void 0 === rI.bufferView ? null : HI(rI.bufferView),
+                  min: rI.min,
+                  max: rI.max
+                }, qI.set(JI, iI)
+              }
+              return iI
+            },
+            ZI = null !== (iI = null === (pI = II.extensionsUsed) || void 0 === pI ? void 0 : pI.includes("KHR_draco_mesh_compression")) && void 0 !== iI && iI,
+            KI = (null !== (rI = II.meshes) && void 0 !== rI ? rI : []).map(((JI, iI) => {
+              const pI = JI.primitives.map(((JI, iI) => {
+                var pI, rI, mI;
+                const EI = ZI ? null === (pI = JI.extensions) || void 0 === pI ? void 0 : pI.KHR_draco_mesh_compression : void 0;
+                let gI = null;
+                const wI = [];
+                if (EI) {
+                  const iI = {
+                    vertices: II.accessors[JI.attributes.POSITION].count,
+                    indices: void 0 === JI.indices ? 0 : II.accessors[JI.indices].count,
+                    components: {}
+                  };
+                  gI = {
+                    bufferView: HI(EI.bufferView),
+                    attributeIds: {},
+                    normalized: {},
+                    expected: iI
+                  };
+                  for (const [pI, rI] of bI.k) {
+                    const mI = EI.attributes[pI];
+                    if (void 0 === mI) continue;
+                    gI.attributeIds[rI] = mI;
+                    const wI = JI.attributes[pI];
+                    var MI;
+                    if (void 0 !== wI) gI.normalized[rI] = null !== (MI = II.accessors[wI].normalized) && void 0 !== MI && MI, iI.components[rI] = bI.v[II.accessors[wI].type]
+                  }
+                } else
+                  for (const [II, uI] of bI.k) {
+                    const iI = JI.attributes[II];
+                    void 0 !== iI && wI.push({
+                      semantic: II,
+                      kind: uI,
+                      accessor: hI(iI)
+                    })
+                  }
+                return {
+                  index: iI,
+                  mode: null !== (rI = JI.mode) && void 0 !== rI ? rI : 4,
+                  attributes: wI,
+                  indices: EI || void 0 === JI.indices ? null : hI(JI.indices),
+                  position: void 0 === JI.attributes.POSITION ? null : hI(JI.attributes.POSITION),
+                  material: null !== (mI = JI.material) && void 0 !== mI ? mI : null,
+                  draco: gI
+                }
+              }));
+              return {
+                index: iI,
+                name: JI.name,
+                primitives: pI,
+                extras: JI.extras
+              }
+            })),
+            yI = (null !== (mI = II.nodes) && void 0 !== mI ? mI : []).map(((II, JI) => {
+              var iI, pI;
+              return {
+                index: JI,
+                name: II.name,
+                children: null !== (iI = II.children) && void 0 !== iI ? iI : [],
+                mesh: null !== (pI = II.mesh) && void 0 !== pI ? pI : null,
+                translation: II.translation,
+                rotation: II.rotation,
+                scale: II.scale,
+                hasCamera: void 0 !== II.camera,
+                extras: II.extras
+              }
+            })),
+            cI = null !== (EI = null === (gI = II.extensionsUsed) || void 0 === gI ? void 0 : gI.includes("KHR_materials_unlit")) && void 0 !== EI && EI,
+            nI = null !== (wI = null === (MI = II.extensionsUsed) || void 0 === MI ? void 0 : MI.includes("KHR_texture_transform")) && void 0 !== wI && wI,
+            CI = (null !== (uI = II.materials) && void 0 !== uI ? uI : []).map(((II, JI) => {
+              var iI, pI, rI, mI;
+              const EI = II.pbrMetallicRoughness,
+                gI = null === EI || void 0 === EI ? void 0 : EI.baseColorTexture;
+              return {
+                index: JI,
+                name: II.name,
+                extras: II.extras,
+                unlit: cI && void 0 !== (null === (iI = II.extensions) || void 0 === iI ? void 0 : iI.KHR_materials_unlit),
+                pbr: EI ? {
+                  baseColorFactor: EI.baseColorFactor,
+                  metallicFactor: EI.metallicFactor,
+                  roughnessFactor: EI.roughnessFactor
+                } : null,
+                baseColorTexture: gI ? {
+                  texture: gI.index,
+                  transform: nI && (null === (pI = gI.extensions) || void 0 === pI ? void 0 : pI.KHR_texture_transform) || null
+                } : null,
+                emissiveFactor: II.emissiveFactor,
+                alphaMode: null !== (rI = II.alphaMode) && void 0 !== rI ? rI : "OPAQUE",
+                alphaCutoff: II.alphaCutoff,
+                doubleSided: null !== (mI = II.doubleSided) && void 0 !== mI && mI
+              }
+            })),
+            FI = (null !== (xI = II.textures) && void 0 !== xI ? xI : []).map(((JI, iI) => {
+              var pI, rI;
+              const mI = void 0 === JI.sampler ? GI : {
+                index: JI.sampler,
+                ...null === (pI = II.samplers) || void 0 === pI ? void 0 : pI[JI.sampler]
+              };
+              return {
+                index: iI,
+                sampler: {
+                  index: mI.index,
+                  magFilter: mI.magFilter,
+                  minFilter: mI.minFilter,
+                  wrapS: mI.wrapS,
+                  wrapT: mI.wrapT
+                },
+                image: null !== (rI = JI.source) && void 0 !== rI ? rI : -1
+              }
+            })),
+            NI = (null !== (kI = II.images) && void 0 !== kI ? kI : []).map(((II, JI) => ({
+              index: JI,
+              name: II.name,
+              mimeType: II.mimeType,
+              bufferView: HI(II.bufferView)
+            }))),
+            AI = null !== (eI = (0, bI.G)(II)) && void 0 !== eI ? eI : 0;
           return {
-            sampleCount: DD.antiAliasing ? 4 : 1,
-            n: (0, xD.s)(DD.pixelScale, JD),
-            pixelated: (0, xD.p)(DD.pixelSmoothing)
+            json: II,
+            rootNodes: null !== (PI = null === (DI = II.scenes) || void 0 === DI || null === (LI = DI[AI]) || void 0 === LI ? void 0 : LI.nodes) && void 0 !== PI ? PI : [],
+            nodes: yI,
+            meshes: KI,
+            materials: CI,
+            textures: FI,
+            images: NI
           }
-        }(sD.e.get("clientEscMenuOptions"), JD);
-      return FD.sampleCount > 1 && (0, uD.b)() && (FD.sampleCount = 1), FD.n = null !== (DD = (0, uD.m)()) && void 0 !== DD ? DD : FD.n, kD.j.includes((0, zD.getSoftwareRenderer)()) && (FD.sampleCount = 1, FD.n = Math.max(FD.n, (0, xD.s)(jD.t.pixelScale, JD))), FD
-    }
-    let eD = null,
-      yD = null;
-    const hD = new Set;
-    let rD = null;
-
-    function GD() {
-      for (const DD of hD) DD()
-    }
-
-    function BD() {
-      if (null === eD) {
-        const DD = document.createElement("div");
-        DD.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", DD.setAttribute("aria-hidden", "true"), document.body.append(DD), yD = DD, eD = new xD.c(DD, GD)
+        }(iI, pI)
+      } catch (mI) {
+        throw mI instanceof bI.o ? mI : new bI.o(`reading the GLB failed: ${mI instanceof Error?mI.message:String(mI)}`)
       }
-      return eD
+    }
+    async function oI(II, JI) {
+      var iI, pI;
+      const rI = II.draco;
+      if (!rI) throw new bI.o("not a Draco primitive");
+      let mI;
+      try {
+        mI = await JI(rI.bufferView.bytes, rI.attributeIds, rI.expected)
+      } catch (MI) {
+        throw new bI.o(`Draco decoding failed: ${MI instanceof Error?MI.message:String(MI)}`)
+      }
+      const {
+        vertices: EI,
+        indices: gI,
+        components: wI
+      } = rI.expected;
+      if (mI.totalVertices !== EI || (null !== (iI = null === (pI = mI.indices) || void 0 === pI ? void 0 : pI.length) && void 0 !== iI ? iI : 0) !== gI || mI.attributes.some((II => II.size !== wI[II.kind] || II.data.length !== EI * II.size))) throw new bI.o("Draco decoding gave other counts than the accessors declare");
+      for (const uI of mI.attributes) {
+        const II = rI.normalized[uI.kind];
+        void 0 !== II && (uI.normalized = II)
+      }
+      return mI
+    }
+    const fI = new WeakMap;
+
+    function sI(II, JI) {
+      var iI;
+      const pI = null !== (iI = fI.get(II)) && void 0 !== iI ? iI : JI(II);
+      return fI.set(II, pI), pI
     }
 
-    function LD(DD) {
-      const JD = (0, xD.l)(),
-        [FD, kD] = BD().size(JD);
-      return (0, xD.k)(FD, kD, JD, DD.n)
+    function tI(II) {
+      const JI = II.bufferView,
+        iI = 5125 === II.componentType ? Uint32Array : Uint16Array,
+        pI = JI.bytes.buffer,
+        rI = JI.bytes.byteOffset + (II.byteOffset || 0);
+      return rI % iI.BYTES_PER_ELEMENT !== 0 ? new iI(pI.slice(rI, rI + II.count * iI.BYTES_PER_ELEMENT), 0) : new iI(pI, rI, II.count)
     }
 
-    function SD(DD) {
-      var JD, FD, kD, sD;
-      const UD = (0, xD.l)(),
-        [uD, pD] = BD().size(UD);
-      if (uD <= 0 || pD <= 0) return null;
-      const zD = (0, xD.k)(uD, pD, UD, tD().n);
-      return (0, xD.g)(DD, zD), DD.style.left = `${null!==(JD=null===(FD=rD)||void 0===FD?void 0:FD.rect.left)&&void 0!==JD?JD:0}px`, DD.style.top = `${null!==(kD=null===(sD=rD)||void 0===sD?void 0:sD.rect.top)&&void 0!==kD?kD:0}px`, (0, dD.nb)(DD.style, rD), zD
-    }
-
-    function fD(DD) {
-      rD = DD, BD(), (0, dD.db)(yD.style, DD, ""), GD()
-    }
-
-    function nD(DD, JD) {
-      DD.style.imageRendering = (0, xD.E)(JD.pixelated)
-    }
-
-    function qD(DD, JD) {
-      const FD = (0, UD.j)("appManagerUpdated|clientEscMenuOptions", (() => {
-          nD(DD, tD()), JD()
+    function SI(II, JI) {
+      if (II.min && II.max) return [new Float64Array(II.min), new Float64Array(II.max)];
+      const iI = JI.find((II => {
+          let {
+            kind: JI
+          } = II;
+          return "position" === JI
         })),
-        kD = (0, uD.B)(JD),
-        sD = (0, pD.u)(JD);
-      return BD(), hD.add(JD), () => {
-        FD(), kD(), sD(), hD.delete(JD)
+        pI = iI ? (0, VI.f)(iI, II.count) : new Float32Array(0);
+      return (0, VI.v)(pI.length / 3, ((II, JI) => pI[3 * II + JI]))
+    }
+
+    function TI(II) {
+      const JI = II.attributes.map((II => {
+          var JI, iI;
+          let {
+            kind: pI,
+            accessor: rI
+          } = II;
+          const {
+            bufferView: mI,
+            numComponents: EI
+          } = rI;
+          if (!mI) {
+            return {
+              kind: pI,
+              data: sI(rI, (() => new Float32Array(EI * rI.count))),
+              offset: 0,
+              stride: 4 * EI,
+              components: EI,
+              glType: 5126,
+              isNormalized: !1
+            }
+          }
+          const gI = null !== (JI = mI.byteStride) && void 0 !== JI ? JI : EI * bI.d[rI.componentType];
+          return {
+            kind: pI,
+            data: mI.bytes,
+            offset: null !== (iI = rI.byteOffset) && void 0 !== iI ? iI : 0,
+            stride: gI,
+            components: EI,
+            glType: rI.componentType,
+            isNormalized: rI.normalized
+          }
+        })),
+        iI = II.indices,
+        pI = iI && sI(iI, tI),
+        rI = II.position;
+      return new VI.e(JI, pI, rI.count, ...SI(rI, JI))
+    }
+    const dI = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+
+    function aI(II, JI) {
+      const iI = JI.attributes.map((II => {
+        let {
+          kind: JI,
+          data: iI,
+          size: pI,
+          byteOffset: rI,
+          byteStride: mI,
+          normalized: EI
+        } = II;
+        return {
+          kind: JI,
+          data: iI,
+          offset: rI,
+          stride: mI,
+          components: pI,
+          glType: 5120 + dI.indexOf(iI.constructor),
+          isNormalized: EI
+        }
+      }));
+      return new VI.e(iI, JI.indices, JI.totalVertices, ...SI(II.position, iI))
+    }
+
+    function OI(II) {
+      const JI = II.lastIndexOf("/");
+      return JI < 0 ? II : II.substring(JI + 1)
+    }
+
+    function YI(II) {
+      const JI = II.lastIndexOf("/");
+      return JI < 0 ? "" : II.substring(0, JI + 1)
+    }
+
+    function RI(II) {
+      return II.name || `node${II.index}`
+    }
+    const QI = {
+        rotation: [0, 1, 0, 0],
+        scale: [1, 1, -1]
+      },
+      UI = {
+        9728: 12,
+        9729: 2,
+        9984: 9,
+        9985: 11,
+        9986: 10
+      },
+      lI = {
+        9728: 1,
+        9729: 7,
+        9984: 4,
+        9985: 5,
+        9986: 8,
+        9987: 6
+      };
+
+    function vI(II) {
+      var JI, iI, pI, rI;
+      const mI = null !== (JI = II.minFilter) && void 0 !== JI ? JI : 9987;
+      return 9729 === (null !== (iI = II.magFilter) && void 0 !== iI ? iI : 9729) ? null !== (pI = UI[mI]) && void 0 !== pI ? pI : 3 : null !== (rI = lI[mI]) && void 0 !== rI ? rI : 4
+    }
+    const zI = {
+      33071: 0,
+      33648: 2
+    };
+
+    function BI(II) {
+      var JI;
+      return null !== (JI = zI[null !== II && void 0 !== II ? II : 10497]) && void 0 !== JI ? JI : 1
+    }
+
+    function IJ(II) {
+      return 9728 === II.minFilter || 9729 === II.minFilter
+    }
+
+    function JJ(II) {
+      var JI, iI, pI;
+      const rI = Float64Array.from(null !== (JI = II.scale) && void 0 !== JI ? JI : [1, 1, 1]);
+      return II.hasCamera && (rI[0] = -1), {
+        translation: Float64Array.from(null !== (iI = II.translation) && void 0 !== iI ? iI : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (pI = II.rotation) && void 0 !== pI ? pI : [0, 0, 0, 1]),
+        scale: rI
       }
     }
-  },
-  44095: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => UD
-    });
-    var kD = FD(44098),
-      sD = FD(44091);
-    const UD = new class {
-      constructor(DD) {
-        this.pack = DD, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, DD.onWanted((() => {
-          this.release()
+
+    function iJ(II, JI) {
+      let {
+        translation: iI,
+        rotation: pI,
+        scale: rI
+      } = II;
+      const mI = new Float32Array(16);
+      return (0, AI.d)(rI, 0, pI, 0, iI, 0, mI), JI && (0, AI.k)(mI, JI, 0, mI), mI
+    }
+    class pJ {
+      constructor(II, JI, iI, pI) {
+        this.model = II, this.decode = JI, this.fileInfo = iI, this.uniqueRootUrl = pI, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const rI = new Set,
+          mI = (JI, iI) => {
+            const pI = II.nodes[JI];
+            if (this.parents.has(pI)) throw new bI.o(`/nodes/${JI}: Invalid recursive node hierarchy`);
+            this.parents.set(pI, iI);
+            const EI = null === pI.mesh ? [] : II.meshes[pI.mesh].primitives,
+              gI = EI.map((II => {
+                const JI = EI.length > 1;
+                return {
+                  name: JI ? `${RI(pI)}_primitive${II.index}` : RI(pI),
+                  node: pI,
+                  primitive: II,
+                  part: JI,
+                  geometry: null
+                }
+              }));
+            this.uses.set(pI, gI);
+            const wI = null !== pI.mesh && rI.has(pI.mesh);
+            rI.add(pI.mesh), this.own.set(pI, wI ? [] : gI);
+            for (const II of pI.children) mI(II, pI)
+          };
+        for (const EI of II.rootNodes) mI(EI, null);
+        this.primitives = II.nodes.flatMap((II => {
+          var JI;
+          return null !== (JI = this.own.get(II)) && void 0 !== JI ? JI : []
         }))
       }
-      setGame(DD) {
-        if (void 0 === DD && null !== this.hold) return void(this.endedWhileHeld = !0);
-        this.hold = null, this.endedWhileHeld = !1;
-        const JD = this.inGame();
-        if (this.game = DD, this.update(), this.inGame() !== JD)
-          for (const FD of this.gameListeners) FD()
+      decodeGeometries() {
+        const II = new Map;
+        return Promise.all(this.primitives.map((async JI => {
+          const {
+            primitive: iI
+          } = JI, pI = iI.draco;
+          let rI = pI ? II.get(pI.bufferView.index) : Promise.resolve(TI(iI));
+          rI || (rI = oI(iI, this.decode).then((II => aI(iI, II))), II.set(pI.bufferView.index, rI)), JI.geometry = await rI
+        })))
       }
-      inGame() {
-        return void 0 !== this.game
+      parentOf(II) {
+        var JI;
+        return null !== (JI = this.parents.get(II)) && void 0 !== JI ? JI : null
       }
-      onGameChange(DD) {
-        return this.gameListeners.add(DD), () => {
-          this.gameListeners.delete(DD)
+      meshesUnder(II) {
+        const JI = this.model.nodes.filter((II => this.uses.has(II)));
+        for (const pI of JI) {
+          const JI = this.uses.get(pI),
+            iI = JI.find((JI => JI.name === II));
+          if (iI) return 1 === JI.length ? this.subtree(pI) : this.own.get(pI).includes(iI) ? [iI] : []
+        }
+        const iI = JI.find((JI => 1 !== this.uses.get(JI).length && RI(JI) === II));
+        return iI ? this.subtree(iI) : null
+      }
+      subtree(II) {
+        return [...this.own.get(II), ...II.children.flatMap((II => this.subtree(this.model.nodes[II])))]
+      }
+      worldMatrix(II, JI, iI) {
+        let pI = iJ(JJ(JI ? QI : {}), null);
+        const rI = [];
+        for (let EI = II.part ? II.node : this.parentOf(II.node); EI; EI = this.parentOf(EI)) rI.unshift(EI);
+        for (const EI of rI) pI = iJ(JJ(EI), pI);
+        const mI = JJ(II.part ? {} : II.node);
+        return void 0 !== iI && mI.scale.fill(iI), iJ(mI, pI)
+      }
+      floats(II) {
+        const {
+          vertexAttributes: JI,
+          vertexCount: iI
+        } = II.geometry;
+        return new Map(JI.map((II => [II.kind, (0, VI.f)(II, iI)])))
+      }
+      imageUrl(II) {
+        return function(II, JI, iI) {
+          let {
+            name: pI
+          } = JI;
+          return `data:${II}${pI}#image${iI}`
+        }(this.uniqueRootUrl, this.fileInfo, II)
+      }
+      textureDesc(II, JI) {
+        var iI;
+        let {
+          texture: pI,
+          transform: rI
+        } = II;
+        const {
+          sampler: mI,
+          image: EI
+        } = this.model.textures[pI], {
+          bufferView: gI,
+          mimeType: wI,
+          name: MI
+        } = this.model.images[EI], uI = rI && {
+          ...rI.offset ? {
+            uOffset: rI.offset[0],
+            vOffset: rI.offset[1]
+          } : {},
+          uRotationCenter: 0,
+          vRotationCenter: 0,
+          ...rI.rotation ? {
+            wAng: -rI.rotation
+          } : {},
+          ...rI.scale ? {
+            uScale: rI.scale[0],
+            vScale: rI.scale[1]
+          } : {}
+        };
+        return {
+          url: this.imageUrl(EI),
+          noMipmap: IJ(mI),
+          invertY: !1,
+          samplingMode: vI(mI),
+          data: {
+            bytes: gI.bytes,
+            mimeType: wI,
+            label: MI,
+            context: `/textures/${pI}`
+          },
+          sets: {
+            wrapU: BI(mI.wrapS),
+            wrapV: BI(mI.wrapT),
+            ...uI,
+            coordinatesIndex: null !== (iI = null === rI || void 0 === rI ? void 0 : rI.texCoord) && void 0 !== iI ? iI : 0,
+            hasAlpha: JI
+          }
         }
       }
-      unwantedLeave(DD) {
-        DD && void 0 !== this.game ? this.hold = {
-          game: this.game
-        } : this.release()
-      }
-      rejoinHold() {
-        return this.hold
-      }
-      releaseHold(DD) {
-        null !== DD && DD === this.hold && this.release()
-      }
-      release() {
-        if (null === this.hold) return;
-        const DD = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, DD && this.setGame(void 0)
-      }
-      setSettled(DD) {
-        this.settle = DD, this.update()
-      }
-      update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, kD.c)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
-      }
-    }(sD.f)
-  },
-  44068: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => pD,
-      f: () => nD,
-      g: () => zD,
-      j: () => bD,
-      k: () => eD,
-      n: () => VD,
-      p: () => ZD,
-      r: () => iD,
-      u: () => mD,
-      x: () => CD
-    });
-    var kD = FD(3297),
-      sD = FD(5625);
-    const UD = 8388608,
-      xD = 65536;
-    const dD = 1e3,
-      uD = 3e4;
-    class pD extends Error {
-      constructor(DD, JD, FD) {
-        super(`${"fetch"===DD?"fetching":"decoding"} ${JD} failed`, FD), this.stage = DD, this.source = JD, this.name = "ShellImageError"
-      }
     }
-    async function zD(DD) {
-      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kD.y,
-        FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return yD(await jD(DD, JD), "string" === typeof DD ? DD : null, FD)
-    }
-    async function jD(DD, JD) {
-      if ("string" !== typeof DD) return DD;
+    async function rJ(II, JI, iI, pI, rI, mI) {
+      let EI = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const gI = function(II, JI, iI) {
+          return "string" !== typeof JI ? {
+            url: "",
+            rootUrl: II,
+            name: iI()
+          } : JI ? JI.startsWith("data:") ? {
+            url: JI,
+            rootUrl: II,
+            name: ""
+          } : II ? {
+            url: II + JI,
+            rootUrl: II,
+            name: JI
+          } : {
+            url: JI,
+            rootUrl: YI(JI),
+            name: OI(JI)
+          } : {
+            url: II,
+            rootUrl: YI(II),
+            name: OI(II)
+          }
+        }(iI, II, rI),
+        wI = {};
+      JI.addPendingData(wI);
       try {
-        return await JD(DD)
-      } catch (FD) {
-        throw new pD("fetch", DD, {
-          cause: FD
-        })
+        const iI = jI(await async function(II, JI) {
+            return "string" !== typeof JI ? JI : II.url.startsWith("data:") ? (0, bI.z)(II.url) : await (0, bI.C)(II.url)
+          }(gI, II)),
+          wI = new pJ(iI, pI, gI, function(II, JI) {
+            let {
+              rootUrl: iI,
+              name: pI
+            } = II;
+            return !iI.startsWith("file:") && pI ? iI : `${iI}${JI()}/`
+          }(gI, rI));
+        return await mI(wI), JI.importedMeshesFiles && (JI.loadingPluginName = "rV", EI && JI.importedMeshesFiles.push(gI.url)), wI
+      } finally {
+        JI.removePendingData(wI)
       }
     }
-    let tD = null;
+    var mJ = iI(45565),
+      EJ = iI(45479),
+      gJ = iI(45853);
 
-    function eD(DD) {
-      tD = DD
+    function wJ(II) {
+      if (null === II || void 0 === II || !II.min || !II.max) return null;
+      const [JI, iI, pI] = II.min, [rI, mI, EI] = II.max, {
+        BoundingInfo: gI,
+        pC: wI
+      } = (0, mJ.d)();
+      return new gI(new wI(JI, iI, pI), new wI(rI, mI, EI))
     }
-    async function yD(DD, JD, FD) {
-      const kD = tD,
-        sD = null === kD ? 0 : performance.now();
-      let UD, xD = 0;
-      try {
-        const JD = new Blob([DD.slice()], {
-            type: "image/png"
-          }),
-          sD = createImageBitmap(JD, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none",
-            imageOrientation: FD
+
+    function MJ(II) {
+      (0, EJ.e)(II) || (II.geometry && II.geometry.useBoundingInfoFromGeometry ? II._updateBoundingInfo() : II.refreshBoundingInfo(!0, !0))
+    }
+    class uJ {
+      constructor(II, JI) {
+        this.ip = II, this.decode = JI, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+      }
+      viewBytes(II) {
+        let JI = this.viewData.get(II.index);
+        return JI || (JI = this.bufferData.then((() => II.bytes)), this.viewData.set(II.index, JI)), JI
+      }
+      viewBuffer(II) {
+        let JI = this.viewBuffers.get(II.index);
+        return JI || (JI = this.viewBytes(II).then((II => new((0, mJ.d)().ux)(this.ip.DH(), II, !1))), this.viewBuffers.set(II.index, JI)), JI
+      }
+      vertexBuffer(II, JI) {
+        const {
+          kind: iI,
+          data: pI
+        } = JI, rI = `${II.index}:${iI}`;
+        let mI = this.vertexBuffers.get(rI);
+        if (!mI) {
+          const EI = II.bufferView;
+          mI = EI ? this.viewBuffer(EI).then((II => this.layoutVertexBuffer(II, JI))) : Promise.resolve(pI).then((II => new((0, mJ.d)().VertexBuffer)(this.ip.DH(), II, iI, !1))), this.vertexBuffers.set(rI, mI)
+        }
+        return mI
+      }
+      layoutVertexBuffer(II, JI) {
+        let {
+          kind: iI,
+          offset: pI,
+          stride: rI,
+          components: mI,
+          glType: EI,
+          isNormalized: gI
+        } = JI;
+        const wI = this.ip.DH();
+        return new((0, mJ.d)().VertexBuffer)(wI, II, iI, !1, void 0, rI, void 0, pI, mI, EI, gI, !0, void 0, !0)
+      }
+      load(II, JI, iI) {
+        const pI = (0, EJ.e)(iI),
+          rI = II => {
+            pI || (iI._delayInfo = iI._delayInfo || [], -1 === iI._delayInfo.indexOf(II) && iI._delayInfo.push(II))
+          },
+          mI = JI.draco;
+        if (mI) {
+          for (const II in mI.attributeIds) rI(II);
+          let EI = this.dracoGeometry.get(mI.bufferView.index);
+          return EI || (EI = this.viewBytes(mI.bufferView).then((async () => {
+            let rI;
+            try {
+              rI = await oI(JI, this.decode)
+            } catch (wI) {
+              throw new bI.o(`${II}: ${wI instanceof Error?wI.message:String(wI)}`)
+            }
+            const mI = aI(JI, rI);
+            if (pI) return mI;
+            const EI = wJ(JI.position),
+              gI = new((0, mJ.d)().MirroredGeometry)(iI.name, this.ip);
+            EI && (gI._boundingInfo = EI, gI.useBoundingInfoFromGeometry = !0), mI.indexData && gI.setIndices(mI.indexData);
+            for (const II of mI.vertexAttributes) gI.setVerticesBuffer(this.layoutVertexBuffer(II.data, II), mI.vertexCount);
+            return gI.link(mI), gI
+          })), this.dracoGeometry.set(mI.bufferView.index, EI)), EI
+        }
+        const EI = [],
+          gI = TI(JI);
+        if (pI) return iI.isUnIndexed = !gI.indexData, iI.hasVertexAlpha = (0, gJ.f)(JI), Promise.resolve(gI);
+        const wI = new((0, mJ.d)().MirroredGeometry)(iI.name, this.ip),
+          {
+            indexData: MI
+          } = gI;
+        MI ? EI.push(this.viewBytes(JI.indices.bufferView).then((() => {
+          wI.setIndices(MI)
+        }))) : iI.isUnIndexed = !0;
+        for (const [uI, {
+            kind: xI,
+            accessor: kI
+          }] of JI.attributes.entries()) rI(xI), EI.push(this.vertexBuffer(kI, gI.vertexAttributes[uI]).then((II => {
+          if ("position" === II.getKind()) {
+            const II = wJ(kI);
+            II && (wI._boundingInfo = II, wI.useBoundingInfoFromGeometry = !0)
+          }
+          wI.setVerticesBuffer(II, gI.vertexCount)
+        })));
+        return (0, gJ.f)(JI) && (iI.hasVertexAlpha = !0), Promise.all(EI).then((() => (wI.link(gI), wI)))
+      }
+    }
+    var xJ, kJ = iI(45406),
+      eJ = iI(44021),
+      PJ = iI(45759),
+      DJ = iI(45313),
+      LJ = iI(45385),
+      XJ = iI(3445),
+      HJ = iI(45356);
+
+    function qJ(II, JI) {
+      II.metadata = II.metadata || {};
+      const iI = II._internalMetadata = II._internalMetadata || {},
+        pI = iI.rV = iI.rV || {};
+      (pI.pointers = pI.pointers || []).push(JI)
+    }
+
+    function hJ(II, JI) {
+      if (JI && Object.keys(JI).length > 0) {
+        const iI = II.metadata = II.metadata || {};
+        (iI.rV = iI.rV || {}).extras = JI
+      }
+    }
+
+    function ZJ(II, JI) {
+      JI.position = II.translation ? eJ.j.FromArray(II.translation) : eJ.j.Zero(), JI.rotationQuaternion = II.rotation ? eJ.e.FromArray(II.rotation) : eJ.e.Identity(), JI.Gx = II.scale ? eJ.j.FromArray(II.scale) : eJ.j.One()
+    }
+    class KJ {
+      constructor(II, JI) {
+        if (this.ip = II, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, JI) {
+          const JI = II.DH(),
+            iI = II.y_.add((() => {
+              this.dispose()
+            })),
+            pI = JI.siI.add((() => {
+              for (const II of [...this.geometries, ...this.meshes, ...this.textures]) II._rebuild()
+            }));
+          this.release = () => {
+            II.y_.remove(iI), JI.siI.remove(pI)
+          }
+        }
+      }
+      getNodes() {
+        return [...this.meshes, ...this.transformNodes]
+      }
+      addAllToScene() {
+        if (this.release) {
+          this.release(), this.release = null;
+          for (const II of this.meshes) this.ip.TiI(II);
+          for (const II of this.materials) this.ip.addMaterial(II);
+          for (const II of this.geometries) this.ip.addGeometry(II);
+          for (const II of this.transformNodes) this.ip.addTransformNode(II);
+          for (const II of this.textures) this.ip.addTexture(II)
+        }
+      }
+      dispose() {
+        var II;
+        for (const JI of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const II of JI.slice()) II.dispose();
+          JI.length = 0
+        }
+        null === (II = this.release) || void 0 === II || II.call(this), this.release = null
+      }
+    }
+    class yJ {
+      constructor(II, JI, iI, pI, rI, mI, EI) {
+        this.asset = II, this.ip = JI, this.tree = iI, this.geometryData = rI, this.materials = mI, this.lite = EI, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = pI ? iI : null
+      }
+      create(II) {
+        if (this.lite) return II();
+        const JI = this.ip;
+        JI._blockEntityCollection = !!this.container;
+        try {
+          const JI = II();
+          return this.container && (JI._parentContainer = this.container), JI
+        } finally {
+          JI._blockEntityCollection = !1
+        }
+      }
+      node(II, JI) {
+        return this.create((() => this.lite ? JI ? (0, PJ.b)(this.lite, II) : (0, PJ.k)(this.lite, II) : JI ? new((0, mJ.d)().Mesh)(II, this.ip) : new((0, mJ.d)().TransformNode)(II, this.ip)))
+      }
+      async load() {
+        var II;
+        this.asset.model.json.nodes && this.createRoot();
+        const JI = this.lite ? null : this.ip,
+          iI = null !== (II = null === JI || void 0 === JI ? void 0 : JI.blockMaterialDirtyMechanism) && void 0 !== II && II;
+        let pI;
+        JI && (JI.blockMaterialDirtyMechanism = !0);
+        try {
+          pI = this.loadScene()
+        } finally {
+          null === JI || void 0 === JI || JI._forceBlockMaterialDirtyMechanism(iI)
+        }
+        await pI;
+        const {
+          root: rI,
+          tree: mI
+        } = this;
+        rI && (rI.Iy(!0), mI.meshes.push(rI), mI.rootNodes.push(rI));
+        for (const gI of this.asset.model.nodes) {
+          const II = this.nodeObjects.get(gI.index);
+          II && ["TransformNode", "LiteNode"].includes(II.getClassName()) && mI.transformNodes.push(II);
+          for (const JI of null !== (EI = this.nodePrimitives.get(gI.index)) && void 0 !== EI ? EI : []) {
+            var EI;
+            mI.meshes.push(JI);
+            const II = JI.geometry;
+            II && !mI.geometries.includes(II) && mI.geometries.push(II)
+          }
+        }
+      }
+      createRoot() {
+        const II = this.node("__root__", !0);
+        this.root = II, II.Iy(!1), this.ip.useRightHandedSystem || ZJ(QI, II)
+      }
+      loadScene() {
+        const II = [];
+        for (const JI of this.asset.model.rootNodes) II.push(this.loadNode(this.asset.model.nodes[JI], (II => {
+          II.parent = this.root
+        })));
+        return II.push(Promise.resolve()), Promise.all(II).then((() => {}))
+      }
+      loadNode(II, JI) {
+        const iI = `/nodes/${II.index}`,
+          pI = [],
+          rI = rI => {
+            if (qJ(rI, iI), ZJ(II, rI), II.hasCamera && !this.ip.useRightHandedSystem) {
+              const {
+                Gx: II
+              } = rI;
+              II.set(-1, II.y, II.z)
+            }
+            for (const JI of II.children) pI.push(this.loadNode(this.asset.model.nodes[JI], (II => {
+              II.parent = rI
+            })));
+            (iI => {
+              hJ(iI, II.extras), JI(iI)
+            })(rI)
+          };
+        if (null === II.mesh) {
+          const JI = this.node(RI(II), !1);
+          this.nodeObjects.set(II.index, JI), rI(JI)
+        } else {
+          const JI = this.asset.model.meshes[II.mesh];
+          pI.push(this.loadMesh(`/meshes/${JI.index}`, II, JI, rI))
+        }
+        return Promise.all(pI).then((() => {
+          for (const iI of null !== (JI = this.nodePrimitives.get(II.index)) && void 0 !== JI ? JI : []) {
+            var JI;
+            MJ(iI)
+          }
+          return this.nodeObjects.get(II.index)
+        }))
+      }
+      loadMesh(II, JI, iI, pI) {
+        const rI = [],
+          mI = RI(JI);
+        if (1 === iI.primitives.length) {
+          const pI = iI.primitives[0];
+          rI.push(this.loadPrimitive(`${II}/primitives/${pI.index}`, mI, pI, (II => {
+            this.nodeObjects.set(JI.index, II), this.nodePrimitives.set(JI.index, [II])
+          })))
+        } else {
+          const pI = this.node(mI, !1);
+          this.nodeObjects.set(JI.index, pI);
+          const EI = [];
+          this.nodePrimitives.set(JI.index, EI);
+          for (const JI of iI.primitives) rI.push(this.loadPrimitive(`${II}/primitives/${JI.index}`, `${mI}_primitive${JI.index}`, JI, (II => {
+            II.parent = pI, EI.push(II)
+          })))
+        }
+        const EI = this.nodeObjects.get(JI.index);
+        return pI(EI), Promise.all(rI).then((() => EI))
+      }
+      loadPrimitive(II, JI, iI, pI) {
+        const rI = [],
+          mI = this.node(JI, !0);
+        if (mI.sideOrientation = this.ip.useRightHandedSystem ? DJ.e.CounterClockWiseSideOrientation : DJ.e.ClockWiseSideOrientation, rI.push(this.geometryData.load(II, iI, mI).then((II => {
+            if ((0, EJ.e)(mI)) {
+              var JI, iI;
+              const pI = II;
+              mI.replaceModel(pI, Int32Array.of(0, null !== (JI = null === (iI = pI.indexData) || void 0 === iI ? void 0 : iI.length) && void 0 !== JI ? JI : pI.vertexCount, 0, pI.vertexCount))
+            } else this.create((() => (II.applyToMesh(mI), II)))
+          }))), this.materials) {
+          const II = 0 === iI.mode ? DJ.e.PointListDrawMode : DJ.e.TriangleFillMode,
+            JI = null === iI.material ? null : this.asset.model.materials[iI.material];
+          rI.push(this.loadMaterial(JI, II, (II => {
+            mI.material = II
+          })))
+        }
+        return qJ(mI, II), pI(mI), Promise.all(rI).then((() => mI))
+      }
+      loadMaterial(II, JI, iI) {
+        var pI;
+        const rI = `${null!==(pI=null===II||void 0===II?void 0:II.index)&&void 0!==pI?pI:"default"}:${JI}`;
+        let mI = this.materialData.get(rI);
+        return mI || (mI = this.createMaterial(II, JI), this.materialData.set(rI, mI)), iI(mI.material), mI.promise
+      }
+      createMaterial(II, JI) {
+        const iI = II ? II.name || `material${II.index}` : "__GLTFLoader._default",
+          {
+            style: pI,
+            unlit: rI
+          } = this.materials;
+        let mI;
+        const EI = this.create((() => {
+          const EI = (0, HJ.f)({
+            name: iI,
+            ip: this.ip,
+            sets: {
+              ...(0, gJ.d)(this.asset, II, pI, rI),
+              fillMode: JI
+            },
+            unrendered: !0
           });
-        xD = null === kD ? 0 : performance.now(), UD = await sD
-      } catch (dD) {
-        throw new pD("decode", null !== JD && void 0 !== JD ? JD : `${DD.byteLength} bytes`, {
-          cause: dD
-        })
-      }
-      if (null !== kD) try {
-        kD({
-          url: JD,
-          bytes: DD.byteLength,
-          width: UD.width,
-          height: UD.height,
-          startMs: sD,
-          returnedMs: xD,
-          resolvedMs: performance.now()
-        })
-      } catch (uD) {
-        console.warn("an image decode listener threw", uD)
-      }
-      return UD
-    }
-    let hD = null;
-    const rD = new Map;
-    let GD = 1;
-    const BD = new Map,
-      LD = new Map,
-      SD = new Map;
-    let fD = null;
-
-    function nD(DD) {
-      var JD;
-      if (hD = DD, null !== DD) {
-        null === (JD = DD.o4) || void 0 === JD || JD.call(DD, cD);
-        for (const [JD, FD] of rD) qD(DD, JD, FD);
-        rD.clear()
-      }
-    }
-
-    function qD(DD, JD, FD) {
-      BD.has(JD) && void 0 !== DD.J_ ? DD.J_(JD, FD) : DD.O4(JD, FD)
-    }
-
-    function ID(DD, JD) {
-      hD ? qD(hD, DD, JD) : rD.set(DD, JD)
-    }
-
-    function cD(DD) {
-      const JD = BD.get(DD);
-      void 0 === JD || JD.decoding || (JD.decoding = !0, yD(JD.bytes, JD.url, JD.orientation).then((FD => {
-        JD.decoding = !1, BD.get(DD) === JD ? (JD.failures = 0, ID(DD, FD)) : FD.close()
-      }), (FD => {
-        JD.decoding = !1, JD.failures++, 1 === JD.failures && console.warn(`shellImages: decoding image ${DD} again failed; trying again until it decodes`, FD), setTimeout((() => {
-          cD(DD)
-        }), Math.min(dD * 2 ** (JD.failures - 1), uD))
-      })))
-    }
-
-    function CD() {
-      var DD;
-      return "function" === typeof(null === (DD = hD) || void 0 === DD ? void 0 : DD.IJD)
-    }
-
-    function ZD(DD, JD, FD) {
-      const kD = hD;
-      if (void 0 === (null === kD || void 0 === kD ? void 0 : kD.IJD)) return null;
-      const sD = GD++;
-      return kD.IJD(sD, JD, FD, DD), sD
-    }
-
-    function VD(DD) {
-      const JD = GD++;
-      return ID(JD, DD), JD
-    }
-    async function bD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kD.y,
-        sD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        UD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (UD && "string" === typeof JD && function() {
-          if (null === fD) {
-            if ("undefined" === typeof window) return !1;
-            let DD = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === DD) try {
-              DD = window.localStorage.getItem("labAtlasReuse")
-            } catch {}
-            fD = "off" !== DD
+          return mI = EI.model, EI.mirror
+        }));
+        let gI = Promise.resolve();
+        if (II) {
+          const JI = `/materials/${II.index}`,
+            pI = mI.diffuseTexture;
+          if (pI && !pI.mirror) gI = new Promise((II => setTimeout(II)));
+          else if (pI) {
+            const rI = pI.mirror;
+            rI._parentContainer = this.container, rI.name = `${iI} (Base Color)`, qJ(rI, `${JI}${II.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(rI), gI = (0, LJ.j)(pI)
           }
-          return fD
-        }()) {
-        const kD = function(DD, JD, FD, kD) {
-          const sD = `${FD} ${DD}`,
-            UD = LD.get(sD);
-          if (void 0 === UD) {
-            const UD = {
-              key: sD,
-              holders: new Set([kD]),
-              loaded: TD(DD, JD, FD, !0)
-            };
-            return LD.set(sD, UD), UD.loaded.then((DD => {
-              SD.set(DD.id, UD)
-            }), (() => {
-              LD.get(sD) === UD && LD.delete(sD)
-            })), UD.loaded
+          hJ(EI, II.extras), qJ(EI, JI)
+        }
+        return this.tree.materials.push(EI), {
+          material: EI,
+          promise: gI
+        }
+      }
+    }
+
+    function cJ() {
+      kJ.d.dracoDecodes = KI.decodes, kJ.d.dracoWorkersStarted = KI.workersStarted, kJ.d.dracoMostWorkers = KI.mostWorkers
+    }
+    async function nJ(II, JI, iI, rI, mI) {
+      try {
+        return await async function(II, JI, iI, rI, mI, EI) {
+          var gI;
+          let wI;
+          const MI = null === (gI = (0, XJ.h)()) || void 0 === gI ? void 0 : gI.ox,
+            uI = null !== MI && void 0 !== MI && MI.lF && JI === MI.k_() ? MI : null,
+            xI = mI && !uI;
+          return await rJ(II, JI, iI, rI, pI.b, (II => (wI = new KJ(JI, xI), new yJ(II, JI, wI, xI, new uJ(JI, rI), EI, uI).load())), !mI), wI
+        }(II, JI, iI, NI, rI, mI)
+      } finally {
+        cJ()
+      }
+    }
+    async function CJ(II, JI, iI, rI) {
+      try {
+        return await rJ(II, JI, iI, NI, pI.b, (II => rI(II, new uJ(JI, NI))))
+      } finally {
+        cJ()
+      }
+    }
+    xJ = gI, XI || (XI = {
+      scriptUrl: new URL(xJ.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(xJ.wasmBinaryUrl, location.href).href
+    })
+  },
+  41562: II => {
+    II.exports = function(II, JI, iI, pI) {
+      var rI = self || window;
+      try {
+        try {
+          var mI;
+          try {
+            mI = new rI.Blob([II])
+          } catch (MI) {
+            (mI = new(rI.BlobBuilder || rI.WebKitBlobBuilder || rI.MozBlobBuilder || rI.MSBlobBuilder)).append(II), mI = mI.getBlob()
           }
-          if (UD.holders.has(kD)) return null;
-          return UD.holders.add(kD), UD.loaded.catch((() => TD(DD, JD, FD, !0)))
-        }(JD, FD, sD, DD);
-        if (null !== kD) return kD
-      }
-      return TD(JD, FD, sD, UD)
-    }
-    async function TD(DD, JD, FD, kD) {
-      const dD = "string" === typeof DD ? DD : null,
-        uD = await jD(DD, JD),
-        pD = await yD(uD, dD, FD),
-        {
-          width: zD,
-          height: tD
-        } = pD,
-        eD = GD++;
-      return kD && zD * tD * 4 >= ((0, sD.m)() ? xD : UD) && BD.set(eD, {
-        bytes: uD.slice(),
-        url: dD,
-        orientation: FD,
-        decoding: !1,
-        failures: 0
-      }), ID(eD, pD), {
-        id: eD,
-        width: zD,
-        height: tD
+          var EI = rI.URL || rI.webkitURL,
+            gI = EI.createObjectURL(mI),
+            wI = new rI[JI](gI, iI);
+          return EI.revokeObjectURL(gI), wI
+        } catch (MI) {
+          return new rI[JI]("data:application/javascript,".concat(encodeURIComponent(II)), iI)
+        }
+      } catch (MI) {
+        if (!pI) throw Error("Inline worker is not supported");
+        return new rI[JI](pI, iI)
       }
     }
-
-    function iD(DD, JD) {
-      const FD = SD.get(JD);
-      void 0 !== FD && (!FD.holders.delete(DD) || FD.holders.size > 0) || KD(JD)
-    }
-
-    function mD(DD) {
-      const JD = SD.get(DD);
-      void 0 !== JD && JD.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${DD} is shared: releaseHeldImage releases it once its last holder does`) : KD(DD)
-    }
-
-    function KD(DD) {
-      var JD;
-      const FD = SD.get(DD);
-      void 0 !== FD && (SD.delete(DD), LD.get(FD.key) === FD && LD.delete(FD.key)), BD.delete(DD);
-      const kD = rD.get(DD);
-      if (kD) return kD.close(), void rD.delete(DD);
-      null === (JD = hD) || void 0 === JD || JD.F_(DD)
-    }
+  },
+  66656: (II, JI, iI) => {
+    II.exports = iI.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  },
+  66649: (II, JI, iI) => {
+    II.exports = iI.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

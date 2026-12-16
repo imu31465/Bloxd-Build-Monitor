@@ -484,6 +484,11 @@
   margin-bottom: 1rem
 }
 
+.AccountSettings .AccountSettingsInGameProfile .AccountSettingsLabel {
+  margin-bottom: 0
+}
+
+.AccountSettings .AccountSettingsInGameProfile .AccountSettingsNameLabel,
 .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel {
   align-items: center;
   display: flex;
@@ -491,6 +496,7 @@
   justify-content: space-between
 }
 
+.AccountSettings .AccountSettingsInGameProfile .AccountSettingsNameLabel .AccountSettingsViewProfile,
 .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile {
   align-items: center;
   color: #ffb914;
@@ -501,6 +507,8 @@
 }
 
 @media(pointer:coarse) {
+
+  .AccountSettings .AccountSettingsInGameProfile .AccountSettingsNameLabel .AccountSettingsViewProfile,
   .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile {
     box-sizing: border-box;
     min-height: 44px;
@@ -509,38 +517,47 @@
 }
 
 @media(hover:hover) {
+
+  .AccountSettings .AccountSettingsInGameProfile .AccountSettingsNameLabel .AccountSettingsViewProfile:hover,
   .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile:hover {
     color: #ffce5b
   }
 }
 
+.AccountSettings .AccountSettingsInGameProfile .AccountSettingsNameLabel .AccountSettingsViewProfile.pad-focused,
 .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile.pad-focused {
   color: #ffce5b
 }
 
 @media(hover:none) {
+
+  .AccountSettings .AccountSettingsInGameProfile .AccountSettingsNameLabel .AccountSettingsViewProfile:active,
   .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile:active {
     color: #ffce5b
   }
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper {
   display: flex;
   flex-wrap: wrap;
   gap: .5rem 1rem
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .EnterAccNameInputRow,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterAccNameInputRow {
   display: flex;
   flex: 1000 1 18rem;
   min-width: 0
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper input,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper input {
   border-bottom-right-radius: 0;
   border-top-right-radius: 0
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .ChooseRandomNameButton,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .ChooseRandomNameButton {
   align-items: center;
   border-bottom-left-radius: 0;
@@ -551,6 +568,7 @@
   justify-content: center
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .EnterName,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName {
   background-color: #394980;
   box-sizing: border-box;
@@ -561,11 +579,14 @@
 }
 
 @media(orientation:portrait)and (max-width:450px) {
+
+  .AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .EnterName,
   .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName {
     font-size: 1.5rem
   }
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .EnterName.NoInput,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName.NoInput {
   align-items: center;
   background-color: rgba(0, 0, 0, .15);
@@ -573,11 +594,13 @@
   justify-content: center
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .EnterName::placeholder,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName::placeholder {
   color: #d2d2d2;
   opacity: 1
 }
 
+.AccountSettings .AccountSettingsInGameProfile .EnterAccNameDivWrapper .ChooseNameButton,
 .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .ChooseNameButton {
   align-items: center;
   display: flex;
@@ -586,6 +609,7 @@
   justify-content: center
 }
 
+.AccountSettings .AccountSettingsInGameProfile .ChooseAccNameError,
 .AccountSettings .SetAccountNameDiv .ChooseAccNameError {
   color: #f39898;
   font-size: 1rem;
@@ -3059,21 +3083,26 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 .BedwarsShopHost .BedwarsShop {
   --bwGap: max(0.4em, 5px);
   --bwPad: max(0.55em, 6px);
+  --bwPanelPad: calc(var(--bwPad) + 1px - var(--boxEdgeWidth));
   --bwTab: max(3.4em, 44px);
   --bwMargin: max(0.5em, 6px);
   --bwBarSpace: 0px;
   --bwTileCap: 10.5em;
   --bwChipH: max(1.3em, 16px);
+  --bwTop: var(--notchTop);
+  --bwLeft: calc(var(--bwMargin) + var(--notchLeft));
+  --bwRight: var(--bwMargin);
   --bwCloseW: 7rem;
   --bwCloseH: 4rem;
-  --bwTop: var(--notchTop);
-  --bwRight: calc(var(--bwCloseW) + max(1rem, 14px));
-  --bwLeft: calc(var(--bwCloseW) + max(1rem, 14px) + var(--notchLeft));
-  --bwChromeW: calc(var(--bwPad)*2 + var(--bwBarSpace) + (var(--bwCols) + 1)*var(--bwGap) + 4px);
-  --bwTileW: max(var(--bwTileMinW), min(var(--bwTileCap), (100cqw - var(--bwLeft) - var(--bwRight) - var(--bwChromeW))/var(--bwCols)));
+  --bwWasW: calc((var(--bwCloseW) + max(1rem, 14px) - var(--bwMargin))*2);
+  --bwWasH: 0px;
+  --bwChromeW: calc(var(--bwPanelPad)*2 + var(--bwBarSpace) + (var(--bwCols) + 1)*var(--bwGap) + var(--boxEdgeWidth)*2 + 2px);
+  --bwTileSpan: calc(100cqw - var(--bwLeft) - var(--bwRight) - var(--bwChromeW));
+  --bwTileW: max(var(--bwTileMinW), min(var(--bwTileCap), var(--bwTileSpan)/var(--bwCols)));
+  --bwTileWasW: max(var(--bwTileMinW), min(var(--bwTileCap), (var(--bwTileSpan) - var(--bwWasW))/var(--bwCols)));
   --bwPanelW: calc(var(--bwCols)*var(--bwTileW) + var(--bwChromeW));
-  --bwRowH: calc((100cqh - var(--bwTop) - var(--bwMargin)*2 - var(--bwPad)*3 - var(--bwTab) - (var(--bwRows) + 1)*var(--bwGap) - 3px - 0.25rem)/var(--bwRows));
-  --bwTileFullH: max(var(--bwTileW) * 1.1, 8em);
+  --bwRowH: calc((100cqh - var(--bwTop) - var(--bwWasH) - var(--bwMargin)*2 - var(--bwPanelPad)*2 - var(--bwPad) - var(--bwTab) - (var(--bwRows) + 1)*var(--bwGap) - var(--boxEdgeWidth)*2 - var(--boxStripDepth) - 2px)/var(--bwRows));
+  --bwTileFullH: max(var(--bwTileWasW) * 1.1, 8em);
   --bwTileH: max(64px, min(var(--bwRowH), var(--bwTileFullH)));
   grid-gap: var(--bwPad);
   box-sizing: border-box;
@@ -3082,14 +3111,14 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   grid-template-rows: auto minmax(0, 1fr);
   margin: var(--bwTop) 0 0 clamp(var(--bwLeft), (100cqw + var(--notchLeft) - var(--bwPanelW))/2, 100cqw - var(--bwPanelW) - var(--bwRight));
   max-height: calc(100cqh - var(--bwTop) - var(--bwMargin)*2);
-  padding: var(--bwPad);
+  padding: var(--bwPanelPad);
   position: relative
 }
 
 @container (max-width: 1000px) {
   .BedwarsShopHost .BedwarsShop {
     --bwTileCap: 8.5em;
-    --bwLeft: calc(var(--bwMargin) + var(--notchLeft))
+    --bwWasW: calc(var(--bwCloseW) + max(1rem, 14px) - var(--bwMargin))
   }
 }
 
@@ -3102,23 +3131,8 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 @media(orientation:portrait)and (max-width:600px) {
   .BedwarsShopHost .BedwarsShop {
-    --bwTop: calc(var(--notchTop) + var(--bwCloseH) + var(--bwGap));
-    --bwRight: var(--bwMargin)
-  }
-}
-
-.BedwarsShopHost .BedwarsShop .BedwarsShopClose {
-  left: calc(100% + 1px);
-  position: absolute;
-  top: -1px
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .BedwarsShopHost .BedwarsShop .BedwarsShopClose {
-    bottom: calc(100% + 1px + var(--bwGap));
-    left: auto;
-    right: -1px;
-    top: auto
+    --bwWasW: 0px;
+    --bwWasH: calc(var(--bwCloseH) + var(--bwGap))
   }
 }
 
@@ -3129,7 +3143,9 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   flex-wrap: wrap;
   gap: var(--bwPad);
   justify-content: space-between;
-  min-height: var(--bwTab)
+  min-height: var(--bwTab);
+  padding-right: calc(var(--bwTab) + var(--bwGap));
+  position: relative
 }
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs {
@@ -3153,7 +3169,6 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab {
   align-items: center;
-  border-width: 2px;
   box-sizing: border-box;
   cursor: pointer;
   display: flex;
@@ -3208,6 +3223,24 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   --boxBackground: #171d33;
   color: #949494;
   cursor: default
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopClose {
+  display: flex;
+  height: var(--bwTab);
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: var(--bwTab)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopClose .EverythingMenuCloseButtonClickZone.EverythingMenuCloseButtonInSlot {
+  height: 100%;
+  width: 100%
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopClose .EverythingMenuCloseButtonClickZone.EverythingMenuCloseButtonInSlot .EverythingMenuCloseButton {
+  font-size: calc(var(--bwTab)/1.6)
 }
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet {
@@ -3289,12 +3322,25 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   position: relative
 }
 
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopRuler {
+  height: var(--bwWellH);
+  left: 0;
+  padding-top: .15rem;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  visibility: hidden;
+  width: 0
+}
+
 .BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell {
-  height: calc(var(--bwRows)*var(--bwTileH) + (var(--bwRows) - 1)*var(--bwGap));
+  height: var(--bwWellH);
+  margin-top: -.15rem;
   max-height: 100%;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
+  padding-top: .15rem;
   scrollbar-width: none;
   width: calc(var(--bwCols)*var(--bwTileW) + (var(--bwCols) - 1)*var(--bwGap))
 }
@@ -3708,7 +3754,6 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 .BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton {
   align-items: center;
-  border-width: 2px;
   box-sizing: border-box;
   cursor: pointer;
   display: flex;
@@ -3766,6 +3811,8 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .BedwarsShopHost .BedwarsEditTile.BedwarsEditTileDragging {
+  --boxStripDepth: 0px;
+  --boxRimColour: transparent;
   outline: 2px dashed #ffb914;
   outline-offset: -2px
 }
@@ -3785,8 +3832,8 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   height: max(1.7em, 24px);
   place-items: center;
   position: absolute;
-  right: -2px;
-  top: -2px;
+  right: calc(var(--boxEdgeWidth)*-1);
+  top: calc(var(--boxEdgeWidth)*-1);
   width: max(1.7em, 24px);
   z-index: 1
 }
@@ -3867,46 +3914,34 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .BedwarsTile {
+  --boxBackground: #3c4b68;
   -webkit-touch-callout: none;
   align-items: center;
-  background: none;
-  background: #394980;
-  background: #3c4b68;
-  border: 2px solid #101010;
-  box-sizing: content-box;
   box-sizing: border-box;
-  color: inherit;
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
   min-height: 0;
   min-width: 0;
-  padding: .15em 0 0;
+  padding-top: .15em;
   position: relative;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
   -webkit-user-select: none;
   user-select: none
 }
 
 @media(hover:hover) {
   .BedwarsTile:hover {
-    background: #47597b
+    --boxBackground: #47597b
   }
 }
 
 .BedwarsTile.pad-focused {
-  background: #47597b
+  --boxBackground: #47597b
 }
 
 @media(hover:none) {
   .BedwarsTile:active {
-    background: #47597b
+    --boxBackground: #47597b
   }
 }
 
@@ -3914,10 +3949,10 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   align-items: flex-start;
   display: flex;
   gap: 2px;
-  left: -2px;
+  left: calc(var(--boxEdgeWidth)*-1);
   pointer-events: none;
   position: absolute;
-  top: -2px;
+  top: calc(var(--boxEdgeWidth)*-1);
   z-index: 1
 }
 
@@ -4061,9 +4096,10 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   display: -webkit-box;
   font-size: max(.75em, 12px);
   line-height: 1.2;
+  margin-bottom: .3em;
   overflow-x: hidden;
   overflow-y: hidden;
-  padding: 0 .4em .3em;
+  padding: 0 .4em;
   text-align: center;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -4085,6 +4121,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   flex: none;
   height: var(--bwChipH);
   justify-content: center;
+  margin: 0 .15rem;
   position: relative
 }
 
@@ -4127,6 +4164,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   gap: .25em;
   height: max(1.75em, 22px);
   justify-content: center;
+  margin: 0 .15rem .15rem;
   text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
 }
 
@@ -4162,22 +4200,22 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging) {
-  background: #793d3d
+  --boxBackground: #793d3d
 }
 
 @media(hover:hover) {
   .BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging):hover {
-    background: #8d4747
+    --boxBackground: #8d4747
   }
 }
 
 .BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging).pad-focused {
-  background: #8d4747
+  --boxBackground: #8d4747
 }
 
 @media(hover:none) {
   .BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging):active {
-    background: #8d4747
+    --boxBackground: #8d4747
   }
 }
 
@@ -4204,11 +4242,16 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   color: #d2d2d2
 }
 
+.BedwarsTile.BedwarsTileHolding {
+  --boxOffset: 0px !important
+}
+
 .BedwarsTile.BedwarsTileHolding:after {
   animation: bwHoldRing var(--bwRepeat) linear infinite;
   border: 3px solid #ffb914;
+  bottom: calc((var(--boxEdgeWidth) + var(--boxStripDepth))*-1);
   content: "";
-  inset: -2px;
+  inset: calc(var(--boxEdgeWidth)*-1);
   pointer-events: none;
   position: absolute
 }
@@ -4563,6 +4606,129 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
+}
+
+.Menu.CharCustomisation {
+  align-content: normal !important;
+  align-items: stretch !important;
+  align-self: auto !important;
+  aspect-ratio: auto !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex: 1 0 1rem !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  height: auto !important;
+  margin: 0 !important;
+  max-height: none !important;
+  max-width: none !important;
+  min-height: auto !important;
+  min-width: auto !important;
+  order: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  position: static !important;
+  rotate: none !important;
+  scale: none !important;
+  transform: none !important;
+  translate: none !important;
+  width: 100% !important
+}
+
+.CharCustomisation {
+  color: #fff;
+  font-size: 1.5rem
+}
+
+.CharCustomisation .CharCustomisationMain {
+  flex-grow: 1;
+  min-width: 0;
+  position: relative
+}
+
+.CharCustomisation .CharCustomisationMain .CharCustomisPartSelectorWrapper {
+  max-width: 60%;
+  padding-top: var(--tabbedMenuCornerClear)
+}
+
+.CharCustomisation .CharCustomisationMain .CharCustomisationPreviewColumn {
+  box-sizing: border-box;
+  padding-top: var(--tabbedMenuCornerClear)
+}
+
+.CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile,
+.EverythingMenuBar .CharCustomisationViewProfile {
+  align-items: center;
+  color: #ffb914;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .4rem;
+  padding: 0 .8rem;
+  text-decoration: none;
+  white-space: nowrap
+}
+
+.CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile {
+  height: var(--tabbedMenuCornerClear);
+  left: 0;
+  position: absolute;
+  top: 0;
+  z-index: 1
+}
+
+.TabbedMenuTabsInBar .CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile {
+  height: auto;
+  left: auto;
+  padding: .6rem .8rem;
+  right: 0
+}
+
+.CharacterCustomisationLoading {
+  align-items: stretch;
+  display: flex;
+  height: 100%;
+  width: 100%
+}
+
+.CharacterCustomisationLoading .CharacterCustomisationLoadingItems {
+  flex-shrink: 0;
+  width: 46rem
+}
+
+.CharacterCustomisationLoading .CharacterCustomisationLoadingFigure {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  min-height: 0;
+  padding-top: var(--tabbedMenuCornerClear, 0);
+  width: 12rem
+}
+
+.CharacterCustomisationLoading .CharacterCustomisationLoadingFigure .CharCustomisationPreview {
+  flex: 1 1;
+  min-height: 0
+}
+
+.CharacterCustomisationLoading .CharacterCustomisationLoadingFigure.CharacterCustomisationLoadingJsCanvas .CharacterPreviewLoading {
+  transform: translateY(7%)
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .CharacterCustomisationLoading .CharacterCustomisationLoadingItems {
+    width: calc(11.2rem + 1.5vmin)
+  }
+
+  .CharacterCustomisationLoading .CharacterCustomisationLoadingFigure .CharCustomisationPreview {
+    aspect-ratio: 3/4;
+    flex: 0 1 auto;
+    max-height: 100%
+  }
+}
+
+.CharCustomisation .CharacterCustomisationLoading .CharacterCustomisationLoadingItems {
+  max-width: 60%
 }
 
 .PremiumCurrencyBundles.StoreSuperGems {
@@ -4983,6 +5149,17 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   isolation: isolate;
   min-height: 0;
   min-width: 0;
+  position: relative
+}
+
+.StoreCharacterCard .StoreCharacterCardClip {
+  align-self: stretch;
+  border-radius: inherit;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
   overflow: hidden;
   position: relative
 }
@@ -5379,29 +5556,18 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
 }
 
 .GiftCardStoreTile .GiftCardStoreTileCard {
-  align-items: center;
   aspect-ratio: 1.6;
-  background: linear-gradient(160deg, #394980, #1d2540);
-  border: .15rem solid #ffb914;
-  box-sizing: border-box;
-  display: flex;
   height: 5rem;
-  justify-content: center;
   margin: .3rem .5rem;
   position: relative;
   transform: rotate(-6deg)
 }
 
-.GiftCardStoreTile .GiftCardStoreTileCard .GiftCardStoreTileBrand {
-  color: #f6f6f6;
-  font-size: .7rem;
-  left: .4rem;
-  position: absolute;
-  top: .2rem
-}
-
-.GiftCardStoreTile .GiftCardStoreTileCard .GiftCardStoreTileGem {
-  height: 45%
+.GiftCardStoreTile .GiftCardStoreTileCard .GiftCardStoreTileCardArt {
+  display: block;
+  filter: drop-shadow(0 .15rem .3rem rgba(23, 29, 51, .6));
+  height: 100%;
+  width: 100%
 }
 
 .GiftCardStoreTile .GiftCardStoreTileCard .GiftCardStoreTileBow {
@@ -5661,85 +5827,6 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   to {
     transform: translateX(100%)
   }
-}
-
-.Menu.CharCustomisation {
-  align-content: normal !important;
-  align-items: stretch !important;
-  align-self: auto !important;
-  aspect-ratio: auto !important;
-  box-sizing: border-box !important;
-  display: flex !important;
-  flex: 1 0 1rem !important;
-  flex-direction: row !important;
-  flex-wrap: nowrap !important;
-  height: auto !important;
-  margin: 0 !important;
-  max-height: none !important;
-  max-width: none !important;
-  min-height: auto !important;
-  min-width: auto !important;
-  order: 0 !important;
-  overflow: hidden !important;
-  padding: 0 !important;
-  position: static !important;
-  rotate: none !important;
-  scale: none !important;
-  transform: none !important;
-  translate: none !important;
-  width: 100% !important
-}
-
-.CharCustomisation {
-  color: #fff;
-  font-size: 1.5rem
-}
-
-.CharCustomisation .CharCustomisationMain {
-  flex-grow: 1;
-  min-width: 0;
-  position: relative
-}
-
-.CharCustomisation .CharCustomisationMain .CharCustomisPartSelectorWrapper {
-  max-width: 60%;
-  padding-top: var(--tabbedMenuCornerClear)
-}
-
-.CharCustomisation .CharCustomisationMain .CharCustomisationPreviewColumn {
-  box-sizing: border-box;
-  padding-top: var(--tabbedMenuCornerClear)
-}
-
-.CharCustomisation .CharCustomisationMain .CharacterCustomisationLoading {
-  align-items: center;
-  display: flex;
-  font-size: 4rem;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile {
-  align-items: center;
-  color: #ffb914;
-  display: flex;
-  font-size: 1.2rem;
-  gap: .4rem;
-  height: var(--tabbedMenuCornerClear);
-  left: 0;
-  padding: 0 .8rem;
-  position: absolute;
-  text-decoration: none;
-  top: 0;
-  z-index: 1
-}
-
-.TabbedMenuTabsInBar .CharCustomisation .CharCustomisationMain .CharCustomisationViewProfile {
-  height: auto;
-  left: auto;
-  padding: .6rem .8rem;
-  right: 0
 }
 
 .GameBackgroundScreen.DailyDropRevealScreen {
@@ -6539,105 +6626,6 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   white-space: nowrap
 }
 
-@keyframes rainbowShimmer {
-  0% {
-    transform: translateX(0)
-  }
-
-  to {
-    transform: translateX(88.88889%)
-  }
-}
-
-@keyframes rainbowShimmerPosition {
-  to {
-    background-position: -200% 0
-  }
-}
-
-@keyframes fadeIn {
-  0% {
-    opacity: 0
-  }
-
-  to {
-    opacity: 1
-  }
-}
-
-@keyframes fadeInScaleUp {
-  0% {
-    opacity: 0;
-    transform: scale(.6)
-  }
-
-  50% {
-    opacity: 1;
-    transform: scale(1.1)
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1)
-  }
-}
-
-@keyframes fadeInScaleUpNoOversize {
-  0% {
-    opacity: 0;
-    transform: scale(.8)
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1)
-  }
-}
-
-@keyframes shake {
-  0% {
-    rotate: 3deg
-  }
-
-  5% {
-    rotate: -2deg
-  }
-
-  10% {
-    rotate: 2deg
-  }
-
-  15% {
-    rotate: -3deg
-  }
-
-  20% {
-    rotate: 0deg
-  }
-}
-
-@keyframes loadingShimmer {
-  0% {
-    transform: translateX(-66.6666666667%)
-  }
-
-  to {
-    transform: none
-  }
-}
-
-@keyframes topRightStackIn {
-  0% {
-    opacity: 0;
-    transform: translateX(1.5rem)
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0)
-  }
-}
-
 .SeasonGifting .SeasonGiftingExplainer {
   gap: .9rem
 }
@@ -6796,4 +6784,167 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerEarnedBy {
     font-size: .75rem
   }
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.MatchReplayCard {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .75rem;
+  padding: .4rem .6rem .4rem 1rem;
+  pointer-events: auto
+}
+
+.MatchReplayCard .MatchReplayCardText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.MatchReplayCard .MatchReplayCardText .MatchReplayCardTitle {
+  color: #ffce5b;
+  font-size: 1.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchReplayCard .MatchReplayCardText .MatchReplayCardPlay {
+  color: #d2d2d2;
+  font-size: 1.3rem
+}
+
+.MatchReplayCard .MatchReplayCardClose {
+  margin: -.4rem -.6rem -.4rem 0
+}
+
+.MatchReplayCard .MatchReplayCardWatch {
+  flex-shrink: 0;
+  font-size: 1.7rem
+}
+
+@media(pointer:coarse) {
+  .MatchReplayCard .MatchReplayCardWatch {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.MatchReplayCard .MatchReplayCardWatch .ButtonBody {
+  padding: .5rem 1.2rem
+}
+
+.MatchReplayMenuRow {
+  background-color: #1d2540;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  padding: .5rem 1rem 2rem;
+  width: 100%
+}
+
+.MatchReplayMenuRow .MatchReplayCard {
+  box-sizing: border-box;
+  max-width: 100%
 }

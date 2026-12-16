@@ -44,7 +44,7 @@
 
 @media(orientation:landscape)and (max-height:500px) {
   .NotificationToasts.NotificationToastsTouch .NotificationToast.AchievementNotificationToast {
-    min-width: min(292px + 3.5rem, 100vw - 8rem - var(--notchLeft) - var(--notchRight))
+    min-width: min(292px + 3.5rem, var(--hud-viewport-width) - 8rem - var(--notchLeft) - var(--notchRight))
   }
 
   .NotificationToasts.NotificationToastsTouch .NotificationToast.AchievementNotificationToast .NotificationToastText {
@@ -54,6 +54,16 @@
 
   .NotificationToasts.NotificationToastsTouch .NotificationToast.AchievementNotificationToast .NotificationToastButtons .NotificationToastButton {
     font-size: 11px
+  }
+
+  .NotificationToasts.NotificationToastsTouch .NotificationToast.AchievementNotificationToast .NotificationToastStatus.AchievementNotificationToastPhoneHidden {
+    display: none
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NotificationToasts.NotificationToastsTouch .NotificationToast.AchievementNotificationToast .NotificationToastStatus.AchievementNotificationToastPhoneHidden {
+    display: none
   }
 }
 

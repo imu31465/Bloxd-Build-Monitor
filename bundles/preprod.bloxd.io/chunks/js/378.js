@@ -1,176 +1,112 @@
 export const id = 378;
 export const ids = [378];
 export const modules = {
-  56056: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      _HDRTextureLoader: () => zD
+  56515: (II, JI, iI) => {
+    iI.d(JI, {
+      ensureLocalBloxdTypes: () => XI
     });
-    var kD = FD(43276);
-    class sD {
-      static ConvertPanoramaToCubemap(DD, JD, FD, kD) {
-        let sD, UD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          xD = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!DD) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (DD.length != JD * FD * 3) {
-          if (DD.length != JD * FD * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          sD = 4
-        } else sD = 3;
-        return {
-          front: this.CreateCubemapTexture(kD, this.FACE_FRONT, DD, JD, FD, UD, xD, sD),
-          back: this.CreateCubemapTexture(kD, this.FACE_BACK, DD, JD, FD, UD, xD, sD),
-          left: this.CreateCubemapTexture(kD, this.FACE_LEFT, DD, JD, FD, UD, xD, sD),
-          right: this.CreateCubemapTexture(kD, this.FACE_RIGHT, DD, JD, FD, UD, xD, sD),
-          up: this.CreateCubemapTexture(kD, this.FACE_UP, DD, JD, FD, UD, xD, sD),
-          down: this.CreateCubemapTexture(kD, this.FACE_DOWN, DD, JD, FD, UD, xD, sD),
-          size: kD,
-          type: 1,
-          format: 4,
-          gammaSpace: !1
-        }
+    var pI = iI(7820),
+      rI = iI(56218),
+      mI = iI(56212),
+      EI = iI(42622),
+      gI = iI(42630),
+      wI = iI(42644);
+    const MI = JSON.stringify({
+      name: "@bloxd",
+      types: "index.d.ts"
+    }, null, "\t") + "\n";
+
+    function uI(II) {
+      return II.replace(/^\//, "")
+    }
+
+    function xI(II) {
+      return uI((0, gI.u)(II.name, "")).replace(/\/$/, "")
+    }
+
+    function kI(II) {
+      return II.typesVfsPath.slice(II.typesVfsPath.lastIndexOf("/") + 1)
+    }
+
+    function eI(II) {
+      return JSON.stringify({
+        name: II.specifier,
+        types: kI(II)
+      }, null, "\t") + "\n"
+    }
+    async function PI(II) {
+      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+      const iI = [];
+      for await (const [pI, rI] of II.entries()) {
+        const II = JI ? `${JI}/${pI}` : pI;
+        "directory" !== rI.kind ? iI.push(II) : iI.push(...await PI(rI, II))
       }
-      static CreateCubemapTexture(DD, JD, FD, kD, sD, UD, xD, dD) {
-        const uD = new ArrayBuffer(DD * DD * 4 * 3),
-          pD = new Float32Array(uD),
-          zD = UD ? Math.max(1, Math.round(kD / 4 / DD)) : 1,
-          jD = 1 / zD,
-          tD = jD * jD,
-          eD = JD[1].subtract(JD[0]).scale(jD / DD),
-          yD = JD[3].subtract(JD[2]).scale(jD / DD),
-          hD = 1 / DD;
-        let rD = 0;
-        for (let GD = 0; GD < DD; GD++)
-          for (let UD = 0; UD < zD; UD++) {
-            let UD = JD[0],
-              uD = JD[2];
-            for (let JD = 0; JD < DD; JD++)
-              for (let jD = 0; jD < zD; jD++) {
-                const zD = uD.subtract(UD).scale(rD).add(UD);
-                zD.normalize();
-                const jD = this.CalcProjectionSpherical(zD, FD, kD, sD, dD, xD);
-                pD[GD * DD * 3 + 3 * JD + 0] += jD.r * tD, pD[GD * DD * 3 + 3 * JD + 1] += jD.g * tD, pD[GD * DD * 3 + 3 * JD + 2] += jD.b * tD, UD = UD.add(eD), uD = uD.add(yD)
-              }
-            rD += hD * jD
-          }
-        return pD
+      return iI
+    }
+    async function DI(II, JI, iI) {
+      const pI = xI(JI),
+        rI = await (0, wI.j)(II, pI);
+      if (!rI) return;
+      const mI = new Set([kI(JI), "package.json"]);
+      if (iI)
+        for (const wI of Object.keys(JI.files)) mI.add(wI);
+      const EI = await PI(rI),
+        gI = new Set;
+      for (const xI of EI) {
+        if (mI.has(xI)) continue;
+        await (0, wI.B)(II, `${pI}/${xI}`);
+        const JI = xI.split("/");
+        for (let II = 1; II < JI.length; II++) gI.add(JI.slice(0, II).join("/"))
       }
-      static CalcProjectionSpherical(DD, JD, FD, kD, sD, UD) {
-        let xD = Math.atan2(DD.z, DD.x);
-        const dD = Math.acos(DD.y);
-        for (; xD < -Math.PI;) xD += 2 * Math.PI;
-        for (; xD > Math.PI;) xD -= 2 * Math.PI;
-        let uD = xD / Math.PI;
-        const pD = dD / Math.PI;
-        uD = .5 * uD + .5;
-        let zD = Math.round(uD * FD);
-        zD < 0 ? zD = 0 : zD >= FD && (zD = FD - 1);
-        let jD = Math.round(pD * kD);
-        jD < 0 ? jD = 0 : jD >= kD && (jD = kD - 1);
-        const tD = UD ? kD - jD - 1 : jD;
-        return {
-          r: JD[tD * FD * sD + zD * sD + 0],
-          g: JD[tD * FD * sD + zD * sD + 1],
-          b: JD[tD * FD * sD + zD * sD + 2]
-        }
+      const MI = [...gI].sort(((II, JI) => JI.split("/").length - II.split("/").length));
+      for (const xI of MI) try {
+        await (0, wI.B)(II, `${pI}/${xI}`)
+      } catch (uI) {
+        if (uI instanceof DOMException && "InvalidModificationError" === uI.name) continue;
+        throw uI
       }
     }
 
-    function UD(DD, JD, FD, kD, sD, UD) {
-      sD > 0 ? (sD = function(DD, JD) {
-        return JD > 1023 ? DD * Math.pow(2, 1023) * Math.pow(2, JD - 1023) : JD < -1074 ? DD * Math.pow(2, -1074) * Math.pow(2, JD + 1074) : DD * Math.pow(2, JD)
-      }(1, sD - 136), DD[UD + 0] = JD * sD, DD[UD + 1] = FD * sD, DD[UD + 2] = kD * sD) : (DD[UD + 0] = 0, DD[UD + 1] = 0, DD[UD + 2] = 0)
+    function LI(II) {
+      const JI = {
+        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
+      };
+      for (const pI of Object.values(EI.i)) JI[pI.specifier] = [`.${pI.typesVfsPath}`];
+      const iI = [];
+      for (const pI of II)
+        for (const II of Object.keys(pI.files)) iI.push(uI((0, gI.u)(pI.name, II)));
+      return JSON.stringify({
+        compilerOptions: {
+          allowJs: !0,
+          checkJs: !1,
+          strict: !1,
+          module: "ESNext",
+          moduleResolution: "bundler",
+          target: "ES2015",
+          noEmit: !0,
+          noLib: !0,
+          skipLibCheck: !0,
+          baseUrl: ".",
+          paths: JI
+        },
+        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
+        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...iI]
+      }, null, "\t") + "\n"
     }
-
-    function xD(DD, JD) {
-      let FD, kD = "";
-      for (let sD = JD; sD < DD.length - JD && (FD = String.fromCharCode(DD[sD]), "\n" != FD); sD++) kD += FD;
-      return kD
-    }
-
-    function dD(DD) {
-      let JD = xD(DD, 0);
-      if ("#" != JD[0] || "?" != JD[1]) throw "Bad HDR Format.";
-      let FD = !1,
-        kD = !1,
-        sD = 0;
-      do {
-        sD += JD.length + 1, JD = xD(DD, sD), "FORMAT=32-bit_rle_rgbe" == JD ? kD = !0 : 0 == JD.length && (FD = !0)
-      } while (!FD);
-      if (!kD) throw "HDR Bad header format, unsupported FORMAT";
-      sD += JD.length + 1, JD = xD(DD, sD);
-      const UD = /^-Y (.*) \+X (.*)$/g.exec(JD);
-      if (!UD || UD.length < 3) throw "HDR Bad header format, no size";
-      const dD = parseInt(UD[2]),
-        uD = parseInt(UD[1]);
-      if (dD < 8 || dD > 32767) throw "HDR Bad header format, unsupported size";
-      return sD += JD.length + 1, {
-        height: uD,
-        width: dD,
-        dataPosition: sD
-      }
-    }
-
-    function uD(DD, JD) {
-      return function(DD, JD) {
-        let FD = JD.height;
-        const kD = JD.width;
-        let sD, xD, dD, uD, zD, jD, tD, eD, yD = JD.dataPosition;
-        const hD = new ArrayBuffer(4 * kD),
-          rD = new Uint8Array(hD),
-          GD = new ArrayBuffer(JD.width * JD.height * 4 * 3),
-          BD = new Float32Array(GD);
-        for (; FD > 0;) {
-          if (sD = DD[yD++], xD = DD[yD++], dD = DD[yD++], uD = DD[yD++], 2 != sD || 2 != xD || 128 & dD || JD.width < 8 || JD.width > 32767) return pD(DD, JD);
-          if ((dD << 8 | uD) != kD) throw "HDR Bad header format, wrong scan line width";
-          for (jD = 0, eD = 0; eD < 4; eD++)
-            for (tD = (eD + 1) * kD; jD < tD;)
-              if (sD = DD[yD++], xD = DD[yD++], sD > 128) {
-                if (zD = sD - 128, 0 == zD || zD > tD - jD) throw "HDR Bad Format, bad scanline data (run)";
-                for (; zD-- > 0;) rD[jD++] = xD
-              } else {
-                if (zD = sD, 0 == zD || zD > tD - jD) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (rD[jD++] = xD, --zD > 0)
-                  for (let JD = 0; JD < zD; JD++) rD[jD++] = DD[yD++]
-              } for (eD = 0; eD < kD; eD++) sD = rD[eD], xD = rD[eD + kD], dD = rD[eD + 2 * kD], uD = rD[eD + 3 * kD], UD(BD, sD, xD, dD, uD, (JD.height - FD) * kD * 3 + 3 * eD);
-          FD--
-        }
-        return BD
-      }(DD, JD)
-    }
-
-    function pD(DD, JD) {
-      let FD = JD.height;
-      const kD = JD.width;
-      let sD, xD, dD, uD, pD, zD = JD.dataPosition;
-      const jD = new ArrayBuffer(JD.width * JD.height * 4 * 3),
-        tD = new Float32Array(jD);
-      for (; FD > 0;) {
-        for (pD = 0; pD < JD.width; pD++) sD = DD[zD++], xD = DD[zD++], dD = DD[zD++], uD = DD[zD++], UD(tD, sD, xD, dD, uD, (JD.height - FD) * kD * 3 + 3 * pD);
-        FD--
-      }
-      return tD
-    }
-    sD.FACE_LEFT = [new kD.l(-1, -1, -1), new kD.l(1, -1, -1), new kD.l(-1, 1, -1), new kD.l(1, 1, -1)], sD.FACE_RIGHT = [new kD.l(1, -1, 1), new kD.l(-1, -1, 1), new kD.l(1, 1, 1), new kD.l(-1, 1, 1)], sD.FACE_FRONT = [new kD.l(1, -1, -1), new kD.l(1, -1, 1), new kD.l(1, 1, -1), new kD.l(1, 1, 1)], sD.FACE_BACK = [new kD.l(-1, -1, 1), new kD.l(-1, -1, -1), new kD.l(-1, 1, 1), new kD.l(-1, 1, -1)], sD.FACE_DOWN = [new kD.l(1, 1, -1), new kD.l(1, 1, 1), new kD.l(-1, 1, -1), new kD.l(-1, 1, 1)], sD.FACE_UP = [new kD.l(-1, -1, -1), new kD.l(-1, -1, 1), new kD.l(1, -1, -1), new kD.l(1, -1, 1)];
-    class zD {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".hdr not supported in Cube."
-      }
-      loadData(DD, JD, FD) {
-        const kD = new Uint8Array(DD.buffer, DD.byteOffset, DD.byteLength),
-          sD = dD(kD),
-          UD = uD(kD, sD),
-          xD = sD.width * sD.height,
-          pD = new Float32Array(4 * xD);
-        for (let dD = 0; dD < xD; dD += 1) pD[4 * dD] = UD[3 * dD], pD[4 * dD + 1] = UD[3 * dD + 1], pD[4 * dD + 2] = UD[3 * dD + 2], pD[4 * dD + 3] = 1;
-        FD(sD.width, sD.height, JD.generateMipMaps, !1, (() => {
-          const DD = JD.vG();
-          JD.type = 1, JD.format = 5, JD._gammaSpace = !1, DD._uploadDataToTextureDirectly(JD, pD)
-        }))
-      }
+    async function XI(II) {
+      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+      const iI = new Set(JI.map((II => II.name))),
+        kI = Object.values(EI.i).flatMap((JI => {
+          const pI = uI(JI.typesVfsPath),
+            rI = `${xI(JI)}/package.json`;
+          return [...iI.has(JI.name) ? Object.entries(JI.files).map((iI => {
+            let [pI, rI] = iI;
+            return (0, wI.J)(II, uI((0, gI.u)(JI.name, pI)), rI)
+          })) : [], (0, wI.J)(II, pI, JI.types), (0, wI.J)(II, rI, eI(JI))]
+        }));
+      await Promise.all([(0, wI.J)(II, "node_modules/@bloxd/index.d.ts", pI.default), (0, wI.J)(II, "node_modules/@bloxd/globals.d.ts", mI.c), (0, wI.J)(II, "node_modules/@bloxd/lib.d.ts", rI.b), (0, wI.J)(II, "node_modules/@bloxd/package.json", MI), (0, wI.J)(II, "tsconfig.json", LI(JI)), ...kI]), await Promise.all(Object.values(EI.i).map((JI => DI(II, JI, iI.has(JI.name)))))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

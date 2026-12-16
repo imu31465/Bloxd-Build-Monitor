@@ -288,8 +288,27 @@
 
 .ShaderPackCard .ShaderPackCardTile {
   aspect-ratio: 3/2;
-  overflow: hidden;
   position: relative
+}
+
+.ShaderPackCard .ShaderPackCardTile .ShaderPackCardClip {
+  border-radius: inherit;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
+@supports not (aspect-ratio:1/1) {
+  .ShaderPackCard .ShaderPackCardTile .ShaderPackCardClip {
+    bottom: auto;
+    left: auto;
+    position: relative;
+    right: auto;
+    top: auto
+  }
 }
 
 .ShaderPackCard .ShaderPackCardLink {

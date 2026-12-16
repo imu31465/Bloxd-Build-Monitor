@@ -1,891 +1,503 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  7420: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => dD,
-      d: () => uD,
-      h: () => tD,
-      i: () => xD,
-      l: () => eD,
-      n: () => yD
+  7672: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => Li,
+      f: () => Ii,
+      j: () => vJ,
+      k: () => WJ,
+      o: () => Di,
+      q: () => Pi,
+      r: () => SJ
     });
-    var kD = FD(1725),
-      sD = FD(7423);
-    const UD = "skyblock_hub";
-
-    function xD() {
-      var DD;
-      const JD = (0, kD.d)();
-      return JD.gameNameWithVariation !== UD || null === JD.websocketUrl ? null : `${JD.websocketUrl} ${null!==(DD=JD.lobbyName)&&void 0!==DD?DD:""}`
-    }
-    const dD = new Map([
-        ["richest", "rich"],
-        ["skill_level_v2_foraging", "forag"],
-        ["skill_level_v2_combat", "combat"],
-        ["skill_level_v2_mining", "mining"],
-        ["skill_level_v2_farming", "farm"],
-        ["skill_level_v2_fishing", "fish"]
-      ]),
-      uD = "other",
-      pD = new Map;
-    let zD = null,
-      jD = new Map;
-
-    function tD() {
-      pD.clear(), zD = null
-    }
-
-    function eD(DD, JD, FD, kD) {
-      var UD, tD;
-      const eD = xD();
-      if (null === eD) return;
-      eD !== zD && (pD.clear(), zD = eD);
-      const yD = (0, sD.n)(DD, {}),
-        hD = "string" === typeof yD.opts ? yD.opts : null,
-        rD = "string" === typeof yD.top ? yD.top : null,
-        GD = JSON.stringify(null !== (UD = yD.around) && void 0 !== UD ? UD : null),
-        BD = function(DD) {
-          var JD;
-          const FD = null === (JD = (0, sD.n)(DD, null)) || void 0 === JD ? void 0 : JD.leaderboard;
-          return "string" === typeof FD ? FD : ""
-        }(hD),
-        LD = null !== (tD = dD.get(BD)) && void 0 !== tD ? tD : uD;
-      let SD = jD.get(LD);
-      void 0 === SD && (SD = {
-        rasters: 0,
-        first: 0,
-        same: 0,
-        top: 0,
-        around: 0,
-        opts: 0,
-        pixels: 0,
-        ms: 0
-      }, jD.set(LD, SD)), SD.rasters++, SD.pixels += JD * FD, SD.ms += kD;
-      const fD = pD.get(BD);
-      void 0 === fD ? SD.first++ : fD.text === DD ? SD.same++ : fD.top !== rD ? SD.top++ : fD.around !== GD ? SD.around++ : SD.opts++, pD.set(BD, {
-        text: DD,
-        top: rD,
-        around: GD
-      })
-    }
-
-    function yD() {
-      const DD = jD;
-      return jD = new Map, DD
-    }
-  },
-  7423: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => hD,
-      g: () => yD,
-      j: () => tD,
-      n: () => zD,
-      r: () => jD
-    });
-    var kD = FD(3853),
-      sD = FD(424);
-    const UD = 1024,
-      xD = 1536,
-      dD = 2 * kD.j + 1,
-      uD = new Intl.NumberFormat("en", {
-        maximumSignificantDigits: 15
-      }),
-      pD = 1.5;
-
-    function zD(DD, JD, FD) {
-      if ("string" !== typeof DD) return JD;
+    var pI = iI(3453);
+    const rI = Function.prototype.toString,
+      mI = RegExp.prototype.exec,
+      EI = Reflect.apply,
+      gI = Function.prototype.call,
+      wI = Function.prototype.apply,
+      MI = Function.prototype.bind,
+      uI = Object.defineProperty,
+      xI = Uint8Array;
+    let kI, eI;
+    try {
+      kI = globalThis.crypto, eI = void 0 === kI || null === kI ? void 0 : kI.getRandomValues
+    } catch {}
+    const PI = "bloxdBindApply";
+    let DI;
+    try {
+      const II = gI;
+      uI(II, PI, {
+        __proto__: null,
+        value: MI,
+        configurable: !0
+      });
       try {
-        const FD = JSON.parse(DD);
-        return FD && "object" === typeof FD ? FD : JD
-      } catch (kD) {
-        return void 0 !== FD && console.error(`Couldn't parse ${FD}`, kD), JD
+        DI = II[PI](wI)
+      } finally {
+        delete II[PI]
       }
-    }
+    } catch {}
+    const LI = 16,
+      XI = 256,
+      HI = 0,
+      qI = 1,
+      hI = 2,
+      ZI = 3;
+    let KI, yI = HI,
+      cI = EI,
+      nI = 0;
 
-    function jD(DD) {
-      return zD(DD, null, "a leaderboard's rows")
+    function CI(II, JI) {
+      return II === `function ${JI}() { [native code] }` || II === `function ${JI}() {\n    [native code]\n}`
     }
+    const FI = 0,
+      NI = 1,
+      AI = 2;
+    let VI = FI;
 
-    function tD(DD, JD) {
-      var FD, kD;
-      return null !== JD && void 0 !== JD ? JD : {
-        status: null !== (FD = DD.status) && void 0 !== FD ? FD : "loading",
-        entries: null !== (kD = DD.entries) && void 0 !== kD ? kD : []
-      }
-    }
-
-    function eD(DD, JD) {
-      return "number" === typeof DD && Number.isFinite(DD) && DD > 0 ? DD : JD
-    }
-
-    function yD(DD, JD) {
-      const FD = eD(DD.size, 1);
-      let kD = eD(DD.width, eD(2.5 * FD, 2.5)),
-        sD = eD(DD.height, eD(3.75 * FD, 3.75));
-      Number.isFinite(UD * sD / kD) && Number.isFinite(xD * kD / sD) || (kD = 2.5, sD = 3.75);
-      const dD = sD / kD,
-        uD = Math.max(1, Math.min(UD, JD / dD));
-      return {
-        width: kD,
-        height: sD,
-        layoutWidth: Math.max(UD, xD / dD),
-        layoutHeight: Math.max(xD, UD * dD),
-        pixelWidth: Math.round(uD),
-        pixelHeight: Math.round(Math.max(1, Math.min(JD, uD * dD)))
-      }
-    }
-
-    function hD(DD, JD, FD, xD, zD, jD) {
-      DD.setTransform(1, 0, 0, 1, 0, 0), DD.fillStyle = sD.F.defaultNameTagBackground, DD.fillRect(0, 0, JD, FD), DD.scale(JD / xD.layoutWidth, FD / xD.layoutHeight), DD.translate((xD.layoutWidth - UD) / 2, 0),
-        function(DD, JD, FD, UD) {
-          var xD, zD, jD, tD;
-          const {
-            top: eD,
-            around: yD,
-            showPlayerText: hD,
-            localPlayerDbId: BD
-          } = FD, {
-            whiteUiText: LD,
-            grayUiText: SD,
-            yellowUiText: fD
-          } = sD.F;
-          DD.textBaseline = "middle";
-          const nD = function(JD, FD, kD, sD, UD, xD) {
-              let dD = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              DD.font = `bold ${sD}px 'Jetbrains Mono', monospace`, DD.fillStyle = UD, DD.textAlign = dD;
-              let uD = JD.replace(/[\r\n\t]/g, " ");
-              if (DD.measureText(uD).width > xD) {
-                for (; uD.length > 0 && DD.measureText(`${uD}\u2026`).width > xD;) uD = uD.slice(0, -1);
-                uD += "\u2026"
-              }
-              DD.fillText(uD, FD, kD)
-            },
-            qD = JD => {
-              DD.fillStyle = LD, DD.globalAlpha = .15, DD.fillRect(24, JD, 976, 2), DD.globalAlpha = 1
-            },
-            ID = null === BD ? null : (0, sD.Dc)(BD),
-            cD = DD => null !== ID && DD.playerHash === ID,
-            CD = rD(eD.entries, kD.k),
-            ZD = "ready" === eD.status && CD.length > 0,
-            VD = null === yD ? [] : rD(yD.entries, dD),
-            bD = CD.some(cD),
-            TD = null === yD ? null : function(DD) {
-              const JD = DD;
-              if (!JD || !Number.isFinite(JD.rank) || !Number.isFinite(JD.tied) || !Number.isFinite(JD.total)) return null;
-              return JD
-            }(yD.standing),
-            iD = VD.find(cD),
-            mD = CD.find(cD),
-            KD = null === TD || void 0 === iD ? null : {
-              value: iD.value,
-              rank: TD.rank
-            },
-            ED = GD(CD, void 0 === mD || mD.value === (null === KD || void 0 === KD ? void 0 : KD.value) ? KD : null),
-            YD = GD(VD, KD),
-            MD = (DD, JD) => {
-              const FD = DD.findIndex(cD);
-              return FD >= 0 ? JD[FD] : null
-            },
-            ND = null !== (xD = null !== (zD = null === TD || void 0 === TD ? void 0 : TD.rank) && void 0 !== zD ? zD : MD(VD, YD)) && void 0 !== xD ? xD : MD(CD, ED);
-          DD.font = "bold 34px 'Jetbrains Mono', monospace";
-          const aD = [...ZD ? ED : [], ...bD ? [] : YD],
-            RD = Math.min(280, Math.max(0, ...aD.map((JD => DD.measureText(uD.format(JD)).width)))),
-            HD = RD <= 80,
-            oD = HD ? 80 : 32 + RD,
-            gD = HD ? 148 : oD + 28,
-            vD = 660 - gD;
-          nD(`TOP ${kD.k}  /  ALL TIME`, 24, 52, 28, SD, 976), nD(hD ? String(null !== (jD = JD.title) && void 0 !== jD ? jD : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, LD, 976), nD("RANK", 32, 174, 28, SD, gD - 40), nD("PLAYER", gD, 174, 28, SD, vD), nD(hD ? String(null !== (tD = JD.scoreLabel) && void 0 !== tD ? tD : "Score").slice(0, 24) : "Score", 992, 174, 28, SD, 304, "right"), qD(202);
-          const PD = (UD - 232) / (kD.k + pD + dD),
-            lD = 208 + kD.k * PD,
-            OD = lD + pD * PD,
-            QD = (JD, FD, kD, sD) => {
-              const UD = cD(JD);
-              DD.fillStyle = UD ? fD : LD, DD.globalAlpha = UD ? .15 : sD ? .035 : 0, DD.fillRect(24, kD - PD / 2 + 1, 976, PD - 2), DD.globalAlpha = 1;
-              const xD = UD ? fD : LD;
-              nD(uD.format(FD), oD, kD, 34, xD, HD ? 80 : RD, HD ? "center" : "right"), nD(hD ? String(JD.name).slice(0, 64) : "Player", gD, kD, 34, xD, vD);
-              const dD = uD.format(JD.value);
-              nD(DD.measureText(dD).width > 304 ? JD.value.toExponential(6) : dD, 992, kD, 34, xD, 304, "right")
+    function bI(II, JI, iI) {
+      if (VI === AI && yI === qI && ! function() {
+          const II = KI;
+          return nI >= XI && (cI(eI, kI, [II]), nI = 0), II[nI++] < 256 / LI
+        }()) return function(II, JI, iI) {
+        return cI(II, JI, iI ?? 0)
+      }(...arguments);
+      if (VI === FI || yI === hI) return EI(II, JI, iI);
+      let pI;
+      VI = FI;
+      try {
+        yI === HI && (yI = ZI, yI = function() {
+          const II = EI(rI, EI, []);
+          if (CI(II, "apply")) return hI;
+          if (null === EI(mI, /\(\.\.\.arguments\)/, [II]) && null === EI(mI, /^function\s*\(\.\.\.[\w$]+\)/, [II])) return hI;
+          if ("function" !== typeof DI || "function" !== typeof gI || "function" !== typeof wI || "function" !== typeof MI || "function" !== typeof uI || "function" !== typeof eI || "function" !== typeof xI || !CI(EI(rI, gI, []), "call") || !CI(EI(rI, wI, []), "apply") || !CI(EI(rI, MI, []), "bind") || !CI(EI(rI, uI, []), "defineProperty") || !CI(EI(rI, eI, []), "getRandomValues") || !CI(EI(rI, xI, []), "Uint8Array")) return hI;
+          const JI = DI,
+            iI = {},
+            pI = function(II) {
+              return this === iI && II === iI
             };
-          if (ZD)
-            for (const [kD, sD] of CD.entries()) QD(sD, ED[kD], 208 + (kD + .5) * PD, kD % 2 === 0);
-          else {
-            const DD = "error" === eD.status,
-              JD = DD ? "Couldn't load leaderboard" : "ready" === eD.status ? "No scores yet" : "Loading leaderboard\u2026",
-              FD = DD ? "Trying again shortly" : "ready" === eD.status ? "Be the first on the board!" : "Fetching the top players",
-              kD = (208 + lD) / 2;
-            nD(JD, 512, kD - 28, 40, DD ? sD.F.redUiText : LD, 960, "center"), nD(FD, 512, kD + 27, 30, SD, 960, "center")
+          try {
+            if (!0 !== JI(pI, iI, [iI])) return hI;
+            const II = new xI(XI);
+            JI(eI, kI, [II]), KI = II
+          } catch {
+            return hI
           }
-          const XD = lD + pD * PD / 2;
-          if (null === ND) qD(XD);
-          else {
-            const JD = null === TD ? 0 : TD.tied - 1,
-              FD = `YOUR RANK #${uD.format(ND)}${null===TD?"":` of ${uD.format(TD.total)}`}`;
-            DD.font = "bold 36px 'Jetbrains Mono', monospace";
-            const kD = Math.max(20, Math.min(36, Math.floor(34560 / DD.measureText(FD).width)));
-            nD(FD, 512, XD - (JD > 0 ? 15 : 0), kD, fD, 960, "center"), JD > 0 && nD(`Tied with ${uD.format(JD)} other${1===JD?"":"s"}`, 512, XD + 24, 24, SD, 960, "center")
-          }
-          if (null === yD) return;
-          const wD = OD + dD * PD / 2;
-          if (bD) nD(`You're in the top ${kD.k}!`, 512, wD, 40, fD, 960, "center");
-          else if (0 === VD.length) nD("You're not on this board yet", 512, wD, 34, SD, 960, "center");
-          else
-            for (const [kD, sD] of VD.entries()) QD(sD, YD[kD], OD + (kD + .5) * PD, kD % 2 === 0)
-        }(DD, zD, jD, xD.layoutHeight)
-    }
-
-    function rD(DD, JD) {
-      return Array.isArray(DD) ? DD.slice(0, JD).filter((DD => DD && Number.isFinite(DD.rank) && Number.isFinite(DD.value))) : []
-    }
-
-    function GD(DD, JD) {
-      const FD = [];
-      let kD = !1;
-      return DD.forEach(((sD, UD) => {
-        if (null !== JD && sD.value === JD.value) return void FD.push(JD.rank);
-        const xD = UD > 0 && sD.value === DD[UD - 1].value;
-        xD || (kD = 0 === UD && 1 !== sD.rank), FD.push(xD && !kD ? FD[UD - 1] : sD.rank)
-      })), FD
-    }
-  },
-  41229: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => kD
-    });
-    const kD = {
-      Nametag: 1,
-      MultilineText: 2,
-      Board: 3,
-      Leaderboard: 4
-    }
-  },
-  41231: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => XD,
-      f: () => ND,
-      i: () => HD
-    });
-    var kD = FD(41328),
-      sD = FD(7420),
-      UD = FD(1633),
-      xD = FD(41240);
-    const dD = 32;
-
-    function uD(DD) {
-      return Array.from(DD).length
-    }
-
-    function pD(DD) {
-      const JD = [""];
-      let FD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        kD = "";
-      const sD = () => {
-        JD.push(""), FD = 0, kD = ""
-      };
-      for (const UD of DD.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(UD)) sD();
-        else if (/^\s+$/.test(UD)) kD += UD;
-      else if (UD.length > 0) {
-        const DD = Array.from(UD);
-        FD > 0 && FD + kD.length + DD.length > dD && sD(), JD[JD.length - 1] += kD, FD += kD.length, kD = "";
-        for (const kD of DD) FD >= dD && sD(), JD[JD.length - 1] += kD, FD++
+          return cI = JI, qI
+        }()), pI = EI(II, JI, iI)
+      } catch (PI) {
+        throw yI = hI, PI
       }
-      return JD[JD.length - 1] += kD, JD
+      return VI = AI, pI
     }
-    var zD = FD(41248);
+    let WI = EI;
 
-    function jD(DD, JD, FD) {
-      const kD = "object" === typeof DD && null !== DD ? DD : {},
-        sD = function(DD, JD, FD) {
-          if (!Array.isArray(DD) || 0 === DD.length) return [];
-          const kD = [{
-            width: 0,
-            height: 0,
-            y: 0,
-            items: []
-          }];
-          for (const UD of (0, zD.i)(DD, zD.d.DEFAULT_FONT_SIZE, FD)) {
-            if ("text" !== UD.kind) {
-              kD[kD.length - 1].items.push({
-                content: UD,
-                chars: 1,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              });
-              continue
-            }
-            if (0 === UD.text.length) continue;
-            const DD = kD[kD.length - 1].items.reduce(((DD, JD) => DD + ("text" === JD.content.kind ? uD(JD.content.text) : JD.chars)), 0);
-            pD(UD.text, DD).forEach(((DD, JD) => {
-              JD > 0 && kD.push({
-                width: 0,
-                height: 0,
-                y: 0,
-                items: []
-              }), DD.length > 0 && kD[kD.length - 1].items.push({
-                content: {
-                  ...UD,
-                  text: DD
-                },
-                chars: DD.length,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              })
-            }))
-          }
-          let sD = zD.d.VERTICAL_PADDING / 2;
-          for (const UD of kD) {
-            if (0 === UD.items.length) continue;
-            const {
-              width: DD,
-              height: kD,
-              sizes: xD
-            } = (0, zD.f)(UD.items.map((DD => DD.content)), JD, FD);
-            UD.items.forEach(((DD, JD) => {
-              DD.size = xD[JD]
-            })), UD.width = DD, UD.height = kD, UD.y = sD, sD += kD + zD.d.LINE_SPACING
-          }
-          return kD
-        }(kD.content, JD, FD);
-      let UD = 0,
-        xD = zD.d.VERTICAL_PADDING,
-        dD = 0;
-      for (const uD of sD) {
-        UD = Math.max(UD, uD.width + 2 * zD.d.HORIZONTAL_PADDING), xD += uD.height + zD.d.LINE_SPACING;
-        for (const DD of uD.items) dD += DD.chars
-      }
-      const jD = "string" === typeof kD.backgroundColor ? kD.backgroundColor : "#22283b";
+    function GI() {
+      return (WI === EI ? 0 : 3) + VI
+    }
+
+    function jI() {
+      const II = GI();
+      return WI = EI, II
+    }
+
+    function oI(II) {
+      WI = II >= 3 ? bI : EI, VI = II % 3
+    }
+    const fI = Function.prototype.toString,
+      sI = Object.getOwnPropertyDescriptor,
+      tI = Object.prototype.hasOwnProperty,
+      SI = RegExp.prototype.exec,
+      TI = TextEncoder.prototype.encodeInto,
+      dI = String.prototype.startsWith,
+      aI = Number.prototype.toString,
+      OI = WeakMap.prototype.get,
+      YI = WeakMap.prototype.set,
+      RI = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      QI = new TextEncoder,
+      UI = new Uint8Array(1024),
+      lI = 9999999,
+      vI = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      zI = new WeakMap;
+
+    function BI(II) {
+      if ("function" !== typeof II) return "#a0.0";
+      const JI = WI(OI, zI, [II]);
+      if (void 0 !== JI) return JI;
+      const iI = WI(fI, II, []),
+        pI = iI.length > lI ? lI : iI.length,
+        rI = `#${function(II,JI){const iI=WI(SI,RI,[JI]);if(null===iI)return"s";const pI=iI[1];if("ProxyObject"===pI)return"p";if(""!==pI)return WI(dI,pI,["bound "])?"b":"n";try{const JI=sI(II,"name"),iI=void 0!==JI&&WI(tI,JI,["value"])?JI.value:void 0;return"string"===typeof iI&&WI(dI,iI,["bound "])?"b":"p"}catch{return"p"}}(II,iI)}${pI}.${function(II){const{written:JI}=WI(TI,QI,[II,UI]);let iI=2166136261;for(let pI=0;pI<JI;pI++)iI=(iI^UI[pI])>>>0,iI=iI+(iI<<1)+(iI<<4)+(iI<<7)+(iI<<8)+(iI<<24)>>>0;return WI(aI,iI,[36])}(iI)}`;
+      return WI(YI, zI, [II, rI]), rI
+    }
+    var IJ = iI(3472);
+
+    function JJ(II, JI) {
+      return "load" === JI ? `wb:${II}` : `wb:${II}:${JI}`
+    }
+
+    function iJ(II) {
+      if (II.length < 2 || "w" !== II[0] || "b" !== II[1]) return null;
+      if (2 === II.length) return "load";
+      if (3 === II.length || ":" !== II[2]) return null;
+      let JI = 3;
+      for (; JI < II.length && ":" !== II[JI];) JI++;
+      return JI === II.length ? "load" : pJ(II, JI + 1, "ahead") ? "ahead" : pJ(II, JI + 1, "reload") ? "reload" : "optional"
+    }
+
+    function pJ(II, JI, iI) {
+      if (II.length - JI !== iI.length) return !1;
+      for (let pI = 0; pI < iI.length; pI++)
+        if (II[JI + pI] !== iI[pI]) return !1;
+      return !0
+    }
+
+    function rJ(II) {
+      return "load" === iJ(II)
+    }
+    const mJ = Function.prototype.toString,
+      EJ = Object.getOwnPropertyDescriptor,
+      gJ = RegExp.prototype.exec,
+      wJ = Object.prototype.hasOwnProperty,
+      MJ = Set.prototype.has,
+      uJ = WeakMap.prototype.get,
+      xJ = WeakMap.prototype.set,
+      kJ = Reflect.get,
+      eJ = Object.getPrototypeOf,
+      PJ = Date.now,
+      DJ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function LJ(II, JI, iI) {
       return {
-        width: UD,
-        height: xD,
-        chars: dD,
-        draw: (DD, JD) => {
-          const kD = [];
-          if (DD.fillStyle = jD, DD.fillRect(0, 0, UD, xD), null === JD)
-            for (const UD of sD) UD.items.length > 0 && (0, zD.n)(UD.items.map((DD => DD.content)), 0, UD.y, UD.height, DD, FD, kD);
-          else {
-            let UD = 0;
-            for (const xD of sD)
-              for (const sD of xD.items) {
-                if (UD >= JD) break;
-                const dD = "text" === sD.content.kind ? {
-                  ...sD.content,
-                  text: sD.content.text.substring(0, JD - UD)
-                } : sD.content;
-                (0, zD.m)(dD, sD.size.x, xD.y, xD.height, DD, FD, kD, sD.size.width), UD += sD.chars
-              }
-          }(0, zD.j)(kD, DD)
-        }
+        code: II,
+        holder: JI,
+        key: iI,
+        ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
+        native: new RegExp(`^function (get )?${iI}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
-    var tD = FD(41260),
-      eD = FD(409);
 
-    function yD(DD) {
-      const JD = /(\d*\.?\d+)px/.exec(DD);
-      return JD ? Number(JD[1]) : null
+    function XJ() {
+      return DJ
     }
+    const HJ = DJ?.Instance.prototype,
+      qJ = DJ?.Memory.prototype;
 
-    function hD(DD) {
-      return DD.split(/[\s,]+/).pop()
+    function hJ() {
+      return qJ
     }
-    let rD = !1;
-    const GD = {
-        debug: !1,
-        align: "center",
-        vAlign: "middle",
-        fontSize: 14,
-        fontWeight: "",
-        fontStyle: "",
-        fontVariant: "",
-        font: "Arial",
-        lineHeight: null,
-        justify: !1,
-        drawText: function(DD, JD, kD, sD, UD, xD) {
-          if (UD <= 0 || xD <= 0 || this.fontSize <= 0) return {
-            height: 0
-          };
-          const {
-            fontStyle: dD,
-            fontVariant: uD,
-            fontWeight: pD,
-            fontSize: zD,
-            font: jD
-          } = this, tD = [dD, uD, pD, `${zD}px`, jD].filter(Boolean).join(" "), eD = [
-            [pD, `${zD}px`, hD(jD)].filter(Boolean).join(" "), `${zD}px sans-serif`
-          ], GD = DD.font, BD = function(DD, JD, FD) {
-            for (const kD of JD) {
-              DD.font = kD;
-              const JD = yD(DD.font),
-                sD = hD(kD);
-              if (null !== JD && Math.abs(JD - FD) <= .5 && DD.font.toLowerCase().includes(sD.toLowerCase())) return kD
-            }
-            return null
-          }(DD, [tD, ...eD], zD);
-          BD !== tD && function(DD, JD, kD) {
-            rD || (rD = !0, Promise.resolve().then((() => FD(1585))).then((FD => {
-              let {
-                zB: sD
-              } = FD;
-              sD(new Error("A canvas didn't take canvasTxt's font"), {
-                font: DD,
-                ej: JD,
-                drawnWith: null !== kD && void 0 !== kD ? kD : "the kept font, scaled"
-              })
-            })).catch((() => {})))
-          }(tD, GD, BD);
-          const LD = yD(DD.font);
-          if (null === BD && null !== LD && LD > 0) {
-            const FD = zD / LD;
-            DD.save();
-            try {
-              return DD.scale(FD, FD), {
-                height: this.drawLines(DD, JD, kD / FD, sD / FD, UD / FD, xD / FD, LD).height * FD
-              }
-            } finally {
-              DD.restore()
-            }
-          }
-          return this.drawLines(DD, JD, kD, sD, UD, xD, zD)
-        },
-        drawLines: function(DD, JD, FD, kD, sD, UD, xD) {
-          const dD = FD + sD,
-            uD = kD + UD;
-          let pD, zD = kD + UD / 2 + xD / 2;
-          "right" === this.align ? (pD = dD, DD.textAlign = "right") : "left" === this.align ? (pD = FD, DD.textAlign = "left") : (pD = FD + sD / 2, DD.textAlign = "center");
-          for (const eD of JD) {
-            DD.measureText(eD).width >= sD && (JD = JD.replace(eD, ""))
-          }
-          JD = (0, eD.R)(JD);
-          const jD = [],
-            tD = JD.split("\n"),
-            yD = this.justify ? DD.measureText("\u200a").width : 0;
-          tD.forEach((JD => {
-            let FD = DD.measureText(JD).width;
-            if (FD <= sD) jD.push(JD);
-            else {
-              let kD = JD;
-              const UD = sD;
-              let xD, dD, uD;
-              for (FD = DD.measureText(kD).width; FD > UD;) {
-                for (xD = 0, dD = 0, uD = ""; dD < UD;) xD++, uD = kD.substr(0, xD), dD = DD.measureText(uD).width;
-                xD--, uD = uD.substr(0, xD);
-                const JD = xD;
-                if (" " !== kD.substr(xD, 1)) {
-                  for (;
-                    " " !== kD.substr(xD, 1) && 0 !== xD;) xD--;
-                  0 === xD && (xD = JD), uD = kD.substr(0, xD)
-                }
-                uD = this.justify ? this.justifyLine(DD, uD, yD, "\u200a", sD) : uD, kD = kD.substr(xD), FD = DD.measureText(kD).width, jD.push(uD)
-              }
-              FD > 0 && jD.push(kD)
-            }
-          }));
-          const hD = this.lineHeight ? this.lineHeight : this.getTextHeight(DD, JD),
-            rD = hD * (jD.length - 1),
-            GD = rD / 2;
-          let BD = kD;
-          "top" === this.vAlign ? zD = kD + xD : "bottom" === this.vAlign ? (zD = uD - rD, BD = uD) : (BD = kD + UD / 2, zD -= GD), jD.forEach((JD => {
-            JD = JD.trim(), DD.fillText(JD, pD, zD), zD += hD
-          })), this.debug && (DD.lineWidth = 3, DD.strokeStyle = "#00909e", DD.strokeRect(FD, kD, sD, UD), DD.lineWidth = 2, DD.strokeStyle = "#f6d743", DD.beginPath(), DD.moveTo(pD, kD), DD.lineTo(pD, uD), DD.stroke(), DD.strokeStyle = "#ff6363", DD.beginPath(), DD.moveTo(FD, BD), DD.lineTo(dD, BD), DD.stroke());
-          return {
-            height: rD + hD
-          }
-        },
-        getTextHeight: function(DD, JD) {
-          const FD = DD.textBaseline;
-          DD.textBaseline = "bottom";
-          const {
-            actualBoundingBoxAscent: kD
-          } = DD.measureText(JD);
-          return DD.textBaseline = FD, kD
-        },
-        justifyLine: function(DD, JD, FD, kD, sD) {
-          const UD = JD.trim(),
-            xD = DD.measureText(UD).width,
-            dD = UD.split(/\s+/).length - 1,
-            uD = Math.floor((sD - xD) / FD);
-          if (dD <= 0 || uD <= 0) return UD;
-          const pD = Math.floor(uD / dD);
-          let zD = uD - dD * pD,
-            jD = [];
-          for (let tD = 0; tD < pD; tD++) jD.push(kD);
-          jD = jD.join("");
-          return UD.replace(/\s+/g, (DD => {
-            const JD = zD > 0 ? jD + kD : jD;
-            return zD--, DD + JD
-          }))
-        }
-      },
-      BD = 256,
-      LD = 1024,
-      SD = {
-        width: 1,
-        height: 7 / 8
-      };
-    var fD = FD(7423);
-    const nD = {
-      leaderboard: ""
-    };
-    var qD = FD(41337),
-      ID = FD(41229);
-    const cD = 2048,
-      CD = 256,
-      ZD = 10,
-      VD = 4,
-      bD = 65536,
-      TD = new TextDecoder;
-    let iD = qD.s,
-      mD = -1;
-    const KD = new Map,
-      ED = new Map;
-    let YD = 0;
-    const MD = new TextEncoder;
+    let ZJ, KJ;
+    try {
+      const II = globalThis.crypto,
+        JI = II?.subtle;
+      ZJ = II ? eJ(II) : void 0, KJ = JI ? eJ(JI) : void 0
+    } catch {}
 
-    function ND(DD, JD) {
-      const FD = MD.encode(JSON.stringify(JD)),
-        kD = new Uint8Array(FD.length + 1);
-      return kD[0] = DD, kD.set(FD, 1), kD
-    }
-    const aD = {
-        name: "Ag",
-        info: null,
-        colour: "default",
-        ranks: [],
-        effects: [],
-        health: .5,
-        Dp: null,
-        hideNameSeed: null
-      },
-      RD = [ND(ID.b.Nametag, aD), ND(ID.b.Nametag, {
-        ...aD,
-        info: {
-          content: [{
-            str: "Ag"
-          }],
-          subtitle: ["Ag"]
-        }
-      }), ND(ID.b.MultilineText, {
-        box: {
-          content: ["Ag"]
-        },
-        shown: null
-      }), ...kD.b.map(((DD, JD) => ND(ID.b.Board, {
-        shared: {
-          text: "Ag",
-          textSize: JD
-        },
-        w: 0,
-        h: 0
-      })))];
-
-    function HD(DD) {
-      qD.k.load().then((() => {
-        if (DD()) return;
-        const JD = "undefined" === typeof document ? (0, xD.f)(1, 1, {
-          willReadFrequently: !0
-        }) : document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        });
-        var FD;
-        JD && (FD = JD.canvas, RD.map((DD => XD(DD, FD))))
-      }))
-    }
-    let oD = qD.v;
-
-    function gD() {
-      KD.clear(), ED.clear()
-    }
-
-    function vD(DD, JD) {
-      const FD = DD.get(JD);
-      return void 0 !== FD && (DD.delete(JD), DD.set(JD, FD)), FD
-    }
-
-    function PD(DD, JD, FD) {
-      DD.set(JD, FD), DD.size > CD && DD.delete(DD.keys().next().value)
-    }
-
-    function lD(DD, JD, FD) {
-      if (DD === ID.b.Nametag) {
-        let DD = vD(KD, JD);
-        return void 0 === DD && (DD = (0, tD.c)(JSON.parse(JD), FD, iD), PD(KD, JD, DD)), DD
+    function yJ(II, JI) {
+      for (let iI = II; void 0 !== iI && null !== iI; iI = eJ(iI)) {
+        const II = EJ(iI, JI);
+        if (II) return II
       }
-      if (DD === ID.b.MultilineText) {
-        var sD;
-        const DD = JSON.parse(JD),
-          kD = JSON.stringify(null !== (sD = DD.box) && void 0 !== sD ? sD : null),
-          UD = "number" === typeof DD.shown ? DD.shown : null;
-        let xD = vD(ED, kD);
-        void 0 === xD && (xD = jD(DD.box, FD, iD), PD(ED, kD, xD));
-        const dD = null === UD ? null : Math.min(Math.max(0, Math.floor(UD)), xD.chars),
-          uD = xD;
-        return {
-          width: uD.width,
-          height: uD.height,
-          draw: DD => {
-            uD.draw(DD, dD)
-          }
-        }
-      }
-      if (DD === ID.b.Board) return function(DD, JD) {
-        var FD;
-        if (!JD.canSeePlayerWrittenText) return null;
-        const {
-          shared: sD,
-          w: UD = 0,
-          h: xD = 0
-        } = DD, dD = !UD;
-        let uD;
-        if (dD) {
-          var pD, zD;
-          uD = null !== (pD = null === sD || void 0 === sD || null === (zD = sD.text) || void 0 === zD ? void 0 : zD.toString()) && void 0 !== pD ? pD : ""
-        } else {
-          if ("string" !== typeof(null === sD || void 0 === sD ? void 0 : sD.text)) return null;
-          uD = sD.text
-        }
-        if ("" === uD.trim()) return null;
-        const jD = null !== (FD = null === sD || void 0 === sD ? void 0 : sD.textSize) && void 0 !== FD ? FD : 0,
-          tD = kD.b[jD].ingameFontSize;
-        let eD = SD,
-          yD = BD;
-        dD || (uD = (0, kD.r)(uD, jD, UD, xD), eD = (0, kD.z)(UD, xD), yD = Math.min(BD, LD / Math.max(eD.width, eD.height)));
-        const hD = Math.round(yD * eD.width),
-          rD = Math.round(yD * eD.height),
-          fD = yD / BD;
-        return {
-          width: hD,
-          height: rD,
-          draw: DD => {
-            GD.fontSize = tD * fD, GD.fontWeight = "bold", GD.font = "'Jetbrains Mono', monospace", GD.drawText(DD, uD, 0, (-10 - 7 * jD) * fD, hD, rD)
-          }
-        }
-      }(JSON.parse(JD), iD);
-      if (DD === ID.b.Leaderboard) return function(DD, JD, FD) {
-        var kD;
-        const sD = (0, fD.n)(DD.opts, nD),
-          UD = (0, fD.g)(sD, FD),
-          xD = {
-            top: (0, fD.j)(sD, (0, fD.r)(DD.top)),
-            around: null !== (kD = DD.around) && void 0 !== kD ? kD : null,
-            showPlayerText: JD.canSeePlayerWrittenText,
-            localPlayerDbId: JD.localPlayerDbId
-          };
-        return {
-          width: UD.pixelWidth,
-          height: UD.pixelHeight,
-          draw: DD => {
-            const {
-              a: JD,
-              d: FD
-            } = DD.getTransform();
-            (0, fD.e)(DD, Math.round(UD.pixelWidth * JD), Math.round(UD.pixelHeight * FD), UD, sD, xD)
-          }
-        }
-      }(JSON.parse(JD), iD, cD);
-      throw new Error(`unknown text plane kind ${DD}`)
     }
+    const cJ = [LJ("in", XJ, "instantiate", {
+      tier: "weighted",
+      onNamespace: !0
+    }), LJ("is", XJ, "instantiateStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), LJ("co", XJ, "compile", {
+      tier: "weighted",
+      onNamespace: !0
+    }), LJ("cs", XJ, "compileStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), LJ("mo", XJ, "Module", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), LJ("it", XJ, "Instance", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), LJ("me", XJ, "Memory", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), LJ("ex", (function() {
+      return HJ
+    }), "exports", {
+      isGetter: !0,
+      tier: "punished"
+    }), LJ("bu", hJ, "buffer", {
+      isGetter: !0,
+      tier: "punished"
+    }), LJ("gr", hJ, "grow", {
+      tier: "punished"
+    }), LJ("rc", (function() {
+      return "undefined" === typeof Response ? void 0 : Response.prototype
+    }), "clone"), LJ("cr", (function() {
+      return globalThis
+    }), "crypto", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), LJ("su", (function() {
+      return ZJ
+    }), "subtle", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), LJ("dg", (function() {
+      return KJ
+    }), "digest", {
+      tier: "punished",
+      inSecureContext: !0
+    })];
 
-    function OD(DD, JD) {
-      YD < ZD && (YD++, console.warn(`[bloxd-wasm-client] ${DD}`, JD))
-    }
-    const QD = 2 ** Math.floor(Math.log2(cD));
-
-    function XD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function nJ(II) {
+      let JI;
       try {
-        if (DD.length < 2) return [0, 0];
-        const uD = (0, xD.c)(JD);
-        if (!uD) return [0, 0];
-        const pD = oD();
-        pD !== mD && (mD = pD, gD());
-        const [zD] = DD, jD = TD.decode(DD.subarray(1));
-        zD !== ID.b.Board && zD !== ID.b.Leaderboard || (iD.boardDrawn(jD, zD === ID.b.Leaderboard), iD.canSeePlayerWrittenText && iD.glyphsShown(jD));
-        const tD = zD === ID.b.Leaderboard && (0, UD.n)("boards") ? performance.now() : null;
-        let eD;
-        uD.save();
-        try {
-          eD = lD(zD, jD, uD)
-        } finally {
-          uD.restore()
-        }
-        if (null === eD || !(eD.width > 0 && eD.height > 0)) return [0, 0];
-        const yD = Math.min(1, cD / eD.width, cD / eD.height),
-          hD = DD => kD ? function(DD) {
-            const JD = 2 ** Math.ceil(Math.log2(DD));
-            return Math.min(QD, JD - DD > DD - JD / 2 ? JD / 2 : JD)
-          }(DD) : Math.min(cD, Math.ceil(DD * yD)),
-          [rD, GD] = [hD(eD.width), hD(eD.height)];
-        ! function(DD, JD, FD, kD, sD) {
-          const UD = Math.max(DD.width, FD),
-            xD = Math.max(DD.height, kD),
-            dD = sD || UD * xD > Math.max(VD * FD * kD, bD),
-            [uD, pD] = dD ? [FD, kD] : [UD, xD];
-          uD === DD.width && pD === DD.height ? JD.clearRect(0, 0, uD, pD) : (DD.width = uD, DD.height = pD)
-        }(JD, uD, rD, GD, FD), uD.save();
-        try {
-          const [DD, JD] = kD ? [rD / eD.width, GD / eD.height] : [yD, yD];
-          1 === DD && 1 === JD || uD.scale(DD, JD), eD.draw(uD)
-        } finally {
-          uD.restore()
-        }
-        if (null !== tD) try {
-          (0, sD.l)(jD, rD, GD, performance.now() - tD)
-        } catch (dD) {
-          OD("could not count a leaderboard raster", dD)
-        }
-        return [rD, GD]
-      } catch (dD) {
-        OD("could not raster a text plane", dD);
-        try {
-          JD.width = 1
-        } catch {}
-        return [0, 0]
-      }
-    }
-  },
-  41328: (DD, JD, FD) => {
-    FD.d(JD, {
-      B: () => jD,
-      F: () => LD,
-      J: () => GD,
-      L: () => BD,
-      P: () => fD,
-      b: () => sD,
-      e: () => yD,
-      g: () => xD,
-      k: () => hD,
-      o: () => SD,
-      r: () => tD,
-      v: () => nD,
-      w: () => UD,
-      z: () => zD
-    });
-    var kD = FD(2673);
-    const sD = [{
-      numLines: 7,
-      charsPerLine: 16,
-      uiFontSize: 3.3,
-      ingameFontSize: 25
-    }, {
-      numLines: 5,
-      charsPerLine: 11,
-      uiFontSize: 4.6,
-      ingameFontSize: 36
-    }, {
-      numLines: 3,
-      charsPerLine: 7,
-      uiFontSize: 7.5,
-      ingameFontSize: 58
-    }];
-
-    function UD(DD) {
-      return (0, kD.r)(DD.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+        const iI = kJ(globalThis, II);
+        JI = "function" === typeof iI ? iI.prototype : void 0
+      } catch {}
+      return () => JI
     }
 
-    function xD(DD, JD) {
-      const {
-        numLines: FD,
-        charsPerLine: kD
-      } = sD[JD];
-      return qD(DD, FD, kD, !1)
+    function CJ(II, JI, iI) {
+      return iI.map((iI => LJ(II, JI, iI)))
     }
-    const dD = 7 / 8,
-      uD = .25,
-      pD = 8;
+    const FJ = LJ("rx", nJ("HTMLCanvasElement"), "getContext"),
+      NJ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      AJ = {
+        webgpu: [...CJ("gd", nJ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...CJ("gq", nJ("GPUQueue"), ["submit", "writeBuffer"]), ...CJ("ge", nJ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...CJ("gp", nJ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), FJ],
+        webgl: [...CJ("g2", nJ("WebGL2RenderingContext"), [...NJ, "drawArraysInstanced", "drawElementsInstanced"]), FJ],
+        webgl1: [...CJ("g1", nJ("WebGLRenderingContext"), NJ), FJ]
+      };
+    let VJ = [];
+    const bJ = new WeakMap;
 
-    function zD(DD, JD) {
-      return {
-        width: Math.min(DD, pD) - 2 * uD,
-        height: Math.min(JD, pD) - 2 * uD
+    function WJ(II, JI) {
+      const iI = jI();
+      try {
+        WI(xJ, bJ, [II, JI])
+      } finally {
+        oI(iI)
       }
     }
 
-    function jD(DD, JD, FD) {
-      const kD = zD(DD, JD),
-        {
-          numLines: UD,
-          charsPerLine: xD
-        } = sD[FD];
-      return {
-        numLines: Math.max(1, Math.floor(UD / dD * kD.height)),
-        charsPerLine: Math.max(1, Math.floor(xD * kD.width))
+    function GJ(II) {
+      try {
+        const JI = ki(II),
+          iI = WI(uJ, bJ, [JI]);
+        return BJ(iI, II) ? jJ(II, !0) : `${jJ(II,!1)}${BI(iI??JI)}`
+      } catch {
+        return `${jJ(II,!1)}${BI(void 0)}`
       }
     }
 
-    function tD(DD, JD, FD, kD) {
-      const {
-        numLines: sD,
-        charsPerLine: UD
-      } = jD(FD, kD, JD);
-      return qD(DD, sD, UD, !1)
-    }
-    const eD = Math.max(...sD.map(((DD, JD) => {
-        const {
-          numLines: FD,
-          charsPerLine: kD
-        } = jD(pD, pD, JD);
-        return FD * (3 * kD + 1)
-      }))),
-      yD = (Math.max(17e3, eD + 1e3), 32e3);
-
-    function hD(DD) {
-      return DD.slice(0, yD)
-    }
-    const rD = 512e3,
-      GD = 64,
-      BD = rD;
-
-    function LD(DD) {
-      const JD = Math.max(0, BD - DD);
-      return Math.min(rD, JD)
+    function jJ(II, JI) {
+      let {
+        code: iI,
+        key: pI
+      } = II;
+      return `wh:${iI}${JI?"-dbg":""}:${pI}`
     }
 
-    function SD(DD, JD) {
-      return DD.slice(0, LD(JD))
+    function oJ(II) {
+      return Object.values(AJ).flatMap((JI => JI.map((JI => jJ(JI, II)))))
     }
-    const fD = {
-      book: {
-        numLines: 13,
-        charsPerLine: 19,
-        uiFontSize: 1.95
-      },
-      wp: {
-        numLines: 1,
-        charsPerLine: 19,
-        uiFontSize: 1.95
-      },
-      nameTag: {
-        numLines: 1,
-        charsPerLine: 13,
-        uiFontSize: 4.6
+    const fJ = new Set(oJ(!0)),
+      sJ = new Set([...oJ(!1), ...fJ]),
+      tJ = jJ(FJ, !1);
+
+    function SJ(II) {
+      VJ = AJ[II]
+    }
+
+    function TJ(II) {
+      return WI(MJ, sJ, [II])
+    }
+
+    function dJ(II) {
+      return new Set(cJ.filter((JI => JI.tier === II)).map((II => `wh:${II.code}`)))
+    }
+    const aJ = dJ("punished"),
+      OJ = !1,
+      YJ = new Set(IJ.c),
+      RJ = dJ("weighted");
+
+    function QJ(II) {
+      return WI(MJ, RJ, [II])
+    }
+
+    function UJ(II) {
+      return WI(MJ, YJ, [II])
+    }
+
+    function lJ(II) {
+      return rJ(II) || WI(MJ, aJ, [II])
+    }
+
+    function vJ(II) {
+      const JI = jI();
+      try {
+        return rJ(II) || OJ && lJ(II)
+      } finally {
+        oI(JI)
       }
+    }
+
+    function zJ(II, JI) {
+      let {
+        isGetter: iI
+      } = JI;
+      const pI = EJ(II, iI ? "get" : "value");
+      return void 0 === pI ? void 0 : pI.value
+    }
+
+    function BJ(II, JI) {
+      let {
+        isConstructor: iI,
+        native: pI
+      } = JI;
+      return "function" === typeof II && (!(!iI && WI(wJ, II, ["prototype"])) && null !== WI(gJ, pI, [WI(mJ, II, [])]))
+    }
+
+    function Ii(II, JI) {
+      return BJ(II, LJ("", (() => {}), JI, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+        isConstructor: !0
+      } : {}))
+    }
+    let Ji = null,
+      ii = null;
+    const ri = {
+      __proto__: null
     };
+    let mi = 0,
+      Ei = null;
+    const gi = 24,
+      wi = 2e4;
 
-    function nD(DD, JD) {
-      const {
-        numLines: FD,
-        charsPerLine: kD
-      } = fD[JD];
-      return qD(DD, FD, kD, !1)
+    function Mi() {
+      try {
+        return globalThis.WebAssembly === DJ
+      } catch {
+        return !1
+      }
     }
 
-    function qD(DD, JD, FD, kD, sD) {
-      (sD || kD) && (DD = DD.slice(0, null !== sD && void 0 !== sD ? sD : JD * FD));
-      const UD = DD.split("\n");
-      if (UD.length > JD && UD.splice(JD, UD.length - JD), !kD)
-        for (let xD = 0; xD < UD.length; xD++) {
-          const DD = UD[xD];
-          DD.length > FD && (UD[xD] = DD.substring(0, FD), UD.length < JD && UD.splice(xD + 1, 0, DD.substring(FD)))
+    function ui(II) {
+      try {
+        return function(II) {
+          const {
+            holder: JI,
+            key: iI,
+            onNamespace: pI,
+            inSecureContext: rI
+          } = II, mI = JI(), EI = yJ(mI, iI);
+          if (!EI) return !(rI && !0 === globalThis.isSecureContext);
+          const gI = zJ(EI, II);
+          if (!BJ(gI, II)) return !1;
+          if (pI) {
+            const JI = globalThis.WebAssembly;
+            if (JI !== mI && null !== JI && ("object" === typeof JI || "function" === typeof JI)) {
+              const pI = kJ(JI, iI);
+              return pI === gI || void 0 === pI || BJ(pI, II)
+            }
+          }
+          return !0
+        }(II)
+      } catch {
+        return !1
+      }
+    }
+
+    function xi(II) {
+      const JI = `wh:${II.code}`;
+      if ("punished" === II.tier) return JI;
+      try {
+        return `${JI}${BI(ki(II))}`
+      } catch {
+        return `${JI}${BI(void 0)}`
+      }
+    }
+
+    function ki(II) {
+      const JI = yJ(II.holder(), II.key),
+        iI = void 0 === JI ? void 0 : zJ(JI, II);
+      return II.onNamespace && !Mi() && BJ(iI, II) ? kJ(globalThis.WebAssembly, II.key) : iI
+    }
+
+    function ei(II) {
+      if (lJ(II)) return 5;
+      const JI = function(II) {
+        const JI = WI(SI, vI, [II]);
+        return null === JI ? II : JI[1]
+      }(II);
+      return QJ(JI) ? 4 : UJ(II) ? 3 : TJ(JI) ? function(II) {
+        return WI(MJ, fJ, [II])
+      }(JI) ? -1 : JI === tJ ? 0 : 1 : 2
+    }
+
+    function Pi() {
+      const II = function() {
+        const II = GI();
+        return yI === HI || yI === qI ? (WI = bI, VI = NI) : WI = EI, II
+      }();
+      try {
+        if (null === Ji || !lJ(Ji)) {
+          const II = function() {
+            if (void 0 === DJ) return null;
+            let II = Mi() ? null : "wh:wa";
+            const JI = JI => {
+              null !== JI && (null === II || ei(JI) > ei(II)) && (II = JI)
+            };
+            for (let iI = 0; iI < cJ.length; iI++) {
+              const II = cJ[iI];
+              void 0 === II || ui(II) || JI(xi(II))
+            }
+            JI((0, IJ.p)());
+            for (let iI = 0; iI < VJ.length; iI++) {
+              const II = VJ[iI];
+              void 0 === II || ui(II) || JI(GJ(II))
+            }
+            return II
+          }();
+          (null === Ji || null !== II && ei(II) > ei(Ji)) && (Ji = II)
         }
-      return UD.join("\n")
+      } finally {
+        oI(II)
+      }
+    }
+
+    function Di(II, JI) {
+      if ("load" === JI) return void(ii ??= JJ(II, JI));
+      const iI = JJ(II, JI);
+      for (let pI = 0; pI < mi; pI++)
+        if (ri[pI] === iI) return;
+      mi < gi && (ri[mi++] = iI)
+    }
+
+    function Li() {
+      let II = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== ii) return ii;
+      if (II && Pi(), null !== Ji) return Ji;
+      if (void 0 === DJ) return "wn:unsupported";
+      const JI = (0, pI.q)();
+      return null === JI ? function(II) {
+        if (0 === mi) return null;
+        if (II || null === Ei) {
+          let II = 0;
+          try {
+            II = (PJ() / wi | 0) % mi
+          } catch {}
+          Ei = ri[II] ?? ri[0]
+        }
+        return Ei
+      }(II) : `wn:${JI}`
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,597 +1,323 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  38972: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => SD,
-      e: () => fD,
-      h: () => LD
+  69286: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      MobPreview: () => xI
     });
-    var kD = FD(1319),
-      sD = FD.n(kD),
-      UD = FD(1988),
-      xD = FD(693),
-      dD = FD(4090),
-      uD = FD(1447),
-      pD = FD(2227),
-      zD = FD(1862),
-      jD = FD(2845),
-      tD = FD(2342),
-      eD = FD(2445),
-      yD = FD(4494),
-      hD = FD(3881),
-      rD = FD(4664),
-      GD = FD(5112),
-      BD = FD(1349);
+    var pI = iI(66),
+      rI = iI(1427),
+      mI = iI.n(rI),
+      EI = iI(42162),
+      gI = iI(39196),
+      wI = iI(42143),
+      MI = iI(1453);
 
-    function LD(DD, JD) {
-      (0, pD.usePurchasesAllowed)(), (0, rD.k)();
-      const FD = JD && (0, UD.g)(xD.d.id, Date.now());
-      return (0, hD.o)() && (!DD || FD)
+    function uI(II) {
+      return gI.g.openMob(II)
     }
-
-    function SD(DD) {
+    const xI = (0, pI.memo)((function(II) {
       let {
-        waitingCount: JD,
-        hasHyperRank: FD,
-        accruing: kD
-      } = DD;
-      const {
-        t: pD
-      } = (0, uD.I)(), tD = LD(FD, kD), hD = kD && (0, UD.g)(xD.d.id, Date.now()), rD = (0, GD.i)(tD && hD);
-      if (!tD) return null;
-      const SD = () => {
-          (0, yD.e)({
-            productId: dD.h.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        nD = sD()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: rD
-        });
-      return FD ? (0, BD.jsxs)("div", {
-        className: nD,
-        children: [(0, BD.jsxs)(zD.w, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: SD,
-          children: [eD.e, " ", pD("homePage:giftHyperRank")]
-        }), rD && (0, BD.jsx)(GD.e, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, BD.jsxs)("div", {
-        className: nD,
-        children: [JD > 0 && (0, BD.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === JD ? pD("seasonPass:hyperRewardWaiting") : pD("seasonPass:hyperRewardsWaiting", {
-            count: JD
-          })
-        }), (0, BD.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, BD.jsxs)(zD.w, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              fD("seasonPass")
-            },
-            children: [(0, BD.jsx)(jD.e, {}), " ", pD("homePage:getHyperRank")]
-          }), JD > 0 && (0, BD.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: JD
-          })]
-        }), hD && (0, BD.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, BD.jsxs)(zD.X, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: pD("homePage:giftHyperRank"),
-            onClick: SD,
-            children: [eD.e, rD ? (0, BD.jsxs)(BD.Fragment, {
-              children: [(0, BD.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", pD("homePage:giftHyperRank")]
-              }), (0, BD.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", pD("general:gift")]
-              })]
-            }) : (0, BD.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", pD("general:gift")]
-            })]
-          }), rD && (0, BD.jsx)(GD.e, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
-        })]
+        mobType: JI,
+        variation: iI = null,
+        animation: rI = wI.j,
+        className: gI
+      } = II;
+      const xI = (0, pI.useRef)(null),
+        kI = (0, pI.useMemo)((() => ({
+          mobType: JI,
+          variation: iI,
+          animation: rI
+        })), [JI, iI, rI]);
+      return (0, EI.d)(xI, uI, kI), (0, MI.jsx)("div", {
+        className: mI()("MobPreview", gI),
+        ref: xI
       })
-    }
+    }))
+  },
+  42162: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI
+    });
+    var pI = iI(66),
+      rI = iI(5779);
 
-    function fD(DD) {
-      (0, UD.g)(xD.d.id, Date.now()) ? (0, yD.e)({
-        productId: dD.h.id,
-        start: "me",
-        source: DD
-      }) : (0, tD.m)({
-        mode: "self",
-        source: DD,
-        openItem: "superRank"
-      })
+    function mI(II, JI, iI) {
+      const mI = (0, pI.useRef)(null),
+        {
+          width: EI,
+          height: gI
+        } = (0, rI.c)(II);
+      (0, pI.useEffect)((() => {
+        const iI = JI(II.current);
+        return mI.current = iI, () => {
+          iI.close(), mI.current = null
+        }
+      }), [II, JI]), (0, pI.useEffect)((() => {
+        EI <= 0 || gI <= 0 || mI.current.resize(EI, gI)
+      }), [EI, gI]), (0, pI.useEffect)((() => {
+        mI.current.show(iI)
+      }), [iI])
     }
   },
-  38955: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => WD,
-      h: () => lD,
-      l: () => PD,
-      m: () => vD
+  42143: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => kI,
+      f: () => xI,
+      j: () => wI
     });
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(4956),
-      dD = FD(4706),
-      uD = FD(702);
-    var pD = FD(1447),
-      zD = FD(1748),
-      jD = FD(4915),
-      tD = FD(5123),
-      eD = FD(5147),
-      yD = FD(4987),
-      hD = FD(1788),
-      rD = FD(1558),
-      GD = FD(4682),
-      BD = FD(4701),
-      LD = FD(4720),
-      SD = FD(1385),
-      fD = FD(4766),
-      nD = FD(2845),
-      qD = FD(4975),
-      ID = FD(2227),
-      cD = FD(2114),
-      CD = FD(2449),
-      ZD = FD(1862),
-      VD = FD(2983),
-      bD = FD(6440),
-      TD = FD(38963),
-      iD = FD(4401),
-      mD = FD(4407),
-      KD = FD(3876),
-      ED = FD(1349);
+    var pI = iI(42152),
+      rI = iI(42145);
 
-    function YD(DD) {
-      let {
-        reward: JD
-      } = DD;
-      const {
-        t: FD
-      } = (0, pD.I)(), {
-        userContext: kD
-      } = (0, SD.b)(), sD = (0, KD.d)(), UD = kD.getOwnedCosmeticPacks(), xD = (0, jD.p)(JD);
-      if ("cosmetic" !== JD.kind || null === JD.pack || !UD.includes(JD.pack) || null === xD) return null;
-      const dD = function(DD, JD, FD) {
-        if (0 === Object.keys(FD.cosmetics).length) return null === FD.emote ? null : (0, iD.x)(DD).includes(FD.emote) ? [] : [
-          ["emote", (0, iD.h)(DD, FD.emote)]
-        ];
-        const kD = (0, mD.b)(DD.dailyDrop, JD);
-        return (0, iD.l)(FD.cosmetics, DD.getPlayerCosmetics(), JD, ((DD, JD) => (0, mD.e)(kD, DD, JD)))
-      }(kD, UD, xD);
-      if (null === dD) return null;
-      const uD = 0 === dD.length;
-      return (0, ED.jsxs)(ZD.h, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: uD,
-        onClick: () => {
-          (0, TD.c)(kD, dD), sD()
-        },
-        children: [uD && (0, ED.jsx)(hD.e, {
-          name: "check"
-        }), FD(uD ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
+    function mI(II, JI) {
+      let [iI, pI, rI] = II;
+      return [0, .5, 1].map((II => ({
+        timeFraction: II,
+        rotation: {
+          ci: "catmull-rom-spline",
+          point: [iI, pI, rI + (.5 === II ? JI : 0)]
+        }
+      })))
     }
-    var MD = FD(38968),
-      ND = FD(38972),
-      aD = FD(4983);
 
-    function RD(DD) {
-      let {
-        reward: JD,
-        rewardKey: FD,
-        tileState: sD,
-        claiming: UD,
-        hasHyperRank: xD,
-        skipPrice: dD,
-        confirmedSkipPrice: uD,
-        boostChoice: zD,
-        onClaim: jD,
-        closePreview: tD,
-        reopenPreview: eD
-      } = DD;
-      const {
-        t: yD,
-        selectedLanguage: rD
-      } = (0, pD.I)(), GD = (0, ID.usePurchasesAllowed)(), [BD, LD] = (0, kD.useState)(!1), [SD, fD] = (0, kD.useState)(null), qD = (0, kD.useRef)(!1), TD = (0, kD.useRef)(!0), iD = (0, kD.useRef)(FD);
-      iD.current = FD;
-      const {
-        tier: mD
-      } = FD, KD = (0, aD.b)(JD);
-      (0, kD.useEffect)((() => (TD.current = !0, () => {
-        TD.current = !1
-      })), []), (0, kD.useEffect)((() => {
-        null === uD || qD.current || (qD.current = !0, LD(!0), (0, MD.d)(mD, uD).then((DD => {
-          TD.current ? (LD(!1), fD(DD)) : null !== DD && cD.h.showMessage({
-            translationKey: DD
-          })
-        })))
-      }), [uD, mD]);
-      return (0, ED.jsxs)(ED.Fragment, {
-        children: [(0, ED.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === sD && (0, ED.jsx)(YD, {
-            reward: JD
-          }), "claimable" === sD && (0, ED.jsx)(ZD.q, {
-            loading: UD,
-            padDefaultFocus: !0,
-            onClick: () => {
-              jD(zD ? "use" : void 0)
-            },
-            children: yD(zD ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== dD || BD) && (0, ED.jsx)(ZD.q, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: BD,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== dD && (async DD => {
-                tD();
-                const FD = await (0, MD.b)(yD, rD.code, JD, mD, DD);
-                eD(FD ? DD : null)
-              })(dD)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${mD}:${dD}`
-            },
-            children: (0, ED.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [yD("seasonPass:skipToTier", {
-                tier: mD
-              }), (0, ED.jsx)("span", {
-                children: "\xb7"
-              }), (0, ED.jsx)(CD.d, {
-                amount: null !== dD && void 0 !== dD ? dD : uD
-              })]
-            })
-          }), !xD && GD && (0, ED.jsxs)(ZD.w, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              tD(), (0, ND.e)(`seasonPassLocked:${KD}`)
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: KD
-            },
-            children: [(0, ED.jsx)(nD.e, {}), " ", yD("homePage:getHyperRank")]
-          })]
-        }), "claimable" === sD && zD && (0, ED.jsxs)(VD.c, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: UD,
-          onClick: () => {
-            const DD = FD;
-            jD("save").then((JD => {
-              const FD = iD.current;
-              JD && TD.current && FD.tier === DD.tier && FD.track === DD.track && tD()
-            }))
+    function EI(II, JI, iI) {
+      return {
+        Hi: 3200,
+        loop: !0,
+        Zi: {
+          Root: {
+            timeline: [0, .5, 1].map((II => ({
+              timeFraction: II,
+              position: {
+                ci: "catmull-rom-spline",
+                point: [0, .5 === II ? .18 : 0, 0]
+              }
+            })))
           },
-          children: [(0, ED.jsx)(bD.b, {}), yD("seasonPass:saveForLater")]
-        }), null !== SD && (0, ED.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, ED.jsx)(hD.e, {
-            name: "triangle-exclamation"
-          }), " ", yD(SD)]
-        })]
-      })
-    }
-    var HD = FD(5141),
-      oD = FD(4632);
-    let gD = null;
-
-    function vD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      PD((0, ED.jsx)(QD, {
-        reward: DD,
-        rewardKey: JD,
-        confirmedSkipPrice: FD
-      }))
-    }
-
-    function PD(DD) {
-      const JD = zD.NotificationProvider.showCustomPopup({
-        body: DD
-      });
-      gD = JD, JD.getResult().finally((() => {
-        gD === JD && (gD = null)
-      }))
-    }
-
-    function lD() {
-      var DD;
-      null === (DD = gD) || void 0 === DD || DD.tearDownNotification()
-    }
-    const OD = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function QD(DD) {
-      var JD;
-      let {
-        reward: FD,
-        rewardKey: sD,
-        confirmedSkipPrice: dD
-      } = DD;
-      const {
-        t: uD,
-        selectedLanguage: zD
-      } = (0, pD.I)(), {
-        userContext: GD
-      } = (0, SD.b)(), BD = (0, eD.d)("listen"), fD = "loaded" === BD.status ? BD.view : null, ID = (0, jD.v)(FD), cD = (0, kD.useMemo)((() => null === ID ? (0, jD.p)(FD) : null), [FD, ID]), {
-        tier: CD,
-        track: ZD
-      } = sD, VD = null !== fD && CD === fD.config.tierCount, bD = null !== (JD = null === fD || void 0 === fD ? void 0 : fD.tileState(sD)) && void 0 !== JD ? JD : null, TD = (0, yD.e)((0, jD.k)(FD)), iD = (0, HD.y)(), mD = "superGemBonus" === FD.kind && "claimed" === bD ? FD.bundleSku : null, {
-        bonuses: KD,
-        loading: YD
-      } = (0, oD.c)(null !== mD), MD = null === mD ? void 0 : KD.get(mD), ND = (null === MD || void 0 === MD ? void 0 : MD.track) === ZD ? "held" : bD;
-      return (0, ED.jsxs)("div", {
-        className: UD()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${ZD}`, {
-          SeasonPassRewardPreviewFinal: VD
-        }),
-        children: [(0, ED.jsx)(rD.c, {
-          children: (0, jD.j)(FD, uD, zD.code)
-        }), (0, ED.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, ED.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: uD("seasonPass:previewTier", {
-              tier: CD
-            })
-          }), (0, ED.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === ZD ? (0, ED.jsx)(nD.e, {}) : (0, ED.jsx)(hD.e, {
-              name: "star"
-            }), uD("hyper" === ZD ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), VD && (0, ED.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: uD("seasonPass:finalReward")
-          })]
-        }), (0, ED.jsxs)("div", {
-          className: UD()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== TD.src
-          }),
-          style: null !== TD.src ? {
-            "--previewGameArt": `url("${TD.src}")`
-          } : void 0,
-          children: [null !== ID && (0, ED.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, ED.jsx)(LD.d, {
-              profileEffect: ID,
-              name: GD.getPlayerName(),
-              cosmetics: GD.getPlayerCosmetics()
-            })
-          }), null !== cD && (0, ED.jsx)(WD, {
-            outfit: cD
-          }), null === ID && null === cD && (0, ED.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, ED.jsx)(qD.d, {
-              reward: FD
-            })
-          })]
-        }), null !== fD && null !== bD && "empty" !== bD && (0, ED.jsxs)(ED.Fragment, {
-          children: [!YD && null !== ND && "empty" !== ND && (0, ED.jsxs)("div", {
-            className: UD()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${ND}`),
-            children: [(0, ED.jsx)(hD.e, {
-              name: OD[ND]
-            }), XD(uD, fD, sD, ND, FD)]
-          }), (0, ED.jsx)(RD, {
-            reward: FD,
-            rewardKey: sD,
-            tileState: bD,
-            claiming: "loaded" === BD.status && BD.claimingKeys.has((0, tD.s)(sD)),
-            hasHyperRank: fD.state.hasHyperRank,
-            skipPrice: (0, tD.o)(fD) && ("free" === ZD || fD.state.hasHyperRank) ? (0, xD.j)(fD.config, fD.state.xp, CD) : null,
-            confirmedSkipPrice: dD,
-            boostChoice: (0, tD.p)(FD, fD, iD),
-            onClaim: DD => eD.b.claim(sD, DD),
-            closePreview: lD,
-            reopenPreview: DD => {
-              vD(FD, sD, DD)
-            }
-          })]
-        })]
-      })
-    }
-
-    function XD(DD, JD, FD, kD, sD) {
-      let {
-        tier: UD,
-        track: xD
-      } = FD;
-      const dD = "hyper" === xD && !JD.state.hasHyperRank;
-      switch (kD) {
-        case "held":
-          return "superGemBonus" === sD.kind ? DD("superGemBonuses:previewHeld", {
-            bonus: sD.bonusGems.toLocaleString()
-          }) : DD("seasonPass:claimed");
-        case "claimed":
-          return DD("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === sD.kind ? DD("superGemBonuses:previewClaimable") : DD("seasonPass:previewClaimable");
-        case "needsHyper":
-          return DD("seasonPass:previewNeedsHyper");
-        default:
-          return (0, tD.o)(JD) ? DD(dD ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: UD
-          }) : DD("seasonPass:seasonOver")
-      }
-    }
-
-    function wD(DD) {
-      return void 0 !== DD && !((JD = DD).endsWith("_none") || JD === uD.f);
-      var JD
-    }
-
-    function WD(DD) {
-      let {
-        outfit: JD,
-        fallback: FD
-      } = DD;
-      const {
-        userContext: sD
-      } = (0, SD.b)(), UD = (0, kD.useRef)(null), {
-        previewEmote: xD,
-        playEmote: uD
-      } = (0, fD.e)(), [pD, zD] = (0, kD.useState)(!1), jD = JD.emote, tD = wD(JD.cosmetics.cape) || wD(JD.cosmetics.back) ? dD.c.showcase.yaw : null;
-      return pD && void 0 !== FD ? FD : (0, ED.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, ED.jsx)(kD.Suspense, {
-          fallback: null !== FD && void 0 !== FD ? FD : (0, ED.jsx)(BD.e, {
-            framing: "showcase",
-            turntableFromYaw: tD
-          }),
-          children: (0, ED.jsx)(GD.b, {
-            ref: UD,
-            framing: "showcase",
-            forcedCosmetics: JD.cosmetics,
-            turntableFromYaw: tD,
-            Qp: xD.id,
-            emotePlaySeq: xD.seq,
-            onReady: () => {
-              var DD, JD;
-              null === (DD = UD.current) || void 0 === DD || DD.resetCamera(), null === (JD = UD.current) || void 0 === JD || JD.setAllCosmetics(sD.getPlayerCosmetics())
-            },
-            onDrawn: () => {
-              null !== jD && uD(jD)
-            },
-            onSetupFailed: () => {
-              zD(!0)
-            }
-          })
-        })
-      })
-    }
-  },
-  38968: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => zD,
-      d: () => jD
-    });
-    FD(5120);
-    var kD = FD(1902),
-      sD = FD(2326),
-      UD = FD(4915),
-      xD = FD(5147),
-      dD = FD(4518),
-      uD = FD(4975),
-      pD = FD(1349);
-
-    function zD(DD, JD, FD, kD, sD) {
-      const xD = (0, pD.jsxs)(pD.Fragment, {
-        children: [(0, pD.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, pD.jsx)(uD.d, {
-            reward: FD
-          })
-        }), (0, pD.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, pD.jsx)("b", {
-            children: DD("seasonPass:skipCardTitle", {
-              tier: kD
-            })
-          }), (0, pD.jsx)("span", {
-            children: DD("seasonPass:skipCardDetail", {
-              reward: (0, UD.j)(FD, DD, JD)
-            })
-          })]
-        })]
-      });
-      return (0, dD.j)(DD("seasonPass:skipTitle"), xD, sD, "seasonPassSkip")
-    }
-    async function jD(DD, JD) {
-      const FD = await xD.b.skipToTier(DD, JD);
-      return sD.premiumCurrencyWalletStore.refresh(), null === FD && (0, kD.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${DD}:${JD}`
-      }), FD
-    }
-  },
-  38963: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => dD,
-      e: () => xD
-    });
-    var kD = FD(2711),
-      sD = FD(1927);
-    const UD = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
-      }
-      save(DD, JD) {
-        DD !== this.userContext && this.sendHeld(), this.userContext = DD;
-        for (const [kD, sD] of JD) this.pending.set(kD, sD);
-        if (null !== this.timer) return;
-        const FD = this.lastSentAt + 1100 - Date.now();
-        FD <= 0 ? this.send(DD) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), FD), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(DD) {
-        const JD = Array.from(this.pending, (DD => {
-          let [JD, FD] = DD;
-          return {
-            BD: JD,
-            LD: FD
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((II => ({
+              timeFraction: II,
+              rotation: {
+                ci: "catmull-rom-spline",
+                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: mI(II, iI)
+          },
+          ArmRightMesh: {
+            timeline: mI(JI, -iI)
           }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now();
-        const FD = this.heldWaiters;
-        this.heldWaiters = [];
-        const kD = sD.b.updateCosmetics(DD, JD).then((() => !0), (DD => (console.error("Failed to update cosmetics", DD), !1))),
-          UD = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([UD, kD]).then((DD => {
-          let [JD, FD] = DD;
-          return this.sendsInFlight--, JD && FD
-        })), this.inFlight.then((DD => {
-          for (const JD of FD) JD(DD)
+        }
+      }
+    }
+    const gI = EI([0, 0, 0], [0, 0, 0], .07),
+      wI = (0, rI.b)((0, pI.h)(gI), "mobIdle"),
+      MI = EI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      uI = EI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xI = (0, rI.b)((0, pI.h)(MI), "gunReady"),
+      kI = (0, rI.b)((0, pI.h)(uI), "gunAimed")
+  },
+  39205: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => EI,
+      f: () => uI
+    });
+    var pI = iI(2129),
+      rI = iI(4984),
+      mI = iI(5007);
+
+    function EI(II) {
+      var JI;
+      return {
+        ...rI.e.store,
+        yaw: rI.e.store.yaw + (null !== (JI = pI.d[II].previewYaw) && void 0 !== JI ? JI : 0)
+      }
+    }
+
+    function gI(II, JI) {
+      II instanceof Promise ? II.then(JI).catch((II => {
+        console.error("Couldn't open the preview", II)
+      })) : JI(II)
+    }
+    class wI {
+      constructor(II) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, gI(II, (II => {
+          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
         }))
       }
-      whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((DD => {
-          this.heldWaiters.push(DD)
+      show(II) {
+        var JI;
+        this.view = II, null === (JI = this.opened) || void 0 === JI || JI.show(II)
+      }
+      resize(II, JI) {
+        var iI;
+        this.size = {
+          width: II,
+          height: JI
+        }, null === (iI = this.opened) || void 0 === iI || iI.resize(II, JI)
+      }
+      close() {
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+      }
+    }
+    class MI {
+      constructor(II) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), gI(II, (II => {
+          if (this.closed) II.close();
+          else {
+            this.opened = II, null !== this.size && II.resize(...this.size);
+            for (const [JI, iI] of this.cosmetics) II.setCosmetic(JI, iI);
+            null !== this.armour && II.setArmour(this.armour), this.still && II.setStill(!0), this.parked && II.setParked(!0)
+          }
         }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var II, JI;
+        return null !== (II = null === (JI = this.opened) || void 0 === JI ? void 0 : JI.isReady()) && void 0 !== II && II
+      }
+      setCosmetic(II, JI) {
+        var iI;
+        this.cosmetics.set(II, JI), null === (iI = this.opened) || void 0 === iI || iI.setCosmetic(II, JI)
+      }
+      setNametag(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.setNametag(II)
+      }
+      playEmote(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.playEmote(II)
+      }
+      setArmour(II) {
+        var JI;
+        this.armour = II, null === (JI = this.opened) || void 0 === JI || JI.setArmour(II)
+      }
+      setParked(II) {
+        var JI;
+        this.parked = II, null === (JI = this.opened) || void 0 === JI || JI.setParked(II)
+      }
+      setStill(II) {
+        var JI;
+        this.still = II, null === (JI = this.opened) || void 0 === JI || JI.setStill(II)
+      }
+      setOrbit(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.setOrbit(II)
+      }
+      resetCamera() {
+        var II;
+        null === (II = this.opened) || void 0 === II || II.resetCamera()
+      }
+      setZoom(II) {
+        var JI;
+        null === (JI = this.opened) || void 0 === JI || JI.setZoom(II)
+      }
+      async untilDrawn(II) {
+        var JI;
+        await this.ready, await (null === (JI = this.opened) || void 0 === JI ? void 0 : JI.untilDrawn(II))
+      }
+      drawWaitState() {
+        var II, JI, iI;
+        return null === this.opened ? {
+          opened: "false"
+        } : null !== (II = null === (JI = (iI = this.opened).drawWaitState) || void 0 === JI ? void 0 : JI.call(iI)) && void 0 !== II ? II : {}
+      }
+      cantDraw() {
+        var II, JI, iI;
+        return null !== (II = null === (JI = this.opened) || void 0 === JI || null === (iI = JI.cantDraw) || void 0 === iI ? void 0 : iI.call(JI)) && void 0 !== II && II
+      }
+      resize() {
+        for (var II, JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
+        this.size = iI, null === (II = this.opened) || void 0 === II || II.resize(...iI)
+      }
+      close() {
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+      }
+    }
+    const uI = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(II) {
+        this.host = II
+      }
+      setDefaultHost(II) {
+        this.makeDefault = II
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(II) {
+        return new wI(this.current().openMob(II))
+      }
+      openPet(II) {
+        return new wI(this.current().openPet(II))
+      }
+      openMobLineup(II) {
+        return new wI(this.current().openMobLineup(II))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(II, JI) {
+        return new MI(this.current().openCharacter(II, JI))
       }
     };
-
-    function xD() {
-      return UD.whenSaved()
-    }
-
-    function dD(DD, JD) {
-      for (const [FD, kD] of JD) DD.setPlayerCosmetics(FD, kD);
-      if (null === kD.gameBridge.latest("connectedGame").websocketUrl) UD.save(DD, JD);
-      else
-        for (const [FD, sD] of JD) kD.gameBridge.send("updateMyCosmetic", {
-          BD: FD,
-          LD: sD
-        })
-    }
+    (0, mI.e)((() => uI.client()))
   },
-  38993: () => {},
-  39001: () => {}
+  39196: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => pI.c,
+      c: () => EI,
+      g: () => pI.f
+    });
+    var pI = iI(39205);
+    class rI {
+      constructor(II) {
+        this.load = II, this.loaded = null, this.loading = null
+      }
+      run(II) {
+        return null !== this.loaded ? II(this.loaded) : (this.loading ??= this.load().then((II => (this.loaded = II, II)), (II => {
+          throw this.loading = null, II
+        })), this.loading.then(II))
+      }
+    }
+    class mI {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rI((() => Promise.all([iI.e(137), iI.e(103), iI.e(104), iI.e(107), iI.e(106), iI.e(108), iI.e(105), iI.e(365), iI.e(340), iI.e(339), iI.e(110), iI.e(253), iI.e(135), iI.e(325), iI.e(259), iI.e(167), iI.e(364), iI.e(220), iI.e(109), iI.e(363), iI.e(127), iI.e(317)]).then((() => iI(45225))))), this.characterScene = new rI((() => Promise.all([iI.e(137), iI.e(103), iI.e(104), iI.e(107), iI.e(106), iI.e(108), iI.e(105), iI.e(211), iI.e(365), iI.e(340), iI.e(339), iI.e(110), iI.e(253), iI.e(292), iI.e(135), iI.e(325), iI.e(130), iI.e(259), iI.e(167), iI.e(364), iI.e(220), iI.e(109), iI.e(363), iI.e(127), iI.e(219)]).then((() => iI(46239)))))
+      }
+      openMob(II) {
+        return this.mobScene.run((JI => JI.openMobPreview(II)))
+      }
+      openPet(II) {
+        return this.mobScene.run((JI => JI.openPetPreview(II)))
+      }
+      openMobLineup(II) {
+        return this.mobScene.run((JI => JI.openMobLineupPreview(II)))
+      }
+      openCharacter(II, JI) {
+        return this.characterScene.run((iI => iI.openCharacterPreview(II, JI)))
+      }
+    }
+
+    function EI(II) {
+      return pI.f.openMobLineup(II)
+    }
+    pI.f.setDefaultHost((() => new mI))
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

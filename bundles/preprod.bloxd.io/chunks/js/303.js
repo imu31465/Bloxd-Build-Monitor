@@ -1,1091 +1,1224 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  66154: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      loadGlbAsset: () => CJ,
-      loadGlbTree: () => cJ
+  56094: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      CharacterCustomisationUI: () => ZJ
     });
-    var kD = FD(43318),
-      sD = FD(791),
-      UD = FD(1459);
-
-    function xD(DD) {
-      return (0, sD.isThroughDiscordProxy)() ? `https://${UD.e.discordDomain}/${DD.href}` : DD.href
-    }
-    const dD = {
-      scriptUrl: xD(new FD.U(FD(66158))),
-      wasmBinaryUrl: xD(new FD.U(FD(66163)))
-    };
-    var uD = FD(3297),
-      pD = FD(41146),
-      zD = FD.n(pD);
-
-    function jD() {
-      return zD()('(()=>{class DD extends Error{}function JD(JD,FD){const kD=JD._malloc(FD);if(0===kD)throw new DD(`Draco: the decoder\'s heap refused ${FD} bytes`);return kD}function FD(FD,kD,sD,UD){let xD=null,dD=null,uD=null;try{xD=new FD.Decoder,dD=new FD.DecoderBuffer,dD.Init(kD,kD.byteLength);let pD=0;const zD=xD.GetEncodedGeometryType(dD);if(zD===FD.TRIANGULAR_MESH){const JD=new FD.Mesh;uD=JD;const kD=xD.DecodeBufferToMesh(dD,JD);if(!kD.ok()||0===JD.ptr)throw new DD(kD.error_msg());pD=3*JD.num_faces()}else{if(zD!==FD.POINT_CLOUD)throw new DD(`Draco: Cannot decode invalid geometry type ${zD}`);{const JD=new FD.PointCloud;uD=JD;const kD=xD.DecodeBufferToPointCloud(dD,JD);if(!kD.ok()||!JD.ptr)throw new DD(kD.error_msg())}}const jD=uD.num_points();if(jD!==UD.vertices||pD!==UD.indices)throw new DD(`Draco: decoded ${jD} vertices and ${pD} indices, the accessors declare ${UD.vertices} and ${UD.indices}`);const tD=function(DD){return{[DD.DT_FLOAT32]:Float32Array,[DD.DT_INT8]:Int8Array,[DD.DT_INT16]:Int16Array,[DD.DT_INT32]:Int32Array,[DD.DT_UINT8]:Uint8Array,[DD.DT_UINT16]:Uint16Array,[DD.DT_UINT32]:Uint32Array}}(FD),eD=[];for(const JD of Object.keys(sD)){const FD=sD[JD],kD=UD.components[JD],dD=xD.GetAttributeByUniqueId(uD,FD);if(!dD||0===dD.ptr)throw new DD(`Draco: no attribute with id ${FD} (${JD})`);const pD=dD.data_type();if(!tD[pD])throw new DD(`Draco: Cannot decode invalid data type ${pD}`);if(dD.num_components()!==kD)throw new DD(`Draco: ${JD} decodes to ${dD.num_components()} components, its accessor declares ${kD}`);eD.push([JD,dD,tD[pD]])}let yD=null;if(zD===FD.TRIANGULAR_MESH){const DD=4*pD,kD=JD(FD,DD);try{xD.GetTrianglesUInt32Array(uD,DD,kD),yD=new Uint32Array(pD),yD.set(new Uint32Array(FD.HEAPF32.buffer,kD,pD))}finally{FD._free(kD)}}const hD=[];for(const[DD,kD,sD]of eD){const UD=kD.num_components(),dD=jD*UD,pD=dD*sD.BYTES_PER_ELEMENT,zD=JD(FD,pD);try{xD.GetAttributeDataArrayForAllPoints(uD,kD,kD.data_type(),pD,zD),hD.push({kind:DD,data:new sD(FD.HEAPF32.buffer,zD,dD).slice(),size:UD,byteOffset:kD.byte_offset(),byteStride:kD.byte_stride(),normalized:kD.normalized()})}finally{FD._free(zD)}}return{indices:yD,attributes:hD,totalVertices:jD}}finally{uD&&FD.destroy(uD),dD&&FD.destroy(dD),xD&&FD.destroy(xD)}}const kD=self;let sD=null;self.onmessage=DD=>{let{data:JD}=DD;if("init"===JD.id){try{importScripts(JD.url),sD=DracoDecoderModule({wasmBinary:JD.wasmBinary}),kD.postMessage({id:"initDone"})}catch(pD){kD.postMessage({id:"initError",message:pD instanceof Error?pD.message:String(pD)})}return}const{seq:UD,data:xD,attributeIds:dD,expected:uD}=JD;sD?sD.then((DD=>{try{const JD=FD(DD,xD,dD,uD),sD=JD.attributes.map((DD=>DD.data.buffer));JD.indices&&sD.push(JD.indices.buffer),kD.postMessage({id:"decoded",seq:UD,...JD},sD)}catch(pD){kD.postMessage({id:"decodeError",seq:UD,message:pD instanceof Error?pD.message:String(pD)})}}),(DD=>{kD.postMessage({id:"decodeError",seq:UD,message:DD instanceof Error?DD.message:String(DD)})})):kD.postMessage({id:"decodeError",seq:UD,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, FD.p + "dracoDecode.worker.4070542a.worker.js")
-    }
-    var tD = FD(105),
-      eD = FD(6623),
-      yD = FD(977);
-    const hD = 2;
-    const rD = 1e3;
-    let GD = null,
-      BD = null;
-    const LD = [],
-      SD = [];
-    let fD = 0;
-    const nD = {
-      decodes: 0,
-      workersStarted: 0,
-      mostWorkers: 0
-    };
-    let qD = null;
-
-    function ID() {
-      if (!GD) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
-      const {
-        scriptUrl: DD,
-        wasmBinaryUrl: JD
-      } = GD;
-      return BD ??= (0, uD.y)(JD), BD.catch((() => {
-        BD = null
-      })), nD.workersStarted++, Promise.all([BD, (0, yD.l)()]).then((JD => {
-        let [FD] = JD;
-        return new Promise(((JD, kD) => {
-          const sD = new jD;
-          sD.onerror = DD => {
-            sD.onmessage = null, sD.onerror = null, sD.terminate(), kD(new Error("Draco: the decode worker failed to start" + (DD.message ? `: ${DD.message}` : " (its script did not load)")))
-          }, sD.onmessage = DD => {
-            let {
-              data: FD
-            } = DD;
-            sD.onmessage = null, sD.onerror = null, "initDone" === FD.id ? JD(sD) : (sD.terminate(), kD(new Error(`Draco: ${"initError"===FD.id?FD.message:"the worker did not start"}`)))
-          };
-          const UD = FD.slice().buffer,
-            xD = {
-              id: "init",
-              url: DD,
-              wasmBinary: UD
-            };
-          sD.postMessage(xD, [UD])
-        }))
-      }))
-    }
-
-    function cD(DD) {
-      const JD = LD.indexOf(DD); - 1 !== JD && LD.splice(JD, 1);
-      const FD = SD.shift();
-      FD && ZD(FD)
-    }
-
-    function CD(DD, JD) {
-      DD.busy = !0, DD.releaseTimer && (clearTimeout(DD.releaseTimer), DD.releaseTimer = null);
-      DD.worker.then((FD => {
-        const kD = fD++;
-        FD.onmessage = sD => {
-          let {
-            data: UD
-          } = sD;
-          if (("decoded" === UD.id || "decodeError" === UD.id) && UD.seq === kD) {
-            if (FD.onmessage = null, FD.onerror = null, "decoded" === UD.id) return nD.decodes++, JD.resolve({
-              indices: UD.indices,
-              attributes: UD.attributes,
-              totalVertices: UD.totalVertices
-            }), void(() => {
-              const JD = SD.shift();
-              JD ? CD(DD, JD) : (DD.busy = !1, DD.releaseTimer = setTimeout((() => {
-                const JD = LD.indexOf(DD); - 1 !== JD && LD.splice(JD, 1), DD.worker.then((DD => {
-                  DD.terminate()
-                }))
-              }), rD))
-            })();
-            FD.terminate(), JD.reject(new Error(UD.message)), cD(DD)
-          }
-        }, FD.onerror = kD => {
-          FD.onmessage = null, FD.onerror = null, FD.terminate(), JD.reject(new Error(`Draco: the decode worker failed: ${kD.message}`)), cD(DD)
-        };
-        const sD = {
-          id: "decode",
-          seq: kD,
-          data: JD.data,
-          attributeIds: JD.attributeIds,
-          expected: JD.expected
-        };
-        FD.postMessage(sD, [JD.data.buffer])
-      }), (FD => {
-        JD.reject(FD instanceof Error ? FD : new Error(String(FD))), cD(DD)
-      }))
-    }
-
-    function ZD(DD) {
-      const JD = LD.find((DD => !DD.busy));
-      if (JD) CD(JD, DD);
-      else {
-        if (qD ??= (0, eD.g)() ? 1 : function(DD, JD) {
-            const FD = DD ? Math.max(1, Math.min(Math.floor(.5 * DD), 4)) : 1;
-            return JD ? Math.min(FD, hD) : FD
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, tD.isMobile)()), LD.length < qD) {
-          const JD = {
-            worker: ID(),
-            busy: !0,
-            releaseTimer: null
-          };
-          return LD.push(JD), nD.mostWorkers = Math.max(nD.mostWorkers, LD.length), void CD(JD, DD)
-        }
-        SD.push(DD)
+    var pI = iI(66),
+      rI = iI(4056),
+      mI = iI(6541),
+      EI = iI(6505),
+      gI = iI(1481),
+      wI = iI(1488),
+      MI = iI(1427),
+      uI = iI.n(MI),
+      xI = iI(813),
+      kI = iI(756),
+      eI = iI(749),
+      PI = iI(453),
+      DI = iI(1566),
+      LI = iI(3366),
+      XI = iI(2129),
+      HI = iI(4702),
+      qI = iI(7271),
+      hI = iI(5072),
+      ZI = iI(2734),
+      KI = iI(2008),
+      yI = iI(4260),
+      cI = iI(12),
+      nI = iI(56098),
+      CI = iI(2123),
+      FI = iI(3360),
+      NI = iI(5024),
+      AI = iI(3281),
+      VI = iI(1908);
+    iI(4984), iI(39196), iI(5077);
+    Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
+    iI(5296);
+    var bI = iI(2771),
+      WI = iI(5100),
+      GI = iI(4325),
+      jI = iI(4759),
+      oI = iI(2066),
+      fI = iI(2253);
+    class sI {
+      constructor() {
+        this.slots = new Map, this.before = new Map, this.accountId = null
       }
-    }
-
-    function VD(DD, JD, FD) {
-      return new Promise(((kD, sD) => {
-        ZD({
-          data: new Int8Array(DD.buffer, DD.byteOffset, DD.byteLength).slice(),
-          attributeIds: JD,
-          expected: FD,
-          resolve: kD,
-          reject: sD
-        })
-      }))
-    }
-    var bD = FD(45057),
-      TD = FD(45067),
-      iD = FD(39107),
-      mD = FD(39102);
-    const KD = {
-      index: -1,
-      magFilter: void 0,
-      minFilter: void 0,
-      wrapS: void 0,
-      wrapT: void 0
-    };
-
-    function ED(DD) {
-      const JD = (0, mD.i)(DD.byteLength);
-      if (JD) throw new iD.n(JD);
-      const {
-        json: FD,
-        bin: kD
-      } = (0, iD.y)(DD), sD = (0, mD.h)(FD, kD);
-      if (sD) throw new iD.n(sD);
-      try {
-        return function(DD, JD) {
-          var FD, kD, sD, UD, xD, dD, uD, pD, zD, jD, tD, eD, yD, hD, rD;
-          const GD = new Map,
-            BD = FD => {
-              let kD = GD.get(FD);
-              if (!kD) {
-                var sD;
-                const UD = DD.bufferViews[FD],
-                  xD = null !== (sD = UD.byteOffset) && void 0 !== sD ? sD : 0;
-                kD = {
-                  index: FD,
-                  bytes: JD.subarray(xD, xD + UD.byteLength),
-                  byteStride: UD.byteStride
-                }, GD.set(FD, kD)
-              }
-              return kD
-            },
-            LD = new Map,
-            SD = JD => {
-              let FD = LD.get(JD);
-              if (!FD) {
-                var kD;
-                const sD = DD.accessors[JD];
-                FD = {
-                  index: JD,
-                  count: sD.count,
-                  type: sD.type,
-                  numComponents: iD.q[sD.type],
-                  componentType: sD.componentType,
-                  normalized: null !== (kD = sD.normalized) && void 0 !== kD && kD,
-                  byteOffset: sD.byteOffset,
-                  bufferView: void 0 === sD.bufferView ? null : BD(sD.bufferView),
-                  min: sD.min,
-                  max: sD.max
-                }, LD.set(JD, FD)
-              }
-              return FD
-            },
-            fD = null !== (FD = null === (kD = DD.extensionsUsed) || void 0 === kD ? void 0 : kD.includes("KHR_draco_mesh_compression")) && void 0 !== FD && FD,
-            nD = (null !== (sD = DD.meshes) && void 0 !== sD ? sD : []).map(((JD, FD) => {
-              const kD = JD.primitives.map(((JD, FD) => {
-                var kD, sD, UD;
-                const xD = fD ? null === (kD = JD.extensions) || void 0 === kD ? void 0 : kD.KHR_draco_mesh_compression : void 0;
-                let dD = null;
-                const uD = [];
-                if (xD) {
-                  const FD = {
-                    vertices: DD.accessors[JD.attributes.POSITION].count,
-                    indices: void 0 === JD.indices ? 0 : DD.accessors[JD.indices].count,
-                    components: {}
-                  };
-                  dD = {
-                    bufferView: BD(xD.bufferView),
-                    attributeIds: {},
-                    normalized: {},
-                    expected: FD
-                  };
-                  for (const [kD, sD] of iD.i) {
-                    const UD = xD.attributes[kD];
-                    if (void 0 === UD) continue;
-                    dD.attributeIds[sD] = UD;
-                    const uD = JD.attributes[kD];
-                    var pD;
-                    if (void 0 !== uD) dD.normalized[sD] = null !== (pD = DD.accessors[uD].normalized) && void 0 !== pD && pD, FD.components[sD] = iD.q[DD.accessors[uD].type]
-                  }
-                } else
-                  for (const [DD, zD] of iD.i) {
-                    const FD = JD.attributes[DD];
-                    void 0 !== FD && uD.push({
-                      semantic: DD,
-                      kind: zD,
-                      accessor: SD(FD)
-                    })
-                  }
-                return {
-                  index: FD,
-                  mode: null !== (sD = JD.mode) && void 0 !== sD ? sD : 4,
-                  attributes: uD,
-                  indices: xD || void 0 === JD.indices ? null : SD(JD.indices),
-                  position: void 0 === JD.attributes.POSITION ? null : SD(JD.attributes.POSITION),
-                  material: null !== (UD = JD.material) && void 0 !== UD ? UD : null,
-                  draco: dD
-                }
-              }));
-              return {
-                index: FD,
-                name: JD.name,
-                primitives: kD,
-                extras: JD.extras
-              }
-            })),
-            qD = (null !== (UD = DD.nodes) && void 0 !== UD ? UD : []).map(((DD, JD) => {
-              var FD, kD;
-              return {
-                index: JD,
-                name: DD.name,
-                children: null !== (FD = DD.children) && void 0 !== FD ? FD : [],
-                mesh: null !== (kD = DD.mesh) && void 0 !== kD ? kD : null,
-                translation: DD.translation,
-                rotation: DD.rotation,
-                scale: DD.scale,
-                hasCamera: void 0 !== DD.camera,
-                extras: DD.extras
-              }
-            })),
-            ID = null !== (xD = null === (dD = DD.extensionsUsed) || void 0 === dD ? void 0 : dD.includes("KHR_materials_unlit")) && void 0 !== xD && xD,
-            cD = null !== (uD = null === (pD = DD.extensionsUsed) || void 0 === pD ? void 0 : pD.includes("KHR_texture_transform")) && void 0 !== uD && uD,
-            CD = (null !== (zD = DD.materials) && void 0 !== zD ? zD : []).map(((DD, JD) => {
-              var FD, kD, sD, UD;
-              const xD = DD.pbrMetallicRoughness,
-                dD = null === xD || void 0 === xD ? void 0 : xD.baseColorTexture;
-              return {
-                index: JD,
-                name: DD.name,
-                extras: DD.extras,
-                unlit: ID && void 0 !== (null === (FD = DD.extensions) || void 0 === FD ? void 0 : FD.KHR_materials_unlit),
-                pbr: xD ? {
-                  baseColorFactor: xD.baseColorFactor,
-                  metallicFactor: xD.metallicFactor,
-                  roughnessFactor: xD.roughnessFactor
-                } : null,
-                baseColorTexture: dD ? {
-                  texture: dD.index,
-                  transform: cD && (null === (kD = dD.extensions) || void 0 === kD ? void 0 : kD.KHR_texture_transform) || null
-                } : null,
-                emissiveFactor: DD.emissiveFactor,
-                alphaMode: null !== (sD = DD.alphaMode) && void 0 !== sD ? sD : "OPAQUE",
-                alphaCutoff: DD.alphaCutoff,
-                doubleSided: null !== (UD = DD.doubleSided) && void 0 !== UD && UD
-              }
-            })),
-            ZD = (null !== (jD = DD.textures) && void 0 !== jD ? jD : []).map(((JD, FD) => {
-              var kD, sD;
-              const UD = void 0 === JD.sampler ? KD : {
-                index: JD.sampler,
-                ...null === (kD = DD.samplers) || void 0 === kD ? void 0 : kD[JD.sampler]
-              };
-              return {
-                index: FD,
-                sampler: {
-                  index: UD.index,
-                  magFilter: UD.magFilter,
-                  minFilter: UD.minFilter,
-                  wrapS: UD.wrapS,
-                  wrapT: UD.wrapT
-                },
-                image: null !== (sD = JD.source) && void 0 !== sD ? sD : -1
-              }
-            })),
-            VD = (null !== (tD = DD.images) && void 0 !== tD ? tD : []).map(((DD, JD) => ({
-              index: JD,
-              name: DD.name,
-              mimeType: DD.mimeType,
-              bufferView: BD(DD.bufferView)
-            }))),
-            bD = null !== (eD = (0, iD.w)(DD)) && void 0 !== eD ? eD : 0;
-          return {
-            json: DD,
-            rootNodes: null !== (yD = null === (hD = DD.scenes) || void 0 === hD || null === (rD = hD[bD]) || void 0 === rD ? void 0 : rD.nodes) && void 0 !== yD ? yD : [],
-            nodes: qD,
-            meshes: nD,
-            materials: CD,
-            textures: ZD,
-            images: VD
-          }
-        }(FD, kD)
-      } catch (UD) {
-        throw UD instanceof iD.k ? UD : new iD.k(`reading the GLB failed: ${UD instanceof Error?UD.message:String(UD)}`)
+      moveTo(II) {
+        null !== II && II !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = II)
       }
-    }
-    async function YD(DD, JD) {
-      var FD, kD;
-      const sD = DD.draco;
-      if (!sD) throw new iD.k("not a Draco primitive");
-      let UD;
-      try {
-        UD = await JD(sD.bufferView.bytes, sD.attributeIds, sD.expected)
-      } catch (pD) {
-        throw new iD.k(`Draco decoding failed: ${pD instanceof Error?pD.message:String(pD)}`)
+      isFor(II) {
+        return null === this.accountId || this.accountId === II
       }
-      const {
-        vertices: xD,
-        indices: dD,
-        components: uD
-      } = sD.expected;
-      if (UD.totalVertices !== xD || (null !== (FD = null === (kD = UD.indices) || void 0 === kD ? void 0 : kD.length) && void 0 !== FD ? FD : 0) !== dD || UD.attributes.some((DD => DD.size !== uD[DD.kind] || DD.data.length !== xD * DD.size))) throw new iD.k("Draco decoding gave other counts than the accessors declare");
-      for (const zD of UD.attributes) {
-        const DD = sD.normalized[zD.kind];
-        void 0 !== DD && (zD.normalized = DD)
-      }
-      return UD
-    }
-    const MD = new WeakMap;
-
-    function ND(DD, JD) {
-      var FD;
-      const kD = null !== (FD = MD.get(DD)) && void 0 !== FD ? FD : JD(DD);
-      return MD.set(DD, kD), kD
-    }
-
-    function aD(DD) {
-      const JD = DD.bufferView,
-        FD = 5125 === DD.componentType ? Uint32Array : Uint16Array,
-        kD = JD.bytes.buffer,
-        sD = JD.bytes.byteOffset + (DD.byteOffset || 0);
-      return sD % FD.BYTES_PER_ELEMENT !== 0 ? new FD(kD.slice(sD, sD + DD.count * FD.BYTES_PER_ELEMENT), 0) : new FD(kD, sD, DD.count)
-    }
-
-    function RD(DD, JD) {
-      if (DD.min && DD.max) return [new Float64Array(DD.min), new Float64Array(DD.max)];
-      const FD = JD.find((DD => {
-          let {
-            kind: JD
-          } = DD;
-          return "position" === JD
-        })),
-        kD = FD ? (0, TD.i)(FD, DD.count) : new Float32Array(0);
-      return (0, TD.u)(kD.length / 3, ((DD, JD) => kD[3 * DD + JD]))
-    }
-
-    function HD(DD) {
-      const JD = DD.attributes.map((DD => {
-          var JD, FD;
-          let {
-            kind: kD,
-            accessor: sD
-          } = DD;
-          const {
-            bufferView: UD,
-            numComponents: xD
-          } = sD;
-          if (!UD) {
-            return {
-              kind: kD,
-              data: ND(sD, (() => new Float32Array(xD * sD.count))),
-              offset: 0,
-              stride: 4 * xD,
-              components: xD,
-              glType: 5126,
-              isNormalized: !1
-            }
-          }
-          const dD = null !== (JD = UD.byteStride) && void 0 !== JD ? JD : xD * iD.c[sD.componentType];
-          return {
-            kind: kD,
-            data: UD.bytes,
-            offset: null !== (FD = sD.byteOffset) && void 0 !== FD ? FD : 0,
-            stride: dD,
-            components: xD,
-            glType: sD.componentType,
-            isNormalized: sD.normalized
-          }
-        })),
-        FD = DD.indices,
-        kD = FD && ND(FD, aD),
-        sD = DD.position;
-      return new TD.g(JD, kD, sD.count, ...RD(sD, JD))
-    }
-    const oD = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
-
-    function gD(DD, JD) {
-      const FD = JD.attributes.map((DD => {
-        let {
-          kind: JD,
-          data: FD,
-          size: kD,
-          byteOffset: sD,
-          byteStride: UD,
-          normalized: xD
-        } = DD;
-        return {
-          kind: JD,
-          data: FD,
-          offset: sD,
-          stride: UD,
-          components: kD,
-          glType: 5120 + oD.indexOf(FD.constructor),
-          isNormalized: xD
-        }
-      }));
-      return new TD.g(FD, JD.indices, JD.totalVertices, ...RD(DD.position, FD))
-    }
-
-    function vD(DD) {
-      const JD = DD.lastIndexOf("/");
-      return JD < 0 ? DD : DD.substring(JD + 1)
-    }
-
-    function PD(DD) {
-      const JD = DD.lastIndexOf("/");
-      return JD < 0 ? "" : DD.substring(0, JD + 1)
-    }
-
-    function lD(DD) {
-      return DD.name || `node${DD.index}`
-    }
-    const OD = {
-        rotation: [0, 1, 0, 0],
-        scale: [1, 1, -1]
-      },
-      QD = {
-        9728: 12,
-        9729: 2,
-        9984: 9,
-        9985: 11,
-        9986: 10
-      },
-      XD = {
-        9728: 1,
-        9729: 7,
-        9984: 4,
-        9985: 5,
-        9986: 8,
-        9987: 6
-      };
-
-    function wD(DD) {
-      var JD, FD, kD, sD;
-      const UD = null !== (JD = DD.minFilter) && void 0 !== JD ? JD : 9987;
-      return 9729 === (null !== (FD = DD.magFilter) && void 0 !== FD ? FD : 9729) ? null !== (kD = QD[UD]) && void 0 !== kD ? kD : 3 : null !== (sD = XD[UD]) && void 0 !== sD ? sD : 4
-    }
-    const WD = {
-      33071: 0,
-      33648: 2
-    };
-
-    function AD(DD) {
-      var JD;
-      return null !== (JD = WD[null !== DD && void 0 !== DD ? DD : 10497]) && void 0 !== JD ? JD : 1
-    }
-
-    function DJ(DD) {
-      return 9728 === DD.minFilter || 9729 === DD.minFilter
-    }
-
-    function JJ(DD) {
-      var JD, FD, kD;
-      const sD = Float64Array.from(null !== (JD = DD.scale) && void 0 !== JD ? JD : [1, 1, 1]);
-      return DD.hasCamera && (sD[0] = -1), {
-        translation: Float64Array.from(null !== (FD = DD.translation) && void 0 !== FD ? FD : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (kD = DD.rotation) && void 0 !== kD ? kD : [0, 0, 0, 1]),
-        scale: sD
-      }
-    }
-
-    function FJ(DD, JD) {
-      let {
-        translation: FD,
-        rotation: kD,
-        scale: sD
-      } = DD;
-      const UD = new Float32Array(16);
-      return (0, bD.e)(sD, 0, kD, 0, FD, 0, UD), JD && (0, bD.n)(UD, JD, 0, UD), UD
-    }
-    class kJ {
-      constructor(DD, JD, FD, kD) {
-        this.model = DD, this.decode = JD, this.fileInfo = FD, this.uniqueRootUrl = kD, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const sD = new Set,
-          UD = (JD, FD) => {
-            const kD = DD.nodes[JD];
-            if (this.parents.has(kD)) throw new iD.k(`/nodes/${JD}: Invalid recursive node hierarchy`);
-            this.parents.set(kD, FD);
-            const xD = null === kD.mesh ? [] : DD.meshes[kD.mesh].primitives,
-              dD = xD.map((DD => {
-                const JD = xD.length > 1;
-                return {
-                  name: JD ? `${lD(kD)}_primitive${DD.index}` : lD(kD),
-                  node: kD,
-                  primitive: DD,
-                  part: JD,
-                  geometry: null
-                }
-              }));
-            this.uses.set(kD, dD);
-            const uD = null !== kD.mesh && sD.has(kD.mesh);
-            sD.add(kD.mesh), this.own.set(kD, uD ? [] : dD);
-            for (const DD of kD.children) UD(DD, kD)
-          };
-        for (const xD of DD.rootNodes) UD(xD, null);
-        this.primitives = DD.nodes.flatMap((DD => {
-          var JD;
-          return null !== (JD = this.own.get(DD)) && void 0 !== JD ? JD : []
+      overlay(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return II.map(((II, iI) => {
+          var pI, rI;
+          return null !== (pI = null !== (rI = this.slots.get(iI)) && void 0 !== rI ? rI : JI.get(iI)) && void 0 !== pI ? pI : II
         }))
       }
-      decodeGeometries() {
-        const DD = new Map;
-        return Promise.all(this.primitives.map((async JD => {
-          const {
-            primitive: FD
-          } = JD, kD = FD.draco;
-          let sD = kD ? DD.get(kD.bufferView.index) : Promise.resolve(HD(FD));
-          sD || (sD = YD(FD, this.decode).then((DD => gD(FD, DD))), DD.set(kD.bufferView.index, sD)), JD.geometry = await sD
-        })))
-      }
-      parentOf(DD) {
-        var JD;
-        return null !== (JD = this.parents.get(DD)) && void 0 !== JD ? JD : null
-      }
-      meshesUnder(DD) {
-        const JD = this.model.nodes.filter((DD => this.uses.has(DD)));
-        for (const kD of JD) {
-          const JD = this.uses.get(kD),
-            FD = JD.find((JD => JD.name === DD));
-          if (FD) return 1 === JD.length ? this.subtree(kD) : this.own.get(kD).includes(FD) ? [FD] : []
-        }
-        const FD = JD.find((JD => 1 !== this.uses.get(JD).length && lD(JD) === DD));
-        return FD ? this.subtree(FD) : null
-      }
-      subtree(DD) {
-        return [...this.own.get(DD), ...DD.children.flatMap((DD => this.subtree(this.model.nodes[DD])))]
-      }
-      worldMatrix(DD, JD, FD) {
-        let kD = FJ(JJ(JD ? OD : {}), null);
-        const sD = [];
-        for (let xD = DD.part ? DD.node : this.parentOf(DD.node); xD; xD = this.parentOf(xD)) sD.unshift(xD);
-        for (const xD of sD) kD = FJ(JJ(xD), kD);
-        const UD = JJ(DD.part ? {} : DD.node);
-        return void 0 !== FD && UD.scale.fill(FD), FJ(UD, kD)
-      }
-      floats(DD) {
-        const {
-          vertexAttributes: JD,
-          vertexCount: FD
-        } = DD.geometry;
-        return new Map(JD.map((DD => [DD.kind, (0, TD.i)(DD, FD)])))
-      }
-      imageUrl(DD) {
-        return function(DD, JD, FD) {
-          let {
-            name: kD
-          } = JD;
-          return `data:${DD}${kD}#image${FD}`
-        }(this.uniqueRootUrl, this.fileInfo, DD)
-      }
-      textureDesc(DD, JD) {
-        var FD;
-        let {
-          texture: kD,
-          transform: sD
-        } = DD;
-        const {
-          sampler: UD,
-          image: xD
-        } = this.model.textures[kD], {
-          bufferView: dD,
-          mimeType: uD,
-          name: pD
-        } = this.model.images[xD], zD = sD && {
-          ...sD.offset ? {
-            uOffset: sD.offset[0],
-            vOffset: sD.offset[1]
-          } : {},
-          uRotationCenter: 0,
-          vRotationCenter: 0,
-          ...sD.rotation ? {
-            wAng: -sD.rotation
-          } : {},
-          ...sD.scale ? {
-            uScale: sD.scale[0],
-            vScale: sD.scale[1]
-          } : {}
-        };
-        return {
-          url: this.imageUrl(xD),
-          noMipmap: DJ(UD),
-          invertY: !1,
-          samplingMode: wD(UD),
-          data: {
-            bytes: dD.bytes,
-            mimeType: uD,
-            label: pD,
-            context: `/textures/${kD}`
-          },
-          sets: {
-            wrapU: AD(UD.wrapS),
-            wrapV: AD(UD.wrapT),
-            ...zD,
-            coordinatesIndex: null !== (FD = null === sD || void 0 === sD ? void 0 : sD.texCoord) && void 0 !== FD ? FD : 0,
-            hasAlpha: JD
-          }
-        }
-      }
     }
-    async function sJ(DD, JD, FD, kD, sD, UD) {
-      let xD = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const dD = function(DD, JD, FD) {
-          return "string" !== typeof JD ? {
-            url: "",
-            rootUrl: DD,
-            name: FD()
-          } : JD ? JD.startsWith("data:") ? {
-            url: JD,
-            rootUrl: DD,
-            name: ""
-          } : DD ? {
-            url: DD + JD,
-            rootUrl: DD,
-            name: JD
-          } : {
-            url: JD,
-            rootUrl: PD(JD),
-            name: vD(JD)
-          } : {
-            url: DD,
-            rootUrl: PD(DD),
-            name: vD(DD)
-          }
-        }(FD, DD, sD),
-        uD = {};
-      JD.addPendingData(uD);
-      try {
-        const FD = ED(await async function(DD, JD) {
-            return "string" !== typeof JD ? JD : DD.url.startsWith("data:") ? (0, iD.s)(DD.url) : await (0, iD.u)(DD.url)
-          }(dD, DD)),
-          uD = new kJ(FD, kD, dD, function(DD, JD) {
-            let {
-              rootUrl: FD,
-              name: kD
-            } = DD;
-            return !FD.startsWith("file:") && kD ? FD : `${FD}${JD()}/`
-          }(dD, sD));
-        return await UD(uD), JD.importedMeshesFiles && (JD.loadingPluginName = "OE", xD && JD.importedMeshesFiles.push(dD.url)), uD
-      } finally {
-        JD.removePendingData(uD)
+    class tI extends jI.c {
+      constructor() {
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new sI;
+        super("saved outfits", (async JI => {
+          const iI = II.isFor(JI.whamm),
+            pI = new Map(II.slots),
+            rI = await oI.e.getSavedOutfits(JI);
+          return iI ? II.overlay(rI, pI) : rI
+        })), this.unsaved = II, this.started = !1, this.sending = !1
       }
-    }
-    var UJ = FD(45097),
-      xJ = FD(45023),
-      dJ = FD(45338);
-
-    function uJ(DD) {
-      if (null === DD || void 0 === DD || !DD.min || !DD.max) return null;
-      const [JD, FD, kD] = DD.min, [sD, UD, xD] = DD.max, {
-        BoundingInfo: dD,
-        mC: uD
-      } = (0, UJ.e)();
-      return new dD(new uD(JD, FD, kD), new uD(sD, UD, xD))
-    }
-
-    function pJ(DD) {
-      (0, xJ.f)(DD) || (DD.geometry && DD.geometry.useBoundingInfoFromGeometry ? DD._updateBoundingInfo() : DD.refreshBoundingInfo(!0, !0))
-    }
-    class zJ {
-      constructor(DD, JD) {
-        this.OF = DD, this.decode = JD, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+      ensureLoaded() {
+        if (this.started) {
+          if (!this.getState().failed) return
+        } else this.started = !0, this.watchAccount();
+        this.refresh()
       }
-      viewBytes(DD) {
-        let JD = this.viewData.get(DD.index);
-        return JD || (JD = this.bufferData.then((() => DD.bytes)), this.viewData.set(DD.index, JD)), JD
+      save(II, JI) {
+        var iI, pI;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(II)) || this.unsaved.before.set(II, null !== (iI = null === (pI = this.getState().data) || void 0 === pI ? void 0 : pI[II]) && void 0 !== iI ? iI : {});
+        this.unsaved.slots.set(II, JI), this.update((iI => iI.map(((iI, pI) => pI === II ? JI : iI)))), this.sending || this.sendUnsaved()
       }
-      viewBuffer(DD) {
-        let JD = this.viewBuffers.get(DD.index);
-        return JD || (JD = this.viewBytes(DD).then((DD => new((0, UJ.e)().jj)(this.OF.vG(), DD, !1))), this.viewBuffers.set(DD.index, JD)), JD
+      clear(II) {
+        this.save(II, {})
       }
-      vertexBuffer(DD, JD) {
-        const {
-          kind: FD,
-          data: kD
-        } = JD, sD = `${DD.index}:${FD}`;
-        let UD = this.vertexBuffers.get(sD);
-        if (!UD) {
-          const xD = DD.bufferView;
-          UD = xD ? this.viewBuffer(xD).then((DD => this.layoutVertexBuffer(DD, JD))) : Promise.resolve(kD).then((DD => new((0, UJ.e)().VertexBuffer)(this.OF.vG(), DD, FD, !1))), this.vertexBuffers.set(sD, UD)
-        }
-        return UD
-      }
-      layoutVertexBuffer(DD, JD) {
-        let {
-          kind: FD,
-          offset: kD,
-          stride: sD,
-          components: UD,
-          glType: xD,
-          isNormalized: dD
-        } = JD;
-        const uD = this.OF.vG();
-        return new((0, UJ.e)().VertexBuffer)(uD, DD, FD, !1, void 0, sD, void 0, kD, UD, xD, dD, !0, void 0, !0)
-      }
-      load(DD, JD, FD) {
-        const kD = (0, xJ.f)(FD),
-          sD = DD => {
-            kD || (FD._delayInfo = FD._delayInfo || [], -1 === FD._delayInfo.indexOf(DD) && FD._delayInfo.push(DD))
-          },
-          UD = JD.draco;
-        if (UD) {
-          for (const DD in UD.attributeIds) sD(DD);
-          let xD = this.dracoGeometry.get(UD.bufferView.index);
-          return xD || (xD = this.viewBytes(UD.bufferView).then((async () => {
-            let sD;
-            try {
-              sD = await YD(JD, this.decode)
-            } catch (uD) {
-              throw new iD.k(`${DD}: ${uD instanceof Error?uD.message:String(uD)}`)
-            }
-            const UD = gD(JD, sD);
-            if (kD) return UD;
-            const xD = uJ(JD.position),
-              dD = new((0, UJ.e)().MirroredGeometry)(FD.name, this.OF);
-            xD && (dD._boundingInfo = xD, dD.useBoundingInfoFromGeometry = !0), UD.indexData && dD.setIndices(UD.indexData);
-            for (const DD of UD.vertexAttributes) dD.setVerticesBuffer(this.layoutVertexBuffer(DD.data, DD), UD.vertexCount);
-            return dD.link(UD), dD
-          })), this.dracoGeometry.set(UD.bufferView.index, xD)), xD
-        }
-        const xD = [],
-          dD = HD(JD);
-        if (kD) return FD.isUnIndexed = !dD.indexData, FD.hasVertexAlpha = (0, dJ.d)(JD), Promise.resolve(dD);
-        const uD = new((0, UJ.e)().MirroredGeometry)(FD.name, this.OF),
-          {
-            indexData: pD
-          } = dD;
-        pD ? xD.push(this.viewBytes(JD.indices.bufferView).then((() => {
-          uD.setIndices(pD)
-        }))) : FD.isUnIndexed = !0;
-        for (const [zD, {
-            kind: jD,
-            accessor: tD
-          }] of JD.attributes.entries()) sD(jD), xD.push(this.vertexBuffer(tD, dD.vertexAttributes[zD]).then((DD => {
-          if ("position" === DD.getKind()) {
-            const DD = uJ(tD);
-            DD && (uD._boundingInfo = DD, uD.useBoundingInfoFromGeometry = !0)
-          }
-          uD.setVerticesBuffer(DD, dD.vertexCount)
-        })));
-        return (0, dJ.d)(JD) && (FD.hasVertexAlpha = !0), Promise.all(xD).then((() => (uD.link(dD), uD)))
-      }
-    }
-    var jJ, tJ = FD(44962),
-      eJ = FD(43682),
-      yJ = FD(45267),
-      hJ = FD(44888),
-      rJ = FD(44953),
-      GJ = FD(3278),
-      BJ = FD(44925);
-
-    function LJ(DD, JD) {
-      DD.metadata = DD.metadata || {};
-      const FD = DD._internalMetadata = DD._internalMetadata || {},
-        kD = FD.OE = FD.OE || {};
-      (kD.pointers = kD.pointers || []).push(JD)
-    }
-
-    function SJ(DD, JD) {
-      if (JD && Object.keys(JD).length > 0) {
-        const FD = DD.metadata = DD.metadata || {};
-        (FD.OE = FD.OE || {}).extras = JD
-      }
-    }
-
-    function fJ(DD, JD) {
-      JD.position = DD.translation ? eJ.g.FromArray(DD.translation) : eJ.g.Zero(), JD.rotationQuaternion = DD.rotation ? eJ.e.FromArray(DD.rotation) : eJ.e.Identity(), JD.ij = DD.scale ? eJ.g.FromArray(DD.scale) : eJ.g.One()
-    }
-    class nJ {
-      constructor(DD, JD) {
-        if (this.OF = DD, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, JD) {
-          const JD = DD.vG(),
-            FD = DD.J9.add((() => {
-              this.dispose()
-            })),
-            kD = JD.IFD.add((() => {
-              for (const DD of [...this.geometries, ...this.meshes, ...this.textures]) DD._rebuild()
-            }));
-          this.release = () => {
-            DD.J9.remove(FD), JD.IFD.remove(kD)
-          }
-        }
-      }
-      getNodes() {
-        return [...this.meshes, ...this.transformNodes]
-      }
-      addAllToScene() {
-        if (this.release) {
-          this.release(), this.release = null;
-          for (const DD of this.meshes) this.OF.ZFD(DD);
-          for (const DD of this.materials) this.OF.addMaterial(DD);
-          for (const DD of this.geometries) this.OF.addGeometry(DD);
-          for (const DD of this.transformNodes) this.OF.addTransformNode(DD);
-          for (const DD of this.textures) this.OF.addTexture(DD)
-        }
-      }
-      dispose() {
-        var DD;
-        for (const JD of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const DD of JD.slice()) DD.dispose();
-          JD.length = 0
-        }
-        null === (DD = this.release) || void 0 === DD || DD.call(this), this.release = null
-      }
-    }
-    class qJ {
-      constructor(DD, JD, FD, kD, sD, UD, xD) {
-        this.asset = DD, this.OF = JD, this.tree = FD, this.geometryData = sD, this.materials = UD, this.lite = xD, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = kD ? FD : null
-      }
-      create(DD) {
-        if (this.lite) return DD();
-        const JD = this.OF;
-        JD._blockEntityCollection = !!this.container;
-        try {
-          const JD = DD();
-          return this.container && (JD._parentContainer = this.container), JD
-        } finally {
-          JD._blockEntityCollection = !1
-        }
-      }
-      node(DD, JD) {
-        return this.create((() => this.lite ? JD ? (0, yJ.b)(this.lite, DD) : (0, yJ.i)(this.lite, DD) : JD ? new((0, UJ.e)().Mesh)(DD, this.OF) : new((0, UJ.e)().TransformNode)(DD, this.OF)))
-      }
-      async load() {
-        var DD;
-        this.asset.model.json.nodes && this.createRoot();
-        const JD = this.lite ? null : this.OF,
-          FD = null !== (DD = null === JD || void 0 === JD ? void 0 : JD.blockMaterialDirtyMechanism) && void 0 !== DD && DD;
-        let kD;
-        JD && (JD.blockMaterialDirtyMechanism = !0);
-        try {
-          kD = this.loadScene()
-        } finally {
-          null === JD || void 0 === JD || JD._forceBlockMaterialDirtyMechanism(FD)
-        }
-        await kD;
-        const {
-          root: sD,
-          tree: UD
-        } = this;
-        sD && (sD.pI(!0), UD.meshes.push(sD), UD.rootNodes.push(sD));
-        for (const dD of this.asset.model.nodes) {
-          const DD = this.nodeObjects.get(dD.index);
-          DD && ["TransformNode", "LiteNode"].includes(DD.getClassName()) && UD.transformNodes.push(DD);
-          for (const JD of null !== (xD = this.nodePrimitives.get(dD.index)) && void 0 !== xD ? xD : []) {
-            var xD;
-            UD.meshes.push(JD);
-            const DD = JD.geometry;
-            DD && !UD.geometries.includes(DD) && UD.geometries.push(DD)
-          }
-        }
-      }
-      createRoot() {
-        const DD = this.node("__root__", !0);
-        this.root = DD, DD.pI(!1), this.OF.useRightHandedSystem || fJ(OD, DD)
-      }
-      loadScene() {
-        const DD = [];
-        for (const JD of this.asset.model.rootNodes) DD.push(this.loadNode(this.asset.model.nodes[JD], (DD => {
-          DD.parent = this.root
-        })));
-        return DD.push(Promise.resolve()), Promise.all(DD).then((() => {}))
-      }
-      loadNode(DD, JD) {
-        const FD = `/nodes/${DD.index}`,
-          kD = [],
-          sD = sD => {
-            if (LJ(sD, FD), fJ(DD, sD), DD.hasCamera && !this.OF.useRightHandedSystem) {
-              const {
-                ij: DD
-              } = sD;
-              DD.set(-1, DD.y, DD.z)
-            }
-            for (const JD of DD.children) kD.push(this.loadNode(this.asset.model.nodes[JD], (DD => {
-              DD.parent = sD
-            })));
-            (FD => {
-              SJ(FD, DD.extras), JD(FD)
-            })(sD)
-          };
-        if (null === DD.mesh) {
-          const JD = this.node(lD(DD), !1);
-          this.nodeObjects.set(DD.index, JD), sD(JD)
-        } else {
-          const JD = this.asset.model.meshes[DD.mesh];
-          kD.push(this.loadMesh(`/meshes/${JD.index}`, DD, JD, sD))
-        }
-        return Promise.all(kD).then((() => {
-          for (const FD of null !== (JD = this.nodePrimitives.get(DD.index)) && void 0 !== JD ? JD : []) {
-            var JD;
-            pJ(FD)
-          }
-          return this.nodeObjects.get(DD.index)
-        }))
-      }
-      loadMesh(DD, JD, FD, kD) {
-        const sD = [],
-          UD = lD(JD);
-        if (1 === FD.primitives.length) {
-          const kD = FD.primitives[0];
-          sD.push(this.loadPrimitive(`${DD}/primitives/${kD.index}`, UD, kD, (DD => {
-            this.nodeObjects.set(JD.index, DD), this.nodePrimitives.set(JD.index, [DD])
-          })))
-        } else {
-          const kD = this.node(UD, !1);
-          this.nodeObjects.set(JD.index, kD);
-          const xD = [];
-          this.nodePrimitives.set(JD.index, xD);
-          for (const JD of FD.primitives) sD.push(this.loadPrimitive(`${DD}/primitives/${JD.index}`, `${UD}_primitive${JD.index}`, JD, (DD => {
-            DD.parent = kD, xD.push(DD)
-          })))
-        }
-        const xD = this.nodeObjects.get(JD.index);
-        return kD(xD), Promise.all(sD).then((() => xD))
-      }
-      loadPrimitive(DD, JD, FD, kD) {
-        const sD = [],
-          UD = this.node(JD, !0);
-        if (UD.sideOrientation = this.OF.useRightHandedSystem ? hJ.b.CounterClockWiseSideOrientation : hJ.b.ClockWiseSideOrientation, sD.push(this.geometryData.load(DD, FD, UD).then((DD => {
-            if ((0, xJ.f)(UD)) {
-              var JD, FD;
-              const kD = DD;
-              UD.replaceModel(kD, Int32Array.of(0, null !== (JD = null === (FD = kD.indexData) || void 0 === FD ? void 0 : FD.length) && void 0 !== JD ? JD : kD.vertexCount, 0, kD.vertexCount))
-            } else this.create((() => (DD.applyToMesh(UD), DD)))
-          }))), this.materials) {
-          const DD = 0 === FD.mode ? hJ.b.PointListDrawMode : hJ.b.TriangleFillMode,
-            JD = null === FD.material ? null : this.asset.model.materials[FD.material];
-          sD.push(this.loadMaterial(JD, DD, (DD => {
-            UD.material = DD
-          })))
-        }
-        return LJ(UD, DD), kD(UD), Promise.all(sD).then((() => UD))
-      }
-      loadMaterial(DD, JD, FD) {
-        var kD;
-        const sD = `${null!==(kD=null===DD||void 0===DD?void 0:DD.index)&&void 0!==kD?kD:"default"}:${JD}`;
-        let UD = this.materialData.get(sD);
-        return UD || (UD = this.createMaterial(DD, JD), this.materialData.set(sD, UD)), FD(UD.material), UD.promise
-      }
-      createMaterial(DD, JD) {
-        const FD = DD ? DD.name || `material${DD.index}` : "__GLTFLoader._default",
-          {
-            style: kD,
-            unlit: sD
-          } = this.materials;
-        let UD;
-        const xD = this.create((() => {
-          const xD = (0, BJ.g)({
-            name: FD,
-            OF: this.OF,
-            sets: {
-              ...(0, dJ.b)(this.asset, DD, kD, sD),
-              fillMode: JD
-            },
-            unrendered: !0
-          });
-          return UD = xD.model, xD.mirror
-        }));
-        let dD = Promise.resolve();
-        if (DD) {
-          const JD = `/materials/${DD.index}`,
-            kD = UD.diffuseTexture;
-          if (kD && !kD.mirror) dD = new Promise((DD => setTimeout(DD)));
-          else if (kD) {
-            const sD = kD.mirror;
-            sD._parentContainer = this.container, sD.name = `${FD} (Base Color)`, LJ(sD, `${JD}${DD.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(sD), dD = (0, rJ.k)(kD)
-          }
-          SJ(xD, DD.extras), LJ(xD, JD)
-        }
-        return this.tree.materials.push(xD), {
-          material: xD,
-          promise: dD
-        }
-      }
-    }
-
-    function IJ() {
-      tJ.e.dracoDecodes = nD.decodes, tJ.e.dracoWorkersStarted = nD.workersStarted, tJ.e.dracoMostWorkers = nD.mostWorkers
-    }
-    async function cJ(DD, JD, FD, sD, UD) {
-      try {
-        return await async function(DD, JD, FD, sD, UD, xD) {
-          var dD;
-          let uD;
-          const pD = null === (dD = (0, GJ.e)()) || void 0 === dD ? void 0 : dD.Kj,
-            zD = null !== pD && void 0 !== pD && pD.oV && JD === pD.pW() ? pD : null,
-            jD = UD && !zD;
-          return await sJ(DD, JD, FD, sD, kD.b, (DD => (uD = new nJ(JD, jD), new qJ(DD, JD, uD, jD, new zJ(JD, sD), xD, zD).load())), !UD), uD
-        }(DD, JD, FD, VD, sD, UD)
-      } finally {
-        IJ()
-      }
-    }
-    async function CJ(DD, JD, FD, sD) {
-      try {
-        return await sJ(DD, JD, FD, VD, kD.b, (DD => sD(DD, new zJ(JD, VD))))
-      } finally {
-        IJ()
-      }
-    }
-    jJ = dD, GD || (GD = {
-      scriptUrl: new URL(jJ.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(jJ.wasmBinaryUrl, location.href).href
-    })
-  },
-  41146: DD => {
-    DD.exports = function(DD, JD, FD, kD) {
-      var sD = self || window;
-      try {
-        try {
-          var UD;
+      async sendUnsaved() {
+        this.sending = !0;
+        let II = !1;
+        for (; this.unsaved.slots.size > 0;) {
+          const iI = new Map(this.unsaved.slots);
+          let pI = this.getState().accountId;
           try {
-            UD = new sD.Blob([DD])
-          } catch (pD) {
-            (UD = new(sD.BlobBuilder || sD.WebKitBlobBuilder || sD.MozBlobBuilder || sD.MSBlobBuilder)).append(DD), UD = UD.getBlob()
+            const II = await wI.userContextManager.getCurrentUserContext();
+            if (pI = II.whamm, this.unsaved.moveTo(II.whamm), 0 === this.unsaved.slots.size) {
+              this.refresh();
+              break
+            }
+            const {
+              accountId: JI,
+              data: rI
+            } = this.getState();
+            let mI = rI;
+            JI === II.whamm && null !== mI || (mI = this.unsaved.overlay(await oI.e.getSavedOutfits(II)), this.refresh()), await oI.e.setSavedOutfits(II, mI), this.unsaved.isFor(II.whamm) && mI.forEach(((II, JI) => {
+              const pI = this.unsaved.slots.get(JI);
+              void 0 === pI || pI === iI.get(JI) ? this.unsaved.before.delete(JI) : this.unsaved.before.set(JI, II)
+            }))
+          } catch (JI) {
+            if (console.error("Failed to save outfits", JI), this.getState().accountId === pI && [...this.unsaved.slots].every((II => {
+                let [JI, pI] = II;
+                return iI.get(JI) === pI
+              }))) {
+              const JI = [...iI.values()].every(qI.h);
+              fI.k.showMessage({
+                translationKey: JI ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              });
+              const pI = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((II => II.map(((II, JI) => {
+                var iI;
+                return null !== (iI = pI.get(JI)) && void 0 !== iI ? iI : II
+              })))), II = !0
+            }
           }
-          var xD = sD.URL || sD.webkitURL,
-            dD = xD.createObjectURL(UD),
-            uD = new sD[JD](dD, FD);
-          return xD.revokeObjectURL(dD), uD
-        } catch (pD) {
-          return new sD[JD]("data:application/javascript,".concat(encodeURIComponent(DD)), FD)
+          for (const [II, JI] of iI) this.unsaved.slots.get(II) === JI && this.unsaved.slots.delete(II)
         }
-      } catch (pD) {
-        if (!kD) throw Error("Inline worker is not supported");
-        return new sD[JD](kD, FD)
+        this.sending = !1, II && this.refresh()
       }
     }
+    const SI = new tI;
+    var TI = iI(1857),
+      dI = iI(1453);
+
+    function aI(II) {
+      let {
+        wornOutfit: JI,
+        onApply: iI
+      } = II;
+      const {
+        t: rI
+      } = (0, DI.D)(), {
+        accountId: mI,
+        data: EI
+      } = (0, jI.h)(SI, !1), {
+        userContext: wI
+      } = (0, gI.b)();
+
+      function MI(II) {
+        var iI;
+        (0, qI.c)(null !== (iI = SI.getState().data) && void 0 !== iI ? iI : [], JI, II) ? fI.k.showMessage({
+          translationKey: "homePage:outfitAlreadySaved"
+        }): SI.save(II, JI)
+      }
+      return (0, pI.useEffect)((() => {
+        SI.ensureLoaded()
+      }), []), null === EI || mI !== wI.whamm ? null : (0, dI.jsxs)("div", {
+        className: "CharCustomisationGroup SavedOutfits",
+        children: [(0, dI.jsx)("div", {
+          className: "CharCustomisationGroupLabel",
+          children: rI("homePage:myOutfits")
+        }), (0, dI.jsx)("div", {
+          className: "CharacterPresetsGrid SavedOutfitsGrid",
+          children: EI.map(((II, pI) => {
+            const EI = (0, qI.h)(II);
+            return (0, dI.jsxs)("div", {
+              className: uI()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !EI
+              }),
+              children: [(0, dI.jsxs)("div", {
+                ...(0, KI.fb)(),
+                role: EI ? "button" : "link",
+                "data-pad-focusable": !0,
+                className: uI()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: EI,
+                  CharacterPresetCardActive: !EI && (0, qI.e)(II, JI)
+                }),
+                onClick: () => {
+                  EI ? MI(pI) : iI(II)
+                },
+                children: [EI && (0, dI.jsxs)(dI.Fragment, {
+                  children: [(0, dI.jsx)(VI.d, {
+                    name: "plus"
+                  }), rI("homePage:saveOutfit")]
+                }), !EI && (0, dI.jsxs)(dI.Fragment, {
+                  children: [(0, dI.jsx)("div", {
+                    className: "SavedOutfitCardPicture",
+                    children: (0, dI.jsx)(GI.b, {
+                      cosmetics: II
+                    })
+                  }), (0, dI.jsx)(KI.V, {
+                    padSecondaryLabelKey: "homePage:saveOutfit",
+                    stopPropagation: !0,
+                    onClick: () => {
+                      (0, qI.e)(JI, II) || MI(pI)
+                    },
+                    children: rI("general:save")
+                  })]
+                })]
+              }), !EI && (0, dI.jsx)("button", {
+                type: "button",
+                className: "SavedOutfitDeleteButton",
+                "data-pad-destructive": !0,
+                "aria-label": rI("general:delete"),
+                title: rI("general:delete"),
+                onClick: () => {
+                  !async function(II, JI) {
+                    const iI = await TI.NotificationProvider.showPromptPopup({
+                        title: "homePage:deleteOutfitConfirm",
+                        confirmText: "general:delete",
+                        cancelText: "general:cancel",
+                        destructive: !0
+                      }).getResult(),
+                      {
+                        accountId: pI,
+                        data: rI
+                      } = SI.getState();
+                    !0 === iI && pI === mI && null !== rI && (0, qI.f)(rI[II], JI) && SI.clear(II)
+                  }(pI, II)
+                },
+                children: (0, dI.jsx)(VI.d, {
+                  name: "trash-can"
+                })
+              })]
+            }, pI)
+          }))
+        })]
+      })
+    }
+    var OI = iI(468),
+      YI = iI(1866),
+      RI = iI(3274);
+
+    function QI() {
+      (0, RI.j)({
+        mode: "self",
+        source: "characterCustomisation",
+        openItem: "superRank"
+      })
+    }
+
+    function UI(II) {
+      let {
+        EI: JI,
+        gI: iI,
+        missingRanks: pI,
+        playerRanks: rI,
+        canBuy: mI,
+        closePopup: EI
+      } = II;
+      const {
+        t: gI
+      } = (0, DI.D)(), wI = (0, yI.q)(Date.now()), MI = eI.p.find((II => rI.includes(II.rank))), uI = gI((void 0 === MI ? wI : (0, yI.n)(MI.id)).nameKey), {
+        title: xI,
+        subtitle: PI,
+        textOpts: LI,
+        soldRankUnlocks: XI
+      } = function(II, JI, iI, pI) {
+        const rI = II.find((II => !(0, eI.k)(eI.p, II)));
+        if (void 0 === rI) return {
+          title: iI.unlockWithKey,
+          soldRankUnlocks: !0
+        };
+        if ("youtuber" === rI) return {
+          title: "homePage:youtuberCape",
+          subtitle: "homePage:youtuberCapeHow",
+          textOpts: {
+            subtitle: {
+              tierRank: pI
+            }
+          },
+          soldRankUnlocks: !1
+        };
+        const mI = {
+          rank: kI.l[rI].chatTag[0].str
+        };
+        return {
+          title: "homePage:creatorCape",
+          subtitle: JI.some(kI.s) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          textOpts: {
+            title: mI,
+            subtitle: {
+              ...mI,
+              tierRank: pI
+            }
+          },
+          soldRankUnlocks: !1
+        }
+      }(pI, rI, wI, uI), HI = mI && XI;
+      return (0, dI.jsx)(YI.f, {
+        className: "RankLockedCosmeticPopup",
+        title: xI,
+        subtitle: PI,
+        textOpts: LI,
+        confirm: HI ? {
+          text: "general:getItNow",
+          onClick: () => {
+            EI(), QI()
+          }
+        } : {
+          text: "general:ok",
+          onClick: EI
+        },
+        cancel: HI ? {
+          text: "general:cancel",
+          onClick: EI
+        } : void 0,
+        children: (0, dI.jsx)("div", {
+          className: "RankLockedCosmeticPicture",
+          children: (0, dI.jsx)(WI.e, {
+            EI: JI,
+            gI: iI
+          })
+        })
+      })
+    }
+    var lI = iI(39341),
+      vI = iI(4672);
+
+    function zI(II, JI) {
+      const iI = (0, LI.k)(II, JI);
+      return void 0 === (null === iI || void 0 === iI ? void 0 : iI.colourGroup) ? null : `${iI.cosmeticPack}_${II}_${iI.colourGroup}`
+    }
+
+    function BI(II, JI) {
+      const iI = new Set,
+        pI = new Set,
+        rI = new Set;
+      for (const mI of Object.keys(LI.e[II])) {
+        const EI = zI(II, mI);
+        null !== EI && ((0, vI.A)(II, mI, JI) ? (pI.add(EI), (0, vI.F)((0, LI.k)(II, mI).cosmeticPack, JI) || rI.add(EI)) : iI.add(EI))
+      }
+      for (const mI of iI) pI.has(mI) && rI.add(mI);
+      return rI
+    }
+
+    function IJ(II, JI, iI) {
+      var pI;
+      const rI = (0, LI.k)(II, JI);
+      if (void 0 === (null === rI || void 0 === rI ? void 0 : rI.colourGroup)) return null;
+      const mI = null === (pI = CI.d[rI.cosmeticPack].colourGroups) || void 0 === pI ? void 0 : pI[rI.colourGroup];
+      return !0 !== (null === mI || void 0 === mI ? void 0 : mI.showSwatchSelector) || iI.has(zI(II, JI)) ? null : mI
+    }
+
+    function JJ(II, JI, iI, pI) {
+      return !(0, vI.A)(II, JI, iI) || pI && null !== (0, vI.q)(II, JI, iI)
+    }
+
+    function iJ(II, JI, iI, pI) {
+      const rI = BI(II, JI),
+        mI = [],
+        EI = Object.keys(LI.e[II]).sort(((JI, iI) => {
+          var pI, rI, mI, EI;
+          return (null !== (pI = null === (rI = (0, LI.k)(II, JI)) || void 0 === rI ? void 0 : rI.clientIdx) && void 0 !== pI ? pI : 0) - (null !== (mI = null === (EI = (0, LI.k)(II, iI)) || void 0 === EI ? void 0 : EI.clientIdx) && void 0 !== mI ? mI : 0)
+        }));
+      for (const wI of EI) {
+        var gI;
+        if (!JJ(II, wI, JI, iI)) continue;
+        const EI = IJ(II, wI, rI),
+          MI = (0, LI.h)(wI);
+        if (null === EI || !MI) {
+          mI.push({
+            gI: wI,
+            hasColours: !1
+          });
+          continue
+        }
+        const uI = (0, CI.g)(EI.colours),
+          xI = null !== (gI = pI[zI(II, wI)]) && void 0 !== gI ? gI : uI;
+        (null === (0, LI.k)(II, `${II}_${MI[0]}_${xI}`) ? uI : xI).toString() === MI[1].toString() && mI.push({
+          gI: wI,
+          hasColours: !0
+        })
+      }
+      return mI
+    }
+    const pJ = CSS.supports("content-visibility", "auto");
+
+    function rJ(II, JI, iI) {
+      const rI = (0, pI.useRef)(null),
+        mI = (0, pI.useRef)(new Map),
+        EI = (0, pI.useRef)(null),
+        gI = (0, pI.useRef)(null),
+        [wI, MI] = (0, pI.useState)(new Set);
+
+      function uI() {
+        null !== gI.current && (cancelAnimationFrame(gI.current), gI.current = null)
+      }
+
+      function xI(II, JI, iI) {
+        if (0 === iI) return void(gI.current = null);
+        const pI = rI.current,
+          mI = pI.scrollTop;
+        pI.scrollTop += II.getBoundingClientRect().top - pI.getBoundingClientRect().top;
+        const EI = pI.scrollTop === mI ? JI + 1 : 0;
+        gI.current = EI > 2 ? null : requestAnimationFrame((() => {
+          xI(II, EI, iI - 1)
+        }))
+      }
+      return (0, pI.useEffect)((() => {
+        if (pJ) return;
+        const II = new Map;
+        for (const [iI, pI] of mI.current) II.set(pI, iI);
+        const JI = new IntersectionObserver((JI => {
+          const iI = JI.filter((II => II.isIntersecting));
+          iI.length > 0 && MI((JI => {
+            const pI = new Set(JI);
+            for (const rI of iI) pI.add(II.get(rI.target));
+            return pI
+          }))
+        }), {
+          root: rI.current,
+          rootMargin: "100% 0px"
+        });
+        for (const iI of II.keys()) JI.observe(iI);
+        return () => {
+          JI.disconnect()
+        }
+      }), [II]), (0, pI.useLayoutEffect)((() => {
+        var pI;
+        const rI = 0 === JI.seq ? II[0] : II.includes(JI.tab) ? JI.tab : null !== (pI = EI.current) && void 0 !== pI ? pI : II[0];
+        EI.current = rI, iI(rI);
+        const gI = mI.current.get(JI.tab);
+        return 0 !== JI.seq && gI && xI(gI, 0, 30), uI
+      }), [JI]), {
+        listRef: rI,
+        listProps: {
+          onScroll: function() {
+            if (null !== gI.current) return;
+            const JI = rI.current,
+              pI = JI.getBoundingClientRect().top,
+              wI = JI.scrollTop + JI.clientHeight >= JI.scrollHeight - 2;
+            let MI = II[0];
+            for (const iI of II) {
+              const II = mI.current.get(iI);
+              II && (wI || II.getBoundingClientRect().top <= pI + 48) && (MI = iI)
+            }
+            MI !== EI.current && (EI.current = MI, iI(MI))
+          },
+          onWheel: uI,
+          onTouchStart: uI,
+          onPointerDown: uI,
+          onKeyDown: uI
+        },
+        isSectionDrawn: II => pJ || wI.has(II),
+        sectionRef: II => JI => {
+          JI ? mI.current.set(II, JI) : mI.current.delete(II)
+        }
+      }
+    }
+    var mJ = iI(3371),
+      EJ = iI(5093),
+      gJ = iI(1868);
+
+    function wJ(II) {
+      let {
+        emotes: JI,
+        equippedEmoteIds: iI,
+        ownedPacks: pI,
+        onUpdateLoadout: rI,
+        onEmoteSelected: mI,
+        onEquipPreviewSkin: EI
+      } = II;
+      const {
+        t: gI
+      } = (0, DI.D)(), wI = new Set(iI), MI = iI.length >= xI.l;
+      return (0, dI.jsxs)(dI.Fragment, {
+        children: [!1, (0, dI.jsxs)("div", {
+          className: "EmoteLoadoutSummary",
+          children: [(0, dI.jsx)("span", {
+            className: "EmoteLoadoutSummaryText SmallTextBold",
+            children: gI("emotes:equippedCount", {
+              count: iI.length,
+              max: xI.l
+            })
+          }), (0, dI.jsx)("span", {
+            className: "EmoteLoadoutSummaryHint SmallTextLight",
+            children: gI("emotes:loadoutHint")
+          })]
+        }), (0, dI.jsx)("div", {
+          className: "CharCustomisationSectionItems",
+          children: JI.map((II => {
+            var JI, EI;
+            let {
+              gI: xI
+            } = II;
+            const kI = xI,
+              eI = iI.indexOf(kI),
+              PI = -1 !== eI,
+              DI = (0, vI.A)("emote", kI, pI),
+              LI = DI || !PI && MI;
+            return (0, dI.jsxs)("div", {
+              className: uI()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                SelectedCharCustomPartWrapper: PI
+              }),
+              onClick: () => {
+                mI(kI)
+              },
+              children: [(0, dI.jsxs)("div", {
+                className: "CharCustomPart EmoteCustomPart",
+                children: [(0, dI.jsx)("div", {
+                  className: "EmoteCustomPartIcon",
+                  style: {
+                    backgroundImage: `url(${(0,EJ.g)("emote",kI)})`
+                  },
+                  "aria-hidden": !0
+                }), (0, dI.jsx)("span", {
+                  className: "EmoteCustomPartLabel SmallTextBold",
+                  children: null !== (JI = null === (EI = (0, mJ.f)(kI)) || void 0 === EI ? void 0 : EI.displayName) && void 0 !== JI ? JI : kI
+                })]
+              }), (0, dI.jsxs)("div", {
+                className: "EmoteCustomPartToggleContainer",
+                children: [PI && (0, dI.jsx)("span", {
+                  className: "EmoteCustomPartSlotBadge",
+                  children: eI + 1
+                }), DI && (0, dI.jsx)(VI.d, {
+                  name: "lock",
+                  className: "LockedCosmeticIcon"
+                }), (0, dI.jsx)(gJ.g, {
+                  tooltipInner: (0, dI.jsx)(dI.Fragment, {
+                    children: gI(PI ? "general:remove" : "general:add")
+                  }),
+                  delayShow: 0,
+                  delayHide: 0,
+                  children: (0, dI.jsx)("div", {
+                    className: uI()("EmoteCustomPartToggle", {
+                      EmoteCustomPartToggleDisabled: LI,
+                      EmoteCustomPartToggleEquipped: PI
+                    }),
+                    onClick: II => {
+                      II.stopPropagation(), LI || function(II) {
+                        wI.has(II) ? rI(iI.filter((JI => JI !== II))) : MI || rI([...iI, II])
+                      }(kI)
+                    },
+                    children: (0, dI.jsx)(VI.d, {
+                      name: PI ? "minus" : "plus",
+                      "aria-hidden": !0
+                    })
+                  })
+                })]
+              })]
+            }, kI)
+          }))
+        })]
+      })
+    }
+    var MJ = iI(1639);
+
+    function uJ(II) {
+      var JI;
+      let {
+        EI: iI,
+        gI: pI,
+        colourGroup: rI,
+        onPickColour: mI
+      } = II;
+      const EI = null === (JI = (0, LI.h)(pI)) || void 0 === JI ? void 0 : JI[1].toString(),
+        gI = rI.colours.map(((II, JI) => ({
+          colour: II,
+          index: JI
+        }))).sort(((II, JI) => II.colour.order - JI.colour.order));
+      return (0, dI.jsxs)(MJ.d, {
+        level: 3,
+        size: "medium",
+        surface: "panel",
+        className: "CharCustomisationPiecePanel",
+        children: [(0, dI.jsx)(VI.d, {
+          className: "CharCustomisationPiecePanelIcon",
+          name: PI.K[iI]
+        }), (0, dI.jsx)("div", {
+          className: "CharCustomisationPiecePanelColours",
+          children: gI.map((II => {
+            let {
+              colour: JI,
+              index: iI
+            } = II;
+            return (0, dI.jsx)("button", {
+              type: "button",
+              "data-pad-focusable": !0,
+              "aria-label": `${iI+1}`,
+              className: uI()("CosmeticColorOption", {
+                CosmeticColorOptionSelected: EI === iI.toString()
+              }),
+              style: {
+                backgroundColor: `rgb(${JI.rbg.join(",")})`
+              },
+              onClick: () => {
+                mI(iI)
+              }
+            }, JI.rbg.join())
+          }))
+        })]
+      })
+    }
+    var xJ = iI(47006),
+      kJ = iI(6857);
+
+    function eJ(II) {
+      let {
+        name: JI
+      } = II;
+      const {
+        t: iI
+      } = (0, DI.D)(), {
+        clientEscMenuOptions: pI
+      } = (0, cI.o)(["clientEscMenuOptions"]), rI = pI.ownCosmeticsInFirstPerson;
+      return (0, dI.jsxs)("label", {
+        className: "CharCustomisationFirstPersonToggle",
+        children: [iI("general:showInFirstPerson"), (0, dI.jsx)(kJ.b, {
+          checked: (0, xJ.h)(rI, JI),
+          onChange: II => {
+            cI.d.setClientEscMenuOptions({
+              ownCosmeticsInFirstPerson: {
+                ...rI,
+                [JI]: II.target.checked
+              }
+            })
+          }
+        })]
+      })
+    }
+    var PJ = iI(4948),
+      DJ = iI(4115);
+    const LJ = {
+      skin: "homePage:getTriedOnSkin",
+      hat: "homePage:getTriedOnHat",
+      head: "homePage:getTriedOnHead",
+      eyebrows: "homePage:getTriedOnEyebrows",
+      eyes: "homePage:getTriedOnEyes",
+      back: "homePage:getTriedOnBack",
+      body: "homePage:getTriedOnBody",
+      legs: "homePage:getTriedOnLegs",
+      shoes: "homePage:getTriedOnShoes",
+      cape: "homePage:getTriedOnCape",
+      nameColour: "homePage:getTriedOnNameColour",
+      profileEffect: "homePage:getTriedOnProfileEffect",
+      emote: "homePage:getTriedOnEmote",
+      pet: "homePage:getTriedOnPet",
+      aura: "homePage:getTriedOnAura",
+      hands: "homePage:getTriedOnHands",
+      walk: "homePage:getTriedOnWalk"
+    };
+
+    function XJ(II) {
+      let {
+        get: {
+          kind: JI,
+          pack: iI
+        }
+      } = II;
+      const {
+        t: pI
+      } = (0, DI.D)();
+      return (0, dI.jsxs)(KI.O, {
+        className: "CharCustomisationGet",
+        onClick: () => {
+          (0, PJ.g)(iI, "triedOnGet")
+        },
+        children: [(0, dI.jsx)(VI.d, {
+          name: "store"
+        }), "characters" === JI ? pI("homePage:getPack", {
+          name: (0, DJ.h)(iI)
+        }) : pI(LJ[JI])]
+      })
+    }
+    var HJ = iI(4680);
+
+    function qJ(II) {
+      let {
+        locked: JI,
+        children: iI
+      } = II;
+      return JI ? (0, dI.jsx)(hJ, {
+        children: iI
+      }) : iI
+    }
+
+    function hJ(II) {
+      var JI;
+      let {
+        children: iI
+      } = II;
+      const {
+        t: pI
+      } = (0, DI.D)(), {
+        userContext: rI
+      } = (0, gI.b)(), mI = null !== (JI = rI.dailyDrop) && void 0 !== JI && JI.hidden ? pI("dailyDrop:lockedFromHidden") : pI("dailyDrop:lockedFrom");
+      return (0, dI.jsx)(gJ.g, {
+        tooltipInner: (0, dI.jsx)(dI.Fragment, {
+          children: mI
+        }),
+        children: iI
+      })
+    }
+    const ZJ = (0, pI.memo)((function(II) {
+      var JI, iI;
+      let {
+        sections: MI,
+        jump: jI,
+        onSectionShown: oI
+      } = II;
+      const {
+        t: fI
+      } = (0, DI.D)(), {
+        userContext: sI,
+        isUserContextUpdating: tI
+      } = (0, gI.b)(), SI = (0, rI.b)(), {
+        gameState: YI
+      } = (0, cI.o)(["gameState"]), [RI, JJ] = (0, pI.useState)({}), pJ = (0, pI.useRef)(RI);
+      pJ.current = RI;
+      const [mJ, EJ] = (0, pI.useState)({}), [gJ, MJ] = (0, pI.useState)(null), {
+        previewEmote: kJ,
+        triggerEmote: PJ
+      } = (0, hI.c)(), DJ = (0, pI.useRef)(xI.s.reduce(((II, JI) => (II[JI] = (0, HI.e)(JI), II)), {})), LJ = (0, pI.useRef)(!1), hJ = (0, pI.useRef)(null), {
+        listRef: ZJ,
+        listProps: KJ,
+        isSectionDrawn: yJ,
+        sectionRef: cJ
+      } = rJ(MI, jI, oI), [nJ, CJ] = (0, pI.useState)(!1), FJ = (0, pI.useRef)(kJ);
+      FJ.current = kJ;
+      const NJ = (0, pI.useRef)(null),
+        AJ = (0, pI.useRef)(null);
+
+      function VJ() {
+        null !== NJ.current && (clearTimeout(NJ.current), NJ.current = null);
+        const II = AJ.current;
+        null !== II && (AJ.current = null, (0, lI.d)(sI, [
+          ["emote", II]
+        ]))
+      }
+
+      function bJ(II, JI, iI) {
+        var pI;
+        DJ.current = {
+          ...DJ.current,
+          [II]: JI
+        }, SI(), iI && (0, lI.d)(sI, [
+          [II, JI]
+        ]);
+        const rI = (0, LI.h)(JI),
+          mI = zI(II, JI);
+        rI && null !== mI && EJ((II => ({
+          ...II,
+          [mI]: parseInt(rI[1])
+        }))), null !== (pI = hJ.current) && void 0 !== pI && pI.isReady() && hJ.current.updateCosmetic(II, JI)
+      }
+
+      function WJ(II) {
+        JJ((JI => {
+          const iI = {
+            ...JI
+          };
+          return delete iI[II], iI
+        }))
+      }
+
+      function GJ(II) {
+        Object.keys(RI).length > 0 && JJ({});
+        const JI = (0, vI.n)(II, DJ.current, jJ, fJ);
+        for (const [iI, pI] of JI) bJ(iI, pI, !1);
+        JI.length > 0 && (0, lI.d)(sI, JI)
+      }(0, ZI.e)("cosmeticsUpdated", (II => {
+        let JI = !1;
+        for (const {
+            local: iI,
+            EI: pI,
+            gI: rI
+          }
+          of II) {
+          if (!iI) return;
+          JI = !0, LJ.current || bJ(pI, rI, !1), SI()
+        }
+        JI && (LJ.current = !0)
+      })), (0, pI.useEffect)((() => {
+        if (!tI) {
+          for (const [II, JI] of Object.entries(sI.getPlayerCosmetics())) bJ(II, JI, !1);
+          SI()
+        }
+      }), [tI]), (0, pI.useEffect)((() => () => {
+        VJ()
+      }), []);
+      const jJ = sI.getOwnedCosmeticPacks(),
+        oJ = (0, HJ.d)(sI.dailyDrop, jJ),
+        fJ = (II, JI) => (0, HJ.e)(oJ, II, JI),
+        sJ = (0, bI.usePurchasesAllowed)(),
+        tJ = (0, pI.useMemo)((() => {
+          const II = new Map;
+          for (const JI of MI) "characters" !== JI && II.set(JI, iJ(JI, jJ, sJ, mJ));
+          return II
+        }), [MI, jJ, sJ, mJ]),
+        SJ = sI.getPlayerRanks(),
+        TJ = sI === wI.NULL_USER_CONTEXT ? "" : sI.getPlayerName(),
+        dJ = null !== (JI = null !== (iI = RI.nameColour) && void 0 !== iI ? iI : sI.getPlayerCosmetics().nameColour) && void 0 !== JI ? JI : kI.e,
+        aJ = (0, pI.useMemo)((() => ({
+          name: TJ,
+          ranks: SJ,
+          nameColour: dJ
+        })), [TJ, SJ, dJ]),
+        OJ = Object.entries(XI.d).filter((II => {
+          let [JI, iI] = II;
+          const pI = CI.d[iI.cosmeticPack],
+            rI = (0, FI.C)(iI.cosmetics, jJ) || (0, vI.I)(iI.cosmetics, jJ),
+            mI = void 0 !== (0, vI.h)(JI);
+          return !!(pI.clientSelectable || mI || rI) && !((pI.purchasable || mI) && !rI && !sJ)
+        })),
+        YJ = "piece" === (null === gJ || void 0 === gJ ? void 0 : gJ.kind) ? gJ : null,
+        RJ = null !== YJ && RI[YJ.EI] === YJ.gI,
+        QJ = null !== YJ && !RJ && DJ.current[YJ.EI] === YJ.gI,
+        UJ = null === YJ ? null : function(II, JI, iI) {
+          return IJ(II, JI, BI(II, iI))
+        }(YJ.EI, YJ.gI, jJ),
+        lJ = (RJ || QJ) && null !== UJ ? YJ : null,
+        vJ = sJ && null !== gJ ? (0, vI.i)(gJ, jJ) : null;
+
+      function zJ(II, JI) {
+        let {
+          EI: iI,
+          gI: pI
+        } = II;
+        const rI = `${iI}_${(0,LI.h)(pI)[0]}_${JI}`;
+        EJ((II => ({
+          ...II,
+          [zI(iI, pI)]: JI
+        }))), MJ({
+          kind: "piece",
+          EI: iI,
+          gI: rI
+        }), ((II, JI) => (0, vI.A)(II, JI, jJ) || fJ(II, JI))(iI, rI) ? JJ((II => ({
+          ...II,
+          [iI]: rI
+        }))) : (RI[iI] && WJ(iI), bJ(iI, rI, !0))
+      }
+
+      function BJ(II, JI) {
+        let iI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const pI = JI === DJ.current[II],
+          rI = RI[II] === JI,
+          mI = (0, vI.A)(II, JI, jJ),
+          EI = !mI && (0, HJ.e)(oJ, II, JI),
+          gI = mI || EI,
+          wI = gI || pI ? [] : function(II, JI, iI) {
+            if ("cape" === II) {
+              const {
+                needsSuperRankPerks: II,
+                rank: pI
+              } = kI.j[JI];
+              return [...II && !(0, eI.c)(iI) ? [eI.s.rank] : [], ...void 0 === pI || iI.includes(pI) ? [] : [pI]]
+            }
+            return "nameColour" !== II || (0, OI.pd)(iI, JI) ? [] : [eI.s.rank]
+          }(II, JI, SJ),
+          MI = 0 === wI.length;
+        return (0, dI.jsx)(qJ, {
+          locked: EI,
+          children: (0, dI.jsxs)("div", {
+            "data-pad-focusable": !0,
+            className: uI()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: pI && !rI,
+              TryingOnCharCustomPartWrapper: rI,
+              DisabledCharCustomPartWrapper: !MI,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === II
+            }),
+            onClick: () => {
+              if (!MI) return iI = {
+                EI: II,
+                gI: JI,
+                missingRanks: wI,
+                playerRanks: SJ,
+                canBuy: sJ
+              }, void TI.NotificationProvider.showCustomPopup({
+                body: II => (0, dI.jsx)(UI, {
+                  ...iI,
+                  closePopup: II
+                }),
+                disableExitButton: !0
+              });
+              var iI;
+              if (MJ({
+                  kind: "piece",
+                  EI: II,
+                  gI: JI
+                }), gI) JJ((iI => {
+                if (iI[II] === JI) {
+                  const JI = {
+                    ...iI
+                  };
+                  return delete JI[II], JI
+                }
+                return {
+                  ...iI,
+                  [II]: JI
+                }
+              }));
+              else {
+                var pI;
+                if (RI[II] && WJ(II), JI === DJ.current[II]) return;
+                (nJ || null !== (pI = hJ.current) && void 0 !== pI && pI.isReady()) && bJ(II, JI, !0)
+              }
+            },
+            children: ["profileEffect" === II && (0, dI.jsx)(NI.e, {
+              profileEffect: JI,
+              name: sI.getPlayerName(),
+              cosmetics: sI.getPlayerCosmetics()
+            }), "profileEffect" !== II && (0, dI.jsx)(WI.e, {
+              EI: II,
+              gI: JI
+            }), gI && (0, dI.jsx)(VI.d, {
+              name: "lock",
+              className: "LockedCosmeticIcon"
+            }), iI && (0, dI.jsx)(VI.d, {
+              name: "palette",
+              className: "CharCustomPartColoursIcon"
+            })]
+          })
+        }, JI)
+      }
+
+      function Ii() {
+        return (0, dI.jsxs)(dI.Fragment, {
+          children: [!1, (0, dI.jsx)(aI, {
+            wornOutfit: (0, qI.k)(DJ.current),
+            onApply: II => {
+              GJ(II)
+            }
+          }), (0, dI.jsx)("div", {
+            className: "CharacterPresetsGrid",
+            children: OJ.map((II => {
+              let [JI, iI] = II;
+              const {
+                cosmetics: pI
+              } = iI, rI = (0, XI.f)(iI), mI = (0, vI.B)(pI, jJ), EI = !mI && function(II, JI) {
+                return Object.entries(JI).some((JI => {
+                  let [iI, pI] = JI;
+                  return (0, HJ.e)(II, iI, pI)
+                }))
+              }(oJ, pI), gI = mI || EI, wI = (0, qI.e)(rI, RI), MI = !wI && (0, qI.e)(pI, DJ.current);
+              return (0, dI.jsx)(qJ, {
+                locked: EI,
+                children: (0, dI.jsxs)("div", {
+                  "data-pad-focusable": !0,
+                  className: uI()("CharacterPresetCard", {
+                    CharacterPresetCardActive: MI,
+                    CharacterPresetCardTryingOn: wI
+                  }),
+                  onClick: () => {
+                    MJ({
+                      kind: "characters",
+                      setName: JI
+                    }), gI && !(0, vI.I)(pI, jJ) ? function(II) {
+                      (0, qI.e)(II, RI) ? JJ({}): JJ({
+                        ...II
+                      })
+                    }(rI) : GJ(rI)
+                  },
+                  children: [(0, dI.jsx)("div", {
+                    className: "CharacterPresetCardPreview",
+                    style: {
+                      backgroundImage: `url(${(0,AI.h)(JI)})`
+                    }
+                  }), gI && (0, dI.jsx)(VI.d, {
+                    name: "lock",
+                    className: "LockedCosmeticIcon"
+                  })]
+                })
+              }, JI)
+            }))
+          }), OJ.map((II => {
+            let [JI, {
+              cosmetics: iI
+            }] = II;
+            return (0, vI.I)(iI, jJ) && (0, dI.jsx)("div", {
+              className: "CharCustomisationSectionItems",
+              children: (0, vI.e)(iI).map((II => {
+                let [JI, iI] = II;
+                return BJ(JI, iI)
+              }))
+            }, JI)
+          }))]
+        })
+      }
+
+      function Ji(II) {
+        return (0, dI.jsxs)(dI.Fragment, {
+          children: [("cape" === II || "nameColour" === II) && !(0, eI.c)(SJ) && (0, dI.jsxs)("div", {
+            className: "CharCustomisationBodyHeader",
+            children: [(0, dI.jsx)(yI.h, {}), fI((0, yI.q)(Date.now()).unlockWithKey), sJ && (0, dI.jsx)(KI.p, {
+              onClick: () => {
+                QI()
+              },
+              children: fI("general:getItNow")
+            })]
+          }), "characters" === II && Ii(), "emote" === II && (0, dI.jsx)(wJ, {
+            emotes: tJ.get("emote"),
+            equippedEmoteIds: (0, vI.u)(DJ.current.emote, jJ, fJ),
+            ownedPacks: jJ,
+            onUpdateLoadout: II => {
+              const JI = (0, HI.m)(II);
+              var iI;
+              DJ.current = {
+                ...DJ.current,
+                emote: JI
+              }, sI.setPlayerCosmetics("emote", JI), SI(), iI = JI, AJ.current = iI, null !== NJ.current && clearTimeout(NJ.current), NJ.current = setTimeout(VJ, 350)
+            },
+            onEmoteSelected: II => {
+              PJ(II), MJ({
+                kind: "piece",
+                EI: "emote",
+                gI: II
+              })
+            },
+            onEquipPreviewSkin: () => {
+              ! function(II, JI) {
+                for (const iI of xI.s)(0, XI.h)(iI) && II(iI, "skin" === iI ? "skin_preview" : `${iI}_none`, !1);
+                JI()
+              }(bJ, SI)
+            }
+          }), "characters" !== II && "emote" !== II && (JI = II, (0, dI.jsxs)(dI.Fragment, {
+            children: [!1, (0, dI.jsx)("div", {
+              className: uI()("CharCustomisationSectionItems", {
+                CharCustomisationSectionItemsWide: "profileEffect" === JI
+              }),
+              children: tJ.get(JI).map((II => {
+                let {
+                  gI: iI,
+                  hasColours: pI
+                } = II;
+                return BJ(JI, iI, pI)
+              }))
+            })]
+          }))]
+        });
+        var JI
+      }
+      return (0, dI.jsx)("div", {
+        className: "CharCustomisationBody",
+        children: (0, dI.jsxs)("div", {
+          className: "CharCustomisationBodyInner",
+          children: [(0, dI.jsx)("div", {
+            ref: ZJ,
+            className: "CharCustomisPartSelectorWrapper",
+            ...KJ,
+            children: MI.map((II => {
+              const JI = (0, xJ.d)(II, DJ.current);
+              return (0, dI.jsxs)("section", {
+                ref: cJ(II),
+                className: uI()("CharCustomisationSection", {
+                  CharCustomisationSectionPending: !yJ(II)
+                }),
+                children: [(0, dI.jsxs)("h3", {
+                  className: uI()("CharCustomisationSectionHeading SmallTextBold", {
+                    CharCustomisationSectionHeadingSwitch: null !== JI
+                  }),
+                  children: [(0, dI.jsx)(VI.d, {
+                    name: PI.K[II]
+                  }), fI(PI.O[II]), null !== JI && (0, dI.jsx)(eJ, {
+                    name: JI
+                  })]
+                }), yJ(II) && Ji(II)]
+              }, II)
+            }))
+          }), (0, dI.jsxs)("div", {
+            className: "CharCustomisationPreviewColumn",
+            children: [nJ && (0, dI.jsx)("div", {
+              className: "CharCustomisationPreview CharCustomisationPreviewFallback",
+              children: (0, dI.jsx)(GI.b, {
+                cosmetics: {
+                  ...DJ.current,
+                  ...RI
+                }
+              })
+            }), !nJ && (0, dI.jsx)(nI.CharacterPreview, {
+              ref: hJ,
+              forcedCosmetics: RI,
+              ag: kJ.id,
+              emotePlaySeq: kJ.seq,
+              nametag: aJ,
+              loadingOutfit: sI.getPlayerCosmetics(),
+              onReady: () => {
+                for (const II of xI.s) bJ(II, DJ.current[II], !1)
+              },
+              onDrawn: II => {
+                var JI, iI;
+                const pI = null === (JI = hJ.current) || void 0 === JI || null === (iI = JI.getDevTools()) || void 0 === iI ? void 0 : iI.canvas(),
+                  rI = (II, JI) => 0 === Object.keys(pJ.current).length && JSON.stringify(sI.getPlayerCosmetics()) === II && FJ.current.seq === JI.seq && null === FJ.current.id,
+                  gI = JSON.stringify(sI.getPlayerCosmetics()),
+                  wI = FJ.current;
+                if (!mI.k || !II || void 0 === pI || !rI(gI, wI)) return;
+                const MI = (0, EI.f)(sI),
+                  uI = hJ.current.hideNametag();
+                (0, EI.e)(pI, MI, (() => rI(gI, wI))).catch((II => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", II)
+                })).finally(uI)
+              },
+              onSetupFailed: () => {
+                CJ(!0)
+              }
+            }), null !== lJ && (0, dI.jsx)(uJ, {
+              EI: lJ.EI,
+              gI: lJ.gI,
+              colourGroup: UJ,
+              onPickColour: II => {
+                zJ(lJ, II)
+              }
+            }), null !== vJ && (0, dI.jsx)("div", {
+              className: "CharCustomisationPreviewActions",
+              children: (0, dI.jsx)(XJ, {
+                get: vJ
+              })
+            })]
+          })]
+        })
+      })
+    }))
   },
-  66163: (DD, JD, FD) => {
-    DD.exports = FD.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  39341: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => gI,
+      h: () => EI
+    });
+    var pI = iI(2679),
+      rI = iI(2066);
+    const mI = new class {
+      constructor() {
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
+      }
+      save(II, JI) {
+        II !== this.userContext && this.sendHeld(), this.userContext = II;
+        for (const [pI, rI] of JI) this.pending.set(pI, rI);
+        if (null !== this.timer) return;
+        const iI = this.lastSentAt + 1100 - Date.now();
+        iI <= 0 ? this.send(II) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), iI), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
+      }
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      }
+      send(II) {
+        const JI = Array.from(this.pending, (II => {
+          let [JI, iI] = II;
+          return {
+            EI: JI,
+            gI: iI
+          }
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now();
+        const iI = this.heldWaiters;
+        this.heldWaiters = [];
+        const pI = rI.e.updateCosmetics(II, JI).then((() => !0), (II => (console.error("Failed to update cosmetics", II), !1))),
+          mI = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([mI, pI]).then((II => {
+          let [JI, iI] = II;
+          return this.sendsInFlight--, JI && iI
+        })), this.inFlight.then((II => {
+          for (const JI of iI) JI(II)
+        }))
+      }
+      whenSaved() {
+        return null === this.timer ? this.inFlight : new Promise((II => {
+          this.heldWaiters.push(II)
+        }))
+      }
+    };
+
+    function EI() {
+      return mI.whenSaved()
+    }
+
+    function gI(II, JI) {
+      for (const [iI, pI] of JI) II.setPlayerCosmetics(iI, pI);
+      if (null === pI.gameBridge.latest("connectedGame").websocketUrl) mI.save(II, JI);
+      else
+        for (const [iI, rI] of JI) pI.gameBridge.send("updateMyCosmetic", {
+          EI: iI,
+          gI: rI
+        })
+    }
   },
-  66158: (DD, JD, FD) => {
-    DD.exports = FD.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  45392: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => MI,
+      h: () => wI,
+      k: () => gI
+    });
+    var pI = iI(139);
+    const rI = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let mI = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      EI = rI;
+    new Map, new Map, new Map;
+
+    function gI(II) {
+      var JI;
+      return null !== (JI = (0, pI.b)(mI, II)) && void 0 !== JI ? JI : null
+    }
+
+    function wI(II) {
+      var JI;
+      return null !== (JI = (0, pI.b)(EI, II)) && void 0 !== JI ? JI : null
+    }
+
+    function MI(II, JI) {
+      const iI = II[JI];
+      return void 0 === iI || null === ("pet" === JI ? gI(iI) : wI(iI)) ? null : iI
+    }
+  },
+  47006: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI,
+      h: () => EI
+    });
+    var pI = iI(139),
+      rI = iI(45392);
+
+    function mI(II, JI) {
+      return "pet" === II || "aura" === II ? (0, rI.d)(JI, II) : null
+    }
+
+    function EI(II, JI) {
+      var iI, mI, EI;
+      return null !== (iI = null !== (mI = (0, pI.b)(II, JI)) && void 0 !== mI ? mI : null === (EI = (0, rI.h)(JI)) || void 0 === EI ? void 0 : EI.ownInFirstPerson) && void 0 !== iI && iI
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);
