@@ -1,280 +1,602 @@
 export const id = 126;
 export const ids = [126];
 export const modules = {
-  43960: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => UD,
-      e: () => xD
+  7864: (II, JI, iI) => {
+    iI.d(JI, {
+      $: () => wI,
+      B: () => EI,
+      Db: () => SI,
+      Eb: () => sI,
+      F: () => gI,
+      H: () => pI,
+      Hb: () => XI,
+      I: () => mI,
+      Jb: () => HI,
+      Kb: () => VI,
+      L: () => KI,
+      M: () => IJ,
+      Nb: () => AI,
+      Ob: () => tI,
+      Q: () => kI,
+      Qb: () => RI,
+      S: () => eI,
+      Ub: () => TI,
+      V: () => xI,
+      Y: () => uI,
+      Yb: () => aI,
+      ac: () => OI,
+      bb: () => yI,
+      bc: () => FI,
+      d: () => hI,
+      e: () => qI,
+      ec: () => NI,
+      fb: () => MI,
+      gb: () => LI,
+      i: () => zI,
+      ib: () => DI,
+      ic: () => UI,
+      kb: () => bI,
+      kc: () => rI,
+      lb: () => GI,
+      lc: () => BI,
+      m: () => ZI,
+      mb: () => jI,
+      n: () => vI,
+      o: () => PI,
+      qb: () => WI,
+      rb: () => oI,
+      s: () => CI,
+      ub: () => QI,
+      v: () => lI,
+      vb: () => YI,
+      w: () => nI,
+      xb: () => dI,
+      z: () => cI,
+      zb: () => fI
     });
-    var kD = FD(22);
-    let sD = !1;
-
-    function UD() {
-      return sD
-    }
-
-    function xD(DD) {
-      sD !== DD && (sD = DD, kD.h.zj("replayViewer|videoExportChanged"))
-    }
-  },
-  39050: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => dD,
-      e: () => UD,
-      g: () => sD
-    });
-    let kD = "/";
-
-    function sD(DD) {
-      kD = DD
-    }
-
-    function UD() {
-      return kD
-    }
-    let xD = !1;
-    async function dD(DD, JD) {
-      if (!xD) {
-        xD = !0;
-        try {
-          const [{
-            reloadBloxd: kD
-          }, {
-            NotificationProvider: sD
-          }] = await Promise.all([Promise.resolve().then((() => FD(2481))), Promise.resolve().then((() => FD(1748)))]);
-          if (!DD || !0 === await sD.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              destructive: !0,
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void kD(JD)
-        } catch (kD) {
-          console.error("Leaving the replay failed", kD)
-        }
-        xD = !1
-      }
-    }
-  },
-  41849: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => tD,
-      i: () => zD,
-      j: () => eD,
-      m: () => jD
-    });
-    var kD = FD(424),
-      sD = FD(1098),
-      UD = FD(1194),
-      xD = FD(27);
-    const dD = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
+    const pI = 32,
+      rI = 33.333333333333336,
+      mI = {
+        AbiVersion: 0,
+        Status: 1,
+        LastError: 2,
+        ErrorCount: 3,
+        FrameIndex: 4,
+        TicksRun: 5,
+        TicksDropped: 6,
+        Alpha: 7,
+        NetOutPtr: 8,
+        NetOutLen: 9,
+        WorkerOutPtr: 10,
+        WorkerOutLen: 11,
+        EventsPtr: 12,
+        EventsLen: 13,
+        ScenePtr: 14,
+        SceneLen: 15,
+        TickIndex: 16,
+        LastErrorDetail: 17,
+        RenderPending: 18,
+        GpuSampled: 19,
+        GpuTimed: 20,
+        GpuFrameUs: 21,
+        TickUs: 22,
+        RenderUs: 23,
+        FirstView: 24,
+        ChunksCancelled: 25,
+        PingSent: 26,
+        NetInKept: 27,
+        FrameDraw: 28,
+        Pacing: 29,
+        PacingLagUs: 30,
+        LoadSteps: 31
       },
-      uD = "playSessionGameNameWithVariation",
-      pD = "wasMatchmakePlayer";
-
-    function zD() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xD.l;
-      (0, UD.h)(DD, dD)
-    }
-
-    function jD() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xD.l).setItem(pD, !0)
-    }
-
-    function tD() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xD.l;
-      return (0, UD.b)(DD, dD)
-    }
-
-    function eD(DD) {
-      let JD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xD.l;
-      const FD = (0, UD.b)(JD, dD),
-        zD = function(DD) {
-          const JD = DD.getItem(uD);
-          return "string" !== typeof JD ? null : JD
-        }(JD),
-        jD = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xD.l).getItem(pD)
-        }(JD);
-      let tD;
-      return tD = null !== FD && null !== zD && (0, UD.e)(JD, dD) && function(DD, JD, FD) {
-          const sD = (0, kD.cc)(DD),
-            UD = (0, kD.cc)(JD),
-            xD = (0, kD.Zb)(DD),
-            dD = (0, kD.Zb)(JD);
-          return !(sD !== UD || !FD) || sD === UD && xD === dD
-        }(zD, DD, jD) ? FD : (0, sD.e)(), (0, UD.k)(JD, dD, tD), JD.setItem(uD, DD),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xD.l).removeItem(pD)
-        }(JD), tD
-    }
-  },
-  44028: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => tD,
-      h: () => dD,
-      j: () => zD,
-      l: () => xD,
-      p: () => uD,
-      r: () => jD
-    });
-    var kD = FD(5625);
-    let sD = null,
-      UD = null;
-
-    function xD(DD, JD) {
-      return sD = DD, UD = null, uD(JD), () => {
-        sD === DD && (sD = null, UD = null)
-      }
-    }
-
-    function dD() {
-      return null === UD ? null : {
-        ...UD
-      }
-    }
-
-    function uD(DD) {
-      var JD;
-      null !== (JD = sD) && void 0 !== JD && JD(DD) && (UD = {
-        ...DD
-      })
-    }
-    const pD = 1;
-
-    function zD() {
-      return function(DD, JD) {
-        return null === DD ? JD : null === JD ? DD : Math.min(DD, JD)
-      }("undefined" === typeof location ? null : function(DD) {
-        const JD = new URLSearchParams(DD).get("renderDistanceMax");
-        if (null === JD || !/^\d{1,2}$/.test(JD)) return null;
-        const FD = Number(JD);
-        return FD >= 1 && FD <= 64 ? FD : null
-      }(location.search), (0, kD.o)() ? pD : null)
-    }
-
-    function jD(DD, JD) {
-      return null === JD ? DD : {
-        horizontal: Math.min(DD.horizontal, JD),
-        vertical: DD.vertical
-      }
-    }
-
-    function tD(DD, JD) {
-      return null === JD ? DD : jD(null !== DD && void 0 !== DD ? DD : {
-        horizontal: 1 / 0,
-        vertical: 1 / 0
-      }, JD)
-    }
-  },
-  7553: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => uD,
-      h: () => UD,
-      k: () => dD
-    });
-    var kD = FD(4121),
-      sD = FD(7559);
-
-    function UD(DD) {
-      let {
-        action: JD,
-        flags: FD
-      } = DD;
-      return "mid-fire" === JD && 0 !== (FD & kD.b.AltLeftClick)
-    }
-    const xD = new Set;
-
-    function dD(DD) {
-      return xD.add(DD), () => {
-        xD.delete(DD)
-      }
-    }
-
-    function uD(DD) {
-      const JD = sD.e[255 & DD];
-      if (void 0 === JD) return;
-      const FD = DD >>> 8 & 255,
-        UD = {
-          action: JD,
-          down: 0 !== (FD & kD.b.Down),
-          flags: FD,
-          press: DD >>> 16
-        };
-      for (const kD of xD) kD(UD)
-    }
-  },
-  44046: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => sD,
-      i: () => UD
-    });
-    let kD = null;
-
-    function sD(DD, JD) {
-      kD = {
-        conn: DD,
-        reason: JD
-      }
-    }
-
-    function UD(DD) {
-      var JD;
-      const FD = (null === (JD = kD) || void 0 === JD ? void 0 : JD.conn) === DD ? kD.reason : null;
-      return kD = null, FD
-    }
-  },
-  41343: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => zD,
-      g: () => uD,
-      k: () => dD,
-      n: () => pD
-    });
-    var kD = FD(2724);
-    let sD = null,
-      UD = 0;
-    const xD = new Set;
-
-    function dD() {
-      return sD
-    }
-
-    function uD() {
-      return UD
-    }
-
-    function pD(DD) {
-      sD = DD, UD++, (0, kD.d)();
-      for (const JD of xD) JD()
-    }
-
-    function zD(DD) {
-      xD.add(DD)
-    }
-  },
-  44111: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => UD,
-      h: () => sD
-    });
-    let kD = {
-      fire: () => {},
-      close: () => {}
-    };
-
-    function sD(DD) {
-      kD = DD
-    }
-
-    function UD() {
-      return kD
-    }
+      EI = {
+        NotYet: 0,
+        Drawn: 1,
+        Backstop: 2,
+        HeldBackstop: 3
+      },
+      gI = {
+        NotDrawn: 0,
+        Drawn: 1,
+        Paced: 2
+      },
+      wI = {
+        Refused: 0,
+        Drawn: 1,
+        Paced: 2,
+        NotDrawn: 3
+      },
+      MI = {
+        AheadMask: 15,
+        Defaulted: 128,
+        LagsShift: 8,
+        CountMask: 4095
+      },
+      uI = {
+        TerrainDrawn: 1,
+        ChunkRequested: 2,
+        ChunkStored: 4,
+        MeshLanded: 8,
+        PlayerChunk: 16,
+        WorldgenQueued: 128,
+        WorldgenGenerated: 256
+      },
+      xI = {
+        PlayerBound: 32,
+        JoinPreload: 64
+      },
+      kI = 14,
+      eI = {
+        ChunksReceived: 0,
+        ChunksStored: 1,
+        JobsSent: 2,
+        JobsDone: 3,
+        JobsInFlight: 4,
+        WorkersLive: 5,
+        WorkersRetired: 6,
+        ViewQueuedPrograms: 7,
+        FirstViewLinkMs: 8,
+        FirstViewTerrainMs: 9,
+        FirstViewHeldMs: 10,
+        FirstViewOtherMs: 11,
+        FirstViewGaps: 12,
+        FirstViewGapMs: 13
+      },
+      PI = {
+        Look: 0,
+        Remesh: 1,
+        CameraSet: 2
+      },
+      DI = 8,
+      LI = 1,
+      XI = {
+        Edit: 0,
+        Sent: 1,
+        Done: 2,
+        Failed: 3,
+        Shown: 4,
+        Replaced: 5,
+        Emptied: 6,
+        Stale: 7,
+        Audit: 8
+      },
+      HI = {
+        Empty: 1,
+        OldGeneration: 2,
+        Waiting: 4,
+        KeptLast: 8
+      },
+      qI = 6,
+      hI = 1,
+      ZI = {
+        SetCamDir: 0,
+        Forced: 1,
+        ScriptedTake: 2,
+        ScriptedPose: 3,
+        ScriptedRelease: 4
+      },
+      KI = {
+        KeyDown: 1,
+        KeyUp: 2,
+        MouseMove: 3,
+        MouseDown: 4,
+        MouseUp: 5,
+        Wheel: 6,
+        TouchStart: 7,
+        TouchMove: 8,
+        TouchEnd: 9,
+        TouchCancel: 10,
+        PointerLock: 11,
+        Resize: 12,
+        Focus: 13,
+        Blur: 14,
+        UiPrefs: 15,
+        Binding: 16,
+        UiCapture: 17,
+        Sensitivity: 18,
+        Joystick: 19,
+        TouchButton: 20,
+        TouchZone: 21,
+        Options: 22,
+        AntiCheat: 23,
+        PadAction: 24,
+        PadLook: 25,
+        EnvPrefs: 32
+      },
+      yI = {
+        Frame: 1,
+        Open: 2,
+        Close: 3
+      },
+      cI = {
+        RawMessage: 1,
+        CoreErrors: 2,
+        LocalHurt: 16,
+        AttackHit: 17,
+        HealthChanged: 18,
+        LocalPlayerBound: 19,
+        ConnectionState: 20,
+        ReconnectGrace: 5,
+        GameCalls: 96,
+        JoinPreloadEnded: 6,
+        LocalTeleported: 21,
+        PhysicsType: 22,
+        VehicleEffect: 23,
+        InputAction: 24,
+        ZoomChanged: 25,
+        ZoomDisabled: 26,
+        SendRefused: 27,
+        KeepAliveDue: 28,
+        GameCamera: 29,
+        BhopDisabled: 30,
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        EnvLighting: 54,
+        SkyImages: 64,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62,
+        Images: 128,
+        ModelRequests: 129,
+        ModelTaken: 130,
+        RenderReload: 3,
+        TerrainTexturesWanted: 4
+      },
+      nI = {
+        EntityInfo: 1,
+        EntityTable: 2,
+        CoreErrors: 4,
+        Other: 8,
+        NetSession: 16,
+        ItemsUi: 32,
+        PlayerHud: 64,
+        GameCalls: 128
+      },
+      CI = 4,
+      FI = 4,
+      NI = 65535,
+      AI = {
+        Open: 1,
+        TooLarge: 2,
+        NothingStaged: 3,
+        NotPlayback: 4,
+        NotOpen: 5,
+        BadValue: 6,
+        Crop: 7,
+        NotLive: 8,
+        ModuleLoad: 9,
+        ModuleTrap: 10,
+        Port: 11
+      },
+      VI = {
+        Busy: 0,
+        Range: 1,
+        OtherBody: 2,
+        TooLarge: 3,
+        Corrupt: 4,
+        Ended: 5
+      },
+      bI = 88,
+      WI = 0,
+      GI = 24,
+      jI = 48,
+      oI = 80,
+      fI = {
+        FilePartDone: 526,
+        FileDone: 527,
+        Control: 528,
+        Prefs: 529,
+        Option: 530,
+        FlyingText: 531,
+        PlayerKilled: 532,
+        Killfeed: 533,
+        Session: 534
+      },
+      sI = {
+        ToggleRecording: 0,
+        SaveClip: 1,
+        ViewerOpened: 2,
+        ViewerClosed: 3
+      },
+      tI = {
+        Clip: 0,
+        Recording: 1,
+        Edited: 2
+      },
+      SI = {
+        RecordingStarted: 0,
+        RecordingStopped: 1,
+        RecordingDiscarded: 2,
+        ClipSaved: 3,
+        ClipEmpty: 4,
+        ClippingNotOn: 5,
+        Disallowed: 6,
+        ClippingOn: 7,
+        ClippingOff: 8,
+        LimitReached: 9,
+        ClipSettingsChanged: 10,
+        SaveBusy: 11,
+        CloseViewerFirst: 12,
+        FileDiscarded: 13,
+        SaveFailed: 14,
+        RecordingTurnedOff: 15
+      },
+      TI = {
+        Cleared: 0,
+        Text: 1,
+        Int: 2,
+        Double: 3
+      },
+      dI = 65535,
+      aI = {
+        FlyingText: 1,
+        PlayerKilled: 2,
+        Killfeed: 3
+      },
+      OI = {
+        None: 0,
+        Paused: 1,
+        Playing: 2,
+        Cropping: 3,
+        Loading: 4
+      },
+      YI = 2,
+      RI = {
+        UiText: 0,
+        Environment: 6,
+        Hud: 12,
+        Count: 19
+      },
+      QI = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      UI = {
+        SkyTable: 600,
+        SkyImagesReady: 601,
+        SkyTableHeaderBytes: 8,
+        SkyTableEntryBytes: 92,
+        SkyImagesReadyBytes: 32,
+        KindNone: 0,
+        KindCustom: 1,
+        KindEarth: 2,
+        AddedId: 65534,
+        MaxAdded: 32,
+        CubeFaces: 6,
+        Failed: 0
+      },
+      lI = {
+        Bytes: 88,
+        Inclination: 0,
+        Turbidity: 1,
+        Luminance: 2,
+        Rayleigh: 3,
+        MieCoefficient: 4,
+        MieDirectionalG: 5,
+        Distance: 6,
+        Azimuth: 7,
+        Params: 8,
+        SunPosition: 256,
+        CameraOffsetX: 512,
+        CameraOffsetY: 1024,
+        CameraOffsetZ: 2048,
+        Up: 4096,
+        VertexTint: 8192,
+        UseSunPosition: 16384,
+        Dithering: 32768,
+        InfiniteDistance: 65536,
+        SunPositionAt: 32,
+        CameraOffsetAt: 44,
+        UpAt: 56,
+        VertexTintAt: 68,
+        PresentAt: 80,
+        FlagsAt: 84
+      },
+      vI = {
+        None: 0,
+        InputOverCapacity: 1,
+        InputTruncated: 2,
+        InputUnknownKind: 3,
+        InputNonFinite: 4,
+        NetOverCapacity: 16,
+        NetTruncated: 17,
+        NetOversize: 18,
+        NetBadKind: 19,
+        NetConnUnknown: 20,
+        NetConnBackwards: 21,
+        WorkerOverCapacity: 32,
+        WorkerTruncated: 33,
+        WorkerUnknownKind: 34,
+        TimeNonFinite: 48,
+        TimeBackwards: 49,
+        GameCallThrew: 50,
+        ResumeUnconsumed: 51,
+        CallLogMismatch: 52,
+        TerrainTextureRefused: 53,
+        TerrainTextureMissing: 54,
+        ShaderPackRefused: 55,
+        ReserveTooLarge: 64,
+        ReserveFailed: 65,
+        GrowFailed: 66,
+        EventOversize: 80,
+        OutputFull: 81,
+        StateCorrupt: 128,
+        OriginRefused: 129,
+        CoreBusy: 138,
+        WorldWorldgenRefused: 88,
+        WorldWorldgenResultMalformed: 89,
+        WorldBlockDataInvalid: 90,
+        WorldNetDecode: 96,
+        WorldChunkId: 97,
+        WorldChunkVoxels: 98,
+        WorldChunkLight: 99,
+        WorldSendFailed: 100,
+        WorldEditInvalid: 101,
+        WorldPlayerInvalid: 102,
+        WorldNoVoxels: 103,
+        WorldStoreCorrupt: 224,
+        WorldWorldgenTrapped: 226,
+        WorldRegistryInvalid: 227,
+        WorldStreamStartInvalid: 228,
+        PresentationRigRefused: 160,
+        PresentationSceneRefused: 161,
+        PresentationModelMissing: 162,
+        PresentationAnimDecode: 163,
+        PresentationSettingDecode: 164,
+        PresentationParticleDecode: 165,
+        PresentationNodeUnknown: 166,
+        PresentationStateFull: 167,
+        PresentationBindingUnfit: 168,
+        PresentationClipUnplayable: 169,
+        PresentationObjectOpsDropped: 170,
+        PresentationImageFailed: 171,
+        PresentationDracoFailure: 144,
+        NetNotGameRoom: 184,
+        NetEnvelope: 185,
+        NetMessageDecode: 186,
+        NetNoHandshake: 187,
+        NetRejoin: 188,
+        NetHandshake: 189,
+        NetSchemaDesync: 136,
+        ReplicationUnknownType: 192,
+        ReplicationBadId: 193,
+        ReplicationFull: 194,
+        ReplicationNamesFull: 195,
+        ReplicationRosterFull: 196,
+        ReplicationEffectsFull: 197,
+        ReplicationNoDecoder: 198,
+        ReplicationResetFailed: 137,
+        OptionsMalformed: 56,
+        OptionsRecordBad: 57,
+        ItemsDeadlinesFull: 73,
+        ItemsThrowablesFull: 75,
+        ItemsSendLatchFull: 76,
+        ItemsBadSlotJson: 77,
+        ItemsUnknownItem: 78,
+        ItemsMessageDecode: 79,
+        ItemsRecipeBad: 82,
+        ItemsSendFailed: 83,
+        ItemsMarkerLost: 84,
+        ItemsCallStackFull: 85,
+        ItemsUiDropsFull: 272,
+        ItemsReplayRefused: 273,
+        ApiCmdUnknownKind: 67,
+        ApiCmdBadLength: 68,
+        ApiCmdTruncated: 69,
+        ApiQueryBadArgs: 70,
+        ApiScratchTooLarge: 71,
+        AudioUnknownSound: 86,
+        JobsRefused: 104,
+        JobsResultMalformed: 105,
+        JobsUnknownJob: 106,
+        JobsWorkerIndexInvalid: 107,
+        JobsWorkerOutFull: 108,
+        JobsTablesRefused: 109,
+        JobsVisInputRefused: 110,
+        JobsKeyInvalid: 111,
+        JobsTrapped: 288,
+        JobsTrapGaveUp: 289,
+        JobsTablesRetired: 290,
+        JobsHeapGaveUp: 291,
+        JobsTablesTrapped: 232,
+        JobsWorkerTablesRefused: 233,
+        EffectsUnknownPreset: 256,
+        EffectsParticleCmdBad: 257,
+        EffectsParticleKeysFull: 258,
+        EffectsUnknownAnchor: 259,
+        EffectsGrowingFull: 260,
+        EffectsMessageDecode: 261,
+        EnvUnknownSky: 264,
+        EnvSkyTableBad: 265,
+        EnvSkyRowsRefused: 266,
+        EnvSkyReleasesLost: 267,
+        EnvOverlayRowsRefused: 268,
+        SendsSendRefused: 58,
+        SendsSendMalformed: 59,
+        SendsSendQueueFull: 60,
+        SendsAntiCheatRecordBad: 61,
+        SendsSendFailed: 62,
+        RenderDeviceLost: 176,
+        RenderSceneRowNotDrawn: 177,
+        RenderChunkMeshNotDrawn: 178,
+        RenderShaderPackNotRun: 179,
+        RenderInternal: 180,
+        RenderCaveCullingOff: 181,
+        RenderGlErrorAfterRestore: 182,
+        RenderSerialLinks: 183,
+        RenderOutOfMemory: 200,
+        RenderValidation: 201,
+        RenderSurfaceUnusable: 202,
+        RenderPipelineFailed: 203,
+        RenderStateCorrupt: 204,
+        RenderDeviceUnrecoverable: 205,
+        PlayerMessageDecode: 112,
+        PlayerMovementFailed: 113,
+        PlayerPhysicsFailed: 114,
+        PlayerConfirmQueueFull: 115,
+        PlayerSendFailed: 116,
+        PlayerBadPhysicsState: 117,
+        PlayerBadOverride: 118,
+        PlayerNonFinitePosition: 119,
+        PlayerEventsFull: 120,
+        PlayerMultiplierSetDropped: 121,
+        CameraNonFinite: 126,
+        CameraCmdBad: 127,
+        CameraScriptedPoseRefused: 296,
+        InputBadKey: 122,
+        InputBadAction: 123,
+        InputBadTouch: 124,
+        InputEdgesFull: 125,
+        ReplayDrops: 87,
+        ReplayRecorderDrops: 304
+      },
+      zI = 8,
+      BI = {
+        GameCodeMessage: 4,
+        NewOtherEntitySettings: 23,
+        NewClientOptions: 37,
+        Chat: 64,
+        ChatRemoved: 108,
+        UiRequestPopup: 8,
+        TaskProgress: 9,
+        CustomKillfeed: 15,
+        TopRightHelper: 24,
+        NewUiRequest: 51,
+        PlayerKilled: 61,
+        OverShopInfo: 43,
+        ShowShopTutorial: 76,
+        SetCookie: 0,
+        LeaveValues: 85,
+        CustomAnalyticsEvent: 31,
+        ProgressionEvent: 19,
+        ResourceEvent: 22,
+        LeaderboardResponse: 30,
+        ResumeComplete: 105,
+        ProgressBarUpdate: 33,
+        RemoveMiddleScreenBar: 90,
+        WorldVariation: 5,
+        EditItemCraftingRecipes: 78
+      },
+      IJ = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

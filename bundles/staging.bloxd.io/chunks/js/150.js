@@ -1,967 +1,1219 @@
 export const id = 150;
 export const ids = [150];
 export const modules = {
-  7679: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => tD,
-      g: () => jD,
-      j: () => eD
+  39070: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => kI
     });
-    var kD = FD(1530),
-      sD = (FD(7683), FD(1447)),
-      UD = FD(1319),
-      xD = FD.n(UD),
-      dD = FD(1761),
-      uD = (FD(66), FD(6565)),
-      pD = FD(1788),
-      zD = FD(1349);
+    var pI = iI(1639),
+      rI = iI(1427),
+      mI = iI.n(rI),
+      EI = iI(2048),
+      gI = iI(2046),
+      wI = iI(2845),
+      MI = iI(2640),
+      uI = iI(1453);
 
-    function jD(DD) {
-      let {
-        children: JD,
-        label: FD,
-        className: UD,
-        circleInfoText: uD,
-        disabled: jD,
-        onLabelClick: tD
-      } = DD;
-      const {
-        t: eD
-      } = (0, sD.I)(), yD = (0, zD.jsxs)(kD.e, {
-        level: 2,
-        surface: "panel",
-        className: xD()("Label", {
-          ClickableLabel: void 0 !== tD
-        }),
-        onClick: tD,
-        children: [eD(FD), uD && (0, zD.jsx)(pD.e, {
-          name: "circle-info"
-        })]
-      });
-      return (0, zD.jsxs)("div", {
-        className: xD()("LabeledInput", {
-          [UD]: UD,
-          DisabledLabelInput: jD
-        }),
-        children: [uD && (0, zD.jsx)(dD.f, {
-          tooltipInner: (0, zD.jsx)("div", {
-            className: "LabeledInputTooltip",
-            children: eD(uD)
-          }),
-          children: yD
-        }), !uD && yD, JD]
-      })
+    function xI(II) {
+      return Array.isArray(II) ? II.map((II => "object" === typeof II && "style" in II && II.style ? {
+        ...II,
+        style: {
+          ...II.style,
+          colour: void 0,
+          color: void 0
+        }
+      } : II)) : II
     }
 
-    function tD(DD) {
+    function kI(II) {
+      var JI, iI;
       let {
-        checked: JD,
-        setChecked: FD,
-        disabled: sD = !1,
-        ariaLabel: UD
-      } = DD;
-      return (0, zD.jsx)(kD.e, {
+        title: rI,
+        buttonText: kI,
+        onClick: eI,
+        analyticsClick: PI,
+        touchPressOn: DI,
+        compact: LI = !1
+      } = II;
+      return (0, uI.jsxs)(pI.d, {
         level: 2,
-        surface: "panel",
-        className: "OtherInput ClickableOtherInput",
+        className: mI()("ShopHyperOffer", {
+          Compact: LI
+        }),
         "data-pad-focusable": !0,
-        "aria-disabled": sD || void 0,
-        onClick: DD => {
-          sD || FD(!JD)
+        ...(0, EI.getAnalyticsClickAttributes)(PI),
+        ...DI ? (0, gI.h)(eI, DI) : {
+          onClick: eI
         },
-        children: (0, zD.jsx)(uD.d, {
-          checked: JD,
-          onChange: DD => {
-            FD(DD.target.checked)
-          },
-          disabled: sD,
-          ariaLabel: UD
-        })
+        children: [(0, uI.jsx)(wI.c, {
+          className: "ShopHyperOfferLogo"
+        }), (0, uI.jsx)("div", {
+          className: "ShopHyperOfferTitle",
+          children: (0, uI.jsx)(MI.c, {
+            text: null !== (JI = xI(rI)) && void 0 !== JI ? JI : ""
+          })
+        }), !LI && void 0 !== kI && (0, uI.jsx)("div", {
+          className: "ShopHyperOfferButton",
+          children: (0, uI.jsx)(MI.c, {
+            text: null !== (iI = xI(kI)) && void 0 !== iI ? iI : ""
+          })
+        })]
       })
     }
+  },
+  7976: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => gI
+    });
+    var pI = iI(66),
+      rI = iI(1427),
+      mI = iI.n(rI),
+      EI = iI(1453);
 
-    function eD(DD) {
+    function gI(II) {
       let {
-        checked: JD,
-        setChecked: FD,
-        disabled: kD
-      } = DD;
-      return (0, zD.jsx)("div", {
-        className: xD()("SwitchContainer", {
-          SwitchContainerDisabled: kD
+        columns: JI,
+        rows: iI,
+        getRowKey: rI,
+        renderRow: gI,
+        className: wI
+      } = II;
+      return (0, EI.jsxs)("table", {
+        className: mI()("Table", wI),
+        children: [(0, EI.jsx)("thead", {
+          children: (0, EI.jsx)("tr", {
+            children: JI.map((II => (0, EI.jsx)("th", {
+              children: II.header
+            }, II.key)))
+          })
+        }), (0, EI.jsx)("tbody", {
+          children: iI.map(((II, JI) => (0, EI.jsx)(pI.Fragment, {
+            children: gI(II, JI)
+          }, rI(II))))
+        })]
+      })
+    }
+  },
+  42262: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => uI,
+      e: () => mI,
+      h: () => kI,
+      j: () => gI,
+      l: () => wI,
+      p: () => eI,
+      s: () => MI
+    });
+    var pI = iI(19),
+      rI = iI(1829);
+    const mI = "clientGameKillfeedChanged";
+    let EI = null;
+
+    function gI() {
+      return (0, rI.f)() ? null : EI
+    }
+
+    function wI() {
+      pI.p.Mx(mI)
+    }
+
+    function MI(II) {
+      return EI = II, wI(), () => {
+        EI === II && (EI = null, wI())
+      }
+    }
+    const uI = "clientGameHeldItemLabelChanged";
+    let xI = null;
+
+    function kI() {
+      return (0, rI.f)() ? null : xI
+    }
+
+    function eI(II) {
+      return xI = II, pI.p.Mx(uI), () => {
+        xI === II && (xI = null, pI.p.Mx(uI))
+      }
+    }
+  },
+  66823: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI,
+      h: () => EI
+    });
+    var pI = iI(19),
+      rI = iI(1937);
+    class mI {
+      constructor(II, JI) {
+        this.sliceEvent = II, this.slices = JI, this.seq = 0
+      }
+      get(II) {
+        return this.slices[II]
+      }
+      set(II, JI) {
+        this.slices[II] = JI, pI.p.Mx(this.sliceEvent(II), JI, !0)
+      }
+      entry(II) {
+        return {
+          seq: ++this.seq,
+          at: performance.now(),
+          wire: II
+        }
+      }
+    }
+
+    function EI(II, JI) {
+      return (0, rI.e)(II.sliceEvent(JI), (() => II.get(JI)))
+    }
+  },
+  66856: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => gI
+    });
+    var pI = iI(1427),
+      rI = iI.n(pI),
+      mI = iI(42458),
+      EI = iI(1453);
+
+    function gI(II) {
+      let {
+        place: JI,
+        hidden: iI = !1,
+        children: pI
+      } = II;
+      return "OverHotbar" !== JI ? (0, EI.jsx)("div", {
+        className: rI()("ClientGameCentreSlot", JI, {
+          Hidden: iI
         }),
-        onClick: () => {
-          kD || FD(!JD)
-        },
-        children: (0, zD.jsx)(uD.d, {
-          checked: JD,
-          onChange: DD => {
-            FD(DD.target.checked)
-          },
-          disabled: !!kD
+        children: pI
+      }) : (0, EI.jsx)(mI.f, {
+        children: (0, EI.jsx)("div", {
+          className: "ClientGameOverHotbar",
+          children: (0, EI.jsx)("div", {
+            className: "ClientGameCentreSlot OverHotbar",
+            children: pI
+          })
         })
       })
     }
   },
-  42467: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      default: () => GJ
+  66808: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => EI,
+      g: () => wI
     });
-    FD(42475);
-    var kD = FD(2053),
-      sD = FD(1447),
-      UD = FD(7034),
-      xD = FD(5907),
-      dD = FD(1942),
-      uD = FD(38879),
-      pD = FD(1530),
-      zD = (FD(4822), FD(66)),
-      jD = FD(1319),
-      tD = FD.n(jD),
-      eD = FD(7679),
-      yD = FD(4832),
-      hD = FD(4841),
-      rD = FD(1862),
-      GD = FD(38446),
-      BD = FD(38478),
-      LD = FD(84),
-      SD = FD(5051),
-      fD = FD(2204),
-      nD = FD(39009),
-      qD = FD(1349);
-    const ID = 40,
-      cD = 200,
-      CD = "GiftCardPrinting";
-
-    function ZD(DD) {
-      let {
-        card: JD,
-        to: FD,
-        from: kD,
-        message: UD
-      } = DD;
-      const {
-        t: xD
-      } = (0, sD.I)();
-      return (0, qD.jsxs)("div", {
-        className: "GiftCardPrintCard",
-        children: [(0, qD.jsx)("div", {
-          className: "GiftCardPrintCardBrand",
-          children: "bloxd.io"
-        }), "" !== FD && (0, qD.jsx)("div", {
-          children: xD("giftCard:printCardTo", {
-            name: FD
+    var pI = iI(66811),
+      rI = iI(47009),
+      mI = iI(19);
+    const EI = "clientGame:mapVote";
+    class gI {
+      constructor(II, JI) {
+        this.Mx = II, this.api = JI, this.view = {
+          hidden: !1,
+          pending: null
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = II => {
+          this.unsent = !0, this.set({
+            hidden: !0,
+            pending: II
+          }), this.flush()
+        }, this.addMap = (II, JI) => {
+          this.api.sendMessageToServer(pI.g, {
+            lobbyMapKey: II,
+            shownPrice: JI
           })
-        }), (0, qD.jsx)("div", {
-          className: "GiftCardPrintCardGems",
-          children: xD("giftCard:codeGems", {
-            gems: JD.gems.toLocaleString()
+        }, this.showAddMap = II => {
+          this.api.sendMessageToServer(pI.j, {
+            shown: II
           })
-        }), "" !== UD && (0, qD.jsx)("p", {
-          className: "GiftCardPrintCardMessage",
-          children: UD
-        }), "" !== kD && (0, qD.jsx)("div", {
-          children: xD("giftCard:printCardFrom", {
-            name: kD
+        }, this.setHidden = II => {
+          this.set({
+            ...this.view,
+            hidden: II
           })
-        }), (0, qD.jsx)("div", {
-          className: "GiftCardPrintCardCode",
-          children: (0, GD.i)(JD.code)
-        }), (0, qD.jsx)("div", {
-          className: "GiftCardPrintCardRedeem",
-          children: xD("giftCard:printCardRedeem")
-        })]
-      })
-    }
-
-    function VD(DD) {
-      var JD;
-      let {
-        cards: FD
-      } = DD;
-      const {
-        t: kD
-      } = (0, sD.I)(), [UD, xD] = (0, zD.useState)(FD[0].code), [dD, uD] = (0, zD.useState)(""), [pD, jD] = (0, zD.useState)(""), [tD, eD] = (0, zD.useState)(""), yD = null !== (JD = FD.find((DD => DD.code === UD))) && void 0 !== JD ? JD : FD[0];
-      (0, nD.c)(CD, !0);
-      const hD = DD => `${kD("giftCard:codeGems",{gems:DD.gems.toLocaleString()})} \xb7 ${(0,GD.i)(DD.code)}`,
-        BD = {
-          card: yD,
-          to: dD,
-          from: pD,
-          message: tD
-        };
-      return (0, qD.jsxs)("div", {
-        className: "GiftCardPrint",
-        children: [(0, qD.jsx)("h2", {
-          children: kD("giftCard:printTitle")
-        }), (0, qD.jsxs)("div", {
-          className: "GiftCardPrintFields",
-          children: [FD.length > 1 && (0, qD.jsx)(SD.e, {
-            options: FD.map((DD => ({
-              value: DD.code,
-              label: hD(DD)
-            }))),
-            value: yD.code,
-            onChange: DD => {
-              xD(DD.value)
-            },
-            keyboard: !0,
-            ariaLabel: `${kD("giftCard:printPick")}: ${hD(yD)}`
-          }), (0, qD.jsx)(fD.b, {
-            placeholderText: kD("giftCard:printTo"),
-            ariaLabel: kD("giftCard:printTo"),
-            maxLength: ID,
-            onValueChange: uD
-          }), (0, qD.jsx)(fD.b, {
-            placeholderText: kD("giftCard:printFrom"),
-            ariaLabel: kD("giftCard:printFrom"),
-            maxLength: ID,
-            onValueChange: jD
-          }), (0, qD.jsx)(fD.b, {
-            placeholderText: kD("giftCard:printMessage"),
-            ariaLabel: kD("giftCard:printMessage"),
-            maxLength: cD,
-            useTextarea: !0,
-            onValueChange: eD
-          })]
-        }), (0, qD.jsx)(ZD, {
-          ...BD
-        }), (0, LD.createPortal)((0, qD.jsx)("div", {
-          className: "GiftCardPrintRoot",
-          children: (0, qD.jsx)(ZD, {
-            ...BD
+        }
+      }
+      getView() {
+        return this.view
+      }
+      onCards(II) {
+        const JI = II.map((II => II[0])).join("\n");
+        if (JI !== this.cardsKey) return this.cardsKey = JI, this.unsent = !1, void this.set({
+          hidden: !1,
+          pending: null
+        });
+        const iI = this.view.pending;
+        if (null === iI) return;
+        const pI = II.find((II => II[0] === iI));
+        (!pI || pI[6] && !this.unsent) && (this.unsent = !1, this.set({
+          ...this.view,
+          pending: null
+        }))
+      }
+      dispose() {
+        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
+      }
+      flush() {
+        const II = this.view.pending;
+        this.unsent && null !== II && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(pI.l, {
+          lobbyMapKey: II
+        }), this.spacingTimer = setTimeout((() => {
+          this.spacingTimer = null, this.flush()
+        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
+          this.pendingTimer = null, this.unsent || this.view.pending !== II || this.set({
+            ...this.view,
+            pending: null
           })
-        }), document.body), (0, qD.jsx)(rD.q, {
-          onClick: () => {
-            window.print()
-          },
-          children: kD("giftCard:print")
-        })]
-      })
-    }
-    var bD = FD(38441),
-      TD = FD(38432),
-      iD = FD(1455),
-      mD = FD(1393);
-    const KD = {
-        redeemed: "giftCard:statusRedeemed",
-        voided: "giftCard:statusVoided"
-      },
-      ED = [3e3, 6e3, 12e3, 24e3];
-
-    function YD(DD, JD) {
-      const FD = JD.filter((JD => void 0 !== JD.intentId && DD.includes(JD.intentId))),
-        kD = new Set(FD.map((DD => DD.intentId)));
-      return {
-        bought: FD,
-        unlisted: DD.filter((DD => !kD.has(DD)))
+        }), rI.b))
+      }
+      clearPendingTimer() {
+        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
+      }
+      set(II) {
+        this.view = II, this.Mx(II)
       }
     }
 
-    function MD(DD) {
-      let {
-        card: JD
-      } = DD;
-      const {
-        t: FD
-      } = (0, sD.I)(), kD = JD.gems.toLocaleString();
-      return (0, qD.jsxs)("li", {
-        className: "GiftCardCode",
-        children: [(0, qD.jsx)("span", {
-          className: "SmallTextBold",
-          children: FD("giftCard:codeGems", {
-            gems: kD
-          })
-        }), "active" === JD.status ? (0, qD.jsx)(BD.c, {
-          text: (0, GD.i)(JD.code)
-        }) : (0, qD.jsx)("span", {
-          className: "GiftCardCodeStatus",
-          children: FD(KD[JD.status])
-        }), "active" === JD.status && JD.redeemableAt > Date.now() && (0, qD.jsx)("span", {
-          className: "GiftCardCodeWait",
-          children: FD("giftCard:redeemableFrom", {
-            time: (0, bD.c)(JD.redeemableAt)
-          })
-        })]
-      })
+    function wI(II) {
+      return new gI((II => {
+        mI.p.Mx(EI, II, !0)
+      }), II)
     }
-
-    function ND(DD) {
-      let {
-        intentIds: JD
-      } = DD;
-      const {
-        t: FD
-      } = (0, sD.I)(), [kD, UD] = (0, zD.useState)(null), [xD, dD] = (0, zD.useState)(!1), [uD, pD] = (0, zD.useState)(!0), [jD, tD] = (0, zD.useState)(0), [eD, yD] = (0, zD.useState)(JD);
-      eD !== JD && (yD(JD), tD(0)), (0, zD.useEffect)((() => {
-        let DD, FD = !1;
-        pD(!0);
-        const kD = JD => {
-          pD(!1);
-          const FD = ED[jD];
-          JD || void 0 === FD || (DD = setTimeout((() => {
-            tD(jD + 1)
-          }), FD))
-        };
-        return async function() {
-          return (await (0, mD.postJsonWithMetricsCookiesAndJsonResponse)(`${iD.clientSideServerUrls.indexUrl}${TD.d}`, {}, {
-            retries: 1
-          })).cards
-        }().then((DD => {
-          FD || (UD(DD), dD(!1), kD(0 === YD(JD, DD).unlisted.length))
-        }), (DD => {
-          console.warn("Gift cards: loading the codes bought failed:", DD), FD || (dD(!0), kD(!1))
-        })), () => {
-          FD = !0, clearTimeout(DD)
-        }
-      }), [jD, JD]);
-      const {
-        bought: GD,
-        unlisted: LD
-      } = YD(JD, null !== kD && void 0 !== kD ? kD : []), SD = GD.filter((DD => "active" === DD.status)).sort(((DD, JD) => JD.purchasedAt - DD.purchasedAt)), fD = (xD ? JD : null === kD ? [] : LD).at(-1);
-      return (0, qD.jsxs)("section", {
-        className: "GiftCardCodes",
-        children: [(0, qD.jsx)("h2", {
-          children: FD("giftCard:codesTitle")
-        }), SD.length > 0 && (0, qD.jsx)("p", {
-          className: "GiftCardCodesLead",
-          children: FD("giftCard:codesLead")
-        }), void 0 !== fD && (0, qD.jsxs)(qD.Fragment, {
-          children: [(0, qD.jsx)(hD.g, {
-            notice: {
-              kind: "info",
-              key: "giftCard:codeOnItsWay"
-            },
-            className: "SmallTextBold"
-          }), (0, qD.jsxs)("div", {
-            className: "GiftCardCodesReference",
-            children: [(0, qD.jsx)("span", {
-              className: "SmallTextBold",
-              children: FD("giftCard:orderReference")
-            }), (0, qD.jsx)(BD.c, {
-              text: fD
-            })]
-          }), (0, qD.jsx)(rD.h, {
-            loading: uD,
-            onClick: () => {
-              tD(jD + 1)
-            },
-            children: FD("giftCard:checkAgain")
-          })]
-        }), GD.length > 0 && (0, qD.jsx)("ul", {
-          className: "GiftCardCodeList",
-          children: GD.map((DD => (0, qD.jsx)(MD, {
-            card: DD
-          }, DD.code)))
-        }), SD.length > 0 && (0, qD.jsx)(VD, {
-          cards: SD
-        })]
-      })
-    }
-    var aD = FD(2044),
-      RD = FD(2370),
-      HD = FD(4527),
-      oD = FD(4532),
-      gD = FD(4814);
-    const vD = new Intl.NumberFormat(void 0, {
-        style: "currency",
-        currency: "USD"
-      }),
-      PD = 15e3,
-      lD = new Map(aD.c.map((DD => {
-        const JD = RD.r.findIndex((JD => {
-          let {
-            usdPrice: FD,
-            amount: kD
-          } = JD;
-          return FD === DD.usdPrice && kD === DD.gems
-        }));
-        return -1 === JD && console.error(`Gift card ${DD.sku} matches no Store bundle, so draws the smallest pile`), [DD.sku, Math.max(0, JD)]
-      })));
-    let OD = null;
-
-    function QD() {
-      return OD ??= async function() {
-        var DD;
-        await mD.userContextManager.getCurrentUserContext().catch((() => {}));
-        const {
-          offering: JD
-        } = await (0, oD.getBillingClient)().getOfferings(aD.e);
-        return {
-          packages: new Map((null !== (DD = null === JD || void 0 === JD ? void 0 : JD.packages) && void 0 !== DD ? DD : []).filter(HD.isPricedPackage).map((DD => [DD.productId, DD]))),
-          waiverRequired: (0, TD.n)(null === JD || void 0 === JD ? void 0 : JD.hostDetails)
-        }
-      }().catch((DD => {
-        throw OD = null, DD
-      })), OD
-    }
-
-    function XD(DD, JD, FD) {
-      var kD;
-      return {
-        definition: DD,
-        tier: null !== (kD = lD.get(DD.sku)) && void 0 !== kD ? kD : 0,
-        bonusPercent: (0, RD.k)(DD.usdPrice, DD.gems),
-        package: JD,
-        price: FD
+  },
+  66852: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => PJ
+    });
+    var pI = iI(66),
+      rI = iI(1427),
+      mI = iI.n(rI),
+      EI = iI(66811),
+      gI = iI(42458),
+      wI = iI(1908),
+      MI = iI(39070),
+      uI = iI(2764),
+      xI = iI(2753),
+      kI = iI(7969),
+      eI = iI(1639),
+      PI = iI(4325),
+      DI = iI(2648),
+      LI = iI(7064),
+      XI = iI(5438),
+      HI = iI(2002),
+      qI = iI(1680),
+      hI = iI(1689),
+      ZI = iI(12),
+      KI = iI(1429),
+      yI = iI(2734),
+      cI = iI(1566),
+      nI = iI(2046),
+      CI = iI(66808),
+      FI = iI(1015),
+      NI = iI(139);
+    const AI = {
+      [EI.c]: {
+        price: 150,
+        games: ["bedwars", "shooting"],
+        liveFlag: FI.z
       }
-    }
-    var wD = FD(4514),
-      WD = FD(424);
-    const AD = {
-      day: WD.l,
-      week: 7 * WD.l
     };
-    WD.p;
+    new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function DJ(DD, JD) {
-      const FD = AD[DD];
-      return (Math.floor(JD / FD) + 1) * FD
+    function VI(II) {
+      var JI;
+      let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AI;
+      return null !== (JI = (0, NI.b)(iI, II)) && void 0 !== JI ? JI : null
     }
-    var JJ = FD(4578),
-      FJ = FD(4549),
-      kJ = FD(4623),
-      sJ = FD(22),
-      UJ = FD(1495);
-    const xJ = 6e5;
-    let dJ = !1;
+    var bI = iI(47009),
+      WI = iI(2322),
+      GI = iI(4832);
+    var jI = iI(4334),
+      oI = iI(2679),
+      fI = iI(1795),
+      sI = iI(1622),
+      tI = iI(4752),
+      SI = iI(1453);
+    const TI = 1e4,
+      dI = 6e4;
+    let aI = null;
 
-    function uJ(DD) {
-      return {
-        kind: "info",
-        key: "giftCard:paymentUnconfirmed",
-        values: {
-          reference: DD
-        }
-      }
-    }
-
-    function pJ() {
-      const DD = (0, kJ.e)(),
-        [JD, FD] = (0, zD.useState)(null),
-        [kD, sD] = (0, zD.useState)([]),
-        [UD, xD] = (0, zD.useState)((() => dJ)),
-        [dD] = (0, zD.useState)((() => new JJ.d(oD.getBillingClient, oD.addPurchaseRecordOrTimerListener))),
-        uD = (0, zD.useRef)(new Set),
-        pD = (0, zD.useRef)(!1);
-
-      function jD(DD) {
-        sD((JD => JD.includes(DD) ? JD : [...JD, DD]))
-      }(0, zD.useEffect)((() => {
-        pD.current = !0;
-        const DD = dD.listen(),
-          JD = uD.current;
-        return () => {
-          pD.current = !1, DD();
-          for (const DD of JD) clearTimeout(DD);
-          JD.clear()
-        }
-      }), [dD]);
-      const tD = void 0 !== (null === JD || void 0 === JD ? void 0 : JD.pendingIntentId);
-      return {
-        buyHeld: DD || tD,
-        notice: JD,
-        boughtIntentIds: kD,
-        waiverRefused: UD,
-        buy: async function(DD, JD) {
-          FD(null), sJ.h.zj("purchaseStarted", {
-            product: DD.productId
-          });
-          const kD = await async function(DD, JD, FD, kD) {
-            try {
-              const {
-                intentId: sD
-              } = await DD.purchasePackage(JD, {
-                hostInput: {
-                  source: "giftCardPage",
-                  ...FD ? TD.j : {}
-                },
-                language: UJ.g.get().getCurrentLanguageCode(),
-                onConfirmingPayment: kD
-              });
-              return {
-                kind: "completed",
-                intentId: sD
-              }
-            } catch (sD) {
-              return (0, FJ.i)(sD)
-            }
-          }((0, oD.getBillingClient)(), DD, JD, (() => {
-            FD(FJ.f)
-          }));
-          switch (sJ.h.zj("purchaseEnded", {
-              outcome: kD.kind
-            }), FD((0, FJ.j)(kD, {
-              awaitingApproval: "giftCard:purchasePending",
-              processing: "giftCard:purchasePending",
-              alreadyOwned: {
-                kind: "error",
-                key: FJ.d
-              }
-            })), kD.kind) {
-            case "completed":
-              jD(kD.intentId);
-              break;
-            case "loginRequired":
-              FD({
-                kind: "error",
-                key: "giftCard:loginRequired"
-              });
-              break;
-            case "pending":
-            case "blocked": {
-              const {
-                intentId: DD
-              } = kD, JD = "pending" === kD.kind;
-              if (dD.follow(DD, (() => {
-                  FD((0, FJ.l)(DD, null)), jD(DD)
-                }), (() => {
-                  JD && FD((0, FJ.l)(DD, uJ(DD)))
-                })), JD && pD.current) {
-                const JD = setTimeout((() => {
-                  uD.current.delete(JD), FD((0, FJ.l)(DD, uJ(DD)))
-                }), xJ);
-                uD.current.add(JD)
-              }
-              break
-            }
-            case "failed": {
-              kD.errorKey === wD.f.giftCardWaiverRequired && (dJ = !0, xD(!0));
-              const DD = function(DD) {
-                const JD = (0, wD.b)(DD);
-                if (void 0 === JD) return null;
-                const {
-                  window: FD,
-                  openCheckouts: kD
-                } = JD;
-                return kD ? {
-                  kind: "error",
-                  key: "giftCard:capOpenCheckouts"
-                } : {
-                  kind: "error",
-                  key: "giftCard:capReached",
-                  values: {
-                    time: (0, bD.c)(DJ(FD, Date.now()))
-                  }
-                }
-              }(kD.errorKey);
-              null !== DD && FD(DD);
-              break
-            }
-          }
-        }
-      }
+    function OI() {
+      var II, JI;
+      return null !== (II = null === (JI = VI(EI.c)) || void 0 === JI ? void 0 : JI.price) && void 0 !== II ? II : null
     }
 
-    function zJ(DD) {
-      const JD = Math.max(1, DD);
-      return {
-        "--gift-card-columns": JD,
-        "--gift-card-phone-columns": 4 === JD ? 2 : JD
-      }
-    }
-
-    function jJ() {
+    function YI(II, JI, iI, rI) {
       const {
-        t: DD
-      } = (0, sD.I)(), {
-        onSale: JD,
-        cards: FD,
-        waiverRequired: kD
-      } = function() {
-        var DD, JD;
-        const [FD, kD] = (0, zD.useState)(null), [sD, UD] = (0, zD.useState)(!0), [xD, dD] = (0, zD.useState)(0);
-        (0, zD.useEffect)((() => {
-          let DD, JD = !1;
-          return QD().then((DD => {
-            JD || (kD(DD), UD(!1))
-          }), (FD => {
-            console.warn("Billing: loading the gift card offering failed, so the page shows US list prices until it loads:", FD), JD || (UD(!1), DD = setTimeout((() => {
-              dD((DD => DD + 1))
-            }), PD))
-          })), () => {
-            JD = !0, clearTimeout(DD)
-          }
-        }), [xD]);
-        const uD = null !== (DD = null === FD || void 0 === FD ? void 0 : FD.packages) && void 0 !== DD ? DD : null,
-          pD = null !== uD && uD.size > 0;
-        let jD;
-        return jD = pD ? aD.c.flatMap((DD => {
-          const JD = uD.get(DD.sku);
-          return JD ? [XD(DD, JD, (0, gD.d)(JD))] : []
-        })) : aD.c.map((DD => XD(DD, null, sD ? null : vD.format(DD.usdPrice)))), {
-          onSale: pD,
-          cards: jD,
-          waiverRequired: null === (JD = null === FD || void 0 === FD ? void 0 : FD.waiverRequired) || void 0 === JD || JD
+        t: mI
+      } = (0, cI.D)(), [gI, wI] = (0, pI.useState)(!1), [MI, uI] = (0, pI.useState)(!1), xI = rI && "open" === (null === II || void 0 === II ? void 0 : II[0]) ? II[1] : null, kI = rI && "pending" === (null === II || void 0 === II ? void 0 : II[0]);
+      (0, pI.useEffect)((() => {
+        if (!rI) return;
+        JI.showAddMap(!0);
+        const II = setInterval((() => {
+          JI.showAddMap(!0)
+        }), TI);
+        return () => {
+          clearInterval(II), JI.showAddMap(!1)
         }
-      }(), {
-        buyHeld: UD,
-        notice: xD,
-        boughtIntentIds: dD,
-        waiverRefused: uD,
-        buy: pD
-      } = pJ(), jD = kD || uD, [GD, BD] = (0, zD.useState)(!1), LD = !jD || GD, [SD, fD] = (0, zD.useState)(0), [nD, ID] = (0, zD.useState)(!1), cD = (0, zD.useRef)(null);
-      if (dD.length > 0) return (0, qD.jsx)(ND, {
-        intentIds: dD
-      });
-      const CD = () => {
-          var DD, JD;
-          null === (DD = cD.current) || void 0 === DD || null === (JD = DD.querySelector(".GiftCardConsent")) || void 0 === JD || JD.scrollIntoView({
-            block: "nearest",
-            behavior: "smooth"
-          }), fD((DD => DD + 1)), ID(!0)
+      }), [rI, JI]), (0, pI.useEffect)((() => {
+        if (!MI) return;
+        const II = setTimeout((() => {
+          uI(!1)
+        }), bI.b);
+        return () => {
+          clearTimeout(II)
+        }
+      }), [MI, II]);
+      const eI = kI || void 0 !== II && null !== II && "open" !== II[0];
+      (0, pI.useEffect)((() => {
+        eI && MI && uI(!1)
+      }), [eI, MI]), (0, pI.useEffect)((() => {
+        null === xI && wI(!1)
+      }), [xI]);
+      return {
+        maps: xI,
+        adding: kI || MI,
+        pickerOpen: gI && null !== xI,
+        pressAdd: () => {
+          (0, WI.c)({
+            id: "map_vote.add_map"
+          }), wI(!0)
         },
-        ZD = DD => {
-          BD(DD), ID(!1)
-        };
-      return (0, qD.jsxs)("div", {
-        className: "PremiumCurrencyBundles GiftCardPicker",
-        ref: cD,
-        children: [!JD && (0, qD.jsx)("p", {
-          className: "GiftCardComingSoon SmallTextBold",
-          children: DD("giftCard:comingSoon")
-        }), JD && jD && (0, qD.jsx)(eD.g, {
-          className: tD()("GiftCardConsent", {
-            GiftCardConsentReminded: nD
-          }),
-          label: "giftCard:consent",
-          onLabelClick: () => {
-            ZD(!GD)
-          },
-          children: (0, qD.jsx)(eD.c, {
-            checked: GD,
-            setChecked: ZD,
-            ariaLabel: DD("giftCard:consent")
-          })
-        }, SD), JD && jD && nD && (0, qD.jsx)("p", {
-          className: "GiftCardConsentNeeded SmallTextBold",
-          role: "alert",
-          children: DD("giftCard:consentNeeded")
-        }, `reminder${SD}`), (0, qD.jsx)(hD.g, {
-          notice: xD,
-          className: "SmallTextBold"
-        }), (0, qD.jsx)("div", {
-          className: "PremiumCurrencyBundleGrid",
-          style: zJ(FD.length),
-          children: FD.map((JD => {
-            var FD, kD;
-            const sD = JD.definition.gems.toLocaleString(),
-              xD = JD.package;
-            return (0, qD.jsx)(yD.d, {
-              bundle: {
-                tier: JD.tier,
-                amount: JD.definition.gems
-              },
-              bonusPercent: JD.bonusPercent,
-              children: (0, qD.jsx)("div", {
-                className: "PremiumCurrencyBundleBuyArea",
-                onClick: null === xD || LD ? void 0 : CD,
-                children: (0, qD.jsx)(rD.q, {
-                  className: "PremiumCurrencyBundleBuy",
-                  disabled: null === xD || !LD,
-                  loading: UD,
-                  ariaLabel: DD("giftCard:buyLabel", {
-                    amount: sD,
-                    price: null !== (FD = JD.price) && void 0 !== FD ? FD : "\u2026"
-                  }),
-                  onClick: () => {
-                    null !== xD && pD(xD, jD && GD)
-                  },
-                  children: null !== (kD = JD.price) && void 0 !== kD ? kD : (0, qD.jsx)("span", {
-                    className: "PremiumCurrencyBundlePricePending"
-                  })
-                })
-              })
-            }, JD.definition.sku)
+        pressBack: () => {
+          (0, WI.c)({
+            id: "map_vote.add_map_back"
+          }), wI(!1)
+        },
+        buy: II => {
+          const [pI, rI, gI] = II;
+          (0, WI.c)({
+            id: "map_vote.add_map_pick",
+            value: pI
+          });
+          const MI = function() {
+            var II, JI;
+            const iI = null !== (II = null === (JI = tI.premiumCurrencyWalletStore.getState().data) || void 0 === JI ? void 0 : JI.balance) && void 0 !== II ? II : null,
+              pI = OI();
+            if (null === iI || null === pI) return null;
+            return iI < pI ? "short" : "decline"
+          }();
+          (async function(II, JI, iI) {
+            const pI = VI(II);
+            return null === pI ? null : await (0, GI.i)(JI, iI, pI.price, `inGameItem:${II}`) ? pI.price : null
+          })(EI.c, mI("mapPick:confirmTitle", {
+            map: rI
+          }), (0, SI.jsx)(RI, {
+            name: rI,
+            src: `/textures/games/${iI}/${gI}`
+          })).then((II => {
+            (0, WI.c)({
+              id: "map_vote.add_map_confirm",
+              value: null !== II ? "buy" : null !== MI && void 0 !== MI ? MI : "unknown"
+            }), null !== II && (wI(!1), uI(!0), JI.addMap(pI, II))
+          }))
+        }
+      }
+    }
+
+    function RI(II) {
+      let {
+        name: JI,
+        src: iI
+      } = II;
+      const {
+        t: pI
+      } = (0, cI.D)();
+      return (0, SI.jsxs)("div", {
+        className: "MapAddConfirmCard",
+        children: [(0, SI.jsx)("img", {
+          alt: "",
+          src: iI
+        }), (0, SI.jsx)("div", {
+          className: "MapAddConfirmName",
+          children: JI
+        }), (0, SI.jsx)("div", {
+          className: "MapAddConfirmText",
+          children: pI("mapPick:confirmText")
+        })]
+      })
+    }
+
+    function QI(II) {
+      let {
+        price: JI
+      } = II;
+      return (0, SI.jsxs)("span", {
+        className: "MapAddPrice",
+        children: [(0, SI.jsx)(jI.f, {}), JI]
+      })
+    }
+
+    function UI(II) {
+      let {
+        adding: JI,
+        price: iI,
+        onOpen: pI
+      } = II;
+      const {
+        t: rI
+      } = (0, cI.D)();
+      return (0, SI.jsxs)("button", {
+        type: "button",
+        className: "MapAddHeaderButton",
+        disabled: JI,
+        ...(0, nI.h)(pI, "pointerup"),
+        children: [(0, SI.jsx)(wI.d, {
+          name: "plus"
+        }), rI(JI ? "mapPick:adding" : "mapPick:addMapShort"), !JI && (0, SI.jsx)(QI, {
+          price: iI
+        })]
+      })
+    }
+
+    function lI(II) {
+      let {
+        maps: JI,
+        imageDir: iI,
+        onPick: pI,
+        onBack: rI
+      } = II;
+      const {
+        t: mI
+      } = (0, cI.D)();
+      return (0, SI.jsxs)("div", {
+        className: "MapAddPicker",
+        children: [(0, SI.jsxs)("div", {
+          className: "MapVoteHeader MapAddPickerHeader",
+          children: [(0, SI.jsx)("span", {
+            className: "MapVoteTitle",
+            children: mI("mapPick:pickTitle")
+          }), (0, SI.jsxs)("button", {
+            type: "button",
+            className: "MapVoteHide",
+            ...(0, nI.h)(rI, "pointerup"),
+            children: [(0, SI.jsx)(wI.d, {
+              name: "arrow-left"
+            }), mI("mapPick:back")]
+          })]
+        }), (0, SI.jsx)("div", {
+          className: "MapAddPickerMaps",
+          children: JI.map((II => {
+            const [JI, rI, mI] = II;
+            return (0, SI.jsx)(vI, {
+              name: rI,
+              src: `/textures/games/${iI}/${mI}`,
+              onPick: () => {
+                pI(II)
+              }
+            }, JI)
           }))
         })]
       })
     }
-    var tJ = FD(5060);
-    const eJ = ["giftCard:what1", "giftCard:what2", "giftCard:what3"],
-      yJ = ["giftCard:redeemStep1", "giftCard:redeemStep2", "giftCard:redeemStep3"],
-      hJ = [
-        ["giftCard:faqMissingQ", "giftCard:faqMissingA"],
-        ["giftCard:faqRefundQ", "giftCard:faqRefundA"]
-      ],
-      rJ = ["giftCard:terms1", "giftCard:terms2", "giftCard:terms3", "giftCard:terms4", "giftCard:terms5", "giftCard:terms6", "giftCard:terms7"];
 
-    function GJ() {
+    function vI(II) {
+      let {
+        name: JI,
+        src: iI,
+        onPick: rI
+      } = II;
+      const [mI, EI] = (0, pI.useState)(!1);
+      return (0, SI.jsxs)(eI.d, {
+        as: "button",
+        level: 2,
+        surface: "tint",
+        type: "button",
+        className: "MapAddPickerMap",
+        ...(0, nI.h)(rI, "pointerup"),
+        children: [(0, SI.jsx)("span", {
+          className: "MapAddPickerMapImage",
+          children: !mI && (0, SI.jsx)("img", {
+            alt: "",
+            src: iI,
+            onError: () => {
+              EI(!0)
+            }
+          })
+        }), (0, SI.jsx)("span", {
+          className: "MapAddPickerMapName",
+          children: JI
+        })]
+      })
+    }
+
+    function zI(II) {
+      var JI;
+      let {
+        addedBy: iI
+      } = II;
       const {
-        t: DD
-      } = (0, sD.I)();
-      return (0, tJ.o)() ? (0, qD.jsxs)(UD.d, {
-        children: [(0, qD.jsxs)("main", {
-          className: "GiftCardPageBody",
-          children: [(0, qD.jsxs)("header", {
-            className: "GiftCardPageHeader",
-            children: [(0, qD.jsx)("h1", {
-              className: "FullyFancyText",
-              children: DD("giftCard:heading")
-            }), (0, qD.jsx)("p", {
-              className: "SmallTextBold",
-              children: DD("giftCard:subline")
+        t: pI
+      } = (0, cI.D)(), rI = null === (JI = (0, yI.n)("players").byId[iI]) || void 0 === JI ? void 0 : JI.name, mI = rI ? pI("mapPick:addedBy", {
+        player: (0, sI.d)(rI, oI.gameBridge.latest("hiddenPlayerNames"))
+      }) : pI("mapPick:addedTag");
+      return (0, SI.jsxs)("span", {
+        className: "MapVoteCardAdded",
+        children: [(0, SI.jsx)(wI.d, {
+          name: "plus"
+        }), (0, SI.jsx)("span", {
+          className: "MapVoteCardAddedText",
+          children: mI
+        })]
+      })
+    }
+    var BI = iI(4523),
+      IJ = iI(2836),
+      JJ = iI(6446),
+      iJ = iI(1477),
+      pJ = iI(19);
+    const rJ = 4,
+      mJ = 1e3,
+      EJ = [".LobbyStatus"],
+      gJ = [...EJ, ".ChatIconWrapper", ".ChatInputWrapper"],
+      wJ = [...gJ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      MJ = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      uJ = [...MJ, ".HotBarContainer.Touch .TouchInventoryKey"];
+    const xJ = "mapVoteStrip",
+      kJ = 8;
+
+    function eJ() {
+      const II = (0, qI.p)();
+      return 1 === II.length && II[0] === xJ && ((0, qI.r)(xJ), !0)
+    }
+
+    function PJ(II) {
+      var JI, iI, rI, kI, PI;
+      let {
+        maps: qI,
+        myVoteWeight: yI,
+        votes: NI,
+        imageDir: AI,
+        mutationLabel: VI,
+        className: bI,
+        mapAdd: GI
+      } = II;
+      const {
+        t: jI
+      } = (0, cI.D)(), oI = yI > 1, sI = (0, uI.i)(), tI = !oI && sI, [TI, RI] = (0, pI.useState)(null), QI = (0, HI.h)(CI.c, NI.getView()), {
+        isTouchScreen: vI,
+        loadingOverlayVisible: zI
+      } = (0, ZI.o)(["isTouchScreen", "loadingOverlayVisible"]), kJ = (0, KI.f)().length > 0, PJ = function(II, JI) {
+        const [iI, rI] = (0, pI.useState)(null);
+        return (0, pI.useLayoutEffect)((() => {
+          if (!II) return;
+          const iI = () => {
+            const iI = II.getBoundingClientRect(),
+              pI = II => [...document.querySelectorAll(II.join(","))].flatMap((II => {
+                const JI = II.getBoundingClientRect(),
+                  pI = (JI.left + JI.right) / 2,
+                  rI = (0, IJ.e)(II) && !II.closest(".HudPreviewStage");
+                return JI.width > 0 && JI.height > 0 && pI > iI.left && pI < iI.right && rI ? [JI] : []
+              })),
+              mI = JI && matchMedia("(orientation: portrait)").matches,
+              EI = JI && ((0, iJ.t)(window.innerWidth, window.innerHeight) || matchMedia(iJ.d).matches);
+            let gI = mI ? gJ : EJ;
+            EI && (gI = wJ);
+            let wI = 0;
+            for (const II of pI(gI)) wI = Math.max(wI, II.bottom);
+            let MI = mI && !EI ? window.innerHeight / 2 : window.innerHeight;
+            for (const II of pI(EI ? MJ : uJ)) MI = Math.min(MI, II.top);
+            const uI = {
+              top: wI + rJ,
+              bottom: Math.max(wI + rJ, MI - rJ)
+            };
+            rI((II => (null === II || void 0 === II ? void 0 : II.top) === uI.top && II.bottom === uI.bottom ? II : uI))
+          };
+          let pI = 0;
+          const mI = () => {
+            cancelAnimationFrame(pI), pI = requestAnimationFrame(iI)
+          };
+          iI();
+          const EI = setInterval(iI, mJ);
+          window.addEventListener("resize", mI);
+          const gI = [(0, pJ.r)(BI.g, mI), (0, pJ.r)(JJ.e, mI)];
+          return () => {
+            clearInterval(EI), cancelAnimationFrame(pI), window.removeEventListener("resize", mI);
+            for (const II of gI) II()
+          }
+        }), [II, JI]), iI
+      }(TI, vI), LJ = function() {
+        const II = !1,
+          [JI, iI] = (0, pI.useState)(!0 === aI);
+        return (0, pI.useEffect)((() => {
+          let II = !0;
+          return (0, fI.j)(FI.z, {
+            maxAgeMs: dI
+          }).catch((() => null)).then((JI => {
+            aI = null !== JI && void 0 !== JI ? JI : aI, II && iI(!0 === aI)
+          })), () => {
+            II = !1
+          }
+        }), [II]), JI
+      }(), XJ = YI(GI, NI, AI, LJ), HJ = OI(), qJ = LJ && null !== HJ && (null !== XJ.maps || XJ.adding);
+      ! function(II) {
+        const JI = (0, pI.useRef)(!1);
+        (0, pI.useEffect)((() => {
+          II && !JI.current && (JI.current = !0, (0, WI.c)({
+            id: "map_vote.add_map_shown"
+          }))
+        }), [II])
+      }(qJ && !XJ.adding && !QI.hidden && !zI && !kJ);
+      const hJ = (0, XI.c)(),
+        ZJ = !vI && !QI.hidden && !kJ && !hJ;
+      (0, LI.e)(!0, ZJ, xJ, !0);
+      const KJ = ZJ && !zI;
+      (0, pI.useEffect)((() => {
+        if (!KJ) return;
+        const II = II => {
+          var JI;
+          II.isTrusted && "mouse" === II.pointerType && II.target === (null === (JI = (0, hI.$)().gameRender()) || void 0 === JI ? void 0 : JI.canvas) && eJ() && NI.setHidden(!0)
+        };
+        return window.addEventListener("pointerdown", II, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("pointerdown", II, {
+            capture: !0
+          })
+        }
+      }), [KJ, NI]);
+      const yJ = tI && !zI;
+      (0, pI.useEffect)((() => {
+        yJ && (0, xI.h)()
+      }), [yJ]);
+      const cJ = null !== (JI = null !== (iI = QI.pending) && void 0 !== iI ? iI : null === (rI = qI.find((II => II[6]))) || void 0 === rI ? void 0 : rI[0]) && void 0 !== JI ? JI : null,
+        nJ = null !== (kI = null === (PI = qI.find((II => II[0] === cJ))) || void 0 === PI ? void 0 : PI[1]) && void 0 !== kI ? kI : null;
+      return zI ? null : QI.hidden ? (0, SI.jsx)(gI.f, {
+        children: (0, SI.jsxs)(eI.d, {
+          as: "button",
+          level: 3,
+          surface: "hud",
+          type: "button",
+          className: "MapVoteChip",
+          "data-over-keys": "",
+          ...(0, nI.h)((() => {
+            NI.setHidden(!1)
+          }), "pointerup"),
+          children: [(0, SI.jsx)("span", {
+            className: "MapVoteChipLabel",
+            children: jI("clientGameLobby:mapVote")
+          }), (0, SI.jsx)("span", {
+            className: "MapVoteChipVote",
+            children: null !== nJ && void 0 !== nJ ? nJ : jI("clientGameLobby:notVoted")
+          }), !vI && (0, SI.jsxs)("span", {
+            className: "MapVoteChipShop",
+            children: [jI("clientGameLobby:voteInShop"), (0, SI.jsx)(DI.d, {
+              noaAction: "OpenShop",
+              padHidesKey: !0
             })]
-          }), (0, qD.jsx)(jJ, {}), (0, qD.jsxs)("div", {
-            className: "GiftCardPageColumns",
-            children: [(0, qD.jsxs)("section", {
-              children: [(0, qD.jsx)(uD.d, {
-                title: DD("giftCard:whatTitle")
-              }), (0, qD.jsx)("p", {
-                className: "GiftCardPageLead",
-                children: DD("giftCard:whatLead")
-              }), (0, qD.jsx)("ul", {
-                children: eJ.map((JD => (0, qD.jsx)("li", {
-                  children: DD(JD)
-                }, JD)))
+          }), (0, SI.jsx)(wI.d, {
+            name: "angle-up"
+          })]
+        })
+      }) : (0, SI.jsx)("div", {
+        className: mI()("MapVoteOverlay", {
+          Touch: vI
+        }),
+        style: null === PJ ? void 0 : {
+          top: PJ.top,
+          height: PJ.bottom - PJ.top
+        },
+        children: (0, SI.jsxs)(eI.d, {
+          level: 3,
+          surface: "hud",
+          ref: RI,
+          className: mI()("MapVoteStrip", bI, {
+            Touch: vI
+          }),
+          children: [(0, SI.jsxs)("div", {
+            className: "MapVoteHeader",
+            children: [(0, SI.jsx)("span", {
+              className: "MapVoteTitle",
+              children: jI("clientGameLobby:voteTitle")
+            }), (0, SI.jsx)("span", {
+              className: "MapVoteHint",
+              children: jI("clientGameLobby:voteHint")
+            }), tI && (0, SI.jsx)(MI.b, {
+              title: jI("hyperMapVote:popupTitle"),
+              compact: !0,
+              analyticsClick: {
+                id: "map_vote.get_hyper",
+                value: "strip"
+              },
+              touchPressOn: "pointerup",
+              onClick: () => {
+                (0, xI.d)("voteStrip")
+              }
+            }), qJ && (0, SI.jsx)(UI, {
+              adding: XJ.adding,
+              price: HJ,
+              onOpen: () => {
+                XJ.adding || XJ.pressAdd()
+              }
+            }), (0, SI.jsxs)("button", {
+              type: "button",
+              className: "MapVoteHide",
+              ...(0, nI.h)((() => {
+                NI.setHidden(!0)
+              }), "pointerup"),
+              children: [jI("clientGameLobby:hide"), (0, SI.jsx)(wI.d, {
+                name: "angle-down"
               })]
-            }), (0, qD.jsxs)("section", {
-              children: [(0, qD.jsx)(uD.d, {
-                title: DD("giftCard:redeemTitle")
-              }), (0, qD.jsx)("ol", {
-                children: yJ.map((JD => (0, qD.jsx)("li", {
-                  children: DD(JD)
-                }, JD)))
-              }), (0, qD.jsx)(dD.LinkPreserveSearch, {
-                className: "GiftCardPageRedeemLink",
-                to: kD.i,
-                children: DD("giftCardRedeem:pageLink")
-              })]
             })]
-          }), (0, qD.jsxs)("section", {
-            children: [(0, qD.jsx)(uD.d, {
-              title: DD("giftCard:faqTitle")
-            }), (0, qD.jsx)("dl", {
-              className: "GiftCardPageFaq",
-              children: hJ.map((JD => {
-                let [FD, kD] = JD;
-                return (0, qD.jsxs)("div", {
-                  children: [(0, qD.jsx)("dt", {
-                    children: DD(FD)
-                  }), (0, qD.jsx)("dd", {
-                    children: DD(kD)
-                  })]
-                }, FD)
-              }))
-            })]
-          }), (0, qD.jsxs)(pD.e, {
-            as: "aside",
-            level: 2,
-            surface: "panel",
-            className: "GiftCardPageScam",
-            children: [(0, qD.jsx)("h2", {
-              children: DD("giftCard:scamTitle")
-            }), (0, qD.jsx)("p", {
-              children: DD("giftCard:scamText")
-            })]
-          }), (0, qD.jsxs)("section", {
-            className: "GiftCardPageTerms",
-            children: [(0, qD.jsx)("h2", {
-              children: DD("giftCard:termsTitle")
-            }), (0, qD.jsx)("ul", {
-              children: rJ.map((JD => (0, qD.jsx)("li", {
-                children: DD(JD)
-              }, JD)))
-            }), (0, qD.jsxs)("nav", {
-              className: "GiftCardPageLegalLinks",
-              children: [(0, qD.jsx)(dD.LinkPreserveSearch, {
-                to: "/terms-of-service",
-                children: DD("homePage:termsOfService")
-              }), (0, qD.jsx)(dD.LinkPreserveSearch, {
-                to: "/privacy-policy",
-                children: DD("homePage:privacyPolicy")
-              })]
+          }), oI && (0, SI.jsx)("div", {
+            className: "MapVoteHyperLine",
+            children: jI("hyperMapVote:yourVoteCounts")
+          }), XJ.pickerOpen && null !== XJ.maps && (0, SI.jsx)(lI, {
+            maps: XJ.maps,
+            imageDir: AI,
+            onPick: XJ.buy,
+            onBack: XJ.pressBack
+          }), (0, SI.jsx)("div", {
+            className: "MapVoteCards",
+            hidden: XJ.pickerOpen,
+            style: {
+              "--map-cards": qI.length
+            },
+            children: qI.map(((II, JI) => (0, SI.jsx)(DJ, {
+              map: II,
+              chance: (0, EI.p)(qI, JI),
+              mine: cJ === II[0],
+              onVote: II => {
+                NI.vote(II), eJ()
+              },
+              showHeads: !vI,
+              imageDir: AI,
+              mutationLabel: VI(II[3]),
+              addShown: LJ
+            }, II[0])))
+          })]
+        })
+      })
+    }
+
+    function DJ(II) {
+      let {
+        map: JI,
+        chance: iI,
+        mine: rI,
+        onVote: EI,
+        showHeads: gI,
+        imageDir: MI,
+        mutationLabel: uI,
+        addShown: xI
+      } = II;
+      const {
+        t: PI
+      } = (0, cI.D)(), [DI, LI, XI, , HI, , , qI, hI, ZI] = JI, [KI, yI] = (0, pI.useState)(!1);
+      return (0, SI.jsxs)(eI.d, {
+        as: "button",
+        level: 2,
+        surface: "tint",
+        type: "button",
+        className: mI()("MapVoteCard", {
+          Mine: rI
+        }),
+        "aria-pressed": rI,
+        ...(0, nI.h)((() => {
+          rI || EI(DI)
+        }), "pointerup"),
+        children: [(0, SI.jsxs)("div", {
+          className: "MapVoteCardImage",
+          children: [null !== hI && (0, SI.jsx)(kI.d, {
+            game: {
+              schematicId: hI
+            }
+          }), null === hI && !KI && (0, SI.jsx)("img", {
+            alt: "",
+            src: `/textures/games/${MI}/${XI}`,
+            onError: () => {
+              yI(!0)
+            }
+          }), HI && (0, SI.jsx)("span", {
+            className: "MapVoteCardNew",
+            children: PI("clientGameLobby:new")
+          }), ZI && xI && (0, SI.jsx)(zI, {
+            addedBy: ZI
+          }), null !== uI && (0, SI.jsx)("span", {
+            className: "MapVoteCardMutation",
+            children: uI
+          }), !rI && (0, SI.jsx)("span", {
+            className: "MapVoteCardVoteLabel",
+            children: PI("clientGameLobby:vote")
+          }), rI && (0, SI.jsx)("span", {
+            className: "MapVoteCardCheck",
+            children: (0, SI.jsx)(wI.d, {
+              name: "check"
+            })
+          })]
+        }), (0, SI.jsxs)("div", {
+          className: "MapVoteCardInfo",
+          children: [(0, SI.jsx)("span", {
+            className: "MapVoteCardName",
+            children: LI
+          }), (0, SI.jsxs)("span", {
+            className: "MapVoteCardVotes",
+            children: [qI.length, (0, SI.jsx)(wI.d, {
+              name: "user"
             })]
           })]
-        }), (0, qD.jsx)(xD.b, {})]
-      }) : (0, qD.jsx)(UD.d, {
-        children: (0, qD.jsx)("main", {
-          className: "GiftCardPageBody",
-          children: (0, qD.jsxs)("header", {
-            className: "GiftCardPageHeader",
-            children: [(0, qD.jsx)("h1", {
-              className: "FullyFancyText",
-              children: DD("giftCard:heading")
-            }), (0, qD.jsx)("p", {
+        }), (0, SI.jsx)("div", {
+          className: "MapVoteCardBar",
+          children: (0, SI.jsx)("i", {
+            style: {
+              width: `${iI}%`
+            }
+          })
+        }), (0, SI.jsxs)("div", {
+          className: "MapVoteCardFooter",
+          children: [gI && (0, SI.jsx)(LJ, {
+            voters: qI
+          }), (0, SI.jsx)("span", {
+            className: "MapVoteCardChance",
+            children: PI("clientGameLobby:chance", {
+              percent: iI
+            })
+          })]
+        })]
+      })
+    }
+
+    function LJ(II) {
+      let {
+        voters: JI
+      } = II;
+      const iI = (0, yI.n)("players");
+      return (0, SI.jsx)("span", {
+        className: "MapVoteCardHeads",
+        children: JI.slice(0, kJ).map((II => {
+          var JI;
+          const pI = null === (JI = iI.byId[II]) || void 0 === JI ? void 0 : JI.cosmetics;
+          return pI && (0, SI.jsx)(PI.b, {
+            cosmetics: pI
+          }, II)
+        }))
+      })
+    }
+  },
+  66815: (II, JI, iI) => {
+    iI.d(JI, {
+      g: () => eI,
+      c: () => DI,
+      f: () => PI
+    });
+    var pI = iI(1427),
+      rI = iI.n(pI),
+      mI = iI(1908),
+      EI = iI(1639),
+      gI = iI(2008),
+      wI = iI(7080),
+      MI = iI(7976),
+      uI = iI(4411),
+      xI = iI(66818),
+      kI = iI(1453);
+
+    function eI(II) {
+      let {
+        titleId: JI,
+        title: iI,
+        meta: pI,
+        leading: MI,
+        className: xI,
+        children: eI,
+        footer: PI
+      } = II;
+      return (0, kI.jsx)(wI.c, {
+        close: uI.p,
+        togglePointerLock: !1,
+        className: "MatchBoardOverlay",
+        children: (0, kI.jsxs)(EI.d, {
+          as: "section",
+          level: 3,
+          surface: "page",
+          className: rI()("MatchBoard", xI),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": JI,
+          children: [(0, kI.jsxs)("header", {
+            className: "MatchBoardHeader",
+            children: [MI, (0, kI.jsxs)("h2", {
+              id: JI,
               className: "SmallTextBold",
-              children: DD("giftCard:notSoldHere")
+              children: [(0, kI.jsx)(mI.d, {
+                name: "list"
+              }), iI]
+            }), (0, kI.jsx)("div", {
+              className: "MatchBoardMeta SmallTextBold",
+              children: pI
+            }), (0, kI.jsx)(gI.l, {
+              className: "MatchBoardClose",
+              onClick: uI.p
+            })]
+          }), (0, kI.jsx)("div", {
+            className: "MatchBoardColumns",
+            children: eI
+          }), PI && (0, kI.jsx)("footer", {
+            className: "MatchBoardFooter SmallTextBold",
+            children: PI
+          })]
+        })
+      })
+    }
+
+    function PI(II) {
+      let {
+        columns: JI,
+        teamStyle: iI,
+        rows: pI,
+        getRowKey: mI,
+        renderRow: gI,
+        className: wI,
+        card: uI = !1
+      } = II;
+      const xI = (0, kI.jsx)(MI.d, {
+        className: rI()("MatchBoardTable", {
+          Team: void 0 !== iI
+        }),
+        columns: JI,
+        rows: pI,
+        getRowKey: mI,
+        renderRow: gI
+      });
+      return uI ? (0, kI.jsx)(EI.d, {
+        level: 2,
+        surface: "content",
+        className: rI()("MatchBoardColumn", wI),
+        style: iI,
+        children: xI
+      }) : (0, kI.jsx)("div", {
+        className: rI()("MatchBoardColumn", wI),
+        style: iI,
+        children: xI
+      })
+    }
+
+    function DI(II) {
+      let {
+        playerId: JI,
+        name: iI,
+        mine: pI,
+        dead: mI,
+        values: EI,
+        lead: gI,
+        note: wI,
+        style: MI
+      } = II;
+      return (0, kI.jsxs)("tr", {
+        className: rI()({
+          Mine: pI,
+          Dead: mI
+        }),
+        style: MI,
+        children: [(0, kI.jsx)("td", {
+          children: (0, kI.jsxs)("span", {
+            className: "MatchBoardName",
+            children: [gI, (0, kI.jsx)(xI.b, {
+              playerId: JI
+            }), (0, kI.jsx)("span", {
+              className: "MatchBoardNameText",
+              children: iI
+            }), wI && (0, kI.jsx)("small", {
+              className: "MatchBoardNote",
+              children: wI
             })]
           })
-        })
+        }), EI.map(((II, JI) => (0, kI.jsx)("td", {
+          children: II
+        }, JI)))]
       })
     }
   },
-  38441: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => xD,
-      c: () => sD,
-      d: () => dD
+  66886: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => MI
     });
-    var kD = FD(38432);
+    var pI = iI(1427),
+      rI = iI.n(pI),
+      mI = iI(1908),
+      EI = iI(1453);
+    const gI = 19,
+      wI = 2 * Math.PI * gI;
 
-    function sD(DD) {
-      return new Date(DD).toLocaleString(void 0, {
-        dateStyle: "medium",
-        timeStyle: "short"
-      })
-    }
-
-    function UD(DD) {
-      const JD = new Date(DD);
-      return JD.toDateString() === (new Date).toDateString() ? JD.toLocaleTimeString(void 0, {
-        timeStyle: "short"
-      }) : sD(DD)
-    }
-
-    function xD(DD, JD) {
-      switch (JD.reason) {
-        case "notYetRedeemable":
-          return DD("giftCardRedeem:notYetRedeemable", {
-            time: sD(JD.redeemableAt)
-          });
-        case "verifyHuman":
-          return DD("accountRecovery:verifyHuman");
-        case "tooFast":
-          return DD(kD.g);
-        case "rateLimited":
-        case "dailyLimit":
-          return DD(`giftCardRedeem:${JD.reason}`, {
-            time: UD(JD.retryAt)
-          });
-        case "invalid":
-        case "loginRequired":
-        case "notEligible":
-        case "unavailable":
-        case "failed":
-          return DD(`giftCardRedeem:${JD.reason}`)
-      }
-    }
-
-    function dD(DD) {
-      return "invalid" === DD.reason || "notYetRedeemable" === DD.reason
-    }
-  },
-  38879: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => sD
-    });
-    var kD = FD(1349);
-
-    function sD(DD) {
+    function MI(II) {
       let {
-        title: JD
-      } = DD;
-      return (0, kD.jsx)("h2", {
-        className: "StoreSectionDivider",
-        children: (0, kD.jsx)("span", {
-          className: "StoreSectionDividerTitle",
-          children: JD
-        })
-      })
-    }
-  },
-  38478: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => uD
-    });
-    var kD = FD(5199),
-      sD = FD(1447),
-      UD = FD(5229),
-      xD = FD(1862),
-      dD = FD(1349);
-
-    function uD(DD) {
-      let {
-        text: JD,
-        shareLabel: FD
-      } = DD;
-      const {
-        t: uD
-      } = (0, sD.I)(), [pD, zD] = (0, UD.g)(), jD = void 0 !== FD && (0, UD.c)();
-      return (0, dD.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, dD.jsx)("div", {
-          className: "CopyTextRowText",
-          children: JD
-        }), (0, dD.jsx)(xD.h, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            jD ? (0, UD.f)(JD, {
-              useShareSheet: !0,
-              onOutcome: DD => {
-                "copied" === DD && zD()
-              }
-            }) : ((0, kD.j)(JD).catch((DD => {
-              console.error("Failed to copy text:", DD)
-            })), zD())
-          },
-          disabled: pD,
-          children: pD ? uD("general:copied") : jD ? FD : uD("general:copy")
+        secondsLeft: JI,
+        totalSeconds: iI,
+        done: pI,
+        className: MI
+      } = II;
+      const uI = iI > 0 ? Math.min(1, JI / iI) : 0;
+      return (0, EI.jsxs)("div", {
+        className: rI()("MatchCountdownRing", MI),
+        children: [(0, EI.jsxs)("svg", {
+          viewBox: "0 0 44 44",
+          children: [(0, EI.jsx)("circle", {
+            className: "MatchCountdownRingTrack",
+            cx: "22",
+            cy: "22",
+            r: gI
+          }), (0, EI.jsx)("circle", {
+            className: "MatchCountdownRingFill",
+            cx: "22",
+            cy: "22",
+            r: gI,
+            strokeDasharray: wI,
+            strokeDashoffset: wI * (1 - (pI ? 0 : uI))
+          })]
+        }), (0, EI.jsxs)("b", {
+          className: "FullyFancyText",
+          children: [pI && (0, EI.jsx)(mI.d, {
+            name: "check"
+          }), !pI && JI]
         })]
       })
     }
   },
-  39009: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => sD
+  66880: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => wI
     });
-    var kD = FD(66);
+    var pI = iI(1908),
+      rI = iI(1639),
+      mI = iI(66886),
+      EI = iI(66818),
+      gI = iI(1453);
 
-    function sD(DD, JD) {
-      (0, kD.useLayoutEffect)((() => {
-        if (!JD) return;
-        const FD = document.documentElement.classList;
-        return FD.add(DD), () => {
-          FD.remove(DD)
+    function wI(II) {
+      let {
+        killerId: JI,
+        eyebrow: iI,
+        title: wI,
+        detail: MI,
+        state: uI
+      } = II;
+      return (0, gI.jsxs)(rI.d, {
+        level: 3,
+        surface: "panel",
+        className: "MatchDeathKiller",
+        children: [null !== JI && (0, gI.jsx)("div", {
+          className: "MatchDeathHead",
+          children: (0, gI.jsx)(EI.b, {
+            playerId: JI
+          })
+        }), null === JI && (0, gI.jsx)("div", {
+          className: "MatchDeathHead MatchDeathSkull",
+          children: (0, gI.jsx)(pI.d, {
+            name: "skull"
+          })
+        }), (0, gI.jsxs)("div", {
+          className: "MatchDeathWho",
+          children: [iI && (0, gI.jsx)("div", {
+            className: "MatchDeathEyebrow SmallTextBold",
+            children: iI
+          }), (0, gI.jsx)("div", {
+            className: "MatchDeathName FullyFancyText",
+            children: wI
+          }), MI && (0, gI.jsx)("div", {
+            className: "MatchDeathDetail SmallTextBold",
+            children: MI
+          })]
+        }), (0, gI.jsx)(mI.d, {
+          secondsLeft: uI.secondsLeft,
+          totalSeconds: uI.totalSeconds,
+          done: uI.alive || uI.secondsLeft <= 0
+        })]
+      })
+    }
+  },
+  66872: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => mI
+    });
+    var pI = iI(66),
+      rI = iI(4411);
+
+    function mI(II) {
+      (0, pI.useEffect)((() => {
+        if (!II) return;
+        const JI = (0, rI.K)(rI.G);
+        return () => {
+          JI(), (0, rI.n)()
         }
-      }), [DD, JD])
+      }), [II])
     }
   },
-  38432: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => sD,
-      f: () => kD,
-      g: () => UD,
-      j: () => dD,
-      n: () => xD
+  66868: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => mI,
+      i: () => EI
     });
-    const kD = "/index/gift-cards/redeem",
-      sD = "/index/gift-cards/purchased",
-      UD = "giftCardRedeem:tooFast";
+    var pI = iI(66);
+    const rI = 3e3;
 
-    function xD(DD) {
-      return "notRequired" !== (null === DD || void 0 === DD ? void 0 : DD.cancellationWaiver)
+    function mI(II, JI) {
+      return II >= JI - rI
     }
-    const dD = {
-      cancellationWaiver: "1"
+
+    function EI(II, JI) {
+      var iI;
+      const rI = (0, pI.useRef)(performance.now()),
+        EI = (0, pI.useRef)(JI);
+      !JI && EI.current && (rI.current = performance.now()), EI.current = JI;
+      const gI = (0, pI.useRef)(null);
+      return II && mI(II.at, rI.current) && (gI.current = {
+        diedAt: rI.current,
+        wire: II.wire
+      }), (null === (iI = gI.current) || void 0 === iI ? void 0 : iI.diedAt) === rI.current ? gI.current.wire : null
     }
   },
-  38446: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => sD,
-      i: () => dD,
-      k: () => xD
+  66854: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI
     });
-    const kD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ",
-      sD = 16,
-      UD = 4;
+    var pI = iI(66845);
+    const rI = {
+      offsetVar: "--clientGameKillfeedOffset",
+      gapRem: .3,
+      find: () => document.querySelector(".InGameUi .Killfeed")
+    };
 
-    function xD(DD) {
-      const JD = DD.toUpperCase().replace(/[\s-]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1");
-      if (JD.length !== sD) return null;
-      for (const FD of JD)
-        if (!kD.includes(FD)) return null;
-      return JD
-    }
-
-    function dD(DD) {
-      const JD = [];
-      for (let FD = 0; FD < DD.length; FD += UD) JD.push(DD.slice(FD, FD + UD));
-      return JD.join("-")
+    function mI(II, JI) {
+      (0, pI.b)(null === JI ? null : II, JI, rI)
     }
   },
-  7683: () => {},
-  42475: () => {}
+  66865: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => rI
+    });
+    var pI = iI(66);
+
+    function rI(II) {
+      const [JI, iI] = (0, pI.useReducer)((II => II + 1), 0);
+      (0, pI.useEffect)((() => {
+        const JI = II - performance.now();
+        if (0 === II || JI <= 0) return;
+        const pI = window.setTimeout(iI, Math.ceil(JI));
+        return () => {
+          window.clearTimeout(pI)
+        }
+      }), [II, JI])
+    }
+  },
+  66811: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => gI,
+      g: () => mI,
+      j: () => EI,
+      l: () => pI,
+      p: () => rI
+    });
+    const pI = "lobbyMapVote";
+
+    function rI(II, JI) {
+      const iI = II.reduce(((II, JI) => II + JI[5]), 0);
+      return 0 === iI ? 0 === II.length ? 0 : Math.round(100 / II.length) : Math.round(II[JI][5] / iI * 100)
+    }
+    const mI = "lobbyMapAdd",
+      EI = "lobbyMapAddShown",
+      gI = "addMapToVote"
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

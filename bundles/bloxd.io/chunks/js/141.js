@@ -1,307 +1,290 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  7660: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => tD
+  38499: (II, JI, iI) => {
+    iI.d(JI, {
+      startHarnessShaderPack: () => xI
     });
-    var kD = FD(1319),
-      sD = FD.n(kD),
-      UD = FD(1788),
-      xD = FD(1875),
-      dD = FD(4987),
-      uD = FD(791),
-      pD = FD(4928),
-      zD = FD(6306),
-      jD = FD(1349);
-
-    function tD(DD) {
-      let {
-        game: JD
-      } = DD;
-      const FD = (0, uD.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        kD = (0, pD.f)(JD, FD),
-        tD = (0, dD.e)(kD),
-        eD = void 0 !== tD.blurhash;
-      return (0, jD.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [tD.isLoading && !eD && (0, jD.jsx)(xD.c, {
-          loaderType: "Secondary"
-        }), !tD.failed && (null !== tD.src || eD) && (0, jD.jsx)("div", {
-          className: sD()("SchematicImage", zD.i, {
-            SchematicImageFadeIn: tD.fadeIn && !eD
-          }),
-          style: (0, zD.h)(tD),
-          children: (0, jD.jsx)(zD.e, {
-            image: tD
-          })
-        }), tD.failed && (0, jD.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, jD.jsx)(UD.e, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  7648: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      default: () => cD
-    });
-    FD(7651);
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(414),
-      dD = FD(1299),
-      uD = FD(409),
-      pD = FD(1447),
-      zD = FD(1385),
-      jD = FD(1927),
-      tD = FD(7660),
-      eD = FD(1862),
-      yD = FD(7663),
-      hD = FD(1875),
-      rD = FD(1942),
-      GD = FD(3091),
-      BD = FD(1788),
-      LD = FD(1293),
-      SD = FD(4349),
-      fD = FD(7665),
-      nD = FD(1968),
-      qD = FD(1349);
-
-    function ID() {
+    var pI = iI(7943),
+      rI = iI(5841),
+      mI = iI(5819),
+      EI = iI(9864),
+      gI = iI(5837),
+      wI = iI(5802),
+      MI = iI(5858),
+      uI = iI(9885);
+    async function xI(II, JI) {
       const {
-        t: DD
-      } = (0, pD.I)(), JD = (0, rD.useNavigatePreserveSearch)(), FD = (0, SD.q)(), sD = (0, kD.useMemo)((() => [...LD.d].sort(((JD, kD) => {
-        var sD, UD;
-        const xD = (null !== (sD = (0, SD.e)(kD, FD)) && void 0 !== sD ? sD : 0) - (null !== (UD = (0, SD.e)(JD, FD)) && void 0 !== UD ? UD : 0);
-        return 0 !== xD ? xD : (0, nD.o)(JD, DD).localeCompare((0, nD.o)(kD, DD))
-      }))), [FD, DD]);
-      return (0, qD.jsxs)(qD.Fragment, {
-        children: [(0, qD.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, qD.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: DD("studio:firstPartyGames")
-          })
-        }), (0, qD.jsx)(yD.b, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: DD("general:game")
-          }, {
-            key: "ccu",
-            header: DD("studio:metricCcu")
-          }],
-          rows: sD,
-          getRowKey: DD => DD,
-          renderRow: kD => {
-            var sD;
-            return (0, qD.jsxs)("tr", {
-              onClick: () => {
-                JD((0, nD.s)((0, dD.e)(kD, !0)))
-              },
-              children: [(0, qD.jsx)("td", {
-                children: (0, qD.jsx)(fD.h, {
-                  thumbnail: (0, qD.jsx)(fD.e, {
-                    game: kD
-                  }),
-                  name: (0, nD.o)(kD, DD)
-                })
-              }), (0, qD.jsx)("td", {
-                children: (0, uD.N)(null !== (sD = (0, SD.e)(kD, FD)) && void 0 !== sD ? sD : 0)
-              })]
-            })
-          }
-        })]
-      })
-    }
-
-    function cD() {
-      const {
-        t: DD
-      } = (0, pD.I)(), JD = (0, rD.useNavigatePreserveSearch)(), {
-        userContext: FD,
-        isUserContextUpdating: sD
-      } = (0, zD.b)(), {
-        isCreating: LD,
-        create: SD
-      } = (0, GD.l)(), [cD, CD] = (0, kD.useState)(null), [ZD, VD] = (0, kD.useState)(null), [bD, TD] = (0, kD.useState)(!1);
-      (0, kD.useEffect)((() => {
-        sD || (TD(!1), jD.b.getPublishedGamePreviews(FD, {
-          searchQuery: null,
-          pageNumber: 1,
-          pageSize: 50,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !0,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: [],
-          upAndComing: !1
-        }).then((DD => {
-          CD({
-            ...DD,
-            results: (0, xD.ab)(DD.results)
-          })
-        })).catch((DD => {
-          console.error("Failed to get owned published games", DD), TD(!0)
-        })), jD.b.getOwnedUnpublishedGames(FD).then((DD => {
-          VD(DD)
-        })).catch((DD => {
-          console.error("Failed to get owned unpublished games", DD), TD(!0)
-        })))
-      }), [sD, FD]);
-      const iD = null !== cD && null !== ZD ? [...cD.results, ...ZD] : [],
-        mD = !bD && (null === cD || null === ZD),
-        KD = !mD && !bD && 0 === iD.length,
-        ED = !sD && FD.playerHasRank("developer");
-      return (0, qD.jsxs)("div", {
-        className: "StudioPage StudioGameList",
-        children: [(0, qD.jsxs)("div", {
-          className: "StudioPageHeader",
-          children: [(0, qD.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: DD("studio:myGames")
-          }), (0, qD.jsxs)(eD.q, {
-            onClick: SD,
-            loading: LD,
-            children: [(0, qD.jsx)(BD.e, {
-              name: "plus"
-            }), " ", DD("homePage:createCustomGame")]
-          })]
-        }), mD && (0, qD.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, qD.jsx)(hD.c, {})
-        }), bD && (0, qD.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: DD("studio:failedToLoadGames")
-        }), KD && (0, qD.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: DD("studio:noGamesYet")
-        }), !mD && !bD && !KD && (0, qD.jsx)(yD.b, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: DD("general:game")
-          }, {
-            key: "status",
-            header: DD("general:status")
-          }, {
-            key: "ccu",
-            header: DD("studio:metricCcu")
-          }, {
-            key: "favourites",
-            header: DD("general:favourites")
-          }],
-          rows: iD,
-          getRowKey: DD => DD.schematicId,
-          renderRow: FD => {
-            const kD = function(DD) {
-              return (0, nD.f)(DD.gamePublished, "takenDown" in DD && DD.takenDown)
-            }(FD);
-            return (0, qD.jsxs)("tr", {
-              onClick: () => {
-                var DD;
-                DD = FD.schematicId, JD((0, nD.s)((0, dD.b)(DD)))
-              },
-              children: [(0, qD.jsx)("td", {
-                children: (0, qD.jsx)(fD.h, {
-                  thumbnail: (0, qD.jsx)(tD.b, {
-                    game: FD
-                  }),
-                  name: FD.name
-                })
-              }), (0, qD.jsx)("td", {
-                children: (0, qD.jsx)("span", {
-                  className: UD()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === kD,
-                    StudioGameListStatusChipTakenDown: "takenDown" === kD
-                  }),
-                  children: (0, nD.e)(DD, kD)
-                })
-              }), (0, qD.jsx)("td", {
-                children: (0, uD.N)(FD.ccu)
-              }), (0, qD.jsx)("td", {
-                children: (0, uD.N)(FD.favourites)
-              })]
-            })
-          }
-        }), ED && (0, qD.jsx)(ID, {})]
-      })
+        stored: iI,
+        info: xI
+      } = await async function(II, JI) {
+        const iI = await async function(II) {
+          const JI = await fetch(II);
+          if (!JI.ok) throw new Error(`Couldn't fetch the shader pack at ${II}: HTTP ${JI.status}`);
+          const iI = await JI.json();
+          if (!(0, pI.h)(iI)) throw new Error(`The shader pack at ${II} isn't a shader pack listing source`);
+          return iI
+        }(II);
+        if (!(0, gI.h)(iI.apiVersion)) throw new Error(`The pack is for shader pack API version ${iI.apiVersion}; this build runs version ${gI.c}`);
+        const wI = {
+            manifest: {
+              apiVersion: iI.apiVersion,
+              name: iI.name,
+              author: iI.author,
+              description: null,
+              keepCircleShadows: !0 === iI.keepCircleShadows
+            },
+            files: iI.files,
+            validation: null
+          },
+          xI = {
+            url: II,
+            name: iI.name,
+            features: [],
+            errors: [],
+            runsInMode: !1,
+            programsInMode: []
+          },
+          kI = (0, rI.p)(iI.files);
+        if ("string" === typeof kI) return xI.errors = [{
+          file: null,
+          line: 0,
+          message: kI
+        }], {
+          stored: wI,
+          info: xI
+        };
+        const eI = await (0, EI.loadPageShaderPackCompiler)();
+        if (!eI) throw new Error("The shader pack compiler couldn't load");
+        const PI = await (0, uI.i)(eI, kI);
+        if (!PI) throw new Error("No WebGPU device could validate the shader pack");
+        if (xI.errors = [...PI.errors], PI.ok) {
+          const II = eI.mG(kI, (0, MI.shaderPackTextures)());
+          xI.features = (0, rI.o)(II), xI.runsInMode = (0, mI.s)(II.variants, JI), xI.programsInMode = mI.d.filter((iI => (0, mI.s)(II.variants.filter((II => II.key.program === iI)), JI)))
+        }
+        return {
+          stored: {
+            ...wI,
+            validation: PI
+          },
+          info: xI
+        }
+      }(II, JI), [kI] = xI.errors;
+      if (kI) {
+        const II = null === kI.file ? "" : `${kI.file}:${kI.line}: `,
+          JI = xI.errors.length > 1 ? ` (${xI.errors.length-1} more)` : "";
+        return {
+          info: xI,
+          problem: `The shader pack doesn't compile: ${II}${kI.message}${JI}`
+        }
+      }
+      return xI.runsInMode ? ((0, wI.setHarnessUrlShaderPack)(iI, JI), {
+        info: xI,
+        problem: null
+      }) : {
+        info: xI,
+        problem: `The shader pack runs nothing in ${JI} mode`
+      }
     }
   },
-  7665: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD,
-      h: () => UD
+  9885: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => uI,
+      f: () => eI,
+      i: () => xI
     });
-    var kD = FD(1968),
-      sD = FD(1349);
+    var pI = iI(5809),
+      rI = iI(9891),
+      mI = iI(9895),
+      EI = iI(5858),
+      gI = iI(828);
+    const wI = 100,
+      MI = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function UD(DD) {
-      let {
-        thumbnail: JD,
-        name: FD
-      } = DD;
-      return (0, sD.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, sD.jsx)("div", {
-          className: "StudioTableThumbnail",
-          children: JD
-        }), (0, sD.jsx)("span", {
-          className: "StudioTableGameName",
-          children: FD
-        })]
-      })
+    function uI(II) {
+      var JI;
+      const iI = null !== (JI = II.warnings) && void 0 !== JI ? JI : [],
+        pI = II.errors.length > 0 && 0 === II.moreErrors && II.errors.every((II => null !== II.file && MI.some((JI => II.message.includes(JI))) && iI.some((JI => JI.file === II.file && JI.line === II.line))));
+      return pI ? {
+        forWarnings: pI,
+        errors: iI,
+        warnings: []
+      } : {
+        forWarnings: pI,
+        errors: II.errors,
+        warnings: iI
+      }
     }
 
-    function xD(DD) {
-      let {
-        game: JD
-      } = DD;
-      return (0, sD.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, kD.n)(JD),
-        alt: ""
-      })
+    function xI(II, JI, iI) {
+      let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, gI.y)();
+      return kI(II, II.mG(JI, (0, EI.shaderPackTextures)()), iI, pI)
+    }
+    async function kI(II, JI, iI, rI) {
+      if (JI.errors.length > 0) return PI(II, JI.errors, JI);
+      const mI = await
+      function(II) {
+        return (0, gI.b)(II, "validate the shader pack")
+      }(rI);
+      if (!mI) return null;
+      if (void 0 !== iI && (0, pI.n)(iI)) return PI(II, [], JI);
+      const EI = await async function(II) {
+        try {
+          return await II.requestDevice()
+        } catch (JI) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", JI), null
+        }
+      }(mI);
+      if (!EI) return null;
+      let wI = !1;
+      EI.lost.then((() => {
+        wI = !0
+      }));
+      try {
+        const iI = await Promise.all(JI.validationModules.map((JI => async function(II, JI, iI) {
+          JI.pushErrorScope("validation");
+          const pI = JI.createShaderModule({
+              code: iI.code
+            }),
+            rI = JI.popErrorScope(),
+            {
+              messages: mI
+            } = await pI.getCompilationInfo(),
+            EI = mI.filter((II => "error" === II.type)).map((JI => II.mapValidationMessage(iI, JI))),
+            gI = await rI;
+          gI && 0 === EI.length && EI.push({
+            file: null,
+            line: 0,
+            message: gI.message,
+            variants: [iI.key]
+          });
+          return EI
+        }(II, EI, JI))));
+        return wI ? null : PI(II, II.wG(iI.flat()), JI)
+      } catch (MI) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", MI), null
+      } finally {
+        EI.destroy()
+      }
+    }
+    async function eI(II, JI) {
+      var iI, pI;
+      let wI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => JI.mG((0, mI.storedShaderPackFiles)(II), (0, EI.shaderPackTextures)());
+      if (!(0, mI.shaderPackNeedsCheck)(II, JI) || (0, mI.isOtherApiVersion)(II) || null !== (iI = II.validation) && void 0 !== iI && iI.failedInGame) return II;
+      const MI = await kI(JI, wI(), (0, rI.shippedPresetOf)(II), (0, gI.y)());
+      if (!MI) return II;
+      const uI = !1 === (null === (pI = II.validation) || void 0 === pI ? void 0 : pI.ok) && !II.validation.fromRecheck,
+        xI = {
+          ...II,
+          validation: uI ? MI : {
+            ...MI,
+            fromRecheck: !0
+          }
+        };
+      return await (0, mI.replaceShaderPack)(II, xI, JI) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xI
+    }
+
+    function PI(II, JI, iI) {
+      return {
+        headerVersion: (0, mI.pageShaderPackValidationVersion)(II),
+        ok: 0 === JI.length,
+        errors: JI.slice(0, wI),
+        moreErrors: Math.max(0, JI.length - wI),
+        offInStrict: iI.offInStrict,
+        warnings: iI.warnings
+      }
     }
   },
-  7663: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => dD
+  7943: (II, JI, iI) => {
+    iI.d(JI, {
+      B: () => mI,
+      C: () => gI,
+      E: () => EI,
+      G: () => pI,
+      H: () => kI,
+      K: () => uI,
+      L: () => ZI,
+      P: () => xI,
+      S: () => MI,
+      c: () => DI,
+      e: () => XI,
+      f: () => LI,
+      h: () => eI,
+      i: () => hI,
+      m: () => PI,
+      n: () => yI,
+      q: () => wI,
+      u: () => rI,
+      y: () => KI
     });
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(1349);
+    const pI = ["forest", "desert", "water", "night", "cave"];
+    const rI = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      mI = ["popular", "updated", "newest"],
+      EI = 3,
+      gI = 32,
+      wI = 300;
 
-    function dD(DD) {
-      let {
-        columns: JD,
-        rows: FD,
-        getRowKey: sD,
-        renderRow: dD,
-        className: uD
-      } = DD;
-      return (0, xD.jsxs)("table", {
-        className: UD()("Table", uD),
-        children: [(0, xD.jsx)("thead", {
-          children: (0, xD.jsx)("tr", {
-            children: JD.map((DD => (0, xD.jsx)("th", {
-              children: DD.header
-            }, DD.key)))
-          })
-        }), (0, xD.jsx)("tbody", {
-          children: FD.map(((DD, JD) => (0, xD.jsx)(kD.Fragment, {
-            children: dD(DD, JD)
-          }, sD(DD))))
-        })]
-      })
+    function MI(II, JI) {
+      return II.slice(0, JI).replace(/[\uD800-\uDBFF]$/, "")
     }
-  },
-  7651: () => {}
+    const uI = 64,
+      xI = 512,
+      kI = 18e5;
+
+    function eI(II) {
+      const JI = II,
+        iI = null === JI || void 0 === JI ? void 0 : JI.files;
+      return "number" === typeof(null === JI || void 0 === JI ? void 0 : JI.apiVersion) && "string" === typeof JI.name && (null === JI.author || "string" === typeof JI.author) && (void 0 === JI.keepCircleShadows || "boolean" === typeof JI.keepCircleShadows) && "object" === typeof iI && null !== iI && Object.values(iI).every((II => "string" === typeof II))
+    }
+
+    function PI(II, JI) {
+      return {
+        apiVersion: JI.apiVersion,
+        name: II.name,
+        author: II.ownerName,
+        description: II.description || null,
+        keepCircleShadows: !0 === JI.keepCircleShadows
+      }
+    }
+    const DI = "Bloxdhub",
+      LI = "https://bloxdhub.com/shaders";
+
+    function XI(II) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(II)}`
+    }
+    const HI = "Screenshot generation failed.",
+      qI = "Its screenshots couldn't be generated:";
+
+    function hI(II) {
+      var JI;
+      return II === HI || null !== (JI = null === II || void 0 === II ? void 0 : II.startsWith(qI)) && void 0 !== JI && JI
+    }
+
+    function ZI(II, JI) {
+      return `shaderPacks/${II}/${JI}.json`
+    }
+
+    function KI(II, JI, iI, pI) {
+      return null === JI.renderId ? yI(II, JI.baselineVersion, iI, pI) : `${II}/${function(II,JI,iI,pI){return`shaderPacks/${II}/${JI}/${iI}-${pI}.webp`}(JI.packId,JI.renderId,iI,pI)}`
+    }
+
+    function yI(II, JI, iI, pI) {
+      return `${II}/${function(II,JI,iI){return`shaderPacks/baseline/${II}/${JI}-${iI}.webp`}(JI,iI,pI)}`
+    }
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

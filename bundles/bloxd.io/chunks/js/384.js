@@ -1,150 +1,176 @@
 export const id = 384;
 export const ids = [384];
 export const modules = {
-  56234: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => xD
+  56750: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      _HDRTextureLoader: () => uI
     });
-    var kD = FD(43135);
-    const sD = "clipPlaneFragment",
-      UD = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+    var pI = iI(43596);
+    class rI {
+      static ConvertPanoramaToCubemap(II, JI, iI, pI) {
+        let rI, mI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          EI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!II) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (II.length != JI * iI * 3) {
+          if (II.length != JI * iI * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          rI = 4
+        } else rI = 3;
+        return {
+          front: this.CreateCubemapTexture(pI, this.FACE_FRONT, II, JI, iI, mI, EI, rI),
+          back: this.CreateCubemapTexture(pI, this.FACE_BACK, II, JI, iI, mI, EI, rI),
+          left: this.CreateCubemapTexture(pI, this.FACE_LEFT, II, JI, iI, mI, EI, rI),
+          right: this.CreateCubemapTexture(pI, this.FACE_RIGHT, II, JI, iI, mI, EI, rI),
+          up: this.CreateCubemapTexture(pI, this.FACE_UP, II, JI, iI, mI, EI, rI),
+          down: this.CreateCubemapTexture(pI, this.FACE_DOWN, II, JI, iI, mI, EI, rI),
+          size: pI,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(II, JI, iI, pI, rI, mI, EI, gI) {
+        const wI = new ArrayBuffer(II * II * 4 * 3),
+          MI = new Float32Array(wI),
+          uI = mI ? Math.max(1, Math.round(pI / 4 / II)) : 1,
+          xI = 1 / uI,
+          kI = xI * xI,
+          eI = JI[1].subtract(JI[0]).scale(xI / II),
+          PI = JI[3].subtract(JI[2]).scale(xI / II),
+          DI = 1 / II;
+        let LI = 0;
+        for (let XI = 0; XI < II; XI++)
+          for (let mI = 0; mI < uI; mI++) {
+            let mI = JI[0],
+              wI = JI[2];
+            for (let JI = 0; JI < II; JI++)
+              for (let xI = 0; xI < uI; xI++) {
+                const uI = wI.subtract(mI).scale(LI).add(mI);
+                uI.normalize();
+                const xI = this.CalcProjectionSpherical(uI, iI, pI, rI, gI, EI);
+                MI[XI * II * 3 + 3 * JI + 0] += xI.r * kI, MI[XI * II * 3 + 3 * JI + 1] += xI.g * kI, MI[XI * II * 3 + 3 * JI + 2] += xI.b * kI, mI = mI.add(eI), wI = wI.add(PI)
+              }
+            LI += DI * xI
+          }
+        return MI
+      }
+      static CalcProjectionSpherical(II, JI, iI, pI, rI, mI) {
+        let EI = Math.atan2(II.z, II.x);
+        const gI = Math.acos(II.y);
+        for (; EI < -Math.PI;) EI += 2 * Math.PI;
+        for (; EI > Math.PI;) EI -= 2 * Math.PI;
+        let wI = EI / Math.PI;
+        const MI = gI / Math.PI;
+        wI = .5 * wI + .5;
+        let uI = Math.round(wI * iI);
+        uI < 0 ? uI = 0 : uI >= iI && (uI = iI - 1);
+        let xI = Math.round(MI * pI);
+        xI < 0 ? xI = 0 : xI >= pI && (xI = pI - 1);
+        const kI = mI ? pI - xI - 1 : xI;
+        return {
+          r: JI[kI * iI * rI + uI * rI + 0],
+          g: JI[kI * iI * rI + uI * rI + 1],
+          b: JI[kI * iI * rI + uI * rI + 2]
+        }
+      }
     }
-  },
-  56222: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "clipPlaneFragmentDeclaration",
-      UD = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function mI(II, JI, iI, pI, rI, mI) {
+      rI > 0 ? (rI = function(II, JI) {
+        return JI > 1023 ? II * Math.pow(2, 1023) * Math.pow(2, JI - 1023) : JI < -1074 ? II * Math.pow(2, -1074) * Math.pow(2, JI + 1074) : II * Math.pow(2, JI)
+      }(1, rI - 136), II[mI + 0] = JI * rI, II[mI + 1] = iI * rI, II[mI + 2] = pI * rI) : (II[mI + 0] = 0, II[mI + 1] = 0, II[mI + 2] = 0)
     }
-  },
-  56249: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "fogFragment",
-      UD = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function EI(II, JI) {
+      let iI, pI = "";
+      for (let rI = JI; rI < II.length - JI && (iI = String.fromCharCode(II[rI]), "\n" != iI); rI++) pI += iI;
+      return pI
     }
-  },
-  56226: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "fogFragmentDeclaration",
-      UD = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function gI(II) {
+      let JI = EI(II, 0);
+      if ("#" != JI[0] || "?" != JI[1]) throw "Bad HDR Format.";
+      let iI = !1,
+        pI = !1,
+        rI = 0;
+      do {
+        rI += JI.length + 1, JI = EI(II, rI), "FORMAT=32-bit_rle_rgbe" == JI ? pI = !0 : 0 == JI.length && (iI = !0)
+      } while (!iI);
+      if (!pI) throw "HDR Bad header format, unsupported FORMAT";
+      rI += JI.length + 1, JI = EI(II, rI);
+      const mI = /^-Y (.*) \+X (.*)$/g.exec(JI);
+      if (!mI || mI.length < 3) throw "HDR Bad header format, no size";
+      const gI = parseInt(mI[2]),
+        wI = parseInt(mI[1]);
+      if (gI < 8 || gI > 32767) throw "HDR Bad header format, unsupported size";
+      return rI += JI.length + 1, {
+        height: wI,
+        width: gI,
+        dataPosition: rI
+      }
     }
-  },
-  56101: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "helperFunctions",
-      UD = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function wI(II, JI) {
+      return function(II, JI) {
+        let iI = JI.height;
+        const pI = JI.width;
+        let rI, EI, gI, wI, uI, xI, kI, eI, PI = JI.dataPosition;
+        const DI = new ArrayBuffer(4 * pI),
+          LI = new Uint8Array(DI),
+          XI = new ArrayBuffer(JI.width * JI.height * 4 * 3),
+          HI = new Float32Array(XI);
+        for (; iI > 0;) {
+          if (rI = II[PI++], EI = II[PI++], gI = II[PI++], wI = II[PI++], 2 != rI || 2 != EI || 128 & gI || JI.width < 8 || JI.width > 32767) return MI(II, JI);
+          if ((gI << 8 | wI) != pI) throw "HDR Bad header format, wrong scan line width";
+          for (xI = 0, eI = 0; eI < 4; eI++)
+            for (kI = (eI + 1) * pI; xI < kI;)
+              if (rI = II[PI++], EI = II[PI++], rI > 128) {
+                if (uI = rI - 128, 0 == uI || uI > kI - xI) throw "HDR Bad Format, bad scanline data (run)";
+                for (; uI-- > 0;) LI[xI++] = EI
+              } else {
+                if (uI = rI, 0 == uI || uI > kI - xI) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (LI[xI++] = EI, --uI > 0)
+                  for (let JI = 0; JI < uI; JI++) LI[xI++] = II[PI++]
+              } for (eI = 0; eI < pI; eI++) rI = LI[eI], EI = LI[eI + pI], gI = LI[eI + 2 * pI], wI = LI[eI + 3 * pI], mI(HI, rI, EI, gI, wI, (JI.height - iI) * pI * 3 + 3 * eI);
+          iI--
+        }
+        return HI
+      }(II, JI)
     }
-  },
-  56210: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "imageProcessingDeclaration",
-      UD = "#ifdef EXPOSURE\nuniform float exposureLinear;\n#endif\n#ifdef CONTRAST\nuniform float contrast;\n#endif\n#ifdef WHITEBALANCE\nuniform mat3 whiteBalanceMatrix;\n#endif\n#if defined(VIGNETTE) || defined(DITHER)\nuniform vec2 vInverseScreenSize;\n#endif\n#ifdef VIGNETTE\nuniform vec4 vignetteSettings1;uniform vec4 vignetteSettings2;\n#endif\n#ifdef COLORCURVES\nuniform vec4 vCameraColorCurveNegative;uniform vec4 vCameraColorCurveNeutral;uniform vec4 vCameraColorCurvePositive;\n#endif\n#ifdef COLORGRADING\n#ifdef COLORGRADING3D\nuniform highp sampler3D txColorTransform;\n#else\nuniform sampler2D txColorTransform;\n#endif\nuniform vec4 colorTransformSettings;\n#endif\n#ifdef DITHER\nuniform float ditherIntensity;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+
+    function MI(II, JI) {
+      let iI = JI.height;
+      const pI = JI.width;
+      let rI, EI, gI, wI, MI, uI = JI.dataPosition;
+      const xI = new ArrayBuffer(JI.width * JI.height * 4 * 3),
+        kI = new Float32Array(xI);
+      for (; iI > 0;) {
+        for (MI = 0; MI < JI.width; MI++) rI = II[uI++], EI = II[uI++], gI = II[uI++], wI = II[uI++], mI(kI, rI, EI, gI, wI, (JI.height - iI) * pI * 3 + 3 * MI);
+        iI--
+      }
+      return kI
     }
-  },
-  56219: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "imageProcessingFunctions",
-      UD = "#if defined(COLORGRADING) && !defined(COLORGRADING3D)\n/** \n* Polyfill for SAMPLE_TEXTURE_3D,which is unsupported in WebGL.\n* sampler3dSetting.x=textureOffset (0.5/textureSize).\n* sampler3dSetting.y=textureSize.\n*/\n#define inline\nvec3 sampleTexture3D(sampler2D colorTransform,vec3 color,vec2 sampler3dSetting)\n{float sliceSize=2.0*sampler3dSetting.x; \n#ifdef SAMPLER3DGREENDEPTH\nfloat sliceContinuous=(color.g-sampler3dSetting.x)*sampler3dSetting.y;\n#else\nfloat sliceContinuous=(color.b-sampler3dSetting.x)*sampler3dSetting.y;\n#endif\nfloat sliceInteger=floor(sliceContinuous);float sliceFraction=sliceContinuous-sliceInteger;\n#ifdef SAMPLER3DGREENDEPTH\nvec2 sliceUV=color.rb;\n#else\nvec2 sliceUV=color.rg;\n#endif\nsliceUV.x*=sliceSize;sliceUV.x+=sliceInteger*sliceSize;sliceUV=saturate(sliceUV);vec4 slice0Color=texture2D(colorTransform,sliceUV);sliceUV.x+=sliceSize;sliceUV=saturate(sliceUV);vec4 slice1Color=texture2D(colorTransform,sliceUV);vec3 result=mix(slice0Color.rgb,slice1Color.rgb,sliceFraction);\n#ifdef SAMPLER3DBGRMAP\ncolor.rgb=result.rgb;\n#else\ncolor.rgb=result.bgr;\n#endif\nreturn color;}\n#endif\n#if TONEMAPPING==3\nconst float PBRNeutralStartCompression=0.8-0.04;const float PBRNeutralDesaturation=0.15;vec3 PBRNeutralToneMapping( vec3 color ) {float x=min(color.r,min(color.g,color.b));float offset=x<0.08 ? x-6.25*x*x : 0.04;color-=offset;float peak=max(color.r,max(color.g,color.b));if (peak<PBRNeutralStartCompression) return color;float d=1.-PBRNeutralStartCompression;float newPeak=1.-d*d/(peak+d-PBRNeutralStartCompression);color*=newPeak/peak;float g=1.-1./(PBRNeutralDesaturation*(peak-newPeak)+1.);return mix(color,newPeak*vec3(1,1,1),g);}\n#endif\n#if TONEMAPPING==2\nconst mat3 ACESInputMat=mat3(\nvec3(0.59719,0.07600,0.02840),\nvec3(0.35458,0.90834,0.13383),\nvec3(0.04823,0.01566,0.83777)\n);const mat3 ACESOutputMat=mat3(\nvec3( 1.60475,-0.10208,-0.00327),\nvec3(-0.53108, 1.10813,-0.07276),\nvec3(-0.07367,-0.00605, 1.07602)\n);vec3 RRTAndODTFit(vec3 v)\n{vec3 a=v*(v+0.0245786)-0.000090537;vec3 b=v*(0.983729*v+0.4329510)+0.238081;return a/b;}\nvec3 ACESFitted(vec3 color)\n{color=ACESInputMat*color;color=RRTAndODTFit(color);color=ACESOutputMat*color;color=saturate(color);return color;}\n#endif\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_DEFINITIONS\nvec4 applyImageProcessing(vec4 result) {\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_UPDATERESULT_ATSTART\n#ifdef WHITEBALANCE\nresult.rgb=whiteBalanceMatrix*result.rgb;result.rgb=max(result.rgb,0.0);\n#endif\n#ifdef EXPOSURE\nresult.rgb*=exposureLinear;\n#endif\n#ifdef VIGNETTE\nvec2 viewportXY=gl_FragCoord.xy*vInverseScreenSize;viewportXY=viewportXY*2.0-1.0;vec3 vignetteXY1=vec3(viewportXY*vignetteSettings1.xy+vignetteSettings1.zw,1.0);float vignetteTerm=dot(vignetteXY1,vignetteXY1);float vignette=pow(vignetteTerm,vignetteSettings2.w);vec3 vignetteColor=vignetteSettings2.rgb;\n#ifdef VIGNETTEBLENDMODEMULTIPLY\nvec3 vignetteColorMultiplier=mix(vignetteColor,vec3(1,1,1),vignette);result.rgb*=vignetteColorMultiplier;\n#endif\n#ifdef VIGNETTEBLENDMODEOPAQUE\nresult.rgb=mix(vignetteColor,result.rgb,vignette);\n#endif\n#endif\n#if TONEMAPPING==3\nresult.rgb=PBRNeutralToneMapping(result.rgb);\n#elif TONEMAPPING==2\nresult.rgb=ACESFitted(result.rgb);\n#elif TONEMAPPING==1\nconst float tonemappingCalibration=1.590579;result.rgb=1.0-exp2(-tonemappingCalibration*result.rgb);\n#endif\nresult.rgb=toGammaSpace(result.rgb);result.rgb=saturate(result.rgb);\n#ifdef CONTRAST\nvec3 resultHighContrast=result.rgb*result.rgb*(3.0-2.0*result.rgb);if (contrast<1.0) {result.rgb=mix(vec3(0.5,0.5,0.5),result.rgb,contrast);} else {result.rgb=mix(result.rgb,resultHighContrast,contrast-1.0);}\nresult.rgb=max(result.rgb,0.);\n#endif\n#ifdef COLORGRADING\nvec3 colorTransformInput=result.rgb*colorTransformSettings.xxx+colorTransformSettings.yyy;\n#ifdef COLORGRADING3D\nvec3 colorTransformOutput=texture(txColorTransform,colorTransformInput).rgb;\n#else\nvec3 colorTransformOutput=sampleTexture3D(txColorTransform,colorTransformInput,colorTransformSettings.yz).rgb;\n#endif\nresult.rgb=mix(result.rgb,colorTransformOutput,colorTransformSettings.www);\n#endif\n#ifdef COLORCURVES\nfloat luma=getLuminance(result.rgb);vec2 curveMix=clamp(vec2(luma*3.0-1.5,luma*-3.0+1.5),vec2(0.0),vec2(1.0));vec4 colorCurve=vCameraColorCurveNeutral+curveMix.x*vCameraColorCurvePositive-curveMix.y*vCameraColorCurveNegative;result.rgb*=colorCurve.rgb;result.rgb=mix(vec3(luma),result.rgb,colorCurve.a);\n#endif\n#ifdef DITHER\nfloat rand=getRand(gl_FragCoord.xy*vInverseScreenSize);float dither=mix(-ditherIntensity,ditherIntensity,rand);result.rgb=saturate(result.rgb+vec3(dither));\n#endif\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_UPDATERESULT_ATEND\nreturn result;}";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
-    }
-  },
-  56139: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "logDepthDeclaration",
-      UD = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
-    }
-  },
-  56242: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "logDepthFragment",
-      UD = "#ifdef LOGARITHMICDEPTH\ngl_FragDepthEXT=log2(vFragmentDepth)*logarithmicDepthConstant*0.5;\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
-    }
-  },
-  56199: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => xD
-    });
-    var kD = FD(43135);
-    const sD = "objectIdFunctions",
-      UD = "highp vec4 encodeObjectId(highp float objectId) {\n#ifdef PREPASS_OBJECT_ID_R8\nreturn vec4(objectId/255.0,0.0,0.0,1.0);\n#else\nhighp float id=floor(objectId);highp vec3 encodedId=vec3(\nfloor(mod(id,16777216.0)/65536.0),\nfloor(mod(id,65536.0)/256.0),\nmod(id,256.0)\n)/255.0;return vec4(encodedId,step(0.5,id));\n#endif\n}\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
-    }
-  },
-  56202: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD
-    });
-    var kD = FD(43135);
-    FD(56199);
-    const sD = "prePassDeclaration",
-      UD = "#ifdef PREPASS\n#extension GL_EXT_draw_buffers : require\n#ifdef PREPASS_MESH_BLEND_TAG\n#if {X}>0\n#if PREPASS_MESH_BLEND_TAG_INDEX==0\nlayout(location=0) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=0) out highp vec4 glFragData0;\n#endif\n#endif\n#if {X}>1\n#if PREPASS_MESH_BLEND_TAG_INDEX==1\nlayout(location=1) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=1) out highp vec4 glFragData1;\n#endif\n#endif\n#if {X}>2\n#if PREPASS_MESH_BLEND_TAG_INDEX==2\nlayout(location=2) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=2) out highp vec4 glFragData2;\n#endif\n#endif\n#if {X}>3\n#if PREPASS_MESH_BLEND_TAG_INDEX==3\nlayout(location=3) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=3) out highp vec4 glFragData3;\n#endif\n#endif\n#if {X}>4\n#if PREPASS_MESH_BLEND_TAG_INDEX==4\nlayout(location=4) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=4) out highp vec4 glFragData4;\n#endif\n#endif\n#if {X}>5\n#if PREPASS_MESH_BLEND_TAG_INDEX==5\nlayout(location=5) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=5) out highp vec4 glFragData5;\n#endif\n#endif\n#if {X}>6\n#if PREPASS_MESH_BLEND_TAG_INDEX==6\nlayout(location=6) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=6) out highp vec4 glFragData6;\n#endif\n#endif\n#if {X}>7\n#if PREPASS_MESH_BLEND_TAG_INDEX==7\nlayout(location=7) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=7) out highp vec4 glFragData7;\n#endif\n#endif\nvoid writeGeometryFragmentOutput(highp int index,highp vec4 value) {\n#if {X}>0 && PREPASS_MESH_BLEND_TAG_INDEX != 0\nif (index==0) { glFragData0=value; }\n#endif\n#if {X}>1 && PREPASS_MESH_BLEND_TAG_INDEX != 1\nif (index==1) { glFragData1=value; }\n#endif\n#if {X}>2 && PREPASS_MESH_BLEND_TAG_INDEX != 2\nif (index==2) { glFragData2=value; }\n#endif\n#if {X}>3 && PREPASS_MESH_BLEND_TAG_INDEX != 3\nif (index==3) { glFragData3=value; }\n#endif\n#if {X}>4 && PREPASS_MESH_BLEND_TAG_INDEX != 4\nif (index==4) { glFragData4=value; }\n#endif\n#if {X}>5 && PREPASS_MESH_BLEND_TAG_INDEX != 5\nif (index==5) { glFragData5=value; }\n#endif\n#if {X}>6 && PREPASS_MESH_BLEND_TAG_INDEX != 6\nif (index==6) { glFragData6=value; }\n#endif\n#if {X}>7 && PREPASS_MESH_BLEND_TAG_INDEX != 7\nif (index==7) { glFragData7=value; }\n#endif\n}\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) writeGeometryFragmentOutput(INDEX,VALUE)\n#else\nlayout(location=0) out highp vec4 glFragData[{X}];\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) gl_FragData[INDEX]=VALUE\n#endif\nhighp vec4 gl_FragColor;\n#ifndef PREPASS_CUSTOM_VARYINGS\n#ifdef PREPASS_LOCAL_POSITION\nvarying highp vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying highp vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying highp float vNormViewDepth;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(PREPASS_VELOCITY_ZERO)\nvarying highp vec4 vCurrentPosition;varying highp vec4 vPreviousPosition;\n#endif\n#endif\n#ifdef PREPASS_OBJECT_ID\nuniform highp float objectId;\n#include<objectIdFunctions>\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nuniform highp int meshBlendTag;\n#endif\n#endif\n";
-    kD.b.IncludesShadersStore[sD] || (kD.b.IncludesShadersStore[sD] = UD);
-    const xD = {
-      name: sD,
-      shader: UD
+    rI.FACE_LEFT = [new pI.v(-1, -1, -1), new pI.v(1, -1, -1), new pI.v(-1, 1, -1), new pI.v(1, 1, -1)], rI.FACE_RIGHT = [new pI.v(1, -1, 1), new pI.v(-1, -1, 1), new pI.v(1, 1, 1), new pI.v(-1, 1, 1)], rI.FACE_FRONT = [new pI.v(1, -1, -1), new pI.v(1, -1, 1), new pI.v(1, 1, -1), new pI.v(1, 1, 1)], rI.FACE_BACK = [new pI.v(-1, -1, 1), new pI.v(-1, -1, -1), new pI.v(-1, 1, 1), new pI.v(-1, 1, -1)], rI.FACE_DOWN = [new pI.v(1, 1, -1), new pI.v(1, 1, 1), new pI.v(-1, 1, -1), new pI.v(-1, 1, 1)], rI.FACE_UP = [new pI.v(-1, -1, -1), new pI.v(-1, -1, 1), new pI.v(1, -1, -1), new pI.v(1, -1, 1)];
+    class uI {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".hdr not supported in Cube."
+      }
+      loadData(II, JI, iI) {
+        const pI = new Uint8Array(II.buffer, II.byteOffset, II.byteLength),
+          rI = gI(pI),
+          mI = wI(pI, rI),
+          EI = rI.width * rI.height,
+          MI = new Float32Array(4 * EI);
+        for (let gI = 0; gI < EI; gI += 1) MI[4 * gI] = mI[3 * gI], MI[4 * gI + 1] = mI[3 * gI + 1], MI[4 * gI + 2] = mI[3 * gI + 2], MI[4 * gI + 3] = 1;
+        iI(rI.width, rI.height, JI.generateMipMaps, !1, (() => {
+          const II = JI.DH();
+          JI.type = 1, JI.format = 5, JI._gammaSpace = !1, II._uploadDataToTextureDirectly(JI, MI)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

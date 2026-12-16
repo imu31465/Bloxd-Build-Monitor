@@ -1,318 +1,320 @@
 export const id = 139;
-export const ids = [139, 188];
+export const ids = [139];
 export const modules = {
-  43768: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => tD,
-      installListedShaderPack: () => jD
+  9824: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => kI,
+      i: () => eI,
+      l: () => xI,
+      n: () => PI
     });
-    var kD = FD(7637),
-      sD = FD(5586),
-      UD = FD(1455),
-      xD = FD(9478),
-      dD = FD(5579),
-      uD = FD(5576),
-      pD = FD(9517),
-      zD = FD(9502);
-    async function jD(DD) {
-      const JD = await (0, xD.loadPageShaderPackCompiler)();
-      if (null === JD) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const FD = await tD(DD, JD);
-      return "failed" === FD.kind ? FD : await (0, pD.saveShaderPack)(FD.stored, JD) ? ((0, uD.c)(), FD) : {
-        kind: "failed",
-        reason: "save"
+    var pI = iI(66),
+      rI = iI(7943),
+      mI = iI(2066),
+      EI = iI(7938),
+      gI = iI(9826),
+      wI = iI(1481);
+    const MI = "shaderPackListingView",
+      uI = "shaderPackListingFilterOpen";
+
+    function xI() {
+      var II;
+      const [JI, iI] = (0, gI.b)(MI, rI.G[0]);
+      return [null !== (II = rI.G.find((II => II === JI))) && void 0 !== II ? II : rI.G[0], iI]
+    }
+
+    function kI() {
+      (0, pI.useEffect)((() => () => {
+        window.location.pathname.startsWith(EI.Y) || (0, EI.m)()
+      }), [])
+    }
+
+    function eI() {
+      return (0, gI.b)(uI, !1)
+    }
+
+    function PI() {
+      const {
+        userContext: II,
+        isUserContextUpdating: JI
+      } = (0, wI.b)(), [iI, rI] = (0, pI.useState)(null), EI = (0, pI.useRef)(new Set);
+
+      function gI(II, JI) {
+        rI((iI => {
+          const pI = new Set(iI);
+          return JI ? pI.add(II) : pI.delete(II), pI
+        }))
+      }
+      return (0, pI.useEffect)((() => {
+        if (JI) return;
+        let iI = !1;
+        return mI.e.getFavouriteShaderPacks(II).then((II => {
+          iI || rI(new Set(II))
+        })).catch((II => {
+          console.error("Failed to get favourite shader packs", II), iI || rI(new Set)
+        })), () => {
+          iI = !0
+        }
+      }), [II, JI]), {
+        isFavourite: II => null === iI ? null : iI.has(II),
+        toggle: function(JI) {
+          if (null === iI || EI.current.has(JI)) return;
+          EI.current.add(JI);
+          const pI = !iI.has(JI);
+          gI(JI, pI), (pI ? mI.e.favouriteShaderPack(II, JI) : mI.e.unfavouriteShaderPack(II, JI)).catch((II => {
+            console.error("Failed to change a favourite shader pack", II), gI(JI, !pI)
+          })).finally((() => {
+            EI.current.delete(JI)
+          }))
+        }
       }
     }
-    async function tD(DD, JD) {
-      const FD = await async function(DD) {
-        let {
-          packId: JD,
-          sourceHash: FD
-        } = DD;
-        try {
-          const DD = await fetch(`${UD.clientSideServerUrls.s3Url}/${(0,kD.S)(JD,FD)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!DD.ok) return console.error(`Failed to download shader pack ${JD} (${DD.status})`), null;
-          const sD = await DD.json();
-          return "object" !== typeof sD || null === sD ? (console.error(`Shader pack ${JD}'s source isn't an object`), null) : sD
-        } catch (sD) {
-          return console.error(`Failed to download shader pack ${JD}`, sD), null
-        }
-      }(DD);
-      if (null === FD) return {
-        kind: "failed",
-        reason: "download"
+  },
+  7938: (II, JI, iI) => {
+    iI.d(JI, {
+      A: () => WI,
+      B: () => SI,
+      C: () => DI,
+      E: () => HI,
+      H: () => NI,
+      K: () => xI,
+      O: () => VI,
+      S: () => LI,
+      T: () => tI,
+      U: () => fI,
+      Y: () => EI,
+      _: () => sI,
+      bb: () => MI,
+      c: () => wI,
+      d: () => qI,
+      db: () => gI,
+      fb: () => jI,
+      h: () => CI,
+      ib: () => oI,
+      j: () => XI,
+      jb: () => hI,
+      kb: () => AI,
+      m: () => eI,
+      p: () => kI,
+      t: () => bI,
+      w: () => PI
+    });
+    var pI = iI(7943),
+      rI = iI(765),
+      mI = iI(7121);
+    const EI = "/shader-packs",
+      gI = `${EI}/publish`,
+      wI = "/docs/shaders";
+
+    function MI(II) {
+      return `${EI}/${encodeURIComponent(II)}`
+    }
+    let uI = null;
+
+    function xI(II) {
+      uI = II
+    }
+
+    function kI() {
+      return uI
+    }
+
+    function eI() {
+      uI = null
+    }
+
+    function PI(II) {
+      return II.playerHasRank("developer") || II.playerHasRank("admin")
+    }
+    const DI = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      LI = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sky: "shaderPackListing:filterSky",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
       };
-      const {
-        apiVersion: xD,
-        keepCircleShadows: uD
-      } = FD;
-      if (!(0, dD.g)(xD)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const jD = (0, sD.x)(FD.files);
-      if ("string" === typeof jD) return console.error(`A listed shader pack breaks the pack rules: ${jD}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const tD = await (0, zD.l)(JD, jD);
-      if (!1 === (null === tD || void 0 === tD ? void 0 : tD.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const eD = {
-        manifest: (0, kD.n)(DD, {
-          apiVersion: xD,
-          keepCircleShadows: uD
-        }),
-        files: jD
-      };
+
+    function XI(II, JI) {
+      return II.withFeatures.includes(JI) ? "with" : II.withoutFeatures.includes(JI) ? "without" : null
+    }
+
+    function HI(II) {
+      return null === II ? "with" : "with" === II ? "without" : null
+    }
+
+    function qI(II) {
+      return "with" === II ? "only" : null === II ? "include" : void 0
+    }
+
+    function hI(II, JI) {
+      const iI = XI(II, JI),
+        pI = II => II.filter((II => II !== JI));
       return {
-        kind: "loaded",
-        stored: (0, pD.toStoredShaderPack)(eD, tD, {
-          packId: DD.packId,
-          sourceHash: DD.sourceHash
+        withFeatures: null === iI ? [...II.withFeatures, JI] : pI(II.withFeatures),
+        withoutFeatures: "with" === iI ? [...II.withoutFeatures, JI] : pI(II.withoutFeatures)
+      }
+    }
+    const ZI = "section",
+      KI = "sort",
+      yI = "filters",
+      cI = "q",
+      nI = "banned",
+      CI = "popular",
+      FI = "strict";
+
+    function NI(II) {
+      var JI, iI, rI;
+      const EI = II.get(ZI),
+        gI = (null !== (JI = II.get(yI)) && void 0 !== JI ? JI : FI).split(","),
+        wI = II.get(nI);
+      return {
+        section: "favourites" === EI || "mine" === EI ? EI : "explore",
+        sort: null !== (iI = pI.B.find((JI => JI === II.get(KI)))) && void 0 !== iI ? iI : CI,
+        withFeatures: DI.filter((II => gI.includes(II) && !gI.includes(`-${II}`))),
+        withoutFeatures: DI.filter((II => gI.includes(`-${II}`))),
+        searchQuery: (null === (rI = II.get(cI)) || void 0 === rI ? void 0 : rI.slice(0, pI.K)) || null,
+        pageNumber: (0, mI.f)(II.get(mI.d)),
+        banned: "only" === wI ? "with" : "include" === wI ? null : "without"
+      }
+    }
+
+    function AI(II, JI) {
+      var iI;
+      const pI = GI(JI);
+      (0, mI.i)(II, ZI, "explore" === JI.section ? null : JI.section), (0, mI.i)(II, KI, JI.sort === CI ? null : JI.sort), (0, mI.i)(II, yI, pI === FI ? null : pI), (0, mI.i)(II, cI, JI.searchQuery), (0, mI.i)(II, nI, null !== (iI = qI(JI.banned)) && void 0 !== iI ? iI : null), (0, mI.j)(II, JI.pageNumber)
+    }
+
+    function VI(II) {
+      const JI = new URLSearchParams;
+      return AI(JI, {
+        section: "explore",
+        sort: CI,
+        withFeatures: "strict" === II ? [II] : [II, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${EI}?${JI.toString()}`
+    }
+
+    function bI(II) {
+      return GI(II) === FI
+    }
+
+    function WI(II) {
+      return null !== II.searchQuery || "with" === II.banned || GI(II) !== FI
+    }
+
+    function GI(II) {
+      return DI.flatMap((JI => {
+        const iI = XI(II, JI);
+        return "with" === iI ? [JI] : "without" === iI ? [`-${JI}`] : []
+      })).join(",")
+    }
+    const jI = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      oI = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function fI(II) {
+      return Math.round(100 * Math.max(0, 1 - 1 / II))
+    }
+
+    function sI(II, JI, iI, rI) {
+      const mI = [];
+      II.isBanned && mI.push({
+        tone: "warning",
+        text: rI("shaderPackListing:ownerBanned"),
+        detail: null
+      });
+      const {
+        pending: EI
+      } = II;
+      if (null === II.brokenError || EI && !EI.error || mI.push({
+          tone: "warning",
+          text: rI("shaderPackListing:ownerBroken"),
+          detail: II.brokenError
+        }), null !== EI && void 0 !== EI && EI.error) mI.push({
+        tone: "warning",
+        text: rI(JI ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, pI.i)(EI.error) ? null : EI.error
+      });
+      else if (EI) {
+        const II = null === EI.renderNotBefore ? 0 : EI.renderNotBefore - iI,
+          pI = String(Math.ceil(II / 6e4)),
+          gI = rI(JI ? II > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : II > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: pI
+          });
+        mI.push({
+          tone: "info",
+          text: gI,
+          detail: null
         })
       }
-    }
-  },
-  55391: (DD, JD, FD) => {
-    FD.d(JD, {
-      followListingUpdates: () => yD
-    });
-    var kD = FD(132),
-      sD = FD(18),
-      UD = FD(1927),
-      xD = FD(1393),
-      dD = FD(9478),
-      uD = FD(5579),
-      pD = FD(5576),
-      zD = FD(43768),
-      jD = FD(9517),
-      tD = FD(5597);
-    const eD = ["apiVersion", "invalid", "errors"];
-    async function yD(DD, JD) {
-      const FD = await xD.userContextManager.getCurrentUserContext(),
-        yD = await UD.b.getShaderPackVersions(FD, [JD.packId]),
-        hD = function(DD, JD, FD) {
-          var kD;
-          if (void 0 === FD || "unlisted" === FD.status) return {
-            kind: "none"
-          };
-          if ("banned" === FD.status) return {
-            kind: "remove"
-          };
-          if (!(0, uD.g)(FD.apiVersion)) return {
-            kind: "none"
-          };
-          const {
-            sourceHash: sD,
-            name: UD,
-            ownerName: xD,
-            description: dD
-          } = FD;
-          return sD !== JD.sourceHash && sD !== JD.rejectedSourceHash ? {
-            kind: "update",
-            sourceHash: sD,
-            name: UD,
-            ownerName: xD,
-            description: dD
-          } : UD !== DD.manifest.name || xD !== DD.manifest.author || (dD || null) !== (null !== (kD = DD.manifest.description) && void 0 !== kD ? kD : null) ? {
-            kind: "rename",
-            name: UD,
-            ownerName: xD,
-            description: dD
-          } : {
-            kind: "none"
-          }
-        }(DD, JD, (0, kD.b)(yD, JD.packId));
-      if ("update" === hD.kind && "landingPage" !== sD.e.get("gameState")) return !1;
-      const rD = "update" === hD.kind || "rename" === hD.kind,
-        GD = rD ? await (0, dD.loadPageShaderPackCompiler)() : null;
-      if (rD && null === GD) return console.warn(`Didn't follow shader pack ${JD.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const BD = await async function(DD, JD, FD, kD) {
-        switch (FD.kind) {
-          case "none":
-            return;
-          case "remove":
-            return null;
-          case "rename":
-            return {
-              ...DD, manifest: {
-                ...DD.manifest,
-                name: FD.name,
-                author: FD.ownerName,
-                description: FD.description || null
-              }
-            };
-          case "update": {
-            if (null === kD) return;
-            const {
-              sourceHash: sD,
-              name: UD,
-              ownerName: xD,
-              description: dD
-            } = FD, uD = await (0, zD.d)({
-              packId: JD.packId,
-              sourceHash: sD,
-              name: UD,
-              ownerName: xD,
-              description: dD
-            }, kD);
-            if ("loaded" === uD.kind && null !== uD.stored.validation) return uD.stored;
-            const pD = "failed" === uD.kind ? uD.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${JD.packId}: ${pD}`), "failed" === uD.kind && eD.includes(uD.reason) ? {
-              ...DD,
-              listing: {
-                ...JD,
-                rejectedSourceHash: sD
-              }
-            } : void 0
-          }
-        }
-      }(DD, JD, hD, GD);
-      return void 0 === BD || (await (0, jD.replaceShaderPack)(DD, BD, GD) ? (null !== BD && BD.files === DD.files || (0, pD.c)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, tD.i)()) === JSON.stringify(DD)))
-    }
-  },
-  9502: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => zD,
-      h: () => eD,
-      l: () => jD
-    });
-    var kD = FD(5564),
-      sD = FD(9509),
-      UD = FD(9517),
-      xD = FD(5606),
-      dD = FD(773);
-    const uD = 100,
-      pD = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function zD(DD) {
-      var JD;
-      const FD = null !== (JD = DD.warnings) && void 0 !== JD ? JD : [],
-        kD = DD.errors.length > 0 && 0 === DD.moreErrors && DD.errors.every((DD => null !== DD.file && pD.some((JD => DD.message.includes(JD))) && FD.some((JD => JD.file === DD.file && JD.line === DD.line))));
-      return kD ? {
-        forWarnings: kD,
-        errors: FD,
-        warnings: []
-      } : {
-        forWarnings: kD,
-        errors: DD.errors,
-        warnings: FD
-      }
+      return II.listed || mI.push({
+        tone: "info",
+        text: rI("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), mI
     }
 
-    function jD(DD, JD, FD) {
-      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dD.p)();
-      return tD(DD, DD.rY(JD, (0, xD.shaderPackTextures)()), FD, kD)
-    }
-    async function tD(DD, JD, FD, sD) {
-      if (JD.errors.length > 0) return yD(DD, JD.errors, JD);
-      const UD = await
-      function(DD) {
-        return (0, dD.b)(DD, "validate the shader pack")
-      }(sD);
-      if (!UD) return null;
-      if (void 0 !== FD && (0, kD.r)(FD)) return yD(DD, [], JD);
-      const xD = await async function(DD) {
-        try {
-          return await DD.requestDevice()
-        } catch (JD) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", JD), null
-        }
-      }(UD);
-      if (!xD) return null;
-      let uD = !1;
-      xD.lost.then((() => {
-        uD = !0
-      }));
-      try {
-        const FD = await Promise.all(JD.validationModules.map((JD => async function(DD, JD, FD) {
-          JD.pushErrorScope("validation");
-          const kD = JD.createShaderModule({
-              code: FD.code
-            }),
-            sD = JD.popErrorScope(),
-            {
-              messages: UD
-            } = await kD.getCompilationInfo(),
-            xD = UD.filter((DD => "error" === DD.type)).map((JD => DD.mapValidationMessage(FD, JD))),
-            dD = await sD;
-          dD && 0 === xD.length && xD.push({
-            file: null,
-            line: 0,
-            message: dD.message,
-            variants: [FD.key]
-          });
-          return xD
-        }(DD, xD, JD))));
-        return uD ? null : yD(DD, DD.fY(FD.flat()), JD)
-      } catch (pD) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", pD), null
-      } finally {
-        xD.destroy()
-      }
-    }
-    async function eD(DD, JD) {
-      var FD, kD;
-      let uD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => JD.rY((0, UD.storedShaderPackFiles)(DD), (0, xD.shaderPackTextures)());
-      if (!(0, UD.shaderPackNeedsCheck)(DD, JD) || (0, UD.isOtherApiVersion)(DD) || null !== (FD = DD.validation) && void 0 !== FD && FD.failedInGame) return DD;
-      const pD = await tD(JD, uD(), (0, sD.shippedPresetOf)(DD), (0, dD.p)());
-      if (!pD) return DD;
-      const zD = !1 === (null === (kD = DD.validation) || void 0 === kD ? void 0 : kD.ok) && !DD.validation.fromRecheck,
-        jD = {
-          ...DD,
-          validation: zD ? pD : {
-            ...pD,
-            fromRecheck: !0
-          }
-        };
-      return await (0, UD.replaceShaderPack)(DD, jD, JD) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), jD
+    function tI(II) {
+      return Math.max(1, Math.round(II / 1024))
     }
 
-    function yD(DD, JD, FD) {
-      return {
-        headerVersion: (0, UD.pageShaderPackValidationVersion)(DD),
-        ok: 0 === JD.length,
-        errors: JD.slice(0, uD),
-        moreErrors: Math.max(0, JD.length - uD),
-        offInStrict: FD.offInStrict,
-        warnings: FD.warnings
-      }
+    function SI(II, JI, iI) {
+      return II instanceof rI.b && II.errorMessageForUser ? II.errorMessageForUser : JI(iI)
     }
   },
-  7637: (DD, JD, FD) => {
-    FD.d(JD, {
-      C: () => UD,
-      G: () => dD,
-      I: () => xD,
-      M: () => kD,
-      O: () => tD,
-      Q: () => zD,
-      S: () => fD,
-      W: () => jD,
-      X: () => pD,
-      c: () => hD,
-      f: () => GD,
-      j: () => rD,
-      k: () => eD,
-      m: () => SD,
-      n: () => yD,
-      q: () => qD,
-      t: () => uD,
-      w: () => sD,
-      z: () => nD
+  9826: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => mI
     });
-    const kD = ["forest", "desert", "water", "night", "cave"];
-    const sD = {
+    var pI = iI(66),
+      rI = iI(32);
+
+    function mI(II, JI) {
+      var iI;
+      const [mI, EI] = (0, pI.useState)(null !== (iI = rI.g.getItem(II)) && void 0 !== iI ? iI : JI);
+      return [mI, JI => {
+        rI.g.setItem(II, JI), EI(JI)
+      }]
+    }
+  },
+  7943: (II, JI, iI) => {
+    iI.d(JI, {
+      B: () => mI,
+      C: () => gI,
+      E: () => EI,
+      G: () => pI,
+      H: () => kI,
+      K: () => uI,
+      L: () => ZI,
+      P: () => xI,
+      S: () => MI,
+      c: () => DI,
+      e: () => XI,
+      f: () => LI,
+      h: () => eI,
+      i: () => hI,
+      m: () => PI,
+      n: () => yI,
+      q: () => wI,
+      u: () => rI,
+      y: () => KI
+    });
+    const pI = ["forest", "desert", "water", "night", "cave"];
+    const rI = {
         full: {
           width: 3840,
           height: 2160
@@ -326,59 +328,59 @@ export const modules = {
           height: 360
         }
       },
-      UD = ["popular", "updated", "newest"],
-      xD = 3,
-      dD = 32,
-      uD = 300;
+      mI = ["popular", "updated", "newest"],
+      EI = 3,
+      gI = 32,
+      wI = 300;
 
-    function pD(DD, JD) {
-      return DD.slice(0, JD).replace(/[\uD800-\uDBFF]$/, "")
+    function MI(II, JI) {
+      return II.slice(0, JI).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const zD = 64,
-      jD = 512,
-      tD = 18e5;
+    const uI = 64,
+      xI = 512,
+      kI = 18e5;
 
-    function eD(DD) {
-      const JD = DD,
-        FD = null === JD || void 0 === JD ? void 0 : JD.files;
-      return "number" === typeof(null === JD || void 0 === JD ? void 0 : JD.apiVersion) && "string" === typeof JD.name && (null === JD.author || "string" === typeof JD.author) && (void 0 === JD.keepCircleShadows || "boolean" === typeof JD.keepCircleShadows) && "object" === typeof FD && null !== FD && Object.values(FD).every((DD => "string" === typeof DD))
+    function eI(II) {
+      const JI = II,
+        iI = null === JI || void 0 === JI ? void 0 : JI.files;
+      return "number" === typeof(null === JI || void 0 === JI ? void 0 : JI.apiVersion) && "string" === typeof JI.name && (null === JI.author || "string" === typeof JI.author) && (void 0 === JI.keepCircleShadows || "boolean" === typeof JI.keepCircleShadows) && "object" === typeof iI && null !== iI && Object.values(iI).every((II => "string" === typeof II))
     }
 
-    function yD(DD, JD) {
+    function PI(II, JI) {
       return {
-        apiVersion: JD.apiVersion,
-        name: DD.name,
-        author: DD.ownerName,
-        description: DD.description || null,
-        keepCircleShadows: !0 === JD.keepCircleShadows
+        apiVersion: JI.apiVersion,
+        name: II.name,
+        author: II.ownerName,
+        description: II.description || null,
+        keepCircleShadows: !0 === JI.keepCircleShadows
       }
     }
-    const hD = "Bloxdhub",
-      rD = "https://bloxdhub.com/shaders";
+    const DI = "Bloxdhub",
+      LI = "https://bloxdhub.com/shaders";
 
-    function GD(DD) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(DD)}`
+    function XI(II) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(II)}`
     }
-    const BD = "Screenshot generation failed.",
-      LD = "Its screenshots couldn't be generated:";
+    const HI = "Screenshot generation failed.",
+      qI = "Its screenshots couldn't be generated:";
 
-    function SD(DD) {
-      var JD;
-      return DD === BD || null !== (JD = null === DD || void 0 === DD ? void 0 : DD.startsWith(LD)) && void 0 !== JD && JD
-    }
-
-    function fD(DD, JD) {
-      return `shaderPacks/${DD}/${JD}.json`
+    function hI(II) {
+      var JI;
+      return II === HI || null !== (JI = null === II || void 0 === II ? void 0 : II.startsWith(qI)) && void 0 !== JI && JI
     }
 
-    function nD(DD, JD, FD, kD) {
-      return null === JD.renderId ? qD(DD, JD.baselineVersion, FD, kD) : `${DD}/${function(DD,JD,FD,kD){return`shaderPacks/${DD}/${JD}/${FD}-${kD}.webp`}(JD.packId,JD.renderId,FD,kD)}`
+    function ZI(II, JI) {
+      return `shaderPacks/${II}/${JI}.json`
     }
 
-    function qD(DD, JD, FD, kD) {
-      return `${DD}/${function(DD,JD,FD){return`shaderPacks/baseline/${DD}/${JD}-${FD}.webp`}(JD,FD,kD)}`
+    function KI(II, JI, iI, pI) {
+      return null === JI.renderId ? yI(II, JI.baselineVersion, iI, pI) : `${II}/${function(II,JI,iI,pI){return`shaderPacks/${II}/${JI}/${iI}-${pI}.webp`}(JI.packId,JI.renderId,iI,pI)}`
+    }
+
+    function yI(II, JI, iI, pI) {
+      return `${II}/${function(II,JI,iI){return`shaderPacks/baseline/${II}/${JI}-${iI}.webp`}(JI,iI,pI)}`
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

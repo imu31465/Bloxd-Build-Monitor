@@ -4164,7 +4164,7 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleNavMap .GreenvilleNavMapPlan 
   flex-direction: column;
   gap: .375rem;
   left: 50%;
-  max-width: min(45rem, 100vw - 2*(min(32rem, 32vw) + 1rem));
+  max-width: min(45rem, var(--hud-viewport-width) - 2*(min(32rem, .32 * var(--hud-viewport-width)) + 1rem));
   pointer-events: none;
   position: fixed;
   top: max(var(--hud-safe-top, var(--notchTop)), .5rem, var(--greenville-top-clearance, 0px));
@@ -4178,12 +4178,12 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleNavMap .GreenvilleNavMapPlan 
 }
 
 .GreenvilleTopBar .GreenvilleNavSign.Large {
-  min-width: min(24rem, min(45rem, 100vw - 2*(min(32rem, 32vw) + 1rem)))
+  min-width: min(24rem, min(45rem, var(--hud-viewport-width) - 2*(min(32rem, .32 * var(--hud-viewport-width)) + 1rem)))
 }
 
 @media(max-height:650px), (max-width:1000px), (pointer:coarse) {
   .GreenvilleTopBar .GreenvilleNavSign.Large {
-    min-width: min(18rem, min(45rem, 100vw - 2*(min(32rem, 32vw) + 1rem)))
+    min-width: min(18rem, min(45rem, var(--hud-viewport-width) - 2*(min(32rem, .32 * var(--hud-viewport-width)) + 1rem)))
   }
 }
 
@@ -4382,7 +4382,7 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleNavMap .GreenvilleNavMapPlan 
 
 @media(orientation:portrait)and (max-width:600px) {
   .GreenvilleTopBar {
-    max-width: calc(100vw - 128px);
+    max-width: calc(var(--hud-viewport-width) - 128px);
     top: max(var(--hud-safe-top, var(--notchTop)) + calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem) + 14rem + 44px + 1rem, var(--greenville-toasts-clearance, 0px))
   }
 

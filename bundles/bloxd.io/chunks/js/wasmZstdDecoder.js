@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var DD = __webpack_require__.u,
-        JD = __webpack_require__.e,
-        FD = {},
-        kD = {};
-      __webpack_require__.u = function(JD) {
-        return DD(JD) + (FD.hasOwnProperty(JD) ? "?" + FD[JD] : "")
-      }, __webpack_require__.e = function(sD) {
-        return JD(sD).catch((function(JD) {
-          var UD = kD.hasOwnProperty(sD) ? kD[sD] : 4;
-          if (UD < 1) {
-            var xD = DD(sD);
-            if (JD.message = "Loading chunk " + sD + " failed after 4 retries.\n(" + xD + ")", JD.request = xD, FD[sD] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete kD[sD]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === JD.code) {
-              var dD = __webpack_require__.miniCssF(sD);
-              JD.message = JD.message.replace("Loading chunk", "Loading CSS chunk").replace(xD, dD), JD.request = dD, "function" === typeof reportError ? reportError(JD) : console.error(JD);
-              var uD = [];
-              return __webpack_require__.f.j(sD, uD), Promise.all(uD)
+      var II = __webpack_require__.u,
+        JI = __webpack_require__.e,
+        iI = {},
+        pI = {};
+      __webpack_require__.u = function(JI) {
+        return II(JI) + (iI.hasOwnProperty(JI) ? "?" + iI[JI] : "")
+      }, __webpack_require__.e = function(rI) {
+        return JI(rI).catch((function(JI) {
+          var mI = pI.hasOwnProperty(rI) ? pI[rI] : 4;
+          if (mI < 1) {
+            var EI = II(rI);
+            if (JI.message = "Loading chunk " + rI + " failed after 4 retries.\n(" + EI + ")", JI.request = EI, iI[rI] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete pI[rI]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === JI.code) {
+              var gI = __webpack_require__.miniCssF(rI);
+              JI.message = JI.message.replace("Loading chunk", "Loading CSS chunk").replace(EI, gI), JI.request = gI, "function" === typeof reportError ? reportError(JI) : console.error(JI);
+              var wI = [];
+              return __webpack_require__.f.j(rI, wI), Promise.all(wI)
             }
-            throw JD
+            throw JI
           }
-          return new Promise((function(DD) {
-            var JD = 4 - UD + 1;
+          return new Promise((function(II) {
+            var JI = 4 - mI + 1;
             setTimeout((function() {
-              var JD = "cache-bust=" + Date.now();
-              FD[sD] = JD, kD[sD] = UD - 1, DD(__webpack_require__.e(sD))
-            }), function(DD) {
-              return 500 * Math.pow(2, DD)
-            }(JD))
+              var JI = "cache-bust=" + Date.now();
+              iI[rI] = JI, pI[rI] = mI - 1, II(__webpack_require__.e(rI))
+            }), function(II) {
+              return 500 * Math.pow(2, II)
+            }(JI))
           }))
         }))
       }
     }
   })();
 
-  function DD(DD) {
-    return DD instanceof Error ? DD.message : String(DD)
+  function II(II) {
+    return II instanceof Error ? II.message : String(II)
   }
-  const JD = ArrayBuffer,
-    FD = Uint8Array,
-    kD = Uint16Array,
-    sD = Int16Array,
-    UD = Int32Array,
-    xD = (DD, JD, kD) => {
-      if (FD.prototype.slice) return FD.prototype.slice.call(DD, JD, kD);
-      (null == JD || JD < 0) && (JD = 0), (null == kD || kD > DD.length) && (kD = DD.length);
-      const sD = new FD(kD - JD);
-      return sD.set(DD.subarray(JD, kD)), sD
+  const JI = ArrayBuffer,
+    iI = Uint8Array,
+    pI = Uint16Array,
+    rI = Int16Array,
+    mI = Int32Array,
+    EI = (II, JI, pI) => {
+      if (iI.prototype.slice) return iI.prototype.slice.call(II, JI, pI);
+      (null == JI || JI < 0) && (JI = 0), (null == pI || pI > II.length) && (pI = II.length);
+      const rI = new iI(pI - JI);
+      return rI.set(II.subarray(JI, pI)), rI
     },
-    dD = (DD, JD, kD, sD) => {
-      if (FD.prototype.fill) return FD.prototype.fill.call(DD, JD, kD, sD);
-      for ((null == kD || kD < 0) && (kD = 0), (null == sD || sD > DD.length) && (sD = DD.length); kD < sD; ++kD) DD[kD] = JD;
-      return DD
+    gI = (II, JI, pI, rI) => {
+      if (iI.prototype.fill) return iI.prototype.fill.call(II, JI, pI, rI);
+      for ((null == pI || pI < 0) && (pI = 0), (null == rI || rI > II.length) && (rI = II.length); pI < rI; ++pI) II[pI] = JI;
+      return II
     },
-    uD = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    pD = (DD, JD, FD) => {
-      const kD = new Error(JD || uD[DD]);
-      if (kD.code = DD, Error.captureStackTrace && Error.captureStackTrace(kD, pD), !FD) throw kD;
-      return kD
+    wI = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    MI = (II, JI, iI) => {
+      const pI = new Error(JI || wI[II]);
+      if (pI.code = II, Error.captureStackTrace && Error.captureStackTrace(pI, MI), !iI) throw pI;
+      return pI
     },
-    zD = (DD, JD, FD) => {
-      let kD = 0,
-        sD = 0;
-      for (; kD < FD; ++kD) sD |= DD[JD++] << (kD << 3);
-      return sD
+    uI = (II, JI, iI) => {
+      let pI = 0,
+        rI = 0;
+      for (; pI < iI; ++pI) rI |= II[JI++] << (pI << 3);
+      return rI
     },
-    jD = (DD, JD) => {
-      const kD = DD[0] | DD[1] << 8 | DD[2] << 16;
-      if (3126568 == kD && 253 == DD[3]) {
-        const kD = DD[4],
-          sD = kD >> 5 & 1,
-          xD = kD >> 2 & 1,
-          dD = 3 & kD,
-          uD = kD >> 6;
-        8 & kD && pD(0);
-        let jD = 6 - sD;
-        const tD = 3 == dD ? 4 : dD,
-          eD = zD(DD, jD, tD);
-        jD += tD;
-        const yD = uD ? 1 << uD : sD,
-          hD = zD(DD, jD, yD) + (1 == uD && 256);
-        let rD = hD;
-        if (!sD) {
-          const JD = 1 << 10 + (DD[5] >> 3);
-          rD = JD + (JD >> 3) * (7 & DD[5])
+    xI = (II, JI) => {
+      const pI = II[0] | II[1] << 8 | II[2] << 16;
+      if (3126568 == pI && 253 == II[3]) {
+        const pI = II[4],
+          rI = pI >> 5 & 1,
+          EI = pI >> 2 & 1,
+          gI = 3 & pI,
+          wI = pI >> 6;
+        8 & pI && MI(0);
+        let xI = 6 - rI;
+        const kI = 3 == gI ? 4 : gI,
+          eI = uI(II, xI, kI);
+        xI += kI;
+        const PI = wI ? 1 << wI : rI,
+          DI = uI(II, xI, PI) + (1 == wI && 256);
+        let LI = DI;
+        if (!rI) {
+          const JI = 1 << 10 + (II[5] >> 3);
+          LI = JI + (JI >> 3) * (7 & II[5])
         }
-        rD > 2145386496 && pD(1);
-        const GD = new FD((1 == JD ? hD || rD : JD ? 0 : rD) + 12);
-        return GD[0] = 1, GD[4] = 4, GD[8] = 8, {
-          b: jD + yD,
+        LI > 2145386496 && MI(1);
+        const XI = new iI((1 == JI ? DI || LI : JI ? 0 : LI) + 12);
+        return XI[0] = 1, XI[4] = 4, XI[8] = 8, {
+          b: xI + PI,
           y: 0,
           l: 0,
-          d: eD,
-          w: JD && 1 != JD ? JD : GD.subarray(12),
-          e: rD,
-          o: new UD(GD.buffer, 0, 3),
-          u: hD,
-          c: xD,
-          m: Math.min(131072, rD)
+          d: eI,
+          w: JI && 1 != JI ? JI : XI.subarray(12),
+          e: LI,
+          o: new mI(XI.buffer, 0, 3),
+          u: DI,
+          c: EI,
+          m: Math.min(131072, LI)
         }
       }
-      if (25481893 == (kD >> 4 | DD[3] << 20)) return 8 + (((sD = DD)[xD = 4] | sD[xD + 1] << 8 | sD[xD + 2] << 16 | sD[xD + 3] << 24) >>> 0);
-      var sD, xD;
-      pD(0)
+      if (25481893 == (pI >> 4 | II[3] << 20)) return 8 + (((rI = II)[EI = 4] | rI[EI + 1] << 8 | rI[EI + 2] << 16 | rI[EI + 3] << 24) >>> 0);
+      var rI, EI;
+      MI(0)
     },
-    tD = DD => {
-      let JD = 0;
-      for (; 1 << JD <= DD; ++JD);
-      return JD - 1
+    kI = II => {
+      let JI = 0;
+      for (; 1 << JI <= II; ++JI);
+      return JI - 1
     },
-    eD = (DD, UD, xD) => {
-      let dD = 4 + (UD << 3);
-      const uD = 5 + (15 & DD[UD]);
-      uD > xD && pD(3);
-      const zD = 1 << uD;
-      let jD = zD,
-        eD = -1,
-        yD = -1,
-        hD = -1,
-        rD = zD;
-      const GD = new JD(512 + (zD << 2)),
-        BD = new sD(GD, 0, 256),
-        LD = new kD(GD, 0, 256),
-        SD = new kD(GD, 512, zD),
-        fD = 512 + (zD << 1),
-        nD = new FD(GD, fD, zD),
-        qD = new FD(GD, fD + zD);
-      for (; eD < 255 && jD > 0;) {
-        const JD = tD(jD + 1),
-          FD = dD >> 3,
-          kD = (1 << JD + 1) - 1;
-        let sD = (DD[FD] | DD[FD + 1] << 8 | DD[FD + 2] << 16) >> (7 & dD) & kD;
-        const UD = (1 << JD) - 1,
-          xD = kD - jD - 1,
-          uD = sD & UD;
-        if (uD < xD ? (dD += JD, sD = uD) : (dD += JD + 1, sD > UD && (sD -= xD)), BD[++eD] = --sD, -1 == sD ? (jD += sD, nD[--rD] = eD) : jD -= sD, !sD)
+    eI = (II, mI, EI) => {
+      let gI = 4 + (mI << 3);
+      const wI = 5 + (15 & II[mI]);
+      wI > EI && MI(3);
+      const uI = 1 << wI;
+      let xI = uI,
+        eI = -1,
+        PI = -1,
+        DI = -1,
+        LI = uI;
+      const XI = new JI(512 + (uI << 2)),
+        HI = new rI(XI, 0, 256),
+        qI = new pI(XI, 0, 256),
+        hI = new pI(XI, 512, uI),
+        ZI = 512 + (uI << 1),
+        KI = new iI(XI, ZI, uI),
+        yI = new iI(XI, ZI + uI);
+      for (; eI < 255 && xI > 0;) {
+        const JI = kI(xI + 1),
+          iI = gI >> 3,
+          pI = (1 << JI + 1) - 1;
+        let rI = (II[iI] | II[iI + 1] << 8 | II[iI + 2] << 16) >> (7 & gI) & pI;
+        const mI = (1 << JI) - 1,
+          EI = pI - xI - 1,
+          wI = rI & mI;
+        if (wI < EI ? (gI += JI, rI = wI) : (gI += JI + 1, rI > mI && (rI -= EI)), HI[++eI] = --rI, -1 == rI ? (xI += rI, KI[--LI] = eI) : xI -= rI, !rI)
           do {
-            const JD = dD >> 3;
-            yD = (DD[JD] | DD[JD + 1] << 8) >> (7 & dD) & 3, dD += 2, eD += yD
-          } while (3 == yD)
-      }(eD > 255 || jD) && pD(0);
-      let ID = 0;
-      const cD = (zD >> 1) + (zD >> 3) + 3,
-        CD = zD - 1;
-      for (let JD = 0; JD <= eD; ++JD) {
-        const DD = BD[JD];
-        if (DD < 1) LD[JD] = -DD;
+            const JI = gI >> 3;
+            PI = (II[JI] | II[JI + 1] << 8) >> (7 & gI) & 3, gI += 2, eI += PI
+          } while (3 == PI)
+      }(eI > 255 || xI) && MI(0);
+      let cI = 0;
+      const nI = (uI >> 1) + (uI >> 3) + 3,
+        CI = uI - 1;
+      for (let JI = 0; JI <= eI; ++JI) {
+        const II = HI[JI];
+        if (II < 1) qI[JI] = -II;
         else
-          for (hD = 0; hD < DD; ++hD) {
-            nD[ID] = JD;
+          for (DI = 0; DI < II; ++DI) {
+            KI[cI] = JI;
             do {
-              ID = ID + cD & CD
-            } while (ID >= rD)
+              cI = cI + nI & CI
+            } while (cI >= LI)
           }
       }
-      for (ID && pD(0), hD = 0; hD < zD; ++hD) {
-        const DD = LD[nD[hD]]++,
-          JD = qD[hD] = uD - tD(DD);
-        SD[hD] = (DD << JD) - zD
+      for (cI && MI(0), DI = 0; DI < uI; ++DI) {
+        const II = qI[KI[DI]]++,
+          JI = yI[DI] = wI - kI(II);
+        hI[DI] = (II << JI) - uI
       }
-      return [dD + 7 >> 3, {
-        b: uD,
-        s: nD,
-        n: qD,
-        t: SD
+      return [gI + 7 >> 3, {
+        b: wI,
+        s: KI,
+        n: yI,
+        t: hI
       }]
     },
-    yD = eD(new FD([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    hD = eD(new FD([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    rD = eD(new FD([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    GD = (DD, JD) => {
-      const FD = DD.length,
-        kD = new UD(FD);
-      for (let sD = 0; sD < FD; ++sD) kD[sD] = JD, JD += 1 << DD[sD];
-      return kD
+    PI = eI(new iI([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    DI = eI(new iI([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    LI = eI(new iI([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    XI = (II, JI) => {
+      const iI = II.length,
+        pI = new mI(iI);
+      for (let rI = 0; rI < iI; ++rI) pI[rI] = JI, JI += 1 << II[rI];
+      return pI
     },
-    BD = new FD(new UD([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    LD = GD(BD, 0),
-    SD = new FD(new UD([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    fD = GD(SD, 3),
-    nD = (DD, JD, FD) => {
-      const kD = DD.length,
-        sD = JD.length,
-        UD = DD[kD - 1],
-        xD = (1 << FD.b) - 1,
-        dD = -FD.b;
-      UD || pD(0);
-      let uD = 0,
-        zD = FD.b,
-        jD = (kD << 3) - 8 + tD(UD) - zD,
-        eD = -1;
-      for (; jD > dD && eD < sD;) {
-        const kD = jD >> 3;
-        uD = (uD << zD | (DD[kD] | DD[kD + 1] << 8 | DD[kD + 2] << 16) >> (7 & jD)) & xD, JD[++eD] = FD.s[uD], jD -= zD = FD.n[uD]
+    HI = new iI(new mI([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    qI = XI(HI, 0),
+    hI = new iI(new mI([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    ZI = XI(hI, 3),
+    KI = (II, JI, iI) => {
+      const pI = II.length,
+        rI = JI.length,
+        mI = II[pI - 1],
+        EI = (1 << iI.b) - 1,
+        gI = -iI.b;
+      mI || MI(0);
+      let wI = 0,
+        uI = iI.b,
+        xI = (pI << 3) - 8 + kI(mI) - uI,
+        eI = -1;
+      for (; xI > gI && eI < rI;) {
+        const pI = xI >> 3;
+        wI = (wI << uI | (II[pI] | II[pI + 1] << 8 | II[pI + 2] << 16) >> (7 & xI)) & EI, JI[++eI] = iI.s[wI], xI -= uI = iI.n[wI]
       }
-      jD == dD && eD + 1 == sD || pD(0)
+      xI == gI && eI + 1 == rI || MI(0)
     },
-    qD = (DD, JD, FD) => {
-      let kD = 6;
-      const sD = JD.length + 3 >> 2,
-        UD = sD << 1,
-        xD = sD + UD;
-      nD(DD.subarray(kD, kD += DD[0] | DD[1] << 8), JD.subarray(0, sD), FD), nD(DD.subarray(kD, kD += DD[2] | DD[3] << 8), JD.subarray(sD, UD), FD), nD(DD.subarray(kD, kD += DD[4] | DD[5] << 8), JD.subarray(UD, xD), FD), nD(DD.subarray(kD), JD.subarray(xD), FD)
+    yI = (II, JI, iI) => {
+      let pI = 6;
+      const rI = JI.length + 3 >> 2,
+        mI = rI << 1,
+        EI = rI + mI;
+      KI(II.subarray(pI, pI += II[0] | II[1] << 8), JI.subarray(0, rI), iI), KI(II.subarray(pI, pI += II[2] | II[3] << 8), JI.subarray(rI, mI), iI), KI(II.subarray(pI, pI += II[4] | II[5] << 8), JI.subarray(mI, EI), iI), KI(II.subarray(pI), JI.subarray(EI), iI)
     },
-    ID = (DD, JD, sD) => {
-      let UD = JD.b;
-      const uD = DD[UD],
-        zD = uD >> 1 & 3;
-      JD.l = 1 & uD;
-      const jD = uD >> 3 | DD[UD + 1] << 5 | DD[UD + 2] << 13,
-        GD = (UD += 3) + jD;
-      if (1 == zD) {
-        if (UD >= DD.length) return;
-        return JD.b = UD + 1, sD ? (dD(sD, DD[UD], JD.y, JD.y += jD), sD) : dD(new FD(jD), DD[UD])
+    cI = (II, JI, rI) => {
+      let mI = JI.b;
+      const wI = II[mI],
+        uI = wI >> 1 & 3;
+      JI.l = 1 & wI;
+      const xI = wI >> 3 | II[mI + 1] << 5 | II[mI + 2] << 13,
+        XI = (mI += 3) + xI;
+      if (1 == uI) {
+        if (mI >= II.length) return;
+        return JI.b = mI + 1, rI ? (gI(rI, II[mI], JI.y, JI.y += xI), rI) : gI(new iI(xI), II[mI])
       }
-      if (!(GD > DD.length)) {
-        if (0 == zD) return JD.b = GD, sD ? (sD.set(DD.subarray(UD, GD), JD.y), JD.y += jD, sD) : xD(DD, UD, GD);
-        if (2 == zD) {
-          const uD = DD[UD],
-            zD = 3 & uD,
-            jD = uD >> 2 & 3;
-          let ID = uD >> 4,
-            cD = 0,
-            CD = 0;
-          zD < 2 ? 1 & jD ? ID |= DD[++UD] << 4 | (2 & jD && DD[++UD] << 12) : ID = uD >> 3 : (CD = jD, jD < 2 ? (ID |= (63 & DD[++UD]) << 4, cD = DD[UD] >> 6 | DD[++UD] << 2) : 2 == jD ? (ID |= DD[++UD] << 4 | (3 & DD[++UD]) << 12, cD = DD[UD] >> 2 | DD[++UD] << 6) : (ID |= DD[++UD] << 4 | (63 & DD[++UD]) << 12, cD = DD[UD] >> 6 | DD[++UD] << 2 | DD[++UD] << 10)), ++UD;
-          let ZD = sD ? sD.subarray(JD.y, JD.y + JD.m) : new FD(JD.m),
-            VD = ZD.length - ID;
-          if (VD < 0 && pD(0), 0 == zD) ZD.set(DD.subarray(UD, UD += ID), VD);
-          else if (1 == zD) dD(ZD, DD[UD++], VD);
+      if (!(XI > II.length)) {
+        if (0 == uI) return JI.b = XI, rI ? (rI.set(II.subarray(mI, XI), JI.y), JI.y += xI, rI) : EI(II, mI, XI);
+        if (2 == uI) {
+          const wI = II[mI],
+            uI = 3 & wI,
+            xI = wI >> 2 & 3;
+          let cI = wI >> 4,
+            nI = 0,
+            CI = 0;
+          uI < 2 ? 1 & xI ? cI |= II[++mI] << 4 | (2 & xI && II[++mI] << 12) : cI = wI >> 3 : (CI = xI, xI < 2 ? (cI |= (63 & II[++mI]) << 4, nI = II[mI] >> 6 | II[++mI] << 2) : 2 == xI ? (cI |= II[++mI] << 4 | (3 & II[++mI]) << 12, nI = II[mI] >> 2 | II[++mI] << 6) : (cI |= II[++mI] << 4 | (63 & II[++mI]) << 12, nI = II[mI] >> 6 | II[++mI] << 2 | II[++mI] << 10)), ++mI;
+          let FI = rI ? rI.subarray(JI.y, JI.y + JI.m) : new iI(JI.m),
+            NI = FI.length - cI;
+          if (NI < 0 && MI(0), 0 == uI) FI.set(II.subarray(mI, mI += cI), NI);
+          else if (1 == uI) gI(FI, II[mI++], NI);
           else {
-            let sD = JD.h;
-            if (2 == zD) {
-              const xD = ((DD, JD) => {
-                let sD = 0,
-                  UD = -1;
-                const xD = new FD(292),
-                  uD = DD[JD],
-                  zD = xD.subarray(0, 256),
-                  jD = xD.subarray(256, 268),
-                  yD = new kD(xD.buffer, 268);
-                if (uD < 128) {
-                  const [FD, kD] = eD(DD, JD + 1, 6), sD = FD << 3, xD = DD[JD += uD];
-                  xD || pD(0);
-                  let dD = 0,
-                    jD = 0,
-                    yD = kD.b,
-                    hD = yD,
-                    rD = (++JD << 3) - 8 + tD(xD);
-                  for (; UD > 254 && pD(0), rD -= yD, !(rD < sD);) {
-                    let JD = rD >> 3;
-                    if (dD += (DD[JD] | DD[JD + 1] << 8) >> (7 & rD) & (1 << yD) - 1, zD[++UD] = kD.s[dD], rD -= hD, rD < sD) break;
-                    JD = rD >> 3, jD += (DD[JD] | DD[JD + 1] << 8) >> (7 & rD) & (1 << hD) - 1, zD[++UD] = kD.s[jD], yD = kD.n[dD], dD = kD.t[dD], hD = kD.n[jD], jD = kD.t[jD]
-                  }++UD > 255 && pD(0)
+            let rI = JI.h;
+            if (2 == uI) {
+              const EI = ((II, JI) => {
+                let rI = 0,
+                  mI = -1;
+                const EI = new iI(292),
+                  wI = II[JI],
+                  uI = EI.subarray(0, 256),
+                  xI = EI.subarray(256, 268),
+                  PI = new pI(EI.buffer, 268);
+                if (wI < 128) {
+                  const [iI, pI] = eI(II, JI + 1, 6), rI = iI << 3, EI = II[JI += wI];
+                  EI || MI(0);
+                  let gI = 0,
+                    xI = 0,
+                    PI = pI.b,
+                    DI = PI,
+                    LI = (++JI << 3) - 8 + kI(EI);
+                  for (; mI > 254 && MI(0), LI -= PI, !(LI < rI);) {
+                    let JI = LI >> 3;
+                    if (gI += (II[JI] | II[JI + 1] << 8) >> (7 & LI) & (1 << PI) - 1, uI[++mI] = pI.s[gI], LI -= DI, LI < rI) break;
+                    JI = LI >> 3, xI += (II[JI] | II[JI + 1] << 8) >> (7 & LI) & (1 << DI) - 1, uI[++mI] = pI.s[xI], PI = pI.n[gI], gI = pI.t[gI], DI = pI.n[xI], xI = pI.t[xI]
+                  }++mI > 255 && MI(0)
                 } else {
-                  for (UD = uD - 127; sD < UD; sD += 2) {
-                    const FD = DD[++JD];
-                    zD[sD] = FD >> 4, zD[sD + 1] = 15 & FD
-                  }++JD
+                  for (mI = wI - 127; rI < mI; rI += 2) {
+                    const iI = II[++JI];
+                    uI[rI] = iI >> 4, uI[rI + 1] = 15 & iI
+                  }++JI
                 }
-                let hD = 0;
-                for (sD = 0; sD < UD; ++sD) {
-                  const DD = zD[sD];
-                  DD > 11 && pD(0), hD += DD && 1 << DD - 1
+                let DI = 0;
+                for (rI = 0; rI < mI; ++rI) {
+                  const II = uI[rI];
+                  II > 11 && MI(0), DI += II && 1 << II - 1
                 }
-                const rD = tD(hD) + 1,
-                  GD = 1 << rD,
-                  BD = GD - hD;
-                for (BD & BD - 1 && pD(0), zD[UD++] = tD(BD) + 1, sD = 0; sD < UD; ++sD) {
-                  const DD = zD[sD];
-                  ++jD[zD[sD] = DD && rD + 1 - DD]
+                const LI = kI(DI) + 1,
+                  XI = 1 << LI,
+                  HI = XI - DI;
+                for (HI & HI - 1 && MI(0), uI[mI++] = kI(HI) + 1, rI = 0; rI < mI; ++rI) {
+                  const II = uI[rI];
+                  ++xI[uI[rI] = II && LI + 1 - II]
                 }
-                const LD = new FD(GD << 1),
-                  SD = LD.subarray(0, GD),
-                  fD = LD.subarray(GD);
-                for (yD[rD] = 0, sD = rD; sD > 0; --sD) {
-                  const DD = yD[sD];
-                  dD(fD, sD, DD, yD[sD - 1] = DD + jD[sD] * (1 << rD - sD))
+                const qI = new iI(XI << 1),
+                  hI = qI.subarray(0, XI),
+                  ZI = qI.subarray(XI);
+                for (PI[LI] = 0, rI = LI; rI > 0; --rI) {
+                  const II = PI[rI];
+                  gI(ZI, rI, II, PI[rI - 1] = II + xI[rI] * (1 << LI - rI))
                 }
-                for (yD[0] != GD && pD(0), sD = 0; sD < UD; ++sD) {
-                  const DD = zD[sD];
-                  if (DD) {
-                    const JD = yD[DD];
-                    dD(SD, sD, JD, yD[DD] = JD + (1 << rD - DD))
+                for (PI[0] != XI && MI(0), rI = 0; rI < mI; ++rI) {
+                  const II = uI[rI];
+                  if (II) {
+                    const JI = PI[II];
+                    gI(hI, rI, JI, PI[II] = JI + (1 << LI - II))
                   }
                 }
-                return [JD, {
-                  n: fD,
-                  b: rD,
-                  s: SD
+                return [JI, {
+                  n: ZI,
+                  b: LI,
+                  s: hI
                 }]
-              })(DD, UD);
-              cD += UD - (UD = xD[0]), JD.h = sD = xD[1]
-            } else sD || pD(0);
-            (CD ? qD : nD)(DD.subarray(UD, UD += cD), ZD.subarray(VD), sD)
+              })(II, mI);
+              nI += mI - (mI = EI[0]), JI.h = rI = EI[1]
+            } else rI || MI(0);
+            (CI ? yI : KI)(II.subarray(mI, mI += nI), FI.subarray(NI), rI)
           }
-          let bD = DD[UD++];
-          if (bD) {
-            255 == bD ? bD = 32512 + (DD[UD++] | DD[UD++] << 8) : bD > 127 && (bD = bD - 128 << 8 | DD[UD++]);
-            const dD = DD[UD++];
-            3 & dD && pD(0);
-            const uD = [hD, rD, yD];
-            for (let sD = 2; sD > -1; --sD) {
-              const xD = dD >> 2 + (sD << 1) & 3;
-              if (1 == xD) {
-                const JD = new FD([0, 0, DD[UD++]]);
-                uD[sD] = {
-                  s: JD.subarray(2, 3),
-                  n: JD.subarray(0, 1),
-                  t: new kD(JD.buffer, 0, 1),
+          let AI = II[mI++];
+          if (AI) {
+            255 == AI ? AI = 32512 + (II[mI++] | II[mI++] << 8) : AI > 127 && (AI = AI - 128 << 8 | II[mI++]);
+            const gI = II[mI++];
+            3 & gI && MI(0);
+            const wI = [DI, LI, PI];
+            for (let rI = 2; rI > -1; --rI) {
+              const EI = gI >> 2 + (rI << 1) & 3;
+              if (1 == EI) {
+                const JI = new iI([0, 0, II[mI++]]);
+                wI[rI] = {
+                  s: JI.subarray(2, 3),
+                  n: JI.subarray(0, 1),
+                  t: new pI(JI.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == xD ? [UD, uD[sD]] = eD(DD, UD, 9 - (1 & sD)) : 3 == xD && (JD.t || pD(0), uD[sD] = JD.t[sD])
+              } else 2 == EI ? [mI, wI[rI]] = eI(II, mI, 9 - (1 & rI)) : 3 == EI && (JI.t || MI(0), wI[rI] = JI.t[rI])
             }
-            const [zD, jD, nD] = JD.t = uD, qD = DD[GD - 1];
-            qD || pD(0);
-            let ID = (GD << 3) - 8 + tD(qD) - nD.b,
-              cD = ID >> 3,
-              CD = 0,
-              TD = (DD[cD] | DD[cD + 1] << 8) >> (7 & ID) & (1 << nD.b) - 1;
-            cD = (ID -= jD.b) >> 3;
-            let iD = (DD[cD] | DD[cD + 1] << 8) >> (7 & ID) & (1 << jD.b) - 1;
-            cD = (ID -= zD.b) >> 3;
-            let mD = (DD[cD] | DD[cD + 1] << 8) >> (7 & ID) & (1 << zD.b) - 1;
-            for (++bD; --bD;) {
-              const FD = nD.s[TD],
-                kD = nD.n[TD],
-                sD = zD.s[mD],
-                UD = zD.n[mD],
-                xD = jD.s[iD],
-                dD = jD.n[iD];
-              cD = (ID -= xD) >> 3;
-              const uD = 1 << xD;
-              let tD = uD + ((DD[cD] | DD[cD + 1] << 8 | DD[cD + 2] << 16 | DD[cD + 3] << 24) >>> (7 & ID) & uD - 1);
-              cD = (ID -= SD[sD]) >> 3;
-              let eD = fD[sD] + ((DD[cD] | DD[cD + 1] << 8 | DD[cD + 2] << 16) >> (7 & ID) & (1 << SD[sD]) - 1);
-              cD = (ID -= BD[FD]) >> 3;
-              const yD = LD[FD] + ((DD[cD] | DD[cD + 1] << 8 | DD[cD + 2] << 16) >> (7 & ID) & (1 << BD[FD]) - 1);
-              if ((ID < 0 || VD + yD > ZD.length || CD + yD + eD > ZD.length) && pD(0), cD = (ID -= kD) >> 3, TD = nD.t[TD] + ((DD[cD] | DD[cD + 1] << 8) >> (7 & ID) & (1 << kD) - 1), cD = (ID -= UD) >> 3, mD = zD.t[mD] + ((DD[cD] | DD[cD + 1] << 8) >> (7 & ID) & (1 << UD) - 1), cD = (ID -= dD) >> 3, iD = jD.t[iD] + ((DD[cD] | DD[cD + 1] << 8) >> (7 & ID) & (1 << dD) - 1), tD > 3) JD.o[2] = JD.o[1], JD.o[1] = JD.o[0], JD.o[0] = tD -= 3;
+            const [uI, xI, KI] = JI.t = wI, yI = II[XI - 1];
+            yI || MI(0);
+            let cI = (XI << 3) - 8 + kI(yI) - KI.b,
+              nI = cI >> 3,
+              CI = 0,
+              VI = (II[nI] | II[nI + 1] << 8) >> (7 & cI) & (1 << KI.b) - 1;
+            nI = (cI -= xI.b) >> 3;
+            let bI = (II[nI] | II[nI + 1] << 8) >> (7 & cI) & (1 << xI.b) - 1;
+            nI = (cI -= uI.b) >> 3;
+            let WI = (II[nI] | II[nI + 1] << 8) >> (7 & cI) & (1 << uI.b) - 1;
+            for (++AI; --AI;) {
+              const iI = KI.s[VI],
+                pI = KI.n[VI],
+                rI = uI.s[WI],
+                mI = uI.n[WI],
+                EI = xI.s[bI],
+                gI = xI.n[bI];
+              nI = (cI -= EI) >> 3;
+              const wI = 1 << EI;
+              let kI = wI + ((II[nI] | II[nI + 1] << 8 | II[nI + 2] << 16 | II[nI + 3] << 24) >>> (7 & cI) & wI - 1);
+              nI = (cI -= hI[rI]) >> 3;
+              let eI = ZI[rI] + ((II[nI] | II[nI + 1] << 8 | II[nI + 2] << 16) >> (7 & cI) & (1 << hI[rI]) - 1);
+              nI = (cI -= HI[iI]) >> 3;
+              const PI = qI[iI] + ((II[nI] | II[nI + 1] << 8 | II[nI + 2] << 16) >> (7 & cI) & (1 << HI[iI]) - 1);
+              if ((cI < 0 || NI + PI > FI.length || CI + PI + eI > FI.length) && MI(0), nI = (cI -= pI) >> 3, VI = KI.t[VI] + ((II[nI] | II[nI + 1] << 8) >> (7 & cI) & (1 << pI) - 1), nI = (cI -= mI) >> 3, WI = uI.t[WI] + ((II[nI] | II[nI + 1] << 8) >> (7 & cI) & (1 << mI) - 1), nI = (cI -= gI) >> 3, bI = xI.t[bI] + ((II[nI] | II[nI + 1] << 8) >> (7 & cI) & (1 << gI) - 1), kI > 3) JI.o[2] = JI.o[1], JI.o[1] = JI.o[0], JI.o[0] = kI -= 3;
               else {
-                const DD = tD - (0 != yD);
-                DD ? (tD = 3 == DD ? JD.o[0] - 1 : JD.o[DD], DD > 1 && (JD.o[2] = JD.o[1]), JD.o[1] = JD.o[0], JD.o[0] = tD) : tD = JD.o[0]
+                const II = kI - (0 != PI);
+                II ? (kI = 3 == II ? JI.o[0] - 1 : JI.o[II], II > 1 && (JI.o[2] = JI.o[1]), JI.o[1] = JI.o[0], JI.o[0] = kI) : kI = JI.o[0]
               }
-              for (let DD = 0; DD < yD; ++DD) ZD[CD + DD] = ZD[VD + DD];
-              CD += yD, VD += yD;
-              let hD = CD - tD;
-              if (hD < 0) {
-                let DD = -hD;
-                const FD = JD.e + hD;
-                FD < 0 && pD(4), DD > eD && (DD = eD);
-                for (let kD = 0; kD < DD; ++kD) ZD[CD + kD] = JD.w[FD + kD];
-                CD += DD, eD -= DD, hD = 0
+              for (let II = 0; II < PI; ++II) FI[CI + II] = FI[NI + II];
+              CI += PI, NI += PI;
+              let DI = CI - kI;
+              if (DI < 0) {
+                let II = -DI;
+                const iI = JI.e + DI;
+                iI < 0 && MI(4), II > eI && (II = eI);
+                for (let pI = 0; pI < II; ++pI) FI[CI + pI] = JI.w[iI + pI];
+                CI += II, eI -= II, DI = 0
               }
-              for (let DD = 0; DD < eD; ++DD) ZD[CD + DD] = ZD[hD + DD];
-              CD += eD
+              for (let II = 0; II < eI; ++II) FI[CI + II] = FI[DI + II];
+              CI += eI
             }
-            if (CD != VD)
-              for (; VD < ZD.length;) ZD[CD++] = ZD[VD++];
-            else CD = ZD.length;
-            sD ? JD.y += CD : ZD = xD(ZD, 0, CD)
-          } else if (sD) {
-            if (JD.y += ID, VD)
-              for (let DD = 0; DD < ID; ++DD) ZD[DD] = ZD[VD + DD]
-          } else VD && (ZD = xD(ZD, VD));
-          return JD.b = GD, ZD
+            if (CI != NI)
+              for (; NI < FI.length;) FI[CI++] = FI[NI++];
+            else CI = FI.length;
+            rI ? JI.y += CI : FI = EI(FI, 0, CI)
+          } else if (rI) {
+            if (JI.y += cI, NI)
+              for (let II = 0; II < cI; ++II) FI[II] = FI[NI + II]
+          } else NI && (FI = EI(FI, NI));
+          return JI.b = XI, FI
         }
-        pD(2)
+        MI(2)
       }
     };
-  class cD {
+  class nI {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(DD) {
-      this.size = DD
+    constructor(II) {
+      this.size = II
     }
-    push(DD) {
+    push(II) {
       if (this.done) return;
-      if (this.parts.push(DD), this.held += DD.length, this.held < this.needed) return;
-      const JD = ((DD, JD) => {
-        if (1 == DD.length) return DD[0];
-        const kD = new FD(JD);
-        for (let FD = 0, sD = 0; FD < DD.length; ++FD) {
-          const JD = DD[FD];
-          kD.set(JD, sD), sD += JD.length
+      if (this.parts.push(II), this.held += II.length, this.held < this.needed) return;
+      const JI = ((II, JI) => {
+        if (1 == II.length) return II[0];
+        const pI = new iI(JI);
+        for (let iI = 0, rI = 0; iI < II.length; ++iI) {
+          const JI = II[iI];
+          pI.set(JI, rI), rI += JI.length
         }
-        return kD
+        return pI
       })(this.parts, this.held);
-      let kD = this.st;
-      if (!kD) {
-        const DD = jD(JD, new FD(0));
-        "number" != typeof DD && DD.u === this.size || pD(0, `not a zstd frame of ${this.size} bytes`), kD = this.st = jD(JD, 1), kD.e = 0, this.output = kD.w
+      let pI = this.st;
+      if (!pI) {
+        const II = xI(JI, new iI(0));
+        "number" != typeof II && II.u === this.size || MI(0, `not a zstd frame of ${this.size} bytes`), pI = this.st = xI(JI, 1), pI.e = 0, this.output = pI.w
       }
       for (;;) {
-        const DD = JD.length - kD.b;
-        if (DD < 3) {
+        const II = JI.length - pI.b;
+        if (II < 3) {
           this.needed = 3;
           break
         }
-        const FD = JD[kD.b],
-          sD = FD >> 1 & 3;
-        3 == sD && pD(2);
-        const UD = FD >> 3 | JD[kD.b + 1] << 5 | JD[kD.b + 2] << 13;
-        UD > kD.m && pD(0), 0 == sD && kD.y + UD > kD.u && pD(0);
-        const xD = 1 == sD ? 4 : 3 + UD;
-        if (DD < xD) {
-          this.needed = xD;
+        const iI = JI[pI.b],
+          rI = iI >> 1 & 3;
+        3 == rI && MI(2);
+        const mI = iI >> 3 | JI[pI.b + 1] << 5 | JI[pI.b + 2] << 13;
+        mI > pI.m && MI(0), 0 == rI && pI.y + mI > pI.u && MI(0);
+        const EI = 1 == rI ? 4 : 3 + mI;
+        if (II < EI) {
+          this.needed = EI;
           break
         }
-        if (ID(JD, kD, kD.w) || pD(5), kD.e = kD.y, (kD.y > kD.u || kD.l && kD.y != kD.u) && pD(0), kD.l) {
+        if (cI(JI, pI, pI.w) || MI(5), pI.e = pI.y, (pI.y > pI.u || pI.l && pI.y != pI.u) && MI(0), pI.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = kD.y;
-      const sD = JD.subarray(kD.b);
-      this.parts = sD.length ? [sD] : [], this.held = sD.length, kD.b = 0
+      this.decoded = pI.y;
+      const rI = JI.subarray(pI.b);
+      this.parts = rI.length ? [rI] : [], this.held = rI.length, pI.b = 0
     }
   }
-  class CD {
+  class CI {
     post;
     href = "";
-    Lj = null;
+    hx = null;
     given = 0;
     stopped = !1;
-    constructor(DD) {
-      this.post = DD
+    constructor(II) {
+      this.post = II
     }
-    take(JD) {
+    take(JI) {
       if (!this.stopped) try {
-        this.answer(JD)
-      } catch (FD) {
-        this.stop(FD instanceof RangeError ? `out of memory decoding ${this.href}: ${DD(FD)}` : `${this.href} did not decode: ${DD(FD)}`)
+        this.answer(JI)
+      } catch (iI) {
+        this.stop(iI instanceof RangeError ? `out of memory decoding ${this.href}: ${II(iI)}` : `${this.href} did not decode: ${II(iI)}`)
       }
     }
-    answer(DD) {
-      if (null === this.Lj) {
-        const [JD, FD] = DD;
-        return this.href = JD, void(this.Lj = new cD(FD))
+    answer(II) {
+      if (null === this.hx) {
+        const [JI, iI] = II;
+        return this.href = JI, void(this.hx = new nI(iI))
       }
-      if (null === DD) return void this.stop(`${this.href} ended before its module did`);
-      const JD = this.Lj;
-      JD.push(DD);
+      if (null === II) return void this.stop(`${this.href} ended before its module did`);
+      const JI = this.hx;
+      JI.push(II);
       const {
-        output: FD,
-        decoded: kD
-      } = JD;
-      if (null !== FD && kD > this.given) {
-        const DD = FD.slice(this.given, kD).buffer;
-        this.given = kD, this.post(DD, [DD])
+        output: iI,
+        decoded: pI
+      } = JI;
+      if (null !== iI && pI > this.given) {
+        const II = iI.slice(this.given, pI).buffer;
+        this.given = pI, this.post(II, [II])
       }
-      JD.done && this.stop(!0)
+      JI.done && this.stop(!0)
     }
-    stop(DD) {
-      this.stopped = !0, this.post(DD)
+    stop(II) {
+      this.stopped = !0, this.post(II)
     }
   }
-  const ZD = globalThis.WorkerGlobalScope;
-  if (void 0 !== ZD && globalThis instanceof ZD) {
-    const DD = globalThis,
-      JD = new CD((function(JD) {
-        let FD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        DD.postMessage(JD, FD)
+  const FI = globalThis.WorkerGlobalScope;
+  if (void 0 !== FI && globalThis instanceof FI) {
+    const II = globalThis,
+      JI = new CI((function(JI) {
+        let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        II.postMessage(JI, iI)
       }));
-    DD.addEventListener("message", (DD => {
+    II.addEventListener("message", (II => {
       let {
-        data: FD
-      } = DD;
-      JD.take(FD)
+        data: iI
+      } = II;
+      JI.take(iI)
     }))
   }
 })();

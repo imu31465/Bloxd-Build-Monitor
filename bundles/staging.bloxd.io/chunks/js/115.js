@@ -1,9 +1,891 @@
 export const id = 115;
 export const ids = [115];
 export const modules = {
-  7469: DD => {
-    DD.exports = '# Block Names (1592 blocks)\n#\n# Each block name listed below is the ROOT block - use it exactly as shown (no suffix).\n# Some blocks also have meta variants, indicated by codes in brackets.\n#\n# ROOT BLOCK: Use the block name exactly as listed (e.g. "Maple Door", "Wheat", "Stone")\n#\n# META VARIANTS: If a block has codes in brackets, you can append suffixes to get variants:\n#   R  = rotation    -> BlockName|meta|rot1 through |meta|rot4\n#   O  = open/closed -> BlockName|meta|rot1|open or |closed (combine with R)\n#   H  = halfblockPlacement -> BlockName|meta|rot1|top or |bot or |side (combine with R; stairs have no |side)\n#   G  = growing     -> BlockName|Growing\n#   TB = treeBase    -> BlockName|TreeBase|<WoodType> (e.g. Maple Log|TreeBase|Maple)\n#   TC = treeCanopy  -> BlockName|TreeCanopy\n#   B  = books       -> BlockName|meta|rot1|books1 through |books6 (combine with R)\n#   FG = freshlyGrown -> BlockName|FreshlyGrown (harvestable crop state)\n#   RT = roots       -> BlockName|Roots (flower with roots for world gen)\n#   LV = lava        -> BlockName|Lava (lava-growing variant)\n#   TP = top         -> BlockName|Top (top half of tall plants)\n#   GR = grassRoots  -> BlockName|GrassRoots (dirt with grass roots)\n#   BK = breaking    -> BlockName|Breaking (breaking animation state)\n#   FL = flashing    -> BlockName|Flashing (flashing animation state)\n#   SC = stairsCorner -> BlockName|meta|rot1|bot|innerLeft, innerRight, outerLeft or outerRight (combine with R and H)\n#\n# Examples:\n#   Stone           -> Just use "Stone" (no brackets = no variants, root block only)\n#   Maple Door [O,R] -> Root: "Maple Door", Variants: "Maple Door|meta|rot2|open", etc.\n#   Wheat [FG]       -> Root: "Wheat", Variant: "Wheat|FreshlyGrown"\n#\nDirt [GR]\nMessy Dirt\nGrass Block\nSand\nClay\nGravel\nSnow\nMaple Log [TB]\nPine Log [TB]\nPlum Log [TB]\nCedar Log [TB]\nAspen Log [TB]\nJungle Log [TB]\nMaple Wood Planks\nAspen Wood Planks\nPlum Wood Planks\nJungle Wood Planks\nPine Wood Planks\nCedar Wood Planks\nBarkless Maple Log [TB]\nBarkless Aspen Log [TB]\nBarkless Plum Log [TB]\nBarkless Jungle Log [TB]\nBarkless Pine Log [TB]\nBarkless Cedar Log [TB]\nfree_placeholder2\nStone\nMessy Stone\nfree_placeholder\nSmooth Stone\nDiorite\nSmooth Diorite\nAndesite\nSmooth Andesite\nGranite\nSmooth Granite\nSandstone\nYellowstone\nCoal Ore\nIron Ore\nGold Ore\nLapis Lazuli Ore\nEmerald Ore\nDiamond Ore\nBlock of Coal\nBlock of Iron\nBlock of Gold\nBlock of Lapis Lazuli\nBlock of Emerald\nWhite Wool\nOrange Wool\nMagenta Wool\nLight Blue Wool\nYellow Wool\nLime Wool\nPink Wool\nGray Wool\nLight Gray Wool\nCyan Wool\nPurple Wool\nBlue Wool\nBrown Wool\nGreen Wool\nRed Wool\nBlack Wool\nBaked Clay\nWhite Baked Clay\nOrange Baked Clay\nMagenta Baked Clay\nLight Blue Baked Clay\nYellow Baked Clay\nLime Baked Clay\nPink Baked Clay\nGray Baked Clay\nLight Gray Baked Clay\nCyan Baked Clay\nPurple Baked Clay\nBlue Baked Clay\nBrown Baked Clay\nGreen Baked Clay\nRed Baked Clay\nBlack Baked Clay\nGray Concrete\nLight Gray Concrete\nBlack Concrete\nBlue Concrete\nBrown Concrete\nCyan Concrete\nLight Blue Concrete\nLime Concrete\nMagenta Concrete\nOrange Concrete\nPink Concrete\nPurple Concrete\nRed Concrete\nWhite Concrete\nGreen Concrete\nYellow Concrete\nPine Leaves [TC]\nAspen Leaves [TC]\nMaple Leaves [TC]\nJungle Leaves [TC]\nPumpkin_placeholder\nWatermelon\nGlass\nBlack Glass\nBlue Glass\nBrown Glass\nCyan Glass\nGray Glass\nLight Gray Glass\nGreen Glass\nLight Blue Glass\nLime Glass\nMagenta Glass\nOrange Glass\nPink Glass\nPurple Glass\nRed Glass\nWhite Glass\nYellow Glass\nUNUSED BLOCK TYPE\nDim Lamp On\nDim Lamp Off\nWater\nInvisible Solid\nBricks\nStone Bricks\nDark Red Brick\nDark Red Stone\nBlock of Quartz\nChiseled Block of Quartz\nEngraved Stone\nMossy Stone Bricks\nCracked Stone Bricks\nSmooth Sandstone\nEngraved Sandstone\nIce\nObsidian\nHay Bale\nSponge\nBeacon\ntemp\nGolden Decoration\nMoonstone Explosive\nBedrock\nSmooth Double Stone Slab\nCactus [G]\nGrass\nDandelion [RT]\nPoppy [RT]\nRed Tulip [RT]\nPink Tulip [RT]\nWhite Tulip [RT]\nOrange Tulip [RT]\nDaisy [RT]\nBluebell [RT]\nForget-me-not [RT]\nAllium [RT]\nAzure Bluet [RT]\nLily of the Valley [RT]\nShadow Rose [RT]\nFurnace [R]\nWorkbench [R]\nBlock of Diamond\nMaple Door [O,R]\n_Maple Door Top [O,R]\nMaple Trapdoor [O,R]\nAspen Sapling\nMaple Sapling\nJungle Sapling\nPlum Sapling\nPine Sapling\nCedar Sapling\nChest [R]\nProtector\nFat Cactus [G]\nDry Fat Cactus\nMaple Ladder [R]\nVines [G,R]\nIron Ladder [R]\nWhite Planks\nOrange Planks\nMagenta Planks\nLight Blue Planks\nYellow Planks\nLime Planks\nPink Planks\nGray Planks\nLight Gray Planks\nCyan Planks\nPurple Planks\nBlue Planks\nBrown Planks\nGreen Planks\nRed Planks\nBlack Planks\nArtisan Bench\nWhite Ceramic [R]\nOrange Ceramic [R]\nMagenta Ceramic [R]\nLight Blue Ceramic [R]\nYellow Ceramic [R]\nLime Ceramic [R]\nPink Ceramic [R]\nGray Ceramic [R]\nLight Gray Ceramic [R]\nCyan Ceramic [R]\nPurple Ceramic [R]\nBlue Ceramic [R]\nBrown Ceramic [R]\nGreen Ceramic [R]\nRed Ceramic [R]\nBlack Ceramic [R]\nWheat Seeds\nWheat_stage1\nWheat_stage2\nWheat_stage3\nWheat_stage4\nWheat_stage5\nWheat [FG]\nTilled Soil\nBread Block\nReservedBread BlockRotation1\nReservedBread BlockRotation2\nReservedBread BlockRotation3\nMossy Messy Stone\nWhite Bed [R]\n_White Bed Head [R]\nOrange Bed [R]\n_Orange Bed Head [R]\nMagenta Bed [R]\n_Magenta Bed Head [R]\nLight Blue Bed [R]\n_Light Blue Bed Head [R]\nYellow Bed [R]\n_Yellow Bed Head [R]\nLime Bed [R]\n_Lime Bed Head [R]\nPink Bed [R]\n_Pink Bed Head [R]\nGray Bed [R]\n_Gray Bed Head [R]\nLight Gray Bed [R]\n_Light Gray Bed Head [R]\nCyan Bed [R]\n_Cyan Bed Head [R]\nPurple Bed [R]\n_Purple Bed Head [R]\nBlue Bed [R]\n_Blue Bed Head [R]\nBrown Bed [R]\n_Brown Bed Head [R]\nGreen Bed [R]\n_Green Bed Head [R]\nRed Bed [R]\n_Red Bed Head [R]\nBlack Bed [R]\n_Black Bed Head [R]\nApple Block\nMoonstone Ore\nMoonstone Chest [R]\nBlock of Moonstone\nMagma\nUseless Soil\nMarked Sandstone\nRed Sandstone\nSmooth Red Sandstone\nEngraved Red Sandstone\nMarked Red Sandstone\nGreen Stone\nGreen Bricks\nDark Green Bricks\nSandstone Bricks\nEngraved Diorite\nDiorite Bricks\nEngraved Andesite\nAndesite Bricks\nEngraved Granite\nGranite Bricks\nIce Bricks\nPlaceholder Packed Ice\nPlaceholder Blue Ice\nPlum Leaves [TC]\nCedar Leaves [TC]\nPalm Leaves [TC]\nPalm Log [TB]\nPalm Wood Planks\nPalm Sapling\nPine Door [O,R]\n_Pine Door Top [O,R]\nPlum Door [O,R]\n_Plum Door Top [O,R]\nCedar Door [O,R]\n_Cedar Door Top [O,R]\nAspen Door [O,R]\n_Aspen Door Top [O,R]\nJungle Door [O,R]\n_Jungle Door Top [O,R]\nPalm Door [O,R]\n_Palm Door Top [O,R]\nPine Trapdoor [O,R]\nPlum Trapdoor [O,R]\nCedar Trapdoor [O,R]\nAspen Trapdoor [O,R]\nJungle Trapdoor [O,R]\nPalm Trapdoor [O,R]\nRed Sand\nRed Sandstone Bricks\nRocky Dirt\nAutumn Maple Leaves [TC]\nFallen Maple Leaves [H,R]\nMaple Slab [H,R]\nPine Slab [H,R]\nPlum Slab [H,R]\nCedar Slab [H,R]\nAspen Slab [H,R]\nJungle Slab [H,R]\nPalm Slab [H,R]\nDirt Slab [H,R]\nGrass Slab [H,R]\nMessy Stone Slab [H,R]\nStone Slab [H,R]\nSmooth Stone Slab [H,R]\nEngraved Stone Slab [H,R]\nStone Bricks Slab [H,R]\nMossy Stone Slab [H,R]\nMossy Stone Bricks Slab [H,R]\nAndesite Slab [H,R]\nSmooth Andesite Slab [H,R]\nEngraved Andesite Slab [H,R]\nAndesite Bricks Slab [H,R]\nDiorite Slab [H,R]\nSmooth Diorite Slab [H,R]\nEngraved Diorite Slab [H,R]\nDiorite Bricks Slab [H,R]\nGranite Slab [H,R]\nSmooth Granite Slab [H,R]\nEngraved Granite Slab [H,R]\nGranite Bricks Slab [H,R]\nSandstone Slab [H,R]\nSmooth Sandstone Slab [H,R]\nEngraved Sandstone Slab [H,R]\nMarked Sandstone Slab [H,R]\nSandstone Bricks Slab [H,R]\nRed Sandstone Slab [H,R]\nSmooth Red Sandstone Slab [H,R]\nEngraved Red Sandstone Slab [H,R]\nMarked Red Sandstone Slab [H,R]\nRed Sandstone Bricks Slab [H,R]\nBricks Slab [H,R]\nIce Bricks Slab [H,R]\nPlum Block\nCoconut Block\nPear Log [TB]\nPear Wood Planks\nPear Leaves [TC]\nPear Door [O,R]\n_Pear Door Top [O,R]\nPear Trapdoor [O,R]\nPear Sapling\nPear Slab [H,R]\nPear Block\nCompressed Messy Stone\nExtra Compressed Messy Stone\nSuper Compressed Messy Stone\nHyper Compressed Messy Stone\nUltra Compressed Messy Stone\nMega Compressed Messy Stone\nBoard [R]\nNet\nCobweb\nBrown Mushroom Block\nRed Mushroom Block\nMushroom Stem\nFireball Block\nIceball Block\nWatermelon Seeds [G]\nAttached Watermelon Stem [R]\nPumpkin Seeds [G]\nAttached Pumpkin Stem [R]\nPumpkin\nCarved Pumpkin [R]\nJack o\'Lantern [R]\nMelon Seeds [G]\nAttached Melon Stem [R]\nMelon\nIron Watermelon\nPatterned Black Glass\nPatterned Blue Glass\nPatterned Brown Glass\nPatterned Cyan Glass\nPatterned Gray Glass\nPatterned Light Gray Glass\nPatterned Green Glass\nPatterned Light Blue Glass\nPatterned Lime Glass\nPatterned Magenta Glass\nPatterned Orange Glass\nPatterned Pink Glass\nPatterned Purple Glass\nPatterned Red Glass\nPatterned White Glass\nPatterned Yellow Glass\nPotion Table [R]\nPine Ladder [R]\nPlum Ladder [R]\nCedar Ladder [R]\nAspen Ladder [R]\nJungle Ladder [R]\nPalm Ladder [R]\nPear Ladder [R]\nBlack Carpet\nBlue Carpet\nBrown Carpet\nCyan Carpet\nGray Carpet\nLight Gray Carpet\nGreen Carpet\nLight Blue Carpet\nLime Carpet\nMagenta Carpet\nOrange Carpet\nPink Carpet\nPurple Carpet\nRed Carpet\nWhite Carpet\nYellow Carpet\nBookshelf [B,R]\nEmpty Bookshelf [B,R]\nMailbox [R]\nRice [FG]\nRice_stage1\nRice_stage2\nRice_stage3\nRice_stage4\nRice_stage5\nCranberries\nCranberries_stage1\nCranberries_stage2\nRed Mushroom\nBrown Mushroom\nCotton Seeds\nCotton_stage1\nCotton_stage2\nCotton_stage3\nTribe Protector\nTall Grass [TP]\nFaction Protector\nBarkless Palm Log [TB]\nBarkless Pear Log [TB]\nMystery Block\nRocket\nSuper Rocket\nYellow Concrete Slab [H,R]\nWhite Concrete Slab [H,R]\nRed Concrete Slab [H,R]\nPurple Concrete Slab [H,R]\nPink Concrete Slab [H,R]\nOrange Concrete Slab [H,R]\nMagenta Concrete Slab [H,R]\nLime Concrete Slab [H,R]\nLight Gray Concrete Slab [H,R]\nLight Blue Concrete Slab [H,R]\nGreen Concrete Slab [H,R]\nGray Concrete Slab [H,R]\nCyan Concrete Slab [H,R]\nBrown Concrete Slab [H,R]\nBlue Concrete Slab [H,R]\nBlack Concrete Slab [H,R]\nGrenade\nCherry Log [TB]\nBarkless Cherry Log [TB]\nCherry Wood Planks\nCherry Leaves [TC]\nFallen Cherry Leaves [H,R]\nCherry Door [O,R]\n_Cherry Door Top [O,R]\nCherry Trapdoor [O,R]\nCherry Sapling\nCherry Slab [H,R]\nCherry Ladder [R]\nCherry Block\nBouncy Bomb Block\nObby Rocket\nWood Spikes\nStone Spikes\nIron Spikes\nGold Spikes\nDiamond Spikes\nKill Spikes\nCorn Block\nCorn Seeds [FG,G]\nCorn Seeds_stage1\nCorn Plant_stage1\nCorn Plant_stage2\nCorn Plant_stage3\nCorn Plant_stage4\nCorn Plant_stage5\nCorn Plant [FG]\nLoot Chest [R]\nMelting Ice [BK]\nYellow Paintball Explosive\nWhite Paintball Explosive\nRed Paintball Explosive\nPurple Paintball Explosive\nPink Paintball Explosive\nOrange Paintball Explosive\nMagenta Paintball Explosive\nLime Paintball Explosive\nLight Gray Paintball Explosive\nLight Blue Paintball Explosive\nGreen Paintball Explosive\nGray Paintball Explosive\nCyan Paintball Explosive\nBrown Paintball Explosive\nBlue Paintball Explosive\nBlack Paintball Explosive\nYellow Quick Paintball Explosive\nWhite Quick Paintball Explosive\nRed Quick Paintball Explosive\nPurple Quick Paintball Explosive\nPink Quick Paintball Explosive\nOrange Quick Paintball Explosive\nMagenta Quick Paintball Explosive\nLime Quick Paintball Explosive\nLight Gray Quick Paintball Explosive\nLight Blue Quick Paintball Explosive\nGreen Quick Paintball Explosive\nGray Quick Paintball Explosive\nCyan Quick Paintball Explosive\nBrown Quick Paintball Explosive\nBlue Quick Paintball Explosive\nBlack Quick Paintball Explosive\nYellow Seeking Paintball Explosive\nWhite Seeking Paintball Explosive\nRed Seeking Paintball Explosive\nPurple Seeking Paintball Explosive\nPink Seeking Paintball Explosive\nOrange Seeking Paintball Explosive\nMagenta Seeking Paintball Explosive\nLime Seeking Paintball Explosive\nLight Gray Seeking Paintball Explosive\nLight Blue Seeking Paintball Explosive\nGreen Seeking Paintball Explosive\nGray Seeking Paintball Explosive\nCyan Seeking Paintball Explosive\nBrown Seeking Paintball Explosive\nBlue Seeking Paintball Explosive\nBlack Seeking Paintball Explosive\nYellow Sticky Paintball Explosive\nWhite Sticky Paintball Explosive\nRed Sticky Paintball Explosive\nPurple Sticky Paintball Explosive\nPink Sticky Paintball Explosive\nOrange Sticky Paintball Explosive\nMagenta Sticky Paintball Explosive\nLime Sticky Paintball Explosive\nLight Gray Sticky Paintball Explosive\nLight Blue Sticky Paintball Explosive\nGreen Sticky Paintball Explosive\nGray Sticky Paintball Explosive\nCyan Sticky Paintball Explosive\nBrown Sticky Paintball Explosive\nBlue Sticky Paintball Explosive\nBlack Sticky Paintball Explosive\nWhite Strongbed [R]\n_White Strongbed Head [R]\nOrange Strongbed [R]\n_Orange Strongbed Head [R]\nMagenta Strongbed [R]\n_Magenta Strongbed Head [R]\nLight Blue Strongbed [R]\n_Light Blue Strongbed Head [R]\nYellow Strongbed [R]\n_Yellow Strongbed Head [R]\nLime Strongbed [R]\n_Lime Strongbed Head [R]\nPink Strongbed [R]\n_Pink Strongbed Head [R]\nGray Strongbed [R]\n_Gray Strongbed Head [R]\nLight Gray Strongbed [R]\n_Light Gray Strongbed Head [R]\nCyan Strongbed [R]\n_Cyan Strongbed Head [R]\nPurple Strongbed [R]\n_Purple Strongbed Head [R]\nBlue Strongbed [R]\n_Blue Strongbed Head [R]\nBrown Strongbed [R]\n_Brown Strongbed Head [R]\nGreen Strongbed [R]\n_Green Strongbed Head [R]\nRed Strongbed [R]\n_Red Strongbed Head [R]\nBlack Strongbed [R]\n_Black Strongbed Head [R]\nTimed Spike Bomb Block [FL]\nLava\nFat Brown Mushroom\nFat Red Mushroom\nChili Pepper Block\nChili Pepper Seeds [LV]\nChili Pepper Plant_stage1 [LV]\nChili Pepper Plant_stage2 [LV]\nChili Pepper Plant_stage3 [LV]\nChili Pepper Plant_stage4 [LV]\nChili Pepper Plant [FG,LV]\nChili Pepper Plant_stage5 [LV]\nCode Block\nToxin Ball Block\nSpawn Block (Yellow) [R]\nSpawn Block (White) [R]\nSpawn Block (Red) [R]\nSpawn Block (Purple) [R]\nSpawn Block (Pink) [R]\nSpawn Block (Orange) [R]\nSpawn Block (Magenta) [R]\nSpawn Block (Lime) [R]\nSpawn Block (Light Gray) [R]\nSpawn Block (Light Blue) [R]\nSpawn Block (Green) [R]\nSpawn Block (Gray) [R]\nSpawn Block (Cyan) [R]\nSpawn Block (Brown) [R]\nSpawn Block (Blue) [R]\nSpawn Block (Black) [R]\nCheckpoint Block [R]\nCustom Lobby Block [R]\nGenerator Spawn Block (Red)\nGenerator Spawn Block (Blue)\nGenerator Spawn Block (Lime)\nGenerator Spawn Block (Yellow)\nGenerator Spawn Block (Cyan)\nGenerator Spawn Block (White)\nGenerator Spawn Block (Pink)\nGenerator Spawn Block (Gray)\nTrader Shop Spawn Block [R]\nWizard Shop Spawn Block [R]\nGenerator Spawn Block (Diamond)\nGenerator Spawn Block (Moonstone)\nGenerator Spawn Block (Ore)\nGoal Block (Red)\nGoal Block (Blue)\nFinish Block\nDrop Location Block\nObby Death Block\nObby Absorb Block\nObby Absorb Death Block\nBone Block\nPig Spawner Block\nCow Spawner Block\nSheep Spawner Block\nCave Golem Spawner Block\nDraugr Zombie Spawner Block\nDraugr Skeleton Spawner Block\nEmpty Spawner Block\nFrost Golem Spawner Block\nFrost Zombie Spawner Block\nFrost Skeleton Spawner Block\nSnowy Messy Stone\nSnowy Stone Slab [H,R]\nDraugr Knight Spawner Block\nPacked Snow\nCarved Messy Stone\nSpectral Grass\nSpectral Log [TB]\nBarkless Spectral Log [TB]\nSpectral Wood Planks\nSpectral Leaves [TC]\nSpectral Door [O,R]\n_Spectral Door Top [O,R]\nSpectral Trapdoor [O,R]\nSpectral Sapling\nSpectral Slab [H,R]\nSpectral Ladder [R]\nWood Enchanting Table [R]\nStone Enchanting Table [R]\nIron Enchanting Table [R]\nGold Enchanting Table [R]\nDiamond Enchanting Table [R]\nPine Grass Block\nPine Grass Slab [H,R]\nPine Grass\nPine Fern\nFallen Pine Cone\nPine Cone Block\nWolf Spawner Block\nBear Spawner Block\nDeer Spawner Block\nStag Spawner Block\nBone Antlers [R]\nGold Antlers [R]\nGold Watermelon Stag Spawner Block\nSalvaging Table [R]\nChalk\nYellow Chalk\nWhite Chalk\nRed Chalk\nPurple Chalk\nPink Chalk\nOrange Chalk\nMagenta Chalk\nLime Chalk\nLight Gray Chalk\nLight Blue Chalk\nGreen Chalk\nGray Chalk\nCyan Chalk\nBrown Chalk\nBlue Chalk\nBlack Chalk\nYellow Chalk Bricks\nWhite Chalk Bricks\nRed Chalk Bricks\nPurple Chalk Bricks\nPink Chalk Bricks\nOrange Chalk Bricks\nMagenta Chalk Bricks\nLime Chalk Bricks\nLight Gray Chalk Bricks\nLight Blue Chalk Bricks\nGreen Chalk Bricks\nGray Chalk Bricks\nCyan Chalk Bricks\nBrown Chalk Bricks\nBlue Chalk Bricks\nBlack Chalk Bricks\nYellow Chalk Slab [H,R]\nWhite Chalk Slab [H,R]\nRed Chalk Slab [H,R]\nPurple Chalk Slab [H,R]\nPink Chalk Slab [H,R]\nOrange Chalk Slab [H,R]\nMagenta Chalk Slab [H,R]\nLime Chalk Slab [H,R]\nLight Gray Chalk Slab [H,R]\nLight Blue Chalk Slab [H,R]\nGreen Chalk Slab [H,R]\nGray Chalk Slab [H,R]\nCyan Chalk Slab [H,R]\nBrown Chalk Slab [H,R]\nBlue Chalk Slab [H,R]\nBlack Chalk Slab [H,R]\nYellow Chalk Bricks Slab [H,R]\nWhite Chalk Bricks Slab [H,R]\nRed Chalk Bricks Slab [H,R]\nPurple Chalk Bricks Slab [H,R]\nPink Chalk Bricks Slab [H,R]\nOrange Chalk Bricks Slab [H,R]\nMagenta Chalk Bricks Slab [H,R]\nLime Chalk Bricks Slab [H,R]\nLight Gray Chalk Bricks Slab [H,R]\nLight Blue Chalk Bricks Slab [H,R]\nGreen Chalk Bricks Slab [H,R]\nGray Chalk Bricks Slab [H,R]\nCyan Chalk Bricks Slab [H,R]\nBrown Chalk Bricks Slab [H,R]\nBlue Chalk Bricks Slab [H,R]\nBlack Chalk Bricks Slab [H,R]\nLeaf Bed [R]\n_Leaf Bed Head [R]\nJungle Grass Block\nJungle Grass Slab [H,R]\nJungle Tall Grass [TP]\nCatnip\nMango Log [TB]\nBarkless Mango Log [TB]\nMango Wood Planks\nMango Leaves [TC]\nMango Door [O,R]\n_Mango Door Top [O,R]\nMango Trapdoor [O,R]\nMango Sapling\nMango Slab [H,R]\nMango Ladder [R]\nMango Block\nBanana Block\nBanana Seeds [G]\nAttached Banana Stem [R]\nDangling Rope\nDangling Vine\nGorilla Spawner Block\nWildcat Spawner Block\nFruity Maple Leaves\nPine Cone Leaves\nFruity Plum Leaves\nFruity Palm Leaves\nFruity Pear Leaves\nFruity Cherry Leaves\nFruity Mango Leaves\nDraugr Huntress Spawner Block\nMagma Golem Spawner Block\nBlack Portal\nBlue Portal\nBrown Portal\nCyan Portal\nGray Portal\nGreen Portal\nGrey Portal\nLight Blue Portal\nLight Gray Portal\nLime Portal\nMagenta Portal\nOrange Portal\nPink Portal\nPurple Portal\nRed Portal\nWhite Portal\nYellow Portal\nLeather Block\nHorse Spawner Block\nTomato Plant [FG,TP]\nTomato Plant_stage1\nCarrot Plant [FG]\nCarrot Plant_stage1\nPotato Plant [FG]\nPotato Plant_stage1\nStrawberry Bush\nStrawberry Bush_stage1\nStrawberry Bush_stage2\nSugar Cane Plant [FG,TP]\nSugar Cane Plant_stage1\nLettuce Plant [FG]\nLettuce Plant_stage1\nCoffee Plant [FG]\nCoffee Plant_stage1\nCauliflower Plant [FG]\nCauliflower Plant_stage1\nParsnip Plant [FG]\nParsnip Plant_stage1\nBlueberry Bush\nBlueberry Bush_stage1\nBlueberry Bush_stage2\nRed Cabbage Plant [FG]\nRed Cabbage Plant_stage1\nBeetroot Plant [FG]\nBeetroot Plant_stage1\nAutumn Aspen Leaves [TC]\nAutumn Fern\nIron Chest [R]\nCrate\nCarrot Block\nCarrot Seeds\nPotato Block\nPotato Seeds\nBeetroot Block\nBeetroot Seeds\nWhite Banner [H,R]\n_White Banner Flag [H,R]\nOrange Banner [H,R]\n_Orange Banner Flag [H,R]\nMagenta Banner [H,R]\n_Magenta Banner Flag [H,R]\nLight Blue Banner [H,R]\n_Light Blue Banner Flag [H,R]\nYellow Banner [H,R]\n_Yellow Banner Flag [H,R]\nLime Banner [H,R]\n_Lime Banner Flag [H,R]\nPink Banner [H,R]\n_Pink Banner Flag [H,R]\nGray Banner [H,R]\n_Gray Banner Flag [H,R]\nLight Gray Banner [H,R]\n_Light Gray Banner Flag [H,R]\nCyan Banner [H,R]\n_Cyan Banner Flag [H,R]\nPurple Banner [H,R]\n_Purple Banner Flag [H,R]\nBlue Banner [H,R]\n_Blue Banner Flag [H,R]\nBrown Banner [H,R]\n_Brown Banner Flag [H,R]\nGreen Banner [H,R]\n_Green Banner Flag [H,R]\nRed Banner [H,R]\n_Red Banner Flag [H,R]\nBlack Banner [H,R]\n_Black Banner Flag [H,R]\nDraugr Banner [H,R]\n_Draugr Banner Flag [H,R]\nSpirit Golem Spawner Block\nSpirit Wolf Spawner Block\nSpirit Bear Spawner Block\nSpirit Stag Spawner Block\nSpirit Gorilla Spawner Block\nFertilised Soil\n_Grant Wool Top Left [R]\n_Grant Wool Top Right [R]\nGrant Wool [R]\n_Grant Wool Bottom Right [R]\n_Stampede Top Left [R]\n_Stampede Top Right [R]\nStampede [R]\n_Stampede Bottom Right [R]\n_Unforgotten Pig Top Left [R]\n_Unforgotten Pig Top Right [R]\nUnforgotten Pig [R]\n_Unforgotten Pig Bottom Right [R]\n_Sunbathed Gallope Top Left [R]\n_Sunbathed Gallope Top Right [R]\nSunbathed Gallope [R]\n_Sunbathed Gallope Bottom Right [R]\n_Dreaming Canine Top Left [R]\n_Dreaming Canine Top Right [R]\nDreaming Canine [R]\n_Dreaming Canine Bottom Right [R]\n_A Doe Through The Green Top Left [R]\n_A Doe Through The Green Top Right [R]\nA Doe Through The Green [R]\n_A Doe Through The Green Bottom Right [R]\n_Whiskers Top Left [R]\n_Whiskers Top Right [R]\nWhiskers [R]\n_Whiskers Bottom Right [R]\nHollow Crate\nDraugr Warper Spawner Block\nRadar [R]\n_Radar Back [R]\n_Radar Dish [R]\nInactive Radar [R]\n_Inactive Radar Back [R]\n_Inactive Radar Dish [R]\nActive Radar [R]\n_Active Radar Back [R]\n_Active Radar Dish [R]\nLucky Block\nUltra Lucky Block\nGold Trophy [R]\nSmall Magenta Pod\n_Small Magenta Pod Mid\n_Small Magenta Pod Top\nSmall Light Gray Pod\n_Small Light Gray Pod Mid\n_Small Light Gray Pod Top\nSmall Red Pod\n_Small Red Pod Mid\n_Small Red Pod Top\nINTERNAL_MESH_Gold Trophy\nFrost Wraith Spawner Block\nDraugr Reaver Spawner Block\nSmall White Pod\n_Small White Pod Mid\n_Small White Pod Top\nSmall Orange Pod\n_Small Orange Pod Mid\n_Small Orange Pod Top\nSmall Light Blue Pod\n_Small Light Blue Pod Mid\n_Small Light Blue Pod Top\nSmall Yellow Pod\n_Small Yellow Pod Mid\n_Small Yellow Pod Top\nSmall Lime Pod\n_Small Lime Pod Mid\n_Small Lime Pod Top\nSmall Pink Pod\n_Small Pink Pod Mid\n_Small Pink Pod Top\nSmall Gray Pod\n_Small Gray Pod Mid\n_Small Gray Pod Top\nSmall Cyan Pod\n_Small Cyan Pod Mid\n_Small Cyan Pod Top\nSmall Purple Pod\n_Small Purple Pod Mid\n_Small Purple Pod Top\nSmall Blue Pod\n_Small Blue Pod Mid\n_Small Blue Pod Top\nSmall Brown Pod\n_Small Brown Pod Mid\n_Small Brown Pod Top\nSmall Green Pod\n_Small Green Pod Mid\n_Small Green Pod Top\nSmall Black Pod\n_Small Black Pod Mid\n_Small Black Pod Top\nSkull Banner [H,R]\n_Skull Banner Flag [H,R]\nRainbow Banner [H,R]\n_Rainbow Banner Flag [H,R]\nDuo Blocchino Statue\nBebek Bebek Bebek Statue\nBobino Musculino Statue\nBobzilla Statue\nBrra Brra Pachim Statue\nCapitano Explovissimo Statue\nCappuccino Ninjino Statue\nChimpanzano Bananano Statue\nIl Wizardini Del Porko Statue\nLucchia Blocchi Statue\nMonsieur Bedwar Statue\nTwirlina Cappucina Statue\nWeapon Lucky Block\nBoiling Pot\nChopping Board\nFrying Pan\nHob Boiling\nHob Frying\nKitchen Worktop\nSlicing Board\nWood Trophy [R]\nINTERNAL_MESH_Wood Trophy\nStone Trophy [R]\nINTERNAL_MESH_Stone Trophy\nIron Trophy [R]\nINTERNAL_MESH_Iron Trophy\nDiamond Trophy [R]\nINTERNAL_MESH_Diamond Trophy\nMoonstone Trophy [R]\nINTERNAL_MESH_Moonstone Trophy\nBlack Wave\nBlue Wave\nBrown Wave\nCyan Wave\nGreen Wave\nGrey Wave\nLight Blue Wave\nLight Grey Wave\nLime Wave\nMagenta Wave\nOrange Wave\nPink Wave\nPurple Wave\nRed Wave\nWhite Wave\nYellow Wave\nWhite Directional Arrow [R]\nOrange Directional Arrow [R]\nMagenta Directional Arrow [R]\nLight Blue Directional Arrow [R]\nYellow Directional Arrow [R]\nLime Directional Arrow [R]\nPink Directional Arrow [R]\nGrey Directional Arrow [R]\nLight Grey Directional Arrow [R]\nCyan Directional Arrow [R]\nPurple Directional Arrow [R]\nBlue Directional Arrow [R]\nBrown Directional Arrow [R]\nGreen Directional Arrow [R]\nRed Directional Arrow [R]\nBlack Directional Arrow [R]\nBin\nVending Machine [R]\n_Vending Machine Top [R]\nJob Application Statue\nJohn Beef Statue\n67 Statue\nColoured Wheel\nUFO\nTorch [H,R]\nYellow Torch [H,R]\nWhite Torch [H,R]\nRed Torch [H,R]\nPurple Torch [H,R]\nPink Torch [H,R]\nOrange Torch [H,R]\nMagenta Torch [H,R]\nLime Torch [H,R]\nLight Gray Torch [H,R]\nLight Blue Torch [H,R]\nGreen Torch [H,R]\nGray Torch [H,R]\nCyan Torch [H,R]\nBrown Torch [H,R]\nBlue Torch [H,R]\nBlack Torch [H,R]\nYellow Neon\nWhite Neon\nRed Neon\nPurple Neon\nPink Neon\nOrange Neon\nMagenta Neon\nLime Neon\nLight Gray Neon\nLight Blue Neon\nGreen Neon\nGray Neon\nCyan Neon\nBrown Neon\nBlue Neon\nBlack Neon\nLanding Pad\nWeak Jump Pad\nJump Pad\nStrong Jump Pad\nSuper Jump Pad\nInvisible Yellow Light\nInvisible White Light\nInvisible Red Light\nInvisible Purple Light\nInvisible Pink Light\nInvisible Orange Light\nInvisible Magenta Light\nInvisible Lime Light\nInvisible Light Gray Light\nInvisible Light Blue Light\nInvisible Green Light\nInvisible Gray Light\nInvisible Cyan Light\nInvisible Brown Light\nInvisible Blue Light\nInvisible Black Light\nInvisible Sky Light\nGun Lucky Block\nGhost Chest\nGhost Lucky Block\nGhost Mystery Block\nFootball\nPet Lucky Block\nGlowing Mushroom [H,R]\nCrystal [H,R]\nSlime Trail [R]\nOvergrown Grass Block\nOvergrown Pine Grass Block\nOvergrown Jungle Grass Block\nSmoke Block\nPipe\nAuto Miner [R]\n_Auto Miner Drill Front [R]\n_Auto Miner Drill Back [R]\n_Auto Miner Foot Front [R]\n_Auto Miner Body [R]\nAuto Crafter\nRocket Ship\n_Rocket Ship Southwest L2\n_Rocket Ship Southwest L3\n_Rocket Ship Southwest L4\n_Rocket Ship Southwest L5\n_Rocket Ship Southeast L1\n_Rocket Ship Southeast L2\n_Rocket Ship Southeast L3\n_Rocket Ship Southeast L4\n_Rocket Ship Southeast L5\n_Rocket Ship Northwest L1\n_Rocket Ship Northwest L2\n_Rocket Ship Northwest L3\n_Rocket Ship Northwest L4\n_Rocket Ship Northwest L5\n_Rocket Ship Northeast L1\n_Rocket Ship Northeast L2\n_Rocket Ship Northeast L3\n_Rocket Ship Northeast L4\n_Rocket Ship Northeast L5\nRocket Ship S2\nRocket Ship S3\nRocket Ship S4\nRocket Ship S5\nINTERNAL_MESH_Rocket Ship Full\nExtractor Pipe\nSplitter Pipe\nSolar Panel [R]\n_Solar Panel SE [R]\n_Solar Panel NW [R]\n_Solar Panel NE [R]\nWire\nFilter Pipe\nMerger Pipe\nAuto Harvester\nStalker Spawner Block\nLunite Ore\nBlock of Lunite\nLunite Auto Miner [R]\n_Lunite Auto Miner Drill Front [R]\n_Lunite Auto Miner Drill Back [R]\n_Lunite Auto Miner Foot Front [R]\n_Lunite Auto Miner Body [R]\nLunite Auto Crafter\nLunite Auto Harvester\nBowling Alley Floor\nCrone Spawner Block\nSlime Spawner Block\nIron Guardian Spawner Block\nGold Guardian Spawner Block\nDiamond Guardian Spawner Block\nMoonstone Guardian Spawner Block\nDry Grass Block\nOvergrown Dry Grass Block\nDead Bush\nDry Grass Slab [H,R]\nLantern [H,R]\nLily Pad [R]\nCamel Spawner Block\n_Hump Day Top Left [R]\n_Hump Day Top Right [R]\nHump Day [R]\n_Hump Day Bottom Right [R]\nRare Lucky Block\nSuper Lucky Block\nRare Weapon Lucky Block\nSuper Weapon Lucky Block\nBuilding Lucky Block\nRare Building Lucky Block\nSuper Building Lucky Block\nArmour Lucky Block\nRare Armour Lucky Block\nSuper Armour Lucky Block\nTools Lucky Block\nRare Tools Lucky Block\nSuper Tools Lucky Block\nFood Lucky Block\nRare Food Lucky Block\nSuper Food Lucky Block\nPotion Lucky Block\nRare Potion Lucky Block\nSuper Potion Lucky Block\nBlock Destroyer TNT\nMaple Stairs [H,R,SC]\nPine Stairs [H,R,SC]\nPlum Stairs [H,R,SC]\nCedar Stairs [H,R,SC]\nAspen Stairs [H,R,SC]\nJungle Stairs [H,R,SC]\nPalm Stairs [H,R,SC]\nPear Stairs [H,R,SC]\nCherry Stairs [H,R,SC]\nSpectral Stairs [H,R,SC]\nMango Stairs [H,R,SC]\nMessy Stone Stairs [H,R,SC]\nStone Stairs [H,R,SC]\nSmooth Stone Stairs [H,R,SC]\nEngraved Stone Stairs [H,R,SC]\nStone Bricks Stairs [H,R,SC]\nMossy Stone Stairs [H,R,SC]\nMossy Stone Bricks Stairs [H,R,SC]\nAndesite Stairs [H,R,SC]\nSmooth Andesite Stairs [H,R,SC]\nEngraved Andesite Stairs [H,R,SC]\nAndesite Bricks Stairs [H,R,SC]\nDiorite Stairs [H,R,SC]\nSmooth Diorite Stairs [H,R,SC]\nEngraved Diorite Stairs [H,R,SC]\nDiorite Bricks Stairs [H,R,SC]\nGranite Stairs [H,R,SC]\nSmooth Granite Stairs [H,R,SC]\nEngraved Granite Stairs [H,R,SC]\nGranite Bricks Stairs [H,R,SC]\nSandstone Stairs [H,R,SC]\nSmooth Sandstone Stairs [H,R,SC]\nEngraved Sandstone Stairs [H,R,SC]\nMarked Sandstone Stairs [H,R,SC]\nSandstone Bricks Stairs [H,R,SC]\nRed Sandstone Stairs [H,R,SC]\nSmooth Red Sandstone Stairs [H,R,SC]\nEngraved Red Sandstone Stairs [H,R,SC]\nMarked Red Sandstone Stairs [H,R,SC]\nRed Sandstone Bricks Stairs [H,R,SC]\nBricks Stairs [H,R,SC]\nIce Bricks Stairs [H,R,SC]\nYellow Concrete Stairs [H,R,SC]\nWhite Concrete Stairs [H,R,SC]\nRed Concrete Stairs [H,R,SC]\nPurple Concrete Stairs [H,R,SC]\nPink Concrete Stairs [H,R,SC]\nOrange Concrete Stairs [H,R,SC]\nMagenta Concrete Stairs [H,R,SC]\nLime Concrete Stairs [H,R,SC]\nLight Gray Concrete Stairs [H,R,SC]\nLight Blue Concrete Stairs [H,R,SC]\nGreen Concrete Stairs [H,R,SC]\nGray Concrete Stairs [H,R,SC]\nCyan Concrete Stairs [H,R,SC]\nBrown Concrete Stairs [H,R,SC]\nBlue Concrete Stairs [H,R,SC]\nBlack Concrete Stairs [H,R,SC]\nYellow Chalk Stairs [H,R,SC]\nWhite Chalk Stairs [H,R,SC]\nRed Chalk Stairs [H,R,SC]\nPurple Chalk Stairs [H,R,SC]\nPink Chalk Stairs [H,R,SC]\nOrange Chalk Stairs [H,R,SC]\nMagenta Chalk Stairs [H,R,SC]\nLime Chalk Stairs [H,R,SC]\nLight Gray Chalk Stairs [H,R,SC]\nLight Blue Chalk Stairs [H,R,SC]\nGreen Chalk Stairs [H,R,SC]\nGray Chalk Stairs [H,R,SC]\nCyan Chalk Stairs [H,R,SC]\nBrown Chalk Stairs [H,R,SC]\nBlue Chalk Stairs [H,R,SC]\nBlack Chalk Stairs [H,R,SC]\nYellow Chalk Bricks Stairs [H,R,SC]\nWhite Chalk Bricks Stairs [H,R,SC]\nRed Chalk Bricks Stairs [H,R,SC]\nPurple Chalk Bricks Stairs [H,R,SC]\nPink Chalk Bricks Stairs [H,R,SC]\nOrange Chalk Bricks Stairs [H,R,SC]\nMagenta Chalk Bricks Stairs [H,R,SC]\nLime Chalk Bricks Stairs [H,R,SC]\nLight Gray Chalk Bricks Stairs [H,R,SC]\nLight Blue Chalk Bricks Stairs [H,R,SC]\nGreen Chalk Bricks Stairs [H,R,SC]\nGray Chalk Bricks Stairs [H,R,SC]\nCyan Chalk Bricks Stairs [H,R,SC]\nBrown Chalk Bricks Stairs [H,R,SC]\nBlue Chalk Bricks Stairs [H,R,SC]\nBlack Chalk Bricks Stairs [H,R,SC]\nToxic Waste Barrel\nToxic Waste\nAncient Maple Log\nEvil Lucky Block\nINTERNAL_MESH_Small Twin Icicle\nINTERNAL_MESH_Medium Icicle\nINTERNAL_MESH_Large Icicle\nINTERNAL_MESH_Large Twin Icicle\nNoticeboard Standing [R]\nNoticeboard Standing Top [R]\nNoticeboard Standing Bottom [R]\nNoticeboard Standing Left [R]\nNoticeboard Standing Right [R]\nNoticeboard Standing Top Left [R]\nNoticeboard Standing Top Right [R]\nNoticeboard Standing Bottom Left [R]\nNoticeboard Standing Bottom Right [R]\nNoticeboard Standing Leg [R]\nNoticeboard Wall [R]\nNoticeboard Wall Top [R]\nNoticeboard Wall Bottom [R]\nNoticeboard Wall Left [R]\nNoticeboard Wall Right [R]\nNoticeboard Wall Top Left [R]\nNoticeboard Wall Top Right [R]\nNoticeboard Wall Bottom Left [R]\nNoticeboard Wall Bottom Right [R]\nTiki Terror Spawner Block\nMaple Fence\n_Maple Fence Top\nPine Fence\n_Pine Fence Top\nPlum Fence\n_Plum Fence Top\nCedar Fence\n_Cedar Fence Top\nAspen Fence\n_Aspen Fence Top\nJungle Fence\n_Jungle Fence Top\nPalm Fence\n_Palm Fence Top\nPear Fence\n_Pear Fence Top\nCherry Fence\n_Cherry Fence Top\nSpectral Fence\n_Spectral Fence Top\nMango Fence\n_Mango Fence Top\nNoticeboard [R]\nStanding Noticeboard [R]\nPure Coal Ore\nPure Iron Ore\nPure Gold Ore\nPure Diamond Ore\nPure Moonstone Ore\nMaple Fence Gate [O,R]\n_Maple Fence Gate Top [O,R]\nPine Fence Gate [O,R]\n_Pine Fence Gate Top [O,R]\nPlum Fence Gate [O,R]\n_Plum Fence Gate Top [O,R]\nCedar Fence Gate [O,R]\n_Cedar Fence Gate Top [O,R]\nAspen Fence Gate [O,R]\n_Aspen Fence Gate Top [O,R]\nJungle Fence Gate [O,R]\n_Jungle Fence Gate Top [O,R]\nPalm Fence Gate [O,R]\n_Palm Fence Gate Top [O,R]\nPear Fence Gate [O,R]\n_Pear Fence Gate Top [O,R]\nCherry Fence Gate [O,R]\n_Cherry Fence Gate Top [O,R]\nSpectral Fence Gate [O,R]\n_Spectral Fence Gate Top [O,R]\nMango Fence Gate [O,R]\n_Mango Fence Gate Top [O,R]\nIron Goofy Golem Spawner Block\nGold Goofy Golem Spawner Block\nDiamond Goofy Golem Spawner Block\nMoonstone Goofy Golem Spawner Block\nCannon [R]\n_Cannon Bottom Front [R]\n_Cannon Barrel Back [R]\n_Cannon Barrel Front [R]\n_Cannon Top Back [R]\n_Cannon Top Front [R]\nCrystal Block\nRope Block\nAsh\nCoal Deposit\nIron Deposit\nStone Deposit\nCopper Deposit\nGold Deposit\nHomestead Core\nDrop Pad\nCopper Ore\nBurner Drill [R]\nCrusher [R]\nSmelter [R]\nGenerator [R]\nPress [R]\nWire Mill [R]\nConveyor Belt [R]\nSplitter [R]\nVoltite Ore\nAlloy Kiln [R]\nElectric Drill [R]\nAssembler [R]\nSorting Gate [R]\nBelt Loader [R]\nStorage Silo\nCharge Vault\nMachine Bench\nParts Bench\nTool Bench\n_Homestead Core Mid\n_Homestead Core Top\nTree Cutter [R]\nVoltite Deposit\nVolt Engine [R]\nDeep Drill [R]\nShatter Mill [R]\nSky Tap [R]\nFast Belt [R]\nCharging Pad\nCrystal Vat [R]\nStarframe\nForge Hopper\nComet Ore\nComet Heart\n_Starframe Spire\nRecycler [R]\nBelt Lift\nBelt Drop\nCrop Harvester [R]\nBelt Tunnel [R]\nPure Copper Ore\nPure Voltite Ore\nDarkstone\nDarkstone Bricks\nCracked Darkstone Bricks\nMolten Darkstone Bricks\nEngraved Darkstone\nSmooth Darkstone\nINTERNAL_MESH_Floor Quarters\nScorpion Eggs Block\nINTERNAL_MESH_Boss Target\nINTERNAL_MESH_Rune Sigil\nINTERNAL_MESH_Eclipse Dial\nINTERNAL_MESH_Beam Arm\nINTERNAL_MESH_Beam Arm Mirrored\nINTERNAL_MESH_Mortar\nTrading Terminal [R]\nStone Generator\nWheat Helper\nCarrot Helper\nMelon Helper\nShowcase\nPine Item Pedestal\nPlum Item Pedestal\nCedar Item Pedestal\nAspen Item Pedestal\nJungle Item Pedestal\nPalm Item Pedestal\nPear Item Pedestal\nCherry Item Pedestal\nSpectral Item Pedestal\nMango Item Pedestal\nUranium Ore\nUranium Deposit\nSky Spring\nAtomic Bench\nPump [R]\nCondenser [R]\nCentrifuge [R]\nSynthesizer [R]\nMob Farm [R]\nFluid Tank [R]\nReactor Controller [R]\nReactor Frame [R]\nReactor Casing\nReactor Glass [R]\nReactor Port [R]\nFuel Rod [R]\nGraphite Block\nCoolant Channel [R]\nReactor Slag\nAtomic Bomb\nBattery Controller [R]\nBattery Casing\nBattery Cell [R]\nCollider [R]\n_Collider Focus [R]\n_Collider Output [R]\nLaser [R]\nWireless Terminal [R]\nDense Silo\nExpress Belt [R]\nFast Loader [R]\nUranium Glass\nGlow Lamp\n_Jetpack Back\n_Atomic Spire\nIsotope Comet Ore\nIsotope Comet Heart\nFluid Pipe\nCoolant Mixer [R]\nCoolant Pipe\nScaffolding\nNova Trophy [R]\nUranium Block\nPure Uranium Ore\nCopper Block\nVoltite Block\nNova Bomb\nINTERNAL_MESH_White Directional Arrow\nINTERNAL_MESH_Light Grey Directional Arrow\nINTERNAL_MESH_Light Blue Directional Arrow\nINTERNAL_MESH_Cyan Directional Arrow\nINTERNAL_MESH_Green Directional Arrow\nINTERNAL_MESH_Lime Directional Arrow\nINTERNAL_MESH_Yellow Directional Arrow\nINTERNAL_MESH_Orange Directional Arrow\nINTERNAL_MESH_Magenta Directional Arrow\nINTERNAL_MESH_Red Directional Arrow\nPlaced Water\nPlaced Lava\nRed Present\nGreen Present\nBlue Present\nYellow Present\nDash Road 12\nDash Lane Line 12\nDash Road 14\nDash Lane Line 14\nDash Road 16\nDash Lane Line 16\nDash Road 18\nDash Lane Line 18\nDash Road 20\nDash Lane Line 20\nDash Road 22\nDash Lane Line 22\nDash Road 24\nDash Lane Line 24\nDash Road 26\nDash Lane Line 26\nDash Road 28\nDash Lane Line 28\nDash Road 30\nDash Lane Line 30\nDash Centre Line 12\nDash Centre Line 14\nDash Centre Line 16\nDash Centre Line 18\nDash Centre Line 20\nDash Centre Line 22\nDash Centre Line 24\nDash Centre Line 26\nDash Centre Line 28\nDash Centre Line 30\nDash Road 32\nDash Lane Line 32\nDash Centre Line 32\nDash Road 34\nDash Lane Line 34\nDash Centre Line 34\nDash Road 36\nDash Lane Line 36\nDash Centre Line 36\nDash Road 38\nDash Lane Line 38\nDash Centre Line 38\nDash Road 40\nDash Lane Line 40\nDash Centre Line 40\nDash Road 42\nDash Lane Line 42\nDash Centre Line 42\nDash Road 44\nDash Lane Line 44\nDash Centre Line 44\nOne Way Glass [R]\nRiver Water\n'
+  7734: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => gI,
+      e: () => wI,
+      f: () => kI,
+      i: () => EI,
+      m: () => eI,
+      p: () => PI
+    });
+    var pI = iI(1829),
+      rI = iI(7736);
+    const mI = "skyblock_hub";
+
+    function EI() {
+      var II;
+      const JI = (0, pI.c)();
+      return JI.gameNameWithVariation !== mI || null === JI.websocketUrl ? null : `${JI.websocketUrl} ${null!==(II=JI.lobbyName)&&void 0!==II?II:""}`
+    }
+    const gI = new Map([
+        ["richest", "rich"],
+        ["skill_level_v2_foraging", "forag"],
+        ["skill_level_v2_combat", "combat"],
+        ["skill_level_v2_mining", "mining"],
+        ["skill_level_v2_farming", "farm"],
+        ["skill_level_v2_fishing", "fish"]
+      ]),
+      wI = "other",
+      MI = new Map;
+    let uI = null,
+      xI = new Map;
+
+    function kI() {
+      MI.clear(), uI = null
+    }
+
+    function eI(II, JI, iI, pI) {
+      var mI, kI;
+      const eI = EI();
+      if (null === eI) return;
+      eI !== uI && (MI.clear(), uI = eI);
+      const PI = (0, rI.k)(II, {}),
+        DI = "string" === typeof PI.opts ? PI.opts : null,
+        LI = "string" === typeof PI.top ? PI.top : null,
+        XI = JSON.stringify(null !== (mI = PI.around) && void 0 !== mI ? mI : null),
+        HI = function(II) {
+          var JI;
+          const iI = null === (JI = (0, rI.k)(II, null)) || void 0 === JI ? void 0 : JI.leaderboard;
+          return "string" === typeof iI ? iI : ""
+        }(DI),
+        qI = null !== (kI = gI.get(HI)) && void 0 !== kI ? kI : wI;
+      let hI = xI.get(qI);
+      void 0 === hI && (hI = {
+        rasters: 0,
+        first: 0,
+        same: 0,
+        top: 0,
+        around: 0,
+        opts: 0,
+        pixels: 0,
+        ms: 0
+      }, xI.set(qI, hI)), hI.rasters++, hI.pixels += JI * iI, hI.ms += pI;
+      const ZI = MI.get(HI);
+      void 0 === ZI ? hI.first++ : ZI.text === II ? hI.same++ : ZI.top !== LI ? hI.top++ : ZI.around !== XI ? hI.around++ : hI.opts++, MI.set(HI, {
+        text: II,
+        top: LI,
+        around: XI
+      })
+    }
+
+    function PI() {
+      const II = xI;
+      return xI = new Map, II
+    }
+  },
+  7736: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => DI,
+      e: () => PI,
+      h: () => kI,
+      k: () => uI,
+      o: () => xI
+    });
+    var pI = iI(4034),
+      rI = iI(468);
+    const mI = 1024,
+      EI = 1536,
+      gI = 2 * pI.n + 1,
+      wI = new Intl.NumberFormat("en", {
+        maximumSignificantDigits: 15
+      }),
+      MI = 1.5;
+
+    function uI(II, JI, iI) {
+      if ("string" !== typeof II) return JI;
+      try {
+        const iI = JSON.parse(II);
+        return iI && "object" === typeof iI ? iI : JI
+      } catch (pI) {
+        return void 0 !== iI && console.error(`Couldn't parse ${iI}`, pI), JI
+      }
+    }
+
+    function xI(II) {
+      return uI(II, null, "a leaderboard's rows")
+    }
+
+    function kI(II, JI) {
+      var iI, pI;
+      return null !== JI && void 0 !== JI ? JI : {
+        status: null !== (iI = II.status) && void 0 !== iI ? iI : "loading",
+        entries: null !== (pI = II.entries) && void 0 !== pI ? pI : []
+      }
+    }
+
+    function eI(II, JI) {
+      return "number" === typeof II && Number.isFinite(II) && II > 0 ? II : JI
+    }
+
+    function PI(II, JI) {
+      const iI = eI(II.size, 1);
+      let pI = eI(II.width, eI(2.5 * iI, 2.5)),
+        rI = eI(II.height, eI(3.75 * iI, 3.75));
+      Number.isFinite(mI * rI / pI) && Number.isFinite(EI * pI / rI) || (pI = 2.5, rI = 3.75);
+      const gI = rI / pI,
+        wI = Math.max(1, Math.min(mI, JI / gI));
+      return {
+        width: pI,
+        height: rI,
+        layoutWidth: Math.max(mI, EI / gI),
+        layoutHeight: Math.max(EI, mI * gI),
+        pixelWidth: Math.round(wI),
+        pixelHeight: Math.round(Math.max(1, Math.min(JI, wI * gI)))
+      }
+    }
+
+    function DI(II, JI, iI, EI, uI, xI) {
+      II.setTransform(1, 0, 0, 1, 0, 0), II.fillStyle = rI.D.defaultNameTagBackground, II.fillRect(0, 0, JI, iI), II.scale(JI / EI.layoutWidth, iI / EI.layoutHeight), II.translate((EI.layoutWidth - mI) / 2, 0),
+        function(II, JI, iI, mI) {
+          var EI, uI, xI, kI;
+          const {
+            top: eI,
+            around: PI,
+            showPlayerText: DI,
+            localPlayerDbId: HI
+          } = iI, {
+            whiteUiText: qI,
+            grayUiText: hI,
+            yellowUiText: ZI
+          } = rI.D;
+          II.textBaseline = "middle";
+          const KI = function(JI, iI, pI, rI, mI, EI) {
+              let gI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              II.font = `bold ${rI}px 'Jetbrains Mono', monospace`, II.fillStyle = mI, II.textAlign = gI;
+              let wI = JI.replace(/[\r\n\t]/g, " ");
+              if (II.measureText(wI).width > EI) {
+                for (; wI.length > 0 && II.measureText(`${wI}\u2026`).width > EI;) wI = wI.slice(0, -1);
+                wI += "\u2026"
+              }
+              II.fillText(wI, iI, pI)
+            },
+            yI = JI => {
+              II.fillStyle = qI, II.globalAlpha = .15, II.fillRect(24, JI, 976, 2), II.globalAlpha = 1
+            },
+            cI = null === HI ? null : (0, rI.zc)(HI),
+            nI = II => null !== cI && II.playerHash === cI,
+            CI = LI(eI.entries, pI.o),
+            FI = "ready" === eI.status && CI.length > 0,
+            NI = null === PI ? [] : LI(PI.entries, gI),
+            AI = CI.some(nI),
+            VI = null === PI ? null : function(II) {
+              const JI = II;
+              if (!JI || !Number.isFinite(JI.rank) || !Number.isFinite(JI.tied) || !Number.isFinite(JI.total)) return null;
+              return JI
+            }(PI.standing),
+            bI = NI.find(nI),
+            WI = CI.find(nI),
+            GI = null === VI || void 0 === bI ? null : {
+              value: bI.value,
+              rank: VI.rank
+            },
+            jI = XI(CI, void 0 === WI || WI.value === (null === GI || void 0 === GI ? void 0 : GI.value) ? GI : null),
+            oI = XI(NI, GI),
+            fI = (II, JI) => {
+              const iI = II.findIndex(nI);
+              return iI >= 0 ? JI[iI] : null
+            },
+            sI = null !== (EI = null !== (uI = null === VI || void 0 === VI ? void 0 : VI.rank) && void 0 !== uI ? uI : fI(NI, oI)) && void 0 !== EI ? EI : fI(CI, jI);
+          II.font = "bold 34px 'Jetbrains Mono', monospace";
+          const tI = [...FI ? jI : [], ...AI ? [] : oI],
+            SI = Math.min(280, Math.max(0, ...tI.map((JI => II.measureText(wI.format(JI)).width)))),
+            TI = SI <= 80,
+            dI = TI ? 80 : 32 + SI,
+            aI = TI ? 148 : dI + 28,
+            OI = 660 - aI;
+          KI(`TOP ${pI.o}  /  ALL TIME`, 24, 52, 28, hI, 976), KI(DI ? String(null !== (xI = JI.title) && void 0 !== xI ? xI : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, qI, 976), KI("RANK", 32, 174, 28, hI, aI - 40), KI("PLAYER", aI, 174, 28, hI, OI), KI(DI ? String(null !== (kI = JI.scoreLabel) && void 0 !== kI ? kI : "Score").slice(0, 24) : "Score", 992, 174, 28, hI, 304, "right"), yI(202);
+          const YI = (mI - 232) / (pI.o + MI + gI),
+            RI = 208 + pI.o * YI,
+            QI = RI + MI * YI,
+            UI = (JI, iI, pI, rI) => {
+              const mI = nI(JI);
+              II.fillStyle = mI ? ZI : qI, II.globalAlpha = mI ? .15 : rI ? .035 : 0, II.fillRect(24, pI - YI / 2 + 1, 976, YI - 2), II.globalAlpha = 1;
+              const EI = mI ? ZI : qI;
+              KI(wI.format(iI), dI, pI, 34, EI, TI ? 80 : SI, TI ? "center" : "right"), KI(DI ? String(JI.name).slice(0, 64) : "Player", aI, pI, 34, EI, OI);
+              const gI = wI.format(JI.value);
+              KI(II.measureText(gI).width > 304 ? JI.value.toExponential(6) : gI, 992, pI, 34, EI, 304, "right")
+            };
+          if (FI)
+            for (const [pI, rI] of CI.entries()) UI(rI, jI[pI], 208 + (pI + .5) * YI, pI % 2 === 0);
+          else {
+            const II = "error" === eI.status,
+              JI = II ? "Couldn't load leaderboard" : "ready" === eI.status ? "No scores yet" : "Loading leaderboard\u2026",
+              iI = II ? "Trying again shortly" : "ready" === eI.status ? "Be the first on the board!" : "Fetching the top players",
+              pI = (208 + RI) / 2;
+            KI(JI, 512, pI - 28, 40, II ? rI.D.redUiText : qI, 960, "center"), KI(iI, 512, pI + 27, 30, hI, 960, "center")
+          }
+          const lI = RI + MI * YI / 2;
+          if (null === sI) yI(lI);
+          else {
+            const JI = null === VI ? 0 : VI.tied - 1,
+              iI = `YOUR RANK #${wI.format(sI)}${null===VI?"":` of ${wI.format(VI.total)}`}`;
+            II.font = "bold 36px 'Jetbrains Mono', monospace";
+            const pI = Math.max(20, Math.min(36, Math.floor(34560 / II.measureText(iI).width)));
+            KI(iI, 512, lI - (JI > 0 ? 15 : 0), pI, ZI, 960, "center"), JI > 0 && KI(`Tied with ${wI.format(JI)} other${1===JI?"":"s"}`, 512, lI + 24, 24, hI, 960, "center")
+          }
+          if (null === PI) return;
+          const vI = QI + gI * YI / 2;
+          if (AI) KI(`You're in the top ${pI.o}!`, 512, vI, 40, ZI, 960, "center");
+          else if (0 === NI.length) KI("You're not on this board yet", 512, vI, 34, hI, 960, "center");
+          else
+            for (const [pI, rI] of NI.entries()) UI(rI, oI[pI], QI + (pI + .5) * YI, pI % 2 === 0)
+        }(II, uI, xI, EI.layoutHeight)
+    }
+
+    function LI(II, JI) {
+      return Array.isArray(II) ? II.slice(0, JI).filter((II => II && Number.isFinite(II.rank) && Number.isFinite(II.value))) : []
+    }
+
+    function XI(II, JI) {
+      const iI = [];
+      let pI = !1;
+      return II.forEach(((rI, mI) => {
+        if (null !== JI && rI.value === JI.value) return void iI.push(JI.rank);
+        const EI = mI > 0 && rI.value === II[mI - 1].value;
+        EI || (pI = 0 === mI && 1 !== rI.rank), iI.push(EI && !pI ? iI[mI - 1] : rI.rank)
+      })), iI
+    }
+  },
+  41634: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => pI
+    });
+    const pI = {
+      Nametag: 1,
+      MultilineText: 2,
+      Board: 3,
+      Leaderboard: 4
+    }
+  },
+  41638: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => lI,
+      e: () => sI,
+      f: () => TI
+    });
+    var pI = iI(41729),
+      rI = iI(7734),
+      mI = iI(1746),
+      EI = iI(41645);
+    const gI = 32;
+
+    function wI(II) {
+      return Array.from(II).length
+    }
+
+    function MI(II) {
+      const JI = [""];
+      let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        pI = "";
+      const rI = () => {
+        JI.push(""), iI = 0, pI = ""
+      };
+      for (const mI of II.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(mI)) rI();
+        else if (/^\s+$/.test(mI)) pI += mI;
+      else if (mI.length > 0) {
+        const II = Array.from(mI);
+        iI > 0 && iI + pI.length + II.length > gI && rI(), JI[JI.length - 1] += pI, iI += pI.length, pI = "";
+        for (const pI of II) iI >= gI && rI(), JI[JI.length - 1] += pI, iI++
+      }
+      return JI[JI.length - 1] += pI, JI
+    }
+    var uI = iI(41649);
+
+    function xI(II, JI, iI) {
+      const pI = "object" === typeof II && null !== II ? II : {},
+        rI = function(II, JI, iI) {
+          if (!Array.isArray(II) || 0 === II.length) return [];
+          const pI = [{
+            width: 0,
+            height: 0,
+            y: 0,
+            items: []
+          }];
+          for (const mI of (0, uI.e)(II, uI.b.DEFAULT_FONT_SIZE, iI)) {
+            if ("text" !== mI.kind) {
+              pI[pI.length - 1].items.push({
+                content: mI,
+                chars: 1,
+                size: {
+                  x: 0,
+                  width: 0
+                }
+              });
+              continue
+            }
+            if (0 === mI.text.length) continue;
+            const II = pI[pI.length - 1].items.reduce(((II, JI) => II + ("text" === JI.content.kind ? wI(JI.content.text) : JI.chars)), 0);
+            MI(mI.text, II).forEach(((II, JI) => {
+              JI > 0 && pI.push({
+                width: 0,
+                height: 0,
+                y: 0,
+                items: []
+              }), II.length > 0 && pI[pI.length - 1].items.push({
+                content: {
+                  ...mI,
+                  text: II
+                },
+                chars: II.length,
+                size: {
+                  x: 0,
+                  width: 0
+                }
+              })
+            }))
+          }
+          let rI = uI.b.VERTICAL_PADDING / 2;
+          for (const mI of pI) {
+            if (0 === mI.items.length) continue;
+            const {
+              width: II,
+              height: pI,
+              sizes: EI
+            } = (0, uI.d)(mI.items.map((II => II.content)), JI, iI);
+            mI.items.forEach(((II, JI) => {
+              II.size = EI[JI]
+            })), mI.width = II, mI.height = pI, mI.y = rI, rI += pI + uI.b.LINE_SPACING
+          }
+          return pI
+        }(pI.content, JI, iI);
+      let mI = 0,
+        EI = uI.b.VERTICAL_PADDING,
+        gI = 0;
+      for (const wI of rI) {
+        mI = Math.max(mI, wI.width + 2 * uI.b.HORIZONTAL_PADDING), EI += wI.height + uI.b.LINE_SPACING;
+        for (const II of wI.items) gI += II.chars
+      }
+      const xI = "string" === typeof pI.backgroundColor ? pI.backgroundColor : "#22283b";
+      return {
+        width: mI,
+        height: EI,
+        chars: gI,
+        draw: (II, JI) => {
+          const pI = [];
+          if (II.fillStyle = xI, II.fillRect(0, 0, mI, EI), null === JI)
+            for (const mI of rI) mI.items.length > 0 && (0, uI.l)(mI.items.map((II => II.content)), 0, mI.y, mI.height, II, iI, pI);
+          else {
+            let mI = 0;
+            for (const EI of rI)
+              for (const rI of EI.items) {
+                if (mI >= JI) break;
+                const gI = "text" === rI.content.kind ? {
+                  ...rI.content,
+                  text: rI.content.text.substring(0, JI - mI)
+                } : rI.content;
+                (0, uI.h)(gI, rI.size.x, EI.y, EI.height, II, iI, pI, rI.size.width), mI += rI.chars
+              }
+          }(0, uI.g)(pI, II)
+        }
+      }
+    }
+    var kI = iI(41664),
+      eI = iI(441);
+
+    function PI(II) {
+      const JI = /(\d*\.?\d+)px/.exec(II);
+      return JI ? Number(JI[1]) : null
+    }
+
+    function DI(II) {
+      return II.split(/[\s,]+/).pop()
+    }
+    let LI = !1;
+    const XI = {
+        debug: !1,
+        align: "center",
+        vAlign: "middle",
+        fontSize: 14,
+        fontWeight: "",
+        fontStyle: "",
+        fontVariant: "",
+        font: "Arial",
+        lineHeight: null,
+        justify: !1,
+        drawText: function(II, JI, pI, rI, mI, EI) {
+          if (mI <= 0 || EI <= 0 || this.fontSize <= 0) return {
+            height: 0
+          };
+          const {
+            fontStyle: gI,
+            fontVariant: wI,
+            fontWeight: MI,
+            fontSize: uI,
+            font: xI
+          } = this, kI = [gI, wI, MI, `${uI}px`, xI].filter(Boolean).join(" "), eI = [
+            [MI, `${uI}px`, DI(xI)].filter(Boolean).join(" "), `${uI}px sans-serif`
+          ], XI = II.font, HI = function(II, JI, iI) {
+            for (const pI of JI) {
+              II.font = pI;
+              const JI = PI(II.font),
+                rI = DI(pI);
+              if (null !== JI && Math.abs(JI - iI) <= .5 && II.font.toLowerCase().includes(rI.toLowerCase())) return pI
+            }
+            return null
+          }(II, [kI, ...eI], uI);
+          HI !== kI && function(II, JI, pI) {
+            LI || (LI = !0, Promise.resolve().then((() => iI(1696))).then((iI => {
+              let {
+                Aq: rI
+              } = iI;
+              rI(new Error("A canvas didn't take canvasTxt's font"), {
+                font: II,
+                Px: JI,
+                drawnWith: null !== pI && void 0 !== pI ? pI : "the kept font, scaled"
+              })
+            })).catch((() => {})))
+          }(kI, XI, HI);
+          const qI = PI(II.font);
+          if (null === HI && null !== qI && qI > 0) {
+            const iI = uI / qI;
+            II.save();
+            try {
+              return II.scale(iI, iI), {
+                height: this.drawLines(II, JI, pI / iI, rI / iI, mI / iI, EI / iI, qI).height * iI
+              }
+            } finally {
+              II.restore()
+            }
+          }
+          return this.drawLines(II, JI, pI, rI, mI, EI, uI)
+        },
+        drawLines: function(II, JI, iI, pI, rI, mI, EI) {
+          const gI = iI + rI,
+            wI = pI + mI;
+          let MI, uI = pI + mI / 2 + EI / 2;
+          "right" === this.align ? (MI = gI, II.textAlign = "right") : "left" === this.align ? (MI = iI, II.textAlign = "left") : (MI = iI + rI / 2, II.textAlign = "center");
+          for (const eI of JI) {
+            II.measureText(eI).width >= rI && (JI = JI.replace(eI, ""))
+          }
+          JI = (0, eI.C)(JI);
+          const xI = [],
+            kI = JI.split("\n"),
+            PI = this.justify ? II.measureText("\u200a").width : 0;
+          kI.forEach((JI => {
+            let iI = II.measureText(JI).width;
+            if (iI <= rI) xI.push(JI);
+            else {
+              let pI = JI;
+              const mI = rI;
+              let EI, gI, wI;
+              for (iI = II.measureText(pI).width; iI > mI;) {
+                for (EI = 0, gI = 0, wI = ""; gI < mI;) EI++, wI = pI.substr(0, EI), gI = II.measureText(wI).width;
+                EI--, wI = wI.substr(0, EI);
+                const JI = EI;
+                if (" " !== pI.substr(EI, 1)) {
+                  for (;
+                    " " !== pI.substr(EI, 1) && 0 !== EI;) EI--;
+                  0 === EI && (EI = JI), wI = pI.substr(0, EI)
+                }
+                wI = this.justify ? this.justifyLine(II, wI, PI, "\u200a", rI) : wI, pI = pI.substr(EI), iI = II.measureText(pI).width, xI.push(wI)
+              }
+              iI > 0 && xI.push(pI)
+            }
+          }));
+          const DI = this.lineHeight ? this.lineHeight : this.getTextHeight(II, JI),
+            LI = DI * (xI.length - 1),
+            XI = LI / 2;
+          let HI = pI;
+          "top" === this.vAlign ? uI = pI + EI : "bottom" === this.vAlign ? (uI = wI - LI, HI = wI) : (HI = pI + mI / 2, uI -= XI), xI.forEach((JI => {
+            JI = JI.trim(), II.fillText(JI, MI, uI), uI += DI
+          })), this.debug && (II.lineWidth = 3, II.strokeStyle = "#00909e", II.strokeRect(iI, pI, rI, mI), II.lineWidth = 2, II.strokeStyle = "#f6d743", II.beginPath(), II.moveTo(MI, pI), II.lineTo(MI, wI), II.stroke(), II.strokeStyle = "#ff6363", II.beginPath(), II.moveTo(iI, HI), II.lineTo(gI, HI), II.stroke());
+          return {
+            height: LI + DI
+          }
+        },
+        getTextHeight: function(II, JI) {
+          const iI = II.textBaseline;
+          II.textBaseline = "bottom";
+          const {
+            actualBoundingBoxAscent: pI
+          } = II.measureText(JI);
+          return II.textBaseline = iI, pI
+        },
+        justifyLine: function(II, JI, iI, pI, rI) {
+          const mI = JI.trim(),
+            EI = II.measureText(mI).width,
+            gI = mI.split(/\s+/).length - 1,
+            wI = Math.floor((rI - EI) / iI);
+          if (gI <= 0 || wI <= 0) return mI;
+          const MI = Math.floor(wI / gI);
+          let uI = wI - gI * MI,
+            xI = [];
+          for (let kI = 0; kI < MI; kI++) xI.push(pI);
+          xI = xI.join("");
+          return mI.replace(/\s+/g, (II => {
+            const JI = uI > 0 ? xI + pI : xI;
+            return uI--, II + JI
+          }))
+        }
+      },
+      HI = 256,
+      qI = 1024,
+      hI = {
+        width: 1,
+        height: 7 / 8
+      };
+    var ZI = iI(7736);
+    const KI = {
+      leaderboard: ""
+    };
+    var yI = iI(41732),
+      cI = iI(41634);
+    const nI = 2048,
+      CI = 256,
+      FI = 10,
+      NI = 4,
+      AI = 65536,
+      VI = new TextDecoder;
+    let bI = yI.s,
+      WI = -1;
+    const GI = new Map,
+      jI = new Map;
+    let oI = 0;
+    const fI = new TextEncoder;
+
+    function sI(II, JI) {
+      const iI = fI.encode(JSON.stringify(JI)),
+        pI = new Uint8Array(iI.length + 1);
+      return pI[0] = II, pI.set(iI, 1), pI
+    }
+    const tI = {
+        name: "Ag",
+        info: null,
+        colour: "default",
+        ranks: [],
+        effects: [],
+        health: .5,
+        Ru: null,
+        hideNameSeed: null
+      },
+      SI = [sI(cI.d.Nametag, tI), sI(cI.d.Nametag, {
+        ...tI,
+        info: {
+          content: [{
+            str: "Ag"
+          }],
+          subtitle: ["Ag"]
+        }
+      }), sI(cI.d.MultilineText, {
+        box: {
+          content: ["Ag"]
+        },
+        shown: null
+      }), ...pI.b.map(((II, JI) => sI(cI.d.Board, {
+        shared: {
+          text: "Ag",
+          textSize: JI
+        },
+        w: 0,
+        h: 0
+      })))];
+
+    function TI(II) {
+      yI.l.load().then((() => {
+        if (II()) return;
+        const JI = "undefined" === typeof document ? (0, EI.g)(1, 1, {
+          willReadFrequently: !0
+        }) : document.createElement("canvas").getContext("2d", {
+          willReadFrequently: !0
+        });
+        var iI;
+        JI && (iI = JI.canvas, SI.map((II => lI(II, iI))))
+      }))
+    }
+    let dI = yI.x;
+
+    function aI() {
+      GI.clear(), jI.clear()
+    }
+
+    function OI(II, JI) {
+      const iI = II.get(JI);
+      return void 0 !== iI && (II.delete(JI), II.set(JI, iI)), iI
+    }
+
+    function YI(II, JI, iI) {
+      II.set(JI, iI), II.size > CI && II.delete(II.keys().next().value)
+    }
+
+    function RI(II, JI, iI) {
+      if (II === cI.d.Nametag) {
+        let II = OI(GI, JI);
+        return void 0 === II && (II = (0, kI.b)(JSON.parse(JI), iI, bI), YI(GI, JI, II)), II
+      }
+      if (II === cI.d.MultilineText) {
+        var rI;
+        const II = JSON.parse(JI),
+          pI = JSON.stringify(null !== (rI = II.box) && void 0 !== rI ? rI : null),
+          mI = "number" === typeof II.shown ? II.shown : null;
+        let EI = OI(jI, pI);
+        void 0 === EI && (EI = xI(II.box, iI, bI), YI(jI, pI, EI));
+        const gI = null === mI ? null : Math.min(Math.max(0, Math.floor(mI)), EI.chars),
+          wI = EI;
+        return {
+          width: wI.width,
+          height: wI.height,
+          draw: II => {
+            wI.draw(II, gI)
+          }
+        }
+      }
+      if (II === cI.d.Board) return function(II, JI) {
+        var iI;
+        if (!JI.canSeePlayerWrittenText) return null;
+        const {
+          shared: rI,
+          w: mI = 0,
+          h: EI = 0
+        } = II, gI = !mI;
+        let wI;
+        if (gI) {
+          var MI, uI;
+          wI = null !== (MI = null === rI || void 0 === rI || null === (uI = rI.text) || void 0 === uI ? void 0 : uI.toString()) && void 0 !== MI ? MI : ""
+        } else {
+          if ("string" !== typeof(null === rI || void 0 === rI ? void 0 : rI.text)) return null;
+          wI = rI.text
+        }
+        if ("" === wI.trim()) return null;
+        const xI = null !== (iI = null === rI || void 0 === rI ? void 0 : rI.textSize) && void 0 !== iI ? iI : 0,
+          kI = pI.b[xI].ingameFontSize;
+        let eI = hI,
+          PI = HI;
+        gI || (wI = (0, pI.l)(wI, xI, mI, EI), eI = (0, pI.r)(mI, EI), PI = Math.min(HI, qI / Math.max(eI.width, eI.height)));
+        const DI = Math.round(PI * eI.width),
+          LI = Math.round(PI * eI.height),
+          ZI = PI / HI;
+        return {
+          width: DI,
+          height: LI,
+          draw: II => {
+            XI.fontSize = kI * ZI, XI.fontWeight = "bold", XI.font = "'Jetbrains Mono', monospace", XI.drawText(II, wI, 0, (-10 - 7 * xI) * ZI, DI, LI)
+          }
+        }
+      }(JSON.parse(JI), bI);
+      if (II === cI.d.Leaderboard) return function(II, JI, iI) {
+        var pI;
+        const rI = (0, ZI.k)(II.opts, KI),
+          mI = (0, ZI.e)(rI, iI),
+          EI = {
+            top: (0, ZI.h)(rI, (0, ZI.o)(II.top)),
+            around: null !== (pI = II.around) && void 0 !== pI ? pI : null,
+            showPlayerText: JI.canSeePlayerWrittenText,
+            localPlayerDbId: JI.localPlayerDbId
+          };
+        return {
+          width: mI.pixelWidth,
+          height: mI.pixelHeight,
+          draw: II => {
+            const {
+              a: JI,
+              d: iI
+            } = II.getTransform();
+            (0, ZI.b)(II, Math.round(mI.pixelWidth * JI), Math.round(mI.pixelHeight * iI), mI, rI, EI)
+          }
+        }
+      }(JSON.parse(JI), bI, nI);
+      throw new Error(`unknown text plane kind ${II}`)
+    }
+
+    function QI(II, JI) {
+      oI < FI && (oI++, console.warn(`[bloxd-wasm-client] ${II}`, JI))
+    }
+    const UI = 2 ** Math.floor(Math.log2(nI));
+
+    function lI(II, JI) {
+      let iI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        pI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      try {
+        if (II.length < 2) return [0, 0];
+        const wI = (0, EI.d)(JI);
+        if (!wI) return [0, 0];
+        const MI = dI();
+        MI !== WI && (WI = MI, aI());
+        const [uI] = II, xI = VI.decode(II.subarray(1));
+        uI !== cI.d.Board && uI !== cI.d.Leaderboard || (bI.boardDrawn(xI, uI === cI.d.Leaderboard), bI.canSeePlayerWrittenText && bI.glyphsShown(xI));
+        const kI = uI === cI.d.Leaderboard && (0, mI.r)("boards") ? performance.now() : null;
+        let eI;
+        wI.save();
+        try {
+          eI = RI(uI, xI, wI)
+        } finally {
+          wI.restore()
+        }
+        if (null === eI || !(eI.width > 0 && eI.height > 0)) return [0, 0];
+        const PI = Math.min(1, nI / eI.width, nI / eI.height),
+          DI = II => pI ? function(II) {
+            const JI = 2 ** Math.ceil(Math.log2(II));
+            return Math.min(UI, JI - II > II - JI / 2 ? JI / 2 : JI)
+          }(II) : Math.min(nI, Math.ceil(II * PI)),
+          [LI, XI] = [DI(eI.width), DI(eI.height)];
+        ! function(II, JI, iI, pI, rI) {
+          const mI = Math.max(II.width, iI),
+            EI = Math.max(II.height, pI),
+            gI = rI || mI * EI > Math.max(NI * iI * pI, AI),
+            [wI, MI] = gI ? [iI, pI] : [mI, EI];
+          wI === II.width && MI === II.height ? JI.clearRect(0, 0, wI, MI) : (II.width = wI, II.height = MI)
+        }(JI, wI, LI, XI, iI), wI.save();
+        try {
+          const [II, JI] = pI ? [LI / eI.width, XI / eI.height] : [PI, PI];
+          1 === II && 1 === JI || wI.scale(II, JI), eI.draw(wI)
+        } finally {
+          wI.restore()
+        }
+        if (null !== kI) try {
+          (0, rI.m)(xI, LI, XI, performance.now() - kI)
+        } catch (gI) {
+          QI("could not count a leaderboard raster", gI)
+        }
+        return [LI, XI]
+      } catch (gI) {
+        QI("could not raster a text plane", gI);
+        try {
+          JI.width = 1
+        } catch {}
+        return [0, 0]
+      }
+    }
+  },
+  41729: (II, JI, iI) => {
+    iI.d(JI, {
+      B: () => ZI,
+      b: () => rI,
+      c: () => PI,
+      e: () => EI,
+      h: () => DI,
+      j: () => hI,
+      l: () => kI,
+      o: () => KI,
+      q: () => mI,
+      r: () => uI,
+      t: () => xI,
+      w: () => qI,
+      y: () => XI,
+      z: () => HI
+    });
+    var pI = iI(2632);
+    const rI = [{
+      numLines: 7,
+      charsPerLine: 16,
+      uiFontSize: 3.3,
+      ingameFontSize: 25
+    }, {
+      numLines: 5,
+      charsPerLine: 11,
+      uiFontSize: 4.6,
+      ingameFontSize: 36
+    }, {
+      numLines: 3,
+      charsPerLine: 7,
+      uiFontSize: 7.5,
+      ingameFontSize: 58
+    }];
+
+    function mI(II) {
+      return (0, pI.o)(II.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    }
+
+    function EI(II, JI) {
+      const {
+        numLines: iI,
+        charsPerLine: pI
+      } = rI[JI];
+      return yI(II, iI, pI, !1)
+    }
+    const gI = 7 / 8,
+      wI = .25,
+      MI = 8;
+
+    function uI(II, JI) {
+      return {
+        width: Math.min(II, MI) - 2 * wI,
+        height: Math.min(JI, MI) - 2 * wI
+      }
+    }
+
+    function xI(II, JI, iI) {
+      const pI = uI(II, JI),
+        {
+          numLines: mI,
+          charsPerLine: EI
+        } = rI[iI];
+      return {
+        numLines: Math.max(1, Math.floor(mI / gI * pI.height)),
+        charsPerLine: Math.max(1, Math.floor(EI * pI.width))
+      }
+    }
+
+    function kI(II, JI, iI, pI) {
+      const {
+        numLines: rI,
+        charsPerLine: mI
+      } = xI(iI, pI, JI);
+      return yI(II, rI, mI, !1)
+    }
+    const eI = Math.max(...rI.map(((II, JI) => {
+        const {
+          numLines: iI,
+          charsPerLine: pI
+        } = xI(MI, MI, JI);
+        return iI * (3 * pI + 1)
+      }))),
+      PI = (Math.max(17e3, eI + 1e3), 32e3);
+
+    function DI(II) {
+      return II.slice(0, PI)
+    }
+    const LI = 512e3,
+      XI = 64,
+      HI = LI;
+
+    function qI(II) {
+      const JI = Math.max(0, HI - II);
+      return Math.min(LI, JI)
+    }
+
+    function hI(II, JI) {
+      return II.slice(0, qI(JI))
+    }
+    const ZI = {
+      book: {
+        numLines: 13,
+        charsPerLine: 19,
+        uiFontSize: 1.95
+      },
+      gE: {
+        numLines: 1,
+        charsPerLine: 19,
+        uiFontSize: 1.95
+      },
+      nameTag: {
+        numLines: 1,
+        charsPerLine: 13,
+        uiFontSize: 4.6
+      }
+    };
+
+    function KI(II, JI) {
+      const {
+        numLines: iI,
+        charsPerLine: pI
+      } = ZI[JI];
+      return yI(II, iI, pI, !1)
+    }
+
+    function yI(II, JI, iI, pI, rI) {
+      (rI || pI) && (II = II.slice(0, null !== rI && void 0 !== rI ? rI : JI * iI));
+      const mI = II.split("\n");
+      if (mI.length > JI && mI.splice(JI, mI.length - JI), !pI)
+        for (let EI = 0; EI < mI.length; EI++) {
+          const II = mI[EI];
+          II.length > iI && (mI[EI] = II.substring(0, iI), mI.length < JI && mI.splice(EI + 1, 0, II.substring(iI)))
+        }
+      return mI.join("\n")
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

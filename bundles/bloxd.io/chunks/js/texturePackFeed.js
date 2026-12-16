@@ -1,30 +1,30 @@
-export const id = 79;
-export const ids = [79];
+export const id = 81;
+export const ids = [81];
 export const modules = {
-  56516: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      startPageTexturePackFeed: () => xD
+  57207: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      startPageTexturePackFeed: () => EI
     });
-    var kD = FD(1455),
-      sD = FD(27),
-      UD = FD(56506);
+    var pI = iI(1574),
+      rI = iI(32),
+      mI = iI(57193);
 
-    function xD(DD, JD) {
-      const FD = new UD.d({
-        store: sD.d,
-        warn: DD,
-        oneShot: JD,
-        fetchLatest: async DD => {
-          const JD = await fetch(`${kD.clientSideServerUrls.texturePackUrl}/${DD}.json`, {
+    function EI(II, JI) {
+      const iI = new mI.b({
+        store: rI.d,
+        warn: II,
+        oneShot: JI,
+        fetchLatest: async II => {
+          const JI = await fetch(`${pI.clientSideServerUrls.texturePackUrl}/${II}.json`, {
             cache: "reload"
           });
-          if (!JD.ok) throw new Error(`fetching texture pack ${DD} answered HTTP ${JD.status}`);
-          return await JD.json()
+          if (!JI.ok) throw new Error(`fetching texture pack ${II} answered HTTP ${JI.status}`);
+          return await JI.json()
         }
       });
-      return (0, UD.e)(FD), FD
+      return (0, mI.c)(iI), iI
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

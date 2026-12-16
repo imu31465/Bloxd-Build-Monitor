@@ -1,400 +1,788 @@
 export const id = 300;
-export const ids = [300];
+export const ids = [298, 300];
 export const modules = {
-  39102: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => iD,
-      h: () => TD,
-      i: () => bD
+  45082: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => DI,
+      h: () => eI
     });
-    var kD = FD(39107);
-    const sD = {
-        fileBytes: 4194304,
-        vertices: 65535,
-        indices: 196608,
-        accessorElements: 196608,
-        primitives: 64,
-        nodes: 128,
-        meshes: 64,
-        materials: 8,
-        images: 8,
-        imageSide: 1024
-      },
-      UD = {
-        items: 1024,
-        perFile: 1024,
-        surfaces: 256,
-        few: 64,
-        bounds: 16,
-        attributeMembers: 32
-      },
-      xD = 1048576,
-      dD = "is not a binary glTF 2.0 file",
-      uD = "loads data from outside the file",
-      pD = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      zD = {
-        POSITION: "VEC3",
-        NORMAL: "VEC3",
-        TEXCOORD_0: "VEC2",
-        COLOR_0: "VEC4"
-      },
-      jD = {
-        type: "VEC2",
-        componentTypes: [5126, 5121, 5123]
-      },
-      tD = {
-        TANGENT: {
-          type: "VEC4",
-          componentTypes: [5126]
-        },
-        TEXCOORD_1: jD,
-        TEXCOORD_2: jD,
-        TEXCOORD_3: jD,
-        TEXCOORD_4: jD,
-        TEXCOORD_5: jD
-      },
-      eD = new Set(kD.i.map((DD => {
-        let [JD] = DD;
-        return JD
-      }))),
-      yD = {
-        1: "line",
-        2: "line loop",
-        3: "line strip",
-        5: "triangle strip",
-        6: "triangle fan"
-      },
-      hD = 5126;
+    iI(45089);
+    var pI = iI(66),
+      rI = iI(1427),
+      mI = iI.n(rI),
+      EI = iI(1566),
+      gI = iI(1639),
+      wI = iI(38350),
+      MI = iI(45066),
+      uI = iI(42071),
+      xI = iI(45091),
+      kI = iI(1453);
 
-    function rD(DD) {
-      return DD.toLocaleString("en-US")
+    function eI() {
+      const {
+        t: II
+      } = (0, EI.D)();
+      return (0, kI.jsx)("span", {
+        className: "AchievementUnverifiedBadge",
+        title: II("achievements:unverifiedHint"),
+        children: II("achievements:unverified")
+      })
     }
 
-    function GD(DD, JD, FD) {
-      return DD > JD ? `has ${rD(DD)} ${FD} (the limit is ${rD(JD)})` : null
+    function PI(II) {
+      let {
+        snapshot: JI
+      } = II;
+      const {
+        t: iI,
+        selectedLanguage: pI
+      } = (0, EI.D)(), rI = pI.code, gI = (0, xI.c)(JI);
+      return (0, kI.jsxs)("div", {
+        className: "AchievementCreatorGames",
+        children: [(0, kI.jsx)("p", {
+          className: "AchievementCreatorGamesNotice",
+          children: 0 === gI.length ? iI("achievements:creatorGamesEmpty") : iI((0, uI.S)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), gI.map((II => (0, kI.jsxs)("section", {
+          className: mI()("AchievementCreatorGame", {
+            Current: II.current
+          }),
+          children: [(0, kI.jsxs)("div", {
+            className: "AchievementCreatorGameHeading",
+            children: [(0, kI.jsx)("span", {
+              className: "AchievementCreatorGameName",
+              children: II.name
+            }), (0, kI.jsx)(eI, {}), (0, kI.jsx)("span", {
+              className: "AchievementCreatorGameCount",
+              children: null === II.total ? iI("achievements:creatorUnlockedCount", {
+                count: II.unlocked.toLocaleString(rI)
+              }) : iI("achievements:unlockedCount", {
+                unlocked: II.unlocked.toLocaleString(rI),
+                total: II.total.toLocaleString(rI)
+              })
+            })]
+          }), II.achievements.map((II => (0, kI.jsx)(LI, {
+            view: II
+          }, II.key)))]
+        }, II.scope)))]
+      })
+    }
+    const DI = (0, pI.memo)((function(II) {
+      let {
+        snapshot: JI
+      } = II;
+      const {
+        t: iI
+      } = (0, EI.D)();
+      return 0 === (0, xI.c)(JI).length ? null : (0, kI.jsxs)("section", {
+        className: "AchievementCreatorGamesSection",
+        children: [(0, kI.jsx)("h3", {
+          className: "AchievementCreatorGamesSectionTitle",
+          children: iI("achievements:creatorGames")
+        }), (0, kI.jsx)(PI, {
+          snapshot: JI
+        })]
+      })
+    }));
+
+    function LI(II) {
+      let {
+        view: JI
+      } = II;
+      const {
+        t: iI,
+        selectedLanguage: pI
+      } = (0, EI.D)(), rI = null === JI.unlockedAt;
+      return (0, kI.jsxs)(gI.d, {
+        level: 2,
+        surface: rI ? "panel" : "card",
+        className: mI()("AchievementRow", {
+          Locked: rI
+        }),
+        children: [(0, kI.jsx)(wI.b, {
+          className: "AchievementRowIcon",
+          scope: JI.scope,
+          id: JI.id,
+          locked: rI
+        }), (0, kI.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, kI.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: JI.title
+          }), (0, kI.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: JI.description
+          }), (0, kI.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [JI.progress && (0, kI.jsx)(MI.e, {
+              value: JI.progress.value,
+              target: JI.progress.target
+            }), null !== JI.unlockedAt && (0, kI.jsx)("span", {
+              children: iI("achievements:unlockedOn", {
+                date: (0, uI.b)(pI.code, JI.unlockedAt)
+              })
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  45045: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => wI,
+      h: () => gI
+    });
+    var pI = iI(4572),
+      rI = iI(1566),
+      mI = iI(42071),
+      EI = iI(1453);
+
+    function gI(II) {
+      return `AchievementDifficulty-${II}`
     }
 
-    function BD(DD, JD) {
-      return Number.isInteger(DD) && DD >= 0 && DD < (null !== JD && void 0 !== JD ? JD : 0)
+    function wI(II) {
+      let {
+        difficulty: JI,
+        labelShown: iI = !0
+      } = II;
+      const {
+        t: wI
+      } = (0, rI.D)(), MI = pI.g.indexOf(JI) + 1;
+      return (0, EI.jsxs)("span", {
+        className: `AchievementDifficultyPips ${gI(JI)}`,
+        children: [(0, EI.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: pI.g.map(((II, JI) => (0, EI.jsx)("span", {
+            className: JI < MI ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, II)))
+        }), (0, EI.jsx)("span", {
+          className: iI ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, mI.o)(wI, JI)
+        })]
+      })
     }
+  },
+  45066: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => gI
+    });
+    var pI = iI(1427),
+      rI = iI.n(pI),
+      mI = iI(1566),
+      EI = iI(1453);
 
-    function LD(DD) {
-      return Number.isInteger(DD) && DD >= 0
-    }
-
-    function SD(DD, JD) {
-      return void 0 !== DD && (!Array.isArray(DD) || DD.length > JD)
-    }
-
-    function fD(DD, JD) {
-      return "object" === typeof DD && null !== DD && Object.keys(DD).length > JD
-    }
-
-    function nD(DD) {
-      var JD;
-      return `${DD.normalized?"normalized ":""}${null!==(JD=kD.e[DD.componentType])&&void 0!==JD?JD:DD.componentType} ${DD.type}`
-    }
-
-    function qD(DD) {
-      const JD = JD => {
-        var FD;
-        return null !== (FD = DD[JD]) && void 0 !== FD ? FD : -1
-      };
-      return 255 === JD(0) && 216 === JD(1) ? "JPEG" : 82 === JD(0) && 73 === JD(1) && 87 === JD(8) && 69 === JD(9) ? "WebP" : 171 === JD(0) && 75 === JD(1) && 84 === JD(2) && 88 === JD(3) ? "KTX2" : "non-PNG"
-    }
-
-    function ID(DD) {
-      return DD.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((JD, FD) => DD[FD] === JD)) && 73 === DD[12] && 72 === DD[13] && 68 === DD[14] && 82 === DD[15]
-    }
-
-    function cD(DD) {
-      return /^[aeiou]/i.test(DD) ? `an ${DD}` : `a ${DD}`
-    }
-
-    function CD(DD) {
-      const JD = DD.byteStride;
-      return void 0 === JD || Number.isInteger(JD) && JD >= 4 && JD <= 252 && JD % 4 === 0
-    }
-
-    function ZD(DD, JD, FD) {
-      var kD, sD;
-      const UD = null === (kD = DD.bufferViews) || void 0 === kD ? void 0 : kD[FD];
-      if (!UD || !JD || 0 !== UD.buffer) return null;
-      const xD = null !== (sD = UD.byteOffset) && void 0 !== sD ? sD : 0;
-      return !LD(xD) || !LD(UD.byteLength) || xD + UD.byteLength > JD.byteLength ? null : JD.subarray(xD, xD + UD.byteLength)
-    }
-
-    function VD(DD, JD) {
-      var FD, sD, UD;
-      const xD = kD.q[JD.type],
-        dD = kD.c[JD.componentType];
-      if (!xD || !dD || !Number.isInteger(JD.count) || JD.count < 0) return !1;
-      if (void 0 === JD.bufferView) return !0;
-      const uD = null === (FD = DD.bufferViews) || void 0 === FD ? void 0 : FD[JD.bufferView],
-        pD = null !== (sD = JD.byteOffset) && void 0 !== sD ? sD : 0;
-      if (!uD || !LD(pD) || pD % dD !== 0) return !1;
-      const zD = xD * dD,
-        jD = null !== (UD = uD.byteStride) && void 0 !== UD ? UD : zD;
-      if (jD < zD) return !1;
-      return (0 === JD.count ? 0 : pD + jD * (JD.count - 1) + zD) <= uD.byteLength
-    }
-
-    function bD(DD) {
-      return DD > sD.fileBytes ? `is ${(DD/xD).toFixed(1)} MiB (the limit is ${sD.fileBytes/xD} MiB)` : null
-    }
-
-    function TD(DD, JD) {
-      try {
-        return function(DD, JD) {
-          var FD, xD, jD, rD, LD, bD, TD, iD, mD, KD, ED, YD, MD, ND, aD, RD, HD;
-          const oD = Array.isArray(DD.extensionsUsed) && DD.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(DD, JD) {
-              var FD, kD;
-              const {
-                items: sD,
-                perFile: xD,
-                surfaces: dD,
-                few: uD,
-                bounds: pD,
-                attributeMembers: zD
-              } = UD;
-              if (SD(DD.extensionsRequired, uD) || SD(DD.animations, 1 / 0) || SD(DD.skins, 1 / 0)) return !0;
-              if (null !== (FD = DD.animations) && void 0 !== FD && FD.length || null !== (kD = DD.skins) && void 0 !== kD && kD.length) return !1;
-              if ([
-                  [DD.buffers, uD],
-                  [DD.scenes, uD],
-                  [DD.bufferViews, sD],
-                  [DD.accessors, sD],
-                  [DD.nodes, sD],
-                  [DD.meshes, sD],
-                  [DD.materials, dD],
-                  [DD.textures, dD],
-                  [DD.samplers, dD],
-                  [DD.images, dD]
-                ].some((DD => {
-                  let [JD, FD] = DD;
-                  return SD(JD, FD)
-                }))) return !0;
-              for (const UD of null !== (jD = DD.accessors) && void 0 !== jD ? jD : []) {
-                var jD, tD, eD;
-                if (Number.isInteger(UD.count) && (!Number.isSafeInteger(UD.count) || Object.is(UD.count, -0)) || SD(null !== (tD = UD.min) && void 0 !== tD ? tD : void 0, pD) || SD(null !== (eD = UD.max) && void 0 !== eD ? eD : void 0, pD)) return !0
-              }
-              for (const UD of null !== (yD = DD.scenes) && void 0 !== yD ? yD : []) {
-                var yD;
-                if (SD(UD.nodes, sD)) return !0
-              }
-              let hD = 0;
-              for (const UD of null !== (rD = DD.nodes) && void 0 !== rD ? rD : []) {
-                var rD, GD, BD;
-                if (SD(UD.children, xD)) return !0;
-                hD += null !== (GD = null === (BD = UD.children) || void 0 === BD ? void 0 : BD.length) && void 0 !== GD ? GD : 0
-              }
-              if (hD > xD) return !0;
-              let LD = 0;
-              for (const UD of null !== (nD = DD.meshes) && void 0 !== nD ? nD : []) {
-                var nD;
-                if (!Array.isArray(UD.primitives)) return !0;
-                if (LD += UD.primitives.length, LD > xD) return !0;
-                for (const DD of UD.primitives) {
-                  var qD;
-                  const FD = JD ? null === (qD = DD.extensions) || void 0 === qD ? void 0 : qD.KHR_draco_mesh_compression : void 0;
-                  if (fD(DD.attributes, zD) || fD(null === FD || void 0 === FD ? void 0 : FD.attributes, zD)) return !0
-                }
-              }
-              return !1
-            }(DD, oD)) return dD;
-          const gD = null === (FD = DD.asset) || void 0 === FD ? void 0 : FD.version;
-          if ("string" !== typeof gD || !/^2\.\d+/.test(gD)) return `uses glTF version ${null!==gD&&void 0!==gD?gD:"(none)"}`;
-          const vD = null === (xD = DD.asset) || void 0 === xD ? void 0 : xD.minVersion;
-          if (void 0 !== vD && "2.0" !== vD) return `uses glTF version ${vD}`;
-          for (const kD of null !== (PD = DD.extensionsRequired) && void 0 !== PD ? PD : []) {
-            var PD;
-            if (!pD.has(kD)) return `requires the glTF extension ${kD}`
-          }
-          if (null !== (jD = DD.animations) && void 0 !== jD && jD.length) return "has animations";
-          if (null !== (rD = DD.skins) && void 0 !== rD && rD.length) return "uses skins";
-          const lD = null !== (LD = DD.buffers) && void 0 !== LD ? LD : [];
-          for (const [kD, sD] of lD.entries()) {
-            if (void 0 !== sD.uri) return uD;
-            if (kD > 0 || !JD) return dD
-          }
-          for (const [kD, sD] of(null !== (OD = DD.bufferViews) && void 0 !== OD ? OD : []).entries()) {
-            var OD;
-            if (!ZD(DD, JD, kD) || !CD(sD)) return dD
-          }
-          const QD = null !== (bD = DD.accessors) && void 0 !== bD ? bD : [];
-          for (const kD of QD) {
-            if (void 0 !== kD.sparse) return "uses sparse accessors";
-            const JD = Number.isInteger(kD.count) ? GD(kD.count, sD.accessorElements, "elements in an accessor") : null;
-            if (JD) return JD;
-            if (!VD(DD, kD)) return dD
-          }
-          const XD = null !== (TD = DD.scenes) && void 0 !== TD ? TD : [];
-          if (1 !== XD.length) return `has ${XD.length} scenes`;
-          const wD = (0, kD.w)(DD);
-          if (void 0 !== wD && 0 !== wD) return dD;
-          const WD = null !== (iD = DD.nodes) && void 0 !== iD ? iD : [],
-            AD = null !== (mD = DD.meshes) && void 0 !== mD ? mD : [],
-            DJ = null !== (KD = DD.materials) && void 0 !== KD ? KD : [],
-            JJ = null !== (ED = DD.textures) && void 0 !== ED ? ED : [],
-            FJ = null !== (YD = DD.images) && void 0 !== YD ? YD : [],
-            kJ = null !== (MD = null !== (ND = null !== (aD = GD(WD.length, sD.nodes, "nodes")) && void 0 !== aD ? aD : GD(AD.length, sD.meshes, "meshes")) && void 0 !== ND ? ND : GD(DJ.length, sD.materials, "materials")) && void 0 !== MD ? MD : GD(FJ.length, sD.images, "images");
-          if (kJ) return kJ;
-          const sJ = new Set;
-          for (const kD of WD)
-            for (const DD of null !== (UJ = kD.children) && void 0 !== UJ ? UJ : []) {
-              var UJ;
-              if (!BD(DD, WD.length) || sJ.has(DD)) return dD;
-              sJ.add(DD)
+    function gI(II) {
+      let {
+        value: JI,
+        target: iI,
+        compact: pI = !1
+      } = II;
+      const {
+        t: gI,
+        selectedLanguage: wI
+      } = (0, mI.D)(), MI = gI("achievements:progress", {
+        value: JI.toLocaleString(wI.code),
+        target: iI.toLocaleString(wI.code)
+      });
+      return (0, EI.jsxs)("div", {
+        className: rI()("AchievementProgress", {
+          Compact: pI
+        }),
+        children: [(0, EI.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": iI,
+          "aria-valuenow": JI,
+          "aria-valuetext": MI,
+          children: (0, EI.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*JI/iI)}%`
             }
-          const xJ = new Set,
-            dJ = DD => {
-              var JD;
-              return !xJ.has(DD) && (xJ.add(DD), (null !== (JD = WD[DD].children) && void 0 !== JD ? JD : []).every(dJ))
-            };
-          for (const kD of null !== (uJ = XD[0].nodes) && void 0 !== uJ ? uJ : []) {
-            var uJ;
-            if (!BD(kD, WD.length) || sJ.has(kD) || !dJ(kD)) return dD
-          }
-          for (const kD of WD) {
-            if (void 0 !== kD.matrix) return "uses node matrices";
-            if (void 0 !== kD.skin) return "uses skins";
-            if (void 0 !== kD.weights) return "uses morph targets";
-            if (void 0 !== kD.mesh && !BD(kD.mesh, AD.length)) return dD;
-            const DD = [
-              [kD.translation, 3],
-              [kD.rotation, 4],
-              [kD.scale, 3]
-            ];
-            for (const [JD, FD] of DD)
-              if (void 0 !== JD && (!Array.isArray(JD) || JD.length !== FD || !JD.every((DD => Number.isFinite(DD))))) return dD
-          }
-          let pJ = -1,
-            zJ = 0,
-            jJ = 0,
-            tJ = null;
-          for (const sD of AD) {
-            if (void 0 !== sD.weights) return "uses morph targets";
-            if (0 === sD.primitives.length) return dD;
-            for (const FD of sD.primitives) {
-              var eJ, yJ;
-              const sD = null !== (eJ = FD.mode) && void 0 !== eJ ? eJ : 4;
-              var hJ;
-              if (4 !== sD && 0 !== sD) return `uses ${null!==(hJ=yD[sD])&&void 0!==hJ?hJ:`mode ${sD}`} primitives`;
-              if (void 0 !== FD.targets) return "uses morph targets";
-              if (void 0 !== FD.material && !BD(FD.material, DJ.length)) return dD;
-              const UD = oD ? null === (yJ = FD.extensions) || void 0 === yJ ? void 0 : yJ.KHR_draco_mesh_compression : void 0;
-              if (UD) {
-                if (4 !== sD) return "uses Draco-compressed points";
-                if (!ZD(DD, JD, UD.bufferView) || "object" !== typeof UD.attributes) return dD
-              }
-              const xD = FD.attributes;
-              if ("object" !== typeof xD || null === xD) return dD;
-              if (void 0 === xD.POSITION) return "has a primitive with no positions";
-              if (!BD(xD.POSITION, QD.length)) return dD;
-              const uD = QD[xD.POSITION].count;
-              for (const [DD, JD] of Object.entries(xD)) {
-                if (!BD(JD, QD.length)) return dD;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(DD)) return "uses skins";
-                const FD = QD[JD],
-                  kD = zD[DD];
-                if (kD && (FD.componentType !== hD || FD.normalized || FD.type !== kD)) return `stores ${DD} as ${nD(FD)}`;
-                const sD = tD[DD];
-                if (sD && (FD.type !== sD.type || !sD.componentTypes.includes(FD.componentType) || FD.componentType === hD === !!FD.normalized)) return `stores ${DD} as ${nD(FD)}`;
-                if (eD.has(DD) && FD.count !== uD) return "has vertex attributes of different lengths"
-              }
-              if (UD) {
-                if (void 0 === FD.indices) return dD;
-                for (const JD in UD.attributes)
-                  if (eD.has(JD) && void 0 === xD[JD]) return dD;
-                if (void 0 === UD.attributes.POSITION) return dD;
-                const DD = BD(FD.indices, QD.length) ? QD[FD.indices].count : -1;
-                if (0 === DD) return dD;
-                if (-1 === pJ) pJ = UD.bufferView, zJ = uD, jJ = DD;
-                else {
-                  tJ ??= new Map([
-                    [pJ, [zJ, jJ]]
-                  ]);
-                  const JD = tJ.get(UD.bufferView);
-                  if (JD && (JD[0] !== uD || JD[1] !== DD)) return dD;
-                  tJ.set(UD.bufferView, null !== JD && void 0 !== JD ? JD : [uD, DD])
-                }
-              }
-              let pD = uD;
-              if (void 0 !== FD.indices) {
-                if (!BD(FD.indices, QD.length)) return dD;
-                const DD = QD[FD.indices];
-                if ("SCALAR" !== DD.type) return dD;
-                if (5121 === DD.componentType) return "uses 8-bit indices";
-                var rJ;
-                if (5123 !== DD.componentType && 5125 !== DD.componentType) return `stores indices as ${null!==(rJ=kD.e[DD.componentType])&&void 0!==rJ?rJ:DD.componentType}`;
-                if (!UD && void 0 === DD.bufferView) return dD;
-                pD = DD.count
-              }
-              if (4 === sD && pD % 3 !== 0) return dD
-            }
-          }
-          let GJ = 0,
-            BJ = 0,
-            LJ = 0;
-          for (let kD = 0; kD < WD.length; kD++) {
-            const DD = WD[kD].mesh;
-            if (void 0 !== DD && xJ.has(kD))
-              for (const JD of AD[DD].primitives) LJ++, GJ += QD[JD.attributes.POSITION].count, void 0 !== JD.indices && (BJ += QD[JD.indices].count)
-          }
-          const SJ = null !== (RD = null !== (HD = GD(GJ, sD.vertices, "vertices")) && void 0 !== HD ? HD : GD(BJ, sD.indices, "indices")) && void 0 !== RD ? RD : GD(LJ, sD.primitives, "primitives");
-          if (SJ) return SJ;
-          for (const kD of DJ) {
-            var fJ, nJ;
-            if (void 0 !== kD.emissiveTexture) return "uses an emissive texture";
-            const JD = null !== (fJ = kD.alphaMode) && void 0 !== fJ ? fJ : "OPAQUE";
-            if ("OPAQUE" !== JD && "MASK" !== JD && "BLEND" !== JD) return dD;
-            const FD = null === (nJ = kD.pbrMetallicRoughness) || void 0 === nJ ? void 0 : nJ.baseColorTexture;
-            if (FD) {
-              var qJ, IJ, cJ, CJ, ZJ;
-              const JD = null !== (qJ = DD.extensionsUsed) && void 0 !== qJ && qJ.includes("KHR_texture_transform") ? null === (IJ = FD.extensions) || void 0 === IJ ? void 0 : IJ.KHR_texture_transform : void 0;
-              if (0 !== (null !== (cJ = FD.texCoord) && void 0 !== cJ ? cJ : 0) || 0 !== (null !== (CJ = null === JD || void 0 === JD ? void 0 : JD.texCoord) && void 0 !== CJ ? CJ : 0)) return "uses a second UV set";
-              const kD = JJ[FD.index];
-              if (!kD || !BD(kD.source, FJ.length) || void 0 !== kD.sampler && !BD(kD.sampler, null === (ZJ = DD.samplers) || void 0 === ZJ ? void 0 : ZJ.length)) return dD
-            }
-          }
-          for (const kD of FJ) {
-            if (void 0 !== kD.uri) return uD;
-            if (void 0 === kD.bufferView) return dD;
-            const FD = ZD(DD, JD, kD.bufferView);
-            if (!FD) return dD;
-            if ("image/png" !== kD.mimeType) {
-              var VJ, bJ, TJ;
-              return `has ${cD(null!==(VJ=null!==(bJ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(TJ=kD.mimeType)&&void 0!==TJ?TJ:""])&&void 0!==bJ?bJ:kD.mimeType)&&void 0!==VJ?VJ:"untyped")} image`
-            }
-            if (!ID(FD)) return `has ${cD(qD(FD))} image`;
-            const UD = new DataView(FD.buffer, FD.byteOffset, FD.byteLength),
-              xD = UD.getUint32(16),
-              pD = UD.getUint32(20);
-            if (xD > sD.imageSide || pD > sD.imageSide) return `has a ${xD} \xd7 ${pD} image (the limit is ${sD.imageSide})`
-          }
-          return null
-        }(DD, JD)
-      } catch {
-        return dD
+          })
+        }), (0, EI.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: MI
+        })]
+      })
+    }
+  },
+  56124: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      default: () => TI
+    });
+    var pI = iI(66),
+      rI = iI(453),
+      mI = iI(12),
+      EI = iI(1429),
+      gI = iI(1441),
+      wI = iI(44965),
+      MI = iI(2253),
+      uI = iI(44968);
+
+    function xI(II) {
+      switch (II.kind) {
+        case "unlock":
+          return [II.event.key];
+        case "moreUnlocks":
+          return II.events.map((II => II.key));
+        case "backfill":
+          return II.backfill.keys;
+        case "claimed":
+          return II.claimed.keys
       }
     }
 
-    function iD(DD) {
-      const JD = bD(DD.byteLength);
-      if (JD) return JD;
-      try {
+    function kI(II, JI) {
+      return "moreUnlocks" === II.kind && "moreUnlocks" === JI.kind ? {
+        kind: "moreUnlocks",
+        events: [...II.events, ...JI.events]
+      } : "claimed" === II.kind && "claimed" === JI.kind ? {
+        kind: "claimed",
+        claimed: (0, uI.f)(II.claimed, JI.claimed)
+      } : null
+    }
+    var eI = iI(2274),
+      PI = (iI(42060), iI(1427)),
+      DI = iI.n(PI),
+      LI = iI(139),
+      XI = iI(4566),
+      HI = iI(38357),
+      qI = iI(4572),
+      hI = iI(1566),
+      ZI = iI(3087),
+      KI = iI(3093),
+      yI = iI(45008),
+      cI = iI(45132),
+      nI = iI(45082),
+      CI = iI(38350),
+      FI = iI(45045),
+      NI = iI(42071),
+      AI = iI(45091),
+      VI = iI(4109),
+      bI = iI(1453);
+
+    function WI(II, JI) {
+      var iI;
+      const pI = null !== (iI = (0, LI.b)(JI.companions, II)) && void 0 !== iI ? iI : null,
+        rI = (0, AI.b)(JI, II);
+      if (rI) {
         const {
-          json: JD,
-          bin: FD
-        } = (0, kD.y)(DD);
-        return TD(JD, FD)
-      } catch (FD) {
-        if (FD instanceof kD.n) return FD.reason;
-        throw FD
+          scope: JI,
+          id: iI,
+          title: mI,
+          description: EI,
+          gameName: gI
+        } = rI;
+        return {
+          key: II,
+          scope: JI,
+          id: iI,
+          title: mI,
+          description: EI,
+          difficulty: "easy",
+          claimXp: 0,
+          reward: null,
+          creatorGameName: gI,
+          companion: pI
+        }
+      }
+      const mI = (0, XI.j)(II),
+        EI = HI.d.getDefinition(II);
+      return mI && EI ? {
+        key: II,
+        scope: mI.scope,
+        id: mI.name,
+        title: EI.title,
+        description: EI.description,
+        difficulty: (0, qI.P)(EI),
+        claimXp: (0, qI.ib)(EI),
+        reward: HI.d.getReward(II),
+        creatorGameName: null,
+        companion: pI
+      } : (console.warn(`No achievement ${II} to announce`), null)
+    }
+
+    function GI(II) {
+      return II.reduce(((II, JI) => qI.g.indexOf(JI.difficulty) > qI.g.indexOf(II.difficulty) ? JI : II))
+    }
+
+    function jI(II) {
+      return II.filter((II => null !== II && "" !== II)).join(" \xb7 ")
+    }
+
+    function oI(II, JI, iI, pI, rI, mI) {
+      const EI = pI.length.toLocaleString(JI);
+      if ("claimed" === iI.kind) {
+        const rI = jI((0, NI.Q)(II, JI, iI.claimed.xp, iI.claimed.rewards)),
+          mI = "" === rI ? null : rI;
+        return 1 === pI.length ? {
+          name: pI[0].title,
+          happened: II("achievements:toastClaimedOne"),
+          gains: mI,
+          description: null
+        } : {
+          name: II("achievements:toastClaimedMany", {
+            count: EI
+          }),
+          happened: null,
+          gains: mI,
+          description: null
+        }
+      }
+      const gI = function(II, JI, iI, pI) {
+          const rI = iI.filter((II => pI.unclaimed.includes(II.key)));
+          let mI = 0;
+          for (const MI of rI) mI += MI.claimXp;
+          const EI = II => pI.rewardScopes.includes(II.scope),
+            [gI] = rI;
+          if (1 === rI.length && gI.reward && !EI(gI)) return (0, NI.L)(II, JI, mI, [gI.reward], gI.scope);
+          const wI = (0, uI.i)(rI.map((II => EI(II) ? II.reward : null)));
+          return (0, NI.L)(II, JI, mI, wI, null)
+        }(II, JI, pI, rI),
+        wI = mI && null !== gI ? II("achievements:toastToClaim", {
+          what: gI
+        }) : gI;
+      if ("backfill" === iI.kind) return {
+        name: (0, NI.I)(II, JI, iI.backfill.scope, iI.backfill.keys),
+        happened: null,
+        gains: wI,
+        description: null
+      };
+      if ("unlock" === iI.kind || 1 === pI.length) {
+        const [JI] = pI;
+        if (null !== JI.creatorGameName) return {
+          name: JI.title,
+          happened: (0, bI.jsxs)(bI.Fragment, {
+            children: [(0, bI.jsx)(nI.h, {}), jI([II("achievements:toastCreator"), JI.creatorGameName])]
+          }),
+          gains: null,
+          description: JI.description
+        };
+        const iI = null === JI.companion ? II("achievements:toastUnlocked") : II("achievements:toastUnlockedWith", {
+          name: JI.companion
+        });
+        return {
+          name: JI.title,
+          happened: (0, bI.jsxs)(bI.Fragment, {
+            children: [(0, bI.jsx)(FI.e, {
+              difficulty: JI.difficulty,
+              labelShown: !1
+            }), iI]
+          }),
+          gains: wI,
+          description: `${(0,NI.A)(II,JI.scope)} \xb7 ${JI.description}`
+        }
+      }
+      return {
+        name: II("achievements:toastMoreUnlocked", {
+          count: EI
+        }),
+        happened: null,
+        gains: wI,
+        description: null
       }
     }
-  }
+
+    function fI(II, JI) {
+      return "claimed" !== II.kind && xI(II).some((II => JI.claimable.includes(II)))
+    }
+
+    function sI(II) {
+      const JI = function(II, JI) {
+        const iI = xI(II).flatMap((II => {
+          var iI;
+          return JI.claimable.includes(II) && null !== (iI = WI(II, JI)) && void 0 !== iI ? iI : []
+        }));
+        return iI.length > 0 ? GI(iI).key : null
+      }(II, wI.achievementClientState.getSnapshot());
+      null !== JI && (0, cI.i)(JI), EI.b.openPage(rI.A)
+    }
+    var tI = iI(4548);
+    (0, eI.i)({
+      View: function(II) {
+        let {
+          toastKey: JI,
+          card: iI,
+          showKeys: rI,
+          hide: mI
+        } = II;
+        const {
+          t: EI,
+          selectedLanguage: gI
+        } = (0, hI.D)(), wI = (0, yI.f)(), uI = fI(iI, wI);
+        (0, pI.useEffect)((() => {
+          rI && uI && MI.k.noteActionShown(JI, KI.J)
+        }), [JI, iI, rI, uI]);
+        const kI = xI(iI).flatMap((II => {
+          var JI;
+          return null !== (JI = WI(II, wI)) && void 0 !== JI ? JI : []
+        }));
+        if (0 === kI.length) return null;
+        const eI = GI(kI),
+          {
+            name: PI,
+            happened: LI,
+            gains: XI,
+            description: HI
+          } = oI(EI, gI.code, iI, kI, wI, uI);
+        return (0, bI.jsxs)(VI.c, {
+          className: DI()("NotificationToastNamed AchievementNotificationToast", (0, FI.h)(eI.difficulty)),
+          children: [(0, bI.jsx)("div", {
+            className: "NotificationToastIcon",
+            children: (0, bI.jsx)(CI.b, {
+              className: "AchievementNotificationToastIcon",
+              scope: eI.scope,
+              id: eI.id,
+              locked: !1
+            })
+          }), (0, bI.jsxs)("div", {
+            className: "NotificationToastText",
+            title: null !== HI && void 0 !== HI ? HI : void 0,
+            children: [(0, bI.jsx)("div", {
+              className: "NotificationToastName",
+              children: PI
+            }), [{
+              line: LI,
+              phoneHidden: !1
+            }, {
+              line: XI,
+              phoneHidden: null !== LI
+            }].map(((II, JI) => {
+              let {
+                line: iI,
+                phoneHidden: pI
+              } = II;
+              return iI && (0, bI.jsx)("div", {
+                className: DI()("NotificationToastStatus", {
+                  AchievementNotificationToastPhoneHidden: pI
+                }),
+                children: (0, bI.jsx)("span", {
+                  children: iI
+                })
+              }, JI)
+            }))]
+          }), (0, bI.jsx)(ZI.e, {
+            action: uI ? {
+              label: EI("achievements:toastShow"),
+              answersToY: !0,
+              analyticsClick: {
+                id: "achievements.toast_show",
+                value: "click"
+              },
+              onClick: () => {
+                sI(iI), mI()
+              }
+            } : null,
+            showKeys: rI,
+            hide: mI
+          })]
+        })
+      },
+      isClaimable: II => fI(II, wI.achievementClientState.getSnapshot()),
+      show: sI
+    });
+    const SI = new class {
+      constructor(II) {
+        this.options = II, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.isFeedScheduled = !1
+      }
+      attach(II) {
+        const JI = [II.onUnlock((II => {
+          this.push(II)
+        })), II.onBackfill((II => {
+          this.pushBackfill(II)
+        })), II.onClaimed((II => {
+          this.pushClaimed(II)
+        })), II.subscribe((() => {
+          !0 === II.getSnapshot().hidden && this.clear()
+        })), MI.k.addListener((() => {
+          this.scheduleFeed()
+        }))];
+        return () => {
+          for (const II of JI) II();
+          this.clear()
+        }
+      }
+      setHeld(II) {
+        this.isHeld = II, this.feed()
+      }
+      achievementsMenuOpened() {
+        this.pending = [], this.waiting = this.waiting.filter((II => "claimed" === II.kind)), MI.k.hideAchievements((II => "claimed" !== II.kind))
+      }
+      push(II) {
+        this.pending.push(II), this.flushTimeout ??= setTimeout((() => {
+          this.flushTimeout = null, this.flush()
+        }), 250)
+      }
+      pushBackfill(II) {
+        !this.options.isAchievementsMenuOpen() && II.keys.some(this.options.isAnnounceable) && this.enqueue({
+          kind: "backfill",
+          backfill: II
+        })
+      }
+      pushClaimed(II) {
+        II.keys.some(this.options.isAnnounceable) && this.enqueue({
+          kind: "claimed",
+          claimed: II
+        })
+      }
+      clear() {
+        null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], MI.k.hideAchievements((() => !0))
+      }
+      flush() {
+        const II = this.pending.filter((II => {
+          var JI, iI, pI;
+          return this.options.isAnnounceable(II.key) && (null === (JI = null === (iI = (pI = this.options).announcesUnlock) || void 0 === iI ? void 0 : iI.call(pI, II.key)) || void 0 === JI || JI)
+        }));
+        if (this.pending = [], !this.options.isAchievementsMenuOpen())
+          for (const JI of II) {
+            const II = this.getCards(),
+              iI = II.filter((II => "unlock" === II.kind)).length < 3 && !II.some((II => "moreUnlocks" === II.kind));
+            this.enqueue(iI ? {
+              kind: "unlock",
+              event: JI
+            } : {
+              kind: "moreUnlocks",
+              events: [JI]
+            })
+          }
+      }
+      getCards() {
+        return [...this.getShownCards(), ...this.waiting]
+      }
+      getShownCards() {
+        return MI.k.getToasts().flatMap((II => "achievement" === II.kind ? [II.card] : []))
+      }
+      enqueue(II) {
+        for (const [JI, iI] of this.waiting.entries()) {
+          const pI = kI(iI, II);
+          if (pI) return void(this.waiting[JI] = pI)
+        }
+        this.waiting.push(II), this.feed()
+      }
+      scheduleFeed() {
+        this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
+          this.isFeedScheduled = !1, this.feed()
+        })))
+      }
+      feed() {
+        if (!this.isHeld && (this.waiting = this.waiting.filter((II => !MI.k.joinAchievement((JI => kI(JI, II))))), !this.options.isAchievementsMenuOpen()))
+          for (; this.waiting.length > 0 && MI.k.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
+            const [II, ...JI] = this.waiting;
+            this.waiting = JI, MI.k.showAchievement("moreUnlocks" === II.kind && 1 === II.events.length ? {
+              kind: "unlock",
+              event: II.events[0]
+            } : II)
+          }
+      }
+    }({
+      isAchievementsMenuOpen: () => (0, gI.h)(EI.b.stack(), rI.A),
+      isAnnounceable: II => null !== WI(II, wI.achievementClientState.getSnapshot()),
+      announcesUnlock: tI.f,
+      getShownLimit: () => mI.d.get("isTouchScreen") ? 2 : 3
+    });
+
+    function TI() {
+      const {
+        loadingOverlayVisible: II,
+        menuStack: JI
+      } = (0, mI.o)(["loadingOverlayVisible", "menuStack"]), iI = (0, gI.h)(JI, rI.A);
+      return (0, pI.useEffect)((() => {
+        SI.setHeld(II || iI)
+      }), [II, iI]), (0, pI.useEffect)((() => SI.attach(wI.achievementClientState)), []), (0, pI.useEffect)((() => {
+        iI && SI.achievementsMenuOpened()
+      }), [iI]), null
+    }
+  },
+  45008: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => xI,
+      f: () => MI,
+      j: () => eI
+    });
+    var pI = iI(66),
+      rI = iI(44965);
+
+    function mI(II) {
+      let {
+        achRarities: JI
+      } = II;
+      return new Map(Object.entries(JI).map((II => {
+        let [JI, {
+          achPercent: iI,
+          achTier: pI
+        }] = II;
+        return [JI, {
+          percent: iI,
+          tier: pI
+        }]
+      })))
+    }
+    var EI = iI(2066),
+      gI = iI(1488),
+      wI = iI(12);
+
+    function MI() {
+      const [II, JI] = (0, pI.useState)((() => rI.achievementClientState.getSnapshot()));
+      return (0, pI.useEffect)((() => (JI(rI.achievementClientState.getSnapshot()), rI.achievementClientState.subscribe((() => {
+        JI(rI.achievementClientState.getSnapshot())
+      })))), []), II
+    }
+    const uI = new class {
+      constructor(II) {
+        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = II, this.now = JI, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(II) {
+        return this.listeners.add(II), () => {
+          this.listeners.delete(II)
+        }
+      }
+      load() {
+        const II = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && II - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = II, this.fetchRarities().then((II => {
+          this.mocked || this.set(mI(II))
+        }), (II => {
+          console.error("Failed to load achievement rarities", II)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(II) {
+        this.mocked = !0, this.set(mI(II))
+      }
+      set(II) {
+        this.rarities = II;
+        for (const JI of this.listeners) JI()
+      }
+    }((async () => EI.e.makeSocialApiRequest("/social/get-achievement-rarity", await gI.userContextManager.getCurrentUserContext())));
+
+    function xI() {
+      const [II, JI] = (0, pI.useState)((() => uI.get()));
+      return (0, pI.useEffect)((() => (uI.load(), JI(uI.get()), uI.subscribe((() => {
+        JI(uI.get())
+      })))), []), II
+    }
+    const kI = (0, pI.createContext)(null);
+
+    function eI() {
+      const II = (0, pI.useContext)(kI),
+        {
+          gameState: JI
+        } = (0, wI.o)(["gameState"]),
+        {
+          hasRecord: iI
+        } = MI();
+      return null !== II && void 0 !== II ? II : "inGame" === JI && iI
+    }
+  },
+  45132: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => gI,
+      g: () => EI,
+      i: () => mI
+    });
+    const pI = 5e3;
+    let rI = null;
+
+    function mI(II) {
+      rI = {
+        key: II,
+        atMs: performance.now()
+      }
+    }
+
+    function EI() {
+      return rI && performance.now() - rI.atMs < pI ? rI.key : null
+    }
+
+    function gI() {
+      rI = null
+    }
+  },
+  45091: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => EI,
+      c: () => mI
+    });
+    var pI = iI(4566);
+
+    function rI(II, JI) {
+      let iI = 0;
+      for (const mI in II.unlocks) {
+        var rI;
+        (null === (rI = (0, pI.j)(mI)) || void 0 === rI ? void 0 : rI.scope) === JI && iI++
+      }
+      return iI
+    }
+
+    function mI(II) {
+      const {
+        creatorSet: JI
+      } = II, iI = [];
+      if (JI) {
+        const {
+          scope: mI,
+          name: EI
+        } = JI.game, gI = JI.achievements.map((JI => {
+          const iI = (0, pI.e)(mI, JI.id),
+            rI = Object.hasOwn(II.unlocks, iI) ? II.unlocks[iI] : null,
+            EI = Object.hasOwn(II.counters, iI) ? II.counters[iI] : 0;
+          return {
+            key: iI,
+            scope: mI,
+            id: JI.id,
+            title: JI.title,
+            description: JI.description,
+            unlockedAt: rI,
+            progress: null === rI && void 0 !== JI.target ? {
+              value: Math.min(EI, JI.target),
+              target: JI.target
+            } : null
+          }
+        }));
+        iI.push({
+          scope: mI,
+          name: EI,
+          current: !0,
+          unlocked: rI(II, mI),
+          total: gI.length,
+          achievements: [...gI.filter((II => null !== II.unlockedAt)), ...gI.filter((II => null === II.unlockedAt))]
+        })
+      }
+      for (const pI of II.creatorGames) pI.scope !== (null === JI || void 0 === JI ? void 0 : JI.game.scope) && iI.push({
+        scope: pI.scope,
+        name: pI.name,
+        current: !1,
+        unlocked: rI(II, pI.scope),
+        total: null,
+        achievements: []
+      });
+      return iI
+    }
+
+    function EI(II, JI) {
+      const iI = (0, pI.j)(JI);
+      if (!iI || !(0, pI.i)(iI.scope)) return null;
+      const [rI] = mI(II), EI = null !== rI && void 0 !== rI && rI.current && rI.scope === iI.scope ? rI.achievements.find((II => II.key === JI)) : void 0;
+      return EI ? {
+        ...EI,
+        gameName: rI.name
+      } : null
+    }
+  },
+  39331: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => pI
+    });
+    const pI = 10
+  },
+  45089: () => {}
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

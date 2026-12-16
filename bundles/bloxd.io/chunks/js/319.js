@@ -1,394 +1,924 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  41790: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => dD,
-      e: () => xD,
-      h: () => sD
+  44250: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => pI,
+      d: () => rI
     });
-    const kD = 1024,
-      sD = 16,
-      UD = 36e4;
-    class xD {
-      constructor(DD) {
-        this.boneCount = DD, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * DD), this.position = new Float64Array(3 * DD), this.scale = new Float64Array(3 * DD).fill(1), this.touched = new Uint8Array(DD)
-      }
-      clampToLimits() {
-        for (let DD = 0; DD < this.boneCount; DD++)
-          if (0 !== this.touched[DD])
-            for (let JD = 3 * DD; JD < 3 * DD + 3; JD++) {
-              const DD = this.rotation[JD],
-                FD = this.position[JD],
-                xD = this.scale[JD];
-              DD >= -36e4 && DD <= UD || (this.rotation[JD] = uD(DD, UD)), FD >= -1024 && FD <= kD || (this.position[JD] = uD(FD, kD)), xD >= -sD && xD <= sD || (this.scale[JD] = uD(xD, sD, 1))
-            }
-      }
-      reset() {
-        for (let DD = 0; DD < this.boneCount; DD++)
-          if (0 !== this.touched[DD]) {
-            this.touched[DD] = 0;
-            for (let JD = 3 * DD; JD < 3 * DD + 3; JD++) this.rotation[JD] = 0, this.position[JD] = 0, this.scale[JD] = 1
-          }
-      }
-    }
-    class dD {
-      constructor(DD) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * DD), this.position = new Float64Array(3 * DD), this.scaleDelta = new Float64Array(3 * DD), this.boneWeight = new Float64Array(DD), this.touched = new Uint8Array(DD), this.overrides = new Uint8Array(DD), this.touchedBones = new Int32Array(DD)
-      }
-      touch(DD, JD, FD) {
-        0 === this.touched[DD] && (this.touched[DD] = 1, this.touchedBones[this.touchedCount++] = DD), this.boneWeight[DD] += JD, FD && (this.overrides[DD] = 1)
-      }
-      applyTo(DD, JD, FD) {
-        let kD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let sD = 0; sD < this.touchedCount; sD++) {
-          const UD = this.touchedBones[sD],
-            xD = this.boneWeight[UD];
-          if (FD || 1 === this.overrides[UD]) {
-            const FD = JD * Math.min(1, xD);
-            for (let JD = 3 * UD; JD < 3 * UD + 3; JD++) DD.rotation[JD] += (this.rotation[JD] / xD - DD.rotation[JD]) * FD, DD.position[JD] += (this.position[JD] / xD - DD.position[JD]) * FD, DD.scale[JD] += (1 + this.scaleDelta[JD] / xD - DD.scale[JD]) * FD
-          } else {
-            const FD = kD && xD > 1 ? JD / xD : JD;
-            for (let JD = 3 * UD; JD < 3 * UD + 3; JD++) DD.rotation[JD] += this.rotation[JD] * FD, DD.position[JD] += this.position[JD] * FD, DD.scale[JD] *= 1 + this.scaleDelta[JD] * FD
-          }
-          DD.touched[UD] = 1
-        }
-      }
-      clear() {
-        for (let DD = 0; DD < this.touchedCount; DD++) {
-          const JD = this.touchedBones[DD];
-          this.touched[JD] = 0, this.overrides[JD] = 0, this.boneWeight[JD] = 0;
-          for (let DD = 3 * JD; DD < 3 * JD + 3; DD++) this.rotation[DD] = 0, this.position[DD] = 0, this.scaleDelta[DD] = 0
-        }
-        this.touchedCount = 0
-      }
-    }
-
-    function uD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(DD) ? FD : Math.min(JD, Math.max(-JD, DD))
-    }
+    const pI = "The world isn't loaded, so no blocks can be seen.",
+      rI = "The world isn't loaded, so nothing in it can be seen."
   },
-  41788: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => uD,
-      h: () => dD
+  44195: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => DI,
+      c: () => qI,
+      f: () => HI,
+      h: () => LI
     });
-    var kD = FD(41799),
-      sD = FD(424),
-      UD = FD(2673),
-      xD = FD(41790);
+    var pI = iI(19),
+      rI = iI(44197),
+      mI = iI(41948),
+      EI = iI(44199),
+      gI = iI(44191),
+      wI = iI(44207),
+      MI = iI(44227);
 
-    function dD(DD) {
-      if ("MJ" in DD) return cD.createAnimationScript(DD);
-      return new zD(DD).createAnimationScript()
+    function uI(II) {
+      var JI, iI;
+      const pI = (0, mI.i)();
+      return pI ? null === (JI = (0, rI.b)(pI.api, II[0], II[1], II[2])) || void 0 === JI || null === (iI = JI.persisted) || void 0 === iI ? void 0 : iI.shared : void 0
     }
 
-    function uD(DD, JD, FD, sD) {
-      const UD = DD.MJ <= 0 ? 1 : JD + FD * Math.max(0, sD) / DD.MJ;
-      return DD.NJ === kD.l.LoopOnLastFrame ? UD % 1 : DD.NJ === kD.l.NoLoop && UD >= 1 ? null : Math.min(1, UD)
+    function xI(II) {
+      return `${II[0]},${II[1]},${II[2]}`
     }
-    class pD {
-      createAnimationScript(DD) {
+    const kI = new Map;
+    let eI = null,
+      PI = 0;
+
+    function DI() {
+      return PI
+    }
+
+    function LI(II) {
+      const JI = null !== eI && eI.key === xI(II.pos) ? eI.type : null;
+      if (null === JI) return II;
+      let iI = null;
+      if ("Iron" === JI) {
         const {
-          MJ: JD,
-          loop: FD,
-          aJ: kD
-        } = DD;
-        return {
-          MJ: Math.round(JD),
-          NJ: this.createLoopMode(null !== FD && void 0 !== FD && FD),
-          aJ: this.createNodeSkeletonAnimationScript(null !== kD && void 0 !== kD ? kD : null)
+          cachedPasskey: JI,
+          ...pI
+        } = XI(II.pos);
+        iI = {
+          mu: null !== JI && void 0 !== JI ? JI : [0, 0, 0, 0],
+          ...pI
         }
       }
-      createLoopMode(DD) {
-        switch (DD) {
-          case !1:
-            return kD.l.NoLoop;
-          case !0:
-            return kD.l.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return kD.l.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${DD}`)
-      }
-      createNodeSkeletonAnimationScript(DD) {
-        if (null === DD) return null;
-        const JD = {};
-        for (const FD in DD) {
-          const kD = DD[FD];
-          JD[FD] = this.createNodeAnimationScript(kD)
-        }
-        return JD
-      }
-      createNodeAnimationScript(DD) {
-        const {
-          timeline: JD
-        } = DD, FD = JD.filter((DD => Number.isFinite(DD.timeFraction)));
-        return FD.sort(((DD, JD) => DD.timeFraction - JD.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(FD, "rotation", eD),
-          position: this.createTimelineFromKeyframes(FD, "position", hD),
-          scale: this.createTimelineFromKeyframes(FD, "scale", hD, GD)
-        }
-      }
-      createTimelineFromKeyframes(DD, JD, FD) {
-        let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DD => DD;
-        const sD = [];
-        for (const pD of DD) {
-          const DD = pD[JD];
-          if (DD) {
-            const JD = this.createAnimationFrameWithoutPrecomputes(pD.timeFraction, DD, kD);
-            jD(JD) && sD.push(JD)
-          }
-        }
-        const UD = [];
-        for (let pD = 0; pD < sD.length; pD++) {
-          var xD, dD, uD;
-          const DD = sD[pD],
-            JD = null !== (xD = sD[pD - 1]) && void 0 !== xD ? xD : DD,
-            kD = null !== (dD = sD[pD + 1]) && void 0 !== dD ? dD : DD,
-            zD = null !== (uD = sD[pD + 2]) && void 0 !== uD ? uD : kD;
-          UD.push({
-            ...DD,
-            ...FD(JD.post, JD.timeFraction, DD.post, DD.timeFraction, kD.pre, kD.timeFraction, zD.pre, zD.timeFraction)
-          })
-        }
-        return UD
-      }
-      createAnimationFrameWithoutPrecomputes(DD, JD, FD) {
-        let kD, sD, UD = null;
-        var xD;
-        if ("object" === typeof JD && "point" in JD) UD = null !== (xD = JD.oJ) && void 0 !== xD ? xD : null, kD = JD.point, sD = JD.point;
-        else if ("object" === typeof JD && "pre" in JD) {
-          var dD;
-          UD = null !== (dD = JD.oJ) && void 0 !== dD ? dD : null, kD = JD.pre, sD = JD.post
-        } else kD = JD, sD = JD;
-        return {
-          timeFraction: DD,
-          oJ: this.createLerpMode(UD),
-          pre: FD(kD),
-          post: FD(sD)
-        }
-      }
-      createLerpMode(DD) {
-        return null === DD ? kD.i.Linear : pD.LERP_MODE_SCHEMA_MAPPING[DD]
-      }
-    }
-    pD.LERP_MODE_SCHEMA_MAPPING = {
-      linear: kD.i.Linear,
-      "catmull-rom-spline": kD.i.CatmullRomSpline
-    };
-    class zD {
-      constructor(DD) {
-        this.animationSchema = DD
-      }
-      createAnimationScript() {
-        const {
-          animation_length: DD,
-          loop: JD,
-          bones: FD
-        } = this.animationSchema;
-        return {
-          MJ: Math.round(1e3 * DD),
-          NJ: this.createLoopMode(null !== JD && void 0 !== JD && JD),
-          aJ: this.createNodeSkeletonAnimationScript(null !== FD && void 0 !== FD ? FD : null)
-        }
-      }
-      createLoopMode(DD) {
-        switch (DD) {
-          case !1:
-            return kD.l.NoLoop;
-          case !0:
-            return kD.l.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return kD.l.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${DD}`)
-      }
-      createNodeSkeletonAnimationScript(DD) {
-        if (null === DD) return null;
-        const JD = {};
-        for (const FD in DD) {
-          const kD = DD[FD];
-          JD[FD] = this.createNodeAnimationScript(kD)
-        }
-        return JD
-      }
-      createNodeAnimationScript(DD) {
-        const {
-          rotation: JD,
-          position: FD,
-          scale: kD
-        } = DD;
-        return {
-          rotation: this.createAnimationTimeline(null !== JD && void 0 !== JD ? JD : null, LD, eD, !0),
-          position: this.createAnimationTimeline(null !== FD && void 0 !== FD ? FD : null, fD, hD, !1),
-          scale: this.createAnimationTimeline(null !== kD && void 0 !== kD ? kD : null, rD, hD, !1)
-        }
-      }
-      createAnimationTimeline(DD, JD, FD, kD) {
-        if (null === DD) return [];
-        (Array.isArray(DD) || "number" === typeof DD) && (DD = {
-          "0.0": DD
-        });
-        const sD = Object.entries(DD).map((DD => {
-          let [FD, kD] = DD;
-          const sD = Number(FD) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(sD, kD, JD)
-        })).filter(jD);
-        sD.sort(((DD, JD) => DD.timeFraction - JD.timeFraction)), kD && function(DD) {
-          for (let JD = 1; JD < DD.length; JD++) {
-            const FD = DD[JD - 1].post,
-              kD = DD[JD],
-              sD = nD(kD.pre),
-              UD = nD(kD.post),
-              xD = ID(FD, kD.pre);
-            ID(FD, sD) < xD && (DD[JD] = {
-              ...kD,
-              pre: sD,
-              post: UD
-            })
-          }
-        }(sD);
-        const UD = [];
-        for (let pD = 0; pD < sD.length; pD++) {
-          var xD, dD, uD;
-          const DD = sD[pD],
-            JD = null !== (xD = sD[pD - 1]) && void 0 !== xD ? xD : DD,
-            kD = null !== (dD = sD[pD + 1]) && void 0 !== dD ? dD : DD,
-            zD = null !== (uD = sD[pD + 2]) && void 0 !== uD ? uD : kD;
-          UD.push({
-            ...DD,
-            ...FD(JD.post, JD.timeFraction, DD.post, DD.timeFraction, kD.pre, kD.timeFraction, zD.pre, zD.timeFraction)
-          })
-        }
-        return UD
-      }
-      createAnimationFrameWithoutPrecomputes(DD, JD, FD) {
-        let kD, sD, UD = null;
-        if ("object" === typeof JD && "post" in JD) {
-          var xD;
-          UD = null !== (xD = JD.lerp_mode) && void 0 !== xD ? xD : null, sD = FD(JD.post), kD = void 0 !== JD.pre ? FD(JD.pre) : sD
-        } else {
-          const DD = FD(JD);
-          sD = DD, kD = DD
-        }
-        return {
-          timeFraction: DD,
-          oJ: this.createLerpMode(UD),
-          pre: kD,
-          post: sD
-        }
-      }
-      createLerpMode(DD) {
-        return null === DD ? kD.i.Linear : zD.LERP_MODE_SCHEMA_MAPPING[DD]
-      }
-    }
-
-    function jD(DD) {
-      return Number.isFinite(DD.timeFraction) && tD(DD.pre) && tD(DD.post)
-    }
-
-    function tD(DD) {
-      return Number.isFinite(DD[0]) && Number.isFinite(DD[1]) && Number.isFinite(DD[2])
-    }
-
-    function eD(DD, JD, FD, kD, sD, UD, xD, dD) {
-      const uD = UD - JD,
-        pD = UD - kD,
-        zD = dD - kD,
-        jD = [null, null, null];
-      for (let tD = 0; tD < jD.length; tD++) jD[tD] = yD(DD[tD], FD[tD], sD[tD], xD[tD], uD, zD);
       return {
-        gJ: pD,
-        vJ: jD
+        ...II,
+        type: JI,
+        ironChest: iI
       }
     }
 
-    function yD(DD, JD, FD, kD, UD, xD) {
-      return {
-        lJ: sD.d.computeShortestRotation(DD, FD) / UD,
-        OJ: sD.d.computeShortestRotation(JD, kD) / xD,
-        delta: sD.d.computeShortestRotation(JD, FD)
+    function XI(II) {
+      const JI = uI(II),
+        iI = null === JI || void 0 === JI ? void 0 : JI.ownerDbId,
+        pI = function(II) {
+          var JI;
+          let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uI(II);
+          const pI = xI(II),
+            rI = kI.get(pI);
+          return rI ? rI.lastOpened < (null !== (JI = null === iI || void 0 === iI ? void 0 : iI.passkeyLastUpdated) && void 0 !== JI ? JI : 0) ? (kI.delete(pI), null) : [...rI.mu] : null
+        }(II, JI);
+      return void 0 === iI ? {
+        cachedPasskey: pI
+      } : {
+        ownerDbId: iI,
+        cachedPasskey: pI
       }
+    }(0, MI.g)(EI.c, (II => {
+      const JI = (0, wI.f)(EI.c, II);
+      if (!(0, wI.b)(JI) || JI.HI) return;
+      if (PI++, !JI.kI || null === JI.LI) return void(eI = null);
+      const iI = xI(JI.LI);
+      eI = {
+        key: iI,
+        type: JI.DI
+      }, null !== JI.XI && kI.set(iI, {
+        mu: [...JI.XI],
+        lastOpened: Date.now()
+      })
+    })), (0, MI.c)((() => {
+      kI.clear(), eI = null, PI++
+    })), (0, MI.d)((() => {
+      pI.p.Mx("gameConnectionResumed"), null !== eI && (eI = null, PI++, pI.p.Mx("chestToggleFromServer", !1, !0))
+    }));
+    const HI = {
+        boardEditRequested: {
+          watch: II => (0, pI.r)("EditBoard", (JI => {
+            let {
+              pos: iI
+            } = JI;
+            if (null === iI) return void II(null);
+            const pI = (0, mI.i)(),
+              rI = (0, mI.u)();
+            pI && rI && II(rI.readBoardToEdit(pI.api, pI.chunks, iI))
+          }))
+        },
+        ironChestOpenRequested: {
+          watch: II => (0, pI.r)("OpenIronChest", (JI => {
+            let {
+              pos: iI
+            } = JI;
+            II(function(II) {
+              return {
+                pos: II,
+                ...XI(II)
+              }
+            }(iI))
+          }))
+        }
+      },
+      qI = {
+        writeOnBoard(II) {
+          var JI;
+          let {
+            pos: iI,
+            text: pI,
+            jE: rI,
+            textSize: EI
+          } = II;
+          null === (JI = (0, mI.i)()) || void 0 === JI || JI.send(gI.c.UpdateBoard, (0, gI.Z)({
+            WE: iI,
+            GE: pI,
+            jE: rI,
+            oE: EI
+          }))
+        },
+        writeBook(II) {
+          var JI;
+          let {
+            pages: iI,
+            title: pI,
+            published: rI
+          } = II;
+          null === (JI = (0, mI.i)()) || void 0 === JI || JI.send(gI.c.UpdateBook, (0, gI.ab)({
+            EE: iI,
+            gE: pI,
+            wE: rI
+          }))
+        },
+        writeNameTag(II) {
+          var JI;
+          null === (JI = (0, mI.i)()) || void 0 === JI || JI.send(gI.c.UpdateNameTag, II)
+        },
+        setCustomLobbyBlock(II) {
+          let {
+            pos: JI,
+            blockName: iI
+          } = II;
+          const pI = (0, mI.u)(),
+            rI = (0, mI.i)();
+          pI && rI && rI.send(gI.c.SetCustomLobbyBlock, (0, gI.O)({
+            XE: pI.blockIdOf(iI),
+            LE: JI
+          }))
+        }
+      }
+  },
+  44237: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => xI,
+      f: () => EI,
+      i: () => uI
+    });
+    var pI = iI(44180),
+      rI = iI(7844),
+      mI = iI(41948);
+
+    function EI() {
+      var II;
+      const JI = null === (II = (0, mI.i)()) || void 0 === II ? void 0 : II.api.localId;
+      return void 0 === JI || JI === pI.Qc ? null : String(JI)
+    }
+    const gI = new Set;
+    let wI = null;
+
+    function MI() {
+      const II = (0, mI.i)();
+      if (null === II) return;
+      let JI = null;
+      for (const pI of gI) try {
+        pI.follow(II)
+      } catch (iI) {
+        JI ??= {
+          error: iI
+        }
+      }
+      if (null !== JI) throw JI.error
     }
 
-    function hD(DD, JD, FD, kD, sD, UD, xD, dD) {
-      const uD = UD - JD,
-        pD = UD - kD,
-        zD = dD - kD,
-        jD = [null, null, null];
-      for (let tD = 0; tD < jD.length; tD++) jD[tD] = {
-        lJ: (sD[tD] - DD[tD]) / uD,
-        OJ: (xD[tD] - FD[tD]) / zD,
-        delta: sD[tD] - FD[tD]
+    function uI(II) {
+      let JI = null,
+        iI = null,
+        pI = !1;
+      const EI = {
+        follow(rI) {
+          if (pI || rI === JI) return;
+          const mI = iI;
+          if (JI = rI, iI = null, null === mI || void 0 === mI || mI(), pI) return;
+          const EI = II(rI);
+          pI ? EI() : iI = EI
+        }
       };
+      gI.add(EI), wI ??= (0, rI.t)(MI);
+      const uI = () => {
+          var II;
+          (pI = !0, gI.delete(EI), 0 === gI.size) && (null === (II = wI) || void 0 === II || II(), wI = null);
+          const rI = iI;
+          JI = null, iI = null, null === rI || void 0 === rI || rI()
+        },
+        xI = (0, mI.i)();
+      if (null !== xI) try {
+        EI.follow(xI)
+      } catch (kI) {
+        throw uI(), kI
+      }
+      return uI
+    }
+
+    function xI(II, JI, iI) {
       return {
-        gJ: pD,
-        vJ: jD
+        current: () => {
+          const iI = (0, mI.i)();
+          return null === iI ? JI : II(iI)()
+        },
+        watch: JI => uI((pI => {
+          const rI = II(pI);
+          let mI = rI();
+          return JI(mI), iI((() => {
+            const II = rI();
+            II !== mI && (mI = II, JI(II))
+          }))
+        }))
+      }
+    }
+  },
+  44234: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => MI
+    });
+    var pI = iI(41948),
+      rI = iI(44237),
+      mI = iI(44243);
+
+    function EI() {
+      var II, JI;
+      return null !== (II = null === (JI = (0, pI.i)()) || void 0 === JI ? void 0 : JI.itemBridgeSources) && void 0 !== II ? II : mI.c
+    }
+
+    function gI(II) {
+      return {
+        current: () => EI().states[II].current(),
+        watch: JI => (0, rI.i)((iI => {
+          const pI = iI.itemBridgeSources.states[II];
+          return JI(pI.current()), pI.watch(JI)
+        }))
       }
     }
 
-    function rD(DD) {
-      return GD("number" === typeof DD ? [DD, DD, DD] : DD)
+    function wI(II) {
+      return {
+        watch: JI => (0, rI.i)((iI => iI.itemBridgeSources.events[II].watch(JI)))
+      }
     }
-
-    function GD(DD) {
-      return [BD(DD[0]), BD(DD[1]), BD(DD[2])]
+    const MI = {
+      states: {
+        inventory: gI("inventory"),
+        hotbar: gI("hotbar"),
+        crafting: gI("crafting"),
+        heldItemAim: gI("heldItemAim")
+      },
+      events: {
+        hotbarSlotRequested: wI("hotbarSlotRequested"),
+        hotbarScrolled: wI("hotbarScrolled"),
+        numberKeyPressed: wI("numberKeyPressed"),
+        inventoryDropRequested: wI("inventoryDropRequested"),
+        chestToggled: wI("chestToggled"),
+        chestRefreshed: wI("chestRefreshed"),
+        inventorySynced: wI("inventorySynced"),
+        enchantingTableOpened: wI("enchantingTableOpened")
+      },
+      commands: {
+        selectHotbarSlot: II => EI().commands.selectHotbarSlot(II),
+        removeInventoryItem: II => EI().commands.removeInventoryItem(II),
+        swapInventorySlots: II => EI().commands.swapInventorySlots(II),
+        moveInventoryItem: II => EI().commands.moveInventoryItem(II),
+        quickMoveInventoryItem: II => EI().commands.quickMoveInventoryItem(II),
+        closeChest: II => EI().commands.closeChest(II),
+        focusCrafting: II => EI().commands.focusCrafting(II),
+        craftRecipe: II => EI().commands.craftRecipe(II),
+        salvageItem: II => EI().commands.salvageItem(II),
+        enchantItem: II => EI().commands.enchantItem(II)
+      },
+      queries: {
+        enchantingOffer: II => EI().queries.enchantingOffer(II)
+      }
     }
-
-    function BD(DD) {
-      return Number.isFinite(DD) ? Math.min(xD.h, Math.max(-xD.h, DD)) : DD
-    }
-
-    function LD(DD) {
-      const [JD, FD, kD] = DD, xD = -(0, UD.n)(JD), dD = -(0, UD.n)(FD), uD = (0, UD.n)(kD), pD = sD.d.quaternionFromEulerZYX(xD, dD, uD);
-      return sD.d.eulerYXZFromQuaternion(pD)
-    }
-    zD.LERP_MODE_SCHEMA_MAPPING = {
-      linear: kD.i.Linear,
-      catmullrom: kD.i.CatmullRomSpline
-    };
-    const SD = 1 / 16;
-
-    function fD(DD) {
-      return [-DD[0] * SD, DD[1] * SD, DD[2] * SD]
-    }
-
-    function nD(DD) {
-      const [JD, FD, kD] = DD;
-      return [JD >= 0 ? Math.PI - JD : -Math.PI - JD, qD(FD + Math.PI), qD(kD + Math.PI)]
-    }
-
-    function qD(DD) {
-      return sD.d.mod(DD + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function ID(DD, JD) {
-      return Math.abs(sD.d.computeShortestRotation(DD[0], JD[0])) + Math.abs(sD.d.computeShortestRotation(DD[1], JD[1])) + Math.abs(sD.d.computeShortestRotation(DD[2], JD[2]))
-    }
-    const cD = new pD
   },
-  41799: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD,
-      f: () => UD,
-      i: () => kD,
-      l: () => sD
+  44243: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => wI
     });
-    let kD = function(DD) {
-        return DD[DD.Linear = 0] = "Linear", DD[DD.CatmullRomSpline = 1] = "CatmullRomSpline", DD
-      }({}),
-      sD = function(DD) {
-        return DD[DD.NoLoop = 0] = "NoLoop", DD[DD.LoopOnLastFrame = 1] = "LoopOnLastFrame", DD[DD.HoldOnLastFrame = 2] = "HoldOnLastFrame", DD
-      }({}),
-      UD = function(DD) {
-        return DD[DD.Movement = 0] = "Movement", DD[DD.Action = 1] = "Action", DD[DD.Emote = 2] = "Emote", DD[DD.Custom = 3] = "Custom", DD
-      }({}),
-      xD = function(DD) {
-        return DD[DD.Start = 0] = "Start", DD[DD.Stop = 1] = "Stop", DD
-      }({})
+    var pI = iI(44250),
+      rI = iI(42566);
+
+    function mI(II) {
+      return {
+        current: () => II,
+        watch: () => () => {}
+      }
+    }
+
+    function EI() {}
+    const gI = Object.freeze([0, 0, 0]),
+      wI = {
+        states: {
+          health: mI({
+            health: null,
+            maxHealth: null,
+            shield: null,
+            maxShield: null
+          }),
+          inventory: mI({
+            player: [],
+            chestOrCreative: [],
+            chest: null,
+            creative: !1,
+            selectedSlot: 0,
+            freeSlots: 0
+          }),
+          hotbar: mI({
+            items: [],
+            ammo: 0,
+            selectedSlot: null
+          }),
+          stationItems: mI({
+            enchantable: {},
+            salvageable: {}
+          }),
+          itemInfo: mI({}),
+          creativeVisibility: mI({
+            publicLobby: !1,
+            shownInGame: {}
+          }),
+          aura: mI(null),
+          heldItemAim: mI({
+            gun: !1,
+            aimable: !1,
+            chargeName: null,
+            dashName: null
+          }),
+          crouching: mI(!1),
+          gliderBoostFuel: mI(0),
+          flight: mI({
+            canFly: !1,
+            flying: !1
+          }),
+          crafting: mI({
+            focus: null,
+            recipes: [],
+            detail: null
+          }),
+          players: mI({
+            ids: [],
+            byId: {},
+            localId: null
+          }),
+          lobbyLeaderboardRows: mI({}),
+          fullInventory: mI(!1),
+          crosshairTarget: mI({
+            interactPrompt: null,
+            blockText: null,
+            neededTool: null
+          }),
+          localPlayerAlive: mI(!0),
+          freeCamera: mI({
+            allowed: !1,
+            movesFly: !1
+          }),
+          replay: mI(null),
+          replayEdits: mI(null),
+          replayRecorder: mI(rI.d),
+          replayVideoExporting: mI(!1)
+        },
+        events: {
+          hotbarSlotRequested: {
+            watch: () => () => {}
+          },
+          hotbarScrolled: {
+            watch: () => () => {}
+          },
+          hotbarDropRequested: {
+            watch: () => () => {}
+          },
+          inventoryDropRequested: {
+            watch: () => () => {}
+          },
+          numberKeyPressed: {
+            watch: () => () => {}
+          },
+          chestToggled: {
+            watch: () => () => {}
+          },
+          chestRefreshed: {
+            watch: () => () => {}
+          },
+          inventorySynced: {
+            watch: () => () => {}
+          },
+          enchantingTableOpened: {
+            watch: () => () => {}
+          },
+          cosmeticsUpdated: {
+            watch: () => () => {}
+          },
+          shotDamageToShow: {
+            watch: () => () => {}
+          },
+          boardEditRequested: {
+            watch: () => () => {}
+          },
+          kill: {
+            watch: () => () => {}
+          },
+          chatReceived: {
+            watch: () => () => {}
+          },
+          chatRemoved: {
+            watch: () => () => {}
+          },
+          ironChestOpenRequested: {
+            watch: () => () => {}
+          },
+          localEffectUpdated: {
+            watch: () => () => {}
+          },
+          localPlayerAliveSet: {
+            watch: () => () => {}
+          },
+          replayUiActionRequested: {
+            watch: () => () => {}
+          },
+          replayViewerRequested: {
+            watch: () => () => {}
+          }
+        },
+        commands: {
+          selectHotbarSlot: EI,
+          removeInventoryItem: () => !1,
+          swapInventorySlots: () => !1,
+          moveInventoryItem: () => !1,
+          quickMoveInventoryItem: () => null,
+          closeChest: EI,
+          setInventoryOpen: EI,
+          changeIronChestPasskey: EI,
+          dragReplayCamera: EI,
+          applyTemporaryThirdPerson: EI,
+          holdEmoteWheel: EI,
+          recordFlyingMiddleText: EI,
+          focusCrafting: EI,
+          craftRecipe: () => ({
+            OE: 0,
+            Du: null,
+            amountAddedToSlot: 0
+          }),
+          salvageItem: () => !1,
+          enchantItem: EI,
+          setShopOpen: EI,
+          buyShopItem: EI,
+          saveBedwarsQuickBuy: EI,
+          lobbyManage: EI,
+          sendChatMessage: () => !1,
+          ignorePlayer: EI,
+          reportPlayer: EI,
+          reportWorldCodeChat: EI,
+          requestDiscordReportKey: EI,
+          reportLobbyOrGame: EI,
+          playEmote: EI,
+          updateMyCosmetic: EI,
+          writeOnBoard: EI,
+          writeBook: EI,
+          writeNameTag: EI,
+          setCustomLobbyBlock: EI,
+          openIronChest: EI,
+          sendCodeCollab: EI,
+          clickCodeBlock: EI,
+          bindCustomButtonKeys: EI,
+          pressCustomButton: EI,
+          moveReplayFreecam: EI,
+          holdReplayFreecamVertical: EI,
+          respawn: EI,
+          wakeUp: EI,
+          requestLeaderboard: EI,
+          completeTask: EI,
+          setServerCookie: EI,
+          achievementRequest: EI,
+          answerUiRequest: EI,
+          chooseRewardedAd: EI,
+          setCameraZoom: EI,
+          setFreeCameraMovesFly: EI,
+          setBlockHighlight: EI,
+          setCrosshairInteractPrompt: EI,
+          setLookSensitivity: EI,
+          replayAction: EI,
+          setReplayPlaying: EI,
+          seekReplay: EI,
+          setReplayCameraMode: EI,
+          syncReplayCameraMode: EI,
+          setReplayCameraKeyframe: EI,
+          moveReplayCameraKeyframe: EI,
+          deleteReplayCameraKeyframes: EI,
+          setReplayPlaybackMark: EI,
+          cropReplay: () => !1,
+          holdReplayForShaderPackFailure: EI,
+          exportReplayVideo: EI,
+          toggleRecording: EI,
+          saveClip: EI,
+          setRecorderPrefs: EI,
+          setReplayViewerOpen: EI
+        },
+        queries: {
+          enchantingOffer: () => ({
+            perks: [],
+            options: []
+          }),
+          worldCodeAiChunk: () => pI.b,
+          worldCodeAiGameState: () => pI.d
+        },
+        lookups: {
+          localPos: () => gI,
+          targetedBlockPos: () => null,
+          blockAtViewPoint: () => null,
+          momentumFrac: () => 0,
+          screenPos: () => ({
+            x: 0,
+            y: 0
+          }),
+          cameraZoom: () => 0,
+          freeCameraPos: () => null,
+          blocksStandingOn: () => [],
+          dropAhead: () => !1,
+          replayCamera: () => null,
+          leaveGameReloadsPage: () => !1,
+          codeBlockClickable: () => !1
+        }
+      }
+  },
+  44186: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => nI,
+      e: () => cI,
+      f: () => CI,
+      i: () => yI,
+      j: () => ZI
+    });
+    var pI = iI(44257),
+      rI = iI(441),
+      mI = iI(2706),
+      EI = iI(2717),
+      gI = iI(6334),
+      wI = iI(42570),
+      MI = iI(1829),
+      uI = iI(41948),
+      xI = iI(7724),
+      kI = iI(4343),
+      eI = iI(44191),
+      PI = iI(44195),
+      DI = iI(44234);
+    let LI = null;
+
+    function XI(II) {
+      const JI = new Map,
+        iI = iI => {
+          if ("string" !== typeof iI) return;
+          let pI = JI.get(iI);
+          return void 0 === pI && (pI = II(iI), void 0 !== pI && JI.set(iI, pI)), pI
+        };
+      return new Proxy({}, {
+        get: (II, JI) => iI(JI),
+        has: (II, JI) => void 0 !== iI(JI)
+      })
+    }
+
+    function HI(II) {
+      const JI = (0, gI.e)(II);
+      return void 0 !== JI && (0, gI.f)(JI) === II
+    }
+
+    function qI(II) {
+      var JI;
+      const iI = null === (JI = (0, uI.i)()) || void 0 === JI ? void 0 : JI.tables;
+      if (void 0 === iI || !HI(II)) return;
+      const pI = {
+          displayName: iI.getDisplayName(II)
+        },
+        rI = iI.getItemStat(II, "description");
+      void 0 !== rI && null !== rI && (pI.description = rI);
+      const {
+        rootName: mI
+      } = iI.getMetaInfo(II);
+      mI !== II && (pI.rootName = mI);
+      const EI = iI.getItemStat(II, "armourReduction");
+      return void 0 !== EI && null !== EI && (pI.armourReduction = EI), pI
+    }(0, uI.y)((II => {
+      LI = II
+    }));
+    const hI = (0, EI.f)("DisplayName", "Description");
+
+    function ZI() {
+      return Boolean(mI.d.get("useInventory") && mI.d.get("useFullInventory"))
+    }
+    let KI = null;
+    const yI = {
+        inventory: function() {
+          const II = DI.c.states.inventory;
+          let JI = null;
+          const iI = II => {
+            var iI;
+            return null === II.chest ? II : ((null === (iI = JI) || void 0 === iI ? void 0 : iI.from) === II && JI.chestVersion === (0, PI.b)() || (JI = {
+              from: II,
+              chestVersion: (0, PI.b)(),
+              view: {
+                ...II,
+                chest: (0, PI.h)(II.chest)
+              }
+            }), JI.view)
+          };
+          return {
+            current: () => iI(II.current()),
+            watch: JI => II.watch((II => {
+              JI(iI(II))
+            }))
+          }
+        }(),
+        crafting: DI.c.states.crafting,
+        stationItems: {
+          current() {
+            var II;
+            return (null === (II = KI) || void 0 === II ? void 0 : II.namesVersion) !== (0, gI.h)() && (KI = {
+              namesVersion: (0, gI.h)(),
+              items: {
+                enchantable: XI((II => {
+                  const JI = (0, gI.e)(II);
+                  return void 0 !== JI && null !== LI && LI.enchantmentPerksOf(JI).length > 0 || void 0
+                })),
+                salvageable: XI((II => !(!HI(II) || null === (0, wI.e)(II)) || void 0))
+              }
+            }), KI.items
+          },
+          watch: () => () => {}
+        },
+        itemInfo: function() {
+          let II = null;
+          const JI = () => {
+            var JI;
+            return (null === (JI = II) || void 0 === JI ? void 0 : JI.namesVersion) !== (0, gI.h)() && (II = {
+              namesVersion: (0, gI.h)(),
+              infos: XI(qI)
+            }), II.infos
+          };
+          return {
+            current: JI,
+            watch: iI => (0, EI.m)((pI => {
+              pI.some(hI) && (II = null, iI(JI()))
+            }))
+          }
+        }(),
+        creativeVisibility: (0, EI.j)((function() {
+          const II = {};
+          for (const rI of null !== (JI = null === (iI = LI) || void 0 === iI ? void 0 : iI.creativeItemIds()) && void 0 !== JI ? JI : []) {
+            var JI, iI, EI, wI;
+            const MI = (0, gI.f)(rI);
+            if (void 0 === MI) continue;
+            const uI = null !== (EI = mI.d.get((0, pI.e)(MI, "showInCreativeInven"))) && void 0 !== EI ? EI : null === (wI = LI) || void 0 === wI ? void 0 : wI.showInCreativeInvenOf(rI);
+            "boolean" === typeof uI && (II[MI] = uI)
+          }
+          return {
+            publicLobby: (0, rI.w)((0, MI.c)().lobbyName),
+            shownInGame: II
+          }
+        }), ["connectedGameChanged"], (0, EI.f)("ShowInCreativeInven")),
+        fullInventory: (0, EI.j)(ZI, [], (0, EI.h)("useInventory", "useFullInventory"))
+      },
+      cI = {
+        inventoryDropRequested: DI.c.events.inventoryDropRequested,
+        chestToggled: DI.c.events.chestToggled,
+        chestRefreshed: DI.c.events.chestRefreshed,
+        inventorySynced: DI.c.events.inventorySynced,
+        enchantingTableOpened: DI.c.events.enchantingTableOpened
+      },
+      nI = {
+        removeInventoryItem: DI.c.commands.removeInventoryItem,
+        swapInventorySlots: DI.c.commands.swapInventorySlots,
+        moveInventoryItem: DI.c.commands.moveInventoryItem,
+        quickMoveInventoryItem: DI.c.commands.quickMoveInventoryItem,
+        closeChest: DI.c.commands.closeChest,
+        setInventoryOpen(II) {
+          (0, xI.i)(kI.t.InventoryOpen, II ? kI.t.InventoryOpen : 0)
+        },
+        focusCrafting: DI.c.commands.focusCrafting,
+        craftRecipe: DI.c.commands.craftRecipe,
+        salvageItem: DI.c.commands.salvageItem,
+        enchantItem: DI.c.commands.enchantItem,
+        changeIronChestPasskey(II) {
+          var JI;
+          let {
+            pos: iI,
+            mu: pI
+          } = II;
+          null === (JI = (0, uI.i)()) || void 0 === JI || JI.send(eI.c.ChangeIronChestPasskey, (0, eI.n)({
+            LI: iI,
+            mu: pI
+          }))
+        },
+        openIronChest(II) {
+          var JI;
+          let {
+            pos: iI,
+            mu: pI
+          } = II;
+          null === (JI = (0, uI.i)()) || void 0 === JI || JI.send(eI.c.OpenIronChest, (0, eI.J)({
+            LI: iI,
+            mu: pI
+          }))
+        }
+      },
+      CI = {
+        enchantingOffer: DI.c.queries.enchantingOffer
+      }
+  },
+  44197: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => MI,
+      e: () => wI,
+      f: () => gI
+    });
+    var pI = iI(1630),
+      rI = iI(44180);
+    const mI = new TextDecoder,
+      EI = new TextEncoder;
+
+    function gI(II, JI) {
+      const iI = II.queries.entityName(JI);
+      if (iI === rI.Ac) return;
+      const EI = II.memoryData(II.scratch(), 4 + iI, 4, "entity_name's answer");
+      if (!EI) return;
+      const gI = EI.getUint32(0, !0),
+        wI = mI.decode(new Uint8Array(EI.buffer, EI.byteOffset + 4, iI));
+      return (0, pI.e)(wI, !1, gI === rI.Ld ? null : gI)
+    }
+
+    function wI(II, JI, iI) {
+      const pI = EI.encode(iI);
+      if (pI.length > rI.zb) return !1;
+      const mI = II.memoryView(Uint8Array, II.scratch(), pI.length, "has_effect's name");
+      return !!mI && (mI.set(pI), 1 === II.queries.hasEffect(JI, pI.length))
+    }
+
+    function MI(II, JI, iI, pI) {
+      const EI = II.queries.blockData(JI, iI, pI);
+      if (EI === rI.Ac) return;
+      const gI = II.memoryView(Uint8Array, II.scratch(), EI, "block_data's answer");
+      return gI ? JSON.parse(mI.decode(gI)) : void 0
+    }
+  },
+  41896: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => pI,
+      g: () => uI,
+      k: () => EI,
+      n: () => rI,
+      r: () => gI,
+      u: () => MI
+    });
+    class pI extends Error {
+      constructor() {
+        super(...arguments), this.name = "CoreCorruption"
+      }
+    }
+
+    function rI(II) {
+      return II instanceof RangeError && /call stack/i.test(II.message) || II instanceof Error && "InternalError" === II.name && /recursion/i.test(II.message)
+    }
+    const mI = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+
+    function EI(II) {
+      var JI;
+      return II instanceof WebAssembly.RuntimeError || II instanceof pI || rI(II) && mI.test(null !== (JI = II.stack) && void 0 !== JI ? JI : "")
+    }
+
+    function gI(II, JI) {
+      if (EI(II)) throw II;
+      console.error(JI, II)
+    }
+
+    function wI(II, JI, iI, rI, mI) {
+      if (JI % rI !== 0 || JI + iI > II.byteLength) throw new pI(`${mI}: ${iI} bytes at ${JI}, ${rI}-aligned, outside ${II.byteLength} bytes of memory`)
+    }
+
+    function MI(II, JI, iI, pI, rI) {
+      return 0 === iI ? null : (wI(JI, iI, pI * II.BYTES_PER_ELEMENT, II.BYTES_PER_ELEMENT, rI), new II(JI, iI, pI))
+    }
+
+    function uI(II, JI, iI, pI, rI) {
+      return 0 === JI ? null : (wI(II, JI, iI, pI, rI), new DataView(II, JI, iI))
+    }
+  },
+  41948: (II, JI, iI) => {
+    iI.d(JI, {
+      A: () => PI,
+      c: () => pI,
+      g: () => XI,
+      i: () => DI,
+      l: () => LI,
+      n: () => kI,
+      q: () => eI,
+      u: () => uI,
+      y: () => xI
+    });
+    class pI extends Error {
+      constructor(II) {
+        super(`the join's code did not load: ${II instanceof Error?II.message:String(II)}`, {
+          cause: II
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === II || void 0 === II ? void 0 : II.request
+      }
+    }
+    let rI = null,
+      mI = null,
+      EI = null;
+    const gI = [];
+    let wI = null;
+
+    function MI(II, JI) {
+      try {
+        II(JI)
+      } catch (iI) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", iI)
+      }
+    }
+
+    function uI() {
+      return wI
+    }
+
+    function xI(II) {
+      null === wI ? gI.push(II) : MI(II, wI)
+    }
+
+    function kI(II) {
+      return rI ??= Promise.all([iI.e(137), iI.e(103), iI.e(211), iI.e(110), iI.e(253), iI.e(292), iI.e(135), iI.e(310), iI.e(290), iI.e(130), iI.e(349), iI.e(350), iI.e(114), iI.e(115), iI.e(61), iI.e(128), iI.e(220), iI.e(335), iI.e(166), iI.e(329), iI.e(351), iI.e(84)]).then((() => iI(46996))).then((JI => {
+        JI.loadAudio(II), wI = JI;
+        for (const II of gI.splice(0)) MI(II, JI);
+        return JI
+      })).catch((II => {
+        throw rI = null, II
+      })), rI
+    }
+    async function eI(II, JI) {
+      try {
+        const iI = await kI(II);
+        await iI.loadClientGame(JI)
+      } catch (iI) {
+        throw new pI(iI)
+      }
+    }
+
+    function PI(II, JI) {
+      mI = {
+        running: II,
+        shell: JI
+      }
+    }
+
+    function DI() {
+      return EI
+    }
+    async function LI(II) {
+      const JI = mI;
+      if ((null === JI || void 0 === JI ? void 0 : JI.running) !== II) throw new Error("the core's session has ended");
+      const iI = await kI(JI.shell.audio).catch((II => {
+        throw new pI(II)
+      }));
+      if (null !== EI) return EI;
+      if (mI !== JI || II.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (EI = iI.startGameHost(II, JI.shell), null === EI) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return EI
+    }
+
+    function XI() {
+      null !== EI && (null !== wI ? wI.endGameHost(EI) : EI.closeGame()), EI = null, mI = null
+    }
+  },
+  44257: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => mI,
+      e: () => gI
+    });
+    var pI = iI(468),
+      rI = iI(13073);
+    const mI = new Set(rI.l),
+      EI = new Map;
+
+    function gI(II, JI) {
+      let iI = EI.get(JI);
+      void 0 === iI && (iI = new Map, EI.set(JI, iI));
+      let rI = iI.get(II);
+      return void 0 === rI && (rI = `${II}${(0,pI.w)(JI)}`, iI.set(II, rI)), rI
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

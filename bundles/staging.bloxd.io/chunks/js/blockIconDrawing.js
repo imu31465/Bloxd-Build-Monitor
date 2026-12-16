@@ -1,311 +1,311 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  66143: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      drawBlockIcon: () => LD,
-      drawBlockIconUrl: () => SD,
-      getDrawnBlockIcon: () => BD,
-      resetBlockIconDrawingForTests: () => hD
+  66628: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      drawBlockIcon: () => qI,
+      drawBlockIconUrl: () => hI,
+      getDrawnBlockIcon: () => HI,
+      resetBlockIconDrawingForTests: () => DI
     });
-    var kD = FD(55832);
-    const sD = {
+    var pI = iI(56538);
+    const rI = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      UD = {
+      mI = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      xD = {
+      EI = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const dD = 1e-6;
+    const gI = 1e-6;
 
-    function uD(DD, JD, FD, kD) {
+    function wI(II, JI, iI, pI) {
       let {
-        origin: sD,
-        across: UD,
-        down: xD,
-        texture: uD,
-        rect: [pD, zD, jD, tD],
-        shade: eD
-      } = kD;
-      const yD = UD.x * xD.y - UD.y * xD.x;
-      if (Math.abs(yD) < 1e-9) return;
-      const hD = [sD.x, sD.x + UD.x, sD.x + xD.x, sD.x + UD.x + xD.x],
-        rD = [sD.y, sD.y + UD.y, sD.y + xD.y, sD.y + UD.y + xD.y],
-        GD = Math.max(0, Math.floor(Math.min(...hD))),
-        BD = Math.min(FD - 1, Math.ceil(Math.max(...hD))),
-        LD = Math.max(0, Math.floor(Math.min(...rD))),
-        SD = Math.min(FD - 1, Math.ceil(Math.max(...rD)));
-      for (let fD = LD; fD <= SD; fD++)
-        for (let kD = GD; kD <= BD; kD++) {
-          const hD = kD + .5 - sD.x,
-            rD = fD + .5 - sD.y,
-            GD = (hD * xD.y - rD * xD.x) / yD,
-            BD = (UD.x * rD - UD.y * hD) / yD;
-          if (GD < -dD || GD > 1 + dD || BD < -dD || BD > 1 + dD) continue;
-          const LD = fD * FD + kD;
-          JD[LD] = 1;
-          const SD = pD + Math.min(Math.max(GD, 0), 1) * (jD - pD),
-            nD = zD + Math.min(Math.max(BD, 0), 1) * (tD - zD),
-            qD = Math.min(uD.width - 1, Math.floor(SD * uD.width)),
-            ID = 4 * (Math.min(uD.height - 1, Math.floor(nD * uD.height)) * uD.width + qD),
-            cD = uD.pixels[ID + 3] / 255;
-          if (0 === cD) continue;
-          const CD = 4 * LD,
-            ZD = DD[CD + 3] / 255 * (1 - cD),
-            VD = cD + ZD;
-          for (let JD = 0; JD < 3; JD++) DD[CD + JD] = (uD.pixels[ID + JD] * eD * cD + DD[CD + JD] * ZD) / VD;
-          DD[CD + 3] = 255 * VD
+        origin: rI,
+        across: mI,
+        down: EI,
+        texture: wI,
+        rect: [MI, uI, xI, kI],
+        shade: eI
+      } = pI;
+      const PI = mI.x * EI.y - mI.y * EI.x;
+      if (Math.abs(PI) < 1e-9) return;
+      const DI = [rI.x, rI.x + mI.x, rI.x + EI.x, rI.x + mI.x + EI.x],
+        LI = [rI.y, rI.y + mI.y, rI.y + EI.y, rI.y + mI.y + EI.y],
+        XI = Math.max(0, Math.floor(Math.min(...DI))),
+        HI = Math.min(iI - 1, Math.ceil(Math.max(...DI))),
+        qI = Math.max(0, Math.floor(Math.min(...LI))),
+        hI = Math.min(iI - 1, Math.ceil(Math.max(...LI)));
+      for (let ZI = qI; ZI <= hI; ZI++)
+        for (let pI = XI; pI <= HI; pI++) {
+          const DI = pI + .5 - rI.x,
+            LI = ZI + .5 - rI.y,
+            XI = (DI * EI.y - LI * EI.x) / PI,
+            HI = (mI.x * LI - mI.y * DI) / PI;
+          if (XI < -gI || XI > 1 + gI || HI < -gI || HI > 1 + gI) continue;
+          const qI = ZI * iI + pI;
+          JI[qI] = 1;
+          const hI = MI + Math.min(Math.max(XI, 0), 1) * (xI - MI),
+            KI = uI + Math.min(Math.max(HI, 0), 1) * (kI - uI),
+            yI = Math.min(wI.width - 1, Math.floor(hI * wI.width)),
+            cI = 4 * (Math.min(wI.height - 1, Math.floor(KI * wI.height)) * wI.width + yI),
+            nI = wI.pixels[cI + 3] / 255;
+          if (0 === nI) continue;
+          const CI = 4 * qI,
+            FI = II[CI + 3] / 255 * (1 - nI),
+            NI = nI + FI;
+          for (let JI = 0; JI < 3; JI++) II[CI + JI] = (wI.pixels[cI + JI] * eI * nI + II[CI + JI] * FI) / NI;
+          II[CI + 3] = 255 * NI
         }
     }
-    var pD = FD(44186),
-      zD = FD(38188);
-    const jD = new Map,
-      tD = new Map,
-      eD = new Map,
-      yD = new Map;
+    var MI = iI(44564),
+      uI = iI(38549);
+    const xI = new Map,
+      kI = new Map,
+      eI = new Map,
+      PI = new Map;
 
-    function hD() {
-      jD.clear(), tD.clear(), eD.clear(), yD.clear()
+    function DI() {
+      xI.clear(), kI.clear(), eI.clear(), PI.clear()
     }
 
-    function rD(DD, JD, FD) {
-      return `${JD}|${FD}|${DD}`
+    function LI(II, JI, iI) {
+      return `${JI}|${iI}|${II}`
     }
 
-    function GD(DD, JD, FD) {
-      let kD = DD.get(JD);
-      return void 0 === kD && (kD = FD().catch((FD => {
-        throw DD.delete(JD), FD
-      })), DD.set(JD, kD)), kD
+    function XI(II, JI, iI) {
+      let pI = II.get(JI);
+      return void 0 === pI && (pI = iI().catch((iI => {
+        throw II.delete(JI), iI
+      })), II.set(JI, pI)), pI
     }
 
-    function BD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return tD.get(rD(DD, JD, FD))
+    function HI(II, JI) {
+      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return kI.get(LI(II, JI, iI))
     }
 
-    function LD(DD, JD, FD, kD) {
-      const sD = rD(DD, JD, FD);
-      return GD(jD, sD, (async () => {
-        const UD = await fD(kD(DD), JD, FD);
-        return tD.set(sD, UD), UD
+    function qI(II, JI, iI, pI) {
+      const rI = LI(II, JI, iI);
+      return XI(xI, rI, (async () => {
+        const mI = await ZI(pI(II), JI, iI);
+        return kI.set(rI, mI), mI
       }))
     }
 
-    function SD(DD, JD, FD, kD) {
-      return GD(eD, rD(DD, JD, FD), (async () => {
-        const sD = kD(DD),
-          UD = await (0, pD.e)(sD, JD, FD);
-        if (null !== UD) return UD;
-        const xD = await fD(sD, JD, FD);
-        return (0, zD.s)("encodeMs", (() => xD.toDataURL()))
+    function hI(II, JI, iI, pI) {
+      return XI(eI, LI(II, JI, iI), (async () => {
+        const rI = pI(II),
+          mI = await (0, MI.c)(rI, JI, iI);
+        if (null !== mI) return mI;
+        const EI = await ZI(rI, JI, iI);
+        return (0, uI.r)("encodeMs", (() => EI.toDataURL()))
       }))
     }
-    async function fD(DD, JD, FD) {
+    async function ZI(II, JI, iI) {
       let {
-        top: dD,
-        left: pD,
-        right: jD,
-        itemType: tD
-      } = DD;
-      const [eD, yD, hD] = await Promise.all([nD(dD), nD(pD), nD(jD)]);
-      return (0, zD.n)(!1), (0, zD.s)("rasterMs", (() => {
-        const DD = function(DD, JD, FD, sD) {
-            const UD = (0, kD.l)(FD, sD),
-              xD = UD * kD.e.across,
-              dD = UD * kD.e.down,
-              pD = UD * kD.e.up,
-              zD = Math.max(...JD.boxes.map((DD => DD[4]))),
-              jD = FD / 2,
-              tD = dD + (FD - dD - dD - zD * pD) / 2,
-              eD = (DD, JD, FD) => ({
-                x: jD + (DD - FD) * xD,
-                y: tD - dD + (DD + FD) * dD + (zD - JD) * pD
+        top: gI,
+        left: MI,
+        right: xI,
+        itemType: kI
+      } = II;
+      const [eI, PI, DI] = await Promise.all([KI(gI), KI(MI), KI(xI)]);
+      return (0, uI.n)(!1), (0, uI.r)("rasterMs", (() => {
+        const II = function(II, JI, iI, rI) {
+            const mI = (0, pI.i)(iI, rI),
+              EI = mI * pI.d.across,
+              gI = mI * pI.d.down,
+              MI = mI * pI.d.up,
+              uI = Math.max(...JI.boxes.map((II => II[4]))),
+              xI = iI / 2,
+              kI = gI + (iI - gI - gI - uI * MI) / 2,
+              eI = (II, JI, iI) => ({
+                x: xI + (II - iI) * EI,
+                y: kI - gI + (II + iI) * gI + (uI - JI) * MI
               }),
-              yD = (DD, FD, kD, sD, UD, xD) => ({
-                origin: DD,
+              PI = (II, iI, pI, rI, mI, EI) => ({
+                origin: II,
                 across: {
-                  x: FD.x - DD.x,
-                  y: FD.y - DD.y
+                  x: iI.x - II.x,
+                  y: iI.y - II.y
                 },
                 down: {
-                  x: kD.x - DD.x,
-                  y: kD.y - DD.y
+                  x: pI.x - II.x,
+                  y: pI.y - II.y
                 },
-                texture: sD,
-                rect: JD.cropFaces ? UD : [0, 0, 1, 1],
-                shade: xD
+                texture: rI,
+                rect: JI.cropFaces ? mI : [0, 0, 1, 1],
+                shade: EI
               }),
-              hD = new Uint8ClampedArray(FD * FD * 4),
-              rD = new Uint8Array(FD * FD),
-              GD = kD.i;
-            for (const [kD, BD, LD, SD, fD, nD] of JD.boxes) {
-              const JD = yD(eD(SD, fD, nD), eD(SD, fD, LD), eD(SD, BD, nD), DD.right, [1 - nD, 1 - fD, 1 - LD, 1 - BD], GD.right),
-                sD = yD(eD(kD, fD, nD), eD(SD, fD, nD), eD(kD, BD, nD), DD.left, [kD, 1 - fD, SD, 1 - BD], GD.left),
-                UD = yD(eD(kD, fD, LD), eD(SD, fD, LD), eD(kD, fD, nD), DD.top, [kD, LD, SD, nD], GD.top);
-              for (const DD of [JD, sD, UD]) uD(hD, rD, FD, DD)
+              DI = new Uint8ClampedArray(iI * iI * 4),
+              LI = new Uint8Array(iI * iI),
+              XI = pI.h;
+            for (const [pI, HI, qI, hI, ZI, KI] of JI.boxes) {
+              const JI = PI(eI(hI, ZI, KI), eI(hI, ZI, qI), eI(hI, HI, KI), II.right, [1 - KI, 1 - ZI, 1 - qI, 1 - HI], XI.right),
+                rI = PI(eI(pI, ZI, KI), eI(hI, ZI, KI), eI(pI, HI, KI), II.left, [pI, 1 - ZI, hI, 1 - HI], XI.left),
+                mI = PI(eI(pI, ZI, qI), eI(hI, ZI, qI), eI(pI, ZI, KI), II.top, [pI, qI, hI, KI], XI.top);
+              for (const II of [JI, rI, mI]) wI(DI, LI, iI, II)
             }
-            return (0, kD.o)(hD, FD, sD, (DD => 1 === rD[DD])), hD
+            return (0, pI.m)(DI, iI, rI, (II => 1 === LI[II])), DI
           }({
-            top: eD,
-            left: yD,
-            right: hD
-          }, function(DD) {
-            return "SlabBlock" === DD ? UD : "StairsBlock" === DD ? xD : sD
-          }(tD), JD, FD),
-          dD = document.createElement("canvas");
-        dD.width = JD, dD.height = JD;
-        const pD = dD.getContext("2d", {
+            top: eI,
+            left: PI,
+            right: DI
+          }, function(II) {
+            return "SlabBlock" === II ? mI : "StairsBlock" === II ? EI : rI
+          }(kI), JI, iI),
+          gI = document.createElement("canvas");
+        gI.width = JI, gI.height = JI;
+        const MI = gI.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!pD) throw new Error("Failed to get 2D context");
-        return pD.putImageData(new ImageData(DD, JD, JD), 0, 0), dD
+        if (!MI) throw new Error("Failed to get 2D context");
+        return MI.putImageData(new ImageData(II, JI, JI), 0, 0), gI
       }))
     }
 
-    function nD(DD) {
-      return GD(yD, DD, (async () => {
-        const JD = await (0, pD.k)(DD);
-        return (0, zD.s)("textureMs", (() => {
-          const DD = document.createElement("canvas");
-          DD.width = JD.width, DD.height = JD.height;
-          const FD = DD.getContext("2d", {
+    function KI(II) {
+      return XI(PI, II, (async () => {
+        const JI = await (0, MI.l)(II);
+        return (0, uI.r)("textureMs", (() => {
+          const II = document.createElement("canvas");
+          II.width = JI.width, II.height = JI.height;
+          const iI = II.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!FD) throw new Error("Failed to get 2D context");
-          return FD.drawImage(JD, 0, 0), {
-            width: JD.width,
-            height: JD.height,
-            pixels: FD.getImageData(0, 0, JD.width, JD.height).data
+          if (!iI) throw new Error("Failed to get 2D context");
+          return iI.drawImage(JI, 0, 0), {
+            width: JI.width,
+            height: JI.height,
+            pixels: iI.getImageData(0, 0, JI.width, JI.height).data
           }
         }))
       }))
     }
   },
-  55832: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => kD,
-      i: () => uD,
-      l: () => xD,
-      o: () => tD,
-      r: () => pD
+  56538: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => pI,
+      h: () => wI,
+      i: () => EI,
+      m: () => kI,
+      o: () => MI
     });
-    const kD = {
+    const pI = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      sD = .6,
-      UD = {
-        width: 2 * kD.across,
-        height: 2 * kD.down + kD.up
+      rI = .6,
+      mI = {
+        width: 2 * pI.across,
+        height: 2 * pI.down + pI.up
       };
 
-    function xD(DD, JD) {
-      const FD = JD > 0 ? JD + 1 : 0,
-        xD = DD * sD - JD / kD.across;
-      return Math.max(0, Math.min(xD, (DD - 2 * FD) / UD.height))
+    function EI(II, JI) {
+      const iI = JI > 0 ? JI + 1 : 0,
+        EI = II * rI - JI / pI.across;
+      return Math.max(0, Math.min(EI, (II - 2 * iI) / mI.height))
     }
-    const dD = [15, 15, 15],
-      uD = {
+    const gI = [15, 15, 15],
+      wI = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function pD(DD, JD, FD, kD) {
+    function MI(II, JI, iI, pI) {
       const {
-        vertices: sD,
-        uvs: dD,
-        indices: uD,
-        shades: pD
-      } = DD, zD = function(DD, JD) {
-        const FD = xD(DD, JD),
-          kD = UD.width * FD,
-          sD = UD.height * FD;
+        vertices: rI,
+        uvs: gI,
+        indices: wI,
+        shades: MI
+      } = II, uI = function(II, JI) {
+        const iI = EI(II, JI),
+          pI = mI.width * iI,
+          rI = mI.height * iI;
         return {
-          left: (DD - kD) / 2,
-          top: (DD - sD) / 2,
-          width: kD,
-          height: sD
+          left: (II - pI) / 2,
+          top: (II - rI) / 2,
+          width: pI,
+          height: rI
         }
-      }(FD, kD), jD = new Float32Array(sD.length);
-      for (let UD = 0; UD < sD.length; UD += 3) jD[UD] = zD.left + sD[UD] * zD.width, jD[UD + 1] = zD.top + sD[UD + 1] * zD.height, jD[UD + 2] = sD[UD + 2];
-      const eD = new Float32Array(FD * FD).fill(-1 / 0),
-        yD = new Uint8ClampedArray(FD * FD * 4),
-        hD = 255 * DD.alphaCutoff;
-      for (let UD = 0; UD < uD.length; UD += 3) {
-        const [DD, kD, sD] = [uD[UD], uD[UD + 1], uD[UD + 2]], [xD, zD, tD] = [3 * DD, 3 * kD, 3 * sD], [rD, GD, BD, LD, SD, fD] = [jD[xD], jD[xD + 1], jD[zD], jD[zD + 1], jD[tD], jD[tD + 1]], nD = (BD - rD) * (fD - GD) - (SD - rD) * (LD - GD);
-        if (Math.abs(nD) < 1e-9) continue;
-        const qD = pD[UD / 3],
-          [ID, cD, CD, ZD, VD, bD] = [dD[2 * DD], dD[2 * DD + 1], dD[2 * kD], dD[2 * kD + 1], dD[2 * sD], dD[2 * sD + 1]],
-          TD = Math.max(0, Math.floor(Math.min(rD, BD, SD))),
-          iD = Math.min(FD - 1, Math.ceil(Math.max(rD, BD, SD))),
-          mD = Math.max(0, Math.floor(Math.min(GD, LD, fD))),
-          KD = Math.min(FD - 1, Math.ceil(Math.max(GD, LD, fD)));
-        for (let UD = mD; UD <= KD; UD++)
-          for (let DD = TD; DD <= iD; DD++) {
-            const [kD, sD] = [DD + .5, UD + .5], dD = ((kD - rD) * (fD - GD) - (SD - rD) * (sD - GD)) / nD, uD = ((BD - rD) * (sD - GD) - (kD - rD) * (LD - GD)) / nD, pD = 1 - dD - uD;
-            if (pD < 0 || dD < 0 || uD < 0) continue;
-            const TD = pD * jD[xD + 2] + dD * jD[zD + 2] + uD * jD[tD + 2],
-              iD = UD * FD + DD;
-            if (TD <= eD[iD]) continue;
-            const mD = Math.max(0, Math.min(JD.width - 1, Math.floor((pD * ID + dD * CD + uD * VD) * JD.width))),
-              KD = 4 * (Math.max(0, Math.min(JD.height - 1, Math.floor((pD * cD + dD * ZD + uD * bD) * JD.height))) * JD.width + mD);
-            JD.pixels[KD + 3] < hD || (eD[iD] = TD, yD[4 * iD] = JD.pixels[KD] * qD, yD[4 * iD + 1] = JD.pixels[KD + 1] * qD, yD[4 * iD + 2] = JD.pixels[KD + 2] * qD, yD[4 * iD + 3] = 255)
+      }(iI, pI), xI = new Float32Array(rI.length);
+      for (let mI = 0; mI < rI.length; mI += 3) xI[mI] = uI.left + rI[mI] * uI.width, xI[mI + 1] = uI.top + rI[mI + 1] * uI.height, xI[mI + 2] = rI[mI + 2];
+      const eI = new Float32Array(iI * iI).fill(-1 / 0),
+        PI = new Uint8ClampedArray(iI * iI * 4),
+        DI = 255 * II.alphaCutoff;
+      for (let mI = 0; mI < wI.length; mI += 3) {
+        const [II, pI, rI] = [wI[mI], wI[mI + 1], wI[mI + 2]], [EI, uI, kI] = [3 * II, 3 * pI, 3 * rI], [LI, XI, HI, qI, hI, ZI] = [xI[EI], xI[EI + 1], xI[uI], xI[uI + 1], xI[kI], xI[kI + 1]], KI = (HI - LI) * (ZI - XI) - (hI - LI) * (qI - XI);
+        if (Math.abs(KI) < 1e-9) continue;
+        const yI = MI[mI / 3],
+          [cI, nI, CI, FI, NI, AI] = [gI[2 * II], gI[2 * II + 1], gI[2 * pI], gI[2 * pI + 1], gI[2 * rI], gI[2 * rI + 1]],
+          VI = Math.max(0, Math.floor(Math.min(LI, HI, hI))),
+          bI = Math.min(iI - 1, Math.ceil(Math.max(LI, HI, hI))),
+          WI = Math.max(0, Math.floor(Math.min(XI, qI, ZI))),
+          GI = Math.min(iI - 1, Math.ceil(Math.max(XI, qI, ZI)));
+        for (let mI = WI; mI <= GI; mI++)
+          for (let II = VI; II <= bI; II++) {
+            const [pI, rI] = [II + .5, mI + .5], gI = ((pI - LI) * (ZI - XI) - (hI - LI) * (rI - XI)) / KI, wI = ((HI - LI) * (rI - XI) - (pI - LI) * (qI - XI)) / KI, MI = 1 - gI - wI;
+            if (MI < 0 || gI < 0 || wI < 0) continue;
+            const VI = MI * xI[EI + 2] + gI * xI[uI + 2] + wI * xI[kI + 2],
+              bI = mI * iI + II;
+            if (VI <= eI[bI]) continue;
+            const WI = Math.max(0, Math.min(JI.width - 1, Math.floor((MI * cI + gI * CI + wI * NI) * JI.width))),
+              GI = 4 * (Math.max(0, Math.min(JI.height - 1, Math.floor((MI * nI + gI * FI + wI * AI) * JI.height))) * JI.width + WI);
+            JI.pixels[GI + 3] < DI || (eI[bI] = VI, PI[4 * bI] = JI.pixels[GI] * yI, PI[4 * bI + 1] = JI.pixels[GI + 1] * yI, PI[4 * bI + 2] = JI.pixels[GI + 2] * yI, PI[4 * bI + 3] = 255)
           }
       }
-      return tD(yD, FD, kD), yD
+      return kI(PI, iI, pI), PI
     }
-    let zD = NaN,
-      jD = new Int32Array(0);
+    let uI = NaN,
+      xI = new Int32Array(0);
 
-    function tD(DD, JD, FD) {
-      let kD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JD => 0 !== DD[4 * JD + 3];
-      const sD = new Uint8Array(JD * JD);
-      for (let dD = 0; dD < JD * JD; dD++) sD[dD] = kD(dD) ? 1 : 0;
-      const UD = (DD, FD) => DD >= 0 && FD >= 0 && DD < JD && FD < JD && 0 === sD[FD * JD + DD],
-        xD = new Float32Array(JD * JD).fill(1 / 0),
-        uD = function(DD) {
-          if (DD !== zD) {
-            const JD = Math.ceil(DD + 1),
-              FD = [];
-            for (let kD = -JD; kD <= JD; kD++)
-              for (let sD = -JD; sD <= JD; sD++) {
-                const JD = sD * sD + kD * kD;
-                JD > 0 && JD < (DD + 1) ** 2 && FD.push(sD, kD, JD)
+    function kI(II, JI, iI) {
+      let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JI => 0 !== II[4 * JI + 3];
+      const rI = new Uint8Array(JI * JI);
+      for (let gI = 0; gI < JI * JI; gI++) rI[gI] = pI(gI) ? 1 : 0;
+      const mI = (II, iI) => II >= 0 && iI >= 0 && II < JI && iI < JI && 0 === rI[iI * JI + II],
+        EI = new Float32Array(JI * JI).fill(1 / 0),
+        wI = function(II) {
+          if (II !== uI) {
+            const JI = Math.ceil(II + 1),
+              iI = [];
+            for (let pI = -JI; pI <= JI; pI++)
+              for (let rI = -JI; rI <= JI; rI++) {
+                const JI = rI * rI + pI * pI;
+                JI > 0 && JI < (II + 1) ** 2 && iI.push(rI, pI, JI)
               }
-            zD = DD, jD = Int32Array.from(FD)
+            uI = II, xI = Int32Array.from(iI)
           }
-          return jD
-        }(FD);
-      for (let dD = 0; dD < JD; dD++)
-        for (let DD = 0; DD < JD; DD++) {
-          if (1 === sD[dD * JD + DD] && (UD(DD - 1, dD) || UD(DD + 1, dD) || UD(DD, dD - 1) || UD(DD, dD + 1)))
-            for (let FD = 0; FD < uD.length; FD += 3) {
-              const kD = DD + uD[FD],
-                sD = dD + uD[FD + 1];
-              if (kD >= 0 && sD >= 0 && kD < JD && sD < JD) {
-                const DD = sD * JD + kD;
-                xD[DD] = Math.min(xD[DD], uD[FD + 2])
+          return xI
+        }(iI);
+      for (let gI = 0; gI < JI; gI++)
+        for (let II = 0; II < JI; II++) {
+          if (1 === rI[gI * JI + II] && (mI(II - 1, gI) || mI(II + 1, gI) || mI(II, gI - 1) || mI(II, gI + 1)))
+            for (let iI = 0; iI < wI.length; iI += 3) {
+              const pI = II + wI[iI],
+                rI = gI + wI[iI + 1];
+              if (pI >= 0 && rI >= 0 && pI < JI && rI < JI) {
+                const II = rI * JI + pI;
+                EI[II] = Math.min(EI[II], wI[iI + 2])
               }
             }
         }
-      for (let pD = 0; pD < JD * JD; pD++) 1 !== sD[pD] && xD[pD] !== 1 / 0 && (DD.set(dD, 4 * pD), DD[4 * pD + 3] = Math.round(255 * Math.min(1, FD + 1 - Math.sqrt(xD[pD]))))
+      for (let MI = 0; MI < JI * JI; MI++) 1 !== rI[MI] && EI[MI] !== 1 / 0 && (II.set(gI, 4 * MI), II[4 * MI + 3] = Math.round(255 * Math.min(1, iI + 1 - Math.sqrt(EI[MI]))))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

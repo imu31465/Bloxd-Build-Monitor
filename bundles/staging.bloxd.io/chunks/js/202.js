@@ -1,320 +1,394 @@
 export const id = 202;
 export const ids = [202];
 export const modules = {
-  9659: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      AdMobSdkAdaptor: () => TD
+  10007: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      BloxdDiscordActivitySdk: () => yI
     });
-    var kD = FD(1717),
-      sD = FD(18),
-      UD = FD(6939),
-      xD = FD(2235),
-      dD = FD(2268),
-      uD = FD(861),
-      pD = FD(9666),
-      zD = FD(1908),
-      jD = FD(1921),
-      tD = FD(1915);
-
-    function eD(DD, JD, FD) {
-      try {
-        (0, jD.reportClientAnalyticsEvent)({
-          type: "milestone",
-          milestone: DD,
-          durationMs: (0, tD.d)(JD, uD.cb),
-          ...void 0 !== FD && {
-            elementValue: FD
-          },
-          ...(0, zD.b)()
-        })
-      } catch (kD) {
-        console.error("App ad milestones failed:", kD)
+    var pI = iI(10011),
+      rI = iI(448),
+      mI = iI(784),
+      EI = iI(2421),
+      gI = iI(1829),
+      wI = iI(12),
+      MI = iI(1576),
+      uI = iI(134),
+      xI = iI(1566),
+      kI = iI(1612),
+      eI = iI(3153);
+    const PI = {
+        Minigames: "Playing",
+        Puzzle: "Solving",
+        Escape: "Escaping",
+        Parkour: "Parkouring",
+        "Cool Parkour": "Parkouring",
+        "Two Player Parkour": "Parkouring",
+        "Clutch Parkour": "Parkouring",
+        "Challenging Parkour": "Parkouring",
+        "Progressive Parkour": "Parkouring",
+        "Themed Parkour": "Parkouring",
+        Obby: "Parkouring",
+        Tower: "Climbing",
+        Roleplay: "Roleplaying",
+        Arena: "Battling",
+        Duels: "Duelling",
+        Shooting: "Shooting",
+        Survival: "Surviving",
+        Simulator: "Grinding",
+        Tycoon: "Building",
+        Clicker: "Clicking",
+        PvE: "Battling",
+        Building: "Building",
+        Horror: "Surviving",
+        "Lucky Block": "Battling",
+        Racing: "Racing",
+        Driving: "Driving",
+        "Cool Build": "Building",
+        Holiday: "Celebrating",
+        Adventure: "Adventuring",
+        Other: "Being mischievous"
+      },
+      DI = {
+        goalRush: "Playing",
+        heroesvbrainrots: "Battling",
+        hideseek: "Playing",
+        bingo: "Playing"
+      };
+    async function LI() {
+      const II = (0, gI.c)(),
+        {
+          verb: JI,
+          title: iI
+        } = await async function(II) {
+          var JI;
+          const iI = "Playing";
+          if ((0, mI.G)(II)) return {
+            verb: iI,
+            title: "Bloxd"
+          };
+          const pI = (0, uI.m)(II);
+          var rI;
+          if (null !== pI) return {
+            verb: null !== (rI = DI[II]) && void 0 !== rI ? rI : PI[pI.type],
+            title: await (0, xI.A)(kI.e.ENGLISH, pI.title)
+          };
+          const EI = await (0, eI.g)(II);
+          return {
+            verb: null !== (JI = EI && PI[EI.gameCategory]) && void 0 !== JI ? JI : iI,
+            title: (null === EI || void 0 === EI ? void 0 : EI.name) || "a Custom World"
+          }
+        }(II.requestedGameNameWithVariation);
+      if ((0, gI.h)(II)) return {
+        primary: `${JI} in a Discord World`
+      };
+      const pI = `${JI} in ${iI}`;
+      return (0, mI.G)(II.lobbyName) ? {
+        primary: pI
+      } : {
+        primary: pI,
+        secondary: `Lobby ${II.lobbyName}`
       }
     }
-    const yD = new Set(["busy", "unsupported", "notInApp"]);
-    const hD = [];
-    let rD = !1;
-
-    function GD(DD) {
-      const JD = hD.find((JD => JD.requestName === DD));
-      void 0 === JD || JD.opened || (JD.opened = !0, eD("app_ad_opened", performance.now() - JD.requestedAtMs))
+    var XI = iI(259);
+    class HI {
+      constructor(II, JI, iI) {
+        this.fetchCount = II, this.subscribeToCount = JI, this.onChange = iI, this.count = null
+      }
+      async start() {
+        this.subscribeToCount((II => {
+          this.set(II)
+        })).catch((II => {
+          console.error("Failed to follow the Discord Activity's participants:", II)
+        }));
+        try {
+          const II = await this.fetchCount();
+          null === this.count && (this.count = II)
+        } catch (II) {
+          console.error("Failed to get the Discord Activity's participants:", II)
+        }
+      }
+      getCount() {
+        return this.count
+      }
+      set(II) {
+        II !== this.count && (this.count = II, this.onChange())
+      }
     }
-
-    function BD(DD, JD, FD, kD, sD) {
-      const UD = performance.now();
-      queueMicrotask((() => {
-        ! function(DD, JD, FD, kD, sD, UD) {
-          eD("app_ad_requested", FD, DD), rD || (rD = !0, (0, xD.observeAppRequestProgress)(GD));
-          const uD = {
-            requestName: JD,
-            requestedAtMs: FD,
-            opened: !1
-          };
-          hD.push(uD);
-          let pD = !1;
-          const zD = () => {
-            !pD && document.hidden && (pD = !0, eD("app_ad_hidden_proxy", performance.now() - FD))
-          };
-          document.addEventListener("visibilitychange", zD);
-          let jD = "error";
-          kD.then((DD => {
-            jD = UD(DD), LD(uD, zD)
-          }), (DD => {
-            jD = function(DD) {
-              return DD instanceof dD.e ? "timeout" === DD.code ? "timeout" : yD.has(DD.code) ? "refused" : "error" : "error"
-            }(DD), LD(uD, zD)
-          })), sD.finally((() => {
-            eD("app_ad_closed", performance.now() - FD, jD)
+    var qI = iI(2565);
+    class hI {
+      constructor(II) {
+        this.discordSdk = II
+      }
+      async getSkus() {
+        const {
+          skus: II
+        } = await (0, qI.e)("getSkus", this.discordSdk.commands.getSkus()), JI = kI.i.get().getCurrentLanguageCode();
+        return II.map((II => {
+          let {
+            id: iI,
+            price: rI
+          } = II;
+          return {
+            id: iI,
+            displayPrice: pI.j.formatPrice(rI, JI)
+          }
+        }))
+      }
+      async getEntitlements() {
+        return (await (0, qI.e)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
+      }
+      startPurchase(II) {
+        return (0, qI.e)("startPurchase", this.discordSdk.commands.startPurchase({
+          sku_id: II
+        }))
+      }
+      async onEntitlementCreated(II) {
+        const JI = JI => {
+          let {
+            entitlement: iI
+          } = JI;
+          II(iI)
+        };
+        return await (0, qI.e)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", JI)), () => {
+          (0, qI.e)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", JI)).catch((II => {
+            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", II)
           }))
-        }(DD, JD, UD, FD, kD, sD)
-      }))
-    }
-
-    function LD(DD, JD) {
-      document.removeEventListener("visibilitychange", JD), hD.splice(hD.indexOf(DD), 1)
-    }(0, pD.d)((function(DD) {
-      return hD.some((JD => JD.opened || DD - JD.requestedAtMs < 15e3))
-    }));
-    var SD = FD(791),
-      fD = FD(6264),
-      nD = FD(424),
-      qD = FD(2471);
-    const ID = Math.random() < .25,
-      cD = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
-      CD = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
-      ZD = new Set(uD.b);
-    class VD {
-      constructor(DD) {
-        this.slotByPlacement = new Map, this.lastEventAtMs = new Map;
-        for (const [JD, FD] of Object.entries(DD)) void 0 !== FD && this.slotByPlacement.set(FD, JD)
-      }
-      requested(DD, JD) {
-        JD ? this.Bj(DD, "load", "superseded", null) : this.lastEventAtMs.set(DD, performance.now())
-      }
-      closed(DD, JD) {
-        JD && this.Bj(DD, "load", "closed", null)
-      }
-      answered(DD, JD, FD, kD) {
-        let {
-          answersLoad: sD,
-          up: UD,
-          ej: xD
-        } = JD;
-        if (!UD && !sD) return;
-        let dD = "refresh";
-        UD ? sD ? dD = "load" : xD && (dD = "hidden") : dD = "late";
-        const uD = function(DD, JD) {
-          var FD, kD;
-          if (DD) return "filled";
-          if (null === JD) return "other";
-          if (cD.has(JD)) return "kept_dropped";
-          const sD = null === (FD = CD.exec(JD)) || void 0 === FD || null === (kD = FD[1]) || void 0 === kD ? void 0 : kD.replaceAll("-", "_");
-          return void 0 !== sD && ZD.has(sD) ? sD : "other"
-        }(FD, kD);
-        this.Bj(DD, dD, uD, kD), this.lastEventAtMs.set(DD, performance.now())
-      }
-      Bj(DD, JD, kD, sD) {
-        const UD = this.slotByPlacement.get(DD);
-        var xD, dD;
-        if (ID && void 0 !== UD) try {
-          var pD;
-          const eD = performance.now();
-          (0, jD.reportClientAnalyticsEvent)({
-            type: "milestone",
-            milestone: "app_banner_answer",
-            durationMs: (0, tD.d)(eD - (null !== (pD = this.lastEventAtMs.get(DD)) && void 0 !== pD ? pD : eD), uD.cb),
-            elementValue: `${UD}:${JD}:${kD}`,
-            ...(0, zD.b)()
-          }), null !== sD && "kept_dropped" !== kD && (xD = `${UD}_${kD}`, dD = sD, Promise.resolve().then((() => FD(2522))).then((DD => {
-            let {
-              reportClientError: JD
-            } = DD;
-            JD("app_banner", dD, xD, !1, 3)
-          }), (DD => {
-            console.warn("App banner answers: couldn't load the error reporter", DD)
-          })))
-        } catch (eD) {
-          console.warn("App banner answers failed:", eD)
         }
       }
     }
-    const bD = {
-      mobileAndroid: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
-          leaderboard_4: "ca-app-pub-5991928098122027/6301601920",
-          leaderboard_5: "ca-app-pub-5991928098122027/7592152779",
-          skyscraper_1: "ca-app-pub-5991928098122027/1026744422",
-          skyscraper_2: "ca-app-pub-5991928098122027/3483866894",
-          square_1: "ca-app-pub-5991928098122027/6381115670"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5726886857",
-        interstitial: "ca-app-pub-5991928098122027/1979213537"
-      },
-      mobileIos: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/4652945503",
-          leaderboard_4: "ca-app-pub-5991928098122027/2921518285",
-          leaderboard_5: "ca-app-pub-5991928098122027/7518781992",
-          skyscraper_1: "ca-app-pub-5991928098122027/8344778507",
-          skyscraper_2: "ca-app-pub-5991928098122027/3781201590",
-          square_1: "ca-app-pub-5991928098122027/2468119924"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5014392212",
-        interstitial: "ca-app-pub-5991928098122027/4405533493"
-      }
-    };
-    class TD extends kD.d {
-      constructor(DD) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.adUnitIds = bD[DD], this.answers = new VD(this.adUnitIds.banners), xD.appBridge.on("ads.bannerStatus", (DD => {
+    var ZI = function(II) {
+        return II.APPLICATION_COMMANDS = "applications.commands", II.IDENTIFY = "identify", II.GUILDS = "guilds", II.READ_DM_CHANNELS = "dm_channels.read", II.WRITE_ACTIVITIES = "rpc.activities.write", II
+      }(ZI || {}),
+      KI = function(II) {
+        return II[II.PLAYING = 0] = "PLAYING", II
+      }(KI || {});
+    class yI {
+      constructor(II) {
+        this.discordSdk = II, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new HI((async () => {
+          const {
+            participants: II
+          } = await (0, qI.e)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
+          return II.length
+        }), (II => (0, qI.e)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (JI => {
           let {
-            placementId: JD,
-            shown: FD,
-            error: kD
-          } = DD;
-          const sD = this.loadsAwaitingAnswer.delete(JD),
-            UD = this.isPlacementUp(JD);
-          if (this.answers.answered(JD, {
-              answersLoad: sD,
-              up: UD,
-              ej: this.isPlacementKept(JD)
-            }, FD, kD), !this.isPlacementUp(JD)) return sD && (0, qD.g)(FD), void console.debug(`AD ${JD}: AdMob banner report for a banner no longer up, ignored: shown=${FD} ${kD}`);
-          const xD = !this.bannerFirstResponseSeen.has(JD);
-          this.bannerFirstResponseSeen.add(JD), FD ? this.filledPlacements.add(JD) : (this.filledPlacements.delete(JD), this.dropKeptAdsOf(JD, kD)), xD ? ((0, qD.g)(FD), FD ? console.log(`AD ${JD}: AdMob banner loaded`) : console.warn(`AD ${JD}: AdMob banner failed to load: ${kD}`)) : FD || console.warn(`AD ${JD}: AdMob banner not shown after its first load: ${kD}`)
-        }))
+            participants: iI
+          } = JI;
+          II(iI.length)
+        })))), (() => {
+          null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
+        })), this.store = void 0, this.store = new hI(II)
       }
       static async setup() {
-        const DD = "mobileIos" === SD.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${DD}`), new TD(DD)
+        console.log("Setting up Discord SDK with client id", MI.b.discordClientID);
+        const II = new pI.c(MI.b.discordClientID, {
+          disableConsoleLogOverride: !0
+        });
+        let JI = !1;
+        setTimeout((() => {
+          JI || (console.warn("Discord SDK took too long to initialize"), (0, EI.reloadBloxd)())
+        }), 15e3), await II.ready(), JI = !0;
+        const iI = new yI(II);
+        return iI.isMobilePlatform() ? (iI.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          iI.applyDiscordSafeAreaNotch()
+        }))) : await iI.encourageHardwareAcceleration(), iI
       }
-      muteGameDuring(DD) {
-        return this.fullScreenAdsInFlight++, sD.e.set({
-          soundOnFromAd: !1
-        }), DD.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (sD.e.set({
-            soundOnFromAd: !0
-          }), UD.e.recoverAudio())
+      async encourageHardwareAcceleration() {
+        try {
+          const {
+            enabled: II
+          } = await (0, qI.e)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
+          II || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (II) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", II)
+        }
+      }
+      async updateActivityDescription(II) {
+        const JI = ++this.activityUpdateId,
+          {
+            primary: iI,
+            secondary: pI
+          } = "homePage" === II ? {
+            primary: "Chilling in the Main Menu",
+            secondary: void 0
+          } : await LI();
+        var rI, mI;
+        JI === this.activityUpdateId && (this.presence = {
+          details: iI,
+          state: pI,
+          partyCap: (rI = "homePage" === II, mI = (0, gI.h)((0, gI.c)()), rI || mI ? XI.b : null)
+        }, await this.sendPresence())
+      }
+      async sendPresence() {
+        if (null === this.authenticatedAccessToken || null === this.presence) return;
+        const {
+          details: II,
+          state: JI,
+          partyCap: iI
+        } = this.presence, pI = (rI = this.participants.getCount(), mI = iI, null === rI || null === mI ? null : [Math.min(rI, mI), mI]);
+        var rI, mI;
+        await (0, qI.e)("setActivity", this.discordSdk.commands.setActivity({
+          activity: {
+            type: KI.PLAYING,
+            details: II,
+            state: JI,
+            assets: {
+              large_image: "icon",
+              large_text: II
+            },
+            timestamps: {
+              start: this.startTime
+            },
+            party: null === pI ? void 0 : {
+              size: pI
+            }
+          }
+        })).catch((JI => {
+          console.error(`Failed to update Discord activity rich presence with description="${II}":`, JI)
         }))
       }
-      playRewarded(DD, JD) {
-        const FD = this.adUnitIds.rewarded,
-          kD = xD.appBridge.request("ads.showRewarded", {
-            placementId: FD
-          });
-        BD("rewarded", "ads.showRewarded", kD, this.muteGameDuring(kD).then((FD => {
-          let {
-            rewarded: kD
-          } = FD;
-          kD ? DD() : JD()
-        }), (DD => {
-          console.warn(`AD ${FD}: AdMob rewarded failed:`, DD), JD()
-        })), (DD => {
-          let {
-            rewarded: JD
-          } = DD;
-          return JD ? "rewarded" : "not_rewarded"
-        }))
+      async invite(II, JI) {
+        try {
+          return await (0, qI.e)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
+        } catch (pI) {
+          console.log("Discord's invite dialog didn't open, so sharing a link instead:", pI)
+        }
+        const {
+          success: iI
+        } = await (0, qI.e)("shareLink", this.discordSdk.commands.shareLink({
+          message: JI,
+          custom_id: null !== II && void 0 !== II ? II : void 0
+        }));
+        return iI ? "share_link" : "share_link_closed"
       }
-      playVideoAd(DD, JD) {
-        const FD = this.adUnitIds.interstitial,
-          kD = xD.appBridge.request("ads.showInterstitial", {
-            placementId: FD
-          });
-        BD(JD, "ads.showInterstitial", kD, this.muteGameDuring(kD).then((() => {
-          DD()
-        }), (JD => {
-          console.warn(`AD ${FD}: AdMob interstitial failed:`, JD), DD()
-        })), (DD => {
-          let {
-            shown: JD
-          } = DD;
-          return JD ? "shown" : "not_shown"
-        }))
+      getLaunchCustomId() {
+        return this.discordSdk.customId
       }
-      renderBanner(DD) {
-        const JD = (0, fD.e)(DD),
-          FD = this.adUnitIds.banners[JD];
-        if (void 0 === FD) return;
-        const kD = document.getElementById(DD.divId);
-        if (!kD) return console.warn(`AD ${JD}: AdMob renderBanner called but div ${DD.divId} is not in DOM`), void this.clearKeptBanner(DD);
-        const sD = kD.getBoundingClientRect(),
-          UD = window.innerWidth,
-          dD = window.innerHeight;
-        if (0 === UD || 0 === dD) return console.warn(`AD ${JD}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(DD);
-        const uD = {
-            x1: nD.d.clamp(sD.left / UD * 100, 0, 100),
-            y1: nD.d.clamp(sD.top / dD * 100, 0, 100),
-            x2: nD.d.clamp(sD.right / UD * 100, 0, 100),
-            y2: nD.d.clamp(sD.bottom / dD * 100, 0, 100)
-          },
-          pD = this.bannerPlacementByBloxdId.get(JD) === FD,
-          zD = this.keptBloxdIds.has(JD) && pD;
-        this.keptBloxdIds.delete(JD), this.bannerPlacementByBloxdId.set(JD, FD), this.renderedDivByBloxdId.set(JD, DD.divId), console.log(`AD ${JD}: AdMob renderBanner placementId=${FD}${zD?" (kept ad)":""} box=`, uD), zD || (this.filledPlacements.delete(FD), this.answers.requested(FD, pD && this.loadsAwaitingAnswer.has(FD)), this.loadsAwaitingAnswer.add(FD), (0, qD.d)("site_sdk")), xD.appBridge.emit("ads.showBanner", {
-          placementId: FD,
-          ...uD
+      getCurrentChannelType() {
+        const {
+          channelId: II,
+          guildId: JI
+        } = this.getCurrentChannelAndGuild();
+        return null !== JI ? rI.b.GUILD : null !== II ? rI.b.DM : null
+      }
+      getRequiredScopeForCurrentChannel() {
+        const II = this.getCurrentChannelType(),
+          JI = [ZI.APPLICATION_COMMANDS, ZI.IDENTIFY, ZI.GUILDS, ZI.WRITE_ACTIVITIES];
+        switch (II) {
+          case rI.b.DM:
+          case rI.b.GUILD:
+            return [...JI];
+          default:
+            throw new Error(`Unknown Discord channel type: ${II}`)
+        }
+      }
+      getCurrentChannelAndGuild() {
+        const {
+          channelId: II,
+          guildId: JI
+        } = this.discordSdk;
+        return {
+          channelId: null !== II && void 0 !== II ? II : null,
+          guildId: null !== JI && void 0 !== JI ? JI : null
+        }
+      }
+      async askDiscordUserForAuthorization() {
+        const II = this.getRequiredScopeForCurrentChannel(),
+          {
+            code: JI
+          } = await (0, qI.e)("authorize", this.discordSdk.commands.authorize({
+            client_id: MI.b.discordClientID,
+            response_type: "code",
+            state: "",
+            prompt: "none",
+            scope: II
+          }));
+        return JI
+      }
+      getCachedAccessToken() {
+        return this.cachedAccessToken
+      }
+      setCachedAccessToken(II) {
+        this.cachedAccessToken = II
+      }
+      isAuthenticatedWith(II) {
+        return this.authenticatedAccessToken === II
+      }
+      registerGuild(II, JI) {
+        this.guildNameCache[II] = JI
+      }
+      async authenticate(II) {
+        await (0, qI.e)("authenticate", this.discordSdk.commands.authenticate({
+          access_token: II
+        }));
+        const JI = null === this.authenticatedAccessToken;
+        this.authenticatedAccessToken = II, JI && this.participants.start().then((() => this.sendPresence()))
+      }
+      async getUserLocale() {
+        try {
+          const {
+            locale: II
+          } = await (0, qI.e)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
+          return II
+        } catch (II) {
+          return console.error("Failed to get user locale from Discord:", II), null
+        }
+      }
+      async getChannelName(II) {
+        return (0, qI.e)("getChannel", this.discordSdk.commands.getChannel({
+          channel_id: II
+        })).then((II => II.name)).catch((() => "Your Current Discord Chat"))
+      }
+      async getDiscordContextFromChannelId(II) {
+        const JI = await this.getChannelName(II);
+        return rI.f.from({
+          type: rI.b.DM,
+          channelId: II,
+          channelName: JI
         })
       }
-      clearBanner(DD) {
-        const JD = (0, fD.e)(DD),
-          FD = this.bannerPlacementByBloxdId.get(JD);
-        if (void 0 === FD) return;
-        const kD = this.renderedDivByBloxdId.get(JD);
-        kD === DD.divId ? (console.log(`AD ${JD}: AdMob clearBanner placementId=${FD}`), this.dropBanner(JD, FD)) : console.log(`AD ${JD}: AdMob clearBanner for ${DD.divId} ignored: the slot's banner is ${kD}'s`)
-      }
-      dropBanner(DD, JD) {
-        this.answers.closed(JD, this.loadsAwaitingAnswer.has(JD)), this.bannerPlacementByBloxdId.delete(DD), this.renderedDivByBloxdId.delete(DD), this.keptBloxdIds.delete(DD), this.bannerFirstResponseSeen.delete(JD), this.filledPlacements.delete(JD), xD.appBridge.emit("ads.hideBanner", {
-          placementId: JD
+      getDiscordContextFromGuildId(II) {
+        const JI = this.guildNameCache[II];
+        return (0, mI.G)(JI) ? null : rI.d.from({
+          type: rI.b.GUILD,
+          guildId: II,
+          guildName: JI
         })
       }
-      isBannerKept(DD) {
-        return this.keptBloxdIds.has((0, fD.e)(DD))
+      async getCurrentDiscordContext() {
+        const {
+          channelId: II,
+          guildId: JI
+        } = this.getCurrentChannelAndGuild();
+        return null !== JI ? this.getDiscordContextFromGuildId(JI) : null !== II ? this.getDiscordContextFromChannelId(II) : null
       }
-      hideKeepingBanner(DD) {
-        const JD = (0, fD.e)(DD),
-          FD = this.bannerPlacementByBloxdId.get(JD);
-        return !(void 0 === FD || !this.filledPlacements.has(FD) || !xD.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(JD), console.log(`AD ${JD}: AdMob hides its banner, keeping the ad, placementId=${FD}`), xD.appBridge.emit("ads.hideBanner", {
-          placementId: FD,
-          keep: !0
-        }), !0)
+      async openExternalLink(II) {
+        await (0, qI.e)("openExternalLink", this.discordSdk.commands.openExternalLink({
+          url: II
+        }))
       }
-      clearKeptBanner(DD) {
-        const JD = (0, fD.e)(DD),
-          FD = this.bannerPlacementByBloxdId.get(JD);
-        this.keptBloxdIds.has(JD) && void 0 !== FD && (console.log(`AD ${JD}: AdMob drops its kept ad, placementId=${FD}`), this.dropBanner(JD, FD))
+      exit(II) {
+        console.log("Exiting Discord Activity:", II), this.discordSdk.close(pI.m.CLOSE_NORMAL, II)
       }
-      isPlacementKept(DD) {
-        for (const JD of this.keptBloxdIds)
-          if (this.bannerPlacementByBloxdId.get(JD) === DD) return !0;
-        return !1
+      isMobilePlatform() {
+        return this.discordSdk.platform === pI.g.MOBILE
       }
-      isPlacementUp(DD) {
-        for (const JD of this.bannerPlacementByBloxdId.values())
-          if (JD === DD) return !0;
-        return !1
+      applyDiscordSafeAreaNotch() {
+        const II = getComputedStyle(document.documentElement),
+          JI = (JI, iI) => {
+            const pI = parseFloat(II.getPropertyValue(`--discord-safe-area-inset-${JI}`));
+            return isNaN(pI) || 0 === iI ? 0 : pI / iI * 100
+          };
+        wI.d.set({
+          notchSize: {
+            top: JI("top", window.innerHeight),
+            right: Math.max(JI("right", window.innerWidth), 7),
+            bottom: 0,
+            left: JI("left", window.innerWidth)
+          }
+        })
       }
-      dropKeptAdsOf(DD, JD) {
-        for (const FD of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(FD) === DD && (console.log(`AD ${FD}: AdMob drops its kept ad (${JD}), placementId=${DD}`), this.dropBanner(FD, DD))
-      }
-      canShowBloxdAd(DD) {
-        return !1
-      }
-    }
-  },
-  9666: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => UD,
-      d: () => sD
-    });
-    let kD = null;
-
-    function sD(DD) {
-      kD = DD
-    }
-
-    function UD(DD) {
-      return null !== kD && kD(DD)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

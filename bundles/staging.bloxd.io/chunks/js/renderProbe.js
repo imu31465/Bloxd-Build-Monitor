@@ -1,17 +1,17 @@
-export const id = 69;
-export const ids = [69];
+export const id = 71;
+export const ids = [71];
 export const modules = {
-  56479: (DD, JD, FD) => {
-    FD.d(JD, {
-      startRenderProbe: () => jD
+  57168: (II, JI, iI) => {
+    iI.d(JI, {
+      startRenderProbe: () => xI
     });
-    var kD = FD(730),
-      sD = FD(6609),
-      UD = FD(1633),
-      xD = FD(6709);
-    const dD = 1e3,
-      uD = 36e5,
-      pD = [{
+    var pI = iI(789),
+      rI = iI(6886),
+      mI = iI(1746),
+      EI = iI(7020);
+    const gI = 1e3,
+      wI = 36e5,
+      MI = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function zD(DD, JD, FD) {
-      var sD, UD;
-      return `${DD}; ${FD?`os ${FD.os}, gpu ${null!==(sD=FD.gpuFamily)&&void 0!==sD?sD:"unknown"} ${null!==(UD=FD.gpuModel)&&void 0!==UD?UD:"unknown"}`:"device unknown"}, version ${kD.e}; ${JD}`
+    function uI(II, JI, iI) {
+      var rI, mI;
+      return `${II}; ${iI?`os ${iI.os}, gpu ${null!==(rI=iI.gpuFamily)&&void 0!==rI?rI:"unknown"} ${null!==(mI=iI.gpuModel)&&void 0!==mI?mI:"unknown"}`:"device unknown"}, version ${pI.c}; ${JI}`
     }
 
-    function jD(DD) {
-      var JD;
-      const FD = null !== (JD = null === DD || void 0 === DD ? void 0 : DD.backend) && void 0 !== JD ? JD : "none";
-      if ("webgl" !== FD) {
-        const DD = (0, xD.f)();
+    function xI(II) {
+      var JI;
+      const iI = null !== (JI = null === II || void 0 === II ? void 0 : II.backend) && void 0 !== JI ? JI : "none";
+      if ("webgl" !== iI) {
+        const II = (0, EI.g)();
         for (const {
-            field: JD
+            field: JI
           }
-          of pD) delete DD[JD];
-        return void(0, UD.h)("renderprobe", `decode and particle probes not run: the renderer is ${FD}, and they read WebGL2's draws`)
+          of MI) delete II[JI];
+        return void(0, mI.k)("renderprobe", `decode and particle probes not run: the renderer is ${iI}, and they read WebGL2's draws`)
       }
-      const kD = (0, xD.f)();
+      const pI = (0, EI.g)();
       for (const {
-          field: jD,
-          name: tD
+          field: xI,
+          name: kI
         }
-        of pD)(0, xD.h)(kD, jD, ["1", "pending"], uD, dD).then((DD => {
-        void 0 !== DD && (0, UD.h)("renderprobe", zD(tD, DD, (0, sD.b)(!1)))
+        of MI)(0, EI.j)(pI, xI, ["1", "pending"], wI, gI).then((II => {
+        void 0 !== II && (0, mI.k)("renderprobe", uI(kI, II, (0, rI.b)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,183 +1,280 @@
 export const id = 129;
 export const ids = [129];
 export const modules = {
-  7616: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      Howl: () => sD.Howl,
-      Howler: () => sD.Howler,
-      howlerOutput: () => uD,
-      howlerResumed: () => qD,
-      musicOutput: () => SD,
-      readyAudioContext: () => cD,
-      resumeHowler: () => nD,
-      whenAudioOutput: () => rD
+  44341: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI,
+      f: () => EI
     });
-    var kD, sD = FD(7620),
-      UD = FD(6184),
-      xD = FD(6942);
-    const dD = sD.Howler,
-      uD = dD;
+    var pI = iI(19);
+    let rI = !1;
 
-    function pD() {
-      var DD, JD;
-      if (dD.ctx || !dD.usingWebAudio || "undefined" === typeof AudioContext || !(0, xD.l)()) return;
-      const FD = navigator.audioSession;
-      let kD;
-      "auto" === (null === FD || void 0 === FD ? void 0 : FD.type) && (FD.type = "ambient");
-      try {
-        kD = new AudioContext({
-          sampleRate: 44100
-        })
-      } catch {
-        return
-      }
-      const sD = kD.createGain();
-      sD.gain.setValueAtTime(dD._muted ? 0 : null !== (DD = dD._volume) && void 0 !== DD ? DD : 1, kD.currentTime), sD.connect(kD.destination), dD.ctx = kD, dD.masterGain = sD, null === (JD = dD._setup) || void 0 === JD || JD.call(dD)
-    }
-    dD._mobileUnloaded = !0;
-    const zD = dD.volume.bind(sD.Howler);
-    dD.volume = function() {
-      return pD(), zD(...arguments)
-    };
-    const jD = dD.mute.bind(sD.Howler);
-    dD.mute = DD => (pD(), jD(DD));
-    const tD = sD.Howl.prototype,
-      eD = tD.init;
-    tD.init = function(DD) {
-      return pD(), eD.call(this, DD)
-    };
-    let yD = [];
-    const hD = dD._setup;
-
-    function rD(DD) {
-      dD.ctx && dD.masterGain ? DD() : yD.push(DD)
+    function mI() {
+      return rI
     }
 
-    function GD() {
-      for (; dD._html5AudioPool.length < dD.html5PoolSize;) {
-        const DD = new Audio;
-        DD._unlocked = !0, dD._releaseHtml5Audio(DD)
-      }
-      for (const JD of dD._howls)
-        if (!JD._webAudio)
-          for (const FD of JD._getSoundIds()) {
-            var DD;
-            const kD = null === (DD = JD._soundById(FD)) || void 0 === DD ? void 0 : DD._node;
-            kD && !kD._unlocked && (kD._unlocked = !0, kD.load())
-          }
+    function EI(II) {
+      rI !== II && (rI = II, pI.p.Mx("replayViewer|videoExportChanged"))
     }
-    dD._setup = function() {
-      if (null === hD || void 0 === hD || hD.call(this), dD.ctx && dD.masterGain && yD.length > 0) {
-        const JD = yD;
-        yD = [];
-        for (const FD of JD) try {
-          FD()
-        } catch (DD) {
-          console.error("Audio output waiter failed", DD)
+  },
+  39455: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => gI,
+      d: () => mI,
+      g: () => rI
+    });
+    let pI = "/";
+
+    function rI(II) {
+      pI = II
+    }
+
+    function mI() {
+      return pI
+    }
+    let EI = !1;
+    async function gI(II, JI) {
+      if (!EI) {
+        EI = !0;
+        try {
+          const [{
+            reloadBloxd: pI
+          }, {
+            NotificationProvider: rI
+          }] = await Promise.all([Promise.resolve().then((() => iI(2421))), Promise.resolve().then((() => iI(1857)))]);
+          if (!II || !0 === await rI.showPromptPopup({
+              title: "Unsaved changes",
+              subtitle: "Exit and lose your unsaved changes?",
+              confirmText: "Exit",
+              destructive: !0,
+              cancelText: "Cancel",
+              unlockPointerKey: "replayExitUnsavedChanges"
+            }).getResult()) return void pI(JI)
+        } catch (pI) {
+          console.error("Leaving the replay failed", pI)
         }
+        EI = !1
       }
-    }, (0, xD.l)() && (dD._unlockAudio = () => {
-      const DD = dD.ctx;
-      if (dD._audioUnlocked || !DD) return;
-      dD.autoUnlock = !1;
-      const JD = DD.createBuffer(1, 1, 22050);
-      dD._scratchBuffer = JD;
-      const FD = new AbortController;
-      let kD = "afterPaint";
-      const sD = () => {
-          var kD;
-          if (dD._audioUnlocked) return;
-          null === (kD = dD._autoResume) || void 0 === kD || kD.call(dD);
-          const sD = DD.createBufferSource();
-          sD.buffer = JD, sD.connect(DD.destination), sD.start(0), DD.resume().catch((() => {})), sD.onended = () => {
-            sD.disconnect(0), dD._audioUnlocked = !0, FD.abort();
-            for (const DD of dD._howls) DD._emit("unlock")
-          }
-        },
-        uD = () => {
-          GD(), sD()
-        },
-        pD = JD => {
-          if (GD(), "inTap" === kD) {
-            if ("running" === DD.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sD()
-          } else "afterPaint" === kD && (kD = "queued", (0, UD.d)(JD.timeStamp, (() => {
-            kD = "inTap", sD()
-          })))
-        };
-      for (const UD of ["touchstart", "touchend"]) document.addEventListener(UD, uD, {
-        capture: !0,
-        signal: FD.signal
-      });
-      for (const UD of xD.b) document.addEventListener(UD, pD, {
-        capture: !0,
-        signal: FD.signal
-      })
+    }
+  },
+  42197: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => kI,
+      d: () => uI,
+      e: () => eI,
+      g: () => xI
     });
-    let BD = 0;
-    const LD = null === (kD = dD._autoSuspend) || void 0 === kD ? void 0 : kD.bind(sD.Howler);
+    var pI = iI(468),
+      rI = iI(1167),
+      mI = iI(1265),
+      EI = iI(32);
+    const gI = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      wI = "playSessionGameNameWithVariation",
+      MI = "wasMatchmakePlayer";
 
-    function SD() {
-      cD();
-      const {
-        ctx: DD,
-        masterGain: JD
-      } = dD;
-      return DD && JD ? {
-        ctx: DD,
-        destination: JD,
-        holdAwake: DD => {
-          var JD, FD;
-          (BD += DD ? 1 : -1, DD) ? null === (JD = dD._autoResume) || void 0 === JD || JD.call(dD): null === (FD = dD._autoSuspend) || void 0 === FD || FD.call(dD)
-        },
-        sleep: () => {
-          var JD;
-          if (BD > 0 || "suspending" === dD.state || "running" !== DD.state) return;
-          fD(), null === (JD = dD._autoSuspend) || void 0 === JD || JD.call(dD);
-          const FD = dD._suspendTimer;
-          if (null === FD || void 0 === FD) return;
-          clearTimeout(FD), dD._suspendTimer = null, dD.state = "suspending";
-          const kD = () => {
-            var DD, JD;
-            (dD.state = "suspended", dD._resumeAfterSuspend) && (delete dD._resumeAfterSuspend, null === (DD = dD._autoResume) || void 0 === DD || DD.call(dD), null === (JD = dD._autoSuspend) || void 0 === JD || JD.call(dD))
-          };
-          DD.suspend().then(kD, kD)
-        },
-        wake: nD
-      } : null
+    function uI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k;
+      (0, mI.j)(II, gI)
     }
 
-    function fD() {
-      dD._suspendTimer && (clearTimeout(dD._suspendTimer), dD._suspendTimer = null)
+    function xI() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k).setItem(MI, !0)
     }
 
-    function nD() {
-      const DD = dD.ctx;
-      if (DD && "running" !== DD.state) {
-        if ("suspending" === dD.state) return dD._resumeAfterSuspend = !0, void DD.resume().catch((() => {}));
-        fD(), DD.resume().then(ID, (() => {}))
+    function kI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k;
+      return (0, mI.d)(II, gI)
+    }
+
+    function eI(II) {
+      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI.k;
+      const iI = (0, mI.d)(JI, gI),
+        uI = function(II) {
+          const JI = II.getItem(wI);
+          return "string" !== typeof JI ? null : JI
+        }(JI),
+        xI = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k).getItem(MI)
+        }(JI);
+      let kI;
+      return kI = null !== iI && null !== uI && (0, mI.g)(JI, gI) && function(II, JI, iI) {
+          const rI = (0, pI.Xb)(II),
+            mI = (0, pI.Xb)(JI),
+            EI = (0, pI.Rb)(II),
+            gI = (0, pI.Rb)(JI);
+          return !(rI !== mI || !iI) || rI === mI && EI === gI
+        }(uI, II, xI) ? iI : (0, rI.e)(), (0, mI.m)(JI, gI, kI), JI.setItem(wI, II),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k).removeItem(MI)
+        }(JI), kI
+    }
+  },
+  44398: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => kI,
+      e: () => gI,
+      h: () => uI,
+      l: () => EI,
+      m: () => wI,
+      p: () => xI
+    });
+    var pI = iI(5879);
+    let rI = null,
+      mI = null;
+
+    function EI(II, JI) {
+      return rI = II, mI = null, wI(JI), () => {
+        rI === II && (rI = null, mI = null)
       }
     }
 
-    function qD() {
-      "suspending" !== dD.state ? ID() : dD._resumeAfterSuspend = !0
+    function gI() {
+      return null === mI ? null : {
+        ...mI
+      }
     }
 
-    function ID() {
-      var DD;
-      dD.state = "running";
-      for (const JD of dD._howls) JD._emit("resume");
-      null === (DD = dD._autoSuspend) || void 0 === DD || DD.call(dD)
+    function wI(II) {
+      var JI;
+      null !== (JI = rI) && void 0 !== JI && JI(II) && (mI = {
+        ...II
+      })
+    }
+    const MI = 1;
+
+    function uI() {
+      return function(II, JI) {
+        return null === II ? JI : null === JI ? II : Math.min(II, JI)
+      }("undefined" === typeof location ? null : function(II) {
+        const JI = new URLSearchParams(II).get("renderDistanceMax");
+        if (null === JI || !/^\d{1,2}$/.test(JI)) return null;
+        const iI = Number(JI);
+        return iI >= 1 && iI <= 64 ? iI : null
+      }(location.search), (0, pI.m)() ? MI : null)
     }
 
-    function cD() {
-      var DD;
-      (dD.volume(), dD.ctx && dD.autoUnlock) && (null === (DD = dD._unlockAudio) || void 0 === DD || DD.call(dD))
+    function xI(II, JI) {
+      return null === JI ? II : {
+        horizontal: Math.min(II.horizontal, JI),
+        vertical: II.vertical
+      }
     }
-    LD && (dD._autoSuspend = () => BD > 0 ? sD.Howler : LD()), Promise.all([FD.e(247), FD.e(246)]).then((() => FD(12608))).catch((DD => {
-      console.error("Button click sound failed to load", DD)
-    }))
+
+    function kI(II, JI) {
+      return null === JI ? II : xI(null !== II && void 0 !== II ? II : {
+        horizontal: 1 / 0,
+        vertical: 1 / 0
+      }, JI)
+    }
+  },
+  7869: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => wI,
+      e: () => mI,
+      f: () => gI
+    });
+    var pI = iI(4343),
+      rI = iI(7873);
+
+    function mI(II) {
+      let {
+        action: JI,
+        flags: iI
+      } = II;
+      return "mid-fire" === JI && 0 !== (iI & pI.d.AltLeftClick)
+    }
+    const EI = new Set;
+
+    function gI(II) {
+      return EI.add(II), () => {
+        EI.delete(II)
+      }
+    }
+
+    function wI(II) {
+      const JI = rI.e[255 & II];
+      if (void 0 === JI) return;
+      const iI = II >>> 8 & 255,
+        mI = {
+          action: JI,
+          down: 0 !== (iI & pI.d.Down),
+          flags: iI,
+          press: II >>> 16
+        };
+      for (const pI of EI) pI(mI)
+    }
+  },
+  44418: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => rI,
+      d: () => mI
+    });
+    let pI = null;
+
+    function rI(II, JI) {
+      pI = {
+        conn: II,
+        reason: JI
+      }
+    }
+
+    function mI(II) {
+      var JI;
+      const iI = (null === (JI = pI) || void 0 === JI ? void 0 : JI.conn) === II ? pI.reason : null;
+      return pI = null, iI
+    }
+  },
+  41741: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => uI,
+      f: () => wI,
+      j: () => gI,
+      n: () => MI
+    });
+    var pI = iI(2692);
+    let rI = null,
+      mI = 0;
+    const EI = new Set;
+
+    function gI() {
+      return rI
+    }
+
+    function wI() {
+      return mI
+    }
+
+    function MI(II) {
+      rI = II, mI++, (0, pI.e)();
+      for (const JI of EI) JI()
+    }
+
+    function uI(II) {
+      EI.add(II)
+    }
+  },
+  44489: (II, JI, iI) => {
+    iI.d(JI, {
+      d: () => mI,
+      f: () => rI
+    });
+    let pI = {
+      fire: () => {},
+      close: () => {}
+    };
+
+    function rI(II) {
+      pI = II
+    }
+
+    function mI() {
+      return pI
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

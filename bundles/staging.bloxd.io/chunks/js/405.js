@@ -1,336 +1,105 @@
 export const id = 405;
 export const ids = [405];
 export const modules = {
-  67026: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      WorldCodeAiOutOfUsage: () => cD
+  57041: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => EI
     });
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(1447),
-      dD = FD(1862),
-      uD = FD(2845),
-      pD = FD(1558),
-      zD = FD(1377),
-      jD = FD(1788),
-      tD = FD(55743),
-      eD = FD(55736),
-      yD = FD(1927),
-      hD = FD(1393),
-      rD = FD(2326);
-    const GD = new class {
-      constructor() {
-        this.unanswered = new Map
-      }
-      async buy(DD, JD) {
-        const FD = await hD.userContextManager.getCurrentUserContext(),
-          kD = this.unanswered.get(FD.whamm),
-          sD = (null === kD || void 0 === kD ? void 0 : kD.gems) === DD && kD.usagePointsPerGem === JD ? kD : {
-            purchaseId: crypto.randomUUID(),
-            gems: DD,
-            usagePointsPerGem: JD
-          };
-        let UD;
-        this.unanswered.set(FD.whamm, sD);
-        try {
-          UD = await yD.b.makeSocialApiRequest("/social/super-bot-xd/top-up", FD, sD, {
-            retries: 2
-          })
-        } catch (xD) {
-          console.warn("AI Helper: a Super Bot.xd top-up got no answer", xD), UD = {
-            outcome: "unreachable"
-          }
-        }
-        switch ("failed" !== UD.outcome && "unreachable" !== UD.outcome && this.unanswered.get(FD.whamm) === sD && this.unanswered.delete(FD.whamm), UD.outcome) {
-          case "toppedUp": {
-            rD.premiumCurrencyWalletStore.refresh();
-            const DD = await tD.R.refresh({
-              fresh: !0
-            });
-            return {
-              ...UD,
-              usageLeft: null === DD ? null : (0, tD.P)(DD)
-            }
-          }
-          case "notEnoughGems":
-            await rD.premiumCurrencyWalletStore.refresh();
-            break;
-          case "rateChanged":
-            await tD.R.refresh({
-              fresh: !0
-            });
-            break;
-          case "failed":
-          case "unreachable":
-            rD.premiumCurrencyWalletStore.refresh(), tD.R.refresh()
-        }
-        return UD
-      }
-    };
-    var BD = FD(55769),
-      LD = FD(2204),
-      SD = FD(2449),
-      fD = FD(1349);
-    const nD = {
-      rateChanged: "superBotXdTopUp:rateChanged",
-      failed: "superBotXdTopUp:failed",
-      unreachable: "superBotXdTopUp:unreachable"
-    };
-
-    function qD(DD) {
-      let {
-        title: JD,
-        typedGems: FD,
-        usagePointsPerGem: sD,
-        topUp: uD,
-        extraButtons: pD,
-        onToppedUp: zD,
-        onNotEnoughGems: jD
-      } = DD;
-      const {
-        t: tD
-      } = (0, xD.I)(), yD = (0, rD.usePremiumCurrencyBalance)(), hD = (0, kD.useRef)(null), [GD, BD] = (0, kD.useState)(null === FD ? null : String(FD)), qD = null !== GD && void 0 !== GD ? GD : String(function(DD) {
-        return Math.max(eD.i, Math.min(100, null !== DD && void 0 !== DD ? DD : 100))
-      }(yD));
-      (0, kD.useEffect)((() => {
-        null === GD && null !== yD && null !== hD.current && (hD.current.value = qD, BD(qD))
-      }), [GD, yD, qD]);
-      const [ID, cD] = (0, kD.useState)(!1), [CD, ZD] = (0, kD.useState)(null), VD = function(DD) {
-        return /^\d+$/.test(DD.trim()) ? Number(DD.trim()) : 0
-      }(qD), bD = VD < eD.i, TD = async () => {
-        if (bD || null === sD || ID) return;
-        cD(!0), ZD(null), BD(qD);
-        const DD = await uD.buy(VD, sD);
-        switch (cD(!1), DD.outcome) {
-          case "toppedUp":
-            return void zD(DD.usageLeft);
-          case "notEnoughGems":
-            return void jD(VD);
-          default:
-            ZD(DD.outcome)
-        }
-      };
-      return (0, fD.jsxs)("div", {
-        className: "WorldCodeAiTopUp",
-        children: [(0, fD.jsxs)("div", {
-          className: "WorldCodeAiTopUpHead",
-          children: [(0, fD.jsx)("span", {
-            className: "WorldCodeAiTopUpTitle",
-            children: JD
-          }), (0, fD.jsxs)("span", {
-            className: "WorldCodeAiTopUpBalance",
-            children: [tD("superBotXdTopUp:youHave"), " ", (0, fD.jsx)(SD.d, {
-              className: "WorldCodeAiGemAmount",
-              amount: yD
-            })]
-          })]
-        }), (0, fD.jsxs)("div", {
-          className: "WorldCodeAiTopUpEntry",
-          children: [(0, fD.jsx)(SD.f, {
-            className: "WorldCodeAiTopUpGem"
-          }), (0, fD.jsx)(LD.b, {
-            domRef: hD,
-            className: "WorldCodeAiTopUpInput",
-            inputMode: "numeric",
-            maxLength: 9,
-            defaultValue: qD,
-            ariaLabel: tD("superBotXdTopUp:gemsToSpend"),
-            onValueChange: DD => {
-              BD(DD), ZD(null)
-            },
-            onEnter: () => {
-              TD()
-            }
-          }), null !== sD && (0, fD.jsx)("span", {
-            className: "WorldCodeAiTopUpPreview",
-            children: tD("superBotXdTopUp:usagePreview", {
-              usage: (iD = VD * sD, (Math.round(100 * iD) / 100).toLocaleString())
-            })
-          })]
-        }), (0, fD.jsx)("div", {
-          className: UD()("WorldCodeAiTopUpRule", bD && "WorldCodeAiTopUpRule-warning"),
-          children: tD("superBotXdTopUp:rule", {
-            min: eD.i
-          })
-        }), null === sD && (0, fD.jsx)("div", {
-          className: "WorldCodeAiTopUpProblem",
-          children: tD("superBotXdTopUp:notSold")
-        }), null !== CD && null !== sD && (0, fD.jsx)("div", {
-          className: "WorldCodeAiTopUpProblem",
-          children: tD(nD[CD])
-        }), (0, fD.jsxs)("div", {
-          className: "WorldCodeAiTopUpButtons",
-          children: [pD, (0, fD.jsx)(dD.q, {
-            className: "WorldCodeAiTopUpBuy",
-            disabled: bD || null === sD,
-            loading: ID,
-            padDefaultFocus: !0,
-            analyticsClick: {
-              id: "ai_helper.super_bot_top_up"
-            },
-            onClick: () => {
-              TD()
-            },
-            children: (0, fD.jsxs)("span", {
-              className: UD()("WorldCodeAiTopUpBuyLabel", ID && "WorldCodeAiTopUpBuyLabel-hidden"),
-              children: [tD("superBotXdTopUp:topUp"), (0, fD.jsx)("span", {
-                children: "\xb7"
-              }), (0, fD.jsx)(SD.d, {
-                amount: VD
-              })]
-            })
-          })]
-        })]
-      });
-      var iD
-    }
-    var ID = FD(55802);
-    FD(67030);
-
-    function cD(DD) {
-      var JD, FD;
-      let {
-        kind: sD,
-        typedGems: eD,
-        onGetHyperRank: yD,
-        onNotEnoughGems: hD,
-        onUseBotXd: rD,
-        onAskChatGpt: LD,
-        onAsk: SD
-      } = DD;
-      const {
-        t: nD
-      } = (0, xD.I)(), cD = (0, tD.U)(), {
-        status: CD,
-        canBuySuperRank: ZD
-      } = cD, VD = null !== (JD = null === (FD = (0, BD.r)()) || void 0 === FD ? void 0 : FD.availability) && void 0 !== JD ? JD : "unavailable", bD = "ok" === VD, TD = null !== LD && ID.k[VD], iD = (0, zD.m)(), [mD, KD] = (0, kD.useState)(null);
-      if (null !== mD) return (0, fD.jsxs)("div", {
-        className: "WorldCodeAiOutOfUsage",
-        children: [(0, fD.jsx)(pD.c, {
-          children: nD("superBotXdTopUp:topUpTitle")
-        }), (0, fD.jsxs)("div", {
-          className: "WorldCodeAiOutOfUsageDone",
-          children: [(0, fD.jsx)(jD.e, {
-            name: "check",
-            className: "WorldCodeAiOutOfUsageDoneIcon"
-          }), (0, fD.jsx)("span", {
-            children: null === mD.usageLeft ? nD("superBotXdTopUp:doneNoCount") : nD("superBotXdTopUp:done", {
-              left: mD.usageLeft
-            })
-          })]
-        }), (0, fD.jsx)(dD.q, {
-          className: "WorldCodeAiOutOfUsageButton",
-          padDefaultFocus: !0,
-          onClick: SD,
-          children: nD("superBotXdTopUp:ask")
-        })]
-      });
-      const ED = (0, tD.L)(CD, cD),
-        YD = (DD, JD) => (0, fD.jsx)(qD, {
-          title: DD,
-          typedGems: eD,
-          usagePointsPerGem: ED ? CD.usagePointsPerGem : null,
-          topUp: GD,
-          onToppedUp: DD => {
-            KD({
-              usageLeft: DD
-            })
-          },
-          onNotEnoughGems: hD,
-          extraButtons: JD && MD
-        }),
-        MD = (bD || TD) && (0, fD.jsxs)(fD.Fragment, {
-          children: [bD && (0, fD.jsx)(dD.l, {
-            analyticsClick: {
-              id: "ai_helper.super_bot_use_bot_xd"
-            },
-            onClick: rD,
-            children: nD("superBotXdTopUp:useBotXd")
-          }), TD && (0, fD.jsx)(dD.l, {
-            analyticsClick: {
-              id: "ai_helper.super_bot_ask_chatgpt"
-            },
-            onClick: LD,
-            children: nD("superBotXdTopUp:askChatGpt")
-          })]
-        }),
-        ND = (0, fD.jsxs)(dD.w, {
-          className: "WorldCodeAiOutOfUsageButton",
-          analyticsClick: {
-            id: "ai_helper.super_bot_get_hyper_rank"
-          },
-          onClick: yD,
-          children: [(0, fD.jsx)(uD.e, {}), " ", nD("homePage:getHyperRank")]
-        }),
-        aD = "outOfUsage" === sD && !1 === (null === CD || void 0 === CD ? void 0 : CD.isSuper) && !0 === ZD,
-        RD = aD && ED,
-        HD = null !== CD && void 0 !== CD && CD.isSuper ? (0, tD.H)(CD.resetsAt, Date.now()) : null;
-      return (0, fD.jsxs)("div", {
-        className: UD()("WorldCodeAiOutOfUsage", RD && !iD && "WorldCodeAiOutOfUsage-columns"),
-        children: [(0, fD.jsx)(pD.c, {
-          children: nD("topUp" === sD ? "superBotXdTopUp:topUpTitle" : "superBotXdTopUp:outOfUsageTitle")
-        }), aD && (0, fD.jsx)("p", {
-          className: "WorldCodeAiOutOfUsageText",
-          children: nD("noUsageLeft" === CD.availability ? "superBotXdTopUp:outOfUsage" : "superBotXdTopUp:getUsage")
-        }), aD && iD && (0, fD.jsxs)(fD.Fragment, {
-          children: [(0, fD.jsxs)("div", {
-            className: "WorldCodeAiOutOfUsageHyper",
-            children: [ND, (0, fD.jsx)("span", {
-              className: "WorldCodeAiOutOfUsageMuted",
-              children: nD("superBotXdTopUp:hyperRankPitch")
-            })]
-          }), RD && (0, fD.jsxs)(fD.Fragment, {
-            children: [(0, fD.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageOr",
-              children: nD("superBotXdTopUp:or")
-            }), YD(nD("superBotXdTopUp:topUpWithGems"), !1)]
-          })]
-        }), aD && !iD && (0, fD.jsxs)("div", {
-          className: "WorldCodeAiOutOfUsageColumns",
-          children: [(0, fD.jsxs)("div", {
-            className: "WorldCodeAiOutOfUsageColumn",
-            children: [(0, fD.jsxs)("div", {
-              className: "WorldCodeAiOutOfUsageColumnTitle",
-              children: [(0, fD.jsx)(uD.e, {}), " ", nD("homePage:hyperRank")]
-            }), (0, fD.jsx)("span", {
-              className: "WorldCodeAiOutOfUsageMuted",
-              children: nD("superBotXdTopUp:hyperRankPitch")
-            }), (0, fD.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageColumnFoot",
-              children: ND
-            })]
-          }), RD && (0, fD.jsxs)(fD.Fragment, {
-            children: [(0, fD.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageOr WorldCodeAiOutOfUsageOr-vertical",
-              children: nD("superBotXdTopUp:or")
-            }), (0, fD.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageColumn",
-              children: YD(nD("superBotXdTopUp:superGems"), !1)
-            })]
-          })]
-        }), aD && MD && (0, fD.jsx)("div", {
-          className: "WorldCodeAiOutOfUsageWays",
-          children: MD
-        }), "topUp" === sD && YD(nD("superBotXdTopUp:superGems"), !1), !aD && "outOfUsage" === sD && (0, fD.jsxs)(fD.Fragment, {
-          children: [(0, fD.jsxs)("div", {
-            className: "WorldCodeAiOutOfUsageCard",
-            children: [(0, fD.jsx)(jD.e, {
-              name: "hourglass"
-            }), (0, fD.jsxs)("div", {
-              className: "WorldCodeAiOutOfUsageCardText",
-              children: [(0, fD.jsx)("b", {
-                children: nD(null !== CD && void 0 !== CD && CD.isSuper ? "superBotXdTopUp:weekUsedUp" : "superBotXdTopUp:outOfUsage")
-              }), null !== HD && (0, fD.jsx)("span", {
-                children: HD
-              })]
-            })]
-          }), YD(nD("superBotXdTopUp:topUpWithGems"), !0)]
-        })]
-      })
+    var pI = iI(43466);
+    const rI = "clipPlaneVertex",
+      mI = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    pI.b.IncludesShadersStoreWGSL[rI] || (pI.b.IncludesShadersStoreWGSL[rI] = mI);
+    const EI = {
+      name: rI,
+      shader: mI
     }
   },
-  67030: () => {}
+  57009: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => EI
+    });
+    var pI = iI(43466);
+    const rI = "clipPlaneVertexDeclaration",
+      mI = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    pI.b.IncludesShadersStoreWGSL[rI] || (pI.b.IncludesShadersStoreWGSL[rI] = mI);
+    const EI = {
+      name: rI,
+      shader: mI
+    }
+  },
+  57047: (II, JI, iI) => {
+    iI.d(JI, {
+      c: () => EI
+    });
+    var pI = iI(43466);
+    const rI = "fogVertex",
+      mI = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    pI.b.IncludesShadersStoreWGSL[rI] || (pI.b.IncludesShadersStoreWGSL[rI] = mI);
+    const EI = {
+      name: rI,
+      shader: mI
+    }
+  },
+  57018: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => EI
+    });
+    var pI = iI(43466);
+    const rI = "fogVertexDeclaration",
+      mI = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    pI.b.IncludesShadersStoreWGSL[rI] || (pI.b.IncludesShadersStoreWGSL[rI] = mI);
+    const EI = {
+      name: rI,
+      shader: mI
+    }
+  },
+  57020: (II, JI, iI) => {
+    iI.d(JI, {
+      e: () => EI
+    });
+    var pI = iI(43466);
+    const rI = "logDepthDeclaration",
+      mI = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    pI.b.IncludesShadersStoreWGSL[rI] || (pI.b.IncludesShadersStoreWGSL[rI] = mI);
+    const EI = {
+      name: rI,
+      shader: mI
+    }
+  },
+  57052: (II, JI, iI) => {
+    iI.d(JI, {
+      b: () => EI
+    });
+    var pI = iI(43466);
+    const rI = "logDepthVertex",
+      mI = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    pI.b.IncludesShadersStoreWGSL[rI] || (pI.b.IncludesShadersStoreWGSL[rI] = mI);
+    const EI = {
+      name: rI,
+      shader: mI
+    }
+  },
+  69229: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      particlesVertexShaderWGSL: () => eI
+    });
+    var pI = iI(43466),
+      rI = iI(57009),
+      mI = iI(57018),
+      EI = iI(57020),
+      gI = iI(57041),
+      wI = iI(57047),
+      MI = iI(57052);
+    const uI = "particlesVertexShader",
+      xI = "attribute position: vec3f;attribute color: vec4f;attribute angle: f32;attribute size: vec2f;\n#ifdef ANIMATESHEET\nattribute cellIndex: f32;\n#endif\n#ifndef BILLBOARD\nattribute direction: vec3f;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute direction: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nattribute remapData: vec4f;\n#endif\nattribute offset: vec2f;uniform view: mat4x4f;uniform projection: mat4x4f;uniform translationPivot: vec2f;\n#ifdef PREPASS\nuniform cameraInfo: vec2f;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform inverseEmitterWM: mat4x4f;uniform geometryWorldOffset: vec3f;\n#endif\n#ifdef PREPASS_POSITION\nvarying vGeometryPositionW: vec3f;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vGeometryNormalW: vec3f;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vGeometryNormalV: vec3f;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition: vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform particlesInfos: vec3f; \n#endif\nvarying vUV: vec2f;varying vColor: vec4f;\n#ifdef POSITIONW_AS_VARYING\nvarying vPositionW: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nvarying remapRanges: vec4f;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform invView: mat4x4f;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform eyePosition: vec3f;\n#endif\nfn rotate(yaxis: vec3f,rotatedCorner: vec3f)->vec3f {var xaxis: vec3f=normalize(cross( vec3f(0.,1.0,0.),yaxis));var zaxis: vec3f=normalize(cross(yaxis,xaxis));var row0: vec3f= vec3f(xaxis.x,xaxis.y,xaxis.z);var row1: vec3f= vec3f(yaxis.x,yaxis.y,yaxis.z);var row2: vec3f= vec3f(zaxis.x,zaxis.y,zaxis.z);var rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nfn rotateAlign(toCamera: vec3f,rotatedCorner: vec3f)->vec3f {var normalizedToCamera: vec3f=normalize(toCamera);var normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(vertexInputs.direction),normalizedToCamera));var row0: vec3f= vec3f(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);var row2: vec3f= vec3f(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvar row1: vec3f=normalize(vertexInputs.direction);\n#else\nvar crossProduct: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));var row1: vec3f= vec3f(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nvar rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\nfn stretchedNormal(toCamera: vec3f,stretchDirection: vec3f)->vec3f {let normalizedToCamera: vec3f=normalize(toCamera);let normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nlet row1: vec3f=normalize(stretchDirection);\n#else\nlet row1: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvar cornerPos: vec2f;var vPositionW: vec3f;\n#ifdef PREPASS\nvar geometryNormalW: vec3f;\n#endif\ncornerPos=( vec2f(vertexInputs.offset.x-0.5,vertexInputs.offset.y -0.5)-uniforms.translationPivot)*vertexInputs.size;\n#ifdef BILLBOARD\nvar rotatedCorner: vec3f;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=vertexInputs.position-uniforms.eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var toCamera: vec3f=vertexInputs.position-uniforms.eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,vertexInputs.direction);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var viewPos: vec3f=(uniforms.view* vec4f(vertexInputs.position,1.0)).xyz+rotatedCorner;vPositionW=(uniforms.invView* vec4f(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((uniforms.invView*vec4f(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nvertexOutputs.remapRanges=vertexInputs.remapData;\n#endif\nvertexOutputs.position=uniforms.projection* vec4f(viewPos,1.0);\n#else\nvar rotatedCorner: vec3f;rotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=normalize(vertexInputs.direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\nvertexOutputs.position=uniforms.projection*uniforms.view* vec4f(vPositionW,1.0);\n#endif\nvertexOutputs.vColor=vertexInputs.color;\n#ifdef ANIMATESHEET\nvar rowOffset: f32=floor(vertexInputs.cellIndex*uniforms.particlesInfos.z);var columnOffset: f32=vertexInputs.cellIndex-rowOffset/uniforms.particlesInfos.z;var uvScale: vec2f=uniforms.particlesInfos.xy;var uvOffset: vec2f= vec2f(vertexInputs.offset.x ,1.0-vertexInputs.offset.y);vertexOutputs.vUV=(uvOffset+ vec2f(columnOffset,rowOffset))*uvScale;\n#else\nvertexOutputs.vUV=vertexInputs.offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvar worldPos: vec4f= vec4f(vPositionW,1.0);\n#endif\n#ifdef POSITIONW_AS_VARYING\nvertexOutputs.vPositionW=vPositionW;\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nlet geometryViewPosition: vec4f=uniforms.view*vec4f(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvar geometryNormalV=normalize((uniforms.view*vec4f(geometryNormalW,0.0)).xyz);let geometryViewDirection=select(vec3f(0.0,0.0,geometryViewPosition.z),geometryViewPosition.xyz,uniforms.projection[3][3]==0.0);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvertexOutputs.vGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvertexOutputs.vGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvertexOutputs.vGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvar geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=vertexInputs.position+(uniforms.invView*vec4f(rotatedCorner,0.0)).xyz;\n#endif\nvertexOutputs.vPosition=(uniforms.inverseEmitterWM*vec4f(geometryRenderPosition-uniforms.geometryWorldOffset,1.0)).xyz;\n#else\nvertexOutputs.vPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=(geometryViewPosition.z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    pI.b.ShadersStoreWGSL[uI] || (pI.b.ShadersStoreWGSL[uI] = xI);
+    const kI = [rI.e, mI.e, EI.e, gI.e, wI.c, MI.b];
+    for (const PI of kI) pI.b.IncludesShadersStoreWGSL[PI.name] || (pI.b.IncludesShadersStoreWGSL[PI.name] = PI.shader);
+    const eI = {
+      name: uI,
+      shader: xI
+    }
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

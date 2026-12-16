@@ -1,789 +1,199 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  41720: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      isMoreOptionsInFooter: () => OD,
-      isOnboardingShort: () => QD,
-      showOnboardingPopup: () => XD
+  38496: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      RENDERER_STORAGE_KEY: () => wI,
+      checkShaderPackPreset: () => PI,
+      parseHarnessParams: () => uI,
+      parseShaderPack: () => LI,
+      sceneWithWorldParams: () => qI
     });
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(1447),
-      dD = FD(1545),
-      uD = FD(1748),
-      pD = FD(2974),
-      zD = FD(1862),
-      jD = FD(1558),
-      tD = FD(1127),
-      eD = FD(6501),
-      yD = FD(1984),
-      hD = FD(424),
-      rD = FD(1978),
-      GD = FD(2428),
-      BD = FD(1393),
-      LD = FD(38963),
-      SD = FD(4108),
-      fD = FD(3016),
-      nD = FD(1385),
-      qD = FD(1788),
-      ID = FD(1349);
-    const cD = "OnboardingMorePanel";
-
-    function CD(DD) {
-      let {
-        open: JD,
-        onToggle: FD
-      } = DD;
-      const {
-        t: kD
-      } = (0, xD.I)();
-      return (0, ID.jsxs)("button", {
-        type: "button",
-        className: "OnboardingMoreOptions",
-        "aria-expanded": JD,
-        "aria-controls": JD ? cD : void 0,
-        onClick: () => {
-          JD || (0, eD.j)("more"), FD()
-        },
-        children: [kD("homePage:onboardingMoreOptions"), (0, ID.jsx)(qD.e, {
-          name: JD ? "caret-up" : "caret-down"
-        })]
-      })
-    }
-    const ZD = Object.entries(yD.d).filter((DD => {
-      let [, JD] = DD;
-      return "default" === JD.cosmeticPack
-    }));
-
-    function VD(DD) {
-      return rD.e.default.colourGroups[DD].colours.map(((DD, JD) => {
-        let {
-          rbg: FD,
-          order: kD
-        } = DD;
-        return {
-          rbg: FD,
-          order: kD,
-          index: JD
-        }
-      })).sort(((DD, JD) => DD.order - JD.order))
-    }
-    const bD = VD("eyes"),
-      TD = VD("skin");
-
-    function iD(DD, JD) {
-      var FD;
-      if (void 0 === JD || "default" !== (null === (FD = (0, GD.m)(DD, JD)) || void 0 === FD ? void 0 : FD.cosmeticPack)) return null;
-      const kD = (0, GD.j)(JD);
-      return kD && [kD[0], Number(kD[1])]
-    }
-
-    function mD(DD, JD, FD) {
-      return `${DD}_${JD}_${FD}`
-    }
-
-    function KD(DD) {
-      let {
-        label: JD,
-        colours: FD,
-        picked: kD,
-        onPick: sD
-      } = DD;
-      const {
-        t: dD
-      } = (0, xD.I)();
-      return (0, ID.jsxs)("div", {
-        className: "OnboardingColours",
-        children: [(0, ID.jsx)("div", {
-          className: "OnboardingColoursLabel",
-          children: JD
-        }), (0, ID.jsx)("div", {
-          className: "OnboardingSwatches",
-          role: "radiogroup",
-          "aria-label": JD,
-          children: FD.map(((DD, JD) => {
-            let {
-              rbg: FD,
-              index: xD
-            } = DD;
-            return (0, ID.jsx)("button", {
-              type: "button",
-              className: UD()("OnboardingSwatch", {
-                OnboardingSwatchSelected: xD === kD
-              }),
-              style: {
-                backgroundColor: `rgb(${FD.join(",")})`
-              },
-              role: "radio",
-              "aria-checked": xD === kD,
-              "aria-label": dD("homePage:onboardingColour", {
-                number: JD + 1
-              }),
-              onClick: () => {
-                sD(xD)
-              }
-            }, xD)
-          }))
-        })]
-      })
-    }
-
-    function ED(DD) {
-      let {
-        moreOptions: JD,
-        onToggleMoreOptions: FD,
-        moreOptionsBelowPresets: sD
-      } = DD;
-      const {
-        t: dD
-      } = (0, xD.I)(), {
-        userContext: uD,
-        isUserContextUpdating: pD
-      } = (0, nD.b)(), [, zD] = (0, kD.useReducer)((DD => DD + 1), 0), jD = (0, kD.useRef)({}), tD = (0, kD.useRef)(null), yD = (0, kD.useRef)({}), rD = (0, fD.b)(), GD = {
-        ...uD.getPlayerCosmetics(),
-        ...tD.current
-      }, qD = (0, kD.useRef)(null);
-      (0, kD.useEffect)((() => {
-        var DD;
-        JD && (null === (DD = qD.current) || void 0 === DD || DD.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [JD]);
-      const VD = (DD, JD) => {
-          (0, LD.c)(DD, Object.entries(JD)), rD.current ? zD() : DD.publishUpdateIfCurrent()
-        },
-        ED = function(DD) {
-          let {
-            isDefault: JD = !1
-          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const FD = {
-            ...!pD && uD.isLoggedIn() ? yD.current : tD.current,
-            ...DD
-          };
-          if (!pD) return tD.current = null, yD.current = {}, void VD(uD, FD);
-          tD.current = FD, JD || (yD.current = {
-            ...yD.current,
-            ...DD
-          }), zD(), BD.userContextManager.getCurrentUserContext().then((DD => {
-            if (tD.current !== FD) return;
-            tD.current = null;
-            const JD = yD.current;
-            yD.current = {};
-            const kD = DD.isLoggedIn() ? JD : FD;
-            0 !== Object.keys(kD).length ? VD(DD, kD) : rD.current && zD()
-          })).catch((DD => {
-            console.warn("Couldn't put on the onboarding look held for the account", DD), tD.current === FD && (tD.current = null, yD.current = {}, rD.current && zD())
-          }))
-        },
-        YD = (0, kD.useRef)(!1);
-      (0, kD.useEffect)((() => {
-        YD.current || (YD.current = !0, !pD && uD.isLoggedIn() || ED((0, hD.sc)(ZD)[1].cosmetics, {
-          isDefault: !0
-        }))
-      }), []), (0, kD.useEffect)((() => () => {
-        uD.publishUpdateIfCurrent()
-      }), [uD]);
-      const MD = iD("eyes", GD.eyes),
-        ND = iD("skin", GD.skin);
-      return (0, ID.jsxs)(ID.Fragment, {
-        children: [(0, ID.jsx)("div", {
-          className: "OnboardingPresets",
-          children: ZD.map(((DD, JD) => {
-            let [FD, {
-              cosmetics: kD
-            }] = DD;
-            const sD = function(DD, JD) {
-              return Object.entries(JD).every((JD => {
-                let [FD, kD] = JD;
-                return "skin" === FD || ("eyes" === FD ? (null === (sD = iD("eyes", DD.eyes)) || void 0 === sD ? void 0 : sD[0]) === (null === (UD = iD("eyes", kD)) || void 0 === UD ? void 0 : UD[0]) : DD[FD] === kD);
-                var sD, UD
-              }))
-            }(GD, kD);
-            return (0, ID.jsx)("button", {
-              type: "button",
-              className: UD()("OnboardingPreset", {
-                OnboardingPresetSelected: sD
-              }),
-              "aria-label": dD("homePage:onboardingPreset", {
-                number: JD + 1
-              }),
-              "aria-pressed": sD,
-              onClick: () => {
-                (0, eD.j)(`preset.${FD}`);
-                const {
-                  eyes: DD,
-                  skin: JD
-                } = jD.current;
-                ED({
-                  ...kD,
-                  ...void 0 !== DD && {
-                    eyes: mD("eyes", iD("eyes", kD.eyes)[0], DD)
-                  },
-                  ...void 0 !== JD && {
-                    skin: mD("skin", "0", JD)
-                  }
-                })
-              },
-              children: (0, ID.jsx)("div", {
-                className: "OnboardingPresetImage",
-                style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${FD}_preview.png)`
-                }
-              })
-            }, FD)
-          }))
-        }), sD && (0, ID.jsx)(CD, {
-          open: JD,
-          onToggle: FD
-        }), JD && (0, ID.jsxs)("div", {
-          ref: qD,
-          id: cD,
-          className: "OnboardingMore",
-          children: [(0, ID.jsx)("div", {
-            className: "OnboardingMorePreview",
-            children: (0, ID.jsx)(SD.b, {
-              cosmetics: GD
-            })
-          }), (0, ID.jsxs)("div", {
-            className: "OnboardingMoreColours",
-            children: [(0, ID.jsx)(KD, {
-              label: dD("homePage:onboardingEyeColour"),
-              colours: bD,
-              picked: null === MD || void 0 === MD ? void 0 : MD[1],
-              onPick: DD => {
-                var JD;
-                (0, eD.j)("eyes"), jD.current.eyes = DD, ED({
-                  eyes: mD("eyes", null !== (JD = null === MD || void 0 === MD ? void 0 : MD[0]) && void 0 !== JD ? JD : "0", DD)
-                })
-              }
-            }), (0, ID.jsx)(KD, {
-              label: dD("homePage:onboardingSkinColour"),
-              colours: TD,
-              picked: null === ND || void 0 === ND ? void 0 : ND[1],
-              onPick: DD => {
-                (0, eD.j)("skin"), jD.current.skin = DD, ED({
-                  skin: mD("skin", "0", DD)
-                })
-              }
-            })]
-          })]
-        })]
-      })
-    }
-    var YD = FD(916),
-      MD = FD(105),
-      ND = FD(2961);
-
-    function aD(DD) {
-      let {
-        disabled: JD,
-        loading: FD,
-        onPress: kD,
-        withIcon: sD
-      } = DD;
-      const {
-        t: UD
-      } = (0, xD.I)();
-      return (0, ID.jsxs)(zD.h, {
-        className: "OnboardingSignInButton",
-        disabled: JD,
-        loading: FD,
-        onClick: kD,
-        children: [sD && (0, ID.jsx)(qD.e, {
-          name: "user"
-        }), UD("appPrompts:signInAction")]
-      })
-    }
-
-    function RD(DD) {
-      const {
-        t: JD
-      } = (0, xD.I)();
-      return (0, ID.jsxs)("div", {
-        className: "OnboardingSignIn",
-        children: [(0, ID.jsx)(qD.e, {
-          className: "OnboardingSignInIcon",
-          name: "user"
-        }), (0, ID.jsxs)("div", {
-          className: "OnboardingSignInText",
-          children: [(0, ID.jsx)("span", {
-            children: JD("appPrompts:signInTitle")
-          }), (0, ID.jsx)("span", {
-            className: "OnboardingSignInOptional",
-            children: JD("appPrompts:optional")
-          })]
-        }), (0, ID.jsx)(aD, {
-          ...DD,
-          withIcon: !1
-        })]
-      })
-    }
-    var HD = FD(1517),
-      oD = FD(18),
-      gD = FD(38343),
-      vD = FD(1875),
-      PD = FD(2204);
-
-    function lD(DD) {
-      const {
-        t: JD
-      } = (0, xD.I)(), {
-        userContext: FD,
-        isUserContextUpdating: sD
-      } = (0, nD.b)(), UD = sD ? null : FD.getPlayerName(), dD = (0, kD.useRef)(null), [uD, pD] = (0, kD.useState)((() => null === UD ? (0, HD.h)() : null)), [jD, tD] = (0, kD.useState)(null), [yD, hD] = (0, kD.useState)(!1), [rD, GD] = (0, kD.useState)(!1), BD = (0, kD.useRef)("ej"), LD = (0, fD.b)(), SD = (0, kD.useRef)(null !== uD), cD = (0, kD.useRef)(!1), CD = (0, kD.useRef)(null), ZD = null !== uD && void 0 !== uD ? uD : UD, VD = (0, kD.useRef)(null), bD = DD => {
-        dD.current && (dD.current.value = DD), pD(DD)
-      }, TD = (0, kD.useRef)(!1);
-      (0, kD.useEffect)((() => {
-        var DD, JD;
-        !rD && TD.current && (TD.current = !1, null === (DD = dD.current) || void 0 === DD || DD.focus(), null === (JD = dD.current) || void 0 === JD || JD.select())
-      }), [rD]);
-      const iD = (0, kD.useRef)(null);
-      (0, kD.useEffect)((() => {
-        var DD;
-        null !== jD && (null === (DD = iD.current) || void 0 === DD || DD.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [jD]);
-      const mD = (DD, JD) => {
-        const FD = document.activeElement === dD.current || TD.current;
-        GD(!0), tD(null), DD.then((DD => {
-          LD.current && (GD(!1), TD.current = FD, JD(DD))
-        }))
+    const pI = 72e4,
+      rI = {
+        dawn: 675,
+        sunrise: 697.5,
+        day: 0,
+        midday: 195,
+        afternoon: 195,
+        evening: 390,
+        sunset: 412.5,
+        dusk: 390,
+        night: 435,
+        midnight: 555
       };
-      (0, kD.useEffect)((() => {
-        var DD, JD;
-        oD.e.get("isTouchScreen") || (null === (DD = dD.current) || void 0 === DD || DD.focus(), null === (JD = dD.current) || void 0 === JD || JD.select())
-      }), []);
-      const KD = () => {
-          (0, eD.n)(BD.current), DD()
-        },
-        ED = (DD, JD) => {
-          var FD, kD;
-          if (CD.current === DD) return BD.current = null !== (FD = null === (kD = VD.current) || void 0 === kD ? void 0 : kD.outcome) && void 0 !== FD ? FD : "ej", void KD();
-          CD.current = DD, tD(JD)
-        },
-        YD = DD => "refused" === DD.outcome ? DD.message : JD((0, gD.f)(DD.failure)),
-        MD = DD => !(DD.length >= HD.p) && (tD({
-          kind: "error",
-          message: JD("homePage:changeNameMinLengthError", {
-            length: HD.p
-          })
-        }), !0),
-        ND = DD => {
-          var kD, sD, xD;
-          DD.toLowerCase() !== (null === (kD = null !== (sD = null === (xD = VD.current) || void 0 === xD ? void 0 : xD.name) && void 0 !== sD ? sD : UD) || void 0 === kD ? void 0 : kD.toLowerCase()) ? MD(DD) || mD((0, gD.c)(FD, DD), (FD => {
-            "taken" !== FD.outcome ? "refused" !== FD.outcome && "failed" !== FD.outcome ? FD.name !== DD ? (BD.current = "suffixed", VD.current = {
-              name: FD.name,
-              outcome: BD.current
-            }, bD(FD.name), tD({
-              kind: "suffixed",
-              taken: DD,
-              name: FD.name
-            })) : KD() : ED(DD, {
-              kind: "error",
-              message: YD(FD)
-            }) : ED(DD, {
-              kind: "error",
-              message: JD("homePage:onboardingNameAllTaken")
-            })
-          })) : KD()
-        };
-      (0, kD.useEffect)((() => {
-        if (!rD || null !== UD || !cD.current) return;
-        const DD = setTimeout((() => {
-          cD.current = !1, GD(!1), ED(ZD, {
-            kind: "noAccount"
-          })
-        }), 2e4);
-        return () => {
-          clearTimeout(DD)
-        }
-      }), [rD, UD]), (0, kD.useEffect)((() => {
-        if (null === UD) return;
-        const DD = SD.current && "ej" === BD.current && FD.isLoggedIn();
-        SD.current = !1, CD.current = null, "noAccount" === (null === jD || void 0 === jD ? void 0 : jD.kind) && tD(null), DD && bD(UD), cD.current && (cD.current = !1, GD(!1), ND(DD ? UD : ZD))
-      }), [UD]);
-      const aD = "error" === (null === jD || void 0 === jD ? void 0 : jD.kind) ? jD.message : "noAccount" === (null === jD || void 0 === jD ? void 0 : jD.kind) ? JD("homePage:onboardingNameNoAccount") : null;
-      return {
-        field: (0, ID.jsxs)("div", {
-          className: "OnboardingNameField",
-          ref: iD,
-          onFocus: DD => {
-            DD.target === dD.current && hD(!0)
-          },
-          children: [(0, ID.jsx)("div", {
-            className: "OnboardingSubtitle",
-            children: JD("general:name")
-          }), null === ZD && (0, ID.jsx)(vD.c, {}), null !== ZD && (0, ID.jsxs)("div", {
-            className: "OnboardingNameRow",
-            children: [(0, ID.jsx)(PD.b, {
-              className: "OnboardingNameInput",
-              ariaLabel: JD("general:name"),
-              maxLength: HD.l,
-              defaultValue: ZD,
-              domRef: dD,
-              forcedText: rD ? ZD : null,
-              onEnter: () => {
-                var DD;
-                null === (DD = dD.current) || void 0 === DD || DD.blur()
-              },
-              onValueChange: DD => {
-                const FD = (0, HD.w)(DD);
-                FD !== DD && dD.current && (dD.current.value = FD), tD(FD !== DD ? {
-                  kind: "error",
-                  message: JD("homePage:nameCharacters")
-                } : null), FD !== ZD && (BD.current = "changed"), pD(FD)
-              }
-            }), (0, ID.jsx)(zD.h, {
-              className: "OnboardingRandomName",
-              ariaLabel: JD("homePage:onboardingRandomName"),
-              disabled: rD,
-              onClick: () => {
-                (() => {
-                  if (tD(null), null === UD || FD.isLoggedIn()) return bD((0, HD.h)()), void(BD.current = "rolled");
-                  mD((0, gD.k)(FD), (DD => {
-                    var JD, kD;
-                    if ("refused" === DD.outcome || "failed" === DD.outcome) return bD(FD.getPlayerName()), BD.current = null !== (JD = null === (kD = VD.current) || void 0 === kD ? void 0 : kD.outcome) && void 0 !== JD ? JD : "ej", void tD({
-                      kind: "error",
-                      message: YD(DD)
-                    });
-                    BD.current = "rolled", VD.current = {
-                      name: DD.name,
-                      outcome: "rolled"
-                    }, bD(DD.name)
-                  }))
-                })()
-              },
-              children: (0, ID.jsx)(qD.e, {
-                name: "dice"
-              })
-            })]
-          }), "suffixed" === (null === jD || void 0 === jD ? void 0 : jD.kind) && (0, ID.jsx)("div", {
-            className: "OnboardingNameNote",
-            children: JD("homePage:onboardingNameSuffixed", {
-              taken: jD.taken,
-              name: jD.name
-            })
-          }), null !== aD && (0, ID.jsx)("div", {
-            className: "OnboardingNameNote OnboardingNameError",
-            children: aD
-          })]
-        }),
-        submit: () => {
-          if (!rD && null !== ZD) {
-            if (null === UD) {
-              if (MD(ZD)) return;
-              return TD.current = document.activeElement === dD.current, cD.current = !0, GD(!0), void tD(null)
-            }
-            ND(ZD)
+
+    function mI(II) {
+      if (null === II) return null;
+      const JI = II.trim().toLowerCase();
+      if (Object.hasOwn(rI, JI)) return rI[JI];
+      const iI = Number(JI);
+      if ("" === JI || !Number.isFinite(iI)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(rI).join(", ")}, got "${II}"`);
+      const mI = pI / 1e3;
+      return (iI % mI + mI) % mI
+    }
+
+    function EI(II) {
+      const JI = II.get("skyTimePerFrame");
+      if (null === JI) return null;
+      const iI = Number(JI);
+      if ("" === JI || !Number.isFinite(iI) || iI <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${JI}"`);
+      if (!II.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (II.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return iI
+    }
+    var gI = iI(5807);
+    const wI = "bloxdRenderer";
+
+    function MI(II) {
+      return "babylon" !== II
+    }
+
+    function uI(II) {
+      var JI, iI, pI, rI, gI, uI;
+      const PI = new URLSearchParams(II);
+      if (PI.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const DI = PI.get("renderer"),
+        XI = null !== DI && void 0 !== DI ? DI : "babylon";
+      if ("babylon" !== XI && "lite" !== XI) throw new Error(`Unknown renderer "${XI}" - use babylon or lite`);
+      const HI = null !== (JI = PI.get("backend")) && void 0 !== JI ? JI : MI(XI) ? "webgpu" : "webgl";
+      if ("webgl" !== HI && "webgpu" !== HI) throw new Error(`Unknown backend "${HI}" - use webgl or webgpu`);
+      if (MI(XI) && "webgpu" !== HI) throw new Error(`renderer=${XI} is WebGPU only: drop backend=${HI} or use backend=webgpu`);
+      if ("babylon" === XI && "webgl" !== HI) throw new Error(`Babylon draws only on WebGL: drop backend=${HI}, or use renderer=lite for WebGPU`);
+      const qI = {};
+      for (const [mI, EI] of PI)
+        if (mI.startsWith("ls.")) {
+          if (mI.slice(3) === wI) throw new Error(`ls.${wI} is not allowed: use renderer=babylon|lite`);
+          try {
+            qI[mI.slice(3)] = JSON.parse(EI)
+          } catch {
+            qI[mI.slice(3)] = EI
           }
-        },
-        busy: rD,
-        ready: null !== ZD,
-        hadFocus: yD
+        } return {
+        ip: null !== (iI = PI.get("ip")) && void 0 !== iI ? iI : "smoke",
+        backend: HI,
+        renderer: XI,
+        width: hI(PI.get("w")),
+        height: hI(PI.get("h")),
+        xG: yI(PI.get("aa")),
+        freeRun: null !== (pI = yI(PI.get("freeRun"))) && void 0 !== pI && pI,
+        rigOverlay: null !== (rI = yI(PI.get("rigOverlay"))) && void 0 !== rI && rI,
+        meshWorkers: null !== (gI = hI(PI.get("meshWorkers"))) && void 0 !== gI ? gI : 1,
+        worldSeed: PI.get("worldSeed"),
+        worldCenter: ZI(PI.get("worldCenter")),
+        worldDistance: KI(PI.get("worldDistance")),
+        storageOverrides: qI,
+        jk: LI(PI),
+        packSeconds: kI(PI, "packSeconds", XI),
+        packSecondsPerFrame: eI(PI, XI),
+        sunDegreesPerFrame: xI(PI.get("sunDegreesPerFrame")),
+        skyTime: mI(PI.get("skyTime")),
+        skyTimePerFrame: EI(PI),
+        skyCellsBench: null !== (uI = yI(PI.get("skyCellsBench"))) && void 0 !== uI && uI
       }
     }
 
-    function OD(DD) {
-      return DD < 500
+    function xI(II) {
+      if (null === II) return null;
+      const JI = Number(II);
+      if ("" === II || !Number.isFinite(JI) || JI <= 0 || JI > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${II}"`);
+      return JI
     }
 
-    function QD(DD) {
-      return DD < 320
+    function kI(II, JI, iI) {
+      const pI = II.get(JI);
+      if (null === pI) return null;
+      if ("lite" !== iI) throw new Error(`${JI}= needs renderer=lite: shader packs run on Lite only`);
+      const rI = Number(pI);
+      if ("" === pI || !Number.isFinite(rI) || rI < 0) throw new Error(`Expected ${JI}= in seconds, 0 or more, got "${pI}"`);
+      return rI
     }
 
-    function XD() {
-      const DD = {
-          finished: !1,
-          signIn: !1
-        },
-        JD = {
-          press: null
-        };
-      return uD.NotificationProvider.showCustomPopup({
-        body: FD => (0, ID.jsx)(wD, {
-          onFinish: JD => {
-            DD.finished || ((0, eD.h)(), JD && (0, eD.s)(), DD.finished = !0, DD.signIn = JD, FD())
-          },
-          doneRef: JD
-        }),
-        middleScreenPopupClassName: "OnboardingPopup",
-        disableExitButton: !0,
-        ignoreBackgroundPress: !0,
-        aboveTouchKeyboard: !0,
-        dismiss: () => {
-          var DD;
-          null === (DD = JD.press) || void 0 === DD || DD.call(JD)
-        },
-        onClose: () => {
-          DD.finished || (0, eD.g)(), DD.signIn && (0, pD.h)()
-        }
-      })
+    function eI(II, JI) {
+      const iI = kI(II, "packSecondsPerFrame", JI);
+      if (null !== iI && !II.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return iI
     }
 
-    function wD(DD) {
-      let {
-        onFinish: JD,
-        doneRef: FD
-      } = DD;
-      const {
-        t: sD
-      } = (0, xD.I)(), [uD, pD] = (0, kD.useState)(!1), yD = (0, kD.useRef)(!1), hD = lD((() => {
-        JD(yD.current)
-      })), rD = DD => {
-        yD.current = DD, pD(DD), hD.submit()
-      };
-      (0, kD.useEffect)((() => {
-        !hD.busy && uD && pD(!1)
-      }), [hD.busy, uD]);
-      const GD = hD.busy ? uD ? "signIn" : "done" : null,
-        BD = DD => ({
-          loading: GD === DD,
-          disabled: !hD.ready || null !== GD && GD !== DD
-        }),
-        LD = hD.ready && !hD.busy ? () => {
-          rD(!1)
-        } : null,
-        SD = function() {
-          const DD = "one_screen_signin" === YD.e.onboarding_popup_v1 && (0, MD.isMobileApp)(),
-            [JD, FD] = (0, kD.useState)(!1),
-            sD = (0, fD.b)();
-          (0, kD.useEffect)((() => {
-            DD && (0, ND.i)().then((DD => {
-              sD.current && FD(DD)
-            }))
-          }), [DD, sD]);
-          const {
-            userContext: UD,
-            isUserContextUpdating: xD
-          } = (0, nD.b)(), [dD, uD] = (0, kD.useState)(!xD);
-          (0, kD.useEffect)((() => {
-            xD || uD(!0)
-          }), [xD]);
-          const pD = DD && JD && dD && !UD.isLoggedIn(),
-            zD = (0, kD.useRef)(!1);
-          return (0, kD.useEffect)((() => {
-            pD && !zD.current && (zD.current = !0, (0, eD.r)())
-          }), [pD]), pD
-        }(),
-        qD = () => {
-          rD(!0)
-        };
-      (0, kD.useEffect)((() => (FD.press = LD, () => {
-        FD.press = null
-      })));
-      const [cD, ZD] = (0, kD.useState)(!1), VD = function(DD) {
-        const [JD, FD] = (0, kD.useState)(!1);
-        return (0, kD.useLayoutEffect)((() => {
-          if (DD) return (0, dD.c)((DD => {
-            let {
-              height: JD
-            } = DD;
-            FD(QD(JD))
-          }))
-        }), [DD]), DD && JD
-      }(hD.hadFocus), bD = (0, kD.useRef)(null);
-      (0, kD.useLayoutEffect)((() => {
-        VD && bD.current && (bD.current.scrollTop = 0)
-      }), [VD]);
-      const TD = (0, tD.n)(((DD, JD) => OD(JD))) || VD,
-        iD = () => {
-          ZD(!cD)
-        };
-      return (0, kD.useEffect)((() => {
-        (0, eD.p)()
-      }), []), (0, ID.jsxs)("div", {
-        className: UD()("Onboarding", {
-          OnboardingShort: VD
-        }),
-        children: [(0, ID.jsx)(jD.c, {
-          children: sD("homePage:onboardingTitle")
-        }), (0, ID.jsxs)("div", {
-          className: "OnboardingBody",
-          ref: bD,
-          children: [hD.field, (0, ID.jsx)(ED, {
-            moreOptions: cD,
-            onToggleMoreOptions: iD,
-            moreOptionsBelowPresets: !TD
-          })]
-        }), SD && !TD && (0, ID.jsx)(RD, {
-          ...BD("signIn"),
-          onPress: qD
-        }), (0, ID.jsxs)("div", {
-          className: "OnboardingFooter",
-          children: [TD && (0, ID.jsx)(CD, {
-            open: cD,
-            onToggle: iD
-          }), SD && TD && (0, ID.jsx)(aD, {
-            ...BD("signIn"),
-            onPress: qD,
-            withIcon: !0
-          }), (0, ID.jsx)(zD.q, {
-            className: "OnboardingPrimaryButton",
-            padDefaultFocus: !0,
-            ...BD("done"),
-            onClick: () => {
-              rD(!1)
-            },
-            children: sD("homePage:onboardingDone")
-          })]
-        })]
-      })
+    function PI(II) {
+      if (!II.has("shaderPackPreset")) return;
+      if (null === (0, gI.m)(II)) throw new Error(`Unknown shaderPackPreset "${II.get("shaderPackPreset")}" - use ${gI.c.join(", ")}`);
+      const JI = DI(II);
+      if (II.has("shaderPackUrl") || void 0 !== JI) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === JI ? "shaderPackUrl=" : `variants=${JI.trim()}`))
     }
-  },
-  38963: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => dD,
-      e: () => xD
-    });
-    var kD = FD(2711),
-      sD = FD(1927);
-    const UD = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
+
+    function DI(II) {
+      var JI;
+      return (null !== (JI = II.get("variants")) && void 0 !== JI ? JI : "").split(",").find((II => II.trim().startsWith("liteShaderPack")))
+    }
+
+    function LI(II) {
+      var JI;
+      const iI = II.get("shaderPackUrl"),
+        pI = null !== (JI = II.get("shaderPackMode")) && void 0 !== JI ? JI : "strict";
+      if (null === iI) {
+        if (II.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+        return null
       }
-      save(DD, JD) {
-        DD !== this.userContext && this.sendHeld(), this.userContext = DD;
-        for (const [kD, sD] of JD) this.pending.set(kD, sD);
-        if (null !== this.timer) return;
-        const FD = this.lastSentAt + 1100 - Date.now();
-        FD <= 0 ? this.send(DD) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), FD), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(DD) {
-        const JD = Array.from(this.pending, (DD => {
-          let [JD, FD] = DD;
-          return {
-            BD: JD,
-            LD: FD
-          }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now();
-        const FD = this.heldWaiters;
-        this.heldWaiters = [];
-        const kD = sD.b.updateCosmetics(DD, JD).then((() => !0), (DD => (console.error("Failed to update cosmetics", DD), !1))),
-          UD = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([UD, kD]).then((DD => {
-          let [JD, FD] = DD;
-          return this.sendsInFlight--, JD && FD
-        })), this.inFlight.then((DD => {
-          for (const JD of FD) JD(DD)
-        }))
-      }
-      whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((DD => {
-          this.heldWaiters.push(DD)
-        }))
-      }
-    };
-
-    function xD() {
-      return UD.whenSaved()
-    }
-
-    function dD(DD, JD) {
-      for (const [FD, kD] of JD) DD.setPlayerCosmetics(FD, kD);
-      if (null === kD.gameBridge.latest("connectedGame").websocketUrl) UD.save(DD, JD);
-      else
-        for (const [FD, sD] of JD) kD.gameBridge.send("updateMyCosmetic", {
-          BD: FD,
-          LD: sD
-        })
-    }
-  },
-  38343: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => BD,
-      f: () => pD,
-      h: () => hD,
-      k: () => yD
-    });
-    var kD = FD(708),
-      sD = FD(1517),
-      UD = FD(1455),
-      xD = FD(1393),
-      dD = FD(2475);
-    const uD = {
-      offline: "homePage:onboardingNameNoAccount",
-      outdated: "general:updatedReloading",
-      busy: "homePage:changeNameTooFast",
-      server: "homePage:changeNameFailed"
-    };
-
-    function pD(DD) {
-      return uD[DD]
-    }
-
-    function zD(DD) {
-      return (0, dD.b)(DD) ? "outdated" : DD instanceof kD.c ? 429 === DD.httpCode ? "busy" : "server" : "offline"
-    }
-
-    function jD(DD, JD, FD) {
-      return (0, xD.postJsonWithMetricsCookiesAndJsonResponse)(`${UD.clientSideServerUrls.indexUrl}${JD}`, FD, {
-        retries: 3
-      }, DD.getMetricsCookies()).catch((DD => (console.error("Bad response from the server when trying to change name:", JD, DD), {
-        outcome: "failed",
-        failure: zD(DD)
-      })))
-    }
-
-    function tD(DD) {
-      return "outcome" in DD && "failed" === DD.outcome
-    }
-
-    function eD(DD) {
-      return console.error("Error when trying to get with new name from DB", DD), {
-        outcome: "refused",
-        message: DD
-      }
-    }
-    async function yD(DD) {
-      const JD = await jD(DD, "/index/name/random", {});
-      return tD(JD) ? JD : "err" in JD ? eD(JD.err) : (DD.setPlayerName(JD.name), {
-        outcome: "changed",
-        name: JD.name
-      })
-    }
-    async function hD(DD, JD) {
-      const FD = await jD(DD, "/index/name/update", {
-        name: JD
-      });
-      return tD(FD) ? FD : "err" in FD ? eD(FD.err) : FD.nameExists ? {
-        outcome: "taken"
-      } : (DD.setPlayerName(JD), {
-        outcome: "changed",
-        name: JD
-      })
-    }
-
-    function rD(DD, JD) {
-      let FD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const kD = 1 === JD ? 1 : 10 ** (JD - 1),
-        UD = String(kD + Math.floor(FD() * (10 ** JD - kD)));
-      return `${DD.slice(0,sD.l-JD)}${UD}`
-    }
-    const GD = [1, 2, 3, 4];
-    async function BD(DD, JD) {
-      const FD = await hD(DD, JD);
-      if ("taken" !== FD.outcome) return FD;
-      for (const kD of GD) {
-        const FD = rD(JD, kD),
-          sD = await hD(DD, FD);
-        if ("taken" !== sD.outcome) return sD
-      }
+      if ("lite" !== II.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(II) {
+          return "strict" === II || "allow" === II
+        }(pI)) throw new Error(`Unknown shaderPackMode "${pI}" - use strict or allow`);
+      const rI = DI(II);
+      if (void 0 !== rI) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${rI.trim()}`);
       return {
-        outcome: "taken"
+        url: iI,
+        mode: pI
       }
+    }
+    const XI = [2, 10],
+      HI = [2, 3];
+
+    function qI(II, JI) {
+      var iI, pI, rI, mI;
+      const EI = JI.worldDistance;
+      if (null !== EI) {
+        if ("worldgen" !== II.Qx.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${II.name}'s world is ${II.Qx.type}`);
+        const [JI, iI] = EI, [pI, rI] = XI, [mI, gI] = HI;
+        if (JI < pI || JI > rI || iI < mI || iI > gI) throw new Error(`worldDistance=${JI},${iI} is outside the client's clamp (horizontal ${pI}-${rI}, vertical ${mI}-${gI})`)
+      }
+      return "worldgen" !== II.Qx.type || null === JI.worldSeed && null === JI.worldCenter && null === EI ? II : {
+        ...II,
+        Qx: {
+          ...II.Qx,
+          seed: null !== (iI = JI.worldSeed) && void 0 !== iI ? iI : II.Qx.seed,
+          center: null !== (pI = JI.worldCenter) && void 0 !== pI ? pI : II.Qx.center,
+          horizontalDistance: null !== (rI = null === EI || void 0 === EI ? void 0 : EI[0]) && void 0 !== rI ? rI : II.Qx.horizontalDistance,
+          verticalDistance: null !== (mI = null === EI || void 0 === EI ? void 0 : EI[1]) && void 0 !== mI ? mI : II.Qx.verticalDistance
+        }
+      }
+    }
+
+    function hI(II) {
+      if (null === II) return null;
+      const JI = Number(II);
+      if (!Number.isInteger(JI) || JI <= 0) throw new Error(`Expected a positive integer, got "${II}"`);
+      return JI
+    }
+
+    function ZI(II) {
+      if (null === II) return null;
+      const JI = II.split(",").map(Number);
+      if (3 !== JI.length || JI.some((II => !Number.isFinite(II)))) throw new Error(`Expected x,y,z, got "${II}"`);
+      return [JI[0], JI[1], JI[2]]
+    }
+
+    function KI(II) {
+      if (null === II) return null;
+      const JI = II.split(",").map(Number);
+      if (2 !== JI.length || JI.some((II => !Number.isInteger(II) || II <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${II}"`);
+      return [JI[0], JI[1]]
+    }
+
+    function yI(II) {
+      return null === II || "" === II ? null : "0" !== II && "false" !== II
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

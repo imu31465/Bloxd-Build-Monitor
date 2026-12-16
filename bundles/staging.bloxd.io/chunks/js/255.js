@@ -1,164 +1,222 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  12672: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      LegacyTouchCodeEditorIcon: () => GD,
-      LegacyTouchMenusRightOfCamera: () => rD
+  12965: (II, JI, iI) => {
+    iI.r(JI), iI.d(JI, {
+      openRankBenefitPopup: () => SI
     });
-    var kD = FD(66),
-      sD = FD(1319),
-      UD = FD.n(sD),
-      xD = FD(1324),
-      dD = FD(22),
-      uD = FD(2888),
-      pD = FD(4136),
-      zD = FD(4203),
-      jD = FD(4252),
-      tD = FD(4261),
-      eD = FD(12675),
-      yD = FD(1349);
+    var pI = iI(1427),
+      rI = iI.n(pI),
+      mI = iI(66),
+      EI = iI(4268),
+      gI = iI(4824),
+      wI = iI(749),
+      MI = iI(2135),
+      uI = iI(2048),
+      xI = iI(2771),
+      kI = iI(4972),
+      eI = iI(1680),
+      PI = iI(1566),
+      DI = iI(1857),
+      LI = iI(4752),
+      XI = iI(1866),
+      HI = iI(4832),
+      qI = iI(4334),
+      hI = iI(2008),
+      ZI = iI(1481),
+      KI = iI(5375),
+      yI = iI(5309),
+      cI = iI(2764),
+      nI = iI(2845),
+      CI = iI(4063),
+      FI = iI(4961),
+      NI = iI(4969),
+      AI = iI(12971),
+      VI = iI(2706),
+      bI = iI(5678);
+    let WI = null;
+    var GI = iI(1453);
+    let jI = null;
+    const oI = 4,
+      fI = "rankBenefitBuy";
+    let sI = !1;
 
-    function hD(DD) {
+    function tI(II) {
+      var JI, iI;
       let {
-        menuIcon: JD
-      } = DD;
-      return (0, yD.jsx)(pD.e, {
-        menuIcon: JD,
-        className: "TopRightIcon"
-      })
-    }
+        popup: pI,
+        placement: AI,
+        closePopup: VI
+      } = II;
+      const {
+        t: bI
+      } = (0, PI.D)(), {
+        userContext: WI
+      } = (0, ZI.b)(), jI = (0, cI.i)(), tI = WI.getPlayerRanks().includes(wI.g.rank), SI = (0, mI.useRef)(tI), [TI, dI] = (0, mI.useState)(xI.subscriptionsSold), aI = jI && (0, xI.subscriptionsSold)() && TI, OI = null !== (JI = pI.noteKey) && void 0 !== JI ? JI : jI ? function(II) {
+        return "homes" !== II.benefit ? null : "rankBenefit:homeLockedTitle" === II.titleKey ? "rankBenefit:homeLockedHint" : II.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(pI) : null, YI = jI && (0, MI.i)(wI.g.id, Date.now()), RI = (0, yI.m)(YI && aI), QI = (0, yI.i)(jI), UI = function(II, JI) {
+        return null === JI ? `rankBenefitPopup:${II}` : `rankBenefitPopup:${II}:${JI}`
+      }(pI.benefit, AI), lI = jI ? aI || !YI ? "cancel" : "content" : "confirm";
 
-    function rD(DD) {
-      let {
-        placed: JD,
-        column: FD,
-        movedKey: sD
-      } = DD;
-      const [rD, GD] = (0, kD.useState)(!1), BD = (0, xD.l)(), LD = (0, zD.fb)().hudLayouts.portrait, SD = (0, eD.d)(), fD = (0, eD.h)(), nD = (0, jD.O)(LD, fD.map((DD => DD.hudId))), qD = fD.filter((DD => nD.inTray.includes(DD.hudId))), ID = fD.filter((DD => nD.outOfTray.includes(DD.hudId)));
-      (0, kD.useLayoutEffect)((() => {
-        GD(!1)
-      }), [FD, BD]);
-      const cD = fD.map((DD => DD.hudId)).join();
-      (0, kD.useLayoutEffect)((() => {
-        if ("" !== sD) return dD.h.zj(tD.u), () => {
-          dD.h.zj(tD.u)
-        }
-      }), [sD, cD, FD]);
-      const CD = DD => FD => (0, yD.jsx)(pD.e, {
-          menuIcon: FD,
-          className: UD()("TopRightIcon", tD.o[FD.hudId], DD),
-          showPress: !(0, jD.D)(FD.hudId, JD.hudElements[FD.hudId])
-        }, FD.id),
-        ZD = CD(),
-        VD = CD("OutOfTray");
-      return (0, yD.jsxs)(yD.Fragment, {
-        children: [!FD && [...fD].reverse().map(ZD), FD && fD.length > 0 && (0, yD.jsxs)("div", {
-          className: UD()("TopRightIcon TopRightTrayToggle", {
-            Open: rD && "filled" === nD.state,
-            Empty: "empty" === nD.state,
-            [jD.k]: "gone" === nD.state
+      function vI() {
+        sI ? VI() : ((0, eI.u)(fI), VI(), async function(II, JI) {
+          sI = !0;
+          try {
+            const iI = EI.j.id,
+              pI = await (0, HI.g)(iI, null, II, JI);
+            if (!pI) return;
+            const rI = await LI.premiumCurrencyWalletStore.purchase(iI, null, pI, JI);
+            if (null !== rI) return rI === gI.h.rankTierNotSold && (0, FI.e)(iI), void DI.NotificationProvider.showAlertPopup({
+              title: rI,
+              confirmText: "general:ok",
+              unlockPointerKey: "rankBenefitBuyFailed"
+            });
+            (0, uI.reportAnalyticsClick)({
+              id: "store.purchase_done",
+              value: "self:superRank"
+            }), (0, NI.b)(iI)
+          } finally {
+            sI = !1, (0, eI.r)(fI)
+          }
+        }(((II, JI) => {
+          (0, CI.p)(pI.benefit, UI), (0, kI.h)(II, JI)
+        }), UI))
+      }
+      return (0, mI.useEffect)((() => {
+        tI && !SI.current && VI(), SI.current = tI
+      }), [tI, VI]), (0, GI.jsxs)(XI.f, {
+        className: "RankBenefitPopup",
+        title: pI.titleKey,
+        subtitle: jI ? pI.textKey : null !== (iI = pI.textKeyNoPurchase) && void 0 !== iI ? iI : pI.textKey,
+        textOpts: {
+          title: pI.params,
+          subtitle: pI.params
+        },
+        confirm: jI ? void 0 : {
+          text: "general:ok",
+          onClick: VI
+        },
+        padStartsOn: lI,
+        cancel: jI ? {
+          text: "rankBenefit:notNow",
+          onClick: VI
+        } : void 0,
+        footer: jI && (0, GI.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            VI(), (0, CI.p)(pI.benefit, UI)
+          },
+          children: bI("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, GI.jsx)(nI.c, {
+          className: "RankBenefitPopupLogo"
+        }), pI.details && (0, GI.jsx)("ul", {
+          className: rI()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: pI.details.length > oI
           }),
-          children: [(0, yD.jsx)(uD.d, {
-            icon: "ellipsis",
-            touchPressOn: "pointerup",
-            onClick: () => {
-              GD(!rD)
-            }
-          }), rD && "filled" === nD.state && (0, yD.jsx)("div", {
-            className: "TopRightTray",
-            children: qD.map(ZD)
+          children: pI.details.map((II => (0, GI.jsx)("li", {
+            children: II
+          }, II)))
+        }), OI && (0, GI.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: bI(OI, pI.params)
+        }), jI && (0, GI.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, GI.jsx)(KI.d, {
+            onOfferedChange: dI,
+            gold: !0,
+            source: UI,
+            inPopup: !0,
+            lapsed: pI.lapsed
+          }), RI && (0, GI.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, GI.jsx)(yI.e, {
+              days: EI.j.product.days,
+              price: EI.j.price,
+              onClick: vI
+            })
+          }), YI && !RI && (0, GI.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, GI.jsxs)(hI.k, {
+              className: rI()({
+                GemSalientB: QI
+              }),
+              padDefaultFocus: "content" === lI,
+              touchPressOn: "pointerup",
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
+              },
+              onClick: vI,
+              children: [(0, GI.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: bI("store:buyDays", {
+                  days: EI.j.product.days
+                })
+              }), (0, GI.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, GI.jsx)(qI.b, {
+                  amount: EI.j.price
+                })]
+              })]
+            })
           })]
-        }), FD && ID.map(VD), SD.rightOfCamera && (0, yD.jsx)(hD, {
-          menuIcon: SD.rightOfCamera
         })]
       })
     }
 
-    function GD() {
-      const {
-        leftEnd: DD
-      } = (0, eD.d)();
-      return DD && (0, yD.jsx)(hD, {
-        menuIcon: DD
-      })
-    }
-  },
-  12675: (DD, JD, FD) => {
-    FD.d(JD, {
-      d: () => nD,
-      h: () => SD,
-      l: () => fD
-    });
-    var kD = FD(2711),
-      sD = FD(2772),
-      UD = FD(4192),
-      xD = FD(4144),
-      dD = FD(4203),
-      uD = FD(4252),
-      pD = FD(4136),
-      zD = FD(4168),
-      jD = FD(4150),
-      tD = FD(4199);
-    const eD = {
-        ...pD.x,
-        hudId: "tasks"
-      },
-      yD = {
-        ...pD.i,
-        hudId: "cosmetics"
-      },
-      hD = {
-        ...pD.p,
-        hudId: "scoreboard"
-      },
-      rD = {
-        ...pD.l,
-        hudId: "emotes"
-      },
-      GD = {
-        ...pD.m,
-        hudId: "invite"
-      },
-      BD = {
-        ...pD.F,
-        hudId: "invite"
-      },
-      LD = {
-        id: "CodeEditor",
-        icon: "code",
-        noaAction: null,
-        open: () => {
-          (0, xD.l)(kD.gameBridge.lookup("localPos", null), "touch_button")
+    function SI(II) {
+      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const iI = function(II, JI, iI) {
+        return null !== JI || II.onlyWhereSold && !iI() ? void 0 !== II.limitLine && JI !== II.benefit ? {
+          kind: "line",
+          line: II.limitLine
+        } : {
+          kind: "drop"
+        } : {
+          kind: "open"
         }
-      };
-
-    function SD() {
-      return function(DD, JD) {
-        const FD = [...DD, ...JD];
-        return (0, uD.K)(dD.A).flatMap((DD => FD.filter((JD => JD.hudId === DD))))
-      }(function() {
-        const DD = !!(0, jD.n)("canCustomiseChar"),
-          JD = [];
-        return (0, pD.D)() && JD.push(eD), DD && JD.push(yD), JD.push(hD, rD), JD
-      }(), function() {
-        const DD = (0, sD.h)("connectedGame", tD.c);
-        return (0, UD.d)() ? [GD] : DD ? [BD] : []
-      }())
-    }
-
-    function fD() {
-      const DD = SD();
-      return dD.A.filter((JD => !uD.o.has(JD) || DD.some((DD => DD.hudId === JD))))
-    }
-
-    function nD() {
-      return {
-        rightOfCamera: (0, zD.e)() ? pD.t : null,
-        leftEnd: null === (0, pD.B)() ? null : LD
-      }
+      }(II, jI, cI.e);
+      if ("open" !== iI.kind) return void("line" === iI.kind && function(II) {
+        var JI;
+        bI.c.addMessage({
+          content: [II]
+        });
+        const iI = null !== (JI = VI.d.get("middleTextLower")) && void 0 !== JI ? JI : "";
+        let pI = iI;
+        null !== WI && (clearTimeout(WI.timer), iI === WI.line && (pI = WI.replaced)), VI.d.apply({
+          middleTextLower: II
+        });
+        const rI = setTimeout((() => {
+          WI = null, VI.d.get("middleTextLower") === II && VI.d.apply({
+            middleTextLower: pI
+          })
+        }), AI.g);
+        WI = {
+          line: II,
+          replaced: pI,
+          timer: rI
+        }
+      }(iI.line));
+      jI = II.benefit, (0, uI.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: II.benefit
+      });
+      DI.NotificationProvider.showCustomPopup({
+        body: iI => (0, GI.jsx)(tI, {
+          popup: II,
+          placement: JI,
+          closePopup: iI
+        }),
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
+        disableExitButton: !0,
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        jI = null
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const II in modules) Object.freeze(modules[II]);

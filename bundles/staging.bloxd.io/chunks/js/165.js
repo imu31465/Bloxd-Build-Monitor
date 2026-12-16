@@ -1,1232 +1,1193 @@
 export const id = 165;
 export const ids = [165];
 export const modules = {
-  42390: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => fD,
-      i: () => SD
-    });
-    var kD = FD(3897),
-      sD = FD(1855),
-      UD = FD(66),
-      xD = FD(9259),
-      dD = FD(3860),
-      uD = FD(1564),
-      pD = FD(2711),
-      zD = FD(2677),
-      jD = FD(1862),
-      tD = FD(1447),
-      eD = FD(42398),
-      yD = FD(1319),
-      hD = FD.n(yD),
-      rD = FD(1710),
-      GD = FD(1788),
-      BD = FD(1536),
-      LD = FD(1349);
-    const SD = "SleepingOverlay";
-
-    function fD() {
-      const {
-        t: DD
-      } = (0, tD.I)(), [JD, FD] = (0, UD.useState)(!1), [yD, fD] = (0, UD.useState)(null), [qD, ID] = (0, UD.useState)(1), [cD, CD] = (0, UD.useState)(!1), [ZD, VD] = (0, UD.useState)(!1), bD = (0, UD.useRef)(0), TD = (0, UD.useRef)(!1), iD = (0, UD.useRef)(!1), mD = (0, UD.useRef)(), KD = (0, UD.useRef)(null);
-
-      function ED() {
-        const DD = null !== yD && void 0 !== yD ? yD : "Rested Speed";
-        pD.gameBridge.send("wakeUp", ZD ? DD : null), KD.current = null, FD(!1), fD(null), ID(1), CD(!1), VD(!1)
-      }
-
-      function YD() {
-        return !cD && (ED(), !0)
-      }
-      return (0, sD.f)("PlayerPhysicsTypeUpdate", (DD => {
-        DD !== KD.current && (KD.current = DD, DD === xD.s.SLEEPING ? (iD.current || (bD.current = pD.gameBridge.lookup("cameraZoom", null), iD.current = !0), TD.current = !0, pD.gameBridge.send("setCameraZoom", 3), FD(!0), ID(function() {
-          for (const DD of pD.gameBridge.lookup("blocksStandingOn", null)) {
-            if (eD.b.leafBeds.includes(DD)) return console.log(`Found leaf bed: ${DD}`), 1;
-            if (eD.b.woolBeds.includes(DD)) return console.log(`Found woold bed: ${DD}`), 2;
-            if (eD.b.strongBeds.includes(DD)) return console.log(`Found strong bed ${DD}`), 3
-          }
-          return 1
-        }())) : (iD.current = !1, FD(!1), fD(null), ID(1)))
-      })), (0, UD.useEffect)((() => () => {
-        (0, uD.z)(SD)
-      }), []), (0, UD.useEffect)((() => {
-        JD ? (0, uD.A)(SD) : ((0, uD.z)(SD), TD.current && (pD.gameBridge.send("setCameraZoom", bD.current), TD.current = !1))
-      }), [JD]), (0, BD.o)("overlay", mD, YD, JD), (0, LD.jsx)(kD.c, {
-        className: "SleepingOverlay",
-        "data-camera-keeper": "",
-        in: JD,
-        timeout: 300,
-        nodeRef: mD,
-        unmountOnExit: !0,
-        children: (0, LD.jsx)("div", {
-          ref: mD,
-          onClick: DD => {
-            YD() && DD.stopPropagation()
-          },
-          children: (0, LD.jsxs)("div", {
-            className: "SleepingOverlayBody",
-            children: [(0, LD.jsx)("div", {
-              className: "SleepingOverlayPerkList",
-              children: dD.h.map((JD => (0, LD.jsxs)(nD, {
-                restedEffect: JD,
-                bz: yD,
-                setChosenRestedEffect: fD,
-                children: [(0, LD.jsxs)("div", {
-                  className: "SleepingOverlayPerkTitle",
-                  children: [(0, LD.jsx)(zD.d, {
-                    text: [{
-                      icon: JD
-                    }]
-                  }), dD.g[JD].shortName]
-                }), (0, LD.jsx)("div", {
-                  className: "SleepingOverlayPerkDescription",
-                  children: DD(dD.g[JD].description, {
-                    time: dD.g[JD].effectLevelDurations[qD] / 6e4
-                  })
-                })]
-              }, JD)))
-            }), (0, LD.jsxs)("div", {
-              className: "SleepingOverlayPerkBottom",
-              children: [(0, LD.jsx)("div", {
-                className: "SleepingOverlayPerkBottomSide"
-              }), (0, LD.jsxs)(jD.h, {
-                className: "SleepingOverlayWakeUpButton",
-                onClick: DD => {
-                  ZD ? ED() : (CD(!0), (0, rD._)((() => {
-                    CD(!1), VD(!0)
-                  }), !0)), DD.stopPropagation()
-                },
-                loading: cD,
-                children: [!ZD && (0, LD.jsxs)(LD.Fragment, {
-                  children: [(0, LD.jsx)(GD.e, {
-                    name: "film"
-                  }), " ", DD("classicGame:watchAdToGetRestedPerk")]
-                }), ZD && DD("classicGame:wakeUp")]
-              }), (0, LD.jsxs)("div", {
-                className: "SleepingOverlayPerkBottomSide",
-                children: [(0, LD.jsx)("div", {
-                  className: hD()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 1 === qD
-                  }),
-                  children: (0, LD.jsx)(zD.d, {
-                    text: [{
-                      icon: "Leaf Bed"
-                    }]
-                  })
-                }), (0, LD.jsx)("div", {
-                  className: hD()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 2 === qD
-                  }),
-                  children: (0, LD.jsx)(zD.d, {
-                    text: [{
-                      icon: "Red Bed"
-                    }]
-                  })
-                }), (0, LD.jsx)("div", {
-                  className: hD()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 3 === qD
-                  }),
-                  children: (0, LD.jsx)(zD.d, {
-                    text: [{
-                      icon: "Red Strongbed"
-                    }]
-                  })
-                })]
-              })]
-            })]
-          })
-        })
-      })
-    }
-    const nD = (0, UD.memo)((function(DD) {
-      let {
-        children: JD,
-        restedEffect: FD,
-        bz: kD,
-        setChosenRestedEffect: sD
-      } = DD;
-      return FD === kD ? (0, LD.jsx)(jD.q, {
-        onClick: DD => {
-          DD.stopPropagation()
+    9632: (II, JI, iI) => {
+      iI.d(JI, {
+        d: () => jI,
+        g: () => MI,
+        j: () => kI,
+        k: () => CI,
+        m: () => SI,
+        p: () => XI,
+        q: () => xI,
+        u: () => wI,
+        v: () => DI,
+        x: () => VI
+      });
+      var pI = iI(9581),
+        rI = iI(9635);
+      const mI = {
+          sendMessage: 1,
+          broadcastMessage: 0,
+          sendFlyingMiddleMessage: 1,
+          sendTopRightHelper: 2
         },
-        children: JD
-      }) : (0, LD.jsx)(jD.l, {
-        onClick: DD => {
-          sD(FD), DD.stopPropagation()
-        },
-        children: JD
-      })
-    }))
-  },
-  43820: (DD, JD, FD) => {
-    FD.r(JD), FD.d(JD, {
-      startWasmPadGameplay: () => PJ
-    });
-    var kD = FD(12108);
-    var sD = FD(22),
-      UD = FD(12013),
-      xD = FD(12024),
-      dD = FD(11355),
-      uD = FD(11385),
-      pD = FD(11367),
-      zD = FD(11329);
-    class jD {
-      constructor() {
-        this.fullTiltSinceMs = null
+        EI = new Set(["giveItem", "applyEffect"]);
+
+      function gI(II) {
+        return II.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
-      update(DD, JD, FD) {
-        const kD = (0, zD.k)(DD, JD.lookDeadzone);
-        if (Math.hypot(kD.x, kD.y) < .9 || Math.abs(kD.x) < Math.abs(kD.y)) return this.fullTiltSinceMs = null, 1;
-        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = FD);
-        const sD = (UD = JD.lookSensitivityX, Math.min(1, 100 / UD));
-        var UD;
-        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (FD - this.fullTiltSinceMs - 250 * sD) / (200 * sD)))
+
+      function wI(II, JI) {
+        const iI = [];
+        let pI = 0,
+          rI = null,
+          mI = JI;
+        for (let EI = JI; EI < II.length; EI++) {
+          const JI = II[EI];
+          if (null !== rI) "\\" === JI ? EI++ : JI === rI && (rI = null);
+          else if ('"' === JI || "'" === JI || "`" === JI) rI = JI;
+          else if ("([{".includes(JI)) pI++;
+          else if (")]}".includes(JI)) {
+            if (0 === pI) return iI.push(II.slice(mI, EI).trim()), iI;
+            pI--
+          } else "," === JI && 0 === pI && (iI.push(II.slice(mI, EI).trim()), mI = EI + 1)
+        }
+        return null
       }
-      reset() {
-        this.fullTiltSinceMs = null
+
+      function MI(II, JI) {
+        var iI, pI, rI, mI;
+        const EI = null !== (iI = null !== (pI = null === (rI = /^\[\s*(.*?)\s*\]$/.exec(null !== II && void 0 !== II ? II : "")) || void 0 === rI ? void 0 : rI[1]) && void 0 !== pI ? pI : II) && void 0 !== iI ? iI : "",
+          gI = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(EI);
+        return null !== gI ? gI[2] : null !== (mI = JI.get(EI)) && void 0 !== mI ? mI : null
       }
-    }
-    const tD = (DD, JD, FD, kD, sD) => {
-        let UD = 1;
-        return "boost" === FD.lookCurve ? UD = DD.update(JD, FD, sD) : DD.reset(),
-          function(DD, JD) {
+
+      function uI(II) {
+        const JI = /\bapi\.\w+\s*\(/.exec(II);
+        return null === JI ? null : wI(II, JI.index + JI[0].length)
+      }
+
+      function xI(II, JI, iI, pI) {
+        var rI, mI;
+        const EI = null === (rI = uI(JI)) || void 0 === rI ? void 0 : rI[0];
+        if (void 0 === II || void 0 === EI) return !1;
+        if (II.replace(/\s+/g, "") === EI.replace(/\s+/g, "")) return !0;
+        const gI = null === (mI = pI.callbacks.find((II => {
             let {
-              yawBoost: FD = 1,
-              aiming: kD = !1
-            } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            const sD = (0, zD.g)((0, zD.k)(DD, JD.lookDeadzone), JD.lookCurve),
-              UD = 220 * Math.PI / 180,
-              xD = kD ? JD.aimLookSensitivity / 100 : 1,
-              dD = JD.lookSensitivityX / 100 * xD,
-              uD = JD.lookSensitivityY / 100 * xD;
-            return {
-              yawRadPerSec: sD.x * UD * dD * FD * (JD.invertLookX ? -1 : 1),
-              pitchRadPerSec: sD.y * UD * .7 * uD * (JD.invertLookY ? -1 : 1)
-            }
-          }(JD, FD, {
-            yawBoost: UD,
-            aiming: kD
-          })
-      },
-      eD = (DD, JD) => JD ? {
-        move: DD.rightStick,
-        look: DD.leftStick
-      } : {
-        move: DD.leftStick,
-        look: DD.rightStick
-      };
-    var yD = FD(1564),
-      hD = FD(6402),
-      rD = FD(42390),
-      GD = FD(2466),
-      BD = FD(1442),
-      LD = FD(11394),
-      SD = FD(11916),
-      fD = FD(12038);
-    const nD = {
-        emoteWheel: UD.d,
-        quickChatWheel: SD.c,
-        actionWheel: fD.o
-      },
-      qD = Object.keys(nD),
-      ID = "dead",
-      cD = DD => (0, yD.w)().includes(DD),
-      CD = [{
-        isOpen: UD.g,
-        openButton: () => (0, dD.l)("emoteWheel"),
-        aim: DD => {
-          sD.h.zj("emoteWheelPadAim", DD)
-        },
-        commit: DD => {
-          sD.h.zj("requestEmoteWheelPadCommit", DD)
-        },
-        close: () => {
-          sD.h.zj("requestEmoteWheelClose")
-        }
-      }, {
-        isOpen: SD.c,
-        openButton: () => (0, dD.l)("chat"),
-        aim: DD => {
-          sD.h.zj(SD.e, DD)
-        },
-        commit: DD => {
-          sD.h.zj(SD.j, DD)
-        },
-        close: () => {
-          sD.h.zj(SD.f)
-        },
-        keptOpenBy: [ID]
-      }, {
-        isOpen: fD.o,
-        openButton: () => (0, dD.l)("actionButton"),
-        aim: DD => {
-          sD.h.zj(fD.e, DD)
-        },
-        commit: DD => {
-          sD.h.zj(fD.j, DD)
-        },
-        close: () => {
-          sD.h.zj(fD.h)
-        }
-      }],
-      ZD = () => {
-        var DD;
-        return null !== (DD = CD.find((DD => DD.isOpen()))) && void 0 !== DD ? DD : null
-      },
-      VD = DD => (0, dD.Q)(DD.openButton()),
-      bD = (DD, JD) => !(0, zD.G)(DD.frame.values, JD);
-    var TD = FD(18),
-      iD = FD(2088),
-      mD = FD(6427),
-      KD = FD(11894),
-      ED = FD(11391),
-      YD = FD(1812),
-      MD = FD(2211),
-      ND = FD(11842),
-      aD = FD(12036),
-      RD = FD(2711),
-      HD = FD(11961),
-      oD = FD(11955),
-      gD = FD(11908);
-    class vD {
-      constructor() {
-        this.lostAtMs = null
+              name: JI
+            } = II;
+            return JI === iI
+          }))) || void 0 === mI ? void 0 : mI.params,
+          wI = (null !== gI && void 0 !== gI ? gI : []).filter((II => null !== II && /player|id$|^p$/i.test(II)));
+        return void 0 !== gI && 1 === wI.length
       }
-      update(DD, JD) {
-        return DD ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= JD, JD - this.lostAtMs >= 250)
-      }
-      reset() {
-        this.lostAtMs = null
-      }
-    }
-    class PD {
-      constructor(DD, JD) {
-        this.press = DD, this.release = JD, this.downAtMs = null, this.token = null, this.latched = !1
-      }
-      update(DD, JD, FD, kD) {
-        if (DD && null === this.downAtMs) return this.downAtMs = FD, this.latched = kD, void(this.token = this.press(kD));
-        null !== this.downAtMs && (this.latched ? DD && this.end() : !JD && FD - this.downAtMs >= 40 && this.end())
-      }
-      isLatched() {
-        return null !== this.downAtMs && this.latched
-      }
-      unlatch() {
-        this.latched = !1
-      }
-      cancel() {
-        null !== this.downAtMs && this.end()
-      }
-      end() {
-        const DD = this.token;
-        this.downAtMs = null, this.token = null, this.latched = !1, this.release(DD)
-      }
-    }
-    const lD = {
-        kind: "specialAction",
-        action: "SpecialAction2"
-      },
-      OD = DD => {
-        let JD = null;
-        const FD = new gD.e,
-          kD = () => {
-            JD && (((DD, JD, FD) => {
-              switch (FD.kind) {
-                case "reload":
-                  return void JD.specialActionUp("SpecialAction1");
-                case "specialAction":
-                  return void JD.specialActionUp(FD.action);
-                case "customButton":
-                  return void RD.gameBridge.send("pressCustomButton", {
-                    id: FD.id,
-                    down: !1
-                  });
-                case "touchButton":
-                  DD.pressTouchButton(!1)
-              }
-            })(DD, JD.bodies, JD.action), JD = null)
-          },
-          UD = (FD, sD, UD, xD) => {
-            kD(), JD = {
-              action: sD,
-              bodies: FD,
-              heldBy: UD,
-              atMs: xD
-            }, ((DD, JD, FD) => {
-              switch (FD.kind) {
-                case "reload":
-                  return JD.reloadGun(), void JD.specialActionDown("SpecialAction1");
-                case "specialAction":
-                  return void JD.specialActionDown(FD.action);
-                case "customButton":
-                  return void RD.gameBridge.send("pressCustomButton", {
-                    id: FD.id,
-                    down: !0
-                  });
-                case "touchButton":
-                  DD.pressTouchButton(!0)
-              }
-            })(DD, FD, sD)
-          };
-        return {
-          update: (xD, pD, jD, tD) => {
-            var eD;
-            const yD = (0, HD.i)(DD.contextActionInputs()),
-              hD = null !== (eD = yD[0]) && void 0 !== eD ? eD : lD;
-            (0, oD.b)((0, HD.c)(hD) ? hD : null);
-            const rD = (0, HD.b)(yD);
-            (0, oD.d)(rD);
-            const GD = (0, dD.l)("actionButton");
-            if (rD) {
-              const DD = FD.update(pD.wasPressed(GD), pD.isHeld(GD), jD, tD);
-              "tap" === DD ? UD(xD, hD, [GD], jD) : "hold" === DD && (uD.e.consumeButton(GD), sD.h.zj(fD.l, yD))
-            } else FD.release(), pD.wasPressed(GD) && UD(xD, hD, [GD], jD);
-            JD && jD - JD.atMs >= 40 && !JD.heldBy.some((DD => (0, zD.G)(pD.frame.values, DD))) && kD()
-          },
-          pressPicked: (DD, JD) => {
-            UD(DD, JD, [(0, dD.l)("menuConfirm"), (0, dD.l)("actionButton")], performance.now())
-          },
-          release: () => {
-            FD.release(), kD(), (0, oD.b)(null), (0, oD.d)(!1)
+
+      function kI(II, JI, iI) {
+        let uI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === II || null === JI || null === iI || void 0 === iI || II.length > pI.x || /\breplace\b/i.test(JI)) return null;
+        const kI = new Set(iI.callbacks.map((II => {
+            let {
+              name: JI
+            } = II;
+            return JI
+          }))),
+          eI = [...JI.matchAll(rI.f)].map((II => {
+            let [JI] = II;
+            return JI
+          })).filter((II => kI.has(II)));
+        if (1 !== new Set(eI).size) return null;
+        const PI = eI[0],
+          DI = TI(iI.constants);
+        for (const pI of II.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var LI;
+          const JI = pI[1],
+            kI = wI(II, pI.index + pI[0].length);
+          if (null === kI) continue;
+          const eI = Object.hasOwn(mI, JI) ? mI[JI] : void 0;
+          if (void 0 !== eI) {
+            var XI;
+            const II = MI(kI[eI], DI),
+              pI = null === II ? void 0 : (null !== (XI = iI.messages) && void 0 !== XI ? XI : []).find((iI => {
+                var pI;
+                const mI = void 0 === iI.line || null === (pI = /\bapi\.(\w+)/.exec(iI.line)) || void 0 === pI ? void 0 : pI[1];
+                return (0, rI.h)(iI.where) === PI && !iI.text.includes("\u2026") && gI(iI.text) === gI(II) && (void 0 === mI || mI === JI)
+              }));
+            var HI;
+            if (void 0 !== pI) return {
+              where: pI.where,
+              line: null !== (HI = pI.line) && void 0 !== HI ? HI : null,
+              text: pI.text
+            };
+            continue
+          }
+          if (!EI.has(JI)) continue;
+          const ZI = kI.flatMap((II => {
+              const JI = MI(II, DI);
+              return null === JI ? [] : [JI]
+            })),
+            KI = 0 === ZI.length ? void 0 : (null !== (LI = iI.calls) && void 0 !== LI ? LI : []).find((II => II.name === JI && (0, rI.h)(II.where) === PI && II.strings.join("\n") === ZI.join("\n") && (void 0 === II.line || xI(kI[0], II.line, PI, iI)) && (uI || void 0 === II.line || hI(kI, II.line, DI, !0))));
+          var qI;
+          if (void 0 !== KI) return {
+            where: KI.where,
+            line: null !== (qI = KI.line) && void 0 !== qI ? qI : null,
+            text: KI.strings.join(", ")
           }
         }
-      };
-    var QD = FD(11323);
-    var XD = FD(11969),
-      wD = FD(414),
-      WD = FD(4181),
-      AD = FD(11377),
-      DJ = FD(12101);
-    class JJ {
-      constructor() {
-        this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
+        return null
       }
-      lostToPadScreen() {
-        this.regainPending = !0
-      }
-      filter(DD, JD) {
-        this.regainPending && (this.regainPending = !1, this.regainedAtMs = JD, this.graceEndsMs = JD + 500);
-        const FD = JD < this.graceEndsMs;
-        return FD && (DD.sneakPressed || DD.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, JD + 300))), DD.sneakHeld ? FD && DD.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
-          sneakHeld: DD.sneakHeld && !this.ignoringHeld,
-          sneakPressed: DD.sneakPressed && !this.ignoringHeld,
-          sneakTogglePressed: DD.sneakTogglePressed && !FD
+      const eI = /^\s*api\.\w+\s*\(/,
+        PI = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
+
+      function DI(II, JI, iI) {
+        if (null === II || II.length > pI.x) return null;
+        const rI = II.split("\n"),
+          mI = [],
+          EI = [];
+        let gI = "";
+        for (const pI of rI) {
+          const II = LI(pI) && !HI(gI) ? kI(pI, JI, iI) : null;
+          null !== II && qI(pI, II, iI) ? mI.push({
+            line: pI.trim(),
+            done: II
+          }) : EI.push(pI), "" === pI.trim() || /^\s*\/\//.test(pI) || (gI = pI)
         }
+        const wI = EI.join("\n").trim(),
+          MI = wI.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          uI = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(MI);
+        return 0 !== mI.length && uI ? {
+          code: wI,
+          leftOut: mI
+        } : null
       }
-    }
-    var FJ = FD(12087),
-      kJ = FD(11971),
-      sJ = FD(11980),
-      UJ = FD(11984);
-    class xJ {
-      constructor(DD) {
-        this.bodies = DD, this.gesture = new gD.e, this.zoomBodies = null
+
+      function LI(II) {
+        const JI = eI.exec(II);
+        if (null === JI) return !1;
+        const iI = XI(II, JI[0].length);
+        return null !== iI && /^\s*;?\s*(?:\/\/.*)?$/.test(II.slice(iI + 1))
       }
-      update(DD, JD, FD, kD, sD) {
-        if (!sD) return this.release(), DD.wasPressed(JD);
-        if (null !== this.zoomBodies) return DD.isHeld(JD) || this.endZoom(), !1;
-        const UD = this.gesture.update(DD.wasPressed(JD), DD.isHeld(JD), FD, kD);
-        return "hold" === UD && DD.isHeld(JD) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === UD
-      }
-      release() {
-        this.gesture.release(), this.endZoom()
-      }
-      endZoom() {
-        var DD;
-        null === (DD = this.zoomBodies) || void 0 === DD || DD.zoom(!1), this.zoomBodies = null
-      }
-    }
-    var dJ = FD(11848),
-      uJ = FD(11932);
-    const pJ = () => dJ.d[(0, pD.g)().tapHoldTime].wheelMs,
-      zJ = () => ((0, KD.d)(), (0, uJ.e)("controllerMenuKey")),
-      jJ = (DD, JD, FD) => new PD((FD => {
-        const kD = DD.bodies();
-        return {
-          bodies: kD,
-          press: JD(kD, FD)
+
+      function XI(II, JI) {
+        let iI = 0,
+          pI = null;
+        for (let rI = JI; rI < II.length; rI++) {
+          const JI = II[rI];
+          if (null !== pI) "\\" === JI ? rI++ : JI === pI && (pI = null);
+          else if ('"' === JI || "'" === JI || "`" === JI) pI = JI;
+          else if ("([{".includes(JI)) iI++;
+          else if (")]}".includes(JI)) {
+            if (0 === iI) return rI;
+            iI--
+          }
         }
-      }), (DD => {
-        let {
-          bodies: JD,
-          press: kD
-        } = DD;
-        FD(JD, kD)
-      })),
-      tJ = {
-        running: !1,
-        latchedAtMs: -1 / 0
-      },
-      eJ = DD => {
-        const JD = {
-          x: 0,
-          y: 0,
-          magnitude: 0,
-          headingOffset: 0,
-          jumpHeld: !1,
-          jumpPressed: !1,
-          running: !1,
-          sprintHeld: !1
-        };
-        let FD = tJ;
-        const UD = new JJ,
-          xD = sD.h.subscribe("appManagerUpdated|activeInputDevice", (JD => {
-            DD.deviceChanged(JD)
-          }));
-        let jD = null,
-          tD = 0;
-        const yD = () => {
-          jD = null, (0, kJ.g)(null)
-        };
-        let CD = !1;
-        const ZD = new vD,
-          VD = DD.look,
-          bD = new gD.e,
-          KD = new gD.e,
-          RD = OD(DD),
-          HD = sD.h.subscribe(fD.n, (JD => {
-            RD.pressPicked(DD.bodies(), JD)
-          })),
-          oD = jJ(DD, ((DD, JD) => DD.primaryFireDown(!JD)), ((DD, JD) => {
-            DD.primaryFireUp(JD)
-          })),
-          PD = jJ(DD, (DD => DD.altFireDown()), ((DD, JD) => {
-            DD.altFireUp(JD)
-          }));
-        let lD = !1,
-          uJ = -1 / 0,
-          eJ = !1,
-          yJ = !1;
-        const hJ = (0, ND.c)(zD.V),
-          rJ = (0, ND.c)(zD.V),
-          GJ = new gD.e;
-        let BJ = !1;
-        const LJ = new xJ((() => DD.bodies())),
-          SJ = () => {
-            hJ.reset(), rJ.reset(), GJ.release(), LJ.release(), (0, UJ.f)(!1), VD.release(), oD.cancel(), (0, sJ.g)(!1), PD.cancel(), RD.release(), bD.release(), KD.release(), yD()
-          },
-          fJ = function() {
-            let kD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            SJ(), eJ = !1, kD || (lD = !1, FD = tJ, Object.assign(JD, {
-              x: 0,
-              y: 0,
-              magnitude: 0,
-              headingOffset: 0,
-              jumpHeld: !1,
-              jumpPressed: !1,
-              running: !1,
-              sprintHeld: !1
-            }), DD.stopMoving())
+        return null
+      }
+
+      function HI(II) {
+        const JI = II.replace(/\/\/.*$/, "").trim();
+        return PI.test(JI) && !/[{;]$/.test(JI)
+      }
+
+      function qI(II, JI, iI) {
+        var pI, rI;
+        if (!EI.has(null !== (pI = oI(II)) && void 0 !== pI ? pI : "") || null === JI.line) return !0;
+        const mI = uI(II),
+          gI = TI(null !== (rI = null === iI || void 0 === iI ? void 0 : iI.constants) && void 0 !== rI ? rI : []);
+        return null !== mI && hI(mI, JI.line, gI)
+      }
+
+      function hI(II, JI, iI) {
+        var pI, rI;
+        let mI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const EI = uI(JI);
+        if (null === EI) return !1;
+        const gI = null !== (pI = ZI[null !== (rI = oI(JI)) && void 0 !== rI ? rI : ""]) && void 0 !== pI ? pI : [],
+          wI = II => {
+            var JI;
+            return null !== (JI = MI(II, iI)) && void 0 !== JI ? JI : II.replace(/\s+/g, "").replace(/'/g, '"')
           };
-        let nJ = !1;
-        const qJ = function(kD, xD, uD) {
-            let jD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (!(0, YD.i)()) return void(nJ || (nJ = !0, lD = !1, DD.stopMoving()));
-            nJ = !1;
-            const tD = (0, pD.g)(),
-              eD = ((DD, JD) => {
-                const FD = (0, zD.k)(DD, JD),
-                  kD = Math.min(1, Math.hypot(FD.x, FD.y));
-                return {
-                  magnitude: kD,
-                  speed: Math.min(1, kD / .8),
-                  headingOffset: 0 === kD ? 0 : Math.atan2(FD.x, -FD.y),
-                  x: FD.x,
-                  y: FD.y
-                }
-              })(xD, tD.moveDeadzone),
-              yD = (0, dD.l)("sprint");
-            FD = ((DD, JD) => {
-              let {
-                sprintPressed: FD,
-                magnitude: kD,
-                autoSprint: sD,
-                nowMs: UD
-              } = JD;
-              const xD = FD ? UD : DD.latchedAtMs,
-                dD = (DD => {
-                  let {
-                    running: JD,
-                    magnitude: FD,
-                    sprintPressed: kD,
-                    autoSprint: sD
-                  } = DD;
-                  return !(FD < .5) && (!!kD || !!(sD && FD >= .9) || JD)
-                })({
-                  running: DD.running,
-                  magnitude: kD,
-                  sprintPressed: UD - xD <= 1e3,
-                  autoSprint: sD
-                });
-              return {
-                running: dD,
-                latchedAtMs: dD ? -1 / 0 : xD
-              }
-            })(FD, {
-              sprintPressed: kD.wasPressed(yD),
-              magnitude: eD.magnitude,
-              autoSprint: tD.autoSprint,
-              nowMs: uD
-            }), JD.running = FD.running, JD.sprintHeld = kD.isHeld(yD), JD.x = eD.x, JD.y = eD.y, JD.magnitude = eD.speed, JD.headingOffset = eD.headingOffset, eD.magnitude > 0 && (!lD || uD - uJ >= 1e3) && (uJ = uD, sD.h.zj("stickMoved")), lD = eD.magnitude > 0;
-            const hD = (0, dD.l)("jump");
-            if (JD.jumpHeld = kD.isHeld(hD), JD.jumpPressed = kD.wasPressed(hD), JD.jumpPressed && DD.bodies().jumpDown(), jD) return void DD.move(JD, null);
-            const rD = (0, dD.l)("sneak"),
-              GD = UD.filter({
-                sneakHeld: kD.isHeld(rD),
-                sneakPressed: kD.wasPressed(rD),
-                sneakTogglePressed: LJ.update(kD, (0, dD.l)("sneakToggle"), uD, pJ(), DD.zoomAllowed())
-              }, uD);
-            DD.move(JD, {
-              ...GD,
-              mode: tD.sneakMode
-            })
-          },
-          IJ = (DD, JD) => {
-            const FD = (0, dD.l)("chat");
-            if ("off" === (0, pD.g)().quickChat) return void(DD.wasPressed(FD) && (uD.e.consumeButton(FD), sD.h.zj(XD.c)));
-            const kD = bD.update(DD.wasPressed(FD), DD.isHeld(FD), JD, pJ());
-            "tap" === kD || "hold" === kD && null === (0, MD.d)() ? sD.h.zj(XD.c) : "hold" === kD && (uD.e.consumeButton(FD), sD.h.zj(SD.m))
-          },
-          cJ = (JD, FD) => {
-            ((DD, JD) => {
-              const FD = (0, aD.c)(),
-                kD = (0, dD.l)("emoteWheel");
-              if ("wheel" === (0, pD.g)().emoteButton) return DD.wasPressed(kD) && (uD.e.consumeButton(kD), sD.h.zj("requestEmoteWheelPadOpen", !0)), (0, aD.c)() !== FD;
-              const UD = KD.update(DD.wasPressed(kD), DD.isHeld(kD), JD, pJ());
-              return "tap" === UD ? sD.h.zj("requestEmoteRepeatLast") : "hold" === UD && (uD.e.consumeButton(kD), sD.h.zj("requestEmoteWheelPadOpen", !1)), (0, aD.c)() !== FD
-            })(JD, FD) || IJ(JD, FD), JD.wasPressed((0, dD.l)("inventory")) && (uD.e.consumeButton((0, dD.l)("inventory")), (0, iD.Q)(zJ(), "inventory", DD.hasFullInventory())), JD.wasPressed((0, dD.l)("pause")) && (uD.e.consumeButton((0, dD.l)("pause")), (0, mD.h)(zJ())), JD.wasPressed((0, dD.l)("leaderboard")) && !(0, hD.f)() && (uD.e.consumeButton((0, dD.l)("leaderboard")), ((DD, JD) => {
-              if ("shop" === (0, AD.d)()) return sD.h.zj(DJ.k), void(0, iD.W)(DD, wD.n.SHOP, !0);
-              (0, iD._)(DD, JD, (0, WD.q)())
-            })(zJ(), DD.hasLobbyTab()))
-          },
-          CJ = (JD, FD) => {
-            const kD = DD.bodies();
-            ((JD, FD) => {
-              const kD = (0, dD.l)("attack"),
-                sD = JD.wasPressed(kD);
-              sD && !oD.isLatched() && (CD = DD.targetsBlock()), oD.update(sD, JD.isHeld(kD), FD, "toggle" === (0, pD.g)().attackMode), oD.isLatched() && CD ? ZD.update(DD.targetsBlock(), FD) && oD.unlatch() : ZD.reset(), (0, sJ.g)(oD.isLatched())
-            })(JD, FD), PD.update(JD.wasPressed((0, dD.l)("use")), JD.isHeld((0, dD.l)("use")), FD, !1), hJ.update(JD.isHeld((0, dD.l)("hotbarPrevious")), FD) && DD.scrollHotbar(-1), rJ.update(JD.isHeld((0, dD.l)("hotbarNext")), FD) && DD.scrollHotbar(1), ((JD, FD, kD) => {
-              const sD = (0, dD.l)("perspective"),
-                UD = (0, dD.l)("pickBlock"),
-                xD = DD.pickBlockAllowed();
-              (0, UJ.f)(xD && !BJ && DD.targetsBlock());
-              const uD = () => {
-                FD.pickBlock() && (BJ = !0, (0, UJ.f)(!1))
-              };
-              if (!xD || UD !== sD) return GJ.release(), JD.wasPressed(sD) && FD.swapCameraZoom(), void(xD && JD.wasPressed(UD) && uD());
-              const pD = GJ.update(JD.wasPressed(UD), JD.isHeld(UD), kD, pJ());
-              "tap" === pD ? uD() : "hold" === pD && FD.swapCameraZoom()
-            })(JD, kD, FD), ((JD, FD, kD) => {
-              const sD = (0, dD.l)("drop");
-              if (JD.wasPressed(sD)) {
-                FD.dropItem(!1);
-                const DD = (0, pD.g)();
-                "off" !== DD.buttonRepeat && (jD = kD, tD = dJ.d[DD.tapHoldTime].dropStackMs, (0, kJ.g)(tD))
-              }
-              null !== jD && (!JD.isHeld(sD) || DD.selectedSlotEmpty() ? yD() : kD - jD >= tD && (yD(), FD.dropItem(!0)))
-            })(JD, kD, FD), RD.update(kD, JD, FD, pJ()), cJ(JD, FD)
-          },
-          ZJ = uD.e.register({
-            name: "gameplay",
-            isActive: () => {
-              const JD = lD && "keyboardMouse" === TD.e.get("activeInputDevice") && !(0, ED.G)(),
-                FD = (0, ED.i)() ? [ID] : [];
-              return ((0, ED.i)() || JD) && (0, LD.f)(FD) && DD.hasPlayer()
-            },
-            onFrame: DD => {
-              const JD = performance.now(),
-                FD = (0, pD.g)(),
-                sD = ((DD, JD) => JD ? {
-                  ...DD,
-                  isHeld: FD => FD !== JD && DD.isHeld(FD),
-                  wasPressed: FD => FD !== JD && DD.wasPressed(FD),
-                  wasReleased: FD => FD !== JD && DD.wasReleased(FD),
-                  value: FD => FD === JD ? 0 : DD.value(FD)
-                } : DD)(DD, ((DD, JD, FD) => FD && DD.gyroAiming && "button" === DD.gyroActivation && DD.gyroButton !== JD ? DD.gyroButton : null)(FD, (0, dD.l)("pause"), (0, kD.d)().isSupported())),
-                xD = eD(sD, FD.swapSticks);
-              return (0, ED.i)() ? (eJ = !1, (0, LD.f)() ? (yJ = !1, VD.update(xD.look, FD, sD.isHeld((0, dD.l)("use"))), qJ(sD, xD.move, JD), void CJ(sD, JD)) : (yJ || (yJ = !0, UD.lostToPadScreen(), fJ()), void IJ(sD, JD))) : (eJ || (SJ(), eJ = !0), void qJ(sD, xD.move, JD))
-            },
-            onDeactivate: DD => {
-              (0, ED.i)() && UD.lostToPadScreen(), fJ(DD)
-            },
-            onPeekFrame: JD => {
-              (0, ED.i)() && (0, LD.f)(qD) && DD.hasPlayer() ? qJ(JD, eD(JD, (0, pD.g)().swapSticks).move, performance.now(), !0) : fJ()
-            }
-          }),
-          VJ = (DD => {
-            const JD = [(0, LD.k)(ID, (() => DD.hasPlayer() && DD.isPlayerDead())), (0, LD.k)("sleeping", (() => cD(rD.i))), (0, LD.k)("turnstile", (() => cD(BD.k))), (0, LD.k)("videoAd", GD.h), (0, LD.k)("replay", (() => (0, hD.f)() || DD.isReplayMode())), (0, LD.k)("freeCamera", (() => DD.isFreeCameraOn())), ...Object.entries(nD).map((DD => {
-              let [JD, FD] = DD;
-              return (0, LD.k)(JD, FD)
-            }))];
-            return () => {
-              for (const DD of JD) DD()
-            }
-          })(DD),
-          bJ = (() => {
-            const DD = sD.h.subscribe(QD.b, (DD => {
-              !DD && (0, ED.i)() && "inGame" === TD.e.get("gameState") && sD.h.zj("showBottomMessage", {
-                message: [{
-                  translationKey: "controller:disconnected"
-                }],
-                timeoutLength: 3e3,
-                type: "Warning"
-              })
+        for (let uI = 1; uI < Math.max(II.length, EI.length); uI++) {
+          var xI, kI;
+          const JI = null !== (xI = II[uI]) && void 0 !== xI ? xI : gI[uI],
+            pI = null !== (kI = EI[uI]) && void 0 !== kI ? kI : gI[uI];
+          if (void 0 === JI || void 0 === pI) return !1;
+          if ((!mI || null === MI(JI, iI)) && wI(JI) !== wI(pI)) return !1
+        }
+        return !0
+      }
+      const ZI = {
+          giveItem: [void 0, void 0, "1"]
+        },
+        KI = {
+          giveItem: 1,
+          applyEffect: 1
+        },
+        yI = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        cI = /`([^`\n]+)`/g,
+        nI = 1e3;
+
+      function CI(II, JI) {
+        if (null === JI || void 0 === JI || II.length > nI || !II.includes("api.")) return null;
+        const iI = new Set([...II.matchAll(rI.f)].map((II => {
+          let [JI] = II;
+          return JI
+        })));
+        if (iI.size > 1 || 0 === iI.size && !yI.test(II)) return null;
+        const pI = 1 === iI.size ? [...iI][0] : "onPlayerJoin",
+          mI = TI(JI.constants);
+        for (const [, uI] of II.matchAll(cI))
+          for (const II of uI.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var EI;
+            const iI = II[1],
+              xI = Object.hasOwn(KI, iI) ? KI[iI] : void 0,
+              kI = void 0 === xI ? null : wI(uI, II.index + II[0].length),
+              eI = null === kI || void 0 === xI ? null : MI(kI[xI], mI);
+            if (null === eI) continue;
+            const PI = (null !== (EI = JI.calls) && void 0 !== EI ? EI : []).find((II => {
+              var JI;
+              return II.name === iI && (0, rI.h)(II.where) === pI && (null === (JI = II.strings[0]) || void 0 === JI ? void 0 : JI.trim().toLowerCase()) === eI.trim().toLowerCase()
             }));
-            return () => {
-              sD.h.unsubscribe(DD)
+            var gI;
+            if (void 0 !== PI) return {
+              where: PI.where,
+              line: null !== (gI = PI.line) && void 0 !== gI ? gI : null,
+              text: PI.strings[0]
             }
-          })();
-        return () => {
-          fJ(), DD.uninstall(), (0, FJ.f)(!1), (0, UJ.f)(!1), sD.h.unsubscribe(xD), sD.h.unsubscribe(HD), ZJ(), VJ(), bJ(), VD.uninstall()
-        }
-      };
-    var yJ = FD(2742),
-      hJ = FD(43822),
-      rJ = FD(7546),
-      GJ = FD(7532),
-      BJ = FD(43830),
-      LJ = FD(41551),
-      SJ = FD(7559),
-      fJ = FD(43900),
-      nJ = FD(4129),
-      qJ = FD(11899);
-    const IJ = DD => {
-        const JD = SJ.e.indexOf(DD);
-        if (JD < 0) throw new Error(`No core action "${DD}"`);
-        return JD
-      },
-      cJ = IJ("primary-fire"),
-      CJ = IJ("alt-fire"),
-      ZJ = IJ("mid-fire"),
-      VJ = IJ("jump"),
-      bJ = IJ("ReloadGun"),
-      TJ = IJ("SwapCameraZoom"),
-      iJ = IJ("Zoom"),
-      mJ = IJ("TouchAction1"),
-      KJ = {
-        SpecialAction1: IJ("SpecialAction1"),
-        SpecialAction2: IJ("SpecialAction2")
-      },
-      EJ = (DD, JD) => {
-        (0, nJ.p)(rJ.Q.PadAction, DD, 0, 0, (0, nJ.l)(JD, performance.now()))
-      },
-      YJ = DD => {
-        EJ(DD, hJ.Kd.Down)
-      },
-      MJ = DD => {
-        EJ(DD, 0)
-      },
-      NJ = DD => {
-        YJ(DD), MJ(DD)
-      },
-      aJ = () => {
-        const DD = (0, LJ.h)();
-        return null !== DD && void 0 !== DD && DD.isCoreRunning ? DD : null
-      },
-      RJ = DD => hJ.y.playerFlags(DD.api.apiView, 0),
-      HJ = DD => null !== DD && hJ.y.targetBlockId(DD.api.apiView, 0) !== hJ.sd,
-      oJ = () => {
-        const DD = (0, kD.d)(),
-          JD = new jD;
-        let FD = !1;
-        const sD = (DD, JD) => {
-            (0, nJ.p)(rJ.Q.PadLook, hJ.Qd.Rate, DD, JD, 0)
-          },
-          UD = () => {
-            FD = !1, JD.reset(), sD(0, 0)
-          };
-        return {
-          update: (kD, UD, xD) => {
-            FD || (DD.discardPending(), FD = !0);
-            const dD = tD(JD, kD, UD, xD, performance.now());
-            sD(dD.yawRadPerSec, dD.pitchRadPerSec);
-            const uD = DD.drainLookDelta();
-            0 === uD.sE && 0 === uD.uE || (0, nJ.p)(rJ.Q.PadLook, hJ.Qd.Gyro, uD.sE, uD.uE, 0)
-          },
-          release: UD,
-          uninstall: UD
-        }
-      },
-      gJ = () => {
-        const DD = aJ();
-        return null !== DD && 0 !== (RJ(DD) & hJ.Sd.PadSneakToggled)
-      },
-      vJ = () => {
-        const DD = (DD => {
-          const JD = DD => function() {
-            return (0, fJ.c)(), DD(...arguments)
-          };
-          return {
-            primaryFireDown: JD((DD => (EJ(cJ, hJ.Kd.Down | (DD ? hJ.Kd.Repeat : 0)), 0))),
-            primaryFireUp: JD((() => {
-              MJ(cJ)
-            })),
-            altFireDown: JD((() => (YJ(CJ), 0))),
-            altFireUp: JD((() => {
-              MJ(CJ)
-            })),
-            jumpDown: JD((() => {
-              NJ(VJ)
-            })),
-            specialActionDown: JD((DD => {
-              YJ(KJ[DD])
-            })),
-            specialActionUp: JD((DD => {
-              MJ(KJ[DD])
-            })),
-            reloadGun: JD((() => {
-              NJ(bJ)
-            })),
-            dropItem: JD((DD => {
-              EJ(hJ.Md.Drop, hJ.Kd.Down | (DD ? hJ.Kd.Stack : 0))
-            })),
-            swapCameraZoom: JD((() => {
-              NJ(TJ)
-            })),
-            zoom: JD((DD => {
-              DD ? YJ(iJ) : MJ(iJ)
-            })),
-            pickBlock: JD((() => (NJ(ZJ), HJ(DD()))))
           }
-        })(aJ);
-        let JD = !1,
-          FD = null;
-        const kD = () => {
-          var DD;
-          null === (DD = FD) || void 0 === DD || DD(), FD = null
+        return null
+      }
+      const FI = 4,
+        NI = 2,
+        AI = 50;
+
+      function VI(II) {
+        var JI, iI;
+        if (null === II || void 0 === II) return null;
+        const pI = (null !== (JI = II.calls) && void 0 !== JI ? JI : []).flatMap((II => {
+            let {
+              name: JI,
+              strings: iI,
+              where: pI
+            } = II;
+            return "onPlayerJoin" !== (0, rI.h)(pI) || void 0 === iI[0] ? [] : "giveItem" === JI ? [iI[0]] : "applyEffect" === JI ? [`the ${iI[0]} effect`] : []
+          })),
+          mI = (null !== (iI = II.messages) && void 0 !== iI ? iI : []).filter((II => {
+            let {
+              where: JI
+            } = II;
+            return "onPlayerJoin" === (0, rI.h)(JI)
+          })).slice(0, NI).map((II => {
+            let {
+              text: JI
+            } = II;
+            return JSON.stringify(JI.length > AI ? `${JI.slice(0,AI-1).trimEnd()}\u2026` : JI)
+          })),
+          EI = [...new Set(pI)].slice(0, FI),
+          gI = [...0 === EI.length ? [] : [`gives ${bI(EI)}`], ...0 === mI.length ? [] : [`says ${bI(mI)}`]];
+        return 0 === gI.length ? null : gI.join(", and ")
+      }
+
+      function bI(II) {
+        var JI;
+        return II.length <= 1 ? null !== (JI = II[0]) && void 0 !== JI ? JI : "" : `${II.slice(0,-1).join(", ")} and ${II[II.length-1]}`
+      }
+      const WI = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
+
+      function GI(II) {
+        return new Set(II.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((II => "" === II || WI.has(II) ? [] : /^(?:minutes?|mins?)$/.test(II) ? ["min"] : /^(?:seconds?|secs?)$/.test(II) ? ["sec"] : [II.length > 3 && II.endsWith("s") && !II.endsWith("ss") ? II.slice(0, -1) : II])))
+      }
+
+      function jI(II, JI) {
+        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const pI = GI(II),
+          rI = GI(JI);
+        return pI.size >= 2 && pI.size >= iI * rI.size && [...pI].every((II => rI.has(II)))
+      }
+
+      function oI(II) {
+        var JI, iI;
+        return void 0 === II ? null : null !== (JI = null === (iI = /\bapi\.(\w+)/.exec(II)) || void 0 === iI ? void 0 : iI[1]) && void 0 !== JI ? JI : null
+      }
+      const fI = .7,
+        sI = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        tI = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function SI(II, JI, iI, EI, uI) {
+        var xI, eI;
+        if (null === II || null === JI || null === uI || void 0 === uI || II.length > pI.x) return null;
+        const PI = (null !== (xI = uI.messages) && void 0 !== xI ? xI : []).filter((II => !II.text.includes("\u2026"))),
+          DI = TI(uI.constants),
+          LI = [];
+        for (const pI of II.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const JI = pI[1],
+            iI = Object.hasOwn(mI, JI) ? mI[JI] : void 0,
+            rI = void 0 === iI ? null : wI(II, pI.index + pI[0].length),
+            EI = null === rI || void 0 === iI ? null : MI(rI[iI], DI);
+          null !== EI && LI.push({
+            name: JI,
+            text: EI
+          })
+        }
+        if (/\breplace\b/i.test(JI)) {
+          var XI, HI, qI;
+          const II = null === (XI = /`([^`\n]+)`/.exec(JI)) || void 0 === XI || null === (HI = XI[1]) || void 0 === HI ? void 0 : HI.replace(/\s+/g, " ").trim(),
+            iI = void 0 === II ? void 0 : PI.find((JI => void 0 !== JI.line && JI.line.replace(/\s+/g, " ").trim() === II));
+          return void 0 !== iI && 1 === LI.length && oI(iI.line) === LI[0].name && jI(LI[0].text, iI.text, fI) && gI(LI[0].text) !== gI(iI.text) ? {
+            kind: "sameWords",
+            where: iI.where,
+            line: null !== (qI = iI.line) && void 0 !== qI ? qI : null,
+            text: iI.text
+          } : null
+        }
+        const hI = new Set(uI.callbacks.map((II => {
+            let {
+              name: JI
+            } = II;
+            return JI
+          }))),
+          ZI = new Set([...JI.matchAll(rI.f)].map((II => {
+            let [JI] = II;
+            return JI
+          })).filter((II => hI.has(II))));
+        if (1 !== ZI.size) return null;
+        const KI = [...ZI][0],
+          yI = PI.filter((II => (0, rI.h)(II.where) === KI));
+        for (const {
+            name: pI,
+            text: rI
+          }
+          of LI) {
+          const II = yI.find((II => oI(II.line) === pI && jI(rI, II.text) && gI(rI) !== gI(II.text)));
+          var cI;
+          if (void 0 !== II) return {
+            kind: "sameWords",
+            where: II.where,
+            line: null !== (cI = II.line) && void 0 !== cI ? cI : null,
+            text: II.text
+          }
+        }
+        const nI = yI.find((II => void 0 !== II.line && /\bapi\.sendMessage\b/.test(II.line))),
+          CI = sI.test(`${null!==iI&&void 0!==iI?iI:""}\n${EI}`);
+        var FI;
+        if ("onPlayerJoin" === KI && void 0 !== nI && CI && LI.some((II => {
+            let {
+              name: JI
+            } = II;
+            return "sendMessage" === JI
+          }))) return {
+          kind: "secondMessage",
+          where: nI.where,
+          line: null !== (FI = nI.line) && void 0 !== FI ? FI : null,
+          text: nI.text
         };
-        return {
-          bodies: () => DD,
-          look: oJ(),
-          move: (DD, FD) => {
-            var sD;
-            kD();
-            const {
-              bits: UD,
-              flips: xD
-            } = (DD => {
-              if (null === DD) return {
-                bits: hJ.Nd.Peek,
-                flips: 0
-              };
-              const JD = DD.sneakHeld ? hJ.Nd.SneakHeld : 0;
-              return "hold" === DD.mode ? {
-                bits: JD | hJ.Nd.SneakHoldMode,
-                flips: DD.sneakTogglePressed ? 1 : 0
-              } : {
-                bits: JD,
-                flips: DD.sneakPressed || DD.sneakTogglePressed ? 1 : 0
-              }
-            })(FD);
-            null !== (sD = aJ()) && void 0 !== sD && sD.padMove(DD.x, DD.y, DD.magnitude, DD.headingOffset, (DD => hJ.Nd.Active | (DD.jumpHeld ? hJ.Nd.JumpHeld : 0) | (DD.jumpPressed ? hJ.Nd.JumpPressed : 0) | (DD.running ? hJ.Nd.Running : 0) | (DD.sprintHeld ? hJ.Nd.SprintHeld : 0))(DD) | UD, xD) && (JD = !0), (0, FJ.f)(gJ())
-          },
-          stopMoving: () => {
-            var DD;
-            JD && (JD = !(null !== (DD = aJ()) && void 0 !== DD && DD.padMove(0, 0, 0, 0, 0, 0)), kD(), FD = (0, GJ.x)((() => {
-              kD(), (0, FJ.f)(gJ())
-            })))
-          },
-          uninstall: kD,
-          deviceChanged: DD => {
-            var FD;
-            "touch" === DD ? ((0, FJ.f)(!1), null !== (FD = aJ()) && void 0 !== FD && FD.padMove(0, 0, 0, 0, hJ.Nd.EndToggle, 0) && (JD = !1)) : "gamepad" === DD && (0, FJ.f)(gJ())
-          },
-          hasPlayer: () => null !== aJ(),
-          isPlayerDead: () => {
-            var DD;
-            return !1 === (null === (DD = aJ()) || void 0 === DD ? void 0 : DD.localPlayerAlive())
-          },
-          isReplayMode: () => {
-            const DD = aJ();
-            return null !== DD && 0 !== (RJ(DD) & hJ.Sd.Replay)
-          },
-          isFreeCameraOn: () => {
-            const DD = aJ();
-            return null !== DD && 0 !== (RJ(DD) & hJ.Sd.FreeCam)
-          },
-          targetsBlock: () => HJ(aJ()),
-          selectedSlotEmpty: () => {
-            var DD;
-            return !(null !== (DD = aJ()) && void 0 !== DD && DD.items.held())
-          },
-          pickBlockAllowed: () => !!yJ.e.get("creative") && !!yJ.e.get("canPickBlocks"),
-          zoomAllowed: () => !!yJ.e.get("canUseZoomKey"),
-          scrollHotbar: DD => {
-            EJ(hJ.Md.Hotbar, hJ.Kd.Down | (DD > 0 ? hJ.Kd.Next : 0))
-          },
-          hasFullInventory: BJ.o,
-          hasLobbyTab: () => (0, qJ.e)({
-            lobbyLeaderboardInfo: yJ.e.get("lobbyLeaderboardInfo"),
-            lobbyManage: yJ.e.get("lobbyManage")
-          }),
-          contextActionInputs: () => {
-            var DD, JD, FD, kD;
-            const sD = aJ();
-            return {
-              holdingGun: !1 !== (null === sD || void 0 === sD ? void 0 : sD.localPlayerAlive()) && "Gun" === (null === sD || void 0 === sD || null === (DD = sD.items.held()) || void 0 === DD || null === (JD = DD.typeObj) || void 0 === JD ? void 0 : JD.type),
-              customButtons: null !== (FD = yJ.e.get("customButtons")) && void 0 !== FD ? FD : null,
-              touchscreenActionButton: null !== (kD = yJ.e.get("touchscreenActionButton")) && void 0 !== kD ? kD : null
-            }
-          },
-          pressTouchButton: DD => {
-            DD ? YJ(mJ) : MJ(mJ)
+        const NI = (null !== (eI = uI.calls) && void 0 !== eI ? eI : []).filter((II => "giveItem" === II.name && (0, rI.h)(II.where) === KI && void 0 !== II.strings[0]));
+        return tI.test(null !== iI && void 0 !== iI ? iI : "") && II.split("\n").some((II => /\bapi\.giveItem\s*\(/.test(II) && null !== kI(II, JI, uI, !0))) && NI.length > 0 ? {
+          kind: "gives",
+          where: KI,
+          items: [...new Set(NI.map((II => II.strings[0])))]
+        } : null
+      }
+
+      function TI(II) {
+        return new Map(II.flatMap((II => {
+          var JI;
+          let {
+            name: iI,
+            value: pI
+          } = II;
+          const rI = null === (JI = /^(["'`])(.*)\1$/.exec(pI)) || void 0 === JI ? void 0 : JI[2];
+          return void 0 === rI ? [] : [
+            [iI, rI]
+          ]
+        })))
+      }
+    },
+    9635: (II, JI, iI) => {
+      iI.d(JI, {
+        d: () => rI,
+        f: () => pI,
+        h: () => mI,
+        i: () => EI,
+        m: () => gI
+      });
+      const pI = /\b(?:on[A-Z]\w*|tick)\b/g,
+        rI = /tick|loop|update/i;
+
+      function mI(II) {
+        return II.split(" > ")[0].trim()
+      }
+
+      function EI(II) {
+        return II.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((II => II.split(">").map((II => II.trim()))))
+      }
+
+      function gI(II) {
+        var JI;
+        const iI = II.trim(),
+          pI = null === (JI = /^\((.*)\)$/.exec(iI)) || void 0 === JI ? void 0 : JI[1];
+        if (void 0 === pI) return iI;
+        let rI = 0;
+        for (const mI of pI)
+          if (rI += "(" === mI ? 1 : ")" === mI ? -1 : 0, rI < 0) return iI;
+        return pI.trim()
+      }
+    },
+    9624: (II, JI, iI) => {
+      iI.d(JI, {
+        d: () => nI,
+        f: () => CI
+      });
+      var pI = iI(9581),
+        rI = iI(7935);
+      const mI = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        EI = /(<=|>=|<|>)\s*$/,
+        gI = /^\s*(<=|>=|<|>)(?![<>=])/,
+        wI = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        MI = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        uI = 50,
+        xI = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+
+      function kI(II) {
+        return mI.test(II.split(".").pop())
+      }
+
+      function eI(II, JI, iI) {
+        let pI = 0,
+          rI = JI;
+        for (; rI >= 0 && rI < II.length; rI += iI) {
+          const JI = II[rI],
+            mI = 1 === iI ? ")]}" : "([{";
+          if ((1 === iI ? "([{" : ")]}").includes(JI)) pI++;
+          else if (mI.includes(JI)) {
+            if (0 === pI) break;
+            pI--
+          } else if (0 === pI) {
+            const pI = 1 === iI ? II.slice(rI, rI + 2) : II.slice(rI - 1, rI + 1),
+              mI = ">" === JI && "=" === II[rI - 1];
+            if ("&&" === pI || "||" === pI || "?:,;".includes(JI) || "=" === JI && "<=" !== pI && ">=" !== pI || mI) break;
+            if ("!" === JI && -1 === iI && "=" !== II[rI + 1]) return null
           }
         }
-      },
-      PJ = () => {
-        const DD = eJ(vJ()),
-          JD = (() => {
-            let DD = null,
-              JD = !1,
-              FD = !1;
-            return uD.e.register({
-              name: "wheel",
-              isActive: () => null !== ZD(),
-              peek: () => {
-                const DD = ZD();
-                return DD && VD(DD) ? null : {
-                  over: "gameplay",
-                  stick: (0, pD.g)().swapSticks ? "right" : "left"
-                }
-              },
-              onFrame: kD => {
-                var sD;
-                const UD = ZD();
-                if (!UD) return;
-                if (null !== (0, LD.d)([...qD, ...null !== (sD = UD.keptOpenBy) && void 0 !== sD ? sD : []])) return void UD.close();
-                const zD = UD.openButton(),
-                  jD = eD(kD.frame, (0, pD.g)().swapSticks),
-                  tD = VD(UD) ? jD.move : jD.look;
-                DD !== UD ? (DD = UD, JD = !bD(kD, zD) || Math.hypot(tD.x, tD.y) >= xD.D, FD = !1) : FD && (FD = !1, bD(kD, zD) && (JD = !1)), UD.aim(tD);
-                const yD = (0, dD.l)("menuConfirm"),
-                  hD = (0, dD.l)("menuBack");
-                return kD.wasPressed(hD) ? (uD.e.consumeButton(hD), void UD.close()) : kD.wasPressed(yD) || kD.wasPressed(zD) ? (uD.e.consumeButton(yD), uD.e.consumeButton(zD), void UD.commit(!1)) : void(JD && bD(kD, zD) && (JD = !1, UD.commit(!0)))
-              },
-              onDeactivate: () => {
-                FD = null !== DD && ZD() === DD, FD || (DD = null, JD = !1)
-              }
-            })
-          })(),
-          FD = null;
-        return () => {
-          DD(), JD(), null === FD || void 0 === FD || FD()
+        const mI = (1 === iI ? II.slice(JI, rI) : II.slice(rI + 1, JI + 1)).trim();
+        return "" === mI || mI.includes("\u2026") || 0 !== pI ? null : mI
+      }
+      const PI = {
+          bigger: "bigger = lasts longer",
+          smaller: "smaller = ends sooner"
+        },
+        DI = {
+          bigger: "bigger = waits longer",
+          smaller: "smaller = waits less"
+        },
+        LI = {
+          bigger: "bigger = happens more often",
+          smaller: "smaller = happens less often"
+        },
+        XI = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+
+      function HI(II) {
+        return II.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      }
+
+      function qI(II) {
+        const JI = HI(II);
+        return /^(?:cost|price)$/.test(JI.at(-1)) ? {
+          bigger: "bigger = costs more",
+          smaller: "smaller = costs less"
+        } : /^(?:need|needed|required)$/.test(JI[0]) || /^(?:needed|required)$/.test(JI.at(-1)) ? {
+          bigger: "bigger = players need more",
+          smaller: "smaller = players need less"
+        } : null
+      }
+      const hI = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const ZI = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        KI = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+
+      function yI(II, JI, iI) {
+        let pI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          rI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          mI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          EI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (JI.length > uI) return null;
+        if (pI) return {
+          hint: `a bigger ${II} makes \`${JI}\` true later, so it lasts longer`,
+          ...PI
+        };
+        const gI = `a bigger ${II} makes \`${JI}\` true ${iI?"more":"less"} often`,
+          wI = function(II, JI, iI, pI) {
+            var rI, mI;
+            if (null === JI || ! function(II) {
+                const JI = HI(II);
+                return JI.includes("void") || JI.includes("height") || "y" === JI.at(-1) && JI.some((II => KI.test(II)))
+              }(II) || !ZI.test(JI)) return null;
+            const [EI, gI] = pI ? ["sooner", "later"] : ["later", "sooner"], wI = null !== iI && /^-?\d+(?:\.\d+)?$/.test(iI.trim()) ? Number(iI) : null, MI = null !== (rI = null === iI || void 0 === iI || null === (mI = iI.trim().split(".")[1]) || void 0 === mI ? void 0 : mI.length) && void 0 !== rI ? rI : 0, uI = II => Number(((null !== wI && void 0 !== wI ? wI : 0) + II).toFixed(MI)), xI = null === wI ? "" : ` (${uI(3)} ${EI} than ${wI}, ${uI(-3)} ${gI})`;
+            return {
+              bigger: `higher = players are caught ${EI}`,
+              smaller: `lower = players are caught ${gI}`,
+              example: xI
+            }
+          }(II, rI, mI, iI !== EI);
+        var MI;
+        return null === wI ? iI && null !== rI && XI.test(rI) ? {
+          hint: gI,
+          ...LI
+        } : {
+          hint: gI,
+          ...null !== (MI = qI(II)) && void 0 !== MI ? MI : {
+            bigger: null,
+            smaller: null
+          }
+        } : {
+          hint: `${gI}: ${wI.bigger}${wI.example}`,
+          bigger: wI.bigger,
+          smaller: wI.smaller
         }
       }
-  },
-  43900: (DD, JD, FD) => {
-    FD.d(JD, {
-      c: () => xD,
-      e: () => UD,
-      g: () => sD
-    });
-    let kD = null;
 
-    function sD(DD) {
-      kD = DD
-    }
-
-    function UD(DD) {
-      kD === DD && (kD = null)
-    }
-
-    function xD() {
-      var DD;
-      null === (DD = kD) || void 0 === DD || DD()
-    }
-  },
-  43835: (DD, JD, FD) => {
-    FD.d(JD, {
-      A: () => cD,
-      E: () => qD,
-      F: () => bD,
-      J: () => SD,
-      K: () => fD,
-      N: () => rD,
-      P: () => CD,
-      R: () => iD,
-      S: () => yD,
-      U: () => YD,
-      Y: () => BD,
-      _: () => GD,
-      ab: () => LD,
-      cb: () => nD,
-      d: () => sD,
-      e: () => KD,
-      f: () => mD,
-      j: () => TD,
-      k: () => eD,
-      l: () => hD,
-      n: () => VD,
-      q: () => ID,
-      u: () => ED,
-      x: () => ZD
-    });
-    var kD = FD(3816);
-    const sD = {
-      Chat: 49,
-      UiRequestResponded: 91,
-      CodeCollab: 89,
-      SetCustomLobbyBlock: 60,
-      UpdateBook: 56,
-      UpdateBoard: 33,
-      UpdateMyCosmetic: 45,
-      PlayEmote: 90,
-      ReqDiscordReportKey: 9,
-      UserReport: 11,
-      LobbyReport: 12,
-      CustomGameReport: 13,
-      IgnoreUser: 34,
-      ShopMenuChanged: 26,
-      GeneralCookieSet: 72,
-      CompleteTask: 69,
-      OpenIronChest: 80,
-      ChangeIronChestPasskey: 81,
-      StopSleeping: 78,
-      AnalyticsUpdate: 3,
-      AchievementRequest: 97,
-      GameCodeMessage: 98,
-      UiRequestResp: 15,
-      QteResponse: 16,
-      ItemBought: 25,
-      LeaderboardRequest: 40,
-      UpdateNameTag: 53,
-      LobbyManage: 96
-    };
-
-    function UD(DD, JD) {
-      return !ArrayBuffer.isView(DD) || DD instanceof DataView ? Array.isArray(DD) ? DD.map((DD => JD(DD))) : DD : Array.from(DD, (DD => JD(DD)))
-    }
-
-    function xD(DD) {
-      if ("string" !== typeof DD) return DD;
-      for (let JD = 0; JD < DD.length; JD++) {
-        const FD = DD.charCodeAt(JD);
-        if (FD >= 55296 && FD <= 57343) return uD.decode(dD.encode(DD))
+      function cI(II, JI) {
+        const iI = (0, pI.k)(II);
+        if (function(II, JI) {
+            const iI = new RegExp(`^\\s*${(0,pI.k)(II)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...JI.matchAll(/\bsetTimeout\s*\(/g)].some((II => {
+              const pI = function(II, JI) {
+                let iI = 0,
+                  pI = null,
+                  rI = -1;
+                for (let mI = JI; mI < II.length; mI++) {
+                  const JI = II[mI];
+                  if (null !== pI) "\\" === JI ? mI++ : JI === pI && (pI = null);
+                  else if ('"' === JI || "'" === JI || "`" === JI) pI = JI;
+                  else if ("([{".includes(JI)) iI++;
+                  else if (")]}".includes(JI)) {
+                    if (0 === iI) return -1 === rI ? null : II.slice(rI + 1, mI);
+                    iI--
+                  } else "," === JI && 0 === iI && (rI = mI)
+                }
+                return null
+              }(JI, II.index + II[0].length);
+              return null !== pI && iI.test(pI)
+            }))
+          }(II, JI)) return {
+          hint: `a bigger ${II} makes the wait before it runs longer`,
+          ...DI
+        };
+        const rI = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${iI}(?![\\w$])(?!\\s*[/-])`);
+        return kI(II) && rI.test(JI) ? {
+          hint: `a bigger ${II} makes it last longer`,
+          ...PI
+        } : null
       }
-      return DD
-    }
-    const dD = new TextEncoder,
-      uD = new TextDecoder;
 
-    function pD(DD) {
-      return DD
-    }
-    let zD;
+      function nI(II, JI) {
+        var iI;
+        return null !== (iI = function(II, JI, iI) {
+          const mI = `${(0,pI.k)(II)}(?![\\w$])`,
+            uI = II => (0, rI.f)(II, new RegExp(mI), rI.j).length > 0;
+          for (const pI of (0, rI.f)(JI, new RegExp(mI, "g"), rI.j)) {
+            const mI = JI.slice(0, pI.index),
+              PI = JI.slice(pI.index + II.length),
+              DI = (0, rI.f)(mI, EI, (0, rI.i)("<>=!"))[0];
+            if (void 0 !== DI && wI.test(PI)) {
+              const pI = DI[1],
+                rI = eI(JI, mI.length - DI[0].length - 1, -1);
+              if (null !== rI && !uI(rI)) {
+                const JI = pI.startsWith(">") && kI(II) && xI.test(rI);
+                return yI(II, `${rI} ${pI} ${II}`, pI.startsWith("<"), JI, rI, iI, hI.test(PI))
+              }
+            }
+            const LI = gI.exec(PI);
+            if (null !== LI && MI.test(mI)) {
+              const rI = LI[1],
+                mI = eI(JI, pI.index + II.length + LI[0].length, 1);
+              if (null !== mI && !uI(mI)) return yI(II, `${II} ${rI} ${mI}`, rI.startsWith(">"), !1, mI, iI, hI.test(PI))
+            }
+          }
+          return null
+        }(II, JI, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== iI ? iI : cI(II, JI)
+      }
 
-    function jD(DD) {
-      return null === DD || "object" !== typeof DD ? DD : [xD(DD.policy), xD(DD.Vz)]
-    }
+      function CI(II, JI) {
+        var iI, pI;
+        return null !== (iI = null === (pI = nI(II, JI, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === pI ? void 0 : pI.hint) && void 0 !== iI ? iI : null
+      }
+    },
+    9616: (II, JI, iI) => {
+        iI.d(JI, {
+          C: () => LI,
+          D: () => aI,
+          F: () => HI,
+          b: () => PI,
+          d: () => uI,
+          h: () => TI,
+          j: () => fI,
+          k: () => wI,
+          n: () => AI,
+          p: () => bI,
+          s: () => KI,
+          t: () => vI,
+          x: () => jI,
+          y: () => DI
+        });
+        var pI = iI(9624),
+          rI = iI(9632),
+          mI = iI(9640);
+        const EI = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          gI = /[\u0000-\u001f\u007f-\u009f]/g;
 
-    function tD(DD) {
-      return null === DD || "object" !== typeof DD ? DD : [UD(DD.Ys, pD), UD(DD.mu, pD)]
-    }
+        function wI(II, JI) {
+          const iI = II.replace(EI, "").replace(gI, " ").replace(/\s+/g, " ").trim();
+          return iI.length > JI ? `${MI(iI,JI-1).trimEnd()}\u2026` : iI
+        }
 
-    function eD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.au), xD(JD.Ru)];
-      var JD
-    }
+        function MI(II, JI) {
+          const iI = II.charCodeAt(JI - 1);
+          return II.slice(0, iI >= 55296 && iI <= 56319 ? JI - 1 : JI)
+        }
 
-    function yD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [JD.id, JD.Ix];
-      var JD
-    }
+        function uI(II, JI) {
+          return II.length <= JI ? II : `${MI(II,Math.max(0,JI-1))}\u2026`
+        }
+        const xI = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          kI = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          eI = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
 
-    function hD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [JD.Ps, xD(JD.ls), JD.Os, xD(JD.ws), JD.FU, JD.kU, JD.Hu, xD(JD.ou), xD(JD.gu)];
-      var JD
-    }
+        function PI(II) {
+          var JI, iI, pI, rI;
+          const mI = wI(II, 1 / 0);
+          if ("" === mI) return "empty";
+          const EI = null !== (JI = null === (iI = mI.match(xI)) || void 0 === iI ? void 0 : iI.length) && void 0 !== JI ? JI : 0,
+            gI = null !== (pI = null === (rI = mI.match(eI)) || void 0 === rI ? void 0 : rI.length) && void 0 !== pI ? pI : 0;
+          return EI > 0 && (kI.test(mI) ? EI >= gI : EI >= 2 && EI > gI) ? "updateNotes" : "description"
+        }
 
-    function rD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [UD(JD.Nz, pD), JD.az];
-      var JD
-    }
+        function DI(II) {
+          return `game-text-${II}`
+        }
 
-    function GD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [UD(JD.Xp, (DD => xD(DD))), xD(JD.wp), JD.Wp];
-      var JD
-    }
+        function LI() {
+          return Array.from({
+            length: 6
+          }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
+        }
+        const XI = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
 
-    function BD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [UD(JD.dz, pD), xD(JD.uz), xD(JD.pz), JD.zz];
-      var JD
-    }
+        function HI(II, JI) {
+          let iI = JI;
+          for (let pI = ""; iI !== pI;) pI = iI, iI = iI.replace(XI, "");
+          return `<${II}>\n${iI}\n</${II}>`
+        }
+        const qI = {
+            sources: .08,
+            events: .38,
+            codeOnlyEvents: .08,
+            callbacks: .15,
+            playerText: .17,
+            constants: .1,
+            notes: .04
+          },
+          hI = .15,
+          ZI = 100,
+          KI = "Messages my game sends";
 
-    function LD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.BD), xD(JD.LD)];
-      var JD
-    }
+        function yI(II) {
+          return II.map((II => {
+                let {
+                  text: JI,
+                  where: iI,
+                  line: pI
+                } = II;
+                return void 0 === pI ? `- ${iI}: ${JSON.stringify(uI(JI,ZI))}` : `- ${iI}, current line ${rI=pI,rI.includes("`")?`\`\` ${rI} \`\``: `\`${rI}\``
+              }
+              `;var rI}))}const cI=/[<>*/%+]|-\s*[\w(]|[!=]==?/,nI=.2;function CI(II){return II>=1e3?Math.round(II/100)/10+"k":String(II)}function FI(II,JI){return II.length>JI?`
+              $ {
+                MI(II, JI - 2)
+              }
+              \u2026.
+              `:II}function NI(II,JI,iI){const pI=[];let rI=0;for(const[mI,EI]of II.entries()){const gI=II.length-mI-1,wI=gI>0?iI(gI).length+1:0;if(rI+EI.length+1+wI>JI){const rI=II.length-mI;return 0===pI.length&&iI(rI).length>JI?[]:[...pI,iI(rI)]}pI.push(EI),rI+=EI.length+1}return pI}const AI=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),VI=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],bI=Object.fromEntries(VI.map((II=>{let{callback:JI,params:iI}=II;return[JI,iI]}))),WI=2;function GI(II,JI){const iI=[];for(const pI of(null!==JI&&void 0!==JI?JI:[]).slice(0,WI)){if(null===pI)break;iI.push(pI)}return 0===iI.length?II:`
+              $ {
+                II
+              }($ {
+                iI.join(", ")
+              })`}function jI(II,JI){let iI=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const pI=new Map(II.callbacks.map((II=>{let{name:JI,params:iI}=II;return[JI,iI]}))),rI=[...JI,...pI.keys()].join(" "),mI=VI.filter((II=>{let{callback:JI,pattern:mI,isOnlyDefined:EI}=II;return(!iI||"tick"!==JI)&&(pI.has(JI)||!0!==EI&&(void 0===mI||mI.test(rI)))})),EI=fI(II),gI=mI.map((II=>{let{callback:JI,action:iI,params:rI}=II;const mI=pI.has(JI),gI=pI.get(JI),wI=GI(JI,mI?gI:rI),MI=mI&&0===(null===gI||void 0===gI?void 0:gI.length)&&rI.length>0?`, add its parameter$ {
+                1 === rI.length ? "" : "s"
+              }
+              $ {
+                rI.join(", ")
+              }
+              `:"";return`
+              $ {
+                wI
+              }($ {
+                  iI
+                }
+                $ {
+                  mI || EI ? "" : ", not in my code yet"
+                }
+                $ {
+                  MI
+                })`})),wI=iI?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+              Code goes in the callback
+              for what it does, naming its parameters as here: $ {
+                gI.join(", ")
+              }.$ {
+                wI
+              }
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const oI=/past \d+k characters|don'
+              t parse / ;
 
-    function SD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.Qp)];
-      var JD
-    }
+              function fI(II) {
+                return II.omitted.some((II => oI.test(II)))
+              }
+              const sI = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), tI = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, SI = /snapshot|balance|heartbeat|periodic|autosave/i;
 
-    function fD(DD) {
-      return xD(DD)
-    }
+              function TI(II, JI, iI) {
+                var pI;
+                const rI = (null !== (pI = null === iI || void 0 === iI ? void 0 : iI.events) && void 0 !== pI ? pI : []).filter((JI => JI.isLiteralType && JI.eventType.toLowerCase() === II.toLowerCase()));
+                return rI.length > 0 && rI.every((II => {
+                  let {
+                    where: JI,
+                    guard: iI
+                  } = II;
+                  const pI = JI.split(" > ")[0];
+                  return sI.has(pI) || "tick" === JI && (null === iI || tI.test(iI))
+                })) ? "timed" : SI.test(II) || SI.test(JI) ? "named" : null
+              }
 
-    function nD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.oz), xD(JD.gz), xD(JD.policy), xD(JD.Vz), UD(JD.vz, (DD => xD(DD)))];
-      var JD
-    }
+              function dI(II) {
+                return `fires when: ${II.where}${null===II.guard?"":` if ${II.guard}`}`
+              }
 
-    function qD(DD) {
-      return jD(DD)
-    }
+              function aI(II, JI, iI) {
+                var rI;
+                let EI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JI.length;
+                const gI = II => Math.floor(iI * qI[II]),
+                  wI = [],
+                  MI = II.sources.map((II => `${II.name} (${CI(II.chars)} characters)`)),
+                  xI = `Code: ${CI(II.totalChars)} characters, ${II.codeBlockCount} code block${1===II.codeBlockCount?"":"s"}, ${II.style}. Largest: ${MI.join(", ")}.`;
+                wI.push(FI(xI, gI("sources")));
+                const kI = new Map;
+                for (const pI of II.events) {
+                  var eI;
+                  const II = pI.isLiteralType ? pI.eventType : `(${pI.eventType})`;
+                  kI.set(II, [...null !== (eI = kI.get(II)) && void 0 !== eI ? eI : [], pI])
+                }
+                const PI = new Map([...kI].map((II => {
+                    let [JI, iI] = II;
+                    return [JI.toLowerCase(), {
+                      eventType: JI,
+                      events: iI
+                    }]
+                  }))),
+                  DI = new Set;
+                let LI = !1;
+                const XI = II => {
+                    const JI = kI.has(II) ? {
+                      eventType: II,
+                      events: kI.get(II)
+                    } : PI.get(II.toLowerCase());
+                    return void 0 === JI ? LI = !0 : DI.add(JI.eventType), JI
+                  },
+                  HI = JI.slice(0, EI).map((II => {
+                    let {
+                      eventType: JI
+                    } = II;
+                    const iI = XI(JI);
+                    return void 0 === iI ? `- ${JI}: not in the current code` : `- ${JI}: ${function(II){const JI=II.map(dI),iI=[...new Set(II.flatMap((II=>null===II.numberExpression?[]:[II.numberExpression])))],pI=[...new Set(II.flatMap((II=>null===II.valueExpression?[]:[II.valueExpression])))];return[...JI,...pI.length>0?[`value = ${pI.join(" or ")}`]:[],...iI.length>0?[`number = ${iI.join(" or ")}`]:[],...II.some((II=>!II.hasPosition))?[]:["with a position"]].join("; ")}(iI.events)}`
+                  }));
+                for (const {
+                    eventType: pI
+                  }
+                  of JI.slice(EI)) XI(pI);
+                HI.length > 0 && wI.push("Events in my data, and where my code sends them:", ...NI(HI, gI("events"), (II => `- and ${II} more`)));
+                const VI = [...kI.keys()].filter((II => !DI.has(II) && (!LI || kI.get(II).some((II => II.isLiteralType)))));
+                if (VI.length > 0) {
+                  const II = `Events my code already sends that my data doesn't show yet, so they are built already: ${VI.join(", ")}.`;
+                  wI.push(FI(II, gI("codeOnlyEvents")))
+                }
+                if (II.analyticsHelpers.length > 0 && wI.push(`My code sends events through its own function${1===II.analyticsHelpers.length?"":"s"} ${II.analyticsHelpers.join(", ")}.`), wI.push(II.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), II.callbacks.length > 0) {
+                  const JI = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${II.callbacks.map((II=>{const JI=[AI.get(II.name),II.chars>0?`${CI(II.chars)} characters`:void 0].filter((II=>void 0!==II)),iI=GI(II.name,II.params);return JI.length>0?`${iI} (${JI.join(", ")})`:iI})).join(", ")}.`;
+                  wI.push(FI(JI, gI("callbacks")))
+                } else wI.push("My code defines no game callbacks.");
+                const bI = null !== (rI = II.messages) && void 0 !== rI ? rI : [];
+                let WI = gI("playerText");
+                if (bI.length > 0) {
+                  const II = [`${KI} players, with where and its current line if known:`, ...NI(yI(bI), Math.floor(iI * hI), (II => `- and ${II} more`))];
+                  wI.push(...II), WI -= II.join("\n").length + 1
+                }
+                const jI = bI.map((II => {
+                    let {
+                      text: JI
+                    } = II;
+                    return JI.toLowerCase()
+                  })),
+                  oI = II.playerText.filter((II => {
+                    const JI = II.toLowerCase().trim();
+                    return !jI.some((II => II.includes(JI)))
+                  })).map((II => `- ${JSON.stringify(uI(II,ZI))}`)),
+                  fI = bI.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                oI.length > 0 && WI > fI.length && wI.push(fI, ...NI(oI, WI, (II => `- and ${II} more`)));
+                const sI = 0 === II.omitted.length ? null : FI(`Left out of this summary of my code: ${II.omitted.join("; ")}.`, gI("notes")),
+                  tI = iI - wI.join("\n").length - 1 - (null === sI ? 0 : sI.length + 1);
+                return wI.push(... function(II, JI) {
+                  let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
+                  const rI = II.map((II => {
+                      let {
+                        name: JI,
+                        value: iI,
+                        declaredWith: pI
+                      } = II;
+                      const rI = (0, mI.j)(JI);
+                      return null !== rI ? `${rI.object} { ${rI.key}: ${iI} }` : `${void 0===pI?"":`${pI} `}${JI} = ${iI}`
+                    })),
+                    EI = II.map((II => void 0 === II.usedIn ? null : (0, pI.f)(II.name, II.usedIn, II.value))),
+                    gI = JI => null !== EI[JI] ? 2 : Number(cI.test(II[JI].usedIn)),
+                    wI = II.map(((II, JI) => ({
+                      index: JI,
+                      usedIn: II.usedIn
+                    }))).filter((II => {
+                      let {
+                        usedIn: JI
+                      } = II;
+                      return void 0 !== JI
+                    })).sort(((II, JI) => gI(II.index) - gI(JI.index) || JI.index - II.index)),
+                    MI = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let pI = 0; pI < wI.length; pI++) {
+                    const iI = new Set(wI.slice(0, pI).map((II => {
+                        let {
+                          index: JI
+                        } = II;
+                        return JI
+                      }))),
+                      mI = II.map(((II, JI) => {
+                        if (void 0 === II.usedIn || iI.has(JI)) return `- ${rI[JI]}`;
+                        const pI = EI[JI];
+                        return null === pI ? `- ${rI[JI]}, used in: ${II.usedIn}` : `- ${rI[JI]}, used in: ${II.usedIn.replace(/;$/,"")}. So ${pI}`
+                      }));
+                    if ([MI, ...mI].join("\n").length <= JI) return [MI, ...mI]
+                  }
+                  const uI = NI(rI, Math.min(JI, iI) - 40, (II => `and ${II} more`));
+                  return 0 === uI.length ? [] : [`Constants my code is tuned by: ${YI(uI).join("; ")}.`]
+                }(II.constants, Math.max(gI("constants"), Math.min(tI, Math.floor(iI * nI))), gI("constants"))), null !== sI && wI.push(sI), wI
+              }
+              const OI = /^(.+?) \{ (.*) \}$/;
 
-    function ID(DD) {
-      return jD(DD)
-    }
+              function YI(II) {
+                const JI = [];
+                let iI = null;
+                for (const rI of II) {
+                  var pI;
+                  const II = OI.exec(rI);
+                  null === II || (null === (pI = iI) || void 0 === pI ? void 0 : pI.object) !== II[1] ? (iI = null === II ? null : {
+                    object: II[1],
+                    properties: [II[2]]
+                  }, JI.push(rI)) : (iI.properties.push(II[2]), JI[JI.length - 1] = `${iI.object} { ${iI.properties.join(", ")} }`)
+                }
+                return JI
+              }
+              const RI = 8, QI = 4, UI = 4, lI = 60;
 
-    function cD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.Ap)];
-      var JD
-    }
+              function vI(II, JI) {
+                var iI, pI, mI;
+                const EI = [],
+                  gI = JI.slice(0, RI).map((II => {
+                    let {
+                      eventType: JI,
+                      values: iI
+                    } = II;
+                    const pI = (null !== iI && void 0 !== iI ? iI : []).filter((II => "" !== II)),
+                      rI = pI.slice(0, QI).join(", ");
+                    return 0 === pI.length ? JI : `${JI} (${rI}${pI.length>QI?", \u2026":""})`
+                  })),
+                  wI = new Set(JI.map((II => {
+                    let {
+                      eventType: JI
+                    } = II;
+                    return JI.toLowerCase()
+                  }))),
+                  MI = (null !== (iI = null === II || void 0 === II ? void 0 : II.events) && void 0 !== iI ? iI : []).filter((II => II.isLiteralType && !wI.has(II.eventType.toLowerCase()))).map((II => II.eventType)),
+                  xI = [...gI, ...new Set(MI)].slice(0, RI + 2);
+                xI.length > 0 && EI.push(`- Logs these custom events: ${xI.join(", ")}.`);
+                const kI = (0, rI.x)(II);
+                if (null !== kI && EI.push(`- When a player joins (onPlayerJoin), my code already ${kI}.`), null !== II && 0 === (null !== (pI = null === (mI = II.messages) || void 0 === mI ? void 0 : mI.length) && void 0 !== pI ? pI : 0)) {
+                  const JI = II.playerText.slice(0, UI).map((II => JSON.stringify(uI(II, lI))));
+                  JI.length > 0 && EI.push(`- Already shows players messages like ${JI.join(", ")}: an idea can change one, rather than add it again.`)
+                }
+                return EI
+              }
+            }, 9640: (II, JI, iI) => {
+              iI.d(JI, {
+                c: () => wI,
+                f: () => KI,
+                g: () => LI,
+                j: () => gI,
+                k: () => rI,
+                o: () => EI,
+                p: () => eI,
+                s: () => uI,
+                v: () => kI,
+                x: () => MI
+              });
+              const pI = [{
+                  call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
+                  does: "chat to one player"
+                }, {
+                  call: 'api.broadcastMessage("Text", { color: "gold" })',
+                  does: "chat to all"
+                }, {
+                  call: 'api.sendFlyingMiddleMessage(playerId, ["Text"], 100)',
+                  does: "big text on screen"
+                }, {
+                  call: 'api.giveItem(playerId, "Item Name", 1)',
+                  does: "an item my code or data names, by its Bloxd name"
+                }, {
+                  call: "api.setPosition(playerId, x, y, z)",
+                  does: "teleport"
+                }, {
+                  call: 'api.applyEffect(playerId, "Speed", 10000, { inbuiltLevel: 1 })',
+                  does: '10 s of "Speed", "Jump Boost" or "Health Regen"'
+                }, {
+                  call: "api.setHealth(playerId, 100)",
+                  does: "health"
+                }, {
+                  call: 'api.setClientOption(playerId, "speedMultiplier", 1.5)',
+                  does: "walk speed"
+                }, {
+                  call: "api.getPlayerIds()",
+                  does: "all players, for tick"
+                }],
+                rI = new Set(pI.map((II => {
+                  let {
+                    call: JI
+                  } = II;
+                  return /^api\.(\w+)/.exec(JI)[1]
+                }))),
+                mI = "Game API calls";
 
-    function CD(DD) {
-      return DD
-    }
+              function EI() {
+                return [`${mI}, the only ones your code may use (playerId: the player, as my callback names it):`, ...pI.map((II => {
+                  let {
+                    call: JI,
+                    does: iI
+                  } = II;
+                  return `- \`${JI}\`: ${iI}`
+                }))]
+              }
 
-    function ZD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.Yz), xD(JD.Mz)];
-      var JD
-    }
+              function gI(II) {
+                const JI = II.lastIndexOf(".");
+                return -1 === JI ? null : {
+                  object: II.slice(0, JI),
+                  key: II.slice(JI + 1)
+                }
+              }
 
-    function VD(DD) {
-      return xD(DD)
-    }
+              function wI(II) {
+                const JI = new Map;
+                for (const {
+                    name: mI
+                  }
+                  of II) {
+                  var iI, pI, rI;
+                  const II = null !== (iI = null === (pI = gI(mI)) || void 0 === pI ? void 0 : pI.key) && void 0 !== iI ? iI : mI;
+                  JI.set(II, (null !== (rI = JI.get(II)) && void 0 !== rI ? rI : 0) + 1)
+                }
+                return JI
+              }
 
-    function bD(DD) {
-      return tD(DD)
-    }
+              function MI(II, JI) {
+                var iI;
+                const pI = null === (iI = gI(II)) || void 0 === iI ? void 0 : iI.key;
+                return void 0 !== pI && 1 === JI.get(pI) ? pI : null
+              }
 
-    function TD(DD) {
-      return tD(DD)
-    }
+              function uI(II) {
+                const JI = II.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(JI) ? Number(JI.replace(/_/g, "")) : null
+              }
 
-    function iD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.bz)];
-      var JD
-    }
+              function xI(II) {
+                const {
+                  name: JI,
+                  value: iI,
+                  declaredWith: pI,
+                  isOwnLine: rI
+                } = II;
+                if (void 0 === pI || !0 !== rI || iI.includes("\u2026") || /^["'`]/.test(iI)) return null;
+                const mI = gI(JI);
+                return null === mI ? `${pI} ${JI} = ${iI}` : `${mI.key}: ${iI},`
+              }
 
-    function mD(DD) {
-      return (zD ??= (0, kD.g)().map((DD => DD.name)), zD).map((JD => {
-        return "string" === typeof(FD = DD[JD]) ? xD(FD) : UD(FD, pD);
-        var FD
-      }))
-    }
+              function kI(II) {
+                return null === II || void 0 === II ? null : new Map(II.constants.flatMap((II => {
+                  const JI = xI(II);
+                  return null === JI ? [] : [
+                    [II.name, JI]
+                  ]
+                })))
+              }
 
-    function KD(DD) {
-      return xD(DD)
-    }
+              function eI(II) {
+                const JI = xI(II);
+                if (null === JI) return null;
+                const iI = gI(II.name);
+                return `current line \`${JI}\`${null===iI?"":` inside \`${iI.object}\``}`
+              }
+              const PI = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                DI = 200;
 
-    function ED(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [xD(JD.Uz), xD(JD.xz)];
-      var JD
-    }
+              function LI(II) {
+                const JI = II.length > DI ? null : PI.exec(II.trim());
+                return null === JI ? null : {
+                  path: JI[2],
+                  value: JI[3].trim()
+                }
+              }
+              const XI = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                HI = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                qI = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                hI = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                ZI = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
 
-    function YD(DD) {
-      return null === (JD = DD) || "object" !== typeof JD ? JD : [JD.Eu, JD.Yu, JD.Mu];
-      var JD
-    }
-  },
-  42404: (DD, JD, FD) => {
-    function kD(DD) {
-      return DD.includes("Leaf Bed")
-    }
+              function KI(II, JI, iI, pI) {
+                var rI, mI, EI;
+                let wI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const MI = II.split("\n").filter((II => "" !== II.trim())),
+                  uI = 1 === MI.length ? MI[0].trim() : "",
+                  xI = uI.length > DI ? null : PI.exec(uI);
+                if (null === xI) return {
+                  code: II,
+                  where: JI
+                };
+                const [, kI, eI, LI] = xI, KI = gI(eI), cI = null !== (rI = null === KI || void 0 === KI ? void 0 : KI.key) && void 0 !== rI ? rI : eI, nI = `${cI}: ${LI.trim()},`, CI = null === JI || null === (mI = qI.exec(JI)) || void 0 === mI ? void 0 : mI[1];
+                if (null !== KI && void 0 !== CI && !yI(CI, KI.object)) return {
+                  code: II,
+                  where: JI
+                };
+                if (null !== JI && (null === (EI = XI.exec(JI)) || void 0 === EI ? void 0 : EI[1]) === cI) return {
+                  code: nI,
+                  where: JI
+                };
+                const FI = null === JI ? null : HI.exec(JI);
+                if (null === KI && void 0 === kI && (null === FI || void 0 === FI ? void 0 : FI[2]) === eI) return {
+                  code: `${FI[1]} ${eI} = ${LI.trim()}`,
+                  where: JI
+                };
+                if (null === KI || !0 !== (null === iI || void 0 === iI ? void 0 : iI.has(eI))) return {
+                  code: II,
+                  where: JI
+                };
+                if (!(null === JI || /\breplace the line\b/i.test(JI) || [...JI.matchAll(ZI)].some((II => {
+                    let [JI] = II;
+                    return yI(JI, KI.object)
+                  })))) return {
+                  code: II,
+                  where: JI
+                };
+                const NI = null === wI || void 0 === wI ? void 0 : wI.get(eI),
+                  AI = null === JI ? null : hI.exec(JI),
+                  VI = void 0 !== NI && NI.startsWith(`${cI}:`) ? NI : null !== AI && AI[1] === eI ? `${cI}: ${AI[2].trim()},` : null;
+                return null !== VI ? {
+                  code: nI,
+                  where: `${pI("Replace the line")} \`${VI}\` ${pI("inside")} \`${KI.object}\``
+                } : {
+                  code: nI,
+                  where: void 0 === CI ? `${pI("Replace the line starting")} \`${cI}:\` ${pI("inside")} \`${KI.object}\`` : JI
+                }
+              }
 
-    function sD(DD) {
-      return / Bed(?: Head)?(?:\||$)/.test(DD) && !kD(DD)
-    }
+              function yI(II, JI) {
+                return II === JI || JI.startsWith(`${II}.`)
+              }
+            }, 9581: (II, JI, iI) => {
+              iI.d(JI, {
+                B: () => hI,
+                F: () => KI,
+                H: () => LI,
+                L: () => qI,
+                M: () => ZI,
+                O: () => HI,
+                R: () => xI,
+                U: () => MI,
+                Y: () => eI,
+                d: () => PI,
+                h: () => gI,
+                k: () => EI,
+                l: () => DI,
+                n: () => kI,
+                r: () => uI,
+                t: () => mI,
+                x: () => rI
+              });
+              var pI = iI(7935);
+              const rI = 2e3,
+                mI = 2e4;
 
-    function UD(DD) {
-      return DD.includes(" Strongbed")
-    }
+              function EI(II) {
+                return II.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              }
 
-    function xD(DD) {
-      return kD(DD) || sD(DD) || UD(DD)
-    }
-    FD.d(JD, {
-      c: () => xD,
-      g: () => kD,
-      i: () => UD,
-      j: () => sD
-    })
-  },
-  42398: (DD, JD, FD) => {
-    FD.d(JD, {
-      b: () => dD
-    });
-    var kD = FD(42404),
-      sD = FD(12684);
-    let UD = null;
+              function gI(II) {
+                return II.replace(/\$/g, "\\$")
+              }
+              const wI = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function xD() {
-      if (null !== UD) return UD;
-      const DD = [],
-        JD = [],
-        FD = [],
-        xD = [];
-      for (const UD of Object.keys(sD.k))(0, kD.g)(UD) ? DD.push(UD) : (0, kD.j)(UD) && JD.push(UD), (0, kD.i)(UD) && FD.push(UD), (UD.includes(" Bed Head") || UD.includes(" Strongbed Head")) && xD.push(UD);
-      return UD = {
-        leafBeds: DD,
-        woolBeds: JD,
-        strongBeds: FD,
-        beds: [...DD, ...JD, ...FD],
-        bedHeads: xD
-      }, UD
-    }
-    const dD = {
-      get leafBeds() {
-        return xD().leafBeds
-      },
-      get woolBeds() {
-        return xD().woolBeds
-      },
-      get strongBeds() {
-        return xD().strongBeds
-      },
-      get beds() {
-        return xD().beds
-      },
-      get bedHeads() {
-        return xD().bedHeads
-      },
-      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
-    }
-  },
-  9259: (DD, JD, FD) => {
-    FD.d(JD, {
-      e: () => xD,
-      i: () => sD,
-      k: () => uD,
-      o: () => UD,
-      r: () => pD,
-      s: () => kD,
-      u: () => dD
-    });
-    let kD = function(DD) {
-        return DD[DD.DEFAULT = 0] = "DEFAULT", DD[DD.BOAT = 1] = "BOAT", DD[DD.GLIDER = 2] = "GLIDER", DD[DD.BALLOON = 3] = "BALLOON", DD[DD.SLEEPING = 4] = "SLEEPING", DD[DD.RIDING_MOB = 5] = "RIDING_MOB", DD[DD.CAR = 6] = "CAR", DD[DD.HOVERCRAFT = 7] = "HOVERCRAFT", DD
-      }({}),
-      sD = function(DD) {
-        return DD[DD.WOOD = 0] = "WOOD", DD[DD.OBSIDIAN = 1] = "OBSIDIAN", DD[DD.SPEED = 2] = "SPEED", DD
-      }({}),
-      UD = function(DD) {
-        return DD[DD.WOOD = 0] = "WOOD", DD[DD.IRON = 1] = "IRON", DD[DD.GOLD = 2] = "GOLD", DD[DD.DIAMOND = 3] = "DIAMOND", DD
-      }({}),
-      xD = function(DD) {
-        return DD[DD.YELLOW = 0] = "YELLOW", DD[DD.WHITE = 1] = "WHITE", DD[DD.RED = 2] = "RED", DD[DD.PURPLE = 3] = "PURPLE", DD[DD.PINK = 4] = "PINK", DD[DD.ORANGE = 5] = "ORANGE", DD[DD.MAGENTA = 6] = "MAGENTA", DD[DD.LIME = 7] = "LIME", DD[DD.LIGHT_GRAY = 8] = "LIGHT_GRAY", DD[DD.LIGHT_BLUE = 9] = "LIGHT_BLUE", DD[DD.GREEN = 10] = "GREEN", DD[DD.GRAY = 11] = "GRAY", DD[DD.CYAN = 12] = "CYAN", DD[DD.BROWN = 13] = "BROWN", DD[DD.BLUE = 14] = "BLUE", DD[DD.BLACK = 15] = "BLACK", DD
-      }({}),
-      dD = function(DD) {
-        return DD[DD.ROTATION_1 = 0] = "ROTATION_1", DD[DD.ROTATION_2 = 1] = "ROTATION_2", DD[DD.ROTATION_3 = 2] = "ROTATION_3", DD[DD.ROTATION_4 = 3] = "ROTATION_4", DD
-      }({}),
-      uD = function(DD) {
-        return DD[DD.KART = 0] = "KART", DD[DD.OFF_ROADER = 1] = "OFF_ROADER", DD[DD.CAR = 2] = "CAR", DD[DD.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", DD[DD.ARMORED_CAR = 4] = "ARMORED_CAR", DD[DD.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", DD[DD.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", DD[DD.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", DD
-      }({});
-    kD.DEFAULT, kD.BOAT, sD.SPEED, kD.GLIDER, UD.DIAMOND, kD.BALLOON, xD.BLACK, kD.SLEEPING, dD.ROTATION_4, kD.RIDING_MOB, kD.CAR, uD.MOONSTONE_MINING_DRILL, kD.HOVERCRAFT;
-    let pD = function(DD) {
-      return DD[DD.NORMAL = 0] = "NORMAL", DD[DD.GLIDING = 1] = "GLIDING", DD[DD.FLOATING = 2] = "FLOATING", DD
-    }({})
-  }
-};
-Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+              function MI(II, JI) {
+                wI.lastIndex = JI;
+                const iI = wI.exec(II);
+                return iI.index + iI[0].length
+              }
+
+              function uI(II) {
+                return (0, pI.r)(II, /\s+/g, (0, pI.n)(".!?")).flatMap((II => II.split("\n")))
+              }
+
+              function xI(II, JI) {
+                let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
+                const pI = [...II.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((II => II.index)),
+                  rI = pI.filter((II => II < JI)),
+                  mI = pI.find((II => II >= iI));
+                return [0 === rI.length ? 0 : rI.at(-1) + 1, void 0 === mI ? II.length : mI + 1]
+              }
+
+              function kI(II, JI) {
+                const iI = II.charCodeAt(JI - 1);
+                return II.slice(0, JI > 0 && JI < II.length && iI >= 55296 && iI <= 56319 ? JI - 1 : JI)
+              }
+
+              function eI(II, JI) {
+                return `${JI}${II.replace(/\\/g,"\\\\").split(JI).join(`\\${JI}`)}${JI}`
+              }
+
+              function PI(II) {
+                return II.charAt(0).toUpperCase() + II.slice(1)
+              }
+
+              function DI(II) {
+                return Math.round(II).toLocaleString("en-US")
+              }
+
+              function LI(II) {
+                return II.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((II => "" !== II))
+              }
+              const XI = 3;
+
+              function HI(II, JI) {
+                return LI(II).filter((II => II.length >= XI && !/\d/.test(II))).map((II => `${II} ${JI}`))
+              }
+
+              function qI(II) {
+                return II.split(/[\s:_]+/).filter((II => "" !== II)).map(EI).join("[`:_\\s]+")
+              }
+
+              function hI(II) {
+                return LI(II.split(".").pop())
+              }
+
+              function ZI(II) {
+                return II.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function KI(II) {
+                let JI = null;
+                return () => {
+                  const iI = JI ??= II();
+                  return iI.catch((() => {
+                    JI === iI && (JI = null)
+                  })), iI
+                }
+              }
+            }
+          };
+          Object.freeze(modules);
+          for (const II in modules) Object.freeze(modules[II]);
